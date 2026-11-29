@@ -211,6 +211,13 @@ svàr ← svàr- (nominal stem)
 पित᳓रं च प्रय᳓न्स्वृः
 </details>
 
+<details><summary>मूलम् - पैप्पलादम् (GR)</summary>
+
+आयं गौः पृश्निर् अक्रमीद्  
+असदन् मातरं पुनः ।  
+पितरं च प्रयंत्स्वः ॥
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 आ । अ॒यम् । गौः । पृश्निः॑ । अ॒क्र॒मी॒त् । अस॑दत् । मा॒तर॑म् । पु॒रः ।  
@@ -232,7 +239,7 @@ svàr ← svàr- (nominal stem)
 अ॒यम् । गौः । पृश्ञिः॑ । अ॒क्र॒मी॒त् । अस॑नत् । मा॒तर॑म् । पुनः॑ ॥ पि॒तर॑म् । च॒ । प्र॒यन्निति॑ प्र-यन् । सुवः॑ ॥
 </details>
 
-<details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम्)</summary>
+<details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम् - 1/11 व्यत्यस्त-स्वराः)</summary>
 
 - आ᳓-य᳓न् → **आ᳓-यन्** (अनेकोदात्त-दोषः पा॰ ६.१.१५८, *TS*-2, *RV*-7, *TB*-2/3, *AV*-7, *SB-M*-24, *SB-K*-20, *VS-M*-3, *VS-K*-3, *KS*-2)
 - गौः (अपादादिः आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, *VS-K*-1)
@@ -247,7 +254,7 @@ svàr ← svàr- (nominal stem)
 - स्वः᳙ (*TS*-2, *RV*-97, *TB*-11, *TK*-11, *AV*-84, *SB-M*-36, *SB-K*-41, *VS-M*-50, *VS-K*-41, *KS*-16)
 </details>
 
-<details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
+<details><summary>पद-पाठः (यान्त्रिकः - काठकम् - 1/11 व्यत्यस्त-स्वराः)</summary>
 
 - आ᳓-य᳓न् → **आ᳓-यन्** (अनेकोदात्त-दोषः पा॰ ६.१.१५८, *MS*-7, *TS*-2, *RV*-7, *TB*-2/3, *AV*-7, *SB-M*-24, *SB-K*-20, *VS-M*-3, *VS-K*-3)
 - गौः᳓ (*MS*-36/149, *TS*-32/108, *RV*-19/521, *TB*-24/76, *AV*-15/195, *SB-M*-66/168, *SB-K*-68/149, *VS-M*-12/67, *VS-K*-13/67)
@@ -258,7 +265,25 @@ svàr ← svàr- (nominal stem)
 - पुरः᳓ (*MS*-39, *TS*-18, *RV*-52, *TB*-2, *AV*-26, *SB-M*-31, *SB-K*-33, *VS-M*-13, *VS-K*-12)
 - पित᳓रम् (*MS*-13/157, *TS*-9/121, *RV*-32/254, *TB*-9/111, *TK*-1/6, *AV*-30/228, *SB-M*-33/321, *SB-K*-31/317, *VS-M*-4/80, *VS-K*-4/75)
 - च (अनुदात्तम्, पा॰ ८.१.१८, *MS*-1700, *TS*-1411, *RV*-1096, *TB*-530, *TK*-145, *AV*-1417, *SB-M*-3024, *SB-K*-2881, *VS-M*-920, *VS-K*-686)
-- प्रय᳓न्स्वृः (मूल-पाठः)
+- प्र-य᳓न् (*RV*-5, *TS*-2)
+- स्वः᳙ (*RV*-50, *TS*-80)
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः - पैप्पलादम्)</summary>
+
+(Non-differing pada-s from the almost identical RV-10.189.1)
+
+- आ᳓-यन् (*TS*-2, *RV*-7, *TB*-1/2, *AV*-7, *SB-M*-24, *SB-K*-23, *VS-M*-3, *VS-K*-3, *KS*-1, *MS*-6)
+- गौः᳓
+- पृ᳓श्निः
+- अक्रमीत्
+- अ᳓सदन् (यद्वृत्तान्नित्यम् पा॰ ८.१.६६, *RV*-1, *AV*-1, *SB-M*-2, *SB-K*-2, *MS*-1)
+- मात᳓रम्
+- पु᳓नः (*TS*-111, *RV*-93, *TB*-49, *TK*-4, *AV*-119, *SB-M*-314, *SB-K*-288, *VS-M*-32, *VS-K*-29, *KS*-20, *MS*-183)
+- पित᳓रम्
+- च
+- प्र-य᳓न्
+- स्वः᳙
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -738,22 +763,23 @@ that good arrangement of yours, O Agni, we rekindle you again.
 
 <details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम्)</summary>
 
-- य᳓त् (*TS*-1461/3383, *RV*-1325/4011, *TB*-821/1735, *TK*-52/227, *AV*-726/3120, *SB-M*-4454/8327, *SB-K*-4555/8438, *VS-M*-158/639, *VS-K*-125/581, *KS*-257/818)
-- त्वा (अनुदात्तम्, पा॰ ८.१.१८, *TS*-814, *RV*-590, *TB*-236, *TK*-47, *AV*-539, *SB-M*-706, *SB-K*-675, *VS-M*-615, *VS-K*-508, *KS*-326)
-- क्रुद्धः᳓ (*TS*-3/4, *RV*-1/2, *SB-M*-0/1, *SB-K*-5/6)
+(Non-differing pada-s from the almost identical TS)
+
+- य᳓त्
+- त्वा
+- क्रुद्धः᳓
 - परा (तिङि चोदात्तवति पा॰ ८.१.७१, *TB*-5, *SB-M*-25, *SB-K*-19, *KS*-3)
-- उव᳓प (मूल-पाठः)
-- मन्यु᳓ना (*TS*-4/17, *RV*-5/53, *TB*-0/14, *TK*-0/2, *AV*-6/35, *SB-M*-0/6, *SB-K*-0/6, *VS-M*-1/13, *VS-K*-1/13, *KS*-1/5)
-- सु-मनस् (अपादादिः आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
-- तर (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-3, *RV*-2, *TB*-4, *TK*-2, *AV*-2, *SB-M*-6, *SB-K*-5, *VS-M*-3, *VS-K*-2, *KS*-2)
+- उव᳓प (यद्वृत्तान्नित्यम् पा॰ ८.१.६६, *TS*-1)
+- मन्यु᳓ना
+- सु-मनस्तर (अपादादौ आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, *MS*-1)
 - सु-क᳓ल्पम् (*TS*-1, *AV*-1)
-- अग्ने (अपादादिः आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, *TS*-219, *RV*-588, *TB*-76, *TK*-15, *AV*-143, *SB-M*-94, *SB-K*-88, *VS-M*-112, *VS-K*-94, *KS*-122)
-- त᳓त् (*TS*-687/4763, *RV*-552/3136, *TB*-612/2709, *TK*-43/363, *AV*-391/3165, *SB-M*-6428/20457, *SB-K*-6056/20018, *VS-M*-111/768, *VS-K*-78/624, *KS*-156/1225)
-- त᳓व (*TS*-50/313, *RV*-256/1488, *TB*-13/152, *TK*-0/39, *AV*-92/628, *SB-M*-41/387, *SB-K*-34/387, *VS-M*-34/215, *VS-K*-25/167, *KS*-41/165)
-- पु᳓नः (*TS*-111, *RV*-93, *TB*-51, *TK*-4, *AV*-119, *SB-M*-313, *SB-K*-285, *VS-M*-32, *VS-K*-29, *KS*-26)
-- त्वा (अनुदात्तम्, पा॰ ८.१.१८, *TS*-814, *RV*-590, *TB*-236, *TK*-47, *AV*-539, *SB-M*-706, *SB-K*-675, *VS-M*-615, *VS-K*-508, *KS*-326)
-- उ᳓त् (*TS*-274, *RV*-293, *TB*-176, *TK*-6, *AV*-293, *SB-M*-684, *SB-K*-667, *VS-M*-114, *VS-K*-79, *KS*-81)
-- दीपयामसि (*TS*-2, *AV*-1)
+- अग्ने
+- त᳓त्
+- त᳓व
+- पु᳓नः
+- त्वा
+- उ᳓त्
+- दीपयामसि
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -4398,6 +4424,14 @@ yájuḥ ← yájus- (nominal stem)
 प॒शूँस्ताँश्च॑क्रे वाय॒व्या᳖नार॒ण्या ग्रा॒म्याश्च॒ ये ॥६ ॥
 </details>
 
+<details><summary>मूलम् - पैप्पलादम् (GR)</summary>
+
+तस्माद् यज्ञात् सर्वहुतः  
+संभृतं पृषदाज्यम् ।  
+पशून् तांश् चक्रे वायव्यान्  
+आरण्यान् ग्राम्याश् च ये ॥
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 तस्मा॑त् । य॒ज्ञात् । स॒र्व॒ऽहुतः॑ । सम्ऽभृ॑तम् । पृ॒ष॒त्ऽआ॒ज्यम् ।  
@@ -7798,7 +7832,7 @@ I know this mighty Purusha whose colour is like the Sun, beyond the reach of dar
 वेद। अहम्। एतम्। पुरुषम्। महान्तम्। आदित्यवर्णम्। तमसः। परस्तात्। तम्। एव। विदित्वा। अतिमृत्युम्। एति। न। अन्यः। पन्थाः। विद्यते। अयनाय। २।
 </details>
 
-<details><summary>पद-पाठः (यान्त्रिकः - तैत्तिरीयारण्यकम्)</summary>
+<details><summary>पद-पाठः (यान्त्रिकः - तैत्तिरीयारण्यकम् - 1/19 व्यत्यस्त-स्वराः)</summary>
 
 - वे᳓द (*TS*-128, *RV*-26/31, *TB*-149/151, *TK*-71/72, *AV*-143/145, *SB-M*-194/200, *SB-K*-329, *VS-M*-4, *VS-K*-4, *KS*-17, *MS*-140)
 - अह᳓म् (*TS*-162/565, *RV*-198/1306, *TB*-18/114, *AV*-253/1248, *SB-M*-19/174, *SB-K*-254/728, *VS-M*-4/127, *VS-K*-15/178, *KS*-58/242, *MS*-160/641)
@@ -8076,19 +8110,22 @@ He who gives light and heat to Gods, first, foremost Agent of the Gods, Born ere
 
 <details><summary>पद-पाठः (यान्त्रिकः - तैत्तिरीयारण्यकम्)</summary>
 
-- यः᳓ (*TS*-687/3383, *RV*-1038/4011, *TB*-127/728, *TK*-27/66, *AV*-928/3116, *SB-M*-376/1139, *SB-K*-1905/8438, *VS-M*-41/244, *VS-K*-81/456, *KS*-223/818, *MS*-852/3763)
-- देवे᳓भ्यः (*TS*-101/1025, *RV*-60/1342, *TB*-33/242, *AV*-40/705, *SB-M*-119/567, *SB-K*-210/1945, *VS-M*-42/257, *VS-K*-59/350, *KS*-40/317, *MS*-138/1216)
-- आ-त᳓पति (*TS*-1, *SB-K*-3, *VS-K*-1; यद्वृत्तान्नित्यम् पा॰ ८.१.६६, तिङि चोदात्तवति पा॰ ८.१.७१)
-- यः᳓ (*TS*-687/3383, *RV*-1038/4011, *TB*-127/728, *TK*-27/66, *AV*-928/3116, *SB-M*-376/1139, *SB-K*-1905/8438, *VS-M*-41/244, *VS-K*-81/456, *KS*-223/818, *MS*-852/3763)
-- देवा᳓नाम् (*TS*-184/1287, *RV*-188/1354, *TB*-64/393, *AV*-110/706, *SB-M*-194/955, *SB-K*-295/1945, *VS-M*-35/307, *VS-K*-59/438, *KS*-67/317, *MS*-211/1218)
+(Non-differing pada-s from the almost identical VS-M-31.20)
+
+- यः᳓
+- देवे᳓भ्यः
+- आ (तिङि चोदात्तवति पा॰ ८.१.७१, *TS*-5, *TB*-213, *SB-M*-601)
+- त᳓पति (यद्वृत्तान्नित्यम् पा॰ ८.१.६६, *TS*-1, *SB-K*-3, *VS-K*-1)
+- यः᳓
+- देवा᳓नाम्
 - पुरो᳓हितः (*TS*-4/7, *TB*-1, *SB-M*-3/7, *SB-K*-0/5, *VS-M*-4/5, *VS-K*-5/6, *KS*-2/3, *MS*-6/10)
-- पू᳓र्वः (*TS*-20/81, *RV*-18/115, *TB*-1/31, *AV*-17/88, *SB-M*-13/101, *SB-K*-21/184, *VS-M*-3/16, *VS-K*-3/15, *KS*-2/15, *MS*-15/100)
-- यः᳓ (*TS*-687/3383, *RV*-1038/4011, *TB*-127/728, *TK*-27/66, *AV*-928/3116, *SB-M*-376/1139, *SB-K*-1905/8438, *VS-M*-41/244, *VS-K*-81/456, *KS*-223/818, *MS*-852/3763)
-- देवे᳓भ्यः (*TS*-101/1025, *RV*-60/1342, *TB*-33/242, *AV*-40/705, *SB-M*-119/567, *SB-K*-210/1945, *VS-M*-42/257, *VS-K*-59/350, *KS*-40/317, *MS*-138/1216)
-- जातः᳓ (*TS*-24/65, *RV*-53/144, *TB*-3/16, *AV*-30/94, *SB-M*-4/18, *SB-K*-39/82, *VS-M*-15/21, *VS-K*-20/33, *KS*-9/17, *MS*-26/57)
-- न᳓मः (*TS*-291/315, *RV*-49/137, *TB*-28/36, *AV*-230/244, *SB-M*-35, *SB-K*-100/102, *VS-M*-177/181, *VS-K*-206/226, *KS*-291/305, *MS*-286/313)
-- रुचा᳓य (*TS*-0/6, *RV*-0/2, *TB*-0/1, *AV*-0/1, *SB-K*-0/1, *VS-M*-1/5, *VS-K*-1/5, *MS*-0/7, प्रातिपदिकम् रुच᳓ (*MW*))
-- ब्रा᳓ह्मये (*VS-M*-1, *VS-K*-1, तद्धितः ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
+- पू᳓र्वः
+- यः᳓
+- देवे᳓भ्यः
+- जातः᳓
+- न᳓मः
+- रुचा᳓य
+- ब्रा᳓ह्मये
 </details>
 
 <details><summary>उवट-टीका</summary>
@@ -8252,7 +8289,7 @@ Thus spake the Gods at first, as they begat the bright and holy One: The Brahman
 रु॒चम्। ब्रा॒ह्मम्। ज॒नय॑न्तः। दे॒वाः। अग्रे॑। तत्। अ॒ब्रु॒व॒न्। यः। त्वा॒। ए॒वम्। ब्रा॒ह्म॒णः। वि॒द्यात्। तस्य॑। दे॒वाः। अ॒स॒न्। वशे॑। ५।
 </details>
 
-<details><summary>पद-पाठः (यान्त्रिकः - तैत्तिरीयारण्यकम्)</summary>
+<details><summary>पद-पाठः (यान्त्रिकः - तैत्तिरीयारण्यकम् - 1/16 व्यत्यस्त-स्वराः)</summary>
 
 - रु᳓चम् (*TS*-29/50, *RV*-0/12, *TB*-1/4, *AV*-0/1, *SB-M*-3/6, *SB-K*-9/18, *VS-M*-6/18, *VS-K*-6/18, *KS*-0/3, *MS*-16/35)
 - ब्राह्म᳓म् (*AV*-0/1, *SB-M*-1, *SB-K*-1/2, *VS-M*-1, *VS-K*-1, प्रातिपदिकम् ब्राह्म᳓ (*MW*))
@@ -8394,7 +8431,7 @@ A Yajus Mantra.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०१ ह्रीश् च</summary>
 
 ह्री᳓श् च ते लक्ष्मी᳓श् च प᳓त्न्यौ ।
 </details>
@@ -8427,7 +8464,7 @@ A Yajus Mantra.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०२ अहोरात्रे</summary>
 
 अहोरात्रे᳓ पार्श्वे᳓ ।
 </details>
@@ -8456,7 +8493,7 @@ the days and the nights are the sides;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०३ नक्षत्राणि</summary>
 
 न᳓क्षत्राणि रूप᳓म् ।
 </details>
@@ -8479,7 +8516,7 @@ the stars are the forms;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०४ अश्विनौ</summary>
 
 अश्वि᳓नौ व्या᳓त्तम् +++(=मुखम्)+++ ।  
 +++(अश्विनयोः खल्ववर्तत विशुवस्थानम् पुरा।)+++
@@ -8509,7 +8546,7 @@ Aśvins are the opened (mouth);
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०५ इष्टम् मनिषाण</summary>
 
 इष्ट᳓म् मनिषाण+++(=यच्छ)+++ ।
 </details>
@@ -8538,7 +8575,7 @@ grant the desired (thing);
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०६ अमुं मनिषाण</summary>
 
 अमुं᳓ +++(स्वर्लोकं)+++ मनिषाण ।
 </details>
@@ -8567,7 +8604,7 @@ grant that (heaven);
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०७ सर्वम् मनिषाण</summary>
 
 स᳓र्वम्  मनिषाण । ६
 </details>
@@ -8755,26 +8792,28 @@ he uncovered its highest and lowest stations, the womb of being and of non-being
 
 <details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
 
-- ब्र᳓ह्म (*MS*-115/230, *TS*-70/157, *RV*-96/237, *TB*-38/95, *TK*-11/38, *AV*-133/266, *SB-M*-286/420, *SB-K*-285/434, *VS-M*-28/55, *VS-K*-23/51)
-- जज्ञान᳓म् (*MS*-3/5, *TS*-4/7, *RV*-8/25, *TK*-1/2, *AV*-2/7, *SB-M*-4/6, *SB-K*-4/6, *VS-M*-2/6, *VS-K*-3/7)
-- प्रथम᳓म् (*MS*-32/106, *TS*-35/95, *RV*-55/170, *TB*-14/41, *TK*-1/7, *AV*-23/109, *SB-M*-74/287, *SB-K*-69/272, *VS-M*-10/38, *VS-K*-11/39)
-- पुर᳓स्तात् (*MS*-110, *TS*-115, *RV*-32, *TB*-65, *TK*-3, *AV*-39, *SB-M*-305, *SB-K*-296, *VS-M*-9, *VS-K*-9)
-- वि᳓ (*MS*-527, *TS*-379, *RV*-952, *TB*-188, *TK*-7, *AV*-458, *SB-M*-591, *SB-K*-637, *VS-M*-142, *VS-K*-127)
-- सीमतः᳓ (*MS*-1, *TS*-1, *AV*-2, *SB-M*-2, *SB-K*-2, *VS-M*-1, *VS-K*-2)
-- सु-रु᳓चः (*MS*-1, *TS*-1, *RV*-5/9, *AV*-3/4, *SB-M*-2, *SB-K*-2, *VS-M*-1, *VS-K*-2)
-- वेनः᳓ (*MS*-2, *TS*-2, *RV*-7/18, *AV*-5/6, *SB-M*-5, *SB-K*-5/8, *VS-M*-7/8, *VS-K*-4/10)
-- आवः (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *MS*-2, *TS*-1, *RV*-20, *AV*-7, *VS-K*-1)
-- सः᳓ (*MS*-784/5550, *TS*-766/4761, *RV*-1037/3136, *TB*-543/2709, *TK*-81/363, *AV*-689/3165, *SB-M*-3863/20457, *SB-K*-4217/20018, *VS-M*-123/780, *VS-K*-101/660)
+(Non-differing pada-s from the almost identical VS-M)
+
+- ब्र᳓ह्म
+- जज्ञान᳓म्
+- प्रथम᳓म्
+- पुर᳓स्तात्
+- वि᳓
+- सीमतः᳓
+- सु-रु᳓चः
+- वेनः᳓
+- आवः
+- सः᳓
 - बुध्याः (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
-- उप-माः᳓ (*MS*-1/2, *TS*-1, *RV*-0/23, *TB*-0/1, *AV*-2/6, *SB-M*-2, *SB-K*-2/3, *VS-M*-1, *VS-K*-2)
-- अस्य (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *MS*-398, *TS*-315, *RV*-415, *TB*-178, *TK*-24, *AV*-256, *SB-M*-871, *SB-K*-590, *VS-M*-56, *VS-K*-45)
-- वि-ष्ठाः᳓ (*MS*-2/6, *TB*-1, *SB-M*-4, *SB-K*-4, *VS-M*-3, *VS-K*-3)
-- सतः᳓ (*MS*-3/5, *TS*-3/5, *RV*-16/21, *TB*-1/2, *AV*-4, *SB-M*-17/18, *SB-K*-15, *VS-M*-3, *VS-K*-4/5)
-- च (अनुदात्तम्, पा॰ ८.१.१८, *MS*-1700, *TS*-1411, *RV*-1096, *TB*-530, *TK*-145, *AV*-1417, *SB-M*-3024, *SB-K*-2881, *VS-M*-920, *VS-K*-686)
-- यो᳓निम् (*MS*-24/208, *TS*-34/170, *RV*-62/110, *TB*-7/38, *TK*-1/6, *AV*-26/45, *SB-M*-34/284, *SB-K*-33/261, *VS-M*-17/93, *VS-K*-19/100)
-- अ᳓सतः (*MS*-2/12, *TS*-3/23, *RV*-4/44, *TB*-2/7, *AV*-4/31, *SB-M*-3/35, *SB-K*-4/34, *VS-M*-1/10, *VS-K*-2/14)
-- च (अनुदात्तम्, पा॰ ८.१.१८, *MS*-1700, *TS*-1411, *RV*-1096, *TB*-530, *TK*-145, *AV*-1417, *SB-M*-3024, *SB-K*-2881, *VS-M*-920, *VS-K*-686)
-- वि᳓ (*MS*-527, *TS*-379, *RV*-952, *TB*-188, *TK*-7, *AV*-458, *SB-M*-591, *SB-K*-637, *VS-M*-142, *VS-K*-127)
+- उप-माः᳓
+- अस्य
+- वि-ष्ठाः᳓
+- सतः᳓
+- च
+- यो᳓निम्
+- अ᳓सतः
+- च
+- वि᳓
 - वः (अनुदात्तम्, पा॰ ८.१.१८, *MS*-231, *TS*-190, *RV*-565, *TB*-51, *TK*-6, *AV*-273, *SB-M*-143, *SB-K*-148, *VS-M*-114, *VS-K*-70)
 </details>
 
@@ -8979,6 +9018,15 @@ he uncovered its highest and lowest stations, the womb of being and of non-being
 <div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/8_kAmya-pashavaH/8_21-26_brahma_jaJNAnam/17_pitA_virAjAm.md">
 
 <details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details><summary>Gemini 3.8 Flash</summary>
+
+The father of luminous bodies, the bull of riches,  
+omniform entered the intermediate space.  
+They revere that calf with praises,  
+magnifying him who is brahman with brahman.  
+Brahman generated the gods;
+</details>
+
 <details><summary>मूलम्</summary>
 
 पि॒ता वि॒राजा॑मृष॒भो र॑यी॒णाम् ।  
@@ -9019,6 +9067,13 @@ he uncovered its highest and lowest stations, the womb of being and of non-being
 <div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/8_kAmya-pashavaH/8_21-26_brahma_jaJNAnam/21_brahma_devAn.md">
 
 <details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details><summary>Gemini 3.8 Flash</summary>
+
+brahman \[generated\] this whole world;  
+from brahman regal power was fashioned;  
+brahman is the Brahmin by himself;
+</details>
+
 <details><summary>मूलम्</summary>
 
 ब्रह्म॑ दे॒वान॑जनयत् ।  
@@ -9059,6 +9114,16 @@ he uncovered its highest and lowest stations, the womb of being and of non-being
 <div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/8_kAmya-pashavaH/8_21-26_brahma_jaJNAnam/25_antar_asminn.md">
 
 <details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details><summary>Gemini 3.8 Flash</summary>
+
+within it are these worlds;
+
+within it is this whole world;  
+brahman alone is the eldest of beings;  
+who is able to contend with it?  
+In brahman are the thirty-three gods;
+</details>
+
 <details><summary>मूलम्</summary>
 
 अ॒न्तर॑स्मिन्नि॒मे लो॒काः ॥ 67 ॥  
@@ -9099,6 +9164,14 @@ he uncovered its highest and lowest stations, the womb of being and of non-being
 <div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/8_kAmya-pashavaH/8_21-26_brahma_jaJNAnam/29_brahman_devAs.md">
 
 <details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details><summary>Gemini 3.8 Flash</summary>
+
+in brahman are Indra and Prajāpati;  
+in brahman indeed all beings  
+are held together as within a ship.  
+Let the four fires proceed to the quarters;
+</details>
+
 <details><summary>मूलम्</summary>
 
 ब्रह्म॑न्दे॒वास्त्रय॑स्त्रिँशत् ।  
@@ -9139,6 +9212,14 @@ he uncovered its highest and lowest stations, the womb of being and of non-being
 <div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/8_kAmya-pashavaH/8_21-26_brahma_jaJNAnam/33_chatasra_AshApH.md">
 
 <details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details><summary>Gemini 3.8 Flash</summary>
+
+knowing \[the way\], let him lead this sacrifice of ours,  
+swelling with ghee, unaging, rich in heroes.
+
+Brahman becomes the kindling-stick of the oblations.
+</details>
+
 <details><summary>मूलम्</summary>
 
 चत॑स्र॒ आशा॒ᳶ **प्रच॑रन्त्व्** अ॒ग्नयः॑ ।   
