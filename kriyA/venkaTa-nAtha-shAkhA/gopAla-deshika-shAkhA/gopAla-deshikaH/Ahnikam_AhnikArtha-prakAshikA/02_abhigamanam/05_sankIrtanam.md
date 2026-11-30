@@ -9,7 +9,7 @@ title = "०५ सङ्कीर्तनम्"
 </details>
 
 
-<div class="js_include" url="/AgamaH_vaiShNavaH/pAncharAtrAgamaH/parameshvara-saMhitA/aMshaH/002_OM_namo_vAsudevAya/"  newLevelForH1="5" includeTitle="false"> </div>  
+<div class="js_include" detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/AgamaH_vaiShNavaH/pAncharAtrAgamaH/parameshvara-saMhitA/aMshaH/002_OM_namo_vAsudevAya/" newLevelForH1="5" includeTitle="false"> </div>  
 
 
 
@@ -43,7 +43,7 @@ title = "०५ सङ्कीर्तनम्"
 </details>
 
 
-<div class="js_include" url="/rAmAnujIyam/kriyA/vAtsya-varada-paramArtha-shloka-dvayam.md"  newLevelForH1="5" includeTitle="false"> </div>  
+<div class="js_include" detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/rAmAnujIyam/kriyA/venkaTa-nAtha-shAkhA/vAtsya-varada-paramArtha-shloka-dvayam/"  newLevelForH1="5" includeTitle="false"> </div>  
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>

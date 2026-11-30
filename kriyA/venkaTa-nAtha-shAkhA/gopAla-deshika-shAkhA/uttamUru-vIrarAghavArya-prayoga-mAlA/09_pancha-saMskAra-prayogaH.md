@@ -5,15 +5,7 @@ title = "पञ्चसंस्कारप्रयोगः"
 पञ्चसंस्कारप्रयोगः
 
 ## सदोऽनुज्ञा
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/3/2/04_sphyAdyupasthAnamantrAH_vidhishcha/namas_sadase.md">
-<details><summary>सर्वा अवतारिकाः</summary>
-
-<details><summary>मूलम् (संयुक्तम्)</summary>
-
-नम॒स्सद॑से॒ नम॒स्सद॑स॒स्पत॑ये॒ नम॒स्सखी॑नाम्पुरो॒गाणा॒ञ्चक्षु॑षे॒ नमो॑ दि॒वे नमᳶ॑ पृथि॒व्यै
-</details>
-</details>
-
+<div class="js_include" includetitle="false" newlevelforh1="5" detailsPattern="^विश्वास-प्रस्तुतिः.*" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/3/2/04_sphyAdyupasthAnamantrAH_vidhishcha/namas_sadase.md">
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न᳓मस् स᳓दसे॥  
@@ -21,33 +13,6 @@ title = "पञ्चसंस्कारप्रयोगः"
 न᳓मस् स᳓खीनाम् पुरोगा᳓णाञ् च᳓क्षुषे॥    
 न᳓मो दिवे᳓॥   
 न᳓मᳶ पृथिव्यै᳓॥
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Keith</summary>
-
-Homage to the Sadas, homage to the lord of the Sadas, homage to the eye of the friends who go before, homage to sky, homage to earth.
-</details>
-
-<details><summary>मूलम्</summary>
-
-नम॒स्सद॑से  
-नम॒स्सद॑स॒स्पत॑ये    
-नम॒स्सखी॑नाम्पुरो॒गाणा॒ञ्चक्षु॑षे    
-नमो॑ दि॒वे   
-नमᳶ॑ पृथि॒व्यै
-</details>
-
-<details><summary>पद-पाठः</summary>
-
-नमः॑ । सद॑से । नमः॑ । सद॑सः । पत॑ये । नमः॑ । सखी॑नाम् । पु॒रो॒गाणा॒मिति॑ पुरः-गाना॑म् । चक्षु॑षे । नमः॑ । दि॒वे । नमः॑ । पृ॒थि॒व्यै ।
-</details>
-
-<details><summary>भट्टभास्कर-टीका</summary>
-
-'ऐन्द्रं हि देवतया सदः' इति इन्द्रः सदसस्पतिः पालयिता तस्मै नमः । 'षष्ठयाः पतिपुत्र' इति सत्वम् । सखीनां समानख्यानानामृत्विजां पुरोगाणामग्रतो गन्तृणां प्रधानानां सर्वेषामपि चक्षुषे चक्षुसथानीयाय दर्शनहेतवे सवित्रे च नमः । गतमन्यत् ॥
-</details>
 </details>
 </div>
 
@@ -68,8 +33,7 @@ Homage to the Sadas, homage to the lord of the Sadas, homage to the eye of the f
 
 इति संकल्प्य,
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/devaH/AryaH/hindukaH/viShNuH/padyam/shuklAmbara-dharaM.md">
-
+<div class="js_include" includetitle="false" newlevelforh1="6" detailsPattern="^विश्वास-प्रस्तुतिः.*" unfilled url="/devaH/AryaH/hindukaH/viShNuH/padyam/shuklAmbara-dharaM.md">
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 शुक्लाम्बरधरं विष्णुं  
@@ -77,19 +41,9 @@ Homage to the Sadas, homage to the lord of the Sadas, homage to the eye of the f
 प्रसन्नवदनं द्यायेत्  
 सर्वविघ्नोपशान्तये ॥
 </details>
-
-<details><summary>मूलम्</summary>
-
-शुक्लाम्बरधरं विष्णुं  
-शशिवर्णं चतुर्भजम् ।  
-प्रसन्नवदनं द्यायेत्  
-सर्वविघ्नोपशान्तये ॥
-</details>
-
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/devaH/AryaH/hindukaH/viShvaksenaH/padyam/yasya_dvirada-vaktrAdyAH.md">
-
+<div class="js_include" includetitle="false" newlevelforh1="6" detailsPattern="^विश्वास-प्रस्तुतिः.*" unfilled url="/devaH/AryaH/hindukaH/viShvaksenaH/padyam/yasya_dvirada-vaktrAdyAH.md">
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यस्य द्वि-रद-वक्त्राद्याः  
@@ -97,15 +51,6 @@ Homage to the Sadas, homage to the lord of the Sadas, homage to the eye of the f
 विघ्नं निघ्नन्ति सततं  
 विष्वक्सेनं तमाश्रये ॥
 </details>
-
-<details><summary>मूलम्</summary>
-
-यस्य द्विरदवक्त्राद्याः  
-पारिषद्याः परश्शतम् ।  
-विघ्नं निघ्नन्ति सततं  
-विष्वक्सेनं तमाश्रये ॥
-</details>
-
 </div>
 
 > विष्वक्सेनं सूत्रवती-समेतं सपरिवारं ध्यायामि,  
@@ -1201,8 +1146,7 @@ Homage to the Sadas, homage to the lord of the Sadas, homage to the eye of the f
 पुण्ड्रेषु केशवादीन् आवाहयेत् ॥  
 +++(ॐ केशवाय नमः। ओं माधवाय नमः … इत्यादि १२।)+++
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/AgamaH_vaiShNavaH/prakIrNa-mantrAdi/padyam/chatush-chakram/">
-
+<div class="js_include" includetitle="false" newlevelforh1="6" detailsPattern="^विश्वास-प्रस्तुतिः.*" unfilled url="/AgamaH_vaiShNavaH/prakIrNa-mantrAdi/padyam/chatush-chakram/">
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 _चतुश्-चक्रं_ नमस्यामि  
@@ -1210,12 +1154,6 @@ _चतुश्-चक्रं_ नमस्यामि
 
 **नारायणं** घन-शयामं  
 _चतुश्-शङ्खं_ नमाम्य् अहम् ॥
-</details>
-
-<details><summary>मूलम्</summary>
-
-चतुश्चक्रं नमस्यामि केशवं कनकप्रभम् ।  
-नारायणं घनश्यामं चतुःशङ्खं नमाम्यहम् ॥ १॥
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1227,12 +1165,6 @@ _चतुश्-शङ्खं_ नमाम्य् अहम् ॥
 **गोविन्दम्** अभिसंश्रये ॥
 </details>
 
-<details><summary>मूलम्</summary>
-
-माधवं मणिभङ्गामं चिन्तयामि चतुर्गदम् ।  
-चन्द्रभासं चतुः शार्ङ्गं गोविन्दमपि संश्रये ॥ २॥
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 **विष्णुं** _चतुर्-हलं_ वन्दे  
@@ -1240,12 +1172,6 @@ _चतुश्-शङ्खं_ नमाम्य् अहम् ॥
 
 _चतुर्-मुसलम्_ अब्जाभं  
 संश्रये **मधु-सूदनम्** ॥
-</details>
-
-<details><summary>मूलम्</summary>
-
-विष्णुं चतुर्हलं वन्दे पद्मकिञ्जल्कसन्निभम् ।  
-चतुर्मुसलमब्जाभं संश्रये मधुसूदनम् ॥ ३॥
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1257,12 +1183,6 @@ _चतुर्-मुसलम्_ अब्जाभं
 _चतुर्-वज्रं_ विभावये॥
 </details>
 
-<details><summary>मूलम्</summary>
-
-अग्निवर्णं चतुःखड्गं भावयामि त्रिविक्रमम् ।  
-वामनं बालसूर्याभं चतुर्वज्रं विभावये ॥ ४॥
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 **श्रीधरं** पुण्डरीकाभं  
@@ -1270,12 +1190,6 @@ _चतुःपट्टं_ समाश्रये ।
 
 _चतुर्-मुद्गरम्_ अभ्येमि  
 **हृषीकेशं** तडित्-प्रभम्॥
-</details>
-
-<details><summary>मूलम्</summary>
-
-श्रीधरं पुण्डरीकाभं चतुःपट्टसमाश्रये ।  
-चतुर्मुद्गरमभ्येमि हृषीकेशं तटित्प्रभम् ॥ ५॥
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1287,32 +1201,11 @@ _पञ्चायुधं_ **पद्म-नाभं**
 इन्द्र-गोप-निभं भजे ।
 </details>
 
-<details><summary>मूलम्</summary>
-
-पञ्चायुधं पद्मनाभं प्रणमाम्यर्करोचिषम् ।  
-दामोदरं चतुःपाशं इन्द्रगोपनिभं भजे ॥ ६॥
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वासुदेवम् उपासेऽहं  
 पूर्णेन्द्व्-अयुत-सन्निभम् ।।
 </details>
-
-<details><summary>मूलम्</summary>
-
-वासुदेवम् उपासेऽहं  
-पूर्णेन्द्व्-अयुत-सन्निभम् ।।
-</details>
-
-<details><summary>श्रीनामानि</summary>
-
-श्रीदेवी, अमृतोद्भवा, कमला, चन्द्रसोदरी, वरारोहा,  
-हरिवल्लभा, विष्णुपत्नी, वैष्णवी, शार्ङ्गिणी, देवदेविका,  
-महालक्ष्मीः, सुरसुन्दरी, सर्वाभिष्टप्रदायिनी इति देव्यः  
-केशवादीनां सवासुदेवानाम् ।
-</details>
-
 </div>  
 
 इति च वाचयेत् ।

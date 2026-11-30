@@ -48,20 +48,13 @@ title = "१० स्नानम्"
 इति ।
 </details>
 
-<div class="js_include" url="/rAmAnujIyam/prakIrNa-mantrAdi/padyam/svasheSha-bhUtena.md"  newLevelForH1="5" includeTitle="false"> 
-
+<div class="js_include" detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/rAmAnujIyam/prakIrNa-mantrAdi/padyam/svasheSha-bhUtena.md" newLevelForH1="5" includeTitle="false">
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स्वशेषभूतेन मया  
 स्वीयैस् सर्व-परिच्छेदैः ।  
 **विधातुं** प्रीतमात्मानं  
 देवः **प्रक्रमते** स्वयम् ॥ (१२)
-</details>
-
-<details><summary>मूलम्</summary>
-
-स्वशेषभूतेन मया स्वीयैस्सर्वपरिच्छेदैः ।  
-विधातुं प्रीतमात्मानं देवः प्रक्रमते स्वयम् ॥ (१२)
 </details>
 </div>  
 
@@ -141,7 +134,7 @@ title = "१० स्नानम्"
 अन्तिम-भागेन पाणिभ्यां मूलमन्त्रेण स्वगात्रम् **अनुलिप्य**  
 जलं **प्रविश्य** कल्पितपीठे 
 
-<div class="js_include" url="/devaH/AryaH/hindukaH/jalam/padyam/AvAhayAmi"  newLevelForH1="5" includeTitle="false"> </div>
+<div class="js_include" detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/devaH/AryaH/hindukaH/jalam/padyam/AvAhayAmi" newLevelForH1="5" includeTitle="false"> </div>
 
 
 उदकाञ्जलिम् **आदाय**  
