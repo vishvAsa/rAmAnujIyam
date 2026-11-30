@@ -33,7 +33,7 @@ title = "१४ पुण्ड्रधारणम्"
 
 <div class="js_include" url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/01/154/01_viShNornu_kaM.md"  newLevelForH1="5" includeTitle="false"> </div>  
 
-<div class="js_include" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/154/01_viShNornu_kaM.md"  newLevelForH1="5" includeTitle="false"> </div>  
+  
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -48,7 +48,7 @@ title = "१४ पुण्ड्रधारणम्"
 </details>
 
 
-<div class="js_include" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/1/2_somayAgArambhaH/13_havirdhAna-maNDapa-nirmANam/viShNo_rarATam.md"  newLevelForH1="5" includeTitle="false"> </div>
+<div class="js_include" detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/yajuH/sarva-prastutiH/1/2_somayAgArambhaH/13_havirdhAna-maNDapa-nirmANam/viShNo_rarATam.md" newLevelForH1="5" includeTitle="false"> </div>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -786,7 +786,7 @@ _मात्र_-पदेन पूर्वोदाहृत-वचनाव
 </details>
 
 
-<div class="js_include" url="/AgamaH_vaiShNavaH/prakIrNa-mantrAdi/padyam/chatush-chakram/"  newLevelForH1="5" includeTitle="false"> </div>  
+<div class="js_include" detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/AgamaH_vaiShNavaH/prakIrNa-mantrAdi/padyam/chatush-chakram/" newLevelForH1="5" includeTitle="false"> </div>  
 
 
 [[77]]

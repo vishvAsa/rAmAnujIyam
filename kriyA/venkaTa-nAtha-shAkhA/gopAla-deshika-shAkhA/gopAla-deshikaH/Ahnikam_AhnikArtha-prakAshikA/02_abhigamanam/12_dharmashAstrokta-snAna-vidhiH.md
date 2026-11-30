@@ -62,7 +62,7 @@ title = "१२ धर्मशास्त्रोक्त-स्नान-�
 </details>
 
 
-<div class="js_include" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/06_mahA-nArAyaNopaniShat/01_07_hiraNya-shRngam"  newLevelForH1="5" includeTitle="false"> </div>  
+<div class="js_include" detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/06_mahA-nArAyaNopaniShat/01_07_hiraNya-shRngam" newLevelForH1="5" includeTitle="false"> </div>  
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -76,7 +76,7 @@ title = "१२ धर्मशास्त्रोक्त-स्नान-�
 </details>
 
 
-<div class="js_include" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/yajuH/sarva-prastutiH/06_mahA-nArAyaNopaniShat/01_08_sumitrA/sumitrA.md"  newLevelForH1="5" includeTitle="false"> </div>  
+<div class="js_include" detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/yajuH/sarva-prastutiH/06_mahA-nArAyaNopaniShat/01_08_sumitrA/sumitrA.md" newLevelForH1="5" includeTitle="false"> </div>  
 
 
 ______________
@@ -126,7 +126,7 @@ ______________
 
 [[60]]
 
-<div class="js_include" url="/devaH/AryaH/hindukaH/jalam/padyam/AvAhayAmi"  newLevelForH1="5" includeTitle="false"> </div>  
+<div class="js_include" detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/devaH/AryaH/hindukaH/jalam/padyam/AvAhayAmi" newLevelForH1="5" includeTitle="false"> </div>  
 
 
 
@@ -246,7 +246,7 @@ ______________
 इति तिसृभिः,
 </details>
 
-<div class="js_include" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/5/6/01_kumbheShTakA__01-04_hiraNyavarNAsh_shuchayaH/"  newLevelForH1="5" includeTitle="false"> </div> 
+<div class="js_include" detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/5/6/01_kumbheShTakA__01-04_hiraNyavarNAsh_shuchayaH/" newLevelForH1="5" includeTitle="false"> </div> 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -298,9 +298,9 @@ ______________
 [[62]]
 </details>
 
-<div class="js_include" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/06_mahA-nArAyaNopaniShat/01_09_yat_pRthivyAm"  newLevelForH1="5" includeTitle="false"> </div>  
+<div class="js_include" detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/06_mahA-nArAyaNopaniShat/01_09_yat_pRthivyAm" newLevelForH1="5" includeTitle="false"> </div>  
 
-<div class="js_include" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/06_mahA-nArAyaNopaniShat/01_10_ArdraM_jvalati/"  newLevelForH1="5" includeTitle="false"> </div>  
+<div class="js_include" detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/06_mahA-nArAyaNopaniShat/01_10_ArdraM_jvalati/" newLevelForH1="5" includeTitle="false"> </div>  
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 

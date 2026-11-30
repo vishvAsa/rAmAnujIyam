@@ -550,7 +550,7 @@ title = "०१ अभिगमनम्"
 > नाम्नां सङ्कीर्तनं कुर्यात्  
 > षोडशानां प्रयत्नतः ॥  
 
-<div class="js_include" url="/AgamaH_vaiShNavaH/pAncharAtrAgamaH/parameshvara-saMhitA/aMshaH/002_OM_namo_vAsudevAya/"  newLevelForH1="5" includeTitle="false"> </div>  
+<div class="js_include" detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/AgamaH_vaiShNavaH/pAncharAtrAgamaH/parameshvara-saMhitA/aMshaH/002_OM_namo_vAsudevAya/" newLevelForH1="5" includeTitle="false"> </div>  
 
 > यथास्थित-क्रमेणैव भेदांस् त्व् एतान्[^51] हरेर् विभोः ।  
 > नमस्कुर्यात् प्रभाते तु योगान्ते तु दिनक्षये ॥  

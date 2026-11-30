@@ -14,11 +14,11 @@ title = "वेदान्त-देशिक-दिनचर्या"
 
 </details>
 
-<div class="js_include" url="/rAmAnujIyam/vyakti-shlokAdi/venkaTanAthaH/shrImAn_venkaTanAthAryaH.md" newLevelForH1="5" includeTitle="false"> </div>
+<div class="js_include" detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/rAmAnujIyam/vyakti-shlokAdi/venkaTanAthaH/shrImAn_venkaTanAthAryaH.md" newLevelForH1="5" includeTitle="false"> </div>
 
 
 
-<div class="js_include" url="/rAmAnujIyam/vyakti-shlokAdi/kumAra-varadaH/shrImal-laxmaNa-yogIndra.md" newLevelForH1="5" includeTitle="false"> </div>
+<div class="js_include" detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/rAmAnujIyam/vyakti-shlokAdi/kumAra-varadaH/shrImal-laxmaNa-yogIndra.md" newLevelForH1="5" includeTitle="false"> </div>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -688,9 +688,12 @@ This is the phala Sruti Slokam of this SrI sUkti.
 इति श्रीमद्वेदान्तदेशिक दिनचर्या समाप्ता ॥
 
 
-<div class="js_include" url="/rAmAnujIyam/vyakti-shlokAdi/venkaTanAthaH/kavitArkika-siMhAya.md" newLevelForH1="5" includeTitle="false">
+<div class="js_include" detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/rAmAnujIyam/vyakti-shlokAdi/venkaTanAthaH/kavitArkika-siMhAya.md" newLevelForH1="5" includeTitle="false">
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-
-कवितार्किकसिंहाय कल्याणगुणशालिने ।  
-श्रीमते वेङ्कटेशाय वेदान्तगुरवे नमः ॥
- </div>
+कवि-तार्किक-सिंहाय  
+कल्याण-गुण-शालिने ।  
+श्रीमते वेङ्कटेशाय  
+वेदान्त-गुरवे नमः ॥
+</details>
+</div>

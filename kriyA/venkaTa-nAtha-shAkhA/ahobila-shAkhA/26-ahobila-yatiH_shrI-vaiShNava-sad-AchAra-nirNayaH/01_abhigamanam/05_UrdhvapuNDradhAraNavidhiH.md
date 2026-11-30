@@ -507,12 +507,14 @@ title = "०५ ऊर्ध्वपुण्ड्रधारणविधि�
 
 [[P179]]
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled="" url="/rAmAnujIyam/vyakti-shlokAdi/asmad-deshikam_gurUn.md">
+<div class="js_include" includetitle="false" newlevelforh1="5" detailsPattern="^विश्वास-प्रस्तुतिः.*" unfilled="" url="/rAmAnujIyam/vyakti-shlokAdi/asmad-deshikam_gurUn.md">
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अस्मद्-देशिकम् अस्मदीय-परमाचार्यान् अशेषान् गुरून्  
-श्रीमल्-लक्ष्मण-योगि-पुङ्गव-महापूर्णौ, मुनिं यामुनम् ।  
-रामं पद्म-विलोचनं मुनि-वरं, नाथं शठ-द्वेषिणं  
-सेन-ईशं श्रियम् इन्दिरा-सहचरं नारायणं संश्रये ॥
+अस्मद्-देशिकम् अस्मदीयपरमाचार्यान् अशेषान् गुरून्  
+श्रीमल्-लक्ष्मण-योगि-पुङ्गव--महापूर्णौ, मुनिं यामुनम् ।  
+रामं, पद्म-विलोचनं, मुनिवरं नाथं, शठद्वेषिणं,  
+सेनेशं, श्रियम्, इन्दिरा-सहचरं नारायणं संश्रये ॥
+</details>
 </div>
 
 > "रामं यामुन-पूर्ण-मिश्र-यतिराड्-गोविन्द-भट्टारकान् ।  

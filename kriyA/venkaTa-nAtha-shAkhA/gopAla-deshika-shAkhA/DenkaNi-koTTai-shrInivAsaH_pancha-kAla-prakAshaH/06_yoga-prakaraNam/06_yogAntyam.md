@@ -87,9 +87,9 @@ title = "०६ योगान्त्यम्"
 [[2]]
 
 
-<div class="js_include" url="/rAmAnujIyam/kriyA/rAmAnujaH/sharaNAgati-gadyam/sarva-prastutiH/04_akhila-heya-pratyanIka__nArAyaNa/"  newLevelForH1="5" includeTitle="false"> </div>  
+<div class="js_include" detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/rAmAnujIyam/kriyA/rAmAnujaH/sharaNAgati-gadyam/sarva-prastutiH/04_akhila-heya-pratyanIka__nArAyaNa/" newLevelForH1="5" includeTitle="false"> </div>  
 
-<div class="js_include" url="/rAmAnujIyam/prakIrNa-mantrAdi/gadyam/AnukUlya-sankalpAdi/aNuparimANa/"  newLevelForH1="5" includeTitle="false"> </div>  
+<div class="js_include" detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/rAmAnujIyam/prakIrNa-mantrAdi/gadyam/AnukUlya-sankalpAdi/aNuparimANa/" newLevelForH1="5" includeTitle="false"> </div>  
 
 
 [[3]]

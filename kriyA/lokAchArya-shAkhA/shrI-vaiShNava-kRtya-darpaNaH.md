@@ -1535,12 +1535,14 @@ I
 श्वसुरममरवंद्यं रंगनाथस्य साक्षात् । 
 द्विजकुलतिलकं तं विष्णुचित्तं नमामि ॥१० ॥ 
 
-<div class="js_include" url="/rAmAnujIyam/vyakti-shlokAdi/asmad-deshikam_gurUn.md" unfilled newLevelForH1="5" includeTitle="false">   
+<div class="js_include" detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/rAmAnujIyam/vyakti-shlokAdi/asmad-deshikam_gurUn.md" unfilled newLevelForH1="5" includeTitle="false">
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अस्मद्-देशिकम् अस्मदीयपरमाचार्यान् अशेषान् गुरून्  
 श्रीमल्-लक्ष्मण-योगि-पुङ्गव--महापूर्णौ, मुनिं यामुनम् ।  
-रामं पद्मविलोचनं मुनिवरं, नाथं शठद्वेषिणं  
-सेनेशं श्रियम् इन्दिरा-सहचरं नारायणं संश्रये ॥
+रामं, पद्म-विलोचनं, मुनिवरं नाथं, शठद्वेषिणं,  
+सेनेशं, श्रियम्, इन्दिरा-सहचरं नारायणं संश्रये ॥
+</details>
 </div>
 
 मन्दाकिनी सलिलसिक्तपदारविन्दम्, 

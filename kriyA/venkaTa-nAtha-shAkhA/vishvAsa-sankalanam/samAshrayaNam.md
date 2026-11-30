@@ -55,7 +55,7 @@ Met (\~2024) देशिकाचार्यदीक्षित, a vAdyAr, (
 ### उपसर्पणम्
 ANDavan Ashrama makes you recite:
 
-<div class="js_include" url="/purANam_vaiShNavam/mahAbhAratam/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/02_sAnkhya-yogaH_sarva-/07_kArpaNyadoShopaha.md"  newLevelForH1="5" includeTitle="false"> </div>  
+<div class="js_include" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/02_sAnkhya-yogaH_sarva-/07_kArpaNyadoShopaha.md"  newLevelForH1="5" includeTitle="false"> </div>  
 
 ### पूर्वाङ्गानि
 #### पङ्क्त्य्-उपदेशः

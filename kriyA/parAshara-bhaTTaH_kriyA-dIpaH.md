@@ -172,20 +172,13 @@ title = "पराशरभट्टः - क्रिया-दीपः"
 प्राणायामत्रयं कुर्यात् सन्निधावासने स्थितः ॥ (११)
 </details>
 
-<div class="js_include" url="/rAmAnujIyam/prakIrNa-mantrAdi/padyam/svasheSha-bhUtena.md"  newLevelForH1="5" includeTitle="false"> 
-
+<div class="js_include" detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/rAmAnujIyam/prakIrNa-mantrAdi/padyam/svasheSha-bhUtena.md" newLevelForH1="5" includeTitle="false">
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स्वशेषभूतेन मया  
 स्वीयैस् सर्व-परिच्छेदैः ।  
 **विधातुं** प्रीतमात्मानं  
 देवः **प्रक्रमते** स्वयम् ॥ (१२)
-</details>
-
-<details><summary>मूलम्</summary>
-
-स्वशेषभूतेन मया स्वीयैस्सर्वपरिच्छेदैः ।  
-विधातुं प्रीतमात्मानं देवः प्रक्रमते स्वयम् ॥ (१२)
 </details>
 </div>  
 
