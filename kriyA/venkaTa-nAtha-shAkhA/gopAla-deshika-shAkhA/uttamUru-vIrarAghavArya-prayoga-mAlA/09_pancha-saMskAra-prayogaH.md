@@ -237,7 +237,7 @@ title = "पञ्चसंस्कारप्रयोगः"
 
 > ६. कृणुष्व पाज॒ः  ...
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/04/004_kRNuShva_pAjaH/">
+<div class="js_include" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/04/004_kRNuShva_pAjaH/">
 <details><summary>विस्तारः (द्रष्टुं नोद्यम्)</summary>
 
 **परिचयः**
@@ -247,9 +247,9 @@ title = "पञ्चसंस्कारप्रयोगः"
 </details>
 
 
-###### आह्वानम्
-<div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/04/004/01_kRNuShva_pAjaH.md">
-<details open><summary><h2>०१ कृणुष्व पाजः ...{Loading}...</h2></summary>
+**आह्वानम्**
+<div class="js_include" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/04/004/01_kRNuShva_pAjaH.md">
+<details open><summary>०१ कृणुष्व पाजः ...{Loading}...</summary>
 
 **कृणुष्व᳓** पा᳓जः +++(=तेजः)+++ प्र᳓सितिन् +++(=जालं)+++ न᳓ पृथ्वीं᳓  
 **याहि᳓** रा᳓जेवा᳓मवाँ +++(=सहवान्)+++ इ᳓भेन+++(=यूथेन)+++ ।  
@@ -259,9 +259,9 @@ title = "पञ्चसंस्कारप्रयोगः"
 </details>
 </div>
 
-###### युद्धप्रार्थना
-<div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/04/004/02_tava_bhramAsa.md">
-<details open><summary><h2>०२ तव भ्रमास ...{Loading}...</h2></summary>
+**युद्धप्रार्थना**
+<div class="js_include" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/04/004/02_tava_bhramAsa.md">
+<details open><summary>०२ तव भ्रमास ...{Loading}...</summary>
 
 त᳓व भ्रमा᳓स आशुया᳓ **पतन्त्य्** अ᳓नु  
 **स्पृश धृषता᳓ +++(=अभिभवता)+++ शो᳓शुचानः** ।  
@@ -270,8 +270,8 @@ title = "पञ्चसंस्कारप्रयोगः"
 
 </details>
 </div>
-<div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/04/004/03_prati_spasho.md">
-<details open><summary><h2>०३ प्रति स्पशो ...{Loading}...</h2></summary>
+<div class="js_include" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/04/004/03_prati_spasho.md">
+<details open><summary>०३ प्रति स्पशो ...{Loading}...</summary>
 
 प्र᳓ति स्प᳓शो **वि᳓ सृज** तू᳓र्णितमो  
 **भ᳓वा पायु᳓र्** विशो᳓ अस्या᳓ **अ᳓-दब्धः** ।  
@@ -280,8 +280,8 @@ title = "पञ्चसंस्कारप्रयोगः"
 
 </details>
 </div>
-<div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/04/004/04_udagne_tiShTha.md">
-<details open><summary><h2>०४ उदग्ने तिष्ठ ...{Loading}...</h2></summary>
+<div class="js_include" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/04/004/04_udagne_tiShTha.md">
+<details open><summary>०४ उदग्ने तिष्ठ ...{Loading}...</summary>
 
 **उ᳓द्** अग्ने **तिष्ठ** प्र᳓त्या᳓ऽऽतनुष्व  
 **न्य्** अ᳙मि᳓त्राँ **ओषतात्** +++(=प्रदह)+++ तिग्म-हेते ।  
@@ -290,8 +290,8 @@ title = "पञ्चसंस्कारप्रयोगः"
 
 </details>
 </div>
-<div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/04/004/05_Urdhvo_bhava.md">
-<details open><summary><h2>०५ ऊर्ध्वो भव ...{Loading}...</h2></summary>
+<div class="js_include" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/04/004/05_Urdhvo_bhava.md">
+<details open><summary>०५ ऊर्ध्वो भव ...{Loading}...</summary>
 
 **ऊर्ध्वो᳓** भव प्र᳓ति **विध्या᳓**-  
 +ध्य् अस्म᳓द् **आवि᳓ष् कृणुष्व** दै᳓व्यान्य् अग्ने ।  
@@ -301,9 +301,9 @@ title = "पञ्चसंस्कारप्रयोगः"
 </details>
 </div>
 
-###### उपासकसौभाग्यम्
-<div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/04/004/06_sa_te.md">
-<details open><summary><h2>०६ स ते ...{Loading}...</h2></summary>
+**उपासकसौभाग्यम्**
+<div class="js_include" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/04/004/06_sa_te.md">
+<details open><summary>०६ स ते ...{Loading}...</summary>
 
 स᳓ ते **जानाति** सु-मतिं᳓ यविष्ठ  
 य᳓ **ई᳓वते**+++(=गमनशीलाय)+++ ब्र᳓ह्मणे +++(=पुष्टाय)+++ **गातु᳓म् ऐ᳓रत्** +++(=प्रेरयति)+++ ।  
@@ -312,8 +312,8 @@ title = "पञ्चसंस्कारप्रयोगः"
 
 </details>
 </div>
-<div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/04/004/07_sedagne_astu.md">
-<details open><summary><h2>०७ सेदग्ने अस्तु ...{Loading}...</h2></summary>
+<div class="js_include" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/04/004/07_sedagne_astu.md">
+<details open><summary>०७ सेदग्ने अस्तु ...{Loading}...</summary>
 
 से᳓द्+++(=स+इत्)+++ अग्ने **अस्तु** सुभ᳓गस् सुदा᳓नुर्  
 य᳓स् त्वा नि᳓त्येन हवि᳓षा य᳓ उक्थैः᳓ ।  
@@ -323,9 +323,9 @@ title = "पञ्चसंस्कारप्रयोगः"
 </details>
 </div>
 
-###### प्रतिज्ञा
-<div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/04/004/08_archAmi_te.md">
-<details open><summary><h2>०८ अर्चामि ते ...{Loading}...</h2></summary>
+**प्रतिज्ञा**
+<div class="js_include" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/04/004/08_archAmi_te.md">
+<details open><summary>०८ अर्चामि ते ...{Loading}...</summary>
 
 **अ᳓र्चामि** ते सु-मतिं᳓, **घो᳓ष्य्** +++(=घोषवती)+++ अर्वा᳓क्+++(=पुरतः)+++  
 स᳓म्+ ते वावा᳓ता+++(=पुनः पुनः)+++ **जरताम्** +++(=स्तौतु)+++ इयं᳓ गीः᳓ ।  
@@ -334,8 +334,8 @@ title = "पञ्चसंस्कारप्रयोगः"
 
 </details>
 </div>
-<div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/04/004/09_iha_tvA.md">
-<details open><summary><h2>०९ इह त्वा ...{Loading}...</h2></summary>
+<div class="js_include" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/04/004/09_iha_tvA.md">
+<details open><summary>०९ इह त्वा ...{Loading}...</summary>
 
 इह᳓ त्वा भू᳓र्य् **आ᳓ चरेद्** उ᳓प +++(आ)+++त्म᳓न्  
 दो᳓षावस्तर् +++(=रात्रावहः)+++ **दीदिवाँ᳓सम्**+++(=दीप्यमानं)+++ अ᳓नु द्यू᳓न्+++(=अन्वहम्)+++ ।  
@@ -344,8 +344,8 @@ title = "पञ्चसंस्कारप्रयोगः"
 
 </details>
 </div>
-<div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/04/004/10_yastvA_svashvaH.md">
-<details open><summary><h2>१० यस्त्वा स्वश्वः ...{Loading}...</h2></summary>
+<div class="js_include" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/04/004/10_yastvA_svashvaH.md">
+<details open><summary>१० यस्त्वा स्वश्वः ...{Loading}...</summary>
 
 य᳓स् त्वा स्व्-अ᳓श्वस् सु-हिरण्यो᳓ अग्न  
 **उपया᳓ति** व᳓सुमता र᳓थेन ।  
@@ -354,8 +354,8 @@ title = "पञ्चसंस्कारप्रयोगः"
 
 </details>
 </div>
-<div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/04/004/11_maho_rujAmi.md">
-<details open><summary><h2>११ महो रुजामि ...{Loading}...</h2></summary>
+<div class="js_include" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/04/004/11_maho_rujAmi.md">
+<details open><summary>११ महो रुजामि ...{Loading}...</summary>
 
 महो᳓ +++(=महद्राक्षसान्)+++ **रुजामि** +++(=भनज्मि)+++ बन्धु᳓ता+++(\~बन्धुतया)+++  
 व᳓चोभिस् त᳓न् मा पितु᳓र् गो᳓तमाद् **अ᳓न्वियाय** ।  
@@ -365,9 +365,9 @@ title = "पञ्चसंस्कारप्रयोगः"
 </details>
 </div>
 
-###### किरणकीर्तिः
-<div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/04/004/12_asvapnajastaraNayaH_sushevA.md">
-<details open><summary><h2>१२ अस्वप्नजस्तरणयः सुशेवा ...{Loading}...</h2></summary>
+**किरणकीर्तिः**
+<div class="js_include" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/04/004/12_asvapnajastaraNayaH_sushevA.md">
+<details open><summary>१२ अस्वप्नजस्तरणयः सुशेवा ...{Loading}...</summary>
 
 अ᳓-स्वप्न-जस् तर᳓णयस् सु-शे᳓वा +++(=सुमुखाः)+++  
 अ᳓-तन्द्रासो ऽवृका᳓+++(=अहिंसका)+++ अ᳓-श्रमिष्ठाः ।  
@@ -376,8 +376,8 @@ title = "पञ्चसंस्कारप्रयोगः"
 
 </details>
 </div>
-<div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/04/004/13_ye_pAyavo.md">
-<details open><summary><h2>१३ ये पायवो ...{Loading}...</h2></summary>
+<div class="js_include" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/04/004/13_ye_pAyavo.md">
+<details open><summary>१३ ये पायवो ...{Loading}...</summary>
 
 +++(उतथ्यभार्या ममता। तस्याम् बृहस्पतिर् रेतः स्थापयितुम् अयतत। तत्र वर्तमानं रेतोऽन्तरम् आक्षिपत्। बृहस्पतिर् अशपत् तम् दीर्घतमा भवेति। सोऽ अग्नेर् अलभत चक्षुः।)+++
 
@@ -389,9 +389,9 @@ title = "पञ्चसंस्कारप्रयोगः"
 </details>
 </div>
 
-###### प्रतिज्ञानुवर्तनम्
-<div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/04/004/14_tvayA_vayaM.md">
-<details open><summary><h2>१४ त्वया वयं ...{Loading}...</h2></summary>
+**प्रतिज्ञानुवर्तनम्**
+<div class="js_include" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/04/004/14_tvayA_vayaM.md">
+<details open><summary>१४ त्वया वयं ...{Loading}...</summary>
 
 त्व᳓या वयँ᳓ सधन्य᳓स् **त्वो᳓तास्** +++(त्वया +अविताः=रक्षिताः)+++  
 त᳓व **प्र᳓णीत्या ऽश्याम** वा᳓जा᳓न् +++(=अन्नानि)+++ ।  
@@ -400,8 +400,8 @@ title = "पञ्चसंस्कारप्रयोगः"
 
 </details>
 </div>
-<div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/04/004/15_ayA_te.md">
-<details open><summary><h2>१५ अया ते ...{Loading}...</h2></summary>
+<div class="js_include" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/04/004/15_ayA_te.md">
+<details open><summary>१५ अया ते ...{Loading}...</summary>
 
 अया᳓ +++(=अनया)+++ ते अग्ने समि᳓धा **विधेम**  
 प्र᳓ति स्तो᳓मँ शस्य᳓मानं **गृभाय** +++(=गृहाण)+++ ।  
@@ -410,8 +410,8 @@ title = "पञ्चसंस्कारप्रयोगः"
 
 </details>
 </div>
-<div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/087/01_raxohaNaM_vAjinamA.md">
-<details open><summary><h2>०१ रक्षोहणं वाजिनमा ...{Loading}...</h2></summary>
+<div class="js_include" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/087/01_raxohaNaM_vAjinamA.md">
+<details open><summary>०१ रक्षोहणं वाजिनमा ...{Loading}...</summary>
 
 रक्षोह᳓णं वाजि᳓नम् +++(=अन्नवन्तम्)+++ आ᳓ऽऽजिघर्मि +++(=दीपयामि)+++  
 मित्रं᳓ प्र᳓थिष्ठम् +++(=विस्तीर्णतमम्)+++ उ᳓पयामि श᳓र्म ।  
@@ -421,9 +421,9 @@ title = "पञ्चसंस्कारप्रयोगः"
 </details>
 </div>
 
-###### रक्षोहाग्निध्यानम्
-<div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/05/002/09_vi_jyotiShA.md">
-<details open><summary><h2>०९ वि ज्योतिषा ...{Loading}...</h2></summary>
+**रक्षोहाग्निध्यानम्**
+<div class="js_include" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/05/002/09_vi_jyotiShA.md">
+<details open><summary>०९ वि ज्योतिषा ...{Loading}...</summary>
 
 वि᳓ ज्यो᳓तिषा बृहता᳓ **भात्य्** अग्नि᳓र्  
 आवि᳓र् वि᳓श्वानि **कृणुते** महित्वा᳓ +++(=महत्तया)+++ ।  
@@ -432,8 +432,8 @@ title = "पञ्चसंस्कारप्रयोगः"
 
 </details>
 </div>
-<div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/05/002/10_uta_svAnAso.md">
-<details open><summary><h2>१० उत स्वानासो ...{Loading}...</h2></summary>
+<div class="js_include" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/05/002/10_uta_svAnAso.md">
+<details open><summary>१० उत स्वानासो ...{Loading}...</summary>
 
 उत᳓ स्वाना᳓सो +++(=सस्वनाः)+++ दिवि᳓ **षन्त्व्** अग्ने᳓स्  
 तिग्मा᳓युधा र᳓क्षसे **ह᳓न्तवा᳓** उ ।  
@@ -468,7 +468,101 @@ title = "पञ्चसंस्कारप्रयोगः"
 
 > १०. श्री सूक्तम्
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/khilam/2/06_shrI-sUktam_hiraNya-varNAm/"></div>  
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - (?:०[१-९]|१[०-५])(?:\s|$).*" url="/vedAH_Rk/AshvalAyanI/shAkala-bhedaH/adhika-mantrAH/sarva-prastutiH/05/088_shrI-sUktam_hiraNya-varNAm">
+<details open><summary>विश्वास-प्रस्तुतिः - ०१ ऋक्</summary>
+
+हि᳓रण्य-वर्णां ह᳓रिणीं सुवर्ण-रजत᳓-स्रजाम् ।  
+चन्द्रां᳓ हिरण्म᳓यीं लक्ष्मीं᳓  
+जा᳓तवेदो म᳓मा᳓ वह ॥ १ ॥
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ०२ ऋक्</summary>
+
+तां᳓ म आ᳓ वह जात-वेदो लक्ष्मी᳓म᳓नपगामिनीम् ।  
+य᳓स्यां हि᳓रण्यं विन्दे᳓यं गा᳓म᳓श्वं पु᳓रुषान् अह᳓म् ॥ २ ॥
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ०३ ऋक्</summary>
+
+अश्व-पूर्वां᳓ रथ-मध्यां᳓ हस्ति-नाद-प्रमोदि᳓नीम् ।  
+श्रि᳓यं देवी᳓म् उ᳓प ह्वये श्री᳓र् मा देवी᳓ जुषताम् ॥ ३ ॥
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ०४ ऋक्</summary>
+
+कां᳓ सोस्मितां᳓ हि᳓रण्य-प्राकाराम् आर्द्रां᳓ ज्व᳓लन्तीं तृप्तां᳓ तर्प᳓यन्तीम् ।  
+पद्मे-स्थितां᳓ प᳓द्म-वर्णां ता᳓म् इहो᳓प ह्वये श्रि᳓यम् ॥ ४ ॥
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ०५ ऋक् (1/18 व्यत्यस्त-स्वराः)</summary>
+
+चन्द्रां᳓ प्रभासां᳓ यश᳓सा ज्व᳓लन्तीं श्रि᳓यं लोके᳓ देव᳓-जुष्टाम् उदारा᳓म् ।  
+तां᳓ प᳓द्मनेमिं [[श᳓रणं|शरणं᳓]] प्र᳓ पद्ये᳓ ऽलक्ष्मीर्मे नश्यतां त्वां᳓ वृणोमि ॥ ५ ॥
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ०६ ऋक् (1/20 व्यत्यस्त-स्वराः)</summary>
+
+आ᳓दित्य-वर्णे त᳓पसो᳓ ऽधि जातो᳓ व᳓नस्प᳓तिस् त᳓व वृक्षो᳓ ऽथ बिल्वः᳓ ।  
+त᳓स्य फ᳓लानि त᳓पसा᳓ नुदन्तु माया᳓न्तरा या᳓श्च [[बाह्या᳓|बा᳓ह्या]] अ᳓लक्ष्मीः ॥ ६ ॥
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ०७ ऋक्</summary>
+
+उ᳓पैतु मां᳓ देव-सखः᳓ कीर्ति᳓श् च मणि᳓ना सह᳓ ।  
+प्रादु᳓र्-भूतो᳓ ऽस्मि [[रा᳓ष्ट्र्|रा᳓ष्ट्रे]] ऽस्मि᳓न् कीर्तिं᳓ वृद्धिं᳓ ददातु मे ॥ ७ ॥
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ०८ ऋक्</summary>
+
+क्षुत्-पिपासा-मलां᳓ ज्येष्ठा᳓म् अ᳓लक्ष्मीं नाशयाम्य् अ᳓हम् ।  
+अ᳓भूतिम् अ᳓समृद्धिं च स᳓र्वां नि᳓र् णुद मे गृ᳓हात् ॥ ८ ॥
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ०९ ऋक् (1/11 व्यत्यस्त-स्वराः)</summary>
+
+गन्ध᳓-द्वारां दुराध᳓र्षां [[नित्य᳓-पुष्टां|नि᳓त्य-पुष्टां]] करीषि᳓णीम् ।  
+ईश्व᳓रीं स᳓र्व-भूतानां ता᳓म् इहो᳓प ह्वये श्रि᳓यम् ॥ ९ ॥
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - १० ऋक्</summary>
+
+म᳓नसः का᳓ममा᳓कूतिं वाचः᳓ सत्य᳓मशीमहि ।  
+पशूनां᳓ रूप᳓म् अ᳓न्नस्य म᳓यि श्रीः᳓ श्रयतां य᳓शः ॥ १० ॥
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ११ ऋक् (1/13 व्यत्यस्त-स्वराः)</summary>
+
+कर्द᳓मेन प्रजा᳓ भूता᳓ म᳓यि सं᳓ भव [[कर्द᳓म᳓|कर्दम]] ।  
+श्रि᳓यं वासय मे गृहे᳓ मात᳓रं पद्ममालि᳓नीम् ॥ ११ ॥
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - १२ ऋक् (1/15 व्यत्यस्त-स्वराः)</summary>
+
+आ᳓पः सृजन्तु स्नि᳓ग्धानि  
+चि᳓क्लीत व᳓स मे गृहे᳓ ।  
+नि᳓ च देवीं᳓ मात᳓रं श्रि᳓यं वासय मे [[कुले᳓|कु᳓ले]] ॥ १२ ॥
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - १३ ऋक् (1/12 व्यत्यस्त-स्वराः)</summary>
+
+आर्द्रां᳓ पुष्करि᳓णीं यष्टिं᳓ सुव᳓र्णां हेम-मालि᳓नीम् ।  
+सूर्यां᳙ [[हिरण्म᳙यीं|हिरण्म᳓यीं]] लक्ष्मीं᳓  
+जा᳓तवेदो म᳓मा᳓ वह ॥ १३ ॥
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - १४ ऋक् (1/12 व्यत्यस्त-स्वराः)</summary>
+
+आर्द्रां᳓ पुष्करि᳓णीं पुष्टां᳓ पिङ्गलां᳓ पद्म-मालि᳓नीम् ।  
+चन्द्रां᳓ हिरण्म᳓यीं लक्ष्मीं᳓  
+जा᳓तवेदो म᳓मा᳓ वह ॥ १४ ॥
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - १५ ऋक्</summary>
+
+तां᳓ म आ᳓ वह जात-वेदो लक्ष्मी᳓म् अ᳓नप-गामिनीम् ।  
+य᳓स्यां हि᳓रण्यं प्र᳓भूतं गा᳓वो दास्यो᳓ ऽश्वान् विन्दे᳓यं पु᳓रुषान् अह᳓म् ॥ १५ ॥
+</details>
+</div>  
 
 28
 
@@ -834,13 +928,13 @@ title = "पञ्चसंस्कारप्रयोगः"
 
 अथ पुरुषसूक्तहोमे १८ मन्त्राः ‘पुरुषाय नारायणायेदं न मम’ इति त्यागः ।
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/090_sahasra-shIrShA">
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/090/_index.md">
+<div class="js_include" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/090_sahasra-shIrShA">
+<div class="js_include" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/090/_index.md">
 
 </div>  
 
-###### पुरुषस्वरूपम्
-<div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/090/01_sahasrashIrShA_puruShaH.md">
+**पुरुषस्वरूपम्**
+<div class="js_include" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/090/01_sahasrashIrShA_puruShaH.md">
 
 +++(बहु-देवता-सङ्ग्रहात्)+++ सह᳓स्र+++(~अनन्त)+++शीर्षा **पु᳓रुषः**।  
 सहस्राक्षः᳓ सह᳓स्रपात् ।  
@@ -850,7 +944,7 @@ title = "पञ्चसंस्कारप्रयोगः"
 
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/090/02_puruSha_evedaM.md">
+<div class="js_include" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/090/02_puruSha_evedaM.md">
 
 +++(स्व-शरीरैकदेशेन)+++ **पु᳓रुष** एवे᳓दँ᳓ **स᳓र्वम्** ।  
 य᳓द् भूतं᳓ य᳓च् च भ᳓व्यम्।   
@@ -859,7 +953,7 @@ title = "पञ्चसंस्कारप्रयोगः"
 
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/090/03_etAvAnasya_mahimAto.md">
+<div class="js_include" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/090/03_etAvAnasya_mahimAto.md">
 
 एता᳓वान् +++(ब्रह्माण्डम् इति)+++ अस्य महिमा᳓ ।  
 अ᳓तो+++(→ततोऽपि)+++ ज्या᳓याँश् च पू᳓रुषः ।   
@@ -869,8 +963,8 @@ title = "पञ्चसंस्कारप्रयोगः"
 
 </div>  
 
-###### सृष्टिः
-<div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/090/04_tripAdUrdhva_udaitpuruShaH.md">
+**सृष्टिः**
+<div class="js_include" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/090/04_tripAdUrdhva_udaitpuruShaH.md">
 
 +++(सो ऽयं)+++ **त्रिपा᳓द्**+++(→त्रिविक्रम-सूचना)+++ ऊर्ध्व᳓ **उ᳓दैत्** पु᳓रुषः +++(शिष्टस्यापेक्षया)+++।  
 +++(पूर्वोक्त-)+++**पा᳓दो ऽस्येहा᳓ऽऽभवात्** पु᳓नः +++(पुनःपुनः)+++ ।  
@@ -879,7 +973,7 @@ title = "पञ्चसंस्कारप्रयोगः"
 
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/090/05_tasmAdvirALajAyata_virAjo.md">
+<div class="js_include" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/090/05_tasmAdvirALajAyata_virAjo.md">
 
 +++(पादांशात्)+++ त᳓स्माद् **विरा᳓ड्**+++(→पुरुष-मेध-ब्राह्मणे छन्दोऽपि)+++ +++(ब्रह्माण्ड-शरीरम्)+++ **अजायत** ।  
 +++(तस्माद्)+++ विरा᳓जो अ᳓धि पू᳓रुषः +++(ऋतात्मना /पुरुषमेध-कर्मरूपेण अजायत)+++ ।  
@@ -888,7 +982,7 @@ title = "पञ्चसंस्कारप्रयोगः"
 
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/090/06_yatpuruSheNa_haviShA.md">
+<div class="js_include" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/090/06_yatpuruSheNa_haviShA.md">
 
 य᳓त् +++(वक्ष्यमाणेन कालभागेन)+++ पु᳓रुषेण हवि᳓षा ।  
 +++(त्रिपादङ्गभूता)+++ देवा᳓ यज्ञ᳓म् **अ᳓तन्वत** ।  
@@ -897,7 +991,7 @@ title = "पञ्चसंस्कारप्रयोगः"
 
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/090/07_saptAsyAsanparidhayastriH_sapta.md">
+<div class="js_include" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/090/07_saptAsyAsanparidhayastriH_sapta.md">
 
 **सप्ता᳓ऽस्याऽऽसन्** परिध᳓यः ।  
 त्रिः᳓ सप्त᳓ +++(२१!)+++ समि᳓धः **कृताः᳓** +++(इध्म-सन्नाहः!)+++।  
@@ -906,7 +1000,7 @@ title = "पञ्चसंस्कारप्रयोगः"
 
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/090/08_taM_yajnaM.md">
+<div class="js_include" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/090/08_taM_yajnaM.md">
 
 तं᳓ यज्ञं᳓+++(\~तत्साधनभूतं पशुं)+++ बर्हि᳓षि **प्रौ᳓क्षन्** ।  
 पु᳓रुषं **जात᳓म्** अग्रतः᳓ ।  
@@ -915,7 +1009,7 @@ title = "पञ्चसंस्कारप्रयोगः"
 
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/090/09_tasmAdyajnAtsarvahutaH_sambhRtaM.md">
+<div class="js_include" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/090/09_tasmAdyajnAtsarvahutaH_sambhRtaM.md">
 
 त᳓स्माद् यज्ञा᳓त् सर्वहु᳓तः ।  
 +++(पशुनिर्माणाय तज्-जातकर्मणे वापि)+++ **सं᳓भृतं** +++(हविश्शेषं घनीभवद् दधिमिश्रं वा)+++ पृषद्+++(=बिन्द्व्)+++-आज्य᳓म् ।  
@@ -924,7 +1018,7 @@ title = "पञ्चसंस्कारप्रयोगः"
 
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/090/10_tasmAdyajnAtsarvahuta_RchaH.md">
+<div class="js_include" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/090/10_tasmAdyajnAtsarvahuta_RchaH.md">
 
 त᳓स्माद् यज्ञा᳓त् सर्वहु᳓त  
 ऋ᳓चः सा᳓मानि जज्ञिरे  
@@ -933,7 +1027,7 @@ title = "पञ्चसंस्कारप्रयोगः"
 
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/090/11_tasmAdashvA_ajAyanta.md">
+<div class="js_include" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/090/11_tasmAdashvA_ajAyanta.md">
 
 त᳓स्माद् अ᳓श्वा **अजायन्त** ।  
 ये᳓ के᳓ चोभया᳓दतः+++(=दन्तावलिद्वयाः)+++ ।  
@@ -942,8 +1036,8 @@ title = "पञ्चसंस्कारप्रयोगः"
 
 </div>
 
-###### समाजोद्भवः
-<div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/090/12_yatpuruShaM_vyadadhuH.md">
+**समाजोद्भवः**
+<div class="js_include" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/090/12_yatpuruShaM_vyadadhuH.md">
 
 +++(देवाः)+++ य᳓त् +++(एकपात्)+++पु᳓रुषं +++(पशुं)+++ **व्य᳙दधुः** +++(बलौ)+++।  
 कतिधा᳓ **व्य᳙कल्पयन्** ?  
@@ -952,14 +1046,14 @@ title = "पञ्चसंस्कारप्रयोगः"
 
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/090/13_brAhmaNo_asya_mukhamAsIdbAhU.md">
+<div class="js_include" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/090/13_brAhmaNo_asya_mukhamAsIdbAhU.md">
 ब्राह्मणो᳙ ऽस्य मु᳓खम् आसीद्  
 बाहू᳓ राजनि᳓यः कृतः᳓  
 ऊरू᳓ त᳓द् अस्य य᳓द् वइ᳓श्यः  
 पद्भ्यां᳓ शूद्रो᳓ अजायत
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/090/14_chandramA_manaso.md">
+<div class="js_include" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/090/14_chandramA_manaso.md">
 
 चन्द्र᳓मा म᳓नसो **जातः᳓** ।  
 च᳓क्षोः+++(=चक्षुषः)+++ सू᳓र्यो **अजायत** ।  
@@ -968,7 +1062,7 @@ title = "पञ्चसंस्कारप्रयोगः"
 
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/090/15_nAbhyA_AsIdantarixaM.md">
+<div class="js_include" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/090/15_nAbhyA_AsIdantarixaM.md">
 
 ना᳓भ्या **आसीद्** अन्त᳓रिक्षम् ।  
 शीर्ष्णो᳓+++(=मूर्ध्ना)+++ द्यौः᳓ **स᳓मवर्तत** ।  
@@ -979,8 +1073,8 @@ title = "पञ्चसंस्कारप्रयोगः"
 
 <details><summary>तैत्तिरीयक-योगः (द्रष्टुं नोद्यम्)</summary>
 
-###### पुरुषस्तुतिः, यज्ञस्तुतिः
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/03_chAturhotra-chayanAdi/12_sahasra-shIrShA/16_vedAham_etam.md">
+**पुरुषस्तुतिः, यज्ञस्तुतिः**
+<div class="js_include" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/03_chAturhotra-chayanAdi/12_sahasra-shIrShA/16_vedAham_etam.md">
 
 वे᳓दाह᳓म् एतं᳓ पु᳓रुषं महा᳓न्तम् ।  
 आदित्य᳓वर्णं त᳓मसस् तु पारे᳓ ।  
@@ -989,7 +1083,7 @@ title = "पञ्चसंस्कारप्रयोगः"
 
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/03_chAturhotra-chayanAdi/12_sahasra-shIrShA/17_dhAtA_purastAt.md">
+<div class="js_include" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/03_chAturhotra-chayanAdi/12_sahasra-shIrShA/17_dhAtA_purastAt.md">
 
 धाता᳓ पुर᳓स्ताद् य᳓म् +++(पुरुषम्)+++ **उदाजहा᳓र**,,  
 शक्रः᳓ प्र᳓ विद्वा᳓न्, प्रदि᳓शश् च᳓तस्रः ।  
@@ -999,7 +1093,7 @@ title = "पञ्चसंस्कारप्रयोगः"
 </div>
 </details>
 
-<div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/090/16_yajnena_yajnamayajanta.md">
+<div class="js_include" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/090/16_yajnena_yajnamayajanta.md">
 
 +++(सर्वहुद्-)+++यज्ञे᳓न यज्ञ᳓म् **अयजन्त** देवाः᳓ ।  
 ता᳓नि ध᳓र्माणि प्रथमा᳓न्य् **आसन्** ।  

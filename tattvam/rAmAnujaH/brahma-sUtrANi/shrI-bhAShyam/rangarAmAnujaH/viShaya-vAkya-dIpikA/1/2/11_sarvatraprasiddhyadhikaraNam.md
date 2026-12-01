@@ -9,4 +9,4 @@ title = "11 सर्वत्रप्रसिद्ध्यधिकरण�
 छान्दोग्ये तृतीयाध्याये चतुर्-दश-खण्डोपक्रमे शाण्डिल्य-विद्या प्रस्तूयते —  
 
 
-<div class="js_include" url="/vedAH_sAma/tANDyam/ChAndogya-brAhmaNam/ChAndogyopaniShat/rangarAmAnujaH/3/14_shANDilya-vidyA" newLevelForH1="5" includeTitle="false"> </div>
+<div class="js_include" url="/vedAH_sAma/tANDyam/ChAndogya-brAhmaNam/ChAndogyopaniShat/rangarAmAnujaH/3/14_shANDilya-vidyA" newLevelForH1="1" includeTitle="false"> </div>

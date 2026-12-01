@@ -44,7 +44,7 @@ title = "४ शान्तानन्त-महा-विभूति"
 तादृश-भोग्यान्तरोपश्लेषेणापि भोग्यत्वम् अविरुद्धम् ।  
 ते - भगवदभिमत-स्वरूप-रूपादि-संपद इति भावः । 
 
-<div class="js_include" url="/rAmAnujIyam/tattvam/yAmunaH/chatush-shlokI/venkaTanAthaH/" unfilled newLevelForH1="5" includeTitle="false"> </div>  
+<div class="js_include" url="/rAmAnujIyam/tattvam/yAmunaH/chatush-shlokI/venkaTanAthaH/" unfilled newLevelForH1="1" includeTitle="false"> </div>  
 
 
 </details>
