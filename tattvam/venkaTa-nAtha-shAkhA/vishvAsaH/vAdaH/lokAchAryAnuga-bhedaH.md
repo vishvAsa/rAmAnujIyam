@@ -477,7 +477,7 @@ Historically some acharyas preferred to do bharanyasam post kalakshepam so that 
 > अथवा भगवान् विभुत्वेन सर्वगतः;
 अस्यास् तच्-छक्ति-वशाद् अणुत्वेऽपि तत्रतत्र सन्धानात् सर्व-गत्वम् उक्तम् । 
 
-इति विष्णुचित्तीयस्य पक्षः प्रक्षिप्त इति स्फुटम्। कारणानि विष्णुचित्तीय-[सञ्चिकायाम्](/purANam_vaiShNavam/viShNu-purANam/viShNuchitta-TIkA/01/08) हि द्रष्टव्यानि। 
+इति विष्णुचित्तीयस्य पक्षः प्रक्षिप्त इति स्फुटम्। कारणानि विष्णुचित्तीय-[सञ्चिकायाम्](/purANam_vaiShNavam/viShNu-purANam/sarva-prastutiH/01/08) हि द्रष्टव्यानि। 
 
 #### बाधाभावः
 > अन्यथा सर्व-गत्वस्य  
