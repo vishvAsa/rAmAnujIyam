@@ -19,21 +19,23 @@ title = "०६ स्नानम्"
 मौनम् आचरन्, 
 हृत्-पङ्कजे श्रियः पतिन् ध्यायन्, 
 
-<div class="js_include" includetitle="true" newlevelforh1="2" detailsPattern="^विश्वास-प्रस्तुतिः.*" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/06_mahA-nArAyaNopaniShat/27_sashiro_gAyatrI">
-<details open><summary><h2>२७ सशिरो गायत्री ...{Loading}...</h2></summary>
+<div class="js_include" includetitle="true" newlevelforh1="3" detailsPattern="^विश्वास-प्रस्तुतिः.*" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/06_mahA-nArAyaNopaniShat/27_sashiro_gAyatrI">
+<details open><summary><h3>२७ सशिरो गायत्री ...{Loading}...</h3></summary>
 
 <details open><summary>विश्वास-प्रस्तुतिः - ०१ ओं भूः</summary>
 
 ओं᳓ भूः᳓ । ओं᳓ भु᳓वः । ओँ᳓ सु᳓वः । ओं᳓ म᳓हः । ओ᳓ञ् ज᳓नः । ओं᳓ त᳓पः । ओँ᳓ सत्य᳓म् ।
 </details>
 
-<details open><summary><h3>विश्वास-प्रस्तुतिः …{Loading}…</h3></summary>
+<div class="js_include" newlevelforh1="5" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/03/062/10_tatsaviturvareNyaM_bhargo.md">
+<details open><summary><h5>विश्वास-प्रस्तुतिः …{Loading}…</h5></summary>
 
 त᳓त् सवितु᳓र् व᳓रेण्य+++(णिय)+++म्  
 भ᳓र्गो+++(=भर्जनम्)+++ देव᳓स्य धीमहि+++(←धा धारणे/ ध्यै ध्याने / धी आराधने)+++ ।  
 धि᳓यो यो᳓ नः प्रचोद᳓यात् ॥  
 
 </details>
+</div>
 
 <details open><summary>विश्वास-प्रस्तुतिः - ०२ ओम् आपो</summary>
 
