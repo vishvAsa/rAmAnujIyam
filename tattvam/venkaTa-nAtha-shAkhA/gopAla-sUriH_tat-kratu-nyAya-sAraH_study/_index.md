@@ -1,5 +1,6 @@
 +++
 title = "+Tat-kratu-nyāya-sāraḥ — A Study (D.P. Kannan)"
+proofreader = ["Gemini 4 Hydrogen"]
 +++
 
 ## Details

@@ -145,65 +145,63 @@ Therefore, if one admits the interpretation for Tat-kratu-nyāya according to ay
 
 [[P132]]
 
-### Anyayoga-vyavaccheda and Śarīre bhāvādhikaraṇa[^14]
+#### Anyayoga-vyavaccheda and Śarīre bhāvādhikaraṇa[^14]
 
-Further, if one refutes anyayoga-vyavaccheda interpretation for Tatkratu-nyāya, then the commencement of the sub-section, Śarīre bhāvādhikaraṇa which starts with the sūtra, "eka ātmanaḥ śarīrebhāvāt"[^15] will become meaningless. Here, according to the import of the Śruti text, “taṁ yathā yathopāsate tathaiva bhavati,”[^16] the fruit of attainment is according to the meditation, implying, that the forms which one meditates here; one attains the same also in liberation. Based on this, Sage Bādarāyaṇa, author of the Brahmasūtras, declares, in an aphorism in ātmeti tūpagacchanti grāhayanti ca,[^17] (of the sub-section Ātmatvopāsādhikaraṇa) that a jīva should meditate upon himself as the body of Brahman. However, if he meditates so, then he would not attain the un-meditated aspects of freedom from sin,, etc. (apahatapāpmatvādiguṇa),[^18] the true form in which jīva manifests himself upon attaining liberation. Holding this in view, Sage Bādarāyaṇa raises a doubt in the above sub-section as follows. Whether the jīva,—who, in accordance with the above sūtra, ought to meditate upon himself as the body of the Brahman—, should meditate himself as the knower (jñātṛ), doer (kartṛ) and experiencer (bhoktṛ), subject to movement both here and in the next world; or on the self, as possessing the attributes, freedom from sin, etc. (apahatapāpmatvādi-guṇaviśiṣṭa) as taught by Prajāpati.[^19] The Sūtrakāra is of the view, that whatever the forms that one meditates upon here, the forms excluded in meditation will not be attainable in liberation. Therefore, relying on the Svargādyartha-karma-nyāya as the basis presents the prima facie view and establishes his final view in the next sūtra. According to the above nyāya, one who is striving for the heaven-worlds (svarga), should meditate only on his present (saṁsāra)
+Further, if one refutes anyayoga-vyavaccheda interpretation for Tatkratu-nyāya, then the commencement of the sub-section, Śarīre bhāvādhikaraṇa which starts with the sūtra, "eka ātmanaḥ śarīrebhāvāt"[^15] will become meaningless. Here, according to the import of the Śruti text, “taṁ yathā yathopāsate tathaiva bhavati,”[^16] the fruit of attainment is according to the meditation, implying, that the forms which one meditates here; one attains the same also in liberation. Based on this, Sage Bādarāyaṇa, author of the Brahmasūtras, declares, in an aphorism in ātmeti tūpagacchanti grāhayanti ca,[^17] (of the sub-section Ātmatvopāsādhikaraṇa) that a jīva should meditate upon himself as the body of Brahman. However, if he meditates so, then he would not attain the un-meditated aspects of freedom from sin, etc. (apahatapāpmatvādiguṇa),[^18] the true form in which jīva manifests himself upon attaining liberation. Holding this in view, Sage Bādarāyaṇa raises a doubt in the above sub-section as follows. Whether the jīva,—who, in accordance with the above sūtra, ought to meditate upon himself as the body of the Brahman—, should meditate himself as the knower (jñātṛ), doer (kartṛ) and experiencer (bhoktṛ), subject to movement both here and in the next world; or on the self, as possessing the attributes, freedom from sin, etc. (apahatapāpmatvādi-guṇaviśiṣṭa) as taught by Prajāpati.[^19] The Sūtrakāra is of the view, that whatever the forms that one meditates upon here, the forms excluded in meditation will not be attainable in liberation. Therefore, relying on the Svargādyartha-karma-nyāya as the basis presents the prima facie view and establishes his final view in the next sūtra. According to the above nyāya, one who is striving for the heaven-worlds (svarga), should meditate only on his present (saṁsāra)
 
 [[P133]]
 
 aspect as the knower, doer and enjoyer. This is an aṅga of the karma; and enjoins, karma alone as the means to the fruit desired, by the text
 
-Jyotiṣṭhomena svargakāmo yajeta [^20]
+Jyotiṣṭhomena svargakāmo yajeta[^20]
 
 One that desires svarga, should perform the yāga—the sacrifice.
 
-To know that he is different from his body; that he will live after death; and that he can go to the other world; and that being a knower he can experience the happiness that he will find therein only so much is necessary to give him a qualification for performing the karma leading to future fruit. The pūrvapakṣin asserts and claims that this nyāya is equally applicable even in the case of meditation on Brahman. In his view, it is sufficient to meditate on the aspects that he is the knower, doer, etc. with the thought, that his ātman is different from his body (dehātma-viveka), and to attain the desired goal of liberation. In other words, the jīva, even if he meditates on the aspects that he the knower, etc., will attain as fruit, liberation, manifesting in his natural state possessing the attributes of freedom from sin,, etc.
+To know that he is different from his body; that he will live after death; and that he can go to the other world; and that being a knower he can experience the happiness that he will find therein only so much is necessary to give him a qualification for performing the karma leading to future fruit. The pūrvapakṣin asserts and claims that this nyāya is equally applicable even in the case of meditation on Brahman. In his view, it is sufficient to meditate on the aspects that he is the knower, doer, etc. with the thought, that his ātman is different from his body (dehātma-viveka), and to attain the desired goal of liberation. In other words, the jīva, even if he meditates on the aspects that he the knower, etc., will attain as fruit, liberation, manifesting in his natural state possessing the attributes of freedom from sin, etc.
 
 Refuting the above prima facie view, with the help of Tat-kratunyāya, the Sūtrakāra states in the siddhānta-sūtra,
 
-व्यतिरेकस् तद् भाव-भावित्वान्न तूपलब्धिवत्[^21]
+व्यतिरेकस् तद्-भाव-भावित्वात् न तूपलब्धिवत्[^21]
 
-This sūtra declares that one should not meditate on the form of the bound self (baddha-jīva) associated with the knowership etc. On the contrary, yaḥ vyatirekaḥone should meditate differently, on the qualities attainable in the state of release, which is opposed to the state of
+This sūtra declares that one should not meditate on the form of the bound self (baddha-jīva) associated with the knowership etc. On the contrary, *yaḥ vyatirekaḥ*—one should meditate differently, on the qualities attainable in the state of release, which is opposed to the state of
 
 [[P134]]
 
-bondage. Because, tadbhāvabhāvitvātmeditation to include the qualities such as freedom from sin, etc., as taught by Prajāpati, being the object of attainment in liberation. In other words, the upāsaka should meditate only on the qualities (guṇāḥ) which pertains to his essential nature, as, in liberation he will manifest only with these qualities, which are freedom from sin,, etc. Because, according to Tat-kratu-nyāya the fruit is as per the means, it is essential one should include the forms of attainment also in one’s theme of meditation.
+bondage. Because, *tadbhāvabhāvitvāt*—meditation to include the qualities such as freedom from sin, etc., as taught by Prajāpati, being the object of attainment in liberation. In other words, the upāsaka should meditate only on the qualities (guṇāḥ) which pertains to his essential nature, as, in liberation he will manifest only with these qualities, which are freedom from sin, etc. Because, according to Tat-kratu-nyāya the fruit is as per the means, it is essential one should include the forms of attainment also in one’s theme of meditation.
 
-Therefore, unless one admits the interpretation for Tat-kratu-nyāya according to anyayogavyavachheda, the prima facie and the final views expressed in the foregoing sub-section will become inconsistent.
+Therefore, unless one admits the interpretation for Tat-kratu-nyāya according to [[anyayogavyavachheda|anyayogavyavaccheda]], the prima facie and the final views expressed in the foregoing sub-section will become inconsistent.
 
-### Ayoga-vyavaccheda and Śarīre bhāvādhikaraṇa
+#### Ayoga-vyavaccheda and Śarīre bhāvādhikaraṇa
 
-On the contrary, if one holds ayoga-vyavaccheda as the appropriate interpretation for Tat-kratu-nyāya, then the following will result. The jīva in the bound state, even if he meditates on the aspects associated with the thought of knowership etc., is certain to experience the bliss of his jīvatmān in liberation. There is no ayoga for this. In addition, he will also experience the un-meditated aspects of the attributes of freedom from sin,, etc. (apahata-pāpmatvādi-guṇānubhava). That is, in this case, the jīva attains both meditated and un-meditated aspects as fruit in liberation. In other words, there is no doubt whether one should meditate on the aspects of his bound state associated with the knowership etc. or meditate on the aspects of one’s natural state characterized by the attributes of freedom from sin,, etc., based on which the prima facie and final views were raised at the commencement of this sub-section. Therefore, in the absence of any
+On the contrary, if one holds ayoga-vyavaccheda as the appropriate interpretation for Tat-kratu-nyāya, then the following will result. The jīva in the bound state, even if he meditates on the aspects associated with the thought of knowership etc., is certain to experience the bliss of his jīvatmān in liberation. There is no ayoga for this. In addition, he will also experience the un-meditated aspects of the attributes of freedom from sin, etc. (apahata-pāpmatvādi-guṇānubhava). That is, in this case, the jīva attains both meditated and un-meditated aspects as fruit in liberation. In other words, there is no doubt whether one should meditate on the aspects of his bound state associated with the knowership etc. or meditate on the aspects of one’s natural state characterized by the attributes of freedom from sin, etc., based on which the prima facie and final views were raised at the commencement of this sub-section. Therefore, in the absence of any
 
 [[P135]]
 
-doubt the manner in which one should meditate, there will be no logical reason (hetu) to form the prima facie and final views as mentioned in the foregoing sub-section. In other words, this will become an exercise in futility, if one admits ayoga-vyavacchedavāda interpretation for Tatkratu-nyāya. In other words, the very introduction of this sub-section itself becomes in vain. (vyartha).
+doubt the manner in which one should meditate, there will be no logical reason (hetu) to form the prima facie and final views as mentioned in the foregoing sub-section. In other words, this will become an exercise in futility, if one admits ayoga-vyavacchedavāda interpretation for Tatkratu-nyāya. In other words, the very introduction of this sub-section itself becomes in vain (vyartha).
 
-### An alternate explanation for Śarīre bhāvādhikaraṇa
+#### An alternate explanation for Śarīre bhāvādhikaraṇa
 
 Some people tend to offer a different explanation for this subsection based on the ayoga-vyavaccheda interpretation for the Tat-kratunyāya as explained below.
 
-The doubt is, whether the jīva, should meditate on the aspects of saṁsāra-daśā, such as knowership etc., or meditate on the aspects of freedom from sin,, etc. (apahata-pāpmatvādi-guṇa-viśiṣṭa-svarūpa), obtainable in mokṣa- daśā. The ayoga-vyavacchedapakṣavādin considers the former as the prima facie view and the latter as final view, according to the svargādyartha-karmanyāya. This nyāya dictates, an eligible person desirous of attaining the pleasures of the other worlds, such as svarga and so on, performs the sacrifices according to the text “jyotiṣṭomenasvargakāmo yajeta” with the thought that he (his body) is different from his ātman—dehātma-viveka-jñāna—and attains his desired fruit of the other worlds. In addition to this dehātma-viveka-jñāna, his other qualifications include, such as his caste (being one of trai-varṇika), age (reproductive age), stages in life (being a gṛhastha—a householder) etc. that confer on him the eligibility to perform the yāga-s (the sacrifices). Likewise, even in the case of an aspirant possessing qualifications as
+The doubt is, whether the jīva, should meditate on the aspects of saṁsāra-daśā, such as knowership etc., or meditate on the aspects of freedom from sin, etc. (apahata-pāpmatvādi-guṇa-viśiṣṭa-svarūpa), obtainable in mokṣa-daśā. The ayoga-vyavacchedapakṣavādin considers the former as the prima facie view and the latter as final view, according to the svargādyartha-karmanyāya. This nyāya dictates, an eligible person desirous of attaining the pleasures of the other worlds, such as svarga and so on, performs the sacrifices according to the text “jyotiṣṭomenasvargakāmo yajeta” with the thought that he (his body) is different from his ātman—dehātma-viveka-jñāna—and attains his desired fruit of the other worlds. In addition to this dehātma-viveka-jñāna, his other qualifications include, such as his caste (being one of trai-varṇika), age (reproductive age), stages in life (being a gṛhastha—a householder) etc. that confer on him the eligibility to perform the yāga-s (the sacrifices). Likewise, even in the case of an aspirant possessing qualifications as
 
 [[P136]]
 
 above, if one does brahmopāsanā, one attains the fruit of Brahman—is the argument.
 
-If one meditates on the aspects of saṃsāra (bondage), then according to Tat-kratu-nyāya, then, even in liberation one is certain to attain only these aspects. This is untenable because the natures of the aspects of bondage and liberation are different and quite opposite of each other. This is because, in the state of bondage, jīva’s knowledge is limited (sopādhika) and contracted (saṅkucita) due to his past deeds (karma), whereas jīva’s knowledge becomes all pervasive (nissaṅkocaprasaraṇa— vibhu), and absolute (nirupādhika), and manifests (svarūpa-āvirbhāva) in his essential true nature, characterized by the attributes of freedom from sin, etc., which is natural (svābhāvika) to the state of liberation.
+If one meditates on the aspects of saṃsāra (bondage), then according to Tat-kratu-nyāya, then, even in liberation one is certain to attain only these aspects. This is untenable because the natures of the aspects of bondage and liberation are different and quite opposite of each other. This is because, in the state of bondage, jīva’s knowledge is limited (sopādhika) and contracted (saṅkucita) due to his past deeds (karma), whereas jīva’s knowledge becomes all pervasive (nissaṅkocaprasaraṇa—vibhu), and absolute (nirupādhika), and manifests (svarūpa-āvirbhāva) in his essential true nature, characterized by the attributes of freedom from sin, etc., which is natural (svābhāvika) to the state of liberation.
 
 The Ayoga-vyavacchedavādin-s may argue:—If one meditates on the aspects of bound state, one attains even in liberation only these. If this is to happen, then the attainment of liberation will not be possible, as both the states are contradictory in nature. The jīva has to eschew in meditation the qualities that characterize the state of bondage, viz. the aspects of knowership etc. as these are un-characteristic to the nature of liberation. Instead, he shall meditate only upon the qualities of his essential nature attainable in liberation such as freedom from sin, etc. (yathāvasthitaapahatapāpmatvādyākāra-evānusandheya iti). This argument of the ayoga-vyavaccheda-pakṣavādin is improper and untenable. Because, it is natural for a jīva to manifest himself in mokṣa, in his essential true nature (yāthātmya-svarūpa), which is possession of the attributes of freedom from sins etc.
 
 [[P137]]
 
-### Ayoga-vyavaccheda-vāda will cause the modification of the sūtra
-
-"vyatireka-tadbhāvabhāvitvāt na tūpalabdhivat" [^22]
+#### Ayoga-vyavaccheda-vāda will cause the modification of the sūtra “vyatireka-tadbhāvabhāvitvāt na tūpalabdhivat”[^22]
 
 If one admits, the views of Ayoga-vyavacchedavādin as their prima facie and final views as stated above, then the wording of the sūtra— "vyatireka-tadbhāvabhāvitvāt-na-tūpalabdhivat,” itself should be modified to read as "vyatirekaḥ anyathā bandhākārāpteḥ na tūpalabdhivat.” However, it does not seem to be so.
 
 In other words, the jīva should not meditate upon the aspects of knowership etc.—characteristic of state of bondage—, because liberation prohibits attainment of these. Then, the wording needs modification to mean—bandhākārāpteḥ. That is, if jīva meditates on the aspects of bondage, then he attains the same in liberation also—bandhākārāpteḥ—, and in order to exclude this possibility, he should meditate differently, on the qualities that he would otherwise attain in liberation. However, on the contrary it reads only as "tadbhāvabhāvitvāt." The very phrase "tadbhāvabhāvitvāt" itself conveys congenially (svarasata) the meaning that attaining the attributes of freedom from sin, etc. is the fruit of meditation. Hence, it will not be appropriate, if one interprets the meaning for this sūtra to suit ayoga-vyavacchedavāda.
 
-Ayoga-vyavaccheda and the Sūtra "vyatirekastadbhāvabhāvitvāt na tūpalabdhivat” are in conflict
+#### Ayoga-vyavaccheda and the Sūtra “vyatirekastadbhāvabhāvitvāt na tūpalabdhivat” are in conflict
 
 Further, in the case of Ayoga-vyavacchedavādin-s, if the jīva meditates as determined in the Ātmatvopāsanādhikarṇa,[^23] with the thought, that he is the body of the supreme self (brahmātmakātmakaānusandhānam), he will benefit the attainment of Brahman and in
 
@@ -211,7 +209,7 @@ Further, in the case of Ayoga-vyavacchedavādin-s, if the jīva meditates as det
 
 addition, attain the attributes of freedom from sin, etc. as determined by the phrase vyatirekaḥ. In other words, if the jīva meditates that he is the body of the supreme Self, he is certain to experience the bliss of Brahman in liberation. There is no ayoga for this. In addition, as there is no exclusion, he will also experience the un-meditated attributes of freedom from sin, etc. However, the final view of the Sūtrakāra is, the jīva shall not meditate on the aspects of saṁsāra-daśā but shall meditate differently (vyatirekaḥ), on the aspects of attainment in liberation, viz., the attributes of freedom from sin, etc. as these are the objects of attainment. Therefore, it is clear that the view of Ayoga-vyavacchedavādin-s described above, runs contradictory to the Sūtra "Vyatirekastadbhāvabhāvitvāt-natūpalabdhivat” which declares: according to Tat-kratu-nyāya, that fruit of attainment is according to the meditation; and, one shall meditate differently on the attributes of freedom from sin, etc. as these are the fruit of attainment in liberation. The following passage from the Śrībhāṣya commentary for the sub-section Śarīre-bhāvādhikaraṇa, endorses this view.
 
-“अस्यऽऽत्मन: संसार-दशाया: मोक्ष-दशायां यो व्यतिरेक: सो ऽपहतपाप्मत्वादिको ऽनुसन्धेय:।अस्य मोक्ष-दशायां यादृशं रूपम् तादृरूप एवोपासन-वेलायाम् आत्मा ऽनुसन्धेय: इत्य् अर्थ:।... तद् भाव-भावित्वात् तद् रूपापत्ते:।“ “यथा-क्रतुर् अस्मिन् लोके पुरुषो भवति, तथेत: प्रेत्य भवति,”[^24] “तं यथायथोपासते, तथैव भवति”[^25] इति यथोपासनम् एव हि प्राप्ति:, श्रूयते"[^26]
+“अस्यात्मनः संसार-दशायाः मोक्ष-दशायां यो व्यतिरेकः सो ऽपहतपाप्मत्वादिको ऽनुसन्धेयः। अस्य मोक्ष-दशायां यादृशं रूपम् [[तादृरूप|तादृश-रूप]] एवोपासन-वेलायाम् आत्मा ऽनुसन्धेयः इत्य् अर्थः। ... तद्-भाव-भावित्वात् तद्-रूपापत्तेः।“ “यथा-क्रतुर् अस्मिन् लोके पुरुषो भवति, तथेतः प्रेत्य भवति,”[^24] “तं यथा यथोपासते, तथैव भवति”[^25] इति यथोपासनम् एव हि प्राप्तिः श्रूयते"[^26]
 
 “This individual soul, who is the upāsaka, need not meditate on the aspects of saṁsāra-daśā such as the knowership etc., but shall meditate differently on the aspects of the form that occurs in liberation. That is, he shall meditate on the aspects as possessing the eight qualities of freedom
 
@@ -223,7 +221,7 @@ Therefore, it is clear the views of ayoga-vyavacchedavādin-s will be contradict
 
 Further, the ayoga-vyavacchedapakṣavādin-s cannot convince the following passages from the Śrībhāṣya and the Śrutaprakāśikā.
 
-1.यथा एवं क्रतुः हमुं लोकं प्रेत्य अभिसम्भवति[^27]
+1. यथा एवं क्रतुः [[हमुं|ह अमुं]] लोकं प्रेत्य अभिसम्भवति[^27]
 
 Howsoever one meditates here, so one attains in the other world.
 
@@ -233,15 +231,15 @@ Howsoever one meditates here, so one attains in the other world.
 
 It is heard, that how one meditates, so one attains. The self (pratyagātman) should meditate only on the form of attainment.
 
-3.प्राप्याकारस्यानुसन्धेयत्वाद् एव हि प्राप्यचिन्तनमुच्यत इत्य्-अर्थः The form
+3. प्राप्याकारस्यानुसन्धेयत्वाद् एव हि प्राप्य-चिन्तनम् उच्यत इत्य् अर्थः
 
-of attainment shall be the same, also in the meditation.[^29]
+The form of attainment shall be the same, also in the meditation.[^29]
 
-In the case of ayoga-vyavacchedavādin-s, the above two passages of the Śrībhāṣya and the Śrutaprakāśikā, will become contradictory. Because in their case, whatever form one meditates, one attains the same as fruit. There is no ayoga for this. However, in addition, the forms not meditated— anupāsita-ākārāḥ—also are attainable.
+In the case of ayoga-vyavacchedavādin-s, the above two passages of the Śrībhāṣya and the Śrutaprakāśikā, will become contradictory. Because in their case, whatever form one meditates, one attains the same as fruit. There is no ayoga for this. However, in addition, the forms not meditated—anupāsita-ākārāḥ—also are attainable.
 
-Ayoga-vyavaccheda facilitates attainment of svarūpa-āvirbhāva without meditating on the qualities of eight (guṇāṣṭaka-cintanam)
+#### Ayoga-vyavaccheda facilitates attainment of svarūpa-āvirbhāva without meditating on the qualities of eight (guṇāṣṭaka-cintanam)
 
-Further, in Ayoga-vyavacchedapakṣa, it is not necessary for the upāsaka to think of his nature in the state of bondage, afflicted by his conditioned knowledge (sopādhikatva-jñāna) that depends on the sensory organs (karaṇāyatta-adhīna)—such as jñātṛtva, kartṛtva, bhokṛtva jñānāviśiṣṭa—; and that he is meditating to get release from his present state. That is, even without meditating on the aspects of bondage as above, it is enough if he meditates upon Brahman, thinking, that his self is the body of Brahman (paramātmasarīro'ham), to attain his true essential nature— jīvatma-svarūpa-āvirbhāva and experience brahmānubhava in mokṣa. However, this will go against the declarations in the Śrībhāśya:—
+Further, in Ayoga-vyavacchedapakṣa, it is not necessary for the upāsaka to think of his nature in the state of bondage, afflicted by his conditioned knowledge (sopādhikatva-jñāna) that depends on the sensory organs (karaṇāyatta-adhīna)—such as jñātṛtva, kartṛtva, bhokṛtva jñānāviśiṣṭa—; and that he is meditating to get release from his present state. That is, even without meditating on the aspects of bondage as above, it is enough if he meditates upon Brahman, thinking, that his self is the body of Brahman (paramātmasarīro'ham), to attain his true essential nature—jīvatma-svarūpa-āvirbhāva and experience brahmānubhava in mokṣa. However, this will go against the declarations in the Śrībhāśya:—
 
 [[P141]]
 
@@ -249,15 +247,13 @@ Further, in Ayoga-vyavacchedapakṣa, it is not necessary for the upāsaka to th
 
 and the Śrutaprakāśikā:—
 
-प्राप्याकारस्यानुसन्धेयत्वाद् एव हि प्राप्यचिन्तनमुच्यत इत्य्-अर्थः which enjoin that
+प्राप्याकारस्यानुसन्धेयत्वाद् एव हि प्राप्य-चिन्तनम् उच्यत इत्य् अर्थः which enjoin that meditation should be only on the object of attainment, which is manifesting in one’s true nature characterized by the attributes of freedom from sin, etc.—jīvatmasvarūpa-āvirbhāva.
 
-meditation should be only on the object of attainment, which is manifesting in one’s true nature characterized by the attributes of freedom from sin, etc.—jīvatmasvarūpa-āvirbhāva.
-
-The jīva manifests in liberation with his expanded knowledge, which all along was in a state of contraction (saṅkucita) while he was in bondage. However, the Śruti declares, that 'svarūpa-āvirbhāva' will result only to those who meditate on the attributes of the qualities of eight— guṇāṣṭaka—freedom from sin, etc. The above declaration by the Śruti, will become invalid in the case of the ayoga-vyavacchedavādin-s. Because, in their case, the experience of the self —ātmānubhava—as endowed with the attributes of eight, freedom from sin, etc., which is the form of attainment in liberation, will result, even without actually meditating on them. The ayoga-vyavacchedavādin-s cannot avoid this paradoxical situation. This aspect also contradicts the following.
+The jīva manifests in liberation with his expanded knowledge, which all along was in a state of contraction (saṅkucita) while he was in bondage. However, the Śruti declares, that 'svarūpa-āvirbhāva' will result only to those who meditate on the attributes of the qualities of eight—guṇāṣṭaka—freedom from sin, etc. The above declaration by the Śruti, will become invalid in the case of the ayoga-vyavacchedavādin-s. Because, in their case, the experience of the self—ātmānubhava—as endowed with the attributes of eight, freedom from sin, etc., which is the form of attainment in liberation, will result, even without actually meditating on them. The ayoga-vyavacchedavādin-s cannot avoid this paradoxical situation. This aspect also contradicts the following.
 
 Further, the Śruti declares:
 
-अस्माच्छरीरात्समुत्थाय परं ज्योतिरुपसम्पद्य स्वेन रूपेणाभिनिष्पद्यते.[^30]
+अस्माच् छरीरात् समुत्थाय परं ज्योतिर् उपसम्पद्य स्वेन रूपेणाभिनिष्पद्यते.[^30]
 
 “Jīva, leaves this body, attains the state of liberation and manifests in his true nature (svarūpa-āvirbhāva).”
 
@@ -267,9 +263,9 @@ The ayoga-vyavacchedavādin-s cannot offer suitable explanation for the above te
 
 Further, the following Śrībhāṣya’s declaration will become meaningless (vyartha), if one admits ayoga-vyavacchedavādin-s interpretation for Tat-kratu-nyāya:
 
-तस्मात् प्रत्यग्-आत्मा प्राप्याकार एवानुसन्धेयः [^31]
+तस्मात् प्रत्यग्-आत्मा प्राप्याकार एवानुसन्धेयः[^31]
 
-“The pratygātman ( jīva ) shall necessarily meditate on the form of attainment alone.”
+“The [[pratygātman|pratyagātman]] (jīva) shall necessarily meditate on the form of attainment alone.”
 
 Another argument put forth by the anyayoga-vyavacchedapakṣa. Simply by meditating on the aspects of saṁsāradaśā, viz., knowership etc., a jīva (ātmanaḥ-śarīre bhāvāt) could attain liberation according to svargātyartha-karma-nyāya. However, the author of the Brahmasūtras, the commentators, Śrībhāṣyakāra and Śrutaprakāsikācārya, all emphatically enjoin, that one shall not meditate on the aspects of bondage but differently (vyatirekaḥ), on the qualities attainable in liberation (tadbhāvabhāvitvāt), viz. the attributes of freedom from evil, etc., as these are the attributes in which jīva manifests in liberation. From this it is clear, it is their final decision, that anyayoga-vyavaccheda alone is suitable interpretation for Tat-kratu-nyāya. Opposition to this claim by the ayoga-vyavacchedavādin is inadmissible.
 
@@ -287,7 +283,7 @@ In the case of ayoga-vyavacchedapakṣavādin-s, even by meditating on a single 
 
 (anupāsitākāra), in liberation, where is the necessity to meditate on all, is the doubt. Therefore, the ‘ādi’ pada occurring in the Śrībhāṣya-vākya “apahatapāpmatvādiko’nusandheyaḥ”[^32] and the Prajāpati-vākya, highlighting the group of jīvatman’s guṇa-s starting with “apahatapāpmā” and ending with satyasaṅkalpaḥ” becomes redundant and useless (vyartha)—is the argument. Some of them even say there is no need to use the particle 'ādi' at all, in the above phrase. Then why this ‘ādi’ pada is used?
 
-### Reply by the ayoga-vyavacchedavādins:
+#### Reply by the ayoga-vyavacchedavādins:
 
 The word ‘ādi’ denotes, jīva’s pariśuddhākāraparatva—form of absolute purity and varies according to various vidyā-s. In other words, the meditating jīva possesses various attributes according to vidyā-s. He assumes a particular attribute with the form of pariśuddhākāra and meditates, additionally, on the peculiar quality or qualities of Brahman prescribed for the particular chosen vidyā. The ādi pada denotes only the additional attributes that he assumes in various vidyā-s.
 
@@ -339,23 +335,21 @@ Therefore, all the foregoing explanations confirm the usage of the term ‘ādi�
 
 आदिपदवैयर्थ्य प्रसङ्गो वज्रलेपायित एव).
 
-### The nature of jīva
+#### The nature of jīva
 
-In the Daharādhikaraṇa-sūtraanyārthaśca-parāmarśaḥ,[^37] the Śrībhāṣya declares its final view thus:
+In the Daharādhikaraṇa-sūtra *anyārthaśca parāmarśaḥ*,[^37] the Śrībhāṣya declares its final view thus:
 
-ब्रह्म-प्रेप्सोर् हि जीवात्मनः स्वरूपं च ज्ञातव्यम् एव; स्वयम् अपि कल्याण-गुण एव सन् अनवधिकातिशयासंख्येय-कल्याण-गुण-गणं परं-ब्रह्मानुभविष्यतीति ब्रह्मोपासन फलान्तर्गतत्वात् स्वरूप–याथात्म्य-विज्ञानस्य.”[^38]
+ब्रह्म-प्रेप्सोर् हि जीवात्मनः स्वरूपं च ज्ञातव्यम् एव; स्वयम् अपि कल्याण-गुण एव सन् अनवधिकातिशयासंख्येय-कल्याण-गुण-गणं परं ब्रह्मानुभविष्यतीति ब्रह्मोपासन-फलान्तर्गतत्वात् स्वरूप–याथात्म्य-विज्ञानस्य.”[^38]
 
-“It is essential for the jīva, desirous of attaining Brahman— brahmaprepsorhi— to know also about the nature of his true self. The jīva, has to meditate that he will enjoy Brahman, the seat of endless noble qualities, being himself the seat of noble qualities. The fruit of this meditation upon Brahman is experiencing Brahman Itself. Because, this brahmopāsanā of the jīva is inherent in the fruit of attainment; and in liberation he realises his true form and manifests in his essential nature; it is necessary that he remain, even in the state of meditation with the knowledge of his essential nature.
+“It is essential for the jīva, desirous of attaining Brahman—brahmaprepsorhi—to know also about the nature of his true self. The jīva, has to meditate that he will enjoy Brahman, the seat of endless noble qualities, being himself the seat of noble qualities. The fruit of this meditation upon Brahman is experiencing Brahman Itself. Because, this brahmopāsanā of the jīva is inherent in the fruit of attainment; and in liberation he realises his true form and manifests in his essential nature; it is necessary that he remain, even in the state of meditation with the knowledge of his essential nature.
 
 [[P149]]
 
-### Explanation of the term "svayamapi"
+#### Explanation of the term "svayamapi"
 
 The Śrutaprakāśikā explains the word "svayamapi" mentioned in the above passage of the Śrībhāṣya thus:
 
-स्वयमपीति—प्राप्यान्तर्भावात् तस्य ज्ञातव्यत्वम्। अतः तज्ञानं
-
-दहर-विद्योपयोगीत्यर्थः[^39]
+स्वयम् अपीति—प्राप्यान्तर्भावात् तस्य ज्ञातव्यत्वम्। [[अतः तज्ञानं|अतस् तज्-ज्ञानं]] दहर-विद्योपयोगीत्य् अर्थः[^39]
 
 It is essential that the jīva knows about the form he will attain in liberation. Because, he is included in the fruit of attainment, this knowledge of true nature will be beneficial to him while he practises the Dahara-vidyā.
 
@@ -397,7 +391,7 @@ Reply: Due to Brahman’s innumerable auspicious qualities (anantakalyāṇagu�
 
 meditation in each vidyā, practising which an aspirant attains liberation. All vidyā-s enjoin, that jīva should meditate upon thinking himself as the body of Brahman, and in addition thinking him also as possessing the characteristic attributes of freedom from sin, etc. Although this meditation by the jīva is common to all the Brahmavidyā-s, nevertheless, this will not cause identity among the vidyā-s. Because, the differences in meditations occur only due to differences in the auspicious qualities or forms of Brahman prescribed for meditation in various vidyā-s, and not dependent on the meditating jīva’s qualities, despite the distinguishing qualities (jīvagata-upāsyatāvacchedakatvāt) of the latter, are unique and common in all meditations. Just as the differences in the meditations upon peculiar qualities of Brahman prescribed for that particular vidyā do not cause vidyā-abheda, so also the distinguishing common qualities of the jīva in all meditations do not cause identity among vidyā-s.
 
-### The auspicious quality "nirmalatva " of Brahman
+#### The auspicious quality "nirmalatva" of Brahman
 
 The attributes of freedom from sin, etc. denote the quality of "nirmalatva." In general, "amalatva" means clean, pure, shining, free from all imperfections, etc. According to the maxim, "ānandādi-nyāya,"[^44] bliss, knowledge, stainlessness, etc. are the essential attributes without which one can never think of Brahman, and therefore in all vidyā-s meditation should comprise these attributes. This is because, Brahman is the principal object of meditation common to all Brahma-vidyā-s, and as the attributes do not exist apart from an object (guṇi-apṛthag-bhāvāt guṇānām),[^45] meditation on these qualities is essential. Definition of Brahman, stated to be the cause of this universe, described by the attributes—satyatva (reality), jñānatva (eternal un-contracted shining
 
@@ -407,9 +401,9 @@ knowledge), anantatva (unconditioned by space, time or object), ānandatva (blis
 
 The "ānandādi-nyāya," is applicable equally in the case of jīva’s meditation on Brahman. The sūtra "ātmeti tūpagacchanti" determines that in all vidyā-s, jīva should meditate upon Brahman, him as characterized by the attributes such as freedom from sin, etc.—jīva’s essential nature. Therefore, by the principle of the ānandādi-nyāya, jīva’s meditation on Brahman in all vidyā-s endowed with his characteristic attributes will not cause identity among vidyā-s.
 
-### According to anyayoga-vyavaccheda the usage of the terms "api" and "ādi" is consistent
+#### According to anyayoga-vyavaccheda the usage of the terms "api" and "ādi" is consistent
 
-The ayoga-vyavacchedapakṣavādin-s will argue that the particles 'api' in the phrase 'svayamapi' occurring in Daharavidyā[^46] and 'ādi' in the phrase “so'pahatapāpmatvādiko'nusandheyaḥ” in Śarīre-bhāvādhikaraṇasūtra [^47] will become useless (vaiyarthyaṁ) and will not serve any purpose. However, this argument is untenable because the successive passages
+The ayoga-vyavacchedapakṣavādin-s will argue that the particles 'api' in the phrase 'svayamapi' occurring in Daharavidyā[^46] and 'ādi' in the phrase “so'pahatapāpmatvādiko'nusandheyaḥ” in Śarīre-bhāvādhikaraṇasūtra[^47] will become useless (vaiyarthyaṁ) and will not serve any purpose. However, this argument is untenable because the successive passages
 
 [[P154]]
 
@@ -429,7 +423,7 @@ Objection: The jīva, in mukti, will remain like an inanimate object (pāṣā�
 
 The upāsaka, discards in his meditation, the aspects of the knowership, etc. which are natural (svābhāvika) to the saṁsāra daśā. Instead, he meditates upon Brahman, himself as qualified with the distinguishing attributes of freedom from sin, etc. Because of the exclusion of the aspects of knowership etc. (jñātṛtvādi-guṇāḥ) in his meditation, according to anyayoga-vyavaccheda interpretation for Tatkratu-nyāya, he does not attain these aspects of knowership etc. in mokṣa. Therefore, in the absence of the aspects of the jñātṛtva, he will remain as an inanimate object—pāṣāṇakalpatva-jaḍatva-jñānaśūnyatva—a situation, one cannot avoid in the anyayoga-vyavacchedapakṣavāda.
 
-Reply: This is not true. The aspect of the knowership etc., which is contracted, limited and conditioned (saṅkucita-aupādhikajñānatva) in the saṁsāra-daśā, is only prohibited in the mukti-daśā. However, on the other hand, the liberated soul shines and manifests in his natural attribute of absolute, un-contracted knowledge—nirupādhikanissaṅkoca- jñānāśrayatva.
+Reply: This is not true. The aspect of the knowership etc., which is contracted, limited and conditioned (saṅkucita-aupādhikajñānatva) in the saṁsāra-daśā, is only prohibited in the mukti-daśā. However, on the other hand, the liberated soul shines and manifests in his natural attribute of absolute, un-contracted knowledge—nirupādhikanissaṅkoca-jñānāśrayatva.
 
 Further, out of the eight attributes taught by Prajāpati, viz., satyasaṅkalpatva—the infallible true will—is of the nature of true knowledge itself. That is, this nirupādhika-jñānāśrayatva (absolute true knowledge), is nothing but satyasaṅkalpatva itself. Because, the jīva in the state of release manifests in his true nature characterised by the qualities of freedom from sin, etc., that include the attribute of
 
@@ -441,7 +435,7 @@ If one approves the theory of jaḍatva to the liberated soul, then it will conf
 
 The Śrībhāṣya clearly states:
 
-न चैवं प्रत्यग्-आत्मनो धर्मिस्वरूपस्य कृत्स्नस्य विज्ञान-घनत्वे ऽपि.[^48]
+न चैवं प्रत्यग्-आत्मनो धर्मि-स्वरूपस्य कृत्स्नस्य विज्ञान-घनत्वे ऽपि.[^48]
 
 There is no part of ātman, which is jaḍa (non-sentient). He is selfluminous in his entirety and there is not even a small part of which depends upon anything outside for luminosity.
 
@@ -449,33 +443,23 @@ In other words, it is fallacious to conclude that the liberated soul enjoys all 
 
 The siddhāntin-s admit both anyayoga-vyavaccheda and ayogavyavaccheda theories in the tradition. Hence, there should not be any conflict for the Śrībhāṣya's declaration, that one cannot exclude the attainment of the quality of satyasaṅkalpatva in liberation.
 
-Anyayoga-vyavaccheda theory will violate the Sūtra-s
-
-“भोगमात्रसाम्यलिङ्गाच्च”[^49] and “विकल्पो ऽविशिष्ट-फलत्वात्”[^50]
+#### Anyayoga-vyavaccheda theory will violate the Sūtra-s “भोगमात्रसाम्यलिङ्गाच्च”[^49] and “विकल्पो ऽविशिष्ट-फलत्वात्”[^50]
 
 [[P157]]
 
-Objection: If one accepts the anyayoga-vyavaccheda interpretation for Tat-kratu-nyāya, then it will conflict with the views for the Sūtra-s
+Objection: If one accepts the anyayoga-vyavaccheda interpretation for Tat-kratu-nyāya, then it will conflict with the views for the Sūtra-s भोगमात्रसाम्यलिङ्गाच्च and विकल्पो ऽविशिष्ट-फलत्वात् and the commentary by the Śrībhāṣya thereof. The reason for this is as follows.
 
-भोगमात्रसाम्यलिङ्गाच्च and विकल्पो ऽविशिष्ट-फलत्वात् and the commentary by
-
-the Śrībhāṣya thereof. The reason for this is as follows.
-
-According to anyayoga-vyavacchedapakṣa, one cannot experience in liberation, the qualities that one excludes in the meditation (anupāsitaākārāḥ), which results in finite experience of Brahman (brahmānubhavavaikalyatva) thereby, negating “paripūrṇa-brahmānubhava”— experiencing Brahman in all His perfections—the summum bonum of liberation.
+According to anyayoga-vyavacchedapakṣa, one cannot experience in liberation, the qualities that one excludes in the meditation (anupāsitaākārāḥ), which results in finite experience of Brahman (brahmānubhavavaikalyatva) thereby, negating “paripūrṇa-brahmānubhava”—experiencing Brahman in all His perfections—the summum bonum of liberation.
 
 In addition, this will conflict with the Śruti text:
 
 तदा विद्वान् पुण्य-पापे विधूय निरञ्जनः परमं साम्यम् उपैति,[^51]
 
-“The Muktātman, who has freed himself from the shackles of karma, attains the highest equality with Brahman”, as well as the Sūtra विकल्पो ऽविशिष्ठ-फलत्वात[^52] that states, “There will be no difference in the
-
-fruits and experience in liberation”.
+“The Muktātman, who has freed himself from the shackles of karma, attains the highest equality with Brahman”, as well as the Sūtra विकल्पो [[ऽविशिष्ठ-फलत्वात|ऽविशिष्ट-फलत्वात्]][^52] that states, “There will be no difference in the fruits and experience in liberation”.
 
 Reply: The above arguments of ayoga-vyavacchedavādin-s are untenable for the following reasons. The Śruti text enjoins,
 
-आत्मा वा अरे द्रष्टव्यः श्रोतव्यो मन्तव्यो निदिध्यासितव्यो मैत्रेयात्मनि
-
-खल्वरे दृष्टे श्रुते मते विज्ञात इदं सर्वं विदितम्[^53]
+आत्मा वा अरे द्रष्टव्यः श्रोतव्यो मन्तव्यो निदिध्यासितव्यो मैत्रेयात्मनि खल्वरे दृष्टे श्रुते मते विज्ञात इदं सर्वं विदितम्[^53]
 
 [[P158]]
 
@@ -483,37 +467,33 @@ That Self (Brahman) alone, should be realised, should be heard, should be reflec
 
 The above methodology of ātmopāsanā envisages—the upāsaka shall meditate as characterized by the attributes of freedom from sin, etc. (apahatapāpmatvādiviśiṣṭa).
 
-The sub-section Ānandādyādhikarana [^54] explains the method of meditation, in the context of describing the essential attributes of Brahman’s Infinitude (anantatva). This enjoins, in all Brahma-vidyā-s, jīva shall meditate on Brahman, as endowed with a divine form (divyamaṅgala-vigraha), distinguished with the tattva-s sentient and the nonsentient matter for its body (cidacid-viśiṣṭa-brahma—sarvaśarīrakatva); and as the seat of auspicious qualities as its svarūpa (the substance). Fruit of this meditation will be, experiencing Brahman in all its perfection (paripūrṇabrahmānubhava).
+The sub-section Ānandādyādhikarana[^54] explains the method of meditation, in the context of describing the essential attributes of Brahman’s Infinitude (anantatva). This enjoins, in all Brahma-vidyā-s, jīva shall meditate on Brahman, as endowed with a divine form (divyamaṅgala-vigraha), distinguished with the tattva-s sentient and the nonsentient matter for its body (cidacid-viśiṣṭa-brahma—sarvaśarīrakatva); and as the seat of auspicious qualities as its svarūpa (the substance). Fruit of this meditation will be, experiencing Brahman in all its perfection (paripūrṇabrahmānubhava).
 
 In the case of anyayoga-vyavacchedapakṣavāda, the released soul (Muktātman) attains the highest equality with Brahman (bhoga-sāmya) and experiences paripūrṇabrahmānubhava that is not limited by the nature of place, time and state (deśa-kāla-avasthā-svarūpa). In addition, there is no difference in the fruit of enjoyment—aviśiṣṭaphalatvat—in all the Brahma-vidyā-s.
 
 [[P159]]
 
-### Objection by Ayoga-vyavacchedavādins:
+**Objection by Ayoga-vyavacchedavādins:**
 
-Anyayoga-vyavacchedavāda will cause a conflict with the Sūtra
-
-संभृति-द्यु-व्याप्त्यपि चातः[^55]
+Anyayoga-vyavaccheda will cause a conflict with the Sūtra संभृति-द्यु-व्याप्त्यपि चातः[^55]
 
 Reply: This Sūtra declares that one should not meditate upon all the attributes in the same vidyā. On the contrary, if one attempts to meditate on all the attributes in all vidyā-s, then this may result in abheda (nondifference) among vidyā-s. Moreover, in all vidyā-s, not all the attributes, become objects for meditation. For example, only in some vidyā-s, where it is required and possible, one meditates upon the attribute of sambhṛtiḥ (invincible powers) along with the attribute of dyuvyāptiḥ (pervasion of heaven-dyuloka). One cannot meditate on only one of the two attributes mentioned above, leaving the other. The words sambhṛtiḥ (invincible powers) and dyuvyāptiḥ (pervasion of heaven) although they are two different words but always denoted only as a compound word (dvandvasamāsaḥ). Because of this property, they are inseparable, and wherever necessary, the meditation will include both together. Although there are some special qualities that denote the essential nature of the Brahman (svarūpa-nirūpaka-dharma) that are, per se, common and necessary to be included in all vidyā-s, however, this will not cause vidyā-abheda. Because of this also, there is no conflict with the sūtra-s Bhogamātrasāmyaliṅgācca and vikalpo-aviśiṣṭa-phalatvāt.
 
 [[P160]]
 
-### Anyayoga-vyavaccheda theory is inconsistent for the sub-section
+#### Anyayoga-vyavaccheda theory is inconsistent for the sub-section Jagadvyāpāravarjādhikaraṇa
 
-### Jagadvyāpāravarjādhikaraṇa
-
-If one grants the theory of anyayoga-vyavaccheda as the correct interpretation for Tat-kratu-nyāya, then the relevance of the prima facie view in the sub-section Jagadvyāpāravarjādhikaraṇa [^56] will be in doubt.
+If one grants the theory of anyayoga-vyavaccheda as the correct interpretation for Tat-kratu-nyāya, then the relevance of the prima facie view in the sub-section Jagadvyāpāravarjādhikaraṇa[^56] will be in doubt.
 
 The prima facie view states, that because of the declaration by the Śruti:
 
-तदा विद्वान् पुण्य-पापे विधूय निरञ्जनः परमं साम्यम् उपैति [^57]
+तदा विद्वान् पुण्य-पापे विधूय निरञ्जनः परमं साम्यम् उपैति[^57]
 
 The Muktātman, who is free of karma, attains the highest equality—parama-sāmyāpatti—with Brahman.
 
 According to the scriptures, the Muktātman has the power of realizing all his wishes (satyasaṅkalpatva). The power to control the Universe (jaganniyantṛtva) and the lordship (jagadīśvaratva) which includes the creation of the Universe (jagadvyāpāratva) which are extraordinary (asādhāraṇa) special attributes, unique to Brahman, if denied to the Muktātman, then the attainment of equality with the Brahman and the power of realizing all his wishes (satyasaṅkalpatva) will be frustrated. In other words, attainment of equality and realizing all wishes are not possible without the power to control the Universe.
 
-### Reply by anyayoga-vyavacchedavādin-s:
+**Reply by anyayoga-vyavacchedavādin-s:**
 
 This argument is untenable. In the case of the anyayogavyavacchedapakṣa for Tat-kratu-nyāya, since the aspect of control of the
 
@@ -521,13 +501,9 @@ This argument is untenable. In the case of the anyayogavyavacchedapakṣa for Ta
 
 universe (jagadvyāpāratva) is not included in the meditation, there is no possibility of attaining the same in liberation. Attainment of equality with Brahman is only that much. For the Muktātman there is no question of attainment of the attribute, such as control of the universe, etc.
 
-For those who meditate on the fivefold-fires (Pañcāgni-vidyāniṣṭha) it is declared that they attain Brahman on liberation—स एनान् ब्रह्म
+For those who meditate on the fivefold-fires (Pañcāgni-vidyāniṣṭha) it is declared that they attain Brahman on liberation—स एनान् ब्रह्म गमयति.[^58] According to anyayoga-vyavacchedapakṣa for Tat-kratu-nyāya, since the fruit is as per the means, it follows logically for the Pañcāgnividyāniṣṭha to include Brahman (brahmaviṣaya-phalakatva) also in his meditation. In keeping with this line of reasoning, the following will be in order. The Śruti declares:
 
-गमयति.[^58] According to anyayoga-vyavacchedapakṣa for Tat-kratu-nyāya,
-
-since the fruit is as per the means, it follows logically for the Pañcāgnividyāniṣṭha to include Brahman (brahmaviṣaya-phalakatva) also in his meditation. In keeping with this line of reasoning, the following will be in order. The Śruti declares:
-
-तदा विद्वान् पुण्य-पापे विधूय निरञ्जनः परमं साम्यम् उपैति [^59]
+तदा विद्वान् पुण्य-पापे विधूय निरञ्जनः परमं साम्यम् उपैति[^59]
 
 The vidvān (upāsaka) freed from his karma attains highest equality in all respects with Brahman in liberation.
 
@@ -535,7 +511,7 @@ Accordingly, the prima facie view favours Muktātman also to attain the power of
 
 [[P162]]
 
-### Anyayoga-vyavaccheda facilitates prima facie view for the sub-section "Jagadvyāpāravarjādhikaraṇa":
+#### Anyayoga-vyavaccheda facilitates prima facie view for the sub-section "Jagadvyāpāravarjādhikaraṇa":
 
 According to anyayoga-vyavacchedavāda for Tat-kratu-nyāya, the end is as per the means. Accordingly, as the upāsaka excludes (varja) in his meditation, the attributes of creation and control of Universe, there is no possibility for him to attain these attributes in liberation. By this, it follows, if one holds the interpretation for Tat-kratu-nyāya according to anyayoga-vyavaccheda then there is no scope to hold the prima facie view for this sub-section. Since there is no argument seen on the above line, there is no restriction to hold the prima facie view as found in the subsection.
 
@@ -543,35 +519,31 @@ Thus, the appropriateness of the interpretation for Tat-kratu-nyāya according t
 
 Hereinafter, the study of the text of topic for this dissertation commences.
 
-(II) Śrī Gopālasūri’s Tatkratunyāyasāraḥ
+### (II) Śrī Gopālasūri’s Tatkratunyāyasāraḥ
 
-Preamble
+#### Preamble
 
 Śrī Gopālasūri’s Tatkratunyāyasāra consists of 50 verses is in the Sragdharā[^60] metre. Let us make an attempt to study the text, to understand the author’s mind, and to bring out the salient points, without sacrificing the details thereof. Perhaps, it is important to present the background for the origin of this work. The text is given in the Annexure I and the śloka number is indicated in the narration wherever appropriate.
 
 [[P163]]
 
-The interpretation of Tat-kratu-nyāya as defined by Vedāntadeśika in his Śrīmad Rahasyatraya-sāra attracted some criticism by some Śrīvaiṣnava scholars belonging to the Teṅkalai sect. In order to counter these views, Śrī Gopālasūri wrote his Tārārtha-sāra, in which he defended the siddhānta of Vedāntadeśika admirably. Seeing this work, one Śrī Nṛsimhācārya (a contemporary of Śrī Gopālasūri) wrote the Tatkratu-nyāya-sāra. In turn, Śrī Gopālasūri authored our present work, which is a refutation’s work of Śrī Nrisimhācharya. It is interesting to note that both the Pūrva-pakṣa and the Siddhānta texts share the same title— Tat-kratu-nyāya-sāraḥ. Of course, Śrī Gopālasūri makes frequent reference to his Tārārthasāra in the present work.
+The interpretation of Tat-kratu-nyāya as defined by Vedāntadeśika in his Śrīmad Rahasyatraya-sāra attracted some criticism by some Śrīvaiṣnava scholars belonging to the Teṅkalai sect. In order to counter these views, Śrī Gopālasūri wrote his Tārārtha-sāra, in which he defended the siddhānta of Vedāntadeśika admirably. Seeing this work, one Śrī Nṛsimhācārya (a contemporary of Śrī Gopālasūri) wrote the Tatkratu-nyāya-sāra. In turn, Śrī Gopālasūri authored our present work, which is a refutation’s work of Śrī Nrisimhācharya. It is interesting to note that both the Pūrva-pakṣa and the Siddhānta texts share the same title—Tat-kratu-nyāya-sāraḥ. Of course, Śrī Gopālasūri makes frequent reference to his Tārārthasāra in the present work.
 
 Now, in the following pages, the text is analysed in a systematic manner juxtaposing the Pūrva-pakṣa and the Siddhānta.
 
-At the outset, the author being a follower of Śrī Ahobila Maṭha, seeks the benediction of the foremost preceptor and founder-pontiff of the Maṭha, H.H. Śrīmad Ādivaṇ Śaṭhakopa-yatīndra-mahādeśika(1338 AD), his immediate preceptors, H.H. Śrī Śaṭhakopa-yatīndra- mahādeśika,
+At the outset, the author being a follower of Śrī Ahobila Maṭha, seeks the benediction of the foremost preceptor and founder-pontiff of the Maṭha, H.H. Śrīmad Ādivaṇ Śaṭhakopa-yatīndra-mahādeśika (1338 AD), his immediate preceptors, H.H. Śrī Śaṭhakopa-yatīndra-mahādeśika, and H.H. Śrī Śaṭhakopa Rāmānujayatīndra mahādeśika, the 33rd and 34th pontifical heads of Śrī Ahobila Maṭha respectively.[^61]
 
-and H.H. Śrī Śaṭhakopa Rāmānujayatīndra mahādeśika, the 33rd and 34
-
-th pontifical heads of Śrī Ahobila Maṭha respectively.[^61]
-
-Next, he pays obeisance to Śrī Rāmānuja, the expounder of Viśiṣṭādvata philosophy and his illustrious follower Śrī Vedāntadeśika— the two great polymaths in the lineage of Śrīvaiṣṇava preceptors—and gratefully acknowledges their contributions to the doctrine of the Viśiṣṭādvaita Vedānta and the Śrīvaiṣṇava theology. These two, after a critical study of the rival schools, refute their philosophies through their
+Next, he pays obeisance to Śrī Rāmānuja, the expounder of Viśiṣṭādvata philosophy and his illustrious follower Śrī Vedāntadeśika—the two great polymaths in the lineage of Śrīvaiṣṇava preceptors—and gratefully acknowledges their contributions to the doctrine of the Viśiṣṭādvaita Vedānta and the Śrīvaiṣṇava theology. These two, after a critical study of the rival schools, refute their philosophies through their
 
 [[P164]]
 
 indisputable exegetical treatises; simultaneously, dispel the darkness of their followers; and thus establish the school of Viśiṣṭādvaita on sound philosophical doctrines, as enunciated in the Vedas, the Brahma-sūtra-s and the Bhagavad-gīta, collectively known as the Prasthāna-traya.
 
-## Anya-yogavyavaccheda and Ayoga-vyavaccheda
+#### Anya-yogavyavaccheda and Ayoga-vyavaccheda
 
-The author starts the work with the semantic assignments on the appropriateness of Anya-yogavyavaccheda and Ayoga-vyavaccheda[^62] — the two types of exclusions in logic—as the canons of interpretations for Tat-kratu-nyāya.[^63]
+The author starts the work with the semantic assignments on the appropriateness of Anya-yogavyavaccheda and Ayoga-vyavaccheda[^62]—the two types of exclusions in logic—as the canons of interpretations for Tat-kratu-nyāya.[^63]
 
-In the opinion of the author, the claim of the opponent: “Interpretation of Tat-kratu-nyāya according to ayoga-vyavaccheda is the most appropriate, conflicts with the Śrībhāṣya,” is a casual one, thoughtlessly made without any substantiation of pramāṇa (testimony), and fanciful. The above assertion of the opponent is a counter statement to what the author stated as his final view (siddhānta) in his other work, the Tārārthasāra. There, the author claims: “The interpretation of Tat-kratunyāya according to anyaayoga-vyavaccheda alone is true, and the same conflicts with the Śrībhāṣya.”
+In the opinion of the author, the claim of the opponent: “Interpretation of Tat-kratu-nyāya according to ayoga-vyavaccheda is the most appropriate, conflicts with the Śrībhāṣya,” is a casual one, thoughtlessly made without any substantiation of pramāṇa (testimony), and fanciful. The above assertion of the opponent is a counter statement to what the author stated as his final view (siddhānta) in his other work, the Tārārthasāra. There, the author claims: “The interpretation of Tat-kratunyāya according to [[anyaayoga-vyavaccheda|anyayoga-vyavaccheda]] alone is true, and the same conflicts with the Śrībhāṣya.”
 
 Vedāntadeśika determines in his Śrīmad Rahasyatraya-sāra as siddhānta, that “The interpretation of Tat-kratu-nyāya according to ayoga-vyavaccheda alone is valid and most appropriate.”[^64] Although, the opponent agrees that it is also possible to offer ayoga-vyavaccheda line of interpretation for the above maxim, nevertheless, contradicts as outlined above, the statement in the Tārārthasāra. To justify his standpoint, the opponent offers some arguments.
 
@@ -581,19 +553,17 @@ Rāmānuja examines both Anya-yogavyavaccheda and Ayogavyavaccheda interpretatio
 
 The interpretation of Tat-kratu-nyāya according to ayogavyavaccheda achieves for the upāsaka, the following. He, who meditates upon whatever auspicious forms of Brahman in whatever manner in this world, will definitely experience (bhagavad-anubhava) those auspicious forms in the same manner, in liberation. There is no ayoga (impossibility) for this. In addition, there is no denial for him to experience those forms not meditated upon (anupāsita-ākāra), as he is bound to experience paripūrṇa-brahmānubhava in liberation. The Śrībhāṣya enunciates only this.
 
-### Significance of bhagavat-śeṣatva and bhāgavata-śeṣatva in the Praṇava
+#### Significance of bhagavat-śeṣatva and bhāgavata-śeṣatva in the Praṇava
 
-The text Tārārtha-sāra explains the significance of the term praṇava. Tāraḥ—praṇavaḥ—defines the mystical monosyllable praṇava (Om), the essence of all the Vedas. The praṇava is a compound of three syllables 'A', 'U' and 'Ma'. The first syllable 'A' (akāra) denotes Lord
-
-Viṣṇu—akārārtho Viṣṇuḥ[^65], the last syllable 'Ma' (makāra)—the jīva. There are two different meanings attributed to the middle syllable'U' (ukāra). The first meaning signifies Goddess Mahālakṣmī—consort of Lord Viṣṇu, while the second is interpreted in the sense of avadhāraṇa— as a particle of emphasis. The first meaning declares the jīva's servitude (śeṣatva) to both the Lord and His Consort. The second meaning indicates: jīva is subservient (śeṣa) only to Lord and no one else. (The jīva
+The text Tārārtha-sāra explains the significance of the term praṇava. Tāraḥ—praṇavaḥ—defines the mystical monosyllable praṇava (Om), the essence of all the Vedas. The praṇava is a compound of three syllables 'A', 'U' and 'Ma'. The first syllable 'A' (akāra) denotes Lord Viṣṇu—akārārtho Viṣṇuḥ[^65], the last syllable 'Ma' (makāra)—the jīva. There are two different meanings attributed to the middle syllable 'U' (ukāra). The first meaning signifies Goddess Mahālakṣmī—consort of Lord Viṣṇu, while the second is interpreted in the sense of avadhāraṇa—as a particle of emphasis. The first meaning declares the jīva's servitude (śeṣatva) to both the Lord and His Consort. The second meaning indicates: jīva is subservient (śeṣa) only to Lord and no one else. (The jīva
 
 [[P166]]
 
-is never subservient to other deities and devotees of other deities). This creates some doubts. When others consider the middle syllable “U”in the sense of avadhāraṇa, then it will mean, the jīva is subservient (śeṣa) only to the Lord; then there arises a question: is he not subservient to His Consort? As an extension, is he not subservient to his preceptor (ācārya), or to Lord’s devotees (bhāgavata-s)?
+is never subservient to other deities and devotees of other deities). This creates some doubts. When others consider the middle syllable “U” in the sense of avadhāraṇa, then it will mean, the jīva is subservient (śeṣa) only to the Lord; then there arises a question: is he not subservient to His Consort? As an extension, is he not subservient to his preceptor (ācārya), or to Lord’s devotees (bhāgavata-s)?
 
-If one concludes that the jīva is subservient only to Lord and to no one else, then it will totally violate the tenets of Rāmānuja’s school, viz. the servitude of the jīva to Lord (bhagavat-śeṣatva) culminates in his subservience to the devotees of Lord (bhāgavata-śeṣatva)[^66]as well, as it is the desire of the supreme Brahman. Thus, the meaning in the sense of avadhāraṇa (emphasis) considered by others as above will not be harmonious with Tat-kratu-nyāya. In other words, the first interpretation of the middle syllable 'U,' c viz. the servitude of the jīva to Lord and His Consort and as culmination to Lord’s devotees as well, adheres to ayogavyavaccheda, and the second meaning in the sense of avadhāraṇa, to Anya-yogavyavaccheda.
+If one concludes that the jīva is subservient only to Lord and to no one else, then it will totally violate the tenets of Rāmānuja’s school, viz. the servitude of the jīva to Lord (bhagavat-śeṣatva) culminates in his subservience to the devotees of Lord (bhāgavata-śeṣatva)[^66] as well, as it is the desire of the supreme Brahman. Thus, the meaning in the sense of avadhāraṇa (emphasis) considered by others as above will not be harmonious with Tat-kratu-nyāya. In other words, the first interpretation of the middle syllable 'U', viz. the servitude of the jīva to Lord and His Consort and as culmination to Lord’s devotees as well, adheres to ayogavyavaccheda, and the second meaning in the sense of avadhāraṇa, to Anya-yogavyavaccheda.
 
-### Paripūrṇa-brahmānubhava and Anya-yogavyavaccheda
+#### Paripūrṇa-brahmānubhava and Anya-yogavyavaccheda
 
 The assertion that the interpretation of Tat-kratu-nyāya should only be according to Anya-yogavyavaccheda is meaningless, and one cannot admit that. If one does, then, it will contradict the decision arrived at in the Brahmasūtra and the Śrībhāṣya (vaco-bheda-doṣaḥ). To explain: all the Brahma-vidyā-s, prescribe meditation upon specific auspicious qualities of Brahman for the chosen vidyā. The upāsaka, due to his limitation, cannot meditate on all the innumerable auspicious qualities
 
@@ -601,7 +571,7 @@ The assertion that the interpretation of Tat-kratu-nyāya should only be accordi
 
 (anantakalyāṇaguṇāḥ) of Brahman, but only upon certain specific auspicious qualities prescribed for his chosen vidyā. The limitation is due to his eligibility, capacity, and inclination to practise a particular vidyā. However, it is determined, that in liberation he attains as fruit, not only those auspicious qualities meditated upon, but also those forms not meditated (anupāsitākāra) upon, thus experiencing Brahman in all His perfections— Paripūrṇa-brahmānubhava, which is the summum bonum of liberation. This is opposed to the view of Anya-yogavyavaccheda interpretation for Tat-kratu-nyāya—in the statement “yattuvācyam” made out in the Tārārthasāra. In the case of Anya-yogavyavacchedavāda the jīva’s experience in liberation is limited only to those qualities that he meditated upon, resulting in incomplete brahmānubhava, and hence he forfeits attainment of Paripūrṇabrahmānubhava. Therefore, Anyayogavyavaccheda interpretation for Tat-kratu-nyāya will contradict the above views, states the author in his Tārārthasāra.
 
-### Anya-yogavyavaccheda explained
+#### Anya-yogavyavaccheda explained
 
 In the statement "śaṅkhaḥ pāṇḍuraḥ eva," the particle of emphasis (avadhāraṇam), viz. "eva," would support Anya-yogavyavaccheda interpretation. That is, in the statement "the conch is white indeed,” the term “indeed” (eva) indicates that the colour of the conch is only white and is devoid of other colours. This particle "eva" excludes (vyavaccheda) the association of other colours such as red, blue etc. (anyayoga). The opponent’s argument: “It is the final decision of the Śrībhāṣya, that in the realized state, the un-meditated aspects (anupāsitākāra) will be excluded or hidden (katipayāpīti); and the text support only Anya-yogavyavaccheda interpretation for Tat-kratu-nyāya,” is not acceptable. The reason for the
 
@@ -609,7 +579,7 @@ In the statement "śaṅkhaḥ pāṇḍuraḥ eva," the particle of emphasis (a
 
 final decision of the Śrībhāṣya is only to point out the various manners (prakāra) in which one experiences liberation (prakāratva-labhyam). In other words, the nature of fruit depends on the manner of the meditation.
 
-### The significance of the term "Itaravyāvṛttiḥ"
+#### The significance of the term "Itaravyāvṛttiḥ"
 
 In his Śrībhāṣya, while refuting the Advaitins’ theory of attributeless-ness (nirviśeṣatva-vāda) for Brahman in the mahāsiddhānta, Rāmānuja explains the term "itaravyāvṛttiḥ" (another difference) as, not a separate object but only a peculiar distinguishing essential quality (dharma-viśeṣaḥ) of the object. For example, when one sees a cow, one sees the object as qualified by its generic character viz. "gotva." When one states, "this is a cow,” it dispels the doubt that it is not a goat, nor a man, nor a tiger etc. The term "gotva" is the distinguishing attribute, which differentiates it from other objects. Therefore this "gotva "is not an object but an attribute. When one sees several cows, their features such as, colour of their skin or the horns etc. distinguish within among themselves. The white cow is different from the one with a black or a brown skin, although all of them are of the same genre. The cows with different colours are other objects—itaravyāvṛtti.
 
@@ -619,7 +589,7 @@ To cite another example, in an assembly, one identifies a person as a man with t
 
 statement "śaṅkhaḥ pāṇḍuraḥ eva," conveys that the conch is indeed white, bereft of other colours that are not recognized. Some will argue that the usage of the particle "eva" here is unnecessary. This argument is untenable. The purpose of the particle "eva" here is only to indicate the pervasion (vyāpakatva) of the white colour in the conch in its entirety. The other colors are "itaravyāvṛtti."
 
-The concept of "itaravyāvṛtti" is applicable to the cases of Anyayogavyavaccheda and ayogavyavvaccheda, as in the case of both, it is essential to distinguish an object or an attribute from others.
+The concept of "itaravyāvṛtti" is applicable to the cases of Anyayogavyavaccheda and [[ayogavyavvaccheda|ayogavyavaccheda]], as in the case of both, it is essential to distinguish an object or an attribute from others.
 
 The prima facie view is that, in whatever manner an upāsaka meditates upon the qualities (guṇas) of Brahman in this world, even so he experiences in the same manner in liberation too. In other words, the upāsaka would not experience in liberation those qualities that were not in the scheme of meditation. The final view is as follows. In this world, it is possible to comprehend and meditate only upon a certain number of qualities of Brahman due to the limitation of the upāsaka. Nevertheless, it will be possible to experience in liberation, those un-meditated qualities also. There is no restriction for this. Further, as is obvious in everyday life, due to one’s inadequate comprehension level, one can hardly comprehend fully about another’s character or the qualities. Because of this, one should not erroneously judge that the other is devoid of the qualities not comprehended by the former. Even so, in the case of meditation, by the divine grace, it will be possible to experience in liberation, the attributes not contemplated upon due to one’s own limitation. "Tat-kratu-nyāya" conveys the meaning that meditation on those qualities that are specific to a particular vidyā, will be essentially
 
@@ -627,13 +597,11 @@ The prima facie view is that, in whatever manner an upāsaka meditates upon the 
 
 experienced in liberation, and in addition, experience of those attributes not meditated up on are not excluded. So this is the meaning conveyed in the Śrībhāṣya, that only the manner in which a form is meditated, even so in the same manner that form would be experienced in liberation.[^67]
 
-अस्य मोक्ष-दशायां यादृशं रूपम् तादृग्-
-
-रूप एवोपासन-वेलायाम् आत्मा ऽनुसन्धेय इत्य् अर्थः
+अस्य मोक्ष-दशायां यादृशं रूपम् तादृग्-रूप एवोपासन-वेलायाम् आत्मा ऽनुसन्धेय इत्य् अर्थः
 
 In other words, the upāsaka experiences in liberation those form that are specific for the chosen vidyā, essentially in the same manner (prakāraḥ) in which he meditated upon and that there is no restriction to experience the forms excluded in meditation. One is certain to experience these forms also in liberation.
 
-### Comparison of the natures of uddeśya and vidheya with respect to anyayogavyavaccheda and ayoga-vyavaccheda
+#### Comparison of the natures of uddeśya and vidheya with respect to anyayogavyavaccheda and ayoga-vyavaccheda
 
 Anything to which one refers to, which one has in one’s mind or view is termed uddeśya; and vidheya signifies, the act of bestowal, or donation, or gift.
 
@@ -651,37 +619,33 @@ From this, it is clear, that when an idea in one’s mind (uddeśya) is openly o
 
 To extend the above analogy in the spiritual realm: in liberation, in addition to the forms (ākāra) meditated upon, the ones excluded in the meditation also will be experienced. This is comparable to the display of vidheya without uddeśya. This is ayoga-vyavaccheda. Therefore, the prima facie view, that the theory of Anya-yogavyavaccheda is the only appropriate interpretation for Tat-kratu-nyāya, is untenable.
 
-### Methodology of meditation explained
+#### Methodology of meditation explained
 
 The Tat-kratu-nyāya states, the fruit is according to the means. Therefore, the jīva should ensure to eschew meditation on the forms that are contradictory to his nature. To realize the desired goal, the upāsaka contemplates ceaselessly on Brahman. Rāmānuja defines meditation thus in the laghusiddhānta section, 1.1.1, of Śrībhāṣya[^68] thus:
 
-ध्यानं च तैल-धारावदविच्छिन्न-स्मृति-सन्तान-रूपम्। ध्रुवास्मृतिः। स्मृति-लम्बे सर्व-ग्रन्थीनां विप्रमोक्षः।
+ध्यानं च तैल-धारावद् अविच्छिन्न-स्मृति-सन्तान-रूपम्। ध्रुवा स्मृतिः। स्मृति-लम्भे सर्व-ग्रन्थीनां विप्रमोक्षः।
 
 Meditation means steady remembrance of the object meditated upon uninterrupted like the steady stream of oil. The scriptural text declares, “When constant remembrance has been attained, all knots (bondages) are rent asunder”.[^69]
 
-Since supreme Brahman is the highest object of meditation, the jīva should abstain from meditating on the inferior insentient (acin-miśratattva) objects, such as "the mind"(manas) or “the vital air” (prāṇa).
+Since supreme Brahman is the highest object of meditation, the jīva should abstain from meditating on the inferior insentient (acin-miśratattva) objects, such as "the mind" (manas) or “the vital air” (prāṇa).
 
 [[P173]]
 
-Asatkāryavāda, Anya-yogavyavaccheda and ayoga-vyavaccheda
+#### Asatkāryavāda, Anya-yogavyavaccheda and ayoga-vyavaccheda
 
 The Sad-vidyā of the Chāndhogya teaches that all this universe of diverse names and forms prior to creation, was only one ‘Sat,’ the everexistent Reality, Paramātman and that without a second.
 
-सद् एव सोम्येदम् अग्र आसीदेकमेवाद्वितीयम्[^70]
+सद् एव सोम्येदम् अग्र आसीद् एकम् एवाद्वितीयम्[^70]
 
-The "eva" in the phrase "sadeva—sat + eva", connotes the particle of emphasis (avadhāraṇam). This term "eva" emphatically declares that in the causal state Brahman denoted by the term "sat" (Existence) alone ("eva") was in existence. It excludes the meaning of Non-Existence (asatvatva). The Advaitin-s argue, that in the causal and the effected states Brahman alone exists; Brahman alone is true (satya), and the world of objects that appear, are mere illusions (māyā)—brahma satyaṁ-jaganmithya. On the other hand, the Viśiṣṭādvaitin-s hold the view, that in the causal state Brahman exists characterised by the sentient (cit) and nonsentient matter (acit ) in a subtle form as Its Body—sūkṣma-cidacid-vastuviśiṣṭa Brahman. In the effected state, Brahman, because of Its divine will (Saṅkalpa) determined and deliberated तद् ऐक्षत, बहु स्यां प्रजायेयेति[^71]—"let
-
-me manifest, let me become manifold"
-
-and thus created this "Universe with names and forms. In this state, Brahman exists, characterized by the sentient and the non-sentient matter (cidacit) in a gross form for Its Body—the “sthūla-cidacid-vastu-viśiṣṭa Brahman.” This particle of emphasis "eva" negates the argument of "asatkāryavāda" i.e. the theory of Non-Existence of the effect in the cause. Brahman alone exists in the beginning and nothing else is, Anya-yogavyavaccheda. Brahman alone is
+The "eva" in the phrase "sadeva—sat + eva", connotes the particle of emphasis (avadhāraṇam). This term "eva" emphatically declares that in the causal state Brahman denoted by the term "sat" (Existence) alone ("eva") was in existence. It excludes the meaning of Non-Existence (asatvatva). The Advaitin-s argue, that in the causal and the effected states Brahman alone exists; Brahman alone is true (satya), and the world of objects that appear, are mere illusions (māyā)—brahma satyaṁ-jaganmithya. On the other hand, the Viśiṣṭādvaitin-s hold the view, that in the causal state Brahman exists characterised by the sentient (cit) and nonsentient matter (acit) in a subtle form as Its Body—sūkṣma-cidacid-vastuviśiṣṭa Brahman. In the effected state, Brahman, because of Its divine will (Saṅkalpa) determined and deliberated तद् ऐक्षत, बहु स्यां प्रजायेयेति[^71]—"let me manifest, let me become manifold" and thus created this Universe with names and forms. In this state, Brahman exists, characterized by the sentient and the non-sentient matter (cidacit) in a gross form for Its Body—the “sthūla-cidacid-vastu-viśiṣṭa Brahman.” This particle of emphasis "eva" negates the argument of "asatkāryavāda" i.e. the theory of Non-Existence of the effect in the cause. Brahman alone exists in the beginning and nothing else is, Anya-yogavyavaccheda. Brahman alone is
 
 [[P174]]
 
 true and the effected world is illusory, the philosophy of Advaitin-s, will lead to Anya-yogavyavaccheda. Brahman is not alone but exists respectively in the causal and the effected states with the sentient and nonsentient matter (cidacit) for Its Body in the subtle (sūkṣma) and gross (sthūla) forms, which is the doctrine of Viśiṣṭādvaita, amounts to ayogavyavaccheda. So if the Pūrvapakṣin argues Anya-yogavyavaccheda for the Sad-vidyā, then he will be supporting the standpoint of the Advaitin-s, asserts the author. Further, he analyses the Advaitin-s’ theory.
 
-In all the meditations, there must be two entities. One is the meditator (the jīva) and the other is the object of meditation (Brahman). Unless there is a difference between these two, the meditation is impossible. If, according to the Advaitin-s, Brahman alone is real and other things are illusion, then the meditator becomes unreal, and results in absurdity. The doctrine that Brahman resides within the jīva as his Inner- Soul (antaryāmin) so that the latter need not go in search of the former elsewhere is the crux of the text "Tat-tvam-asi," the teaching of the "Sadvidyā." The asatkāryavāda violates this.
+In all the meditations, there must be two entities. One is the meditator (the jīva) and the other is the object of meditation (Brahman). Unless there is a difference between these two, the meditation is impossible. If, according to the Advaitin-s, Brahman alone is real and other things are illusion, then the meditator becomes unreal, and results in absurdity. The doctrine that Brahman resides within the jīva as his Inner-Soul (antaryāmin) so that the latter need not go in search of the former elsewhere is the crux of the text "Tat-tvam-asi," the teaching of the "Sadvidyā." The asatkāryavāda violates this.
 
-### The Pañcāgnividyā and Tat-kratu-nyāya
+#### The Pañcāgnividyā and Tat-kratu-nyāya
 
 The Chāndogya-Upaniṣad[^72], the Bṛhadāraṇyaka-Upaniṣad[^73], and the Kauṣītakī Upaniṣad, though briefly, teach the Pañcāgnividyā or the meditation of the five fires. This vidyā relates to the real nature of jīvātman, which is different and distinct from the prakṛti—the Primordial matter, for causing vairāgya (aversion) towards saṁsāra. In this vidyā, the jīvātman on its return from svarga-loka to be born again in a body has to pass through these five-fires (agni-s) in order to find a fresh body. The
 
@@ -695,7 +659,7 @@ To explain briefly: The dyuloka is the fire, in which devas (indriyas—the sens
 
 Brahman, as his Soul (brahmātmakātma-anusandhānam). The Śruti declares, those who practise the Pañcāgnividyā go by the arcirādi path.[^74] The escorting angels lead two kinds of meditators along the arcirādi path.
 
-The first ones meditate upon their jīvātman with this thought:“I am the body of Paramātman,” ( jīvātman as the viśeṣya and Paramātman as viśeṣaṇa), thereby, giving prominence to the jīvātman and a subordinate status to Paramātman. The second class of aspirants meditates upon Brahman with this thought, that “I am Brahman” (that is, Paramātman has me as His body), thereby, giving prominence to Paramātman as the Soul, and a subordinate status as body, to jīvātman. Rāmānuja discusses the pañcāgnividyā and the Tat-kratu-nyāya in the Kāryādhikaraṇa.[^75]
+The first ones meditate upon their jīvātman with this thought: “I am the body of Paramātman,” (jīvātman as the viśeṣya and Paramātman as viśeṣaṇa), thereby, giving prominence to the jīvātman and a subordinate status to Paramātman. The second class of aspirants meditates upon Brahman with this thought, that “I am Brahman” (that is, Paramātman has me as His body), thereby, giving prominence to Paramātman as the Soul, and a subordinate status as body, to jīvātman. Rāmānuja discusses the pañcāgnividyā and the Tat-kratu-nyāya in the Kāryādhikaraṇa.[^75]
 
 An objection: The Śruti “tadya ittham viduḥ” deals with the pañcāgnividyā. The word “tat” signifies the essential nature of jīvātman in the saṁsāra daśā (bondage). There is no mention of Brahman. When such is the case, how can it be said that the reference to this text is to those, who meditate upon the jīvātman, divested of all contact with the prakṛti (primordial matter), but upon him as having Brahman as his Ātman?
 
@@ -703,21 +667,17 @@ Answer: The Śruti declares that those who practise pañcāgnividyā go by the a
 
 [[P177]]
 
-पञ्चाग्नि-विदोऽप्यर्चिरादिनागति-श्रवणात्, अर्चिरादिना गतस्य
+पञ्चाग्नि-विदो ऽप्य् अर्चिरादिना गति-श्रवणात्, अर्चिरादिना गतस्य ब्रह्म-प्राप्त्य्-अपुनर्-आवृत्ति-श्रवणाच् च। अत एव तत्-क्रतु-न्यायात् प्रकृति-विनिर्मुक्त-ब्रह्मात्मकात्मानुसन्धानं सिद्धम्।
 
-ब्रह्म-प्राप्त्य-पुनर्-आवृत्ति-श्रवणाच् च। अत एव तत्-क्रतु-न्यायात्
-
-प्रकृति-विनिर्मुक्त-ब्रह्मात्मकात्मानुसन्धानं सिद्धम्।
-
-The jīvātman who thinks himself as “I, the one, who strictly adheres to the discipline enjoined for one's caste and the stage of one's life (varṇāśrama-dharma-vihita) by the scriptures, meditates upon one's antaryāmin—In-dweller (brahmātmakātmānusandhānam)— with full knowledge of one's servitude (śeṣatva-jñāna) to the Lord.” In this reflection, an element of meditation on the self of the jīvātman is also included. According to Tat-kratu-nyāya, an objection arises here. Will these meditations on the self, continue in liberation also? The reply to the above is as follows: The attributes of the jīvātman and Paramātman are different. The jīvātman while he is here meditates upon the predominant auspicious qualities of Paramātman and in liberation as fruit, experiences these auspicious qualities, and in addition, those un-meditated auspicious qualities, that did not figure in his meditation earlier, due to his personal limitations. Further, in all kinds of upāsana-s, meditation is not possible without a tinge of the jīva-svarūpa, because, among the tattva-s—cit, acit and Īśvara—the jīvātman alone is empowered with the eligibility to undertake meditation. Therefore, it is not a blemish for the jīvātman to stay harmonious with his jīvatma-svarūpa. In addition, while on meditation, it is not possible for the jīvātman to suppress his essential nature, viz. the knowledge of his servitude (śeṣatva-jñāna) to the Lord.
+The jīvātman who thinks himself as “I, the one, who strictly adheres to the discipline enjoined for one's caste and the stage of one's life (varṇāśrama-dharma-vihita) by the scriptures, meditates upon one's antaryāmin—In-dweller (brahmātmakātmānusandhānam)—with full knowledge of one's servitude (śeṣatva-jñāna) to the Lord.” In this reflection, an element of meditation on the self of the jīvātman is also included. According to Tat-kratu-nyāya, an objection arises here. Will these meditations on the self, continue in liberation also? The reply to the above is as follows: The attributes of the jīvātman and Paramātman are different. The jīvātman while he is here meditates upon the predominant auspicious qualities of Paramātman and in liberation as fruit, experiences these auspicious qualities, and in addition, those un-meditated auspicious qualities, that did not figure in his meditation earlier, due to his personal limitations. Further, in all kinds of upāsana-s, meditation is not possible without a tinge of the jīva-svarūpa, because, among the tattva-s—cit, acit and Īśvara—the jīvātman alone is empowered with the eligibility to undertake meditation. Therefore, it is not a blemish for the jīvātman to stay harmonious with his jīvatma-svarūpa. In addition, while on meditation, it is not possible for the jīvātman to suppress his essential nature, viz. the knowledge of his servitude (śeṣatva-jñāna) to the Lord.
 
 [[P178]]
 
-To explain: the consciousness, that the Lord is Śeṣī and the meditating self is śeṣa will always be running as an undercurrent in all his activities. In liberation, this śeṣatva-jñāna of the jīvātman fully manifests. However, in the case of Pañcāgnividyā, meditation on the jīvātman assumes greater importance. Here, he meditates on how he crossed the five stages of evolution to attain his body assumes significance. In addition, in this vidyā the mediation upon the body-soul relationship— śarīra-śarīri- bhāva, between jīvātman and Paramātman, is paramount. The jīvātman meditates on the nature of his ātman as distinct from the body and others and realizes that ātman is having Brahman as its Inner self.[^77] However, in liberation this knowledge of Pañcāgni will not continue. Instead,—the knowledge of his eternal servitude to Lord and extending eternal blemish-less service unto Him is his essential nature— will predominantly manifest. This knowledge is only additional to his other attainments in liberation. This is consistent with the interpretation of Tat-kratu-nyāya according to ayogavayavaccheda.
+To explain: the consciousness, that the Lord is Śeṣī and the meditating self is śeṣa will always be running as an undercurrent in all his activities. In liberation, this śeṣatva-jñāna of the jīvātman fully manifests. However, in the case of Pañcāgnividyā, meditation on the jīvātman assumes greater importance. Here, he meditates on how he crossed the five stages of evolution to attain his body assumes significance. In addition, in this vidyā the mediation upon the body-soul relationship—śarīra-śarīri-bhāva, between jīvātman and Paramātman, is paramount. The jīvātman meditates on the nature of his ātman as distinct from the body and others and realizes that ātman is having Brahman as its Inner self.[^77] However, in liberation this knowledge of Pañcāgni will not continue. Instead,—the knowledge of his eternal servitude to Lord and extending eternal blemish-less service unto Him is his essential nature—will predominantly manifest. This knowledge is only additional to his other attainments in liberation. This is consistent with the interpretation of Tat-kratu-nyāya according to [[ayogavayavaccheda|ayogavyavaccheda]].
 
-### Tat-kratu-nyāya in Śarīre-bhāvādhikaraṇa
+#### Tat-kratu-nyāya in Śarīre-bhāvādhikaraṇa
 
-In the sub-section Śarīre-bhāvādhikarana[^78] of the Vedāntadīpa,[^79] Śrī Rāmānuja interprets the text "Tattvamasi," as: “He (the Imperishable), is an In-dweller in you, and therefore the meditation must be upon Paramātman, as the soul of jīvātman (brahmātmaka).”The jīvātman is the self of his body, and Paramātman being the inner Self of the jīvātman, controls both the jīvātman and his body. According to Tat-kratu-nyāya, the form of attainment is as per the means. The jīvātman who is meditating upon Paramātman as his inner Self, attains liberation, along with his mortal body or not, is the doubt. Regarding this, in his
+In the sub-section Śarīre-bhāvādhikarana[^78] of the Vedāntadīpa,[^79] Śrī Rāmānuja interprets the text "Tattvamasi," as: “He (the Imperishable), is an In-dweller in you, and therefore the meditation must be upon Paramātman, as the soul of jīvātman (brahmātmaka).” The jīvātman is the self of his body, and Paramātman being the inner Self of the jīvātman, controls both the jīvātman and his body. According to Tat-kratu-nyāya, the form of attainment is as per the means. The jīvātman who is meditating upon Paramātman as his inner Self, attains liberation, along with his mortal body or not, is the doubt. Regarding this, in his
 
 [[P179]]
 
@@ -725,17 +685,15 @@ Vedāntadīpa Śrī Rāmānuja answers this doubt. The jīvātman acquired this 
 
 Therefore, according to Tat-kratu-nyāya, in the state of liberation the quantum of attainment and experience of attributes are definitely, in excess of what one meditates upon here, which is consistent according to ayoga-vyavaccheda interpretation for the maxim of Tat-kratu.
 
-### Relevance of Tat-kratu-nyāya in Kāryādhikaraṇa
+#### Relevance of Tat-kratu-nyāya in Kāryādhikaraṇa
 
-The application of the principle of Tat-kratu-nyāya is specific in the Kāryādhikaraṇa-sūtra "apratikālambanānnayatīti bādharāyaṇaḥ, ubhayathā ca doṣāt tatkratuśca.[^82] The ātivāhika-s—the Escorting Angels—lead all except those who meditate on the symbols (pratīka), so says Bādarāyaṇa; because both the other views (of Bādari and Jaimini) are erroneous, and there is also the maxim known as Tat-kratu-nyāya: “One becomes what one meditates upon.” Who takes to Apratīkālambanam? There are two classes of meditators: “One, who meditates upon the jīva with the thought, that “I am the body of Brahman” (the jīva as the
+The application of the principle of Tat-kratu-nyāya is specific in the Kāryādhikaraṇa-sūtra "apratikālambanānnayatīti [[bādharāyaṇaḥ|bādarāyaṇaḥ]], ubhayathā ca doṣāt tatkratuśca.[^82] The ātivāhika-s—the Escorting Angels—lead all except those who meditate on the symbols (pratīka), so says Bādarāyaṇa; because both the other views (of Bādari and Jaimini) are erroneous, and there is also the maxim known as Tat-kratu-nyāya: “One becomes what one meditates upon.” Who takes to Apratīkālambanam? There are two classes of meditators: “One, who meditates upon the jīva with the thought, that “I am the body of Brahman” (the jīva as the
 
 [[P180]]
 
-Viśeṣya—the subject, and Brahman as Viśeṣaṇa—the adjective,[^83](thereby,
+Viśeṣya—the subject, and Brahman as Viśeṣaṇa—the adjective,[^83] thereby, giving prominence to the jīva, and a subordinate place to Brahman). The other one, who meditate upon Brahman with this thought, that "I am Brahman" (that is, Brahman, has this jīva as His body),[^84] giving prominence to Brahman as Soul and a subordinate place as body to the jīva. According to the Śruti, the ātivāhika-s escort the above class of meditators, travel by the path of light and attain the supreme Brahman. If the meditation is not in accordance with the above line, it will result in pratīkopāsana, which is, meditating upon symbols; meditating on any one of the fifteen objects mentioned in the bhūmavidyā, beginning with nāma (the name) and ending with prāṇāḥ (the vital-airs).[^85] However, these do not come under the two classes of people mentioned above as they do not meditate on Brahman and the ātivāhika-s do not lead these in the arcirādipath. However, if the jīva meditates exclusively on his ātman (svātmopāsana), then it will result in kaivalyopāsana, a state above bondage but below liberation. This is one kind of pratīkopāsana.
 
-giving prominence to the jīva, and a subordinate place to Brahman). The other one, who meditate upon Brahman with this thought, that "I am Brahman"(aha (that is, Brahman, has this jīva as His body),[^84] giving prominence to Brahman as Soul and a subordinate place as body to the jīva. According to the Śruti, the ātivāhika-s escort the above class of meditators, travel by the path of light and attain the supreme Brahman. If the meditation is not in accordance with the above line, it will result in pratīkopāsana, which is, meditating upon symbols; meditating on any one of the fifteen objects mentioned in the bhūmavidyā, beginning with nāma (the name) and ending with prāṇāḥ (the vital-airs).[^85] However, these do not come under the two classes of people mentioned above as they do not meditate on Brahman and the ātivāhika-s do not lead these in the arcirādipath. However, if the jīva meditates exclusively on his ātman (svātmopāsana), then it will result in kaivalyopāsana, a state above bondage but below liberation. This is one kind of pratīkopāsana.
-
-### Tat-kratu-nyāya and Sāṅkhya system
+##### Tat-kratu-nyāya and Sāṅkhya system
 
 The Sāṅkhya-s admit two realities (tattva-s) viz. prakṛti, (the primordial matter) and Puruṣa. The three guṇa-s, viz. sattva, rajas and tamas characterize the prakṛti. When all these three are in equilibrium, it is the material cause of the world. When their equilibrium is upset, then evolution takes place and in this respect, it is dynamic. During the evolution, prakṛti transforms itself and differentiates into a multiplicity of objects in the presence of Puruṣa. Dissolution follows evolution. In dissolution, the physical existence of all the objects merges back into
 
@@ -755,7 +713,7 @@ According to the Sāṅkhya system, the self, while in the state of meditation p
 
 absolute consciousness, which is termed as the state of liberation in this school. In other words, liberation connotes, severing of all connections with prakṛti and remaining in a state of isolation. This, severing of all connections with prakṛti is nothing but the state of action alone (kartṛtva). The state of knowledge— jñātṛtva, is having an element of the kartṛtva too, which is hidden (antargatatva) in the former and cannot exist separately. Hence, the self, while in mediation cannot remain in the state of pure consciousness alone without the kartṛtva. Because of this, the self acquires the action too, in addition to the knowledge in the state of release. Because of this, according to Tat-kratu-nyāya, it is reasonable to conclude that the self, while in the state of meditation possesses action also in addition to knowledge. If this is not so, then the endowment of knowledge itself will become futile, criticizes the author.
 
-### Tat-kratu-nyāya and Yoga system
+#### Tat-kratu-nyāya and Yoga system
 
 The role of Īśvara and his significance is analysed in the Yoga philosophy, propounded by Hiraṇyagarbha, the four-faced effected Brahmā. In this system of philosophy, it is not necessary for the jīva, in the bound state to meditate on Īśvara in order to attain liberation, and offer any service unto Him after the release. The jīva remains in an isolated state. Further, Īśvara does not have any function such as creation, sustenance, or dissolution. These are all the functions of prakṛti, the primordial matter, which creates under the direction of Īśvara. The concept of liberation for the jīva in this school of philosophy is to get him released from the influence of prakṛti by severing all his connections with it, and remain in a state of isolation, without mingling with Īśvara. In other words, the jīva finds no use for Īśvara in the state of meditation, nor
 
@@ -763,7 +721,7 @@ The role of Īśvara and his significance is analysed in the Yoga philosophy, pr
 
 does he attain Him in the state of release, which violates the principle of Tat-kratu-nyāya. Therefore, the author wonders about the importance of Īśvara in this philosophy. In his Śrībhāṣya Rāmānuja rejects this Yoga system of thought as untenable. If Īśvara is merely the efficient cause, then by the knowledge of one, knowledge of all will not be possible. Since the knowledge of prakṛti will not give one, the knowledge of sentient souls, because they are not its products. Nor can the knowledge of Īśvara result in the knowledge of the sentient souls, as they are not the products of Īśvara, who, according to the Yoga system, is merely the efficient cause and not the material cause also. The author concludes that the above theory is not consistent with Tat-kratu-nyāya.
 
-### The Pañcāgnividyāniṣṭha and the Sāṅkhya system
+#### The Pañcāgnividyāniṣṭha and the Sāṅkhya system
 
 Objection: Some claim that the practitioners of the five-fold fire worship (Pañcāgnividyāniṣṭha) attain liberation by simply meditating upon their selves as free from the influence of the matter (prakṛti-viyuktaātmānusandhāna). This is against the rule of Tat-kratu-nyāya. Because even in the Sāṅkhya system, one attains mokṣa i.e. by meditating on the self as free from the Matter, without the help of an external agency like Īśvara. Then where is the distinction between these two?
 
@@ -775,7 +733,7 @@ by severing the shackles of saṁsāra. The following explains the basis for thi
 
 “The Scriptures declare that the worshippers of five-fold fires travel by the path of light. Those who travel by the path of light attain Brahman and do not return to this world. Therefore, Tat-kratu-nyāya accomplishes in the case of Pañcāgnividyāniṣṭha, the meditation upon the self as being bereft of matter (prakṛti-vinirmukta) and has supreme Brahman as his inner-self.” [^86] Hence, this aspect distinguishes the Pañcāgnividyāniṣṭha from the Sāṅkhya.
 
-### Tat-kratu-nyāya and meditation on Hiraṇyagarbha
+#### Tat-kratu-nyāya and meditation on Hiraṇyagarbha
 
 When the interpretation of Tat-kratu-nyāya is according to ayogavyavaccheda, then the meditation on Hiraṇyagarbha, the four-faced effected Brahmā, excludes only the non-attainment (ayoga— impossibility) of Hiraṇyagarbha as fruit. There is no exclusion for the attainment of Brahman, although the nature of this fruit is at variance with that of attainment of Hiraṇyagarbha. In the absence of any specific statement to exclude the other fruit, it follows that there is no exclusion to the attainment of Hiraṇyagarbha and Brahman as well. There is no doubt in this. Therefore, ayoga-vyavaccheda achieves as fruit, attainment of Hiraṇyagarbha and additionally Brahman as well.
 
@@ -795,7 +753,7 @@ Further, in the case of the meditator, who leaves the body at the end of the kar
 
 knowledge. Hence, it is untenable to claim that attainment of Hiraṇyagarbha and Brahman will happen simultaneously.
 
-### Śarīre-bhāvādhikaraṇa refutes Anya-yogavyavaccheda interpretation for Tat-kratu-nyāya
+#### Śarīre-bhāvādhikaraṇa refutes Anya-yogavyavaccheda interpretation for Tat-kratu-nyāya
 
 The claim: “The forms that are excluded in the meditation (anupāsita-ākāra) are also excluded in the fruit, and hence, anya-yogavyavaccheda is the most appropriate interpretation for Tat-kratu-nyāya and not ayoga-vyavaccheda,” is unfair and does not stand to reason. In addition, the argument that, if the Śrībhāṣya does not admit anya-yogavyavaccheda interpretation for Tat-kratu-nyāya, then the commencement of the sub-section Śarīre-bhāvādhikaraṇa itself becomes an exercise in futility (vyartha), is also unacceptable. If one admits the above, then the wording of siddhānta-sūtra itself requires modification.
 
@@ -817,7 +775,7 @@ The opponent, while refuting the theory of ayogavyavacchedavādins for the sūtr
 
 The Chāndogyopaniṣad describes an episode, in which, the celestial beings Indra and Virocana representing the gods (deva-s) and the demons (asura-s) respectively, approached Prajāpati—ātma bhūḥ—and prayed separately, one after another, to teach them about the knowledge of the Self (ātma-jñāna). Prajāpati, obliged them by teaching the true nature of the jīva (jīvatma-svarūpa), characterized by eight noble qualities such as freedom from sin, (all that is defiling), old age, death, grief, hunger and thirst, who is of true desires and whose true will is infallible— is to be sought. [^91]
 
-### Tat-kratu-nyāya and the nature of the jīva in the state of release
+#### Tat-kratu-nyāya and the nature of the jīva in the state of release
 
 Tat-kratu-nyāya declares, the meditation should be on the form of attainment. The Ātmatvopāsanādhikaraṇa[^92] enjoins jīva should meditate
 
@@ -831,9 +789,9 @@ To explain: The Śarīre-bhāvādhikaraṇa sūtra, "eka ātmanaḥ śarīre bh�
 
 attainment. In other words, the state of release cannot include the kārmic aspects of doership, etc. of the bound state. In addition, the nature of the fruits of attainment of svargaloka and the attainment of brahmānubhava are not equal and it is absurd to equate them.
 
-The attainment of svarga is inferior to that of attainment of the exalted Brahman. In addition, one’s tenure at svargaloka is ephemeral. Upon exhausting the meritorious deeds (puṇya) one has to return to this world to continue the bound life.[^95] In contrast, mokṣa is eternal and the mukta-jīva (the released-soul) does not return to this world to experience the effects of karma. Further, the manifestation of jīva-svarūpaāvirbhāva, characterized by the attributes of freedom from sin, etc. is impossible to happen in the inferior worlds such as svargaloka and so on. Therefore, the fruit of attainment in mokṣa has more respectability (gaurava). Then what will be the nature of fruit that Tat-kratu-nyāya accomplishes? The nature of the fruit that the muktātman attains in the mokṣa-daśa, is of the form of pure-self characterized by the attributes of freedom from sin, etc. (apahatapāpmatvādi-viśiṣṭa-pariśuddhātmasvarūpa). This is also evident from the siddhānta sūtra, vyatirekas tadbhāvabhāvitvānna tūpalabdhivat,96 which states, whatever form the jīva attains in mokṣa, the same form should figure in his scheme of meditation also. This is according to Tat-kratu-nyāya.
+The attainment of svarga is inferior to that of attainment of the exalted Brahman. In addition, one’s tenure at svargaloka is ephemeral. Upon exhausting the meritorious deeds (puṇya) one has to return to this world to continue the bound life.[^95] In contrast, mokṣa is eternal and the mukta-jīva (the released-soul) does not return to this world to experience the effects of karma. Further, the manifestation of jīva-svarūpaāvirbhāva, characterized by the attributes of freedom from sin, etc. is impossible to happen in the inferior worlds such as svargaloka and so on. Therefore, the fruit of attainment in mokṣa has more respectability (gaurava). Then what will be the nature of fruit that Tat-kratu-nyāya accomplishes? The nature of the fruit that the muktātman attains in the mokṣa-daśa, is of the form of pure-self characterized by the attributes of freedom from sin, etc. (apahatapāpmatvādi-viśiṣṭa-pariśuddhātmasvarūpa). This is also evident from the siddhānta sūtra, vyatirekas tadbhāvabhāvitvānna tūpalabdhivat,[^96] which states, whatever form the jīva attains in mokṣa, the same form should figure in his scheme of meditation also. This is according to Tat-kratu-nyāya.
 
-### Meditation on several qualities (guṇāḥ) or attributes:
+#### Meditation on several qualities (guṇāḥ) or attributes:
 
 When a single teaching or instruction (upadeśaḥ) is sufficient to achieve the desired goal, what is the necessity for the scriptures to enjoin so many teachings, is the doubt, raised by the author and he offers the
 
@@ -855,7 +813,7 @@ Therefore, the upāsaka has to eschew the aspects of the bound state (bandhākā
 
 However, the elimination of bondage will not be possible on its own. The acquisition of (jñāna) knowledge alone results in the release from bondage (jñānāt mokṣaḥ). This is the view of the pūrvapakṣin. But, the argument that release from the shackles of bondage with the dawn of knowledge will be similar to the school of Advaita. Because, according to their philosophy, Brahman alone is true (satyam) and the world is illusory (mithyā). Therefore, this nescience (avidyā)—that the body is only illusory and terminates with the enlightenment of true knowledge (tattvajñāna)—is their philosophy. Whereas, in Rāmānuja’s system of though, Viśiṣṭādvaita, the body is true (satya) and is a product of one’s own karma. Then how the release from the bondage is accomplished? By developing a deep devotion (bhakti) to the Lord, and meditating upon Him with the knowledge, soaked in loving devotion (bhaktirūpāpanna-jñāna), which alone secures the grace of God, who, out of His boundless compassion, bestows the release from the bondage. In other words, upāsaka meditates with loving devotion on Brahman with the knowledge of his eternal servitude to Lord (paraśeṣataikarasa-svasvarūpa-jñāna) and his ātman as the body of Brahman (brahmātmakātman). Due to the grace of Lord, this meditation with loving devotion of the upāsaka secures as fruit, the bliss of liberation (mokṣānanda). This is the essence of Rāmānuja’s Viśiṣṭādvaita system of philosophy. This is precisely according to Tat-kratu-nyāya.
 
-### Attributes of the fruit of Svarga and Brahmanubhava compared
+#### Attributes of the fruit of Svarga and Brahmanubhava compared
 
 In order to attain and enjoy the svarga loka, a qualified person performs the sacrifices (yaja-s) as enjoined in the scriptures. Some of the qualifications to perform the sacrifices are; the person should be a male,
 
@@ -867,7 +825,7 @@ The aspirant, at the end of his life, attains the svarga-loka as fruit, by assum
 
 [[P195]]
 
-### Methodology for meditation
+#### Methodology for meditation
 
 How the upāsaka should meditate on his ātman, is the doubt. Should he meditate on the aspects of the saṁsāradaśā that characterize the deeds of his merits and demerits (puṇya-pāpa-viśiṣṭa-svarūpa). This form of meditation will not secure him the release from bondage, because Tat-kratu-nyāya states the fruit is as per the means.[^102] Contemplating on the prospective bliss that he is likely to attain in liberation (mokṣānanda) and accordingly do meditation is another way. In addition to the above, meditation upon his ātman, as the pure self (śuddhātmasvarūpa), is another means. Truly, the merits or demerits do not affect the pure self.
 
@@ -883,7 +841,7 @@ Therefore, according to Tat-kratu-nyāya, it is essential that he shall meditate
 
 It is obvious that according to Tat-kratu-nyāya these are not attainable in the meditation on the pure self (kaivalyopāsana). Therefore, to interpret different meanings for the term "ādi," will violate the sūtra, "brāhmeṇa jaiminiḥ upanyāsādibhyaḥ."
 
-### Nature of jīvātman
+#### Nature of jīvātman
 
 Prajāpati taught jīvātman’s eight essential attributes as
 
@@ -923,25 +881,13 @@ The opponent claims, that the commentaries offered in the Śrībhāṣya and the
 
 In his Śrībhāṣya Rāmānuja states in the Daharādhikaraṇa,[^115]
 
-ब्रह्म-प्रेप्सोर्हि जीवात्मन: स्वरूपं च ज्ञातव्यम् एव; स्वयम् अपि कल्याण-गुण एव सन्
-
-अनवधिकातिशयासंख्येय- कल्याण-गुण-गणं परं ब्रह्मानुभविष्यतीति ब्रह्मोपासन-
-
-फलान्तर्ग-तत्वात् स्वरूप याथात्म्य विज्ञानस्य
+ब्रह्म-प्रेप्सोर् हि जीवात्मनः स्वरूपं च ज्ञातव्यम् एव; स्वयम् अपि कल्याण-गुण एव सन् अनवधिकातिशयासंख्येय-कल्याण-गुण-गणं परं ब्रह्मानुभविष्यतीति ब्रह्मोपासन-फलान्तर्गतत्वात् स्वरूप-याथात्म्य-विज्ञानस्य
 
 It is necessary for the upāsaka who is meditating on Brahman, to know the essential nature of the jīva too. He, being (svayamapi) the seat of auspicious qualities, and meditating on the innumerable auspicious qualities of Brahman will become the fruit of such brahmopāsana. Because, the fruit of such meditation in the realized state is, that the jīva manifests in his true nature—sva-svarūpa-yāthātmya, which is inherent in the fruit—(phalāntargatatvāt). Therefore, it is essential that he remain even so in the state of meditation (thinking of his true nature).
 
 Sudarśanasūri in his Śrutaprakāśikā explains the word "svayamapi" mentioned in the Śrībhāṣya thus:
 
-"स्वयम् अपीति प्राप्यान्तर्भावात् तस्य ज्ञातव्यत्वं अततस्त-ज्ञानं
-
-दहर-विद्योपयोगीत्यर्थः॥ ननु तर्हि विशेषणतयोपास्यत्वाज्जीवस्य ज्ञातव्यत्वे
-
-वक्तव्ये, प्राप्यान्तर्भावात् ज्ञातव्यतोक्तिः किं-निबन्धना॥उच्यते। "आत्मेति
-
-तूपगच्छन्ति" इति वक्ष्यमाणस्य जीवात्म-वेदनस्य प्राप्यान्तर्भावानिबन्धनत्वं हि,
-
-'व्यतिरेकस् तद् भाव-भावित्वात्' इत्य् अत्र वक्ष्यते; तस्माद् इति।
+"स्वयम् अपीति प्राप्यान्तर्भावात् तस्य ज्ञातव्यत्वम् [[अततस्त-ज्ञानं|अतस् तज्-ज्ञानं]] दहर-विद्योपयोगीत्य् अर्थः॥ ननु तर्हि विशेषणतयोपास्यत्वाज् जीवस्य ज्ञातव्यत्वे वक्तव्ये, प्राप्यान्तर्भावात् ज्ञातव्यतोक्तिः किं-निबन्धना॥ उच्यते। "आत्मेति तूपगच्छन्ति" इति वक्ष्यमाणस्य जीवात्म-वेदनस्य [[प्राप्यान्तर्भावानिबन्धनत्वं|प्राप्यान्तर्भाव-निबन्धनत्वं]] हि, 'व्यतिरेकस् तद्-भाव-भावित्वात्' इत्य् अत्र वक्ष्यते; तस्माद् इति।
 
 [[P201]]
 
@@ -949,7 +895,7 @@ As jīva remains as an attribute (aṁśa-viśeṣaṇa) of Brahman, it is neces
 
 For an aspirant of liberation, apart from possessing the knowledge of the true natures of the object of attainment (upāsya-svarūpa), and the means to be adopted (upāsana-svarūpa), even so, it is necessary for him to know the essential true nature of the meditator (upāsaka-svarūpa). Why is it essential to know all about the three? What is the basis for this (kiṁnibandhanā)? The commentator Sudarśanasūri, raises the above questions and answers as follows:
 
-“The sūtra, “ātmeti tūpagacchanti grāhayanti ca” [^116] declares that the upāsaka shall meditate thinking himself as the body of Brahman, as this knowledge of jīva is inherent (prāpyāntarbhāvaḥ) in the fruit of attainment. Where is this discernible? The sūtra— vyatirekastadbhāvabhāvitvāt na tūpalabdhivat[^117] underscores this aspect.”
+“The sūtra, “ātmeti tūpagacchanti grāhayanti ca”[^116] declares that the upāsaka shall meditate thinking himself as the body of Brahman, as this knowledge of jīva is inherent (prāpyāntarbhāvaḥ) in the fruit of attainment. Where is this discernible? The sūtra—vyatirekastadbhāvabhāvitvāt na tūpalabdhivat[^117] underscores this aspect.”
 
 In other words, the knowledge of jīva (jīvātma-vedanasya), that he is the body of Brahman is inherent in the fruit of attainment. That is, jīvasvarūpa too is included in the objects of meditation. This is obvious in the declaration of the sūtra "tat bhāvabhāvitvāt" which indicates, that jīva has to meditate on whatever form he will attain as fruit (phala-prāpti) in liberation, which is, attaining his true form (jīvātmasvarūpa) characterized by the attributes of freedom from sin, etc. (aphatapāpmatvādiguṇaviśiṣṭa-jīvātma-svarūpa).
 
@@ -977,19 +923,19 @@ Being an inseparable attribute (viśeṣaṇa) of Brahman, it is essential for t
 
 This is what the Śrībhāṣya and the Śrutaprakāśikā state on the sūtra "anyārthaśca parāmarśaḥ," and not as interpreted by the opponent, says the author.
 
-### Muktātman and Paramātman
+#### Muktātman and Paramātman
 
-As already stated, the sūtra, “Ātmeti tūpagacchanti grāyanti ca”[^119] teaches the method of meditation. Although the Śāstra-s declare that jīvātman and Paramātman are different, this sūtra teaches that jīvātman should meditate upon Paramātman as his Ātman. This is because, according to Tat-kratu-nyāya, the fruit will be in accordance with the means. The fruit that jīvātman enjoys in liberation will be quite similar to the meditation he had done. So it is determined that the meditator meditates on Brahman as his own Ātman. He should have the knowledge that just as he (the self) and his insentient body are different, even so, he and his Inner controller (Paramātman) are different from each other.
+As already stated, the sūtra, “Ātmeti tūpagacchanti [[grāyanti|grāhayanti]] ca”[^119] teaches the method of meditation. Although the Śāstra-s declare that jīvātman and Paramātman are different, this sūtra teaches that jīvātman should meditate upon Paramātman as his Ātman. This is because, according to Tat-kratu-nyāya, the fruit will be in accordance with the means. The fruit that jīvātman enjoys in liberation will be quite similar to the meditation he had done. So it is determined that the meditator meditates on Brahman as his own Ātman. He should have the knowledge that just as he (the self) and his insentient body are different, even so, he and his Inner controller (Paramātman) are different from each other.
 
 [[P204]]
 
-The jīva should meditate with the knowledge that just as his insentient body is controlled by him, even so, Paramātman— his Inner Self—Antaryāmin, controls both him and his body. This has been clearly enunciated in the Antaryāmi Brāhmaṇa texts. The author is critical of the view of the opponent, that "the jīva and Brahman are identical", is the result of his not understanding the import of the final decision arrived at for the sūtra “avibhāgena dṛṣṭatvāt.” [^120]
+The jīva should meditate with the knowledge that just as his insentient body is controlled by him, even so, Paramātman—his Inner Self—Antaryāmin, controls both him and his body. This has been clearly enunciated in the Antaryāmi Brāhmaṇa texts. The author is critical of the view of the opponent, that "the jīva and Brahman are identical", is the result of his not understanding the import of the final decision arrived at for the sūtra “avibhāgena dṛṣṭatvāt.”[^120]
 
-The final view of the above sūtra is:— the muktātman enjoys his self without separation from Brahman. The sūtra declares “dṛṣṭatvāt”— this is according to the Śāstra-s. The muktātman attains his true nature due to the annihilation of nescience—avidyā, the root cause of contraction (saṅkucita) of his attributive knowledge (dharmabhūtajñāna), and hence he realizes Brahman. In liberation, the muktātman exists separately manifesting in his true nature; and Brahman exists separately. However, the latter remains as the Inner controller of the former for which there is no conflict. The object of meditation is only to get release from bondage.
+The final view of the above sūtra is:—the muktātman enjoys his self without separation from Brahman. The sūtra declares “dṛṣṭatvāt”—this is according to the Śāstra-s. The muktātman attains his true nature due to the annihilation of nescience—avidyā, the root cause of contraction (saṅkucita) of his attributive knowledge (dharmabhūtajñāna), and hence he realizes Brahman. In liberation, the muktātman exists separately manifesting in his true nature; and Brahman exists separately. However, the latter remains as the Inner controller of the former for which there is no conflict. The object of meditation is only to get release from bondage.
 
-### Validity of anumāna in the meditation and fruit of attainment
+#### Validity of anumāna in the meditation and fruit of attainment
 
-In an inference—anumāna, there are three constituents viz. pakṣa, sādhya and hetuḥ.The aspect of meditation on Brahman as the Ātman of jīvātman (brahmātmaka-cintanam) is the pakṣa—the proposition that requires a proof in a syllogism.Manifesting in his essential nature characterized by the eight attributes such as freedom from sin, etc., by the muktātman and his enjoyment of the highest degree of equality with Brahman (sāmyāpatti-mokṣa), is sādhya—the object to be achieved. The act of meditation on Brahman, that accomplishes severing of bondage and
+In an inference—anumāna, there are three constituents viz. pakṣa, sādhya and hetuḥ. The aspect of meditation on Brahman as the Ātman of jīvātman (brahmātmaka-cintanam) is the pakṣa—the proposition that requires a proof in a syllogism. Manifesting in his essential nature characterized by the eight attributes such as freedom from sin, etc., by the muktātman and his enjoyment of the highest degree of equality with Brahman (sāmyāpatti-mokṣa), is sādhya—the object to be achieved. The act of meditation on Brahman, that accomplishes severing of bondage and
 
 [[P205]]
 
@@ -997,9 +943,9 @@ attainment of highest equality with Brahman, is the hetu—the reason for the in
 
 The jīva, meditates on Brahman with the thought, that the latter is his Self (brahmātmaka). This meditation achieves him as fruit, the freedom from the shackles of saṁsāra, manifestation in his true nature, and the attainment of highest equality with Brahman.
 
-The prima facie view (anya-yoga-vyavaccheda-vāda), that the jīva should meditate only on the form of attainment as that form alone is included to the fruit of attainment (prāpyāntarbhāva- uktaḥphalagaviṣayatārūpa), is untenable.
+The prima facie view (anya-yoga-vyavaccheda-vāda), that the jīva should meditate only on the form of attainment as that form alone is included to the fruit of attainment (prāpyāntarbhāva-uktaḥphalagaviṣayatārūpa), is untenable.
 
-In the example, "Parvato vahnimān dhūmāt,"—anumāna (inference) — because of the sight of smoke on the hill, one infers the presence of fire. One cannot confirm the presence of fire for the present. Because of the smoke, one concludes that there must be fire. One does not actually see the fire in the inference stage. One cannot conclude the presence of fire until one sees the flame or goes to the place of fire, and personally see it or somebody confirms having seen it.
+In the example, "Parvato vahnimān dhūmāt,"—anumāna (inference)—because of the sight of smoke on the hill, one infers the presence of fire. One cannot confirm the presence of fire for the present. Because of the smoke, one concludes that there must be fire. One does not actually see the fire in the inference stage. One cannot conclude the presence of fire until one sees the flame or goes to the place of fire, and personally see it or somebody confirms having seen it.
 
 It is declared in the sūtra, “sampadyāvirbhāvaḥ svena śabdāt”[^121] the jīva only after attaining liberation, manifests in his true nature (svarūpa-āvirbhāva) and by the grace of Lord, experiences the eight attributes such as freedom from sin, etc., and then attains the Paripūrṇabrahmānubhava. In other words, only after reaching the abode of Brahman and by His grace, the jīva attains the highest equality with Brahman. When such is the case, how is it possible for one to meditate on certain aspects of the fruit and presume as if already having attained?
 
@@ -1017,7 +963,7 @@ with Brahman (Paripūrṇa-brahmānubhava). This is the truth (tattva) according
 
 If he does not meditate in the aforementioned fashion, and meditates only on his self (jīvo-dhyeyaḥ) (to the exclusion of Brahman), then, this will result in ātmopāsana or kaivalyopāsana, which is inferior to that of exalted experience of Brahman (brahmānubhava), and the Śāstra-s deprecate this method of meditation.
 
-The author of the Brahmasūtras establishes as his final view, that jīva should endeavour only to attain the attribute of Purity (amalatva) similar to Brahman. This will be possible only if he attains release and manifests in his true nature that characterize all the eight attributes of freedom from sin, etc.If the opponent does not agree with the foregoing, the author points out, then, his argument will result in a fallacy, known as, ‘what is absent in the former is established in the latter.’
+The author of the Brahmasūtras establishes as his final view, that jīva should endeavour only to attain the attribute of Purity (amalatva) similar to Brahman. This will be possible only if he attains release and manifests in his true nature that characterize all the eight attributes of freedom from sin, etc. If the opponent does not agree with the foregoing, the author points out, then, his argument will result in a fallacy, known as, ‘what is absent in the former is established in the latter.’
 
 The opponent who holds the prima facie view raises an objection to certain views expressed in the Tārārthasara, another work of the author. This text delineates the meaning of the mystic term "Praṇava" and its constituent syllables, A(akāra), U(ukāra) and M(makāra).[^122]
 
@@ -1033,13 +979,9 @@ Objection: The Brahmaniṣṭha-s (the meditators on Brahman) worship Brahman wi
 
 Answer: According to the Dahara-vidyā declares—
 
-“अथ...दहरो ऽस्मिन्नन्तराकाशः तस्मिन् यद् अन्तस् तद् अन्वेष्टव्यं तद् वाव
+“अथ... दहरो ऽस्मिन्न् अन्तराकाशः तस्मिन् यद् अन्तस् तद् अन्वेष्टव्यं तद् वाव विजिज्ञासितव्यम् इति[^124]
 
-विजिज्ञासितव्यम् इति [^124]
-
-एष आत्माऽपहतपाप्मा विजरो विमृत्युर् विशोको विजिघत्सो ऽपिपासः सत्य-कामः
-
-सत्यसङ्कल्पः[^125]
+एष आत्मा ऽपहतपाप्मा विजरो विमृत्युर् विशोको विजिघत्सो ऽपिपासः सत्य-कामः सत्य-सङ्कल्पः[^125]
 
 [[P209]]
 
@@ -1047,9 +989,9 @@ Answer: According to the Dahara-vidyā declares—
 
 The above passage clearly states, that the small Ether (daharākāśa) is nothing but the supreme Brahman and one should meditate upon the same. The auspicious attributes such as freedom from evil, etc. that characterizes this small Ether. Therefore, the scripture enjoins meditation on the small Ether along with its characteristic attributes. Hence, the objection is not sustainable (being unsound and born out of confusion) declares the author.
 
-Importance of the knowledge of Upāsana, Upāsya, and Upāsaka svarūpa-s
+#### Importance of the knowledge of Upāsana, Upāsya, and Upāsaka svarūpa-s
 
-In the Śrībhāṣya, while commenting on the sūtra “eka ātmanaḥ śārīre-bhāvāt”[^127] Rāmānuja refers to the sūtra, “trayāṇāmeva caivamupanyāsaḥ praśnaśca”[^128]. There he declares, that it is essential for the the jīva to know about the nature (svarūpa) of the meditator (upāsaka), in addition to knowing the natures of the means (upāsana) and the object of worship (upāsya).
+In the Śrībhāṣya, while commenting on the sūtra “eka ātmanaḥ śārīre-bhāvāt”[^127] Rāmānuja refers to the sūtra, “trayāṇāmeva caivamupanyāsaḥ praśnaśca”[^128]. There he declares, that it is essential for the jīva to know about the nature (svarūpa) of the meditator (upāsaka), in addition to knowing the natures of the means (upāsana) and the object of worship (upāsya).
 
 The sūtra “Ātmeti tūpagacchanti grāhayanti ca”[^129] enjoins the jīva to meditate upon Brahman as his Inner-self—Ātman, and his self as the body of Ātman endowed with a divine form associated with auspicious attributes (kalyāṇaguṇaviśiṣṭa-divya-maṅgaḷa-vigraha). There is no explicit instruction here, that the jīva should meditate thinking him as
 
@@ -1059,17 +1001,9 @@ characterized by the attributes such as freedom from sin, etc. However, elsewher
 
 The above sūtra states that the jīva while meditating shall renounce the aspects associated with his bound state such as knowership etc., but meditate differently on the form that he would attain in the released state. In the realized state, the jīva attains Brahman and manifests in his true nature characterized by the eight attributes such as freedom from sin, etc. as taught by Prajāpati. This is the fruit of meditation on Brahman. Attainment of jīvātma-svarūpa characterized by the eight attributes such as freedom from sin, etc. in liberation should be the goal of the jīva as this form is included in the fruit (phalāntargatatva).
 
-The eight qualities of freedom from sin, etc. (apahatapāpmatvādiguṇāḥ) is of the nature of nirmalatva—purity. The claim of the Anyayogavyavacchedapakṣa-vādin that in all Brahma-vidyā-s it is essential for an aspirant to include in his meditation all these eight qualities and therefore the ādi- pada in the phrase“सो ऽपहतपाप्मत्वादिको ऽनुसन्धेयः” [^131]
+The eight qualities of freedom from sin, etc. (apahatapāpmatvādiguṇāḥ) is of the nature of nirmalatva—purity. The claim of the Anyayogavyavacchedapakṣa-vādin that in all Brahma-vidyā-s it is essential for an aspirant to include in his meditation all these eight qualities and therefore the ādi-pada in the phrase “सो ऽपहतपाप्मत्वादिको ऽनुसन्धेयः”[^131] is viphala (useless) are both questionable.
 
-is viphala (useless) are both questionable.
-
-The jīvātman denoted by the letter makāra in the mystic syllable Praṇava is indicative of “that self” (सोऽहम् )[^132] as stated in the Upaniṣad-s,
-
-is of the form of a knower, as declared in the sūtra —ज्ञोऽत एव[^133]a,-
-
-अत-एव. This is evident from the word (शाब्द सिद्धौ विचारे) ‘अत’ in the
-
-sūtra, which states, the jīvātman is neither mere knowledge nor inert, for
+The jīvātman denoted by the letter makāra in the mystic syllable Praṇava is indicative of “that self” (सो ऽहम्)[^132] as stated in the Upaniṣad-s, is of the form of a knower, as declared in the sūtra—ज्ञो ऽत एव[^133]—अत एव. This is evident from the word (शाब्द सिद्धौ विचारे) ‘अत’ in the sūtra, which states, the jīvātman is neither mere knowledge nor inert, for
 
 [[P211]]
 
@@ -1077,7 +1011,7 @@ the scriptures declare it to be a knower, both in the state of bondage and freed
 
 Objection: The jīvātman in the state of release does not possess the knowledge (jñāna).
 
-Answer: The jīvātman possesses knowledge in bondage acquired through his sense organs (karaṇasāpekṣa), which is saṅkucita and aupādhika— contracted with limited adjuncts due to his past karma. In the state of release, the jīvātman manifests in his true nature upon reaching Brahman;[^134] his knowledge expands; and no longer depends on his senses (karaṇanirapekṣa), and becomes absolute—nirupādhika.The Tat-kratunyāya accomplishes that the jīvātman attains his svarūpa that characterizes the qualities of freedom from sin, etc. (apahatapāpmatvādiguṇaviśiṣṭasvarūpa).
+Answer: The jīvātman possesses knowledge in bondage acquired through his sense organs (karaṇasāpekṣa), which is saṅkucita and aupādhika—contracted with limited adjuncts due to his past karma. In the state of release, the jīvātman manifests in his true nature upon reaching Brahman;[^134] his knowledge expands; and no longer depends on his senses (karaṇanirapekṣa), and becomes absolute—nirupādhika. The Tat-kratunyāya accomplishes that the jīvātman attains his svarūpa that characterizes the qualities of freedom from sin, etc. (apahatapāpmatvādiguṇaviśiṣṭasvarūpa).
 
 The pūrvapakṣin raises a doubt. The jīvātman having endowed with such qualities, should he meditate upon his essential nature or on the aspects of jñātṛtva, kartṛtva, and bhoktṛtva of the saṁsāradaśā that relates to his body? Performance of sacrifices and religious rites such as yāga and yaja-s as enjoined in the Śruti for one’s own betterment is termed iṣṭā. Digging of large wells and tanks, and giving away one’s wealth as charity for the welfare of the society, as ordained in the Smṛtis, is pūrtam. Although, the aim of the performers of the yāga and yaja, is to please specific gods like Indra, Varuṇa or Agni, eventually, it is the supreme Lord as their antaryāmin accepts their worship through them.[^135] Now a doubt arises. Whether the adhikārin-s while performing their activities of
 
@@ -1089,7 +1023,7 @@ Thus, on the subject of form of attainment, if the meditation is not done as bra
 
 Further, apart from the qualities of eight (apahatapāpmatvādi), the scriptures enjoin (sarvatra-asti-iti-sidyā-tu) to meditate on innumerable number of qualities of Brahman.
 
-### Another objection raised by the ayoga-vyavaccheda-pakṣavādin
+#### Another objection raised by the ayoga-vyavaccheda-pakṣavādin
 
 The jīvātman, in mukti, will remain like an inanimate object (pāṣāṇakalpatva) if one admits Anya-yogavyavaccheda interpretation for Tat-kratu-nyāya.
 
@@ -1107,19 +1041,15 @@ If one approves the theory of jaḍatva to the liberated soul, then it will be i
 
 The Śrībhāṣya clearly states,
 
-न चैवं प्रत्यग्-आत्मनो धर्मिस्वरूपस्य कृत्स्नस्य विज्ञान-घनत्वे ऽपि.[^136]
+न चैवं प्रत्यग्-आत्मनो धर्मि-स्वरूपस्य कृत्स्नस्य विज्ञान-घनत्वे ऽपि.[^136]
 
 "There is no part of ātman which is jaḍa (non-sentient). He is self-
 
 [[P214]]
 
-luminous in his entirety and there is not even a small part of which
+luminous in his entirety and there is not even a small part of which depends upon anything outside for luminosity."
 
-depends upon anything outside for luminosity."
-
-In other words, it is fallacious to conclude that the liberated
-
-soul enjoys all the attributes of eight sans the attribute of satyasaṅkalpatva. The Vedāntic tradition admits that the muktātman enjoys all the eight attributes in its entirety, including the quality of satyasaṅkalapatva.
+In other words, it is fallacious to conclude that the liberated soul enjoys all the attributes of eight sans the attribute of satyasaṅkalpatva. The Vedāntic tradition admits that the muktātman enjoys all the eight attributes in its entirety, including the quality of satyasaṅkalapatva.
 
 In the Anya-yogavyavaccheda-pakṣavāda, prima facie, a doubt arises. Whether the aspect of knowledge (jñātṛtva) of the jīvātman is natural (svābhāvika) or not connected with his body. Experience shows in the mundane world the jivātman exhibits the aspects of kartṛtva, jñātṛtva and bhoktṛtva only when he is embodied and alive with the vital air, etc. (prāṇādyartha). In the absence of a body, he possesses knowledge, which is svayamprakāśa. If an aspirant meditates only on his ātman he will gain only the experience of svātmānubhava resulting in kaivalyaprāpti which is not brahmaprāpti. By contrast, if the upāsaka meditates on his soul as being a mode of Brahman (prakāra-prakāri-bhāva), then he will attain brahmaprāpti. For the reasons mentioned above the kaivalyaprāpti is undesirable.
 
@@ -1127,13 +1057,13 @@ As a final decision, if the upāsaka while remaining in the saṁsāradaśā, me
 
 [[P215]]
 
-### Nature of of Muktātman
+#### Nature of Muktātman
 
-While defending the system of thought—the Naiyyāyika—in which the tattva (the reality), namely, the jīvātman, is just an inanimate (pāṣaṇakalpaa) object (śilātmā) in liberation, prima facie, Sage Jaimini is of the view that the nature of jīvātman is only of the form of possessing the attributes of freedom from sin, etc. (apahatapāpmatvādiviśiṣṭasvarūpa). There is another view on this offered by the other thinker Auḍulomi who states that the essential nature of jīvātman is mere consciousness (cititanmātreṇa). Sage Bādarāyaṇa accepts both the views, as they are not contradictory, and both being Śruti texts having equal validity, in the sub-section, the Brāhmādhikaraṇa.[^137]
+While defending the system of thought—the Naiyyāyika—in which the tattva (the reality), namely, the jīvātman, is just an inanimate ([[pāṣaṇakalpaa|pāṣāṇakalpa]]) object (śilātmā) in liberation, prima facie, Sage Jaimini is of the view that the nature of jīvātman is only of the form of possessing the attributes of freedom from sin, etc. (apahatapāpmatvādiviśiṣṭasvarūpa). There is another view on this offered by the other thinker Auḍulomi who states that the essential nature of jīvātman is mere consciousness (cititanmātreṇa). Sage Bādarāyaṇa accepts both the views, as they are not contradictory, and both being Śruti texts having equal validity, in the sub-section, the Brāhmādhikaraṇa.[^137]
 
 Sage Jaimini thinks that the muktātman becomes manifest in his essential nature, similar to that of Brahman. That is, the muktātman manifests himself through the attributes of being devoid of freedom from sin, etc. that pertains to Brahman as mentioned in the Dahara-vidyā of Chāndogya Upaniṣad[^138] because Prajāpati mentions the same attributes in connection with the jīvātman also, in the passage,[^139] which begins with,
 
-य आत्माऽपहतपाप्मा ...सत्यसङ्कल्पः
+य आत्मा ऽपहतपाप्मा ... सत्य-सङ्कल्पः
 
 According to Jaimini, one cannot say that the essential nature of the jīvātman is consciousness. In other words, his view is—the essential nature of the jīvātman is non-sentient. He describes the jīvātman as “vijñāna ghana eva”—he is full of consciousness alone. This sentence clearly states that consciousness is only his attribute and not his essential
 
@@ -1143,9 +1073,7 @@ nature. The particle ‘eva’ excludes consciousness as the essential nature of
 
 However, the thinker, Auḍulomi opines that the jīvātman manifests himself with consciousness as his essential nature, as that alone is his essential nature because of the Śruti text,[^140] which states
 
-स यथा सैन्धव-घनो ऽनन्तरो बाह्यः कृत्स्नो रस-घन एव, एवं वा अरे
-
-अयम् आत्मा ऽनन्तरो ऽबाह्यः कृत्स्नः प्रज्ञान-घन एव
+स यथा सैन्धव-घनो ऽनन्तरो बाह्यः कृत्स्नो रस-घन एव, एवं वा अरे अयम् आत्मा ऽनन्तरो ऽबाह्यः कृत्स्नः प्रज्ञान-घन एव
 
 “Just as a lump of salt is entirely salty in taste both in the interior and exterior, in the same way, this Ātman is entirely of the nature of consciousness, both inside and outside.
 
@@ -1159,7 +1087,7 @@ Now, reconciling the views of both Jaimini and Auḍulomi, Sage Bādarāyaṇa (
 
 freedom from sin, etc. are also the essential nature of the jīvātman. When the various means of knowledge are equally strong—tulya-pramāṇa-s—, one cannot contradict the other. It is not correct to consider one pramāṇa and leave the other. The Sūtrakāra says, that although he admits, based on the text, that the jīvātman consists of consciousness only; he denies, the jīvātman is devoid of any other attributes. Because the texts teach that the jīvātman, being distinct from the non-sentient, is also self-luminous; just as a mass of salt has neither outside nor inside, but entirely is a mass of taste, so verily, the jīvātman has neither inside nor outside, but is entirely a mass of consciousness.[^142] Just as salt has salty taste, it has other attributes like form, hardness, etc. which are not contradicted. So also, though the jīvātman is one mass of consciousness, its nature does not contradict other attributes, such as freedom from sin, etc. By this anyayogavyavacccheda interpretations of Jaimini and Audulomi are refuted and ayoga-vyavaccheda—the siddhānta—is established.
 
-Therefore, according to the final decision arrived at the sūtra, vyatirekas-tad-bhāvabhāvitvāt na-tu-upalabdhivat[^143] in the sub-section, Śarīre bhāvādhikaraṇa,[^144]which declares; as the form of attainment of the jīvātman in liberation is manifesting in his essential nature, viz. the attributes of eight—freedom from sin, etc., according to Tat-kratu-nyāya, the same form should figure in his meditation also. It is essential for one to meditate on the form of attainment, oneself remaining thinking of one’s śuddhātma-svarūpa. If one does to the contrary, then it will violate what is decided in the sub-section Brāhmādhikaraṇa.[^145] Further, if one decides as outlined in the above sub-section, then there will not arise any doubt regarding the appropriateness of ayoga-vyavaccheda interpretation for the Tat-kratu-nyāya.
+Therefore, according to the final decision arrived at the sūtra, vyatirekas-tad-bhāvabhāvitvāt na-tu-upalabdhivat[^143] in the sub-section, Śarīre bhāvādhikaraṇa,[^144] which declares; as the form of attainment of the jīvātman in liberation is manifesting in his essential nature, viz. the attributes of eight—freedom from sin, etc., according to Tat-kratu-nyāya, the same form should figure in his meditation also. It is essential for one to meditate on the form of attainment, oneself remaining thinking of one’s śuddhātma-svarūpa. If one does to the contrary, then it will violate what is decided in the sub-section Brāhmādhikaraṇa.[^145] Further, if one decides as outlined in the above sub-section, then there will not arise any doubt regarding the appropriateness of ayoga-vyavaccheda interpretation for the Tat-kratu-nyāya.
 
 [[P218]]
 
@@ -1173,9 +1101,9 @@ The author raises a question. In both the states of bondage and liberation, how 
 
 forms that one meditates. This argument of Anya-yogavyavacchedavādin violates the sūtra-s and the commentaries and amounts to be an exercise in futility, says the author. Even in the Tārārthasāra, he admits ayogavyavacchedapakṣa interpretation alone to be true and other thinkers have accepted the same.
 
-The upāsaka meditates on all the auspicious qualities of Brahman as stated in the Ānandyādhikaraṇa [^146] and in liberation experiences absolute unsurpassable bliss and highest equality (parasamasukhada) with Brahman. There is not even an iota of doubt in this. Even after explaining all these, if the opponent maintains his untenable views, it shows his obstinacy to see reason, criticizes the author.
+The upāsaka meditates on all the auspicious qualities of Brahman as stated in the Ānandyādhikaraṇa[^146] and in liberation experiences absolute unsurpassable bliss and highest equality (parasamasukhada) with Brahman. There is not even an iota of doubt in this. Even after explaining all these, if the opponent maintains his untenable views, it shows his obstinacy to see reason, criticizes the author.
 
-The text states brahamaprāpti for the worshippers of five-fires— the pañcāgnividyāniṣṭha-s. Therefore, according to Tat-kratu-nyāya, in liberation the pañcāgnividyāniṣṭha attain highest equality with Brahman. Then a doubt arises if this upāsaka too will be empowered with the activities of creation of world etc. (jagadvyāpārādi) as they enjoy highest equality with Brahman. The pūrvapakṣin argues that according to Anyayogavyavacchedapakṣa-vāda the jīva-s will not attain these powers, as the same was not included in their upāsana. However, this argument is untenable. The opponent should think that the sub-section Jagadvyāpāravarjādhikaraṇa[^147] clearly states as its final decision, that the muktātman enjoys highest equality with Brahman with the exception of creation of world etc., as these activities are exclusive prerogative of Brahman. This is according to the Śruti texts.148
+The text states brahamaprāpti for the worshippers of five-fires—the pañcāgnividyāniṣṭha-s. Therefore, according to Tat-kratu-nyāya, in liberation the pañcāgnividyāniṣṭha attain highest equality with Brahman. Then a doubt arises if this upāsaka too will be empowered with the activities of creation of world etc. (jagadvyāpārādi) as they enjoy highest equality with Brahman. The pūrvapakṣin argues that according to Anyayogavyavacchedapakṣa-vāda the jīva-s will not attain these powers, as the same was not included in their upāsana. However, this argument is untenable. The opponent should think that the sub-section Jagadvyāpāravarjādhikaraṇa[^147] clearly states as its final decision, that the muktātman enjoys highest equality with Brahman with the exception of creation of world etc., as these activities are exclusive prerogative of Brahman. This is according to the Śruti texts.[^148]
 
 [[P220]]
 
@@ -1187,9 +1115,9 @@ The muktātman does not attain the powers of creation of the world etc. because 
 
 [[P221]]
 
-upāsana; but it does not exclude the attainment of other auspicious qualities—नाकारान्तर-वर्जनम्— although they were not in the scheme of meditation and he is certain to attain them also. Because of this, there is a possibility that one will attain the power of creation of world etc. also in liberation, although the meditation excludes this aspect. There is no exclusion for this. Anticipating this untenable possibility, and in order to avoid the same, Saga Bādarāyaṇa, the Sūtrakāra, has to author this Jagadvyāparavarjādhikaraṇa itself. This is according to the maxim “निषेधञ्च प्राप्ति पूर्वकत्वम्”—when there is a negation, there will be a possibility. In other words, due to the final decision “nākārāntaravarjanam,” there will be a possibility for the upāsaka to attain the powers of creation of this universe etc., although this was not in the scheme of his meditation. Therefore, the Sūtrakāra necessarily has to negate this possibility. The author states in his Tārārthasāra,
+upāsana; but it does not exclude the attainment of other auspicious qualities—नाकारान्तर-वर्जनम्—although they were not in the scheme of meditation and he is certain to attain them also. Because of this, there is a possibility that one will attain the power of creation of world etc. also in liberation, although the meditation excludes this aspect. There is no exclusion for this. Anticipating this untenable possibility, and in order to avoid the same, [[Saga|Sage]] Bādarāyaṇa, the Sūtrakāra, has to author this Jagadvyāparavarjādhikaraṇa itself. This is according to the maxim “निषेधञ्च प्राप्ति पूर्वकत्वम्”—when there is a negation, there will be a possibility. In other words, due to the final decision “nākārāntaravarjanam,” there will be a possibility for the upāsaka to attain the powers of creation of this universe etc., although this was not in the scheme of his meditation. Therefore, the Sūtrakāra necessarily has to negate this possibility. The author states in his Tārārthasāra,
 
-स्वर्गाद्य्-अर्थ-कर्म-न्यायेन समुच्चयापत्यभावेन विकल्प एवेति नियम-परत्वात् तद् विद्या-प्रतिनियत-गुण-भेदानाम् अन्य-व्यवच्छेदार्थत्वे तत्तल्-लाभ-कामनायां विद्यान्तर-समुच्चयस्यावारणीयतया विकल्प-नियमासिद्ध्या तद् विरोधश् च स्पष्टः। एवं जगद्-व्यापार-वर्जाधिकरणाक्षेपानुत्थानादिक-मूह्यम्। परम् असाम्याद्य्-अनुपपत्या हि मुक्तस्य जगद्-व्यापारः शङि््कतः। [^151]
+स्वर्गाद्य्-अर्थ-कर्म-न्यायेन समुच्चयापत्यभावेन विकल्प एवेति नियम-परत्वात् तद्-विद्या-प्रतिनियत-गुण-भेदानाम् अन्य-व्यवच्छेदार्थत्वे तत्तल्-लाभ-कामनायां विद्यान्तर-समुच्चयस्यावारणीयतया विकल्प-नियमासिद्ध्या तद्-विरोधश् च स्पष्टः। एवं जगद्-व्यापार-वर्जाधिकरणाक्षेपानुत्थानादिकम् ऊह्यम्। परम् असाम्याद्य्-अनुपपत्या हि मुक्तस्य जगद्-व्यापारः शङ्कितः।[^151]
 
 In order to enjoy enhanced pleasures in the other worlds, Svarga, etc., the same person may perform more number of sacrifices during his lifetime and attain the fruit at the end of his life. However, an aspirant of Brahma-vidyā cannot practise more number of vidyā-s for enhanced
 
@@ -1223,7 +1151,7 @@ Piḷḷaipākkam village, near Śrīperumbūdūr, the hallowed birthplace of Ś
 
 [^6]: Śrībhāṣya with Śrutaprakāśikā Vol.I, p.185.
 
-[^7]: तद्य इत्थं विदुर्ये येचेमेऽरण्ये श्रद्धा तप इत्य् उपासते, तेऽर्चिषमभिसंभवन्ति (Chāndogya, 5.10.1)
+[^7]: तद् ये इत्थं विदुर् ये चेमे ऽरण्ये श्रद्धा तप इत्य् उपासते, ते ऽर्चिषम् अभिसंभवन्ति (Chāndogya, 5.10.1)
 
 [^8]: BS.4.3.15
 
@@ -1335,7 +1263,7 @@ Piḷḷaipākkam village, near Śrīperumbūdūr, the hallowed birthplace of Ś
 
 [[P227]]
 
-[^60]: Śrī Vedāntadeśika would refer to Sragdharā as “ Sragdharā dugdharāśih.” See, श्रीमद्भ्यां स्यादसावित्य् अनुपधि वरदा चार्य-रामानुजाभ्यां सम्यग्-दृष्टेन सर्वं-सह-निशित-धिया वेङ्कटेशेन क्लप्तः। सेव्यो ऽसौ शान्त-चित्तैः श्रवण-रसनया शान्तिलाभार्थिभिर् वा सिद्धः शारीर-कार्थे सहज-बहु-गुणः स्रग्-धरादुग्ध-राशिः॥(अधिकरणसारावलि-२)
+[^60]: Śrī Vedāntadeśika would refer to Sragdharā as “Sragdharā dugdharāśih.” See, श्रीमद्भ्यां स्याद् असाव् इत्य् अनुपधि वरदाचार्य-रामानुजाभ्यां सम्यग्-दृष्टेन सर्वं-सह-निशित-धिया वेङ्कटेशेन क्लप्तः। सेव्यो ऽसौ शान्त-चित्तैः श्रवण-रसनया शान्ति-लाभार्थिभिर् वा सिद्धः शारीरकार्थे सहज-बहु-गुणः स्रग्-धरा-दुग्ध-राशिः॥ (अधिकरणसारावलि-२)
 
 [^61]: The former initiated him into the Śrīvaiṣṇava fold by investing the fivefold sacrament known as pacasaṁskāra, while the latter administered the sacrament of bharanyāsa—an act of total self-surrender (ātmanikṣepa) to God (Śrīman Nārāyaṇa) as the sole refuge.
 
@@ -1389,7 +1317,7 @@ Piḷḷaipākkam village, near Śrīperumbūdūr, the hallowed birthplace of Ś
 
 [^84]: परमात्म-शरीरो ऽहम्
 
-[^85]: The Chāndogyandogyopaniṣad (7.1.4—7.15.4) enumerates in the bhūmavidyā, the following fifteen aspects which are worthy of meditation as Brahman. They are: 1. nāma (name), 2. vāk (speech), 3. manas (mind), 4. saṅkalpaḥ (will), 5. cittam (thought), 6. dhyānam (meditation), 7. vijñānam (scriptural-knowledge), 8. balam (bodily-strength), 9. annam (food), 10. āpaḥ (waters), 11. tejas (fire), 12. ākāśaḥ (space),13. smaraḥ (memory), 14. āśā (desire), and 15. prāṇāḥ (vital-airs).
+[^85]: The [[Chāndogyandogyopaniṣad|Chāndogyopaniṣad]] (7.1.4—7.15.4) enumerates in the bhūmavidyā, the following fifteen aspects which are worthy of meditation as Brahman. They are: 1. nāma (name), 2. vāk (speech), 3. manas (mind), 4. saṅkalpaḥ (will), 5. cittam (thought), 6. dhyānam (meditation), 7. vijñānam (scriptural-knowledge), 8. balam (bodily-strength), 9. annam (food), 10. āpaḥ (waters), 11. tejas (fire), 12. ākāśaḥ (space), 13. smaraḥ (memory), 14. āśā (desire), and 15. prāṇāḥ (vital-airs).
 
 [^86]: Śrībhāṣya, 4.13.4., op. cit., Vol. II, p.625
 
@@ -1411,9 +1339,11 @@ Piḷḷaipākkam village, near Śrīperumbūdūr, the hallowed birthplace of Ś
 
 [^94]: BS 3.3.51
 
-[^95]: क्षीणे पुण्ये मर्त्य-लोकं विशन्ति (भ.गी.-९.२१) ⟦SUP:96⟧BS, 3.3.52
+[^95]: क्षीणे पुण्ये मर्त्य-लोकं विशन्ति (भ.गी.-९.२१)
 
-[^97]: १. अत एव, “एवं-क्रतुर्हामुं लोकं प्रेत्याभिसंभवति”(अग्निरहस्य-१.१.६) इत्युच्यते।तस्मात् प्रत्यग्-आत्मा प्राप्याकार एवानुसन्धेयः(Śrībhāṣya, 3.3.52., p.523) २. प्राप्याकारस्यानुसन्धेयत्वाद् एव हि प्राप्यचिन्तनमुच्यत इत्य्-अर्थः(Śrutaprakāśikā, Ibid.)
+[^96]: BS, 3.3.52
+
+[^97]: १. अत एव, “एवं-क्रतुर् हामुं लोकं प्रेत्याभिसंभवति” (अग्निरहस्य-१.१.६) इत्य् उच्यते। तस्मात् प्रत्यग्-आत्मा प्राप्याकार एवानुसन्धेयः (Śrībhāṣya, 3.3.52, p.523) २. प्राप्याकारस्यानुसन्धेयत्वाद् एव हि प्राप्य-चिन्तनम् उच्यत इत्य् अर्थः (Śrutaprakāśikā, Ibid.)
 
 [^98]: BS, 3.3.52
 
@@ -1519,12 +1449,14 @@ Piḷḷaipākkam village, near Śrīperumbūdūr, the hallowed birthplace of Ś
 
 [^146]: Śrībhāṣya.3.3.4
 
-[^147]: Ibid. 4.4.6 ⟦SUP:148⟧ Ibid. 4.4.17; यतो वा इमानि भूतानि जायन्ते येन जातानि जीवन्ति यत् प्रयन्त्य् अभिसंविशन्ति तद् विजिज्ञासस्व तद् ब्रह्म ( Taittirīyopaniṣad, bhṛguvalli, 1)
+[^147]: Ibid. 4.4.6
+
+[^148]: Ibid. 4.4.17; यतो वा इमानि भूतानि जायन्ते येन जातानि जीवन्ति यत् प्रयन्त्य् अभिसंविशन्ति तद् विजिज्ञासस्व तद् ब्रह्म (Taittirīyopaniṣad, bhṛguvalli, 1)
 
 [^149]: Taitirīya-āraṇyaka.1
 
 [[P234]]
 
-[^150]: Vedāntadeśika’s Śrīmad Rahasyatraya-sāra, Upāyavibhāgādhikāraḥ,—उपासित-गुणादेर्याप्राप्तावप्यबहिष्क्रिया।सा तत्-क्रतु-नय-ग्राह्या नाकारान्तर-वर्जनम्॥
+[^150]: Vedāntadeśika’s Śrīmad Rahasyatraya-sāra, Upāyavibhāgādhikāraḥ,—उपासित-गुणादेर् या प्राप्ताव् अप्य् अबहिष्क्रिया। सा तत्-क्रतु-नय-ग्राह्या नाकारान्तर-वर्जनम्॥
 
 [^151]: Vādataraṅgiṇyādyāḥ, p.124.
