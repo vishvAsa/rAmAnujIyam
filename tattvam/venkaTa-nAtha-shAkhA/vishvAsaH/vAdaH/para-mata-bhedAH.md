@@ -19,7 +19,7 @@ title = "पर-मत-भेदाः"
 ### शरीर-शरीरि-भावः
 शरीर-शरीरि-भावो नाङ्गीकृतः। 
 
-मध्वस् स्वयम् आह भागवत-तात्पर्यनिर्णये [TW](/purANam_vaiShNavam/bhAgavatam/madhva-tAtparya-nirNayaH/sarva-prastutiH/14_ekAdashaskandhaH/02_dvitIyo-dhyAyaH) - 
+मध्वस् स्वयम् आह भागवत-तात्पर्यनिर्णये [TW](/purANam_vaiShNavam/bhAgavatam/sarva-prastutiH/11/02) - 
 
 > सर्वं हरेर् वशत्वेन  
 शरीरं तस्य भण्यते ।
