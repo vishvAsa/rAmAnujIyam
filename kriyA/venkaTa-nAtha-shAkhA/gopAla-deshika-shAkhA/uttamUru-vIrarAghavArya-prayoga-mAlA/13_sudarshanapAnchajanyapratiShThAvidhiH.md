@@ -48,8 +48,8 @@ title = "१३ सुदर्शनपाञ्चजन्यप्रति�
 ("स्वा᳓हा" ॥ भूम्या इदं न मम इति त्यागः।)
 
 <div class="js_include" includetitle="false" newlevelforh1="6" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/1/5_punarAdheyAdi/03_punar-AdhAna-mantrAH/01_gArhapatyam">
-<details open><summary><h5>०१ गार्हपत्यम् ...{Loading}...</h5></summary>
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h6>०१ गार्हपत्यम् ...{Loading}...</h6></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 भू᳓मिर् भूम्ना᳓+++(=बहुत्वेन)+++, द्यौ᳓र् वरिणा᳓+++(=उरुत्वेन)+++,  
 ऽन्त᳓रिक्षम् महित्वा᳓ +++(असि)+++।  
@@ -58,7 +58,7 @@ title = "१३ सुदर्शनपाञ्चजन्यप्रति�
 
 </details>
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 आ᳓ ऽयं᳓ गौः᳓+++(→गमनशीलो अग्निस् सूर्यो वा, पुरा वृषभराशिस्थः)+++ पृ᳓श्निर् **अक्रमीद्**  
 **अ᳓सदन्** +++(→असदत् इति शाकले)+++ मात᳓रं +++(भूमिं, खे रोहिणीं च)+++ पुरः᳓ ।  
@@ -66,7 +66,7 @@ title = "१३ सुदर्शनपाञ्चजन्यप्रति�
 
 </details>
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 +++(दिने मुहूर्ता, मासे दिनानि वा)+++  
 त्रिँश᳓द् **धा᳓म वि᳓ राजति** +++(आदित्यात्मा ऽग्निः)+++,  
@@ -77,9 +77,9 @@ title = "१३ सुदर्शनपाञ्चजन्यप्रति�
 </details>
 </div>
 <div class="js_include" includetitle="false" newlevelforh1="6" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/1/5_punarAdheyAdi/03_punar-AdhAna-mantrAH/02_AhavanIyam">
-<details open><summary><h5>०२ आहवनीयम् ...{Loading}...</h5></summary>
+<details open><summary><h6>०२ आहवनीयम् ...{Loading}...</h6></summary>
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 अस्य᳓ +++(विषूव-सूर्यात्मनो ऽग्नेः)+++ प्राणा᳓द् **अपानत्य्**,  
 +++(वृषभराशेर्)+++ **अ᳙न्त᳓श् चरति** रोचना᳓+++(→ रोहिणी दीप्तिर् वा)+++ ।  
@@ -131,7 +131,7 @@ title = "१३ सुदर्शनपाञ्चजन्यप्रति�
 (स्वा᳓हा ॥ धनुर्धराया इदं न मम)
 
 <div class="js_include" includetitle="false" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/2/13_shRNvanti_shroNAmamRtasya.md">
-<details open><summary><h2>13 शृण्वन्ति श्रोणाममृतस्य ...{Loading}...</h2></summary>
+<details open><summary><h6>13 शृण्वन्ति श्रोणाममृतस्य ...{Loading}...</h6></summary>
 
 **शृण्व᳓न्ति** श्रोणा᳓म् अमृ᳓तस्य गोपा᳓म्।  
 पु᳓ण्याम् अस्या **उ᳓पशृणोमि** वा᳓चम्।  
@@ -144,7 +144,7 @@ title = "१३ सुदर्शनपाञ्चजन्यप्रति�
 (स्वा᳓हा ॥ विष्णुपत्न्या इदं न मम) ॥
 
 <div class="js_include" includetitle="false" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/2/14_tredhA_viShNururugAyo.md">
-<details open><summary><h2>14 त्रेधा विष्णुरुरुगायो ...{Loading}...</h2></summary>
+<details open><summary><h6>14 त्रेधा विष्णुरुरुगायो ...{Loading}...</h6></summary>
 
 त्रेधा᳓ वि᳓ष्णुर् उरु-गायो᳓+++(गेयो)+++ **वि᳓चक्रमे**।  
 मही᳓न् दि᳓वम् पृथिवी᳓म् अन्त᳓रिक्षम्।  
@@ -159,33 +159,33 @@ title = "१३ सुदर्शनपाञ्चजन्यप्रति�
 
 ## नीलासूक्तम् ।
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/paddhatiH/shrIvaiShNavaH/mantrAdi/nIlA-sUktam/">
-("स्वाहा॑ ॥ विष्णुपत्न्या इदं न मम" इति त्यागः)।
+("स्वा᳓हा" ॥ विष्णुपत्न्या इदं न मम इति त्यागः)।
 
 ओं ॥ 
 
-(स्तोम॑ त्रयस्त्रिँशे॒! भुव॑नस्य पत्नि॒!  
-विव॑स्वद्-वाते! अ॒भि नो॑) गृणाहि॒ । 
+(स्तो᳓म त्रयस्-त्रिँशे! भु᳓वनस्य पत्नि!  
+वि᳓वस्वद्-वाते! अभि᳓ नो) गृणाहि ।
 
 <details><summary>विस्तारः (द्रष्टुं नोद्यम्)</summary>
 
 [मध्येऋच](/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/4/12_ashva-medha-dasha-haviShkeShTi-yAjyA-puronuvAkyA/) आरम्भः??
 </details>
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/4/4/12_ashva-medha-dasha-haviShkeShTi-yAjyA-puronuvAkyA/13_stoma_trayastriMshe.md">
-<details open><summary><h4>विश्वास-प्रस्तुतिः ...{Loading}...</h4></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
-स्तोम॑ त्रयस्त्रिँशे॒! भुव॑नस्य पत्नि॒!  
-विव॑स्वद्-वाते! अ॒भि नो॑ **गृणाहि**+++(←गृ शब्दे)+++ ।    
-घृ॒तव॑ती सवित॒र्! आधि॑पत्यै॒ᳶ  
-पय॑स्वती॒ **रन्ति॒र्**+++(←रम्)+++ +++(इयम्)+++ **आशा॑ नो अस्तु** ।
+स्तो᳓म त्रयस्-त्रिँशे! भु᳓वनस्य पत्नि!  
+वि᳓वस्वद्-वाते! अभि᳓ नो **गृणाहि**+++(←गृ शब्दे)+++ ।    
+घृत᳓वती +++(→आ)+++ सवितर्! आ᳓धिपत्यैᳶ  
+प᳓यस्वती **र᳓न्तिर्**+++(←रम्)+++ +++(इयम्)+++ **आ᳓शा नो अस्तु** ।
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/4/4/12_ashva-medha-dasha-haviShkeShTi-yAjyA-puronuvAkyA/14_dhruvA_dishAv.N.md">
-<details open><summary><h4>विश्वास-प्रस्तुतिः ...{Loading}...</h4></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
-ध्रु॒वा दि॒शाव्ँ वि॑ष्णु-प॒त्न्य् अ-घो॑रा॒  
-ऽस्येशा॑ना॒ सह॑सो॒, या म॒नोता॑ +++(←मनस् + ऊता)+++।    
-बृह॒स्पति॑र् मात॒रिश्वो॒त वा॒युस्  
-स॑न्धुवा॒ना+++(←धु कम्पने)+++ वाता॑ अ॒भि नो॑ **गृणन्तु** ।
+ध्रुवा᳓ दिशाव्ँ᳓ विष्णु-पत्न्य् अ᳓-घोरा,  
+ऽस्ये᳓शाना स᳓हसो, या᳓ मनो᳓ता +++(←मनस् + ऊता)+++।    
+बृ᳓हस्-प᳓तिर् मातरि᳓श्वोत᳓ वायु᳓स्  
+**सन्धुवाना᳓**+++(ः←धु कम्पने)+++ वा᳓ता अभि᳓ नो **गृणन्तु** ।
 </details>
 </div>
 
@@ -195,7 +195,9 @@ title = "१३ सुदर्शनपाञ्चजन्यप्रति�
 
 ## पुरुषसूक्तम् 
 <div class="js_include" includetitle="false" newlevelforh1="5" detailsPattern="^विश्वास-प्रस्तुतिः.*" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/03_chAturhotra-chayanAdi/puruSha-sUktam">
-<details open><summary><h3>विश्वास-प्रस्तुतिः …{Loading}…</h3></summary>
+<div class="js_include" includetitle="false" newlevelforh1="b[]" data-inherited-filters='[{"detailsPattern":"^विश्वास-प्रस्तुतिः.*"}]' unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/03_chAturhotra-chayanAdi/12_sahasra-shIrShA/">
+<div class="js_include" newlevelforh1="b[]" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/090/01_sahasrashIrShA_puruShaH.md">
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 +++(बहु-देवता-सङ्ग्रहात्)+++ सह᳓स्र+++(~अनन्त)+++शीर्षा **पु᳓रुषः**।  
 सहस्राक्षः᳓ सह᳓स्रपात् ।  
@@ -204,8 +206,10 @@ title = "१३ सुदर्शनपाञ्चजन्यप्रति�
 +++(मुख-मूर्ध्नोर् अन्तरं दशाङ्गुलम्, वाचिक+अव्यक्त-कल्पनयोश् चेति केचित्।)+++
 
 </details>
+</div>
 
-<details open><summary><h3>विश्वास-प्रस्तुतिः …{Loading}…</h3></summary>
+<div class="js_include" newlevelforh1="b[]" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/090/02_puruSha_evedaM.md">
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 +++(स्व-शरीरैकदेशेन)+++ **पु᳓रुष** एवे᳓दँ᳓ **स᳓र्वम्** ।  
 य᳓द् भूतं᳓ य᳓च् च भ᳓व्यम्।   
@@ -213,8 +217,10 @@ title = "१३ सुदर्शनपाञ्चजन्यप्रति�
 य᳓द्+++(→यस्माद्)+++ +++(ब्रह्माण्डरूपेण)+++ अ᳓न्नेन+++(=अशितेन)+++ +**अतिरो᳓हति** । ३
 
 </details>
+</div>
 
-<details open><summary><h3>विश्वास-प्रस्तुतिः …{Loading}…</h3></summary>
+<div class="js_include" newlevelforh1="b[]" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/090/03_etAvAnasya_mahimAto.md">
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 एता᳓वान् +++(ब्रह्माण्डम् इति)+++ अस्य महिमा᳓ ।  
 अ᳓तो+++(→ततोऽपि)+++ ज्या᳓याँश् च पू᳓रुषः ।   
@@ -222,8 +228,10 @@ title = "१३ सुदर्शनपाञ्चजन्यप्रति�
 **पा᳓दोऽस्य वि᳓श्वा भूता᳓नि** ।  
 +++(अवशिष्टस्)+++ **त्रिपा᳓द्** +++(अंशः पर-देवतापूर्णः)+++ **अस्यामृ᳓तं** +++(=अविनाशी)+++ दिवि᳓+++(=परमे व्योम्नि)+++ । 
 </details>
+</div>
 
-<details open><summary><h3>विश्वास-प्रस्तुतिः …{Loading}…</h3></summary>
+<div class="js_include" newlevelforh1="b[]" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/090/04_tripAdUrdhva_udaitpuruShaH.md">
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 +++(सो ऽयं)+++ **त्रिपा᳓द्**+++(→त्रिविक्रम-सूचना)+++ ऊर्ध्व᳓ **उ᳓दैत्** पु᳓रुषः +++(शिष्टस्यापेक्षया)+++।  
 +++(पूर्वोक्त-)+++**पा᳓दो ऽस्येहा᳓ऽऽभवात्** पु᳓नः +++(पुनःपुनः)+++ ।  
@@ -231,8 +239,10 @@ title = "१३ सुदर्शनपाञ्चजन्यप्रति�
 साशनानशने᳓+++(=जीवाजीवे [वस्तू])+++ अभि᳓+++(लक्ष्य)+++ । ४
 
 </details>
+</div>
 
-<details open><summary><h3>विश्वास-प्रस्तुतिः …{Loading}…</h3></summary>
+<div class="js_include" newlevelforh1="b[]" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/090/05_tasmAdvirALajAyata_virAjo.md">
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 +++(पादांशात्)+++ त᳓स्माद् **विरा᳓ड्**+++(→पुरुष-मेध-ब्राह्मणे छन्दोऽपि)+++ +++(ब्रह्माण्ड-शरीरम्)+++ **अजायत** ।  
 +++(तस्माद्)+++ विरा᳓जो अ᳓धि पू᳓रुषः +++(ऋतात्मना /पुरुषमेध-कर्मरूपेण अजायत)+++ ।  
@@ -240,8 +250,10 @@ title = "१३ सुदर्शनपाञ्चजन्यप्रति�
 +++(क्वेति चेत् -)+++ पश्चा᳓द् +++(विराजम्)+++ भू᳓मिम् अ᳓थो +++(जीवानाम्)+++ पुरः᳓+++(=पूर्वम्)+++। ५
 
 </details>
+</div>
 
-<details open><summary><h3>विश्वास-प्रस्तुतिः …{Loading}…</h3></summary>
+<div class="js_include" newlevelforh1="b[]" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/090/06_yatpuruSheNa_haviShA.md">
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 य᳓त् +++(वक्ष्यमाणेन कालभागेन)+++ पु᳓रुषेण हवि᳓षा ।  
 +++(त्रिपादङ्गभूता)+++ देवा᳓ यज्ञ᳓म् **अ᳓तन्वत** ।  
@@ -249,8 +261,10 @@ title = "१३ सुदर्शनपाञ्चजन्यप्रति�
 ग्रीष्म᳓ इध्मः᳓ शर᳓द् +++(अन्नादिरूपम्)+++ +हविः᳓ । ६
 
 </details>
+</div>
 
-<details open><summary><h3>विश्वास-प्रस्तुतिः …{Loading}…</h3></summary>
+<div class="js_include" newlevelforh1="b[]" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/090/07_saptAsyAsanparidhayastriH_sapta.md">
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 **सप्ता᳓ऽस्याऽऽसन्** परिध᳓यः ।  
 त्रिः᳓ सप्त᳓ +++(२१!)+++ समि᳓धः **कृताः᳓** +++(इध्म-सन्नाहः!)+++।  
@@ -258,8 +272,10 @@ title = "१३ सुदर्शनपाञ्चजन्यप्रति�
 **अ᳓बध्नन्** +++(एकपात्)+++ पु᳓रुषं पशु᳓म् । ७
 
 </details>
+</div>
 
-<details open><summary><h3>विश्वास-प्रस्तुतिः …{Loading}…</h3></summary>
+<div class="js_include" newlevelforh1="b[]" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/090/08_taM_yajnaM.md">
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 तं᳓ यज्ञं᳓+++(\~तत्साधनभूतं पशुं)+++ बर्हि᳓षि **प्रौ᳓क्षन्** ।  
 पु᳓रुषं **जात᳓म्** अग्रतः᳓ ।  
@@ -267,8 +283,10 @@ title = "१३ सुदर्शनपाञ्चजन्यप्रति�
 +++(अविशिष्टा नानापात्रेषु पश्चात्)+++ साध्या᳓ ऋ᳓षयश् च ये᳓ । ८
 
 </details>
+</div>
 
-<details open><summary><h3>विश्वास-प्रस्तुतिः …{Loading}…</h3></summary>
+<div class="js_include" newlevelforh1="b[]" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/090/09_tasmAdyajnAtsarvahutaH_sambhRtaM.md">
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 त᳓स्माद् यज्ञा᳓त् सर्वहु᳓तः ।  
 +++(पशुनिर्माणाय तज्-जातकर्मणे वापि)+++ **सं᳓भृतं** +++(हविश्शेषं घनीभवद् दधिमिश्रं वा)+++ पृषद्+++(=बिन्द्व्)+++-आज्य᳓म् ।  
@@ -276,16 +294,20 @@ title = "१३ सुदर्शनपाञ्चजन्यप्रति�
 आरण्या᳓न् ग्राम्याँ᳓श् च ये᳓ । ९  
 
 </details>
+</div>
 
-<details open><summary><h3>विश्वास-प्रस्तुतिः …{Loading}…</h3></summary>
+<div class="js_include" newlevelforh1="b[]" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/090/10_tasmAdyajnAtsarvahuta_RchaH.md">
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 त᳓स्माद् यज्ञा᳓त् सर्वहु᳓त  
 ऋ᳓चः सा᳓मानि जज्ञिरे  
 छ᳓न्दांसि जज्ञिरे त᳓स्माद्  
 य᳓जुस् त᳓स्माद् अजायत
 </details>
+</div>
 
-<details open><summary><h3>विश्वास-प्रस्तुतिः …{Loading}…</h3></summary>
+<div class="js_include" newlevelforh1="b[]" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/090/11_tasmAdashvA_ajAyanta.md">
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 त᳓स्माद् अ᳓श्वा **अजायन्त** ।  
 ये᳓ के᳓ चोभया᳓दतः+++(=दन्तावलिद्वयाः)+++ ।  
@@ -293,8 +315,10 @@ title = "१३ सुदर्शनपाञ्चजन्यप्रति�
 त᳓स्माज् **जाता᳓** अजाव᳓यः । ११
 
 </details>
+</div>
 
-<details open><summary><h3>विश्वास-प्रस्तुतिः …{Loading}…</h3></summary>
+<div class="js_include" newlevelforh1="b[]" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/090/12_yatpuruShaM_vyadadhuH.md">
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 +++(देवाः)+++ य᳓त् +++(एकपात्)+++पु᳓रुषं +++(पशुं)+++ **व्य᳙दधुः** +++(बलौ)+++।  
 कतिधा᳓ **व्य᳙कल्पयन्** ?  
@@ -302,16 +326,20 @@ title = "१३ सुदर्शनपाञ्चजन्यप्रति�
 का᳓व्+++(←वकारो न शाकले)+++ ऊरू᳓ पा᳓दाव् **उच्येते** ? १२
 
 </details>
+</div>
 
-<details open><summary><h3>विश्वास-प्रस्तुतिः …{Loading}…</h3></summary>
+<div class="js_include" newlevelforh1="b[]" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/090/13_brAhmaNo_asya_mukhamAsIdbAhU.md">
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 ब्राह्मणो᳙ ऽस्य मु᳓खम् आसीद्  
 बाहू᳓ राजनि᳓यः कृतः᳓  
 ऊरू᳓ त᳓द् अस्य य᳓द् वइ᳓श्यः  
 पद्भ्यां᳓ शूद्रो᳓ अजायत
 </details>
+</div>
 
-<details open><summary><h3>विश्वास-प्रस्तुतिः …{Loading}…</h3></summary>
+<div class="js_include" newlevelforh1="b[]" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/090/14_chandramA_manaso.md">
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 चन्द्र᳓मा म᳓नसो **जातः᳓** ।  
 च᳓क्षोः+++(=चक्षुषः)+++ सू᳓र्यो **अजायत** ।  
@@ -319,8 +347,10 @@ title = "१३ सुदर्शनपाञ्चजन्यप्रति�
 प्राणा᳓द् वायु᳓र् **अजायत** । १४  
 
 </details>
+</div>
 
-<details open><summary><h3>विश्वास-प्रस्तुतिः …{Loading}…</h3></summary>
+<div class="js_include" newlevelforh1="b[]" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/090/15_nAbhyA_AsIdantarixaM.md">
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 ना᳓भ्या **आसीद्** अन्त᳓रिक्षम् ।  
 शीर्ष्णो᳓+++(=मूर्ध्ना)+++ द्यौः᳓ **स᳓मवर्तत** ।  
@@ -328,8 +358,10 @@ title = "१३ सुदर्शनपाञ्चजन्यप्रति�
 त᳓था लोकाँ᳓ **अकल्पयन्** । १५
 
 </details>
+</div>
 
-<details open><summary><h5>विश्वास-प्रस्तुतिः …{Loading}…</h5></summary>
+<div class="js_include" newlevelforh1="b[]" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/03_chAturhotra-chayanAdi/12_sahasra-shIrShA/16_vedAham_etam.md">
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 वे᳓दाह᳓म् एतं᳓ पु᳓रुषं महा᳓न्तम् ।  
 आदित्य᳓वर्णं त᳓मसस् तु᳓ पारे᳓ ।  
@@ -337,8 +369,10 @@ title = "१३ सुदर्शनपाञ्चजन्यप्रति�
 ना᳓मानि कृत्वा᳓ ऽभिव᳓दन् य᳓द् आ᳓स्ते । १६
 
 </details>
+</div>
 
-<details open><summary><h5>विश्वास-प्रस्तुतिः …{Loading}…</h5></summary>
+<div class="js_include" newlevelforh1="b[]" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/03_chAturhotra-chayanAdi/12_sahasra-shIrShA/17_dhAtA_purastAt.md">
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 धाता᳓ पुर᳓स्ताद् य᳓म् +++(पुरुषम्)+++ **उदाजहा᳓र**,,  
 शक्रः᳓ प्र᳓ विद्वा᳓न्, प्रदि᳓शश् च᳓तस्रः ।  
@@ -346,8 +380,10 @@ title = "१३ सुदर्शनपाञ्चजन्यप्रति�
 **ना᳓न्यः᳓** प᳓न्था **अ᳓यनाय विद्यते** । १७
 
 </details>
+</div>
 
-<details open><summary><h3>विश्वास-प्रस्तुतिः …{Loading}…</h3></summary>
+<div class="js_include" newlevelforh1="b[]" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/090/16_yajnena_yajnamayajanta.md">
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 +++(सर्वहुद्-)+++यज्ञे᳓न यज्ञ᳓म् **अयजन्त** देवाः᳓ ।  
 ता᳓नि ध᳓र्माणि प्रथमा᳓न्य् **आसन्** ।  
@@ -355,8 +391,12 @@ title = "१३ सुदर्शनपाञ्चजन्यप्रति�
 य᳓त्र पू᳓र्वे +++(नानापात्रेषु पश्चात्)+++ साध्याः᳓ **स᳓न्ति** देवाः᳓ । १८
 
 </details>
+</div>
+</div>
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<div class="js_include" includetitle="false" newlevelforh1="b[]" data-inherited-filters='[{"detailsPattern":"^विश्वास-प्रस्तुतिः.*"}]' unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/03_chAturhotra-chayanAdi/13_adbhyas_sambhUtaH/">
+<div class="js_include" newlevelforh1="b[]" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/03_chAturhotra-chayanAdi/13_adbhyas_sambhUtaH/02_adbhyaH_sambhUtaH.md">
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 अद्भ्यः᳓ सं᳓भूतः पृथिव्यै᳓+++(व्याः)+++ र᳓साच् च +++(विराट् ब्रह्माण्डरूपः)+++।  
 विश्व᳓-कर्मणः+++(=परिपूर्णपुरुषात् पुरुषसूक्तोक्तात्)+++ स᳓मवर्तता᳓धि ।  
@@ -364,8 +404,10 @@ title = "१३ सुदर्शनपाञ्चजन्यप्रति�
 त᳓त् पु᳓रुषस्य वि᳓श्वम् आजा᳓नम् अ᳓ग्रे । १
 
 </details>
+</div>
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<div class="js_include" newlevelforh1="b[]" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/03_chAturhotra-chayanAdi/13_adbhyas_sambhUtaH/03_vedAham_etam.md">
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 वे᳓दाह᳓म् एतं᳓ पु᳓रुषं महा᳓न्तम् ।  
 आदित्य᳓-वर्णं त᳓मसः पर᳓स्तात् ।  
@@ -373,8 +415,10 @@ title = "१३ सुदर्शनपाञ्चजन्यप्रति�
 ना᳓न्यः᳓ प᳓न्था विद्यते᳓ ऽयनाय । २
 
 </details>
+</div>
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<div class="js_include" newlevelforh1="b[]" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/03_chAturhotra-chayanAdi/13_adbhyas_sambhUtaH/04_prajApatish_charati.md">
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 +++(त्रिपात्)+++ प्रजा᳓पतिश् **चरति** ग᳓र्भे अन्तः᳓ ।  
 **अ᳓जायमानो**+++(←माध्यन्दिन-स्वरः)+++ बहुधा᳓ **वि᳓जायते** +++(सहस्रशीर्षा!)+++।  
@@ -382,8 +426,10 @@ title = "१३ सुदर्शनपाञ्चजन्यप्रति�
 म᳓रीचीनां +++(ऋषीणां)+++ पद᳓म् **इच्छन्ति** वेध᳓सः +++(त्रिपादश् [च])+++। ३
 
 </details>
+</div>
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<div class="js_include" newlevelforh1="b[]" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/03_chAturhotra-chayanAdi/13_adbhyas_sambhUtaH/05_yo_devebhya.md">
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 यो᳓ देवे᳓भ्य आत᳓पति+++(=काशते, माध्यन्दिनतः)+++ ।  
 यो᳓ देवा᳓नां पुरो᳓हितः ।  
@@ -391,8 +437,10 @@ title = "१३ सुदर्शनपाञ्चजन्यप्रति�
 न᳓मो रुचा᳓य+++(=रोचमानाय)+++ ब्रा᳓ह्मये+++(=वेदवेद्याय परिपूर्णपुरुषाय)+++ । ४
 
 </details>
+</div>
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<div class="js_include" newlevelforh1="b[]" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/03_chAturhotra-chayanAdi/13_adbhyas_sambhUtaH/06_ruchaM_brAhmam.md">
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 रु᳓चं ब्राह्म᳓म् **जन᳓यन्तः** +++(विद्यया)+++।  
 देवा᳓ अ᳓ग्रे त᳓द् अब्रुवन् ।  
@@ -400,6 +448,7 @@ title = "१३ सुदर्शनपाञ्चजन्यप्रति�
 त᳓स्य देवा᳓ **असन्** व᳓शे । ५
 
 </details>
+</div>
 
 <details open><summary>विश्वास-प्रस्तुतिः - ०१ ह्रीश् च</summary>
 
@@ -436,6 +485,7 @@ title = "१३ सुदर्शनपाञ्चजन्यप्रति�
 
 स᳓र्वम्  मनिषाण । ६
 </details>
+</div>
 </div>  
 
 ## ब्रह्मसूक्तम्
@@ -443,7 +493,8 @@ title = "१३ सुदर्शनपाञ्चजन्यप्रति�
 ॥ ब्रह्मसूक्तम् ॥
 
 <div class="js_include" includetitle="false" newlevelforh1="5" detailsPattern="^विश्वास-प्रस्तुतिः.*" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/2/8_kAmya-pashavaH/8_21-26_brahma_jaJNAnam/">
-<details open><summary><h3>विश्वास-प्रस्तुतिः …{Loading}…</h3></summary>
+<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/vishvAsa-prastutiH/13/03_brahma_jajnAnam.md">
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 ब्र᳓ह्म +++(=मन्त्रः ([सौरमण्डलयज्ञे]))+++ जज्ञानं᳓ +++(=उत्पन्नम्)+++ प्रथमं᳓ पुर᳓स्ताद्  
 वि᳓ सीमत᳓स् सुरु᳓चो वेन᳓ **आवः** ।  
@@ -451,8 +502,10 @@ title = "१३ सुदर्शनपाञ्चजन्यप्रति�
 सत᳓श्च यो᳓निम् +++(सूर्यम्)+++ अ᳓सतश्च **वि᳓वः** +++(=विवृतवान्)+++  ।
 
 </details>
+</div>
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/8_kAmya-pashavaH/8_21-26_brahma_jaJNAnam/17_pitA_virAjAm.md">
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 पिता᳓ विरा᳓जाम्, ऋषभो᳓ रयीणा᳓म् ।  
 अन्त᳓रिक्षव्ँ विश्व᳓-रूप **आ᳓विवेश** ।  
@@ -460,8 +513,10 @@ title = "१३ सुदर्शनपाञ्चजन्यप्रति�
 ब्र᳓ह्म स᳓न्तम् ब्र᳓ह्मणा **वर्ध᳓यन्तः** ।
 
 </details>
+</div>
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/8_kAmya-pashavaH/8_21-26_brahma_jaJNAnam/21_brahma_devAn.md">
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 ब्र᳓ह्म देवा᳓न् **अजनयत्** ।  
 ब्र᳓ह्म वि᳓श्वम् इद᳓ञ् ज᳓गत् ।  
@@ -469,8 +524,10 @@ title = "१३ सुदर्शनपाञ्चजन्यप्रति�
 ब्र᳓ह्म ब्राह्मण᳓ आत्म᳓ना ।
 
 </details>
+</div>
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/8_kAmya-pashavaH/8_21-26_brahma_jaJNAnam/25_antar_asminn.md">
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 अन्त᳓र् अस्मिन्न् इमे᳓ लोकाः᳓ ॥ 67 ॥  
 अन्त᳓र् वि᳓श्वम् इद᳓ञ् ज᳓गत् ।  
@@ -478,8 +535,10 @@ title = "१३ सुदर्शनपाञ्चजन्यप्रति�
 ते᳓न को᳙ **ऽर्हति** स्प᳓र्धितुम् ।
 
 </details>
+</div>
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/8_kAmya-pashavaH/8_21-26_brahma_jaJNAnam/29_brahman_devAs.md">
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 ब्र᳓ह्मन् देवा᳓स् त्र᳓यस्-त्रिँशत् ।  
 ब्र᳓ह्मन्न् इन्द्र-प्रजापती᳓ ।  
@@ -487,8 +546,10 @@ title = "१३ सुदर्शनपाञ्चजन्यप्रति�
 नावी᳓वान्त᳓स् **समा᳓हिता** ।
 
 </details>
+</div>
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/8_kAmya-pashavaH/8_21-26_brahma_jaJNAnam/33_chatasra_AshApH.md">
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 च᳓तस्र आ᳓शाᳶ प्र᳓चरन्त्वग्न᳓यः ।   
 इम᳓न्नो यज्ञ᳓न्नयतु प्रजान᳓न् ।   
@@ -496,18 +557,103 @@ title = "१३ सुदर्शनपाञ्चजन्यप्रति�
 ब्र᳓ह्म समि᳓द्भवत्या᳓हुतीनाम् ।
 
 </details>
+</div>
 </div>  
 
 ## श्रीसूक्तम्
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_Rk/shAkalam/khilam/2/06_shrI-sUktam_hiraNya-varNAm/">
-<details><summary>मानसतरङ्गिणीकृत्-परिचयः</summary>
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled detailsPattern="^विश्वास-प्रस्तुतिः - (?:०[१-९]|१[०-५])(?:\s|$).*" url="/vedAH_Rk/AshvalAyanI/shAkala-bhedaH/adhika-mantrAH/sarva-prastutiH/05/088_shrI-sUktam_hiraNya-varNAm">
+<details open><summary>विश्वास-प्रस्तुतिः - ०१ ऋक्</summary>
 
-The celebrated shrI sUkta has spread widely beyond its original role in the vedic gR^ihya liturgy and prayoga-s of the vedic vidhAna-s. Its earliest occurrences are seen in the khila of the R^igveda and the bodhAyana and vaikhAnasa mantra pATha-s of the kR^iShNa yajur veda. It is also related to the ShaShThI sUkta of the mAnava gR^ihya sUtra. The tantric literature also mentions it—the most prominent mention is in the lakShmI tantra (LT 36.121-140 and LT 50.1-237). LT50.1-2367 gives a detailed account of the pA~ncharatric prayoga of the shrI sUkta in worshiping lakShmI. The lakShmI-ratna kosha is another text providing its deployment in the worship of shrI. In the kAdividyA stream of shrI-kula tradition a saMpuTikaraNa of the sUkta and the pa~nchadashI (and other bIja-s like mAya, shrI, kAma, vANI and tripurashekharAnta) is a favored mode of deployment. The shrI sUkta has even been retained by the bauddha nAstika-s and this tradition was until recently alive in Nepal and Bhutan.
+हि᳓रण्य-वर्णां ह᳓रिणीं सुवर्ण-रजत᳓-स्रजाम् ।  
+चन्द्रां᳓ हिरण्म᳓यीं लक्ष्मीं᳓  
+जा᳓तवेदो म᳓मा᳓ वह ॥ १ ॥
+</details>
 
-The pure vedic form of both the yajurvedic and R^igvedic traditions are no longer commonly practiced, especially in South India. Instead, what one has is a vulgate that is widely used in the drAviDa, Andhra and karnATa countries. It may be recited in a pseudo-yajurvedic form without following the rules of yajurvedic phonetics (e.g. hirANyavarNAM harinIM suvarNa … instead of the correct yajuSh form: hirANyavarNA{\m+} harinI{\m+} suvarNa … as is specified, for example, in the bodhAyana mantra pATha) or in a form typical of R^igvedic recitation.
+<details open><summary>विश्वास-प्रस्तुतिः - ०२ ऋक्</summary>
 
-Original R^ivedic version is often termed the kAshmIra-pATha because it appears to have been retained in those regions.
+तां᳓ म आ᳓ वह जात-वेदो लक्ष्मी᳓म᳓नपगामिनीम् ।  
+य᳓स्यां हि᳓रण्यं विन्दे᳓यं गा᳓म᳓श्वं पु᳓रुषान् अह᳓म् ॥ २ ॥
+</details>
 
+<details open><summary>विश्वास-प्रस्तुतिः - ०३ ऋक्</summary>
+
+अश्व-पूर्वां᳓ रथ-मध्यां᳓ हस्ति-नाद-प्रमोदि᳓नीम् ।  
+श्रि᳓यं देवी᳓म् उ᳓प ह्वये श्री᳓र् मा देवी᳓ जुषताम् ॥ ३ ॥
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ०४ ऋक्</summary>
+
+कां᳓ सोस्मितां᳓ हि᳓रण्य-प्राकाराम् आर्द्रां᳓ ज्व᳓लन्तीं तृप्तां᳓ तर्प᳓यन्तीम् ।  
+पद्मे-स्थितां᳓ प᳓द्म-वर्णां ता᳓म् इहो᳓प ह्वये श्रि᳓यम् ॥ ४ ॥
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ०५ ऋक् (1/18 व्यत्यस्त-स्वराः)</summary>
+
+चन्द्रां᳓ प्रभासां᳓ यश᳓सा ज्व᳓लन्तीं श्रि᳓यं लोके᳓ देव᳓-जुष्टाम् उदारा᳓म् ।  
+तां᳓ प᳓द्मनेमिं [[श᳓रणं|शरणं᳓]] प्र᳓ पद्ये᳓ ऽलक्ष्मीर्मे नश्यतां त्वां᳓ वृणोमि ॥ ५ ॥
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ०६ ऋक् (1/20 व्यत्यस्त-स्वराः)</summary>
+
+आ᳓दित्य-वर्णे त᳓पसो᳓ ऽधि जातो᳓ व᳓नस्प᳓तिस् त᳓व वृक्षो᳓ ऽथ बिल्वः᳓ ।  
+त᳓स्य फ᳓लानि त᳓पसा᳓ नुदन्तु माया᳓न्तरा या᳓श्च [[बाह्या᳓|बा᳓ह्या]] अ᳓लक्ष्मीः ॥ ६ ॥
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ०७ ऋक्</summary>
+
+उ᳓पैतु मां᳓ देव-सखः᳓ कीर्ति᳓श् च मणि᳓ना सह᳓ ।  
+प्रादु᳓र्-भूतो᳓ ऽस्मि [[रा᳓ष्ट्र्|रा᳓ष्ट्रे]] ऽस्मि᳓न् कीर्तिं᳓ वृद्धिं᳓ ददातु मे ॥ ७ ॥
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ०८ ऋक्</summary>
+
+क्षुत्-पिपासा-मलां᳓ ज्येष्ठा᳓म् अ᳓लक्ष्मीं नाशयाम्य् अ᳓हम् ।  
+अ᳓भूतिम् अ᳓समृद्धिं च स᳓र्वां नि᳓र् णुद मे गृ᳓हात् ॥ ८ ॥
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ०९ ऋक् (1/11 व्यत्यस्त-स्वराः)</summary>
+
+गन्ध᳓-द्वारां दुराध᳓र्षां [[नित्य᳓-पुष्टां|नि᳓त्य-पुष्टां]] करीषि᳓णीम् ।  
+ईश्व᳓रीं स᳓र्व-भूतानां ता᳓म् इहो᳓प ह्वये श्रि᳓यम् ॥ ९ ॥
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - १० ऋक्</summary>
+
+म᳓नसः का᳓ममा᳓कूतिं वाचः᳓ सत्य᳓मशीमहि ।  
+पशूनां᳓ रूप᳓म् अ᳓न्नस्य म᳓यि श्रीः᳓ श्रयतां य᳓शः ॥ १० ॥
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ११ ऋक् (1/13 व्यत्यस्त-स्वराः)</summary>
+
+कर्द᳓मेन प्रजा᳓ भूता᳓ म᳓यि सं᳓ भव [[कर्द᳓म᳓|कर्दम]] ।  
+श्रि᳓यं वासय मे गृहे᳓ मात᳓रं पद्ममालि᳓नीम् ॥ ११ ॥
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - १२ ऋक् (1/15 व्यत्यस्त-स्वराः)</summary>
+
+आ᳓पः सृजन्तु स्नि᳓ग्धानि  
+चि᳓क्लीत व᳓स मे गृहे᳓ ।  
+नि᳓ च देवीं᳓ मात᳓रं श्रि᳓यं वासय मे [[कुले᳓|कु᳓ले]] ॥ १२ ॥
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - १३ ऋक् (1/12 व्यत्यस्त-स्वराः)</summary>
+
+आर्द्रां᳓ पुष्करि᳓णीं यष्टिं᳓ सुव᳓र्णां हेम-मालि᳓नीम् ।  
+सूर्यां᳙ [[हिरण्म᳙यीं|हिरण्म᳓यीं]] लक्ष्मीं᳓  
+जा᳓तवेदो म᳓मा᳓ वह ॥ १३ ॥
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - १४ ऋक् (1/12 व्यत्यस्त-स्वराः)</summary>
+
+आर्द्रां᳓ पुष्करि᳓णीं पुष्टां᳓ पिङ्गलां᳓ पद्म-मालि᳓नीम् ।  
+चन्द्रां᳓ हिरण्म᳓यीं लक्ष्मीं᳓  
+जा᳓तवेदो म᳓मा᳓ वह ॥ १४ ॥
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - १५ ऋक्</summary>
+
+तां᳓ म आ᳓ वह जात-वेदो लक्ष्मी᳓म् अ᳓नप-गामिनीम् ।  
+य᳓स्यां हि᳓रण्यं प्र᳓भूतं गा᳓वो दास्यो᳓ ऽश्वान् विन्दे᳓यं पु᳓रुषान् अह᳓म् ॥ १५ ॥
 </details>
 </div>  
 
