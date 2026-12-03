@@ -18,6 +18,8 @@ Sūtra 3: *Śāstra-yonitvāt* (Because Scripture is the source of the knowledge
 वेदान्त-वेद्यम् इत्य् उक्तम्।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The assertion that Brahman, as the cause of the origination, &c., of the world, must be known through the Vedānta-texts is unfounded;
@@ -38,12 +40,24 @@ This is the opening of the objection where the opponent challenges the necessity
 अथ अवान्तर-सङ्गतिम् आह जगज्-जन्मादि इति ।
 </details>
 
+<details><summary>Ranga-Varadau</summary>
+
+**ADHIKARAṆA III.**
+
+Śāstrayonitvādhikaraṇa.
+
+It has been stated that the Brahman, who is the cause of the creation, &c., of the world, is capable of being made out from the Vedanta. This is improper. Indeed, that (Brahman) is not established by (Vedanta) passages, because He is established by means of logical inference.
+</details>
+</details>
+
 ---
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > तद् अयुक्तम्।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -53,6 +67,7 @@ That is incorrect.
 <details><summary>मूलम्</summary>
 
 तदयुक्तम्।
+</details>
 </details>
 
 
@@ -64,6 +79,8 @@ That is incorrect.
 > तद् धि न वाक्य-प्रतिपाद्यम्,  
 अनुमानेन सिद्धेर् 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -83,6 +100,17 @@ for as Brahman may be inferred as the cause of the world through ordinary reason
 तच् च कुतः? न हि प्रत्यक्षेण तद् ईक्ष्यत इत्य् अत्राह - अनुमानेनेति ।
 </details>
 
+<details><summary>Ranga-Varadau</summary>
+
+To such a supposition, he (the Sūtrakāra) says in reply-
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जगज्जन्मादि के कारण ब्रह्म को वेदांत वेद्य वतलाया गया सो असगत बात है, यह अनुमान सिद्ध वस्तु है, वाक्य प्रतिपाद्य नहीं, इस आशका पर कहते हैं-
+</details>
+</details>
+
 ---
 
 ## शास्त्र-योनित्वम्
@@ -90,6 +118,8 @@ for as Brahman may be inferred as the cause of the world through ordinary reason
 
 > ३. शास्त्र-योनित्वात् +++(ब्रह्म-ज्ञानस्य)+++ ॥ १-१-३ ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -106,6 +136,14 @@ for as Brahman may be inferred as the cause of the world through ordinary reason
 ननु [[ईश्वरानुप्रान|ईश्वरानुमान]]-निरासार्थं न इदम् अधिकरणम् आरम्भणीयम्। साधक-बाधक-प्रमाणान्तर-गोचरस्य शास्त्रेण प्रतिपादनायोगाद् धि तन्-निरासः। न च अयम् अपेक्षितः। अनुमानेन कर्तृ-मात्रे सिद्धे ऽपि तद्-अप्रतिपन्नस्य निमित्तोपादानैक्यस्य गगनादि-सर्गस्य च प्रतिपादनोपपत्तेः॥ अनुमान-विरुद्धांशं न शास्त्रं [[प्रतिपायदतीति|प्रतिपादयतीति]] तत्-प्रतिपादनाय अनुमान-निरास इति चेत् - न; आगम-विरोधस्यैव अनुमान-दूषताया अनुमानागम-प्रतिबन्धा-योगाद् इति॥ उच्यते; शास्त्रं हि साधकान्तर-सिद्धं बाधकान्तर-बाधितं च न प्रतिपादयति। यथाहुः - "असन्निकृष्ट वाचा च (हि) द्वयम् अत्र जिहासितम्। ताद्रूप्येण परिच्छित्तिस् तद्-विपर्ययतो ऽपि वा" ॥ इति। तत्र निमित्तत्वोपादानत्वे च शास्त्रेण प्रतीयेते। तत्र निमित्त-मात्रस्य अनुमान-सिद्धत्वात् तद्-उक्तिर् अनुवादः स्यात्। अनुवादस्य [[प्रमाणन्तर|प्रमाणान्तर]]-सिद्धि-सापेक्षत्वान् निमित्तानुवादो ऽनुमान-सापेक्ष एव भवति। अनुमानं च अमूर्त-द्रव्येतर-निष्ठोपादान-व्यतिरिक्त-कर्तृकत्व-व्याप्ति-मूलम् इति धर्मि-ग्राहकानुमान-विरोधेन निमित्तोपादानैक्यं गगनाद्य्-उत्पत्तिं च शास्त्रं न प्रतिपादयितुम् अलम्। एवं कारण-वाक्यानाम् अंशे प्राप्त-विषयत्वात् अंशान्तरे बाधित-विषयत्वाच् च निमित्तोपादानैक्यादिकं न सिध्येद् इति तत्-सिद्धये निमित्त-मात्रानुमान-निरासार्थम् [[इदमधिकरर|इदमधिकरण]]म् आरम्भणीयम् इति॥ ननु अनुमान-वादिभिर् [[अवि|अपि]] ईश्वरस्य आगम-गम्यत्वम् अङ्गीकृतम्, आगमानुग्राहकतया च अनुमानम् उच्यत इति न तन्-निरासो युक्त इति चेत् - परतः प्रामाण्य-वादिभिर् न एवं वक्तुं युक्तम्। अनुमानस्य शास्त्रानुग्राहकत्वे शास्त्रम् एव प्राधान्येनेश्वरे प्रमाणं भवति। अनुग्राह्यं हि प्रधानम्, ईश्वर-प्रोक्ततया च तैर् वेद-प्रामाण्यम् अङ्गीक्रियते। अत ईश्वरे सिद्धे तत्-प्रणीतत्वाद्वेद-प्रामाण्य-सिद्धिः, तत्-सिद्धावीश्वर-सिद्धिर् इत्य् अन्योन्याश्रय इति [[चेत|चेत्]] - न। तत्-परिग्रहस्य भ्रान्ति-मूलत्व-व्युदासार्थं निर्दोषत्व-ज्ञान-मूलत्वं वाच्यम्; निर्दोषत्व-ज्ञानं च गुणवद्वक्तृकत्व-ज्ञानाद् इत्य् अन्योन्याश्रयः स्याद् एव॥ आप्तोक्तत्वम् अनुमानतः सिद्धम् इति न अन्योन्याश्रय इति चेत् - तत एव अनुमानाद् वेद-वक्तृत्वेन ईश्वर-सिद्धेः किं वेदेन इति शास्त्र-वैयर्थ्य-परिहाराय तन्-निरासः कार्य इत्य् [[इत्यधिकररण|इत्यधिकरण]]-आरम्भो युक्तः।
 </details>
 
+<details><summary>Ranga-Varadau</summary>
+
+**Sutra 3. Śāstrayonitvāt.**
+
+(That the Brahman is the cause of the creation, &c., of the universe, follows altogether from the scripture), because the scripture forms the source (of the knowledge relating to Him).
+</details>
+</details>
+
 ---
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -114,6 +152,8 @@ for as Brahman may be inferred as the cause of the world through ordinary reason
 तच् छास्त्र-योनि;  
 तस्य भावश् शास्त्र-योनित्वम्।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -130,6 +170,17 @@ for as Brahman may be inferred as the cause of the world through ordinary reason
 शास्त्र-योनित्वात् ॥ व्याख्यात्रन्तराभिमत-षष्ठी-तत्पुरुष-योजना-व्यावृत्त्य्-अर्थम् आह शास्त्रं यस्य इति । योनि-शब्दस्य उपादान-परत्व-व्यावृत्त्य्-अर्थं कारण-मात्र-परत्वम् आह कारणम् इति । कथं सर्व-कारणस्य ब्रह्मणः शास्त्रं कारणम् इति शङ्कायाम् उत्पत्ति-कारण-परत्व-व्यावृत्त्य्-अर्थम् आह प्रमाणम् इति । कारण-वाचिनो योनि-शब्दस्य कथं प्रमाण-वाचित्वम् इत्य् अत्राह ब्रह्म-ज्ञान इति । उत्पादक इव ज्ञापके ऽपि हेतु-शब्दः प्रयुज्यते; तद्वत् हेत्वभिप्रायेण योनि-शब्द-प्रयोग-सम्भव इति भावः ।
 </details>
 
+<details><summary>Ranga-Varadau</summary>
+
+He, in relation to whom the scripture forms the source, or the instrument (of knowledge), or the means of proof,- He is the scripture-sourced one. And the state of His being so scripture-sourced is His scripture-sourcedness.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+शास्त्र जिसकी योनि, कारण अर्थात् प्रमाण है उसे ही शास्त्रयोनि कहते हैं, उसके भाव या धर्म को शास्त्र योनिता कहते है। एक मात्र शास्त्र ही जब ब्रह्म विषयक ज्ञान का समुत्पादक हो तभी ब्रह्म की शास्त्र योनिता सिद्ध होती है।
+</details>
+</details>
+
 ---
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -137,6 +188,8 @@ for as Brahman may be inferred as the cause of the world through ordinary reason
 तस्मात् ब्रह्म-ज्ञान-कारणत्वात् शास्त्रस्य,  
 तद्-योनित्वं ब्रह्मणः।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -146,6 +199,17 @@ for as Brahman may be inferred as the cause of the world through ordinary reason
 <details><summary>मूलम्</summary>
 
 तस्मात् ब्रह्मज्ञानकारणत्वात् शास्त्रस्य, तद्योनित्वं ब्रह्मणः।
+</details>
+
+<details><summary>Ranga-Varadau</summary>
+
+From that, (that is), from the sastra having the character of being the means of acquiring the knowledge relating to the Brahman, the Brahman has that (sastra) for (His) source.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अत्यन्त अतीन्द्रिय होने से, प्रत्यक्ष आदि प्रमाणों के अविषय ब्रह्म की शास्त्र प्रमाणता सिद्ध होती है।
+</details>
 </details>
 
 
@@ -162,6 +226,8 @@ for as Brahman may be inferred as the cause of the world through ordinary reason
 इत्य्-आदि-वाक्यं बोधयत्य् एवेत्य् अर्थः॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Because Brahman, being raised above all contact with the senses, is not an object of perception and the other means of proof, but to be known through Scripture only; therefore the text 'Whence these creatures are born,' &c., has to be accepted as instructing us regarding the true nature of Brahman.
@@ -177,6 +243,17 @@ Because Brahman, being raised above all contact with the senses, is not an objec
 [[प्रमाणन्तर|प्रमाणान्तर]]-वेद्यत्वात् ब्रह्म न शास्त्र-वेद्यम् इति पूर्व-पक्षे सति शास्त्र-वेद्यत्वादिति सिद्धान्त-हेतोः साध्याविशिष्टत्वं स्याद् इति शङ्कां परिहरन् पञ्चम्यन्तस्य हेतु-वाचि-पदस्य साध्य-वाचि-पदान्वयं च दर्शयति अत्यन्तेति । ब्रह्मणः स्वरूपेणेन्द्रिय-सम्बन्धो नास्ति; न च तल्-लिङ्गस्य, नापि लिङ्ग-लिङ्गस्य चेत्य् अभिप्रायेणोक्तम् अत्यन्त अतीन्द्रियत्वेनेति । अत एव हि प्रत्यक्षादि प्रमाण अविषयतयेत्य् उक्तम् । यद्वा व्यक्ति-रूपेण दृष्टत्वम्, व्याप्त्यापयिकं दृष्ट-सजातीयत्वं च नास्तीति भावः । इन्द्रिय-प्रत्यक्ष-शब्दयोः करण-तत्-फल-भूत-ज्ञान-विवक्षया भिन्नार्थता । शास्त्रैक-प्रमाणकत्वात्- अव्-भक्ष इतिवद् अवधारण-गर्भः शास्त्र-योनिशब्द इति भावः । ततश् च प्रमाणान्तराविषयत्वं सिध्यतीति प्रमाणान्तरागोचरत्वेन शब्देन प्रतिपादियितुं योग्यत्वात् ब्रह्म, "यतो वा इमानी"त्य्-आदि-वाक्य-विशेषो बोधयतीत्य् उक्तं भवति । पूर्वस्मिन् सूत्रे यत् साध्यम्, तद् एवास्मिन् सूत्रे मुख-भेदेन साध्यत इत्य् एवकाराभिप्रायः । अत्रापि "यतो वा इमानी"त्य्-आदि-वाक्य-द्वारा शास्त्रं विषयः । संशयो ऽप्य् अर्थ-सिद्धः । साधारण-विचार-द्वयम् अनुसन्धेयम् । "यतो वा इमानी"त्य्-आदि-वाक्यं किं ब्रह्मणि प्रमाणम्, उत नेति संशयः; तद्-अर्थं किं ब्रह्म मानान्तर-गोचरः, न वेति; तद्-अर्थं किं सामान्यतो-दृष्टम् अनुमानं जीव-विलक्षणम् अवगमयति, नेति । यदा ऽवगमयति, तदा मानान्तर-गोचरत्वात् "यतो वा इमानी"त्य्-आदि-वाक्यं न ब्रह्म प्रतिपादयतीति वेदान्तानां ब्रह्मणि प्रामाण्याभावात् तद्-विचारानारम्भः पूर्व-पक्षे फलितः। राद्धान्ते तु सामान्यतो दृष्टानुमानस्य जीव-विलक्षणे प्रमाणत्वाभावेन ब्रह्मणो मानान्तरागोचरत्वात् "यतो वा इमानी"त्य्-आदि-वाक्यं ब्रह्मणि प्रमाणम् इति सर्व-वेदान्त-वाक्यानां तत्र प्रामाण्यात् विचारस्य आरम्भणीयत्वं फलितम् ॥
 </details>
 
+<details><summary>Ranga-Varadau</summary>
+
+The Brahman is altogether beyond the senses, and so does not form the object of any means of proof, such as perception, &c.; and the sastra alone forms the means to prove Him. Consequently, the scriptural passage beginning with "From whom all these beings are born"—[Taitt. Up. III. 1. 1.], certainly teaches that Brahman who is of the nature already described.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+ऐसे ब्रह्म के स्वरूप को ही "यतो वा इमानि" इत्यादि वाक्यों में बतलाया गया है।
+</details>
+</details>
+
 ---
 ## पूर्वपक्षः
 ### प्रमाणान्तर-वेद्यता?
@@ -185,6 +262,8 @@ Because Brahman, being raised above all contact with the senses, is not an objec
 
 > ननु – शास्त्र-योनित्वं ब्रह्मणो न सम्भवति, प्रमाणान्तर-वेद्यत्वाद् ब्रह्मणः।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -201,12 +280,27 @@ Because Brahman, being raised above all contact with the senses, is not an objec
 सूत्राक्षर-योजनायां सङ्ग्रहेणोक्तम् अर्थम् असहमानः पूर्व-पक्षी चोदयति नन्विति । शास्त्र-योनित्वम् - शास्त्र-प्रमाणकत्वम् ।
 </details>
 
+<details><summary>Ranga-Varadau</summary>
+
+This is the meaning (of this sūtra).
+
+It may, however, be said here thus:-Indeed, it is not possible for the Brahman to be that which has the sastra as the means of proving Him; because the Brahman is capable of being made out by other means of proof.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+पूर्वपक्ष - ब्रह्म की शास्त्र योनिता संभव नहीं है ब्रह्म अन्य प्रमाणों से ही वेद्य है, शास्त्र तो अन्य प्रमाणों से अप्राप्त वस्तु को ही प्रमाणित करते हैं। अब विचारना यह है कि उस ब्रह्म के विषय में कौन सा प्रमाण हो सकता है ?
+</details>
+</details>
+
 ---
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > अप्राप्ते तु शास्त्रम् अर्थवत्॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -223,6 +317,19 @@ For it is an acknowledged principle that Scripture has meaning only with regard 
 [[प्रमाणन्तर|प्रमाणान्तर]]-वेद्यत्वे कथं शास्त्र-योनित्वानुपपत्तिर् इत्य् अत्राह अप्राप्ते तु शास्त्रम् अर्थवद् इति । तु शब्दो ऽवधारणे । "स्युर् एव तु पुनर् वै चेत्य् अवधारण-वाचिनः" इति हि नैघण्टुकाः । वैषम्ये वा । अबुभुत्सित-ग्राहित्वेन अयत्न-साध्यत्वात् प्रत्यक्षस्य ज्ञात-प्रयोजन-बोधकत्वं न दूषणम् ; शास्त्रस्य तु बुभुत्सित-ग्राहित्वेन यत्न-साध्यत्वात् ज्ञात-प्रयोजन-बोधकत्वं दूषणम् । तथा सति वह्न्य्-औष्ण्य-वायस-दन्त-सङ्ख्या-वाक्येष्व् इव श्रवणादि-प्रवृत्त्य्-अनुपपत्तेः ॥
 </details>
 
+<details><summary>Ranga-Varadau</summary>
+
+And the sastra 291 has a meaning only in so far as it relates to what has not been already arrived at.
+
+> **Note 291:** Cf. Pür. Mim. III. 4. 12. & III. 5. 21. Vide supra n. 232.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+प्रत्यक्ष तो हो नहीं सकता; प्रत्यक्ष दो प्रकार का होता है, इंद्रिय संभव और योग संभव।
+</details>
+</details>
+
 ---
 
 ### न प्रत्यक्षम्
@@ -230,6 +337,8 @@ For it is an acknowledged principle that Scripture has meaning only with regard 
 
 किम् तर्हि तत्र प्रमाणम् ?
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -246,12 +355,20 @@ For it is an acknowledged principle that Scripture has meaning only with regard 
 अस्मिन् पूर्व-पक्षे सिद्धान्त्य्-एकदेशी [[मीसांसकश्चोदयति|मीमांसकश्चोदयति]] किं तर्हीति । ईश्वरानुमान-निरासेन सिद्धान्तित्वम् ; ईश्वर-मात्रानभ्युपगमेन एकदेशित्वम् । किं तर्हि? न किञ्चिद् इत्य् अर्थः ।
 </details>
 
+<details><summary>ललित-कृष्णः</summary>
+
+इंद्रिय संभव भी वाह्यसंभव और आन्तर संभव भेद से दो प्रकार का है।
+</details>
+</details>
+
 ---
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न तावत् प्रत्यक्षम्।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -262,6 +379,7 @@ It cannot, in the first place, be Perception.
 
 न तावत् प्रत्यक्षम्।
 </details>
+</details>
 
 
 
@@ -271,6 +389,8 @@ It cannot, in the first place, be Perception.
 
 तद् धि द्विविधम्।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -287,12 +407,22 @@ Perception is twofold,
 कथम् इत्य् अत्राह न तावद् इति । सर्वस्यापि प्रत्यक्षस्य असामर्थ्यं दर्शयितुं तस्य द्वैविध्यम् आह तद् धीति ।
 </details>
 
+<details><summary>Ranga-Varadau</summary>
+
+What 292 then is the means of proving that (Brah man)? Surely, it is not perception. It (viz. perception) is of two kinds; that which is born of the senses, and that which is born of yoga (or introspective realisation through mental concentration). The (perception) which is born of the senses is of two kinds, namely, outside-born (or external) and inside-born (or internal).
+
+> **Note 292:** Here, the objector is the Mimämsaka,
+</details>
+</details>
+
 ---
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इन्द्रिय-सम्भवं योग-सम्भवं चेति।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -302,6 +432,7 @@ being based either on the sense-organs or on extraordinary concentration of mind
 <details><summary>मूलम्</summary>
 
 इन्द्रियसम्भवं योगसम्भवं चेति।
+</details>
 </details>
 
 
@@ -313,6 +444,8 @@ being based either on the sense-organs or on extraordinary concentration of mind
 इन्द्रिय-सम्भवं च बाह्य-सम्भवम्,  
 आन्तर-सम्भवं चेति द्विधा।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -328,6 +461,7 @@ Of Perception of the former kind there are again two sub-species, according as P
 
 प्रथमस्यापि द्वैविध्यम् आह इन्द्रिय-सम्भवम् इति । आन्तर-सम्भवं चेति । आन्तर-शब्देन मनो विवक्षितम् ।
 </details>
+</details>
 
 ---
 
@@ -336,6 +470,8 @@ Of Perception of the former kind there are again two sub-species, according as P
 बाह्येन्द्रियाणि विद्यमान-सन्निकर्ष-योग्य- -स्वविषय-बोध-जननानीति  
 न सर्वार्थ-साक्षात्कार-- तन्-निर्माण-- समर्थ-पुरुष-विशेष--विषय-बोध-जननानि।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -352,6 +488,17 @@ Now the outer sense-organs produce knowledge of their respective objects, in so 
 प्रथमे अनुपपत्तिम् आह बाह्येन्द्रियाणीति । देश-सन्निकर्षं विशिंषता विद्यमान-शब्देन काल-सन्निकर्षश् च सिद्धः । योग्य-शब्देन स्वभाव-सन्निकर्ष उक्तः । अनेन धर्माधर्मादि-व्यावृत्तिः, स्व-शब्देन चक्षुर्-आदिकं प्रति शब्दादि-व्यावृत्तिः । यद्वा स्व-विषय-शब्देन एव अतीन्द्रियस्य इन्द्रियान्तर-विषयस्य च व्यवच्छेदः ; योग्य-शब्देन तु तत्-तत्-इन्द्रिय-प्रतिनियत-रूपादि-जातीये अप्य् अनुद्भवादि-वशाद् अयोग्यस्य व्यवच्छेदः ।
 </details>
 
+<details><summary>Ranga-Varadau</summary>
+
+The external senses give rise to the knowledge of such of their own objects as are fit to be brought into contact (with them) in the usual way; and accordingly they do not produce the knowledge which relates to that particular Person who is capable of directly perceiving all things, and is (also) capable of bringing them into existence.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+वाह्य इन्द्रियाँ केवल सन्निहित और ग्रहणयोग्य उपस्थित विषय का ही बोध करा सकती है, वे समस्त विषयों के साक्षात्कार और निर्माण करने में समर्थ परमपुरुष विशेष का बोध नहीं करा सकतीं। अन्तरिन्द्रिय ( मन ) मन भी उनका बोध कराने में असमर्थ है, क्योंकि वाह्येन्द्रियों की सहायता के बिना, आन्तरिक सुखदुःखादि के अतिरिक्त किसी अन्य वाह्य विषय में उसकी प्रवृत्ति संभव नहीं है।
+</details>
+</details>
+
 ---
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -360,6 +507,8 @@ Now the outer sense-organs produce knowledge of their respective objects, in so 
 आन्तर-सुख-दुःखादि-व्यतिरिक्त- बहिर्-विषयेषु  
 तस्य बाह्येन्द्रियानपेक्ष-प्रवृत्त्य्-अनुपपत्तेः।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -376,6 +525,17 @@ Nor can internal perception give rise to such knowledge; for only purely interna
 बिह्य-विषयेषु तस्य बाह्येन्द्रियानपेक्ष-प्रवृत्त्य्-अनुपपत्तेः । मनश् च न तद्-विषय-बोध-जनकम् इत्य् अर्थः । आन्तर-सुख-दुःखादि इत्य् अत्र आन्तर-शब्दः आत्म-तद्-धर्म-परः । तद्-ग्राहित्वाद् एव हि मनसो ऽप्य् आन्तरत्वम् । सुख-दुःखादीत्य् आन्तर-शब्द-विवरणम् । आदि-शब्देन इच्छा-द्वेषादेः आत्मनश् च परिग्रहः । व्यतिरिक्तेत्य्-अनेन रूपादीनां बहिष्ट्वम् एव उपपादितम् ।
 </details>
 
+<details><summary>Ranga-Varadau</summary>
+
+Nor does the internal (perception prove the Brahman); because, in relation to external objects (naturally) distinct from pain, pleasure, &c., which are (all)internal, it cannot operate independently of the external senses.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+योग जन्य प्रत्यक्ष भी ब्रह्म संबंधी प्रमाण नहीं हो सकता, क्योंकि भावना या चिंतन के चरम उत्कर्ष से ही उत्पन्न विशद अवभास वाला वह, पुर्वानुरत विषय की अनुभूति मात्रवाला ही होता है, अतः उसे तो प्रमाण कही नहीं सकते, ब्रह्म की प्रत्यक्षता उससे कैसे संभव है।
+</details>
+</details>
+
 ---
 #### न योगजम्
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -386,6 +546,8 @@ Nor can internal perception give rise to such knowledge; for only purely interna
 इति कुतः प्रत्यक्षता;  
 तद्-अतिरिक्त-विषयत्वे +++(इन्द्रिय-सन्निकर्षादि-)+++कारणाभावात्।+++(5)+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -415,12 +577,27 @@ Nor, again, perception based on Yoga; for although such perception – which spr
 प्रमिति-कारणाभावाद् न प्रामाण्यम् इत्य् अर्थः ।
 </details>
 
+<details><summary>Ranga-Varadau</summary>
+
+Even yogic perception 293 does not (prove the Brahman). It (viz. yogic perception) results from the utmost intensification of mental conception, and although it has the character of a clear presentation before consciousness, it is nothing other than the mere remembrance of previously experienced things; and it is, therefore, no (separate) means of proof. Under these circumstances, how can it have the character of direct perception, seeing that there is no cause to make it deal with things other than those (to which that remembrance and that conception relate)? If it did deal with such things, it would acquire the character of an illusion.
+
+> **Note 293:** Vide supra p.69. n. 46.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+पूर्वानुभूत विषय से अतिरिक्त किसी विषय का कभी योग द्वारा साक्षात् हो सके ऐसा कोई कारण नहीं मिलता, और यदि ऐसा अवभास संभव भी हो तो उसे भ्रम ही मानना चहिए। विशेषतोदृष्ट या सामान्यतोदृष्ट अनुमान भी ब्रह्म विषयक प्रमाण नहीं हो सकता।
+</details>
+</details>
+
 ---
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तथा सति तस्य भ्रम-रूपता। +++(5)+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -436,6 +613,7 @@ And if, after all, it does so, it is (not a means of knowledge but) a source of 
 
 अधिक-विषयत्वे दूषणम् आह तथा सतीति । [[सम्बन्दाभावेऽपि|सम्बन्धाभावेऽपि]] अनुभूताधिक-विषयत्वे तस्य [[दोषभूलकत्वेन|दोषमूलकत्वेन]] भ्रान्तितैवेत्य् अर्थः ।
 </details>
+</details>
 
 ---
 
@@ -444,6 +622,8 @@ And if, after all, it does so, it is (not a means of knowledge but) a source of 
 
 नाप्य् अनुमानं विशेषतो दृष्टं सामान्यतो दृष्टं वा;
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -460,6 +640,12 @@ And if, after all, it does so, it is (not a means of knowledge but) a source of 
 द्विविधानुमानागोचरत्वम् आह नापीत्यादिना । नियतम् - व्याप्तम् ।
 </details>
 
+<details><summary>ललित-कृष्णः</summary>
+
+अतीन्द्रिय वस्तु में जब संबधावधारण ही नहीं हो सकता तो विशेषतोदृष्ट अनुमान होगा भी कैसे ?
+</details>
+</details>
+
 ---
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -467,6 +653,8 @@ And if, after all, it does so, it is (not a means of knowledge but) a source of 
 अतीन्द्रिये वस्तुनि सम्बन्धावधारण-विरहाद्  
 न विशेषतो दृष्टम्।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -476,6 +664,12 @@ Not inference of the former kind, because such inference is not known to relate 
 <details><summary>मूलम्</summary>
 
 अतीन्द्रिये वस्तुनि सम्बन्धावधारणविरहान्न विशेषतो दृष्टम्।
+</details>
+
+<details><summary>Ranga-Varadau</summary>
+
+Inference also, whether arrived at through the particular way of deduction or arrived at through the generic way of induction, is not (the means of proving the Brahman). (Inference) arrived at through the particular way of deduction is not (the means of proof here), because there is no knowledge of its relating to anything which is beyond the senses.
+</details>
 </details>
 
 
@@ -488,6 +682,8 @@ Not inference of the former kind, because such inference is not known to relate 
 सामान्यतो दृष्टम् अपि न लिङ्गम् उपलभ्यते॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Nor inference of the latter kind, because we do not observe any characteristic feature that is invariably accompanied by the presence of a supreme Self capable of being conscious of, and constructing, the universe of things.
@@ -496,6 +692,17 @@ Nor inference of the latter kind, because we do not observe any characteristic f
 <details><summary>मूलम्</summary>
 
 समस्तवस्तुसाक्षात्कारतन्निर्माणसमर्थपुरुषविशेषनियतं सामान्यतो दृष्टमपि न लिङ्गमुपलभ्यते॥
+</details>
+
+<details><summary>Ranga-Varadau</summary>
+
+There is also no such basis of inductive inference as is seen to give rise to a generalisation and as is invariably associated with that particular Person who is capable of directly perceiving all things and of actually bringing those (things) into existence.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+समस्त वस्तुओं के साक्षात्कार और निर्माण में समर्थ सर्वोत्तम पुरुष विशेष के विषय नियत सामान्य मे दृष्ट अनुमान के लिए भी कोई चिन्ह दिखलाई नहीं देता जिसके आधार पर उसे लागू किया जा सके।
+</details>
 </details>
 
 
@@ -509,6 +716,8 @@ Nor inference of the latter kind, because we do not observe any characteristic f
 > ननु च जगतः कार्यत्वं  
 तद्-उपादानोपकरण-सम्प्रदान- प्रयोजनाभिज्ञ-कर्तृकत्व-व्याप्तम् +++(वक्ष्यमाण-रीत्या)+++।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -525,6 +734,19 @@ But there is such a feature, viz. the world's being an effected thing; it being 
 सिद्धान्ति-च्छायया चोदयन्तं वादिनं पूर्व-पक्ष्य्-एकदेशी चोदयति ननु चेति । नैयायिकैकदेशिभिर् उक्तानुमान-वक्तृत्वात् पूर्व-पक्ष्य्-एकदेशित्वम् ; सम्प्रदानम् - भोक्ता । प्रयोजनम् - विनियोगः ।
 </details>
 
+<details><summary>Ranga-Varadau</summary>
+
+It may, however, be again objected thus:-294 (The idea of) the world being a produced effect is invariably associated with (the idea of) there being, (in relation to it), an agent, who knows thoroughly its material cause, its auxiliary implements of production, its disposal and its purpose.
+
+> **Note 294:** The objector here is one who partly accepts the doctrines of the Naiyāyikas and believes in the value of the design argument'.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+( तर्क ) जगत् की कार्यता उसके उपादान, उपकरण, संप्रदान ( कार्य का उद्देश्य ) और प्रयोजन से अभिज्ञ व्यक्ति के कर्तृत्व से, व्याप्त रहती है। अचेतनाबद्ध जागतिक कार्य, एकमात्र चेतन की अधीनता से ही व्याप्त हैं।
+</details>
+</details>
+
 ---
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -532,6 +754,8 @@ But there is such a feature, viz. the world's being an effected thing; it being 
 > अचेतनारब्धत्वं जगतश् च  
 एक-चेतनाधीनत्वेन व्याप्तम् +++(वक्ष्यमाण-रीत्या)+++।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -548,6 +772,17 @@ It further is matter of experience that whatever consists of non-sentient matter
 एक-कर्तृकत्व-सिद्ध्य्-अर्थम् अनुमानान्तरम् आह अचेतनेति ।
 </details>
 
+<details><summary>Ranga-Varadau</summary>
+
+The idea also that the world is produced by the non-intelligent thing (or matter) is invariably associated with the idea of its being subject to the control of a single intelligent being. Indeed, all produced effects such as pots, &c., are seen to be associated with a producing agent who knows their material cause, their auxiliary implements of production, their disposal and their purpose. (For example), one's own body, which is produced out of non-intelligent matter and is free from disease, is indeed subject to the control of a single intelligent being.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+घट आदि सारे कार्य, उनके उपादान, उपकरण, संप्रदान और प्रयोजन से अभिज्ञ व्यक्ति से संपादित और अचेतनाबद्ध दीखते हैं।
+</details>
+</details>
+
 ---
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -555,6 +790,8 @@ It further is matter of experience that whatever consists of non-sentient matter
 > सर्वं हि घटादि-कार्यं  
 तद्-उपादानोपकरण-सम्प्रदान- प्रयोजनाभिज्ञ-कर्तृकं दृष्टम्।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -571,6 +808,12 @@ The former generalization is exemplified by the case of jars and similar things,
 उपादानाद्य्-अभिज्ञ-कर्तृकत्वे दृष्टान्तम् आह सर्वं हीति ।
 </details>
 
+<details><summary>ललित-कृष्णः</summary>
+
+अपना स्वस्थ शरीर भी, एक चेतन आत्मा के अधीन दीखता है। साकार होने से जगत की कार्यता प्रतीत होती है।
+</details>
+</details>
+
 ---
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -578,6 +821,8 @@ The former generalization is exemplified by the case of jars and similar things,
 > अचेतनारब्धम् अ-रोगं स्व-शरीरम्  
 एक-चेतनाधीनं च।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -593,6 +838,7 @@ and the latter by a living body in good health, which consists of non-intelligen
 
 एक-चेतनाधीनत्वे च दृष्टान्तम् आह अचेतनेति । रुग्ण-पर-शरीर-व्यावृत्त्य्-अर्थौ अरोग-स्व-शब्दौ ।
 </details>
+</details>
 
 ---
 
@@ -600,6 +846,8 @@ and the latter by a living body in good health, which consists of non-intelligen
 
 > सावयवत्वेन जगतः कार्यत्वम् ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -616,6 +864,12 @@ And that the [[body|world]] is an effected thing follows from its consisting of 
 कार्यत्वे सिद्धे हि उपादानाद्य्-अभिज्ञ-कर्तृकत्व-सिद्धिर् इत्य् अत्राह सावयवत्वेनेति । अनेन अचेतनारब्धत्व-हेतोश् च असिद्धि-शङ्का-परिहारो ऽपि फलितः ।
 </details>
 
+<details><summary>Ranga-Varadau</summary>
+
+The world is a produced effect, because it is made up of component parts.
+</details>
+</details>
+
 ---
 
 ### नानुमानम्
@@ -625,6 +879,8 @@ And that the [[body|world]] is an effected thing follows from its consisting of 
 
 उच्यते – किम् इदम् एक-चेतनाधीनत्वम्?
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -641,12 +897,20 @@ Against this argumentation also objections may be raised. What, it must be asked
 एवं पूर्व-पक्ष्य्-एकदेशिना उक्तम् अर्थं सिद्धान्त्य्-एकदेशी दूषयति उच्यत इत्यादिना । बुद्धि-स्थत्वात् पाश्चात्यम् अनुमानं दूषयति किम् इदम् इति ।
 </details>
 
+<details><summary>ललित-कृष्णः</summary>
+
+( वितर्क ) यह एक चेतनाधीनता क्या है ? उसके आधीन उत्पत्ति, स्थिति तो हो नहीं सकती, ऐसा होने से पूर्वकथित दृष्टान्त ही साध्य विरुद्ध हो जायगा।
+</details>
+</details>
+
 ---
 ##### एकायत्तोत्पत्ति-स्थितित्वं न 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न तावत् तद्-आयत्तोत्पत्ति-स्थितित्वम्;
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -663,6 +927,17 @@ Not, we suppose, that the origination and subsistence of the non-intelligent thi
 एक-चेतनाधीनत्वं नाम किं तद्-आयत्तोत्पत्तिस्थितित्वम्, उत तद्-आयत्त-प्रवृत्तित्वम् इति विकल्प्य प्रथमे ऽपि तद्-आयत्तोत्पत्तिस्थितित्वं नाम किं तदिच्छाधीनोत्पत्तिस्थितित्वम् , उत तद्-अदृष्टाधीनोत्पत्तिस्थितित्वम् इति विकल्पो ऽभिप्रेतः । तेषां विकल्पानां क्षेपार्थः किं शब्दः ।
 </details>
 
+<details><summary>Ranga-Varadau</summary>
+
+It is replied (to this) as follows:-What is it (for a thing) to be subject to the control of a single intelligent being?
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अपना स्वस्थ शरीर एक चेतन के अधीन, उत्पन्न और स्थित तो हो नहीं सकता।
+</details>
+</details>
+
 ---
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -672,6 +947,8 @@ Not, we suppose, that the origination and subsistence of the non-intelligent thi
 एक-चेतनायत्तोत्पत्ति-स्थिति,  
 तच्-छरीरस्य भोक्तॄणां भार्यादि-सर्व-चेतनानाम् +++(←अ-दृष्ट)+++ {अ-दृष्ट}-जन्यत्वात् तद्+++(←शरीर)+++-उत्पत्ति-स्थित्योः।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -688,6 +965,17 @@ for in that case your example would not help to prove your contention. Neither t
 तत्र तद्-इच्छाधीनोत्पत्तिस्थितित्वं न दृष्टम् इति साध्य-वैकल्यं दूषणं प्रसिद्धम् इति [[बुद्धया(ध्वा) ा|बुद्ध्वा]] द्वितीयं शिरो दूषयति दृष्टान्तो हीति । साध्य-विकलत्वं विवृणोति न हीति । कुत इत्य् अत्राह तच्-शरीरस्येति । यद्वा न तावद् इत्यादि-ग्रन्थः तद्-इच्छाधीनोत्पत्तिस्थितित्व-तद्-अदृष्टाधीनोत्पत्तिस्थितित्वयोः साधारणः । तत्र इच्छाधीनत्व-पक्षे साध्य-वैकल्यं स्फुटम् इति तद्-अदृष्टाधीनत्व-पक्षे साध्य-वैकल्यं विवृणोति न हीति । [[उत्पति|उत्पत्ति]]-स्थिती हि सह दूषिते ।
 </details>
 
+<details><summary>Ranga-Varadau</summary>
+
+It is, surely, not to have the origin and the existence (of that thing) subject to the control of that (being); for, then, the illustrative example (given above) will be found to be defective in regard to that which is to be proved.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+शरीर का जन्म और पालन, विषयोपभोग करने वाले स्त्री आदि अनेक चेतनों के, अदृष्ट फल के अनुरूप हुआ करता है।
+</details>
+</details>
+
 ---
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -697,6 +985,8 @@ for in that case your example would not help to prove your contention. Neither t
 न चेतनम् अपेक्षते  
 +++(यतो यन्त्रवद् अपि तत् स्यात्)+++।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -713,6 +1003,12 @@ Moreover, the existence of a body made up of parts means that body's being conne
 अथ स्थितं पृथग् विकल्प्य दूषयति किञ्चेति । स्वावयव-समवेतता-रूप-स्थित्युक्ति-वैशेषिकादि-मतानुसारेण । न चेतनम् अपेक्षत इति । चेतनापेक्षा हि स्वरूपतो वा स्यात्, अदृष्ट-द्वारेण वा, इच्छा-द्वारेण वा । तत्र स्वरूप-मात्रम् अकिञ्चित्करम् ; तत्-सद्भावे ऽपि विनाश-दर्शनात् । अदृष्टाधीनत्वे प्राग् एव उत्तरं दत्तम् इति इच्छाधीनत्व-पक्षो ऽनेन दूषितः । चेतनेच्छां न अपेक्षत इत्य् अर्थः । आविनाश-कालाद् अशिथिलत्व-लक्षणा स्थितिर् अप्य् अनेन दत्तोत्तरा इत्य् अभिप्रायेण तद्-अनुक्तिः ।
 </details>
 
+<details><summary>Ranga-Varadau</summary>
+
+Indeed, one's own body, which is free from disease, has not its origin and existence subject to the control of a single intelligent being; because, to all (those) intelligent beings, such as the wife, &c., who are the enjoyers of that body, the origin and the existence of that (body) appear to be due to something that is unknown. Moreover, the body which is organically made up of constituent parts does not, for the purpose of existing in the form of a complete whole the constituent parts of which are inherently associated together, stand in need of an intelligent being over and above the peculiar putting together of its constituent parts.
+</details>
+</details>
+
 ---
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -721,6 +1017,8 @@ Moreover, the existence of a body made up of parts means that body's being conne
 पक्षत्वाभिमते क्षिति-जलाब्धि--मही-धरादौ न सम्भवतीति  
 +++(जगत्→)+++पक्ष-+++(शरीर→)+++सपक्षानुगताम् एक-रूपां स्थितिं नोपलभामहे।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -738,6 +1036,17 @@ The existence of animated bodies, moreover, has for its characteristic mark the 
 शिरोऽन्तरं दूषणान्तर-सद्भावाद् उपादाय दूषयति प्राणनेति । प्राणन-लक्षणा पञ्च-वृत्ति-प्राण-सहितत्व-लक्षणा । नोपलभामह इति । कालात्ययापदेश इत्य् अभिप्रायः ।
 </details>
 
+<details><summary>Ranga-Varadau</summary>
+
+And that (kind of) existence, which is characterised by life, can not possibly be predicated in relation to the earth, the ocean, the mountain, &c., which are all admitted to fall into the same class (as the body); and hence, we find that there is no (kind of) existence that is of a uniform nature and is found to be alike in the case under consideration as well as in other parallel cases.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+शरीर रूपी अवयवी का अपने अवयवों के साथ जो समवाय संबंध होता है, वह शरीर के संश्लेष विशेष से ही होता है, उसमें किसी अन्य चेतन की तो अपेक्षा होती नहीं। पृथिवी, समुद्र, पर्वत आदि पदार्थो की, आपकी अभिमतपक्षता में, प्राणधारणरूप स्थिति, की संभावना तो है ही नहीं। पक्ष हो या सपक्ष सब जगह एक प्रकार की स्थिति नहीं होती।
+</details>
+</details>
+
 ---
 
 ##### तद्-आयत्त-प्रवृत्तित्वं न
@@ -748,6 +1057,8 @@ The existence of animated bodies, moreover, has for its characteristic mark the 
 इति चेत् –  
 अनेक-चेतन-+++(चालन-)+++साध्येषु गुरुतर-रथ-शिला-महीरुहादिषु व्यभिचारः।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -764,12 +1075,27 @@ Let us then understand by the dependence of a non-intelligent thing on an intell
 तद्-आयत्त-प्रवृत्तित्वम् एक-चेतनाधीनत्वम् इति पक्षं शङ्कते तदायत्तेति । अचेतनारब्धत्व-हेतोः अनैकान्त्यम् आह अनेकेति । अनेक-चेतन-साध्येषु - अनेक-चेतन-प्रवर्त्येष्व् इत्य् अर्थः ।
 </details>
 
+<details><summary>Ranga-Varadau</summary>
+
+If it be said that (for a thing) to be subject to the control of a (single intelligent) being, is the same as to have its movements determined by that (single being), then, this (law) is seen to be transgressed in the case of heavy chariots and stones and trees and other such objects, which are all capable of being moved only by many intelligent beings, (although they are all produced out of non-intelligent matter and have thus to be understood in accordance with the above hypothesis to be subject to the control of a single intelligent being). If it be said that it (viz. the fact of being produced out of nonintelligent matter) is the same as to be simply dependent upon intelligent beings, then, there arises the fallacy of proving the proved.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+एक चेतनाधीनता का अर्थ, यदि तदायत्त प्रवृत्तिता करें तो, अनेक चेतनों से साध्य, गुरुतर रथ - शिला पर्वत आदि पदार्थों में असंगति हो जायगी। यदि चेतनमात्र अधीनता अर्थ करें तो, सिद्ध साध्यता होगी।
+
+जीव के अस्तित्व के संबंध में वादी प्रतिवादी दोनों एकमत है, अतः सुविधा के लिए जीव का कर्तृत्व ही स्वीकारना सुसंगत होगा।
+</details>
+</details>
+
 ---
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 चेतन-मात्राधीनत्वे सिद्ध-साध्यता॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -785,6 +1111,7 @@ If, on the other hand, you mean to say that all motion depends on intelligence i
 
 चेतनैकत्वाविवक्षायां सिद्ध-साध्यत्वम् आह चेतनमात्रेति । एवम् एक-चेतनाधीनत्वं निरस्तम् ।
 </details>
+</details>
 
 ---
 
@@ -794,6 +1121,8 @@ If, on the other hand, you mean to say that all motion depends on intelligence i
 
 किञ्च – उभय-वादि-सिद्धानां जीवानाम् एव लाघवेन कर्तृत्वाभ्युपगमो युक्तः।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -810,6 +1139,17 @@ Another alternative, moreover, here presents itself. As we both admit the existe
 कार्यत्व-हेतोः लाघव-तर्क-मुखेन सिद्ध-साध्यताम् आह किञ्चेति । उभय-वादि-सिद्धानाम् इति लाघवस्य हेतुः उक्तः । [[कलृप्त|क्लृप्त]]-कल्प्य-विरोधे तु युक्तः "[[कलृप्त|क्लृप्त]]-परिग्रहः" इति ह्य् आहुः ।
 </details>
 
+<details><summary>Ranga-Varadau</summary>
+
+Moreover, it is proper to admit that the individual souls alone, which are accepted by both parties, do possess the quality of being agents; because there is (the support of) simplicity (in favour of such an admission).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जगत् के उपादानादि कारणों के विषय में जीवों की अभिज्ञता नहीं है, इसलिए उनका कर्तृत्व संभव नहीं है, ऐसा नहीं कह सकते, क्योंकि- पृथिवी आदि उपादान कारण तथा कार्य संपादक विषयों को तो सभी चेतन प्रत्यक्ष देखते है।
+</details>
+</details>
+
 ---
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -817,6 +1157,8 @@ Another alternative, moreover, here presents itself. As we both admit the existe
 न च जीवानाम् उपादानाद्य्-अनभिज्ञतया कर्तृत्वासम्भवः;  
 सर्वेषाम् एव चेतनानां पृथिव्य्-आद्य्-उपादान- -यागाद्य्-उपकरण- -साक्षात्-कार-सामर्थ्यात्।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -833,12 +1175,25 @@ Nor must you object to this view on the ground that such agency cannot belong to
 सम्भवन्त्यां गतौ हि लाघव-तर्कः, गत्यन्तरासम्भवे तु अधिक-कल्पनं न दोषाय इत्य् अत्राह न चेति । कुत इत्य् अत्राह सर्वेषाम् इति ।
 </details>
 
+<details><summary>Ranga-Varadau</summary>
+
+And it is not right to hold that it is impossible for the quality of being an agent to exist in relation to the individual souls, since they do not know the material cause, &c., (in regard to the production of things); for, all the individual souls are in possession of the power of directly perceiving the material cause (of things) such as the (element) earth, &c., and (also) the auxiliary means (of producing them), such as sacrifices, &c.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अब भी पृथिवी, यागादि की प्रत्यक्ष अनुभूति होती है। यद्यपि, उपकरण रूप यागादि क्रिया की शक्ति " अपूर्वं " शब्द वाच्य अदृष्ट का, प्रत्यक्ष साक्षात्कार नहीं होता, पर उसके चेतनों के कर्तृत्व में असंगति नहीं आती, क्योंकि - कार्यारम्भ में अदृष्ट के साक्षात्कार की अपेक्षा नहीं होती।
+</details>
+</details>
+
 ---
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यथा - इदानीं पृथिव्यादयो यागादयश् च प्रत्यक्षम् ईक्ष्यन्ते।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -855,6 +1210,12 @@ Earth and other material substances, as well as sacrifices and the like, are dir
 पूर्व-काले चेतनानां [[साक्षात्कारसामथ्यर्ं|साक्षात्कारसामर्थ्यम्]] दृश्यमान-नीत्या उपपादियति यथेति । इदानीम् इति । एवं पूर्व-काले ऽपीति भावः ।
 </details>
 
+<details><summary>Ranga-Varadau</summary>
+
+Accordingly, the (element) earth, &c., and sacrifices, &c., are directly perceived by them now.
+</details>
+</details>
+
 ---
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -863,6 +1224,8 @@ Earth and other material substances, as well as sacrifices and the like, are dir
 चेतनानां न कर्तृत्वानुपपत्तिः,  
 तत्-साक्षात्-कारानपेक्षणात् कार्यारम्भस्य।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -879,12 +1242,27 @@ Nor does the fact that intelligent beings are not capable of direct insight into
 धर्माधर्म-साक्षात्काराभावात् कर्तृत्वासम्भवम् आशङ्क्य आह उपकरणेति । यागादि-शक्ति-रूपेति । यागादि-जन्य-[[स्वात्मतिशयरूप|स्वातिशयरूप]]-इत्य् अर्थः । कुत इत्य् अत्राह तत्साक्षात्कारेति ।
 </details>
 
+<details><summary>Ranga-Varadau</summary>
+
+In relation to the intelligent beings (viz. the individual souls), there is (indeed) no impossibility of the quality of being an agent, even in the absence of the direct perception of that unseen something 295 which is expressed by the word apurva and by other words, and has the nature of the power which results from sacrifices, &c., that form the auxiliary means (of producing things); because the production of thing, does not stand in need of such direct perception.
+
+> **Note 295:** Vide supra p. 41. n. 36. Vide also Pür. Mim. II. 1. 1 to 4.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+कार्यारम्भ में वस्तु शक्ति का साक्षात्कार ही उपयोगी होता है।
+</details>
+</details>
+
 ---
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 +++(यागादि-)+++शक्तिमत्-साक्षात्कार एव हि कार्यारम्भोपयोगी।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -901,6 +1279,17 @@ Direct insight into powers is nowhere required for undertaking work: what is req
 तर्हि घटादि-निर्माण मृद्-आदि-साक्षात्कार-नियमः कथम् इत्य् अत्राह शक्तिमद् इति । शक्तिमच्-शब्देन [[शक्सिम्बन्धि|शक्तिसम्बन्धि]] उच्यते । जन्य-जनक-भावस्य च सम्बन्ध-विशेष-रूपत्वात् शक्ति-रूपादृष्ट-जनक-यागादिषु शक्तिमच्-शब्द-प्रयोगः ।
 </details>
 
+<details><summary>Ranga-Varadau</summary>
+
+Indeed, the direct perception of that which has power is alone useful in causing the production of anything. It is the knowledge alone, but not the direct perception, of power that is (here) useful.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+गक्ति मे भी ज्ञानमात्र ही उपयोगी होता है। साक्षात्कार भी नही।
+</details>
+</details>
+
 ---
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -908,6 +1297,8 @@ Direct insight into powers is nowhere required for undertaking work: what is req
 शक्तेस् तु ज्ञान-मात्रम् एव उपयुज्यते;  
 न साक्षात्कारः।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -923,6 +1314,7 @@ while of power itself it suffices to have some kind of knowledge.
 
 शक्तेर् अपि अपेक्षितत्व-[[साभ्यात्|साम्यात्]] तत्-साक्षात्कारो ऽपेक्षितः । अन्यथा अनवगत-वस्तु-शक्तयो ऽपि पुरुषास् तैस् तत्-कार्यं कुर्युर् इत्य् अत्राह शक्तेस् त्व् इति । तु शब्दः शक्तिमत् इव शक्तेर् अपि ज्ञातव्यत्वे ऽपि विशेष-द्योतनार्थः ।
 </details>
+</details>
 
 ---
 
@@ -932,6 +1324,8 @@ while of power itself it suffices to have some kind of knowledge.
 कार्योपकरण-भूत-- -दण्ड-चक्रादिवत् तच्-छक्तिम् अपि साक्षात्कृत्य  
 घट-मणिकादि-कार्यम् आरभन्ते।+++(4)+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -948,12 +1342,25 @@ Potters apply themselves to the task of making pots and jars on the strength of 
 शक्ति-साक्षात्कारानुपयोगम् उपपादयति न हीति । शक्ति-साक्षात्कारानपेक्षत्वे ऽपि शक्ति-ज्ञान-मात्रम् अपेक्षितम् ; तच् च दण्ड-चक्रादिष्व् अन्वय-व्यतिरेक-वशात् तत्सिद्ध्यति ;
 </details>
 
+<details><summary>Ranga-Varadau</summary>
+
+As a matter of fact, potters and others do not begin their work of making jars, water-pots, and such other things, only after having directly perceived the power of those things (which form the auxiliary implements of production); in the same way in which (they perceive) the rod, the wheel, and the other things that form the auxiliary means to the performance of their work.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+कुम्भकार, घट मटकी आदि कार्यों के निर्माण के लिए, कार्य के उपकरण दंडचत्र की तरह, उसकी शक्ति को जानकर ही, कार्यारम्भ करे, ऐसा कुछ आवश्यक नहीं है। इस सृष्टि कार्य में तो जीव, शास्त्र ज्ञात यागादि शक्ति विशेष को जानते ही है अत: उनके लिए, कार्यारम्भ अमंगत हो ही नहीं सकता।
+</details>
+</details>
+
 ---
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इह तु चेतनानाम् आगमावगत-यागादि-शक्ति-विशेषाणां कार्यारम्भो नानुपपन्नः।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -968,6 +1375,12 @@ and in the same way intelligent beings may apply themselves to their work (to be
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 यागादौ तु कथम् इत्य् अत्राह इह त्व् इति । एवं सिद्ध-साधनत्वम् उक्तम् ।
+</details>
+
+<details><summary>Ranga-Varadau</summary>
+
+And, in the case of those intelligent beings (or the individual souls) who are, in accordance with the sastras, understood to possess the particular kind of power which results ŚRI-BHASHYA. from sacrifices, &c., it is not (at all) inappropriate here that they do the work (of producing things).
+</details>
 </details>
 
 ---
@@ -985,6 +1398,8 @@ and in the same way intelligent beings may apply themselves to their work (to be
 तद् एव तद्-अभिज्ञ-कर्तृकं दृष्टम्।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Moreover, experience teaches that agents having a knowledge of the material and other causes must be inferred only in the case of those effects which can be produced, and the material and other causes of which can be known:
@@ -1000,6 +1415,12 @@ Moreover, experience teaches that agents having a knowledge of the material and 
 अथ कार्यत्व-हेतोः उपाधि-द्वयेन सोपाधिकत्वमाह किञ्चेति ।
 </details>
 
+<details><summary>ललित-कृष्णः</summary>
+
+जिस कार्य की क्रिया, शक्ति-साध्य होती है और जिसके उपादानादि कारण विषय ज्ञान शक्य होते हैं, उसके अभिज्ञ व्यक्ति का कर्तृत्व देखा जाता है।
+</details>
+</details>
+
 ---
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1008,6 +1429,8 @@ Moreover, experience teaches that agents having a knowledge of the material and 
 अशक्य-क्रियम् अशक्योपादानादि-विज्ञानं चेति  
 न चेतन-कर्तृकम्।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -1024,6 +1447,12 @@ such things, on the other hand, as the earth, mountains, and oceans, can neither
 साधनाव्यापकत्वम् आह महीमहीधरेति ।
 </details>
 
+<details><summary>ललित-कृष्णः</summary>
+
+मही, महीधर, महार्णव आदि की क्रिया अशक्य है तथा उनके उपादान कारण भी अशक्य हैं, इसलिए वे चेतन जीव की कृति नहीं हो सकते।
+</details>
+</details>
+
 ---
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1031,6 +1460,8 @@ such things, on the other hand, as the earth, mountains, and oceans, can neither
 अतो घट-मणिकादि-सजातीय-- शक्य-क्रिय-- शक्योपादानादि-विज्ञान-- वस्तु-गतम् एव कार्यत्वं  
 बुद्धिमत्-कर्तृ-पूर्वकत्व-साधने प्रभवति ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -1045,6 +1476,17 @@ Hence the quality of being an effected thing can be used as an argument for prov
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 साध्य-सम-व्याप्तत्वम् आह अत इति । सोपाधिकत्वे सति [[सादृयेन|सादृश्येन]] हेतोः व्याप्यत्वासिद्धिः स्याद् इति उपाधेः दूषणत्वम् । अदृष्टवज्-जीव-कर्तृकत्व-व्यावृत्त्य्-अर्थं बुद्धिमत्-कर्तृ-पूर्वकत्व-साधने [[इत्यु क्तम्|इत्युक्तम्]] ।
+</details>
+
+<details><summary>Ranga-Varadau</summary>
+
+Moreover, that thing the making of which is possible and the knowledge relating to the material cause, &c., of which is also possible, that thing alone is seen to have (been produced by) an agent who knows those (possibilities).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+घट, मटकी आदि की तरह, अन्य जिन पदार्थों की क्रिया तथा उनके उपादानादि का ज्ञान ही शवय है, जीव उन्हीं वस्तुओं को बुद्धिमत्तापूर्ण ढंग से कार्यान्वित कर सकता है।
+</details>
 </details>
 
 ---
@@ -1063,6 +1505,8 @@ Hence the quality of being an effected thing can be used as an argument for prov
 सिषाधियिषित-पुरुष- -सार्वज्ञ्य-सर्वैश्वर्यादि-विपरीत-साधनाद् विरुद्धस् स्यात् ।+++(4)+++
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Experience further teaches that earthen pots and similar things are produced by intelligent agents possessing material bodies, using implements, not endowed with the power of a Supreme Lord, limited in knowledge and so on; the quality of being an effect therefore supplies a reason for inferring an intelligent agent of the kind described only, and thus is opposed to the inference of attributes of a contrary nature, viz. omniscience, omnipotence, and those other attributes that belong – to the highest Soul, whose existence you wish to establish.
@@ -1078,6 +1522,17 @@ Experience further teaches that earthen pots and similar things are produced by 
 अथ कार्यत्व-हेतोः विशेष-विरुद्धत्वम् आह किञ्चेति । [[अनीश्वरेणकर्म|अनीश्वरेण कर्म]]-वश्येन , परिग्रहवता - उपकरणवता इत्य् अर्थः ।
 </details>
 
+<details><summary>Ranga-Varadau</summary>
+
+But the earth, the mountain, the great ocean, &c., are things the making of which is impossible (to individual souls), and the knowledge of the material cause, &c., in relation to them is also impossible (to individual souls); therefore they are not made by intelligent beings (or the individual souls). Hence, it is only such a quality of being a produced effect as is found in association with a thing which is like jars, water-pots, and other objects resembling them, which is itself capable of being made (by individual souls), and the material cause, &c., relating to which are (all) capable of being known (by them), (it is only this quality of being a produced effect) that is competent to establish that an intelligent maker (or agent) must have necessarily preceded (the production of that thing). Further, such a produced effect as a pot or any other similar object is seen to have been caused by one who is not the lord of all, whose knowledge and power are very limited, who has a body, who is provided with auxiliary implements of production, and whose desires are unfulfilled; accordingly, this means of proving an intelligent agent (in relation to the world), from the fact of the world possessing the characteristics of a produced thing, establishes an intelligent agent who is altogether of the above-mentioned nature; and thus it proves unfavourable, for the reason that it establishes in relation to the Person intended to be proved here (as the agent in the act of creation) the opposites of omniscience, the lordship of all, and other such qualities.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+घट आदि कार्य, एक शरीरधारी प्रभुताहीन अल्पज्ञान कार्योपयोगी वस्तुओं को संग्रह करने वाले, थोड़ी आवश्यकताओं वाले, सामान्य व्यक्ति ( कुम्भकार ) द्वारा निर्मित होते हैं। यदि वैसे ही, चेतन कर्त्ता को, इस महान् विश्व का कर्त्ता मानते हो तो, जिस विश्व के निर्माता की, सर्वज्ञता और सर्वेश्वरता के बिना, विश्व का निर्माण हो नहीं सकता, उससे नितांत विरुद्ध बात होगी।
+</details>
+</details>
+
 ---
 
 ##### न सर्वानुमानोच्छेदः
@@ -1085,6 +1540,8 @@ Experience further teaches that earthen pots and similar things are produced by 
 
 न चैतावता सर्वानुमानोच्छेद-प्रसङ्गः।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -1101,6 +1558,12 @@ Nor does this (as might be objected) imply an abandonment of all inference.
 सर्वानुमानोच्छेदम् आशङ्क्य आह न चेति ।
 </details>
 
+<details><summary>Ranga-Varadau</summary>
+
+Moreover, owing to this much alone, it cannot be said that all logical inferences have to be given up (in this matter).
+</details>
+</details>
+
 ---
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1109,6 +1572,8 @@ Nor does this (as might be objected) imply an abandonment of all inference.
 लिङ्ग-बलोपस्थापिता विपरीत-विशेषास्  
 तत्-प्रमाण-प्रतिहत-गतयो निवर्तन्ते।+++(4)+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -1125,6 +1590,19 @@ Where the thing to be inferred is known through other means of proof also, any q
 कथम् इत्य् अत्राह लिङ्गिनीति ।
 </details>
 
+<details><summary>Ranga-Varadau</summary>
+
+If a thing which has to be proved by logical reasoning falls (also) within the scope of some other means of proof, then all such mistaken characteristics (in relation to that thing), as are arrived at on the strength of the bases of logical inference, are contradicted by that (other) means of proof; and hence those (characteristics) cease to be.296
+
+> **Note 296:** For example, a traveller who has missed his way, and is overtaken by darkness, happens to see at a distance the ignis fatuus; and mistaking it to be some kind of light lit up by man, he draws the inference that a human habitation must be found near the light. He moves on in the direction of the light, and at last perceives no such habitation. Here, the existence of the human habitation is capable of being made out by means of logical inference as well as by means of direct perception; and the inferred existence of the habitation is contradicted by means of the perceived non-existence thereof. Only thus can the conclusions of logic become stultified.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+केवल इतनी ही बात से अनुमानों का अनुच्छेद भी नहीं हो सकता।
+</details>
+</details>
+
 ---
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1133,6 +1611,8 @@ Where the thing to be inferred is known through other means of proof also, any q
 अन्वय-व्यतिरेकावगताविनाभाव-नियमा +++(अल्पज्ञत्वादि-)+++धर्मास्  
 सर्व एवाविशेषेण प्रसज्यन्ते।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -1152,12 +1632,20 @@ here there is nothing to interfere with the ascription to such a person of all t
 +++(अस्मिन्)+++ पक्षे ऽपि तथा स्याद् इत्य् अत्राह - इह त्व् इति ।  
 </details>
 
+<details><summary>ललित-कृष्णः</summary>
+
+जहाँ साध्य या साध्य विशिष्ट वस्तु, अनुमान रहित प्रमाण की सहायता से जानी जाती है, वहाँ अनुमान द्वारा, यदि उसके विपरीत धर्म प्रमाणित हो सकें तो, साध्य वस्तु ( ईश्वर ) किसी भी प्रमाण का विषय नहीं रह जाता तथा निखिल वस्तु निर्माण निपुण उस साध्य से, अन्वय व्यतिरेक की सहायता से, जो समस्त धर्मो का नियत संबंध निश्चित होता है, वे सारे ही धर्म सामान्यतः प्रसक्त होते हैं। उन धर्मों के विरोधी प्रमाणों के अभाव से, वे वैसे के वैसे ही स्थित रहते हैं।
+</details>
+</details>
+
 ---
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 निवर्तक-प्रमाणाभावात् तथैवावतिष्ठन्ते।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -1174,6 +1662,17 @@ as there is no preventing means of proof, they remain as they are.
 तु शब्दाभिप्रेतं वैषम्यम् आह निवर्तकेति ।
 </details>
 
+<details><summary>Ranga-Varadau</summary>
+
+But here, in the case of Him who is the thing to be proved, who is incapable of being dealt with by all other means of proof (than the sastras), and who is skilled in the creation of all the worlds, all the attributes, which are, as a rule, invariably associated with Him and are made out by means of direct and converse processes of logical inference, are, without exception, rightly found to be relevant and admissible; and they continue to remain as such, because there is no other means of proving (Him) by which these attributes may become stultified.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस प्रकार शास्त्र के अतिरिक्त ईश्वर सिद्धि का और दूसरा कौन सा उपाय हो सकता है ?
+</details>
+</details>
+
 
 ---
 
@@ -1181,6 +1680,8 @@ as there is no preventing means of proof, they remain as they are.
 
 अत आगमाद् ऋते कथम् ईश्वरस् सेत्स्यति।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -1197,6 +1698,12 @@ The conclusion from all this is that, apart from Scripture, the existence of a L
 सिद्धान्त्य्-एकदेशि-मतम् उपसंहरति अत इति । सिद्ध्यति चेत्, न आगमाद् ऋते मानम् इत्य् अर्थः । अतः - सिद्ध-साधनत्व-सोपाधिकत्व-विरुद्धत्वैः दूषितत्वाद् इत्य् अर्थः ॥
 </details>
 
+<details><summary>Ranga-Varadau</summary>
+
+Therefore, how is the Lord to be established without the agamas (or sastras)?
+</details>
+</details>
+
 ---
 
 ### अनुमानम्?
@@ -1207,6 +1714,8 @@ The conclusion from all this is that, apart from Scripture, the existence of a L
 
 सावयवत्वाद् एव जगतः कार्यत्वं न प्रत्याख्यातुं शक्यते।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -1223,12 +1732,27 @@ Against all this the Pūrvapakshin now restates his case as follows:--It cannot 
 अथ साक्षात्-पूर्व-पक्षिणं प्रस्तौति अत्र आहुर् इति । कार्यत्व-हेतोः स्वरूपासिद्धिम् आशङ्क्य व्युदस्यति [[सावयत्वादेवेति|सावयवत्वादेवेति]] । सावयवत्वाद् एवेति । पूर्वं प्रस्तुताद् एवेत्य् अर्थः । अनेन हेत्वन्तर-सद्भावो ऽपि सूचितः ।
 </details>
 
+<details><summary>Ranga-Varadau</summary>
+
+Here (again), they (viz. the pūrvapakṣhins)297 say as follows:-It is not possible to deny the fact that the world is a produced effect; simply because it is made up of constituent parts. And the following are the syllogistic statements (in regard to this position):-(1) The earth, the mountain, &c., which are (all) the subject of discussion (here), are produced effects, because they are made up of constituent parts; as is the case with pots, &c.
+
+> **Note 297:** The Pūrvapakṣhins here are the Vaiseshikas,
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस पर विद्वानों का कथन है कि साकार जगत की कार्यता को झुठला नहीं सकते; ऐसा कहा भी जाता है कि- विचारणीय विषय पृथिवी पर्वत आदि कार्य, घट आदि की तरह साकार हैं तथा इनमें घट आदि की तरह, महत्ता और क्रियात्मकता भी है।
+</details>
+</details>
+
 ---
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 भवन्ति च प्रयोगाः-
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -1244,6 +1768,7 @@ We may state this argument in various technical forms.
 
 एवं कण्ठोक्त्या अभिप्रायेण च सिद्धान् हेतून् प्रयोगतो विवृणोति भवन्तीति ।
 </details>
+</details>
 
 ---
 
@@ -1251,6 +1776,8 @@ We may state this argument in various technical forms.
 
 1\. विवादाध्यासितं भू-भूधरादि कार्यं, सावयवत्वात्, घटादि-वत्।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -1267,6 +1794,12 @@ We may state this argument in various technical forms.
 विवादाध्यासित-पद-विवरणं भूभूधरादि-पदम्, आदि-शब्दोपात्त-व्यक्ति-सङ्ग्राहकं विवादाध्यासित-पदम् । यद्वा पक्षी-कृतेष्व् एव सम्प्रतिपन्नांश-व्यवच्छेदाय विवादाध्यासित-शब्दः ।
 </details>
 
+<details><summary>ललित-कृष्णः</summary>
+
+देह और भवन आदि विषय और कार्य, घट आदि की तरह मूर्त्त और महत्वपूर्ण हैं।
+</details>
+</details>
+
 ---
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1274,6 +1807,8 @@ We may state this argument in various technical forms.
 तथा, 2. विवादाध्यासितम् अवनि-जलधि-महीधरादि कार्यं,  
 महत्त्वे सति क्रियावत्त्वात्, घट-वत्।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -1292,6 +1827,17 @@ We may state this argument in various technical forms.
 द्वितीय-तृतीय-प्रयोगयोः मध्य-महत्त्व-पदेन परमाणु-व्यावृत्तिः । क्रियावत्त्व-मूर्तत्व-शब्दाभ्यां गगनादि-व्यावृत्तिः । अवनि-महीधर-शब्द-मध्ये जलधि-शब्द-निवेशः तद्वत् तयोः अपि कम्प-सद्भाव-ज्ञापनार्थः । प्रसिद्धो ह्य् उत्पातादौ भूभूधर-कम्पः । 
 </details>
 
+<details><summary>Ranga-Varadau</summary>
+
+(2) Similarly, the earth, the ocean, the mountain, &c., which are (all) the subject of discussion (here), are produced effects, because, being themselves gross, they possess the power of being set in motion; as is the case with a pot.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+साकार वस्तुओं में- "यही कार्य है, दूसरा नहीं है" ऐसा कार्यता नियामक, साकारता के अतिरिक्त कोई और कारण तो दीखता नहीं [ जिसके आधार पर साकार वस्तु की कार्यता को अस्वीकारा जाय] यदि कहो कि-निर्माण योग्यता और शक्ति-साध्य उपादानादि कारण विषयक विशेष ज्ञान ही विश्व का कारण हो सकता है।
+</details>
+</details>
+
 ---
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1299,6 +1845,8 @@ We may state this argument in various technical forms.
 3\. तनु-भवनादि कार्यं  
 महत्त्वे सति मूर्तत्वात्, घट-वत् – इति।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -1333,6 +1881,17 @@ We may state this argument in various technical forms.
 एवञ्च कृति-साध्यत्व-लक्षणे साध्ये शरीरस्यापि विवाद-पदत्वात् पक्षतोपपत्तिः ।  
 </details>
 
+<details><summary>Ranga-Varadau</summary>
+
+(3) The body and the world, &c., are produced effects,- because, being themselves gross, they have a definite form; as is the case with a pot.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+सो असंभव बात है- क्योंकि जो विषय कार्य रूप से अनुमोदित है, उस विषय में कर्ता के उपयुक्त ज्ञान और शक्ति सद्भाव का, कार्य द्वारा ही अनुमान हो सकता है।
+</details>
+</details>
+
 ---
 
 ##### कार्यत्व-विशेष-नियत-ज्ञान-शक्ती
@@ -1342,6 +1901,8 @@ We may state this argument in various technical forms.
 इति कार्यत्वस्य नियामकं  
 सावयवत्वातिरेकि रूपान्तरं नोपलभामहे।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -1364,6 +1925,17 @@ so as to enable us to say 'this thing is effected, and that thing is not';
 रूपान्तरम् आकारान्तरम् । 
 </details>
 
+<details><summary>Ranga-Varadau</summary>
+
+In the case of such substances as are made up of constituent parts, we do not find any characteristic, other than the fact of their being made up of constituent parts, which uniformly defines the state of a produced effect so as to point out what is (really so) produced and what is not. If it be said that the possibility of (such things) being made, and the possibility of knowing their material cause, &c., are found invariably associated with the fact of things being produced effects,-it is replied that to hold so is not right. Even in the case of things which are accepted to be produced effects, the knowledge and the power (relating to the maker of the produced thing) are inferred from the product itself. Elsewhere also, the fact of a thing being a produced effect is made out through its being made up of constituent parts and through such other (causes).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अन्यत्र ( घट आदि में ) भी साकारता आदि से, कार्येता ज्ञात होती है; कार्य विषयक ज्ञान और शक्ति भी ज्ञात ही रहती है, कोई विशेषता नहीं होती। घट मटकी आदि कृत कार्यों में कार्यता को देखकर ही, कत्तगत निर्माण शक्ति का परिज्ञान हो जाता है।
+</details>
+</details>
+
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1372,13 +1944,14 @@ so as to enable us to say 'this thing is effected, and that thing is not';
 इति चेन् न; 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and, on the other hand, we do observe it as an indispensable condition of something being an effect, that there should be the possibility of such an effect being brought about, and of the existence of such knowledge of material causes, &c. (as the bringing about of the effect presupposes).--
 
 Not so, we reply. 
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -1388,6 +1961,7 @@ Not so, we reply.
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 उपाधिं शङ्कते कार्यत्वेति । 
+</details>
 </details>
 
 
@@ -1403,6 +1977,8 @@ Not so, we reply.
 ते +++(ज्ञान-शक्ती)+++ च +++(यथा-कार्यं)+++ प्रतिपन्नय् एवेति  
 न कश्चिद् विशेषः +++(वक्ष्यमाण-रीत्या)+++।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -1422,6 +1998,12 @@ In the case of a cause being inferred on the ground of an effect, the knowledge 
 ज्ञान-शक्ती अनुमीयेतय् इति  न अशक्य-क्रियत्वम् शक्य-ज्ञानत्वं चेत्य् अर्थः ।
 </details>
 
+<details><summary>Ranga-Varadau</summary>
+
+Hence, those two things (viz. the knowledge and the power of the producer of an effect) are certainly capable of being established (by inference).
+</details>
+</details>
+
 ---
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1432,6 +2014,8 @@ In the case of a cause being inferred on the ground of an effect, the knowledge 
 अवयव-सन्निवेश-विशेषेण तस्य कार्यत्वं निश्चित्य  
 तदानीम् एव कर्तुः तज्-ज्ञान-शक्ति-वैचित्र्यम् अनुमिनोति।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -1448,6 +2032,17 @@ A person recognises pots, jars and the like, as things produced, and therefrom i
 तथा हीत्य्-आदिना अभिप्रेतो ऽयं विकल्पः । ततः किम् इत्य् अत्राह अत इति ।
 </details>
 
+<details><summary>Ranga-Varadau</summary>
+
+There is, thus, no peculiarity here. Accordingly, in the case of jars, water-pots and other made things, a person, after knowing that they are produced effects, makes out, by means of inference, the knowledge and the power which are found in the producing agent and are needed for the making of those things. And (such a person) sees the palace of a king which he had never before seen, and which is wonderfully planned. Then, by means of the peculiarity in the arrangement of its parts, he arrives at the conclusion that it is a produced effect; and immediately afterwards he learns by inference the wonderful nature of the knowledge and the power possessed by the producer (of that palace) for (the purpose of producing) it. Therefore, if the character of being a produced effect is established in the case of the body, of the world and such other things, then, a particular Person, who is capable of directly perceiving and of creating all things as well as of performing other actions in relation to them, is certainly proved.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+कोई भी व्यक्ति, अदृष्ट पूर्व विचित्र राजा के महल को देखकर, उसकी बनावट से, शिल्पी की कार्यदक्षता को मानकर तत्काल शिल्पी की शिल्पकारी की निपुणता का अनुमान लगा लेता है। इसी प्रकार शरीर, विश्व आदि की कार्यता निश्चित हो जाने पर, उन सबको देखकर, निर्माण निपुण शिल्पी विशेष का अस्तित्व भी निश्चित हो जाता है।
+</details>
+</details>
+
 ---
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1455,6 +2050,8 @@ A person recognises pots, jars and the like, as things produced, and therefrom i
 अतस् तनु-भुवनादेः कार्यत्वे सिद्धे  
 सर्व-साक्षात्कार-तन्-निर्माणादि-निपुणः कश्चित् पुरुष-विशेषः सिद्ध्यत्य् एव॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -1470,6 +2067,7 @@ Analogously, when a living body and the world have once been recognised to be ef
 
 अतः - सावयवत्वादि-हेतोः निरुपाधिकत्वाद् इत्य् अर्थः । एवं सावयवत्वात् कृति-साध्यत्व-रूपे कार्यत्वे साध्ये शक्य-क्रियत्वादिक उपाधिः परिहृतः । अनेन उत्पत्ति-मत्त्वात् सकर्तृकत्वे साध्ये उत्पत्ति-मत्त्व-हेतुः अपि निरुपाधिको भवति । सावयवत्वाद् उत्पत्ति-मत्त्वात् साध्ये तु उपाधेः दूर्वादौ व्यभिचारश् च सिद्धः । न हि दूर्वादिः उत्पद्यमानो ऽस्मद्-आदेः शक्य-क्रियः ।
 </details>
+</details>
 
 ---
 
@@ -1481,6 +2079,8 @@ Analogously, when a living body and the world have once been recognised to be ef
 चेतनानधिष्ठितयोस् तयोर् +++(धर्माधर्मयोः)+++ अचेतनयोः फल-हेतुत्वानुपपत्तेः  
 सर्व-कर्मानुगुण-- सर्व-फल-प्रदान-चतुरः कश्चिद् आस्थेयः —
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -1497,6 +2097,17 @@ Pleasure and pain, moreover, by which men are requited for their merit and demer
 सिद्ध-साधनत्व-निरासार्थम् अनुमानान्तर-प्रदर्शनार्थं च आह किञ्चेति । धर्म-धर्म-निमित्ते ऽपि सुख-दुःखोपभोगे इति सिद्ध-साधनत्व-शङ्का-सूचनम् । अनधिष्ठितयोः ... अनुपपत्तेः इति अन्वय-व्याप्ति-स्थेम्ने व्यतिरेक-व्याप्त्युक्तिः ।
 </details>
 
+<details><summary>Ranga-Varadau</summary>
+
+Moreover, in the case of intelligent beings (i.e. the individual souls), the enjoyment of pleasure and pain is based upon merit and demerit (respectively); however, these two things (viz. merit and demerit) are not themselves intelligent, and are not presided over by any intelligent being; hence they are not themselves capable of being the means of yielding the fruits (of karma).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+चेतन मात्र के सुख दुःख का कारण, धर्म और अधर्म है, किन्तु चेतन की प्रेरणा के बिना, धर्म अधर्म कभी सुख दुःख के उत्पादक नहीं हो सकते। धर्म-अर्धम की निमित्त समस्त क्रियाओं के अनुरूप फल प्रदान के लिए, किसी चतुर चेतन सत्ता को स्वीकारना होगा।
+</details>
+</details>
+
 ---
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1504,6 +2115,8 @@ Pleasure and pain, moreover, by which men are requited for their merit and demer
 वर्धकिना+++(=तक्षकेण)+++ ऽनधिष्ठितस्य +++(saw=)+++वास्यादेर् अचेतनस्य देश-कालाद्य्-अनेक-परिकर-सन्निधाने ऽपि  
 यूपादि-निर्माण-साधनत्वादर्शनात्।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -1524,6 +2137,17 @@ For we do not observe that non-intelligent implements, such as axes and the like
 अनधिष्ठितस्य कार्य-करत्वायोगात् जीवैः साक्षात्कार-तत्-पूर्वकाधिष्ठानायोगाच् च सिद्ध-साधनं च परिहृतम् । कर्तुः अभावे कार्यानुत्पत्ति-प्रसङ्ग-रूपस्य विपक्षे बाधक-तर्कस्य पुरुष-सुखादि-प्रयोग-कादृष्टेन कार्योत्पत्त्युपपत्तिर् इति या अन्यथा-सिद्धिः , सा ऽप्य् अनेनैव परिहृता भवति । 
 </details>
 
+<details><summary>Ranga-Varadau</summary>
+
+Accordingly, some particular Person, who is capable of skilfully awarding all fruits in accordance with all the (various) karmas, has to be postulated; because hatchets and other instruments, which are themselves not intelligent, are not, for instance, seen to be the means of producing the sacrificial pole and such other things, when not presided over by a carpenter, even though the proper place, the proper time, and the numerous other accessories (for making them) are all available and at hand.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उपयुक्त देशकालादि के होते हुए भी, बिना शिल्पी के, अचेतन कलापूर्ण स्तंभभित्ति आदि निर्माण की साधनता, कहीं भी देखी नहीं जाती। बीजांकुर आदि विषय, जिनमें किसी वेतन की प्रत्यक्ष प्रेरणा प्रतीत नहीं होती, वे भी वैदिक तालों (देवयोनि विशेष ) की कृति हैं।
+</details>
+</details>
+
 ---
 ##### बीजाङ्कुरादौ न व्यभिचारः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1532,6 +2156,8 @@ For we do not observe that non-intelligent implements, such as axes and the like
 +++(सपक्षत्वम् अनुक्तं गृहीत्वा)+++ तैर् व्यभिचारापादनं  
 श्रोत्रिय-वेतालानाम् अनभिज्ञता-विजृम्भितम्।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -1549,12 +2175,25 @@ And to quote against the generalization on which we rely the instance of the see
 कार्यत्व-हेतोः अङ्कुरादौ व्यभिचार-शङ्का-परिहारश् च अङ्कुर-शब्दोपादानेन फलितः ।
 </details>
 
+<details><summary>Ranga-Varadau</summary>
+
+The case of the seed becoming the sprout and all other similar cases (also) fall within the scope of this case under discussion; therefore to maintain any variation in logic in relation to them is to display that ignorance which belongs to demons learned in the scriptures.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+सुख आदि के व्यभिचार की बात भी वैसी ही है।
+</details>
+</details>
+
 ---
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तत एव सुखादिभिर् व्यभिचार-वचनम् अपि तथैव।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -1570,6 +2209,7 @@ The same remark would apply to pleasure and pain if used as a counter instance. 
 
 चेतनानभिसंहित-पुलकाद्य्-उत्पादकैः चेतनानधिष्ठितैः स्वयम् अचेतनैः सुखादिभिः अचेतनत्व-हेतोः व्यभिचारम् आशङ्क्य परिहरति तत एवेति । आदि-शब्देन दुःखादिकं चेतनानधिष्ठितं सुखाद्य्-उत्पादकं मनः-प्रभृति च विवक्षितम् । एतेन स्वेच्छाम् अन्तरेण उत्पाद्यमानैः सुख-दुःख-विशेषैः तत्-कार्यैश् च पुलकाङ्ग-कम्पादिभिः कार्यत्व-हेतोः व्यभिचारश् च परिहृतो भवति ।
 </details>
+</details>
 
 ---
 
@@ -1581,6 +2221,8 @@ The same remark would apply to pleasure and pain if used as a counter instance. 
 ईदृशाधिष्ठातृत्व-कल्पनं युक्तम्,  
 तेषां सूक्ष्म-व्यवहित-विप्रकृष्ट-दर्शनाशक्ति-निश्चयात्।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -1597,12 +2239,27 @@ Nor may we assume, as a 'less complicated hypothesis,' that the guiding principl
 लाघव-न्यायेन हेतोः अन्यथा-सिद्धेः सिद्ध-साधनत्वम् आशङ्क्य परिहरति न चेति । कुत इत्य् आकाङ्क्षायाम् ईदृश-शब्दाभिप्रेतं हेतुं विवृणोति तेषाम् इति । एकेन्द्रिय-कल्पनस्य लाघवे ऽपि एकेन्द्रियस्य शब्दादि-सकल-विषय-ग्रहणाशक्तेः ह्य् अनेकेन्द्रिय-कल्पनम् । तस्मात् लाघवार्थम् अशक्तस्य कार्य-करत्व-कल्पनम् अयुक्तम् इति भावः । तद् एव उपपादयति दर्शनेति ।
 </details>
 
+<details><summary>Ranga-Varadau</summary>
+
+For the very same reason, the statement which maintains that the above logic has to vary in the case of pleasure and other such things is (also) quite similar in character. 298 Further, it is not proper to assume, for the sake of simplicity, that this kind of presidentship belongs to the individual souls themselves, which are admitted by both parties; because, in their case, it is conclusively established that they do not possess the power of perceiving what is subtle, what is hidden, and what is far away. Indeed, in all cases, the hypothesis has to be altogether in accordance with the perception.
+
+> **Note 298:** Pleasure and other sensations and emotions give rise to their corresponding physical expressions. These expressions are therefore produced effects having those sensations and emotions for their cause. And the sensations and emotions are not themselves intelligent agents. It may therefore be argued that all produced effects need not have an intelligent agent engaged in producing them. As the hatchet has to be handled by the carpenter, so also these sensations and emotions have to be felt by an intelligent being; otherwise, there can be no physical expression corresponding to them. Consequently, even here the predication of the intelligent agent cannot be avoided,
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+लाघव के कारण उभयवादियों (पूर्वपक्ष - उत्तर पक्ष) के स्वीकार्य जीवों की ही अधिष्ठातृता की कल्पना करना भी उचित नहीं है (अर्थात् जीव का कर्तृत्व तो दोनों ही मानते हैं, ईश्वर को भी कर्तृत्व में सम्मिलित किया जायगा तो एक व्यर्थं गौरव होगा, इसलिए जीवों को कर्त्ता मानने से ही कार्यं चल जाय तो लाघव होगा) जीवों में, सूक्ष्म, व्यवहित ( अन्य वस्तु द्वारा अंतरित ) और दूरवर्ती वस्तु को देखने की सामर्थ नहीं होती। प्रायः दर्शन सामर्थ के अनुरूप ही हर जगह, शक्ति की कल्पना की जाती है [अर्थात् जिसकी जितनी जानकारी है उसकी उतनी ही शक्ति है] जीवों की तरह ईश्वर में भी शक्ति का अभाव हो ऐसा तो कही नहीं सकते। अनुमान आदि प्रमाणों से ईश्वर की सिद्धि में कोई बाधा नहीं है।
+</details>
+</details>
+
 ---
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 दर्शनानुगुणैव हि सर्वत्र-कल्पना।+++(5)+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -1618,6 +2275,7 @@ For our hypotheses must always be guided by observation.
 
 उपपन्नम् एव हि कल्पनीयम् ; न च जीवानां सूक्ष्म-व्यवहितादि-दर्शन-शक्तिः दृष्टेत्य् अर्थः । शक्तिमत्-साक्षात्कार एव अपेक्षितः ; न तु शक्ति-साक्षात्कार इतीदम् अपि प्रत्युक्तं भवति सूक्ष्म-व्यवहितेत्य्-आदिना । शक्तिमताम् अपि परमाण्वादीनां क्षेत्रज्ञेन साक्षात्कारासिद्धेः ।
 </details>
+</details>
 
 ---
 
@@ -1625,6 +2283,8 @@ For our hypotheses must always be guided by observation.
 
 न च क्षेत्रज्ञवद् ईश्वरस्याशक्ति-निश्चयो ऽस्ति।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -1641,12 +2301,20 @@ On the other hand, we have no ground for concluding that the Lord is, like the i
 ईश्वरे न तथा अनुपपत्तिर् इत्य् आह न चेति ।
 </details>
 
+<details><summary>Ranga-Varadau</summary>
+
+And, in the case of the Lord of all, there can be no demonstration of powerlessness, as (there is) in the case of the individual soul. Therefore, it is not impossible to prove Him by other means of proof (than the scripture).
+</details>
+</details>
+
 ---
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अतः प्रमाणान्तरतो न तत्-सिद्ध्य्-अनुपपत्तिः ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -1662,6 +2330,7 @@ The fact rather is that as his existence is proved by the argument that any defi
 
 अवान्तरानुमानेन ईश्वर-सिद्धिं निगमयति अत इति ।
 </details>
+</details>
 
 ---
 
@@ -1670,6 +2339,8 @@ The fact rather is that as his existence is proved by the argument that any defi
 समर्थ-कर्तृ-पूर्वकत्व-नियत-- -कार्यत्व-हेतुना सिध्यन्  
 स्वाभाविक-सर्वार्थ-साक्षात्कार-- -तन्-नियमन-शक्ति-सम्पन्न एव सिद्ध्यति ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -1686,6 +2357,17 @@ he is proved at the same time as possessing the essential power of intuitively k
 व्याप्ति-बलात् कार्यानुगुण-ज्ञान-शक्तिमान् कर्ता सिद्ध्यतु ; तस्य कथं [[क्षेत्रद्भवैलक्षण्यं|क्षेत्रज्ञवैलक्षण्यं]] ; ज्ञानं हि देहेन्द्रियादि-सापेक्षम् इति शङ्कायां पक्ष-धर्मता-बल-सिद्धम् अर्थम् आह समर्थेति । अस्वाभाविकत्वे कर्मानुगुण-परिमित-ज्ञान-शक्तिमत्त्वं स्याद् इति तद्-व्युदासार्थः स्वाभाविक-सर्वार्थ-साक्षात्कार-शब्दः ।
 </details>
 
+<details><summary>Ranga-Varadau</summary>
+
+He (the Lord) is proved to be arrived at as the cause of a produced effect which is invariably associated with an efficient producing agent; and hence He is surely made out as naturally possessing the power of directly perceiving and controlling all things.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+शक्तिशाली कर्त्ता से ही विचित्र जगत् रूप कार्योत्पत्ति हो सकती है, इस अनुमान से ईश्वर का कर्तृव सिद्ध होता है, सभी वस्तुओं में साक्षात्कार की स्वाभाविक शक्ति संपन्नता भी, ईश्वर की अनुमित कर्तृत्व से सिद्ध होती है।
+</details>
+</details>
+
 ---
 
 #### नाल्पज्ञत्वादि-साधनम्
@@ -1698,6 +2380,8 @@ he is proved at the same time as possessing the essential power of intuitively k
 कार्यस्य अहेतु-भूतानां च धर्माणां  
 लिङ्गिन्य् अप्राप्तेः॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -1714,6 +2398,19 @@ The contention that from the world being an effect it follows that its maker doe
 अथ कार्यत्व-हेतोः विरुद्धत्वं व्युदस्यति यत्त्वित्यादिना । कथम् इत्य् अत्राह सपक्ष इति ।
 </details>
 
+<details><summary>Ranga-Varadau</summary>
+
+What has been already stated299 to the effect that, by postulating the absence of lordship, &c., (in relation to the agent of creation), there results the fact of proving, (in relation to that agent), the opposites of certain (desired) attributes, that is due to the ignorance of the various processes of logical inference; because all the attributes which are found to exist together in analogous and parallel cases, but do not themselves form the cause of producing the effect (in question), are not found to exist in the thing to be proved.
+
+> **Note 299:** Vide supra p. 270.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+और जो ( कुम्हार के दृष्टान्त की तरह जगत कर्त्ता में भी ) अनैश्वर्य संभावना से, अभीष्ट धर्म के विपरीत धर्म साधकता की बात कही गई, वह भी अनुमान प्रणाली की अनभिज्ञता के कारण ही कही गई। सपक्ष अर्थात् कर्तृ साध्यरूप घट आदि कार्य में, जो धर्म दीखते हैं, जो कि कार्य के हेतु नहीं हैं, वे सब पक्ष अर्थात् विचार्य ( जगतकर्त्ता ईश्वर) में संभाव्य ही नहीं हैं।
+</details>
+</details>
+
 ---
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1722,6 +2419,8 @@ The contention that from the world being an effect it follows that its maker doe
 केनचित् किञ्चित् क्रियमाणं  
 स्वोत्पत्तये कर्तुः स्वनिर्माण-सामर्थ्यं स्वोपादानोपकरण-ज्ञानं चापेक्षते;  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -1739,6 +2438,17 @@ A certain effect which is produced by some agent presupposes just so much power 
 विशेष-विरोधं परिहर्तुम् अपेक्षितांश-विवेकम् आह केनचिद् इति । 
 </details>
 
+<details><summary>Ranga-Varadau</summary>
+
+What is said is this:- Anything which has to be produced (or made) by any one requires, for its production, that its producer should have the power of producing it, and have also the knowledge of its material cause and of the auxiliary means (needed for producing it). It does not require, (on his part), the incapability of producing other things and the ignorance in regard to other (causes and means); because they (viz. this powerlessness and this ignorance) do not form the cause (of what he has to produce). When, indeed, the production of a thing is possible by means of the power of producing it and by means of the knowledge of its material cause and of the accessories (needed for producing it), the ignorance, &c., of other things do not in any way affect (the production of it); and hence they do not deserve to form the cause of its production, merely on the score that they are seen to be in some way related (to that cause).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+कथन यह है कि कोई किसी भी क्रियमाण कार्य की उत्पत्ति में, उसी कार्य से संबंधी, कर्त्ता के निर्माण सामर्थ्य, उपादान, उपकरण और उसके ज्ञान की अपेक्षा रहती है, अन्य विषयक सामर्थ्य या ज्ञान से कार्य नहीं चलता।
+</details>
+</details>
+
 ---
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1752,6 +2462,8 @@ A certain effect which is produced by some agent presupposes just so much power 
 
 – इति।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -1768,6 +2480,12 @@ If the origination of the effect can be accounted for on the basis of the agent'
 सपक्षे सह-दृष्टत्वाद् अज्ञानादेः अपि हेतुत्वं कल्प्यताम् इत्य् अत्राह स्वनिर्माणेति । अकिञ्चित्करस्य इति । अनन्यथा-सिद्धान्वय-व्यतिरेकाभ्यां हि हेतुत्व-निश्चयः । तत्र ज्ञान-शक्ति-निर्वर्त्यात् किञ्चित-काराद् अधिकः कश्चित् तद्-अन्याज्ञानासामर्थ्य-निवर्त्यः किञ्चित-कारो दृष्टश् चेत् , स्याद् अनन्यथा-सिद्धिः । न च अधिकः किञ्चित-कारो दृष्टः ; न च कल्प्यः ; अज्ञानासामर्थ्य-हेतु-व्यतिरेके कार्य-निवृत्त्य्-अभावात् । स्व-विषय-सामर्थ्योपादानादि-ज्ञानाभ्यां विना यथा कार्यानुदयः , तथा अन्यासामर्थ्याज्ञानाभ्यां विना कार्यानुदयो न दृष्टः । अतो न तस्य हेतुत्वं कल्प्यम् । न हि सति भाव-मात्रं हेतुत्वम् , किन्तु सत्य् एव भाव इति भावः ।
 </details>
 
+<details><summary>ललित-कृष्णः</summary>
+
+कर्त्ता के कार्य निर्माण सामर्थ्य, उपादान और उपकरणों के ज्ञान से ही जब कार्यं की उत्पत्ति सुसंपन्न हो जाती है तो, दिखावटी, बिना मतलब के अन्य विषयक ज्ञान आदि की कल्पना करना ही व्यर्थ है। क्रियमाण वस्तु से अतिरिक्त विषयों का ज्ञान, समस्त विषयों की क्रिया का उपयोगी होता है, या कुछ विषयों का ही उपयोगी होता है ?
+</details>
+</details>
+
 ---
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1776,6 +2494,8 @@ If the origination of the effect can be accounted for on the basis of the agent'
 किं सर्व-विषयं क्रियोपयोगि; 
 उत कतिपय-विषयम्।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -1792,6 +2512,17 @@ The question would arise moreover whether such want of capability and knowledge 
 अकिञ्चित्करत्वम् एव विकल्प-मुखेन उपपादयति किञ्चेति ।
 </details>
 
+<details><summary>Ranga-Varadau</summary>
+
+Moreover, do (that) ignorance and that other thing (viz. powerlessness) which, relating to objects other than the thing to be produced, are, (according to you), capable of affecting the production of a thing (do they) relate to all (such producible) things, or do they relate to only a few (such) things? Surely, they cannot relate to all (such) things, for it is not right to say that potters and others do not know anything other than what has to be produced by them.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+सर्व विषयक तो हो नहीं सकता; ऐसा तो है नहीं कि कुंभकार आदि शिल्पी, क्रियमाण से भिन्न और कुछ जानते ही नहीं।
+</details>
+</details>
+
 ---
 ##### क्रियाव्यतिरिक्त-ज्ञानम्
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1800,6 +2531,8 @@ The question would arise moreover whether such want of capability and knowledge 
 न हि कुलालादिः  
 क्रियमाण-व्यतिरिक्तं किम् अपि न जानाति।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -1815,6 +2548,7 @@ The former alternative is excluded because no agent, a potter e.g., is quite ign
 
 सर्वेष्व् इति । न हि कुड्यादि-निर्माणानुगुण-ज्ञान-सामर्थ्याभावो घट-निष्पत्ति-हेतुः, तद्-अनुगुण-ज्ञान-सामर्थ्यवतो ऽपि घटादि-निष्पादकत्व-दर्शनाद् इत्य् अर्थः ।
 </details>
+</details>
 
 ---
 
@@ -1824,6 +2558,8 @@ The former alternative is excluded because no agent, a potter e.g., is quite ign
 सर्वेषु कर्तृषु तत्-तद्-अज्ञानाशक्त्य्-अनियमेन  
 सर्वेषाम् अज्ञानादीनां व्यभिचारात् +++(यथा भवन-निर्माणज्ञे कुम्भकारे कस्मिंश्चन)+++।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -1845,6 +2581,17 @@ and the second alternative is inadmissible because there is no definite rule ind
 यत् तु - सपक्षे सह-दृष्टत्वेन लिङ्गिनि, प्राप्त-विपरीत-विशेषाणां धर्मि-ग्राहक-प्रमाण-प्रतिहतानां निवृत्तिः, न त्व् इतरेषाम् इति - इदम् अपि कार्यत्वस्य असाधकानाम् इत्य्-अनेन प्रत्युक्तम् । साध्यानुयोगित्वेन अन्यथा-सिद्धानां सह दृष्टानामपि धर्माणां व्यतिरेकाभावेन व्याप्ति-शून्यत्वाद् अप्राप्तेः ॥
 </details>
 
+<details><summary>Ranga-Varadau</summary>
+
+Nor do they relate only to a few (such) things; because there is no definite rule to settle, in the case of every one of all the agents, what particular kind of ignorance and powerlessness he is to have, and there results, in consequence, a straying away from the hypothesis to postulate ignorance, &c., in relation to all things.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+कतिपय विषयक भी नहीं हो सकता - सभी कर्त्ताओं में उन्हीं उन्हीं विषयों में अज्ञान और अशक्ति होगी ही, ऐसा कोई नियम तो है नहीं; अज्ञानादि कार्योपयोगिता के संबंध में अनियम ही रहता है इस प्रकार कार्यता के असाधक, अनीश्वरता इत्यादि की, विचार्य विषय में प्राप्ति न होने से, उनकी विपरीत साधकता नहीं हो सकती।
+</details>
+</details>
+
 ---
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1854,6 +2601,8 @@ and the second alternative is inadmissible because there is no definite rule ind
 न विपरीत-साधनत्वम्॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Thibaut</summary>
 
 From this it follows that the absence of lordly power and similar qualities which (indeed is observed in the case of ordinary agents but) in no way contributes towards the production of the effects (to which such agents give rise) is not proved in the case of that which we wish to prove (i.e. a Lord, creator of the world), and that hence Inference does not establish qualities contrary (to the qualities characteristic of a Lord).
@@ -1862,6 +2611,12 @@ From this it follows that the absence of lordly power and similar qualities whic
 <details><summary>मूलम्</summary>
 
 अतः कार्यत्वस्यासाधकानाम् अनीश्वरत्वादीनां लिङ्गिन्यप्राप्तिरिति न विपरीतसाधनत्वम्॥
+</details>
+
+<details><summary>Ranga-Varadau</summary>
+
+Therefore, the fact that non-lordship and other such attributes, which do not affect the producibility of things, are not found in association with what is to be proved (i.e. with the Creator), does not (indeed) prove the contrary (of what is to be proved).
+</details>
 </details>
 
 
@@ -1881,6 +2636,8 @@ From this it follows that the absence of lordly power and similar qualities whic
 सङ्कल्प-मात्रेणैव पर-शरीर-गत-- भूत-वेताल-गरलाद्य्-- अपगम-विनाश-दर्शनात्।+++(4)+++
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Thibaut</summary>
 
 A further objection will perhaps be raised, viz. that as experience teaches that potters and so on direct their implements through the mediation of their own bodies, we are not justified in holding that a bodiless Supreme Lord directs the material and instrumental causes of the universe.--But in reply to this we appeal to the fact of experience, that evil demons possessing men's bodies, and also venom, are driven or drawn out of those bodies by mere will power.
@@ -1896,6 +2653,17 @@ A further objection will perhaps be raised, viz. that as experience teaches that
 सह-दृष्टेष्व् अपि कार्यानुयोगिनां प्राप्तिः न स्यात् ; शरीरं हि कार्योपयोगीति शङ्कते कुलालादीनाम् इति । परिहरति नेति । कथम् इत्य् अत्राह सङ्कल्पेति ।
 </details>
 
+<details><summary>Ranga-Varadau</summary>
+
+It may be said that, since potters and others are seen to possess the power of controlling the use of rods, wheels, &c., only with the help of their bodies, it is therefore impossible for the Lord who has no body to become the controller of the material cause of the world and of the auxiliary means (needed for producing it).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+कुम्हार आदि अपने शरीर द्वारा ही, दंडचक्र आदि कार्योपकरणों का प्रयोग करते हैं; शरीर रहित ईश्वर, जगत के उपादान और उपकरण आदि का प्रेरक नहीं हो सकता ? ऐसा संशय भी नहीं करना चाहिए; प्रायः देखा जाता है कि इच्छामात्र से ही, पर शरीरगत भूत वेताल आदि द्वारा, विष का विनाश हो जाता है। अशरीरी ईश्वर का पर प्रेरक रूप संकल्प हो कैसे सकता है ?
+</details>
+</details>
+
 ---
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1905,6 +2673,8 @@ A further objection will perhaps be raised, viz. that as experience teaches that
 इति चेन् – न शरीरापेक्षस् सङ्कल्पः,  
 शरीरस्य सङ्कल्प-हेतुत्वाभावात्।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -1921,12 +2691,25 @@ Nor must you ask in what way the volition of a bodiless Lord can put other bodie
 शङ्कते कथम् इति । परिहरति नेति । को हेतुर् इत्य् अत्राह मन एव इति ।
 </details>
 
+<details><summary>Ranga-Varadau</summary>
+
+In such a case, it is replied that it is not right to hold so, because the expulsion and destruction of ghosts, demons, poisons, &c., found in the bodies of others are seen to result solely with the help of the will (of the magician) If it be asked, how the Lord who has no body can Himself have that will which makes others act, it is replied that the will is not dependent upon the body, in as much as the body does not form the cause of the will. The mind alone is the cause of the will, and that is admitted to be found in the Lord also; because, from the very same fact of (the world's) being a produced effect, His mind also is arrived at (by us through inference), in the same way in which His knowledge and power are.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+ऐसी शंका भी निर्मूल है, क्योंकि - संकल्प में शरीर होना आवश्यक नहीं है, शरीर में संकल्प हेतुता है ही नहीं, केवल मन ही संकल्प का हेतु है। ईश्वर का मन भी स्वीकारना होगा, उनकी कार्यकारिता से ही ज्ञानशक्तिमान् मन की सत्ता अनुमित होती है।
+</details>
+</details>
+
 ---
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 मन एव हि सङ्कल्प-हेतुः।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -1938,6 +2721,12 @@ The cause of volitions is not the body but the internal organ (manas),
 मन एव हि सङ्कल्पहेतुः।
 </details>
 
+<details><summary>Ranga-Varadau</summary>
+
+If it be said that, since he alone has the mind who has the body, the will born of the mind belongs only to him who has the body, it is replied that it cannot be so; because the mind is eternal, and the mind continues to exist even after the destruction of the body, and is not, in consequence, invariably associated with it.
+</details>
+</details>
+
 
 
 ---
@@ -1947,6 +2736,8 @@ The cause of volitions is not the body but the internal organ (manas),
 तद् अभ्युपगतम् ईश्वरे ऽपि;  
 कार्यत्वेनैव ज्ञान-शक्तिवन् मनसो ऽपि प्राप्तत्वात्।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -1963,6 +2754,12 @@ and such an organ we ascribe to the Lord also, since what proves the presence of
 तत् किम् अस्तीत्य् अत्राह तद् इति । कुत इत्य् अत्राह कार्यत्वेन इति । ईश्वरस्य मनस्-सम्बन्धोक्तिः न्यायैकदेशि-मतेन ।
 </details>
 
+<details><summary>ललित-कृष्णः</summary>
+
+मानस संकल्प शरीर वाले को ही होता हो, शरीरी ही मनवाला हो सकता है, ऐसा भी नहीं कह सकते। मन नित्य पदार्थ है, देह के समाप्त हो जाने पर भी मन का अस्तित्व रहता है।
+</details>
+</details>
+
 ---
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1974,6 +2771,8 @@ and such an organ we ascribe to the Lord also, since what proves the presence of
 मनसो नित्यत्वेन  
 देहापगमे ऽपि मनसस् सद्भावेनानैकान्त्यात्।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -1990,6 +2789,12 @@ But volitions, even if directly springing from the internal organ, can belong to
 पुनः शङ्कते मानस इति । परिहरति नेति । अनैकान्त्यात् व्याप्त्यभावात् । अशरीरे ऽपि मनस्-सम्बन्धस्य विद्यमानत्वाद् वा अनैकान्त्यम् । मनसो नित्यत्वे ऽपि चेतनस्य कार्य-करत्वे शरीर-सम्बन्ध-सापेक्षत्वम् अस्ति ; मनसि नित्ये सत्य् अपि [[मुक्तत्मनो|मुक्तात्मनो]] कार्य-करत्वाभावात् । न हि [[मुक्तत्मनो|मुक्तात्मनो]] बुद्धि-सुख-दुःखादिकं मनो जनयतीति चोद्यम् अस्ति ।
 </details>
 
+<details><summary>ललित-कृष्णः</summary>
+
+मन शरीर संबद्ध होकर ही रहता हो ऐसा भी कोई नियम नहीं हैं।
+</details>
+</details>
+
 ---
 
 #### निगमनम्
@@ -2001,6 +2806,8 @@ But volitions, even if directly springing from the internal organ, can belong to
 सङ्कल्प-मात्र-साधन-परिनिष्पन्न-  -+अनन्त-विस्तार--विचित्र-रचन-प्रपञ्चः पुरुष-विशेष ईश्वरो  
 ऽनुमानेनैव सिद्ध्यति ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -2017,6 +2824,17 @@ The conclusion, therefore, is that – as the individual souls with their limite
 अत्र मीमांसकं प्रति प्रतिबन्द्या परिहारं हृदि निधाय पक्ष-धर्मता-बलं दर्शयन् ईश्वर-सिद्धिं निगमयति । अतो विचित्रावयवेति । अशरीरः सङ्कल्प-मात्र-साधन-परिनिष्पन्नानन्त-विस्तार-विचित्र-रचन-प्रपञ्च इत्याभ्यां पदाभ्यां प्रतिबन्द्या परिहाराभिप्रायो ज्ञातः । विभु-द्रव्य-संयोगिनः परिस्पन्दवतो घटादेः स्पर्शवत्त्व-नियमे ऽपि , विभु-द्रव्य-संयोगिनः परिस्पन्दवतो ऽपि मनसो न स्पर्शवत्त्वम् अङ्गीक्रियते । अयं प्राभाकरं प्रति परिहारः । महिम-गुण-शालिनः तैजसस्य रूपोपलाम्भ-नियमे दृष्टे ऽपि चक्षुषि रूपोपलाम्भो न अङ्गीकृतः ; कार्याम्भकस्य सावयवत्व-व्याप्तिः परमाणुषु भग्ना ; तस्माद् अनेक-विरोध-परिहाराय एक-व्याप्ति-भङ्गो न्याय्यः । अतो मनसः कार्य-करत्वे शरीर-सम्बन्ध-सापेक्षत्वं भोग-साधन-मनस्त्व-प्रयुक्तम् अङ्गीकार्यम् इति भावः ।
 </details>
 
+<details><summary>Ranga-Varadau</summary>
+
+Thus, the individual soul who is under the influence of merit and demerit, and who is possessed of power and knowledge, is not competent to produce such effects as the creation of the body, the world, &c., which are all characterised by a peculiarly wonderful arrangement of (their) constituent parts. Consequently, that particular Person, namely, the Lord, who is clever in the creation of all the worlds, whose knowledge, power, and lordship are unthinkable and immeasurable, who is without a body, who, merely by means of the instrument of volition, has established this infinite and wide world of wonderful arrangements,-(such a Lord) is established solely by means of the logical process of inference.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इससे निश्चित होता है कि- विचित्र अवयव सन्निवेश संपन्न शरीर और विश्व आदि के निर्माण में चतुर अचिन्त्य, अपरिमित, ज्ञान, शक्ति, ऐश्वर्यशाली, अशरीर, संकल्प- मात्र सोधन से बनाने वाले अनंत विस्तृत जगत का रचयिता, पुरुष विशेष ईश्वर अनुमान से ही सिद्ध होता है। शास्त्र प्रमाण के बिना ही, अनुमान प्रमाण से ही ब्रह्म जगत का कर्त्ता सिद्ध हो जाता है।
+</details>
+</details>
+
 ---
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2024,6 +2842,8 @@ The conclusion, therefore, is that – as the individual souls with their limite
 अतः प्रमाणान्तरावसेयत्वाद् ब्रह्मणो  
 नैतद् +++(→"जन्माद्य् अस्य यत")+++ वाक्यं ब्रह्म प्रतिपादयति॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -2040,6 +2860,12 @@ As Brahman may thus be ascertained by means of knowledge other than revelation, 
 एवं साधकान्तर-सिद्धत्वात् जगत्-कारण-वस्तुनि शास्त्रस्य अप्रामाण्यं निगमयति अतः प्रमाणेति ।
 </details>
 
+<details><summary>Ranga-Varadau</summary>
+
+Therefore, in as much as the Brahman is capable of being conclusively made out by a means of proof (other than the scriptures), this scriptural passage (viz. "From whom, all these beings are born, &c.",) does not establish the Brahman.
+</details>
+</details>
+
 ---
 
 #### निमित्तोपादान-भेदः
@@ -2050,6 +2876,8 @@ As Brahman may thus be ascertained by means of knowledge other than revelation, 
 नैकम् एव ब्रह्म  
 कृत्स्नस्य जगतो निमित्तम् उपादानं च प्रतिपादयितुं शक्नोतीति॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -2066,6 +2894,17 @@ Since, moreover, experience demonstrates that material and instrumental causes a
 निमित्तोपादानैक्यस्य गगनादि-सृष्टेः च अनुमानाविषयत्वेन शास्त्रस्य अधिक-विषयत्वाद् ब्रह्मणि प्रामाण्यम् आशङ्क्य तत्र बाधकान्तर-बाधितत्वात् शास्त्राप्रामाण्यम् उच्यते किञ्चेति । निमित्त-मात्रम् अनुवादतः शास्त्रस्य अनुमान-सापेक्षत्वात् तद्-विरुद्ध-निमित्तोपादानैक्यं न शास्त्रं प्रतिपादयति । पक्षी-कृतेषु क्षित्यादिषु द्रव्येषु सावयवत्वस्यैव कार्यत्व-प्रयोजकतया निरवयव-द्रव्यस्य अकार्यत्वं पूर्वम् एव प्रतिपन्नम् इति पश्चात् शास्त्रं निरवयव-द्रव्योत्पत्तिं न प्रतिपादयति । श्रुति-लिङ्गादिष्व् अपि पौर्वापर्यं हि प्राबल्य-दौर्बल्य-हेतुर् इति भावः । पूर्व-पक्ष-परिसमाप्तौ इति शब्दः ॥
 </details>
 
+<details><summary>Ranga-Varadau</summary>
+
+Moreover, it is seen that only two very extremely different things, namely, the mud and the potter, constitute the material and the instrumental causes (of a pot). It is not further proper to suppose that the spatial ether and such other things, which have no constituent parts, possess the character of a produced effect. Consequently it is not possible to establish that the only one Brahman constitutes (both) the material and the instrumental causes of the whole world.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"यतो वा इमानि " इत्यादि वाक्य ब्रह्म प्रतिपादक नहीं प्रतीत होते। तथा-घट के निर्माण में मिट्टी और कुम्हार दो कारण देखे जाते हैं, आकाशादि निराकार की कार्यता होती नहीं, इसलिए एक ही ब्रह्म को समस्त जगत का निमित्त और उपादान दोनों कारण मानना भी शक्य नहीं है।
+</details>
+</details>
+
 ---
 
 ## सिद्धान्तः
@@ -2076,6 +2915,8 @@ Since, moreover, experience demonstrates that material and instrumental causes a
 यथोक्त-लक्षणं ब्रह्म  
 जन्मादि-वाक्यं बोधयत्य् एव।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -2092,12 +2933,20 @@ Against all this we now argue as follows:--The Vedānta-text declaring the origi
 सिद्धान्तं वक्तुम् उपक्रमते एवं प्राप्त इति । परम-साध्यं प्रतिजानीते यथोक्तेति ।
 </details>
 
+<details><summary>ललित-कृष्णः</summary>
+
+सिद्धांत:- जगत के जन्मादि बोधक "यतो वा इमानि" इत्यादि वाक्य निश्-ि चत ही, ब्रह्म प्रतिपादक हैं, क्योंकि ब्रह्म एकमात्र शास्त्र द्वारा ही प्रमाणित हैं। जो यह कहा कि कार्य रूप संपूर्ण साकार जगत किसी ऐसे चतुर की ही रचना हो सकती है, जो कि समस्त जगत के निर्माण सम्बन्धी उपादान, उपकरण आदि को भली भाँति जानता है, क्योंकि कार्य, उचित कर्ताविशेष द्वारा ही प्रतीत होता है। यह कथन युक्ति संगत नहीं है।
+</details>
+</details>
+
 ---
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कुतः? शास्त्रैक-प्रमाणकत्वाद् ब्रह्मणः।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -2112,6 +2961,14 @@ since Scripture alone is a means for the knowledge of Brahman.
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 आकाङ्क्षा-पूर्वकं हेतुम् आह कुत इति । शास्त्रैक-प्रमाणकत्वात् - शास्त्रेतर-प्रमाणागोचरत्वाद् इत्य् अर्थः ।
+</details>
+
+<details><summary>Ranga-Varadau</summary>
+
+If it be thus argued, we make the following reply:The scriptural passage 300 relating to the origin, &c., (of the world) certainly gives rise to the knowledge of the Brahman as possessing the above-mentioned characteristics. Why? Because the Brahman is to be proved solely by means of the sastras.
+
+> **Note 300:** Vide Taitt. Up. III. 1. 1.
+</details>
 </details>
 
 ---
@@ -2132,6 +2989,8 @@ since Scripture alone is a means for the knowledge of Brahman.
 – इति।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Thibaut</summary>
 
 That the world is an effected thing because it consists of parts; and that, as all effects are observed to have for their antecedents certain appropriate agents competent to produce them, we must infer a causal agent competent to plan and construct the universe, and standing towards it in the relation of material and operative cause –
@@ -2147,6 +3006,12 @@ That the world is an effected thing because it consists of parts; and that, as a
 हेत्वसिद्धिं परिहर्तुं पूर्व-पक्षम् अनुभाषते यदुक्तमिति ।
 </details>
 
+<details><summary>ललित-कृष्णः</summary>
+
+विशाल पृथिवी, विस्तृत समुद्र आदि कार्य, एक ही समय, एकही निर्माता द्वारा निर्मित हुए हों, ऐसा कोई प्रमाण नहीं मिलता। घट की तरह सारे पदार्थ एक ही उपादान के कार्य हों, अथवा एक ही समय एक ही कर्ता के कार्य हो, ऐसा भी नहीं कहा जा सकता।
+</details>
+</details>
+
 ---
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2156,6 +3021,8 @@ That the world is an effected thing because it consists of parts; and that, as a
 एकदैव एकेनैव निर्मिता  
 इत्य् अत्र प्रमाणाभावात्।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -2172,6 +3039,17 @@ this would be a conclusion altogether unjustified. There is no proof to show tha
 दूषयति तदयुक्तमिति । पक्ष-धर्मता-बलात् क्षेत्रज्ञवैलक्षण्यं वदता किं विपुल-कार्याणां कर्तृ-कालैक्य-नियमम् अन्तर्भाव्य तद् उच्यते , उत विपुलत्व-मात्रेण , उत अतीन्द्रियोपादानादि-दर्शन-वशात् , अथवा शरीरानपेक्ष-सृष्टि-वशात् इति विकल्पम् अभिप्रेत्य प्रथमं दूषयति महीति । एकदैव एकेन निर्मितत्वाभावम् उपपादियति न चैकस्येत्यादिना ।
 </details>
 
+<details><summary>Ranga-Varadau</summary>
+
+What has been stated to the effect that the whole world is a produced effect, in as much as it is made up of constituent parts and (possesses) other allied (characteristics); that a produced effect is seen to be invariably associated with a special agent suited to the production thereof; and that, therefore, some one who is clever in the creation of all the worlds, and in knowing their material cause and the auxiliary means of producing them, has to be inferred; this is improper: because, though the earth, and the great ocean, &c., are produced effects, there is no proof to show that they were created by one (agent) at only one particular time. Again, all the things (in the world) do not possess the character of constituting a single produced effect, in the same way in which a pot does (possess such a character), so that there may be one agent (to produce them all) at one and the same time; because, in the case of produced things, which are quite distinct from one another, there is the perception of difference in time and of difference in agents; and there is, in consequence, no apprehension of any rule laying down only one particular agent and one particular time (in regard to the production of things).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+विभिन्न कार्यो मे कालभेद, कर्त्ताभेद देखा जाता है कर्त्ता और काल की एकता भी निश्चित नहीं होती। जीवों की विचित्र जगत निर्माण में शक्ति न होने से, जगत की कार्यता में, जीवातिरिक्त कर्त्ता की कल्पना करने में, अनेक कर्त्ताओं की कल्पना करनी पड़ेगी, इसलिए एक ही कर्त्ता हो सकता है; यह बात भी समीचीन नहीं है।
+</details>
+</details>
+
 ---
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2180,6 +3058,8 @@ this would be a conclusion altogether unjustified. There is no proof to show tha
 सर्वेषाम् एकं कार्यत्वम्,  
 येनैकदैवैकः कर्ता स्यात्।+++(4)+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -2195,6 +3075,7 @@ Nor can it be pleaded in favour of such a conclusion that all those things have 
 
 एकं कार्यत्वं घटादेर् इव युगपद् एक-कर्तृकत्व-योग्यम् इति शङ्का-द्योतकम् एकम् इति पदम् । कार्यत्वस्य एकत्वं नाम एक-सामग्री-पूर्वकत्वम् ; तत्-सिद्ध्य्-अर्थम् एकस्य इत्य् उक्तम् । न ह्य् एका व्यक्तिः अनेक-सामग्री-साध्या, एक-कार्यावच्छिन्नस्य सर्वस्य हेतोः एक-सामग्रीत्वात् । एकत्वे ऽपि अनेक-कर्तृक-गोपुरादि-व्यवच्छेदार्थम् एकदैव एक-कर्त्रन्वय-योग्यत्वं घट-शब्देन विवक्षितम् । एक-घटस्य एकं कार्यत्वं यादृशं दृश्यते तादृशं परिमितैकावयवि-निष्ठं कार्यत्वम् एव एकदैव एक-कर्तृकत्व-सम्भावना-पादकम् ; तच् च महीमहीधरादीनां न दृश्यत इत्य् अर्थः । स्याद् इति सम्भावितत्व-मात्रम् उच्यते । न ह्य् एक-घटस्य अप्य् एक-कर्तृकत्व-नियमः, अनेकैर् अप्य् एक-घट-निष्पादन-सम्भवात् ।
 </details>
+</details>
 
 ---
 #### पृथक्-कार्येषु पृथक् कर्तारः
@@ -2204,6 +3085,8 @@ Nor can it be pleaded in favour of such a conclusion that all those things have 
 काल-भेद--कर्तृ-भेद-दर्शनेन  
 कर्तृ-कालैक्य-नियमादर्शनात्।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -2218,6 +3101,12 @@ for we observe that various effects are distinguished by difference of time of p
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 ततः किम् इत्य् अपेक्षायां बहुषु विपुलेषु च कार्येषु तद्-विपर्ययम् आह पृथग्-भूतेष्व् इति । पृथग्-भूतेष्व् इत्य् अत्र विपुलत्वम् अपि गर्भितम् । एक-घटस्य इवेति पूर्वम् उक्तेः । बहुषु विपुलेषु च कार्येषु कर्तृ-कालैक्य-नियमादर्शनात् मह्यादयो ऽप्य् एकदैव एकेन निर्मिता इत्य् अत्र प्रमाणाभावः, प्रमाणाभावात् तद्-अयुक्तम् इत्य् अध्याहारेण ग्रन्थान्वयः ।
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जीवों में ही कुछ विशेष पुष्यशाली जो जीव होते हैं उनमें विचित्र शक्ति देखी जाती है, उन्हीं में से कोई सर्वाधिक पुण्यवान इस विचित्र जगत का कर्त्ता हो सकता है।
+</details>
 </details>
 
 ---
@@ -2238,6 +3127,8 @@ for we observe that various effects are distinguished by difference of time of p
 तद्-अतिरिक्तात्यन्तादृष्ट-पुरुष-कल्पनानुपपत्तेः।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Nor again may you maintain the oneness of the creator on the ground that individual souls are incapable of the creation of this wonderful universe, and that if an additional principle be assumed to account for the world – which manifestly is a product – it would be illegitimate to assume more than one such principle. For we observe that individual beings acquire more and more extraordinary powers in consequence of an increase of religious merit; and as we may assume that through an eventual supreme degree of merit they may in the end qualify themselves for producing quite extraordinary effects, we have no right to assume a highest soul of infinite merit, different from all individual souls.
@@ -2253,6 +3144,21 @@ Nor again may you maintain the oneness of the creator on the ground that individ
 न च कार्यत्वम् एव कर्तृ-कालैक्ये प्रमाणम् ; विकल्पासहत्वात् । किं कार्यत्व-मात्रम् , उत विपुल-कार्यत्वम् , उत असम्भावित-जीव-कर्तृकं पक्षासाधारण-कार्यत्वम् ? प्रथमे अनैकान्त्यम् । द्वितीये विरुद्धत्वम् ; विपुल-कार्येषु काल-दैर्ध्य-कर्तृमत्त्व-दर्शनात् । यद्वा अनैकान्त्यम् एव । तृतीये च असाधारणानैकान्त्यम् इति भावः । कार्यत्व-बलेन कर्तरि कल्पनीये विपुलतर-सूक्ष्मतर-पक्षधर्मता-बलात् [[क्षेत्रद्भवैलक्षण्यं|क्षेत्रज्ञवैलक्षण्यं]] लाघव-न्यायात् कर्तुः एकत्वं च सिद्ध्यतीत्य् अत्राह न चेति । विचित्र-शब्देन अस्मद्-आद्यशक्यत्वार्थम् अतिविपुलत्वम् अतिसूक्ष्मत्वं च विवक्षितम् । कुत इत्य् अत्राह क्षेत्रज्ञानाम् एव इति । क्षेत्रज्ञातिरिक्ते कल्प्ये सति ह्य् अनेक-कल्पनाद् एक-कल्पनस्य न्याय्यत्वम् । क्षेत्रज्ञानाम् एव कर्तृत्वोपपत्त्या तद्-अतिरिक्तो न कल्पयितव्य इत्य् अर्थः । उपचित-पुण्य-विशेषाणाम् इति सपक्षे शक्ति-वैचित्र्योपपादनार्थम् उक्तम् । अतिशयितादृष्ट-सम्भावनयेति पक्ष-विषयम् उक्तम् । "सर्वेभ्यः कामेभ्यो ज्योतिष्टोमः" इत्यादिभिः क्षित्यादि-[[स्त्रष्ट्टत्व|स्रष्टृत्व]]-अनुगुणातिशयितादृष्ट-सम्भावना क्षेत्रज्ञानाम् एव योगेन सूक्ष्म-व्यवहितादि-दर्शनं पराभ्युपेतम् । अस्मद्-आदिषु देवेषु च ज्ञान-शक्ति-वैचित्री दृश्यते । न च पक्ष-धर्मता-बलम् अन्वय-व्यतिरेक-सिद्धान् धर्मान् निवर्तितुम् ईष्टे ; तस्य अन्वय-व्यतिरेक-सिद्ध-धर्म-प्रकर्ष अपकर्ष-मात्र-हेतुत्वात् । इतरथा ज्ञान-चिकीर्षयोः अपि हान-प्रसङ्गात् । तद्-अतिरिक्ति । "धर्मी-कल्पनातो वरं धर्म-कल्पना" इति न्यायाद् ईश्वर-कल्पनाद् अदृष्ट-विशेष-कल्पनम् एव वरम् इति भावः ।
 </details>
 
+<details><summary>Ranga-Varadau</summary>
+
+Again, in as much as the individual souls are incapable of creating the wonderful world, and in as much as it is inappropriate to assume many (individual souls to be the creators of the world), when, on the strength of the world being a produced effect, an agent different from those (individual souls) has to be assumed (as the creator of the world),-merely on this score it is not right to hold that there must be only one agent (in the matter of creating the world): because, owing to the fact that those individual souls themselves who have increased their special merits are seen to possess wonderful powers, and owing also to the fact that to them alone there is the possibility of the fruition of that highly increased influence (of the karmas) which is known as adrishta,301 it is appropriate for each of those (individual souls) to form the cause of producing particular and distinct created effects; and it is not, in consequence, proper to assume (as the agent in the act of creation) a person who is distinct from them and is quite unseen.
+
+> **Note 301:** Vide supra p. 41. n. 36.
+
+> **Note 302:** The idea is that, if all things are produced only by one agent, the maker of the pot cannot be different from the maker of the chariot. The scripture mentions these separately so as to imply that they are different from each other. Accordingly, the scriptures contradict the idea that all produced things have only one producing agent.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इसलिए जीवातिरिक्त, अत्यंत अपरिदृष्ट (कभी न दीखने वाले) पुरुष विशेष की कल्पना करना उपयुक्त नहीं है। एक साथ ही सबकी सृष्टि और विनाश का तो कहीं प्रमाण मिलता नहीं अपितु सृष्टि विनाश का क्रमिक वपन ही मिलता है। कार्य के अनुसार सब की उत्पत्ति-विनाश .की कल्पना करते हुए, यथादृष्ट कल्पना में भी कोई विरोध तो होता नहीं।
+</details>
+</details>
+
 ---
 #### अयौगपत्यम्
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2260,6 +3166,8 @@ Nor again may you maintain the oneness of the creator on the ground that individ
 न च युगपत् सर्वोत्पत्तिस् सर्वोच्छित्तिश् च प्रमाण-पदवीम् अधिरोहतः –  
 अदर्शनात्, क्रमेणैव उत्पत्ति-विनाश-दर्शनाच् च …
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -2276,6 +3184,12 @@ Nor also can it be proved that all things are destroyed and produced all at once
 धर्माधर्मौ स्व-साक्षात्कारि-चेतनाधिष्ठितौ एव कार्य-करौ, वास्यादि-वद् इत्य् अनुपपन्नम् ; ईश्वर-ज्ञान-प्रयत्नादौ व्यभिचारेण अन्यतरानैकान्त्यात् । अथ क्षेत्रज्ञस्य सर्गे शरीर-सापेक्षत्वात् तस्य सर्व-संहार-दशायां शरीर-भावात् तदानीं शरीरानपेक्षः कर्ता जीव-विलक्षणः स्याद् इत्य् अत्राह न चेति ।
 </details>
 
+<details><summary>Ranga-Varadau</summary>
+
+Again, the (conceptions of the) simultaneous origination of all things and the simultaneous destruction of all things do not deserve to occupy the position of proved truth; because such a thing is not seen (to occur), and because creation and destruction are seen to take place only one after another in order, and because also, even when the simultaneous origination and destruction of all things have to be assumed owing to the fact of their being produced effects, there is nothing wrong in supposing that those acts (of creation and destruction) take place in accordance with what is ordinarily perceived (to be the case). Therefore, if it is the agency of one intelligent being (in regard to the production of all things) that is to be established, then, there is no invariable association of the produced character of things (with such a single producing agent). Moreover, the subject of the discussion (viz. such an intelligent being) will (then) have to possess attributes generally unknown to be possessed by him, and the given example (of the pot) will be defective in illustrating the thing to be proved; because such a single person as is capable of creating all things is not known to exist.
+</details>
+</details>
+
 ---
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2283,6 +3197,8 @@ Nor also can it be proved that all things are destroyed and produced all at once
 कार्यत्वेन सर्वोत्पत्ति-विनाशयोः कल्प्यमानयोर्  
 दर्शनानुगुण्येन कल्पनायां विरोधाभावाच् च।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -2299,6 +3215,12 @@ and if we infer that all things are produced and destroyed because they are effe
 इदानीं क्रमेण उत्पत्ति-विनाशौ दृश्येते तदा तु उत्पत्ति-विनाश-यौगपद्य-कल्पनम् इत्य् अत्राह कार्यत्वेनेति । अत्र कार्यत्वं; कृति-साध्यत्वं । विरोधाभावात् - व्याप्ति-विरोधाभावाद् इत्य् अर्थः । एवं पर-मत-दूषणोपयुक्तार्थ-शिक्षा कृता ।
 </details>
 
+<details><summary>ललित-कृष्णः</summary>
+
+इसलिए किसी एक बुद्धिमान की कता मानने से, कार्यता की मनेकता (सर्वज्ञता, सर्वशक्तिमत्ता आदि ) पक्ष विशेषणों की असिद्धि एवं दृष्टान्त की साध्य विकलता होती है।
+</details>
+</details>
+
 ---
 
 #### एक-कर्तृकतानुमानं दुष्टम्
@@ -2308,6 +3230,8 @@ and if we infer that all things are produced and destroyed because they are effe
 अतो बुद्धिमद्-एक-कर्तृकत्वे साध्ये  
 कार्यत्वस्य +++(हेतोर्)+++ अनैकान्त्यम्;
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -2324,12 +3248,25 @@ If, therefore, what it is desired to prove is the agency of one intelligent bein
 अथ फलितं दूषणं दर्शयति अत इति । तद्-अयुक्तम् इत्याद्यारभ्य उक्तार्थानां हेतुत्व-परो ऽतः शब्दः । चलनादिषु तृणादेर् इव क्रियाश्रयत्व-मात्र-लक्षण-कर्तृत्व-व्यावृत्त्य्-अर्थो बुद्धिमच्-शब्दः । किं बुद्धिमद्-एक-कर्तृकत्वं साध्यम्, उत सकर्तृकत्व-मात्रम् ? प्रथमे ऽपि - किं सामान्यतो बुद्धिमद्-एक-कर्तृकत्व-मात्रं साध्यम् , उत सर्वज्ञ-सर्वशक्त्य्-एक-कर्तृकत्वम् इति विकल्पम् अभिप्रेत्य प्रथम-कल्पे अनैकान्त्यम् , अनेक-कर्तृक-रथ-गोपुरादिषु कार्यत्वस्य विद्यमानत्वाद् इति भावः ।
 </details>
 
+<details><summary>Ranga-Varadau</summary>
+
+If it is only an intelligent agency that is to be established, then there results the fallacy of proving the admittedly proved.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+क्योंकि किसी एक की सर्व निर्माण चातुर्यसम्बन्धी प्रसिद्धि नहीं है।
+</details>
+</details>
+
 ---
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 +++(कार्यत्व-ग्रहणे)+++ पक्षस्याप्रसिद्ध-विशेषणत्वम्;
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -2339,6 +3276,7 @@ there, further, is the fault of qualities not met with in experience being attri
 <details><summary>मूलम्</summary>
 
 पक्षस्याप्रसिद्धविशेषणत्वम्;
+</details>
 </details>
 
 
@@ -2351,6 +3289,8 @@ there, further, is the fault of qualities not met with in experience being attri
 सर्व-निर्माण-चतुरस्य एकस्य अप्रसिद्धेः।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and lastly there is the fault of the proving collateral instances being destitute of what has to be proved – for experience does not exhibit to us one agent capable of producing everything.
@@ -2361,6 +3301,12 @@ and lastly there is the fault of the proving collateral instances being destitut
 साध्यविकलता च दृष्टान्तस्य; सर्वनिर्माणचतुरस्य एकस्याप्रसिद्धेः।
 </details>
 
+<details><summary>ललित-कृष्णः</summary>
+
+एकमात्र बुद्धिमान का कर्तृत्व मानने से सिद्ध साधनता होती है।
+</details>
+</details>
+
 
 
 ---
@@ -2369,6 +3315,8 @@ and lastly there is the fault of the proving collateral instances being destitut
 
 बुद्धिमत्-कर्तृकत्व-मात्रे साध्ये सिद्ध-साधनता॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -2384,6 +3332,7 @@ If, on the other hand, what you wish to prove is merely the existence of an inte
 
 सर्व-निर्माण-चतुरस्य एकस्य अप्रसिद्धेः। बुद्धिमत्-कर्तृकत्व-मात्रे साध्ये सिद्ध-साधनत्वं वेदान्तिना न वक्तव्यं, क्षेत्रज्ञ-कर्तृकत्वानभ्युपगमाद् इति चेन् न, क्षेत्रज्ञानाम् अपि द्वार-कर्तृत्वाभ्युपगमात् । समष्टि-तत्त्वेषु न द्वार-कर्तेति चेत् - न च तत्-पक्षीकरणं ; लौकिक-प्रमाणाविषयत्वात् ॥ आगमेन सिद्धानां तेषाम् अपि पक्षीकार इति चेत् - तेन कर्ता ऽपि सिद्ध इति सिद्ध-साध्यतेति ।
 </details>
+</details>
 
 ---
 
@@ -2395,6 +3344,8 @@ If, on the other hand, what you wish to prove is merely the existence of an inte
 किं युगपद् उत्पद्यमान-सर्व-वस्तु-गतम्  
 उत क्रमेण उत्पद्यमान-सर्व-वस्तु-गतम्?
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -2413,6 +3364,17 @@ or in so far as produced in succession?
 मुखान्तरेण दूषयितुं हेतुं विकल्पयति सार्वज्ञ्येति । अयम् अभिप्रायः - कर्तृ-मात्र-व्याप्येन कार्यत्व-मात्रेण न कर्तृ-विशेष-सिद्धिर् इति प्राग् एव उक्तम् । अतः पक्ष-विशेषाधीनेन कार्यत्व-विशेषेण कर्तृ-विशेषः साध्यः । कुम्भादि-कार्य-विशेषेण हि कुलालादि-कर्तृ-विशेषानुमानं ; न तु कार्यत्व-मात्रेण । अतः पक्षाधीनः कार्यत्व-विशेषः निरस्यत इति । किं युगपद् इति । पक्ष-प्रकर्षाधीनम् हेतु-वैशिष्ट्यं द्वेधा सम्भवेत् परिदृश्यमान-मह्यादि-विपुल-कार्याणां युगपद्-उत्पत्त्या वा, क्रम-भाविनां त्रैकाल्य-वर्तिनां कार्याणाम् आनन्त्येन वा ? तत्र कीदृशेन पक्ष-प्रकर्षेण हेतु-विशेषो विवक्षित इत्य् अर्थः ।
 </details>
 
+<details><summary>Ranga-Varadau</summary>
+
+Is this character of being a produced effect, which is intended to prove some one being who is possessed of omniscience and omnipotence, (is this) found in relation to all such things as are produced at one and the same time? Or is it found in relation to all such things as are produced one after another in order?
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+सर्वज्ञ, सर्वशक्ति- समन्वित किसी एक कर्त्ता की, साधक, समस्त वस्तुओं की एक साथ होने वाली कार्यता है ?
+</details>
+</details>
+
 ---
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2420,6 +3382,8 @@ or in so far as produced in succession?
 युगपद् उत्पद्यमान-सर्व-वस्तु-गतत्वे  
 कार्यत्वस्य असिद्धता।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -2436,12 +3400,25 @@ In the former case the attribute of being an effect is not established (for expe
 प्रथमं दूषयति युगपद् इति । कृत्स्न-प्रलयासिद्धेः भूधरादीनां युगपद्-उत्पत्तौ प्रमाणाभावात् तन्-निबन्धनं कर्तृ-वैलक्षण्य-साधक-हेतु-वैलक्षण्यम् असिद्धम् इत्य् अर्थः ।
 </details>
 
+<details><summary>Ranga-Varadau</summary>
+
+If it be found in relation to all things which are held to be produced at one and the same time, then (owing to the hypothesis being untrue) the character of being a produced effect would itself remain unproved (in relation to the world); and if it be found in relation to all things which are held to be produced one after another in order, then, it would be established that they must be produced by many agents, and there would be the consequent contradiction (of what is to be proved here).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अथवा समस्त वस्तुओं क्रमिक उत्पत्ति है ?
+</details>
+</details>
+
 ---
 ##### न क्रमश उत्पत्तिः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 क्रमेण उत्पद्यमान-सर्व-वस्तु-गतत्वे अनेक-कर्तृकत्व-साधनाद् विरुद्धता।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -2458,6 +3435,12 @@ and in the latter case the attribute would really prove what is contrary to the 
 द्वितीयं दूषयति क्रमेणेति । यद्य् अप्य् एकैकैकेन कुलालादिना जन्म-सहस्रेण अप्य् अनन्त-कार्य-निष्पादन-सम्भवः, तथा ऽपि तत्-तत्-जन्म-समान-काल-कुविन्दादि-कृतानां कार्याणां तत्-कर्तृकत्वाभावात् सर्व-कार्याणाम् एक-कर्तृकत्वं नास्ति । अतः त्रैकाल्य-वर्ति-समस्त-वस्तु-निष्ठत्व-विशेषितं कार्यत्वं कर्तृ-भेदेन एव व्याप्तम् इति कर्त्रेक्य-साधने विरुद्धम् इत्य् अर्थः । अत्रापि एक-कर्तृकत्व-साधने इति । विशिष्ट-कार्यत्व-व्यापकतया अभिमतस्य घट-पट-रथादि-दृष्टस्य भिन्न-कर्तृकत्वस्य प्रतिक्षेप इत्य् अर्थः । भिन्न-कर्तृकतया प्रत्यक्ष-सिद्धेषु प्रत्यक्ष-विरोधः ।
 </details>
 
+<details><summary>ललित-कृष्णः</summary>
+
+समस्त वस्तुओं की एक साथ उत्पत्ति मानने से कार्यता की असिद्धि होती है तथा समस्त वस्तुओं की क्रमिक उत्पत्ति मानने से अनेक कर्तृत्व की सिद्धि होती है, जो कि साधन विरुद्ध है।
+</details>
+</details>
+
 ---
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2466,6 +3449,8 @@ and in the latter case the attribute would really prove what is contrary to the 
 प्रत्यक्षानुमान-विरोधश् शास्त्र-विरोधश् च;  
 "कुम्भकारो जायते", "रथकारो जायते" इत्य्-आदि-श्रवणात्॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -2482,6 +3467,17 @@ In attempting to prove the agency of one intelligent creative being only, we thu
 अन्यत्र-द्वीपान्तर-वर्ती घटः एतद्-व्यतिरिक्त कुलाल कर्तृकः, एतद्-व्यापारागोचर-हेतुकत्वे सति घटत्वात्, संप्रतिपन्न-कूलान्तरोत्पादित-घट-वत् । द्वीपान्तर-वर्ति-घट-हेतूनां दण्डादीनाम् एतद्-व्यापारागोचरत्वम् एतस्य तत्र गमनाभाव-निर्णयात् । अतः- एवम्-आदिभिः अनुमानैः विरोधः । शास्त्र-विरोधम् उपपादयति कुम्भकार इति । कुम्भकारो जायते रथकारो जायत इत्य् अर्थोपादानम् ; न तु पाठ-क्रमः । न हि कुम्भ-रथयोः एक-कर्तृकत्वे कुम्भकार-रथकारयोः उत्पत्तिः पृथग् वक्तव्या ; एक-सञ्ज्ञात्वेन पुनरुक्ति-प्रसङ्गाद् इति भावः ।
 </details>
 
+<details><summary>Ranga-Varadau</summary>
+
+Under these circumstances, in proving the agency of (only) one being (in relation to all produced things in the world), there is not only the contradiction of perception and inference, but (there is) also the contradiction of the scriptures; for, we see it mentioned (separately) in the scriptures that the maker of the pot is born, and also that the maker of the chariot is born.302
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यहाँ भी एक कर्तृत्व मानने से प्रत्यक्ष और अनुमान से विपरीतता और शास्त्र विपरीतता होती है--"कुंभकार होता है, रथकार होता है" ऐसा भिन्न-भिन्न कर्त्ताओं का ही वर्णन किया गया है।
+</details>
+</details>
+
 ---
 
 #### सत्त्वादिभ्यः सुखादयः
@@ -2492,6 +3488,8 @@ In attempting to prove the agency of one intelligent creative being only, we thu
 सत्त्वादि-गुण--कार्य-रूप-- -सुखाद्य्-अन्वय-दर्शनेन  
 सत्त्वादि-मूलत्वम् अवश्याश्रयणीयम्।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -2508,12 +3506,20 @@ Moreover, as we observe that all effected things, such as living bodies and so o
 प्रकारान्तरेण विरुद्धत्वम् आह अपि चेति । सुखादेः सत्त्वादि-गुण-कार्यत्वं शास्त्र-दृष्टम् इति तत् शास्त्र-प्रामाण्य-वादिना अङ्गीकर्तव्यम् इति मत्वा अनिष्टम् आपादयति ; न तु पराभ्युपगमात्, सुखादि-शब्देन सुख-दुःख-मोहा विवक्षिताः । शरीरादीनां सुखाद्य्-अन्वयः सुखादि-हेतुत्वावस्थान्-वयः, सत्त्वादि-मूलत्वम् - सत्त्वादि-गुणक-द्रव्योपादानत्वम् इत्य् अर्थः ।
 </details>
 
+<details><summary>ललित-कृष्णः</summary>
+
+देखा जाता है कि शरीर आदि सारे कार्य, सत्व रज और तमोगुण के परिणाम सुख आदि से संबद्ध रहते हैं; इसलिए सत्त्व आदि को इनका मूल कारण मानना पड़ता है। कार्य वैचित्य के मूल कारण सत्त्वादि गुण ही, कारणगत विशेष धर्म हैं।
+</details>
+</details>
+
 ---
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कार्य-वैचित्र्य-हेतु-भूताः कारण-गता विशेषास् सत्त्वादयः।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -2529,6 +3535,7 @@ Sattva and so on – which constitute the distinctive elements of the causal sub
 
 के ते सत्त्वादयः, कथं च तेषां सुखादि-हेतुत्वम् इत्य् अत्राह कार्य-वैचित्र्येति । कारण-गता विशेषाः । कारण-शब्दः निमित्तोपादान-साधारण-परः ।
 </details>
+</details>
 
 ---
 
@@ -2537,6 +3544,8 @@ Sattva and so on – which constitute the distinctive elements of the causal sub
 तेषां कार्याणां तन्-मूलत्वापादनं  
 तद्-युक्त-पुरुषान्तः-करण-विकार-द्वारेण।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -2553,6 +3562,12 @@ Now those effects can be connected with their causes only in so far as the inter
 ततः किं कर्तुः गुण-वश्यत्वस्य इत्य् अत्राह तेषां कार्याणाम् इति । पुरुषेण कार्याणां तन्-मूलत्वापादनं सत्त्वादि-युक्त-स्वकीयान्तःकरण-विकार-द्वारेण इत्य् अर्थः ।
 </details>
 
+<details><summary>ललित-कृष्णः</summary>
+
+सारे विचित्र कार्य सत्त्व आदि गुण मूलक ही होते हैं।
+</details>
+</details>
+
 ---
 
 #### कर्मभ्यः सत्त्वादि
@@ -2564,6 +3579,8 @@ Now those effects can be connected with their causes only in so far as the inter
 कार्य-हेतुत्वेनैव अवश्याश्रयणीयः;  
 ज्ञान-शक्ति-वैचित्र्यस्य च कर्म-मूलत्वात्।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -2580,6 +3597,21 @@ And that a person possesses those qualities is due to karman. Thus, in order to 
 ततः किम् इत्य् अत्राह पुरुषस्य चेति । कार्यानुपयोगिनो हि धर्माः न प्राप्नुवन्ति इति पूर्व-पक्षिणा उक्तम् । सत्त्वादीनां तु कार्योपयोगित्वात् तद्-अधीनः कर्म-सम्बन्धः अवर्जनीय इति भाववान् आह ज्ञान-शक्ति-वद् इति । सुख-दुःख-मोहादीनां सत्त्व-रजस्-तमः-हेतुकत्वं शास्त्र-सिद्धम् । सुखादि-हेतु-भूत-शरीराद्य्-उपादानस्य, निमित्तस्य च कर्तुः सत्त्वादि-गुणान्वयश् च शास्त्र-सिद्धः, "निर्गुणस्य अप्रमेयस्य शुद्धस्य अप्य् अमलात्मनः । कथं सर्गादि-कर्तृत्वं ब्रह्मणो ऽभ्युपगम्यते" इत्यादिभिः दृश्यते । अतः सत्त्वादि-गुणकं शरीराद्य्-उपादानं द्रव्यं सत्त्वादि-गुणान्वय-विकृतान्तःकरणः पुरुषो ऽधितिष्ठति । गुणान्वयश् च कर्म-मूल इति कर्म-वश्यत्व-प्रसङ्ग इत्य् अर्थः । हेत्वन्तरेणापि कर्म-सम्बन्धम् आह ज्ञानेति ।
 </details>
 
+<details><summary>Ranga-Varadau</summary>
+
+Moreover, all produced effects such as bodies, &c., are seen to be associated with pleasures, &c., which are themselves the produced effects of the qualities of goodness, &c.303 Therefore, it has necessarily to be admitted that all produced effects result from the qualities of goodness, &c. The qualities of goodness, &c., which form the source of the wonderful variety of produced effects, are indeed the special characteristics found in the (producing) cause. It is (only) in consequence of the modification of the internal organ (or manas) of the person who is possessed of those (qualities) that it becomes appropriate to declare that those produced effects result from those (qualities). And, in the case of such a person, the possession of those (qualities) is due to karma.304 Therefore, for the very commencement of any particular work, as the producing agent's knowledge and power, his association with karma (also) has necessarily to be admitted to form, indeed, the cause of a produced effect. (It has necessarily to be so admitted), for the reason that the wonderful nature of (the agent's) knowledge and power is (itself) due to karma. Even when it is held that desire is the cause of the commencement of work, it is not possible to give up the (agent's) association with karma, for the reason that that (desire), which is specially characterised by its relation to some particular object or other, is itself due to the qualities of goodness, &c.
+
+> **Note 303:** These are the three well known qualities of Sattva, goodness, Rajas, passion & Tamas, darkness.
+
+> **Note 304:** The word karma here means actions done in previous births and the effects of those actions.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+सारे कार्य, सत्बादि गुणों से युक्त पुरुष के अन्तः करण के विकारों के ही परिणाम होते हैं। पुरुषों का गुणों के साथ जो सम्बन्ध होता है, वह कर्म मूलक होता है।
+</details>
+</details>
+
 ---
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2588,6 +3620,8 @@ And that a person possesses those qualities is due to karman. Thus, in order to 
 विषय-विशेष-विशेषितायास् तस्याः सत्त्वादि-मूलकत्वेन  
 कर्म-सम्बन्धो ऽवर्जनीयः ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -2604,6 +3638,12 @@ And if it be said that it is (not the various knowledge, &c., but) the mere wish
 न ज्ञान-शक्ति-वैचित्र्यात् विचित्र-सर्गः; अपि तु इच्छा-मात्राद् इति चेत् तत्राह इच्छाया इति । विषय-विशेष-विशेषितायाः । इच्छायाः सर्ग-स्थेमादि-विषयत्वम् तत्रापि विचित्र-सर्गादि-विषयत्वं च सत्त्वादि-मूलत्वेन कर्म-मूलम् इत्य् अर्थः ।
 </details>
 
+<details><summary>ललित-कृष्णः</summary>
+
+कार्य संपादन में जैसे मनुष्यों को ज्ञान शक्ति मानते हैं, वैसे ही कर्म सम्बन्ध में भी मानना चाहिए, क्योंकि ज्ञान शक्ति की विचित्रता भी कर्ममूलक ही होती है, इच्छा कार्यारम्भ की हेतु होती है, फिर भी, विषय विशेष से विशेषित वह इच्छा सत्व आदि गुण मूलक ही होती है, इस प्रकार उसका कर्म सम्बन्ध अनिवार्य हो जाता है।
+</details>
+</details>
+
 ---
 
 #### निगमनम्
@@ -2612,6 +3652,8 @@ And if it be said that it is (not the various knowledge, &c., but) the mere wish
 अतः क्षेत्रज्ञा एव कर्तारः;  
 न तद्-विलक्षणः कश्चिद् अनुमानात् सिद्ध्यति॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -2628,12 +3670,25 @@ From all this it follows that individual souls only can be causal agents: no leg
 एवं कर्तृत्व-क्षेत्रज्ञत्वयोः व्याप्ति-दर्शनात् न तद्-विलक्षण-सिद्धिर् इत्याह अत इति ।
 </details>
 
+<details><summary>Ranga-Varadau</summary>
+
+Therefore the individual souls alone become the agents, and some one else who is distinct from them cannot be established (as agent) by means of logical inference.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इससे सिद्ध हो जाता है कि जीव ही कर्त्ता है, उसके अतिरिक्त कोई और अनुमान सिद्ध व्यक्तित्व नहीं है।
+</details>
+</details>
+
 ---
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 भवन्ति च प्रयोगाः –
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -2649,6 +3704,7 @@ This admits of various expressions in technical form.
 
 प्रति-तर्कान् आह भवन्ति चेति ।
 </details>
+</details>
 
 ---
 
@@ -2657,6 +3713,8 @@ This admits of various expressions in technical form.
 1\. तनु-भुवनादि क्षेत्रज्ञ-कर्तृकम्,  
 कार्यत्वात्, घट-वत् ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -2673,6 +3731,12 @@ This admits of various expressions in technical form.
 तनु-भुवनादीति । इदं प्रत्यनुमानं प्रति-तर्को वा । अन्ये प्रति-तर्का एव । कार्यत्वे क्षेत्रज्ञ-कर्तृकत्व-प्रसङ्गः; कर्तृत्वे सापेक्षत्व-प्रसङ्गः; कर्तृत्वे सशरीरत्व-प्रसङ्गः इत्य् अर्थः ।
 </details>
 
+<details><summary>ललित-कृष्णः</summary>
+
+प्रायः सामान्य लोग कहा करते हैं कि शरीर, विश्व आदि, घट आदि की तरह, जीव के ही निर्माण हैं।
+</details>
+</details>
+
 ---
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2680,6 +3744,8 @@ This admits of various expressions in technical form.
 2\. ईश्वरः कर्ता न भवति,  
 प्रयोजन-शून्यत्वात्, मुक्तात्मवत्। +++(5)+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -2689,6 +3755,12 @@ This admits of various expressions in technical form.
 <details><summary>मूलम्</summary>
 
 2. ईश्वरः कर्ता न भवति, प्रयोजनशून्यत्वात्, मुक्तात्मवत्।
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+ईश्वर को आवश्यकता ही क्या है कि, वह सृष्ट करे, वह तो मुक्त पुरुष की तरह स्वच्छन्द है। ईश्वर, मुक्त पुरुष की तरह शरीर रहित है, इसलिए वह कर्त्ता हो ही कैसे सकता है ?
+</details>
 </details>
 
 
@@ -2701,6 +3773,8 @@ This admits of various expressions in technical form.
 अ-शरीरत्वात्, +++(मुक्तात्म→)+++तद्वद्  एव।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'the Lord is not an agent, because he has no body; just as the released souls have none.'
@@ -2709,6 +3783,12 @@ This admits of various expressions in technical form.
 <details><summary>मूलम्</summary>
 
 3. ईश्वरः कर्ता न भवति, अशरीरत्वात्तद्वदेव।
+</details>
+
+<details><summary>Ranga-Varadau</summary>
+
+And the syllogistic statements (in this connection) are as follow:-(1) The body, the world, &c., have the individual souls for their (producing) agents; because they possess the character of being produced effects, (even) as a pot does: (2) The Lord is no agent (in the act of creation); because He has no purpose (in creation), just as released souls (have not): (3) The Lord is no agent (in the act of creation); because He has no body, just as those same (released souls have not).
+</details>
 </details>
 
 
@@ -2720,6 +3800,8 @@ This admits of various expressions in technical form.
 न च क्षेत्र-ज्ञानां स्व-शरीराधिष्ठाने व्यभिचारः,  
 तत्राप्य् अनादेस् सूक्ष्म-शरीरस्य सद्-भावात्।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -2736,6 +3818,12 @@ This admits of various expressions in technical form.
 अशरीरत्व-हेतोः व्यभिचारम् आशङ्क्य परिहरति न चेति । अनादेः - बीजाङ्कुर-वत् प्रवाहानादेर् इत्य् अर्थः । अधिष्ठानं देहेन प्रथम-सम्बन्धश् चेत् - सूक्ष्म-स्थूल-शरीर-प्रवाहानादितया परिहृतः ; यथा बाल-शरीर-विशिष्टेन युव-शरीर-परिग्रहः, तद्वद् एव । अधिष्ठानं प्रेरणं चेत् - स्व-पर-निर्वाहक-न्यायात् परिहृतः । शरीर-व्यतिरिक्त-प्रेरणस्य शरीरापेक्षा, न शरीरस्य इति शरीरत्व-प्रयुक्तं शरीरान्तर-निरपेक्ष-प्रेरणत्वम् । तथा जगतः ईश्वर-शरीरत्वे न सशरीरत्वात् कर्म-वश्यत्व-प्रसङ्गः । यथा देहः स्व-ज्ञानोत्पत्तौ करणं कर्म च भवति, यथा च घटः स्व-विषय ज्ञानोत्पत्तौ स्व-सत्तया हेतुः पश्चात् तद्-विषयाश् च भवति तथा स्व-विषय-प्रेरणे ऽपि शरीरम् इति न कर्म-कर्तृ-विरोधः । न च अङ्कुरादौ शरीरस्य योग्यानुपलब्धिः ; पिशाच-सिद्धादि-शरीर-वद् अदृश्यत्वोपपत्तेः ; देशान्तर-स्थेन वा शरीरेण सङ्कल्प-द्वारा विषादेर् इव प्रेरणोपपत्तेश् च ।
 </details>
 
+<details><summary>ललित-कृष्णः</summary>
+
+जीवों का कभी शरीराभाव तो हो ही नहीं सकता, जिससे सृष्टि उच्छेद की शंका हो, सूक्ष्म शरीर की तो सदा स्थिति रहती है।
+</details>
+</details>
+
 ---
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2743,6 +3831,8 @@ This admits of various expressions in technical form.
 4\. विमति-विषयः कालो न लोक-शून्यः,  
 कालत्वाद्, वर्तमान-काल-वत् इति ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -2759,6 +3849,17 @@ This admits of various expressions in technical form.
 प्रति-तर्कान्तरम् आह विमतीति । अत्र सूर्य-परिवृत्ति-सङ्ख्या-विशेषावच्छेदात् पूर्वत्वेन परत्वेन च कालस्य पक्षी-कृतत्वात् न आश्रयासिद्धिरिति ।
 </details>
 
+<details><summary>Ranga-Varadau</summary>
+
+And this (last reasoning) is not fallacious in being too widely applicable to the case of individual souls getting to preside over their own bodies, because, in such a case also, there is the (previous) existence of the beginningless subtle body (in association with those souls): (4) Time, about which there is difference of opinion, can never have been devoid of (created) worlds; because it possesses the character of being time, (even) like the present time.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+कोई भी ऐसा समय नहीं होता जब कि सृष्टि न रहे, काल का कभी उच्छेद नहीं होता, सदा एकसा काल का चक्र चलता रहता है। इत्यादि
+</details>
+</details>
+
 ---
 
 ### ईश्वर-शरीरेऽनुपपत्तयः
@@ -2769,6 +3870,8 @@ This admits of various expressions in technical form.
 अपि च –  
 किम् ईश्वरस् सशरीरो ऽशरीरो वा कार्यं करोति।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -2785,12 +3888,20 @@ Consider the following point also. Does the Lord produce his effects, with his b
 मुखान्तरेण दूषयति अपि चेत्यादिना । दूषणं वक्तुं विकल्पयति किमिति ।
 </details>
 
+<details><summary>Ranga-Varadau</summary>
+
+And again, does the Lord perform work with a body, or (does He do so) without a body? Surely, (He does) not (do so) without a body; because it is not possible for him who has no body to be an agent.
+</details>
+</details>
+
 ---
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न तावद् अ-शरीरः अशरीरस्य कर्तृत्वानुपलब्धेः।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -2807,6 +3918,12 @@ Not the latter; for we do not observe causal agency on the part of any bodiless 
 धी-स्थं चरम-शिरो दूषयति न तावद् इति ।
 </details>
 
+<details><summary>ललित-कृष्णः</summary>
+
+और भी तर्क किये जाते है कि यदि ईश्वर जगत बनाता है तो क्या शरीर धारण करता है अथवा नहीं ?
+</details>
+</details>
+
 ---
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2816,6 +3933,8 @@ Not the latter; for we do not observe causal agency on the part of any bodiless 
 मनसो नित्यत्वे ऽप्य्  
 अ-शरीरेषु मुक्तेषु तत्-कार्यादर्शनात्।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -2832,6 +3951,17 @@ even the activities of the internal organ are found only in beings having a body
 अशरीरस्य मनसा कर्तृत्वं स्याद् इति प्राग्-उक्तं दूषयति मानसानीति । कुत इत्य् अत्राह मनस इति । अपि-शब्देन स्वपक्षे नित्यत्वानभ्युपगमः सूचितः ।
 </details>
 
+<details><summary>Ranga-Varadau</summary>
+
+Even mental actions are possible for him alone who has a body; because, although the mind is eternal, the released souls are not known to be characterised by those (mental) actions.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+विना शरीर वाला होकर तो वह सृष्टि कर नहीं सकता, बिना शरीर वाले का कोई निर्माण कार्य देखा नहीं जाता।
+</details>
+</details>
+
 ---
 
 #### स-शरीरेश्वर-कर्तृता?
@@ -2839,6 +3969,8 @@ even the activities of the internal organ are found only in beings having a body
 
 नापि स-शरीरः +++(जगत्-कर्ता)+++, विकल्पासहत्वात्।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -2855,12 +3987,20 @@ Nor again is the former alternative admissible; for in that case the Lord's body
 सशरीरत्व-पक्षं दूषयति नापीति ।
 </details>
 
+<details><summary>Ranga-Varadau</summary>
+
+Nor indeed (does He perform actions) while possessing a body; because it (viz. the embodied condition of the Lord) does not admit any of the possible alternative views (in regard to it). Is that body (of the Lord) eternal or noneternal?
+</details>
+</details>
+
 ---
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तच्-छरीरं किं नित्यम्? उतानित्यम्?।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -2877,6 +4017,17 @@ The former alternative would imply that something made up of parts is eternal;
 विकल्पासहत्वं विवरितुं विकल्पयति तद् इति ।
 </details>
 
+<details><summary>Ranga-Varadau</summary>
+
+Surely, it is not eternal; for, if that (body) which is made up of constituent parts be eternal, there would be nothing wrong in the world also being eternal; and consequently, there would be no proving of the Lord.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+मानस कार्य भी शरीर धारी के ही होते है, मन के नित्य होते हुए भी, मुक्त पुरुषों में मानस कार्य का अभाव होता है।
+</details>
+</details>
+
 ---
 
 ##### न काय-नित्यता
@@ -2886,6 +4037,8 @@ The former alternative would imply that something made up of parts is eternal;
 सावयवस्य तस्य नित्यत्वे  
 जगतो ऽपि नित्यत्वाविरोधाद् ईश्वरासिद्धेः।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -2902,6 +4055,12 @@ and if we once admit this we may as well admit that the world itself is eternal,
 प्रथमं दूषयति न तावन् नित्यमिति । जगतः - भूभूधरादेः ।
 </details>
 
+<details><summary>ललित-कृष्णः</summary>
+
+ईश्वर शरीर धारण कर, सृष्टि करता है, यह भी थोथा तर्क है। यदि ईश्वर का शरीर है तो वह नित्य है या अनित्य ?
+</details>
+</details>
+
 ---
 ##### न कायानित्यता
 
@@ -2910,6 +4069,8 @@ and if we once admit this we may as well admit that the world itself is eternal,
 नाप्य् अनित्यम् +++(ईश्वर-शरीरम्)+++,  
 तद्-व्यतिरिक्तस्य तच्-छरीर-हेतोस् तदानीम् अभावात्।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -2926,6 +4087,12 @@ And the latter alternative is inadmissible because in that case there would be n
 द्वितीयं दूषयति नाप्य् अनित्यमिति । हेतुम् आह तद्-व्यतिरिक्तस्य [[अत्यर्थः|इत्यर्थः]]।
 </details>
 
+<details><summary>ललित-कृष्णः</summary>
+
+नित्य तो हो नहीं सकता, उसकी नित्य साकारता स्वीकारने से साकार जगत को भी नित्य मानना पड़ेगा और फिर नित्य जगत के उत्पादन में ईश्वर की उपयोगिता ही क्या रहेगी ? ईश्वर का शरीर अनित्य भी नहीं हो सकता क्योंकि ईश्वर के शरीर के निर्माता का कोई वर्णन नहीं मिलता।
+</details>
+</details>
+
 ---
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2934,6 +4101,8 @@ And the latter alternative is inadmissible because in that case there would be n
 
 इति चेन् न, अशरीरस्य तद्-अयोगात्।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -2950,12 +4119,20 @@ Nor could the Lord himself be assumed as the cause of the body, since a bodiless
 दूषण-परिहाराय परोक्तं शङ्कते स्वयमेवेति । स्वयम्-शब्दः ईश्वर-परः । परिहरति नेति । तद्-अयोगात् - हेतुत्वायोगात् ।
 </details>
 
+<details><summary>Ranga-Varadau</summary>
+
+Nor also is that (body) non-eternal; because that which is different from it and forms (in its own turn) the cause of that body can not then be existent. If it be said that He, (the Lord) is alone the cause (of His own body), it is replied that it cannot be so; because it is impossible for him who has no body to be the cause of that (viz. his own body). If it be said that, (at the time of creation), He acquires a body by taking unto Himself some body other than His own, it is replied that it cannot be so; because this will lead to the fallacy of regressus in infinitum. Is He full of activity or is He devoid of all activity? He is not full of activity, because He has no body at all.
+</details>
+</details>
+
 ---
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 "अन्येन शरीरेण सशरीर" इति चेन् न, अनवस्थानात्॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -2972,6 +4149,12 @@ Nor could it be maintained that the Lord can be assumed to be 'embodied' by mean
 पुनः शङ्कते अन्येनेति । अनवस्थया दूषयति नेति । प्रामाणिक-परम्परा न दोष इति चेत् - शरीरित्व-प्रयुक्त-कर्म-वश्यत्वं स्याद् इति भावः । कर्म-वश्यत्व-प्रसङ्गस्य प्राग्-उक्तत्वाद् इहाप्य् अनवस्था-दूषणस्य कर्म-वश्यत्व-प्रसङ्ग-पर्यन्तत्वम् अभिप्रेतम् इत्य् अवगम्यते ।
 </details>
 
+<details><summary>ललित-कृष्णः</summary>
+
+वह स्वयं तो अपने शरीर का निर्माता हो नहीं सकता, कोई भी अशरीरी, शरीर का निर्माता नहीं हुआ करता। अपने अन्य शरीर से वह शरीर निर्माण करता है, ऐसा मानने से अनेक अन्य निर्माता शरीरों की कल्पना करनी पड़ेगी, अतः अनवस्था उपस्थित होगी।
+</details>
+</details>
+
 ---
 
 #### अशरीरेश्वर-व्यापारः?
@@ -2980,6 +4163,8 @@ Nor could it be maintained that the Lord can be assumed to be 'embodied' by mean
 
 स किं सव्यापारो निर्व्यापारो वा?।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -2996,12 +4181,20 @@ Should we, moreover, represent to ourselves the Lord (when productive) as engage
 मुखान्तरेण विकल्प्य दूषयति स किमिति ।
 </details>
 
+<details><summary>ललित-कृष्णः</summary>
+
+वह ईश्वर सचेष्ट है अथवा निश्चेष्ट ?
+</details>
+</details>
+
 ---
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अ-शरीरत्वाद् एव न सव्यापारः।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -3017,6 +4210,7 @@ The former is inadmissible, because he is without a body.
 
 अशरीरस्य निर्व्यापारत्वे निर्व्यापारस्य कार्याकारणे च दृष्टान्तो मुक्तात्मा । व्यापारश् च प्रयत्नः विवक्षितः । इच्छा-विशेषस्य हेतुत्वे हि गुण-वश्यता-प्रसङ्गः पूर्वम् उक्तः ।
 </details>
+</details>
 
 ---
 
@@ -3024,6 +4218,8 @@ The former is inadmissible, because he is without a body.
 
 नापि निर्व्यापारः कार्यं करोति, मुक्तात्मवत्।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -3033,6 +4229,12 @@ And the latter alternative is excluded because a being not making an effort does
 <details><summary>मूलम्</summary>
 
 नापि निर्व्यापारः कार्यं करोति, मुक्तात्मवत्।
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+( यह भी विचारणीय है ) वह शरीरी नहीं है, इसलिए सचेष्ट नहीं कह सकते।
+</details>
 </details>
 
 
@@ -3047,6 +4249,8 @@ And the latter alternative is excluded because a being not making an effort does
 पक्षस्याप्रसिद्ध-विशेषणत्वम्,  
 दृष्टान्तस्य च साध्य-हीनता ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -3063,6 +4267,17 @@ And if it be said that the effect, i.e. the world, has for its causal agent one 
 इच्छा-मात्रम् एव व्यापार इत्य् अत्राह कार्यं जगद् इति । मात्र-शब्देन सत्त्वादि-गुणान्वय-तन्-मूल-कर्म-सम्बन्ध-व्यावृत्तिः । ननु कर्म-वश्यत्वादिकं न कर्तुः प्रसञ्जनीयम्, अव्यापकत्वात् । न हि त्वत्-पक्षेण वा अस्मत्-पक्षेण वा व्याप्तिः, ईश्वरे त्वया मयापि तद्-अनभ्युपगमात् ॥ नैवम् ; आगमात् [[ॠते|ऋते]] ऽप्य् ईश्वरः सिद्ध्यतीति वदन्तं प्रति आगमम् असन्तं कृत्वा अस्माद्-आदिभिर् उच्यमानत्वात् । यद् ईश्वर-प्रतिपादकागम-बलात् मद्-उक्त-व्याप्ति-भङ्गेन ईश्वरानुमानं स्थाप्यते, तदानीम् अनुमानस्य आगमानपेक्ष-प्रामाण्यासिद्धिरित्य् अप्राप्त-ग्राहित्वम् आगमस्य सिद्ध्येत् । यद्वा अलौकिक-प्रमाणैक-वेद्यत्वाभावे सति कर्तृत्वस्य कर्म-वश्यत्वादि-व्याप्यत्वात् । शास्त्र-योगि-मुक्तेश्वर-प्रत्यक्षाणि अलौकिक-शब्द्-उक्तानीति ।
 </details>
 
+<details><summary>Ranga-Varadau</summary>
+
+Neither does He who is, like a released soul, devoid of all activity, perform any work. If it be maintained that the world which is a produced thing has for its (producing) agent one whose activity is only to desire, then the subject of the discussion (viz. the creating agent) will have to possess attributes generally unknown (to be possessed by such as he); and the given example will be defective in illustrating the thing to be proved.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+निश्चेष्ट भी नहीं कह सकते, क्योंकि वह मुक्तात्माओं की तरह कार्य करता है। इच्छामात्र चेष्टा कर्तृक, जागतिक कार्य मानने से, पक्ष की अप्रसिद्ध विशेषता होती है ( अर्थात् जगत के लिए कोई भी ऐसा विशेषरण नहीं मिलता, जिसमें यह कहा गया हो कि वह इच्छात्मक है ) ऐसा मानने से दृष्टान्त भी साध्य नहीं होता ( अर्थात् सृष्टि के सम्बन्ध में जो कुम्हार का दृष्टान्त दिया जाता है, वह भी विपरीत सिद्ध होगा, क्योंकि इच्छामात्र से कुम्हार का कार्य होते नहीं देखा जाता ) इस प्रकार प्रत्यक्ष के अनुसार ईश्वर सम्बन्धी अनुमान असिद्ध हो जाता है।
+</details>
+</details>
+
 ---
 
 ### उपसंहारः
@@ -3073,6 +4288,8 @@ And if it be said that the effect, i.e. the world, has for its causal agent one 
 दर्शनानुगुण्य-पराहतम् इति  
 शास्त्रैक-प्रमाणकः परब्रह्म-भूतस् सर्वेश्वरः पुरुषोत्तमः॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -3087,6 +4304,17 @@ Thus the inference of a creative Lord which claims to be in agreement with obser
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 अनुमान-दूषणम् उपसंहरति अत इति । परस्य ब्रह्मणः ईश्वरानतिरिक्तत्व-ज्ञापनार्थः सर्वेश्वर-शब्दः । अनेन "तम् ईश्वराणां परमं महेश्वरम्" इति श्रुतिः स्मारिता भवति । देवता-विशेष-निर्णयार्थं "महान् प्रभुर् वै पुरुषः सत्त्वस्य एष प्रवर्तकः" इति श्रुति-स्मारणार्थः पुरुषोत्तम-शब्दः ।
+</details>
+
+<details><summary>Ranga-Varadau</summary>
+
+Therefore, the process of logically inferring the Lord, in accordance with what we perceive, is itself stultified by having to accord with what we actually see. Consequently, the Highest Person who is the Lord of all, and is the Highest Brahman, is proved only by the sastras.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इससे मानना होगा कि परबह्म रूप सर्वेश्वर पुरुषोत्तम, एकमात्र शास्त्र प्रमाण से ही परिज्ञान हैं।
+</details>
 </details>
 
 ---
@@ -3104,6 +4332,8 @@ Thus the inference of a creative Lord which claims to be in agreement with obser
 न प्रमाणान्तरावसित-वस्तु-साधर्म्य- -प्रयुक्त-दोष-गन्ध-प्रसङ्गः ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Thibaut</summary>
 
 What Scripture tells us of is a being which comprehends within itself infinite, altogether unsurpassable excellences such as omnipotence and so on, is antagonistic to all evil, and totally different in character from whatever is cognised by the other means of knowledge: that to such a being there should attach even the slightest imperfection due to its similarity in nature to the things known by the ordinary means of knowledge, is thus altogether excluded.--
@@ -3117,6 +4347,17 @@ What Scripture tells us of is a being which comprehends within itself infinite, 
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 उक्त-दोषास् तदानीम् अपि प्राप्नुयुर् इत्य् अत्राह शास्त्रं त्व् इति । सर्व-विजातीयत्वं दर्शयति सार्वज्ञ्येति । सार्वज्ञ्य-सत्य-सङ्कल्पत्वादि-मिश्र-शब्दो ब्रह्म-विशेषणं गुण-विशेषणं वा ; तद्-वति रूपत्वाद् अन्येषां गुणानाम् । [[एकैमनवधिकातिशया|एकैकानवधिकातिशया]] गुणा अपरिमिताः - निःसंख्याता इत्य् अर्थः ॥
+</details>
+
+<details><summary>Ranga-Varadau</summary>
+
+And the sastras declare Him to be entirely distinct from all the things which are cognised by all the other means of proof, to be an ocean of such unsurpassingly great and noble qualities as are made up of omniscience, the quality of willing the truth, and numerous other similar qualities, and to be possessed of a nature which is in itself hostile to all that is evil; and hence there cannot result, (in relation to Him), even a tittle of that defect which is due to any similarity with those things that are established to be existent with the help of the other means of proof.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+शास्त्र - अन्यान्य प्रमारणों से सिद्ध होनी वाली समस्त वस्तुओं से विलक्षरण; सर्वज्ञता, सत्यसंकल्पता आदि से युक्त, सीमा और तारतम्य रहित, अत्यन्त अपरिमित, उदार मुणों के सागर हीन और निकृष्ट गुणों से रहित, उसी ईश्वर का वर्णन करते है इसलिए अन्य प्रमाणों से निर्णीत अन्य वस्तुओं से, ईश्वर से समता की बात कही नहीं जा सकती।
+</details>
 </details>
 
 ---
@@ -3140,6 +4381,8 @@ What Scripture tells us of is a being which comprehends within itself infinite, 
 इत्य्-अत्र प्रतिपादयिष्यते ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The Pūrvapakshin had remarked that the oneness of the instrumental and the material cause is neither matter of observation nor capable of proof, and that the same holds good with regard to the theory that certain non-composite substances such as ether are created things; that these points also are in no way contrary to reason, we shall show later on under Sū. I, 4, 23, and Sū. II, 3, 1.
@@ -3148,6 +4391,17 @@ The Pūrvapakshin had remarked that the oneness of the instrumental and the mate
 <details><summary>मूलम्</summary>
 
 यत्तु निमित्तोपादानयोरैक्यम् आकाशादेर्निरवयव-द्रव्यस्य कार्यत्वं चानुपलब्धम् अशक्यप्रतिपादनमित्युक्तम्, तदप्यविरुद्धमिति प्रकृतिश्च प्रतिज्ञादृष्टान्तानुपरोधात् (ब्र.सू.१.४.२३), न वियदश्रुतेः (ब्र.सू.२.३.१) इत्यत्र प्रतिपादयिष्यते ॥
+</details>
+
+<details><summary>Ranga-Varadau</summary>
+
+It has been stated already-by the purvapakshinthat the identity of the material and the instrumental causes (of produced things) is not actually perceived, and that the character of being produced effects cannot be established in relation to spatial ether and such other things as are not made up of (various) constituent parts. Even this is not opposed to reason; and it will be proved so under the aphorisms-" (The Brahman is) also the material cause of the world, because (His being so) does not disagree with the example given to illustrate the proposition." [Ved. Sit. I. 4. 23.]; and-"The spatial ether is not (a produced thing) on account of the absence of scriptural statements to that effect." [Ved. Sut. II. 3. 1.].
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+और जो यह कहा कि एक ही वस्तु की निमित्त और उपादान कारणता तथा निराकार आकाश आदि की उत्पति कहीं देखी नहीं जाती न शक्य ही है। यह आपका कथन ठीक है, पर यह हमारे सिद्धान्त से विरुद्ध नहीं होता।
+</details>
 </details>
 
 
@@ -3167,6 +4421,8 @@ The Pūrvapakshin had remarked that the oneness of the instrumental and the mate
 उक्त-लक्षणं ब्रह्म प्रतिपादयतीति सिद्धम्॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The conclusion meanwhile is that, since Brahman does not fall within the sphere of the other means of knowledge, and is the topic of Scripture only, the text 'from whence these creatures,' &c., _does_ give authoritative information as to a Brahman possessing the characteristic qualities so often enumerated. Here terminates the adhikaraṇa of 'Scripture being the source.'
@@ -3175,5 +4431,16 @@ The conclusion meanwhile is that, since Brahman does not fall within the sphere 
 <details><summary>मूलम्</summary>
 
 अतः प्रमाणान्तरागोचरत्वेन शास्त्रैकविषयत्वात् यतो वा इमानि भूतानि (तै.भृगु.१) इति वाक्यमुक्तलक्षणं ब्रह्म प्रतिपादयतीति सिद्धम्॥
+</details>
+
+<details><summary>Ranga-Varadau</summary>
+
+Therefore, it is a demonstrated conclusion that the scriptural passage, which begins with "From whom all these beings (are born)"—[Taitt. Up. III. 1. 1.], proves the Brahmar to be possessed of the above-mentioned characteristics; for the reason that He is not cognisable by any other means of proof, and is, in consequence, to be dealt with solely by the sastras.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इसकी अविरुद्धता का हम “प्रकृतिश्च प्रतिज्ञा दृष्टान्तानुपरोधात् " न वियदश्रुतेः " सूत्रों में सुष्ठु प्रतिपादन करेंगे। अन्य प्रमाणों से अगम्य वह ईश्वर, एकमात्र शास्त्र का ही विषय है" "यतो वा इमानि" इत्यादि वाक्य, उक्त लक्षणों वाले ब्रह्म के ही प्रतिपादक सिद्ध होते हैं।
+</details>
 </details>
 

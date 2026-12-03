@@ -7,15 +7,22 @@ title = "१ आश्रयानुपपत्तिः"
 तद् अयुक्तम्।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Now this theory of Nescience is altogether untenable. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 तद् अयुक्तम्।  
+</details>
+
+<details><summary>Ranga-Varadau</summary>
+
+This (view) is improper.
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -23,11 +30,12 @@ Now this theory of Nescience is altogether untenable.
 सा हि किम् आश्रित्य भ्रमं जनयति? 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Thibaut</summary>
 
 In the first place we ask, 'What is the substrate of this Nescience which gives rise to the great error of plurality of existence?' 
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -36,11 +44,23 @@ In the first place we ask, 'What is the substrate of this Nescience which gives 
 
 <details><summary>श्रुत-प्रकाशिका</summary>
 
-आश्रयानुपपत्ति-तिरोधानानुपपत्ति-स्वरूपानुपपत्ति-अनिर्वचनीयत्वानुपपत्ति-प्रमाणानुपपत्ति-निवृत्त्यनुपपत्तिभिर्दूययिष्यन् प्रथममाश्रयानुपपत्तिमाह - सा हीति ।
+आश्रयानुपपत्ति-तिरोधानानुपपत्ति-स्वरूपानुपपत्त्य्-अनिर्वचनीयत्वानुपपत्ति-प्रमाणानुपपत्ति-निवृत्त्य्-अनुपपत्तिभिर् दूषयिष्यन्  
+प्रथमम् आश्रयानुपपत्तिम् आह - **सा हीति** ।
 
-किमाश्रित्य ।
+**किम् आश्रित्य** ।
 
-न किञ्चिदपीत्यर्थः ।
+न किञ्चिद् अपीत्य् अर्थः ।
+</details>
+
+<details><summary>Ranga-Varadau</summary>
+
+Indeed, residing in what, does it (viz. avidya) produce illusion?
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+( प्रतिवाद ) वह अविद्या किसके आश्रय से भ्रमोत्पादन करती है?
+</details>
 </details>
 
 ## न जीवः
@@ -60,11 +80,12 @@ In the first place we ask, 'What is the substrate of this Nescience which gives 
 </details>
 
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Thibaut</summary>
 
 You cannot reply 'the individual soul'; for the individual soul itself exists in so far only as it is fictitiously imagined through Nescience.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -73,11 +94,23 @@ You cannot reply 'the individual soul'; for the individual soul itself exists in
 
 <details><summary>श्रुत-प्रकाशिका</summary>
 
-किं जीवमाश्रित्य, उत ब्रह्म इति विकल्पाभिप्रायेणाह - न तावदिति ।
+किं जीवम् आश्रित्य, उत ब्रह्म इति विकल्पाभिप्रायेणाह - **न तावद् इति** ।
 
-जीवे सिद्धे अविद्यासिद्धिः, अविद्यासिद्धौ जीवसिद्धिरित्यन्योन्याश्रय इत्यर्थः ।
+जीवे सिद्धे ऽविद्या-सिद्धिः,  
+अविद्या-सिद्धौ जीव-सिद्धिर् इत्य् अन्योन्याश्रय इत्य् अर्थः ।
 
-जीवाज्ञानवादनिरासः उत्तरत्र विस्तरेण वक्ष्यत इति अत्र संक्षेपः ।
+जीवाज्ञान-वाद-निरासः उत्तरत्र विस्तरेण वक्ष्यत इति अत्र संक्षेपः ।
+</details>
+
+<details><summary>Ranga-Varadau</summary>
+
+Surely, (it does) not (produce illusion), itself residing in the individual self; because the self-hood (of the individual self) is itself projected by avidya (or ignorance).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जीव के आश्रय से तो कर नहीं सकती, क्योंकि जीव भाव स्वयं ही अविद्या परिकल्पित है।
+</details>
 </details>
 
 ## न ब्रह्म
@@ -88,6 +121,8 @@ You cannot reply 'the individual soul'; for the individual soul itself exists in
 अविद्या-विरोधित्वात्।  
 सा हि ज्ञानबाध्याभिमता॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -102,9 +137,21 @@ Nor can you say 'Brahman'; for Brahman is nothing but self-luminous intelligence
 
 <details><summary>श्रुत-प्रकाशिका</summary>
 
-अथ ब्रह्माश्रयत्वपक्षं दूषयति - नापीति ।
+अथ ब्रह्माश्रयत्व-पक्षं दूषयति - **नापीति** ।
 
-विरोधित्वं कथमित्यत्राह - सा हीति । ब्रह्मविषयाज्ञानस्य तत्प्रकाशबाध्यत्वात् विरोधः ।
+विरोधित्वं कथम् इत्य् अत्राह - **सा हीति** ।  
+ब्रह्म-विषयाज्ञानस्य तत्-प्रकाश-बाध्यत्वाद् विरोधः ।
+</details>
+
+<details><summary>Ranga-Varadau</summary>
+
+Neither (does it produce illusion), itself residing in the Brahman; because He has the essential nature of self-luminous intelligence, and is thus opposed to avidya (or ignorance). Moreover, it is admitted (by you) that it (viz. avidya) is destroyed by knowledge.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+ब्रह्म के आश्रय से भी नहीं कर सकती, क्योंकि वह स्वयं प्रकाश और ज्ञानस्वरूप है, जो कि अविद्या विरोधी रूप है।
+</details>
 </details>
 
 ### नाथमुनि-कारिकाः
@@ -117,13 +164,14 @@ Nor can you say 'Brahman'; for Brahman is nothing but self-luminous intelligence
 </details>
 
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > 'The highest Brahman has knowledge for its essential nature:  
 if Nescience, which is essentially false and to be terminated by knowledge, invests Brahman,  
 who then will be strong enough to put an end to it?'
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -133,13 +181,24 @@ who then will be strong enough to put an end to it?'
 
 <details><summary>श्रुत-प्रकाशिका</summary>
 
-अत्र नाथमुनिभिरुक्तान् श्लोकानाह - ज्ञानरूपमिति । स्वप्रकाशत्वं विवक्षितम् ।
+अत्र नाथ-मुनिभिर् उक्तान् श्लोकान् आह - **ज्ञान-रूपम्** इति ।  
+स्व-प्रकाशत्वं विवक्षितम् ।
 
-ज्ञाननिवर्त्यत्वे हेतुमाह - मृषात्मकमिति ।
+ज्ञान-निवर्त्यत्वे हेतुम् आह - **मृषात्मकम्** इति ।
 
-न हि स्वरूपज्ञानमज्ञानविरोधि, अपि तु प्रमाणज्ञानमेवेति पक्षमनूद्य दूषयति - ज्ञानमिति ।
+न हि स्वरूप-ज्ञानम् अज्ञान-विरोधि, अपि तु प्रमाण-ज्ञानम् एवेति पक्षम् अनूद्य दूषयति - **ज्ञानम्** इति ।
 </details>
 
+<details><summary>Ranga-Varadau</summary>
+
+"If ignorance, which has the nature of unreality and is removable by knowledge, may veil the Highest Brahman who has the nature of intelligence, then who is there that is competent to be its remover?
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+वह तो ज्ञान बाध्या ही मानी गई है।"
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -149,11 +208,12 @@ who then will be strong enough to put an end to it?'
 > तद् अपि ह्य् अनिवर्तकम्॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > 'What puts an end to Nescience is the knowledge that Brahman is pure knowledge!'--'Not so, for that knowledge also is, like Brahman, of the nature of light, and hence has no power to put an end to Nescience.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -163,11 +223,25 @@ who then will be strong enough to put an end to it?'
 
 <details><summary>श्रुत-प्रकाशिका</summary>
 
-ब्रह्मवत् तत्प्रकाशत्वात् स्वरूपानतिरिक्तप्रकाशत्वादित्यर्थः । न हि शुक्लभास्वरद्रव्ये गृहीते, आप्तवाक्यादिभिः शुक्लभास्वरद्रव्यमित्येतावति शतशः प्रतिपन्नेऽपि भ्रमनिवृत्तिः ।
+**ब्रह्मवत् तत्-प्रकाशत्वात्** - स्वरूपानतिरिक्त-प्रकाशत्वाद् इत्य् अर्थः ।  
+न हि शुक्ल-भास्वर-द्रव्ये गृहीते,  
+आप्त-वाक्यादिभिः शुक्ल-भास्वर-द्रव्यम् इत्य् एतावति शतशः प्रतिपन्ने ऽपि भ्रम-निवृत्तिः ।
 
-दूषणान्तरञ्चाह - ज्ञानमिति ।
+दूषणान्तरञ् चाह - **ज्ञानम्** इति ।
 
-ततः किमित्यत्राह - ब्रह्मण इति । एषु श्लोकेषु प्रथमश्लोकस्यार्थः पूर्वं ज्ञानबाध्याभिमतेत्यन्तेन भोष्येणोक्तः ।
+ततः किम् इत्य् अत्राह - **ब्रह्मण** इति ।  
+एषु श्लोकेषु प्रथम-श्लोकस्यार्थः पूर्वं "ज्ञान-बाध्याभिमते"त्य्-अन्तेन भाष्येणोक्तः ।
+</details>
+
+<details><summary>Ranga-Varadau</summary>
+
+If it be said that to know the Brahman to be (pure) intelligence is what (really) removes ignorance, (we say) that it (viz. such knowledge) also cannot, like the Brahman, certainly be the remover of avidya (or ignorance); because, it (viz. that knowledge) makes that same (Brahman) luminous (i.e. intelligible).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+परब्रह्म ज्ञानस्वरूप हैं, मिथ्यात्मक ज्ञान उनसे निवर्त्य है, अज्ञान यदि ज्ञानमय ब्रह्म को ही आवृत कर लेगा तो उसका निवारण करने में कौन समर्थ है?
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -178,6 +252,8 @@ who then will be strong enough to put an end to it?'
 > त्वद्-उक्त्यैव **प्रसज्यते**॥  
 > (श्रीनाथमुनिश्लोकाः)
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -193,6 +269,21 @@ who then will be strong enough to put an end to it?'
 > (श्रीनाथमुनिश्लोकाः)
 </details>
 
+<details><summary>Ranga-Varadau</summary>
+
+If it be possible to have the cognition that the Brahman is (pure) intelligence, there would then result cognisability (to the Brahman); but,according to your own saying, it must be that the Brahman should not possess the (cognisable) character of an experience". 144 If it be said that that knowledge, which is to the effect that the Brahman has the essential nature of intelligence, is the destroyer of that avidya (or ignorance), but not that (other) knowledge (or intelligence) which constitutes the essential nature of the Brahman, we reply that it is not right to hold so; because while both possess in common the power of bringing the true nature of the Brahman to light, it is not possible to make out any differentiating peculiarity (about them) to the effect that one of them is contradictory of avidya (or ignorance), and that the other is not. What is said is this :-Whatever is, by means of that knowledge which is to the effect that the Brahman has the nature of intelligence, made out to be the true nature of the Brahman,-that becomes evident of itself on account of the self-luminous character of the Brahman; and so, in the matter of contradicting avidya (or ignorance), there is no differentiating peculiarity about the knowledge (or intelligence) which constitutes the essential nature (of the Brahman), or about that (other) knowledge whose object is that (essential nature of the Brahman).
+
+Moreover, according to you-the Pūrvapakṣhins, the Brahman whose essential nature consists of experience is incapable of being experienced by any other experience; and so (to you) there can be no knowledge which has that (Brahman) for its object.
+
+> **Note 144:** The above quotation is in all probability from the Nyayatattva of Nathamuni, the grandfather of the famous Yamunacharya known in the Tamil land as Alavandar.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यदि ज्ञान ही ब्रह्म है, और वही अज्ञान का निवर्त्तक है, सो ऐसा ज्ञान भी अज्ञान का निवारक नहीं हो सकता क्योंकि, वह भी ब्रह्म की तरह, उसके प्रकाश से प्रकाशित है।
+</details>
+</details>
+
 ### ज्ञानं निवर्तकं चेद् ब्रह्मापि
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -202,6 +293,8 @@ who then will be strong enough to put an end to it?'
 
 इति चेत् 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -215,7 +308,6 @@ If you maintain that
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 > "ज्ञान-स्वरूपं ब्रह्मे"त्य् अनेन ज्ञानेन  
@@ -227,7 +319,13 @@ If you maintain that
 
 <details><summary>श्रुत-प्रकाशिका</summary>
 
-द्वितीयश्लोकं व्याचष्टे - ज्ञानस्वरूपमिति ।
+द्वितीय-श्लोकं व्याचष्टे - **ज्ञान-स्वरूपम्** इति ।
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यदि कहो कि - ब्रह्म ज्ञान स्वरूप है, ऐसा विशेष ज्ञान होने मात्र से अज्ञान नष्ट हो जायगा, सो ऐसा मानने से ब्रह्म प्रमेय हो जायगा तथा तुम्हारे ही कथन से तुम्हारी अभिमत ब्रह्म की अनुभूतिता बाधित हो जायगी।"
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -238,11 +336,12 @@ If you maintain that
 अन्यतरस्य नेति विशेषानवगमात्।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Thibaut</summary>
 
 we demur; for as both these kinds of knowledge are of the same nature, viz. the nature of light, which is just that which constitutes Brahman's nature, there is no reason for making a distinction and saying that one knowledge is contradictory of Nescience, and the other is not. 
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -254,9 +353,15 @@ we demur; for as both these kinds of knowledge are of the same nature, viz. the 
 
 <details><summary>श्रुत-प्रकाशिका</summary>
 
-ब्रह्मस्वरूपप्रकाशत्वे सति - स्वरूपविषयज्ञानत्वे सतीत्यर्थः ।
+**ब्रह्म-स्वरूप-प्रकाशत्वे सति** - स्वरूप-विषय-ज्ञानत्वे सतीत्य् अर्थः ।
 
-विशेषानवगमात्- विषयवैषम्याभावादित्यर्थः ।
+**विशेषानवगमात्** - विषय-वैषम्याभावाद् इत्य् अर्थः ।
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यदि कहो कि - ब्रह्म ज्ञान स्वरूप है, ऐसा ज्ञान ही उस अविद्या का बाधक है, ब्रह्म का स्वरूपगत ज्ञान अविद्या निवर्त्तक नहीं है, सो ऐसा कहना भी उपयुक्त न होगा क्योंकि दोनों ही प्रकार के ज्ञान ब्रह्म के स्वरूप से प्रकाशित होने के कारण प्रकाश स्वरूप हैं, इसलिए उनमें एक अविद्या का विरोधी हो और दूसरा अविरोधी, यह कैसे संभव है।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -267,6 +372,8 @@ we demur; for as both these kinds of knowledge are of the same nature, viz. the 
 स ब्रह्मणः स्वयं-प्रकाशत्वेन  
 स्वयम् एव प्रकाशते  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -282,11 +389,18 @@ Or, to put it otherwise – that essential nature of Brahman which is apprehende
 स्वयम् एव प्रकाशत  
 </details>
 
+<details><summary>ललित-कृष्णः</summary>
+
+कथन यह है कि - " ज्ञान स्वरूप ब्रह्म" ऐसे ज्ञान से ब्रह्म स्वभाव की जो प्रतीति होती है, वह ब्रह्म के स्वयं प्रकाश होने से स्वतः ही प्रकाशित होता है, उसका माहात्म्यज्ञान ही अविद्या का निवारक हो, यह कोई आवश्यक बात नहीं है।
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इत्य् अविद्या-विरोधित्वे न कश्चिद् विशेषस् स्वरूप-तद्-विषय-ज्ञानयोर् इति।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -300,17 +414,40 @@ and hence we have no right to make a distinction between that knowledge which co
 
 <details><summary>श्रुत-प्रकाशिका</summary>
 
-कथं विशेषानवगमः; प्रमाणजन्यत्वं विशेषोऽस्तीति चेत्- किं तेन ? विषयवैषम्यं हि न विद्यते । किं स्वरूपभूतज्ञानान्निवर्तकज्ञानस्य विषयवैषम्यम् ? अस्ति वा । न वा । अस्ति चेत् सविशेषत्वम् । नो चेत् स्वरूपमेव निवर्तकं स्यात् । प्रमाणजन्यज्ञानमनिवर्तकं वा स्यात्, पुरोऽवस्थितभास्वरवस्तुविषयज्ञानवत् ।
+कथं विशेषानवगमः; प्रमाण-जन्यत्वं विशेषो ऽस्तीति चेत् -  
+किं तेन ? विषय-वैषम्यं हि न विद्यते ।  
+किं स्वरूप-भूत-ज्ञानान् निवर्तक-ज्ञानस्य विषय-वैषम्यम् ? अस्ति वा । न वा ।  
+अस्ति चेत् स-विशेषत्वम् ।  
+नो चेत् स्वरूपम् एव निवर्तकं स्यात् ।  
+प्रमाण-जन्य-ज्ञानम् अनिवर्तकं वा स्यात्, पुरो ऽवस्थित-भास्वर-वस्तु-विषय-ज्ञानवत् ।
 
-प्रमाणजन्यज्ञानत्वं न निवर्तकत्वे प्रयोजकम्; इदं शुक्लभास्वरद्रव्यमिति वाक्यजन्यस्य ज्ञानस्य निवर्तकत्वाभावात् । तस्मात् भ्रमसहकारादतिरिक्ताकारविषयत्वं निवर्तकत्वे प्रयोजकम् ॥
+प्रमाण-जन्य-ज्ञानत्वं न निवर्तकत्वे प्रयोजकम्;  
+"इदं शुक्ल-भास्वर-द्रव्यम्" इति वाक्य-जन्यस्य ज्ञानस्य निवर्तकत्वाभावात् ।  
+तस्माद् भ्रम-सहकाराद् अतिरिक्ताकार-विषयत्वं निवर्तकत्वे प्रयोजकम् ॥
 
-ननु विषयवैषम्याभावेऽपि कस्यचित् ज्ञानस्य भ्रमाविरोधित्वं कस्यचिद्भ्रमविरोधित्वं च दृष्टमभिज्ञाप्रत्यभिज्ञयोः। अयमेको देवदत्त इत्यभिज्ञाया एकविषयत्वेऽपि, पूवर्दृष्टादयमन्य इति पुरुषद्वित्वभ्रमो दृष्टः; प्रत्यभिज्ञायास्तु सोऽयमेको देवदत्त इति देवदत्तैक्यविषयत्वेऽपि द्वित्वविरोधित्वं दृष्टम् इति विषयवैषम्याभावेऽपि प्रमाणज्ञानस्य भ्रमनिर्वतकत्वं युक्तमिति शङ्कायामाह - एतदुक्तमिति ।
+ननु विषय-वैषम्याभावे ऽपि कस्यचिद् ज्ञानस्य भ्रमाविरोधित्वं कस्यचिद् भ्रम-विरोधित्वं च दृष्टम् अभिज्ञा-प्रत्यभिज्ञयोः ।  
+"अयम् एको देव-दत्तः" इत्य् अभिज्ञाया एक-विषयत्वे ऽपि,  
+"पूर्व-दृष्टाद् अयम् अन्य" इति पुरुष-द्वित्व-भ्रमो दृष्टः;  
+प्रत्यभिज्ञायास् तु "सो ऽयम् एको देव-दत्तः" इति देवदत्तैक्य-विषयत्वे ऽपि द्वित्व-विरोधित्वं दृष्टम्  
+इति विषय-वैषम्याभावे ऽपि प्रमाण-ज्ञानस्य भ्रम-निवर्तकत्वं युक्तम् इति शङ्कायाम् आह - **एतद् उक्तम्** इति ।
 
-सत्यत्वज्ञानत्वादिस्वभावोऽस्तीति चेत् स च स्वरूपानतिरिक्त इति दर्शयितुं स्वभावशब्दः । अनेनाभिज्ञाप्रत्यभिज्ञयोरपि विषयवैषम्यमुक्तं भवति । अभिज्ञायामेकस्य धर्मिणि एकदेशकालसंबन्धित्वं प्रतिपन्नम्, न तु कालद्वयदेशद्वयसंबन्धित्वम् । तत्तु प्रत्यभिज्ञायां प्रतिपन्नम् । एकदेशकालसंबन्धित्वप्रतीतिर्न द्वित्वविरोधिनी । एकस्य धर्मिणः कालद्वयदेशद्वयसंबन्धित्वं ह्यैक्यम् ।
+सत्यत्व-ज्ञानत्वादि-स्वभावो ऽस्तीति चेत्  
+स च स्वरूपानतिरिक्त इति दर्शयितुं स्वभाव-शब्दः ।  
+अनेनाभिज्ञा-प्रत्यभिज्ञयोर् अपि विषय-वैषम्यम् उक्तं भवति ।  
+अभिज्ञायाम् एकस्य धर्मिणि एक-देश-काल-सम्बन्धि-त्वं प्रतिपन्नम्, न तु काल-द्वय-देश-द्वय-सम्बन्धि-त्वम् ।  
+तत् तु प्रत्यभिज्ञायां प्रतिपन्नम् ।  
+एक-देश-काल-सम्बन्धि-त्व-प्रतीतिर् न द्वित्व-विरोधिनी ।  
+एकस्य धर्मिणः काल-द्वय-देश-द्वय-सम्बन्धि-त्वं ह्य् ऐक्यम् ।
 
-तत्तु द्वित्वविरोधीति तत्प्रतिपत्तिर्द्वित्वभ्रमं निवर्तयति ।
+तत् तु द्वित्व-विरोधीति तत्-प्रतिपत्तिर् द्वित्व-भ्रमं निवर्तयति ।
 
-अतस्तत्रापि विषयवैषम्यमस्तीति फलितम् ।
+अतस् तत्रापि विषय-वैषम्यम् अस्तीति फलितम् ।
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+बात दोनो ही एक हैं, स्वरूप ज्ञान और माहात्म्य ज्ञान दोनों ही समान वस्तु हैं।
+</details>
 </details>
 
 ### ब्रह्म-भिन्नानुभवो न
@@ -327,6 +464,8 @@ and hence we have no right to make a distinction between that knowledge which co
 न तद्-विषयं ज्ञानम् अस्ति।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Thibaut</summary>
 
 \-- Moreover (and this explains the third śloka),  
@@ -336,7 +475,6 @@ cannot be the object of another consciousness,
 and hence there is no knowledge which has Brahman for its object. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 किञ्च अनुभव-स्वरूपस्य ब्रह्मणो  
@@ -345,11 +483,19 @@ and hence there is no knowledge which has Brahman for its object.
 
 <details><summary>श्रुत-प्रकाशिका</summary>
 
-अथ तृतीयश्लोकार्थस्य विपर्यये पर्यवसानमाह - किञ्चेति । प्रमाणज्ञानत्वं निवर्तकत्वव्यापकम् । अतोऽधिष्ठानभूतब्रह्मस्वरूपस्य प्रमाणज्ञानत्वाभावान्न भ्रमनिवतर्कत्वम् ।
+अथ तृतीय-श्लोकार्थस्य विपर्यये पर्यवसानम् आह - **किञ्चेति** ।  
+प्रमाण-ज्ञानत्वं निवर्तकत्व-व्यापकम् ।  
+अतो ऽधिष्ठान-भूत-ब्रह्म-स्वरूपस्य प्रमाण-ज्ञानत्वाभावान् न भ्रम-निवर्तकत्वम् ।
 
-अधिष्ठानत्वात् शुक्तयादिवत् ब्रह्मस्वरूपं न भ्रमविरोधीति प्रमाणान्तरज्ञानमपेक्षत इति शङ्कयामाह - शुक्तयादयस्त्विति । अधिष्ठानत्वस्य ज्ञानान्तरविषयत्वं व्यापकम् ।
+अधिष्ठानत्वाच् छुक्त्यादिवद् ब्रह्म-स्वरूपं न भ्रम-विरोधीति प्रमाणान्तर-ज्ञानम् अपेक्षत इति शङ्कायाम् आह - **शुक्त्यादयस् त्व्** इति ।  
+अधिष्ठानत्वस्य ज्ञानान्तर-विषयत्वं व्यापकम् ।
 
-अतो व्यापकनिवृत्त्या अधिष्ठानत्वनिवृत्तिरिति, अधिष्ठानत्वादेव ब्रह्मस्वरूपस्फुरणेऽपि प्रमाणान्तरमपेक्षेत । नैवम् । जडत्वादेव हि शुक्तयादेः स्वरूपस्फुरणेऽपि प्रमाणान्तरापेक्षा, नाधिष्ठानत्वात् । अतोऽधिष्ठानत्वं सोपाधिकम् ।
+अतो व्यापक-निवृत्त्या अधिष्ठानत्व-निवृत्तिर् इति,  
+अधिष्ठानत्वाद् एव ब्रह्म-स्वरूप-स्फुरणे ऽपि प्रमाणान्तरम् अपेक्षेत ।  
+नैवम् ।  
+जडत्वाद् एव हि शुक्त्यादेः स्वरूप-स्फुरणे ऽपि प्रमाणान्तरापेक्षा, नाधिष्ठानत्वात् ।  
+अतो ऽधिष्ठानत्वं सोपाधिकम् ।
+</details>
 </details>
 
 <details><summary>विश्वास-टिप्पनी</summary>
@@ -374,13 +520,14 @@ and hence there is no knowledge which has Brahman for its object.
 नास्या ब्रह्माश्रयत्व-सम्भवः। 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Thibaut</summary>
 
 If, therefore, knowledge is contradictory to non-knowledge (Nescience),  
 Brahman itself must be contradictory to it,  
 and hence cannot be its substrate. 
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -389,7 +536,21 @@ and hence cannot be its substrate.
 
 <details><summary>श्रुत-प्रकाशिका</summary>
 
-अत्र त्वजडत्वात् स्वरूपस्फुरणे प्रमाणान्तरापेक्षा नास्तीति चेत् तर्हि जडत्वादेव भ्रमनिवृत्तौ शुक्तयादेर्ज्ञानान्तरापेक्षा, नाधिष्ठानत्वात् । अतस्तत् सोपाधिकम् । तस्मादजडे तु प्रमाणान्तरापेक्षा भ्रमनिवृत्तौ च न स्यादित्यभिप्रायः ।
+अत्र त्व् अजडत्वात् स्वरूप-स्फुरणे प्रमाणान्तरापेक्षा नास्तीति चेत्  
+तर्हि जडत्वाद् एव भ्रम-निवृत्तौ शुक्त्यादेर् ज्ञानान्तरापेक्षा, नाधिष्ठानत्वात् ।  
+अतस् तत् सोपाधिकम् ।  
+तस्माद् अजडे तु प्रमाणान्तरापेक्षा भ्रम-निवृत्तौ च न स्याद् इत्य् अभिप्रायः ।
+</details>
+
+<details><summary>Ranga-Varadau</summary>
+
+Therefore, if knowledge (or intelligence) is held to be contradictory of avidya, then He (viz. the Brahman) is of his own nature opposed (to that avidya); and thus it is not possible for that (avidya or ignorance) to reside in the Brahman. The mother-of-pearl and other such substances, (on which illusions are superimposed), are themselves incapable of bringing their own reality to light, and are not opposed to the ignorance which relates to themselves; therefore they require some other knowledge for the removal of that (avidya or ignorance). But the Brahman constitutes the reality of Himself, as established by His own self-experience; and so, He is opposed to that ignorance which relates to Himself. For this very reason, it (viz. that ignorance which relates to the Brahman) does not further stand in need of any other means to remove it.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+और तुम्हारे मतानुसार ब्रह्म स्वयं ही अनुभव स्वरूप है, उसके लिए किसी दूसरे अनुभव की अपेक्षा नहीं है, इसलिए तद्विषयक कोई ज्ञान नाम की वस्तु भी नहीं है ज्ञान को यदि स्वभावतः अज्ञान का विरोधी कहा जाय तो वह स्वयं ही विरोधी हो जायगा, फिर भी उस अविद्या की ब्रह्माश्रयता संभव नहीं है।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -399,11 +560,12 @@ and hence cannot be its substrate.
 तन्-निवर्तने च ज्ञानान्तरम् अपेक्षन्ते। 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Shells (mistaken for silver) and the like which by themselves are incapable of throwing light upon their own true nature are not contradictory to non-knowledge of themselves, and depend, for the termination of that non-knowledge, on another knowledge (viz. on the knowledge of an intelligent being); 
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -412,9 +574,18 @@ Shells (mistaken for silver) and the like which by themselves are incapable of t
 
 <details><summary>श्रुत-प्रकाशिका</summary>
 
-शुक्त्यादयस्त्वित्यत्र तुशब्दो ब्रह्मणः शुक्तयादिव्यावृत्तिपरः ।
+**शुक्त्यादयस् त्व्** इत्य् अत्र तु-शब्दो ब्रह्मणः शुक्त्यादि-व्यावृत्ति-परः ।
 
-द्वयी ह्यद्वैतिनां गतिः- ब्रह्मविषयप्रमाणज्ञानं भ्रमनिवर्तकम्, प्रपञ्चमिथ्यात्वविषयज्ञानं भ्रमनिवर्तकमिति च । तत्र प्रथमपक्षो दूषितः ।
+द्वयी ह्य् अद्वैतिनां गतिः -  
+ब्रह्म-विषय-प्रमाण-ज्ञानं भ्रम-निवर्तकम्,  
+प्रपञ्च-मिथ्यात्व-विषय-ज्ञानं भ्रम-निवर्तकम् इति च ।  
+तत्र प्रथम-पक्षो दूषितः ।
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+शुक्ति आदि अपनी वास्तविकता की प्रतीति कराने में स्वयं असमर्थ हैं, अज्ञान स्वरूप शुक्ति आदि को उस अज्ञान की निवृत्ति के लिए किसी अन्य ज्ञान की अपेक्षा होती है।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -424,15 +595,22 @@ Shells (mistaken for silver) and the like which by themselves are incapable of t
 तत एव निवर्तकान्तरं च नापेक्षते॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Brahman, on the other hand, whose essential nature is established by its own consciousness, is contradictorily opposed to non-knowledge of itself, and hence does not depend, for the termination of that non-knowledge, on some other knowledge.--
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 ब्रह्म तु स्वानुभव-सिद्ध-स्वयाथात्म्यम् इति स्वाज्ञान-विरोध्य् एव। तत एव निवर्तकान्तरं च नापेक्षते॥
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+ब्रह्म तो स्वानुभव सिद्ध है, उसे अपने वास्तविक स्वरूप का स्वयमेव ज्ञान है, इसलिए वह स्वयं ही अज्ञान का विरोधी है। तभी उसे किसी अन्य निवर्त्तके ज्ञान की अपेक्षा नहीं है।
+</details>
 </details>
 
 
@@ -453,11 +631,12 @@ Brahman, on the other hand, whose essential nature is established by its own con
 इति। 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Thibaut</summary>
 
 If our opponent should argue that the knowledge of the falsity of whatever is other than Brahman is contradictory to non-knowledge, 
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -466,11 +645,21 @@ If our opponent should argue that the knowledge of the falsity of whatever is ot
 
 <details><summary>श्रुत-प्रकाशिका</summary>
 
-अथ द्वितीयपक्षं दूषयितुं शङ्कते अथोच्येतेति । दूषयति - नेत्यादिना ।
+अथ द्वितीय-पक्षं दूषयितुं शङ्कते - **अथोच्येतेति** ।  
+दूषयति - **नेत्यादिना** ।
 
-इदमिति । ननु कथं प्रपञ्चसत्यत्वमज्ञानमित्युच्यते ? अज्ञानं हि ज्ञानप्रतिबन्धकम् । न हि प्रपञ्चसत्यत्वं कस्यचित् ज्ञानं प्रतिबध्नाति । सत्यम्; आच्छादकाज्ञानमेवम्भूतम् ।
+**इदम्** इति ।  
+ननु कथं प्रपञ्च-सत्यत्वम् अज्ञानम् इत्य् उच्यते ?  
+अज्ञानं हि ज्ञान-प्रतिबन्धकम् ।  
+न हि प्रपञ्च-सत्यत्वं कस्यचिद् ज्ञानं प्रतिबध्नाति ।  
+सत्यम्; आच्छादकाज्ञानम् एवं-भूतम् ।
 </details>
 
+<details><summary>Ranga-Varadau</summary>
+
+However, it may again be said that the knowledge of the unreality of what is other than the Brahman is opposed to this ignorance. But it is not so.
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -479,13 +668,14 @@ If our opponent should argue that the knowledge of the falsity of whatever is ot
 उत प्रपञ्च-सत्यत्व-रूपाज्ञान-विरोधीति विवेचनीयम्। 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Thibaut</summary>
 
 we ask whether this knowledge of the falsity of what is other than Brahman is contradictory  
 to the non-knowledge of the true nature of Brahman,  
 or to that non-knowledge which consists in the view of the reality of the apparent world. 
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -494,7 +684,18 @@ or to that non-knowledge which consists in the view of the reality of the appare
 
 <details><summary>श्रुत-प्रकाशिका</summary>
 
-प्रपञ्चसत्यत्वं तत्प्रतिभासश्च विक्षेपरूपाज्ञानमिति पराभ्युपगमादेवमुक्तम् ।
+प्रपञ्च-सत्यत्वं तत्-प्रतिभासश् च विक्षेप-रूपाज्ञानम् इति पराभ्युपगमाद् एवम् उक्तम् ।
+</details>
+
+<details><summary>Ranga-Varadau</summary>
+
+(Here) it has to be discriminated whether this knowledge of the unreality of what is other than the Brahman is opposed to the ignorance of the real nature of the Brahman, or, whether it is opposed to that (other) ignorance which is to the effect that the world is real. Surely, this (knowledge) is not contradictory of the ignorance which relates to the real nature of the Brahman, because it has not that (real nature of the Brahman) for its object.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस पर यदि यह कहो कि ब्रह्म के अतिरिक्त पदार्थ के मिथ्यात्व का ज्ञान ही अज्ञान का विरोधी है, सो बात भी ठीक नहीं है - जिसे तुम अन्य पदार्थ के मिथ्यात्व का ज्ञान बतला रहे हो, क्य वह ब्रह्म से यथार्थ ज्ञान का विरोधी है? अथवा जगत सत्यता रूप अज्ञान का विरोधी है? इस विषय पर विवेचन करना होगा। ब्रह्म के यथार्थ ज्ञान का विरोधी तो हो नहीं सकता, क्योंकि-अज्ञान का ब्रह्मविषयक होना संभव नहीं है।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -502,6 +703,8 @@ or to that non-knowledge which consists in the view of the reality of the appare
 न तावद् ब्रह्म-याथात्म्याज्ञान-विरोधि,  
 अ-तद्-विषयत्वात्। 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -511,7 +714,6 @@ because the cognition of the falsity of what is other than Brahman has a differe
 and therefore cannot be contradictory to it;
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 न तावद् ब्रह्म-याथात्म्याज्ञान-विरोधि, अ-तद्-विषयत्वात्। 
@@ -519,20 +721,22 @@ and therefore cannot be contradictory to it;
 
 <details><summary>श्रुत-प्रकाशिका</summary>
 
-प्रथमं शिरो दूषयति - अतदिति ।
+प्रथमं शिरो दूषयति - **अतद्** इति ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ज्ञानाज्ञानयोरेक-विषयत्वेन हि विरोधः। 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
 for knowledge and non-knowledge are contradictory in so far only as they refer to one and the same object. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 ज्ञानाज्ञानयोरेक-विषयत्वेन हि विरोधः। 
@@ -540,22 +744,33 @@ for knowledge and non-knowledge are contradictory in so far only as they refer t
 
 <details><summary>श्रुत-प्रकाशिका</summary>
 
-कथमतद्विषयत्वात् ब्रह्मस्वरूपाज्ञानाविरोधित्वमित्यत्राह - ज्ञानाज्ञानयोरिति ।
+कथम् अतद्-विषयत्वाद् ब्रह्म-स्वरूपाज्ञानाविरोधित्वम् इत्य् अत्राह - **ज्ञानाज्ञानयोर्** इति ।
 
-विरोधे हि निवृत्तिरित्यर्थः ।
+विरोधे हि निवृत्तिर् इत्य् अर्थः ।
 </details>
 
+<details><summary>Ranga-Varadau</summary>
+
+Indeed, there arises contradiction only when (both) knowledge and ignorance have one and the same thing for their object.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+ज्ञान और अज्ञान एकविषयक होते भी नहीं।
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्रपञ्च-मिथ्यात्व-ज्ञानं तत्-सत्यत्व-रूपाज्ञानेन विरुध्यते। 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And with regard to the latter alternative we point out that the knowledge of the falsity of the world is contradictory to the non-knowledge which consists in the view of the reality of the world; 
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -564,9 +779,19 @@ And with regard to the latter alternative we point out that the knowledge of the
 
 <details><summary>श्रुत-प्रकाशिका</summary>
 
-द्वितीयं शिरो दूषयति - प्रपञ्चेति ।
+द्वितीयं शिरो दूषयति - **प्रपञ्चेति** ।
 </details>
 
+<details><summary>Ranga-Varadau</summary>
+
+The (true) knowledge that the world is unreal is contra dicted by the ignorance (or false knowledge) that the world is real. By that (knowledge which establishes the unreality of the world), only that ignorance is contradicted which leads to the conclusion that the world is real.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+प्रपंचमय जगत की मिथ्यात्व की प्रतीति, उसकी सत्यस्वरूपा प्रतीति से स्वयं ही विरुद्ध है।
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -574,12 +799,13 @@ And with regard to the latter alternative we point out that the knowledge of the
 ब्रह्म-स्वरूपाज्ञानं तिष्ठत्य् एव। 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Thibaut</summary>
 
 the former knowledge therefore sublates the latter non-knowledge only,  
 while the non-knowledge of the true nature of Brahman is not touched by it.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -588,11 +814,17 @@ while the non-knowledge of the true nature of Brahman is not touched by it.
 
 <details><summary>श्रुत-प्रकाशिका</summary>
 
-प्रपञ्चमिथ्यात्वज्ञानेन ब्रह्मस्वरूपाज्ञाननिवृत्तेः फलितत्वमाशङ्कते ब्रह्मस्वरूपेति ।
+प्रपञ्च-मिथ्यात्व-ज्ञानेन ब्रह्म-स्वरूपाज्ञान-निवृत्तेः फलितत्वम् आशङ्कते - **ब्रह्म-स्वरूपेति** ।
 
-सद्वितीयत्वम्- सद्वितीयत्वज्ञानमित्यर्थः । न हि सत्तया सद्वितीयत्वं ब्रह्मस्वरूपाज्ञानं भवति, अपारमार्थ्यात् ।
+**सद्वितीयत्वम्** - सद्वितीयत्व-ज्ञानम् इत्य् अर्थः ।  
+न हि सत्तया सद्वितीयत्वं ब्रह्म-स्वरूपाज्ञानं भवति, अपारमार्थ्यात् ।
 </details>
 
+<details><summary>ललित-कृष्णः</summary>
+
+इससे प्रपंचमय की सत्यता रूप प्रतीति का बाध हो जाता है, जगत की सत्ता की प्रतीति का बाध ब्रह्म के स्वरूप का बाध है, अद्वैत ब्रह्म में द्वैतभावना ही तो ब्रह्म के स्वरूप से संबंधी अज्ञान है, इस प्रकार जगत की सत्यता की प्रतीति के बाध का तात्पर्य है ब्रह्म जगत के अद्वैत स्वरूप का बाध, ऐसे बाध को स्वीकारने का तात्पर्य है कि ब्रह्म में अज्ञान की स्वीकृति।
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -602,6 +834,8 @@ while the non-knowledge of the true nature of Brahman is not touched by it.
 
 इति चेन्
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -615,7 +849,6 @@ and that
 > while the true nature of Brahman itself is established by its own consciousness.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 ब्रह्म-स्वरूपाज्ञानं नाम तस्य सद्वितीयत्वम् एव। तत् तु तद्-व्यतिरिक्तस्य मिथ्यात्व-ज्ञानेन निवृत्तम्। स्वरूपं तु स्वानुभव-सिद्धम् इति चेन्
@@ -623,7 +856,20 @@ and that
 
 <details><summary>श्रुत-प्रकाशिका</summary>
 
-सद्वितीयत्वविशिष्टब्रह्मगोचराज्ञाने निवृत्ते विशेष्यांशगोचरमपि ज्ञानं निवृत्तमिति स्वरूपसिद्धिः कथमित्यत्राह - स्वरूपं त्विति । दूषयति - नेति ।
+सद्वितीयत्व-विशिष्ट-ब्रह्म-गोचराज्ञाने निवृत्ते  
+विशेष्यांश-गोचरम् अपि ज्ञानं निवृत्तम् इति स्वरूप-सिद्धिः कथम् इत्य् अत्राह - **स्वरूपं त्व्** इति ।  
+दूषयति - **नेति** ।
+</details>
+
+<details><summary>Ranga-Varadau</summary>
+
+Hence the ignorance relating to the essential nature of the Brahman surely continues to persist. It may be said that the ignorance which relates to the essential nature of the Brahman is indeed to the effect that He has a second, and that that (ignorance) is removed, as a matter of fact, by the knowledge of the unreality of what is other than that (Brahman), and that the true nature of the Brahman is made out by selfexperience. But this is not so. If it is established by self-experience that the true nature of the Brahman is to be without a second, then there can arise neither that ignorance which is opposed to that (true nature) and is to the effect that He has a second, nor can there arise any stultification of that (ignorance).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अद्वैत ब्रह्म में जो द्वैतभाव है, वह ब्रह्म से भिन्न किसी वस्तु के मिथ्यात्व मानने से ही निवृत्त हो सकता है, ब्रह्म संबंधी वस्तु के मिथ्यात्व की स्वीकृति तो द्वैतभाव की ही स्वीकृति है।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -633,11 +879,12 @@ and that
 तद्-विरोधि सद्वितीयत्व-रूपाज्ञानं तद्-बाधश् च न स्याताम्। 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But this too we refuse to admit. If non-duality constitutes the true nature of Brahman, and is proved by Brahman's own consciousness, there is room neither for what is contradictory to it, viz. that non-knowledge which consists in the view of duality, nor for the sublation of that non-knowledge.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -646,7 +893,13 @@ But this too we refuse to admit. If non-duality constitutes the true nature of B
 
 <details><summary>श्रुत-प्रकाशिका</summary>
 
-अद्वितीयत्वं किं स्वरूपम्, उत धर्मः इति विकल्पाभिप्रायेण प्रथमं स्वरूपपक्षं दूषयति - नेति ।
+अद्वितीयत्वं किं स्वरूपम्, उत धर्मः इति विकल्पाभिप्रायेण प्रथमं स्वरूप-पक्षं दूषयति - **नेति** ।
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+ब्रह्म का स्वरूप ही केवल स्वानुभव सिद्ध है, ऐसा नहीं कहा जा सकता। ब्रह्म से अभिन्न जगत का स्वरूप भी स्वानुभव सिद्ध है। ऐसा मानने से, ब्रह्म के अद्वैत ज्ञान के विरोधी द्वैतरूपी अज्ञान और उस अज्ञान के बाध का प्रश्न ही नहीं रह जाता।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -656,11 +909,12 @@ But this too we refuse to admit. If non-duality constitutes the true nature of B
 इति चेन् 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > Let then non-duality be taken for an attribute (not the essential nature) of Brahman!
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -669,7 +923,8 @@ But this too we refuse to admit. If non-duality constitutes the true nature of B
 
 <details><summary>श्रुत-प्रकाशिका</summary>
 
-धर्मपक्षे अपसिद्धान्तमाह - अद्वितीयत्वमिति ।
+धर्म-पक्षे ऽपसिद्धान्तम् आह - **अद्वितीयत्वम्** इति ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -677,6 +932,8 @@ But this too we refuse to admit. If non-duality constitutes the true nature of B
 न; अनुभव-स्वरूपस्य ब्रह्मणो  
 ऽनुभाव्य-धर्म-विरहस्य भवतैव प्रतिपादितत्वात्। +++(4)+++ 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -686,10 +943,20 @@ which is pure Consciousness,
 is free from attributes which are objects of Consciousness.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 न; अनुभव-स्वरूपस्य ब्रह्मणो ऽनुभाव्य-धर्म-विरहस्य भवतैव प्रतिपादितत्वात्। 
+</details>
+
+<details><summary>Ranga-Varadau</summary>
+
+If it be said that this secondlessness is an attribute (of His), we say it is not so; because you have yourselves declared that the Brahman is essentially of the nature of (pure) experience, and is thus free from all attributes that are capable of being experienced.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यदि कहें कि -द्वतभाव ब्रह्म का धर्म है, सो कहना तो आपके इस कथन " अनुभव स्वरूप ब्रह्म अनुभाव्य नहीं हो सकता" के सर्वथा विपरीत होगा।
+</details>
 </details>
 
 ### निगमनम्
@@ -698,11 +965,12 @@ is free from attributes which are objects of Consciousness.
 अतो ज्ञान-स्वरूपस्य ब्रह्मणो विरोधाद् एव नाज्ञानाश्रयत्वम्॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Thibaut</summary>
 
 From all this it follows that Brahman, whose essential nature is knowledge, cannot be the substrate of Nescience: the theory, in fact, involves a flat contradiction.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -711,10 +979,19 @@ From all this it follows that Brahman, whose essential nature is knowledge, cann
 
 <details><summary>श्रुत-प्रकाशिका</summary>
 
-आश्रयानुपपत्तिं निगमयति -अत इति ।
+आश्रयानुपपत्तिं निगमयति - **अत** इति ।
 
-विरोधादेवपूर्वोक्तादेवेत्यर्थः । एवमाश्रयानुपपत्तिरुक्ता ॥
+विरोधाद् एव - पूर्वोक्ताद् एवेत्य् अर्थः ।  
+एवम् आश्रयानुपपत्तिर् उक्ता ॥
 </details>
 
+<details><summary>Ranga-Varadau</summary>
 
+Therefore, solely on account of (such) incompatibility, the Brahman, whose essential nature is intelligence cannot be the abode of ignorance (or avidya).
+</details>
 
+<details><summary>ललित-कृष्णः</summary>
+
+इसलिए अज्ञान का विरोधी ब्रह्म कभी अज्ञान का आश्रय नहीं हो सकता।
+</details>
+</details>
