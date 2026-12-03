@@ -40,7 +40,7 @@ The attributive knowledge (dharmabhūtajñāna) of all ātmās is luminous to it
 
 </details>
 
-<details><summary>सार-दीपिका</summary>
+<details><summary>श्रीनिवासः - सार-दीपिका</summary>
 
 (सा।दी।) मावदु, धर्मभूतज्ञानत्तैयॊऴियवुम् तऩक्कुत्ताऩ् तोऱ्ऱुगै धर्म
 धमिज्ञानङ्गळुक्कु असा  
@@ -48,7 +48,7 @@ The attributive knowledge (dharmabhūtajñāna) of all ātmās is luminous to it
 धर्मभूतेत्यादि याल्।
 </details>
 
-<details><summary>सारास्वादिनी</summary>
+<details><summary>गोपाल-देशिकः - सारास्वादिनी</summary>
 
 (सा।स्वा।) मुक्तादिळुक्कुप्पोले सुषुप्त्युच्छेदं प्रसङ्गिक्कुमागैयालिदु स्वयं प्रकाशमागमाट्टुमो
 वॆऩ्ऱु शङ् कि यामैक्काग सर्वात्मा क्कळुडैयवु मॆऩ्गिऱदु विषय प्रकाशन
@@ -58,14 +58,14 @@ The attributive knowledge (dharmabhūtajñāna) of all ātmās is luminous to it
 स्वाश्रयत्तुक्किळि।
 </details>
 
-<details><summary>सार-प्रकाशिका</summary>
+<details><summary>भारद्वाज-श्रीनिवासः - सार-प्रकाशिका</summary>
 
 ूद्धर्मि स्वरूपेत्यादिना - नन्वेवं तर्हि सुषुप्तौ धर्मभूतज्ञानस्य
 प्रसरणाभावात्सकर्मकत्वसकर्तृ कत्वयोरसिद्ध्याऽव्याप्तिरित्यत्र कदाचिद्विषयप्रकाशकत्वस्यैव लक्षणत्वान्न
 दोष इत्यभिप्रेत्याह - सर्वात्माक्कळुडैय वुमि ।त्यादिना।
 </details>
 
-<details><summary>सार-विवरणी</summary>
+<details><summary>श्रीशैल-श्रीनिवासः - सार-विवरणी</summary>
 
 धर्मभूतज्ञानं कीदृश मित्य त्राह।  
 सर्वात्माक्कळुडैयवु मिति, स्वस्मै प्रकाश  
@@ -76,7 +76,7 @@ The attributive knowledge (dharmabhūtajñāna) of all ātmās is luminous to it
 प्रदर्शनाय तत्रोक्तस्यैवेह कीर्तनान्न पौनरुक्त्यदोषः।
 </details>
 
-<details><summary>सार-प्रकाशिका-सङ्ग्रहः</summary>
+<details><summary>परकाल-यतिः - सार-प्रकाशिका-सङ्ग्रहः</summary>
 
 एवं धर्मज्ञानस्य स्वयं  
 (सा।सं।) प्रकाशत्वमपि सर्वात्मसाधारणमिति निष्कर्षाय प्रागुक्तमेव धर्मज्ञान लक्षणं स्मारयति।  
@@ -111,7 +111,7 @@ and being self-luminous (i.e.) being luminous without requiring anything else to
 ज्ञानत्वमुम् स्वयंप्रकाशत्वमुम् धर्मधर्मिगळुक्कु साधारणम्.
 </details>
 
-<details><summary>सार-दीपिका</summary>
+<details><summary>श्रीनिवासः - सार-दीपिका</summary>
 
 पराक्त्वप्रतिकोटि यागैयाल् स्वस्मै
 प्रकाशमानत्वमे प्रत्यक्त्वं।  
@@ -119,7 +119,7 @@ and being self-luminous (i.e.) being luminous without requiring anything else to
 आगैयाल् पौनरुक्त्यमिल्लै।
 </details>
 
-<details><summary>सार-प्रकाशिका</summary>
+<details><summary>भारद्वाज-श्रीनिवासः - सार-प्रकाशिका</summary>
 
 ननु ज्ञानत्वं वा  
 (सा।प्र।) स्वयम्प्रकाशत्वं वा लक्षणमस्तु - लाघवात् न च प्रत्यगात्मव्यावृत्यर्थं विशेषणं देयमिति वाच्यं
@@ -131,7 +131,7 @@ and being self-luminous (i.e.) being luminous without requiring anything else to
 किं न स्यादित्यत्राह - धर्मभूतज्ञानतुक्कि ।त्यादिना।
 </details>
 
-<details><summary>सार-विवरणी</summary>
+<details><summary>श्रीशैल-श्रीनिवासः - सार-विवरणी</summary>
 
 एवं द्वयोरसाधारणाकारं प्रदर्श्य साधरणाकारमाह।  
 ज्ञानत्वमुम् स्वयम्प्रकाशत्वमुमि ति।  
@@ -167,12 +167,12 @@ of revealing or disclosing objects (vishayitva).
 अवैगळुक्कु वैधर्म्यत्तैक् काट्टुगिऱार् धर्मभूतज्ञानत्तुक्कु विषयित्वमेऱ्ऱमित्यादिना । 
 </details>
 
-<details><summary>सार-दीपिका</summary>
+<details><summary>श्रीनिवासः - सार-दीपिका</summary>
 
 विषयित्वं
 </details>
 
-<details><summary>सारास्वादिनी</summary>
+<details><summary>गोपाल-देशिकः - सारास्वादिनी</summary>
 
 इत्ताल् धर्मभूतज्ञानत्तुक्कु धर्म्यपेक्षया
 विरुद्धाकारान्तरं सॊल्लिऱ्ऱु।  
@@ -208,12 +208,12 @@ of revealing or disclosing objects (vishayitva).
 कॊण्डु ।उपपन्न मामॆऩ्ऱुगरुत्तु। व्यवहारेति। इङ्गु प्रकाशत्वं व्यवहारानु गुण्यहेतुत्व
 </details>
 
-<details><summary>सार-प्रकाशिका</summary>
+<details><summary>भारद्वाज-श्रीनिवासः - सार-प्रकाशिका</summary>
 
 ज्ञानत्वसाम्येपि विषयप्रकाशकं धर्मभूतज्ञानमित्युच्यते-
 </details>
 
-<details><summary>सार-विवरणी</summary>
+<details><summary>श्रीशैल-श्रीनिवासः - सार-विवरणी</summary>
 
 धर्मभूत ज्ञानतुक्कि ति।  
 ज्ञानत्व
@@ -221,7 +221,7 @@ of revealing or disclosing objects (vishayitva).
 (सा।वि।) ज्ञानं धर्मभूतज्ञान मित्युच्यते।
 </details>
 
-<details><summary>सार-प्रकाशिका-सङ्ग्रहः</summary>
+<details><summary>परकाल-यतिः - सार-प्रकाशिका-सङ्ग्रहः</summary>
 
 धर्मिणो विषयित्वाभावे ज्ञानत्वं कथमित्यत्राह।
 </details>
@@ -260,7 +260,7 @@ is subjectiveness or inwardness (pratyaktva).
 एऱ्ऱम् - अधिकम्। आत्म-स्वरूपत्तिऱ्कु आत्मत्वम् प्रत्यक्त्व-प्रयोजकमॆऩ्ऱु ज्ञापितमागिऱदु।  
 </details>
 
-<details><summary>सारास्वादिनी</summary>
+<details><summary>गोपाल-देशिकः - सारास्वादिनी</summary>
 
 (सा।स्वा।) मागैयाल् आत्माश्रयदोष मिल्लैयॆऩ्ऱुगरुत्तु।
 </details>

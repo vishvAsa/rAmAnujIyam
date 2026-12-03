@@ -40,21 +40,21 @@ It has been said :- "The Lord of the yellow raiment has incarnated as the guru t
 पीदगवाडैप्पिराऩार् - पीताम्बरधारियाऩ महोपकारकऩ्। पिरमगुरुवागि वन्दु - ब्रह्मोपदेष्टावाऩ आचार्यऩागवन्दु ऎऩ्गै। 
 </details>
 
-<details><summary>सार-दीपिका</summary>
+<details><summary>श्रीनिवासः - सार-दीपिका</summary>
 
 ज्ञानमाचार्य-
 मूल माग वेणुमॆऩ्गिऱदु; पीदग वाडै इत्यादि याल् पीदगवाडैप् पिराऩार्,
 पीताम्बर ऩाऩ उपकारक ऩ्, पिरम कुरुवागि ब्रह्मोपदेष्टा वाऩ आचार्य ऩाय्वन्दॆऩ्गै।
 </details>
 
-<details><summary>सारास्वादिनी</summary>
+<details><summary>गोपाल-देशिकः - सारास्वादिनी</summary>
 
 पीदग वाडै इत्यादि आडै, अम्बरम् ।  
 पीताम्बर ऩाऩ
 पिराऩ्, उपकारक ऩ्, पिरमगुरुवागि।
 </details>
 
-<details><summary>सार-विवरणी</summary>
+<details><summary>श्रीशैल-श्रीनिवासः - सार-विवरणी</summary>
 
 भगवानेवाचार्यरूपेणावतीर्ण इत्यत्र प्रमाणं पीदगवाडै इति ।
 </details>
@@ -105,17 +105,17 @@ y **tenen** un **conocimiento** claro de (la verdad).
 तॆळिवुडैय - विशदज्ञानमुडैय 
 </details>
 
-<details><summary>सार-दीपिका</summary>
+<details><summary>श्रीनिवासः - सार-दीपिका</summary>
 
 आचार्यानुवर्तनत्तैक् काट्टुगिऱार्।
 </details>
 
-<details><summary>सार-प्रकाशिका</summary>
+<details><summary>भारद्वाज-श्रीनिवासः - सार-प्रकाशिका</summary>
 
 "पीताम्बरधरस्स्रग्वी” इत्यादि प्रकारेण परमभोग्य।
 </details>
 
-<details><summary>सार-विवरणी</summary>
+<details><summary>श्रीशैल-श्रीनिवासः - सार-विवरणी</summary>
 
 व्याख्यातं प्राक्।
 </details>
@@ -178,7 +178,7 @@ y **tenen** un **conocimiento** claro de (la verdad).
 आचार्यानुवर्तनत्तै अरुळिच्चॆय्गिऱार् तद्विद्धीत्यादिना । प्रणिपातेन – पुनः पुनः प्रणामेन । परिप्रश्नेन – उचितकालत्तिल् अपेक्षितार्थत्तिऩुडैय पुनःपुनः प्रश्नत्तालेयुम्। सेवया – शुश्रूषैयालुम्। तत् ज्ञानं विद्धीत्यन्वयः । 
 </details>
 
-<details><summary>सार-दीपिका</summary>
+<details><summary>श्रीनिवासः - सार-दीपिका</summary>
 
 तद्विद्धीति ।  
 प्रणिपातः, दीर्घप्रणामः ।  
@@ -222,7 +222,7 @@ by following the injunction contained in the (above) śloka  -
 ऎऩ्गिऱ कट्टळैयिले - ऎऩ्गिऱ शास्त्रीयनियमप्पडि। तॆळियक्केट्टु - अज्ञान संशयविपर्ययमऩ्ऱिक्के अतिविशदमागक्केट्टु। 
 </details>
 
-<details><summary>सारास्वादिनी</summary>
+<details><summary>गोपाल-देशिकः - सारास्वादिनी</summary>
 
 (सा।स्वा) ब्रह्मोपदेष्टा वाऩ गुरु वागि ऎऩ्गिऱ कट्टळैयिले इति ।  
 शरण्या अर्जु ऩऩुक्कु
@@ -235,7 +235,7 @@ by following the injunction contained in the (above) śloka  -
 ऎऩ्ऩवरुळिच् चॆय्गिऱार्।
 </details>
 
-<details><summary>सार-प्रकाशिका-सङ्ग्रहः</summary>
+<details><summary>परकाल-यतिः - सार-प्रकाशिका-सङ्ग्रहः</summary>
 
 (सा।सं) यावदात्म्यवैशद्यम् कट्टळैयिले मर्यादया ।
 </details>

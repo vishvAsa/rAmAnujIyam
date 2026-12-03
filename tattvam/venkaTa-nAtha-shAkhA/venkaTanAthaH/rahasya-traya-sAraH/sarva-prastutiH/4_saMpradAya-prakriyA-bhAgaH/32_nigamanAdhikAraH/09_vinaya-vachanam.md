@@ -79,7 +79,7 @@ Nosotros **hemos**, por la gracia de nuestros ācāryas, **aceptado** esto como 
 आचार्यर्गळुडैय कृपैयाले आचार्यगळुगन्द इप् प्रबन्धोक्तमार्गमे सन्मार्गमॆऩ्ऱु नाम् अङ्गीगरित्तोमॆऩ्ऱबडि।  
 </details>
 
-<details><summary>सार-दीपिका</summary>
+<details><summary>श्रीनिवासः - सार-दीपिका</summary>
 
 इदुवऴि इत्यादि ।  
 सदसदर्थविवेकचतुरराऩ नम् आचार्यर्गळ् सदर्थङ्गळे मेलुम्
@@ -113,7 +113,7 @@ Nosotros **hemos**, por la gracia de nuestros ācāryas, **aceptado** esto como 
 कृष्णऩाय् ऩाय् अवतरित्तु अरुळिच् चॆय्द
 </details>
 
-<details><summary>सारास्वादिनी</summary>
+<details><summary>गोपाल-देशिकः - सारास्वादिनी</summary>
 
 इदुवऴि इत्यादि ऎङ्गळ् देशिकरे, श्रीवकुलाभरण, नाथ, यामुन, यतिवर,
 प्रणतार्तिहर, वादिहंसाम्बुवाहार्यादिकळे।  
@@ -160,7 +160,7 @@ Nosotros **hemos**, por la gracia de nuestros ācāryas, **aceptado** esto como 
 याम्, वयम् इसैन्दऩमे, अङ्गीकरिकप् पॆऱ्ऱोमॆऩ्गै।
 </details>
 
-<details><summary>सार-प्रकाशिका-सङ्ग्रहः</summary>
+<details><summary>परकाल-यतिः - सार-प्रकाशिका-सङ्ग्रहः</summary>
 
 इदुवऴि इति ।  
 परमभोग्यामृतशब्दवाच्यस्य मोक्षस्यायं मार्ग
@@ -298,7 +298,7 @@ Con estas palabras **he alcanzado** el estado de fe firme.
 इऩि नमक्कु ऒरु प्रकारत्तालुम् कलक्कम् वर प्रसक्तियेयिल्लै यॆऩ्ऱबडि।  
 </details>
 
-<details><summary>सार-दीपिका</summary>
+<details><summary>श्रीनिवासः - सार-दीपिका</summary>
 
 (सा। दी:) चरमश्लोकत्ताल् नल्ल अध्यवसायत्तैप् पॆऱ्ऱोमॆऩ्गिऱार्।  
 ऎट्टुमिरण्डुम्
@@ -325,7 +325,7 @@ Con estas palabras **he alcanzado** el estado de fe firme.
 वाऩुळ् इति ।
 </details>
 
-<details><summary>सारास्वादिनी</summary>
+<details><summary>गोपाल-देशिकः - सारास्वादिनी</summary>
 
 (सा.स्वाः) ऎट्टुमिरण्डुम् इत्यादि ऎट्टुमिरण्डुम् पत्तॆऩ्ऱऱियाद अत्यन्ताज्ञराऩ.  
 यद्वा, ऎट्टुम्, तिरु अष्टाक्षरत्तैयुम्.  
@@ -367,7 +367,7 @@ Con estas palabras **he alcanzado** el estado de fe firme.
 जटिलमाऩ संसारमण्डलत्तिले। नमक्कुळदे, उण्डागप् पॆऱ्ऱदे ऎऩ्ऱु विस्मयिक्किऱबडि।
 </details>
 
-<details><summary>सार-प्रकाशिका-सङ्ग्रहः</summary>
+<details><summary>परकाल-यतिः - सार-प्रकाशिका-सङ्ग्रहः</summary>
 
 (सा।सं :) ऎट्टुम् इति ।  
 अष्टाक्षरं द्वयं च ।  

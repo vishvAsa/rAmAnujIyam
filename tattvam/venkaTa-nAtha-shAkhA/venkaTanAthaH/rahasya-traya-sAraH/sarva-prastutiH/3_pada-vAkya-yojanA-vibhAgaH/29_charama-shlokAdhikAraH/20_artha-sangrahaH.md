@@ -42,7 +42,7 @@ Entre las palabras de este śloka (caramaśloka) (secuencialmente) -
 इऩि इच् चरमश्लोकत्तिल् पदङ्गळिल् शब्दशक्तियालुम् अर्थस्वभावत्तालुम् वरुमर्थङ्गळै क्रममागच् चॊल्लत् तुडङ्गुगिऱार् इश् श्लोकत्तिलित्यादियाल्। 
 </details>
 
-<details><summary>सार-दीपिका</summary>
+<details><summary>श्रीनिवासः - सार-दीपिका</summary>
 
 इऩि श्लोकमुन्तिऩ्
 पदङ्गळिऩडैवे शब्दशक्तियालुम् अर्थस्वभावलन्तालुम्-  
@@ -50,7 +50,7 @@ Entre las palabras de este śloka (caramaśloka) (secuencialmente) -
 इम् श्लोकत्तिल् इत्यादि याल्।
 </details>
 
-<details><summary>सार-प्रकाशिका</summary>
+<details><summary>भारद्वाज-श्रीनिवासः - सार-प्रकाशिका</summary>
 
 (सा।प्र :) joश्लोक त्तिल् इत्यादिना ।
 </details>
@@ -119,7 +119,7 @@ Entre las palabras de este śloka (caramaśloka) (secuencialmente) -
 अदिल् मुन्दुऱ सर्वधर्मान् परित्यज्य ऎऩ्बदऱ्कु ‘‘अतोऽशक्ताधिकारत्व’’ मित्यादि श्लोकङ्गळाल् सङ्गृहीतमाऩ क्रमत्तिले अर्थमरुळिच्चॆय्गिऱार् अधिकारविशेषमिति । इदु अनुवादपक्षत्तिल् सॊऩ्ऩ आकिञ्चन्यरूपाधिकारविशेषम्। 
 </details>
 
-<details><summary>सार-दीपिका</summary>
+<details><summary>श्रीनिवासः - सार-दीपिका</summary>
 
 मुन्द
 सर्वधर्मान् परित्यज्य ऎऩ्ऱविडत्तिल् ‘अतो शक्ताधिकारत्वम् ララ ऎऩ्गिऱ श्लोकक्रमत्तिले
@@ -131,7 +131,7 @@ Entre las palabras de este śloka (caramaśloka) (secuencialmente) -
 इत्यादि। प्राप्यस्यैव प्रापकत्वम् । निरपेक्षेति स्वप्राधान्यनिवारण मन्तुक्कु हेतु
 </details>
 
-<details><summary>सार-प्रकाशिका</summary>
+<details><summary>भारद्वाज-श्रीनिवासः - सार-प्रकाशिका</summary>
 
 अधिकारविशेषमित्यारभ्य सुणै इत्यन्तेन' 'अतो
 ऽशक्ताधिकारत्वमाकिञ्चन्य पुरस्क्रिया ।
@@ -181,7 +181,7 @@ la condición preliminar de **ser** indigente (de todos los demás upāyas),
 आकिञ्चन्यपुरस्कारम् - आकिञ्चन्यत्तिऩुडैय पुरस्करणम्, अदावदु आकिञ्चन्यानुसन्धानात्मककार्पण्यरूपाङ्गविधानमॆऩ्ऱबडि। इदु विधिपक्षत्तिल्, दुष्करपरिकरान्तरनैर-पेक्ष्यमिति । 
 </details>
 
-<details><summary>सारास्वादिनी</summary>
+<details><summary>गोपाल-देशिकः - सारास्वादिनी</summary>
 
 (सा।स्वाः इयÜ श्लोकत्तिल् इति । अधिकारेति अनुवादपक्षत्तिल् सर्वधर्मान् परित्यज्य
 ऎऩ्गिऱविडत्तिल् सिद्धमाऩ आकिञ्चन्यरूपाधिकारमॆऩ्ऱबडि। आकिञ्चन्यपुरस्कारं, विधिपक्षत्तिल्
@@ -193,7 +193,7 @@ la condición preliminar de **ser** indigente (de todos los demás upāyas),
 स्वप्राधान्यनिवारण सॊल्लिऱ्ऱु।
 </details>
 
-<details><summary>सार-प्रकाशिका</summary>
+<details><summary>भारद्वाज-श्रीनिवासः - सार-प्रकाशिका</summary>
 
 अनङ्गभावो धर्माणामशक्यारम्भवारणम् ।  
 तत्प्रत्याशाप्रशमनं
@@ -239,7 +239,7 @@ que **son** demasiado difíciles de **realizar**,
 ‘‘अनङ्गभावो धर्माणा’’ मित्युक्त दुष्करपरिकरान्तरनैरपेक्ष्यमॆऩ्ऱबडि। 
 </details>
 
-<details><summary>सार-प्रकाशिका</summary>
+<details><summary>भारद्वाज-श्रीनिवासः - सार-प्रकाशिका</summary>
 
 इत्युक्तसर्वधर्मपरित्याग शब्दार्थ उक्तः सुणैयुडैमै लज्जावत्त्वम् ।  
 उपायान्तरान्वये स्वकार्यकरणासामर्थ्यमित्यर्थः ।  
@@ -248,7 +248,7 @@ que **son** demasiado difíciles de **realizar**,
 त्यागविधिपक्षे नैरपेक्ष्यं शाब्दम् ।
 </details>
 
-<details><summary>सार-विवरणी</summary>
+<details><summary>श्रीशैल-श्रीनिवासः - सार-विवरणी</summary>
 
 दुष्करश्चोपायः, अहं चात्यन्तपरतन्त्रः, मामुपेक्षत इति शोके
 प्रवृद्धे सति शोकस्य भक्तिनिष्कृष्य भक्तियोगो न ज्ञायत इति शोचसि ।
@@ -292,7 +292,7 @@ lo inapropiado de **intentar realizar** acciones que **están** más allá del p
 अशक्यप्रपत्त्यनौचित्यमिति । अशक्यारम्भवारणमॆऩ्ऱबडि। 
 </details>
 
-<details><summary>सार-प्रकाशिका</summary>
+<details><summary>भारद्वाज-श्रीनिवासः - सार-प्रकाशिका</summary>
 
 इतरे आर्थाः ।
 </details>
@@ -374,7 +374,7 @@ este upāya **ser** tal como **no tolerará** (la **adopción** de cualquier otr
 इवै आऱुम् सर्वधर्मपरित्यागशब्दार्थङ्गळ्। 
 </details>
 
-<details><summary>सार-प्रकाशिका-सङ्ग्रहः</summary>
+<details><summary>परकाल-यतिः - सार-प्रकाशिका-सङ्ग्रहः</summary>
 
 (सा।सं:) इडम् श्लोक♚तिल् इत्यादिना सुणैयुडैमै इत्यन्तेन ॥  
 अतोऽशक्ताधिकारत्वमिति
@@ -423,7 +423,7 @@ este upāya **ser** tal como **no tolerará** (la **adopción** de cualquier otr
 प्राप्यऩे प्रापकऩाऩमै ऎऩ्ऱारम्बित्तु शरण्यवैशिष्ट्यमॆऩ्गिऱ पर्यन्तमागच् चॊऩ्ऩ ऎट्टुम् एकशब्दार्थङ्गळ्। 
 </details>
 
-<details><summary>सार-प्रकाशिका</summary>
+<details><summary>भारद्वाज-श्रीनिवासः - सार-प्रकाशिका</summary>
 
 मुमुक्षुवुक्कु
 इत्यादिना मामिति पदस्यार्था दर्शिताः ।
@@ -469,7 +469,7 @@ el **ser** del Salvador perfecto y pleno en cualidades tales como **accesibilida
 शरण्यऩुडैय सुलभत्वसुशीलत्वादिगुणपूर्णत्वम्, 
 </details>
 
-<details><summary>सार-प्रकाशिका</summary>
+<details><summary>भारद्वाज-श्रीनिवासः - सार-प्रकाशिका</summary>
 
 तेषु प्रथमः शाब्दः, इतरे आर्थाः ।  
 वात्सल्यादि-
@@ -508,7 +508,7 @@ el Salvador **siendo** el **maestro** de lo más saludable (hita);
 हिततमोपदेशित्वम्, 
 </details>
 
-<details><summary>सार-प्रकाशिका-सङ्ग्रहः</summary>
+<details><summary>परकाल-यतिः - सार-प्रकाशिका-सङ्ग्रहः</summary>
 
 हिततमोपदेशित्वमित्यन्तेन मामित्यस्य
 </details>
@@ -576,7 +576,7 @@ el fin del **logro** (es decir, el Señor) **siendo** Él mismo el medio de **lo
 प्राप्यऩे प्रापकऩाऩमै इति । मुऩ्बु सॊऩ्ऩ कारिगैयिल् इदु प्राप्यस्यैव प्रापकत्वमॆऩ्बदिऩर्थम्। 
 </details>
 
-<details><summary>सार-प्रकाशिका</summary>
+<details><summary>भारद्वाज-श्रीनिवासः - सार-प्रकाशिका</summary>
 
 प्राप्यऩे प्रापका इत्यादिना  
 (सा।प्र।) प्राप्यस्यव प्रापकत्व स्वप्राधान्यानवारणम् ।
@@ -666,17 +666,17 @@ Su **esperando** un mero pretexto (o vyāja) para **proteger** (a uno);
 व्याजमात्रप्रतीक्षत्वमिति । इदु प्रपत्तेर्व्याजमात्रत्वमॆऩ्बदाले फलितम्। 
 </details>
 
-<details><summary>सार-दीपिका</summary>
+<details><summary>श्रीनिवासः - सार-दीपिका</summary>
 
 (सा।दीः) व्याजेति, प्रपत्तेर्व्याजमात्रत्वकृतम् ।
 </details>
 
-<details><summary>सारास्वादिनी</summary>
+<details><summary>गोपाल-देशिकः - सारास्वादिनी</summary>
 
 (सा।स्वाः) व्याजमात्रेति, प्रपत्तेर्व्याजमात्रत्वं सॊल्लिऱ्ऱु।
 </details>
 
-<details><summary>सार-प्रकाशिका</summary>
+<details><summary>भारद्वाज-श्रीनिवासः - सार-प्रकाशिका</summary>
 
 प्रपत्तव्याजमात्रत्वमन्यापायरनन्वयः
 तदङ्गैरप्यसम्बन्धस्सर्व साध्ये ष्वभिन्नता ।"  
@@ -723,12 +723,12 @@ His **not requiring** the intervention of any other upāya;
 उपायान्तरव्यवधाननिरपेक्षत्वमिति । इदु अन्योपायैरनन्वयः ऎऩ्बदाले सिद्धमाऩ अर्थम्। 
 </details>
 
-<details><summary>सार-दीपिका</summary>
+<details><summary>श्रीनिवासः - सार-दीपिका</summary>
 
 उपायान्तरेति, अन्योपायैरनन्वयं फलितम् ।
 </details>
 
-<details><summary>सारास्वादिनी</summary>
+<details><summary>गोपाल-देशिकः - सारास्वादिनी</summary>
 
 उपायान्तरेत्यन्योपायैरनन्वयं सॊल्लिऱ्ऱु।
 </details>
@@ -772,13 +772,13 @@ sin ningún otro rito auxiliar;
 परिकरान्तर निरपेक्षत्वसाध्यत्वमिति । इदु तदङ्गैरप्यसम्बन्धः ऎऩ्बदाल् फलितम्। 
 </details>
 
-<details><summary>सार-दीपिका</summary>
+<details><summary>श्रीनिवासः - सार-दीपिका</summary>
 
 परिकरान्तरेति
 तदङ्गेरप्यसम्बन्धं फलितम् ।
 </details>
 
-<details><summary>सारास्वादिनी</summary>
+<details><summary>गोपाल-देशिकः - सारास्वादिनी</summary>
 
 परिकरान्तरेति तदङ्गैरप्यसम्बन्धं सॊल्लिऱ्ऱु।
 </details>
@@ -821,12 +821,12 @@ Su **ser** el Salvador que **puede conceder** cualquier fruto **que se desee**;
 सर्वफलार्थिशरण्यत्वमिति । इदु सर्वसाध्येष्वभिन्नत्वरूपम्। 
 </details>
 
-<details><summary>सार-दीपिका</summary>
+<details><summary>श्रीनिवासः - सार-दीपिका</summary>
 
 सर्व फलेति सर्वसाध्येष्वभिन्नतै फलितम् ।
 </details>
 
-<details><summary>सारास्वादिनी</summary>
+<details><summary>गोपाल-देशिकः - सारास्वादिनी</summary>
 
 सर्वफलार्थीति सर्वसाध्येष्वभिन्नतै सॊल्लिऱ्ऱु।
 </details>
@@ -917,21 +917,21 @@ Su **estar** siempre en **compañía** de Śrī (o Lakṣmī);
 शरण्यवैशिष्ट्यमावदु शरण्यऩुक्कु श्रीवैशिष्ट्यम्। 
 </details>
 
-<details><summary>सार-दीपिका</summary>
+<details><summary>श्रीनिवासः - सार-दीपिका</summary>
 
 शरण्यवैशिष्ट्यं, शरण्यस्य
 श्रीविशिष्टत्वम् ।  
 शरणपदकन्तिलिरण्डु।
 </details>
 
-<details><summary>सारास्वादिनी</summary>
+<details><summary>गोपाल-देशिकः - सारास्वादिनी</summary>
 
 इऩि
 एकशब्दमुन्तिल् अर्थसिद्धार्थमिरण्डुम् शरण्येति ।  
 श्रीवैशिष्ट्यं सॊल्लिऱ्ऱु।
 </details>
 
-<details><summary>सार-प्रकाशिका-सङ्ग्रहः</summary>
+<details><summary>परकाल-यतिः - सार-प्रकाशिका-सङ्ग्रहः</summary>
 
 (सा।सं :) शरण्यवैशिष्ट्यमित्यन्तेन एकशब्दस्य चार्थ उक्तः ।  
 शरण्य वैशिष्टयं, श्रीवैशिष्ट्यमेव
@@ -1000,18 +1000,18 @@ Su **capacidad** de **ser colocado** en la **posición** de otros upāyas;
 उपायान्तरस्थाननिवेश्यत्वम् भरस्वीकर्तत्वमिरण्डुम् शरणशब्दार्थङ्गळ्। 
 </details>
 
-<details><summary>सार-दीपिका</summary>
+<details><summary>श्रीनिवासः - सार-दीपिका</summary>
 
 उपायान्तरेत्यादि ।
 </details>
 
-<details><summary>सारास्वादिनी</summary>
+<details><summary>गोपाल-देशिकः - सारास्वादिनी</summary>
 
 उपायान्तरस्थाननिवेश्यत्वं
 भरस्वीकर्तृत्वमिरण्डुम् शरणशब्दार्थमॆऩ्ऱबडि।
 </details>
 
-<details><summary>सार-प्रकाशिका</summary>
+<details><summary>भारद्वाज-श्रीनिवासः - सार-प्रकाशिका</summary>
 
 उपायान्तरस्थानेत्यादिना शरणं
 व्रजेत्यनयोरर्था उक्ताः ।  
@@ -1094,7 +1094,7 @@ Su **disposición** a **aceptar** la **responsabilidad** o carga (de **proteger*
 भरन्यासरूपसाध्योपायविशेषमॆऩ्ऱारम्बित्तु प्रारब्धनिवर्तनक्षमत्वमॆऩ्गिऱ पर्यन्तम् व्रजधातुविल् शाब्दमागवुम् आर्थमागवुम् किडैक्कुमर्थङ्गळ्। 
 </details>
 
-<details><summary>सार-दीपिका</summary>
+<details><summary>श्रीनिवासः - सार-दीपिका</summary>
 
 व्रजिधातुविल् भरन्यासरूपेत्यादि षडर्थम् ।
 </details>
@@ -1173,7 +1173,7 @@ está **estando** dentro de la **competencia** de cada uno;
 सर्वाधिकारत्वम्, 
 </details>
 
-<details><summary>सार-दीपिका</summary>
+<details><summary>श्रीनिवासः - सार-दीपिका</summary>
 
 मध्यमऩिल् अर्थद्वयम्, अधिकार्यिऩुडैय इत्यादि ।
 </details>
@@ -1320,7 +1320,7 @@ su **ser** suficientemente potente para **anular** el prarabdhakarma;
 प्रारब्धनिवर्तनक्षमत्वम्, 
 </details>
 
-<details><summary>सारास्वादिनी</summary>
+<details><summary>गोपाल-देशिकः - सारास्वादिनी</summary>
 
 भरन्यासेत्यादि प्रारब्धनिवर्तनक्षमत्वमित्यन्तं
 व्रजधात्वर्थमॆऩ्ऱबडि।
@@ -1372,7 +1372,7 @@ su **ser** suficientemente potente para **anular** el prarabdhakarma;
 अधिकारियिऩुडैय पराधीनकर्तृत्वम् शास्त्रवश्यत्वम् इव्विरण्डुम् मध्यमऩिऩर्थङ्गळ्। 
 </details>
 
-<details><summary>सारास्वादिनी</summary>
+<details><summary>गोपाल-देशिकः - सारास्वादिनी</summary>
 
 इऩि अधिकार्यिऩुडैय इत्याद्यर्थद्वयं मध्यमपुरुषार्थमॆऩ्ऱबडि।
 </details>
@@ -1447,7 +1447,7 @@ su **estar sujeto** a la autoridad de los śastras;
 रक्षकऩुडैय परमकारुणिकत्वम् मुदलाऩ आऱु अर्थङ्गळ् अहं शब्दत्तिल् विवक्षितङ्गळ्। अदिल् परमकारुणिकत्वत्ताले सुप्रसन्नत्वमुम् अवसरप्रतीक्षत्वमुम् निरङ्कुशस्वातन्त्र्यत्ताले दुर्निवारत्वमुम् परानपेक्षत्वमुम्, 
 </details>
 
-<details><summary>सार-दीपिका</summary>
+<details><summary>श्रीनिवासः - सार-दीपिका</summary>
 
 अहम्पदतिल् अर्थषट्कम्, रक्षकऩुडैय
 इत्यादि ।
@@ -1487,7 +1487,7 @@ Su **ser** siempre misericordioso;
 सुप्रसन्नत्वम्, 
 </details>
 
-<details><summary>सार-दीपिका</summary>
+<details><summary>श्रीनिवासः - सार-दीपिका</summary>
 
 कारुणिकत्वात् सुप्रसन्नत्वम् ।  
 सुप्रसन्नत्वप्रयुक्तं निरङ्कुशस्वातन्त्र्यम् ।
@@ -1561,7 +1561,7 @@ Su **ser** irresistible;
 दुर्निवारत्वम्, 
 </details>
 
-<details><summary>सार-दीपिका</summary>
+<details><summary>श्रीनिवासः - सार-दीपिका</summary>
 
 अत एव
 दुर्निवारत्वम् ।
@@ -1604,7 +1604,7 @@ Su **no requerir** ninguna otra ayuda;
 परानपेक्षत्वम्, 
 </details>
 
-<details><summary>सार-दीपिका</summary>
+<details><summary>श्रीनिवासः - सार-दीपिका</summary>
 
 स्वातन्त्र्यादेव परानपेक्षत्वम् ।  
 परमकारुणिकत्वादेवावसरप्रतीक्षत्वम् ।
@@ -1641,13 +1641,13 @@ Su **espera** de un pretexto (para **proteger** al jīva);
 अवसरप्रतीक्षत्वम्, 
 </details>
 
-<details><summary>सारास्वादिनी</summary>
+<details><summary>गोपाल-देशिकः - सारास्वादिनी</summary>
 
 इऩि
 रक्षकऩुडैय इत्यादि अवसरप्रतीक्षत्वमित्यन्तार्थषट्कमहं पदार्थमॆऩ्ऱबडि।
 </details>
 
-<details><summary>सार-प्रकाशिका-सङ्ग्रहः</summary>
+<details><summary>परकाल-यतिः - सार-प्रकाशिका-सङ्ग्रहः</summary>
 
 अवसर
 प्रतीक्षत्वमित्यन्तेन अहम्पदस्य, अत्यर्थप्रियत्वमित्यन्तेन त्वापदस्य,
@@ -1692,19 +1692,19 @@ Su **espera** de un pretexto (para **proteger** al jīva);
 शरणागतऩुडैय कृतकृत्यत्वम् मुदलाऩ मूऩ्ऱु अर्थङ्गळ् त्वा पदत्तिल् विवक्षितङ्गळ्। 
 </details>
 
-<details><summary>सार-दीपिका</summary>
+<details><summary>श्रीनिवासः - सार-दीपिका</summary>
 
 त्वा पदतिल्
 अर्थचतुष्टयम्, शरणागतेत्यादि ।
 </details>
 
-<details><summary>सारास्वादिनी</summary>
+<details><summary>गोपाल-देशिकः - सारास्वादिनी</summary>
 
 शरणागतऩुडैय
 इत्यादि भगवदत्यर्थप्रियत्वमित्यन्तमर्थत्रयं त्वाशब्दार्थमॆऩ्ऱबडि।
 </details>
 
-<details><summary>सार-प्रकाशिका</summary>
+<details><summary>भारद्वाज-श्रीनिवासः - सार-प्रकाशिका</summary>
 
 शरणागतकृतकृत्यत्वमिति त्वाशब्दार्थः
 </details>
@@ -1747,7 +1747,7 @@ con respecto al upāya **adoptado** por él o al fruto **esperado** de él;
 परिगृहीतोपायतत्फलङ्गळैप्पऱ्ऱ कर्तव्यान्तरत्तिल् प्राप्तियिल्लामै, 
 </details>
 
-<details><summary>सारास्वादिनी</summary>
+<details><summary>गोपाल-देशिकः - सारास्वादिनी</summary>
 
 T
 </details>
@@ -1833,13 +1833,13 @@ su **ser** extremadamente querido por Bhagavān;
 त्रैकालिकविरोधि ऎऩ्बदु पापशब्दप्रकृत्यर्थम्। भूयस्त्वमिति बहुवचनार्थम्। 
 </details>
 
-<details><summary>सारास्वादिनी</summary>
+<details><summary>गोपाल-देशिकः - सारास्वादिनी</summary>
 
 (सा।स्वाः) त्रैकालिकविरोधीति पापशब्दप्रकृत्यर्थम् ।  
 भूपस्त्वमिति बहुवचनार्थम् ।
 </details>
 
-<details><summary>सार-प्रकाशिका</summary>
+<details><summary>भारद्वाज-श्रीनिवासः - सार-प्रकाशिका</summary>
 
 (सा।प्रः) त्रैकालिकविरोधि भूयस्त्वादिस्सर्वपापशब्दे शाब्दः ।
 </details>
@@ -1884,12 +1884,12 @@ y la naturaleza variada de los diferentes grupos de obstáculos,
 विरोधिवर्गवैचित्र्यमिति सर्वशब्दार्थम्। 
 </details>
 
-<details><summary>सार-दीपिका</summary>
+<details><summary>श्रीनिवासः - सार-दीपिका</summary>
 
 (सा। दी:) सर्वपापशब्दत्तिल् विरोधिवर्गवैचित्र्यमॊऩ्ऱु।
 </details>
 
-<details><summary>सारास्वादिनी</summary>
+<details><summary>गोपाल-देशिकः - सारास्वादिनी</summary>
 
 विरोधिवैचित्र्यमिति
 सर्वशब्दार्थ मॆऩ्ऱबडि।
@@ -1938,19 +1938,19 @@ su **ser** capaces de **anulación** por la mera voluntad de Iśvara,
 अवऱ्ऱिऩुडैय ईश्वरसङ्कल्पमात्रनिवर्त्यत्वमॆऩ्ऱारम्बित्तु अपुनरावृत्ति ऎऩ्गिऱ पर्यन्तम् मोक्षयिष्यामि ऎऩ्बदिऩर्थङ्गळ्, अदिल् मुदल् मूऩ्ऱु अनिष्टनिवृत्तिरूपङ्गळ्। 
 </details>
 
-<details><summary>सार-दीपिका</summary>
+<details><summary>श्रीनिवासः - सार-दीपिका</summary>
 
 मोक्षयिष्यामि यिल् एऴु अर्थ ii,
 अवऱ्ऱिऩुडैय इत्यादि ।
 </details>
 
-<details><summary>सारास्वादिनी</summary>
+<details><summary>गोपाल-देशिकः - सारास्वादिनी</summary>
 
 अवऱ्ऱिऩुडैय इत्यादि विरोधि निवृत्तिस्वरूपमित्यन्तमर्थत्रयं मोक्षयिष्यामि
 शब्दार्थमॆऩ्ऱबडि।
 </details>
 
-<details><summary>सार-प्रकाशिका</summary>
+<details><summary>भारद्वाज-श्रीनिवासः - सार-प्रकाशिका</summary>
 
 सङ्कल्पमात्रनिवर्त्यत्वादिः मोक्षयिष्यामी-
 त्यत्रार्थः।
@@ -1991,7 +1991,7 @@ el momento de esta **anulación** **siendo** dependiente de la voluntad del prap
 प्रपन्नेच्छानियतमाऩ विरोधि-निवृत्तिकालम्, 
 </details>
 
-<details><summary>सार-दीपिका</summary>
+<details><summary>श्रीनिवासः - सार-दीपिका</summary>
 
 ।
 </details>
@@ -2029,7 +2029,7 @@ la naturaleza de la **anulación** de estos obstáculos;
 विरोधिनिवृत्तिस्वरूपं, 
 </details>
 
-<details><summary>सार-दीपिका</summary>
+<details><summary>श्रीनिवासः - सार-दीपिका</summary>
 
 इवै मूऩ्ऱु अनिष्टनिवृत्ति रूपङ्गळ्।
 </details>
@@ -2071,7 +2071,7 @@ la naturaleza de la **anulación** de estos obstáculos;
 आत्मकैवल्यव्यावृत्तयथावस्थितस्वरूपाविर्भावम् मुदलाऩ नालुम् इष्टप्राप्तिरूपम्। 
 </details>
 
-<details><summary>सार-दीपिका</summary>
+<details><summary>श्रीनिवासः - सार-दीपिका</summary>
 
 आत्मकैवल्यादि नाऩ्गुम्
 इष्टप्राप्तिरूपम् ।
@@ -2179,12 +2179,12 @@ el pleno y perfecto **disfrute** de Bhagavān;
 अपुनरावृत्ति, 
 </details>
 
-<details><summary>सारास्वादिनी</summary>
+<details><summary>गोपाल-देशिकः - सारास्वादिनी</summary>
 
 इऩि आत्मेत्याद्यपुनरावृत्तीत्यन्तमर्थचतुष्टयमर्थसिद्धेष्ट प्राप्तिरूप मॆऩ्ऱबडि।
 </details>
 
-<details><summary>सार-प्रकाशिका-सङ्ग्रहः</summary>
+<details><summary>परकाल-यतिः - सार-प्रकाशिका-सङ्ग्रहः</summary>
 
 (सा।संः) अपुनरावृत्तीत्यन्तेन सर्वपापेभ्यो मोक्षयिष्यामीत्यस्य, शेषेण मा शुच इत्यस्य चार्थ उक्तः ।
 </details>
@@ -2228,7 +2228,7 @@ el pleno y perfecto **disfrute** de Bhagavān;
 मुऩ्बु शोकहेतुप्राचुर्यमॆऩ्ऱारम्बित्तु निरपराधकैङ्कर्यरसिकत्वमळवाऩ ऎट्टुम् मा शुचः ऎऩ्गिऱ वाक्यत्तिल् विवक्षितमाऩ अर्थङ्गळ्। 
 </details>
 
-<details><summary>सार-प्रकाशिका</summary>
+<details><summary>भारद्वाज-श्रीनिवासः - सार-प्रकाशिका</summary>
 
 बहवश्शोकहेतवः माशुच इत्यत्रार्थाः ।
 </details>
@@ -2331,12 +2331,12 @@ la **libertad** de tal pena o desesperación después (de su **realización**);
 शोकनिवृत्ति, 
 </details>
 
-<details><summary>सार-प्रकाशिका</summary>
+<details><summary>भारद्वाज-श्रीनिवासः - सार-प्रकाशिका</summary>
 
 शोकनिवृत्तिश्शाब्दः ।
 </details>
 
-<details><summary>सार-विवरणी</summary>
+<details><summary>श्रीशैल-श्रीनिवासः - सार-विवरणी</summary>
 
 तर्हि पुनरपि "सर्वगुह्यतमं
 भूयश्शृणु मे परमं वचः” इति निष्कृष्योपदिश्यते न भक्तियोगनिष्कर्षाभावप्रयुक्तशोकनिवृत्तियोग्यता
@@ -2387,7 +2387,7 @@ la **libertad** de tal pena o desesperación después (de su **realización**);
 निर्भयत्वम्
 </details>
 
-<details><summary>सार-प्रकाशिका</summary>
+<details><summary>भारद्वाज-श्रीनिवासः - सार-प्रकाशिका</summary>
 
 इतरे आर्थाः
 इवऱ्ऱुक्कु अपेक्षितङ्गळ् इति ।  
@@ -2462,18 +2462,18 @@ un **deleite** peculiar,
 शरीरपातकालप्रतीक्षत्वम्, 
 </details>
 
-<details><summary>सार-प्रकाशिका</summary>
+<details><summary>भारद्वाज-श्रीनिवासः - सार-प्रकाशिका</summary>
 
 एवं पदार्थानुक्त्वा अर्थत्रयप्रतिपादकतया वाक्यत्रित्व मभिप्रयन् वाक्यार्थमाह ।
 </details>
 
-<details><summary>सार-विवरणी</summary>
+<details><summary>श्रीशैल-श्रीनिवासः - सार-विवरणी</summary>
 
 भक्तिनिवर्तन I
 सामर्थ्यस्य प्रपत्तेस्सर्वेश्वरप्रभावरूपतया साक्षान्मोक्षप्रदानस्यापि सर्वेश्वरशक्त्या सम्भवात् ।
 </details>
 
-<details><summary>सार-प्रकाशिका-सङ्ग्रहः</summary>
+<details><summary>परकाल-यतिः - सार-प्रकाशिका-सङ्ग्रहः</summary>
 
 यथात्र क्रमेणोक्तार्थाः प्रत्यभिज्ञाता भवन्ति ।
 </details>
@@ -2511,7 +2511,7 @@ y el deleite en la **realización** del **servicio** libre de ofensa;
 निरपराधकैङ्कर्यरसिकत्वम्, 
 </details>
 
-<details><summary>सार-दीपिका</summary>
+<details><summary>श्रीनिवासः - सार-दीपिका</summary>
 
 मा शुचः ऎऩ्ऩुम् वाक्यतिल् एऴु अर्थ मुऩ्बु शोकहेत्वित्यादि इव्
 विभूतियिल् निरपराधकैङ्कर्यरसिकत्वम् इदु उत्तरकृत्यं प्रपत्त्यङ्गमाय् विडुमे ऎऩ्गिऱ शोकलं
@@ -2519,19 +2519,19 @@ y el deleite en la **realización** del **servicio** libre de ofensa;
 शमितङ्गळ्।
 </details>
 
-<details><summary>सारास्वादिनी</summary>
+<details><summary>गोपाल-देशिकः - सारास्वादिनी</summary>
 
 इऩि
 मुऩ्बु इत्यादि निरपराधकैङ्कर्यरसिकत्वमित्यन्तमष्टावर्थाः मा शुच इत्यत्र लब्धङ्गळॆऩ्ऱबडि।
 </details>
 
-<details><summary>सार-विवरणी</summary>
+<details><summary>श्रीशैल-श्रीनिवासः - सार-विवरणी</summary>
 
 मोक्षार्थ
 प्रपत्तिपरत्वेऽपि बाधकाभावात् ।
 </details>
 
-<details><summary>सार-प्रकाशिका-सङ्ग्रहः</summary>
+<details><summary>परकाल-यतिः - सार-प्रकाशिका-सङ्ग्रहः</summary>
 
 तथा चरमश्लोकस्य महावाक्यार्थमाह ।
 </details>
@@ -2577,13 +2577,13 @@ o **sugerido** implícitamente por su significado.</details>
 आग प्रधानङ्गळाऩ ऐम्बत्तुमूऩ्ऱु अर्थङ्गळुम् अदऱ्कपेक्षितङ्गळाऩ अर्थङ्गळुम् शब्दशक्तियिऩालेयुम् अर्थस्वभावत्तालेयुम् अनुक्रमेण शासितङ्गळॆऩ्ऱबडि। 
 </details>
 
-<details><summary>सार-दीपिका</summary>
+<details><summary>श्रीनिवासः - सार-दीपिका</summary>
 
 इऩि चरमश्लोकन्तिऩ् महावाक्यार्थलं अनुक्रान्तार्थतै ङ्गळ् ङ्गळ् प्रत्यभिज्ञातमाम्बडि
 यरुळिच् चॆय्गिऱार्।
 </details>
 
-<details><summary>सारास्वादिनी</summary>
+<details><summary>गोपाल-देशिकः - सारास्वादिनी</summary>
 
 आहत्य ऐम्बत्तुमूऩ्ऱु अर्थ ङ्गळ् अनुशिष्टङ्गळॆऩ्ऱु करुत्तु।  
 इऩि चरमशलोकमेकवाक्यमो?  
@@ -2646,7 +2646,7 @@ y tú también **estás** impaciente por el **retraso**.
 अल्पज्ञऩायित्यादि अनुवादपक्षलब्धार्थङ्गळ्। 
 </details>
 
-<details><summary>सार-दीपिका</summary>
+<details><summary>श्रीनिवासः - सार-दीपिका</summary>
 
 अल्पज्ञऩायॆऩ्ऱु तुडङ्गि ऒरु चूर्णिकैयाले।  
 सर्वधर्मान् परित्यज्येति
@@ -2655,17 +2655,17 @@ y tú también **estás** impaciente por el **retraso**.
 अल्पज्ञाऩाय् इत्यादि ।
 </details>
 
-<details><summary>सारास्वादिनी</summary>
+<details><summary>गोपाल-देशिकः - सारास्वादिनी</summary>
 
 अल्पज्ञाऩाय् इत्यादियाल्।
 </details>
 
-<details><summary>सार-प्रकाशिका</summary>
+<details><summary>भारद्वाज-श्रीनिवासः - सार-प्रकाशिका</summary>
 
 अल्पज्ञऩाय् इत्यादिना
 </details>
 
-<details><summary>सार-प्रकाशिका-सङ्ग्रहः</summary>
+<details><summary>परकाल-यतिः - सार-प्रकाशिका-सङ्ग्रहः</summary>
 
 अल्पज्ञऩाय्
 इत्यादिना
@@ -2726,7 +2726,7 @@ sólo después de mucho **retraso**.
 उपायान्तरङ् गळिललैयादे ऎऩ्बदु सर्वधर्मान् परित्यज्य ऎऩ्बदिऩ् अर्थम्। 
 </details>
 
-<details><summary>सार-दीपिका</summary>
+<details><summary>श्रीनिवासः - सार-दीपिका</summary>
 
 उपायान्तरङ्गळिललैयादे सर्वधर्मान्
 परित्यज्य ऎऩ्ऱुम् अदिल् अर्थ।
@@ -2785,7 +2785,7 @@ y que **estoy dotado** de todos los atributos **esenciales** para un **Salvador*
 उपायमाग अध्यवसित्तु ऎऩ्बदु शरणं व्रज ऎऩ्बदिऩर्थम्।
 </details>
 
-<details><summary>सार-दीपिका</summary>
+<details><summary>श्रीनिवासः - सार-दीपिका</summary>
 
 सुलभऩाय् इत्यादि माम् ऎऩ्ऱदिऩ् अर्थ इप्पडि एकशब्दार्थ
 उपायमाग इत्यादि शरणं व्रज ऎऩ्ऱदिऩ् अर्थ io.
@@ -2829,7 +2829,7 @@ y que **estoy dotado** de todos los atributos **esenciales** para un **Salvador*
 अङ्गपञ्चकसंपन्नमाऩ आत्मरक्षाभरसमर्पणत्तैप्पण्णु। 
 </details>
 
-<details><summary>सार-प्रकाशिका-सङ्ग्रहः</summary>
+<details><summary>परकाल-यतिः - सार-प्रकाशिका-सङ्ग्रहः</summary>
 
 (सा।संः) अयं चरमश्लोकव्याख्यानमार्गः पूर्वाचार्यैः प्रदर्शित इत्युपकारस्मृतिं करोति ।
 </details>
@@ -2881,7 +2881,7 @@ y **ser** extremadamente querido para mí.
 इप्पडि अनुष्ठितेत्यादि त्वा शब्दार्थम्। अडैक्कलमावदु रक्ष्यवस्तु । 
 </details>
 
-<details><summary>सार-दीपिका</summary>
+<details><summary>श्रीनिवासः - सार-दीपिका</summary>
 
 इप्पडि अनुष्ठितेत्यादि त्वा शब्दार्थ।  
 अडैक्कलमावदु?
@@ -2933,14 +2933,14 @@ y para el **cumplimiento** de mis propios propósitos,
 परमकारुणिकेत्यादि अहं शब्दार्थम्। नाऩे ऎऩ्ऱदाल् अहं शब्दम् सावधारणमॆऩ्ऱु तोऩ्ऱुदोऩ्ऱुगिऱदु। 
 </details>
 
-<details><summary>सार-दीपिका</summary>
+<details><summary>श्रीनिवासः - सार-दीपिका</summary>
 
 रक्ष्यवस्तु ।  
 अह पदत्तिऩ् अर्थ ं परमकारुणिकेत्यादि नाऩे ऎऩ्ऱु
 श्लोकत्तिल् अवधारणविवक्षै तोऱ्ऱुगिऱदु।
 </details>
 
-<details><summary>सारास्वादिनी</summary>
+<details><summary>गोपाल-देशिकः - सारास्वादिनी</summary>
 
 (सा।स्वाः इप्पडि चरमश्लोकार्थ नानाविधोल्लेखमूलमाग कल्पितमागैयाले उपायमाग
 माट्टुमो - ऎऩ्गिऱ शङ्खैःयैप् परिहरिuT निऩ्ऱुगॊण्डु इन्द चरमश्लोकार्थजातं सदाचार्य-
@@ -2987,13 +2987,13 @@ y sin ninguna otra ayuda,
 इन्द अवधारणफलितार्थम् ऎऩ् सङ्कल्पमात्रमे तुणैयाग कॊण्डु ऎऩ्बदु। 
 </details>
 
-<details><summary>सार-दीपिका</summary>
+<details><summary>श्रीनिवासः - सार-दीपिका</summary>
 
 ऎऩ् सङ्कल्पमात्रमे तुणैयागवॆऩ्ऱदु इव्
 अवधारणार्थ।
 </details>
 
-<details><summary>सार-प्रकाशिका-सङ्ग्रहः</summary>
+<details><summary>परकाल-यतिः - सार-प्रकाशिका-सङ्ग्रहः</summary>
 
 एकमिति
 </details>
@@ -3043,7 +3043,7 @@ y sin ninguna otra ayuda,
 तुवक्कऱुत्तु ऎऩ्बदु मोक्षयिष्यामि ऎऩ्बदिऩर्थम्। 
 </details>
 
-<details><summary>सार-दीपिका</summary>
+<details><summary>श्रीनिवासः - सार-दीपिका</summary>
 
 बहुप्रकारेत्यादि सर्वपापशब्दार्थ॥  
 तुवक्कऱुत्तु ऎऩ्ऱु मोक्षयिष्यामियिऩ् अर्थio.  
@@ -3052,7 +3052,7 @@ y sin ninguna otra ayuda,
 ऎऩ्ऱबडि।
 </details>
 
-<details><summary>सार-प्रकाशिका</summary>
+<details><summary>भारद्वाज-श्रीनिवासः - सार-प्रकाशिका</summary>
 
 (सा।प्रः पिऩ् तॊडर्चियिल्लादबडि तुवक्कऱुत्तु, पृष्ठतोऽनुधावनं यथा स्यात् तथा सम्बन्धं
 विनाश्य । अपुनरुत्पादं पुण्यपापे विनाश्येत्यर्थः तन्दुगप्पऩ्, प्रदाय तुष्यामीत्यर्थः । शेषभूतस्य
@@ -3151,12 +3151,12 @@ al **hacer** usted **presta** todas las formas de **servicio** en todos los luga
 परिपूर्णानुभवपरीवाहरूपमाऩ सर्वदेशसर्वकाल सर्वावस्थोचित सर्वविधकैङ्कर्यत्तैयुन्दन्दुगप्पऩ्।
 </details>
 
-<details><summary>सार-प्रकाशिका</summary>
+<details><summary>भारद्वाज-श्रीनिवासः - सार-प्रकाशिका</summary>
 
 (सा।प्र) एकं, फलरूपम् उपायारूपञ्चेत्यर्थः ।
 </details>
 
-<details><summary>सार-विवरणी</summary>
+<details><summary>श्रीशैल-श्रीनिवासः - सार-विवरणी</summary>
 
 ननु तर्ह्यङ्गप्रपत्तिपरत्वेन व्याख्यानपरगीताभाष्यविरोध इति चेन्न
 सर्वफलसाधनसमर्थभगवच्छरणागतिविधायकवाक्यस्यौचित्येन मोक्षप्रपत्तिपरत्वेऽपि विरोधाभावात *
@@ -3212,7 +3212,7 @@ al **hacer** usted **presta** todas las formas de **servicio** en todos los luga
 मा शुचः ऎऩ्बदिऩर्थम् नीयॊऩ्ऱुक्कुमित्यादि । तिरण्ड पॊरुळ् - महावाक्यार्थम्।  
 </details>
 
-<details><summary>सार-दीपिका</summary>
+<details><summary>श्रीनिवासः - सार-दीपिका</summary>
 
 इऩि मा शुचः ऎऩ्ऱदिऩ् अर्थio नीयॊऩ्ऱुक्कुम् इत्यादि तिरण्डबॊरुळावदु?  
 महा वाक्यार्थ इन्द चरमश्लोकव्याख्यानमार्ग पूर्वाचार्यर्गळाल् काट्टप्पट्टदु ऎऩ्ऱु उपकारस्मृति
@@ -3220,7 +3220,7 @@ al **hacer** usted **presta** todas las formas de **servicio** en todos los luga
 एकमॆऩ्ऱु तुडङ्गि।
 </details>
 
-<details><summary>सार-प्रकाशिका-सङ्ग्रहः</summary>
+<details><summary>परकाल-यतिः - सार-प्रकाशिका-सङ्ग्रहः</summary>
 
 (सा।संः) चरमश्लोकस्थकशब्दषडर्थसङ्ग्रहाय एकमित्युक्तम् ।
 </details>

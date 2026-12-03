@@ -57,7 +57,7 @@ and also in rendering exclusive service to the Lord and His devotees.
 इन्द परदेवतापारमार्थ्यत्तैत् तिरुमन्त्रत्तिले कण्डु तदीयपर्यन्तमाग देवतान्तरत्यागमुम् तदीयपर्यन्तमाग भगवच्छेषत्वमुम् प्रतिष्ठितमाऩ पडियै
 </details>
 
-<details><summary>सारास्वादिनी</summary>
+<details><summary>गोपाल-देशिकः - सारास्वादिनी</summary>
 
 (सा।स्व) मन्त्रतिले कण्डदे यिदु ति १५मन्त्र♚तिले विविक्षितमॆऩ्गैक्कु उपपत्ति यॆऩ्ऱु
 करुत्तु।  
@@ -109,7 +109,7 @@ He gives expression to this in the following verse.
 "मऱ्ऱुमोर् तॆय्वमुळदॆऩ्ऱिरुप्पारोडु उऱ्ऱिलेऩ् उऱ्ऱदुमुऩ्ऩडियार्क्कडिमै" (पॆरिय तिरुमॊऴि 8-10-3.)  
 </details>
 
-<details><summary>सार-दीपिका</summary>
+<details><summary>श्रीनिवासः - सार-दीपिका</summary>
 
 (सा।दी) मक्कळ् तीत्यादिगृहीतं मऱ्ऱुमोरित् त्यादि - श्रीमन्नारायण स्वतन्त्रऩैयॊऴियवेऱु ऒरु
 देवतें युण्डॆऩ्ऱु इरुप्पारोडु कूट्टमिल्लेऩ्।  
@@ -118,7 +118,7 @@ He gives expression to this in the following verse.
 - धनरूपार्थ ग्रहण ध्वनिकं
 </details>
 
-<details><summary>सारास्वादिनी</summary>
+<details><summary>गोपाल-देशिकः - सारास्वादिनी</summary>
 
 मऱ्ऱु मित्यादि।  
 मऱ्ऱुमोर् तॆय्व मुळदॆऩ्ऱिरुप्पारो टॊऱ्ऱिलेऩुऱ्ऱदु
@@ -143,14 +143,14 @@ He gives expression to this in the following verse.
 त्वद्दास रुक्कु दासना यिरुक्कै।
 </details>
 
-<details><summary>सार-प्रकाशिका</summary>
+<details><summary>भारद्वाज-श्रीनिवासः - सार-प्रकाशिका</summary>
 
 (सा।प्र) मऱ्ऱुमोर्त्तॆय्वमुळ तॆऩ्ऱिरुप्पारोडॊऱ्ऱिलेऩ् अन्योपि
 कश्चिद्देवोस्तीत्यध्यवस्य स्थितैस्सह सम्बन्धरहितः उऱ्ऱदु मुऩ्ऩडियार्क्कडिमै अभिनिविश्य लब्धञ्च
 त्वद्दासानादास्य ।
 </details>
 
-<details><summary>सार-विवरणी</summary>
+<details><summary>श्रीशैल-श्रीनिवासः - सार-विवरणी</summary>
 
 मऱ्ऱुमोर्त्तॆय्वमुळ तॆऩ्ऱिरुप्पारो
 टॊऱ्ऱिलेऩ्, अन्योपिकश्चिद्देवोस्तीत्यध्यवस्यस्थितस्सहसम्बन्धरहितः ।  
@@ -158,7 +158,7 @@ He gives expression to this in the following verse.
 कडिमै अभिनिविश्यलब्धञ्चत्वद्दासदास्यञ्च।
 </details>
 
-<details><summary>सार-प्रकाशिका-सङ्ग्रहः</summary>
+<details><summary>परकाल-यतिः - सार-प्रकाशिका-सङ्ग्रहः</summary>
 
 (सा।सं) मऱ्ऱुमोर् इत्यादि।
 </details>
@@ -186,7 +186,7 @@ He gives expression to this in the following verse.
 ऎऩ्गिऱ पाट्टिले सर्वेश्वरऩ् पक्कलिले सर्वार्थग्रहणम् पण्णिऩ आऴ्वाररुळिच्चॆय्दार्.  
 </details>
 
-<details><summary>सारास्वादिनी</summary>
+<details><summary>गोपाल-देशिकः - सारास्वादिनी</summary>
 
 ति (मन्त्रत्तिले अर्थ पञ्चकं मुदलाऩ सकलार्थे ङ्गळुम्
 सॊल्लियिरुन्दालु मवऱ्ऱिल् सारमाग नाऩ् पॆऱ्ऱदु तदीय पर्यन्त देवतान्तर त्याग प्रतिष्ठेयुम्
@@ -200,12 +200,12 @@ He gives expression to this in the following verse.
 निष्कर्षिक्किऱत्तिले॥।
 </details>
 
-<details><summary>सार-प्रकाशिका</summary>
+<details><summary>भारद्वाज-श्रीनिवासः - सार-प्रकाशिका</summary>
 
 एवपरदेवता॥।
 </details>
 
-<details><summary>सार-विवरणी</summary>
+<details><summary>श्रीशैल-श्रीनिवासः - सार-विवरणी</summary>
 
 सर्वेश्वरा पक्कलिल्, सर्वेश्वरसकाशात्।  
 सर्वार्थग्रहणं,
@@ -215,7 +215,7 @@ He gives expression to this in the following verse.
 दयामकुर्वन्नब्रुवन्नित्यर्थः।निऱुत्ति स्थापयित्वा इरुवरैक् कऴित्तु, द्वौनिरस्य॥
 </details>
 
-<details><summary>सार-प्रकाशिका-सङ्ग्रहः</summary>
+<details><summary>परकाल-यतिः - सार-प्रकाशिका-सङ्ग्रहः</summary>
 
 त्वां विनाप्युपास्या देवतास्तीतिबुद्धि मद्भिस्सह न सम्बन्धवान्॥
 </details>
@@ -272,14 +272,14 @@ In the verse beginning with "The earth, water, fire, air, ether--having created 
 इवर् "पारुरुविल् नीरॆरिगाल्" (तिरुनॆडुन्दाण्डगम् 2.) ऎऩ्गिऱ पाट्टिले
 </details>
 
-<details><summary>सार-दीपिका</summary>
+<details><summary>श्रीनिवासः - सार-दीपिका</summary>
 
 (सा।दी) किऱदु - इव्वाऴ्वार् तिरुनॆडुन्दाण्डगत्तिल् परतत्वलन्तै निर्णयितार् ऎऩ्गिऱार्
 - इवर् पारुरुविलित्यादियाल्II मूवरै निऱुत्ति, मूवरुमे ऎऩ निऩ्ऱ इमैयरै ऎऩ्ऱु
 ब्रह्म विष्णु रुद्ररागिऱ त्रिमूर्ति॥।
 </details>
 
-<details><summary>सारास्वादिनी</summary>
+<details><summary>गोपाल-देशिकः - सारास्वादिनी</summary>
 
 (सा।स्वा) तात्पर्य मॆऩ्ऱु काट्टुगिऱार्।  
 इवरि त्यादि याल्।  
@@ -294,7 +294,7 @@ In the verse beginning with "The earth, water, fire, air, ether--having created 
 उरुविल्, अण्ड कारणङ्गळाऩ पदार्थ riकळिले।
 </details>
 
-<details><summary>सार-प्रकाशिका</summary>
+<details><summary>भारद्वाज-श्रीनिवासः - सार-प्रकाशिका</summary>
 
 (सा।प्र) निर्णय प्रकार स्साम्प्रदायिक इत्यभिप्रेत्याह।  
 इवर् पारुरुविलि त्यादिना
@@ -305,7 +305,7 @@ In the verse beginning with "The earth, water, fire, air, ether--having created 
 कृस्त्नव्याप्यस्थि तस्य एरुरुविल्, अतिसुन्दर विग्रहवत्वे।
 </details>
 
-<details><summary>सार-प्रकाशिका-सङ्ग्रहः</summary>
+<details><summary>परकाल-यतिः - सार-प्रकाशिका-सङ्ग्रहः</summary>
 
 (सा।स) पार्, भूमिः पारुरुविले, भूमिस्थवस्तुनि।
 </details>
@@ -354,7 +354,7 @@ and decides on the remaining deity who is Supreme Light[^f245]
 परिशेषित्त परंज्योतिस्साऩ ऒरुवऩै
 </details>
 
-<details><summary>सार-दीपिका</summary>
+<details><summary>श्रीनिवासः - सार-दीपिका</summary>
 
 (सा।दी) कळैनिऱुत्ति।  
 तऩ् तिरुवुरु, इवर्गळ् तङ्गळुडैय रूप ङ्गळै विभजितदु
@@ -371,7 +371,7 @@ and decides on the remaining deity who is Supreme Light[^f245]
 (सा।दी) ज्योति।
 </details>
 
-<details><summary>सारास्वादिनी</summary>
+<details><summary>गोपाल-देशिकः - सारास्वादिनी</summary>
 
 पार् भूमिः ।  
 नीर्, जलं।  
@@ -421,7 +421,7 @@ and decides on the remaining deity who is Supreme Light[^f245]
 मऱ्ऱिरण्डुम् अऩ्ऱॆऩ्ऱबडि।
 </details>
 
-<details><summary>सार-प्रकाशिका</summary>
+<details><summary>भारद्वाज-श्रीनिवासः - सार-प्रकाशिका</summary>
 
 मूवरुमे ऎऩ निऩ्ऱ त्रय एवेति वक्तुं
 योग्यतयास्थितानां।इमैयवर्दम् अनिमिषाणां।तिरुवुरु श्लाघ्यरूपाणि॥।  
@@ -434,12 +434,12 @@ and decides on the remaining deity who is Supreme Light[^f245]
 ऋतेतमेकं पुरुषं वासुदेवंसनातन" मित्युक्तप्रकारेण नित्यज्योती॥।
 </details>
 
-<details><summary>सार-विवरणी</summary>
+<details><summary>श्रीशैल-श्रीनिवासः - सार-विवरणी</summary>
 
 ---
 </details>
 
-<details><summary>सार-प्रकाशिका-सङ्ग्रहः</summary>
+<details><summary>परकाल-यतिः - सार-प्रकाशिका-सङ्ग्रहः</summary>
 
 नीर्, जलं।  
 ऎरि अग्निः।  
@@ -479,26 +479,26 @@ and decides on the remaining deity who is Supreme Light[^f245]
 "मुगिलुरुवमॆम्मडिगळुरुवम्" (तिरुनॆडुन्दाण्डगम् 2.) ऎऩ्ऱु निष्कर्षित्तार्.
 </details>
 
-<details><summary>सारास्वादिनी</summary>
+<details><summary>गोपाल-देशिकः - सारास्वादिनी</summary>
 
 मुगिलुरुवन्दाऩे, मेघसदृश
 रूपमे।  
 ऎम्मडिगळुरुवम्, अस्म त्स्वामिनो दिव्यरूपं।
 </details>
 
-<details><summary>सार-प्रकाशिका</summary>
+<details><summary>भारद्वाज-श्रीनिवासः - सार-प्रकाशिका</summary>
 
 (सा।प्र) रूपमेकं ऎम्मडिगळुरुवन्दाऩे अस्मत्स्वामिन श्श्रीमन्नारायण स्यैवरूपं।  
 मुगिलुरुवम्,
 काळमेघश्यामलं।
 </details>
 
-<details><summary>सार-विवरणी</summary>
+<details><summary>श्रीशैल-श्रीनिवासः - सार-विवरणी</summary>
 
 (सा।वि) ऎम्मडिगळुरुवम् अस्मत्स्वामिन श्श्रीमन्नारायण स्यरूपम्मुगिलुरुवम् , मेघश्यामळं॥।
 </details>
 
-<details><summary>सार-प्रकाशिका-सङ्ग्रहः</summary>
+<details><summary>परकाल-यतिः - सार-प्रकाशिका-सङ्ग्रहः</summary>
 
 (सा।सं) ऎम्मडिगळुरुवम् मत्स्वामिनो विग्रहः।  
 मुगिलु रुवम् नीलमेघाकार सदृशं॥।
@@ -576,7 +576,7 @@ described in all the Vedas ;
 इन्द रूपविशेषत्तैयुडैय परमपुरुषऩे सर्ववेदप्रतिपाद्यमाऩ परतत्वमॆऩ्ऩुमिडत्तै सर्ववेदसारभूतप्रणवप्रतिपाद्यतैयाले 
 </details>
 
-<details><summary>सार-दीपिका</summary>
+<details><summary>श्रीनिवासः - सार-दीपिका</summary>
 
 ऎऩ् ज्योति ऒऩ्ऱे परिशेषिक्कुमॆऩ्गै परञ्ज्योतिस्साऩऎम्मडिगळा
 ऩवऩुडैय रूपम्मु किलुरुवन्दाऩे, इङ्ङऩम् काळमेघश्यामळऩॆऩ्ऱु निष्कषि[त्ताराय्त्तु
@@ -597,7 +597,7 @@ described in all the Vedas ;
 तैत्तिरीयत्ति लित्यादियाल्।
 </details>
 
-<details><summary>सारास्वादिनी</summary>
+<details><summary>गोपाल-देशिकः - सारास्वादिनी</summary>
 
 अन्द परिशेषिलंलं परञ्ज्योतिस्साऩदु नील
 मेघ वर्णऩाऩ श्रियः-पतियॆऩ्ऱबडि।  
@@ -640,12 +640,12 @@ described in all the Vedas ;
 निष्कर्षितार् कळॆऩ्ऱदु कूडुमो?
 </details>
 
-<details><summary>सार-प्रकाशिका</summary>
+<details><summary>भारद्वाज-श्रीनिवासः - सार-प्रकाशिका</summary>
 
 सांसारिक श्रमहर मित्यर्थः, इरुवरैक्कऴित्तु, उभौनेत्युक्त्वा।
 </details>
 
-<details><summary>सार-प्रकाशिका-सङ्ग्रहः</summary>
+<details><summary>परकाल-यतिः - सार-प्रकाशिका-सङ्ग्रहः</summary>
 
 (सा।सं) वर्णं प्रीतिपूर्वमाश्रयन्तिचेत्।
 </details>
@@ -690,7 +690,7 @@ by uttering the origin of all Veda, namely, the syllable aum with three mātras 
 "मूलमागिय वॊऱ्ऱैयॆऴुत्तै मूऩ्ऱुमात्तिरै युळ्ळॆऴवाङ्गि वेलैवण्णऩै मेवुदिरागिल्" (पॆरियाऴ्वार् तिरुमॊऴि 4-5-4.) ऎऩ्ऱु पॆरियाऴ्वाररुळिच् चॆय्दार्.
 </details>
 
-<details><summary>सार-प्रकाशिका</summary>
+<details><summary>भारद्वाज-श्रीनिवासः - सार-प्रकाशिका</summary>
 
 मूलमागिय ऒऱ्ऱै
 यॆऴुत्तु, 'यद्वेदादौस्वरःप्रोक्तः" इत्युक्तस्य वेदमूल भूतस्य प्रणवस्य।  
@@ -700,7 +700,7 @@ by uttering the origin of all Veda, namely, the syllable aum with three mātras 
 नप्रणवेनध्यायथचेत्।
 </details>
 
-<details><summary>सार-विवरणी</summary>
+<details><summary>श्रीशैल-श्रीनिवासः - सार-विवरणी</summary>
 
 (सा।वि) मूलमागिय ऒऱ्ऱैयॆऴुत्तै मूऩ्ऱु मात्तिरैयुळ्ळॆऴवाङ्गि
 वेलैवण्णऩै मेवुदिरागिल्, मूलमागिऱ ऒत्तै यॆऴुत्तै सकल वेद मूलभूत मेकमक्षरं

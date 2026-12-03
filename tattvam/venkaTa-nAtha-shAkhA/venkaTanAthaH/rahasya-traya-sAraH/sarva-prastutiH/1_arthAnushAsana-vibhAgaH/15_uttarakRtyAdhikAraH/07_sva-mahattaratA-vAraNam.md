@@ -54,13 +54,13 @@ lo que **podría surgir** de su **presunción** mientras **observa** este códig
 इदऱ्कु "उत्तरत्र प्राप्तम्" ऎऩ्बदोड् अन्वयम्। 
 </details>
 
-<details><summary>सार-दीपिका</summary>
+<details><summary>श्रीनिवासः - सार-दीपिका</summary>
 
 इव्
 अनुष्ठानादिकळै इत्यादि याल् कार्पण्यभेदङ्गळैक् कै विडामैयैक् काट्टुगिऱार्॥।
 </details>
 
-<details><summary>सारास्वादिनी</summary>
+<details><summary>गोपाल-देशिकः - सारास्वादिनी</summary>
 
 ऎऩ्ऩवरुळिच् चॆय्गिऱार्।  
 इव् अनुष्ठानादि
@@ -71,7 +71,7 @@ lo que **podría surgir** de su **presunción** mientras **observa** este códig
 कळुण्डागिल् आकिञ्चन्यं तविर्न्दु उपायान्तरस्पर्शं प्रसङ्गि यादो?
 </details>
 
-<details><summary>सार-प्रकाशिका</summary>
+<details><summary>भारद्वाज-श्रीनिवासः - सार-प्रकाशिका</summary>
 
 पडु कुऴिगळैत् तप्पम् पडि 'गर्ते पतिष्यामीत्येवमनृतादात्मानं जिगु-
 प्सेत्" इत्युक्त प्रकारेण अस्मिन्निपतेयुरित्युपरिपिधान पूर्वकं कृत गर्ते पतनं यथा नभवेत्तथा मुऩ्ऩडि
@@ -92,7 +92,7 @@ lo que **podría surgir** de su **presunción** mientras **observa** este códig
 परित्यक्तुं न शक्यमित्यर्थः
 </details>
 
-<details><summary>सार-विवरणी</summary>
+<details><summary>श्रीशैल-श्रीनिवासः - सार-विवरणी</summary>
 
 अनुष्ठानादिकळै उडैयोम्,
 अनुष्ठानादि-मन्तः पडु कुऴिगळै, उपरिपिधानयुक्तगर्तानि ।  
@@ -105,7 +105,7 @@ lo que **podría surgir** de su **presunción** mientras **observa** este códig
 स्वोत्कर्षपरनिकर्षानुसन्धानं यथा न प्रसजेत्तथा सावधानेन वर्तेतेति भाव:
 </details>
 
-<details><summary>सार-प्रकाशिका-सङ्ग्रहः</summary>
+<details><summary>परकाल-यतिः - सार-प्रकाशिका-सङ्ग्रहः</summary>
 
 पडु कुऴिगळ्, स्वनाशकगर्तान् ।  
 ताऩ् मुऩ्ऩडि, निरपराधोत्तरवृत्तिम्॥।

@@ -270,7 +270,7 @@ que **es** de ayuda para todos los vidyās o formas de **meditación**;
 ऎऩ्ऱु पुरुषोत्तमत्वज्ञानम् भगवद्भजनहेतुवाऩ तत्त्वज्ञानमागच् चॊल्लप्पट्टदिऱे। 
 </details>
 
-<details><summary>सार-दीपिका</summary>
+<details><summary>श्रीनिवासः - सार-दीपिका</summary>
 
 (सा।दी:) निऩ्ऱऩिमैदुणैयाग, आकिञ्चन्यपुरस्क्रियारूपकार्पण्यं काट्टप्पट्टदु।  
 ऎऩ्ऱऩ्
@@ -328,17 +328,17 @@ como la causa de que los upāsanas **adoptados** **rindan** su fruto rápidament
 ऎऩ्ऱु उपासकऩुक्कु तत्त्वतः अवताररहस्यचिन्तनम् अन्द जन्मत्तिलेये उपासननिष्पत्तिहेतुवागैयाले जन्मान्तरमिल्लैयॆऩ्ऱु सॊल्लप्पट्टदु। 
 </details>
 
-<details><summary>सारास्वादिनी</summary>
+<details><summary>गोपाल-देशिकः - सारास्वादिनी</summary>
 
 अवताररहस्यप्रकरणतिलॆऩ्ऱु सॊऩ्ऩदु कूडुमो?
 </details>
 
-<details><summary>सार-प्रकाशिका</summary>
+<details><summary>भारद्वाज-श्रीनिवासः - सार-प्रकाशिका</summary>
 
 (सा।प्रः) अवतारस्येत्यादिना ।
 </details>
 
-<details><summary>सार-प्रकाशिका-सङ्ग्रहः</summary>
+<details><summary>परकाल-यतिः - सार-प्रकाशिका-सङ्ग्रहः</summary>
 
 अथावताररहस्यश्लोकषट्कोक्तगुणषट्कं प्रथमतः कारिकाभ्यां सङ्गृह्णाति
 </details>

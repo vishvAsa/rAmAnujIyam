@@ -100,7 +100,7 @@ Por lo tanto, el objetivo principal de este śloka **es prescribir** el upāya.
 आगैयाल् इश् श्लोकम् उपायविधानप्रधानम्। 
 </details>
 
-<details><summary>सारास्वादिनी</summary>
+<details><summary>गोपाल-देशिकः - सारास्वादिनी</summary>
 
 उत्तराधेत्तिल् अहम् ऎऩ्ऱु अस्मच्छब्द प्रयुक्तमागैयाले
 इङ्गुम् माम ऎऩ्ऱु अस्मच्छब्दप्रयोग मॆऩ्ऩिल्- उत्तरार्धत्तिलेदाऩ् अहं पदप्रयोगं कूडुमो?  
@@ -116,7 +116,7 @@ Por lo tanto, el objetivo principal de este śloka **es prescribir** el upāya.
 परत्वत्तिलुम् प्राधान्येन तात्पर्यमॆऩ्ऱबडि।
 </details>
 
-<details><summary>सार-विवरणी</summary>
+<details><summary>श्रीशैल-श्रीनिवासः - सार-विवरणी</summary>
 
 तदनधिकारिणः ।  
 (सा।वि: निऩ् तव । एतेनाशक्ताधिकारत्वमित्येतदुक्तम् । तऩिमै, केवलताम् । उपायान्तरराहित्यम् ।
