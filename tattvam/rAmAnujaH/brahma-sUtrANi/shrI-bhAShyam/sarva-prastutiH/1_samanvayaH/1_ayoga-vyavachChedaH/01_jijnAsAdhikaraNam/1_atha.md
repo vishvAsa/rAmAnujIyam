@@ -7,11 +7,12 @@ title = "१ अथ"
 +++(- पूर्वोत्तर-मीमांसयोर् एक-शास्त्रत्वात्, उत्तर-पदान्वय-बलात्)+++। 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Thibaut</summary>
 
 In this Sūtra the word 'then' expresses immediate sequence; 
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -197,7 +198,6 @@ In this Sūtra the word 'then' expresses immediate sequence;
 
 </details>
 
-
 <details><summary>श्रुत-प्रकाशिका - न कार्त्स्न्यार्थः</summary>
 
 अथशब्दस्य कार्त्स्न्य-परत्वे  
@@ -206,7 +206,6 @@ In this Sūtra the word 'then' expresses immediate sequence;
 कर्तव्यतामात्रं हि संशयपदम् ।  
 तन्-निरासार्थं च सूत्रम् ।
 </details>
-
 
 <details><summary>श्रुत-प्रकाशिका - अतःशब्दान्वयापेक्षा</summary>
 
@@ -324,5 +323,16 @@ In this Sūtra the word 'then' expresses immediate sequence;
 आनन्तर्योपपादकैः **अत्र अयं भवती**ति पदैर् एव  
 अस्मिन् सूत्रे अर्थान्तराणां गत्य्-अभाव-स्वीकार्याणाम् अनादरणीयत्वं फलितम् । 
 
+</details>
+
+<details><summary>Ranga-Varadau</summary>
+
+Here the word 'then' is used in the sense of coming immediately after;
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस सूत्र में "अथ" शब्द आनन्तर्य अर्थ का बोधक है,
+</details>
 </details>
 

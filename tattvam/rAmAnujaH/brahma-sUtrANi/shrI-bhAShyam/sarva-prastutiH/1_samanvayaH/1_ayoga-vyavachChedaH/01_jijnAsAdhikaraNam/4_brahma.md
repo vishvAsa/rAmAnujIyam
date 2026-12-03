@@ -9,11 +9,12 @@ title = "४ ब्रह्म"
 **पुरुषोत्तमो ऽभिधीयते** ।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The word 'Brahman' denotes the hightest Person (purushottama), who is essentially free from all imperfections and possesses numberless classes of auspicious qualities of unsurpassable excellence.  
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -48,7 +49,6 @@ The word 'Brahman' denotes the hightest Person (purushottama), who is essentiall
 **अभिधीयते** ; मुख्यवृत्त्या बोध्यते । 
 </details>
 
-
 <details><summary>श्रुत-प्रकाशिका - व्याख्येयता</summary>
 
 एवं समासान्तर्गतविभक्त्यर्थे निरूपिते समस्तयोः पदयोः प्रथमं ब्रह्मशब्दं व्याचष्टे  
@@ -60,7 +60,6 @@ The word 'Brahman' denotes the hightest Person (purushottama), who is essentiall
 ब्रह्म-शब्देन पुरुषोत्तमोऽभिधीयते इति प्रतिजानीते ।
 
 </details>
-
 
 <details><summary>श्रुत-प्रकाशिका - पुरुषोत्तमशब्दः</summary>
 
@@ -133,7 +132,6 @@ The word 'Brahman' denotes the hightest Person (purushottama), who is essentiall
 
 </details>
 
-
 <details><summary>श्रुत-प्रकाशिका - अनवधिकातिशयशब्दः</summary>
 
 अनवधिकातिशय-शब्देन नित्य-सिद्ध-व्यावृत्तिश् च ;  
@@ -170,6 +168,17 @@ The word 'Brahman' denotes the hightest Person (purushottama), who is essentiall
 ब्रह्म-शब्दः प्रयुक्तः । 
 </details>
 
+<details><summary>Ranga-Varadau</summary>
+
+By the word Brahman is denoted the Highest Person who is, by nature, devoid of all evil, and is possessed of hosts of auspicious qualities, which are innumerable and unsurpassed in excellence.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+ब्रह्म शब्द से स्वभावतः समस्त दोषों से रहित, निरवधि, असंख्येय, कल्याणमय गुणों से युक्त पुरुषोत्तम कहे गए हैं।
+</details>
+</details>
+
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -178,11 +187,12 @@ The word 'Brahman' denotes the hightest Person (purushottama), who is essentiall
 सो ऽस्य मुख्योर्थः । 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The term 'Brahman' is applied to any things which possess the quality of greatness (br̥hattva, from the root 'br̥h'); but primarily denotes that which possesses greatness, of essential nature as well as of qualities, in unlimited fulness; and such is only the Lord of all.  
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -262,7 +272,6 @@ The term 'Brahman' is applied to any things which possess the quality of greatne
 
 </details>
 
-
 <details><summary>श्रुत-प्रकाशिका - गुणैः स्वरूपेण च</summary>
 
 > ननु स्वरूपतो बृहत्वम् एव निमित्तम् अस्तु;  
@@ -285,6 +294,19 @@ The term 'Brahman' is applied to any things which possess the quality of greatne
 
 </details>
 
+<details><summary>Ranga-Varadau</summary>
+
+For, everywhere (i.e., in all contexts) the word Brahman is seen to derive its meaning from the association of bṛhattva, i.e., greatness, (with the thing denoted by it); and whatever greatness is, by nature as well as by qualities, unsurpassed in excellence, that is its primary and natural meaning. (Note 10)
+
+> **Note 10:** In Indian literature it is held that the power of words to denote meanings is of three kinds, viz., denotative, figurative and purportive. The purportive signification of words is by some maintained to be different from the suggestive signification, and accordingly the power of words is also said to be fourfold. See Kāvya-prakāśa, chapters II & III.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+ब्रह्म शब्द सभी जगह "बृहत्त्व" गुणवाला कहा गया है। स्वरूपतः और गुणानुसार असीमता और अतिशायिता ही बृहत्त्व का सही अर्थ है।
+</details>
+</details>
+
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -292,18 +314,17 @@ The term 'Brahman' is applied to any things which possess the quality of greatne
 अतो ब्रह्म-शब्दस् तत्रैव मुख्य-वृत्तः ।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Hence the word 'Brahman' primarily denotes him alone, 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 स च सर्वेश्वर एव, अतो ब्रह्मशब्दस्तत्रैव मुख्यवृत्तः । 
 </details>
-
-
 
 <details><summary>श्रुत-प्रदीपिका</summary>
 
@@ -340,6 +361,17 @@ Hence the word 'Brahman' primarily denotes him alone,
 
 </details>
 
+<details><summary>Ranga-Varadau</summary>
+
+And He (who possesses such greatness) is alone the Lord of All. Hence the word Brahman is primarily used to signify Him alone.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उक्त विशेषताओं से युक्त सर्वेश्वर ही हैं, इसलिए ब्रह्म शब्द से वे ही अभिहित हैं।
+</details>
+</details>
+
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -349,6 +381,8 @@ Hence the word 'Brahman' primarily denotes him alone,
 +++(व्यास-पितृ-व्याख्यात-)+++भगवच्-छब्दवत् । 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and in a secondary derivative sense only those things which possess some small part of the Lord's qualities; for it would be improper to assume several meanings for the word (so that it would denote primarily or directly more than one thing).  
@@ -357,7 +391,6 @@ The case is analogous to that of the term 'bhagavat [^fn_0].'
 
 [^fn_0]: 4:1 'Bhagavat' denotes primarily the Lord, the divintiy; secondarily any holy person.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -398,7 +431,6 @@ The case is analogous to that of the term 'bhagavat [^fn_0].'
 तथा ब्रह्म-शब्दो ऽपीत्यर्थः ।+++(5)+++ 
 </details>
 
-
 <details><summary>श्रुत-प्रकाशिका - एकत्रैव मुख्या वृत्तिः</summary>
 
 > कथं तत्रैव मुख्य-वृत्तः,  
@@ -415,7 +447,6 @@ The case is analogous to that of the term 'bhagavat [^fn_0].'
 
 'अनन्यथासिद्धः प्रयोगः शक्तिं कल्पयती'ति न्यायाद् इत्यर्थः ; ।+++(5)+++  
 </details>
-
 
 <details><summary>श्रुत-प्रकाशिका - अवयव-शक्ति-निमित्तता न सर्वत्र</summary>
 
@@ -568,6 +599,19 @@ The case is analogous to that of the term 'bhagavat [^fn_0].'
 अथ ब्रह्म-शब्दस्यानेकार्थ-मुख्य-वृत्तत्वे ऽप्य् एतत्-सूत्रस्थस्य तस्यार्थ-स्वाभाव्यात् पुरुषोत्तम-परत्वम् उच्यते । 
 </details>
 
+<details><summary>Ranga-Varadau</summary>
+
+In cases where, on account of the association of a small modicum of that quality, other things than He are meant (by the word Brahman), it must be used in a secondary sense; because it is improper to postulate a variety of meanings (for it), as (it is improper) in the case also of the word Bhagavat. (Note 11)
+
+> **Note 11:** The word Bhagavat means the Divine Lord. It is, however, used frequently enough as a term of respect in association with the names of great and holy men, such as Vyāsa, Bodhāyana, etc. It is held that in all such cases the applicability of the word as a term of respect is due to the fact of such men possessing more or less the godly qualities of the Divine Lord.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उक्त गुणों से आंशिक सम्बन्ध होने से अन्यों के लिए प्रयुक्त ब्रह्म शब्द भगवत् शब्द की तरह औपचारिक मात्र है।
+</details>
+</details>
+
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -578,11 +622,12 @@ The case is analogous to that of the term 'bhagavat [^fn_0].'
 जिज्ञासा-कर्म-भूतं **ब्रह्म** ।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The Lord only is enquired into, for the sake of immortality, by all those who are afflicted with the triad of pain. Hence the Lord of all is that Brahman which, according to the Sūtra, constitutes the object of enquiry. 
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -663,5 +708,18 @@ The Lord only is enquired into, for the sake of immortality, by all those who ar
 
 अतो ब्रह्मशब्दस्योक्तरीत्या भगवत्येव मुख्यत्वं युक्तम् । 
 
+</details>
+
+<details><summary>Ranga-Varadau</summary>
+
+For the sake of attaining immortality, He alone has to be desired and to be known by (all) those who are afflicted with the three miseries. Hence, the Lord of All is indeed the Brahman who forms the object of (our present) enquiry. (Note 12)
+
+> **Note 12:** The 'three miseries' are the three kinds of miseries known as the Ādhyātmika, i.e., those which are due to one's self, the Ādhidaivika, those that arise out of deities or are of supernatural origin, and the Ādhibhautika, those that arise out of natural causes and beings. For example, fever and other such diseases, anger, desire, and other such passions form the misery known as the Ādhyātmika. Thunder, storm, lightning, etc., produce the Ādhidaivika misery. The Ādhibhautika misery results from ghosts, devils, etc.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+त्रितापों से तप्त और आतुर संसारी जीवों को अमरता और शान्ति प्राप्त करने के लिए वह सर्वेश्वर ही जिज्ञास्य हैं। जिस ब्रह्म की जिज्ञासा की जाती है वह सर्वेश्वर ही हैं।
+</details>
 </details>
 
