@@ -23,6 +23,14 @@ title = "०० तनियन्"
 नमाम्यहं द्राविड वेदसागरम् ॥
 </details>
 
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Worship do I the Ocean of Tamil Vedas,  
+The aggregate of the Upaniṣads, having thousands of branches, spelt out by Śaṭhakopa,  
+The ambrosia for God-lovers,  
+Which regales all alike [the denizens of the Universe as well as the Supreme Lord, the granter of all felicities]
+</details>
+
 <details><summary>गरणि-प्रतिपदार्थः - ०१</summary>
 
 भक्त अमृतं = भक्तर अमृतवन्नु, विश्वजन = जगत्तिन ऎल्ल जनरु, अनुमोदनं = ऒप्पुवन्थाद्दन्नु, सर्व = ऎल्ल बगॆय, अर्थ = अभिलाषॆगळन्नु \(बेडिकॆगळन्नु\), दं = नीडतक्कद्दन्नु, श्रीशठगोप वाङ्मयं = श्रीशठगोपर श्रीसूक्तिगळन्नु, सहस्रशाखा = साविर शाखॆगळुळ्ळ, उपनिषत् = उपनिषत्तिन, समागम् = सङ्कलनवन्नु \(कूडिकॆयन्नु\), द्राविड = तमिळु भाषॆय, वेदसागरम् = वेदवॆम्ब सागरवन्नु, अहम् = \(पादसेवकनाद\) नानु, नमामि = नमस्करिसुत्तेनॆ. 
@@ -55,6 +63,11 @@ title = "०० तनियन्"
 
 ’तिरु’ ’वाय्’ ’मॊऴि’ ऎम्ब मूरु पदगळु कूडि आगिरुवुदु ’तिरुवाय् मॊऴि’. ’तिरु’ ऎम्बुदक्कॆ “श्रीदेवि, सम्पत्तु, सॊबगु, भाग्य, दैवत्व, सत्कर्म, श्रेष्ठ, पवित्र, माङ्गल्य” ऎन्दु मुन्तागि अर्थबरुत्तदॆ. ’वाय्’ ऎन्दरॆ बायि. ’मॊऴि’ ऎन्दरॆ “मातु, भाषॆ”. ’वाय् मॊऴि’ ऎम्बुदु ऒट्टुगूडिसिदरॆ “बायिमातु, बायिन्द हॊरबिद्द मातु” ऎन्दु अर्थ बरुत्तदॆ. भगवन्तन दिव्यवाणियाद वेदगळ हागॆये भगवत्कृपॆयिन्द शठगोपमुनिय बायिन्द हॊरबिद्द अमृतवाणि इदु. ई मूरु पदगळ अर्थगळन्नू कूडिसि हेळुवुदादरॆ, ’तिरुवाय् मॊऴि’गॆ ऒन्दॊन्दु जोडणॆयिन्द बरुव ऒट्टु अर्थवु हॊन्दिकॆयागुत्तदॆ. “तिरुवा – मॊऴि” ऎन्दु व्यक्ति प्रामुख्यतॆयिन्द हेळुवाग ’श्रीसूक्ति, पवित्रवाद बायिन्द हॊम्मिद मातु” ऎन्दागुत्तदॆ. हागल्लदॆ, “तिरु-वाय् मॊऴि” ऎन्दु वाक् प्राधान्यतॆयिद हेळुवाग अदु “पवित्रवाद बायिमातु” ऎन्दागुत्तदॆ. हॆसरे हीगॆ बगॆबगॆयागि बिडिसि विवरिसबहुदादरॆ, अदर विषयद विमर्शनॆय कॆलस तिळिदवर कैयल्लि ऎष्टु अद्भुतवो\! ऎष्टु आश्चर्यकरवो\! ऎष्टु आनन्दकरवो\!
 </details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+Tiruvāymoḻi is likened to an ocean. Once upon a time, the ocean was churned and the ambrosia, that came up, was offered to the Devas, the Lord’s devotees. Likewise, Tiruvāymoḻi feeds the devotees with the nectarean sweetness of its contents. Again, the ocean delights the beholders, one and all, any length of time. Similarly, Tiruvāymoḻi, the ‘Drāviḍa Veda Sāgaraṃ’, regales one and all in the whole Universe, from the Supreme Lord downwards, without satiety.
+</details>
 </details>
 
 ## ०२ तिरुवऴुदि नाडॆन्
@@ -75,6 +88,14 @@ title = "०० तनियन्"
 मरुविनिय वण् पॊरुनलॆन्ऱुम्, - अरुमऱैहळ्  
 अन्दादि शॆय्दानडियिणैयेयॆप्पॊऴुदुम्,  
 शिन्दियाय् नॆञ्ङे तॆळिन्दु.
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+My mind! thou shalt, for ever, contemplate, as your sole refuge,  
+The feet of the one [Saint Nammāḻvār], who rendered the abstruse Sanskrit Veda, in lucid Tamil verses,  
+Skilfully composed, adoring, as well, his birthplace, namely,  
+*Teṉkurukūr*, in the region called *Tiruvaḻuti* and the exhilarating river *Tāmraparṇi* on whose bank it stands.
 </details>
 
 <details><summary>गरणि-प्रतिपदार्थः - ०२</summary>
@@ -119,6 +140,14 @@ title = "०० तनियन्"
 पादङ्गळ् यामुडैय पऱ्ऱु.
 </details>
 
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Leaning, as I do, on the feet of Śaṭhakopa, my Sire,  
+I am above wants; I shall adore none  
+But those whose mind and mouth venerate *Tirunakari*,  
+His birth place.
+</details>
+
 <details><summary>गरणि-प्रतिपदार्थः - ०३</summary>
 
 मनत्तालुम् = मनस्सिनिन्दलू, वायालुम् = मातिनिन्दलू, वण् = सॊबगिन, कुरुहूर् = तिरुक्कूरुहूरन्नु, पेणुम् = आश्रयिसुव, इनत्तारै = गोष्ठियवरन्नु, अल्लादु = अल्लदॆ, \(बेरॆ यारन्नू\), इऱैञ्जेन् = नमस्करिसुवुदिल्ल, तनत्तालुम् = धनदिन्दलू, एदुम् = स्वल्पवादरू, कुऱैवु इलेन् = कॊरतॆ इल्लदवनागिद्देनॆ, ऎन्दै = नन्न तन्दॆयाद \(स्वामियाद\), शडहोपन् = शठगोपन, पादङ्गळ् = पादगळु \(तिरुवडिगळु\), यामुडैय = नम्म, पऱ्ऱु = आश्रयाधार. 
@@ -155,6 +184,14 @@ title = "०० तनियन्"
 वाय्न्द मलर् प्पादम् वणङ्गिन्ऱेन् – आय्न्द पॆरुम्   
 शीरार् शडहोपन् शॆन्दमिळ् वेदन्दरिक्कूम्  
 पेराद उळ्ळम् पॆऱ.
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+I adore the comely feet of Saint Rāmānuja of unrivalled fame,  
+So as to acquire a mind which shall stand rivetted to the Chaste Tamil Vedas,  
+Yielded by Caṭakōpaṉ, the repository of all auspicious qualities,  
+Absolutely free from all blemishes.
 </details>
 
 <details><summary>गरणि-प्रतिपदार्थः - ०४</summary>
@@ -195,6 +232,13 @@ title = "०० तनियन्"
 इदत्ता यिरामानुजन्.
 </details>
 
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Caṭakōpaṉ was the mother, who yielded the Tamil Vedas, in a thousand stanzas, extolling the glory of *Araṅkar* (Lord Raṅganātha), Enshrined in the walled city of Śrīraṅgam, surrounded by luxurious orchards;  
+Rāmānuja is, however, the beneficent foster-mother,  
+Who sedulously nurtured these songs and made them flourish in our midst.
+</details>
+
 <details><summary>गरणि-प्रतिपदार्थः - ०५</summary>
 
 वान् = आकाशवॆल्लवन्नू, तिहऴुम् = बॆळगिसुव, शोलै = तोपुगळिन्दलू, मदिळ् = कोटॆगळिन्दलू \(एळु प्राकारगळिन्दलू\) कूडिद, आङ्गर् = श्रीरङ्गनाथर, वण् पुहऴ् मेल् = दिव्यसुन्दरवाद कीर्तिय विषयवागि, आन्ऱ = गाढवू, विस्तारवू, परमश्रेश्ठवू आगिरुव, तमिऴ् मऱैहळ् = तमिळिन वेदगळाद, आयिरमुम् = ऒन्दु साविर पाशुरगळन्नू, ईन्ऱ = हडॆद, मुदल् ताय् = मॊदल तायि, शडहोपन् = श्रीशठगोपरु, मॊय् बाल् = शक्तियिन्द, वळर् त्त = \(अदन्नु\) बॆळॆसिद, इदम् = हितवाद, ताय् = तायि, इरामानुशन् = श्रीरामानुजरु. 
@@ -233,6 +277,15 @@ title = "०० तनियन्"
 याऴिनिशैवेदत्तियिल्.
 </details>
 
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+The tuneful songs of Tiruvāymoḻi of Vedic excellence,  
+Composed by Nammāḻvār, the chieftain of Kurukūr,  
+Elucidate the *nature of the Supreme Lord*.  
+The *nature of the eternal soul (Jīva), the means for attaining the Lord*,  
+*The end or the final goal and the impediments thereto*.
+</details>
+
 <details><summary>गरणि-प्रतिपदार्थः - ०६</summary>
 
 मिक्क = सर्वोत्तमनाद, इऱै = भगवन्तन \(परमात्मन\), निलैयुम् = स्वरूपस्वभावगळन्नू, मॆय्याम् = नित्यवाद \(सत्यवाद\), उयिर् = जीवात्मन, निलैयुम् = स्वरूपस्वभावगळन्नू, तक्क = योग्यवाद, नॆऱियुम् = मार्ग \(उपाय\)वन्नू, तडै आहि = अदक्कॆ तडॆयागिरुव \(अड्डियागिरुव\) तॊक्कु= अल्प \(हेय\)वाद, इयलुम् = स्वभाववाद, ऊऴ् = हिन्दिनिन्द बन्द, विनैयुम् = बाळिन कर्तव्यगळ \(परमपुरुषार्थद\) स्वरूपवन्नू, ओदुम् = तिळिसुव, कुरुहैयर् कोन् = तिरुक्कूरुहूरिनवर ऒडॆयन \(यजमानन\), याऴिन् = वीणॆय, इशै = नादवु \(गानवु\), वेदत्तु = वेदद, इयल् = स्वरूप.
@@ -246,5 +299,10 @@ title = "०० तनियन्"
 <details><summary>गरणि-विस्तारः - ०६</summary>
 
 ई तनि श्रीशठगोपवाङ्मयवाद तिरुवाय् मॊऴियिन्द तिळियबहुदाद्देनु ऎम्बुदन्नु तिळिसुत्तदॆ. तिरुमन्त्रद अर्थवन्नु ऐदु विषयगळागि विङ्गडिसि, अदन्नु ’अर्थपञ्चक’ ऎन्दु करॆयुत्तारॆ. सर्वेश्वरनू आदिकारणनू आद परमात्मन स्वरूपवेनु? अवनन्नु पडॆयबयसुव चेतनन ’स्वरूपवेनु? परमात्मनन्नु चेतननु पडॆयुवुदक्कॆ मार्ग \(उपाय\)वेनु? चेतनन ई प्रयत्नदल्लि अड्डिमाडुव प्रतिबन्धकगळ स्वरूपवेनु? आ प्रतिबिन्धकगळन्नु तॊलगिसिद बळिक पडॆयबहुदाद हलद स्वरूपवेनु? ई ऐदु ’अर्थपञ्चक’गळु. इवक्कॆ उत्तरवागि – परमात्मने ऎल्लक्कू परनु, परमात्मनिगॆ शेषभूतनागिरुववनु चेतननु, परमात्मनन्नु पडॆयुवुदक्कॆ शरणागतिये सरळवाद मार्ग, \(अदे सुलभोपाय\), अनित्यवाद नाशहॊन्दतक्क देहवन्ने नित्यवॆन्दु तिळियुवुदु चेतनन उज्जीवनक्कॆ प्रतिबन्धक, नाशवल्लद नित्यकैङ्कर्यद स्वरूपवन्नु पडॆयुवुदे परमपुरुषार्थ \(फल\) – ऎम्बुदन्नु बिडिसि बिडिसि हेळुवुदु तिरुवाय् मॊऴि. वीणॆय गानदन्तॆ हृदयवन्नु मिडियुवन्थ अत्यन्त माधुर्यवुळ्ळद्दागि चेतननु शाश्वत सुखवन्नु पडॆयुवुदक्कॆ मार्गदर्शकवागि, वेदस्वरूपवे आगिदॆ ई तिरुवाय् मॊऴि.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+These five topics dealt with in Tirumantra, (Aum Namo Nārāyaṇāya) are elaborated upon, time and again, in Tiruvāymoḻi. The Lord is Supreme, the individual souls are His sole servitors, loving surrender unto His Sweet grace, the sole means of attaining Him, the deceitful knowledge, resulting in the individual soul straying away into the domain of sensual pleasures through the media of the foul bodies, constitutes the impediment to the attainment of the Lord, service to the Lord, without break or blemish, is the ultimate goal.
 </details>
 </details>

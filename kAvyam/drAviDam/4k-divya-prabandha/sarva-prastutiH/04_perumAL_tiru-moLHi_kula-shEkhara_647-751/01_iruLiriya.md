@@ -3,6 +3,8 @@ title = "०१ इरुळिरियच्चुडर् मणिहळि
 
 +++
 
+<details><summary>सर्वा अवतारिकाः</summary>
+
 <details><summary>माधवक्कण्णन् (En) - अवतारिका</summary>
 
 [[P1]] श्री:  
@@ -135,6 +137,7 @@ What a great line! Such a magnanimous AzhwAr! Obviously it is befitting to addre
 चेरऩ् कुलचेकरऩ् मुटिवेन्तर् चिकामणिये  
 कुलचेकरप्पॆरुमाळ् तिरुवटिकळे चरणम्  
 [[P15]] Ist Decad - मुतल् पत्तु
+</details>
 </details>
 
 ## ०१ इरुळिरियच्चुडर् मणिहळिमैक्कूम्
