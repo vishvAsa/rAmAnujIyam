@@ -495,11 +495,7 @@ para **salvar** a aquellos que **están atrapados** en el mar del saṁsāra.
 
 शिष्य कृत्य अदिगारम् सम्पूर्णम्
 
-श्री:
-
 श्रीअरविन्दवल्लि समेद श्रीबत्रिनाद परब्रह्मणे नम:
-
-अदिगारम् ३२
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>

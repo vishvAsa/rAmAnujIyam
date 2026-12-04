@@ -429,9 +429,5 @@ de seis palabras (si esa palabra compuesta **se toma** como una sola palabra);
 
 उडैयवर् तिरुवडिगळ् सरणम् पुगुन्द नम् तूप्पुल् पिळ्ळै तिरुवडिगळे सरणम्
 
-श्री:
-
 श्रीअरविन्दवल्लि समेद श्रीबत्रिनाद परब्रह्मणे नम:
-
-अदिगारम् २९
 </details>
