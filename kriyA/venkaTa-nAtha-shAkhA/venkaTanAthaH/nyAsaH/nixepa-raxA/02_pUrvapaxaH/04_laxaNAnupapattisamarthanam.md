@@ -683,21 +683,114 @@ the injunction of another heavy means is incoherent. Nor is pride in carrying ou
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-इति स्फुट-प्रतिपन्न-रक्षितृत्व-वरणस्य दुर्-अपह्नवत्वात् ।  
-यदि च विरोध-भयाद् ऐकार्थ्यं कल्प्यते, तदा विशदार्थ-गोप्तृत्व-वचन-विरोधाद् भगवति च गोप्तृत्वातिरिक्तोपायत्वस्य दुर्-निरूपत्वाद् उपाय-प्रार्थना-शब्दो ऽपि रक्षापेक्षा-पर-पर्याय एव कल्पयितुं युक्तः । अस्त्व् एवम् इति चेन् न, रक्षितृ-व्युदासेन "सांप्रतं त्व् एष उपायार्थैकवाचकः" इति निष्कर्ष-विरोधाद् एव । अत्यन्त-व्यहताव् अन्यतर-परित्यागेन अर्थ-व्यवस्था अस्तु इति चेन् न; किं परित्याज्यम्, किं वा परिग्राह्यम् इति नियामकाभावेनोभय-परित्याग-प्रसङ्गात् । तथा च सति कृतं व्यसनेन ॥
+इति स्फुट-प्रतिपन्न-रक्षितृत्व-वरणस्य दुर्-अपह्नवत्वात् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-If it is said, “There is a fixed arrangement: prapatti belongs to those who know what is in conformity with their own true nature; worship belongs to the others,” no. For it has already been said that ignorance of that on the part of Vyasa and others is impossible; and even if others do not know it, because of its mere lightness their exclusive acceptance of it would be very hard to prevent. Verse 3 That bhakti is opposed to one whose true nature has awakened - this too is hated by teachers such as Vyasa. We are not able to listen to it. Verse 4 If opposition to one’s nature were because of conflict with eligibility, that would be equal in bhakti and prapatti, because both have their own special eligibilities. Therefore bhakti is not lacking in conformity with the true nature of the self.
+If it is said, “There is a fixed arrangement: prapatti belongs to those who know what is in conformity with their own true nature;
 </details>
 
 <details><summary>मूलम्</summary>
 
-इति स्फुट-प्रतिपन्न-रक्षितृत्व-वरणस्य दुर्-अपह्नवत्वात् ।  
-यदि च विरोध-भयाद् ऐकार्थ्यं कल्प्यते, तदा विशदार्थ-गोप्तृत्व-वचन-विरोधाद् भगवति च गोप्तृत्वातिरिक्तोपायत्वस्य दुर्-निरूपत्वाद् उपाय-प्रार्थना-शब्दो ऽपि रक्षापेक्षा-पर-पर्याय एव कल्पयितुं युक्तः । अस्त्व् एवम् इति चेन् न, रक्षितृ-व्युदासेन "सांप्रतं त्व् एष उपायार्थैकवाचकः" इति निष्कर्ष-विरोधाद् एव । अत्यन्त-व्यहताव् अन्यतर-परित्यागेन अर्थ-व्यवस्था अस्तु इति चेन् न; किं परित्याज्यम्, किं वा परिग्राह्यम् इति नियामकाभावेनोभय-परित्याग-प्रसङ्गात् । तथा च सति कृतं व्यसनेन ॥
+इति स्फुट-प्रतिपन्न-रक्षितृत्व-वरणस्य दुर्-अपह्नवत्वात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यदि च विरोध-भयाद् ऐकार्थ्यं कल्प्यते, तदा विशदार्थ-गोप्तृत्व-वचन-विरोधाद् भगवति च गोप्तृत्वातिरिक्तोपायत्वस्य दुर्-निरूपत्वाद् उपाय-प्रार्थना-शब्दो ऽपि रक्षापेक्षा-पर-पर्याय एव कल्पयितुं युक्तः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+worship belongs to the others,” no. For it has already been said that ignorance of that on the part of Vyasa and others is impossible;
+</details>
+
+<details><summary>मूलम्</summary>
+
+यदि च विरोध-भयाद् ऐकार्थ्यं कल्प्यते, तदा विशदार्थ-गोप्तृत्व-वचन-विरोधाद् भगवति च गोप्तृत्वातिरिक्तोपायत्वस्य दुर्-निरूपत्वाद् उपाय-प्रार्थना-शब्दो ऽपि रक्षापेक्षा-पर-पर्याय एव कल्पयितुं युक्तः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अस्त्व् एवम् इति चेन् न, रक्षितृ-व्युदासेन "सांप्रतं त्व् एष उपायार्थैकवाचकः" इति निष्कर्ष-विरोधाद् एव ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+and even if others do not know it, because of its mere lightness their exclusive acceptance of it would be very hard to prevent.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अस्त्व् एवम् इति चेन् न, रक्षितृ-व्युदासेन "सांप्रतं त्व् एष उपायार्थैकवाचकः" इति निष्कर्ष-विरोधाद् एव ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अत्यन्त-व्यहताव् अन्यतर-परित्यागेन अर्थ-व्यवस्था अस्तु इति चेन् न;
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Verse 3 That bhakti is opposed to one whose true nature has awakened - this too is hated by teachers such as Vyasa. We are not able to listen to it.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अत्यन्त-व्यहताव् अन्यतर-परित्यागेन अर्थ-व्यवस्था अस्तु इति चेन् न;
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+किं परित्याज्यम्, किं वा परिग्राह्यम् इति नियामकाभावेनोभय-परित्याग-प्रसङ्गात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Verse 4 If opposition to one’s nature were because of conflict with eligibility, that would be equal in bhakti and prapatti, because both have their own special eligibilities.
+</details>
+
+<details><summary>मूलम्</summary>
+
+किं परित्याज्यम्, किं वा परिग्राह्यम् इति नियामकाभावेनोभय-परित्याग-प्रसङ्गात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तथा च सति कृतं व्यसनेन ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Therefore bhakti is not lacking in conformity with the true nature of the self.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तथा च सति कृतं व्यसनेन ॥
 </details>
 
 </details>
@@ -705,20 +798,134 @@ If it is said, “There is a fixed arrangement: prapatti belongs to those who kn
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 नन्व् अनिष्ट-निवर्तकत्वापेक्षया गोप्तृत्व-वरणम्,  
-इष्ट-प्रापकत्वापेक्षयोपायत्व-वाचो-युक्तिः । उभय-साधारणं तु स्वरूपम् अपेक्षित-प्रदातृत्व-मात्रत्वम्, इष्ट-प्राप्तेर् अनिष्ट-निवृत्तेश् च अपेक्षितत्वाविशेषात् । तथा च शिष्य-अनुयुक्तस्य भगवतो भाष्यकारस्य अनुशासनम् इति संप्रदायानुगतम्, "प्रपत्तिः-विश्वासः; सकृत्-प्रार्थना-मात्रेण अपेक्षितं दास्यतीति विश्वास-पूर्वकं प्रार्थनम् इति यावद् इति" । तथा च स्तुति-व्याजेन अनुसन्दधे, "नित्य-दास्यं दास्यतीति" विश्वास-पूर्वकं भगवन्तं नित्य-किंकरतां प्रार्थये इति । अतो न विरोध इति; तद् अपि न, "सांप्रतं त्व् एष उपायार्थैकवाचकः" इति प्रागुक्त-विरोधाद् एव । इष्ट-प्रापकत्व-लक्षणोदाहरण-विशेषापेक्षयेदं वचनम् इति चेन् न; "मोक्षार्थ-प्रकरणाद् अनिष्ट-निवृत्तेर् अपि तत्रावश्यंभावित्वात् उपायार्थैकवाचकः" इति निष्कर्ष-अयुक्तेः ॥
+इष्ट-प्रापकत्वापेक्षयोपायत्व-वाचो-युक्तिः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-For it is enjoined precisely as the cause of attaining that true nature; and even in the state of release from all limiting adjuncts it continues, like the true nature itself. And so it is recited by those who dwell in the city of Kashmir: What is the form of the means to liberation? The two syllables: bhakti. And what is the form of liberation? The two syllables: bhakti. Otherwise, even the prayer for eternal service through prapatti would be impossible. If it is said, “When the Lord protects by mere relation, according to the principle of the mother-cow and the calf, another means is improper to the true nature, like giving wages for milk,” no. For then there would also be the consequence that choosing Him as protector and the rest, which are included in prapatti, are improper. If it is said, “There too, what is beyond knowledge of the relation and faith in His protectorship is improper and should be disregarded,” no. Verse 5 If He is protector by relation alone, there is no need for knowledge of that relation and the rest. But if that is needed from scripture, the same applies to prayer and the like. If it is said, “Acceptance of agency in one who is not an agent is contradictory,” no. For then the agency in service, which you accept, would also have the consequence of being opposed to the self’s true nature. Nor do we hold, as the Sankhyas do, that the self, though dependent on the Lord, is by nature utterly non-agent. That is rejected by sutras such as “The self is an agent, because scripture has meaning.” And in the very last chapter of the Bhagavad Gita, the nature of the contemplation of non-agency is purified by the verses beginning “These
+For it is enjoined precisely as the cause of attaining that true nature; and even in the state of release from all limiting adjuncts it continues, like the true nature itself.
 </details>
 
 <details><summary>मूलम्</summary>
 
 नन्व् अनिष्ट-निवर्तकत्वापेक्षया गोप्तृत्व-वरणम्,  
-इष्ट-प्रापकत्वापेक्षयोपायत्व-वाचो-युक्तिः । उभय-साधारणं तु स्वरूपम् अपेक्षित-प्रदातृत्व-मात्रत्वम्, इष्ट-प्राप्तेर् अनिष्ट-निवृत्तेश् च अपेक्षितत्वाविशेषात् । तथा च शिष्य-अनुयुक्तस्य भगवतो भाष्यकारस्य अनुशासनम् इति संप्रदायानुगतम्, "प्रपत्तिः-विश्वासः; सकृत्-प्रार्थना-मात्रेण अपेक्षितं दास्यतीति विश्वास-पूर्वकं प्रार्थनम् इति यावद् इति" । तथा च स्तुति-व्याजेन अनुसन्दधे, "नित्य-दास्यं दास्यतीति" विश्वास-पूर्वकं भगवन्तं नित्य-किंकरतां प्रार्थये इति । अतो न विरोध इति; तद् अपि न, "सांप्रतं त्व् एष उपायार्थैकवाचकः" इति प्रागुक्त-विरोधाद् एव । इष्ट-प्रापकत्व-लक्षणोदाहरण-विशेषापेक्षयेदं वचनम् इति चेन् न; "मोक्षार्थ-प्रकरणाद् अनिष्ट-निवृत्तेर् अपि तत्रावश्यंभावित्वात् उपायार्थैकवाचकः" इति निष्कर्ष-अयुक्तेः ॥
+इष्ट-प्रापकत्वापेक्षयोपायत्व-वाचो-युक्तिः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+उभय-साधारणं तु स्वरूपम् अपेक्षित-प्रदातृत्व-मात्रत्वम्, इष्ट-प्राप्तेर् अनिष्ट-निवृत्तेश् च अपेक्षितत्वाविशेषात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+And so it is recited by those who dwell in the city of Kashmir: What is the form of the means to liberation? The two syllables: bhakti. And what is the form of liberation? The two syllables: bhakti.
+</details>
+
+<details><summary>मूलम्</summary>
+
+उभय-साधारणं तु स्वरूपम् अपेक्षित-प्रदातृत्व-मात्रत्वम्, इष्ट-प्राप्तेर् अनिष्ट-निवृत्तेश् च अपेक्षितत्वाविशेषात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तथा च शिष्य-अनुयुक्तस्य भगवतो भाष्यकारस्य अनुशासनम् इति संप्रदायानुगतम्, "प्रपत्तिः-विश्वासः; सकृत्-प्रार्थना-मात्रेण अपेक्षितं दास्यतीति विश्वास-पूर्वकं प्रार्थनम् इति यावद् इति" ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Otherwise, even the prayer for eternal service through prapatti would be impossible. If it is said, “When the Lord protects by mere relation, according to the principle of the mother-cow and the calf, another means is improper to the true nature, like giving wages for milk,” no. For then there would also be the consequence that choosing Him as protector and the rest, which are included in prapatti, are improper.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तथा च शिष्य-अनुयुक्तस्य भगवतो भाष्यकारस्य अनुशासनम् इति संप्रदायानुगतम्, "प्रपत्तिः-विश्वासः; सकृत्-प्रार्थना-मात्रेण अपेक्षितं दास्यतीति विश्वास-पूर्वकं प्रार्थनम् इति यावद् इति" ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तथा च स्तुति-व्याजेन अनुसन्दधे, "नित्य-दास्यं दास्यतीति" विश्वास-पूर्वकं भगवन्तं नित्य-किंकरतां प्रार्थये इति । अतो न विरोध इति;
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+If it is said, “There too, what is beyond knowledge of the relation and faith in His protectorship is improper and should be disregarded,” no. Verse 5 If He is protector by relation alone, there is no need for knowledge of that relation and the rest.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तथा च स्तुति-व्याजेन अनुसन्दधे, "नित्य-दास्यं दास्यतीति" विश्वास-पूर्वकं भगवन्तं नित्य-किंकरतां प्रार्थये इति । अतो न विरोध इति;
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तद् अपि न, "सांप्रतं त्व् एष उपायार्थैकवाचकः" इति प्रागुक्त-विरोधाद् एव ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+But if that is needed from scripture, the same applies to prayer and the like. If it is said, “Acceptance of agency in one who is not an agent is contradictory,” no.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तद् अपि न, "सांप्रतं त्व् एष उपायार्थैकवाचकः" इति प्रागुक्त-विरोधाद् एव ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+इष्ट-प्रापकत्व-लक्षणोदाहरण-विशेषापेक्षयेदं वचनम् इति चेन् न;
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+For then the agency in service, which you accept, would also have the consequence of being opposed to the self’s true nature.
+</details>
+
+<details><summary>मूलम्</summary>
+
+इष्ट-प्रापकत्व-लक्षणोदाहरण-विशेषापेक्षयेदं वचनम् इति चेन् न;
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+"मोक्षार्थ-प्रकरणाद् अनिष्ट-निवृत्तेर् अपि तत्रावश्यंभावित्वात् उपायार्थैकवाचकः" इति निष्कर्ष-अयुक्तेः ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Nor do we hold, as the Sankhyas do, that the self, though dependent on the Lord, is by nature utterly non-agent. That is rejected by sutras such as “The self is an agent, because scripture has meaning.” And in the very last chapter of the Bhagavad Gita, the nature of the contemplation of non-agency is purified by the verses beginning “These
+</details>
+
+<details><summary>मूलम्</summary>
+
+"मोक्षार्थ-प्रकरणाद् अनिष्ट-निवृत्तेर् अपि तत्रावश्यंभावित्वात् उपायार्थैकवाचकः" इति निष्कर्ष-अयुक्तेः ॥
 </details>
 
 </details>
@@ -767,19 +974,192 @@ If it is said, “Then let there be a fixed arrangement of subject-matter accord
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-इति तस्यैकम् एव लक्षणत्वेन निर्देशात् । तद् अप्य् एक-देशतयाशेषोपलक्षणम् इति चेन् न; नियामक-अभावात् । प्रत्युत विशेषणान्तर-व्यवच्छेद्यासिद्धिश्च प्राग् एवोक्ता । नाप्य् अनेकं लक्षणम्, सर्वेषां यथा-अयथम् अव्याप्ति-आदि-दोषात् । नापि तृतीयः, तथा हि – किम् इदं प्रकार-प्रतिपादनं प्रयाजादिवद् अङ्गतया व्यापकत्वेन, यद्वा आग्नेयादि-षट्कवत्-करण-भूत-समुदायैकदेश-निष्कर्ष-आत्मना, उत व्यापकत्व-परस्पर-व्यभिचारित्वाभ्यां संभावना-मात्रेण इति? आद्ये नैरपेक्ष्य-वाद-विरोधः; प्रातिकूल्य-वर्जनादिना भक्तेर् इव दुष्करत्वम्; षड्-अतिरिक्ताङ्ग्य्-असिद्धिश् च । अङ्ग-पञ्चकेन अङ्गिना च षाड्विध्यम् इदम् इति चेत्, किम् अत्र प्रमाणम्? उक्तानपपत्तिर् इति चेन् न; कस्य अङ्गत्वम्, केषाम् अङ्गत्वम् इति विवेचकाभावात् ॥
+इति तस्यैकम् एव लक्षणत्वेन निर्देशात् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-For the consequence that it would be non-primary has already been stated. And what sort of incapacity is this arrangement based upon? Is it of the nature of inability for the very form of upasana, or also of the nature of inability for karma and the like that, directly or indirectly, bring that about? Not the first; for then there would follow the abandonment of being a traveler in the desert- wilderness of karma-yoga and the like. Not the second; for such incapacity is not possible in all human persons other than animals, plants, and the like. For there are many causes of that, such as remembrance, chanting, and prostration, which are very easy indeed, and which bring it about indirectly. As the blessed Parasara says, “What exertion is there in remembering Him?” And Saunaka says, “What great burden is there in the name of Hari?” The statement “The anjali is the supreme seal,” and the like, should also be seen. Otherwise, there would be the danger of ineligibility even in prapatti, because there is no difference. For that too, by statements such as “Those who resort to Me alone,” must necessarily be admitted to be something that brings that about indirectly. If it is said, “One whose prarabdha is inclined toward enjoyment is eligible for bhakti, and one turned away from it is eligible for prapatti,” no.
+For the consequence that it would be non-primary has already been stated.
 </details>
 
 <details><summary>मूलम्</summary>
 
-इति तस्यैकम् एव लक्षणत्वेन निर्देशात् । तद् अप्य् एक-देशतयाशेषोपलक्षणम् इति चेन् न; नियामक-अभावात् । प्रत्युत विशेषणान्तर-व्यवच्छेद्यासिद्धिश्च प्राग् एवोक्ता । नाप्य् अनेकं लक्षणम्, सर्वेषां यथा-अयथम् अव्याप्ति-आदि-दोषात् । नापि तृतीयः, तथा हि – किम् इदं प्रकार-प्रतिपादनं प्रयाजादिवद् अङ्गतया व्यापकत्वेन, यद्वा आग्नेयादि-षट्कवत्-करण-भूत-समुदायैकदेश-निष्कर्ष-आत्मना, उत व्यापकत्व-परस्पर-व्यभिचारित्वाभ्यां संभावना-मात्रेण इति? आद्ये नैरपेक्ष्य-वाद-विरोधः; प्रातिकूल्य-वर्जनादिना भक्तेर् इव दुष्करत्वम्; षड्-अतिरिक्ताङ्ग्य्-असिद्धिश् च । अङ्ग-पञ्चकेन अङ्गिना च षाड्विध्यम् इदम् इति चेत्, किम् अत्र प्रमाणम्? उक्तानपपत्तिर् इति चेन् न; कस्य अङ्गत्वम्, केषाम् अङ्गत्वम् इति विवेचकाभावात् ॥
+इति तस्यैकम् एव लक्षणत्वेन निर्देशात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तद् अप्य् एक-देशतयाशेषोपलक्षणम् इति चेन् न; नियामक-अभावात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+And what sort of incapacity is this arrangement based upon? Is it of the nature of inability for the very form of upasana,
+</details>
+
+<details><summary>मूलम्</summary>
+
+तद् अप्य् एक-देशतयाशेषोपलक्षणम् इति चेन् न; नियामक-अभावात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+प्रत्युत विशेषणान्तर-व्यवच्छेद्यासिद्धिश्च प्राग् एवोक्ता ।  
+नाप्य् अनेकं लक्षणम्, सर्वेषां यथा-अयथम् अव्याप्ति-आदि-दोषात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+or also of the nature of inability for karma and the like that, directly or indirectly, bring that about? Not the first; for then there would follow the abandonment of being a traveler in the desert- wilderness of karma-yoga and the like. Not the second;
+</details>
+
+<details><summary>मूलम्</summary>
+
+प्रत्युत विशेषणान्तर-व्यवच्छेद्यासिद्धिश्च प्राग् एवोक्ता ।  
+नाप्य् अनेकं लक्षणम्, सर्वेषां यथा-अयथम् अव्याप्ति-आदि-दोषात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नापि तृतीयः, तथा हि – किम् इदं प्रकार-प्रतिपादनं प्रयाजादिवद् अङ्गतया व्यापकत्वेन, यद्वा आग्नेयादि-षट्कवत्-करण-भूत-समुदायैकदेश-निष्कर्ष-आत्मना, उत व्यापकत्व-परस्पर-व्यभिचारित्वाभ्यां संभावना-मात्रेण इति?
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+for such incapacity is not possible in all human persons other than animals, plants, and the like. For there are many causes of that, such as remembrance, chanting, and prostration, which are very easy indeed, and which bring it about indirectly. As the blessed Parasara says, “What exertion is there in remembering Him?” And Saunaka says, “What great burden is there in the name of Hari?” The statement
+</details>
+
+<details><summary>मूलम्</summary>
+
+नापि तृतीयः, तथा हि – किम् इदं प्रकार-प्रतिपादनं प्रयाजादिवद् अङ्गतया व्यापकत्वेन, यद्वा आग्नेयादि-षट्कवत्-करण-भूत-समुदायैकदेश-निष्कर्ष-आत्मना, उत व्यापकत्व-परस्पर-व्यभिचारित्वाभ्यां संभावना-मात्रेण इति?
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+आद्ये नैरपेक्ष्य-वाद-विरोधः;
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+“The anjali is the supreme seal,” and the like, should also be seen.
+</details>
+
+<details><summary>मूलम्</summary>
+
+आद्ये नैरपेक्ष्य-वाद-विरोधः;
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+प्रातिकूल्य-वर्जनादिना भक्तेर् इव दुष्करत्वम्;
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Otherwise, there would be the danger of ineligibility even in prapatti, because there is no difference.
+</details>
+
+<details><summary>मूलम्</summary>
+
+प्रातिकूल्य-वर्जनादिना भक्तेर् इव दुष्करत्वम्;
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+षड्-अतिरिक्ताङ्ग्य्-असिद्धिश् च ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+For that too, by statements such as
+</details>
+
+<details><summary>मूलम्</summary>
+
+षड्-अतिरिक्ताङ्ग्य्-असिद्धिश् च ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अङ्ग-पञ्चकेन अङ्गिना च षाड्विध्यम् इदम् इति चेत्, किम् अत्र प्रमाणम्?
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+“Those who resort to Me alone,” must necessarily be admitted to be something that brings that about indirectly.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अङ्ग-पञ्चकेन अङ्गिना च षाड्विध्यम् इदम् इति चेत्, किम् अत्र प्रमाणम्?
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+उक्तानपपत्तिर् इति चेन् न;
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+If it is said, “One whose prarabdha is inclined toward enjoyment is eligible
+</details>
+
+<details><summary>मूलम्</summary>
+
+उक्तानपपत्तिर् इति चेन् न;
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+कस्य अङ्गत्वम्, केषाम् अङ्गत्वम् इति विवेचकाभावात् ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+for bhakti, and one turned away from it is eligible for prapatti,” no.
+</details>
+
+<details><summary>मूलम्</summary>
+
+कस्य अङ्गत्वम्, केषाम् अङ्गत्वम् इति विवेचकाभावात् ॥
 </details>
 
 </details>
@@ -807,23 +1187,173 @@ For inclination toward the enjoyment of prarabdha is possible even for the surre
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-इति वचनम् एवास्तीति चेन् न, प्रार्थनायाः शरणागतित्वं वदद्भिर् अनेकैर् विरोधात् । अङ्ग-भूतायाम् अपि तस्याम् अङ्गत्व-व्यपदेश औपचारिक एव इति चेन् न, न्यासे ऽपि तथा प्रसङ्गात् । अन्यतरस्य तर्हि अङ्गत्वम् अस्त्व् इति चेत्, तत् किम् एकस्य अत्यन्त-प्रतिक्षेपेण, उत 'उदिते जुहोति', 'अनुदिते जुहोति' इतिवत् व्यवस्थित-विकल्पवद् उभयोर् व्यवस्थापनया? यद्वा 'व्रीहिभिर् यजेत', 'यवैर् वा यजेत' इतिवत् यथारुचि प्राधान्य-विकल्पनेन इति? नाद्यः; कस्य प्रतिक्षेप इति नियामकाभावेनानिर्णयात् ।  
-[[P10]]  
-न द्वितीयः; व्यवस्थापक-अभावात् । न तृतीयः; वाकार-आद्य्-अभावे गत्य्-अन्तरे च सति प्रयोग-द्वय-फलित-प्रतिपत्त्य्-अनुष्ठानापूर्व-फल-बाध-युगलेन वा, प्रयोग-त्रय-फलित-प्रामाण्य-त्यागाप्रामाण्य-स्वीकार-त्यक्त-प्रामाण्य-स्वीकार-स्वीकृताप्रामाण्य-परित्याग-युगलेन वा प्रसिद्ध-अष्ट-दोष-विकल्प-स्वीकारानुपपत्तेः । समुदायैक-देश-निष्कर्षस् तु अङ्गाङ्गि-भाव-वचनान्तर-विरुद्धः । यस् तु संभावना-मात्र-पक्षः, सो ऽपि निष्प्रयोजनोपदेशतयातिमन्दः; 'षड्-विधा शरणागतिः', 'न्यासः पञ्चाङ्ग-संयुतः' इति वचनाक्षर-वैघट्याच् च । तद् अयं संग्रहः
+इति वचनम् एवास्तीति चेन् न, प्रार्थनायाः शरणागतित्वं वदद्भिर् अनेकैर् विरोधात् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-For complete aversion is impossible precisely because of the force of prarabdha; and slight aversion exists even among upasakas. For this very reason, the claim that eligibility for prapatti belongs to those who desire the removal of prarabdha is also refuted. Otherwise, as in the case of offering one’s entire property and the like, there would follow, for all surrendered persons, falling of the body at that very moment. If it is said, “Eligibility belongs to those who do not desire the arising of another body,” is that because they have determined that it is of the nature of suffering alone, or even when there is doubt about that? Not the first, because there is no proof. Not the second, because then there would also follow non-desire for the continuation of the present body. If it is said, “That too exists in some distressed persons,” no; for then it would follow for all.
+For complete aversion is impossible precisely because of the force of prarabdha; and slight aversion exists even among upasakas.
 </details>
 
 <details><summary>मूलम्</summary>
 
-इति वचनम् एवास्तीति चेन् न, प्रार्थनायाः शरणागतित्वं वदद्भिर् अनेकैर् विरोधात् । अङ्ग-भूतायाम् अपि तस्याम् अङ्गत्व-व्यपदेश औपचारिक एव इति चेन् न, न्यासे ऽपि तथा प्रसङ्गात् । अन्यतरस्य तर्हि अङ्गत्वम् अस्त्व् इति चेत्, तत् किम् एकस्य अत्यन्त-प्रतिक्षेपेण, उत 'उदिते जुहोति', 'अनुदिते जुहोति' इतिवत् व्यवस्थित-विकल्पवद् उभयोर् व्यवस्थापनया? यद्वा 'व्रीहिभिर् यजेत', 'यवैर् वा यजेत' इतिवत् यथारुचि प्राधान्य-विकल्पनेन इति? नाद्यः; कस्य प्रतिक्षेप इति नियामकाभावेनानिर्णयात् ।  
-[[P10]]  
-न द्वितीयः; व्यवस्थापक-अभावात् । न तृतीयः; वाकार-आद्य्-अभावे गत्य्-अन्तरे च सति प्रयोग-द्वय-फलित-प्रतिपत्त्य्-अनुष्ठानापूर्व-फल-बाध-युगलेन वा, प्रयोग-त्रय-फलित-प्रामाण्य-त्यागाप्रामाण्य-स्वीकार-त्यक्त-प्रामाण्य-स्वीकार-स्वीकृताप्रामाण्य-परित्याग-युगलेन वा प्रसिद्ध-अष्ट-दोष-विकल्प-स्वीकारानुपपत्तेः । समुदायैक-देश-निष्कर्षस् तु अङ्गाङ्गि-भाव-वचनान्तर-विरुद्धः । यस् तु संभावना-मात्र-पक्षः, सो ऽपि निष्प्रयोजनोपदेशतयातिमन्दः; 'षड्-विधा शरणागतिः', 'न्यासः पञ्चाङ्ग-संयुतः' इति वचनाक्षर-वैघट्याच् च । तद् अयं संग्रहः
+इति वचनम् एवास्तीति चेन् न, प्रार्थनायाः शरणागतित्वं वदद्भिर् अनेकैर् विरोधात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अङ्ग-भूतायाम् अपि तस्याम् अङ्गत्व-व्यपदेश औपचारिक एव इति चेन् न, न्यासे ऽपि तथा प्रसङ्गात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+For this very reason, the claim that eligibility for prapatti belongs to those who desire the removal of prarabdha is also refuted.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अङ्ग-भूतायाम् अपि तस्याम् अङ्गत्व-व्यपदेश औपचारिक एव इति चेन् न, न्यासे ऽपि तथा प्रसङ्गात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अन्यतरस्य तर्हि अङ्गत्वम् अस्त्व् इति चेत्, तत् किम् एकस्य अत्यन्त-प्रतिक्षेपेण, उत 'उदिते जुहोति', 'अनुदिते जुहोति' इतिवत् व्यवस्थित-विकल्पवद् उभयोर् व्यवस्थापनया?
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Otherwise, as in the case of offering one’s entire property and the like, there would follow, for all surrendered persons, falling of the body at that very moment. If it is said, “Eligibility belongs to those who do not desire the arising of another body,” is that because they have determined that it is of the nature of suffering alone,
+</details>
+
+<details><summary>मूलम्</summary>
+
+अन्यतरस्य तर्हि अङ्गत्वम् अस्त्व् इति चेत्, तत् किम् एकस्य अत्यन्त-प्रतिक्षेपेण, उत 'उदिते जुहोति', 'अनुदिते जुहोति' इतिवत् व्यवस्थित-विकल्पवद् उभयोर् व्यवस्थापनया?
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यद्वा 'व्रीहिभिर् यजेत', 'यवैर् वा यजेत' इतिवत् यथारुचि प्राधान्य-विकल्पनेन इति? नाद्यः;
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+or even when there is doubt about that?
+</details>
+
+<details><summary>मूलम्</summary>
+
+यद्वा 'व्रीहिभिर् यजेत', 'यवैर् वा यजेत' इतिवत् यथारुचि प्राधान्य-विकल्पनेन इति? नाद्यः;
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+कस्य प्रतिक्षेप इति नियामकाभावेनानिर्णयात् । [[P10]]  
+न द्वितीयः; व्यवस्थापक-अभावात् । न तृतीयः;
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Not the first, because there is no proof.
+</details>
+
+<details><summary>मूलम्</summary>
+
+कस्य प्रतिक्षेप इति नियामकाभावेनानिर्णयात् । [[P10]]  
+न द्वितीयः; व्यवस्थापक-अभावात् । न तृतीयः;
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+वाकार-आद्य्-अभावे गत्य्-अन्तरे च सति प्रयोग-द्वय-फलित-प्रतिपत्त्य्-अनुष्ठानापूर्व-फल-बाध-युगलेन वा, प्रयोग-त्रय-फलित-प्रामाण्य-त्यागाप्रामाण्य-स्वीकार-त्यक्त-प्रामाण्य-स्वीकार-स्वीकृताप्रामाण्य-परित्याग-युगलेन वा प्रसिद्ध-अष्ट-दोष-विकल्प-स्वीकारानुपपत्तेः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Not the second, because then there would also follow non-desire
+</details>
+
+<details><summary>मूलम्</summary>
+
+वाकार-आद्य्-अभावे गत्य्-अन्तरे च सति प्रयोग-द्वय-फलित-प्रतिपत्त्य्-अनुष्ठानापूर्व-फल-बाध-युगलेन वा, प्रयोग-त्रय-फलित-प्रामाण्य-त्यागाप्रामाण्य-स्वीकार-त्यक्त-प्रामाण्य-स्वीकार-स्वीकृताप्रामाण्य-परित्याग-युगलेन वा प्रसिद्ध-अष्ट-दोष-विकल्प-स्वीकारानुपपत्तेः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+समुदायैक-देश-निष्कर्षस् तु अङ्गाङ्गि-भाव-वचनान्तर-विरुद्धः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+for the continuation of the present body.
+</details>
+
+<details><summary>मूलम्</summary>
+
+समुदायैक-देश-निष्कर्षस् तु अङ्गाङ्गि-भाव-वचनान्तर-विरुद्धः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यस् तु संभावना-मात्र-पक्षः, सो ऽपि निष्प्रयोजनोपदेशतयातिमन्दः;
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+If it is said, “That too exists in some distressed persons,” no;
+</details>
+
+<details><summary>मूलम्</summary>
+
+यस् तु संभावना-मात्र-पक्षः, सो ऽपि निष्प्रयोजनोपदेशतयातिमन्दः;
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+'षड्-विधा शरणागतिः', 'न्यासः पञ्चाङ्ग-संयुतः' इति वचनाक्षर-वैघट्याच् च । तद् अयं संग्रहः
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+for then it would follow for all.
+</details>
+
+<details><summary>मूलम्</summary>
+
+'षड्-विधा शरणागतिः', 'न्यासः पञ्चाङ्ग-संयुतः' इति वचनाक्षर-वैघट्याच् च । तद् अयं संग्रहः
 </details>
 
 </details>

@@ -33,19 +33,97 @@ YOGAVALLĪ​ A Commentary (vyākhyā) on the Yogasūtra Composed by Śrī Ti.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्राचीनादेव कालात् नरा आध्यात्मिकाधिभौतिकाधिदैविकाभिधानैस्त्रिभिर्दुःखैर्मुहुर्मुहुः पीड्यमाना दुःखनिवृत्तये कृतप्रयत्ना अपि क्लेशान्निःशेषं निरसितुमक्षमा एव भवन्ति। निसर्गादेव करुणार्द्रहृदयाः प्राक्तना मुनिवरा भवनिमग्नं जनमुद्दिधीर्षवः काले काले प्रदेशे प्रदेशे च दुःखनिरसनोपायानधिजग्मुः। तत्त्वज्ञानानधिगम एव दुःखनिदानम्। तत्वज्ञानप्राप्तिरेव दुःखनिरसनोपाय इति चोपलेभिरे। भिन्नकालदेशेषूपलब्धमपि तत्वविषयाणामनेकत्वात् कयाचन विधया पञ्चधा सप्तधा वा विभक्त आसीदेष उपायः। प्रतिभागं चर्चिता विषयाः सूत्ररूपेण निबद्धा दर्शनमिति व्यपदेशं भेजिरे ।
+प्राचीनादेव कालात् नरा आध्यात्मिकाधिभौतिकाधिदैविकाभिधानैस्त्रिभिर्दुःखैर्मुहुर्मुहुः पीड्यमाना दुःखनिवृत्तये कृतप्रयत्ना अपि क्लेशान्निःशेषं निरसितुमक्षमा एव भवन्ति।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-Kṛṣṇamācārya (Tirumalai Krishnamacharya) Complete English Translation Editorial note: Sanskrit sūtras, cited scriptural passages, and technical terms are given in IAST transliteration. Sūtra numbers of the Samādhi-pāda are marked ‖ n ‖. Krishnamacharya's own interspersed verses (the "Yogavallī verses") are set as indented poetry. Nothing has been abridged; the whole text — Introduction, sūtra-by-sūtra commentary, colophon verses, explanatory Notes, Maxims, and Vidyās — is rendered in full. ‖ INTRODUCTION (BHŪMIKĀ) ‖ From the most ancient times, human beings — tormented again and again by the three kinds of suffering called ādhyātmika (arising from oneself), ādhibhautika (arising from other beings), and ādhidaivika (arising from divine or elemental forces) — even though they made efforts for the cessation of suffering, remain unable to eradicate afflictions completely. The great sages of old, whose hearts were by their very nature moist with compassion, wishing to lift up people sunk in worldly existence, discovered means for the removal of suffering, age after age and region after region. The very absence of knowledge of reality (tattva-jñāna) is the root cause of suffering; and the very attainment of knowledge of reality is the means for the removal of suffering — thus they realized. Although it was arrived at in different times and places, because the objects of reality are many, this means came to be divided, in some manner, into five kinds or seven.
+Kṛṣṇamācārya (Tirumalai Krishnamacharya) Complete English Translation Editorial note: Sanskrit sūtras, cited scriptural passages, and technical terms are given in IAST transliteration. Sūtra numbers of the Samādhi-pāda are marked ‖ n ‖. Krishnamacharya's own interspersed verses (the "Yogavallī verses") are set as indented poetry. Nothing has been abridged; the whole text — Introduction, sūtra-by-sūtra commentary, colophon verses, explanatory Notes, Maxims, and Vidyās — is rendered in full. ‖ INTRODUCTION (BHŪMIKĀ) ‖ From the most ancient times, human beings — tormented again and again by the three kinds of suffering called ādhyātmika (arising from oneself), ādhibhautika (arising from other beings), and ādhidaivika (arising from divine or elemental forces)
 </details>
 
 <details><summary>मूलम्</summary>
 
-प्राचीनादेव कालात् नरा आध्यात्मिकाधिभौतिकाधिदैविकाभिधानैस्त्रिभिर्दुःखैर्मुहुर्मुहुः पीड्यमाना दुःखनिवृत्तये कृतप्रयत्ना अपि क्लेशान्निःशेषं निरसितुमक्षमा एव भवन्ति। निसर्गादेव करुणार्द्रहृदयाः प्राक्तना मुनिवरा भवनिमग्नं जनमुद्दिधीर्षवः काले काले प्रदेशे प्रदेशे च दुःखनिरसनोपायानधिजग्मुः। तत्त्वज्ञानानधिगम एव दुःखनिदानम्। तत्वज्ञानप्राप्तिरेव दुःखनिरसनोपाय इति चोपलेभिरे। भिन्नकालदेशेषूपलब्धमपि तत्वविषयाणामनेकत्वात् कयाचन विधया पञ्चधा सप्तधा वा विभक्त आसीदेष उपायः। प्रतिभागं चर्चिता विषयाः सूत्ररूपेण निबद्धा दर्शनमिति व्यपदेशं भेजिरे ।
+प्राचीनादेव कालात् नरा आध्यात्मिकाधिभौतिकाधिदैविकाभिधानैस्त्रिभिर्दुःखैर्मुहुर्मुहुः पीड्यमाना दुःखनिवृत्तये कृतप्रयत्ना अपि क्लेशान्निःशेषं निरसितुमक्षमा एव भवन्ति।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+निसर्गादेव करुणार्द्रहृदयाः प्राक्तना मुनिवरा भवनिमग्नं जनमुद्दिधीर्षवः काले काले प्रदेशे प्रदेशे च दुःखनिरसनोपायानधिजग्मुः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+— even though they made efforts for the cessation of suffering, remain unable to eradicate afflictions completely. The great sages of old, whose hearts were by their very nature moist with compassion, wishing to lift up people sunk in worldly existence,
+</details>
+
+<details><summary>मूलम्</summary>
+
+निसर्गादेव करुणार्द्रहृदयाः प्राक्तना मुनिवरा भवनिमग्नं जनमुद्दिधीर्षवः काले काले प्रदेशे प्रदेशे च दुःखनिरसनोपायानधिजग्मुः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तत्त्वज्ञानानधिगम एव दुःखनिदानम्।  
+तत्वज्ञानप्राप्तिरेव दुःखनिरसनोपाय इति चोपलेभिरे।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+discovered means for the removal of suffering, age after age and region after region. The very absence of knowledge of reality (tattva-jñāna) is the root cause of suffering;
+</details>
+
+<details><summary>मूलम्</summary>
+
+तत्त्वज्ञानानधिगम एव दुःखनिदानम्।  
+तत्वज्ञानप्राप्तिरेव दुःखनिरसनोपाय इति चोपलेभिरे।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+भिन्नकालदेशेषूपलब्धमपि तत्वविषयाणामनेकत्वात् कयाचन विधया पञ्चधा सप्तधा वा विभक्त आसीदेष उपायः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+and the very attainment of knowledge of reality is the means for the removal of suffering — thus they realized.
+</details>
+
+<details><summary>मूलम्</summary>
+
+भिन्नकालदेशेषूपलब्धमपि तत्वविषयाणामनेकत्वात् कयाचन विधया पञ्चधा सप्तधा वा विभक्त आसीदेष उपायः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+प्रतिभागं चर्चिता विषयाः सूत्ररूपेण निबद्धा दर्शनमिति व्यपदेशं भेजिरे ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Although it was arrived at in different times and places, because the objects of reality are many, this means came to be divided, in some manner, into five kinds or seven.
+</details>
+
+<details><summary>मूलम्</summary>
+
+प्रतिभागं चर्चिता विषयाः सूत्ररूपेण निबद्धा दर्शनमिति व्यपदेशं भेजिरे ।
 </details>
 
 </details>
@@ -223,48 +301,700 @@ The extensive Sāṃkhya treatise named Ṣaṣṭitantra has been lost; its top
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सांख्यमतोक्तं तत्वमखिलं योगदर्शनेऽभ्युपगतम्। ईश्वरः षड्विंशं तत्वम्। बुद्धयहंङ्कारमनांसि चित्तमित्यान्तरिन्द्रियेणैकेनैव व्यपदिश्यन्ते। चित्ते सत्वगुणोऽधिकतया रजस्तमोभ्यामपेक्षया भासते। अत एव प्रकाशस्तत्र भूयान् वर्तते। पराण्यपि प्रकाशयति। गुणत्रयेण चितं सततं परिणमति। अयं परिणामो वृत्तिशब्देन व्यपदिश्यते। इन्द्रियाणि बाह्यवस्तून्यपि गुणवैषम्योपैतानि। अत एव सुखदुःखादिभावाश्चित्ते जायन्ते। प्रत्यात्मं प्राकृतशरीराणां विभिन्नत्वात् सुखदुःखान्येकरूपाण्येव न जायन्ते। सत्वेन प्रकाशमाने चित्ते आत्मा ज्ञानमयस्स्वं प्रतिबिम्बितं पश्यति। तत्रोत्पन्नाभिवृत्तितभिरात्मा एव बाधित इत्यनुभवति। इयमेवावस्था बन्धः। न ममेति यदानुभवति स मुक्त एव। ईदृशोऽनुभवो न सर्वेषां सर्वदा उत्पद्यते। उत्पन्नोऽपि वृत्तिवशादेषोऽनुभवो नश्यत्येव। तत्वज्ञाने उत्पन्नेऽपि पुरुषस्य वृत्तिभिर्न बाधा जायेतेति वक्तुं न शक्यते। अतो योगदर्शने वृत्तिनिरोधः कार्य इति सिद्धान्तितम्।  
-युज समाधौ इति धातोः अथवा युजिर्योगे इति धातोर्निष्पन्नो योगशब्धः। समाधेस्साधनत्वेन यमनियमासनप्राणायामप्रत्याहारधारणाध्यानसमाधयोष्टावङ्गानि (योग. सू 2-29) इत्यत्राष्टावङ्गानि परिगणितानि। ध्यातुः प्रेप्सितं यद्वर्तते तदेव ध्येयं भवितुमर्हति। यमादिप्रत्याहारपर्यन्तानामङ्गानां ध्येयत्वेन विषयो नास्ति। परं तु धारणादित्रयाणामेतदङ्गपञ्चकमवश्यमपेक्ष्यते। अत एव जैनैर्बौद्धैश्चाङ्गपञ्चकमाद्रियते।  
-योगश्चतुर्विधो मन्त्रलयहठराजेति नामभिः प्रसिद्धः। द्वादशाक्षरान् मन्त्रयोगिनो ध्यायन्ति। कार्यं कारणे यथा लीनं भवति तथा ये योगं कुर्वन्ति ते लययोगिन उच्यन्ते। प्रायो योगोऽयं शैवमते प्रसिद्धः। यमाद्यङ्गानुष्ठानाय शरीरश्च मनसश्च दार्ढ्यमपेक्ष्यते एतदर्थं हठयोगोऽनुष्ठेयः। योगश्चायं राजयोगानुष्ठानाय कल्पते। पूर्वमेवानुष्ठितोयं योगः पतञ्जलिना प्रचारतां नीतः।  
-राजादन्तादिषु परम् (अष्टाध्यायी 2-2-31) इति सूत्रं राजयोगशब्दं प्रमाणयति। दन्तानां राजा राजदन्तः। पूर्वपदत्वेन प्रयोज्योऽयं दन्दशब्द उत्तरपदं भवति। तथा राजयोगपदं प्रामाणिकं भवति। स्वात्मारामयोगीन्द्रेण प्रणीतायां हठयोगप्रदीपिकायां नरहरिकृते बोधसारे च विभागोऽयं निरूपितो भवति।  
-हिरण्यगर्भेणायं योगः प्रप्रथमं प्रवर्तितः। विष्णुपुराणभागवतभगवद्गीताहिर्बुध्न्यसंहिता\- सनत्कुमारसंहितादिषु योगो वर्णितः। पश्चादेव पतञ्जलिना ग्रन्थरूपेण रचितः।  
-योगसूत्रे 195 सूत्राणि सन्ति। समाधिनाम्नि प्रथमे पादे 51 सूत्राणि, साधनाख्ये द्वितीये 55, विभूत्यभिधाने तृतीये 55, कैवल्यनाम्नि च तुरीये 34 ? सूत्राणि सन्ति ।
+सांख्यमतोक्तं तत्वमखिलं योगदर्शनेऽभ्युपगतम्। ईश्वरः षड्विंशं तत्वम्।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-Because the natural bodies of each self are different, pleasures and pains do not arise in a uniform manner. When the citta shines forth through sattva, the Self, consisting of knowledge, sees its own reflection there; through the modifications that arise there, it experiences "the Self alone is afflicted." This very state is bondage (bandha). When one experiences "it is not mine," he is indeed liberated. Such an experience does not arise for all, always; even when it has arisen, this experience is destroyed by the force of the modifications. It cannot be said that, even when knowledge of reality has arisen, there is no affliction to the puruṣa from the modifications. Therefore, in the Yoga darśana, it is established as doctrine that the restraint of the modifications (vṛtti-nirodha) is to be effected. The word "yoga" (yoga-śabda) is derived from the root yuj "to concentrate" (yuj samādhau), or from the root yujir "to join" (yujir yoge). As the means to samādhi, eight limbs are enumerated in "yama-niyama-āsana-prāṇāyāma-pratyāhāra-dhāraṇā-dhyāna-samādhayo'ṣṭāv aṅgāni" (Yo. Sū. 2-29). That which the meditator desires — that alone is fit to be the object of meditation (dhyeya). For the limbs from yama up to pratyāhāra, there is no object in the sense of a thing to be meditated upon. But for the three — dhāraṇā and the rest — this set of five limbs is necessarily required. For this very reason the set of five limbs is honored by the Jainas and the Bauddhas. Yoga is well known by four names: mantra, laya, haṭha, and rāja. The mantra-yogins meditate upon the twelve-syllabled (mantra). Just as an effect becomes dissolved (līna) in its cause, so those who practice yoga in that manner are called laya-yogins. This yoga is mostly well known in the Śaiva doctrine. For the practice of the limbs beginning with yama, firmness of body and mind is required; for this, haṭha-yoga is to be practiced. And this yoga serves for the practice of rāja-yoga. This yoga, practiced already from before, was brought into currency by Patañjali. The sūtra "rājadantādiṣu param" (Aṣṭādhyāyī 2-2-31) attests the word rāja-yoga. "The king of teeth" is rāja-danta; the word "danta," which ought to be used as the prior member (of the compound), (here) becomes the latter member. In the same way the term rāja-yoga is grammatically valid. In the Haṭhayoga-pradīpikā composed by the lord of yogins Svātmārāma, and in the Bodhasāra composed by Narahari, this division is set forth. This yoga was first of all propagated by Hiraṇyagarbha. Yoga is described in the Viṣṇu-purāṇa, the Bhāgavata, the Bhagavad-gītā, the Ahirbudhnya-saṃhitā, the Sanatkumāra-saṃhitā, and so on. Only afterward was it composed in the form of a treatise by Patañjali. In the Yogasūtra there are 195 sūtras. In the first pāda, named Samādhi, there are 51 sūtras; in the second, named Sādhana, 55; in the third, named Vibhūti, 55; and in the fourth, named Kaivalya, 34(?) sūtras. Because the sūtras in the fourth pāda are fewer in number than those in the other pādas, and because in some manuscripts the word "iti" (indicating the conclusion of a text) is used at the end of the third pāda, some think that Patañjali did not compose the fourth pāda. But the number of sūtras or verses in some section of a text does not settle the authorship of that section; rather, only the topics contained in that section merit consideration. The word "iti," used somewhere in a few manuscripts, is not sufficient to indicate the conclusion of that text. The subjects to be expounded in the fourth pāda are but few; for this very reason the sūtras there are fewer than in the other three pādas. It is established that Patañjali alone is the author of the whole body of sūtras. By him who framed the discipline of words (the Mahābhāṣya on the grammar of Patañjali), who composed the commentary named Rājamṛgāṅka in the science of medicine, and who, like the lord of serpents (Śeṣa), removed the impurity of speech, mind, and body
+Because the natural bodies of each self are different, pleasures and pains do not arise in a uniform manner.
 </details>
 
 <details><summary>मूलम्</summary>
 
-सांख्यमतोक्तं तत्वमखिलं योगदर्शनेऽभ्युपगतम्। ईश्वरः षड्विंशं तत्वम्। बुद्धयहंङ्कारमनांसि चित्तमित्यान्तरिन्द्रियेणैकेनैव व्यपदिश्यन्ते। चित्ते सत्वगुणोऽधिकतया रजस्तमोभ्यामपेक्षया भासते। अत एव प्रकाशस्तत्र भूयान् वर्तते। पराण्यपि प्रकाशयति। गुणत्रयेण चितं सततं परिणमति। अयं परिणामो वृत्तिशब्देन व्यपदिश्यते। इन्द्रियाणि बाह्यवस्तून्यपि गुणवैषम्योपैतानि। अत एव सुखदुःखादिभावाश्चित्ते जायन्ते। प्रत्यात्मं प्राकृतशरीराणां विभिन्नत्वात् सुखदुःखान्येकरूपाण्येव न जायन्ते। सत्वेन प्रकाशमाने चित्ते आत्मा ज्ञानमयस्स्वं प्रतिबिम्बितं पश्यति। तत्रोत्पन्नाभिवृत्तितभिरात्मा एव बाधित इत्यनुभवति। इयमेवावस्था बन्धः। न ममेति यदानुभवति स मुक्त एव। ईदृशोऽनुभवो न सर्वेषां सर्वदा उत्पद्यते। उत्पन्नोऽपि वृत्तिवशादेषोऽनुभवो नश्यत्येव। तत्वज्ञाने उत्पन्नेऽपि पुरुषस्य वृत्तिभिर्न बाधा जायेतेति वक्तुं न शक्यते। अतो योगदर्शने वृत्तिनिरोधः कार्य इति सिद्धान्तितम्।  
-युज समाधौ इति धातोः अथवा युजिर्योगे इति धातोर्निष्पन्नो योगशब्धः। समाधेस्साधनत्वेन यमनियमासनप्राणायामप्रत्याहारधारणाध्यानसमाधयोष्टावङ्गानि (योग. सू 2-29) इत्यत्राष्टावङ्गानि परिगणितानि। ध्यातुः प्रेप्सितं यद्वर्तते तदेव ध्येयं भवितुमर्हति। यमादिप्रत्याहारपर्यन्तानामङ्गानां ध्येयत्वेन विषयो नास्ति। परं तु धारणादित्रयाणामेतदङ्गपञ्चकमवश्यमपेक्ष्यते। अत एव जैनैर्बौद्धैश्चाङ्गपञ्चकमाद्रियते।  
-योगश्चतुर्विधो मन्त्रलयहठराजेति नामभिः प्रसिद्धः। द्वादशाक्षरान् मन्त्रयोगिनो ध्यायन्ति। कार्यं कारणे यथा लीनं भवति तथा ये योगं कुर्वन्ति ते लययोगिन उच्यन्ते। प्रायो योगोऽयं शैवमते प्रसिद्धः। यमाद्यङ्गानुष्ठानाय शरीरश्च मनसश्च दार्ढ्यमपेक्ष्यते एतदर्थं हठयोगोऽनुष्ठेयः। योगश्चायं राजयोगानुष्ठानाय कल्पते। पूर्वमेवानुष्ठितोयं योगः पतञ्जलिना प्रचारतां नीतः।  
-राजादन्तादिषु परम् (अष्टाध्यायी 2-2-31) इति सूत्रं राजयोगशब्दं प्रमाणयति। दन्तानां राजा राजदन्तः। पूर्वपदत्वेन प्रयोज्योऽयं दन्दशब्द उत्तरपदं भवति। तथा राजयोगपदं प्रामाणिकं भवति। स्वात्मारामयोगीन्द्रेण प्रणीतायां हठयोगप्रदीपिकायां नरहरिकृते बोधसारे च विभागोऽयं निरूपितो भवति।  
-हिरण्यगर्भेणायं योगः प्रप्रथमं प्रवर्तितः। विष्णुपुराणभागवतभगवद्गीताहिर्बुध्न्यसंहिता\- सनत्कुमारसंहितादिषु योगो वर्णितः। पश्चादेव पतञ्जलिना ग्रन्थरूपेण रचितः।  
-योगसूत्रे 195 सूत्राणि सन्ति। समाधिनाम्नि प्रथमे पादे 51 सूत्राणि, साधनाख्ये द्वितीये 55, विभूत्यभिधाने तृतीये 55, कैवल्यनाम्नि च तुरीये 34 ? सूत्राणि सन्ति ।
+सांख्यमतोक्तं तत्वमखिलं योगदर्शनेऽभ्युपगतम्। ईश्वरः षड्विंशं तत्वम्।
 </details>
 
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-चतुर्थे पादे सूत्राणामितरपादस्थेभ्योऽल्पसंख्यावत्वात् तृतीयपादान्ते केषुचित्कोशेषु ग्रन्थसमाप्तिद्योतनायेतिशब्दस्य प्रयुज्यमानत्वाच्च पतञ्जलिश्चतुर्थपादं न प्रणिनायेति केचिन्मन्यन्ते। ग्रन्थे कस्मिंश्चिद्भागे सूत्राणां श्लोकानां वा संख्या तद्भाभागकर्तृत्वसाधनाय न नियमयति, अपि तु तद्भागगतविषया एव गणनामर्हन्ति। कतिपयकोशेषु कुत्रचित् प्रयुक्तः इतिशब्दः तद्ग्रन्थसमाप्तिं सूचयितुं नालम्। तुरीये पादे प्रतिपाद्यमाना विषयाः कतिपय एव। अत एव तत्र सूत्राणि पादत्रयापेक्षया न्यूनानि भवन्ति। समग्रां सूत्राणां पतञ्जलिरेव कर्ता इति सिद्धम् ।
+बुद्धयहंङ्कारमनांसि चित्तमित्यान्तरिन्द्रियेणैकेनैव व्यपदिश्यन्ते।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-— of that King Śrī Raṇaraṅgamalla (Bhoja), the brilliant words are victorious. This is the fifth verse in the introduction (upodghāta) of the commentary on the Yogasūtra composed by Bhoja. From this verse it is understood that Patañjali composed the Mahābhāṣya, the Caraka-saṃhitā, and the Yogasūtras. The acceptance of Patañjali's authorship of these three treatises on diverse subjects is not pleasing to the critics. As their reason they display their own view: "In not even one of the treatises has Patañjali employed a statement (referring) to the others, whether to establish the authority of his own opinion or for corroboration; nor is there mention of the names of the other two treatises." This view deserves to be abandoned, because in the commentary on the Caraka-saṃhitā composed by Cakrapāṇi, and in the Laghumañjūṣā by Nāgeśa Bhaṭṭa, statements have been cited under another name of Patañjali, the word "Śeṣa." Because of the diversity of subject matter, and because of the absence of any mention of the name of another treatise, the acceptance of a single authorship of the treatises is no fault — thus it should be held. In accepting Patañjali's authorship of the three treatises there is nothing at all incongruous. "atha yogānuśāsanam" (Yo. Sū. 1.1)
+When the citta shines forth through sattva, the Self,
 </details>
 
 <details><summary>मूलम्</summary>
 
-चतुर्थे पादे सूत्राणामितरपादस्थेभ्योऽल्पसंख्यावत्वात् तृतीयपादान्ते केषुचित्कोशेषु ग्रन्थसमाप्तिद्योतनायेतिशब्दस्य प्रयुज्यमानत्वाच्च पतञ्जलिश्चतुर्थपादं न प्रणिनायेति केचिन्मन्यन्ते। ग्रन्थे कस्मिंश्चिद्भागे सूत्राणां श्लोकानां वा संख्या तद्भाभागकर्तृत्वसाधनाय न नियमयति, अपि तु तद्भागगतविषया एव गणनामर्हन्ति। कतिपयकोशेषु कुत्रचित् प्रयुक्तः इतिशब्दः तद्ग्रन्थसमाप्तिं सूचयितुं नालम्। तुरीये पादे प्रतिपाद्यमाना विषयाः कतिपय एव। अत एव तत्र सूत्राणि पादत्रयापेक्षया न्यूनानि भवन्ति। समग्रां सूत्राणां पतञ्जलिरेव कर्ता इति सिद्धम् ।
+बुद्धयहंङ्कारमनांसि चित्तमित्यान्तरिन्द्रियेणैकेनैव व्यपदिश्यन्ते।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+चित्ते सत्वगुणोऽधिकतया रजस्तमोभ्यामपेक्षया भासते।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+consisting of knowledge, sees its own reflection there;
+</details>
+
+<details><summary>मूलम्</summary>
+
+चित्ते सत्वगुणोऽधिकतया रजस्तमोभ्यामपेक्षया भासते।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अत एव प्रकाशस्तत्र भूयान् वर्तते। पराण्यपि प्रकाशयति।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+through the modifications that arise there,
+</details>
+
+<details><summary>मूलम्</summary>
+
+अत एव प्रकाशस्तत्र भूयान् वर्तते। पराण्यपि प्रकाशयति।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+गुणत्रयेण चितं सततं परिणमति।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+it experiences "the Self alone is afflicted."
+</details>
+
+<details><summary>मूलम्</summary>
+
+गुणत्रयेण चितं सततं परिणमति।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अयं परिणामो वृत्तिशब्देन व्यपदिश्यते।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+This very state is bondage (bandha).
+</details>
+
+<details><summary>मूलम्</summary>
+
+अयं परिणामो वृत्तिशब्देन व्यपदिश्यते।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+इन्द्रियाणि बाह्यवस्तून्यपि गुणवैषम्योपैतानि।  
+अत एव सुखदुःखादिभावाश्चित्ते जायन्ते।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+When one experiences "it is not mine," he is indeed liberated.
+</details>
+
+<details><summary>मूलम्</summary>
+
+इन्द्रियाणि बाह्यवस्तून्यपि गुणवैषम्योपैतानि।  
+अत एव सुखदुःखादिभावाश्चित्ते जायन्ते।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+प्रत्यात्मं प्राकृतशरीराणां विभिन्नत्वात् सुखदुःखान्येकरूपाण्येव न जायन्ते।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Such an experience does not arise for all, always;
+</details>
+
+<details><summary>मूलम्</summary>
+
+प्रत्यात्मं प्राकृतशरीराणां विभिन्नत्वात् सुखदुःखान्येकरूपाण्येव न जायन्ते।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+सत्वेन प्रकाशमाने चित्ते आत्मा ज्ञानमयस्स्वं प्रतिबिम्बितं पश्यति।  
+तत्रोत्पन्नाभिवृत्तितभिरात्मा एव बाधित इत्यनुभवति। इयमेवावस्था बन्धः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+even when it has arisen, this experience is destroyed by the force of the modifications.
+</details>
+
+<details><summary>मूलम्</summary>
+
+सत्वेन प्रकाशमाने चित्ते आत्मा ज्ञानमयस्स्वं प्रतिबिम्बितं पश्यति।  
+तत्रोत्पन्नाभिवृत्तितभिरात्मा एव बाधित इत्यनुभवति। इयमेवावस्था बन्धः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+न ममेति यदानुभवति स मुक्त एव।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+It cannot be said that,
+</details>
+
+<details><summary>मूलम्</summary>
+
+न ममेति यदानुभवति स मुक्त एव।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+ईदृशोऽनुभवो न सर्वेषां सर्वदा उत्पद्यते।  
+उत्पन्नोऽपि वृत्तिवशादेषोऽनुभवो नश्यत्येव।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+even when knowledge of reality has arisen,
+</details>
+
+<details><summary>मूलम्</summary>
+
+ईदृशोऽनुभवो न सर्वेषां सर्वदा उत्पद्यते।  
+उत्पन्नोऽपि वृत्तिवशादेषोऽनुभवो नश्यत्येव।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तत्वज्ञाने उत्पन्नेऽपि पुरुषस्य वृत्तिभिर्न बाधा जायेतेति वक्तुं न शक्यते।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+there is no affliction to the puruṣa from the modifications.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तत्वज्ञाने उत्पन्नेऽपि पुरुषस्य वृत्तिभिर्न बाधा जायेतेति वक्तुं न शक्यते।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अतो योगदर्शने वृत्तिनिरोधः कार्य इति सिद्धान्तितम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Therefore, in the Yoga darśana, it is established as doctrine that the restraint of the modifications (vṛtti-nirodha) is to be effected.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अतो योगदर्शने वृत्तिनिरोधः कार्य इति सिद्धान्तितम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+युज समाधौ इति धातोः अथवा युजिर्योगे इति धातोर्निष्पन्नो योगशब्धः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The word "yoga" (yoga-śabda) is derived from the root yuj "to concentrate" (yuj samādhau), or from the root yujir "to join" (yujir yoge).
+</details>
+
+<details><summary>मूलम्</summary>
+
+युज समाधौ इति धातोः अथवा युजिर्योगे इति धातोर्निष्पन्नो योगशब्धः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+समाधेस्साधनत्वेन यमनियमासनप्राणायामप्रत्याहारधारणाध्यानसमाधयोष्टावङ्गानि (योग. सू 2-29) इत्यत्राष्टावङ्गानि परिगणितानि।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+As the means to samādhi, eight limbs are enumerated in "yama-niyama-āsana-prāṇāyāma-pratyāhāra-dhāraṇā-dhyāna-samādhayo'ṣṭāv aṅgāni" (Yo.
+</details>
+
+<details><summary>मूलम्</summary>
+
+समाधेस्साधनत्वेन यमनियमासनप्राणायामप्रत्याहारधारणाध्यानसमाधयोष्टावङ्गानि (योग. सू 2-29) इत्यत्राष्टावङ्गानि परिगणितानि।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+ध्यातुः प्रेप्सितं यद्वर्तते तदेव ध्येयं भवितुमर्हति।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Sū. 2-29). That which the meditator desires — that alone is fit to be the object of meditation (dhyeya).
+</details>
+
+<details><summary>मूलम्</summary>
+
+ध्यातुः प्रेप्सितं यद्वर्तते तदेव ध्येयं भवितुमर्हति।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यमादिप्रत्याहारपर्यन्तानामङ्गानां ध्येयत्वेन विषयो नास्ति।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+For the limbs from yama up to pratyāhāra, there is no object in the sense of a thing to be meditated upon. But for the three
+</details>
+
+<details><summary>मूलम्</summary>
+
+यमादिप्रत्याहारपर्यन्तानामङ्गानां ध्येयत्वेन विषयो नास्ति।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+परं तु धारणादित्रयाणामेतदङ्गपञ्चकमवश्यमपेक्ष्यते।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+— dhāraṇā and the rest — this set of five limbs is necessarily required.
+</details>
+
+<details><summary>मूलम्</summary>
+
+परं तु धारणादित्रयाणामेतदङ्गपञ्चकमवश्यमपेक्ष्यते।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अत एव जैनैर्बौद्धैश्चाङ्गपञ्चकमाद्रियते।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+For this very reason the set of five limbs is honored by the Jainas and the Bauddhas.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अत एव जैनैर्बौद्धैश्चाङ्गपञ्चकमाद्रियते।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+योगश्चतुर्विधो मन्त्रलयहठराजेति नामभिः प्रसिद्धः।  
+द्वादशाक्षरान् मन्त्रयोगिनो ध्यायन्ति।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Yoga is well known by four names: mantra, laya, haṭha, and rāja. The mantra-yogins meditate upon the twelve-syllabled (mantra).
+</details>
+
+<details><summary>मूलम्</summary>
+
+योगश्चतुर्विधो मन्त्रलयहठराजेति नामभिः प्रसिद्धः।  
+द्वादशाक्षरान् मन्त्रयोगिनो ध्यायन्ति।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+कार्यं कारणे यथा लीनं भवति तथा ये योगं कुर्वन्ति ते लययोगिन उच्यन्ते।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Just as an effect becomes dissolved (līna) in its cause, so those who practice yoga in that manner are called laya-yogins.
+</details>
+
+<details><summary>मूलम्</summary>
+
+कार्यं कारणे यथा लीनं भवति तथा ये योगं कुर्वन्ति ते लययोगिन उच्यन्ते।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+प्रायो योगोऽयं शैवमते प्रसिद्धः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+This yoga is mostly well known in the Śaiva doctrine.
+</details>
+
+<details><summary>मूलम्</summary>
+
+प्रायो योगोऽयं शैवमते प्रसिद्धः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यमाद्यङ्गानुष्ठानाय शरीरश्च मनसश्च दार्ढ्यमपेक्ष्यते एतदर्थं हठयोगोऽनुष्ठेयः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+For the practice of the limbs beginning with yama, firmness of body and mind is required; for this, haṭha-yoga is to be practiced.
+</details>
+
+<details><summary>मूलम्</summary>
+
+यमाद्यङ्गानुष्ठानाय शरीरश्च मनसश्च दार्ढ्यमपेक्ष्यते एतदर्थं हठयोगोऽनुष्ठेयः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+योगश्चायं राजयोगानुष्ठानाय कल्पते।  
+पूर्वमेवानुष्ठितोयं योगः पतञ्जलिना प्रचारतां नीतः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+And this yoga serves for the practice of rāja-yoga. This yoga, practiced already from before, was brought into currency by Patañjali.
+</details>
+
+<details><summary>मूलम्</summary>
+
+योगश्चायं राजयोगानुष्ठानाय कल्पते।  
+पूर्वमेवानुष्ठितोयं योगः पतञ्जलिना प्रचारतां नीतः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+राजादन्तादिषु परम् (अष्टाध्यायी 2-2-31) इति सूत्रं राजयोगशब्दं प्रमाणयति। दन्तानां राजा राजदन्तः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The sūtra "rājadantādiṣu param" (Aṣṭādhyāyī 2-2-31) attests the word rāja-yoga.
+</details>
+
+<details><summary>मूलम्</summary>
+
+राजादन्तादिषु परम् (अष्टाध्यायी 2-2-31) इति सूत्रं राजयोगशब्दं प्रमाणयति। दन्तानां राजा राजदन्तः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+पूर्वपदत्वेन प्रयोज्योऽयं दन्दशब्द उत्तरपदं भवति।  
+तथा राजयोगपदं प्रामाणिकं भवति।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+"The king of teeth" is rāja-danta; the word "danta," which ought to be used as the prior member (of the compound), (here) becomes the latter member. In the same way the term rāja-yoga is grammatically valid.
+</details>
+
+<details><summary>मूलम्</summary>
+
+पूर्वपदत्वेन प्रयोज्योऽयं दन्दशब्द उत्तरपदं भवति।  
+तथा राजयोगपदं प्रामाणिकं भवति।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+स्वात्मारामयोगीन्द्रेण प्रणीतायां हठयोगप्रदीपिकायां नरहरिकृते बोधसारे च विभागोऽयं निरूपितो भवति।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+In the Haṭhayoga-pradīpikā composed by the lord of yogins Svātmārāma, and in the Bodhasāra composed by Narahari, this division is set forth.
+</details>
+
+<details><summary>मूलम्</summary>
+
+स्वात्मारामयोगीन्द्रेण प्रणीतायां हठयोगप्रदीपिकायां नरहरिकृते बोधसारे च विभागोऽयं निरूपितो भवति।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+हिरण्यगर्भेणायं योगः प्रप्रथमं प्रवर्तितः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+This yoga was first of all propagated by Hiraṇyagarbha.
+</details>
+
+<details><summary>मूलम्</summary>
+
+हिरण्यगर्भेणायं योगः प्रप्रथमं प्रवर्तितः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+विष्णुपुराणभागवतभगवद्गीताहिर्बुध्न्यसंहिता\- सनत्कुमारसंहितादिषु योगो वर्णितः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Yoga is described in the Viṣṇu-purāṇa, the Bhāgavata, the Bhagavad-gītā, the Ahirbudhnya-saṃhitā, the Sanatkumāra-saṃhitā, and so on.
+</details>
+
+<details><summary>मूलम्</summary>
+
+विष्णुपुराणभागवतभगवद्गीताहिर्बुध्न्यसंहिता\- सनत्कुमारसंहितादिषु योगो वर्णितः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+पश्चादेव पतञ्जलिना ग्रन्थरूपेण रचितः।  
+योगसूत्रे 195 सूत्राणि सन्ति।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Only afterward was it composed in the form of a treatise by Patañjali. In the Yogasūtra there are 195 sūtras. In the first pāda, named Samādhi, there are 51 sūtras;
+</details>
+
+<details><summary>मूलम्</summary>
+
+पश्चादेव पतञ्जलिना ग्रन्थरूपेण रचितः।  
+योगसूत्रे 195 सूत्राणि सन्ति।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+समाधिनाम्नि प्रथमे पादे 51 सूत्राणि, साधनाख्ये द्वितीये 55, विभूत्यभिधाने तृतीये 55, कैवल्यनाम्नि च तुरीये 34 ? सूत्राणि सन्ति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+in the second, named Sādhana, 55; in the third, named Vibhūti, 55; and in the fourth, named Kaivalya, 34(?) sūtras. Because the sūtras in the fourth pāda are fewer in number than those in the other pādas, and because in some manuscripts the word "iti" (indicating the conclusion of a text) is used at the end of the third pāda, some think that Patañjali did not compose the fourth pāda. But the number of sūtras or verses in some section of a text does not settle the authorship of that section; rather, only the topics contained in that section merit consideration. The word "iti," used somewhere in a few manuscripts, is not sufficient to indicate the conclusion of that text. The subjects to be expounded in the fourth pāda are but few; for this very reason the sūtras there are fewer than in the other three pādas. It is established that Patañjali alone is the author of the whole body of sūtras. By him who framed the discipline of words (the Mahābhāṣya on the grammar of Patañjali), who composed the commentary named Rājamṛgāṅka in the science of medicine, and who, like the lord of serpents (Śeṣa), removed the impurity of speech, mind, and body
+</details>
+
+<details><summary>मूलम्</summary>
+
+समाधिनाम्नि प्रथमे पादे 51 सूत्राणि, साधनाख्ये द्वितीये 55, विभूत्यभिधाने तृतीये 55, कैवल्यनाम्नि च तुरीये 34 ? सूत्राणि सन्ति ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+चतुर्थे पादे सूत्राणामितरपादस्थेभ्योऽल्पसंख्यावत्वात् तृतीयपादान्ते केषुचित्कोशेषु ग्रन्थसमाप्तिद्योतनायेतिशब्दस्य प्रयुज्यमानत्वाच्च पतञ्जलिश्चतुर्थपादं न प्रणिनायेति केचिन्मन्यन्ते।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+— of that King Śrī Raṇaraṅgamalla (Bhoja), the brilliant words are victorious. This is the fifth verse in the introduction (upodghāta) of the commentary on the Yogasūtra composed by Bhoja. From this verse it is understood that Patañjali composed the Mahābhāṣya, the Caraka-saṃhitā, and the Yogasūtras. The acceptance of Patañjali's authorship of these three treatises on diverse subjects is not pleasing to the critics.
+</details>
+
+<details><summary>मूलम्</summary>
+
+चतुर्थे पादे सूत्राणामितरपादस्थेभ्योऽल्पसंख्यावत्वात् तृतीयपादान्ते केषुचित्कोशेषु ग्रन्थसमाप्तिद्योतनायेतिशब्दस्य प्रयुज्यमानत्वाच्च पतञ्जलिश्चतुर्थपादं न प्रणिनायेति केचिन्मन्यन्ते।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+ग्रन्थे कस्मिंश्चिद्भागे सूत्राणां श्लोकानां वा संख्या तद्भाभागकर्तृत्वसाधनाय न नियमयति, अपि तु तद्भागगतविषया एव गणनामर्हन्ति।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+As their reason they display their own view: "In not even one of the treatises has Patañjali employed a statement (referring) to the others, whether to establish the authority of his own opinion or for corroboration; nor is there mention of the names of the other two treatises."
+</details>
+
+<details><summary>मूलम्</summary>
+
+ग्रन्थे कस्मिंश्चिद्भागे सूत्राणां श्लोकानां वा संख्या तद्भाभागकर्तृत्वसाधनाय न नियमयति, अपि तु तद्भागगतविषया एव गणनामर्हन्ति।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+कतिपयकोशेषु कुत्रचित् प्रयुक्तः इतिशब्दः तद्ग्रन्थसमाप्तिं सूचयितुं नालम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+This view deserves to be abandoned, because in the commentary on the Caraka-saṃhitā composed by Cakrapāṇi, and in the Laghumañjūṣā by Nāgeśa Bhaṭṭa, statements have been cited under another name of Patañjali, the word "Śeṣa."
+</details>
+
+<details><summary>मूलम्</summary>
+
+कतिपयकोशेषु कुत्रचित् प्रयुक्तः इतिशब्दः तद्ग्रन्थसमाप्तिं सूचयितुं नालम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तुरीये पादे प्रतिपाद्यमाना विषयाः कतिपय एव।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Because of the diversity of subject matter, and because of the absence of any mention of the name of another treatise, the acceptance of a single authorship of the treatises is no fault
+</details>
+
+<details><summary>मूलम्</summary>
+
+तुरीये पादे प्रतिपाद्यमाना विषयाः कतिपय एव।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अत एव तत्र सूत्राणि पादत्रयापेक्षया न्यूनानि भवन्ति।  
+समग्रां सूत्राणां पतञ्जलिरेव कर्ता इति सिद्धम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+— thus it should be held. In accepting Patañjali's authorship of the three treatises there is nothing at all incongruous. "atha yogānuśāsanam" (Yo. Sū. 1.1)
+</details>
+
+<details><summary>मूलम्</summary>
+
+अत एव तत्र सूत्राणि पादत्रयापेक्षया न्यूनानि भवन्ति।  
+समग्रां सूत्राणां पतञ्जलिरेव कर्ता इति सिद्धम् ।
 </details>
 
 </details>
@@ -298,19 +1028,114 @@ Because the natural bodies of each self are different, pleasures and pains do no
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एतस्माच्छ्लोकात् पतञ्जलिर्महाभाष्यं चरकसंहितां योगसूत्राणि च प्राणैषीदित्यवगभ्यते। विभिन्नविषयाणां ग्रन्थानां त्रयाणामेषां पतञ्जलेः कर्तृत्वाभ्युपगमो विमर्शकेभ्यो न रोचते एकस्मिन्नपि ग्रन्थे इतरेभ्यः स्वाभिप्रायस्य प्रामाण्यस्थापनार्थं संवादार्थं वा वचनं पतञ्जलिना नोपात्तम्। नापीतरयोर्ग्रन्थयोर्नामग्रहणमिति कारणमपि स्वपक्षस्य प्रदर्शयन्ति। एष पक्षो हातुं युज्यते, यतः चक्रपाणिना स्वेन रचितायां चरकसंहिताव्याख्यायां नागेशभट्टेन लघुमञ्जूषायां च पतञ्जलेरपरनामधेयेन शेषशब्देनैताभ्यां वाक्यान्युद्धृतानि सन्ति। विभिन्नविषयत्वेन ग्रन्थान्तरस्य नामनिर्देशाभावेन च ग्रन्थानाम् एकेनैव कर्तृत्वाभ्युपगमो न दोषाय इति मन्तव्यम्। पतञ्जलेर्ग्रन्थत्रयस्य कर्तृत्वाभ्युपगमे न किंचिदप्यसङ्गतम् ।
+एतस्माच्छ्लोकात् पतञ्जलिर्महाभाष्यं चरकसंहितां योगसूत्राणि च प्राणैषीदित्यवगभ्यते।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-In the chapter on non-contradiction (avirodha-adhyāya), the darśanas that argued that something other than Brahman is the cause were refuted. Hiraṇyagarbha is not Brahman; therefore the darśana propagated by him is not authoritative — such is the intent of Bādarāyaṇa. The first author of a commentary (bhāṣya) on the Yogasūtras is Vyāsa. Who is this Vyāsa? Is he Vedavyāsa? Or is he another who bears this name? For the removal of this doubt, no evidence whatsoever is available. In the Yogasūtra-bhāṣya it is said that yoga is indeed samādhi. The sūtra "viśokā vā jyotiṣmatī" (Yo. Sū. 1-36) is set forth as divided into two — "viśokā" and "jyotiṣmatī" — both being means (upāya). On the occasion of explaining "smṛti-pariśuddhau svarūpa-śūnyeva arthamātra-nirbhāsā nirvitarkā" (Yo. Sū. 1-43), one verse of ancient, unknown authorship is cited. Of the bhāṣya composed by Vyāsa, three commentaries are available: the Vivaraṇa composed by the revered Śaṅkara-pāda; the Tattvavaiśāradī composed by Vācaspati Miśra; and the Yogavārttika composed by Vijñānabhikṣu. There is no firm evidence that the commentary named Vivaraṇa was composed by Śaṅkara Bhagavatpāda. For, if this Vivaraṇa were by Bhagavatpāda, then Vācaspati Miśra — who composed the commentary named Bhāmatī on the Brahma-sūtra-bhāṣya of Śaṅkara Bhagavatpāda — would not have disregarded the Vivaraṇa and commented on the bhāṣya composed by Vyāsa. Moreover, Vācaspati Miśra did not adopt even a single statement from this commentary of Śaṅkarācārya, even for corroboration. No distinctive element (of Śaṅkara) is found in this Vivaraṇa.
+In the chapter on non-contradiction (avirodha-adhyāya), the darśanas that argued that something other than Brahman is the cause were refuted. Hiraṇyagarbha is not Brahman; therefore the darśana propagated by him is not authoritative — such is the intent of Bādarāyaṇa. The first author of a commentary (bhāṣya) on the Yogasūtras is Vyāsa. Who is this Vyāsa? Is he Vedavyāsa? Or is he another who bears this name? For the removal of this doubt, no evidence whatsoever is available. In the Yogasūtra-bhāṣya it is said that yoga is indeed samādhi. The sūtra "viśokā vā jyotiṣmatī" (Yo.
 </details>
 
 <details><summary>मूलम्</summary>
 
-एतस्माच्छ्लोकात् पतञ्जलिर्महाभाष्यं चरकसंहितां योगसूत्राणि च प्राणैषीदित्यवगभ्यते। विभिन्नविषयाणां ग्रन्थानां त्रयाणामेषां पतञ्जलेः कर्तृत्वाभ्युपगमो विमर्शकेभ्यो न रोचते एकस्मिन्नपि ग्रन्थे इतरेभ्यः स्वाभिप्रायस्य प्रामाण्यस्थापनार्थं संवादार्थं वा वचनं पतञ्जलिना नोपात्तम्। नापीतरयोर्ग्रन्थयोर्नामग्रहणमिति कारणमपि स्वपक्षस्य प्रदर्शयन्ति। एष पक्षो हातुं युज्यते, यतः चक्रपाणिना स्वेन रचितायां चरकसंहिताव्याख्यायां नागेशभट्टेन लघुमञ्जूषायां च पतञ्जलेरपरनामधेयेन शेषशब्देनैताभ्यां वाक्यान्युद्धृतानि सन्ति। विभिन्नविषयत्वेन ग्रन्थान्तरस्य नामनिर्देशाभावेन च ग्रन्थानाम् एकेनैव कर्तृत्वाभ्युपगमो न दोषाय इति मन्तव्यम्। पतञ्जलेर्ग्रन्थत्रयस्य कर्तृत्वाभ्युपगमे न किंचिदप्यसङ्गतम् ।
+एतस्माच्छ्लोकात् पतञ्जलिर्महाभाष्यं चरकसंहितां योगसूत्राणि च प्राणैषीदित्यवगभ्यते।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+विभिन्नविषयाणां ग्रन्थानां त्रयाणामेषां पतञ्जलेः कर्तृत्वाभ्युपगमो विमर्शकेभ्यो न रोचते एकस्मिन्नपि ग्रन्थे इतरेभ्यः स्वाभिप्रायस्य प्रामाण्यस्थापनार्थं संवादार्थं वा वचनं पतञ्जलिना नोपात्तम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Sū. 1-36) is set forth as divided into two — "viśokā" and "jyotiṣmatī" — both being means (upāya). On the occasion of explaining "smṛti-pariśuddhau svarūpa-śūnyeva arthamātra-nirbhāsā nirvitarkā" (Yo. Sū. 1-43), one verse of ancient, unknown authorship is cited. Of the bhāṣya composed by Vyāsa, three commentaries are available:
+</details>
+
+<details><summary>मूलम्</summary>
+
+विभिन्नविषयाणां ग्रन्थानां त्रयाणामेषां पतञ्जलेः कर्तृत्वाभ्युपगमो विमर्शकेभ्यो न रोचते एकस्मिन्नपि ग्रन्थे इतरेभ्यः स्वाभिप्रायस्य प्रामाण्यस्थापनार्थं संवादार्थं वा वचनं पतञ्जलिना नोपात्तम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नापीतरयोर्ग्रन्थयोर्नामग्रहणमिति कारणमपि स्वपक्षस्य प्रदर्शयन्ति।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+the Vivaraṇa composed by the revered Śaṅkara-pāda; the Tattvavaiśāradī composed by Vācaspati Miśra; and the Yogavārttika composed by Vijñānabhikṣu.
+</details>
+
+<details><summary>मूलम्</summary>
+
+नापीतरयोर्ग्रन्थयोर्नामग्रहणमिति कारणमपि स्वपक्षस्य प्रदर्शयन्ति।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+एष पक्षो हातुं युज्यते, यतः चक्रपाणिना स्वेन रचितायां चरकसंहिताव्याख्यायां नागेशभट्टेन लघुमञ्जूषायां च पतञ्जलेरपरनामधेयेन शेषशब्देनैताभ्यां वाक्यान्युद्धृतानि सन्ति।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+There is no firm evidence that the commentary named Vivaraṇa was composed by Śaṅkara Bhagavatpāda. For, if this Vivaraṇa were by Bhagavatpāda, then Vācaspati Miśra — who composed the commentary named Bhāmatī on the Brahma-sūtra-bhāṣya of Śaṅkara Bhagavatpāda
+</details>
+
+<details><summary>मूलम्</summary>
+
+एष पक्षो हातुं युज्यते, यतः चक्रपाणिना स्वेन रचितायां चरकसंहिताव्याख्यायां नागेशभट्टेन लघुमञ्जूषायां च पतञ्जलेरपरनामधेयेन शेषशब्देनैताभ्यां वाक्यान्युद्धृतानि सन्ति।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+विभिन्नविषयत्वेन ग्रन्थान्तरस्य नामनिर्देशाभावेन च ग्रन्थानाम् एकेनैव कर्तृत्वाभ्युपगमो न दोषाय इति मन्तव्यम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+— would not have disregarded the Vivaraṇa and commented on the bhāṣya composed by Vyāsa. Moreover, Vācaspati Miśra did not adopt even a single statement from this commentary of Śaṅkarācārya, even for corroboration.
+</details>
+
+<details><summary>मूलम्</summary>
+
+विभिन्नविषयत्वेन ग्रन्थान्तरस्य नामनिर्देशाभावेन च ग्रन्थानाम् एकेनैव कर्तृत्वाभ्युपगमो न दोषाय इति मन्तव्यम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+पतञ्जलेर्ग्रन्थत्रयस्य कर्तृत्वाभ्युपगमे न किंचिदप्यसङ्गतम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+No distinctive element (of Śaṅkara) is found in this Vivaraṇa.
+</details>
+
+<details><summary>मूलम्</summary>
+
+पतञ्जलेर्ग्रन्थत्रयस्य कर्तृत्वाभ्युपगमे न किंचिदप्यसङ्गतम् ।
 </details>
 
 </details>
@@ -412,19 +1237,95 @@ In the sūtra "kṣīṇa-vṛtter abhijātasyeva maṇer grahītṛ-grahaṇa-g
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-व्यासकृतस्य भाष्यस्य भगवच्छङ्करपादैः प्रणीतं विवरणं, वाचस्पतिमिश्रकृता तत्ववैशारदी, विज्ञानभिक्षुकृतं योगवार्त्तिकं चेति व्याख्यानत्रयमुपलभ्यते। शङ्करभगवत्पादैर्विवरणाख्यं व्याख्यानं कृतमित्यत्र दृढं प्रमाणं नोपलभ्यते। यदि भगवत्पादीयमिदं विवरणमभविष्यत् तर्हि शङ्करभगवत्पादकृतब्रह्मसूत्रभाष्यस्य भामतीनाम्नीं व्याख्यां कृतवन्तो वाचस्पतिमिश्रा विवरणमविगणय्य व्यासकृतभाष्यं नाव्याख्यास्यत्। किं च शङ्कराचार्याणां व्याख्यानादस्मात् संवादायापि वचनं किंचिदपि वाचस्पतिमिश्रा नोपाददिरे। न कोऽपि विशेषांशो विवरणे अस्मिन्नुपलभ्यते ।
+व्यासकृतस्य भाष्यस्य भगवच्छङ्करपादैः प्रणीतं विवरणं, वाचस्पतिमिश्रकृता तत्ववैशारदी, विज्ञानभिक्षुकृतं योगवार्त्तिकं चेति व्याख्यानत्रयमुपलभ्यते।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-1-33), one verse from the science of mathematics is cited. 2. The Pātañjala-vṛtti composed by Bhāvāgaṇeśa, a pupil of Vijñānabhikṣu. In this view the doctrine of (erroneous) cognition (khyāti-vāda) is of the form anyathā-khyāti. Primary detachment (vairāgya), it is said, is divided into four, by the designations yatamāna, ekendriya, and vaśīkāra (and vyatireka). In "pūrveṣām api guruḥ" (Yo. Sū. 1-26), it is said that the word guru denotes the giver of the eye of knowledge; and since the Lord exists as the inner controller (antaryāmin) of all, this is fitting. In "vīta-rāga-viṣayaṃ vā cittam" (Yo. Sū. 1-37), it is said that Sananda, Sanaka, and the rest are intended by the word vīta-rāga. In "yathābhimata-dhyānād vā" (Yo. Sū. 1-39), it is said that the form (mūrti) of Hari or of Hara is indicated by the word yathābhimata. 3. The commentary composed by Nāgeśa, the crest-jewel among grammarians. In "sūkṣma-viṣayatvaṃ ca aliṅga-paryavasānam" (Yo. Sū. 1-45), only the efficient cause (nimitta-kāraṇa) of the world is said to be Īśvara. Sūtras 26 and 50 are explained in the manner of the advaita doctrine. 4. The commentary named Maṇiprabhā composed by Rāmānanda Sarasvatī. It is said that yogins are of four kinds: prathama-kalpita, madhu-bhūmika, prajñā-jyotis, and atikrānta-bhāvanīya. It is set forth that the giving of knowledge to others is possible in Īśvara, in whom sattva is predominant. 5. The commentary named Candrikā composed by Anantadeva, thoroughly in the form of a summary. 6. The commentary Yogacandrikā composed by Sadāśiva Brahmendra Sarasvatī. Here many sūtras are explained as having advaita import. It is said that ṛtambharā prajñā denotes the dharma-megha-samādhi. 7.
+1-33), one verse from the science of mathematics is cited. 2. The Pātañjala-vṛtti composed by Bhāvāgaṇeśa, a pupil of Vijñānabhikṣu. In this view the doctrine of (erroneous) cognition (khyāti-vāda) is of the form anyathā-khyāti. Primary detachment (vairāgya), it is said, is divided into four, by the designations yatamāna, ekendriya, and vaśīkāra (and vyatireka). In "pūrveṣām api guruḥ" (Yo. Sū.
 </details>
 
 <details><summary>मूलम्</summary>
 
-व्यासकृतस्य भाष्यस्य भगवच्छङ्करपादैः प्रणीतं विवरणं, वाचस्पतिमिश्रकृता तत्ववैशारदी, विज्ञानभिक्षुकृतं योगवार्त्तिकं चेति व्याख्यानत्रयमुपलभ्यते। शङ्करभगवत्पादैर्विवरणाख्यं व्याख्यानं कृतमित्यत्र दृढं प्रमाणं नोपलभ्यते। यदि भगवत्पादीयमिदं विवरणमभविष्यत् तर्हि शङ्करभगवत्पादकृतब्रह्मसूत्रभाष्यस्य भामतीनाम्नीं व्याख्यां कृतवन्तो वाचस्पतिमिश्रा विवरणमविगणय्य व्यासकृतभाष्यं नाव्याख्यास्यत्। किं च शङ्कराचार्याणां व्याख्यानादस्मात् संवादायापि वचनं किंचिदपि वाचस्पतिमिश्रा नोपाददिरे। न कोऽपि विशेषांशो विवरणे अस्मिन्नुपलभ्यते ।
+व्यासकृतस्य भाष्यस्य भगवच्छङ्करपादैः प्रणीतं विवरणं, वाचस्पतिमिश्रकृता तत्ववैशारदी, विज्ञानभिक्षुकृतं योगवार्त्तिकं चेति व्याख्यानत्रयमुपलभ्यते।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+शङ्करभगवत्पादैर्विवरणाख्यं व्याख्यानं कृतमित्यत्र दृढं प्रमाणं नोपलभ्यते।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+1-26), it is said that the word guru denotes the giver of the eye of knowledge; and since the Lord exists as the inner controller (antaryāmin) of all, this is fitting.
+</details>
+
+<details><summary>मूलम्</summary>
+
+शङ्करभगवत्पादैर्विवरणाख्यं व्याख्यानं कृतमित्यत्र दृढं प्रमाणं नोपलभ्यते।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यदि भगवत्पादीयमिदं विवरणमभविष्यत् तर्हि शङ्करभगवत्पादकृतब्रह्मसूत्रभाष्यस्य भामतीनाम्नीं व्याख्यां कृतवन्तो वाचस्पतिमिश्रा विवरणमविगणय्य व्यासकृतभाष्यं नाव्याख्यास्यत्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+In "vīta-rāga-viṣayaṃ vā cittam" (Yo. Sū. 1-37), it is said that Sananda, Sanaka, and the rest are intended by the word vīta-rāga. In "yathābhimata-dhyānād vā" (Yo. Sū. 1-39), it is said that the form (mūrti) of Hari or of Hara is indicated by the word yathābhimata. 3. The commentary composed by Nāgeśa, the crest-jewel among grammarians. In "sūkṣma-viṣayatvaṃ ca aliṅga-paryavasānam" (Yo. Sū. 1-45), only the efficient cause (nimitta-kāraṇa) of the world is said to be Īśvara. Sūtras 26 and 50 are explained in the manner of the advaita doctrine. 4. The commentary named Maṇiprabhā composed by Rāmānanda Sarasvatī. It is said that yogins are of four kinds: prathama-kalpita, madhu-bhūmika, prajñā-jyotis, and atikrānta-bhāvanīya. It is set forth that the giving of knowledge to others is possible in Īśvara, in whom sattva is predominant. 5.
+</details>
+
+<details><summary>मूलम्</summary>
+
+यदि भगवत्पादीयमिदं विवरणमभविष्यत् तर्हि शङ्करभगवत्पादकृतब्रह्मसूत्रभाष्यस्य भामतीनाम्नीं व्याख्यां कृतवन्तो वाचस्पतिमिश्रा विवरणमविगणय्य व्यासकृतभाष्यं नाव्याख्यास्यत्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+किं च शङ्कराचार्याणां व्याख्यानादस्मात् संवादायापि वचनं किंचिदपि वाचस्पतिमिश्रा नोपाददिरे।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The commentary named Candrikā composed by Anantadeva, thoroughly in the form of a summary. 6. The commentary Yogacandrikā composed by Sadāśiva Brahmendra Sarasvatī. Here many sūtras are explained as having advaita import.
+</details>
+
+<details><summary>मूलम्</summary>
+
+किं च शङ्कराचार्याणां व्याख्यानादस्मात् संवादायापि वचनं किंचिदपि वाचस्पतिमिश्रा नोपाददिरे।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+न कोऽपि विशेषांशो विवरणे अस्मिन्नुपलभ्यते ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+It is said that ṛtambharā prajñā denotes the dharma-megha-samādhi. 7.
+</details>
+
+<details><summary>मूलम्</summary>
+
+न कोऽपि विशेषांशो विवरणे अस्मिन्नुपलभ्यते ।
 </details>
 
 </details>
@@ -1256,41 +2157,879 @@ for that, only sāttvika food is to be taken.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-आयुरारोग्यबलवीर्यश्रद्धाशमदमग्रहणधारणादिशक्तिः अहरहरपचीयमानान्येवानुभूयन्ते। तथा चित्तवृत्तिनिरोधोऽद्य कलौ कथमनुष्ठातुं शक्यते। अत ईश्वरप्रणिधानमेव कार्यम्। अनेन वृत्तिनिरोधं विदधन्ति सूत्राणि एव प्रामाणिकानीति न मन्तव्यम्। योगाङ्गानामष्टानामपीश्वरप्रणिधानायोपकारकत्वं भवत्येव। ध्यातृध्येयध्यानावयवत्रयं योगाभ्यासे वर्तते। ध्याता जीवः। ध्येयं वस्तु परमात्मा एव, न तु प्राकृतं यत्किंचिद्वस्तु यतस्तस्मिन् ध्येयेऽचेतनं वस्तु घ्यायतश्चित्तवृत्तिनिरोधः न कदाचित् सेत्स्यति। ध्यानं नामोपासनमेव। तदपि ज्ञानरूपमेव। ज्ञानमयेन जीवेन ध्यात्रा ज्ञानरूप ईश्वरो ध्येय इति साम्प्रतम्। यो जीवः “अहं जानामि” इत्यनुभवं प्राप्नोति, तेन सोऽनुभवो ज्ञानमय एवानुभूयेत। अनुभवविषयज्ञानमात्मनि जायते। ज्ञानमये आत्मनि विषयस्य ज्ञानमुत्पद्यते। अत एवाहं जानामीति जीवस्यानुभवः। विषयज्ञानमात्मस्वरूपे ज्ञाने धर्मतया भासते। अतो विषयज्ञानं धर्मभूतज्ञानमित्युच्यते। अनेन धर्मभूतज्ञानेन ध्यानरूपेण ध्येयं वस्तु जीवेन ज्ञायते। विषयज्ञाने उत्पन्ने किमात्मा मम एतद्विषयकज्ञानमुत्पन्नमित्यध्यवस्यति ? सर्वेषां नेत्येवेति वक्तव्यं भवति। यदि न कथं तर्हि योगिनां ध्यातृध्यानध्येयेति त्रितयस्यानुभवः? अतो भगवन्नाथमुनिप्रणीतं योगरहस्यमाधारीकृत्य अहंग्रहोपासनमेतदर्थमाचरितव्यमिति योगवल्लीकारा अभिप्रयन्ति।  
-अहमिति पदस्यात्मेत्यर्थः। ग्रहो ज्ञानम्। अहंग्रहोपासनं नामाहमिति ज्ञानवता ईश्वर उपाय इत्यर्थं निर्दिशति।  
-अत्र त्वयमाक्षेप उद्भवेत्। अहमित्यस्य पदस्याहङ्कारोऽप्यर्थो विद्यते। तथाचाहंग्रहोपासनमाहङ्कारिकज्ञानोपासनमेव स्यात्। अहङ्कारस्य प्राकृतस्योपासनेन पुनः संसृतिरेव स्यात्।  
-कुतो मुक्तिवार्तेति।  
-अत्रेत्थं समाधीयते। गौर्गच्छतीत्यादौ गमनं गोपिण्डनिष्ठम्। तच्चाचेतने क्रीडार्थं निर्मिते गोपिण्डे नोपलभ्यते। जीवत्येव गोपिण्डे तदृश्यते। गौर्गच्छतीत्यस्य गोपिण्डस्यान्तर्विद्यमानस्य जीवस्य प्रयत्नादेव गोपिण्डं गच्छतीति व्यवहरोऽपि संगच्छते। अतो गोपदं गोपिण्डान्तर्विद्यमानमात्मानं मुख्यया वृत्त्याभिधत्त इत्यङ्गीकार्यम्। तथा चाह कणादो मुनिः —  
-देवदत्तो गच्छति यज्ञदत्तो गच्छतीत्युपचारे प्रत्ययः। इति वैशेषिकसूत्रम्। (3-2-12) देवदत्तशरीरे, यज्ञदत्तशरीरे, गोःशरीरे च प्रयुज्यमाना देवदत्तयज्ञदत्तगोशब्दा औपचारिकवृत्तयैव शरीराण्येतान्यभिदधतीत्यङ्गीकार्यम्।  
-यथा गौरिति शब्दो गोपिण्डविशिष्टात्मानमभिधत्ते, तथा आत्मेति पदमपि तस्यान्तर्यामिणं परमात्मानमभिधत्ते। अचेतनानां चेतनानां च परमात्मा एवान्तर्यामी। चेतनाचेतने शरीरभूते परमात्मनः अतो गोशब्दो गोपिण्डविशिष्टस्य जीवस्यान्तर्यामिणः परमात्मनो वाचकः। तथा चोपनिषद्वाक्यम्—  
-यः तृथिव्यां तिष्ठन् तृथिव्या अन्तरः यं तृथिवी न वेद यस्य पृथिवी शरीरं यः तृथिवीमन्तरो यमयति एष तेऽन्तर्याम्यमृतः। बृहदारण्यकोपनिषत् 3–7–3  
-य आत्मनि तिष्ठन् आत्मनोऽन्तरः यमात्मा न वेद यस्यात्मा शरीरं य आत्मानमन्तरो यमयति एष तेऽन्तयम्यमृतः। बृ. आ. उ. 3-7-22.  
-एवमहंशब्दश्शरीरविशिष्टपरमात्मनो वाचकः। अहंग्रहोपासनं च स्वशरीरान्तर्यामीत्यस्य ज्ञानस्योपासनमित्यर्थः। प्रतर्दनविद्यायां मामुपास्स्वेति वचनमस्योपासनं प्रमाणयति। अहंग्रहेत्यस्य मच्छरीरविशिष्टपरमात्मज्ञानमित्यर्थः।  
-एतादृशोपासनार्थं प्रतिमायाः पूजनमावश्यकम्। लोहेन मृदा वा विष्णोः सुरूपां प्रतिमां निर्माय पाञ्चरात्रविधानेन तस्याः प्राणप्रतिष्ठा कर्तव्या। तस्याः पुरत उपविश्य त्राटकाख्यतान्त्रिकविधया तामीक्षेत। तामेव प्रतिमां पूजयेत्। अनन्तरं समाध्यर्थं प्रयतेत।  
-विष्णुपरयोगक्रमं विवृण्वन्तो भगवन्नाथमुनयो योगरहस्यं नाम ग्रन्थं प्रणिन्युः। स ग्रन्थोऽत्यन्तं लुप्तः। नाथमुनेः शिष्यस्तं ग्रन्थं योगक्रमं चाधिजगाम। कुरुकेश्वरनाम्न एतच्छिष्याद्यामुनमुनयः कृतप्रयत्ना अपि ग्रन्थमिमं न गृहीतवन्तः। परं तु गुरुपरम्परातः किमयं ग्रन्थो नाधिगतः, उत तत्र प्रतिपादितं योगरहस्यं वेति निश्चेतुं न शक्यते। लुप्तादस्माद् ग्रन्थात् कथं योगवल्लीकारा वचनान्युदाहर्तुं प्रभवन्ति? वादचिकित्सादिनाम्ना तत्रस्थप्रकरणानि कथमेते जानन्तीति महान् संशयो वर्तते ।
+आयुरारोग्यबलवीर्यश्रद्धाशमदमग्रहणधारणादिशक्तिः अहरहरपचीयमानान्येवानुभूयन्ते।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-By exhalation and inhalation the defects (doṣa) present in the body depart. Celibacy (brahmacarya) and marital fidelity (pātivratya) are to be observed in every way. Just as bodily disease, so too mental disease can be removed by yoga-practice — thus (they state) the necessity of practicing prāṇāyāma, and that it is required for the stabilization of the citta, so that the ever-transforming citta may not again undergo modification. The authors of the Yogavallī are not merely commentators, but are thoroughly skilled in conveying the purport of the original text. Having examined the sequence — the prior-and-posterior order — of the sūtras, by the maxim "what is not stated is to be taken from elsewhere" (yad anuktaṃ tad anyato grāhyam), taking (material) from other śāstras and joining it to the sense of the sūtras, they compose their exposition. In comparison with the commentaries composed by the earlier (authors), their exposition is found to be far more extensive. Thus — In "bhava-pratyayo videha-prakṛtilayānām" (Yo. Sū. 1-19), an introductory passage (avataraṇikā) is given by the authors of the Yogavallī, by which the nature of the nirodha-samādhi is clearly made manifest. Although this much clarity is not found in the Yoga-bhāṣya and elsewhere, yet the introductory passage composed by the authors of the Yogavallī is necessary for the removal of the doubts of those of dull intellect — such is the intent of the authors of the Yogavallī. In "śraddhā-vīrya-smṛti-samādhi-prajñā-pūrvaka itareṣām" (Yo. Sū. 1-20) — refuting the opinion of some that the Yoga darśana came into being only after the time of Patañjali — the authors of the Yogavallī support the view that the yoga-tradition was received by Patañjali from Nārāyaṇa, through Sanaka, Sanandana, and the rest, and that he brought it into currency in the form of sūtras. And they establish the antiquity of this tradition by Upaniṣadic statements.
+By exhalation and inhalation the defects
 </details>
 
 <details><summary>मूलम्</summary>
 
-आयुरारोग्यबलवीर्यश्रद्धाशमदमग्रहणधारणादिशक्तिः अहरहरपचीयमानान्येवानुभूयन्ते। तथा चित्तवृत्तिनिरोधोऽद्य कलौ कथमनुष्ठातुं शक्यते। अत ईश्वरप्रणिधानमेव कार्यम्। अनेन वृत्तिनिरोधं विदधन्ति सूत्राणि एव प्रामाणिकानीति न मन्तव्यम्। योगाङ्गानामष्टानामपीश्वरप्रणिधानायोपकारकत्वं भवत्येव। ध्यातृध्येयध्यानावयवत्रयं योगाभ्यासे वर्तते। ध्याता जीवः। ध्येयं वस्तु परमात्मा एव, न तु प्राकृतं यत्किंचिद्वस्तु यतस्तस्मिन् ध्येयेऽचेतनं वस्तु घ्यायतश्चित्तवृत्तिनिरोधः न कदाचित् सेत्स्यति। ध्यानं नामोपासनमेव। तदपि ज्ञानरूपमेव। ज्ञानमयेन जीवेन ध्यात्रा ज्ञानरूप ईश्वरो ध्येय इति साम्प्रतम्। यो जीवः “अहं जानामि” इत्यनुभवं प्राप्नोति, तेन सोऽनुभवो ज्ञानमय एवानुभूयेत। अनुभवविषयज्ञानमात्मनि जायते। ज्ञानमये आत्मनि विषयस्य ज्ञानमुत्पद्यते। अत एवाहं जानामीति जीवस्यानुभवः। विषयज्ञानमात्मस्वरूपे ज्ञाने धर्मतया भासते। अतो विषयज्ञानं धर्मभूतज्ञानमित्युच्यते। अनेन धर्मभूतज्ञानेन ध्यानरूपेण ध्येयं वस्तु जीवेन ज्ञायते। विषयज्ञाने उत्पन्ने किमात्मा मम एतद्विषयकज्ञानमुत्पन्नमित्यध्यवस्यति ? सर्वेषां नेत्येवेति वक्तव्यं भवति। यदि न कथं तर्हि योगिनां ध्यातृध्यानध्येयेति त्रितयस्यानुभवः? अतो भगवन्नाथमुनिप्रणीतं योगरहस्यमाधारीकृत्य अहंग्रहोपासनमेतदर्थमाचरितव्यमिति योगवल्लीकारा अभिप्रयन्ति।  
-अहमिति पदस्यात्मेत्यर्थः। ग्रहो ज्ञानम्। अहंग्रहोपासनं नामाहमिति ज्ञानवता ईश्वर उपाय इत्यर्थं निर्दिशति।  
-अत्र त्वयमाक्षेप उद्भवेत्। अहमित्यस्य पदस्याहङ्कारोऽप्यर्थो विद्यते। तथाचाहंग्रहोपासनमाहङ्कारिकज्ञानोपासनमेव स्यात्। अहङ्कारस्य प्राकृतस्योपासनेन पुनः संसृतिरेव स्यात्।  
-कुतो मुक्तिवार्तेति।  
-अत्रेत्थं समाधीयते। गौर्गच्छतीत्यादौ गमनं गोपिण्डनिष्ठम्। तच्चाचेतने क्रीडार्थं निर्मिते गोपिण्डे नोपलभ्यते। जीवत्येव गोपिण्डे तदृश्यते। गौर्गच्छतीत्यस्य गोपिण्डस्यान्तर्विद्यमानस्य जीवस्य प्रयत्नादेव गोपिण्डं गच्छतीति व्यवहरोऽपि संगच्छते। अतो गोपदं गोपिण्डान्तर्विद्यमानमात्मानं मुख्यया वृत्त्याभिधत्त इत्यङ्गीकार्यम्। तथा चाह कणादो मुनिः —  
-देवदत्तो गच्छति यज्ञदत्तो गच्छतीत्युपचारे प्रत्ययः। इति वैशेषिकसूत्रम्। (3-2-12) देवदत्तशरीरे, यज्ञदत्तशरीरे, गोःशरीरे च प्रयुज्यमाना देवदत्तयज्ञदत्तगोशब्दा औपचारिकवृत्तयैव शरीराण्येतान्यभिदधतीत्यङ्गीकार्यम्।  
-यथा गौरिति शब्दो गोपिण्डविशिष्टात्मानमभिधत्ते, तथा आत्मेति पदमपि तस्यान्तर्यामिणं परमात्मानमभिधत्ते। अचेतनानां चेतनानां च परमात्मा एवान्तर्यामी। चेतनाचेतने शरीरभूते परमात्मनः अतो गोशब्दो गोपिण्डविशिष्टस्य जीवस्यान्तर्यामिणः परमात्मनो वाचकः। तथा चोपनिषद्वाक्यम्—  
-यः तृथिव्यां तिष्ठन् तृथिव्या अन्तरः यं तृथिवी न वेद यस्य पृथिवी शरीरं यः तृथिवीमन्तरो यमयति एष तेऽन्तर्याम्यमृतः। बृहदारण्यकोपनिषत् 3–7–3  
-य आत्मनि तिष्ठन् आत्मनोऽन्तरः यमात्मा न वेद यस्यात्मा शरीरं य आत्मानमन्तरो यमयति एष तेऽन्तयम्यमृतः। बृ. आ. उ. 3-7-22.  
-एवमहंशब्दश्शरीरविशिष्टपरमात्मनो वाचकः। अहंग्रहोपासनं च स्वशरीरान्तर्यामीत्यस्य ज्ञानस्योपासनमित्यर्थः। प्रतर्दनविद्यायां मामुपास्स्वेति वचनमस्योपासनं प्रमाणयति। अहंग्रहेत्यस्य मच्छरीरविशिष्टपरमात्मज्ञानमित्यर्थः।  
-एतादृशोपासनार्थं प्रतिमायाः पूजनमावश्यकम्। लोहेन मृदा वा विष्णोः सुरूपां प्रतिमां निर्माय पाञ्चरात्रविधानेन तस्याः प्राणप्रतिष्ठा कर्तव्या। तस्याः पुरत उपविश्य त्राटकाख्यतान्त्रिकविधया तामीक्षेत। तामेव प्रतिमां पूजयेत्। अनन्तरं समाध्यर्थं प्रयतेत।  
-विष्णुपरयोगक्रमं विवृण्वन्तो भगवन्नाथमुनयो योगरहस्यं नाम ग्रन्थं प्रणिन्युः। स ग्रन्थोऽत्यन्तं लुप्तः। नाथमुनेः शिष्यस्तं ग्रन्थं योगक्रमं चाधिजगाम। कुरुकेश्वरनाम्न एतच्छिष्याद्यामुनमुनयः कृतप्रयत्ना अपि ग्रन्थमिमं न गृहीतवन्तः। परं तु गुरुपरम्परातः किमयं ग्रन्थो नाधिगतः, उत तत्र प्रतिपादितं योगरहस्यं वेति निश्चेतुं न शक्यते। लुप्तादस्माद् ग्रन्थात् कथं योगवल्लीकारा वचनान्युदाहर्तुं प्रभवन्ति? वादचिकित्सादिनाम्ना तत्रस्थप्रकरणानि कथमेते जानन्तीति महान् संशयो वर्तते ।
+आयुरारोग्यबलवीर्यश्रद्धाशमदमग्रहणधारणादिशक्तिः अहरहरपचीयमानान्येवानुभूयन्ते।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तथा चित्तवृत्तिनिरोधोऽद्य कलौ कथमनुष्ठातुं शक्यते।  
+अत ईश्वरप्रणिधानमेव कार्यम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+(doṣa) present in the body depart.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तथा चित्तवृत्तिनिरोधोऽद्य कलौ कथमनुष्ठातुं शक्यते।  
+अत ईश्वरप्रणिधानमेव कार्यम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अनेन वृत्तिनिरोधं विदधन्ति सूत्राणि एव प्रामाणिकानीति न मन्तव्यम्।  
+योगाङ्गानामष्टानामपीश्वरप्रणिधानायोपकारकत्वं भवत्येव।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Celibacy (brahmacarya)
+</details>
+
+<details><summary>मूलम्</summary>
+
+अनेन वृत्तिनिरोधं विदधन्ति सूत्राणि एव प्रामाणिकानीति न मन्तव्यम्।  
+योगाङ्गानामष्टानामपीश्वरप्रणिधानायोपकारकत्वं भवत्येव।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+ध्यातृध्येयध्यानावयवत्रयं योगाभ्यासे वर्तते। ध्याता जीवः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+and marital fidelity
+</details>
+
+<details><summary>मूलम्</summary>
+
+ध्यातृध्येयध्यानावयवत्रयं योगाभ्यासे वर्तते। ध्याता जीवः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+ध्येयं वस्तु परमात्मा एव, न तु प्राकृतं यत्किंचिद्वस्तु यतस्तस्मिन् ध्येयेऽचेतनं वस्तु घ्यायतश्चित्तवृत्तिनिरोधः न कदाचित् सेत्स्यति। ध्यानं नामोपासनमेव। तदपि ज्ञानरूपमेव।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+(pātivratya) are to be observed in every way.
+</details>
+
+<details><summary>मूलम्</summary>
+
+ध्येयं वस्तु परमात्मा एव, न तु प्राकृतं यत्किंचिद्वस्तु यतस्तस्मिन् ध्येयेऽचेतनं वस्तु घ्यायतश्चित्तवृत्तिनिरोधः न कदाचित् सेत्स्यति। ध्यानं नामोपासनमेव। तदपि ज्ञानरूपमेव।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+ज्ञानमयेन जीवेन ध्यात्रा ज्ञानरूप ईश्वरो ध्येय इति साम्प्रतम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Just as bodily disease,
+</details>
+
+<details><summary>मूलम्</summary>
+
+ज्ञानमयेन जीवेन ध्यात्रा ज्ञानरूप ईश्वरो ध्येय इति साम्प्रतम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यो जीवः “अहं जानामि” इत्यनुभवं प्राप्नोति, तेन सोऽनुभवो ज्ञानमय एवानुभूयेत।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+so too mental disease can be removed by yoga-practice
+</details>
+
+<details><summary>मूलम्</summary>
+
+यो जीवः “अहं जानामि” इत्यनुभवं प्राप्नोति, तेन सोऽनुभवो ज्ञानमय एवानुभूयेत।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अनुभवविषयज्ञानमात्मनि जायते।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+— thus (they state) the necessity of practicing prāṇāyāma,
+</details>
+
+<details><summary>मूलम्</summary>
+
+अनुभवविषयज्ञानमात्मनि जायते।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+ज्ञानमये आत्मनि विषयस्य ज्ञानमुत्पद्यते।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+and that it is required
+</details>
+
+<details><summary>मूलम्</summary>
+
+ज्ञानमये आत्मनि विषयस्य ज्ञानमुत्पद्यते।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अत एवाहं जानामीति जीवस्यानुभवः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+for the stabilization of the citta,
+</details>
+
+<details><summary>मूलम्</summary>
+
+अत एवाहं जानामीति जीवस्यानुभवः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+विषयज्ञानमात्मस्वरूपे ज्ञाने धर्मतया भासते।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+so that the ever-transforming citta may not again undergo modification.
+</details>
+
+<details><summary>मूलम्</summary>
+
+विषयज्ञानमात्मस्वरूपे ज्ञाने धर्मतया भासते।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अतो विषयज्ञानं धर्मभूतज्ञानमित्युच्यते।  
+अनेन धर्मभूतज्ञानेन ध्यानरूपेण ध्येयं वस्तु जीवेन ज्ञायते।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The authors of the Yogavallī are not merely commentators,
+</details>
+
+<details><summary>मूलम्</summary>
+
+अतो विषयज्ञानं धर्मभूतज्ञानमित्युच्यते।  
+अनेन धर्मभूतज्ञानेन ध्यानरूपेण ध्येयं वस्तु जीवेन ज्ञायते।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+विषयज्ञाने उत्पन्ने किमात्मा मम एतद्विषयकज्ञानमुत्पन्नमित्यध्यवस्यति ?
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+but are thoroughly skilled in conveying the purport of the original text.
+</details>
+
+<details><summary>मूलम्</summary>
+
+विषयज्ञाने उत्पन्ने किमात्मा मम एतद्विषयकज्ञानमुत्पन्नमित्यध्यवस्यति ?
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+सर्वेषां नेत्येवेति वक्तव्यं भवति।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Having examined the sequence
+</details>
+
+<details><summary>मूलम्</summary>
+
+सर्वेषां नेत्येवेति वक्तव्यं भवति।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यदि न कथं तर्हि योगिनां ध्यातृध्यानध्येयेति त्रितयस्यानुभवः?
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+— the prior-and-posterior order
+</details>
+
+<details><summary>मूलम्</summary>
+
+यदि न कथं तर्हि योगिनां ध्यातृध्यानध्येयेति त्रितयस्यानुभवः?
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अतो भगवन्नाथमुनिप्रणीतं योगरहस्यमाधारीकृत्य अहंग्रहोपासनमेतदर्थमाचरितव्यमिति योगवल्लीकारा अभिप्रयन्ति।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+— of the sūtras, by the maxim
+</details>
+
+<details><summary>मूलम्</summary>
+
+अतो भगवन्नाथमुनिप्रणीतं योगरहस्यमाधारीकृत्य अहंग्रहोपासनमेतदर्थमाचरितव्यमिति योगवल्लीकारा अभिप्रयन्ति।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अहमिति पदस्यात्मेत्यर्थः। ग्रहो ज्ञानम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+"what is not stated is to be taken from elsewhere"
+</details>
+
+<details><summary>मूलम्</summary>
+
+अहमिति पदस्यात्मेत्यर्थः। ग्रहो ज्ञानम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अहंग्रहोपासनं नामाहमिति ज्ञानवता ईश्वर उपाय इत्यर्थं निर्दिशति।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+(yad anuktaṃ tad anyato grāhyam),
+</details>
+
+<details><summary>मूलम्</summary>
+
+अहंग्रहोपासनं नामाहमिति ज्ञानवता ईश्वर उपाय इत्यर्थं निर्दिशति।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अत्र त्वयमाक्षेप उद्भवेत्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+taking (material) from other śāstras
+</details>
+
+<details><summary>मूलम्</summary>
+
+अत्र त्वयमाक्षेप उद्भवेत्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अहमित्यस्य पदस्याहङ्कारोऽप्यर्थो विद्यते।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+and joining it to the sense of the sūtras,
+</details>
+
+<details><summary>मूलम्</summary>
+
+अहमित्यस्य पदस्याहङ्कारोऽप्यर्थो विद्यते।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तथाचाहंग्रहोपासनमाहङ्कारिकज्ञानोपासनमेव स्यात्।  
+अहङ्कारस्य प्राकृतस्योपासनेन पुनः संसृतिरेव स्यात्। कुतो मुक्तिवार्तेति। अत्रेत्थं समाधीयते।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+they compose their exposition.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तथाचाहंग्रहोपासनमाहङ्कारिकज्ञानोपासनमेव स्यात्।  
+अहङ्कारस्य प्राकृतस्योपासनेन पुनः संसृतिरेव स्यात्। कुतो मुक्तिवार्तेति। अत्रेत्थं समाधीयते।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+गौर्गच्छतीत्यादौ गमनं गोपिण्डनिष्ठम्।  
+तच्चाचेतने क्रीडार्थं निर्मिते गोपिण्डे नोपलभ्यते।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+In comparison with the commentaries composed by the earlier (authors),
+</details>
+
+<details><summary>मूलम्</summary>
+
+गौर्गच्छतीत्यादौ गमनं गोपिण्डनिष्ठम्।  
+तच्चाचेतने क्रीडार्थं निर्मिते गोपिण्डे नोपलभ्यते।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+जीवत्येव गोपिण्डे तदृश्यते।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+their exposition is found to be far more extensive.
+</details>
+
+<details><summary>मूलम्</summary>
+
+जीवत्येव गोपिण्डे तदृश्यते।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+गौर्गच्छतीत्यस्य गोपिण्डस्यान्तर्विद्यमानस्य जीवस्य प्रयत्नादेव गोपिण्डं गच्छतीति व्यवहरोऽपि संगच्छते।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Thus
+</details>
+
+<details><summary>मूलम्</summary>
+
+गौर्गच्छतीत्यस्य गोपिण्डस्यान्तर्विद्यमानस्य जीवस्य प्रयत्नादेव गोपिण्डं गच्छतीति व्यवहरोऽपि संगच्छते।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अतो गोपदं गोपिण्डान्तर्विद्यमानमात्मानं मुख्यया वृत्त्याभिधत्त इत्यङ्गीकार्यम्।  
+तथा चाह कणादो मुनिः —  
+देवदत्तो गच्छति यज्ञदत्तो गच्छतीत्युपचारे प्रत्ययः।  
+इति वैशेषिकसूत्रम्। (3-2-12)
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+— In "bhava-pratyayo videha-prakṛtilayānām" (Yo.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अतो गोपदं गोपिण्डान्तर्विद्यमानमात्मानं मुख्यया वृत्त्याभिधत्त इत्यङ्गीकार्यम्।  
+तथा चाह कणादो मुनिः —  
+देवदत्तो गच्छति यज्ञदत्तो गच्छतीत्युपचारे प्रत्ययः।  
+इति वैशेषिकसूत्रम्। (3-2-12)
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+देवदत्तशरीरे, यज्ञदत्तशरीरे, गोःशरीरे च प्रयुज्यमाना देवदत्तयज्ञदत्तगोशब्दा औपचारिकवृत्तयैव शरीराण्येतान्यभिदधतीत्यङ्गीकार्यम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Sū.
+</details>
+
+<details><summary>मूलम्</summary>
+
+देवदत्तशरीरे, यज्ञदत्तशरीरे, गोःशरीरे च प्रयुज्यमाना देवदत्तयज्ञदत्तगोशब्दा औपचारिकवृत्तयैव शरीराण्येतान्यभिदधतीत्यङ्गीकार्यम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यथा गौरिति शब्दो गोपिण्डविशिष्टात्मानमभिधत्ते, तथा आत्मेति पदमपि तस्यान्तर्यामिणं परमात्मानमभिधत्ते।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+1-19), an introductory passage
+</details>
+
+<details><summary>मूलम्</summary>
+
+यथा गौरिति शब्दो गोपिण्डविशिष्टात्मानमभिधत्ते, तथा आत्मेति पदमपि तस्यान्तर्यामिणं परमात्मानमभिधत्ते।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अचेतनानां चेतनानां च परमात्मा एवान्तर्यामी।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+(avataraṇikā) is given by the authors of the Yogavallī,
+</details>
+
+<details><summary>मूलम्</summary>
+
+अचेतनानां चेतनानां च परमात्मा एवान्तर्यामी।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+चेतनाचेतने शरीरभूते परमात्मनः अतो गोशब्दो गोपिण्डविशिष्टस्य जीवस्यान्तर्यामिणः परमात्मनो वाचकः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+by which the nature of the nirodha-samādhi is clearly made manifest.
+</details>
+
+<details><summary>मूलम्</summary>
+
+चेतनाचेतने शरीरभूते परमात्मनः अतो गोशब्दो गोपिण्डविशिष्टस्य जीवस्यान्तर्यामिणः परमात्मनो वाचकः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तथा चोपनिषद्वाक्यम्—  
+यः तृथिव्यां तिष्ठन् तृथिव्या अन्तरः यं तृथिवी न वेद यस्य पृथिवी शरीरं यः तृथिवीमन्तरो यमयति एष तेऽन्तर्याम्यमृतः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Although this much clarity is not found in the Yoga-bhāṣya
+</details>
+
+<details><summary>मूलम्</summary>
+
+तथा चोपनिषद्वाक्यम्—  
+यः तृथिव्यां तिष्ठन् तृथिव्या अन्तरः यं तृथिवी न वेद यस्य पृथिवी शरीरं यः तृथिवीमन्तरो यमयति एष तेऽन्तर्याम्यमृतः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+बृहदारण्यकोपनिषत् 3–7–3  
+य आत्मनि तिष्ठन् आत्मनोऽन्तरः यमात्मा न वेद यस्यात्मा शरीरं य आत्मानमन्तरो यमयति एष तेऽन्तयम्यमृतः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+and elsewhere,
+</details>
+
+<details><summary>मूलम्</summary>
+
+बृहदारण्यकोपनिषत् 3–7–3  
+य आत्मनि तिष्ठन् आत्मनोऽन्तरः यमात्मा न वेद यस्यात्मा शरीरं य आत्मानमन्तरो यमयति एष तेऽन्तयम्यमृतः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+बृ. आ. उ. 3-7-22.  
+एवमहंशब्दश्शरीरविशिष्टपरमात्मनो वाचकः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+yet the introductory passage composed by the authors of the Yogavallī is necessary
+</details>
+
+<details><summary>मूलम्</summary>
+
+बृ. आ. उ. 3-7-22.  
+एवमहंशब्दश्शरीरविशिष्टपरमात्मनो वाचकः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अहंग्रहोपासनं च स्वशरीरान्तर्यामीत्यस्य ज्ञानस्योपासनमित्यर्थः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+for the removal of the doubts of those of dull intellect
+</details>
+
+<details><summary>मूलम्</summary>
+
+अहंग्रहोपासनं च स्वशरीरान्तर्यामीत्यस्य ज्ञानस्योपासनमित्यर्थः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+प्रतर्दनविद्यायां मामुपास्स्वेति वचनमस्योपासनं प्रमाणयति।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+— such is the intent of the authors of the Yogavallī.
+</details>
+
+<details><summary>मूलम्</summary>
+
+प्रतर्दनविद्यायां मामुपास्स्वेति वचनमस्योपासनं प्रमाणयति।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अहंग्रहेत्यस्य मच्छरीरविशिष्टपरमात्मज्ञानमित्यर्थः।  
+एतादृशोपासनार्थं प्रतिमायाः पूजनमावश्यकम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+In "śraddhā-vīrya-smṛti-samādhi-prajñā-pūrvaka itareṣām" (Yo.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अहंग्रहेत्यस्य मच्छरीरविशिष्टपरमात्मज्ञानमित्यर्थः।  
+एतादृशोपासनार्थं प्रतिमायाः पूजनमावश्यकम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+लोहेन मृदा वा विष्णोः सुरूपां प्रतिमां निर्माय पाञ्चरात्रविधानेन तस्याः प्राणप्रतिष्ठा कर्तव्या।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Sū.
+</details>
+
+<details><summary>मूलम्</summary>
+
+लोहेन मृदा वा विष्णोः सुरूपां प्रतिमां निर्माय पाञ्चरात्रविधानेन तस्याः प्राणप्रतिष्ठा कर्तव्या।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तस्याः पुरत उपविश्य त्राटकाख्यतान्त्रिकविधया तामीक्षेत। तामेव प्रतिमां पूजयेत्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+1-20)
+</details>
+
+<details><summary>मूलम्</summary>
+
+तस्याः पुरत उपविश्य त्राटकाख्यतान्त्रिकविधया तामीक्षेत। तामेव प्रतिमां पूजयेत्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अनन्तरं समाध्यर्थं प्रयतेत।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+— refuting the opinion of some
+</details>
+
+<details><summary>मूलम्</summary>
+
+अनन्तरं समाध्यर्थं प्रयतेत।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+विष्णुपरयोगक्रमं विवृण्वन्तो भगवन्नाथमुनयो योगरहस्यं नाम ग्रन्थं प्रणिन्युः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+that the Yoga darśana came into being only after the time of Patañjali
+</details>
+
+<details><summary>मूलम्</summary>
+
+विष्णुपरयोगक्रमं विवृण्वन्तो भगवन्नाथमुनयो योगरहस्यं नाम ग्रन्थं प्रणिन्युः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+स ग्रन्थोऽत्यन्तं लुप्तः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+— the authors of the Yogavallī support the view
+</details>
+
+<details><summary>मूलम्</summary>
+
+स ग्रन्थोऽत्यन्तं लुप्तः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नाथमुनेः शिष्यस्तं ग्रन्थं योगक्रमं चाधिजगाम।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+that the yoga-tradition was received by Patañjali from Nārāyaṇa,
+</details>
+
+<details><summary>मूलम्</summary>
+
+नाथमुनेः शिष्यस्तं ग्रन्थं योगक्रमं चाधिजगाम।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+कुरुकेश्वरनाम्न एतच्छिष्याद्यामुनमुनयः कृतप्रयत्ना अपि ग्रन्थमिमं न गृहीतवन्तः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+through Sanaka,
+</details>
+
+<details><summary>मूलम्</summary>
+
+कुरुकेश्वरनाम्न एतच्छिष्याद्यामुनमुनयः कृतप्रयत्ना अपि ग्रन्थमिमं न गृहीतवन्तः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+परं तु गुरुपरम्परातः किमयं ग्रन्थो नाधिगतः, उत तत्र प्रतिपादितं योगरहस्यं वेति निश्चेतुं न शक्यते।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Sanandana, and the rest,
+</details>
+
+<details><summary>मूलम्</summary>
+
+परं तु गुरुपरम्परातः किमयं ग्रन्थो नाधिगतः, उत तत्र प्रतिपादितं योगरहस्यं वेति निश्चेतुं न शक्यते।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+लुप्तादस्माद् ग्रन्थात् कथं योगवल्लीकारा वचनान्युदाहर्तुं प्रभवन्ति?
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+and that he brought it into currency in the form of sūtras.
+</details>
+
+<details><summary>मूलम्</summary>
+
+लुप्तादस्माद् ग्रन्थात् कथं योगवल्लीकारा वचनान्युदाहर्तुं प्रभवन्ति?
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+वादचिकित्सादिनाम्ना तत्रस्थप्रकरणानि कथमेते जानन्तीति महान् संशयो वर्तते ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+And they establish the antiquity of this tradition by Upaniṣadic statements.
+</details>
+
+<details><summary>मूलम्</summary>
+
+वादचिकित्सादिनाम्ना तत्रस्थप्रकरणानि कथमेते जानन्तीति महान् संशयो वर्तते ।
 </details>
 
 </details>
@@ -1450,26 +3189,98 @@ Sū. 1-32), the word "eka" expresses an extraordinary qualifier (viśeṣaṇa).
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यथा शारीरो रोगस्तथा मानसरोगोऽपि योगाभ्यासेनापनेतुं शक्यत इति प्राणायामस्यावश्याचरणीयत्वं, सततपरिणामवच्चित्तं पुनर्विक्रियां यथा न प्रतिपद्येत तथा चित्तस्य  
-स्थिरीकरणार्थमपेक्ष्यत इत्युक्तम्।  
-योगवल्लीकारा न केवलं व्याख्यातारः, परं तु मूलग्रन्थस्य तात्पर्यबोधने नितरां कुशलाः। सूत्राणां पौर्वापर्यविमर्शनं कृत्वा, यदनुक्तं तदन्यतो ग्राह्यमिति न्यायेन तच्छास्त्रान्तरेभ्य आदाय सूत्रार्थेषु संगमय्य व्याख्यानं कुर्वन्ति। पूर्वैः कृतव्याख्यानापेक्षया एतेषां विवरणमतिविस्तृतमुपलभ्यते। तथा हि—  
-भवप्रत्यो विदेहप्रकृतिलयानाम् (यो. सू 1-19) इत्यत्र योगवल्लीकारैरवतरणिका दत्ता यया निरोधसमाधेस्स्वरूपं स्फुटमाविष्कृतं भवति। योगभाष्यादौ यद्यत्येष प्रकाशो नोपलभ्यते, अथापि मन्दप्रज्ञानां संशयनिवारणार्थं योगवल्लीकारैः कृता अवतरणिका आवश्यकीति योगवल्लीकाराणामाशयः।  
-श्रद्धावीर्यस्मृतिसमाधिप्रज्ञापूर्वक इतरेषाम्— (यो . सू. 1-20) इत्यत्र पतञ्जलेः कालानन्तरमेव योगदर्शनस्य प्रवृत्तिरिति केषांचनाभिप्रायमाक्षिप्य, नारायणात् सनकसनन्दनादिद्वारा योगसंप्रदायः पतञ्जलिना लब्धः, य एनं सूत्ररूपेण प्रवर्तितवानिति योगवल्लीकारास्समर्थयन्ति। उपनिषद्वाक्यैश्चास्य सम्प्रदायस्य प्राचीनतां चातिष्ठन्ते। एतत्सूत्रस्थानि श्रद्धावीर्यस्मृतिसमाधिप्रज्ञानि पदानि समाधावुपकुर्वन्तीत्यावेदितम्। भक्तजनप्रार्थनानुरोधेन भगवान् तेभ्य ईप्सितफलानि ददातीति योगरहस्यकाराणामयमाशय इति योगवल्लीकारा अभिप्रयन्ति ।
+स्थिरीकरणार्थमपेक्ष्यत इत्युक्तम्।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-There, accepting Īśvara as the controller (niyantṛ) and the bestower of grace, and establishing one image for His meditation — sitting on a seat before it, meditation is to be done: thus the authors of the Yogavallī instruct. In the Pātañjala darśana, Īśvara is not the material cause (upādāna-kāraṇa). The sūtra "mṛdu-madhya-adhimātratvāt tato'pi viśeṣaḥ" (Yo. Sū. 1-22), being of clear meaning, is not explained. And this vṛtti greatly assists those who wish to know the purport of the Yogasūtra — this commentary will become evident by a single reading. Nāthamuni. "nāthena muninā tena bhaveyaṃ nāthavān aham / yasya naigamikaṃ tattvaṃ hastāmalakatāṃ gatam" — Yatirāja-saptati, verse 5. By that sage Nāthamuni — for whom the Vedic reality came to be like an āmalaka fruit held in the hand (i.e., directly seen) — may I become one who has a protector (nātha). The sense: by that Nāthamuni who directly realized the Vedic reality as an āmalaka fruit in the hand, may I become one who has a protector. Īśvaramuni, born in the Śaṭhamarṣaṇa gotra, worshipping Śrī Śrīnivāsa, was passing his life at Veṅkaṭagiri. Desiring to visit other holy places, followed by several learned men, setting out from Veṅkaṭagiri, and having gone to the holy places situated in the northern and in the southern regions, he served the Lord dwelling there. Finally, reaching the holy place named Kāṭṭumannārkōvil, situated not far from Cidambaram, worshipping the Lord there, he dwelt for some time. To him, dwelling there, in the year 823 CE, a son was born. Named Raṅganātha, that boy mastered all the śāstra from his father himself. And, made familiar with yoga-practice by his father, practicing samādhi, he became firmly devoted to the Lord. By this he was named Raṅganāthamuni. In brief, he attained fame simply as Nāthamuni.
+There, accepting Īśvara as the controller (niyantṛ) and the bestower of grace, and establishing one image for His meditation
 </details>
 
 <details><summary>मूलम्</summary>
 
 यथा शारीरो रोगस्तथा मानसरोगोऽपि योगाभ्यासेनापनेतुं शक्यत इति प्राणायामस्यावश्याचरणीयत्वं, सततपरिणामवच्चित्तं पुनर्विक्रियां यथा न प्रतिपद्येत तथा चित्तस्य  
-स्थिरीकरणार्थमपेक्ष्यत इत्युक्तम्।  
-योगवल्लीकारा न केवलं व्याख्यातारः, परं तु मूलग्रन्थस्य तात्पर्यबोधने नितरां कुशलाः। सूत्राणां पौर्वापर्यविमर्शनं कृत्वा, यदनुक्तं तदन्यतो ग्राह्यमिति न्यायेन तच्छास्त्रान्तरेभ्य आदाय सूत्रार्थेषु संगमय्य व्याख्यानं कुर्वन्ति। पूर्वैः कृतव्याख्यानापेक्षया एतेषां विवरणमतिविस्तृतमुपलभ्यते। तथा हि—  
-भवप्रत्यो विदेहप्रकृतिलयानाम् (यो. सू 1-19) इत्यत्र योगवल्लीकारैरवतरणिका दत्ता यया निरोधसमाधेस्स्वरूपं स्फुटमाविष्कृतं भवति। योगभाष्यादौ यद्यत्येष प्रकाशो नोपलभ्यते, अथापि मन्दप्रज्ञानां संशयनिवारणार्थं योगवल्लीकारैः कृता अवतरणिका आवश्यकीति योगवल्लीकाराणामाशयः।  
-श्रद्धावीर्यस्मृतिसमाधिप्रज्ञापूर्वक इतरेषाम्— (यो . सू. 1-20) इत्यत्र पतञ्जलेः कालानन्तरमेव योगदर्शनस्य प्रवृत्तिरिति केषांचनाभिप्रायमाक्षिप्य, नारायणात् सनकसनन्दनादिद्वारा योगसंप्रदायः पतञ्जलिना लब्धः, य एनं सूत्ररूपेण प्रवर्तितवानिति योगवल्लीकारास्समर्थयन्ति। उपनिषद्वाक्यैश्चास्य सम्प्रदायस्य प्राचीनतां चातिष्ठन्ते। एतत्सूत्रस्थानि श्रद्धावीर्यस्मृतिसमाधिप्रज्ञानि पदानि समाधावुपकुर्वन्तीत्यावेदितम्। भक्तजनप्रार्थनानुरोधेन भगवान् तेभ्य ईप्सितफलानि ददातीति योगरहस्यकाराणामयमाशय इति योगवल्लीकारा अभिप्रयन्ति ।
+स्थिरीकरणार्थमपेक्ष्यत इत्युक्तम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+योगवल्लीकारा न केवलं व्याख्यातारः, परं तु मूलग्रन्थस्य तात्पर्यबोधने नितरां कुशलाः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+— sitting on a seat before it, meditation is to be done: thus the authors of the Yogavallī instruct. In the Pātañjala darśana, Īśvara is not the material cause (upādāna-kāraṇa).
+</details>
+
+<details><summary>मूलम्</summary>
+
+योगवल्लीकारा न केवलं व्याख्यातारः, परं तु मूलग्रन्थस्य तात्पर्यबोधने नितरां कुशलाः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+सूत्राणां पौर्वापर्यविमर्शनं कृत्वा, यदनुक्तं तदन्यतो ग्राह्यमिति न्यायेन तच्छास्त्रान्तरेभ्य आदाय सूत्रार्थेषु संगमय्य व्याख्यानं कुर्वन्ति।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The sūtra "mṛdu-madhya-adhimātratvāt tato'pi viśeṣaḥ" (Yo. Sū. 1-22), being of clear meaning, is not explained. And this vṛtti greatly assists those who wish to know the purport of the Yogasūtra — this commentary will become evident by a single reading. Nāthamuni.
+</details>
+
+<details><summary>मूलम्</summary>
+
+सूत्राणां पौर्वापर्यविमर्शनं कृत्वा, यदनुक्तं तदन्यतो ग्राह्यमिति न्यायेन तच्छास्त्रान्तरेभ्य आदाय सूत्रार्थेषु संगमय्य व्याख्यानं कुर्वन्ति।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+पूर्वैः कृतव्याख्यानापेक्षया एतेषां विवरणमतिविस्तृतमुपलभ्यते।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+"nāthena muninā tena bhaveyaṃ nāthavān aham / yasya naigamikaṃ tattvaṃ hastāmalakatāṃ gatam" — Yatirāja-saptati, verse 5. By that sage Nāthamuni
+</details>
+
+<details><summary>मूलम्</summary>
+
+पूर्वैः कृतव्याख्यानापेक्षया एतेषां विवरणमतिविस्तृतमुपलभ्यते।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तथा हि—  
+भवप्रत्यो विदेहप्रकृतिलयानाम् (यो. सू 1-19) इत्यत्र योगवल्लीकारैरवतरणिका दत्ता यया निरोधसमाधेस्स्वरूपं स्फुटमाविष्कृतं भवति। योगभाष्यादौ यद्यत्येष प्रकाशो नोपलभ्यते, अथापि मन्दप्रज्ञानां संशयनिवारणार्थं योगवल्लीकारैः कृता अवतरणिका आवश्यकीति योगवल्लीकाराणामाशयः। श्रद्धावीर्यस्मृतिसमाधिप्रज्ञापूर्वक इतरेषाम्— (यो . सू. 1-20) इत्यत्र पतञ्जलेः कालानन्तरमेव योगदर्शनस्य प्रवृत्तिरिति केषांचनाभिप्रायमाक्षिप्य, नारायणात् सनकसनन्दनादिद्वारा योगसंप्रदायः पतञ्जलिना लब्धः, य एनं सूत्ररूपेण प्रवर्तितवानिति योगवल्लीकारास्समर्थयन्ति। उपनिषद्वाक्यैश्चास्य सम्प्रदायस्य प्राचीनतां चातिष्ठन्ते। एतत्सूत्रस्थानि श्रद्धावीर्यस्मृतिसमाधिप्रज्ञानि पदानि समाधावुपकुर्वन्तीत्यावेदितम्। भक्तजनप्रार्थनानुरोधेन भगवान् तेभ्य ईप्सितफलानि ददातीति योगरहस्यकाराणामयमाशय इति योगवल्लीकारा अभिप्रयन्ति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+— for whom the Vedic reality came to be like an āmalaka fruit held in the hand (i.e., directly seen) — may I become one who has a protector (nātha). The sense: by that Nāthamuni who directly realized the Vedic reality as an āmalaka fruit in the hand, may I become one who has a protector. Īśvaramuni, born in the Śaṭhamarṣaṇa gotra, worshipping Śrī Śrīnivāsa, was passing his life at Veṅkaṭagiri. Desiring to visit other holy places, followed by several learned men, setting out from Veṅkaṭagiri, and having gone to the holy places situated in the northern and in the southern regions, he served the Lord dwelling there. Finally, reaching the holy place named Kāṭṭumannārkōvil, situated not far from Cidambaram, worshipping the Lord there, he dwelt for some time. To him, dwelling there, in the year 823 CE, a son was born. Named Raṅganātha, that boy mastered all the śāstra from his father himself. And, made familiar with yoga-practice by his father, practicing samādhi, he became firmly devoted to the Lord. By this he was named Raṅganāthamuni. In brief, he attained fame simply as Nāthamuni.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तथा हि—  
+भवप्रत्यो विदेहप्रकृतिलयानाम् (यो. सू 1-19) इत्यत्र योगवल्लीकारैरवतरणिका दत्ता यया निरोधसमाधेस्स्वरूपं स्फुटमाविष्कृतं भवति। योगभाष्यादौ यद्यत्येष प्रकाशो नोपलभ्यते, अथापि मन्दप्रज्ञानां संशयनिवारणार्थं योगवल्लीकारैः कृता अवतरणिका आवश्यकीति योगवल्लीकाराणामाशयः। श्रद्धावीर्यस्मृतिसमाधिप्रज्ञापूर्वक इतरेषाम्— (यो . सू. 1-20) इत्यत्र पतञ्जलेः कालानन्तरमेव योगदर्शनस्य प्रवृत्तिरिति केषांचनाभिप्रायमाक्षिप्य, नारायणात् सनकसनन्दनादिद्वारा योगसंप्रदायः पतञ्जलिना लब्धः, य एनं सूत्ररूपेण प्रवर्तितवानिति योगवल्लीकारास्समर्थयन्ति। उपनिषद्वाक्यैश्चास्य सम्प्रदायस्य प्राचीनतां चातिष्ठन्ते। एतत्सूत्रस्थानि श्रद्धावीर्यस्मृतिसमाधिप्रज्ञानि पदानि समाधावुपकुर्वन्तीत्यावेदितम्। भक्तजनप्रार्थनानुरोधेन भगवान् तेभ्य ईप्सितफलानि ददातीति योगरहस्यकाराणामयमाशय इति योगवल्लीकारा अभिप्रयन्ति ।
 </details>
 
 </details>
@@ -1862,57 +3673,369 @@ There is a controversy in the determination of Nāthamuni's date. In the teacher
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-कदाचित् कुरुकेश्वरक्षेत्रादागताः कतिपये श्रीवैष्णवाः काट्टुमन्नारालये अपर्याप्तामृतेति द्राविडदशकं मधुरं जगुः। तदाकर्णनेन परवशो भूत्वा नाथमुनिस्तद्दशकमधिकृत्य तान् यात्रिकान् वर्णयितुमन्वयुक्त। “कुम्भघोणस्थले गाथागायकेभ्यस्तद्दशकं गृहीतम्। ततः परं वयं न किञ्चिदपि जानीम” इत्युत्तरं दत्तवत्सु तेषु यात्रिकेषु, नाथमुनिः कुम्भघोणमेत्य तत्र स्थितान् गायकानेतद्दशकमधिकृत्य पप्रच्छ। तैरपि तद्विषयज्ञानाभावे आवेदिते कुरुकापुरीं नाथमुनिरयासीत्। पराङ्कुशदासनाम्नस्तद्वास्तव्यात् “शठकोपेन सहस्त्रगाथा रचिताः, अपर्याप्तामृतेति दशकं तदन्तर्गतमेव, परन्तु सहस्रगाथारूपो ग्रन्थो लुप्त एवे”ति विवेद। नाथमुनये ता गाथा अवाप्तुमुपायमेकञ्च निवेदयामास “शठकोपस्यान्तेवासी मधुरकविरिति द्विजवर्य
+कदाचित् कुरुकेश्वरक्षेत्रादागताः कतिपये श्रीवैष्णवाः काट्टुमन्नारालये अपर्याप्तामृतेति द्राविडदशकं मधुरं जगुः।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-Here, in the determination of the date of the divine seers too, something is to be said. "Parameśvara-viṇṇagara" is another name of the temple of Vaikuṇṭhanātha, shining in Kāñcī. This temple was built by the Kāñcī king bearing the name Parameśvara (660 –680). Only thereafter did the fame "Parameśvara-viṣṇugara" of this temple arise. The place famous in ancient times as Māmallapura, situated on the seashore, now bears the name Mahābalipura. The earlier form of "Māmalla" was "Mahāmalla." The title of the Pallava king Narasiṃhavarman, who ruled the kingdom in Kāñcī up to the year (680 –700) CE, was "Mahāmalla." Māmallapura too was within this kingdom. It must be accepted that from this time onward the name of Mahābalipura became "Māmalla." The divine seers named Bhūtasaromahā (Poygai, Bhūtat, and Pey) were the first among the divine seers. These three came into being in the year 719 CE, in the year named Siddhārtha. By them, in their texts — in the 77th verse of the first, in the 70th verse of the second, and in the 61st and 62nd verses of the third — the Lords situated in the place of these names were praised, respectively, by the names "Parameśvara-viṇṇagara" and "Māmalla." The qualifier "Parameśvara" is not found (as such); but it is understood that the Viṇṇagara qualified by this (name) is intended.
+Here, in the determination of the date of the divine seers too, something is to be said.
 </details>
 
 <details><summary>मूलम्</summary>
 
-कदाचित् कुरुकेश्वरक्षेत्रादागताः कतिपये श्रीवैष्णवाः काट्टुमन्नारालये अपर्याप्तामृतेति द्राविडदशकं मधुरं जगुः। तदाकर्णनेन परवशो भूत्वा नाथमुनिस्तद्दशकमधिकृत्य तान् यात्रिकान् वर्णयितुमन्वयुक्त। “कुम्भघोणस्थले गाथागायकेभ्यस्तद्दशकं गृहीतम्। ततः परं वयं न किञ्चिदपि जानीम” इत्युत्तरं दत्तवत्सु तेषु यात्रिकेषु, नाथमुनिः कुम्भघोणमेत्य तत्र स्थितान् गायकानेतद्दशकमधिकृत्य पप्रच्छ। तैरपि तद्विषयज्ञानाभावे आवेदिते कुरुकापुरीं नाथमुनिरयासीत्। पराङ्कुशदासनाम्नस्तद्वास्तव्यात् “शठकोपेन सहस्त्रगाथा रचिताः, अपर्याप्तामृतेति दशकं तदन्तर्गतमेव, परन्तु सहस्रगाथारूपो ग्रन्थो लुप्त एवे”ति विवेद। नाथमुनये ता गाथा अवाप्तुमुपायमेकञ्च निवेदयामास “शठकोपस्यान्तेवासी मधुरकविरिति द्विजवर्य
+कदाचित् कुरुकेश्वरक्षेत्रादागताः कतिपये श्रीवैष्णवाः काट्टुमन्नारालये अपर्याप्तामृतेति द्राविडदशकं मधुरं जगुः।
 </details>
 
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एक आसीत्। तेन शठकोपमाहात्म्यावेदकं “कण्णिनुन् शिरुत्ताम्बु”नामकं द्राविड्यां दशकमेकं रचितम्। तत्तु.मत्तोऽवाप्य द्वादशसहस्राकृत्वस्तद्भवद्भिरावर्तितव्यम्। तदनु फलभाक् भवान् भविष्यती”ति स व्याजहार। नाथमुनिरपि तद्दशकं तस्मादधिगत्य तथैवावर्तयामास। तदात्वे समाधिस्थस्य तस्य नाथमुनेः पुरतश्शठकोप आविरभूत्। तस्येप्सितञ्चानुयुयोज। नाथमुनिः प्रह्वो भूत्वा सहस्त्रगाथास्तं ययाचे। सोऽपि न केवलं सहस्त्रगाथास्स्वनिर्मिताः, अन्येषां गाथानां सहस्रत्रयं, मन्त्रान्, ब्रह्मसूत्राणि व्याख्यासहितानि च तस्मा उपादिक्षत् तिरोबभूव च। शठोपादधिगतमेतत्सर्वं मनसि कुर्वन् तत्क्षेत्रस्थं भगवन्तं सेवमानो नाथमुनिः कञ्चित्कालमत्यवाहयत् ।
+तदाकर्णनेन परवशो भूत्वा नाथमुनिस्तद्दशकमधिकृत्य तान् यात्रिकान् वर्णयितुमन्वयुक्त।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-Therefore the date of these three divine seers is to be determined as the eighth century CE. Kaliya, in his text named Periyatirumoli (2.8.10), describes that the Lord named Aṣṭabhuja in Kāñcī was worshipped by the excellent Pallava king Vairamegha. Because Kaliya, by the use of a present-tense word, describes this king as worshipping the Lord Aṣṭabhuja in his own time, it is known that Dantivarman, who bore the title Vairamegha, was living in Kāñcī in the year 754 CE and worshipping the Lord. And from a stone inscription it is known that this Vairamegha performed the renovation (jīrṇoddhāra) of the temple of Śrī Pārthasārathisvāmin in the city of Madras in the year 790 CE. By this it should be accepted that this king was ruling the kingdom at the end of the eighth and in the ninth century CE. Because Kaliya, by the use of a present-tense word, describes Vairamegha's worship of the Lord Aṣṭabhuja, therefore — just as, by the stone inscription, this king was worshipping the Lord in the year 754 CE, so too in the year 790 CE he was likewise engaged in worshipping the Lord — this acceptance is authoritative. This alone is the date of Kaliya. The date of the divine seers accepted by the modern critics stands unrefuted. But if the date of Nāthamuni is to be accepted as from 584 to 924 CE, then how did he not obtain a meeting with the divine seers who lived at the stated time? For Nāthamuni was surely born 135 years before the birth-year of the first, second, and third divine seers.
+"Parameśvara-viṇṇagara" is another name of the temple of Vaikuṇṭhanātha, shining in Kāñcī. This temple was built by the Kāñcī king bearing the name Parameśvara (660
 </details>
 
 <details><summary>मूलम्</summary>
 
-एक आसीत्। तेन शठकोपमाहात्म्यावेदकं “कण्णिनुन् शिरुत्ताम्बु”नामकं द्राविड्यां दशकमेकं रचितम्। तत्तु.मत्तोऽवाप्य द्वादशसहस्राकृत्वस्तद्भवद्भिरावर्तितव्यम्। तदनु फलभाक् भवान् भविष्यती”ति स व्याजहार। नाथमुनिरपि तद्दशकं तस्मादधिगत्य तथैवावर्तयामास। तदात्वे समाधिस्थस्य तस्य नाथमुनेः पुरतश्शठकोप आविरभूत्। तस्येप्सितञ्चानुयुयोज। नाथमुनिः प्रह्वो भूत्वा सहस्त्रगाथास्तं ययाचे। सोऽपि न केवलं सहस्त्रगाथास्स्वनिर्मिताः, अन्येषां गाथानां सहस्रत्रयं, मन्त्रान्, ब्रह्मसूत्राणि व्याख्यासहितानि च तस्मा उपादिक्षत् तिरोबभूव च। शठोपादधिगतमेतत्सर्वं मनसि कुर्वन् तत्क्षेत्रस्थं भगवन्तं सेवमानो नाथमुनिः कञ्चित्कालमत्यवाहयत् ।
+तदाकर्णनेन परवशो भूत्वा नाथमुनिस्तद्दशकमधिकृत्य तान् यात्रिकान् वर्णयितुमन्वयुक्त।
 </details>
 
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अनितरसुलभेन विस्मयावहेनानेन वृत्तान्तेन तत्र स्थितास्सन्तो नाथमुनिं स्वकृतपुण्यफलममंसत। वृत्तान्तमेकं च तस्मै निवेदयामासुः। “कलियनामको (तिरुमङ्गैयाल्वार्) दिव्यसूरिः कुरूकापुर्यां स्थितां शठकोपप्रतिमां श्रीरङ्गपुरीं नीत्वा तत्र विंशतिं दिनानि धनुर्मासेऽध्ययनोत्सवमकारयत्म्। प्रतिसंवत्सरमेवं निर्वर्तितोऽयमुत्सवः कलिये कालधर्म गते उपरराम” इति। महनीयं मह आचरितव्यमिति निश्रितधीर्नाथमुनिः शठकोपमूर्तिं श्रीरङ्गं प्रापय्याध्ययनोत्सवं निर्वर्तयामास। कुम्भघोणे च श्रीमदपर्याप्तामृतालये शठकोपबेरं प्रतिष्ठाप्याध्ययनोत्सवं तत्राकार्षीत्। ततः काट्टुमन्नार्कोविल्स्थलं प्रतिनिवृत्तः तत्रस्थं देवं सेवमानस्तस्थौ ।
+“कुम्भघोणस्थले गाथागायकेभ्यस्तद्दशकं गृहीतम्। ततः परं वयं न किञ्चिदपि जानीम” इत्युत्तरं दत्तवत्सु तेषु यात्रिकेषु, नाथमुनिः कुम्भघोणमेत्य तत्र स्थितान् गायकानेतद्दशकमधिकृत्य पप्रच्छ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-How did he not know the verse "aparyāptāmṛta," or that it was one of the thousand verses? Did he not serve the Lord Śārṅgapāṇi situated in the Kumbhaghoṇa holy place? Was it not at that time inhabited by the reciters of the "aparyāptāmṛta" verse? Although the date of the divine seers determined by the critics is not agreeable, yet, because it rests upon evidence, it must somehow be accepted. ‖ COMMENTARY ON THE SAMĀDHI-PĀDA ‖ atha yogānuśāsanam ‖ 1 ‖ "Now, the exposition of yoga." "atha" (now) has the sense of auspiciousness (maṅgala) and of beginning (prārambha). "maṅgala-anantara-ārambha-praśna-kārtsnyeṣv atho atha" — thus the Nāma-liṅga-anuśāsana. And from this it is established that the truth of yoga has been threaded through continuously from beginningless time (anādi). Just as an unrefined (asaṃskṛta) thing is of no use, so too is an unrefined body of no use for the practice of the knowledge-of-reality, of rites, and the like — here not much needs to be said, for this is well known in the sciences of the Self (adhyātma-śāstra), of ritual (karma-śāstra), and so on. Refinement (saṃskāra) means the placing of fitness (yogyatā) in a sentient or insentient thing for a later good use — as of the initiated one for study, of the married woman for conception, and of the ladles (sruk) and the rest in the domestic and Vedic rites, in the oblation (homa), and so on. Thus it was determined by the knowers of the ancient tradition that a man or woman who has not practiced yoga has no eligibility (adhikāra) in any of the rites. And in the sciences concerning the embodied (śārīraka), the eligibility of a refined, sentient body belongs only to one refined by yoga — this should be understood. The name of the first sūtra is "the sūtra of the pledge" (pratijñā-sūtra).
+–680). Only thereafter did the fame "Parameśvara-viṣṇugara" of this temple arise. The place famous in ancient times as Māmallapura, situated on the seashore, now bears the name Mahābalipura. The earlier form of "Māmalla" was "Mahāmalla." The title of the Pallava king Narasiṃhavarman, who ruled the kingdom in Kāñcī up to the year (680 –700) CE, was "Mahāmalla." Māmallapura too was within this kingdom. It must be accepted that from this time onward the name of Mahābalipura became "Māmalla." The divine seers named Bhūtasaromahā (Poygai, Bhūtat, and Pey) were the first among the divine seers.
 </details>
 
 <details><summary>मूलम्</summary>
 
-अनितरसुलभेन विस्मयावहेनानेन वृत्तान्तेन तत्र स्थितास्सन्तो नाथमुनिं स्वकृतपुण्यफलममंसत। वृत्तान्तमेकं च तस्मै निवेदयामासुः। “कलियनामको (तिरुमङ्गैयाल्वार्) दिव्यसूरिः कुरूकापुर्यां स्थितां शठकोपप्रतिमां श्रीरङ्गपुरीं नीत्वा तत्र विंशतिं दिनानि धनुर्मासेऽध्ययनोत्सवमकारयत्म्। प्रतिसंवत्सरमेवं निर्वर्तितोऽयमुत्सवः कलिये कालधर्म गते उपरराम” इति। महनीयं मह आचरितव्यमिति निश्रितधीर्नाथमुनिः शठकोपमूर्तिं श्रीरङ्गं प्रापय्याध्ययनोत्सवं निर्वर्तयामास। कुम्भघोणे च श्रीमदपर्याप्तामृतालये शठकोपबेरं प्रतिष्ठाप्याध्ययनोत्सवं तत्राकार्षीत्। ततः काट्टुमन्नार्कोविल्स्थलं प्रतिनिवृत्तः तत्रस्थं देवं सेवमानस्तस्थौ ।
+“कुम्भघोणस्थले गाथागायकेभ्यस्तद्दशकं गृहीतम्। ततः परं वयं न किञ्चिदपि जानीम” इत्युत्तरं दत्तवत्सु तेषु यात्रिकेषु, नाथमुनिः कुम्भघोणमेत्य तत्र स्थितान् गायकानेतद्दशकमधिकृत्य पप्रच्छ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तैरपि तद्विषयज्ञानाभावे आवेदिते कुरुकापुरीं नाथमुनिरयासीत्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+These three came into being in the year 719 CE, in the year named Siddhārtha. By them, in their texts
+</details>
+
+<details><summary>मूलम्</summary>
+
+तैरपि तद्विषयज्ञानाभावे आवेदिते कुरुकापुरीं नाथमुनिरयासीत्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+पराङ्कुशदासनाम्नस्तद्वास्तव्यात् “शठकोपेन सहस्त्रगाथा रचिताः, अपर्याप्तामृतेति दशकं तदन्तर्गतमेव, परन्तु सहस्रगाथारूपो ग्रन्थो लुप्त एवे”ति विवेद।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+— in the 77th verse of the first, in the 70th verse of the second, and in the 61st and 62nd verses of the third — the Lords situated in the place of these names were praised, respectively, by the names "Parameśvara-viṇṇagara" and "Māmalla." The qualifier "Parameśvara" is not found (as such);
+</details>
+
+<details><summary>मूलम्</summary>
+
+पराङ्कुशदासनाम्नस्तद्वास्तव्यात् “शठकोपेन सहस्त्रगाथा रचिताः, अपर्याप्तामृतेति दशकं तदन्तर्गतमेव, परन्तु सहस्रगाथारूपो ग्रन्थो लुप्त एवे”ति विवेद।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नाथमुनये ता गाथा अवाप्तुमुपायमेकञ्च निवेदयामास “शठकोपस्यान्तेवासी मधुरकविरिति द्विजवर्य
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+but it is understood that the Viṇṇagara qualified by this (name) is intended.
+</details>
+
+<details><summary>मूलम्</summary>
+
+नाथमुनये ता गाथा अवाप्तुमुपायमेकञ्च निवेदयामास “शठकोपस्यान्तेवासी मधुरकविरिति द्विजवर्य
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+एक आसीत्।
+
+तेन शठकोपमाहात्म्यावेदकं “कण्णिनुन् शिरुत्ताम्बु”नामकं द्राविड्यां दशकमेकं रचितम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Therefore the date of these three divine seers is to be determined as the eighth century CE. Kaliya, in his text named Periyatirumoli (2.8.10), describes that the Lord named Aṣṭabhuja in Kāñcī was worshipped by the excellent Pallava king Vairamegha.
+</details>
+
+<details><summary>मूलम्</summary>
+
+एक आसीत्।
+
+तेन शठकोपमाहात्म्यावेदकं “कण्णिनुन् शिरुत्ताम्बु”नामकं द्राविड्यां दशकमेकं रचितम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तत्तु.मत्तोऽवाप्य द्वादशसहस्राकृत्वस्तद्भवद्भिरावर्तितव्यम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Because Kaliya, by the use of a present-tense word, describes this king as worshipping the Lord Aṣṭabhuja in his own time, it is known that Dantivarman,
+</details>
+
+<details><summary>मूलम्</summary>
+
+तत्तु.मत्तोऽवाप्य द्वादशसहस्राकृत्वस्तद्भवद्भिरावर्तितव्यम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तदनु फलभाक् भवान् भविष्यती”ति स व्याजहार।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+who bore the title Vairamegha, was living in Kāñcī in the year 754 CE and worshipping the Lord.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तदनु फलभाक् भवान् भविष्यती”ति स व्याजहार।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नाथमुनिरपि तद्दशकं तस्मादधिगत्य तथैवावर्तयामास।  
+तदात्वे समाधिस्थस्य तस्य नाथमुनेः पुरतश्शठकोप आविरभूत्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+And from a stone inscription it is known that this Vairamegha performed the renovation (jīrṇoddhāra) of the temple of Śrī Pārthasārathisvāmin in the city of Madras in the year 790 CE. By this it should be accepted that this king was ruling the kingdom at the end of the eighth and in the ninth century CE.
+</details>
+
+<details><summary>मूलम्</summary>
+
+नाथमुनिरपि तद्दशकं तस्मादधिगत्य तथैवावर्तयामास।  
+तदात्वे समाधिस्थस्य तस्य नाथमुनेः पुरतश्शठकोप आविरभूत्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तस्येप्सितञ्चानुयुयोज।  
+नाथमुनिः प्रह्वो भूत्वा सहस्त्रगाथास्तं ययाचे।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Because Kaliya, by the use of a present-tense word, describes Vairamegha's worship of the Lord Aṣṭabhuja, therefore
+</details>
+
+<details><summary>मूलम्</summary>
+
+तस्येप्सितञ्चानुयुयोज।  
+नाथमुनिः प्रह्वो भूत्वा सहस्त्रगाथास्तं ययाचे।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+सोऽपि न केवलं सहस्त्रगाथास्स्वनिर्मिताः, अन्येषां गाथानां सहस्रत्रयं, मन्त्रान्, ब्रह्मसूत्राणि व्याख्यासहितानि च तस्मा उपादिक्षत् तिरोबभूव च।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+— just as, by the stone inscription, this king was worshipping the Lord in the year 754 CE, so too in the year 790 CE he was likewise engaged in worshipping the Lord — this acceptance is authoritative. This alone is the date of Kaliya. The date of the divine seers accepted by the modern critics stands unrefuted.
+</details>
+
+<details><summary>मूलम्</summary>
+
+सोऽपि न केवलं सहस्त्रगाथास्स्वनिर्मिताः, अन्येषां गाथानां सहस्रत्रयं, मन्त्रान्, ब्रह्मसूत्राणि व्याख्यासहितानि च तस्मा उपादिक्षत् तिरोबभूव च।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+शठोपादधिगतमेतत्सर्वं मनसि कुर्वन् तत्क्षेत्रस्थं भगवन्तं सेवमानो नाथमुनिः कञ्चित्कालमत्यवाहयत् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+But if the date of Nāthamuni is to be accepted as from 584 to 924 CE, then how did he not obtain a meeting with the divine seers who lived at the stated time? For Nāthamuni was surely born 135 years before the birth-year of the first, second, and third divine seers.
+</details>
+
+<details><summary>मूलम्</summary>
+
+शठोपादधिगतमेतत्सर्वं मनसि कुर्वन् तत्क्षेत्रस्थं भगवन्तं सेवमानो नाथमुनिः कञ्चित्कालमत्यवाहयत् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अनितरसुलभेन विस्मयावहेनानेन वृत्तान्तेन तत्र स्थितास्सन्तो नाथमुनिं स्वकृतपुण्यफलममंसत।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+How did he not know the verse "aparyāptāmṛta," or that it was one of the thousand verses? Did he not serve the Lord Śārṅgapāṇi situated in the Kumbhaghoṇa holy place?
+</details>
+
+<details><summary>मूलम्</summary>
+
+अनितरसुलभेन विस्मयावहेनानेन वृत्तान्तेन तत्र स्थितास्सन्तो नाथमुनिं स्वकृतपुण्यफलममंसत।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+वृत्तान्तमेकं च तस्मै निवेदयामासुः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Was it not at that time inhabited by the reciters of the "aparyāptāmṛta" verse?
+</details>
+
+<details><summary>मूलम्</summary>
+
+वृत्तान्तमेकं च तस्मै निवेदयामासुः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+“कलियनामको (तिरुमङ्गैयाल्वार्) दिव्यसूरिः कुरूकापुर्यां स्थितां शठकोपप्रतिमां श्रीरङ्गपुरीं नीत्वा तत्र विंशतिं दिनानि धनुर्मासेऽध्ययनोत्सवमकारयत्म्। प्रतिसंवत्सरमेवं निर्वर्तितोऽयमुत्सवः कलिये कालधर्म गते उपरराम” इति।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Although the date of the divine seers determined by the critics is not agreeable, yet, because it rests upon evidence, it must somehow be accepted. ‖ COMMENTARY ON THE SAMĀDHI-PĀDA ‖ atha yogānuśāsanam ‖ 1 ‖ "Now, the exposition of yoga." "atha" (now) has the sense of auspiciousness (maṅgala) and of beginning (prārambha). "maṅgala-anantara-ārambha-praśna-kārtsnyeṣv atho atha" — thus the Nāma-liṅga-anuśāsana. And from this it is established that the truth of yoga has been threaded through continuously from beginningless time (anādi). Just as an unrefined (asaṃskṛta) thing is of no use, so too is an unrefined body of no use for the practice of the knowledge-of-reality, of rites, and the like
+</details>
+
+<details><summary>मूलम्</summary>
+
+“कलियनामको (तिरुमङ्गैयाल्वार्) दिव्यसूरिः कुरूकापुर्यां स्थितां शठकोपप्रतिमां श्रीरङ्गपुरीं नीत्वा तत्र विंशतिं दिनानि धनुर्मासेऽध्ययनोत्सवमकारयत्म्। प्रतिसंवत्सरमेवं निर्वर्तितोऽयमुत्सवः कलिये कालधर्म गते उपरराम” इति।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+महनीयं मह आचरितव्यमिति निश्रितधीर्नाथमुनिः शठकोपमूर्तिं श्रीरङ्गं प्रापय्याध्ययनोत्सवं निर्वर्तयामास।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+— here not much needs to be said, for this is well known in the sciences of the Self (adhyātma-śāstra), of ritual (karma-śāstra), and so on. Refinement (saṃskāra) means the placing of fitness (yogyatā) in a sentient or insentient thing for a later good use
+</details>
+
+<details><summary>मूलम्</summary>
+
+महनीयं मह आचरितव्यमिति निश्रितधीर्नाथमुनिः शठकोपमूर्तिं श्रीरङ्गं प्रापय्याध्ययनोत्सवं निर्वर्तयामास।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+कुम्भघोणे च श्रीमदपर्याप्तामृतालये शठकोपबेरं प्रतिष्ठाप्याध्ययनोत्सवं तत्राकार्षीत्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+— as of the initiated one for study, of the married woman for conception, and of the ladles (sruk) and the rest in the domestic and Vedic rites, in the oblation (homa), and so on.
+</details>
+
+<details><summary>मूलम्</summary>
+
+कुम्भघोणे च श्रीमदपर्याप्तामृतालये शठकोपबेरं प्रतिष्ठाप्याध्ययनोत्सवं तत्राकार्षीत्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+ततः काट्टुमन्नार्कोविल्स्थलं प्रतिनिवृत्तः तत्रस्थं देवं सेवमानस्तस्थौ ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Thus it was determined by the knowers of the ancient tradition that a man or woman who has not practiced yoga has no eligibility (adhikāra) in any of the rites. And in the sciences concerning the embodied (śārīraka), the eligibility of a refined, sentient body belongs only to one refined by yoga — this should be understood. The name of the first sūtra is "the sūtra of the pledge" (pratijñā-sūtra).
+</details>
+
+<details><summary>मूलम्</summary>
+
+ततः काट्टुमन्नार्कोविल्स्थलं प्रतिनिवृत्तः तत्रस्थं देवं सेवमानस्तस्थौ ।
 </details>
 
 </details>
@@ -1938,38 +4061,403 @@ yogaś citta-vṛtti-nirodhaḥ ‖ 2 ‖ "Yoga is the restraint of the modifica
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एवं काले गच्छति, गङ्गकोण्डचोलपुरमिति प्रसिद्धं पुरं शासतश्चोलराजस्य सभां गणिकाद्वयमागत्य प्रातिस्विकं गानचातुर्यं प्रदर्शयामासतुः। तयोरेका दिव्यगाने इतरा ऐहलौक्किगाने प्रावीण्यमुपगतवत्यौ। राजा तु मानुषगानमेव श्लाघमानस्त त्रोपदर्शितकौशलां गणिकां भूरिभिर्द्रव्याभरणादिभिस्सम्मानयामास। अनेन किञ्चिदिव भग्नाशापि दिव्यगानविचक्षणापरा गणिका क्षेत्रात् क्षेत्रं तत्रस्थालये प्रतिष्ठितं भगवन्तं स्वगानेनाह्लादयन्ती अन्ततः काट्टुमन्नार्क्षेत्रमाससाद। तत्र च भगवन्तं स्वदिव्यगानेन स्तुवतीं तां विलोक्य, नाथमुनिस्तां दिव्यगानमनेकविधं कर्तुं नियोजयामास। चित्तापहारि तद्गानं निशम्य नाथमुनिस्तस्यै बहुमानानि दापयामास। सा च चोलनृपसमीपं गत्वा गानविद्यायां नाथमुनेः प्रावीण्यमावेदयत्। राज्ञा सप्रश्रयं प्रार्थितो नाथमुनी राजसभां प्राप्य, देवगानस्य मनुष्यगानात् विशेषं प्रदर्शयमास। दिव्यगानविचक्षणां च गणिकां सभायां स्थिते स्तम्भेऽकस्मिन् तालमेकमुत्पाद्य गातव्यमिति दिदेश। तथैव गणिकया कृते, श्रोतृचित्तविस्मयावहो मधुरश्शब्दसन्दोहोऽजनि। स्तम्भश्च प्रलीनो बभूव। नाथेन पुनरपि तत्तालयुक्तगानाय नियुक्ता गणिका जगौ स्तम्भश्र यथापूर्वमवस्थानं प्राप। तालानां शतचतुष्टयं निर्माय तां गणिकां यदा नाथो निर्दिष्टवान्, तदा सापि तथैव युगपदेवाचरत्। नितान्तं विस्मयाविष्टी राजा यावत् नाथं यथार्हं संभाजयितुमयतिष्ट तावन्नाथस्तां सपर्यामगृहीत्वैव स्वस्थानं न्यवर्तत ।
+एवं काले गच्छति, गङ्गकोण्डचोलपुरमिति प्रसिद्धं पुरं शासतश्चोलराजस्य सभां गणिकाद्वयमागत्य प्रातिस्विकं गानचातुर्यं प्रदर्शयामासतुः।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-— omniscient, endowed with attributes (saguṇa), possessed of the power of restraint and grace (nigraha-anugraha), and compassionate. Therefore, in the citta's moving forward or turning inward, the restraint of the mind's modifications is possible for the individual self (jīvātman) who has obtained the special grace of the Supreme Self, the Lord of all, through a special effort; while for the particular person who lacks that (grace), there is (only) the scattering (vikṣepa) of the mind's modifications — thus it should be accepted. For those of surpassing knowledge, there is the grace of the Supreme Self, and thereby the restraint of the mind's modifications; for those lacking that, because of the absence of that grace, there is the scattering of the citta — such is the discrimination. Here the word "yoga" has the meaning "meditation" (dhyāna). And "citta-vṛtti-nirodha" means the restraint of every external-object-directed transformation of the citta that is opposed to meditation. And meditation is directed to the Supreme Person, the Lord of all, as established by the authority "tajjapas tadartha-bhāvanam" (the repetition of that and the contemplation of its meaning). Contemplation (bhāvana) is the placing of the citta in the form of that (object); and that comes about through the power of meditation. And meditation is to be known from the sūtra "tatra pratyaya-ekatānatā dhyānam" (there, the one-pointed flow of the notion is meditation). When the citta, made of pure sattva and free of even the slightest trace of rajas and tamas, is set in motion toward the heart-dwelling inner controller (hārda-antaryāmin) — through moment-by-moment remembrance, by the power of the manifold, sustained practice of powerful prāṇāyāma and the rest, supported by the attributive knowledge of the individual self
+— omniscient, endowed with attributes (saguṇa), possessed of the power of restraint and grace (nigraha-anugraha), and compassionate.
 </details>
 
 <details><summary>मूलम्</summary>
 
-एवं काले गच्छति, गङ्गकोण्डचोलपुरमिति प्रसिद्धं पुरं शासतश्चोलराजस्य सभां गणिकाद्वयमागत्य प्रातिस्विकं गानचातुर्यं प्रदर्शयामासतुः। तयोरेका दिव्यगाने इतरा ऐहलौक्किगाने प्रावीण्यमुपगतवत्यौ। राजा तु मानुषगानमेव श्लाघमानस्त त्रोपदर्शितकौशलां गणिकां भूरिभिर्द्रव्याभरणादिभिस्सम्मानयामास। अनेन किञ्चिदिव भग्नाशापि दिव्यगानविचक्षणापरा गणिका क्षेत्रात् क्षेत्रं तत्रस्थालये प्रतिष्ठितं भगवन्तं स्वगानेनाह्लादयन्ती अन्ततः काट्टुमन्नार्क्षेत्रमाससाद। तत्र च भगवन्तं स्वदिव्यगानेन स्तुवतीं तां विलोक्य, नाथमुनिस्तां दिव्यगानमनेकविधं कर्तुं नियोजयामास। चित्तापहारि तद्गानं निशम्य नाथमुनिस्तस्यै बहुमानानि दापयामास। सा च चोलनृपसमीपं गत्वा गानविद्यायां नाथमुनेः प्रावीण्यमावेदयत्। राज्ञा सप्रश्रयं प्रार्थितो नाथमुनी राजसभां प्राप्य, देवगानस्य मनुष्यगानात् विशेषं प्रदर्शयमास। दिव्यगानविचक्षणां च गणिकां सभायां स्थिते स्तम्भेऽकस्मिन् तालमेकमुत्पाद्य गातव्यमिति दिदेश। तथैव गणिकया कृते, श्रोतृचित्तविस्मयावहो मधुरश्शब्दसन्दोहोऽजनि। स्तम्भश्च प्रलीनो बभूव। नाथेन पुनरपि तत्तालयुक्तगानाय नियुक्ता गणिका जगौ स्तम्भश्र यथापूर्वमवस्थानं प्राप। तालानां शतचतुष्टयं निर्माय तां गणिकां यदा नाथो निर्दिष्टवान्, तदा सापि तथैव युगपदेवाचरत्। नितान्तं विस्मयाविष्टी राजा यावत् नाथं यथार्हं संभाजयितुमयतिष्ट तावन्नाथस्तां सपर्यामगृहीत्वैव स्वस्थानं न्यवर्तत ।
+एवं काले गच्छति, गङ्गकोण्डचोलपुरमिति प्रसिद्धं पुरं शासतश्चोलराजस्य सभां गणिकाद्वयमागत्य प्रातिस्विकं गानचातुर्यं प्रदर्शयामासतुः।
 </details>
 
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पुण्डरीकाक्षादयोऽष्टौ शिष्या नाथमुनेरभूवन्। नाथमुनिना न्यातत्त्वयोगरहस्याख्यौ ग्रन्थौ विरचितौ। गौतमजैमिनिप्रभृतिभी ऋषिभिर्वाक्यप्रमाणतत्त्वस्वरूपं विवेचितम्। तैर्निरूपितं सर्वं वेदान्तिभिर्नाभ्युपगम्यते। क्वचित् क्वचित् वेदेषु विशिष्योपनिषत्सु निर्दिष्टवस्तुस्वरूपस्य वाक्यप्रमाणशास्त्रेषु विरोध एवोपलब्धः। वैदिकं पारमार्थिकं स्वरूपं प्रदर्शयितुकामो नाथमुनिः न्यायतत्त्वाभिधानं ग्रन्थं प्रणीतवान्। स तु लुप्त एव। श्रीमद्वेदान्तदेशिकग्रन्थेषु तत्रस्थवाक्यान्युदाहृतानि। योगरहस्यग्रन्थस्तु लुप्त एव। स्वशिष्याय कुरूकाधिपाय नाथमुनिर्योगरहस्यमपाविशत्। तदधिगमार्थं कृतप्रयत्नोऽपि यामुनार्यः तं ग्रन्थं अथवा
+तयोरेका दिव्यगाने इतरा ऐहलौक्किगाने प्रावीण्यमुपगतवत्यौ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-— the one-pointedness of such an activity, or of such a citta, is what is accomplished as "pratyaya-ekatānatā," the designation of established (nirūḍha) yogins. For those who are (still only) aspiring to ascend (ārurukṣu), the designation there is "meditation" (dhyāna). And the sequence of pursuing the means facing the heart-dwelling inner controller is to be understood from the Nārāyaṇa-sūkta: "padma-kośa-pratīkāśam ... paramasvarāṭ." From the authority of the Nāma-liṅga-anuśāsana it is understood that the word "yoga" has the sense of meditation. From the authority of the Dhātupāṭha, "yuj samādhau," it speaks of samādhi. Between these two, where is the emphasis (to be placed)? The relation of cause and effect between meditation and samādhi is accepted. Samādhi is (simply) the ripened state of meditation, and not another thing to be accomplished. For this very reason the sūtra-author, the Lord Patañjali, says "tad evārtha-mātra-nirbhāsam" (that very (meditation), shining forth as the mere object). tadā draṣṭuḥ svarūpe'vasthānam ‖ 3 ‖ "Then the Seer abides in his own true form." By the first and second sūtras, the beginning of yoga, then the definition; in this third yoga-sūtra, the form of the Seer (draṣṭṛ) is here stated.
+Therefore, in the citta's moving forward or turning inward, the restraint of the mind's modifications is possible
 </details>
 
 <details><summary>मूलम्</summary>
 
-पुण्डरीकाक्षादयोऽष्टौ शिष्या नाथमुनेरभूवन्। नाथमुनिना न्यातत्त्वयोगरहस्याख्यौ ग्रन्थौ विरचितौ। गौतमजैमिनिप्रभृतिभी ऋषिभिर्वाक्यप्रमाणतत्त्वस्वरूपं विवेचितम्। तैर्निरूपितं सर्वं वेदान्तिभिर्नाभ्युपगम्यते। क्वचित् क्वचित् वेदेषु विशिष्योपनिषत्सु निर्दिष्टवस्तुस्वरूपस्य वाक्यप्रमाणशास्त्रेषु विरोध एवोपलब्धः। वैदिकं पारमार्थिकं स्वरूपं प्रदर्शयितुकामो नाथमुनिः न्यायतत्त्वाभिधानं ग्रन्थं प्रणीतवान्। स तु लुप्त एव। श्रीमद्वेदान्तदेशिकग्रन्थेषु तत्रस्थवाक्यान्युदाहृतानि। योगरहस्यग्रन्थस्तु लुप्त एव। स्वशिष्याय कुरूकाधिपाय नाथमुनिर्योगरहस्यमपाविशत्। तदधिगमार्थं कृतप्रयत्नोऽपि यामुनार्यः तं ग्रन्थं अथवा
+तयोरेका दिव्यगाने इतरा ऐहलौक्किगाने प्रावीण्यमुपगतवत्यौ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+राजा तु मानुषगानमेव श्लाघमानस्त त्रोपदर्शितकौशलां गणिकां भूरिभिर्द्रव्याभरणादिभिस्सम्मानयामास।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+for the individual self (jīvātman) who has obtained the special grace of the Supreme Self, the Lord of all, through a special effort;
+</details>
+
+<details><summary>मूलम्</summary>
+
+राजा तु मानुषगानमेव श्लाघमानस्त त्रोपदर्शितकौशलां गणिकां भूरिभिर्द्रव्याभरणादिभिस्सम्मानयामास।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अनेन किञ्चिदिव भग्नाशापि दिव्यगानविचक्षणापरा गणिका क्षेत्रात् क्षेत्रं तत्रस्थालये प्रतिष्ठितं भगवन्तं स्वगानेनाह्लादयन्ती अन्ततः काट्टुमन्नार्क्षेत्रमाससाद।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+while for the particular person who lacks that (grace), there is (only) the scattering (vikṣepa) of the mind's modifications — thus it should be accepted.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अनेन किञ्चिदिव भग्नाशापि दिव्यगानविचक्षणापरा गणिका क्षेत्रात् क्षेत्रं तत्रस्थालये प्रतिष्ठितं भगवन्तं स्वगानेनाह्लादयन्ती अन्ततः काट्टुमन्नार्क्षेत्रमाससाद।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तत्र च भगवन्तं स्वदिव्यगानेन स्तुवतीं तां विलोक्य, नाथमुनिस्तां दिव्यगानमनेकविधं कर्तुं नियोजयामास।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+For those of surpassing knowledge, there is the grace of the Supreme Self, and thereby the restraint of the mind's modifications; for those lacking that, because of the absence of that grace, there is the scattering of the citta
+</details>
+
+<details><summary>मूलम्</summary>
+
+तत्र च भगवन्तं स्वदिव्यगानेन स्तुवतीं तां विलोक्य, नाथमुनिस्तां दिव्यगानमनेकविधं कर्तुं नियोजयामास।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+चित्तापहारि तद्गानं निशम्य नाथमुनिस्तस्यै बहुमानानि दापयामास।  
+सा च चोलनृपसमीपं गत्वा गानविद्यायां नाथमुनेः प्रावीण्यमावेदयत्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+— such is the discrimination. Here the word "yoga" has the meaning "meditation" (dhyāna). And "citta-vṛtti-nirodha" means the restraint of every external-object-directed transformation of the citta that is opposed to meditation.
+</details>
+
+<details><summary>मूलम्</summary>
+
+चित्तापहारि तद्गानं निशम्य नाथमुनिस्तस्यै बहुमानानि दापयामास।  
+सा च चोलनृपसमीपं गत्वा गानविद्यायां नाथमुनेः प्रावीण्यमावेदयत्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+राज्ञा सप्रश्रयं प्रार्थितो नाथमुनी राजसभां प्राप्य, देवगानस्य मनुष्यगानात् विशेषं प्रदर्शयमास।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+And meditation is directed to the Supreme Person, the Lord of all, as established by the authority "tajjapas tadartha-bhāvanam" (the repetition of that and the contemplation of its meaning).
+</details>
+
+<details><summary>मूलम्</summary>
+
+राज्ञा सप्रश्रयं प्रार्थितो नाथमुनी राजसभां प्राप्य, देवगानस्य मनुष्यगानात् विशेषं प्रदर्शयमास।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+दिव्यगानविचक्षणां च गणिकां सभायां स्थिते स्तम्भेऽकस्मिन् तालमेकमुत्पाद्य गातव्यमिति दिदेश।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Contemplation (bhāvana) is the placing of the citta in the form of that (object);
+</details>
+
+<details><summary>मूलम्</summary>
+
+दिव्यगानविचक्षणां च गणिकां सभायां स्थिते स्तम्भेऽकस्मिन् तालमेकमुत्पाद्य गातव्यमिति दिदेश।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तथैव गणिकया कृते, श्रोतृचित्तविस्मयावहो मधुरश्शब्दसन्दोहोऽजनि। स्तम्भश्च प्रलीनो बभूव।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+and that comes about through the power of meditation.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तथैव गणिकया कृते, श्रोतृचित्तविस्मयावहो मधुरश्शब्दसन्दोहोऽजनि। स्तम्भश्च प्रलीनो बभूव।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नाथेन पुनरपि तत्तालयुक्तगानाय नियुक्ता गणिका जगौ स्तम्भश्र यथापूर्वमवस्थानं प्राप।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+And meditation is to be known from the sūtra "tatra pratyaya-ekatānatā dhyānam" (there, the one-pointed flow of the notion is meditation).
+</details>
+
+<details><summary>मूलम्</summary>
+
+नाथेन पुनरपि तत्तालयुक्तगानाय नियुक्ता गणिका जगौ स्तम्भश्र यथापूर्वमवस्थानं प्राप।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तालानां शतचतुष्टयं निर्माय तां गणिकां यदा नाथो निर्दिष्टवान्, तदा सापि तथैव युगपदेवाचरत्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+When the citta, made of pure sattva and free of even the slightest trace of rajas and tamas, is set in motion toward the heart-dwelling inner controller (hārda-antaryāmin)
+</details>
+
+<details><summary>मूलम्</summary>
+
+तालानां शतचतुष्टयं निर्माय तां गणिकां यदा नाथो निर्दिष्टवान्, तदा सापि तथैव युगपदेवाचरत्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नितान्तं विस्मयाविष्टी राजा यावत् नाथं यथार्हं संभाजयितुमयतिष्ट तावन्नाथस्तां सपर्यामगृहीत्वैव स्वस्थानं न्यवर्तत ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+— through moment-by-moment remembrance, by the power of the manifold, sustained practice of powerful prāṇāyāma and the rest, supported by the attributive knowledge of the individual self
+</details>
+
+<details><summary>मूलम्</summary>
+
+नितान्तं विस्मयाविष्टी राजा यावत् नाथं यथार्हं संभाजयितुमयतिष्ट तावन्नाथस्तां सपर्यामगृहीत्वैव स्वस्थानं न्यवर्तत ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+पुण्डरीकाक्षादयोऽष्टौ शिष्या नाथमुनेरभूवन्।  
+नाथमुनिना न्यातत्त्वयोगरहस्याख्यौ ग्रन्थौ विरचितौ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+— the one-pointedness of such an activity, or of such a citta, is what is accomplished as "pratyaya-ekatānatā," the designation of established (nirūḍha) yogins.
+</details>
+
+<details><summary>मूलम्</summary>
+
+पुण्डरीकाक्षादयोऽष्टौ शिष्या नाथमुनेरभूवन्।  
+नाथमुनिना न्यातत्त्वयोगरहस्याख्यौ ग्रन्थौ विरचितौ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+गौतमजैमिनिप्रभृतिभी ऋषिभिर्वाक्यप्रमाणतत्त्वस्वरूपं विवेचितम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+For those who are (still only) aspiring to ascend (ārurukṣu), the designation there is "meditation" (dhyāna).
+</details>
+
+<details><summary>मूलम्</summary>
+
+गौतमजैमिनिप्रभृतिभी ऋषिभिर्वाक्यप्रमाणतत्त्वस्वरूपं विवेचितम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तैर्निरूपितं सर्वं वेदान्तिभिर्नाभ्युपगम्यते।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+And the sequence of pursuing the means facing the heart-dwelling inner controller is to be understood from the Nārāyaṇa-sūkta: "padma-kośa-pratīkāśam ...
+</details>
+
+<details><summary>मूलम्</summary>
+
+तैर्निरूपितं सर्वं वेदान्तिभिर्नाभ्युपगम्यते।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+क्वचित् क्वचित् वेदेषु विशिष्योपनिषत्सु निर्दिष्टवस्तुस्वरूपस्य वाक्यप्रमाणशास्त्रेषु विरोध एवोपलब्धः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+paramasvarāṭ." From the authority of the Nāma-liṅga-anuśāsana it is understood that the word "yoga" has the sense of meditation. From the authority of the Dhātupāṭha, "yuj samādhau," it speaks of samādhi.
+</details>
+
+<details><summary>मूलम्</summary>
+
+क्वचित् क्वचित् वेदेषु विशिष्योपनिषत्सु निर्दिष्टवस्तुस्वरूपस्य वाक्यप्रमाणशास्त्रेषु विरोध एवोपलब्धः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+वैदिकं पारमार्थिकं स्वरूपं प्रदर्शयितुकामो नाथमुनिः न्यायतत्त्वाभिधानं ग्रन्थं प्रणीतवान्। स तु लुप्त एव।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Between these two, where is the emphasis (to be placed)? The relation of cause and effect between meditation and samādhi is accepted. Samādhi is (simply) the ripened state of meditation, and not another thing to be accomplished.
+</details>
+
+<details><summary>मूलम्</summary>
+
+वैदिकं पारमार्थिकं स्वरूपं प्रदर्शयितुकामो नाथमुनिः न्यायतत्त्वाभिधानं ग्रन्थं प्रणीतवान्। स तु लुप्त एव।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+श्रीमद्वेदान्तदेशिकग्रन्थेषु तत्रस्थवाक्यान्युदाहृतानि।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+For this very reason the sūtra-author, the Lord Patañjali, says "tad evārtha-mātra-nirbhāsam" (that very (meditation), shining forth as the mere object).
+</details>
+
+<details><summary>मूलम्</summary>
+
+श्रीमद्वेदान्तदेशिकग्रन्थेषु तत्रस्थवाक्यान्युदाहृतानि।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+योगरहस्यग्रन्थस्तु लुप्त एव।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+tadā draṣṭuḥ svarūpe'vasthānam ‖ 3 ‖ "Then the Seer abides in his own true form."
+</details>
+
+<details><summary>मूलम्</summary>
+
+योगरहस्यग्रन्थस्तु लुप्त एव।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+स्वशिष्याय कुरूकाधिपाय नाथमुनिर्योगरहस्यमपाविशत्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+By the first and second sūtras, the beginning of yoga, then the definition; in this third yoga-sūtra,
+</details>
+
+<details><summary>मूलम्</summary>
+
+स्वशिष्याय कुरूकाधिपाय नाथमुनिर्योगरहस्यमपाविशत्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तदधिगमार्थं कृतप्रयत्नोऽपि यामुनार्यः तं ग्रन्थं अथवा
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+the form of the Seer (draṣṭṛ) is here stated.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तदधिगमार्थं कृतप्रयत्नोऽपि यामुनार्यः तं ग्रन्थं अथवा
 </details>
 
 </details>
@@ -2071,19 +4559,175 @@ What is seen? In the state of the citta's scattering, external things, through t
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-आस्तां नामैतत्। आल्वार् नामकानां दिव्यसूरीणां कालनिर्णयं किञ्चिद्विमृशामः। गुरूपरम्पराक्रमानुसारेण एते दिव्यसूरयः केचित् द्वापरयुगान्ते, अन्ये कलियुगारम्भानन्तरं जीवितवन्त इत्युच्यते। अर्थात् ईसवीयकालप्रारम्भात् पूर्वं 6139 तमात् 2803 तमवर्षपर्यन्तं ते बभूवुरित्युक्तं भवति। विमर्शकास्तु दिव्यसूरीणां कालं ईसवीयक्रमेण 719 तमात् 881 तमवर्षपर्यन्तमिति गुरूपरम्परोक्तं विहाय दिव्यसूरीणामायुः प्रमाणमभ्युपगम्य निर्णीतवन्तः। विमर्शकानां न्यायप्रकारस्त्वित्थं भवति। शठकोपस्य कालः ईसवीय 798-833। तच्छिष्यो मधुरकविः ईसवीय 883 तमवर्षपर्यन्तमजीवत्। कलियस्य ईसवीय 776-881 A.D.। कलियस्य कालानन्तरं श्रीरङ्गेऽध्ययनोत्सवो यथापूर्वं न प्राचलत्। यदा नाथमुनिः कुरूकापुरीमाससाद तदानीं शठकोपो नासीत्। ध्यानमास्थितो मधुरकविस्तदानीं न कस्यापि दृश्य आसीत् ।
+आस्तां नामैतत्।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-By the strength of the practice of restraint, the jīva — in whom a special meditation has arisen, and who is cleansed of rajas and tamas — directly realizes, for a certain time, the object of meditation, the Supreme Self; and at that time he forgets external objects. The meaning of the sūtra, then: "tadā" — at the time of the restraint of the citta's modifications; "of the Seer" — of the individual self; "svarūpe" — in the form that is a mass of knowledge, made of knowledge and bliss; "avasthānam" — the abiding, an inner-and-outer establishment. This should be understood. In the sūtra on abiding-in-one's-own-form, the description is of "draṣṭṛ" (the Seer): "of the agent of seeing" — this is clear from the force of (the phrase) abiding-in-one's-own-form. vṛtti-sārūpyam itaratra ‖ 4 ‖ "Elsewhere, (there is) conformity to the modifications." At the time of the scattering of the citta's modifications, though (the self) obtains a form known by the name "citta" — a form differentiated, by the force of previous karma and vāsanā, through the distinction of the three qualities sattva, rajas, and tamas, of the natural (transformation, viz. the modification of the ego born of natural evolution), and of the puruṣa — that very puruṣa, bound to a natural body transformed into a form similar to that (citta), and having obtained a form similar to it, and, by the obtaining of such a body, though (in himself) devoid of the natural form made of the qualities, yet now, after the obtaining of that (body)
+By the strength of the practice of restraint, the jīva
 </details>
 
 <details><summary>मूलम्</summary>
 
-आस्तां नामैतत्। आल्वार् नामकानां दिव्यसूरीणां कालनिर्णयं किञ्चिद्विमृशामः। गुरूपरम्पराक्रमानुसारेण एते दिव्यसूरयः केचित् द्वापरयुगान्ते, अन्ये कलियुगारम्भानन्तरं जीवितवन्त इत्युच्यते। अर्थात् ईसवीयकालप्रारम्भात् पूर्वं 6139 तमात् 2803 तमवर्षपर्यन्तं ते बभूवुरित्युक्तं भवति। विमर्शकास्तु दिव्यसूरीणां कालं ईसवीयक्रमेण 719 तमात् 881 तमवर्षपर्यन्तमिति गुरूपरम्परोक्तं विहाय दिव्यसूरीणामायुः प्रमाणमभ्युपगम्य निर्णीतवन्तः। विमर्शकानां न्यायप्रकारस्त्वित्थं भवति। शठकोपस्य कालः ईसवीय 798-833। तच्छिष्यो मधुरकविः ईसवीय 883 तमवर्षपर्यन्तमजीवत्। कलियस्य ईसवीय 776-881 A.D.। कलियस्य कालानन्तरं श्रीरङ्गेऽध्ययनोत्सवो यथापूर्वं न प्राचलत्। यदा नाथमुनिः कुरूकापुरीमाससाद तदानीं शठकोपो नासीत्। ध्यानमास्थितो मधुरकविस्तदानीं न कस्यापि दृश्य आसीत् ।
+आस्तां नामैतत्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+आल्वार् नामकानां दिव्यसूरीणां कालनिर्णयं किञ्चिद्विमृशामः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+— in whom a special meditation has arisen, and who is cleansed of rajas and tamas
+</details>
+
+<details><summary>मूलम्</summary>
+
+आल्वार् नामकानां दिव्यसूरीणां कालनिर्णयं किञ्चिद्विमृशामः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+गुरूपरम्पराक्रमानुसारेण एते दिव्यसूरयः केचित् द्वापरयुगान्ते, अन्ये कलियुगारम्भानन्तरं जीवितवन्त इत्युच्यते।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+— directly realizes, for a certain time, the object of meditation, the Supreme Self; and at that time he forgets external objects. The meaning of the sūtra, then: "tadā" — at the time of the restraint of the citta's modifications; "of the Seer"
+</details>
+
+<details><summary>मूलम्</summary>
+
+गुरूपरम्पराक्रमानुसारेण एते दिव्यसूरयः केचित् द्वापरयुगान्ते, अन्ये कलियुगारम्भानन्तरं जीवितवन्त इत्युच्यते।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अर्थात् ईसवीयकालप्रारम्भात् पूर्वं 6139 तमात् 2803 तमवर्षपर्यन्तं ते बभूवुरित्युक्तं भवति।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+— of the individual self; "svarūpe" — in the form that is a mass of knowledge, made of knowledge and bliss; "avasthānam" — the abiding, an inner-and-outer establishment.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अर्थात् ईसवीयकालप्रारम्भात् पूर्वं 6139 तमात् 2803 तमवर्षपर्यन्तं ते बभूवुरित्युक्तं भवति।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+विमर्शकास्तु दिव्यसूरीणां कालं ईसवीयक्रमेण 719 तमात् 881 तमवर्षपर्यन्तमिति गुरूपरम्परोक्तं विहाय दिव्यसूरीणामायुः प्रमाणमभ्युपगम्य निर्णीतवन्तः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+This should be understood. In the sūtra on abiding-in-one's-own-form, the description is of "draṣṭṛ" (the Seer): "of the agent of seeing" — this is clear from the force of (the phrase) abiding-in-one's-own-form. vṛtti-sārūpyam itaratra ‖ 4 ‖ "Elsewhere, (there is) conformity to the modifications."
+</details>
+
+<details><summary>मूलम्</summary>
+
+विमर्शकास्तु दिव्यसूरीणां कालं ईसवीयक्रमेण 719 तमात् 881 तमवर्षपर्यन्तमिति गुरूपरम्परोक्तं विहाय दिव्यसूरीणामायुः प्रमाणमभ्युपगम्य निर्णीतवन्तः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+विमर्शकानां न्यायप्रकारस्त्वित्थं भवति।  
+शठकोपस्य कालः ईसवीय 798-833।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+At the time of the scattering of the citta's modifications, though (the self) obtains a form known by the name "citta"
+</details>
+
+<details><summary>मूलम्</summary>
+
+विमर्शकानां न्यायप्रकारस्त्वित्थं भवति।  
+शठकोपस्य कालः ईसवीय 798-833।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तच्छिष्यो मधुरकविः ईसवीय 883 तमवर्षपर्यन्तमजीवत्। कलियस्य ईसवीय 776-881 A.D.।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+— a form differentiated, by the force of previous karma and vāsanā, through the distinction of the three qualities sattva, rajas, and tamas, of the natural (transformation, viz.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तच्छिष्यो मधुरकविः ईसवीय 883 तमवर्षपर्यन्तमजीवत्। कलियस्य ईसवीय 776-881 A.D.।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+कलियस्य कालानन्तरं श्रीरङ्गेऽध्ययनोत्सवो यथापूर्वं न प्राचलत्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+the modification of the ego born of natural evolution), and of the puruṣa
+</details>
+
+<details><summary>मूलम्</summary>
+
+कलियस्य कालानन्तरं श्रीरङ्गेऽध्ययनोत्सवो यथापूर्वं न प्राचलत्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यदा नाथमुनिः कुरूकापुरीमाससाद तदानीं शठकोपो नासीत्।  
+ध्यानमास्थितो मधुरकविस्तदानीं न कस्यापि दृश्य आसीत् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+— that very puruṣa, bound to a natural body transformed into a form similar to that (citta), and having obtained a form similar to it, and, by the obtaining of such a body, though (in himself) devoid of the natural form made of the qualities, yet now, after the obtaining of that (body)
+</details>
+
+<details><summary>मूलम्</summary>
+
+यदा नाथमुनिः कुरूकापुरीमाससाद तदानीं शठकोपो नासीत्।  
+ध्यानमास्थितो मधुरकविस्तदानीं न कस्यापि दृश्य आसीत् ।
 </details>
 
 </details>
@@ -2109,19 +4753,154 @@ By the strength of the practice of restraint, the jīva — in whom a special me
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अत्रदिव्यसूरीणां कालनिर्णयेऽपि किञ्चिद्वक्तव्यं भवति। परमेश्वरविण्णगरमिति काञ्च्यां विलसतो वैकुण्ठनाथस्यालयस्य नामान्तरम्। काञ्चीराजेन परमेश्वरनामधेयेन (660-680) आलयोऽयं निर्मितः। तदनन्तरमेवास्यालयस्य परमेश्वरविष्णगरमिति प्रथा जाता। पुरातनकाले मामल्लपुरमिति ख्यातस्य प्रदेशस्य समुद्रतीरस्थस्याधुना महाबलिपुरमिति नाम वर्तते। मामल्लेत्यस्य पूर्वं रूपं महामल्ल इत्यासीत्। काञ्च्यां ईसवीय (680-700) तमवर्षपर्यन्तं राज्यं शासितवतः पल्लवराजस्य नरसिंहवर्मणो बिरुदं महामल्ल इत्यासीत्। मामल्लपुरमप्येतद्राज्यान्तर्गतमासीत्। अस्मात्कालादारभ्य एव महाबलिपुरस्येदं नाम मामल्ल इति बभूवेत्यङ्गीकर्तव्यम् ।
+अत्रदिव्यसूरीणां कालनिर्णयेऽपि किञ्चिद्वक्तव्यं भवति।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-— so this one too, having obtained a natural body, becoming possessed of varied form, beauty, and speech, performing speeches and actions in accordance with that (body), and experiencing the fruits produced by them, sometimes grieves, sometimes rejoices, sometimes dances, sings, and cries out. The word "citta" here denotes the jīva in the bound state obtained by the force of previous karma, as is seen in the Chāndogya — within the Bhūma-vidyā taught by Sanatkumāra to Nārada, in the seventh chapter — in the statement "cittaṃ vāva saṅkalpād bhūyaḥ" (the mind (citta) is indeed greater than resolve). The meaning of the sūtra, then: "itaratra" — at the time of the citta's scattering; "vṛtti-sārūpyam" — whatever the modifications of the citta (may be) — with "of the Seer" supplied, the sense "of the puruṣa" is obtained — of whatever forms they are possessed, a form similar to each of those the puruṣa obtains. "puruṣa" here is a generic singular (jāti-eka-vacana). The wise call it the Yoga-creeper (yogavallī), giver of knowledge, enjoyment, and wealth; it is threefold
+— so this one too, having obtained a natural body, becoming possessed of varied form, beauty, and speech, performing speeches
 </details>
 
 <details><summary>मूलम्</summary>
 
-अत्रदिव्यसूरीणां कालनिर्णयेऽपि किञ्चिद्वक्तव्यं भवति। परमेश्वरविण्णगरमिति काञ्च्यां विलसतो वैकुण्ठनाथस्यालयस्य नामान्तरम्। काञ्चीराजेन परमेश्वरनामधेयेन (660-680) आलयोऽयं निर्मितः। तदनन्तरमेवास्यालयस्य परमेश्वरविष्णगरमिति प्रथा जाता। पुरातनकाले मामल्लपुरमिति ख्यातस्य प्रदेशस्य समुद्रतीरस्थस्याधुना महाबलिपुरमिति नाम वर्तते। मामल्लेत्यस्य पूर्वं रूपं महामल्ल इत्यासीत्। काञ्च्यां ईसवीय (680-700) तमवर्षपर्यन्तं राज्यं शासितवतः पल्लवराजस्य नरसिंहवर्मणो बिरुदं महामल्ल इत्यासीत्। मामल्लपुरमप्येतद्राज्यान्तर्गतमासीत्। अस्मात्कालादारभ्य एव महाबलिपुरस्येदं नाम मामल्ल इति बभूवेत्यङ्गीकर्तव्यम् ।
+अत्रदिव्यसूरीणां कालनिर्णयेऽपि किञ्चिद्वक्तव्यं भवति।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+परमेश्वरविण्णगरमिति काञ्च्यां विलसतो वैकुण्ठनाथस्यालयस्य नामान्तरम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+and actions in accordance with that (body), and experiencing the fruits produced by them, sometimes grieves, sometimes rejoices, sometimes dances, sings, and cries out.
+</details>
+
+<details><summary>मूलम्</summary>
+
+परमेश्वरविण्णगरमिति काञ्च्यां विलसतो वैकुण्ठनाथस्यालयस्य नामान्तरम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+काञ्चीराजेन परमेश्वरनामधेयेन (660-680) आलयोऽयं निर्मितः।  
+तदनन्तरमेवास्यालयस्य परमेश्वरविष्णगरमिति प्रथा जाता।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The word "citta" here denotes the jīva in the bound state obtained by the force of previous karma, as is seen in the Chāndogya — within the Bhūma-vidyā taught by Sanatkumāra to Nārada, in the seventh chapter
+</details>
+
+<details><summary>मूलम्</summary>
+
+काञ्चीराजेन परमेश्वरनामधेयेन (660-680) आलयोऽयं निर्मितः।  
+तदनन्तरमेवास्यालयस्य परमेश्वरविष्णगरमिति प्रथा जाता।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+पुरातनकाले मामल्लपुरमिति ख्यातस्य प्रदेशस्य समुद्रतीरस्थस्याधुना महाबलिपुरमिति नाम वर्तते।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+— in the statement "cittaṃ vāva saṅkalpād bhūyaḥ" (the mind (citta) is indeed greater than resolve). The meaning of the sūtra, then: "itaratra"
+</details>
+
+<details><summary>मूलम्</summary>
+
+पुरातनकाले मामल्लपुरमिति ख्यातस्य प्रदेशस्य समुद्रतीरस्थस्याधुना महाबलिपुरमिति नाम वर्तते।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+मामल्लेत्यस्य पूर्वं रूपं महामल्ल इत्यासीत्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+— at the time of the citta's scattering; "vṛtti-sārūpyam"
+</details>
+
+<details><summary>मूलम्</summary>
+
+मामल्लेत्यस्य पूर्वं रूपं महामल्ल इत्यासीत्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+काञ्च्यां ईसवीय (680-700) तमवर्षपर्यन्तं राज्यं शासितवतः पल्लवराजस्य नरसिंहवर्मणो बिरुदं महामल्ल इत्यासीत्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+— whatever the modifications of the citta (may be) — with "of the Seer" supplied, the sense "of the puruṣa" is obtained
+</details>
+
+<details><summary>मूलम्</summary>
+
+काञ्च्यां ईसवीय (680-700) तमवर्षपर्यन्तं राज्यं शासितवतः पल्लवराजस्य नरसिंहवर्मणो बिरुदं महामल्ल इत्यासीत्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+मामल्लपुरमप्येतद्राज्यान्तर्गतमासीत्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+— of whatever forms they are possessed, a form similar to each of those the puruṣa obtains.
+</details>
+
+<details><summary>मूलम्</summary>
+
+मामल्लपुरमप्येतद्राज्यान्तर्गतमासीत्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अस्मात्कालादारभ्य एव महाबलिपुरस्येदं नाम मामल्ल इति बभूवेत्यङ्गीकर्तव्यम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+"puruṣa" here is a generic singular (jāti-eka-vacana). The wise call it the Yoga-creeper (yogavallī), giver of knowledge, enjoyment, and wealth; it is threefold
+</details>
+
+<details><summary>मूलम्</summary>
+
+अस्मात्कालादारभ्य एव महाबलिपुरस्येदं नाम मामल्ल इति बभूवेत्यङ्गीकर्तव्यम् ।
 </details>
 
 </details>
@@ -2147,19 +4926,133 @@ By the strength of the practice of restraint, the jīva — in whom a special me
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ईसवीये अष्टमशतक इति निर्णयः कार्यः। कलियः स्वीये पेरियतिरुमोलिनामके ग्रन्थे (2.8.10) पल्लवश्रेष्ठेन वैरमेघेन राज्ञा काञ्चयामष्टभुजाख्यो भगवान् वन्दित इति वर्णयामास। कलियस्य कालेऽयं राजा भगवन्तमष्टभुजमभिवन्दमान इति वर्तमानकालसूचकपदप्रयोगेण वैरमेघ इति बिरुदभाक् दन्तिवर्मा काच्यां ईसवीये 754 तमे वर्षे जीवन् भगवन्तं च वन्दमान आसीदिति ज्ञायते। ईसवीये 790 तमे वर्षे मद्रपुर्यां श्रीपार्थसारथिस्वामिन आलयस्यायं वैरमेघो जीर्णोद्धारं कृतवानिति शिलाशासनाज्जायते। अनेन ईसवीये अष्टमशतकावसने नवमे च स राजा राज्यं शासदेवासीदित्यभ्युपेयम्। यतः कलियो वर्तमानपदप्रयोगेण वैरमेघस्य भगवतोऽष्टभुजस्याभिवन्दनं वर्णयति, अतः-शिलाशासनात् यथा ईसवीये 754 तमे वर्षे स राजा भगवन्तं वन्दमानो बभूव, तथा ईसवीय 790 तमे वर्षेऽपि तथैव भगवतोऽभिवन्दनं कुर्वाण एवासीदित्यभ्युपगमः प्रामाणिक एव। एष एव कलियस्य कालः। आधुनिकविमर्शकैरभ्युपगतो दिव्यसूरीणां कालोऽबाधित एवावतिष्ठते ।
+ईसवीये अष्टमशतक इति निर्णयः कार्यः।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-— thus (says) the attained Patañjali. The glorious Nāthamuni proclaimed the doctrine of Patañjali upon the earth: "So long as it stands, there is for us no disease, no ignorance, and no fear, ever. By the grace of the Yoga-creeper, the direct realization of the three (tattvas) came to me; by that (realization) of the principles, I became no other — I, ever bound to the (right) observance. I ever remember the bliss of the Yoga-creeper, and Nārāyaṇa — the four-armed one, bearing in His hands the conch, discus, mace, and Śārṅga bow." vṛttayaḥ pañcatayyaḥ kliṣṭākliṣṭāḥ ‖ 5 ‖ "The modifications are fivefold, afflicted and unafflicted." When the set-of-four sūtras (catuḥ-sūtrī) is complete, the sūtra on the modifications proceeds; together with (its) variety, so too the sequence of the restraint of the modifications (becomes) clear. "Of the citta" is to be supplied. A modification
+— thus (says) the attained Patañjali.
 </details>
 
 <details><summary>मूलम्</summary>
 
-ईसवीये अष्टमशतक इति निर्णयः कार्यः। कलियः स्वीये पेरियतिरुमोलिनामके ग्रन्थे (2.8.10) पल्लवश्रेष्ठेन वैरमेघेन राज्ञा काञ्चयामष्टभुजाख्यो भगवान् वन्दित इति वर्णयामास। कलियस्य कालेऽयं राजा भगवन्तमष्टभुजमभिवन्दमान इति वर्तमानकालसूचकपदप्रयोगेण वैरमेघ इति बिरुदभाक् दन्तिवर्मा काच्यां ईसवीये 754 तमे वर्षे जीवन् भगवन्तं च वन्दमान आसीदिति ज्ञायते। ईसवीये 790 तमे वर्षे मद्रपुर्यां श्रीपार्थसारथिस्वामिन आलयस्यायं वैरमेघो जीर्णोद्धारं कृतवानिति शिलाशासनाज्जायते। अनेन ईसवीये अष्टमशतकावसने नवमे च स राजा राज्यं शासदेवासीदित्यभ्युपेयम्। यतः कलियो वर्तमानपदप्रयोगेण वैरमेघस्य भगवतोऽष्टभुजस्याभिवन्दनं वर्णयति, अतः-शिलाशासनात् यथा ईसवीये 754 तमे वर्षे स राजा भगवन्तं वन्दमानो बभूव, तथा ईसवीय 790 तमे वर्षेऽपि तथैव भगवतोऽभिवन्दनं कुर्वाण एवासीदित्यभ्युपगमः प्रामाणिक एव। एष एव कलियस्य कालः। आधुनिकविमर्शकैरभ्युपगतो दिव्यसूरीणां कालोऽबाधित एवावतिष्ठते ।
+ईसवीये अष्टमशतक इति निर्णयः कार्यः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+कलियः स्वीये पेरियतिरुमोलिनामके ग्रन्थे (2.8.10) पल्लवश्रेष्ठेन वैरमेघेन राज्ञा काञ्चयामष्टभुजाख्यो भगवान् वन्दित इति वर्णयामास।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The glorious Nāthamuni proclaimed the doctrine of Patañjali upon the earth: "So long as it stands, there is for us no disease, no ignorance, and no fear, ever.
+</details>
+
+<details><summary>मूलम्</summary>
+
+कलियः स्वीये पेरियतिरुमोलिनामके ग्रन्थे (2.8.10) पल्लवश्रेष्ठेन वैरमेघेन राज्ञा काञ्चयामष्टभुजाख्यो भगवान् वन्दित इति वर्णयामास।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+कलियस्य कालेऽयं राजा भगवन्तमष्टभुजमभिवन्दमान इति वर्तमानकालसूचकपदप्रयोगेण वैरमेघ इति बिरुदभाक् दन्तिवर्मा काच्यां ईसवीये 754 तमे वर्षे जीवन् भगवन्तं च वन्दमान आसीदिति ज्ञायते।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+By the grace of the Yoga-creeper, the direct realization of the three (tattvas) came to me; by that (realization) of the principles, I became no other
+</details>
+
+<details><summary>मूलम्</summary>
+
+कलियस्य कालेऽयं राजा भगवन्तमष्टभुजमभिवन्दमान इति वर्तमानकालसूचकपदप्रयोगेण वैरमेघ इति बिरुदभाक् दन्तिवर्मा काच्यां ईसवीये 754 तमे वर्षे जीवन् भगवन्तं च वन्दमान आसीदिति ज्ञायते।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+ईसवीये 790 तमे वर्षे मद्रपुर्यां श्रीपार्थसारथिस्वामिन आलयस्यायं वैरमेघो जीर्णोद्धारं कृतवानिति शिलाशासनाज्जायते।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+— I, ever bound to the (right) observance. I ever remember the bliss of the Yoga-creeper, and Nārāyaṇa — the four-armed one, bearing in His hands the conch, discus, mace, and Śārṅga bow."
+</details>
+
+<details><summary>मूलम्</summary>
+
+ईसवीये 790 तमे वर्षे मद्रपुर्यां श्रीपार्थसारथिस्वामिन आलयस्यायं वैरमेघो जीर्णोद्धारं कृतवानिति शिलाशासनाज्जायते।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अनेन ईसवीये अष्टमशतकावसने नवमे च स राजा राज्यं शासदेवासीदित्यभ्युपेयम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+vṛttayaḥ pañcatayyaḥ kliṣṭākliṣṭāḥ ‖ 5 ‖ "The modifications are fivefold, afflicted and unafflicted."
+</details>
+
+<details><summary>मूलम्</summary>
+
+अनेन ईसवीये अष्टमशतकावसने नवमे च स राजा राज्यं शासदेवासीदित्यभ्युपेयम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यतः कलियो वर्तमानपदप्रयोगेण वैरमेघस्य भगवतोऽष्टभुजस्याभिवन्दनं वर्णयति, अतः-शिलाशासनात् यथा ईसवीये 754 तमे वर्षे स राजा भगवन्तं वन्दमानो बभूव, तथा ईसवीय 790 तमे वर्षेऽपि तथैव भगवतोऽभिवन्दनं कुर्वाण एवासीदित्यभ्युपगमः प्रामाणिक एव। एष एव कलियस्य कालः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+When the set-of-four sūtras (catuḥ-sūtrī) is complete, the sūtra on the modifications proceeds; together with (its) variety, so too the sequence of the restraint of the modifications (becomes) clear.
+</details>
+
+<details><summary>मूलम्</summary>
+
+यतः कलियो वर्तमानपदप्रयोगेण वैरमेघस्य भगवतोऽष्टभुजस्याभिवन्दनं वर्णयति, अतः-शिलाशासनात् यथा ईसवीये 754 तमे वर्षे स राजा भगवन्तं वन्दमानो बभूव, तथा ईसवीय 790 तमे वर्षेऽपि तथैव भगवतोऽभिवन्दनं कुर्वाण एवासीदित्यभ्युपगमः प्रामाणिक एव। एष एव कलियस्य कालः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+आधुनिकविमर्शकैरभ्युपगतो दिव्यसूरीणां कालोऽबाधित एवावतिष्ठते ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+"Of the citta" is to be supplied. A modification
+</details>
+
+<details><summary>मूलम्</summary>
+
+आधुनिकविमर्शकैरभ्युपगतो दिव्यसूरीणां कालोऽबाधित एवावतिष्ठते ।
 </details>
 
 </details>
@@ -2246,19 +5139,95 @@ And both the excess and the non-excess of the natural qualities of the citta are
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-आहङ्गारिकं हि चित्तं जडमचेतनं पुरोगं प्रत्यग्गं वा स्वातन्त्र्येण भवितं नार्हति। न हि निरीश्वरसांख्यवत् पातञ्जलाः प्रकृतिमनन्याधीनकर्त्रीमभ्युपगच्छन्ति। प्रणववाचक परमात्मानं सर्वज्ञं सगुणं निग्रहानुग्रहशालिनं दयावन्तञ्चाभ्युपगच्छन्ति। तस्मात् चित्तस्य पुरोगामित्वे प्रत्यग्गामित्वे च सर्वेश्वरस्य परमात्मनोऽनुग्रहविशेषं प्राप्तस्य जीवात्मनः प्रयत्नविशेषेण चित्तवृत्तिनिरोधः संभवति, तदभाववतः पुरुषविशेषस्य चित्तवृत्तिविक्षेपश्च भवतीत्यभ्युपेयम्। प्रकृष्टज्ञानवतां परमात्मानुग्रहस्तेन चित्तवृत्तिनिरोधः, तदभाववतां तदनुग्रहाभावात् चित्तविक्षेप इति विवेकः ।
+आहङ्गारिकं हि चित्तं जडमचेतनं पुरोगं प्रत्यग्गं वा स्वातन्त्र्येण भवितं नार्हति।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-— this is to be understood from the Chāndogya, in "annamayaṃ hi saumya manaḥ" (the mind, dear one, is indeed made of food), and in "āhāra-śuddhau sattva-śuddhiḥ" (upon the purity of food, purity of being). But in the Gītā it is said, "āyuḥ-sattva-balārogya..." (lifespan, vitality, strength, health...). By austerity dry up the fat and the body; with milk sprinkle the digestive fire of the belly; with the mind contemplate the Supreme Self; with the mouth ever proclaim the Veda. If you have the wish for happiness here, ever take delight in yoga; if you have the wish for suffering here, ever take delight in non-yoga. Perform, perform your own duty always; dwell, dwell in a place fit for dwelling; recite, recite the Vedas at dawn after dawn; practice, practice the twilight-devotion at time after time. One-pointedness of the citta is in yoga-practice; scattering of the citta is in the fall from yoga; the citta is intoxicated in sleep, in sin; the form of the citta is a wonder in the world. Let the wise one first extinguish the afflicting (modification) that has seized the seat-and-experiencer, born of doubt; to Him — who reclines upon Śeṣa, from whom (all) doubt has been uprooted
+— this is to be understood from the Chāndogya, in
 </details>
 
 <details><summary>मूलम्</summary>
 
-आहङ्गारिकं हि चित्तं जडमचेतनं पुरोगं प्रत्यग्गं वा स्वातन्त्र्येण भवितं नार्हति। न हि निरीश्वरसांख्यवत् पातञ्जलाः प्रकृतिमनन्याधीनकर्त्रीमभ्युपगच्छन्ति। प्रणववाचक परमात्मानं सर्वज्ञं सगुणं निग्रहानुग्रहशालिनं दयावन्तञ्चाभ्युपगच्छन्ति। तस्मात् चित्तस्य पुरोगामित्वे प्रत्यग्गामित्वे च सर्वेश्वरस्य परमात्मनोऽनुग्रहविशेषं प्राप्तस्य जीवात्मनः प्रयत्नविशेषेण चित्तवृत्तिनिरोधः संभवति, तदभाववतः पुरुषविशेषस्य चित्तवृत्तिविक्षेपश्च भवतीत्यभ्युपेयम्। प्रकृष्टज्ञानवतां परमात्मानुग्रहस्तेन चित्तवृत्तिनिरोधः, तदभाववतां तदनुग्रहाभावात् चित्तविक्षेप इति विवेकः ।
+आहङ्गारिकं हि चित्तं जडमचेतनं पुरोगं प्रत्यग्गं वा स्वातन्त्र्येण भवितं नार्हति।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+न हि निरीश्वरसांख्यवत् पातञ्जलाः प्रकृतिमनन्याधीनकर्त्रीमभ्युपगच्छन्ति।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+"annamayaṃ hi saumya manaḥ" (the mind, dear one, is indeed made of food), and in "āhāra-śuddhau sattva-śuddhiḥ" (upon the purity of food, purity of being).
+</details>
+
+<details><summary>मूलम्</summary>
+
+न हि निरीश्वरसांख्यवत् पातञ्जलाः प्रकृतिमनन्याधीनकर्त्रीमभ्युपगच्छन्ति।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+प्रणववाचक परमात्मानं सर्वज्ञं सगुणं निग्रहानुग्रहशालिनं दयावन्तञ्चाभ्युपगच्छन्ति।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+But in the Gītā it is said, "āyuḥ-sattva-balārogya..." (lifespan, vitality, strength, health...). By austerity dry up the fat and the body; with milk sprinkle the digestive fire of the belly;
+</details>
+
+<details><summary>मूलम्</summary>
+
+प्रणववाचक परमात्मानं सर्वज्ञं सगुणं निग्रहानुग्रहशालिनं दयावन्तञ्चाभ्युपगच्छन्ति।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तस्मात् चित्तस्य पुरोगामित्वे प्रत्यग्गामित्वे च सर्वेश्वरस्य परमात्मनोऽनुग्रहविशेषं प्राप्तस्य जीवात्मनः प्रयत्नविशेषेण चित्तवृत्तिनिरोधः संभवति, तदभाववतः पुरुषविशेषस्य चित्तवृत्तिविक्षेपश्च भवतीत्यभ्युपेयम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+with the mind contemplate the Supreme Self; with the mouth ever proclaim the Veda. If you have the wish for happiness here, ever take delight in yoga; if you have the wish for suffering here, ever take delight in non-yoga. Perform, perform your own duty always; dwell, dwell in a place fit for dwelling; recite, recite the Vedas at dawn after dawn; practice, practice the twilight-devotion at time after time. One-pointedness of the citta is in yoga-practice; scattering of the citta is in the fall from yoga; the citta is intoxicated in sleep, in sin; the form of the citta is a wonder in the world.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तस्मात् चित्तस्य पुरोगामित्वे प्रत्यग्गामित्वे च सर्वेश्वरस्य परमात्मनोऽनुग्रहविशेषं प्राप्तस्य जीवात्मनः प्रयत्नविशेषेण चित्तवृत्तिनिरोधः संभवति, तदभाववतः पुरुषविशेषस्य चित्तवृत्तिविक्षेपश्च भवतीत्यभ्युपेयम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+प्रकृष्टज्ञानवतां परमात्मानुग्रहस्तेन चित्तवृत्तिनिरोधः, तदभाववतां तदनुग्रहाभावात् चित्तविक्षेप इति विवेकः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Let the wise one first extinguish the afflicting (modification) that has seized the seat-and-experiencer, born of doubt; to Him — who reclines upon Śeṣa, from whom (all) doubt has been uprooted
+</details>
+
+<details><summary>मूलम्</summary>
+
+प्रकृष्टज्ञानवतां परमात्मानुग्रहस्तेन चित्तवृत्तिनिरोधः, तदभाववतां तदनुग्रहाभावात् चित्तविक्षेप इति विवेकः ।
 </details>
 
 </details>
@@ -2810,19 +5779,139 @@ This the sūtra-author states as "dṛṣṭa-ānuśravika-viṣaya." The person
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अस्मिन् मते तु आत्मा मनसा संयुज्यते, मन इन्द्रियेण इन्द्रियमर्थेन तत इदमित्थमिति क्रमः। आत्मन्येव तत्तत्ज्ञानं, ज्ञानानुभवश्च। आत्मा इति जीवात्मानं बोधयति। तस्य मनःसंयोगश्च सर्वनियन्तृपरमात्माधीन इति दिक्। उक्तं हि भगवद्गीतायां “अधिष्ठानं तथा....... कर्ते”ति ॥ जीवात्मनः प्राक्तनजन्मकृतकर्मवासनानुगुण एव परमात्मसंकल्पः तदनुगुण एव तस्य जीवस्य इह जन्मनि यस्मिन् कस्मिन्नपि प्रवृत्तिः। प्रारब्धकर्मानुगुणं च भगवदनुमतिर्वर्तते। न त्वियं तस्याज्ञा। तत्तन्मनसा संयुज्यत इत्यास्माकीनः पन्थाः। सर्वशरीरवर्तिजीवप्रवृत्तौ इयमेव सरणिः। जीवप्रयत्नो नित्यो हेतुबलात् शुद्धाशुद्धश्चेति ।
+अस्मिन् मते तु आत्मा मनसा संयुज्यते, मन इन्द्रियेण इन्द्रियमर्थेन तत इदमित्थमिति क्रमः।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-Because, up to now, from the enjoyment of them, from the remembrance of them, from the going to them, from the seeing of them, the sensory and vital powers in my body have become dulled. Henceforth I do not desire the earthly and the heavenly objects" — such an attribute of the mind, in the form of a resolve (pratijñā). Whatever person, or woman, exists upon the earth with such reflection — for him (or her) there is the eternal designation, "one who has the detachment named 'mastery' (vaśīkāra-saṃjña)." tat paraṃ puruṣa-khyāter guṇa-vaitṛṣṇyam ‖ 16 ‖ "That is the higher (detachment): thirstlessness for the qualities, arising from the discernment of the puruṣa." Detachment (vairāgya), knowledge (jñāna), and devotion (bhakti) — this triad is of two kinds, by the division of higher (para) and lower (apara). Therefore the detachment named "mastery" too is of two kinds. That mastery-named detachment (already stated) is the lower
+Because, up to now, from the enjoyment of them, from the remembrance of them, from the going to them, from the seeing of them, the sensory and vital powers in my body have become dulled.
 </details>
 
 <details><summary>मूलम्</summary>
 
-अस्मिन् मते तु आत्मा मनसा संयुज्यते, मन इन्द्रियेण इन्द्रियमर्थेन तत इदमित्थमिति क्रमः। आत्मन्येव तत्तत्ज्ञानं, ज्ञानानुभवश्च। आत्मा इति जीवात्मानं बोधयति। तस्य मनःसंयोगश्च सर्वनियन्तृपरमात्माधीन इति दिक्। उक्तं हि भगवद्गीतायां “अधिष्ठानं तथा....... कर्ते”ति ॥ जीवात्मनः प्राक्तनजन्मकृतकर्मवासनानुगुण एव परमात्मसंकल्पः तदनुगुण एव तस्य जीवस्य इह जन्मनि यस्मिन् कस्मिन्नपि प्रवृत्तिः। प्रारब्धकर्मानुगुणं च भगवदनुमतिर्वर्तते। न त्वियं तस्याज्ञा। तत्तन्मनसा संयुज्यत इत्यास्माकीनः पन्थाः। सर्वशरीरवर्तिजीवप्रवृत्तौ इयमेव सरणिः। जीवप्रयत्नो नित्यो हेतुबलात् शुद्धाशुद्धश्चेति ।
+अस्मिन् मते तु आत्मा मनसा संयुज्यते, मन इन्द्रियेण इन्द्रियमर्थेन तत इदमित्थमिति क्रमः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+आत्मन्येव तत्तत्ज्ञानं, ज्ञानानुभवश्च।  
+आत्मा इति जीवात्मानं बोधयति।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Henceforth I do not desire the earthly and the heavenly objects" — such an attribute of the mind, in the form of a resolve (pratijñā).
+</details>
+
+<details><summary>मूलम्</summary>
+
+आत्मन्येव तत्तत्ज्ञानं, ज्ञानानुभवश्च।  
+आत्मा इति जीवात्मानं बोधयति।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तस्य मनःसंयोगश्च सर्वनियन्तृपरमात्माधीन इति दिक्।  
+उक्तं हि भगवद्गीतायां “अधिष्ठानं तथा....... कर्ते”ति ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Whatever person, or woman, exists upon the earth with such reflection — for him (or her) there is the eternal designation, "one who has the detachment named 'mastery' (vaśīkāra-saṃjña)."
+</details>
+
+<details><summary>मूलम्</summary>
+
+तस्य मनःसंयोगश्च सर्वनियन्तृपरमात्माधीन इति दिक्।  
+उक्तं हि भगवद्गीतायां “अधिष्ठानं तथा....... कर्ते”ति ॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+जीवात्मनः प्राक्तनजन्मकृतकर्मवासनानुगुण एव परमात्मसंकल्पः तदनुगुण एव तस्य जीवस्य इह जन्मनि यस्मिन् कस्मिन्नपि प्रवृत्तिः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+tat paraṃ puruṣa-khyāter guṇa-vaitṛṣṇyam ‖ 16 ‖ "That is the higher (detachment): thirstlessness for the qualities, arising from the discernment of the puruṣa."
+</details>
+
+<details><summary>मूलम्</summary>
+
+जीवात्मनः प्राक्तनजन्मकृतकर्मवासनानुगुण एव परमात्मसंकल्पः तदनुगुण एव तस्य जीवस्य इह जन्मनि यस्मिन् कस्मिन्नपि प्रवृत्तिः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+प्रारब्धकर्मानुगुणं च भगवदनुमतिर्वर्तते। न त्वियं तस्याज्ञा।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Detachment (vairāgya), knowledge (jñāna), and devotion (bhakti)
+</details>
+
+<details><summary>मूलम्</summary>
+
+प्रारब्धकर्मानुगुणं च भगवदनुमतिर्वर्तते। न त्वियं तस्याज्ञा।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तत्तन्मनसा संयुज्यत इत्यास्माकीनः पन्थाः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+— this triad is of two kinds, by the division of higher (para) and lower (apara).
+</details>
+
+<details><summary>मूलम्</summary>
+
+तत्तन्मनसा संयुज्यत इत्यास्माकीनः पन्थाः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+सर्वशरीरवर्तिजीवप्रवृत्तौ इयमेव सरणिः।  
+जीवप्रयत्नो नित्यो हेतुबलात् शुद्धाशुद्धश्चेति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Therefore the detachment named "mastery" too is of two kinds. That mastery-named detachment (already stated) is the lower
+</details>
+
+<details><summary>मूलम्</summary>
+
+सर्वशरीरवर्तिजीवप्रवृत्तौ इयमेव सरणिः।  
+जीवप्रयत्नो नित्यो हेतुबलात् शुद्धाशुद्धश्चेति ।
 </details>
 
 </details>
@@ -2976,19 +6065,192 @@ In the Śrīmad-Rāmāyaṇa, in the Aśoka grove, this was reflected by Hanumā
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-वृत्तिनामसूत्रमिदम्। प्रमाणवृत्तिः विपर्ययवृत्तिः विकल्पवृत्तिः निद्रावृत्तिः स्मृतिवृत्तिरिति प्रत्येकं वृत्तिपदमनुषज्यते। कस्य वृत्तिरित्यपेक्षायां चित्तस्येत्युत्तरम्। वृत्तिरिति परिणामार्थकं पदम्। परिणामो रूपान्तरमित्यभिन्नार्थकं पदद्वयम्। तथा च चित्तवृत्तिः चित्तपरिणामः चित्तस्य रूपान्तरमित्यायातम्। तर्हि चित्तस्य किं नैजं रूपम्? त्रैगुण्यमिति केचन। त्रिगुणाश्च सत्त्वरजस्तमांसि। प्रकाशचलनगौरवकरं स्वातन्त्र्येण आत्मालम्बनेन आत्मसान्निध्येन चित्तं परिणमत इति सांख्याः, प्रपञ्चमिथ्यात्ववादिनोऽवैदिकदर्शनकर्तारश्च। परमात्मप्रेरणाधीनजीवात्मसंबन्धादिति सांप्रदायिकयोगिनः प्राचीनाः प्रपञ्चजीवात्मपरमात्मसत्यत्ववादिनः शिष्टा वैदिकदर्शनकाराश्चेतरे। यथा तथा वास्तु विना आत्मसंबन्धं चित्तवृत्तिनिरूपेति सर्वैरभ्युपेयम् ।
+वृत्तिनामसूत्रमिदम्।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-"naiṣā paśyati rākṣasyo nemān puṣpa-phala-drumān / ekastha-hṛdayā nūnaṃ rāmam evānupaśyati" She does not see these rākṣasīs, nor these flower-and-fruit trees; with her heart fixed on one, surely she beholds only Rāma. By "ekastha-hṛdayā" it is understood that Sītā remained forgetting the state of samādhi and the pleasure born of samādhi ("she does not see," and so on), and the afflictions of her own body. By "she beholds only Rāma," the forgetting of the world (saṃsāra) is indicated. virāma-pratyayābhyāsa-pūrvaḥ saṃskāra-śeṣo'nyaḥ ‖ 18 ‖ "The other (asaṃprajñāta), preceded by the practice of the notion of cessation, has (only) residual impressions remaining." "virāma" is the ultimate absence of the citta-modifications; its "pratyaya" is the knowledge "the play of the senses with (their) objects has been abandoned." The repeated performance, again and again, of that very (renunciation) is "abhyāsa" (practice). That very (practice) is "pūrva" (the antecedent), the prior-timed. And "saṃskāra-śeṣa" is the residual impression produced at the time of the previously-experienced fourfold saṃprajñāta experience. The state in which only the object of meditation and the meditator have attained (a common) form — not oneness (ekatva) — is called asaṃprajñāta-samādhi. Without the experience of saṃprajñāta-samādhi, there is no scope for asaṃprajñāta-samādhi. Both of these too belong to the (embodied) body, and not to the "liberation-while-embodied" (sadeha-mukti) spoken of by others.
+"naiṣā paśyati rākṣasyo nemān puṣpa-phala-drumān / ekastha-hṛdayā nūnaṃ rāmam evānupaśyati" She does not see these rākṣasīs, nor these flower-and-fruit trees;
 </details>
 
 <details><summary>मूलम्</summary>
 
-वृत्तिनामसूत्रमिदम्। प्रमाणवृत्तिः विपर्ययवृत्तिः विकल्पवृत्तिः निद्रावृत्तिः स्मृतिवृत्तिरिति प्रत्येकं वृत्तिपदमनुषज्यते। कस्य वृत्तिरित्यपेक्षायां चित्तस्येत्युत्तरम्। वृत्तिरिति परिणामार्थकं पदम्। परिणामो रूपान्तरमित्यभिन्नार्थकं पदद्वयम्। तथा च चित्तवृत्तिः चित्तपरिणामः चित्तस्य रूपान्तरमित्यायातम्। तर्हि चित्तस्य किं नैजं रूपम्? त्रैगुण्यमिति केचन। त्रिगुणाश्च सत्त्वरजस्तमांसि। प्रकाशचलनगौरवकरं स्वातन्त्र्येण आत्मालम्बनेन आत्मसान्निध्येन चित्तं परिणमत इति सांख्याः, प्रपञ्चमिथ्यात्ववादिनोऽवैदिकदर्शनकर्तारश्च। परमात्मप्रेरणाधीनजीवात्मसंबन्धादिति सांप्रदायिकयोगिनः प्राचीनाः प्रपञ्चजीवात्मपरमात्मसत्यत्ववादिनः शिष्टा वैदिकदर्शनकाराश्चेतरे। यथा तथा वास्तु विना आत्मसंबन्धं चित्तवृत्तिनिरूपेति सर्वैरभ्युपेयम् ।
+वृत्तिनामसूत्रमिदम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+प्रमाणवृत्तिः विपर्ययवृत्तिः विकल्पवृत्तिः निद्रावृत्तिः स्मृतिवृत्तिरिति प्रत्येकं वृत्तिपदमनुषज्यते।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+with her heart fixed on one, surely she beholds only Rāma. By "ekastha-hṛdayā" it is understood that Sītā remained forgetting the state of samādhi and the pleasure born of samādhi ("she does not see," and so on), and the afflictions of her own body.
+</details>
+
+<details><summary>मूलम्</summary>
+
+प्रमाणवृत्तिः विपर्ययवृत्तिः विकल्पवृत्तिः निद्रावृत्तिः स्मृतिवृत्तिरिति प्रत्येकं वृत्तिपदमनुषज्यते।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+कस्य वृत्तिरित्यपेक्षायां चित्तस्येत्युत्तरम्।  
+वृत्तिरिति परिणामार्थकं पदम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+By "she beholds only Rāma," the forgetting of the world (saṃsāra) is indicated. virāma-pratyayābhyāsa-pūrvaḥ saṃskāra-śeṣo'nyaḥ ‖ 18 ‖ "The other (asaṃprajñāta),
+</details>
+
+<details><summary>मूलम्</summary>
+
+कस्य वृत्तिरित्यपेक्षायां चित्तस्येत्युत्तरम्।  
+वृत्तिरिति परिणामार्थकं पदम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+परिणामो रूपान्तरमित्यभिन्नार्थकं पदद्वयम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+preceded by the practice of the notion of cessation, has (only) residual impressions remaining."
+</details>
+
+<details><summary>मूलम्</summary>
+
+परिणामो रूपान्तरमित्यभिन्नार्थकं पदद्वयम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तथा च चित्तवृत्तिः चित्तपरिणामः चित्तस्य रूपान्तरमित्यायातम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+"virāma" is the ultimate absence of the citta-modifications; its "pratyaya" is the knowledge "the play of the senses with (their) objects has been abandoned."
+</details>
+
+<details><summary>मूलम्</summary>
+
+तथा च चित्तवृत्तिः चित्तपरिणामः चित्तस्य रूपान्तरमित्यायातम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तर्हि चित्तस्य किं नैजं रूपम्? त्रैगुण्यमिति केचन।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The repeated performance, again and again, of that very (renunciation) is "abhyāsa" (practice).
+</details>
+
+<details><summary>मूलम्</summary>
+
+तर्हि चित्तस्य किं नैजं रूपम्? त्रैगुण्यमिति केचन।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+त्रिगुणाश्च सत्त्वरजस्तमांसि।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+That very (practice) is "pūrva" (the antecedent), the prior-timed.
+</details>
+
+<details><summary>मूलम्</summary>
+
+त्रिगुणाश्च सत्त्वरजस्तमांसि।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+प्रकाशचलनगौरवकरं स्वातन्त्र्येण आत्मालम्बनेन आत्मसान्निध्येन चित्तं परिणमत इति सांख्याः, प्रपञ्चमिथ्यात्ववादिनोऽवैदिकदर्शनकर्तारश्च।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+And "saṃskāra-śeṣa" is the residual impression produced at the time of the previously-experienced fourfold saṃprajñāta experience. The state in which only the object of meditation and the meditator have attained (a common) form
+</details>
+
+<details><summary>मूलम्</summary>
+
+प्रकाशचलनगौरवकरं स्वातन्त्र्येण आत्मालम्बनेन आत्मसान्निध्येन चित्तं परिणमत इति सांख्याः, प्रपञ्चमिथ्यात्ववादिनोऽवैदिकदर्शनकर्तारश्च।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+परमात्मप्रेरणाधीनजीवात्मसंबन्धादिति सांप्रदायिकयोगिनः प्राचीनाः प्रपञ्चजीवात्मपरमात्मसत्यत्ववादिनः शिष्टा वैदिकदर्शनकाराश्चेतरे।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+— not oneness (ekatva) — is called asaṃprajñāta-samādhi. Without the experience of saṃprajñāta-samādhi, there is no scope for asaṃprajñāta-samādhi.
+</details>
+
+<details><summary>मूलम्</summary>
+
+परमात्मप्रेरणाधीनजीवात्मसंबन्धादिति सांप्रदायिकयोगिनः प्राचीनाः प्रपञ्चजीवात्मपरमात्मसत्यत्ववादिनः शिष्टा वैदिकदर्शनकाराश्चेतरे।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यथा तथा वास्तु विना आत्मसंबन्धं चित्तवृत्तिनिरूपेति सर्वैरभ्युपेयम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Both of these too belong to the (embodied) body, and not to the "liberation-while-embodied" (sadeha-mukti) spoken of by others.
+</details>
+
+<details><summary>मूलम्</summary>
+
+यथा तथा वास्तु विना आत्मसंबन्धं चित्तवृत्तिनिरूपेति सर्वैरभ्युपेयम् ।
 </details>
 
 </details>
@@ -3191,19 +6453,95 @@ There would be only a very slight deficiency in the Yoga-sūtra-author. In the i
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पातञ्जलमहाभाष्यमनुसृत्य विकल्पसूत्रविवरणे सुसंस्कृतशब्दमात्रस्यैव निरर्थकं नास्तीति पातञ्जलसिद्धान्तस्थापनात् विकल्पसूत्रधारिताः शब्दा अर्थाभाववन्त इत्येको निर्णयः। बाह्येन्द्रियगोचरस्यार्थस्य (विषयाणामभावः) विषयबोधकरूपत्वं नास्तीत्यपरो निर्णयः। सर्वेषां शब्दानां व्युत्पन्नत्वमव्युत्पन्नत्वं चाभ्युपगम्य शाण्डिल्यविद्योक्तरीत्या सर्वेषां भवतीति बाह्यार्थशून्यबोधकत्वमिति तृतीयो निर्णयः। तदनुसृत्यैव वस्तुशून्यो विकल्प इति पतञ्जलिराह। सूत्रार्थस्तु, विकल्पचित्तवृत्तिरर्थशून्यो विषयाभाववान्, परन्तु शब्दज्ञानमनुपतति। अतो, राम इति शब्दः, राम इति ज्ञानं, राम इति अर्थश्च तत्र न सन्ति ।
+पातञ्जलमहाभाष्यमनुसृत्य विकल्पसूत्रविवरणे सुसंस्कृतशब्दमात्रस्यैव निरर्थकं नास्तीति पातञ्जलसिद्धान्तस्थापनात् विकल्पसूत्रधारिताः शब्दा अर्थाभाववन्त इत्येको निर्णयः।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-But, because of the difference of eligibility (adhikāra) of minds imbued with the vāsanā of powerful, ancient karma, and by the difference of the practice of the asaṃprajñāta-samādhi stated in the Samādhi-pāda, this introduction gives a place even to those who have desires (kāma) — such is the intent of the author of the Yogavalli; and it is sufficient for the removal of the doubts of those of dull intellect. śraddhā-vīrya-smṛti-samādhi-prajñā-pūrvaka itareṣām ‖ 20 ‖ "For the others (the seekers of liberation, it is) preceded by faith, energy, memory, concentration, and insight." Yogins are of two kinds, by the division of the seeker-of-liberation (mumukṣu) and the seeker-of-enjoyment (bubhukṣu). The nature of the seekers-of-liberation is set forth in the śraddhā-vīrya sūtra; the (nature) of the seekers-of-enjoyment is expounded in the bhava-pratyaya sūtra. Both are (states of) concentration (samāhita). That the samādhi to be practiced by the seeker-of-enjoyment is desire-based (kāmya) is stated by Patañjali himself in the bhava-pratyaya sūtra.
+But, because of the difference of eligibility (adhikāra) of minds imbued with the vāsanā of powerful, ancient karma, and by the difference of the practice of the asaṃprajñāta-samādhi stated in the Samādhi-pāda, this introduction gives a place even to those who have desires (kāma)
 </details>
 
 <details><summary>मूलम्</summary>
 
-पातञ्जलमहाभाष्यमनुसृत्य विकल्पसूत्रविवरणे सुसंस्कृतशब्दमात्रस्यैव निरर्थकं नास्तीति पातञ्जलसिद्धान्तस्थापनात् विकल्पसूत्रधारिताः शब्दा अर्थाभाववन्त इत्येको निर्णयः। बाह्येन्द्रियगोचरस्यार्थस्य (विषयाणामभावः) विषयबोधकरूपत्वं नास्तीत्यपरो निर्णयः। सर्वेषां शब्दानां व्युत्पन्नत्वमव्युत्पन्नत्वं चाभ्युपगम्य शाण्डिल्यविद्योक्तरीत्या सर्वेषां भवतीति बाह्यार्थशून्यबोधकत्वमिति तृतीयो निर्णयः। तदनुसृत्यैव वस्तुशून्यो विकल्प इति पतञ्जलिराह। सूत्रार्थस्तु, विकल्पचित्तवृत्तिरर्थशून्यो विषयाभाववान्, परन्तु शब्दज्ञानमनुपतति। अतो, राम इति शब्दः, राम इति ज्ञानं, राम इति अर्थश्च तत्र न सन्ति ।
+पातञ्जलमहाभाष्यमनुसृत्य विकल्पसूत्रविवरणे सुसंस्कृतशब्दमात्रस्यैव निरर्थकं नास्तीति पातञ्जलसिद्धान्तस्थापनात् विकल्पसूत्रधारिताः शब्दा अर्थाभाववन्त इत्येको निर्णयः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+बाह्येन्द्रियगोचरस्यार्थस्य (विषयाणामभावः) विषयबोधकरूपत्वं नास्तीत्यपरो निर्णयः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+— such is the intent of the author of the Yogavalli; and it is sufficient for the removal of the doubts of those of dull intellect.
+</details>
+
+<details><summary>मूलम्</summary>
+
+बाह्येन्द्रियगोचरस्यार्थस्य (विषयाणामभावः) विषयबोधकरूपत्वं नास्तीत्यपरो निर्णयः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+सर्वेषां शब्दानां व्युत्पन्नत्वमव्युत्पन्नत्वं चाभ्युपगम्य शाण्डिल्यविद्योक्तरीत्या सर्वेषां भवतीति बाह्यार्थशून्यबोधकत्वमिति तृतीयो निर्णयः। तदनुसृत्यैव वस्तुशून्यो विकल्प इति पतञ्जलिराह।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+śraddhā-vīrya-smṛti-samādhi-prajñā-pūrvaka itareṣām ‖ 20 ‖ "For the others (the seekers of liberation, it is) preceded by faith, energy, memory, concentration, and insight." Yogins are of two kinds, by the division of the seeker-of-liberation (mumukṣu) and the seeker-of-enjoyment (bubhukṣu).
+</details>
+
+<details><summary>मूलम्</summary>
+
+सर्वेषां शब्दानां व्युत्पन्नत्वमव्युत्पन्नत्वं चाभ्युपगम्य शाण्डिल्यविद्योक्तरीत्या सर्वेषां भवतीति बाह्यार्थशून्यबोधकत्वमिति तृतीयो निर्णयः। तदनुसृत्यैव वस्तुशून्यो विकल्प इति पतञ्जलिराह।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+सूत्रार्थस्तु, विकल्पचित्तवृत्तिरर्थशून्यो विषयाभाववान्, परन्तु शब्दज्ञानमनुपतति।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The nature of the seekers-of-liberation is set forth in the śraddhā-vīrya sūtra; the (nature) of the seekers-of-enjoyment is expounded in the bhava-pratyaya sūtra. Both are (states of) concentration (samāhita).
+</details>
+
+<details><summary>मूलम्</summary>
+
+सूत्रार्थस्तु, विकल्पचित्तवृत्तिरर्थशून्यो विषयाभाववान्, परन्तु शब्दज्ञानमनुपतति।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अतो, राम इति शब्दः, राम इति ज्ञानं, राम इति अर्थश्च तत्र न सन्ति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+That the samādhi to be practiced by the seeker-of-enjoyment is desire-based (kāmya) is stated by Patañjali himself in the bhava-pratyaya sūtra.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अतो, राम इति शब्दः, राम इति ज्ञानं, राम इति अर्थश्च तत्र न सन्ति ।
 </details>
 
 </details>
@@ -3336,19 +6674,190 @@ But by the reading and reflection upon the entire Veda with its commentary, and 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-विषयो बाह्येन्द्रियग्राह्यपदार्यः। स च भूलोकेऽनुभवयोग्यशब्दस्पर्शरूपरसगन्धविशिष्टः प्राकृतपरिणामरूपपदार्थों दृष्टविषयः। आनुश्रवकविषयाश्च गुरुशिष्यपरंपरामनुसृत्यश्रोत्रेन्द्रियविषयाः क्रियन्ते। ताश्च श्रुतयो वेदाः। तत्र भवो बाह्मेन्द्रियाविषयीभूतो विजातीयशब्दस्पर्शरूपरसगन्धविशिष्टविषयः। स च स्वर्गीयस्त्र्यन्नपानामृतादिरूप आमुष्मिकः। ततश्च द्वौ विषयौ भोगनिर्णीतौ। तदुक्तं सूत्रकारेण “दृष्टानुश्रविकविषय” इति। येषु दृष्टानुश्रविकविषयेषु यस्य पुरुषस्य जीवस्य त्यक्ता आशा, स दृष्टानुश्रविकविषयवितृष्ण इति विशिष्टपदं लब्धम्। तच्च आत्मसंयुक्तमनोधर्मः। उक्तं हि हनुमता “मनो हि हेतुः सर्वेषां इन्द्रियाणां प्रवर्तने। शुभाशुभास्ववस्थासु तच्च मे सुव्यवस्थितम्” इति ।
+विषयो बाह्येन्द्रियग्राह्यपदार्यः।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-— thus it is described in the Kaivalya-upaniṣad. When the individual self, together with its attributive knowledge, abides experiencing the nature of the object of meditation, with a mind transformed into the nature of pure meditation utterly devoid of rajas and tamas — then that state is called samādhi. And such a samādhi is obtained only by the power of ahaṅgraha-upāsana. The five accessories stated in the sūtra — śraddhā and the rest — are directly aids to ahaṅgraha-upāsana. The ahaṅgraha-upāsana alone directly accomplishes samādhi. And the manner of ahaṅgraha-upāsana is described in the Pratardana-vidyā, in Indra's statement "mām upāssva" (worship Me); in the Nārāyaṇīya, "yat puṇḍarīkaṃ pura-madhya-saṃstham. tatrāpi dahraṃ gaganaṃ viśokas tasmin yad antas tad upāsitavyam" (that lotus situated in the middle of the city; there too the small ether (dahra), sorrowless; what is within that is to be worshipped); "dhanur gṛhītvaupaniṣadaṃ mahāstraṃ śaraṃ hy upāsāniśitaṃ sandadhīta, tad-bhāva-gatena cetasā"; "praṇavo dhanuḥ śaro hy ātmā ...
+— thus it is described in the Kaivalya-upaniṣad.
 </details>
 
 <details><summary>मूलम्</summary>
 
-विषयो बाह्येन्द्रियग्राह्यपदार्यः। स च भूलोकेऽनुभवयोग्यशब्दस्पर्शरूपरसगन्धविशिष्टः प्राकृतपरिणामरूपपदार्थों दृष्टविषयः। आनुश्रवकविषयाश्च गुरुशिष्यपरंपरामनुसृत्यश्रोत्रेन्द्रियविषयाः क्रियन्ते। ताश्च श्रुतयो वेदाः। तत्र भवो बाह्मेन्द्रियाविषयीभूतो विजातीयशब्दस्पर्शरूपरसगन्धविशिष्टविषयः। स च स्वर्गीयस्त्र्यन्नपानामृतादिरूप आमुष्मिकः। ततश्च द्वौ विषयौ भोगनिर्णीतौ। तदुक्तं सूत्रकारेण “दृष्टानुश्रविकविषय” इति। येषु दृष्टानुश्रविकविषयेषु यस्य पुरुषस्य जीवस्य त्यक्ता आशा, स दृष्टानुश्रविकविषयवितृष्ण इति विशिष्टपदं लब्धम्। तच्च आत्मसंयुक्तमनोधर्मः। उक्तं हि हनुमता “मनो हि हेतुः सर्वेषां इन्द्रियाणां प्रवर्तने। शुभाशुभास्ववस्थासु तच्च मे सुव्यवस्थितम्” इति ।
+विषयो बाह्येन्द्रियग्राह्यपदार्यः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+स च भूलोकेऽनुभवयोग्यशब्दस्पर्शरूपरसगन्धविशिष्टः प्राकृतपरिणामरूपपदार्थों दृष्टविषयः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+When the individual self, together with its attributive knowledge, abides experiencing the nature of the object of meditation,
+</details>
+
+<details><summary>मूलम्</summary>
+
+स च भूलोकेऽनुभवयोग्यशब्दस्पर्शरूपरसगन्धविशिष्टः प्राकृतपरिणामरूपपदार्थों दृष्टविषयः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+आनुश्रवकविषयाश्च गुरुशिष्यपरंपरामनुसृत्यश्रोत्रेन्द्रियविषयाः क्रियन्ते। ताश्च श्रुतयो वेदाः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+with a mind transformed into the nature of pure meditation utterly devoid of rajas and tamas
+</details>
+
+<details><summary>मूलम्</summary>
+
+आनुश्रवकविषयाश्च गुरुशिष्यपरंपरामनुसृत्यश्रोत्रेन्द्रियविषयाः क्रियन्ते। ताश्च श्रुतयो वेदाः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तत्र भवो बाह्मेन्द्रियाविषयीभूतो विजातीयशब्दस्पर्शरूपरसगन्धविशिष्टविषयः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+— then that state is called samādhi. And such a samādhi is obtained only by the power of ahaṅgraha-upāsana. The five accessories stated in the sūtra
+</details>
+
+<details><summary>मूलम्</summary>
+
+तत्र भवो बाह्मेन्द्रियाविषयीभूतो विजातीयशब्दस्पर्शरूपरसगन्धविशिष्टविषयः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+स च स्वर्गीयस्त्र्यन्नपानामृतादिरूप आमुष्मिकः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+— śraddhā and the rest — are directly aids to ahaṅgraha-upāsana.
+</details>
+
+<details><summary>मूलम्</summary>
+
+स च स्वर्गीयस्त्र्यन्नपानामृतादिरूप आमुष्मिकः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+ततश्च द्वौ विषयौ भोगनिर्णीतौ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The ahaṅgraha-upāsana alone directly accomplishes samādhi.
+</details>
+
+<details><summary>मूलम्</summary>
+
+ततश्च द्वौ विषयौ भोगनिर्णीतौ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तदुक्तं सूत्रकारेण “दृष्टानुश्रविकविषय” इति।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+And the manner of ahaṅgraha-upāsana is described in the Pratardana-vidyā, in Indra's statement "mām upāssva" (worship Me);
+</details>
+
+<details><summary>मूलम्</summary>
+
+तदुक्तं सूत्रकारेण “दृष्टानुश्रविकविषय” इति।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+येषु दृष्टानुश्रविकविषयेषु यस्य पुरुषस्य जीवस्य त्यक्ता आशा, स दृष्टानुश्रविकविषयवितृष्ण इति विशिष्टपदं लब्धम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+in the Nārāyaṇīya, "yat puṇḍarīkaṃ pura-madhya-saṃstham. tatrāpi dahraṃ gaganaṃ viśokas tasmin yad antas tad upāsitavyam" (that lotus situated in the middle of the city;
+</details>
+
+<details><summary>मूलम्</summary>
+
+येषु दृष्टानुश्रविकविषयेषु यस्य पुरुषस्य जीवस्य त्यक्ता आशा, स दृष्टानुश्रविकविषयवितृष्ण इति विशिष्टपदं लब्धम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तच्च आत्मसंयुक्तमनोधर्मः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+there too the small ether (dahra), sorrowless;
+</details>
+
+<details><summary>मूलम्</summary>
+
+तच्च आत्मसंयुक्तमनोधर्मः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+उक्तं हि हनुमता “मनो हि हेतुः सर्वेषां इन्द्रियाणां प्रवर्तने। शुभाशुभास्ववस्थासु तच्च मे सुव्यवस्थितम्” इति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+what is within that is to be worshipped); "dhanur gṛhītvaupaniṣadaṃ mahāstraṃ śaraṃ hy upāsāniśitaṃ sandadhīta, tad-bhāva-gatena cetasā"; "praṇavo dhanuḥ śaro hy ātmā ...
+</details>
+
+<details><summary>मूलम्</summary>
+
+उक्तं हि हनुमता “मनो हि हेतुः सर्वेषां इन्द्रियाणां प्रवर्तने। शुभाशुभास्ववस्थासु तच्च मे सुव्यवस्थितम्” इति ।
 </details>
 
 </details>
@@ -3496,19 +7005,192 @@ The meaning of the word "aham" in the form of the inner controller (in the other
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-विरामः चित्तवृत्तीनामात्यन्तिकाभावः, तस्य प्रत्ययो ज्ञानम् इन्द्रियाणां विषयैः साकं क्रीडा त्यक्ता इति ज्ञानम्। तस्यैव, तादृशत्यागस्यैव, पौनःपुन्येन वारं वारमनुष्ठानमभ्यासः। स एव पूर्वः, पूर्वकालीनः। अथ च संस्कारशेषः पूर्वानुभूतचतुर्विधसंप्रज्ञातानुभवकालिकजन्यः संस्कारशेषः। ध्येयध्यात्रोरेवाकारापन्नतास्थितिः, न त्वेकत्वम्, असंप्रज्ञातसमाधिरित्युच्यते। विना संप्रज्ञातसमाध्यनुभवमसंप्रज्ञातसमाधेरनवकाशः। इदं द्वयमपि शरीरस्यैव न तु परोक्तसदेहमुक्तिरूपस्य। अत एव स्वर्ग्यं “अत्र ब्रह्म समश्नुते” इत्यावेदितम्। अत्रेति भगवद्ध्यानावस्थायां, अत्र स्वशरीरावस्थायामेव स्वानुष्ठेयनित्यनैमित्तिकभगवद्ध्यानकाले इत्युक्तम्। इदं च प्रारब्धकर्मणां भोगादेव क्षय इति न्यायमनुसृत्योक्तम्। यावच्छरीरपातं प्रारब्धकर्मभोगस्यात्याज्यत्वात्, बलात् देहत्यागे आत्महननप्रयुक्तदोषात् पुनः प्राकृतशरीरापत्तिः। अत एव “कौटिल्ये सति शिक्षयाप्यनघयन् क्रोडीकरोति प्रभुः” इति निगमान्त महादेशिकोक्ती रहस्यत्रयसारे स्थिरीकृता ।
+विरामः चित्तवृत्तीनामात्यन्तिकाभावः, तस्य प्रत्ययो ज्ञानम् इन्द्रियाणां विषयैः साकं क्रीडा त्यक्ता इति ज्ञानम्।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-— here the Purāṇas composed by Vālmīki, Parāśara, and Vasiṣṭha are the authority. The Lord, well-pleased by samādhi, dependent on His devotee, having given the desired fruits in the form of the object of meditation, protects (him) from all calamities. Here the authorities are the Rāmāyaṇa and other texts. All this is set forth in the Yogarahasya-sāra composed by Śrīman Nāthamuni, taught to the lord of Kuruka, and in the Īśvara-siddhi within the Siddhi-traya composed by Yāmunamuni. Let the learned ascertain it there. That samādhi is the connection of the individual self with the Supreme Self is determined by this whole discourse. Then, in the sūtra "tadā draṣṭuḥ" — because the fruit of samādhi is (there stated as) the abiding of the Seer in his own form — some have the doubt: since the samādhi in the form of the connection of individual self and Supreme Self is not (there) known, there is a contradiction between (this) and the mere statement of the abiding of the Seer in his own form, which is the fruit of the nirodha-samādhi stated there. (This doubt) is rooted in ignorance of the (nature of) worship; it should be understood (that the worship intended) is ahaṅgraha-upāsana. It is established by the maxim of the knowledge-of-cause (kāraṇa-vijñāna-nyāya): when there is knowledge of one of two connected things, there will be knowledge of the related (other).
+— here the Purāṇas composed by Vālmīki, Parāśara, and Vasiṣṭha are the authority. The Lord, well-pleased by samādhi, dependent on His devotee, having given the desired fruits in the form of the object of meditation, protects (him) from all calamities.
 </details>
 
 <details><summary>मूलम्</summary>
 
-विरामः चित्तवृत्तीनामात्यन्तिकाभावः, तस्य प्रत्ययो ज्ञानम् इन्द्रियाणां विषयैः साकं क्रीडा त्यक्ता इति ज्ञानम्। तस्यैव, तादृशत्यागस्यैव, पौनःपुन्येन वारं वारमनुष्ठानमभ्यासः। स एव पूर्वः, पूर्वकालीनः। अथ च संस्कारशेषः पूर्वानुभूतचतुर्विधसंप्रज्ञातानुभवकालिकजन्यः संस्कारशेषः। ध्येयध्यात्रोरेवाकारापन्नतास्थितिः, न त्वेकत्वम्, असंप्रज्ञातसमाधिरित्युच्यते। विना संप्रज्ञातसमाध्यनुभवमसंप्रज्ञातसमाधेरनवकाशः। इदं द्वयमपि शरीरस्यैव न तु परोक्तसदेहमुक्तिरूपस्य। अत एव स्वर्ग्यं “अत्र ब्रह्म समश्नुते” इत्यावेदितम्। अत्रेति भगवद्ध्यानावस्थायां, अत्र स्वशरीरावस्थायामेव स्वानुष्ठेयनित्यनैमित्तिकभगवद्ध्यानकाले इत्युक्तम्। इदं च प्रारब्धकर्मणां भोगादेव क्षय इति न्यायमनुसृत्योक्तम्। यावच्छरीरपातं प्रारब्धकर्मभोगस्यात्याज्यत्वात्, बलात् देहत्यागे आत्महननप्रयुक्तदोषात् पुनः प्राकृतशरीरापत्तिः। अत एव “कौटिल्ये सति शिक्षयाप्यनघयन् क्रोडीकरोति प्रभुः” इति निगमान्त महादेशिकोक्ती रहस्यत्रयसारे स्थिरीकृता ।
+विरामः चित्तवृत्तीनामात्यन्तिकाभावः, तस्य प्रत्ययो ज्ञानम् इन्द्रियाणां विषयैः साकं क्रीडा त्यक्ता इति ज्ञानम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तस्यैव, तादृशत्यागस्यैव, पौनःपुन्येन वारं वारमनुष्ठानमभ्यासः। स एव पूर्वः, पूर्वकालीनः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Here the authorities are the Rāmāyaṇa and other texts. All this is set forth in the Yogarahasya-sāra composed by Śrīman Nāthamuni,
+</details>
+
+<details><summary>मूलम्</summary>
+
+तस्यैव, तादृशत्यागस्यैव, पौनःपुन्येन वारं वारमनुष्ठानमभ्यासः। स एव पूर्वः, पूर्वकालीनः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अथ च संस्कारशेषः पूर्वानुभूतचतुर्विधसंप्रज्ञातानुभवकालिकजन्यः संस्कारशेषः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+taught to the lord of Kuruka, and in the Īśvara-siddhi within the Siddhi-traya composed by Yāmunamuni. Let the learned ascertain it there.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अथ च संस्कारशेषः पूर्वानुभूतचतुर्विधसंप्रज्ञातानुभवकालिकजन्यः संस्कारशेषः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+ध्येयध्यात्रोरेवाकारापन्नतास्थितिः, न त्वेकत्वम्, असंप्रज्ञातसमाधिरित्युच्यते।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+That samādhi is the connection of the individual self with the Supreme Self is determined by this whole discourse. Then, in the sūtra "tadā draṣṭuḥ"
+</details>
+
+<details><summary>मूलम्</summary>
+
+ध्येयध्यात्रोरेवाकारापन्नतास्थितिः, न त्वेकत्वम्, असंप्रज्ञातसमाधिरित्युच्यते।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+विना संप्रज्ञातसमाध्यनुभवमसंप्रज्ञातसमाधेरनवकाशः।  
+इदं द्वयमपि शरीरस्यैव न तु परोक्तसदेहमुक्तिरूपस्य।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+— because the fruit of samādhi is (there stated as) the abiding of the Seer in his own form — some have the doubt: since the samādhi in the form of the connection of individual self
+</details>
+
+<details><summary>मूलम्</summary>
+
+विना संप्रज्ञातसमाध्यनुभवमसंप्रज्ञातसमाधेरनवकाशः।  
+इदं द्वयमपि शरीरस्यैव न तु परोक्तसदेहमुक्तिरूपस्य।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अत एव स्वर्ग्यं “अत्र ब्रह्म समश्नुते” इत्यावेदितम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+and Supreme Self is not (there) known, there is a contradiction between
+</details>
+
+<details><summary>मूलम्</summary>
+
+अत एव स्वर्ग्यं “अत्र ब्रह्म समश्नुते” इत्यावेदितम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अत्रेति भगवद्ध्यानावस्थायां, अत्र स्वशरीरावस्थायामेव स्वानुष्ठेयनित्यनैमित्तिकभगवद्ध्यानकाले इत्युक्तम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+(this) and the mere statement of the abiding of the Seer in his own form, which is the fruit of the nirodha-samādhi stated there.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अत्रेति भगवद्ध्यानावस्थायां, अत्र स्वशरीरावस्थायामेव स्वानुष्ठेयनित्यनैमित्तिकभगवद्ध्यानकाले इत्युक्तम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+इदं च प्रारब्धकर्मणां भोगादेव क्षय इति न्यायमनुसृत्योक्तम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+(This doubt) is rooted in ignorance of the (nature of) worship;
+</details>
+
+<details><summary>मूलम्</summary>
+
+इदं च प्रारब्धकर्मणां भोगादेव क्षय इति न्यायमनुसृत्योक्तम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यावच्छरीरपातं प्रारब्धकर्मभोगस्यात्याज्यत्वात्, बलात् देहत्यागे आत्महननप्रयुक्तदोषात् पुनः प्राकृतशरीरापत्तिः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+it should be understood (that the worship intended) is ahaṅgraha-upāsana.
+</details>
+
+<details><summary>मूलम्</summary>
+
+यावच्छरीरपातं प्रारब्धकर्मभोगस्यात्याज्यत्वात्, बलात् देहत्यागे आत्महननप्रयुक्तदोषात् पुनः प्राकृतशरीरापत्तिः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अत एव “कौटिल्ये सति शिक्षयाप्यनघयन् क्रोडीकरोति प्रभुः” इति निगमान्त महादेशिकोक्ती रहस्यत्रयसारे स्थिरीकृता ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+It is established by the maxim of the knowledge-of-cause (kāraṇa-vijñāna-nyāya): when there is knowledge of one of two connected things, there will be knowledge of the related (other).
+</details>
+
+<details><summary>मूलम्</summary>
+
+अत एव “कौटिल्ये सति शिक्षयाप्यनघयन् क्रोडीकरोति प्रभुः” इति निगमान्त महादेशिकोक्ती रहस्यत्रयसारे स्थिरीकृता ।
 </details>
 
 </details>
@@ -3517,19 +7199,304 @@ The meaning of the word "aham" in the form of the inner controller (in the other
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-भवप्रत्ययः, भवतीति भवः, उत्पद्यत इति भवः। पुनरुत्पाद इति तात्पर्यम्। पुनर्जन्म तस्यैव बन्ध इति नवीनवेदान्तिनः। तस्योत्पत्तेः प्रत्ययः कारणं किमित्याशङ्कायां निरोधसमाधिरित्यध्याहारः। पुनर्जन्मनः कारणं निरोधसमाधिर्भविष्यतीति। केषां? विदेहप्रकृतिलयानां बुभुक्षणां निरोधसमाधिः पुनर्जन्मकारणम्। विदेहाः, देवाः षाट्कौशिकस्थूलदेहशून्याः। षट्कोशाः, द्वौ श्वासकोशौ, अन्यश्च अन्नकोशः, द्वौ मलमूत्रकोशौ, षष्ठो जाठराग्निकोशः। एषामिमे कोशा विग्रहे न सन्तीति विदेहाः। अयमेकः संघः। अन्ये तु प्रकृतिलयाः। प्रकृतिः गुणात्मिकसूक्ष्मा। तामेवानात्मरूपामप्यात्मत्वभ्रान्त्या अवगत्य समाधौ ध्येयत्वेनोपास्य (प्रारब्धकर्मवशात्) तत्क्रतुन्यायेन गीतोक्तरीत्या यं यं वापि ........... इति न्यायेन वा अनात्मरूपामपि तामेव प्रकृतिं प्राप्य तत्रैव प्रकृतौ लीना ये तेषां प्रकृतिलयानां सङ्घोऽपरः। द्वितीयस्मिन् संङ्घे इन्द्रियलीनानामप्यन्तर्भावः, येषामुपास्यतया ध्येयतया उपासनं निरोधसमाधिरपि तैरभिमन्यते। नैजनिरोधसमाधिर्नैवंरूपा। तेषां तावानभिमानस्तत्र ध्येयत्वेन ध्येयापितत्वेन परमात्मनि स्वप्रपदनकर्मविस्मरणमेव। विस्मृतेश्च प्रबलप्रारब्धकर्मवासना हेतुः। सा च भगवदर्पितात्मनो भक्तस्य परमापराधरूपतन्मूलकभगवन्निग्रह एव पुनर्जन्मकारणं तात्कालिकध्येयनिग्नहरूपम् ।
+भवप्रत्ययः, भवतीति भवः, उत्पद्यत इति भवः।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-And thus, in the sūtra on the Seer's own form, the connection is of the form of body-and-embodied (śarīra-śarīri-bhāva), or of pupil-and-teacher, or of father-and-son, or of the subsidiary-and-principal (śeṣa-śeṣi-bhāva), or whatever it may be. But the word "draṣṭṛ" contained in that sūtra can denote only the jīva qualified by the Supreme Self. For it is said by the "Butter-dance-teacher" (Navanīta-nāṭyācārya, Kṛṣṇa): "mattaḥ parataraṃ nānyat kiñcid astīti dhanañjaya..."; "na tad asti vinā yat syāt mayā bhūtaṃ carācaram" (there is no moving or unmoving being that could exist without Me) — thus (spoken) at the time of instructing Arjuna in the Bhagavad-gītā, as the Yogavalli reminds us. tīvra-saṃvegānām āsannaḥ ‖ 21 ‖ "For those of intense eagerness, (it is) near." Those who, placing in their minds a special urgency — "may we this very day obtain the direct realization of the Lord through samādhi" — practice the means of samādhi stated in the virāma-pratyaya sūtra, are the "intensely-eager" (tīvra-saṃvega); for those intensely-eager ones, the samādhi is "near" (āsanna), very close — bringing about the attainment of self and Supreme Self through the meditation obtained by the power of ahaṅgraha-upāsana. mṛdu-madhyādhimātratvāt tato'pi viśeṣaḥ ‖ 22 ‖ "Because (their eagerness is) mild, middling, or intense, there is a further distinction even among these." (This sūtra, being of clear meaning, is not (separately) explained.) īśvara-praṇidhānād vā ‖ 23 ‖ "Or (samādhi is attained) through devotion to the Lord." The cause of samādhi is the knowledge of the true nature of the pure individual self; and that was made clear in the "tadā draṣṭuḥ" sūtra. "draṣṭṛ" makes known the agent of the vision of one's own self. "sva-ātma" is a denoter of the Supreme Self who has the individual self as (His) body (jīva-śarīraka-paramātma-para). The knowledge of the Supreme Self who has the jīva as body is pure, and (also) mixed (miśra). Although the mixed knowledge is well-known as "śabda-brahman," not all know it. There, this too
+And thus, in the sūtra on the Seer's own form, the connection is of the form of body-and-embodied
 </details>
 
 <details><summary>मूलम्</summary>
 
-भवप्रत्ययः, भवतीति भवः, उत्पद्यत इति भवः। पुनरुत्पाद इति तात्पर्यम्। पुनर्जन्म तस्यैव बन्ध इति नवीनवेदान्तिनः। तस्योत्पत्तेः प्रत्ययः कारणं किमित्याशङ्कायां निरोधसमाधिरित्यध्याहारः। पुनर्जन्मनः कारणं निरोधसमाधिर्भविष्यतीति। केषां? विदेहप्रकृतिलयानां बुभुक्षणां निरोधसमाधिः पुनर्जन्मकारणम्। विदेहाः, देवाः षाट्कौशिकस्थूलदेहशून्याः। षट्कोशाः, द्वौ श्वासकोशौ, अन्यश्च अन्नकोशः, द्वौ मलमूत्रकोशौ, षष्ठो जाठराग्निकोशः। एषामिमे कोशा विग्रहे न सन्तीति विदेहाः। अयमेकः संघः। अन्ये तु प्रकृतिलयाः। प्रकृतिः गुणात्मिकसूक्ष्मा। तामेवानात्मरूपामप्यात्मत्वभ्रान्त्या अवगत्य समाधौ ध्येयत्वेनोपास्य (प्रारब्धकर्मवशात्) तत्क्रतुन्यायेन गीतोक्तरीत्या यं यं वापि ........... इति न्यायेन वा अनात्मरूपामपि तामेव प्रकृतिं प्राप्य तत्रैव प्रकृतौ लीना ये तेषां प्रकृतिलयानां सङ्घोऽपरः। द्वितीयस्मिन् संङ्घे इन्द्रियलीनानामप्यन्तर्भावः, येषामुपास्यतया ध्येयतया उपासनं निरोधसमाधिरपि तैरभिमन्यते। नैजनिरोधसमाधिर्नैवंरूपा। तेषां तावानभिमानस्तत्र ध्येयत्वेन ध्येयापितत्वेन परमात्मनि स्वप्रपदनकर्मविस्मरणमेव। विस्मृतेश्च प्रबलप्रारब्धकर्मवासना हेतुः। सा च भगवदर्पितात्मनो भक्तस्य परमापराधरूपतन्मूलकभगवन्निग्रह एव पुनर्जन्मकारणं तात्कालिकध्येयनिग्नहरूपम् ।
+भवप्रत्ययः, भवतीति भवः, उत्पद्यत इति भवः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+पुनरुत्पाद इति तात्पर्यम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+(śarīra-śarīri-bhāva), or of pupil-and-teacher, or of father-and-son,
+</details>
+
+<details><summary>मूलम्</summary>
+
+पुनरुत्पाद इति तात्पर्यम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+पुनर्जन्म तस्यैव बन्ध इति नवीनवेदान्तिनः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+or of the subsidiary-and-principal (śeṣa-śeṣi-bhāva), or whatever it may be.
+</details>
+
+<details><summary>मूलम्</summary>
+
+पुनर्जन्म तस्यैव बन्ध इति नवीनवेदान्तिनः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तस्योत्पत्तेः प्रत्ययः कारणं किमित्याशङ्कायां निरोधसमाधिरित्यध्याहारः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+But the word "draṣṭṛ" contained in that sūtra can denote only the jīva qualified by the Supreme Self.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तस्योत्पत्तेः प्रत्ययः कारणं किमित्याशङ्कायां निरोधसमाधिरित्यध्याहारः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+पुनर्जन्मनः कारणं निरोधसमाधिर्भविष्यतीति। केषां?
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+For it is said by the "Butter-dance-teacher" (Navanīta-nāṭyācārya, Kṛṣṇa):
+</details>
+
+<details><summary>मूलम्</summary>
+
+पुनर्जन्मनः कारणं निरोधसमाधिर्भविष्यतीति। केषां?
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+विदेहप्रकृतिलयानां बुभुक्षणां निरोधसमाधिः पुनर्जन्मकारणम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+"mattaḥ parataraṃ nānyat kiñcid astīti dhanañjaya..."; "na tad asti vinā yat syāt mayā bhūtaṃ carācaram"
+</details>
+
+<details><summary>मूलम्</summary>
+
+विदेहप्रकृतिलयानां बुभुक्षणां निरोधसमाधिः पुनर्जन्मकारणम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+विदेहाः, देवाः षाट्कौशिकस्थूलदेहशून्याः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+(there is no moving or unmoving being that could exist without Me)
+</details>
+
+<details><summary>मूलम्</summary>
+
+विदेहाः, देवाः षाट्कौशिकस्थूलदेहशून्याः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+षट्कोशाः, द्वौ श्वासकोशौ, अन्यश्च अन्नकोशः, द्वौ मलमूत्रकोशौ, षष्ठो जाठराग्निकोशः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+— thus (spoken) at the time of instructing Arjuna in the Bhagavad-gītā, as the Yogavalli reminds us.
+</details>
+
+<details><summary>मूलम्</summary>
+
+षट्कोशाः, द्वौ श्वासकोशौ, अन्यश्च अन्नकोशः, द्वौ मलमूत्रकोशौ, षष्ठो जाठराग्निकोशः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+एषामिमे कोशा विग्रहे न सन्तीति विदेहाः। अयमेकः संघः। अन्ये तु प्रकृतिलयाः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+tīvra-saṃvegānām āsannaḥ ‖ 21 ‖ "For those of intense eagerness, (it is) near."
+</details>
+
+<details><summary>मूलम्</summary>
+
+एषामिमे कोशा विग्रहे न सन्तीति विदेहाः। अयमेकः संघः। अन्ये तु प्रकृतिलयाः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+प्रकृतिः गुणात्मिकसूक्ष्मा।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Those who, placing in their minds a special urgency
+</details>
+
+<details><summary>मूलम्</summary>
+
+प्रकृतिः गुणात्मिकसूक्ष्मा।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तामेवानात्मरूपामप्यात्मत्वभ्रान्त्या अवगत्य समाधौ ध्येयत्वेनोपास्य (प्रारब्धकर्मवशात्) तत्क्रतुन्यायेन गीतोक्तरीत्या यं यं वापि ........... इति न्यायेन वा अनात्मरूपामपि तामेव प्रकृतिं प्राप्य तत्रैव प्रकृतौ लीना ये तेषां प्रकृतिलयानां सङ्घोऽपरः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+— "may we this very day obtain the direct realization of the Lord through samādhi" — practice the means of samādhi stated in the virāma-pratyaya sūtra, are the "intensely-eager" (tīvra-saṃvega); for those intensely-eager ones, the samādhi is "near" (āsanna), very close — bringing about the attainment of self and Supreme Self through the meditation obtained by the power of ahaṅgraha-upāsana. mṛdu-madhyādhimātratvāt tato'pi viśeṣaḥ ‖ 22 ‖ "Because (their eagerness is) mild, middling, or intense, there is a further distinction even among these."
+</details>
+
+<details><summary>मूलम्</summary>
+
+तामेवानात्मरूपामप्यात्मत्वभ्रान्त्या अवगत्य समाधौ ध्येयत्वेनोपास्य (प्रारब्धकर्मवशात्) तत्क्रतुन्यायेन गीतोक्तरीत्या यं यं वापि ........... इति न्यायेन वा अनात्मरूपामपि तामेव प्रकृतिं प्राप्य तत्रैव प्रकृतौ लीना ये तेषां प्रकृतिलयानां सङ्घोऽपरः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+द्वितीयस्मिन् संङ्घे इन्द्रियलीनानामप्यन्तर्भावः, येषामुपास्यतया ध्येयतया उपासनं निरोधसमाधिरपि तैरभिमन्यते।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+(This sūtra, being of clear meaning, is not (separately) explained.) īśvara-praṇidhānād vā ‖ 23 ‖ "Or (samādhi is attained) through devotion to the Lord." The cause of samādhi is the knowledge of the true nature of the pure individual self;
+</details>
+
+<details><summary>मूलम्</summary>
+
+द्वितीयस्मिन् संङ्घे इन्द्रियलीनानामप्यन्तर्भावः, येषामुपास्यतया ध्येयतया उपासनं निरोधसमाधिरपि तैरभिमन्यते।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नैजनिरोधसमाधिर्नैवंरूपा।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+and that was made clear in the "tadā draṣṭuḥ" sūtra.
+</details>
+
+<details><summary>मूलम्</summary>
+
+नैजनिरोधसमाधिर्नैवंरूपा।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तेषां तावानभिमानस्तत्र ध्येयत्वेन ध्येयापितत्वेन परमात्मनि स्वप्रपदनकर्मविस्मरणमेव।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+"draṣṭṛ" makes known the agent of the vision of one's own self. "sva-ātma" is a denoter of the Supreme Self who has the individual self as (His) body (jīva-śarīraka-paramātma-para).
+</details>
+
+<details><summary>मूलम्</summary>
+
+तेषां तावानभिमानस्तत्र ध्येयत्वेन ध्येयापितत्वेन परमात्मनि स्वप्रपदनकर्मविस्मरणमेव।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+विस्मृतेश्च प्रबलप्रारब्धकर्मवासना हेतुः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The knowledge of the Supreme Self who has the jīva as body is pure, and (also) mixed (miśra).
+</details>
+
+<details><summary>मूलम्</summary>
+
+विस्मृतेश्च प्रबलप्रारब्धकर्मवासना हेतुः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+सा च भगवदर्पितात्मनो भक्तस्य परमापराधरूपतन्मूलकभगवन्निग्रह एव पुनर्जन्मकारणं तात्कालिकध्येयनिग्नहरूपम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Although the mixed knowledge is well-known as "śabda-brahman," not all know it. There, this too
+</details>
+
+<details><summary>मूलम्</summary>
+
+सा च भगवदर्पितात्मनो भक्तस्य परमापराधरूपतन्मूलकभगवन्निग्रह एव पुनर्जन्मकारणं तात्कालिकध्येयनिग्नहरूपम् ।
 </details>
 
 </details>
@@ -3557,19 +7524,401 @@ And thus, in the sūtra on the Seer's own form, the connection is of the form of
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मुमुक्षुबुभुक्षुभेदेन योगिनो द्विविधाः। मुमुक्षूणां स्वरूपं श्रद्धावीर्यसूत्रे प्रतिपादितम्। बुभुक्षूणां तु भवप्रत्ययसूत्रे विवृतम्। उभावपि समाहितौ। बुभुक्ष्वनुष्ठेयसमाधिः काम्य इति भवप्रत्ययसूत्रे पतञ्जलिनैव निगदितम्। मुमुक्ष्वनुष्ठेयसमाधिसाधकानि श्रद्धासूत्रे संकेतितानि। अत्रैव विलम्ब्य समाधिस्वरूपनिर्णयाय सिद्धये च योगरहस्ये नाथमुनिर्यतते। बहवो जना योगशास्त्रोक्तयोगानुष्ठानक्रमश्च भगवत्पतञ्जलिकालानन्तरमेव न तत्प्रागित्यभिप्रयन्ति। समग्रवेदभाष्यपठनमननाभ्यां ब्रह्मर्षिकुलयोगिकुलचरित्राध्ययने योगानुष्ठानं योगशास्त्रं च सर्वदा प्रवृत्तमिति निर्णीतम्। तदर्थं पराशरपुराणप्रतिपादितयोगानुष्ठानसमाधिलक्षणान्युच्यन्ते। नित्यसूरिभ्यः सनकसनन्दादिभ्यो प्रप्रथमं योगस्य प्रवक्ता श्रीमन्नारायण एव। ते प्रप्रथमं समाहितचित्ताः। तेभ्यः चतुर्मुखाय ब्रह्मणे योगसंप्रदाय आगतः। स तु योगसंप्रदायं स्वमानसपुत्राय ब्रह्मर्षिश्रेष्ठाय वसिष्ठाय प्रादात्, वसिष्ठः स्वपुत्रायाप्रतिहतयोगशक्तियुताय शक्तिनामकाय, स च स्वौरसपुत्राय पराशराय, पराशरस्तु स्वशिष्याय, सुपुत्राय च मैत्रेयव्यासाभ्याम्, व्यासः शुकाय इति क्रम आसीत्। योऽसौ शुकः सर्वैर्बालब्रह्मयोगीति स्तूयते। सर्वत्र शास्त्रीयकर्मानुष्ठाने योगानुष्ठाने साङ्गवेदाध्ययने च गुरुपरम्पराक्रमानुष्ठानं मूलकारणं सुफलप्रदं च, शब्दार्थज्ञानरहितक्रियानुष्ठितिर्विपरीतफलप्रदा इत्याधुनिकैरपि वैज्ञानिकैरभ्युपगतम्। योगाङ्गानुष्ठानसोपानान्यष्टौ खलु। तत्राष्टमः समाधिरिति पातञ्जलद्वितीयकपादे यमनियमेत्यत्रोक्तम्। समाधिशब्दो ध्यानशब्दश्च तुल्यार्थको अथवा भिन्नार्थकौ वेति विवेचनीयम्। समानार्थकावेव। अथ च पूर्वो ध्यानपूर्वक एवेति ध्यानप्रकारश्च तृतीयपादोक्तरीत्यैवानुष्ठेय इति प्रागुक्तगुरुपरंपरासंप्रदायात् सिद्धयति। ध्यानध्येयध्यावृत्रितयनिश्चयमन्तरा, त्रयाणां स्वरूपानुभवमन्तरा च समाधिर्नैवोपदेष्टुं शक्या। तानि त्रीण्युपनिषत्स्येव सुष्ठ प्रतिपादितानि। तत्र प्रथमः
+मुमुक्षुबुभुक्षुभेदेन योगिनो द्विविधाः।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-— is accepted by us; this consent is given. Considering that the practice of all three causes of samādhi is difficult to accomplish, like the practice of the varṇāśrama-dharmas set forth for the Kṛta-yuga, and (wishing) to teach an easier, quick-fruit-giving samādhi — a means fit for the practice of all the āśrama-dharmas, which removes the three natural sufferings, for those in all āśramas and for those in none — with just this intent, accepting also the statement of the Bhāṣya "kim etasmād eva ... kaścid anyo'py upāyaḥ samādhau" (is there some other means too toward samādhi, besides this?), the Lord Patañjali wishes to state a fourth, easier means-to-samādhi — bearing the alternate name "samādhi," denoted by the words praṇidhāna, prapatti, and bhakti, of the nature of the worship of Īśvara, giving the fruit of enjoyment or liberation whether desired or not desired — by the sūtra "īśvara-praṇidhānād vā": so says the Lord Nāthamuni. The word "īśvara" is derived from the root "īś aiśvarye" (to have lordship). Īśvara is one who has lordship (aiśvarya). Lordship is eternal, unconditioned, dependent on one's own resolve, and not dependent on karma. That karma is threefold — Vedic, tantric, and Vedic-tantric — but that is another matter. The meaning is: the Supreme Self endowed with such lordship. By this His non-dependence on others is made manifest. In "īśvara-praṇidhāna," the word "īśvara" denotes both Īśvara and Īśvarī. Together with Īśvara, Īśvarī too performs the creation, and the rest, of the world — this must be accepted. This is clearly found in the Pāñcarātra texts. The ancient Vedāntins refer to both by the single term "the Divine Couple" (divya-dampatī). The praṇidhāna of Īśvara is "īśvara-praṇidhāna." "That which is placed utterly, thoroughly (prakarṣeṇa nitarāṃ dhīyate)" is praṇidhāna — that is, the offering (arpaṇa), with firm love, of one's own self, as having no other refuge (ananya-gatika), at the feet of Īśvara. And that is to be done by purity of the three instruments (mind, speech, body). The form of it, then: "Overcome by the three (kinds of) suffering, I am unable to bear the succession of sufferings born of the sufferings; without You there is no one in the whole world who can remove such suffering. I am destitute (akiñcana), incapable of practicing other means, and undertaking improper deeds, and of tranquil purpose. By the view of śāstra and by worldly view (I have determined): You alone are of unconditioned, boundless compassion" — having thus resolved, "whatever there is of self and what belongs to the self, all is Yours alone"
+— is accepted by us; this consent is given.
 </details>
 
 <details><summary>मूलम्</summary>
 
-मुमुक्षुबुभुक्षुभेदेन योगिनो द्विविधाः। मुमुक्षूणां स्वरूपं श्रद्धावीर्यसूत्रे प्रतिपादितम्। बुभुक्षूणां तु भवप्रत्ययसूत्रे विवृतम्। उभावपि समाहितौ। बुभुक्ष्वनुष्ठेयसमाधिः काम्य इति भवप्रत्ययसूत्रे पतञ्जलिनैव निगदितम्। मुमुक्ष्वनुष्ठेयसमाधिसाधकानि श्रद्धासूत्रे संकेतितानि। अत्रैव विलम्ब्य समाधिस्वरूपनिर्णयाय सिद्धये च योगरहस्ये नाथमुनिर्यतते। बहवो जना योगशास्त्रोक्तयोगानुष्ठानक्रमश्च भगवत्पतञ्जलिकालानन्तरमेव न तत्प्रागित्यभिप्रयन्ति। समग्रवेदभाष्यपठनमननाभ्यां ब्रह्मर्षिकुलयोगिकुलचरित्राध्ययने योगानुष्ठानं योगशास्त्रं च सर्वदा प्रवृत्तमिति निर्णीतम्। तदर्थं पराशरपुराणप्रतिपादितयोगानुष्ठानसमाधिलक्षणान्युच्यन्ते। नित्यसूरिभ्यः सनकसनन्दादिभ्यो प्रप्रथमं योगस्य प्रवक्ता श्रीमन्नारायण एव। ते प्रप्रथमं समाहितचित्ताः। तेभ्यः चतुर्मुखाय ब्रह्मणे योगसंप्रदाय आगतः। स तु योगसंप्रदायं स्वमानसपुत्राय ब्रह्मर्षिश्रेष्ठाय वसिष्ठाय प्रादात्, वसिष्ठः स्वपुत्रायाप्रतिहतयोगशक्तियुताय शक्तिनामकाय, स च स्वौरसपुत्राय पराशराय, पराशरस्तु स्वशिष्याय, सुपुत्राय च मैत्रेयव्यासाभ्याम्, व्यासः शुकाय इति क्रम आसीत्। योऽसौ शुकः सर्वैर्बालब्रह्मयोगीति स्तूयते। सर्वत्र शास्त्रीयकर्मानुष्ठाने योगानुष्ठाने साङ्गवेदाध्ययने च गुरुपरम्पराक्रमानुष्ठानं मूलकारणं सुफलप्रदं च, शब्दार्थज्ञानरहितक्रियानुष्ठितिर्विपरीतफलप्रदा इत्याधुनिकैरपि वैज्ञानिकैरभ्युपगतम्। योगाङ्गानुष्ठानसोपानान्यष्टौ खलु। तत्राष्टमः समाधिरिति पातञ्जलद्वितीयकपादे यमनियमेत्यत्रोक्तम्। समाधिशब्दो ध्यानशब्दश्च तुल्यार्थको अथवा भिन्नार्थकौ वेति विवेचनीयम्। समानार्थकावेव। अथ च पूर्वो ध्यानपूर्वक एवेति ध्यानप्रकारश्च तृतीयपादोक्तरीत्यैवानुष्ठेय इति प्रागुक्तगुरुपरंपरासंप्रदायात् सिद्धयति। ध्यानध्येयध्यावृत्रितयनिश्चयमन्तरा, त्रयाणां स्वरूपानुभवमन्तरा च समाधिर्नैवोपदेष्टुं शक्या। तानि त्रीण्युपनिषत्स्येव सुष्ठ प्रतिपादितानि। तत्र प्रथमः
+मुमुक्षुबुभुक्षुभेदेन योगिनो द्विविधाः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+मुमुक्षूणां स्वरूपं श्रद्धावीर्यसूत्रे प्रतिपादितम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Considering that the practice of all three causes of samādhi is difficult to accomplish,
+</details>
+
+<details><summary>मूलम्</summary>
+
+मुमुक्षूणां स्वरूपं श्रद्धावीर्यसूत्रे प्रतिपादितम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+बुभुक्षूणां तु भवप्रत्ययसूत्रे विवृतम्।  
+उभावपि समाहितौ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+like the practice of the varṇāśrama-dharmas set forth for the Kṛta-yuga, and (wishing) to teach an easier, quick-fruit-giving samādhi
+</details>
+
+<details><summary>मूलम्</summary>
+
+बुभुक्षूणां तु भवप्रत्ययसूत्रे विवृतम्।  
+उभावपि समाहितौ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+बुभुक्ष्वनुष्ठेयसमाधिः काम्य इति भवप्रत्ययसूत्रे पतञ्जलिनैव निगदितम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+— a means fit for the practice of all the āśrama-dharmas, which removes the three natural sufferings, for those in all āśramas and for those in none
+</details>
+
+<details><summary>मूलम्</summary>
+
+बुभुक्ष्वनुष्ठेयसमाधिः काम्य इति भवप्रत्ययसूत्रे पतञ्जलिनैव निगदितम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+मुमुक्ष्वनुष्ठेयसमाधिसाधकानि श्रद्धासूत्रे संकेतितानि।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+— with just this intent, accepting also the statement of the Bhāṣya "kim etasmād eva ...
+</details>
+
+<details><summary>मूलम्</summary>
+
+मुमुक्ष्वनुष्ठेयसमाधिसाधकानि श्रद्धासूत्रे संकेतितानि।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अत्रैव विलम्ब्य समाधिस्वरूपनिर्णयाय सिद्धये च योगरहस्ये नाथमुनिर्यतते।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+kaścid anyo'py upāyaḥ samādhau" (is there some other means too toward samādhi,
+</details>
+
+<details><summary>मूलम्</summary>
+
+अत्रैव विलम्ब्य समाधिस्वरूपनिर्णयाय सिद्धये च योगरहस्ये नाथमुनिर्यतते।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+बहवो जना योगशास्त्रोक्तयोगानुष्ठानक्रमश्च भगवत्पतञ्जलिकालानन्तरमेव न तत्प्रागित्यभिप्रयन्ति।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+besides this?), the Lord Patañjali wishes to state a fourth, easier means-to-samādhi
+</details>
+
+<details><summary>मूलम्</summary>
+
+बहवो जना योगशास्त्रोक्तयोगानुष्ठानक्रमश्च भगवत्पतञ्जलिकालानन्तरमेव न तत्प्रागित्यभिप्रयन्ति।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+समग्रवेदभाष्यपठनमननाभ्यां ब्रह्मर्षिकुलयोगिकुलचरित्राध्ययने योगानुष्ठानं योगशास्त्रं च सर्वदा प्रवृत्तमिति निर्णीतम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+— bearing the alternate name "samādhi," denoted by the words praṇidhāna, prapatti, and bhakti, of the nature of the worship of Īśvara, giving the fruit of enjoyment or liberation whether desired or not desired
+</details>
+
+<details><summary>मूलम्</summary>
+
+समग्रवेदभाष्यपठनमननाभ्यां ब्रह्मर्षिकुलयोगिकुलचरित्राध्ययने योगानुष्ठानं योगशास्त्रं च सर्वदा प्रवृत्तमिति निर्णीतम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तदर्थं पराशरपुराणप्रतिपादितयोगानुष्ठानसमाधिलक्षणान्युच्यन्ते।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+— by the sūtra "īśvara-praṇidhānād vā": so says the Lord Nāthamuni. The word "īśvara" is derived from the root "īś aiśvarye" (to have lordship).
+</details>
+
+<details><summary>मूलम्</summary>
+
+तदर्थं पराशरपुराणप्रतिपादितयोगानुष्ठानसमाधिलक्षणान्युच्यन्ते।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नित्यसूरिभ्यः सनकसनन्दादिभ्यो प्रप्रथमं योगस्य प्रवक्ता श्रीमन्नारायण एव।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Īśvara is one who has lordship (aiśvarya). Lordship is eternal, unconditioned, dependent on one's own resolve, and not dependent on karma.
+</details>
+
+<details><summary>मूलम्</summary>
+
+नित्यसूरिभ्यः सनकसनन्दादिभ्यो प्रप्रथमं योगस्य प्रवक्ता श्रीमन्नारायण एव।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+ते प्रप्रथमं समाहितचित्ताः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+That karma is threefold — Vedic, tantric, and Vedic-tantric
+</details>
+
+<details><summary>मूलम्</summary>
+
+ते प्रप्रथमं समाहितचित्ताः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तेभ्यः चतुर्मुखाय ब्रह्मणे योगसंप्रदाय आगतः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+— but that is another matter. The meaning is: the Supreme Self endowed with such lordship.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तेभ्यः चतुर्मुखाय ब्रह्मणे योगसंप्रदाय आगतः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+स तु योगसंप्रदायं स्वमानसपुत्राय ब्रह्मर्षिश्रेष्ठाय वसिष्ठाय प्रादात्, वसिष्ठः स्वपुत्रायाप्रतिहतयोगशक्तियुताय शक्तिनामकाय, स च स्वौरसपुत्राय पराशराय, पराशरस्तु स्वशिष्याय, सुपुत्राय च मैत्रेयव्यासाभ्याम्, व्यासः शुकाय इति क्रम आसीत्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+By this His non-dependence on others is made manifest. In "īśvara-praṇidhāna," the word "īśvara" denotes both Īśvara and Īśvarī.
+</details>
+
+<details><summary>मूलम्</summary>
+
+स तु योगसंप्रदायं स्वमानसपुत्राय ब्रह्मर्षिश्रेष्ठाय वसिष्ठाय प्रादात्, वसिष्ठः स्वपुत्रायाप्रतिहतयोगशक्तियुताय शक्तिनामकाय, स च स्वौरसपुत्राय पराशराय, पराशरस्तु स्वशिष्याय, सुपुत्राय च मैत्रेयव्यासाभ्याम्, व्यासः शुकाय इति क्रम आसीत्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+योऽसौ शुकः सर्वैर्बालब्रह्मयोगीति स्तूयते।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Together with Īśvara, Īśvarī too performs the creation, and the rest, of the world
+</details>
+
+<details><summary>मूलम्</summary>
+
+योऽसौ शुकः सर्वैर्बालब्रह्मयोगीति स्तूयते।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+सर्वत्र शास्त्रीयकर्मानुष्ठाने योगानुष्ठाने साङ्गवेदाध्ययने च गुरुपरम्पराक्रमानुष्ठानं मूलकारणं सुफलप्रदं च, शब्दार्थज्ञानरहितक्रियानुष्ठितिर्विपरीतफलप्रदा इत्याधुनिकैरपि वैज्ञानिकैरभ्युपगतम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+— this must be accepted. This is clearly found in the Pāñcarātra texts. The ancient Vedāntins refer to both by the single term "the Divine Couple" (divya-dampatī). The praṇidhāna of Īśvara is "īśvara-praṇidhāna."
+</details>
+
+<details><summary>मूलम्</summary>
+
+सर्वत्र शास्त्रीयकर्मानुष्ठाने योगानुष्ठाने साङ्गवेदाध्ययने च गुरुपरम्पराक्रमानुष्ठानं मूलकारणं सुफलप्रदं च, शब्दार्थज्ञानरहितक्रियानुष्ठितिर्विपरीतफलप्रदा इत्याधुनिकैरपि वैज्ञानिकैरभ्युपगतम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+योगाङ्गानुष्ठानसोपानान्यष्टौ खलु।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+"That which is placed utterly, thoroughly (prakarṣeṇa nitarāṃ dhīyate)" is praṇidhāna
+</details>
+
+<details><summary>मूलम्</summary>
+
+योगाङ्गानुष्ठानसोपानान्यष्टौ खलु।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तत्राष्टमः समाधिरिति पातञ्जलद्वितीयकपादे यमनियमेत्यत्रोक्तम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+— that is, the offering (arpaṇa), with firm love, of one's own self, as having no other refuge (ananya-gatika), at the feet of Īśvara.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तत्राष्टमः समाधिरिति पातञ्जलद्वितीयकपादे यमनियमेत्यत्रोक्तम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+समाधिशब्दो ध्यानशब्दश्च तुल्यार्थको अथवा भिन्नार्थकौ वेति विवेचनीयम्। समानार्थकावेव।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+And that is to be done by purity of the three instruments (mind, speech, body).
+</details>
+
+<details><summary>मूलम्</summary>
+
+समाधिशब्दो ध्यानशब्दश्च तुल्यार्थको अथवा भिन्नार्थकौ वेति विवेचनीयम्। समानार्थकावेव।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अथ च पूर्वो ध्यानपूर्वक एवेति ध्यानप्रकारश्च तृतीयपादोक्तरीत्यैवानुष्ठेय इति प्रागुक्तगुरुपरंपरासंप्रदायात् सिद्धयति।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The form of it, then: "Overcome by the three (kinds of) suffering, I am unable to bear the succession of sufferings born of the sufferings; without You there is no one in the whole world who can remove such suffering.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अथ च पूर्वो ध्यानपूर्वक एवेति ध्यानप्रकारश्च तृतीयपादोक्तरीत्यैवानुष्ठेय इति प्रागुक्तगुरुपरंपरासंप्रदायात् सिद्धयति।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+ध्यानध्येयध्यावृत्रितयनिश्चयमन्तरा, त्रयाणां स्वरूपानुभवमन्तरा च समाधिर्नैवोपदेष्टुं शक्या।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+I am destitute (akiñcana), incapable of practicing other means, and undertaking improper deeds, and of tranquil purpose. By the view of śāstra and by worldly view (I have determined): You alone are of unconditioned, boundless compassion"
+</details>
+
+<details><summary>मूलम्</summary>
+
+ध्यानध्येयध्यावृत्रितयनिश्चयमन्तरा, त्रयाणां स्वरूपानुभवमन्तरा च समाधिर्नैवोपदेष्टुं शक्या।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तानि त्रीण्युपनिषत्स्येव सुष्ठ प्रतिपादितानि। तत्र प्रथमः
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+— having thus resolved, "whatever there is of self and what belongs to the self, all is Yours alone"
+</details>
+
+<details><summary>मूलम्</summary>
+
+तानि त्रीण्युपनिषत्स्येव सुष्ठ प्रतिपादितानि। तत्र प्रथमः
 </details>
 
 </details>
@@ -3616,38 +7965,614 @@ And thus, in the sūtra on the Seer's own form, the connection is of the form of
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यदा जीवात्मा स्वधर्मभूतज्ञानेन सहात्यन्तिकरजस्तमोविहीनशुद्धध्यानात्मना परिणतमनसा साकं ध्येयस्वरूपमनुभवन्नास्ते तदा सा स्थितिः समाधिरित्यभिधीयते। ईदृशसमाधिश्च अहंग्रहोपासनबलादेव लभ्यते। सूत्रोक्तपञ्चपरिकराः श्रद्धावीर्यादयः साक्षादहंग्रहोपासनोपकारा एव। एका एव अहंग्रहोपास्तिः समाधिं साक्षात् निर्वर्तयति। अहंग्रहोपासनप्रकारश्च प्रतर्दनविद्यायामिन्द्रोक्ते “मामुपास्स्व” नारायणीये “यपुण्डरीकं पुरमध्यसंस्थम्। तत्रापि दह्रं गगनं विशोकस्तस्मिन् यदन्तस्तदुपासितव्यम्”, “धनुर्गहीत्वौपनिषदं महास्त्रं शरं ह्युपासानिशितं सन्दधीत, तद्भावगतेन चेतसा”, “प्रणवो धनुःशरोह्यात्मा....शरवत्तन्मयो भवेत्” “आत्मानं अरणिं कृत्वा....देवं पश्येत् निगूढवत्” “अध्यात्मयोगाधिगमेन.....हर्षशोकौ जहाति” इत्यन्यत्रापि परः सहस्रस्थानेषु नारायणीयमुण्डककठशाण्डिल्यश्वेताश्वतरप्रभृतिषु वर्णितः। तत्सर्वं सम्यगनुसंधायोपास्तिः कर्तव्या। अहंग्नहो नाम अहमित्याकारकं ज्ञानम्। तच्च न केवलं, अकारहकारानुस्वारवर्णपरम्परारूपः परन्तु शब्दस्य “अर्थाव्यभिचारित्वादि”त्यौत्पत्तिकसूत्रादहंशब्दस्य चार्थः कश्चन लोकिकातीतः सर्वान्तर्यामिपरमात्मविशिष्टो जीव एव भवितुमर्हति। परमात्मनोऽपि वाचकोऽहं शब्द एव जीवात्मनश्च एक एवाहंशब्दः। तादृगन्तर्यामिविशिष्टजीवात्मा इत्येवं बोद्धव्यम्। ईदृगनुसंधानं न सर्वसुलभमिति “नाहं प्रकाशः सर्वस्य योगमायासमावृतः” इति भगवद्गीतायां धनञ्जयसारथिना अर्जुनायोपदिष्टं विस्मृत्य केचन अहंपदार्थो नात्मबोधकः, अपि त्वहंकारपरिणामरूपबोधक इति वदन्ति। तत्तु पदवाक्यप्रमाणविरुद्धमिति¹ शब्दतत्त्वविद आहुः। तेषु च वेदशब्दार्थविदो न बहुमन्यन्ते। ईदृगहंग्रहोपासनमेव सर्वविधसमाधिनिर्वर्तकं मुमुक्षूणां च भवति। योगभाष्यकारेण श्रद्धा चेतसःसंप्रसाद इत्यादिविवरणं प्रथमप्रविविक्षूणां मोदावहं भवेन्न त्वहंग्रहोपासकानाम्। सर्वत्रोपास्योपासनपदेविमलध्यानबोधके, अपि तु जैवज्ञानकबलितप्रत्ययात्मकमेव। ये हि अहंपदस्याहंकाररूपचित्तपरिणामात्मकमर्थं वदन्ति, ते प्रष्टव्याः प्रकृतेर्द्वितीयपरिणामाहंकारस्य चेतनत्वमाहोस्वित् नेति। चेतनत्वं तैरेव तस्य नास्तीति निराकृतमिति नास्त्यत्र विवरणस्यावकाशः। अचेतनत्वेऽपि विचित्रां शक्तिं प्रकृतेरभ्युपगच्छाम इत्याग्रहः (चेत्) पुनरपि ते प्रष्टव्याः ज्ञानविहीनस्य यस्य कस्यापि वस्तुन इच्छादयः कृत्यादयश्च बिम्बप्रतिबिम्बादयश्च किं क्वचित् त्वया दृष्टचराः ? एवं यदि, तर्हि पुरुषाङ्गीकारो भवदीयसिद्धान्ते निष्फल एव। तस्मादहं पदार्थ एको ज्ञानविशिष्टोऽमलोऽणुर्ज्ञानस्वरूपश्चानन्दी जीव² इति भवति। अन्तर्यामिरूपोऽहंपदार्थः सकलकल्याणगुणपरिपूर्णः सर्वनियन्ता आनन्दी आनन्दप्रदश्चाश्रितरक्षकश्चेति विशेष उन्नेयः। द्वावप्यहंपदार्थौ ज्ञानाकाथौ ज्ञानविशिष्टौ निर्मलौ सर्वाधारौ³ इति सर्वोपनिषद्भ्यो विशिष्य मुण्डके प्रणवार्थविवरणाच्च स्पष्टमवगम्यते। ईदृगहंग्रहोपास्तिफलीभूतसमाधिरभ्यासिप्रार्थनानुगुणकालपर्यन्ता भवति। अथ च ध्यात्रिष्टफलप्रदश्चेत्यत्र वाल्मीकि4पराशरवसिष्ठनिर्मितपुराणानि प्रमाणानि। समाधिना सुप्रसन्नो भक्तपराधीनो भगवान् ध्येयरूपीष्टानि फलानि दत्त्वा सर्वाभ्य आपद्भ्यः पालयति5। अत्र प्रमाणानि रामायणप्रभृतिग्रन्थाः। इदमखिलं कुरकाधिपोपदिष्टे श्रीमन्नाथमुनिप्रणीतयोगरहस्यसारे6 यामुनमुनिप्रणीतसिद्धित्रयान्तर्गतेश्वरसिद्धौ च निगदितम्। तत्रैव विदांकुर्वन्तु विद्वांसः ।
+यदा जीवात्मा स्वधर्मभूतज्ञानेन सहात्यन्तिकरजस्तमोविहीनशुद्धध्यानात्मना परिणतमनसा साकं ध्येयस्वरूपमनुभवन्नास्ते तदा सा स्थितिः समाधिरित्यभिधीयते।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-In the first pāda of the Yoga-sūtra proclaimed by the sage Patañjali, four causes of the samādhi that is the fruit of yoga are concealed in the sūtras. For those desiring samādhi, one of these four is to be practiced. That (it is) by option (vikalpa) — by the statement of the word "vā" in the īśvara-praṇidhāna sūtra, the fourth cause — is made clear by the authors of the Bhāṣya, sub-commentary, and gloss. By "upamāyāṃ vikalpe vā" in the Nānārtha-avyaya-varga of the third book of the Nāma-liṅga-anuśāsana, the sense of option of the word "vā" is taught by Amarasiṃha. Hence they explained that the four causes of samādhi are optional (vikalpita). There the Nāthamunis, the authors of the Yogarahasya, state the actual state of affairs. It is truly said that the word "vā" makes known the sense of option. But (say the Yogavallī authors), forgetting the maxim "everything is subject to exception" (sarvaṃ sāpavādam), one should not make such a commentary — this the students of the yoga-science should determine. To wit: that very Amarasiṃha, by "syur evaṃ tu punar vai vety avadhāraṇa-vācakāḥ" in the Avyaya-varga of the third book of the Nāma-liṅga-anuśāsana, taught the sense of emphatic restriction (avadhāraṇa) of the word "vā." By the force of that, among the four means that are causes of samādhi, the one of the form of īśvara-praṇidhāna alone is the chief means — thus it is set forth in the Yogarahasya-vāda section; because that very means is easy for all in the accomplishment of samādhi. For this very reason, in the Yogavalli the Samādhi-pāda is divided into two — the prior and the latter. The means-of-samādhi stated in the first part are difficult in this age, indeed thoroughly impossible; there, the yoga-means in the form of the discriminative knowledge (khyāti) of prakṛti and puruṣa, together with utter detachment, was stated as fit for the practice only of people of the Kṛta-yuga. And by that, from the first sūtra of the yogānuśāsana up to the mṛdu-madhya sūtra at the end is the first part; from the īśvara-praṇidhāna sūtra up to the whole of the second pāda is the second part — thus it becomes clear. But in fact, up to the end of the whole first pāda is (already) the second part. Let us follow the topic. When the explanation of the sūtra's meaning is made on the basis of the Nāma-liṅga-anuśāsana stated in the Avyaya-varga, it becomes clear that, by the means in the form of īśvara-praṇidhāna, samādhi and the state of being in samādhi are easy for all. The essence of the Yogarahasya's discourse (vāda), then. Just as, among the Vedic varṇāśrama-dharmas, the most excellent — accomplishable only by a kṣatriya, viz. the aśvamedha, gomedha, and the like — being impossible to perform in the Kali-yuga, is not, even in its non-performance, a source of fault; and just as, among the varṇāśrama-dharmas, the practice of the supremely excellent fourth-āśrama dharma, though easier in the other ages, is difficult in the Kali-yuga — so, following the authority "agnyādheyaṃ gavālambhaṃ ... kalau pañca vivarjayet" (in the Kali-yuga one should abandon these five: the establishing of the sacred fire, the killing of a cow...), it is determined that in the abandonment of the practice of that (dharma) too there is no fault in the form of transgression of the Veda
+In the first pāda of the Yoga-sūtra proclaimed by the sage Patañjali, four causes of the samādhi that is the fruit of yoga are concealed in the sūtras.
 </details>
 
 <details><summary>मूलम्</summary>
 
-यदा जीवात्मा स्वधर्मभूतज्ञानेन सहात्यन्तिकरजस्तमोविहीनशुद्धध्यानात्मना परिणतमनसा साकं ध्येयस्वरूपमनुभवन्नास्ते तदा सा स्थितिः समाधिरित्यभिधीयते। ईदृशसमाधिश्च अहंग्रहोपासनबलादेव लभ्यते। सूत्रोक्तपञ्चपरिकराः श्रद्धावीर्यादयः साक्षादहंग्रहोपासनोपकारा एव। एका एव अहंग्रहोपास्तिः समाधिं साक्षात् निर्वर्तयति। अहंग्रहोपासनप्रकारश्च प्रतर्दनविद्यायामिन्द्रोक्ते “मामुपास्स्व” नारायणीये “यपुण्डरीकं पुरमध्यसंस्थम्। तत्रापि दह्रं गगनं विशोकस्तस्मिन् यदन्तस्तदुपासितव्यम्”, “धनुर्गहीत्वौपनिषदं महास्त्रं शरं ह्युपासानिशितं सन्दधीत, तद्भावगतेन चेतसा”, “प्रणवो धनुःशरोह्यात्मा....शरवत्तन्मयो भवेत्” “आत्मानं अरणिं कृत्वा....देवं पश्येत् निगूढवत्” “अध्यात्मयोगाधिगमेन.....हर्षशोकौ जहाति” इत्यन्यत्रापि परः सहस्रस्थानेषु नारायणीयमुण्डककठशाण्डिल्यश्वेताश्वतरप्रभृतिषु वर्णितः। तत्सर्वं सम्यगनुसंधायोपास्तिः कर्तव्या। अहंग्नहो नाम अहमित्याकारकं ज्ञानम्। तच्च न केवलं, अकारहकारानुस्वारवर्णपरम्परारूपः परन्तु शब्दस्य “अर्थाव्यभिचारित्वादि”त्यौत्पत्तिकसूत्रादहंशब्दस्य चार्थः कश्चन लोकिकातीतः सर्वान्तर्यामिपरमात्मविशिष्टो जीव एव भवितुमर्हति। परमात्मनोऽपि वाचकोऽहं शब्द एव जीवात्मनश्च एक एवाहंशब्दः। तादृगन्तर्यामिविशिष्टजीवात्मा इत्येवं बोद्धव्यम्। ईदृगनुसंधानं न सर्वसुलभमिति “नाहं प्रकाशः सर्वस्य योगमायासमावृतः” इति भगवद्गीतायां धनञ्जयसारथिना अर्जुनायोपदिष्टं विस्मृत्य केचन अहंपदार्थो नात्मबोधकः, अपि त्वहंकारपरिणामरूपबोधक इति वदन्ति। तत्तु पदवाक्यप्रमाणविरुद्धमिति¹ शब्दतत्त्वविद आहुः। तेषु च वेदशब्दार्थविदो न बहुमन्यन्ते। ईदृगहंग्रहोपासनमेव सर्वविधसमाधिनिर्वर्तकं मुमुक्षूणां च भवति। योगभाष्यकारेण श्रद्धा चेतसःसंप्रसाद इत्यादिविवरणं प्रथमप्रविविक्षूणां मोदावहं भवेन्न त्वहंग्रहोपासकानाम्। सर्वत्रोपास्योपासनपदेविमलध्यानबोधके, अपि तु जैवज्ञानकबलितप्रत्ययात्मकमेव। ये हि अहंपदस्याहंकाररूपचित्तपरिणामात्मकमर्थं वदन्ति, ते प्रष्टव्याः प्रकृतेर्द्वितीयपरिणामाहंकारस्य चेतनत्वमाहोस्वित् नेति। चेतनत्वं तैरेव तस्य नास्तीति निराकृतमिति नास्त्यत्र विवरणस्यावकाशः। अचेतनत्वेऽपि विचित्रां शक्तिं प्रकृतेरभ्युपगच्छाम इत्याग्रहः (चेत्) पुनरपि ते प्रष्टव्याः ज्ञानविहीनस्य यस्य कस्यापि वस्तुन इच्छादयः कृत्यादयश्च बिम्बप्रतिबिम्बादयश्च किं क्वचित् त्वया दृष्टचराः ? एवं यदि, तर्हि पुरुषाङ्गीकारो भवदीयसिद्धान्ते निष्फल एव। तस्मादहं पदार्थ एको ज्ञानविशिष्टोऽमलोऽणुर्ज्ञानस्वरूपश्चानन्दी जीव² इति भवति। अन्तर्यामिरूपोऽहंपदार्थः सकलकल्याणगुणपरिपूर्णः सर्वनियन्ता आनन्दी आनन्दप्रदश्चाश्रितरक्षकश्चेति विशेष उन्नेयः। द्वावप्यहंपदार्थौ ज्ञानाकाथौ ज्ञानविशिष्टौ निर्मलौ सर्वाधारौ³ इति सर्वोपनिषद्भ्यो विशिष्य मुण्डके प्रणवार्थविवरणाच्च स्पष्टमवगम्यते। ईदृगहंग्रहोपास्तिफलीभूतसमाधिरभ्यासिप्रार्थनानुगुणकालपर्यन्ता भवति। अथ च ध्यात्रिष्टफलप्रदश्चेत्यत्र वाल्मीकि4पराशरवसिष्ठनिर्मितपुराणानि प्रमाणानि। समाधिना सुप्रसन्नो भक्तपराधीनो भगवान् ध्येयरूपीष्टानि फलानि दत्त्वा सर्वाभ्य आपद्भ्यः पालयति5। अत्र प्रमाणानि रामायणप्रभृतिग्रन्थाः। इदमखिलं कुरकाधिपोपदिष्टे श्रीमन्नाथमुनिप्रणीतयोगरहस्यसारे6 यामुनमुनिप्रणीतसिद्धित्रयान्तर्गतेश्वरसिद्धौ च निगदितम्। तत्रैव विदांकुर्वन्तु विद्वांसः ।
+यदा जीवात्मा स्वधर्मभूतज्ञानेन सहात्यन्तिकरजस्तमोविहीनशुद्धध्यानात्मना परिणतमनसा साकं ध्येयस्वरूपमनुभवन्नास्ते तदा सा स्थितिः समाधिरित्यभिधीयते।
 </details>
 
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-समाधिर्नाम जीवात्मपरमात्मसंबन्ध इत्येतावता प्रबन्धेन निश्चितं भवति। तर्हि “तदा द्रष्टु”रिति सूत्रे समाधिफलस्य दृष्टुः स्वरूपावस्थितेर्बाधिनात् जीवात्मपरमात्मसंबन्धरूपसमाधेरज्ञानात् तत्रोक्तनिरोधसमाधिफलीभूतद्रष्टृस्वरूपस्थितिमात्रस्योक्तेर्विरोध इति केषांचित् शङ्का उपासनाज्ञानमूला अहंग्रहोपासनेति ज्ञेयम्। संबद्धवस्तुष्वेकविज्ञाने सति यावत्संबन्धिविज्ञानं भविष्यतीति कारणविज्ञानन्यायात् सिद्धम्। तथा च द्रष्टुःस्वरूपसूत्रे च संबन्धः शरीरशरीरिभावरूपः, शिष्याचार्यभावरूपो वा पितृपुत्रभावरूपो वा शेषशेषिभावरूपो वा यो वा कोवा भवतु। परन्तु तत्सूत्रघटितद्रष्टृपदं परमात्मविशिष्टजीवपरमेव। उक्तं हि नवनीतनाट्याचार्येण “मत्तः परतरं नान्यत् किञ्चिदस्तीति धनञ्जय ……….” “न तदस्ति विना यत्स्यात् मया भूतं चराचरं” मित्यर्जुनोपदेशसमये भगवद्गीतायामिति योगवल्ली स्मारयति ।
+ईदृशसमाधिश्च अहंग्रहोपासनबलादेव लभ्यते।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-— so too, because the detachment named "mastery" (vaśīkāra), which is a means to (or an auxiliary of) the nirodha-samādhi set forth as the subject of the first pāda within the four-pāda Yoga-sūtra composed by the Lord Patañjali, is unaccomplishable in the Kali-yuga, and because, by the power of the age-dharma, the measure of people's lifespan is small, the practice of the means-of-samādhi requires length of time. This the sūtra-author himself indicates in the sūtra of the first part of the first pāda, "dīrgha-kāla-nairantarya..."; and following that authority — because the practice of the means-of-samādhi, accomplishable only over a very long time, is not easy, and because the īśvara-praṇidhāna, in the form of devotion (bhakti) and self-surrender (prapatti) stated in the second part of the first pāda, is extremely easy
+For those desiring samādhi, one of these four is to be practiced. That (it is) by option (vikalpa)
 </details>
 
 <details><summary>मूलम्</summary>
 
-समाधिर्नाम जीवात्मपरमात्मसंबन्ध इत्येतावता प्रबन्धेन निश्चितं भवति। तर्हि “तदा द्रष्टु”रिति सूत्रे समाधिफलस्य दृष्टुः स्वरूपावस्थितेर्बाधिनात् जीवात्मपरमात्मसंबन्धरूपसमाधेरज्ञानात् तत्रोक्तनिरोधसमाधिफलीभूतद्रष्टृस्वरूपस्थितिमात्रस्योक्तेर्विरोध इति केषांचित् शङ्का उपासनाज्ञानमूला अहंग्रहोपासनेति ज्ञेयम्। संबद्धवस्तुष्वेकविज्ञाने सति यावत्संबन्धिविज्ञानं भविष्यतीति कारणविज्ञानन्यायात् सिद्धम्। तथा च द्रष्टुःस्वरूपसूत्रे च संबन्धः शरीरशरीरिभावरूपः, शिष्याचार्यभावरूपो वा पितृपुत्रभावरूपो वा शेषशेषिभावरूपो वा यो वा कोवा भवतु। परन्तु तत्सूत्रघटितद्रष्टृपदं परमात्मविशिष्टजीवपरमेव। उक्तं हि नवनीतनाट्याचार्येण “मत्तः परतरं नान्यत् किञ्चिदस्तीति धनञ्जय ……….” “न तदस्ति विना यत्स्यात् मया भूतं चराचरं” मित्यर्जुनोपदेशसमये भगवद्गीतायामिति योगवल्ली स्मारयति ।
+ईदृशसमाधिश्च अहंग्रहोपासनबलादेव लभ्यते।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+सूत्रोक्तपञ्चपरिकराः श्रद्धावीर्यादयः साक्षादहंग्रहोपासनोपकारा एव।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+— by the statement of the word "vā" in the īśvara-praṇidhāna sūtra, the fourth cause
+</details>
+
+<details><summary>मूलम्</summary>
+
+सूत्रोक्तपञ्चपरिकराः श्रद्धावीर्यादयः साक्षादहंग्रहोपासनोपकारा एव।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+एका एव अहंग्रहोपास्तिः समाधिं साक्षात् निर्वर्तयति।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+— is made clear by the authors of the Bhāṣya, sub-commentary, and gloss.
+</details>
+
+<details><summary>मूलम्</summary>
+
+एका एव अहंग्रहोपास्तिः समाधिं साक्षात् निर्वर्तयति।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अहंग्रहोपासनप्रकारश्च प्रतर्दनविद्यायामिन्द्रोक्ते “मामुपास्स्व” नारायणीये “यपुण्डरीकं पुरमध्यसंस्थम्। तत्रापि दह्रं गगनं विशोकस्तस्मिन् यदन्तस्तदुपासितव्यम्”, “धनुर्गहीत्वौपनिषदं महास्त्रं शरं ह्युपासानिशितं सन्दधीत, तद्भावगतेन चेतसा”, “प्रणवो धनुःशरोह्यात्मा....शरवत्तन्मयो भवेत्” “आत्मानं अरणिं कृत्वा....देवं पश्येत् निगूढवत्” “अध्यात्मयोगाधिगमेन.....हर्षशोकौ जहाति” इत्यन्यत्रापि परः सहस्रस्थानेषु नारायणीयमुण्डककठशाण्डिल्यश्वेताश्वतरप्रभृतिषु वर्णितः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+By "upamāyāṃ vikalpe vā" in the Nānārtha-avyaya-varga of the third book of the Nāma-liṅga-anuśāsana, the sense of option of the word "vā" is taught by Amarasiṃha. Hence they explained that the four causes of samādhi are optional (vikalpita).
+</details>
+
+<details><summary>मूलम्</summary>
+
+अहंग्रहोपासनप्रकारश्च प्रतर्दनविद्यायामिन्द्रोक्ते “मामुपास्स्व” नारायणीये “यपुण्डरीकं पुरमध्यसंस्थम्। तत्रापि दह्रं गगनं विशोकस्तस्मिन् यदन्तस्तदुपासितव्यम्”, “धनुर्गहीत्वौपनिषदं महास्त्रं शरं ह्युपासानिशितं सन्दधीत, तद्भावगतेन चेतसा”, “प्रणवो धनुःशरोह्यात्मा....शरवत्तन्मयो भवेत्” “आत्मानं अरणिं कृत्वा....देवं पश्येत् निगूढवत्” “अध्यात्मयोगाधिगमेन.....हर्षशोकौ जहाति” इत्यन्यत्रापि परः सहस्रस्थानेषु नारायणीयमुण्डककठशाण्डिल्यश्वेताश्वतरप्रभृतिषु वर्णितः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तत्सर्वं सम्यगनुसंधायोपास्तिः कर्तव्या।  
+अहंग्नहो नाम अहमित्याकारकं ज्ञानम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+There the Nāthamunis, the authors of the Yogarahasya, state the actual state of affairs. It is truly said that the word "vā" makes known the sense of option.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तत्सर्वं सम्यगनुसंधायोपास्तिः कर्तव्या।  
+अहंग्नहो नाम अहमित्याकारकं ज्ञानम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तच्च न केवलं, अकारहकारानुस्वारवर्णपरम्परारूपः परन्तु शब्दस्य “अर्थाव्यभिचारित्वादि”त्यौत्पत्तिकसूत्रादहंशब्दस्य चार्थः कश्चन लोकिकातीतः सर्वान्तर्यामिपरमात्मविशिष्टो जीव एव भवितुमर्हति।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+But (say the Yogavallī authors), forgetting the maxim "everything is subject to exception" (sarvaṃ sāpavādam), one should not make such a commentary
+</details>
+
+<details><summary>मूलम्</summary>
+
+तच्च न केवलं, अकारहकारानुस्वारवर्णपरम्परारूपः परन्तु शब्दस्य “अर्थाव्यभिचारित्वादि”त्यौत्पत्तिकसूत्रादहंशब्दस्य चार्थः कश्चन लोकिकातीतः सर्वान्तर्यामिपरमात्मविशिष्टो जीव एव भवितुमर्हति।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+परमात्मनोऽपि वाचकोऽहं शब्द एव जीवात्मनश्च एक एवाहंशब्दः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+— this the students of the yoga-science should determine. To wit: that very Amarasiṃha, by
+</details>
+
+<details><summary>मूलम्</summary>
+
+परमात्मनोऽपि वाचकोऽहं शब्द एव जीवात्मनश्च एक एवाहंशब्दः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तादृगन्तर्यामिविशिष्टजीवात्मा इत्येवं बोद्धव्यम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+"syur evaṃ tu punar vai vety avadhāraṇa-vācakāḥ" in the Avyaya-varga of the third book of the Nāma-liṅga-anuśāsana,
+</details>
+
+<details><summary>मूलम्</summary>
+
+तादृगन्तर्यामिविशिष्टजीवात्मा इत्येवं बोद्धव्यम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+ईदृगनुसंधानं न सर्वसुलभमिति “नाहं प्रकाशः सर्वस्य योगमायासमावृतः” इति भगवद्गीतायां धनञ्जयसारथिना अर्जुनायोपदिष्टं विस्मृत्य केचन अहंपदार्थो नात्मबोधकः, अपि त्वहंकारपरिणामरूपबोधक इति वदन्ति।  
+तत्तु पदवाक्यप्रमाणविरुद्धमिति¹ शब्दतत्त्वविद आहुः।  
+तेषु च वेदशब्दार्थविदो न बहुमन्यन्ते।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+taught the sense of emphatic restriction (avadhāraṇa) of the word "vā." By the force of that, among the four means that are causes of samādhi, the one of the form of īśvara-praṇidhāna alone is the chief means — thus it is set forth in the Yogarahasya-vāda section;
+</details>
+
+<details><summary>मूलम्</summary>
+
+ईदृगनुसंधानं न सर्वसुलभमिति “नाहं प्रकाशः सर्वस्य योगमायासमावृतः” इति भगवद्गीतायां धनञ्जयसारथिना अर्जुनायोपदिष्टं विस्मृत्य केचन अहंपदार्थो नात्मबोधकः, अपि त्वहंकारपरिणामरूपबोधक इति वदन्ति।  
+तत्तु पदवाक्यप्रमाणविरुद्धमिति¹ शब्दतत्त्वविद आहुः।  
+तेषु च वेदशब्दार्थविदो न बहुमन्यन्ते।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+ईदृगहंग्रहोपासनमेव सर्वविधसमाधिनिर्वर्तकं मुमुक्षूणां च भवति।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+because that very means is easy for all in the accomplishment of samādhi.
+</details>
+
+<details><summary>मूलम्</summary>
+
+ईदृगहंग्रहोपासनमेव सर्वविधसमाधिनिर्वर्तकं मुमुक्षूणां च भवति।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+योगभाष्यकारेण श्रद्धा चेतसःसंप्रसाद इत्यादिविवरणं प्रथमप्रविविक्षूणां मोदावहं भवेन्न त्वहंग्रहोपासकानाम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+For this very reason, in the Yogavalli the Samādhi-pāda is divided into two
+</details>
+
+<details><summary>मूलम्</summary>
+
+योगभाष्यकारेण श्रद्धा चेतसःसंप्रसाद इत्यादिविवरणं प्रथमप्रविविक्षूणां मोदावहं भवेन्न त्वहंग्रहोपासकानाम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+सर्वत्रोपास्योपासनपदेविमलध्यानबोधके, अपि तु जैवज्ञानकबलितप्रत्ययात्मकमेव।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+— the prior and the latter. The means-of-samādhi stated in the first part are difficult in this age, indeed thoroughly impossible;
+</details>
+
+<details><summary>मूलम्</summary>
+
+सर्वत्रोपास्योपासनपदेविमलध्यानबोधके, अपि तु जैवज्ञानकबलितप्रत्ययात्मकमेव।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+ये हि अहंपदस्याहंकाररूपचित्तपरिणामात्मकमर्थं वदन्ति, ते प्रष्टव्याः प्रकृतेर्द्वितीयपरिणामाहंकारस्य चेतनत्वमाहोस्वित् नेति।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+there, the yoga-means in the form of the discriminative knowledge (khyāti) of prakṛti and puruṣa,
+</details>
+
+<details><summary>मूलम्</summary>
+
+ये हि अहंपदस्याहंकाररूपचित्तपरिणामात्मकमर्थं वदन्ति, ते प्रष्टव्याः प्रकृतेर्द्वितीयपरिणामाहंकारस्य चेतनत्वमाहोस्वित् नेति।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+चेतनत्वं तैरेव तस्य नास्तीति निराकृतमिति नास्त्यत्र विवरणस्यावकाशः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+together with utter detachment, was stated as fit for the practice only of people of the Kṛta-yuga.
+</details>
+
+<details><summary>मूलम्</summary>
+
+चेतनत्वं तैरेव तस्य नास्तीति निराकृतमिति नास्त्यत्र विवरणस्यावकाशः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अचेतनत्वेऽपि विचित्रां शक्तिं प्रकृतेरभ्युपगच्छाम इत्याग्रहः (चेत्) पुनरपि ते प्रष्टव्याः ज्ञानविहीनस्य यस्य कस्यापि वस्तुन इच्छादयः कृत्यादयश्च बिम्बप्रतिबिम्बादयश्च किं क्वचित् त्वया दृष्टचराः ?
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+And by that, from the first sūtra of the yogānuśāsana up to the mṛdu-madhya sūtra at the end is the first part;
+</details>
+
+<details><summary>मूलम्</summary>
+
+अचेतनत्वेऽपि विचित्रां शक्तिं प्रकृतेरभ्युपगच्छाम इत्याग्रहः (चेत्) पुनरपि ते प्रष्टव्याः ज्ञानविहीनस्य यस्य कस्यापि वस्तुन इच्छादयः कृत्यादयश्च बिम्बप्रतिबिम्बादयश्च किं क्वचित् त्वया दृष्टचराः ?
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+एवं यदि, तर्हि पुरुषाङ्गीकारो भवदीयसिद्धान्ते निष्फल एव।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+from the īśvara-praṇidhāna sūtra up to the whole of the second pāda is the second part
+</details>
+
+<details><summary>मूलम्</summary>
+
+एवं यदि, तर्हि पुरुषाङ्गीकारो भवदीयसिद्धान्ते निष्फल एव।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तस्मादहं पदार्थ एको ज्ञानविशिष्टोऽमलोऽणुर्ज्ञानस्वरूपश्चानन्दी जीव² इति भवति।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+— thus it becomes clear. But in fact, up to the end of the whole first pāda is (already) the second part.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तस्मादहं पदार्थ एको ज्ञानविशिष्टोऽमलोऽणुर्ज्ञानस्वरूपश्चानन्दी जीव² इति भवति।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अन्तर्यामिरूपोऽहंपदार्थः सकलकल्याणगुणपरिपूर्णः सर्वनियन्ता आनन्दी आनन्दप्रदश्चाश्रितरक्षकश्चेति विशेष उन्नेयः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Let us follow the topic.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अन्तर्यामिरूपोऽहंपदार्थः सकलकल्याणगुणपरिपूर्णः सर्वनियन्ता आनन्दी आनन्दप्रदश्चाश्रितरक्षकश्चेति विशेष उन्नेयः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+द्वावप्यहंपदार्थौ ज्ञानाकाथौ ज्ञानविशिष्टौ निर्मलौ सर्वाधारौ³ इति सर्वोपनिषद्भ्यो विशिष्य मुण्डके प्रणवार्थविवरणाच्च स्पष्टमवगम्यते।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+When the explanation of the sūtra's meaning is made on the basis of the Nāma-liṅga-anuśāsana stated in the Avyaya-varga, it becomes clear that, by the means in the form of īśvara-praṇidhāna,
+</details>
+
+<details><summary>मूलम्</summary>
+
+द्वावप्यहंपदार्थौ ज्ञानाकाथौ ज्ञानविशिष्टौ निर्मलौ सर्वाधारौ³ इति सर्वोपनिषद्भ्यो विशिष्य मुण्डके प्रणवार्थविवरणाच्च स्पष्टमवगम्यते।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+ईदृगहंग्रहोपास्तिफलीभूतसमाधिरभ्यासिप्रार्थनानुगुणकालपर्यन्ता भवति।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+samādhi and the state of being in samādhi are easy for all. The essence of the Yogarahasya's discourse (vāda), then. Just as, among the Vedic varṇāśrama-dharmas, the most excellent
+</details>
+
+<details><summary>मूलम्</summary>
+
+ईदृगहंग्रहोपास्तिफलीभूतसमाधिरभ्यासिप्रार्थनानुगुणकालपर्यन्ता भवति।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अथ च ध्यात्रिष्टफलप्रदश्चेत्यत्र वाल्मीकि4पराशरवसिष्ठनिर्मितपुराणानि प्रमाणानि।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+— accomplishable only by a kṣatriya, viz. the aśvamedha, gomedha, and the like — being impossible to perform in the Kali-yuga, is not, even in its non-performance, a source of fault;
+</details>
+
+<details><summary>मूलम्</summary>
+
+अथ च ध्यात्रिष्टफलप्रदश्चेत्यत्र वाल्मीकि4पराशरवसिष्ठनिर्मितपुराणानि प्रमाणानि।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+समाधिना सुप्रसन्नो भक्तपराधीनो भगवान् ध्येयरूपीष्टानि फलानि दत्त्वा सर्वाभ्य आपद्भ्यः पालयति5।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+and just as, among the varṇāśrama-dharmas, the practice of the supremely excellent fourth-āśrama dharma, though easier in the other ages, is difficult in the Kali-yuga — so, following the authority "agnyādheyaṃ gavālambhaṃ ...
+</details>
+
+<details><summary>मूलम्</summary>
+
+समाधिना सुप्रसन्नो भक्तपराधीनो भगवान् ध्येयरूपीष्टानि फलानि दत्त्वा सर्वाभ्य आपद्भ्यः पालयति5।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अत्र प्रमाणानि रामायणप्रभृतिग्रन्थाः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+kalau pañca vivarjayet" (in the Kali-yuga one should abandon these five:
+</details>
+
+<details><summary>मूलम्</summary>
+
+अत्र प्रमाणानि रामायणप्रभृतिग्रन्थाः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+इदमखिलं कुरकाधिपोपदिष्टे श्रीमन्नाथमुनिप्रणीतयोगरहस्यसारे6 यामुनमुनिप्रणीतसिद्धित्रयान्तर्गतेश्वरसिद्धौ च निगदितम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+the establishing of the sacred fire, the killing of a cow...), it is determined that in the abandonment of the practice of that
+</details>
+
+<details><summary>मूलम्</summary>
+
+इदमखिलं कुरकाधिपोपदिष्टे श्रीमन्नाथमुनिप्रणीतयोगरहस्यसारे6 यामुनमुनिप्रणीतसिद्धित्रयान्तर्गतेश्वरसिद्धौ च निगदितम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तत्रैव विदांकुर्वन्तु विद्वांसः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+(dharma) too there is no fault in the form of transgression of the Veda
+</details>
+
+<details><summary>मूलम्</summary>
+
+तत्रैव विदांकुर्वन्तु विद्वांसः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+समाधिर्नाम जीवात्मपरमात्मसंबन्ध इत्येतावता प्रबन्धेन निश्चितं भवति।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+— so too, because the detachment named
+</details>
+
+<details><summary>मूलम्</summary>
+
+समाधिर्नाम जीवात्मपरमात्मसंबन्ध इत्येतावता प्रबन्धेन निश्चितं भवति।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तर्हि “तदा द्रष्टु”रिति सूत्रे समाधिफलस्य दृष्टुः स्वरूपावस्थितेर्बाधिनात् जीवात्मपरमात्मसंबन्धरूपसमाधेरज्ञानात् तत्रोक्तनिरोधसमाधिफलीभूतद्रष्टृस्वरूपस्थितिमात्रस्योक्तेर्विरोध इति केषांचित् शङ्का उपासनाज्ञानमूला अहंग्रहोपासनेति ज्ञेयम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+"mastery" (vaśīkāra), which is a means to (or an auxiliary of) the nirodha-samādhi set forth as the subject of the first pāda within the four-pāda Yoga-sūtra composed by the Lord Patañjali,
+</details>
+
+<details><summary>मूलम्</summary>
+
+तर्हि “तदा द्रष्टु”रिति सूत्रे समाधिफलस्य दृष्टुः स्वरूपावस्थितेर्बाधिनात् जीवात्मपरमात्मसंबन्धरूपसमाधेरज्ञानात् तत्रोक्तनिरोधसमाधिफलीभूतद्रष्टृस्वरूपस्थितिमात्रस्योक्तेर्विरोध इति केषांचित् शङ्का उपासनाज्ञानमूला अहंग्रहोपासनेति ज्ञेयम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+संबद्धवस्तुष्वेकविज्ञाने सति यावत्संबन्धिविज्ञानं भविष्यतीति कारणविज्ञानन्यायात् सिद्धम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+is unaccomplishable in the Kali-yuga, and because, by the power of the age-dharma, the measure of people's lifespan is small, the practice of the means-of-samādhi requires length of time.
+</details>
+
+<details><summary>मूलम्</summary>
+
+संबद्धवस्तुष्वेकविज्ञाने सति यावत्संबन्धिविज्ञानं भविष्यतीति कारणविज्ञानन्यायात् सिद्धम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तथा च द्रष्टुःस्वरूपसूत्रे च संबन्धः शरीरशरीरिभावरूपः, शिष्याचार्यभावरूपो वा पितृपुत्रभावरूपो वा शेषशेषिभावरूपो वा यो वा कोवा भवतु।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+This the sūtra-author himself indicates in the sūtra of the first part of the first pāda, "dīrgha-kāla-nairantarya..."; and following that authority
+</details>
+
+<details><summary>मूलम्</summary>
+
+तथा च द्रष्टुःस्वरूपसूत्रे च संबन्धः शरीरशरीरिभावरूपः, शिष्याचार्यभावरूपो वा पितृपुत्रभावरूपो वा शेषशेषिभावरूपो वा यो वा कोवा भवतु।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+परन्तु तत्सूत्रघटितद्रष्टृपदं परमात्मविशिष्टजीवपरमेव।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+— because the practice of the means-of-samādhi, accomplishable only over a very long time, is not easy,
+</details>
+
+<details><summary>मूलम्</summary>
+
+परन्तु तत्सूत्रघटितद्रष्टृपदं परमात्मविशिष्टजीवपरमेव।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+उक्तं हि नवनीतनाट्याचार्येण “मत्तः परतरं नान्यत् किञ्चिदस्तीति धनञ्जय ……….” “न तदस्ति विना यत्स्यात् मया भूतं चराचरं” मित्यर्जुनोपदेशसमये भगवद्गीतायामिति योगवल्ली स्मारयति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+and because the īśvara-praṇidhāna, in the form of devotion (bhakti) and self-surrender (prapatti) stated in the second part of the first pāda, is extremely easy
+</details>
+
+<details><summary>मूलम्</summary>
+
+उक्तं हि नवनीतनाट्याचार्येण “मत्तः परतरं नान्यत् किञ्चिदस्तीति धनञ्जय ……….” “न तदस्ति विना यत्स्यात् मया भूतं चराचरं” मित्यर्जुनोपदेशसमये भगवद्गीतायामिति योगवल्ली स्मारयति ।
 </details>
 
 </details>
@@ -3717,38 +8642,310 @@ And so too the fact that the Goddess (Īśvarī), Mahālakṣmī, is an object o
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तृतीयस्तु कारणं श्रद्धावीर्यसूत्रोक्तमेवास्माभिरङ्गीक्रियत इति सम्मतिर्दत्ता। त्रिविधमपि9 समाधिकारणानुष्ठानं कृतयुगप्रतिपादितवर्णाश्रमधर्मानुष्ठानवत् दुःसाध्यमिति मत्वा लघुतरं शीघ्रफलप्रदं सर्वाश्रमिणामनाश्रमिणां च प्राकृतदुःखत्रयनिवारकं सर्वाश्रमधर्मानुष्ठानसुकरोपायं समाधिमुपदिशतीत्यभिप्रायेणैव “किमेतस्मादेव... कश्चिदन्योऽप्युपायः समाधौ” इति भाष्योक्तिमप्यङ्गकृित्य “चतुर्थं लघुतरमपेक्षितेऽनपेक्षिते वा भोगापवर्गफलप्रदं समाध्यपरनामधेयं प्रणिधानप्रपत्तिभक्तिपदाभिधेयमीश्वरोपासनात्मकं समाध्युपायं विवक्षति भगवान् पतञ्जलिः “ईश्वरप्रणिधानाद्वा” इति सूत्रेणेति भगवन्नाथमुनिराह ॥
+तृतीयस्तु कारणं श्रद्धावीर्यसूत्रोक्तमेवास्माभिरङ्गीक्रियत इति सम्मतिर्दत्ता।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-— this is the summary. kleśa-karma-vipākāśayair aparāmṛṣṭaḥ puruṣa-viśeṣa īśvaraḥ ‖ 24 ‖ "Īśvara is a special puruṣa, untouched by afflictions, actions, fruitions, and their residues." The afflictions (kleśa) — ādhyātmika, ādhidaivika, ādhibhautika — are well known in all the other śāstras. In this śāstra, the afflictions to be stated later are ignorance (avidyā) and the rest. Karmas — Vedic (śāstrīya) and non-Vedic (aśāstrīya) — are to be understood by the force of previous karma. Fruition (vipāka) — a particular state, a particular transformation, is the purport. Residue (āśaya) — the mixing and unification of impressions (saṃskāra) in the mind. Untouched (aparāmṛṣṭa) by these — though present among them, yet, being separate from them, having obtained all desires, and ever of perfect bliss — He has no connection or separation with the fruit of karma. Because, of the perfect Lord, the desire for fruit is by its very nature cast far away, and because there is no relevance of connection or separation of Īśvara (with fruit), in all three times — past, future, present
+— this is the summary. kleśa-karma-vipākāśayair aparāmṛṣṭaḥ puruṣa-viśeṣa īśvaraḥ ‖ 24 ‖ "Īśvara is a special puruṣa, untouched by afflictions, actions, fruitions, and their residues." The afflictions (kleśa)
 </details>
 
 <details><summary>मूलम्</summary>
 
-तृतीयस्तु कारणं श्रद्धावीर्यसूत्रोक्तमेवास्माभिरङ्गीक्रियत इति सम्मतिर्दत्ता। त्रिविधमपि9 समाधिकारणानुष्ठानं कृतयुगप्रतिपादितवर्णाश्रमधर्मानुष्ठानवत् दुःसाध्यमिति मत्वा लघुतरं शीघ्रफलप्रदं सर्वाश्रमिणामनाश्रमिणां च प्राकृतदुःखत्रयनिवारकं सर्वाश्रमधर्मानुष्ठानसुकरोपायं समाधिमुपदिशतीत्यभिप्रायेणैव “किमेतस्मादेव... कश्चिदन्योऽप्युपायः समाधौ” इति भाष्योक्तिमप्यङ्गकृित्य “चतुर्थं लघुतरमपेक्षितेऽनपेक्षिते वा भोगापवर्गफलप्रदं समाध्यपरनामधेयं प्रणिधानप्रपत्तिभक्तिपदाभिधेयमीश्वरोपासनात्मकं समाध्युपायं विवक्षति भगवान् पतञ्जलिः “ईश्वरप्रणिधानाद्वा” इति सूत्रेणेति भगवन्नाथमुनिराह ॥
+तृतीयस्तु कारणं श्रद्धावीर्यसूत्रोक्तमेवास्माभिरङ्गीक्रियत इति सम्मतिर्दत्ता।
 </details>
 
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ईश्वरपदं 'ईश ऐश्वर्ये' इति धातोर्निष्पन्नम्। ईश्वर ऐश्वर्यशाली। ऐश्वर्यं नित्यनिरुपाधिकं स्वसंकल्पायत्तं न तु कर्माधीनम्। कर्म वैदिकं, तान्त्रिकं, वैदिकतान्त्रिकमिति त्रिविधमित्यन्यदेतत्। तादृशैश्वर्यविशिष्टपरमात्मा इत्यर्थः। तेन तस्यान्यानधीनत्वं स्फोरयति। ईश्वरप्रणिधानमित्यत्र ईश्वरपदं ईश्वरमीश्वरीं10 चाभिधत्ते। ईश्वरेण साकमीश्वर्यपि जगद्सृष्ट्यादिकं करोतीत्यभ्युपेयम्। पाञ्चरात्रग्रन्थेष्विदं स्पष्टमुपलभ्यते। प्राचीनवेदान्तिन उभावप्येकेनैव दिव्यदम्पतीतिपदेन व्यवहरन्ति। ईश्वरस्य प्रणिधानं, ईश्वरप्रणिधानम्। प्रकर्षेण नितरां धीयत इति प्रणिधानम्। अर्थादीश्वरपादयोः स्वात्मनोऽनन्यगतिकत्वेन दृढप्रेम्णा चार्पणम्। तच्च त्रिकरणशुद्ध्या कर्तव्यम्। आकारस्तु त्रिविधतापाभिभूतोऽहं तापजन्यदुःखपरम्परां सोढुं न शक्नोमि त्वामृते तादृशदुःखनिवर्तको जगतीतले सर्वस्मिन् नान्योऽस्ति। अकिञ्चनोऽहमशक्तोऽहमितरोपायानुष्ठानेऽनुचितकार्यकरणे शान्ताभिसन्धिश्च। शास्त्रदृष्ट्या लौकिकदृष्ट्या च
+त्रिविधमपि9 समाधिकारणानुष्ठानं कृतयुगप्रतिपादितवर्णाश्रमधर्मानुष्ठानवत् दुःसाध्यमिति मत्वा लघुतरं शीघ्रफलप्रदं सर्वाश्रमिणामनाश्रमिणां च प्राकृतदुःखत्रयनिवारकं सर्वाश्रमधर्मानुष्ठानसुकरोपायं समाधिमुपदिशतीत्यभिप्रायेणैव “किमेतस्मादेव... कश्चिदन्योऽप्युपायः समाधौ” इति भाष्योक्तिमप्यङ्गकृित्य “चतुर्थं लघुतरमपेक्षितेऽनपेक्षिते वा भोगापवर्गफलप्रदं समाध्यपरनामधेयं प्रणिधानप्रपत्तिभक्तिपदाभिधेयमीश्वरोपासनात्मकं समाध्युपायं विवक्षति भगवान् पतञ्जलिः “ईश्वरप्रणिधानाद्वा” इति सूत्रेणेति भगवन्नाथमुनिराह ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-— and at the times of creation, maintenance, and dissolution, the possibility of the touch of all afflictions is cast far away. The meaning is: (He is) devoid of connection with such afflictions. "puruṣa-viśeṣa īśvaraḥ" (Īśvara is a special puruṣa). The word "puruṣa" is a denoter of the self qualified by the eternally-established attribute of consciousness (caitanya); and the selves are many, denoted elsewhere by the word "jīva." In this sūtra the word "puruṣa" is stated as denoting Vāsudeva, in the Parāśara-purāṇa: "bhagavān iti śabdo'yaṃ tathā puruṣa ity api, nirupādhī ca vartate vāsudeve parātmani" (this word 'Bhagavān,' and likewise 'puruṣa,' unconditioned, apply to Vāsudeva, the Supreme Self). And the distinction (viśeṣa) is clearly stated in the commentary on the Puruṣa-sūkta, "sahasra-śīrṣā puruṣaḥ" (the puruṣa with a thousand heads). The word "puruṣa" is used of the individual self too; there it is to be understood as a figurative usage (aupacārika prayoga), like "the boy is a lion" (siṃho māṇavakaḥ). "One who dwells (śete) in the city (puri)" is puruṣa. By the root "śīṅ śayane" (to lie down), "he lies down, sleeps happily, in the city (puri) that is the body made of the five elements" — this is the meaning. Such lying-down is the same for the individual self and the Supreme Self. But there, the Supreme Self, though lying down, lies down in the dahara (heart-ether) as the controller (niyantṛ). "anidraḥ satataṃ rāmaḥ supto'pi ca narottama" (Rāma is ever sleepless, O best of men, even when asleep) — the Śrīmad-Rāmāyaṇa is the authority here. But the other (the jīva), being bound by karma, experiences pleasure and so on
+— ādhyātmika, ādhidaivika, ādhibhautika — are well known in all the other śāstras. In this śāstra, the afflictions to be stated later are ignorance (avidyā) and the rest. Karmas — Vedic (śāstrīya) and non-Vedic (aśāstrīya) — are to be understood by the force of previous karma. Fruition (vipāka) — a particular state, a particular transformation, is the purport. Residue (āśaya) — the mixing and unification of impressions (saṃskāra) in the mind. Untouched (aparāmṛṣṭa) by these — though present among them, yet, being separate from them, having obtained all desires, and ever of perfect bliss — He has no connection or separation with the fruit of karma. Because, of the perfect Lord, the desire for fruit is by its very nature cast far away, and because there is no relevance of connection or separation of Īśvara (with fruit), in all three times — past, future, present
 </details>
 
 <details><summary>मूलम्</summary>
 
-ईश्वरपदं 'ईश ऐश्वर्ये' इति धातोर्निष्पन्नम्। ईश्वर ऐश्वर्यशाली। ऐश्वर्यं नित्यनिरुपाधिकं स्वसंकल्पायत्तं न तु कर्माधीनम्। कर्म वैदिकं, तान्त्रिकं, वैदिकतान्त्रिकमिति त्रिविधमित्यन्यदेतत्। तादृशैश्वर्यविशिष्टपरमात्मा इत्यर्थः। तेन तस्यान्यानधीनत्वं स्फोरयति। ईश्वरप्रणिधानमित्यत्र ईश्वरपदं ईश्वरमीश्वरीं10 चाभिधत्ते। ईश्वरेण साकमीश्वर्यपि जगद्सृष्ट्यादिकं करोतीत्यभ्युपेयम्। पाञ्चरात्रग्रन्थेष्विदं स्पष्टमुपलभ्यते। प्राचीनवेदान्तिन उभावप्येकेनैव दिव्यदम्पतीतिपदेन व्यवहरन्ति। ईश्वरस्य प्रणिधानं, ईश्वरप्रणिधानम्। प्रकर्षेण नितरां धीयत इति प्रणिधानम्। अर्थादीश्वरपादयोः स्वात्मनोऽनन्यगतिकत्वेन दृढप्रेम्णा चार्पणम्। तच्च त्रिकरणशुद्ध्या कर्तव्यम्। आकारस्तु त्रिविधतापाभिभूतोऽहं तापजन्यदुःखपरम्परां सोढुं न शक्नोमि त्वामृते तादृशदुःखनिवर्तको जगतीतले सर्वस्मिन् नान्योऽस्ति। अकिञ्चनोऽहमशक्तोऽहमितरोपायानुष्ठानेऽनुचितकार्यकरणे शान्ताभिसन्धिश्च। शास्त्रदृष्ट्या लौकिकदृष्ट्या च
+त्रिविधमपि9 समाधिकारणानुष्ठानं कृतयुगप्रतिपादितवर्णाश्रमधर्मानुष्ठानवत् दुःसाध्यमिति मत्वा लघुतरं शीघ्रफलप्रदं सर्वाश्रमिणामनाश्रमिणां च प्राकृतदुःखत्रयनिवारकं सर्वाश्रमधर्मानुष्ठानसुकरोपायं समाधिमुपदिशतीत्यभिप्रायेणैव “किमेतस्मादेव... कश्चिदन्योऽप्युपायः समाधौ” इति भाष्योक्तिमप्यङ्गकृित्य “चतुर्थं लघुतरमपेक्षितेऽनपेक्षिते वा भोगापवर्गफलप्रदं समाध्यपरनामधेयं प्रणिधानप्रपत्तिभक्तिपदाभिधेयमीश्वरोपासनात्मकं समाध्युपायं विवक्षति भगवान् पतञ्जलिः “ईश्वरप्रणिधानाद्वा” इति सूत्रेणेति भगवन्नाथमुनिराह ॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+ईश्वरपदं 'ईश ऐश्वर्ये' इति धातोर्निष्पन्नम्।  
+ईश्वर ऐश्वर्यशाली।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+— and at the times of creation, maintenance, and dissolution, the possibility of the touch of all afflictions is cast far away. The meaning is: (He is) devoid of connection with such afflictions. "puruṣa-viśeṣa īśvaraḥ" (Īśvara is a special puruṣa).
+</details>
+
+<details><summary>मूलम्</summary>
+
+ईश्वरपदं 'ईश ऐश्वर्ये' इति धातोर्निष्पन्नम्।  
+ईश्वर ऐश्वर्यशाली।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+ऐश्वर्यं नित्यनिरुपाधिकं स्वसंकल्पायत्तं न तु कर्माधीनम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The word "puruṣa" is a denoter of the self qualified by the eternally-established attribute of consciousness (caitanya);
+</details>
+
+<details><summary>मूलम्</summary>
+
+ऐश्वर्यं नित्यनिरुपाधिकं स्वसंकल्पायत्तं न तु कर्माधीनम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+कर्म वैदिकं, तान्त्रिकं, वैदिकतान्त्रिकमिति त्रिविधमित्यन्यदेतत्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+and the selves are many, denoted elsewhere by the word "jīva."
+</details>
+
+<details><summary>मूलम्</summary>
+
+कर्म वैदिकं, तान्त्रिकं, वैदिकतान्त्रिकमिति त्रिविधमित्यन्यदेतत्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तादृशैश्वर्यविशिष्टपरमात्मा इत्यर्थः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+In this sūtra the word "puruṣa" is stated as denoting Vāsudeva, in the Parāśara-purāṇa:
+</details>
+
+<details><summary>मूलम्</summary>
+
+तादृशैश्वर्यविशिष्टपरमात्मा इत्यर्थः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तेन तस्यान्यानधीनत्वं स्फोरयति।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+"bhagavān iti śabdo'yaṃ tathā puruṣa ity api,
+</details>
+
+<details><summary>मूलम्</summary>
+
+तेन तस्यान्यानधीनत्वं स्फोरयति।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+ईश्वरप्रणिधानमित्यत्र ईश्वरपदं ईश्वरमीश्वरीं10 चाभिधत्ते।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+nirupādhī ca vartate vāsudeve parātmani" (this word 'Bhagavān,' and likewise 'puruṣa,' unconditioned, apply to Vāsudeva, the Supreme Self).
+</details>
+
+<details><summary>मूलम्</summary>
+
+ईश्वरप्रणिधानमित्यत्र ईश्वरपदं ईश्वरमीश्वरीं10 चाभिधत्ते।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+ईश्वरेण साकमीश्वर्यपि जगद्सृष्ट्यादिकं करोतीत्यभ्युपेयम्।  
+पाञ्चरात्रग्रन्थेष्विदं स्पष्टमुपलभ्यते।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+And the distinction (viśeṣa) is clearly stated in the commentary on the Puruṣa-sūkta, "sahasra-śīrṣā puruṣaḥ" (the puruṣa with a thousand heads). The word "puruṣa" is used of the individual self too;
+</details>
+
+<details><summary>मूलम्</summary>
+
+ईश्वरेण साकमीश्वर्यपि जगद्सृष्ट्यादिकं करोतीत्यभ्युपेयम्।  
+पाञ्चरात्रग्रन्थेष्विदं स्पष्टमुपलभ्यते।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+प्राचीनवेदान्तिन उभावप्येकेनैव दिव्यदम्पतीतिपदेन व्यवहरन्ति।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+there it is to be understood as a figurative usage (aupacārika prayoga), like "the boy is a lion" (siṃho māṇavakaḥ).
+</details>
+
+<details><summary>मूलम्</summary>
+
+प्राचीनवेदान्तिन उभावप्येकेनैव दिव्यदम्पतीतिपदेन व्यवहरन्ति।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+ईश्वरस्य प्रणिधानं, ईश्वरप्रणिधानम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+"One who dwells (śete) in the city (puri)" is puruṣa.
+</details>
+
+<details><summary>मूलम्</summary>
+
+ईश्वरस्य प्रणिधानं, ईश्वरप्रणिधानम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+प्रकर्षेण नितरां धीयत इति प्रणिधानम्।  
+अर्थादीश्वरपादयोः स्वात्मनोऽनन्यगतिकत्वेन दृढप्रेम्णा चार्पणम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+By the root "śīṅ śayane" (to lie down), "he lies down, sleeps happily, in the city (puri) that is the body made of the five elements" — this is the meaning.
+</details>
+
+<details><summary>मूलम्</summary>
+
+प्रकर्षेण नितरां धीयत इति प्रणिधानम्।  
+अर्थादीश्वरपादयोः स्वात्मनोऽनन्यगतिकत्वेन दृढप्रेम्णा चार्पणम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तच्च त्रिकरणशुद्ध्या कर्तव्यम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Such lying-down is the same for the individual self and the Supreme Self.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तच्च त्रिकरणशुद्ध्या कर्तव्यम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+आकारस्तु त्रिविधतापाभिभूतोऽहं तापजन्यदुःखपरम्परां सोढुं न शक्नोमि त्वामृते तादृशदुःखनिवर्तको जगतीतले सर्वस्मिन् नान्योऽस्ति।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+But there, the Supreme Self, though lying down, lies down in the dahara (heart-ether) as the controller (niyantṛ).
+</details>
+
+<details><summary>मूलम्</summary>
+
+आकारस्तु त्रिविधतापाभिभूतोऽहं तापजन्यदुःखपरम्परां सोढुं न शक्नोमि त्वामृते तादृशदुःखनिवर्तको जगतीतले सर्वस्मिन् नान्योऽस्ति।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अकिञ्चनोऽहमशक्तोऽहमितरोपायानुष्ठानेऽनुचितकार्यकरणे शान्ताभिसन्धिश्च।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+"anidraḥ satataṃ rāmaḥ supto'pi ca narottama" (Rāma is ever sleepless, O best of men, even when asleep) — the Śrīmad-Rāmāyaṇa is the authority here.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अकिञ्चनोऽहमशक्तोऽहमितरोपायानुष्ठानेऽनुचितकार्यकरणे शान्ताभिसन्धिश्च।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+शास्त्रदृष्ट्या लौकिकदृष्ट्या च
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+But the other (the jīva), being bound by karma, experiences pleasure and so on
+</details>
+
+<details><summary>मूलम्</summary>
+
+शास्त्रदृष्ट्या लौकिकदृष्ट्या च
 </details>
 
 </details>
@@ -3774,57 +8971,500 @@ And so too the fact that the Goddess (Īśvarī), Mahālakṣmī, is an object o
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पतञ्जलिमुनिप्रोक्तयोगसूत्रप्रथमपादे योगफलीभूतसमाधेः कारणानि चत्वारि सूत्रेषु निगूढानि। समाध्यपेक्षिणामेषु चतुर्ष्वेकमनुष्ठेयम्। विकल्पेनेति चतुर्थकारणीभूतेश्वरप्रणिधानसूत्रे वाशब्दोक्त्या सूत्रभाष्यतट्टीकाट्टिप्पणीकारैः स्फुटीकृतं भवति। “उपमायां विकल्पे वेति” नामलिङ्गानुशासनतृतीयकाण्डनानार्थाव्ययवर्गे वाशब्दस्य विकल्पार्थकत्वममरसिंहेनानुशिष्टम्। इत्यतः समाधिकारणानि चत्वारि विकल्पितानीति व्याख्यानं चक्रुः। तत्र वस्तुस्थितिं प्राहुः योगरहस्यकारा नाथमुनयः। सत्यमुक्तं वाशब्दो विकल्पार्थं बोधयतीति। तर्हि सर्वं सापवादमिति न्यायं विस्मृत्य तथा टीकामकुर्वन्निति योगशास्त्राध्येतृभिर्निश्चतव्यमिति। तथा हि-स एवामरसिंहः “स्युरेवन्तु पुनर्वै वेत्यवधारणवाचका” इति तृतीयकाण्डनामलिङ्गानुशासनाव्ययवर्गे वाशब्दस्यावधारणार्थकत्वमेवान्वशात्। तद्बलात् समाधकारणीभूतचतुर्षूपायेषु ईश्वरप्रणिधानात्मक एक एव मुख्योपायो इति योगरहस्यवादप्रकरणे निगदितम्। तस्यैवोपायस्य सर्वेषां समाधिसाधने सुकरत्वात्। तदर्थमेव हि योगवल्ल्यां समाधपादो द्वेधा विभक्तः पूर्व उत्तरश्चेति। पूर्वभागोक्तसमाध्युपाया-अस्मिन् युगे दुःसाध्या इति सुतरामसाध्या एव। तत्रात्यन्तिकवैराग्यसहितप्रकृतिपुरुषविवेकख्यातिरूपयोगोपायः केवलं कृतयुगीनजनानुष्ठानयोग्यस्योक्त इति। तेन च योगानुशासन पूर्वभागीनः प्रथमसूत्रादारभ्य आन्तं मृदुमध्यादिसूत्रपर्यन्तं पूर्वभागीनः, ईश्वरप्रणिधानसूत्रादारभ्य संपूर्णद्वितीयपादपर्यन्तं द्वितीयभागीन इति विस्पष्टं भवति। वस्तुतस्तु संपूर्णप्रथमपादपर्यन्तमेव द्वितीयभागः। प्रकृतमनुसरामः। अव्ययवर्गोक्तनामलिङ्गानुशासनमाधारीकृत्य सूत्रार्थविवरणे कृते सति ईश्वरप्रणिधानरूपोपायेन सर्वेषां समाधिः समाधिमत्वं च सुलभे इति स्पष्टं भवति ।
+पतञ्जलिमुनिप्रोक्तयोगसूत्रप्रथमपादे योगफलीभूतसमाधेः कारणानि चत्वारि सूत्रेषु निगूढानि।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-Though the natural qualities are extremely near, they do not afflict the inner controller. He is one who is luminous (tejasvin), vigorous (ojasvin), and radiant (bhrājasvin). Tejas is heat together with illumination; ojas is expelling power; bhrāja is the giving of space and non-space (pervasive brilliance). By that He is the all-controller. And this form is the object only of the mind of those who have ultimate, one-pointed devotion. Īśvara is to be understood as (the one) stated in the previous sūtra. The term "puruṣa-viśeṣa" has the meaning "the Supreme Person" (puruṣottama), "the highest puruṣa." This meaning was stated by the Lord Himself directly: "uttamaḥ puruṣas tv anyaḥ paramātmety udāhṛtaḥ / yo lokatrayam āviśya bibharty avyaya īśvaraḥ" (but the highest puruṣa is another, called the Supreme Self, who, entering the three worlds, sustains them, the imperishable Lord). The Gītā-saying "yasmāt kṣaram atīto'ham akṣarād api cottamaḥ / ato'smi loke vede ca prathitaḥ puruṣottamaḥ" (because I transcend the perishable and am higher even than the imperishable, therefore I am celebrated in the world and in the Veda as the Supreme Person) confirms this. The "perishable" (kṣara) is the worldly, bound jīva; the "imperishable" (akṣara) is the liberated jīva; Īśvara is another, of the nature of both the perishable and the imperishable. The praṇidhāna upon such an Īśvara becomes, for those who have devotion together with the eight limbs, and for those who have samādhi together with yama, niyama, and the rest, of the form of every kind of samādhi
+Though the natural qualities are extremely near, they do not afflict the inner controller.
 </details>
 
 <details><summary>मूलम्</summary>
 
-पतञ्जलिमुनिप्रोक्तयोगसूत्रप्रथमपादे योगफलीभूतसमाधेः कारणानि चत्वारि सूत्रेषु निगूढानि। समाध्यपेक्षिणामेषु चतुर्ष्वेकमनुष्ठेयम्। विकल्पेनेति चतुर्थकारणीभूतेश्वरप्रणिधानसूत्रे वाशब्दोक्त्या सूत्रभाष्यतट्टीकाट्टिप्पणीकारैः स्फुटीकृतं भवति। “उपमायां विकल्पे वेति” नामलिङ्गानुशासनतृतीयकाण्डनानार्थाव्ययवर्गे वाशब्दस्य विकल्पार्थकत्वममरसिंहेनानुशिष्टम्। इत्यतः समाधिकारणानि चत्वारि विकल्पितानीति व्याख्यानं चक्रुः। तत्र वस्तुस्थितिं प्राहुः योगरहस्यकारा नाथमुनयः। सत्यमुक्तं वाशब्दो विकल्पार्थं बोधयतीति। तर्हि सर्वं सापवादमिति न्यायं विस्मृत्य तथा टीकामकुर्वन्निति योगशास्त्राध्येतृभिर्निश्चतव्यमिति। तथा हि-स एवामरसिंहः “स्युरेवन्तु पुनर्वै वेत्यवधारणवाचका” इति तृतीयकाण्डनामलिङ्गानुशासनाव्ययवर्गे वाशब्दस्यावधारणार्थकत्वमेवान्वशात्। तद्बलात् समाधकारणीभूतचतुर्षूपायेषु ईश्वरप्रणिधानात्मक एक एव मुख्योपायो इति योगरहस्यवादप्रकरणे निगदितम्। तस्यैवोपायस्य सर्वेषां समाधिसाधने सुकरत्वात्। तदर्थमेव हि योगवल्ल्यां समाधपादो द्वेधा विभक्तः पूर्व उत्तरश्चेति। पूर्वभागोक्तसमाध्युपाया-अस्मिन् युगे दुःसाध्या इति सुतरामसाध्या एव। तत्रात्यन्तिकवैराग्यसहितप्रकृतिपुरुषविवेकख्यातिरूपयोगोपायः केवलं कृतयुगीनजनानुष्ठानयोग्यस्योक्त इति। तेन च योगानुशासन पूर्वभागीनः प्रथमसूत्रादारभ्य आन्तं मृदुमध्यादिसूत्रपर्यन्तं पूर्वभागीनः, ईश्वरप्रणिधानसूत्रादारभ्य संपूर्णद्वितीयपादपर्यन्तं द्वितीयभागीन इति विस्पष्टं भवति। वस्तुतस्तु संपूर्णप्रथमपादपर्यन्तमेव द्वितीयभागः। प्रकृतमनुसरामः। अव्ययवर्गोक्तनामलिङ्गानुशासनमाधारीकृत्य सूत्रार्थविवरणे कृते सति ईश्वरप्रणिधानरूपोपायेन सर्वेषां समाधिः समाधिमत्वं च सुलभे इति स्पष्टं भवति ।
+पतञ्जलिमुनिप्रोक्तयोगसूत्रप्रथमपादे योगफलीभूतसमाधेः कारणानि चत्वारि सूत्रेषु निगूढानि।
 </details>
 
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-योगरहस्योक्तो वावादसारांशः। यथा वेदोक्तोऽपि वर्णाश्रमधर्मेषूत्कृष्टतमः क्षत्रियमात्रसाध्योऽश्वमेधगोमेधादिः कलियुगेऽनुष्ठातुमशक्यत्वेनाननुष्ठानेऽपि न दोषावहः, यथा वा वर्णाश्रमधर्मेषु तेषु परमोत्कृष्टतुरीयाश्रमधर्मानुष्ठानं चेतरयुगेषु सुखतरमपि कलियुगे दुःसाध्यमिति “अग्न्याधेयं गवालम्भं ......कलौ पञ्च विवर्जये” दिति प्रमाणानुरोधेन तदनुष्ठानवर्जनेऽपि वेदातिक्रमरूपदोषो नास्तीति निर्णीतं, तथैव भगवत्पतञ्जलिप्रणीतचतुष्पादात्मकयोगसूत्रान्तर्गतप्रथमपादप्रतिपाद्यसमाध्युपायभूत (निरोधसमाधि) समाध्यङ्गभूत (साधनभूत) वशीकारसंज्ञवैराग्यासाध्यत्वेन (कलियुगे) युगधर्ममहिम्ना पुरुषाणामायुःपरिमाणस्याल्पतया समाधिसाधनानुष्ठानस्य कालदैर्घ्यमावश्यकमिति सूत्रकारेणैव प्रथमपादपूर्वभागीने सूत्रे “दीर्घकालनैरन्तर्येति” प्रमाणानुसारेण बहुदीर्घकालसाध्यसमाधिसाधनानुष्ठानस्यासुकरत्वेन प्रथमपादीनद्वितीयभागोक्तेश्वरप्रणिधानरूप\- भक्तिप्रपत्योरत्यन्तसुकरत्वेनानुष्ठात्रपेक्षितभोगापवर्गयोरन्यतरस्य सुसाध्यत्वमिति निरूपितम्। क्रियापादोक्त “योगाङ्गनुष्ठाना” इत्यत्र विवृतयोगाङ्गेषु द्वितीयभागान्तर्गतेश्वरप्रणिधानस्यैवावश्यकत्वमिति प्रतिपादयित्रा भगवता पतञ्जलिमहर्षिणा प्रथमपादीनद्वितीयभागारम्भ एव सर्वपुरुषाणां योगानुष्ठाने ईश्वरप्रणिधानस्यैवात्यन्तसुकरत्वमिति सूचितम् ।
+समाध्यपेक्षिणामेषु चतुर्ष्वेकमनुष्ठेयम्।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-— like an āmalaka fruit on the palm. This is clearly stated in the Parāśara-purāṇa, in "paraḥ parāṇāṃ sakalā na yatra kleśādayaḥ santi parāvareśe" (the highest of the high, in whom, the Lord of the higher and the lower, no afflictions whatsoever exist) and the rest. tatra niratiśayaṃ sarvajña-bījam ‖ 25 ‖ "In Him the seed of omniscience is unsurpassed." In that very special puruṣa, the seed of omniscience (sarvajña-bīja) is unsurpassed (niratiśaya), without equal or superior. The support-substrate of the knowledge of all objects is there alone, nowhere else. "That from which excess has departed" is unsurpassed (niratiśaya). "One who knows all" is omniscient (sarvajña); the word "sarva" (all) denotes omniscience. The word "seed" (bīja) denotes the root cause. And thus this is the defining sūtra of the special puruṣa. The meaning is: (He is) the substrate of the knowledge of the karmas of all kinds of sentient and insentient beings at the times of creation, maintenance, and dissolution; and that (knowledge) is without equal or superior, and never contracted (ever full). pūrveṣām api guruḥ kālenānavacchedāt ‖ 26 ‖ "He is the teacher even of the ancients, because He is not limited by time." That very (Lord) who was previously stated, the Supreme Self, present in the intellect (buddhi-stha) — He is the guru, the instructor, the remover of ignorance, of the previous (people), i.e., of the past, present, and future puruṣas, selves, sentient beings, knowers. Īśvara's luminous body is unbounded by time, and eternal. tasya vācakaḥ praṇavaḥ ‖ 27 ‖ "His denoter is the praṇava (Oṃ)." Of Him
+He is one who is luminous (tejasvin), vigorous (ojasvin), and radiant (bhrājasvin).
 </details>
 
 <details><summary>मूलम्</summary>
 
-योगरहस्योक्तो वावादसारांशः। यथा वेदोक्तोऽपि वर्णाश्रमधर्मेषूत्कृष्टतमः क्षत्रियमात्रसाध्योऽश्वमेधगोमेधादिः कलियुगेऽनुष्ठातुमशक्यत्वेनाननुष्ठानेऽपि न दोषावहः, यथा वा वर्णाश्रमधर्मेषु तेषु परमोत्कृष्टतुरीयाश्रमधर्मानुष्ठानं चेतरयुगेषु सुखतरमपि कलियुगे दुःसाध्यमिति “अग्न्याधेयं गवालम्भं ......कलौ पञ्च विवर्जये” दिति प्रमाणानुरोधेन तदनुष्ठानवर्जनेऽपि वेदातिक्रमरूपदोषो नास्तीति निर्णीतं, तथैव भगवत्पतञ्जलिप्रणीतचतुष्पादात्मकयोगसूत्रान्तर्गतप्रथमपादप्रतिपाद्यसमाध्युपायभूत (निरोधसमाधि) समाध्यङ्गभूत (साधनभूत) वशीकारसंज्ञवैराग्यासाध्यत्वेन (कलियुगे) युगधर्ममहिम्ना पुरुषाणामायुःपरिमाणस्याल्पतया समाधिसाधनानुष्ठानस्य कालदैर्घ्यमावश्यकमिति सूत्रकारेणैव प्रथमपादपूर्वभागीने सूत्रे “दीर्घकालनैरन्तर्येति” प्रमाणानुसारेण बहुदीर्घकालसाध्यसमाधिसाधनानुष्ठानस्यासुकरत्वेन प्रथमपादीनद्वितीयभागोक्तेश्वरप्रणिधानरूप\- भक्तिप्रपत्योरत्यन्तसुकरत्वेनानुष्ठात्रपेक्षितभोगापवर्गयोरन्यतरस्य सुसाध्यत्वमिति निरूपितम्। क्रियापादोक्त “योगाङ्गनुष्ठाना” इत्यत्र विवृतयोगाङ्गेषु द्वितीयभागान्तर्गतेश्वरप्रणिधानस्यैवावश्यकत्वमिति प्रतिपादयित्रा भगवता पतञ्जलिमहर्षिणा प्रथमपादीनद्वितीयभागारम्भ एव सर्वपुरुषाणां योगानुष्ठाने ईश्वरप्रणिधानस्यैवात्यन्तसुकरत्वमिति सूचितम् ।
+समाध्यपेक्षिणामेषु चतुर्ष्वेकमनुष्ठेयम्।
 </details>
 
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ईश्वरपदं निरुपाधिकसर्वेश्वरपरम्। तेन ध्यानेषु सकलप्रकारेषु ध्येयतया सर्वेश्वरस्य प्रणवप्रतिपाद्यस्य लक्ष्मीविशिष्टस्य वासुदेवाभिधानस्यैव ग्रहणमित्युक्तं भवति। लक्ष्मीविशिष्टत्वं च पूर्वमेवोक्तम्। ततश्च प्रणवप्रतिपाद्यः श्रीमान् नारायण एव समाध्यङ्गभूतध्यानेषु विषयः। तथा चोक्तं “प्रणवो धनुः शरो ह्यात्मा………… शरवत् तन्मयो भवेत्”। “धनुर्गहीत्वौपनिषदं ……….. लक्ष्यं तदेव अक्षरं सौम्य विद्धि'”। “ओमित्यात्मानं युञ्जीत” इत्यादयः प्रमाणम्, यथा सर्वेश्वरस्य नारायणवासुदेवपदाभिधेयस्य “यद्भूतयोनिं परिपश्यन्ति धीरा” इति। परिपश्यन्ति ध्यानेनेति ज्ञेयम्। योगिनां समाधिविषयत्वमेवमीश्वर्या महालक्ष्म्या अपि “ईश्वरीगं सर्वभूतानां त्वामिहोपह्वये श्रिय” मित्यादिश्रुतिभिः सर्वभूतयोनित्वं श्रुतिशतसमधिगतं भवति ।
+विकल्पेनेति चतुर्थकारणीभूतेश्वरप्रणिधानसूत्रे वाशब्दोक्त्या सूत्रभाष्यतट्टीकाट्टिप्पणीकारैः स्फुटीकृतं भवति।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-— of such an all-time, all-teacher-form Supreme Self, of Īśvara who is beyond speech and mind — the denoter (vācaka), the communicator, the producer of knowledge, is the word praṇava. "That which is thoroughly new (prakarṣeṇa nava)" is praṇava. The nature of the praṇava as the Supreme Self is stated in the Ātharvaṇa-rahasya: "pratyag-ānandaṃ brahma puruṣaṃ praṇava-svarūpam akāra ukāra makāra" (the inner-bliss Brahman, the puruṣa, of the nature of the praṇava: the a-sound, u-sound, m-sound). tajjapas tadartha-bhāvanam ‖ 28 ‖ "(There should be) repetition of that and contemplation of its meaning." The japa of such a praṇava — the japa, the repeated repetition, of the praṇava made of the three syllables a-kāra, u-kāra, and m-kāra; and the bhāvana, the reflection, upon the meaning of the praṇava — the continuous reflection in the form of the meaning. The reflection upon the praṇava stated in the Ātharvaṇa-rahasya — the non-natural divine auspicious form (aprākṛta-divya-maṅgala-vigraha), thumb-sized, situated in one's own heart
+Tejas is heat together with illumination; ojas is expelling power;
 </details>
 
 <details><summary>मूलम्</summary>
 
-ईश्वरपदं निरुपाधिकसर्वेश्वरपरम्। तेन ध्यानेषु सकलप्रकारेषु ध्येयतया सर्वेश्वरस्य प्रणवप्रतिपाद्यस्य लक्ष्मीविशिष्टस्य वासुदेवाभिधानस्यैव ग्रहणमित्युक्तं भवति। लक्ष्मीविशिष्टत्वं च पूर्वमेवोक्तम्। ततश्च प्रणवप्रतिपाद्यः श्रीमान् नारायण एव समाध्यङ्गभूतध्यानेषु विषयः। तथा चोक्तं “प्रणवो धनुः शरो ह्यात्मा………… शरवत् तन्मयो भवेत्”। “धनुर्गहीत्वौपनिषदं ……….. लक्ष्यं तदेव अक्षरं सौम्य विद्धि'”। “ओमित्यात्मानं युञ्जीत” इत्यादयः प्रमाणम्, यथा सर्वेश्वरस्य नारायणवासुदेवपदाभिधेयस्य “यद्भूतयोनिं परिपश्यन्ति धीरा” इति। परिपश्यन्ति ध्यानेनेति ज्ञेयम्। योगिनां समाधिविषयत्वमेवमीश्वर्या महालक्ष्म्या अपि “ईश्वरीगं सर्वभूतानां त्वामिहोपह्वये श्रिय” मित्यादिश्रुतिभिः सर्वभूतयोनित्वं श्रुतिशतसमधिगतं भवति ।
+विकल्पेनेति चतुर्थकारणीभूतेश्वरप्रणिधानसूत्रे वाशब्दोक्त्या सूत्रभाष्यतट्टीकाट्टिप्पणीकारैः स्फुटीकृतं भवति।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+“उपमायां विकल्पे वेति” नामलिङ्गानुशासनतृतीयकाण्डनानार्थाव्ययवर्गे वाशब्दस्य विकल्पार्थकत्वममरसिंहेनानुशिष्टम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+bhrāja is the giving of space and non-space (pervasive brilliance).
+</details>
+
+<details><summary>मूलम्</summary>
+
+“उपमायां विकल्पे वेति” नामलिङ्गानुशासनतृतीयकाण्डनानार्थाव्ययवर्गे वाशब्दस्य विकल्पार्थकत्वममरसिंहेनानुशिष्टम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+इत्यतः समाधिकारणानि चत्वारि विकल्पितानीति व्याख्यानं चक्रुः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+By that He is the all-controller.
+</details>
+
+<details><summary>मूलम्</summary>
+
+इत्यतः समाधिकारणानि चत्वारि विकल्पितानीति व्याख्यानं चक्रुः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तत्र वस्तुस्थितिं प्राहुः योगरहस्यकारा नाथमुनयः।  
+सत्यमुक्तं वाशब्दो विकल्पार्थं बोधयतीति।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+And this form is the object only of the mind of those who have ultimate, one-pointed devotion.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तत्र वस्तुस्थितिं प्राहुः योगरहस्यकारा नाथमुनयः।  
+सत्यमुक्तं वाशब्दो विकल्पार्थं बोधयतीति।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तर्हि सर्वं सापवादमिति न्यायं विस्मृत्य तथा टीकामकुर्वन्निति योगशास्त्राध्येतृभिर्निश्चतव्यमिति।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Īśvara is to be understood as (the one) stated in the previous sūtra.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तर्हि सर्वं सापवादमिति न्यायं विस्मृत्य तथा टीकामकुर्वन्निति योगशास्त्राध्येतृभिर्निश्चतव्यमिति।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तथा हि-स एवामरसिंहः “स्युरेवन्तु पुनर्वै वेत्यवधारणवाचका” इति तृतीयकाण्डनामलिङ्गानुशासनाव्ययवर्गे वाशब्दस्यावधारणार्थकत्वमेवान्वशात्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The term "puruṣa-viśeṣa" has the meaning
+</details>
+
+<details><summary>मूलम्</summary>
+
+तथा हि-स एवामरसिंहः “स्युरेवन्तु पुनर्वै वेत्यवधारणवाचका” इति तृतीयकाण्डनामलिङ्गानुशासनाव्ययवर्गे वाशब्दस्यावधारणार्थकत्वमेवान्वशात्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तद्बलात् समाधकारणीभूतचतुर्षूपायेषु ईश्वरप्रणिधानात्मक एक एव मुख्योपायो इति योगरहस्यवादप्रकरणे निगदितम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+"the Supreme Person" (puruṣottama), "the highest puruṣa."
+</details>
+
+<details><summary>मूलम्</summary>
+
+तद्बलात् समाधकारणीभूतचतुर्षूपायेषु ईश्वरप्रणिधानात्मक एक एव मुख्योपायो इति योगरहस्यवादप्रकरणे निगदितम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तस्यैवोपायस्य सर्वेषां समाधिसाधने सुकरत्वात्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+This meaning was stated by the Lord Himself directly:
+</details>
+
+<details><summary>मूलम्</summary>
+
+तस्यैवोपायस्य सर्वेषां समाधिसाधने सुकरत्वात्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तदर्थमेव हि योगवल्ल्यां समाधपादो द्वेधा विभक्तः पूर्व उत्तरश्चेति।  
+पूर्वभागोक्तसमाध्युपाया-अस्मिन् युगे दुःसाध्या इति सुतरामसाध्या एव।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+"uttamaḥ puruṣas tv anyaḥ paramātmety udāhṛtaḥ / yo lokatrayam āviśya bibharty avyaya īśvaraḥ" (but the highest puruṣa is another, called the Supreme Self, who, entering the three worlds, sustains them, the imperishable Lord).
+</details>
+
+<details><summary>मूलम्</summary>
+
+तदर्थमेव हि योगवल्ल्यां समाधपादो द्वेधा विभक्तः पूर्व उत्तरश्चेति।  
+पूर्वभागोक्तसमाध्युपाया-अस्मिन् युगे दुःसाध्या इति सुतरामसाध्या एव।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तत्रात्यन्तिकवैराग्यसहितप्रकृतिपुरुषविवेकख्यातिरूपयोगोपायः केवलं कृतयुगीनजनानुष्ठानयोग्यस्योक्त इति।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The Gītā-saying "yasmāt kṣaram atīto'ham akṣarād api cottamaḥ / ato'smi loke vede ca prathitaḥ puruṣottamaḥ" (because I transcend the perishable and am higher even than the imperishable, therefore I am celebrated in the world and in the Veda as the Supreme Person) confirms this.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तत्रात्यन्तिकवैराग्यसहितप्रकृतिपुरुषविवेकख्यातिरूपयोगोपायः केवलं कृतयुगीनजनानुष्ठानयोग्यस्योक्त इति।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तेन च योगानुशासन पूर्वभागीनः प्रथमसूत्रादारभ्य आन्तं मृदुमध्यादिसूत्रपर्यन्तं पूर्वभागीनः, ईश्वरप्रणिधानसूत्रादारभ्य संपूर्णद्वितीयपादपर्यन्तं द्वितीयभागीन इति विस्पष्टं भवति।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The "perishable" (kṣara) is the worldly, bound jīva; the "imperishable" (akṣara) is the liberated jīva; Īśvara is another,
+</details>
+
+<details><summary>मूलम्</summary>
+
+तेन च योगानुशासन पूर्वभागीनः प्रथमसूत्रादारभ्य आन्तं मृदुमध्यादिसूत्रपर्यन्तं पूर्वभागीनः, ईश्वरप्रणिधानसूत्रादारभ्य संपूर्णद्वितीयपादपर्यन्तं द्वितीयभागीन इति विस्पष्टं भवति।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+वस्तुतस्तु संपूर्णप्रथमपादपर्यन्तमेव द्वितीयभागः। प्रकृतमनुसरामः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+of the nature of both the perishable and the imperishable.
+</details>
+
+<details><summary>मूलम्</summary>
+
+वस्तुतस्तु संपूर्णप्रथमपादपर्यन्तमेव द्वितीयभागः। प्रकृतमनुसरामः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अव्ययवर्गोक्तनामलिङ्गानुशासनमाधारीकृत्य सूत्रार्थविवरणे कृते सति ईश्वरप्रणिधानरूपोपायेन सर्वेषां समाधिः समाधिमत्वं च सुलभे इति स्पष्टं भवति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The praṇidhāna upon such an Īśvara becomes, for those who have devotion together with the eight limbs, and for those who have samādhi together with yama, niyama, and the rest, of the form of every kind of samādhi
+</details>
+
+<details><summary>मूलम्</summary>
+
+अव्ययवर्गोक्तनामलिङ्गानुशासनमाधारीकृत्य सूत्रार्थविवरणे कृते सति ईश्वरप्रणिधानरूपोपायेन सर्वेषां समाधिः समाधिमत्वं च सुलभे इति स्पष्टं भवति ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+योगरहस्योक्तो वावादसारांशः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+— like an āmalaka fruit on the palm.
+</details>
+
+<details><summary>मूलम्</summary>
+
+योगरहस्योक्तो वावादसारांशः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यथा वेदोक्तोऽपि वर्णाश्रमधर्मेषूत्कृष्टतमः क्षत्रियमात्रसाध्योऽश्वमेधगोमेधादिः कलियुगेऽनुष्ठातुमशक्यत्वेनाननुष्ठानेऽपि न दोषावहः, यथा वा वर्णाश्रमधर्मेषु तेषु परमोत्कृष्टतुरीयाश्रमधर्मानुष्ठानं चेतरयुगेषु सुखतरमपि कलियुगे दुःसाध्यमिति “अग्न्याधेयं गवालम्भं ......कलौ पञ्च विवर्जये” दिति प्रमाणानुरोधेन तदनुष्ठानवर्जनेऽपि वेदातिक्रमरूपदोषो नास्तीति निर्णीतं, तथैव भगवत्पतञ्जलिप्रणीतचतुष्पादात्मकयोगसूत्रान्तर्गतप्रथमपादप्रतिपाद्यसमाध्युपायभूत (निरोधसमाधि) समाध्यङ्गभूत (साधनभूत) वशीकारसंज्ञवैराग्यासाध्यत्वेन (कलियुगे) युगधर्ममहिम्ना पुरुषाणामायुःपरिमाणस्याल्पतया समाधिसाधनानुष्ठानस्य कालदैर्घ्यमावश्यकमिति सूत्रकारेणैव प्रथमपादपूर्वभागीने सूत्रे “दीर्घकालनैरन्तर्येति” प्रमाणानुसारेण बहुदीर्घकालसाध्यसमाधिसाधनानुष्ठानस्यासुकरत्वेन प्रथमपादीनद्वितीयभागोक्तेश्वरप्रणिधानरूप\- भक्तिप्रपत्योरत्यन्तसुकरत्वेनानुष्ठात्रपेक्षितभोगापवर्गयोरन्यतरस्य सुसाध्यत्वमिति निरूपितम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+This is clearly stated in the Parāśara-purāṇa, in "paraḥ parāṇāṃ sakalā na yatra kleśādayaḥ santi parāvareśe" (the highest of the high, in whom, the Lord of the higher and the lower, no afflictions whatsoever exist) and the rest. tatra niratiśayaṃ sarvajña-bījam ‖ 25 ‖ "In Him the seed of omniscience is unsurpassed." In that very special puruṣa, the seed of omniscience (sarvajña-bīja) is unsurpassed (niratiśaya), without equal or superior. The support-substrate of the knowledge of all objects is there alone, nowhere else. "That from which excess has departed" is unsurpassed (niratiśaya). "One who knows all" is omniscient (sarvajña); the word "sarva" (all) denotes omniscience. The word "seed" (bīja) denotes the root cause. And thus this is the defining sūtra of the special puruṣa. The meaning is: (He is) the substrate of the knowledge of the karmas of all kinds of sentient and insentient beings at the times of creation, maintenance, and dissolution; and that (knowledge) is without equal or superior, and never contracted (ever full).
+</details>
+
+<details><summary>मूलम्</summary>
+
+यथा वेदोक्तोऽपि वर्णाश्रमधर्मेषूत्कृष्टतमः क्षत्रियमात्रसाध्योऽश्वमेधगोमेधादिः कलियुगेऽनुष्ठातुमशक्यत्वेनाननुष्ठानेऽपि न दोषावहः, यथा वा वर्णाश्रमधर्मेषु तेषु परमोत्कृष्टतुरीयाश्रमधर्मानुष्ठानं चेतरयुगेषु सुखतरमपि कलियुगे दुःसाध्यमिति “अग्न्याधेयं गवालम्भं ......कलौ पञ्च विवर्जये” दिति प्रमाणानुरोधेन तदनुष्ठानवर्जनेऽपि वेदातिक्रमरूपदोषो नास्तीति निर्णीतं, तथैव भगवत्पतञ्जलिप्रणीतचतुष्पादात्मकयोगसूत्रान्तर्गतप्रथमपादप्रतिपाद्यसमाध्युपायभूत (निरोधसमाधि) समाध्यङ्गभूत (साधनभूत) वशीकारसंज्ञवैराग्यासाध्यत्वेन (कलियुगे) युगधर्ममहिम्ना पुरुषाणामायुःपरिमाणस्याल्पतया समाधिसाधनानुष्ठानस्य कालदैर्घ्यमावश्यकमिति सूत्रकारेणैव प्रथमपादपूर्वभागीने सूत्रे “दीर्घकालनैरन्तर्येति” प्रमाणानुसारेण बहुदीर्घकालसाध्यसमाधिसाधनानुष्ठानस्यासुकरत्वेन प्रथमपादीनद्वितीयभागोक्तेश्वरप्रणिधानरूप\- भक्तिप्रपत्योरत्यन्तसुकरत्वेनानुष्ठात्रपेक्षितभोगापवर्गयोरन्यतरस्य सुसाध्यत्वमिति निरूपितम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+क्रियापादोक्त “योगाङ्गनुष्ठाना” इत्यत्र विवृतयोगाङ्गेषु द्वितीयभागान्तर्गतेश्वरप्रणिधानस्यैवावश्यकत्वमिति प्रतिपादयित्रा भगवता पतञ्जलिमहर्षिणा प्रथमपादीनद्वितीयभागारम्भ एव सर्वपुरुषाणां योगानुष्ठाने ईश्वरप्रणिधानस्यैवात्यन्तसुकरत्वमिति सूचितम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+pūrveṣām api guruḥ kālenānavacchedāt ‖ 26 ‖ "He is the teacher even of the ancients, because He is not limited by time." That very (Lord) who was previously stated, the Supreme Self, present in the intellect (buddhi-stha) — He is the guru, the instructor, the remover of ignorance, of the previous (people), i.e., of the past, present, and future puruṣas, selves, sentient beings, knowers. Īśvara's luminous body is unbounded by time, and eternal. tasya vācakaḥ praṇavaḥ ‖ 27 ‖ "His denoter is the praṇava (Oṃ)." Of Him
+</details>
+
+<details><summary>मूलम्</summary>
+
+क्रियापादोक्त “योगाङ्गनुष्ठाना” इत्यत्र विवृतयोगाङ्गेषु द्वितीयभागान्तर्गतेश्वरप्रणिधानस्यैवावश्यकत्वमिति प्रतिपादयित्रा भगवता पतञ्जलिमहर्षिणा प्रथमपादीनद्वितीयभागारम्भ एव सर्वपुरुषाणां योगानुष्ठाने ईश्वरप्रणिधानस्यैवात्यन्तसुकरत्वमिति सूचितम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+ईश्वरपदं निरुपाधिकसर्वेश्वरपरम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+— of such an all-time, all-teacher-form Supreme Self, of Īśvara who is beyond speech and mind
+</details>
+
+<details><summary>मूलम्</summary>
+
+ईश्वरपदं निरुपाधिकसर्वेश्वरपरम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तेन ध्यानेषु सकलप्रकारेषु ध्येयतया सर्वेश्वरस्य प्रणवप्रतिपाद्यस्य लक्ष्मीविशिष्टस्य वासुदेवाभिधानस्यैव ग्रहणमित्युक्तं भवति।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+— the denoter (vācaka), the communicator, the producer of knowledge, is the word praṇava. "That which is thoroughly new (prakarṣeṇa nava)" is praṇava.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तेन ध्यानेषु सकलप्रकारेषु ध्येयतया सर्वेश्वरस्य प्रणवप्रतिपाद्यस्य लक्ष्मीविशिष्टस्य वासुदेवाभिधानस्यैव ग्रहणमित्युक्तं भवति।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+लक्ष्मीविशिष्टत्वं च पूर्वमेवोक्तम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The nature of the praṇava as the Supreme Self is stated in the Ātharvaṇa-rahasya:
+</details>
+
+<details><summary>मूलम्</summary>
+
+लक्ष्मीविशिष्टत्वं च पूर्वमेवोक्तम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+ततश्च प्रणवप्रतिपाद्यः श्रीमान् नारायण एव समाध्यङ्गभूतध्यानेषु विषयः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+"pratyag-ānandaṃ brahma puruṣaṃ praṇava-svarūpam akāra ukāra makāra" (the inner-bliss Brahman, the puruṣa, of the nature of the praṇava: the a-sound, u-sound, m-sound).
+</details>
+
+<details><summary>मूलम्</summary>
+
+ततश्च प्रणवप्रतिपाद्यः श्रीमान् नारायण एव समाध्यङ्गभूतध्यानेषु विषयः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तथा चोक्तं “प्रणवो धनुः शरो ह्यात्मा………… शरवत् तन्मयो भवेत्”।  
+“धनुर्गहीत्वौपनिषदं ……….. लक्ष्यं तदेव अक्षरं सौम्य विद्धि'”।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+tajjapas tadartha-bhāvanam ‖ 28 ‖ "(There should be) repetition of that and contemplation of its meaning." The japa of such a praṇava — the japa, the repeated repetition, of the praṇava made of the three syllables a-kāra, u-kāra, and m-kāra; and the bhāvana, the reflection, upon the meaning of the praṇava
+</details>
+
+<details><summary>मूलम्</summary>
+
+तथा चोक्तं “प्रणवो धनुः शरो ह्यात्मा………… शरवत् तन्मयो भवेत्”।  
+“धनुर्गहीत्वौपनिषदं ……….. लक्ष्यं तदेव अक्षरं सौम्य विद्धि'”।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+“ओमित्यात्मानं युञ्जीत” इत्यादयः प्रमाणम्, यथा सर्वेश्वरस्य नारायणवासुदेवपदाभिधेयस्य “यद्भूतयोनिं परिपश्यन्ति धीरा” इति।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+— the continuous reflection in the form of the meaning.
+</details>
+
+<details><summary>मूलम्</summary>
+
+“ओमित्यात्मानं युञ्जीत” इत्यादयः प्रमाणम्, यथा सर्वेश्वरस्य नारायणवासुदेवपदाभिधेयस्य “यद्भूतयोनिं परिपश्यन्ति धीरा” इति।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+परिपश्यन्ति ध्यानेनेति ज्ञेयम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The reflection upon the praṇava stated in the Ātharvaṇa-rahasya
+</details>
+
+<details><summary>मूलम्</summary>
+
+परिपश्यन्ति ध्यानेनेति ज्ञेयम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+योगिनां समाधिविषयत्वमेवमीश्वर्या महालक्ष्म्या अपि “ईश्वरीगं सर्वभूतानां त्वामिहोपह्वये श्रिय” मित्यादिश्रुतिभिः सर्वभूतयोनित्वं श्रुतिशतसमधिगतं भवति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+— the non-natural divine auspicious form (aprākṛta-divya-maṅgala-vigraha), thumb-sized, situated in one's own heart
+</details>
+
+<details><summary>मूलम्</summary>
+
+योगिनां समाधिविषयत्वमेवमीश्वर्या महालक्ष्म्या अपि “ईश्वरीगं सर्वभूतानां त्वामिहोपह्वये श्रिय” मित्यादिश्रुतिभिः सर्वभूतयोनित्वं श्रुतिशतसमधिगतं भवति ।
 </details>
 
 </details>
@@ -3852,38 +9492,523 @@ Though the natural qualities are extremely near, they do not afflict the inner c
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-क्लेशा आध्यात्मिकाधिदैविकाधिभौतिकाः सर्वेष्वितरशास्त्रेषु प्रसिद्धाः। अस्मिन् शास्त्रे उत्तरत्र वक्ष्यमाणा अविद्यादयः क्लेशाः। कर्माणि शास्त्रीयाण्यशास्त्रीयाणीति प्राक्तनकर्ममहिम्ना बोद्धव्यानि। विपाकोऽवस्थाविशेषः परिणामविशेष इति तात्पर्यम्। आशयो मनसि संस्काराणां मिश्रीभूय एकीकरणम्। एतैरपरामृष्टस्तदन्तर्गतोऽपि तद्वियुक्तावाप्तसमस्तकामस्य सर्वदा परिपूर्णानन्दस्य कर्मफलसंयोगवियोगाभावः। परिपूर्णस्य भगवतः फलापेक्षायाः स्वत एव दूरोत्सारिताया ईश्वरसंयोगवियोगयोरप्रसक्ततया भूतभविष्यद्वर्तमानकालत्रयेऽपि सृष्टिस्थितिसंहारकालेषु च सर्वक्लेशपरामर्शसंभवो दूरोत्सरितः। ईदृशक्लेशसबंन्धरहित इत्यर्थः ।
+क्लेशा आध्यात्मिकाधिदैविकाधिभौतिकाः सर्वेष्वितरशास्त्रेषु प्रसिद्धाः।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-— bodily afflictions and mental afflictions — are removed. vyādhi-styāna-saṃśaya-pramādālasyāvirati-bhrāntidarśanālabdha-bhūmikatvānavasthitatvāni citta-vikṣepās te'ntarāyāḥ ‖ 30 ‖ "Disease, dullness, doubt, heedlessness, sloth, non-abstention, erroneous view, non-attainment of a stage, and instability — these scatterings of the mind are the obstacles." The obstacles. The obstacles stated in the "pratyak-cetanā-adhigama" sūtra, and their sequence, the sūtra-author sets forth in the obstacle-sūtra. One who, though himself capable, does not approach the Lord of the world by the three instruments — the japa of the praṇava that denotes Him, the reflection upon its meaning, and meditation-contemplation — him the obstacles to be stated, unobstructed, surrounding, afflict. But one who is incapable — even he, holding (the Lord) in mind, worships (Him) by mind alone; him the obstacles do not distress. Vyādhi (disease) is the special affliction in body, senses, and mind. Styāna (dullness) is the non-performance of īśvara-praṇidhāna through the fault of attachment.
+— bodily afflictions and mental afflictions — are removed.
 </details>
 
 <details><summary>मूलम्</summary>
 
-क्लेशा आध्यात्मिकाधिदैविकाधिभौतिकाः सर्वेष्वितरशास्त्रेषु प्रसिद्धाः। अस्मिन् शास्त्रे उत्तरत्र वक्ष्यमाणा अविद्यादयः क्लेशाः। कर्माणि शास्त्रीयाण्यशास्त्रीयाणीति प्राक्तनकर्ममहिम्ना बोद्धव्यानि। विपाकोऽवस्थाविशेषः परिणामविशेष इति तात्पर्यम्। आशयो मनसि संस्काराणां मिश्रीभूय एकीकरणम्। एतैरपरामृष्टस्तदन्तर्गतोऽपि तद्वियुक्तावाप्तसमस्तकामस्य सर्वदा परिपूर्णानन्दस्य कर्मफलसंयोगवियोगाभावः। परिपूर्णस्य भगवतः फलापेक्षायाः स्वत एव दूरोत्सारिताया ईश्वरसंयोगवियोगयोरप्रसक्ततया भूतभविष्यद्वर्तमानकालत्रयेऽपि सृष्टिस्थितिसंहारकालेषु च सर्वक्लेशपरामर्शसंभवो दूरोत्सरितः। ईदृशक्लेशसबंन्धरहित इत्यर्थः ।
+क्लेशा आध्यात्मिकाधिदैविकाधिभौतिकाः सर्वेष्वितरशास्त्रेषु प्रसिद्धाः।
 </details>
 
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पुरुषविशेष ईश्वरः। पुरुषपदं नित्यसिद्धचैतन्यगुणविशिष्टात्मपरम्, आत्मानशचानेके इतरत्रजीवपदवाच्याः। अस्मिन् सूत्रे पुरुषेति पदं “भगवानिति शब्दोऽयं तथा पुरुष इत्यपि, निरुपाधी च वर्तते वासुदेवे परात्मनि” इति पराशरपुराणे वासुदेवपरतयोक्तम्। विशेषस्तु “सहस्रशीर्षापुरुषेति” पुरुषसूक्तभाष्ये च स्पष्टमुक्तम्। जीवात्मन्यपि पुरुषशब्दः प्रयुज्यते। तत्रौपचारिकप्रयोग इति ज्ञेयम् यथा सिंहो माणवक इति। पुरि शेते इति पुरुषः। 'शीङ् शयने' पुरि पाञ्चभौतिकशरीरात्मके पत्तने शेते, सुखं निद्रातीत्यर्थः। ईदृशं शयनं जीवात्मनः परमात्मनश्च समम्। परन्तु तत्र शयानोऽपि परमात्मा नियन्तृभावेन दहरे शेते। “अनिद्रः सततं रामः सुप्तोऽपि च नरोत्तम” इति श्रीमद्रामायणमत्र प्रमाणम्। इतरस्तु कर्मणा बद्धःसन् सुखाद्यनुभवतीति विशेषः। तत्र स्थितोऽपि कुतो न बद्धः। प्राकृतशरीरैन्द्रियकमानसिकपरिणामेषु कुतो न सक्तः? अयमत्र समाधिः। सः सर्वदा आनन्दी। अन्ये प्राकृतगुणास्तत्र न प्रसरन्ति। षड्रसोपेताहारभोजनेन तृप्तस्य विशेषभोजने नापेक्षात्र तद्वत् परिपूर्णस्य पुरुषविशेषस्यान्तर्यामितया हृदि स्थितस्यापि न प्राकृतगुणभोगापेक्षा। अत्यन्तसन्निहिता अपि प्राकृता गुणा नान्तर्यामिणं बाधन्ते। यत् तेजस्वी ओजस्वी भ्राजस्वी च स भवति। तेजः प्रकाशसहितमौष्ण्यम्। ओज उत्सारणशक्तिः। भ्राजोऽवकाशनावकाशः। तेन सर्वनियन्ता भवति। इदं च रूपमात्यन्तिकैकान्तिकभक्तिमन्मनोमात्रगोचरम्। ईश्वरः पूर्वसूत्रोक्त इव वेदितव्यः। पुरुषविशेष इति पदं पुरुषोत्तम उत्तमपुरुष इत्यर्थकम्। अयमर्थः “उत्तमः पुरुषस्त्वन्यः परमात्मेत्युदाहृतः। यो लोकत्रयमाविश्य बिभर्त्यव्यय ईश्वर” इति साक्षाद्भगवतैव उक्तम्। “यस्मात् क्षरमतीतोऽहमक्षरादपि चोत्तमः। अतोऽस्ति लोके वैदे च प्रथितः पुरुषोत्तमः। '' इति गीतासूक्तिरिदं दृढीकरोति। क्षरः संसारी बद्धजीवः, अक्षरो मुक्तजीवः। ईश्वरः क्षराक्षरात्मकोऽन्यः। ईदृशेश्वरप्रणिधानमष्टाङ्गसहितभक्तिमतां यमनियमादिसमाधिमतां सर्वविधसमाधिरूपं करतलामलकवत् भवतति पराशरपूराणे “परः पराणां सकला न यत्र क्लेशादयः सन्ति परावरेशे” इत्यादौ स्पष्टमुक्तम् ।
+अस्मिन् शास्त्रे उत्तरत्र वक्ष्यमाणा अविद्यादयः क्लेशाः।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-Saṃśaya (doubt) is the deliberation of the form "is there an Īśvara or not?", though set forth by the śāstras; or it may be of the form "does He remove our desired (ends) or not?" Pramāda (heedlessness) is inattentiveness, lack of faith. Ālasya (sloth) is non-performance at the time stated in the śāstra. Avirati (non-abstention) is the transgression of the restraint stated in the śāstra. Bhrānti-darśana (erroneous view) is the non-following of the bounds of the meaning of the śāstra. Alabdha-bhūmikatva (non-attainment of a stage) is the abandonment of the Veda-stated (mode of) life, dress, speech, place, and so on. Anavasthitatva (instability) is willful conduct and irregular performance — thus the obstacles are stated as ninefold. The affliction of the nine obstacles afflicts at the nine gates of the body, in order and out of order; and that is to be known only by experience. For the arising of devotion, purity of mind must necessarily be attained — even the self-yogins (adhyātma-yogin) accept this. Devotion (bhakti) is a mental connection of a distinct kind (vijātīya). And that a connection resides in two (relata) — here there is no dispute. And it is obtainable by pure mental activity. And such mental activity belongs only to an unstained embodied being. And such a body is produced only by the taking of the śāstric sāttvika food. And not merely the taking of food, but its digestion too is required; for, from the digestion of food, the well-known power called health (ārogya), or luster (tejas), arises in the body. For the accomplishing of digestion, though there are many good means, considering that they are inadequate (compared) to a limited diet, the Lord Patañjali — for the accomplishing of a pure body needed for the enjoyment of worldly and otherworldly objects (i.e., for both enjoyment and liberation) — stated, with (their proper) restraints, among the eight kinds of yoga-limbs, the four chief ones by the names yama, niyama, āsana, and prāṇāyāma — the various yoga-limbs (which are) bodily, verbal, and mental actions. The power in the form of health, or luster, that arises in the body by the four previously-stated limbs does not arise by other various means practiced with much expenditure of wealth and the like. In the body the vital power (prāṇa-śakti) is one, the external-sense power is another; and contrary to these two, the citta-power is another. When these three powers, mutually opposed, becoming united, spreading unimpededly through the ninety-six bone-joints and the innumerable knots (granthi) — which grow and diminish in accordance with the respective age — that exist within the body common to woman and man, and through the channels (nāḍī), veins (sirā), arteries (dhamanī), and knots, produce in the body modifications in the form of "not too fat, not too thin, not too tall, not too short"
+vyādhi-styāna-saṃśaya-pramādālasyāvirati-bhrāntidarśanālabdha-bhūmikatvānavasthitatvāni citta-vikṣepās te'ntarāyāḥ ‖ 30 ‖
 </details>
 
 <details><summary>मूलम्</summary>
 
-पुरुषविशेष ईश्वरः। पुरुषपदं नित्यसिद्धचैतन्यगुणविशिष्टात्मपरम्, आत्मानशचानेके इतरत्रजीवपदवाच्याः। अस्मिन् सूत्रे पुरुषेति पदं “भगवानिति शब्दोऽयं तथा पुरुष इत्यपि, निरुपाधी च वर्तते वासुदेवे परात्मनि” इति पराशरपुराणे वासुदेवपरतयोक्तम्। विशेषस्तु “सहस्रशीर्षापुरुषेति” पुरुषसूक्तभाष्ये च स्पष्टमुक्तम्। जीवात्मन्यपि पुरुषशब्दः प्रयुज्यते। तत्रौपचारिकप्रयोग इति ज्ञेयम् यथा सिंहो माणवक इति। पुरि शेते इति पुरुषः। 'शीङ् शयने' पुरि पाञ्चभौतिकशरीरात्मके पत्तने शेते, सुखं निद्रातीत्यर्थः। ईदृशं शयनं जीवात्मनः परमात्मनश्च समम्। परन्तु तत्र शयानोऽपि परमात्मा नियन्तृभावेन दहरे शेते। “अनिद्रः सततं रामः सुप्तोऽपि च नरोत्तम” इति श्रीमद्रामायणमत्र प्रमाणम्। इतरस्तु कर्मणा बद्धःसन् सुखाद्यनुभवतीति विशेषः। तत्र स्थितोऽपि कुतो न बद्धः। प्राकृतशरीरैन्द्रियकमानसिकपरिणामेषु कुतो न सक्तः? अयमत्र समाधिः। सः सर्वदा आनन्दी। अन्ये प्राकृतगुणास्तत्र न प्रसरन्ति। षड्रसोपेताहारभोजनेन तृप्तस्य विशेषभोजने नापेक्षात्र तद्वत् परिपूर्णस्य पुरुषविशेषस्यान्तर्यामितया हृदि स्थितस्यापि न प्राकृतगुणभोगापेक्षा। अत्यन्तसन्निहिता अपि प्राकृता गुणा नान्तर्यामिणं बाधन्ते। यत् तेजस्वी ओजस्वी भ्राजस्वी च स भवति। तेजः प्रकाशसहितमौष्ण्यम्। ओज उत्सारणशक्तिः। भ्राजोऽवकाशनावकाशः। तेन सर्वनियन्ता भवति। इदं च रूपमात्यन्तिकैकान्तिकभक्तिमन्मनोमात्रगोचरम्। ईश्वरः पूर्वसूत्रोक्त इव वेदितव्यः। पुरुषविशेष इति पदं पुरुषोत्तम उत्तमपुरुष इत्यर्थकम्। अयमर्थः “उत्तमः पुरुषस्त्वन्यः परमात्मेत्युदाहृतः। यो लोकत्रयमाविश्य बिभर्त्यव्यय ईश्वर” इति साक्षाद्भगवतैव उक्तम्। “यस्मात् क्षरमतीतोऽहमक्षरादपि चोत्तमः। अतोऽस्ति लोके वैदे च प्रथितः पुरुषोत्तमः। '' इति गीतासूक्तिरिदं दृढीकरोति। क्षरः संसारी बद्धजीवः, अक्षरो मुक्तजीवः। ईश्वरः क्षराक्षरात्मकोऽन्यः। ईदृशेश्वरप्रणिधानमष्टाङ्गसहितभक्तिमतां यमनियमादिसमाधिमतां सर्वविधसमाधिरूपं करतलामलकवत् भवतति पराशरपूराणे “परः पराणां सकला न यत्र क्लेशादयः सन्ति परावरेशे” इत्यादौ स्पष्टमुक्तम् ।
+अस्मिन् शास्त्रे उत्तरत्र वक्ष्यमाणा अविद्यादयः क्लेशाः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+कर्माणि शास्त्रीयाण्यशास्त्रीयाणीति प्राक्तनकर्ममहिम्ना बोद्धव्यानि।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+"Disease, dullness, doubt, heedlessness, sloth, non-abstention, erroneous view, non-attainment of a stage, and instability
+</details>
+
+<details><summary>मूलम्</summary>
+
+कर्माणि शास्त्रीयाण्यशास्त्रीयाणीति प्राक्तनकर्ममहिम्ना बोद्धव्यानि।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+विपाकोऽवस्थाविशेषः परिणामविशेष इति तात्पर्यम्।  
+आशयो मनसि संस्काराणां मिश्रीभूय एकीकरणम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+— these scatterings of the mind are the obstacles." The obstacles. The obstacles stated in the "pratyak-cetanā-adhigama" sūtra, and their sequence, the sūtra-author sets forth in the obstacle-sūtra.
+</details>
+
+<details><summary>मूलम्</summary>
+
+विपाकोऽवस्थाविशेषः परिणामविशेष इति तात्पर्यम्।  
+आशयो मनसि संस्काराणां मिश्रीभूय एकीकरणम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+एतैरपरामृष्टस्तदन्तर्गतोऽपि तद्वियुक्तावाप्तसमस्तकामस्य सर्वदा परिपूर्णानन्दस्य कर्मफलसंयोगवियोगाभावः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+One who, though himself capable, does not approach the Lord of the world by the three instruments — the japa of the praṇava that denotes Him, the reflection upon its meaning, and meditation-contemplation
+</details>
+
+<details><summary>मूलम्</summary>
+
+एतैरपरामृष्टस्तदन्तर्गतोऽपि तद्वियुक्तावाप्तसमस्तकामस्य सर्वदा परिपूर्णानन्दस्य कर्मफलसंयोगवियोगाभावः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+परिपूर्णस्य भगवतः फलापेक्षायाः स्वत एव दूरोत्सारिताया ईश्वरसंयोगवियोगयोरप्रसक्ततया भूतभविष्यद्वर्तमानकालत्रयेऽपि सृष्टिस्थितिसंहारकालेषु च सर्वक्लेशपरामर्शसंभवो दूरोत्सरितः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+— him the obstacles to be stated, unobstructed, surrounding, afflict. But one who is incapable — even he, holding (the Lord) in mind, worships (Him) by mind alone; him the obstacles do not distress. Vyādhi (disease) is the special affliction in body, senses, and mind.
+</details>
+
+<details><summary>मूलम्</summary>
+
+परिपूर्णस्य भगवतः फलापेक्षायाः स्वत एव दूरोत्सारिताया ईश्वरसंयोगवियोगयोरप्रसक्ततया भूतभविष्यद्वर्तमानकालत्रयेऽपि सृष्टिस्थितिसंहारकालेषु च सर्वक्लेशपरामर्शसंभवो दूरोत्सरितः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+ईदृशक्लेशसबंन्धरहित इत्यर्थः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Styāna (dullness) is the non-performance of īśvara-praṇidhāna through the fault of attachment.
+</details>
+
+<details><summary>मूलम्</summary>
+
+ईदृशक्लेशसबंन्धरहित इत्यर्थः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+पुरुषविशेष ईश्वरः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Saṃśaya (doubt) is the deliberation of the form "is there an Īśvara
+</details>
+
+<details><summary>मूलम्</summary>
+
+पुरुषविशेष ईश्वरः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+पुरुषपदं नित्यसिद्धचैतन्यगुणविशिष्टात्मपरम्, आत्मानशचानेके इतरत्रजीवपदवाच्याः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+or not?", though set forth by the śāstras; or it may be of the form "does He remove our desired (ends) or not?" Pramāda (heedlessness) is inattentiveness, lack of faith.
+</details>
+
+<details><summary>मूलम्</summary>
+
+पुरुषपदं नित्यसिद्धचैतन्यगुणविशिष्टात्मपरम्, आत्मानशचानेके इतरत्रजीवपदवाच्याः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अस्मिन् सूत्रे पुरुषेति पदं “भगवानिति शब्दोऽयं तथा पुरुष इत्यपि, निरुपाधी च वर्तते वासुदेवे परात्मनि” इति पराशरपुराणे वासुदेवपरतयोक्तम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Ālasya (sloth) is non-performance at the time stated in the śāstra. Avirati (non-abstention) is the transgression of the restraint stated in the śāstra. Bhrānti-darśana (erroneous view) is the non-following of the bounds of the meaning of the śāstra.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अस्मिन् सूत्रे पुरुषेति पदं “भगवानिति शब्दोऽयं तथा पुरुष इत्यपि, निरुपाधी च वर्तते वासुदेवे परात्मनि” इति पराशरपुराणे वासुदेवपरतयोक्तम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+विशेषस्तु “सहस्रशीर्षापुरुषेति” पुरुषसूक्तभाष्ये च स्पष्टमुक्तम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Alabdha-bhūmikatva (non-attainment of a stage) is the abandonment of the Veda-stated (mode of) life, dress, speech, place, and so on.
+</details>
+
+<details><summary>मूलम्</summary>
+
+विशेषस्तु “सहस्रशीर्षापुरुषेति” पुरुषसूक्तभाष्ये च स्पष्टमुक्तम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+जीवात्मन्यपि पुरुषशब्दः प्रयुज्यते।  
+तत्रौपचारिकप्रयोग इति ज्ञेयम् यथा सिंहो माणवक इति। पुरि शेते इति पुरुषः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Anavasthitatva (instability) is willful conduct and irregular performance — thus the obstacles are stated as ninefold.
+</details>
+
+<details><summary>मूलम्</summary>
+
+जीवात्मन्यपि पुरुषशब्दः प्रयुज्यते।  
+तत्रौपचारिकप्रयोग इति ज्ञेयम् यथा सिंहो माणवक इति। पुरि शेते इति पुरुषः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+'शीङ् शयने' पुरि पाञ्चभौतिकशरीरात्मके पत्तने शेते, सुखं निद्रातीत्यर्थः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The affliction of the nine obstacles afflicts at the nine gates of the body, in order and out of order; and that is to be known only by experience.
+</details>
+
+<details><summary>मूलम्</summary>
+
+'शीङ् शयने' पुरि पाञ्चभौतिकशरीरात्मके पत्तने शेते, सुखं निद्रातीत्यर्थः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+ईदृशं शयनं जीवात्मनः परमात्मनश्च समम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+For the arising of devotion, purity of mind must necessarily be attained
+</details>
+
+<details><summary>मूलम्</summary>
+
+ईदृशं शयनं जीवात्मनः परमात्मनश्च समम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+परन्तु तत्र शयानोऽपि परमात्मा नियन्तृभावेन दहरे शेते।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+— even the self-yogins (adhyātma-yogin) accept this.
+</details>
+
+<details><summary>मूलम्</summary>
+
+परन्तु तत्र शयानोऽपि परमात्मा नियन्तृभावेन दहरे शेते।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+“अनिद्रः सततं रामः सुप्तोऽपि च नरोत्तम” इति श्रीमद्रामायणमत्र प्रमाणम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Devotion (bhakti) is a mental connection of a distinct kind (vijātīya). And that a connection resides in two (relata)
+</details>
+
+<details><summary>मूलम्</summary>
+
+“अनिद्रः सततं रामः सुप्तोऽपि च नरोत्तम” इति श्रीमद्रामायणमत्र प्रमाणम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+इतरस्तु कर्मणा बद्धःसन् सुखाद्यनुभवतीति विशेषः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+— here there is no dispute. And it is obtainable by pure mental activity.
+</details>
+
+<details><summary>मूलम्</summary>
+
+इतरस्तु कर्मणा बद्धःसन् सुखाद्यनुभवतीति विशेषः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तत्र स्थितोऽपि कुतो न बद्धः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+And such mental activity belongs only to an unstained embodied being.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तत्र स्थितोऽपि कुतो न बद्धः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+प्राकृतशरीरैन्द्रियकमानसिकपरिणामेषु कुतो न सक्तः? अयमत्र समाधिः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+And such a body is produced only by the taking of the śāstric sāttvika food. And not merely the taking of food, but its digestion too is required;
+</details>
+
+<details><summary>मूलम्</summary>
+
+प्राकृतशरीरैन्द्रियकमानसिकपरिणामेषु कुतो न सक्तः? अयमत्र समाधिः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+सः सर्वदा आनन्दी।  
+अन्ये प्राकृतगुणास्तत्र न प्रसरन्ति।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+for, from the digestion of food, the well-known power called health (ārogya), or luster (tejas), arises in the body.
+</details>
+
+<details><summary>मूलम्</summary>
+
+सः सर्वदा आनन्दी।  
+अन्ये प्राकृतगुणास्तत्र न प्रसरन्ति।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+षड्रसोपेताहारभोजनेन तृप्तस्य विशेषभोजने नापेक्षात्र तद्वत् परिपूर्णस्य पुरुषविशेषस्यान्तर्यामितया हृदि स्थितस्यापि न प्राकृतगुणभोगापेक्षा।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+For the accomplishing of digestion, though there are many good means, considering that they are inadequate (compared) to a limited diet, the Lord Patañjali
+</details>
+
+<details><summary>मूलम्</summary>
+
+षड्रसोपेताहारभोजनेन तृप्तस्य विशेषभोजने नापेक्षात्र तद्वत् परिपूर्णस्य पुरुषविशेषस्यान्तर्यामितया हृदि स्थितस्यापि न प्राकृतगुणभोगापेक्षा।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अत्यन्तसन्निहिता अपि प्राकृता गुणा नान्तर्यामिणं बाधन्ते।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+— for the accomplishing of a pure body needed for the enjoyment of worldly and otherworldly objects (i.e., for both enjoyment and liberation)
+</details>
+
+<details><summary>मूलम्</summary>
+
+अत्यन्तसन्निहिता अपि प्राकृता गुणा नान्तर्यामिणं बाधन्ते।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यत् तेजस्वी ओजस्वी भ्राजस्वी च स भवति।  
+तेजः प्रकाशसहितमौष्ण्यम्। ओज उत्सारणशक्तिः। भ्राजोऽवकाशनावकाशः। तेन सर्वनियन्ता भवति।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+— stated, with (their proper) restraints, among the eight kinds of yoga-limbs, the four chief ones by the names yama, niyama, āsana, and prāṇāyāma
+</details>
+
+<details><summary>मूलम्</summary>
+
+यत् तेजस्वी ओजस्वी भ्राजस्वी च स भवति।  
+तेजः प्रकाशसहितमौष्ण्यम्। ओज उत्सारणशक्तिः। भ्राजोऽवकाशनावकाशः। तेन सर्वनियन्ता भवति।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+इदं च रूपमात्यन्तिकैकान्तिकभक्तिमन्मनोमात्रगोचरम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+— the various yoga-limbs (which are) bodily, verbal, and mental actions.
+</details>
+
+<details><summary>मूलम्</summary>
+
+इदं च रूपमात्यन्तिकैकान्तिकभक्तिमन्मनोमात्रगोचरम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+ईश्वरः पूर्वसूत्रोक्त इव वेदितव्यः।  
+पुरुषविशेष इति पदं पुरुषोत्तम उत्तमपुरुष इत्यर्थकम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The power in the form of health, or luster, that arises in the body by the four previously-stated limbs does not arise by other various means practiced with much expenditure of wealth and the like.
+</details>
+
+<details><summary>मूलम्</summary>
+
+ईश्वरः पूर्वसूत्रोक्त इव वेदितव्यः।  
+पुरुषविशेष इति पदं पुरुषोत्तम उत्तमपुरुष इत्यर्थकम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अयमर्थः “उत्तमः पुरुषस्त्वन्यः परमात्मेत्युदाहृतः। यो लोकत्रयमाविश्य बिभर्त्यव्यय ईश्वर” इति साक्षाद्भगवतैव उक्तम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+In the body the vital power (prāṇa-śakti) is one, the external-sense power is another; and contrary to these two, the citta-power is another. When these three powers, mutually opposed, becoming united, spreading unimpededly through the ninety-six bone-joints and the innumerable knots (granthi)
+</details>
+
+<details><summary>मूलम्</summary>
+
+अयमर्थः “उत्तमः पुरुषस्त्वन्यः परमात्मेत्युदाहृतः। यो लोकत्रयमाविश्य बिभर्त्यव्यय ईश्वर” इति साक्षाद्भगवतैव उक्तम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+“यस्मात् क्षरमतीतोऽहमक्षरादपि चोत्तमः। अतोऽस्ति लोके वैदे च प्रथितः पुरुषोत्तमः। '' इति गीतासूक्तिरिदं दृढीकरोति। क्षरः संसारी बद्धजीवः, अक्षरो मुक्तजीवः। ईश्वरः क्षराक्षरात्मकोऽन्यः। ईदृशेश्वरप्रणिधानमष्टाङ्गसहितभक्तिमतां यमनियमादिसमाधिमतां सर्वविधसमाधिरूपं करतलामलकवत् भवतति पराशरपूराणे “परः पराणां सकला न यत्र क्लेशादयः सन्ति परावरेशे” इत्यादौ स्पष्टमुक्तम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+— which grow and diminish in accordance with the respective age — that exist within the body common to woman and man, and through the channels (nāḍī), veins (sirā), arteries (dhamanī), and knots, produce in the body modifications in the form of "not too fat, not too thin, not too tall, not too short"
+</details>
+
+<details><summary>मूलम्</summary>
+
+“यस्मात् क्षरमतीतोऽहमक्षरादपि चोत्तमः। अतोऽस्ति लोके वैदे च प्रथितः पुरुषोत्तमः। '' इति गीतासूक्तिरिदं दृढीकरोति। क्षरः संसारी बद्धजीवः, अक्षरो मुक्तजीवः। ईश्वरः क्षराक्षरात्मकोऽन्यः। ईदृशेश्वरप्रणिधानमष्टाङ्गसहितभक्तिमतां यमनियमादिसमाधिमतां सर्वविधसमाधिरूपं करतलामलकवत् भवतति पराशरपूराणे “परः पराणां सकला न यत्र क्लेशादयः सन्ति परावरेशे” इत्यादौ स्पष्टमुक्तम् ।
 </details>
 
 </details>
@@ -4111,38 +10236,407 @@ The word "eka" makes known the Lord
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-व्याधिः शरीरेन्द्रियचेतस्सु विशेषेण पीडनम्। स्त्यानं, सङ्गदोषात्तदननुष्ठानमीश्वरप्रणिधानस्य। संशयः, ईश्वरोऽस्ति न वेत्याकारो विचिकित्सा शास्त्रैः प्रतिपादितोऽपि स अस्मदिष्टान् निवारयति वा न वा इत्येवंरूपोऽपि वा स्यात्। प्रमादोऽनवहितत्वमश्रद्धा। आलस्यं, शास्त्रोक्तकालेऽननुष्ठानम्। अविरतिः शास्त्रोक्तनियमोल्लङ्घनम्। भ्रान्तिदर्शनं शास्त्रार्थमर्यादाननुसरणम्। अलब्धभूमिकत्वं वेदोक्तजीवनवेषभाषास्थानादिविसर्जनम्। अनवस्थितत्वं यथेष्टाचरणमनियतानुष्ठानञ्चेति नवधा अन्तरायाः प्रोक्ताः। नवान्तरायबाधा शरीरस्य नवद्वारेषु क्रमव्युत्क्रमाभ्यां पीडयन्ति। तच्चानुभवमात्रवेद्यम् ।
+व्याधिः शरीरेन्द्रियचेतस्सु विशेषेण पीडनम्।  
+स्त्यानं, सङ्गदोषात्तदननुष्ठानमीश्वरप्रणिधानस्य।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-— these are the authority here. The word "tattva" makes known (the Lord who is) unchanging in all times, all places, and all states, of perfect bliss, endowed with all auspicious qualities, a treasure of boundless generosity, compassion, and knowledge. The continuous practice of such a "tattva" is necessary for yoga-practitioners; by that, all the diseases existing on the surface of the earth are reduced to ashes — this was made clear in the previous sūtra, "tataḥ pratyak-cetanā...," which makes known the fruit of the japa of the praṇava that denotes the Lord and the reflection upon the meaning of the praṇava. The sequence of the treatment of disease by yoga was of such a form. Though the Lord Patañjali knows this, because of the decline of the practice of the Vedic dharma with the difference of the ages, for the sake of all people, men and women, in the world, he expounds in the second pāda (the Sādhana-pāda) the easiest sequence of disease-treatment, by "tapaḥ svādhyāya..." and so on. By this much of the treatise it is determined that diseases are opposed to happiness.
+— these are the authority here. The word "tattva" makes known (the Lord who is) unchanging in all times, all places, and all states, of perfect bliss, endowed with all auspicious qualities, a treasure of boundless generosity, compassion, and knowledge.
 </details>
 
 <details><summary>मूलम्</summary>
 
-व्याधिः शरीरेन्द्रियचेतस्सु विशेषेण पीडनम्। स्त्यानं, सङ्गदोषात्तदननुष्ठानमीश्वरप्रणिधानस्य। संशयः, ईश्वरोऽस्ति न वेत्याकारो विचिकित्सा शास्त्रैः प्रतिपादितोऽपि स अस्मदिष्टान् निवारयति वा न वा इत्येवंरूपोऽपि वा स्यात्। प्रमादोऽनवहितत्वमश्रद्धा। आलस्यं, शास्त्रोक्तकालेऽननुष्ठानम्। अविरतिः शास्त्रोक्तनियमोल्लङ्घनम्। भ्रान्तिदर्शनं शास्त्रार्थमर्यादाननुसरणम्। अलब्धभूमिकत्वं वेदोक्तजीवनवेषभाषास्थानादिविसर्जनम्। अनवस्थितत्वं यथेष्टाचरणमनियतानुष्ठानञ्चेति नवधा अन्तरायाः प्रोक्ताः। नवान्तरायबाधा शरीरस्य नवद्वारेषु क्रमव्युत्क्रमाभ्यां पीडयन्ति। तच्चानुभवमात्रवेद्यम् ।
+व्याधिः शरीरेन्द्रियचेतस्सु विशेषेण पीडनम्।  
+स्त्यानं, सङ्गदोषात्तदननुष्ठानमीश्वरप्रणिधानस्य।
 </details>
 
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-भक्त्युत्पत्तये मनोनैर्मल्यमवश्यं संपादनीयमित्यध्यात्मयोगिनोऽप्यङ्गीकुर्वन्ति। भक्तिर्नाम विजातीयमानसिकसंबन्धः। संबन्धश्च द्विष्ठ इत्यत्र न विवादः। स च निर्मलमानसिकक्रियालभ्यः। मानसिकी क्रिया हि तादृशी निष्कलङ्कदेहिन एव। तादृशदेहश्च शास्त्रीयसात्त्विकाहारसेवनमात्रजन्यः। न केवलं सेवितस्याहारस्य जीर्णताप्यपेक्ष्यते। आहारजीर्णाद्धि सुप्रसिद्धा आरोग्यनामिका शक्तिस्तेजो वा देहे उत्पद्यते। जीर्णतासंपादनाय सन्तोऽपि बहुवो उपाया मितद्रव्यात् नाचरणायालं भवन्तीति मन्वानेन भगवता पतञ्जलिना ऐहिकामुष्मिकविषयभोगायं निर्मलदेहसिद्ध्यर्थमष्टविधयोगाङ्गेषु चत्वारि प्राधान्येन यमनियमासनप्राणायामेत्येतैर्नामभिः शारीरवाचिकमानसिककर्माणि विचित्राणि योगाङ्गानीति सनियमं प्रोक्तम्। आरोग्यरूपशक्तिस्तेजो वा पूर्वोक्तैश्चतुर्भिरङ्गैर्यादृशी जायते शरीरे, तादशी इतरैर्नानाविधैर्बहुधनव्ययादिभिश्चानुष्ठितादिभिर्नैव जायते। शरीरे प्राणशक्तिरन्या बाह्येन्द्रियशक्तिरन्या आभ्यां द्वाभ्यां विपरीता चित्तशक्तिरन्या। यदा ह्येतास्तिस्रः शक्तयः परस्पर्मविरोधं सङ्घीभूय स्त्रीपुरुषसाधारणशरीरान्तर्वर्तिषु षण्णवत्यस्थिसंधिष्वसंख्याकग्रन्थिषु च तत्तद्वयोनुगुणवृद्धिं ह्रासं च प्राप्तेषु नाडीसिराधमनीग्रन्थिष्वनर्गलं व्याप्य शरीरे नातिस्थौल्यनातिकार्श्यनातिदीर्घनातिवामनरूपान् विकारान् कुर्वन्ति तदा ताश्शक्तयः शरीरदृढारोग्यकारिण्य इत्यसंशयं वक्तुं शक्नुमः। तादृक् चतुराङ्गानुष्ठानं देहिनः न सर्वास्ववस्थासु बाल्यकौमारयौवनवार्धक्यरूपासु स्त्रीषु वा पुरुषेषु वा कर्तुं शक्नुयुर्न वेति। स्वस्वधीभिरवगत्य यस्यामवस्थायां यादृश्यङ्गेषु शक्तिरुत्थिता तयैव शक्त्या तदनुष्ठानं कर्तव्यं, तत्तु अत्यन्ताननुष्ठानं नो वा अत्यनुष्ठानमित्येतत्सर्वं अनुक्तमन्यतो ग्राह्यमिति नीत्याभगवद्गीतायां “नात्यश्नतस्तु योगोऽस्ति ………” इत्यादिभिर्वचनैश्चोह्यम्। यथा चतुर्ष्वाश्रमेषु तद्धर्मेषूत्तराश्रमप्राप्तेषु कतिपये पूर्वाश्रमधर्मास्त्यज्यन्ते, एवं चतुर्व्यवस्थासु पूर्वपूर्वावस्थानुष्ठितयोगधर्माणां संग्रहेणानुष्ठानम्। यथा सर्वाश्रमेषु ब्रह्मचर्यधर्मः पातिव्रत्यधर्मश्चानुस्यूतौ भातः, एवंयोगाङ्गानुष्ठानक्रमेषु सर्वासु शरीरावस्थासु ब्रह्मचर्यपातिव्रत्यपालनपूर्वकत्रैकालिककर्मसु प्रणायामो जगदीश्वरप्रतिपादकप्रणवतदर्थानुसंधानतध्यानानि च कुर्वतामन्तराया नैव भवन्तीति योगरहस्यकाराणां श्रीमन्नाथमुनीनामाशयः। “प्रणायामेन पवने प्रत्याहारेण चेन्द्रियं वशीकृत” मिति विष्णुपुराणवचनं प्रमाणं भवति ।
+संशयः, ईश्वरोऽस्ति न वेत्याकारो विचिकित्सा शास्त्रैः प्रतिपादितोऽपि स अस्मदिष्टान् निवारयति वा न वा इत्येवंरूपोऽपि वा स्यात्।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-Here too, for the removal of mental disease, some easy means are stated by the sūtras "pracchardana..." and the rest. All this is elucidated by Parāśara, the grandson of Vasiṣṭha, in his own Purāṇa, together with the names of diseases and the methods of their removal, in the story-narrative of the dialogue of Khāṇḍikya and Keśidhvaja. And this is not to be forgotten: that by all yoga-practitioners and yoga-teachers, no scope for illness should ever be given in their own bodies. And moreover, at the time of the practice of the yoga-limbs, one should follow the sage-tradition (ārṣa saṃpradāya) alone. maitrī-karuṇā-muditopekṣāṇāṃ sukha-duḥkha-puṇyāpuṇya-viṣayāṇāṃ bhāvanātaś citta-prasādanam ‖ 33 ‖ "The mind is made serene by cultivating friendliness, compassion, gladness, and equanimity toward (those who are) happy, suffering, meritorious, and unmeritorious." The state of being a friend (mitra) is friendliness (maitrī); the meaning is affection (sneha). "Contemplation" (bhāvana) is the firm transformation of the mind, in the form of the external object, produced by the contact of the external senses (with objects). Having practiced such affection-contemplation toward objects (persons) who are happy, one who is thereby satisfied gradually becomes far from suffering. In the same way, the contemplation of compassion (karuṇā) is to be practiced toward the suffering; the contemplation of gladness (muditā) toward objects of merit (the virtuous); and the contemplation of equanimity (upekṣā) toward objects of demerit (the wicked). By the power of such counteractive means, the purification of the mental stain (kalmaṣa) comes about. pracchardana-vidhāraṇābhyāṃ vā prāṇasya ‖ 34 ‖ "Or (the mind is steadied) by the expulsion and retention of the breath." Pracchardana is the expelling outward of the air of the belly (koṣṭha); this is to be done neither too forcefully nor too slowly. Vidhāraṇa means the drinking of pure external air by the tongue, the lips, and the nose. By the tongue — the śītalī; by the lips — the sītkārī: these are the names of the two acts of drinking. Of the expelled air there is not a retention (dhāraṇa) immediately after; and of the drunk air there is not an expelling (vamana) immediately after; both being done (only) with the placing of a moment's (interval), the expelling and the drinking become fruit-giving. These two, pracchardana and vidhāraṇa, are to be practiced twenty-four times per watch (yāma) by beginners. All the other acts (done with excessive force, etc.) are prohibited. And the food should be sweet, like milk and the rest. Only liquid food is to be used, not solid. "Of the prāṇa" means: the pracchardana and vidhāraṇa of the prāṇa existing in one's own body are not to be done by any instrument (yantra) and the like
+The continuous practice of such a "tattva" is necessary for yoga-practitioners; by that, all the diseases existing on the surface of the earth are reduced to ashes — this was made clear in the previous sūtra, "tataḥ pratyak-cetanā...,"
 </details>
 
 <details><summary>मूलम्</summary>
 
-भक्त्युत्पत्तये मनोनैर्मल्यमवश्यं संपादनीयमित्यध्यात्मयोगिनोऽप्यङ्गीकुर्वन्ति। भक्तिर्नाम विजातीयमानसिकसंबन्धः। संबन्धश्च द्विष्ठ इत्यत्र न विवादः। स च निर्मलमानसिकक्रियालभ्यः। मानसिकी क्रिया हि तादृशी निष्कलङ्कदेहिन एव। तादृशदेहश्च शास्त्रीयसात्त्विकाहारसेवनमात्रजन्यः। न केवलं सेवितस्याहारस्य जीर्णताप्यपेक्ष्यते। आहारजीर्णाद्धि सुप्रसिद्धा आरोग्यनामिका शक्तिस्तेजो वा देहे उत्पद्यते। जीर्णतासंपादनाय सन्तोऽपि बहुवो उपाया मितद्रव्यात् नाचरणायालं भवन्तीति मन्वानेन भगवता पतञ्जलिना ऐहिकामुष्मिकविषयभोगायं निर्मलदेहसिद्ध्यर्थमष्टविधयोगाङ्गेषु चत्वारि प्राधान्येन यमनियमासनप्राणायामेत्येतैर्नामभिः शारीरवाचिकमानसिककर्माणि विचित्राणि योगाङ्गानीति सनियमं प्रोक्तम्। आरोग्यरूपशक्तिस्तेजो वा पूर्वोक्तैश्चतुर्भिरङ्गैर्यादृशी जायते शरीरे, तादशी इतरैर्नानाविधैर्बहुधनव्ययादिभिश्चानुष्ठितादिभिर्नैव जायते। शरीरे प्राणशक्तिरन्या बाह्येन्द्रियशक्तिरन्या आभ्यां द्वाभ्यां विपरीता चित्तशक्तिरन्या। यदा ह्येतास्तिस्रः शक्तयः परस्पर्मविरोधं सङ्घीभूय स्त्रीपुरुषसाधारणशरीरान्तर्वर्तिषु षण्णवत्यस्थिसंधिष्वसंख्याकग्रन्थिषु च तत्तद्वयोनुगुणवृद्धिं ह्रासं च प्राप्तेषु नाडीसिराधमनीग्रन्थिष्वनर्गलं व्याप्य शरीरे नातिस्थौल्यनातिकार्श्यनातिदीर्घनातिवामनरूपान् विकारान् कुर्वन्ति तदा ताश्शक्तयः शरीरदृढारोग्यकारिण्य इत्यसंशयं वक्तुं शक्नुमः। तादृक् चतुराङ्गानुष्ठानं देहिनः न सर्वास्ववस्थासु बाल्यकौमारयौवनवार्धक्यरूपासु स्त्रीषु वा पुरुषेषु वा कर्तुं शक्नुयुर्न वेति। स्वस्वधीभिरवगत्य यस्यामवस्थायां यादृश्यङ्गेषु शक्तिरुत्थिता तयैव शक्त्या तदनुष्ठानं कर्तव्यं, तत्तु अत्यन्ताननुष्ठानं नो वा अत्यनुष्ठानमित्येतत्सर्वं अनुक्तमन्यतो ग्राह्यमिति नीत्याभगवद्गीतायां “नात्यश्नतस्तु योगोऽस्ति ………” इत्यादिभिर्वचनैश्चोह्यम्। यथा चतुर्ष्वाश्रमेषु तद्धर्मेषूत्तराश्रमप्राप्तेषु कतिपये पूर्वाश्रमधर्मास्त्यज्यन्ते, एवं चतुर्व्यवस्थासु पूर्वपूर्वावस्थानुष्ठितयोगधर्माणां संग्रहेणानुष्ठानम्। यथा सर्वाश्रमेषु ब्रह्मचर्यधर्मः पातिव्रत्यधर्मश्चानुस्यूतौ भातः, एवंयोगाङ्गानुष्ठानक्रमेषु सर्वासु शरीरावस्थासु ब्रह्मचर्यपातिव्रत्यपालनपूर्वकत्रैकालिककर्मसु प्रणायामो जगदीश्वरप्रतिपादकप्रणवतदर्थानुसंधानतध्यानानि च कुर्वतामन्तराया नैव भवन्तीति योगरहस्यकाराणां श्रीमन्नाथमुनीनामाशयः। “प्रणायामेन पवने प्रत्याहारेण चेन्द्रियं वशीकृत” मिति विष्णुपुराणवचनं प्रमाणं भवति ।
+संशयः, ईश्वरोऽस्ति न वेत्याकारो विचिकित्सा शास्त्रैः प्रतिपादितोऽपि स अस्मदिष्टान् निवारयति वा न वा इत्येवंरूपोऽपि वा स्यात्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+प्रमादोऽनवहितत्वमश्रद्धा।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+which makes known the fruit of the japa of the praṇava
+</details>
+
+<details><summary>मूलम्</summary>
+
+प्रमादोऽनवहितत्वमश्रद्धा।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+आलस्यं, शास्त्रोक्तकालेऽननुष्ठानम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+that denotes the Lord and the reflection upon the meaning of the praṇava.
+</details>
+
+<details><summary>मूलम्</summary>
+
+आलस्यं, शास्त्रोक्तकालेऽननुष्ठानम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अविरतिः शास्त्रोक्तनियमोल्लङ्घनम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The sequence of the treatment of disease by yoga was of such a form.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अविरतिः शास्त्रोक्तनियमोल्लङ्घनम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+भ्रान्तिदर्शनं शास्त्रार्थमर्यादाननुसरणम्।  
+अलब्धभूमिकत्वं वेदोक्तजीवनवेषभाषास्थानादिविसर्जनम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Though the Lord Patañjali knows this, because of the decline of the practice of the Vedic dharma with the difference of the ages, for the sake of all people,
+</details>
+
+<details><summary>मूलम्</summary>
+
+भ्रान्तिदर्शनं शास्त्रार्थमर्यादाननुसरणम्।  
+अलब्धभूमिकत्वं वेदोक्तजीवनवेषभाषास्थानादिविसर्जनम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अनवस्थितत्वं यथेष्टाचरणमनियतानुष्ठानञ्चेति नवधा अन्तरायाः प्रोक्ताः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+men and women, in the world, he expounds in the second pāda (the Sādhana-pāda) the easiest sequence of disease-treatment, by "tapaḥ svādhyāya..."
+</details>
+
+<details><summary>मूलम्</summary>
+
+अनवस्थितत्वं यथेष्टाचरणमनियतानुष्ठानञ्चेति नवधा अन्तरायाः प्रोक्ताः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नवान्तरायबाधा शरीरस्य नवद्वारेषु क्रमव्युत्क्रमाभ्यां पीडयन्ति।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+and so on. By this much of the treatise it is determined
+</details>
+
+<details><summary>मूलम्</summary>
+
+नवान्तरायबाधा शरीरस्य नवद्वारेषु क्रमव्युत्क्रमाभ्यां पीडयन्ति।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तच्चानुभवमात्रवेद्यम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+that diseases are opposed to happiness.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तच्चानुभवमात्रवेद्यम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+भक्त्युत्पत्तये मनोनैर्मल्यमवश्यं संपादनीयमित्यध्यात्मयोगिनोऽप्यङ्गीकुर्वन्ति।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Here too, for the removal of mental disease, some easy means are stated by the sūtras "pracchardana..." and the rest.
+</details>
+
+<details><summary>मूलम्</summary>
+
+भक्त्युत्पत्तये मनोनैर्मल्यमवश्यं संपादनीयमित्यध्यात्मयोगिनोऽप्यङ्गीकुर्वन्ति।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+भक्तिर्नाम विजातीयमानसिकसंबन्धः।  
+संबन्धश्च द्विष्ठ इत्यत्र न विवादः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+All this is elucidated by Parāśara, the grandson of Vasiṣṭha, in his own Purāṇa, together with the names of diseases and the methods of their removal,
+</details>
+
+<details><summary>मूलम्</summary>
+
+भक्तिर्नाम विजातीयमानसिकसंबन्धः।  
+संबन्धश्च द्विष्ठ इत्यत्र न विवादः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+स च निर्मलमानसिकक्रियालभ्यः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+in the story-narrative of the dialogue of Khāṇḍikya and Keśidhvaja.
+</details>
+
+<details><summary>मूलम्</summary>
+
+स च निर्मलमानसिकक्रियालभ्यः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+मानसिकी क्रिया हि तादृशी निष्कलङ्कदेहिन एव।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+And this is not to be forgotten: that by all yoga-practitioners and yoga-teachers,
+</details>
+
+<details><summary>मूलम्</summary>
+
+मानसिकी क्रिया हि तादृशी निष्कलङ्कदेहिन एव।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तादृशदेहश्च शास्त्रीयसात्त्विकाहारसेवनमात्रजन्यः।  
+न केवलं सेवितस्याहारस्य जीर्णताप्यपेक्ष्यते।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+no scope for illness should ever be given in their own bodies. And moreover, at the time of the practice of the yoga-limbs, one should follow the sage-tradition (ārṣa saṃpradāya) alone.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तादृशदेहश्च शास्त्रीयसात्त्विकाहारसेवनमात्रजन्यः।  
+न केवलं सेवितस्याहारस्य जीर्णताप्यपेक्ष्यते।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+आहारजीर्णाद्धि सुप्रसिद्धा आरोग्यनामिका शक्तिस्तेजो वा देहे उत्पद्यते।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+maitrī-karuṇā-muditopekṣāṇāṃ sukha-duḥkha-puṇyāpuṇya-viṣayāṇāṃ bhāvanātaś citta-prasādanam ‖ 33 ‖
+</details>
+
+<details><summary>मूलम्</summary>
+
+आहारजीर्णाद्धि सुप्रसिद्धा आरोग्यनामिका शक्तिस्तेजो वा देहे उत्पद्यते।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+जीर्णतासंपादनाय सन्तोऽपि बहुवो उपाया मितद्रव्यात् नाचरणायालं भवन्तीति मन्वानेन भगवता पतञ्जलिना ऐहिकामुष्मिकविषयभोगायं निर्मलदेहसिद्ध्यर्थमष्टविधयोगाङ्गेषु चत्वारि प्राधान्येन यमनियमासनप्राणायामेत्येतैर्नामभिः शारीरवाचिकमानसिककर्माणि विचित्राणि योगाङ्गानीति सनियमं प्रोक्तम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+"The mind is made serene by cultivating friendliness, compassion, gladness, and equanimity toward (those who are) happy, suffering, meritorious, and unmeritorious." The state of being a friend (mitra) is friendliness (maitrī); the meaning is affection (sneha). "Contemplation" (bhāvana) is the firm transformation of the mind, in the form of the external object, produced by the contact of the external senses (with objects). Having practiced such affection-contemplation toward objects (persons) who are happy, one who is thereby satisfied gradually becomes far from suffering.
+</details>
+
+<details><summary>मूलम्</summary>
+
+जीर्णतासंपादनाय सन्तोऽपि बहुवो उपाया मितद्रव्यात् नाचरणायालं भवन्तीति मन्वानेन भगवता पतञ्जलिना ऐहिकामुष्मिकविषयभोगायं निर्मलदेहसिद्ध्यर्थमष्टविधयोगाङ्गेषु चत्वारि प्राधान्येन यमनियमासनप्राणायामेत्येतैर्नामभिः शारीरवाचिकमानसिककर्माणि विचित्राणि योगाङ्गानीति सनियमं प्रोक्तम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+आरोग्यरूपशक्तिस्तेजो वा पूर्वोक्तैश्चतुर्भिरङ्गैर्यादृशी जायते शरीरे, तादशी इतरैर्नानाविधैर्बहुधनव्ययादिभिश्चानुष्ठितादिभिर्नैव जायते।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+In the same way, the contemplation of compassion (karuṇā) is to be practiced toward the suffering; the contemplation of gladness (muditā) toward objects of merit (the virtuous); and the contemplation of equanimity (upekṣā) toward objects of demerit (the wicked).
+</details>
+
+<details><summary>मूलम्</summary>
+
+आरोग्यरूपशक्तिस्तेजो वा पूर्वोक्तैश्चतुर्भिरङ्गैर्यादृशी जायते शरीरे, तादशी इतरैर्नानाविधैर्बहुधनव्ययादिभिश्चानुष्ठितादिभिर्नैव जायते।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+शरीरे प्राणशक्तिरन्या बाह्येन्द्रियशक्तिरन्या आभ्यां द्वाभ्यां विपरीता चित्तशक्तिरन्या।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+By the power of such counteractive means, the purification of the mental stain (kalmaṣa) comes about. pracchardana-vidhāraṇābhyāṃ vā prāṇasya ‖ 34 ‖ "Or (the mind is steadied) by the expulsion and retention of the breath."
+</details>
+
+<details><summary>मूलम्</summary>
+
+शरीरे प्राणशक्तिरन्या बाह्येन्द्रियशक्तिरन्या आभ्यां द्वाभ्यां विपरीता चित्तशक्तिरन्या।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यदा ह्येतास्तिस्रः शक्तयः परस्पर्मविरोधं सङ्घीभूय स्त्रीपुरुषसाधारणशरीरान्तर्वर्तिषु षण्णवत्यस्थिसंधिष्वसंख्याकग्रन्थिषु च तत्तद्वयोनुगुणवृद्धिं ह्रासं च प्राप्तेषु नाडीसिराधमनीग्रन्थिष्वनर्गलं व्याप्य शरीरे नातिस्थौल्यनातिकार्श्यनातिदीर्घनातिवामनरूपान् विकारान् कुर्वन्ति तदा ताश्शक्तयः शरीरदृढारोग्यकारिण्य इत्यसंशयं वक्तुं शक्नुमः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Pracchardana is the expelling outward of the air of the belly (koṣṭha); this is to be done neither too forcefully nor too slowly. Vidhāraṇa means the drinking of pure external air by the tongue, the lips, and the nose. By the tongue — the śītalī; by the lips — the sītkārī: these are the names of the two acts of drinking. Of the expelled air there is not a retention (dhāraṇa) immediately after;
+</details>
+
+<details><summary>मूलम्</summary>
+
+यदा ह्येतास्तिस्रः शक्तयः परस्पर्मविरोधं सङ्घीभूय स्त्रीपुरुषसाधारणशरीरान्तर्वर्तिषु षण्णवत्यस्थिसंधिष्वसंख्याकग्रन्थिषु च तत्तद्वयोनुगुणवृद्धिं ह्रासं च प्राप्तेषु नाडीसिराधमनीग्रन्थिष्वनर्गलं व्याप्य शरीरे नातिस्थौल्यनातिकार्श्यनातिदीर्घनातिवामनरूपान् विकारान् कुर्वन्ति तदा ताश्शक्तयः शरीरदृढारोग्यकारिण्य इत्यसंशयं वक्तुं शक्नुमः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तादृक् चतुराङ्गानुष्ठानं देहिनः न सर्वास्ववस्थासु बाल्यकौमारयौवनवार्धक्यरूपासु स्त्रीषु वा पुरुषेषु वा कर्तुं शक्नुयुर्न वेति।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+and of the drunk air there is not an expelling (vamana) immediately after; both being done (only) with the placing of a moment's (interval), the expelling and the drinking become fruit-giving.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तादृक् चतुराङ्गानुष्ठानं देहिनः न सर्वास्ववस्थासु बाल्यकौमारयौवनवार्धक्यरूपासु स्त्रीषु वा पुरुषेषु वा कर्तुं शक्नुयुर्न वेति।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+स्वस्वधीभिरवगत्य यस्यामवस्थायां यादृश्यङ्गेषु शक्तिरुत्थिता तयैव शक्त्या तदनुष्ठानं कर्तव्यं, तत्तु अत्यन्ताननुष्ठानं नो वा अत्यनुष्ठानमित्येतत्सर्वं अनुक्तमन्यतो ग्राह्यमिति नीत्याभगवद्गीतायां “नात्यश्नतस्तु योगोऽस्ति ………” इत्यादिभिर्वचनैश्चोह्यम्। यथा चतुर्ष्वाश्रमेषु तद्धर्मेषूत्तराश्रमप्राप्तेषु कतिपये पूर्वाश्रमधर्मास्त्यज्यन्ते, एवं चतुर्व्यवस्थासु पूर्वपूर्वावस्थानुष्ठितयोगधर्माणां संग्रहेणानुष्ठानम्। यथा सर्वाश्रमेषु ब्रह्मचर्यधर्मः पातिव्रत्यधर्मश्चानुस्यूतौ भातः, एवंयोगाङ्गानुष्ठानक्रमेषु सर्वासु शरीरावस्थासु ब्रह्मचर्यपातिव्रत्यपालनपूर्वकत्रैकालिककर्मसु प्रणायामो जगदीश्वरप्रतिपादकप्रणवतदर्थानुसंधानतध्यानानि च कुर्वतामन्तराया नैव भवन्तीति योगरहस्यकाराणां श्रीमन्नाथमुनीनामाशयः। “प्रणायामेन पवने प्रत्याहारेण चेन्द्रियं वशीकृत” मिति विष्णुपुराणवचनं प्रमाणं भवति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+These two, pracchardana and vidhāraṇa, are to be practiced twenty-four times per watch (yāma) by beginners. All the other acts (done with excessive force, etc.) are prohibited. And the food should be sweet, like milk and the rest. Only liquid food is to be used, not solid. "Of the prāṇa" means: the pracchardana and vidhāraṇa of the prāṇa existing in one's own body are not to be done by any instrument (yantra) and the like
+</details>
+
+<details><summary>मूलम्</summary>
+
+स्वस्वधीभिरवगत्य यस्यामवस्थायां यादृश्यङ्गेषु शक्तिरुत्थिता तयैव शक्त्या तदनुष्ठानं कर्तव्यं, तत्तु अत्यन्ताननुष्ठानं नो वा अत्यनुष्ठानमित्येतत्सर्वं अनुक्तमन्यतो ग्राह्यमिति नीत्याभगवद्गीतायां “नात्यश्नतस्तु योगोऽस्ति ………” इत्यादिभिर्वचनैश्चोह्यम्। यथा चतुर्ष्वाश्रमेषु तद्धर्मेषूत्तराश्रमप्राप्तेषु कतिपये पूर्वाश्रमधर्मास्त्यज्यन्ते, एवं चतुर्व्यवस्थासु पूर्वपूर्वावस्थानुष्ठितयोगधर्माणां संग्रहेणानुष्ठानम्। यथा सर्वाश्रमेषु ब्रह्मचर्यधर्मः पातिव्रत्यधर्मश्चानुस्यूतौ भातः, एवंयोगाङ्गानुष्ठानक्रमेषु सर्वासु शरीरावस्थासु ब्रह्मचर्यपातिव्रत्यपालनपूर्वकत्रैकालिककर्मसु प्रणायामो जगदीश्वरप्रतिपादकप्रणवतदर्थानुसंधानतध्यानानि च कुर्वतामन्तराया नैव भवन्तीति योगरहस्यकाराणां श्रीमन्नाथमुनीनामाशयः। “प्रणायामेन पवने प्रत्याहारेण चेन्द्रियं वशीकृत” मिति विष्णुपुराणवचनं प्रमाणं भवति ।
 </details>
 
 </details>
@@ -4151,19 +10645,137 @@ Here too, for the removal of mental disease, some easy means are stated by the s
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यादृशो मानसव्यापारः खं दहराकाशं दुष्ठं कलुषं करोति स दुःखपदवाच्यः। दुष्ठं च तत् मनश्च दुर्मनः। दुर्मनसो भावः दौर्मनस्यम्। मनसि दौष्ठ्यं नाम प्राकृतसत्त्वरजस्तमांसि गुणाः प्राक्जन्मकृतकर्मवासनाबलात् भगवत्संकल्पानुगुणमुत्प्लवनानुप्लवनपरिप्लवनरूपचाचल्यात क्वचित् क्वचित् काले शरीरिणं शरीरे लुठितं कृत्वा तद्वाधासहिष्णुं कुर्वन्ति। तादृशासहिष्णुतैव मनसि दौष्ठ्यम्। अङ्गानामेजयत्वमङ्गमेजयत्वम् दौर्मनस्यबलात् शरीरकम्पनम्। ततोऽङ्गमेजयत्वानन्तरमनुक्षणमेवाव्याहतातिवेगितधासोच्छ्वासाः। अनिच्छयापि श्वासोच्छ्वासः श्वासप्रश्वासः। इमे विक्षेपसहभुवः। विक्षेपो मानसिकरोगः ।
+यादृशो मानसव्यापारः खं दहराकाशं दुष्ठं कलुषं करोति स दुःखपदवाच्यः।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-— this is the meaning. In the Āyurveda and the rest, and in the Vedic mantra-śāstras, in the sections on treatment, many treatment-acts are set forth for the removal of various diseases; there, there is also the inclusion of the japa of Vedic mantras and the like. Likewise, in the Pātañjala yoga-science too, treatment-methods are indicated in many ways in the Lord Patañjali's yoga-sūtras. Among all the rites, all kinds of yoga-limbs, and all kinds of medicines, and the rest, paths are stated in the means capable of removing the bodily and mental diseases of all people. Just as, for the removal of bodily disease, the taking of medicine and the like is helpful, so, among the yoga-limbs, āsana, prāṇāyāma, and detachment have the character of removing bodily disease — here there is no doubt. Just as, in the drinking of medicine and the like, certain restraints are indicated by the best physicians for the removal of the diseases of the sick, so, by the practice of the yoga-limbs, for the removal of bodily disease, the Lord Patañjali has made clear, in his own sūtras, the restraints of the sequence of disease-treatment.
+— this is the meaning. In the Āyurveda and the rest, and in the Vedic mantra-śāstras, in the sections on treatment,
 </details>
 
 <details><summary>मूलम्</summary>
 
-यादृशो मानसव्यापारः खं दहराकाशं दुष्ठं कलुषं करोति स दुःखपदवाच्यः। दुष्ठं च तत् मनश्च दुर्मनः। दुर्मनसो भावः दौर्मनस्यम्। मनसि दौष्ठ्यं नाम प्राकृतसत्त्वरजस्तमांसि गुणाः प्राक्जन्मकृतकर्मवासनाबलात् भगवत्संकल्पानुगुणमुत्प्लवनानुप्लवनपरिप्लवनरूपचाचल्यात क्वचित् क्वचित् काले शरीरिणं शरीरे लुठितं कृत्वा तद्वाधासहिष्णुं कुर्वन्ति। तादृशासहिष्णुतैव मनसि दौष्ठ्यम्। अङ्गानामेजयत्वमङ्गमेजयत्वम् दौर्मनस्यबलात् शरीरकम्पनम्। ततोऽङ्गमेजयत्वानन्तरमनुक्षणमेवाव्याहतातिवेगितधासोच्छ्वासाः। अनिच्छयापि श्वासोच्छ्वासः श्वासप्रश्वासः। इमे विक्षेपसहभुवः। विक्षेपो मानसिकरोगः ।
+यादृशो मानसव्यापारः खं दहराकाशं दुष्ठं कलुषं करोति स दुःखपदवाच्यः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+दुष्ठं च तत् मनश्च दुर्मनः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+many treatment-acts are set forth for the removal of various diseases;
+</details>
+
+<details><summary>मूलम्</summary>
+
+दुष्ठं च तत् मनश्च दुर्मनः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+दुर्मनसो भावः दौर्मनस्यम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+there, there is also the inclusion of the japa of Vedic mantras and the like.
+</details>
+
+<details><summary>मूलम्</summary>
+
+दुर्मनसो भावः दौर्मनस्यम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+मनसि दौष्ठ्यं नाम प्राकृतसत्त्वरजस्तमांसि गुणाः प्राक्जन्मकृतकर्मवासनाबलात् भगवत्संकल्पानुगुणमुत्प्लवनानुप्लवनपरिप्लवनरूपचाचल्यात क्वचित् क्वचित् काले शरीरिणं शरीरे लुठितं कृत्वा तद्वाधासहिष्णुं कुर्वन्ति।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Likewise, in the Pātañjala yoga-science too, treatment-methods are indicated in many ways in the Lord Patañjali's yoga-sūtras. Among all the rites, all kinds of yoga-limbs, and all kinds of medicines, and the rest, paths are stated in the means capable of removing the bodily and mental diseases of all people. Just as, for the removal of bodily disease, the taking of medicine and the like is helpful, so, among the yoga-limbs, āsana,
+</details>
+
+<details><summary>मूलम्</summary>
+
+मनसि दौष्ठ्यं नाम प्राकृतसत्त्वरजस्तमांसि गुणाः प्राक्जन्मकृतकर्मवासनाबलात् भगवत्संकल्पानुगुणमुत्प्लवनानुप्लवनपरिप्लवनरूपचाचल्यात क्वचित् क्वचित् काले शरीरिणं शरीरे लुठितं कृत्वा तद्वाधासहिष्णुं कुर्वन्ति।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तादृशासहिष्णुतैव मनसि दौष्ठ्यम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+prāṇāyāma, and detachment have the character of removing bodily disease
+</details>
+
+<details><summary>मूलम्</summary>
+
+तादृशासहिष्णुतैव मनसि दौष्ठ्यम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अङ्गानामेजयत्वमङ्गमेजयत्वम् दौर्मनस्यबलात् शरीरकम्पनम्।  
+ततोऽङ्गमेजयत्वानन्तरमनुक्षणमेवाव्याहतातिवेगितधासोच्छ्वासाः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+— here there is no doubt. Just as, in the drinking of medicine and the like, certain restraints are indicated by the best physicians for the removal of the diseases of the sick, so,
+</details>
+
+<details><summary>मूलम्</summary>
+
+अङ्गानामेजयत्वमङ्गमेजयत्वम् दौर्मनस्यबलात् शरीरकम्पनम्।  
+ततोऽङ्गमेजयत्वानन्तरमनुक्षणमेवाव्याहतातिवेगितधासोच्छ्वासाः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अनिच्छयापि श्वासोच्छ्वासः श्वासप्रश्वासः।  
+इमे विक्षेपसहभुवः। विक्षेपो मानसिकरोगः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+by the practice of the yoga-limbs, for the removal of bodily disease, the Lord Patañjali has made clear, in his own sūtras, the restraints of the sequence of disease-treatment.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अनिच्छयापि श्वासोच्छ्वासः श्वासप्रश्वासः।  
+इमे विक्षेपसहभुवः। विक्षेपो मानसिकरोगः ।
 </details>
 
 </details>
@@ -4210,19 +10822,114 @@ Among the many such (restraints), the chief ones are: the variety in the motion 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-योगेन रोगचिकित्साक्रम एवं रूपमासीदिति भगवान् पतञ्जलिर्जानिन्नपि युगभेदेन वैदिकधर्मानुष्ठानह्रासात् लोके पुरुषाणां स्त्रीणां सर्वेषामपि लघुतमरोगचिकित्साक्रमं द्वितीयपादे (साधनपादे) विवृणोति “तपः स्वाध्याये”त्यादिना। एतावता प्रबन्धेन व्याधयः सुखविरोधिन इति निर्णीतम्। अत्रापि मानसिकव्याधिनिवृत्तये कति चन सुलभोपाया वक्ष्यन्ते प्रच्छर्दनेत्यादिसूत्रैः। इदं सर्वं पराशरैर्वसिष्ठपौत्रैः स्वकृतपुराणे रोगनामभिः साकं रोगनिवृत्तिप्रकारसहितं खाण्डिक्य केशिध्वजसंवादरूपकथायां विशदीकृतम्। इदं तु न विस्मरणीयं यत् सर्वैर्योगाभ्यासिभिर्योगाध्यापकैश्च स्वस्वशरीरे रुग्णताया अवकाशः कदापि न देय इति। अथ च योगाङ्गानुष्ठानसमये आर्षं संप्रदायमनुसृत्यैव त्येयम् ।
+योगेन रोगचिकित्साक्रम एवं रूपमासीदिति भगवान् पतञ्जलिर्जानिन्नपि युगभेदेन वैदिकधर्मानुष्ठानह्रासात् लोके पुरुषाणां स्त्रीणां सर्वेषामपि लघुतमरोगचिकित्साक्रमं द्वितीयपादे (साधनपादे) विवृणोति “तपः स्वाध्याये”त्यादिना।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-— by the first (distinct) state of the mind, worldly and otherworldly happiness; by the second state, worldly and otherworldly suffering, a garland of flames — are obtained. Therefore, whoever desires whichever, the path that leads to that is to be followed by him. Those two paths are of the form of restraint (nirodha) and scattering (vikṣepa). For those who follow scattering, the attainment of the flame of terrible poison is possible; for those who follow restraint, the state of a disease-free body (arises). Thus, beginning (thus), by all who desire a disease-free body, the nirodha-samādhi is to be practiced. Gada means disease; agada means disease-free; disease is the scattering of the mind, disease-freedom arises from the restraint of the mind. That the cause of mental disease arises from the scattering of the mind is not unknown to the knowers of the truth of the body. For its removal, indeed, the practice of restraint is to be done — thus the auspicious path is shown by the sūtra-author. Those ignorant of the truth of the first pāda will say, "there is here no beginning of a treatment-sequence." They are to be asked: "Has the sūtra 'abhyāsa-vairāgyābhyām' been uprooted by you?" Detachment (vairāgya) means the making of the senses averse to external objects. And external objects
+— by the first (distinct) state of the mind, worldly and otherworldly happiness; by the second state, worldly and otherworldly suffering, a garland of flames — are obtained. Therefore, whoever desires whichever, the path that leads to that is to be followed by him. Those two paths are of the form of restraint (nirodha) and scattering (vikṣepa). For those who follow scattering, the attainment of the flame of terrible poison is possible; for those who follow restraint, the state of a disease-free body (arises).
 </details>
 
 <details><summary>मूलम्</summary>
 
-योगेन रोगचिकित्साक्रम एवं रूपमासीदिति भगवान् पतञ्जलिर्जानिन्नपि युगभेदेन वैदिकधर्मानुष्ठानह्रासात् लोके पुरुषाणां स्त्रीणां सर्वेषामपि लघुतमरोगचिकित्साक्रमं द्वितीयपादे (साधनपादे) विवृणोति “तपः स्वाध्याये”त्यादिना। एतावता प्रबन्धेन व्याधयः सुखविरोधिन इति निर्णीतम्। अत्रापि मानसिकव्याधिनिवृत्तये कति चन सुलभोपाया वक्ष्यन्ते प्रच्छर्दनेत्यादिसूत्रैः। इदं सर्वं पराशरैर्वसिष्ठपौत्रैः स्वकृतपुराणे रोगनामभिः साकं रोगनिवृत्तिप्रकारसहितं खाण्डिक्य केशिध्वजसंवादरूपकथायां विशदीकृतम्। इदं तु न विस्मरणीयं यत् सर्वैर्योगाभ्यासिभिर्योगाध्यापकैश्च स्वस्वशरीरे रुग्णताया अवकाशः कदापि न देय इति। अथ च योगाङ्गानुष्ठानसमये आर्षं संप्रदायमनुसृत्यैव त्येयम् ।
+योगेन रोगचिकित्साक्रम एवं रूपमासीदिति भगवान् पतञ्जलिर्जानिन्नपि युगभेदेन वैदिकधर्मानुष्ठानह्रासात् लोके पुरुषाणां स्त्रीणां सर्वेषामपि लघुतमरोगचिकित्साक्रमं द्वितीयपादे (साधनपादे) विवृणोति “तपः स्वाध्याये”त्यादिना।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+एतावता प्रबन्धेन व्याधयः सुखविरोधिन इति निर्णीतम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Thus, beginning (thus), by all who desire a disease-free body, the nirodha-samādhi is to be practiced.
+</details>
+
+<details><summary>मूलम्</summary>
+
+एतावता प्रबन्धेन व्याधयः सुखविरोधिन इति निर्णीतम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अत्रापि मानसिकव्याधिनिवृत्तये कति चन सुलभोपाया वक्ष्यन्ते प्रच्छर्दनेत्यादिसूत्रैः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Gada means disease; agada means disease-free; disease is the scattering of the mind, disease-freedom arises from the restraint of the mind.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अत्रापि मानसिकव्याधिनिवृत्तये कति चन सुलभोपाया वक्ष्यन्ते प्रच्छर्दनेत्यादिसूत्रैः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+इदं सर्वं पराशरैर्वसिष्ठपौत्रैः स्वकृतपुराणे रोगनामभिः साकं रोगनिवृत्तिप्रकारसहितं खाण्डिक्य केशिध्वजसंवादरूपकथायां विशदीकृतम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+That the cause of mental disease arises from the scattering of the mind is not unknown to the knowers of the truth of the body. For its removal, indeed, the practice of restraint is to be done — thus the auspicious path is shown by the sūtra-author.
+</details>
+
+<details><summary>मूलम्</summary>
+
+इदं सर्वं पराशरैर्वसिष्ठपौत्रैः स्वकृतपुराणे रोगनामभिः साकं रोगनिवृत्तिप्रकारसहितं खाण्डिक्य केशिध्वजसंवादरूपकथायां विशदीकृतम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+इदं तु न विस्मरणीयं यत् सर्वैर्योगाभ्यासिभिर्योगाध्यापकैश्च स्वस्वशरीरे रुग्णताया अवकाशः कदापि न देय इति।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Those ignorant of the truth of the first pāda will say, "there is here no beginning of a treatment-sequence." They are to be asked: "Has the sūtra 'abhyāsa-vairāgyābhyām' been uprooted by you?"
+</details>
+
+<details><summary>मूलम्</summary>
+
+इदं तु न विस्मरणीयं यत् सर्वैर्योगाभ्यासिभिर्योगाध्यापकैश्च स्वस्वशरीरे रुग्णताया अवकाशः कदापि न देय इति।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अथ च योगाङ्गानुष्ठानसमये आर्षं संप्रदायमनुसृत्यैव त्येयम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Detachment (vairāgya) means the making of the senses averse to external objects. And external objects
+</details>
+
+<details><summary>मूलम्</summary>
+
+अथ च योगाङ्गानुष्ठानसमये आर्षं संप्रदायमनुसृत्यैव त्येयम् ।
 </details>
 
 </details>
@@ -4290,19 +10997,95 @@ Among the many such (restraints), the chief ones are: the variety in the motion 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-आयुर्वेदादिषु वैदिकमन्त्रशास्त्रेषु चिकित्साप्रकरणेषु विविधरोगनिवारणाय बह्व्यः क्रियाः चिकित्सारूपाः प्रतिपादिताः। तत्र वैदिकमन्त्रजपादीनामपि संग्रहः। तद्वत् पातञ्जलयोगशास्त्रेऽपि चिकित्साविधा बहुधा भगवत्पातञ्जलयोगसूत्रेषु सूचिताः। सर्वकर्मणां सर्वविधयोगाङ्गानां सर्वविधौषधादीनां सकलजनशारीरमानसरोगनिवारणसमर्थोपायेषु मार्गा उक्ताः। शरीररोगनिवृत्तये यथा औषधसेवनादि उपकारकं, एवं योगाङ्गेष्वासनप्राणायामवैराग्याणां शरीररोगनिवतर्कभावोऽस्तीत्यत्र न सन्देहः। यथा औषधपानादिषु रोगिणां रोगनिवृत्तये कतिपये नियमा भिषग्वरैः सूचिता भवन्ति, एवं योगाङ्गाभ्यासेन शरीररोगनिवृत्तये भगवता पतञ्जलिना स्वरचितसूत्रेषु रोगचिकित्साक्रमनियमाः स्पष्टीकृताः। अनेकेषु तेषु मुख्यतमाः श्वासोच्छ्वासगतिवैचित्र्येण बाहूरूपादकण्ठचलनवलनादिकमाहारनियमानुसरणमनियमित\- देशसंचरणत्यागश्च भवन्ति। अतिक्रम्य नियमानविज्ञायानुष्ठानोपायान् योगाङ्गानामाचरणेऽपि शास्त्रोक्तकाल एव रोगिणां रोगनिवृत्तिर्दुरवापा ।
+आयुर्वेदादिषु वैदिकमन्त्रशास्त्रेषु चिकित्साप्रकरणेषु विविधरोगनिवारणाय बह्व्यः क्रियाः चिकित्सारूपाः प्रतिपादिताः।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-— (devotion) which is the cause of the direct realization of the nature of the Lord, endowed with the multitude of qualities such as natural, unlimited, surpassing lordship and omniscience. This alone is the subject of the second part of the Pātañjala first pāda. The arising of mental disease is produced by the scattering of the citta. And scattering is dependent on the contact with external objects. And contact comes about by the proximity of objects. This course is dependent on the previous karma-vāsanā of the respective persons — this is not to be forgotten. And karma-vāsanā is dependent on the resolve of the Lord of all. For this very reason, in persons and in women, the scattering of the citta and its absence arise. For the removal of mental disease, first of all a very firm effort must be made by all. And that effort, though in the form of the contemplation of the Lord and so on
+— (devotion) which is the cause of the direct realization of the nature of the Lord, endowed with the multitude of qualities such
 </details>
 
 <details><summary>मूलम्</summary>
 
-आयुर्वेदादिषु वैदिकमन्त्रशास्त्रेषु चिकित्साप्रकरणेषु विविधरोगनिवारणाय बह्व्यः क्रियाः चिकित्सारूपाः प्रतिपादिताः। तत्र वैदिकमन्त्रजपादीनामपि संग्रहः। तद्वत् पातञ्जलयोगशास्त्रेऽपि चिकित्साविधा बहुधा भगवत्पातञ्जलयोगसूत्रेषु सूचिताः। सर्वकर्मणां सर्वविधयोगाङ्गानां सर्वविधौषधादीनां सकलजनशारीरमानसरोगनिवारणसमर्थोपायेषु मार्गा उक्ताः। शरीररोगनिवृत्तये यथा औषधसेवनादि उपकारकं, एवं योगाङ्गेष्वासनप्राणायामवैराग्याणां शरीररोगनिवतर्कभावोऽस्तीत्यत्र न सन्देहः। यथा औषधपानादिषु रोगिणां रोगनिवृत्तये कतिपये नियमा भिषग्वरैः सूचिता भवन्ति, एवं योगाङ्गाभ्यासेन शरीररोगनिवृत्तये भगवता पतञ्जलिना स्वरचितसूत्रेषु रोगचिकित्साक्रमनियमाः स्पष्टीकृताः। अनेकेषु तेषु मुख्यतमाः श्वासोच्छ्वासगतिवैचित्र्येण बाहूरूपादकण्ठचलनवलनादिकमाहारनियमानुसरणमनियमित\- देशसंचरणत्यागश्च भवन्ति। अतिक्रम्य नियमानविज्ञायानुष्ठानोपायान् योगाङ्गानामाचरणेऽपि शास्त्रोक्तकाल एव रोगिणां रोगनिवृत्तिर्दुरवापा ।
+आयुर्वेदादिषु वैदिकमन्त्रशास्त्रेषु चिकित्साप्रकरणेषु विविधरोगनिवारणाय बह्व्यः क्रियाः चिकित्सारूपाः प्रतिपादिताः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तत्र वैदिकमन्त्रजपादीनामपि संग्रहः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+as natural, unlimited, surpassing lordship and omniscience.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तत्र वैदिकमन्त्रजपादीनामपि संग्रहः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तद्वत् पातञ्जलयोगशास्त्रेऽपि चिकित्साविधा बहुधा भगवत्पातञ्जलयोगसूत्रेषु सूचिताः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+This alone is the subject of the second part of the Pātañjala first pāda. The arising of mental disease is produced by the scattering of the citta.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तद्वत् पातञ्जलयोगशास्त्रेऽपि चिकित्साविधा बहुधा भगवत्पातञ्जलयोगसूत्रेषु सूचिताः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+सर्वकर्मणां सर्वविधयोगाङ्गानां सर्वविधौषधादीनां सकलजनशारीरमानसरोगनिवारणसमर्थोपायेषु मार्गा उक्ताः। शरीररोगनिवृत्तये यथा औषधसेवनादि उपकारकं, एवं योगाङ्गेष्वासनप्राणायामवैराग्याणां शरीररोगनिवतर्कभावोऽस्तीत्यत्र न सन्देहः। यथा औषधपानादिषु रोगिणां रोगनिवृत्तये कतिपये नियमा भिषग्वरैः सूचिता भवन्ति, एवं योगाङ्गाभ्यासेन शरीररोगनिवृत्तये भगवता पतञ्जलिना स्वरचितसूत्रेषु रोगचिकित्साक्रमनियमाः स्पष्टीकृताः। अनेकेषु तेषु मुख्यतमाः श्वासोच्छ्वासगतिवैचित्र्येण बाहूरूपादकण्ठचलनवलनादिकमाहारनियमानुसरणमनियमित\- देशसंचरणत्यागश्च भवन्ति।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+And scattering is dependent on the contact with external objects. And contact comes about by the proximity of objects. This course is dependent on the previous karma-vāsanā of the respective persons — this is not to be forgotten. And karma-vāsanā is dependent on the resolve of the Lord of all. For this very reason, in persons and in women, the scattering of the citta and its absence arise.
+</details>
+
+<details><summary>मूलम्</summary>
+
+सर्वकर्मणां सर्वविधयोगाङ्गानां सर्वविधौषधादीनां सकलजनशारीरमानसरोगनिवारणसमर्थोपायेषु मार्गा उक्ताः। शरीररोगनिवृत्तये यथा औषधसेवनादि उपकारकं, एवं योगाङ्गेष्वासनप्राणायामवैराग्याणां शरीररोगनिवतर्कभावोऽस्तीत्यत्र न सन्देहः। यथा औषधपानादिषु रोगिणां रोगनिवृत्तये कतिपये नियमा भिषग्वरैः सूचिता भवन्ति, एवं योगाङ्गाभ्यासेन शरीररोगनिवृत्तये भगवता पतञ्जलिना स्वरचितसूत्रेषु रोगचिकित्साक्रमनियमाः स्पष्टीकृताः। अनेकेषु तेषु मुख्यतमाः श्वासोच्छ्वासगतिवैचित्र्येण बाहूरूपादकण्ठचलनवलनादिकमाहारनियमानुसरणमनियमित\- देशसंचरणत्यागश्च भवन्ति।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अतिक्रम्य नियमानविज्ञायानुष्ठानोपायान् योगाङ्गानामाचरणेऽपि शास्त्रोक्तकाल एव रोगिणां रोगनिवृत्तिर्दुरवापा ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+For the removal of mental disease, first of all a very firm effort must be made by all. And that effort, though in the form of the contemplation of the Lord and so on
+</details>
+
+<details><summary>मूलम्</summary>
+
+अतिक्रम्य नियमानविज्ञायानुष्ठानोपायान् योगाङ्गानामाचरणेऽपि शास्त्रोक्तकाल एव रोगिणां रोगनिवृत्तिर्दुरवापा ।
 </details>
 
 </details>
@@ -4328,19 +11111,173 @@ Among the many such (restraints), the chief ones are: the variety in the motion 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-किञ्चित् पुरो गत्वा तैरेव मुनिवरैर्मानसिकरोगनिवृत्त्युपाया वक्ष्यमाणप्रकारेण विशदीकृताः। भगवत्पतञ्जलिना प्रणीतसूत्रेषु योगानुष्ठातॄणां योगानुष्ठानफलं किंरूपमिति पृच्छतां छात्राणामाद्यपादे द्वितीयसूत्रे ये च जितेन्द्रिया ब्रह्मचारिणस्तेषां योगानुष्ठानफलं निरोधसमाधिरित्यभाणि। समाधिर्वा असमाधिर्वा, मनसो आद्यया विजातीयस्थित्या ऐहिकामुष्मिकं सुखं, द्वितीयस्थित्या ऐहिकामुष्मिकदुःखज्वालामाला च प्राप्येते। तस्मात् यो यमपेक्षते तत्प्रापको मार्गस्तेनानुसर्तव्यः। तौ द्वौ मार्गौ निरोधविक्षेपरूपौ। विक्षेपमनुसरतां विषमविषज्वालाप्राप्तिः संभवति। निरोधमनुसरतामगददेहस्थितिरिति प्रारभ्य सर्वैरगददेहकाङ्क्षिभिर्निरोधसमाधिरनुष्ठेया। गदो नाम रोगः, अगदो नाम अरोगः, रोगः चेतोविक्षेपः अगदः चेतोनिरोधादुत्पद्येते। मानसिकरोगनिदानं चेतोविक्षेपाद्भवतीति न शरीरतत्त्वविदामविदितम्। तन्निवृत्तये खलु निरोधाभ्यासः कार्य इति कल्याणमार्गस्सूत्रकारेण दर्शितः। प्रथमपादतत्त्वानभिज्ञा वक्ष्यन्ति नात्र चिकिसाक्रमप्रारम्भ इति। ते प्रष्टव्याः किं भवद्भिरभ्यासवैराग्याभ्यामिति सूत्रं मूलोत्पाटितम्? वैराग्यं नामेन्द्रियाणां बाह्यविषयवैमुख्यकरणम्। बाह्यविषयाश्च सर्वैरभिज्ञैरनभिज्ञैरङ्गीकृता विविधाः शब्दा विचित्रविषयाः स्पर्शाः चक्षुरिन्द्रियमूलोत्पाटनसमर्थानि रूपाणि जिह्वामन्ननालं च दग्ध्वा लोहितशुष्ककरणपटवो विविधा रसाः श्वसोच्छ्वासनिरुद्धनिपुणा नासापुटशोषण दक्षा बहुविधा गन्धा इत्येते खलु दशविधप्राणसंचारं रुध्वा सर्वकायसंधिषु दौर्बल्यमावहन्तीति मत्वा भगवता पतञ्जलिना अभ्यासवैराग्यनिरोधसूत्रं कृतम्। इदं सर्वं सर्वैरनुमतं रोगमूलं विषयसेवनमेव। तेन च इतस्ततो मनो विक्षिप्तं भवति। तस्मात् तादृशविक्षेपक्षेपाय दुर्विषयेभ्यो दूरे स्थित्वा मनोरोगचिकित्सा कार्येति मनोरोगमूलं तन्निवृत्त्युपाया मानसस्य रोगस्य चिकित्साक्रमश्च पतञ्जलिना आद्यपादे उक्ताः। आत्यन्तिकचित्तविक्षेपाद्यदा अत्यन्तदूरं निरुद्धचित्तं भवति तदैव खलु तदा द्रष्टुः स्वरूपेऽवस्थानमनुभवः ।
+किञ्चित् पुरो गत्वा तैरेव मुनिवरैर्मानसिकरोगनिवृत्त्युपाया वक्ष्यमाणप्रकारेण विशदीकृताः।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-Without the restraint of food, the yogic treatment of disease is fruitless. Many people, forgetting the dharma of age, deludedly say that the practice of all kinds of yoga-limbs is to be done by all at all times. But that is not very pleasing. Just as the śāstric rites are separately stated in accordance with the dharma of age, so too are all the yogic acts — this is the determination. viṣayavatī vā pravṛttir utpannā manasaḥ sthiti-nibandhanī ‖ 35 ‖ "Or, an object-directed activity, once arisen, binds the mind to steadiness." Our revered teacher said: for the accomplishment of the steadiness of the object-directed activity stated in this sūtra, a very long time is to be spent; (but) since, for those of earlier or later age, there are many means productive of the steadiness of the citta, the accomplishing of object-directed activity (as a means) is like the milking of the teat hanging from the neck of a goat (aja-gala-stana-doha — a proverbial futility). The object of the citta should always be non-natural (aprākṛta) and Vedic. In the viṣayavatī sūtra, because all kinds of cognitions have natural objects, the seekers of the self do not much esteem this. viśokā vā jyotiṣmatī ‖ 36 ‖ "Or (the mind is steadied by) the sorrowless, luminous (activity)." The practice of the object stated in the jyotiṣmatī sūtra — transcending the external objects, for the vision of the light situated within the heart of one's own body, sitting on any comfortable seat, in a lightless, soundless place, for a long time, practicing the inner kumbhaka together with inner trāṭaka by the yoni-mudrā, in the manner taught by the teacher — by the power of that, the jyotiṣmatī modification, fit to be experienced, arises. By this jyotiṣmatī modification, yogins whose prāṇāyāma-practice is ripened before samādhi practice this modification at some soundless time, at night. vīta-rāga-viṣayaṃ vā cittam ‖ 37 ‖ "Or (steadied is) the mind that has for its object one free of passion." In the vīta-rāga sūtra: if, having obtained the sight of certain great souls at the times of pilgrimage, one, having returned from pilgrimage, experiences their nature by remembrance of the same form as the sight, then, by the power of that experience, one's mind too will become free of passion (vīta-rāga).
+Without the restraint of food, the yogic treatment of disease is fruitless. Many people, forgetting the dharma of age, deludedly say that the practice of all kinds of yoga-limbs is to be done by all at all times.
 </details>
 
 <details><summary>मूलम्</summary>
 
-किञ्चित् पुरो गत्वा तैरेव मुनिवरैर्मानसिकरोगनिवृत्त्युपाया वक्ष्यमाणप्रकारेण विशदीकृताः। भगवत्पतञ्जलिना प्रणीतसूत्रेषु योगानुष्ठातॄणां योगानुष्ठानफलं किंरूपमिति पृच्छतां छात्राणामाद्यपादे द्वितीयसूत्रे ये च जितेन्द्रिया ब्रह्मचारिणस्तेषां योगानुष्ठानफलं निरोधसमाधिरित्यभाणि। समाधिर्वा असमाधिर्वा, मनसो आद्यया विजातीयस्थित्या ऐहिकामुष्मिकं सुखं, द्वितीयस्थित्या ऐहिकामुष्मिकदुःखज्वालामाला च प्राप्येते। तस्मात् यो यमपेक्षते तत्प्रापको मार्गस्तेनानुसर्तव्यः। तौ द्वौ मार्गौ निरोधविक्षेपरूपौ। विक्षेपमनुसरतां विषमविषज्वालाप्राप्तिः संभवति। निरोधमनुसरतामगददेहस्थितिरिति प्रारभ्य सर्वैरगददेहकाङ्क्षिभिर्निरोधसमाधिरनुष्ठेया। गदो नाम रोगः, अगदो नाम अरोगः, रोगः चेतोविक्षेपः अगदः चेतोनिरोधादुत्पद्येते। मानसिकरोगनिदानं चेतोविक्षेपाद्भवतीति न शरीरतत्त्वविदामविदितम्। तन्निवृत्तये खलु निरोधाभ्यासः कार्य इति कल्याणमार्गस्सूत्रकारेण दर्शितः। प्रथमपादतत्त्वानभिज्ञा वक्ष्यन्ति नात्र चिकिसाक्रमप्रारम्भ इति। ते प्रष्टव्याः किं भवद्भिरभ्यासवैराग्याभ्यामिति सूत्रं मूलोत्पाटितम्? वैराग्यं नामेन्द्रियाणां बाह्यविषयवैमुख्यकरणम्। बाह्यविषयाश्च सर्वैरभिज्ञैरनभिज्ञैरङ्गीकृता विविधाः शब्दा विचित्रविषयाः स्पर्शाः चक्षुरिन्द्रियमूलोत्पाटनसमर्थानि रूपाणि जिह्वामन्ननालं च दग्ध्वा लोहितशुष्ककरणपटवो विविधा रसाः श्वसोच्छ्वासनिरुद्धनिपुणा नासापुटशोषण दक्षा बहुविधा गन्धा इत्येते खलु दशविधप्राणसंचारं रुध्वा सर्वकायसंधिषु दौर्बल्यमावहन्तीति मत्वा भगवता पतञ्जलिना अभ्यासवैराग्यनिरोधसूत्रं कृतम्। इदं सर्वं सर्वैरनुमतं रोगमूलं विषयसेवनमेव। तेन च इतस्ततो मनो विक्षिप्तं भवति। तस्मात् तादृशविक्षेपक्षेपाय दुर्विषयेभ्यो दूरे स्थित्वा मनोरोगचिकित्सा कार्येति मनोरोगमूलं तन्निवृत्त्युपाया मानसस्य रोगस्य चिकित्साक्रमश्च पतञ्जलिना आद्यपादे उक्ताः। आत्यन्तिकचित्तविक्षेपाद्यदा अत्यन्तदूरं निरुद्धचित्तं भवति तदैव खलु तदा द्रष्टुः स्वरूपेऽवस्थानमनुभवः ।
+किञ्चित् पुरो गत्वा तैरेव मुनिवरैर्मानसिकरोगनिवृत्त्युपाया वक्ष्यमाणप्रकारेण विशदीकृताः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+भगवत्पतञ्जलिना प्रणीतसूत्रेषु योगानुष्ठातॄणां योगानुष्ठानफलं किंरूपमिति पृच्छतां छात्राणामाद्यपादे द्वितीयसूत्रे ये च जितेन्द्रिया ब्रह्मचारिणस्तेषां योगानुष्ठानफलं निरोधसमाधिरित्यभाणि।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+But that is not very pleasing. Just as the śāstric rites are separately stated in accordance with the dharma of age, so too are all the yogic acts
+</details>
+
+<details><summary>मूलम्</summary>
+
+भगवत्पतञ्जलिना प्रणीतसूत्रेषु योगानुष्ठातॄणां योगानुष्ठानफलं किंरूपमिति पृच्छतां छात्राणामाद्यपादे द्वितीयसूत्रे ये च जितेन्द्रिया ब्रह्मचारिणस्तेषां योगानुष्ठानफलं निरोधसमाधिरित्यभाणि।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+समाधिर्वा असमाधिर्वा, मनसो आद्यया विजातीयस्थित्या ऐहिकामुष्मिकं सुखं, द्वितीयस्थित्या ऐहिकामुष्मिकदुःखज्वालामाला च प्राप्येते।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+— this is the determination. viṣayavatī vā pravṛttir utpannā manasaḥ sthiti-nibandhanī ‖ 35 ‖ "Or, an object-directed activity, once arisen, binds the mind to steadiness."
+</details>
+
+<details><summary>मूलम्</summary>
+
+समाधिर्वा असमाधिर्वा, मनसो आद्यया विजातीयस्थित्या ऐहिकामुष्मिकं सुखं, द्वितीयस्थित्या ऐहिकामुष्मिकदुःखज्वालामाला च प्राप्येते।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तस्मात् यो यमपेक्षते तत्प्रापको मार्गस्तेनानुसर्तव्यः। तौ द्वौ मार्गौ निरोधविक्षेपरूपौ। विक्षेपमनुसरतां विषमविषज्वालाप्राप्तिः संभवति। निरोधमनुसरतामगददेहस्थितिरिति प्रारभ्य सर्वैरगददेहकाङ्क्षिभिर्निरोधसमाधिरनुष्ठेया। गदो नाम रोगः, अगदो नाम अरोगः, रोगः चेतोविक्षेपः अगदः चेतोनिरोधादुत्पद्येते। मानसिकरोगनिदानं चेतोविक्षेपाद्भवतीति न शरीरतत्त्वविदामविदितम्। तन्निवृत्तये खलु निरोधाभ्यासः कार्य इति कल्याणमार्गस्सूत्रकारेण दर्शितः। प्रथमपादतत्त्वानभिज्ञा वक्ष्यन्ति नात्र चिकिसाक्रमप्रारम्भ इति। ते प्रष्टव्याः किं भवद्भिरभ्यासवैराग्याभ्यामिति सूत्रं मूलोत्पाटितम्?
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Our revered teacher said: for the accomplishment of the steadiness of the object-directed activity stated in this sūtra, a very long time is to be spent; (but) since, for those of earlier or later age, there are many means productive of the steadiness of the citta, the accomplishing of object-directed activity (as a means) is like the milking of the teat hanging from the neck of a goat (aja-gala-stana-doha — a proverbial futility). The object of the citta should always be non-natural (aprākṛta) and Vedic. In the viṣayavatī sūtra, because all kinds of cognitions have natural objects, the seekers of the self do not much esteem this.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तस्मात् यो यमपेक्षते तत्प्रापको मार्गस्तेनानुसर्तव्यः। तौ द्वौ मार्गौ निरोधविक्षेपरूपौ। विक्षेपमनुसरतां विषमविषज्वालाप्राप्तिः संभवति। निरोधमनुसरतामगददेहस्थितिरिति प्रारभ्य सर्वैरगददेहकाङ्क्षिभिर्निरोधसमाधिरनुष्ठेया। गदो नाम रोगः, अगदो नाम अरोगः, रोगः चेतोविक्षेपः अगदः चेतोनिरोधादुत्पद्येते। मानसिकरोगनिदानं चेतोविक्षेपाद्भवतीति न शरीरतत्त्वविदामविदितम्। तन्निवृत्तये खलु निरोधाभ्यासः कार्य इति कल्याणमार्गस्सूत्रकारेण दर्शितः। प्रथमपादतत्त्वानभिज्ञा वक्ष्यन्ति नात्र चिकिसाक्रमप्रारम्भ इति। ते प्रष्टव्याः किं भवद्भिरभ्यासवैराग्याभ्यामिति सूत्रं मूलोत्पाटितम्?
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+वैराग्यं नामेन्द्रियाणां बाह्यविषयवैमुख्यकरणम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+viśokā vā jyotiṣmatī ‖ 36 ‖ "Or (the mind is steadied by) the sorrowless, luminous (activity)."
+</details>
+
+<details><summary>मूलम्</summary>
+
+वैराग्यं नामेन्द्रियाणां बाह्यविषयवैमुख्यकरणम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+बाह्यविषयाश्च सर्वैरभिज्ञैरनभिज्ञैरङ्गीकृता विविधाः शब्दा विचित्रविषयाः स्पर्शाः चक्षुरिन्द्रियमूलोत्पाटनसमर्थानि रूपाणि जिह्वामन्ननालं च दग्ध्वा लोहितशुष्ककरणपटवो विविधा रसाः श्वसोच्छ्वासनिरुद्धनिपुणा नासापुटशोषण दक्षा बहुविधा गन्धा इत्येते खलु दशविधप्राणसंचारं रुध्वा सर्वकायसंधिषु दौर्बल्यमावहन्तीति मत्वा भगवता पतञ्जलिना अभ्यासवैराग्यनिरोधसूत्रं कृतम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The practice of the object stated in the jyotiṣmatī sūtra — transcending the external objects, for the vision of the light situated within the heart of one's own body, sitting on any comfortable seat, in a lightless, soundless place, for a long time, practicing the inner kumbhaka together with inner trāṭaka by the yoni-mudrā, in the manner taught by the teacher — by the power of that, the jyotiṣmatī modification, fit to be experienced, arises. By this jyotiṣmatī modification, yogins whose prāṇāyāma-practice is ripened before samādhi practice this modification at some soundless time, at night.
+</details>
+
+<details><summary>मूलम्</summary>
+
+बाह्यविषयाश्च सर्वैरभिज्ञैरनभिज्ञैरङ्गीकृता विविधाः शब्दा विचित्रविषयाः स्पर्शाः चक्षुरिन्द्रियमूलोत्पाटनसमर्थानि रूपाणि जिह्वामन्ननालं च दग्ध्वा लोहितशुष्ककरणपटवो विविधा रसाः श्वसोच्छ्वासनिरुद्धनिपुणा नासापुटशोषण दक्षा बहुविधा गन्धा इत्येते खलु दशविधप्राणसंचारं रुध्वा सर्वकायसंधिषु दौर्बल्यमावहन्तीति मत्वा भगवता पतञ्जलिना अभ्यासवैराग्यनिरोधसूत्रं कृतम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+इदं सर्वं सर्वैरनुमतं रोगमूलं विषयसेवनमेव।  
+तेन च इतस्ततो मनो विक्षिप्तं भवति।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+vīta-rāga-viṣayaṃ vā cittam ‖ 37 ‖ "Or (steadied is) the mind that has for its object one free of passion."
+</details>
+
+<details><summary>मूलम्</summary>
+
+इदं सर्वं सर्वैरनुमतं रोगमूलं विषयसेवनमेव।  
+तेन च इतस्ततो मनो विक्षिप्तं भवति।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तस्मात् तादृशविक्षेपक्षेपाय दुर्विषयेभ्यो दूरे स्थित्वा मनोरोगचिकित्सा कार्येति मनोरोगमूलं तन्निवृत्त्युपाया मानसस्य रोगस्य चिकित्साक्रमश्च पतञ्जलिना आद्यपादे उक्ताः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+In the vīta-rāga sūtra: if, having obtained the sight of certain great souls at the times of pilgrimage, one, having returned from pilgrimage,
+</details>
+
+<details><summary>मूलम्</summary>
+
+तस्मात् तादृशविक्षेपक्षेपाय दुर्विषयेभ्यो दूरे स्थित्वा मनोरोगचिकित्सा कार्येति मनोरोगमूलं तन्निवृत्त्युपाया मानसस्य रोगस्य चिकित्साक्रमश्च पतञ्जलिना आद्यपादे उक्ताः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+आत्यन्तिकचित्तविक्षेपाद्यदा अत्यन्तदूरं निरुद्धचित्तं भवति तदैव खलु तदा द्रष्टुः स्वरूपेऽवस्थानमनुभवः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+experiences their nature by remembrance of the same form as the sight, then, by the power of that experience, one's mind too will become free of passion (vīta-rāga).
+</details>
+
+<details><summary>मूलम्</summary>
+
+आत्यन्तिकचित्तविक्षेपाद्यदा अत्यन्तदूरं निरुद्धचित्तं भवति तदैव खलु तदा द्रष्टुः स्वरूपेऽवस्थानमनुभवः ।
 </details>
 
 </details>
@@ -4366,19 +11303,270 @@ svapna-nidrā-jñānālambanaṃ vā ‖ 38 ‖ "Or, (steadied is the mind) rest
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मानसिकरोगोत्पत्तिः चित्तविक्षेपजन्या। विक्षेपश्च बाह्यविषयसन्निकर्षाधीनः। सन्निकर्षश्च विषयसान्निध्यबलात् सम्भवति। इतीयं सरणिः तत्तत्पुरुषप्राक्तनकर्मवासनाधीना इति न विस्मर्तव्यम्। कर्मवासना च सर्वेश्वरसंकल्पायत्ता। अत एव पुरुषेषु स्त्रीषु चित्तविक्षेपतदभावौ उत्पद्येते। मानसिकरोगनिवृत्तये प्रप्रथमं सर्वैरपि सुदृढो यत्नः कार्यः। स च यत्नो भगवद्विषयचिन्तनादिरूपो यद्यपि प्रच्छर्दनविधारणाभ्यामिति सूत्रेण साक्षात् परम्परया वा अन्तरिन्द्रियरूपमनोविक्षेपः सर्वेन्द्रियशक्तिविनाशकः कश्चिज्जायते, तत्र प्रोक्तान्तर्वायुवमनपरिशुद्धबाह्यवाय्वाचमनरूपे प्रच्छर्दनविधारणे न पश्वादिभिः क्रियमाणश्वासोच्छवासरूपे तादृशोच्छवासनिःश्वासाभ्यां न मनोरोगनिवृत्तिश्च जायते अपि तु सर्वनियन्तृभगवदाकारस्मरणसहिते एव रोगनिवर्तके भवतः। स्मरणं च साकाद्दर्शनसमानाकारम्। उच्छ्वासनिःश्वासावपि प्राणायामप्रकारोक्तरीत्या दीर्घसूक्ष्मौ च भवितव्यौ। यथेतरोपायानुष्ठानं दीर्घकालनैरन्तर्यादिसहितं चेत् योगिनामुपकारकं, तथैव मनोरोगनिवृत्तिदीर्घायुष्यसंपादनाय सुदीर्घश्वासोच्छ्वासगतिरावश्यकी। गतिप्रकारः पातञ्जलद्वितीयपादप्राणायामप्रकरणसूत्रैरवगन्तव्या। सर्वविधमनोरोगनिवृत्तये सर्वैरप्युपायानुष्ठानवेलायां मनस आप्यायनकराहारविशेषस्य नियमोऽनुसरणीयः। विना आहारनियमं यौगिकी रोगचिकित्सा निष्फला। बहवो जना वयोधर्मं विस्मृत्य सर्वैरपि सर्वविधयोगाङ्गानुष्ठानं सर्वकालेषु कर्तव्यमिति भ्रान्ता वदन्ति। तत्तु नातीव रमणीयम्। शास्त्रीयकर्माणि यथा
+मानसिकरोगोत्पत्तिः चित्तविक्षेपजन्या।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-"abhāva-pratyaya-ālambanā," following that, the explanation of the word "nidrā" is made in this sūtra. Having read again and again the dialogue of Bālāki and Ajātaśatru stated in the Kauṣītaki-brāhmaṇa, and the sleep-object section taught by the best of sages, Uddālaka, to his son Śvetaketu, stated in the Sad-vidyā, "svapnāntaṃ me saumya vijānīhi" (know for me, dear one, the end of dream, i.e. deep sleep), and having reflected, this intent was expounded by Nātha, the crest-jewel of the sage-family. "The notion of absence" is "abhāva-pratyaya." In the waking state, "I, this man, am a brāhmaṇa, learned, a householder, one who has studied the Veda with its auxiliaries" — such a notion, belonging to the waking state, that arises for a person; that person's very notion of the absence of that (notion), which arises at the time of sleep — that very (absence-notion) which is the support (ālambana) of a citta-modification — that is sleep (nidrā): this is the distilled meaning. Such a meaning is determined from the Chāndogya sleep-section, in the form of the dialogue of Śvetaketu and Uddālaka, and from the Kauṣītaki-brāhmaṇa sleep-section. In brief — "sva-m-apīto bhavati" — this is a statement in the Chāndogya. "tasmin śete" (in Him he lies); "prāṇe ekadhā bhavati" (in the prāṇa he becomes one); "sva-m-apīto bhavati" (he becomes merged in his own)
+"abhāva-pratyaya-ālambanā," following that, the explanation of the word "nidrā" is made in this sūtra.
 </details>
 
 <details><summary>मूलम्</summary>
 
-मानसिकरोगोत्पत्तिः चित्तविक्षेपजन्या। विक्षेपश्च बाह्यविषयसन्निकर्षाधीनः। सन्निकर्षश्च विषयसान्निध्यबलात् सम्भवति। इतीयं सरणिः तत्तत्पुरुषप्राक्तनकर्मवासनाधीना इति न विस्मर्तव्यम्। कर्मवासना च सर्वेश्वरसंकल्पायत्ता। अत एव पुरुषेषु स्त्रीषु चित्तविक्षेपतदभावौ उत्पद्येते। मानसिकरोगनिवृत्तये प्रप्रथमं सर्वैरपि सुदृढो यत्नः कार्यः। स च यत्नो भगवद्विषयचिन्तनादिरूपो यद्यपि प्रच्छर्दनविधारणाभ्यामिति सूत्रेण साक्षात् परम्परया वा अन्तरिन्द्रियरूपमनोविक्षेपः सर्वेन्द्रियशक्तिविनाशकः कश्चिज्जायते, तत्र प्रोक्तान्तर्वायुवमनपरिशुद्धबाह्यवाय्वाचमनरूपे प्रच्छर्दनविधारणे न पश्वादिभिः क्रियमाणश्वासोच्छवासरूपे तादृशोच्छवासनिःश्वासाभ्यां न मनोरोगनिवृत्तिश्च जायते अपि तु सर्वनियन्तृभगवदाकारस्मरणसहिते एव रोगनिवर्तके भवतः। स्मरणं च साकाद्दर्शनसमानाकारम्। उच्छ्वासनिःश्वासावपि प्राणायामप्रकारोक्तरीत्या दीर्घसूक्ष्मौ च भवितव्यौ। यथेतरोपायानुष्ठानं दीर्घकालनैरन्तर्यादिसहितं चेत् योगिनामुपकारकं, तथैव मनोरोगनिवृत्तिदीर्घायुष्यसंपादनाय सुदीर्घश्वासोच्छ्वासगतिरावश्यकी। गतिप्रकारः पातञ्जलद्वितीयपादप्राणायामप्रकरणसूत्रैरवगन्तव्या। सर्वविधमनोरोगनिवृत्तये सर्वैरप्युपायानुष्ठानवेलायां मनस आप्यायनकराहारविशेषस्य नियमोऽनुसरणीयः। विना आहारनियमं यौगिकी रोगचिकित्सा निष्फला। बहवो जना वयोधर्मं विस्मृत्य सर्वैरपि सर्वविधयोगाङ्गानुष्ठानं सर्वकालेषु कर्तव्यमिति भ्रान्ता वदन्ति। तत्तु नातीव रमणीयम्। शास्त्रीयकर्माणि यथा
+मानसिकरोगोत्पत्तिः चित्तविक्षेपजन्या।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+विक्षेपश्च बाह्यविषयसन्निकर्षाधीनः।  
+सन्निकर्षश्च विषयसान्निध्यबलात् सम्भवति।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Having read again and again the dialogue of Bālāki and Ajātaśatru stated in the Kauṣītaki-brāhmaṇa, and the sleep-object section taught by the best of sages,
+</details>
+
+<details><summary>मूलम्</summary>
+
+विक्षेपश्च बाह्यविषयसन्निकर्षाधीनः।  
+सन्निकर्षश्च विषयसान्निध्यबलात् सम्भवति।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+इतीयं सरणिः तत्तत्पुरुषप्राक्तनकर्मवासनाधीना इति न विस्मर्तव्यम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Uddālaka, to his son Śvetaketu, stated in the Sad-vidyā, "svapnāntaṃ me saumya vijānīhi" (know for me, dear one, the end of dream, i.e.
+</details>
+
+<details><summary>मूलम्</summary>
+
+इतीयं सरणिः तत्तत्पुरुषप्राक्तनकर्मवासनाधीना इति न विस्मर्तव्यम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+कर्मवासना च सर्वेश्वरसंकल्पायत्ता।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+deep sleep), and having reflected, this intent was expounded by Nātha,
+</details>
+
+<details><summary>मूलम्</summary>
+
+कर्मवासना च सर्वेश्वरसंकल्पायत्ता।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अत एव पुरुषेषु स्त्रीषु चित्तविक्षेपतदभावौ उत्पद्येते।  
+मानसिकरोगनिवृत्तये प्रप्रथमं सर्वैरपि सुदृढो यत्नः कार्यः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+the crest-jewel of the sage-family. "The notion of absence" is "abhāva-pratyaya."
+</details>
+
+<details><summary>मूलम्</summary>
+
+अत एव पुरुषेषु स्त्रीषु चित्तविक्षेपतदभावौ उत्पद्येते।  
+मानसिकरोगनिवृत्तये प्रप्रथमं सर्वैरपि सुदृढो यत्नः कार्यः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+स च यत्नो भगवद्विषयचिन्तनादिरूपो यद्यपि प्रच्छर्दनविधारणाभ्यामिति सूत्रेण साक्षात् परम्परया वा अन्तरिन्द्रियरूपमनोविक्षेपः सर्वेन्द्रियशक्तिविनाशकः कश्चिज्जायते, तत्र प्रोक्तान्तर्वायुवमनपरिशुद्धबाह्यवाय्वाचमनरूपे प्रच्छर्दनविधारणे न पश्वादिभिः क्रियमाणश्वासोच्छवासरूपे तादृशोच्छवासनिःश्वासाभ्यां न मनोरोगनिवृत्तिश्च जायते अपि तु सर्वनियन्तृभगवदाकारस्मरणसहिते एव रोगनिवर्तके भवतः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+In the waking state, "I, this man, am a brāhmaṇa, learned, a householder, one who has studied the Veda with its auxiliaries"
+</details>
+
+<details><summary>मूलम्</summary>
+
+स च यत्नो भगवद्विषयचिन्तनादिरूपो यद्यपि प्रच्छर्दनविधारणाभ्यामिति सूत्रेण साक्षात् परम्परया वा अन्तरिन्द्रियरूपमनोविक्षेपः सर्वेन्द्रियशक्तिविनाशकः कश्चिज्जायते, तत्र प्रोक्तान्तर्वायुवमनपरिशुद्धबाह्यवाय्वाचमनरूपे प्रच्छर्दनविधारणे न पश्वादिभिः क्रियमाणश्वासोच्छवासरूपे तादृशोच्छवासनिःश्वासाभ्यां न मनोरोगनिवृत्तिश्च जायते अपि तु सर्वनियन्तृभगवदाकारस्मरणसहिते एव रोगनिवर्तके भवतः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+स्मरणं च साकाद्दर्शनसमानाकारम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+— such a notion, belonging to the waking state, that arises for a person;
+</details>
+
+<details><summary>मूलम्</summary>
+
+स्मरणं च साकाद्दर्शनसमानाकारम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+उच्छ्वासनिःश्वासावपि प्राणायामप्रकारोक्तरीत्या दीर्घसूक्ष्मौ च भवितव्यौ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+that person's very notion of the absence of that (notion), which arises at the time of sleep
+</details>
+
+<details><summary>मूलम्</summary>
+
+उच्छ्वासनिःश्वासावपि प्राणायामप्रकारोक्तरीत्या दीर्घसूक्ष्मौ च भवितव्यौ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यथेतरोपायानुष्ठानं दीर्घकालनैरन्तर्यादिसहितं चेत् योगिनामुपकारकं, तथैव मनोरोगनिवृत्तिदीर्घायुष्यसंपादनाय सुदीर्घश्वासोच्छ्वासगतिरावश्यकी।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+— that very (absence-notion) which is the support (ālambana) of a citta-modification
+</details>
+
+<details><summary>मूलम्</summary>
+
+यथेतरोपायानुष्ठानं दीर्घकालनैरन्तर्यादिसहितं चेत् योगिनामुपकारकं, तथैव मनोरोगनिवृत्तिदीर्घायुष्यसंपादनाय सुदीर्घश्वासोच्छ्वासगतिरावश्यकी।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+गतिप्रकारः पातञ्जलद्वितीयपादप्राणायामप्रकरणसूत्रैरवगन्तव्या।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+— that is sleep (nidrā): this is the distilled meaning.
+</details>
+
+<details><summary>मूलम्</summary>
+
+गतिप्रकारः पातञ्जलद्वितीयपादप्राणायामप्रकरणसूत्रैरवगन्तव्या।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+सर्वविधमनोरोगनिवृत्तये सर्वैरप्युपायानुष्ठानवेलायां मनस आप्यायनकराहारविशेषस्य नियमोऽनुसरणीयः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Such a meaning is determined from the Chāndogya sleep-section, in the form of the dialogue of Śvetaketu and Uddālaka, and from the Kauṣītaki-brāhmaṇa sleep-section. In brief
+</details>
+
+<details><summary>मूलम्</summary>
+
+सर्वविधमनोरोगनिवृत्तये सर्वैरप्युपायानुष्ठानवेलायां मनस आप्यायनकराहारविशेषस्य नियमोऽनुसरणीयः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+विना आहारनियमं यौगिकी रोगचिकित्सा निष्फला।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+— "sva-m-apīto bhavati" — this is a statement in the Chāndogya.
+</details>
+
+<details><summary>मूलम्</summary>
+
+विना आहारनियमं यौगिकी रोगचिकित्सा निष्फला।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+बहवो जना वयोधर्मं विस्मृत्य सर्वैरपि सर्वविधयोगाङ्गानुष्ठानं सर्वकालेषु कर्तव्यमिति भ्रान्ता वदन्ति।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+"tasmin śete" (in Him he lies); "prāṇe ekadhā bhavati" (in the prāṇa he becomes one);
+</details>
+
+<details><summary>मूलम्</summary>
+
+बहवो जना वयोधर्मं विस्मृत्य सर्वैरपि सर्वविधयोगाङ्गानुष्ठानं सर्वकालेषु कर्तव्यमिति भ्रान्ता वदन्ति।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तत्तु नातीव रमणीयम्। शास्त्रीयकर्माणि यथा
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+"sva-m-apīto bhavati" (he becomes merged in his own)
+</details>
+
+<details><summary>मूलम्</summary>
+
+तत्तु नातीव रमणीयम्। शास्त्रीयकर्माणि यथा
 </details>
 
 </details>
@@ -4469,19 +11657,152 @@ That is: the wearied jīva, by dissolution in the Supreme Self, experiences rest
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स्वप्ननिद्रासूत्रोक्तविषये स्वाप्निकविषयस्मरणं जाग्रत्समये चित्तस्थैर्यसंपादकमिति यत्सूत्रकारेणोक्तं तत् सुस्वप्नविषयमेव न तु दुःस्वप्नषयमिति निर्धार्यम्। स्वप्नपदं स्वप्नकालीनानुभूतविषयपरम्। निद्रापदं स्वस्वेतरविषयकजाग्रदवस्थाकालीनबाह्यविषयकज्ञानाभावप्रत्ययपरम्। उक्तं प्रागेव अभावप्रत्ययालम्बनेति सूत्रे तदनुसृत्यात्र सूत्रे निद्रापदविवरणं कृतम्। बालाक्यजातशत्रुसंवादं कौषीतकिब्राह्मणोक्तं वारं वारमधीत्य सद्विद्योक्तं “स्वप्नान्तं मे सौम्य विजानीही”ति स्वपुत्राय श्वेतकेतवे महर्षिवर्योद्दालकोपदिष्ट\- सुषुप्तिविषयप्रकरणमनेकवारमधीत्य पर्यालोच्य च मुनिकुलतिलकेन नाथेन विवृतोऽयमाशयः। अभावस्य प्रत्ययो अभावप्रत्ययः। जाग्रदवस्थायां योऽयमहं मनुजः, ब्राह्मणोऽहं, विद्वांश्च, गृहस्थश्च, अधीतसाङ्गवेदश्च इत्यादिर्यः प्रत्ययो जाग्रदवस्थाकालीनो यस्य पुरुषस्योत्पद्यते तस्यैव निद्राकाले तदभावप्रत्ययः यः, स एव आलम्वनं यस्याः चित्तवृत्तेः सा निद्रेति निर्गलितार्थः। ईदृगर्थः छान्दोग्ये श्वेतकेतूद्दालकसंवादरूप\- सुषुप्तिप्रकरणात्कौषीतकिब्राह्मणसुषुप्तिप्रकरणाच्च निर्णीतं भवति। संग्रहतः
+स्वप्ननिद्रासूत्रोक्तविषये स्वाप्निकविषयस्मरणं जाग्रत्समये चित्तस्थैर्यसंपादकमिति यत्सूत्रकारेणोक्तं तत् सुस्वप्नविषयमेव न तु दुःस्वप्नषयमिति निर्धार्यम्।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-— remembrance — arises. "saṃskāra-mātra-janyaṃ jñānaṃ smṛtiḥ" (knowledge produced by impression alone is memory) — this indeed is its definition. Meditation is (always) object-directed. And that is of the form of a pure-sattva mind, devoid of rajas and tamas, aided by the attributive knowledge of the individual self. When such a mind becomes attached to the object of meditation, then there is the experience "meditation." paramāṇu-parama-mahattvānto'sya vaśīkāraḥ ‖ 40 ‖ "His mastery extends from the most minute to the most immense." "param, and that aṇu" is "paramāṇu"; "param, and that mahattva" is "parama-mahattva"; "paramāṇu, and parama-mahattva" are "paramāṇu-parama-mahattve"; "one within whom (antar) are the paramāṇu and the parama-mahattva" is "paramāṇu-parama-mahattva-anta" — this is the qualificand (viśeṣya) term; in this sūtra "vaśīkāra" is the qualifier (viśeṣaṇa). The word "parama" has the sense of "most excellent." The word "aṇu" has the sense of "extremely subtle." "That than which there is nothing subtler" — the usage "paramāṇu" is of it. The word "parama" is a denoter of the most excellent; the word "mahat" is a denoter of the very gross; "parama-mahattva" means the most excellently gross. In the world, for the knower, there are only two knowable things: the paramāṇu (most subtle) and the parama-mahat (extremely gross, most vast). "vaśīkāra" — "one who makes the uncontrolled controlled" is vaśīkāra, the coming-under-one's-control; the meaning is: the previously-uncontrolled becomes present-controlled. The world-form is most subtle and most gross too, and that is with attributes (sadharmaka). The meditation on the Lord with attributes (saguṇa-bhagavad-dhyāna) makes such a world one's own (controlled). "paramāṇu-parama-mahattva-anta asya." By this the word "asya" (of this) speaks of the nature of the person practicing the yoga-limbs. The meditator's meditation is other (than himself); the meditation is other than the object of meditation. By this, even the supra-sensory principles (atīndriya tattva) — those established in meditation on the Lord
+— remembrance — arises. "saṃskāra-mātra-janyaṃ jñānaṃ smṛtiḥ" (knowledge produced by impression alone is memory) — this indeed is its definition. Meditation is (always) object-directed. And that is of the form of a pure-sattva mind, devoid of rajas and tamas, aided by the attributive knowledge of the individual self. When such a mind becomes attached to the object of meditation, then there is the experience "meditation."
 </details>
 
 <details><summary>मूलम्</summary>
 
-स्वप्ननिद्रासूत्रोक्तविषये स्वाप्निकविषयस्मरणं जाग्रत्समये चित्तस्थैर्यसंपादकमिति यत्सूत्रकारेणोक्तं तत् सुस्वप्नविषयमेव न तु दुःस्वप्नषयमिति निर्धार्यम्। स्वप्नपदं स्वप्नकालीनानुभूतविषयपरम्। निद्रापदं स्वस्वेतरविषयकजाग्रदवस्थाकालीनबाह्यविषयकज्ञानाभावप्रत्ययपरम्। उक्तं प्रागेव अभावप्रत्ययालम्बनेति सूत्रे तदनुसृत्यात्र सूत्रे निद्रापदविवरणं कृतम्। बालाक्यजातशत्रुसंवादं कौषीतकिब्राह्मणोक्तं वारं वारमधीत्य सद्विद्योक्तं “स्वप्नान्तं मे सौम्य विजानीही”ति स्वपुत्राय श्वेतकेतवे महर्षिवर्योद्दालकोपदिष्ट\- सुषुप्तिविषयप्रकरणमनेकवारमधीत्य पर्यालोच्य च मुनिकुलतिलकेन नाथेन विवृतोऽयमाशयः। अभावस्य प्रत्ययो अभावप्रत्ययः। जाग्रदवस्थायां योऽयमहं मनुजः, ब्राह्मणोऽहं, विद्वांश्च, गृहस्थश्च, अधीतसाङ्गवेदश्च इत्यादिर्यः प्रत्ययो जाग्रदवस्थाकालीनो यस्य पुरुषस्योत्पद्यते तस्यैव निद्राकाले तदभावप्रत्ययः यः, स एव आलम्वनं यस्याः चित्तवृत्तेः सा निद्रेति निर्गलितार्थः। ईदृगर्थः छान्दोग्ये श्वेतकेतूद्दालकसंवादरूप\- सुषुप्तिप्रकरणात्कौषीतकिब्राह्मणसुषुप्तिप्रकरणाच्च निर्णीतं भवति। संग्रहतः
+स्वप्ननिद्रासूत्रोक्तविषये स्वाप्निकविषयस्मरणं जाग्रत्समये चित्तस्थैर्यसंपादकमिति यत्सूत्रकारेणोक्तं तत् सुस्वप्नविषयमेव न तु दुःस्वप्नषयमिति निर्धार्यम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+स्वप्नपदं स्वप्नकालीनानुभूतविषयपरम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+paramāṇu-parama-mahattvānto'sya vaśīkāraḥ ‖ 40 ‖ "His mastery extends from the most minute to the most immense." "param, and that aṇu" is "paramāṇu";
+</details>
+
+<details><summary>मूलम्</summary>
+
+स्वप्नपदं स्वप्नकालीनानुभूतविषयपरम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+निद्रापदं स्वस्वेतरविषयकजाग्रदवस्थाकालीनबाह्यविषयकज्ञानाभावप्रत्ययपरम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+"param, and that mahattva" is "parama-mahattva"; "paramāṇu, and parama-mahattva" are "paramāṇu-parama-mahattve"; "one within whom (antar) are the paramāṇu and the parama-mahattva" is "paramāṇu-parama-mahattva-anta"
+</details>
+
+<details><summary>मूलम्</summary>
+
+निद्रापदं स्वस्वेतरविषयकजाग्रदवस्थाकालीनबाह्यविषयकज्ञानाभावप्रत्ययपरम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+उक्तं प्रागेव अभावप्रत्ययालम्बनेति सूत्रे तदनुसृत्यात्र सूत्रे निद्रापदविवरणं कृतम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+— this is the qualificand (viśeṣya) term; in this sūtra "vaśīkāra" is the qualifier (viśeṣaṇa). The word "parama" has the sense of "most excellent."
+</details>
+
+<details><summary>मूलम्</summary>
+
+उक्तं प्रागेव अभावप्रत्ययालम्बनेति सूत्रे तदनुसृत्यात्र सूत्रे निद्रापदविवरणं कृतम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+बालाक्यजातशत्रुसंवादं कौषीतकिब्राह्मणोक्तं वारं वारमधीत्य सद्विद्योक्तं “स्वप्नान्तं मे सौम्य विजानीही”ति स्वपुत्राय श्वेतकेतवे महर्षिवर्योद्दालकोपदिष्ट\- सुषुप्तिविषयप्रकरणमनेकवारमधीत्य पर्यालोच्य च मुनिकुलतिलकेन नाथेन विवृतोऽयमाशयः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The word "aṇu" has the sense of "extremely subtle." "That than which there is nothing subtler" — the usage "paramāṇu" is of it. The word "parama" is a denoter of the most excellent; the word "mahat" is a denoter of the very gross; "parama-mahattva" means the most excellently gross. In the world, for the knower, there are only two knowable things: the paramāṇu (most subtle) and the parama-mahat (extremely gross, most vast). "vaśīkāra"
+</details>
+
+<details><summary>मूलम्</summary>
+
+बालाक्यजातशत्रुसंवादं कौषीतकिब्राह्मणोक्तं वारं वारमधीत्य सद्विद्योक्तं “स्वप्नान्तं मे सौम्य विजानीही”ति स्वपुत्राय श्वेतकेतवे महर्षिवर्योद्दालकोपदिष्ट\- सुषुप्तिविषयप्रकरणमनेकवारमधीत्य पर्यालोच्य च मुनिकुलतिलकेन नाथेन विवृतोऽयमाशयः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अभावस्य प्रत्ययो अभावप्रत्ययः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+— "one who makes the uncontrolled controlled" is vaśīkāra, the coming-under-one's-control;
+</details>
+
+<details><summary>मूलम्</summary>
+
+अभावस्य प्रत्ययो अभावप्रत्ययः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+जाग्रदवस्थायां योऽयमहं मनुजः, ब्राह्मणोऽहं, विद्वांश्च, गृहस्थश्च, अधीतसाङ्गवेदश्च इत्यादिर्यः प्रत्ययो जाग्रदवस्थाकालीनो यस्य पुरुषस्योत्पद्यते तस्यैव निद्राकाले तदभावप्रत्ययः यः, स एव आलम्वनं यस्याः चित्तवृत्तेः सा निद्रेति निर्गलितार्थः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+the meaning is: the previously-uncontrolled becomes present-controlled. The world-form is most subtle and most gross too, and that is with attributes (sadharmaka). The meditation on the Lord with attributes (saguṇa-bhagavad-dhyāna) makes such a world one's own (controlled). "paramāṇu-parama-mahattva-anta asya." By this the word "asya" (of this) speaks of the nature of the person practicing the yoga-limbs.
+</details>
+
+<details><summary>मूलम्</summary>
+
+जाग्रदवस्थायां योऽयमहं मनुजः, ब्राह्मणोऽहं, विद्वांश्च, गृहस्थश्च, अधीतसाङ्गवेदश्च इत्यादिर्यः प्रत्ययो जाग्रदवस्थाकालीनो यस्य पुरुषस्योत्पद्यते तस्यैव निद्राकाले तदभावप्रत्ययः यः, स एव आलम्वनं यस्याः चित्तवृत्तेः सा निद्रेति निर्गलितार्थः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+ईदृगर्थः छान्दोग्ये श्वेतकेतूद्दालकसंवादरूप\- सुषुप्तिप्रकरणात्कौषीतकिब्राह्मणसुषुप्तिप्रकरणाच्च निर्णीतं भवति। संग्रहतः
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The meditator's meditation is other (than himself); the meditation is other than the object of meditation. By this, even the supra-sensory principles (atīndriya tattva) — those established in meditation on the Lord
+</details>
+
+<details><summary>मूलम्</summary>
+
+ईदृगर्थः छान्दोग्ये श्वेतकेतूद्दालकसंवादरूप\- सुषुप्तिप्रकरणात्कौषीतकिब्राह्मणसुषुप्तिप्रकरणाच्च निर्णीतं भवति। संग्रहतः
 </details>
 
 </details>
@@ -4758,19 +12079,196 @@ Here the object of meditation is the divine auspicious form of the Supreme Self,
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-परमश्चासौ अणुश्च परमाणुः परमं च तत् महत्त्वं च परममहत्त्वं परमाणुश्च परममहत्त्वं च, परमाणुपरममहत्वे परमाणूपरममहत्त्वे अन्तर्यस्य सः परमाणुपरममहत्त्वान्त इति विशेष्यपदम्। अस्मिन् सूत्रे वशीकार इति विशेषणम्। परमपदमत्युत्कृष्टार्थकम्। अणुपदमत्यन्तसूक्ष्मार्थकम्। यस्मात् सूक्ष्मं नास्ति तस्य परमाणुरिति व्यवहारः। परममिति पदमत्युत्कृष्टवाचकम्। महत्पदमतिस्थूलवाचकम्। परममहत्त्वमत्युत्कृष्टस्थूलमित्यर्थः। प्रपञ्चे ज्ञानिना ज्ञेये द्वे एव वस्तुनी, यत् परमाणु (परमसूक्ष्मं) परममहच्च (अत्यन्तस्थूलं, अत्यन्तपृथुतमं)। वशीकारः, अवशं वशं करोतीति वशीकारः, स्वाधीनापत्तिः। प्राक्कालीनास्वाधीनं वर्तमानकालीनस्वाधीनमित्यर्थः। प्रपञ्रूपं परमसूक्ष्मं परममहदपि तच्च सधर्मकम्। सगुणभगवद्ध्यानमीदृशं प्रपञ्चं स्वाधीनं करोति ।
+परमश्चासौ अणुश्च परमाणुः परमं च तत् महत्त्वं च परममहत्त्वं परमाणुश्च परममहत्त्वं च, परमाणुपरममहत्वे परमाणूपरममहत्त्वे अन्तर्यस्य सः परमाणुपरममहत्त्वान्त इति विशेष्यपदम्।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-The definition of the savitarka-samāpatti he states by the sūtra "śabda-artha-jñāna-vikalpaiḥ." Although, in the pramāṇa sūtra, the objectlessness of the citta-modification of the form of vikalpa was proclaimed, yet, because the sūtra-author makes known that (that objectlessness) is (only) with respect to (a particular kind of) means-of-knowledge, the word "vikalpa" in the savitarka-samādhi sūtra must be described otherwise, or (else) it is to be interpolated (prakṣeptavya) — so, being in doubt, Nāthamuni explained the word "vikalpa" in this sūtra as: (the object of samādhi) mixed, among the groups of samādhi-objects, with the groups of natural and non-natural objects. That very essence the authors of the Bhāṣya and sub-commentary explained as: "the gross object is savitarka." The remaining pair of samādhis — of the form nirvitarka and nirvicāra — is to be understood as having only the non-natural principle as object. In the case of the savitarka, for beginners, the samādhi-practice on a natural gross object is easy
+The definition of the savitarka-samāpatti he states by the sūtra "śabda-artha-jñāna-vikalpaiḥ."
 </details>
 
 <details><summary>मूलम्</summary>
 
-परमश्चासौ अणुश्च परमाणुः परमं च तत् महत्त्वं च परममहत्त्वं परमाणुश्च परममहत्त्वं च, परमाणुपरममहत्वे परमाणूपरममहत्त्वे अन्तर्यस्य सः परमाणुपरममहत्त्वान्त इति विशेष्यपदम्। अस्मिन् सूत्रे वशीकार इति विशेषणम्। परमपदमत्युत्कृष्टार्थकम्। अणुपदमत्यन्तसूक्ष्मार्थकम्। यस्मात् सूक्ष्मं नास्ति तस्य परमाणुरिति व्यवहारः। परममिति पदमत्युत्कृष्टवाचकम्। महत्पदमतिस्थूलवाचकम्। परममहत्त्वमत्युत्कृष्टस्थूलमित्यर्थः। प्रपञ्चे ज्ञानिना ज्ञेये द्वे एव वस्तुनी, यत् परमाणु (परमसूक्ष्मं) परममहच्च (अत्यन्तस्थूलं, अत्यन्तपृथुतमं)। वशीकारः, अवशं वशं करोतीति वशीकारः, स्वाधीनापत्तिः। प्राक्कालीनास्वाधीनं वर्तमानकालीनस्वाधीनमित्यर्थः। प्रपञ्रूपं परमसूक्ष्मं परममहदपि तच्च सधर्मकम्। सगुणभगवद्ध्यानमीदृशं प्रपञ्चं स्वाधीनं करोति ।
+परमश्चासौ अणुश्च परमाणुः परमं च तत् महत्त्वं च परममहत्त्वं परमाणुश्च परममहत्त्वं च, परमाणुपरममहत्वे परमाणूपरममहत्त्वे अन्तर्यस्य सः परमाणुपरममहत्त्वान्त इति विशेष्यपदम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अस्मिन् सूत्रे वशीकार इति विशेषणम्।  
+परमपदमत्युत्कृष्टार्थकम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Although, in the pramāṇa sūtra, the objectlessness of the citta-modification of the form of vikalpa was proclaimed, yet, because the sūtra-author makes known that (that objectlessness) is (only) with respect to (a particular kind of) means-of-knowledge, the word "vikalpa" in the savitarka-samādhi sūtra must be described otherwise,
+</details>
+
+<details><summary>मूलम्</summary>
+
+अस्मिन् सूत्रे वशीकार इति विशेषणम्।  
+परमपदमत्युत्कृष्टार्थकम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अणुपदमत्यन्तसूक्ष्मार्थकम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+or (else) it is to be interpolated (prakṣeptavya)
+</details>
+
+<details><summary>मूलम्</summary>
+
+अणुपदमत्यन्तसूक्ष्मार्थकम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यस्मात् सूक्ष्मं नास्ति तस्य परमाणुरिति व्यवहारः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+— so, being in doubt, Nāthamuni explained the word "vikalpa" in this sūtra as:
+</details>
+
+<details><summary>मूलम्</summary>
+
+यस्मात् सूक्ष्मं नास्ति तस्य परमाणुरिति व्यवहारः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+परममिति पदमत्युत्कृष्टवाचकम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+(the object of samādhi) mixed, among the groups of samādhi-objects,
+</details>
+
+<details><summary>मूलम्</summary>
+
+परममिति पदमत्युत्कृष्टवाचकम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+महत्पदमतिस्थूलवाचकम्।  
+परममहत्त्वमत्युत्कृष्टस्थूलमित्यर्थः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+with the groups of natural and non-natural objects.
+</details>
+
+<details><summary>मूलम्</summary>
+
+महत्पदमतिस्थूलवाचकम्।  
+परममहत्त्वमत्युत्कृष्टस्थूलमित्यर्थः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+प्रपञ्चे ज्ञानिना ज्ञेये द्वे एव वस्तुनी, यत् परमाणु (परमसूक्ष्मं) परममहच्च (अत्यन्तस्थूलं, अत्यन्तपृथुतमं)।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+That very essence the authors of the Bhāṣya and sub-commentary explained as: "the gross object is savitarka."
+</details>
+
+<details><summary>मूलम्</summary>
+
+प्रपञ्चे ज्ञानिना ज्ञेये द्वे एव वस्तुनी, यत् परमाणु (परमसूक्ष्मं) परममहच्च (अत्यन्तस्थूलं, अत्यन्तपृथुतमं)।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+वशीकारः, अवशं वशं करोतीति वशीकारः, स्वाधीनापत्तिः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The remaining pair of samādhis — of the form nirvitarka and nirvicāra
+</details>
+
+<details><summary>मूलम्</summary>
+
+वशीकारः, अवशं वशं करोतीति वशीकारः, स्वाधीनापत्तिः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+प्राक्कालीनास्वाधीनं वर्तमानकालीनस्वाधीनमित्यर्थः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+— is to be understood as having only the non-natural principle as object.
+</details>
+
+<details><summary>मूलम्</summary>
+
+प्राक्कालीनास्वाधीनं वर्तमानकालीनस्वाधीनमित्यर्थः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+प्रपञ्रूपं परमसूक्ष्मं परममहदपि तच्च सधर्मकम्।  
+सगुणभगवद्ध्यानमीदृशं प्रपञ्चं स्वाधीनं करोति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+In the case of the savitarka, for beginners, the samādhi-practice on a natural gross object is easy
+</details>
+
+<details><summary>मूलम्</summary>
+
+प्रपञ्रूपं परमसूक्ष्मं परममहदपि तच्च सधर्मकम्।  
+सगुणभगवद्ध्यानमीदृशं प्रपञ्चं स्वाधीनं करोति ।
 </details>
 
 </details>
@@ -4817,19 +12315,76 @@ The definition of the savitarka-samāpatti he states by the sūtra "śabda-artha
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यस्य पुरुषस्य चित्तवृत्तयः क्षीणतां प्राप्ताः तादृशपुरुषः क्षीणवृत्तिरित्याख्यायते। अर्थात् निरुद्धचित्त इत्यर्थः। तदानीं कथं वर्तते? अभिजातो मणिरिव वर्तते। अत्यन्तोत्कृष्टजातस्य शुद्धमणेर्वज्रस्य इव, अर्थात् दोषविहीनस्य मणेरिव जीवात्मनोऽभिजातस्येव मणेरिव वृत्तिः। तदानीं कथमनुभवः? ग्रहीता जीवात्मा, ग्रहणमितीन्द्रियाणि, ग्राह्यमिति सर्वेश्वरः परमात्मा। यो योगाङ्गानुष्ठानेन क्षीणवृत्तिर्भवति, स ग्रहीतृग्रहणग्राह्येषु, अर्थात् स्वयं ध्येयाकारो ध्यानेनाक्तो भवति, ध्येयस्वरूपापन्नो भवति। ध्येयाकारस्मरणमहिम्ना ध्येयेन सार्क स्वयमक्तो भवति। अञ्जनवत् सर्वं तन्मयं भवति। सा समापत्तिः स्थितिः। अत्र ध्येयः परमात्मदिव्यमङ्गलविग्रहो न प्राकृत इत्यवगन्तव्यम् ।
+यस्य पुरुषस्य चित्तवृत्तयः क्षीणतां प्राप्ताः तादृशपुरुषः क्षीणवृत्तिरित्याख्यायते। अर्थात् निरुद्धचित्त इत्यर्थः। तदानीं कथं वर्तते? अभिजातो मणिरिव वर्तते। अत्यन्तोत्कृष्टजातस्य शुद्धमणेर्वज्रस्य इव, अर्थात् दोषविहीनस्य मणेरिव जीवात्मनोऽभिजातस्येव मणेरिव वृत्तिः। तदानीं कथमनुभवः? ग्रहीता जीवात्मा, ग्रहणमितीन्द्रियाणि, ग्राह्यमिति सर्वेश्वरः परमात्मा। यो योगाङ्गानुष्ठानेन क्षीणवृत्तिर्भवति, स ग्रहीतृग्रहणग्राह्येषु, अर्थात् स्वयं ध्येयाकारो ध्यानेनाक्तो भवति, ध्येयस्वरूपापन्नो भवति।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-— thus. smṛti-pariśuddhau svarūpa-śūnyeva arthamātra-nirbhāsā nirvitarkā ‖ 43 ‖ "On the purification of memory, when as though emptied of its own nature and shining forth as the mere object, (it is the samādhi) without reasoning (nirvitarka)." etayaiva savicārā nirvicārā ca sūkṣma-viṣayā vyākhyātā ‖ 44 ‖ "By this very (account) are explained the savicāra and nirvicāra (samādhis), which have subtle objects." The savitarka and nirvitarka samādhi is on a gross object; the savicāra and nirvicāra samādhi is on a subtle object. The word "object" (viṣaya) is the object of meditation (dhyeya); and the object of meditation is the Supreme Self. Its authority is the īśvara-praṇidhāna sūtra itself. By that, the distinctness of meditation, object of meditation, and meditator is determined. By this, those who say that the imaginings (kalpa) of meditation, object of meditation, and meditator are (merely) conventional (vyāvahārikī) are refuted. The sūtra that establishes the meditator (dhyātṛ-sthāpana-sūtra): "tadā draṣṭuḥ svarūpe'vasthānam"
+— thus. smṛti-pariśuddhau svarūpa-śūnyeva arthamātra-nirbhāsā nirvitarkā ‖ 43 ‖ "On the purification of memory, when as though emptied of its own nature and shining forth as the mere object, (it is the samādhi) without reasoning (nirvitarka)."
 </details>
 
 <details><summary>मूलम्</summary>
 
-यस्य पुरुषस्य चित्तवृत्तयः क्षीणतां प्राप्ताः तादृशपुरुषः क्षीणवृत्तिरित्याख्यायते। अर्थात् निरुद्धचित्त इत्यर्थः। तदानीं कथं वर्तते? अभिजातो मणिरिव वर्तते। अत्यन्तोत्कृष्टजातस्य शुद्धमणेर्वज्रस्य इव, अर्थात् दोषविहीनस्य मणेरिव जीवात्मनोऽभिजातस्येव मणेरिव वृत्तिः। तदानीं कथमनुभवः? ग्रहीता जीवात्मा, ग्रहणमितीन्द्रियाणि, ग्राह्यमिति सर्वेश्वरः परमात्मा। यो योगाङ्गानुष्ठानेन क्षीणवृत्तिर्भवति, स ग्रहीतृग्रहणग्राह्येषु, अर्थात् स्वयं ध्येयाकारो ध्यानेनाक्तो भवति, ध्येयस्वरूपापन्नो भवति। ध्येयाकारस्मरणमहिम्ना ध्येयेन सार्क स्वयमक्तो भवति। अञ्जनवत् सर्वं तन्मयं भवति। सा समापत्तिः स्थितिः। अत्र ध्येयः परमात्मदिव्यमङ्गलविग्रहो न प्राकृत इत्यवगन्तव्यम् ।
+यस्य पुरुषस्य चित्तवृत्तयः क्षीणतां प्राप्ताः तादृशपुरुषः क्षीणवृत्तिरित्याख्यायते। अर्थात् निरुद्धचित्त इत्यर्थः। तदानीं कथं वर्तते? अभिजातो मणिरिव वर्तते। अत्यन्तोत्कृष्टजातस्य शुद्धमणेर्वज्रस्य इव, अर्थात् दोषविहीनस्य मणेरिव जीवात्मनोऽभिजातस्येव मणेरिव वृत्तिः। तदानीं कथमनुभवः? ग्रहीता जीवात्मा, ग्रहणमितीन्द्रियाणि, ग्राह्यमिति सर्वेश्वरः परमात्मा। यो योगाङ्गानुष्ठानेन क्षीणवृत्तिर्भवति, स ग्रहीतृग्रहणग्राह्येषु, अर्थात् स्वयं ध्येयाकारो ध्यानेनाक्तो भवति, ध्येयस्वरूपापन्नो भवति।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+ध्येयाकारस्मरणमहिम्ना ध्येयेन सार्क स्वयमक्तो भवति।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+etayaiva savicārā nirvicārā ca sūkṣma-viṣayā vyākhyātā ‖ 44 ‖ "By this very (account) are explained the savicāra and nirvicāra
+</details>
+
+<details><summary>मूलम्</summary>
+
+ध्येयाकारस्मरणमहिम्ना ध्येयेन सार्क स्वयमक्तो भवति।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अञ्जनवत् सर्वं तन्मयं भवति। सा समापत्तिः स्थितिः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+(samādhis), which have subtle objects." The savitarka and nirvitarka samādhi is on a gross object; the savicāra and nirvicāra samādhi is on a subtle object.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अञ्जनवत् सर्वं तन्मयं भवति। सा समापत्तिः स्थितिः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अत्र ध्येयः परमात्मदिव्यमङ्गलविग्रहो न प्राकृत इत्यवगन्तव्यम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The word "object" (viṣaya) is the object of meditation (dhyeya); and the object of meditation is the Supreme Self. Its authority is the īśvara-praṇidhāna sūtra itself. By that, the distinctness of meditation, object of meditation, and meditator is determined. By this, those who say that the imaginings (kalpa) of meditation, object of meditation, and meditator are (merely) conventional (vyāvahārikī) are refuted. The sūtra that establishes the meditator (dhyātṛ-sthāpana-sūtra): "tadā draṣṭuḥ svarūpe'vasthānam"
+</details>
+
+<details><summary>मूलम्</summary>
+
+अत्र ध्येयः परमात्मदिव्यमङ्गलविग्रहो न प्राकृत इत्यवगन्तव्यम् ।
 </details>
 
 </details>
@@ -4838,38 +12393,152 @@ The definition of the savitarka-samāpatti he states by the sūtra "śabda-artha
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सवितर्कसमापत्तिलक्षणमाह शब्दार्थज्ञानविकल्पैरिति सूत्रेण। यद्यपि प्रमाणसूत्रे विकल्परूपचित्तवृत्तेर्निर्वस्तुकत्वं ख्यापितं, तथापि तत्प्रमाणविषयकमिति ख्यापयता सूत्रकारेण सवितर्कसमाधिसूत्रस्थविकल्पशब्दोऽन्यथा वर्णनीयो भवति यद्वायं प्रक्षेप्तव्य इत्येव सन्दिहानो नाथमुनिः, अत्र सूत्रे विकल्पपदं समाधिविषयगणेषु प्राकृताप्राकृतविषयगणैर्मिलितमिति व्याचख्यौ। तत्सारांश एव भाष्यकृद्भिर्टीकाकृद्भिश्च स्थूलविषयः सवितर्क इति विवरणं कृतम्। परिशिष्टसमाधिद्वयं निर्वितर्कनिर्विचारात्मकं केवलमप्राकृततत्त्वविषयमिति बोध्यम्। सवितर्कविषये प्रथमाभ्यासिनां प्राकृतस्थूलविषये समाध्यभ्यासः सुखं भवतीति निश्चेतव्यम्। यदपि शब्दार्थज्ञानपूत्रे त्रयाणां परस्पराध्यासेन संकीर्णाबहवः समाधयो भवन्तीत्युक्तम्, तत् मन्दप्रज्ञविषयम् ।
+सवितर्कसमापत्तिलक्षणमाह शब्दार्थज्ञानविकल्पैरिति सूत्रेण।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-— thus. The sūtra that sets forth the nature of meditation: "tatra pratyaya-ekatānatā dhyānam" — thus. And the sūtra that sets forth samādhi: "artha-mātra-nirbhāsaṃ svarūpa-śūnyam iva samādhiḥ" — thus. And that the object of meditation is Īśvara alone and no other — this is set forth by the three sūtras "tasya vācakaḥ praṇavaḥ"; "tajjapas tadartha-bhāvanam"; "tataḥ pratyak-cetanā...." Only of the meditator whose citta is unstruck by rajas and tamas, in the four kinds of samādhi-states, do the gross and subtle forms of the object of meditation become manifest. The form of the object of meditation, the Supreme Self, is subtle and gross. It is not natural, but non-natural and self-luminous. By His own mere resolve He, for the grace of the meditator, Himself displays grossness and subtlety in Himself. Of the Lord of the world, the protector of the world, by nature devoid of affliction and karma, the various forms displayed by Himself, for the grace of the meditator, are auspicious alone, by the power of the connection with His own wondrous power, in this (respect): "samastāś śaktayaś caitā nṛpa yatra pratiṣṭhitāḥ / tad viśva-rūpa-vairūpyaṃ rūpam anyat hareṛ mahat" All these powers, O king, are established there; that great other form of Hari is the un-form of the universal-form.
+— thus. The sūtra that sets forth the nature of meditation: "tatra pratyaya-ekatānatā dhyānam" — thus. And the sūtra that sets forth samādhi: "artha-mātra-nirbhāsaṃ svarūpa-śūnyam iva samādhiḥ"
 </details>
 
 <details><summary>मूलम्</summary>
 
-सवितर्कसमापत्तिलक्षणमाह शब्दार्थज्ञानविकल्पैरिति सूत्रेण। यद्यपि प्रमाणसूत्रे विकल्परूपचित्तवृत्तेर्निर्वस्तुकत्वं ख्यापितं, तथापि तत्प्रमाणविषयकमिति ख्यापयता सूत्रकारेण सवितर्कसमाधिसूत्रस्थविकल्पशब्दोऽन्यथा वर्णनीयो भवति यद्वायं प्रक्षेप्तव्य इत्येव सन्दिहानो नाथमुनिः, अत्र सूत्रे विकल्पपदं समाधिविषयगणेषु प्राकृताप्राकृतविषयगणैर्मिलितमिति व्याचख्यौ। तत्सारांश एव भाष्यकृद्भिर्टीकाकृद्भिश्च स्थूलविषयः सवितर्क इति विवरणं कृतम्। परिशिष्टसमाधिद्वयं निर्वितर्कनिर्विचारात्मकं केवलमप्राकृततत्त्वविषयमिति बोध्यम्। सवितर्कविषये प्रथमाभ्यासिनां प्राकृतस्थूलविषये समाध्यभ्यासः सुखं भवतीति निश्चेतव्यम्। यदपि शब्दार्थज्ञानपूत्रे त्रयाणां परस्पराध्यासेन संकीर्णाबहवः समाधयो भवन्तीत्युक्तम्, तत् मन्दप्रज्ञविषयम् ।
+सवितर्कसमापत्तिलक्षणमाह शब्दार्थज्ञानविकल्पैरिति सूत्रेण।
 </details>
 
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-समाध्यभ्यासिनां चित्तैकाग्रतासंपत्तये धारणादार्ढ्याय च प्राकृतैर्लोहैर्मृन्मयैर्वा स्वमनःसन्तोषकरीं मूर्तिमारचय्य प्रथमं तत्र दृष्टिं बद्ध्वा (बाह्यत्राटकसाधनेन) अभ्यासबलात् तावत् सा मूर्तिः स्वापेक्षितकालेषु स्वस्मृतिपथमधिरोहति तदर्थमेवोपयोक्तव्या। दर्शनसमानाकारस्मरणस्यैव ध्यानमिति नाम। तादृशध्यानसन्तानस्यैव ध्येयभूतवस्त्वात्मनस्त्वात्मनोनिश्चलावोस्थितिः समाधिः सवितर्करूपा सविचाररूपा चेति प्रथितो भवति। सा च मूर्तिरप्राकृस्थूलद्रव्यमयीति शुभाश्रयेति श्रुतिप्रमितेति चाभिहिता भवति। तादृशसमाधावेवार्थाध्यासः शब्दे, शब्दाध्यासोऽर्थे, अर्थाध्यासो ज्ञान इति संकीर्णता जाता। यावत् दृढीकृता स्मृतिः तावदभ्यसितव्यम्। तदनन्तरमेव निर्विचारनिर्वितर्कसमाधावधिकारःसंभवति। एतदर्थक एव सूत्रे विकल्पशब्दः प्रयुक्तः। अत एव उत्तरसूत्रारम्भे स्मृतिपदमेव प्रथममगृह्णन् पतञ्जलिमुनयः
+यद्यपि प्रमाणसूत्रे विकल्परूपचित्तवृत्तेर्निर्वस्तुकत्वं ख्यापितं, तथापि तत्प्रमाणविषयकमिति ख्यापयता सूत्रकारेण सवितर्कसमाधिसूत्रस्थविकल्पशब्दोऽन्यथा वर्णनीयो भवति यद्वायं प्रक्षेप्तव्य इत्येव सन्दिहानो नाथमुनिः, अत्र सूत्रे विकल्पपदं समाधिविषयगणेषु प्राकृताप्राकृतविषयगणैर्मिलितमिति व्याचख्यौ। तत्सारांश एव भाष्यकृद्भिर्टीकाकृद्भिश्च स्थूलविषयः सवितर्क इति विवरणं कृतम्। परिशिष्टसमाधिद्वयं निर्वितर्कनिर्विचारात्मकं केवलमप्राकृततत्त्वविषयमिति बोध्यम्। सवितर्कविषये प्रथमाभ्यासिनां प्राकृतस्थूलविषये समाध्यभ्यासः सुखं भवतीति निश्चेतव्यम्।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-— thus it is clearly stated in the Parāśara-purāṇa. Let the great ones ascertain it there. And such a form is the object of the meditator's attributive knowledge; by the Lord Himself, delighted by the greatness of meditation, it is displayed only for the grace of the meditator, (as): "teṣām evānukampārtham..." (out of compassion for them alone...) and so on — this is understood from the Bhagavad-gītā. He who has such a direct realization of the Lord's form — of him the Lord Patañjali stated the definition of the nirvitarka-samādhi, "smṛti-pariśuddhau." "smṛti-pariśuddhau"
+— thus. And that the object of meditation is Īśvara alone and no other — this is set forth by the three sūtras "tasya vācakaḥ praṇavaḥ"; "tajjapas tadartha-bhāvanam"; "tataḥ pratyak-cetanā...." Only of the meditator whose citta is unstruck by rajas and tamas, in the four kinds of samādhi-states, do the gross and subtle forms of the object of meditation become manifest. The form of the object of meditation, the Supreme Self, is subtle and gross. It is not natural, but non-natural and self-luminous. By His own mere resolve He, for the grace of the meditator, Himself displays grossness and subtlety in Himself. Of the Lord of the world, the protector of the world, by nature devoid of affliction and karma, the various forms displayed by Himself, for the grace of the meditator, are auspicious alone, by the power of the connection with His own wondrous power, in this (respect):
 </details>
 
 <details><summary>मूलम्</summary>
 
-समाध्यभ्यासिनां चित्तैकाग्रतासंपत्तये धारणादार्ढ्याय च प्राकृतैर्लोहैर्मृन्मयैर्वा स्वमनःसन्तोषकरीं मूर्तिमारचय्य प्रथमं तत्र दृष्टिं बद्ध्वा (बाह्यत्राटकसाधनेन) अभ्यासबलात् तावत् सा मूर्तिः स्वापेक्षितकालेषु स्वस्मृतिपथमधिरोहति तदर्थमेवोपयोक्तव्या। दर्शनसमानाकारस्मरणस्यैव ध्यानमिति नाम। तादृशध्यानसन्तानस्यैव ध्येयभूतवस्त्वात्मनस्त्वात्मनोनिश्चलावोस्थितिः समाधिः सवितर्करूपा सविचाररूपा चेति प्रथितो भवति। सा च मूर्तिरप्राकृस्थूलद्रव्यमयीति शुभाश्रयेति श्रुतिप्रमितेति चाभिहिता भवति। तादृशसमाधावेवार्थाध्यासः शब्दे, शब्दाध्यासोऽर्थे, अर्थाध्यासो ज्ञान इति संकीर्णता जाता। यावत् दृढीकृता स्मृतिः तावदभ्यसितव्यम्। तदनन्तरमेव निर्विचारनिर्वितर्कसमाधावधिकारःसंभवति। एतदर्थक एव सूत्रे विकल्पशब्दः प्रयुक्तः। अत एव उत्तरसूत्रारम्भे स्मृतिपदमेव प्रथममगृह्णन् पतञ्जलिमुनयः
+यद्यपि प्रमाणसूत्रे विकल्परूपचित्तवृत्तेर्निर्वस्तुकत्वं ख्यापितं, तथापि तत्प्रमाणविषयकमिति ख्यापयता सूत्रकारेण सवितर्कसमाधिसूत्रस्थविकल्पशब्दोऽन्यथा वर्णनीयो भवति यद्वायं प्रक्षेप्तव्य इत्येव सन्दिहानो नाथमुनिः, अत्र सूत्रे विकल्पपदं समाधिविषयगणेषु प्राकृताप्राकृतविषयगणैर्मिलितमिति व्याचख्यौ। तत्सारांश एव भाष्यकृद्भिर्टीकाकृद्भिश्च स्थूलविषयः सवितर्क इति विवरणं कृतम्। परिशिष्टसमाधिद्वयं निर्वितर्कनिर्विचारात्मकं केवलमप्राकृततत्त्वविषयमिति बोध्यम्। सवितर्कविषये प्रथमाभ्यासिनां प्राकृतस्थूलविषये समाध्यभ्यासः सुखं भवतीति निश्चेतव्यम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यदपि शब्दार्थज्ञानपूत्रे त्रयाणां परस्पराध्यासेन संकीर्णाबहवः समाधयो भवन्तीत्युक्तम्, तत् मन्दप्रज्ञविषयम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+"samastāś śaktayaś caitā nṛpa yatra pratiṣṭhitāḥ / tad viśva-rūpa-vairūpyaṃ rūpam anyat hareṛ mahat" All these powers, O king, are established there; that great other form of Hari is the un-form of the universal-form.
+</details>
+
+<details><summary>मूलम्</summary>
+
+यदपि शब्दार्थज्ञानपूत्रे त्रयाणां परस्पराध्यासेन संकीर्णाबहवः समाधयो भवन्तीत्युक्तम्, तत् मन्दप्रज्ञविषयम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+समाध्यभ्यासिनां चित्तैकाग्रतासंपत्तये धारणादार्ढ्याय च प्राकृतैर्लोहैर्मृन्मयैर्वा स्वमनःसन्तोषकरीं मूर्तिमारचय्य प्रथमं तत्र दृष्टिं बद्ध्वा (बाह्यत्राटकसाधनेन) अभ्यासबलात् तावत् सा मूर्तिः स्वापेक्षितकालेषु स्वस्मृतिपथमधिरोहति तदर्थमेवोपयोक्तव्या।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+— thus it is clearly stated in the Parāśara-purāṇa. Let the great ones ascertain it there.
+</details>
+
+<details><summary>मूलम्</summary>
+
+समाध्यभ्यासिनां चित्तैकाग्रतासंपत्तये धारणादार्ढ्याय च प्राकृतैर्लोहैर्मृन्मयैर्वा स्वमनःसन्तोषकरीं मूर्तिमारचय्य प्रथमं तत्र दृष्टिं बद्ध्वा (बाह्यत्राटकसाधनेन) अभ्यासबलात् तावत् सा मूर्तिः स्वापेक्षितकालेषु स्वस्मृतिपथमधिरोहति तदर्थमेवोपयोक्तव्या।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+दर्शनसमानाकारस्मरणस्यैव ध्यानमिति नाम।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+And such a form is the object of the meditator's attributive knowledge;
+</details>
+
+<details><summary>मूलम्</summary>
+
+दर्शनसमानाकारस्मरणस्यैव ध्यानमिति नाम।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तादृशध्यानसन्तानस्यैव ध्येयभूतवस्त्वात्मनस्त्वात्मनोनिश्चलावोस्थितिः समाधिः सवितर्करूपा सविचाररूपा चेति प्रथितो भवति।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+by the Lord Himself, delighted by the greatness of meditation, it is displayed only for the grace of the meditator, (as): "teṣām evānukampārtham..." (out of compassion for them alone...) and so on
+</details>
+
+<details><summary>मूलम्</summary>
+
+तादृशध्यानसन्तानस्यैव ध्येयभूतवस्त्वात्मनस्त्वात्मनोनिश्चलावोस्थितिः समाधिः सवितर्करूपा सविचाररूपा चेति प्रथितो भवति।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+सा च मूर्तिरप्राकृस्थूलद्रव्यमयीति शुभाश्रयेति श्रुतिप्रमितेति चाभिहिता भवति।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+— this is understood from the Bhagavad-gītā. He who has such a direct realization of the Lord's form
+</details>
+
+<details><summary>मूलम्</summary>
+
+सा च मूर्तिरप्राकृस्थूलद्रव्यमयीति शुभाश्रयेति श्रुतिप्रमितेति चाभिहिता भवति।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तादृशसमाधावेवार्थाध्यासः शब्दे, शब्दाध्यासोऽर्थे, अर्थाध्यासो ज्ञान इति संकीर्णता जाता। यावत् दृढीकृता स्मृतिः तावदभ्यसितव्यम्। तदनन्तरमेव निर्विचारनिर्वितर्कसमाधावधिकारःसंभवति। एतदर्थक एव सूत्रे विकल्पशब्दः प्रयुक्तः। अत एव उत्तरसूत्रारम्भे स्मृतिपदमेव प्रथममगृह्णन् पतञ्जलिमुनयः
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+— of him the Lord Patañjali stated the definition of the nirvitarka-samādhi, "smṛti-pariśuddhau." "smṛti-pariśuddhau"
+</details>
+
+<details><summary>मूलम्</summary>
+
+तादृशसमाधावेवार्थाध्यासः शब्दे, शब्दाध्यासोऽर्थे, अर्थाध्यासो ज्ञान इति संकीर्णता जाता। यावत् दृढीकृता स्मृतिः तावदभ्यसितव्यम्। तदनन्तरमेव निर्विचारनिर्वितर्कसमाधावधिकारःसंभवति। एतदर्थक एव सूत्रे विकल्पशब्दः प्रयुक्तः। अत एव उत्तरसूत्रारम्भे स्मृतिपदमेव प्रथममगृह्णन् पतञ्जलिमुनयः
 </details>
 
 </details>
@@ -5165,19 +12834,249 @@ that is the samādhi-object, is not merely natural. And moreover, because the sa
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स्मृतिपरिशुद्धौ, स्मृतिः समाधिकालीनदर्शनसमानाकारस्मृतिः तस्याः परिशुद्धिरविस्मरणं सान्तत्यं, न तु विषयान्तरमिश्रणं समाधौ ध्येयस्वरूपातिरिक्तस्य विषयस्याभावात्। तच्च स्मरणं ध्यातुर्भगवदाकारानुभवबललभ्यम्। अनुभवश्च साक्षात्काररूपः। यावान् बलवान् साक्षात्कारस्तावान् बलिष्ठः संस्कार उत्पद्यते। यावान् बलीयान् संस्कारस्तावता द्रढिम्ना स स्मृतौ रुढो भवति। तादृशस्मृतिरेवात्र सूत्रे स्मृतिपरिशुद्धौ इत्यस्यार्थः। तादृशस्मृतिपरिशुद्धौ सत्यां ध्येयाकारस्मरणकर्तुः स्मरणस्य च विस्मरणमेव स्वरूपशून्यमिव भवतीति स्वरूपशून्येवेत्यस्यार्थः। ध्याता आनन्दस्वरूपो भवति। अत एवात्र सूत्रेऽर्थमात्रनिर्भासेति सार्थकोऽर्थः। ध्येयध्यातृस्मरणानि तान्येव निर्भासन्ते प्रकाशन्तेऽनुभूयन्ते च। एतादृशोऽनुभवो ध्येयाकारसूक्ष्मविषयकसमाधिनिष्ठस्यैव संपद्यते न तु स्थूलविषयकसमाधिस्थस्य। अस्याः स्थितेर्वर्णनं स्वस्यैवासाध्यमिति निर्वितर्केति सौत्रो व्यवहारः। एतदर्थं स्थूलविषयकसमाध्यनुष्ठानं (सवितर्कानुष्ठानं) दीर्घकालानुसरणयोग्यमपेक्ष्यते। एतत् सर्वं सवितर्कसविचारसमाधावप्यन्वेतव्यम् ।
+स्मृतिपरिशुद्धौ, स्मृतिः समाधिकालीनदर्शनसमानाकारस्मृतिः तस्याः परिशुद्धिरविस्मरणं सान्तत्यं, न तु विषयान्तरमिश्रणं समाधौ ध्येयस्वरूपातिरिक्तस्य विषयस्याभावात्।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-And such a form of that object of meditation is like our (own) form; but not dependent on karma, because of the observed destruction, after a certain time, of a karma-dependent form. That the form of the object of meditation that is the samādhi-object is of a state independent of both karma and time (is established by): "na cakṣuṣā paśyati kaś ca nainaṃ" (no one sees Him by the eye); "hṛdā manīṣā manasābhikḷpto ya enaṃ vidur amṛtās te bhavanti" (those who know Him, conceived by the heart, by wisdom, by the mind, become immortal) — from hundreds of such śruti authorities it is understood. And that form of the object of meditation is graspable only by the meditation performed by a meditator aided by the attributive knowledge devoid of the trace of rajas and tamas — this, previously stated, is not to be forgotten. Such a meditation-graspable one is the Supreme Self alone. His form, in accordance with the requirement of the meditator, is gross or subtle. Such subtlety and grossness in the object of meditation, the Supreme Self, come about not by time or karma; but, because of the omniscience of the object of meditation, and by (His) being the inner controller of all, in accordance with the power of the meditator, it thus appears at the time of samādhi. Although, for beginning samādhi-practitioners, in accordance with the authority of śruti, smṛti,
+And such a form of that object of meditation is like our (own) form; but not dependent on karma, because of the observed destruction, after a certain time, of a karma-dependent form. That the form of the object of meditation that is the samādhi-object is of a state independent of both karma and time (is established by):
 </details>
 
 <details><summary>मूलम्</summary>
 
-स्मृतिपरिशुद्धौ, स्मृतिः समाधिकालीनदर्शनसमानाकारस्मृतिः तस्याः परिशुद्धिरविस्मरणं सान्तत्यं, न तु विषयान्तरमिश्रणं समाधौ ध्येयस्वरूपातिरिक्तस्य विषयस्याभावात्। तच्च स्मरणं ध्यातुर्भगवदाकारानुभवबललभ्यम्। अनुभवश्च साक्षात्काररूपः। यावान् बलवान् साक्षात्कारस्तावान् बलिष्ठः संस्कार उत्पद्यते। यावान् बलीयान् संस्कारस्तावता द्रढिम्ना स स्मृतौ रुढो भवति। तादृशस्मृतिरेवात्र सूत्रे स्मृतिपरिशुद्धौ इत्यस्यार्थः। तादृशस्मृतिपरिशुद्धौ सत्यां ध्येयाकारस्मरणकर्तुः स्मरणस्य च विस्मरणमेव स्वरूपशून्यमिव भवतीति स्वरूपशून्येवेत्यस्यार्थः। ध्याता आनन्दस्वरूपो भवति। अत एवात्र सूत्रेऽर्थमात्रनिर्भासेति सार्थकोऽर्थः। ध्येयध्यातृस्मरणानि तान्येव निर्भासन्ते प्रकाशन्तेऽनुभूयन्ते च। एतादृशोऽनुभवो ध्येयाकारसूक्ष्मविषयकसमाधिनिष्ठस्यैव संपद्यते न तु स्थूलविषयकसमाधिस्थस्य। अस्याः स्थितेर्वर्णनं स्वस्यैवासाध्यमिति निर्वितर्केति सौत्रो व्यवहारः। एतदर्थं स्थूलविषयकसमाध्यनुष्ठानं (सवितर्कानुष्ठानं) दीर्घकालानुसरणयोग्यमपेक्ष्यते। एतत् सर्वं सवितर्कसविचारसमाधावप्यन्वेतव्यम् ।
+स्मृतिपरिशुद्धौ, स्मृतिः समाधिकालीनदर्शनसमानाकारस्मृतिः तस्याः परिशुद्धिरविस्मरणं सान्तत्यं, न तु विषयान्तरमिश्रणं समाधौ ध्येयस्वरूपातिरिक्तस्य विषयस्याभावात्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तच्च स्मरणं ध्यातुर्भगवदाकारानुभवबललभ्यम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+"na cakṣuṣā paśyati kaś ca nainaṃ" (no one sees Him by the eye);
+</details>
+
+<details><summary>मूलम्</summary>
+
+तच्च स्मरणं ध्यातुर्भगवदाकारानुभवबललभ्यम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अनुभवश्च साक्षात्काररूपः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+"hṛdā manīṣā manasābhikḷpto ya enaṃ vidur amṛtās te bhavanti"
+</details>
+
+<details><summary>मूलम्</summary>
+
+अनुभवश्च साक्षात्काररूपः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यावान् बलवान् साक्षात्कारस्तावान् बलिष्ठः संस्कार उत्पद्यते।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+(those who know Him, conceived by the heart, by wisdom, by the mind, become immortal)
+</details>
+
+<details><summary>मूलम्</summary>
+
+यावान् बलवान् साक्षात्कारस्तावान् बलिष्ठः संस्कार उत्पद्यते।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यावान् बलीयान् संस्कारस्तावता द्रढिम्ना स स्मृतौ रुढो भवति।  
+तादृशस्मृतिरेवात्र सूत्रे स्मृतिपरिशुद्धौ इत्यस्यार्थः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+— from hundreds of such śruti authorities it is understood.
+</details>
+
+<details><summary>मूलम्</summary>
+
+यावान् बलीयान् संस्कारस्तावता द्रढिम्ना स स्मृतौ रुढो भवति।  
+तादृशस्मृतिरेवात्र सूत्रे स्मृतिपरिशुद्धौ इत्यस्यार्थः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तादृशस्मृतिपरिशुद्धौ सत्यां ध्येयाकारस्मरणकर्तुः स्मरणस्य च विस्मरणमेव स्वरूपशून्यमिव भवतीति स्वरूपशून्येवेत्यस्यार्थः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+And that form of the object of meditation is graspable only by the meditation performed by a meditator aided by the attributive knowledge devoid of the trace of rajas and tamas
+</details>
+
+<details><summary>मूलम्</summary>
+
+तादृशस्मृतिपरिशुद्धौ सत्यां ध्येयाकारस्मरणकर्तुः स्मरणस्य च विस्मरणमेव स्वरूपशून्यमिव भवतीति स्वरूपशून्येवेत्यस्यार्थः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+ध्याता आनन्दस्वरूपो भवति।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+— this, previously stated, is not to be forgotten.
+</details>
+
+<details><summary>मूलम्</summary>
+
+ध्याता आनन्दस्वरूपो भवति।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अत एवात्र सूत्रेऽर्थमात्रनिर्भासेति सार्थकोऽर्थः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Such a meditation-graspable one is the Supreme Self alone.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अत एवात्र सूत्रेऽर्थमात्रनिर्भासेति सार्थकोऽर्थः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+ध्येयध्यातृस्मरणानि तान्येव निर्भासन्ते प्रकाशन्तेऽनुभूयन्ते च।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+His form, in accordance with the requirement of the meditator, is gross or subtle.
+</details>
+
+<details><summary>मूलम्</summary>
+
+ध्येयध्यातृस्मरणानि तान्येव निर्भासन्ते प्रकाशन्तेऽनुभूयन्ते च।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+एतादृशोऽनुभवो ध्येयाकारसूक्ष्मविषयकसमाधिनिष्ठस्यैव संपद्यते न तु स्थूलविषयकसमाधिस्थस्य।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Such subtlety and grossness in the object of meditation, the Supreme Self, come about not by time or karma;
+</details>
+
+<details><summary>मूलम्</summary>
+
+एतादृशोऽनुभवो ध्येयाकारसूक्ष्मविषयकसमाधिनिष्ठस्यैव संपद्यते न तु स्थूलविषयकसमाधिस्थस्य।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अस्याः स्थितेर्वर्णनं स्वस्यैवासाध्यमिति निर्वितर्केति सौत्रो व्यवहारः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+but, because of the omniscience of the object of meditation, and by (His) being the inner controller of all,
+</details>
+
+<details><summary>मूलम्</summary>
+
+अस्याः स्थितेर्वर्णनं स्वस्यैवासाध्यमिति निर्वितर्केति सौत्रो व्यवहारः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+एतदर्थं स्थूलविषयकसमाध्यनुष्ठानं (सवितर्कानुष्ठानं) दीर्घकालानुसरणयोग्यमपेक्ष्यते।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+in accordance with the power of the meditator, it thus appears at the time of samādhi.
+</details>
+
+<details><summary>मूलम्</summary>
+
+एतदर्थं स्थूलविषयकसमाध्यनुष्ठानं (सवितर्कानुष्ठानं) दीर्घकालानुसरणयोग्यमपेक्ष्यते।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+एतत् सर्वं सवितर्कसविचारसमाधावप्यन्वेतव्यम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Although, for beginning samādhi-practitioners, in accordance with the authority of śruti, smṛti,
+</details>
+
+<details><summary>मूलम्</summary>
+
+एतत् सर्वं सवितर्कसविचारसमाधावप्यन्वेतव्यम् ।
 </details>
 
 </details>
@@ -5241,38 +13140,498 @@ the consecration of life, the opening of the eyes,
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-इति तद्वाक्येषु विरोधोऽपि दृश्यते। नैवं पतञ्जलमुनिवचस्सुपलभ्यते। किन्तु पुरुषस्य भोगार्थमपवर्गार्थमपि प्रकृतिर्यतते। पुरुषो द्रष्टा भोक्ता चानन्तश्चापरिमेयश्चासंख्याकश्च। ईश्वरः प्रकृतिपुरुषेभ्यो भिन्नः, स्वतन्त्रश्च कर्मानधीन। परमात्मानं जगदीश्वरं सर्वज्ञं, सर्वानुग्रहप्रदातारं, सर्वक्लेशविदूरं, भुक्तमुक्तिदमङ्गीकृत्य तत्प्रणिधानाय योगाङ्गानि सर्वाण्यप्युपयोक्तव्यानीत्यत्र मते स्वरूपमुक्तम्। अनादिकर्मवासनावशात् त्रिविधदुःखतप्तान् पुरुषानुद्धरिष्यामीति (दुःखेभ्यः) अनुग्रहामकसंकल्पो न प्रकृत्या बद्धः प्रत्युत निगृहीतप्रकृतिनैव। सूत्रकारेण भगवता पतञ्जलिना न कस्मिन्नपि सुत्रे जगन्मृषात्वं गदितम्। एतेन पातञ्जलैः कर्तारो जीवाः, द्रष्टारः, पुरुषपदवाच्याः प्राकृततत्त्वानि चतुर्विंशतिः ईश्वरश्चाङ्गीकृतात्येवेति ज्ञायते। ईदृशपातञ्जलप्रमेयतत्त्वे प्रणवप्रतिपाद्ये भगवति परमात्मनि जगदुपादानत्वं निमित्तत्वं च नोक्तमिति रामानुजीयैः शाङ्करैश्च महान् दोष उद्धाटितः। तदेतदन्यत्। परन्तु पृथक् तिष्ठन्नपि परमात्मा जगदधिष्ठातैव सन् शरणागताननुगृह्णातीत्यलम्। चतुर्षु समाधिषु मध्ये यस्मै कस्मै चन यो यतते ते पातञ्जलतृतीयपादोक्ताद्यसूत्रद्वयोक्तक्रमः यावद्दृढीभवत धारणा तावत् प्रप्रथमं सम्यगभ्यसनीयः। अनभ्यस्तप्रत्याहारस्य सुदीर्घकालाननुष्ठितप्राणायामपरम्परस्य धारणा गगनकुसुमायत इत्यत्र वचःप्रसरस्यकोऽवकाशः? ध्यानस्य धारणाधारत्वात् समाधेः ध्यानातिशयाधीनत्वात्, ध्यानस्य च निवातस्थदीपायमानत्वाच्च। विना ध्यानं समाधिर्नानुभूतो भवति। तदर्थं प्रथमाभ्यासिनां कृते मृदा वा लोहेन वा सुरूपा मूर्तिरारचयितव्या तैरभ्यासिभिस्सा मूर्तिः सम्मुखे निधाय निश्शब्दे एकान्ते स्थले तन्मूर्तेर्वैदिकं नाम प्रथमत उच्चारणीयम्। यावत्सा मूर्तिर्मनसि सुदृढं स्थापिता भवेत् तावन्निर्निमेषचक्षुर्भ्यां विलोकयद्भिरेकस्मिन्नासने दृढ स्थातव्यम्। निर्निद्रा अपि ते आत्मनो मनस्तन्मूर्तिमयं भावयन्तः, कुत्र वयं कुत्र स्थिता इत्यपि विस्मृतिमनुभवेयुः। अर्थात् ध्यातुः पुरुषस्य ध्येयाकारस्य मूर्तेर्ध्यानस्य च न भेदं गृह्णीयुः। तदा सैषा स्थितिर्यावत्कालमनुवर्तते तावत् प्रथमाभ्यासिनः समाधेस्स्थितिरिति निर्णेयम् ।
+इति तद्वाक्येषु विरोधोऽपि दृश्यते।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-the placing of the yantra, and so on; such an image cannot be said by anyone to be natural. The non-natural power of the Lord of the world, invoked later by the impressions, hidden within, is not the object of the ordinary mortal eye. And a power, whether natural or non-natural, cannot be an object of the senses; but rather, by the verbal act performed by the powerful person, it is inferred "this one is possessed of such a power." By this, the manner of the practice of samādhi for beginning samādhi-practitioners is not similar to a worldly act. This entire (teaching) is the heart of the Yogarahasya composed by the best of ascetics, Nāthamuni. Now the sūtra's meaning "sūkṣma-viṣayaṃ ca" is described. "subtle, and that an object" is "sūkṣma-viṣaya"; the state of the subtle-object is "sūkṣma-viṣayatva." "That which has no sign / inferential-mark (liṅga), no cause" is "aliṅga." "That which is fully ascertained all around" is "paryavasāna." "aliṅga alone as the culmination" — of the sort of the mental movement, or of the attributive knowledge — that is "aliṅga-paryavasāna." That is: in that samādhi in which — of a thing existing within the world, or transformed into the form of the world — because of the difference of opinion regarding the causal-principle-forms, among the natural (principles) the most subtle object, and among the non-natural, unchanging selves the subtle object
+the placing of the yantra, and so on;
 </details>
 
 <details><summary>मूलम्</summary>
 
-इति तद्वाक्येषु विरोधोऽपि दृश्यते। नैवं पतञ्जलमुनिवचस्सुपलभ्यते। किन्तु पुरुषस्य भोगार्थमपवर्गार्थमपि प्रकृतिर्यतते। पुरुषो द्रष्टा भोक्ता चानन्तश्चापरिमेयश्चासंख्याकश्च। ईश्वरः प्रकृतिपुरुषेभ्यो भिन्नः, स्वतन्त्रश्च कर्मानधीन। परमात्मानं जगदीश्वरं सर्वज्ञं, सर्वानुग्रहप्रदातारं, सर्वक्लेशविदूरं, भुक्तमुक्तिदमङ्गीकृत्य तत्प्रणिधानाय योगाङ्गानि सर्वाण्यप्युपयोक्तव्यानीत्यत्र मते स्वरूपमुक्तम्। अनादिकर्मवासनावशात् त्रिविधदुःखतप्तान् पुरुषानुद्धरिष्यामीति (दुःखेभ्यः) अनुग्रहामकसंकल्पो न प्रकृत्या बद्धः प्रत्युत निगृहीतप्रकृतिनैव। सूत्रकारेण भगवता पतञ्जलिना न कस्मिन्नपि सुत्रे जगन्मृषात्वं गदितम्। एतेन पातञ्जलैः कर्तारो जीवाः, द्रष्टारः, पुरुषपदवाच्याः प्राकृततत्त्वानि चतुर्विंशतिः ईश्वरश्चाङ्गीकृतात्येवेति ज्ञायते। ईदृशपातञ्जलप्रमेयतत्त्वे प्रणवप्रतिपाद्ये भगवति परमात्मनि जगदुपादानत्वं निमित्तत्वं च नोक्तमिति रामानुजीयैः शाङ्करैश्च महान् दोष उद्धाटितः। तदेतदन्यत्। परन्तु पृथक् तिष्ठन्नपि परमात्मा जगदधिष्ठातैव सन् शरणागताननुगृह्णातीत्यलम्। चतुर्षु समाधिषु मध्ये यस्मै कस्मै चन यो यतते ते पातञ्जलतृतीयपादोक्ताद्यसूत्रद्वयोक्तक्रमः यावद्दृढीभवत धारणा तावत् प्रप्रथमं सम्यगभ्यसनीयः। अनभ्यस्तप्रत्याहारस्य सुदीर्घकालाननुष्ठितप्राणायामपरम्परस्य धारणा गगनकुसुमायत इत्यत्र वचःप्रसरस्यकोऽवकाशः? ध्यानस्य धारणाधारत्वात् समाधेः ध्यानातिशयाधीनत्वात्, ध्यानस्य च निवातस्थदीपायमानत्वाच्च। विना ध्यानं समाधिर्नानुभूतो भवति। तदर्थं प्रथमाभ्यासिनां कृते मृदा वा लोहेन वा सुरूपा मूर्तिरारचयितव्या तैरभ्यासिभिस्सा मूर्तिः सम्मुखे निधाय निश्शब्दे एकान्ते स्थले तन्मूर्तेर्वैदिकं नाम प्रथमत उच्चारणीयम्। यावत्सा मूर्तिर्मनसि सुदृढं स्थापिता भवेत् तावन्निर्निमेषचक्षुर्भ्यां विलोकयद्भिरेकस्मिन्नासने दृढ स्थातव्यम्। निर्निद्रा अपि ते आत्मनो मनस्तन्मूर्तिमयं भावयन्तः, कुत्र वयं कुत्र स्थिता इत्यपि विस्मृतिमनुभवेयुः। अर्थात् ध्यातुः पुरुषस्य ध्येयाकारस्य मूर्तेर्ध्यानस्य च न भेदं गृह्णीयुः। तदा सैषा स्थितिर्यावत्कालमनुवर्तते तावत् प्रथमाभ्यासिनः समाधेस्स्थितिरिति निर्णेयम् ।
+इति तद्वाक्येषु विरोधोऽपि दृश्यते।
 </details>
 
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अत्र केचन अय्यन्तसप्रदायानुभववृद्धा अनाधारा धारणा नोपपद्यते “सुरूपां प्रतिमां विष्णो”रिति पराशरपुराणोक्तप्रकारेण कालशास्त्रमनुसृत्य (ज्योतिश्शास्त्रं) युक्तसमये शिल्पास्त्ररहस्यविद्भिर्वृद्धैः शिल्पिभिः पञ्चाङ्गलपरिमाणादनधिकं भगवद्विग्रहं पुरुषरूपमारचय तं शास्त्रविद्भिर्वेदविद्भिश्च जलाधिवासस्थलाधिवासधान्याधिवासक्षीराधिवासादिषु15 सप्तरात्रपर्यन्तं स्थापयित्वा प्रत्यहं पूर्वाह्णमध्याह्नसायाह्नेषु दधिक्षीरघृतनारिकेलरसशुद्धोदकैः पञ्चशान्तिम16न्त्रैः पञ्चसूक्तैस्तं विग्रहमभिषिच्य भूषणाध्यायोक्तप्रकारेण17 सर्वविधैः सवर्ण भूषणैस्तं भूषयित्वा तद्विग्रहनामसहस्रैरर्चयित्वा षोडशोप18चारैः समन्त्रैरुपचरन् नमस्कुर्वन् नीराजनादिभि19स्सत्कृत्य यथाशक्ति शा20स्त्रीयैर्नविद्यैस्तर्पयन् वेदैः स्तुवन् ओं हां ह्रीं क्रों यं रं लं वं शं षं सं हों21 इति जडीब22न्धयन्त्रबन्धमूलकं विग्रह23प्राणप्रति24ष्ठां कृत्वा उत्थायाञ्जलिं बद्ध्वा “अस्य विग्रहस्य पञ्चप्राणाः सर्वाणि ज्ञानेन्द्रियकर्मेन्द्रियाणि च सशक्तिक्रियाभिः सहास्मिन् बिम्बे चिरं तिष्ठन्तु स्वाहा। ” इति मन्त्रेण दर्भमुष्ट्याम्रपल्लवादिभिः सर्वतोऽभिमृश्य तन्मूर्तिनाम्ना दशसहस्रहोममाचर्य पूर्णाहुतिं दत्त्वा परिषिच्याग्निना साकं मूर्तिं प्रक्षिणीकृत्य गुरुमनुज्ञाप्य धारणाय आरभेत। ततो ध्यानं ततः समाधिः। उपविशन्नेव ध्यायेत्, न शयानो नाप्युत्तिष्ठन्। ध्यानपूर्वं बहिस्त्राटकनामकयौगिकक्रियया मूर्तिमापादचूडं प्रेक्षमाणो नेत्रे निमील्य अन्तरेककनीनिकां संचालयन् यावदश्रुपतनं निरीक्षेत। ततः शीतलैः पाथोभिर्नेत्रे प्रक्षालयेत्। एवमेव त्रिवारमभ्यस्यान्ततो नेत्रं निमील्य यथाशक्ति मूर्तिनाम जप्त्वा नामार्थमनुसन्दधानस्तदधीनस्वजीवनः समादध्यात्। स्वस्यमूर्तेश्चान्तरालप्रदेशश्चतुर्विंशत्यङ्गुलेभ्यो नाधिकोऽष्टादशाङ्गुलेभ्यो न न्यूनस्स्यात्। मेरुदण्डं दण्डवत्कृत्वैवोपविष्टः स्यात् ।
+नैवं पतञ्जलमुनिवचस्सुपलभ्यते।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-— that too the person established in samādhi clearly knows. Although the ultimate limit of the object of meditation in the gross object is set forth by this sūtra too, at the time of explaining "aliṅga" Nāthamuni explained it as "beginningless" (anādi). By the students of the Yoga-sūtra, the non-establishment of mere prakṛti, unpresided-over by Īśvara, is to be understood. "na tad asti vinā yat syān mayā bhūtaṃ carācaram" (there is no moving or unmoving being that could exist without Me); "nānto na cādir na ca saṃpratiṣṭhā" (no end, no beginning, and no support) — by such śruti and smṛti authorities, to those who say that the world, understood to be full through these three — self, non-self, and Supreme Self — is selfless (nirātmaka) and attributeless (nirdharmaka), the Gītā statement "patanti narake'śucau" (they fall into a foul hell) alone will be the reply. Therefore, in the sūtra "aliṅga-paryavasāna," that the most subtle form of the object of meditation is insentient and natural cannot be said by anyone. tā eva sabījaḥ samādhiḥ ‖ 46 ‖ "Those very (coalescences) are the samādhi with seed." Those (four) — the savitarka, savicāra, nirvitarka, and nirvicāra coalescences
+such an image cannot be said by anyone to be natural.
 </details>
 
 <details><summary>मूलम्</summary>
 
-अत्र केचन अय्यन्तसप्रदायानुभववृद्धा अनाधारा धारणा नोपपद्यते “सुरूपां प्रतिमां विष्णो”रिति पराशरपुराणोक्तप्रकारेण कालशास्त्रमनुसृत्य (ज्योतिश्शास्त्रं) युक्तसमये शिल्पास्त्ररहस्यविद्भिर्वृद्धैः शिल्पिभिः पञ्चाङ्गलपरिमाणादनधिकं भगवद्विग्रहं पुरुषरूपमारचय तं शास्त्रविद्भिर्वेदविद्भिश्च जलाधिवासस्थलाधिवासधान्याधिवासक्षीराधिवासादिषु15 सप्तरात्रपर्यन्तं स्थापयित्वा प्रत्यहं पूर्वाह्णमध्याह्नसायाह्नेषु दधिक्षीरघृतनारिकेलरसशुद्धोदकैः पञ्चशान्तिम16न्त्रैः पञ्चसूक्तैस्तं विग्रहमभिषिच्य भूषणाध्यायोक्तप्रकारेण17 सर्वविधैः सवर्ण भूषणैस्तं भूषयित्वा तद्विग्रहनामसहस्रैरर्चयित्वा षोडशोप18चारैः समन्त्रैरुपचरन् नमस्कुर्वन् नीराजनादिभि19स्सत्कृत्य यथाशक्ति शा20स्त्रीयैर्नविद्यैस्तर्पयन् वेदैः स्तुवन् ओं हां ह्रीं क्रों यं रं लं वं शं षं सं हों21 इति जडीब22न्धयन्त्रबन्धमूलकं विग्रह23प्राणप्रति24ष्ठां कृत्वा उत्थायाञ्जलिं बद्ध्वा “अस्य विग्रहस्य पञ्चप्राणाः सर्वाणि ज्ञानेन्द्रियकर्मेन्द्रियाणि च सशक्तिक्रियाभिः सहास्मिन् बिम्बे चिरं तिष्ठन्तु स्वाहा। ” इति मन्त्रेण दर्भमुष्ट्याम्रपल्लवादिभिः सर्वतोऽभिमृश्य तन्मूर्तिनाम्ना दशसहस्रहोममाचर्य पूर्णाहुतिं दत्त्वा परिषिच्याग्निना साकं मूर्तिं प्रक्षिणीकृत्य गुरुमनुज्ञाप्य धारणाय आरभेत। ततो ध्यानं ततः समाधिः। उपविशन्नेव ध्यायेत्, न शयानो नाप्युत्तिष्ठन्। ध्यानपूर्वं बहिस्त्राटकनामकयौगिकक्रियया मूर्तिमापादचूडं प्रेक्षमाणो नेत्रे निमील्य अन्तरेककनीनिकां संचालयन् यावदश्रुपतनं निरीक्षेत। ततः शीतलैः पाथोभिर्नेत्रे प्रक्षालयेत्। एवमेव त्रिवारमभ्यस्यान्ततो नेत्रं निमील्य यथाशक्ति मूर्तिनाम जप्त्वा नामार्थमनुसन्दधानस्तदधीनस्वजीवनः समादध्यात्। स्वस्यमूर्तेश्चान्तरालप्रदेशश्चतुर्विंशत्यङ्गुलेभ्यो नाधिकोऽष्टादशाङ्गुलेभ्यो न न्यूनस्स्यात्। मेरुदण्डं दण्डवत्कृत्वैवोपविष्टः स्यात् ।
+नैवं पतञ्जलमुनिवचस्सुपलभ्यते।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+किन्तु पुरुषस्य भोगार्थमपवर्गार्थमपि प्रकृतिर्यतते।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The non-natural power of the Lord of the world, invoked later by the impressions, hidden within, is not the object of the ordinary mortal eye.
+</details>
+
+<details><summary>मूलम्</summary>
+
+किन्तु पुरुषस्य भोगार्थमपवर्गार्थमपि प्रकृतिर्यतते।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+पुरुषो द्रष्टा भोक्ता चानन्तश्चापरिमेयश्चासंख्याकश्च।  
+ईश्वरः प्रकृतिपुरुषेभ्यो भिन्नः, स्वतन्त्रश्च कर्मानधीन।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+And a power, whether natural or non-natural, cannot be an object of the senses; but rather, by the verbal act performed by the powerful person, it is inferred "this one is possessed of such a power."
+</details>
+
+<details><summary>मूलम्</summary>
+
+पुरुषो द्रष्टा भोक्ता चानन्तश्चापरिमेयश्चासंख्याकश्च।  
+ईश्वरः प्रकृतिपुरुषेभ्यो भिन्नः, स्वतन्त्रश्च कर्मानधीन।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+परमात्मानं जगदीश्वरं सर्वज्ञं, सर्वानुग्रहप्रदातारं, सर्वक्लेशविदूरं, भुक्तमुक्तिदमङ्गीकृत्य तत्प्रणिधानाय योगाङ्गानि सर्वाण्यप्युपयोक्तव्यानीत्यत्र मते स्वरूपमुक्तम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+By this, the manner of the practice of samādhi for beginning samādhi-practitioners is not similar to a worldly act.
+</details>
+
+<details><summary>मूलम्</summary>
+
+परमात्मानं जगदीश्वरं सर्वज्ञं, सर्वानुग्रहप्रदातारं, सर्वक्लेशविदूरं, भुक्तमुक्तिदमङ्गीकृत्य तत्प्रणिधानाय योगाङ्गानि सर्वाण्यप्युपयोक्तव्यानीत्यत्र मते स्वरूपमुक्तम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अनादिकर्मवासनावशात् त्रिविधदुःखतप्तान् पुरुषानुद्धरिष्यामीति (दुःखेभ्यः) अनुग्रहामकसंकल्पो न प्रकृत्या बद्धः प्रत्युत निगृहीतप्रकृतिनैव।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+This entire (teaching) is the heart of the Yogarahasya composed by the best of ascetics, Nāthamuni.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अनादिकर्मवासनावशात् त्रिविधदुःखतप्तान् पुरुषानुद्धरिष्यामीति (दुःखेभ्यः) अनुग्रहामकसंकल्पो न प्रकृत्या बद्धः प्रत्युत निगृहीतप्रकृतिनैव।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+सूत्रकारेण भगवता पतञ्जलिना न कस्मिन्नपि सुत्रे जगन्मृषात्वं गदितम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Now the sūtra's meaning "sūkṣma-viṣayaṃ ca" is described.
+</details>
+
+<details><summary>मूलम्</summary>
+
+सूत्रकारेण भगवता पतञ्जलिना न कस्मिन्नपि सुत्रे जगन्मृषात्वं गदितम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+एतेन पातञ्जलैः कर्तारो जीवाः, द्रष्टारः, पुरुषपदवाच्याः प्राकृततत्त्वानि चतुर्विंशतिः ईश्वरश्चाङ्गीकृतात्येवेति ज्ञायते।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+"subtle, and that an object" is "sūkṣma-viṣaya";
+</details>
+
+<details><summary>मूलम्</summary>
+
+एतेन पातञ्जलैः कर्तारो जीवाः, द्रष्टारः, पुरुषपदवाच्याः प्राकृततत्त्वानि चतुर्विंशतिः ईश्वरश्चाङ्गीकृतात्येवेति ज्ञायते।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+ईदृशपातञ्जलप्रमेयतत्त्वे प्रणवप्रतिपाद्ये भगवति परमात्मनि जगदुपादानत्वं निमित्तत्वं च नोक्तमिति रामानुजीयैः शाङ्करैश्च महान् दोष उद्धाटितः। तदेतदन्यत्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+the state of the subtle-object is "sūkṣma-viṣayatva."
+</details>
+
+<details><summary>मूलम्</summary>
+
+ईदृशपातञ्जलप्रमेयतत्त्वे प्रणवप्रतिपाद्ये भगवति परमात्मनि जगदुपादानत्वं निमित्तत्वं च नोक्तमिति रामानुजीयैः शाङ्करैश्च महान् दोष उद्धाटितः। तदेतदन्यत्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+परन्तु पृथक् तिष्ठन्नपि परमात्मा जगदधिष्ठातैव सन् शरणागताननुगृह्णातीत्यलम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+"That which has no sign / inferential-mark (liṅga), no cause" is "aliṅga."
+</details>
+
+<details><summary>मूलम्</summary>
+
+परन्तु पृथक् तिष्ठन्नपि परमात्मा जगदधिष्ठातैव सन् शरणागताननुगृह्णातीत्यलम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+चतुर्षु समाधिषु मध्ये यस्मै कस्मै चन यो यतते ते पातञ्जलतृतीयपादोक्ताद्यसूत्रद्वयोक्तक्रमः यावद्दृढीभवत धारणा तावत् प्रप्रथमं सम्यगभ्यसनीयः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+"That which is fully ascertained all around" is "paryavasāna."
+</details>
+
+<details><summary>मूलम्</summary>
+
+चतुर्षु समाधिषु मध्ये यस्मै कस्मै चन यो यतते ते पातञ्जलतृतीयपादोक्ताद्यसूत्रद्वयोक्तक्रमः यावद्दृढीभवत धारणा तावत् प्रप्रथमं सम्यगभ्यसनीयः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अनभ्यस्तप्रत्याहारस्य सुदीर्घकालाननुष्ठितप्राणायामपरम्परस्य धारणा गगनकुसुमायत इत्यत्र वचःप्रसरस्यकोऽवकाशः?
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+"aliṅga alone as the culmination"
+</details>
+
+<details><summary>मूलम्</summary>
+
+अनभ्यस्तप्रत्याहारस्य सुदीर्घकालाननुष्ठितप्राणायामपरम्परस्य धारणा गगनकुसुमायत इत्यत्र वचःप्रसरस्यकोऽवकाशः?
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+ध्यानस्य धारणाधारत्वात् समाधेः ध्यानातिशयाधीनत्वात्, ध्यानस्य च निवातस्थदीपायमानत्वाच्च।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+— of the sort of the mental movement, or of the attributive knowledge
+</details>
+
+<details><summary>मूलम्</summary>
+
+ध्यानस्य धारणाधारत्वात् समाधेः ध्यानातिशयाधीनत्वात्, ध्यानस्य च निवातस्थदीपायमानत्वाच्च।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+विना ध्यानं समाधिर्नानुभूतो भवति।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+— that is "aliṅga-paryavasāna." That is: in that samādhi in which
+</details>
+
+<details><summary>मूलम्</summary>
+
+विना ध्यानं समाधिर्नानुभूतो भवति।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तदर्थं प्रथमाभ्यासिनां कृते मृदा वा लोहेन वा सुरूपा मूर्तिरारचयितव्या तैरभ्यासिभिस्सा मूर्तिः सम्मुखे निधाय निश्शब्दे एकान्ते स्थले तन्मूर्तेर्वैदिकं नाम प्रथमत उच्चारणीयम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+— of a thing existing within the world,
+</details>
+
+<details><summary>मूलम्</summary>
+
+तदर्थं प्रथमाभ्यासिनां कृते मृदा वा लोहेन वा सुरूपा मूर्तिरारचयितव्या तैरभ्यासिभिस्सा मूर्तिः सम्मुखे निधाय निश्शब्दे एकान्ते स्थले तन्मूर्तेर्वैदिकं नाम प्रथमत उच्चारणीयम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यावत्सा मूर्तिर्मनसि सुदृढं स्थापिता भवेत् तावन्निर्निमेषचक्षुर्भ्यां विलोकयद्भिरेकस्मिन्नासने दृढ स्थातव्यम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+or transformed into the form of the world
+</details>
+
+<details><summary>मूलम्</summary>
+
+यावत्सा मूर्तिर्मनसि सुदृढं स्थापिता भवेत् तावन्निर्निमेषचक्षुर्भ्यां विलोकयद्भिरेकस्मिन्नासने दृढ स्थातव्यम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+निर्निद्रा अपि ते आत्मनो मनस्तन्मूर्तिमयं भावयन्तः, कुत्र वयं कुत्र स्थिता इत्यपि विस्मृतिमनुभवेयुः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+— because of the difference of opinion regarding the causal-principle-forms,
+</details>
+
+<details><summary>मूलम्</summary>
+
+निर्निद्रा अपि ते आत्मनो मनस्तन्मूर्तिमयं भावयन्तः, कुत्र वयं कुत्र स्थिता इत्यपि विस्मृतिमनुभवेयुः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अर्थात् ध्यातुः पुरुषस्य ध्येयाकारस्य मूर्तेर्ध्यानस्य च न भेदं गृह्णीयुः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+among the natural (principles) the most subtle object,
+</details>
+
+<details><summary>मूलम्</summary>
+
+अर्थात् ध्यातुः पुरुषस्य ध्येयाकारस्य मूर्तेर्ध्यानस्य च न भेदं गृह्णीयुः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तदा सैषा स्थितिर्यावत्कालमनुवर्तते तावत् प्रथमाभ्यासिनः समाधेस्स्थितिरिति निर्णेयम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+and among the non-natural, unchanging selves the subtle object
+</details>
+
+<details><summary>मूलम्</summary>
+
+तदा सैषा स्थितिर्यावत्कालमनुवर्तते तावत् प्रथमाभ्यासिनः समाधेस्स्थितिरिति निर्णेयम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अत्र केचन अय्यन्तसप्रदायानुभववृद्धा अनाधारा धारणा नोपपद्यते “सुरूपां प्रतिमां विष्णो”रिति पराशरपुराणोक्तप्रकारेण कालशास्त्रमनुसृत्य (ज्योतिश्शास्त्रं) युक्तसमये शिल्पास्त्ररहस्यविद्भिर्वृद्धैः शिल्पिभिः पञ्चाङ्गलपरिमाणादनधिकं भगवद्विग्रहं पुरुषरूपमारचय तं शास्त्रविद्भिर्वेदविद्भिश्च जलाधिवासस्थलाधिवासधान्याधिवासक्षीराधिवासादिषु15 सप्तरात्रपर्यन्तं स्थापयित्वा प्रत्यहं पूर्वाह्णमध्याह्नसायाह्नेषु दधिक्षीरघृतनारिकेलरसशुद्धोदकैः पञ्चशान्तिम16न्त्रैः पञ्चसूक्तैस्तं विग्रहमभिषिच्य भूषणाध्यायोक्तप्रकारेण17 सर्वविधैः सवर्ण भूषणैस्तं भूषयित्वा तद्विग्रहनामसहस्रैरर्चयित्वा षोडशोप18चारैः समन्त्रैरुपचरन् नमस्कुर्वन् नीराजनादिभि19स्सत्कृत्य यथाशक्ति शा20स्त्रीयैर्नविद्यैस्तर्पयन् वेदैः स्तुवन् ओं हां ह्रीं क्रों यं रं लं वं शं षं सं हों21 इति जडीब22न्धयन्त्रबन्धमूलकं विग्रह23प्राणप्रति24ष्ठां कृत्वा उत्थायाञ्जलिं बद्ध्वा “अस्य विग्रहस्य पञ्चप्राणाः सर्वाणि ज्ञानेन्द्रियकर्मेन्द्रियाणि च सशक्तिक्रियाभिः सहास्मिन् बिम्बे चिरं तिष्ठन्तु स्वाहा। ” इति मन्त्रेण दर्भमुष्ट्याम्रपल्लवादिभिः सर्वतोऽभिमृश्य तन्मूर्तिनाम्ना दशसहस्रहोममाचर्य पूर्णाहुतिं दत्त्वा परिषिच्याग्निना साकं मूर्तिं प्रक्षिणीकृत्य गुरुमनुज्ञाप्य धारणाय आरभेत।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+— that too the person established in samādhi clearly knows. Although the ultimate limit of the object of meditation in the gross object is set forth by this sūtra too, at the time of explaining "aliṅga" Nāthamuni explained it as "beginningless" (anādi). By the students of the Yoga-sūtra, the non-establishment of mere prakṛti, unpresided-over by Īśvara, is to be understood. "na tad asti vinā yat syān mayā bhūtaṃ carācaram" (there is no moving or unmoving being that could exist without Me); "nānto na cādir na ca saṃpratiṣṭhā" (no end, no beginning, and no support)
+</details>
+
+<details><summary>मूलम्</summary>
+
+अत्र केचन अय्यन्तसप्रदायानुभववृद्धा अनाधारा धारणा नोपपद्यते “सुरूपां प्रतिमां विष्णो”रिति पराशरपुराणोक्तप्रकारेण कालशास्त्रमनुसृत्य (ज्योतिश्शास्त्रं) युक्तसमये शिल्पास्त्ररहस्यविद्भिर्वृद्धैः शिल्पिभिः पञ्चाङ्गलपरिमाणादनधिकं भगवद्विग्रहं पुरुषरूपमारचय तं शास्त्रविद्भिर्वेदविद्भिश्च जलाधिवासस्थलाधिवासधान्याधिवासक्षीराधिवासादिषु15 सप्तरात्रपर्यन्तं स्थापयित्वा प्रत्यहं पूर्वाह्णमध्याह्नसायाह्नेषु दधिक्षीरघृतनारिकेलरसशुद्धोदकैः पञ्चशान्तिम16न्त्रैः पञ्चसूक्तैस्तं विग्रहमभिषिच्य भूषणाध्यायोक्तप्रकारेण17 सर्वविधैः सवर्ण भूषणैस्तं भूषयित्वा तद्विग्रहनामसहस्रैरर्चयित्वा षोडशोप18चारैः समन्त्रैरुपचरन् नमस्कुर्वन् नीराजनादिभि19स्सत्कृत्य यथाशक्ति शा20स्त्रीयैर्नविद्यैस्तर्पयन् वेदैः स्तुवन् ओं हां ह्रीं क्रों यं रं लं वं शं षं सं हों21 इति जडीब22न्धयन्त्रबन्धमूलकं विग्रह23प्राणप्रति24ष्ठां कृत्वा उत्थायाञ्जलिं बद्ध्वा “अस्य विग्रहस्य पञ्चप्राणाः सर्वाणि ज्ञानेन्द्रियकर्मेन्द्रियाणि च सशक्तिक्रियाभिः सहास्मिन् बिम्बे चिरं तिष्ठन्तु स्वाहा। ” इति मन्त्रेण दर्भमुष्ट्याम्रपल्लवादिभिः सर्वतोऽभिमृश्य तन्मूर्तिनाम्ना दशसहस्रहोममाचर्य पूर्णाहुतिं दत्त्वा परिषिच्याग्निना साकं मूर्तिं प्रक्षिणीकृत्य गुरुमनुज्ञाप्य धारणाय आरभेत।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+ततो ध्यानं ततः समाधिः।  
+उपविशन्नेव ध्यायेत्, न शयानो नाप्युत्तिष्ठन्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+— by such śruti and smṛti authorities, to those who say that the world, understood to be full through these three
+</details>
+
+<details><summary>मूलम्</summary>
+
+ततो ध्यानं ततः समाधिः।  
+उपविशन्नेव ध्यायेत्, न शयानो नाप्युत्तिष्ठन्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+ध्यानपूर्वं बहिस्त्राटकनामकयौगिकक्रियया मूर्तिमापादचूडं प्रेक्षमाणो नेत्रे निमील्य अन्तरेककनीनिकां संचालयन् यावदश्रुपतनं निरीक्षेत।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+— self, non-self, and Supreme Self — is selfless (nirātmaka) and attributeless (nirdharmaka), the Gītā statement
+</details>
+
+<details><summary>मूलम्</summary>
+
+ध्यानपूर्वं बहिस्त्राटकनामकयौगिकक्रियया मूर्तिमापादचूडं प्रेक्षमाणो नेत्रे निमील्य अन्तरेककनीनिकां संचालयन् यावदश्रुपतनं निरीक्षेत।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+ततः शीतलैः पाथोभिर्नेत्रे प्रक्षालयेत्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+"patanti narake'śucau" (they fall into a foul hell) alone will be the reply.
+</details>
+
+<details><summary>मूलम्</summary>
+
+ततः शीतलैः पाथोभिर्नेत्रे प्रक्षालयेत्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+एवमेव त्रिवारमभ्यस्यान्ततो नेत्रं निमील्य यथाशक्ति मूर्तिनाम जप्त्वा नामार्थमनुसन्दधानस्तदधीनस्वजीवनः समादध्यात्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Therefore, in the sūtra "aliṅga-paryavasāna," that the most subtle form of the object of meditation is insentient and natural cannot be said by anyone. tā eva sabījaḥ samādhiḥ ‖ 46 ‖ "Those very (coalescences) are the samādhi with seed."
+</details>
+
+<details><summary>मूलम्</summary>
+
+एवमेव त्रिवारमभ्यस्यान्ततो नेत्रं निमील्य यथाशक्ति मूर्तिनाम जप्त्वा नामार्थमनुसन्दधानस्तदधीनस्वजीवनः समादध्यात्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+स्वस्यमूर्तेश्चान्तरालप्रदेशश्चतुर्विंशत्यङ्गुलेभ्यो नाधिकोऽष्टादशाङ्गुलेभ्यो न न्यूनस्स्यात्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Those (four)
+</details>
+
+<details><summary>मूलम्</summary>
+
+स्वस्यमूर्तेश्चान्तरालप्रदेशश्चतुर्विंशत्यङ्गुलेभ्यो नाधिकोऽष्टादशाङ्गुलेभ्यो न न्यूनस्स्यात्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+मेरुदण्डं दण्डवत्कृत्वैवोपविष्टः स्यात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+— the savitarka, savicāra, nirvitarka, and nirvicāra coalescences
+</details>
+
+<details><summary>मूलम्</summary>
+
+मेरुदण्डं दण्डवत्कृत्वैवोपविष्टः स्यात् ।
 </details>
 
 </details>
@@ -5281,19 +13640,133 @@ the placing of the yantra, and so on; such an image cannot be said by anyone to 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-चतुर्णां समाधीनां स्थूलसूक्ष्मौ विषयीभवत इति पतञ्जलिमुनिना निगदितम्। तौ च स्थूलौ सूक्ष्मौ च विषयौ समाध्यवस्थाकालीनध्येयाकारौ। समाधिविषयश्च प्राकृतगुणानां समाधिभूतध्येयेऽभावात् न केवलः प्राकृतः। अथ च समाधिविषयस्य स्थूलेन्द्रियाग्राह्यत्वात्, अपि तु अप्राकृतो भास्वरो ज्योतिर्मयोऽप्याश्रितचेतनरक्षार्थं स्वीकृतसकलसद्गुणः सकलशक्तिमांश्च भवति। तादृशाकारश्च तस्य ध्येयस्य आस्माकीनाकार इव भवति; परं तु न कर्माधीनः कर्माधीनाकारस्य कतिपयकालानन्तरनाशदर्शनात्। समाधिविषयीभूतध्येयाकारस्य कर्मकालोभयानधीनस्थितित्वं
+चतुर्णां समाधीनां स्थूलसूक्ष्मौ विषयीभवत इति पतञ्जलिमुनिना निगदितम्।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-— are alone the seeded (sabīja) samādhis, no others. "sabījatva" and "saviṣayatva" (being-with-object) are not different things. The Seers are innumerable. The Lord of the world, the Supreme Self, the supreme light, is at all times full of the multitude of qualities. Because time too is created by Him alone, there is no dominion of time over Him. "kālaṃ sa pacate tatra na kālas tatra vai prabhuḥ" (He cooks/digests time there; time is not the lord there) — thus the Parāśara-purāṇa. "kalā muhūrtāḥ kāṣṭhāś ca" (the kalās, muhūrtas, and kāṣṭhās) — thus in the Nārāyaṇīya. The inner controller of all and the controller of all, ever the presider over all, without equal or superior, "poor" (in the sense of lacking nothing above or beside Him) — while prakṛti is insentient, three-qualitied, ever variously transforming even in the smallest moments. Not knowing this true Pātañjala procedure, certain would-be yogins, having no proper acquaintance with the various samādhis, proclaim the four samādhis, of gross and subtle object, to be (all) external objects (bāhya-viṣaya).
+— are alone the seeded (sabīja) samādhis, no others. "sabījatva" and "saviṣayatva" (being-with-object) are not different things. The Seers are innumerable.
 </details>
 
 <details><summary>मूलम्</summary>
 
-चतुर्णां समाधीनां स्थूलसूक्ष्मौ विषयीभवत इति पतञ्जलिमुनिना निगदितम्। तौ च स्थूलौ सूक्ष्मौ च विषयौ समाध्यवस्थाकालीनध्येयाकारौ। समाधिविषयश्च प्राकृतगुणानां समाधिभूतध्येयेऽभावात् न केवलः प्राकृतः। अथ च समाधिविषयस्य स्थूलेन्द्रियाग्राह्यत्वात्, अपि तु अप्राकृतो भास्वरो ज्योतिर्मयोऽप्याश्रितचेतनरक्षार्थं स्वीकृतसकलसद्गुणः सकलशक्तिमांश्च भवति। तादृशाकारश्च तस्य ध्येयस्य आस्माकीनाकार इव भवति; परं तु न कर्माधीनः कर्माधीनाकारस्य कतिपयकालानन्तरनाशदर्शनात्। समाधिविषयीभूतध्येयाकारस्य कर्मकालोभयानधीनस्थितित्वं
+चतुर्णां समाधीनां स्थूलसूक्ष्मौ विषयीभवत इति पतञ्जलिमुनिना निगदितम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तौ च स्थूलौ सूक्ष्मौ च विषयौ समाध्यवस्थाकालीनध्येयाकारौ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The Lord of the world, the Supreme Self, the supreme light, is at all times full of the multitude of qualities.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तौ च स्थूलौ सूक्ष्मौ च विषयौ समाध्यवस्थाकालीनध्येयाकारौ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+समाधिविषयश्च प्राकृतगुणानां समाधिभूतध्येयेऽभावात् न केवलः प्राकृतः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Because time too is created by Him alone, there is no dominion of time over Him. "kālaṃ sa pacate tatra na kālas tatra vai prabhuḥ" (He cooks/digests time there; time is not the lord there)
+</details>
+
+<details><summary>मूलम्</summary>
+
+समाधिविषयश्च प्राकृतगुणानां समाधिभूतध्येयेऽभावात् न केवलः प्राकृतः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अथ च समाधिविषयस्य स्थूलेन्द्रियाग्राह्यत्वात्, अपि तु अप्राकृतो भास्वरो ज्योतिर्मयोऽप्याश्रितचेतनरक्षार्थं स्वीकृतसकलसद्गुणः सकलशक्तिमांश्च भवति।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+— thus the Parāśara-purāṇa. "kalā muhūrtāḥ kāṣṭhāś ca" (the kalās, muhūrtas, and kāṣṭhās) — thus in the Nārāyaṇīya. The inner controller of all and the controller of all, ever the presider over all, without equal or superior, "poor" (in the sense of lacking nothing above or beside Him)
+</details>
+
+<details><summary>मूलम्</summary>
+
+अथ च समाधिविषयस्य स्थूलेन्द्रियाग्राह्यत्वात्, अपि तु अप्राकृतो भास्वरो ज्योतिर्मयोऽप्याश्रितचेतनरक्षार्थं स्वीकृतसकलसद्गुणः सकलशक्तिमांश्च भवति।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तादृशाकारश्च तस्य ध्येयस्य आस्माकीनाकार इव भवति;
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+— while prakṛti is insentient, three-qualitied, ever variously transforming even in the smallest moments.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तादृशाकारश्च तस्य ध्येयस्य आस्माकीनाकार इव भवति;
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+परं तु न कर्माधीनः कर्माधीनाकारस्य कतिपयकालानन्तरनाशदर्शनात्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Not knowing this true Pātañjala procedure, certain would-be yogins,
+</details>
+
+<details><summary>मूलम्</summary>
+
+परं तु न कर्माधीनः कर्माधीनाकारस्य कतिपयकालानन्तरनाशदर्शनात्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+समाधिविषयीभूतध्येयाकारस्य कर्मकालोभयानधीनस्थितित्वं
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+having no proper acquaintance with the various samādhis, proclaim the four samādhis, of gross and subtle object, to be (all) external objects (bāhya-viṣaya).
+</details>
+
+<details><summary>मूलम्</summary>
+
+समाधिविषयीभूतध्येयाकारस्य कर्मकालोभयानधीनस्थितित्वं
 </details>
 
 </details>
@@ -5338,38 +13811,213 @@ And the author of the Yoga-sūtra-bhāṣya too said just so.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-इत्यादिश्रुतिशतप्रमाणादवगम्यते। तच्च ध्येयरूपं रजस्तमोलेशविहीनधर्मभूतज्ञा25नसहकृत- ध्यात्रनुष्ठितध्यानमात्रगम्यमिति प्रागुक्तं न विस्मर्तव्यम्। तादृशो ध्यानगम्यः परमात्मैव। तस्य रूपं ध्यात्रपेक्षानुगुणं स्थूलंवा सूक्ष्मं वा भवति। तादृक् सौक्ष्म्यं स्थौल्यं च ध्येये परमात्मनि न कालकर्मकृते भवतः। किन्तु ध्येयस्य सर्वज्ञत्वात्, सर्वान्तर्यामितया च ध्यातृशक्त्यनुगुणं समाध्यवस्थायां तथा भाति। यद्यपि प्राथमिकसमाध्यभ्यासिनां समाधिविषयस्य ध्येयाकारस्य श्रुतिस्मृतिपुराणागमप्रमाणानुरोधात् प्रकृताकार एव स्फुटतरं प्रतिभातीति गम्यते, तथापि न स आकारः पण्यवीथ्यां विक्रयार्थं निक्षिप्तप्रतिमासमानो मन्तव्यः। यश्च प्राथमिकसमाध्यभ्यासिनां सम्मुखे विराजमानो ध्येयाकारो ध्येयत्वेन स्थापनात्प्राक् श्रुतिस्मृत्यागमोक्तैरनेकैः संस्कारैः प्राणप्रतिष्ठानेत्रोन्मीलनयन्त्रस्थापनादिभिः संस्कारैः सम्पन्न एव तादृशो विग्रहः प्राकृत इति च न केनापि वक्तुं शक्यते ॥ संस्कारैरुत्तरत्रावाहिताप्राकृतजगदीश्वरशक्तिरन्तगूंढा न सामान्यमर्त्यदृग्गोचरा। शक्तिश्च प्राकृती वा अप्राकृती वा नेन्द्रियगोचरा भवितुमर्हति। अपि तु शक्तिमत्पुरुषकृतवाचिकक्रियाभिरयमीदृक्छक्तिमानि- त्यूह्यते। एतेन प्रथमसमाध्यभ्यासिनां समाध्यनुष्ठानप्रकारो न लौकिकक्रियासमानः। इतीदं सर्व संयमिवरनाथमुनिप्रणीतयोगरहस्यहृदयम् ।
+इत्यादिश्रुतिशतप्रमाणादवगम्यते।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-That "sabījatva" and "saviṣayatva" are of one meaning was stated before. In all the four kinds of samādhi, there is a oneness with the object of meditation, together with the meditator — thus. "praṇavo dhanuḥ śaro hy ātmā brahma tal lakṣyam ucyate / apramattena veddhavyaṃ śaravat tanmayo bhavet" (the praṇava is the bow, the ātman the arrow, Brahman is said to be the target; it is to be pierced by the vigilant one; one should become one with it, like the arrow); "dhanur gṛhītvaupaniṣadaṃ mahāstraṃ śaraṃ hy upāsāniśitaṃ sandadhīta / āyamya tat bhāva-gatena cetasā lakṣyaṃ tad evākṣaraṃ saumya viddhi" (having taken up the great weapon, the Upaniṣadic bow, one should fix the arrow sharpened by worship; drawing it with a mind gone into the being of that, pierce that very target, the imperishable, O dear one) — thus it is said in the Muṇḍaka; "om ity ātmānaṃ yuñjīta"
+That "sabījatva" and "saviṣayatva" are of one meaning was stated before.
 </details>
 
 <details><summary>मूलम्</summary>
 
-इत्यादिश्रुतिशतप्रमाणादवगम्यते। तच्च ध्येयरूपं रजस्तमोलेशविहीनधर्मभूतज्ञा25नसहकृत- ध्यात्रनुष्ठितध्यानमात्रगम्यमिति प्रागुक्तं न विस्मर्तव्यम्। तादृशो ध्यानगम्यः परमात्मैव। तस्य रूपं ध्यात्रपेक्षानुगुणं स्थूलंवा सूक्ष्मं वा भवति। तादृक् सौक्ष्म्यं स्थौल्यं च ध्येये परमात्मनि न कालकर्मकृते भवतः। किन्तु ध्येयस्य सर्वज्ञत्वात्, सर्वान्तर्यामितया च ध्यातृशक्त्यनुगुणं समाध्यवस्थायां तथा भाति। यद्यपि प्राथमिकसमाध्यभ्यासिनां समाधिविषयस्य ध्येयाकारस्य श्रुतिस्मृतिपुराणागमप्रमाणानुरोधात् प्रकृताकार एव स्फुटतरं प्रतिभातीति गम्यते, तथापि न स आकारः पण्यवीथ्यां विक्रयार्थं निक्षिप्तप्रतिमासमानो मन्तव्यः। यश्च प्राथमिकसमाध्यभ्यासिनां सम्मुखे विराजमानो ध्येयाकारो ध्येयत्वेन स्थापनात्प्राक् श्रुतिस्मृत्यागमोक्तैरनेकैः संस्कारैः प्राणप्रतिष्ठानेत्रोन्मीलनयन्त्रस्थापनादिभिः संस्कारैः सम्पन्न एव तादृशो विग्रहः प्राकृत इति च न केनापि वक्तुं शक्यते ॥ संस्कारैरुत्तरत्रावाहिताप्राकृतजगदीश्वरशक्तिरन्तगूंढा न सामान्यमर्त्यदृग्गोचरा। शक्तिश्च प्राकृती वा अप्राकृती वा नेन्द्रियगोचरा भवितुमर्हति। अपि तु शक्तिमत्पुरुषकृतवाचिकक्रियाभिरयमीदृक्छक्तिमानि- त्यूह्यते। एतेन प्रथमसमाध्यभ्यासिनां समाध्यनुष्ठानप्रकारो न लौकिकक्रियासमानः। इतीदं सर्व संयमिवरनाथमुनिप्रणीतयोगरहस्यहृदयम् ।
+इत्यादिश्रुतिशतप्रमाणादवगम्यते।
 </details>
 
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अथ सूक्ष्मविषयं चेति सूत्रार्थो वर्ण्यते। सूक्ष्मश्चासौ विषयश्च सूक्ष्मविषयः। सूक्ष्मविषयस्य भावः सूक्ष्मविषयत्वम्। न विद्यते लिङ्गं हेतुर्यस्य तदलिङ्गम्। परितोऽवसीयत इति पर्यवसानम्। अलिङ्गमेव पर्यवसानं यादृङ्मानसगतेरथवा धर्मभूतज्ञानस्य, तदलिङ्गपर्यवसानम्। अर्थात् यस्मिन् समाधौ जगदन्तर्वर्तिनो जगदाकारेण परिणतस्य वा वस्तुनो कारणरूपतत्त्वेषु मतभेदेन प्राकृतेषु सूक्ष्मतमविषयोऽप्राकृतेष चापरिणामिष्वात्मसु सुक्ष्मो विषयः, तमपि विस्पष्टं विजानाति समाधिस्थः पुरुषः। ध्येयाकारस्य स्थूलविषये परा काष्ठा अनेन सूत्रेण प्रतिपादिताप्यलिङ्गमित्यत्र विवरणवेलायां नाथमुनिना अनादिरित्येव व्याखपातम्। योगसूत्राध्येतृभिः केवलप्रकृतेरीश्वरानधिष्ठिताया अप्रसिद्धिरवगन्तव्या ।
+तच्च ध्येयरूपं रजस्तमोलेशविहीनधर्मभूतज्ञा25नसहकृत- ध्यात्रनुष्ठितध्यानमात्रगम्यमिति प्रागुक्तं न विस्मर्तव्यम्।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-— and here (these) are the authorities. The non-externality of the samādhi-objects, their ultimate reality, the distinctness and also the oneness of individual self and Supreme Self, and (their) non-externality, are very clearly known. nirvicāra-vaiśāradye'dhyātma-prasādaḥ ‖ 47 ‖ "On the lucidity of the nirvicāra (samādhi), (there is) the serenity of the inner Self." "That from which reflection (vicāra) has departed" is nirvicāra. "That which moves distinctly" is vicāra. The word "śārada" is derived from the root "śṝ viśaraṇa" (to break, to scatter). The distinguished śārada is viśārada; the state of the viśārada is vaiśāradya. "The one-pointedness of the citta aided by the attributive knowledge" is the supplement of the word (the implied subject). "adhi in the self (ātman)" is adhyātma. By the root "sad upaveśane" (to sit), "prakarṣeṇa sadana" (excellent seating) is prasāda; the meaning is a clear flow (svaccha-pravāha). adhyātma prasāda is adhyātma-prasāda. And thus, when, by the firmness of the one-pointedness of the nirvicāra samādhi, a clear flow arises, then there is adhyātma-prasāda, the direct realization of one's own true nature. "athādhyātmam prāṇo vyāno... ity adhyātmam" (now the adhyātma: prāṇa, vyāna... thus the adhyātma) — thus it is stated in the Taittirīya. "aśuddhy-āvaraṇa-malāpetasya prakāśātmano buddhi-tattvasya rajas-tamobhyām anabhibhūtaḥ svacchaḥ sthiti-pravāho vaiśāradyam" (of the intellect-principle, which is of the nature of light, freed from the stain of the covering of impurity,
+In all the four kinds of samādhi, there is a oneness with the object of meditation, together with the meditator
 </details>
 
 <details><summary>मूलम्</summary>
 
-अथ सूक्ष्मविषयं चेति सूत्रार्थो वर्ण्यते। सूक्ष्मश्चासौ विषयश्च सूक्ष्मविषयः। सूक्ष्मविषयस्य भावः सूक्ष्मविषयत्वम्। न विद्यते लिङ्गं हेतुर्यस्य तदलिङ्गम्। परितोऽवसीयत इति पर्यवसानम्। अलिङ्गमेव पर्यवसानं यादृङ्मानसगतेरथवा धर्मभूतज्ञानस्य, तदलिङ्गपर्यवसानम्। अर्थात् यस्मिन् समाधौ जगदन्तर्वर्तिनो जगदाकारेण परिणतस्य वा वस्तुनो कारणरूपतत्त्वेषु मतभेदेन प्राकृतेषु सूक्ष्मतमविषयोऽप्राकृतेष चापरिणामिष्वात्मसु सुक्ष्मो विषयः, तमपि विस्पष्टं विजानाति समाधिस्थः पुरुषः। ध्येयाकारस्य स्थूलविषये परा काष्ठा अनेन सूत्रेण प्रतिपादिताप्यलिङ्गमित्यत्र विवरणवेलायां नाथमुनिना अनादिरित्येव व्याखपातम्। योगसूत्राध्येतृभिः केवलप्रकृतेरीश्वरानधिष्ठिताया अप्रसिद्धिरवगन्तव्या ।
+तच्च ध्येयरूपं रजस्तमोलेशविहीनधर्मभूतज्ञा25नसहकृत- ध्यात्रनुष्ठितध्यानमात्रगम्यमिति प्रागुक्तं न विस्मर्तव्यम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तादृशो ध्यानगम्यः परमात्मैव।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+— thus.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तादृशो ध्यानगम्यः परमात्मैव।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तस्य रूपं ध्यात्रपेक्षानुगुणं स्थूलंवा सूक्ष्मं वा भवति।  
+तादृक् सौक्ष्म्यं स्थौल्यं च ध्येये परमात्मनि न कालकर्मकृते भवतः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+"praṇavo dhanuḥ śaro hy ātmā brahma tal lakṣyam ucyate / apramattena veddhavyaṃ śaravat tanmayo bhavet" (the praṇava is the bow, the ātman the arrow, Brahman is said to be the target; it is to be pierced by the vigilant one;
+</details>
+
+<details><summary>मूलम्</summary>
+
+तस्य रूपं ध्यात्रपेक्षानुगुणं स्थूलंवा सूक्ष्मं वा भवति।  
+तादृक् सौक्ष्म्यं स्थौल्यं च ध्येये परमात्मनि न कालकर्मकृते भवतः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+किन्तु ध्येयस्य सर्वज्ञत्वात्, सर्वान्तर्यामितया च ध्यातृशक्त्यनुगुणं समाध्यवस्थायां तथा भाति। यद्यपि प्राथमिकसमाध्यभ्यासिनां समाधिविषयस्य ध्येयाकारस्य श्रुतिस्मृतिपुराणागमप्रमाणानुरोधात् प्रकृताकार एव स्फुटतरं प्रतिभातीति गम्यते, तथापि न स आकारः पण्यवीथ्यां विक्रयार्थं निक्षिप्तप्रतिमासमानो मन्तव्यः। यश्च प्राथमिकसमाध्यभ्यासिनां सम्मुखे विराजमानो ध्येयाकारो ध्येयत्वेन स्थापनात्प्राक् श्रुतिस्मृत्यागमोक्तैरनेकैः संस्कारैः प्राणप्रतिष्ठानेत्रोन्मीलनयन्त्रस्थापनादिभिः संस्कारैः सम्पन्न एव तादृशो विग्रहः प्राकृत इति च न केनापि वक्तुं शक्यते ॥ संस्कारैरुत्तरत्रावाहिताप्राकृतजगदीश्वरशक्तिरन्तगूंढा न सामान्यमर्त्यदृग्गोचरा। शक्तिश्च प्राकृती वा अप्राकृती वा नेन्द्रियगोचरा भवितुमर्हति। अपि तु शक्तिमत्पुरुषकृतवाचिकक्रियाभिरयमीदृक्छक्तिमानि- त्यूह्यते। एतेन प्रथमसमाध्यभ्यासिनां समाध्यनुष्ठानप्रकारो न लौकिकक्रियासमानः। इतीदं सर्व संयमिवरनाथमुनिप्रणीतयोगरहस्यहृदयम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+one should become one with it, like the arrow); "dhanur gṛhītvaupaniṣadaṃ mahāstraṃ śaraṃ hy upāsāniśitaṃ sandadhīta / āyamya tat bhāva-gatena cetasā lakṣyaṃ tad evākṣaraṃ saumya viddhi" (having taken up the great weapon, the Upaniṣadic bow, one should fix the arrow sharpened by worship; drawing it with a mind gone into the being of that, pierce that very target, the imperishable, O dear one) — thus it is said in the Muṇḍaka; "om ity ātmānaṃ yuñjīta"
+</details>
+
+<details><summary>मूलम्</summary>
+
+किन्तु ध्येयस्य सर्वज्ञत्वात्, सर्वान्तर्यामितया च ध्यातृशक्त्यनुगुणं समाध्यवस्थायां तथा भाति। यद्यपि प्राथमिकसमाध्यभ्यासिनां समाधिविषयस्य ध्येयाकारस्य श्रुतिस्मृतिपुराणागमप्रमाणानुरोधात् प्रकृताकार एव स्फुटतरं प्रतिभातीति गम्यते, तथापि न स आकारः पण्यवीथ्यां विक्रयार्थं निक्षिप्तप्रतिमासमानो मन्तव्यः। यश्च प्राथमिकसमाध्यभ्यासिनां सम्मुखे विराजमानो ध्येयाकारो ध्येयत्वेन स्थापनात्प्राक् श्रुतिस्मृत्यागमोक्तैरनेकैः संस्कारैः प्राणप्रतिष्ठानेत्रोन्मीलनयन्त्रस्थापनादिभिः संस्कारैः सम्पन्न एव तादृशो विग्रहः प्राकृत इति च न केनापि वक्तुं शक्यते ॥ संस्कारैरुत्तरत्रावाहिताप्राकृतजगदीश्वरशक्तिरन्तगूंढा न सामान्यमर्त्यदृग्गोचरा। शक्तिश्च प्राकृती वा अप्राकृती वा नेन्द्रियगोचरा भवितुमर्हति। अपि तु शक्तिमत्पुरुषकृतवाचिकक्रियाभिरयमीदृक्छक्तिमानि- त्यूह्यते। एतेन प्रथमसमाध्यभ्यासिनां समाध्यनुष्ठानप्रकारो न लौकिकक्रियासमानः। इतीदं सर्व संयमिवरनाथमुनिप्रणीतयोगरहस्यहृदयम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अथ सूक्ष्मविषयं चेति सूत्रार्थो वर्ण्यते।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+— and here (these) are the authorities. The non-externality of the samādhi-objects,
+</details>
+
+<details><summary>मूलम्</summary>
+
+अथ सूक्ष्मविषयं चेति सूत्रार्थो वर्ण्यते।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+सूक्ष्मश्चासौ विषयश्च सूक्ष्मविषयः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+their ultimate reality, the distinctness and also the oneness of individual self
+</details>
+
+<details><summary>मूलम्</summary>
+
+सूक्ष्मश्चासौ विषयश्च सूक्ष्मविषयः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+सूक्ष्मविषयस्य भावः सूक्ष्मविषयत्वम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+and Supreme Self, and (their) non-externality, are very clearly known.
+</details>
+
+<details><summary>मूलम्</summary>
+
+सूक्ष्मविषयस्य भावः सूक्ष्मविषयत्वम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+न विद्यते लिङ्गं हेतुर्यस्य तदलिङ्गम्।  
+परितोऽवसीयत इति पर्यवसानम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+nirvicāra-vaiśāradye'dhyātma-prasādaḥ ‖ 47 ‖ "On the lucidity of the nirvicāra (samādhi), (there is) the serenity of the inner Self."
+</details>
+
+<details><summary>मूलम्</summary>
+
+न विद्यते लिङ्गं हेतुर्यस्य तदलिङ्गम्।  
+परितोऽवसीयत इति पर्यवसानम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अलिङ्गमेव पर्यवसानं यादृङ्मानसगतेरथवा धर्मभूतज्ञानस्य, तदलिङ्गपर्यवसानम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+"That from which reflection (vicāra) has departed" is nirvicāra. "That which moves distinctly" is vicāra. The word "śārada" is derived from the root "śṝ viśaraṇa" (to break, to scatter).
+</details>
+
+<details><summary>मूलम्</summary>
+
+अलिङ्गमेव पर्यवसानं यादृङ्मानसगतेरथवा धर्मभूतज्ञानस्य, तदलिङ्गपर्यवसानम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अर्थात् यस्मिन् समाधौ जगदन्तर्वर्तिनो जगदाकारेण परिणतस्य वा वस्तुनो कारणरूपतत्त्वेषु मतभेदेन प्राकृतेषु सूक्ष्मतमविषयोऽप्राकृतेष चापरिणामिष्वात्मसु सुक्ष्मो विषयः, तमपि विस्पष्टं विजानाति समाधिस्थः पुरुषः। ध्येयाकारस्य स्थूलविषये परा काष्ठा अनेन सूत्रेण प्रतिपादिताप्यलिङ्गमित्यत्र विवरणवेलायां नाथमुनिना अनादिरित्येव व्याखपातम्। योगसूत्राध्येतृभिः केवलप्रकृतेरीश्वरानधिष्ठिताया अप्रसिद्धिरवगन्तव्या ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The distinguished śārada is viśārada; the state of the viśārada is vaiśāradya. "The one-pointedness of the citta aided by the attributive knowledge" is the supplement of the word (the implied subject). "adhi in the self (ātman)" is adhyātma. By the root "sad upaveśane" (to sit), "prakarṣeṇa sadana" (excellent seating) is prasāda; the meaning is a clear flow (svaccha-pravāha). adhyātma prasāda is adhyātma-prasāda. And thus, when, by the firmness of the one-pointedness of the nirvicāra samādhi, a clear flow arises, then there is adhyātma-prasāda, the direct realization of one's own true nature. "athādhyātmam prāṇo vyāno... ity adhyātmam" (now the adhyātma: prāṇa, vyāna... thus the adhyātma) — thus it is stated in the Taittirīya. "aśuddhy-āvaraṇa-malāpetasya prakāśātmano buddhi-tattvasya rajas-tamobhyām anabhibhūtaḥ svacchaḥ sthiti-pravāho vaiśāradyam" (of the intellect-principle, which is of the nature of light, freed from the stain of the covering of impurity,
+</details>
+
+<details><summary>मूलम्</summary>
+
+अर्थात् यस्मिन् समाधौ जगदन्तर्वर्तिनो जगदाकारेण परिणतस्य वा वस्तुनो कारणरूपतत्त्वेषु मतभेदेन प्राकृतेषु सूक्ष्मतमविषयोऽप्राकृतेष चापरिणामिष्वात्मसु सुक्ष्मो विषयः, तमपि विस्पष्टं विजानाति समाधिस्थः पुरुषः। ध्येयाकारस्य स्थूलविषये परा काष्ठा अनेन सूत्रेण प्रतिपादिताप्यलिङ्गमित्यत्र विवरणवेलायां नाथमुनिना अनादिरित्येव व्याखपातम्। योगसूत्राध्येतृभिः केवलप्रकृतेरीश्वरानधिष्ठिताया अप्रसिद्धिरवगन्तव्या ।
 </details>
 
 </details>
@@ -5492,19 +14140,137 @@ experience does not speak of itself, but it would speak of the principle (tattva
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-“कालं स पचते तत्र न कालस्तत्र वै प्रभुः” इति पराशरपुराणम्। “कला मुहर्ताः काष्ठाश्च” इति नारायणीये। सर्वान्तर्यामी सर्वनियन्ता च सदा सर्वाधिष्ठाता समाभ्यधिकदरिद्रः। प्रकृतिरचेतना त्रिगुणा सर्वेष सूक्ष्मक्षणेष्वपि सततविविधपरिणामिनी। इतीमां पातञ्जलप्रक्रियां पारमार्थिकीमजानन्तः केचन योगिनंमन्याः सम्यगनभ्यस्तसमाधिविशेषपरिचयाः स्थलसूक्ष्मविषयान् चतुरस्समाधीन् बाह्यविषया इत्युद्घोषन्ति। योगसूत्रभाष्यकारश्च तथैव बभाण। तत्त्वाभिज्ञातानि वचनानि न श्रद्धेयानीति मन्यन्ते। सबीजत्वासविषयत्वमित्येकार्थकमिति प्रागुक्तम्। समाधौ सर्वस्मिन्नपि चतुर्विधे ध्यातृध्येयेन साकमेकीभाव इति ।
+“कालं स पचते तत्र न कालस्तत्र वै प्रभुः” इति पराशरपुराणम्।  
+“कला मुहर्ताः काष्ठाश्च” इति नारायणीये।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-— the Nārāyaṇīya is the authority here. That prajñā cuts off doubt. śrutānumāna-prajñābhyām anya-viṣayā viśeṣārthatvāt ‖ 49 ‖ "It has a different object from the insight (gained) through hearing and inference, because of its (specific-)particular content." Śruta-prajñā is (from) scripture (āgama). Anumāna-prajñā is inference — "where there is attainment, there is (inferred) movement (gati)." Śruta and anumāna are śrutānumāne; the prajñā of śruta and anumāna is śrutānumāna-prajñā. From those two, śrutānumāna-prajñā, "of other object" — of transcending object — because of "viśeṣārthatva," because of particular-object-ness, because of individual-object-ness. Ṛtaṃbharā prajñā is general knowledge (sāmānya-prajñā); śruta-prajñā is on the object of śāstra; anumāna-prajñā is on the object of reasoning — thus prajñā is threefold. The first is other than the other two. tajjaḥ saṃskāro'nya-saṃskāra-pratibandhī ‖ 50 ‖ "The impression born of that obstructs the other impressions." "na ha vai saśarīrasya sataḥ priyāpriyayor apahatir asti / aśarīraṃ vāva santaṃ na priyāpriye spṛśataḥ" (indeed, for one who is embodied there is no removal of the pleasant and unpleasant; but the pleasant and unpleasant do not touch one who is bodiless)
+— the Nārāyaṇīya is the authority here. That prajñā cuts off doubt. śrutānumāna-prajñābhyām anya-viṣayā viśeṣārthatvāt ‖ 49 ‖ "It has a different object from the insight (gained) through hearing and inference, because of its (specific-)particular content."
 </details>
 
 <details><summary>मूलम्</summary>
 
-“कालं स पचते तत्र न कालस्तत्र वै प्रभुः” इति पराशरपुराणम्। “कला मुहर्ताः काष्ठाश्च” इति नारायणीये। सर्वान्तर्यामी सर्वनियन्ता च सदा सर्वाधिष्ठाता समाभ्यधिकदरिद्रः। प्रकृतिरचेतना त्रिगुणा सर्वेष सूक्ष्मक्षणेष्वपि सततविविधपरिणामिनी। इतीमां पातञ्जलप्रक्रियां पारमार्थिकीमजानन्तः केचन योगिनंमन्याः सम्यगनभ्यस्तसमाधिविशेषपरिचयाः स्थलसूक्ष्मविषयान् चतुरस्समाधीन् बाह्यविषया इत्युद्घोषन्ति। योगसूत्रभाष्यकारश्च तथैव बभाण। तत्त्वाभिज्ञातानि वचनानि न श्रद्धेयानीति मन्यन्ते। सबीजत्वासविषयत्वमित्येकार्थकमिति प्रागुक्तम्। समाधौ सर्वस्मिन्नपि चतुर्विधे ध्यातृध्येयेन साकमेकीभाव इति ।
+“कालं स पचते तत्र न कालस्तत्र वै प्रभुः” इति पराशरपुराणम्।  
+“कला मुहर्ताः काष्ठाश्च” इति नारायणीये।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+सर्वान्तर्यामी सर्वनियन्ता च सदा सर्वाधिष्ठाता समाभ्यधिकदरिद्रः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Śruta-prajñā is (from) scripture (āgama). Anumāna-prajñā is inference — "where there is attainment, there is (inferred) movement (gati)."
+</details>
+
+<details><summary>मूलम्</summary>
+
+सर्वान्तर्यामी सर्वनियन्ता च सदा सर्वाधिष्ठाता समाभ्यधिकदरिद्रः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+प्रकृतिरचेतना त्रिगुणा सर्वेष सूक्ष्मक्षणेष्वपि सततविविधपरिणामिनी।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Śruta and anumāna are śrutānumāne; the prajñā of śruta and anumāna is śrutānumāna-prajñā. From those two, śrutānumāna-prajñā, "of other object"
+</details>
+
+<details><summary>मूलम्</summary>
+
+प्रकृतिरचेतना त्रिगुणा सर्वेष सूक्ष्मक्षणेष्वपि सततविविधपरिणामिनी।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+इतीमां पातञ्जलप्रक्रियां पारमार्थिकीमजानन्तः केचन योगिनंमन्याः सम्यगनभ्यस्तसमाधिविशेषपरिचयाः स्थलसूक्ष्मविषयान् चतुरस्समाधीन् बाह्यविषया इत्युद्घोषन्ति।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+— of transcending object — because of "viśeṣārthatva," because of particular-object-ness, because of individual-object-ness. Ṛtaṃbharā prajñā is general knowledge (sāmānya-prajñā); śruta-prajñā is on the object of śāstra; anumāna-prajñā is on the object of reasoning
+</details>
+
+<details><summary>मूलम्</summary>
+
+इतीमां पातञ्जलप्रक्रियां पारमार्थिकीमजानन्तः केचन योगिनंमन्याः सम्यगनभ्यस्तसमाधिविशेषपरिचयाः स्थलसूक्ष्मविषयान् चतुरस्समाधीन् बाह्यविषया इत्युद्घोषन्ति।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+योगसूत्रभाष्यकारश्च तथैव बभाण।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+— thus prajñā is threefold. The first is other than the other two.
+</details>
+
+<details><summary>मूलम्</summary>
+
+योगसूत्रभाष्यकारश्च तथैव बभाण।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तत्त्वाभिज्ञातानि वचनानि न श्रद्धेयानीति मन्यन्ते।  
+सबीजत्वासविषयत्वमित्येकार्थकमिति प्रागुक्तम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+tajjaḥ saṃskāro'nya-saṃskāra-pratibandhī ‖ 50 ‖ "The impression born of that obstructs the other impressions."
+</details>
+
+<details><summary>मूलम्</summary>
+
+तत्त्वाभिज्ञातानि वचनानि न श्रद्धेयानीति मन्यन्ते।  
+सबीजत्वासविषयत्वमित्येकार्थकमिति प्रागुक्तम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+समाधौ सर्वस्मिन्नपि चतुर्विधे ध्यातृध्येयेन साकमेकीभाव इति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+"na ha vai saśarīrasya sataḥ priyāpriyayor apahatir asti / aśarīraṃ vāva santaṃ na priyāpriye spṛśataḥ" (indeed, for one who is embodied there is no removal of the pleasant and unpleasant; but the pleasant and unpleasant do not touch one who is bodiless)
+</details>
+
+<details><summary>मूलम्</summary>
+
+समाधौ सर्वस्मिन्नपि चतुर्विधे ध्यातृध्येयेन साकमेकीभाव इति ।
 </details>
 
 </details>
@@ -5892,19 +14658,76 @@ There, in the matter of samādhi, some consider the citta to have (its own) elig
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-“न ह वै सशरीरस्य सतः प्रियाप्रिययोरपहतिरस्ति। अशरीरं वाव सन्तं न प्रियाप्रिये स्तृशतः” इति छान्दोग्यप्रमाणानुरोधेनानेके महान्तः पुरुषाः संन्यासिनश्चापौरुषेयेषु येदेषु जाग्रत्सु जीवानन्त्यं, तस्य सत्यत्वं ततोऽन्यत्वेन परमात्मनो भिन्नत्वं तस्यापि सर्वदेशसर्वकालसर्वावस्थासु सत्यत्वं सर्वेषां जीवानामभ्युपगतानभ्युपगतप्रारब्धकर्मानुगुणशरीरसंबन्धात् बद्धमुक्तनित्यभेदात् त्रैविध्यं च स्वात्मप्रामाण्यादभ्युपगम्य क्वचित् कदाचित् ज्ञानिनां श्रेष्ठा अपि तत्त्वबोधविषये भ्राम्यन्तीति नैतदाश्चर्यावहम्। अनेकेऽल्पज्ञानिनः पुरुषास्तादृग्भ्रान्तमहापुरुषमार्गमनुसृत्यैव स्वपरमतभेदमजानानास्तन्मार्गमेवानुगच्छन्ति। अद्य भगवत्पतञ्जलिमुनिभिश्चतुर्षु पादेषु जीवपरभेदं जीवपराणां सगुणत्वं जडायाः प्रकृतेस्त्रिगुणात्मिकायाः परमात्माधीनतया परिणामं च विदद्भिर्विविधसमाधिफलयोरपि जीवस्य फलप्रदत्वं परमात्मानैवैति स्पष्टतया प्रतिपादितमप्यत्यन्तबाल्य एव विरक्ता अनेकमतस्थापकाश्च स्वयं वैदिका अप्यखिलवेदविरुद्धं वेदोक्तानेकात्मवादं सगुणब्रह्मवादं च निराकृत्य भगवत्पतञ्जलिसूत्रविरोधेन चित्तविपश्चित्तिनिरोधो निरोधसंस्कारस्तदाशयश्च मनस एव न त्वात्मनः, एवमुपायानुष्ठानमनुष्ठानफलीभूतविविधसमाधिं समाधिजप्रज्ञां प्रजाजन्यं संस्कारं संस्काराधिकारं, संस्करस्य निर्बजसमाधिपीठं तादृशनिर्बीजसमाधिं चाफलानीति जगुः। इतीयं महती जगदुद्भ्रान्तियवनिकेति पातञ्जलसूत्रधारणैव वक्ति। तथा च सूत्रं
+“न ह वै सशरीरस्य सतः प्रियाप्रिययोरपहतिरस्ति। अशरीरं वाव सन्तं न प्रियाप्रिये स्तृशतः” इति छान्दोग्यप्रमाणानुरोधेनानेके महान्तः पुरुषाः संन्यासिनश्चापौरुषेयेषु येदेषु जाग्रत्सु जीवानन्त्यं, तस्य सत्यत्वं ततोऽन्यत्वेन परमात्मनो भिन्नत्वं तस्यापि सर्वदेशसर्वकालसर्वावस्थासु सत्यत्वं सर्वेषां जीवानामभ्युपगतानभ्युपगतप्रारब्धकर्मानुगुणशरीरसंबन्धात् बद्धमुक्तनित्यभेदात् त्रैविध्यं च स्वात्मप्रामाण्यादभ्युपगम्य क्वचित् कदाचित् ज्ञानिनां श्रेष्ठा अपि तत्त्वबोधविषये भ्राम्यन्तीति नैतदाश्चर्यावहम्।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-— are real and of the nature of self; and thus samādhi and the rest are not not-of-the-self, but indeed of-the-self — they believe. In the view of the propounders of the reality-and-selfhood of the world, because all the yoga-limbs are Veda-stated, and because the Veda is impersonal and eternal, like the Veda-taught practice of the twilight-devotion (sandhyā) and the rest, and like the practice of sacrifice and the rest, (they too are) eternal. Among the means-of-knowledge that reveal the truth, the Veda alone has the status of the primary means-of-knowledge (like the royal command of a kingdom). Because of the fear of the obtaining of punishment (daṇḍa) in the non-performance of the rites it states, all the limbs, from yama up to samādhi, by persons and women who have obtained bodies through the vāsanā of accepted prārabdha-karma — "mām eva ye prapadyante māyām etāṃ taranti te" (those who take refuge in Me alone cross over this māyā) — by those obedient to the faith and devotion stated in the Gītā, (these limbs) are practiced out of joy indeed, and not out of affliction. All, for the direct realization of their own inner controller, at fixed times, eating in moderation the food offered to the Lord, worship the Lord by the power of Lord-worship. With a one-pointed citta of the nature of meditation, devoid of rajas and tamas together with (their) auxiliaries, resting on the attributive knowledge that is entirely (of the self), praising — in accordance with their own power, at the five times — by the excellence of that (meditation), the object of meditation, the Supreme Self, and having experienced its form, from the impressions obtained by the power of that, and by the contemplations-and-remembrances of that obtained by the power of that
+— are real and of the nature of self; and thus samādhi and the rest are not not-of-the-self, but indeed of-the-self — they believe. In the view of the propounders of the reality-and-selfhood of the world, because all the yoga-limbs are Veda-stated, and because the Veda is impersonal and eternal, like the Veda-taught practice of the twilight-devotion (sandhyā) and the rest, and like the practice of sacrifice and the rest, (they too are) eternal. Among the means-of-knowledge that reveal the truth, the Veda alone has the status of the primary means-of-knowledge (like the royal command of a kingdom). Because of the fear of the obtaining of punishment (daṇḍa) in the non-performance of the rites it states, all the limbs, from yama up to samādhi, by persons and women who have obtained bodies through the vāsanā of accepted prārabdha-karma — "mām eva ye prapadyante māyām etāṃ taranti te" (those who take refuge in Me alone cross over this māyā)
 </details>
 
 <details><summary>मूलम्</summary>
 
-“न ह वै सशरीरस्य सतः प्रियाप्रिययोरपहतिरस्ति। अशरीरं वाव सन्तं न प्रियाप्रिये स्तृशतः” इति छान्दोग्यप्रमाणानुरोधेनानेके महान्तः पुरुषाः संन्यासिनश्चापौरुषेयेषु येदेषु जाग्रत्सु जीवानन्त्यं, तस्य सत्यत्वं ततोऽन्यत्वेन परमात्मनो भिन्नत्वं तस्यापि सर्वदेशसर्वकालसर्वावस्थासु सत्यत्वं सर्वेषां जीवानामभ्युपगतानभ्युपगतप्रारब्धकर्मानुगुणशरीरसंबन्धात् बद्धमुक्तनित्यभेदात् त्रैविध्यं च स्वात्मप्रामाण्यादभ्युपगम्य क्वचित् कदाचित् ज्ञानिनां श्रेष्ठा अपि तत्त्वबोधविषये भ्राम्यन्तीति नैतदाश्चर्यावहम्। अनेकेऽल्पज्ञानिनः पुरुषास्तादृग्भ्रान्तमहापुरुषमार्गमनुसृत्यैव स्वपरमतभेदमजानानास्तन्मार्गमेवानुगच्छन्ति। अद्य भगवत्पतञ्जलिमुनिभिश्चतुर्षु पादेषु जीवपरभेदं जीवपराणां सगुणत्वं जडायाः प्रकृतेस्त्रिगुणात्मिकायाः परमात्माधीनतया परिणामं च विदद्भिर्विविधसमाधिफलयोरपि जीवस्य फलप्रदत्वं परमात्मानैवैति स्पष्टतया प्रतिपादितमप्यत्यन्तबाल्य एव विरक्ता अनेकमतस्थापकाश्च स्वयं वैदिका अप्यखिलवेदविरुद्धं वेदोक्तानेकात्मवादं सगुणब्रह्मवादं च निराकृत्य भगवत्पतञ्जलिसूत्रविरोधेन चित्तविपश्चित्तिनिरोधो निरोधसंस्कारस्तदाशयश्च मनस एव न त्वात्मनः, एवमुपायानुष्ठानमनुष्ठानफलीभूतविविधसमाधिं समाधिजप्रज्ञां प्रजाजन्यं संस्कारं संस्काराधिकारं, संस्करस्य निर्बजसमाधिपीठं तादृशनिर्बीजसमाधिं चाफलानीति जगुः। इतीयं महती जगदुद्भ्रान्तियवनिकेति पातञ्जलसूत्रधारणैव वक्ति। तथा च सूत्रं
+“न ह वै सशरीरस्य सतः प्रियाप्रिययोरपहतिरस्ति। अशरीरं वाव सन्तं न प्रियाप्रिये स्तृशतः” इति छान्दोग्यप्रमाणानुरोधेनानेके महान्तः पुरुषाः संन्यासिनश्चापौरुषेयेषु येदेषु जाग्रत्सु जीवानन्त्यं, तस्य सत्यत्वं ततोऽन्यत्वेन परमात्मनो भिन्नत्वं तस्यापि सर्वदेशसर्वकालसर्वावस्थासु सत्यत्वं सर्वेषां जीवानामभ्युपगतानभ्युपगतप्रारब्धकर्मानुगुणशरीरसंबन्धात् बद्धमुक्तनित्यभेदात् त्रैविध्यं च स्वात्मप्रामाण्यादभ्युपगम्य क्वचित् कदाचित् ज्ञानिनां श्रेष्ठा अपि तत्त्वबोधविषये भ्राम्यन्तीति नैतदाश्चर्यावहम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अनेकेऽल्पज्ञानिनः पुरुषास्तादृग्भ्रान्तमहापुरुषमार्गमनुसृत्यैव स्वपरमतभेदमजानानास्तन्मार्गमेवानुगच्छन्ति।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+— by those obedient to the faith and devotion stated in the Gītā, (these limbs) are practiced out of joy indeed, and not out of affliction.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अनेकेऽल्पज्ञानिनः पुरुषास्तादृग्भ्रान्तमहापुरुषमार्गमनुसृत्यैव स्वपरमतभेदमजानानास्तन्मार्गमेवानुगच्छन्ति।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अद्य भगवत्पतञ्जलिमुनिभिश्चतुर्षु पादेषु जीवपरभेदं जीवपराणां सगुणत्वं जडायाः प्रकृतेस्त्रिगुणात्मिकायाः परमात्माधीनतया परिणामं च विदद्भिर्विविधसमाधिफलयोरपि जीवस्य फलप्रदत्वं परमात्मानैवैति स्पष्टतया प्रतिपादितमप्यत्यन्तबाल्य एव विरक्ता अनेकमतस्थापकाश्च स्वयं वैदिका अप्यखिलवेदविरुद्धं वेदोक्तानेकात्मवादं सगुणब्रह्मवादं च निराकृत्य भगवत्पतञ्जलिसूत्रविरोधेन चित्तविपश्चित्तिनिरोधो निरोधसंस्कारस्तदाशयश्च मनस एव न त्वात्मनः, एवमुपायानुष्ठानमनुष्ठानफलीभूतविविधसमाधिं समाधिजप्रज्ञां प्रजाजन्यं संस्कारं संस्काराधिकारं, संस्करस्य निर्बजसमाधिपीठं तादृशनिर्बीजसमाधिं चाफलानीति जगुः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+All, for the direct realization of their own inner controller, at fixed times, eating in moderation the food offered to the Lord, worship the Lord by the power of Lord-worship. With a one-pointed citta of the nature of meditation, devoid of rajas and tamas together with (their) auxiliaries, resting on the attributive knowledge that is entirely (of the self), praising — in accordance with their own power, at the five times — by the excellence of that (meditation), the object of meditation, the Supreme Self, and having experienced its form,
+</details>
+
+<details><summary>मूलम्</summary>
+
+अद्य भगवत्पतञ्जलिमुनिभिश्चतुर्षु पादेषु जीवपरभेदं जीवपराणां सगुणत्वं जडायाः प्रकृतेस्त्रिगुणात्मिकायाः परमात्माधीनतया परिणामं च विदद्भिर्विविधसमाधिफलयोरपि जीवस्य फलप्रदत्वं परमात्मानैवैति स्पष्टतया प्रतिपादितमप्यत्यन्तबाल्य एव विरक्ता अनेकमतस्थापकाश्च स्वयं वैदिका अप्यखिलवेदविरुद्धं वेदोक्तानेकात्मवादं सगुणब्रह्मवादं च निराकृत्य भगवत्पतञ्जलिसूत्रविरोधेन चित्तविपश्चित्तिनिरोधो निरोधसंस्कारस्तदाशयश्च मनस एव न त्वात्मनः, एवमुपायानुष्ठानमनुष्ठानफलीभूतविविधसमाधिं समाधिजप्रज्ञां प्रजाजन्यं संस्कारं संस्काराधिकारं, संस्करस्य निर्बजसमाधिपीठं तादृशनिर्बीजसमाधिं चाफलानीति जगुः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+इतीयं महती जगदुद्भ्रान्तियवनिकेति पातञ्जलसूत्रधारणैव वक्ति। तथा च सूत्रं
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+from the impressions obtained by the power of that, and by the contemplations-and-remembrances of that obtained by the power of that
+</details>
+
+<details><summary>मूलम्</summary>
+
+इतीयं महती जगदुद्भ्रान्तियवनिकेति पातञ्जलसूत्रधारणैव वक्ति। तथा च सूत्रं
 </details>
 
 </details>
@@ -5989,21 +14812,203 @@ impression — following the Bṛhadāraṇyaka authority "atra brahma samaśnut
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पातञ्जलयोगसूत्राणि द्वेधा वर्ण्यन्ते। तत्र समाधिविषये केचन चित्तं साधिकारं मन्यन्ते। केचन च जडत्वात् चित्तस्य न कोऽपि स्वीयाधिकार इति। ये चात्मैकत्ववादिन आत्मातिरिक्तस्य मृषात्वं निर्णीय पातञ्जलोक्तसमाधिविषयं वर्णयन्तः शाङ्कराः, तन्मतानुयायिनश्च सर्वं चित्तचेष्टितमेव नात्मनः स च एकोऽसङ्गश्चेति ब्रुवाणा वृत्तिसंस्कारो निरोधसंस्कारः, समाधिसंस्कारः, समाधिप्रज्ञासंस्कार इमे सर्वेऽपि संस्काराश्चित्तस्य चेष्टारूपा नात्रात्मनस्संबन्ध इति मन्यन्ते। आत्मनानात्ववादिनस्तु त्रिगुणात्मकपि चित्तं जडमचेतनमचेतनस्य तस्य ने स्वाभाविकी चेष्टा पाषाणादिवत् संभवति। चित्तवृत्त्यादयः सर्वेऽपि निरोधादयो ऋतंभराप्रज्ञापर्यन्ता आत्मानमवलम्ब्यैव भवन्नीति वदन्तस्सर्वानपि चैत्तिकान् संस्कारानङ्गीकृत्य वृत्तिवृत्तिनिरोधादयः समाध्यन्ताः सर्वेऽपि प्रपञ्चपरिणामास्सत्यात्मकाश्चेति समाध्यादयो नानात्मीया अपि त्वात्मीया एवेति विश्वसन्ति। प्रपञ्चसत्यात्मवादिनां मते सर्वस्यापि योगाङ्गस्य वेदोक्तत्वात् वेदस्य चापौरुषेयत्वान्नित्यत्वाच्च वेदप्रतिपाद्यसन्ध्याद्यनुष्ठानवत् यज्ञाद्यनुष्ठानवच्च नित्यत्वम्। तत्त्वबोधकप्रमाणेषु वेदमात्रस्य मुख्यप्रमाणत्वमेव। (राष्ट्र राजशासनवत्) तदुक्तकर्मानुष्ठाने दण्डप्राप्तिभयात् सर्वाणि यमप्रमृतिसमाध्यन्तान्यङ्गान्यभ्युपगतप्रारब्ध्कर्मवासनालब्धशरीरैः पुरुषैः स्त्रीभिः  
-“मामेव ये प्रपद्यन्ते मायामेतां तरन्ति ते” इति गीतोक्तश्रद्धाभक्तिविधेयैर्हर्षादेवानुष्ठीयन्ते न तु क्लेशात्। सर्वे स्वान्तर्यामिसाक्षात्काराय नियतकालेषु भगवन्निवेदितमशनं मितं भुञ्जाना भगवद्भजनशक्त्या भगवन्तमुपासते। साङ्गरजस्तमोविहीनं सर्वधर्मभूतज्ञानावलम्बमेकाग्रं ध्यानात्मकं चित्तं तदतिशयेन ध्येयं परमात्मानं पञ्चसु कालेषु स्वस्वशक्त्यनुगुणं स्तुवन्तोऽनुभूय तदाकारं तद्बललब्धसंस्कारेभ्यः, तत् संस्कारबललब्धतच्चिन्तनानुस्मरणैः बृहदारण्योक्तस्य “अत्र ब्रह्म समश्नुते” इति प्रमाणानुरोधेनास्मिन् शरीर एव शारीरमात्मानं तदा|त्मभूतं हार्दं परमात्मानं चानुभवन्तस्तन्मार्गमितरेभ्य उपदिशन्त आनन्दमनुभवन्ति। इतीयं श्रीमन्नाथमुनिसंप्रदायपरिपाटी ।
+पातञ्जलयोगसूत्राणि द्वेधा वर्ण्यन्ते।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-COLOPHON VERSES The spear-throw of evil yoga (dur-yoga), and the champion-flower of good yoga (sad-yoga); the Yoga-creeper, mounted in the heart, itself makes (one) attain the Lord of Śrī. The glorious grandson of Nāthamuni, born in the Maudgalya gotra, Śrī Raṅganātha, spread the beautiful, auspicious Yoga-creeper.
+COLOPHON VERSES The spear-throw of evil yoga (dur-yoga),
 </details>
 
 <details><summary>मूलम्</summary>
 
-पातञ्जलयोगसूत्राणि द्वेधा वर्ण्यन्ते। तत्र समाधिविषये केचन चित्तं साधिकारं मन्यन्ते। केचन च जडत्वात् चित्तस्य न कोऽपि स्वीयाधिकार इति। ये चात्मैकत्ववादिन आत्मातिरिक्तस्य मृषात्वं निर्णीय पातञ्जलोक्तसमाधिविषयं वर्णयन्तः शाङ्कराः, तन्मतानुयायिनश्च सर्वं चित्तचेष्टितमेव नात्मनः स च एकोऽसङ्गश्चेति ब्रुवाणा वृत्तिसंस्कारो निरोधसंस्कारः, समाधिसंस्कारः, समाधिप्रज्ञासंस्कार इमे सर्वेऽपि संस्काराश्चित्तस्य चेष्टारूपा नात्रात्मनस्संबन्ध इति मन्यन्ते। आत्मनानात्ववादिनस्तु त्रिगुणात्मकपि चित्तं जडमचेतनमचेतनस्य तस्य ने स्वाभाविकी चेष्टा पाषाणादिवत् संभवति। चित्तवृत्त्यादयः सर्वेऽपि निरोधादयो ऋतंभराप्रज्ञापर्यन्ता आत्मानमवलम्ब्यैव भवन्नीति वदन्तस्सर्वानपि चैत्तिकान् संस्कारानङ्गीकृत्य वृत्तिवृत्तिनिरोधादयः समाध्यन्ताः सर्वेऽपि प्रपञ्चपरिणामास्सत्यात्मकाश्चेति समाध्यादयो नानात्मीया अपि त्वात्मीया एवेति विश्वसन्ति। प्रपञ्चसत्यात्मवादिनां मते सर्वस्यापि योगाङ्गस्य वेदोक्तत्वात् वेदस्य चापौरुषेयत्वान्नित्यत्वाच्च वेदप्रतिपाद्यसन्ध्याद्यनुष्ठानवत् यज्ञाद्यनुष्ठानवच्च नित्यत्वम्। तत्त्वबोधकप्रमाणेषु वेदमात्रस्य मुख्यप्रमाणत्वमेव। (राष्ट्र राजशासनवत्) तदुक्तकर्मानुष्ठाने दण्डप्राप्तिभयात् सर्वाणि यमप्रमृतिसमाध्यन्तान्यङ्गान्यभ्युपगतप्रारब्ध्कर्मवासनालब्धशरीरैः पुरुषैः स्त्रीभिः  
-“मामेव ये प्रपद्यन्ते मायामेतां तरन्ति ते” इति गीतोक्तश्रद्धाभक्तिविधेयैर्हर्षादेवानुष्ठीयन्ते न तु क्लेशात्। सर्वे स्वान्तर्यामिसाक्षात्काराय नियतकालेषु भगवन्निवेदितमशनं मितं भुञ्जाना भगवद्भजनशक्त्या भगवन्तमुपासते। साङ्गरजस्तमोविहीनं सर्वधर्मभूतज्ञानावलम्बमेकाग्रं ध्यानात्मकं चित्तं तदतिशयेन ध्येयं परमात्मानं पञ्चसु कालेषु स्वस्वशक्त्यनुगुणं स्तुवन्तोऽनुभूय तदाकारं तद्बललब्धसंस्कारेभ्यः, तत् संस्कारबललब्धतच्चिन्तनानुस्मरणैः बृहदारण्योक्तस्य “अत्र ब्रह्म समश्नुते” इति प्रमाणानुरोधेनास्मिन् शरीर एव शारीरमात्मानं तदा|त्मभूतं हार्दं परमात्मानं चानुभवन्तस्तन्मार्गमितरेभ्य उपदिशन्त आनन्दमनुभवन्ति। इतीयं श्रीमन्नाथमुनिसंप्रदायपरिपाटी ।
+पातञ्जलयोगसूत्राणि द्वेधा वर्ण्यन्ते।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तत्र समाधिविषये केचन चित्तं साधिकारं मन्यन्ते।  
+केचन च जडत्वात् चित्तस्य न कोऽपि स्वीयाधिकार इति।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+and the champion-flower of good yoga (sad-yoga);
+</details>
+
+<details><summary>मूलम्</summary>
+
+तत्र समाधिविषये केचन चित्तं साधिकारं मन्यन्ते।  
+केचन च जडत्वात् चित्तस्य न कोऽपि स्वीयाधिकार इति।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+ये चात्मैकत्ववादिन आत्मातिरिक्तस्य मृषात्वं निर्णीय पातञ्जलोक्तसमाधिविषयं वर्णयन्तः शाङ्कराः, तन्मतानुयायिनश्च सर्वं चित्तचेष्टितमेव नात्मनः स च एकोऽसङ्गश्चेति ब्रुवाणा वृत्तिसंस्कारो निरोधसंस्कारः, समाधिसंस्कारः, समाधिप्रज्ञासंस्कार इमे सर्वेऽपि संस्काराश्चित्तस्य चेष्टारूपा नात्रात्मनस्संबन्ध इति मन्यन्ते।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+ये चात्मैकत्ववादिन आत्मातिरिक्तस्य मृषात्वं निर्णीय पातञ्जलोक्तसमाधिविषयं वर्णयन्तः शाङ्कराः, तन्मतानुयायिनश्च सर्वं चित्तचेष्टितमेव नात्मनः स च एकोऽसङ्गश्चेति ब्रुवाणा वृत्तिसंस्कारो निरोधसंस्कारः, समाधिसंस्कारः, समाधिप्रज्ञासंस्कार इमे सर्वेऽपि संस्काराश्चित्तस्य चेष्टारूपा नात्रात्मनस्संबन्ध इति मन्यन्ते।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+आत्मनानात्ववादिनस्तु त्रिगुणात्मकपि चित्तं जडमचेतनमचेतनस्य तस्य ने स्वाभाविकी चेष्टा पाषाणादिवत् संभवति।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+the Yoga-creeper,
+</details>
+
+<details><summary>मूलम्</summary>
+
+आत्मनानात्ववादिनस्तु त्रिगुणात्मकपि चित्तं जडमचेतनमचेतनस्य तस्य ने स्वाभाविकी चेष्टा पाषाणादिवत् संभवति।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+चित्तवृत्त्यादयः सर्वेऽपि निरोधादयो ऋतंभराप्रज्ञापर्यन्ता आत्मानमवलम्ब्यैव भवन्नीति वदन्तस्सर्वानपि चैत्तिकान् संस्कारानङ्गीकृत्य वृत्तिवृत्तिनिरोधादयः समाध्यन्ताः सर्वेऽपि प्रपञ्चपरिणामास्सत्यात्मकाश्चेति समाध्यादयो नानात्मीया अपि त्वात्मीया एवेति विश्वसन्ति।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+mounted in the heart, itself makes
+</details>
+
+<details><summary>मूलम्</summary>
+
+चित्तवृत्त्यादयः सर्वेऽपि निरोधादयो ऋतंभराप्रज्ञापर्यन्ता आत्मानमवलम्ब्यैव भवन्नीति वदन्तस्सर्वानपि चैत्तिकान् संस्कारानङ्गीकृत्य वृत्तिवृत्तिनिरोधादयः समाध्यन्ताः सर्वेऽपि प्रपञ्चपरिणामास्सत्यात्मकाश्चेति समाध्यादयो नानात्मीया अपि त्वात्मीया एवेति विश्वसन्ति।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+प्रपञ्चसत्यात्मवादिनां मते सर्वस्यापि योगाङ्गस्य वेदोक्तत्वात् वेदस्य चापौरुषेयत्वान्नित्यत्वाच्च वेदप्रतिपाद्यसन्ध्याद्यनुष्ठानवत् यज्ञाद्यनुष्ठानवच्च नित्यत्वम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+(one) attain the Lord of Śrī.
+</details>
+
+<details><summary>मूलम्</summary>
+
+प्रपञ्चसत्यात्मवादिनां मते सर्वस्यापि योगाङ्गस्य वेदोक्तत्वात् वेदस्य चापौरुषेयत्वान्नित्यत्वाच्च वेदप्रतिपाद्यसन्ध्याद्यनुष्ठानवत् यज्ञाद्यनुष्ठानवच्च नित्यत्वम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तत्त्वबोधकप्रमाणेषु वेदमात्रस्य मुख्यप्रमाणत्वमेव।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The glorious grandson of Nāthamuni,
+</details>
+
+<details><summary>मूलम्</summary>
+
+तत्त्वबोधकप्रमाणेषु वेदमात्रस्य मुख्यप्रमाणत्वमेव।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+(राष्ट्र राजशासनवत्) तदुक्तकर्मानुष्ठाने दण्डप्राप्तिभयात् सर्वाणि यमप्रमृतिसमाध्यन्तान्यङ्गान्यभ्युपगतप्रारब्ध्कर्मवासनालब्धशरीरैः पुरुषैः स्त्रीभिः  
+“मामेव ये प्रपद्यन्ते मायामेतां तरन्ति ते” इति गीतोक्तश्रद्धाभक्तिविधेयैर्हर्षादेवानुष्ठीयन्ते न तु क्लेशात्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+born in the Maudgalya gotra,
+</details>
+
+<details><summary>मूलम्</summary>
+
+(राष्ट्र राजशासनवत्) तदुक्तकर्मानुष्ठाने दण्डप्राप्तिभयात् सर्वाणि यमप्रमृतिसमाध्यन्तान्यङ्गान्यभ्युपगतप्रारब्ध्कर्मवासनालब्धशरीरैः पुरुषैः स्त्रीभिः  
+“मामेव ये प्रपद्यन्ते मायामेतां तरन्ति ते” इति गीतोक्तश्रद्धाभक्तिविधेयैर्हर्षादेवानुष्ठीयन्ते न तु क्लेशात्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+सर्वे स्वान्तर्यामिसाक्षात्काराय नियतकालेषु भगवन्निवेदितमशनं मितं भुञ्जाना भगवद्भजनशक्त्या भगवन्तमुपासते।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Śrī Raṅganātha, spread the beautiful,
+</details>
+
+<details><summary>मूलम्</summary>
+
+सर्वे स्वान्तर्यामिसाक्षात्काराय नियतकालेषु भगवन्निवेदितमशनं मितं भुञ्जाना भगवद्भजनशक्त्या भगवन्तमुपासते।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+साङ्गरजस्तमोविहीनं सर्वधर्मभूतज्ञानावलम्बमेकाग्रं ध्यानात्मकं चित्तं तदतिशयेन ध्येयं परमात्मानं पञ्चसु कालेषु स्वस्वशक्त्यनुगुणं स्तुवन्तोऽनुभूय तदाकारं तद्बललब्धसंस्कारेभ्यः, तत् संस्कारबललब्धतच्चिन्तनानुस्मरणैः बृहदारण्योक्तस्य “अत्र ब्रह्म समश्नुते” इति प्रमाणानुरोधेनास्मिन् शरीर एव शारीरमात्मानं तदा|त्मभूतं हार्दं परमात्मानं चानुभवन्तस्तन्मार्गमितरेभ्य उपदिशन्त आनन्दमनुभवन्ति।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+साङ्गरजस्तमोविहीनं सर्वधर्मभूतज्ञानावलम्बमेकाग्रं ध्यानात्मकं चित्तं तदतिशयेन ध्येयं परमात्मानं पञ्चसु कालेषु स्वस्वशक्त्यनुगुणं स्तुवन्तोऽनुभूय तदाकारं तद्बललब्धसंस्कारेभ्यः, तत् संस्कारबललब्धतच्चिन्तनानुस्मरणैः बृहदारण्योक्तस्य “अत्र ब्रह्म समश्नुते” इति प्रमाणानुरोधेनास्मिन् शरीर एव शारीरमात्मानं तदा|त्मभूतं हार्दं परमात्मानं चानुभवन्तस्तन्मार्गमितरेभ्य उपदिशन्त आनन्दमनुभवन्ति।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+इतीयं श्रीमन्नाथमुनिसंप्रदायपरिपाटी ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+auspicious Yoga-creeper.
+</details>
+
+<details><summary>मूलम्</summary>
+
+इतीयं श्रीमन्नाथमुनिसंप्रदायपरिपाटी ।
 </details>
 
 </details>
@@ -6143,14 +15148,126 @@ And out of delight he stated the commentary of the Pātañjala sūtra — the wi
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-1) तिङस्त्रीणि त्रीणि प्रथममध्यमोत्तमाः। (अष्टाध्यायी 1.4.101), तान्येकवचनद्विचनबहुवचनान्येकशः। (अष्टाध्यायी 14.102) इत्याभ्यां सूत्राभ्यां पुरुषत्रयवचनत्रयविषये तिङ्प्रत्यया विहिताः। अस्मद्युत्तमः (अष्टाध्यायी 1.4.107) इत्यनेन सूत्रेणोत्तमपुरुषपदास्मच्छब्देनात्मानं निवेदयन्तः पुरुषा निर्दिश्यन्ते। अस्मच्छब्दस्य त्वाहो सौ (अष्टाध्यायी 7.2.94) इत्यनेन सूत्रेणाहमादेशो विहितः ॥ य एव वक्ता स एव अहंशब्दं अहं गच्छामीत्यादौ प्रयुक्ते। अहङ्कारो जडः तच्छब्देन निर्देश्यः। को वा तच्छब्दनिर्देश्यमहंशब्द इत्यातिष्ठेत? अतोऽहंपदस्यार्थो नाहङ्कार इत्यवगम्यते ।
+1) तिङस्त्रीणि त्रीणि प्रथममध्यमोत्तमाः। (अष्टाध्यायी 1.4.101)
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-1) तिङस्त्रीणि त्रीणि प्रथममध्यमोत्तमाः। (अष्टाध्यायी 1.4.101), तान्येकवचनद्विचनबहुवचनान्येकशः। (अष्टाध्यायी 14.102) इत्याभ्यां सूत्राभ्यां पुरुषत्रयवचनत्रयविषये तिङ्प्रत्यया विहिताः। अस्मद्युत्तमः (अष्टाध्यायी 1.4.107) इत्यनेन सूत्रेणोत्तमपुरुषपदास्मच्छब्देनात्मानं निवेदयन्तः पुरुषा निर्दिश्यन्ते। अस्मच्छब्दस्य त्वाहो सौ (अष्टाध्यायी 7.2.94) इत्यनेन सूत्रेणाहमादेशो विहितः ॥ य एव वक्ता स एव अहंशब्दं अहं गच्छामीत्यादौ प्रयुक्ते। अहङ्कारो जडः तच्छब्देन निर्देश्यः। को वा तच्छब्दनिर्देश्यमहंशब्द इत्यातिष्ठेत? अतोऽहंपदस्यार्थो नाहङ्कार इत्यवगम्यते ।
+1) तिङस्त्रीणि त्रीणि प्रथममध्यमोत्तमाः। (अष्टाध्यायी 1.4.101)
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+, तान्येकवचनद्विचनबहुवचनान्येकशः। (अष्टाध्यायी 14.102)
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+, तान्येकवचनद्विचनबहुवचनान्येकशः। (अष्टाध्यायी 14.102)
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+इत्याभ्यां सूत्राभ्यां पुरुषत्रयवचनत्रयविषये तिङ्प्रत्यया विहिताः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+इत्याभ्यां सूत्राभ्यां पुरुषत्रयवचनत्रयविषये तिङ्प्रत्यया विहिताः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अस्मद्युत्तमः (अष्टाध्यायी 1.4.107) इत्यनेन सूत्रेणोत्तमपुरुषपदास्मच्छब्देनात्मानं निवेदयन्तः पुरुषा निर्दिश्यन्ते।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+अस्मद्युत्तमः (अष्टाध्यायी 1.4.107) इत्यनेन सूत्रेणोत्तमपुरुषपदास्मच्छब्देनात्मानं निवेदयन्तः पुरुषा निर्दिश्यन्ते।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अस्मच्छब्दस्य त्वाहो सौ (अष्टाध्यायी 7.2.94) इत्यनेन सूत्रेणाहमादेशो विहितः ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+अस्मच्छब्दस्य त्वाहो सौ (अष्टाध्यायी 7.2.94) इत्यनेन सूत्रेणाहमादेशो विहितः ॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+य एव वक्ता स एव अहंशब्दं अहं गच्छामीत्यादौ प्रयुक्ते।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+य एव वक्ता स एव अहंशब्दं अहं गच्छामीत्यादौ प्रयुक्ते।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अहङ्कारो जडः तच्छब्देन निर्देश्यः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+अहङ्कारो जडः तच्छब्देन निर्देश्यः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+को वा तच्छब्दनिर्देश्यमहंशब्द इत्यातिष्ठेत?
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+को वा तच्छब्दनिर्देश्यमहंशब्द इत्यातिष्ठेत?
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अतोऽहंपदस्यार्थो नाहङ्कार इत्यवगम्यते ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+अतोऽहंपदस्यार्थो नाहङ्कार इत्यवगम्यते ।
 </details>
 
 </details>

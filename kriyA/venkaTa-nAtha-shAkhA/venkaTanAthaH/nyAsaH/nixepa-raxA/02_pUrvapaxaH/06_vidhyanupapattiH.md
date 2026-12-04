@@ -5,25 +5,346 @@ title = "06 विध्यनुपपत्तिः"
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-विध्यदृष्टेश्च । न हि प्रपद्येतेति [क्वा ]काऽपि चोदना दरीदृश्यते । प्रपत्तिस्वरूपं तु  
-प्रतिवेदं शतशः श्रुतमिति चेन्न, तथाऽपि विध्यभावस्यापरिहृतत्वात् । 'यो ब्रह्माणम्', इत्यारभ्य 'शरणमहं प्रपद्ये' इत्यन्तेन मोक्षसाधनतया प्रपत्तिः प्रतीयत इति चेन्न, तत्रापि विध्यभावादेव । ततो विधिकल्पनमस्त्विति चेन्न, मन्त्राणां विधिपरत्वे प्रमाणाभावात् । एतेन गर्भोपनिषदादिवाक्यान्यपि निरस्तानि । "तस्मादपि वध्यं प्रपन्नं न प्रतिप्रयच्छन्ति" इति विधिपरमेवेदं वाक्यमिति चेन्न, पात्नीवतक्रियाविशेषादिप्रतिपादनपरत्वात् । 'विधिस्तु धारणेऽपूर्वत्वाद्' इति न्यायेनात्रापि विधिरङ्गीकार्य इति चेन्न; तथाऽप्यत्र विघेः प्रपदनविषयत्वासिद्धेः; अपि तु प्रपन्नं न परित्यजेदिति प्रपन्नपरित्यागनिषेध एव सिध्यति । तत एवार्थात् प्रपत्तेरिष्टसाधनत्वसिद्धिरिति चेन्न; अतिथिं नावमन्येतेत्युक्तेऽप्यतिथित्वस्येष्टसाधनत्वनियमाभाववदत्रापि तन्नियमाभावात् । अनियमश्च, निषिद्धकारिषु प्रयुक्तायास्तस्यास्तदभावत् । ईश्वरस्तु रागद्वेषादिरहितत्वान्निषिद्धं न करोतीति चेन्न; ईश्वरत्वादेवास्य निषेधविधिकिंकरत्वाभावात्, सर्वेषां विधिनिषेधशास्त्राणां तदाज्ञारूपत्वात्, स्वस्य च स्वाज्ञावशंवदत्वायुक्तेः । शास्त्रवश्यत्वे वा स्वस्ति सर्वेश्वरत्वाय ।
-[[११]]
-'ओमित्यात्मानं युञ्जीत' इति साक्षाद्विधीयत इति चेन्न; 'युज् समाधौ' इति, 'युजिर्योग' इति वा धातोर्निष्पन्नस्य युञ्जीतेत्यस्य पदस्य प्रपत्तिविधायकत्वासंभवात् । प्रकरणवशाद्विघेयस्य भावार्थस्य न्यासरूपत्वं सिद्धमिति चेत्, किमतः प्रस्तुतस्यायातम्?
+विध्यदृष्टेश्च ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-internal differences of upasana, but also the difference between nyasa and upasana,” let there, in this way, be absence of unity of fruit. Even so, because that is unavoidable in its own nature, option is impossible. Thus, because of the impossibility of its nature, there is no means to liberation apart from bhakti. Second Objection: The Definition of Prapatti Is Not Coherent And also because the definition is not coherent. For thus, by the words beginning “when the desired object cannot be accomplished by another,” and so on, “prapatti” and “saranagati” are accepted as not different in meaning. And it is read: Nyasa, whose other synonym is niksepa, is joined with five limbs. It is called renunciation, aban- donment, and also saranagati. Therefore the definition of prapatti must be established as applying to all examples in which the word “saranagati” is used, and as not applying elsewhere. And so it is seen: When one’s desired object cannot be accomplished by another means, the request, preceded by great trust, that He alone be the means - this is prapatti, saranagati. This is given as the general definition. If this is said, no; because the definition is too narrow. In the story of the pigeon, that definition is absent.
+internal differences of upasana,
 </details>
 
 <details><summary>मूलम्</summary>
 
-विध्यदृष्टेश्च । न हि प्रपद्येतेति [क्वा ]काऽपि चोदना दरीदृश्यते । प्रपत्तिस्वरूपं तु  
-प्रतिवेदं शतशः श्रुतमिति चेन्न, तथाऽपि विध्यभावस्यापरिहृतत्वात् । 'यो ब्रह्माणम्', इत्यारभ्य 'शरणमहं प्रपद्ये' इत्यन्तेन मोक्षसाधनतया प्रपत्तिः प्रतीयत इति चेन्न, तत्रापि विध्यभावादेव । ततो विधिकल्पनमस्त्विति चेन्न, मन्त्राणां विधिपरत्वे प्रमाणाभावात् । एतेन गर्भोपनिषदादिवाक्यान्यपि निरस्तानि । "तस्मादपि वध्यं प्रपन्नं न प्रतिप्रयच्छन्ति" इति विधिपरमेवेदं वाक्यमिति चेन्न, पात्नीवतक्रियाविशेषादिप्रतिपादनपरत्वात् । 'विधिस्तु धारणेऽपूर्वत्वाद्' इति न्यायेनात्रापि विधिरङ्गीकार्य इति चेन्न; तथाऽप्यत्र विघेः प्रपदनविषयत्वासिद्धेः; अपि तु प्रपन्नं न परित्यजेदिति प्रपन्नपरित्यागनिषेध एव सिध्यति । तत एवार्थात् प्रपत्तेरिष्टसाधनत्वसिद्धिरिति चेन्न; अतिथिं नावमन्येतेत्युक्तेऽप्यतिथित्वस्येष्टसाधनत्वनियमाभाववदत्रापि तन्नियमाभावात् । अनियमश्च, निषिद्धकारिषु प्रयुक्तायास्तस्यास्तदभावत् । ईश्वरस्तु रागद्वेषादिरहितत्वान्निषिद्धं न करोतीति चेन्न; ईश्वरत्वादेवास्य निषेधविधिकिंकरत्वाभावात्, सर्वेषां विधिनिषेधशास्त्राणां तदाज्ञारूपत्वात्, स्वस्य च स्वाज्ञावशंवदत्वायुक्तेः । शास्त्रवश्यत्वे वा स्वस्ति सर्वेश्वरत्वाय ।
+विध्यदृष्टेश्च ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+न हि प्रपद्येतेति [क्वा ]काऽपि चोदना दरीदृश्यते ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+but also the difference between nyasa and upasana,” let there, in this way, be absence of unity of fruit.
+</details>
+
+<details><summary>मूलम्</summary>
+
+न हि प्रपद्येतेति [क्वा ]काऽपि चोदना दरीदृश्यते ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+प्रपत्तिस्वरूपं तु  
+प्रतिवेदं शतशः श्रुतमिति चेन्न, तथाऽपि विध्यभावस्यापरिहृतत्वात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Even so, because that is unavoidable in its own nature, option is impossible.
+</details>
+
+<details><summary>मूलम्</summary>
+
+प्रपत्तिस्वरूपं तु  
+प्रतिवेदं शतशः श्रुतमिति चेन्न, तथाऽपि विध्यभावस्यापरिहृतत्वात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+'यो ब्रह्माणम्', इत्यारभ्य 'शरणमहं प्रपद्ये' इत्यन्तेन मोक्षसाधनतया प्रपत्तिः प्रतीयत इति चेन्न, तत्रापि विध्यभावादेव । ततो विधिकल्पनमस्त्विति चेन्न, मन्त्राणां विधिपरत्वे प्रमाणाभावात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Thus, because of the impossibility of its nature, there is no means to liberation apart from bhakti.
+</details>
+
+<details><summary>मूलम्</summary>
+
+'यो ब्रह्माणम्', इत्यारभ्य 'शरणमहं प्रपद्ये' इत्यन्तेन मोक्षसाधनतया प्रपत्तिः प्रतीयत इति चेन्न, तत्रापि विध्यभावादेव । ततो विधिकल्पनमस्त्विति चेन्न, मन्त्राणां विधिपरत्वे प्रमाणाभावात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+एतेन गर्भोपनिषदादिवाक्यान्यपि निरस्तानि ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Second Objection:
+</details>
+
+<details><summary>मूलम्</summary>
+
+एतेन गर्भोपनिषदादिवाक्यान्यपि निरस्तानि ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+"तस्मादपि वध्यं प्रपन्नं न प्रतिप्रयच्छन्ति" इति विधिपरमेवेदं वाक्यमिति चेन्न, पात्नीवतक्रियाविशेषादिप्रतिपादनपरत्वात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The Definition of Prapatti Is Not Coherent And also because the definition is not coherent.
+</details>
+
+<details><summary>मूलम्</summary>
+
+"तस्मादपि वध्यं प्रपन्नं न प्रतिप्रयच्छन्ति" इति विधिपरमेवेदं वाक्यमिति चेन्न, पात्नीवतक्रियाविशेषादिप्रतिपादनपरत्वात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+'विधिस्तु धारणेऽपूर्वत्वाद्' इति न्यायेनात्रापि विधिरङ्गीकार्य इति चेन्न;
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+For thus, by the words beginning “when the desired object cannot be accomplished by another,” and so on,
+</details>
+
+<details><summary>मूलम्</summary>
+
+'विधिस्तु धारणेऽपूर्वत्वाद्' इति न्यायेनात्रापि विधिरङ्गीकार्य इति चेन्न;
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तथाऽप्यत्र विघेः प्रपदनविषयत्वासिद्धेः;
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+“prapatti” and “saranagati” are accepted as not different in meaning.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तथाऽप्यत्र विघेः प्रपदनविषयत्वासिद्धेः;
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अपि तु प्रपन्नं न परित्यजेदिति प्रपन्नपरित्यागनिषेध एव सिध्यति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+And it is read: Nyasa, whose other synonym is niksepa, is joined with five limbs.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अपि तु प्रपन्नं न परित्यजेदिति प्रपन्नपरित्यागनिषेध एव सिध्यति ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तत एवार्थात् प्रपत्तेरिष्टसाधनत्वसिद्धिरिति चेन्न;
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+It is called renunciation, aban- donment, and also saranagati.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तत एवार्थात् प्रपत्तेरिष्टसाधनत्वसिद्धिरिति चेन्न;
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अतिथिं नावमन्येतेत्युक्तेऽप्यतिथित्वस्येष्टसाधनत्वनियमाभाववदत्रापि तन्नियमाभावात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Therefore the definition of prapatti must be established as applying to all examples in
+</details>
+
+<details><summary>मूलम्</summary>
+
+अतिथिं नावमन्येतेत्युक्तेऽप्यतिथित्वस्येष्टसाधनत्वनियमाभाववदत्रापि तन्नियमाभावात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अनियमश्च, निषिद्धकारिषु प्रयुक्तायास्तस्यास्तदभावत् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+which the word “saranagati” is used, and as not applying elsewhere.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अनियमश्च, निषिद्धकारिषु प्रयुक्तायास्तस्यास्तदभावत् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+ईश्वरस्तु रागद्वेषादिरहितत्वान्निषिद्धं न करोतीति चेन्न;
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+And so it is seen:
+</details>
+
+<details><summary>मूलम्</summary>
+
+ईश्वरस्तु रागद्वेषादिरहितत्वान्निषिद्धं न करोतीति चेन्न;
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+ईश्वरत्वादेवास्य निषेधविधिकिंकरत्वाभावात्, सर्वेषां विधिनिषेधशास्त्राणां तदाज्ञारूपत्वात्, स्वस्य च स्वाज्ञावशंवदत्वायुक्तेः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+When one’s desired object cannot be accomplished by another means, the request,
+</details>
+
+<details><summary>मूलम्</summary>
+
+ईश्वरत्वादेवास्य निषेधविधिकिंकरत्वाभावात्, सर्वेषां विधिनिषेधशास्त्राणां तदाज्ञारूपत्वात्, स्वस्य च स्वाज्ञावशंवदत्वायुक्तेः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+शास्त्रवश्यत्वे वा स्वस्ति सर्वेश्वरत्वाय ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+preceded by great trust, that He alone be the means - this is prapatti, saranagati.
+</details>
+
+<details><summary>मूलम्</summary>
+
+शास्त्रवश्यत्वे वा स्वस्ति सर्वेश्वरत्वाय ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 [[११]]
-'ओमित्यात्मानं युञ्जीत' इति साक्षाद्विधीयत इति चेन्न; 'युज् समाधौ' इति, 'युजिर्योग' इति वा धातोर्निष्पन्नस्य युञ्जीतेत्यस्य पदस्य प्रपत्तिविधायकत्वासंभवात् । प्रकरणवशाद्विघेयस्य भावार्थस्य न्यासरूपत्वं सिद्धमिति चेत्, किमतः प्रस्तुतस्यायातम्?
+'ओमित्यात्मानं युञ्जीत' इति साक्षाद्विधीयत इति चेन्न;
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+This is given as the general definition.
+</details>
+
+<details><summary>मूलम्</summary>
+
+[[११]]
+'ओमित्यात्मानं युञ्जीत' इति साक्षाद्विधीयत इति चेन्न;
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+'युज् समाधौ' इति, 'युजिर्योग' इति वा धातोर्निष्पन्नस्य युञ्जीतेत्यस्य पदस्य प्रपत्तिविधायकत्वासंभवात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+If this is said, no; because the definition is too narrow.
+</details>
+
+<details><summary>मूलम्</summary>
+
+'युज् समाधौ' इति, 'युजिर्योग' इति वा धातोर्निष्पन्नस्य युञ्जीतेत्यस्य पदस्य प्रपत्तिविधायकत्वासंभवात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+प्रकरणवशाद्विघेयस्य भावार्थस्य न्यासरूपत्वं सिद्धमिति चेत्, किमतः प्रस्तुतस्यायातम्?
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+In the story of the pigeon, that definition is absent.
+</details>
+
+<details><summary>मूलम्</summary>
+
+प्रकरणवशाद्विघेयस्य भावार्थस्य न्यासरूपत्वं सिद्धमिति चेत्, किमतः प्रस्तुतस्यायातम्?
 </details>
 
 </details>
@@ -87,19 +408,156 @@ If it is said, “In the case of one who has come near and is afflicted, from th
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-इत्यादिष्वर्थान्तरेष्वपि प्रयोगदर्शनात् । तथाऽपि युञ्जीतेति विहितयोगार्थवादरूपसमनन्तरानुवाकतात्पर्यावसितनैरपेक्ष्यापुनर्भवाभ्यां न्यासस्यप्रपदनरूपत्वं सिद्धमितिचेन्न, तथविधं प्रपदनमित्यत्रैवार्थे प्रमाणाभावात् । भक्तावप्यवताररहस्यचिन्तनादिसहकारिवशादपुनर्भवदृष्टेः, समनन्तरानुवाकस्य च पुरुषविद्यापरत्वमात्रं स्वीकृत्यैव छान्दोग्यपुरषविद्यातो विद्याभेदस्य सूत्रितत्वात् 'पुरुषविद्यायामपि चेतरेषामनाघ्नानाद्' इति । तत्र प्रस्तुतब्रह्मविद्याङ्गभूतपुरुषविद्यापरत्वं हि भाष्येऽप्युक्तम् । 'वसुरण्य' इत्यादिको मन्त्रविशेषश्च तत्रत्यन्यासकरणतयोच्यते । गतिविशेषश्च चिन्तनार्थस्तत्रोपदिश्यते । तेनापि चात्र न्यासस्य साङ्गता । ततश्च अनङ्गतयाऽत्युपेतात् प्रपदनात्साङ्गोऽयं न्यासापरनामधेयो योगोऽर्थान्तरमिति प्रकरणमेव परिकरतयोपात्तं प्रत्यनीकमायुष्मतः । अनङ्गतां तर्हि परित्यजाम इति चेत्, किं तर्हि न परित्यक्तम्? उपासनव्यतिरिक्तस्य न्यासस्य फलप्रदत्वमिति चेन्न, व्यतिरेकस्याद्यापि मनोरथमात्रप्रमाणकत्वात्; न तत्र द्वैरथं बध्नीमः । अस्तु तर्हि ।
+इत्यादिष्वर्थान्तरेष्वपि प्रयोगदर्शनात् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-Ah! Then all transmigrating beings, being struck by the threefold sufferings, expect the removal of those sufferings, and are near the protector, the all-pervading Lord of all. Thus all creatures would be saranagatas, and there would follow the removal of all suffering for everyone. And there would also follow the uselessness of great trust, request for means-status, and the rest. If it is said, “Though no request was heard by the pigeon, since there is no obstacle, in the hunter too a request equivalent to expectation may be imagined,” no. For the pigeon was understood merely as an animal; and for one who is not mad, in the case of such an extremely hostile being, the possibility of knowledge, capacity, and will regarding one’s own protection is impossible. Therefore the imagining of a special cognition in the form of prayer is contradicted. In the same way, in “the request that He alone be the means,” there is also under-extension if what is meant is choosing Him as protector. For in statements such as “he went to Raghava as refuge,” what is determined by propriety is precisely the choosing of Him as protector. And this is understood from passages such as: “Let us plead for Vaidehi; this indeed is pleasing to me.
+Ah! Then all transmigrating beings, being struck by the threefold sufferings,
 </details>
 
 <details><summary>मूलम्</summary>
 
-इत्यादिष्वर्थान्तरेष्वपि प्रयोगदर्शनात् । तथाऽपि युञ्जीतेति विहितयोगार्थवादरूपसमनन्तरानुवाकतात्पर्यावसितनैरपेक्ष्यापुनर्भवाभ्यां न्यासस्यप्रपदनरूपत्वं सिद्धमितिचेन्न, तथविधं प्रपदनमित्यत्रैवार्थे प्रमाणाभावात् । भक्तावप्यवताररहस्यचिन्तनादिसहकारिवशादपुनर्भवदृष्टेः, समनन्तरानुवाकस्य च पुरुषविद्यापरत्वमात्रं स्वीकृत्यैव छान्दोग्यपुरषविद्यातो विद्याभेदस्य सूत्रितत्वात् 'पुरुषविद्यायामपि चेतरेषामनाघ्नानाद्' इति । तत्र प्रस्तुतब्रह्मविद्याङ्गभूतपुरुषविद्यापरत्वं हि भाष्येऽप्युक्तम् । 'वसुरण्य' इत्यादिको मन्त्रविशेषश्च तत्रत्यन्यासकरणतयोच्यते । गतिविशेषश्च चिन्तनार्थस्तत्रोपदिश्यते । तेनापि चात्र न्यासस्य साङ्गता । ततश्च अनङ्गतयाऽत्युपेतात् प्रपदनात्साङ्गोऽयं न्यासापरनामधेयो योगोऽर्थान्तरमिति प्रकरणमेव परिकरतयोपात्तं प्रत्यनीकमायुष्मतः । अनङ्गतां तर्हि परित्यजाम इति चेत्, किं तर्हि न परित्यक्तम्? उपासनव्यतिरिक्तस्य न्यासस्य फलप्रदत्वमिति चेन्न, व्यतिरेकस्याद्यापि मनोरथमात्रप्रमाणकत्वात्; न तत्र द्वैरथं बध्नीमः । अस्तु तर्हि ।
+इत्यादिष्वर्थान्तरेष्वपि प्रयोगदर्शनात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तथाऽपि युञ्जीतेति विहितयोगार्थवादरूपसमनन्तरानुवाकतात्पर्यावसितनैरपेक्ष्यापुनर्भवाभ्यां न्यासस्यप्रपदनरूपत्वं सिद्धमितिचेन्न, तथविधं प्रपदनमित्यत्रैवार्थे प्रमाणाभावात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+expect the removal of those sufferings, and are near the protector, the all-pervading Lord of all. Thus all creatures would be saranagatas, and there would follow the removal of all suffering for everyone.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तथाऽपि युञ्जीतेति विहितयोगार्थवादरूपसमनन्तरानुवाकतात्पर्यावसितनैरपेक्ष्यापुनर्भवाभ्यां न्यासस्यप्रपदनरूपत्वं सिद्धमितिचेन्न, तथविधं प्रपदनमित्यत्रैवार्थे प्रमाणाभावात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+भक्तावप्यवताररहस्यचिन्तनादिसहकारिवशादपुनर्भवदृष्टेः, समनन्तरानुवाकस्य च पुरुषविद्यापरत्वमात्रं स्वीकृत्यैव छान्दोग्यपुरषविद्यातो विद्याभेदस्य सूत्रितत्वात् 'पुरुषविद्यायामपि चेतरेषामनाघ्नानाद्' इति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+And there would also follow the uselessness of great trust, request for means-status, and the rest. If it is said, “Though no request was heard by the pigeon, since there is no obstacle, in the hunter too a request equivalent to expectation may be imagined,” no.
+</details>
+
+<details><summary>मूलम्</summary>
+
+भक्तावप्यवताररहस्यचिन्तनादिसहकारिवशादपुनर्भवदृष्टेः, समनन्तरानुवाकस्य च पुरुषविद्यापरत्वमात्रं स्वीकृत्यैव छान्दोग्यपुरषविद्यातो विद्याभेदस्य सूत्रितत्वात् 'पुरुषविद्यायामपि चेतरेषामनाघ्नानाद्' इति ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तत्र प्रस्तुतब्रह्मविद्याङ्गभूतपुरुषविद्यापरत्वं हि भाष्येऽप्युक्तम् ।  
+'वसुरण्य' इत्यादिको मन्त्रविशेषश्च तत्रत्यन्यासकरणतयोच्यते ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+For the pigeon was understood merely as an animal; and for one who is not mad, in the case of such an extremely hostile being, the possibility of knowledge, capacity, and will regarding one’s own protection is impossible.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तत्र प्रस्तुतब्रह्मविद्याङ्गभूतपुरुषविद्यापरत्वं हि भाष्येऽप्युक्तम् ।  
+'वसुरण्य' इत्यादिको मन्त्रविशेषश्च तत्रत्यन्यासकरणतयोच्यते ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+गतिविशेषश्च चिन्तनार्थस्तत्रोपदिश्यते ।  
+तेनापि चात्र न्यासस्य साङ्गता ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Therefore the imagining of a special cognition in the form of prayer is contradicted.
+</details>
+
+<details><summary>मूलम्</summary>
+
+गतिविशेषश्च चिन्तनार्थस्तत्रोपदिश्यते ।  
+तेनापि चात्र न्यासस्य साङ्गता ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+ततश्च अनङ्गतयाऽत्युपेतात् प्रपदनात्साङ्गोऽयं न्यासापरनामधेयो योगोऽर्थान्तरमिति प्रकरणमेव परिकरतयोपात्तं प्रत्यनीकमायुष्मतः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+In the same way, in “the request that He alone be the means,” there is also under-extension if what is meant is choosing Him as protector.
+</details>
+
+<details><summary>मूलम्</summary>
+
+ततश्च अनङ्गतयाऽत्युपेतात् प्रपदनात्साङ्गोऽयं न्यासापरनामधेयो योगोऽर्थान्तरमिति प्रकरणमेव परिकरतयोपात्तं प्रत्यनीकमायुष्मतः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अनङ्गतां तर्हि परित्यजाम इति चेत्, किं तर्हि न परित्यक्तम्?
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+For in statements such as “he went to Raghava as refuge,” what is determined by propriety is precisely the choosing of Him as protector.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अनङ्गतां तर्हि परित्यजाम इति चेत्, किं तर्हि न परित्यक्तम्?
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+उपासनव्यतिरिक्तस्य न्यासस्य फलप्रदत्वमिति चेन्न, व्यतिरेकस्याद्यापि मनोरथमात्रप्रमाणकत्वात्; न तत्र द्वैरथं बध्नीमः । अस्तु तर्हि ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+And this is understood from passages such as: “Let us plead for Vaidehi; this indeed is pleasing to me.
+</details>
+
+<details><summary>मूलम्</summary>
+
+उपासनव्यतिरिक्तस्य न्यासस्य फलप्रदत्वमिति चेन्न, व्यतिरेकस्याद्यापि मनोरथमात्रप्रमाणकत्वात्; न तत्र द्वैरथं बध्नीमः । अस्तु तर्हि ।
 </details>
 
 </details>
@@ -125,19 +583,152 @@ She is able to protect these raksasi women from great fear.” Those who know th
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-इति सर्वलोकशरण्यस्य भगवत एव वाक्यात्प्रपदनविधानसिद्धिरिति चेन्न, तत्रापि विघेरनुपलम्भात् । अभयप्राप्तिकामो मां प्रपद्येतेति वाक्यतात्पर्यावसितमिदमिति (वाक्यतात्पर्यात् विहितमिति) चेन्न, रामगुणविशेषप्रतिपादनमात्रपरत्वाद्वाक्यस्य । तस्य तात्यर्यार्थभूतगुणविशेषपरत्वे तदुक्तेश्च श्रोतॄणां कर्तव्यविशेषोपदेशार्थत्वे श्रुतार्थापत्त्या प्रपत्तिसंपत्तिरिति चेन्न; तथाऽपि प्रपन्नो रामेण न परित्याज्यः, अतस्तद्वद्वर्तितव्यमित्येतावत एव सिद्धत्वेन प्रपदनस्य धर्मतया कर्तव्यत्वे प्रमाणाभावात् । प्रपन्नमसौ न परित्यजतीत्यपि सिद्धेरर्थात्सिद्धैव तत्प्रपत्तिकर्तव्यतेति चेत्, एवमपि परिणीतमानुषसंस्थानस्य क्षत्रधर्माभिनयव्यसनिनो भगवतस्तथाविधस्वभावनिर्णये तदातनानां तदीश्वरत्वमविदुषां तत्प्रपदनं सिध्येत् । ईश्वरयाथात्म्यविदां तु मुमुक्षूणामपवर्गाव्यवहितसाधनतया तत्प्रपदनकर्तव्यत्वे न किंचित्प्रमाणं सिद्धम् । तर्हि रामाद्यवतारेषु याथात्म्यवेदनरहितानामिदानीमपि समीहितसिद्धये तत्प्रपदनं स्यादिति चेन्न; मानुषभावनायामिदानीं तत्प्रपदनासंभवात्, यथाकथंचिद्देवतात्वभावनायाशयुक्तदोषानतिलङ्घनात् ।
+इति सर्वलोकशरण्यस्य भगवत एव वाक्यात्प्रपदनविधानसिद्धिरिति चेन्न, तत्रापि विघेरनुपलम्भात् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-the raksasis, though guilty toward you in that way, were protected by you.” And Draupadi’s surrender, though she was far away, is also well known precisely in this form: “Protect me, who have taken refuge.” If it is said, “Then let the word ‘request for means-status’ itself mean choosing Him as protector,” no; because that conflicts with the statement: This word “sarana” is used with reference to a means, a house, and a protector; but at present it is a word denoting the meaning “means” alone. If it is said, “Then, in order not to conflict with that, let only the meaning of ‘means’ be extracted everywhere,” no. For the choosing of protectorhood, plainly understood from the verse “Resolve toward what is favorable…” is very hard to deny. And if, from fear of contradiction, unity of meaning is imagined, then because there is conflict with the clear word “protectorhood,” and because in Bhagavan it is very hard to define means-status apart from protectorhood, even the phrase “prayer for means-status” ought to be imagined simply as another synonym for expectation of protection. If it is said, “Let it be so,” no, precisely because of conflict with the restrictive statement, “But at present this is a word denoting the meaning ‘means’ alone,” where the protector is excluded. If it is said, “When there is complete contradiction, let the meaning be settled by abandoning one or the other,” no; because, since there is no rule determining what is to be abandoned and what is to be accepted, there would follow the abandonment of both. And if that is so, enough of this trouble.
+the raksasis, though guilty toward you in that way, were protected by you.” And Draupadi’s surrender, though she was far away, is also well known precisely in this form: “Protect me,
 </details>
 
 <details><summary>मूलम्</summary>
 
-इति सर्वलोकशरण्यस्य भगवत एव वाक्यात्प्रपदनविधानसिद्धिरिति चेन्न, तत्रापि विघेरनुपलम्भात् । अभयप्राप्तिकामो मां प्रपद्येतेति वाक्यतात्पर्यावसितमिदमिति (वाक्यतात्पर्यात् विहितमिति) चेन्न, रामगुणविशेषप्रतिपादनमात्रपरत्वाद्वाक्यस्य । तस्य तात्यर्यार्थभूतगुणविशेषपरत्वे तदुक्तेश्च श्रोतॄणां कर्तव्यविशेषोपदेशार्थत्वे श्रुतार्थापत्त्या प्रपत्तिसंपत्तिरिति चेन्न; तथाऽपि प्रपन्नो रामेण न परित्याज्यः, अतस्तद्वद्वर्तितव्यमित्येतावत एव सिद्धत्वेन प्रपदनस्य धर्मतया कर्तव्यत्वे प्रमाणाभावात् । प्रपन्नमसौ न परित्यजतीत्यपि सिद्धेरर्थात्सिद्धैव तत्प्रपत्तिकर्तव्यतेति चेत्, एवमपि परिणीतमानुषसंस्थानस्य क्षत्रधर्माभिनयव्यसनिनो भगवतस्तथाविधस्वभावनिर्णये तदातनानां तदीश्वरत्वमविदुषां तत्प्रपदनं सिध्येत् । ईश्वरयाथात्म्यविदां तु मुमुक्षूणामपवर्गाव्यवहितसाधनतया तत्प्रपदनकर्तव्यत्वे न किंचित्प्रमाणं सिद्धम् । तर्हि रामाद्यवतारेषु याथात्म्यवेदनरहितानामिदानीमपि समीहितसिद्धये तत्प्रपदनं स्यादिति चेन्न; मानुषभावनायामिदानीं तत्प्रपदनासंभवात्, यथाकथंचिद्देवतात्वभावनायाशयुक्तदोषानतिलङ्घनात् ।
+इति सर्वलोकशरण्यस्य भगवत एव वाक्यात्प्रपदनविधानसिद्धिरिति चेन्न, तत्रापि विघेरनुपलम्भात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अभयप्राप्तिकामो मां प्रपद्येतेति वाक्यतात्पर्यावसितमिदमिति (वाक्यतात्पर्यात् विहितमिति) चेन्न, रामगुणविशेषप्रतिपादनमात्रपरत्वाद्वाक्यस्य ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+who have taken refuge.” If it is said, “Then let the word ‘request for means-status’ itself mean choosing Him as protector,” no; because that conflicts with the statement:
+</details>
+
+<details><summary>मूलम्</summary>
+
+अभयप्राप्तिकामो मां प्रपद्येतेति वाक्यतात्पर्यावसितमिदमिति (वाक्यतात्पर्यात् विहितमिति) चेन्न, रामगुणविशेषप्रतिपादनमात्रपरत्वाद्वाक्यस्य ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तस्य तात्यर्यार्थभूतगुणविशेषपरत्वे तदुक्तेश्च श्रोतॄणां कर्तव्यविशेषोपदेशार्थत्वे श्रुतार्थापत्त्या प्रपत्तिसंपत्तिरिति चेन्न;
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+This word “sarana” is used with reference to a means, a house, and a protector; but at present it is a word denoting the meaning “means” alone.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तस्य तात्यर्यार्थभूतगुणविशेषपरत्वे तदुक्तेश्च श्रोतॄणां कर्तव्यविशेषोपदेशार्थत्वे श्रुतार्थापत्त्या प्रपत्तिसंपत्तिरिति चेन्न;
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तथाऽपि प्रपन्नो रामेण न परित्याज्यः, अतस्तद्वद्वर्तितव्यमित्येतावत एव सिद्धत्वेन प्रपदनस्य धर्मतया कर्तव्यत्वे प्रमाणाभावात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+If it is said, “Then, in order not to conflict with that, let only the meaning of ‘means’ be extracted everywhere,” no. For the choosing of protectorhood, plainly understood from the verse “Resolve toward what is favorable…” is very hard to deny.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तथाऽपि प्रपन्नो रामेण न परित्याज्यः, अतस्तद्वद्वर्तितव्यमित्येतावत एव सिद्धत्वेन प्रपदनस्य धर्मतया कर्तव्यत्वे प्रमाणाभावात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+प्रपन्नमसौ न परित्यजतीत्यपि सिद्धेरर्थात्सिद्धैव तत्प्रपत्तिकर्तव्यतेति चेत्, एवमपि परिणीतमानुषसंस्थानस्य क्षत्रधर्माभिनयव्यसनिनो भगवतस्तथाविधस्वभावनिर्णये तदातनानां तदीश्वरत्वमविदुषां तत्प्रपदनं सिध्येत् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+And if, from fear of contradiction, unity of meaning is imagined, then because there is conflict with the clear word “protectorhood,” and because in Bhagavan it is very hard to define means-status apart from protectorhood, even the phrase “prayer for means-status” ought to be imagined simply as another synonym for expectation of protection.
+</details>
+
+<details><summary>मूलम्</summary>
+
+प्रपन्नमसौ न परित्यजतीत्यपि सिद्धेरर्थात्सिद्धैव तत्प्रपत्तिकर्तव्यतेति चेत्, एवमपि परिणीतमानुषसंस्थानस्य क्षत्रधर्माभिनयव्यसनिनो भगवतस्तथाविधस्वभावनिर्णये तदातनानां तदीश्वरत्वमविदुषां तत्प्रपदनं सिध्येत् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+ईश्वरयाथात्म्यविदां तु मुमुक्षूणामपवर्गाव्यवहितसाधनतया तत्प्रपदनकर्तव्यत्वे न किंचित्प्रमाणं सिद्धम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+If it is said, “Let it be so,” no, precisely because of conflict with the restrictive statement, “But at present this is a word denoting the meaning ‘means’ alone,” where the protector is excluded.
+</details>
+
+<details><summary>मूलम्</summary>
+
+ईश्वरयाथात्म्यविदां तु मुमुक्षूणामपवर्गाव्यवहितसाधनतया तत्प्रपदनकर्तव्यत्वे न किंचित्प्रमाणं सिद्धम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तर्हि रामाद्यवतारेषु याथात्म्यवेदनरहितानामिदानीमपि समीहितसिद्धये तत्प्रपदनं स्यादिति चेन्न;
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+If it is said, “When there is complete contradiction, let the meaning be settled by abandoning one or the other,” no;
+</details>
+
+<details><summary>मूलम्</summary>
+
+तर्हि रामाद्यवतारेषु याथात्म्यवेदनरहितानामिदानीमपि समीहितसिद्धये तत्प्रपदनं स्यादिति चेन्न;
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+मानुषभावनायामिदानीं तत्प्रपदनासंभवात्, यथाकथंचिद्देवतात्वभावनायाशयुक्तदोषानतिलङ्घनात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+because, since there is no rule determining what is to be abandoned and what is to be accepted, there would follow the abandonment of both. And if that is so, enough of this trouble.
+</details>
+
+<details><summary>मूलम्</summary>
+
+मानुषभावनायामिदानीं तत्प्रपदनासंभवात्, यथाकथंचिद्देवतात्वभावनायाशयुक्तदोषानतिलङ्घनात् ।
 </details>
 
 </details>
@@ -336,19 +927,76 @@ Nor is the third acceptable, namely, that it merely teaches modes. For consider:
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-इत्यध्यायादौ सुदृढमुपपादितम् । अहं त्वा सर्वपापेभ्यो मोक्षयिष्यामि एवं वर्तमानं त्वां मत्प्राप्तिविरोधिभ्योऽनादिकालसंचितानन्ताकृत्यकरणकृत्याकरणरूपेभ्यः सर्वपापेभ्यो मोक्षयिष्यामि । मा शुचः - शोकं मा कृथाः । अथवा, सर्वपापविनिर्मुक्तात्यन्तभगवत्प्रियपुरुषनिर्वर्त्यत्वाद्भक्तियोगस्य, तदारम्भविरोधिपापानामानन्त्यात्तत्तत्प्रायश्चित्तरूपैर्धर्मैः परिमितकालकृतैस्तेषां दुस्तरतया आत्मनो भक्तियोगारम्भानर्हतामालोच्य शोचतोऽर्जुनस्य शोकमपनुदन् भगवानुवाच "सर्वधर्मान् परित्यज्य मामेकं शरणं व्रजेति" भक्तियोगारम्भविरोध्यनादिकालसञ्चितनानाविधानन्तपापानुगुणान् तत्प्रायश्चित्तरूपान् कृच्छ्र्चान्द्रायणकूश्माण्डवैश्वानरव्रातपत्त्यपवित्रेष्टि-त्रिवृदग्निष्टोमादिकान् नानाविधाननन्तान् त्वया परिमितकालवर्तिना दुरनुष्ठानान् सर्वान् धर्मान् परित्यज्य, भक्तियोगारम्भसिद्धये मामेकं परमकारुणिकं अनालोचितविशेषाशेषलोकशरण्यं आश्रितवात्सल्यैकजलधिं शरणं प्रपद्यस्व अहं त्वा सर्वपापेभ्यो यथोदितस्वरूपभक्त्यारम्भविरोधिभ्यः सर्वेभ्यः पापेभ्यो मोक्षयिष्यामि, मा शुचः । इति ॥
+इत्यध्यायादौ सुदृढमुपपादितम् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-Or is it by way of extracting one part of a collective whole serving as the instrument, like the set of six beginning with the agneya offering? Or is it merely by possibility, since they may pervade or deviate from one another? In the first alternative, there is conflict with the doctrine of independence from auxiliaries. There is also difficulty, as in bhakti, through rejection of the unfavorable and the like. And a principal act in addition to the six is not established. If it is said, “The sixfoldness consists in the five auxiliaries and the principal,” what proof is there for this? If it is said, “Otherwise there would be the stated incoherence,” no; because there is nothing to distinguish what is auxiliary and what things are auxiliaries. If it is said, “There is the statement itself: ‘Nyasa, whose other synonym is niksepa, is joined with five limbs. It is called sannyasa, tyaga, and also saranagati,’ ” no; because it conflicts with the many who say that prayer is saranagati. If it is said, “Even though prayer is auxiliary, the designation ‘saranagati’ for it as an auxiliary is figurative,” no; because the same consequence would apply to nyasa too. If it is said, “Then let either one of them be auxiliary,” is that by completely rejecting one? Or by arranging both as a fixed option, like “he offers when the sun has risen” and “he offers when the sun has not risen”? Or by optionally choosing the principal according to preference, like “one should sacrifice with rice-grains” or “with barley-grains”? Not the first, because there is no rule determining which one is to be rejected, and so no decision is possible. Not the second, because there is no arranger. Not the third,
+Or is it by way of extracting one part of a collective whole serving
 </details>
 
 <details><summary>मूलम्</summary>
 
-इत्यध्यायादौ सुदृढमुपपादितम् । अहं त्वा सर्वपापेभ्यो मोक्षयिष्यामि एवं वर्तमानं त्वां मत्प्राप्तिविरोधिभ्योऽनादिकालसंचितानन्ताकृत्यकरणकृत्याकरणरूपेभ्यः सर्वपापेभ्यो मोक्षयिष्यामि । मा शुचः - शोकं मा कृथाः । अथवा, सर्वपापविनिर्मुक्तात्यन्तभगवत्प्रियपुरुषनिर्वर्त्यत्वाद्भक्तियोगस्य, तदारम्भविरोधिपापानामानन्त्यात्तत्तत्प्रायश्चित्तरूपैर्धर्मैः परिमितकालकृतैस्तेषां दुस्तरतया आत्मनो भक्तियोगारम्भानर्हतामालोच्य शोचतोऽर्जुनस्य शोकमपनुदन् भगवानुवाच "सर्वधर्मान् परित्यज्य मामेकं शरणं व्रजेति" भक्तियोगारम्भविरोध्यनादिकालसञ्चितनानाविधानन्तपापानुगुणान् तत्प्रायश्चित्तरूपान् कृच्छ्र्चान्द्रायणकूश्माण्डवैश्वानरव्रातपत्त्यपवित्रेष्टि-त्रिवृदग्निष्टोमादिकान् नानाविधाननन्तान् त्वया परिमितकालवर्तिना दुरनुष्ठानान् सर्वान् धर्मान् परित्यज्य, भक्तियोगारम्भसिद्धये मामेकं परमकारुणिकं अनालोचितविशेषाशेषलोकशरण्यं आश्रितवात्सल्यैकजलधिं शरणं प्रपद्यस्व अहं त्वा सर्वपापेभ्यो यथोदितस्वरूपभक्त्यारम्भविरोधिभ्यः सर्वेभ्यः पापेभ्यो मोक्षयिष्यामि, मा शुचः । इति ॥
+इत्यध्यायादौ सुदृढमुपपादितम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अहं त्वा सर्वपापेभ्यो मोक्षयिष्यामि एवं वर्तमानं त्वां मत्प्राप्तिविरोधिभ्योऽनादिकालसंचितानन्ताकृत्यकरणकृत्याकरणरूपेभ्यः सर्वपापेभ्यो मोक्षयिष्यामि । मा शुचः - शोकं मा कृथाः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+as the instrument, like the set of six beginning with the agneya offering? Or is it merely by possibility, since they may pervade or deviate from one another? In the first alternative, there is conflict with the doctrine of independence from auxiliaries. There is also difficulty, as in bhakti, through rejection of the unfavorable and the like.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अहं त्वा सर्वपापेभ्यो मोक्षयिष्यामि एवं वर्तमानं त्वां मत्प्राप्तिविरोधिभ्योऽनादिकालसंचितानन्ताकृत्यकरणकृत्याकरणरूपेभ्यः सर्वपापेभ्यो मोक्षयिष्यामि । मा शुचः - शोकं मा कृथाः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अथवा, सर्वपापविनिर्मुक्तात्यन्तभगवत्प्रियपुरुषनिर्वर्त्यत्वाद्भक्तियोगस्य, तदारम्भविरोधिपापानामानन्त्यात्तत्तत्प्रायश्चित्तरूपैर्धर्मैः परिमितकालकृतैस्तेषां दुस्तरतया आत्मनो भक्तियोगारम्भानर्हतामालोच्य शोचतोऽर्जुनस्य शोकमपनुदन् भगवानुवाच "सर्वधर्मान् परित्यज्य मामेकं शरणं व्रजेति" भक्तियोगारम्भविरोध्यनादिकालसञ्चितनानाविधानन्तपापानुगुणान् तत्प्रायश्चित्तरूपान् कृच्छ्र्चान्द्रायणकूश्माण्डवैश्वानरव्रातपत्त्यपवित्रेष्टि-त्रिवृदग्निष्टोमादिकान् नानाविधाननन्तान् त्वया परिमितकालवर्तिना दुरनुष्ठानान् सर्वान् धर्मान् परित्यज्य, भक्तियोगारम्भसिद्धये मामेकं परमकारुणिकं अनालोचितविशेषाशेषलोकशरण्यं आश्रितवात्सल्यैकजलधिं शरणं प्रपद्यस्व अहं त्वा सर्वपापेभ्यो यथोदितस्वरूपभक्त्यारम्भविरोधिभ्यः सर्वेभ्यः पापेभ्यो मोक्षयिष्यामि, मा शुचः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+And a principal act in addition to the six is not established. If it is said, “The sixfoldness consists in the five auxiliaries and the principal,” what proof is there for this? If it is said, “Otherwise there would be the stated incoherence,” no; because there is nothing to distinguish what is auxiliary and what things are auxiliaries. If it is said, “There is the statement itself: ‘Nyasa, whose other synonym is niksepa, is joined with five limbs. It is called sannyasa, tyaga, and also saranagati,’ ” no; because it conflicts with the many who say that prayer is saranagati. If it is said, “Even though prayer is auxiliary, the designation ‘saranagati’ for it as an auxiliary is figurative,” no; because the same consequence would apply to nyasa too. If it is said, “Then let either one of them be auxiliary,” is that by completely rejecting one? Or by arranging both as a fixed option, like “he offers when the sun has risen” and “he offers when the sun has not risen”? Or by optionally choosing the principal according to preference, like “one should sacrifice with rice-grains” or “with barley-grains”? Not the first, because there is no rule determining which one is to be rejected, and so no decision is possible. Not the second, because there is no arranger.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अथवा, सर्वपापविनिर्मुक्तात्यन्तभगवत्प्रियपुरुषनिर्वर्त्यत्वाद्भक्तियोगस्य, तदारम्भविरोधिपापानामानन्त्यात्तत्तत्प्रायश्चित्तरूपैर्धर्मैः परिमितकालकृतैस्तेषां दुस्तरतया आत्मनो भक्तियोगारम्भानर्हतामालोच्य शोचतोऽर्जुनस्य शोकमपनुदन् भगवानुवाच "सर्वधर्मान् परित्यज्य मामेकं शरणं व्रजेति" भक्तियोगारम्भविरोध्यनादिकालसञ्चितनानाविधानन्तपापानुगुणान् तत्प्रायश्चित्तरूपान् कृच्छ्र्चान्द्रायणकूश्माण्डवैश्वानरव्रातपत्त्यपवित्रेष्टि-त्रिवृदग्निष्टोमादिकान् नानाविधाननन्तान् त्वया परिमितकालवर्तिना दुरनुष्ठानान् सर्वान् धर्मान् परित्यज्य, भक्तियोगारम्भसिद्धये मामेकं परमकारुणिकं अनालोचितविशेषाशेषलोकशरण्यं आश्रितवात्सल्यैकजलधिं शरणं प्रपद्यस्व अहं त्वा सर्वपापेभ्यो यथोदितस्वरूपभक्त्यारम्भविरोधिभ्यः सर्वेभ्यः पापेभ्यो मोक्षयिष्यामि, मा शुचः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+इति ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Not the third,
+</details>
+
+<details><summary>मूलम्</summary>
+
+इति ॥
 </details>
 
 </details>
@@ -356,24 +1004,155 @@ Or is it by way of extracting one part of a collective whole serving as the inst
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवमनेनैव भाष्येण शङ्करादिकुमतिबालिशभाषितान्यपि निरस्तानि, निपीडितसकलशब्दार्थत्वादाकुमारमभि-  
-मलक्ष्यदोषाणि चेति न तत्रेदानीं प्रयस्यामः ।  
-ननु कर्मज्ञानभक्तीर्गुह्यगुह्यतरगुह्यतमरूपाः प्रपञ्चेनोपदिश्य, अन्ते "इति ते ज्ञानमाख्यातं गुह्याद्गुह्यतरं मया इति तदखिलमुपसंहृत्य", "सर्वगुह्यतमं भूयः शृणु मे परमं वचः" इत्यादिनोपक्रम्य विधीयमानं सर्वगुह्यतममुपायान्तरमेव भवितुमर्हतीति चेन्न; भूयःशब्दास्वारस्यात्, अनन्तरम् "मन्मना भव मद्भक्तो मद्याजी मां नमस्कुरु" इति नवमाध्यायोक्तसंदर्भेण तस्यैव भक्तियोगस्य विधीयमानत्वाच्च । यदि "सर्वगुह्यतमं भूयः" इत्यादिश्लोकस्य समनन्तरमेव "सर्वधर्मान्परित्यज्य" इत्यादिकमुक्तं स्यात्, तदा आशङ्क्येतापि उपायान्तरत्वम्। अत्र तु भक्तियोगमुपदिश्यैवानन्तरं प्रपत्तेरुपदेशात् (प्राक्प्रायश्चित्ततया) प्राक्प्रपञ्चिता तदङ्गभूतेयं प्रपत्तिस्तदुपसंहारानन्तरं उपसंह्रियत इति प्रतीयते ।  
-निष्प्रयोजनादुपसंहारादपूर्वविधायकत्वमुचितमिति चेत्, तर्हि "मन्मना भवेत्" इत्यादिनापि उपायान्तरविधानं किं न स्यात्? प्रत्यभिज्ञाबलादिति चेत्, तुल्यम् । भूयःशब्दस्वारस्यादिति चेत्, तदपि तुल्यम् । न हि तदेकश्लोकावधिकमित्यत्र नियामकं पश्यामः ।
+मलक्ष्यदोषाणि चेति न तत्रेदानीं प्रयस्यामः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-because there is no word such as “or,” and because another interpretation is avail- able. Otherwise, one would have to accept either the well-known eightfold defect of option arising from the two usages - namely, the pair of obstruction of cognition, obstruction of performance, obstruction of the apurva, and obstruction of the fruit - or the eightfold defect arising from the three usages: abandonment of authority that results from accepting authority, acceptance of non- authority, acceptance of abandoned authority, and abandonment of accepted non-authority, each in pairs. As for extracting one part of a collective whole, that conflicts with another statement of auxiliary- and-principal relation. And the view of mere possibility is also extremely weak, because it would be purposeless instruction, and because it breaks the very wording of the statements “saranagati is sixfold” and “nyasa is joined with five limbs.” Verse 8 Because of over-extension, because of the rule of principal and auxiliaries, because of the statement that it is sixfold, mere possibility does not belong to these, since it is not established by mere reasoning. Now, if it is said: “What is the use of this churning of definitions? The word prapatti, used many times in sruti, smrti, and ordinary speech, cannot be meaningless.” True. We say only this: in the manner that will be stated later, that word is fulfilled by mere exclusive worship; it does not have the meaning intended by you. Thus, because the prapatti stated by you has no definition, it is impossible to understand it; and because what has not been understood is difficult to practice, even an injunction of it is not possible. Third Objection: There Is No Observed
+because there is no word such as “or,” and because another interpretation is avail- able. Otherwise, one would have to accept either the well-known eightfold defect of option arising from the two usages - namely, the pair of obstruction of cognition, obstruction of performance,
 </details>
 
 <details><summary>मूलम्</summary>
 
 एवमनेनैव भाष्येण शङ्करादिकुमतिबालिशभाषितान्यपि निरस्तानि, निपीडितसकलशब्दार्थत्वादाकुमारमभि-  
-मलक्ष्यदोषाणि चेति न तत्रेदानीं प्रयस्यामः ।  
-ननु कर्मज्ञानभक्तीर्गुह्यगुह्यतरगुह्यतमरूपाः प्रपञ्चेनोपदिश्य, अन्ते "इति ते ज्ञानमाख्यातं गुह्याद्गुह्यतरं मया इति तदखिलमुपसंहृत्य", "सर्वगुह्यतमं भूयः शृणु मे परमं वचः" इत्यादिनोपक्रम्य विधीयमानं सर्वगुह्यतममुपायान्तरमेव भवितुमर्हतीति चेन्न; भूयःशब्दास्वारस्यात्, अनन्तरम् "मन्मना भव मद्भक्तो मद्याजी मां नमस्कुरु" इति नवमाध्यायोक्तसंदर्भेण तस्यैव भक्तियोगस्य विधीयमानत्वाच्च । यदि "सर्वगुह्यतमं भूयः" इत्यादिश्लोकस्य समनन्तरमेव "सर्वधर्मान्परित्यज्य" इत्यादिकमुक्तं स्यात्, तदा आशङ्क्येतापि उपायान्तरत्वम्। अत्र तु भक्तियोगमुपदिश्यैवानन्तरं प्रपत्तेरुपदेशात् (प्राक्प्रायश्चित्ततया) प्राक्प्रपञ्चिता तदङ्गभूतेयं प्रपत्तिस्तदुपसंहारानन्तरं उपसंह्रियत इति प्रतीयते ।  
-निष्प्रयोजनादुपसंहारादपूर्वविधायकत्वमुचितमिति चेत्, तर्हि "मन्मना भवेत्" इत्यादिनापि उपायान्तरविधानं किं न स्यात्? प्रत्यभिज्ञाबलादिति चेत्, तुल्यम् । भूयःशब्दस्वारस्यादिति चेत्, तदपि तुल्यम् । न हि तदेकश्लोकावधिकमित्यत्र नियामकं पश्यामः ।
+मलक्ष्यदोषाणि चेति न तत्रेदानीं प्रयस्यामः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+ननु कर्मज्ञानभक्तीर्गुह्यगुह्यतरगुह्यतमरूपाः प्रपञ्चेनोपदिश्य, अन्ते "इति ते ज्ञानमाख्यातं गुह्याद्गुह्यतरं मया इति तदखिलमुपसंहृत्य", "सर्वगुह्यतमं भूयः शृणु मे परमं वचः" इत्यादिनोपक्रम्य विधीयमानं सर्वगुह्यतममुपायान्तरमेव भवितुमर्हतीति चेन्न;
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+obstruction of the apurva, and obstruction of the fruit - or the eightfold defect arising from the three usages: abandonment of authority that results from accepting authority, acceptance of non- authority, acceptance of abandoned authority, and abandonment of accepted non-authority, each in pairs. As for extracting one part of a collective whole, that conflicts with another statement of auxiliary- and-principal relation.
+</details>
+
+<details><summary>मूलम्</summary>
+
+ननु कर्मज्ञानभक्तीर्गुह्यगुह्यतरगुह्यतमरूपाः प्रपञ्चेनोपदिश्य, अन्ते "इति ते ज्ञानमाख्यातं गुह्याद्गुह्यतरं मया इति तदखिलमुपसंहृत्य", "सर्वगुह्यतमं भूयः शृणु मे परमं वचः" इत्यादिनोपक्रम्य विधीयमानं सर्वगुह्यतममुपायान्तरमेव भवितुमर्हतीति चेन्न;
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+भूयःशब्दास्वारस्यात्, अनन्तरम् "मन्मना भव मद्भक्तो मद्याजी मां नमस्कुरु" इति नवमाध्यायोक्तसंदर्भेण तस्यैव भक्तियोगस्य विधीयमानत्वाच्च ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+And the view of mere possibility is also extremely weak, because it would be purposeless instruction, and because it breaks the very wording of the statements “saranagati is sixfold” and
+</details>
+
+<details><summary>मूलम्</summary>
+
+भूयःशब्दास्वारस्यात्, अनन्तरम् "मन्मना भव मद्भक्तो मद्याजी मां नमस्कुरु" इति नवमाध्यायोक्तसंदर्भेण तस्यैव भक्तियोगस्य विधीयमानत्वाच्च ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यदि "सर्वगुह्यतमं भूयः" इत्यादिश्लोकस्य समनन्तरमेव "सर्वधर्मान्परित्यज्य" इत्यादिकमुक्तं स्यात्, तदा आशङ्क्येतापि उपायान्तरत्वम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+“nyasa is joined with five limbs.” Verse 8 Because of over-extension, because of the rule of principal and auxiliaries, because of the statement that it is sixfold, mere possibility does not belong to these, since it is not established by mere reasoning.
+</details>
+
+<details><summary>मूलम्</summary>
+
+यदि "सर्वगुह्यतमं भूयः" इत्यादिश्लोकस्य समनन्तरमेव "सर्वधर्मान्परित्यज्य" इत्यादिकमुक्तं स्यात्, तदा आशङ्क्येतापि उपायान्तरत्वम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अत्र तु भक्तियोगमुपदिश्यैवानन्तरं प्रपत्तेरुपदेशात् (प्राक्प्रायश्चित्ततया) प्राक्प्रपञ्चिता तदङ्गभूतेयं प्रपत्तिस्तदुपसंहारानन्तरं उपसंह्रियत इति प्रतीयते ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Now, if it is said: “What is the use of this churning of definitions? The word prapatti, used many times in sruti, smrti, and ordinary speech, cannot be meaningless.” True.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अत्र तु भक्तियोगमुपदिश्यैवानन्तरं प्रपत्तेरुपदेशात् (प्राक्प्रायश्चित्ततया) प्राक्प्रपञ्चिता तदङ्गभूतेयं प्रपत्तिस्तदुपसंहारानन्तरं उपसंह्रियत इति प्रतीयते ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+निष्प्रयोजनादुपसंहारादपूर्वविधायकत्वमुचितमिति चेत्, तर्हि "मन्मना भवेत्" इत्यादिनापि उपायान्तरविधानं किं न स्यात्?
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+We say only this: in the manner that will be stated later, that word is fulfilled by mere exclusive worship; it does not have the meaning intended by you.
+</details>
+
+<details><summary>मूलम्</summary>
+
+निष्प्रयोजनादुपसंहारादपूर्वविधायकत्वमुचितमिति चेत्, तर्हि "मन्मना भवेत्" इत्यादिनापि उपायान्तरविधानं किं न स्यात्?
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+प्रत्यभिज्ञाबलादिति चेत्, तुल्यम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Thus, because the prapatti stated by you has no definition, it is impossible to understand it;
+</details>
+
+<details><summary>मूलम्</summary>
+
+प्रत्यभिज्ञाबलादिति चेत्, तुल्यम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+भूयःशब्दस्वारस्यादिति चेत्, तदपि तुल्यम् ।  
+न हि तदेकश्लोकावधिकमित्यत्र नियामकं पश्यामः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+and because what has not been understood is difficult to practice, even an injunction of it is not possible. Third Objection: There Is No Observed
+</details>
+
+<details><summary>मूलम्</summary>
+
+भूयःशब्दस्वारस्यादिति चेत्, तदपि तुल्यम् ।  
+न हि तदेकश्लोकावधिकमित्यत्र नियामकं पश्यामः ।
 </details>
 
 </details>
@@ -422,26 +1201,313 @@ If it is said, “What about Ksatrabandhu, Muchukunda, and others?” no. In the
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एतेन "यस्य देवे परा भक्तिर्यथा देवे तथा गुरौ" इति न्यायेन प्रपत्त्यर्थमाचार्योपसदनम् 'मन्मना भवेत्यादिना विधीयत' इत्यपि निरस्तम्, मच्छब्दस्योपदेष्टृविवक्षालिङ्गाभावात् । अन्यथा प्रागुक्तसमस्तस्वात्मभजनस्यापि गुरुभजनत्वकॢप्तिप्रसङ्गात्, "मद्याजी मामेवैष्यसीत्यनयोरस्वारस्याच्च" । "पादमूलं गमिष्यामि यानहं पर्यचारिषमिति" न्यायेन गुरुपरिचरणतत्प्राप्त्योरिहोक्तिरविरुद्धेति चेन्न, दत्तोत्तरत्वात् । न हि तद्वदत्र गुरुविषयत्वे प्रमाणमस्ति । न चास्वारस्यं परिहृतम् । एवं प्रपत्त्यन्तर्भूतमात्मसमर्पणं प्रथमश्लोके विधीयत इत्यपि निरस्तम् । 'मद्याजी इत्यादेः' अनपेक्षणाच्च । ततश्चास्मदुक्तमेव श्लोकयोरैकरस्यमुचितम् ॥
+एतेन "यस्य देवे परा भक्तिर्यथा देवे तथा गुरौ" इति न्यायेन प्रपत्त्यर्थमाचार्योपसदनम् 'मन्मना भवेत्यादिना विधीयत' इत्यपि निरस्तम्, मच्छब्दस्योपदेष्टृविवक्षालिङ्गाभावात् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-The injunc- tion itself is the proof that it is to be practiced,” no; because, in scriptural matters excluded from the practice of the learned, lack of confidence in them is seen. And they remember: One should not practice even what is dharmic, if it does not lead to heaven and is despised by the world. Thus, because the practice of prapatti as an independent means is not observed among the author- itative ancients, it cannot be established as a separate means to liberation. Fourth Objection: There Is No Scriptural Injunction of Prapatti And also because an injunction is not seen. For no command such as “one should surrender” is seen anywhere. If it is said, “But the nature of prapatti is heard hundreds of times in each Veda,” no; even so, the absence of injunction has not been removed. If it is said, “Beginning with ‘He who created Brahma’ and ending with ‘I take refuge,’ prapatti is understood as a means to liberation,” no; there too, precisely, there is no injunction. If it is said, “Then let an injunction be inferred from that,” no; because there is no proof that mantras have injunction as their primary purpose. By this, statements such as those in the Garbha Upanisad are also refuted. If it is said, “The sentence, ‘Therefore they do not hand back even one deserving death who has surrendered,’ is indeed concerned with injunction,” no; because it is concerned with teaching a special form of the patnivata rite and the like. If it is said, “By the rule, ‘But an injunction must be accepted in the matter of holding, because it is unprecedented,’ an injunction must be accepted here too,” no; even so,
+The injunc- tion itself is the proof that it is to be practiced,” no; because, in scriptural matters excluded from the practice of the learned, lack of confidence in them is seen. And they remember: One should not practice even what is dharmic, if it does not lead to heaven and is despised by the world. Thus, because the practice of prapatti as an independent means is not observed among the author- itative ancients, it cannot be established as a separate means to liberation. Fourth Objection: There Is No Scriptural Injunction of Prapatti And also because an injunction is not seen. For no command such as “one should surrender” is seen anywhere.
 </details>
 
 <details><summary>मूलम्</summary>
 
-एतेन "यस्य देवे परा भक्तिर्यथा देवे तथा गुरौ" इति न्यायेन प्रपत्त्यर्थमाचार्योपसदनम् 'मन्मना भवेत्यादिना विधीयत' इत्यपि निरस्तम्, मच्छब्दस्योपदेष्टृविवक्षालिङ्गाभावात् । अन्यथा प्रागुक्तसमस्तस्वात्मभजनस्यापि गुरुभजनत्वकॢप्तिप्रसङ्गात्, "मद्याजी मामेवैष्यसीत्यनयोरस्वारस्याच्च" । "पादमूलं गमिष्यामि यानहं पर्यचारिषमिति" न्यायेन गुरुपरिचरणतत्प्राप्त्योरिहोक्तिरविरुद्धेति चेन्न, दत्तोत्तरत्वात् । न हि तद्वदत्र गुरुविषयत्वे प्रमाणमस्ति । न चास्वारस्यं परिहृतम् । एवं प्रपत्त्यन्तर्भूतमात्मसमर्पणं प्रथमश्लोके विधीयत इत्यपि निरस्तम् । 'मद्याजी इत्यादेः' अनपेक्षणाच्च । ततश्चास्मदुक्तमेव श्लोकयोरैकरस्यमुचितम् ॥
+एतेन "यस्य देवे परा भक्तिर्यथा देवे तथा गुरौ" इति न्यायेन प्रपत्त्यर्थमाचार्योपसदनम् 'मन्मना भवेत्यादिना विधीयत' इत्यपि निरस्तम्, मच्छब्दस्योपदेष्टृविवक्षालिङ्गाभावात् ।
 </details>
 
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अस्तु तर्हि 'सर्वधर्मान्परित्यज्येति' त्यागविध्यर्थोऽयम् 'मन्मना भवेत्यादिरनुवाद' इति चेन्न, भूयःशब्दास्वारस्यादिदोषादेव । न चैवं त्यागविध्यर्थानुवादेऽत्यादरो युक्तः, 'सर्वधर्मानित्येतावतैव चरितार्थत्वात्' । न च 'मन्मना भवेत्' इत्यत्रानुवादलिङ्गं किमपि दृश्यते; प्रत्युत अत्यादरलब्धप्रतिष्ठोऽङ्गिस्वरूपनिष्कर्षात्मा विधिरेव प्रतीयते । ततश्च तदर्थैव प्रागुक्ता प्रपत्तिरत्राप्यङ्गेषु सारनिष्कर्षार्थमुपसंहारात्मना विधीयत इति सिद्धम् । न च 'सर्वधर्मान्परित्यज्य' इत्यत्र प्रस्तुतकर्मज्ञानभक्तिपरित्यागविधानात् तदङ्गत्वमनुपपन्नमिति वाच्यम्; उदाहृतभाष्यातिलङ्घनेनार्थान्तरगवेषणेऽपि सर्वधर्मशब्दस्य समानाधिकरणवृत्त्या व्यधिकरणवृत्त्वा वा देवतान्तरभजनरूपधर्माणामेव प्राङ्निन्दितानामत्रापि परित्यागवचनोपपत्तेः । तथा च सति मामेकमित्याद्युक्तं तदेकप्रपदनं प्रति दृष्टोपकाराल्लिङ्गानुसारः । ततश्च कर्मयोगज्ञानयोगभक्तियोगरूपाणां त्रयाणामपि साधारणं भगवदैकान्त्यमेव 'मामेकं शरणं व्रजेति' संगृहीतं भवति । अत एव ह्युक्तं  
+अन्यथा प्रागुक्तसमस्तस्वात्मभजनस्यापि गुरुभजनत्वकॢप्तिप्रसङ्गात्, "मद्याजी मामेवैष्यसीत्यनयोरस्वारस्याच्च" ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+If it is said, “But the nature of prapatti is heard hundreds of times in each Veda,” no; even so, the absence of injunction has not been removed.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अन्यथा प्रागुक्तसमस्तस्वात्मभजनस्यापि गुरुभजनत्वकॢप्तिप्रसङ्गात्, "मद्याजी मामेवैष्यसीत्यनयोरस्वारस्याच्च" ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+"पादमूलं गमिष्यामि यानहं पर्यचारिषमिति" न्यायेन गुरुपरिचरणतत्प्राप्त्योरिहोक्तिरविरुद्धेति चेन्न, दत्तोत्तरत्वात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+If it is said, “Beginning with ‘He who created Brahma’ and ending with ‘I take refuge,’ prapatti is understood as a means to liberation,” no; there too, precisely, there is no injunction. If it is said, “Then let an injunction be inferred from that,” no;
+</details>
+
+<details><summary>मूलम्</summary>
+
+"पादमूलं गमिष्यामि यानहं पर्यचारिषमिति" न्यायेन गुरुपरिचरणतत्प्राप्त्योरिहोक्तिरविरुद्धेति चेन्न, दत्तोत्तरत्वात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+न हि तद्वदत्र गुरुविषयत्वे प्रमाणमस्ति ।  
+न चास्वारस्यं परिहृतम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+because there is no proof that mantras have injunction as their primary purpose. By this, statements such as those in the Garbha Upanisad are also refuted.
+</details>
+
+<details><summary>मूलम्</summary>
+
+न हि तद्वदत्र गुरुविषयत्वे प्रमाणमस्ति ।  
+न चास्वारस्यं परिहृतम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+एवं प्रपत्त्यन्तर्भूतमात्मसमर्पणं प्रथमश्लोके विधीयत इत्यपि निरस्तम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+If it is said, “The sentence, ‘Therefore they do not hand back even one deserving death who has surrendered,’ is indeed concerned with injunction,” no;
+</details>
+
+<details><summary>मूलम्</summary>
+
+एवं प्रपत्त्यन्तर्भूतमात्मसमर्पणं प्रथमश्लोके विधीयत इत्यपि निरस्तम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+'मद्याजी इत्यादेः' अनपेक्षणाच्च ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+because it is concerned with teaching a special form of the patnivata rite and the like.
+</details>
+
+<details><summary>मूलम्</summary>
+
+'मद्याजी इत्यादेः' अनपेक्षणाच्च ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+ततश्चास्मदुक्तमेव श्लोकयोरैकरस्यमुचितम् ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+If it is said, “By the rule, ‘But an injunction must be accepted in the matter of holding, because it is unprecedented,’ an injunction must be accepted here too,” no; even so,
+</details>
+
+<details><summary>मूलम्</summary>
+
+ततश्चास्मदुक्तमेव श्लोकयोरैकरस्यमुचितम् ॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अस्तु तर्हि 'सर्वधर्मान्परित्यज्येति' त्यागविध्यर्थोऽयम् 'मन्मना भवेत्यादिरनुवाद' इति चेन्न, भूयःशब्दास्वारस्यादिदोषादेव ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+it is not established here that the injunction has surrender as its object.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अस्तु तर्हि 'सर्वधर्मान्परित्यज्येति' त्यागविध्यर्थोऽयम् 'मन्मना भवेत्यादिरनुवाद' इति चेन्न, भूयःशब्दास्वारस्यादिदोषादेव ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+न चैवं त्यागविध्यर्थानुवादेऽत्यादरो युक्तः, 'सर्वधर्मानित्येतावतैव चरितार्थत्वात्' ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Rather, only the prohibition of abandoning one who has surrendered is established:
+</details>
+
+<details><summary>मूलम्</summary>
+
+न चैवं त्यागविध्यर्थानुवादेऽत्यादरो युक्तः, 'सर्वधर्मानित्येतावतैव चरितार्थत्वात्' ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+न च 'मन्मना भवेत्' इत्यत्रानुवादलिङ्गं किमपि दृश्यते;
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+“One should not abandon a surrendered person.” If it is said, “From that very meaning,
+</details>
+
+<details><summary>मूलम्</summary>
+
+न च 'मन्मना भवेत्' इत्यत्रानुवादलिङ्गं किमपि दृश्यते;
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+प्रत्युत अत्यादरलब्धप्रतिष्ठोऽङ्गिस्वरूपनिष्कर्षात्मा विधिरेव प्रतीयते ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+the status of prapatti as a means to the desired end is established,” no.
+</details>
+
+<details><summary>मूलम्</summary>
+
+प्रत्युत अत्यादरलब्धप्रतिष्ठोऽङ्गिस्वरूपनिष्कर्षात्मा विधिरेव प्रतीयते ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+ततश्च तदर्थैव प्रागुक्ता प्रपत्तिरत्राप्यङ्गेषु सारनिष्कर्षार्थमुपसंहारात्मना विधीयत इति सिद्धम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Even when it is said, “One should not dishonor a guest,” there is no rule that the mere condition of being a guest is a means to the desired end.
+</details>
+
+<details><summary>मूलम्</summary>
+
+ततश्च तदर्थैव प्रागुक्ता प्रपत्तिरत्राप्यङ्गेषु सारनिष्कर्षार्थमुपसंहारात्मना विधीयत इति सिद्धम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+न च 'सर्वधर्मान्परित्यज्य' इत्यत्र प्रस्तुतकर्मज्ञानभक्तिपरित्यागविधानात् तदङ्गत्वमनुपपन्नमिति वाच्यम्;
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+So too here there is no such rule. And there is non-regularity, because when prapatti is applied to those who perform what is prohib- ited, that result is absent.
+</details>
+
+<details><summary>मूलम्</summary>
+
+न च 'सर्वधर्मान्परित्यज्य' इत्यत्र प्रस्तुतकर्मज्ञानभक्तिपरित्यागविधानात् तदङ्गत्वमनुपपन्नमिति वाच्यम्;
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+उदाहृतभाष्यातिलङ्घनेनार्थान्तरगवेषणेऽपि सर्वधर्मशब्दस्य समानाधिकरणवृत्त्या व्यधिकरणवृत्त्वा वा देवतान्तरभजनरूपधर्माणामेव प्राङ्निन्दितानामत्रापि परित्यागवचनोपपत्तेः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+If it is said, “But the Lord, being free from attachment, hatred, and the like, does not do what is prohibited,” no.
+</details>
+
+<details><summary>मूलम्</summary>
+
+उदाहृतभाष्यातिलङ्घनेनार्थान्तरगवेषणेऽपि सर्वधर्मशब्दस्य समानाधिकरणवृत्त्या व्यधिकरणवृत्त्वा वा देवतान्तरभजनरूपधर्माणामेव प्राङ्निन्दितानामत्रापि परित्यागवचनोपपत्तेः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तथा च सति मामेकमित्याद्युक्तं तदेकप्रपदनं प्रति दृष्टोपकाराल्लिङ्गानुसारः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Precisely because He is Lord, He is not a servant of injunctions and prohibitions;
+</details>
+
+<details><summary>मूलम्</summary>
+
+तथा च सति मामेकमित्याद्युक्तं तदेकप्रपदनं प्रति दृष्टोपकाराल्लिङ्गानुसारः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+ततश्च कर्मयोगज्ञानयोगभक्तियोगरूपाणां त्रयाणामपि साधारणं भगवदैकान्त्यमेव 'मामेकं शरणं व्रजेति' संगृहीतं भवति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+for all scriptures of injunction and prohibition are of the nature of His command, and it is improper that He should be subject to His own command. Or, if He is subject to scripture, farewell to His being Lord of all.
+</details>
+
+<details><summary>मूलम्</summary>
+
+ततश्च कर्मयोगज्ञानयोगभक्तियोगरूपाणां त्रयाणामपि साधारणं भगवदैकान्त्यमेव 'मामेकं शरणं व्रजेति' संगृहीतं भवति ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अत एव ह्युक्तं  
 **भगवद्यामुनाचार्यपादैः**
 </details>
 
@@ -449,12 +1515,12 @@ The injunc- tion itself is the proof that it is to be practiced,” no; because,
 
 <details><summary>GPT 5.5 Th?</summary>
 
-it is not established here that the injunction has surrender as its object. Rather, only the prohibition of abandoning one who has surrendered is established: “One should not abandon a surrendered person.” If it is said, “From that very meaning, the status of prapatti as a means to the desired end is established,” no. Even when it is said, “One should not dishonor a guest,” there is no rule that the mere condition of being a guest is a means to the desired end. So too here there is no such rule. And there is non-regularity, because when prapatti is applied to those who perform what is prohib- ited, that result is absent. If it is said, “But the Lord, being free from attachment, hatred, and the like, does not do what is prohibited,” no. Precisely because He is Lord, He is not a servant of injunctions and prohibitions; for all scriptures of injunction and prohibition are of the nature of His command, and it is improper that He should be subject to His own command. Or, if He is subject to scripture, farewell to His being Lord of all. If it is said, “ ‘One should join the self with Om’ is directly enjoined,” no.
+If it is said, “ ‘One should join the self with Om’ is directly enjoined,” no.
 </details>
 
 <details><summary>मूलम्</summary>
 
-अस्तु तर्हि 'सर्वधर्मान्परित्यज्येति' त्यागविध्यर्थोऽयम् 'मन्मना भवेत्यादिरनुवाद' इति चेन्न, भूयःशब्दास्वारस्यादिदोषादेव । न चैवं त्यागविध्यर्थानुवादेऽत्यादरो युक्तः, 'सर्वधर्मानित्येतावतैव चरितार्थत्वात्' । न च 'मन्मना भवेत्' इत्यत्रानुवादलिङ्गं किमपि दृश्यते; प्रत्युत अत्यादरलब्धप्रतिष्ठोऽङ्गिस्वरूपनिष्कर्षात्मा विधिरेव प्रतीयते । ततश्च तदर्थैव प्रागुक्ता प्रपत्तिरत्राप्यङ्गेषु सारनिष्कर्षार्थमुपसंहारात्मना विधीयत इति सिद्धम् । न च 'सर्वधर्मान्परित्यज्य' इत्यत्र प्रस्तुतकर्मज्ञानभक्तिपरित्यागविधानात् तदङ्गत्वमनुपपन्नमिति वाच्यम्; उदाहृतभाष्यातिलङ्घनेनार्थान्तरगवेषणेऽपि सर्वधर्मशब्दस्य समानाधिकरणवृत्त्या व्यधिकरणवृत्त्वा वा देवतान्तरभजनरूपधर्माणामेव प्राङ्निन्दितानामत्रापि परित्यागवचनोपपत्तेः । तथा च सति मामेकमित्याद्युक्तं तदेकप्रपदनं प्रति दृष्टोपकाराल्लिङ्गानुसारः । ततश्च कर्मयोगज्ञानयोगभक्तियोगरूपाणां त्रयाणामपि साधारणं भगवदैकान्त्यमेव 'मामेकं शरणं व्रजेति' संगृहीतं भवति । अत एव ह्युक्तं  
+अत एव ह्युक्तं  
 भगवद्यामुनाचार्यपादैः
 </details>
 

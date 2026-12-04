@@ -62,19 +62,114 @@ as protector.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सर्वलोकप्रसिद्ध्या तत्सिद्धिरिति चेत्तुल्यम् । भक्तिसाधारणानन्यतामात्रेणात्र प्रसिद्धेः पृथक्सिद्धिर्नास्तीति चेन्न; "यद्येन कामकामेनेत्यादिषु भक्तेः पृथगुपायत्वेनैव न्यासोपादानात्" । ऐक्यप्रसङ्गपरिहारादौ चैतत् स्पष्टं भविष्यति । तथाऽपि लक्षणमन्तरेण लक्ष्यव्यवहारसिद्धिर्न स्यादिति चेन्न; व्युत्पत्तिवशादेव तदुपपत्तेः, बालादिव्यवहारवत् । व्युत्पत्तिरेव लक्षणमन्तरेणात्र न स्यात्, प्रत्यक्षादिमूलस्फुटप्रतीत्यभावादिति चेन्न; यत्किञ्चिदुपलक्षणमात्रेणापि प्रतीत्युपपत्तेः, वायसादिना देवदत्तगृहादिपरिज्ञानवत् । तच्च यद्यव्याप्तम्, इदमपि तच्छब्दार्थ इत्युदाहरणान्तरमपि पृथक् व्युत्पाद्यम् । यदि पुनरतिव्याप्तम्, इदं तु न तथेति स्वरूपतः प्रतिक्षेप्यम्, वृद्धप्रयोगगम्याश्च शब्दार्थाः सर्व एव नः इति न्यायात् । अपिचाहुः
+सर्वलोकप्रसिद्ध्या तत्सिद्धिरिति चेत्तुल्यम् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-Having thus been instructed, he asked about the nature of the middle state: O Mother, what sort of state is there between means and harmful courses? Every action seems to rest on being either harmful course or means. In acceptance or rejection according to the scriptures of prohibition and injunction, the character of action as harmful course or means is clearly seen. There again she replied: See, O Lord of gods, the profound course of action as threefold; learn that distinction from the scriptures of prohibition and injunction. Some action accomplishes harm; some action accomplishes good; some action is taught for the removal of harm. The threefold grouping of actions is to be known through the eye of scripture. The first two groups, called harmful course and means, should be abandoned. The third group, removing harm, is twofold. Some of it is of the nature of expiation, destroying harm that has arisen. The wise person should not perform that part like the former groups. But action which, when performed, is not arranged for any particular end, and whose non-performance would produce harm - that action he should perform. This is that Vedic steadfastness, the middle between means and harmful course. Standing in this, one should surrender to Janardana, Lord of the world. This meaning of scripture, done once only, carries a person across. Through this steadfastness, connection with means and harmful course is abandoned.
+Having thus been instructed, he asked about the nature of the middle state:
 </details>
 
 <details><summary>मूलम्</summary>
 
-सर्वलोकप्रसिद्ध्या तत्सिद्धिरिति चेत्तुल्यम् । भक्तिसाधारणानन्यतामात्रेणात्र प्रसिद्धेः पृथक्सिद्धिर्नास्तीति चेन्न; "यद्येन कामकामेनेत्यादिषु भक्तेः पृथगुपायत्वेनैव न्यासोपादानात्" । ऐक्यप्रसङ्गपरिहारादौ चैतत् स्पष्टं भविष्यति । तथाऽपि लक्षणमन्तरेण लक्ष्यव्यवहारसिद्धिर्न स्यादिति चेन्न; व्युत्पत्तिवशादेव तदुपपत्तेः, बालादिव्यवहारवत् । व्युत्पत्तिरेव लक्षणमन्तरेणात्र न स्यात्, प्रत्यक्षादिमूलस्फुटप्रतीत्यभावादिति चेन्न; यत्किञ्चिदुपलक्षणमात्रेणापि प्रतीत्युपपत्तेः, वायसादिना देवदत्तगृहादिपरिज्ञानवत् । तच्च यद्यव्याप्तम्, इदमपि तच्छब्दार्थ इत्युदाहरणान्तरमपि पृथक् व्युत्पाद्यम् । यदि पुनरतिव्याप्तम्, इदं तु न तथेति स्वरूपतः प्रतिक्षेप्यम्, वृद्धप्रयोगगम्याश्च शब्दार्थाः सर्व एव नः इति न्यायात् । अपिचाहुः
+सर्वलोकप्रसिद्ध्या तत्सिद्धिरिति चेत्तुल्यम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+भक्तिसाधारणानन्यतामात्रेणात्र प्रसिद्धेः पृथक्सिद्धिर्नास्तीति चेन्न;
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+O Mother, what sort of state is there between means and harmful courses? Every action seems to rest on being either harmful course or means.
+</details>
+
+<details><summary>मूलम्</summary>
+
+भक्तिसाधारणानन्यतामात्रेणात्र प्रसिद्धेः पृथक्सिद्धिर्नास्तीति चेन्न;
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+"यद्येन कामकामेनेत्यादिषु भक्तेः पृथगुपायत्वेनैव न्यासोपादानात्" । ऐक्यप्रसङ्गपरिहारादौ चैतत् स्पष्टं भविष्यति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+In acceptance or rejection according to the scriptures of prohibition and injunction, the character of action as harmful course or means is clearly seen. There again she replied: See, O Lord of gods, the profound course of action as threefold; learn that distinction from the scriptures of prohibition and injunction.
+</details>
+
+<details><summary>मूलम्</summary>
+
+"यद्येन कामकामेनेत्यादिषु भक्तेः पृथगुपायत्वेनैव न्यासोपादानात्" । ऐक्यप्रसङ्गपरिहारादौ चैतत् स्पष्टं भविष्यति ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तथाऽपि लक्षणमन्तरेण लक्ष्यव्यवहारसिद्धिर्न स्यादिति चेन्न;
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Some action accomplishes harm; some action accomplishes good; some action is taught for the removal of harm.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तथाऽपि लक्षणमन्तरेण लक्ष्यव्यवहारसिद्धिर्न स्यादिति चेन्न;
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+व्युत्पत्तिवशादेव तदुपपत्तेः, बालादिव्यवहारवत् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The threefold grouping of actions is to be known through the eye of scripture.
+</details>
+
+<details><summary>मूलम्</summary>
+
+व्युत्पत्तिवशादेव तदुपपत्तेः, बालादिव्यवहारवत् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+व्युत्पत्तिरेव लक्षणमन्तरेणात्र न स्यात्, प्रत्यक्षादिमूलस्फुटप्रतीत्यभावादिति चेन्न; यत्किञ्चिदुपलक्षणमात्रेणापि प्रतीत्युपपत्तेः, वायसादिना देवदत्तगृहादिपरिज्ञानवत् । तच्च यद्यव्याप्तम्, इदमपि तच्छब्दार्थ इत्युदाहरणान्तरमपि पृथक् व्युत्पाद्यम् । यदि पुनरतिव्याप्तम्, इदं तु न तथेति स्वरूपतः प्रतिक्षेप्यम्, वृद्धप्रयोगगम्याश्च शब्दार्थाः सर्व एव नः इति न्यायात् । अपिचाहुः
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The first two groups, called harmful course and means, should be abandoned. The third group, removing harm, is twofold. Some of it is of the nature of expiation, destroying harm that has arisen. The wise person should not perform that part like the former groups. But action which, when performed, is not arranged for any particular end, and whose non-performance would produce harm - that action he should perform. This is that Vedic steadfastness, the middle between means and harmful course. Standing in this, one should surrender to Janardana, Lord of the world. This meaning of scripture, done once only, carries a person across. Through this steadfastness, connection with means and harmful course is abandoned.
+</details>
+
+<details><summary>मूलम्</summary>
+
+व्युत्पत्तिरेव लक्षणमन्तरेणात्र न स्यात्, प्रत्यक्षादिमूलस्फुटप्रतीत्यभावादिति चेन्न; यत्किञ्चिदुपलक्षणमात्रेणापि प्रतीत्युपपत्तेः, वायसादिना देवदत्तगृहादिपरिज्ञानवत् । तच्च यद्यव्याप्तम्, इदमपि तच्छब्दार्थ इत्युदाहरणान्तरमपि पृथक् व्युत्पाद्यम् । यदि पुनरतिव्याप्तम्, इदं तु न तथेति स्वरूपतः प्रतिक्षेप्यम्, वृद्धप्रयोगगम्याश्च शब्दार्थाः सर्व एव नः इति न्यायात् । अपिचाहुः
 </details>
 
 </details>
@@ -393,7 +488,66 @@ Thus: The activity of a discerning person, whose nature is humility of itself, d
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यत्तु 'आनुकूल्यस्य संकल्पः' इत्यादौ विकल्पितम्, तत्र विभागपरत्वं लक्षणपरत्वं च नाभ्युपगच्छामः । प्रकारप्रतिपादनपरत्वेऽङ्गतायां यदुक्तं नैरपेक्ष्यवादविरोध इति, तत् प्रागेव परिहृतप्रायम् । कर्मान्तराङ्गकत्वमात्रं हि प्रतिक्षिप्यते, न पुनः स्वाङ्गैरपि निराकाङ्क्षत्वमिष्यते । यत्तु प्रातिकूल्यवर्जनादिना भक्तेरपि दुष्करतमत्वमिति, किं तावता ब्रूयाम् (श्रूयमाणः) उपायः परित्यक्तुं शक्यः? तथा सति अतिप्रसङ्गात् । तर्हृशक्ताधिकारत्वमस्य न स्यादिति चेन्न;अन्यत्राशक्तस्यात्राधिकारात् । न पुनरस्मिन्नेवाशक्तस्याधिकार उच्यते । न ह्यनुकल्पेष्वाग्नेयादिस्रानेष्वप्यशक्तस्य तद्विधिः ।  
+यत्तु 'आनुकूल्यस्य संकल्पः' इत्यादौ विकल्पितम्, तत्र विभागपरत्वं लक्षणपरत्वं च नाभ्युपगच्छामः । प्रकारप्रतिपादनपरत्वेऽङ्गतायां यदुक्तं नैरपेक्ष्यवादविरोध इति, तत् प्रागेव परिहृतप्रायम् । कर्मान्तराङ्गकत्वमात्रं हि प्रतिक्षिप्यते, न पुनः स्वाङ्गैरपि निराकाङ्क्षत्वमिष्यते । यत्तु प्रातिकूल्यवर्जनादिना भक्तेरपि दुष्करतमत्वमिति, किं तावता ब्रूयाम् (श्रूयमाणः) उपायः परित्यक्तुं शक्यः? तथा सति अतिप्रसङ्गात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Where superiority exists by time and by qualities, the word “greater” applies to that in its primary sense. Therefore the other class of conscious beings is remembered by the wise as inferior. The relation of these two, the greater and the lesser, is called the relation of principal and subordinate. All others are lesser; the one Supreme is held to be greater.
+</details>
+
+<details><summary>मूलम्</summary>
+
+यत्तु 'आनुकूल्यस्य संकल्पः' इत्यादौ विकल्पितम्, तत्र विभागपरत्वं लक्षणपरत्वं च नाभ्युपगच्छामः । प्रकारप्रतिपादनपरत्वेऽङ्गतायां यदुक्तं नैरपेक्ष्यवादविरोध इति, तत् प्रागेव परिहृतप्रायम् । कर्मान्तराङ्गकत्वमात्रं हि प्रतिक्षिप्यते, न पुनः स्वाङ्गैरपि निराकाङ्क्षत्वमिष्यते । यत्तु प्रातिकूल्यवर्जनादिना भक्तेरपि दुष्करतमत्वमिति, किं तावता ब्रूयाम् (श्रूयमाणः) उपायः परित्यक्तुं शक्यः? तथा सति अतिप्रसङ्गात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तर्हृशक्ताधिकारत्वमस्य न स्यादिति चेन्न;
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Their connection with Him is through the relation of one who bows and one to whom bowing is due.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तर्हृशक्ताधिकारत्वमस्य न स्यादिति चेन्न;
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अन्यत्राशक्तस्यात्राधिकारात् ।  
+न पुनरस्मिन्नेवाशक्तस्याधिकार उच्यते ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The one to whom bowing is due is the Supreme, the principal; the others are called subordinates, those who bow.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अन्यत्राशक्तस्यात्राधिकारात् ।  
+न पुनरस्मिन्नेवाशक्तस्याधिकार उच्यते ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+न ह्यनुकल्पेष्वाग्नेयादिस्रानेष्वप्यशक्तस्य तद्विधिः ।  
 "अवगाहनाद्यशक्तस्त्वाग्नेयादि समाचरेद्" इति हि स्मरन्ति ॥
 </details>
 
@@ -401,12 +555,12 @@ Thus: The activity of a discerning person, whose nature is humility of itself, d
 
 <details><summary>GPT 5.5 Th?</summary>
 
-Where superiority exists by time and by qualities, the word “greater” applies to that in its primary sense. Therefore the other class of conscious beings is remembered by the wise as inferior. The relation of these two, the greater and the lesser, is called the relation of principal and subordinate. All others are lesser; the one Supreme is held to be greater. Their connection with Him is through the relation of one who bows and one to whom bowing is due. The one to whom bowing is due is the Supreme, the principal; the others are called subordinates, those who bow. This relation of bowing and being bowed to is not preceded by any purpose. This is the very nature of low and high: the relation of one who bows and one to whom bowing is due.
+This relation of bowing and being bowed to is not preceded by any purpose. This is the very nature of low and high: the relation of one who bows and one to whom bowing is due.
 </details>
 
 <details><summary>मूलम्</summary>
 
-यत्तु 'आनुकूल्यस्य संकल्पः' इत्यादौ विकल्पितम्, तत्र विभागपरत्वं लक्षणपरत्वं च नाभ्युपगच्छामः । प्रकारप्रतिपादनपरत्वेऽङ्गतायां यदुक्तं नैरपेक्ष्यवादविरोध इति, तत् प्रागेव परिहृतप्रायम् । कर्मान्तराङ्गकत्वमात्रं हि प्रतिक्षिप्यते, न पुनः स्वाङ्गैरपि निराकाङ्क्षत्वमिष्यते । यत्तु प्रातिकूल्यवर्जनादिना भक्तेरपि दुष्करतमत्वमिति, किं तावता ब्रूयाम् (श्रूयमाणः) उपायः परित्यक्तुं शक्यः? तथा सति अतिप्रसङ्गात् । तर्हृशक्ताधिकारत्वमस्य न स्यादिति चेन्न;अन्यत्राशक्तस्यात्राधिकारात् । न पुनरस्मिन्नेवाशक्तस्याधिकार उच्यते । न ह्यनुकल्पेष्वाग्नेयादिस्रानेष्वप्यशक्तस्य तद्विधिः ।  
+न ह्यनुकल्पेष्वाग्नेयादिस्रानेष्वप्यशक्तस्य तद्विधिः ।  
 "अवगाहनाद्यशक्तस्त्वाग्नेयादि समाचरेद्" इति हि स्मरन्ति ॥
 </details>
 
@@ -414,23 +568,120 @@ Where superiority exists by time and by qualities, the word “greater” applie
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यत्तु षडतिरिक्ताङ्ग्यसिद्धिरिति; तत्तथैव, षट्स्वन्यतमस्य निक्षेपस्य आङ्गित्वव्यपदेशात्, अङ्ग्यन्तरानुपलम्भाच्च । प्रार्थनायां शरणागतित्ववादस्तु प्रधानाङ्गभूतायास्तस्याश्शरणागत्यन्तर्भावमात्रादप्युपपद्यते । न हि तत्राङ्गित्वादिविभागोक्तिरस्ति । 'न्यासः पञ्चाङ्गसंयुत' इत्यत्र तु विभागः स्फुटतया नान्यथाकार्यः । **सात्यकितन्त्रे** च 
-> कथं त्वां शरणं गच्छेत्कीदृशी शरणागतिरिति ब्रह्मणा पृष्टो भगवान् सकृज्जप्तव्यमन्त्रविशेषोपदेशपूर्वकं निक्षेपस्य प्राधान्यमदर्शयत्-  
-अनेनैव तु मन्त्रेण स्वात्मानं मयि निक्षिपेदिति । अतो न न्यासे अङ्गित्वव्यपदेश औपचारिक इति वक्तुं शक्यम् ।
+यत्तु षडतिरिक्ताङ्ग्यसिद्धिरिति;
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-By that condition, free from limiting adjuncts, the conscious being bows to that greater one; that is called bowing. “Bhagavan is eternally my superior; I am always inferior.” This disposition is called namah, for it is the cause of namah. Or else, it makes even God bend; it surely brings Him into a gracious inclination. For the higher one inclines when he sees lowliness in the lower one. Therefore namah is also taught as that which itself makes Him bend. Saying “namah” with speech, and doing that with mind and body - that is declared to be complete namah; anything other than that is called deficient. This is completeness of the instruments.
+By that condition, free from limiting adjuncts, the conscious being bows to that greater one;
 </details>
 
 <details><summary>मूलम्</summary>
 
-यत्तु षडतिरिक्ताङ्ग्यसिद्धिरिति; तत्तथैव, षट्स्वन्यतमस्य निक्षेपस्य आङ्गित्वव्यपदेशात्, अङ्ग्यन्तरानुपलम्भाच्च । प्रार्थनायां शरणागतित्ववादस्तु प्रधानाङ्गभूतायास्तस्याश्शरणागत्यन्तर्भावमात्रादप्युपपद्यते । न हि तत्राङ्गित्वादिविभागोक्तिरस्ति । 'न्यासः पञ्चाङ्गसंयुत' इत्यत्र तु विभागः स्फुटतया नान्यथाकार्यः । सात्यकितन्त्रे च 
+यत्तु षडतिरिक्ताङ्ग्यसिद्धिरिति;
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तत्तथैव, षट्स्वन्यतमस्य निक्षेपस्य आङ्गित्वव्यपदेशात्, अङ्ग्यन्तरानुपलम्भाच्च ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+that is called bowing. “Bhagavan is eternally my superior; I am always inferior.” This disposition is called namah, for it is the cause of namah.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तत्तथैव, षट्स्वन्यतमस्य निक्षेपस्य आङ्गित्वव्यपदेशात्, अङ्ग्यन्तरानुपलम्भाच्च ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+प्रार्थनायां शरणागतित्ववादस्तु प्रधानाङ्गभूतायास्तस्याश्शरणागत्यन्तर्भावमात्रादप्युपपद्यते ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Or else, it makes even God bend; it surely brings Him into a gracious inclination.
+</details>
+
+<details><summary>मूलम्</summary>
+
+प्रार्थनायां शरणागतित्ववादस्तु प्रधानाङ्गभूतायास्तस्याश्शरणागत्यन्तर्भावमात्रादप्युपपद्यते ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+न हि तत्राङ्गित्वादिविभागोक्तिरस्ति ।  
+'न्यासः पञ्चाङ्गसंयुत' इत्यत्र तु विभागः स्फुटतया नान्यथाकार्यः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+For the higher one inclines when he sees lowliness in the lower one. Therefore namah is also taught as that which itself makes Him bend.
+</details>
+
+<details><summary>मूलम्</summary>
+
+न हि तत्राङ्गित्वादिविभागोक्तिरस्ति ।  
+'न्यासः पञ्चाङ्गसंयुत' इत्यत्र तु विभागः स्फुटतया नान्यथाकार्यः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+**सात्यकितन्त्रे** च 
 > कथं त्वां शरणं गच्छेत्कीदृशी शरणागतिरिति ब्रह्मणा पृष्टो भगवान् सकृज्जप्तव्यमन्त्रविशेषोपदेशपूर्वकं निक्षेपस्य प्राधान्यमदर्शयत्-  
-अनेनैव तु मन्त्रेण स्वात्मानं मयि निक्षिपेदिति । अतो न न्यासे अङ्गित्वव्यपदेश औपचारिक इति वक्तुं शक्यम् ।
+अनेनैव तु मन्त्रेण स्वात्मानं मयि निक्षिपेदिति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Saying “namah” with speech, and doing that with mind and body - that is declared to be complete namah;
+</details>
+
+<details><summary>मूलम्</summary>
+
+सात्यकितन्त्रे च 
+> कथं त्वां शरणं गच्छेत्कीदृशी शरणागतिरिति ब्रह्मणा पृष्टो भगवान् सकृज्जप्तव्यमन्त्रविशेषोपदेशपूर्वकं निक्षेपस्य प्राधान्यमदर्शयत्-  
+अनेनैव तु मन्त्रेण स्वात्मानं मयि निक्षिपेदिति ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अतो न न्यासे अङ्गित्वव्यपदेश औपचारिक इति वक्तुं शक्यम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+anything other than that is called deficient. This is completeness of the instruments.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अतो न न्यासे अङ्गित्वव्यपदेश औपचारिक इति वक्तुं शक्यम् ।
 </details>
 
 </details>

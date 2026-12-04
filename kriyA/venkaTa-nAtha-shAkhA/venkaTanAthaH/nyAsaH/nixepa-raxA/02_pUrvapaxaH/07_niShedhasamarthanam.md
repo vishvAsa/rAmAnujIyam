@@ -6,19 +6,194 @@ title = "07 निषेधसमर्थनम्"
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-निषेधतश्च । तथा हि " तमेवं विद्वानमृत इह भवति, नान्यः पन्था अयनाय विद्यते" इति भक्तिव्यतिरिस्मोक्षोपायप्रतिषेधो हि दृश्यते । भक्तिप्रपत्तिव्यतिरिक्त इति तु स्यात्, वेदनशब्दस्योभयविषयत्वाविरोधादिति चेन्न; एवं विद्वानिति प्रकृताखिलाकारविशिष्टब्रह्मगोचरवेदनस्य प्रतीतेः, प्रपत्तेश्च स्वापेक्षितज्ञानशक्तिकरुणादिगुणविशिष्टमात्रगोचरत्वस्वीकारात् । साऽपि तत्रत्यसमस्ताकारविशिष्टगोचरा अस्तु; तथा च **गद्ये** स्वरूपरूपगुणविभवचेष्टितादिसमस्ताकारविशिष्टमनुसंधाय प्रापद्यत भगवान् भाष्यकार इति चेन्न; अन्योन्याश्रयणात्, तस्यास्तथाविधाकारविशिष्टगोचरत्वसिद्धौ वेदनशब्दस्य उभयविषयत्वसिद्धिः, तत्सिद्धौ च तस्यास्तत्सिद्धिरिति । तर्हि विद्यान्तरेष्वपि का वार्ता? विधिरेव । हन्त तर्हि विधिनिषेधाभ्यां व्याघात इति चेन्न; विधिबलादेव हिंसानिषेधवद्विहितव्यतिरिक्तविषयत्वान्निषेधस्य । अत्रापि तथाऽस्त्विति चेन्न, विधेरेव निरस्तत्वात् । किं च,
+निषेधतश्च ।
+
+तथा हि " तमेवं विद्वानमृत इह भवति, नान्यः पन्था अयनाय विद्यते" इति भक्तिव्यतिरिस्मोक्षोपायप्रतिषेधो हि दृश्यते ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-If it is said, “What is not abandoned is that nyasa, different from upasana, gives the fruit,” no; its difference from upasana still has only wishful thinking as proof. We do not join battle there. Let it be so. If it is said, “From the very statement of the Lord, the refuge of all the worlds - ‘To one who has surrendered once only, and who asks, saying I am Yours, I grant fearlessness from all beings; this is My vow’ - the injunction of prapatti is established,” no; there too no injunction is perceived.
+If it is said, “What is not abandoned is that nyasa, different from upasana, gives the fruit,” no;
 </details>
 
 <details><summary>मूलम्</summary>
 
-निषेधतश्च । तथा हि " तमेवं विद्वानमृत इह भवति, नान्यः पन्था अयनाय विद्यते" इति भक्तिव्यतिरिस्मोक्षोपायप्रतिषेधो हि दृश्यते । भक्तिप्रपत्तिव्यतिरिक्त इति तु स्यात्, वेदनशब्दस्योभयविषयत्वाविरोधादिति चेन्न; एवं विद्वानिति प्रकृताखिलाकारविशिष्टब्रह्मगोचरवेदनस्य प्रतीतेः, प्रपत्तेश्च स्वापेक्षितज्ञानशक्तिकरुणादिगुणविशिष्टमात्रगोचरत्वस्वीकारात् । साऽपि तत्रत्यसमस्ताकारविशिष्टगोचरा अस्तु; तथा च गद्ये स्वरूपरूपगुणविभवचेष्टितादिसमस्ताकारविशिष्टमनुसंधाय प्रापद्यत भगवान् भाष्यकार इति चेन्न; अन्योन्याश्रयणात्, तस्यास्तथाविधाकारविशिष्टगोचरत्वसिद्धौ वेदनशब्दस्य उभयविषयत्वसिद्धिः, तत्सिद्धौ च तस्यास्तत्सिद्धिरिति । तर्हि विद्यान्तरेष्वपि का वार्ता? विधिरेव । हन्त तर्हि विधिनिषेधाभ्यां व्याघात इति चेन्न; विधिबलादेव हिंसानिषेधवद्विहितव्यतिरिक्तविषयत्वान्निषेधस्य । अत्रापि तथाऽस्त्विति चेन्न, विधेरेव निरस्तत्वात् । किं च,
+निषेधतश्च ।
+
+तथा हि " तमेवं विद्वानमृत इह भवति, नान्यः पन्था अयनाय विद्यते" इति भक्तिव्यतिरिस्मोक्षोपायप्रतिषेधो हि दृश्यते ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+भक्तिप्रपत्तिव्यतिरिक्त इति तु स्यात्, वेदनशब्दस्योभयविषयत्वाविरोधादिति चेन्न;
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+its difference from upasana still has only wishful thinking as proof.
+</details>
+
+<details><summary>मूलम्</summary>
+
+भक्तिप्रपत्तिव्यतिरिक्त इति तु स्यात्, वेदनशब्दस्योभयविषयत्वाविरोधादिति चेन्न;
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+एवं विद्वानिति प्रकृताखिलाकारविशिष्टब्रह्मगोचरवेदनस्य प्रतीतेः, प्रपत्तेश्च स्वापेक्षितज्ञानशक्तिकरुणादिगुणविशिष्टमात्रगोचरत्वस्वीकारात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+We do not join battle there.
+</details>
+
+<details><summary>मूलम्</summary>
+
+एवं विद्वानिति प्रकृताखिलाकारविशिष्टब्रह्मगोचरवेदनस्य प्रतीतेः, प्रपत्तेश्च स्वापेक्षितज्ञानशक्तिकरुणादिगुणविशिष्टमात्रगोचरत्वस्वीकारात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+साऽपि तत्रत्यसमस्ताकारविशिष्टगोचरा अस्तु;
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Let it be so.
+</details>
+
+<details><summary>मूलम्</summary>
+
+साऽपि तत्रत्यसमस्ताकारविशिष्टगोचरा अस्तु;
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तथा च **गद्ये** स्वरूपरूपगुणविभवचेष्टितादिसमस्ताकारविशिष्टमनुसंधाय प्रापद्यत भगवान् भाष्यकार इति चेन्न;
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+If it is said, “From the very statement of the Lord,
+</details>
+
+<details><summary>मूलम्</summary>
+
+तथा च गद्ये स्वरूपरूपगुणविभवचेष्टितादिसमस्ताकारविशिष्टमनुसंधाय प्रापद्यत भगवान् भाष्यकार इति चेन्न;
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अन्योन्याश्रयणात्, तस्यास्तथाविधाकारविशिष्टगोचरत्वसिद्धौ वेदनशब्दस्य उभयविषयत्वसिद्धिः, तत्सिद्धौ च तस्यास्तत्सिद्धिरिति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+the refuge of all the worlds -
+</details>
+
+<details><summary>मूलम्</summary>
+
+अन्योन्याश्रयणात्, तस्यास्तथाविधाकारविशिष्टगोचरत्वसिद्धौ वेदनशब्दस्य उभयविषयत्वसिद्धिः, तत्सिद्धौ च तस्यास्तत्सिद्धिरिति ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तर्हि विद्यान्तरेष्वपि का वार्ता? विधिरेव ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+‘To one who has surrendered once only, and who asks,
+</details>
+
+<details><summary>मूलम्</summary>
+
+तर्हि विद्यान्तरेष्वपि का वार्ता? विधिरेव ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+हन्त तर्हि विधिनिषेधाभ्यां व्याघात इति चेन्न;
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+saying I am Yours, I grant fearlessness from all beings;
+</details>
+
+<details><summary>मूलम्</summary>
+
+हन्त तर्हि विधिनिषेधाभ्यां व्याघात इति चेन्न;
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+विधिबलादेव हिंसानिषेधवद्विहितव्यतिरिक्तविषयत्वान्निषेधस्य ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+this is My vow’ - the injunction of prapatti is established,” no;
+</details>
+
+<details><summary>मूलम्</summary>
+
+विधिबलादेव हिंसानिषेधवद्विहितव्यतिरिक्तविषयत्वान्निषेधस्य ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अत्रापि तथाऽस्त्विति चेन्न, विधेरेव निरस्तत्वात् । किं च,
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+there too no injunction is perceived.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अत्रापि तथाऽस्त्विति चेन्न, विधेरेव निरस्तत्वात् । किं च,
 </details>
 
 </details>
@@ -120,37 +295,189 @@ If it is said that the qualities shown in the incarnation are real in Him as Lor
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-> योगस्वरूपं खाण्डिक्य श्रूयतां गदतो मम । तत्र स्थितो न च्यवते प्राप्य ब्रह्मलयं मुनिः ॥    
- मन एव मनुष्याणां कारणं बन्धमोक्षयोः । बन्धाय विषयासङ्गि मुक्त्यै निर्विषयं मनः ॥  
- विषयेभ्यः समाहृत्य विज्ञानं मानसं मुने । चिन्तयेन्मुक्तये तेन ब्रह्मभूतं परेश्वरम् ॥  
- आत्मभावं नयत्येनं तद्ब्रह्म ध्यायिनं मुने । विकार्यमात्मनः शक्त्या लोहमाकर्षको यथा ॥
-[[१५]]
- आत्मप्रयत्नसापेक्षा विशिष्टा या मनोगतिः । तस्या ब्रह्मणि संयोगो योग इत्यभिधीयते ॥  
-एवमत्क्यवैशिष्ट्ययुक्तधर्मोपलक्षणः । यस्य योगः स वै योगी मुमुक्षुरभिधीयते ॥    
-योगयुक्प्रथमं योगी युञ्जमानोऽभिधीयते । विनिष्पन्नसमाधिस्तु परब्रह्मोपलब्धिमान् ॥    
-यद्यन्तरायदोषेण दूष्यते चास्य मानसम् । जन्मान्तरैरभ्यसतो मुक्तिः पूर्वस्य जायते ॥    
-विनिष्पन्नसमाधिस्तु मुक्तिं तत्रैव जन्मनि । प्राप्नोति योगाग्निदग्धपूर्वकर्मचयोऽचिरात् ॥ इति ।
+> योगस्वरूपं खाण्डिक्य श्रूयतां गदतो मम ।  
+तत्र स्थितो न च्यवते प्राप्य ब्रह्मलयं मुनिः ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-The impossibilities of taking it as injunction, restatement, option, and so on, have been stated before. According to the opening of the chapter, which discriminates the nature of tyaga as sattvika, rajasa, and tamasa, this sentence is concerned with enjoining a special state of mind that is an auxiliary to karma-yoga and the rest. But according to the natural force of “I shall release you from all sins,” it is concerned with enjoining a special expiation as an alternative to the expiations taught individually, for those who are incapable of them. Those who know the Bhasya know these two constructions. The Bhasya explains: while performing, according to eligibility, all dharmas in the form of karma- yoga, jnana-yoga, and bhakti-yoga, which are means to the highest good, with excessive love as worship of Me, abandon, in the manner stated, the fruit, the action, agency, and so forth; and contemplate Me alone as the agent, the one to be worshipped, the goal to be attained, and the means. This alone is the scriptural abandonment of dharmas.
+The impossibilities of taking it as injunction, restatement, option, and so on, have been stated before.
 </details>
 
 <details><summary>मूलम्</summary>
 
-> योगस्वरूपं खाण्डिक्य श्रूयतां गदतो मम । तत्र स्थितो न च्यवते प्राप्य ब्रह्मलयं मुनिः ॥    
- मन एव मनुष्याणां कारणं बन्धमोक्षयोः । बन्धाय विषयासङ्गि मुक्त्यै निर्विषयं मनः ॥  
- विषयेभ्यः समाहृत्य विज्ञानं मानसं मुने । चिन्तयेन्मुक्तये तेन ब्रह्मभूतं परेश्वरम् ॥  
- आत्मभावं नयत्येनं तद्ब्रह्म ध्यायिनं मुने । विकार्यमात्मनः शक्त्या लोहमाकर्षको यथा ॥
-[[१५]]
- आत्मप्रयत्नसापेक्षा विशिष्टा या मनोगतिः । तस्या ब्रह्मणि संयोगो योग इत्यभिधीयते ॥  
-एवमत्क्यवैशिष्ट्ययुक्तधर्मोपलक्षणः । यस्य योगः स वै योगी मुमुक्षुरभिधीयते ॥    
-योगयुक्प्रथमं योगी युञ्जमानोऽभिधीयते । विनिष्पन्नसमाधिस्तु परब्रह्मोपलब्धिमान् ॥    
-यद्यन्तरायदोषेण दूष्यते चास्य मानसम् । जन्मान्तरैरभ्यसतो मुक्तिः पूर्वस्य जायते ॥    
-विनिष्पन्नसमाधिस्तु मुक्तिं तत्रैव जन्मनि । प्राप्नोति योगाग्निदग्धपूर्वकर्मचयोऽचिरात् ॥ इति ।
+> योगस्वरूपं खाण्डिक्य श्रूयतां गदतो मम ।  
+तत्र स्थितो न च्यवते प्राप्य ब्रह्मलयं मुनिः ॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+मन एव मनुष्याणां कारणं बन्धमोक्षयोः ।  
+बन्धाय विषयासङ्गि मुक्त्यै निर्विषयं मनः ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+According to the opening of the chapter, which discriminates the nature of tyaga as sattvika, rajasa, and tamasa,
+</details>
+
+<details><summary>मूलम्</summary>
+
+मन एव मनुष्याणां कारणं बन्धमोक्षयोः ।  
+बन्धाय विषयासङ्गि मुक्त्यै निर्विषयं मनः ॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+विषयेभ्यः समाहृत्य विज्ञानं मानसं मुने ।  
+चिन्तयेन्मुक्तये तेन ब्रह्मभूतं परेश्वरम् ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+this sentence is concerned with enjoining a special state of mind that is an auxiliary to karma-yoga and the rest.
+</details>
+
+<details><summary>मूलम्</summary>
+
+विषयेभ्यः समाहृत्य विज्ञानं मानसं मुने ।  
+चिन्तयेन्मुक्तये तेन ब्रह्मभूतं परेश्वरम् ॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+आत्मभावं नयत्येनं तद्ब्रह्म ध्यायिनं मुने ।  
+विकार्यमात्मनः शक्त्या लोहमाकर्षको यथा ॥ [[१५]]
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+But according to the natural force of “I shall release you from all sins,” it is concerned with enjoining a special expiation
+</details>
+
+<details><summary>मूलम्</summary>
+
+आत्मभावं नयत्येनं तद्ब्रह्म ध्यायिनं मुने ।  
+विकार्यमात्मनः शक्त्या लोहमाकर्षको यथा ॥ [[१५]]
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+आत्मप्रयत्नसापेक्षा विशिष्टा या मनोगतिः ।  
+तस्या ब्रह्मणि संयोगो योग इत्यभिधीयते ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+as an alternative to the expiations taught individually, for those who are incapable of them. Those who know the Bhasya know these two constructions.
+</details>
+
+<details><summary>मूलम्</summary>
+
+आत्मप्रयत्नसापेक्षा विशिष्टा या मनोगतिः ।  
+तस्या ब्रह्मणि संयोगो योग इत्यभिधीयते ॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+एवमत्क्यवैशिष्ट्ययुक्तधर्मोपलक्षणः ।  
+यस्य योगः स वै योगी मुमुक्षुरभिधीयते ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The Bhasya explains: while performing, according to eligibility, all dharmas in the form of karma- yoga, jnana-yoga, and bhakti-yoga,
+</details>
+
+<details><summary>मूलम्</summary>
+
+एवमत्क्यवैशिष्ट्ययुक्तधर्मोपलक्षणः ।  
+यस्य योगः स वै योगी मुमुक्षुरभिधीयते ॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+योगयुक्प्रथमं योगी युञ्जमानोऽभिधीयते ।  
+विनिष्पन्नसमाधिस्तु परब्रह्मोपलब्धिमान् ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+which are means to the highest good, with excessive love as worship of Me, abandon, in the manner stated, the fruit, the action, agency, and so forth;
+</details>
+
+<details><summary>मूलम्</summary>
+
+योगयुक्प्रथमं योगी युञ्जमानोऽभिधीयते ।  
+विनिष्पन्नसमाधिस्तु परब्रह्मोपलब्धिमान् ॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यद्यन्तरायदोषेण दूष्यते चास्य मानसम् ।  
+जन्मान्तरैरभ्यसतो मुक्तिः पूर्वस्य जायते ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+and contemplate Me alone as the agent, the one to be worshipped, the goal to be attained, and the means.
+</details>
+
+<details><summary>मूलम्</summary>
+
+यद्यन्तरायदोषेण दूष्यते चास्य मानसम् ।  
+जन्मान्तरैरभ्यसतो मुक्तिः पूर्वस्य जायते ॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+विनिष्पन्नसमाधिस्तु मुक्तिं तत्रैव जन्मनि ।  
+प्राप्नोति योगाग्निदग्धपूर्वकर्मचयोऽचिरात् ॥ इति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+This alone is the scriptural abandonment of dharmas.
+</details>
+
+<details><summary>मूलम्</summary>
+
+विनिष्पन्नसमाधिस्तु मुक्तिं तत्रैव जन्मनि ।  
+प्राप्नोति योगाग्निदग्धपूर्वकर्मचयोऽचिरात् ॥ इति ।
 </details>
 
 </details>

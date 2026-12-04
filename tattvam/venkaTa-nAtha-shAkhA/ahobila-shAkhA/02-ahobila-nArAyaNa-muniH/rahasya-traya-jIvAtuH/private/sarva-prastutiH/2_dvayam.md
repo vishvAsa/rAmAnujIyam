@@ -280,19 +280,164 @@ For it has first been declared: “The convention of those who know dharma is au
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-इति तस्यैव हि प्रथमतः प्रामाण्यम् उक्तम्। साधुवृत्या सम्यग्वृत्या समेतम्। यस्याचरणं ख्याति-लाभ-पूजार्थम् एव स दम्भः। गुणेषु दोषाविष्करणम् असूया। आदिशब्देनाहङ्कारादि। जितविषयगणं स्ववशिकृतेन्द्रियवर्गम्। अनेन विषयलोलुपानधिकारः स्फोर्यते। दीर्घबन्धुं यावदात्मानुबन्धि बन्धुभूतम्। अनेन ख्याति-सहवासार्थशिष्यपरिगृहीतारो व्यावृत्ताः। दयाळुं निर्हेतुकदयापरिपूर्णम्। स्खालित्ये प्रमादाच् छिष्यस्य विषय-प्रावण्ये शासितारं, एवं मा कार्षीर् एवं कुर्व् इति नियन्तारम्। स्व-पर-हितपरं स्वस्य परेषां शिष्यादीनां वा अन्येषां वा हिते निरतम्। एवं विधम् आचार्यं वर्धिष्णुरीप्सेत्, अधिगच्छेत्। सत् प्रयोगेन नियम-विधिर् द्योत्यते।
+इति तस्यैव हि प्रथमतः प्रामाण्यम् उक्तम्।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 6 Sol.</summary>
 
-“Endowed with virtuous conduct” means possessed of proper conduct. One whose conduct is undertaken merely for fame, gain, and worship is guilty of hypocrisy ( _dambha_ ). The disclosure of faults in virtues is envy ( _asūyā_ ). The word “and the like” includes egotism and similar defects. “Master of the troop of the senses” means one who has brought the class of senses under his control; this makes clear that one who is greedy for sense-objects is unqualified. “A lasting kinsman” means one who remains a true relative and friend for as long as the self continues; by this are excluded those who accept disciples for fame or merely for companionship. “Compassionate” means filled with causeless compassion. “One who corrects a disciple when he slips” means one who restrains him when through negligence he inclines toward sense-objects, saying, “Do not act in this way; act in this way.” “Devoted to his own good and that of others” means intent upon the welfare of himself and of others, whether disciples or other persons. Such an Ācārya one who wishes to prosper should desire and approach. The use of the expression “true” indicates that this is a restrictive injunction. There are also statements such as these: “One wishing to perform prapatti should resort to a foremost twice-born Guru who is wise, devoted to the mantra, intent on the disciple’s welfare, pure, tranquil, self-controlled, and disciplined in conduct” (Nārada-pañcarātra, Bhāradvāja Saṃhitā 1.38). “He who, by means of the mantra, causes the disciple to perform the placing of the self in the Universal Self, together with an everlasting mode of conduct, is regarded as the supreme Ācārya” (Nārada-pañcarātra,
+“Endowed with virtuous conduct” means possessed of proper conduct.
 </details>
 
 <details><summary>मूलम्</summary>
 
-इति तस्यैव हि प्रथमतः प्रामाण्यम् उक्तम्। साधुवृत्या सम्यग्वृत्या समेतम्। यस्याचरणं ख्याति-लाभ-पूजार्थम् एव स दम्भः। गुणेषु दोषाविष्करणम् असूया। आदिशब्देनाहङ्कारादि। जितविषयगणं स्ववशिकृतेन्द्रियवर्गम्। अनेन विषयलोलुपानधिकारः स्फोर्यते। दीर्घबन्धुं यावदात्मानुबन्धि बन्धुभूतम्। अनेन ख्याति-सहवासार्थशिष्यपरिगृहीतारो व्यावृत्ताः। दयाळुं निर्हेतुकदयापरिपूर्णम्। स्खालित्ये प्रमादाच् छिष्यस्य विषय-प्रावण्ये शासितारं, एवं मा कार्षीर् एवं कुर्व् इति नियन्तारम्। स्व-पर-हितपरं स्वस्य परेषां शिष्यादीनां वा अन्येषां वा हिते निरतम्। एवं विधम् आचार्यं वर्धिष्णुरीप्सेत्, अधिगच्छेत्। सत् प्रयोगेन नियम-विधिर् द्योत्यते।
+इति तस्यैव हि प्रथमतः प्रामाण्यम् उक्तम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+साधुवृत्या सम्यग्वृत्या समेतम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+One whose conduct is undertaken merely for fame, gain, and worship is guilty of hypocrisy ( _dambha_ ).
+</details>
+
+<details><summary>मूलम्</summary>
+
+साधुवृत्या सम्यग्वृत्या समेतम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यस्याचरणं ख्याति-लाभ-पूजार्थम् एव स दम्भः।  
+गुणेषु दोषाविष्करणम् असूया।  
+आदिशब्देनाहङ्कारादि।  
+जितविषयगणं स्ववशिकृतेन्द्रियवर्गम्।  
+अनेन विषयलोलुपानधिकारः स्फोर्यते।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+The disclosure of faults in virtues is envy ( _asūyā_ ). The word “and the like” includes egotism and similar defects. “Master of the troop of the senses” means one who has brought the class of senses under his control;
+</details>
+
+<details><summary>मूलम्</summary>
+
+यस्याचरणं ख्याति-लाभ-पूजार्थम् एव स दम्भः।  
+गुणेषु दोषाविष्करणम् असूया।  
+आदिशब्देनाहङ्कारादि।  
+जितविषयगणं स्ववशिकृतेन्द्रियवर्गम्।  
+अनेन विषयलोलुपानधिकारः स्फोर्यते।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+दीर्घबन्धुं यावदात्मानुबन्धि बन्धुभूतम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+this makes clear that one who is greedy for sense-objects is unqualified.
+</details>
+
+<details><summary>मूलम्</summary>
+
+दीर्घबन्धुं यावदात्मानुबन्धि बन्धुभूतम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अनेन ख्याति-सहवासार्थशिष्यपरिगृहीतारो व्यावृत्ताः।  
+दयाळुं निर्हेतुकदयापरिपूर्णम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+“A lasting kinsman” means one who remains a true relative and friend for as long as the self continues; by this are excluded those who accept disciples for fame or merely for companionship.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अनेन ख्याति-सहवासार्थशिष्यपरिगृहीतारो व्यावृत्ताः।  
+दयाळुं निर्हेतुकदयापरिपूर्णम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+स्खालित्ये प्रमादाच् छिष्यस्य विषय-प्रावण्ये शासितारं, एवं मा कार्षीर् एवं कुर्व् इति नियन्तारम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+“Compassionate” means filled with causeless compassion. “One who corrects a disciple when he slips” means one who restrains him when through negligence he inclines toward sense-objects, saying, “Do not act in this way;
+</details>
+
+<details><summary>मूलम्</summary>
+
+स्खालित्ये प्रमादाच् छिष्यस्य विषय-प्रावण्ये शासितारं, एवं मा कार्षीर् एवं कुर्व् इति नियन्तारम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+स्व-पर-हितपरं स्वस्य परेषां शिष्यादीनां वा अन्येषां वा हिते निरतम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+act in this way.” “Devoted to his own good and that of others” means intent upon the welfare of himself and of others, whether disciples or other persons.
+</details>
+
+<details><summary>मूलम्</summary>
+
+स्व-पर-हितपरं स्वस्य परेषां शिष्यादीनां वा अन्येषां वा हिते निरतम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+एवं विधम् आचार्यं वर्धिष्णुरीप्सेत्, अधिगच्छेत्।  
+सत् प्रयोगेन नियम-विधिर् द्योत्यते।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Such an Ācārya one who wishes to prosper should desire and approach. The use of the expression “true” indicates that this is a restrictive injunction. There are also statements such as these: “One wishing to perform prapatti should resort to a foremost twice-born Guru who is wise, devoted to the mantra, intent on the disciple’s welfare, pure, tranquil, self-controlled, and disciplined in conduct” (Nārada-pañcarātra, Bhāradvāja Saṃhitā 1.38). “He who, by means of the mantra, causes the disciple to perform the placing of the self in the Universal Self, together with an everlasting mode of conduct, is regarded as the supreme Ācārya” (Nārada-pañcarātra,
+</details>
+
+<details><summary>मूलम्</summary>
+
+एवं विधम् आचार्यं वर्धिष्णुरीप्सेत्, अधिगच्छेत्।  
+सत् प्रयोगेन नियम-विधिर् द्योत्यते।
 </details>
 
 </details>
@@ -733,19 +878,183 @@ Hence the text says “according to one’s ability”: it is not to be given wi
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-> आचार्यः स हरिः साक्षात् चररूपी न संशयः। साक्षात् नारायणो देवः कृत्वा मर्त्यमयीं तनुः॥ मग्नानुद्धरते लोकान् कारुण्यात् शास्त्रपाणिना॥ (जयाख्यसंहिता-१.६४) गुरुरेव परं ब्रह्म गुरुरेव परं धनम्। गुरुरेव परः कामो गुरुरेव परायणम्। गुरुरेव पराविद्या गुरुरेव परागतिः। अर्चनीयश्च वन्द्यश्च कीर्तनीयश्च सर्वदा। ध्यायेत् जपेन् नमेत्भक्त्या भजेदभ्यर्चयेन्मुदा। उपायोपेय भावेन तमेव शरणं श्रयेत्॥ (जयाख्यसंहिता-प्रपन्नपारिजाते) यो विष्णोः प्रतिमाकारे लोह भावं करोति च। यो गुरौ मानुषं भावं उभौ नरक पातिनौ॥ (श्रीपाञ्चरात्रे- श्रीपाञ्चरात्ररक्षा) आचार्यस्य प्रसादेन मम सर्वं अभीप्सितम्। प्राप्नुयामिति विश्वासो यस्यास्ति स सुखी भवेत्॥ येनैव गुरुणा यस्य न्यास विद्या प्रदीयते। तस्य वैकुण्ठ दुग्धाब्धि द्वारकाः सर्व एव सः। ऐहिकामुष्मिकं सर्वं ममाष्टक्षरदो गुरुः। इत्येवं येन मन्यन्ते त्यक्तव्यास्ते मनीषिभिः॥ (पाञ्चरात्रस्य)", "एकाक्षर प्रदातारम्
+> आचार्यः स हरिः साक्षात् चररूपी न संशयः।  
+साक्षात् नारायणो देवः कृत्वा मर्त्यमयीं तनुः॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 6 Sol.</summary>
 
-doubt. The god Nārāyaṇa Himself assumes a mortal body and, from compassion, raises up the people who are submerged, using scripture as His hand” (Jayākhya Saṃhitā 1.64). “The Guru alone is the supreme Brahman; the Guru alone is the supreme treasure. The Guru alone is the supreme object of desire; the Guru alone is the final refuge. The Guru alone is supreme knowledge; the Guru alone is the supreme goal. He is to be worshipped, saluted, and praised at all times. One should meditate upon him, repeat his teaching, bow to him with devotion, serve him, and worship him joyfully. One should resort to him alone as refuge, regarding him both as the means and as the goal” (Jayākhya Saṃhitā; cited in Prapanna-pārijāta). “He who regards the image of Viṣṇu as merely metal, and he who regards the Guru as merely human - both fall into hell” (Śrī Pāñcarātra; Śrī Pāñcarātra-rakṣā). “Happy is he who possesses the confidence: ‘Through my Ācārya’s grace I shall obtain everything that I desire.’” “For the person to whom a particular Guru gives the knowledge of nyāsa, that Guru is for him Vaikuṇṭha, the Milk Ocean, Dvārakā - indeed all sacred abodes.” “The wise should abandon those who think: ‘The Guru who gave me the Aṣṭākṣara is everything to me both in this world and in the next’” [the intended point in the source context being that one must not limit reverence to one’s immediate teacher while neglecting the lineage] (Pāñcarātra). Statements beginning “the giver even of a single syllable” are to be contemplated not only with reference to one’s own Ācārya but also with reference to his Ācāryas and the entire succession extending up to the Lord.
+doubt. The god Nārāyaṇa Himself assumes a mortal body and, from compassion,
 </details>
 
 <details><summary>मूलम्</summary>
 
-> आचार्यः स हरिः साक्षात् चररूपी न संशयः। साक्षात् नारायणो देवः कृत्वा मर्त्यमयीं तनुः॥ मग्नानुद्धरते लोकान् कारुण्यात् शास्त्रपाणिना॥ (जयाख्यसंहिता-१.६४) गुरुरेव परं ब्रह्म गुरुरेव परं धनम्। गुरुरेव परः कामो गुरुरेव परायणम्। गुरुरेव पराविद्या गुरुरेव परागतिः। अर्चनीयश्च वन्द्यश्च कीर्तनीयश्च सर्वदा। ध्यायेत् जपेन् नमेत्भक्त्या भजेदभ्यर्चयेन्मुदा। उपायोपेय भावेन तमेव शरणं श्रयेत्॥ (जयाख्यसंहिता-प्रपन्नपारिजाते) यो विष्णोः प्रतिमाकारे लोह भावं करोति च। यो गुरौ मानुषं भावं उभौ नरक पातिनौ॥ (श्रीपाञ्चरात्रे- श्रीपाञ्चरात्ररक्षा) आचार्यस्य प्रसादेन मम सर्वं अभीप्सितम्। प्राप्नुयामिति विश्वासो यस्यास्ति स सुखी भवेत्॥ येनैव गुरुणा यस्य न्यास विद्या प्रदीयते। तस्य वैकुण्ठ दुग्धाब्धि द्वारकाः सर्व एव सः। ऐहिकामुष्मिकं सर्वं ममाष्टक्षरदो गुरुः। इत्येवं येन मन्यन्ते त्यक्तव्यास्ते मनीषिभिः॥ (पाञ्चरात्रस्य)", "एकाक्षर प्रदातारम्
+> आचार्यः स हरिः साक्षात् चररूपी न संशयः।  
+साक्षात् नारायणो देवः कृत्वा मर्त्यमयीं तनुः॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+मग्नानुद्धरते लोकान् कारुण्यात् शास्त्रपाणिना॥ (जयाख्यसंहिता-१.६४)
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+raises up the people who are submerged, using scripture as His hand” (Jayākhya Saṃhitā 1.64).
+</details>
+
+<details><summary>मूलम्</summary>
+
+मग्नानुद्धरते लोकान् कारुण्यात् शास्त्रपाणिना॥ (जयाख्यसंहिता-१.६४)
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+गुरुरेव परं ब्रह्म गुरुरेव परं धनम्।  
+गुरुरेव परः कामो गुरुरेव परायणम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+“The Guru alone is the supreme Brahman; the Guru alone is the supreme treasure. The Guru alone is the supreme object of desire;
+</details>
+
+<details><summary>मूलम्</summary>
+
+गुरुरेव परं ब्रह्म गुरुरेव परं धनम्।  
+गुरुरेव परः कामो गुरुरेव परायणम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+गुरुरेव पराविद्या गुरुरेव परागतिः।  
+अर्चनीयश्च वन्द्यश्च कीर्तनीयश्च सर्वदा।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+the Guru alone is the final refuge. The Guru alone is supreme knowledge; the Guru alone is the supreme goal.
+</details>
+
+<details><summary>मूलम्</summary>
+
+गुरुरेव पराविद्या गुरुरेव परागतिः।  
+अर्चनीयश्च वन्द्यश्च कीर्तनीयश्च सर्वदा।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+ध्यायेत् जपेन् नमेत्भक्त्या भजेदभ्यर्चयेन्मुदा।  
+उपायोपेय भावेन तमेव शरणं श्रयेत्॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+He is to be worshipped, saluted, and praised at all times. One should meditate upon him, repeat his teaching, bow to him with devotion, serve him, and worship him joyfully.
+</details>
+
+<details><summary>मूलम्</summary>
+
+ध्यायेत् जपेन् नमेत्भक्त्या भजेदभ्यर्चयेन्मुदा।  
+उपायोपेय भावेन तमेव शरणं श्रयेत्॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+(जयाख्यसंहिता-प्रपन्नपारिजाते) यो विष्णोः प्रतिमाकारे लोह भावं करोति च। यो गुरौ मानुषं भावं उभौ नरक पातिनौ॥ (श्रीपाञ्चरात्रे- श्रीपाञ्चरात्ररक्षा) आचार्यस्य प्रसादेन मम सर्वं अभीप्सितम्। प्राप्नुयामिति विश्वासो यस्यास्ति स सुखी भवेत्॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+One should resort to him alone as refuge, regarding him both as the means and as the goal” (Jayākhya Saṃhitā; cited in Prapanna-pārijāta). “He who regards the image of Viṣṇu as merely metal, and he who regards the Guru as merely human - both fall into hell” (Śrī Pāñcarātra; Śrī Pāñcarātra-rakṣā). “Happy is he who possesses the confidence: ‘Through my Ācārya’s grace I shall obtain everything that I desire.’”
+</details>
+
+<details><summary>मूलम्</summary>
+
+(जयाख्यसंहिता-प्रपन्नपारिजाते) यो विष्णोः प्रतिमाकारे लोह भावं करोति च। यो गुरौ मानुषं भावं उभौ नरक पातिनौ॥ (श्रीपाञ्चरात्रे- श्रीपाञ्चरात्ररक्षा) आचार्यस्य प्रसादेन मम सर्वं अभीप्सितम्। प्राप्नुयामिति विश्वासो यस्यास्ति स सुखी भवेत्॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+येनैव गुरुणा यस्य न्यास विद्या प्रदीयते।  
+तस्य वैकुण्ठ दुग्धाब्धि द्वारकाः सर्व एव सः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+“For the person to whom a particular Guru gives the knowledge of nyāsa, that Guru is for him Vaikuṇṭha, the Milk Ocean, Dvārakā - indeed all sacred abodes.” “The wise should abandon those who think:
+</details>
+
+<details><summary>मूलम्</summary>
+
+येनैव गुरुणा यस्य न्यास विद्या प्रदीयते।  
+तस्य वैकुण्ठ दुग्धाब्धि द्वारकाः सर्व एव सः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+ऐहिकामुष्मिकं सर्वं ममाष्टक्षरदो गुरुः।  
+इत्येवं येन मन्यन्ते त्यक्तव्यास्ते मनीषिभिः॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+‘The Guru who gave me the Aṣṭākṣara is everything to me both in this world and in the next’” [the intended point in the source context being that one must not limit reverence to one’s immediate teacher while neglecting the lineage] (Pāñcarātra).
+</details>
+
+<details><summary>मूलम्</summary>
+
+ऐहिकामुष्मिकं सर्वं ममाष्टक्षरदो गुरुः।  
+इत्येवं येन मन्यन्ते त्यक्तव्यास्ते मनीषिभिः॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+(पाञ्चरात्रस्य)", "एकाक्षर प्रदातारम्
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Statements beginning “the giver even of a single syllable” are to be contemplated not only with reference to one’s own Ācārya but also with reference to his Ācāryas and the entire succession extending up to the Lord.
+</details>
+
+<details><summary>मूलम्</summary>
+
+(पाञ्चरात्रस्य)", "एकाक्षर प्रदातारम्
 </details>
 
 </details>
@@ -1075,19 +1384,166 @@ The impermanence even of Caturmukha and the other inhabitants of worlds produced
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-> एवमस्मिन्निरालम्बे काले सततयायिनि। न तं भूतं प्रपश्यामि स्थितिर्यस्येह वै धृवा॥ गङ्गायां सिकताधारा यथा वर्षति वासवे। शक्या गणयितुं लोके न व्यतीताः पीतामहाः॥ चतुर्दश विनश्यन्ति कल्पे कल्पे सुरेश्वराः। सर्वलोकप्रधानास्तु मनवश्च चतुर्दश। बहूनीन्द्रसहस्राणि दस्त्येन्द्रनियुतानि च॥ विनष्टानी ह कालेन मनुजेष्वपि का कथा। राजर्षयश्च बहवस्सर्वैस्समुदितागुणैः॥ देवब्रह्मर्षयश्चैव कालेन निधनं गताः। ye समर्था जगत्यस्मिन् सृष्टिसंहारकारिणः॥ तेऽपि कालेन नीयन्ते कालो हि दुरतिक्रमः। आक्रम्यसत्वं कालेन परलोकाय नीयते॥" - इति। "एवमेतन्महाबाहो ब्रह्माद्यान् हि सुरासुरान्। अनित्यान् सततं पश्य मनुष्यादिषु का कथा॥
+> एवमस्मिन्निरालम्बे काले सततयायिनि।  
+न तं भूतं प्रपश्यामि स्थितिर्यस्येह वै धृवा॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 6 Sol.</summary>
 
-Just as, when Vāsava rains, the streams of sand in the Gaṅgā might perhaps be counted, so impossible to count are the Pitāmahas who have passed away. Fourteen lords of the gods perish in every kalpa, and likewise the fourteen Manus, foremost among all the worlds. Many thousands of Indras and tens of thousands of lords of the Daityas have been destroyed here by Time; what then need be said of human beings? Many royal sages endowed with every virtue, and divine and Brahman-sages as well, have come to their end through Time. Even those capable in this world of creation and dissolution are carried away by Time, for Time is difficult to overpass. Having seized a being, Time leads it on toward the next world.” And again: “Thus, O mighty-armed one, always behold Brahmā and the other gods and Asuras as impermanent; what then need be said of human beings and the rest?” Fear and other defects even among those enjoying fruits accumulated through merit are also remembered:
+Just as, when Vāsava rains, the streams of sand in the Gaṅgā might perhaps be counted, so impossible to count are the Pitāmahas who have passed away.
 </details>
 
 <details><summary>मूलम्</summary>
 
-> एवमस्मिन्निरालम्बे काले सततयायिनि। न तं भूतं प्रपश्यामि स्थितिर्यस्येह वै धृवा॥ गङ्गायां सिकताधारा यथा वर्षति वासवे। शक्या गणयितुं लोके न व्यतीताः पीतामहाः॥ चतुर्दश विनश्यन्ति कल्पे कल्पे सुरेश्वराः। सर्वलोकप्रधानास्तु मनवश्च चतुर्दश। बहूनीन्द्रसहस्राणि दस्त्येन्द्रनियुतानि च॥ विनष्टानी ह कालेन मनुजेष्वपि का कथा। राजर्षयश्च बहवस्सर्वैस्समुदितागुणैः॥ देवब्रह्मर्षयश्चैव कालेन निधनं गताः। ye समर्था जगत्यस्मिन् सृष्टिसंहारकारिणः॥ तेऽपि कालेन नीयन्ते कालो हि दुरतिक्रमः। आक्रम्यसत्वं कालेन परलोकाय नीयते॥" - इति। "एवमेतन्महाबाहो ब्रह्माद्यान् हि सुरासुरान्। अनित्यान् सततं पश्य मनुष्यादिषु का कथा॥
+> एवमस्मिन्निरालम्बे काले सततयायिनि।  
+न तं भूतं प्रपश्यामि स्थितिर्यस्येह वै धृवा॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+गङ्गायां सिकताधारा यथा वर्षति वासवे।  
+शक्या गणयितुं लोके न व्यतीताः पीतामहाः॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Fourteen lords of the gods perish in every kalpa, and likewise the fourteen Manus, foremost among all the worlds.
+</details>
+
+<details><summary>मूलम्</summary>
+
+गङ्गायां सिकताधारा यथा वर्षति वासवे।  
+शक्या गणयितुं लोके न व्यतीताः पीतामहाः॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+चतुर्दश विनश्यन्ति कल्पे कल्पे सुरेश्वराः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Many thousands of Indras and tens of thousands of lords of the Daityas have been destroyed here by Time;
+</details>
+
+<details><summary>मूलम्</summary>
+
+चतुर्दश विनश्यन्ति कल्पे कल्पे सुरेश्वराः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+सर्वलोकप्रधानास्तु मनवश्च चतुर्दश।  
+बहूनीन्द्रसहस्राणि दस्त्येन्द्रनियुतानि च॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+what then need be said of human beings?
+</details>
+
+<details><summary>मूलम्</summary>
+
+सर्वलोकप्रधानास्तु मनवश्च चतुर्दश।  
+बहूनीन्द्रसहस्राणि दस्त्येन्द्रनियुतानि च॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+विनष्टानी ह कालेन मनुजेष्वपि का कथा।  
+राजर्षयश्च बहवस्सर्वैस्समुदितागुणैः॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Many royal sages endowed with every virtue, and divine and Brahman-sages as well, have come to their end through Time.
+</details>
+
+<details><summary>मूलम्</summary>
+
+विनष्टानी ह कालेन मनुजेष्वपि का कथा।  
+राजर्षयश्च बहवस्सर्वैस्समुदितागुणैः॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+देवब्रह्मर्षयश्चैव कालेन निधनं गताः।  
+ye समर्था जगत्यस्मिन् सृष्टिसंहारकारिणः॥  
+तेऽपि कालेन नीयन्ते कालो हि दुरतिक्रमः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Even those capable in this world of creation and dissolution are carried away by Time, for Time is difficult to overpass. Having seized a being, Time leads it on toward the next world.” And again: “Thus, O mighty-armed one, always behold Brahmā
+</details>
+
+<details><summary>मूलम्</summary>
+
+देवब्रह्मर्षयश्चैव कालेन निधनं गताः।  
+ye समर्था जगत्यस्मिन् सृष्टिसंहारकारिणः॥  
+तेऽपि कालेन नीयन्ते कालो हि दुरतिक्रमः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+आक्रम्यसत्वं कालेन परलोकाय नीयते॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+and the other gods and Asuras as impermanent;
+</details>
+
+<details><summary>मूलम्</summary>
+
+आक्रम्यसत्वं कालेन परलोकाय नीयते॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+" - इति। "एवमेतन्महाबाहो ब्रह्माद्यान् हि सुरासुरान्।  
+अनित्यान् सततं पश्य मनुष्यादिषु का कथा॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+what then need be said of human beings and the rest?” Fear and other defects even among those enjoying fruits accumulated through merit are also remembered:
+</details>
+
+<details><summary>मूलम्</summary>
+
+" - इति। "एवमेतन्महाबाहो ब्रह्माद्यान् हि सुरासुरान्।  
+अनित्यान् सततं पश्य मनुष्यादिषु का कथा॥
 </details>
 
 </details>
@@ -1621,21 +2077,206 @@ A body reduced to such a condition is itself to be despised. Thus it is said: �
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-> जराजर्जरदेहश्च शिथिलावयवः पुमान्॥ विचलत्भिन्नदशनो वलीस्नायु शिरा युतः॥ दूरप्रनष्ट नयनो रोमान्तरित तारकः। नासाविपर निष्ठ्यूतरोमपुंजश्चलद्वपुः॥ प्रकटीभूत सर्वास्थि न त पृष्टास्ति संहतिः। उत्सन्न जठराग्नित्वात् अल्पाहारोऽल्पचेष्टितः॥ कृच्छ्राच्सङ्क्रमणोत्थान शयनासन चेष्टितः। मन्दीभवच्छ्रोत्र नेत्रः स्रवल्लाला विलाननः॥ अनायत्तैः समस्तैः च करणैः मरणोन्मुखैः। तत्क्षणेऽप्यनुभूतानां विस्मर्ताखिलवस्तुना॥ सकृदुच्चारितेवाक्ये समुद्भूत महाश्रमः। श्वासकास महायास समुद्भूत प्रजागरः॥ अन्येन्योत्थाप्यतेऽन्येन तदा संस्थाप्यते जरी। भृत्यात्मपुत्रदाराणामवमानास्पदी कृतः॥ प्रक्षीणाखिल शौचः च विहाराहार सस्पृहः। हास्यः परिजनस्यापि निर्विण्णाशेषबान्धवः॥ आनुभूतमिवान्यस्मिन् जन्मन्यात्मनि चेष्टितम्। संस्मरन् यौवनेदीर्घं निश्वसत्यभितापितः॥  
-(विष्णुपुराणम् ६.४.२७-३४)
+> जराजर्जरदेहश्च शिथिलावयवः पुमान्॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 6 Sol.</summary>
 
-He who foolishly delights in a body that is an assemblage of flesh, blood, pus, feces, urine, sinews, marrow, and bones will delight even in hell. For the sake of this body, which is the source of every impurity, ungrateful and destined for destruction, fools commit sins. It is propped up by bones, bound by sinews, plastered with flesh and blood, covered by skin, foul-smelling, and filled with urine and feces; immersed for long in grief, a seat of disease and pain, subject to impurity, impermanent, and a dwelling-place of the elements - one should abandon attachment to it.” Countless sufferings are experienced also at the moment when the self departs from the body. It is said: “Hear also the sufferings encountered in death. His neck, feet, and hands grow slack; he is seized by violent trembling. Again and again he faints and becomes helpless, and only at intervals possesses a trace of awareness. Concerning gold, grain, sons, wife, servants, houses, and the like he becomes overwhelmed by possessiveness, thinking intensely, ‘What will become of these?’ His vital points are pierced by terrible diseases like saws; the joints of his bones seem cut by the sharp arrows of Death. His eyes roll; he tosses his hands and feet. His palate and lips dry up, and he makes a rattling sound. His throat is obstructed by accumulated humors, and he is tormented by upward-straining breath. Overwhelmed by great heat, afflicted by thirst and hunger, and tormented by the servants of Yama, he obtains departure only through agony” (Vyāsa-gītā 36-41). Thus suffering alone is experienced in the body of torment and at the sight of Yama’s servants and so forth. Even what appears to be pleasure should be understood, in the absence of true pleasure, as merely the temporary absence of suffering. It is remembered: “Thus in this ceaselessly moving saṃsāra there is no pleasure whatsoever; whatever is called pleasure is so named only relative to suffering” (Viṣṇu-smṛti 96.40-41). And: “Fire is made to appear productive of pleasure by cold, water by thirst, and food by hunger; their opposites are made so by contrary conditions.” Therefore, for the aspirant who has become disillusioned by seeing the defects of saṃsāra, the statement is applicable: “For those whose minds are afflicted by the anguish of dissolution and scorched by suffering, where is happiness except beneath the shade of the tree of liberation?” (Viṣṇu Purāṇa 6.5.57). Apart from attainment of Bhagavān, whose nature is unsurpassed bliss, there is no place of rest. What is called ordinary pleasure is only relative, as the statement again says: “Fire is made the producer of pleasure by cold, water by thirst,
+He who foolishly delights in a body that is an assemblage of flesh,
 </details>
 
 <details><summary>मूलम्</summary>
 
-> जराजर्जरदेहश्च शिथिलावयवः पुमान्॥ विचलत्भिन्नदशनो वलीस्नायु शिरा युतः॥ दूरप्रनष्ट नयनो रोमान्तरित तारकः। नासाविपर निष्ठ्यूतरोमपुंजश्चलद्वपुः॥ प्रकटीभूत सर्वास्थि न त पृष्टास्ति संहतिः। उत्सन्न जठराग्नित्वात् अल्पाहारोऽल्पचेष्टितः॥ कृच्छ्राच्सङ्क्रमणोत्थान शयनासन चेष्टितः। मन्दीभवच्छ्रोत्र नेत्रः स्रवल्लाला विलाननः॥ अनायत्तैः समस्तैः च करणैः मरणोन्मुखैः। तत्क्षणेऽप्यनुभूतानां विस्मर्ताखिलवस्तुना॥ सकृदुच्चारितेवाक्ये समुद्भूत महाश्रमः। श्वासकास महायास समुद्भूत प्रजागरः॥ अन्येन्योत्थाप्यतेऽन्येन तदा संस्थाप्यते जरी। भृत्यात्मपुत्रदाराणामवमानास्पदी कृतः॥ प्रक्षीणाखिल शौचः च विहाराहार सस्पृहः। हास्यः परिजनस्यापि निर्विण्णाशेषबान्धवः॥ आनुभूतमिवान्यस्मिन् जन्मन्यात्मनि चेष्टितम्। संस्मरन् यौवनेदीर्घं निश्वसत्यभितापितः॥  
-(विष्णुपुराणम् ६.४.२७-३४)
+> जराजर्जरदेहश्च शिथिलावयवः पुमान्॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+विचलत्भिन्नदशनो वलीस्नायु शिरा युतः॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+blood, pus, feces, urine, sinews, marrow, and bones will delight even in hell.
+</details>
+
+<details><summary>मूलम्</summary>
+
+विचलत्भिन्नदशनो वलीस्नायु शिरा युतः॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+दूरप्रनष्ट नयनो रोमान्तरित तारकः।  
+नासाविपर निष्ठ्यूतरोमपुंजश्चलद्वपुः॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+For the sake of this body, which is the source of every impurity, ungrateful and destined for destruction, fools commit sins.
+</details>
+
+<details><summary>मूलम्</summary>
+
+दूरप्रनष्ट नयनो रोमान्तरित तारकः।  
+नासाविपर निष्ठ्यूतरोमपुंजश्चलद्वपुः॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+प्रकटीभूत सर्वास्थि न त पृष्टास्ति संहतिः।  
+उत्सन्न जठराग्नित्वात् अल्पाहारोऽल्पचेष्टितः॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+It is propped up by bones, bound by sinews, plastered with flesh and blood, covered by skin, foul-smelling, and filled with urine and feces; immersed for long in grief, a seat of disease and pain, subject to impurity, impermanent, and a dwelling-place of the elements - one should abandon attachment to it.” Countless sufferings are experienced also at the moment when the self departs from the body. It is said: “Hear also the sufferings encountered in death. His neck, feet, and hands grow slack; he is seized by violent trembling. Again and again he faints and becomes helpless, and only at intervals possesses a trace of awareness. Concerning gold, grain, sons, wife, servants, houses, and the like he becomes overwhelmed by possessiveness, thinking intensely, ‘What will become of these?’ His vital points are pierced by terrible diseases like saws; the joints of his bones seem cut by the sharp arrows of Death.
+</details>
+
+<details><summary>मूलम्</summary>
+
+प्रकटीभूत सर्वास्थि न त पृष्टास्ति संहतिः।  
+उत्सन्न जठराग्नित्वात् अल्पाहारोऽल्पचेष्टितः॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+कृच्छ्राच्सङ्क्रमणोत्थान शयनासन चेष्टितः।  
+मन्दीभवच्छ्रोत्र नेत्रः स्रवल्लाला विलाननः॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+His eyes roll; he tosses his hands and feet. His palate and lips dry up, and he makes a rattling sound. His throat is obstructed by accumulated humors, and he is tormented by upward-straining breath.
+</details>
+
+<details><summary>मूलम्</summary>
+
+कृच्छ्राच्सङ्क्रमणोत्थान शयनासन चेष्टितः।  
+मन्दीभवच्छ्रोत्र नेत्रः स्रवल्लाला विलाननः॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अनायत्तैः समस्तैः च करणैः मरणोन्मुखैः।  
+तत्क्षणेऽप्यनुभूतानां विस्मर्ताखिलवस्तुना॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Overwhelmed by great heat, afflicted by thirst and hunger, and tormented by the servants of Yama, he obtains departure only through agony” (Vyāsa-gītā 36-41).
+</details>
+
+<details><summary>मूलम्</summary>
+
+अनायत्तैः समस्तैः च करणैः मरणोन्मुखैः।  
+तत्क्षणेऽप्यनुभूतानां विस्मर्ताखिलवस्तुना॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+सकृदुच्चारितेवाक्ये समुद्भूत महाश्रमः।  
+श्वासकास महायास समुद्भूत प्रजागरः॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Thus suffering alone is experienced in the body of torment and at the sight of Yama’s servants and so forth. Even what appears to be pleasure should be understood, in the absence of true pleasure, as merely the temporary absence of suffering.
+</details>
+
+<details><summary>मूलम्</summary>
+
+सकृदुच्चारितेवाक्ये समुद्भूत महाश्रमः।  
+श्वासकास महायास समुद्भूत प्रजागरः॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अन्येन्योत्थाप्यतेऽन्येन तदा संस्थाप्यते जरी।  
+भृत्यात्मपुत्रदाराणामवमानास्पदी कृतः॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+It is remembered: “Thus in this ceaselessly moving saṃsāra there is no pleasure whatsoever; whatever is called pleasure is so named only relative to suffering” (Viṣṇu-smṛti 96.40-41).
+</details>
+
+<details><summary>मूलम्</summary>
+
+अन्येन्योत्थाप्यतेऽन्येन तदा संस्थाप्यते जरी।  
+भृत्यात्मपुत्रदाराणामवमानास्पदी कृतः॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+प्रक्षीणाखिल शौचः च विहाराहार सस्पृहः।  
+हास्यः परिजनस्यापि निर्विण्णाशेषबान्धवः॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+And: “Fire is made to appear productive of pleasure by cold, water by thirst, and food by hunger; their opposites are made so by contrary conditions.” Therefore,
+</details>
+
+<details><summary>मूलम्</summary>
+
+प्रक्षीणाखिल शौचः च विहाराहार सस्पृहः।  
+हास्यः परिजनस्यापि निर्विण्णाशेषबान्धवः॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+आनुभूतमिवान्यस्मिन् जन्मन्यात्मनि चेष्टितम्।  
+संस्मरन् यौवनेदीर्घं निश्वसत्यभितापितः॥ (विष्णुपुराणम् ६.४.२७-३४)
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+for the aspirant who has become disillusioned by seeing the defects of saṃsāra, the statement is applicable: “For those whose minds are afflicted by the anguish of dissolution and scorched by suffering, where is happiness except beneath the shade of the tree of liberation?” (Viṣṇu Purāṇa 6.5.57). Apart from attainment of Bhagavān, whose nature is unsurpassed bliss, there is no place of rest. What is called ordinary pleasure is only relative, as the statement again says: “Fire is made the producer of pleasure by cold, water by thirst,
+</details>
+
+<details><summary>मूलम्</summary>
+
+आनुभूतमिवान्यस्मिन् जन्मन्यात्मनि चेष्टितम्।  
+संस्मरन् यौवनेदीर्घं निश्वसत्यभितापितः॥ (विष्णुपुराणम् ६.४.२७-३४)
 </details>
 
 </details>
@@ -1737,21 +2378,75 @@ I take refuge in that God who first created Brahmā and who indeed transmitted t
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-> मरणे यानि दुःखानि प्राप्नोति श्रुणुतान्यपि। श्लथग्रीवाङ्घ्रिहस्तोऽथ व्याप्तोवेपथुना भृशम्। मुहुर्ग्लानिः परवशो मुहूर्ज्ञानलवान्वितः॥ हिरण्य धान्य तनयभार्या भृत्यगृहादिषु। एते कथं भविष्यन्तीत्यतीव ममताकुला:॥ मर्मभिर्भिर्महारोगैः क्रकचैरिव दारुणै:॥ शरैरिवान्तकस्याग्रैश्छेध्य मानास्थि बन्धनः॥ परिवर्तमानताराक्षिहस्तपादौ समुत्क्षिपन्। संशुष्यमाणताल्वोष्ठ पुटो घुरुघुरायते। निरुद्धकण्ठो दोषौघैरूर्ध्वान्नुश्वास पीडितः॥ तापेन महताव्याप्तस्तृषा चार्तस्तथा क्षुधा। क्लेशादुत्क्रान्तिं आप्नोति यमकिङ्करपीडितः॥  
-(व्यासगीता ३६-४१)
+> मरणे यानि दुःखानि प्राप्नोति श्रुणुतान्यपि।  
+श्लथग्रीवाङ्घ्रिहस्तोऽथ व्याप्तोवेपथुना भृशम्।  
+मुहुर्ग्लानिः परवशो मुहूर्ज्ञानलवान्वितः॥  
+हिरण्य धान्य तनयभार्या भृत्यगृहादिषु।  
+एते कथं भविष्यन्तीत्यतीव ममताकुला:॥  
+मर्मभिर्भिर्महारोगैः क्रकचैरिव दारुणै:॥  
+शरैरिवान्तकस्याग्रैश्छेध्य मानास्थि बन्धनः॥  
+परिवर्तमानताराक्षिहस्तपादौ समुत्क्षिपन्।  
+संशुष्यमाणताल्वोष्ठ पुटो घुरुघुरायते।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 6 Sol.</summary>
 
-And: “With ‘Om, for the great Brahman,’ one should unite the self” (Mahānārāyaṇa Upaniṣad 63). The extraction of the mantra is also remembered in the Śrī Pāñcarātra: “After the word _śrīmat_ is joined the word _Nārāyaṇa_ . After that comes the word _caraṇau_ ; after that, _śaraṇam_ ; after that is joined _prapadye_ . Thereafter comes the word _namaḥ_ ; then _śrīmate_ is joined, and after it _Nārāyaṇāya_ .” This arrangement of the mantra is applicable to members of the three twice-born varṇas. When the Vedic sequence and its ancillary rules are omitted, however, it assumes the Tantric form and becomes available to all varṇas. Our Ācāryas teach it by placing the word _namaḥ_ after the second occurrence of _Nārāyaṇa_ . Its ṛṣi, meter, and deity are stated as follows: “The Inner Controller is its ṛṣi; the divine Gāyatrī is declared its meter; its deity is Viṣṇu, the eternal Supreme Self. Śrīman Nārāyaṇa Himself is the Supreme Brahman, higher than the highest, whose nature is consciousness and bliss and who is all-pervading.” For this mantra of twenty-five syllables, the assignment of the limbs ( _aṅga-nyāsa_ ) through its six words is also taught: “The mantra of twenty-five syllables is famed as _prapatti_ . Of all mantras this mantra is the sovereign of mantras. It is adorned with six words, distinguished as the heart and the other limbs. Know the heart to consist of nine syllables, the head of three syllables; know the crest to consist of three syllables, and likewise the armor.
+And: “With ‘Om, for the great Brahman,’ one should unite the self” (Mahānārāyaṇa Upaniṣad 63). The extraction of the mantra is also remembered in the Śrī Pāñcarātra: “After the word _śrīmat_ is joined the word _Nārāyaṇa_ . After that comes the word _caraṇau_ ; after that, _śaraṇam_ ; after that is joined _prapadye_ . Thereafter comes the word _namaḥ_ ; then _śrīmate_ is joined, and after it _Nārāyaṇāya_ .” This arrangement of the mantra is applicable to members of the three twice-born varṇas. When the Vedic sequence and its ancillary rules are omitted, however, it assumes the Tantric form and becomes available to all varṇas. Our Ācāryas teach it by placing the word _namaḥ_ after the second occurrence of _Nārāyaṇa_ . Its ṛṣi, meter, and deity are stated as follows: “The Inner Controller is its ṛṣi; the divine Gāyatrī is declared its meter; its deity is Viṣṇu, the eternal Supreme Self. Śrīman Nārāyaṇa Himself is the Supreme Brahman, higher than the highest, whose nature is consciousness and bliss and who is all-pervading.” For this mantra of twenty-five syllables, the assignment of the limbs ( _aṅga-nyāsa_ ) through its six words is also taught:
 </details>
 
 <details><summary>मूलम्</summary>
 
-> मरणे यानि दुःखानि प्राप्नोति श्रुणुतान्यपि। श्लथग्रीवाङ्घ्रिहस्तोऽथ व्याप्तोवेपथुना भृशम्। मुहुर्ग्लानिः परवशो मुहूर्ज्ञानलवान्वितः॥ हिरण्य धान्य तनयभार्या भृत्यगृहादिषु। एते कथं भविष्यन्तीत्यतीव ममताकुला:॥ मर्मभिर्भिर्महारोगैः क्रकचैरिव दारुणै:॥ शरैरिवान्तकस्याग्रैश्छेध्य मानास्थि बन्धनः॥ परिवर्तमानताराक्षिहस्तपादौ समुत्क्षिपन्। संशुष्यमाणताल्वोष्ठ पुटो घुरुघुरायते। निरुद्धकण्ठो दोषौघैरूर्ध्वान्नुश्वास पीडितः॥ तापेन महताव्याप्तस्तृषा चार्तस्तथा क्षुधा। क्लेशादुत्क्रान्तिं आप्नोति यमकिङ्करपीडितः॥  
-(व्यासगीता ३६-४१)
+> मरणे यानि दुःखानि प्राप्नोति श्रुणुतान्यपि।  
+श्लथग्रीवाङ्घ्रिहस्तोऽथ व्याप्तोवेपथुना भृशम्।  
+मुहुर्ग्लानिः परवशो मुहूर्ज्ञानलवान्वितः॥  
+हिरण्य धान्य तनयभार्या भृत्यगृहादिषु।  
+एते कथं भविष्यन्तीत्यतीव ममताकुला:॥  
+मर्मभिर्भिर्महारोगैः क्रकचैरिव दारुणै:॥  
+शरैरिवान्तकस्याग्रैश्छेध्य मानास्थि बन्धनः॥  
+परिवर्तमानताराक्षिहस्तपादौ समुत्क्षिपन्।  
+संशुष्यमाणताल्वोष्ठ पुटो घुरुघुरायते।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+निरुद्धकण्ठो दोषौघैरूर्ध्वान्नुश्वास पीडितः॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+“The mantra of twenty-five syllables is famed as _prapatti_ . Of all mantras this mantra is the sovereign of mantras.
+</details>
+
+<details><summary>मूलम्</summary>
+
+निरुद्धकण्ठो दोषौघैरूर्ध्वान्नुश्वास पीडितः॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तापेन महताव्याप्तस्तृषा चार्तस्तथा क्षुधा।  
+क्लेशादुत्क्रान्तिं आप्नोति यमकिङ्करपीडितः॥ (व्यासगीता ३६-४१)
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+It is adorned with six words, distinguished as the heart and the other limbs. Know the heart to consist of nine syllables, the head of three syllables; know the crest to consist of three syllables, and likewise the armor.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तापेन महताव्याप्तस्तृषा चार्तस्तथा क्षुधा।  
+क्लेशादुत्क्रान्तिं आप्नोति यमकिङ्करपीडितः॥ (व्यासगीता ३६-४१)
 </details>
 
 </details>
@@ -3063,38 +3758,268 @@ its independence is not diminished, nor does it possess a quality implanted by a
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-इत्यादि च उपपन्नम्। अन्यथा स्वरूपातिरिक्तस्य श्रीमत्त्वविशेषणस्यान्वयमात्रेणोपायद्वित्वप्रसङ्गे गुणविग्रहाभ्याम् उपायद्वित्वम् प्रसज्येत। गुणविग्रहयोर् अपि अन्योन्य-वैषम्यस्य विद्यमानत्वात् चेतनाचेतनात्मक-वैशम्य-कथनम् अस्य प्रयोजकम् एव। चेतनम् अचेतनम् द्रव्यं गुणोपायात विशेषणरूपं तद्-वैशिष्ट्यम् उपायमैक्यं न वारयति। अन्यथा चेतनाचेतनात्मक-प्रपञ्च-विशिष्टस्य श्रीनिवासस्य भगवत उत्तरखण्डेन उपेयत्व-वचने चेतनरूप-विशेषण-सम्बन्धात् उपेयद्वित्वं प्रसज्येत। तस्माद् उत्तरखण्डवत् पूर्वखण्डे ऽपि स्वरस-प्रसिद्ध-श्रीमच्छब्दार्थरूप-विशेषण-वैशिष्ट्याबाधेनैव निर्वाहस् सर्वानुकूलः।
+इत्यादि च उपपन्नम्।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 6 Sol.</summary>
 
-<a id="section-2-7"></a> The qualities useful for approaching Bhagavān, awakened in force through the _puruṣakāra_ - such as _vātsalya_ (tender affection), lordship, _sauśīlya_ (gracious condescension), and _saulabhya_ (easy accessibility) - and the qualities useful for accomplishing the required work, such as knowledge, power, fullness, and capacity to attain the desired result, belong to Bhagavān denoted by the element _nara_ . Those connected with Him are called _naras_ ; He is their _ayana_ , their abode and support. This is the sense of _Nārāyaṇa_ . Of these qualities, _vātsalya_ means affection for the dependent like that of a mother for her calf ( _vatsa_ ), one who fondles and cherishes it. Just as a cow, treating even the calf’s impurity as though it were something enjoyable, nourishes the calf by giving milk while striking hostile beings with her horns and the like, so Bhagavān receives with great regard even the faults of one who has sought Him and cherishes that person according to the principle: “I grant fearlessness from all beings; this is My vow” (Rāmāyaṇa, the celebrated verse of surrender), and: “I would never abandon one who has come even with the attitude of a friend, though he possess a fault; among the good such conduct is not condemned” (Vālmīki Rāmāyaṇa 6.18.3, as cited).
+<a id="section-2-7"></a> The qualities useful
 </details>
 
 <details><summary>मूलम्</summary>
 
-इत्यादि च उपपन्नम्। अन्यथा स्वरूपातिरिक्तस्य श्रीमत्त्वविशेषणस्यान्वयमात्रेणोपायद्वित्वप्रसङ्गे गुणविग्रहाभ्याम् उपायद्वित्वम् प्रसज्येत। गुणविग्रहयोर् अपि अन्योन्य-वैषम्यस्य विद्यमानत्वात् चेतनाचेतनात्मक-वैशम्य-कथनम् अस्य प्रयोजकम् एव। चेतनम् अचेतनम् द्रव्यं गुणोपायात विशेषणरूपं तद्-वैशिष्ट्यम् उपायमैक्यं न वारयति। अन्यथा चेतनाचेतनात्मक-प्रपञ्च-विशिष्टस्य श्रीनिवासस्य भगवत उत्तरखण्डेन उपेयत्व-वचने चेतनरूप-विशेषण-सम्बन्धात् उपेयद्वित्वं प्रसज्येत। तस्माद् उत्तरखण्डवत् पूर्वखण्डे ऽपि स्वरस-प्रसिद्ध-श्रीमच्छब्दार्थरूप-विशेषण-वैशिष्ट्याबाधेनैव निर्वाहस् सर्वानुकूलः।
+इत्यादि च उपपन्नम्।
 </details>
 
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-क्वचित् श्रीमच्छब्दार्थस्य स्वरसार्थ-बाधनं साहसम् एव। न खलु विशेषण-सद्भावमात्रेणैव भगवतः प्रधान-रक्षकत्वम् प्रतिहन्यते। अतः सर्वैर् अपि आचार्यैः गुरुपरम्परानुसन्धाने पुरुषकारत्वेन पूर्वम् अनुसन्धाय पुनर् अपि शरणागतिमन्त्रोपक्रमे शरण्यत्वेनापि श्री-शब्दः प्रयुज्यते। मातुर् हि सापराधं पुत्रं प्रति पुरुषकारभूतायाः अपि पुत्र-भय-निवारणाय पुत्र-संरक्षक-विशेषणत्वं रक्षण-दशायाम् अपि उपयुज्यते एव। एवं पत्नी-गुण-विग्रहाणां यथोचितम् उपयोगो यथाशास्त्रम् अनुसन्धयः। न ह्य् एक रूप एव विशेषणानां उपयोगः स्वतन्त्रस्यापि विशेष्यभूतस्य भगवतस् स्वकार्यानुकूल-सहधर्मचारिणी-स्वरूपस्वासाधारण-विशेषणापेक्षायाम् अपि विग्रहापेक्षायाम् इव सर्वशक्तित्वं न विरुद्ध्यते। न हि पित्राज्ञानुवर्तिन्या मात्रा पुत्र-संरक्षणे पितृ-स्वातन्त्र्य-हानिः। तस्मात् श्रीमानेव नारायणः सर्वरक्षकः स एव सर्वसमाश्रयणीयश् च। एतत् सर्वम् अभिप्रेत्य उक्तम् न्यास तिलके।
+अन्यथा स्वरूपातिरिक्तस्य श्रीमत्त्वविशेषणस्यान्वयमात्रेणोपायद्वित्वप्रसङ्गे गुणविग्रहाभ्याम् उपायद्वित्वम् प्रसज्येत।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 6 Sol.</summary>
 
-Through this quality the immeasurable fear arising from one’s own accumulated offenses is removed. Vedāntācārya’s accepted explanation here is that _vātsalya_ means not regarding the faults of one who has taken refuge as faults. Thus: “For, O Varada, in your devotees you do not perceive a fault at all” (Varadarāja-stava 20). The meaning established by etymology is to be accepted in accordance with scriptural evidence. _Svāmitva_ , lordship, is possession of the special relationship that makes it impossible for the Lord to abandon the conscious being even when that being is turned away from Him. By virtue of this relationship He brings the soul from absence of hostility and favorable orientation all the way to _kainkarya_ . Or, lordship is the cognition that everything other than oneself belongs to oneself. This exists unconditionally only in Bhagavān.
+for approaching Bhagavān, awakened in force through the _puruṣakāra_ - such as _vātsalya_ (tender affection), lordship, _sauśīlya_ (gracious condescension), and _saulabhya_ (easy accessibility) - and the qualities useful for accomplishing the required work, such as knowledge,
 </details>
 
 <details><summary>मूलम्</summary>
 
-क्वचित् श्रीमच्छब्दार्थस्य स्वरसार्थ-बाधनं साहसम् एव। न खलु विशेषण-सद्भावमात्रेणैव भगवतः प्रधान-रक्षकत्वम् प्रतिहन्यते। अतः सर्वैर् अपि आचार्यैः गुरुपरम्परानुसन्धाने पुरुषकारत्वेन पूर्वम् अनुसन्धाय पुनर् अपि शरणागतिमन्त्रोपक्रमे शरण्यत्वेनापि श्री-शब्दः प्रयुज्यते। मातुर् हि सापराधं पुत्रं प्रति पुरुषकारभूतायाः अपि पुत्र-भय-निवारणाय पुत्र-संरक्षक-विशेषणत्वं रक्षण-दशायाम् अपि उपयुज्यते एव। एवं पत्नी-गुण-विग्रहाणां यथोचितम् उपयोगो यथाशास्त्रम् अनुसन्धयः। न ह्य् एक रूप एव विशेषणानां उपयोगः स्वतन्त्रस्यापि विशेष्यभूतस्य भगवतस् स्वकार्यानुकूल-सहधर्मचारिणी-स्वरूपस्वासाधारण-विशेषणापेक्षायाम् अपि विग्रहापेक्षायाम् इव सर्वशक्तित्वं न विरुद्ध्यते। न हि पित्राज्ञानुवर्तिन्या मात्रा पुत्र-संरक्षणे पितृ-स्वातन्त्र्य-हानिः। तस्मात् श्रीमानेव नारायणः सर्वरक्षकः स एव सर्वसमाश्रयणीयश् च। एतत् सर्वम् अभिप्रेत्य उक्तम् न्यास तिलके।
+अन्यथा स्वरूपातिरिक्तस्य श्रीमत्त्वविशेषणस्यान्वयमात्रेणोपायद्वित्वप्रसङ्गे गुणविग्रहाभ्याम् उपायद्वित्वम् प्रसज्येत।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+गुणविग्रहयोर् अपि अन्योन्य-वैषम्यस्य विद्यमानत्वात् चेतनाचेतनात्मक-वैशम्य-कथनम् अस्य प्रयोजकम् एव।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+power, fullness, and capacity to attain the desired result, belong to Bhagavān denoted by the element _nara_ . Those connected with Him are called _naras_ ; He is their _ayana_ , their abode and support.
+</details>
+
+<details><summary>मूलम्</summary>
+
+गुणविग्रहयोर् अपि अन्योन्य-वैषम्यस्य विद्यमानत्वात् चेतनाचेतनात्मक-वैशम्य-कथनम् अस्य प्रयोजकम् एव।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+चेतनम् अचेतनम् द्रव्यं गुणोपायात विशेषणरूपं तद्-वैशिष्ट्यम् उपायमैक्यं न वारयति।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+This is the sense of _Nārāyaṇa_ . Of these qualities, _vātsalya_ means affection for the dependent like that of a mother for her calf ( _vatsa_ ), one who fondles and cherishes it.
+</details>
+
+<details><summary>मूलम्</summary>
+
+चेतनम् अचेतनम् द्रव्यं गुणोपायात विशेषणरूपं तद्-वैशिष्ट्यम् उपायमैक्यं न वारयति।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अन्यथा चेतनाचेतनात्मक-प्रपञ्च-विशिष्टस्य श्रीनिवासस्य भगवत उत्तरखण्डेन उपेयत्व-वचने चेतनरूप-विशेषण-सम्बन्धात् उपेयद्वित्वं प्रसज्येत।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Just as a cow, treating even the calf’s impurity as though it were something enjoyable, nourishes the calf by giving milk while striking hostile beings with her horns and the like, so Bhagavān receives with great regard even the faults of one who has sought Him and cherishes that person according to the principle: “I grant fearlessness from all beings;
+</details>
+
+<details><summary>मूलम्</summary>
+
+अन्यथा चेतनाचेतनात्मक-प्रपञ्च-विशिष्टस्य श्रीनिवासस्य भगवत उत्तरखण्डेन उपेयत्व-वचने चेतनरूप-विशेषण-सम्बन्धात् उपेयद्वित्वं प्रसज्येत।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तस्माद् उत्तरखण्डवत् पूर्वखण्डे ऽपि स्वरस-प्रसिद्ध-श्रीमच्छब्दार्थरूप-विशेषण-वैशिष्ट्याबाधेनैव निर्वाहस् सर्वानुकूलः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+this is My vow” (Rāmāyaṇa, the celebrated verse of surrender), and: “I would never abandon one who has come even with the attitude of a friend, though he possess a fault; among the good such conduct is not condemned” (Vālmīki Rāmāyaṇa 6.18.3, as cited).
+</details>
+
+<details><summary>मूलम्</summary>
+
+तस्माद् उत्तरखण्डवत् पूर्वखण्डे ऽपि स्वरस-प्रसिद्ध-श्रीमच्छब्दार्थरूप-विशेषण-वैशिष्ट्याबाधेनैव निर्वाहस् सर्वानुकूलः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+क्वचित् श्रीमच्छब्दार्थस्य स्वरसार्थ-बाधनं साहसम् एव।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Through this quality the immeasurable fear arising from one’s own accumulated offenses is removed.
+</details>
+
+<details><summary>मूलम्</summary>
+
+क्वचित् श्रीमच्छब्दार्थस्य स्वरसार्थ-बाधनं साहसम् एव।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+न खलु विशेषण-सद्भावमात्रेणैव भगवतः प्रधान-रक्षकत्वम् प्रतिहन्यते।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Vedāntācārya’s accepted explanation here is that _vātsalya_ means not regarding the faults of one who has taken refuge as faults.
+</details>
+
+<details><summary>मूलम्</summary>
+
+न खलु विशेषण-सद्भावमात्रेणैव भगवतः प्रधान-रक्षकत्वम् प्रतिहन्यते।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अतः सर्वैर् अपि आचार्यैः गुरुपरम्परानुसन्धाने पुरुषकारत्वेन पूर्वम् अनुसन्धाय पुनर् अपि शरणागतिमन्त्रोपक्रमे शरण्यत्वेनापि श्री-शब्दः प्रयुज्यते।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Thus: “For, O Varada, in your devotees you do not perceive a fault at all” (Varadarāja-stava 20).
+</details>
+
+<details><summary>मूलम्</summary>
+
+अतः सर्वैर् अपि आचार्यैः गुरुपरम्परानुसन्धाने पुरुषकारत्वेन पूर्वम् अनुसन्धाय पुनर् अपि शरणागतिमन्त्रोपक्रमे शरण्यत्वेनापि श्री-शब्दः प्रयुज्यते।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+मातुर् हि सापराधं पुत्रं प्रति पुरुषकारभूतायाः अपि पुत्र-भय-निवारणाय पुत्र-संरक्षक-विशेषणत्वं रक्षण-दशायाम् अपि उपयुज्यते एव।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+The meaning established by etymology is to be accepted in accordance with scriptural evidence.
+</details>
+
+<details><summary>मूलम्</summary>
+
+मातुर् हि सापराधं पुत्रं प्रति पुरुषकारभूतायाः अपि पुत्र-भय-निवारणाय पुत्र-संरक्षक-विशेषणत्वं रक्षण-दशायाम् अपि उपयुज्यते एव।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+एवं पत्नी-गुण-विग्रहाणां यथोचितम् उपयोगो यथाशास्त्रम् अनुसन्धयः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+_Svāmitva_ , lordship, is possession of the special relationship that makes it impossible for the Lord to abandon the conscious being even when that being is turned away from Him.
+</details>
+
+<details><summary>मूलम्</summary>
+
+एवं पत्नी-गुण-विग्रहाणां यथोचितम् उपयोगो यथाशास्त्रम् अनुसन्धयः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+न ह्य् एक रूप एव विशेषणानां उपयोगः स्वतन्त्रस्यापि विशेष्यभूतस्य भगवतस् स्वकार्यानुकूल-सहधर्मचारिणी-स्वरूपस्वासाधारण-विशेषणापेक्षायाम् अपि विग्रहापेक्षायाम् इव सर्वशक्तित्वं न विरुद्ध्यते।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+By virtue of this relationship He brings the soul from absence of hostility and favorable orientation all the way to _kainkarya_ .
+</details>
+
+<details><summary>मूलम्</summary>
+
+न ह्य् एक रूप एव विशेषणानां उपयोगः स्वतन्त्रस्यापि विशेष्यभूतस्य भगवतस् स्वकार्यानुकूल-सहधर्मचारिणी-स्वरूपस्वासाधारण-विशेषणापेक्षायाम् अपि विग्रहापेक्षायाम् इव सर्वशक्तित्वं न विरुद्ध्यते।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+न हि पित्राज्ञानुवर्तिन्या मात्रा पुत्र-संरक्षणे पितृ-स्वातन्त्र्य-हानिः।  
+तस्मात् श्रीमानेव नारायणः सर्वरक्षकः स एव सर्वसमाश्रयणीयश् च।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Or, lordship is the cognition that everything other than oneself belongs to oneself.
+</details>
+
+<details><summary>मूलम्</summary>
+
+न हि पित्राज्ञानुवर्तिन्या मात्रा पुत्र-संरक्षणे पितृ-स्वातन्त्र्य-हानिः।  
+तस्मात् श्रीमानेव नारायणः सर्वरक्षकः स एव सर्वसमाश्रयणीयश् च।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+एतत् सर्वम् अभिप्रेत्य उक्तम् न्यास तिलके।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+This exists unconditionally only in Bhagavān.
+</details>
+
+<details><summary>मूलम्</summary>
+
+एतत् सर्वम् अभिप्रेत्य उक्तम् न्यास तिलके।
 </details>
 
 </details>
@@ -3122,19 +4047,38 @@ Thus it is said: “Always remember the servitude of the self, Hari’s lordship
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यथा खलु महेन्द्र-याजिनाम् इन्द्र-विशेषणत्वेन प्रयुज्यमानस्य महत्त्वस्य न पृथग् यष्टव्यत्वं, यथा च आग्नावैष्णवे ऽपि कर्मणि अग्नाविष्ण्वोः हविरुद्देष्यत्वम् एकमेव न तु पृथक् उद्देश्यत्वं, यथा इन्द्राय वृत्रहणे पुरोडाशमेकादशकपालम् इत्यादिषु वृत्रहा-विशिष्टस्य इन्द्राय देवतात्वम् एकमेवमत्रापि लक्ष्मीविशिष्टस्य नारायणस्य शरण्यत्वम्। हविरुद्देश्य-वस्तुनि विशेषण-मात्रान्वयपरं प्रथम-दृष्टान्तोपपादनं तत्र विशेषणस्याचेतनस्यत्वात् चेतन-द्वयारन्वयं मात्रपरम् द्वितीयम् विष्णोरर्थ-प्राधान्ये सति अपि द्वन्द्वेनेतरेतरयोगाभिधानात् विशेषण-विशेष्यभानम् तत्रापि चेतनद्वय-सम्बन्धम् उपपादैइतुम् तृतीयो दृष्टान्तः। अन्यत् सुगमम् - इति तत्रोच्यते। यद्यपि प्रमाणोपपत्तिभ्याम् उपायत्वम् सिद्धम् श्रियो ऽपि, तथा भगवतो निरङ्कुशस्वातन्त्र्येण तदसाधारणम् अनिष्टनिवारणादि। इदम् एव हि उपायकृत्यं, वाल्लभ्यं च वात्सल्यादिकं श्रियो ऽप्य् असाधारणम्। उभयोः उभयत्रान्वये ऽपि असाधारणवेषेण प्रतिनियमो द्रष्टव्यः - इत्याचार्याः श्रियः पुरुषकारत्वम् एव वर्णयन्ति।
+यथा खलु महेन्द्र-याजिनाम् इन्द्र-विशेषणत्वेन प्रयुज्यमानस्य महत्त्वस्य न पृथग् यष्टव्यत्वं, यथा च आग्नावैष्णवे ऽपि कर्मणि अग्नाविष्ण्वोः हविरुद्देष्यत्वम् एकमेव न तु पृथक् उद्देश्यत्वं, यथा इन्द्राय वृत्रहणे पुरोडाशमेकादशकपालम् इत्यादिषु वृत्रहा-विशिष्टस्य इन्द्राय देवतात्वम् एकमेवमत्रापि लक्ष्मीविशिष्टस्य नारायणस्य शरण्यत्वम्। हविरुद्देश्य-वस्तुनि विशेषण-मात्रान्वयपरं प्रथम-दृष्टान्तोपपादनं तत्र विशेषणस्याचेतनस्यत्वात् चेतन-द्वयारन्वयं मात्रपरम् द्वितीयम् विष्णोरर्थ-प्राधान्ये सति अपि द्वन्द्वेनेतरेतरयोगाभिधानात् विशेषण-विशेष्यभानम् तत्रापि चेतनद्वय-सम्बन्धम् उपपादैइतुम् तृतीयो दृष्टान्तः।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 6 Sol.</summary>
 
-By this the cause that enables _vātsalya_ has been stated. This too is contemplated in the verse: “Our Lords are that divine Couple reclining upon the excellent couch formed by the body of the foremost serpent spread out in Raṅga, delighting in the play of creation, preservation, and dissolution; smiling at one another, bound together by the pleasing words of revelation - ‘Om,’ ‘That,’ ‘Sat,’ and the like - spoken by their child, the lotus-born Brahmā reclining upon the lotus of the navel” (Nyāsa-tilaka 7). _Sauśīlya_ is this: Śrī’s Lord, though the ruler of both realms, seeing His own supreme greatness and the lowliness of conscious beings, discards the thought, “Where am I, and where are they?”; He regards unobstructed intimate association with them as His own purpose, gives up the thought that such conduct has somehow diminished Him, and enters among them even though He has no need whatever of others. Thus it is said: “That the incomparable Supreme Abode, beyond reckoning even among Brahmā and Īśa, should become the younger brother of Indra by being born as Aditi’s son, and should take birth in the line of Ikṣvāku and in the line of Yadu - ah, these are indeed matters of wonder and praise!” (Atimānuṣa-stava 15). And: “I have become your kinsman” (Viṣṇu Purāṇa 5.13.12); “I regard Myself as a human being, Rāma, son of Daśaratha” (Yuddha-kāṇḍa 105.10). By this quality the fear that He is inaccessible because of His greatness is removed. _Saulabhya_ is extreme ease of attainment: although He is the Self beyond all the senses, He makes Himself an object even of the eyes, so that He may become accessible for refuge to everyone. Even when qualities such as _vātsalya_ and _sauśīlya_ , which make Him approachable, are present, distance in place and similar remoteness could still produce fear of inaccessibility; _saulabhya_ removes that fear. Such _saulabhya_ is completely manifested only in the Arcā incarnation.
+By this the cause that enables _vātsalya_ has been stated. This too is contemplated in the verse: “Our Lords are that divine Couple reclining upon the excellent couch formed by the body of the foremost serpent spread out in Raṅga, delighting in the play of creation, preservation, and dissolution; smiling at one another, bound together by the pleasing words of revelation - ‘Om,’ ‘That,’ ‘Sat,’ and the like - spoken by their child, the lotus-born Brahmā reclining upon the lotus of the navel” (Nyāsa-tilaka 7). _Sauśīlya_ is this: Śrī’s Lord, though the ruler of both realms, seeing His own supreme greatness and the lowliness of conscious beings, discards the thought, “Where am I, and where are they?”; He regards unobstructed intimate association with them as His own purpose, gives up the thought that such conduct has somehow diminished Him, and enters among them even though He has no need whatever of others. Thus it is said: “That the incomparable Supreme Abode, beyond reckoning even among Brahmā and Īśa, should become the younger brother of Indra by being born as Aditi’s son, and should take birth in the line of Ikṣvāku and in the line of Yadu - ah, these are indeed matters of wonder and praise!” (Atimānuṣa-stava 15). And: “I have become your kinsman” (Viṣṇu Purāṇa 5.13.12); “I regard Myself as a human being, Rāma, son of Daśaratha” (Yuddha-kāṇḍa 105.10).
 </details>
 
 <details><summary>मूलम्</summary>
 
-यथा खलु महेन्द्र-याजिनाम् इन्द्र-विशेषणत्वेन प्रयुज्यमानस्य महत्त्वस्य न पृथग् यष्टव्यत्वं, यथा च आग्नावैष्णवे ऽपि कर्मणि अग्नाविष्ण्वोः हविरुद्देष्यत्वम् एकमेव न तु पृथक् उद्देश्यत्वं, यथा इन्द्राय वृत्रहणे पुरोडाशमेकादशकपालम् इत्यादिषु वृत्रहा-विशिष्टस्य इन्द्राय देवतात्वम् एकमेवमत्रापि लक्ष्मीविशिष्टस्य नारायणस्य शरण्यत्वम्। हविरुद्देश्य-वस्तुनि विशेषण-मात्रान्वयपरं प्रथम-दृष्टान्तोपपादनं तत्र विशेषणस्याचेतनस्यत्वात् चेतन-द्वयारन्वयं मात्रपरम् द्वितीयम् विष्णोरर्थ-प्राधान्ये सति अपि द्वन्द्वेनेतरेतरयोगाभिधानात् विशेषण-विशेष्यभानम् तत्रापि चेतनद्वय-सम्बन्धम् उपपादैइतुम् तृतीयो दृष्टान्तः। अन्यत् सुगमम् - इति तत्रोच्यते। यद्यपि प्रमाणोपपत्तिभ्याम् उपायत्वम् सिद्धम् श्रियो ऽपि, तथा भगवतो निरङ्कुशस्वातन्त्र्येण तदसाधारणम् अनिष्टनिवारणादि। इदम् एव हि उपायकृत्यं, वाल्लभ्यं च वात्सल्यादिकं श्रियो ऽप्य् असाधारणम्। उभयोः उभयत्रान्वये ऽपि असाधारणवेषेण प्रतिनियमो द्रष्टव्यः - इत्याचार्याः श्रियः पुरुषकारत्वम् एव वर्णयन्ति।
+यथा खलु महेन्द्र-याजिनाम् इन्द्र-विशेषणत्वेन प्रयुज्यमानस्य महत्त्वस्य न पृथग् यष्टव्यत्वं, यथा च आग्नावैष्णवे ऽपि कर्मणि अग्नाविष्ण्वोः हविरुद्देष्यत्वम् एकमेव न तु पृथक् उद्देश्यत्वं, यथा इन्द्राय वृत्रहणे पुरोडाशमेकादशकपालम् इत्यादिषु वृत्रहा-विशिष्टस्य इन्द्राय देवतात्वम् एकमेवमत्रापि लक्ष्मीविशिष्टस्य नारायणस्य शरण्यत्वम्। हविरुद्देश्य-वस्तुनि विशेषण-मात्रान्वयपरं प्रथम-दृष्टान्तोपपादनं तत्र विशेषणस्याचेतनस्यत्वात् चेतन-द्वयारन्वयं मात्रपरम् द्वितीयम् विष्णोरर्थ-प्राधान्ये सति अपि द्वन्द्वेनेतरेतरयोगाभिधानात् विशेषण-विशेष्यभानम् तत्रापि चेतनद्वय-सम्बन्धम् उपपादैइतुम् तृतीयो दृष्टान्तः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अन्यत् सुगमम् - इति तत्रोच्यते। यद्यपि प्रमाणोपपत्तिभ्याम् उपायत्वम् सिद्धम् श्रियो ऽपि, तथा भगवतो निरङ्कुशस्वातन्त्र्येण तदसाधारणम् अनिष्टनिवारणादि। इदम् एव हि उपायकृत्यं, वाल्लभ्यं च वात्सल्यादिकं श्रियो ऽप्य् असाधारणम्। उभयोः उभयत्रान्वये ऽपि असाधारणवेषेण प्रतिनियमो द्रष्टव्यः - इत्याचार्याः श्रियः पुरुषकारत्वम् एव वर्णयन्ति।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+By this quality the fear that He is inaccessible because of His greatness is removed. _Saulabhya_ is extreme ease of attainment: although He is the Self beyond all the senses, He makes Himself an object even of the eyes, so that He may become accessible for refuge to everyone. Even when qualities such as _vātsalya_ and _sauśīlya_ , which make Him approachable, are present, distance in place and similar remoteness could still produce fear of inaccessibility; _saulabhya_ removes that fear. Such _saulabhya_ is completely manifested only in the Arcā incarnation.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अन्यत् सुगमम् - इति तत्रोच्यते। यद्यपि प्रमाणोपपत्तिभ्याम् उपायत्वम् सिद्धम् श्रियो ऽपि, तथा भगवतो निरङ्कुशस्वातन्त्र्येण तदसाधारणम् अनिष्टनिवारणादि। इदम् एव हि उपायकृत्यं, वाल्लभ्यं च वात्सल्यादिकं श्रियो ऽप्य् असाधारणम्। उभयोः उभयत्रान्वये ऽपि असाधारणवेषेण प्रतिनियमो द्रष्टव्यः - इत्याचार्याः श्रियः पुरुषकारत्वम् एव वर्णयन्ति।
 </details>
 
 </details>
@@ -4312,19 +5256,154 @@ as Brahman” (Chāndogya Upaniṣad 3.18.1, corresponding passage cited),
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-इत्याद्य् उत्तरम् उक्तम्। अतो दिव्यामङ्गळविग्रहस्य ज्ञानात्मकत्वात् तद्-द्रव्यात्मिकायाः नित्यविभूतेर्ज्ञानात्मकत्वम् उचितम्। ज्ञानात्मकत्वं चात्र स्वयं प्रकाशत्वम् एव ज्ञानत्वे ऽप्यात्मवदस्या निर्विषयत्वाकर्तृकत्वे युक्ते परस्मैभावाच् च धर्मभूतज्ञानवत् पराक्त्वम् उपपन्नम्। सुषुप्ति-काले धर्मभूतज्ञानवदन्धकारे सा न प्रकाशते। तथा तु ज्ञान-विषयतयैव तत्-सिद्धिः। मुक्तानां मतिवैभवे सत्यपि सा तन्निरपेक्षा आत्मस्वरूपवत्। इयं च पञ्चोपनिषत्प्रतिपाद्य-पञ्चभूतेऽन्द्रियवति नित्यमुक्तेश्वराणामिच्छानुरूपशरीरेन्द्रियप्राणविषयरूपेणावतिष्ठते। त्रिगुणवदियमपि चतुर्विंशति-तत्वात्मिकेति केचिदाचार्याः तथापि तेषां न प्रकृतिविकृतिभावः। दिव्यमङ्गलविग्रहादेर्नित्यत्व-श्रवणात् तत्र शरीरादीनां संस्थानानि प्रायशः प्राकृत-तुल्यानि पाण्यदि-श्रवणादिन्द्रिय-सिद्धिः।
+इत्याद्य् उत्तरम् उक्तम्।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 6 Sol.</summary>
 
-the statement that the feet are the means is only an injunction to superimpose a certain vision. Not so. In relation to a master, grasping the feet is precisely what is appropriate for a servant. Although Bhagavān’s essential nature is auspicious, because that nature in abstraction affords no concrete support for meditation, a particular divine bodily form becomes the support of our contemplation. “Grasping the feet is indeed not to be transgressed” is well known in both worldly and Vedic usage. Therefore, because grasping the feet is especially appropriate, gives support to the mind of the one who has sought refuge, and awakens compassion, Bhagavān endowed with His auspicious body is to be contemplated as the refuge specifically through the two feet. Hence it is entirely proper for the word “refuge” to be used even of the feet, which are attributes of Him. Although the word _śaraṇa_ can denote a house or a protector, here its meaning “means” is to be taken. Thus it is said: “The word _śaraṇa_ is used in the senses of a means, a house, and a protector; in the present context it denotes the means alone” (Ahirbudhnya Saṃhitā 37.29). To be a means is to be the cause of obtaining what is desired and avoiding what is undesired. What is desired and undesired differs according to the aspirant. For the seeker of liberation, the desired includes travel by the path beginning with light, attainment of Paramapada, vision of the Supreme Self, experience of His qualities, _kainkarya_ , and the like. The undesired includes ignorance, attachment, aversion, merit and sin insofar as they bind, material embodiment, the body, and the threefold afflictions beginning with _ādhyātmika_ .
+the statement that the feet are the means is only an injunction to superimpose a certain vision.
 </details>
 
 <details><summary>मूलम्</summary>
 
-इत्याद्य् उत्तरम् उक्तम्। अतो दिव्यामङ्गळविग्रहस्य ज्ञानात्मकत्वात् तद्-द्रव्यात्मिकायाः नित्यविभूतेर्ज्ञानात्मकत्वम् उचितम्। ज्ञानात्मकत्वं चात्र स्वयं प्रकाशत्वम् एव ज्ञानत्वे ऽप्यात्मवदस्या निर्विषयत्वाकर्तृकत्वे युक्ते परस्मैभावाच् च धर्मभूतज्ञानवत् पराक्त्वम् उपपन्नम्। सुषुप्ति-काले धर्मभूतज्ञानवदन्धकारे सा न प्रकाशते। तथा तु ज्ञान-विषयतयैव तत्-सिद्धिः। मुक्तानां मतिवैभवे सत्यपि सा तन्निरपेक्षा आत्मस्वरूपवत्। इयं च पञ्चोपनिषत्प्रतिपाद्य-पञ्चभूतेऽन्द्रियवति नित्यमुक्तेश्वराणामिच्छानुरूपशरीरेन्द्रियप्राणविषयरूपेणावतिष्ठते। त्रिगुणवदियमपि चतुर्विंशति-तत्वात्मिकेति केचिदाचार्याः तथापि तेषां न प्रकृतिविकृतिभावः। दिव्यमङ्गलविग्रहादेर्नित्यत्व-श्रवणात् तत्र शरीरादीनां संस्थानानि प्रायशः प्राकृत-तुल्यानि पाण्यदि-श्रवणादिन्द्रिय-सिद्धिः।
+इत्याद्य् उत्तरम् उक्तम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अतो दिव्यामङ्गळविग्रहस्य ज्ञानात्मकत्वात् तद्-द्रव्यात्मिकायाः नित्यविभूतेर्ज्ञानात्मकत्वम् उचितम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Not so. In relation to a master, grasping the feet is precisely what is appropriate for a servant. Although Bhagavān’s essential nature is auspicious, because that nature in abstraction affords no concrete support for meditation, a particular divine bodily form becomes the support of our contemplation.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अतो दिव्यामङ्गळविग्रहस्य ज्ञानात्मकत्वात् तद्-द्रव्यात्मिकायाः नित्यविभूतेर्ज्ञानात्मकत्वम् उचितम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+ज्ञानात्मकत्वं चात्र स्वयं प्रकाशत्वम् एव ज्ञानत्वे ऽप्यात्मवदस्या निर्विषयत्वाकर्तृकत्वे युक्ते परस्मैभावाच् च धर्मभूतज्ञानवत् पराक्त्वम् उपपन्नम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+“Grasping the feet is indeed not to be transgressed” is well known in both worldly and Vedic usage. Therefore, because grasping the feet is especially appropriate, gives support to the mind of the one who has sought refuge, and awakens compassion, Bhagavān endowed with His auspicious body is to be contemplated as the refuge specifically through the two feet.
+</details>
+
+<details><summary>मूलम्</summary>
+
+ज्ञानात्मकत्वं चात्र स्वयं प्रकाशत्वम् एव ज्ञानत्वे ऽप्यात्मवदस्या निर्विषयत्वाकर्तृकत्वे युक्ते परस्मैभावाच् च धर्मभूतज्ञानवत् पराक्त्वम् उपपन्नम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+सुषुप्ति-काले धर्मभूतज्ञानवदन्धकारे सा न प्रकाशते।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Hence it is entirely proper for the word “refuge” to be used even of the feet, which are attributes of Him.
+</details>
+
+<details><summary>मूलम्</summary>
+
+सुषुप्ति-काले धर्मभूतज्ञानवदन्धकारे सा न प्रकाशते।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तथा तु ज्ञान-विषयतयैव तत्-सिद्धिः।  
+मुक्तानां मतिवैभवे सत्यपि सा तन्निरपेक्षा आत्मस्वरूपवत्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Although the word _śaraṇa_ can denote a house or a protector, here its meaning “means” is to be taken. Thus it is said: “The word _śaraṇa_ is used in the senses of a means, a house, and a protector;
+</details>
+
+<details><summary>मूलम्</summary>
+
+तथा तु ज्ञान-विषयतयैव तत्-सिद्धिः।  
+मुक्तानां मतिवैभवे सत्यपि सा तन्निरपेक्षा आत्मस्वरूपवत्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+इयं च पञ्चोपनिषत्प्रतिपाद्य-पञ्चभूतेऽन्द्रियवति नित्यमुक्तेश्वराणामिच्छानुरूपशरीरेन्द्रियप्राणविषयरूपेणावतिष्ठते।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+in the present context it denotes the means alone” (Ahirbudhnya Saṃhitā 37.29). To be a means is to be the cause of obtaining what is desired and avoiding what is undesired. What is desired and undesired differs according to the aspirant.
+</details>
+
+<details><summary>मूलम्</summary>
+
+इयं च पञ्चोपनिषत्प्रतिपाद्य-पञ्चभूतेऽन्द्रियवति नित्यमुक्तेश्वराणामिच्छानुरूपशरीरेन्द्रियप्राणविषयरूपेणावतिष्ठते।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+त्रिगुणवदियमपि चतुर्विंशति-तत्वात्मिकेति केचिदाचार्याः तथापि तेषां न प्रकृतिविकृतिभावः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+For the seeker of liberation, the desired includes travel by the path beginning with light, attainment of Paramapada, vision of the Supreme Self, experience of His qualities, _kainkarya_ , and the like.
+</details>
+
+<details><summary>मूलम्</summary>
+
+त्रिगुणवदियमपि चतुर्विंशति-तत्वात्मिकेति केचिदाचार्याः तथापि तेषां न प्रकृतिविकृतिभावः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+दिव्यमङ्गलविग्रहादेर्नित्यत्व-श्रवणात् तत्र शरीरादीनां संस्थानानि प्रायशः प्राकृत-तुल्यानि पाण्यदि-श्रवणादिन्द्रिय-सिद्धिः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+The undesired includes ignorance, attachment, aversion, merit and sin insofar as they bind, material embodiment, the body, and the threefold afflictions beginning with _ādhyātmika_ .
+</details>
+
+<details><summary>मूलम्</summary>
+
+दिव्यमङ्गलविग्रहादेर्नित्यत्व-श्रवणात् तत्र शरीरादीनां संस्थानानि प्रायशः प्राकृत-तुल्यानि पाण्यदि-श्रवणादिन्द्रिय-सिद्धिः।
 </details>
 
 </details>
@@ -4388,19 +5467,118 @@ So the Ācāryas declare. <a id="section-2-9"></a> Now, by the word _prapadye_ ,
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-इति। अयं च ज्ञान-शक्ति-बलैश्वर्य-वीर्य-तेजः-परिपूर्णो नित्योदित-शान्तोदितादि-विभागवान्। व्यूहो नाम परवासुदेव-सङ्कर्षणप्रद्युम्नानिरुद्धरूपेण जायमानो विभाग-विशेषः। चतुर्णाम् चैषां कृतादि-युगभेदेन सित-रक्त-पीत-कृष्ण-वर्णाः परिवृत्य भवन्ति। अत्र पररूपे व्यूहवासुदेवे च षाड्गुण्यप्रकाश-साम्यो व्यूहपक्षो ऽपि क्वचित्क्वचिदभिधीयते। सङ्कर्षणादिषु त्रिषु व्यूहेषु द्वौ द्वौ गुणावभिव्यज्येते। तत्र सङ्कर्षणो ज्ञान-बलयुक्तो जीव-तत्त्वम् अधिष्ठाय तत्-प्रधानाद्विविच्य प्रद्युम्नावस्थावान् शास्त्रप्रवर्तनं जगत्संहारं च करोति।
+इति।
+
+अयं च ज्ञान-शक्ति-बलैश्वर्य-वीर्य-तेजः-परिपूर्णो नित्योदित-शान्तोदितादि-विभागवान्।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 6 Sol.</summary>
 
-Although, according to statements such as “Those who say, ‘Become my refuge’” (Viṣṇu Purāṇa 3.7.33) and “Añjali is the supreme seal” (Viṣṇu Saṃhitā 7.2), each one of these by itself can possess efficacy for the fruit, nevertheless, for full qualification, they should be combined. Among them, by the principle “liberation is through knowledge,” the mental element is primary. This special act of understanding arises from knowledge of one’s _ananyārha-śeṣatva_ , excludes all other means, and takes the form of consenting to Bhagavān’s role as protector. Though performed once, it is free from failure and delay; it belongs to all qualified persons; it does not depend upon the final remembrance at death; it is easy to perform; it contains a request; and it takes the form of firm determination. Alternatively, since verbal roots of motion can, by the grammatical maxim that verbs of motion extend to cognition, denote an act of understanding, and since the prefix _pra-_ conveys intensity, _prapadye_ denotes great confidence ( _mahā-viśvāsa_ ).
+Although, according to statements such as “Those who say, ‘Become my refuge’” (Viṣṇu Purāṇa 3.7.33) and “Añjali is the supreme seal” (Viṣṇu Saṃhitā 7.2), each one of these by itself can possess efficacy for the fruit,
 </details>
 
 <details><summary>मूलम्</summary>
 
-इति। अयं च ज्ञान-शक्ति-बलैश्वर्य-वीर्य-तेजः-परिपूर्णो नित्योदित-शान्तोदितादि-विभागवान्। व्यूहो नाम परवासुदेव-सङ्कर्षणप्रद्युम्नानिरुद्धरूपेण जायमानो विभाग-विशेषः। चतुर्णाम् चैषां कृतादि-युगभेदेन सित-रक्त-पीत-कृष्ण-वर्णाः परिवृत्य भवन्ति। अत्र पररूपे व्यूहवासुदेवे च षाड्गुण्यप्रकाश-साम्यो व्यूहपक्षो ऽपि क्वचित्क्वचिदभिधीयते। सङ्कर्षणादिषु त्रिषु व्यूहेषु द्वौ द्वौ गुणावभिव्यज्येते। तत्र सङ्कर्षणो ज्ञान-बलयुक्तो जीव-तत्त्वम् अधिष्ठाय तत्-प्रधानाद्विविच्य प्रद्युम्नावस्थावान् शास्त्रप्रवर्तनं जगत्संहारं च करोति।
+इति।
+
+अयं च ज्ञान-शक्ति-बलैश्वर्य-वीर्य-तेजः-परिपूर्णो नित्योदित-शान्तोदितादि-विभागवान्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+व्यूहो नाम परवासुदेव-सङ्कर्षणप्रद्युम्नानिरुद्धरूपेण जायमानो विभाग-विशेषः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+nevertheless, for full qualification, they should be combined. Among them, by the principle “liberation is through knowledge,” the mental element is primary.
+</details>
+
+<details><summary>मूलम्</summary>
+
+व्यूहो नाम परवासुदेव-सङ्कर्षणप्रद्युम्नानिरुद्धरूपेण जायमानो विभाग-विशेषः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+चतुर्णाम् चैषां कृतादि-युगभेदेन सित-रक्त-पीत-कृष्ण-वर्णाः परिवृत्य भवन्ति।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+This special act of understanding arises from knowledge of one’s _ananyārha-śeṣatva_ , excludes all other means, and takes the form of consenting to Bhagavān’s role as protector.
+</details>
+
+<details><summary>मूलम्</summary>
+
+चतुर्णाम् चैषां कृतादि-युगभेदेन सित-रक्त-पीत-कृष्ण-वर्णाः परिवृत्य भवन्ति।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अत्र पररूपे व्यूहवासुदेवे च षाड्गुण्यप्रकाश-साम्यो व्यूहपक्षो ऽपि क्वचित्क्वचिदभिधीयते।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Though performed once, it is free from failure and delay; it belongs to all qualified persons; it does not depend upon the final remembrance at death;
+</details>
+
+<details><summary>मूलम्</summary>
+
+अत्र पररूपे व्यूहवासुदेवे च षाड्गुण्यप्रकाश-साम्यो व्यूहपक्षो ऽपि क्वचित्क्वचिदभिधीयते।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+सङ्कर्षणादिषु त्रिषु व्यूहेषु द्वौ द्वौ गुणावभिव्यज्येते।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+it is easy to perform; it contains a request; and it takes the form of firm determination.
+</details>
+
+<details><summary>मूलम्</summary>
+
+सङ्कर्षणादिषु त्रिषु व्यूहेषु द्वौ द्वौ गुणावभिव्यज्येते।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तत्र सङ्कर्षणो ज्ञान-बलयुक्तो जीव-तत्त्वम् अधिष्ठाय तत्-प्रधानाद्विविच्य प्रद्युम्नावस्थावान् शास्त्रप्रवर्तनं जगत्संहारं च करोति।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Alternatively, since verbal roots of motion can, by the grammatical maxim that verbs of motion extend to cognition, denote an act of understanding, and since the prefix _pra-_ conveys intensity, _prapadye_ denotes great confidence ( _mahā-viśvāsa_ ).
+</details>
+
+<details><summary>मूलम्</summary>
+
+तत्र सङ्कर्षणो ज्ञान-बलयुक्तो जीव-तत्त्वम् अधिष्ठाय तत्-प्रधानाद्विविच्य प्रद्युम्नावस्थावान् शास्त्रप्रवर्तनं जगत्संहारं च करोति।
 </details>
 
 </details>
@@ -4582,19 +5760,116 @@ Here too the meaning is to be explained as above. Nor should one argue, from the
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अर्चावतारस् तु परव्यूहादि-लक्षणैः सह स्वयंव्यक्त-दैवार्षादि-भेदेन देश-कालादि-विप्रकर्षाभावेन मांस-चक्षुषाम् अपि अनुभवितुं योग्यं अवतारान्तरम्। दैवादिष्व् अपि विशिष्ठ-प्रतिष्ठानन्तरं प्रसादोन्मुखेश्वर-सङ्कल्पाधीनम् अप्राकृतत्वम् अनुसन्धयम्। प्राकृताप्राकृत-संसर्गो ऽपि नानुपपन्नम्। अन्यथा प्राकृतलोकेषु भगवदवतरणं परमपदेप्यर्चिरादि-मार्गेण वैदिकपुत्रादेर्वागमनं कधं घटेत। हृत्पुंडरीकगतस्यवान्तर्यामिणो दिव्यमङ्गलविग्रह - इति। अतो ऽर्चावतारः सुलभ - इति स एव प्रपत्तव्य - इति। अस्य सौलभ्यं च बहुशः प्रतिपाद्यते।
+अर्चावतारस् तु परव्यूहादि-लक्षणैः सह स्वयंव्यक्त-दैवार्षादि-भेदेन देश-कालादि-विप्रकर्षाभावेन मांस-चक्षुषाम् अपि अनुभवितुं योग्यं अवतारान्तरम्।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 6 Sol.</summary>
 
-(Lakṣmī Tantra 17.74). Thus the description as “sixfold” is to be taken secondarily: one principal act plus five limbs. Nor does the statement “Prapatti has no dependence whatsoever upon another [means]” (Sanatkumāra Saṃhitā) contradict the teaching of auxiliaries such as favorable resolve. Though it conveys generally that prapatti is independent of another _means_ , it must be understood, like the statement “the city is without distinction,” in light of further sentences: the absence of dependence concerns acts other than the limbs taught by the relevant scripture, not the absence of its own constitutive auxiliaries. With all this in mind the _Nyāsa-viṃśati_ says: “When a helpless person places whatever requires protection with one skilled in protecting it, ordinary experience itself makes very clear that a petition is joined with auxiliaries. Therefore the statement that no other means is required removes only the status of an independent additional act; it does not remove the limbs.
+(Lakṣmī Tantra 17.74). Thus the description as “sixfold” is to be taken secondarily: one principal act plus five limbs. Nor does the statement “Prapatti has no dependence whatsoever upon another [means]” (Sanatkumāra Saṃhitā) contradict the teaching of auxiliaries such as favorable resolve.
 </details>
 
 <details><summary>मूलम्</summary>
 
-अर्चावतारस् तु परव्यूहादि-लक्षणैः सह स्वयंव्यक्त-दैवार्षादि-भेदेन देश-कालादि-विप्रकर्षाभावेन मांस-चक्षुषाम् अपि अनुभवितुं योग्यं अवतारान्तरम्। दैवादिष्व् अपि विशिष्ठ-प्रतिष्ठानन्तरं प्रसादोन्मुखेश्वर-सङ्कल्पाधीनम् अप्राकृतत्वम् अनुसन्धयम्। प्राकृताप्राकृत-संसर्गो ऽपि नानुपपन्नम्। अन्यथा प्राकृतलोकेषु भगवदवतरणं परमपदेप्यर्चिरादि-मार्गेण वैदिकपुत्रादेर्वागमनं कधं घटेत। हृत्पुंडरीकगतस्यवान्तर्यामिणो दिव्यमङ्गलविग्रह - इति। अतो ऽर्चावतारः सुलभ - इति स एव प्रपत्तव्य - इति। अस्य सौलभ्यं च बहुशः प्रतिपाद्यते।
+अर्चावतारस् तु परव्यूहादि-लक्षणैः सह स्वयंव्यक्त-दैवार्षादि-भेदेन देश-कालादि-विप्रकर्षाभावेन मांस-चक्षुषाम् अपि अनुभवितुं योग्यं अवतारान्तरम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+दैवादिष्व् अपि विशिष्ठ-प्रतिष्ठानन्तरं प्रसादोन्मुखेश्वर-सङ्कल्पाधीनम् अप्राकृतत्वम् अनुसन्धयम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Though it conveys generally that prapatti is independent of another _means_ , it must be understood,
+</details>
+
+<details><summary>मूलम्</summary>
+
+दैवादिष्व् अपि विशिष्ठ-प्रतिष्ठानन्तरं प्रसादोन्मुखेश्वर-सङ्कल्पाधीनम् अप्राकृतत्वम् अनुसन्धयम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+प्राकृताप्राकृत-संसर्गो ऽपि नानुपपन्नम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+like the statement “the city is without distinction,” in light of further sentences:
+</details>
+
+<details><summary>मूलम्</summary>
+
+प्राकृताप्राकृत-संसर्गो ऽपि नानुपपन्नम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अन्यथा प्राकृतलोकेषु भगवदवतरणं परमपदेप्यर्चिरादि-मार्गेण वैदिकपुत्रादेर्वागमनं कधं घटेत।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+the absence of dependence concerns acts other than the limbs taught by the relevant scripture, not the absence of its own constitutive auxiliaries. With all this in mind the _Nyāsa-viṃśati_ says:
+</details>
+
+<details><summary>मूलम्</summary>
+
+अन्यथा प्राकृतलोकेषु भगवदवतरणं परमपदेप्यर्चिरादि-मार्गेण वैदिकपुत्रादेर्वागमनं कधं घटेत।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+हृत्पुंडरीकगतस्यवान्तर्यामिणो दिव्यमङ्गलविग्रह - इति।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+“When a helpless person places whatever requires protection with one skilled in protecting it, ordinary experience itself makes very clear that a petition is joined with auxiliaries.
+</details>
+
+<details><summary>मूलम्</summary>
+
+हृत्पुंडरीकगतस्यवान्तर्यामिणो दिव्यमङ्गलविग्रह - इति।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अतो ऽर्चावतारः सुलभ - इति स एव प्रपत्तव्य - इति।  
+अस्य सौलभ्यं च बहुशः प्रतिपाद्यते।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Therefore the statement that no other means is required removes only the status of an independent additional act; it does not remove the limbs.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अतो ऽर्चावतारः सुलभ - इति स एव प्रपत्तव्य - इति।  
+अस्य सौलभ्यं च बहुशः प्रतिपाद्यते।
 </details>
 
 </details>
@@ -5132,19 +6407,137 @@ Scripture explicitly says:
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-इति। अत्र जगत्कारणत्वं चानुसन्धयम्। एते च गुणाः शरण्य-विषय-महाविश्वासोत्पादकाः इत्यत्रानुसन्धीयन्ते। नारायण-पदस्य स्वरूप-रूप-गुण-विभूति-प्रकाशकत्वे ऽपि गोबलिवर्दन्यायात् गुणपरत्वम् उक्तम्। शेषभूतस्य शेषि-विषये चरण-ग्रहणम् एव समुचितं इति चरणौ इति पदेन प्रतीयते। अनेन विग्रहो ऽप्युपलक्षित इति। तद्-वैलक्षण्यस्यैव पूर्वोक्त-गुणनिरपेक्षं परमपुरुषार्थ-साधकत्वमस्तत्याचार्याः चरणौ एव श्रीमत्पदोक्त-पुरुषकारभूतया कमलया नारायणपदोक्त-गुणविशिष्टनारायणेन वा परित्यागे ऽपि स्व-वैलक्षण्यातिशयेन समाश्रित-संरक्षणं कुरुतः। यथा मातुर् हि अवयवान्तरेषु सत्स्वपि स्तनन्धयस्य स्तनयोर् एव उपजीव्यत्वं एवं समाश्रितस्य चरणाववर्जनीयोपायः। तद् उक्तम्।
+इति।
+
+अत्र जगत्कारणत्वं चानुसन्धयम्।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 6 Sol.</summary>
 
-One who has placed in Me what was to be done becomes one whose task is accomplished” (Sātyaki Tantra). This prapatti is taught as an independent means, for revelation separately states its causality for liberation: “Desiring liberation, I take refuge” (Śvetāśvatara Upaniṣad 6.18). Elsewhere the essential forms of action are listed: truth, austerity, tranquility, giving, dharma, procreation, the sacred fires, Agnihotra, sacrifice, mental discipline, and nyāsa. There “mental” gathers together knowledge and bhakti, while _nyāsa_ separately denotes prapatti. Then scripture declares “Nyāsa is Brahman” (Mahānārāyaṇa Upaniṣad 62), using co-reference with Brahman because nyāsa has preeminence as the means to Brahman, and adds: “These are indeed lower austerities; nyāsa alone surpassed them,” thereby declaring its superiority over all the other means. Later, after distinguishing truth and the rest through statements beginning “Therefore they say truth is supreme” (Mahānārāyaṇa Upaniṣad 50), it says: “The wise call nyāsa Brahman” (Mahānārāyaṇa Upaniṣad 51), teaching prapadana as the means to Bhagavān; and “therefore they say that nyāsa exceeds all these austerities,” establishing its excellence beyond the other means. The Dvaya, once performed, bestows all its fruits through that single performance.
+One who has placed in Me what was to be done becomes one whose task is accomplished” (Sātyaki Tantra).
 </details>
 
 <details><summary>मूलम्</summary>
 
-इति। अत्र जगत्कारणत्वं चानुसन्धयम्। एते च गुणाः शरण्य-विषय-महाविश्वासोत्पादकाः इत्यत्रानुसन्धीयन्ते। नारायण-पदस्य स्वरूप-रूप-गुण-विभूति-प्रकाशकत्वे ऽपि गोबलिवर्दन्यायात् गुणपरत्वम् उक्तम्। शेषभूतस्य शेषि-विषये चरण-ग्रहणम् एव समुचितं इति चरणौ इति पदेन प्रतीयते। अनेन विग्रहो ऽप्युपलक्षित इति। तद्-वैलक्षण्यस्यैव पूर्वोक्त-गुणनिरपेक्षं परमपुरुषार्थ-साधकत्वमस्तत्याचार्याः चरणौ एव श्रीमत्पदोक्त-पुरुषकारभूतया कमलया नारायणपदोक्त-गुणविशिष्टनारायणेन वा परित्यागे ऽपि स्व-वैलक्षण्यातिशयेन समाश्रित-संरक्षणं कुरुतः। यथा मातुर् हि अवयवान्तरेषु सत्स्वपि स्तनन्धयस्य स्तनयोर् एव उपजीव्यत्वं एवं समाश्रितस्य चरणाववर्जनीयोपायः। तद् उक्तम्।
+इति।
+
+अत्र जगत्कारणत्वं चानुसन्धयम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+एते च गुणाः शरण्य-विषय-महाविश्वासोत्पादकाः इत्यत्रानुसन्धीयन्ते।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+This prapatti is taught as an independent means, for revelation separately states its causality for liberation: “Desiring liberation, I take refuge” (Śvetāśvatara Upaniṣad 6.18).
+</details>
+
+<details><summary>मूलम्</summary>
+
+एते च गुणाः शरण्य-विषय-महाविश्वासोत्पादकाः इत्यत्रानुसन्धीयन्ते।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नारायण-पदस्य स्वरूप-रूप-गुण-विभूति-प्रकाशकत्वे ऽपि गोबलिवर्दन्यायात् गुणपरत्वम् उक्तम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Elsewhere the essential forms of action are listed: truth, austerity, tranquility, giving, dharma, procreation, the sacred fires, Agnihotra, sacrifice, mental discipline, and nyāsa.
+</details>
+
+<details><summary>मूलम्</summary>
+
+नारायण-पदस्य स्वरूप-रूप-गुण-विभूति-प्रकाशकत्वे ऽपि गोबलिवर्दन्यायात् गुणपरत्वम् उक्तम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+शेषभूतस्य शेषि-विषये चरण-ग्रहणम् एव समुचितं इति चरणौ इति पदेन प्रतीयते।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+There “mental” gathers together knowledge and bhakti, while _nyāsa_ separately denotes prapatti.
+</details>
+
+<details><summary>मूलम्</summary>
+
+शेषभूतस्य शेषि-विषये चरण-ग्रहणम् एव समुचितं इति चरणौ इति पदेन प्रतीयते।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अनेन विग्रहो ऽप्युपलक्षित इति।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Then scripture declares “Nyāsa is Brahman” (Mahānārāyaṇa Upaniṣad 62),
+</details>
+
+<details><summary>मूलम्</summary>
+
+अनेन विग्रहो ऽप्युपलक्षित इति।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तद्-वैलक्षण्यस्यैव पूर्वोक्त-गुणनिरपेक्षं परमपुरुषार्थ-साधकत्वमस्तत्याचार्याः चरणौ एव श्रीमत्पदोक्त-पुरुषकारभूतया कमलया नारायणपदोक्त-गुणविशिष्टनारायणेन वा परित्यागे ऽपि स्व-वैलक्षण्यातिशयेन समाश्रित-संरक्षणं कुरुतः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+using co-reference with Brahman because nyāsa has preeminence as the means to Brahman, and adds: “These are indeed lower austerities; nyāsa alone surpassed them,” thereby declaring its superiority over all the other means. Later, after distinguishing truth and the rest through statements beginning “Therefore they say truth is supreme” (Mahānārāyaṇa Upaniṣad 50), it says: “The wise call nyāsa Brahman” (Mahānārāyaṇa Upaniṣad 51), teaching prapadana as the means to Bhagavān;
+</details>
+
+<details><summary>मूलम्</summary>
+
+तद्-वैलक्षण्यस्यैव पूर्वोक्त-गुणनिरपेक्षं परमपुरुषार्थ-साधकत्वमस्तत्याचार्याः चरणौ एव श्रीमत्पदोक्त-पुरुषकारभूतया कमलया नारायणपदोक्त-गुणविशिष्टनारायणेन वा परित्यागे ऽपि स्व-वैलक्षण्यातिशयेन समाश्रित-संरक्षणं कुरुतः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यथा मातुर् हि अवयवान्तरेषु सत्स्वपि स्तनन्धयस्य स्तनयोर् एव उपजीव्यत्वं एवं समाश्रितस्य चरणाववर्जनीयोपायः। तद् उक्तम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+and “therefore they say that nyāsa exceeds all these austerities,” establishing its excellence beyond the other means. The Dvaya, once performed, bestows all its fruits through that single performance.
+</details>
+
+<details><summary>मूलम्</summary>
+
+यथा मातुर् हि अवयवान्तरेषु सत्स्वपि स्तनन्धयस्य स्तनयोर् एव उपजीव्यत्वं एवं समाश्रितस्य चरणाववर्जनीयोपायः। तद् उक्तम्।
 </details>
 
 </details>
@@ -5598,19 +6991,99 @@ That goal is service at the lotus-feet of the Lord of Śrī, the Lord of all. Th
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-इति धातुना गत्यर्थाः बुद्ध्यर्था इति न्यायेन बुद्धेर् अभिधानात्। उपसर्गेण प्रकर्षाभिधानात् प्रपद्य इति महाविश्वास उच्यते। अयं च भरन्यासोपलक्षकः। ननु प्रपद्य इति महाध्यवसायो ऽभिधीयते। तेन महाविश्वासम् एवात्र वक्तव्यं न तु भरन्यासः। तस्माद् भगवान् शरणम् इत्य् उपायाध्यवसायम् अन्तरेण भरन्यासात्मकं कर्तव्यान्तरं न किञ्चद् उपलभ्यत - इति चेद्, उच्यते - प्रपत्ति-शास्त्रेषु सर्वत्र साङ्गस्यैवात्मरक्षा-भरसमर्पणस्य प्रपत्तित्वेनोपादानात् परिकर-पञ्चकोपेतं भरन्यासात्मकं प्रपदनम् एवानुष्ठेयम् इति निर्णीतम्। एवं च सति विध्य्-अनुसारेणैवानुष्ठेयार्थ-प्रकाशक-मन्त्रार्थस्य निर्णीतव्यत्वात् विश्वास-वाचकोप्य् अयं शब्दः प्रपदनस्य विश्वासाङ्गकत्वात् स्वयञ्चाध्यवसायरूपत्वात् विश्वासपूर्वकात्मीय-भरन्यासम् एव प्रतिपादयति। लोक-वेदयोर् मदीयं सर्वम् अपि भयं निवार्योपायान्तर-स्थाने स्वयम् एव स्थित्वा स्वस्मिन् निक्षिप्त-भरस् त्वम् एव सर्व-रक्षाङ्कुर्व् इति हि प्रपत्ति-शास्त्रानुष्ठान-प्रक्रिया। अतः एवोच्यते।
+इति धातुना गत्यर्थाः बुद्ध्यर्था इति न्यायेन बुद्धेर् अभिधानात्।  
+उपसर्गेण प्रकर्षाभिधानात् प्रपद्य इति महाविश्वास उच्यते। अयं च भरन्यासोपलक्षकः।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 6 Sol.</summary>
 
-The existent means is Īśvara; prapatti is the means to be performed. The fruit produced through both is likewise twofold in sequence: attainment of Bhagavān and service to Him. Although the means taught in the first sentence can in principle be used for four kinds of fruits, the text here teaches the supreme human end alone; hence the means too is understood here specifically with reference to that highest fruit. Just as the aspirant, because he has no other refuge, abandons karma, jñāna, and bhakti when these are conceived as independent saving means and relies instead upon the already existent Means, so at the stage of praying for the goal, because enjoyment of any other end is contrary to the soul’s nature as existing for Him alone, one must abandon lesser goals such as sovereignty and isolated self-enjoyment ( _kaivalya_ ) and pray only for the supreme goal. Other goals are censured in passages beginning “These enjoyments…” (Varadarāja-stava 81). Elsewhere too one finds the lament: “Though the Lord is the giver of all things to those who have bowed to Him even once; though He is the indwelling Self of every embodied being and hence always near; though He is taught by the Upaniṣads as the protector of all; though He is the fortune that had long gone unexperienced; though, endowed with compassion and every excellence, He stands ready to be made the refuge - alas, why does my wretched craving, swollen by thoughts of harmful sense-objects, never cease? Ah, I am ruined!” (Nyāsa-tilaka 23). This expresses grief that, even when Bhagavān - giver of all, ever present as the Self of every body, revealed in Vedānta as protector of all, discovered as long-unexperienced good fortune, and richly endowed with compassion - is available as the object of surrender, one’s evil longing for poisonous sense-objects still does not cease.
+The existent means is Īśvara; prapatti is the means to be performed. The fruit produced through both is likewise twofold in sequence: attainment of Bhagavān and service to Him.
 </details>
 
 <details><summary>मूलम्</summary>
 
-इति धातुना गत्यर्थाः बुद्ध्यर्था इति न्यायेन बुद्धेर् अभिधानात्। उपसर्गेण प्रकर्षाभिधानात् प्रपद्य इति महाविश्वास उच्यते। अयं च भरन्यासोपलक्षकः। ननु प्रपद्य इति महाध्यवसायो ऽभिधीयते। तेन महाविश्वासम् एवात्र वक्तव्यं न तु भरन्यासः। तस्माद् भगवान् शरणम् इत्य् उपायाध्यवसायम् अन्तरेण भरन्यासात्मकं कर्तव्यान्तरं न किञ्चद् उपलभ्यत - इति चेद्, उच्यते - प्रपत्ति-शास्त्रेषु सर्वत्र साङ्गस्यैवात्मरक्षा-भरसमर्पणस्य प्रपत्तित्वेनोपादानात् परिकर-पञ्चकोपेतं भरन्यासात्मकं प्रपदनम् एवानुष्ठेयम् इति निर्णीतम्। एवं च सति विध्य्-अनुसारेणैवानुष्ठेयार्थ-प्रकाशक-मन्त्रार्थस्य निर्णीतव्यत्वात् विश्वास-वाचकोप्य् अयं शब्दः प्रपदनस्य विश्वासाङ्गकत्वात् स्वयञ्चाध्यवसायरूपत्वात् विश्वासपूर्वकात्मीय-भरन्यासम् एव प्रतिपादयति। लोक-वेदयोर् मदीयं सर्वम् अपि भयं निवार्योपायान्तर-स्थाने स्वयम् एव स्थित्वा स्वस्मिन् निक्षिप्त-भरस् त्वम् एव सर्व-रक्षाङ्कुर्व् इति हि प्रपत्ति-शास्त्रानुष्ठान-प्रक्रिया। अतः एवोच्यते।
+इति धातुना गत्यर्थाः बुद्ध्यर्था इति न्यायेन बुद्धेर् अभिधानात्।  
+उपसर्गेण प्रकर्षाभिधानात् प्रपद्य इति महाविश्वास उच्यते। अयं च भरन्यासोपलक्षकः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+ननु प्रपद्य इति महाध्यवसायो ऽभिधीयते।  
+तेन महाविश्वासम् एवात्र वक्तव्यं न तु भरन्यासः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Although the means taught in the first sentence can in principle be used for four kinds of fruits, the text here teaches the supreme human end alone; hence the means too is understood here specifically with reference to that highest fruit.
+</details>
+
+<details><summary>मूलम्</summary>
+
+ननु प्रपद्य इति महाध्यवसायो ऽभिधीयते।  
+तेन महाविश्वासम् एवात्र वक्तव्यं न तु भरन्यासः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तस्माद् भगवान् शरणम् इत्य् उपायाध्यवसायम् अन्तरेण भरन्यासात्मकं कर्तव्यान्तरं न किञ्चद् उपलभ्यत - इति चेद्, उच्यते - प्रपत्ति-शास्त्रेषु सर्वत्र साङ्गस्यैवात्मरक्षा-भरसमर्पणस्य प्रपत्तित्वेनोपादानात् परिकर-पञ्चकोपेतं भरन्यासात्मकं प्रपदनम् एवानुष्ठेयम् इति निर्णीतम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Just as the aspirant, because he has no other refuge, abandons karma, jñāna, and bhakti when these are conceived as independent saving means and relies instead upon the already existent Means, so at the stage of praying for the goal, because enjoyment of any other end is contrary to the soul’s nature as existing for Him alone, one must abandon lesser goals such as sovereignty and isolated self-enjoyment ( _kaivalya_ ) and pray only for the supreme goal. Other goals are censured in passages beginning “These enjoyments…” (Varadarāja-stava 81).
+</details>
+
+<details><summary>मूलम्</summary>
+
+तस्माद् भगवान् शरणम् इत्य् उपायाध्यवसायम् अन्तरेण भरन्यासात्मकं कर्तव्यान्तरं न किञ्चद् उपलभ्यत - इति चेद्, उच्यते - प्रपत्ति-शास्त्रेषु सर्वत्र साङ्गस्यैवात्मरक्षा-भरसमर्पणस्य प्रपत्तित्वेनोपादानात् परिकर-पञ्चकोपेतं भरन्यासात्मकं प्रपदनम् एवानुष्ठेयम् इति निर्णीतम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+एवं च सति विध्य्-अनुसारेणैवानुष्ठेयार्थ-प्रकाशक-मन्त्रार्थस्य निर्णीतव्यत्वात् विश्वास-वाचकोप्य् अयं शब्दः प्रपदनस्य विश्वासाङ्गकत्वात् स्वयञ्चाध्यवसायरूपत्वात् विश्वासपूर्वकात्मीय-भरन्यासम् एव प्रतिपादयति।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Elsewhere too one finds the lament: “Though the Lord is the giver of all things to those who have bowed to Him even once; though He is the indwelling Self of every embodied being and hence always near; though He is taught by the Upaniṣads as the protector of all; though He is the fortune that had long gone unexperienced; though, endowed with compassion and every excellence, He stands ready to be made the refuge - alas, why does my wretched craving, swollen by thoughts of harmful sense-objects, never cease?
+</details>
+
+<details><summary>मूलम्</summary>
+
+एवं च सति विध्य्-अनुसारेणैवानुष्ठेयार्थ-प्रकाशक-मन्त्रार्थस्य निर्णीतव्यत्वात् विश्वास-वाचकोप्य् अयं शब्दः प्रपदनस्य विश्वासाङ्गकत्वात् स्वयञ्चाध्यवसायरूपत्वात् विश्वासपूर्वकात्मीय-भरन्यासम् एव प्रतिपादयति।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+लोक-वेदयोर् मदीयं सर्वम् अपि भयं निवार्योपायान्तर-स्थाने स्वयम् एव स्थित्वा स्वस्मिन् निक्षिप्त-भरस् त्वम् एव सर्व-रक्षाङ्कुर्व् इति हि प्रपत्ति-शास्त्रानुष्ठान-प्रक्रिया। अतः एवोच्यते।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Ah, I am ruined!” (Nyāsa-tilaka 23). This expresses grief that, even when Bhagavān - giver of all, ever present as the Self of every body, revealed in Vedānta as protector of all, discovered as long-unexperienced good fortune, and richly endowed with compassion - is available as the object of surrender, one’s evil longing for poisonous sense-objects still does not cease.
+</details>
+
+<details><summary>मूलम्</summary>
+
+लोक-वेदयोर् मदीयं सर्वम् अपि भयं निवार्योपायान्तर-स्थाने स्वयम् एव स्थित्वा स्वस्मिन् निक्षिप्त-भरस् त्वम् एव सर्व-रक्षाङ्कुर्व् इति हि प्रपत्ति-शास्त्रानुष्ठान-प्रक्रिया। अतः एवोच्यते।
 </details>
 
 </details>
@@ -7013,14 +8486,70 @@ and no source of welfare higher than the utterance of the Dvaya”
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अयम् अत्र विभागः। सिद्ध-साध्य-भेदात् साधनं द्विविधम्। तत्र सिद्धस् तु ईश्वरः साध्या प्रपत्तिः। एतद्-उभय-साध्यं च फलं द्विविधं, भगवत्-प्राप्तिः तत्-कैङ्कर्यं च क्रमेण इति। यद्यपि पूर्ववाक्योक्तं साधनं फल-चतुष्टय-साधारणं तथापि अत्र परम-पुरुषार्थ एव प्रतिपाद्यत इति तस्याप्य् एतन्-मात्र-विषयत्वं ज्ञायते। यथा अनन्य-शरणतया [[तदनुरूप कर्मज्ञानभक्तिस्त्यक्त्वा|तद्-अनुरूप-कर्म-ज्ञान-भक्तीस् त्यक्त्वा]] सिद्धोपायम् अवलम्बितवान्। तत्र उपेय-प्रार्थना-वेळायामपि अनन्य-भोगत्व-रूप-स्वरूपाननुगुणत्वाद् ऐश्वर्य-कैवल्य-रूप-प्राप्यान्तरं परित्यज्य परम-प्राप्यम् एव प्रार्थनीयम्। तथा प्राप्यान्तरं निन्द्यते
+अयम् अत्र विभागः।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-अयम् अत्र विभागः। सिद्ध-साध्य-भेदात् साधनं द्विविधम्। तत्र सिद्धस् तु ईश्वरः साध्या प्रपत्तिः। एतद्-उभय-साध्यं च फलं द्विविधं, भगवत्-प्राप्तिः तत्-कैङ्कर्यं च क्रमेण इति। यद्यपि पूर्ववाक्योक्तं साधनं फल-चतुष्टय-साधारणं तथापि अत्र परम-पुरुषार्थ एव प्रतिपाद्यत इति तस्याप्य् एतन्-मात्र-विषयत्वं ज्ञायते। यथा अनन्य-शरणतया तदनुरूप कर्मज्ञानभक्तिस्त्यक्त्वा सिद्धोपायम् अवलम्बितवान्। तत्र उपेय-प्रार्थना-वेळायामपि अनन्य-भोगत्व-रूप-स्वरूपाननुगुणत्वाद् ऐश्वर्य-कैवल्य-रूप-प्राप्यान्तरं परित्यज्य परम-प्राप्यम् एव प्रार्थनीयम्। तथा प्राप्यान्तरं निन्द्यते
+अयम् अत्र विभागः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+सिद्ध-साध्य-भेदात् साधनं द्विविधम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+सिद्ध-साध्य-भेदात् साधनं द्विविधम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तत्र सिद्धस् तु ईश्वरः साध्या प्रपत्तिः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+तत्र सिद्धस् तु ईश्वरः साध्या प्रपत्तिः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+एतद्-उभय-साध्यं च फलं द्विविधं, भगवत्-प्राप्तिः तत्-कैङ्कर्यं च क्रमेण इति। यद्यपि पूर्ववाक्योक्तं साधनं फल-चतुष्टय-साधारणं तथापि अत्र परम-पुरुषार्थ एव प्रतिपाद्यत इति तस्याप्य् एतन्-मात्र-विषयत्वं ज्ञायते। यथा अनन्य-शरणतया [[तदनुरूप कर्मज्ञानभक्तिस्त्यक्त्वा|तद्-अनुरूप-कर्म-ज्ञान-भक्तीस् त्यक्त्वा]] सिद्धोपायम् अवलम्बितवान्। तत्र उपेय-प्रार्थना-वेळायामपि अनन्य-भोगत्व-रूप-स्वरूपाननुगुणत्वाद् ऐश्वर्य-कैवल्य-रूप-प्राप्यान्तरं परित्यज्य परम-प्राप्यम् एव प्रार्थनीयम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+एतद्-उभय-साध्यं च फलं द्विविधं, भगवत्-प्राप्तिः तत्-कैङ्कर्यं च क्रमेण इति। यद्यपि पूर्ववाक्योक्तं साधनं फल-चतुष्टय-साधारणं तथापि अत्र परम-पुरुषार्थ एव प्रतिपाद्यत इति तस्याप्य् एतन्-मात्र-विषयत्वं ज्ञायते। यथा अनन्य-शरणतया तदनुरूप कर्मज्ञानभक्तिस्त्यक्त्वा सिद्धोपायम् अवलम्बितवान्। तत्र उपेय-प्रार्थना-वेळायामपि अनन्य-भोगत्व-रूप-स्वरूपाननुगुणत्वाद् ऐश्वर्य-कैवल्य-रूप-प्राप्यान्तरं परित्यज्य परम-प्राप्यम् एव प्रार्थनीयम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तथा प्राप्यान्तरं निन्द्यते
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+तथा प्राप्यान्तरं निन्द्यते
 </details>
 
 </details>

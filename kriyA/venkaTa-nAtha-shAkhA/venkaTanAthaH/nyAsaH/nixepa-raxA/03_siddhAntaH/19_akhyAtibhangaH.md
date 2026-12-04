@@ -32,13 +32,154 @@ offering to Kesava - this is called self-depositing.” But this is the niksepa 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यत्तु सांख्ययोगादिष्वस्यानुपादानम्, किं तेन, सर्वैः सर्वस्यानुपादानात्? न हि कापिले कर्मयोगः, पातञ्जले  
-वा ज्ञानयोग उपादीयते । नच तावता तयोः प्रतिक्षेपः । नचात्यन्तं वयं सांख्यादीननुवर्तामहे । ये तावदीश्वरमेवाप-  
-ह्नुवते, इच्छन्तोऽपि प्रतिफलनसमानं तस्यैश्वर्यमभिमन्यन्ते, कथं तान् यथावस्थितेश्वरप्रपदने प्रमाणीकुर्मः? प्राचेतस-  
+यत्तु सांख्ययोगादिष्वस्यानुपादानम्, किं तेन, सर्वैः सर्वस्यानुपादानात्?
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+are well known; and because of the force of general statements such as: “Having reached You alone as refuge, the wise cross over.” Not the third either.
+</details>
+
+<details><summary>मूलम्</summary>
+
+यत्तु सांख्ययोगादिष्वस्यानुपादानम्, किं तेन, सर्वैः सर्वस्यानुपादानात्?
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+न हि कापिले कर्मयोगः, पातञ्जले  
+वा ज्ञानयोग उपादीयते ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+For Ksatrabandhu was established in a special form of chanting;
+</details>
+
+<details><summary>मूलम्</summary>
+
+न हि कापिले कर्मयोगः, पातञ्जले  
+वा ज्ञानयोग उपादीयते ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नच तावता तयोः प्रतिक्षेपः ।  
+नचात्यन्तं वयं सांख्यादीननुवर्तामहे ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+yet, even though in the very next birth he remembered his previous birth, no teaching is seen of a form of bhakti-yoga.
+</details>
+
+<details><summary>मूलम्</summary>
+
+नच तावता तयोः प्रतिक्षेपः ।  
+नचात्यन्तं वयं सांख्यादीननुवर्तामहे ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+ये तावदीश्वरमेवाप-  
+ह्नुवते, इच्छन्तोऽपि प्रतिफलनसमानं तस्यैश्वर्यमभिमन्यन्ते, कथं तान् यथावस्थितेश्वरप्रपदने प्रमाणीकुर्मः?
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+But prapadana is stated explicitly. Therefore it would be cumbersome to imagine an intervening factor, and the matter follows according to the injunction of that prapadana. And when an injunction exists, to expect observation of practice is extremely dull.
+</details>
+
+<details><summary>मूलम्</summary>
+
+ये तावदीश्वरमेवाप-  
+ह्नुवते, इच्छन्तोऽपि प्रतिफलनसमानं तस्यैश्वर्यमभिमन्यन्ते, कथं तान् यथावस्थितेश्वरप्रपदने प्रमाणीकुर्मः?
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+प्राचेतस-  
 पराशरपाराशर्यशुकशौनकादयस्तु परमर्षयो निबध्नन्त्येव भूयसा प्रबन्धेषु प्रपत्तिमिति किमन्यैः कार्तान्तिकप्रायैः मितंपचै-  
-र्मुनिभिः? उक्तं च श्रीविष्णुचित्तैः श्येनकपोतीयकपोतोपाख्यानकाकविभीषणक्षत्रबन्धुभुचुकुन्दगजेद्रद्रौपदीतक्षक-  
-शतमखादिषु मोक्षार्थतया क्षणकालनिर्वर्त्यप्रपदनार्थदर्शनात् अबधिराणा तत्र मुख्यत्वमिति । ततश्चाब्रह्मतिर्यगतिप्रसिद्धमेव  
-प्रपत्तिरूपमुपायमप्रसिद्धमभिमन्यमानः धर्ममेव नूनमपह्नोतुमीहते । आह च भगवान् व्यासः धर्माधर्मप्रसिद्धेर्दुरपहवताम्-  
+र्मुनिभिः?
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Even a dharma, if hated by the world, must be avoided. But here there is not even the slightest hatred by the world. Therefore, when the injunction itself, independent of observation of practice, sets one to practice, by what could it be obstructed?
+</details>
+
+<details><summary>मूलम्</summary>
+
+प्राचेतस-  
+पराशरपाराशर्यशुकशौनकादयस्तु परमर्षयो निबध्नन्त्येव भूयसा प्रबन्धेषु प्रपत्तिमिति किमन्यैः कार्तान्तिकप्रायैः मितंपचै-  
+र्मुनिभिः?
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+उक्तं च श्रीविष्णुचित्तैः श्येनकपोतीयकपोतोपाख्यानकाकविभीषणक्षत्रबन्धुभुचुकुन्दगजेद्रद्रौपदीतक्षक-  
+शतमखादिषु मोक्षार्थतया क्षणकालनिर्वर्त्यप्रपदनार्थदर्शनात् अबधिराणा तत्र मुख्यत्वमिति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Thus the objection that prapatti lacks observed practice is answered. Answer to the Fourth Objection: Prapatti Is Enjoined And as for what was said - “an injunction itself is not seen” - does that mean that no injunctive verbal termination is heard? Or that the passage does not have injunction as its purport?
+</details>
+
+<details><summary>मूलम्</summary>
+
+उक्तं च श्रीविष्णुचित्तैः श्येनकपोतीयकपोतोपाख्यानकाकविभीषणक्षत्रबन्धुभुचुकुन्दगजेद्रद्रौपदीतक्षक-  
+शतमखादिषु मोक्षार्थतया क्षणकालनिर्वर्त्यप्रपदनार्थदर्शनात् अबधिराणा तत्र मुख्यत्वमिति ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+ततश्चाब्रह्मतिर्यगतिप्रसिद्धमेव  
+प्रपत्तिरूपमुपायमप्रसिद्धमभिमन्यमानः धर्ममेव नूनमपह्नोतुमीहते ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Not the first, because then there would follow the absence of any imagined injunction even from explanatory praise-passages. Not the second, because the passage beginning “He who created Brahma” has injunction as its purport.
+</details>
+
+<details><summary>मूलम्</summary>
+
+ततश्चाब्रह्मतिर्यगतिप्रसिद्धमेव  
+प्रपत्तिरूपमुपायमप्रसिद्धमभिमन्यमानः धर्ममेव नूनमपह्नोतुमीहते ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+आह च भगवान् व्यासः धर्माधर्मप्रसिद्धेर्दुरपहवताम्-  
 * इदं पुण्यमिदं पापमित्येतस्मिन् पदद्वये । आचण्डालं मनुष्याणामल्पं शास्त्रप्रयोजनम् ॥ इति ।
 </details>
 
@@ -46,18 +187,12 @@ offering to Kesava - this is called self-depositing.” But this is the niksepa 
 
 <details><summary>GPT 5.5 Th?</summary>
 
-are well known; and because of the force of general statements such as: “Having reached You alone as refuge, the wise cross over.” Not the third either. For Ksatrabandhu was established in a special form of chanting; yet, even though in the very next birth he remembered his previous birth, no teaching is seen of a form of bhakti-yoga. But prapadana is stated explicitly. Therefore it would be cumbersome to imagine an intervening factor, and the matter follows according to the injunction of that prapadana. And when an injunction exists, to expect observation of practice is extremely dull. Even a dharma, if hated by the world, must be avoided. But here there is not even the slightest hatred by the world. Therefore, when the injunction itself, independent of observation of practice, sets one to practice, by what could it be obstructed? Thus the objection that prapatti lacks observed practice is answered. Answer to the Fourth Objection: Prapatti Is Enjoined And as for what was said - “an injunction itself is not seen” - does that mean that no injunctive verbal termination is heard? Or that the passage does not have injunction as its purport? Not the first, because then there would follow the absence of any imagined injunction even from explanatory praise-passages. Not the second, because the passage beginning “He who created Brahma” has injunction as its purport. As for what was said - “There is no proof that mantras have injunction as their purport” - that is false. For even mantras whose injunctive force has not been impaired by relative pronouns and the like
+As for what was said - “There is no proof that mantras have injunction as their purport” - that is false. For even mantras whose injunctive force has not been impaired by relative pronouns and the like
 </details>
 
 <details><summary>मूलम्</summary>
 
-यत्तु सांख्ययोगादिष्वस्यानुपादानम्, किं तेन, सर्वैः सर्वस्यानुपादानात्? न हि कापिले कर्मयोगः, पातञ्जले  
-वा ज्ञानयोग उपादीयते । नच तावता तयोः प्रतिक्षेपः । नचात्यन्तं वयं सांख्यादीननुवर्तामहे । ये तावदीश्वरमेवाप-  
-ह्नुवते, इच्छन्तोऽपि प्रतिफलनसमानं तस्यैश्वर्यमभिमन्यन्ते, कथं तान् यथावस्थितेश्वरप्रपदने प्रमाणीकुर्मः? प्राचेतस-  
-पराशरपाराशर्यशुकशौनकादयस्तु परमर्षयो निबध्नन्त्येव भूयसा प्रबन्धेषु प्रपत्तिमिति किमन्यैः कार्तान्तिकप्रायैः मितंपचै-  
-र्मुनिभिः? उक्तं च श्रीविष्णुचित्तैः श्येनकपोतीयकपोतोपाख्यानकाकविभीषणक्षत्रबन्धुभुचुकुन्दगजेद्रद्रौपदीतक्षक-  
-शतमखादिषु मोक्षार्थतया क्षणकालनिर्वर्त्यप्रपदनार्थदर्शनात् अबधिराणा तत्र मुख्यत्वमिति । ततश्चाब्रह्मतिर्यगतिप्रसिद्धमेव  
-प्रपत्तिरूपमुपायमप्रसिद्धमभिमन्यमानः धर्ममेव नूनमपह्नोतुमीहते । आह च भगवान् व्यासः धर्माधर्मप्रसिद्धेर्दुरपहवताम्-  
+आह च भगवान् व्यासः धर्माधर्मप्रसिद्धेर्दुरपहवताम्-  
 * इदं पुण्यमिदं पापमित्येतस्मिन् पदद्वये । आचण्डालं मनुष्याणामल्पं शास्त्रप्रयोजनम् ॥ इति ।
 </details>
 

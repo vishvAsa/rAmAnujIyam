@@ -2019,19 +2019,95 @@ If so, how can the Lord’s excellence be self-established rather than conferred
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तथा च सति भगवतस् स्वतस्सिद्धातिशयत्वं कथम् उपपद्यत इति चेद्, उच्यते - अभिरूपाभरणाम्बर-धारण-न्यायेन स्वतस्सिद्ध-ज्ञानत्वानन्दत्वादे स्वरूप-निरूपक-धर्म-परिकर्मितस्यापि भगवतो नियत-स्वाधीन-सत्त्ता स्थिति-प्रवृत्तिभिर् निरूपित-स्वरूप-विशेषण-गुण-विग्रह-विभुत्वादिभिर् अपि सर्वातिशायित्वम् उपपन्नम्। इदम् एव हि ततस् स्वतस्सिद्धातिशयत्वं यद् उत स्वाधीन-नित्य-शेष-चेतनाचेतन-शेषित्वम्। अन्यथा हि - तादृग्विधातिशयाभावेन सर्वेश्वरत्वम् एव भज्येत। यदि हि शेष-भूतम् आगन्तुकम् अन्याधीनं वा भवेत् तथा हि भगवतः आधेयातिशयत्वं प्रसज्येत। नित्यैश्वर्य-विशिष्टस्य तु भगवतस् तद् एव दोषायेति भवन्तो वदन्तः स्व-दोषम् एवाविष्कुर्वन्ति। ये ऽपि वा नित्याश् चेतनादि-गुणास् तेषामपि [[पारम्पर्याप्यनादिसिद्धत्वात्|पारम्पर्याद् अप्य् अनादि-सिद्धत्वात्]] प्रत्येकं भगवदायत्त-सत्ताकत्वाच् च तदायत्तातिशययोगुणायैव भगवतो भवति।
+तथा च सति भगवतस् स्वतस्सिद्धातिशयत्वं कथम् उपपद्यत इति चेद्, उच्यते - अभिरूपाभरणाम्बर-धारण-न्यायेन स्वतस्सिद्ध-ज्ञानत्वानन्दत्वादे स्वरूप-निरूपक-धर्म-परिकर्मितस्यापि भगवतो नियत-स्वाधीन-सत्त्ता स्थिति-प्रवृत्तिभिर् निरूपित-स्वरूप-विशेषण-गुण-विग्रह-विभुत्वादिभिर् अपि सर्वातिशायित्वम् उपपन्नम्।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 6 Sol.</summary>
 
-We answer by the analogy of an already beautiful person wearing beautiful ornaments and garments. Though Bhagavān’s defining attributes - knowledge, bliss, and the rest - are self-established, His unsurpassed excellence is also manifested through His essential modes, auspicious qualities, divine body, omnipresence, and the rest, whose existence, persistence, and activity are eternally and absolutely dependent upon Him. Indeed, this itself is His self-established excellence: He is the _Śeṣin_ of sentient and insentient entities that are eternally His dependent _śeṣas_ . Otherwise, if such excellence were absent, His very status as Lord of all would be impaired. If the _śeṣa_ were something newly acquired or dependent on another, then an externally conferred excellence would indeed accrue to Bhagavān. But in the case of the Lord who eternally possesses sovereignty, that very supposed defect would arise only on your account; those who argue so merely expose their own error. Even sentient beings and other realities that are eternal are beginningless in their dependence, and each exists only by dependence upon Bhagavān. Their excellence, being itself dependent on Him, serves only as an auspicious manifestation of His greatness.
+We answer by the analogy of an already beautiful person wearing beautiful ornaments and garments. Though Bhagavān’s defining attributes - knowledge, bliss, and the rest - are self-established, His unsurpassed excellence is also manifested through His essential modes, auspicious qualities, divine body, omnipresence, and the rest, whose existence, persistence, and activity are eternally and absolutely dependent upon Him.
 </details>
 
 <details><summary>मूलम्</summary>
 
-तथा च सति भगवतस् स्वतस्सिद्धातिशयत्वं कथम् उपपद्यत इति चेद्, उच्यते - अभिरूपाभरणाम्बर-धारण-न्यायेन स्वतस्सिद्ध-ज्ञानत्वानन्दत्वादे स्वरूप-निरूपक-धर्म-परिकर्मितस्यापि भगवतो नियत-स्वाधीन-सत्त्ता स्थिति-प्रवृत्तिभिर् निरूपित-स्वरूप-विशेषण-गुण-विग्रह-विभुत्वादिभिर् अपि सर्वातिशायित्वम् उपपन्नम्। इदम् एव हि ततस् स्वतस्सिद्धातिशयत्वं यद् उत स्वाधीन-नित्य-शेष-चेतनाचेतन-शेषित्वम्। अन्यथा हि - तादृग्विधातिशयाभावेन सर्वेश्वरत्वम् एव भज्येत। यदि हि शेष-भूतम् आगन्तुकम् अन्याधीनं वा भवेत् तथा हि भगवतः आधेयातिशयत्वं प्रसज्येत। नित्यैश्वर्य-विशिष्टस्य तु भगवतस् तद् एव दोषायेति भवन्तो वदन्तः स्व-दोषम् एवाविष्कुर्वन्ति। ये ऽपि वा नित्याश् चेतनादि-गुणास् तेषामपि पारम्पर्याप्यनादिसिद्धत्वात् प्रत्येकं भगवदायत्त-सत्ताकत्वाच् च तदायत्तातिशययोगुणायैव भगवतो भवति।
+तथा च सति भगवतस् स्वतस्सिद्धातिशयत्वं कथम् उपपद्यत इति चेद्, उच्यते - अभिरूपाभरणाम्बर-धारण-न्यायेन स्वतस्सिद्ध-ज्ञानत्वानन्दत्वादे स्वरूप-निरूपक-धर्म-परिकर्मितस्यापि भगवतो नियत-स्वाधीन-सत्त्ता स्थिति-प्रवृत्तिभिर् निरूपित-स्वरूप-विशेषण-गुण-विग्रह-विभुत्वादिभिर् अपि सर्वातिशायित्वम् उपपन्नम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+इदम् एव हि ततस् स्वतस्सिद्धातिशयत्वं यद् उत स्वाधीन-नित्य-शेष-चेतनाचेतन-शेषित्वम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Indeed, this itself is His self-established excellence: He is the _Śeṣin_ of sentient and insentient entities that are eternally His dependent _śeṣas_ .
+</details>
+
+<details><summary>मूलम्</summary>
+
+इदम् एव हि ततस् स्वतस्सिद्धातिशयत्वं यद् उत स्वाधीन-नित्य-शेष-चेतनाचेतन-शेषित्वम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अन्यथा हि - तादृग्विधातिशयाभावेन सर्वेश्वरत्वम् एव भज्येत।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Otherwise, if such excellence were absent, His very status as Lord of all would be impaired.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अन्यथा हि - तादृग्विधातिशयाभावेन सर्वेश्वरत्वम् एव भज्येत।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यदि हि शेष-भूतम् आगन्तुकम् अन्याधीनं वा भवेत् तथा हि भगवतः आधेयातिशयत्वं प्रसज्येत।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+If the _śeṣa_ were something newly acquired or dependent on another, then an externally conferred excellence would indeed accrue to Bhagavān.
+</details>
+
+<details><summary>मूलम्</summary>
+
+यदि हि शेष-भूतम् आगन्तुकम् अन्याधीनं वा भवेत् तथा हि भगवतः आधेयातिशयत्वं प्रसज्येत।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नित्यैश्वर्य-विशिष्टस्य तु भगवतस् तद् एव दोषायेति भवन्तो वदन्तः स्व-दोषम् एवाविष्कुर्वन्ति। ये ऽपि वा नित्याश् चेतनादि-गुणास् तेषामपि [[पारम्पर्याप्यनादिसिद्धत्वात्|पारम्पर्याद् अप्य् अनादि-सिद्धत्वात्]] प्रत्येकं भगवदायत्त-सत्ताकत्वाच् च तदायत्तातिशययोगुणायैव भगवतो भवति।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+But in the case of the Lord who eternally possesses sovereignty, that very supposed defect would arise only on your account; those who argue so merely expose their own error. Even sentient beings and other realities that are eternal are beginningless in their dependence, and each exists only by dependence upon Bhagavān. Their excellence, being itself dependent on Him, serves only as an auspicious manifestation of His greatness.
+</details>
+
+<details><summary>मूलम्</summary>
+
+नित्यैश्वर्य-विशिष्टस्य तु भगवतस् तद् एव दोषायेति भवन्तो वदन्तः स्व-दोषम् एवाविष्कुर्वन्ति। ये ऽपि वा नित्याश् चेतनादि-गुणास् तेषामपि पारम्पर्याप्यनादिसिद्धत्वात् प्रत्येकं भगवदायत्त-सत्ताकत्वाच् च तदायत्तातिशययोगुणायैव भगवतो भवति।
 </details>
 
 </details>
@@ -2381,19 +2457,114 @@ not merely qualities” (Raṅgarāja-stava, Pūrvaśataka 87), and,
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-इति हि भाष्यकारोक्तिः स्व-व्यतिरिक्त-समस्त-शेषित्वं हि भगवत एव व्यवस्थितम्। पत्न्याश् च पतिशेषत्वात्। अतः भगवतः स्व-व्यतिरिक्त-सर्व-शेषित्व-व्यवस्थापनाल् लक्ष्म्यास् तु भगवद्-व्यतिरिक्त-कृत्स्न-शेषित्व-व्यवस्थापनाच् च नोपप्लवावकाशः। एवम् अक्षर-स्वभावाद् धातु-बलात् सामर्थ्यात् तादर्थ्य-प्रतिसम्बन्धितया [[सकल जगदुदयविभयलयलीलः|सकल-जगद्-उदय-विभवलयलीलः]] सर्वरक्षकः श्रियः पतिः सर्वशेषी भगवान् निरस्त-निखिल-दोषो ऽनवधिकातिशयासङ्ख्येय-गुणगणमहार्णवः प्रतिपादितः। अनेनोपायोपेयरूपत्वं च भगवतस् सिद्धम्। कारणत्व-रक्षकत्वाभ्याम् उपायत्वं शेषित्व-श्रियःपतित्वाभ्याम् उपेयत्वम् इति तद् उक्तम्।
+इति हि भाष्यकारोक्तिः स्व-व्यतिरिक्त-समस्त-शेषित्वं हि भगवत एव व्यवस्थितम्।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 6 Sol.</summary>
 
-the dative element establishes the _śeṣatva_ that is another name for existing for His sake and that resides in both sentient and insentient beings. Scripture remembers the _śeṣatva_ of all selves toward Bhagavān: “All selves are by their very nature servants of the Supreme Self” (Mantrarājapada-stotra 11); “Always remember the soul’s servitude, Hari’s lordship, and this natural relation” (Viṣṇu-tattva). If, then, the soul’s _śeṣatva_ toward Bhagavān is naturally established and therefore eternal, would not the statement that in liberation the stainless soul “attains supreme equality” (Muṇḍaka Upaniṣad 3.1.3) become a mere lure? Should we not accept instead the view that _śeṣatva_ lasts only until liberation? No. By the analogy of gold and stone placed on a balance, “supreme equality” is asserted only in some respect; difference remains in other respects. The essential natures and constitutive properties of the individual self and the Supreme do not disappear even in liberation. The author of the Brahma-sūtras says, “because there is an indication of equality only in enjoyment” (4.4.21), and “except in the activity of creating the world” (4.4.17/27 in the transmitted numbering).
+the dative element establishes the _śeṣatva_ that is another name for existing for His sake and that resides in both sentient and insentient beings. Scripture remembers the _śeṣatva_ of all selves toward Bhagavān: “All selves are by their very nature servants of the Supreme Self” (Mantrarājapada-stotra 11); “Always remember the soul’s servitude, Hari’s lordship, and this natural relation” (Viṣṇu-tattva).
 </details>
 
 <details><summary>मूलम्</summary>
 
-इति हि भाष्यकारोक्तिः स्व-व्यतिरिक्त-समस्त-शेषित्वं हि भगवत एव व्यवस्थितम्। पत्न्याश् च पतिशेषत्वात्। अतः भगवतः स्व-व्यतिरिक्त-सर्व-शेषित्व-व्यवस्थापनाल् लक्ष्म्यास् तु भगवद्-व्यतिरिक्त-कृत्स्न-शेषित्व-व्यवस्थापनाच् च नोपप्लवावकाशः। एवम् अक्षर-स्वभावाद् धातु-बलात् सामर्थ्यात् तादर्थ्य-प्रतिसम्बन्धितया सकल जगदुदयविभयलयलीलः सर्वरक्षकः श्रियः पतिः सर्वशेषी भगवान् निरस्त-निखिल-दोषो ऽनवधिकातिशयासङ्ख्येय-गुणगणमहार्णवः प्रतिपादितः। अनेनोपायोपेयरूपत्वं च भगवतस् सिद्धम्। कारणत्व-रक्षकत्वाभ्याम् उपायत्वं शेषित्व-श्रियःपतित्वाभ्याम् उपेयत्वम् इति तद् उक्तम्।
+इति हि भाष्यकारोक्तिः स्व-व्यतिरिक्त-समस्त-शेषित्वं हि भगवत एव व्यवस्थितम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+पत्न्याश् च पतिशेषत्वात्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+If, then, the soul’s _śeṣatva_ toward Bhagavān is naturally established and
+</details>
+
+<details><summary>मूलम्</summary>
+
+पत्न्याश् च पतिशेषत्वात्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अतः भगवतः स्व-व्यतिरिक्त-सर्व-शेषित्व-व्यवस्थापनाल् लक्ष्म्यास् तु भगवद्-व्यतिरिक्त-कृत्स्न-शेषित्व-व्यवस्थापनाच् च नोपप्लवावकाशः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+therefore eternal, would not the statement that in liberation the stainless soul “attains supreme equality” (Muṇḍaka Upaniṣad 3.1.3) become a mere lure?
+</details>
+
+<details><summary>मूलम्</summary>
+
+अतः भगवतः स्व-व्यतिरिक्त-सर्व-शेषित्व-व्यवस्थापनाल् लक्ष्म्यास् तु भगवद्-व्यतिरिक्त-कृत्स्न-शेषित्व-व्यवस्थापनाच् च नोपप्लवावकाशः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+एवम् अक्षर-स्वभावाद् धातु-बलात् सामर्थ्यात् तादर्थ्य-प्रतिसम्बन्धितया [[सकल जगदुदयविभयलयलीलः|सकल-जगद्-उदय-विभवलयलीलः]] सर्वरक्षकः श्रियः पतिः सर्वशेषी भगवान् निरस्त-निखिल-दोषो ऽनवधिकातिशयासङ्ख्येय-गुणगणमहार्णवः प्रतिपादितः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Should we not accept instead the view that _śeṣatva_ lasts only until liberation? No. By the analogy of gold and stone placed on a balance, “supreme equality” is asserted only in some respect; difference remains in other respects.
+</details>
+
+<details><summary>मूलम्</summary>
+
+एवम् अक्षर-स्वभावाद् धातु-बलात् सामर्थ्यात् तादर्थ्य-प्रतिसम्बन्धितया सकल जगदुदयविभयलयलीलः सर्वरक्षकः श्रियः पतिः सर्वशेषी भगवान् निरस्त-निखिल-दोषो ऽनवधिकातिशयासङ्ख्येय-गुणगणमहार्णवः प्रतिपादितः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अनेनोपायोपेयरूपत्वं च भगवतस् सिद्धम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+The essential natures and constitutive properties of the individual self and the Supreme do not disappear even in liberation.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अनेनोपायोपेयरूपत्वं च भगवतस् सिद्धम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+कारणत्व-रक्षकत्वाभ्याम् उपायत्वं शेषित्व-श्रियःपतित्वाभ्याम् उपेयत्वम् इति तद् उक्तम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+The author of the Brahma-sūtras says, “because there is an indication of equality only in enjoyment” (4.4.21), and “except in the activity of creating the world” (4.4.17/27 in the transmitted numbering).
+</details>
+
+<details><summary>मूलम्</summary>
+
+कारणत्व-रक्षकत्वाभ्याम् उपायत्वं शेषित्व-श्रियःपतित्वाभ्याम् उपेयत्वम् इति तद् उक्तम्।
 </details>
 
 </details>
@@ -3017,19 +3188,158 @@ By this, its difference from the body and other non-self entities follows. Scrip
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-इत्यादिना। ननु चेतनम् अचेतनं च कर्म-तारतम्येन बद्धानां शेष-भावम् अनुभवति। मुक्तानां नित्यानां च भगवदभिमतिविशेषाद् एव नित्यतया कादाचित्कतया तानि तानि शेषतया श्रूयन्ते। तेन चेतनाचेतनयोर् भगवन्तं प्रति कथम् अनन्यार्हशेषत्वम् इति चेद्, उच्यते - द्विविधं हि शेषत्वं, स्वाभाविकम् औपाधिकं च - इति। तत्र भगवन्तम् उद्दिश्य निरुपाधिकशेषत्वम् अनन्यार्हम्। तत्र संसारिणाम् इतरेतर-शेषि-भावः कर्मोपाधिकः। मुक्तानां तु परस्पर-शेषत्वं प्रतिसम्बन्धिनिष्ठ-भगवच्छेषत्व-ज्ञान-रसिकत्व-प्रयुक्तम् इति विभागः। अत उभयोरप्य् अविरोधः। न च नित्यानुष्ठाने देवतान्तर-सम्बन्ध-प्रसङ्गः। तत्रापि तद्-अन्तर्यामी भगवानेव प्रतर्दन-विद्या-न्यायेन समाराधनीय इति तेन देवतानां कञ्चुकतुल्यत्वेन विरोधाभावात्। न चैतावता अतिप्रसङ्गः वर्णाश्रम-नियता अवश्य-कर्तव्य-नित्यादि-विषयत्वात् देवतादि-संसक्तेर् अन्यच् चेति पूर्वम् एव निषिद्धम्।
+इत्यादिना।
+
+ननु चेतनम् अचेतनं च कर्म-तारतम्येन बद्धानां शेष-भावम् अनुभवति।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 6 Sol.</summary>
 
-“Depending on no other instrument” means self-luminous. “Pervading” means capable of entering and being present within every insentient body, not that the self has infinitely great spatial magnitude. Since the nominative singular is used generically, the plurality of conscious selves is also established. Scripture says: “The eternal among the eternal, the conscious among the conscious, the One who fulfills the desires of the many” (Śvetāśvatara Upaniṣad 6.13); “the Lord of Pradhāna and the knower of the field, the Lord of the guṇas” (6.16); “the Lord of the universe, the Lord of the self” (Mahānārāyaṇa Upaniṣad 6.11). Since scripture teaches that both conscious and insentient realities are _śeṣas_ of the Lord, the M which directly denotes the conscious self also inclusively gathers the threefold insentient reality: objects of enjoyment, instruments of enjoyment, and places of enjoyment. Strictly speaking, one might first establish the self’s difference from the body and only afterward teach its _śeṣatva_ . Yet because the soul’s _śeṣatva_ alone gives it true life, and because this is more necessary to know even than the difference from the body, it has been explained first. It is remembered: “If you desire your own true life, if you cherish your very existence, always remember the soul’s servitude, Hari’s lordship, and their natural relation” (Viṣṇu-tattva). This indeed is the relation between the individual self and the Supreme: “Ownership has arisen in the self; lordship resides in Brahman. This relation between the two, and no other, is approved by me” (Viṣṇu-tattva).
+“Depending on no other instrument” means self-luminous. “Pervading” means capable of entering and being present within every insentient body, not that the self has infinitely great spatial magnitude.
 </details>
 
 <details><summary>मूलम्</summary>
 
-इत्यादिना। ननु चेतनम् अचेतनं च कर्म-तारतम्येन बद्धानां शेष-भावम् अनुभवति। मुक्तानां नित्यानां च भगवदभिमतिविशेषाद् एव नित्यतया कादाचित्कतया तानि तानि शेषतया श्रूयन्ते। तेन चेतनाचेतनयोर् भगवन्तं प्रति कथम् अनन्यार्हशेषत्वम् इति चेद्, उच्यते - द्विविधं हि शेषत्वं, स्वाभाविकम् औपाधिकं च - इति। तत्र भगवन्तम् उद्दिश्य निरुपाधिकशेषत्वम् अनन्यार्हम्। तत्र संसारिणाम् इतरेतर-शेषि-भावः कर्मोपाधिकः। मुक्तानां तु परस्पर-शेषत्वं प्रतिसम्बन्धिनिष्ठ-भगवच्छेषत्व-ज्ञान-रसिकत्व-प्रयुक्तम् इति विभागः। अत उभयोरप्य् अविरोधः। न च नित्यानुष्ठाने देवतान्तर-सम्बन्ध-प्रसङ्गः। तत्रापि तद्-अन्तर्यामी भगवानेव प्रतर्दन-विद्या-न्यायेन समाराधनीय इति तेन देवतानां कञ्चुकतुल्यत्वेन विरोधाभावात्। न चैतावता अतिप्रसङ्गः वर्णाश्रम-नियता अवश्य-कर्तव्य-नित्यादि-विषयत्वात् देवतादि-संसक्तेर् अन्यच् चेति पूर्वम् एव निषिद्धम्।
+इत्यादिना।
+
+ननु चेतनम् अचेतनं च कर्म-तारतम्येन बद्धानां शेष-भावम् अनुभवति।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+मुक्तानां नित्यानां च भगवदभिमतिविशेषाद् एव नित्यतया कादाचित्कतया तानि तानि शेषतया श्रूयन्ते।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Since the nominative singular is used generically, the plurality of conscious selves is also established. Scripture says: “The eternal among the eternal, the conscious among the conscious,
+</details>
+
+<details><summary>मूलम्</summary>
+
+मुक्तानां नित्यानां च भगवदभिमतिविशेषाद् एव नित्यतया कादाचित्कतया तानि तानि शेषतया श्रूयन्ते।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तेन चेतनाचेतनयोर् भगवन्तं प्रति कथम् अनन्यार्हशेषत्वम् इति चेद्, उच्यते - द्विविधं हि शेषत्वं, स्वाभाविकम् औपाधिकं च - इति।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+the One who fulfills the desires of the many” (Śvetāśvatara Upaniṣad 6.13); “the Lord of Pradhāna and the knower of the field, the Lord of the guṇas” (6.16); “the Lord of the universe, the Lord of the self” (Mahānārāyaṇa Upaniṣad 6.11).
+</details>
+
+<details><summary>मूलम्</summary>
+
+तेन चेतनाचेतनयोर् भगवन्तं प्रति कथम् अनन्यार्हशेषत्वम् इति चेद्, उच्यते - द्विविधं हि शेषत्वं, स्वाभाविकम् औपाधिकं च - इति।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तत्र भगवन्तम् उद्दिश्य निरुपाधिकशेषत्वम् अनन्यार्हम्।  
+तत्र संसारिणाम् इतरेतर-शेषि-भावः कर्मोपाधिकः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Since scripture teaches that both conscious and insentient realities are _śeṣas_ of the Lord, the M which directly denotes the conscious self also inclusively gathers the threefold insentient reality:
+</details>
+
+<details><summary>मूलम्</summary>
+
+तत्र भगवन्तम् उद्दिश्य निरुपाधिकशेषत्वम् अनन्यार्हम्।  
+तत्र संसारिणाम् इतरेतर-शेषि-भावः कर्मोपाधिकः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+मुक्तानां तु परस्पर-शेषत्वं प्रतिसम्बन्धिनिष्ठ-भगवच्छेषत्व-ज्ञान-रसिकत्व-प्रयुक्तम् इति विभागः। अत उभयोरप्य् अविरोधः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+objects of enjoyment, instruments of enjoyment, and places of enjoyment. Strictly speaking, one might first establish the self’s difference from the body and only afterward teach its _śeṣatva_ . Yet because the soul’s _śeṣatva_ alone gives it true life,
+</details>
+
+<details><summary>मूलम्</summary>
+
+मुक्तानां तु परस्पर-शेषत्वं प्रतिसम्बन्धिनिष्ठ-भगवच्छेषत्व-ज्ञान-रसिकत्व-प्रयुक्तम् इति विभागः। अत उभयोरप्य् अविरोधः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+न च नित्यानुष्ठाने देवतान्तर-सम्बन्ध-प्रसङ्गः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+and because this is more necessary to know even than the difference from the body, it has been explained first.
+</details>
+
+<details><summary>मूलम्</summary>
+
+न च नित्यानुष्ठाने देवतान्तर-सम्बन्ध-प्रसङ्गः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तत्रापि तद्-अन्तर्यामी भगवानेव प्रतर्दन-विद्या-न्यायेन समाराधनीय इति तेन देवतानां कञ्चुकतुल्यत्वेन विरोधाभावात्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+It is remembered: “If you desire your own true life, if you cherish your very existence, always remember the soul’s servitude, Hari’s lordship, and their natural relation” (Viṣṇu-tattva).
+</details>
+
+<details><summary>मूलम्</summary>
+
+तत्रापि तद्-अन्तर्यामी भगवानेव प्रतर्दन-विद्या-न्यायेन समाराधनीय इति तेन देवतानां कञ्चुकतुल्यत्वेन विरोधाभावात्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+न चैतावता अतिप्रसङ्गः वर्णाश्रम-नियता अवश्य-कर्तव्य-नित्यादि-विषयत्वात् देवतादि-संसक्तेर् अन्यच् चेति पूर्वम् एव निषिद्धम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+This indeed is the relation between the individual self and the Supreme: “Ownership has arisen in the self; lordship resides in Brahman. This relation between the two, and no other, is approved by me” (Viṣṇu-tattva).
+</details>
+
+<details><summary>मूलम्</summary>
+
+न चैतावता अतिप्रसङ्गः वर्णाश्रम-नियता अवश्य-कर्तव्य-नित्यादि-विषयत्वात् देवतादि-संसक्तेर् अन्यच् चेति पूर्वम् एव निषिद्धम्।
 </details>
 
 </details>
@@ -4632,19 +4942,247 @@ the remaining three kinds of devotees are remembered as desirous of fruits” (M
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अथोत्तर-पदाभ्याम् प्रणवार्थो विधीयते। तत्र नमश्शब्देनोकारार्थः एतदपि पद-द्वयम् न इति निषिद्धार्थः, म इति पूर्ववद् व्युत्पन्न-मकारार्थ-चतुर्थ्यर्थे षष्ठ्येकवचनम्। अहं न मह्यं नान्यस्मै भगवत एव शेषभूत - इत्यर्थः। ननु कथं स्वस्य स्वयं शेषभूतो भवेत्? शेष-शेषि-भावस्य भिन्नाधिकरणत्वाद् इति चेत्, न - अतिशयाधायको हि शेषः इति व्यपदिश्यते। यदि स्वस्याप्यतिशयाधायकः स्वयं स्यात् तर्हि स्व-शेषत्वे स्वस्य को विरोधः? स्व-कृतातिशयाधारत्वेन शेषित्वं तत्-कर्तृत्वेन शेषत्वं चाकार-भेदाद् उपपद्यते। यद्वा अन्य-शेषत्व-निवृत्तिः प्रथम-पदेनैवोक्तत्वात् स्वस्यापि भगवदपेक्षयान्यत्वाच् च नायम् अर्थस् सङ्गच्छते। अतो न मम किञ्चिद् इति स्वानुबन्धि-पुत्र-मित्र-धान्याद्यपेक्षया स्वस्य शेषित्वं निषिध्यते। एतच् च मन्दं, पुत्रादीनाम् अपि भगवच्छेषत्वाविरोधात्। तेन स्व-स्वातन्त्र्यम् एव निषिध्यते। मम निरपेक्ष-कर्तृत्वं नास्तीत्येवं चाहङ्कार-ममकार-निवृत्तिः। उभयम् अपि संसार-हेतुर् इति।
+अथोत्तर-पदाभ्याम् प्रणवार्थो विधीयते।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 6 Sol.</summary>
 
-as exclusive devotees, are yogins ever devoted to meditation upon Brahman attain that supreme station which the seers behold” (1.6.39). In the Mahābhārata too it is said: “One established in exclusive devotion, who has abandoned every other attachment and has mounted the lotus-feet of Viṣṇu, does not worship even the Śrīvatsa separately.” The Āśvamedhika teaches that if persons despise a devotee of Bhagavān because of association with a bodily condition conventionally regarded as impure, such as that of a Śūdra or caṇḍāla, although devotion to Bhagavān has made that person supremely pure, their consequence is hell. Thus: “Those who despise My devotee as an ordinary Śūdra, those lowest of men remain in hell for a crore of years”; and “A wise person must not despise even a caṇḍāla who is My devotee. Through such contempt he falls into the Raurava hell” (Mahābhārata, Āśvamedhika-parvan 116.21 –22). Bhagavān Himself teaches that He is attainable even by worms and other creatures devoid of higher knowledge, through the act of surrender:
+as exclusive devotees,
 </details>
 
 <details><summary>मूलम्</summary>
 
-अथोत्तर-पदाभ्याम् प्रणवार्थो विधीयते। तत्र नमश्शब्देनोकारार्थः एतदपि पद-द्वयम् न इति निषिद्धार्थः, म इति पूर्ववद् व्युत्पन्न-मकारार्थ-चतुर्थ्यर्थे षष्ठ्येकवचनम्। अहं न मह्यं नान्यस्मै भगवत एव शेषभूत - इत्यर्थः। ननु कथं स्वस्य स्वयं शेषभूतो भवेत्? शेष-शेषि-भावस्य भिन्नाधिकरणत्वाद् इति चेत्, न - अतिशयाधायको हि शेषः इति व्यपदिश्यते। यदि स्वस्याप्यतिशयाधायकः स्वयं स्यात् तर्हि स्व-शेषत्वे स्वस्य को विरोधः? स्व-कृतातिशयाधारत्वेन शेषित्वं तत्-कर्तृत्वेन शेषत्वं चाकार-भेदाद् उपपद्यते। यद्वा अन्य-शेषत्व-निवृत्तिः प्रथम-पदेनैवोक्तत्वात् स्वस्यापि भगवदपेक्षयान्यत्वाच् च नायम् अर्थस् सङ्गच्छते। अतो न मम किञ्चिद् इति स्वानुबन्धि-पुत्र-मित्र-धान्याद्यपेक्षया स्वस्य शेषित्वं निषिध्यते। एतच् च मन्दं, पुत्रादीनाम् अपि भगवच्छेषत्वाविरोधात्। तेन स्व-स्वातन्त्र्यम् एव निषिध्यते। मम निरपेक्ष-कर्तृत्वं नास्तीत्येवं चाहङ्कार-ममकार-निवृत्तिः। उभयम् अपि संसार-हेतुर् इति।
+अथोत्तर-पदाभ्याम् प्रणवार्थो विधीयते।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तत्र नमश्शब्देनोकारार्थः एतदपि पद-द्वयम् न इति निषिद्धार्थः, म इति पूर्ववद् व्युत्पन्न-मकारार्थ-चतुर्थ्यर्थे षष्ठ्येकवचनम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+are yogins ever devoted to meditation upon Brahman attain
+</details>
+
+<details><summary>मूलम्</summary>
+
+तत्र नमश्शब्देनोकारार्थः एतदपि पद-द्वयम् न इति निषिद्धार्थः, म इति पूर्ववद् व्युत्पन्न-मकारार्थ-चतुर्थ्यर्थे षष्ठ्येकवचनम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अहं न मह्यं नान्यस्मै भगवत एव शेषभूत - इत्यर्थः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+that supreme station which the seers behold” (1.6.39).
+</details>
+
+<details><summary>मूलम्</summary>
+
+अहं न मह्यं नान्यस्मै भगवत एव शेषभूत - इत्यर्थः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+ननु कथं स्वस्य स्वयं शेषभूतो भवेत्?
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+In the Mahābhārata too it is said:
+</details>
+
+<details><summary>मूलम्</summary>
+
+ननु कथं स्वस्य स्वयं शेषभूतो भवेत्?
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+शेष-शेषि-भावस्य भिन्नाधिकरणत्वाद् इति चेत्, न - अतिशयाधायको हि शेषः इति व्यपदिश्यते।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+“One established in exclusive devotion, who has abandoned every other attachment and has mounted the lotus-feet of Viṣṇu,
+</details>
+
+<details><summary>मूलम्</summary>
+
+शेष-शेषि-भावस्य भिन्नाधिकरणत्वाद् इति चेत्, न - अतिशयाधायको हि शेषः इति व्यपदिश्यते।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यदि स्वस्याप्यतिशयाधायकः स्वयं स्यात् तर्हि स्व-शेषत्वे स्वस्य को विरोधः?
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+does not worship even the Śrīvatsa separately.” The Āśvamedhika teaches
+</details>
+
+<details><summary>मूलम्</summary>
+
+यदि स्वस्याप्यतिशयाधायकः स्वयं स्यात् तर्हि स्व-शेषत्वे स्वस्य को विरोधः?
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+स्व-कृतातिशयाधारत्वेन शेषित्वं तत्-कर्तृत्वेन शेषत्वं चाकार-भेदाद् उपपद्यते।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+that if persons despise a devotee of Bhagavān because of association with a bodily condition conventionally regarded as impure, such as that of a Śūdra
+</details>
+
+<details><summary>मूलम्</summary>
+
+स्व-कृतातिशयाधारत्वेन शेषित्वं तत्-कर्तृत्वेन शेषत्वं चाकार-भेदाद् उपपद्यते।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यद्वा अन्य-शेषत्व-निवृत्तिः प्रथम-पदेनैवोक्तत्वात् स्वस्यापि भगवदपेक्षयान्यत्वाच् च नायम् अर्थस् सङ्गच्छते।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+or caṇḍāla, although devotion to Bhagavān has made that person supremely pure, their consequence is hell.
+</details>
+
+<details><summary>मूलम्</summary>
+
+यद्वा अन्य-शेषत्व-निवृत्तिः प्रथम-पदेनैवोक्तत्वात् स्वस्यापि भगवदपेक्षयान्यत्वाच् च नायम् अर्थस् सङ्गच्छते।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अतो न मम किञ्चिद् इति स्वानुबन्धि-पुत्र-मित्र-धान्याद्यपेक्षया स्वस्य शेषित्वं निषिध्यते।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Thus: “Those who despise My devotee as an ordinary Śūdra, those lowest of men remain in hell for a crore of years”;
+</details>
+
+<details><summary>मूलम्</summary>
+
+अतो न मम किञ्चिद् इति स्वानुबन्धि-पुत्र-मित्र-धान्याद्यपेक्षया स्वस्य शेषित्वं निषिध्यते।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+एतच् च मन्दं, पुत्रादीनाम् अपि भगवच्छेषत्वाविरोधात्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+and “A wise person must not despise even a caṇḍāla who is My devotee.
+</details>
+
+<details><summary>मूलम्</summary>
+
+एतच् च मन्दं, पुत्रादीनाम् अपि भगवच्छेषत्वाविरोधात्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तेन स्व-स्वातन्त्र्यम् एव निषिध्यते।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Through such contempt he falls into the Raurava hell” (Mahābhārata, Āśvamedhika-parvan 116.21
+</details>
+
+<details><summary>मूलम्</summary>
+
+तेन स्व-स्वातन्त्र्यम् एव निषिध्यते।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+मम निरपेक्ष-कर्तृत्वं नास्तीत्येवं चाहङ्कार-ममकार-निवृत्तिः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+–22). Bhagavān Himself teaches that He is attainable even by worms and other creatures devoid of higher knowledge,
+</details>
+
+<details><summary>मूलम्</summary>
+
+मम निरपेक्ष-कर्तृत्वं नास्तीत्येवं चाहङ्कार-ममकार-निवृत्तिः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+उभयम् अपि संसार-हेतुर् इति।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+through the act of surrender:
+</details>
+
+<details><summary>मूलम्</summary>
+
+उभयम् अपि संसार-हेतुर् इति।
 </details>
 
 </details>
@@ -5087,19 +5625,154 @@ as an even more relishable consequence of His grace.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अतश् चेतनस्य कर्तृत्वं परायत्तम् इति स्वायत्त-कर्तृत्वम् अत्र निषिध्यते। अतो न कश्चिद् विरोध इति। एतत् सर्वं भाष्यकरैर् एवोक्तम्। एवं च प्रणवे शेषत्वम् अत्र पारतन्त्र्यं च सिद्धम्। ननु कथम् उभयोर् भेदः? उच्यते। यथेष्ट-विनियोगार्हत्वं हि शेषत्वम्। यथेष्ट-विनियुज्यमानत्वं हि पारतन्त्र्यम् इतीदम् अत्रावगम्यम्। कारणत्वं चिदचिदीश्वर-साधारणं कर्तृत्वं जीव-परयोः, स्वाधीन-कर्तृत्वं ईश्वरस्य, पराधीन-कर्तृत्वं जीवस्य, व्यापाराश्रयत्व-मात्रं तु कर्तृत्वम् अचेतने ऽप्य् उपचारात्। एवं कर्तृत्व-प्रेरकत्वानुमन्त्रत्वोदासीनत्व-साक्षित्व-सहकारित्व-फलवत्व-फलप्रदत्वानि भगवतः प्रतिपन्नानि अत्रोपपत्तिर् आचार्योक्तानुसन्धेया। तत्र जगद्-उत्पत्त्यादिषु सर्वेष्वपि कार्येषु ज्ञान-चिकीर्ष-प्रयत्नवत्त्वात् कर्तृत्वं कर्तृभूत-जीव-प्रवर्तकत्वात् प्रेरकत्वं, स्व-कर्मानुरूपं प्रवृत्तानाम् उत्तरोत्तरं प्रवर्तकत्वाद् अनुमन्त्रत्वन् तेष्व् एव कर्मानुरूपेषु सुख-दुःखादि-कार्येषु बीजानुगुणम् उत्पाद्यमानेष्व् अङ्कुरेषु जलस्येव सामान्य-कारणत्वे सत्यपि विशेष-कारणत्वाभावाद् उदासीनत्वम्। सर्व-साक्षाद्द्रष्टृत्वात् साक्षित्वम्।
+अतश् चेतनस्य कर्तृत्वं परायत्तम् इति स्वायत्त-कर्तृत्वम् अत्र निषिध्यते। अतो न कश्चिद् विरोध इति।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 6 Sol.</summary>
 
-Therefore it too, just like direct service to Bhagavān, is itself a human goal: “They eternally desire to be lower than one another” (Vaikuṇṭha-stava 77). Only unwanted servitude is not a human goal. Consequently, for Bhāgavatas, servitude other than service to Bhagavān and His Bhāgavatas is undesirable and cannot constitute the true end of life. Then how is one to live when, because of karma, some unavoidable worldly relation of subordination to persons other than Bhāgavatas arises? If one abandons the body without the scripturally prescribed conditions of time and manner, the fault of self-killing results. If, abandoning a worldly master, one runs elsewhere on one’s own initiative, one may be punished like a thief; yet if one remains and passes one’s days in that subordination, one encounters a condition described as worse even than worshipping other deities: “Better to dwell within a cage of blazing fire than endure the misery of living with people whose minds are turned away from contemplation of Śauri.” Such a state would also appear to bring reproach upon Bhagavān, in the sense of the prayer, “O Lord, defeat is not fitting for You” (Stotraratna 25). Were Bhagavān to leave His dependent in such a condition, bereft on both sides, He would seem liable to the reproach contained in His own statement, “The man of knowledge I regard as My very self” (Bhagavad Gītā 7.18). How then is the matter resolved? There is no fault. Even if one who sincerely delights in exclusive _śeṣatva_ is forced by already-fructifying karma into subordination to another, the supremely compassionate Bhagavān Himself removes that servitude, just as Garuḍa freed Vinatā from slavery. Or, exercising His lordship, He may free His own person by destroying the hostile worldly master, as in the case of Rāvaṇa and Vibhīṣaṇa.
+Therefore it too, just like direct service to Bhagavān, is itself a human goal: “They eternally desire to be lower than one another” (Vaikuṇṭha-stava 77).
 </details>
 
 <details><summary>मूलम्</summary>
 
-अतश् चेतनस्य कर्तृत्वं परायत्तम् इति स्वायत्त-कर्तृत्वम् अत्र निषिध्यते। अतो न कश्चिद् विरोध इति। एतत् सर्वं भाष्यकरैर् एवोक्तम्। एवं च प्रणवे शेषत्वम् अत्र पारतन्त्र्यं च सिद्धम्। ननु कथम् उभयोर् भेदः? उच्यते। यथेष्ट-विनियोगार्हत्वं हि शेषत्वम्। यथेष्ट-विनियुज्यमानत्वं हि पारतन्त्र्यम् इतीदम् अत्रावगम्यम्। कारणत्वं चिदचिदीश्वर-साधारणं कर्तृत्वं जीव-परयोः, स्वाधीन-कर्तृत्वं ईश्वरस्य, पराधीन-कर्तृत्वं जीवस्य, व्यापाराश्रयत्व-मात्रं तु कर्तृत्वम् अचेतने ऽप्य् उपचारात्। एवं कर्तृत्व-प्रेरकत्वानुमन्त्रत्वोदासीनत्व-साक्षित्व-सहकारित्व-फलवत्व-फलप्रदत्वानि भगवतः प्रतिपन्नानि अत्रोपपत्तिर् आचार्योक्तानुसन्धेया। तत्र जगद्-उत्पत्त्यादिषु सर्वेष्वपि कार्येषु ज्ञान-चिकीर्ष-प्रयत्नवत्त्वात् कर्तृत्वं कर्तृभूत-जीव-प्रवर्तकत्वात् प्रेरकत्वं, स्व-कर्मानुरूपं प्रवृत्तानाम् उत्तरोत्तरं प्रवर्तकत्वाद् अनुमन्त्रत्वन् तेष्व् एव कर्मानुरूपेषु सुख-दुःखादि-कार्येषु बीजानुगुणम् उत्पाद्यमानेष्व् अङ्कुरेषु जलस्येव सामान्य-कारणत्वे सत्यपि विशेष-कारणत्वाभावाद् उदासीनत्वम्। सर्व-साक्षाद्द्रष्टृत्वात् साक्षित्वम्।
+अतश् चेतनस्य कर्तृत्वं परायत्तम् इति स्वायत्त-कर्तृत्वम् अत्र निषिध्यते। अतो न कश्चिद् विरोध इति।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+एतत् सर्वं भाष्यकरैर् एवोक्तम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Only unwanted servitude is not a human goal.
+</details>
+
+<details><summary>मूलम्</summary>
+
+एतत् सर्वं भाष्यकरैर् एवोक्तम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+एवं च प्रणवे शेषत्वम् अत्र पारतन्त्र्यं च सिद्धम्। ननु कथम् उभयोर् भेदः? उच्यते।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Consequently, for Bhāgavatas, servitude other than service to Bhagavān and His Bhāgavatas is undesirable and cannot constitute the true end of life.
+</details>
+
+<details><summary>मूलम्</summary>
+
+एवं च प्रणवे शेषत्वम् अत्र पारतन्त्र्यं च सिद्धम्। ननु कथम् उभयोर् भेदः? उच्यते।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यथेष्ट-विनियोगार्हत्वं हि शेषत्वम्।  
+यथेष्ट-विनियुज्यमानत्वं हि पारतन्त्र्यम् इतीदम् अत्रावगम्यम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Then how is one to live when, because of karma, some unavoidable worldly relation of subordination to persons other than Bhāgavatas arises?
+</details>
+
+<details><summary>मूलम्</summary>
+
+यथेष्ट-विनियोगार्हत्वं हि शेषत्वम्।  
+यथेष्ट-विनियुज्यमानत्वं हि पारतन्त्र्यम् इतीदम् अत्रावगम्यम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+कारणत्वं चिदचिदीश्वर-साधारणं कर्तृत्वं जीव-परयोः, स्वाधीन-कर्तृत्वं ईश्वरस्य, पराधीन-कर्तृत्वं जीवस्य, व्यापाराश्रयत्व-मात्रं तु कर्तृत्वम् अचेतने ऽप्य् उपचारात्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+If one abandons the body without the scripturally prescribed conditions of time and manner, the fault of self-killing results. If, abandoning a worldly master, one runs elsewhere on one’s own initiative, one may be punished like a thief; yet if one remains and passes one’s days in that subordination, one encounters a condition described as worse even than worshipping other deities:
+</details>
+
+<details><summary>मूलम्</summary>
+
+कारणत्वं चिदचिदीश्वर-साधारणं कर्तृत्वं जीव-परयोः, स्वाधीन-कर्तृत्वं ईश्वरस्य, पराधीन-कर्तृत्वं जीवस्य, व्यापाराश्रयत्व-मात्रं तु कर्तृत्वम् अचेतने ऽप्य् उपचारात्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+एवं कर्तृत्व-प्रेरकत्वानुमन्त्रत्वोदासीनत्व-साक्षित्व-सहकारित्व-फलवत्व-फलप्रदत्वानि भगवतः प्रतिपन्नानि अत्रोपपत्तिर् आचार्योक्तानुसन्धेया।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+“Better to dwell within a cage of blazing fire than endure the misery of living with people whose minds are turned away from contemplation of Śauri.” Such a state would also appear to bring reproach upon Bhagavān, in the sense of the prayer, “O Lord, defeat is not fitting for You” (Stotraratna 25). Were Bhagavān to leave His dependent in such a condition, bereft on both sides, He would seem liable to the reproach contained in His own statement, “The man of knowledge I regard as My very self” (Bhagavad Gītā 7.18).
+</details>
+
+<details><summary>मूलम्</summary>
+
+एवं कर्तृत्व-प्रेरकत्वानुमन्त्रत्वोदासीनत्व-साक्षित्व-सहकारित्व-फलवत्व-फलप्रदत्वानि भगवतः प्रतिपन्नानि अत्रोपपत्तिर् आचार्योक्तानुसन्धेया।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तत्र जगद्-उत्पत्त्यादिषु सर्वेष्वपि कार्येषु ज्ञान-चिकीर्ष-प्रयत्नवत्त्वात् कर्तृत्वं कर्तृभूत-जीव-प्रवर्तकत्वात् प्रेरकत्वं, स्व-कर्मानुरूपं प्रवृत्तानाम् उत्तरोत्तरं प्रवर्तकत्वाद् अनुमन्त्रत्वन् तेष्व् एव कर्मानुरूपेषु सुख-दुःखादि-कार्येषु बीजानुगुणम् उत्पाद्यमानेष्व् अङ्कुरेषु जलस्येव सामान्य-कारणत्वे सत्यपि विशेष-कारणत्वाभावाद् उदासीनत्वम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+How then is the matter resolved? There is no fault. Even if one who sincerely delights in exclusive _śeṣatva_ is forced by already-fructifying karma into subordination to another, the supremely compassionate Bhagavān Himself removes that servitude, just as Garuḍa freed Vinatā from slavery.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तत्र जगद्-उत्पत्त्यादिषु सर्वेष्वपि कार्येषु ज्ञान-चिकीर्ष-प्रयत्नवत्त्वात् कर्तृत्वं कर्तृभूत-जीव-प्रवर्तकत्वात् प्रेरकत्वं, स्व-कर्मानुरूपं प्रवृत्तानाम् उत्तरोत्तरं प्रवर्तकत्वाद् अनुमन्त्रत्वन् तेष्व् एव कर्मानुरूपेषु सुख-दुःखादि-कार्येषु बीजानुगुणम् उत्पाद्यमानेष्व् अङ्कुरेषु जलस्येव सामान्य-कारणत्वे सत्यपि विशेष-कारणत्वाभावाद् उदासीनत्वम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+सर्व-साक्षाद्द्रष्टृत्वात् साक्षित्वम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Or, exercising His lordship, He may free His own person by destroying the hostile worldly master, as in the case of Rāvaṇa and Vibhīṣaṇa.
+</details>
+
+<details><summary>मूलम्</summary>
+
+सर्व-साक्षाद्द्रष्टृत्वात् साक्षित्वम्।
 </details>
 
 </details>
@@ -5222,8 +5895,70 @@ if Bhāgavatas are necessarily _śeṣas_ of Bhāgavatas, the disciple, being a 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-> चतुर्विधा मम भजना भक्ता एव हिते श्रुताः। तेषामेकन्तिनःश्रेष्ठास्ति चैवानान्यदेवताः॥" "अहमेवगतिस्तेषां निराशिःकर्मकारिणाम्। येतुशिष्टस्त्रयोभक्ताः फलकामा हि ते स्मृताः॥  
-(महाभारत शान्तिपर्व १६८.३२८.३०,३१) , "एकान्तिनः सदा विष्णुर्यस्मात्तेषां परायणम्। तस्मादेकान्तिनः श्रेष्ठाः तद्भावगतचेतसः॥", "मर्त्यानां तु सहस्रेभ्यो ब्रह्मचारी विशिष्यते। ब्रह्मचारिसहस्रेभ्यो वेदाध्यायी विशिष्यते॥ वेदाध्येतृ सहस्रेभ्यो ह्यग्निहोत्री विशिष्यते। अग्निहोत्रिसहस्रेभ्यस्सोमयजी विशिष्यते॥ सोमयाजिसहस्रेभ्यस्सत्रयाजिविशिष्यते। सत्रयाजिसहस्रेभ्यस्सर्ववेदान्तपारगः॥ सर्ववेदान्तवित्कोटेः विष्णुभक्तो विशिष्यते। विष्णुभक्तसहस्रेभ्यो ह्येकान्त्येको विशिष्यते॥"। वैष्णवपुराणे। "एकान्तिनस्सदा ब्रह्माध्यायेनो योगिनो हि ये। तेषां तत् परमं स्थानं यद्वै पश्यन्ति सूरयः  
+> चतुर्विधा मम भजना भक्ता एव हिते श्रुताः।  
+तेषामेकन्तिनःश्रेष्ठास्ति चैवानान्यदेवताः॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+This is true in the appropriate sense. The ācārya also renders benefit to the disciple who has become the special object of Bhagavān’s gracious glance, chiefly by protecting him through correct instruction and related acts.
+</details>
+
+<details><summary>मूलम्</summary>
+
+> चतुर्विधा मम भजना भक्ता एव हिते श्रुताः।  
+तेषामेकन्तिनःश्रेष्ठास्ति चैवानान्यदेवताः॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+" "अहमेवगतिस्तेषां निराशिःकर्मकारिणाम्।  
+येतुशिष्टस्त्रयोभक्ताः फलकामा हि ते स्मृताः॥ (महाभारत शान्तिपर्व १६८.३२८.३०,३१)
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Thus, although _śeṣatva_ in the sense of existing for another is present, the specific manner of service is itself regulated by Bhagavān. The ācārya’s service to the disciple is beneficial instruction, suited to the disciple’s heart and capacity.
+</details>
+
+<details><summary>मूलम्</summary>
+
+" "अहमेवगतिस्तेषां निराशिःकर्मकारिणाम्।  
+येतुशिष्टस्त्रयोभक्ताः फलकामा हि ते स्मृताः॥ (महाभारत शान्तिपर्व १६८.३२८.३०,३१)
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+, "एकान्तिनः सदा विष्णुर्यस्मात्तेषां परायणम्। तस्मादेकान्तिनः श्रेष्ठाः तद्भावगतचेतसः॥", "मर्त्यानां तु सहस्रेभ्यो ब्रह्मचारी विशिष्यते। ब्रह्मचारिसहस्रेभ्यो वेदाध्यायी विशिष्यते॥ वेदाध्येतृ सहस्रेभ्यो ह्यग्निहोत्री विशिष्यते। अग्निहोत्रिसहस्रेभ्यस्सोमयजी विशिष्यते॥ सोमयाजिसहस्रेभ्यस्सत्रयाजिविशिष्यते। सत्रयाजिसहस्रेभ्यस्सर्ववेदान्तपारगः॥ सर्ववेदान्तवित्कोटेः विष्णुभक्तो विशिष्यते। विष्णुभक्तसहस्रेभ्यो ह्येकान्त्येको विशिष्यते॥"। वैष्णवपुराणे।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+The disciple’s service to the ācārya consists in such things as these: attentively and correctly grasping the meanings taught by his ācārya; preserving what was grasped through repeated reflection so that it is not forgotten; serving the ācārya to the best of his ability with lifelong gratitude;
+</details>
+
+<details><summary>मूलम्</summary>
+
+, "एकान्तिनः सदा विष्णुर्यस्मात्तेषां परायणम्। तस्मादेकान्तिनः श्रेष्ठाः तद्भावगतचेतसः॥", "मर्त्यानां तु सहस्रेभ्यो ब्रह्मचारी विशिष्यते। ब्रह्मचारिसहस्रेभ्यो वेदाध्यायी विशिष्यते॥ वेदाध्येतृ सहस्रेभ्यो ह्यग्निहोत्री विशिष्यते। अग्निहोत्रिसहस्रेभ्यस्सोमयजी विशिष्यते॥ सोमयाजिसहस्रेभ्यस्सत्रयाजिविशिष्यते। सत्रयाजिसहस्रेभ्यस्सर्ववेदान्तपारगः॥ सर्ववेदान्तवित्कोटेः विष्णुभक्तो विशिष्यते। विष्णुभक्तसहस्रेभ्यो ह्येकान्त्येको विशिष्यते॥"। वैष्णवपुराणे।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+"एकान्तिनस्सदा ब्रह्माध्यायेनो योगिनो हि ये।
+
+तेषां तत् परमं स्थानं यद्वै पश्यन्ति सूरयः  
 (विष्णुपुराणम् १.६.३९)
 </details>
 
@@ -5231,13 +5966,14 @@ if Bhāgavatas are necessarily _śeṣas_ of Bhāgavatas, the disciple, being a 
 
 <details><summary>GPT 6 Sol.</summary>
 
-This is true in the appropriate sense. The ācārya also renders benefit to the disciple who has become the special object of Bhagavān’s gracious glance, chiefly by protecting him through correct instruction and related acts. Thus, although _śeṣatva_ in the sense of existing for another is present, the specific manner of service is itself regulated by Bhagavān. The ācārya’s service to the disciple is beneficial instruction, suited to the disciple’s heart and capacity. The disciple’s service to the ācārya consists in such things as these: attentively and correctly grasping the meanings taught by his ācārya; preserving what was grasped through repeated reflection so that it is not forgotten; serving the ācārya to the best of his ability with lifelong gratitude; when there are properly qualified good disciples, causing the teaching received from the ācārya to spread everywhere; and maintaining reverence toward the ācārya’s sons, grandsons, and others because of their relation to him.
+when there are properly qualified good disciples, causing the teaching received from the ācārya to spread everywhere; and maintaining reverence toward the ācārya’s sons, grandsons, and others because of their relation to him.
 </details>
 
 <details><summary>मूलम्</summary>
 
-> चतुर्विधा मम भजना भक्ता एव हिते श्रुताः। तेषामेकन्तिनःश्रेष्ठास्ति चैवानान्यदेवताः॥" "अहमेवगतिस्तेषां निराशिःकर्मकारिणाम्। येतुशिष्टस्त्रयोभक्ताः फलकामा हि ते स्मृताः॥  
-(महाभारत शान्तिपर्व १६८.३२८.३०,३१) , "एकान्तिनः सदा विष्णुर्यस्मात्तेषां परायणम्। तस्मादेकान्तिनः श्रेष्ठाः तद्भावगतचेतसः॥", "मर्त्यानां तु सहस्रेभ्यो ब्रह्मचारी विशिष्यते। ब्रह्मचारिसहस्रेभ्यो वेदाध्यायी विशिष्यते॥ वेदाध्येतृ सहस्रेभ्यो ह्यग्निहोत्री विशिष्यते। अग्निहोत्रिसहस्रेभ्यस्सोमयजी विशिष्यते॥ सोमयाजिसहस्रेभ्यस्सत्रयाजिविशिष्यते। सत्रयाजिसहस्रेभ्यस्सर्ववेदान्तपारगः॥ सर्ववेदान्तवित्कोटेः विष्णुभक्तो विशिष्यते। विष्णुभक्तसहस्रेभ्यो ह्येकान्त्येको विशिष्यते॥"। वैष्णवपुराणे। "एकान्तिनस्सदा ब्रह्माध्यायेनो योगिनो हि ये। तेषां तत् परमं स्थानं यद्वै पश्यन्ति सूरयः  
+"एकान्तिनस्सदा ब्रह्माध्यायेनो योगिनो हि ये।
+
+तेषां तत् परमं स्थानं यद्वै पश्यन्ति सूरयः  
 (विष्णुपुराणम् १.६.३९)
 </details>
 
@@ -5808,8 +6544,67 @@ An objection arises:
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-> शरतल्पगतो भीष्मः शाम्यन्निव हुताशनः। मां ध्याति पुरुषव्यघ्रस्ततोमेतद्गतं मनः॥  
-(महाभारत शान्तिपर्वणि ४५.११), "तुलसीपुष्पमादाय मद्भक्तो गतवान्यतः। तमेवानुगमिष्यामि यथा गौर्वत्सलार्भकम्॥", "नान्यं देवं नमस्कुर्यान्नान्यं देवं प्रपूजयेत्। नान्यं देवं स्मरेन्नित्यं विष्णुपादाम्बुजाश्रयः॥ (भृगु संहिता प्रकीर्णाधिकारः ३०.११८)", "तत्पादभक्तिज्ञानाभ्यां फलमन्यत्कदाचन। न याचेत् पुरुषो विष्णुं याचनान्नश्यति धृवम्॥  
+> शरतल्पगतो भीष्मः शाम्यन्निव हुताशनः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+sentient self, insentient matter, and the Lord are equally eternal in their essential realities,
+</details>
+
+<details><summary>मूलम्</summary>
+
+> शरतल्पगतो भीष्मः शाम्यन्निव हुताशनः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+मां ध्याति पुरुषव्यघ्रस्ततोमेतद्गतं मनः॥ (महाभारत शान्तिपर्वणि ४५.११)
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+and all alike can be spoken of as assuming different states in some sense. How then can the word _nara_ distinguish jīva and Īśvara from insentient reality, or one from another?
+</details>
+
+<details><summary>मूलम्</summary>
+
+मां ध्याति पुरुषव्यघ्रस्ततोमेतद्गतं मनः॥ (महाभारत शान्तिपर्वणि ४५.११)
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+, "तुलसीपुष्पमादाय मद्भक्तो गतवान्यतः। तमेवानुगमिष्यामि यथा गौर्वत्सलार्भकम्॥", "नान्यं देवं नमस्कुर्यान्नान्यं देवं प्रपूजयेत्। नान्यं देवं स्मरेन्नित्यं विष्णुपादाम्बुजाश्रयः॥ (भृगु संहिता प्रकीर्णाधिकारः ३०.११८)", "तत्पादभक्तिज्ञानाभ्यां फलमन्यत्कदाचन।
+
+न याचेत् पुरुषो विष्णुं याचनान्नश्यति धृवम्॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+We answer: insentient substance itself enters states in which it rightly receives wholly different names - “earth, pot, potsherd, powder, dust, atom” (Viṣṇu Purāṇa 2.12.42). The jīva, though not changing in its essential substance, notoriously undergoes changes of attribute through expansion and contraction of knowledge according as it is god, human, knower, ignorant, and so on. Thus, in the jīva, the word _nara_ is justified merely by absence of substantial transformation; but in Bhagavān both substantial and attributive transformation are absent, and only acts such as willing, belonging to His own sovereignty, occur.
+</details>
+
+<details><summary>मूलम्</summary>
+
+, "तुलसीपुष्पमादाय मद्भक्तो गतवान्यतः। तमेवानुगमिष्यामि यथा गौर्वत्सलार्भकम्॥", "नान्यं देवं नमस्कुर्यान्नान्यं देवं प्रपूजयेत्। नान्यं देवं स्मरेन्नित्यं विष्णुपादाम्बुजाश्रयः॥ (भृगु संहिता प्रकीर्णाधिकारः ३०.११८)", "तत्पादभक्तिज्ञानाभ्यां फलमन्यत्कदाचन।
+
+न याचेत् पुरुषो विष्णुं याचनान्नश्यति धृवम्॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 (पाञ्चरात्रे), "ते भक्ता वासुदेवस्य नामकर्मादिकीर्तने। मुञ्चन्त्यश्रूणि संहर्षाद्यतु हृष्ट तनूरुहः॥ (गरुड पुराण १.२२७.३)", "विष्णुरेव हि येषां वै देवता वैष्णवास्तुते। कीर्तिते तु हरौ नित्यं रोमाञ्चो यस्य वर्तते॥ स्नेहेन कम्पस्वेदोवा तथाक्षोर्जलबिन्दवः। विष्णुभक्ति समायुक्तान् श्रौत स्मार्त प्रवर्तकान्॥ प्रीतो भवति यो दृष्ट्वा वैष्णवो नाप्रकीर्तितः॥ विष्णुभक्तमदायान्तं यो दृष्ट्वा सुमुखः प्रियः। प्रणामादि करोत्येव वासुदेवं यथा तथा॥ स वै भक्त इति ज्ञेयः स पुनाति जगत्त्रयम्॥ (लिङ्गपुराण उत्तरखण्ड ४.४ - ९)"
 </details>
 
@@ -5817,13 +6612,11 @@ An objection arises:
 
 <details><summary>GPT 6 Sol.</summary>
 
-sentient self, insentient matter, and the Lord are equally eternal in their essential realities, and all alike can be spoken of as assuming different states in some sense. How then can the word _nara_ distinguish jīva and Īśvara from insentient reality, or one from another? We answer: insentient substance itself enters states in which it rightly receives wholly different names - “earth, pot, potsherd, powder, dust, atom” (Viṣṇu Purāṇa 2.12.42). The jīva, though not changing in its essential substance, notoriously undergoes changes of attribute through expansion and contraction of knowledge according as it is god, human, knower, ignorant, and so on. Thus, in the jīva, the word _nara_ is justified merely by absence of substantial transformation; but in Bhagavān both substantial and attributive transformation are absent, and only acts such as willing, belonging to His own sovereignty, occur. The word _nara_ therefore applies to Him in the fullest and primary sense. The word _ayana_ is derived from the root _iṇ_ , “to go,” with the affix _lyuṭ_ prescribed in the senses of instrument and locus; after the standard substitutions and strengthening, _ayana_ results. In the _tatpuruṣa_ analysis, this teaches that Bhagavān is both the Means and the End. Thus it is said: “ _Nāra_ is the collection of the _naras_ ; He is its _ayana_ , its destination. Therefore the sages eternally call Him Nārāyaṇa” (Padma Purāṇa, Uttara-khaṇḍa 226.56-57). Again: “ _Nāra_ is proclaimed to be the collection of beings; He is its destination and support; therefore He is remembered as Nārāyaṇa” (Padma Purāṇa, Uttara-khaṇḍa 226.53). Here _gati_ , by the derivation “that which is gone to,” means the object to be attained.
+The word _nara_ therefore applies to Him in the fullest and primary sense. The word _ayana_ is derived from the root _iṇ_ , “to go,” with the affix _lyuṭ_ prescribed in the senses of instrument and locus; after the standard substitutions and strengthening, _ayana_ results. In the _tatpuruṣa_ analysis, this teaches that Bhagavān is both the Means and the End. Thus it is said: “ _Nāra_ is the collection of the _naras_ ; He is its _ayana_ , its destination. Therefore the sages eternally call Him Nārāyaṇa” (Padma Purāṇa, Uttara-khaṇḍa 226.56-57). Again: “ _Nāra_ is proclaimed to be the collection of beings; He is its destination and support; therefore He is remembered as Nārāyaṇa” (Padma Purāṇa, Uttara-khaṇḍa 226.53). Here _gati_ , by the derivation “that which is gone to,” means the object to be attained.
 </details>
 
 <details><summary>मूलम्</summary>
 
-> शरतल्पगतो भीष्मः शाम्यन्निव हुताशनः। मां ध्याति पुरुषव्यघ्रस्ततोमेतद्गतं मनः॥  
-(महाभारत शान्तिपर्वणि ४५.११), "तुलसीपुष्पमादाय मद्भक्तो गतवान्यतः। तमेवानुगमिष्यामि यथा गौर्वत्सलार्भकम्॥", "नान्यं देवं नमस्कुर्यान्नान्यं देवं प्रपूजयेत्। नान्यं देवं स्मरेन्नित्यं विष्णुपादाम्बुजाश्रयः॥ (भृगु संहिता प्रकीर्णाधिकारः ३०.११८)", "तत्पादभक्तिज्ञानाभ्यां फलमन्यत्कदाचन। न याचेत् पुरुषो विष्णुं याचनान्नश्यति धृवम्॥  
 (पाञ्चरात्रे), "ते भक्ता वासुदेवस्य नामकर्मादिकीर्तने। मुञ्चन्त्यश्रूणि संहर्षाद्यतु हृष्ट तनूरुहः॥ (गरुड पुराण १.२२७.३)", "विष्णुरेव हि येषां वै देवता वैष्णवास्तुते। कीर्तिते तु हरौ नित्यं रोमाञ्चो यस्य वर्तते॥ स्नेहेन कम्पस्वेदोवा तथाक्षोर्जलबिन्दवः। विष्णुभक्ति समायुक्तान् श्रौत स्मार्त प्रवर्तकान्॥ प्रीतो भवति यो दृष्ट्वा वैष्णवो नाप्रकीर्तितः॥ विष्णुभक्तमदायान्तं यो दृष्ट्वा सुमुखः प्रियः। प्रणामादि करोत्येव वासुदेवं यथा तथा॥ स वै भक्त इति ज्ञेयः स पुनाति जगत्त्रयम्॥ (लिङ्गपुराण उत्तरखण्ड ४.४ - ९)"
 </details>
 
@@ -5964,19 +6757,116 @@ There is no contradiction. One may further say that something which is the fruit
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-विस्तर-भयान् नास्माभिः कृत्स्नशो लिख्यन्ते। ननु कथमत्र भागवते शेषत्वम् अभिधीयते एकस्य सार्वभौमस्य गर्भ-दासस्य राज-दासानां दासत्वम् अपि न दृश्यते। एवं राज-दासानां राज-द्रोहं प्रसज्येत। भगवच्छेषत्वस्य च अनन्यार्हत्वम् अपि न सङ्घटते इति चेत् उच्यते। राज-दासस्यापि राज-स्वातन्त्र्याद् एव तद्-दास-दासत्वं लोके ऽप्य् उपलभ्यते। एवम् इहापि भगवत्-सङ्कल्पाद् एव भगवच्छेषभूतानाम् एव भागवत-शेषत्वे न कश्चिद् विरोधः। अत्र भागवत-शेषत्वस्य भगवच्छेषत्वादपि भोग्यतयैव भगवच्छेषत्व-ज्ञान-रसिकैर् भागवतैर् अनुग्रह-फलत्वेनानुसन्धीयमानत्वात् तद् अपि भगवच्छेषत्ववत् पुरुषार्थरूपम् एव
+विस्तर-भयान् नास्माभिः कृत्स्नशो लिख्यन्ते।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 6 Sol.</summary>
 
-Why, then, should one especially contemplate Bhagavān as the Means in the case of the _prapanna_ ? The answer is this: for the devotee following bhakti, _prapatti_ may lead into steadfastness in bhakti-yoga and finally to Bhagavān; but for one established in _prapatti_ , Bhagavān Himself grants the very same ultimate fruit while excluding intervening obligations such as karma-yoga. Therefore, in the _prapanna’s_ case Bhagavān must especially be contemplated as standing in the place of all other means. Another objection invokes ritual causality. In ordinary life agriculture and other activities are observed to produce results directly or indirectly. Likewise the Veda says, “One who desires heaven should sacrifice with the Jyotiṣṭoma,” and in many ritual sentences the respective deities themselves appear as causes of the respective fruits. For example: “One who desires prosperity should offer a white animal to Vāyu; Vāyu is indeed the swiftest deity. He approaches Vāyu with Vāyu’s own portion, and Vāyu himself leads him to prosperity” (Taittirīya Saṃhitā 2.1.1).
+Why, then, should one especially contemplate Bhagavān as the Means in the case of the _prapanna_ ?
 </details>
 
 <details><summary>मूलम्</summary>
 
-विस्तर-भयान् नास्माभिः कृत्स्नशो लिख्यन्ते। ननु कथमत्र भागवते शेषत्वम् अभिधीयते एकस्य सार्वभौमस्य गर्भ-दासस्य राज-दासानां दासत्वम् अपि न दृश्यते। एवं राज-दासानां राज-द्रोहं प्रसज्येत। भगवच्छेषत्वस्य च अनन्यार्हत्वम् अपि न सङ्घटते इति चेत् उच्यते। राज-दासस्यापि राज-स्वातन्त्र्याद् एव तद्-दास-दासत्वं लोके ऽप्य् उपलभ्यते। एवम् इहापि भगवत्-सङ्कल्पाद् एव भगवच्छेषभूतानाम् एव भागवत-शेषत्वे न कश्चिद् विरोधः। अत्र भागवत-शेषत्वस्य भगवच्छेषत्वादपि भोग्यतयैव भगवच्छेषत्व-ज्ञान-रसिकैर् भागवतैर् अनुग्रह-फलत्वेनानुसन्धीयमानत्वात् तद् अपि भगवच्छेषत्ववत् पुरुषार्थरूपम् एव
+विस्तर-भयान् नास्माभिः कृत्स्नशो लिख्यन्ते।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+ननु कथमत्र भागवते शेषत्वम् अभिधीयते एकस्य सार्वभौमस्य गर्भ-दासस्य राज-दासानां दासत्वम् अपि न दृश्यते।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+The answer is this: for the devotee following bhakti,
+</details>
+
+<details><summary>मूलम्</summary>
+
+ननु कथमत्र भागवते शेषत्वम् अभिधीयते एकस्य सार्वभौमस्य गर्भ-दासस्य राज-दासानां दासत्वम् अपि न दृश्यते।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+एवं राज-दासानां राज-द्रोहं प्रसज्येत।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+_prapatti_ may lead into steadfastness in bhakti-yoga
+</details>
+
+<details><summary>मूलम्</summary>
+
+एवं राज-दासानां राज-द्रोहं प्रसज्येत।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+भगवच्छेषत्वस्य च अनन्यार्हत्वम् अपि न सङ्घटते इति चेत् उच्यते।  
+राज-दासस्यापि राज-स्वातन्त्र्याद् एव तद्-दास-दासत्वं लोके ऽप्य् उपलभ्यते।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+and finally to Bhagavān; but for one established in _prapatti_ , Bhagavān Himself grants the very same ultimate fruit while excluding intervening obligations such as karma-yoga. Therefore, in the _prapanna’s_ case Bhagavān must especially be contemplated as standing in the place of all other means.
+</details>
+
+<details><summary>मूलम्</summary>
+
+भगवच्छेषत्वस्य च अनन्यार्हत्वम् अपि न सङ्घटते इति चेत् उच्यते।  
+राज-दासस्यापि राज-स्वातन्त्र्याद् एव तद्-दास-दासत्वं लोके ऽप्य् उपलभ्यते।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+एवम् इहापि भगवत्-सङ्कल्पाद् एव भगवच्छेषभूतानाम् एव भागवत-शेषत्वे न कश्चिद् विरोधः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Another objection invokes ritual causality. In ordinary life agriculture and other activities are observed to produce results directly or indirectly.
+</details>
+
+<details><summary>मूलम्</summary>
+
+एवम् इहापि भगवत्-सङ्कल्पाद् एव भगवच्छेषभूतानाम् एव भागवत-शेषत्वे न कश्चिद् विरोधः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अत्र भागवत-शेषत्वस्य भगवच्छेषत्वादपि भोग्यतयैव भगवच्छेषत्व-ज्ञान-रसिकैर् भागवतैर् अनुग्रह-फलत्वेनानुसन्धीयमानत्वात् तद् अपि भगवच्छेषत्ववत् पुरुषार्थरूपम् एव
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Likewise the Veda says, “One who desires heaven should sacrifice with the Jyotiṣṭoma,” and in many ritual sentences the respective deities themselves appear as causes of the respective fruits. For example: “One who desires prosperity should offer a white animal to Vāyu; Vāyu is indeed the swiftest deity. He approaches Vāyu with Vāyu’s own portion, and Vāyu himself leads him to prosperity” (Taittirīya Saṃhitā 2.1.1).
+</details>
+
+<details><summary>मूलम्</summary>
+
+अत्र भागवत-शेषत्वस्य भगवच्छेषत्वादपि भोग्यतयैव भगवच्छेषत्व-ज्ञान-रसिकैर् भागवतैर् अनुग्रह-फलत्वेनानुसन्धीयमानत्वात् तद् अपि भगवच्छेषत्ववत् पुरुषार्थरूपम् एव
 </details>
 
 </details>
@@ -6268,19 +7158,133 @@ Again: “The all-pervading Nārāyaṇa Himself was born among the Andhakas and
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-इत्यादिकम् अनुसन्धीयते। तेन शेषित्वस्य शेषत्वस्य च मुख-भेदादिक-वस्तुनिष्ठत्वे ऽपि न को ऽपि विरोधः इति। तर्हि भागवतानां भागवत-शेषत्व-नियमाद् अन्तेवासिनाम् अपि भागवतत्वाद् आचार्यस्यापि शिष्य-शेषत्वं स्यात्। अन्यथा भागवत-शेषत्व-नियमाभावः - इति सत्यम् आचार्यस्यापि भगवत्कटाक्ष-विशेष-विषय-भूतस्यान्तेवसिनि सम्यग्-उपदेशादि-मुखेन संरक्षणम् एव किञ्चित्-कारणरूपताम् अनुभवति। एवं च पारार्थ्य-लक्षण-शेषत्व-सद्भावे ऽपि किञ्चित्कार-प्रकारस् तेनैव नियम्यते। आचार्य-कर्तृकः किञ्चित्कारः शिष्यस्य यथा हृदयं यथार्हं च हितोपदेशः। शिष्य-कर्तृकस् तु किञ्चित्कारः स्वाचार्योपदिश्यमानार्थेष्व् अनवधान-विरहेण यथावद् ग्रहणं गृहीर्तार्थस्यानुचिन्तनाद् अविस्मरणं यावदात्मभावि-कृतज्ञतान्वयेन यथा शक्ति शुश्रूषाम् आचार्योपदिष्टार्थस्य सम्यग्-उपसन्न-सच्छिष्य-सद्भावे सर्वतः प्रवर्तनं तत्-पुत्र-पौत्रादिषु तत्-सम्बन्ध-प्रयुक्त-गौरवानुसन्धानम् इत्याद्य् अनुसन्धेयम्।
+इत्यादिकम् अनुसन्धीयते।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 6 Sol.</summary>
 
-For the protection of the worlds He manifests playfully. The Lord did not truly enter a womb as an ordinary being.” Therefore the birth and acts of Bhagavān are divine, as He says, “My birth and action are divine.” All beings other than Bhagavān are subject to karma: “From Brahmā down to a blade of grass, all creatures within the universe move under saṃsāra generated by karma.” The suffering even of four-faced Brahmā is remembered: “Alas, what great suffering born of the destruction of the Veda has come upon me, shaking my heart with severe grief” (Mahābhārata 12.335.31). The Matsya Purāṇa similarly recounts Rudra’s curse: “Because you cut off my innocent head, you shall be cursed and become a skull-bearer. Afflicted by the sin of brahma-slaying, I wandered among sacred places on earth. Then, O Goddess, I went to the mountain Himavat. There I begged the glorious Nārāyaṇa for alms. With the tip of His nail He tore His own side; a great stream of His blood flowed out. By Viṣṇu’s grace, O beautiful-hipped one, the skull became filled; it shattered into many pieces like wealth obtained in a dream” (Matsya Purāṇa 183.84-89). No comparable subjection to curse exists for Bhagavān. “That which had to happen had been foreseen by the Great One; Kṛṣṇa allowed it though He was fully able to avert it. This Kṛṣṇa could transform the entire threefold world, moving and unmoving; how then could a sage’s curse overpower Him?” (Mahābhārata 16.30-31). Sometimes, for the welfare of the world, He voluntarily honors a curse: “The Lord, propitiated by austerity and tender toward devotees, said that for the pleasure and welfare of the worlds He would accept that curse” (Vālmīki Rāmāyaṇa 7.51.23).
+For the protection of the worlds He manifests playfully.
 </details>
 
 <details><summary>मूलम्</summary>
 
-इत्यादिकम् अनुसन्धीयते। तेन शेषित्वस्य शेषत्वस्य च मुख-भेदादिक-वस्तुनिष्ठत्वे ऽपि न को ऽपि विरोधः इति। तर्हि भागवतानां भागवत-शेषत्व-नियमाद् अन्तेवासिनाम् अपि भागवतत्वाद् आचार्यस्यापि शिष्य-शेषत्वं स्यात्। अन्यथा भागवत-शेषत्व-नियमाभावः - इति सत्यम् आचार्यस्यापि भगवत्कटाक्ष-विशेष-विषय-भूतस्यान्तेवसिनि सम्यग्-उपदेशादि-मुखेन संरक्षणम् एव किञ्चित्-कारणरूपताम् अनुभवति। एवं च पारार्थ्य-लक्षण-शेषत्व-सद्भावे ऽपि किञ्चित्कार-प्रकारस् तेनैव नियम्यते। आचार्य-कर्तृकः किञ्चित्कारः शिष्यस्य यथा हृदयं यथार्हं च हितोपदेशः। शिष्य-कर्तृकस् तु किञ्चित्कारः स्वाचार्योपदिश्यमानार्थेष्व् अनवधान-विरहेण यथावद् ग्रहणं गृहीर्तार्थस्यानुचिन्तनाद् अविस्मरणं यावदात्मभावि-कृतज्ञतान्वयेन यथा शक्ति शुश्रूषाम् आचार्योपदिष्टार्थस्य सम्यग्-उपसन्न-सच्छिष्य-सद्भावे सर्वतः प्रवर्तनं तत्-पुत्र-पौत्रादिषु तत्-सम्बन्ध-प्रयुक्त-गौरवानुसन्धानम् इत्याद्य् अनुसन्धेयम्।
+इत्यादिकम् अनुसन्धीयते।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तेन शेषित्वस्य शेषत्वस्य च मुख-भेदादिक-वस्तुनिष्ठत्वे ऽपि न को ऽपि विरोधः इति।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+The Lord did not truly enter a womb as an ordinary being.” Therefore the birth and acts of Bhagavān are divine, as He says, “My birth and action are divine.” All beings other than Bhagavān are subject to karma:
+</details>
+
+<details><summary>मूलम्</summary>
+
+तेन शेषित्वस्य शेषत्वस्य च मुख-भेदादिक-वस्तुनिष्ठत्वे ऽपि न को ऽपि विरोधः इति।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तर्हि भागवतानां भागवत-शेषत्व-नियमाद् अन्तेवासिनाम् अपि भागवतत्वाद् आचार्यस्यापि शिष्य-शेषत्वं स्यात्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+“From Brahmā down to a blade of grass, all creatures within the universe move under saṃsāra generated by karma.” The suffering even of four-faced Brahmā is remembered:
+</details>
+
+<details><summary>मूलम्</summary>
+
+तर्हि भागवतानां भागवत-शेषत्व-नियमाद् अन्तेवासिनाम् अपि भागवतत्वाद् आचार्यस्यापि शिष्य-शेषत्वं स्यात्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अन्यथा भागवत-शेषत्व-नियमाभावः - इति सत्यम् आचार्यस्यापि भगवत्कटाक्ष-विशेष-विषय-भूतस्यान्तेवसिनि सम्यग्-उपदेशादि-मुखेन संरक्षणम् एव किञ्चित्-कारणरूपताम् अनुभवति।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+“Alas, what great suffering born of the destruction of the Veda has come upon me, shaking my heart with severe grief” (Mahābhārata 12.335.31). The Matsya Purāṇa similarly recounts Rudra’s curse: “Because you cut off my innocent head, you shall be cursed and become a skull-bearer.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अन्यथा भागवत-शेषत्व-नियमाभावः - इति सत्यम् आचार्यस्यापि भगवत्कटाक्ष-विशेष-विषय-भूतस्यान्तेवसिनि सम्यग्-उपदेशादि-मुखेन संरक्षणम् एव किञ्चित्-कारणरूपताम् अनुभवति।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+एवं च पारार्थ्य-लक्षण-शेषत्व-सद्भावे ऽपि किञ्चित्कार-प्रकारस् तेनैव नियम्यते।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Afflicted by the sin of brahma-slaying, I wandered among sacred places on earth. Then, O Goddess, I went to the mountain Himavat.
+</details>
+
+<details><summary>मूलम्</summary>
+
+एवं च पारार्थ्य-लक्षण-शेषत्व-सद्भावे ऽपि किञ्चित्कार-प्रकारस् तेनैव नियम्यते।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+आचार्य-कर्तृकः किञ्चित्कारः शिष्यस्य यथा हृदयं यथार्हं च हितोपदेशः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+There I begged the glorious Nārāyaṇa for alms. With the tip of His nail He tore His own side; a great stream of His blood flowed out.
+</details>
+
+<details><summary>मूलम्</summary>
+
+आचार्य-कर्तृकः किञ्चित्कारः शिष्यस्य यथा हृदयं यथार्हं च हितोपदेशः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+शिष्य-कर्तृकस् तु किञ्चित्कारः स्वाचार्योपदिश्यमानार्थेष्व् अनवधान-विरहेण यथावद् ग्रहणं गृहीर्तार्थस्यानुचिन्तनाद् अविस्मरणं यावदात्मभावि-कृतज्ञतान्वयेन यथा शक्ति शुश्रूषाम् आचार्योपदिष्टार्थस्य सम्यग्-उपसन्न-सच्छिष्य-सद्भावे सर्वतः प्रवर्तनं तत्-पुत्र-पौत्रादिषु तत्-सम्बन्ध-प्रयुक्त-गौरवानुसन्धानम् इत्याद्य् अनुसन्धेयम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+By Viṣṇu’s grace, O beautiful-hipped one, the skull became filled; it shattered into many pieces like wealth obtained in a dream” (Matsya Purāṇa 183.84-89). No comparable subjection to curse exists for Bhagavān. “That which had to happen had been foreseen by the Great One; Kṛṣṇa allowed it though He was fully able to avert it. This Kṛṣṇa could transform the entire threefold world, moving and unmoving; how then could a sage’s curse overpower Him?” (Mahābhārata 16.30-31). Sometimes, for the welfare of the world, He voluntarily honors a curse: “The Lord, propitiated by austerity and tender toward devotees, said that for the pleasure and welfare of the worlds He would accept that curse” (Vālmīki Rāmāyaṇa 7.51.23).
+</details>
+
+<details><summary>मूलम्</summary>
+
+शिष्य-कर्तृकस् तु किञ्चित्कारः स्वाचार्योपदिश्यमानार्थेष्व् अनवधान-विरहेण यथावद् ग्रहणं गृहीर्तार्थस्यानुचिन्तनाद् अविस्मरणं यावदात्मभावि-कृतज्ञतान्वयेन यथा शक्ति शुश्रूषाम् आचार्योपदिष्टार्थस्य सम्यग्-उपसन्न-सच्छिष्य-सद्भावे सर्वतः प्रवर्तनं तत्-पुत्र-पौत्रादिषु तत्-सम्बन्ध-प्रयुक्त-गौरवानुसन्धानम् इत्याद्य् अनुसन्धेयम्।
 </details>
 
 </details>
@@ -6553,19 +7557,95 @@ This is the summary of all śāstra: those who seek dharma, artha, kāma, or mok
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-> दृष्ट प्रत्ययसूत्राणि शास्त्राणि कृतवानहम्। यस्मात्पशुपतिश्चाहं मत्कृताश्शास्त्र विस्तराः।। सर्वे पाशुपता ज्ञेया वेदमार्गविरोधिनः। शिवश्चाहं यतस्तस्माच्छिव शास्त्राणि कानि च।। मया कृताश्च विज्ञेयास्ते च वैदिक निन्दकाः। ते चाप्युभयथा भिन्ना वैदिकाचारदूषणाः।। साचाराश्च निराचाराः पाषण्डिभिरुपाश्रिताः। तस्मिन्नुभय भेदेऽपि ते चाप्युभय भेदिनः।। गौतमेन पुरा शप्ताः ये च जाताः कलौ युगे। ऋषयो वालखिल्यास्ते अन्याश्चैव यजन्ति हि।। एते पाषण्डिनः प्रोक्ताः पुण्यकर्मबहिष्कृताः। तेषां पाषण्डिनां कर्म तस्मान्नरकभागिनः।। असच्छास्त्राभिगमनम् असज्जनसमाश्रयम्। यद्यल्लोक विरुद्धं च तत्तत्पाषंडमाश्रितम्।। आश्रेयो यच्च तेषां च तच्छृणुध्वमिहानघाः। पाषण्डिनां नृशंसानां निर्मर्याद विचारिणाम्।। अहमेवाश्रयस्तेषां पापानां दुष्टचरिणाम्। संहर्ता सर्वभूतानां तस्मात्तान्मोहयाम्यहम्।। असुरामानुषे लोके जन चित्त विभेदिनः। संजातास्ते च तस्मात्तान् नरकेषु नयाम्यहम्।। प्रत्यक्ष फल संयोग दर्शनाच्छास्त्र विस्तरैः। मोहयित्वा च तान् पापान्नाशयिष्याम्यहं पुनः।। तेषामनेक शास्त्राणि कृत्वा प्रत्यक्षसूचकान्। अवैदिकानां मार्गांश्च भ्रेषयिष्यामि तानहम्।। गौतमेनाभिशप्ताः ये असुराराक्षसाश्च ये। सम्प्राप्ता मानुषं लोकं तस्मात्तान् भ्रेषयाम्यहम्।। अहमेवाश्रयो भूत्वा दत्वा तेषां फलान्यपि। विश्वासात्फल भेदेषु नयिष्यामि कुयोनिषु।। अहमेवाश्रयस्तेषां ते च मामेव संश्रिताः। तथापि तान्नयिष्यामि दुस्तरान्नरकान् बहून्।। ममाश्रयेण दृप्तास्ते तमसा च समन्विताः। विशेषाच्च कलौ प्राप्ते युगे मामर्चयन्ति हि।। आद्यं पुरुषमीशानं परेषां परतः परम्। विष्णुं विश्वसृजं देवं नार्चयिष्यन्ति ते जनाः॥
+> दृष्ट प्रत्ययसूत्राणि शास्त्राणि कृतवानहम्। यस्मात्पशुपतिश्चाहं मत्कृताश्शास्त्र विस्तराः।। सर्वे पाशुपता ज्ञेया वेदमार्गविरोधिनः। शिवश्चाहं यतस्तस्माच्छिव शास्त्राणि कानि च।। मया कृताश्च विज्ञेयास्ते च वैदिक निन्दकाः। ते चाप्युभयथा भिन्ना वैदिकाचारदूषणाः।। साचाराश्च निराचाराः पाषण्डिभिरुपाश्रिताः। तस्मिन्नुभय भेदेऽपि ते चाप्युभय भेदिनः।। गौतमेन पुरा शप्ताः ये च जाताः कलौ युगे। ऋषयो वालखिल्यास्ते अन्याश्चैव यजन्ति हि।। एते पाषण्डिनः प्रोक्ताः पुण्यकर्मबहिष्कृताः।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 6 Sol.</summary>
 
-Daśabala, Pañcaśikha, Akṣapāda, and others - examine even the great systems of the world carefully: apart from worship of Bhagavān there is no final accomplishment. For one turned away from Bhagavān there is no true perfection. It is not the case that poison becomes nectar; iron, though heated here for a hundred years, never becomes gold” (Nṛsiṃha Purāṇa). Because He is the means to liberation and every other human goal, Śruti describes Him alone as every kind of true relation: “Mother, father, teacher, brother, dwelling-place, refuge, friend, destination - Nārāyaṇa” (Subāla Upaniṣad 6.5). Smṛti too says: “The word _nāra_ denotes the collection of jīvas. Because He is their _ayana_ , He is called Nārāyaṇa. Therefore those who have mastered Veda and Vedāṅga call Nārāyaṇa their kinsman, mother, father, teacher, dwelling-place, and refuge” (Pādmottara). And: “Take that very Puruṣottama, Lord of the gods, as father and mother, O greatly wise one.” This Lord of Śrī, the mine of all auspicious qualities and possessed of both His manifestations, is also the supreme object to be attained. An objection: how can He Himself be the Goal if His proper role is that of the One who brings about attainment? Scripture says, “This Self is the bridge” (Chāndogya Upaniṣad 8.4.1). In ordinary speech a bridge is a means of reaching the opposite bank; this suggests that something beyond Bhagavān remains to be attained. Scripture also says, “Having crossed this bridge” (8.4.2), making Him seem something to be crossed over. “The supreme bridge to immortality” likewise appears to call Him only the means to liberation. Further, scripture speaks of “the divine Person higher than the high” (Muṇḍaka Upaniṣad 3.2.8), “that which is higher than the high, greater than the great” (Mahānārāyaṇa Upaniṣad 1.5), and “All this is filled by that Person; then that which is still higher is formless and free from evil” (Śvetāśvatara Upaniṣad 3.9-10). Does this not show another goal beyond Him? We answer: from the description of Bhagavān as a “bridge” one cannot infer something higher than the Highest. Nor is He called a bridge here specifically to another object to be attained. The text itself gives the sense: “for preventing these worlds from becoming confused.” He is called a bridge in the general sense that He binds and holds within Himself all sentient and insentient entities without confusion. In “having crossed this bridge,” the verb “cross” means “attain,” just as one may say “to cross to the end of the Veda” meaning to reach it. In “this is the bridge of immortality,” His own being is both the object to be attained and, in attainment of Himself, the effective saving cause. Scripture explicitly teaches that no other means stands independently of Him: “This Self is not attained by discourse, nor by intellect,
+Daśabala, Pañcaśikha, Akṣapāda, and others - examine even the great systems of the world carefully: apart from worship of Bhagavān there is no final accomplishment. For one turned away from Bhagavān there is no true perfection. It is not the case that poison becomes nectar; iron, though heated here for a hundred years, never becomes gold” (Nṛsiṃha Purāṇa). Because He is the means to liberation and every other human goal, Śruti describes Him alone as every kind of true relation: “Mother, father, teacher, brother, dwelling-place, refuge, friend, destination - Nārāyaṇa” (Subāla Upaniṣad 6.5). Smṛti too says: “The word _nāra_ denotes the collection of jīvas. Because He is their _ayana_ , He is called Nārāyaṇa. Therefore those who have mastered Veda and Vedāṅga call Nārāyaṇa their kinsman, mother, father, teacher, dwelling-place, and refuge” (Pādmottara).
 </details>
 
 <details><summary>मूलम्</summary>
 
-> दृष्ट प्रत्ययसूत्राणि शास्त्राणि कृतवानहम्। यस्मात्पशुपतिश्चाहं मत्कृताश्शास्त्र विस्तराः।। सर्वे पाशुपता ज्ञेया वेदमार्गविरोधिनः। शिवश्चाहं यतस्तस्माच्छिव शास्त्राणि कानि च।। मया कृताश्च विज्ञेयास्ते च वैदिक निन्दकाः। ते चाप्युभयथा भिन्ना वैदिकाचारदूषणाः।। साचाराश्च निराचाराः पाषण्डिभिरुपाश्रिताः। तस्मिन्नुभय भेदेऽपि ते चाप्युभय भेदिनः।। गौतमेन पुरा शप्ताः ये च जाताः कलौ युगे। ऋषयो वालखिल्यास्ते अन्याश्चैव यजन्ति हि।। एते पाषण्डिनः प्रोक्ताः पुण्यकर्मबहिष्कृताः। तेषां पाषण्डिनां कर्म तस्मान्नरकभागिनः।। असच्छास्त्राभिगमनम् असज्जनसमाश्रयम्। यद्यल्लोक विरुद्धं च तत्तत्पाषंडमाश्रितम्।। आश्रेयो यच्च तेषां च तच्छृणुध्वमिहानघाः। पाषण्डिनां नृशंसानां निर्मर्याद विचारिणाम्।। अहमेवाश्रयस्तेषां पापानां दुष्टचरिणाम्। संहर्ता सर्वभूतानां तस्मात्तान्मोहयाम्यहम्।। असुरामानुषे लोके जन चित्त विभेदिनः। संजातास्ते च तस्मात्तान् नरकेषु नयाम्यहम्।। प्रत्यक्ष फल संयोग दर्शनाच्छास्त्र विस्तरैः। मोहयित्वा च तान् पापान्नाशयिष्याम्यहं पुनः।। तेषामनेक शास्त्राणि कृत्वा प्रत्यक्षसूचकान्। अवैदिकानां मार्गांश्च भ्रेषयिष्यामि तानहम्।। गौतमेनाभिशप्ताः ये असुराराक्षसाश्च ये। सम्प्राप्ता मानुषं लोकं तस्मात्तान् भ्रेषयाम्यहम्।। अहमेवाश्रयो भूत्वा दत्वा तेषां फलान्यपि। विश्वासात्फल भेदेषु नयिष्यामि कुयोनिषु।। अहमेवाश्रयस्तेषां ते च मामेव संश्रिताः। तथापि तान्नयिष्यामि दुस्तरान्नरकान् बहून्।। ममाश्रयेण दृप्तास्ते तमसा च समन्विताः। विशेषाच्च कलौ प्राप्ते युगे मामर्चयन्ति हि।। आद्यं पुरुषमीशानं परेषां परतः परम्। विष्णुं विश्वसृजं देवं नार्चयिष्यन्ति ते जनाः॥
+> दृष्ट प्रत्ययसूत्राणि शास्त्राणि कृतवानहम्। यस्मात्पशुपतिश्चाहं मत्कृताश्शास्त्र विस्तराः।। सर्वे पाशुपता ज्ञेया वेदमार्गविरोधिनः। शिवश्चाहं यतस्तस्माच्छिव शास्त्राणि कानि च।। मया कृताश्च विज्ञेयास्ते च वैदिक निन्दकाः। ते चाप्युभयथा भिन्ना वैदिकाचारदूषणाः।। साचाराश्च निराचाराः पाषण्डिभिरुपाश्रिताः। तस्मिन्नुभय भेदेऽपि ते चाप्युभय भेदिनः।। गौतमेन पुरा शप्ताः ये च जाताः कलौ युगे। ऋषयो वालखिल्यास्ते अन्याश्चैव यजन्ति हि।। एते पाषण्डिनः प्रोक्ताः पुण्यकर्मबहिष्कृताः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तेषां पाषण्डिनां कर्म तस्मान्नरकभागिनः।। असच्छास्त्राभिगमनम् असज्जनसमाश्रयम्। यद्यल्लोक विरुद्धं च तत्तत्पाषंडमाश्रितम्।। आश्रेयो यच्च तेषां च तच्छृणुध्वमिहानघाः। पाषण्डिनां नृशंसानां निर्मर्याद विचारिणाम्।। अहमेवाश्रयस्तेषां पापानां दुष्टचरिणाम्। संहर्ता सर्वभूतानां तस्मात्तान्मोहयाम्यहम्।। असुरामानुषे लोके जन चित्त विभेदिनः। संजातास्ते च तस्मात्तान् नरकेषु नयाम्यहम्।। प्रत्यक्ष फल संयोग दर्शनाच्छास्त्र विस्तरैः। मोहयित्वा च तान् पापान्नाशयिष्याम्यहं पुनः।। तेषामनेक शास्त्राणि कृत्वा प्रत्यक्षसूचकान्। अवैदिकानां मार्गांश्च भ्रेषयिष्यामि तानहम्।। गौतमेनाभिशप्ताः ये असुराराक्षसाश्च ये। सम्प्राप्ता मानुषं लोकं तस्मात्तान् भ्रेषयाम्यहम्।। अहमेवाश्रयो भूत्वा दत्वा तेषां फलान्यपि। विश्वासात्फल भेदेषु नयिष्यामि कुयोनिषु।। अहमेवाश्रयस्तेषां ते च मामेव संश्रिताः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+And: “Take that very Puruṣottama, Lord of the gods, as father and mother, O greatly wise one.” This Lord of Śrī, the mine of all auspicious qualities and possessed of both His manifestations, is also the supreme object to be attained. An objection: how can He Himself be the Goal if His proper role is that of the One who brings about attainment? Scripture says, “This Self is the bridge” (Chāndogya Upaniṣad 8.4.1). In ordinary speech a bridge is a means of reaching the opposite bank; this suggests that something beyond Bhagavān remains to be attained. Scripture also says, “Having crossed this bridge” (8.4.2), making Him seem something to be crossed over. “The supreme bridge to immortality” likewise appears to call Him only the means to liberation. Further, scripture speaks of “the divine Person higher than the high” (Muṇḍaka Upaniṣad 3.2.8), “that which is higher than the high, greater than the great” (Mahānārāyaṇa Upaniṣad 1.5), and “All this is filled by that Person; then that which is still higher is formless and free from evil” (Śvetāśvatara Upaniṣad 3.9-10). Does this not show another goal beyond Him? We answer: from the description of Bhagavān as a “bridge” one cannot infer something higher than the Highest. Nor is He called a bridge here specifically to another object to be attained. The text itself gives the sense: “for preventing these worlds from becoming confused.” He is called a bridge in the general sense that He binds and holds within Himself all sentient and insentient entities without confusion.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तेषां पाषण्डिनां कर्म तस्मान्नरकभागिनः।। असच्छास्त्राभिगमनम् असज्जनसमाश्रयम्। यद्यल्लोक विरुद्धं च तत्तत्पाषंडमाश्रितम्।। आश्रेयो यच्च तेषां च तच्छृणुध्वमिहानघाः। पाषण्डिनां नृशंसानां निर्मर्याद विचारिणाम्।। अहमेवाश्रयस्तेषां पापानां दुष्टचरिणाम्। संहर्ता सर्वभूतानां तस्मात्तान्मोहयाम्यहम्।। असुरामानुषे लोके जन चित्त विभेदिनः। संजातास्ते च तस्मात्तान् नरकेषु नयाम्यहम्।। प्रत्यक्ष फल संयोग दर्शनाच्छास्त्र विस्तरैः। मोहयित्वा च तान् पापान्नाशयिष्याम्यहं पुनः।। तेषामनेक शास्त्राणि कृत्वा प्रत्यक्षसूचकान्। अवैदिकानां मार्गांश्च भ्रेषयिष्यामि तानहम्।। गौतमेनाभिशप्ताः ये असुराराक्षसाश्च ये। सम्प्राप्ता मानुषं लोकं तस्मात्तान् भ्रेषयाम्यहम्।। अहमेवाश्रयो भूत्वा दत्वा तेषां फलान्यपि। विश्वासात्फल भेदेषु नयिष्यामि कुयोनिषु।। अहमेवाश्रयस्तेषां ते च मामेव संश्रिताः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तथापि तान्नयिष्यामि दुस्तरान्नरकान् बहून्।। ममाश्रयेण दृप्तास्ते तमसा च समन्विताः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+In “having crossed this bridge,” the verb “cross” means “attain,” just as one may say “to cross to the end of the Veda” meaning to reach it.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तथापि तान्नयिष्यामि दुस्तरान्नरकान् बहून्।। ममाश्रयेण दृप्तास्ते तमसा च समन्विताः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+विशेषाच्च कलौ प्राप्ते युगे मामर्चयन्ति हि।। आद्यं पुरुषमीशानं परेषां परतः परम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+In “this is the bridge of immortality,” His own being is both the object to be attained and, in attainment of Himself, the effective saving cause.
+</details>
+
+<details><summary>मूलम्</summary>
+
+विशेषाच्च कलौ प्राप्ते युगे मामर्चयन्ति हि।। आद्यं पुरुषमीशानं परेषां परतः परम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+विष्णुं विश्वसृजं देवं नार्चयिष्यन्ति ते जनाः॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Scripture explicitly teaches that no other means stands independently of Him: “This Self is not attained by discourse, nor by intellect,
+</details>
+
+<details><summary>मूलम्</summary>
+
+विष्णुं विश्वसृजं देवं नार्चयिष्यन्ति ते जनाः॥
 </details>
 
 </details>
@@ -7161,19 +8241,209 @@ The Viṣṇudharma says: “Then the slayer of Kaiṭabha displayed His own bod
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अयन-शब्दस्याधारार्थत्वे सकल-चेतनाचेतनाधारत्वं भगवतस् सिध्यति। ननु कथं भगवत एवोपायत्वम् उपेयत्वं च वक्तुं शक्यते। उपायोपेयाः पौर्वापर्य-नियमात्। एकस्य तदयोगाच् च। अतो विरुद्ध-धर्माध्यासेनोपायोपेययोर् भेद एव आश्रयणीया इति। नैतत् सर्वत्र ह्याकार-भेदेन परस्पर-विरुद्धतया प्रतीयमानयोर् एकत्वम् उपलभ्यते। अत्रापि भजन-प्रपदन-जनित-प्रसाद-विशेष-सहकृत-स्वाभाविक-दया-विशिष्टत्वाकारेण भगवतः उपायत्वं वदामः। सर्वाकारविशिष्टतया सर्वदानुभाव्यवेषेण प्राप्यत्वम् इति न दोषः। ननु फलभूतस्यैव फलसाधनत्वेनोपायत्वं सिध्यते भक्ति-प्रपत्ति-साधारणम्। एवं कथं प्रपन्न-विषये विशेषेण भगवतः उपायत्वम् अनुसन्धेयम् इत्याद्यार्या वर्णयन्ति। उच्यते। प्रपत्त्या भक्तियोगनिष्ठां प्राप्य भगवन्तं प्राप्तवतो यादृशम् एव फल प्रपत्तिनिष्ठस्यापि मध्ये कर्मयोगादिकर्तव्यान्तरं वारयित्वा स्वयम् एव प्रयच्छतीति भगवन्तम् उपायान्तर-स्थाने स्थापयित्वा विशेषेण अनुसन्धातव्यम् इति। ननु कर्म-लोके कृष्यादिकं साक्षान् परम्परया वा फल-साधनम् उपलभ्यते एवं वेदे ऽपि ज्योतिष्टोमेन स्वर्गकामो यजेतेत्यादि देवतानाम् एव तत्-तत्-फल-हेतुतया तत्-तत्-वाक्य-प्रतिपन्नत्वात्।
+अयन-शब्दस्याधारार्थत्वे सकल-चेतनाचेतनाधारत्वं भगवतस् सिध्यति।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 6 Sol.</summary>
 
-tradition explains that such golden brilliance may arise from the proximity of Lakṣmī and Sudarśana. The śāstras describe Lakṣmī, beloved of Bhagavān, as ruler and co-agent in relation to the universe: “She is the sovereign of this universe, the wife of Viṣṇu” (Taittirīya Saṃhitā 4.4.12); “I invoke here Śrī, the sovereign of all beings” (Śrī-sūkta 9). She is inseparable from Bhagavān, eternal, and all-pervading: “She is eternal, this Mother of the universe, Śrī who never departs from Viṣṇu. As Viṣṇu is all-pervading, so is She, O best of twice-born” (Viṣṇu Purāṇa 1.8.17); and, “She is eternally inseparable from Me, the Lord whose body is the six divine attributes, who is complete in great manifestation and is the Self of all.” Just as She is eternal, so are His other consorts such as Bhūmi, attendants such as Garuḍa, and His divine equipment and ornaments. When Bhagavān descends, they too, though eternally existent, descend by their own will through corresponding manifestations. This is to be understood from the śāstras.
+tradition explains that such golden brilliance may arise from the proximity of Lakṣmī and Sudarśana.
 </details>
 
 <details><summary>मूलम्</summary>
 
-अयन-शब्दस्याधारार्थत्वे सकल-चेतनाचेतनाधारत्वं भगवतस् सिध्यति। ननु कथं भगवत एवोपायत्वम् उपेयत्वं च वक्तुं शक्यते। उपायोपेयाः पौर्वापर्य-नियमात्। एकस्य तदयोगाच् च। अतो विरुद्ध-धर्माध्यासेनोपायोपेययोर् भेद एव आश्रयणीया इति। नैतत् सर्वत्र ह्याकार-भेदेन परस्पर-विरुद्धतया प्रतीयमानयोर् एकत्वम् उपलभ्यते। अत्रापि भजन-प्रपदन-जनित-प्रसाद-विशेष-सहकृत-स्वाभाविक-दया-विशिष्टत्वाकारेण भगवतः उपायत्वं वदामः। सर्वाकारविशिष्टतया सर्वदानुभाव्यवेषेण प्राप्यत्वम् इति न दोषः। ननु फलभूतस्यैव फलसाधनत्वेनोपायत्वं सिध्यते भक्ति-प्रपत्ति-साधारणम्। एवं कथं प्रपन्न-विषये विशेषेण भगवतः उपायत्वम् अनुसन्धेयम् इत्याद्यार्या वर्णयन्ति। उच्यते। प्रपत्त्या भक्तियोगनिष्ठां प्राप्य भगवन्तं प्राप्तवतो यादृशम् एव फल प्रपत्तिनिष्ठस्यापि मध्ये कर्मयोगादिकर्तव्यान्तरं वारयित्वा स्वयम् एव प्रयच्छतीति भगवन्तम् उपायान्तर-स्थाने स्थापयित्वा विशेषेण अनुसन्धातव्यम् इति। ननु कर्म-लोके कृष्यादिकं साक्षान् परम्परया वा फल-साधनम् उपलभ्यते एवं वेदे ऽपि ज्योतिष्टोमेन स्वर्गकामो यजेतेत्यादि देवतानाम् एव तत्-तत्-फल-हेतुतया तत्-तत्-वाक्य-प्रतिपन्नत्वात्।
+अयन-शब्दस्याधारार्थत्वे सकल-चेतनाचेतनाधारत्वं भगवतस् सिध्यति।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+ननु कथं भगवत एवोपायत्वम् उपेयत्वं च वक्तुं शक्यते।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+The śāstras describe Lakṣmī, beloved of Bhagavān,
+</details>
+
+<details><summary>मूलम्</summary>
+
+ननु कथं भगवत एवोपायत्वम् उपेयत्वं च वक्तुं शक्यते।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+उपायोपेयाः पौर्वापर्य-नियमात्। एकस्य तदयोगाच् च।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+as ruler and co-agent in relation to the universe:
+</details>
+
+<details><summary>मूलम्</summary>
+
+उपायोपेयाः पौर्वापर्य-नियमात्। एकस्य तदयोगाच् च।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अतो विरुद्ध-धर्माध्यासेनोपायोपेययोर् भेद एव आश्रयणीया इति।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+“She is the sovereign of this universe, the wife of Viṣṇu” (Taittirīya Saṃhitā 4.4.12);
+</details>
+
+<details><summary>मूलम्</summary>
+
+अतो विरुद्ध-धर्माध्यासेनोपायोपेययोर् भेद एव आश्रयणीया इति।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नैतत् सर्वत्र ह्याकार-भेदेन परस्पर-विरुद्धतया प्रतीयमानयोर् एकत्वम् उपलभ्यते।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+“I invoke here Śrī, the sovereign of all beings” (Śrī-sūkta 9).
+</details>
+
+<details><summary>मूलम्</summary>
+
+नैतत् सर्वत्र ह्याकार-भेदेन परस्पर-विरुद्धतया प्रतीयमानयोर् एकत्वम् उपलभ्यते।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अत्रापि भजन-प्रपदन-जनित-प्रसाद-विशेष-सहकृत-स्वाभाविक-दया-विशिष्टत्वाकारेण भगवतः उपायत्वं वदामः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+She is inseparable from Bhagavān, eternal, and all-pervading: “She is eternal, this Mother of the universe, Śrī who never departs from Viṣṇu.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अत्रापि भजन-प्रपदन-जनित-प्रसाद-विशेष-सहकृत-स्वाभाविक-दया-विशिष्टत्वाकारेण भगवतः उपायत्वं वदामः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+सर्वाकारविशिष्टतया सर्वदानुभाव्यवेषेण प्राप्यत्वम् इति न दोषः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+As Viṣṇu is all-pervading, so is She, O best of twice-born” (Viṣṇu Purāṇa 1.8.17); and, “She is eternally inseparable from Me,
+</details>
+
+<details><summary>मूलम्</summary>
+
+सर्वाकारविशिष्टतया सर्वदानुभाव्यवेषेण प्राप्यत्वम् इति न दोषः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+ननु फलभूतस्यैव फलसाधनत्वेनोपायत्वं सिध्यते भक्ति-प्रपत्ति-साधारणम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+the Lord whose body is the six divine attributes, who is complete in great manifestation and is the Self of all.” Just as She is eternal,
+</details>
+
+<details><summary>मूलम्</summary>
+
+ननु फलभूतस्यैव फलसाधनत्वेनोपायत्वं सिध्यते भक्ति-प्रपत्ति-साधारणम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+एवं कथं प्रपन्न-विषये विशेषेण भगवतः उपायत्वम् अनुसन्धेयम् इत्याद्यार्या वर्णयन्ति। उच्यते।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+so are His other consorts such as Bhūmi, attendants such as Garuḍa, and His divine equipment and ornaments.
+</details>
+
+<details><summary>मूलम्</summary>
+
+एवं कथं प्रपन्न-विषये विशेषेण भगवतः उपायत्वम् अनुसन्धेयम् इत्याद्यार्या वर्णयन्ति। उच्यते।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+प्रपत्त्या भक्तियोगनिष्ठां प्राप्य भगवन्तं प्राप्तवतो यादृशम् एव फल प्रपत्तिनिष्ठस्यापि मध्ये कर्मयोगादिकर्तव्यान्तरं वारयित्वा स्वयम् एव प्रयच्छतीति भगवन्तम् उपायान्तर-स्थाने स्थापयित्वा विशेषेण अनुसन्धातव्यम् इति।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+When Bhagavān descends, they too, though eternally existent, descend by their own will through corresponding manifestations.
+</details>
+
+<details><summary>मूलम्</summary>
+
+प्रपत्त्या भक्तियोगनिष्ठां प्राप्य भगवन्तं प्राप्तवतो यादृशम् एव फल प्रपत्तिनिष्ठस्यापि मध्ये कर्मयोगादिकर्तव्यान्तरं वारयित्वा स्वयम् एव प्रयच्छतीति भगवन्तम् उपायान्तर-स्थाने स्थापयित्वा विशेषेण अनुसन्धातव्यम् इति।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+ननु कर्म-लोके कृष्यादिकं साक्षान् परम्परया वा फल-साधनम् उपलभ्यते एवं वेदे ऽपि ज्योतिष्टोमेन स्वर्गकामो यजेतेत्यादि देवतानाम् एव तत्-तत्-फल-हेतुतया तत्-तत्-वाक्य-प्रतिपन्नत्वात्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+This is to be understood from the śāstras.
+</details>
+
+<details><summary>मूलम्</summary>
+
+ननु कर्म-लोके कृष्यादिकं साक्षान् परम्परया वा फल-साधनम् उपलभ्यते एवं वेदे ऽपि ज्योतिष्टोमेन स्वर्गकामो यजेतेत्यादि देवतानाम् एव तत्-तत्-फल-हेतुतया तत्-तत्-वाक्य-प्रतिपन्नत्वात्।
 </details>
 
 </details>
@@ -8235,19 +9505,92 @@ Ordinary pleasure and pain arise under the limiting condition of karma.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-> अनाराध्याच्युतं पूर्वं वेदाङ्गान्यप्रबुध्य च। जिंहोवस्थमयां बोधिं तरितुं कः परिव्रजेत्॥ यदा चित्तं समासक्तं जन्तोर्विषयगोचरे। यदि नारायणेऽप्येवं को न मुच्येत बन्धनात् ॥ (गरुड पुराण आचारकाण्डे - १.२३०.३६) मनीषिणो हि ये केचिद्यतयो मोक्षकाङ्क्षिणः। तेषां वै छिन्नतृष्णां योगक्षेम वहो हरिः॥ परः पराणां पुरुषस्तुष्टो यस्य जनार्दनः। सम्प्राप्नोत्यव्ययं स्थानम् एतत् सत्यं मयोदितम्॥ (अत्रिः), त्वामाराध्य परं ब्रह्म याता मुक्तिं मुमुक्षवः। वासुदेवमनाराध्य को मोक्षं समवाप्नुयात्॥ (विष्णुपुराणम् १.४.१८), संसारार्णव मग्नानां विषयाक्रान्त चेतसाम्। विष्णुपोतं विना नान्यत्किञ्चिदस्ति परायणम्॥ (विष्णु धर्मम् १.५९)
+> अनाराध्याच्युतं पूर्वं वेदाङ्गान्यप्रबुध्य च।  
+जिंहोवस्थमयां बोधिं तरितुं कः परिव्रजेत्॥  
+यदा चित्तं समासक्तं जन्तोर्विषयगोचरे।  
+यदि नारायणेऽप्येवं को न मुच्येत बन्धनात् ॥ (गरुड पुराण आचारकाण्डे - १.२३०.३६)  
+मनीषिणो हि ये केचिद्यतयो मोक्षकाङ्क्षिणः।  
+तेषां वै छिन्नतृष्णां योगक्षेम वहो हरिः॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 6 Sol.</summary>
 
-Bhagavān is the very cause of uprooting all karma and has not even the trace of karmic relation. Therefore, although all beings are naturally His body, no defect produced by that body accrues to Him. Moreover, Bhagavān is not merely devoid of defects: He actively removes the defects residing in conscious beings. Hence the expression “opposed to every defect” is meaningful and faultless both because He is Himself defectless and because He removes the evils of those who take refuge in Him. It has already been shown that this very Lord sports in the creation, maintenance, and dissolution of the universe and grants liberation. He is also one “whose every desire is fulfilled,” as the Chāndogya teaching beginning “without speech, without disregard...” indicates. An objection is then raised: if His cosmic activity and granting of liberation are _līlā_ , and if the relish arising from those acts did not exist beforehand but must be produced by His own activity, how can He be one whose every desire is already fulfilled?
+Bhagavān is the very cause of uprooting all karma and has not even the trace of karmic relation. Therefore, although all beings are naturally His body, no defect produced by that body accrues to Him. Moreover, Bhagavān is not merely devoid of defects: He actively removes the defects residing in conscious beings. Hence the expression “opposed to every defect” is meaningful and faultless both because He is Himself defectless and because He removes the evils of those who take refuge in Him.
 </details>
 
 <details><summary>मूलम्</summary>
 
-> अनाराध्याच्युतं पूर्वं वेदाङ्गान्यप्रबुध्य च। जिंहोवस्थमयां बोधिं तरितुं कः परिव्रजेत्॥ यदा चित्तं समासक्तं जन्तोर्विषयगोचरे। यदि नारायणेऽप्येवं को न मुच्येत बन्धनात् ॥ (गरुड पुराण आचारकाण्डे - १.२३०.३६) मनीषिणो हि ये केचिद्यतयो मोक्षकाङ्क्षिणः। तेषां वै छिन्नतृष्णां योगक्षेम वहो हरिः॥ परः पराणां पुरुषस्तुष्टो यस्य जनार्दनः। सम्प्राप्नोत्यव्ययं स्थानम् एतत् सत्यं मयोदितम्॥ (अत्रिः), त्वामाराध्य परं ब्रह्म याता मुक्तिं मुमुक्षवः। वासुदेवमनाराध्य को मोक्षं समवाप्नुयात्॥ (विष्णुपुराणम् १.४.१८), संसारार्णव मग्नानां विषयाक्रान्त चेतसाम्। विष्णुपोतं विना नान्यत्किञ्चिदस्ति परायणम्॥ (विष्णु धर्मम् १.५९)
+> अनाराध्याच्युतं पूर्वं वेदाङ्गान्यप्रबुध्य च।  
+जिंहोवस्थमयां बोधिं तरितुं कः परिव्रजेत्॥  
+यदा चित्तं समासक्तं जन्तोर्विषयगोचरे।  
+यदि नारायणेऽप्येवं को न मुच्येत बन्धनात् ॥ (गरुड पुराण आचारकाण्डे - १.२३०.३६)  
+मनीषिणो हि ये केचिद्यतयो मोक्षकाङ्क्षिणः।  
+तेषां वै छिन्नतृष्णां योगक्षेम वहो हरिः॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+परः पराणां पुरुषस्तुष्टो यस्य जनार्दनः।  
+सम्प्राप्नोत्यव्ययं स्थानम् एतत् सत्यं मयोदितम्॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+It has already been shown that this very Lord sports in the creation, maintenance, and dissolution of the universe and grants liberation.
+</details>
+
+<details><summary>मूलम्</summary>
+
+परः पराणां पुरुषस्तुष्टो यस्य जनार्दनः।  
+सम्प्राप्नोत्यव्ययं स्थानम् एतत् सत्यं मयोदितम्॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+(अत्रिः), त्वामाराध्य परं ब्रह्म याता मुक्तिं मुमुक्षवः।  
+वासुदेवमनाराध्य को मोक्षं समवाप्नुयात्॥ (विष्णुपुराणम् १.४.१८)
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+He is also one “whose every desire is fulfilled,” as the Chāndogya teaching beginning “without speech, without disregard...” indicates. An objection is then raised:
+</details>
+
+<details><summary>मूलम्</summary>
+
+(अत्रिः), त्वामाराध्य परं ब्रह्म याता मुक्तिं मुमुक्षवः।  
+वासुदेवमनाराध्य को मोक्षं समवाप्नुयात्॥ (विष्णुपुराणम् १.४.१८)
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+, संसारार्णव मग्नानां विषयाक्रान्त चेतसाम्।  
+विष्णुपोतं विना नान्यत्किञ्चिदस्ति परायणम्॥ (विष्णु धर्मम् १.५९)
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+if His cosmic activity and granting of liberation are _līlā_ , and if the relish arising from those acts did not exist beforehand but must be produced by His own activity, how can He be one whose every desire is already fulfilled?
+</details>
+
+<details><summary>मूलम्</summary>
+
+, संसारार्णव मग्नानां विषयाक्रान्त चेतसाम्।  
+विष्णुपोतं विना नान्यत्किञ्चिदस्ति परायणम्॥ (विष्णु धर्मम् १.५९)
 </details>
 
 </details>
@@ -8330,19 +9673,71 @@ The series of creations and dissolutions is beginningless,
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-> अनेन देवेषु क्रमेण श्रेष्ठा ब्रह्मरुद्रेन्द्राः परिपूर्णपुरुषार्थप्रदान समर्थाः नेत्युच्यन्ते। सुरपतिर्देवेन्द्रः सः स्वयमिन्द्रजिद्बलिहिरण्याक्षप्रभृतिभिः पीड्यमानो राज्यभ्रष्टः स्वरक्षण एव सर्वदा क्लिश्यमाने न समाश्रित संरक्षणं कर्तुमलम् इति। सोऽपि पुरुषार्थार्थिभिर्न समाश्रयणीयः। पशुपतिः रुद्रः अविनीता उल्लङ्घित वेदशास्त्राः वेदबाह्याः पाषंडिनः पूर्वोक्तगौतमशप्ताः तेषां दृष्टफलमात्रे वेदबाह्यबहुशास्त्र प्रणयनमात्रं कृत्वातदनुष्ठाने रुचिमपि जनयित्वा उपर्युपरि निषिद्धानुष्ठानं कारयित्वा तान् भृत्यव्याजेन स्वीकृत्य महानरकेषु पातयित्वा तेषामुदग्र दंडमपि तत्र नरके कारयित्वा तन्मुखेन जगत्संहारकत्वेन सोऽपि रुद्र ऊर्ध्वगत्यर्थिभिस्सात्त्विकैर्न समाश्रयणीयः
+> अनेन देवेषु क्रमेण श्रेष्ठा ब्रह्मरुद्रेन्द्राः परिपूर्णपुरुषार्थप्रदान समर्थाः नेत्युच्यन्ते।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 6 Sol.</summary>
 
-so a relish of that very kind existed in prior cycles as well. Further, He eternally possesses unsurpassed intrinsic bliss; the additional flavor of freely willed play does not indicate any deficiency.
+so a relish of that very kind existed in prior cycles as well.
 </details>
 
 <details><summary>मूलम्</summary>
 
-> अनेन देवेषु क्रमेण श्रेष्ठा ब्रह्मरुद्रेन्द्राः परिपूर्णपुरुषार्थप्रदान समर्थाः नेत्युच्यन्ते। सुरपतिर्देवेन्द्रः सः स्वयमिन्द्रजिद्बलिहिरण्याक्षप्रभृतिभिः पीड्यमानो राज्यभ्रष्टः स्वरक्षण एव सर्वदा क्लिश्यमाने न समाश्रित संरक्षणं कर्तुमलम् इति। सोऽपि पुरुषार्थार्थिभिर्न समाश्रयणीयः। पशुपतिः रुद्रः अविनीता उल्लङ्घित वेदशास्त्राः वेदबाह्याः पाषंडिनः पूर्वोक्तगौतमशप्ताः तेषां दृष्टफलमात्रे वेदबाह्यबहुशास्त्र प्रणयनमात्रं कृत्वातदनुष्ठाने रुचिमपि जनयित्वा उपर्युपरि निषिद्धानुष्ठानं कारयित्वा तान् भृत्यव्याजेन स्वीकृत्य महानरकेषु पातयित्वा तेषामुदग्र दंडमपि तत्र नरके कारयित्वा तन्मुखेन जगत्संहारकत्वेन सोऽपि रुद्र ऊर्ध्वगत्यर्थिभिस्सात्त्विकैर्न समाश्रयणीयः
+> अनेन देवेषु क्रमेण श्रेष्ठा ब्रह्मरुद्रेन्द्राः परिपूर्णपुरुषार्थप्रदान समर्थाः नेत्युच्यन्ते।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+सुरपतिर्देवेन्द्रः सः स्वयमिन्द्रजिद्बलिहिरण्याक्षप्रभृतिभिः पीड्यमानो राज्यभ्रष्टः स्वरक्षण एव सर्वदा क्लिश्यमाने न समाश्रित संरक्षणं कर्तुमलम् इति।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Further, He eternally possesses unsurpassed intrinsic bliss;
+</details>
+
+<details><summary>मूलम्</summary>
+
+सुरपतिर्देवेन्द्रः सः स्वयमिन्द्रजिद्बलिहिरण्याक्षप्रभृतिभिः पीड्यमानो राज्यभ्रष्टः स्वरक्षण एव सर्वदा क्लिश्यमाने न समाश्रित संरक्षणं कर्तुमलम् इति।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+सोऽपि पुरुषार्थार्थिभिर्न समाश्रयणीयः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+the additional flavor of freely willed play does not indicate any deficiency.
+</details>
+
+<details><summary>मूलम्</summary>
+
+सोऽपि पुरुषार्थार्थिभिर्न समाश्रयणीयः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+पशुपतिः रुद्रः अविनीता उल्लङ्घित वेदशास्त्राः वेदबाह्याः पाषंडिनः पूर्वोक्तगौतमशप्ताः तेषां दृष्टफलमात्रे वेदबाह्यबहुशास्त्र प्रणयनमात्रं कृत्वातदनुष्ठाने रुचिमपि जनयित्वा उपर्युपरि निषिद्धानुष्ठानं कारयित्वा तान् भृत्यव्याजेन स्वीकृत्य महानरकेषु पातयित्वा तेषामुदग्र दंडमपि तत्र नरके कारयित्वा तन्मुखेन जगत्संहारकत्वेन सोऽपि रुद्र ऊर्ध्वगत्यर्थिभिस्सात्त्विकैर्न समाश्रयणीयः
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+पशुपतिः रुद्रः अविनीता उल्लङ्घित वेदशास्त्राः वेदबाह्याः पाषंडिनः पूर्वोक्तगौतमशप्ताः तेषां दृष्टफलमात्रे वेदबाह्यबहुशास्त्र प्रणयनमात्रं कृत्वातदनुष्ठाने रुचिमपि जनयित्वा उपर्युपरि निषिद्धानुष्ठानं कारयित्वा तान् भृत्यव्याजेन स्वीकृत्य महानरकेषु पातयित्वा तेषामुदग्र दंडमपि तत्र नरके कारयित्वा तन्मुखेन जगत्संहारकत्वेन सोऽपि रुद्र ऊर्ध्वगत्यर्थिभिस्सात्त्विकैर्न समाश्रयणीयः
 </details>
 
 </details>
@@ -10268,19 +11663,817 @@ This source of the three-lettered Vedic syllable, transcending the three courses
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-> महर्लोकमतित्यैव जनलोकं तथैव च। अतीत्य च गवां लोकं तस्मादूर्ध्वं पुनः शुभैः। विष्णोः प्रमोदनं नाम तल्लोकम् परमाद्भुतम्। सर्व रत्नमयैः चित्रैः बहु योजनमुच्छ्रितः। जाम्बूनदमयोश्चित्रैः प्राकारैः त्रिभिरावृतम्। शतयोजन विस्तीर्णां तावद्योजनमायतम्। प्रासादैः गोपुरैः दिव्यैः विमानैः हेमनिर्मितैः। मणिकुट्टिमसोपानैः महापूर्णमणि वेदिकैः। अलङ्कृतं समन्तात् तु बहुकक्ष्या समन्वितम्। तस्मिन् लोकवरे दिव्ये प्रथमं देव पूजिते। आस्तेऽनिरुद्धो भगवानसवर् देव नमस्कृतः। तस्मादूर्ध्वं द्वितीयस्य प्रद्युम्नस्य द्वितीयकम्। वैकुण्ठं नाम देवस्यलोकश्रेष्ठं पुरातनम्। तप्तजाम्बूनदमयैः सर्वरत्न समन्वितैः। सूर्यायुतसमप्रख्यैः शतयोजनमुच्छितैः। प्राकारैः पञ्चभिः दिव्यैः कल्पितं परमाद्भुतम्। शङ्खचक्रगदैर्दिव्यैःचतुर्भुज समन्वितैः। पीताम्बरैः पृथूरस्कैः पद्मपत्र निभेक्षणैः। श्रीमद्भिःश्यामलाङ्गैश्चविष्णुतुल्य पराक्रमैः। स्तुवद्भिश्चैव नृत्यद्भिः गायद्भिश्चैव भक्तितः। इतस्ततश्च धावद्भिः भगवत्कर्मतत्परैः। अलङ्कृतं विष्णुभक्तैः शतानां तु सहस्रकैः। सूर्यकोटि समप्रख्यैः सर्व तेजोमयैः शुभैः। तस्मिन् लोकवरे नित्ये भगवान् भक्तवत्सलः। सुखमाप्नोति लोकेशः प्रद्युम्नो लोकसंस्तुतः। सङ्कर्षणस्य सुमहद्ब्रह्माद्यैरपि दुर्गमम्। सप्तावरण संयुक्तं तेजोराशि समुल्बणम्। नाम्ना संह्लादनं नाम सर्व तेजोमयं शुभम्। तस्य वर्ष सहस्रैस्तु प्रमाणं वक्तुंमंजसा। मया न शक्यते देवि अन्यैर्वा देवसत्तमैः। स्वयं प्रभैर्विष्णु भक्तैः शरच्चद्रांशु निर्मलैः। नानाविधैः असङ्ख्यैश्च नक्षत्राणां गणैरिव। तैस्संवृतो आस्ते संह्लादयन् जगत्। अत ऊर्ध्वं चतुर्धस्तु लोकः परम भास्वरः। वासुदेवस्य सुमहत्तद्दिव्यं अजरामरम्। द्वादशावरणोपेतं पूर्णचन्द्रायुत प्रभम्। सर्व तेजोमयं भास्वत् अनिर्देश्यं सुरैरपि। ह्लादनं नाम तल्लोकं परमानन्दम् अद्भुतम्। तत्रास्ते भगवान् देवो वासुदेवः सनातनः। स एव भगवान् देवः कूटस्थोऽचलो धृवः। अचिन्त्यस्सर्वलोकानां अग्राह्योक्षर एव च। सनातनमृतं सत्यं अव्यक्तं तमसः परम्। निरंजनं निर्गुणं च नित्यं स्वात्मन्यवस्थितः। सच्चासच्चैव यत्प्रोक्तं आद्यं ब्रह्म परात्परम्। तमेवाहुर्वासुदेवं योगिनो ज्ञान चक्षुषः। प्राप्तुं ज्ञातुमशक्यं तमन्यकैरजितेन्द्रियैः
+> महर्लोकमतित्यैव जनलोकं तथैव च।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 6 Sol.</summary>
 
-and other states, grants the good freedom from the three guṇas; it is the essence of the end of the Veda.” There is another connected interpretation. The Praṇava and _namaḥ_ reveal the self’s nature, while _Nārāyaṇa_ reveals _kainkarya_ , the supreme human goal. The ācāryas say: “I am my own only for the One denoted by A; neither I nor the aggregate of beings belongs to me. The word _Nārāyaṇa_ means the eternal beings’ resting-place. May, for Him, throughout all time, everywhere and in every condition, all the forms of service natural to me arise” (Aṣṭaślokī 3). The Hārīta-saṃhitā teaches the “five matters”: “All the Vedas together with Itihāsa and Purāṇa teach the nature of Brahman who is to be attained, the nature of the inward self who attains, the means of attainment, the fruit of attainment, and the obstacle to attainment.” These five meanings are to be contemplated in the glorious Eight-syllabled Mantra, the essence of all Veda. Specifically: A teaches Nārāyaṇa as the Goal; M and the element _nāra_ teach the jīva as the attainer; _namaḥ_ teaches _prapatti_ as the means to be performed; _ayana_ teaches the Lord of all as the already-established saving Means; the dative teaches _kainkarya_ as the fruit; and _namaḥ_ also removes the obstacles constituted by possessiveness, independence,
+and other states,
 </details>
 
 <details><summary>मूलम्</summary>
 
-> महर्लोकमतित्यैव जनलोकं तथैव च। अतीत्य च गवां लोकं तस्मादूर्ध्वं पुनः शुभैः। विष्णोः प्रमोदनं नाम तल्लोकम् परमाद्भुतम्। सर्व रत्नमयैः चित्रैः बहु योजनमुच्छ्रितः। जाम्बूनदमयोश्चित्रैः प्राकारैः त्रिभिरावृतम्। शतयोजन विस्तीर्णां तावद्योजनमायतम्। प्रासादैः गोपुरैः दिव्यैः विमानैः हेमनिर्मितैः। मणिकुट्टिमसोपानैः महापूर्णमणि वेदिकैः। अलङ्कृतं समन्तात् तु बहुकक्ष्या समन्वितम्। तस्मिन् लोकवरे दिव्ये प्रथमं देव पूजिते। आस्तेऽनिरुद्धो भगवानसवर् देव नमस्कृतः। तस्मादूर्ध्वं द्वितीयस्य प्रद्युम्नस्य द्वितीयकम्। वैकुण्ठं नाम देवस्यलोकश्रेष्ठं पुरातनम्। तप्तजाम्बूनदमयैः सर्वरत्न समन्वितैः। सूर्यायुतसमप्रख्यैः शतयोजनमुच्छितैः। प्राकारैः पञ्चभिः दिव्यैः कल्पितं परमाद्भुतम्। शङ्खचक्रगदैर्दिव्यैःचतुर्भुज समन्वितैः। पीताम्बरैः पृथूरस्कैः पद्मपत्र निभेक्षणैः। श्रीमद्भिःश्यामलाङ्गैश्चविष्णुतुल्य पराक्रमैः। स्तुवद्भिश्चैव नृत्यद्भिः गायद्भिश्चैव भक्तितः। इतस्ततश्च धावद्भिः भगवत्कर्मतत्परैः। अलङ्कृतं विष्णुभक्तैः शतानां तु सहस्रकैः। सूर्यकोटि समप्रख्यैः सर्व तेजोमयैः शुभैः। तस्मिन् लोकवरे नित्ये भगवान् भक्तवत्सलः। सुखमाप्नोति लोकेशः प्रद्युम्नो लोकसंस्तुतः। सङ्कर्षणस्य सुमहद्ब्रह्माद्यैरपि दुर्गमम्। सप्तावरण संयुक्तं तेजोराशि समुल्बणम्। नाम्ना संह्लादनं नाम सर्व तेजोमयं शुभम्। तस्य वर्ष सहस्रैस्तु प्रमाणं वक्तुंमंजसा। मया न शक्यते देवि अन्यैर्वा देवसत्तमैः। स्वयं प्रभैर्विष्णु भक्तैः शरच्चद्रांशु निर्मलैः। नानाविधैः असङ्ख्यैश्च नक्षत्राणां गणैरिव। तैस्संवृतो आस्ते संह्लादयन् जगत्। अत ऊर्ध्वं चतुर्धस्तु लोकः परम भास्वरः। वासुदेवस्य सुमहत्तद्दिव्यं अजरामरम्। द्वादशावरणोपेतं पूर्णचन्द्रायुत प्रभम्। सर्व तेजोमयं भास्वत् अनिर्देश्यं सुरैरपि। ह्लादनं नाम तल्लोकं परमानन्दम् अद्भुतम्। तत्रास्ते भगवान् देवो वासुदेवः सनातनः। स एव भगवान् देवः कूटस्थोऽचलो धृवः। अचिन्त्यस्सर्वलोकानां अग्राह्योक्षर एव च। सनातनमृतं सत्यं अव्यक्तं तमसः परम्। निरंजनं निर्गुणं च नित्यं स्वात्मन्यवस्थितः। सच्चासच्चैव यत्प्रोक्तं आद्यं ब्रह्म परात्परम्। तमेवाहुर्वासुदेवं योगिनो ज्ञान चक्षुषः। प्राप्तुं ज्ञातुमशक्यं तमन्यकैरजितेन्द्रियैः
+> महर्लोकमतित्यैव जनलोकं तथैव च।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अतीत्य च गवां लोकं तस्मादूर्ध्वं पुनः शुभैः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+grants the good freedom from the three guṇas;
+</details>
+
+<details><summary>मूलम्</summary>
+
+अतीत्य च गवां लोकं तस्मादूर्ध्वं पुनः शुभैः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+विष्णोः प्रमोदनं नाम तल्लोकम् परमाद्भुतम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+it is the essence of the end of the Veda.” There is another connected interpretation.
+</details>
+
+<details><summary>मूलम्</summary>
+
+विष्णोः प्रमोदनं नाम तल्लोकम् परमाद्भुतम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+सर्व रत्नमयैः चित्रैः बहु योजनमुच्छ्रितः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+The Praṇava and _namaḥ_ reveal the self’s nature,
+</details>
+
+<details><summary>मूलम्</summary>
+
+सर्व रत्नमयैः चित्रैः बहु योजनमुच्छ्रितः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+जाम्बूनदमयोश्चित्रैः प्राकारैः त्रिभिरावृतम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+while _Nārāyaṇa_ reveals _kainkarya_ ,
+</details>
+
+<details><summary>मूलम्</summary>
+
+जाम्बूनदमयोश्चित्रैः प्राकारैः त्रिभिरावृतम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+शतयोजन विस्तीर्णां तावद्योजनमायतम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+the supreme human goal.
+</details>
+
+<details><summary>मूलम्</summary>
+
+शतयोजन विस्तीर्णां तावद्योजनमायतम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+प्रासादैः गोपुरैः दिव्यैः विमानैः हेमनिर्मितैः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+The ācāryas say:
+</details>
+
+<details><summary>मूलम्</summary>
+
+प्रासादैः गोपुरैः दिव्यैः विमानैः हेमनिर्मितैः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+मणिकुट्टिमसोपानैः महापूर्णमणि वेदिकैः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+“I am my own only
+</details>
+
+<details><summary>मूलम्</summary>
+
+मणिकुट्टिमसोपानैः महापूर्णमणि वेदिकैः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अलङ्कृतं समन्तात् तु बहुकक्ष्या समन्वितम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+for the One denoted by A;
+</details>
+
+<details><summary>मूलम्</summary>
+
+अलङ्कृतं समन्तात् तु बहुकक्ष्या समन्वितम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तस्मिन् लोकवरे दिव्ये प्रथमं देव पूजिते।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+neither I
+</details>
+
+<details><summary>मूलम्</summary>
+
+तस्मिन् लोकवरे दिव्ये प्रथमं देव पूजिते।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+आस्तेऽनिरुद्धो भगवानसवर् देव नमस्कृतः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+nor the aggregate of beings belongs to me.
+</details>
+
+<details><summary>मूलम्</summary>
+
+आस्तेऽनिरुद्धो भगवानसवर् देव नमस्कृतः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तस्मादूर्ध्वं द्वितीयस्य प्रद्युम्नस्य द्वितीयकम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+The word _Nārāyaṇa_ means the eternal beings’ resting-place.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तस्मादूर्ध्वं द्वितीयस्य प्रद्युम्नस्य द्वितीयकम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+वैकुण्ठं नाम देवस्यलोकश्रेष्ठं पुरातनम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+May,
+</details>
+
+<details><summary>मूलम्</summary>
+
+वैकुण्ठं नाम देवस्यलोकश्रेष्ठं पुरातनम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तप्तजाम्बूनदमयैः सर्वरत्न समन्वितैः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+for Him,
+</details>
+
+<details><summary>मूलम्</summary>
+
+तप्तजाम्बूनदमयैः सर्वरत्न समन्वितैः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+सूर्यायुतसमप्रख्यैः शतयोजनमुच्छितैः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+throughout all time,
+</details>
+
+<details><summary>मूलम्</summary>
+
+सूर्यायुतसमप्रख्यैः शतयोजनमुच्छितैः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+प्राकारैः पञ्चभिः दिव्यैः कल्पितं परमाद्भुतम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+everywhere
+</details>
+
+<details><summary>मूलम्</summary>
+
+प्राकारैः पञ्चभिः दिव्यैः कल्पितं परमाद्भुतम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+शङ्खचक्रगदैर्दिव्यैःचतुर्भुज समन्वितैः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+and in every condition,
+</details>
+
+<details><summary>मूलम्</summary>
+
+शङ्खचक्रगदैर्दिव्यैःचतुर्भुज समन्वितैः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+पीताम्बरैः पृथूरस्कैः पद्मपत्र निभेक्षणैः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+all the forms of service natural to me arise”
+</details>
+
+<details><summary>मूलम्</summary>
+
+पीताम्बरैः पृथूरस्कैः पद्मपत्र निभेक्षणैः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+श्रीमद्भिःश्यामलाङ्गैश्चविष्णुतुल्य पराक्रमैः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+(Aṣṭaślokī 3).
+</details>
+
+<details><summary>मूलम्</summary>
+
+श्रीमद्भिःश्यामलाङ्गैश्चविष्णुतुल्य पराक्रमैः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+स्तुवद्भिश्चैव नृत्यद्भिः गायद्भिश्चैव भक्तितः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+The Hārīta-saṃhitā teaches the
+</details>
+
+<details><summary>मूलम्</summary>
+
+स्तुवद्भिश्चैव नृत्यद्भिः गायद्भिश्चैव भक्तितः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+इतस्ततश्च धावद्भिः भगवत्कर्मतत्परैः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+“five matters”:
+</details>
+
+<details><summary>मूलम्</summary>
+
+इतस्ततश्च धावद्भिः भगवत्कर्मतत्परैः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अलङ्कृतं विष्णुभक्तैः शतानां तु सहस्रकैः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+“All the Vedas together with Itihāsa
+</details>
+
+<details><summary>मूलम्</summary>
+
+अलङ्कृतं विष्णुभक्तैः शतानां तु सहस्रकैः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+सूर्यकोटि समप्रख्यैः सर्व तेजोमयैः शुभैः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+and Purāṇa teach the nature of Brahman
+</details>
+
+<details><summary>मूलम्</summary>
+
+सूर्यकोटि समप्रख्यैः सर्व तेजोमयैः शुभैः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तस्मिन् लोकवरे नित्ये भगवान् भक्तवत्सलः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+who is to be attained,
+</details>
+
+<details><summary>मूलम्</summary>
+
+तस्मिन् लोकवरे नित्ये भगवान् भक्तवत्सलः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+सुखमाप्नोति लोकेशः प्रद्युम्नो लोकसंस्तुतः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+the nature of the inward self
+</details>
+
+<details><summary>मूलम्</summary>
+
+सुखमाप्नोति लोकेशः प्रद्युम्नो लोकसंस्तुतः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+सङ्कर्षणस्य सुमहद्ब्रह्माद्यैरपि दुर्गमम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+who attains,
+</details>
+
+<details><summary>मूलम्</summary>
+
+सङ्कर्षणस्य सुमहद्ब्रह्माद्यैरपि दुर्गमम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+सप्तावरण संयुक्तं तेजोराशि समुल्बणम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+the means of attainment,
+</details>
+
+<details><summary>मूलम्</summary>
+
+सप्तावरण संयुक्तं तेजोराशि समुल्बणम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नाम्ना संह्लादनं नाम सर्व तेजोमयं शुभम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+the fruit of attainment,
+</details>
+
+<details><summary>मूलम्</summary>
+
+नाम्ना संह्लादनं नाम सर्व तेजोमयं शुभम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तस्य वर्ष सहस्रैस्तु प्रमाणं वक्तुंमंजसा।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+and the obstacle to attainment.” These five meanings are to be contemplated in the glorious Eight-syllabled Mantra,
+</details>
+
+<details><summary>मूलम्</summary>
+
+तस्य वर्ष सहस्रैस्तु प्रमाणं वक्तुंमंजसा।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+मया न शक्यते देवि अन्यैर्वा देवसत्तमैः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+the essence of all Veda.
+</details>
+
+<details><summary>मूलम्</summary>
+
+मया न शक्यते देवि अन्यैर्वा देवसत्तमैः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+स्वयं प्रभैर्विष्णु भक्तैः शरच्चद्रांशु निर्मलैः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Specifically:
+</details>
+
+<details><summary>मूलम्</summary>
+
+स्वयं प्रभैर्विष्णु भक्तैः शरच्चद्रांशु निर्मलैः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नानाविधैः असङ्ख्यैश्च नक्षत्राणां गणैरिव।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+A teaches Nārāyaṇa
+</details>
+
+<details><summary>मूलम्</summary>
+
+नानाविधैः असङ्ख्यैश्च नक्षत्राणां गणैरिव।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तैस्संवृतो आस्ते संह्लादयन् जगत्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+as the Goal;
+</details>
+
+<details><summary>मूलम्</summary>
+
+तैस्संवृतो आस्ते संह्लादयन् जगत्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अत ऊर्ध्वं चतुर्धस्तु लोकः परम भास्वरः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+M and the element _nāra_ teach the jīva
+</details>
+
+<details><summary>मूलम्</summary>
+
+अत ऊर्ध्वं चतुर्धस्तु लोकः परम भास्वरः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+वासुदेवस्य सुमहत्तद्दिव्यं अजरामरम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+as the attainer;
+</details>
+
+<details><summary>मूलम्</summary>
+
+वासुदेवस्य सुमहत्तद्दिव्यं अजरामरम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+द्वादशावरणोपेतं पूर्णचन्द्रायुत प्रभम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+_namaḥ_ teaches _prapatti_
+</details>
+
+<details><summary>मूलम्</summary>
+
+द्वादशावरणोपेतं पूर्णचन्द्रायुत प्रभम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+सर्व तेजोमयं भास्वत् अनिर्देश्यं सुरैरपि।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+as the means to be performed;
+</details>
+
+<details><summary>मूलम्</summary>
+
+सर्व तेजोमयं भास्वत् अनिर्देश्यं सुरैरपि।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+ह्लादनं नाम तल्लोकं परमानन्दम् अद्भुतम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+_ayana_ teaches the Lord of all
+</details>
+
+<details><summary>मूलम्</summary>
+
+ह्लादनं नाम तल्लोकं परमानन्दम् अद्भुतम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तत्रास्ते भगवान् देवो वासुदेवः सनातनः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+as the already-established saving Means;
+</details>
+
+<details><summary>मूलम्</summary>
+
+तत्रास्ते भगवान् देवो वासुदेवः सनातनः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+स एव भगवान् देवः कूटस्थोऽचलो धृवः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+the dative teaches _kainkarya_
+</details>
+
+<details><summary>मूलम्</summary>
+
+स एव भगवान् देवः कूटस्थोऽचलो धृवः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अचिन्त्यस्सर्वलोकानां अग्राह्योक्षर एव च।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+as the fruit;
+</details>
+
+<details><summary>मूलम्</summary>
+
+अचिन्त्यस्सर्वलोकानां अग्राह्योक्षर एव च।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+सनातनमृतं सत्यं अव्यक्तं तमसः परम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+and _namaḥ_ also removes the obstacles constituted by possessiveness,
+</details>
+
+<details><summary>मूलम्</summary>
+
+सनातनमृतं सत्यं अव्यक्तं तमसः परम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+निरंजनं निर्गुणं च नित्यं स्वात्मन्यवस्थितः। सच्चासच्चैव यत्प्रोक्तं आद्यं ब्रह्म परात्परम्। तमेवाहुर्वासुदेवं योगिनो ज्ञान चक्षुषः। प्राप्तुं ज्ञातुमशक्यं तमन्यकैरजितेन्द्रियैः
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+independence,
+</details>
+
+<details><summary>मूलम्</summary>
+
+निरंजनं निर्गुणं च नित्यं स्वात्मन्यवस्थितः। सच्चासच्चैव यत्प्रोक्तं आद्यं ब्रह्म परात्परम्। तमेवाहुर्वासुदेवं योगिनो ज्ञान चक्षुषः। प्राप्तुं ज्ञातुमशक्यं तमन्यकैरजितेन्द्रियैः
 </details>
 
 </details>
@@ -10803,14 +12996,84 @@ Having crossed by the mantra the thought ‘I’ and
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-इति अणोरणीयस्त्वं महतो महीयस्त्वं च श्रूयते? उच्यते। सर्वेष्व् अपि हि वस्तु-प्रदेशेषु प्रमाण-सिद्धेषु भगवत्स्वरूपसत्ता-राहित्य-वैधुर्यम् एव तादृशानां वाक्यानां तात्पर्य-पर्यवसान-भूमिः तदा च यत्रैकस्मिन् देश एव अणुरूपस्य स्वरूप-सत्ता तस्मिन्न् एव देशे भगवत्स्वरूप-सत्ता तस्मिन्न् एव देशे भगवत्स्वरूपस्यापि सत्वम् अस्ति अतो भगवत्स्वरूप-रहितं जीवस्यरूपं क्वचिदपि नास्ति। एवं महतो महीयान् इत्य् अत्रापि सर्वतो महत्व-विशिष्टं कालादिकम् अपि भगवत्स्वरूपाविनाभूततया तद्-व्याप्तम् इति यावत्। अन्यथा जीवस्यान्तराळ-देशाङ्गीकारे जीवाणुत्व-वादो न सङ्घटेत विभुषु बहिर्-देश-कल्पने विभुत्व-भङ्गः। यदि चान्तरालाङ्गीकारः, तदापि तस्यैवान्तर-प्रदेशस्य न जीव-देशत्वं, यदा घटान्तराल-देशस्य न घट-देशत्वं, तदा च जल-मध्य-निहित-घट-स्वरूपावष्टब्ध-देशे जलाभाववज् जीवान्तर्वर्तित्वे ऽपि जीवावष्टब्ध-देशस्येश्वराभाववत्वं प्रसज्येत। तस्माज् जीवावष्टब्धो य एको देशः, स ईश्वरस्वरूपावष्टब्ध इति
+इति अणोरणीयस्त्वं महतो महीयस्त्वं च श्रूयते? उच्यते।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-इति अणोरणीयस्त्वं महतो महीयस्त्वं च श्रूयते? उच्यते। सर्वेष्व् अपि हि वस्तु-प्रदेशेषु प्रमाण-सिद्धेषु भगवत्स्वरूपसत्ता-राहित्य-वैधुर्यम् एव तादृशानां वाक्यानां तात्पर्य-पर्यवसान-भूमिः तदा च यत्रैकस्मिन् देश एव अणुरूपस्य स्वरूप-सत्ता तस्मिन्न् एव देशे भगवत्स्वरूप-सत्ता तस्मिन्न् एव देशे भगवत्स्वरूपस्यापि सत्वम् अस्ति अतो भगवत्स्वरूप-रहितं जीवस्यरूपं क्वचिदपि नास्ति। एवं महतो महीयान् इत्य् अत्रापि सर्वतो महत्व-विशिष्टं कालादिकम् अपि भगवत्स्वरूपाविनाभूततया तद्-व्याप्तम् इति यावत्। अन्यथा जीवस्यान्तराळ-देशाङ्गीकारे जीवाणुत्व-वादो न सङ्घटेत विभुषु बहिर्-देश-कल्पने विभुत्व-भङ्गः। यदि चान्तरालाङ्गीकारः, तदापि तस्यैवान्तर-प्रदेशस्य न जीव-देशत्वं, यदा घटान्तराल-देशस्य न घट-देशत्वं, तदा च जल-मध्य-निहित-घट-स्वरूपावष्टब्ध-देशे जलाभाववज् जीवान्तर्वर्तित्वे ऽपि जीवावष्टब्ध-देशस्येश्वराभाववत्वं प्रसज्येत। तस्माज् जीवावष्टब्धो य एको देशः, स ईश्वरस्वरूपावष्टब्ध इति
+इति अणोरणीयस्त्वं महतो महीयस्त्वं च श्रूयते? उच्यते।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+सर्वेष्व् अपि हि वस्तु-प्रदेशेषु प्रमाण-सिद्धेषु भगवत्स्वरूपसत्ता-राहित्य-वैधुर्यम् एव तादृशानां वाक्यानां तात्पर्य-पर्यवसान-भूमिः तदा च यत्रैकस्मिन् देश एव अणुरूपस्य स्वरूप-सत्ता तस्मिन्न् एव देशे भगवत्स्वरूप-सत्ता तस्मिन्न् एव देशे भगवत्स्वरूपस्यापि सत्वम् अस्ति अतो भगवत्स्वरूप-रहितं जीवस्यरूपं क्वचिदपि नास्ति।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+सर्वेष्व् अपि हि वस्तु-प्रदेशेषु प्रमाण-सिद्धेषु भगवत्स्वरूपसत्ता-राहित्य-वैधुर्यम् एव तादृशानां वाक्यानां तात्पर्य-पर्यवसान-भूमिः तदा च यत्रैकस्मिन् देश एव अणुरूपस्य स्वरूप-सत्ता तस्मिन्न् एव देशे भगवत्स्वरूप-सत्ता तस्मिन्न् एव देशे भगवत्स्वरूपस्यापि सत्वम् अस्ति अतो भगवत्स्वरूप-रहितं जीवस्यरूपं क्वचिदपि नास्ति।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+एवं महतो महीयान् इत्य् अत्रापि सर्वतो महत्व-विशिष्टं कालादिकम् अपि भगवत्स्वरूपाविनाभूततया तद्-व्याप्तम् इति यावत्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+एवं महतो महीयान् इत्य् अत्रापि सर्वतो महत्व-विशिष्टं कालादिकम् अपि भगवत्स्वरूपाविनाभूततया तद्-व्याप्तम् इति यावत्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अन्यथा जीवस्यान्तराळ-देशाङ्गीकारे जीवाणुत्व-वादो न सङ्घटेत विभुषु बहिर्-देश-कल्पने विभुत्व-भङ्गः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+अन्यथा जीवस्यान्तराळ-देशाङ्गीकारे जीवाणुत्व-वादो न सङ्घटेत विभुषु बहिर्-देश-कल्पने विभुत्व-भङ्गः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यदि चान्तरालाङ्गीकारः, तदापि तस्यैवान्तर-प्रदेशस्य न जीव-देशत्वं, यदा घटान्तराल-देशस्य न घट-देशत्वं, तदा च जल-मध्य-निहित-घट-स्वरूपावष्टब्ध-देशे जलाभाववज् जीवान्तर्वर्तित्वे ऽपि जीवावष्टब्ध-देशस्येश्वराभाववत्वं प्रसज्येत।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+यदि चान्तरालाङ्गीकारः, तदापि तस्यैवान्तर-प्रदेशस्य न जीव-देशत्वं, यदा घटान्तराल-देशस्य न घट-देशत्वं, तदा च जल-मध्य-निहित-घट-स्वरूपावष्टब्ध-देशे जलाभाववज् जीवान्तर्वर्तित्वे ऽपि जीवावष्टब्ध-देशस्येश्वराभाववत्वं प्रसज्येत।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तस्माज् जीवावष्टब्धो य एको देशः, स ईश्वरस्वरूपावष्टब्ध इति
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+तस्माज् जीवावष्टब्धो य एको देशः, स ईश्वरस्वरूपावष्टब्ध इति
 </details>
 
 </details>
@@ -10845,14 +13108,98 @@ Having crossed by the mantra the thought ‘I’ and
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-नन्व् एवं भगवतस् सर्वव्याप्तिकत्वे हेयरूपेष्व् अपि वस्तुषु वर्तमानत्वेनाखिलहेयप्रत्यनीकत्वं कथम् उपपद्यते? इति उच्यते - यथा हि शरीर-गत-स्थौल्य-कार्श्यादिकं शरीरिणं नान्वेति, तथा यत्प्रकृतिप्राकृतवस्तुगतं स्वरूप-विकारादिकं, यच् च संसार्यात्मगतं दुःख-मोहादिकं स्वभावान्यथाभावरूपं विकार-जातं च, विशेषण-भूत-चेतनाचेतनगतत्वेन तदन्तर्यामिणि परमात्मनि न सम्बध्यते। तथापि, यदा शरीर-प्रयुक्त-सम्बन्ध-प्रयुक्त-सुख-दुःखादि शरीरिणि भवति, एवं चेतनाचेतमान्तर्यामिणस् तत्-सम्बन्ध-प्रयुक्ता विकारास् स्युरिति - मैवम्। कर्म-सम्बन्धौपाधिकं हि सुख-दुःखादिकम्। भगवति तु, सर्व-कर्म-निर्मूलन-निदाने कर्म-सम्बन्ध-गन्धाभावात् स्वाभाविक-सर्वशरीरत्वे ऽपि न तत्-प्रयुक्त-दोष-भावः। न च भगवतः केवलं दोष-राहित्यम् एव, किन्तु चेतन-गत-हेयप्रत्यनीकत्वम् अपि। अतः स्वयं दोष-रहितत्वाद् आश्रितात्महेयनिवर्तकत्वाच् च
+नन्व् एवं भगवतस् सर्वव्याप्तिकत्वे हेयरूपेष्व् अपि वस्तुषु वर्तमानत्वेनाखिलहेयप्रत्यनीकत्वं कथम् उपपद्यते?
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-नन्व् एवं भगवतस् सर्वव्याप्तिकत्वे हेयरूपेष्व् अपि वस्तुषु वर्तमानत्वेनाखिलहेयप्रत्यनीकत्वं कथम् उपपद्यते? इति उच्यते - यथा हि शरीर-गत-स्थौल्य-कार्श्यादिकं शरीरिणं नान्वेति, तथा यत्प्रकृतिप्राकृतवस्तुगतं स्वरूप-विकारादिकं, यच् च संसार्यात्मगतं दुःख-मोहादिकं स्वभावान्यथाभावरूपं विकार-जातं च, विशेषण-भूत-चेतनाचेतनगतत्वेन तदन्तर्यामिणि परमात्मनि न सम्बध्यते। तथापि, यदा शरीर-प्रयुक्त-सम्बन्ध-प्रयुक्त-सुख-दुःखादि शरीरिणि भवति, एवं चेतनाचेतमान्तर्यामिणस् तत्-सम्बन्ध-प्रयुक्ता विकारास् स्युरिति - मैवम्। कर्म-सम्बन्धौपाधिकं हि सुख-दुःखादिकम्। भगवति तु, सर्व-कर्म-निर्मूलन-निदाने कर्म-सम्बन्ध-गन्धाभावात् स्वाभाविक-सर्वशरीरत्वे ऽपि न तत्-प्रयुक्त-दोष-भावः। न च भगवतः केवलं दोष-राहित्यम् एव, किन्तु चेतन-गत-हेयप्रत्यनीकत्वम् अपि। अतः स्वयं दोष-रहितत्वाद् आश्रितात्महेयनिवर्तकत्वाच् च
+नन्व् एवं भगवतस् सर्वव्याप्तिकत्वे हेयरूपेष्व् अपि वस्तुषु वर्तमानत्वेनाखिलहेयप्रत्यनीकत्वं कथम् उपपद्यते?
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+इति उच्यते - यथा हि शरीर-गत-स्थौल्य-कार्श्यादिकं शरीरिणं नान्वेति, तथा यत्प्रकृतिप्राकृतवस्तुगतं स्वरूप-विकारादिकं, यच् च संसार्यात्मगतं दुःख-मोहादिकं स्वभावान्यथाभावरूपं विकार-जातं च, विशेषण-भूत-चेतनाचेतनगतत्वेन तदन्तर्यामिणि परमात्मनि न सम्बध्यते।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+इति उच्यते - यथा हि शरीर-गत-स्थौल्य-कार्श्यादिकं शरीरिणं नान्वेति, तथा यत्प्रकृतिप्राकृतवस्तुगतं स्वरूप-विकारादिकं, यच् च संसार्यात्मगतं दुःख-मोहादिकं स्वभावान्यथाभावरूपं विकार-जातं च, विशेषण-भूत-चेतनाचेतनगतत्वेन तदन्तर्यामिणि परमात्मनि न सम्बध्यते।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तथापि, यदा शरीर-प्रयुक्त-सम्बन्ध-प्रयुक्त-सुख-दुःखादि शरीरिणि भवति, एवं चेतनाचेतमान्तर्यामिणस् तत्-सम्बन्ध-प्रयुक्ता विकारास् स्युरिति - मैवम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+तथापि, यदा शरीर-प्रयुक्त-सम्बन्ध-प्रयुक्त-सुख-दुःखादि शरीरिणि भवति, एवं चेतनाचेतमान्तर्यामिणस् तत्-सम्बन्ध-प्रयुक्ता विकारास् स्युरिति - मैवम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+कर्म-सम्बन्धौपाधिकं हि सुख-दुःखादिकम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+कर्म-सम्बन्धौपाधिकं हि सुख-दुःखादिकम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+भगवति तु, सर्व-कर्म-निर्मूलन-निदाने कर्म-सम्बन्ध-गन्धाभावात् स्वाभाविक-सर्वशरीरत्वे ऽपि न तत्-प्रयुक्त-दोष-भावः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+भगवति तु, सर्व-कर्म-निर्मूलन-निदाने कर्म-सम्बन्ध-गन्धाभावात् स्वाभाविक-सर्वशरीरत्वे ऽपि न तत्-प्रयुक्त-दोष-भावः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+न च भगवतः केवलं दोष-राहित्यम् एव, किन्तु चेतन-गत-हेयप्रत्यनीकत्वम् अपि।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+न च भगवतः केवलं दोष-राहित्यम् एव, किन्तु चेतन-गत-हेयप्रत्यनीकत्वम् अपि।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अतः स्वयं दोष-रहितत्वाद् आश्रितात्महेयनिवर्तकत्वाच् च
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+अतः स्वयं दोष-रहितत्वाद् आश्रितात्महेयनिवर्तकत्वाच् च
 </details>
 
 </details>
@@ -10901,28 +13248,112 @@ Having crossed by the mantra the thought ‘I’ and
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-इत्य् अवाप्तसमस्तकामश् चायम्। अत्र चोदयति - लीलया जगद्-व्यापारे मोक्ष-प्रदाने च तद्-उभय-निदान-लीलारसस्य पूर्वम् अविद्यमानत्वात् स्व-यत्न-साध्यत्वाच् चावाप्तसमस्तकामत्वं भगवतः कथमिव भवेदिति? तत् परिह्रियते - अवाप्तसमस्तकामत्वं नाम सत्य-सङ्कल्पस्य भगवतः स्वेच्छया सर्व-वस्तु-करण-सामार्थ्यं, तथा जगद्-व्यापारादिकं सर्वम् अपि स्व-सङ्कल्पानुरोधेनैव तेषु तेषु कालेषु क्रियते। यत् तु लीलारूपव्यापारसाध्यस्य रसस्य पूर्वम् अविद्यमानत्वाद् अनवाप्तकामत्वम् इति, तद् अपि न - स्वाभाविक-नित्य-निरतिशयानन्द-जुष्टस्यापि स्वेच्छानुविधायिन्या लीलया अपि, रसवत्व एको दोषः।
+इत्य् अवाप्तसमस्तकामश् चायम्।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-इत्य् अवाप्तसमस्तकामश् चायम्। अत्र चोदयति - लीलया जगद्-व्यापारे मोक्ष-प्रदाने च तद्-उभय-निदान-लीलारसस्य पूर्वम् अविद्यमानत्वात् स्व-यत्न-साध्यत्वाच् चावाप्तसमस्तकामत्वं भगवतः कथमिव भवेदिति? तत् परिह्रियते - अवाप्तसमस्तकामत्वं नाम सत्य-सङ्कल्पस्य भगवतः स्वेच्छया सर्व-वस्तु-करण-सामार्थ्यं, तथा जगद्-व्यापारादिकं सर्वम् अपि स्व-सङ्कल्पानुरोधेनैव तेषु तेषु कालेषु क्रियते। यत् तु लीलारूपव्यापारसाध्यस्य रसस्य पूर्वम् अविद्यमानत्वाद् अनवाप्तकामत्वम् इति, तद् अपि न - स्वाभाविक-नित्य-निरतिशयानन्द-जुष्टस्यापि स्वेच्छानुविधायिन्या लीलया अपि, रसवत्व एको दोषः।
+इत्य् अवाप्तसमस्तकामश् चायम्।
 </details>
 
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-इदानीं तस्य रसस्य पूर्वम् अविद्यमानत्वाद् अनवाप्तकामत्वम् इति चेत्—न, सृष्टि-प्रलय-सन्तानस्य अनादि-सिद्धत्वेन, पूर्वम् अपि तादृश-रसान्तरस्य विद्यमानत्वात्। तेनायं भगवान्, सार्वभौम-नगर-गत-खञ्ज-कुब्ज-वामनादीनां क्षुधितानां पायस-प्रदानेन परिहारवत्, सांसारिक-जनाभिमत-सकल-पुरुषार्थ-प्रदानेन स्वयं क्रीडन्, क्रीडाम् अपि नित्यं कृपान्विताम् एवानुतिष्ठति। इयं च क्रीडा नित्यम् अध्यात्म-विद्-अनुसन्धीयमाना भगवत्-प्राप्ति-रूप-मोक्षाय भवतीति, भगवतस् सर्वापि लीला कृपान्वय-शालिनीति नीति-विदां पद्धतिः। नारायण-पद-स्थ-चतुर्थी-विभक्त्या तादर्थ्यस्य प्रणव एव सिद्धत्वात् तत्-फल-भूतं कैङ्कर्यम् उच्यते।
+अत्र चोदयति - लीलया जगद्-व्यापारे मोक्ष-प्रदाने च तद्-उभय-निदान-लीलारसस्य पूर्वम् अविद्यमानत्वात् स्व-यत्न-साध्यत्वाच् चावाप्तसमस्तकामत्वं भगवतः कथमिव भवेदिति?
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-इदानीं तस्य रसस्य पूर्वम् अविद्यमानत्वाद् अनवाप्तकामत्वम् इति चेत्—न, सृष्टि-प्रलय-सन्तानस्य अनादि-सिद्धत्वेन, पूर्वम् अपि तादृश-रसान्तरस्य विद्यमानत्वात्। तेनायं भगवान्, सार्वभौम-नगर-गत-खञ्ज-कुब्ज-वामनादीनां क्षुधितानां पायस-प्रदानेन परिहारवत्, सांसारिक-जनाभिमत-सकल-पुरुषार्थ-प्रदानेन स्वयं क्रीडन्, क्रीडाम् अपि नित्यं कृपान्विताम् एवानुतिष्ठति। इयं च क्रीडा नित्यम् अध्यात्म-विद्-अनुसन्धीयमाना भगवत्-प्राप्ति-रूप-मोक्षाय भवतीति, भगवतस् सर्वापि लीला कृपान्वय-शालिनीति नीति-विदां पद्धतिः। नारायण-पद-स्थ-चतुर्थी-विभक्त्या तादर्थ्यस्य प्रणव एव सिद्धत्वात् तत्-फल-भूतं कैङ्कर्यम् उच्यते।
+अत्र चोदयति - लीलया जगद्-व्यापारे मोक्ष-प्रदाने च तद्-उभय-निदान-लीलारसस्य पूर्वम् अविद्यमानत्वात् स्व-यत्न-साध्यत्वाच् चावाप्तसमस्तकामत्वं भगवतः कथमिव भवेदिति?
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तत् परिह्रियते - अवाप्तसमस्तकामत्वं नाम सत्य-सङ्कल्पस्य भगवतः स्वेच्छया सर्व-वस्तु-करण-सामार्थ्यं, तथा जगद्-व्यापारादिकं सर्वम् अपि स्व-सङ्कल्पानुरोधेनैव तेषु तेषु कालेषु क्रियते।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+तत् परिह्रियते - अवाप्तसमस्तकामत्वं नाम सत्य-सङ्कल्पस्य भगवतः स्वेच्छया सर्व-वस्तु-करण-सामार्थ्यं, तथा जगद्-व्यापारादिकं सर्वम् अपि स्व-सङ्कल्पानुरोधेनैव तेषु तेषु कालेषु क्रियते।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यत् तु लीलारूपव्यापारसाध्यस्य रसस्य पूर्वम् अविद्यमानत्वाद् अनवाप्तकामत्वम् इति, तद् अपि न - स्वाभाविक-नित्य-निरतिशयानन्द-जुष्टस्यापि स्वेच्छानुविधायिन्या लीलया अपि, रसवत्व एको दोषः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+यत् तु लीलारूपव्यापारसाध्यस्य रसस्य पूर्वम् अविद्यमानत्वाद् अनवाप्तकामत्वम् इति, तद् अपि न - स्वाभाविक-नित्य-निरतिशयानन्द-जुष्टस्यापि स्वेच्छानुविधायिन्या लीलया अपि, रसवत्व एको दोषः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+इदानीं तस्य रसस्य पूर्वम् अविद्यमानत्वाद् अनवाप्तकामत्वम् इति चेत्—न, सृष्टि-प्रलय-सन्तानस्य अनादि-सिद्धत्वेन, पूर्वम् अपि तादृश-रसान्तरस्य विद्यमानत्वात्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+इदानीं तस्य रसस्य पूर्वम् अविद्यमानत्वाद् अनवाप्तकामत्वम् इति चेत्—न, सृष्टि-प्रलय-सन्तानस्य अनादि-सिद्धत्वेन, पूर्वम् अपि तादृश-रसान्तरस्य विद्यमानत्वात्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तेनायं भगवान्, सार्वभौम-नगर-गत-खञ्ज-कुब्ज-वामनादीनां क्षुधितानां पायस-प्रदानेन परिहारवत्, सांसारिक-जनाभिमत-सकल-पुरुषार्थ-प्रदानेन स्वयं क्रीडन्, क्रीडाम् अपि नित्यं कृपान्विताम् एवानुतिष्ठति।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+तेनायं भगवान्, सार्वभौम-नगर-गत-खञ्ज-कुब्ज-वामनादीनां क्षुधितानां पायस-प्रदानेन परिहारवत्, सांसारिक-जनाभिमत-सकल-पुरुषार्थ-प्रदानेन स्वयं क्रीडन्, क्रीडाम् अपि नित्यं कृपान्विताम् एवानुतिष्ठति।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+इयं च क्रीडा नित्यम् अध्यात्म-विद्-अनुसन्धीयमाना भगवत्-प्राप्ति-रूप-मोक्षाय भवतीति, भगवतस् सर्वापि लीला कृपान्वय-शालिनीति नीति-विदां पद्धतिः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+इयं च क्रीडा नित्यम् अध्यात्म-विद्-अनुसन्धीयमाना भगवत्-प्राप्ति-रूप-मोक्षाय भवतीति, भगवतस् सर्वापि लीला कृपान्वय-शालिनीति नीति-विदां पद्धतिः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नारायण-पद-स्थ-चतुर्थी-विभक्त्या तादर्थ्यस्य प्रणव एव सिद्धत्वात् तत्-फल-भूतं कैङ्कर्यम् उच्यते।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+नारायण-पद-स्थ-चतुर्थी-विभक्त्या तादर्थ्यस्य प्रणव एव सिद्धत्वात् तत्-फल-भूतं कैङ्कर्यम् उच्यते।
 </details>
 
 </details>
@@ -10971,14 +13402,86 @@ Having crossed by the mantra the thought ‘I’ and
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-इत्य् उक्त-प्रकारेण पर-सेवा-रूपस्य कैङ्कर्यस कथम् पुरुषार्थ-रूपत्वं?। उच्यते - न खल्व् एकरूप एव सर्वेषां पुरुषार्थः आत्माभिमानानुगुण-पुरुषार्थ-व्यवस्था-दर्शनात्। दृश्यते हि पशूनां तृण-भक्षणादिकम् आत्यन्तिकम् आनुकूल्यम् आवहद् अभ्यर्चते तद् एव मनुष्याणाम् आत्यन्तिक-दुःख-पक्षे निक्षिप्यते। तैश् च केवलं अन्न-पानादिकं अभिलष्यते। तद् अपि पीयूष-पायिभिस् त्यज्यत्वेनावधार्यते। एवं आब्रह्मभवनात् अशेषम् अपि दुःख-व्यामिश्र-सुखादिकम् उपलभ्यते। एतत् सर्वं अवधृत-परब्रह्म-शेष-भावैः अध्यात्म-विद्भिः निरय-तुल्यतया निश्चीयते।
+इत्य् उक्त-प्रकारेण पर-सेवा-रूपस्य कैङ्कर्यस कथम् पुरुषार्थ-रूपत्वं?
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-इत्य् उक्त-प्रकारेण पर-सेवा-रूपस्य कैङ्कर्यस कथम् पुरुषार्थ-रूपत्वं?। उच्यते - न खल्व् एकरूप एव सर्वेषां पुरुषार्थः आत्माभिमानानुगुण-पुरुषार्थ-व्यवस्था-दर्शनात्। दृश्यते हि पशूनां तृण-भक्षणादिकम् आत्यन्तिकम् आनुकूल्यम् आवहद् अभ्यर्चते तद् एव मनुष्याणाम् आत्यन्तिक-दुःख-पक्षे निक्षिप्यते। तैश् च केवलं अन्न-पानादिकं अभिलष्यते। तद् अपि पीयूष-पायिभिस् त्यज्यत्वेनावधार्यते। एवं आब्रह्मभवनात् अशेषम् अपि दुःख-व्यामिश्र-सुखादिकम् उपलभ्यते। एतत् सर्वं अवधृत-परब्रह्म-शेष-भावैः अध्यात्म-विद्भिः निरय-तुल्यतया निश्चीयते।
+इत्य् उक्त-प्रकारेण पर-सेवा-रूपस्य कैङ्कर्यस कथम् पुरुषार्थ-रूपत्वं?
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+। उच्यते - न खल्व् एकरूप एव सर्वेषां पुरुषार्थः आत्माभिमानानुगुण-पुरुषार्थ-व्यवस्था-दर्शनात्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+। उच्यते - न खल्व् एकरूप एव सर्वेषां पुरुषार्थः आत्माभिमानानुगुण-पुरुषार्थ-व्यवस्था-दर्शनात्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+दृश्यते हि पशूनां तृण-भक्षणादिकम् आत्यन्तिकम् आनुकूल्यम् आवहद् अभ्यर्चते तद् एव मनुष्याणाम् आत्यन्तिक-दुःख-पक्षे निक्षिप्यते।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+दृश्यते हि पशूनां तृण-भक्षणादिकम् आत्यन्तिकम् आनुकूल्यम् आवहद् अभ्यर्चते तद् एव मनुष्याणाम् आत्यन्तिक-दुःख-पक्षे निक्षिप्यते।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तैश् च केवलं अन्न-पानादिकं अभिलष्यते।  
+तद् अपि पीयूष-पायिभिस् त्यज्यत्वेनावधार्यते।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+तैश् च केवलं अन्न-पानादिकं अभिलष्यते।  
+तद् अपि पीयूष-पायिभिस् त्यज्यत्वेनावधार्यते।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+एवं आब्रह्मभवनात् अशेषम् अपि दुःख-व्यामिश्र-सुखादिकम् उपलभ्यते।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+एवं आब्रह्मभवनात् अशेषम् अपि दुःख-व्यामिश्र-सुखादिकम् उपलभ्यते।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+एतत् सर्वं अवधृत-परब्रह्म-शेष-भावैः अध्यात्म-विद्भिः निरय-तुल्यतया निश्चीयते।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+एतत् सर्वं अवधृत-परब्रह्म-शेष-भावैः अध्यात्म-विद्भिः निरय-तुल्यतया निश्चीयते।
 </details>
 
 </details>
@@ -11211,14 +13714,56 @@ Having crossed by the mantra the thought ‘I’ and
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-इति चतुर्विध-पुरुषार्थ-प्रदान-महावदान्येन भगवतैव मोक्ष-दशायां भोग-कैङ्कर्ययोर् अन्योन्यम् अनुबन्धिनेनैवावस्थानम् अत्यादरेणैवोपापादि। अत एव अनुभव-जनित-प्रीतिकारितेत्यादिना अनुभव-संवलितम् एव कैङ्कर्यं प्रतिपादितम् इति गद्य-व्याख्याने वेङ्कटाचार्यैर् उपपादितम्। एवं फल-दशायाम् अनुभव-कैङ्कर्ययोः स्वाधीन-भोक्तृत्वं स्वार्थ-भोक्तृत्वं स्वाधीन-कर्तृत्वं स्वार्थ-कर्तृत्वम् इत्यादिना फलान्तर-दृष्टं नारायण-नमोभ्यां निवर्त्यते। परमात्मन एव साक्षाद् भोक्त्तृत्वं तत्-प्रकारस्य जीवस्य ज्ञातृत्व-कर्तृत्ववत् भोक्तृत्वम् अपि तद्-अधीनम् एव हि श्रूयते।
+इति चतुर्विध-पुरुषार्थ-प्रदान-महावदान्येन भगवतैव मोक्ष-दशायां भोग-कैङ्कर्ययोर् अन्योन्यम् अनुबन्धिनेनैवावस्थानम् अत्यादरेणैवोपापादि।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-इति चतुर्विध-पुरुषार्थ-प्रदान-महावदान्येन भगवतैव मोक्ष-दशायां भोग-कैङ्कर्ययोर् अन्योन्यम् अनुबन्धिनेनैवावस्थानम् अत्यादरेणैवोपापादि। अत एव अनुभव-जनित-प्रीतिकारितेत्यादिना अनुभव-संवलितम् एव कैङ्कर्यं प्रतिपादितम् इति गद्य-व्याख्याने वेङ्कटाचार्यैर् उपपादितम्। एवं फल-दशायाम् अनुभव-कैङ्कर्ययोः स्वाधीन-भोक्तृत्वं स्वार्थ-भोक्तृत्वं स्वाधीन-कर्तृत्वं स्वार्थ-कर्तृत्वम् इत्यादिना फलान्तर-दृष्टं नारायण-नमोभ्यां निवर्त्यते। परमात्मन एव साक्षाद् भोक्त्तृत्वं तत्-प्रकारस्य जीवस्य ज्ञातृत्व-कर्तृत्ववत् भोक्तृत्वम् अपि तद्-अधीनम् एव हि श्रूयते।
+इति चतुर्विध-पुरुषार्थ-प्रदान-महावदान्येन भगवतैव मोक्ष-दशायां भोग-कैङ्कर्ययोर् अन्योन्यम् अनुबन्धिनेनैवावस्थानम् अत्यादरेणैवोपापादि।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अत एव अनुभव-जनित-प्रीतिकारितेत्यादिना अनुभव-संवलितम् एव कैङ्कर्यं प्रतिपादितम् इति गद्य-व्याख्याने वेङ्कटाचार्यैर् उपपादितम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+अत एव अनुभव-जनित-प्रीतिकारितेत्यादिना अनुभव-संवलितम् एव कैङ्कर्यं प्रतिपादितम् इति गद्य-व्याख्याने वेङ्कटाचार्यैर् उपपादितम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+एवं फल-दशायाम् अनुभव-कैङ्कर्ययोः स्वाधीन-भोक्तृत्वं स्वार्थ-भोक्तृत्वं स्वाधीन-कर्तृत्वं स्वार्थ-कर्तृत्वम् इत्यादिना फलान्तर-दृष्टं नारायण-नमोभ्यां निवर्त्यते।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+एवं फल-दशायाम् अनुभव-कैङ्कर्ययोः स्वाधीन-भोक्तृत्वं स्वार्थ-भोक्तृत्वं स्वाधीन-कर्तृत्वं स्वार्थ-कर्तृत्वम् इत्यादिना फलान्तर-दृष्टं नारायण-नमोभ्यां निवर्त्यते।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+परमात्मन एव साक्षाद् भोक्त्तृत्वं तत्-प्रकारस्य जीवस्य ज्ञातृत्व-कर्तृत्ववत् भोक्तृत्वम् अपि तद्-अधीनम् एव हि श्रूयते।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+परमात्मन एव साक्षाद् भोक्त्तृत्वं तत्-प्रकारस्य जीवस्य ज्ञातृत्व-कर्तृत्ववत् भोक्तृत्वम् अपि तद्-अधीनम् एव हि श्रूयते।
 </details>
 
 </details>
@@ -11549,14 +14094,84 @@ Having crossed by the mantra the thought ‘I’ and
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-इति सायुज्यस्यैव मोक्षत्वं स्मर्यते। अयं विभागः ये तावद् वैकुण्ठवासिनं भगवन्तम् अधिगम्य सायुज्यम् अनुभवन्ति तेषां सलोक्यादिकं सर्वम् अपि तत्रैवान्तर्गतम्। ये तु श्रीविष्णुलोकादिकम् एव प्राप्ताः तेषां केवलं सालोक्यादिकम् एव न सायुज्यम्। सालोक्यादिषु उत्तरोत्तरं प्राप्तानां पूर्व-पूर्वं तद्-अन्तर्गततया अवतिष्ठते - इति। न च एकीभावः, सायुज्य-शब्दस्य तत्र व्युत्पत्तिभावात् प्रमाण-बलाद् भोग-साम्यम् एव सायुज्यं, सयुजोर् भावो हि सायुज्यम्। इदं च द्वयोर् एव योगस्योभयनिष्ठत्वात् सह-शब्दार्थस्य भिन्न-वस्त्वधिष्ठानत्वात्। अतः सालोक्यादिवत् सायुज्य-व्युत्पत्तिः, यथा व्युत्पत्ति-निरूपणे भेद-वादिनाम् एव सङ्घटते अतस् सालोक्यादिवत् सायुज्यम् अपि व्युत्पत्ति-निरूपणे भेद-वादिनाम् एव सङ्घटते। अतस् सालोक्यादिवत् सायुज्यम् अपि परित्यक्तम् अद्वैत-वादिभिः यत्व् ऐक्यम् एव सायुज्यम् इति तत् स्व-गोष्ठिनिष्ठम् एव
+इति सायुज्यस्यैव मोक्षत्वं स्मर्यते।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-इति सायुज्यस्यैव मोक्षत्वं स्मर्यते। अयं विभागः ये तावद् वैकुण्ठवासिनं भगवन्तम् अधिगम्य सायुज्यम् अनुभवन्ति तेषां सलोक्यादिकं सर्वम् अपि तत्रैवान्तर्गतम्। ये तु श्रीविष्णुलोकादिकम् एव प्राप्ताः तेषां केवलं सालोक्यादिकम् एव न सायुज्यम्। सालोक्यादिषु उत्तरोत्तरं प्राप्तानां पूर्व-पूर्वं तद्-अन्तर्गततया अवतिष्ठते - इति। न च एकीभावः, सायुज्य-शब्दस्य तत्र व्युत्पत्तिभावात् प्रमाण-बलाद् भोग-साम्यम् एव सायुज्यं, सयुजोर् भावो हि सायुज्यम्। इदं च द्वयोर् एव योगस्योभयनिष्ठत्वात् सह-शब्दार्थस्य भिन्न-वस्त्वधिष्ठानत्वात्। अतः सालोक्यादिवत् सायुज्य-व्युत्पत्तिः, यथा व्युत्पत्ति-निरूपणे भेद-वादिनाम् एव सङ्घटते अतस् सालोक्यादिवत् सायुज्यम् अपि व्युत्पत्ति-निरूपणे भेद-वादिनाम् एव सङ्घटते। अतस् सालोक्यादिवत् सायुज्यम् अपि परित्यक्तम् अद्वैत-वादिभिः यत्व् ऐक्यम् एव सायुज्यम् इति तत् स्व-गोष्ठिनिष्ठम् एव
+इति सायुज्यस्यैव मोक्षत्वं स्मर्यते।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अयं विभागः ये तावद् वैकुण्ठवासिनं भगवन्तम् अधिगम्य सायुज्यम् अनुभवन्ति तेषां सलोक्यादिकं सर्वम् अपि तत्रैवान्तर्गतम्। ये तु श्रीविष्णुलोकादिकम् एव प्राप्ताः तेषां केवलं सालोक्यादिकम् एव न सायुज्यम्। सालोक्यादिषु उत्तरोत्तरं प्राप्तानां पूर्व-पूर्वं तद्-अन्तर्गततया अवतिष्ठते - इति।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+अयं विभागः ये तावद् वैकुण्ठवासिनं भगवन्तम् अधिगम्य सायुज्यम् अनुभवन्ति तेषां सलोक्यादिकं सर्वम् अपि तत्रैवान्तर्गतम्। ये तु श्रीविष्णुलोकादिकम् एव प्राप्ताः तेषां केवलं सालोक्यादिकम् एव न सायुज्यम्। सालोक्यादिषु उत्तरोत्तरं प्राप्तानां पूर्व-पूर्वं तद्-अन्तर्गततया अवतिष्ठते - इति।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+न च एकीभावः, सायुज्य-शब्दस्य तत्र व्युत्पत्तिभावात् प्रमाण-बलाद् भोग-साम्यम् एव सायुज्यं, सयुजोर् भावो हि सायुज्यम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+न च एकीभावः, सायुज्य-शब्दस्य तत्र व्युत्पत्तिभावात् प्रमाण-बलाद् भोग-साम्यम् एव सायुज्यं, सयुजोर् भावो हि सायुज्यम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+इदं च द्वयोर् एव योगस्योभयनिष्ठत्वात् सह-शब्दार्थस्य भिन्न-वस्त्वधिष्ठानत्वात्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+इदं च द्वयोर् एव योगस्योभयनिष्ठत्वात् सह-शब्दार्थस्य भिन्न-वस्त्वधिष्ठानत्वात्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अतः सालोक्यादिवत् सायुज्य-व्युत्पत्तिः, यथा व्युत्पत्ति-निरूपणे भेद-वादिनाम् एव सङ्घटते अतस् सालोक्यादिवत् सायुज्यम् अपि व्युत्पत्ति-निरूपणे भेद-वादिनाम् एव सङ्घटते।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+अतः सालोक्यादिवत् सायुज्य-व्युत्पत्तिः, यथा व्युत्पत्ति-निरूपणे भेद-वादिनाम् एव सङ्घटते अतस् सालोक्यादिवत् सायुज्यम् अपि व्युत्पत्ति-निरूपणे भेद-वादिनाम् एव सङ्घटते।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अतस् सालोक्यादिवत् सायुज्यम् अपि परित्यक्तम् अद्वैत-वादिभिः यत्व् ऐक्यम् एव सायुज्यम् इति तत् स्व-गोष्ठिनिष्ठम् एव
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+अतस् सालोक्यादिवत् सायुज्यम् अपि परित्यक्तम् अद्वैत-वादिभिः यत्व् ऐक्यम् एव सायुज्यम् इति तत् स्व-गोष्ठिनिष्ठम् एव
 </details>
 
 </details>
@@ -11861,14 +14476,112 @@ Having crossed by the mantra the thought ‘I’ and
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-इति कैवल्य-शब्दस्य मुक्तिपर्यायत्वेन पठनात् कैवल्यं भगवन्तं चेति स्व-स्वरूपानुभवे कैवल्यशब्दप्रयोगाच् च स्वात्मानुभव एव साक्षान् मोक्षः भगवदनुभवस् तु स्वानुभवसिद्धेरुपायविशेषो ऽस्तु। श्रीविष्णुलोकादिष्वेव भोगविशेषरूपपुरुषार्थविशेषो वा अस्तु अतो जीवप्राप्तिरेव मोक्ष - इति, उच्यते। श्रुति-स्मृतीतिहासादि-सर्व-प्रमाण-परिश्रम-शालिनां स्वरूपाविर्भावपूर्वक-परमात्म-प्राप्ति-रूप-परिपूर्ण-भगवदनुभवरस-परीवाहरूप-भगवत्कैङ्कर्यप्राप्तिरेव साक्षान् मोक्षः - इति निर्णेतुं शक्यते। अत्रापि कैवल्यप्रयोगः सर्वपापमोक्षणरूप-पुरुषार्थपरिपूर्त्या तत्र तत्र प्रयुज्यते। आत्मानुभव-मात्रे तु कैवल्य-शब्दो भगवदनुभव-वैधुर्यात् प्रयुज्यते। न तु सर्वपापविमोक्षणात् परमात्मानुभव-परमपुरुषार्थ-प्रतिबन्धक-कर्मविशेषस्यात्मन्यवशिष्टत्वात्। प्रनष्टाशेषकर्मणो ऽपि भगवदनुभवाभाववादे भगवदनुभवस्य स्वाभाविकत्वं भज्येत। ईश्वरस्य कारण-विशेषम् अन्तरेणास्यापि ज्ञान-सङ्कोच-हेतुत्वे निरुपाधिककारुण्यम् उच्छिद्येत। कथं वा
+इति कैवल्य-शब्दस्य मुक्तिपर्यायत्वेन पठनात् कैवल्यं भगवन्तं चेति स्व-स्वरूपानुभवे कैवल्यशब्दप्रयोगाच् च स्वात्मानुभव एव साक्षान् मोक्षः भगवदनुभवस् तु स्वानुभवसिद्धेरुपायविशेषो ऽस्तु।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-इति कैवल्य-शब्दस्य मुक्तिपर्यायत्वेन पठनात् कैवल्यं भगवन्तं चेति स्व-स्वरूपानुभवे कैवल्यशब्दप्रयोगाच् च स्वात्मानुभव एव साक्षान् मोक्षः भगवदनुभवस् तु स्वानुभवसिद्धेरुपायविशेषो ऽस्तु। श्रीविष्णुलोकादिष्वेव भोगविशेषरूपपुरुषार्थविशेषो वा अस्तु अतो जीवप्राप्तिरेव मोक्ष - इति, उच्यते। श्रुति-स्मृतीतिहासादि-सर्व-प्रमाण-परिश्रम-शालिनां स्वरूपाविर्भावपूर्वक-परमात्म-प्राप्ति-रूप-परिपूर्ण-भगवदनुभवरस-परीवाहरूप-भगवत्कैङ्कर्यप्राप्तिरेव साक्षान् मोक्षः - इति निर्णेतुं शक्यते। अत्रापि कैवल्यप्रयोगः सर्वपापमोक्षणरूप-पुरुषार्थपरिपूर्त्या तत्र तत्र प्रयुज्यते। आत्मानुभव-मात्रे तु कैवल्य-शब्दो भगवदनुभव-वैधुर्यात् प्रयुज्यते। न तु सर्वपापविमोक्षणात् परमात्मानुभव-परमपुरुषार्थ-प्रतिबन्धक-कर्मविशेषस्यात्मन्यवशिष्टत्वात्। प्रनष्टाशेषकर्मणो ऽपि भगवदनुभवाभाववादे भगवदनुभवस्य स्वाभाविकत्वं भज्येत। ईश्वरस्य कारण-विशेषम् अन्तरेणास्यापि ज्ञान-सङ्कोच-हेतुत्वे निरुपाधिककारुण्यम् उच्छिद्येत। कथं वा
+इति कैवल्य-शब्दस्य मुक्तिपर्यायत्वेन पठनात् कैवल्यं भगवन्तं चेति स्व-स्वरूपानुभवे कैवल्यशब्दप्रयोगाच् च स्वात्मानुभव एव साक्षान् मोक्षः भगवदनुभवस् तु स्वानुभवसिद्धेरुपायविशेषो ऽस्तु।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+श्रीविष्णुलोकादिष्वेव भोगविशेषरूपपुरुषार्थविशेषो वा अस्तु अतो जीवप्राप्तिरेव मोक्ष - इति, उच्यते।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+श्रीविष्णुलोकादिष्वेव भोगविशेषरूपपुरुषार्थविशेषो वा अस्तु अतो जीवप्राप्तिरेव मोक्ष - इति, उच्यते।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+श्रुति-स्मृतीतिहासादि-सर्व-प्रमाण-परिश्रम-शालिनां स्वरूपाविर्भावपूर्वक-परमात्म-प्राप्ति-रूप-परिपूर्ण-भगवदनुभवरस-परीवाहरूप-भगवत्कैङ्कर्यप्राप्तिरेव साक्षान् मोक्षः - इति निर्णेतुं शक्यते।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+श्रुति-स्मृतीतिहासादि-सर्व-प्रमाण-परिश्रम-शालिनां स्वरूपाविर्भावपूर्वक-परमात्म-प्राप्ति-रूप-परिपूर्ण-भगवदनुभवरस-परीवाहरूप-भगवत्कैङ्कर्यप्राप्तिरेव साक्षान् मोक्षः - इति निर्णेतुं शक्यते।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अत्रापि कैवल्यप्रयोगः सर्वपापमोक्षणरूप-पुरुषार्थपरिपूर्त्या तत्र तत्र प्रयुज्यते।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+अत्रापि कैवल्यप्रयोगः सर्वपापमोक्षणरूप-पुरुषार्थपरिपूर्त्या तत्र तत्र प्रयुज्यते।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+आत्मानुभव-मात्रे तु कैवल्य-शब्दो भगवदनुभव-वैधुर्यात् प्रयुज्यते।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+आत्मानुभव-मात्रे तु कैवल्य-शब्दो भगवदनुभव-वैधुर्यात् प्रयुज्यते।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+न तु सर्वपापविमोक्षणात् परमात्मानुभव-परमपुरुषार्थ-प्रतिबन्धक-कर्मविशेषस्यात्मन्यवशिष्टत्वात्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+न तु सर्वपापविमोक्षणात् परमात्मानुभव-परमपुरुषार्थ-प्रतिबन्धक-कर्मविशेषस्यात्मन्यवशिष्टत्वात्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+प्रनष्टाशेषकर्मणो ऽपि भगवदनुभवाभाववादे भगवदनुभवस्य स्वाभाविकत्वं भज्येत।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+प्रनष्टाशेषकर्मणो ऽपि भगवदनुभवाभाववादे भगवदनुभवस्य स्वाभाविकत्वं भज्येत।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+ईश्वरस्य कारण-विशेषम् अन्तरेणास्यापि ज्ञान-सङ्कोच-हेतुत्वे निरुपाधिककारुण्यम् उच्छिद्येत। कथं वा
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+ईश्वरस्य कारण-विशेषम् अन्तरेणास्यापि ज्ञान-सङ्कोच-हेतुत्वे निरुपाधिककारुण्यम् उच्छिद्येत। कथं वा
 </details>
 
 </details>
@@ -11891,14 +14604,56 @@ Having crossed by the mantra the thought ‘I’ and
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-इति अमानव-करस्पर्शार्द्वगलित-समस्तवासनस्य नित्यसूरिपरिषदनुभाव्यं भगवन्तम् एव प्रापितस्य कस्यापि चेतनस्य बाह्यकुटरावस्थापित-बन्धुवद् दुःखप्रायम् एव स्वात्ममात्रानुभव-सौख्यम् अभिलष्येत। अतः परमात्मानुभवे कैवल्य-शब्दः सर्वकर्मविनिर्मोक्षणात् प्रयुज्यते जीवात्मानुभवे तु कर्मणामवशिष्टत्वात् परमात्मानुभववैधुर्याद् एव प्रयुज्यते इति। द्विविधाः केवलात्मानुभवपरायणाः। एके तावदात्मानुभव-हेतुभूतोपाय-विशेषेण तावन्तम् एव कालं विषयानुभवं हित्वा स्वात्मानम् एवानुभूय पुनर् अपि कर्म-शेषेण वैषयिक-भोगम् अनुभवन्ति। अतः एव
+इति अमानव-करस्पर्शार्द्वगलित-समस्तवासनस्य नित्यसूरिपरिषदनुभाव्यं भगवन्तम् एव प्रापितस्य कस्यापि चेतनस्य बाह्यकुटरावस्थापित-बन्धुवद् दुःखप्रायम् एव स्वात्ममात्रानुभव-सौख्यम् अभिलष्येत।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-इति अमानव-करस्पर्शार्द्वगलित-समस्तवासनस्य नित्यसूरिपरिषदनुभाव्यं भगवन्तम् एव प्रापितस्य कस्यापि चेतनस्य बाह्यकुटरावस्थापित-बन्धुवद् दुःखप्रायम् एव स्वात्ममात्रानुभव-सौख्यम् अभिलष्येत। अतः परमात्मानुभवे कैवल्य-शब्दः सर्वकर्मविनिर्मोक्षणात् प्रयुज्यते जीवात्मानुभवे तु कर्मणामवशिष्टत्वात् परमात्मानुभववैधुर्याद् एव प्रयुज्यते इति। द्विविधाः केवलात्मानुभवपरायणाः। एके तावदात्मानुभव-हेतुभूतोपाय-विशेषेण तावन्तम् एव कालं विषयानुभवं हित्वा स्वात्मानम् एवानुभूय पुनर् अपि कर्म-शेषेण वैषयिक-भोगम् अनुभवन्ति। अतः एव
+इति अमानव-करस्पर्शार्द्वगलित-समस्तवासनस्य नित्यसूरिपरिषदनुभाव्यं भगवन्तम् एव प्रापितस्य कस्यापि चेतनस्य बाह्यकुटरावस्थापित-बन्धुवद् दुःखप्रायम् एव स्वात्ममात्रानुभव-सौख्यम् अभिलष्येत।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अतः परमात्मानुभवे कैवल्य-शब्दः सर्वकर्मविनिर्मोक्षणात् प्रयुज्यते जीवात्मानुभवे तु कर्मणामवशिष्टत्वात् परमात्मानुभववैधुर्याद् एव प्रयुज्यते इति।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+अतः परमात्मानुभवे कैवल्य-शब्दः सर्वकर्मविनिर्मोक्षणात् प्रयुज्यते जीवात्मानुभवे तु कर्मणामवशिष्टत्वात् परमात्मानुभववैधुर्याद् एव प्रयुज्यते इति।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+द्विविधाः केवलात्मानुभवपरायणाः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+द्विविधाः केवलात्मानुभवपरायणाः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+एके तावदात्मानुभव-हेतुभूतोपाय-विशेषेण तावन्तम् एव कालं विषयानुभवं हित्वा स्वात्मानम् एवानुभूय पुनर् अपि कर्म-शेषेण वैषयिक-भोगम् अनुभवन्ति। अतः एव
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+एके तावदात्मानुभव-हेतुभूतोपाय-विशेषेण तावन्तम् एव कालं विषयानुभवं हित्वा स्वात्मानम् एवानुभूय पुनर् अपि कर्म-शेषेण वैषयिक-भोगम् अनुभवन्ति। अतः एव
 </details>
 
 </details>
@@ -12346,14 +15101,72 @@ Having crossed by the mantra the thought ‘I’ and
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-इति वचनात् अन्ये तु प्रणवस्यैव स्वरूपपरत्वं उत्तर-पद-द्वयस्य फल-प्रार्थनापरत्वम् इति वर्णयन्ति। तत्रायम् अर्थः सर्वरक्षकाय सर्वशेषिणे श्रियः पतये सकलकारणभूतायैव अहं शेषभूतः - इति स्वरूप-प्रतिपादनं न मम किञ्चिद् इत्यादि अनिष्ट-निवृत्ति-प्रार्थनोच्यते। नारायणायैव कैङ्कर्यं भवेद् इति इष्ट-प्राप्ति-प्राथनोच्यत इति। अपरे तु स्वरूपोपाय-पुरुषार्थः क्रमेण प्रतिपाद्यन्त इति। तत्रार्थः श्रियः पतये अकारवाच्यायैवाहं अनन्यार्हशेषभूतस् तच्-चरणारविन्दयोर् एवात्मात्मीय-भरं न्यस्यामि नारायणायैव सर्वदेश-सर्वकाल-सर्वावस्थोचित-सर्वविधकैङ्कर्याणि स्फुरन्ति। तद् उक्तं अधिकार-सङ्ग्रहे
+इति वचनात् अन्ये तु प्रणवस्यैव स्वरूपपरत्वं उत्तर-पद-द्वयस्य फल-प्रार्थनापरत्वम् इति वर्णयन्ति।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-इति वचनात् अन्ये तु प्रणवस्यैव स्वरूपपरत्वं उत्तर-पद-द्वयस्य फल-प्रार्थनापरत्वम् इति वर्णयन्ति। तत्रायम् अर्थः सर्वरक्षकाय सर्वशेषिणे श्रियः पतये सकलकारणभूतायैव अहं शेषभूतः - इति स्वरूप-प्रतिपादनं न मम किञ्चिद् इत्यादि अनिष्ट-निवृत्ति-प्रार्थनोच्यते। नारायणायैव कैङ्कर्यं भवेद् इति इष्ट-प्राप्ति-प्राथनोच्यत इति। अपरे तु स्वरूपोपाय-पुरुषार्थः क्रमेण प्रतिपाद्यन्त इति। तत्रार्थः श्रियः पतये अकारवाच्यायैवाहं अनन्यार्हशेषभूतस् तच्-चरणारविन्दयोर् एवात्मात्मीय-भरं न्यस्यामि नारायणायैव सर्वदेश-सर्वकाल-सर्वावस्थोचित-सर्वविधकैङ्कर्याणि स्फुरन्ति। तद् उक्तं अधिकार-सङ्ग्रहे
+इति वचनात् अन्ये तु प्रणवस्यैव स्वरूपपरत्वं उत्तर-पद-द्वयस्य फल-प्रार्थनापरत्वम् इति वर्णयन्ति।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तत्रायम् अर्थः सर्वरक्षकाय सर्वशेषिणे श्रियः पतये सकलकारणभूतायैव अहं शेषभूतः - इति स्वरूप-प्रतिपादनं न मम किञ्चिद् इत्यादि अनिष्ट-निवृत्ति-प्रार्थनोच्यते।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+तत्रायम् अर्थः सर्वरक्षकाय सर्वशेषिणे श्रियः पतये सकलकारणभूतायैव अहं शेषभूतः - इति स्वरूप-प्रतिपादनं न मम किञ्चिद् इत्यादि अनिष्ट-निवृत्ति-प्रार्थनोच्यते।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नारायणायैव कैङ्कर्यं भवेद् इति इष्ट-प्राप्ति-प्राथनोच्यत इति।  
+अपरे तु स्वरूपोपाय-पुरुषार्थः क्रमेण प्रतिपाद्यन्त इति।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+नारायणायैव कैङ्कर्यं भवेद् इति इष्ट-प्राप्ति-प्राथनोच्यत इति।  
+अपरे तु स्वरूपोपाय-पुरुषार्थः क्रमेण प्रतिपाद्यन्त इति।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तत्रार्थः श्रियः पतये अकारवाच्यायैवाहं अनन्यार्हशेषभूतस् तच्-चरणारविन्दयोर् एवात्मात्मीय-भरं न्यस्यामि नारायणायैव सर्वदेश-सर्वकाल-सर्वावस्थोचित-सर्वविधकैङ्कर्याणि स्फुरन्ति।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+तत्रार्थः श्रियः पतये अकारवाच्यायैवाहं अनन्यार्हशेषभूतस् तच्-चरणारविन्दयोर् एवात्मात्मीय-भरं न्यस्यामि नारायणायैव सर्वदेश-सर्वकाल-सर्वावस्थोचित-सर्वविधकैङ्कर्याणि स्फुरन्ति।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तद् उक्तं अधिकार-सङ्ग्रहे
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+तद् उक्तं अधिकार-सङ्ग्रहे
 </details>
 
 </details>
