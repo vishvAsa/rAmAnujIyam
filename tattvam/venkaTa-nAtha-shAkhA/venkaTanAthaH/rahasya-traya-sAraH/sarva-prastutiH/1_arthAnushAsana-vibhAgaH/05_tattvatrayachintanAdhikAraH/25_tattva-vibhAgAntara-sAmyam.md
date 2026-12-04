@@ -1,7 +1,8 @@
 +++
 title = "२५ तत्त्व-विभागान्तर-साम्यम्"
-
 +++
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>English</summary>
 
@@ -12,11 +13,14 @@ OTHER CLASSIFICATIONS OF THE TATVAS OR ‘REALS':
 
 OTHER CLASSIFICATIONS OF THE TATVAS OR ‘REALS':
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इप्पडि मूऩ्ऱु तत्त्वङ्गळाग वगुत्तु चिन्तित्ताप्पोले  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -107,12 +111,15 @@ Here we have classified the Tattvas into three.
 
 ऎऩ्ऱु कूऱप्पडुगिऩ्ऱऩ (एऴु = ईश्वरऩ्, अविद्यै, कर्मम्, कालम्, कडमै, इयऱ्ऱवेण्डिय मुऱै, सममाग इरुत्तल्). अन्दन्द सिन्दऩैगळिल्, अवरवर्गळुक्कु एऱ्ऱ नऩ्मैगळुम्, पलऩ्गळुम् उळ्ळऩ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सर्व-विशिष्ट-वेषत्ताले  
 ईश्वरऩ् एक-तत्त्वम् आग अनुसन्धिप्पार्क्कुम्  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -151,12 +158,15 @@ because all other reals are His attributes.
 
 (सा।सं।) असाधारण स्वरूप व्यापारादिकं।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ईशेशितव्यङ्गळ् आत्मानात्माक्कळ् उपायोपेयङ्गळ् ऎऩ्ऱाप्पोलेय्  
 इरण्ड्-अर्थम् ज्ञातव्यम् आग वगुप्पार्क्कुम्,  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -226,12 +236,15 @@ the means and the end (upāya and upeya ).
 उपायत्वेनोपेयत्वेन निरूपणस्य दुष्करोपायत्याग पूर्वकं लघूपाय स्वीकार:
 फलं।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 रक्ष्यऩ् रक्षकऩ् हेयम् उपादेयम् ऎऩ्ऱ् इप्-पुडैगळिले+++(=स्थानेषु)+++  
 अर्थ-चतुष्टययम् ज्ञातव्यम् आग संग्रहिप्पार्क्कुम्,  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -262,11 +275,14 @@ that which should be rejected and that which should be accepted.
 रक्ष्यरक्षक हेयोपादेयत्वेन चतुर्धा निरूपणस्य निषिद्धनिवृत्ति विशिष्ट विहितानुष्ठान पूर्वकं नैर्भर्यं
 फलं।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 मुऩ्बु सॊऩ्ऩप्-पडिये अर्थपञ्चकम् षडर्थङ्गळॆऩ्ऱु विवेकिप्पार्क्कुम्,  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -301,12 +317,15 @@ and others into six.
 [[P610]]
 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 रहस्य-शास्त्रङ्गळिऱ्-‌पडिये  
 सप्त-पदार्थ-चिन्तादिगळ् पण्णुवार्क्कुम्  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -410,11 +429,14 @@ In the Rahasyaśāstras, what should be known is stated to be seven.
 सप्त पदार्थेति,  
 (सा।सं।) त्रिगुण, काल, शुद्ध, सत्व, जीवेश्वर बुध्यद्रव्य रूपेणेत्यर्थः।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अव्व्-ओ ज्ञानानुष्ठाऩ-प्रतिष्ठा-रूपङ्गळ् आऩ प्रयोजऩ-विशेषङ्गळ् कण्डु कॊळ्वदु.  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -478,6 +500,7 @@ accruing to the strengthening of their knowledge and their daily observances.
 उक्ताधिकारार्थं स्त्रीशूद्रादीना मनुसन्धानाय द्रामिङगाथया सङ्ग्रहेण दर्शयन् स्वस्यतत्वत्रय विभाजकत्व
 तत्प्रयोजन बोधकत्व सामर्थ्यं स्वाचार्यकृपालब्धमित्याह
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -486,6 +509,8 @@ accruing to the strengthening of their knowledge and their daily observances.
 उपदेशाद्+हरिं बुद्ध्वा  
 विरमेत् सर्व-+++(ज्ञान-प्रप्त्य्-अर्थ-)+++कर्मसु ॥” 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -572,11 +597,14 @@ This does not mean that one should make no attempt to learn the śāstras.
 
 मेले उळ्ळ च्लोकत्तिऩ् पॊरुळ् – शास्त्रञाऩम् ऎऩ्बदु मिगुन्द कडिऩत्ताल् मट्टुमे किट्टुगिऱदु; अप्पडिक् किट्टिय ञाऩत्ताल् पुत्ति कलङ्गक्कूडुम्; आगवे आचार्यऩ् मूलमाग ऎम्बॆरुमाऩैप् पऱ्ऱि अऱिन्दु कॊण्डु, अदऩ् पिऩ्ऩर् शास्त्रञाऩम् पॆऱुवदऱ्काऩ सॆयल्गळै निऱुत्ति विडवेण्डुम् – ऎऩ्बदागुम्। इदऩ् पॊरुळाऩदु, शास्त्रङ्गळै अऱिवदऱ्काऩ मुयऱ्सियिल् ईडुबडक्कूडादु ऎऩ्बदल्ल। इदऩ् मूलम् कूऱप्पडुवदु - शास्त्रत्तिऩ् ऎन्दप् पगुदिगळ् अवसियमो अवऱ्ऱै मिगवुम् वेगमाग अऱिन्दु कॊण्डु, अवै मूलमाग मोक्षत्तिऱ्काऩ उपायङ्गळै नाडवेण्डुम्; अदऩै विडुत्तु अवऱ्ऱै मेलुम् आराय्न्दु, अवै कूऱुम् उपायङ्गळै सॆयलाऱ्ऱुवदिल् तामदम् सॆय्यक्कूडादु – ऎऩ्बदागुम्। तऩक्कुत् तेवैयाऩ उणवु उळ्ळ ऒरुवऩ्, विवसायम् सॆय्वदैप् पऱ्ऱि ऎण्णमाट्टाऩ्। इदु पोऩ्ऱे तामदम् सॆय्यामल् मोक्ष उपायङ्गळिल् ईडुबडवेण्डुम्।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ऎऩ्गिऱदु उपयुक्ततमम् आऩ सारांशत्तैक् कडुग+++(=त्वरया)+++ श्रवणम् बण्णि, 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -623,11 +651,14 @@ It only means that one should learn what is most important as quickly as possibl
 
 तेऱ इयम्बिऩर् चित्तुम् अचित्तुम् इऱैयुम् ऎऩ वेऱुबडुम् वियऩ् तत्त्वम् मूऩ्ऱुम्, विऩै उडम्बिल् कूऱुबडुम् कॊडुमोगमुम् ताऩ् इऱैयाम् कुऱिप्पुम् माऱनिऩैन्दु अरुळाल् मऱै नूल् तन्द वादियरे।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कृषि पण्णादेय् उण्ण-विरग्+++(=उपाय)+++-उडैयवऩ् कृषि चिन्तैयै विडुमाप् पोले+++(5)+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -683,12 +714,15 @@ we should, as soon as possible, adopt the means prescribed for mokṣa,)
 
 (सा।सं।) विरगु, उपाय:.
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 विरिवुगऱ्कैक्क्+++(=विस्तारेभ्य)+++ ईडाऩ शास्त्राभ्यासादि-कर्मङ्गळिल् उपरतऩ् आय्क्  
 कडुग मोक्षोपायत्तिले मूळ+++(=प्रवेशः)+++ प्राप्तम् ऎऩ्ऱ बडि.  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -780,6 +814,7 @@ which might cause delay in the adoption of the means.
 
 आवाब उत्वाबदस्स्यु: गति गति कविदी सित्रवत्तत्तदर्देषु आऩन्द्यादस्तिनास्त्योरनवदिगुहना युक्तिगान्दा: कृतान्दा: तत्त्वालोकस्तु लोप्तुम् प्रबवदि सहसा निस्समस्तान् समस्तान् पुंस्त्वे तत्वेन त्रुष्टे पुऩरबि न कलु प्राणिदा स्ताणुदादि:
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः (सं॰प॰)</summary>
 
@@ -788,6 +823,8 @@ which might cause delay in the adoption of the means.
 करण-त्रय-सारूप्यम्  
 इति सौख्य-रसायनम् ॥  १४-आ॥+++(5)+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>विश्वास-टिप्पनी</summary>
 
@@ -907,6 +944,7 @@ these constitute the elixir of happiness.
 उपयुक्तेष्विति।  
 (सा।सं।) इत्थं तत्वत्रय विवेकोगुरु वरकरुणयैव प्रापणीय इति सूचयन्नधिकारार्थ मपिगाथया ॥।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः (त॰प॰)</summary>
 
@@ -915,6 +953,8 @@ these constitute the elixir of happiness.
 कूऱु+++(=भाग)+++-पडुङ् कॊडु+++(=क्रूर)+++-मोहमुऩ्, ताऩ् इऱैय् आङ् कुऱिप्पुम्+++(=सङ्केतम्)+++  
 **माऱ+++(=अपसारणीयम्)+++ निऩैन्द्** अरुळाऩ्+++(ल्)+++ मऱै+++(=वेद)+++-नूल्+++(→शास्त्र)+++-तन्दव् आदियरे. (12)
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -1191,6 +1231,7 @@ the notion that we are independent (of the Lord).
 इत्यत्राह।  
 आवापेति।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः (सं॰प॰)</summary>
 
@@ -1199,6 +1240,8 @@ the notion that we are independent (of the Lord).
 तत्त्वालोकस् तु **लोप्तुं प्रभवति** सहसा निस्समस्तान् समस्तान्  
 पुंस्त्वे तत्त्वेन **दृष्टे**, पुनर् अपि **न** खलु **प्राणिता** +++(आत्मनि/ ईश्वरे)+++ स्थाणुता-धीः ॥ १५ ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>English</summary>
 
@@ -1525,6 +1568,7 @@ the delusion that Rudra (Sthāṇu) or any other is the Supreme Deity is at once
 (सा।सं।) तत्वेन पुरुषत्व कोटि दर्शनेसति स्थाणुतादि कोटिर्नप्राणिताखलु,  
 (सा।सं।) धर्मिणिनस्फुरतिखल्वित्यर्थः ॥१५॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1534,6 +1578,8 @@ the delusion that Rudra (Sthāṇu) or any other is the Supreme Deity is at once
 तत्वत्रयचिन्तनाधिकारः पञ्चमः ॥  
 श्रीमते निगमान्तमहादेशिकाय नमः ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -1625,4 +1671,5 @@ the delusion that Rudra (Sthāṇu) or any other is the Supreme Deity is at once
 <details><summary>श्रीधरः (त)</summary>
 
 पलविदमाऩ तत्वङ्गळ् उळ्ळऩ। इवऱ्ऱिल् ऒऩ्ऱिल् इल्लाददु मऱ्ऱॊऩ्ऱिल् उळ्ळदु, मऱ्ऱॊऩ्ऱिल् उळ्ळदु वेऱॊऩ्ऱिल् नीक्कप्पडुवदुमाग पल उळ्ळऩ। इवै ऒव्वॊऩ्ऱुम् तत्तमदु वादङ्गळाल् काण्बदऱ्कु अऴगागवे उळ्ळऩ। इवऱ्ऱिल् ”उळ्ळदु”, “इल्लै” ऎऩ्ऱ तवऱाऩ वादङ्गळ् ऎण्णऱ्ऱु उळ्ळऩ। कविञर्गळिऩ् ऎल्लैयिल्लाद सिन्दऩै पोऩ्ऱु, इदु पोऩ्ऱ तत्वङ्गळ् ऎण्णऱ्ऱु उळ्ळऩ। ऎत्तऩै इरुन्दालुम् उण्मैयैप् पऱ्ऱिय अऱिवाऩदु, इवै अऩैत्तैयुम्, इरुन्द इडम् तॆरियामल् पोक्कुम् वलिमै पॆऱ्ऱदागुम्। तऩक्कु मुऩ्बाग उळ्ळ पॊरुळै मऩिदऩ् ऎऩ्ऱु अऱिन्द पिऩ्ऩर्, अन्दप् पॊरुळ् मिरुगमा, कट्टैया, पुरुषऩा ऎऩ्ऱ सन्देगम् नीङ्गिविडुम्। इदु पोऩ्ऱे, श्रीमन् नारायणऩे परदॆय्वम् ऎऩ्ऱु अऱिन्द पिऩ्ऩर्, अप्पडिप्पट्ट परदॆय्वम् ऎऩ्बदु रुत्रऩा, प्रम्मऩा ऎऩ्ऱ सन्देगम् अडियुडऩ् नीङ्गिविडुगिऱदु। तत्त्व त्रय सिन्दन अदिगारम् सम्पूर्णम्
+</details>
 </details>

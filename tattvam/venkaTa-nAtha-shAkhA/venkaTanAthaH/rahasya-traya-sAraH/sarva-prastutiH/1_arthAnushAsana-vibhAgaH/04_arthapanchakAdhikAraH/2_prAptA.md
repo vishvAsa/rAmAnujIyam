@@ -2,6 +2,8 @@
 title = "२ प्राप्ता"
 +++
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 THE NATURE OF THE INDIVIDUAL SELF:
@@ -10,6 +12,7 @@ THE NATURE OF THE INDIVIDUAL SELF:
 <details><summary>Español</summary>
 
 La naturaleza del yo individual
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -20,6 +23,8 @@ La naturaleza del yo individual
 उपायाधिकारिय् आऩ तऩक्क्  
 इप्-पोदु **अ-साधारणम्** आऩ रूपमुम् **अऱिय-वेणुम्**. 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
 
@@ -116,6 +121,7 @@ Como buscador de los medios de Mukti, de otros Baddhas.
 प्रस्तौति इप्पडीर् प्रापिक्कुम् प्राप्तुः ।  
 प्रत्यगात्माविऩुडैय जीवात्मन: - उपोद्घात
 </details>
+</details>
 
 ## नित्य-मुक्त-बद्ध-भेदाः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -124,6 +130,8 @@ Como buscador de los medios de Mukti, de otros Baddhas.
 अनादि-कर्म-प्रवाहत्ताले अनुवृत्त-संसारर् आय्  
 ब्रह्मादि-स्तंब-पर्यन्त-विभाग-भागिगळ् आऩ क्षेत्र-ज्ञर्+++(=जीवाः)+++.  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
 
@@ -224,6 +232,7 @@ y se llaman kṣetrajnāh.
 
 अडिमैगळागवुम्, अवऩदु सङ्कल्पत्तिऱ्कु अडिबणिन्दबडियुम् उळ्ळऩर्। इवर्गळिल् मुमुक्षुवुक्कु उळ्ळ विशेषम् ऎऩ्ऩवॆऩ्ऱु अऱिन्दु कॊळ्ळवेण्डुम्। इदऩै उबोत्काद अदिगारत्तिल् नाम् कण्डोम्, इऩिवरुम् अदिगारङ्गळिलुम् मेलुम् कूऱप्पड उळ्ळदु।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -233,6 +242,8 @@ y se llaman kṣetrajnāh.
 सङ्कोच-रहित-भगवद्-अनुभवत्ताले निरतिशयानन्दर् आय्  
 इरुक्कुम् अवर्गळ्.  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
 
@@ -319,6 +330,7 @@ como resultado del disfrute sin restricciones de Bhagavān.
 गरुडादि कळॆऩ्ऩिल् प्रत्यगात्माक्कळॆल्लारुम् एक जातीय रायिरुक्क सिलर् मात्रं नित्यमाग कैङ्कर्यं
 पण्णुगैक्कु निबन्धनमुण्डो?
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -331,6 +343,8 @@ como resultado del disfrute sin restricciones de Bhagavān.
 अ-स्पृष्ट-संसारर् आय्क्-कॊण्डु  
 नित्य-कैङ्कर्यम् पण्णुगिऱ अनन्त-गरुड-विष्वक्सेनादिगळ्.  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
 
@@ -466,6 +480,7 @@ p.ej. Ananta (es decir) Adiśeṣa, Garuḍa y Viṣvaksena.
 इवर्गळ् बद्धादि सजातीयराऩालुमिवर्गळुक्कु अनादियाग ज्ञानसङ्कोचराहित्यं ईश्वरऩुक्कुप्पोले धर्मिग्राहकमानसिद्धमागैयाले अस्पृष्टसंसारत्वं कूडुमॆऩ्ऱु ईश्वर दृष्टान्तोक्तिक्कुक्करुत्तु.  
 सवयस इति ।
 </details>
+</details>
 
 ## साधारण-धर्माः
 
@@ -476,6 +491,8 @@ p.ej. Ananta (es decir) Adiśeṣa, Garuḍa y Viṣvaksena.
 अणुत्व-ज्ञानानन्द-अमलत्वादिगळुम्,  
 भगवच्-छेषत्व-पारतन्त्र्यादिगळुम्. 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
 
@@ -551,6 +568,7 @@ y están completamente sujetos a su voluntad.
 मुमुक्षुवाऩदऩक्कु असाधारणमा इति - त्याज्योपादेयविवेकसामर्थ्य तन्मूलभूत जायमानकालीन
 भगवत्कटाक्ष विषयत्वमुमुक्षुत्वाशक्तत्वादयो मुमुक्षोरसाधारणाः - तेषु च विवे
 </details>
+</details>
 
 ## मुमुक्षु-विशेषाः
 
@@ -561,6 +579,8 @@ y están completamente sujetos a su voluntad.
 उपोद्घातत्तिले +++(भ्रष्ट-राजकुमारकथायाम् स्वजन-प्राप्त्य्-उत्कण्ठया)+++ सॊऩ्ऩोम्;  
 मेलुङ् गण्डु कॊळ्वदु.  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
 
@@ -648,6 +668,7 @@ y se describirá más adelante también.
 
 (सा।सं।) उपोद्घातत्तिलेसॊऩ्ऩो ]त्युक्तिर्देहाद्विलक्षणत्व भगवन्निग्रहायत्तकलुषमतित्वतदनु
 </details>
+</details>
 
 ## अनुसन्धान-स्थानम्
 
@@ -661,6 +682,8 @@ y se describirá más adelante también.
 ‘त्वा’ ऎऩ्गिऱ पदत्तिलुम्  
 ‘मा शुचः’ ऎऩ्गिऱ वाक्यत्तिलुम् अनुसन्धेयम्.
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
 
@@ -763,4 +786,5 @@ y en la oración "desesperación no" en el Caramaśloka.
 
 **रहस्यत्रयत्तिल् जीवऩिऩ् स्वरूपम् पऱ्ऱिक् कूऱप्पडुवदु**  
 जीवऩिऩ् स्वरूपम् कुऱित्तु अष्टाक्षरत्तिल् “ओम्” ऎऩ्बदिल् उळ्ळ “म” ऎऩ्ऱ ऎऴुत्तु मूलमुम्, “नम” ऎऩ्ऱ पदम् मूलमुम्, नारायणा ऎऩ्बदिल् उळ्ळ “नार” ऎऩ्ऱ पदम् मूलमुम् अऱिविक्कप्पट्टदु, त्वयत्तिल्, “प्रबत्ये” ऎऩ्ऱ पदम् मूलम् उणर्त्तप्पट्टदु, सरमच्लोकत्तिल्, “व्रज” ऎऩ्बदऩ् मूलमुम्, “त्वा” ऎऩ्बदऩ् मूलमुम्, “मा सुस:” ऎऩ्ऱ वरि मूलमुम् अऱिवुऱुत्तप्पट्टदु।
+</details>
 </details>

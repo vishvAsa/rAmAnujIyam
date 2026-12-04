@@ -2,6 +2,8 @@
 title = "१२ व्यापक-मन्त्रान्तरम्"
 +++
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 OTHER VYĀPAKA MANTRAS
@@ -11,6 +13,7 @@ OTHER VYĀPAKA MANTRAS
 
 OTROS MANTRAS VYĀPAKA
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -18,6 +21,8 @@ OTROS MANTRAS VYĀPAKA
 विष्णु-वासुदेव-शब्द-विशिष्टङ्गळ् आऩ  
 व्यापक-मन्त्रान्तरङ्गळुक्कुम् पॊरुळ्। 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -104,6 +109,7 @@ que **han sido declarados** como existentes en Tirumantra.
 
 तादुक्कळिलिरुन्दु उण्डाऩ “वासुदेव” ऎऩ्ऩुम् पदत्तिऩ् पॊरुळुम् – अवऩ् अऩैत्तैयुम् ताङ्गि निऱ्पवऩ्, अऩैत्तुडऩुम् तॊडर्बु कॊण्डिरुन्दालुम् अवऱ्ऱिऩ् दोषङ्गळाल् तीण्डप्पडादवऩ्, अऩैत्तैयुम् ऒरु लीलैयागवे सॆय्बवऩ्, अऩैत्तैयुम् वॆल्लक्कूडियवऩ् – पोऩ्ऱवऱ्ऱै उणर्त्ति, इवै “नारायण” ऎऩ्ऩुम् पदत्तिऩ् ऒरु सिल पगुदिगळिल् काणप्पडुवदागवुम् उळ्ळऩ।
 </details>
+</details>
 
 ## विष्णुः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -116,6 +122,8 @@ que **han sido declarados** como existentes en Tirumantra.
 
 ऎऩ्ऱु अहिर्बुध्न्यादिगळ् निर्वचनम् पण्णिऩ बडिये
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -169,11 +177,14 @@ y **decisivo** de que Él **sea** la Deidad Suprema".
 
 (सा।संः) व्याप्तीति ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ‘‘विषॢ व्याप्तौ’’, ‘‘वश कान्तौ’’, ‘‘विश प्रवेशने’’, ‘‘इषु इच्छायाम्’’ ऎऩ्गिऱ धातुक्कळिले निष्पन्नम् आऩ विष्णु-शब्दत्तिल् उळ्ळ पॊरुळ्गळुम्,
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -211,6 +222,7 @@ Los significados de la palabra "Viṣṇu" como **derivados** de la raíz Vish q
 परत्वद्योतका अधिका गुणा विष्णुशब्दोक्तस्येत्यर्थः - सर्वत्रासाविति
 श्लोकार्थः ।
 </details>
+</details>
 
 ## वासुदेवः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -219,6 +231,8 @@ Los significados de la palabra "Viṣṇu" como **derivados** de la raíz Vish q
 ‘‘दीव्यति’’ ऎऩ्ऱुन् तोऱ्ऱिऩ  
 सर्व-व्यापकत्वं, सर्वाधारत्वं, तद्-गत-दोष-रहितत्वं, क्रीडा-विजिगीषादिमत्त्वम् 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -275,6 +289,7 @@ y Su **voluntad de conquistar** -
 (सा.विः) दीव्यति ऎऩ्ऱुम् इति ।  
 वासुदेवशब्दगतदेवशब्दार्थः - प्रथमम् इत्तिरु मन्त्रमाथर्वणकठाद्युपनिषत्तुक्कळिलुम् इत्यारभ्य प्रवृत्त्यपेक्षित प्ररोचनार्थं प्रामाण्यं प्रभावश्च प्रतिपादितम् - इदानीं विश्वासदृढीकरणाय फलप्रशंसामाह - ऋचोयजूंषि सामानीत्यादिना - नन्वेतन्मन्त्रजपस्य सर्ववेदपारायण -
 </details>
+</details>
 
 ## नारायणे ऽन्तर्भावः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -282,6 +297,8 @@ y Su **voluntad de conquistar** -
 ऎऩ्गिऱव् आकारङ्गळुम् ऎल्लाम्  
 नारायण-शब्दार्थत्तिले एक-देशम्।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -332,4 +349,5 @@ todos estos significados **están contenidos** en partes de la palabra "Nārāya
 गर्भत्वाच्चायमेव मुमुक्षूपादेयतम इत्याह - ऋचो यजूंषीत्यादिना - अत्यायाससाध्यस्याप्यनायासेन
 साधकत्वादमुमुक्षुणामप्युपादेय इत्याह ऋच इत्यादिना - अधीते इति असकृदिति पदच्छेदः -
 उत्तरत्र सकृदित्युक्तेः - नन्वनवरतमष्टाक्षरं -
+</details>
 </details>

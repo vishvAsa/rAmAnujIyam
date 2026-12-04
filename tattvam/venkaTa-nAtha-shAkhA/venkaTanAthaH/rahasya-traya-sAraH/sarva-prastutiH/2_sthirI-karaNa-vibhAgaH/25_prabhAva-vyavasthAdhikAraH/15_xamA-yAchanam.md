@@ -1,6 +1,5 @@
 +++
 title = "१५ क्षमा-याचनम्"
-
 +++
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -10,6 +9,8 @@ title = "१५ क्षमा-याचनम्"
 
 ऎऩ्ऱ् अदुक्कुम् तात्पर्यत्तैप् पार्त्ताल् 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -101,11 +102,14 @@ Si **consideramos** la **importación** del verso
 [[P2723]]
 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 "क्षमिक्क वेणुम्" ऎऩ्ऱ् अपेक्षित्त पडिय् आगैयाले, 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -154,6 +158,7 @@ También **significa** la oración de que los delitos **se perdonen**.
 गुणवागि भाविसु; ऎम्ब वाक्यदिन्द क्षमिसु ऎम्बुदु व्यक्तवु, तानु **शॆय्दकुऱ्ऱम्** ऎन्दु अपराध माडिदनॆन्दु यावाग हेळिदरो, आग अदक्कनुगुणवाद भगवन्-निग्रहवुण्टॆम्बुदु व्यक्तवु, हागॆ निग्रहिसदॆ **नऱ्ऱमागकॊळ्ळु** ऎन्दरॆ अपराधगळन्नु क्षमिसु ऎन्दु प्रार्थनॆये विना अन्यथा अल्लवु. आदुदरिन्द क्षमिसबेकॆन्दु अपेक्षिसिदुदरिन्द,
 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -168,6 +173,8 @@ También **significa** la oración de que los delitos **se perdonen**.
 ऎऩ्गिऱ बडिये  
 क्षमै कॊळ्ळप् प्राप्तम्। 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -241,6 +248,9 @@ La única **expiación** que **se requiere es decir** **"Perdonarme"**.
 [[P2724]]
 
 </details>
+</details>
+
+<details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>विजय-राघवः (क) - अवतारिका</summary>
 
@@ -248,6 +258,7 @@ La única **expiación** que **se requiere es decir** **"Perdonarme"**.
 
 हीगॆ क्षमस्व ऎम्ब प्रार्थनॆयिन्दले बुद्धि-पूर्वोत्तराघगॆळॆल्ला नाशवादरॆ, प्रायश्चित्त-शास्त्रवु प्रपन्ननिगॆ हागादरॆ बेकिल्लवो ऎम्ब आक्षेपवु उण्टागुत्तदॆ. ई सन्देहक्कॆ समाधानवु अत्यावश्यकवादुदरिन्द सिद्धान्तार्थवन्नु ऒन्दु कारिकॆय मूलक उपदेशिसुत्तारॆ. 
 
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः (सं॰प॰)</summary>
@@ -257,6 +268,8 @@ La única **expiación** que **se requiere es decir** **"Perdonarme"**.
 पुनः **प्रपद्यते** नाथम्,  
 **अ-भिन्दन्** लोक-संग्रहम् ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -361,4 +374,5 @@ o quién **está** impaciente por el retraso **realiza** Prapatti, una vez más,
 
 [[P2726]]
 
+</details>
 </details>

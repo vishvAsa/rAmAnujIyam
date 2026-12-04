@@ -1,7 +1,8 @@
 +++
 title = "११ अर्चा-कैङ्कर्यम्"
-
 +++
+
+<details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>English</summary>
 
@@ -28,6 +29,7 @@ y con la majestad suprema del Señor y la fácil accesibilidad;
 ई [[कैरवन्नु|कैङ्कर्यवन्नु]] [[अण्णावतारिय|अर्चावतारिय]] सन्निधियल्ले समर्पिसतक्कद्दु.
 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -41,6 +43,8 @@ y con la majestad suprema del Señor y la fácil accesibilidad;
 
 ऎऩ्ऱुम्, 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>विषयः</summary>
 
@@ -214,6 +218,7 @@ y con la majestad suprema del Señor y la fácil accesibilidad;
 
 • यदा स पुत्त्रम् तयिदम् तदैवोबसरेत्तिरम् – तऩक्कुप् पिरियमाऩ कुऴन्दैयैक् कॊण्डाडुवदु पोऩ्ऱु ऎम्बॆरुमाऩैक् कॊण्डाड वेण्डुम्।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -225,6 +230,8 @@ y con la majestad suprema del Señor y la fácil accesibilidad;
 
 ऎऩ्ऱुञ्
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -241,6 +248,7 @@ y con la majestad suprema del Señor y la fácil accesibilidad;
 
 अर्चा, मूर्तिः, योग्यता
 </details>
+</details>
 
 <details open><summary>विश्वास-टिप्पनी</summary>
 
@@ -249,6 +257,8 @@ y con la majestad suprema del Señor y la fácil accesibilidad;
 
 इति लक्ष्मीनरसिंहार्यः। 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>English</summary>
 
@@ -306,6 +316,7 @@ y con la majestad suprema del Señor y la fácil accesibilidad;
 सर्वेषामाराधनायोपकरोतीति भाव: परमैकान्ति याऩ तऩ्ऩै, परमैकान्तिनं पुरुषम् - उगन्दु
 वन्दु, अभिलष्यागत्य ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -313,6 +324,8 @@ y con la majestad suprema del Señor y la fácil accesibilidad;
 ओर् +++(देवता-मनुष्यादि-)+++ अधिकारि-विशेषत्तुक्क् आग +++(अर्चा-विग्रह-विशेषेण)+++ **सान्निध्यादिगळैप् पण्णि**,  
 परमैकान्तिय् आऩ तऩ्ऩैय् उगन्दु वन्द **अर्चावतारम् पण्णिय् इरुक्किऱ** ऎम्बॆरुमाऩ् पक्कलिले 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -376,6 +389,7 @@ por el bien de algunos devotos con devoción exclusiva hacia él;
 [[P1292]]
 गळन्नू कूड देवतान्तरवन्नु आश्रयिसदॆ भगवन्तन मूलकवे अपेक्षिसुववन्नु. **[[उगन्नु नन्नु|उगन्दु वन्दु]]** - सन्तोषदिन्द बन्दु, **[[आरा तारं पण्णिरुक्किर ऎम्मॆरुर्मा दक्कलिलॆ|अर्चावतारम् पण्णियिरुक्किऱ ऎम्बॆरुमाऩ् पक्कलिले]]** - [[अरावतारवन्नु|अर्चावतारवन्नु]] माडिरुव [[सश्वेश्वरनल्लि|सर्वेश्वरनल्लि]], कल्याणगुणपूर्णतॆय, पावनत्ववू, विरोधिनिवर्तकत्ववू, आश्रितपारतन्त्र्यवू, भक्तभोग्यत्ववू उण्टॆन्दु मुन्दॆ हेळुत्तारॆ.
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -387,6 +401,8 @@ por el bien de algunos devotos con devoción exclusiva hacia él;
 
 ऎऩ्गिऱ पूर्तियैयुम्,  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -477,6 +493,7 @@ Esto **muestra** la plenitud de la perfección,
 
 1) विश्वक्केन संहितॆ-सर्वातिशायि पाड्गुण्यं संस्कृतं मन्त्र बिम्बयोः ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -488,6 +505,8 @@ Esto **muestra** la plenitud de la perfección,
 
 ऎऩ्गिऱ पावनतमत्वत्तैयुम्,  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -572,6 +591,7 @@ Esto **muestra** cuán sumamente **purificador** es el arcā.
 “यावनु [[रूप्‌दारगळिन्द|रूपौदार्यादिगळिन्द]] दृष्टिचित्तगळन्नु अपहरिसुव श्रीरामनन्नु दृष्टिसि नोडुवदिल्लवो, आदुदरिन्दले अन्तह आभिमुख्यवु अवनल्लिल्लदुदरिन्द श्रीरामनु अवनन्नु तन्न दिव्यकटाक्षदिन्द [[नोड वदिल्लवो|नोडुवदिल्लवो]], अन्तह मनुष्यनु लोकद जनरुगळिन्द निन्दितनागि वसिसुवनल्लदॆ, तानु ऎन्तह निर्भाग्यनॆन्दु तन्न मनसूह कूड तन्नन्नु निन्दिसुत्तदॆ” ऎम्ब महर्षिय वाक्कू इल्लि अनुसन्धेयवु.
 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -584,6 +604,8 @@ Esto **muestra** cuán sumamente **purificador** es el arcā.
 
 (पौष्करसंहिता।)  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>विषयः</summary>
 
@@ -719,12 +741,15 @@ Y de nuevo **se dice** -
 
 4) येयथामां प्रपद्यन्ते तांस्तथैव भजाम्यहम् ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ऎऩ्गिऱ बडिये प्रत्यक्षादि-प्रमाण-त्रयत्तिलुम्  
 हेतु-फल-भावत्ताले वरुम् मति-मयक्कुगळ्+++(=व्यामोहाः)+++ ऎल्लात्तुक्कुम् मरुन्द् आय् इरुक्किऱ बडियैयुम्, 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -797,6 +822,7 @@ que **surge** de una falsa comprensión de la causa y el efecto.
 -वन्थाद्दागिदॆ ऎन्दु हेळिरुत्तारॆ. **[[ऎङ्गिरपडिय|ऎऩ्गिऱबडिये]]** - ऎन्दु हेळिरुव हागॆ, **[[प्रमाणत्रयुलु|प्रत्यक्षादिप्रमाणत्रयत्तिलुम्]]** - प्रत्यक्षानुमानशाब्दवॆम्ब मूरु प्रमाणगळल्ल, **[[हेतुफलभावतालॆ|हेतुफलभावत्ताले]]** - [[कारण कारभाव दिन्द|कारणकार्यभावदिन्द]], **[[वरुं|वरुम्]]** - उण्टागुव, **[[मतिमयक्कळॆल्ला तुक्कु|मदिमयक्कुगळॆल्लात्तुक्कुम्]]** - बुद्धिभ्रमॆगळिगॆल्ला, **[[मरुन्दायिरुक्किर पडिय्कॆ युम्|मरुन्दायिरुक्किऱबडियैयुम्]]** - दिवौषधवागिरुव प्रकारवन्नू, **अनुसन्धित्तु** - अनुसन्धान माडि ऎन्दु मुन्दॆ [[इरु इदॆ|इरुवुदरॊन्दिगॆ अन्वयवु]]. [[सत्येश्वरन|सर्वेश्वरन]] दिव्यमङ्गळविग्रहवन्नु चॆन्नागि सेविसुवदरिन्द नम्मगळ समस्तभ्रमॆगळन्नॆल्ला होगलाडिसुव औषधवागि परिणमिसुत्तदॆन्दु हेळल्पट्टितु.
 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -806,6 +832,8 @@ que **surge** de una falsa comprensión de la causa y el efecto.
 
 ऎऩ्ऱुम्, 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -895,6 +923,7 @@ que **surge** de una falsa comprensión de la causa y el efecto.
 ई श्लोकद उत्तरार्धवु “[[ममवर्तानु वन्तॆ मनुष्याति सारसत्वशः|मम वर्त्मानुवर्तन्ते मनुष्याः पार्थ सर्वशः]]” ऎम्बदागि, **[[ऎन्नु|ऎऩ्ऱुम्]]** - ऎम्बुदागियू,
 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -903,6 +932,8 @@ que **surge** de una falsa comprensión de la causa y el efecto.
 
 ऎऩ्गिऱ पाट्टिलुञ्जॊल्लुगिऱबडिये  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -967,11 +998,14 @@ Lo mismo **se dice** también (en el verso tamil)
 **[[ऎङ्गिरपाट्टलु|ऎऩ्गिऱ पाट्टिलुम्]]** - ऎन्नुव पाशुरदल्लू,
 [[P1298]]
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वाङ्-मनसा ऽपरिच्छेद्यम् आऩ आश्रित-पारतन्त्र्यत्तैयुम्, 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -1065,6 +1099,7 @@ de una manera que **no puede ser entendida** por la mente o **descrita** en pala
 
 3) कॊण्डल्वण्णनैवलनाय् वॆण्णॆयुण्डवायन् ऎन्नुळ्ळ कवर् नान्य ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1073,6 +1108,8 @@ de una manera que **no puede ser entendida** por la mente o **descrita** en pala
 
 ऎऩ्गिऱ आकर्षकत्वत्तैयुम् अनुसन्धित्तु, 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -1142,6 +1179,7 @@ de la cual (el Alvar) **dice**
 [५] भक्तरन्नाकर्षिसुव [[माहात्मयू|माहात्म्यवू]] इवॆ ऎन्दु भाविसतक्कद्दॆन्दु हेळल्पट्टितु.
 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1150,6 +1188,8 @@ de la cual (el Alvar) **dice**
 आचार्यं शिष्यवन्, मित्रं  
 मित्रवल् **लालयेद्** +धरिम् ॥ +++(5)+++ 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>विषयः</summary>
 
@@ -1232,6 +1272,7 @@ de la cual (el Alvar) **dice**
 आचार्यं शिष्यो यथा भक्त्योपचरेत्, मित्रं यथा स्नेहेन परिचरेत्, यथा राजानं मदहस्तिनं
 च भीत्या परिचरेत्, यथा प्रियातिथि मुदारात्परिचरेत् ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1241,6 +1282,8 @@ de la cual (el Alvar) **dice**
 मातृत्वेन च माधवः ॥  
 (शाण्डिल्य-स्मृतिः ४-३७।)  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>विषयः</summary>
 
@@ -1286,6 +1329,7 @@ de la cual (el Alvar) **dice**
 
 भाव्यः – आराधन-वेलायाम् अनुसन्धेयः । 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1295,6 +1339,8 @@ de la cual (el Alvar) **dice**
 भगवन्तं तथा **ऽर्चयेत्** ॥’’  
 (शाण्डिल्य-स्मृतिः ४-३१।)  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -1382,12 +1428,15 @@ de la cual (el Alvar) **dice**
 
 समर्पिसिय, नडॆसबेकु. श्री भरतावान्रवरु राम पादुकॆगळन्नु आराधिसि अनुष्ठिसि बन्द राज सेवक वृत्तियन्तॆ नडॆदु कॊळ्ळबेकु. आ वृत्तियन्नु न्यायार्जितवाद द्रव्यगळिन्दले नडॆसबेकु, इल्लि अव धारणॆयु विवक्षित.
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > ‘‘यथा च पुत्रं दयितं  
 > तथैवोपचरेद् +धरिम्’’()  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -1426,11 +1475,14 @@ de la cual (el Alvar) **dice**
 यथा दयितं पुत्रं प्रेम्णा परिचरेत्तथा हरि
 परिचरेदिति भावः
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ऎऩ्गिऱ बडिये अव्व् ओ सम्बन्ध-वर्ग-परत्व-सौलभ्यादिगळुक्क् अनुरूपम् आऩ वृत्तियैप् पण्णवुम्, 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -1510,6 +1562,7 @@ de acuerdo con los versos anteriores ~~ siguientes ~~.
 हिन्दॆ नानाविधवाद [[बन्धुतक्कनुगुणवागि|सम्बन्धक्कनुगुणवागि]] [[अरावतार मूर्तिगॆ|अर्चावतारमूर्तिगॆ]] [[कैङ्कय्यगळन्नॆसगतक्कद्दॆन्दु|कैङ्कर्यगळन्नॆसगतक्कद्दॆन्दु]] हेळल्पट्टितु. आदरॆ भगवदनुमतियिल्लदॆ अनभिमत [[कैङ्कय्यगळन्नु|कैङ्कर्यगळन्नु]] माडुवदु उचितवल्लवाContainers: [[राजनल्लि राज धृत्यनु|राजनल्लि राजभृत्यनु]] विज्ञापिसिकॊळ्ळुव हागॆ, [[सत्व श्वरनल्लि|सर्वेश्वरनल्लि]] विज्ञापिसिकॊण्डु, [[कैङ्कय्यगळन्नु|कैङ्कर्यगळन्नु]] माडतक्कद्दॆन्दु हेळलु हॊरटु, श्री भरताऴ्वाररु माडिद [[कैङ्करवन्नु|कैङ्कर्यवन्नु]] निदर्शनवागिट्टुकॊण्डु, आ रीतियल्लि नडिसतक्कद्दॆन्दु उपदेशिसुत्तारॆ :-
 
 </details>
+</details>
 
 ## प्रातिनिध्यम्
 
@@ -1523,6 +1576,8 @@ de acuerdo con los versos anteriores ~~ siguientes ~~.
 **चकार** पश्चाद् भरतो यथावत्’’+++(5)+++  
 (रामायणम् - अयोध्या-काण्डम् ११५-२७)
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>विषयः</summary>
 
@@ -1647,12 +1702,15 @@ de acuerdo con los versos anteriores ~~ siguientes ~~.
 **सरियाऩ वऴियिल् ईट्टिय पॊरुळ् मूलम् कैङ्कर्यम् सॆय्दल्**  
 इरामायणम् अयोत्यागाण्डम् (११५-२७) - तदा हि यत्कार्यमुबैदि किञ्जित्तुपायनम् सोबह्रुदम् महार्हम् स पादुगाप्याम् प्रदमम् निवेत्य सगार पच्चात्परदो यदावत् – इरामऩिऩ् पादुगैगळ् अयोत्तियै आण्डबोदु अऩ्ऱाडम् सॆय्यवेण्डिय सॆयल्गळैयुम्, सिऱ्ऱरसर्गळिडम् वन्द पॊरुळ्गळैयुम् पादुगैगळिडम् तॆरिवित्त पिऩ्ऩरे, परदऩ् आगवेण्डियवऱ्ऱैच् चॆय्दाऩ् – ऎऩ्बदु काण्ग। इदे पोऩ्ऱु प्रपन्नऩ् ऒरुवऩ् न्यायमाऩ वऴियिल् ईट्टिय पॊरुळ्गळ् कॊण्डु अरसऩुक्कुच् चॆय्यवेण्डिय पणिविडै पोऩ्ऱु कैङ्कर्यम् सॆय्दल् वेण्डुम्।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ऎऩ्ऱु तिरुव्-अडि-निलैगळ्+++(←पादुके)+++-विषयत्तिल्  
 श्री-भरताऴ्वाऩ् नडत्तिऩ राज-**सेवक-वृत्तियै** **न्यायार्जित**-द्रव्यङ्गळाले **नडत्तवुम्**,  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -1732,17 +1790,23 @@ En cuanto a un rey, con materiales **ganados** rectamente.
 आदरॆ लौकिकदल्लि अपराधक्षमापणॆगागियो अथवा आशोत्तरगळिन्दलो अथवा राजनिगॆ उपकारवॆम्ब भावदिन्दलो [[कैरवन्नॆ सगुवनु|कैङ्कर्यवन्नॆसगुवनो]]. ई सन्दर्भदल्लादरो हागल्लवॆन्दु सददृष्टान्तवागि उपदेशिसुत्तारॆ :-
 
 </details>
+</details>
+
+<details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>विजय-राघवः (क) - अवतारिका [यान्त्रिकम्]</summary>
 
 [[कैङ्करवु|कैङ्कर्यवु]] तनगॆ स्वरूपवॆम्ब बुद्धि इरतक्कद्दु.
 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इव्-वृत्तियै वाऴ्क्कैप्-पट्ट वधूविऩ् माङ्गळ्य-सूत्रादि-रक्षण-मात्रम् आग निऩैत्त् इरुक्कवुम्, +++(5)+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -1864,4 +1928,5 @@ como esposa casada, **miraría** la cuidadosa custodia de su sagrado hilo de bod
 
 **कैङ्कर्यत्तैत् तऩदु कडमै ऎऩक् कॊळ्ळवेण्डुम्**  
 इत्तगैय कैङ्कर्यत्तै ऒरुवऩ् ऎप्पडि ऎण्णवेण्डुमॆऩ्ऱाल्, तिरुमणम् आगिय पॆण् तऩदु तिरुमाङ्गल्यत्तै ऎप्पडिप् पत्तिरमागप् पार्त्तुक् कॊळ्वाळो अदु पोऩ्ऱु, तऩदु कडमै ऎऩक् कॊळ्ळवेण्डुम्।
+</details>
 </details>

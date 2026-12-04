@@ -1,7 +1,8 @@
 +++
 title = "०४ ऐकान्त्याद्य्-उत्कर्ष-भेदाः"
-
 +++
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>English</summary>
 
@@ -11,6 +12,7 @@ EKĀNTINS AND PARAMAIKĀNTINS:
 <details><summary>Español</summary>
 
 EKĀNTIN y Paramaikantin:
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -23,6 +25,8 @@ EKĀNTIN y Paramaikantin:
 
 ऎऩ्गिऱ बडिये  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -80,11 +84,14 @@ y **dependiendo** de él solo ".
 
 (तूय्मैयाऩ तङ्गम्) पोऩ्ऱवर्गळ् आवर्। इदऩै उणर्न्द महरिषिगळ् महाबारदम् पोऩ्ऱवऱ्ऱिल् इप्पडिप्पट्ट परमैगान्दिगळिऩ् माहात्म्यत्तै अरुळिच् चॆय्दऩर्।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 देवतान्तर-स्पर्शम् अऱ्ऱ्-अवर्गळ् एकान्तिगळ्। 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -129,6 +136,7 @@ Aquellos que **no se inclinan** ante ninguna otra deidad **son** Ekāntins
 **देवतान्तर-स्पर्शम् अत्तवर्‌गळ्** - अन्य-देवता--सम्बन्धवन्नु होगलाडिसिकॊण्डिरुववरु, **एकान्तिगळु.** 
 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -139,6 +147,8 @@ Aquellos que **no se inclinan** ante ninguna otra deidad **son** Ekāntins
 
 ऎऩ्गिऱ बडिये 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -182,11 +192,14 @@ o hombre **con devoción** suprema y exclusiva a Bhagavān,
 **अव‌र्गळिल् वैत्तुकॊण्डु** - आ एकान्तिगळ मध्यदल्लू **"ज्ञानी तु परमैकान्ति"** - ज्ञानियादरू परमैकान्तियु" - (गीतार्थ-सङ्ग्रह. २९) **ऎङ्गिरपडिये** - ऎन्दु हेळिरुव हागॆ, 
 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्रयोजनान्तर-स्पर्शमुम् अऱ्ऱ्-अवर्गळ् परमैकान्तिकळ्। 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -258,6 +271,7 @@ Porque no quiere nada más
 इल्लि **परमैकान्ति** ऎन्दरॆ एकान्तियागि श्रेष्ठनु, एतक्कॆन्दरॆ ऐहिकदल्लि आसक्तियिल्लदॆ मोक्षैक-परनादुदरिन्द. अवनु ऎन्तवनॆन्दरॆ **तद्-आयत्तात्म-जीवनः** - अतनिगॆ अधीनवाद आत्म--स्व-रूपवुळ्ळवनु अदु हेगॆन्दरॆ विवरिसुत्तारॆ.- तत्-संश्लेष--इत्य्-आदि आतन संश्लेषये आतनिगॆ परमानन्दवागियू, वियोगवे आतनिगॆ अतीव-दुःखकरवागियू उळ्ळवनु, **तद्-एक--धीः** - आतनॊब्बनल्ले मनस्सन्निट्टु ध्यानिसुवने विना, इन्नु याव फलदल्लू आतनिगॆ दृष्टि इल्लवु, आदुदरिन्द अवरु **"मच्-चित्ता मद्-गत--प्राणाः"** (गी. १०-९) ऎम्बल्लि हेळिरुव हागॆ वृत्तियुळ्ळवरु.
 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -266,6 +280,8 @@ Porque no quiere nada más
 
 सर्व-शक्तिय् आऩ शेषि-पक्कलिले भर-न्यासम् पण्णिच्  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -306,6 +322,7 @@ quien, impaciente de demora, **ha realizado** bharanyāsa al todo-poderoso Śe�
 **अव‌र्गळिल् वैत्तु कॊण्डु** - अवरुगळ मध्यदल्लू ऎन्दरॆ आ नाल्कु एकान्तिगळ मध्यदल्लू, **विळम्बाक्षमराय्** - मोक्ष-प्राप्तियल्लि विळम्बवन्नु सहिसदे इरुववरागि, ई संसार-क्लेशवन्ननुभविसुवदु बॆङ्किय मध्यदल्लिरुव हागॆ भाविसि विळम्बवन्नु सहिसदवरागि, सर्व-शक्तनागि शेषियागिरुववनल्लि, भर-न्यासवन्ननुष्ठिसि, 
 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -314,6 +331,8 @@ quien, impaciente de demora, **ha realizado** bharanyāsa al todo-poderoso Śe�
 
 ऎऩ्गिऱ श्रुत्यर्थत्तैत् तॆळिन्दु
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -375,11 +394,14 @@ son como **poner** su dinero en intereses,
 **चॆय् गिर कैङ्कर्यत्तुक्कु** - माडुव कैङ्कर्यक्कॆ, **प्रयोजनान्तरं कोलुगै**- नश्वरगळाद इतर-प्रयोजनगळन्नु प्रार्थिसोणवु, **पॊलिशैक्कु इडुवार मात्रमॆङ्गिरश्रुत्य्-अर्थत्तै** - बड्डिगागि मात्रवे हणवन्नु हाकुववरु" ऎम्ब श्रुतिय अर्थवन्नु, **तॆळिन्दु** - आ श्रुतिय उपदेशवन्नु चन्नागि तिळिदवरागि, ऎन्दरॆ, मूल-धनद विषयदल्लि जागरूकतॆयिल्लदॆ बड्डिय विषयदल्लि मात्र आशॆयुळ्ळवरागि ऎम्ब भाववु, 
 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इक् कैङ्कर्यत्तुक्कु मोक्षमुम् प्रयोजनम् ऎऩ्ऱु कोलादे +++(5)+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -433,12 +455,15 @@ do not ask even for mokṣa as a reward
 [[P2590]]
 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कैङ्कर्यैक-प्रयोजनर् आय् इरुक्कुम् अवर्गळ् उडैय परमैकान्तित्वम्  
 षोडश-वर्ण-स्वर्णत्तोड् ऒक्कुम्+++(=तुल्यम्)+++ ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -543,12 +568,15 @@ La **devoción** suprema y exclusiva de estos hombres **es** como el oro, que **
 [[P2593]]
 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इम् माऱ्ऱ्+++(=मानम्)+++ अऱियुम् महर्षिकळ्  
 महा-भारतादिगळिले इप् परमैकान्तिगळ्-उडैय माहात्म्यत्तैप् प्रपञ्चित्तार्गळ्।   
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -668,4 +696,5 @@ En **tratados** como el Mahābhārata.
 
 [[P2594]]
 
+</details>
 </details>

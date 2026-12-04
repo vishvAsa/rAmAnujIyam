@@ -2,6 +2,8 @@
 title = "१७ उपसंहारः"
 +++
 
+<details><summary>सर्वा अवतारिकाः</summary>
+
 <details><summary>विजय-राघवः (क) - अवतारिका</summary>
 
 मुन्दिन श्लोकदिन्द ई मन्त्रद माहात्म्यॆयन्नु प्रदर्शिसुत्तारॆ. 
@@ -11,6 +13,7 @@ title = "१७ उपसंहारः"
 [[P3735]]
 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -19,6 +22,8 @@ title = "१७ उपसंहारः"
 सप्तार्णवी-महिमवद्, विवृताष्ट-वर्णं  
 रङ्गे सताम् इह रसं नवमं +++(शान्तिं)+++ **प्रसूते** ॥ +++(5)+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -247,6 +252,7 @@ y **produce** aquí (¿en este mundo?) en Śrīraṅga, en las mentes de los hom
 
 द्वयार्थं द्रानिडगाधया सङ्गह्हाति.
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः (त॰प॰)</summary>
 
@@ -255,6 +261,8 @@ y **produce** aquí (¿en este mundo?) en Śrīraṅga, en las mentes de los hom
 नाथनै **नण्णि**+++(=उपसृत्य)+++ नलन्-**तिगऴ्**+++(=भासक)+++-नाट्टिल् **अडिमैय्** ऎल्लाम्,  
 कोद्+++(=दोष)+++-इल्-उणर्त्तिय्+++(=प्रज्ञा)+++-उडन्, **कॊळ्ळु**-माऱु+++(=वर्तनम्)+++ **गुऱित्तनमे**+++(=अभिज्ञातवन्तः)+++. ( 40 )
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -425,6 +433,7 @@ a जावा.
 
 द्वयस्क हिततमतृ मुपपादयति.
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः (सं॰प॰)</summary>
 
@@ -433,6 +442,8 @@ a जावा.
 न +++(आहारादि-)+++सत्त्वाद् आरोग्यं, न बुध-भजनाद् बोध-जनकं,  
 न मुक्तेस् सौख्यं, न द्वय-वचनतः क्षेम-करणम् ॥ ६५ ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -739,6 +750,7 @@ que la **expresión** de Dvaya.
 
 इति (श्रीमद्रहस्क्यत्र्रयसारे “द्वयाधिकार-* सम्पूर्णः ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -748,6 +760,8 @@ que la **expresión** de Dvaya.
 द्वयाधिकारः अष्टाविंशः ॥  
 श्रीमते निगमान्तमहादेशिकाय नमः ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -837,4 +851,5 @@ que la **expresión** de Dvaya.
 श्रीमते श्रीनिनास गोपालार्याय महादेशिकायनमःः ।
 
 AES BNO जर भट sm treet po ट् । ऎ क NF
+</details>
 </details>

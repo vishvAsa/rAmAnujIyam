@@ -1,9 +1,10 @@
 +++
 title = "०२ प्रयोजनम्"
-
 +++
 
 ## सौभाग्यम्
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 THE NEED FOR THE CLARIFICATION OF WHAT IS MEANT BY SĀDHYOPĀYA:
@@ -14,6 +15,9 @@ THE NEED FOR THE CLARIFICATION OF WHAT IS MEANT BY SĀDHYOPĀYA:
 La **necesidad** de la aclaración  
 de lo que **se entiende** por sādhyopāya:
 </details>
+</details>
+
+<details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>विजय-राघवः (क) - अवतारिका</summary>
 
@@ -24,6 +28,7 @@ de lo que **se entiende** por sādhyopāya:
 सर्वेश्वरनु सिद्धोपायनागलु बेकाद कल्याण-गुणगळु आतनल्लिवॆ ऎन्दु प्रथमतः हेळुत्तारॆ.
 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -32,6 +37,8 @@ de lo que **se entiende** por sādhyopāya:
 परम-कारुणिकम् आय्, सर्व-शेषिय् आय्, सपत्नीकम् आय्, सर्व-लोक-शरण्यम् आऩ  
 सिद्धोपाय-विशेषन् तॆळिन्दालुम् 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -110,6 +117,7 @@ quien, junto con su cónyuge, **es** el Śeṣī de todos y el Salvador del mund
 
 आगवे नाम् साध्योपायत्तिऩ् तगुदिगळ्, अदऩ् स्वरूपम्, अदऩ् अङ्गङ्गळ् आगियवै कुऱित्तु उण्डागुम् सन्देगङ्गळै इप्पोदु तीर्प्पोम्।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -120,6 +128,8 @@ quien, junto con su cónyuge, **es** el Śeṣī de todos y el Salvador del mund
 
 ऎऩ्गिऱबडिये  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -215,6 +225,7 @@ La vida larga **hace** que uno **sufra** el **duelo** de las relaciones,
 **"आरोग्यम् इन्द्रियौल्बण्यम्** - आरोग्यवु विषयोपभोगिगॆ बहळ बेकादुदादरू, विवेकिगॆ इन्द्रियगळ हावळिगॆ कारण-भूतवागि दोष-युक्तवादुदु, **ऐश्वर्यं शत्रु-शालिता** - ऐश्वर्यवेनो ऐहिक-भोगगळिगॆ साधकवागिद्दरू विवेकिगॆ इतररल्लि असूयॆयन्नुण्टुमाडुवदर मूलक शत्रुगळन्नुण्टुमाडुव दोषवुळ्ळदु, अथवा काम-क्रोधादिगळन्नुण्टुमाडुव दोषवुळ्ळदु, **वियोगो बान्धवैर् आयुः** - आयस्सु बहु-काल ई लोकद उपभोगगळिगॆ साधकवागिद्दरू, बहु-काल बदुकिदवनिगॆ पुत्र-कळत्र-सहोदरादिगळाद अनेक बन्धु-वियोग-मूलक दुःखवन्नुण्टुमाडुव दोषवुळ्ळदु, हीगिरुवाग, **येन** - यावुदरिन्द, **अत्र** - ई दोष-सप्तकगळिन्द कूडिद लोकदल्लि, **तुष्यति** - सन्तोषपडुवनो, **तत्** - अदु, **किं** - यावुदु ? -  ऎन्दरॆ यावुदू विवेकिगॆ सन्तोषकरवादुदिल्लवु ऎम्ब भाववु. सर्ववू **"भय-निदानवे"** - (अभीति-स्तुति.) भयक्कॆ कारण-भूतवादुदे ऎम्ब तात्पर्यवु. **ऎङ्गिरपडिये** - ऎन्दु हेळिरुव हागॆ, 
 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -222,6 +233,8 @@ La vida larga **hace** que uno **sufra** el **duelo** de las relaciones,
 दोषम् आऩ बडि कण्डु  
 संसार-वैराग्यम् पूर्णम् आऩालुम्, 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -267,6 +280,7 @@ Al **ver** que lo que se **considera** agradable por personas no inteligentes
 [[P2194]]
 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -274,6 +288,8 @@ Al **ver** que lo que se **considera** agradable por personas no inteligentes
 
 ऎऩ्गिऱबडिये प्राप्य-रुचिय् उण्ड् आऩालुम्,
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -369,6 +385,7 @@ Como **se indica** en el Śloka:-
 
 “ कुयोनिष्तपि सञ्जातो यस्सक च.रणङ्गतः । तं माता पित्नहन्तार महिपातिभवार्तिहा ।? ऎन्रु शॊल्लुहिर सनत्कुमार संहिता वचनत्तालुम्, दृढीकृतम्.
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -380,6 +397,8 @@ Como **se indica** en el Śloka:-
 
 ऎऩ्गिऱ पडिये त्वरै पिऱन्दालुम्, 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -444,6 +463,7 @@ Antes de que **este** bote **se rompa** (o **se vuelva** con **fugas**),
 [[P2195]]
 
 </details>
+</details>
 
 ## छिद्रम्
 
@@ -452,6 +472,8 @@ Antes de que **este** bote **se rompa** (o **se vuelva** con **fugas**),
 अनादिय् आगव् अनुवृत्तम् आऩव् आज्ञातिलङ्घनम् अडियागप् पिऱन्दु निऱ्किऱ  
 बन्धकम् आऩ भगवन्-निग्रहत्तुक्कुप् प्रशमनम् आग 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -483,6 +505,7 @@ y que **resultó** de una **violación** sin inicio y continua de sus mandamient
 **आनादियाग अनुवृत्तमान** - ई दुष्कर्मगळु यावागलिन्द अनुसरिसि बन्दिवॆ ऎन्दु हेळलु साध्यविल्लदुदरिन्द, अनादियागि अनुसरिसि बन्द ऎन्दु हेळल्पट्टिरुत्तदॆ, **आज्ञातिलङ्घनं** - सर्वेश्वरन आज्ञॆगळाद विधि-निषेद--वाक्यगळन्नु अतिक्रमिसि नडॆद अ-कृत्यकरण--कृत्याकरण--रूप अपराधगळ, **अडियाग** - मूलकवागि, **पिरिन्दु निर्किर** - उत्पन्नवागिरुव, **भगवन्-निग्रहक्कॆ, प्रशमनमाग** - शान्तिय रूपदल्लि, 
 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -495,6 +518,8 @@ y que **resultó** de una **violación** sin inicio y continua de sus mandamient
 ऎऩ्ऱ् अनुष्ठान-वाक्यत्तालुञ् जॊल्लप् पट्ट  
 साध्योपाय-विशेषन् तॆळियाद बोदु 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -543,11 +568,14 @@ y en la oración que expresa la acción,
 **माम् एकम् शरणं व्रज** - नन्नॊब्बनन्नु उपायवागि हॊन्दु, **ऎन्रु विधि-वाक्यत्तालुम्** - ऎम्ब विधि-वाक्यदिन्दलू, **"प्रपद्ये" ऎन्रु अनुष्ठान-वाक्यत्तालुम्** - **चरणौ शरणम् अहं प्रपद्ये** ऎन्दु अनुष्ठान-मन्त्रवाद द्वय-पूर्व-खण्डदिन्दलू, **शॆल्लप्पट्ट** - हेळल्पट्ट, **सध्योपाय-विशेषं** - साध्योपाय-विशेषवु, **तॆळियाद पोदु** - अदन्नु अनुष्ठिसुवदु अत्यावश्यकवॆम्ब ज्ञान उण्टागदे इरुवाग, 
 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सिद्धोपाय-भूतऩ् आऩ सर्वेश्वरऩै वशी-करिक्क विरग्+++(=उपाय)+++ इल्लै। 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -615,6 +643,7 @@ quien **es** el siddhopāya.
 याव सर्वेश्वरनल्लि शरणागतियन्ननुष्ठिसदॆ संसारवन्नु दाटलसाध्यवो, अन्तह अर्जुन-लीला-सारथियाद सर्वोत्कृष्ट-तेजस्सन्नु शरणु हॊन्दुवॆनु. 
 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -622,6 +651,8 @@ quien **es** el siddhopāya.
 अदिऩ् अधिकारत्तिलुम्, स्वरूपत्तिलुम्, परिकरङ्गळिलुम् वरुम्  
 कलक्कङ्गळै शमिप्पिक्किऱोम्। 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -668,4 +699,5 @@ Por lo tanto, **eliminaremos** los conceptos erróneos que **pueden surgir** con
 
 [[P2197]]
 
+</details>
 </details>

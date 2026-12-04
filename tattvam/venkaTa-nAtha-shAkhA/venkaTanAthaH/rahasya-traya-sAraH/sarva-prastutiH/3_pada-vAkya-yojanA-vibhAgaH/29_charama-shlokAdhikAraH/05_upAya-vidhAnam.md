@@ -7,6 +7,8 @@ title = "०५ उपाय-विधानम्"
 इदिल् पूर्वार्धम् उपाय-विधायकम्; 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>नीलमेघः (सं)</summary>
 
 अत्र पूर्वार्धम् उपाय-विधायकम् । 
@@ -39,11 +41,14 @@ La primera mitad de este (śloka) **ordena** el upāya,
 **इदिल्** - ई चरम-श्लोकदल्लि, **पूर्वार्धम्, उपाय-विधायकम्** - उपायवन्नु विधिसुवन्थाद्दु 
 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 उत्तरार्धम् फल-निर्देशादि-मुखत्ताले विधि-शेषम्। 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -86,11 +91,14 @@ a modo de **indicación** del fin a **alcanzar** (por ese upāya).
 [[P49]]
 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 आगैयाल् इश् श्लोकम् उपाय-विधान-प्रधानम्। 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -119,6 +127,7 @@ Por lo tanto, el objetivo principal de este śloka **es prescribir** el upāya.
 
 <details><summary>विजय-राघवः (क)</summary>
 
-**आगैयाल्** - आ कारणदिन्द, **इश् श्लोकम्** - ई चरम-श्लोकवु, **उपाय-विधान-प्रधानम्** - उपायवन्नु विधिसुवदन्ने प्रधानवागि उळ्ळदु मुख्यनागि उपायवे विधिसल्पट्टिरुत्तदॆम्ब तात्पर्यवु. 
+**आगैयाल्** - आ कारणदिन्द, **इश् श्लोकम्** - ई चरम-श्लोकवु, **उपाय-विधान-प्रधानम्** - उपायवन्नु विधिसुवदन्ने प्रधानवागि उळ्ळदु मुख्यनागि उपायवे विधिसल्पट्टिरुत्तदॆम्ब तात्पर्यवु.
 
+</details>
 </details>

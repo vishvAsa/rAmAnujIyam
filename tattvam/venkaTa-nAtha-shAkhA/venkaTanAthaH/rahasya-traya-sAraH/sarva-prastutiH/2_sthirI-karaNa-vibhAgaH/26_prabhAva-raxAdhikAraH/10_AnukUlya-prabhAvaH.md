@@ -1,6 +1,5 @@
 +++
 title = "१० आनुकूल्य-प्रभावः"
-
 +++
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -11,6 +10,8 @@ title = "१० आनुकूल्य-प्रभावः"
 ऒरु विरगाले पोक्किय्  
 उत्तारकङ्गळ् आम्। 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -77,6 +78,9 @@ y **será** la causa de **su redención** por parte de algún vyāja o gesto.
 [[P2899]]
 
 </details>
+</details>
+
+<details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>विजय-राघवः (क) - अवतारिका</summary>
 
@@ -87,12 +91,15 @@ y **será** la causa de **su redención** por parte de algún vyāja o gesto.
 [[P2900]]
 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 आऩबिऩ्बु स्वसङ्कल्प-नियतम् आय् इरुप्पद् एद् एऩुम् ऒरु व्याजत्ताले  
 सर्वेश्वरऩ् स्वरूप-प्राप्तम् आऩ मुक्तैश्वर्यङ् गॊडुक्क 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -131,11 +138,14 @@ a las que **tienen** derecho por su naturaleza,
 **आनपिन्बु** - हीगादनन्तर, क्षेत्र-वासवु प्रतिकूलरिगॆ इन्नू प्रतिकूलवागि, अनुकूलरिगॆ हेगो हागॆ ऒन्दु विधवागि अनुकूलवागि, सर्वेश्वरनु कॊनॆगॆ रक्षिसिबिडुवनादुदरिन्द, **स्व-सङ्कल्प-नियतमायिरुप्पुदु** - ई चेतनन सुकृत-तारतम्यानु गुणवागि परम-पुरुषनाद तन्न सङ्कल्पदिन्द नियतवागिरुव, **एदेनु मॊरु व्याजत्ताले** - यावुदादरू ऒन्दु भक्ति-प्रपत्ति--मार्गगळल्लि ऒन्दाद व्याजदिन्द, **सर्वेश्वरन्** - सर्व-नियामकनु, **स्व-रूप-प्राप्तमान** - सर्व-शेषियागिरुव तन्न स्व-रूपक्कॆ अर्हवाद, **मुक्तैश्वर्यवन्नु, कॊडुक्क** - कॊडबेकॆन्दु 
 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 निऩैप्प् इट्टव् अधिकारिगळ् पक्कल् उळ्ळ दोषङ्गळुक्कुच् चॆलवु सॆय्वाऩ् ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -189,6 +199,7 @@ a las que **tienen** derecho por su naturaleza,
 परम-पुरुषनु शास्तावागिरुवदरिन्द शिक्षॆयु आतनिगॆ सेरिदुदु ऎम्बुदक्कॆ प्रमाणगळन्नु उदाहरिसुत्तारॆ- 
 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -197,6 +208,8 @@ a las que **tienen** derecho por su naturaleza,
 > 
 > ऎऩ्ऱुम्, 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -228,6 +241,7 @@ there is no second controller."
 **"एकश् शास्ता न द्वितीयो ऽस्ति शास्ता"** - (भार. आश्वमेधिक. २७-१) "ऒब्बने ऎल्लरिगू, **शास्ता** - शिक्षकनु, आतने परम-पुरुषनु, ऎरडनॆय, शास्तावे इल्लवु," **ऎन्रुम्** - ऎन्दू, 
 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -239,6 +253,8 @@ there is no second controller."
 >
 > ऎऩ्ऱुम्, 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -274,6 +290,7 @@ there is no second controller."
 आदरमधिकमॆऩ्ऩिलप्पोदु तऩक्कुम् अपराधप्रसक्तियिल् भागवतादरं सिद्धिक्कैयाले अपराधरुचि प्रसङ्गियादो?  
 ईश्वरऩ् शिक्षकऩागिल् तऩक्कुम् अपराधप्रसङ्गत्तिल् शिष्टै शङ्कितैयाय् इङ्गिरुन्दनाळ् भक्ति (हर्ष) हानियुम् प्रसङ्गियादो?
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -287,6 +304,8 @@ there is no second controller."
 
 ऎऩ्ऱु तॆळिन्दु
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -333,7 +352,7 @@ Iśvara **es** el único **controlador** de quien **se dice** (lo anterior).
 
 तॆळिन्दु - निश्चयित्तु, 
 </details>
- 
+
 <details><summary>विजय-राघवः (क)</summary>
 
 **अशेषस्य** - मुन्दॆ जगतः ऎन्दु इदॆ - समस्त-जगत्तिगू **शास्ता** - नियामकनु शिक्षकनु, **विष्णुः** - विष्णुवु, - (वि. पु. १-१७-२०) मुन्दक्कॆ 
@@ -345,4 +364,5 @@ Iśvara **es** el único **controlador** de quien **se dice** (lo anterior).
 
 [[P2902]]
 
+</details>
 </details>

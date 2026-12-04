@@ -1,12 +1,13 @@
 +++
 title = "१६ ज्ञानत्वम्"
-
 +++
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 **ज्ञानत्वम्** आवदु कस्यचित् प्रकाशकत्वम्.
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
 
@@ -89,6 +90,7 @@ may be defined as that which makes a thing laminous;
 (सा।सं।) ज्ञानत्व माव तिति।  
 स्वव्यतिरिक्तमादायैव कस्यचिदित्युक्ति र्विश्राम्यति चे दिष्टासिध्या आह।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -96,6 +98,8 @@ may be defined as that which makes a thing laminous;
 तऩ्ऩ्-उडैयव् आगवुमाम्, वेऱ्-ऒऩ्ऱिऩ्-उडैयव् आगवुम् आम् - 
 एद्-एऩुम् ऒऩ्ऱिऩ्-उडैय व्यवहारानुगुण्यत्तैप् पण्णुगै.
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
 
@@ -208,6 +212,7 @@ fit for being spoken out and acted upon (vyavahāra).
 तस्यचव्यवहारानुगुण्य करणत्व मित्यर्थः.  
 तेन तत्कारणत्वमात्र विषयादौनाति प्रसङ्गः.
 </details>
+</details>
 
 ## स्वयं-प्रकाशत्वम्
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -216,6 +221,8 @@ fit for being spoken out and acted upon (vyavahāra).
 तऩ्ऩै विषयीकरिप्पद् ऒरु ज्ञानान्तरत्ताल् अपेक्षैय् अऱत्  
 ताऩे प्रकाशिक्कै.
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
 
@@ -281,6 +288,7 @@ without the need of any other known ledge to illumine it.
 स्वसत्तयैव इत्यर्थक अपेक्षैयऱ इत्यनेन धर्मि धर्मादिस्स्वपरज्ञान विषयत्वेपि नस्वयंप्रकाशत्वहानिरिति सूचितं.  
 प्रकाशिक्कै, ...
 </details>
+</details>
 
 ## विषयत्व-प्रत्यक्त्वे
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -288,6 +296,8 @@ without the need of any other known ledge to illumine it.
 धर्म-भूत-ज्ञानत्तुक्कु **विषयित्वम्** आवदु  
 तऩ्ऩैय्-ऒऴिन्दद् ऒऩ्ऱैक् काट्टुगै.
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
 
@@ -464,11 +474,14 @@ because it discloses objects other than itself (like pots, cloths etc.)
 कळुक्कुम् तऩ्ऩै विषयीक रिप्पदॊरु ज्ञानत्ताल् अपेक्षै यऱ प्रकाशिक्कैयॆऩ्गिऱ
 स्वयम्प्रकाशत्वत्तुक्कुत्तट्टिल्लैयिऱे।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 आत्माक्कळुक्कु **प्रत्यक्त्वम्** आवदु स्वस्मै भासमानत्वम्.
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
 
@@ -599,11 +612,14 @@ The subjectiveness or inwardness of souls or ātmās (pratyaktva) consists in th
 
 ऎन्द; आचाररु निरूपिसुत्तारॆ. ई प्रत्यक्ष्यवॆम्ब विशेषविल्लद वस्तुविगॆ, यावुदादरू ऒन्दु वस्तुविन प्रकाशक्कॆ फलित्ववॆम्ब सामान्याकारवू, इदरॊडनॆ व्याप्तवाद चेतनत्ववू इल्ल, आद्दरिन्द ई सामान्याकारवू, चेतनत्ववू प्रत्यक्षक्कॆ अधीनगळु. स्वप्रकाश फलि त्वरूप पुत्यवु इल्लद ऒन्दु वस्तुविगॆ, तदुपजीवकवाद घमञ्जानामि” ऎम्ब व्यवहाराश्रयत्न रूप यञ्चित् प्रकाश फलित्ववु घटिसुवुदिल्ल.
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अद्+++(=स्वस्मै भासमानत्वम्)+++ आवदु तऩ् प्रकाशत्तुक्कुत् ताऩ् फलिय् आय् इरुक्कै.
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
 
@@ -656,6 +672,7 @@ The subjectiveness or inwardness of souls or ātmās (pratyaktva) consists in th
 तऩ प्रकाशत्तक्कु ताऩ् फलियायिदि।  
 स्वस्यफलित्वं नाम प्रकाश रूपव्यवहार
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -663,6 +680,8 @@ The subjectiveness or inwardness of souls or ātmās (pratyaktva) consists in th
 "तऩ्-प्रकाशत्तुक्कुत् ताऩ् फलिय्" ऎऩ्ऱु विशेषित्त  
 वाऱे+++(=रीतिय्)+++ प्रत्यक्त्वम् आम्.
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
 
@@ -768,6 +787,7 @@ for in it, the self receives the benefit of its own disclosure or revelation.
 (सा.सं.) कर्तृत्वमेव - व्यवहारोप्यहमित्याकारः - एवं प्रत्यक्त्वस्य स्वस्यैवस्वव्यवहाररूप फलसिध्यर्थत्वात् स्वस्मै इति चतुर्थ्यर्थस्तादर्थ्यमिति सिद्धं.  
 एवंसत्यनु व्यवसायाश्रयत्वेनवा प्रकाश फलित्वमात्रेण वा न प्रत्यक्त्व विश्रम इति सूचयन्नेवं भूतो मन्मते प्रत्यक्त्व विश्रम इत्याह - एदेऩु मिति.
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -775,6 +795,8 @@ for in it, the self receives the benefit of its own disclosure or revelation.
 इस्-सामान्यमुम् +++(→प्रकाश-फलित्वम्)+++  
 इत्तोडु व्याप्तम् आऩ चेतनत्वमुम् इल्लै.
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
 
@@ -863,6 +885,7 @@ It cannot, therefore, be called sentient.
 इव्वि शेषमिति.  
 धर्मिणः स्व प्रकाश फलित्व विशेषाकारः - स्वपर साधारण ...
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -871,6 +894,8 @@ It cannot, therefore, be called sentient.
 +++(उभेऽपि)+++ नित्यत्वादि-धर्म-विशेष-विशिष्ट-रूपङ्गळाले  
 +++(शास्त्रादि-)+++ज्ञानान्तर-वेद्यङ्गळुम् आम्
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
 
@@ -955,6 +980,7 @@ as being endowed with attributes like being eternal.
 ज्ञानान्तर वेद्यङ्गळुमामिति.  
 तथाचनित्यत्वादि विशिष्टतयाज्ञानान्तर वेद्यतायामपि नास्वप्रकाशत्वाद्यापत्तिरितिभावः.
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -963,6 +989,8 @@ as being endowed with attributes like being eternal.
 +++(स्व-विषयत्व-रूप-)+++प्रसरण-भेद-मात्रत्ताले "ज्ञानान्तर"-व्यपदेशम्  
 +++(किञ्च वस्तुतस् स्वयं धर्मभूतज्ञानाङ्गम् एव)+++.
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
 
@@ -1079,4 +1107,5 @@ it is revealed to the self by a part of it.
 <details><summary>परकाल-यतिः - सार-प्रकाशिका-सङ्ग्रहः (यान्त्रिक-पाठः)</summary>
 
 प्रसरणं नामविषयसम्बन्धः - तद्भेदश्च विषयभेदकृत इतितथोक्तं ।
+</details>
 </details>

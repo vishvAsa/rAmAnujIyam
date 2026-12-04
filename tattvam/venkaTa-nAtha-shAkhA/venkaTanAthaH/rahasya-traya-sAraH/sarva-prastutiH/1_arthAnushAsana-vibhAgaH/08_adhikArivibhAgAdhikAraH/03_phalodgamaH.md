@@ -1,9 +1,10 @@
 +++
 title = "०३ फलोद्गमः"
-
 +++
 
 ## भक्तौ
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 DIFFERENCE BETWEEN BHAKTI AND PRAPATTI
@@ -14,6 +15,7 @@ IN SECURING THE GOAL:
 
 DIFFERENCE BETWEEN BHAKTI AND PRAPATTI
 IN SECURING THE GOAL:  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -28,6 +30,8 @@ IN SECURING THE GOAL:
 प्रारब्ध-कर्म-पर्यवसान-भाविय् आऩ अन्तिम-प्रत्ययत्तै अवधिय् आग उडैत्त् आऩ  
 उपासन-रूपाङ्गियिऩ्-उडैय यथावन्+++(=यथाविधि)+++-निष्पत्ति-पूर्वकम् आऩ **मोक्षम् फलम्**.
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -219,11 +223,14 @@ and in accordance with the rules and injunctions prescribed for it.
 
 इप्पडिप्पट्टवर्गळ् पक्तियै मोक्ष उपायमागक् कॊण्डदाल्, पक्तियिऩ् इलक्कणम् परिपूर्णमागप् पिऩ्बऱ्ऱप्पट्टाल् मट्टुमे मोक्षम् किट्टुम्।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सर्वाधिकारम् आय्, सर्वानिष्ट-निवर्तन-क्षमम् आय्, सर्वेष्ट-साधनम् आगवऱ्ऱ् आय्, सु-करम् आय्, सकृत्-कर्तव्यम् आय्, आशु-कारिय् आय्, प्रतिबन्धानर्हम् आय्,  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -344,12 +351,15 @@ and will not countenance any opposition or obstacle.
 (सा।सं) निवर्तकत्वं।  
 तऩ्ऩ धिकारानुरूप माग वित्यनेनोक्त्यादिरप्येवं विधेति सूचितं।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ब्रह्मास्त्र-बन्धम् पोले  
 स्व-फलत्तिल् उपायान्तर-प्रयोगासहम् आय् इरुन्द्-उळ्ळ प्रपत्तियै   
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -439,6 +449,7 @@ for attaining the fruit.
 अद्यतन
 कैङ्कर्यस्य प्राप्यान्तर्गत फलत्वन्दिव्यसूरिभिर्हनु मताचोक्तमित्यह।
 </details>
+</details>
 
 ## प्रपत्तौ
 
@@ -449,6 +460,8 @@ for attaining the fruit.
 प्रपत्ति-क्षणम् मुदलाग  
 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -504,6 +517,7 @@ Therefore from the moment of the performance of prapatti,
 अदावदु; इवऩ् आर्तियिल् तारतम्यत्तुक्कीडाग क्षणमात्रमादल्, याममात्रमादल्, दिवसमात्रमादल्, दिवसान्तरमात्रमादल्, वर्तमान शरीरमात्रमादल् इवऩ् कोलिऩ एदेऩु मॊरु कालत्तळविलॆऩ्गै.  
 देहानुवृत्यादिकळ् उद्देश्यमागादॊऴिन्दालुम् महात्माक्कळुक्कुम् कारणान्तरेण स्वानुमति सम्भविक्कुमॆऩ्ऩु मिडत्तै सप्रमाणमाग उपपादिक्किऱार्.
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -511,6 +525,8 @@ Therefore from the moment of the performance of prapatti,
 
 ऎऩ्ऱुम्,
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -577,6 +593,7 @@ the grace of being permitted to serve Thee "
 
 इङ्गेदिरिन्देर्क्कि त्यादिना।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -585,6 +602,8 @@ the grace of being permitted to serve Thee "
 
 ऎऩ्ऱुम्,
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -715,6 +734,7 @@ I do not want even the bliss of going to Paramapada and ruling over it."
 - भक्षणोचित परिपूर्ण मासक शश विना वायसानुधावनमुचितं वेत्यर्थः।  
 स्नेहोत्र ॥।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -723,6 +743,8 @@ I do not want even the bliss of going to Paramapada and ruling over it."
 
 ऎऩ्ऱुम्,  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -790,6 +812,7 @@ is superior even to the bliss of serving the Lord in Paramapada).
 समाने मित्रादौप्रीतिस्स्नेहः.  
 अधिके गुर्वादौ प्रीतिर्भक्तिः.
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -799,6 +822,8 @@ is superior even to the bliss of serving the Lord in Paramapada).
 > भावो **नान्यत्र गच्छति**”  
 > (हनुमान् - उत्तरकाण्डम् 40-15.)
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -925,6 +950,7 @@ than even to the Lord of Paramapada).
 भक्तिश्च स्वगतदास्यानु रूपस्वामि विषयक प्रीति
 विशेष: - अन्यत्र, मुक्तभोग्येपि प्रपत्ते स्सर्वेष्ट साधनत्वे नियामक माह
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -941,6 +967,8 @@ than even to the Lord of Paramapada).
 इङ्ग्-उण्ड् आम् कैङ्कर्य-फलोद्गमत्तै मुदल् आग उडैत्त् आऩ  
 परिपूर्ण-कैङ्कर्य-पर्यन्त-मोक्षम् फलम्.
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -1124,6 +1152,7 @@ limited by the conditions of place, time and the nature of bodily life (svarūpa
 शरीरत्तिऩ् अवसानत्तैयॆल्लैयाग वुडैत्ताय्, शरीरावसाना वधिकं ...  
 (सा।वि। ) परिपूर्ण कैङ्कर्यपर्यन्त मोक्षं फल मित्यन्वयः।
 </details>
+</details>
 
 ## फलं यथाभिमतम् 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1133,6 +1162,8 @@ limited by the conditions of place, time and the nature of bodily life (svarūpa
 > सर्वं **संपत्स्यते** पुंसां  
 > मयि दृष्टिपथं गते”(विष्णुपुराणम् 1-12-76.)  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -1239,6 +1270,7 @@ The Śāstras say,
 
 नीक्कवल्ल प्रपत्तियै उऩ्ऩिडम् पण्णामल् उळ्ळवरै मट्टुमे मऩिदऩुक्कुत् ताऩ् इऴन्द सॆल्वङ्गळै मीण्डुम् पॆऱवेण्डुम्, पुदिय सॆल्वम् अडैयवेण्डुम्, शरीरत्तैक् काट्टिलुम् वेऱुबट्ट आत्मावै उणरामल् इरुप्पदु, संसार तुक्कम् आगियवै तॊडरुम् – ऎऩ्ऱदु।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1246,6 +1278,8 @@ The Śāstras say,
 > प्रसन्ने त्वयि दुर्लभम्”  
 > (विष्णुपुराणम् 1-1-79.)
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -1287,12 +1321,15 @@ The Śāstras say,
 
 “किं वा सर्वजगत्स्रष्टः प्रसन्ने त्वयि दुर्लभम्”(विष्णुपुराणम् 1-1-79.)
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 “तस्मिन् प्रसन्ने किम् इहास्त्य् अलभ्यम्”  
 (विष्णुपुराणम् 1-17-91.)  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -1339,6 +1376,7 @@ The Śāstras say,
 
 “तस्मिन् प्रसन्ने किम् इहास्त्य् अलभ्यम्”  (विष्णुपुराणम् 1-17-91.)  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1346,6 +1384,8 @@ The Śāstras say,
 > यद् विष्णु-प्रवण-धियां न दाल्भ्य साध्यम्”  
 > (विष्णु-धर्मः 43-46.)  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -1423,11 +1463,14 @@ The Śāstras say,
 ...  
 (सा.स्वा.) यद्विष्ण्वित्यादि.
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 “फलम् अत +++(ब्रह्मणः, युक्त्यादिभिर्)+++ उपपत्तेः” (ब्र-सू 3-2-37.)
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -1460,6 +1503,7 @@ It stands to reason ". (Brahma Sūtras 3 - 2 - 37).
 
 “फलमत उपपत्तेः” (ब्र-सू 3-2-37.)
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1470,6 +1514,8 @@ It stands to reason ". (Brahma Sūtras 3 - 2 - 37).
 इव्व्-अधिकारिगळ् इरुवरुक्कुम्  
 इदु यथाभिमत-फल-हेतुव् आयिऱ्ऱु. 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -1581,6 +1627,7 @@ by these two (bhakta and prapanna [^es45] ).
 
 आगैयाल्, सकल फलप्रद वशीकरण रूपत्वात्प्रपत्तेः इत्थमुत्कर्ष ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1589,6 +1636,8 @@ by these two (bhakta and prapanna [^es45] ).
 ऎऩ्गिऱप्-पडिये  
 उपासनम् याद्-ऒरु-बडि चतुर्-विध-फलत्तुक्कुम् साधनम् आय् इरुक्किऱदु; 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -1687,6 +1736,7 @@ as stated in the Bhagavad Gitā (7 - 16).
 
 (सा।सं।) वतीयं किम्फलानिन साधयति येनतत्तुल्याचस्यादित्यत्र साधयत्येवेति महर्षिभिरेवोक्तमित्याह-
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1700,6 +1750,8 @@ as stated in the Bhagavad Gitā (7 - 16).
 
 ऎऩ्गिऱप्-पडिये  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -1757,12 +1809,15 @@ as is stated in the śloka  :
 अप्पडिये  
 “तावदार्तिस्तथा वाञ्छा तावन्मोहस्तथाऽसुखम् । यावऩ्ऩ याति शरणं त्वामशेषाघनाशनम्”(विष्णुपुराणम् 1-9-73.) ऎऩ्गिऱप्पडिये  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्रपत्तियुम् इच्-चतुर्-विध-फलत्तुक्कुम् साधनम् आगव् इऱे  
 मह-र्षिगळ् अऱुदिय्+++(=निश्चित्य)+++ इडुवदु.
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -1857,6 +1912,7 @@ that prapatti is also the means of attaining the four kinds of objects or aims.
 अपूर्वैश्वर्याभिलाषोमोहः - असुखं, संसार:.  
 इदं सर्वमपितत्तदर्थन्तस्य तस्यमहाविश्वास पूर्वक शरणवरण
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1869,6 +1925,8 @@ that prapatti is also the means of attaining the four kinds of objects or aims.
 इवऩ् कोलिऩ+++(=वृत)+++ कालत्तिले  
 यथा-मनो-रथम् सिद्धिक्कुम्. 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -1964,6 +2022,7 @@ and at the very time when he desires to have it.
 **प्रपन्नऩ् सिऱन्दवऩ्**  
 आग “अऩैत्तु पावङ्गळैयुम् नीक्कुम्” ऎऩ्ऱु कूऱप्पडुवदालुम्, “प्रपत्ति वरै” ऎऩ्ऱु पल इडङ्गळिलुम् मीण्डुम् मीण्डुम् कूऱप्पडुवदालुम्, प्रपत्ति सॆय्दवऩ् विरुम्बुगिऩ्ऱ अऩैत्तुम् अवऩ् निऩैत्त नेरत्तिलेये किट्टिविडुम्। इवऩुक्कु इप्पडिप्पट्ट मेऩ्मै उळ्ळदु ऎऩ्बदु लक्ष्मी तन्द्रत्तिल् (१६-६२) - सत्कर्म निरदा: सुत्ता: साङ्ग्य योग विदस्तदा नार्हन्दि सरणस्तस्य कलाम् कोडिदमीमबि – ञाऩ योगत्तैक् कैक्कॊण्डवर्गळ्, पक्ति योगत्तैक् कैक्कॊण्डवर्गळ्, आत्मात् तूय्मैप्पडुत्तवल्ल कर्मङ्गळै सॆय्बवर्गळ् आगिय पलरुम् प्रपत्ति सॆय्दवऩ् पॆऱुवदिल् कोडियिल् ऒरु पङ्गैक् कूडप् पॆऱत् तगुदियाऩवर्गळ् अल्लर् – ऎऩ्ऱदु।
 </details>
+</details>
 
 ## स्वतन्त्र-प्रपत्तेर् उत्कर्षः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1978,6 +2037,8 @@ and at the very time when he desires to have it.
 
 ऎऩ्ऱु सॊल्लुगिऱदु.
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -2074,4 +2135,5 @@ that it is stated (in Lakṣmī  Tantra 17 - 62) as follows:-
 सहकार्योग्यताच प्रबलाभ्युपगत प्रारब्ध फलान वरुद्धत्वादि रूपा - इप्पडिप्पट्टेत्युक्त्या उक्तोत्कर्षास्सर्वेपि सङ्गृहीताः - सत्कर्म निरताः, कर्मयोगनिष्ठाः - शुद्धाः भक्तियोगनिष्ठाः.  
 सांख्य योग विदः, ज्ञानयोगनिष्ठाः - सांख्यं ज्ञानयोगः.  
 शरणस्थस्य, अद्वारक प्रपत्तिनिष्ठस्य - ...
+</details>
 </details>

@@ -2,6 +2,8 @@
 title = "५ प्राप्ति-विरोधि"
 +++
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 THE HINDRANCE TO ATTAINMENT,
@@ -11,6 +13,7 @@ THE HINDRANCE TO ATTAINMENT,
 
 El obstáculo para el logro,
 </details>
+</details>
 
 ## परिचयः
 
@@ -19,6 +22,8 @@ El obstáculo para el logro,
 प्राप्ति-विरोधिय् आवदु  
 अविद्या-कर्म-वासनादि-रूपम् आऩ मोक्ष-प्रतिबन्धक-वर्गम्.
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
 
@@ -111,6 +116,7 @@ por el karma en nacimientos anteriores
 
 आग, तङ्गळ् कर्मबलऩ् कारणमाग उण्डाऩ शरीरम् मऱ्ऱुम् इन्द्रियङ्गळाल् अलैक्कऴिक्कप्पडुगिऩ्ऱऩर्। अवैगळिऩ् मूलम् एऱ्पडुम् पोगङ्गळिल् तिळैत्तबडि उळ्ळऩर्। आग इवर्गळ् तङ्गळ् पुरुषार्त्तत्तैक् कैविट्टु ताऴ्न्द इऩ्बङ्गळिल् ईडुबट्टबडि उळ्ळऩर्। इप्पडियाग भगवाऩै अडैवदऱ्कुप् पल तडैगळ् उळ्ळऩ। सरियाऩ पादैयिल् सॆल्ल मुप्पत्तिरण्डडि उळ्ळदु ऎऩ्ऱु वैत्तुक् कॊळ्वोम्। इदिल् ऒरुवऩ् मुदल् पडियिल् तडुक्कि विऴुन्दालुम्, मुप्पत्तिरण्डावदु पडियिल् तडुक्कि विऴुन्दालुम् ऎऩ्ऩ वेऱुबाडु उळ्ळदु? इदुबोऩ्ऱु ऎन्दच् चूऴलाग इरुन्दालुम्, ऎन्दक् कालमाग इरुन्दालुम् मेले कूऱप्पट्ट तडैगळ् एऱ्पडुमायिऩ्, जीवऩ् संसारत्तिल् उऴऩ्ऱबडि इरुप्पाऩ्।
 </details>
+</details>
 
 ## भगवन्-निग्रहः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -120,6 +126,8 @@ por el karma en nacimientos anteriores
 आज्ञातिलङ्घनम् अडिय् आगप् पिऱन्द  
 **भगवन्-निग्रहम्**.+++(5)+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
 
@@ -241,6 +249,7 @@ continuamente desde tiempos inmemoriales.
 ननुप्रकृति
 सम्बन्धस्यानादित्वाद्भगवन्निग्रहाधीनत्वं कथमिति चेन्न - नित्यपदार्थ स्वरूपस्यापि भगवदधीनत्वे १७४ व्याख्यानपञ्चक सहित श्रीमद्रहस्यत्रयसारे
 </details>
+</details>
 
 ## संसार-चक्रम्
 ### प्रकृति-संसर्गः
@@ -249,6 +258,8 @@ continuamente desde tiempos inmemoriales.
 इदु क्षेत्र-ज्ञर्क्कु ज्ञान-सङ्कोच-करम् आऩ  
 त्रि-गुणात्मक-प्रकृति-संसर्ग-+++(मुक्तादिसञ्चार-भिन्न→)+++विशेषत्तै उण्डाक्कियुम्, 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
 
@@ -365,11 +376,14 @@ y así contracción del conocimiento.
 यथा तथा। सॆय्, कृतैः। विऩै पापैरेव वऩ्गयिऱ्ऱाल्, दृढतररज्वा। तिण्णम्, दृढं यथा भवति
 तथा अऴुन्दक्कट्टि, निबिड बध्वा। पुण्णु व्रण । मासरक्तरूप। मऱैय,
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्रकृति-परिणाम-विशेषङ्गळ् आऩ शरीरेन्द्रियादिगळ्-ओडे तुवक्कि+++(=आरम्भं कारयित्वा)+++, 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
 
@@ -419,6 +433,7 @@ que son modificaciones específicas de la materia (o prakṛti) por el otro.
 सॆय्विऩै, सॆय्यप्पट्टविऩैगळागिऱ.  
 मदनुष्ठितकर्मङ्गळागिऱ वॆऩ्ऱबडि.
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -429,6 +444,8 @@ que son modificaciones específicas de la materia (o prakṛti) por el otro.
 
 ऎऩ्ऱुम्, 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
 
@@ -511,6 +528,7 @@ y déjame alejarte de ti ".
 ऎऩ्ऩै मां पुऱमे बाह्यत:
 पोरवैत्ताय् त्यक्तवान्।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -518,6 +536,8 @@ y déjame alejarte de ti ".
 
 ऎऩ्ऱुञ्
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
 
@@ -614,12 +634,15 @@ He estado deambulando por la satisfacción del cuerpo ".
 वऴि मार्गे।  
 उऴल्वेऩ्, निष्प्रयोजनं परिभ्रमामि।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 चॊल्लुगिऱप् पडिये  
 देहेन्द्रियादि-पर-तन्त्रऩ् आक्कियुम्,
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
 
@@ -669,12 +692,15 @@ sujeto a la influencia del cuerpo y los sentidos.
 (सा।सं।) प्रबलपाशेन व्रणरूपं शरीरं मोहेनाच्छाद्य भोग्यं कृत्वा मां अनादितया त्वद्विमुखतया स्थापित
 वानसि अऩ्ऩाळिदि, आदिकाले त्वद्दत्तशरीरसुखापादकमार्गाकृष्टः परिभ्रमामि -
 </details>
+</details>
 
 ### शरीर-भेदेषु शास्त्राप्राप्तिः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अव्व्-अवस्थैयिलुम् शास्त्र-वश्यतै कूडाद तिर्यग्-आदि-दशैगळिले निऱुत्तियुम्,
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
 
@@ -728,12 +754,15 @@ y no puede actuar de acuerdo con ellos.
 अव्व वस्थैयिलि ।त्यादिना - नन्वत्यन्तदुःखहेतुतिर्यगादिजन्मनो भगवन्निग्रहकार्यत्वमस्तु "दुर्लभो मानुषो
 देह' इत्यादिना स्तूयमानस्य मनुष्य
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 शास्त्र-योग्यङ्गळ् आऩ मनुष्यादि-जन्मङ्गळिल्  
 बाह्य--कु-दृष्टि--मतङ्गळाले कलक्कियुम्,
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
 
@@ -796,6 +825,7 @@ confunde la mente con las opiniones de los infieles y los herejes.
 तात्पर्यं कलक्कियुम् निरस्यापि । अवऱ्ऱिल्, बाह्यकुदृष्टिमतेषु। इऴियादवर्गळैयुमुळ्बड,
 अप्रविष्टानामपि। पण्णियुम् कृत्वापि । इवैयडियाग, तत्वज्ञानादिमूलकतया
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -807,6 +837,8 @@ confunde la mente con las opiniones de los infieles y los herejes.
 
 ऎऩ्गिऱ पडिये  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
 
@@ -874,6 +906,7 @@ Y, Como dice Śrīrāmānuja,
 मोहनपिञ्छिकै तऩ्ऩाले, परभ्रम हेतुना - तत्वज्ञानाभावस्य विपरीतज्ञानरूपस्य भ्रमस्य वैषेयिक
 सुखेच्छायाश्च दुःखानुभवरूपत्वाभावात्कथ निग्रहफलत्वमित्यत्राह।
 </details>
+</details>
 
 ### मोहः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -881,6 +914,8 @@ Y, Como dice Śrīrāmānuja,
 इम्-मूल-प्रकृति-मुदल् आऩ मोहन-पिञ्छिकै+++(=पिच्छिकै = पर्णगुच्छम्)+++  
 तऩ्ऩाले तत्त्वाज्ञान--विपरीत-ज्ञान--विषय--प्रावण्यङ्गळैप् पण्णियुम्,  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
 
@@ -977,6 +1012,7 @@ y así también (3) sujeción a las placeres sensoriales.
 आऩालुमित्तऩै अनर्थपरम्परैकळैप् पण्णुगैयाले निग्रहं दत्त फलमाय् निवृत्तमागादो?  
 मेलुम् निग्रहं सन्तन्यमानमाऩबडि आज्ञातिलङ्घनत्तैप्पण्णुवित्तु निवृत्तमामॆऩ्ऩिल् इप्पोदु प्रेक्षावाऩाऩ इवऩै अत्यन्तानर्थ हेतुवाऩ आज्ञातिलङ्घनत्तिल् प्रवृत्तिप्पिक्कक्कूडुमो वॆऩ्ऩ इदु कूडुमॆऩ्ऱु प्रमाणत्तै यिट्टु उपपादिक्किऱार्.
 </details>
+</details>
 
 ### पापम्
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -989,6 +1025,8 @@ y así también (3) sujeción a las placeres sensoriales.
 
 ऎऩ्गिऱप् पडिये  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
 
@@ -1081,12 +1119,15 @@ todo tipo de placeres pequeños?"
 ॥।  
 सिऱ्ऱिऩ्बम् अल्पसुख ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सुख-लवार्थम् आऩ अ-कृत्य-करणादि-रूपम् आऩ  
 आज्ञातिलङ्घनत्तैप् पण्णु-वित्तुम्,
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
 
@@ -1163,6 +1204,7 @@ y hacer cosas prohibidas por el bien de los pequeños placeres.
 नी त्व ।  
 पल बहुळ ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1172,6 +1214,8 @@ y hacer cosas prohibidas por el bien de los pequeños placeres.
 पुनर् **आरभते** नरः ॥”+++(5)+++  
 (भारतम् उद्योगपर्व 35-73.) 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -1277,12 +1321,15 @@ Bueno, se ha dicho
 (सा।सं।) आवीत्य दि, स्वस्यैव स्वविषये विस्मयो यथा भवति तथा - इन्द्रियपञ्चकव्यापारफलान्यति
 क्षुद्राणि पापिनो मम दर्शयित्वा नाशयसि किं मामित्यर्थः
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ऎऩ्गिऱप् पडिये  
 मेलुम् अपराध-परं-परैगळिले **मूट्टि**+++(=प्रवेश्य)+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
 
@@ -1331,6 +1378,7 @@ conduce a otros actos de pecado.
 पडुप्पायो पातयसि किम् ।  
 पण्णिवित्तुम् कारयित्वापि मूट्टि प्रवेश्य ।
 </details>
+</details>
 
 ### संसृतिः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1339,6 +1387,8 @@ conduce a otros actos de pecado.
 “क्षिपाम्य् अजस्रं”(गी. 16-19.) इत्यादिगळ् इऱ्-पडिये  
 गर्भ-जन्म-जरा-मरण-नरकादि-चक्र-परिवृत्तियिले परिभ्रमिप्पित्तुम्,
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
 
@@ -1394,12 +1444,15 @@ Como dijo él mismo,
 ओदनपाकं पचतीतिवत् परिवृत्तियिले परिभ्रमिप्पित्तु ण इति
 प्रयोगः ।
 </details>
+</details>
 
 ### कुशास्त्र-देवादि-ग्रहः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 क्षुद्र-सुखादिगळुक्कु साधनम् आऩ राजस-तामस-शास्त्रार्थङ्गळैक् कॊण्डु
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
 
@@ -1459,6 +1512,7 @@ que muestran el camino para asegurar placeres mezquinos,
 विध्यनुमतस्याप्यप्राप्तपुरुषाराधनसाध्यत्वात्परतन्त्रस्वरूपाननु
 रूपत्वाच्च त्याज्यत्वमिति भावः।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1468,6 +1522,8 @@ que muestran el camino para asegurar placeres mezquinos,
 
 ऎऩ्गिऱप् पडिये  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
 
@@ -1509,12 +1565,15 @@ Adora a los espíritus muertos y los espíritus elementales (Bhūtagana) ".
 
 राजसशास्त्रार्थङ्गळ् पतनभीत्यादि-सहित स्वर्गादिसुखसाधनज्योतिष्टोमादिगळ्। तामसशास्त्रार्थङ्गळ् दुःखभूयिष्ठात्यल्पैहिकफलसाधनकर्मङ्गळ्। यक्षरक्षस्सुक्कळैच्चॊऩ्ऩदु इन्द्रादिगळुक्कुमुपलक्षणम्। 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तऩ्ऩ्-ओड् ऒक्क +++(धान्य-तैलाद्य्-उत्पादने वृषा इव)+++ ऒऴुगु+++(=सन्तत)+++-सङ्गिलियिले+++(=शृङ्खलया)+++ कट्ट् उण्डु  
 उऴलुगिऱ+++(=भ्राम्यत्)+++ क्षेत्रज्ञर् कालिले विऴप्-पण्णियुम्,+++(5)+++ 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
 
@@ -1580,6 +1639,7 @@ que son las almas (kṣetrajna) fetteradas con cadenas similares.
 
 (सा।सं।) ऒऴुगु सङ्गिलि, अनेकपुरुषनिगळनकरी एका शृङ्खला -
 </details>
+</details>
 
 ### क्षुद्र-फल-प्रावण्यम्
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1588,6 +1648,8 @@ que son las almas (kṣetrajna) fetteradas con cadenas similares.
 +++(मलादौ)+++ कृमिगळैप् पोले  
 कृतार्थर् आग मयक्कियुम्+++(=तामयित्वा)+++,+++(5)+++  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
 
@@ -1661,10 +1723,13 @@ en la suciedad y la inmundicia.+++(5)+++
 
 इदक्कॆ मेलागि पञ्चाग्नि विद्यानिष्ठरन्नु, ब्रह्मात्मक स्वात्म चिन्तन प्रवृत्त रॆन्दारम्भिसि. अवरिगू भगवन्निग्रहवु उण्टॆन्दु उपपादिसुत्तारॆ. आदागि ब स्मार्त स्वात्म चिन्तनॆयल्लि प्रवृत्तरादवरन्नू स्वात्म शरीरक परमात्म चिन्तन पररन्नू, (अन्तराय - विघ्न ) विघ्न वाद आत्मानुभव. अष्टॆ स्वरसिद्धि वादिपद प्राप्ति, बह्मकाय निषेवणादिगळल्लियू मनस्सु होगुवन्तॆ माडि भगवन्तन सायुज्यवन्नु पडॆयलु विळम्बवन्नुण्टु माडुत्तदॆ. ब्रह्मवन्नु तनगॆ आत्मवागि तिळिदु उपासनॆ माडुवुदु ब्रह्मात्मक स्वात्म चिन्तनॆ.
 </details>
+</details>
 
 [^f128]: Sri Rāmānuja: Periya Gadyam
 
 [^f129]: Tiruvoymozhi: 6-9-9
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
@@ -1711,6 +1776,7 @@ en la suciedad y la inmundicia.+++(5)+++
 
 (सा।सं।) मयक्कियुम्, मोहयित्वा च।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1721,6 +1787,8 @@ en la suciedad y la inmundicia.+++(5)+++
 सिल्व्+++(=अल्प)+++-आऩङ्गळ् आऩ फलङ्गळाले  
 योगत्तैत् तलै-साय्प्पित्तुम्+++(=शाययित्वा)+++, 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
 
@@ -1836,6 +1904,7 @@ con estos nombres ". \*)
 तलैसाय्प्पित्तुम्, सार्थकं
 कृत्वा
 </details>
+</details>
 
 ### आत्मोपासन-प्रावण्यम्
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1849,6 +1918,8 @@ con estos nombres ". \*)
 अल्पास्वादङ्गळैक् कॊडुत्तु  
 पुनर्-आवृत्तियैप् पण्णियुम्,  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
 
@@ -1990,6 +2061,7 @@ después de lo cual regresa a Saṁsāra.
 प्रकृतिवियुक्तस्यापि
 ब्रह्मदृष्ट्योपासनमेकं; स्वरूपेण चापरमिति इवै नालुवगैक्कुमि ।त्युक्त - आस्वाद, ॥।
 </details>
+</details>
 
 ### ब्रह्मात्मक-स्वात्म-प्रावण्यम्
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1997,6 +2069,8 @@ después de lo cual regresa a Saṁsāra.
 ब्रह्मात्मक-स्वात्म-चिन्तन-प्रवृत्तर् आऩ्-अवर्गळैयुम्  
 स्वात्म-शरीरक-परमात्म-चिन्तन-पररैयुम्  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
 
@@ -2096,6 +2170,7 @@ quien tiene para su cuerpo a sí mismo,
 ब्रह्मकायनिषेवणं नाम चतुर्मुखानन्दानुभवार्थश्चतुर्मुखशरीरेनुप्रवेशः।  
 ॥।
 </details>
+</details>
 
 ### ऐश्वर्य-कैवल्यादि
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2104,6 +2179,8 @@ quien tiene para su cuerpo a sí mismo,
 अष्टैश्वर्य-सिद्धिगळालेय् आदल्,  
 +++(मधु-विद्यातः→)+++वस्व्-आदि--पद-प्राप्ति--+++(ब्रह्म-समान-भोगार्थं लघुशरीरेण)+++ ब्रह्म-काय-निषेवणादिगळालेय् आदल्,  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
 
@@ -2230,6 +2307,7 @@ o por la entrada al cuerpo de Brahma y similares.
 भगवत्पर्यन्तोपासकानामपि
 प्रतिबन्धोस्तीत्यत्र दृष्टान्तमाह।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2237,6 +2315,8 @@ o por la entrada al cuerpo de Brahma y similares.
 चिऱैयिले+++(=कारागारतः)+++ +++(दुग्धादि)+++ ऎडुत्तुक् कै-नीट्टिऩ चेटिमार् पक्कलिले  
 कण्ण्-ओट्टम् उण्ड् आमाप् पोले  +++(5)+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
 
@@ -2331,6 +2411,7 @@ que lo atendieron mientras estaban en prisión.
 (सा।सं।) चेटिमार् जातिहीनास्सेवकस्त्रियः काल्दाऴप्पण्णि, मग्नान्कृत्वा अन्यपरराक्कियुम्,
 भगवद्विमुखान् कृत्वा ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2339,6 +2420,8 @@ que lo atendieron mientras estaban en prisión.
 तन्-मूल--भोगङ्गळिलुम्  
 काल्-ताऴप्+++(=स्थापनम्)+++ पण्णिय् आदल् अन्य-परर् आक्कियुम्,  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
 
@@ -2419,6 +2502,7 @@ que el objetivo final.
 काल् ताऴप्पण्णियादल् पादस्खलनं यथा भवति तथा वा प्रमाद सम्पाद्येत्यर्थ: विलक्का
 यिरुक्कुम्, निवारकं सत्तिष्ठेत् ।
 </details>
+</details>
 
 ### अप्राप्तिः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2426,6 +2510,8 @@ que el objetivo final.
 इप्पडिप् पल-मुखङ्गळाले  
 भगवत्-प्राप्तिक्कु विलक्क्+++(=अपगमनम्←विलक्षणम्?)+++ आय् इरुक्कुम्,  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
 
@@ -2495,6 +2581,7 @@ en el camino del logro de Bhagavān.
 
 ब्रह्मविद्यानिष्ठेष्वपि भगवन्निग्रहस्य भगवत्प्राप्तिविरोधित्वे दृष्टान्तमाह।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2505,6 +2592,8 @@ en el camino del logro de Bhagavān.
 अन्तरायम् उण्डाऩालुम्  
 इवऩ् संसारत्तैक् कडऩ्-दाऩ् आगाऩ्.
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
 
@@ -2630,6 +2719,7 @@ El Jīva no ha trascendido a Saṁsāra.
 (सा।स।) मुप्पत्तिरण्डिदि।  
 तुरवु, परिघा
 </details>
+</details>
 
 ## विलम्बः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2643,6 +2733,8 @@ El Jīva no ha trascendido a Saṁsāra.
 कल्पान्तर-मन्वन्तर-युगान्तर-जन्मान्तरादिगळिल्  
 ऎदिलेय् ऎऩ्ऱु तॆरियादु.+++(5)+++ 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
 
@@ -2730,11 +2822,14 @@ ya **sea** al final de un kalpa o de un manvantara o de un yuga.
 
 व्रुत्रासुरऩ्, क्षत्रबन्दु मुदलाऩोर् मिगवुम् ऎळिदाग, तामदम् इऩ्ऱि मोक्षम् सॆऩ्ऱऩर्। आग मोक्षम् इट्टुच् चॆल्लक्कूडिय विशेषमाऩ कर्मङ्गळै यार् इयऱ्ऱिऩर् ऎऩ्ऱु कूऱ इयलादु। इदु पोऩ्ऱु, मोक्षम् तामदिक्कुम्बडियाऩ सॆयल्गळ यार् सॆय्दऩर् ऎऩ्ऱुम् कूऱ इयलादु।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 आनुकूल्यम् मिगवुम् उण्ड् आय् इरुक्क वसिष्ठादिगळुक्कु विळम्बङ् काणा निऩ्ऱोम्.
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
 
@@ -2811,6 +2906,7 @@ Quien **actuó** de tal manera que le **agradara** a Dios,
 भगवन्निग्रहविशेषफलमूलतया वाच्य मित्यभिप्रेत्याज्ञातिलङ्घनहेतुक भगवन्निग्रहस्यैव प्राप्ति विरोधित्वं यदुक्तं
 तदेव दृढयति आनुकूल्य
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2818,6 +2914,8 @@ Quien **actuó** de tal manera que le **agradara** a Dios,
 वृत्र--क्षत्र-बन्धु-प्रभृतिगळुक्कुक्  
 कडुग+++(=रवेण)+++ मोक्षम् उण्डागक् काणा निऩ्ऱोम्.+++(4)+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
 
@@ -2875,12 +2973,15 @@ alcanzó mokṣa sin ningún retraso.
 
 कडुग शीघ्र काणानिऩ्ऱोम्, ॥।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 आदलाल् विळम्ब-रहित-मोक्ष-हेतुक्कळ् आऩ सु-कृत-विशेषङ्गळ्  
 आर् पक्कलिले किडक्कुम् ऎऩ्ऱुऩ् दॆरियादु. 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
 
@@ -2944,12 +3045,15 @@ Eso conduciría a mokṣa sin demora.
 आर्बक्कलिले
 किडक्कुम् कस्य समीपे विद्यते ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 विळंब-हेतुव् आऩ निग्रहत्तुक्कुक् कारणङ्गळ् आऩ दुष्-कर्म-विशेषङ्गळुम्  
 आर् पक्कलिले किडक्कुम् ऎऩ्ऱुम् तॆरियादु.  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
 
@@ -3031,8 +3135,11 @@ que causa demora.
 
 प्राप्ति विरोधि परिहार प्रकार
 </details>
+</details>
 
 ## शरणागतिः
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 SARAŅĀGATI THE ONLY MEANS OF GETTING RID OF THESE HINDRANCES:
@@ -3042,6 +3149,7 @@ SARAŅĀGATI THE ONLY MEANS OF GETTING RID OF THESE HINDRANCES:
 
 Saraņāgati - El único medio  
 para deshacerse de estos obstáculos:
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3056,6 +3164,8 @@ para deshacerse de estos obstáculos:
 +++(इन्द्रिय-मन-आदि-)+++वशी-कार्य-परंपरैयै वगुत्तव्+++(=विभक्त)+++ इडत्तिल्  
 श्री-भाष्य-कारर् अरुळिच् चॆय्दार्.
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
 
@@ -3225,6 +3335,7 @@ deben controlarse como se indica en Kaṭha Upaniṣad [^f133].
 **मोक्षत् तडैक्कु शरणागतिये वऴि**  
 मोक्षम् अडैवदऱ्कुत् तडैयाग उळ्ळवऱ्ऱिल् मुदऩ्मैयाग उळ्ळदु भगवाऩिऩ् आणैगळै मीऱुवदाल्, अवऩ् अळिक्कुम् तण्डऩैगळे आगुम्। इदुवे सङ्गिलि पोऩ्ऱुळ्ळ तॊडर्चियाऩ तुऩ्बङ्गळिऩ् अडिप्पडैक् कारणमागिऱदु। इदऩै विलक्कुवदु ऎप्पडि? इदऩै भगवत् रामानुजर् कूऱुगैयिल् - तस्य स वसीगरणम् तच्चरणागदिरेव - इन्दत् तुऩ्बङ्गळ् नीङ्ग, ऎम्बॆरुमाऩै वसप्पडुत्तुवदे आगुम्, अदऱ्काऩ वऴि, अवऩैच् चरणागदि अडैवदे आगुम् - ऎऩ्ऱु मिगवुम् तॆळिवागक् कूऱिऩार्। इदऩै अवर्, कड उपनिषत्तिल् पुलऩ्गळ्, मऩम् पोऩ्ऱवऱ्ऱै अडक्कुम् वरिसै कूऱुम् इडत्तै विळक्कुम्बोदु कूऱुगिऱार्।
 </details>
+</details>
 
 ## रहस्य-त्रयोक्तिः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3234,6 +3345,8 @@ deben controlarse como se indica en Kaṭha Upaniṣad [^f133].
 नमस्सुक्कळिल् म-कारङ्गळिल् षष्ठिगळालुम्,  
 "सर्व-पाप"-शब्दत्तालुम् अनुसन्धित्तु  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
 
@@ -3362,12 +3475,15 @@ y también en las palabras
 
 पॊरुळ् ऒऩ्ऱु ऎऩ निऩ्ऱ पूमगळ्नादऩ् अवऩडि सेर्न्दु अरुळ् ऒऩ्ऱुम् अऩ्बऩ् अवऩ् कॊळ् उपायम् अमैन्द पयऩ् मरुळ् ऒऩ्ऱिय विऩैवल् विलङ्गु ऎऩ्ऱु इवै ऐन्दु अऱिवार् इरुळ् ऒऩ्ऱु इलावगै ऎऩ् मऩम् तेऱ इयम्बिऩरे
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 संसारत्तिल् अडिच्+++(=पाद)+++-चूट्टाले+++(=तापेन)+++ पेऱ्ऱुक्कु+++(=पुरुषार्थाय)+++ उऱुप्प्+++(=कारणम्)+++ आऩ वऴिगळिले  
 त्वरिक्क प्राप्तम्.
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
 
@@ -3494,4 +3610,5 @@ el camino que conduce a la dicha.
 
 मद्गुरवो ममाविळम्बितप्राप्त्युपायपरिग्रहप्रतिबन्धकाज्ञाननिवृत्तये निस्संशयं मच्चित्तारूढतयैव
 इमानर्थानुपदिदिशुरित्युपकारं स्मरन्नधिकारार्थं गाधया सङ्गृह्णाति पॊरुळ् इति, ॥।
+</details>
 </details>

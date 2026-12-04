@@ -1,7 +1,8 @@
 +++
 title = "०३ अधिकारः"
-
 +++
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>English</summary>
 
@@ -11,6 +12,7 @@ COMPETENCE: PRAPATTI IS OPEN TO ALL (CASTES).
 <details><summary>Español</summary>
 
 COMPETENCIA: PRAPATTI ESTÁ **ABIERTA** A TODOS (CASTOS).
+</details>
 </details>
 
 ## शङ्का
@@ -23,6 +25,8 @@ COMPETENCIA: PRAPATTI ESTÁ **ABIERTA** A TODOS (CASTOS).
 आगैयालिदु सर्वाधिकारम् आग कूडुमोव्? 
 ऎऩ्ऱु सिलर् विचारिप्पार्गळ्। 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -166,6 +170,7 @@ Todos (de todas las castas) **están calificados** para **realizarlo**? "
 
 उपासनम् पोऩ्ऱवै सूत्रर्गळ् अल्लाद मऱ्ऱ मूऩ्ऱु वर्णत्ताल् मट्टुमे कैक्कॊळ्ळक् कूडियदु, मऱ्ऱवर्गळुक्कु अन्दत् तगुदि इल्लै ऎऩ्ऱु श्रीभाष्यत्तिऩ् अबसूत्रादिगरणत्तिल् तीर्माऩम् सॆय्यप्पट्टदु; आऩालुम् वेदङ्गळिल् कूऱप्पडुम् उण्मैयाऩ वसऩङ्गळ् पोऩ्ऱु, प्रपत्तियुम् अऩैवरुक्कुम् तगुदियाऩ ऒऩ्ऱे आगिऱदु। आगवे इन्द प्रपत्तियै अवरवर्गळिऩ् तगुदिक्कु एऱ्प वेदङ्गळिल् उळ्ळ मन्त्रङ्गळिऩ् अडिप्पडैयिलो अल्लदु तन्द्रङ्गळिल् उळ्ळ मन्त्रङ्गळ् मूलमागवो यार् वेण्डुमाऩालुम् कैक्कॊळ्ळ ऎन्दविदमाऩ विरोदमुम् इल्लै। कागङ्गळ् कूड प्रपत्ति सॆय्दऩ ऎऩ्ऱु नाम् शास्त्रङ्गळ् मूलम् अऱियलाम्।
 </details>
+</details>
 
 ## श्रुतिः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -176,6 +181,8 @@ Todos (de todas las castas) **están calificados** para **realizarlo**? "
 
 ऎऩ्ऱ् ओदुगिऱ श्वेताश्वतर-श्रुति-बलत्ताले परिहृतम्। 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -260,6 +267,7 @@ Lo que **dice** que el gobernante supremo **es** el **salvador** de todos.
 [[P2201]]
 
 </details>
+</details>
 
 ## पुराणादि
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -268,6 +276,8 @@ Lo que **dice** que el gobernante supremo **es** el **salvador** de todos.
 
 > ‘‘सर्वलोकशरण्याय’’(रामायणम् युद्धकाण्डः १७-१५), 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -327,6 +337,7 @@ Esta verdad **se confirma** por pasajes expositivos como los siguientes:
 [[P2202]]
 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -338,6 +349,8 @@ Esta verdad **se confirma** por pasajes expositivos como los siguientes:
 
 इत्य्-आद्य्-उपबृंहणङ्गळालुम्
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -448,6 +461,7 @@ y **quién elimina** el sufrimiento de aquellos que **realizan** Prapatti ".
 (२) **"सर्व-योग्यं** - समस्तरिगू शरण्यनागिरलु योग्यनु, दयादि-कल्याण-गुणगळिन्दलू, सर्व-शेषियागिरुवदरिन्दलू, शरणागत-परिपालनादि--व्रतदिन्दलू योग्यनु, सर्व-योग्यनागिद्दरू, तुम्बा कष्ट-साध्यनो ऎन्दरॆ, **अनायासम्** - एनॊन्दू आयासविल्लदॆ सिद्धोपायनु, हागॆ सुलभनादरू प्रमादवेनादरू उण्टो ऎन्दरॆ, **अ-प्रमादम्** - एनॊन्दू प्रमादविल्लदिरुववनु, **अनूपमं** - तनगॆ समरु यारू इल्लदवनु, अ-सदृशनु, **प्रपन्नार्ति-हरं** - प्रपन्नन क्लेशगळन्नॆल्ला अपहरिसुववनु ऎन्दरॆ होगलाडिसुववनु इन्तह, **विष्णुं** - विष्णुवन्नु, **शरणं गन्तुम् अर्हसि** - शरणु हॊन्दलु योग्यनु, इल्लियू **सर्व-योग्यम्** ऎन्दिरुवदरिन्द, **सर्वस्य शरणम्** ऎम्ब श्रुत्य्-अर्थवु उपब्रह्मण माडल्पट्टितु." इल्लि **अनायासम्, अप्रमादम्, अनूपमम्** ऎम्ब विशेषणगळु विष्णुविगॆ सम्बन्धिसिदवादरू, अन्तह विष्णुवन्नु **शरणं गन्तुम्** ऎन्दु हेळिरुवदरिन्द शरण-शब्दक्कू विशेषणगळॆन्दु भाविसि, आ विष्णुविनल्लि प्रपदनवू कूड अनायास, अप्रमाद अनूपमम् ऎन्दु भाविसबहुदु; **इत्य्-आद्य्-उपब्रह्मणङ्गळालुम्** - इवे मॊदलाद उपब्रह्मणगळिन्दलू, 
 
 </details>
+</details>
 
 ## पाञ्चरात्रम्
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -461,6 +475,8 @@ y **quién elimina** el sufrimiento de aquellos que **realizan** Prapatti ".
 
 ऎऩ्ऱु सॊल्लुगिऱ श्रीसात्त्वत-वचनत्तालुम्, 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -507,6 +523,7 @@ Las tres castas que **comienzan** con los kṣatriyas y **terminan** con los Ś�
 [[P2203]]
 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -518,6 +535,8 @@ Las tres castas que **comienzan** con los kṣatriyas y **terminan** con los Ś�
 
 ऎऩ्ऱुञ् जॊल्लुगिऱ सनत्-कुमार-संहिता-वचनत्तालुम् दृढी-कृतम्। 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -584,8 +603,11 @@ a pesar de que **es** un patricidio o un matricidio ".
 [[P2204]]
 
 </details>
+</details>
 
 ## निगमनम्
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>विजय-राघवः (क) - अवतारिका</summary>
 
@@ -607,6 +629,7 @@ a pesar de que **es** un patricidio o un matricidio ".
 
 3) त्रयाणाङ्क्षत्पियादीनां प्रपन्नुनाञ्चतत्वतः ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -614,6 +637,8 @@ a pesar de que **es** un patricidio o un matricidio ".
 उपासनम् त्रैवर्णिकाधिकारम् आग  
 अपशूद्राधिकरणत्तिले समर्थितमाऩालुम् 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -701,12 +726,15 @@ se **ha determinado** como un ajuste (solo) para las tres castas superiores en l
 **आगैयाल्** - श्रुति-वाक्य-बलदिन्दलू, अदन्नु समर्धिसि हेळिरुव संहिता-वाक्य-प्रमाणगळिन्दलू, प्रपत्तिगॆ सर्वाधिकारत्ववु तोरिबरुवदरिन्द, उपासनवु, **त्रैवर्णिकाधिकारमाग** - ब्राह्मण-क्षत्रिय-वैश्य मूरु वर्णदवरिगॆ मात्रवे अधिकारविरुव हागॆ, व्यास-सूत्रगळ अपशद्राधिकरणदल्लि **समर्थितमानालुम्** - साधिसल्पट्टिद्दरू, 
 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वैदिकङ्गळ् आऩ सत्य-वचनादिगळ् बोले  
 प्रपत्तियुम् सामान्य-धर्मम् आगैयाले  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -764,6 +792,7 @@ Así también Prapatti **es** un dharma común a todos
 **वैदिकङ्गळान** - वेददल्लि हेळिरुव, **सत्य-वचनादिगळ् पोले** - **"सत्यं वद धर्मं चर"** (तै. शीक्षावल्लि) इत्यादि-वाक्यगळ हागॆ, प्रपतियू कूड, **सामान्य-धर्ममागैयालॆ** - ऎल्लावर्णदवरिगू अन्वयिसुव धर्मवादुदरिन्द, 
 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -771,6 +800,8 @@ Así también Prapatti **es** un dharma común a todos
 तान्त्रिक-मन्त्रादिगळालेय् आदल्  
 सर्वरुक्कुम् प्रपत्त्य्-अनुष्ठानत्तुक्कु विरोधम् इल्लै। 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -846,8 +877,11 @@ sin ninguna violación de propiedad.
 ऎम्ब श्लोकदल्लि **अन्य-वाक्यैः** ऎम्बुदरिन्द तोरिबरुव अदे अर्थगर्भितवाद इतर-वाक्यगळु सूचिसल्पट्टवु. द्वयदल्लि हेगो हागॆये मूल-मन्त्रद विषयदल्लू स्त्री-शूद्रादिगळ विषयदल्लि स्वल्प व्यत्यासदिन्द उपदिश्यवु. 
 
 </details>
+</details>
 
 ## पुराणान्तरम्
+
+<details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>विजय-राघवः (क) - अवतारिका</summary>
 
@@ -855,11 +889,14 @@ sin ninguna violación de propiedad.
 मुन्दॆ तिर्यग्-जन्तुगळिगू अधिकार उण्टॆन्दु भगवद्-उक्तियन्ने प्रमाणवागि उदाहरिसि कैमुतिक-न्याय-प्रकार शूद्ररिगॆ अधिकार उण्टे उण्टॆन्दु स्थापिसुत्तारॆ. 
 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 काकादिगळुम् +++(गजेन्द्रं च → अव्यक्त-वादिनः)+++ प्रपन्नर् आग शास्त्रङ्गळिले केळा निऩ्ऱोम्। 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -898,6 +935,7 @@ We have heard, in the śastras, of even such beings as crows performing prapatti
 [[P2207]]
 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -910,6 +948,8 @@ We have heard, in the śastras, of even such beings as crows performing prapatti
 ऎऩ्ऱु भगवद्-आश्रयण-मात्रं सर्व-साधारणम् आग  
 शरण्यऩ् ताऩुम् अरुळिच् चॆय्दाऩ्।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -1013,6 +1053,7 @@ Aquí la **búsqueda** del Señor para la **protección** de Bhakti o Prapatti s
 
 आगवे प्रपत्ति ऎऩ्बदु सरणम् अडैयत् तक्कवऩाग उळ्ळ सर्वेच्वरऩैप् पऱ्ऱि अऱिन्दवर्गळुक्कुम्, शरणागति कुऱित्तु अऱिन्दवर्गळुक्कुम्, वेऱु उपायङ्गळैक् कैक्कॊळ्ळामल् उळ्ळवर्गळुक्कुम् – अवर्गळ् ऎन्द वर्णत्तिऩराग इरुन्दालुम् एऱ्पुडैयदे ऎऩ्बदिल् ऎन्दविदमाऩ ऐयमुम् इल्लै।
 </details>
+</details>
 
 ## उपासनाधिकारः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1022,6 +1063,8 @@ Aquí la **búsqueda** del Señor para la **protección** de Bhakti o Prapatti s
 
 ऎऩ्ऩुम् इडम् 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -1090,6 +1133,7 @@ El final del curso **puede ser alcanzado** por hombres en los cuerpos de cualqui
 **उपासनत्तुक्कुम् प्रारम्भम्** - उपासनक्कॆ प्रारम्भवु, **त्रैवर्णिक-शरीरत्तिलेयानालुम्** - ब्राह्मण-क्षत्रिय-वैश्य--जन्मवन्नॆत्तिद शरीरदिन्द मात्रवे आदरू, **अवसानम्** - आ उपासनक्कॆ अन्त्यवु, **सर्व-शरीरत्तालुम् कूडुम्** - स्त्री-शूद्रादि याव जन्मवन्नॆत्तिद शरीरदिन्दलेयागलि समस्तरिगू आगबहुदु, **ऎन्नुमिडम्** - ऎन्नुव सन्दर्भदल्लि अदक्कॆ प्रमाणवन्नु उदाहरिसुत्तारॆ :- 
 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1101,6 +1145,8 @@ El final del curso **puede ser alcanzado** por hombres en los cuerpos de cualqui
 
 ऎऩ्ऱु श्री-विष्णु-धर्मत्तिले सॊल्लप् पट्टदु। 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -1189,6 +1235,7 @@ y **alcanzó** Mukti por Bhakti a Bhāgavatas y Bhagavān.)
 ऎन्दु आत्म-समाधि-शब्दवन्नु प्रयोगिसिरुत्तारॆ. समाधि-शब्ददिन्द अष्टाङ्ग-योगवु हेळल्पट्टिल्लवु; आसनादिगळिल्लदॆ तद्--एक-ध्यानवु हेळल्पट्टितु. आदरॆ अदक्कॆ अङ्गवागि यज्ञादि-कर्मगळ स्थानदल्लि तम्म गुरुवाद मतङ्ग-महर्षिय शुश्रूषॆयन्निट्टुकॊण्डिद्दळु. इल्लि हेळिरुव पुण्य-स्थानवु पुनरावृत्ति-रहितवाद अक्षय-लोकवाद परम-पदवे. शबरी-विदुरादिगळिगॆ निरतिशयवाद ज्ञान-दीप्ति इद्दुदरिन्द आत्म-ज्ञान-मूलक परमात्म-ध्यानदिन्द मोक्षवु लभिसितु ऎम्ब तात्पर्यवु.
 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1197,6 +1244,8 @@ y **alcanzó** Mukti por Bhakti a Bhāgavatas y Bhagavān.)
 विशेष-वचन प्राबल्यत्तालुम्  
 इप्-प्रपदनम् सर्वर्क्कुम् योग्यम्। 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -1310,12 +1359,15 @@ ERY NE SENS NESS ऎं जा अचै BB ENN च्ट इं फय इ च�
 
 1) कुलङ्गळाय वीरिरण्डिल् ऒन्रिलुं पिरन्दिलेन् नॆलङ्गळाय नरैलैहळ् नालिलुं नॆविन्रिलेन् । पुलन्न ळैन्दुंवॆन्रि लेन् हॊरियिलेन्' पुनिदा निन्निलङ्गु पादमन्ति मत्तोर्. पट्टिलेन्. ऎम्मीशने तिरुच्चन्दविरुत्तम् 90 ब्राह्मण क्षत्रिय वैश्य शूद्ररॆम्ब नाल्कु जातिगळल्लि हुट्टलिल्ल क्षेमवन्नुण्टु. माडुव नाल्कु वेदगळन्नु अभ्यसिसलिल्ल. पञ्चेन्द्रियगळन्नु जयसलिल्ल शब्दादि विषयगळ आस्वादनदल्लि सिक्किकॊण्डिद्देनॆ. हीगॆ आगतिकनाद नन्नन्नु निन्न पादस्पर्शदिन्द पवित्रनन्नागि माडबल्लवने, निन्न प्रकाशवाद पादगळल्लदॆ बेरॆ आश्रयवऎल्ल.
 </details>
+</details>
 
 ## आकिञ्चन्यादि-प्राधान्यम्
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 आऩबिऩ्बु इदु-तऩक्कु विशेषित्तु वेण्डुम् अधिकारांशमुम् मुऩ्बे सॊऩ्ऩोम्।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -1362,6 +1414,7 @@ ya lo **han descrito**.
 [[P2211]]
 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1370,6 +1423,8 @@ ya lo **han descrito**.
 नाधिकारः प्रपत्तेस् स्याद्  
 आकिञ्चन्यम् अनाश्रितः ॥   
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -1480,6 +1535,7 @@ La única calificación que **es** esencial **es** ākiñcanya, incapacidad para
 [[P2212]]
 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1489,6 +1545,8 @@ La única calificación que **es** esencial **es** ākiñcanya, incapacidad para
 
 ऎऩ्गिऱ पाट्टिलुम्, 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -1539,6 +1597,7 @@ para **permitirme realizar** dharma ",
 **इव्वर्थत्तै** - ई अभिप्रायवन्नु तिरुमळिशैयाळ्वारवरु रचिसिद तिरुच्चन्दविरुत्तदॆ **"कुलङ्गळाय"** - (तिरुच्-छन्दविरुत्तम् ९०) ऎम्बुव पाशुरदल्लू 
 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1546,6 +1605,8 @@ para **permitirme realizar** dharma ",
 
 ऎऩ्गिऱ श्लोकत्तिलुङ् गण्डु कॊळ्वदु। 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -1624,6 +1685,7 @@ Estoy **hundido** en Saṁsāra;Y me **voy** a bajar ".
 इन्तह महा-ज्ञान--निधिगळ वंशदल्लि हुट्टिरुवागले उपायावलम्बनवन्नु माडि ई ज्ञान-सागरवन्नु दाटदे आ समद्रदल्ले मुळुगिरुत्तेनॆ; हीगॆ यावुदॊन्दू गतियिल्लदॆ अकिञ्चननाद ननगॆ, **हे शरण-द** नीने परम-कृपया ऒन्दुपायवन्नु तोरि सिद्धोपायनागि ई समुद्रदल्लि मुळुगिरुव नन्नन्नु कृपया कैहिडिदु ऎत्ततक्कद्दॆन्दु तम्म आकिञ्चन्यवन्नु प्रदर्शिसिरुत्तारॆ. मुन्दिन श्लोकवाद **"अमर्यादः"** ऎम्बल्लू कूड आकिञ्चन्यवे हेळल्पट्टिरुत्तदॆ. **"शरण-द"** ऎन्दु सम्बोधनॆयिरुवदरिन्द सर्वाधिकारत्ववू सूचितवु. आकिञ्चन्य-मात्र आवश्यकवॆम्ब भाववु. महा-कुल--प्रसूतत्ववू कूड कार्यकारियागुवदिल्लवॆम्ब भाववु. उपासनादिगळिगॆ तानु अ-शक्तनॆम्ब आकिञ्चन्य-मात्रवे अधिकारवॆन्दु तावु इष्टु दूर उपपादिसिद अभिप्रायवन्ने निगमनमाडि हेळुत्तारॆ - 
 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1631,6 +1693,8 @@ Estoy **hundido** en Saṁsāra;Y me **voy** a bajar ".
 आकिञ्चन्यादिगळ्-उडैय सर्व-जातीयर्क्कुम्  
 प्रपत्त्यधिकारम् सिद्धम्। 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -1711,4 +1775,5 @@ y **posee** también ākiñcanya y similares.
 
 [[P2214]]
 
+</details>
 </details>

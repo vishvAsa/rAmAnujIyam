@@ -10,6 +10,8 @@ title = "१० उपसंहारः"
 +++(प्रायश्चित्ताचिकीर्षा-रूप-)+++ इळैदा निलै **सॆगव्**+++(=नाशाय)+++ ऎङ्गळ्-पिराऩ्-अरुळ्-+तेन् **ऎऴुमे**+++(=जृम्भेत [वक्ष्यमाण-रीत्या])+++. (25 )
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>नीलमेघः (सं)</summary>
 
 [[१५१]] 
@@ -236,6 +238,7 @@ Sobre la falta de discriminación (aviveka) que les **da lugar** a ellos.
 
 इळ्ळॆ तानि शकवॆङ्गळ् पिरानरुत्तेनॆ मे ॥ २५ ॥ प्रारब्धतर पूरैपाप मखिलं प्रामादिकं चोत्तरम् । न्यासेन कृपय ननभ्युपगत प्रारब्ध खण्डञ्च नः ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः (सं॰प॰)</summary>
 
@@ -244,6 +247,8 @@ Sobre la falta de discriminación (aviveka) que les **da lugar** a ellos.
 धी-पूर्वोत्तर-पाप्मनाम् **अजननाज्**, जाते ऽपि तन्-**निष्कृतेः**,  
 कौटिल्ये सति **शिक्षयाप्य् अनघयन् क्रोडी करोति** प्रभुः ॥ ४१ ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>English</summary>
 
@@ -424,6 +429,7 @@ y el Señor (entonces) **se llevará** la Prapanna a sí mismo.
 सर्वेश्वरनु हीगॆ प्रपन्ननल्लिरुव परम-वात्सल्यदिन्द आतन सर्व-पुण्य--पापगळन्नॆल्ला तॊलगिसि परिशुद्धनन्नागि माडि तन्न दिव्य-वैकुण्ठदल्लिरुवदक्कॆ योग्यतॆयन्नुण्टु माडि, आतनु माडुव कैङ्कर्यवन्नु स्वीकरिसुत्तानॆम्बुवदु ई श्लोक-तात्पर्यवु. 
 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -433,6 +439,8 @@ y el Señor (entonces) **se llevará** la Prapanna a sí mismo.
 अपराधपरिहाराधिकारः अष्टादशः ॥  
 श्रीमते निगमान्तमहादेशिकाय नमः ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -522,4 +530,5 @@ y el Señor (entonces) **se llevará** la Prapanna a sí mismo.
 इति श्रीमद्रहस्यत्रयसारद अपराधपरिहाराधिकारक्कॆ “सारचन्द्रिका” व्याख्यानवु समाप्त श्रीमते निगमान्त महादेशिकाय नमः
 
 श्रीयॆ नमः
+</details>
 </details>

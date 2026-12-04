@@ -1,6 +1,5 @@
 +++
 title = "०५ उपसंहारः"
-
 +++
 
 <details open><summary>विश्वास-प्रस्तुतिः (त॰प॰)</summary>
@@ -10,6 +9,8 @@ title = "०५ उपसंहारः"
 **मूण्ड्**+++(=उद्युज्य)+++ ऒऩ्ऱिऩ्+++(ल्)+++ मूल-विऩै+++(=कर्म)+++ माऱ्ऱुदलिऩ् - मुकुन्दऩ् अडि  
 **पूण्ड्**+++(=योगम्)+++-अऩ्ऱि मऱ्ऱ्-ओर् पुगल् ऒऩ्ऱ् इलैय् ऎऩ **निऩ्ऱऩरे**. // 15 //
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -220,6 +221,7 @@ than seeking the feet of Mukunda for refuge.
 
 प्रपन्नादषां न दिशति मुकुल्लॊ
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः (सं॰प॰)</summary>
 
@@ -228,6 +230,8 @@ than seeking the feet of Mukunda for refuge.
 विलम्बेन **प्राप्तिर्** भजन-सुखम् एकस्य विपुलं,  
 +++(प्रपत्तेः→)+++ परस्याशु **प्राप्तिः** +++(उत्तरकृत्यापूर्णतादेः)+++ परिमित-रसा जीवित-दशा ॥ २१ ॥+++(5)+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -425,6 +429,7 @@ will be limited and of short duration.
 
 ऎऩ्बदु तामदमागवे उण्डागुम्। आऩाल् अवऩुक्कुप् पक्ति मूलमागक् किट्टुम् भगवत् अनुभवम् इन्द उलगिल् नीण्ड नाट्कळ् नीडिक्कुम्। मऱ्ऱवऩुक्कु मोक्षम् ऎऩ्बदु उडऩडियागक् किट्टुम्। आऩाल् उयिरुडऩ् उळ्ळ कालम् ऎऩ्बदु कुऱैवाग उळ्ळदाल्, कैङ्कर्य इऩ्बमुम् कुऱैवागवे इरुक्कुम्।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -435,6 +440,8 @@ will be limited and of short duration.
 श्रीमते निगमान्तमहादेशिकाय नमः ॥
 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -502,4 +509,5 @@ will be limited and of short duration.
 श्रीम
 
 प्रियॆ नमः
+</details>
 </details>

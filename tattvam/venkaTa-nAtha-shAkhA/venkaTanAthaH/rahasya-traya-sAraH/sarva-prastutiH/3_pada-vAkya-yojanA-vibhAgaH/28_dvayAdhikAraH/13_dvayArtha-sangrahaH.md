@@ -2,6 +2,8 @@
 title = "१३ द्वयार्थ-सङ्ग्रहः"
 +++
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 THE PURPORT OF DVAYA:
@@ -11,11 +13,14 @@ THE PURPORT OF DVAYA:
 
 EL SIGNIFICADO DE DVAYA:
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इप्-पडि द्वयत्तिल् पदङ्गळिल् अडैवे शब्दार्थस्वभावङ्गळाले 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -109,6 +114,7 @@ por la naturaleza de las palabras realmente **utilizadas** y del significado **i
 
 पॆऱुवदऱ्काऩ प्रार्त्तऩै, अऩैत्तुविदमाऩ कैङ्कर्यङ्गळैयुम् अडैदल्, नमक्कु विरुप्पम् अल्लादवै अऩैत्तुम् नम्मै विट्टु विलगुदल्, इव्विदम् विलगिय अऩैत्तुम् मीण्डुम् उण्डागामल् इरुत्तल् (अल्लदु अवै तॊडक्कम् मऱ्ऱुम् मुडिवुडऩ् अऴिदल्), सर्वेच्वरऩुडैय विरुप्पत्तिऱ्कुम् आणैक्कुम् एऱ्प जीवात्मा सॆयलाऱ्ऱियबडि उळ्ळ निलै, मोक्षम् पॆऱ्ऱ पिऩ्ऩरुम् सर्वेच्वरऩुडैय विरुप्पत्तिऱ्कुम् आणैक्कुम् एऱ्प जीवात्मा इऩ्बङ्गळै अनुभवित्तबडि उळ्ळ निलै – पोऩ्ऱवै आगुम्। इवै मट्टुम् अल्लामल् त्वयत्तिऩ् मूलम् वॆळिप्पडुम् मेलुम् इरण्डु मुख्यमाऩ विषयङ्गळ् – चित्तमागवुम् (सर्वेच्वरऩ् मऱ्ऱुम् पॆरियबिराट्टि), सात्यमागवुम् (प्रपत्ति) उळ्ळदाऩ उपायम् मऱ्ऱुम् चित्तमागवुम् (सर्वेच्वरऩ् मऱ्ऱुम् पॆरियबिराट्टि), सात्यमागवुम् (कैङ्कर्यम्) उळ्ळदाऩ इलक्कु – ऎऩ्बवै आगुम्।
 </details>
+</details>
 
 ## श्रीमत्
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -116,6 +122,8 @@ por la naturaleza de las palabras realmente **utilizadas** y del significado **i
 +++(श्री-साहित्येन)+++ पुरुष-कार-योगम्,  
 अदिऩ् नित्यत्वम्, 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -156,11 +164,14 @@ siendo la **(asociación)** eterna,
 **(१) पुरुषकार-योगम्**- इदु **श्रीमन्-नारायण-चरणौ** ऎम्बल्लिरुव श्री-शब्दार्थवु; मतुप्-प्रत्ययदिन्द योगवु बोधितवु. श्रयते भगवन्तम् इति श्रीः ऎम्ब व्युत्पत्तियिन्द पुरुषकारत्ववु सूचितवु. **(२) अदिन् नित्यत्वम्** - लक्ष्मियु अनपायिनियागि अ-पृथक्-सिद्ध-विशेषळागि भगवन्तनॊन्दिगॆ इरुत्ताळॆम्बुदू मतुप्-प्रत्ययदिन्द तोरिबरुवदरिन्द अदर नित्यत्ववु ऎर्पट्टितु. 
 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 +++(श्री-साहित्येन)+++ उपायवैशिष्ट्यम्, 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -186,6 +197,7 @@ siendo la **(asociación)** eterna,
 
 उपायवैशिष्ट्यम्, 
 </details>
+
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
 उपायवैशिष्ट्यम् - उपायमाऩ भगवाऩुक्कु श्रीवैशिष्ट्यम्, इदुवुम् मतुबर्थम्। 
@@ -209,12 +221,15 @@ siendo la **(asociación)** eterna,
 **(३) उपाय-वैशिष्ट्यम्** - श्रीयते चेतनैः, चेतनरिन्द आश्रयिसल्पडुवळु इत्य्-आदि--श्री-शब्दार्थदिन्द भगवन्तनॊन्दिगॆ उपाय-भूतळॆम्बुदु व्यक्तवु; **"लक्ष्म्या सह हृषीकेशो"** ऎम्बल्लि हेळिरुव हागॆ. 
 
 </details>
+</details>
 
 ## नारायण
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 शरण्य-गुण-पूर्णत्वम्, 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -253,11 +268,14 @@ el Salvador **siendo** pleno y perfecto en Sus cualidades,
 **(४) शरण्य-गुण-पूर्णत्वम्** - श्रीमन्-नारायणनु कल्याण-गुण-गण-पूर्णनॆम्बुदु, नारायण-शब्दद नार-शब्ददल्लि अन्तर्गतवाद अर्थवु. 
 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 +++(जीवेश्वरयोः)+++ सम्बन्ध-विशेषम्, 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -300,12 +318,15 @@ y el de **ser** śeṣa y śeṣī),
 **(५) सम्बन्ध-विशेषम्** - नारायण-शब्दद तत्-पुरुष-समासदिन्द तोरुव अर्थदल्लि, **नाराणाम् अयनम्.** 
 
 </details>
+</details>
 
 ## चरणौ
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 दिव्य-मङ्गल-विग्रह-योगम्, 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -348,11 +369,14 @@ Iśvara **tiene** una forma divina y auspiciosa,
 **(६) दिव्य-मङ्गल-विग्रह-योगम्** - इदु चरण-शब्ददल्लि तोरुव अर्थवॆन्दु हिन्दॆये उपपादितवु. 
 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अदिल् शेष-भूतऩ् इऴियुन् तुऱै+++(=मार्गः)+++, 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -391,11 +415,14 @@ el śeṣa **haciendo** su **acercamiento** al Señor, en esta forma divina,
 **(७) अदिल् शेष-भूतनिळियुम् तुरै** - इदू चरण-शब्ददल्लि तोरुव अर्थवु. 
 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अदिऩ् उपायत्व-प्रकारम्, 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -427,12 +454,15 @@ cómo (la forma divina y auspiciosa del Señor) **se vuelve** el upāya;
 **(८) अदिल् उपायत्व-प्रकारम्** - आ दिव्य-मङ्गळ-विग्रहदल्लि उपाय-भावद प्रकारवु. इदु शरण-शब्दार्थवु. 
 
 </details>
+</details>
 
 ## शरणम् प्रपद्ये
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वशीकरण-विशेषम्, तत्परिकरङ्गळ्, 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -472,11 +502,14 @@ la manera de **ganar** la gracia del Señor, sus accesorios,
 [[P3723]]
 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अधिकारि-विशेषम्, 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -497,6 +530,7 @@ el adhikārī competente para adoptar el upāya;
 
 अधिकारिविशेषम्, 
 </details>
+
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
 अधिकारिविशेषम् - इदु उत्तमऩिल् शाब्दम्। 
@@ -507,6 +541,7 @@ el adhikārī competente para adoptar el upāya;
 **(११) अधिका-रिविशेषवू** सह प्रपद्ये ऎम्बल्ले हेळल्पट्टितु. 
 
 </details>
+</details>
 
 ## श्रीमत्
 
@@ -514,6 +549,8 @@ el adhikārī competente para adoptar el upāya;
 
 प्राप्य-+++(श्री-)+++वैशिष्ट्यम्, 
 </details>
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>नीलमेघः (सं)</summary>
 
 प्राप्य-+++(श्री-)+++वैशिष्ट्यम्, 
@@ -556,12 +593,15 @@ cómo el fin a **alcanzar** es el Señor con Su atributo Śrī,
 **(१२) प्राप्य-वैशिष्ट्यम्** - उत्तर-खण्डद श्रीमते नारायणाय ऎम्बल्लि सूचितवु. 
 
 </details>
+</details>
 
 ## नारायण
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 गुण-विभूति-विशिष्ट-प्राप्यत्वम्, 
 </details>
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>नीलमेघः (सं)</summary>
 
 गुण-विभूति-विशिष्ट-प्राप्यत्वम्, 
@@ -597,12 +637,15 @@ cómo el objeto de **logro** (el Señor) **está dotado** de cualidades y vibhū
 **(१३) गुण-विभूति-विशिष्ट-प्राप्यत्वम्** - इदू नारायणाय ऎम्बल्लि तोरिबरुव अर्थवे. 
 
 </details>
+</details>
 
 ## चतुर्थी
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कैङ्कर्य-प्रतिसम्बन्धित्वम्, 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -646,12 +689,15 @@ cómo el Señor y Śrī **son** los **destinatarios** con derecho a (nuestro) **
 **(१४) कैङ्कर्य-प्रतिसम्बन्धित्वम्** - चतुर्थिय अर्थवु. 
 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कैङ्कर्य-प्रार्थऩै,  
 सर्व-विध-कैङ्कर्य-लाभम्, 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -696,6 +742,7 @@ la **obtención** de todas las formas de **servicio**,
 **(१५) कैङ्कर्य-प्रार्थनै** - श्रीमते नारायणाय **भवेयम्** ऎन्दु अध्याहार माडिकॊळ्ळुवदरिन्द उण्टागुत्तदॆ. **(१६) सर्व-विध-कैङ्कर्य-लाभम्** - मेलिन योजनेयिन्दले आर्थवागि तोरिबरुत्तदॆ. 
 
 </details>
+</details>
 
 ## नमः
 
@@ -703,6 +750,8 @@ la **obtención** de todas las formas de **servicio**,
 
 सर्वानिष्ट-निवृत्ति, अदिऩुडैयव् आत्यन्तिकत्वम्, 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -758,11 +807,14 @@ su **eliminación** total y completa,
 **(१७) सर्वानिष्ट-निवृत्ति** - इदु नमश्-शब्ददिन्द तोरुव अर्थवु. **(१८) अदिनुडैय आत्यन्तिकत्वम्** - आ अनिष्ट-निवृत्तियु पुनः उण्टागदिरोणवु. पूर्व-खण्डदल्लि अनन्य-गतित्ववु स्थापितवागुत्तदॆन्दु. उपपादिसिरुवदरिन्द सर्वानिष्ट-निवृत्तिय आत्यन्तिकत्ववु हेळिदन्तायितु. 
 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 +++(समर्पणेऽपि)+++ पराधीन-परार्थ-कर्तृत्वम्, 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -810,11 +862,14 @@ y para sus propósitos,
 **(१९) पराधीन-परार्थ-कर्तृत्वम्** 
 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तथा-विध+++(→पराधीन-परार्थ)+++-भोक्तृत्वम्
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -847,12 +902,15 @@ y a modo de su **goce**
 **(२०) तथा-विध-भोक्तृत्वम्** - इवु नमश्-शब्ददल्लि तोरिबरुवॆन्दु उपपादिसल्पट्टिरुत्तवॆ. 
 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ऎऩ्ऱिवै प्रधानम् आय्  
 इवऱ्ऱुक्क् अपेक्षितङ्गळुम् ऎल्लाम् 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -889,6 +947,7 @@ así como lo que **se requiere** para ellos
 **ऎन्रिवै प्रधानङ्गळाय्**  - ऎम्बी अर्थगळे मुख्यवादुवुगळागि, **इवत्तुक्कु अपेक्षितङ्गळुम् ऎल्लाम्** - इवुगळिगॆ बेकाद अर्थगळॆल्लवू, 
 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -897,6 +956,8 @@ así como lo que **se requiere** para ellos
 इरण्डु प्रधान-प्रतिपाद्यङ्गळोडे  
 तुवक्क् उण्डु प्रकाशितङ्गळ् आयिऱ्ऱु। 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -971,4 +1032,5 @@ y el objeto de **logro** que **es** sadhya (es decir, kaiṅkarya o servicio).
 
 [[P3725]]
 
+</details>
 </details>

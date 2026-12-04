@@ -1,7 +1,8 @@
 +++
 title = "०२ आत्मैक्य-देवनैक्यादि-पक्ष-निराकरणम्"
-
 +++
+
+<details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>English</summary>
 
@@ -20,6 +21,7 @@ CRITICISM OF ERRONEOUS VIEWS:
 मुन्दॆ सङ्ग्रह-श्लोकवन्नु [[पपादिसुवरागि|उपपादिसुवरागि]] मॊदलु [[आत्मक|आत्मैक्य]]-पक्षवन्नु निराकरिसुत्तारॆ.
 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -27,6 +29,8 @@ CRITICISM OF ERRONEOUS VIEWS:
 ऎल्लाम् परदेवतैय् आय् इरुक्किऱ ब्रह्म-द्रव्यम्  
 ऎऩ्गिऱ पक्षम् घटियादु.
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -187,11 +191,14 @@ since sentient and non-sentient things are known by the pramāṇas to be entire
 
 इत्तेवदैगळिल् प्रदानरागच् चॊल्लुगिऱ प्रम्मरुत्रेन्द्रादिगळुक्कुक् कार्यत्व कर्मवच्यत्वङ्गळ् प्रमाणिगङ्गळागैयालुम्, “आबूदसम्ब्लवे प्राप्ते प्रलीने प्रकृतौ महान् । एकास्तिष्टदि विच्वात्मा स तु नारायण: प्रबु:”, “आत्यो नारायणो तेव: तस्मात् ब्रह्मा त्तो पव:”, “परो नारायणो तेव: तस्मात् जादच्चदुर्मुग: । तस्मात् रुत्रो अबवदेवि” इत्यादिगळिले, “तदस्त्वमाबि तुर्दर्ष: तस्मात् अबवात् सनादनम् । रक्षार्त्तम् सर्वबूदानाम् विष्णुत्वमुबजक्मिवान्” ऎऩ्गिऱबडिये स्वेच्चावदीर्णऩाय् त्रिमूर्त्ति मत्यस्तऩाऩ विष्णु नारायणादि सप्तवाच्यऩ् ताऩे तऩ्ऩुडैय पूर्वावस्तैयाले सर्वजगत्तुक्कुम् कारणमॆऩ्गैयालुम्, “नित्यम् हि नास्ति जगदि पूदम् स्तावर जङ्गमम् । रुदे तमेगम् पुरुषम् वासुदेवम् सनादनम्” ऎऩ्गिऱबडिये अवऩे नित्यऩॆऩ्गैयालुम्, त्रिमूर्त्तिगळुम् समरॆऩ्ऱुम्, त्रिमूर्त्तिगळ् एकदत्त्वमॆऩ्ऱुम्, त्रिमूर्त्युत्तीर्णऩ् ईश्वरऩॆऩ्ऱुम्, त्रिमूर्त्तिगळुक्कुळे ब्रह्मावादल्, रुत्रऩादल् ईश्वरऩॆऩ्ऱु सॊल्लुगिऱ साम्य ऐक्य उत्तीर्ण व्यक्त्यन्दरबक्षङ्गळ् तडिया।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स्व-भाव-सिद्धम् आऩ जीवेश्वर-भेदमुम्   
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -260,12 +267,15 @@ the essential differences between the jīva and Iśvara cannot be ignored
 आत्मैक्यादीनां वेदान्त
 एव प्रतिपादनादित्यव्राह।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अप्-पडिये देवादि-रूपर् आऩ जीवर्गळ्-उडैय अन्योन्य-भेदमुम्  
 सुख-दुःखादि-व्यवस्थैयाले प्रामाणिकम् आगैयाल्
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -315,6 +325,7 @@ because of their association with varied pleasures and pains.
 घटिया।  
 इति वाक्य भेदेनसम्बन्धः॥।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -325,6 +336,8 @@ because of their association with varied pleasures and pains.
 
 ऎऩ्गिऱ पक्षङ् गूडादु. 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -401,4 +414,5 @@ Therefore, though the indwelling Supreme Self, Antaryāmin is one, the view that
 
 [[P064]]
 
+</details>
 </details>

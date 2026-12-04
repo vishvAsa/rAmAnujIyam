@@ -1,6 +1,5 @@
 +++
 title = "११ उपदेशः"
-
 +++
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -14,6 +13,8 @@ title = "११ उपदेशः"
 
 ऎऩ्ऱ बडि;
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -80,6 +81,7 @@ debe **apreciarse** como tirumantra y **reflejarse**.
 
 (४०) - सॊल्लुम् अविडु करुदियाम् – अवऩ् कूऱुम् परिहास वार्त्तैगळुम् वेदम् पोऩ्ऱु आगुम् – ऎऩ्ऱुम् कॊळ्ळलाम्।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -89,6 +91,8 @@ debe **apreciarse** como tirumantra y **reflejarse**.
 
 ऎऩ्ऱ बडिय् अऩ्ऱु। 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -137,6 +141,7 @@ It does not mean that his talk on worldly affairs is fit to be uttered as japa.
 **तद्-उक्ति-मात्रं मन्त्राग्र्यम्** ऎम्बल्लि अष्टाक्षरादि-मन्त्रगळिगॆ समानवादुदु ऎन्दु यावाग हेळल्पट्टितो, आग आतनु हेळुव वाक्यगळु महिमॆयुळ्ळद्दॆन्दू, अन्तह मातुगळन्ने आतनु सामान्यवागि आडतक्कद्दॆन्दू, एर्पट्ट नन्तर, लौकिक-व्यापारोक्तिगळु इदरिन्द व्यावर्तियन्नु हॊन्दिदवॆम्बुदु स्वतस् सिद्धवॆम्बभिप्रायवु.
 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -145,6 +150,8 @@ It does not mean that his talk on worldly affairs is fit to be uttered as japa.
 ऎऩ्ऱ् अदुक्कुम्  
 इप्-पडि हितार्थम् आऩ वाक्यमे विषयम्।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -245,4 +252,5 @@ también **debe interpretarse** en este sentido.
 
 [[P2625]]
 
+</details>
 </details>

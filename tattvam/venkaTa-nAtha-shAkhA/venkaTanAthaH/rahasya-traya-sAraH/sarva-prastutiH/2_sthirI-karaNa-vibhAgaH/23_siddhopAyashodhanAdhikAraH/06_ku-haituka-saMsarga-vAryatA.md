@@ -1,7 +1,8 @@
 +++
 title = "०६ कु-हैतुक-संसर्ग-वार्यता"
-
 +++
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>English</summary>
 
@@ -12,6 +13,7 @@ ASSOCIATION WITH WICKED MEN SHOULD BE AVOIDED:
 
 **Se debe evitar** la asociación con hombres malvados:
 </details>
+</details>
 
 ## मृदु-प्रज्ञेषु
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -21,6 +23,8 @@ ASSOCIATION WITH WICKED MEN SHOULD BE AVOIDED:
 मृदु-प्रज्ञऩ् आय् आत्म-समर्पणम् पण्णिऩ् अवऩुक्कु  
 विपरीत-संसर्गत्ताले वरुम् आगिल् 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -94,6 +98,7 @@ que **no están** en condiciones de **estar asociados** con.
 
 • वरम् हैदुवह ज्वाला पञ्जरान्दर्व्यवस्तिदि: न सौरि सिन्दा विमुग जनसंवासवैससम् – सर्वेच्वरऩैप् पऱ्ऱिय ऎण्णम् सिऱिदुम् इल्लामल् उळ्ळवर्गळुडऩ् कॊळ्ळुम् नट्पैक् काट्टिलुम् ऒरु सिऱिय अऱैयिल् ऎरिगिऩ्ऱ पॆरिय नॆरुप्पुडऩ् उळ्ळ निलै सिऱन्ददागुम्।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -104,6 +109,8 @@ que **no están** en condiciones de **estar asociados** con.
 कळवु+++(=चौर्यं)+++ कॊण्डु, कॊडुत्त द्रव्यत्तै +++(←आत्मानं)+++  
 मीळक् कळवु कॊण्डाऱ् पोलेय् आम्।+++(5)+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -201,12 +208,15 @@ y luego la persona **es robada** de lo que **se le dio**. +++ (5) +++
 [[P1991]]
 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 आगैयाल् बहु-विधङ्गळ् आऩ व्यामोह-कारणङ्गळिल्  
 हैतुक-संसर्गम् पोर परिहरणीयम् +++(मृदु-प्रज्ञैः)+++।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -290,6 +300,7 @@ La **asociación** con racionalistas (y escépticos) **es** más **evitado**.
 कॆसरु तुळिदु कालन्नु कॆसरु माडिकॊण्डु ऎल्लरू नगुव हागॆ माडिकॊळ्ळुवदक्किन्त कॆसरन्नु स्पर्श माडदे इरुवुदु हेगॆ उचितवो, हागॆ हैतुकरॊन्दिगॆ संसर्गविट्टु स्व-रूपहानि माडिकॊळ्ळुवदक्किन्त, अवर हत्तिर होगदे इरुवुदे उत्तमवु ऎम्बभाववु.
 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -301,6 +312,8 @@ La **asociación** con racionalistas (y escépticos) **es** más **evitado**.
 > वाङ्-मात्रेणापि नार्चयेत्॥’’  
 > (विष्णुपुराणम् ३-१८-१०१।)
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -400,6 +413,7 @@ Esto ha sido declarado en pasajes como los siguientes:
 
 1) आश्रुतस्काप्रदानेन दत्तस्कहरणेनच ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -407,6 +421,8 @@ Esto ha sido declarado en pasajes como los siguientes:
 > बक-वृत्तींश् च वर्जयेत्’’  
 (मनुस्मृति ४-३०।) 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -486,11 +502,14 @@ Entonces también se dice:-
 
 हणवन्नु याचिसबारदु.
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > ‘‘नासद्भिः किञ्चिद् आचरेत्’’(याज्ञवल्क्यस्मृति १-१३०।)
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -536,11 +555,14 @@ De nuevo,
 [[P1993]]
 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > त्यज दुर्जन-संसर्गं
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -630,6 +652,7 @@ De nuevo,
 **दुर्जन-संसर्गं** - सज्जनरन्नु सहिसदे इरुववनॊन्दिगॆ संसर्गवन्नु, **त्यज** - बिट्टु बिडु - (भारत. अर.)
 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -641,6 +664,8 @@ De nuevo,
 
 इत्यादिगळिले प्रपञ्चित्तार्गळ्।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -715,6 +740,7 @@ Y de nuevo,
 ई श्लोक-तात्पर्यवेनॆन्दरॆ, भगवन्तन विषयवाद चिन्तॆयिल्लदवर मध्यदल्लिरुवुदु बॆङ्किय मध्यदल्लिरुवुदक्किन्त हॆच्चु अनर्थवन्नुंटुमाडुवन्थाद्दॆम्ब भाववु. बॆङ्किय तापवु देहवन्नु मात्र सुडुत्तदॆ, दुस्सहवासवादरो आत्माविन गतियन्ने कॆडिसुत्तदॆम्बर्थवु.
 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -725,6 +751,8 @@ Y de nuevo,
 ऎऩ्गिऱ बडिये  
 कण्डु+++(+अपि)+++-मति कॆट्टाऩ् आक्कि, 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -804,6 +832,7 @@ tontos a **pesar** de su visión,
 
 इत्तगैय हैदुगर्गळुडऩ् ऒरुवऩ् सॆय्गिऩ्ऱ वादङ्गळो अल्लदु पेच्चुक्कळो कीदै (७-१५) - मायया अबह्रुदज्ञाना: - मायै मूलम् ञाऩम् अऴिक्कप्पट्टवर्गळ् - ऎऩ्ऩुम्बडि ऒरुवऩदु पुत्तियैक् कॆडुप्पदागुम्। मेलुम् महाबारदम् शान्तिबर्वम् (३५०-३३) - सदुर्विदा मम जना पक्ता एव हि ते च्रुदा: - ऎऩ्ऩुडैय पक्तर्गळ् नाऩ्गुवगै आवर् – ऎऩ्ऱु ईश्वरऩाल् “इवर्गळ् ऎऩ्ऩुडैयवर्गळ्” ऎऩ्ऱु कॊण्डाडप्पडुम् नाऩ्गु वगैयिल् अडङ्गामल् आगिविडुगिऩ्ऱऩर्। मेलुम्, तिरुमालैयिल् (३७) – अळियऩ् नम् पैयल् – इरक्कप्पडवेण्डियवऩ् – ऎऩ्ऱु श्रीरङ्गनादऩाल् एऱ्कप्पडामल् पोगिऩ्ऱऩर्। इदु तविर कीदै (७-१५) - न माम् तुष्कृतिऩो मूडा: प्रबत्यन्दे – अवर्गळ् ऎऩ्ऩिडम् प्रपत्ति सॆय्दु, ऎऩ्ऩै वणङ्गुवदिल्लै – ऎऩ्ऩुम् निलैक्कु आळागिऩ्ऱऩर्। इप्पडियाग अवर्गळ् अन्द कूडानट्पाऩदु ऎम्बॆरुमाऩिऩ् प्रियमाऩ निलैयिलिरुन्दु विलक्कि, ऎम्बॆरुमाऩिऩ् प्रियत्तुक्कु आळागादवर्गळिऩ् वट्टत्तिल् सेर्त्तुविडुम्।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -814,6 +843,8 @@ tontos a **pesar** de su visión,
 ऎऩ्ऱु ईश्वरऩ् "नम्म्-उडैयवर्गळ्" ऎऩ्ऩुम्  
 नालु वगैयिलुङ् गूडादे 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -872,6 +903,7 @@ que iśvara **llama** suyo, en el śloka:
 **चतुर्-विधाः** - आर्तनु, जिज्ञासु, अर्थार्थी, ज्ञानी ऎम्ब नाल्कु विधराद, **भक्ताः** - नन्न भक्तरु, **ते** - अवरु, **मम जना एव हि** - ननगॆ तुम्बा प्रियरागि नन्न जनरे ऎन्दु, **श्रुताः** - हेळल्पट्टवरु," - (भार. शान्ति ३५०-३३) **ऎन्रु** - ऎन्दु, **ईश्वरन्** - सर्वेश्वरनु, **नम्मुडैयवर्गळॆन्र** - नमगॆ तुम्बा प्रियराद स्व-जनवॆम्ब, **नालुवगैयिलुम् कूटादॆ** - नाल्कु विध भक्तरल्लू सेरिसदॆ, 
 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -879,6 +911,8 @@ que iśvara **llama** suyo, en el śloka:
 
 ऎऩ्ऩाद बडि पण्णि 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -927,6 +961,7 @@ a quien Śrī Raṅganātha
 ऎन्दु मुन्दक्कॆ इरुत्तदॆ. 
 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -934,6 +969,8 @@ a quien Śrī Raṅganātha
 
 ऎऩ्गिऱ भगवद्-अभिमान--बाह्य-वर्गत्तिले कोप्प्+++(=अन्तर्भाव)+++-उण्णप् पण्णुम्। 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -967,7 +1004,6 @@ Como **se declara** en:
 > hombres que **han perdido su conocimiento** por **razonamiento** engañoso  
 > y los hombres que **son** de la naturaleza de los Asuras ".
 </details>
- 
 
 <details><summary>मूलम्</summary>
 
@@ -1007,8 +1043,11 @@ Como **se declara** en:
 [[P1996]]
 
 </details>
+</details>
 
 ## अमृदुष्व् अप्य् अपायः
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>विजय-राघवः (क) - अवतारिका</summary>
 
@@ -1031,6 +1070,7 @@ Como **se declara** en:
 
 नम्मुडैयवर्हळॆन्नुं नालुवहैयिलुम् कूडादे 3) “अळियनम्पैयल्? ऎन्ना दपडि पण्णि 4) “न मान्दुष्ट ति नो मूढाः प्र पद प्रे ऎनि र भगनदभिमान बाह्य वठ्फत्तिल् "कॊप्पुण्जप्पण्णुम्. स
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1043,6 +1083,8 @@ Como **se declara** en:
 
 काणा निऩ्ऱोम्। 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -1177,6 +1219,7 @@ Posteriormente **tienen** que **ser corregidos** por el buen ācāryas.
 
 सत्यङ्गळ् नूऱु तडैगळालुम्, तवङ्गळ् आयिरम् तडैगळालुम्, गोविन्दऩिडम् कॊळ्ळुम् पक्तियाऩदु पदिऩायिरम् तडैगळालुम् तडुक्कप्पडुगिऩ्ऱऩ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1190,6 +1233,8 @@ Posteriormente **tienen** que **ser corregidos** por el buen ācāryas.
 
 ऎऩ्ऱुम्, 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -1253,6 +1298,7 @@ Have not the great sages declared :-
 [[P1997]]
 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1264,6 +1310,8 @@ Have not the great sages declared :-
 
 ऎऩ्ऱुञ् जॊऩ्ऩार्गळ् इऱे।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -1363,4 +1411,5 @@ Y de nuevo,
 
 [[P1999]]
 
+</details>
 </details>

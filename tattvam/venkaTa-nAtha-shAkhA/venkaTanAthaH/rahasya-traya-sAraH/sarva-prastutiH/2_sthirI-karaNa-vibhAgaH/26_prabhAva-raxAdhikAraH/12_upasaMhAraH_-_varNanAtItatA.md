@@ -1,7 +1,8 @@
 +++
 title = "१२ उपसंहारः - वर्णनातीतता"
-
 +++
+
+<details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>विजय-राघवः (क) - अवतारिका</summary>
 
@@ -14,6 +15,7 @@ title = "१२ उपसंहारः - वर्णनातीतता"
 [[P2914]]
 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः (त॰प॰)</summary>
 
@@ -22,6 +24,8 @@ title = "१२ उपसंहारः - वर्णनातीतता"
 तण्मै+++(=नैच्यं)+++ **किडन्द्** इडत् +++(स्)+++तरम् अळव्+++(=मेयम्)+++ **ऎन्न वियप्प्+++(=आश्चर्यम् आग्रह-रूपम्)+++ इलद् आम्**  
 उण्मैय् **उरैत्तनर्** ओरन्+++(=पक्ष)+++-तविरव् **उयर्न्दनरे**. ( 37 )
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -312,6 +316,7 @@ y que **están libres** de toda parcialidad.
 
 राग त्वेष मदादिगैरिह महारक्षोबिरक्षोबिदे नित्ये रक्षिदरि स्तिदे निज पर न्यासाबिदानम् तब:
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः (सं॰प॰)</summary>
 
@@ -320,6 +325,8 @@ y que **están libres** de toda parcialidad.
 यत्-**कक्षी-कृतम् अत्यशेत** विविधान् धर्मान् **अ-धर्म+++(→पाप)+++-द्रुहस्**+++(→अत्यशेत)+++,  
 तद्-भूमार्णव-लेश-**वर्णनम्** अपि प्राचां न वाचां पदम् ॥ ५८ ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -571,6 +578,7 @@ que la **descripción** de incluso un fragmento del océano de su potencia
 
 पॆरियबॆरुमाळ् तिरुवडिगळे सरणम् पॆरियबॆरुमाळ् तिरुवडिगळ् तञ्जम् अडैन्द नम् उडैयवर् तिरुवडिगळे सरणम् उडैयवर् तिरुवडिगळ् सरणम् पुगुन्द नम् तूप्पुल् पिळ्ळै तिरुवडिगळे सरणम्
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -582,6 +590,8 @@ que la **descripción** de incluso un fragmento del océano de su potencia
 श्रीमते निगमान्तमहादेशिकाय नमः॥
 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>English</summary>
 
@@ -693,4 +703,5 @@ Aquí **termina** la segunda parte titulada la **discusión** y **aclaración** 
 <details><summary>माडभूषणं कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 इति श्रीमद्रहस्कत्रयसारद इप्पत्तारनॆय प्रभान रक्षाधिकारक्कॆ “सारचन्द्रिका”
+</details>
 </details>

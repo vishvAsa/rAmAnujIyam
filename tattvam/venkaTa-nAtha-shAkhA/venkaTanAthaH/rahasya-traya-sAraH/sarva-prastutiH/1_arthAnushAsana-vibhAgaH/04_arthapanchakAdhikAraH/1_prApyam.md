@@ -2,6 +2,8 @@
 title = "१ प्राप्यम्"
 +++
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 BRAHMAN, THE END TO BE ATTAINED:
@@ -10,6 +12,7 @@ BRAHMAN, THE END TO BE ATTAINED:
 <details><summary>Español</summary>
 
 Brahman, el final a alcanzar:
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -20,6 +23,8 @@ Brahman, el final a alcanzar:
 द्वयत्तिल् +++("श्रीमन्" इति)+++ स-विशेषणङ्गळ् आऩ नारायण शब्दङ्गळिलुम्,  
 चरम-श्लोकत्तिल् ‘माम्’ ‘अहम्’ ऎऩ्गिऱ पदङ्गळिलुम् अनुसन्धेयम्.
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
 
@@ -155,8 +160,11 @@ Es de esta manera que deben ser considerados.
 अतो दम्पत्यो।  
 (सा।सं।) रेव प्राप्य ब्रह्मत्वं।
 </details>
+</details>
 
 ## श्री-साहित्यम्
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>English</summary>
 
@@ -173,11 +181,14 @@ Su swaroopa:
 **रहस्य त्रयत्तिल् ईश्वर स्वरूपम् वॆळिप्पडल्**  
 इवऱ्ऱिल् (अर्थबञ्जगत्तिल्) अडैयप्पड वेण्डिय इलक्काऩ ब्रह्मत्तिऩ् स्वरूपम् ऎऩ्बदु तिरुमन्त्रत्तिऩ् मुदल् सॊल्लाऩ ओम् ऎऩ्बदिल् उळ्ळ “अ” ऎऩ्बदऩ् मूलमुम्, नारायण ऎऩ्ऱ पदम् मूलमुम् अऱियप्पडुगिऱदु; त्वय मन्त्रत्तिल् उळ्ळ “श्रीमन्” ऎऩ्ऱ अडैच्चॊल्लुडऩ् कूडिय “नारायण” ऎऩ्ऱ पदम् मूलम् अऱियप्पडुगिऱदु; सरमच्लोकत्तिल् उळ्ळ “नाऩ्, ऎऩ्” ऎऩ्ऱ पदङ्गळ् मूलम् अऱियप्पडुगिऱदु।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अव्विडङ्गळिल् अनुसन्धिक्कुम् पोदु  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
 
@@ -326,11 +337,14 @@ Mientras lo hace,
 
 पवेयम् सरणम् हि व: - सीदै अरक्किगळिडम्, “नाऩ् उङ्गळुक्कुच् चरणम् पुगुम् इडम् आवेऩ्”, ऎऩ्ऱाळ्; इरामायणम् अयोत्यागाण्डम् (३१-२७) - पवांस्तु सह वैदेह्या – “इरामा! नी सीदैयुडऩ् इन्द मलै अडिवारङ्गळिल् सुगमाग इरुप्पायाग”, ऎऩ्ऱु लक्ष्मणऩ् कूऱिऩाऩ्; स्तोत्ररत्ऩम् (३९) - तया सहासीनमनन्द पोगिऩि - महालक्ष्मियुडऩ् इणैन्दु आदिशेषऩ् मीदु उळ्ळ ऎम्बॆरुमाऩै; सदुच्च्लोकी (१) - कान्दस्ते पुरुषोत्तम: - उऩदु प्रियमाऩ नायगऩ् पुरुषोत्तमऩ्; आत्मचित्ति (मङ्गळ च्लोकम्) - स्वबरिसरण पोगै: श्रीमदि प्रीयमाणे - महालक्ष्मियुडऩ् अमर्न्दुळ्ळ ऎम्बॆरुमाऩ्, तऩक्कुच् चॆय्यप्पडुम् कैङ्कर्यङ्गळै अनुभवित्तु मगिऴ्गिऱाऩ्; वेदान्तसारम् (मङ्गळ च्लोकम्) - श्रीमते निर्मलानन्दो तन्वदे विष्णवे नम: - महालक्ष्मियुडऩ् सेर्न्दुळ्ळवऩुम्, दोषङ्गळ् अऱ्ऱवऩुम् आगिय विष्णुवुक्कु नमस्कारम्; वेदान्तीबम् (मङ्गळ च्लोकम्) - श्रीय:कान्द: अनन्दो वरगुणगणैगास्पद वबु: - महालक्ष्मिक्कुप् प्रियमाऩवऩुम्, ऎल्लैयऱ्ऱ कल्याण कुणङ्गळिऩ् इरुप्पिडमाग उळ्ळवऩुम्, ऎङ्गुम् निऱैन्दवऩुम्; श्रीभाष्यम् (मङ्गळ च्लोकम्) - प्रक्ष्मणि श्रीनिवासे - महालक्ष्मिक्कु इरुप्पिडमाऩ परब्रह्मम्; कीदा भाष्यम् (अऱिमुगम्) - श्रीय:पदिर् निगिल हेयप्रत्यनीक कल्याणैगदानानन्द ञाऩाऩन्द स्वरूप: - महालक्ष्मियिऩ् पदियुम्, ताऴ्वुगळुक्कु ऎदिर्दट्टाग उळ्ळवऩुम्, कल्याण कुणङ्गळ् निऱैन्दवऩुम्, ऎल्लैयऱ्ऱ ञाऩम् मऱ्ऱुम् आऩन्दम् कॊण्डवऩुम्; मुदल् तिरुवन्दादि (८६) - नीयुम् तिरुमगळुम् निऩ्ऱायाल् - कुऩ्ऱॆडुत्तु इन्द्रऩिऩ् मऴैयिलिरुन्दु कात्तवऩे! नीयुम् महालक्ष्मियुम्; तिरुवाय्मॊऴि (४-९-१०) - ऒण्दॊडियाळ् तिरुमगळुम् नीयुमे निला निऱ्प - अऴगाऩ वळैयल्गळ् अणिन्द पिराट्टियुडऩ् नीयुम् निऱ्क; तिरुवाय्मॊऴि (६-९-३) - कोलत् तिरुमामगळोडु उऩ्ऩै - महालक्ष्मियुडऩ् पॊरुन्दियुळ्ळ उऩ्ऩै; तिरुवाय्मॊऴि (९-२-१) - निऩ् तिरुवरुळुम् पङ्गयत्ताळ् तिरुवरुळुम् - उऩदु करुणैयुम्, तामरै मलरिल् उळ्ळ पिराट्टियिऩ् करुणैयुम्; तिरुवाय्मॊऴि (९-२-३) - उऩ् तामरै मङ्गैयुम् नीयुम् - तामरै मलरिल् अमर्न्दुळ्ळ उऩदु नायगियाऩ पिराट्टियुम् नीयुम्; तिरुवाय्मॊऴि (६-१०-१०) - अगलगिल्लेऩ् इऱैयुम् - उऩ्ऩै विट्टु ऒरु नॊडियुम् पिरियामल् इरुप्पेऩ् ऎऩ्ऱ पिराट्टि; तिरुवाय्मॊऴि (१-१-२) - उणर् मुऴु नलम् - ञाऩमागवुम् आऩन्दमयमागवुम् उळ्ळवऩ्; पॆरिय तिरुमॊऴि (३-८-१) - नन्दा विळक्के अळत्तऱ्कु अरियाय् - अणैयाद विळक्कुम्, ऎल्लैयऱ्ऱवऩुम् आगियवऩ्।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 “श्रिया सार्धं जगत्पतिः” (लैङ्ग पुराणम्)
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>English</summary>
 
@@ -393,11 +407,14 @@ En Vaikuṇṭha, el mundo más allá "
 वशाल्लक्ष्म्या अपि स्वरूप निरूपक धर्मत्वात्तया स्वरूपमनुसन्धेयमिति बहूनि प्रमाणानि उपन्यस्तानि अत्र
 विष्णोश्श्रीरनपायिनीत्यन्तेन परव्यूह विभवादि सर्वप्रकारेषु श्रीसान्निध्यं दर्शितं।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 “एष नारायणः श्रीमान्” (हरिवंशम् 113.62)
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>English</summary>
 
@@ -455,6 +472,7 @@ dejando su cama (adiśeṣa) "
 
 एष नारायण इति ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -462,6 +480,8 @@ dejando su cama (adiśeṣa) "
 श्रीमांश् चक्रधरो विभुः”  
 (रामायणम् युद्धकाण्डम् 120-13)  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>English</summary>
 
@@ -522,12 +542,15 @@ y eres omnipresente ".
 
 भवान् नारायण इत्यादिभिः क्रमात्परव्यूहविभवावस्थासु श्रीसंबन्ध उच्यते।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 “श्रीवत्स-वक्षा नित्यश्रीः”  
 (रामायणम् युद्धकाण्डम् 114-15)  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>English</summary>
 
@@ -561,11 +584,14 @@ y Śrī está con él eternamente".
 
 कीऴ् वचनङ्गळिल् मतुप् नित्यत्योगपरमॆऩ्बदै स्पष्टीकरिक्कुम् वचनत्तैक् काट्टुगिऱार् श्रीवत्सवक्षा नित्यश्रीः इति । 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 “विष्णोः श्रीर् अनपायिनी” (विष्णुपुराणम् 1-8-17)  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>English</summary>
 
@@ -622,6 +648,7 @@ y Śrī está con él eternamente".
 रामविषयत्वात्तस्य श्रीवत्सवक्षा नित्यश्री विष्णोश्श्रीरनपायिनीत्याभ्यां सर्वकाल सर्वदेश सान्निध्य
 पराभ्यामन्तर्याम्यर्चा वताररूपयोरपि श्रीसान्निध्यं सूचितम् ।
 </details>
+</details>
 
 ### पुरुष-कारिता
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -631,6 +658,8 @@ y Śrī está con él eternamente".
 इदं वचनम् अब्रवीत्”  
 (रामायणम् अरण्यकाण्डम् 15-6.)  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>English</summary>
 
@@ -738,6 +767,7 @@ en presencia de Sītā".
 सीतासमक्षं
 काकुत्स्थमिति विशिष्टोपायत्वमभिपेत्योक्तम् ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -747,6 +777,8 @@ en presencia de Sītā".
 राघवं च महा-व्रतम्+++(←शरणागत-पालकम्)+++”+++(5)+++  
 (रामायणम् अयोध्या 31-2)  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>English</summary>
 
@@ -798,6 +830,7 @@ y a Rāma que tenía el gran voto (de proteger a sus suplicantes) ".
 सीतामुवाचातियशा इति - उपायत्वेन तत्सम्बन्धमभिप्रेत्योक्तं १
 अलमेषेति ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -806,6 +839,8 @@ y a Rāma que tenía el gran voto (de proteger a sus suplicantes) ".
 (रामायणम् सुन्दरकाण्डम् 58-87)  
 +++(इति स्वप्नदर्शनात् परं शरणागतिं चोदयन्त्यास् त्रि-जटाया विभीषण-सुताया वचनम्)+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>English</summary>
 
@@ -851,6 +886,7 @@ a esta gran cantidad de rākṣasis de (la ira de) raghava".
 अलमेषेत्यादि, प्राप्यत्वावस्थायां तत्सम्बन्धमभिप्रेत्योक्तं भवांस्त्वित्यारभ्य श्रीमति प्रीयमाण
 इत्यन्तं।
 </details>
+</details>
  
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -859,6 +895,8 @@ a esta gran cantidad de rākṣasis de (la ira de) raghava".
 +++(इति तच्-चर्चां श्रुत्वा राक्षसीभ्यः सीता-प्रतिवचनम्)+++
 (रामायणम् सुन्दरकाण्डम् 58-90)
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>विश्वास-टिप्पनी</summary>
 
@@ -894,6 +932,7 @@ a esta gran cantidad de rākṣasis de (la ira de) raghava".
 “...[[नेन संवृणॆ ९ वधूं वक्षस्थलालयां,”|नेन संववृते वधूं वक्षःस्थलालयाम्”]] - ब्रह्मचारियागि कृष्णाजिनवन्नु धरिसिदाग, वक्षःस्थलदल्लिद्द तन्न पत्नियाद लक्ष्मियन्नु कृष्णाजिनदिन्द [[मरिसि कॊण्डिद्दनॆन्दु|मरेमाडिकॊण्डिद्दनॆन्दु]] हेळल्पट्टिरुत्तदॆ. आदुदरिन्दले लक्ष्मी-विशिष्टनागिये इद्दनेम्बुदु सिद्धिसितु.
 
 </details>
+</details>
 
 ### साहचर्यम्
 #### रामायणे
@@ -905,6 +944,8 @@ a esta gran cantidad de rākṣasis de (la ira de) raghava".
 जाग्रतः स्वपतश्च ते ॥)+++  
 (रामायणम् अयोध्या 31-27) 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>English</summary>
 
@@ -983,6 +1024,7 @@ te brindaré el servicio" (dice Lakṣmaṇa):
 
 प्राप्यत्वावस्थायां तत्सम्बन्धमभिप्रेत्योक्तं भवांस्त्विति ।
 </details>
+</details>
 
 #### यामुनः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -991,6 +1033,8 @@ te brindaré el servicio" (dice Lakṣmaṇa):
 +++(अनुचरन् कदा प्रहर्षयिष्यामि?)+++  
 (आळवन्दार्-स्तोत्रम् 39)  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -1047,11 +1091,14 @@ y, por lo tanto, encontraré deleite?")
 
 तया सहेति प्राप्यत्वे ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 “कान्तस्ते पुरुषोत्तमः” (चतुःश्लोकी 1)
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -1131,11 +1178,14 @@ y, por lo tanto, encontraré deleite?")
 कान्तस्त इत्युभयोपयुक्तशेषित्वस्थापक विष्णुपत्नीत्वे सम्प्रदायोक्तिः
 यद्वा, तया सहेति परावस्थायां श्रीसम्बन्धे सम्प्रदायोक्तिः - कान्तस्त इत्यनेन चतुश्लोकी सङ्गृह्यते।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > “स्व-परिचरण-भोगैः श्रीमति प्रीयमाणे” (आत्मसिद्धि)
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -1195,6 +1245,7 @@ el eterno Sūris que se deleita en ese servicio".
 
 स्वोक्तं प्रिय स्वरूप निरूपकत्वं भाष्य कारस्याप्यभिप्रेत मित्याशयेनोक्तं।
 </details>
+</details>
 
 #### रामानुजः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1202,6 +1253,8 @@ el eterno Sūris que se deleita en ese servicio".
 “श्रीमते निर्मलानन्दोदन्वते विष्णवे नमः”  
 (वेदान्तसारः)
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -1279,12 +1332,15 @@ el eterno Sūris que se deleita en ese servicio".
 स्वोक्तं श्रियः स्वरूपनिरूपकत्वं
 भाष्यकाराभिमतमित्यभिप्रेत्योक्तं - श्रीमते निर्मलानन्दोदन्वत इत्यादि।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 “श्रियः कान्तोऽनन्तो वर-गुण-गणैकास्पद-वपुः”  
 (वेदान्तदीपः)
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -1388,11 +1444,14 @@ de todas las cualidades auspiciosas"
 
 श्रियःकान्त इति दीप-वचनम्। इदिल् परिचरणोद्देश्यत्वम् सॊल्लुगिऱदु। 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 “ब्रह्मणि श्रीनिवासे” (श्रीभाष्यम्)
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -1445,11 +1504,14 @@ Que mi mente esté siempre centrada "
 
 श्रीभाष्यकारसूक्ति: - श्रीमते निर्मलानन्देति
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > “श्रियःपतिर् निखिल-हेय-प्रत्यनीक-कल्याणैकतान-- अनन्त-ज्ञानानन्द-स्वरूपः” (गीता-भाष्यम्)  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -1515,6 +1577,7 @@ y es (al mismo tiempo) infinito jnāna y una dicha infinita ".
 सर्वावस्थासु श्रीसान्निध्ये
 द्रामिडाचार्य श्रीसूक्ति प्रमणानि दर्शयति।
 </details>
+</details>
 
 #### दिव्यप्रबन्धे
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1522,6 +1585,8 @@ y es (al mismo tiempo) infinito jnāna y una dicha infinita ".
 "नीयुऩ् तिरु-मगळुम् निऩ्ऱायाल् +++(गोप-रक्षणम्)+++"  
 (मुदल् तिरुवन्दादि 86)
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
 
@@ -1576,12 +1641,15 @@ y la diosa Lakṣmī".
 
 (सा। वि।) नीयुमि त्यादिना नीयुम्, त्वयि - तिरुमगळुम्, लक्ष्म्यां च निऩ्ऱायाल्, स्थितयो:.
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 "ऒण्+++(=भा)++++तॊडियाळ्+++(=कङ्कणा)+++ तिरु-मगळुम् नीय् उमे निला-निऱ्प"  
 (तिरुवाय्मॊऴि 4-9-1)  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
 
@@ -1644,11 +1712,14 @@ adornado con una llave brillante"
 
 ऒण्डोडियाळ्, श्रेष्ठाभरणवत्यालक्ष्म्या ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 "कोलत्-तिरु-मा-मगळ्-ओडु उऩ्ऩै"(तिरुवाय्मॊऴि 6-9-3)
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
 
@@ -1711,11 +1782,14 @@ sin disfrutarte tu en compañía de Lakṣmī?"
 त्वयि च, स्वैरसञ्चारं कुर्वतो: कोलत्तिरुमा मगळोडुऩ्ऩै,
 भवद्वशीकरण योग्यसौदर्य विशिष्टलक्ष्म्या सह भवन्त।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 "निऩ् तिरुव्-अरुळुम् पङ्कयत्ताळ् तिरुव्-अरुळुम्" (तिरुवाय्मॊऴि 9-2-1)
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
 
@@ -1812,11 +1886,14 @@ con estos barreré el piso de tu templo".
 
 ऎन्दाय्, ऎमक्कॆ अरुळायॆननिन्नु इमैयोर् परवुमिडम्, ऎशैयुं, । कन्दार मन्देन् इपाडवाडे कळिवण्डु मिण्ट्रनिल् तुदॊन्दु । मन्दारं निन्नु मणमल्लु नाङ्गूर् मणि माडकॊयिल् वणङ्गॆननने । नाशविल्लद (सत्यत्व) ज्योति स्वरूपनु (ज्ञानत्व), अनन्त स्वरूपनु भगवन्त ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 "उऩ् तामरै-मङ्गैयुम् नीयुम्" (तिरुवाय्मॊऴि 9-2-3)
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
 
@@ -1869,11 +1946,14 @@ de aceptar el servicio de los tres mundos".
 [^347_22]: तिरुवाय्मॊऴि ९.२.३.
 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 "अगल किल्लेऩ्+++(=असमर्था)+++ इऱैयुम्"+++(=क्षणम् अपि)+++(तिरुवाय्मॊऴि 6-10-10)  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
 
@@ -1944,12 +2024,15 @@ dice Śrī y permanece en tu pecho."
 अगल किल्लेऩिऱैयुम्, इऱैयुम्, क्षणकाल अगलगिल्लेऩ्,
 विश्लिष्टा न भवेयं।
 </details>
+</details>
 
 ## ज्ञानानन्द-मयत्वम्
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 "उणर्-मुऴु नलम्" (तिरुवाय्मॊऴि 1-1-2)  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
 
@@ -2020,11 +2103,14 @@ dice Śrī y permanece en tu pecho."
 प्रमाणान्याह ।  
 उणर्मुऴुनलमित्याग मुऴु 'परिपूर्णं उणा ज्ञानम् । नलम्, आनन्द:.
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 "नन्दा+++(=अनश्यत्)+++ विळक्केय् अळत्तऱ्क्+++(=मातुं)+++ अरिय्+++(=अशक्यः)+++ आय्" (पॆरियदिरुमॊऴि 3-8-1)
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
 
@@ -2099,6 +2185,7 @@ y el eres más allá de todas las limitaciones".
 (सा।वि।' नन्दाविळक्के अळत्तऱ्करियाय्, परिच्छेत्तुमयोग्यं नन्दाविळक्के, अविनाशि
 ज्ञानस्वरूपम् । स्वरूपानुसन्धानप्रकार मुक्त्वा हेयप्रतिभटकल्याणगुणानुसन्धानप्रकार ॥।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2109,6 +2196,8 @@ y el eres más allá de todas las limitaciones".
 अनन्त-ज्ञानानन्द-स्वरूपम् आग  
 अनुसन्धिक्क-वेणुम्.
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
 
@@ -2200,6 +2289,7 @@ en apoyo de esta contemplación prescrita.)
 येन येन प्रकारेण यदा यदा च विभूतिद्वयं पतिर्निर्वहति सत्तास्थेमप्रयतनफलैस्तेन तेनानुगुणप्रकारेण तदा
 तदा सहैव विभूतिद्वयनिर्वाहिकेति सिद्धं
 </details>
+</details>
 
 [^f58]: Rāmāyaṇa : Yuddha kāṇḍa 114-15
 
@@ -2220,6 +2310,8 @@ en apoyo de esta contemplación prescrita.)
 [^f66]: Aḷavandār Stotram 46
 
 ## प्राप्य-प्रापक-गुणाः
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 BHAGAVĀN POSSESSES ALL AUSPICIOUS QUALITIES :
@@ -2229,6 +2321,7 @@ BHAGAVĀN POSSESSES ALL AUSPICIOUS QUALITIES :
 
 Bhagavān posee todas las cualidades auspiciosas:
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2237,6 +2330,8 @@ Bhagavān posee todas las cualidades auspiciosas:
 “समस्त-हेय+++(गुण)+++-रहितं  
 विष्ण्व्-आख्यं परमं पदं” (विष्णुपुराणम् 1-22-53)  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
 
@@ -2293,11 +2388,14 @@ Bhagavān posee todas las cualidades auspiciosas:
 **ईश्वरऩ् ताऴ्न्द कुणङ्गळ् अऱ्ऱवऩ्**  
 ऎम्बॆरुमाऩ् ताऴ्वुगळ् अऩैत्तिऱ्कुम् ऎदिर्दट्टाग उळ्ळाऩ् ऎऩ्बदै श्रीविष्णु पुराणम् (१-२२-५३) - समस्त हेय रहितम् विष्ण्वाक्यम् परमम् पदम् - विष्णु ऎऩ्ऱ तिरुनामम् कॊण्ड ऎम्बॆरुमाऩिऩ् स्वरूपम् दोषङ्गळ् अऱ्ऱदु – ऎऩ्ऱुम्, श्रीविष्णुबुराणम् (६-५-८५) - पर: पराणाम् सकला न यत्र क्लेसादयस्सन्दि परावरेसे - अवऩ् उयर्न्दवऱ्ऱै विड उयर्न्दवऩ्, अवऩिडम् क्लेसम् मुदलाऩ दोषङ्गळ् एदुम् इल्लै – ऎऩ्ऱुम् उळ्ळ वाक्यङ्गळाल् अऱियलाम्।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 “परः पराणां सकला न यत्र क्लेशादयस्सन्ति परावरेशे” (विष्णुपुराणम् 6-5-85)  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>English</summary>
 
@@ -2341,11 +2439,14 @@ no hay cosas como dolor".
 
 सकलाः क्लेशादयो यत्र न सन्ति ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ऎऩ्गिऱप्पडिये हेय-प्रत्यनीकम् आग अनुसन्धेयम्.  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
 
@@ -2417,10 +2518,13 @@ porque se ha dicho así
 
 1) बहवो दुर्लभाशैव येत्वया कीर्तितागुण
 </details>
+</details>
 
 [^f81]: Viṣṇupurāṇa:  1-22-53
 
 [^f82]: Viṣṇupurāṇa 6-5-85
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
@@ -2456,11 +2560,14 @@ porque se ha dicho así
 
 इप्पडीत्यादिना...
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 “तैर् युक्तश् श्रूयतां नरः” (रामायणम् पा-का 1-7.)
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>English</summary>
 
@@ -2525,11 +2632,14 @@ poseído de estas cualidades.
 
 अडैयवेण्डिय सिऱन्द गति; श्रीविष्णुबुराणम् (६-५-८५) - तेजो पलैच्वर्य महावबोद स्वीर्य सक्त्यादि कुणैगरासि: - तेजस्, पलम्, ऐच्वर्यम्, ञाऩम्, वीर्यम्, सक्ति मुदलाऩ उयर्न्द कुणङ्गळिऩ् इरुप्पिडम्; ब्रह्मबुराणम् - सर्वबूदात्म पूदस्य विष्णो: को वेदिदुम् कुणान् - अऩैत्तु उयिर्गळिऩ् आत्मावाग उळ्ळ विष्णुविऩ् कुणङ्गळै यार् मुऴुवदुमाग अऱिवार्गळ्?; श्रीवामऩबुराणम् (७४-४०) - यदा रत्ऩानि जलदे: असङ्ग्येयानि पुत्त्रग तदा कुणाच्च तेवस्य त्वसङ्ग्येया हि सक्रिणा: - समुत्रत्तिल् उळ्ळ इरत्तिऩक् कऱ्कळैक् कणक्किड इयलादु। अदु पोऩ्ऱु, सक्करत्तै एन्दिय ऎम्बॆरुमाऩिऩ् कुणङ्गळैक् कणक्किड इयलादु; महाबारदम् कर्णबर्वम् (८३-१५) - वर्णायुदैर्यस्य कुणा न सक्या वक्तुम् समेदैरबि सर्वदेवै: - अऩैत्तुत् तेवर्गळुम् ऒऩ्ऱाक्कूडि निऩ्ऱु, पल पदिऩायिरम् वरुडङ्गळ् कूऱिऩालुम् अवऩदु कुणङ्गळै मुऴुवदुमागक् कूऱि मुडिक्क इयलादु; श्रीवराहबुराणम् (७३-३५) - सदुर्मुगयुर्यदि कोडिवक्त्रो पवेन्नर: क्वाबि विसुत्तसेदा: स ते कुणानामयुदैगमंसम् वदेन्न वा तेववर प्रसीद - प्रम्मऩिऩ् आयुळ्, पल आयिरक्कणक्काऩ वाय्गळ्, मिगवुम् तूय्मैयाऩ मऩम् आगियवऱ्ऱै उडैय ऒरुवऩ् उळ्ळाऩ् ऎऩ्ऱु वैत्तुक् कॊळ्वोम्। अवऩाल् कूड उऩदु कुणत्तिऩ् पदिऩायिरत्तिऩ् ऒरु पगुदियैक् कूऱ इयलुमो इयलादो?; तवाऩन्द कुणस्याबि षडेव प्रदमे कुणा: यैस्त्वयेव जगत्कुक्षौ अन्ये अप्यन्दर्निवेसिदा: - कणक्कऱ्ऱ कुणङ्गळै नी कॊण्डिरुन्दालुम् आऱु कुणङ्गळे उऩक्कु मिगवुम् प्रदाऩमाग उळ्ळऩ। इन्द उलगै नी वयिऱ्ऱिल् वैत्तदु पोऩ्ऱु, अन्द आऱु कुणङ्गळुम् मऱ्ऱ कुणङ्गळैत् तङ्गळुक्कुळ् कॊण्डुळ्ळऩ; इषुक्षयान्निवर्त्तन्दे नान्दरिक्ष क्षिदि क्षयात् मदि क्षयान् निवर्त्तन्दे न गोविन्द कुण क्षयात् - आगायम् मुऴुवदु अम्बाल् निरप्पवेण्डुम् ऎऩ्ऱु पुऱप्पडुम् सिलर्, तङ्गळिडम् उळ्ळ पाणङ्गळ् तीर्न्दु विट्टदाल् ओय्गिऩ्ऱऩर् अल्लामल्, आगायम् निरप्पप्पट्टदाल् इल्लै। अदु पोऩ्ऱु, गोविन्दऩिऩ् कुणङ्गळैक् कूऱत् तॊडङ्गुबवर्गळ् तङ्गळ् पुत्ति ओय्न्ददाल् निऱुत्तुगिऩ्ऱऩर् अल्लामल्, अवऩदु कुणङ्गळैक् कूऱि मुडित्तु विट्टदाल् अल्ल; तिरुवाय्मॊऴि (८-१-८) – वल्विऩैयेऩै ईर्क्किऩ्ऱ कुणङ्गळै उडैयाय् - मिगवुम् कॊडिय विऩैप्पयऩ्गळ् उडैय ऎऩ् पोऩ्ऱवऩैयुम् उऩ्बाल् ईर्क्कुम् कुणङ्गळ् कॊण्डवऩे; तिरुवाय्मॊऴि (१-१-१) - उयर्वऱ उयर्नलम् उडैयवऩ्।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 “तम् एवं गुण-संपन्नं” (रामायणम् अ-का 2-48.)
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>English</summary>
 
@@ -2592,11 +2702,14 @@ poseído de estas cualidades.
 
 हीगॆ गुणगळिन्द कूडिद रामनन्नु भूमियु तन्न राजनन्नागि वरिसिदळु. 3) जेष्ठं श्रेष्टगुणैर्युक्तं प्रियं दशरथः सुतम् ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 “ज्येष्ठं श्रेष्ठ-गुणैर् युक्तं” (रामायणम् पा-का 1-20)  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>English</summary>
 
@@ -2630,11 +2743,14 @@ y que posee todas las cualidades nobles".
 [^350_3]: रामायणम् बालकाण्डम् १.२०.
 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 “एवं श्रेष्ठगुणैर्युक्तं” (रामायणम् अ-का 1-32) 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>English</summary>
 
@@ -2680,11 +2796,14 @@ y que posee todas las cualidades nobles".
 
 6) तमेवं गुणसम्पन्नम् अप्रकृष्य पराक्रमम् ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 “गुणैर्विरुरुचे रामः” (रामायणम् अ-का 2-47)
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>English</summary>
 
@@ -2710,11 +2829,14 @@ y que posee todas las cualidades nobles".
 [^350_5]: रामायणम् अयोध्याकाण्डम् २.४७.
 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 “तमेवं गुणसंपन्नम् अप्रधृष्यपराक्रमं” (रामायणम् अ-का 1-34)  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>English</summary>
 
@@ -2776,12 +2898,15 @@ y de valor irresistible".
 
 शरण्यं शरणं चत्वा माहुर्दिव्यामहर्षयः ॥ सहस्र शृङ्गो वेदात्मा शतजिष्टो
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 “बहवो नृप कल्याणगुणाः  
 पुत्रस्य सन्ति ते” (रामायणम् अ-का 2-26)
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>English</summary>
 
@@ -2814,6 +2939,7 @@ oh rey, en tu hijo".
 [^351_7]: रामायणम् अयोध्याकाण्डम् २.२६.
 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2822,6 +2948,8 @@ oh rey, en tu hijo".
 राघवं शोभयन्त्य् एते  
 षड् गुणाः पुरुषोत्तमम्” (रामायणम् अ-का 33-12)  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>English</summary>
 
@@ -2899,12 +3027,15 @@ estas seis cualidades adornan a Rāma, el mejor de los hombres".
 अनुक्रोश:, सर्वभूतदया, श्रुतं, श्रवणं।  
 सर्वधर्मशास्त्राभिज्ञत्वमित्यर्थः
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 “विदितस् स हि धर्मज्ञश्  
 शरणागत वत्सलः”(रामायणम् सुन्दरकाण्डम् 21-20)
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>English</summary>
 
@@ -2944,12 +3075,15 @@ es cariñoso con los que buscan su protección".
 धर्मज्ञः- शरणा गतिधर्मज्ञः ।  
 वात्सल्यं
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > “शरण्यं शरणं च त्वाम्  
 आहुर्दिव्या महर्षयः” (रामायणम् युद्धकाण्डम् 120-18)
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>English</summary>
 
@@ -3008,6 +3142,7 @@ Esto es declarado por los sabios divinos".
 
 12) तेजो बश्वर मावबोधसुवीर शक्रादि गुणैकराशि
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -3016,6 +3151,8 @@ Esto es declarado por los sabios divinos".
 आपन्नानां परा गतिः +++(इत्य् उपेयतोक्ता)+++ ॥  
 (रामायणम् किष्॰ काण्डम् 15-19, तारावचनम्)
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>English</summary>
 
@@ -3076,12 +3213,15 @@ de todos los que están en peligro ".
 
 (सा।सं।) पराभिभवन सामर्थ्यं तेजः ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > “तेजो-बलैश्वर्य-महावबोध-  
 सु-वीर्य-शक्त्य्-आदि-गुणैकराशिः” (विष्णुपुराणम् 6-5-85)
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>English</summary>
 
@@ -3136,12 +3276,15 @@ como esplendor, fuerza, señorío, gran sabiduría, valor supremo y poder".
 शक्तिर्नाम
 सुकरदुष्कर विभागमन्तरेण कृत्स्नकार्यकर्तृत्व॥।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > “सर्वभूतात्मभूतस्य  
 विष्णोः को वेदितुं गुणान्”(ब्राह्मपुराणम्)
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>English</summary>
 
@@ -3180,6 +3323,7 @@ quién es el ser interno de todos los seres?
 (सा।स्वा।) को वेदितुं गुणानित्यत्र “शक्तो महेश्वरादन्य” इति वाक्यशेषः - गुणानामनन्तत्वे षड्गुणकत्वादि
 प्रसिद्धिः ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -3188,6 +3332,8 @@ quién es el ser interno de todos los seres?
 तथा गुणाश्च देवस्य  
 त्वसङ्ख्येया हि चक्रिणः ॥” (वामनपुराणम् 74-40)  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>English</summary>
 
@@ -3231,6 +3377,7 @@ son innumerables".
 
 सहस्रनामाध्यायादिभिस्सहस्रगुणकत्वाद्युक्तिश्च कथमित्यत्राह - तवानन्तेति ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -3242,6 +3389,8 @@ son innumerables".
 **वदेन् न वा** देव-वर **प्रसीद** ॥”+++(5)+++  
 (भारतम् कर्णपर्व 83-15)  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -3383,6 +3532,7 @@ o no ser capaz ".
 
 वर्षायुतैरिति । भारते कर्णपर्वणि । वक्तुं समेतैरित्यैदम्पर्यकथनम् । चतुर्मुखायुरिति नारसिंहपुराणे । 
 </details>
+</details>
 
 ### प्रधानाः ६
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3392,6 +3542,8 @@ o no ser capaz ".
 यैस् +++(षड्भिः)+++ त्वया +इव जगत् +++(स्व-)+++कुक्षाव्  
 अन्ये ऽप्य् +++(गुणाः)+++ अन्तर् निवेशिताः॥”+++(4)+++  (विष्णुपुराणम्)  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>English</summary>
 
@@ -3460,6 +3612,7 @@ las otras cualidades también están contenidas dentro de ellas ".
 तवानन्तगुणस्यापीति।  
 ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -3469,6 +3622,8 @@ las otras cualidades también están contenidas dentro de ellas ".
 मति-क्षयान् **निवर्तन्ते** +++(वचनानि)+++  
 न गोविन्द-गुण-क्षयात् ॥”
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -3529,6 +3684,7 @@ y no debidoa ninguna deficiencia en sus cualidades ".
 गोविन्दऩुडैय गुणपरिच्छेदत्तालऩ्ऱॆऩ्गै.  
 ...
 </details>
+</details>
 
 ### द्राविड-गाथाः
 
@@ -3536,6 +3692,8 @@ y no debidoa ninguna deficiencia en sus cualidades ".
 
 "वल्+++(=बल)+++-विऩैयेऩै+++(=कर्मवन्तम् →पापिनम् [अपि विरहकाले])+++ ईर्गिऩ्ऱ+++(=पीडयद्-)+++-गुणङ्गळैय् उडैयाय्" (तिरुवाय्मॊऴि 8-1-8) 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
 
@@ -3607,11 +3765,14 @@ me afligen durante tu separación - me el gran pecador".
 प्रबलपातकयुक्त मा विश्लिष्यावस्थानेप्यत्यन्तबाधाङ्कुर्वद्गुण निकराकरः। उयर्वऱ उयर्नलमुडैयवऩ्,
 इतरानन्दोच्छ्रायभञ्जकोच्छ्रायवदानन्दगुणकः - रूपस्य, सदैक रूपत्वमवतारदशायामप्यप्राकृतत्वं।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 "उयर्व्+++(=औन्नत्य)+++-अऱव्+++(=इल्लाद)+++ उयर्-नलम्+++(=गुणम्|आनन्द)+++ उडैयवऩ्" (तिरुवाय्मॊऴि 1-1-1)  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
 
@@ -3668,6 +3829,7 @@ que son ilimitadas en extensión".
 
 उयर्वऱ उयर्नलमुडैयवऩ्, निरतिशयोच्छ्रायानन्दवान।
 </details>
+</details>
 
 ### निगमनम्
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3675,6 +3837,8 @@ que son ilimitadas en extensión".
 ऎऩ्गिऱप् पडिये प्राप्यत्व-प्रापकत्वोपयुक्तङ्गळ् आऩ गुणङ्गळाले  
 विशिष्टम् आग अनुसन्धेयम्.+++(5)+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
 
@@ -3758,8 +3922,11 @@ que hablan de las cualidades de Bhagavān.
 एवं गुणानामनुसन्धेयत्वमुक्त्वा गुणनियाम्यत्वा
 द्विभूत्याश्रयत्वाच्चानन्तरं विग्रहस्यानुसन्धेयत्वमाह।
 </details>
+</details>
 
 ## विग्रहाः
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 BHAGAVĀN HAS A DIVINE AND AUSPICIOUS FORM:
@@ -3769,11 +3936,14 @@ BHAGAVĀN HAS A DIVINE AND AUSPICIOUS FORM:
 
 Bhagavān tiene una forma divina y auspiciosa:
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 +++(विश्वरूपत्वेन)+++ “सदैकरूपरूपाय” (वि-पु. 1-2-1)
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>English</summary>
 
@@ -3870,6 +4040,7 @@ Bhagavān tiene una forma divina y auspiciosa:
 
 विग्रहस्यानुसन्धेयत्वमाह - सदैकरूप रूपायेत्यादिना - अनेन भगवद्विग्रहस्यापक्षयाद्यभाव उक्तः
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -3879,6 +4050,8 @@ Bhagavān tiene una forma divina y auspiciosa:
 तस्यासौ सन्निधिं व्रजेत् ॥”  
 (पौ॰ सम्)
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>English</summary>
 
@@ -3962,6 +4135,7 @@ y en su ser la deidad suprema -
 
 सक्तिगळुम् निलैयाग उळ्ळऩ; श्रीविष्णुबुराणम् (६-५-८४) - इच्चा गृहीताबिमदोरुदेह: - अऩैवरुक्कुम् इऩ्बम् अळिक्कुम् विदमाऩ तिरुमेऩियैत् तऩदु सङ्कल्पत्ताल् ऎडुत्तुक् कॊळ्बवऩ्; महाबारदम् शान्तिबर्वम् (२०६-६०) - न पूदसङ्ग संस्तानो देहो अस्य परमात्मन: - परमात्माविऩ् तिरुमेऩि पञ्जपूदङ्गळ् सेर्वदाल् उण्डागुम् शरीरम् अल्ल; श्रीवराहबुराणम् (३१-४०) - न तस्य प्रकृता मूर्त्ति: मांसमेदो अस्तिसम्बवा - ऎम्बॆरुमाऩिऩ् तिरुमेऩियाऩदु मामिसम्, मज्जै, ऎलुम्बु आगियवऱ्ऱाल् आऩ शरीरम् अल्ल; महाबारदम् मौसलबर्वम् (५-३४) - पूजैच्चदुर्बि: समुबेदमेदत्रूपम् विशिष्टम् तिवि संस्तिदम् स - अवऩदु तिरुमेऩि नाऩ्गु तिरुक्करङ्गळुडऩ् उळ्ळदु, मिगवुम् मेऩ्मै उडैयदु, परमबदत्तिल् उळ्ळदु; मऩु स्मृति (१२-१२२) - रुक्माबंस्वबन् दी कम्यम् - तङ्गम् पोऩ्ऱु प्रकाशम् उडैयवऩ्। अवऩै मऩदाल् कऩविल् काण्बदु पोऩ्ऱु मट्टुमे अडैय इयलुम्; कीदै (११-१३) - तत्रैगस्तम् जगत् कृत्स्नम् - अवऩदु तिरुमेऩियिल् इन्द उलगम् ऒरु सिऱिय पगुदियाग उळ्ळदैक् कण्डाऩ्; कीदै (११-१५) - पच्यामि तेवांस्तव तेव देह – तेवादिदेवऩे! उऩदु तिरुमेऩियिल् अऩैत्तु तेवदैगळैयुम् नाऩ् काण्गिऱेऩ्; श्रीविष्णुबुराणम् (१-२२-७६) - अस्त्र पूषण संस्तान स्वरूपम् - आयुदङ्गळुम् आबरणङ्गळुम् तङ्गुम् इडमाग अवऩ् तिरुमेऩि उळ्ळदु; श्रीविष्णुबुराणम् (१-२२-६६) - पूषणास्त्र स्वरूपस्तम् यदेदमगिलम् जगत् - इन्द उलगङ्गळ् मुऴुवदुम् अवऩदु तिरुमेऩियिल् आबरणङ्गळागवुम् आयुदङ्गळागवुम् उळ्ळऩ; युत्तगाण्डम् (११४-२५) - तमस: परमो तादा सङ्गम् सक्र कदा तर: - प्रकृतिक्कुम् मेले उळ्ळवऩागवुम्, सङ्गु-सक्र-कदै उळ्ळवऩागवुम्।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -3971,6 +4145,8 @@ y en su ser la deidad suprema -
 रूपम् अन्यद्+धरेर् महत्”+++(5)+++  
 (विष्णुपुराणम् 6-7-70.)  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>English</summary>
 
@@ -4061,11 +4237,14 @@ en el que respetan todos estos saktīs ".
 
 समस्ताश्शक्तयः पञ्चोपनिषन्मन्त्रबोध्याः पञ्च शक्तयः - वैरूप्यं विलक्षणं ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 “इच्छा-गृहीताभिमतोरु-देहः” (विष्णुपुराणम् 6-5-84)  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>English</summary>
 
@@ -4143,11 +4322,14 @@ Una forma inmensa y agradable ".
 
 उरुदेहः पृथुदेहः ...
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 “न भूतसङ्घसंस्थानो देहोऽस्य परमात्मनः” (भारतम् शान्तिपर्व 206-60)
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>English</summary>
 
@@ -4240,12 +4422,15 @@ no está constituido de los (cinco) elementos".
 (सा। वि।) न भूतसङ्घसंस्थान इत्यादिना तेषामप्राकृतत्वमुक्तं - भुजैश्चतुर्भिरिति व्यूहविभवादिविग्रहाणां
 अनाविर्भाववेळायां परमाकाश स्थितत्वेन नित्यत्वमुक्तम् ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 “न तस्य प्राकृता मूर्तिर् 
 मांस-मेदोऽस्थि-संभवा” (वराहपुराणम् 34-40)
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>English</summary>
 
@@ -4301,6 +4486,7 @@ ni formado de carne, linfa o hueso ".
 भुजैश्चतुर्भिरित्यनेन व्यूहविभवविग्रहाणामनाविर्भाववेळायां परमाकाशस्थितत्वेन नित्यत्वमुक्तं
 रुक्माभमिति शुभाश्रयत्वमुक्तम् ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -4308,6 +4494,8 @@ ni formado de carne, linfa o hueso ".
 रूपं विशिष्टं दिवि संस्थितञ् च”  
 (भारतम् मॆळसल 5-34)
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>English</summary>
 
@@ -4350,11 +4538,14 @@ es supremamente excelente y está en vaikuṇṭha".
 
 दिवि - परमव्योमनि ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 “रुक्माभं स्वप्न-धी-गम्यं”+++(5)+++ (मनुस्मृति 12-123 (12-122))  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>English</summary>
 
@@ -4400,11 +4591,14 @@ y capaz de ser visto por la mente como en un sueño".
 समानया धिया ज्ञेयम् ।  
 प्रत्यक्षसमानाकारोपासना विषयमॆऩ्ऱबडि।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 “तत्रैकस्थं जगत् कृत्स्नं ”(गीता 11-13)  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>English</summary>
 
@@ -4475,11 +4669,14 @@ y capaz de ser visto por la mente como en un sueño".
 
 (सा।सं।) एकस्थ एकाशस्थ ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 “पश्यामि देवांस् तव देव देहे” (गीता 11-15)
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>English</summary>
 
@@ -4552,6 +4749,7 @@ y capaz de ser visto por la mente como en un sueño".
 
 अनन्त विभूति विशिष्टनु- - अनन्तर कैङ्करदल्लि रुचि विशेषवु सिद्धिसलु, आ भग ०तननु विभूतियॊडगूडिदवनागि अनुसन्धिसबेकु ऎन्दु तिळिसुत्तारॆ. 1) “विरेता विभूतः” 2) महाविभूति संस्थानः 3) नान्तो मम दिव्यानां विभूतीनां परन्तप, इत्यादिगळ सङ्ग्रहवाद 4) यदण्ड मुण्डान्तर गोचरञ्चयत् । ऎम्ब श्लोकद प्रकार, आ भगवन्तनन्नु अनन्त विभूति विशिष्टनॆन्दु अनुसन्धान माडबेकु.
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -4561,6 +4759,8 @@ y capaz de ser visto por la mente como en un sueño".
 श्रेयसे प्राणिनां हरिः॥) ”  
 (विष्णुपुराणम् 1-22-76)
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -4656,6 +4856,7 @@ en el que las armas y adornos de descanso".
 
 अनन्त भूषणानां संस्थानं आस्पदम् ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -4665,6 +4866,8 @@ en el que las armas y adornos de descanso".
 तन् ममाख्यातुम् अर्हसि॥’’)  
 (विष्णुपुराणम् 1-22-66)+++(5)+++  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -4726,6 +4929,7 @@ como armas y adornos ".
 पुरुषाव्याकृतादिमयं जगत्स्वस्वाभिमानि देवतारूप सूक्ष्मरूपेण भूषणास्त्रस्वरूपे
 श्रीकौस्तुभसुदर्शनादि सन्निवेशे स्थित मित्यर्थः ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -4733,6 +4937,8 @@ como armas y adornos ".
 शङ्ख-चक्र-गदा-धरः”  
 (रामायणम्-युद्धकाण्डम् 114-15)
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>English</summary>
 
@@ -4845,12 +5051,15 @@ está en la región más allá del universo de la materia (tamas) "
 तमसः प्रकृतिमण्डलात् - परमः,  
 (सा.स्वा.) परतः स्थितः.
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ऎऩ्गिऱप्पडिये सर्व-जगद्-आश्रयम् आऩ  
 अ-प्राकृत-दिव्य-मङ्गळ-विग्रह-विशिष्टम् आग अनुसन्धेयम्. 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
 
@@ -4901,6 +5110,7 @@ porque hay muchos pasajes que se refieren a esta forma suya.
 अप्राकृतत्वं शुद्धसत्व द्रव्यरूपत्वं ।  
 दिव्यत्वं अत्यद्भुत सन्निवेशत्वं मङ्गळत्वं शुभाश्रयत्वादिकं - इप्पडि अप्राकृतमागैयाले वृद्धिक्षयादि दोषं प्रसङ्गियातॆऩ्ऱुम् नित्यरुडैय विग्रहमीश्वरऩुक्कुम् विग्रहमाऩालुम् सर्वजगदाश्रयमाऩ विग्रहमे ईश्वरऩुक्कु साधारणमागैयालवर्गळुडैय विग्रहं कैङ्कर्यस्य प्रधानोद्देश्यमागादॆऩ्ऱुम् अभिप्रायं - दिवि संस्थितत्वमुम्, सर्वजगत्तैयुम्बऱ्ऱ तत्रैकस्थमित्याद्युक्तमाऩ व्यवहिताश्रयत्वमुम्, परस्पर विरुद्धमागैयाले इव्विग्रहत्तिलिरण्डु मिरुक्कक्कूडुमो?
 </details>
+</details>
 
 ### प्रकाराः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4910,6 +5120,8 @@ porque hay muchos pasajes que se refieren a esta forma suya.
 इवऱ्ऱिल् उळ्ळ विशेषङ्गळुम्,  
 भगवच्-छास्त्र-संप्रदायत्ताले अऱियप्-पडुम्.
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
 
@@ -5012,8 +5224,11 @@ del Pāñcarātra Śāstra y de la tradición.
 ननु भगवच्छेषतया भगवद्विशेषणभूतस्य विभूतिद्वयस्यानुकूल्ये समानेपि केषाञ्चिल्लीलापरिकरत्वं केषाञ्चिद्भो”
 परिकरत्वमिति विभागः कथमित्यत्राह। आनुकूल्यमात्रमिति पॊदुवायिरुक्क, साधारणे
 </details>
+</details>
 
 ## विभूती
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 THE VIBHŪTIS OF BHAGAVĀN: LILÃ AND BHOGA:
@@ -5022,6 +5237,7 @@ THE VIBHŪTIS OF BHAGAVĀN: LILÃ AND BHOGA:
 <details><summary>Español</summary>
 
 Los VIBHŪTIS de Bagavān: LILÃ AND BHOGA:
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5032,6 +5248,8 @@ Los VIBHŪTIS de Bagavān: LILÃ AND BHOGA:
 “विष्णोर् एता विभूतयः”
 (विष्णुपुराणम् 1-22-32)
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -5099,11 +5317,14 @@ Los VIBHŪTIS de Bagavān: LILÃ AND BHOGA:
 **ईश्वरऩिऩ् विबूदिगळ्**  
 अवऩदु विबूदिगळ् मिगवुम् सिऱप्पुडैयवै, ऎल्लैयऱ्ऱवै ऎऩ्बदै श्रीविष्णुबुराणम् (१-२२-३२) - विष्णोरेदा विबूदय: - इवै अऩैत्तुम् विष्णुविऩ् विबूदिगळ्; श्रीविष्णुबुराणम् (५-१-५०) - महाविबूदि संस्तान - महाविबूदि ऎऩप्पडुम् पॆरिय विबूदियैत् तऩदु इरुप्पिडमाग उळ्ळवऩ्; कीदै (१०- ४०) - नान्द: अस्ति मम तिव्यानाम् विबूदिनाम् परन्दब – अर्जुऩा! ऎऩदु मेऩ्मैयाऩ विबूदिगळुक्कु ऎल्लैयिल्लै – ऎऩ्बवऱ्ऱिऩ् मूलम् उणरलाम्। इवै अऩैत्तिऩ् सुरुक्कमागवे स्तोत्ररत्ऩम् (१७) - यदण्डमण्डान्दर कोसरम् स यत् - अण्डम् ऎऩ्ऩुम् इप्प्रबञ्जमुम्, इन्द अण्डत्तिल् उळ्ळ अऩैत्तुम् अवऩदु विबूदिगळ् – ऎऩ्ऩुम् च्लोकम् उळ्ळदु।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 “महा-विभूति+++(=वैकुण्ठ)+++-संस्थान!” (विष्णुपुराणम् 5-6-50)
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>English</summary>
 
@@ -5152,12 +5373,15 @@ la región de la gloria eterna llamada Mahā Vibhūti.
 वॆऩ्ऩवरुळिच्चॆय्गिऱार्.  
 विष्णोरित्यादि - महाविभूतीति - त्रिपाद्विभूतौ संस्थानं स्थितिर्यस्य स इत्यर्थः ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 “नान्तोस्ति मम दिव्यानां  
 विभूतीनां परन्तप” (गीता 10-40)
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>English</summary>
 
@@ -5197,6 +5421,7 @@ a mis glorias divinas" (vibhūtis).
 [^369_4]: विभूति ऎन्दरॆ नियाम्यवस्तुकळु, स्वामियिन्द नियमिसल्पडुव समस्तवस्तू विभूति ऎन्दु हॆसरु.
 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -5207,6 +5432,8 @@ a mis glorias divinas" (vibhūtis).
 गुणाः, प्रधानं, पुरुषः, परम् पदं,  
 परात् परं ब्रह्म+++(=शुभाश्रयनित्यविग्रहः)+++ च ते विभूतयः ॥ १७॥)
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -5308,12 +5535,15 @@ Estas ideas se expresan de manera concisa en el Śloka:
 
 यदण्डमिति ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ऎऩ्गिऱ श्लोकत्तिऩ् पडिये  
 अनन्त-विभूति-विशिष्टम् आग अनुसन्धेयम्.
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
 
@@ -5364,6 +5594,7 @@ como los siguientes que describen sus vibhūtis.
 (मुन्दॆ विभूतियु (१) लीलाविभूतियॆन्दू, (२) भोगविभूति अथवा नित्यविभूतियॆन्दू ऎरडु विधवॆन्दु तिळिसुत्तारॆ).
 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -5372,6 +5603,8 @@ como los siguientes que describen sus vibhūtis.
 भोगार्थङ्गळ् आयुम्,  
 विभक्तङ्गळ् आय् इरुक्कुम्.  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
 
@@ -5440,12 +5673,15 @@ y otros para su disfrute (bhoga).
 
 कुऴन्दैयिऩ् विळैयाट्टु पोऩ्ऱु अवऩुक्कुच् चुलबमाऩदु; महाबारदम् सबाबर्वम् (४०-७८) - पाल: क्रीडनगैरिव - पॊम्मैगळ् वैत्तु विळैयाडुम् कुऴन्दै पोऩ्ऱु, नम्मै वैत्तु विळैयाट्टु सॆय्गिऱाऩ्; श्रीविष्णुधर्मम् - हरे विहरसि क्रीडा कन्दुगैरिव जन्तुबि: - पन्दुगळ् वैत्तु विळैयाडुवदु पोऩ्ऱु श्रीहरिये, उऩदु विळैयाट्टु उळ्ळदु; ब्रह्मसूत्रम् (२-१-३३) - लोकवत्तु लीला कैवल्यम् - इवै अऩैत्तुम् अवऩदु विळैयाट्टुक्कागवे।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 +++(भगवते)+++ आनुकूल्य-मात्रम् पॊदुव्+++(=सामान्यम्)+++ आय् इरुक्क  
 +++(निग्रह-)+++रस-वैषम्यत्ताले लीला-भोग-विभागम् +++(स्त्री-फलादीनाम्, उद्यान-कन्दुकादीनाम् भेद इव)+++ यथा-लोकङ् +++(→लीला-नित्य-लोकयोः)+++ कण्डु-कॊळ्वदु.
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
 
@@ -5536,6 +5772,7 @@ Aunque todos tienen amabilidad (o ānukulyam) en común.
 
 (सा।वि।) सति - मात्रग्रहणं रसवैषम्यद्योतनार्थं यथालोकमिति ।
 </details>
+</details>
 
 ### लीलायै प्रपञ्चः
 
@@ -5545,6 +5782,8 @@ Aunque todos tienen amabilidad (o ānukulyam) en común.
 
 > “जन्माद्य् अस्य यतः”(शा-सू 1-1-2.)  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
 
@@ -5639,12 +5878,15 @@ Aunque todos tienen amabilidad (o ānukulyam) en común.
 लोके यथा चन्दनादे: कन्तुकादेश्च
 आनुकूल्ये अविशिष्टेपि रसविशेषात्कस्यचिल्लीलार्थत्वं कस्यचिद्भोगार्थत्वं नियतव्यवहारबला
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > “क्रीडा हरेर् इदं सर्वं”  
 (भारतम् शान्तिपर्व 206-58)
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>English</summary>
 
@@ -5674,11 +5916,14 @@ Aunque todos tienen amabilidad (o ānukulyam) en común.
 [^372_2]: भारतम्, शान्तिपर्व, २०६. ५८.
 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > “ क्रीडतो बालकस्येव”(विष्णुपुराणम् 1-2-18)  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -5711,12 +5956,15 @@ Aunque todos tienen amabilidad (o ānukulyam) en común.
 [^372_3]: वि. पु. १. २. १८.
 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > “बालः क्रीडनकैर् इव”  
 (भार  सभा 12-57)
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -5773,12 +6021,15 @@ Aunque todos tienen amabilidad (o ānukulyam) en común.
 
 जीवात्म स्वरूप
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > “हरे विहरसि क्रीडा-कन्दुकैर् इव जन्तुभिः”  
 (विष्णु-धर्मः)
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -5822,12 +6073,15 @@ como si fueran bolas para el deporte".
 
 क्रीडार्थकन्तुकैरिव स्थितैर्जन्तुभिः ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > “लोकवत् +++(→राजादिवत्)+++ तु लीला+++(याः)+++-कैवल्यम्”  
 (शा-सू. 2-1-33)
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -5892,11 +6146,14 @@ como en el mundo (Kings juega con bolas).
 
 ॥।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ऎऩ्गिऱप्पडिये लीलारूप-जगद्वयापार-लक्षणमाग अनुसन्धेयम्.
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
 
@@ -5933,8 +6190,11 @@ ya que se ha dicho como anteriormente.
 [[प्रास्तावाद|प्राप्तावाद]] जीवात्म-स्वरूपवु: (हिन्दॆ हेळिद परब्रह्म-स्वरूप-रूप-गुण-[[विभवै कादिगळन्नु|विभवादिगळन्नु]] पुनः सङ्ग्रहिसि हेळि प्रत्यगात्म-स्वरूपादिगळन्नु हेळलुपक्रमिसुत्तारॆ).
 
 </details>
+</details>
 
 ## सारः
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>English</summary>
 
@@ -5946,6 +6206,7 @@ SUMMARY.
 
 RESUMEN.
 (Esto resume a Prapya (ES DECIR.) El objeto de logro, a saber, Brahman)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5959,6 +6220,8 @@ RESUMEN.
 जगत्-सृष्ट्य्-आदि-व्यापार-लीलम् आय्क् कॊण्डु  
 प्राप्यमाऩ ब्रह्मत्तै…  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
 
@@ -6058,4 +6321,5 @@ de mantenerlo y controlarlo y similares.
 
 **अर्थबञ्जगम् – २ - जीवऩिऩ् स्वरूपम्**  
 इव्विदम् अडैयवेण्डिय पॊरुळाऩ (प्राप्यम्) ऎम्बॆरुमाऩ् महालक्ष्मियुडऩ् ऎप्पोदुम् इणैन्दवऩाग उळ्ळाऩ्। अवऩ् ऎल्लैयऱ्ऱ ञाऩम्, ऎल्लैयऱ्ऱ आऩन्दम् कॊण्डवऩाग उळ्ळाऩ्। ताऴ्वुगळ् अऩैत्तिऱ्कुम् ऎदिर्दट्टाग उळ्ळाऩ्। ञाऩम्, सक्ति, आऩन्दम् पोऩ्ऱ मङ्गळ कुणङ्गळै अळवऱ्ऱु उडैयवऩाग उळ्ळाऩ्। तिव्यमङ्गळ विक्रहम् कॊण्डवऩाग उळ्ळाऩ्। तऩ्ऩुडैय शरीरमाग नित्यविबूदि मऱ्ऱुम् लीलाविबूदि आगिय इरण्डैयुम् कॊण्डुळ्ळाऩ्। तऩ्ऩुडैय पॊऴुदुबोक्किऱ्काग उलगिल् उळ्ळ अऩैत्तैयुम् पडैत्तुम्, कात्तुम्, निर्वगित्तुम् वरुगिऱाऩ्। इप्पडिप्पट्ट ब्रह्ममाऩ ऎम्बॆरुमाऩै अडैय ऎण्णुम् जीवऩ्, “पत्तर्, मुक्तर्, नित्यर्” आगिय मूऩ्ऱु जीवऩ्गळैप् पऱ्ऱि अऱियवेण्डुम्। तऩक्कु उळ्ळ वेऱुबाट्टिऩै अऱियवेण्डुम्।
+</details>
 </details>

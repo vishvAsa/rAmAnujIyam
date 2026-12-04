@@ -1,9 +1,10 @@
 +++
 title = "०७ चेतन-स्वरूपम्"
-
 +++
 
 ## जीव-स्वरूपम्
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>English</summary>
 
@@ -14,6 +15,7 @@ THE NATURE OF THE JĪVA.
 
 La naturaleza del Jīva.
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -23,6 +25,8 @@ La naturaleza del Jīva.
 ज्ञानम् आनन्दम् अमलम् अणु ऎऩ्ऱु  
 इम्-मुखङ्गळाले सॊल्लक् कडवदु+++(=अर्हति)+++.
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
 
@@ -164,6 +168,7 @@ ser puro y atómico.
 **तत्वम् – १ – सित् अल्लदु सचेतनम् जीवऩिऩ् स्वरूपम्**  
 आगवे जीवऩिऩ् स्वरूपत्तै ञाऩम्, आऩन्दम्, अमलम् (तूय्मै), अणु आगिय तऩ्मैगळ् कॊण्डु उरैक्कलाम्। अदावदु जीवऩ् ञाऩमयमाऩवऩ्, आऩन्दमयमाऩवऩ्, तूय्मैयाऩवऩ्, अणु पोऩ्ऱ अळविऩऩ् ऎऩ्ऱु कूऱलाम्।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -171,6 +176,8 @@ ser puro y atómico.
 सर्वेश्वरऩुक्कु शेषम् आयेय् इरुक्कुम् ऎऩ्ऱुम्,  
 अवऩुक्के निरूपाधिक-शेषम् ऎऩ्ऱुम्,
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
 
@@ -263,6 +270,7 @@ Y es incondicional Śeṣa solo para él.
 
 मुऴुवदुमाग, ऎदऩैयुम् ऎदिर्बाराद अडिमैयाग उळ्ळाऩ् ऎऩ्बदु उणर्त्तप्पट्टदु। इप्पडियाग जीवऩ् उळ्ळवरैयिल्, अवऩुक्कुम् ईश्वरऩुक्कुम् उळ्ळ उऱवुमुऱैयै अयोग व्यवच्चेदम् ऎऩ्गिऱोम्। अष्टाक्षरत्तिऩ् मुदल् ऎऴुत्ताऩ “ओम्” ऎऩ्बदऩ् नडुविल् उळ्ळ “उ” ऎऩ्ऩुम् ऎऴुत्ताऩदु (ओम् = अ, उ, म), “मट्टुम्” ऎऩ्ऩुम् पॊरुळ् अळिक्किऱदु; अदावदु, जीवऩ् ईश्वरऩुक्काग मट्टुमे उळ्ळाऩ् ऎऩ्बदुम्, अवऩ् मऱ्ऱवर्गळुक्काग उळ्ळाऩ् ऎऩ्बदु मऱुक्कप्पडवुम् सॆय्गिऱदु। इन्द मऱुप्पाऩदु अन्ययोग व्यवच्चेदम् ऎऩप्पडुगिऱदु। इत्तगैय शेषत्वम् भगवाऩ् तॊडङ्गि अडियार्गळ्वरै नीडिप्पदै नाम् वेऱु ओर् इडत्तिल् विळक्कुवोम्।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -272,6 +280,8 @@ Y es incondicional Śeṣa solo para él.
 संबन्धि-स्वरूपम् निरूपितम् आऩाल् अल्लद् अऱियव् ऒण्णामैयाले+++(=अशक्यतया)+++  
 जीवऩुक्कु इदु निरूपित--स्व-रूप--विशेषणम् ऎऩ्ऩल् आम्. 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
 
@@ -441,6 +451,7 @@ a saber, el Jīva, que ya ha sido definido por sus atributos definitorios.
 (सा।सं।) व्यवच्छेदः।  
 सम्बन्धत्वं निरूपितस्वरूपविशेषणताप्रयोजकं।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -449,6 +460,8 @@ a saber, el Jīva, que ya ha sido definido por sus atributos definitorios.
 जीव-लक्षणम् आगव् अऱ्ऱ्+++(=समम्)+++ आगैयाले  
 इच्-शेषत्वम् जीवऩुक्कु स्व-रूप-निरूपकम् ऎऩ्ऩवुम् आम्. 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
 
@@ -543,6 +556,7 @@ también puede llamarse un atributo que define la cosa, a saber, el Jīva.
 ब्रह्मणश्शेषत्वम ॥  
 (सा।सं।) प्युक्तद्व्याकारयोगीति सिद्धं।
 </details>
+</details>
 
 ## ईश्वर-स्वरूपम्
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -551,6 +565,8 @@ también puede llamarse un atributo que define la cosa, a saber, el Jīva.
 अनन्याधीनत्व-निरूपाधिक-शेषित्वादिगळुम्  
 ईश्वर-लक्षणङ्गळ्.
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
 
@@ -692,6 +708,7 @@ mientras que ser el seshin incondicional
 विभुत्वे सतीति जीवव्यावृत्यर्थं।  
 पित्रादिव्यावृत्तये निरुपाधिक
 </details>
+</details>
 
 ## आत्म-स्वरूपम्
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -700,6 +717,8 @@ mientras que ser el seshin incondicional
 पॊदुव्+++(=साधारणम्)+++ आऩ लक्षणम्  
 चेतनत्वमुम् प्रत्यक्त्वमुम्.
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
 
@@ -759,11 +778,14 @@ puede definirse como los que son sensibles y pratyak
 जीवेश्वररूपमाऩे त्यादिना - चेतनशब्दप्रवृत्तिनिमित्त
 भूतज्ञानवत्त्वसाधारण्यात्।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 चेतनत्वम् आवदु ज्ञानाश्रयम् आगै
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
 
@@ -822,11 +844,14 @@ Ser sensible es ser la poseedora del conocimiento.
 चेति फलितं।  
 सिद्धान्ते ज्ञानस्यापि द्रव्यत्वकृता तथोक्ति:.
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्रत्यक्त्वम् आवदु तऩक्कुत् ताऩ् तोऱ्ऱुगै.
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
 
@@ -872,11 +897,14 @@ Ser subjetivo o interno (o pratyak) es poseer luminosidad para uno mismo.
 अप्पोदिदि।  
 स्वविषयधिषणाभावदशायामित्यर्थः।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अप्-पोदु धर्म-भूत-ज्ञान-निरपेक्षम् आग नाऩ् ऎऩ्ऱु तोऱ्ऱुम्.
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
 
@@ -936,6 +964,7 @@ sin la ayuda del conocimiento atributivo [^es145] (dharmabhūta jñāna).
 
 अन्यज्ञानदशायामपि
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -944,6 +973,8 @@ sin la ayuda del conocimiento atributivo [^es145] (dharmabhūta jñāna).
 अवऩिऱ्-काट्टिल् व्यावृत्ति तोऱ्ऱुगैक्क् आग  
 जीव-लक्षणत्तिल् स्वतश्-शेषत्वादिगळ् सॊल्लुगिऱदु. 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
 
@@ -1022,6 +1053,7 @@ dependencia por su propia naturaleza (en Iśvara).
 स्वतश्शेष त्वादिकळिदि.  
 न च जीवलक्षणमिदं लक्ष्मीस्वरूपेतिव्याप्तं.
 </details>
+</details>
 
 ## आय
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1032,6 +1064,8 @@ dependencia por su propia naturaleza (en Iśvara).
 इप्-पडि यावत्-स्वरूपम् संबन्धञ् चॊल्लुगै  
 **अ-योग-व्यवच्छेदम्**. 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
 
@@ -1156,6 +1190,7 @@ o negación de la inexistencia de la relación.
 यावत्स्वरूपं सम्बन्धमिति.  
 कदापि शेषो नेति न इति शेषत्वा ...
 </details>
+</details>
 
 ## उ
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1164,6 +1199,8 @@ o negación de la inexistencia de la relación.
 अवऩुक्के निरुपाधिक-शेषम् वेऱ् ओरुत्तरुक्कु निरुपाधिक-शेषम् अऩ्ऱ् ऎऩ्गै  
 **अन्य-योग-व्यवच्छेदम्**.
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
 
@@ -1255,12 +1292,15 @@ o negación de la relación (la Jīva) con los demás.
 अन्य ॥।  
 (सा।वि।) योगव्यवच्छेदभङ्गमाशङ्कयाह।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इच्-शेषत्वम् भागवत-शेषत्व-पर्यन्तम् आग वळरुम्+++(=वर्धनम्)+++-बडि  
 मेले सॊल्लक्-कडवोम् +++(अर्थतः, प्रमाणान्तरतः)+++.  +++(4)+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
 
@@ -1316,4 +1356,5 @@ desde el Señor hasta sus devotos.
 मेले, अग्रे।  
 पुरुषार्थकाष्ठाधिकारे।  
 सॊल्लक्कडवोम्, वक्ष्यामः एवं चेतनसामान्यस्वरू
+</details>
 </details>

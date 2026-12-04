@@ -1,12 +1,14 @@
 +++
 title = "१६ उपसंहारः"
-
 +++
+
+<details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>विजय-राघवः (क) - अवतारिका [यान्त्रिकम्]</summary>
 
 **अवतारिके** - ई मेले हेळिद अधिकारद अर्थगळन्नु ई पाशुरद मूलक सङ्ग्रहिसि हेळुत्तारॆ.
 
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः (त॰प॰)</summary>
@@ -16,6 +18,8 @@ title = "१६ उपसंहारः"
 आदिय् ऎऩा+++(=अवचन)+++-वगैय्, आरण+++(ण्यक)+++-देशिकर् साऱ्ऱिऩर्+++(=प्राकाशयन्)+++ - नम्  
 पोद्+++(=पुष्प)+++-अमरुऩ्+++(=वसत्)+++ तिरु-माद्+++(=युवती)+++-उड-निऩ्ऱ पुराणऩैये. // 13 //
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -212,6 +216,7 @@ thus causing dread to the Vedas[^es41] * and trepidation to all devotees.
 
 ऎल्लैयऱ्ऱ कर्मङ्गळ्, अऱियामैगळ् सूऴ्न्द इन्द उलगत्तिल्, पल इडङ्गळिलुम् उलगङ्गळै वॆऩ्ऱु अमर्न्दवर्गळाऩ पलरुम्, तङ्गळैप् पऱ्ऱिय वीरक्कदैगळ् तङ्गळुडऩ् सेर्न्दु नासम् अडैयुम्बडि उळ्ळऩर्। इप्पडिप्पट्ट उलगत्तिल्, वेदान्तङ्गळै अऱिन्द ऒरुवऩ् श्रीमन् नारायणऩै, इन्द उलगिऩ् रक्षकऩागक् काण्गिऱाऩ्।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः (सं॰प॰)</summary>
 
@@ -220,6 +225,8 @@ thus causing dread to the Vedas[^es41] * and trepidation to all devotees.
 परिचित-निगमान्तः **पश्यति** श्री-सहायं  
 जगति गतिम् अ-विद्या-दन्तुरे जन्तुर् एकः ॥१७॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -446,6 +453,7 @@ perish utterly along with the story of their lives.
 
 ऎम्बन्तॆ कैयॆत्ति प्रतिज्ञॆ माडिद्दारॆ. बेरॆ बेरॆयागि ब्रह्मरुद्रेन्द्रादिगळन्नु 'आदि' जगता रणवॆन्दु हेळिदॆ लक्ष्मी पतियागि प्रसिद्धि पडॆद पुराण पुरुषने “आदि” ऎन्दु हेळिद्दारॆ. आदियादवने परदेवतॆ ऎम्बुदु सस सिद्ध.
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -453,6 +461,8 @@ perish utterly along with the story of their lives.
 ॥ श्रीमते निगमान्तमहादेशिकाय नमः ॥
 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -546,4 +556,5 @@ perish utterly along with the story of their lives.
 “सारचन्द्रिका” व्याख्यानवु समाप्त.
 
 प्रियॆ नम
+</details>
 </details>

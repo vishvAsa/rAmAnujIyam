@@ -1,6 +1,5 @@
 +++
 title = "१० प्रपत्तियोग्याधिकारः"
-
 +++
 
 ॥ श्रीः ॥  
@@ -8,6 +7,8 @@ title = "१० प्रपत्तियोग्याधिकारः"
 ॥ श्रीमद्रहस्यत्रयसारे प्रपत्तियोग्याधिकारः ॥ १० ॥
 
 ## उपोद्घातः
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 (10) THE CHAPTER ON FITNESS FOR PRAPATTI. page170
@@ -17,6 +18,9 @@ title = "१० प्रपत्तियोग्याधिकारः"
 
 (10) THE CHAPTER ON FITNESS FOR PRAPATTI. page170
 </details>
+</details>
+
+<details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>विजय-राघवः (क) - अवतारिका </summary>
 
@@ -27,6 +31,7 @@ title = "१० प्रपत्तियोग्याधिकारः"
 **अवतारिकॆ** - ई मेलिन अभिप्रायवाद प्रपत्तिगॆ सर्वाधिकारत्व उण्टॆम्बुवदन्नु ई सङ्ग्रह-श्लोकदिन्द समर्थनॆ माडि हेळुत्तारॆ:-
 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः (सं॰प॰)</summary>
 
@@ -35,6 +40,8 @@ title = "१० प्रपत्तियोग्याधिकारः"
 श्रौती सर्व-शरण्यता भगवतः, स्मृत्याऽपि **सत्यापिता**  
 सत्यादिष्व् इव नैगमेष्व् **अधिकृतिस्** सर्वास्पदे +++(प्रणामादि-प्रपत्त्यन्ते)+++ सत्-पथे ॥ २४ ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>English</summary>
 
@@ -94,7 +101,7 @@ So also prapatti, though prescribed in the Vedas, is open to all castes ).
 Prapatti is called ṣaḍaṅga yoga, because its six aṅgas are such as anukulya saṅkalpa, prathikulya varjanam, mahāviśvāsam, ākiñcanyam, etc., to be described later,)
 </details>
 
-<details><summary>सायणोक्त-विनियोगः</summary>
+<details><summary>४२तमाहोबिल-यतिः</summary>
 
 पूर्वाधिकारत्तिल् "भक्तियोगम् त्रैवर्णिकरैय् ऒऴिन्दार्क्कुम्" इत्यादिना उपक्षिप्तम् आऩ प्रपत्त्य्-अधिकारत्तै,  
 इव्व् अधिकारत्तिल् निरूपिक्कक् करुदि सर्व-कर्मङ्गळुक्कुम् पॊदुव् आऩ सामान्याधिकारत्तैयुम्,  
@@ -398,8 +405,11 @@ Prapatti is called ṣaḍaṅga yoga, because its six aṅgas are such as anuku
 सत्यादिष्विवेति सर्वास्पदे, सर्वाधिकारे
 शरणवरणे ॥
 </details>
+</details>
 
 ## अधिकारार्थः
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 THE MEANING OF COMPETENCY OR ADHIKĀRA:
@@ -417,6 +427,7 @@ THE MEANING OF COMPETENCY OR ADHIKĀRA:
 
 “उण्मैयै मट्टुमे पेसुदल्” ऎऩ्बदु पोऩ्ऱ तगुदिगळ् अऩैवरुक्कुम् पॊदुवाग उळ्ळदु पोऩ्ऱु, प्रपत्ति ऎऩ्बदुम् अऩैवरुक्कुम् पॊदुवागवे उळ्ळदु।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -424,6 +435,8 @@ THE MEANING OF COMPETENCY OR ADHIKĀRA:
 न्यास-विद्यैयिले इऴियुम् अवऩुक्कु  
 इव्-विद्यैक्कु अधिकार-विशेषम् मुदलाऩ्-अवैय् इरुक्कुम् बडि अऱियवेणुम्।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -558,6 +571,7 @@ in the quest for the goal that is desired.
 **अदिगारम्, पलऩ् पोऩ्ऱवऱ्ऱिऩ् विळक्कम्**  
 प्रपत्ति ऎऩ्ऩुम् न्यासविद्यैयिल् ईडुबड विरुम्बुम् ऒरुवऩ्, मऱ्ऱ ऎदऩैयुम् उपायमागप् पऱ्ऱुवदिल् आसै कॊळ्ळामल् इरुक्कुम् ऒरुवऩ् ऎन्दविदमाऩ तगुदिगळैक् कॊण्डिरुक्कवेण्डुम् ऎऩ्बदै अऱिय वेण्डुम्। अदिगारम् ऎऩ्ऱाल् – ऒरु पलऩै अडैयवेण्डुम् ऎऩ्ऱ विरुप्पमुम्, अन्दप् पलऩै अडैवदऱ्काऩ उपायत्तिल् उळ्ळ आर्वमुम्, अन्द उपायत्तैक् कैक्कॊळ्ळक् कूडिय तिऱऩुम् (सामर्त्यम्) आगुम्। सामर्त्यम् (तिऱऩ्) ऎऩ्ऱाल् – शास्त्रङ्गळिल् कूऱप्पट्ट आऴमाऩ पॊरुळ्गळै उणरुम् तऩ्मै, अवऱ्ऱै अऱिन्द पिऩ्ऩर् अदऩ्बडि नडत्तल्, शास्त्रङ्गळिल् कूऱियबडि जाति, तऩ्मैगळ् मुदलाऩवऱ्ऱैक् कॊण्डिरुत्तल् ऎऩ्बदागुम्। इप्पडिप्पट्ट तगुदि उळ्ळवऩुक्कु उपायम् मूलम् अडैयप्पडुम् इलक्कु ऎऩ्बदे पलऩाग उळ्ळदु। उपायम् ऎऩ्बदु अन्दप् पलऩै अडैय वैक्कुम् वऴियागुम्।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -566,6 +580,8 @@ in the quest for the goal that is desired.
 फलत्तिल् अर्थित्वमुम्  
 उपायत्तिल् सामर्थ्यमुम्।+++(5)+++ 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -648,6 +664,7 @@ and also ability to adopt it.
 
 (सा।सं) अधिकारविशेषं मुदलाऩवै इति ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -657,10 +674,13 @@ and also ability to adopt it.
 शास्त्रानुमत-जाति-गुणादि-योग्यतैयुम्। 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>नीलमेघः (सं)</summary>
 
 अत्र सामर्थ्य नाम —  
 शास्त्रार्थस्य ज्ञानं, यथाज्ञानम् अनुष्ठाने शक्तिः, शास्त्रानुमत-जाति-गुणादि-योग्यता च ।  
+</details>
 </details>
 
 <details open><summary>विश्वास-टिप्पनी</summary>
@@ -668,6 +688,8 @@ and also ability to adopt it.
 शास्त्रार्थस्य ज्ञाने पूर्वोक्तार्थपञ्चके (प्राप्य-प्राप्तृ+उपाय+इष्टार्थ--प्राप्ति-विरोधिषु)  
 वस्तुतः प्राप्तृविषये जीव-शेषित्वेनालम्। 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>English</summary>
 
@@ -727,11 +749,14 @@ likewise, fitness or competency in accordance with what is prescribed in the ś�
 वक्तुमर्थित्व निरूपक फलस्वरूपं साध्यस्य तस्य साधनं च सयुक्तिकमाह इदुडैयवऩुक्कु
 इत्यादि । एवं फलं तत्साधनं चोक्त्वा तदर्थित्वस्य पक्षेऽनु।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इव्व् अधिकारम् +++(उपाय-ग्रहणात्)+++ मुऩ्बे सिद्धम् आय् इरुक्कुम्। 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -816,6 +841,7 @@ This competency exists already (before the adoption of the upāya).
 (सा।सं इव् अधिकारम्, उक्तविधान्यधिकारि विशेषणानि । मुऩ्बे सिद्धमायिरुक्कुम् इत्युक्त्या
 प्रपत्तेरधिकार विशेषणत्ववादनिरासः फलितः ।॥।
 </details>
+</details>
 
 ## फलोपायौ
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -823,6 +849,8 @@ This competency exists already (before the adoption of the upāya).
 इद्+++(→अधिकारम्)+++ उडैय्-अवऩुक्कु प्रयोजनम् आय्क् कॊण्डु  
 साध्यम् आग +++(साध्यत्वं रागतः प्राप्तम्→)+++अनुवदिक्कप्-पडुम् अदु फलम्।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -882,11 +910,14 @@ is the desired result or fruit.
 
 (सा।वि) इदुडैयवऩुक्कु, एतदधिकारवतः ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तद्-अर्थम् आग साध्यम् आग विधिक्कप्-पडुम् अदु उपायम्। 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -964,6 +995,7 @@ Upāya is the means prescribed or ordained for securing that fruit or result.
 अथ प्रपत्तेर्विशेषाधिकारान्वक्तुमुपक्रमते ।  
 इङ्गु इत्यादिना ।
 </details>
+</details>
 
 ## प्रपत्त्य्-अधिकारः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -973,6 +1005,8 @@ Upāya is the means prescribed or ordained for securing that fruit or result.
 शास्त्र-जन्य-सम्बन्ध-ज्ञानादिगळ् उपासकऩोडु +++(भक्त-प्रपन्नयोः)+++ साधारणम् आय् **इरुक्क**  
 विशेषित्त अधिकारम् - तऩ्ऩ्-उडैय आकिञ्चन्यमुम्, अन्-अन्य-गतित्वमुम्।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -1084,12 +1118,15 @@ and he should have in addition, the special qualifications of ākiñcanya and an
 **आकिञ्चन्यम् – अनन्यगदित्वम् ऎऩ्बदऩ् विळक्कम्**  
 ऒरुवऩुक्कु मोक्षत्तिल् विरुप्पम् एऱ्पडलाम्। इवऩ् पक्तियोगत्तिल् ईडुबडुम् ऒरुवऩैप् पोऩ्ऱु, जीवात्मा-परमात्मा कुऱित्त वेऱुबाडुगळै, शास्त्रङ्गळ् मूलमाग अऱिन्दु कॊळ्गिऱाऩ्। इप्पडियाग प्रपत्तियै इवऩ् मोक्ष उपायमागक् कॊळ्ळुम्बोदु, इवऩिडम् आकिञ्चन्यमुम् अनन्यगदित्वमुम् मेलुम् इरण्डु तगुदिगळाग इरुत्तल् वेण्डुम्। आकिञ्चन्यम् ऎऩ्ऱाल् मऱ्ऱ उपायङ्गळिल् ईडुबडत् तिऱऩ् इल्लामै आगुम्। अनन्यगदित्वम् ऎऩ्ऱाल् मोक्षम् तविर्न्द मऱ्ऱ ऎदिलुम् पऱ्ऱु कॊळ्ळामैयुम्, ऎम्बॆरुमाऩ् अल्लामल् वेऱु ऎदऩैयुम् तुणैयागक् कॊळ्ळामैयुम् आगुम्। अनन्यगदित्वत्तिल् उळ्ळ “मऱ्ऱ ऎदिलुम् पऱ्ऱऱ्ऱ तऩ्मै” ऎऩ्बदु आकिञ्चन्यत्तिल् अडक्कमे आगुम्। इदऩै महाबारदम् शान्तिबर्वम् (३५०-३६) - ब्रह्मणम् सिदिगण्डम् स यान्सान्या देवता: स्म्रुदा: प्रदिबुत्ता न स्वन्दे यस्मात् परिमिदम् पलम् – सिऱन्द अऱिवुळ्ळ मुमुक्षुक्कळ् प्रम्मऩ्, रुत्रऩ् पोऩ्ऱवर्गळै वणङ्गुवदिल्लै, कारणम् अवर्गळ् अळिक्कुम् पलऩ्गळ् अऱ्पमाऩवै ऎऩ्ऱु अऱिगिऩ्ऱऩर् – ऎऩ्ऱदु।
 </details>
+</details>
 
 ### आकिञ्चन्यम्
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 **आकिञ्चन्यम्** आवदु उपायान्तर-सामर्थ्याभावम्।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -1155,6 +1192,7 @@ and he should have in addition, the special qualifications of ākiñcanya and an
 ऎऩ्ऩ
 वरुळिच् चॆय्गिऱार् आकिञ्चन्यमावदु इत्यादि ।
 </details>
+</details>
 
 ### अनन्य-गतिकता
 
@@ -1164,6 +1202,8 @@ and he should have in addition, the special qualifications of ākiñcanya and an
 प्रयोजनान्तर-**वैमुख्यम्**  
 शरण्यान्तर-**वैमुख्यम्** आगवुम् आम्। 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -1269,17 +1309,23 @@ and a turning away from all other refuge than Bhagavān.
 वैमुख्यत्तालुम्॥।  
 (सा।सं) मित्यपि शब्दः ।
 </details>
+</details>
+
+<details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>विजय-राघवः (क) - अवतारिका </summary>
 
 आदरॆ **अनन्य-गतित्वक्कॆ** प्रयोजनार वैमुख्यवॆम्बर्थवन्नागलि, शरण्यान्तर-वैमुख्यवॆम्बर्थवन्नागलि, विकल्पिसि हेळबहुदॆन्दप्पणेकॊडिसिदरु. ई ऎरडु भावगळल्लि यावुदादरू ऒन्दभिप्रायवु उण्टादरॆ अनन्य गतित्ववे आथवा ऎरडु भावगळू आवश्यकवे ऎम्ब सन्देहदल्लि, ऎरडु भाववू आवश्यकवॆन्दू मॊदलिन भावदिन्द ऎरडने भाववु अर्थात् सिद्धवॆन्दू **"इदु प्रयोजनान्तर"**वॆम्ब वाक्यदिन्द उपपादिसुत्तारॆ. 
 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इदु +++(शरण्यान्तर-वैमुख्यं)+++ प्रयोजनान्तर-वैमुख्यत्तालुम् अर्थ-सिद्धम्। +++(5)+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -1386,6 +1432,7 @@ namely, aversion to all other interests.
 इत्याह - तीव्रेति - यद्वा, प्रयोजनान्तराणामपि प्रधानफलाविरोधे कथं तद्वैमुख्यस्य विशेषाधिकारत्व-
 मित्यत्राह ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1399,6 +1446,8 @@ namely, aversion to all other interests.
 
 इत्य्-आदिगळिले कण्डुगॊळ्वदु। 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -1510,6 +1559,7 @@ This may be seen from such passages as the following :-
 ॥किऱ प्रकार मॆऩ्ऱबडि परिमित
 'फलविमुखऩुक्कु तावन्मात्रफलप्रदा कार्यकरऩल्लामैयाले तद्वैमुख्यात्॥
 </details>
+</details>
 
 #### दृप्त-प्रपत्त्या विलम्बः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1520,6 +1570,8 @@ This may be seen from such passages as the following :-
 अव्व्-ओ प्रयोजनान्तरङ्गळिल् अळवुक्क् ईडाग  
 मोक्षम् **विलम्बिक्कुम्**।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -1608,6 +1660,7 @@ his mukti will be delayed in proportion to these other interests,
 
 ऒरुवऩ् मोक्षम् अडैवदिल् आऴ्न्द विरुप्पम् इल्लामल्, तऩदु उडल् नीण्ड नाळ् इरुक्कवेण्डुम् पोऩ्ऱ अऱ्पमाऩ पलऩ्गळै ऎण्णियबडियुम् प्रपत्तियिल् ईडुबडक्कूडुम्। इप्पडिप्पट्टवऩुक्कु, अन्दप् पलऩ्गळुक्कु एऱ्ऱाप्पोल् मोक्ष कालम् ऎऩ्बदु तामदिक्कुम्।
 </details>
+</details>
 
 ## अधिकार-निबन्धनम्
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1615,6 +1668,8 @@ his mukti will be delayed in proportion to these other interests,
 इव्व् आकिञ्चन्यत्तुक्कुम्, अनन्य-गतित्वत्तुक्कुम् निबन्धनम्  
 उपायान्तरङ्गळिल् इव्व्-अधिकारियिऩ्-उडैय अज्ञानाशक्तिगळुम्, फल-विलम्बासहत्वमुम्। 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -1725,6 +1780,7 @@ as also his inability to endure delay in attaining mukti.
 **आकिञ्चन्यम् – अनन्यगदित्वम् इवऱ्ऱिऩ् कारणम्**  
 मऱ्ऱ उपायङ्गळिल् ईडुबड इयलामैयुम्, अवऱ्ऱैप् पऱ्ऱि अऱियामैयुम्, मोक्षम् तामदिप्पदैप् पॊऱुत्तुक् कॊळ्ळ इयलामैयुम् आकिञ्चन्यम् मऱ्ऱुम् अनन्यगदित्वम् वळर्वदऱ्काऩ कारणङ्गळ् आगिऩ्ऱऩ। ऎम्बॆरुमाऩै मट्टुमे नम्बि इरुत्तल् ऎऩ्बदु, मऱ्ऱवर्गळिडम् उळ्ळदु पोऩ्ऱे ऒरुवऩुक्कु, “ऎम्बॆरुमाऩे अऩैत्तुम्”, ऎऩ्ऱ सिन्दऩैयै वळर्क्किऱदु। इदऩै महाबारदम् उत्योगबर्वम् (२६-२९) - यदा वायोस्त्रुणाक्राणि वसम् यान्दि पलीयस: तादुरेव वसम् यान्दि सर्वबूदानि पारद – पारदऩे! पुल्लिऩ् नुऩिगळ् ऎऩ्बवै, पलमाग वीसुम् काऱ्ऱिऩ् वसम् उळ्ळऩ; इदु पोऩ्ऱु, अऩैत्तु उयिर्गळुम् उलगैप् पडैत्त सर्वेच्वरऩ् वसम् उळ्ळऩ – ऎऩ्ऱदु।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1737,6 +1793,8 @@ as also his inability to endure delay in attaining mukti.
 
 ऎऩ्गिऱ बडिये 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -1822,6 +1880,7 @@ His turning away from other saviours than Bhagavān, as is stated in the śloka 
 अत्राकिञ्चन्यशरण
 यान्तरवैमुख्ययोस्सर्वप्रपत्तिसाधारणविशेषाधिकारता ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1829,6 +1888,8 @@ His turning away from other saviours than Bhagavān, as is stated in the śloka 
 भगवद्-एक-पारतन्त्र्याध्यवसायमुम्  
 प्रयोजनान्तर-वैमुख्यमुम्।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -1910,8 +1971,11 @@ and it is conditioned also by his aversion to other interests than mukti,
 समर्पण एव विशेषाधिकारतेत्याह ।  
 प्रयोजनान्तरवैमुख्यं प्रपत्त्यधिकारविशेषमिति
 </details>
+</details>
 
 ### प्रमाणानि
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 THE PRAMĀṆAS IN SUPPORT :
@@ -1920,6 +1984,7 @@ THE PRAMĀṆAS IN SUPPORT :
 <details><summary>Español</summary>
 
 THE PRAMĀṆAS IN SUPPORT :
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1932,6 +1997,8 @@ THE PRAMĀṆAS IN SUPPORT :
 > तम् एव शरणं गतः’’  
 > (रामा॰ सुन्दर ३८-३३।)
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -2044,12 +2111,15 @@ and finally took refuge under Rāma alone",
 
 • तिरुवाय्मॊऴि (६-१०-१०) - पुगलॊऩ्ऱिल्ला अडियेऩ् – वेऱु पुगलिडम् इल्लाद नाऩ्।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ‘‘अहम् अस्म्य् अपराधानाम्  
 आलयोऽकिञ्चनोऽगतिः’’ (अहिर्बुध्न्य-सम् ३७-३०।), 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -2086,11 +2156,14 @@ and I have nothing else to attain besides Thee";
 
 ‘‘अहमस्म्यपराधानामालयोऽकिञ्चनोऽगतिः’’ (अहिर्बुध्न्य-सम् ३७-३०।), 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ‘‘अकिञ्चनोऽनन्य-गतिश् शरण्य’’ (आळवन्दार्-स्तोत्रम् २२।)
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -2210,6 +2283,7 @@ and nothing else to attain than Thee"
 आकिञ्चन्ये सत्यपि प्रयोजनान्तरवैमुख्ये सति शरण्यान्तरवैमुख्या
 भावे भगवति भरन्यासो न सिद्ध्यति ।॥।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2217,6 +2291,8 @@ and nothing else to attain than Thee"
 > अ-दृष्ट-सन्तारोपायः 
 > (श्रीरङ्गगद्यम्।), 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -2257,12 +2333,15 @@ even in all the endless future, etc."
 
 अनागतानन्तकालसमीक्षयाप्यदृष्टसन्तारोपायः (श्रीरङ्गगद्यम्।), 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ''तत्-प्राप्तये च तत्-पादाम्बु-ज--द्वय-प्रपत्तेर् अन्यन्  
 न मे कल्प-कोटि-सहस्रेणापि साधनम् अस्तीति मन्वानः’’ (श्रीवैकुण्ठ-गद्यम्।),  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -2316,11 +2395,14 @@ other than performing prapatti at Thy two lotus-like feet",
 निरवधिकनिर्विघातकरूणावरुणालयं भगवन्तं अस्मदाचार्या उपदिदिशुरिति गाथया प्रतिपादयति
 अन्दणर् इति अन्दणर्, ब्राह्मणाः अन्दियर्, अन्त्यजा: ऎल्लैयिल्॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 "पुगल् ऒऩ्ऱ् इल्लाव् अडियेऩ्" (तिरुवाय्मॊऴि ६-१०-१०।)
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -2364,11 +2446,14 @@ and, “I who have no other refuge and no other saviour etc."
 
 "पुगलॊऩ्ऱिल्लावडियेऩ्" (तिरुवाय्मॊऴि ६-१०-१०।)
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ऎऩ्ऱिवै मुदल् आऩ प्रमाण-संप्रदायङ्गळाले सिद्धम्। 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -2475,8 +2560,11 @@ The nature of the specific competency for prapatti is evident from the above ~~f
 १७  
 (सा।सं) अथ प्रपत्तिविशेषाधिकारावान्तरभेदानियत्तया सङ्गृह्णाति, भक्त्या दाविति ।
 </details>
+</details>
 
 ## सर्वाधिकारः
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 PRAPATTI IS OPEN TO ALL:
@@ -2486,6 +2574,7 @@ PRAPATTI IS OPEN TO ALL:
 
 PRAPATTI IS OPEN TO ALL:
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2493,6 +2582,8 @@ PRAPATTI IS OPEN TO ALL:
 प्रपत्तिक्कु जात्य्-आदि-नियमम् **इल्लामैयाले** 
 सर्वाधिकारत्वम् **सिद्धम्**।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -2581,6 +2672,7 @@ since there are no restrictions to it such as caste.
 
 अन्दणर् अन्दियर् ऎल्लैयिल् निऩ्ऱ अऩैत्तु उलगुम् नॊन्दवरे मुदलाग नुडङ्गि अऩऩ्ऩियराय् वन्दु अडैयुम् वगै वऩ् तगवु एन्दि वरुन्दिय नम् अन्दम् इल् आदियै अऩ्बर् अऱिन्दु अऱिवित्तऩरे।
 </details>
+</details>
 
 ## उपसंहारः
 
@@ -2591,6 +2683,8 @@ since there are no restrictions to it such as caste.
 **वन्द् अडैयुम्** वगै → वन्+++(ल्)+++-दगव्+++(=कृपां)+++ **एन्दि वरुन्दिय**+++(=श्राम्यन्)+++ नम्  
 अन्तम्-इल् आदियैय् → अन्बर्+++(=स्निग्धाः/ भक्ताः)+++ **अऱिन्द् अऱि-वित्तनरे**. (17)
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -2787,6 +2881,7 @@ approach Him and seek refuge under Him.
 
 पक्तियोगम् मुदलाऩ उपायङ्गळैप् पिऩ्बऱ्ऱ सक्ति इल्लामै, इवऱ्ऱैप् पऱ्ऱिय ञाऩम् इल्लामै, इवऱ्ऱै इयऱ्ऱत् तगुदि इल्लादवऩ् ऎऩ्ऱु शास्त्रङ्गळाल् विलक्कप्पडुदल्, मोक्षम् पॆऱुम् कालम् तामदमाग वरुवदैप् पॊऱुत्तुक् कॊळ्ळ इयलामै – इवऱ्ऱिल् ऒऩ्ऱो, इरण्डो, मूऩ्ऱो अल्लदु नाऩ्गुमो अमैवदु ऎऩ्बदु पूर्वबयऩाल् आगुम्। इवै महालक्ष्मियिऩ् पदियागिय ऎम्बॆरुमाऩै प्रपत्ति मूलमाग अडैवदऱ्काऩ पल तगुदिगळ् आगिऩ्ऱऩ। अऱिन्दवर्गळ् इवऱ्ऱैक् कॊण्डु, मोक्षम् पॆऱुवदिल् ऎन्दविदमाऩ ऐयमुम् इल्लामल् ऎम्बॆरुमाऩै अण्डि निऱ्किऩ्ऱऩर्।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः (सं॰प॰)</summary>
 
@@ -2795,6 +2890,8 @@ approach Him and seek refuge under Him.
 एक-द्वि-त्र्य्-आदि-योग-व्यतिभिदुर-निजाधिक्रियास् **संश्रयन्ते**  
 सन्तः श्रीशं स्व-तन्त्र-प्रपदन-विधिना मुक्तये **निर्विशङ्काः** ॥ २५ ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -3091,6 +3188,7 @@ for the attainment of mukti.
 (सा।सं) स्वतन्त्रप्रपदनविधिना, स्वतन्त्र प्रपदनानुष्ठापक शास्त्रेण-नितरां विगतशङ्कानिर्विशङ्काः
 शङ्कात्र “कर्तव्यं सकृदेव" इत्यादिनोक्तं शङ्का पञ्चकम् ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -3100,6 +3198,8 @@ for the attainment of mukti.
 प्रपत्तियोग्याधिकारो दशमः ॥  
 श्रीमते निगमान्तमहादेशिकाय नमः ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -3156,4 +3256,5 @@ for the attainment of mukti.
 इन्तु **श्रीमद्-रहस्य-त्रय-सारद उपाय-विभागाधिकारवॆम्ब** १० ने अधिकारक्कॆ **तिरुनारायण-पुरं विजय-राघवाचार्यन आचार्य-हृदयान्वेषिणी** ऎम्ब कन्नड-अर्थ-तात्पर्यगळु समाप्तवादुवु.
 
 श्रीमते श्रीनिवास-महा-देशिकाय नमः
+</details>
 </details>

@@ -1,6 +1,5 @@
 +++
 title = "११ ईषद्-अनुकूलेषु वृत्तिः"
-
 +++
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -11,6 +10,8 @@ title = "११ ईषद्-अनुकूलेषु वृत्तिः"
 कदाचित् कर्दमांभसि॥’’  
 (विष्णु-धर्मः ९-११) 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -58,12 +59,15 @@ El cisne **nunca se deleita** en el agua que **está** fangosa ".
 [[P2903]]
 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इत्य्-आदिगळैप् पार्त्तु,  
 नॆगिऴादे+++(=अविस्रस्य)+++,  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -126,12 +130,15 @@ sobre la fuerza de lo que se dice en pasajes como este (arriba).
 **इत्य्-आदिगळै प्पा‌र्तु** - इत्य्-आदि--प्रमाणगळ अभिप्रायगळन्नु मनस्सिनल्लिट्टु, याव याव अभिप्रायगळन्नु मनस्सिनल्लिट्टु ऎन्दरॆ भागवतरु एनादरू अपराधगळन्नु माडिदरॆ शिक्षकनु भगवन्तने ऎन्दु चन्नागि तिळिदु, ई अभिप्रायगळन्नु **नॆगिळादे** - अनादरमाडदे अथवा सन्देहपडदॆ आदुदरिन्द अन्तवरन्नु तिद्दुवदक्कू, शिक्षिसुवदक्कू, भगवन्तनु बद्ध-कङ्कणनागिरुवाग, नावुगळु अन्तवर विषयदल्लि परुष-वाक्कुगळ मूलक निन्दिसुवदे मॊदलादवु नमगॆ स्व-रूपवल्लवु. उपायानुष्ठान माडिद कृत-कृत्यनु, मनो-वाक्-कर्मगळल्लि परिशुद्धनागिरबेकु; मङ्गळकरवादुदन्ने चिन्तिसतक्कद्दु, हेळतक्कद्दु माड तक्कद्दु ऎन्दु स-प्रमाणवागि मुन्दॆ उपदेशिसुत्तारॆ - 
 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इव्व्-अधिकारिगळ् पक्कल् उळ्ळ गुणांशत्तै  
 मरु-भूमियिल् तण्-णीर्-बॆऱ्ऱाऱ् पोलेय् उगन्दु +++(4)+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -180,6 +187,7 @@ incluso como en **encontrar** agua en un desierto.
 [[P2904]]
 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -191,6 +199,8 @@ incluso como en **encontrar** agua en un desierto.
 
 ऎऩ्गिऱ पडिये
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -270,11 +280,14 @@ Por lo tanto, uno **debería** (nunca) **realizar** lo que es bueno.
 
 “परमनैस्न श्र) यिलुवङ्ख् तिरुवुडै य”*शिरुमा मनिशरुर्ड शेर्तियाहिर शीरियपेराप्पॆ त्रॆ ii पॆत्तॊ (म्”ऎन्नु घॆ 'तार्थराय्, 1) “तिरुमाल् तलै कॊ ०डॆ नज्ञ टॆ जन वरुं तीनिनै ऎन्रु व नसितनार्म? 2) “आळ्हिन्रा नागियानाराल्' कुकॆ ैवुडै युव ऎन्निर पडिये परॆमपदत्ति ल् सॆरप्पु हुहिर अन्ता ैजृर्य साम्रा ज्य त्तु कॆ सज यॆ नुडिशूडि इरुक्क प्रा पः म्.
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 करण-त्रयत्तालुम् ताऩ् नल्-वऴि कैविडादे 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -321,6 +334,7 @@ Por lo tanto, **nunca debemos desviarnos** del camino correcto con el cuerpo, la
 **करण-त्रयत्तालुम् नल्वळिकैविडादे** - मूरु करणगळाद मनस्सु, वाक्कु शरीर इवु मूररिन्दलू ऒळ्ळे मार्गद आश्रयवन्नु बिडदे, 
 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -331,6 +345,8 @@ Por lo tanto, **nunca debemos desviarnos** del camino correcto con el cuerpo, la
 
 ऎऩ्ऱ् 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -379,6 +395,7 @@ y la otra **asociación** con los que **son** sus bhaktas ".
 [[P2905]]
 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -390,6 +407,8 @@ y la otra **asociación** con los que **son** sus bhaktas ".
 
 ऎऩ्ऱु कृतार्थऩ् आय्, 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -470,6 +489,7 @@ porque este **debería ser** el gran objeto de deseo durante nuestra vida aquí.
 **इङ्गिरुन्द कालत्तुक्कु प्रयोजनमाग** - इल्लि देहावसानदवरॆगू इद्दुदक्कॆ प्रयोजनवागि, **ऎडुत्त** - प्रमाणवागि हेळल्पट्ट **परमनै** - हिन्दे **"पार्कडल् शेर्‌न्द परमनै"** ऎन्दिरुत्तदॆ. क्षीर-सागरवन्नु हॊन्दिद परम-पुरुषनन्नु, **पयिलुम्** - आश्रयिसुवदक्कॆ योग्यवाद **तिरुवुडैय** - सम्पत्तन्नु हॊन्दिरुव, अथवा **तिरुवुडैय** - लक्ष्मियन्नु सह--धर्म-चारिणियागि हॊन्दिरुव, **परमनै** - परम-पुरुषनन्नु, **पयिलुम्** - आश्रयिसुवदक्कॆ अर्हराद, **शिरिया** - न्यूनतॆयुळ्ळ देह-यात्रादि--वृत्तियिन्द चिक्कवरागि तोरिदरू, **मा** - ज्ञान-भक्ति-वैराग्यगळिन्द महत्ताद प्रभावराद, **मनिशर्** - भागवतरॊन्दिगॆ, **शेर्तियागिर** - संसर्गवॆम्ब, **शीरिय** - श्लाघ्यवाद, **पेरापेत्तै** - दॊड्ड निरतिशय-पुरुषार्थवन्नु, **तिरुवरुळाले** - दिव्य-दम्पतिगळ कृपा-प्रभावदिन्द, **पॆत्तोम्** - हॊन्दिदॆवु. - (तिरु. ८-१०-३) **ऎन्रु** - ऎन्दु, **कृतार्थराय्** - कृतार्थरागि, 
 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -479,6 +499,8 @@ porque este **debería ser** el gran objeto de deseo durante nuestra vida aquí.
 
 ऎऩ्ऱु व्यवसितऩाय्, 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -593,6 +615,7 @@ as we have been accepted by the Lord (as His servants),  por el Señor (como sus
 
 रहस्यत्रये सार्योपाय प्रभावानुसन्धान स्थॆ अन्.
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -602,6 +625,8 @@ as we have been accepted by the Lord (as His servants),  por el Señor (como sus
 
 ऎऩ्गिऱ बडिये 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -673,6 +698,7 @@ y eso (por lo tanto) nadie **puede hacer** nada dañino para nosotros ".
 [[P2908]]
 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -680,6 +706,8 @@ y eso (por lo tanto) nadie **puede hacer** nada dañino para nosotros ".
 परिपूर्ण-कैङ्कर्य-साम्राज्यत्तुक्क्  
 इङ्गे मुडि+++(=शिखा-बन्ध)+++-सूडिय्+++(=धृत)+++ इरुक्कप् प्राप्तम्। 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -803,6 +831,7 @@ que **será** nuestro en el cielo (Paramapada).
 ऎम्बुदु अनुसन्धेयवु.
 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -810,6 +839,8 @@ que **será** nuestro en el cielo (Paramapada).
 रहस्य-त्रयत्तिल् फल-निर्देश-प्रदेशङ्गळिले  
 **अनुषङ्ग-सिद्धम् आग अनुसन्धेयम्**।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -967,4 +998,5 @@ según lo **establecido** por la consecuencia necesaria.
 इप्पडियाग उळ्ळ निलैयिऩ् प्रबावङ्गळ् कुऱित्तु रहस्य मन्त्रङ्गळ् मूऩ्ऱिऩ् पलऩ् कुऱित्तुक् कूऱप्पडुम् इडङ्गळिल्, नेरडियागक् कूऱप्पडामल् उळ्ळबोदिलुम्, ताऩागवे वॆळिप्पडुगिऱदु।
 
 उण्मै युरैक्कु मऱैगळि लोङ्गिय वुत्तमऩार् वण्मै यळप्परि तादलिऩ् वन्दु कऴल्बणिवार् तण्मै किडक्कत् तरमळ वॆऩ्ऱ वियप्पिलदाम् उण्मै युरैत्तऩ रोरन् दविर वुयर्न्दऩरे
+</details>
 </details>

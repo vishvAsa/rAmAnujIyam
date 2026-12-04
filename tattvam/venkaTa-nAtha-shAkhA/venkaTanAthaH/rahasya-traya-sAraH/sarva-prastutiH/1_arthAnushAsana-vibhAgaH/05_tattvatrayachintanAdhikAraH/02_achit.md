@@ -1,7 +1,8 @@
 +++
 title = "०२ अचित्"
-
 +++
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>English</summary>
 
@@ -17,6 +18,7 @@ son de tres tipos
 (2) Kala o Time y  
 (3) Śuddha Satvam, la sustancia deque se hace la región trascendental más allá de la materia, llamada vaikuṇṭha.
 </details>
+</details>
 
 ## प्रकृतिः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -28,6 +30,8 @@ son de tres tipos
 त्रि-गुणा कर्मिणां क्षेत्रं+++(5)+++  
 प्रकृते रूपम् उच्यते ॥” (परमसंहिता.) 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
 
@@ -153,6 +157,7 @@ y es el campo de acción (karma) para el jīva ".
 
 वित्यदे - भगवाऩ् ऎऩ्ऱु अवऩुक्कुच् चरीरमाग उळ्ळ कालत्तिऱ्कु तॊडक्कमुम् इल्लै, मुडिवुम् इल्लै - ऎऩ्ऱदु। मेलुम् कालम् कुऱित्तु श्रीविष्णुबुराणम् (४-१-८४) - कला मुहूर्त्तादि मयच्च कालो न यत्विबूदे: परिणामहेतु - विऩाडि, मुहूर्त्तम् ऎऩ्ऱु अऴैक्कप्पडुम् कालमाऩदु, ऎम्बॆरुमाऩिऩ् नित्यविबूदियिल् ऎन्दविदमाऩ माऱ्ऱङ्गळैयुम् उण्डाक्कुवदिल्लै - ऎऩ्ऱदु। अडुत्तु सुत्तसत्वम् विवरिक्कप्पडुगिऱदु। प्रकृतिक्कु अप्पाल् (नित्यविबूदि) उळ्ळ अऩैत्तुम् (असचेतनङ्गळाग उळ्ळबोदिलुम्) सुत्त सत्वत्ताल् आऩवै। आगवे इवै - ञाऩाऩन्दमया लोका - ञाऩमुम् आऩन्दमुम् निऱैन्दवैयाग उळ्ळऩ। मेलुम् महाबारदम् शान्तिबर्वम् (१९६-९) - कालम् स पसदे तत्र न कालस्तत्र वै प्रबु: - नित्यविबूदियिल् भगवाऩ् कालत्तै निर्णयिक्किऱाऩ्, अङ्गु कालमाऩदु ऎन्द माऱुबाडुगळैयुम् एऱ्पडुत्तुवदिल्लै - ऎऩ्ऱदु। इप्पडियाग प्रकृति, कालम्, सुत्त सत्वम् आगिय मूऩ्ऱु असचेतनङ्गळिऩ् तऩ्मैगळ् विळक्कप्पट्टऩ।
 </details>
+</details>
 
 ## कालः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -161,6 +166,8 @@ y es el campo de acción (karma) para el jīva ".
 नान्तोऽस्य द्विज विद्यते”  
 (वि-पु. 1-2-26),
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>English</summary>
 
@@ -214,6 +221,7 @@ La naturaleza de (2) kala o tiempo se describe así:-
 स्यादित्याशङ्कापरिहाराय भगवानिति - कालशरीरको भगवान्कारणमिति न कारणद्वित्वमिति भाव:
 नित्यविभूतिसद्भावे प्रमाणमुक्तम् ।
 </details>
+</details>
 
 ## शुद्ध-सत्त्वम्
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -222,6 +230,8 @@ La naturaleza de (2) kala o tiempo se describe así:-
 न यद्-+++(नित्य-)+++विभूतेः परिणाम-हेतुः”  
 (वि-पु. 4-1-84),
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>English</summary>
 
@@ -295,11 +305,14 @@ Pero no causa cambios o modificación en el mundo trascendental (aprākritaloka)
 (सा।सं।) यद्विभूतेः नित्यविभूतेः, परिणामहेतुर्न स कालः ।  
 कलामुधूर्तादिमयश्चेत्यन्वयः।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > +++(स्वयम्प्रकाशत्वम्←)+++“ज्ञानानन्दमया लोकाः” (पाञ्चरात्रम्),
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>English</summary>
 
@@ -355,12 +368,15 @@ es de la naturaleza de jñāna y dicha.
 
 ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > “कालं स पचते तत्र +++(द्रव्य-परिणामादिषु)+++  
 न कालस् तत्र वै प्रभुः +++(अपि तु भगवत्-सङ्कल्पः)+++” (भार-शान्ति. 196-9.)
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>English</summary>
 
@@ -406,12 +422,15 @@ El tiempo no es la causa [^f138] de cualquier cambio o modificación en el mundo
 तथापि तत्रकालो न प्रभुः ।  
 तत्रत्यविकाराणां परसङ्कल्पविशेषमात्राधीनतया लीलाविभूतिविकारवत्कालविशेषनियमसापेक्षत्वं नास्तीत्यर्थः ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इत्यादिगळिले  
 त्रि-गुण--काल--शुद्ध-सत्त्व-रूपङ्गळ् आऩ त्रि-विधाचेतनङ्गळ्-उडैय स्वभावञ् चॊल्लिऱ्ऱु.
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
 
@@ -471,6 +490,7 @@ que pertenecen a tres clases de cosas no sintientes (Achetana).
 
 त्रिविधजीवस्वरूप
 माह - पुमान्नदेव इत्यादिना ।
+</details>
 </details>
 
 [^f134]: Parama Saṁhitā: 2

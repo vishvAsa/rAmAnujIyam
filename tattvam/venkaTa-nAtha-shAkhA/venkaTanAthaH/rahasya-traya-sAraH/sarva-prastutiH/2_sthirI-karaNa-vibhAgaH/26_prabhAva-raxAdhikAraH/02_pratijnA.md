@@ -1,12 +1,13 @@
 +++
 title = "०२ प्रतिज्ञा"
-
 +++
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 उपाय-प्रभाव-व्यवस्थै सॊऩ्ऩोम्; 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -134,12 +135,15 @@ Ya hemos **hablado** sobre los límites dentro de los cuales Prapatti **tiene** 
 बुद्धि-पूर्वोत्तराघवन्नू कूड नाश माडुव सामर्थ्यवे मॊदलाद अदक्किल्लदिरुव प्रभाववन्नु आरोपिसिदुदन्नु निराकरिसि, प्रभाव-व्यवस्थॆयन्नु माडिदॆवु. 
 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इऩि मेल् उपाय-प्रभावत्तै सङ्कुचितम् आगप् पार्त्तु-वरुन्  
 तप्पुगळ् परिहरिक्किऱोम्। 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -215,4 +219,5 @@ pe ळॆ नि ५ (१) “अत्यु 'बैः पुण्यषा�
 1) : वहगेन्द्र संहितॆ : 2)
 
 श्रीमद्रहस्यत्र्रयसारे 778
+</details>
 </details>

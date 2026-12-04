@@ -1,6 +1,5 @@
 +++
 title = "०२ उक्ति-निष्ठाचार्य-निष्ठे"
-
 +++
 
 ## प्रपत्त्यन्तर्भावः
@@ -11,6 +10,8 @@ title = "०२ उक्ति-निष्ठाचार्य-निष्�
 उक्ति, आचार्य-निष्ठैय् ऎऩ्गिऱव् इवैयुम्  
 प्रपत्तियिल् मुख-भेदङ्गळ् +++(स्व-निष्ठ-प्रपत्तिम् अन्तरा)+++.  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -219,6 +220,7 @@ the forms known as Uktiniṣṭhā (by one's utterance) and ācārya niṣṭhā
 **इरण्डु वगैयाऩ मोक्ष अदिगारिगळ्**  
 स्नानम् सप्तविदम् स्म्रुदम् – स्नानम् ऎऩ्बदु एऴु वगैप्पडुम्; अवऱ्ऱुळ् सिल – मन्त्रम् उच्चरित्तल्, माऩसीगम्, तिव्य स्नानम्, वायु स्नानम् – पोऩ्ऱवैयागुम्; इवै ऒव्वॊऩ्ऱुम् अन्दन्द स्नान मुऱैगळुक्कुत् तगुदि उळ्ळवर्गळुक्कु एऱ्ऱदागवे कूऱप्पट्टदु; इवै अऩैत्तुम् ऒरे पोऩ्ऱु स्नानमे आगुम्। इदु पोऩ्ऱु, प्रपत्ति ऎऩ्बदु उक्तिनिष्टै मऱ्ऱुम् आचार्य निष्टै ऎऩ्ऱु इरुवगैप्पडुम् (उक्तिनिष्टै – आचार्यऩ् कूऱुम् प्रपत्ति वाक्यङ्गळैत् ताऩुम् उच्चरित्तुप् प्रपत्ति सॆय्दु कॊळ्ळुदल्), आचार्यनिष्टै (आचार्यऩ् सॆय्गिऩ्ऱ प्रपत्तियिल् अडङ्गियिरुत्तल्).
 </details>
+</details>
 
 ## उक्ति-निष्ठा
 
@@ -235,6 +237,8 @@ the forms known as Uktiniṣṭhā (by one's utterance) and ācārya niṣṭhā
 सार्वभौमऩै शरणम् पुगुम् मुग्धर् आऩ सामन्त-कुमारर्गळैप् पोलेय्  
 "ऎऩ्ऩ्-उडैय रक्षैय् उऩक्के भरम् आगव् एऱ्+++(=स्वीकार)+++-इट्टुक्-कॊळ्ळ वेणुम्" ऎऩ्गै.
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -469,6 +473,7 @@ who seek the protection of the emperor by repeating the words taught to them by 
 
 • श्रीवरदराजस्तवम् (९२) - प्रपत्तिवासैव निरीक्षिदुम् व्रुणे – पक्तियिल्लादवर्गळाल् अऱिय इयलाद उऩ्ऩै, प्रपत्तियै वॆळिप्पडुत्तुम् सॊऱ्कळ् कॊण्डु काण विरुम्बुगिऱेऩ्।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -477,6 +482,8 @@ who seek the protection of the emperor by repeating the words taught to them by 
 आढ्यर् आऩ सत्तुक्कळ् अगत्तिले  
 अप्पोदे अपेक्षित-सिद्धिय् उण्डामाप् पोले  +++(5)+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -570,6 +577,7 @@ it meets with immediate and favourable response in the houses of good men who ar
 उक्ति निष्ठस्यच
 सर्वज्ञ प्रपन्नेन फलतौल्ये भगवत्कृपैव प्रयोजिकेति वदन् भगवदुक्तिं प्रमाणयति।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -579,6 +587,8 @@ it meets with immediate and favourable response in the houses of good men who ar
 ऎऩ्ऩुम् पडिय् इरुक्किऱ परिपूर्ण--परमोदार-+++(ब्रह्म)+++-विषयत्तिल्  
 इव्व्-उक्तिक्कुम् फलाविनाभावम् उण्डु. 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -694,6 +704,7 @@ even this utterance or ukti will never be fruitless.
 वेण्डित्तॆल्लाम् तरुम्, अपेक्षितं ...  
 (सा।वि) सर्वन्ददातीत्यर्थः।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -708,6 +719,8 @@ even this utterance or ukti will never be fruitless.
 इव्व् उक्ति-मात्रमुम्  
 उण्ड्-अऱुक्क+++(=जरणं)+++ माट्टादु शरण्यऩ् कृपै +++(प्रत्युत सफलं करोतिस्स्स्)+++. 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -825,6 +838,7 @@ for it has been said,
 पऱ्ऱासु, रक्षणव्याजं - इव्वु क्तीत्यनेनाचार्योपदिष्ट  
 (सा।सं) सङ्ग्रहवाक्यं विवक्षितं उण्डऱु क्कमाट्टादिदि।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -834,6 +848,8 @@ for it has been said,
 
 ऎऩ्ऱुम्, 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -933,6 +949,7 @@ This truth has been stated by those who are well versed (in the śāstra s) in s
 इमामुक्तिं श्रुत्वाफल दानं
 विनास्थातुमशक्तेत्यर्थः - ॥।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -941,6 +958,8 @@ This truth has been stated by those who are well versed (in the śāstra s) in s
 
 ऎऩ्ऱुम्,
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -1022,6 +1041,7 @@ I can be saved only if even this mere utterance will secure Thy compassion."
 
 (सा।सं) शरणमपीत्यत्र अपिर्नसमुच्चयार्थः - किन्तूक्ताधिक्य परः।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1029,6 +1049,8 @@ I can be saved only if even this mere utterance will secure Thy compassion."
 
 ऎऩ्ऱुम् अभियुक्तर् पेसिऩार्गळ्.
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -1110,6 +1132,7 @@ Thee who canst not be attained by bhakti."
 निरीक्षितुं, उत्तरावधियऩ्ऱिक्के सदानुभविक्कैक्कॆऩ्ऱबडि.  
 व्यापारान्तर ...
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1126,6 +1149,8 @@ Thee who canst not be attained by bhakti."
 
 ऎऩ्ऱु +++(अपि-शब्देन)+++ सेर्त्त् अनुसन्धित्तार्गळ्. 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -1307,12 +1332,15 @@ have both been described in the same śloka  as follows:-
 
 उक्तिनिष्टै, आचार्यनिष्टै आगिय इरण्डैयुम् पिऩ्बऱ्ऱुबवर्गळुम् निलैगळ् ऎऩ्ऩ ऎऩ्बदै ऒरे च्लोकत्तिलुम् काणलाम्। श्रीरङ्गराजस्तवम् (२-१०२) - तव पर: अहम् अगारिषि: तार्मिगै: सरणम् इदि अबि वासम् उदैरिरम् इदि ससाक्षिगयन् इदम् अत्य माम् कुरु परम् तव रङ्गदुरन्दर - श्रीरङ्गनादा! मिगवुम् उऩ्ऩदमाऩ तिरुक्कल्याण कुणङ्गळ् कॊण्ड ऎऩदु आचार्यर्गळाल् उऩक्कु ऎऱ्ऱवऩाग अडियेऩ् आक्कप्पट्टेऩ्। “सरणम् पुगुन्देऩ्”, ऎऩ्ऱु अडियेऩिऩ् वाय्विट्टुक् कूऱिऩेऩ्। इवऱ्ऱैये ऎऩदु कैम्मुदलागक् कॊण्डु, अडियेऩैक् काप्पदु ऎऩ्बदु उऩदु पॊऱुप्पु ऎऩ्ऱु सॆय्दु कॊळ्ळवेण्डुम् – ऎऩ्ऱ च्लोकम् काण्ग। च्लोकत्तिल् उळ्ळ अबि ऎऩ्ऩुम् सॊल् मूलम्, इन्द इरण्डिल् एदेऩुम् ऒऩ्ऱु करैयेऱ्ऱुम् ऎऩ्बदु मऱैमुगमाग उणर्त्तप्पट्टदु।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इदिल् मिगुदि+++(=आधिक्यं)+++ काट्टुगिऱ अपि-शब्दत्तालेय्  
 ओर्-ऒऩ्ऱेय् अमैयुम्+++(=अलम्)+++ ऎऩ्ऱु सूचितम् आयिऱ्ऱु.
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -1625,6 +1653,7 @@ The word api (also) in the śloka  indicates that any one of the two will suffic
 (सा।सं) पायादित्येवापिशब्देनसूचितमित्याह इदिल्मिगुदि इति उक्तेराधिक्य प्रदर्शकापि-
 शब्दादित्यर्थः॥॥
 </details>
+</details>
 
 ## आचार्य-निष्ठा
 
@@ -1639,6 +1668,8 @@ The word api (also) in the śloka  indicates that any one of the two will suffic
 ऎऩ्ऱु शाण्डिल्य-स्मृत्यादिगळिऱ् ‌चॊल्लुगिऱप्-पडिये  
 आचार्यऩ्-उडैयव् आत्मात्मीय-भर-समर्पणत्तिले ताऩुम् अन्तर्-भूतऩ्.
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -1943,6 +1974,7 @@ for it has been laid down in Śāṇḍilya Smṛti and other treatises as follo
 **आचार्य निष्टै ऎऩ्बदऩ् विळक्कम्**  
 उक्तिनिष्टै, आचार्यनिष्टै आगिय इरण्डिल् आचार्यनिष्टैयै अडैन्दवऩ् निलै ऎऩ्ऩ? साण्डिल्यस्मृति (३-७५) - पुत्त्र: प्रेष्यस्तदा शिष्य इदि एवम् स निवेदयेत् – पुत्तिरऩ्, तासऩ्, सीडऩ् ऎऩ्ऱ वरिसैयिल् समर्प्पिक्कवेण्डुम् – ऎऩ्ऱु कूऱुवदऱ्कु एऱ्प, आचार्यनिष्टैयै अडैन्दवऩ् आचार्यऩिऩ् पर समर्प्पणत्तिल् ताऩुम् अडङ्गियवऩाग उळ्ळाऩ्। साण्डिल्यस्मृति (१-९५) - चित्र्बवदि वा नेदि संसय: अच्युद सेविनाम् न संसय: अत्र तत्पक्त परिसर्या रदात्मनाम् – ऎम्बॆरुमाऩै अडैन्दवर्गळुक्कु पलऩ् किट्टुमा ऎऩ्ऱ ऐयम् उण्डागलाम्, अवऩ् अडियार्गळुक्कुत् तॊण्डु सॆय्वदिल् विरुप्पम् उळ्ळवर्गळुक्कु पलऩ् किट्टुमा ऎऩ्ऱ ऐयमे अवसियम् इल्लै – ऎऩ्ऱु कूऱियदु। इदऱ्कु एऱ्ऱाप्पोल्, आचार्यऩै अडैन्दवर्गळुक्कुप् पलऩ् किट्टुमा अऩ्ऱ सन्देगमे अवसियम् इल्लै (कैमुदिग न्यायम् ऎऩ्ऱाल् तगुदि इल्लादवऩुक्कु अऩैत्तुम् किट्टुम्बोदु, तगुदि उळ्ळवऩुक्कुक् किट्टादा ऎऩ्बदागुम्). ऒरु मलैयिल् उळ्ळ सिङ्गम् मऱ्ऱॊरु मलैक्कुत् तावुम्बोदु, अदऩ् उडलिल् उळ्ळ ई, कॊसु मुदलाऩ किरुमिगळुम् अदऩुडऩे सेर्न्दु सॆल्लुम् अल्लवा? ऎम्बॆरुमाऩार् प्रपत्ति सॆय्दबोदु, अवरुडऩ् नमक्कु उळ्ळ कारणमाग, नमक्कुम् अन्द प्रपत्ति किट्टिविट्टदु ऎऩ्ऱु मुदलियाण्डाऩ् कूऱुवदु काण्ग। मेलुम् न्यासदिलगत्तिल् (२१) – अन्द: अनन्द प्रहणवसगो यादि रङ्गेस यत्वत् पङ्गुर्नौगा कुहर निहितो नीयदे नाविगेन । पुङ्ग्ते पोगानविधिद निबस्सेवगस्यार्क्कगादि: त्वत् सम्ब्राप्तौ प्रबवदि तदा देशिको मे तयाळु: - तिरुवरङ्गऩे! कुरुडऩ् ऒरुवऩ् कण्बार्वै उळ्ळवऩैप् पिडित्तबडि नडक्किऱाऩ्। काल् विळङ्गादवऩ्, ओडम् ओट्टुबवऩाल् ओडत्तिल् कॊण्डु सॆल्लप्पडुगिऱाऩ्। अरसऩिऩ् वेलैयाट्कळिऩ् पुत्तिरर्गळ् अरसऩै अऱियमाट्टार्गळ् ऎऩ्ऱालुम्, पोगङ्गळै अनुभवित्तबडि वाऴ्गिऩ्ऱऩर्। इदु पोऩ्ऱे करुणै निरम्बिय आचार्यऩ् उऩ्ऩै नाऩ् अडैयुम्बडिच् चॆय्गिऱार् – ऎऩ्ऱोम्।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1952,6 +1984,8 @@ for it has been laid down in Śāṇḍilya Smṛti and other treatises as follo
 > परिचर्यारतात्मनाम्”+++(4)+++  
 (शाण्डिल्य-स्मृतिः 1-95.) 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -2049,6 +2083,7 @@ It has been said:
 प्रारब्धस्यापी”तिहि तद्भक्तस्यविश्वा सातिशयः तत्परिचर्यारतात्मनः; गुरोर्विश्वासादपि गुरु तरविश्वास
 वत्वात्कैमुतिकन्यायत्ताले इत्युक्तं।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2056,6 +2091,8 @@ It has been said:
 आचार्य-निष्ठऩुक्कु कैमुतिक-न्यायत्ताले  
 फल-सिद्धियिल् सन्देहम् इल्लै.
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -2169,6 +2206,7 @@ by the principle of "How much more, then" (kaimutika nyāya).
 
 आचार्यनिष्ठस्य फलसिद्धौनिस्संशयत्वे विश्वास विशेष सूचक
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2179,6 +2217,8 @@ by the principle of "How much more, then" (kaimutika nyāya).
 
 ऎऩ्ऱु मुदलिय्-आण्डाऩरुळिच् चॆय्द पासुरम्.
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -2291,6 +2331,7 @@ Mudali Andan said:
 ऒरुमलैयिलिदि नन्वस्याचार्यनिष्ठस्य उक्तिनिष्ठवदपि
 नज्ञानं, नचशक्ति:, नवातदुभयं।
 </details>
+</details>
 
 ## सङ्ग्रहः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2305,6 +2346,8 @@ Mudali Andan said:
 
 ऎऩ्ऱु न्यासतिलकत्तिले सॊऩ्ऩोम्.  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>विषयः</summary>
 
@@ -2500,6 +2543,7 @@ We, too, have expressed this idea in Nyāsa Tilaka as follows:-
 (सा।सं) स्त्वत्सम्प्राप्तौ प्रभव तीत्यर्थः नन्व विकलादेव साधना त्फलमिति नियमं शास्त्र फलं प्रयोक्तरीतिन्यायं
 चोल्लं घ्योक्तिराचार्य निष्ठावा कि मर्थमवलम्ब्येत्यत्राह एदेऩु मिदि।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2509,6 +2553,8 @@ We, too, have expressed this idea in Nyāsa Tilaka as follows:-
 
 ऎऩ्ऱत् आयिऱ्ऱु.  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -2646,6 +2692,7 @@ The favour of Bhāgavatas, residence in holy places and the like are not direct 
 **प्रपत्ति इल्लामल् मोक्षम् इल्लै**  
 एदेऩुम् ऒरु उपायम् मूलमागवो अल्लदु ओर् आचार्यऩ् नमक्कागवो प्रपत्ति ऎऩ्बदैच् चॆय्यवेण्डुम्। इप्पडिच् चॆय्यामल् सर्वेच्वरऩ् मिगवुम् उयर्न्द पुरुषार्त्तमागिय मोक्षत्तै अळिक्क मुऩ्वरमाट्टाऩ्।
 </details>
+</details>
 
 ## सम्बन्ध-महिमा
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2660,6 +2707,8 @@ The favour of Bhāgavatas, residence in holy places and the like are not direct 
 
 ऎऩ्ऱुम्, 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -2786,6 +2835,7 @@ The favour of Bhāgavatas, residence in holy places and the like are not direct 
 
 इन्द वरिगळिलुम् मऱैमुगमाग प्रपत्ति ऎऩ्बदु उक्तिनिष्टैयागवो आचार्यनिष्टैयागवो कूऱप्पट्टदु ऎऩलाम्। ऎप्पडि? मेले कूऱप्पट्टुळ्ळ अऩैत्तुम् ऒरुवऩै पक्ति मार्गत्तिलो प्रपत्ति मार्गत्तिलो ईडुबडुत्तवल्लवै आगुम्। ऒरुवऩुक्कु मुऩ्बे पक्ति अल्लदु उपासऩम् कैगूडियिरुन्दाल्, इदु पोऩ्ऱवै (तिव्यदेश वासम्) अवऩुक्कु अन्द पक्ति अल्लदु उपासऩत्तै मेलुम् वळर्क्कवल्लवै आगुम्। ऒरुवऩ् प्रपत्ति सॆय्दिरुप्पाऩ् ऎऩ्ऱाल्, इवै अवऩुक्कु कैङ्कर्य रुचियै उण्डाक्कवल्लवै आगुम्। इप्पडियाग इवै उदवुगिऩ्ऱऩ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2797,6 +2847,8 @@ The favour of Bhāgavatas, residence in holy places and the like are not direct 
 
 ऎऩ्ऱुम्, 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -2846,6 +2898,7 @@ The favour of Bhāgavatas, residence in holy places and the like are not direct 
 अस्माकंस्वामी।  
 अतोभवद्देश वासिनस्तेवयम्भवता अवश्यं रक्षणीया ऎऩ्गै।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2855,6 +2908,8 @@ The favour of Bhāgavatas, residence in holy places and the like are not direct 
 
 ऎऩ्ऱुम्(तिरुवाय्मॊऴि 7-5-1),
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -2968,12 +3023,15 @@ and grief in separation from him.
 नऱ्पालुक्कुय्त्तऩऩ्, समीचीनं सान्तानिकंलोकं प्रापितवान् - वऩ्मै, बलं.  
 ...
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > ""+++(मोक्ष-प्रापक-)+++**वऩ्मैय्**+++(=बलम्)+++ आवदु  
 > निऩ्-कोयिलिल् **वाऴुम्** वैट्टणवऩ् ऎऩ्ऩुम् **वऩ्मैय्** ""(पॆरिय-ति-5-1-3.) 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -3054,6 +3112,7 @@ and grief in separation from him.
 वऩ्मैयावदु; मोक्षहेतुभूतबलं नाम
 त्वद्देशवास विशिष्ट वैष्णवत्वमेव मोक्षहेतुभूत बलमित्यर्थः।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -3065,6 +3124,8 @@ and grief in separation from him.
 मुऩ्बेय् आदल्, पिऩ्ब् +++(करिष्यमाणम्)+++ एय् आदल्  
 ऒरु उपायत् तुवक्क्+++(=सम्बन्धः)+++ उण्डु.+++(5)+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -3210,6 +3271,7 @@ or bhakti or prapatti which followed.
 
 (सा।सं) विषय वासादिकळुक्कु मिति - मोक्षसाधनत्वे इतिशेषः - मोक्ष साधनत्वञ्च तेषामुप ॥।
 </details>
+</details>
 
 ### अगृहीतोपाये
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3217,6 +3279,8 @@ or bhakti or prapatti which followed.
 "ऎङ्ङऩेय्" ऎऩ्ऩिल्; इवैय् उपासनत्तिलेेय् आदल्  
 प्रपत्तियिलेय् आदल् मूट्टियुम्, 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -3268,12 +3332,15 @@ It may be asked how this could be.
 ऎङ्ङऩे यॆऩ्ऱिलिदि.  
 अङ्गत्व मिल्लादॊऴिन्दालुम् उपकारकत्वङ्गूडु मॆऩ्गिऱ अभिप्रायत्ताले यिवत्तुक्कु ...
 </details>
+</details>
 
 ### उपासके
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 उत्पन्नोपासनऩुक्कु उत्तरोत्तरोपचयत्तैप् पण्णियुम्, 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -3311,6 +3378,7 @@ they will promote the further development of the upāya or means.
 
 (सा।स्वा) यथासम्भव मुळ्ळ उपकारकत्व प्रकारङ्गळैक्काट्टुगिऱार्।
 </details>
+</details>
 
 ### प्रपन्ने
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3318,6 +3386,8 @@ they will promote the further development of the upāya or means.
 स्व-तन्त्र-प्रपत्त्य्-अनुष्ठानम् पण्णिऩ्-अवऩुक्कु  
 इङ्ग्-उऱ्ऱ+++(=अर्थक)+++ कैङ्कर्याभिवृद्धियैय् उण्डाक्कियुम्,
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -3371,12 +3441,15 @@ they will promote the eagerness for service while in this world.
 महर्ष्या शीर्वादोप्यसति प्रतिबन्धके फलिष्यति।  
 अन्यधानेति कल्पनीयत्वान्नकश्चित् ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 भगवत्-प्राप्तियिले त्वरैयैय् उण्डाक्कियुम्  
 उपकारकङ्गळ् आम्.
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -3454,4 +3527,5 @@ they will promote the eagerness for service while in this world.
 (सा।सं) कारकत्वमात्रेणेत्याह।  
 इवैयिदि।  
 एवम्भक्ति प्रपत्तिनिष्ठयोर्मुमुक्ष्वो:प्रपन्नोभक्तादभ्यर्हितः ॥।
+</details>
 </details>

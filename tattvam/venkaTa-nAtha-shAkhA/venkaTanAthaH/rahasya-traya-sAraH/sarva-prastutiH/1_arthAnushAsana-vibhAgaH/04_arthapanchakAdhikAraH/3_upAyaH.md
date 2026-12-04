@@ -2,6 +2,8 @@
 title = "३ उपायः"
 +++
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 THE MEANS OF ATTAINMENT.
@@ -11,12 +13,15 @@ THE MEANS OF ATTAINMENT.
 
 THE MEANS OF ATTAINMENT.
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्राप्त्य्-उपायमुम्, इदिऩ् परिकरङ्गळुम्, फल--स्व-रूपम् इरुक्कुम्-बडियुम्  
 मेले प्राप्त-स्थलङ्गळिले परक्कच्+++(=विस्तारतः)+++-चॊल्लक्-कडवोम्+++(=चोदयामः)+++.
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
 
@@ -92,6 +97,7 @@ en su contexto apropiado más tarde.
 
 वरियिलुम्, सरमच्लोकत्तिऩ् इरण्डावदु वरियिलुम् उणरलाम्। पलऩ् पऱ्ऱि तिरुमन्त्रत्तिल् नारायणऩुक्कु ऎऩ्ऱु कूऱुम् नाऩ्गाम् वेऱ्ऱुमै मूलमुम्, त्वयत्तिल् उळ्ळ नम ऎऩ्ऱ पदम् मूलमुम्, सरमच्लोकत्तिल् उळ्ळ “सर्व पाबेप्यो मोक्षयिष्यामि – अऩैत्तु पाबङ्गळिलिरुन्दु नाऩ् विडुविक्किऱेऩ्” ऎऩ्बदऩ् मूलमुम् अऱियलाम्।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -100,6 +106,8 @@ en su contexto apropiado más tarde.
 द्वयत्तिल् +++(प्रपत्ति-वाचक-)+++पूर्व-खण्डत्तिलुम्  
 चरम-श्लोकत्तिल् +++(प्रपत्ति-वाचक-)+++पूर्वार्द्धत्तिलुम् अनुसन्धेयम्.  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
 
@@ -172,4 +180,5 @@ y en el Carama Śloka en la primera mitad.
 <details><summary>श्रीशैल-श्रीनिवासः - सार-विवरणी (यान्त्रिक-पाठः)</summary>
 
 उपाय फलयोः रहस्यत्रये प्रतिपादकानंशानाह इवऱ्ऱिलिर् ॥।
+</details>
 </details>

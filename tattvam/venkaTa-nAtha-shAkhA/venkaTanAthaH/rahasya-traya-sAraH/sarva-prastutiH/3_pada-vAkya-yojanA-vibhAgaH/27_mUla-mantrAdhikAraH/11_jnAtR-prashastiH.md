@@ -7,6 +7,8 @@ title = "११ ज्ञातृ-प्रशस्तिः"
 इत् तिरु-मन्त्रत्तिल् बाह्य-कुदृष्टि-मतङ्गळाल् कलक्कव् ऒण्णाद+++(=अयुज्यत्)+++ तॆळिव् उडैयवऩै 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>नीलमेघः (सं)</summary>
 
 अस्मिन् श्रीमन्त्रे बाह्य-कुदृष्टि-मताक्षोभ्य- विशद-ज्ञानवन्तम्, 
@@ -80,6 +82,7 @@ que **no puede ser sacudido** por aquellos fuera de los límites de la religión
 
 इप्पडिप्पट्ट तिरुमन्त्रत्तैक् कुऱित्तु उळ्ळदु उळ्ळबडि अऱिन्दवऩुम्, अदिलेये निलैयाग निऱ्पवऩुम् आगिय ऒरुवऩैप् पोऱ्ऱिक् कॊण्डाडुम् इडत्तिऱ्कु, नारदीयम् (१-२०) - यत्राष्टाक्षर सञ्चित्तो महाबागो महीयदे न तत्र सञ्जरिष्यन्दि व्यादि तुर्बिक्ष तस्करा: - तिरुमन्त्रत्तैक् कुऱित्तु उळ्ळदु उळ्ळबडि अऱिन्दवऩुम्, अदिलेये निलैयाग निऱ्पवऩुम् आगिय ऒरुवऩै आदरिक्कुम् इडत्तिल् व्यादि (आसै), पञ्जम् (ञाऩम् इऩ्मै), तिरुडर्गळ् (अहङ्कारम्, ममकारम्) इरुक्कमाट्टऩर् – ऎऩ्ऱु कूऱुवदऱ्कु एऱ्प, ऎन्दविदमाऩ दोषमुम् उण्डागादु। मेलुम् इन्द नारदीय च्लोकम् वेऱॊरु करुत्तैयुम् उणर्त्तुगिऱदु; रागादि रोगान् सततानुषक्तान् अशेषगाय प्रस्रुदानशेषान् औत्सुक्य मोहारदिदान् जगान यो अपूर्व वैत्याय नमोस्तु तस्मै – ऎप्पोदुम् उळ्ळदुम्, शरीरम् मुऴुवदुम् परवियदुम्, अळवु कडन्द मगिऴ्च्चि – अऱियामै – मऩनिऱैविऩ्मै आगियवऱ्ऱै एऱ्पडुत्तुवदुम् आगिय रागम् (आसै) पोऩ्ऱ नोयै, अडियुडऩ् अऴिक्कवल्ल अदिसयमाऩ वैत्तियऩाऩ भगवाऩुक्कु नमस्कारम् – ऎऩ्ऱु आयुर्वेदत्तै नऩ्ऱाग अऱिन्दवर्गळ्, मुदऩ्मैयाऩ नोयागक् कूऱिय आसै पोऩ्ऱवैयुम्, सादुक्कळुक्कुच् चॆल्वम् ऎऩ्ऱु कॊण्डाडप्पडुम् ञाऩम् ऎऩ्ऩुम् सॆल्वत्तिऩ् कुऱैवुम्, काणुम् पॊरुळ्गळ् अऩैत्तैयुम् तिरुडुगिऱवर्गळ् पोऩ्ऱु सर्वेच्वरऩुडैय आत्मावैत् तऩ्ऩुडैयदु ऎऩ्ऱु सॊन्दम् कॊण्डाडुम् अहङ्कारम् पोऩ्ऱ तिरुडर्गळुम्, तिरुमन्त्रत्तैक् कुऱित्तु उळ्ळदु उळ्ळबडि अऱिन्दवऩुम्, अदिलेये निलैयाग निऱ्पवऩुम् आगिय ऒरुवऩैप् पोऱ्ऱिक् कॊण्डाडुम् इडत्तिल् इरुक्कमाट्टऩर् ऎऩ्ऱु करुत्तु।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -91,6 +94,8 @@ que **no puede ser sacudido** por aquellos fuera de los límites de la religión
 
 ऎऩ्गिऱदु। 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -147,6 +152,7 @@ como un hombre en la cima de una montaña
 प्रज्ञाप्रासादमारुह्य ऎऩ्ऩुम्
 श्लोकमुमिवऩ् विषयमॆऩ्गिऱार्।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -158,6 +164,8 @@ como un hombre en la cima de una montaña
 
 ऎऩ्गिऱव् इडत्तिल् ज्ञानम् ऎऩ्गिऱदुवुम् इत्-तॆळिवै। 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -247,6 +255,7 @@ Aquellos que **no tienen conocimiento son** como animales"
 
 नसम्पत्तिनुडैय सॆब्फोचवखन्, बाह्यतस्थरर्कु निलमिल्लाद अत पहारादि ब महातिस्य ररान आहङ्कारादिहळुवम् नडॆयाडादॆन्रु दायित्तु..
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -261,6 +270,8 @@ Aquellos que **no tienen conocimiento son** como animales"
 ऎऩ्गिऱ बडिये  
 मानावमानादिगळिऱ् कलङ्गाऩ्। 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -315,6 +326,7 @@ o **dolido** por **censura**".
 
 अनुष्ठानपर्यन्तमाऩ मूलमन्त्रार्थविषयकज्ञानवैशद्यत्तिल् लिङ्गत्तैक् काट्टुगिऱार् न प्रहृष्यतीत्यादिना कलङ्गाऩित्यन्तेन ।  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -323,6 +335,8 @@ o **dolido** por **censura**".
 निष्ठैयैयुम् उडैयवऩै  
 आदरिक्कुम् देशत्तिलुम् 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -353,6 +367,7 @@ o **dolido** por **censura**".
 श्लोकत्ताल् इति - रागादिदोषान्, कामाद्यरिषड्वर्गान् तत्र कामलोभावौत्सुक्यादौ - मोहमदौ
 प्रबलमहदौ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -364,6 +379,8 @@ o **dolido** por **censura**".
 
 ऎऩ्गिऱ बडिये
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -409,11 +426,14 @@ no habrá enfermedades, ni hambruna ni miedo a los ladrones".
 
 (सा.प्रः) नन्वेवमष्टाक्षरार्थतत्त्वज्ञाराधनस्यैहिकफलसाधनत्वे प्रपन्नानां तद्विरक्तत्वात्प्रपन्नैरष्टाक्षरनिष्ठपूजनं न क्रियेतेत्यत्राह - इस् श्लोकत्ताल् इत्यादिना - रागादीति द्वेषलोभादय आदिशब्दार्थः - एकस्मिन् जन्मन्यपि विषयभेदेन रागादीनामानन्त्याज्जन्मानन्त्याच्चाशेषपदस्य द्विरुक्तिः ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ऒरु दोषङ्गळुम् वारादु। 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -436,6 +456,7 @@ Como **declaró** en este śloka:
 
 ऒरु दोषङ्गळुम् वारादु। 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -449,6 +470,8 @@ Como **declaró** en este śloka:
 
 ऎऩ्ऱु आयुर्वेद-वित्तुक्कळ्
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -525,11 +548,14 @@ de **acuerdo** con la declaración anterior en Vāgbhatam,
 
 मात्सर्यक्रोधावरतिदौ ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्रधान-व्याधिगळ् आगव् ऎडुत्त रागादिगळुम्  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -558,11 +584,14 @@ no enfermedades principales como rāga o deseo,
 (सा.दीः) व्याधिक्ळावन?  
 संसाररागादिकळ् - दुर्भिक्षमावदु?
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सत्तुक्कळुक्कु श्रीय् ऎऩ्ऱ् ओदप् पट्ट ज्ञान-संपत्तिऩ्-उडैय सङ्कोचमुम् 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -609,6 +638,7 @@ porque **el conocimiento ha sido descrito** como riqueza o Śrī (de buenas pers
 अस्यां श्रुतौ वेदार्थतत्त्वज्ञानस्य
 तच्छब्देन परामृश्य सम्पत्त्वेन निर्देशादिति भावः ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -616,6 +646,8 @@ porque **el conocimiento ha sido descrito** como riqueza o Śrī (de buenas pers
 नडैय् आडाद्  
 ऎऩ्ऱद् आयिऱ्ऱु। 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -650,4 +682,5 @@ que **no puede ser robado** por ladrones externos.
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
 तस्करशब्दत्तिऱ्कु स्वापदेशार्थमरुळिच्चॆय्गिऱार् बाह्यतस्करर्क्कु ऎऩ्ऱु तुडङ्गि अहङ्कारादिगळुमॆऩ्ऩुमळवाल्। 
+</details>
 </details>

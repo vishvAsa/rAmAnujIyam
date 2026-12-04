@@ -1,6 +1,5 @@
 +++
 title = "१३ शास्त्र-नियतता"
-
 +++
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -9,6 +8,8 @@ title = "१३ शास्त्र-नियतता"
 परिगृहीततमङ्गळ् आऩ बहु-शास्त्रङ्गळोडुम्, शिष्टानुष्ठानत्तोडुम् विरोधिक्कैयाले  
 अतिवाद-मात्रम् आय् विडुम्। 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -163,6 +164,7 @@ Por lo tanto, **declarar** tales puntos de vista **es** simplemente de la natura
 
 9) मनुस्क अ.
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -172,12 +174,13 @@ Por lo tanto, **declarar** tales puntos de vista **es** simplemente de la natura
 ऎऩ्ऩुम् इडम् 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>नीलमेघः (सं)</summary>
 
 महा-प्रभावाणां परमैकान्तिनाम् अपि विषये  
 अस्य शास्त्रीय-नियामस्याविचाल्यता  
 </details>
- 
 
 <details><summary>English</summary>
 
@@ -259,12 +262,15 @@ Estas **restricciones impuestas** por los Sāstras **no se violan**.
 **परमैगान्दिगळुम् शास्त्रङ्गळै मीऱुदल् कूडादु**  
 मिगवुम् सिऱन्द प्रबावङ्गळुडऩ् कूडिय परमैगान्दिगळुम् कूड शास्त्रङ्गळिल् विधिक्कप्पट्ट विधिगळै मीऱुदल् कूडादु। इदऩै नादमुऩिगळ्, आळवन्दार्, ऎम्बॆरुमाऩार् मुदलाऩ उयर्न्द आचार्यर्गळ्, तङ्गळुडैय अन्तिमगालम् मुडिय, तङ्गळुडैय अनुष्ठानङ्गळैक् कैविडामल् इरुन्दऩर् ऎऩ्बदऩ् मूलम् तॆळिवाग अऱियलाम्।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 नाथ-मुनिगळ्, आळ-वन्दार्, ऎम्-बॆरुमाऩार् उळ्ळ् इट्ट परमाचार्यर्गळ्-उडैय  
 अन्तिम-दिवसावधिय् आऩव् अनुष्ठानङ्गळैक् केट्टुत् तॆळिन्दु गॊळ्वदु।+++(5)+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -324,4 +330,5 @@ de grandes ācāryas como Nāthamuni, Aḷavandār y śrī rāmānuja.
 
 [[P2640]]
 
+</details>
 </details>

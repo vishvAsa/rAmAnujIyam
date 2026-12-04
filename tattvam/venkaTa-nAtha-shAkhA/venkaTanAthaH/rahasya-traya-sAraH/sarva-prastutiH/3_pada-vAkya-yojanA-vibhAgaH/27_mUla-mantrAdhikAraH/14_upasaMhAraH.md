@@ -10,6 +10,8 @@ title = "१४ उपसंहारः"
 +++(आचार्यैर्)+++ **आदिष्टम्** इति **दर्शितम्** ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>नीलमेघः (सं)</summary>
 
 अ-विद्या-पूतनोन्मुक्तैर्  
@@ -91,6 +93,7 @@ y que **rehuyeron avergonzados** el disfrute de pequeños placeres.
 उक्तं मूलमन्त्रार्थं गाथया च सङ्गृह्णाति उयर्न्द इति सर्वकारणत्व सर्वशेषित्वश्रियः -
 पतित्वैः
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः (त॰प॰)</summary>
 
@@ -99,6 +102,8 @@ y que **rehuyeron avergonzados** el disfrute de pequeños placeres.
 पयन्द्-अवन्+++(=स्रष्टुर्)+++ नारणन् पादङ्गळ् **सेर्न्द**, पऴव्-अडियार्+++(→नित्य-सूरि)+++-  
 **नयन्द**+++(=काङ्क्षित)+++ कुऱ्ऱ्+++(=किञ्चित्)+++-**एवल्**+++(=सेवाः)+++ ऎल्ला **नाडु**+++(म्=विचारयत् →"नारायणाय")+++ नन्-मनुव् **ओदिनमे**.  ( 39 )
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -276,6 +281,7 @@ que los antiguos devotos (los eternos sūris) **renderizan** con entusiasmo (Nā
 
 श्रीअरविन्दवल्लि समेद श्रीबत्रिनाद परब्रह्मणे नम:
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः (सं॰प॰)</summary>
 
@@ -284,6 +290,8 @@ que los antiguos devotos (los eternos sūris) **renderizan** con entusiasmo (Nā
 +++(पदेष्व्)+++ आद्यस् त्र्य्-अक्षर-वेद-**सूतिर्**, **अ-जहत्**--स्थूलादि-वृत्ति-त्रयस् +++(→"नमः")+++,  
 त्रैगुण्य-**प्रशमं** **प्रयच्छति** सतां +++("नारायणाय"←)+++ त्रय्य्-अन्त-सारो मनुः ॥ ६३ ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -437,6 +445,7 @@ este mantra **confiere**, a aquellos que **no buscan** otra **recompensa**
 वेदान्तसारभूतनारायणपदविशिष्टः - त्रयीसारार्थप्रतिपादकत्वकृतं पदानां सारत्वम् - मुमुक्षुभि
 रवश्यज्ञेयत्वकृतं तत्त्वाद्यर्थानां सारत्वम् ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -445,6 +454,8 @@ este mantra **confiere**, a aquellos que **no buscan** otra **recompensa**
 श्रीमते निगमान्तमहादेशिकाय नमः ॥
 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -581,4 +592,5 @@ este mantra **confiere**, a aquellos que **no buscan** otra **recompensa**
 संगृह्यार्थान् मूल-मन्त्र-  
 योजनाश्च समग्रहीत् ॥
 
+</details>
 </details>

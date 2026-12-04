@@ -1,6 +1,5 @@
 +++
 title = "०४ प्रपन्नेषु साम्य-वैषम्ये"
-
 +++
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -8,6 +7,8 @@ title = "०४ प्रपन्नेषु साम्य-वैषम्�
 इवऩुक्क् इङ्ग् इरुन्द कालत्तिल् कैङ्कर्यत्तिल् वैषम्यम्  
 तऩ् कोलुदलिल् वैषम्यत्ताले वन्ददु.
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -106,11 +107,14 @@ is due to the difference in the desire of the prapanna
 
 वेण्डुम् पॆरुम्बयऩ् वीडु ऎऩ्ऱु अऱिन्दु विधिवगैयाल् नीण्डुम् कुऱुगियुम् निऱ्कुम् निलैगळुक्कु एऱ्कुम् ऎऩ्बर् मूण्डु ऒऩ्ऱिल् मूलविऩै माऱ्ऱुदलिल् मुगुन्दऩ् अडि पूण्डु अऩ्ऱि मऱ्ऱोर् पुगल् ऒऩ्ऱु इलै ऎऩ निऩ्ऱऩरे
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अदु-तऩक्क् अडि प्रारब्ध-सुकृत-विशेषम्.
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -182,11 +186,14 @@ which have begun to operate in this life (Prārabdha karma ).
 इत्थं प्रारब्ध प्राबल्यवतः कथमे तद्देहावसान
 इति सङ्कल्पपूर्वक प्रपत्ति लाभ इत्यत्राह अदुदऩक्कु अडि इति, तर्हि, प्राप्येप्य ॥।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अन्तिम-शरीरानन्तरम् पॆरुम् पेऱ्ऱिलॊरु वैषम्यमिल्लै.
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -234,11 +241,14 @@ that will be attained after casting off the last body.
 
 अन्तिम शरीरानन्तर मिति।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पारतन्त्र्यमुम् एकरूपम्. 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -347,8 +357,11 @@ Entire dependence on the Lord is uniformly the same for all.
 मुक्तौच पारतन्त्र्ये स्वातन्त्र्य  
 (सा।सं।) बोधकवचन विरोधं परिहरति पारतन्त्र्यमिति।
 </details>
+</details>
 
 ## मोक्षे साम्यम्
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 THE BLISS IN MOKṣA  IS THE SAME FOR BOTH.
@@ -357,6 +370,7 @@ THE BLISS IN MOKṣA  IS THE SAME FOR BOTH.
 <details><summary>Español</summary>
 
 THE BLISS IN MOKṣA  IS THE SAME FOR BOTH.
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -367,6 +381,8 @@ THE BLISS IN MOKṣA  IS THE SAME FOR BOTH.
 > तेनैव सह **मोदते**॥  
 > (विष्णुतत्त्वम्) +++(4)+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -432,6 +448,7 @@ For it is stated in Viṣṇu  Tantram :-
 स्वातन्त्र्यमकर्मवश्यत्वं प्राप्य तेनैवसह मोदते, तेनसहानन्दानुभव
 पूर्वक कैङ्कर्य भाग्भवतीत्यर्थः।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -440,6 +457,8 @@ For it is stated in Viṣṇu  Tantram :-
 सर्व-विध-कैङ्कर्य-योग्यऩ् आगैय्  
 ऎऩ्ऱु +++(श्रीभाष्ये)+++ फल-पादत्तिले निर्णीतम्.+++(5)+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -519,4 +538,5 @@ without being subject to past karma.+++(5)+++
 भगवत् अनुभवत्तिल् तिळैक्क वेण्डुम् ऎऩ्ऩुम् आसै उळ्ळवर्गळ् वाऴ्क्कैयिऩ् उयर्न्द कुऱिक्कोळ् मोक्षम् ऎऩ्ऱुम्, अदऩै अडैय इरण्डु उपायङ्गळ् उळ्ळऩ ऎऩ्ऱुम्, ताङ्गळ् सॆय्द पुण्णिय पलऩ् कारणमाग नीण्ड कालम् कऴित्तु पलऩ् तरुम् उपायम् मऱ्ऱुम् उडऩडियाग पलऩ् तरुम् उपायम् इवैये ऎऩ्ऱुम् अऱिगिऩ्ऱऩर्। इन्द इरण्डिल् ऒऩ्ऱैप् पिऩ्बऱ्ऱ ऎण्णुगिऩ्ऱऩर्। इवऱ्ऱुक्कुत् तडैयाग उळ्ळ तङ्गळदु मुऩ्विऩै कर्म पलऩ्गळै नीक्कुवदऱ्कु, मुगुन्दऩागिय ऎम्बॆरुमाऩिऩ् तिरुवडिगळैप् पऱ्ऱुदले वऴि ऎऩ्ऱुम्, वेऱु उपायम् इल्लै ऎऩ्ऱुम् अऱिगिऩ्ऱऩर्।
 
 प्रपन्नादन्येषाम् न तिसदि मुगुन्दो निजपदम् प्रपन्नाच्च त्वेदा सुसरिद परीबाग पिताय विळम्बेन प्राप्तिर् पजनसुगमेगस्य विबुलम् परस्यासु प्राप्ति: परिमिदरसा जीविददसा
+</details>
 </details>

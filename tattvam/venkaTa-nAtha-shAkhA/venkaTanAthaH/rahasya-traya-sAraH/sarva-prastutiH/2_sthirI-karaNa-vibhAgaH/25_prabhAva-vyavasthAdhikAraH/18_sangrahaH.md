@@ -1,7 +1,8 @@
 +++
 title = "१८ सङ्ग्रहः"
-
 +++
+
+<details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>विजय-राघवः (क) - अवतारिका</summary>
 
@@ -14,6 +15,7 @@ title = "१८ सङ्ग्रहः"
 [[P2769]]
 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -22,6 +24,8 @@ title = "१८ सङ्ग्रहः"
 कुर्याल् लक्ष्मीश-कैङ्कर्यं  
 शक्त्या ऽनन्यप्रयोजनः ॥ 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -117,6 +121,7 @@ y con respecto a la casta respectiva y similar.
 [[P2771]]
 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः (सं॰प॰)</summary>
 
@@ -125,6 +130,8 @@ y con respecto a la casta respectiva y similar.
 अधिकारिणि वैशिष्ट्यं  
 **प्रकृष्येतोत्तरोत्तरम्** ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -249,8 +256,11 @@ Superior **sigue siendo** el hombre que **ha elegido** el extremo correcto (a sa
 [[P2772]]
 
 </details>
+</details>
 
 ## रहस्यत्रये
+
+<details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>विजय-राघवः (क) - अवतारिका</summary>
 
@@ -259,12 +269,15 @@ Superior **sigue siendo** el hombre que **ha elegido** el extremo correcto (a sa
 इष्ट दूर ई प्रभाव-व्यवस्थॆयन्नु माडि, ऎल्ला पूर्व-पक्षगळिगू समाधानवन्नु हेळि, साध्योपायद आवश्यकतॆयन्नू, हागॆये प्रपन्ननाद कृत-कृत्यनिगू नित्य-नैमित्तिकाज्ञा--कैङ्कर्य--रूप--सद्-आचार--निष्ठॆय आवश्यकतॆयन्नू, सह स्थापिसिदरु. इदन्नु रहस्य-त्रयगळल्लू अनुसन्धान माडबहुदाद स्थळगळु यावुवॆन्दरॆ तिळिसुत्तारॆ.- 
 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इप् प्रभाव-नियमम्  
 रहस्य-त्रत्तिल् ईश्वरऩ्-उडैय प्रशासितृत्वादि-गुणानुबन्धम् आग अनुसन्धेयम्। 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -355,4 +368,5 @@ como **estar conectado** con la calidad de Iśvara como el **controlador indicó
 इप्पडियाग उळ्ळ प्रपत्ति ऎऩ्बदऩ् प्रबावम्, रहस्यत्रयमाग उळ्ळ तिरुमन्त्रम्, त्वयमन्त्रम् मऱ्ऱुम् सरमच्लोकत्ताल् कूऱप्पडुम् सर्वेच्वऩुडैय तिरुक्कल्याणम् कुणङ्गळुडऩ् सम्बन्धम् उळ्ळवै ऎऩ्ऱु अऱिग।
 
 तगवाल् तरिक्किऩ्ऱ तऩ्ऩडियार्गळैत् तऩ् तिऱत्तिल् मिगवादाञ् जॆय्यु मॆय्यरुळ् वित्तगऩ् मॆय्युरैयिऩ् अगवा यऱिन्दव रारणनीदि नॆऱिगुलैदल् अगवारॆऩ् वॆङ्गळ् देशिक रुण्मै युरैत्तऩरे
+</details>
 </details>

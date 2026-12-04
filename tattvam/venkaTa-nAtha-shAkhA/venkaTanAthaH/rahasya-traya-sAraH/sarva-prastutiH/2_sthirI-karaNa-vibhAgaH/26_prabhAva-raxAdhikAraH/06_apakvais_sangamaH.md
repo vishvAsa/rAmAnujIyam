@@ -1,7 +1,8 @@
 +++
 title = "०६ अपक्वैस् सङ्गमः"
-
 +++
+
+<details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>English</summary>
 
@@ -22,6 +23,7 @@ La potencia de Prapatti.
 [[P2834]]
 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -31,6 +33,8 @@ La potencia de Prapatti.
 भगवत्-प्रवणर् आऩार्क्कु  
 +++(गीताभाष्योक्त-)+++ यतमान-संज्ञाद्य्-अवस्थैगळिले 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -184,11 +188,14 @@ cuando acaban de **comenzar** a **controlar** los sentidos.
 
 • श्रीविष्णुबुराणम् (३-१८-१०५) - पुंसाम् जडाबरण मौण्डयवदाम् व्रुदैव – जडै ऎऩ्ऩुम् आबरणम् अल्लदु मॊट्टैत् तलै आगियवै उळ्ळवर्गळाल् भगवत् आरादऩम् पोऩ्ऱवऱ्ऱैच् चॆय्यामल् उण्बवर्गळुडऩ् पेसिऩाल् नासम् अडैवर्।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अर्थ-सङ्गादिगळ् आगिऱ सिल व्याधिगळ् निश्शेषम् आग शमियाद मट्टैक् कॊण्डु 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -199,7 +206,7 @@ cuando acaban de **comenzar** a **controlar** los sentidos.
 <details><summary>English</summary>
 
 On finding in such men certain diseases like desire for money not completely cured,  
-</details> 
+</details>
 
 <details><summary>Español</summary>
 
@@ -241,6 +248,7 @@ Sobre **encontrar** en tales hombres ciertas enfermedades como el deseo de diner
 **अर्थ-सङ्गादिगळागिर** - द्रव्याशॆ मत्तु काम-प्रवर्तनॆयल्लि आशॆ इवे मॊदलादवुगळाद, इल्लि आदि-शब्ददिन्द कामदिन्दुण्टागुव, क्रोध-लोभादिगळु हेळल्पट्टवु, **शिल व्याधिगळ्** - कॆलवु रोगगळु, **निश्शेषमाग शमियाद मट्टैकॊण्डु** - निश्शेषवागि निवारणॆ हॊन्ददिरुवदन्नु मात्र मूलमाडिक्कॊण्डु, 
 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -248,6 +256,8 @@ Sobre **encontrar** en tales hombres ciertas enfermedades como el deseo de diner
 
 ऎऩ्ऱु सिल वैराग्य-मात्र-प्रधानर्गळ् सॊल्लुवर्गळ्।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -371,11 +381,14 @@ Los **llamaría** hombres ignorantes **no aptos** para que **se les hable**.
 हीगॆ ज्ञान-योग--भक्ति-योगगळल्लि प्रवृत्ति इरुव सन्दर्भदल्लि ई नाल्कु अवस्थॆगळल्लि याव सन्दर्भदल्लादरू अर्थ-कामगळल्लि अभिलाषॆयुण्टादरू, हागॆये भर-न्यासवन्नु अनुष्ठिसिद नन्तर **परित्यक्ता मया लङ्का** ऎन्दु हेळिरुव वैराग्यवु उत्तर-कालदल्लू अनुसरिसि बरबेकादुदक्कॆ बदलागि अर्थ-कामगळल्लि सङ्ग उण्टादरॆ, अन्तवरु नष्टात्मरॆम्ब भावदिन्द अवरुगळु सम्भाषणॆगॆ कूड अनर्हरॆन्दु नम्मवरल्ले कॆलवरु हेळुवरु. इदु सरियाद अभिप्रायवल्लवॆन्दु मुन्दिन वाक्यदिन्द हेळुत्तारॆ - 
 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इदुवुम् भगवच्-छास्त्रादिगळिल् खिन्न-वृत्त्य्-आदि-प्रकरणङ्गळाले परिहार्यम्। 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -471,6 +484,9 @@ en las secciones que **tratan** con las profesiones **seguidas** de aquellos que
 [[P2840]]
 
 </details>
+</details>
+
+<details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>विजय-राघवः (क) - अवतारिका</summary>
 
@@ -478,6 +494,7 @@ en las secciones que **tratan** con las profesiones **seguidas** de aquellos que
 
 **अ-सम्भाष्यरु** ऎन्दु हेळिदुदु ऎन्तवरल्लि सम्भविसुत्तदॆ ऎन्दरॆ प्रमाण-पूर्वकवागि हेळुत्तारॆ. 
 
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -487,13 +504,14 @@ en las secciones que **tratan** con las profesiones **seguidas** de aquellos que
 (याज्ञवल्क्यस्मृति १-१३०)
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>नीलमेघः (सं)</summary>
 
 > दम्भि-हैतुक-पाषण्डि-  
 बक-वृत्तींश् च वर्जयेत्,  
 (याज्ञवल्क्यस्मृति १-१३०)
 </details>
- 
 
 <details><summary>English</summary>
 
@@ -537,6 +555,7 @@ mientras **aparece** como uno en **contemplación**) "
 **दम्भि-हैतुक-पाषण्डि-बक-वृत्तींश्** - डम्भाचाररन्नू, **हैतुक** - शास्त्र-प्रमाणवन्नु त्याग माडि हेतुगळ मूलक युक्ति-वाददल्ले इष्टवुळ्ळ कु-तर्किगळु, **पाषण्डि** - पर-तत्त्ववन्नु बिट्टु अन्य-देवतॆये पर-तत्त्ववॆन्दु वादिसुववरु, **बक-वृत्तींश् च** - मरळिय हागॆ इद्दुकॊण्डु इतररन्नु वञ्चिसुववरु, इन्तवरन्नॆल्ला, **वर्जयेत्** - त्यजिसतक्कद्दु" - (याज्ञवल्क्य-स्मृति. १-१३०) मुन्दॆ त्याज्यराद पाषण्डिगळॆन्तवरॆन्दरॆ तिळिसुत्तारॆ.- 
 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -545,6 +564,8 @@ mientras **aparece** como uno en **contemplación**) "
 ते वै पाषण्डिनो ज्ञेयास्  
 सर्व-कर्म-बहिष्कृताः॥’’(),
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -627,6 +648,7 @@ TS SESE SESSA 1) यतमान सञ्जॆ
 
 ऎन्दु तात र्य.
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -635,6 +657,8 @@ TS SESE SESSA 1) यतमान सञ्जॆ
 
 इत्य्-आदिगळिऱ् पडिये 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -722,6 +746,7 @@ los hombres **van** al infierno ".
 [[P2842]]
 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -729,6 +754,8 @@ los hombres **van** al infierno ".
 नल्व्-अऴियिल् अडि तडु-माऱिऩार् पक्कल्  
 सॊल्लल् आगाद् इऱे। 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -811,4 +838,5 @@ mientras **sigue** el camino correcto).
 
 [[P2843]]
 
+</details>
 </details>

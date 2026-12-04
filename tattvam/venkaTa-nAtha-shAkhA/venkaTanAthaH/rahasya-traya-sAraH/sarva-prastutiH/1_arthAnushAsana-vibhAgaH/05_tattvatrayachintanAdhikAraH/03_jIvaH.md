@@ -1,7 +1,8 @@
 +++
 title = "०३ जीवः"
-
 +++
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>English</summary>
 
@@ -12,11 +13,14 @@ NOW FOR THE EXPERIENCING SUBJECT OR JĪVA:
 
 Ahora para el sujeto experimentado o Jīva:
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 “पुमान् न देवो न नरः” (वि-पु. 2-13-98.),
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>English</summary>
 
@@ -145,11 +149,14 @@ D. सकलस्य प्रभूराजन् सर्वसाहित
 
 जीवऩैप् पऱ्ऱिक् कूऱुगैयिल् श्रीविष्णुबुराणम् (२-१३-९८) - पुमान् न तेवो न नर: - मऩिदऩुम् अल्लऩ्, तेवऩुम् अल्लऩ् - ऎऩ्ऱुम्, नायम् तेवो न मर्त्यो वा - तेवऩुम् अल्लऩ्, मऩिदऩुम् अल्लऩ् - ऎऩ्ऱुम् कूऱप्पट्टदु। जीवऩ्गळ् मूऩ्ऱु पिरिविल् अडङ्गुवर्। मुदल् इरण्डु पिरिवुगळ् - पत्तर् मऱ्ऱुम् मुक्तर् आवर्। इदऩै कीदै (१५-१६) - क्षरस्सर्वाणि पूदानि कूडस्त: अक्षर उच्यदे - कर्मत्तिऱ्कु वसप्पट्ट अऩैत्तुम् क्षरम् ऎऩ्बदागुम्, कर्मवसप्पडामल् उळ्ळवै मुक्तात्मा अल्लदु कूडस्तम् ऎऩ्बदागुम् - ऎऩ्ऱु कूऱियदु। मूऩ्ऱावदु पिरिविऩरैप् पऱ्ऱि श्रीविष्णुबुराणम् (१-६-३९) - यत्वै पच्यन्दि सूरय - नित्यसूरिगळ् पार्त्तबडि उळ्ळ इडम् - ऎऩ्ऱु नित्यसूरिगळैक् कूऱियदु। इप्पडियाग जीव तत्वत्तिऩ् तऩ्मैगळ् विळक्कप्पट्टऩ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 “नायं देवो न मर्त्यो वा”,
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>English</summary>
 
@@ -210,6 +217,7 @@ no tiene tales distinciones).
 
 (सा।स।
 </details>
+</details>
 
 ## बद्धः, मुक्तः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -217,6 +225,8 @@ no tiene tales distinciones).
 > “क्षरस् सर्वाणि भूतानि  
 कुटस्थोऽक्षर उच्यते” (गीता 15-16)
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>English</summary>
 
@@ -304,12 +314,15 @@ y se llama Akṣara o Kootastha (porque es imputable).
 कूटस्थ इति मुक्तविषयम् ।  
 निश्शेष निवृत्त
 </details>
+</details>
 
 ## नित्य-सूरिः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 “यद्वै पश्यन्ति सूरयः” (वि-पु. 1-6-39)
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>English</summary>
 
@@ -374,11 +387,14 @@ el mundo trascendental más allá de la materia.
 अनेन “तद्विष्णोः  
 (सा।वि।) परमं पदंसदा पश्यन्ति सूरय” इति प्रत्यभिज्ञापितं।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इत्य्-आदिगळाले त्रिविध-जीवर्गळ्-उडैय प्रकारम् विवेकिक्कप्-पट्टदु.
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
 
@@ -427,4 +443,5 @@ el mundo trascendental más allá de la materia.
 ईश्वरस्सर्वभूताना" मित्यादिभिस्सर्वशक्तित्वेन नियन्तृतयोक्तस्य श्रीपते: “सत्यं ज्ञानमनन्त'
 मित्यत्रानन्तज्ञान पदाभ्यां विवक्षितं विभुत्वे सति चेतनत्वं लक्षणं सूचितं - सर्वकृदिति च ।  
 स्वेतरसमस्तव्यावृत्तिः एतेन “यतो वा इमानी" त्यादि विवक्षितं सर्वकारणत्वं च लक्षणं सूचितं।
+</details>
 </details>

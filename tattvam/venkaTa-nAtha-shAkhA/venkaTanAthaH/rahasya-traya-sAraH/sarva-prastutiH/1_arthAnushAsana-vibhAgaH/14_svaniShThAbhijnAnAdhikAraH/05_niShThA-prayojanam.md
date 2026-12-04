@@ -1,13 +1,15 @@
 +++
 title = "०५ निष्ठा-प्रयोजनम्"
-
 +++
+
+<details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>विजय-राघवः (क) - अवतारिका [यान्त्रिकम्]</summary>
 
 ई मूरु [[निष्टॆगळ|निष्ठॆगळ]] ज्ञानदिन्दुण्टागुव प्रयोजनवु :-
 
 हीगॆ ई मूरु निष्ठॆगळ ज्ञानविरुववनिगॆ मरणभीतियन्नुण्टुमाडुव विषयगळल्लि भयवू, सुखप्रदगळाद विषयगळल्लि प्रीतियू उण्टागुवदिल्लवॆन्दू, इदीग स्वनिष्ठाभिज्ञानद प्रयोजनवॆन्दू हेळुत्तारॆ.
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -21,6 +23,8 @@ title = "०५ निष्ठा-प्रयोजनम्"
 
 ऎऩ्गिऱबडिये  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -136,12 +140,15 @@ Como **se indica** en el Śloka
 
 मुख्य मन्दिरम् काट्टिय मूऩ्ऱिऩ् निलैयुडैयार् तक्कवैयऩ्ऱित् तगादवै ऒऩ्ऱुम् तमक्कु इसैयार् इक्करुमङ्गळ् ऎमक्कु उळवॆऩ्ऩुम् इलक्कणत्ताल् मिक्क उणर्त्तियर् मेदिऩि मेविय विण्णवरे।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 मूल-मन्त्रादिगळैक् कॊण्डु  
 स्व-रूपोपाय-पुरुषार्थङ्गळिल् तऩ्ऩ्-उडैय निष्ठैयैय् उणर्न्दु पोरुम् इव्व् अधिकारिक्कु  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -273,6 +280,7 @@ Con respecto a su naturaleza esencial (svarūpa), su upāya y su objetivo suprem
 
 स्वाब उत्वोद व्यदिगर पोग मोक्षान्दराले कालम् कञ्जित् जगादि विधिना केनसित् स्ताप्यमाना: तत्व उपाय प्रप्रुदि स्वामि तदाम् स्वनिष्टाम् शेषाम् कृत्वा सिरसि कृतिन: शेषमायुर्नयन्दि
 </details>
+</details>
 
 ## सीता
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -285,6 +293,8 @@ Con respecto a su naturaleza esencial (svarūpa), su upāya y su objetivo suprem
 
 ऎऩ्गिऱ बडिये  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -356,6 +366,7 @@ Esto **se puede ver** en el caso de Sītā Devi de quien **se dice**,
 एकस्थहृदया, रामैक विषयान्तः करणा
 विरोधीति।
 </details>
+</details>
 
 ## लाभ-नष्टयोर् अपवादौ
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -364,6 +375,8 @@ Esto **se puede ver** en el caso de Sītā Devi de quien **se dice**,
 पाक्षिकम् आग संभावितम् आऩ ब्रह्म-विद्-अपचारादि-व्यतिरिक्तङ्गळ् आऩ  
 एद् एऩुम् ऒरु भीति-हेतुक्कळिलुम्,+++(4)+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -464,11 +477,14 @@ que **podría ocurrir** (como una posibilidad) debido a su vida en medio de enem
 
 [[P1211]]
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स्व-रूप--प्राप्त-कैङ्कर्य-व्यतिरिक्तङ्गळ् आऩ एद् एऩुम् ऒरु प्रीति-हेतुक्कळिलुम् कण्ण्-ओट्टम् उण्ड् आगादु.
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -539,12 +555,15 @@ aparte del servicio que **se adapta** a su naturaleza esencial
 एवं निष्ठा त्रयाभिज्ञानचिह्नाभि-
 व्यक्तनिष्ठावन्तो निरपराधकैङ्कर्यैकरता: अर्चावतारादिसङ्गेनेह वर्तमाना॥।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यदृच्छया उण्डाऩालुम्  
 अवऱ्ऱाल् भीतियुम् प्रीतियुम् उण्डागादु। +++(5)+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -625,4 +644,5 @@ Si por casualidad, estas (otras causas de miedo y fuentes de deleite) **vienen**
 (१) ब्रह्मविद्भागवतापचारगळल्लि अतिभीतियु,
 (२) [[तत्त्व रगळल्लि|तत्कैङ्कर्यदल्लि]] अतिप्रीतियु,
 (३) मिक्क ऐहिकविषयगळल्लि भीतिप्रीतिगळ राहित्यवु.
+</details>
 </details>
