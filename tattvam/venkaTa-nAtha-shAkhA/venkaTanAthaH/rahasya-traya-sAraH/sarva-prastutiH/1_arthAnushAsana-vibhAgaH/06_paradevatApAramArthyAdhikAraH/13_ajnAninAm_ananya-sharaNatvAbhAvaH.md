@@ -412,7 +412,7 @@ it is not possible to be in the state of having Bhagavān alone exclusively as t
 
 किडैयादु इति
 देवताविशेष निश्चयमुडैयवऩुक्कल्लदु अनन्य शरण॥।  
-(सा।वि) त्वावस्थै किै य £ति ।त्यन्वय: .
+(सा.वि) त्वावस्थै किडैयादित्यन्वयः.
 </details>
 
 <details><summary>परकाल-यतिः - सार-प्रकाशिका-सङ्ग्रहः</summary>
