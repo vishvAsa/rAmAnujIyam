@@ -29,6 +29,11 @@ son de tres tipos
 प्रकृते रूपम् उच्यते ॥” (परमसंहिता.) 
 </details>
 
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+एतन्मध्ये “अचेतना परार्था च नित्या सततविक्रिया । त्रिगुणा कर्मिणां क्षेत्रं प्रकृतेः रूपमुच्यते ॥”
+</details>
+
 <details><summary>English</summary>
 
 The nature of (1) Prakṛti has been thus described :-
@@ -141,7 +146,6 @@ y es el campo de acción (karma) para el jīva ".
 प्रकृति सद्भावे प्रमाणं अचेतना परार्था
 </details>
 
-
 ## कालः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -202,7 +206,6 @@ La naturaleza de (2) kala o tiempo se describe así:-
 स्यादित्याशङ्कापरिहाराय भगवानिति - कालशरीरको भगवान्कारणमिति न कारणद्वित्वमिति भाव:
 नित्यविभूतिसद्भावे प्रमाणमुक्तम् ।
 </details>
-
 
 ## शुद्ध-सत्त्वम्
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -285,7 +288,6 @@ Pero no causa cambios o modificación en el mundo trascendental (aprākritaloka)
 कलामुधूर्तादिमयश्चेत्यन्वयः।
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > +++(स्वयम्प्रकाशत्वम्←)+++“ज्ञानानन्दमया लोकाः” (पाञ्चरात्रम्),
@@ -346,7 +348,6 @@ es de la naturaleza de jñāna y dicha.
 ।
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > “कालं स पचते तत्र +++(द्रव्य-परिणामादिषु)+++  
@@ -398,11 +399,15 @@ El tiempo no es la causa [^f138] de cualquier cambio o modificación en el mundo
 तत्रत्यविकाराणां परसङ्कल्पविशेषमात्राधीनतया लीलाविभूतिविकारवत्कालविशेषनियमसापेक्षत्वं नास्तीत्यर्थः ।
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इत्यादिगळिले  
 त्रि-गुण--काल--शुद्ध-सत्त्व-रूपङ्गळ् आऩ त्रि-विधाचेतनङ्गळ्-उडैय स्वभावञ् चॊल्लिऱ्ऱु.
+</details>
+
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+इत्यादिषु त्रिगुणकालशुद्धसत्त्वरूपाणां त्रिविधाचेतनानां स्वभावोऽभ्यधायि ।
 </details>
 
 <details><summary>English</summary>
@@ -427,7 +432,6 @@ que pertenecen a tres clases de cosas no sintientes (Achetana).
 **“[[इत्यादिगळिलॆ|इत्यादिगळिले]]”** - इन्तह प्रमाणगळल्लि, त्रिगुण, काल, शुद्धसत्त्वरूपगळल्लिरुव, **“[[त्रिविधाचेतन ळुडैय|त्रिविधाचेतनङ्गळुडैय]]”** - हीगॆ मूरुविधवाद अचेतनगळ, **“[[स्वभावंसॊल्लित्तु|स्वभावञ् चॊल्लिऱ्ऱु]]”** - धर्मगळु हेळल्पट्टवु.
 
 </details>
-
 
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
@@ -461,7 +465,6 @@ que pertenecen a tres clases de cosas no sintientes (Achetana).
 माह - पुमान्नदेव इत्यादिना ।
 </details>
 
-
 [^f134]: Parama Saṁhitā: 2
 
 [^f135]: Viṣṇupurāṇa: 1-2-26
@@ -471,4 +474,3 @@ que pertenecen a tres clases de cosas no sintientes (Achetana).
 [^f137]: Pāñcarātra
 
 [^f138]: Mahābhārata: Śāntiparva 196-9
-

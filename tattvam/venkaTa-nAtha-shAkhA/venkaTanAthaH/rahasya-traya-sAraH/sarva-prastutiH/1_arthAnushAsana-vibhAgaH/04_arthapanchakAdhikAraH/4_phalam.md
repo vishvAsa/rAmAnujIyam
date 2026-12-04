@@ -19,6 +19,11 @@ El objetivo de logro.
 "सर्व-पापेभ्यो मोक्षयिष्यामि” ऎऩ्गिऱव् इडत्तिलुम् अनुसन्धेयम्.  
 </details>
 
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+फलस्वरूपं चतुर्थ्यन्तपदेषु द्वये नमसि, "सर्वपापेभ्यो मोक्षयिष्यामि" इत्यत्र चानुसन्धेयम् ।
+</details>
+
 <details><summary>English</summary>
 
 The Nature of the fruit to be attained or enjoyed  

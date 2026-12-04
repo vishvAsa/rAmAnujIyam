@@ -10,6 +10,11 @@ title = "१० मुक्ताः"
 प्रतिबन्धक-निवृत्तियाले आविर्-भूत--स्व-रूपम् आय् इरुक्कै.
 </details>
 
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+मुक्तानामितरेभ्यो भेदः प्रतिबन्धकनिवृत्त्याऽऽविर्भूतस्वरूपत्वम्।
+</details>
+
 <details><summary>English</summary>
 
 The difference between released souls and others is that  
@@ -76,11 +81,15 @@ by the removal of obstacles.
 मुक्तर्क्कित्यादिना.
 </details>
 
-
 ## स्थिति-भेदः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स्थिति-भेदम् पूर्वावधिय् उण्डाऩ आविर्-भावत्तुक्कु उत्तरावधिय्-अऩ्ऱिक्केय् इरुक्कै.
+</details>
+
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+स्थितिभेदः पूर्वावधिमत आविर्भावस्योत्तरावधिराहित्येनावस्थानम्।
 </details>
 
 <details><summary>English</summary>
@@ -125,12 +134,16 @@ will continue to be so without any end.
 पूर्वावधियिल्, कालतार तम्यम्।
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इवर्गळुक्कु अन्योऽन्यं स्थिति-भेदम्  
 आविर्-भावत्तिल् मुऱ्-पाडु--पिऱ्-पाडुगळाल् उण्डाऩ  
 मुऩ्ब्-उऱ्ऱवे+++(=प्राप्त)+++ऱ्ऱच्+++(=वृद्धिः)+++ चुरुक्कम्+++(=सङ्कोचः)+++.  
+</details>
+
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+एषामन्योन्यं स्थितिभेदः आविर्भावे पूर्वभावपरभावकृते पूर्वावधेराधिक्यन्यूनत्वे।
 </details>
 
 <details><summary>English</summary>
@@ -171,14 +184,17 @@ the mutual difference is their having attained the manifestation of their essent
 (सा.सं.) मुऩ्बऱ्ऱवेऱ्ऱच्चुरुक्कमिति.
 </details>
 
-
-
 ## प्रवृत्ति-भेदः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्रवृत्ति-भेदम् अनादि-कालम् इऴन्दु+++(=लुप्त्वा)+++ पॆऱ्ऱ  
 परिपूर्ण-भगवद्-अनुभव-जनित--प्रीति-कारितम् आऩ  
 यथाऽभिमत-कैङ्कर्य--तद्-विशेषङ्गळ्.  
+</details>
+
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+प्रवृत्तिभेदोऽनादिकालप्रहीणप्रतिलब्धपरिपूर्णभगवदनुभवजनितप्रीतिकारितयथाभिमतकैङ्कर्यविशेषाः।
 </details>
 
 <details><summary>English</summary>

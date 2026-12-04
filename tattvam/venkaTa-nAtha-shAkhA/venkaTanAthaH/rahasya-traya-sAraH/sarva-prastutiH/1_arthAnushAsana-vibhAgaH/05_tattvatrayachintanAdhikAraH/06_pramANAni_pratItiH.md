@@ -2,9 +2,15 @@
 title = "०६ प्रमाणानि, प्रतीतिः"
 
 +++
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इवैय् ऎल्लाम् +++(→स्वरूप-स्थिति-प्रवृत्तयः)+++ वस्तुक्कळ्-तोऱुम्+++(=प्रत्येकतया)+++ प्रमाण-प्रतिनियतम् आय् +++(भेदेन)+++ इरुक्कुम्. 
+</details>
+
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+इदं सर्वं प्रतिवस्तु प्रमाणप्रतिनियतं वर्तते ।
 </details>
 
 <details><summary>English</summary>
@@ -31,7 +37,6 @@ Todos estos tres: la naturaleza esencial (svarūpa), la continuación en el tiem
 </details>
 
 [^30]: Aḷavandār: Atmasiddhi and Rāmānuja’s Vaikuṇṭha gadyam.
-
 
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
@@ -74,8 +79,6 @@ Todos estos tres: la naturaleza esencial (svarūpa), la continuación en el tiem
 ूप्रमाणङ्गळि ।त्यादिना ॥।
 </details>
 
-
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इप् प्रमाणङ्गळ् वस्तुक्कळैक् काट्टुम् पोदु  
@@ -83,6 +86,11 @@ Todos estos tres: la naturaleza esencial (svarūpa), la continuación en el tiem
 स्व-रूप-निरूपक-धर्मङ्गळैयुम्,  
 निरूपित--स्व-रूप--विशेषणङ्गळैयुम्,  
 व्यापारङ्गळैयुङ् काट्टुम्.+++(4)+++
+</details>
+
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+प्रमाणानि वस्तुप्रदर्शनकाले तत्तद्वस्तूनां स्वरूपं स्वरूपनिरूपकधर्मान् निरूपितस्वरूपविशेषणानि व्यापारांश्च प्रदर्शयन्ति ।
 </details>
 
 <details><summary>English</summary>
@@ -109,7 +117,6 @@ y también sus actividades.
 
 इप्प्रमाणङ्गळ् वस्तुक्कळैक् काट्टुम् पोदु अव्वो वस्तुक्कळिऩ् स्वरूपत्तैयुम्, स्वरूपनिरूपकधर्मङ्गळैयुम्, निरूपितस्वरूपविशेषणङ्गळैयुम्, व्यापारङ्गळैयुङ् गाट्टुम्.
 </details>
-
 
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
@@ -152,6 +159,11 @@ y también sus actividades.
 
 अदिल् स्वरूपत्तै स्व-रूप--निरूपक-धर्मङ्गळाले  
 विशिष्टम् आगवे काट्टुम्.
+</details>
+
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+तस्य तत्र स्वरूपं स्वरूपनिरूपकधर्मैर्विशिष्टमेव प्रदर्शयन्ति ।
 </details>
 
 <details><summary>English</summary>
@@ -209,11 +221,15 @@ como dotada de los atributos que la definen.
 काट्टुम्, प्रदर्शयेत्।
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अन्द स्व-रूपत्तैच् चॊल्लुम् पोदु 
 अव्व्-ओ धर्मङ्गळैय् इट्ट्-अल्लदु सॊल्लव् ऒण्णादु.
+</details>
+
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+स्वरूपस्य प्रतिपादनावसरे तत्तद्धर्मापुरस्कारेण प्रतिपादनमशक्यम् ।
 </details>
 
 <details><summary>English</summary>
@@ -272,12 +288,15 @@ excepto en términos de los atributos respectivos.
 सॊल्लवॊण्णादु, वक्तु मशक्यं इवऱ्ऱै, स्वरूप निरूपकधर्मान्।
 </details>
 
-
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अवऱ्ऱैक् कऴित्तुप् पार्क्किल्  
 शश-विषाण तुल्यम् आम्.
+</details>
+
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+तान् परिहृत्य दर्शने शशविषाणतुल्यं भवति ।
 </details>
 
 <details><summary>English</summary>
@@ -304,7 +323,6 @@ como para hablar de los cuernos de una liebre.
 आदरॆ ई मेलिन उपदेशद उद्देशवेनॆम्बुवदन्नु तिळिसुत्ता, [[जीवाक्य, अटित्तु,|जीवात्म, अचित्तु,]] परमात्म, ई तत्त्व-त्रयगळ स्वरूप तिळियबेकादरॆ, आ [[ततत यगळ|तत्त्वत्रयगळ]] स्वरूप-निरूपक-धर्मगळ मूलकवागिये आदुदरिन्द, अन्तह स्वरूप-निरूपक-धर्मगळ उपदेशक्कागि हेळिद मातागिरुत्तदॆ.
 
 </details>
-
 
 <details><summary>४२तमाहोबिल-यतिः</summary>
 

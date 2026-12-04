@@ -2,6 +2,7 @@
 title = "०१ प्रयोजनम्"
 
 +++
+
 <details open><summary>विश्वास-प्रस्तुतिः (सं॰प॰)</summary>
 
 +++(चिद्-अचिद्-ईश्वरेषु भ्रान्ति-द्वयम् …)+++  
@@ -289,7 +290,6 @@ y el que gobierna sobre los dos (Iśvara).
 उक्तभ्रमाभिहति रहितबुद्धयः ॥१४॥
 </details>
 
-
 <details><summary>English</summary>
 
 CLASSIFICATION OF TATVAS OR REALS AND ITS USE:
@@ -309,6 +309,11 @@ Clasificación de tatvas o reales y su uso:
 आचार्यर्गळ् उपदेशित्तुप् पोरुगैक्क् अडिय्+++(=मूलम्)+++ ऎऩ्ऩ् ऎऩ्ऩिल्;  
 </details>
 
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+संबन्धोऽर्थपञ्चकं चेति षट्स्वर्थेषु ज्ञातव्येषु सत्सु एतदेकदेशभूतं तत्त्वत्रयं मुमुक्षुणा विशिष्य ज्ञातव्यमित्युपदिशतामाचार्याणामस्य संप्रदायस्य किं मूलमिति चेत् —
+</details>
+
 <details><summary>English</summary>
 
 It may be asked -  
@@ -326,7 +331,6 @@ Se puede preguntar -
 > que deberían ser conocidas, Las cinco verdades (Arthapañcaka)  
 > y la relación del alma y el cuerpo (que existe entre Dios y el mundo)?
 </details>
-
 
 <details><summary>विजय-राघवः (क) - अवतारिका [यान्त्रिकम्]</summary>
 
@@ -403,8 +407,6 @@ Se puede preguntar -
 विशिष्य तत्वत्रयोपदेशस्य मूलमिति भावः इत्तैनिऩैत्तु एतन्महाविरोधिप्रथमनिरसनमभिप्रेत्य
 </details>
 
-
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अदुक्क् अडि प्रकृत्य्-आत्म-भ्रममुम्  
@@ -412,6 +414,11 @@ Se puede preguntar -
 इदुक्कु निदानम् आऩ **अनीश्वर-वाद-रुचियुम्**  
 आगिऱ महा-विरोधिगळै  
 मुऱ्+++(←न्)+++-‌पडक्क्+++(=स्पर्शम्)+++ **अऴिक्क प्राप्तम्** आगै.+++(4)+++
+</details>
+
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+अस्य मूलं प्रकृत्यात्मभ्रम-स्वतन्त्रात्मभ्रम-तन्निदानानीश्वरवादरुचिरूपाणां महाविरोधिनां प्रथमतो निरसनस्य प्राप्तत्वमेव ।
 </details>
 
 <details><summary>English</summary>
@@ -512,12 +519,16 @@ porque estos **son** grandes obstáculosa mokṣa.
 मुऱ्पडक्कऴिक्क, प्राप्त मागै इत्यनेनान्वयः ।
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इत्तै निऩैत्तु  
 भोक्तृ-भोग्य-नियन्तृ-रूपत्ताले  
 शास्त्रङ्गळिले तत्व-विवेकम् पण्णुगिऱदु.
+</details>
+
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+एतदभिप्रेत्यैव भोक्तृभोग्यनियन्तृरूपेण शास्त्रेषु तत्त्वविवेकः क्रियते ।
 </details>
 
 <details><summary>English</summary>

@@ -1,6 +1,7 @@
 +++
 title = "१३ महत्त्वम्, सिद्धिः"
 +++
+
 ## सर्व-मन्त्रान्तर्भावः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -24,7 +25,6 @@ title = "१३ महत्त्वम्, सिद्धिः"
 इत्य्-उक्तत्वाद्
 </details>
 
-
 <details><summary>विषयः</summary>
 
 अष्टाक्षरः
@@ -47,7 +47,6 @@ Como **se afirma** en el śloka:
 es decir, los Vedas, a saber, Rik, Yajus, Saman y así también Atharvan y otras colecciones de palabras". 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 ‘‘ऋचो यजूँषि सामानि तथैवाथर्वणानि च । सर्वमष्टाक्षरान्तस्स्थं यच्चान्यदपि वाङ्मयं’’(नारदीय-कल्पः १-९) ऎऩ्गैयाल्
@@ -57,7 +56,6 @@ es decir, los Vedas, a saber, Rik, Yajus, Saman y así también Atharvan y otras
 
 इप्पडि व्यापकमन्त्रान्तरार्थङ्गळ् मूलमन्त्रत्तिऩ् एकदेशमाऩवळवऩ्ऱिक्के सर्ववेदङ्गळुम् स्मृतीतिहासादिरूपमाऩ सर्ववाङ्मयमुम् तदर्थङ्गळुम् अष्टाक्षरान्तर्गतङ्गळागैयाले इदुवे मुमुक्षुक्कळुक्कु सर्वापेक्षितार्थप्रकाशकमामॆऩ्गिऱार् ऋचो यजूँषि इत्यादियाल्। 
 </details>
-
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -70,7 +68,6 @@ es decir, los Vedas, a saber, Rik, Yajus, Saman y así también Atharvan y otras
 अयं श्रीमद्-अष्टाक्षर एव  
 मुमुक्षूणां तत्त्व-हितानुबन्धि--सर्वापेक्षित-प्रकाशकः । 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -85,7 +82,6 @@ como se **declara** en el mismo,
 Este Aṣṭākṣara **es**, por sí mismo, la **revelación** de todo lo que **es deseado** por el **aspirante** a Mukti,  
 en relación con el tattva (Verdad) y hita (el medio o upāya para **alcanzar** la meta). 
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -164,7 +160,6 @@ Una sola **expresión** de este mantra **es** igual a una **repetición** de tod
 समभिव्याहारत्ताल्
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इदिऩ्-उडैय सकृद्-उच्चारणम् सर्व-वेद-जप-तुल्यम्।
@@ -175,7 +170,6 @@ Una sola **expresión** de este mantra **es** igual a una **repetición** de tod
 अस्य सकृद्-उच्चारणं सर्व-वेद-जप-तुल्यम् ।
 </details>
 
-
 <details><summary>English</summary>
 
 A single **utterence** of it **is** equal to frequent **repetitions** of all the vedas.
@@ -185,7 +179,6 @@ A single **utterence** of it **is** equal to frequent **repetitions** of all the
 
 Una sola **expresión** de ella **es** igual a **repeticiones** frecuentes de todos los Vedas.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -221,14 +214,12 @@ Una sola **expresión** de ella **es** igual a **repeticiones** frecuentes de to
 [[P314]] इत्य्-उक्तेः 
 </details>
 
-
 <details><summary>विषयः</summary>
 
 अष्टाक्षरः
 </details>
 
 <details><summary>English</summary>
-
 
 Though, as **stated** in the śloka: 
 
@@ -261,8 +252,6 @@ Aunque, como **declaró** en el śloka:
 (सा.प्रः) जपतामपि भिक्षुकत्वदर्शनादृष्टफलस्याप्यसाधकस्य मोक्षसाधकत्वं दूरनिरस्तमित्यत्र कारीर्यादिष्विवाधिकारि वैगुण्याद्वा, विश्वासतारतम्याद्वा, प्रबलप्रारब्धकर्मणा फलप्रतिबन्धाद्वा, कर्तुरपेक्षाभावाद्वा फलादर्शनमिति न सर्वफलसाधनत्वस्य बाध इत्याह - यस्य यावानित्यादिना - नन्वष्टाक्षरप्रभावस्य अपरिच्छिन्नत्वमयुक्तम् ।
 </details>
 
-
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तन्-दाम् विश्वास-तारतम्यत्तुक्क् ईड् आग  
@@ -277,7 +266,6 @@ Aunque, como **declaró** en el śloka:
 सिद्धि-तारतम्य-भावे ऽपि  
 महा-विश्वासवत्सु +अयं श्रीमन्त्रो ऽनवच्छिन्न-प्रभावो वर्तते । 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -294,7 +282,6 @@ the potency (of the mantra) **is** boundless (incapable of **being** measured) i
 **variando** según los grados de fe,  
 La potencia (del mantra) **es** ilimitada (incapaz de **ser** medida) en el caso de aquellos que **tienen** una gran e intensa fe (mahā visvāsa) en él.  
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -348,7 +335,6 @@ Ya que en ese śloka (100)
 por quien **es** imposible **medir** su potencia,  
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 इश्श्लोकत्तिल् इऩ्ऩाराल् परिच्छेदिक्कवॊण्णादॆऩ्ऱु विशेषियामैयाले 
@@ -364,7 +350,6 @@ por quien **es** imposible **medir** su potencia,
 इस् श्लोकत्तिल् इति - इऩ्ऩाराल्, एतादृशैः परिच्छेदिक्कवॊण्णादु, परिच्छेत्तुमशक्यम् - ऎऩ्ऱु, इति ।  
 विशेषियामैयाले, ईश्वरव्यावर्तकविशेषणाभावेन सामान्यत उक्तत्वादिति भावः ।
 </details>
-
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -383,7 +368,6 @@ por quien **es** imposible **medir** su potencia,
 
 इत्य्-उक्त-रीत्या
 </details>
-
 
 <details><summary>English</summary>
 
@@ -420,7 +404,6 @@ y **propagaron** (por precepto y práctica) la Escritura
 सिङ्गामै, न्यूनताराहित्येन - कार्त्स्न्येनेति यावत् - विरित्तवऩ्, विस्तारितवान् ।
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इत्-तिरु-मन्त्रत्तुक्कु प्रवर्तकऩुम् आय्  
@@ -431,7 +414,6 @@ y **propagaron** (por precepto y práctica) la Escritura
 
 अस्य श्रीमन्त्रस्य प्रवर्तक-भूतः प्रतिपाद्य-भूतश् च  
 </details>
-
 
 <details><summary>English</summary>
 
@@ -445,7 +427,6 @@ incluso Nārāyaṇa quien **propagó** este mantra,
 que **es** el sujeto de este mantra
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 इत्तिरु मन्त्रत्तुक्कु प्रवर्तकऩुमाय् प्रतिपाद्यऩुमायिरुक्किऱ
@@ -455,7 +436,6 @@ que **es** el sujeto de este mantra
 
 (सा.विः) सर्ववेदान्तप्रवर्तकत्वेन तदन्तर्गत श्रीमदष्टाक्षरस्यापि प्रवर्तक इति भावः ।
 </details>
-
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -523,7 +503,6 @@ y que **es**, por naturaleza, **omnisciente**
 वेदान्तः - तस्मिन् वेदान्ते वैत्त मन्दिरत्तै, रहस्युपदेष्टव्य सर्वेश्वरम्
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इदिऩ् प्रभावत्तै परिच्छेद-योग्यम् अऩ्ऱ् 
@@ -535,7 +514,6 @@ y que **es**, por naturaleza, **omnisciente**
 
 एतत्-प्रभावं परिच्छेदायोग्यतया जानातीत्य् एतावद् एव । 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -584,7 +562,6 @@ que incluso (este) Nārāyaṇa **sabe** que su potencia
 एनं सार्थं प्राप्तवान् श्रीपरकाल-सूरिर् अपि
 </details>
 
-
 <details><summary>English</summary>
 
 Tirumaṅgai Alvar who **was initiated** into this mantra and its meaning  
@@ -600,12 +577,10 @@ por el **vidente** de este mantra (Bhagavān),
 que **es** también su deidad,  
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 इम् मन्त्रत्तुक्कु द्रष्टावाय् देवतैयुमाऩवऩ् पक्कलिले इत्तै सार्थमागप्पॆऱ्ऱ तिरुमङ्गैयाऴ्वार् 
 </details>
-
 
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
@@ -616,7 +591,6 @@ que **es** también su deidad,
 
 ईश्वरसङ्कल्पानुरोधेनानवच्छिन्नफलप्रापकतया तन्न्यायविषयत्वात् - द्रष्टावुमाय्, ऋषिरित्यर्थः - इत्तै, एतन्मन्त्रम् ।
 </details>
-
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -656,13 +630,10 @@ que **forman** la riqueza de los brahmanes,
 **serás feliz**".
 </details>
 
-
-
 <details><summary>मूलम्</summary>
 
 ’’अन्दणर् माट्टन्दिवैत्त मन्दिरत्तै मन्दिरत्ताल् मऱवादॆऩ्ऱुम् वाऴुदियेल् वाऴलाम्’’(तिरुनॆडुन्दाण्डगम् ४) ऎऩ्ऱरुळिच्चॆय्दार्।  
 </details>
-
 
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
@@ -702,7 +673,6 @@ que **forman** la riqueza de los brahmanes,
 (सा।सं :) मन्दिरत्ताल्, श्रीमदष्टाक्षरेण मऱवादॆऩ्ऱुम् वाऴुदियेल् , अप्रमत्तस्सन् अनन्य
 प्रयोजनतया नित्यमनुभवितुं शक्तश्चेत् वाऴलाम्, मुक्तस्सन् सुखं स्यातुं शक्यमित्यर्थः ।
 </details>
-
 
 ## अष्टत्व-स्तुतिः
 <details open><summary>विश्वास-प्रस्तुतिः (त॰प॰)</summary>
@@ -773,7 +743,6 @@ que **está** más allá de los ocho rasas,
 es decir, el estado emocional **llamado** sānti o serenidad de espíritu.
 </details>
 
-
 <details><summary>मूलम् (त॰प॰)</summary>
 
 ऎट्टुमामूर्त्ति यॆण् कण्णनॆण्डिक्  
@@ -814,8 +783,6 @@ EXPLANATION OF TAMIL VERSE -
 EXPLICACIÓN DEL VERSO TAMIL - 
 </details>
 
-
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सर्व-कारण-भूतऩुम् आय्
@@ -825,7 +792,6 @@ EXPLICACIÓN DEL VERSO TAMIL -
 
 सर्व-कारण-भूतस्य
 </details>
-
 
 <details><summary>English</summary>
 
@@ -837,12 +803,10 @@ EXPLICACIÓN DEL VERSO TAMIL -
 (Él) que **es** la causa (última) de todo
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 सर्वकारणभूतऩुमाय्
 </details>
-
 
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
@@ -872,7 +836,6 @@ EXPLICACIÓN DEL VERSO TAMIL -
 (सा।प्रः) अवतारिकायां भगवद्विशेषणाभ्यां ऎऩ्ऱ ऎण्गुणत्तोऩ् इत्यन्तस्यार्थो वर्णितः ।
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अखिल-हेय-प्रत्यनीक-- कल्याणैक-तानऩुम् आऩ 
@@ -882,7 +845,6 @@ EXPLICACIÓN DEL VERSO TAMIL -
 
 अखिल-हेय-प्रत्यनीक-- कल्याणैक-तानस्य
 </details>
-
 
 <details><summary>English</summary>
 
@@ -895,7 +857,6 @@ and **is**, at the sametime, the abode of all auspicious qualities -
 y que **se opone** a todo lo que **tenga** la naturaleza de mancha  
 y **es**, al mismo tiempo, la morada de todas las cualidades auspiciosas -
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -918,7 +879,6 @@ y **es**, al mismo tiempo, la morada de todas las cualidades auspiciosas -
 [[P315]] सर्वेश्वरस्य प्रतिपादकं श्रीमद्-अष्टाक्षरम् अनुसंदधानानां महा-मतीनाम् 
 </details>
 
-
 <details><summary>English</summary>
 
 To those great and wise men who **meditate** on the sacred aṣṭākṣara,  
@@ -930,7 +890,6 @@ which **treats** of the Supreme Ruler,
 A esos grandes y sabios hombres que **meditan** en el sagrado aṣṭākṣara,  
 que **trata** del Gobernante Supremo,
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -960,7 +919,6 @@ que **trata** del Gobernante Supremo,
 गाथार्थमाह - आकाशादीति - अहङ्कारादीत्यादिशब्देन पञ्चतन्मात्रग्रहणम्
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 आत्मगुणादिगळिलुम् अष्टैश्वर्यादिगळिलुम् 
@@ -970,7 +928,6 @@ que **trata** del Gobernante Supremo,
 
 आत्म-गुणादिष्व् अष्टैश्वर्यादिषु च 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -982,12 +939,10 @@ que **trata** del Gobernante Supremo,
 (a estos grandes hombres) entre las virtudes espirituales, las ocho formas de riqueza y similares
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 आत्मगुणादिगळिलुम् अष्टैश्वर्यादिगळिलुम् 
 </details>
-
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -999,8 +954,6 @@ que **trata** del Gobernante Supremo,
 यथा-मनोरथं दुर्लभं किम् अपि नास्तीत्य् उच्यते ऽनया गाथया । 
 </details>
 
-
-
 <details><summary>English</summary>
 
 whatever is desired by them **is never** beyond their reach. 
@@ -1011,7 +964,6 @@ whatever is desired by them **is never** beyond their reach.
 todo lo que **desean**  
 **nunca** está fuera de su **alcance**.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -1051,18 +1003,15 @@ quien **obtuvo** el don de **tener** ocho cuerpos,
 a saber, los cinco elementos (bhutas-tierra, agua, fuego, aire y éter o espacio), la luna y el sol y el hombre que realiza un yajña o sacrificio;
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 (ऎट्टुमामूर्त्ति) आकाशादिभूतङ्गळैन्दुम्, चन्द्रादित्यर्गळुम्, यजमानऩुन्दऩक्कु मूर्तिगळाग वरम् पॆऱ्ऱु अष्टमूर्तियॆऩ्ऱु पेर् पॆऱ्ऱ रुद्रऩ्, 
 </details>
 
-
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
 वरम् पॆऱ्ऱु इति । इदऩाल् रुद्रऩुडैय अष्टमूर्तित्वम् परोपाधिकमेयॊऴिय निरुपाधिकमऩ्ऱॆऩ्ऱु सूचितम्। 
 </details>
-
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1085,7 +1034,6 @@ the eight-eyed refers to Brahma who has eight eyes because of his four faces;
 el de ocho ojos **se refiere** a Brahma, que **tiene** ocho ojos debido a sus cuatro caras;
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 (ऎण्गण्णऩ्) चतुर्मुखऩागैयाले ऎट्टुक्कण्णुडैय ब्रह्मा, 
@@ -1097,9 +1045,6 @@ el de ocho ojos **se refiere** a Brahma, que **tiene** ocho ojos debido a sus cu
 रुद्र ऎण् कण्णऩ्, अष्टनयनं चतुर्मुखम् ।
 </details>
 
-
-
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 (ऎण्डिक्कु) ऎट्टु दिक्कुगळ्, 
@@ -1109,7 +1054,6 @@ el de ocho ojos **se refiere** a Brahma, que **tiene** ocho ojos debido a sus cu
 
 "अष्ट-दिशः" [प्राच्यादीः] अष्टौ दिशाः । 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -1121,12 +1065,10 @@ the eight quarters;
 los ocho cuartos;
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 (ऎण्डिक्कु) ऎट्टु दिक्कुगळ्, 
 </details>
-
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1137,8 +1079,6 @@ los ocho cuartos;
 
 “अष्ट-पालान् ” – इन्द्रादयो ऽष्ट-दिक्-पालकाः; तान् । 
 </details>
-
-
 
 <details><summary>English</summary>
 
@@ -1161,7 +1101,6 @@ los ocho guardianes de los ocho cuartos como Indra,
 अष्टस्वामिनः - इन्द्राद्यष्टपालकानित्यर्थः रुद्रस्य पूर्वमुक्तत्वेऽपीन्द्रादिसहयोगक्षेमत्वेन सृष्टत्वमभिप्रेत्य
 दिक्पालकवर्गान्तर्गतत्वेन पुनरुक्तिः ऎण् प्रकृति, अष्टा प्रकृतीः ।
 </details>
-
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1194,7 +1133,6 @@ los ocho prakṛtis **son** los ocho tattvas o reales como avyakta, mahat y aha�
 पञ्चतन्मात्राणि चेत्यर्थः ऎट्टुमावरैगळ् अष्टौमहापर्वतान् ।
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 (ऎट्टु-मा-वरैगळ्) ऎट्टु कुल-पर्वतङ्गळ्, 
@@ -1204,7 +1142,6 @@ los ocho prakṛtis **son** los ocho tattvas o reales como avyakta, mahat y aha�
 
 "अष्ट महा-पर्वतान्" - अष्ट कुल-पर्वतान्
 </details>
-
 
 <details><summary>English</summary>
 
@@ -1216,12 +1153,10 @@ the eight great mountains means the eight chief mountain ranges (They are Himav�
 las ocho grandes montañas **significan** las ocho cadenas montañosas principales (que **son** Himavān, Vishada, Vindhya, Mālyavān, Pāriyātraka. Mandara. Malaya y Meru.);
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 (ऎट्टुमावरैगळ्) ऎट्टु कुलपर्वतङ्गळ्, 
 </details>
-
 
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
@@ -1261,7 +1196,6 @@ las ocho grandes montañas **significan** las ocho cadenas montañosas principal
 (सा.सं:) ऎट्टु कुलपर्वतङ्गळ्, “हिमवान्निषधो विन्ध्यो माल्यवान् पारियात्रकः । मन्दरो मलयश्चेति मेरुणाष्टौ प्रकीर्तिता” इत्युक्ताः - ऎण्गुणत्तोऩ् इत्युक्तम् “अपहतपाप्मेति” श्रुत्यनुसाराद्विशदयति - कर्मवश्यत्वेत्यादिना - क्षुदितिशब्देन विजिघत्सा शब्दार्थ उक्तः ।
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 (ईऩ्ऱव् ऎण्-गुणत्तोऩ्) इवैयॆल्लात्तैयुम् सृष्टित्त गुणाष्टक-विशिष्टऩ् आऩ परमात्मा 
@@ -1272,7 +1206,6 @@ las ocho grandes montañas **significan** las ocho cadenas montañosas principal
 "सृष्टवतो ऽष्ट-गुणकस्य " -  
 इदं सर्वं सृष्टवान् गुणाष्टक-विशिष्टः परमात्मा 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -1289,7 +1222,6 @@ las ocho grandes montañas **significan** las ocho cadenas montañosas principal
 (ईऩ्ऱवॆण्गुणत्तोऩ्) इवैयॆल्लात्तैयुम् सृष्टित्त गुणाष्टकविशिष्टऩाऩ परमात्मा 
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इवऩुक्कु ऎट्टु गुणङ्गळ् ऎऩ्गिऱदु;  
@@ -1303,8 +1235,6 @@ las ocho grandes montañas **significan** las ocho cadenas montañosas principal
 
 अस्याष्टौ गुणा इत्य् उच्यन्ते – कर्म-वश्यत्व-- जरा-मरण-शोक-क्षुत्-पिपासानां राहित्यानि, नित्य-भोग्यवत्त्वं, संकल्पित-निर्वाहन-सामर्थ्यं च । 
 </details>
-
-
 
 <details><summary>English</summary>
 
@@ -1326,7 +1256,6 @@ Sus ocho cualidades **son**
 (8) omnipotencia o la capacidad de **lograr** lo que Él **desee**;
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 इवऩुक्कु ऎट्टु गुणङ्गळॆऩ्गिऱदु; कर्मावश्यत्व जरामरणशोकक्षुत्पिपासैगळऩ्ऱिक्केयॊऴिगैयुम्, नित्यङ्गळाऩ भोग्यङ्गळैयुडैयऩागैयुम्, निऩैत्तु मुडिक्कवल्लऩागैयुम् 
@@ -1341,7 +1270,6 @@ Sus ocho cualidades **son**
 
 ऒऴिगै तेजिष्टतयावस्थानं नित्यङ्गळाऩ भोग्यङ्गळुडैयऩागै इति सत्यकामशब्दार्थः - प्रतिपादनम्, अन्येभ्यः प्रतिपत्तिजननम् ।
 </details>
-
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1360,7 +1288,6 @@ Sus ocho cualidades **son**
 सार्थं श्रुत्वा ऽनुसंदधताम्  
 अष्टाङ्ग-बुद्धिमताम् अनन्यानां प्रतिबुद्धानाम् । 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -1386,12 +1313,10 @@ cual **es** el mantra principal
 entre aquellos que **tratan** de Bhagavān.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 (ऎट्टॆणुमॆण्गुणमदियोर्क्कु) इप्पडिप्पट्ट सर्वेश्वरऩुक्कु प्रधानमन्त्रमाऩ तिरुवष्टाक्षरत्तै सार्थमागक् केट्टनुसन्धिक्कुम् अष्टाङ्गबुद्धियुडैयवनन्यराऩ प्रतिबुद्धर्क्कु, 
 </details>
-
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1447,7 +1372,6 @@ el **conocimiento** de la Verdad -
 estas **son** las ocho cualidades de la **comprensión**".
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 बुद्धिक्कु ऎट्टङ्गङ्गळावऩ; ‘‘ग्रहणं धारणञ्चैव स्मरणं प्रतिपादनम् । ऊहोऽपोहोऽर्थविज्ञानं तत्त्वज्ञानञ्च धीगुणाः’’() ऎऩ्गिऱवै 
@@ -1487,8 +1411,6 @@ estas **son** las ocho cualidades de la **comprensión**".
 (सा।संः) अर्थविज्ञानम्, अर्थसविकल्पकं तत्त्वज्ञानम् अर्थयाथात्म्यज्ञानम् - दुःखविघातास्त्रय -
 ई यनेन आस्थास्वास्थ्य प्रज्ञा च गृह्यते
 </details>
-
-
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1555,7 +1477,6 @@ y la flor de la verdad
 Estos ocho tipos de flores **son** muy **agradables** a Viṣṇu.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 (ऎट्टुमामलर्) ‘‘अहिंसा प्रथमं पुष्पं पुष्पमिन्द्रिय निग्रहः । सर्वभूतदया पुष्पं क्षमा पुष्पं विशेषतः ॥ ज्ञानं पुष्पं तपः पुष्पं ध्यानं पुष्पं तथैव च । सत्यमष्टविधं पुष्पं विष्णोः प्रीतिकरं भवेत्’’() ऎऩ्गिऱ पुष्पङ्गळ्। 
@@ -1591,7 +1512,6 @@ Estos ocho tipos de flores **son** muy **agradables** a Viṣṇu.
 प्रथमं पुष्पम्" इत्युक्त पुष्पाणि ऎण्चित्ति अष्टौसिद्धयः
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 (ऎण् सिद्धि) 
@@ -1616,7 +1536,6 @@ Estos ocho tipos de flores **son** muy **agradables** a Viṣṇu.
 इत्य्-उक्ता  अष्ट सिद्धयः ।
 </details>
 
-
 <details><summary>English</summary>
 
 The eight siddhis **are**  
@@ -1638,7 +1557,6 @@ el **~~conocimiento de~~** (inferencia de) palabras,
 que en el cuerpo, **provocada** por los animales, y eso debido a la (ira de los) dioses, como la tormenta y el relámpago;  
 la posesión de amigos y la caridad.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -1675,8 +1593,6 @@ la posesión de amigos y la caridad.
 ऎट्टॆट्टॆण्णुम् कलै, अष्टसङ्ख्यावच्छिन्नाष्टसङ्ख्याभिस्सङ्ख्याताश्चतुष्षष्ठिकला इत्यर्थः
 ऎट्टिरदम् अष्टौ रसाः ।
 </details>
-
-
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1718,7 +1634,6 @@ la posesión de amigos y la caridad.
 इत्य्-उक्ता  अष्टविधा भक्तयः ।
 </details>
 
-
 <details><summary>English</summary>
 
 The eight forms of devotion are the following :-
@@ -1752,7 +1667,6 @@ Las ocho formas de devoción **son** las siguientes: -
 > (8) y **no considerarme** como uno de quien se **pueden tener** beneficios mundanos.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 ‘‘मद्भक्त जनवात्सल्यं पूजायाञ्चानुमोदनम् । मत्कथाश्रवणे भक्तिः स्वरनेत्राङ्गविक्रिया ॥ स्वयमाराधने यत्नो ममार्थेडंभवर्जनम् । ममानुस्मरणं नित्यं यच्च मां नोपजीवति ॥ भक्तिरष्टविधा ह्येषा ’’(भारतम् आश्वमेधिकम् ११६-२३)
@@ -1777,7 +1691,6 @@ Las ocho formas de devoción **son** las siguientes: -
 स्वयमेव विवृणोति - सर्वकारणभूतऩुमाय् इति
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 (ऎट्टु योगाङ्गम्) योगाङ्गम् आगच् चॊल्लप्-पट्ट यम-नियमादिगळ्,
@@ -1797,7 +1710,6 @@ The eight aṅgas of yoga are yama, niyama and the rest (āsana, prāṇāyāma,
 
 Los ocho aṅgas del yoga **son** yama, niyama y los demás (āsana, prāṇāyāma, pratyāhāra, dhyāna, dhāraṇa y samādhi);
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -1892,7 +1804,6 @@ la **consecución** de cualquier cosa **que se desee**,
 y el éxito por simplemente **deseándolo**.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 (ऎण्सॆल्वम्) ‘‘अणिमा महिमा च तथा लघिमा गरिमा वशित्वमैश्वर्यम् । प्राप्तिः प्राकाम्यञ्चेत्यष्टैश्वर्याणि योगयुक्तस्य’’(साङ्ख्य-कारिका) ऎऩ्गिऱ विभूतिकळ्, 
@@ -1954,7 +1865,6 @@ y el éxito por simplemente **deseándolo**.
 इच्छायां सत्यामप्यात्मगुणाद्यलाभे बीजमाह -
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 (ऎट्टु मा-गुणम्)  
@@ -1966,7 +1876,6 @@ y el éxito por simplemente **deseándolo**.
 "अष्ट महागुणाः" मुक्तदशायामाविर्भवत् गुणाष्टकम् 
 </details>
 
-
 <details><summary>English</summary>
 
 The eight great qualities **are** those which **manifest** themselves after mukti  
@@ -1976,7 +1885,6 @@ The eight great qualities **are** those which **manifest** themselves after mukt
 
 Las ocho grandes cualidades **son** aquellas que **se manifiestan** después de mukti.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -1997,7 +1905,6 @@ Las ocho grandes cualidades **son** aquellas que **se manifiestan** después de 
 “दया सर्वभूतेषु क्षान्तिरनसूयाशौच मनायासोमङ्गलमकार्पण्यमस्पृहा” ऎऩ्ऱु गौतम सॊऩ्ऩ
 गुणाष्टक मागवुमाम् -ऎट्टिरदम्, रसः इरदम्
 </details>
-
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2077,7 +1984,6 @@ Ellos **son**:-- derecho al **conocimiento**, buen **nacimiento**, **control** d
 " अष्टाष्टक संख्याक-कलाः " - चतुष्-षष्टि-संख्याः कलाः । 
 </details>
 
-
 <details><summary>English</summary>
 
 Eight times eight kalās are the sixty four arts and crafts. 
@@ -2088,12 +1994,10 @@ Eight times eight kalās are the sixty four arts and crafts.
 Ocho por ocho kalās **son** las sesenta y cuatro artes y oficios.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 (ऎट्टॆट्टॆणुम्गलै) चतुष्षष्टिकलैगळ्, 
 </details>
-
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2113,8 +2017,6 @@ Ocho por ocho kalās **son** las sesenta y cuatro artes y oficios.
 इत्य्-उक्तेभ्यो रसेभ्यो ऽष्टभ्योऽधिकः शान्तिरसः । 
 </details>
 
-
-
 <details><summary>English</summary>
 
 The eight rasas are sṛṅgāra (love), vīra (heroism), karuṇa, (pathos); adbhuta (wonder); hāsya (humour); bhayānaka, (terror or fear) bībhatsa (the grotesque or gruesome) and raudra (anger). The ninth is śanti. 
@@ -2125,7 +2027,6 @@ The eight rasas are sṛṅgāra (love), vīra (heroism), karuṇa, (pathos); ad
 Los ocho rasas **son** sṛṅgāra (amor), vīra (heroísmo), karuṇa (patetismo); adbhuta (maravilla); hāsya (humor); bhayānaka, (terror o miedo), bībhatsa (lo grotesco o espantoso) y raudra (ira). El noveno **es** śanti.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 (ऎट्टिरदमेलदुवुम्) ‘‘शृङ्गारवीरकरुणाद्भुतहास्यभयानकाः । बीभत्सरौद्रौ च रसाः’’ ऎऩ्गिऱ रसङ्गळॆट्टुक्कुम् मेलाऩ शान्तिरसम्
@@ -2135,7 +2036,6 @@ Los ocho rasas **son** sṛṅgāra (amor), vīra (heroísmo), karuṇa (patetis
 
 ऎट्टिरदम् - ऎट्टुरसम्, 
 </details>
-
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2151,7 +2051,6 @@ Los ocho rasas **son** sṛṅgāra (amor), vīra (heroísmo), karuṇa (patetis
 अनवाप्यं किम् अपि नास्ति । 
 </details>
 
-
 <details><summary>English</summary>
 
 Among these, there **is** nothing which he **cannot have** at his **desire**. 
@@ -2162,7 +2061,6 @@ Among these, there **is** nothing which he **cannot have** at his **desire**.
 Entre estos, **no hay** nada que él **no pueda tener** según su **deseo**.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 इवैयॆल्लाम्, (ऎट्टिऩवे) इवऱ्ऱिलिवऩुक्किच्छैयुळ्ळबोदु ऎट्टादवैयॊऩ्ऱुमिल्लै। 
@@ -2172,8 +2070,6 @@ Entre estos, **no hay** nada que él **no pueda tener** según su **deseo**.
 
 (सा। दी:) ऎट्टादवैयॊऩ्ऱुमिल्लैयॆऩ्ऱत्तै उपपादिक्किऱार्।
 </details>
-
-
 
 ## फल-वैकल्यम्
 
@@ -2189,7 +2085,6 @@ Entre estos, **no hay** nada que él **no pueda tener** según su **deseo**.
 अनुसंधाने श्रद्धा-वैधुर्यात् । 
 </details>
 
-
 <details><summary>English</summary>
 
 The imperfect development of spiritual qualities  
@@ -2201,7 +2096,6 @@ The imperfect development of spiritual qualities
 El **desarrollo** imperfecto de las cualidades espirituales  
 **resulta** de la falta de seriedad en la **meditación**.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -2235,10 +2129,14 @@ El **desarrollo** imperfecto de las cualidades espirituales
 भ्रमश्चाविद्या -
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अष्टैश्वर्यादिगळुम् वाराद् ऒऴिगिऱदु उपेक्षैयाले। 
+</details>
+
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+अष्टैश्वर्यादीनामप्यप्राप्तिरुपेक्षया।
 </details>
 
 <details><summary>English</summary>
@@ -2251,7 +2149,6 @@ The inability to attain the right forms of wealth is due to neglect.
 La incapacidad de **alcanzar** las formas adecuadas de riqueza  
 se debe a la **negligencia**.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -2275,7 +2172,6 @@ se debe a la **negligencia**.
 इच्छायाः न्यूनत्वात् । 
 </details>
 
-
 <details><summary>English</summary>
 
 The delay in the **release** from saṁsāra  
@@ -2292,7 +2188,6 @@ El **retraso** en la **liberación** del saṁsāra
 
 कडुग संसारम् निवर्तियादॊऴिगिऱदु इसैविल् कुऱैयाले। 
 </details>
-
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2330,7 +2225,6 @@ Por eso **ha sido declarado**
 > "El mantra namo Nārāyaṇa - **asegura** todo lo **que se desee**."
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 आगैयालेयिऱे ‘‘नमो नारायणायेति मन्त्रस्सर्वार्थ साधकः’’(नारदीयम् १-४१) ऎऩ्गिऱदु।  
@@ -2359,4 +2253,3 @@ Por eso **ha sido declarado**
 राहित्यं सन्मार्गानतिलङ्घित्वं विषयप्रावण्यादि दूरगत्वं च वदन् मूलमन्त्रव्याख्यानं निगमयति -
 अविद्येति
 </details>
-

@@ -39,12 +39,10 @@ Se **ha dicho**:
 En tres días, tres quince días, tres meses o tres años ".  
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 ‘‘अत्युत्कटैः पुण्यपापैरिहैव फलमश्नुते’’(विहगेन्द्रसंहिता) ऎऩ्गिऱ कणक्किले
 </details>
-
 
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
@@ -103,7 +101,6 @@ En tres días, tres quince días, tres meses o tres años ".
 वरम् अतोऽपि कर्मणां भगवत्-प्रीति-जनन-द्वारा कर्मोत्पत्तिः। 
 </details>
 
-
 <details><summary>English</summary>
 
 In the same way, it has been said, 
@@ -125,7 +122,6 @@ Aparte de los que **han comenzado** a **producir** sus frutas (PRARABDHA),
 Mientras que Prapatti (Sadhyabhakti) **es** superior a Bhakti  
 y **destruye** incluso aquellos pecados que **han comenzado** a **operar** (prarabdha) ".
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -156,6 +152,11 @@ y **destruye** incluso aquellos pecados que **han comenzado** a **operar** (prar
 
 प्रारब्धङ्गळैयु गूडव् अमुक्कित्  
 तऩ् फलत्तैक् कॊडुक्कव् अऱ्ऱ्+++(=अलं)+++ आऩ प्रपत्तियैप् पण्णिऩवऩुक्कु 
+</details>
+
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+प्रारब्धान्यपि अभिभूय स्व-फलं दातुं समर्थां प्रपत्तिं कृतवते
 </details>
 
 <details><summary>English</summary>
@@ -195,7 +196,6 @@ y **produce** el fruto de su propia **actuación**.
 
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > विद्यान्तर-न्यायत्ताले उत्तर-पूर्वाघङ्गळुम्,  
@@ -224,7 +224,6 @@ y **produce** el fruto de su propia **actuación**.
 
 </details>
 
-
 <details><summary>English</summary>
 
 As has been stated in regard to other vidyās (forms of meditation: upāsana),  
@@ -242,7 +241,6 @@ Prapatti, que **es** superior a ellos como un Vidyā **destruye** (incluso) el *
 para que **no continúe** el próximo instante, al día siguiente o la próxima vida de acuerdo con el grado o la intensidad de la impaciencia del hombre.  
 Este **es** el verdadero significado de las palabras, "**no desesperar ni llorar**", "Mā Suchah" (en el Carama Śloka).
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -320,4 +318,3 @@ Este **es** el verdadero significado de las palabras, "**no desesperar ni llorar
 इदीग तत्त्ववु इदर मेलॆ पूर्व-पक्षगळन्नु **"इव्वर्थं तत्त्वमागिल्"** ऎन्दारम्भिसि, **वरैयिट्टु पार् पर्गळ्** ऎन्दु मुगिसिरुव वाक्यगळ मूलक अनुवादमाडि हेळुत्तारॆ.
 
 </details>
-

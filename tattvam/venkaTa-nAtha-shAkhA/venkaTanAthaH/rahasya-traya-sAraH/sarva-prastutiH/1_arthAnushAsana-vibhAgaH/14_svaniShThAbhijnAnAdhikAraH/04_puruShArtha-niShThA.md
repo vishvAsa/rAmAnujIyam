@@ -2,6 +2,7 @@
 title = "०४ पुरुषार्थ-निष्ठा"
 
 +++
+
 <details><summary>English</summary>
 
 III THE NISHTĀ CONCERNING PURUSHĀRTHA:
@@ -71,7 +72,6 @@ Se ha dicho:-
 > Tu **continuación** en la vida tampoco **dependerá** de nada **hecho** por ti "
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 ‘‘उत्पत्तिस्थितिनाशानां स्थितौ चिन्ता कुतस्तव । यथोत्पत्तिर्यथानाशस्स्थितिस्तद्वद्भविष्यति ॥’’
@@ -107,7 +107,6 @@ Se ha dicho:-
 
 उत्पत्तीत्यादिना॥
 </details>
-
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -210,12 +209,16 @@ Y de nuevo:
 ईश्वरऩ् सॆय्युम् देह-यात्रादिगळिल् करैदल्+++(=संक्षयं)+++ अऱ्ऱु
 </details>
 
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+इत्युक्तप्रकारेण प्रारब्धकर्मविशेषाधीनतया ईश्वरेण क्रियमाणेषु देहयात्रादिषु संक्षयरहितः सन्
+</details>
+
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
 इत्य्-उक्तरीत्या  
 प्रारब्ध-कर्म-विशेषाधीनतयेश्वरेण कार्यमाणे देह-यात्रादौ चिन्तां त्यक्त्वा,  
 </details>
-
 
 <details><summary>English</summary>
 
@@ -232,7 +235,6 @@ La Prapanna cuya **comprensión se fija** firmemente en el Purushūrtha
 que **están dirigidos** por Iśvara de acuerdo con actos particulares de karma pasado  
 que **han comenzado** a operar en esta vida.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -286,7 +288,6 @@ que **han comenzado** a operar en esta vida.
 **न+अदत्तम् उपतिष्ठते**’’,
 </details>
 
-
 <details><summary>English</summary>
 
 He would reflect that, even if he grieved or felt anxious about these things,  
@@ -301,14 +302,12 @@ He would reflect that, even if he grieved or felt anxious about these things,
 
 **Reflejaría** que, incluso si **se llenara** o **se sintiera** ansioso por estas cosas,  
 
-
 > "Aunque **vuela** en el aire,  
 > o **ingresa** al mundo inferior, **llamado** Rasatala,  
 > o **deambula** por toda la tierra,  
 > Un hombre **no obtendrá**  
 > lo que **no está ordenado** para él "
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -328,7 +327,6 @@ He would reflect that, even if he grieved or felt anxious about these things,
 लुम्, भूमि यॆङ्गुमोडित् तिरिन्दालुम्, पूर्वजन्मत्तिलिट्टुवैय्याद वस्तु सिद्धि या
 तॆऩ्गै।
 </details>
-
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -360,7 +358,6 @@ Y de nuevo,
 > Pero **me pongo**".
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 ‘‘यत्किञ्चिद्वर्तते लोके सर्वं तन्मद्विचेष्टितम् । अन्योह्यन्यच्चिन्तयति स्वच्छन्दं विदधाम्यहम्’’(भारतम् शान्ति-पर्व ३५९-५६।) 
@@ -370,7 +367,6 @@ Y de nuevo,
 
 यत्किञ्चिदित्यादि । लोगत्तिलुळ्ळवैयॆल्लाम् ऎऩ्ऩुडैय सङ्कल्पकार्यम्। मद्व्यतिरिक्तऩ् ऒऩ्ऱै निऩैक्किऱाऩ्। नाऩ् ऎऩ् इष्टप्पडि सॆय्गिऱेऩ् ऎऩ्गै। 
 </details>
-
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -400,7 +396,6 @@ nothing would happen except according to the will of God,
 Como se indica en lo anterior ~~ siguiente ~~ pasajes  
 **No pasaría** nada excepto según la voluntad de Dios,
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -447,7 +442,6 @@ The prapanna who has attained niṣṭhā in puruṣārtha has neither pleasure 
 La prapanna que ha alcanzado niṣṭhā en puruṣārtha no tiene placer ni dolor: -
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > ‘‘अप्रयत्नागतास् **सेव्या**  
@@ -471,8 +465,6 @@ La prapanna que ha alcanzado niṣṭhā en puruṣārtha no tiene placer ni dol
 धर्मः, भोगः
 </details>
 
-
-
 <details><summary>English</summary>
 
 > "House-holders should receive whatever comes to them  
@@ -488,7 +480,6 @@ La prapanna que ha alcanzado niṣṭhā en puruṣārtha no tiene placer ni dol
 > En cuanto a sus dharmas, por otro lado,  
 > **Es** mi opinión que, de todas las formas posibles, **deberían ejercerse y cumplirlos** ”,
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -515,8 +506,6 @@ La prapanna que ha alcanzado niṣṭhā en puruṣārtha no tiene placer ni dol
 अप्रयत्नगतविषयमनुभाव्य मॆऩ्गैयिल् प्रमाणम् अप्रयत्नागत इति ।
 </details>
 
-
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > ‘‘नाहारं **चिन्तयेत्** प्राज्ञो  
@@ -538,7 +527,6 @@ La prapanna que ha alcanzado niṣṭhā en puruṣārtha no tiene placer ni dol
 धर्मः, आहारः
 </details>
 
-
 <details><summary>English</summary>
 
 and so also, 
@@ -557,7 +545,6 @@ Y así también,
 > La comida del hombre llega a él junto con su nacimiento ".
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 ‘‘नाहारं चिन्तयेत् प्राज्ञो धर्ममेवानुचिन्तयेत् ।  
@@ -574,7 +561,6 @@ Y así también,
 अनुभवि क्कैयिल् प्रमाणं न सन्निपतितमिति ।  
 धर्माविरुद्धभोगं यदृच्छया प्राप्त मागिल्,
 </details>
-
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -596,7 +582,6 @@ For it has been said (so) in Parāsaragita and elsewhere;
 
 Porque se ha dicho (así) en Parāsaragita y en otros lugares;
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -645,7 +630,6 @@ Porque se ha dicho (así) en Parāsaragita y en otros lugares;
 धर्मः, आहारः, भोगः
 </details>
 
-
 <details><summary>English</summary>
 
 Like-wise it has been stated in Ajagaropakhyāna :-
@@ -665,7 +649,6 @@ Me gusta en cuanto a Ajagaropakhyāna:-
 > **tampoco busco** disfrute  
 > que solo se puede tener con un esfuerzo doloroso ".
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -699,7 +682,6 @@ Me gusta en cuanto a Ajagaropakhyāna:-
 
 (सा।सं) न प्रत्याचक्षे, न परित्यक्षे ।
 </details>
-
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -738,12 +720,10 @@ Eso **ha comenzado a operar** ahora está siendo descargado.
 Por lo tanto, los **disfruta** sin **tratar de evitarlos**.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 शास्त्रविरुद्धमल्लाद विषयङ्गळ् ताऩॊरु विरगु सॆय्यादिरुक्क भगवत्सङ्कल्पत्ताले ताऩे वरक्कण्डु प्रारब्धकर्मफलमाऩ तऩिसु तीरुगिऱदॆऩ्ऱु विलक्कादे अनुभविक्कैयुम्,
 </details>
-
 
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
@@ -805,7 +785,6 @@ Cuando **se encuentra** con o **no obtiene** objetos que generalmente **se desea
 como **se enseña** en el siguiente Ślokas
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 इप्पडि कर्मविशेषाधीनमाग वरुगिऱ प्राप्यान्तरलाभालाभङ्गळिल्
@@ -832,7 +811,6 @@ como **se enseña** en el siguiente Ślokas
 उत्पत्तीत्यादिना हर्षशोक ङ्गळत्तित्यम् तेन स्वभोगार्थोपादेयभोग्य जातस्य परमप्राप्यरुचित्वरा
 विरोधित्वात्तस्य परमपुरुषार्थनिष्ठाननुवृत्तिहेतुत्वम् उडुत्तुक् कळैन्द त्वयोपभुक्त॥।
 </details>
-
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -861,7 +839,6 @@ como **se enseña** en el siguiente Ślokas
 समचित्तता
 </details>
 
-
 <details><summary>English</summary>
 
 > "When one of these two, pleasure and pain, arrives,  
@@ -876,7 +853,6 @@ como **se enseña** en el siguiente Ślokas
 > **no** se **debe sentir** encantado con ver placer    
 > **tampoco sentir** triste cuando uno ve dolor ",
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -928,7 +904,6 @@ como **se enseña** en el siguiente Ślokas
 [[P1204]]
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > 'उळद् ऎऩ्ऱ् इऱुमा+++(=दर्पम्)+++ ऽऽवार्' (इरण्डान्दिरुवन्दादि ४५) 
@@ -972,7 +947,6 @@ Tampoco **se siente desanimado** cuando lo que **posee** se pierde ".
 que **se adapta** a su naturaleza esencial.  
 y cuál **es** el objetivo supremo de su vida.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -1041,7 +1015,6 @@ lo **hará llorar** como en Stotram de Aḷavandār y en Gadya de Śrī Rāmānu
 > "¿Cuándo, cuándo **veré**, cara a cara, bhagavān nārāyaṇa?  
 > ¿Cuándo **presionaré** sus dos pies de loto en mi cabeza? "
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -1158,7 +1131,6 @@ en el dativo nārāyanāya en tirumantra,
 en el dativo nārāyanāya y en la palabra namas en dvaya  
 y en la oración "Te **liberaré** de todos los pecados" en Carama Śloka,  
 </details>
-
 
 <details><summary>मूलम्</summary>
 

@@ -1,6 +1,7 @@
 +++
 title = "१८ मोक्षयिष्यामि"
 +++
+
 <details><summary>English</summary>
 
 THE MEANING OF THE WORD MOKṢAYIṢYĀMI (I WILL SET THEE FREE)   page595
@@ -33,7 +34,6 @@ EL SIGNIFICADO DE LA PALABRA MOKṢAYIṢYĀMI (TE HARÉ LIBRE) página 595
 इति ।
 </details>
 
-
 <details><summary>English</summary>
 
 The word mokṣayishyami ('I will set thee free from all sins') means 
@@ -49,7 +49,6 @@ La palabra mokṣayishyami ('te liberaré de todos los pecados') **significa**
 > "**Te concederé** la **liberación** (de la **esclavitud** del saṁsāra)  
 en el momento que lo **quieras**".
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -127,7 +126,6 @@ en el momento que lo **quieras**".
 
 </details>
 
-
 ## न शुष्क-सान्त्वनम्, उपायापेक्षा
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -148,8 +146,6 @@ en el momento que lo **quieras**".
 
 इति चेत् — 
 </details>
-
-
 
 <details><summary>English</summary>
 
@@ -177,7 +173,6 @@ y **no debe ser tomado** literalmente."
 
 La **respuesta** a esta pregunta **es** la **siguiente**:--
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -222,7 +217,6 @@ La **respuesta** a esta pregunta **es** la **siguiente**:--
 
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इवैय् इरण्डुम् भिन्न-+++(प्रायश्चित्त-)+++विषयम् आगैयाले  
@@ -235,7 +229,6 @@ La **respuesta** a esta pregunta **es** la **siguiente**:--
 एतयोर् भिन्न-+++(प्रायश्चित्त-)+++विषयत्वात्  
 न विरोधः । 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -275,8 +268,6 @@ porque **se aplican** a diferentes casos.
 
 </details>
 
-
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ‘‘न क्षमामि’’ ऎऩ्ऱदु 
@@ -293,7 +284,6 @@ porque **se aplican** a diferentes casos.
 
 ऎऩ्ऱ बडि।
 </details>
-
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -347,12 +337,10 @@ por formas tan triviales de **expiación**
 (como la **ofrenda** de lotos y marcas externas de atención).
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 ‘‘न क्षमामि’’ ऎऩ्ऱदु ‘‘पद्मपत्रशतेनापि न क्षमामि वसुन्धरे, उपचारशतेनापि न क्षमामि वसुन्धरे’’(वराहपुराणम्) ऎऩ्ऱाऱ्पोले सॊल्लुगिऱ बोलियाऩ प्रायश्चित्तान्तरङ्गळाल् क्षमियेऩ् ऎऩ्ऱबडि।
 </details>
-
 
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
@@ -395,7 +383,6 @@ por formas tan triviales de **expiación**
 
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इङ्गु सर्व-पाप-प्रायश्चित्तम् आगय् इरुप्पद् ऒरु उपाय-विशेषत्तालेय्  
@@ -411,7 +398,6 @@ por formas tan triviales de **expiación**
 
 इत्य् उच्यते । 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -430,7 +416,6 @@ Aquí en el Carama-śloka, la palabra mokṣayiṣyami **significa**
 si el hombre **adopta** el upāya particular  
 que **es** una **expiación** por todos los **pecados**”.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -474,7 +459,6 @@ que **es** una **expiación** por todos los **pecados**”.
 
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > ‘‘यदि वा रावणः स्वयं’’  
@@ -490,7 +474,6 @@ que **es** una **expiación** por todos los **pecados**”.
 
 इति किल शरण्याभिप्रायो वर्तते । 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -510,12 +493,10 @@ La **intención** del Salvador **se expresa** de hecho en el śloka :---
 Le **concederé** el **perdón**".
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 ‘‘यदि वा रावणः स्वयं’’(रामायणम् युद्ध-काण्डम् १८-३४) ऎऩ्ऱिऱे शरण्याभिप्रायमिरुप्पदु। 
 </details>
-
 
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
@@ -589,7 +570,6 @@ y lo que **se dice** en el Gita,
 ya que **se aplican** a diferentes situaciones.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 इप्पडि व्यवस्थितविषयमाग वचनङ्गळ् ताऩे काट्टुगैयाले विरोधमिल्लामैयालिदु उपच्छन्दनमात्रमऩ्ऱु। 
@@ -627,7 +607,6 @@ ya que **se aplican** a diferentes situaciones.
 
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इङ्ङऩ् अल्लाद बोदु  
@@ -640,7 +619,6 @@ ya que **se aplican** a diferentes situaciones.
 अन्यथा भक्ति-प्रपत्ति-रूप-- मोक्षोपाय-विधायकानि सर्वाणि शास्त्राणि  
 अत्यन्तं व्याकुलानि भवेयुः ।
 </details>
-
 
 <details><summary>English</summary>
 
@@ -655,7 +633,6 @@ Si **deben** ser **tomado** como sólo aparentemente agradable,
 todos los textos de los Śāstras que **ordenan** bhakti y prapatti  
 **estaría** desprovisto de autoridad.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -718,7 +695,6 @@ todos los textos de los Śāstras que **ordenan** bhakti y prapatti
 
 </details>
 
-
 ## निग्रह-सङ्कल्प-त्यागः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -731,7 +707,6 @@ todos los textos de los Śāstras que **ordenan** bhakti y prapatti
 अत्र "पापेभ्यो मोक्षणं" नाम - अनादि-विपरीतानुष्ठान-मूलक- निग्रहाभिप्रायस्ये  
 ईश्वरेण स्वयं त्यजनम् । 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -746,7 +721,6 @@ Aquí “**Liberar** de los pecados" **significa**
 Iśvara **renuncia** a su intención de **castigar** al **pecador**  
 por **haber violado** Sus mandamientos desde el tiempo sin principio.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -786,7 +760,6 @@ por **haber violado** Sus mandamientos desde el tiempo sin principio.
 
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इन् निग्रह-निवृत्तियाले  
@@ -800,7 +773,6 @@ por **haber violado** Sus mandamientos desde el tiempo sin principio.
 निवृत्ता भवन्ति । 
 </details>
 
-
 <details><summary>English</summary>
 
 By this **turning** away (of Iśvara) from the **thought** of **punishment**,  
@@ -812,7 +784,6 @@ the effects of His **punishment**, such as avidyā or ignorance, would all **cea
 Al **alejarse** (de Iśvara) del **pensamiento** de **castigo**,  
 todos los efectos de Su **castigo**, como avidyā o ignorancia, **dejarían** de **existir**.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -845,8 +816,6 @@ todos los efectos de Su **castigo**, como avidyā o ignorancia, **dejarían** de
 **इन्निग्रह-निवृत्तियाले** - ई निग्रह-सङ्कल्पवन्नु बिडोणदिन्द, **निग्रह-सङ्कल्पङ्गळान** - शिक्षिसुव सङ्कल्पद कार्यगळाद, **अविद्यादिगळॆल्लाम्** - अ-ज्ञानवे मॊदलादवुगळाद, वासना, रुचि प्रकृति-सम्बन्धगळु हेळल्पट्टवु, इवॆल्लवू, **निवृत्तङ्गळाम्** - बिट्टु होगुववु. 
 
 </details>
-
-
 
 ### मत्-प्रसादात्
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -888,7 +857,6 @@ Su voluntad que **toma** la forma:
 y como **siendo hecho** por mí  
 **alcanzar** el mundo que **es** eterno".
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -945,7 +913,6 @@ y como **siendo hecho** por mí
 
 <details><summary>विजय-राघवः (क) [यान्त्रिकम्]</summary>
 
-
 **ईश्वरन** निग्रह-निवृत्तियु यावुदु? "मत्-प्रसादात्" नन्न अनुग्रहदिन्द **ऎङ्गिर** - ऎम्बन्तॆ हेळिरुव **अभिप्राय-विशेषम्** - सङ्कल्प-रूप-विशेषवु. 
 
 > "मत्-प्रसादात् परां शान्तिम् अचिरेणाधिगच्छति" 
@@ -957,8 +924,6 @@ y como **siendo hecho** por mí
 इन्नॊन्दु कडॆयल्लू, तत्-प्रसादात् परां शान्तिं स्थानं प्राप्स्यसि शाश्वतम् ऎन्दू, हेळल्पट्टिरुत्तदॆ. श्री-यति-वर्यरू सह ई अभिप्रायवन्ने **मत्-प्रसादाद् एव** ऎन्दारम्भिसि स्वामियु, ई निग्रह-निवृत्तियिन्द अनुग्रहिसुव प्रकारवन्नु शरणागति-गद्यदल्लि विस्तरिसिरुत्तारॆ. 
 
 </details>
-
-
 
 ## अविद्या-निवृत्तिः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -984,7 +949,6 @@ The **cessation** of such things as avidyā in the jīva
 El **cese** de cosas como avidyā en la jīva  
 **significa** la **expansión** de la inteligencia, el conocimiento, la sabiduría y otros similares.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -1018,7 +982,6 @@ El **cese** de cosas como avidyā en la jīva
 
 </details>
 
-
 ## कर्म-निवृत्ति-क्रमः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1033,7 +996,6 @@ El **cese** de cosas como avidyā en la jīva
 
 इति चेत् — 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -1131,7 +1093,6 @@ que **son** de la naturaleza de puṇya y papa
 
 </details>
 
-
 ### उपाय-प्राप्ति-विरोधीनि
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1146,7 +1107,6 @@ que **son** de la naturaleza de puṇya y papa
 प्रारब्धेतराणि **प्राप्ति-विरोधि-भूतानि** पूर्व-पुण्य-पापानि  
 उपायारम्भे निःशेषं निवर्तेरन् । 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -1168,7 +1128,6 @@ que **se oponen** al **logro** (de mukti)
 al comienzo de la **adopción** del upāya,  
 siempre que **no sean** tales como **ya han comenzado** a **dar** su fruto (prarabdha).
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -1241,7 +1200,6 @@ siempre que **no sean** tales como **ya han comenzado** a **dar** su fruto (prar
 
 </details>
 
-
 ### अ-बुद्धि-पूर्वकानि, आपत्-कृत्यानि
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1257,7 +1215,6 @@ siempre que **no sean** tales como **ya han comenzado** a **dar** su fruto (prar
 बुद्धि-पूर्वेतराणि देश-काल-वैगुण्यादि+++(→आपत्)+++-जनितानि च  
 कान्य् अपि न लिप्येयुः । +++(5)+++
 </details>
-
 
 <details><summary>English</summary>
 
@@ -1275,7 +1232,6 @@ aquellos delitos que **pueden cometerse** sin conocimiento de ellos
 y que **son** el **resultado** de condiciones desfavorables de lugar, tiempo y similares  
 **no** en lo más mínimo **contaminará** (al yo).
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -1307,8 +1263,6 @@ y que **son** el **resultado** de condiciones desfavorables de lugar, tiempo y s
 
 </details>
 
-
-
 ### अनापदि बुद्धि-पूर्वकानि
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1323,7 +1277,6 @@ y que **son** el **resultado** de condiciones desfavorables de lugar, tiempo y s
 स्वाधिकारानुगुण-प्रायश्-चित्त--विशेषेण वा  
 शिक्षार्थ-लघु-फल-विशेषेण वा निवर्तेरन् ।
 </details>
-
 
 <details><summary>English</summary>
 
@@ -1409,7 +1362,6 @@ lo cual **sería** de la naturaleza de un **castigo** leve.
 
 </details>
 
-
 ### इष्ट-प्रारब्धांशः
 
 <details><summary>विजय-राघवः (क) - अवतारिका</summary>
@@ -1431,7 +1383,6 @@ lo cual **sería** de la naturaleza de un **castigo** leve.
 अनुभवेन, अवान्तर-प्रायश्चित्तेन वा नाश्यः । 
 </details>
 
-
 <details><summary>English</summary>
 
 That portion of the karma which **has begun** to **yield** its fruit to the prapanna  
@@ -1449,7 +1400,6 @@ eso **tendrá que ser experimentado** dentro del tiempo deseado por él (para mu
 ya sea por la **experiencia** o **disfrute** del fruto  
 o mediante un rito intermedio de **expiación**.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -1516,7 +1466,6 @@ o mediante un rito intermedio de **expiación**.
 
 अवशिष्टश् च उपाय-माहात्म्येन निवर्तेत । 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -1587,7 +1536,6 @@ Lo que **queda - desaparecerá** por la potencia del upāya (prapatti).
 
 </details>
 
-
 ### उभयोद्देशकानि
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1607,7 +1555,6 @@ Lo que **queda - desaparecerá** por la potencia del upāya (prapatti).
 उपासकस्य विद्यानुगुण+++(→अनुकूल)+++-पूर्वोत्तर-+++(-अर्जित)+++पुण्यानि च  
 फल-प्रदानेन नश्यन्ति । 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -1629,7 +1576,6 @@ y esas buenas obras (puṇya) **realizadas** antes y después de la **adopción*
 como **son** capaces de **fortalecer** su vidyā o Meditación --  
 estos **desaparecerán** después de **haber dado** su fruto.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -1702,7 +1648,6 @@ estos **desaparecerán** después de **haber dado** su fruto.
 
 </details>
 
-
 ### प्रतिबद्ध-फल-पुण्यानि
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1728,7 +1673,6 @@ estos **desaparecerán** después de **haber dado** su fruto.
 
 अन्तिमकाले निवर्तेरन् । 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -1760,12 +1704,10 @@ y que todavía **permanecen** sin **dar** su fruto -
 estos también **desaparecerán** en los últimos momentos de la vida del hombre.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 विद्यैक्कनुपयुक्तबुद्धिपूर्वोत्तरपुण्यङ्गळिल् प्रतिबद्धफलङ्गळुम् विद्योपयुक्तपूर्वोत्तरपुण्यङ्गळिल् अनुकूलप्रतिकूलप्रबलकर्मान्तरफलङ्गळाले निरुद्धावसरङ्गळाय् फलङ् गॊडुक्कप् पॆऱादे मिगुदियाय् निऩ्ऱवैयुम् अन्तिमकालत्तिले कऴियुम्। 
 </details>
-
 
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
@@ -1822,7 +1764,6 @@ estos también **desaparecerán** en los últimos momentos de la vida del hombre
 
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इव्व्-अर्थम्  
@@ -1868,7 +1809,6 @@ Esta verdad **se expresa** en el sütra.
 que **son necesarios** para la **ejecución** del vidyā)  
 **dejará** de **existir** inmediatamente después de la **caída** del cuerpo".
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -1919,7 +1859,6 @@ que **son necesarios** para la **ejecución** del vidyā)
 
 </details>
 
-
 ### भगवत्-प्रीति-फलानि
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1934,7 +1873,6 @@ que **son necesarios** para la **ejecución** del vidyā)
 तदैव दत्त-फलानीति  
 तेषाम् अश्लेषो न वक्तव्यः । +++(5)+++
 </details>
-
 
 <details><summary>English</summary>
 
@@ -1951,7 +1889,6 @@ y que **eran** meramente de naturaleza de servicio
 **ya** han **dado** su fruto,  
 **no hay necesidad** de **hablar** sobre su **mancha** del yo.+++(5)+++
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -2044,8 +1981,6 @@ y ya **han dado** sus frutos.
 
 </details>
 
-
-
 ### सात्त्विक-त्याग-रहितानि
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2057,8 +1992,6 @@ y ya **han dado** sus frutos.
 एषु अनवधानेन सात्त्विक-त्याग-रहिततया ऽनुष्ठितानां सद्-भावे,  
 </details>
 
-
-
 <details><summary>English</summary>
 
 Among them, if any such good deeds **were done** without the renunciation of egoism (sātvikatyāga) out of carelessness,  
@@ -2068,7 +2001,6 @@ Among them, if any such good deeds **were done** without the renunciation of ego
 
 Entre ellos, si alguna de esas buenas acciones **fuese realizada sin renunciar** al egoísmo (sātvikatyāga) por descuido,
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -2120,7 +2052,6 @@ Entre ellos, si alguna de esas buenas acciones **fuese realizada sin renunciar**
 
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अवैयुम् ऎल्लाम् 
@@ -2144,7 +2075,6 @@ Entre ellos, si alguna de esas buenas acciones **fuese realizada sin renunciar**
 इत्य्-उक्त-रीत्या  
 पाप-तुल्यानि "मोक्षयिष्यामि" इत्यस्य विषयाः । 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -2181,7 +2111,6 @@ con el **pensamiento**,
 
 Estos (pecados) **estarán sujetos** a la **liberación prometida** en "mokṣayiṣyāmi".
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -2222,7 +2151,6 @@ Estos (pecados) **estarán sujetos** a la **liberación prometida** en "mokṣay
 
 </details>
 
-
 ### फलान्तरार्थ-प्रपत्तिः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2235,7 +2163,6 @@ Estos (pecados) **estarán sujetos** a la **liberación prometida** en "mokṣay
 फलान्तरार्थं कृतानि प्रपत्त्य्-अन्तराणि  
 दत्त-फलान्य् अपयन्ति । 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -2288,7 +2215,6 @@ Aquellos prapattis que **fueron realizados** para otros fines (además de mukti)
 
 </details>
 
-
 ### पुनःप्रपत्त्य्-अनौचित्यम्
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2303,7 +2229,6 @@ Aquellos prapattis que **fueron realizados** para otros fines (además de mukti)
 महा-विश्वास-साहित्येनानुष्ठित-पूर्व-प्रपत्ति-प्रतिसन्धानात्  
 न घटते । 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -2320,7 +2245,6 @@ un segundo o más prapatti **no debe realizarse**,
 ya que **sería inconsistente** con la potencia de prapatti  
 y con la intensa y gran fe con la que **se realizó** el primer prapatti.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -2375,7 +2299,6 @@ y con la intensa y gran fe con la que **se realizó** el primer prapatti.
 [[P404]]
 </details>
 
-
 <details><summary>English</summary>
 
 If one **were to perform** more than one prapatti  
@@ -2392,7 +2315,6 @@ por el bien de un único fin a la vista,
 **sería** como **adoptar** otro upāya  
 (y **habría necesidad** de **expiación**).
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -2462,7 +2384,6 @@ por el bien de un único fin a la vista,
 
 </details>
 
-
 ## क्षान्त-कर्म-गतयः
 
 ### कर्म-विनाशः
@@ -2477,7 +2398,6 @@ por el bien de un único fin a la vista,
 विद्यामाहात्म्येनैषां कर्मणां विनाशो नाम -  
 ईश्वरेणैतद्-विषये प्राप्तस्य फल-प्रदानाभिसन्धेस् त्यजनम् । 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -2558,7 +2478,6 @@ La **desaparición** o **destrucción** del karma (por la grandeza de vidyA) pas
 
 </details>
 
-
 <details><summary>English</summary>
 
 When karma **is said not to stain** or taint the self (aśleṣa),  
@@ -2591,7 +2510,6 @@ en el caso de aquellos **que han buscado** Su **protección**
 
 </details>
 
-
 ### जनान्तरे सङ्क्रमः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2608,7 +2526,6 @@ en el caso de aquellos **que han buscado** Su **protección**
 
 इति चेत् — 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -2633,7 +2550,6 @@ en el último momento de su vida).
 Si las buenas y malas acciones (por karna pasado) **son** todas **destruidas** de la manera **descrita anteriormente**,  
 ¿Cómo **puede tener** lugar esta **distribución**?
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -2704,7 +2620,6 @@ Si las buenas y malas acciones (por karna pasado) **son** todas **destruidas** d
 अश्लेष-विनाश-विषय-भूतानि,  
 बुद्धि-पूर्वोत्तर-पुण्येषु कर्मान्तर-प्रतिबद्ध-फलानि च । +++(5)+++
 </details>
-
 
 <details><summary>English</summary>
 
@@ -2805,7 +2720,6 @@ debido a un karma más fuerte.
 
 </details>
 
-
 #### मोक्षे हि सन्निहिते
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2823,7 +2737,6 @@ debido a un karma más fuerte.
 
 इति चेत् — 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -2846,7 +2759,6 @@ Cuándo el hombre **adoptó** el upāya?
 
 Las **respuestas** a estas preguntas **son las siguientes**:
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -2926,7 +2838,6 @@ pero luego **puede cambiar** y **comportarse** con malas intenciones.
 En tales circunstancias, las buenas acciones **no deberían haber sido regaladas** al amigo (que luego **se convirtió** en enemigo).
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 इव्वाश्रितर् पक्कल् पण्णिऩ वानुकूल्यत्तुक्कुमेल् विपरीतञ् जॆय्यिल् इस् सुकृतङ् गळै संक्रमिप्पियादॊऴिगैक्कागवुम्, 
@@ -2965,7 +2876,6 @@ En tales circunstancias, las buenas acciones **no deberían haber sido regaladas
 पश्चात् क्षमा-याचनार्थम् अवसर-दानाय च
 </details>
 
-
 <details><summary>English</summary>
 
 Further the Lord **desires** to **give** opportunities to foes  
@@ -2977,7 +2887,6 @@ who **have done** evil to the devotee to beg for forgiveness.
 Además, el Señor **desea dar** oportunidades a los enemigos  
 que **han hecho** mal al devoto para **pedir** perdón.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -3004,7 +2913,6 @@ que **han hecho** mal al devoto para **pedir** perdón.
 एषां पुण्य-पापान्य् अन्यत्रासंक्रामयन् वर्तते । 
 </details>
 
-
 <details><summary>English</summary>
 
 These **are** the reasons why Iśvara **does not effect** the **transfer** of the good and the bad karma  
@@ -3017,7 +2925,6 @@ until the last moments of the devotee.
 Estas **son** las razones por las que Iśvara **no efectúa** la **transferencia** del karma bueno y malo  
 hasta los últimos momentos del devoto.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -3076,7 +2983,6 @@ hasta los últimos momentos del devoto.
 
 </details>
 
-
 #### मुमुक्षु-सुहृति
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3094,7 +3000,6 @@ hasta los últimos momentos del devoto.
 न संक्रान्तं भवति ॥+++(4)+++
 </details>
 
-
 <details><summary>English</summary>
 
 The good deeds **done** by a man for the sake of such ends as svarga **are**, to the **aspirant** for mukti, of the nature of sins (papa).  
@@ -3108,7 +3013,6 @@ Las buenas obras **realizadas** por un hombre con fines tales como svarga **son*
 Por lo tanto, tales buenas obras (del devoto) **no serán transferidas** a su amigo,  
 si este último **es un aspirante** a mukti.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -3187,7 +3091,6 @@ si este último **es un aspirante** a mukti.
 इति चेत् — 
 </details>
 
-
 <details><summary>English</summary>
 
 It **may be asked**,  
@@ -3201,7 +3104,6 @@ It **may be asked**,
 
 > "¿Cuál **es** el **significado** de **transferir** los karma-s **realizados** por un hombre a otros?"
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -3253,7 +3155,6 @@ It **may be asked**,
 एतच्-छत्रु-मित्र-विषयय् उदयः ॥ 
 </details>
 
-
 <details><summary>English</summary>
 
 The **answer is** as **follows**:---
@@ -3269,7 +3170,6 @@ La **respuesta es** la **siguiente**:---
 > "El **castigo** o **recompensa** que Iśvara **pretendía otorgar** a aquellos que **realizaron** estos karma-s  
 ahora **se transfiere** a sus enemigos y amigos en igual medida".
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -3309,7 +3209,6 @@ ahora **se transfiere** a sus enemigos y amigos en igual medida".
 
 </details>
 
-
 #### सङ्क्रमौचित्यम्
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -3328,7 +3227,6 @@ ahora **se transfiere** a sus enemigos y amigos en igual medida".
 
 इति चेत् — 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -3357,7 +3255,6 @@ sino a alguien más que **no ha hecho** mal.
 También **va** en contra del principio de que  
 el que **sembró** debe **segar** la cosecha".
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -3403,7 +3300,6 @@ el que **sembró** debe **segar** la cosecha".
 इति नातिप्रसङ्गः ।+++(4)+++ 
 </details>
 
-
 <details><summary>English</summary>
 
 The answer **is** this:-  
@@ -3419,7 +3315,6 @@ La respuesta **es** esta:-
 porque las recompensas y castigos **se otorgan** de acuerdo con las **obligaciones** o **delitos cometidos**, respectivamente,  
 por estos amigos y enemigos al **aspirante** a mukti.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -3481,7 +3376,6 @@ por estos amigos y enemigos al **aspirante** a mukti.
 
 </details>
 
-
 <details><summary>English</summary>
 
 That **is** why it **is** nowhere **stated** that  
@@ -3495,7 +3389,6 @@ Por eso **en** ninguna parte **se dice** que
 
 > estas buenas y malas acciones **son transferidas** a aquellos que **no son** ni amigos ni enemigos.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -3547,7 +3440,6 @@ Por eso **en** ninguna parte **se dice** que
 फल-सारूप्य-मात्राद् अत्र संक्रमणोपचारः ।+++(4)+++
 </details>
 
-
 <details><summary>English</summary>
 
 The word 'transfer’ **is used** here in the sense that (their friends and foes) **will have** fruits similar to those of the karmas **said** to **be transferred**. 
@@ -3557,7 +3449,6 @@ The word 'transfer’ **is used** here in the sense that (their friends and foes
 
 La palabra '**transferir**' **se usa** aquí en el sentido de que (sus amigos y enemigos) **tendrán** frutos similares a los de los karmas que **se dice** que **se transferirán**.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -3599,7 +3490,6 @@ La palabra '**transferir**' **se usa** aquí en el sentido de que (sus amigos y 
 
 </details>
 
-
 #### भगवद्-भाव-तीव्रता
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -3616,7 +3506,6 @@ La palabra '**transferir**' **se usa** aquí en el sentido de que (sus amigos y 
 तीव्रतमत्वं सूचितं भवति ।+++(4)+++
 </details>
 
-
 <details><summary>English</summary>
 
 This śruti which **speaks** of the **transfer** of good and bad deeds **suggests** the extreme of pleasure and displeasure  
@@ -3630,7 +3519,6 @@ Este śruti que **habla** de la **transferencia** de buenas y malas acciones **s
 que el Señor **sentiría**, si las obligaciones y ofensas **se hacen** al jñānī (el hombre de sabiduría)  
 quien **es** extremadamente querido por el Señor.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -3718,7 +3606,6 @@ quien **es** extremadamente querido por el Señor.
 
 </details>
 
-
 ## दुष्करतापाकृतिः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -3757,12 +3644,10 @@ que **produzca** los fines **deseados** por él,
 yo mismo **estoy** en el lugar de esas acciones”.)
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 ‘‘सुदुष्करेण शोचेद्यः’’ ऎऩ्गिऱ श्लोकत्तिऱ्सॊऩ्ऩ योजऩैयिल् 
 </details>
-
 
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
@@ -3819,7 +3704,6 @@ yo mismo **estoy** en el lugar de esas acciones”.)
 अधिकार्य्-अपेक्षानुरोधेन प्राप्ति-विरोधीन्य्, उपाय-विरोधीनि, प्रतिकूलानुभव-हेतूंश् च संगृह्णाति । 
 </details>
 
-
 <details><summary>English</summary>
 
 "sarva pāpebhyah" (from all sins) would briefly **include**, as **desired** by the man,  
@@ -3835,7 +3719,6 @@ todos los **obstáculos** para el **alcance** del Señor,
 todos los **obstáculos** para la **adopción** adecuada del upāya  
 y también las causas de **experimentar** cosas desagradables.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -3888,7 +3771,6 @@ y también las causas de **experimentar** cosas desagradables.
 
 </details>
 
-
 ### प्राप्ति-विरोधीनि
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -3909,7 +3791,6 @@ y también las causas de **experimentar** cosas desagradables.
 इति भगवतः सङ्कल्पः । 
 </details>
 
-
 <details><summary>English</summary>
 
 Here the **hindrance** to the **attainment** of the Lord  
@@ -3923,7 +3804,6 @@ Aquí el **obstáculo** para el **alcance** del Señor
 **es** la voluntad del Señor que  
 el **infractor no disfrutará** de Él.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -3968,7 +3848,6 @@ el **infractor no disfrutará** de Él.
 इति सङ्कल्पः । 
 </details>
 
-
 <details><summary>English</summary>
 
 The hindrance to the upāya **is** the Lord's will that  
@@ -3984,7 +3863,6 @@ El **obstáculo** para el upāya **es** la voluntad del Señor de que
 el delincuente **no lo entenderá** correctamente  
 y **haz** lo que **sea necesario** para **propiciarlo**.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -4047,7 +3925,6 @@ y **haz** lo que **sea necesario** para **propiciarlo**.
 स स फल-प्रदान-सङ्कल्पः । 
 </details>
 
-
 <details><summary>English</summary>
 
 The causes of **experiencing disagreeable** things  
@@ -4063,7 +3940,6 @@ Las causas de **experimentar** cosas desagradables
 el hombre **experimentará** las consecuencias o frutos de realizar tales karmas  
 como **disgustado** Él.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -4096,7 +3972,6 @@ como **disgustado** Él.
 
 </details>
 
-
 ## अचित्-सम्बन्धादि-नाशः
 
 <details><summary>विजय-राघवः (क) - अवतारिका</summary>
@@ -4120,8 +3995,6 @@ como **disgustado** Él.
 निग्रह-निवृत्ति-रूप-प्रसादेन निवृत्ता भवन्ति । 
 </details>
 
-
-
 <details><summary>English</summary>
 
 If all punishments **are cancelled** in the case of the aspirant for mukti,  
@@ -4137,7 +4010,6 @@ los **efectos** de tales **castigos**, a saber, **el contacto** con acit y simil
 **quedará cancelado** por la gracia del Señor  
 que **canceló** los **castigos**.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -4217,8 +4089,6 @@ que **canceló** los **castigos**.
 ततः परं कारणाभावात्  
 कार्याणि प्रतिकूलानि कान्य् अपि न जायेरन् । 
 </details>
-
-
 
 <details><summary>English</summary>
 
@@ -4382,7 +4252,6 @@ porque los śrutis **dicen** así".
 
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इन्द निष्कर्षङ्गळ् ऎल्लाम्  
@@ -4398,7 +4267,6 @@ porque los śrutis **dicen** así".
 गोचरा भवन्ति ॥
 </details>
 
-
 <details><summary>English</summary>
 
 These **conclusions are** within the reach of the knowledge of those very wise men  
@@ -4410,7 +4278,6 @@ who **have studied** Śrī Bhāṣya for a long time along with the traditions o
 Estas **conclusiones** están al **alcance** del **conocimiento** de aquellos muy sabios  
 quienes **han estudiado** Śrī Bhāṣya durante mucho tiempo junto con las tradiciones del bien.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -4478,7 +4345,6 @@ quienes **han estudiado** Śrī Bhāṣya durante mucho tiempo junto con las tra
 
 </details>
 
-
 ## परिपूर्णानुभवाविर्भावः
 
 <details><summary>विजय-राघवः (क) - अवतारिका</summary>
@@ -4508,7 +4374,6 @@ quienes **han estudiado** Śrī Bhāṣya durante mucho tiempo junto con las tra
 स्वतः प्राप्तः परिपूर्ण-भगवद्-अनुभवाविर्भाव उक्त एव भवति । 
 </details>
 
-
 <details><summary>English</summary>
 
 Thus (the words) 
@@ -4534,7 +4399,6 @@ que **son** de la naturaleza de causas (la voluntad del Señor de **castigar**) 
 **significa** lo mismo que **decir** que  
 el yo (entonces) **tendrá** la **manifestación** (āvirbhāva) del perfecto **disfrute** de Bhagavān.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -4581,7 +4445,6 @@ el yo (entonces) **tendrá** la **manifestación** (āvirbhāva) del perfecto **
 **इप्पडि** - हीगॆ, हेगॆ ऎन्दरॆ अवरे तिळिसुत्तारॆ:- **सर्व-पापेभ्यो मोक्षयिष्यामि ऎन्रु** - ऎम्बदागि; **कार्य-कारण-रूप**वाद, **समस्त-प्रतिबन्ध-प्रवाहद** - निवृत्तियन्नु **चॊल्ल** - हेळलागि, **स्वतः-प्राप्तवाद परिपूर्ण** भगवद्-अनुभवद, **आविर्भावम्** - उण्टागोणवू सह अदरिन्द **शॊल्लित्तायित्तु** - हेळिदन्तॆ आयितु. यावाग हेय-शरीरवू कूड निवर्तिसि होयितॆम्बुदु, सर्व-पापेभ्यो मोक्षयिष्यामि ऎम्बल्लि हेळल्पट्टितो, आग स्वतः भगवत्-प्राप्तियन्नु अदरिन्दले हेळिदन्तायितु ऎम्ब भाववु. ई अभिप्रायवन्नु मुन्दॆ शौनक-वाक्यदिन्द समर्थिसि हेळुत्तारॆ. ई श्लोकगळु मूल-मन्त्राधिकारदल्लि उदाहृतगळु. इवुगळ अर्थक्कॆ ३३५७ नॆय पुटवन्नु नोडि. सत्-ख्याति-वादवन्नु बहु-निपुणतरवागि उपपादिसुवुवु. तात्पर्यवेनॆन्दरॆ रत्नद मेलिन कॊळॆयन्नु तॊळॆयुवदरिन्द मॊदलिद्द प्रकाशवे हेगॆ बॆळगुत्तदो हागॆये आत्मन ज्ञानवू कूड प्रकृतियिन्द तिरोहितवादुद्दु होगि, नैज-स्वरूपवु उण्टागि बॆळगुत्तदॆ. हागॆये कॊळ-बाविगळन्नु तोडुवदरिन्द अल्लिये मॊदले इद्द नीरू आकाशवू सह तोरि बरुत्तदॆ. इरुवदे यावागलू तोरिबरुत्तदे विना, इल्लदिरुवदक्कॆ उत्पत्ति ऎन्दिगू इल्लवु. हागॆये जीवात्मनिगॆ प्राप्तवागिद्द प्रकृति-सम्बन्धवु यावाग कळॆयितो, आतन ज्ञान मॊदलाद गुणगळु मरॆसि होगिद्दवु तोरिबरुत्तवॆ विना हॊसदागि हुट्टुवदिल्लवु, 
 
 </details>
-
 
 ### आविर्भावोक्तिः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4738,7 +4601,6 @@ porque **se ha dicho** (en los śāstras) que
 son **son** cualidades eternas del yo".
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 तथा हेयगुणध्वंसादवबोधादयो गुणाः । प्रकाश्यन्ते न जन्यन्ते नित्या एवात्मनो हि ते’’  
@@ -4760,7 +4622,6 @@ son **son** cualidades eternas del yo".
 इति शौनक-भगवान् अनुजग्राह । 
 </details>
 
-
 <details><summary>English</summary>
 
 For Bhagavan Śaunaka says thus.
@@ -4770,7 +4631,6 @@ For Bhagavan Śaunaka says thus.
 
 Porque Bhagavan Śaunaka **dice** así.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -4819,7 +4679,6 @@ Porque Bhagavan Śaunaka **dice** así.
 नित्यत्वात् - तयोर् आविर्-भाव-शब्दो मुख्यः । 
 </details>
 
-
 <details><summary>English</summary>
 
 Since the substance called**** jñāna or knowledge  
@@ -4837,7 +4696,6 @@ y su poder inherente para **cubrir** todos los objetos
 la palabra correcta a **usar es 'manifestación'** -  
 (es decir,) **se usa** en su sentido primario.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -4902,7 +4760,6 @@ la palabra correcta a **usar es 'manifestación'** -
 
 </details>
 
-
 <details><summary>विजय-राघवः (क) - अवतारिका</summary>
 
 आगलि, कॆलवु विषयगळु आगन्तुकगळागि ऎन्दरॆ हॊसदागि उण्टादवुगळु इवॆयल्ला, आविर्भाव-शब्दद प्रयोगवु औपचारिकवल्लवो ऎम्ब आक्षेपणॆगॆ समाधानवन्नु हेळुत्तारॆ.—आगन्तुकगळु यावुवॆन्दरॆ तिळिसुत्तारॆ—
@@ -4922,7 +4779,6 @@ la palabra correcta a **usar es 'manifestación'** -
 सर्व-विषय-विकासस्य, दुःख-निवृत्य्-आदीनां, +++(दास-)+++सङ्कल्पादीनां, कैङ्कर्याणां चागन्तुकत्वे ऽपि  
 </details>
 
-
 <details><summary>English</summary>
 
 (It **is** true that) the **expansion** of jñāna or knowledge to **cover** all objects,  
@@ -4938,7 +4794,6 @@ la **libertad** del dolor, la tristeza y cosas similares,
 La voluntad de **hacer** lo que **es** bueno  
 y otras cosas similares y las formas de servicio o kaiṅkarya **surgen** de nuevo.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -4996,7 +4851,6 @@ y otras cosas similares y las formas de servicio o kaiṅkarya **surgen** de nue
 एषां निवृत्त-प्रतिबन्ध-स्वरूपोपाधिकतया  
 अग्रे यावत्-काल-तत्त्वं संभवस्य द्योतनार्थम् 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -5062,7 +4916,6 @@ la palabra '**manifestación**' (āvirbhāva) **se usa** en lugares como el
 que **son** naturales para mí  
 **se manifiestan** ellos mismos.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -5150,7 +5003,6 @@ que **son** naturales para mí
 तत्राप्य् आविर्-भाव-शब्दस्य न विरोधः । 
 </details>
 
-
 <details><summary>English</summary>
 
 (In the state of saṁsāra), the objects (in the Universe) which **are** all the glorious possessions of Bhagavān **appear disagreeable** in various ways  
@@ -5172,7 +5024,6 @@ ya que la amabilidad **es** su cualidad natural.
 
 Por lo tanto, también en ese estado, la palabra '**manifestación**' (de **amabilidad**) **puede usarse** con justicia.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -5237,7 +5088,6 @@ Por lo tanto, también en ese estado, la palabra '**manifestación**' (de **amab
 
 </details>
 
-
 ### सर्वानुकूल्यम्
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -5250,7 +5100,6 @@ Por lo tanto, también en ese estado, la palabra '**manifestación**' (de **amab
 अतः "सर्वपापेभ्यो मोक्षयिष्यामि" इत्य्-उक्ते  
 इदम् अनुकूलावस्थान्तरं सिद्धं भवति ।
 </details>
-
 
 <details><summary>English</summary>
 
@@ -5340,8 +5189,6 @@ en el que todas las cosas **manifestarán** su agrado natural hacia él.
 
 </details>
 
-
-
 ### उपायोपेयैक्यतः
 #### एक-शब्द-सङ्गतिः
 
@@ -5368,7 +5215,6 @@ en el que todas las cosas **manifestarán** su agrado natural hacia él.
 इयम् इष्ट-प्राप्तिर् (अपि)  
 अस्मिन् श्लोके सुव्यक्तं प्रतिपादिता भवति । 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -5450,7 +5296,6 @@ este **logro** del fin **deseado** también **se hace claro**.
 **माम् एवैष्यसि** (सत्यं ते  
 प्रतिजाने - प्रियोऽसि मे)॥
 
-
 ऎऩ्ऱु कीऴिल् श्लोकत्तिल् विशदम् आगच् चॊऩ्ऩ अर्थं
 </details>
 
@@ -5465,7 +5310,6 @@ este **logro** del fin **deseado** también **se hace claro**.
 
 इति पूर्व-श्लोके विशदम् उक्तो ऽर्थः  
 </details>
-
 
 <details><summary>English</summary>
 
@@ -5531,7 +5375,6 @@ Por lo tanto, la idea que **fue expresada** claramente en el śloka (Gītā - 18
 एकशब्दे विवक्षा-विशेषेण चोक्तो भवति । 
 </details>
 
-
 <details><summary>English</summary>
 
 **may be considered** to be **stated** in the carama śloka (also)  
@@ -5553,7 +5396,6 @@ y por la **declaración** que
 los **obstáculos** para ese **logro son destruidos**‌.  
 ("**Te liberaré** de todos los pecados").
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -5588,8 +5430,6 @@ los **obstáculos** para ese **logro son destruidos**‌.
 अयं  
 सापेक्षः सन् पूर्वश्लोकस्याशेषो न भवति ।
 </details>
-
-
 
 <details><summary>English</summary>
 
@@ -5665,7 +5505,6 @@ y **se preocupa** por prapatti.)
 
 </details>
 
-
 ### न कैवल्य-मात्रम्
 #### संशयः
 <details><summary>विजय-राघवः (क) - अवतारिका [यान्त्रिकम्]</summary>
@@ -5683,7 +5522,6 @@ y **se preocupa** por prapatti.)
 > ‘‘सर्व-पापेभ्यो मोक्षयिष्यामि’’ ऎऩ्ऱ इव्व्-अळवाल्  
 ‘‘माम् एवैष्यसि’’ ऎऩ्ऱु सॊऩ्ऩ भगवत्-प्राप्ति सिद्धिक्कुमो; 
 </details>
-
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -5714,7 +5552,6 @@ the **release** from sins **would lead** to the **attainment** of Bhagavān
 la **liberación** de los pecados **conduciría** al **alcance** de Bhagavān  
 **indicado** en "¿**Me alcanzarás**?"
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -5772,7 +5609,6 @@ la **liberación** de los pecados **conduciría** al **alcance** de Bhagavān
 किं न भवन्ति ? 
 </details>
 
-
 <details><summary>English</summary>
 
 > **Is it not possible** that,  
@@ -5790,7 +5626,6 @@ el yo **puede alcanzar** el estado **llamado** kaivalya
 en el que **disfruta** sólo de sí mismo  
 sin **alcanzar** Bhagavān?
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -5843,8 +5678,6 @@ sin **alcanzar** Bhagavān?
 अदन्ने व्यक्तपडिसुत्तारॆ— **सर्व-पाप-निवृत्तियुण्डाय्** - सर्व-पाप-निवृत्तियुण्टागियू, **भगवत्-प्राप्तियन्रिक्कॆ** - भगवत्-प्राप्तियल्लदॆ, **स्वात्म-मात्रानुभव-रूपमान कैवल्यं** - तन्न स्वन्त आत्मानुभव-मात्र-रूपवागि कैवल्यवॆन्दु हेळिकॊळ्ळुवदन्नु, **पॆरु वारुम् इल्लैये ?** - हॊन्दुवरू इल्लॆयो ? सर्व-पाप-निवृत्तियुण्टागिद्दरॆ कैवल्यानुभवक्कॆ कारणविल्लवॆम्ब अभिप्रायदिन्द ई प्रश्नॆयु. हागादरॆ कैवल्यवॆम्ब अनुभव वुण्टो ? ऎन्दरॆ उण्टु ऎन्दु मुन्दिन वाक्यगळिन्द स्थापिसुत्तारॆ—
 
 </details>
-
-
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -5972,7 +5805,6 @@ y, igualmente, la **realización** de kaiṅkarya o **servicio** a los pies del 
 आळवन्दारुम् ‘‘ऐश्वर्याक्षरयाथात्म्यभगवच्चरणार्थिनां’’(गीतार्थ सङ्ग्रहम् १२) ऎऩ्ऱुम्, 
 </details>
 
-
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
 भगवत्प्राप्तिव्यतिरिक्तमाग कैवल्यसिद्धियिल् सम्प्रदायत्तैक् काट्टुगिऱार् आळवन्दारुमित्यादिना । 
@@ -6018,7 +5850,6 @@ y, igualmente, la **realización** de kaiṅkarya o **servicio** a los pies del 
 > > Sin la gracia de Lakṣmī, la amada consorte del Señor con los ojos de loto,  
 **no podemos tener** las cosas valiosas **deseadas** (por los hombres) en saṁsāra, el **disfrute** del ser incorpóreo (en kaivalya) y el **disfrute** de Bhagavān".
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -6100,7 +5931,6 @@ y, igualmente, la **realización** de kaiṅkarya o **servicio** a los pies del 
 **He llegado** a tus pies."
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 गद्यत्तिलुम् ‘‘सर्वकामांश्च साक्षरान्’’(शरणागति-गद्यम्) ऎऩ्गिऱ वाक्यमुपात्तमायिऱ्ऱु। 
@@ -6149,7 +5979,6 @@ y, igualmente, la **realización** de kaiṅkarya o **servicio** a los pies del 
 > श्री-गीता-भाष्यादिषु चायम् अर्थः प्रपञ्चितः । 
 </details>
 
-
 <details><summary>English</summary>
 
 > This truth **is** also **stated** at length in Śrī Rāmānuja's GitāBhāṣya  
@@ -6161,7 +5990,6 @@ and such other **writings**.
 > Esta verdad **es** también **expuesta** detalladamente en el GitāBhāṣya de Śrī Rāmānuja.  
 y otros **escritos** similares.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -6253,7 +6081,6 @@ que **resulta** de la declaración
 **puede aumentarse** a este efecto.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 आगैयाल् ‘‘सर्वपापेभ्यो मोक्षयिष्यामि’’ ऎऩ्ऱ सर्वपापनिवृत्ति कैवल्यत्तुक्कुम् भगवत्प्राप्तिक्कुम् पॊदुवऩ्ऱो वॆऩ्गै मन्दचोद्यम्। 
@@ -6287,7 +6114,6 @@ que **resulta** de la declaración
 
 </details>
 
-
 #### सर्वपापक्षयय् उत्तमम् फलम्
 
 <details><summary>विजय-राघवः (क) - अवतारिका</summary>
@@ -6315,7 +6141,6 @@ que **resulta** de la declaración
 स्वतः प्राप्तं भगवद्-अनुभवं हित्वा ऽवस्थाने कारणाभावात्  
 तदा भगवद्-अनुभव-रहित आत्म-मात्रानुभवो न घटते । 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -6403,7 +6228,6 @@ sin el **disfrute** de Bhagavān
 
 </details>
 
-
 #### अपूर्ण-कर्म-क्षयः, कैवल्यत्वम्
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -6418,7 +6242,6 @@ sin el **disfrute** de Bhagavān
 ऐश्वर्यस्य जरा-मरण-दुःखानां च प्राप्तेः कारणेषु कर्मसु निवृत्तेषु  
 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -6437,7 +6260,6 @@ los karma-s que **producen** riqueza, y **sufrimientos** como la vejez y la muer
 
 आगैयाल् अव्ववस्थैयिल् ऐश्वर्यमुम् जरामरणादि दुःखङ्गळुम् वरुगैक्कीडाऩ कर्मङ्गळ् कऴिन्दु
 </details>
-
 
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
@@ -6471,8 +6293,6 @@ los karma-s que **producen** riqueza, y **sufrimientos** como la vejez y la muer
 
 </details>
 
-
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 परिपूर्ण-भगवद्-अनुभवत्तुक्कुप् प्रतिबन्धकम् आऩ कर्मङ् कऴियादे किडक्किऱव् अळविले
@@ -6482,7 +6302,6 @@ los karma-s que **producen** riqueza, y **sufrimientos** como la vejez y la muer
 
 परिपूर्ण-भगवद्-अनुभव-प्रतिबन्धकेषु कर्मस्व् अविनष्टेषु सत्सु, 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -6562,7 +6381,6 @@ Of this state it **has been said** :-
 the self **feels** that  
 there **is nothing** greater than it",  
 
-
 This state (of kaivalya) **is** a particular kind of **enjoyment**  
 which **consists** in the **experience** of one's own disembodied self.  
 
@@ -6619,7 +6437,6 @@ que **consiste** en la **experiencia** del propio yo incorpóreo.
 ऎऩ्ऱु सॊल्लुगिऱबडिये 
 </details>
 
-
 <details><summary>नीलमेघः (सं)</summary>
 
 > ‘‘आत्मार्थी चेत् त्रयो +++(योगाः)+++ ऽप्य् +++(→प्रपत्तिम् अन्तरा)+++ एते 
@@ -6647,12 +6464,10 @@ estos tres (karma yoga, jñāna yoga y bhakti yoga) **le permitirán alcanzar** 
 que **se llama** kaivalya".
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 ‘‘आत्मार्थी चेत्त्रयोऽप्येते तत्कैवल्यस्य साधकाः’’(गीतार्थ सङ्ग्रहम् २७) ऎऩ्ऱु सॊल्लुगिऱबडिये 
 </details>
-
 
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
@@ -6704,7 +6519,6 @@ que **se llama** kaivalya".
 
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तऩक्कु शक्यम् आयिरुप्पद् ऒरु उपाय-विशेषत्ताले  
@@ -6721,7 +6535,6 @@ que **se llama** kaivalya".
 **कैवल्यम्** इति नाम चक्रुः । +++(4)+++ 
 [[P408]]
 </details>
-
 
 <details><summary>English</summary>
 
@@ -6744,7 +6557,6 @@ y que **resulta** de la **adopción** de un upāya particular dentro de la capac
 porque **es** el **disfrute** del mero yo (kevala)  
 sin **asociación** ni con acit ni con Bhagavān.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -6783,7 +6595,6 @@ sin **asociación** ni con acit ni con Bhagavān.
 सर्वोपाधि-निवृत्तिम् अभिप्रेति । +++(4)+++ 
 </details>
 
-
 <details><summary>English</summary>
 
 (In some places) mukti or the attainment of Bhagavān **is called** by the word kaivalya  
@@ -6797,7 +6608,6 @@ in order to **show** that all upādhis or conditioning factors
 para **mostrar** que todos los upādhis o factores condicionantes  
 **han dejado** de **existir** en mukti.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -6880,7 +6690,6 @@ para **mostrar** que todos los upādhis o factores condicionantes
 
 </details>
 
-
 #### मुक्तेर् गौण-प्रयोगाः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -6901,7 +6710,6 @@ para **mostrar** que todos los upādhis o factores condicionantes
 
 इत्य्-आदिषु प्रयुक्तो मुक्ति-शब्दो ऽपि 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -6926,7 +6734,6 @@ que **se llama** mukti -
 **Los considero** como agua **vertida** en el suelo **saturada** con sal.  
 **Conozco** la dicha de **prestarte servicio**".
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -7027,7 +6834,6 @@ Sólo **significa** "Él **parece** un mukta".
 ‘‘विगतेच्छाभयक्रोधो यस्सदा मुक्त एव स’’(गीता ५-२८) इत्यादिगळिऱ्पोले निर्वाह्यम्।
 </details>
 
-
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
 विगतेच्छाभयक्रोधो यस्सदा मुक्त एव सः इत्यादिगळिऱ्पोले निर्वाह्यमिति । तथाच अन्द श्लोकत्तिल् मुक्तशब्दम् सिल पापनिवृत्तिमात्रत्तैक् कॊण्डु निर्व्यढमाऩाप्पोले आऴ्वाऩुडैय श्लोकत्तिल् आत्मानुभवमात्रत्तिले मुक्तिशब्दत्तैयुम् निर्वहिक्कलामॆऩ्ऱु करुत्तु।
@@ -7065,7 +6871,6 @@ Sólo **significa** "Él **parece** un mukta".
 देवानाम् अ-मरत्व-व्यपदेशवद् आपेक्षिकम् ; 
 </details>
 
-
 <details><summary>English</summary>
 
 It **may be asked** 
@@ -7095,7 +6900,6 @@ En comparación con los seres humanos,
 **se puede decir** que **son** relativamente inmortales,  
 porque **viven** mucho más.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -7153,8 +6957,6 @@ porque **viven** mucho más.
 
 </details>
 
-
-
 ##### क्रम-मुक्तिः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -7165,7 +6967,6 @@ porque **viven** mucho más.
 
 क्रमेण मुक्ति-पर्यन्ततया भवन-रूपं विषयं प्रतिपादयतीति वा । 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -7233,7 +7034,6 @@ O **puede explicarse** como **afirmando** que kaivalya **conducirá**, con el pa
 इत्थं विभव-व्यूह-सालोक्यादि-मात्रे मुक्ति-शब्दो ऽपि निर्वाह्यः । 
 </details>
 
-
 <details><summary>English</summary>
 
 In the same way **should be explained** the **use** of the word mukti  
@@ -7262,7 +7062,6 @@ de acuerdo con el principio **llamado** tat-kratu -
 Desde ese mundo, después de **meditar** en el Ser Supremo,  
 él **alcanzará** Paramapada, que **es** verdadero moksha.)
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -7306,7 +7105,6 @@ Desde ese mundo, después de **meditar** en el Ser Supremo,
 कैवल्यवन्नु सेरिदवरिगॆ पुनर्-आवृत्तियिल्लदॆ भगवद्-उपासना अथवा शरणागतिय मूलक मुक्तियादुदरिन्द, कैवल्य-शब्दक्कॆ मुक्तियॆन्दु औपचारिकवागि कॆलवरु हेगॆ हेळिदरो, हागॆये सालोक्य, सारूप्य, सामीप्य-शब्दगळू औपचारिकवागि सायुज्यवाद मुक्तिये ऎन्दु हिन्दॆ परिपूर्ण-ब्रह्मानुभवाधिकारदल्लि हेळिरुवदन्नु ज्ञापकक्कॆ तरुत्तारॆ—
 
 </details>
-
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -7359,7 +7157,6 @@ Esto **es** sarupyam
 Otros todavía **alcanzan** sayujyam  
 y **es** esto que **lleva** por el nombre mokṣa".
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -7423,7 +7220,6 @@ y **es** esto que **lleva** por el nombre mokṣa".
 परम-पदं गतस्य भोगसाम्यम् ।
 </details>
 
-
 <details><summary>English</summary>
 
 The "sayujyam" **referred to** here  
@@ -7439,7 +7235,6 @@ El "sayujyam" **mencionado** aquí
 y **disfrutando** la misma bienaventuranza que la de Bhagavān  
 (y esto solo **es** mukti real y verdadero).
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -7483,7 +7278,6 @@ y **disfrutando** la misma bienaventuranza que la de Bhagavān
 
 </details>
 
-
 #### कैवल्यम् अ-मुक्तिः
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -7497,7 +7291,6 @@ y **disfrutando** la misma bienaventuranza que la de Bhagavān
 केवलात्मानुभवो नित्यो नेत्य् अयम् अर्थः,  
 साक्षान् मोक्षो नेत्य् अयम् अर्थश् च
 </details>
-
 
 <details><summary>English</summary>
 
@@ -7579,7 +7372,6 @@ y que **no es** mokṣa real
 
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > ‘‘चतुर्-विधा मम जना  
@@ -7599,7 +7391,6 @@ y que **no es** mokṣa real
 अहम् एव गतिस् तेषां  
 निराशीः कर्म-कारिणाम् । 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -7626,7 +7417,6 @@ A estos hombres que **realizan** sus deberes y ritos
 sin ningún **apego** ni **deseo** por su fruto,  
 **Yo soy** solo la meta.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -7701,12 +7491,10 @@ Todos estos (tres) **están sujetos** a **caer** (de su estado elevado)
 pero el jnani (que **es** un ekāntin) **alcanza** mokṣa."
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 ये तु शिष्टास्त्रयोभक्ताः फलकामाहि ते मताः ॥ सर्वे च्यवनधर्माणः प्रतिबुद्धस्तु मोक्षभाक्’’(भारतम् शान्ति-पर्व ३५०-३३-३३५) ऎऩ्गिऱ वचनत्ताले सिद्धम्। 
 </details>
-
 
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
@@ -7774,7 +7562,6 @@ pero el jnani (que **es** un ekāntin) **alcanza** mokṣa."
 
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > ‘‘मुच्येतार्तस् तथा रोगात्  
@@ -7824,12 +7611,10 @@ el hombre (jijnasu) que **quiere disfrutar** de su yo incorpóreo
 el bhakta o devoto **alcanzará** mokṣa".
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 ‘‘मुच्येतार्तस्तथारोगात् श्रुत्वेमामादितः कथाम् । जिज्ञासुर्लभते भक्तिं भक्तो भक्तगतिं लभेत्’’(भारतम् शान्ति-पर्व ३४८-८१) ऎऩ्गैयाले 
 </details>
-
 
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
@@ -7882,7 +7667,6 @@ el bhakta o devoto **alcanzará** mokṣa".
 क्रमेण ज्ञानी भवतीत्य् उक्तं भवति ।
 </details>
 
-
 <details><summary>English</summary>
 
 This amounts to **stating** that the jijnasuh **spoken of** in the Gita,  
@@ -7896,7 +7680,6 @@ Esto **equivale** a **afirmar** que el jijnasuh del que **se habla** en el Gita,
 quien **está deseoso** de **experimentar** su yo,  
 **se**, con el paso del tiempo, **se convertirá** en un jnani.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -7942,7 +7725,6 @@ quien **está deseoso** de **experimentar** su yo,
 
 </details>
 
-
 #### कैवल्यम् अ-स्थिरम्
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -7959,7 +7741,6 @@ quien **está deseoso** de **experimentar** su yo,
 
 इति भगवद्-अनुभवस्य नित्यत्वोक्तेर् (अपि) 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -8071,7 +7852,6 @@ En este (verso tamil) se dice que el **disfrute** de Bhagavān **es** eterno.
 
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > इदुक्कु व्यवच्छेद्यम् आगच् चॊल्लुम् आत्म-मात्रानुभवम्  
@@ -8088,7 +7868,6 @@ En este (verso tamil) se dice que el **disfrute** de Bhagavān **es** eterno.
 इत्य् एतद् व्यञ्जितम् । 
 </details>
 
-
 <details><summary>English</summary>
 
 and the **experience** of the disembodied self,  
@@ -8102,7 +7881,6 @@ y la **experiencia** del yo incorpóreo,
 que **se distingue** de ella,  
 **se** indirectamente **se dice** que no es eterno.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -8185,7 +7963,6 @@ que **se distingue** de ella,
 नाशाभाव-प्रतिपादकं वचो ऽपि 
 </details>
 
-
 <details><summary>English</summary>
 
 (It is true that) the **experience** of the **measureless** self **is described** as **imperishable** or without changes like **diminution** or **increase** -  
@@ -8195,7 +7972,6 @@ que **se distingue** de ella,
 
 (Es cierto que) la **experiencia** del yo **inmensurable se describe** como **imperecedera** o sin cambios como **disminución** o **aumento** -
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -8246,7 +8022,6 @@ que **se distingue** de ella,
 चातुर्मास्यादि-कर्म-फल-विशेषेष्व् अक्षय्यत्वोक्तिवत् 
 </details>
 
-
 <details><summary>English</summary>
 
 like the **statement** of the fruit of the rite called cāturmāsya **being imperishable**; 
@@ -8267,7 +8042,6 @@ como la **afirmación** del fruto del rito **llamado** cāturmāsya **siendo imp
 **चातुर्मास्यादि-कर्म-फल-विशेषङ्गळिल्** - चातुर्मास्यवे मॊदलाद यज्ञ-फल-विशेषगळल्लि, **अक्षयत्व** - नाश-रहितत्व **उक्ति पोले** - हेळिरुव हागे 
 
 </details>
-
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -8335,7 +8109,6 @@ sólo **significa** que
 
 **"ऎनैयूळि"** - अनेक-कालवर्ति **ऎऩ्गिऱ** - ऎन्दु हेळुव, **अतिचिर-काल-स्थायित्वाभिप्रायम्** - अल्लि बहु-काल स्थिरवागि कैवल्यदल्लिरुवनु ऎम्ब तात्पर्यवु. 
 
-
 नम्माळ्वारवरु **इरुदिकूडा** ऎन्दरॆ नाश-राहित्यवु कैवल्यदल्लि उण्टॆन्दु हेळिदुदु बहु-काल अल्लि इरुत्तानॆम्ब अभिप्रायदिन्द हेळिदरे विना, अल्लिये नित्यवागि इद्दुबिडुवनॆम्ब अभिप्रायदिन्द हेळलिल्लवु. इदक्कॆ ऒन्दु दृष्टान्तवन्नु कॊट्टरु; एनॆन्दरॆ चातुर्मास्य-कर्म-फलदल्लि हेळिरुवदेनॆन्दरॆ ? 
 
 > "अक्षय्यं ह वै चातुर्मास्य-याजिनः सुकृतं भवति" 
@@ -8402,12 +8175,10 @@ Esta localidad donde el yo **disfruta** se **describe** así:--
 aquellos que **quieren disfrutar** de sí mismos **van**".
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 ‘‘योगिनाममृतं स्थानं स्वात्मसन्तोषकारिणाम्’’(विष्णुपुराणम् १-६-२८) ऎऩ्ऱु इव्वात्मानुभवस्थानविशेषमुञ्जॊल्लप्पट्टदु। 
 </details>
-
 
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
@@ -8463,7 +8234,6 @@ aquellos que **quieren disfrutar** de sí mismos **van**".
 अस्मिन् प्रकरणे, 
 </details>
 
-
 <details><summary>English</summary>
 
 That this locality **is not** Paramapada  
@@ -8476,12 +8246,10 @@ Que esta localidad **no es** Paramapada
 **es** también **evidente** de otro sloka en el mismo contexto:
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 इस् स्थानविशेषम् परमपदमऩ्ऱॆऩ्ऩुम् इडम् इप् प्रकरणन्दऩ्ऩिले 
 </details>
-
 
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
@@ -8542,7 +8310,6 @@ Que esta localidad **no es** Paramapada
 **alcanza** esa morada suprema que los eternos suris **están contemplando**.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 ‘‘एकान्तिनस्सदा ब्रह्मध्यायिनो योगिनो हि ये । तेषां तत्परमं स्थानं यद्वै पश्यन्ति सूरयः’’(विष्णुपुराणम् १-६-३९) 
@@ -8579,7 +8346,6 @@ Que esta localidad **no es** Paramapada
 
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ऎऩ्ऱु भगवत्-प्राप्ति-कामऩ् आऩ परमैकान्तिक्कु  
@@ -8591,7 +8357,6 @@ Que esta localidad **no es** Paramapada
 इति भगवत्-प्राप्ति-कामस्य परमैकान्तिनः  
 सूरिदृश्यस्य स्थानान्तरस्य प्रतिपादनात् सिद्धम् । 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -8609,7 +8374,6 @@ que el ekāntin que **está deseoso** de **alcanzar** Bhagavān
 y que **es** un lugar **mirado** por los suris.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 ऎऩ्ऱु भगवत्प्राप्तिकामऩाऩ परमैकान्तिक्कु सूरिदृश्यमाऩ स्थानान्तरञ् जॊल्लुगैयाले सिद्धम्। 
@@ -8620,7 +8384,6 @@ y que **es** un lugar **mirado** por los suris.
 **ऎऩ्ऱु** - ऎम्बदागि, **भगवत्-प्राप्ति-कामनाऩ** - भगवन्तनन्ने प्राप्यवागि हॊन्दबेकॆम्ब अपेक्षॆयुळ्ळ, **परमैकान्तिगे, सूरि-दृश्यमान** - नित्य-सूरिगळिन्द अनुभविसल्पडुत्तिरुव, **स्थानान्तरम्** - कैवल्यक्किन्त बेरॆयाद स्थानवु वैकुण्ठवॆन्दु, **शॊल्लुगैयाले** - ई प्रमाणवु हेळुवदरिन्द, **सिद्धम्** - कैवल्यवे बेरे परम-पदवे बेरॆ ऎम्बुदु स्थापितवु. “**इस्थान-विशेषम् परम-पदम् अऩ्ऱॆऩ्ऩुमिडम्**” ऎम्बुदु इदक्कॆ कर्तृ-पदवु.
 
 </details>
-
 
 #### ब्रह्मात्मक-स्वात्मानुसन्धानम्
 <details><summary>विजय-राघवः (क) - अवतारिका [यान्त्रिकम्]</summary>
@@ -8648,7 +8411,6 @@ y que **es** un lugar **mirado** por los suris.
 भाष्यादिष्व् अर्चिर्-आदि-गतिर् ब्रह्म-प्राप्तिश् चाभ्यधायिषाताम् । 
 </details>
 
-
 <details><summary>English</summary>
 
 In such treatises as Śrī Bhāṣya (and GitāBhāṣya )  
@@ -8666,7 +8428,6 @@ aquellos que **meditan** en sí mismos con Brahman como su yo interior, como en 
 **pase** (después de la muerte) a lo largo de la ruta arcirādi  
 y **alcanzar** Brahman.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -8743,7 +8504,6 @@ y **alcanzar** Brahman.
 अत एषां पञ्चाग्निविद्या-निष्ठानाम्  
 आत्म-मात्रानुभवरूपम् अवान्तर-फलं प्राप्तम् अपि  
 </details>
-
 
 <details><summary>English</summary>
 
@@ -8822,7 +8582,6 @@ Por lo tanto, a aquellos que **meditan** en sí mismos según el Pañcāgni vidy
 मधु-विद्या-न्यायाद् ब्रह्म-प्राप्ति-पर्यन्तं संपद्येत ।
 </details>
 
-
 <details><summary>English</summary>
 
 However, according to the principle **explained** in the madhu vidyā, they will ultimately **attain** Brahman. 
@@ -8832,7 +8591,6 @@ However, according to the principle **explained** in the madhu vidyā, they will
 
 Sin embargo, de acuerdo con el principio **explicado** en el madhu vidyā, finalmente **alcanzarán** Brahman.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -8880,7 +8638,6 @@ Sin embargo, de acuerdo con el principio **explicado** en el madhu vidyā, final
 
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
-
 ई विषयदल्लि स-विस्तारवाद उपपादनॆगॆ दासनु [भगवद्-गीता-द्वितीय-षट्कद ९८४-९९४ नॆय पुटगळन्नु पराम्बरिसि. अल्लि ई विद्यॆगॆ पञ्चाग्नि-विद्यॆ ऎन्दु एकॆ हॆसरु ऎम्बुदू उपपादितवु. श्री-यति-वर्यरु क्रमेण ब्रह्म-प्राप्ति ऎन्दे हेळिरुवदरिन्द पञ्चाग्नि-विद्या-निष्ठनिगॆ उण्टागुव स्वात्मानुसन्धानवुळ्ळ कैवल्यवु अ-नित्यवे ऎम्ब भाववु. गीता १२ नॆय अध्यायद प्रथम-श्लोकदल्लि प्राज्ञनाद अर्जुननु ज्ञानियागि दहर-विद्या-निष्ठनागि निन्नन्नु बन्दु सेरलो ? ऐकान्त्यवु तनगॆ अ-साध्यवादुदरिन्द जिज्ञासुवागि पञ्चाग्नि-विद्या-निष्ठनागि बन्दु सेरलो ? ऎन्दु प्रश्निसुत्तानॆ. इदु विळम्बयुक्तवागि क्लेशाधिकवुळ्ळद्दादुदरिन्द बेडवॆन्दु हेळि ज्ञानियागि नॆट्टगॆ ऎल्लियू निल्लदॆ बन्दु सेरुव दहरादि-विद्या-निष्ठनागु ऎन्दु उपदेशिसुत्तारॆ-
 
 **मधु-विद्या-न्याय** - मधु-विद्यॆयु छां. ३. १ रिन्द ११ रवरॆगॆ हेळिरुत्तदॆ. ई ब्रह्म-विद्या-निष्ठरिगॆ वस्व्-आदि-लोक-प्राप्तियागि अनन्तर मोक्षवॆन्दु हेळिरुत्तदॆ. व्यास-शिष्यरु जैमिन्य्-आचार्यरु वसु-लोकदल्ले इरुव देवतॆगळिगॆ ईगले वसु-लोक-प्राप्तियिरुवदरिन्द मधु-विद्यॆयल्लि अधिकारविल्लवॆन्दु ऊहिसिदरु. श्री-व्यास-महर्षियु तम्म शिष्यर अभिप्रायवन्नु खण्डिसि, हागॆ मधु-विद्या-निष्ठरादवरिगॆ कल्पान्तवाद मेले वस्व्-आदि-लोक-प्राप्तियुण्टागि अनन्तर मोक्षवन्नु हॊन्दुवरु. (ब्र. सू. १. ३. ३०-२). इदक्कॆ मधु-विद्यॆ ऎन्दु एकॆ हॆसरु ऎन्दरॆ अल्लि ऐदु विध देवतॆगळिगॆ तुम्बा सुख-करवागि मधुविन हागॆ भोग्यवादुदरिन्द. हागॆये कौषीतकीयल्लि हेळुव प्रतर्दन-विद्यॆयल्लि इन्द्र-शरीरक-परमोपासनॆयु हेळल्पट्टु अदर फलवागि इन्द्र-लोक-प्राप्तियु हेळल्पट्टिरुत्तदॆ. शास्त्र-दृष्टियिन्द नन्नन्नु उपासिसु ऎन्दरॆ मच्-छरीरक-परमात्मनन्नु उपासिसु ऎम्ब भाववु. ब्र. सू. १. १. २९. इदक्कॆ प्रतर्दन-विद्यॆ ऎन्दु एकॆ हॆसरु
@@ -8890,7 +8647,6 @@ Sin embargo, de acuerdo con el principio **explicado** en el madhu vidyā, final
 ऎन्दरॆ प्रतर्दन-ऋषियु इन्द्रनल्लिगॆ होगि मनुष्यरिगॆ हिततमवाद उपायवु यावुदु, दयमाडि तिळिसि ऎन्दु केळुव सन्दर्भवादुदरिन्द हागॆ हॆसरु. हागल्लदॆ बरी इन्द्रनन्नु उपासनॆयन्नु माडिदरॆ इन्द्रनिगॆ दिव्य-मङ्गळ-विग्रहविल्लदादुदरिन्द प्रतीकालम्बनवागुवदरिन्द, अन्तवनिगॆ कैवल्य-प्राप्तियू अनन्तर अर्चिर्-आदि-गतियू मोक्षवू इल्लवॆन्दु मुन्दॆ अप्पणॆ कॊडिसुत्तारॆ- 
 
 </details>
-
 
 #### फल-भेदः, गति-भेदः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -8911,7 +8667,6 @@ Sin embargo, de acuerdo con el principio **explicado** en el madhu vidyā, final
 
 +++(ब्रह्म-दृष्ट्या)+++ नामाद्य्-उपासनानाम् इवार्चिर्-आदि-गतिर् ब्रह्म-प्राप्तिश् च नास्तीत्य् एतम् अर्थम्  
 </details>
-
 
 <details><summary>English</summary>
 
@@ -8937,7 +8692,6 @@ como si **fueran** (Brahman),
 no **existe** el paso por la ruta arcirādi, ni el **alcanzo** de Brahman.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 प्रकृतिसंसृष्टमायादल् प्रकृतिवियुक्तमायादलिरुक्कुम् आत्मवस्तुवै स्वरूपेणवादल् ब्रह्मदृष्टियालेयादल् पण्णुम् अनुसन्धानङ्गळ् नालुक्कुम् नामाद्युपासनङ्गळुक्कुप्पोले अर्चिरादिगतियुम् ब्रह्मप्राप्तियुमिल्लैयॆऩ्ऩुमिडत्तै
@@ -8947,7 +8701,6 @@ no **existe** el paso por la ruta arcirādi, ni el **alcanzo** de Brahman.
 
 इप्पडि विष्णुपदाख्यकैवल्यस्थानत्तिल् स्वात्मानुभवत्तैप् पण्णुम् केवलर्गळिल् पञ्चाग्निविद्यानिष्ठऩाऩ केवलऩुक्कव्वनुभवम् मुक्तिपर्यन्तमामॆऩ्ऱाल् प्राणविद्यानिष्ठर्गळाय् स्वात्मानुभवम् पण्णुगिऱ केवलर्गळुक्कुम् अदु ब्रह्मप्राप्तिपर्यन्तमागादो वॆऩ्ऩ वरुळिच्चॆय्गिऱार् प्रकृतिसंसृष्टमायादलित्यादिना । 
 </details>
-
 
 <details><summary>४२तमाहोबिल-यतिः - आत्मोपासक-भेदाः</summary>
 
@@ -9032,7 +8785,6 @@ no **existe** el paso por la ruta arcirādi, ni el **alcanzo** de Brahman.
 
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > ‘‘+++(स्वात्म-मात्र-ध्यानादिभिर्)+++ अ-प्रतीक+++(-मात्र)++++आलम्बनान् +++(अर्चिरादि-मार्गेण)+++ नयतीति बादरायणः,  
@@ -9050,7 +8802,6 @@ no **existe** el paso por la ruta arcirādi, ni el **alcanzo** de Brahman.
 
 इति सूत्रे ऽनुजग्राह । 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -9117,7 +8868,6 @@ Tat-kratu **es** el principio que **establece** la verdad-
 
 Entonces, si **medita** solo en sí mismo, **se convertirá** en el yo (y **no alcanzará** Brahman).)
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -9221,8 +8971,6 @@ Entonces, si **medita** solo en sí mismo, **se convertirá** en el yo (y **no a
 
 </details>
 
-
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > ‘‘श्रुतोपनिषत्क-गत्य्-अभिधानाच् च’’(ब्रह्म-सूत्रम् १-२-१७) 
@@ -9270,7 +9018,6 @@ Esto **se hace** en el sūtra.
 > “ya que **se hace mención** de la ruta **meditada** en  
 por aquellos que **han escuchado** los Upaniṣads” (es decir, por aquellos que **meditan** en Brahman).
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -9340,13 +9087,17 @@ por aquellos que **han escuchado** los Upaniṣads” (es decir, por aquellos qu
 ऎऩ्ऩुम् इडम् सिद्धम् आयिऱ्ऱु।
 </details>
 
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+जीवमात्रोपासकस्य अर्चिरादिगतिर्नास्तीति सिद्धम्।
+</details>
+
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
 > जीव-मात्रोपासकस्यार्चिर्-आदि-गतिर् न
 
 इत्य् एतत् सिद्धं भवति ।
 </details>
-
 
 <details><summary>English</summary>
 
@@ -9426,7 +9177,6 @@ para aquel que **medita** únicamente en sí mismo,
 
 </details>
 
-
 #### निगमनम्
 <details><summary>विजय-राघवः (क) - अवतारिका [यान्त्रिकम्]</summary>
 
@@ -9444,7 +9194,6 @@ para aquel que **medita** únicamente en sí mismo,
 अतो ब्रह्म-प्राप्ति-रहितानाम्  
 अस्मिन् श्लोके उच्यमाना सर्व-पाप-निवृत्तिर् नास्ति । 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -9518,8 +9267,6 @@ Por lo tanto, a aquellos que **no alcanzan** Brahman,
 सर्व-पाप-निवृत्तिमतां ब्रह्मानुभव-सङ्कोचो नास्ति ।
 </details>
 
-
-
 <details><summary>English</summary>
 
 To those whose sins **have been pardoned** or **cancelled**,  
@@ -9531,7 +9278,6 @@ there **is no limitation** in regard to the **enjoyment** of Brahman.
 A aquellos cuyos pecados **han sido perdonados** o **cancelados**,  
 **no hay limitación** con respecto al **disfrute** de Brahman.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -9550,7 +9296,6 @@ A aquellos cuyos pecados **han sido perdonados** o **cancelados**,
 **सर्व-पाप-निवृत्तियुडैयार्कु** - सर्व-पाप-निवृत्तियन्नु हॊन्दिदवरिगॆ, **ब्रह्मानुभव-सङ्कोचमिल्लै** - परिपूर्ण-ब्रह्मानुभवदल्लि सङ्कोचविल्लवु. इदु श्री-मध्वाचार्यर अभिप्रायवाद मोक्षानुभवदल्लि आनन्द-तारतम्य उण्टॆम्बुदक्कॆ विरुद्धवाददु. नम्म सिद्धान्त-प्रकार आनन्ददल्लि तारतम्यविल्लवॆम्बुदु **“परमं साम्यम् उपैति”** ऎम्ब श्रुति-वाक्यदिन्द सिद्धवु.
 
 </details>
-
 
 <details><summary>विजय-राघवः (क) - अवतारिका [यान्त्रिकम्]</summary>
 
@@ -9572,7 +9317,6 @@ A aquellos cuyos pecados **han sido perdonados** o **cancelados**,
 
 केवलात्मानुभव-कारणस्य परिपूर्ण-ब्रह्मानुभव-प्रतिबन्धकस्य कर्म-विशेषस्य निवृत्ति-सिद्धेः  
 </details>
-
 
 <details><summary>English</summary>
 
@@ -9624,7 +9368,6 @@ y que **surgió** como un **obstáculo** para el pleno y perfecto **disfrute** d
 
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ‘‘माम् एवैष्यसि’’ ऎऩ्ऱु कीऴ्-श्लोकत्तिऱ् सॊऩ्ऩ अर्थम्  
@@ -9635,7 +9378,6 @@ y que **surgió** como un **obstáculo** para el pleno y perfecto **disfrute** d
 
 "माम् एवैष्यसि" इति पूर्वश्लोकोक्तो ऽर्थो ऽत्र +++(चरम-श्लोके)+++ सिद्धो भवति । 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -9695,7 +9437,6 @@ lo que **se afirma** en el śloka anterior, es decir, "Tú **me alcanzarás** a 
 
 "माम् एवैष्यसि" इत्य् उक्ता प्राप्तिर् नाम - परिपूर्णानुभवः । 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -9765,7 +9506,6 @@ lo que **se afirma** en el śloka anterior, es decir, "Tú **me alcanzarás** a 
 अर्चिर्-आदि-गतिर्, देश-विशेष-प्राप्तिश् च भवतः । 
 </details>
 
-
 <details><summary>English</summary>
 
 In order that this perfect **enjoyment** **may happen**,  
@@ -9779,7 +9519,6 @@ Para que este perfecto **disfrute pueda suceder**,
 la ruta archirādi **tiene** que **ser atravesada**  
 y también **se debe llegar** a una región o localidad en particular.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -9873,8 +9612,6 @@ y también **se debe llegar** a una región o localidad en particular.
 
 </details>
 
-
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > इक् क्रमत्तिले +++(←अर्चिरादि-गतेः, वैकुण्ठ-प्राप्तेः परम्)+++ इव्व्-अनुभवङ् कॊडुप्पद् आग  
@@ -9892,7 +9629,6 @@ y también **se debe llegar** a una región o localidad en particular.
 इत्य् एषो ऽर्थः   
 एतद् गति-विशेषादि-प्रतिपादक-शास्त्रैः सिद्धः ।
 </details>
-
 
 <details><summary>English</summary>
 
@@ -9913,7 +9649,6 @@ el pleno y perfecto **disfrute** (de Sí Mismo) **debe concederse** en este orde
 la **entrada** a la región o localidad  
 y luego el **disfrute**).
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -9965,7 +9700,6 @@ y luego el **disfrute**).
 
 </details>
 
-
 ### अनुभवान्तरास्थिरता
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -9987,8 +9721,6 @@ y luego el **disfrute**).
 विभव-लोकादि-प्राप्तेः काले च  
 जायमानः +++(ज्ञानम्→)+++ प्रकाशः  
 </details>
-
-
 
 <details><summary>English</summary>
 
@@ -10053,13 +9785,11 @@ la **visión** o **realización** que obtiene...
 परिमितमुम् आय् विच्छेदवत्तुम् आय् इरुक्कुम्।
 </details>
 
-
 <details><summary>नीलमेघः (सं)</summary>
 
 सुकृताधीनः करणायत्तश् च भवतीत्य् अतः   
 परिमितो विच्छेदवांश् च भवति । 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -10077,12 +9807,10 @@ Por lo tanto esta **visión será parcial** o **limitada**
 y **responsable** de **interrupción**.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 सुकृताधीनमाय् करणायत्तमाय् वरुगिऱदागैयाले परिमितमुमाय् विच्छेदवत्तुमायिरुक्कुम्।
 </details>
-
 
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
@@ -10120,7 +9848,6 @@ y **responsable** de **interrupción**.
 
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 मुक्त-दशैयिऱ् पिऱक्किऱ प्रकाशम्  
@@ -10135,7 +9862,6 @@ y **responsable** de **interrupción**.
 परिपूर्ण-विषयः, पुनर्-विच्छेद-रहितश् च भवति । 
 </details>
 
-
 <details><summary>English</summary>
 
 But the **vision** that **results** in the state of mukti **is** full and perfect,  
@@ -10149,7 +9875,6 @@ Pero la **visión** que **resulta** en el estado de mukti **es** plena y perfect
 porque **no hay** factores que **limitan** o **disminuyen** la **experiencia**  
 **tampoco es responsable** de ninguna **interrupción** o **rotura** adicional.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -10177,7 +9902,6 @@ porque **no hay** factores que **limitan** o **disminuyen** la **experiencia**
 
 </details>
 
-
 ## परिपूर्ण-कैङ्कर्यम्
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -10201,7 +9925,6 @@ porque **no hay** factores que **limitan** o **disminuyen** la **experiencia**
 शेष्य्-अभिमतं परिपूर्-णकैङ्कर्यं प्राप्नोति । 
 </details>
 
-
 <details><summary>English</summary>
 
 As an **Overflow** (parivāha) of this **enjoyment arises** the perfect service or kaiṅkarya  
@@ -10224,12 +9947,10 @@ Siempre seré **tu **sirviente**.
 Por eso **dame órdenes diciendo** - "**Haz** esto en este hermoso lugar".
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 इव्वनुभवपरीवाहमाय् ‘‘क्रियतामिति मां वद’’(रामायणम् आरण्यकाण्डम् १५-७) ऎऩ्गिऱबडिये शेषियुगन्द परिपूर्णकैङ्कर्यम् वरुगिऱदु। 
 </details>
-
 
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
@@ -10301,7 +10022,6 @@ Por eso **dame órdenes diciendo** - "**Haz** esto en este hermoso lugar".
 
 </details>
 
-
 <details><summary>विश्वास-टिप्पनी</summary>
 
 > पारमार्थिक-भगवच्-चरण+अरविन्द-युगल…--  
@@ -10314,8 +10034,6 @@ Por eso **dame órdenes diciendo** - "**Haz** esto en este hermoso lugar".
 
 इति क्रमस् तत्रोक्तः। 
 </details>
-
-
 
 <details><summary>English</summary>
 
@@ -10332,12 +10050,10 @@ en la oración con la palabra pāramarthika
 **son** también implícitamente **sugeridos** de acuerdo con los pramāṇas.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 ‘‘पारमार्थिक’’ ऎऩ्गिऱ गद्यवाक्यत्तिऱ्सॊऩ्ऩ फलपर्वपरंपरैयॆल्लाम् इङ्गे यथाप्रमाणम् विवक्षिक्कप् पडुगिऱदु।  
 </details>
-
 
 <details><summary>४२तमाहोबिल-यतिः</summary>
 

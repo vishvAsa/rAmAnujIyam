@@ -53,7 +53,6 @@ Página 249
 कर्मभूमाव् एव भारतवर्षे ऽयं नियमविधिः, न म्लेच्छदेशे व्याप्तिर् इति लक्ष्मीनरसिंहार्यः। 
 </details>
 
-
 <details><summary>English</summary>
 
 The place where it is possible to concentrate all one's attention  
@@ -77,7 +76,6 @@ ya que **es** casi **igual** a Vaikuṇṭha.
 Muchos lugares que **han sido recetados** (para la **morada**) por los sabios  
 generalmente **tienen** esta aptitud (en estos dos aspectos).
 </details>
-
 
 <details><summary>मूलम् (सं॰प॰)</summary>
 
@@ -221,7 +219,6 @@ generalmente **tienen** esta aptitud (en estos dos aspectos).
 
 </details>
 
-
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
 **तात्पर्य** - साङ्ग-प्रपदनानुष्ठानवन्नु माडि कृत-कृत्यनाद प्रपन्ननिगॆ देहावसानदवरॆगू इरलु योग्यवाद वास-स्थळवु यावुदॆन्दरॆ तिळिसुत्तारॆ. अदु श्री-रङ्गादि--दिव्य-क्षेत्रवागिरबेकु. एकॆन्दरॆ अल्लि भगवत्-पाद--सेवॆ अर्चनॆ मॊदलादवुगळिगॆ बेकाद चित्तैकाग्रतॆयु दॊरॆयुत्तदॆ. ईतनु तनगॆ महोपकारियाद सर्वेश्वरनन्नु चित्तैकाग्रतॆयिन्द ध्यानिसतक्कद्दु. आग ईतनिगॆ सत्त्वोद्रेक उण्टागि बुद्धि-पूर्वोत्तराघगळल्लि अभिसन्धियिल्लदॆ, **"परमात्मनि यो रक्तो विरक्तो ऽपरमात्मनि"** ऎन्दु हेळिरुव हागॆ, ऐहिकदल्लि जहासॆयुण्टागि, तन्न स्व-रूपानुगुणवाद भगवद्-भागवत--कैङ्कर्यदल्लि नॆलॆसुवनु. हीगॆये अनेक-प्रपन्नरागि ज्ञानिगळाद भागवतरुगळु अल्लि सेरिरुवदरिन्द, उत्तर-कृत्याधिकारदल्लि हेळिरुवदन्नॆल्ला नडॆसलु अनुकूल उळ्ळवनागुत्तानॆ. नाल्कु पुण्य-क्षेत्रगळु बहळ मुख्यवादुवॆन्दु 
@@ -317,7 +314,6 @@ generalmente **tienen** esta aptitud (en estos dos aspectos).
 
 </details>
 
-
 ## न स्व-स्व-देश-विशेष-बन्धः
 <details><summary>English</summary>
 
@@ -355,7 +351,6 @@ La Prapanna **es deseosa y ansiosa por vivir** el resto de su vida
 de una manera que **sería inofensiva y agradable** para el Señor.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 इरुन्द नाळिप्पडि स्वयंप्रयोजनमाग निरपराधानुकूलवृत्तियिले रुचियुम् त्वरैयुमुडैयवऩाय्, 
@@ -382,7 +377,6 @@ de una manera que **sería inofensiva y agradable** para el Señor.
 निरपराधानुकूल्य वृत्तियिले भागवतकैङ्कर्यपर्यन्त भगवत्कैङ्कर्यत्तिले - इदिनाले इतराधिकारचतुष्टयार्थं सॊल्लप्पट्टदु.  
 तानिरुन्द - ...
 </details>
-
 
 <details><summary>विजय-राघवः (क)</summary>
 
@@ -493,7 +487,6 @@ de una manera que **sería inofensiva y agradable** para el Señor.
 इति चेत् —
 </details>
 
-
 <details><summary>English</summary>
 
 He is exclusively and supremely attached to the Lord as described in the (above) śloka.
@@ -510,7 +503,6 @@ Si se le **pregunta**
 cuál es el lugar **adecuado** para su **residencia**,
 **La respuesta** es la siguiente:-
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -571,7 +563,6 @@ Los lugares **habitados** por Bhagavatās
 
 इत्य् एतावद् एवेदानीम् उपादेयम् । 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -725,7 +716,6 @@ Se **ha dicho**:-
 > Y eso lo **mira** como su protector?"
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 अव्विडङ्गळ् तऩ्ऩिलुम् 'करुन्दड मुगिल्वण्णऩैक् कडैक्कॊण्डु कैदॊऴुम् पत्तर्गळिरुन्दवूरिलिरुक्कुम् माऩिडरॆत्तवङ्गळ् सॆय्दार् कॊलोव्'(पॆरियाऴ्वार् तिरुमॊऴि ४-४-७।)  ऎऩ्गिऱबडिये 
@@ -778,7 +768,6 @@ Se **ha dicho**:-
 
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 भागवतोत्तरम् आऩ देशम्  
@@ -789,7 +778,6 @@ Se **ha dicho**:-
 
 भागवतोत्तरो देशो मुमुक्षोः परिग्राहयः । 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -804,7 +792,6 @@ Incluso entre estos lugares,
 Esas regiones que **están habitadas** por Bhāgavatas  
 **deben ser elegidas** por (la Prapanna) deseosa de Mokṣa.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -848,7 +835,6 @@ Esas regiones que **están habitadas** por Bhāgavatas
 **भागवतोत्तरमान** - भागवत-प्राचुर्यवुळ्ळ ऎन्दरॆ अनेक-भागवतरुगळिरुव, प्रदेशवु, **मुमुक्षुवुक्कु परिग्राह्यम्** - मोक्षार्थिगॆ विशेष-ग्राह्यवु. 
 
 </details>
-
 
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
@@ -934,7 +920,6 @@ Aunque se dice
 > el gobernante que **creó** todas las cosas ",
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 ‘‘कलौ जगत्पतिं विष्णुं  
@@ -1002,7 +987,6 @@ Aunque se dice
 > **Nacerán** en números en Tamil Nad  
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 कलौ खलु भविष्यन्ति  
@@ -1034,7 +1018,6 @@ Aunque se dice
 **कलौ** - कलि-युगदल्लू कूड, **नारायण-परायणाः** - नारायणनल्लि आसक्तनाद मनस्सुळ्ळवरु, सुकृत-विशेषदिन्दलू, कलि-युगदल्लि सर्वेश्वरनन्नु होन्दुव उपायानुष्ठानवु तुम्बा सुककरवादुदरिन्दलू, **भविष्यन्ति** - जनिसुवरु अथवा आगुवरु. **महाभागाः** - नारायण-परायणराद अन्तह सुकृत-शालिगळाद महा-भागवतरुगळु मिक्क देशगळल्लि **क्वचित् क्वचित्** - एल्लो ऒन्दॊन्दु कडेयल्लि जनिसुवरु. **द्रमिडेषु** - द्रमिड-देशगळल्लू एल्लि जनिसुवरु ऎन्दरॆ हेळुत्तारॆ. 
 
 </details>
-
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1073,7 +1056,6 @@ Aunque se dice
 तथा प्रत्यक्षप्रमाणेन भागवतभूयस्त्वं निश्चेतुं वरम्। +++(5)+++ 
 </details>
 
-
 <details><summary>English</summary>
 
 > on the banks of the Tamraparni, of the Kritamala, of the Palar, of the renowned Cauvery and of the river which flows westwards 
@@ -1094,7 +1076,6 @@ Y de nuevo:
 > **se vuelven** puros en mente  
 > y muy **dedicado** a Bhagavān que se llama Vāsudeva ".
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -1150,7 +1131,6 @@ Y de nuevo:
 
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इत्य्-आदिगळिले कलि-युगत्तिल् भागवतर्गळ् वसिक्कुम् देश-विशेषञ् जॊल्लुगैयाले 
@@ -1161,7 +1141,6 @@ Y de nuevo:
 इत्य्-आदिषु  
 कलि-युगे भागवत-वास-स्थान-भूतानां देश-विशेषाणां प्रतिपादनाद्  
 </details>
-
 
 <details><summary>English</summary>
 
@@ -1194,6 +1173,11 @@ Y de nuevo:
 इन्द युगत्तिल् इप् प्रदेशङ्गळिल् भागवत-परिगृहीतम् आऩ स्थलङ्गळे परिग्राह्यङ्गळ्।  
 </details>
 
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+अस्मिन् युगे एतेषु प्रदेशेषु भागवत-परिगृहीतानि स्थलान्येव परिग्राह्याणि।
+</details>
+
 <details><summary>English</summary>
 
 As stated in these passages,  
@@ -1207,7 +1191,6 @@ Como **se indica** en estos pasajes,
 **Son** estos lugares habitados por Bhagavatās,  
 que **son adecuados** para la **residencia** de la Prapanna en este Kali Yuga.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -1239,7 +1222,6 @@ que **son adecuados** para la **residencia** de la Prapanna en este Kali Yuga.
 **इन्द युगत्तिल्** - ई कलि-युगदल्लि, **इप्प्रदेशङ्गळिल्** - चातुर्वर्ण्य-धर्म--प्रतिष्ठितवाद ई द्रमिड-प्रदेशगळल्लि, **भागवत-परिगृहीतमान** - भागवतरुगळिन्द स्वीकरिसल्पट्ट ऎन्दरॆ अवरुगळिगॆ अभिमतवाद स्थळगळॆ, **परिग्राह्यङ्गळ्** - प्रपन्ननिगॆ उपादेयवादवुगळु, आतनु अभिमानिसतक्कवु ऎम्ब भाववु. 
 
 </details>
-
 
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
@@ -1304,7 +1286,6 @@ En Śrī Narayaniya los Devas y los Rishis **dijeron**:
 > Por favor, **díga**-nos esto ”,
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 तिरुनारायणीयत्तिल्  
@@ -1339,7 +1320,6 @@ En Śrī Narayaniya los Devas y los Rishis **dijeron**:
 
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > गुरवो यत्र **पूज्यन्ते**  
@@ -1371,7 +1351,6 @@ En Śrī Narayaniya los Devas y los Rishis **dijeron**:
 > y **poseído** de autocontrol **se mantienen en reverencia**  
 > y donde el dharma **no ha sufrido** ningún deterioro.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -1437,7 +1416,6 @@ En Śrī Narayaniya los Devas y los Rishis **dijeron**:
 > Adharma **no te tocará** con su pie ".
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 यत्र वेदाश्च यज्ञाश्च तपस्सत्यं दमस्तथा ।  
@@ -1479,7 +1457,6 @@ En Śrī Narayaniya los Devas y los Rishis **dijeron**:
 
 इति भगवाननुजग्राह । 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -1523,7 +1500,6 @@ Bhagavān **respondió** como ~~ sigue ~~ arriba.
 
 </details>
 
-
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
 इन्तह उत्तमरागि उपदेशिसलु योग्यरागि, कर्म-निष्ठॆ ज्ञान-निष्ठॆगळिन्द विराजिसुव भागवतोत्तमरु याव पुण्य-स्थळदल्लिरुत्तारॆयो, ऎल्लि वेदाध्ययन-वर्णाश्रम-धर्म--यज्ञ-यागादिगळे मॊदलादवु शास्त्र-नियमनानुसारवागि नडॆयुत्तवो, अन्तह स्थळगळीग निमगॆ योग्यवाद स्थळगळु, एकॆन्दरॆ अन्तह स्थळगळल्लि अ-धर्मवॆम्बुवदु निम्मल्लि पाद-विन्यासवन्नु माडलारदु. ई नडॆयुत्तिरुव धर्मवु अ-धर्मवन्नु नुङ्गिबिडुत्तदॆ ऎम्ब तात्पर्यवु. ई मेलिन प्रकरणदल्लि **"हिंसा च धर्म-संयुक्ता"** ऎम्ब प्राचीन-पाठक्कॆ बदलागि ईचिन मुद्रणदल्लि **"अ-हिंसा धर्म-संयुक्ता"** ऎम्ब पाठवु कण्डुबरुत्तदॆ. कॆलवरु प्रत्यक्ष-पशु--वधॆयन्नु निषेधिसुवरु; तम्म सिद्धान्तक्कनुगुणवागि हीगॆ महर्षि-वाक्यवन्नु बदलायिसुवदु युक्तवादुदल्लवु. स्वामि-देशिकरवर कालद भारतदल्लि **हिंसा च धर्म-संयुक्ता** ऎम्बदागि इत्तॆम्बुवदु इदरिन्द व्यक्तवु. 
@@ -1544,7 +1520,6 @@ Los lugares sagrados donde **se adora** a Bhagavān en lostemplos
 **son** especialmente adecuados:
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अव्व् इडङ्गळ् तऩ्ऩिल्  
@@ -1560,7 +1535,6 @@ Los lugares sagrados donde **se adora** a Bhagavān en lostemplos
 स्वस्य **कैङ्कर्य-सौकर्य-युक्ते** स्थाने  
 निरन्तर-**वासः कर्तुम् उचितः** । 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -1579,7 +1553,6 @@ Entre ellos, los lugares sagrados donde Bhagavān **ha elegido estar presente** 
 **Debería vivir permanentemente** en uno de ellos  
 que **es adecuado** para su **servicio** al Señor.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -1607,13 +1580,11 @@ que **es adecuado** para su **servicio** al Señor.
 
 </details>
 
-
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
 इदरिन्द भागवत-प्रचुरवाद दिव्य-देशदल्लि प्रपन्ननु देहावसानदवरॆगू वासमाडतक्कद्दॆन्दु एर्पट्टितु. हीगॆ महा-भागवताभिमानवुळ्ळ दिव्य-देशवे प्रपन्ननिगॆ योग्यवाद वास-स्थळवॆम्बुवदक्कॆ दर्शन-स्थापकराद श्री-भाष्यकाररभिप्रायवन्नु उदाहरिसि इन्नू इतर प्रमाणगळिन्दलू अदन्ने स्थिरीकरिसुत्तारॆ :-
 
 </details>
-
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1684,7 +1655,6 @@ donde Sattva **es predominante**,
 
 </details>
 
-
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
 श्री-रङ्गदल्ले वसिसतक्कद्दॆन्दु हेळिदुदु श्री-रङ्गद हागॆ भागवत-प्राचु‌र्यविरुव इतर दिव्य-देशदल्लू वसिसबहुदॆम्बभिप्रायवॆन्दु भाविसतक्कद्दु. इदु श्री-यति-वर्यरनुग्रहिसिद पृथु-गद्य अथवा शरणागति-गद्यवॆम्ब ग्रन्थदल्लिदॆ. इदु श्री-यतीश्वर-रङ्गेश्वर-सल्लाप-रूपवादुदु. ई **श्री-रङ्गे सुखम् आस्व** ऎम्ब वाक्यवु श्री-रङ्ग-नाथनु यतीश्वररिगॆ उपदेशिसिद वाक्यवादुदरिन्द नमगू परम-परिग्राह्यवादुदु. 
@@ -1703,7 +1673,6 @@ donde Sattva **es predominante**,
 भगवत्-क्षेत्राण्य् एव विवेकिनो वास-स्थानानीत्य् एतम् अर्थम् 
 </details>
 
-
 <details><summary>English</summary>
 
 That only the holy places of Bhagavān  
@@ -1717,7 +1686,6 @@ Que solo los lugares santos de Bhagavān
 **son adecuados** para la residencia del hombre sabio **ha sido declarado**  
 por la gran salvia (Vyāsa) así:-
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -1758,13 +1726,11 @@ por la gran salvia (Vyāsa) así:-
 
 </details>
 
-
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
 इन्तह पुण्य-क्षेत्रगळु विवेकियाद ज्ञानिगू आवश्यकवॆन्दु इल्लि हेळिदुदरिन्द, ज्ञानियु ऎल्लि वासमाडिदरू आगबहुदु; ज्ञान-शून्यनीग इन्तह पुण्य-क्षेत्रगळल्लि वासमाडतक्कद्दॆन्दु भाविसबहुदॆन्दालोचिसि विवेकियाद प्रपन्ननिगू कूड भागवताभिमानवुळ्ळ पुण्य-क्षेत्रगळे वास-स्थळवॆन्दुपदेशिसुत्तारॆ :- 
 
 </details>
-
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1789,7 +1755,6 @@ por la gran salvia (Vyāsa) así:-
 
 </details>
 
-
 <details><summary>English</summary>
 
 > "The place where the Supreme Being, the God Nārāyaṇa who is eternal, dwells --  
@@ -1809,7 +1774,6 @@ por la gran salvia (Vyāsa) así:-
 > Ese es el lugar apto para austeridades;  
 > Ese es el lugar donde los Videntes Divinos y los Siddhas y todos los **demás realizan penitencia** ",
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -1844,7 +1808,6 @@ por la gran salvia (Vyāsa) así:-
 
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ऎऩ्ऱु आरण्यपर्वत्तिल् तीर्थयात्रैयिलुम्, 
@@ -1856,7 +1819,6 @@ por la gran salvia (Vyāsa) así:-
 
 इत्य् अरण्य-पर्वणि तीर्थ-यात्रायाम्, 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -1903,7 +1865,6 @@ En el contexto de los lugares de **peregrinación** en āranya parva
 (भारतम् भीष्म-पर्व १२-८।)  
 </details>
 
-
 <details><summary>English</summary>
 
 > " There is a mountain called Gomanta, O, king,  
@@ -1919,7 +1880,6 @@ En el contexto de los lugares de **peregrinación** en āranya parva
 > En esa montaña habita el Señor Nārāyaṇa de ojos de loto, el Señor de Lakṣmī,  
 > Quién es **cantado** en himnos (allí) por aquellos que **desean** mokṣa ".
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -1938,7 +1898,6 @@ En el contexto de los lugares de **peregrinación** en āranya parva
 क्षेत्रमे ज्ञातावुक्कुम् वासस्थलमॆऩ्ऱु करुत्तु।
 </details>
 
-
 <details><summary>विजय-राघवः (क)</summary>
 
 [vr_1_1629]**हे राजन्** - ओ राजनाद धृतराष्ट्रने, इदु सञ्जयनु क्रौञ्च-द्वीपवन्नु वर्णिसुव प्रकरणवु, **सुमहान्** - अत्यन्त दॊड्डदाद, **सर्व-धातुमान्** - गैरिकादि-समस्त-धातुगळन्नू हॊन्दिरुव, **गोमन्त**वॆम्ब पर्वतवु आ क्रौञ्च-द्वीपदल्लिदॆ, **यत्र** - याव प्रसिद्धवाद आ गोमन्त-पर्वतदल्लि, **श्रीमान्** - लक्ष्मियुक्तनाद, **कमल-लोचनः** - भक्त-मण्डलियल्लि कृपा-सूचकवाद कण्णुगळुळ्ळ पुण्डरीकाक्षनाद, **भगवान्** - षाड्गुण्य-परिपूर्णनाद **प्रभुः** - स्वामियाद, **हरिः** - पाप-नाशकनाद, नारायणनु, **नित्यं** - प्रतिनित्यवू, यावागलू, **मोक्षिभिः** - मोक्षाकाङ्क्षॆयुळ्ळवरिन्द, **संस्तुतः** - स्तोत्र माडल्पट्टवनागि, **नित्यं वसते** - यावागलू वासमाडुत्तानॆयो, 
@@ -1946,7 +1905,6 @@ En el contexto de los lugares de **peregrinación** en āranya parva
 [vr_1_1629]: भार. भीष्म. १२-८,९.
 
 </details>
-
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1958,7 +1916,6 @@ En el contexto de los lugares de **peregrinación** en āranya parva
 इति प्रदेशान्तरे च महर्षिर् अनुजग्राह । 
 </details>
 
-
 <details><summary>English</summary>
 
 and (in another context) elsewhere, we find (the above)
@@ -1968,7 +1925,6 @@ and (in another context) elsewhere, we find (the above)
 
 y (en otro contexto) en otro lugar, encontramos (lo anterior)
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -1993,7 +1949,6 @@ y (en otro contexto) en otro lugar, encontramos (lo anterior)
 **ऎन्रु** - ऎम्बदागि, **प्रदेशान्तरत्तिलुम्** - बेरॆ द्वीपवाद क्रौञ्च-द्वीपदल्लू, **महर्षियरुळिच्चॆय्दान्** - श्रीमन्-महा-भारत--कर्ता वाद व्यास-महर्षियु, अनुग्रहिसि हेळिदरु, 
 
 </details>
-
 
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
@@ -2029,7 +1984,6 @@ y (en otro contexto) en otro lugar, encontramos (lo anterior)
 इत्य्-अत्र
 </details>
 
-
 <details><summary>English</summary>
 
 Bhagavān Vālmīki also has stated :- 
@@ -2049,7 +2003,6 @@ Bhagavān Vālmīki también ha declarado:-
 > Para Śrī Rāma **nacido** de la raza de Kakustha  
 > **Pone** en ello como Kubera en Nandana ".
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -2102,7 +2055,6 @@ Bhagavān Vālmīki también ha declarado:-
 सुभग-शब्देन सूचितम् । 
 </details>
 
-
 <details><summary>English</summary>
 
 The word subhaga in this shloka  
@@ -2144,7 +2096,6 @@ como uno para **ser visitado** por **haber sido la residencia** de Bhagavān.
 
 </details>
 
-
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
 > मुनयश् च महात्मानो वसत्य् अस्मिन् शिलोच्चये
@@ -2170,7 +2121,6 @@ como uno para **ser visitado** por **haber sido la residencia** de Bhagavān.
 तेषां सीमसु न्यूनत्वाधिक्ये च पृथक् **प्रतिपाद्य**, 
 </details>
 
-
 <details><summary>English</summary>
 
 In the Sāttvata śāstras also,  
@@ -2190,7 +2140,6 @@ y los fundados por devotos
 y los grados de santidad unidos a ellos  
 **se describen** por separado
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -2249,7 +2198,6 @@ y los grados de santidad unidos a ellos
 
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > दुष्टेन्द्रिय-वशाच् चित्तं  
@@ -2272,7 +2220,6 @@ y los grados de santidad unidos a ellos
 
 मृत्युः, मन्दिरम्, वासः, देशः
 </details>
-
 
 <details><summary>English</summary>
 
@@ -2344,7 +2291,6 @@ y los grados de santidad unidos a ellos
 इति तत्-तत्-क्षेत्रेषु सीमाभ्यन्तरे निवासिनो  
 देह-न्यास-काले **जायमानो** विशेषो **ऽभ्यधायि** । 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -2459,7 +2405,6 @@ Por lo tanto, como **se indica** en el Śloka:-
 > **Debería** al menos **abstenerse** de lo que está prohibido ";
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 आगैयाल् ‘‘यत्किञ्चिदपि कुर्वाणो विष्णोरायतने वसेत् । न किञ्चिदपि कुर्वाणो विष्णोरायतने वसेत्’’() ऎऩ्गिऱबडिये 
@@ -2516,7 +2461,6 @@ Por lo tanto, como **se indica** en el Śloka:-
 
 </details>
 
-
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
 याव विधि-विहित--प्रवृत्ति--रूप--कैङ्कर्यगळन्नु माडलु शक्तियिल्लदिद्दरू, शास्त्र-निषिद्धवाद निवृत्ति-रूप--कैङ्कर्यगळन्नादरू मत्तु आज्ञा-कैङ्कर्यगळन्नु नडिसिकॊण्डादरू वसिसतक्कद्दु. अदरिन्दले सर्वेश्वरनु सुप्रीतनागुवनु. हागॆ कॆलवु काल वसिसिदरॆ स्वामि-कृपॆयुण्टागि विहित अनुज्ञा-कैङ्कर्यगळन्नु माडलु शक्तियू लभिसबहुदु ऎम्ब तात्पर्यवु" **ऎङ्गिरपडिये** - ऎन्दु हेळिरुव हागॆ, 
@@ -2538,7 +2482,6 @@ Por lo tanto, como **se indica** en el Śloka:-
 
 </details>
 
-
 <details><summary>English</summary>
 
 the prapanna would do well to live in a place  
@@ -2552,7 +2495,6 @@ La Prapanna haría bien en **vivir** en un lugar
 **Santificado** por la presencia de Bhagavān y Bhāgavatas  
 y **capaz de promover** Sattva Guṇa.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -2583,7 +2525,6 @@ y **capaz de promover** Sattva Guṇa.
 
 </details>
 
-
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
 ई मेलिन वाक्यदिन्द ई अधिकारद मुख्याभिप्रायवाद भगवद्-भागवताभिमानवुळ्ळ दिव्य-क्षेत्र--वासवे प्रपन्ननिगॆ योग्यवादुदॆन्दुपदेशिसल्पट्टितु. 
@@ -2593,7 +2534,6 @@ y **capaz de promover** Sattva Guṇa.
 [[P1634]]
 
 </details>
-
 
 ## आपद्-वासः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2638,7 +2578,6 @@ Es cierto que **se dice**:
 > “Los lugares donde **vive** un hombre en pleno control de sus sentidos -  
 > Ese lugar **tiene** en él Kurukṣetra, Naimisa y, del mismo modo, Pushkaram ".
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -2699,7 +2638,6 @@ Es cierto que **se dice**:
 इति प्रतिपादनार्था । 
 </details>
 
-
 <details><summary>English</summary>
 
 But this should be taken to mean that,  
@@ -2716,12 +2654,10 @@ Por su **incapacidad para vivir** en otro lugar,
 Ese lugar **se santifica** por su residencia.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 गत्यन्तरमिल्लादबोदु एदॆऩुमॊरु देशत्तिले वसित्तालुमिवऩ् वासत्ताले अद्देशमुम् प्रशस्तमामॆऩ्गैक्काग। 
 </details>
-
 
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
@@ -2796,7 +2732,6 @@ Ese lugar **se santifica** por su residencia.
 अस्य शाण्डिलीवृत्तान्त उदाहरणत्वेन द्रष्टव्यः । 
 </details>
 
-
 <details><summary>English</summary>
 
 This is illustrated in the episode of Sandili.
@@ -2820,7 +2755,6 @@ sus alas **fueron quemadas**
 y él **recuperó su uso** solo después de **obtener** su perdón.]
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 इदुक्कु शाण्डिलीवृत्तान्तमुदाहरणमागक् कण्डुगॊळ्वदु। 
@@ -2842,7 +2776,6 @@ y él **recuperó su uso** solo después de **obtener** su perdón.]
 
 </details>
 
-
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
 ई शाण्डली-वृत्तान्तवु अपराध-परिहाराधिकारदल्लि श्री-देशिकरु उदाहरिसिरुत्तारॆ. १५५७ नॆय पुट नोडि. शाण्डिली ऎम्ब महा-भागवतॆयु समुद्र-द्वीपद ऒन्दु पर्वतदल्लिद्दुदन्नु श्री-वैनतेयरु कण्डु, इन्तह हीन-देशदल्लिरबहुदे ऎन्दु मनस्सिनल्लि ऎणिसिद अपराधदिन्द अवर पक्षगळु सुट्टु होगि, कडॆगॆ ईकॆय प्रसन्नतॆयिन्द पुनः पक्षगळु मॊदलिनन्तॆ उण्टादवॆम्बुवदु इतिहासवु. 
@@ -2850,7 +2783,6 @@ y él **recuperó su uso** solo después de **obtener** su perdón.]
 </details>
 
 <details><summary>विजय-राघवः (क) - अवतारिका</summary>
-
 
 मुन्दिन वाक्यदिन्द इन्नॊन्दाक्षेपक्कू समाधान हेळुत्तारॆ. प्रपन्ननादवनिगॆ देह-परित्यागवु ऎन्तह स्थळदल्लियादरू चिन्तॆयिल्लवॆन्दु हेळिरुवाग, भगवद्-भागवताभिमानवुळ्ळ पुण्य-क्षेत्रवे उचितवाद वास-स्थळवॆन्दु हेगॆ हेळबहुदु ऎन्दरॆ आ प्रमाणवन्नुदाहरिसि अदक्कॆ सरियादभिप्रायवन्नु तिळिसुत्तारॆ. 
 
@@ -2887,7 +2819,6 @@ y él **recuperó su uso** solo después de **obtener** su perdón.]
 मृत्युः
 </details>
 
-
 <details><summary>English</summary>
 
 Therefore the statement in the following śloka  :-- 
@@ -2911,7 +2842,6 @@ Por lo tanto, la declaración en el siguiente Śloka:-
 > ya **sea** en un lugar sagrado de peregrinación  
 > o la casa de alguien que **come** carne de perro "
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -2947,7 +2877,6 @@ Por lo tanto, la declaración en el siguiente Śloka:-
 कूडुमो?
 </details>
 
-
 <details><summary>विजय-राघवः (क)</summary>
 
 **आगैयाले** - गत्य्-अन्तरविल्लदिरुव सन्दर्भदल्लि हीन-देश--वासवे महा-भागवतनॊब्बनिरुवदरिन्द प्रशस्तवॆन्दागुवदरिन्द, हागॆये, [^vr_1_1636]**"ज्ञान-सम-कालं** - चन्नागि ज्ञानविरुव सुसमयदल्ले, **उक्त्वा** - द्वय-मन्त्रवन्नुच्चरिसि, ऎन्दरॆ शरणागतियन्नु माडि, **गत-शोकः** - एनॊन्दू दुःखविल्लदवनागि, **तीर्थे** - गङ्गा-प्रयागादि--महा-तीर्थगळिरुव स्थळदल्लागलि, **श्व-पच-गृहे वा** - चण्डाल-गृहदल्ले यागलि, **नष्ट-स्मृतिर् अपि** - सायुवाग प्रज्ञॆये इल्लदिद्दरू कूड, **देहं परित्यजन्** - देह-त्यागवन्नु माडिदरू, **कैवल्यं** - इल्लि कैवल्यवु मोक्षवॆम्बर्थदल्लि उपयोगिसल्पट्टिरुत्तदॆ, मोक्षवन्नु, **याति** - हॊन्दुत्तानॆ" **ऎन्रु** - ऎम्बदागि, 
@@ -2957,7 +2886,6 @@ Por lo tanto, la declaración en el siguiente Śloka:-
 [[P1636]]
 
 </details>
-
 
 ## मोक्षे नान्तरम्
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2977,7 +2905,6 @@ Por lo tanto, la declaración en el siguiente Śloka:-
 सर्वथा फल-हानिर् नास्तीत्य् एतद्-अर्थम् । 
 </details>
 
-
 <details><summary>English</summary>
 
 this statement that there is no special place prescribed for death,  
@@ -2991,7 +2918,6 @@ Esta afirmación de que **no hay** un lugar especial prescrito para la muerte,
 también **debe entenderse** a la luz de lo que se **ha dicho** anteriormente,  
 como **señalar** que esto **no será obstáculo** para el **logro** de Mokṣa.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -3090,7 +3016,6 @@ como **señalar** que esto **no será obstáculo** para el **logro** de Mokṣa.
 
 </details>
 
-
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
 मेलिन वराह-पुराण-श्लोकवु, प्रपन्ननु ऎल्लिये मरण हॊन्दलि, पुण्य-स्थळगळल्लेयागलि, चण्डाल-गृहदल्लेयागलि, प्रज्ञॆयिद्दु हरि-स्मरणॆ माडुत्तलेयागलि, अथवा प्रज्ञॆ इल्लदेनेयागलि देह-त्याग माडिदरू मोक्ष-प्राप्तियल्लि एनू संशयविल्लवॆन्दु हेळिते विना, प्रपन्ननिगॆ वास-योग्य--स्थळवॆम्ब प्रशंसॆयल्लि हेळिद वाक्यवल्लवु. ऎन्तह अवस्थॆयल्लेयागलि ऎन्तह प्रदेशदल्लेयागलि मरणवादरू, प्रपन्ननिगॆ अनन्तर-मोक्ष-प्राप्ति ऎम्बुवदु सिद्धवॆम्ब भाववु, प्रपन्नन देह-त्यागक्कॆ देश-काल-नियमगळेनू इल्लवॆन्दु छान्दोग्यदल्लि हेळल्पट्टिरुत्तदॆ. 
@@ -3109,7 +3034,6 @@ como **señalar** que esto **no será obstáculo** para el **logro** de Mokṣa.
 [[P1637]]
 
 </details>
-
 
 ## दिव्य-देश-प्राशस्तयः
 
@@ -3170,7 +3094,6 @@ el templo o vimāna que **tiene** la forma de praṇava,
 el templo o vimāna que **destruye** todos los pecados, por insuperables que sean,  
 Ese templo de Śrīraṅgam **está lleno** del néctar de gracia que **nunca se siente**.
 </details>
-
 
 <details><summary>मूलम् (त॰प॰)</summary>
 
@@ -3315,7 +3238,6 @@ Ese templo de Śrīraṅgam **está lleno** del néctar de gracia que **nunca se
 
 </details>
 
-
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
 **तात्पर्य** :- श्री-रङ्ग-क्षेत्र--माहात्म्येयन्नु प्रथमतः श्लाघिसलु कारणवेनॆन्द प्रश्निसबहुदु. (१) "आद्यं स्वयम् इदं व्यक्तं विमानं रङ्ग-सञ्ज्ञकम्" ऎन्द स्वयं व्यक्त-स्थळगळल्लि आदि ऎन्दु हेळिरुवदरिन्दलू, (२) अदु अनेक आळ्वार् आचार्यरुगळु अभिमानिसिद दिव्य-स्थळवादुदरिन्दलू, (३) नम्म सिद्धान्त-स्थापकराद यति-वर्यरिगॆ बहु-प्रियवाद स्थळवागि, गद्यदल्लि 
@@ -3455,7 +3377,6 @@ Ese templo de Śrīraṅgam **está lleno** del néctar de gracia que **nunca se
 
 </details>
 
-
 ### वेङ्कटगिरिः
 
 <details><summary>विजय-राघवः (क) - अवतारिका</summary>
@@ -3492,7 +3413,6 @@ Ese templo de Śrīraṅgam **está lleno** del néctar de gracia que **nunca se
 +++("गिरिं गच्छत काणे विकटे" इत्य् ऋग्-वेद-श्रुत्या)+++
 </details>
 
-
 <details><summary>English</summary>
 
 (2) The mountain which reveals to us the two feet of Śrīkṛṣṇa,  
@@ -3517,7 +3437,6 @@ La montaña anhela los Suris eternos y la gente de esta tierra -
 Esa montaña **es** solo la montaña **descrita** en los Vedas  
 y **famosa** como las colinas de Venkata.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -3789,7 +3708,6 @@ Lo **hace**, por sí mismo, la **obra** del chakra del Señor
 y **deja que este** último **permanezca** como un mero adorno a su mano.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 उत्तम वमर्त्तल ममैत्तदो रॆऴिऱ् ऱऩुवुयर्त्त कणैयाल्  
@@ -3926,7 +3844,6 @@ y **deja que este** último **permanezca** como un mero adorno a su mano.
 भक्ताना पुण्य पापयो
 </details>
 
-
 <details><summary>विजय-राघवः (क)</summary>
 
 **अर्थ** :- **उत्तम** - श्रेष्ठवाद, **"राम-रावणयोर् युद्धं राम-रावणयोर् इव"** राम-रावणर युद्धवु हेगित्तु ऎन्दरॆ अदक्कॆ समानवादुदागि उपमान हेळलु साध्यविल्लदुदरिन्द, राम-रावणर हागॆये इत्तु ऎन्दु हेळिरुव हागॆ, अ-सदृशवाद ऎम्बर्थवु, **अमर्** - युद्ध माडुव, **तलम्** - स्थळदल्लि, **अमैत्तदु** - योग्यवाद अथवा साकाद ऎन्दरॆ शत्रु-नाशक--शक्तियुळ्ळ, **ओ‌र्** - अ-द्वितीयवाद, **ऎळिल्** - औज्वल्यवन्नु हॊन्दिद, **तनु** - धनुस्सिनल्लि, **उयर्त्त** - एरिसल्पट्ट, **कणॆयाल्** - बाणद दॆशॆयिन्द, **अत्तिरवरक्कन्** - अस्त्र-बल हॊन्दिद रावणन, 
@@ -3942,7 +3859,6 @@ y **deja que este** último **permanezca** como un mero adorno a su mano.
 मुन्दॆ कृष्णावतारियागि भाविसि स्तुतिसुत्तारॆ:- **मत्तुरु** - कडॆगोलिनिन्द बलवागि कडॆयल्पट्टदुदरिन्द, **मिगत्त तयि‌र्** - अभिवृद्धि हॊन्दिद मॊसरु, मॊसरु तुम्बा गट्टियागिद्दुदरिन्द बलदिन्द कडॆयल्पट्टदुदॆन्दु हेळल्पट्टितु, अन्तह मॊसरन्नु कडॆदरॆ अदु वृद्धियागुत्तदॆम्ब तात्पर्यवु, अन्तह मॊसरिनल्लि, **मॊय्त्त्** - उण्टाद, **वॆण्णॆय्** - बॆण्णॆयु, **वैत्त** - यशोदॆयू मत्तु इतर गोपिका-स्त्रीयरू इट्टन्थाद्दन्नु, **उणुम्** - भुजिसुव, **अत्तन्** - परमाप्तनाद श्री-कृष्णनू आगि, इन्तह राम-कृष्णावतारगळन्नु माडिद सर्वेश्वरन, **इडमाय्** - वास-स्थळवागिरुव, **अत्तिगिरि** - हस्ति-गिरियु काञ्ची-पुरदल्लि श्री-वरदनु बिजमाडिसिरुव श्री-हस्ति-शैलवु, **पत्तर** - तन्नन्नाश्रयिसिद भक्तर, **विनै** - पापगळन्नु, **तोत्तर** - अवरुगळॊन्दिगॆ स्वल्पवू सम्बन्धविल्लद हागॆ आमूलाग्रवागि, **अरुक्कुम्** - नाशमाडुत्तदॆ. हस्ति-गिरि--पर्वतवे नाशमाडुत्तदॆयादुदरिन्द, **अत्तिगिरि** - ई श्री-वरदनु तन्न भक्तर शत्रुगळन्नू विरोधिगळाद पापगळन्नू परिहरिसुवदक्कागि धरिसिद दिव्यायुध-रूपवाद चक्रायुधवु, **अणिये** - इल्लि अलङ्कार-प्रायवादुदु मात्रवे, एकॆन्दरॆ भक्तर विरोधि-निग्रहवॆल्ला हस्ति-गिरिये माडुवदरिन्द, स्वामि-चक्रवु अलङ्कार-मात्रवे ऎम्बभिप्रायवु. 
 
 </details>
-
 
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
@@ -4029,7 +3945,6 @@ y **deja que este** último **permanezca** como un mero adorno a su mano.
 
 </details>
 
-
 ## उपसंहारः
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4048,7 +3963,6 @@ y **deja que este** último **permanezca** como un mero adorno a su mano.
 नाना-नगर-नाक-संवलितं समीचीनस्-थानम् ॥ 
 </details>
 
-
 <details><summary>English</summary>
 
 (4) That place on the earth where dwell (the devotees of the Lord),  
@@ -4066,7 +3980,6 @@ que es la famosa residencia de Nārāyaṇa, el Señor de Lakṣmī, nacido del 
 Ese lugar **es** tan sagrado como el Himalaya **rodeado** de bosques,  
 El Gaṅga, el Cauvery, el Mar, las Ciudades Sagradas (como Ayodhya, Mathura, Kasi y Kanchi) y Śrī Vaikuntha, todo en uno.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -4252,7 +4165,6 @@ Así que también otras ciudades **no se vuelven** dignas simplemente por sus no
 Si **no son** del **agrado** de aquellos  
 que **se deleitan** en la Ambrosia de las historias relacionadas con Bhagavān (Vaikuṇṭha).
 </details>
-
 
 <details><summary>मूलम् (सं॰प॰)</summary>
 

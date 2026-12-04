@@ -1,6 +1,7 @@
 +++
 title = "०४ प्रपद्ये"
 +++
+
 <details><summary>English</summary>
 
 THE MEANING OF THE WORD PRAPADYE:
@@ -39,7 +40,6 @@ Dado que los verbos **que significan** 'ir' o 'moverse' **significan** también 
 la raíz "pad" de la palabra prapadye, que **significa** 'ir'  
 **significa**, aquí el **conocimiento específico requerido** en este contexto.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -103,7 +103,6 @@ la raíz "pad" de la palabra prapadye, que **significa** 'ir'
 
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 बुद्धिय् आवदु इव्व् इडत्तिल् 
@@ -122,7 +121,6 @@ la raíz "pad" de la palabra prapadye, que **significa** 'ir'
 इत्य्-उक्तो ऽध्यवसायः । 
 </details>
 
-
 <details><summary>English</summary>
 
 The knowledge, here, is the sure knowledge or faith that the Lord will save (us). 
@@ -133,7 +131,6 @@ The knowledge, here, is the sure knowledge or faith that the Lord will save (us)
 El **conocimiento**, aquí, **es** el **conocimiento** seguro o la fe de que  
 el Señor (nos) **salvará**.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -204,7 +201,6 @@ el Señor (nos) **salvará**.
 स-परिकरः साध्योपायो ऽत्र प्रतीयते । 
 </details>
 
-
 <details><summary>English</summary>
 
 Since faith which **is** the most important of the accessories or aṅgas (to prapatti) **is referred** to here,  
@@ -216,7 +212,6 @@ the Sādhyopāya with all its accessories **is indicated** here.
 Dado que aquí **se hace referencia** a la fe, que **es** el más importante de los accesorios o aṅgas (a prapatti),  
 el Sādhyopāya con todos sus accesorios **está indicado** aquí.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -281,7 +276,6 @@ el Sādhyopāya con todos sus accesorios **está indicado** aquí.
 
 </details>
 
-
 ### प्रकर्षः
 
 <details><summary>विजय-राघवः (क) - अवतारिका</summary>
@@ -313,7 +307,6 @@ el Sādhyopāya con todos sus accesorios **está indicado** aquí.
 विश्वासस्य प्रकर्ष-रूपां महत्तां प्रदर्शयति । 
 </details>
 
-
 <details><summary>English</summary>
 
 If it **be asked** how,  
@@ -327,7 +320,6 @@ Si **se pregunta** cómo,
 la **respuesta es** la **siguiente**:-  
 La preposición pra (in prapadye) **revela** la grandeza o intensidad de la fe que **es** su excelencia.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -394,7 +386,6 @@ La preposición pra (in prapadye) **revela** la grandeza o intensidad de la fe q
 उपनमति । 
 </details>
 
-
 <details><summary>English</summary>
 
 This excellence or intensity of faith **would arise**  
@@ -412,7 +403,6 @@ la **mediación** (de Lakṣmī) y la **relación** de uno con el Señor,
 las cualidades del Señor y similares (forma)  
 que **están** respectivamente **presentes** en las palabras (Śrīmat) y Nārāyaṇa.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -481,7 +471,6 @@ que **están** respectivamente **presentes** en las palabras (Śrīmat) y Nārā
 सर्वा अपि निवर्तेरन् । 
 </details>
 
-
 <details><summary>English</summary>
 
 By this intensity of faith, all **doubts arising** from the greatness of one's **offences will disappear**. 
@@ -491,7 +480,6 @@ By this intensity of faith, all **doubts arising** from the greatness of one's *
 
 Por esta intensidad de fe, todas las **dudas** que **surgen** de la grandeza de las **ofensas de uno desaparecerán**.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -554,7 +542,6 @@ Por esta intensidad de fe, todas las **dudas** que **surgen** de la grandeza de 
 "इदं विश्वास-दार्ढ्यम् आवश्यकम्" इत्य् अयम् अर्थः, 
 </details>
 
-
 <details><summary>English</summary>
 
 This intensity of faith is necessary 
@@ -564,7 +551,6 @@ This intensity of faith is necessary
 
 This intensity of faith is necessary 
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -599,7 +585,6 @@ This intensity of faith is necessary
 ई महा-विश्वासवु प्रपन्ननिगॆ शरणागतियन्ननुष्ठिसिद कालदल्लू, अनन्तर देह-वियोग उण्टागुववरॆगू ई महा-विश्वासद दार्ढ्यवु अत्यावश्यकवॆन्दु स-प्रमाणवागि उपदेशिसुत्तारॆ.- 
 
 </details>
-
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -769,7 +754,6 @@ a aquellos que **tienen** fe en él".
 ( भारतम् शान्ति-पर्व ३३४-४७), 
 </details>
 
-
 <details><summary>English</summary>
 
 The potency of this certainty of belief  
@@ -887,7 +871,6 @@ en aquellos **que dudan** como **resultado** de su razonamiento o lógica".
 “निस्संशयेषु सर्वेषु नित्यं वसति वै हरिः । ससंशयान् हेतुबलान्नाध्यावसति माधव”( भारतम् शान्ति-पर्व ३५९-७१) इत्यादिगळिलुम् सुप्रसिद्धम्। 
 </details>
 
-
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
 निस्संशयेष्विति । मुऩ्बु सॊऩ्ऩ शङ्गैगळ् ऒऩ्ऱुमिल्लाद महाविश्वासशालिककळाऩ सर्वरिडत्तिलुम् भगवाऩ् नित्यमागवे वसिक्किऱाऩ्। संशययुक्तर्गळायुम् अत एव हैतुकर्गळायुम् उळ्ळवर्गळिडत्तिल् श्रियः पतियाऩवऩ् ऒरु कालत्तिलुम् वसिक्किऱदिल्लै ऎऩ्गै। 
@@ -918,7 +901,6 @@ en aquellos **que dudan** como **resultado** de su razonamiento o lógica".
 कदापि (कथम् अपि) संशयो नोदियात् । 
 </details>
 
-
 <details><summary>English</summary>
 
 If this intense faith **is present**,  
@@ -930,7 +912,6 @@ doubts **will never arise** during any inquiry into Bhagavān's qualities and th
 Si esta fe intensa **está presente**,  
 Las dudas **nunca surgirán** durante cualquier **investigación** sobre las cualidades de Bhagavān y cosas similares.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -992,7 +973,6 @@ Las dudas **nunca surgirán** durante cualquier **investigación** sobre las cua
 
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 आगैयाल्, पिऩ्ब् ऒरुक् कालुम्  
@@ -1008,7 +988,6 @@ Las dudas **nunca surgirán** durante cualquier **investigación** sobre las cua
 प्रथम-क्षणे महा-विश्वासः प्रपत्तेर् अङ्गम् । 
 </details>
 
-
 <details><summary>विश्वास-टिप्पनी</summary>
 
 अत्र प्रपत्तिर् लक्ष्यते। तद् एव सारबोधिनीकारेण  
@@ -1022,7 +1001,6 @@ Las dudas **nunca surgirán** durante cualquier **investigación** sobre las cua
 न तु प्राक्-पूर्णत्वं तेन च निराक्रियेत,  
 तथात्र। 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -1038,7 +1016,6 @@ Por lo tanto, intensidad de la fe en el primer momento (de **realizar** prapatti
 que **nunca permitiría** dudas posteriores  
 **es** un accesorio o aṅga de prapatti.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -1088,7 +1065,6 @@ que **nunca permitiría** dudas posteriores
 विशिष्य कटाक्षयितुं प्रवृत्त ईश्वरः  
 शेष-पूरणं कुर्यात् । 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -1162,7 +1138,6 @@ Iśvara quien **ha comenzado** a **mostrar** Su gracia especial
 यावाग मन्द-विश्वास-मूलकवागियागलि सर्व-भरवन्नू सर्वेश्वरन मेलॆ हाकि भर-न्यासवन्नु अनुष्ठिसिदनो, आग मिक्क विषयवॆल्ला सर्वेश्वरनिगॆ सेरिदुदागि, सम्पूर्ण-विश्वासवन्नुण्टुमाडुव भारवू सह आतनिगॆ सेरिदुदे ऎम्ब भाववु. यावाग प्रपन्ननु तन्नवनादनो आग आतनन्नु दिव्य-कटाक्षदिन्द ईक्षिसुवदर मूलक प्रपन्ननिगॆ विश्वासवु वृद्धियागुत्ता पूर्णतॆयन्नु हॊन्दुत्तदॆम्ब भाववु. प्रपन्नाधिकारियन्नु ऎन्दिगू कैबिडनॆम्ब भाववु. मुन्दिन वाक्यदिन्द भगवद्-उक्तियन्नु उदाहरिसि ई अभिप्रायवन्नु समर्थिसुत्तारॆ.-  
 
 </details>
-
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1248,7 +1223,6 @@ bajo la **apariencia** de un amigo,
 इल्लि मित्र-भावनॆयिन्द भर-न्यासवन्ननुष्ठिसिदवनन्नु ऎन्दिगू कैबिडुवनल्लवु ऎन्दु हेळि कॊनॆगू रक्षिसुवेनेन्दु कङ्कण-बद्धनागिरुवाग, मन्द-विश्वासवन्नु महा-विश्वासवागि वृद्धियागुव हागॆ माडुव भारवू आतनदल्लवे ? इदू आतनिगॆ सेरिदुदॆम्बुदु कैमुतिक-न्याय-सिद्धवु. आतनन्नु ऎन्दिगू नानु कैबिडुवदिल्लवॆन्दु हेळिद नन्तर अदक्कॆ बेकाद महा-विश्वासवन्नु बॆळॆसुवॆनु ऎन्दु हेळबेके ? इदु कैमुतिक-न्याय-सिद्धवॆम्ब भाववु. ई कैमुत्य-सिद्धवॆन्दु हेळिदुदन्नु इन्नॊन्दाद आचार्योक्तियिन्दलू समर्थनॆयन्नु माडुत्तारॆ. ई विश्वासवादरू भर-न्यासक्कॆ अङ्गवु. भर-न्यासवन्नु अङ्गीकरिसिद वेळॆयल्लि अदु मन्दवागिद्दरू अदन्नु करुणा-महोदधियु वृद्धि पडिसि पूर्णमाडुव मातु हागिरलि; अङ्गवेनू अल्लद ऒन्दु अञ्जलिये साङ्ग-प्रपदन-द्वारा मोक्ष-प्राप्तिगॆ हेतुवागुवाग, महा-विश्वासवन्नुण्टुमाडि मुक्ति कॊडने ? अदु कैमुतिक-न्याय-सिद्धवॆन्दु श्री-यामुनेयोक्तियन्नु उदाहरिसुत्तारॆ.- 
 
 </details>
-
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1394,7 +1368,6 @@ y **conducir** a la **consecución** de cosas buenas.
 
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 आगैयाल् मन्द-विश्वासमुम् महा-विश्वास-पर्यन्तम् आम्।
@@ -1407,7 +1380,6 @@ y **conducir** a la **consecución** de cosas buenas.
 
 </details>
 
-
 <details><summary>English</summary>
 
 Therefore even weakness of faith **will grow** into deep and intense faith  
@@ -1419,7 +1391,6 @@ Therefore even weakness of faith **will grow** into deep and intense faith
 Por lo tanto, incluso la debilidad de la fe **crecerá** hasta **convertirse** en una fe profunda e intensa.  
 (en aquellos que **han realizado** prapatti con todos sus aṅgas).
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -1443,7 +1414,6 @@ Por lo tanto, incluso la debilidad de la fe **crecerá** hasta **convertirse** e
 
 ऎऩ्ऱु शङ्कित्तु, पिऩ् पॊरुक्कालुम् इव्विषयत्तिल् संशयम् पिऱवादबडियाऩ प्रथमक्षणत्तिल् महाविश्वासम् प्रपत्तिक्कु अङ्गमॆऩ्गिऱ श्रीसूक्तिक्कु विरुद्धमाय् साक्षाद्वा परम्परया वा उत्तरकालीनशङ्का प्रतिबन्धकप्रथम-क्षणावच्छिन्नविश्वासत्वम् स्वोत्तरकालीनशङ्कासमानाधिकरण प्रथमक्षणावच्छिन्नविश्वासत्वलक्षणमङ्गतावच्छेदकम् ऎऩ्ऱु उत्तरकालिकसंशय समानाधिकरणप्रपत्तिप्रथमक्षणावच्छिन्नमन्दविश्वासत्तिऱ्के समीचीनप्रपत्त्यङ्गत्वं वरुम्बडि परिष्करित्तिरुप्पदु प्रामाणिकहृदयङ्गममागुमोवॆऩ्बदै पण्डितवरर्गळ् परामर्शिक्कवुम्।  
 मेलुम् साध्योपायशोधनाधिकारत्तिल् 
-
 
 > मन्दविश्वासाभासराऩ प्रपन्नाभासरैयुम् मुडिविले सर्वेश्वरऩ् रक्षिक्कुम् इत्यादि श्रीसूक्तिकळिल् मन्दविश्वासत्तोडु पण्णिऩ प्रपत्ति,प्रपत्त्याभासमॆऩ्ऱुम् अदु पूर्णप्रपत्तियैयुण्डुबण्णिये रक्षिक्कुम् 
 
@@ -1502,7 +1472,6 @@ Por lo tanto, incluso la debilidad de la fe **crecerá** hasta **convertirse** e
 इत्थम् "उपायत्वेन अध्यवस्यामी"ति महा-विश्वासय् उक्ते सति, 
 </details>
 
-
 <details><summary>English</summary>
 
 On this **expression** of intense faith **stating**,  
@@ -1519,12 +1488,10 @@ Ante esta **expresión** de intensa fe **que afirma**,
 para **rogar** que **seas** mi upāya",
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 इप्पडि उपायमागवध्यवसिक्किऱेऩॆऩ्ऱु महाविश्वासत्तैच् चॊल्ल
 </details>
-
 
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
@@ -1555,7 +1522,6 @@ para **rogar** que **seas** mi upāya",
 **इप्पडि** - हीगॆ विश्वासदॊन्दिगॆ, **अध्यवसिक्किरेन् ऎन्रु** - निश्चयिसिरुत्तेनॆन्दु, **महा-विश्वासत्तैच्चॊल्ल** - यावाग सम्पूर्ण-नम्बिकॆयु हेळल्पट्टितो, आग, 
 
 </details>
-
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1596,7 +1562,6 @@ Esta **oración es** prapatti;
 ¡**Es**  śaranagati!'.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 “अनन्यसाध्ये स्वाभीष्टे महाविश्वासपूर्वकम् । तदेकोपायता याच्ञा प्रपत्तिश्शरणागतिः”, 
@@ -1612,7 +1577,6 @@ Esta **oración es** prapatti;
 **"अनन्य-साध्ये स्वाभीष्टे"** ऎम्ब भरत-मुनि-वाक्यदल्लू, 
 
 </details>
-
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1672,7 +1636,6 @@ Que esto **se haga** hacia Bhagavān",
 "भव शरणम्"
 </details>
 
-
 <details><summary>English</summary>
 
 > "Those who **say** to Hari:  
@@ -1686,7 +1649,6 @@ never **approach** them”.
 “**Sé** Tú mi upāya"-  
 nunca **te acerques** a ellos”. 
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -1747,7 +1709,6 @@ nunca **te acerques** a ellos”.
 उपाय-प्रार्थना ऽप्य् अत्र प्रतिपादिता भवति ।
 </details>
 
-
 <details><summary>English</summary>
 
 In **accordance** with the above pramāṇas  
@@ -1761,7 +1722,6 @@ De **acuerdo** con los pramāṇas anteriores
 la **oración** (a Iśvara) para ser el upāya **puede tomarse** aquí  
 como **habiendo sido hecho**.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -1803,7 +1763,6 @@ como **habiendo sido hecho**.
 गोप्तृत्व-वरणम् अन्तर्गतम् ।  
 न [तु] पृथग्-भूतम् । 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -1922,7 +1881,6 @@ y **no está separado**
 
 </details>
 
-
 ### भर-स्वीकार-केन्द्रता
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1938,7 +1896,6 @@ y **no está separado**
 अत्र फल-प्रार्थना-करणे  
 पुनरुक्तिः स्यात् । 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -1963,7 +1920,6 @@ y la **eliminación** de obstáculos al mismo,
 la **oración** aquí **no puede ser** por lo mismo  
 ya que, en ese caso, habría **repetición** o **redundancia**.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -2037,7 +1993,6 @@ ya que, en ese caso, habría **repetición** o **redundancia**.
 कश्चिद् उपायो नास्ति । 
 </details>
 
-
 <details><summary>English</summary>
 
 > When prapatti **is adopted** as an aṅga or accessory,  
@@ -2058,7 +2013,6 @@ and for which a **prayer** could be made
 que **se puede adquirir**  
 y por el cual **se podría hacer** una **oración**
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -2324,6 +2278,11 @@ Por lo tanto, el qué **se ora** aquí
 >> अभिमत-फल-विशेषत्तै उपायान्तर-व्यवधानम् अऱत् तर-वेणुम् 
 >
 > ऎऩ्ऱु प्रार्थित्तद् आगादो; 
+</details>
+
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+तथापि एवम् उपायत्वेन स्थातव्यम् इत्यपेक्षायाम् उपायान्तर-व्यवधानं विना अभिमत-फल-विशेषो दातव्य इति प्रार्थितं न स्यात् किम्।
 </details>
 
 <details><summary>४२तमाहोबिल-यतिः</summary>
@@ -3102,7 +3061,6 @@ que **se dice** en otro mantra para la **ejecución** de prapatti (como lo anter
 
 </details>
 
-
 ## उत्तम-पुरुषः - वशी-करणम्
 
 <details><summary>विजय-राघवः (क) - अवतारिका</summary>
@@ -3131,7 +3089,6 @@ que **se dice** en otro mantra para la **ejecución** de prapatti (como lo anter
 इत्य् एतत् स्वं (मुमुक्षुं) कर्तृत्वेन प्रदर्शयतोत्तमेन सिद्धम् । 
 </details>
 
-
 <details><summary>English</summary>
 
 The first person singular in prapadye (**I resolve**)  
@@ -3156,7 +3113,6 @@ quien **tiene** el don de mokṣa en Su poder,
 lo cual **puede ser logrado** por el **aspirante** a mukti  
 de acuerdo con los śāstras.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -3278,7 +3234,6 @@ y ningún otro Salvador"
 etc.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 इदिल् औचित्यत्ताले “पुगलॊऩ्ऱिल्ला वडियेऩ्”( तिरुवाय्मॊऴि ६-१०-१०), 
@@ -3310,7 +3265,6 @@ etc.
 
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > “अहम् अस्म्य् अपराधानाम्  
@@ -3338,7 +3292,6 @@ etc.
 y **no tengo** nada más que **alcanzar** que Ti."
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 “अहमस्म्यपराधानामालयोऽकिञ्चनोऽगतिः”( अहिर्बुध्न्य-संहिता ३७-३०), 
@@ -3355,7 +3308,6 @@ y **no tengo** nada más que **alcanzar** que Ti."
 
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > “न धर्मनिष्ठोऽस्मि  
@@ -3370,7 +3322,6 @@ y **no tengo** nada más que **alcanzar** que Ti."
 ( आळवन्दार्स्तोत्रम् ३२) 
 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -3395,7 +3346,6 @@ tampoco **he realizado** la naturaleza esencial (svarūpa) de mí mismo
 **ni tengo devoción** a Tus pies de loto 
 (es decir, **No he practicado** bhakti yoga)".
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -3435,7 +3385,6 @@ tampoco **he realizado** la naturaleza esencial (svarūpa) de mí mismo
 
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इत्य्-आदिगळिऱ् पडिये  
@@ -3448,7 +3397,6 @@ tampoco **he realizado** la naturaleza esencial (svarūpa) de mí mismo
 इत्य्-आद्य्-उक्त-रीत्या  
 अधिकारि-विशेषः, कार्पण्य+++(-अनुसन्धान)+++-रूपः परिकरश् च सूचितौ । 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -3465,7 +3413,6 @@ y la ~~idea~~ relato de impotencia (kārpaṇya),
 que **es** uno de los accesorios o aṅgas de prapatti,  
 también **se insinúa** como en los pasajes anteriores.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -3540,13 +3487,11 @@ también **se insinúa** como en los pasajes anteriores.
 इदं गद्ये "अनन्य-शरणः" इति पदे, 
 </details>
 
-
 <details><summary>English</summary>
 
 This, in the Śaraṇāgati Gadya in the words, 
 
 > "**Having** no other **refuge** or Saviour" 
-
 
 </details>
 
@@ -3556,7 +3501,6 @@ Esto, en el Śaraṇāgati Gadya en las palabras,
 
 > "**Sin** ningún otro **refugio** o **Salvador**"
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -3602,7 +3546,6 @@ Esto, en el Śaraṇāgati Gadya en las palabras,
 
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सिऱु गद्यत्तिल् 
@@ -3621,7 +3564,6 @@ Esto, en el Śaraṇāgati Gadya en las palabras,
 इति चूर्णिकायाम्, 
 </details>
 
-
 <details><summary>English</summary>
 
 and in the little Gadya (Śrī Raṅga Gadya) in the churṇikā, which **says**, 
@@ -3637,12 +3579,10 @@ y en el pequeño Gadya (Śrī Raṅga Gadya) en el churṇikā, que **dice**,
 > "Mi alma **está** eternamente **sujeta** a Tu **control**"
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 सिऱु गद्यत्तिल् “स्वात्म नित्य नियाम्य” ऎऩ्गिऱ चूर्णिकैयिलुम्,
 </details>
-
 
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
@@ -3677,7 +3617,6 @@ y en el pequeño Gadya (Śrī Raṅga Gadya) en el churṇikā, que **dice**,
 इति चूर्णिकायां च प्रपञ्चितम् । 
 </details>
 
-
 <details><summary>English</summary>
 
 and likewise in the cūrṇikā in Vaikuṇṭhagadya where he **says**, 
@@ -3702,7 +3641,6 @@ que **buscar** Sus dos pies de loto"
 
 … **es elaborado** por Śrī Rāmānuja.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -3807,7 +3745,6 @@ que Sus pies **son** el upāya
 por **asegurar** su objeto"
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 अरुळाळप् पॆरुमाळॆम्बॆरुमाऩारुम् “स्वाभीष्टे परसम्बन्धे स्वाशक्त्या हीनसाधनः । तत् प्राप्त्युपायं तत्पादौ कृत्वा विश्वासपूर्वकम्”() ऎऩ्ऱरुळिच्चॆय्दार्। 
@@ -3857,7 +3794,6 @@ por **asegurar** su objeto"
 दुष्कर-कर्मान्तर-नैरपेक्ष्यम् अर्थ-सिद्धम् ॥
 </details>
 
-
 <details><summary>English</summary>
 
 Since prapatti **ordains**, as an upāya, the **surrender** of the **responsibility** for **protection** (bharasamarpana)  
@@ -3879,7 +3815,6 @@ quien **está desprovisto** de upāyas,
 **no requiere** la **realización** de ninguna otra **acción**  
 lo cual **es** demasiado difícil (para él) de **realizar**.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -3937,7 +3872,6 @@ lo cual **es** demasiado difícil (para él) de **realizar**.
 भर-समर्पणद तात्पर्यवे इदु एम्ब भाववु. तनगे भक्ति-योगानुष्ठानक्के शक्ति इल्लवे एम्बुदे आकिञ्चन्यक्के हेतुवु. आदुदरिन्द भक्ति-योग-स्थानदल्लि नीने निन्तु अदर फलवन्नु साधिसिकॊट्टु ई आत्मानन्नु रक्षिसुव सर्व-भरवू निन्नदु ऎन्दु तन्न आत्मावन्नु श्रियः-पतिय चरणारविन्ददल्लि समर्पिसुवुदे **प्रपद्ये** - ऎम्बुदरिन्द तोरिबरुव अर्थवॆन्दु स्थापिसिदरु.
 
 [[P3684]]
-
 
 **"षड्-विधा शरणागतिः"** ऎम्बल्लि हेळिरुवहागॆयू, "न्यासः पञ्चाङ्ग-संयुतः" ऎन्दु हेळिरुव हागॆयू, **ई प्रपद्ये** - ऎम्ब पददिन्द तोरिबरुवदु, अङ्गियाद आत्म-निक्षेपवादरॆ, इनू ऐदु अङ्गगळू इदरल्लि अडगिदॆयो ? ऎन्दरॆ ई पददल्ले आकिञ्चन्यवू, गोप्तृत्व-वरणवू, महा-विश्वासवू, हीगॆ ई मूरु अङ्गगळू इवॆ ऎन्दु हिन्दॆये उपपादिस्वल्पट्टिरुवदरिन्द ऒन्दु अङ्गियू मूरु अङ्गगळू हीगॆ नाल्कू तोरिबरुत्तवॆन्दु हिन्दॆ हेळिदुदन्ने अनुवाद माडि मुन्दिन वाक्यदिन्द हेळि, मिक्क ऎरडु अङ्गगळाद आनुकूल्य-सङ्कल्प प्रातिकूल्य-वर्जनगळु, नारायण-शब्ददल्लि तोरिबरुत्तवॆन्दु हिन्दॆ हेळिरुत्तारॆ. ई शरणागति-मन्त्रद पूर्व-खण्डदल्लि अङ्गाङ्गिगळ समुच्चयवु बेकु. अङ्गगळिल्लदॆ अङ्गियू, अङ्गियिल्लद अङ्गगळू कार्य-कारिणीयागुवदिल्लवु. आदुदरिन्द इवु आरू ई द्वय-मन्त्रदिन्द अनुष्ठिसुव शरणागतियल्लिवॆ ऎम्बुदु उपपादनॆयु. इवॆल्ला हिन्दॆये हेळल्पट्टिरुवदरिन्द इल्लि स्मारितवु.
 
@@ -4119,7 +4053,6 @@ Esta **determinación es** el sexto aṅga.
 
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > "स्वस्य स्वामिनि वृत्तिर् या  
@@ -4156,7 +4089,6 @@ y
 De **conformidad** con textos autorizados como el anterior: -
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 "स्वस्य स्वामिनि वृत्तिर्या प्रातिकूल्यस्य वर्जनम्”( अहिर्बुध्न्य-संहिता ५२-२३) इत्यादि प्रमाणङ्गळिऩ्बडिये  
@@ -4190,7 +4122,6 @@ De **conformidad** con textos autorizados como el anterior: -
 मुऩ्बे सॊऩ्ऩोम्। 
 </details>
 
-
 <details><summary>नीलमेघः (सं)</summary>
 
 > स्वामित्वादीनि निबन्धनानि प्रतिपादयति स-विशेषणे नारायण-शब्दे  
@@ -4220,7 +4151,6 @@ Por lo tanto Su **ser** el Maestro
 lo que **es agradable** (para Él)  
 y la **evitación** de lo que **es desagradable** (para Él).
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -4302,12 +4232,10 @@ que estos accesorios también **son pensados** sólo una vez
 por el bien del upāya (es decir: prapatti).
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 इप् परिकरङ्गळुमुपायार्थमाग सकृत्कर्तव्यङ्गळॆऩ् ऩुमिडम् अधिकारान्तरत्तिले सॊऩ्ऩोम्। 
 </details>
-
 
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
@@ -4378,7 +4306,6 @@ por el bien del upāya (es decir: prapatti).
 बर्हिर्-लवनादि-मन्त्रेष्व् इवानुष्ठान-कालाभिप्रायः । 
 </details>
 
-
 <details><summary>English</summary>
 
 The **use** of the present tense in the verb (prapadye) **is**,  
@@ -4396,7 +4323,6 @@ como (el **uso** del tiempo presente en el verbo que **ocurre** en) el mantra **
 (**No significa**, como a veces **significa** el tiempo presente,  
 que **se debe hacer** siempre).
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -4493,7 +4419,6 @@ que **se debe hacer** siempre).
 > 'अयं वर्तमान-व्यपदेशो वर्तमान-देहावधिकतया प्रपत्त्यनुष्ठान-कर्तव्यतां विवक्षतीति', 
 </details>
 
-
 <details><summary>English</summary>
 
 The views ( **held** by some )  
@@ -4512,12 +4437,10 @@ la **intención es** para **ordenar** la **realización** continua de prapatti
 hasta el final del presente cuerpo,
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 इङ्ङऩऩ्ऱिक्के इव् वर्तमानव्यपदेशम् वर्तमानदेहावधियाग प्रपत्त्यनुष्ठानकर्तव्यतैयै विवक्षिक्किऱदॆऩ्ऱुम्, 
 </details>
-
 
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
@@ -4570,7 +4493,6 @@ hasta el final del presente cuerpo,
 > 'फल-प्राप्ति-पर्यन्तं प्रपत्ति-परिकरस्य विश्वासस्यानुवृत्तिं विवक्षतीति', 
 </details>
 
-
 <details><summary>विश्वास-टिप्पनी</summary>
 
 > ब्रह्मास्त्रावमान-न्याये सति  
@@ -4597,7 +4519,6 @@ que **ordena** la **continuación** de la fe
 cual **es** uno de los accesorios  
 hasta que el fruto **se consiga**
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -4643,7 +4564,6 @@ hasta que el fruto **se consiga**
 इति च
 </details>
 
-
 <details><summary>English</summary>
 
 and that 
@@ -4666,7 +4586,6 @@ la **determinación de hacer** lo **que sea agradable** (al Señor)
 incluso después de la **actuación** de prapatti,  
 como sus accesorios--
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -4696,7 +4615,6 @@ como sus accesorios--
 अस्योपायस्य स-परिकरस्य सकृत्-कर्तव्यतां प्रदर्शयद्भिः प्रमाणैर् निरुध्येरन् । 
 </details>
 
-
 <details><summary>English</summary>
 
 these views **are opposed** to the pramāṇas  
@@ -4710,7 +4628,6 @@ Estos puntos de vista **se oponen** a los pramāṇas.
 que **establece** (la regla) que este upāya (prapatti) con sus accesorios  
 **debe realizarse** solo una vez.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -4784,7 +4701,6 @@ que **establece** (la regla) que este upāya (prapatti) con sus accesorios
 न प्रवेशः । 
 </details>
 
-
 <details><summary>English</summary>
 
 If they (viz. the accessories described above) **continue** (even after the **performance** of prapatti)  
@@ -4800,7 +4716,6 @@ por el excesivo afán de **alcanzar** el objeto y de su **ser disfrutable**,
 de ello **no se sigue**  
 que esta **continuación sea** parte integrante del upāya **adoptado** en la primera parte (de Dvaya).
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -4902,7 +4817,6 @@ que esta **continuación sea** parte integrante del upāya **adoptado** en la pr
 इत्य्-उक्तां राग-प्राप्त-भोग-रूपानुवृत्तिं विवक्षतीत्य् अपि न ।
 </details>
 
-
 <details><summary>English</summary>
 
 Therefore the **use** of the present tense in this sentence (in Dvaya)  
@@ -4931,12 +4845,10 @@ pero cuando uno **lo encuentra divertido**,
 el Dvaya **puede ser** repetidamente **pronunciado**).
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 आगैयालिव्वुपायवाक्यत्तिल् वर्तमानव्यपदेशम् “द्वयमर्थानुसन्धानेन सह सदैवं वक्ता”( शरणागति-गद्यम्) ऎऩ्गिऱ रागप्राप्तभोगरूपानुवृत्तियै विवक्षिक्किऱदुमऩ्ऱु। 
 </details>
-
 
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
@@ -5011,7 +4923,6 @@ el Dvaya **puede ser** repetidamente **pronunciado**).
 इत्थं सर्व-शरण्यत्वं, शरणागति-स्वरूपम्, एतत्-परिकरा, अधिकार-विशेषश् च  
 पूर्व-खण्डे प्रकाशितानि जातानि । 
 </details>
-
 
 <details><summary>English</summary>
 

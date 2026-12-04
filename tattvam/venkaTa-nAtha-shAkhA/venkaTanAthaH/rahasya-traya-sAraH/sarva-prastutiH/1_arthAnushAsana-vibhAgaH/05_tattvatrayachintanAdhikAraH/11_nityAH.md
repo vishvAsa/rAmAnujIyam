@@ -2,12 +2,18 @@
 title = "११ नित्याः"
 
 +++
+
 ## भेदः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 नित्यरुक्कु नीक्किय् उळ्ळारिल् भेदम्  
 अनाद्य्-आविर्-भूत-स्वरूपर् आय्  
 पर-तन्त्रर् आय् इरुक्कै.  
+</details>
+
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+नित्यानामितरेभ्यो भेदोऽनाद्याविर्भूतस्वरूपत्वे सति पारतन्त्र्यम् ।
 </details>
 
 <details><summary>English</summary>
@@ -88,12 +94,16 @@ and also their absolute dependence (on the Lord)
 कालकृतपूर्वावधितारम्यमात्रमित्यर्थः.
 </details>
 
-
 ## स्थिति-भिदा
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इवर्गळुक्कु नीक्किय्-उळ्ळारिऱ्-काट्टिल्  
 स्थिति-भेदम् अनाद्य्-अनुवृत्तम् आऩ शेषि-तत्त्वानुभवम्.
+</details>
+
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+एषामितरेभ्यः स्थितिभेदोऽनाद्यनुवृत्तः शेषितत्त्वानुभवः ।
 </details>
 
 <details><summary>English</summary>
@@ -160,11 +170,15 @@ their enjoyment of the [^es146] śeṣī  is beginningless.
 शेषितत्त्वानुभवमिति.
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इदु नित्यर्क्क् ऎल्लाम् पॊदुव्+++(=साधारणम्)+++ आऩप् पडियालेय्  
 इवर्गळुक्कु अन्योऽन्यम् स्थितियिल् वैषम्यम् इल्लै. 
+</details>
+
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+अयं नित्यानां सर्वेषामविशिष्ट इति एषामन्योन्यं स्थितौ न वैषम्यम् ।
 </details>
 
 <details><summary>English</summary>
@@ -202,12 +216,16 @@ between their respective states of continuous existence in time.
 इदु नित्यर्क्कॆल्लामित्यादि.
 </details>
 
-
 ## प्रवृत्ति-भेदः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इवर्गळुक्कुप् प्रवृत्ति-भेदम्  
 अनादि-प्रवाह-नित्यङ्गळ् आऩ कैङ्कर्य-विशेषङ्गळ्.
+</details>
+
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+प्रवृत्तिभेदोऽनादिप्रवाहनित्याः कैङ्कर्यविशेषाः ।
 </details>
 
 <details><summary>English</summary>

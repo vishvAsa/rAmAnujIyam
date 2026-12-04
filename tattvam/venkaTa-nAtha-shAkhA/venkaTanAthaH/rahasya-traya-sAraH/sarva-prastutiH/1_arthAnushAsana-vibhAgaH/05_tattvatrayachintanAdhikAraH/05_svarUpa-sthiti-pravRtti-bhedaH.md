@@ -2,6 +2,7 @@
 title = "०५ स्व-रूप--स्थिति-प्रवृत्ति-भेदः"
 
 +++
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इव्व्-ईशेशितव्य-रूपम् आऩ तत्त्व-त्रयम् निऱ्कुम् निलैयै  
@@ -9,6 +10,11 @@ title = "०५ स्व-रूप--स्थिति-प्रवृत्त
 > “स्वाधीन--त्रि-विध+++(←चेतने, अचेतने च)+++--चेतनाचेतन--स्व-रूप--स्थिति-प्रवृत्ति-भेदम् +++(विष्णुम् …)+++”
 
 ऎऩ्ऱु सुरुङ्ग+++(=शृङ्गम्)+++ अरुळिच् चॆय्दार्.
+</details>
+
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+अस्येशेशितव्यरूपस्य तत्त्वत्रयस्यावस्थितिप्रकारं “स्वाधीनत्रिविधचेतनाचेतनस्वरूपस्थितिप्रवृत्तिभेदम्” इति संगृह्यानुजगृहुः ।
 </details>
 
 <details><summary>English</summary>
@@ -100,11 +106,15 @@ y nuestro ācārya s (śrī yāmunācārya y Śrī rāmānujācārya) lo han dec
 (सा।सं।) निऱ्कुम् निलैयै, लक्षणतस्सत्तां सुरुङ्ग, सङ्ग्रहेण।
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 त्रि-विध-चेतनर् ऎऩ्ऱदु  
 बद्धरैयुम् मुक्तरैयुम् नित्यरैयुम्. 
+</details>
+
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+त्रिविधचेतनेत्युच्यन्ते बद्धा मुक्ता नित्याश्च ।
 </details>
 
 <details><summary>English</summary>
@@ -165,11 +175,15 @@ Los tres tipos de seres sintientes son los que están en esclavitud (Baddha), lo
 त्रिविधचेतनीत्यादिना।
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 त्रि-विधाचेतनम् ऎऩ्ऱदु  
 त्रि-गुण-द्रव्यत्तैयुम्, कालत्तैयुम्, शुद्ध-सत्त्वम् आऩ द्रव्यत्तैयुम्.
+</details>
+
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+त्रिविधाचेतनेति निर्दिश्यन्ते त्रिगुणद्रव्य-काल-शुद्धसत्त्वद्रव्याणि ।
 </details>
 
 <details><summary>English</summary>
@@ -203,10 +217,14 @@ Los tres tipos de cosas no sintientes son Prakṛti con sus tres cualidades (Sat
 चेतनाचेतनशब्दार्थत्तिल् धर्म्यंश मात्रत्तैयॆऩ्ऩिल् निर्विशेष प्रतीति यिल्लामैयाले तावन्मात्रं बुद्धिस्थमाग माट्टुमो?
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स्वरूपम् ऎऩ्ऱदु स्वासाधारण-धर्मत्ताले निरूपितम् आऩ धर्मियै.
+</details>
+
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+स्वरूपं नाम स्वासाधारणधर्मेण निरूपितं धर्मि ।
 </details>
 
 <details><summary>English</summary>
@@ -268,12 +286,15 @@ que se define por atributos peculiares y únicos.
 स्वासाधारणेति।
 </details>
 
-
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स्थितिय् आवदु  
 इदिऩ्-उडैय कालान्तरानुवृत्ति.
+</details>
+
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+स्थितिर्नाम एतस्य कालान्तरानुवृत्तिः ।
 </details>
 
 <details><summary>English</summary>
@@ -316,10 +337,14 @@ Continuancia (sthiti) significa continuar la cosa u objeto en el tiempo.
 अदिऩुडैय
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इदु-दाऩ् +++(→स्थितिः)+++ नित्यवस्तुक्कळुक्कु नित्यैय् आय् इरुक्कुम्.
+</details>
+
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+इयं नित्यवस्तूनां नित्या वर्तते ।
 </details>
 
 <details><summary>१७५० गोपाल-देशिकः - सारास्वादिनी (यान्त्रिक-पाठः)</summary>
@@ -374,11 +399,15 @@ Esto es eterno para las cosas eternas.
 इदु ताऩ् नित्यवस्तुक्कळुक्कु नित्यैयायिरुक्कुम् इति । इतर नित्यद्रव्यङ्गळिऩ् कालसंयोगसम्बन्ध-सन्ततिरूपकालान्तरानुवृत्तियुम् कालरूपनित्यद्रव्यत्तिल् कालतादात्म्यरूपसम्बन्धानुवृत्तियुम् नित्यैया यिरुक्कुमॆऩ्ऩबडि। 
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अनित्य-वस्तुक्कळुक्कु ईश्वर-सङ्कल्पत्तुक्क् ईडाग  
 एऱियुञ्+++(=वृद्धिः)+++ शुरुङ्गियुम्+++(=सङ्कोच)+++ इरुक्कुम्.
+</details>
+
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+अनित्यवस्तूनामीश्वरसंकल्पानुसारेणाधिककाला न्यूनकाला च वर्तते ।
 </details>
 
 <details><summary>English</summary>
@@ -425,10 +454,14 @@ de acuerdo con la voluntad de Iśvara.
 (सा।सं।) एऱियुम् सुरुङ्गियु मिति।
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इङ्गु प्रवृत्तिय् आवदु प्रवृत्ति-निवृत्ति-रूपम् आऩ व्यापारम्.
+</details>
+
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+अत्र प्रवृत्तिर्नाम प्रवृत्तिनिवृत्तिरूपो व्यापारः ।
 </details>
 
 <details><summary>English</summary>

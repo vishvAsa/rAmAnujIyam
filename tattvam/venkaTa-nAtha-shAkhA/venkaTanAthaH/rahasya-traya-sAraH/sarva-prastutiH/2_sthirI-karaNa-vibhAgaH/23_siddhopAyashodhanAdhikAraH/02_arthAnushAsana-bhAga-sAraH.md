@@ -2,6 +2,7 @@
 title = "०२ अर्थानुशासन-भाग-सारः"
 
 +++
+
 <details><summary>English</summary>
 
 RECAPITULATION OF THE CONTENTS OF THE FIRST PART:
@@ -117,7 +118,6 @@ los medios o upāya
 y el objetivo o objetivo final de la vida,
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 समीचीनशास्त्रमुखत्ताले तत्त्वहितपुरुषार्थङ्गळैत् तॆळिन्दु,
@@ -176,6 +176,11 @@ y el objetivo o objetivo final de la vida,
 स्वाधिकारानुरूपम् आय् इरुप्पद् ऒरुव् उपाय-विशेषत्तै **परिग्रहित्तु**, 
 </details>
 
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+मुमुक्षुर् भूत्वा स्वाधिकारानुरूपं कञ्चिद् उपाय-विशेषं परिगृह्य,
+</details>
+
 <details><summary>English</summary>
 
 and how he becomes eager to attain mokṣa .  
@@ -189,7 +194,6 @@ y cómo se **pone ansioso** por **alcanzar** Mokṣa.
 (Ya **hemos descrito**) cómo **adopta** (debido a este deseo de mokṣa) un upāya o medios (bhakti o prapatti)  
 que **está de acuerdo** con su aptitud o competencia,
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -214,7 +218,6 @@ que **está de acuerdo** con su aptitud o competencia,
 
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कृत-कृत्यऩ् **आय्**,  
@@ -227,7 +230,6 @@ que **está de acuerdo** con su aptitud o competencia,
 स्वाधिकारानुरूपं कञ्चिद् उपाय-विशेषं परिगृह्य कृत-कृत्येन  
 </details>
 
-
 <details><summary>English</summary>
 
 how he thereby does what should be done,  
@@ -239,7 +241,6 @@ how, having realised his state as a prapanna or bhakta,
 cómo **hace** así lo que se **debe hacer**,  
 cómo, **habiéndose cuenta** de su estado como Prapanna o Bhakta,
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -262,7 +263,6 @@ cómo, **habiéndose cuenta** de su estado como Prapanna o Bhakta,
 **कृत-कृत्यनागि** - यावुदन्नु माडबेको अदन्ननुष्टिसिदवनागि, इदु कृत-कृत्याधिकारार्थवु, **तन्निष्ठैय्यॆतॆळिन्दु** - स्व-निष्ठाभिज्ञानवन्नु हॊन्दिदवनागि, इदु स्व-निष्ठाभिज्ञानाधिकारार्थवु, 
 
 </details>
-
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -295,7 +295,6 @@ y de **acuerdo** con los Śastras,
 para el término restante  
 de su vida aquí.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -343,7 +342,6 @@ by journeying along the shining path beginning with archis
 **Llega** a una región libre del toque de la materia (prakṛti)  
 **viajando** por el camino brillante comenzando con Archis
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -415,7 +413,6 @@ by journeying along the shining path beginning with archis
 परिपूर्ण-कैङ्कर्य-रूप--परम-पुरुषार्थ-सिद्धेः प्रकारं **चावोचाम** ॥ 
 </details>
 
-
 <details><summary>English</summary>
 
 and (We have already described,) how he attains there the supreme end,  
@@ -430,7 +427,6 @@ a saber, servicio perfecto
 que **es el desbordamiento** del disfrute ilimitado de Bhagavān.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 इवऩुक्कनवच्छिन्नभगवदनुभव-परीवाहमाग वरुम् परिपूर्णकैङ्कर्यरूपपरमपुरुषार्थसिद्धियिरुक्कुम्बडियुञ् जॊऩ्ऩोम्।
@@ -441,7 +437,6 @@ que **es el desbordamiento** del disfrute ilimitado de Bhagavān.
 **इवऩुक्कु** - ई प्रपन्ननाद अधिकारिगॆ, **अनवच्छिन्न** - अ-परिमितवाद, **भगवद्-अनुभव** - प्राप्यनाद श्रियः-पतियन्ननुभविसुवदर, **परीवाहमाकवरुम्** - प्रवाह-रूपदल्लि बरुव **परिपूर्ण-कैङ्कर्य--रूप** - सर्व-देश--सर्व-काल--सर्वावस्थोचितगळागि हीगॆ सर्व-विधगळागि परिपूर्णवॆन्दॆनिसिद कैङ्कर्य-रूपवाद, **परम-पुरुषार्थ--सिद्धि** - सर्वोत्कृष्टवाद पुरुषार्थद सिद्धियु, **इरुक्कम् पडियुम्** - इरुव रीतियन्नू, **शॊन्नोम्** - हिन्दिन अर्थानुशासनद इप्पत्तॆरडु अधिकारगळ मूलक हेळिदॆवु. इदु बरी हेळिकॆयल्लवु, परम-हितोपदेशवादुदरिन्द स्वामि-सुसङ्कल्पदिन्द दॊरॆत महा-भाग्योदयवॆन्दु प्रतियॊब्ब मोक्षार्थियाद ज्ञानियु भाविसतक्कद्दु.
 
 </details>
-
 
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 

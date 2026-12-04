@@ -34,7 +34,6 @@ El significado del caso dativo (cuarto) de la palabra nārāyaṇa (**es decir**
 तादर्थ्यादयः प्रदर्श्यन्ते । 
 </details>
 
-
 <details><summary>English</summary>
 
 We will now set forth the meanings of the fourth case  
@@ -100,7 +99,6 @@ que **se correspondirá** con el significado de las **oraciones** que **se mostr
 
 </details>
 
-
 ## व्याकरणतो नमः-प्रेरिता
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -115,7 +113,6 @@ que **se correspondirá** con el significado de las **oraciones** que **se mostr
 इयं चतुर्थी  
 नमः-शब्द-योग-निबन्धनापि स्वीकर्तुं युक्ता । 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -135,7 +132,6 @@ it may be thought that the fourth case is used because of the word namas
 
 स्थूलानुसन्धानत्तिलिच् चतुर्थी नमश्शब्दयोगत्तालुङ्गॊळ्ळलाम्। 
 </details>
-
 
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
@@ -207,7 +203,6 @@ it may be thought that the fourth case is used because of the word namas
 
 </details>
 
-
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
 आत्म-समर्पणॆयु नारायणनिगागि ऎन्दु इष्टु मात्र अर्थ उण्टागुत्तदॆ. ई अर्थवु **नमः** ऎम्ब शब्ददिन्दले तॊरिबरुवदरिन्द हॆच्चु स्वारस्यार्थवेनू उण्टागलिल्लवॆन्दु मुन्दॆ हेळुत्तारॆ. वाक्यार्थवेनो व्याकरण-रीत्या सरिहोयितु; हॆच्चु स्वारस्यवेनू उण्टागलिल्लवॆन्दु मुन्दिन वाक्यदिन्द हेळुत्तारॆ 
@@ -219,11 +214,15 @@ it may be thought that the fourth case is used because of the word namas
 अप्-पोद् इच् चतुर्थिक्कु प्रयोजनातिशयम् इल्लै।
 </details>
 
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+तदा अस्याः चतुर्थ्याः प्रयोजनातिशयो नास्ति।
+</details>
+
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
 तदा ऽस्याश् चतुर्थ्याः प्रयोजनातिशयो नास्ति । 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -363,7 +362,6 @@ Porque lo anterior ha sido dicho:
 
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इदु तिरु-मन्त्रत्तिल् फल-सिद्धि-हेतुव् आऩ प्रदेशम्।
@@ -373,7 +371,6 @@ Porque lo anterior ha sido dicho:
 
 अयं श्री-मन्त्रे फल-सिद्धि-हेतु-भूतः प्रदेशः । 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -387,7 +384,6 @@ Esta **es** la parte del Tirumantra,
 que **es** la causa del **logro** de la fruta (deseado).  
 Esta parte **se refiere** al **logro** de la fruta.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -440,7 +436,6 @@ Esta parte **se refiere** al **logro** de la fruta.
 योजना-विशेषेषु  
 फल-प्रार्थना ऽप्य् अत्रैव भवति । 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -540,7 +535,6 @@ Eso
 y no por la mera palabra como tal.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 ‘‘अर्थात् प्रकरणाल्लिङ्गादौचित्याद्देगकालतः । शब्दार्थाः प्रविभज्यन्ते न शब्दादेव केवलात्’’() ऎऩ्गिऱबडिये 
@@ -568,7 +562,6 @@ y no por la mera palabra como tal.
 प्रकरणाद्य्-आनुगुण्येन  
 अर्थ-भेदाभ्युपगमः सर्व-सम्मतः । 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -639,7 +632,6 @@ Uno de los significados del cuarto caso que **se aceptan** **es**
 - y quién **se convierte** así en su seshin.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 आगैयाले ‘‘दीयमानार्थशेषित्वं संप्रदानत्वमिष्यत’’() इत्यादिगळिऱ्पडिये
@@ -674,7 +666,6 @@ Uno de los significados del cuarto caso que **se aceptan** **es**
 
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पर-स्वत्वापादनम् इव्व्-इडत्तिल् कूडाद् आगिलुम् 
@@ -700,7 +691,6 @@ Aquí, en el cuarto caso, Nārāyaṇāya en Tirumantra,
 porque la jīva **es** siempre la śeṣa de Nārāyaṇa  
 y le pertenece.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -750,7 +740,6 @@ y le pertenece.
 तथा समर्पण-मात्रम् अभिप्रेत्य  
 </details>
 
-
 <details><summary>English</summary>
 
 So it might be thought that  
@@ -770,7 +759,6 @@ Pero en la medida en que la jīva ofrece a Iśvara
 lo que ya le pertenece para que Él mismo lo proteja,  
 Se puede sostener que el cuarto caso indica sampradana.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -889,12 +877,10 @@ que **se muestra** subordinado o Śeṣa
 (**es decir**, Namo **seguido** de Viṣṇu).
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 ‘‘नीचीभावेन सन्द्योत्यमात्मनो यत्समर्पणम् । विष्ण्वादिषु चतुर्थी तत्संप्रदानप्रदर्शिनी ॥ 
 </details>
-
 
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
@@ -984,7 +970,6 @@ Así, Viṣṇu **está indicado** por el cuarto caso ".
 नीचीभूतो ह्यसावात्मा यत्संरक्ष्यतयार्प्यते । तत्कस्मा इत्यपेक्षायां विष्णवे स इतीर्यते’’ ऎऩ्गिऱ वचनत्तिल्
 </details>
 
-
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
 सॊऩ्ऩ अर्थत्तैये विशदीकरिक्किऱार् नीचीभूतो ह्यसाविति ।  
@@ -1023,7 +1008,6 @@ Así, Viṣṇu **está indicado** por el cuarto caso ".
 इत्य्-उक्तत्वात् 
 </details>
 
-
 <details><summary>English</summary>
 
 as the śloka says 'in such words as Viṣṇu'
@@ -1033,7 +1017,6 @@ as the śloka says 'in such words as Viṣṇu'
 
 por que **dice** el Śloka 'en palabras como viṣṇu'
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -1062,7 +1045,6 @@ por que **dice** el Śloka 'en palabras como viṣṇu'
 नारायणादि-शब्देषु चतुर्थ्य् अपि व्याख्याता ।
 [[P296]]
 </details>
-
 
 <details><summary>English</summary>
 

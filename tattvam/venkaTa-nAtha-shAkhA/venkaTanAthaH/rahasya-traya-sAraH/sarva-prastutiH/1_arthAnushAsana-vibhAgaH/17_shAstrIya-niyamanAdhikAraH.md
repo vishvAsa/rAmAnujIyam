@@ -19,7 +19,6 @@ title = "१७ शास्त्रीय-नियमनाधिकारः
 (17) El capítulo sobre las ordenanzas impuestas por los Śāstras.Página 227
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 १७ शास्त्रीय-नियमनाधिकारः
@@ -192,7 +191,6 @@ title = "१७ शास्त्रीय-नियमनाधिकारः
 
 </details>
 
-
 <details><summary>विजय-राघवः (क) - अवतारिका</summary>
 
 **अवतारिकॆ** :- हिन्दिनधिकारद कॊनॆयल्लि **"मरैनूल् नीतिनिरुत्तनिलै कुलया वगै"** ऎन्दु कृत-कृत्यनाद प्रपन्ननिगू कूड वर्णाश्रमोचित-धर्मानुष्ठानवु आवश्यकवॆन्दु तोरुव शास्त्र-वश्यतॆयु विधिसल्पट्टितु. आदरॆ,
@@ -222,7 +220,6 @@ title = "१७ शास्त्रीय-नियमनाधिकारः
 शास्त्रम्, धर्मः, आचारः
 </details>
 
-
 <details><summary>नीलमेघः (सं)</summary>
 
 मुकुन्दे **निक्षिप्य** स्व-भरम् अन्-अघो मुक्तवद् असौ  
@@ -230,7 +227,6 @@ title = "१७ शास्त्रीय-नियमनाधिकारः
 **परित्यागे** +++(सति)+++ सद्यस् स्व-+++(अनुकर्तृ-सहित-)+++पर-विविधानर्थ-**जननाद्** -  
 **अ-लङ्घ्याम्** आमोक्षाद् **अनुसरति** शास्त्रीय-सरणिम् ॥ ३८ ॥
 </details>
-
 
 <details><summary>English</summary>
 
@@ -254,7 +250,6 @@ y dado que el camino ha **sido ordenado** para nosotros por el **mandato** del S
 y desde que, al **alejarse** de ese camino,  
 Inmediatamente **traerá**, sobre sí mismo y en otros, males de varios tipos.
 </details>
-
 
 <details><summary>मूलम् (सं॰प॰)</summary>
 
@@ -290,7 +285,6 @@ Inmediatamente **traerá**, sobre sí mismo y en otros, males de varios tipos.
 (सा।वि) सरणिं प्राप्तमिति भाव: ॥
 </details>
 
-
 <details><summary>विजय-राघवः (क)</summary>
 
 **अर्थ** - **मुकुन्दे** - मुक्तिदायकनाद श्रीमन्-नारायणनल्लि, **स्व-भरं** - तन्न रक्षा-भरवन्नु, **निक्षिप्य** - इट्टु, समर्पिसि, **अनघः** - विनष्टवाद पूर्वाघवन्नू, लेपिसद उत्तराघवन्नू, उळ्ळवनाद प्रयुक्त निर्दुष्टनागिरुव, आदुदरिन्द **मुक्तवत्** - मुक्तनिगॆ समाननागिरुव **असौ** ई देह-सम्बन्धदिन्द प्रारब्ध-कर्मवन्नु मात्र अनुभविसुत्तिरुव बद्धनाद प्रपन्ननु, इष्टु मट्टिगॆ मात्रवे मुक्त-साम्यवु, पुनः व्यतिरेक-दृष्टान्तवू उण्टॆन्दु हेळुत्तारॆ, आदुदरिन्द **मुक्तवत्** ऎम्बुवदन्नु पुनः अध्याहार माडिकॊळ्ळतक्कद्दु, आदरॆ **मुक्तवत्** मुक्तन हागॆ, **स्वयम् अविदित-स्वामि-हृदयः** - तावागिये, ऎन्दरॆ शास्त्रगळ मूलकवल्लदॆ सर्वेश्वरन मनोभिप्रायवन्नु इङ्गितवन्नु तिळियदवनु, मुक्तनिगॆ प्रकृति-सम्बन्धविल्लदिरुवदरिन्द सर्वज्ञनागिरुवदरिन्द शास्त्रद आवश्यकतॆयिल्लदिरुवदरिन्द स्वामि-हृदयवन्नु अरितवनु, ई प्रपन्ननु हागल्लवॆम्ब भाववु, **स्व-तन्त्राज्ञा-सिद्धां** - स्व-तन्त्रनाद सर्वेश्वरन, आज्ञॆगळाद श्रुति-स्मृतिगळल्लि विधिसल्पट्ट, आकारणदिन्दले, **अलङ्घ्याम्** - अतिक्रमिसलु साध्यवल्लद, **शास्त्रीय-सरणिं** - शास्त्रदल्लि तोरिबरुव नियमद मार्गवन्नु, **परित्यागे** - आ त्यजिसिदुदादरॆ, **सद्यः** - ऒडनॆये ई जन्मदल्ले, **स्व-पर-विविधानर्थ-जननात्** - तनगू इतररिगू सह नानाविधवाद अनर्थगळन्नुण्टु माडुवदरिन्द, **आमोक्षात्** - देहावसानद मेलॆ मोक्ष-प्राप्तियुण्टागुववरॆगू, **अनुसरति** - अनुसरिसुत्तानॆ, ऎन्दरॆ अनुसरिसतक्कद्दॆम्ब भाववु.
@@ -299,9 +293,7 @@ Inmediatamente **traerá**, sobre sí mismo y en otros, males de varios tipos.
 
 </details>
 
-
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
-
 
 **तात्पर्य** ई मेलिनवतारिकॆयल्लि उपपादिसिद शङ्कागळल्लि कॆलवु, ई श्लोकदल्लि पूर्व-पक्ष-रूपदल्लि तोर्पडिसि, अवुगळिगॆ समञ्जसगळाद समाधानगळु हेळल्पट्टिरुत्तवॆ. यावाग प्रपन्ननु **अनघः** दोष-रहितनागि सञ्चय आगामि पापगळिन्द बिडल्पट्टवनागि तन्न रक्षा-भरवन्नु शरणागत-रक्षा-दीक्षा-व्रतनागि सत्य-सङ्कल्पनागिरुव श्रियः-पतियल्लि समर्पिसिबिट्टनो, आग आतनु **नाथ**नादुदरिन्द प्रिय-दासनाद भक्तनिगॆ यावदु हितवो अदन्नु आतने दयपालिसि संरक्षिसुवनु, आ विषयदल्लि ईषदपि सन्देहक्कवकाशविल्लवु. आदुदरिन्द ईतनु आग **मुक्तवत्** मुक्तनिगॆ समाननादवनागुत्तानॆन्दु हेळल्पट्टितु. यावाग उपायानुष्ठानवन्नु माडिदनो, आग ईतनु 
 
@@ -393,7 +385,6 @@ La Prapanna **debería tener** el Śāstra para su guía:
 इति चेत् — 
 </details>
 
-
 <details><summary>English</summary>
 
 (It has been stated so far that) owing to his relationship as a śeṣa,  
@@ -411,7 +402,6 @@ Ahora **se le puede preguntar** si **surge** este **servicio**
 de su deseo y de acuerdo con los Śāstras  
 o de su mero deseo sin ninguna referencia en absoluto a los Śāstras.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -439,7 +429,6 @@ o de su mero deseo sin ninguna referencia en absoluto a los Śāstras.
 ३७
 इत्थं सङ्क्षिप्तं विप्रतिपत्तिप्रदर्शनप्रश्नपूर्वकं विवृणोति इम् शेषत्वसम्बन्धमिति॥।
 </details>
-
 
 <details><summary>विजय-राघवः (क)</summary>
 
@@ -485,7 +474,6 @@ en asuntos donde el Śāstra **ofrece** una opción o alternativas,
 **Puede seguir** su propia **discreción**.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 इरुळ्दरुमाञालत्तुळिरुक्किऱ विवऩुक्कु शास्त्रम् कैविळक्काग वेण्डुगैयाले यथाशास्त्रमाय् शास्त्रम् विकल्पित्तवऱ्ऱिल् यथारुचियागक् कडवदु। 
@@ -529,7 +517,6 @@ en asuntos donde el Śāstra **ofrece** una opción o alternativas,
 इरुक्किऱ, विद्यमानस्य इवऩुक्कु, अस्य कै विळक्काग, हस्तस्थदीपत्वेन
 </details>
 
-
 <details><summary>विजय-राघवः (क)</summary>
 
 **इरुळ् तरुम्** - अज्ञानवन्नु कॊडुव, **मा** - महा-विशालवाद, **ञालत्तुळ्** - पृथिवियल्लि, **इरुक्किर** - इरुव, **शास्त्रम् कैविळक्काकवेण्डुगैयाले** - शास्त्रवु कैयल्लि हिडिदिरुव बॆळकिन हागॆ आगबेकागिरुवदरिन्द, कै दीविटिगॆ हेगॆ कत्तलन्नु होगलाडिसि बॆळकन्नु कॊडुत्तदो हागॆ शास्त्रवु अज्ञानवन्नु होगलाडिसि ज्ञानवन्नु कॊडुत्तदॆयादुदरिन्द ऎम्ब भाववु, **यथा-शास्त्रमाय्क्कडवदु** - शास्त्रानुसारवागि नडियतक्कद्दु; **शास्त्रं विकल्पित्तवित्तल्** - शास्त्रवु, ऎल्लि इदागलि अदागलि ऎन्दु विकल्पिसि हेळुव सन्दर्भदल्लि, **यथा-रुचियागक्कडवदु** - तन्निष्ठानुसारवागि नडिसबहुदु. 
@@ -537,7 +524,6 @@ en asuntos donde el Śāstra **ofrece** una opción o alternativas,
 [[P1428]]
 
 </details>
-
 
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
@@ -570,7 +556,6 @@ en asuntos donde el Śāstra **ofrece** una opción o alternativas,
 
 तत् कथम् इति चेत् — 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -629,7 +614,6 @@ en asuntos donde el Śāstra **ofrece** una opción o alternativas,
 एतान् **आहूय**,  
 </details>
 
-
 <details><summary>English</summary>
 
 When Śrī Rāmānuja was about to leave this world,  
@@ -643,7 +627,6 @@ Cuando Śrī Rāmānuja **estaba** a punto de **abandonar** este mundo,
 **Observó** a sus principales discípulos **afligidos** de manera extremadamente,  
 Los **llamó** a su lado
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -682,7 +665,6 @@ Los **llamó** a su lado
 ऎऩ्ऩोडु, मया सह अवर्गळुक्कु देहत्याग चिकीर्षता ।
 </details>
 
-
 <details><summary>विजय-राघवः (क)</summary>
 
 **ऎम्बॆरुमानार्** - नमगॆ परमाचार्यराद श्री-यति-राजरवरु, **तिरुनाट्टुक्कॆळन्दरुळिकिरपोदु** - परम-पदक्कॆ होगलु अनुमोदिसिदाग, **श्री-पादत्तिल्** आ यतीन्द्रर चरणारविन्ददल्लि, **सेवित्तिरुन्दमुदलिगळुडैय आर्तियै कण्डु** - सेवॆ माडिकॊण्डिरुव ऎन्दरॆ आश्रयिसिरुव महा-ज्ञानिगळाद तम्म प्रिय-शिष्यर मुन्दॆ वियोग-मूलकवागि उण्टागुव व्यसनवन्नु नोडि, **इवर्‌गळै यळैत्तरुळि** - ई शिष्यरुगळन्नु समीपक्कॆ बरुव हागॆ दयमाडि, 
@@ -703,7 +685,6 @@ Los **llamó** a su lado
 > मया सह तेषां **संबन्धो नास्ति**' 
 </details>
 
-
 <details><summary>English</summary>
 
 and commanded them on pain of offence to Aḷavandār  
@@ -718,7 +699,6 @@ y les **ordenó** dolor de **ofensa** a Aḷavandār
 debido a su tristeza a su muerte.  
 "Ellos (si lo **hacen**) **no tendrán** conexión conmigo", **dijo**.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -744,7 +724,6 @@ debido a su tristeza a su muerte.
 सम्बन्ध मिल्लै, सम्बन्धो
 नास्ति ।
 </details>
-
 
 <details><summary>विजय-राघवः (क)</summary>
 
@@ -795,7 +774,6 @@ lo que **deberían hacer** a partir de entonces.
 Esta **fue** la respuesta de Śrī Rāmānuja:
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 ऎऩ्ऱरुळिच्चॆय्य, इवर्गळुमित्तैक्केट्टु मिगवुम् शोकार्तराय् इऩि यॆङ्गळुक्कुच् चॆय्यवडुप्पदॆदॆऩ्ऱु विण्णप्पञ्जॆय्य, इवररुळिच्चॆय्दरुळिऩ वार्त्तै; 
@@ -809,7 +787,6 @@ Esta **fue** la respuesta de Śrī Rāmānuja:
 चॆय्दरुळिय ,उपदेष्टुमनुगृहीता वार्त्तै, वार्ता, श्रीसूक्ति: उण्डॆऩ्ऱिरुन्दाऩागिल्,
 उपायान्वयोऽ-स्तीति विद्यते चेत् पॊय्यामित्तऩै, वृथा स्यात्
 </details>
-
 
 <details><summary>विजय-राघवः (क)</summary>
 
@@ -843,7 +820,6 @@ Esta **fue** la respuesta de Śrī Rāmānuja:
 > तस्यां तस्यान्वयो नास्ति ।  
 </details>
 
-
 <details><summary>English</summary>
 
 > "If a man has become a prapanna,  
@@ -858,12 +834,10 @@ La salvación de su alma o yo **es** responsabilidad de Bhagavān,
 Y él mismo no **tiene** nada que **ver** con eso.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 ऒरुवऩ् प्रपन्नऩाऩालवऩुडैय आत्मयात्रै भगवदधीनैयागैयाले यदिलवऩुक्कन्वयमिल्लै। 
 </details>
-
 
 <details><summary>विजय-राघवः (क)</summary>
 
@@ -883,7 +857,6 @@ Y él mismo no **tiene** nada que **ver** con eso.
 > तर्ह्य् आत्म-समर्पणं मिथ्यैव ।  
 </details>
 
-
 <details><summary>English</summary>
 
 > If he thinks that he has anything to do with it,  
@@ -895,7 +868,6 @@ his surrender of responsibility (prapatti or ātma samarpaṇam) must have been 
 > Si **piensa** que **tiene** algo que **ver** con eso  
 Su **rendición** de la responsabilidad (Prapatti o ātma Samarpaṇam) **debe haber sido** falsa o insincera.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -910,7 +882,6 @@ Su **rendición** de la responsabilidad (Prapatti o ātma Samarpaṇam) **debe h
 आत्मसमर्पण, आत्मरक्षाभरसमर्पणम् पॊय्याम्।
 </details>
 
-
 <details><summary>विजय-राघवः (क)</summary>
 
 **उण्डॆन्दिरिन्दानागिल्** - तनगॆ आ विषयदल्लि सम्बन्ध उण्टॆन्दु इद्दुदादरॆ, आत्म-समर्पणवु **पॊय्यामित्तनै** - सुळ्ळादुदागुवदष्टे, ऎन्दरॆ व्यर्थवादुदागुवदष्टे, ऎन्दरॆ व्यर्थवागुवदॆम्ब भाववु. 
@@ -918,7 +889,6 @@ Su **rendición** de la responsabilidad (Prapatti o ātma Samarpaṇam) **debe h
 [[P1431]]
 
 </details>
-
 
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
@@ -938,7 +908,6 @@ Su **rendición** de la responsabilidad (Prapatti o ātma Samarpaṇam) **debe h
 > तदर्थं चिन्ता न कार्या ।  
 </details>
 
-
 <details><summary>English</summary>
 
 > The maintenance of the body depends upon his past karma,  
@@ -952,12 +921,10 @@ and he should not feel anxious about it.
 Y **no debería sentirse** ansioso por eso.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 देहयात्रै कर्माधीनैयागैयाले यदुक्कुक् करैयवेण्डा।
 </details>
-
 
 <details><summary>विजय-राघवः (क)</summary>
 
@@ -974,7 +941,6 @@ Y **no debería sentirse** ansioso por eso.
 
 > चिन्तां कुर्याच् चेत्, +++(वैकुण्ठ-प्राप्त्य्-अश्रद्धया)+++ नास्तिक एव ।+++(4)+++  
 </details>
-
 
 <details><summary>English</summary>
 
@@ -1003,20 +969,17 @@ Y **no debería sentirse** ansioso por eso.
 नास्तिकता, कर्माद्यनभ्युपगमपर्यवसाननिबन्धना
 </details>
 
-
 <details><summary>विजय-राघवः (क)</summary>
 
 **करैन्दानागिल्** - हागॆ दुःखिसिदनादरॆ, **नास्तिकनाम्** - ईश्वरने इल्लवॆन्दु हेळुव नास्तिकन हागॆ आगुवनु. 
 
 </details>
 
-
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
 ईश्वरनु अवनिगॆ जन्मवन्नु कल्पिसिदागले आतन कर्मानुसार देह-यात्रॆयू हीगॆये नडियबेकॆन्दु सङ्कल्पिसिरुत्तानॆ. हागॆये अदु नडियुत्तदादुदरिन्द अदक्कागि ईतनु चिन्तिसुव आवश्यकविल्लवॆम्ब भाववु. अदर विषयवागि चिन्तिसिदुदादरॆ देवरन्नु बिट्टु ताने स्व-तन्त्रिसि योचिसिद हागागुत्तदॆ. फल-सिद्धियु तन्नधीनवॆन्दु भाविसुववनु नास्तिकनु. **दैवञ् चैवात्र पञ्चमम्** ऎन्दु हेळिरुव हागॆ ईश्वरनु इदक्कॆ प्रधान-कारणनु. अदुदरिन्द ऎल्लवू आतन सङ्कल्पानुसारवागि नडॆयुत्तदॆ. अन्तह सन्दर्भदल्लि आतनन्नु बिट्टु ऎल्लवू तन्नधीनवॆन्दे भाविसुवदु नास्तिकन मतवु ऎम्बभिप्रायवु. 
 
 </details>
-
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1028,7 +991,6 @@ Y **no debería sentirse** ansioso por eso.
 
 > अतो यात्रा-द्वयम् अपि प्रति तस्य कार्यं नास्ति ।  
 </details>
-
 
 <details><summary>English</summary>
 
@@ -1049,7 +1011,6 @@ tiene algo más por hacer.
 आगैयालुभययात्रैयैयुङ् गॊण्डिवऩुक्कुक् कार्यमिल्लै। 
 </details>
 
-
 <details><summary>विजय-राघवः (क)</summary>
 
 **आगैयाल्** - आदुदरिन्द, **उभय-यात्रैयैक्कोण्डु** ई आत्म-यात्रॆ देह-यात्रॆ ई ऎरडन्नू कुरितु, **इवऩुक्कु कार्यमिल्लै** - इवनु स्व-तन्त्रिसि माडतक्कद्देनू इल्लवु.
@@ -1058,9 +1019,7 @@ tiene algo más por hacer.
 
 </details>
 
-
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
-
 
 इदरिन्द कर्तृत्ववेनू इल्लवे इल्लवॆम्बभिप्रायवल्लवु, एकॆन्दरॆ,  **"कर्ता शास्त्रार्थवत्त्वात्"** ऎम्बुव प्रमाण-रीत्या कर्तृत्ववेनो उण्टु; आदरॆ **परात् तु तच् छ्रुतेः** - ऎम्ब सूत्रानुसार अदु ईश्वर-सङ्कल्पानुसार नडियुत्तदॆयादुदरिन्द आ विषयदल्लि चिन्तॆयु अनावश्यकवॆम्ब भाववु. सर्वेश्वरनु तन्न सङ्कल्पानुसार ईतन कैयिन्द माडिसुवनादुदरिन्द आ विषयदल्लि ईतनु चिन्तिसबेकादुदिल्लवॆम्ब भाववु. 
 
@@ -1103,7 +1062,6 @@ tiene algo más por hacer.
 > La **respuesta es** que **hacerlo no está** de acuerdo con su svarūpa o naturaleza esencial.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 आऩाल् मनोवाक्कायङ्गळागिऱ त्रिविधकरणङ्गळैयुङ् गॊण्डु वेण्डिऱ्ऱुच् चॆय्दु तिरियवमैयुमोवॆऩ्ऩिल्; अदु इवऩुक्कु स्वरूपमऩ्ऱु। 
@@ -1128,7 +1086,6 @@ tiene algo más por hacer.
 इवऱ्ऱै, त्रिविधकरणानि ।
 </details>
 
-
 <details><summary>विजय-राघवः (क)</summary>
 
 **आनाल्** - हागादरॆ, **मनोवाक्कायङ्गळागिर** - मनस्सु, वाक्कु, शरीरगळागिरुव, **त्रि-करणङ्गळैक्कॊण्डु** - मूरु इन्द्रियगळ मूलकवागियू, **वेण्डित्तु चॆय्द्** - इष्टवादुदन्नु माडि, **तिरियववैयुमो ?** सञ्चरिसबहुदो ? **अदु** - हागॆ इष्टानुसार प्रवर्तनॆयु, **इवऩुक्कु** ई कृत-कृत्यनाद प्रपन्ननिगॆ, **स्व-रूपमन्रु** - स्व-रूपक्कॆ योग्यवादुदल्लवु. 
@@ -1148,7 +1105,6 @@ tiene algo más por hacer.
 
 </details>
 
-
 <details><summary>English</summary>
 
 It is true that he has nothing (more) to do with regard to the upāya or means,  
@@ -1162,7 +1118,6 @@ Es cierto que **no tiene** nada (más) que **ver** con respecto al upāya o los 
 Pero **debe dirigir** estos a saber, la mente, el habla y el cuerpo a la **prestación** del servicio
 Cuál es el objetivo de su existencia.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -1187,7 +1142,6 @@ Cuál es el objetivo de su existencia.
 
 </details>
 
-
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
 मोक्षार्थिगॆ बेकादुदु मुख्यवागि ऎरडे; उपायानुष्ठानवु, अनन्तर भगवद्-भागवत-कैङ्कर्यवु. आदुदरिन्द कृत-कृत्यनिगॆ इहपर ऎरडरल्लू अन्वयवु मुख्यवागि कैङ्कर्यदल्ले.  **"अहं सर्वं करिष्यामि"** (रामा अयोध्या) ऎम्ब सौमित्रिय वाक्यदिन्द इदु व्यक्तवु. आ कारणदिन्द **प्राप्यमान कैङ्कर्यत्तिले** ऎम्ब प्रयोगवु त्रि-करणगळू कैङ्कर्यदल्ले निरतवागिरबेकॆम्ब भाववु. 
@@ -1208,7 +1162,6 @@ Cuál es el objetivo de su existencia.
 > "तत्रानेनेह जीवन-काले कर्तुम् अर्हाणि कैर्याणि पञ्च सन्ति । तानि यथा - 
 </details>
 
-
 <details><summary>English</summary>
 
 There are five kinds of service which he can render for the rest of his life: 
@@ -1219,7 +1172,6 @@ There are five kinds of service which he can render for the rest of his life:
 **Hay** cinco tipos de servicio  
 que **puede prestar** por el resto de su vida:
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -1255,7 +1207,6 @@ que **puede prestar** por el resto de su vida:
 > (१) श्रीभाष्यस्याध्ययन-पूर्वकं प्रवर्तनम् 
 </details>
 
-
 <details><summary>English</summary>
 
 > (1) to study the Bhāṣya and to spread the knowledge obtained therefrom; 
@@ -1265,7 +1216,6 @@ que **puede prestar** por el resto de su vida:
 
 > (1) estudiar el bhāṣya y difundir el conocimiento obtenido de ellos;
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -1299,7 +1249,6 @@ que **puede prestar** por el resto de su vida:
 
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > अदुक्कु योग्यतैय् इल्लैय् आगिल्  
@@ -1311,7 +1260,6 @@ que **puede prestar** por el resto de su vida:
 > (२) तद्-योग्यताया अभावे  
 दिव्य-प्रबन्धानां श्रवण-पूर्वं प्रवर्तनम् 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -1371,7 +1319,6 @@ que **puede prestar** por el resto de su vida:
 आदरानुगृहीत-दिव्य-देशार्थं निवेदनीयान्न-+अनुलेपन-दीप-माल्यादेः संपादनम्,  
 </details>
 
-
 <details><summary>English</summary>
 
 > (3) if the man is not competent to do it (i.e. No. 2 above),  
@@ -1385,7 +1332,6 @@ by cooking food, by making chandanam, by lighting lamps and by weaving garlands 
 para **servir** en templos sagrados santificados (por los Alvars),  
 **cocinando** alimentos, **haciendo** pasta de sandalia, **iluminando** lámparas y **tejiendo** guirnaldas (para usar en las templos);
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -1406,7 +1352,6 @@ para **servir** en templos sagrados santificados (por los Alvars),
 तिरुप्परियट्टम् तिरुवाबरणम् मुदलाऩवै।
 </details>
 
-
 <details><summary>विजय-राघवः (क)</summary>
 
 (३) अदक्कू योग्यतॆ इल्लदे होदरॆ, **उगन्दरुळिन** - नम्माळ्वार् मॊदलाद आळ्वारुगळु पाशुरगळन्नु हेळि मङ्गळासनवन्नु माडि कृपॆगैदिरुव, **दिव्य-देशङ्गळुक्कु** - तीर्थ-प्रसाद-स्वीकरिसलु योग्यवाद भागवतरुगळिगॆ अभिमतवाद पुण्य-क्षेत्रगळिगॆ, **अमुदुपडि** - निवेदनोपयुक्तवाद सामग्रिगळन्नू, **शात्तुपडि** - देवरु धरिसलु योग्यवाद कुङ्कुम-केसरि, पच्चकर्पूर-युक्तवाद श्री-गन्ध, दिव्य-कवच दिव्याभरण मॊदलादवुगळन्नू, **तिरुविळक्कु** - दीपारोपणवु, दीपवन्नु हच्चोणवु, **तिरुमालैगळै** - पुष्प-हारगळु **उण्डाक्कुदल्** - इवुगळन्नु ऒदगिसोणवू, 
@@ -1424,7 +1369,6 @@ para **servir** en templos sagrados santificados (por los Alvars),
 > (४) तद्-ख्योग्यताया अभावे द्वयस्यार्थानुसन्धान-करणम्,  
 </details>
 
-
 <details><summary>English</summary>
 
 > (4) if not competent to do (3), to meditate on the meaning of Dvaya; 
@@ -1434,7 +1378,6 @@ para **servir** en templos sagrados santificados (por los Alvars),
 
 > (4) si **no es** competente para hacer (3), **meditar** en el significado de dvaya;
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -1450,7 +1393,6 @@ para **servir** en templos sagrados santificados (por los Alvars),
 
 ऎऩ्गिऱबडि द्वयत्तिऩुडैय अर्थानुसन्धानम् सुलभसाध्यमॆऩ्ऱु तिरुवुळ्ळम्। 
 </details>
-
 
 <details><summary>विजय-राघवः (क)</summary>
 
@@ -1474,7 +1416,6 @@ para **servir** en templos sagrados santificados (por los Alvars),
 > कर्तुम् उचितम्।
 </details>
 
-
 <details><summary>English</summary>
 
 > (5) if not competent to do (4), to seek the good will of some Śrī Vaiṣṇava  
@@ -1490,7 +1431,6 @@ quien **esta bien dispuesto** a él
 y lo **vería** como su seguidor  
 y **pasar** su vida con él
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -1522,13 +1462,11 @@ y **pasar** su vida con él
 ऒदुङ्गि वर्तित्तल्, अनुगुणवर्तनं वा सॆय्यलाम्, कर्तव्यम् ।
 </details>
 
-
 <details><summary>विजय-राघवः (क)</summary>
 
 (५) अदक्कु योग्यतॆयिल्लवादरॆ **ऎन्नुडैयुवन्** - ननगॆ सम्बन्ध-पट्टवनु ऎन्दरॆ तन्न प्रिय-शिष्यनु, **ऎन्रु** - ऎम्बदागि, **अभिमानप्पान्** - अभिमानिसुव, विश्वास तोरिसुव, **ऒरु श्रीवैष्णवनुडैय** - ऒब्ब श्री-वैष्णवन, इदरिन्द अवैष्णवनु कूडदॆन्दु हेळिदन्तायितु, **अभिमानत्तिलॆ** - विश्वासदल्लिद्दुकॊण्डु, **ऒदुङ्गि वर्तित्तल्** - आतनिगॆ अधीननागि नडॆदुक्कॊळ्ळोणवू, ऎन्दरॆ ऒब्ब श्री-वैष्णव--भागवतनिगॆ परतन्त्रनागिद्दुकॊण्डु आतन विश्वासक्कॆ पात्रनागि आतनिगॆ कैङ्कर्यवन्नॆसगुवदू, हीगॆ ई ऐदु विध-कैङ्कर्यगळू, **शॆय्यलाम्** - माडतक्क कर्तव्यगळागिवॆ. 
 
 </details>
-
 
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
@@ -1549,7 +1487,6 @@ y **pasar** su vida con él
 यद् वा भागवताभिमान-वसतिश् श्रेयस् सताम् इत्य् अलम् ।  
 शिष्यान् प्राह यतीश्वरः परमगाद् विष्णोः पदं शाश्वतम् ॥ 
 
-
 श्री-भाष्य-प्रवर्तनॆयु, आळ्वार्-सूक्तिगळाद द्रामिड-प्रबन्धगळ प्रवचनवु, श्री-वैष्णव-दिव्य-देशगळल्लि कैङ्कर्यवु, तिरुनारायण-पुरदल्लि वासवु, द्वयार्थानुसन्धानवु, इवु यावुदक्कू अवकाशविल्लदिद्दरॆ श्रीमद्-भागवतनन्नाश्रयसि वास माडोणवू, इवुगळॆल्ला प्रपन्नरिगॆ श्रेयस्करवादुदरिन्द इष्टु मट्टिगॆ साकु ऎन्दु यतीश्वररु तम्म प्रिय-शिष्यरिगॆ चरम-दॆशॆयल्लि हेळि दिव्य-वैकुण्ठवन्नु कुरितु तॆरळिदरु" ऎम्बुवदु ई श्लोकार्थवु.
 
 [[P1435]]
@@ -1567,7 +1504,6 @@ PITFALLS IN THE PATH OF THE PRAPANNA:
 
 Trampas en el camino de la Prapanna:
 </details>
-
 
 <details><summary>विजय-राघवः (क) - अवतारिका</summary>
 
@@ -1587,7 +1523,6 @@ Trampas en el camino de la Prapanna:
 > अग्रे पद-न्यास-स्थल-**दर्शनेन वर्तितुम्**  
 > अपेक्षितास् त्रयो विषयाः **सन्ति** । 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -1633,7 +1568,6 @@ al **comportarse** cuidadosamente en tres asuntos.
 “निरन्तरं निर्विशतस्त्वदीयम्" इत्युक्तप्रकारेण चिरकालानुभवेऽप्यनुक्षण॥।
 </details>
 
-
 <details><summary>विजय-राघवः (क)</summary>
 
 **इप्पडि वर्तिक्कुमधिकारिक्कु** - हीगॆ प्रवृत्तियुळ्ळ अधिकारिगॆ, ऎन्दरॆ, हीगॆ कृत-कृत्यनाद प्रपन्ननु शास्त्रिय-नियमनानुसार ई मेलॆ हेळिद कर्तव्यगळाद कैङ्कर्यगळन्नु माडुत्ता इरुव अधिकारिगॆ, **मुन्नडि पा‌र्तु वर्तिक्क वेण्डुवन** - मुन्दॆ नोडि कालिडबेकाद हागॆ, नोडि कालिडदिद्दरॆ हेगॆ हळ्ळक्कॆ बिद्दु नाश-प्राप्तियो, हागॆये उण्टागुत्तदॆम्ब भाववु. ई **मुन्नडि पार्तु वर्तिक्क** ऎम्बुवदरभिप्रायवु शास्त्र-विहितवाद आचरणॆ ऎम्बभिप्रायवॆन्दु श्री-देशिकरवरे मुन्दॆ उपदेशिसुत्तारॆ, **मून्रु विषयमुण्डु** - मूरु विषयगळुण्टु. 
@@ -1651,7 +1585,6 @@ al **comportarse** cuidadosamente en tres asuntos.
 > ते यथा —  अनुकूलाः, प्रतिकूला अनुभये चेति । 
 </details>
 
-
 <details><summary>English</summary>
 
 > They concern -  
@@ -1667,7 +1600,6 @@ and (3) those who are neither the one nor the other.
 (2) Aquellos que son inadecuados o desfavorables (Pratikūla)  
 y (3) aquellos que no son ni uno ni el otro.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -1704,7 +1636,6 @@ y (3) aquellos que no son ni uno ni el otro.
 प्रदर्शनव्याजेन तत्प्रयोजनमाह
 </details>
 
-
 <details><summary>विजय-राघवः (क)</summary>
 
 **अवैयावन** - आ मूरु अंशगळु यावुवु ऎन्दरॆ हेळुत्तारॆ :- मॊदलु लोकद जनरन्नु अनुकूलरु, प्रतिकूलरु, अनुभयरॆन्दु विभागिसि, अवरुगळ विषयदल्लि हेगॆ नडॆदुकॊळबेकॆम्बुवदन्नु तिळिसुत्तारॆ. 
@@ -1720,7 +1651,6 @@ y (3) aquellos que no son ni uno ni el otro.
 
 > अनुकूलाः श्रीवैष्णवाः ।  
 </details>
-
 
 <details><summary>English</summary>
 
@@ -1763,7 +1693,6 @@ y (3) aquellos que no son ni uno ni el otro.
 भिन्नदेशस्सन् ।
 </details>
 
-
 <details><summary>विजय-राघवः (क)</summary>
 
 **अनुकूलरावार्** - अनुकूलरु यारु ? **श्री-वैष्णवर्गळ्** - श्री-महा-विष्णुवे परतत्ववॆन्दु तिळिदु आत्मनल्लि भक्तियुळ्ळवरुगळु. 
@@ -1792,7 +1721,6 @@ y (3) aquellos que no son ni uno ni el otro.
 > Los inadecuados son los que son los enemigos de Bhagavān;
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 प्रतिकूलरावार् भगवद्द्विट्टुक्कळ्। 
@@ -1803,13 +1731,11 @@ y (3) aquellos que no son ni uno ni el otro.
 प्रतिकूलरावार् भगवद्द्विट्टुक्कळिति । तऩक्कुत् तऩित्तु ऒरु अनुकूलरो प्रतिकूलरो इल्लामैयाल् भगवद्द्विट्टुक्कळे तऩक्कु प्रतिकूलर्गळ्। 
 </details>
 
-
 <details><summary>विजय-राघवः (क)</summary>
 
 **प्रतिकूलरावार्** - प्रतिकूलरु यारु ? **भगवद्विट्टुक्कळ्** - सर्वेश्वरन द्वेषिगळु. 
 
 </details>
-
 
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
@@ -1837,7 +1763,6 @@ y (3) aquellos que no son ni uno ni el otro.
 > Aquellos que no son ni uno ni el otro **son** los de Saṁsāra.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 अनुभयरावारिव्विरण्डुमिल्लाद संसारिकळ्। 
@@ -1863,7 +1788,6 @@ y (3) aquellos que no son ni uno ni el otro.
 द्वितीयस्य सांसारिकतापहरत्वे॥।
 </details>
 
-
 <details><summary>विजय-राघवः (क)</summary>
 
 **अनुभयरावार्** - ऎरडू अल्लदवरु यारु ? **इव्विरण्डुमिल्लाद संसारिगळ्** - इवॆरडू ऎन्दरॆ श्री-विष्णुविनल्लि परतत्ववॆम्ब भक्तियू, भगवन्-निग्रहक्कॆ गुरिमाडुव भगवद्-वेषवू इल्लद
@@ -1886,7 +1810,6 @@ y (3) aquellos que no son ni uno ni el otro.
 > अभिमत-विषयेष्व् इव **आहत्य वर्तत** ।  
 </details>
 
-
 <details><summary>English</summary>
 
 > The prapanna will rejoice at the sight of the suitable (anukula)  
@@ -1902,7 +1825,6 @@ como en Chandana, flores y similares
 y como a la luz de la luna y la brisa del sur  
 y (otros) objetos **queridos**.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -1934,7 +1856,6 @@ y (otros) objetos **queridos**.
 सुन्दरभार्यापुत्रादि।
 </details>
 
-
 <details><summary>विजय-राघवः (क)</summary>
 
 **अनुकूलरे मॊदलादवरुगळ विषयदल्लि नडॆयबेकाद प्रकारगळु.**
@@ -1942,7 +1863,6 @@ y (otros) objetos **queridos**.
 (१) **इदिल्** - ई मूरु विध जनगळल्लि, **अनुकूल**रन्नु कण्डरॆ, **चन्दन-कुसुमादिगळैप्पोलवुम्** - गन्ध-पुष्पादिगळ हागॆयू, **निलवुम्** - बॆळदिङ्गळु, **तॆन्रलुम् पोलवुम्** - मलय-मारुतद हागॆयू, **अभिमत-विषयङ्गळ् पोलवुम्** - तुम्बा इष्टवाद विषयगळाद सुन्दर-भार्या पुत्रादिगळ हागू, **उगन्दु वर्तिप्पान्** - प्रीतियिन्द नडॆयतक्कद्दु ऎन्दरॆ प्रीति माडतक्कद्दु. 
 
 </details>
-
 
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
@@ -1965,7 +1885,6 @@ y (otros) objetos **queridos**.
 > **समुद्विजमानो वर्तेत** ।  
 </details>
 
-
 <details><summary>English</summary>
 
 > At the sight of the unsuitable (pratiküla),  
@@ -1979,7 +1898,6 @@ as at the sight of the serpent and the fire.
 **Estará** lleno de temor  
 como a la **vista** de la serpiente y el fuego.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -2006,13 +1924,11 @@ como a la **vista** de la serpiente y el fuego.
 अनुकूलि प्पार्गळ्।
 </details>
 
-
 <details><summary>विजय-राघवः (क)</summary>
 
 (२) प्रतिकूलरन्नु नोडिदरॆ, **सर्पाग्निगळै कण्डार्पोलॆ** - नागर-हावु अग्निगळन्नु कण्ड हागॆ, **वेरुवि वर्तिप्पन्** - भयपट्टु नडॆदुकॊळ्ळतक्कद्दु. 
 
 </details>
-
 
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
@@ -2041,7 +1957,6 @@ como a la **vista** de la serpiente y el fuego.
 [[१३६]] 
 </details>
 
-
 <details><summary>English</summary>
 
 > At the sight of those who are neither of these two,  
@@ -2058,7 +1973,6 @@ como a la **vista** de la serpiente y el fuego.
 > como si **fueran** paja.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 अनुभयरैक् कण्डाल्काष्ठलोष्टादिगळैक् कण्डाऱ्पोले तृणवत्करित्तु वर्तिप्पाऩ्। 
@@ -2069,13 +1983,11 @@ como a la **vista** de la serpiente y el fuego.
 (सा।दी) वॆरुवि, पयप्पट्टु, तृणवत्करित्तु, अनादरित्तु।
 </details>
 
-
 <details><summary>विजय-राघवः (क)</summary>
 
 (३) अनुकूलरू प्रतिकूलरू अल्लदॆ इरुव ऐहिकदल्ले मग्नरागिरुव संसारिगळन्नु कण्डरॆ, **काष्ठलोष्टादिगळै कण्डार्पोलॆ** - कट्टिगॆ मण्णुहॆण्टॆगळन्नु कण्ड हागॆ, **तृणवत्करित्तुवर्तिप्पान्** - तृणद हागॆ भाविसि नडियतक्कद्दु.
 
 </details>
-
 
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
@@ -2104,7 +2016,6 @@ como a la **vista** de la serpiente y el fuego.
 > तर्हि "हा हन्ते"ति +एषां विषये कृपा-करणम् अपि युक्तम्। 
 </details>
 
-
 <details><summary>English</summary>
 
 > If they are agreeable,  
@@ -2118,7 +2029,6 @@ otherwise, he should pity their sad fate.
 **Debería impartirles** el conocimiento de la verdad;  
 De lo contrario, **debe lástima** su triste destino.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -2156,13 +2066,11 @@ De lo contrario, **debe lástima** su triste destino.
 तॊऴिगिऱदु।
 </details>
 
-
 <details><summary>विजय-राघवः (क)</summary>
 
 **इवर्गळ्** - ई अनुभयराद संसारिगळु, **अनुकूलिप्पार्गळागिल्** - भगवन्तनल्लि भक्तियुळ्ळवरागियू, शास्त्र-विहित-वृत्तियुळ्ळवरागियू  आद पक्षदल्लि, **इवर्गळुक्कु** - इवरुगळिगॆ, **ज्ञानत्तैयुण्डाक्कवुम्** - ब्रह्म-ज्ञानवन्नुण्टुमाडतक्कद्दु. इवरुगळ हागॆ अनुकूलरागदे होदरॆ, **अय्यो वॆन्रिव‌र्गळ्पक्कलिले** - अय्योवॆन्दु इवरुगळ विषयदल्लि, **कृपॆ पण्णिरुक्कुवुम्** - कृपॆ माडतक्कद्दु, **अडुक्कुम्** - युक्तवादुदु. 
 
 </details>
-
 
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
@@ -2181,7 +2089,6 @@ De lo contrario, **debe lástima** su triste destino.
 > एवं-वर्तनस्य **प्रतिबन्धकम्** अर्थकामयोः **प्रावण्यम्** ।  
 </details>
 
-
 <details><summary>English</summary>
 
 > It is the inclination for wealth and sensual pleasure that stands in the way of such behaviour. 
@@ -2192,7 +2099,6 @@ De lo contrario, **debe lástima** su triste destino.
 > Es la inclinación por la riqueza y el placer sensual  
 > lo que **se interpone** en el camino de tal comportamiento.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -2218,7 +2124,6 @@ De lo contrario, **debe lástima** su triste destino.
 तार्थानुष्ठाने हेतुः - अतस्तत्परित्याज्यमिति भावः विपरीतार्थानुष्ठानफलमाह - अर्थकामङ्गळडियाग इत्यादिना॥।
 </details>
 
-
 <details><summary>विजय-राघवः (क)</summary>
 
 **मेलॆ हेळिद अनुकूलादिगळ विपरीतवाद प्रवर्तनॆगॆ कारण मत्तु फलगळु**
@@ -2227,7 +2132,6 @@ De lo contrario, **debe lástima** su triste destino.
 
 </details>
 
-
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
 इदु कृत-कृत्यनाद प्रपन्ननिगॆ सर्वात्मना कूडदु. आदरू भर-न्यासवन्नु माडिद वृद्धरिगू कूड अर्थ-कामगळल्लि प्रावण्यविरुवदन्नु कण्डिरुवॆवु. इदु प्रारब्ध-कर्मद प्राबल्यवु. पण्डितराद ज्ञानिगळु **"अन्तेषु रेमिरे"** ऎन्दु हेळिरुव हागॆ अर्थ-कामगळल्लि प्रावण्यवन्नु त्यजिसि धर्म-मोक्षगळल्लि आसक्तियुळ्ळवरु. हागॆ अर्थ-काम-पररागिरुवदरिन्द उण्टागुव हानियन्नु श्री-यति-वर्यरु तिळिसुत्तारे :- मॊदलु अनुकूलर विषयदल्लि विरुद्धाचरणॆयिन्द उण्टागबहुदाद दोषवन्नु तिळिसुत्तारॆ.
@@ -2235,7 +2139,6 @@ De lo contrario, **debe lástima** su triste destino.
 [[P1439]]
 
 </details>
-
 
 #### अनुकूलेषु
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2262,7 +2165,6 @@ De lo contrario, **debe lástima** su triste destino.
 > तथा भगवान् **कुपित-मनस्कः** स्यात् ।  
 </details>
 
-
 <details><summary>English</summary>
 
 > If, owing to the desire for wealth and sense pleasures,  
@@ -2280,7 +2182,6 @@ Un hombre **debe tratar** a un Śrī Vaiṣṇava con desprecio o desprecio,
 como un hombre que **trata** al príncipe con falta de respeto en presencia del rey  
 **provocaría** la ira del rey.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -2319,13 +2220,11 @@ como un hombre que **trata** al príncipe con falta de respeto en presencia del 
 अपचारपर्यवसितमनादरणं प्रसक्तं चेदित्यर्थः
 </details>
 
-
 <details><summary>विजय-राघवः (क)</summary>
 
 **अर्थ-कामङ्गळडियाग** - अर्थ-कामगळ मूलकवागि, **श्री-वैष्णवर्गळ्** - श्री-महा-विष्णु-भक्तरन्नु, **अनादरित्तिरुक्कुमागिल्** - तिरस्करिसिदुदादरॆ, **सार्वभौमनायिरुप्पानॊरुराजाविनुडैय** - चक्रवर्ति-पदवियल्लिरुव ऒब्ब राजन, **पुत्र‌र्गळै** - मक्कळन्नु, **राज-सन्निधियिलॆ** - आ राजन ऎदुरिगेने, **परिभवित्ताल्** - तिरस्कारमाडि अवमर्यादॆयन्नु यारादरू माडिदरॆ, **राजावेरुक्कमाप्पोलॆ** - राजनु कोपिसिकॊळ्ळुव हागॆ, **ऎम्बेरुमान्** - तन्न मक्कळाद श्री-वैष्णवरुगळन्नु अवमानपडिसिदुदक्कागि सार्वभौमनाद नम्म स्वामिय, **तिरुवुळ्ळम् शीरुम्** हृदयवु कोप-युक्तवागुवदु.
 
 </details>
-
 
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
@@ -2337,7 +2236,6 @@ como un hombre que **trata** al príncipe con falta de respeto en presencia del 
 [[P1440]]
 
 </details>
-
 
 #### प्रतिकूलेषु
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2372,7 +2270,6 @@ como un hombre que **trata** al príncipe con falta de respeto en presencia del 
 एवं तेष्व् अपि स्वैरं गुण-रसनं न दोषाय। 
 </details>
 
-
 <details><summary>English</summary>
 
 > If, owing to the desire for wealth and sense pleasures,  
@@ -2393,7 +2290,6 @@ como una reina que, mientras su Señor es un emperador,
 **pide** limosnas de la media e indigna  
 **provocaría** asco en la mente del rey.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -2432,13 +2328,11 @@ como una reina que, mientras su Señor es un emperador,
 कारोक्तिः । नन्वर्थकामङ्गळडियाग इति भाष्यकृतस्सामान्योक्तिर्धर्माविरुद्धार्थकामपरेत्याह।
 </details>
 
-
 <details><summary>विजय-राघवः (क)</summary>
 
 प्रतिकूलरन्नु परित्याग माडदॆ आदरिसिदुदादरॆ आगुव फलवन्नु मुन्दॆ हेळुत्तारॆ :- अर्थ-कामगळ मूलकवागि प्रतिकूलरन्नु **आदरिक्कुमागिल्** - सत्करिसिदरॆ, उपादेयरॆन्दु भाविसिदरॆ ऎम्ब भाववु **राजा सार्वभौमनायिरुक्क** - राजनु चक्रवर्तियागिरुवाग **राज-महिषी** - राजन पट्ट-महिषि ऎनिसुव पत्नियु, क्**षुद्र-जन्तुक्कळ् पक्कलिले** - अल्पराद जनगळ मध्यॆ, **मडिप्पिच्चैप्पुक्काल्** - शीरॆय शॆरुगन्नु तोरिसि बिक्षॆयन्नु याचिसिदरॆ, **राजावुक्कु अवद्यमाय्** - राजनिगॆ अदु इष्टवागदॆ, **अत्तालॆ** - अदरिन्द, आ कारणदिन्द, **अवळै** - तन्न पत्नियन्नु, **अवन्** - आ राजनु, **वॆरुक्कमाप्पोलॆ** - कोपिसुव हागॆ, **ऎम्बेरुमान् तिरुवुळ्ळम्** - नम्म स्वामिय हृदयवु, **वॆरुत्तिरुक्कुम्** - कोपगॊण्डिरुवदु. 
 
 </details>
-
 
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
@@ -2479,7 +2373,6 @@ como una reina que, mientras su Señor es un emperador,
 एवं तेष्व् अपि कालि-दास-निभेषु स्वैरं गुण-रसनं न दोषाय। 
 </details>
 
-
 <details><summary>English</summary>
 
 > If a man should treat with respect  
@@ -2497,7 +2390,6 @@ como una reina que, mientras su Señor es un emperador,
 > Como su conocimiento **no tiene** un propósito útil
 > como el de alguien que **no puede distinguir** entre una gema y un trozo de piedra.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -2533,13 +2425,11 @@ como una reina que, mientras su Señor es un emperador,
 अनादृत्य तिष्ठेत्तत्पर्यन्तं श्रीभाष्यकारोपदेशवाक्यानि ।
 </details>
 
-
 <details><summary>विजय-राघवः (क)</summary>
 
 अर्थ-कामगळिगागि अनुभयरन्नु आदरिसिदरॆ रत्नक्कू पाषाणक्कू **वाशियरियादाप्पोलॆ** - व्यत्यास तिळियद हागॆ, ऎन्दरॆ वैलक्षण्यवन्नु तिळियदवर ज्ञानद हागॆ ऎम्ब भाववु. **इवनक्कु पिरन्द ज्ञानम** - इवनिगॆ उण्टाद ज्ञानवु **कार्यकरमायिऱ्ऱिल्लैयागदे** - उपयोगकरवागि आगलिल्लवे ऎन्दरॆ आतन प्रवृत्तिगॆ उपयुक्तवागलिल्लवे, **ऎन्रु** - ऎम्बदागि, **अवनळविलॆ** - अवन विषयदल्लि, **ऎम्बेरुमान्** - सर्वेश्वरनु, **अनादरित्तिरुक्कुम्** - अनादरदिन्दिरुवनु. 
 
 </details>
-
 
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
@@ -2583,7 +2473,6 @@ como una reina que, mientras su Señor es un emperador,
 कृतं प्रबन्धम् अभ्यस्य शिष्येभ्यो वदता निशम्
 
 श्री-भाष्यवन्नु आदरदिन्द गुरु-मुखेन उपदेशहॊन्दि प्रचुर पडिसिदरॆ भगवन्तनिगॆ तुम्बा प्रियवाद कैङ्कर्यवागुवदु. हागॆ अदरल्लि निमगॆ आसक्तियिल्लदुदादरॆ श्री-नम्माळ्वार्रवरे मॊदलाद हत्तु आळ्वारुगळ दिव्य-प्रबन्धवन्नु अभ्यासमाडि शिष्यरिगॆ नित्यवू उपदेशिसिरि अदक्कू निमगॆ शक्तियिल्लदुदादरॆ, **"दिव्य-देशेषु कैङ्कर्यं विष्णवे कुरुतानिशं"** दिव्य-देशगळिगॆ होगि विष्ण्वालयदल्लि आतनिगॆ कैङ्कर्यवन्नु माडिरि. इदक्कू निमगॆ इष्टविल्लदिद्दरॆ 
-
 
 [[P1443]]
 
@@ -2683,7 +2572,6 @@ In connection with this code of conduct prescribed by Śrī Rāmānuja for the p
 En relación con este Código de Conducta **prescrito** por Śrī Rāmānuja para Prapanna,
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 इप्पडि श्रीभाष्यकारररुळिच्चॆय्द उत्तरकृत्यत्तिल् 
@@ -2713,7 +2601,6 @@ En relación con este Código de Conducta **prescrito** por Śrī Rāmānuja par
 (सा।प्र) इप्पडि भाष्यकार इत्यादिना ।
 </details>
 
-
 <details><summary>विजय-राघवः (क)</summary>
 
 **इप्पडि** - ई मेलॆ हेळिद प्रकार, **"ऒरुवन् प्रपन्ननानाल्** ऎन्दु प्रारम्भिसि **अनादरित्तिरुक्कुम्** ऎम्बुववरिगू हेळिद प्रकार, श्री-भाष्यकाररु **अरुळिच्चॆय्द** - कृपया उपदेशिसिद, उत्तर-कृत्यदल्लि, 
@@ -2738,7 +2625,6 @@ En relación con este Código de Conducta **prescrito** por Śrī Rāmānuja par
 (शाण्डिल्य-स्मृतिः ३-१८), 
 </details>
 
-
 <details><summary>English</summary>
 
 > "One should not, in any circumstances and even in critical times,  
@@ -2752,7 +2638,6 @@ En relación con este Código de Conducta **prescrito** por Śrī Rāmānuja par
 > **Acepta** cualquier regalo, ni siquiera un cowrie,  
 > De una mujer inútil, un eunuco, un paria (Patita) o un enemigo ".
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -2778,7 +2663,6 @@ En relación con este Código de Conducta **prescrito** por Śrī Rāmānuja par
 कुलटा, अभिसारिका ।
 </details>
 
-
 <details><summary>विजय-राघवः (क)</summary>
 
 [^vr_1_1446]**"कुलटा** - जार-स्त्री, **षण्ड** - नपुंसक, **पतित** - नित्य-कर्मगळन्नु परित्याग माडिदवनु, **वैरिभ्यः** - ब्रह्म-द्वेषिगळु, इवरुगळिन्द, **उद्यताम् अपि** - कै ऎत्ति अवरुगळिन्द कॊडल्पट्टरू, **काकिणीम् अपि** - क्षुद्र-नाण्यवन्नागलि अथवा क्षुद्र-धान्यवन्नागलि, **आपद्य् अपि** - आपत्कालदल्लू कूड, **कदाचन** - ऎन्दिगू, **न गृह्णीयात्** - परिग्रहिसकूडदु".
@@ -2786,7 +2670,6 @@ En relación con este Código de Conducta **prescrito** por Śrī Rāmānuja par
 [^vr_1_1446]: शाण्डि, स्मृति. ३-१७
 
 </details>
-
 
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
@@ -2811,7 +2694,6 @@ En relación con este Código de Conducta **prescrito** por Śrī Rāmānuja par
 तेऽतीव-**दयिता** मम’’  
 (विष्णुधर्मः ७६-२२।)  
 </details>
-
 
 <details><summary>English</summary>
 
@@ -2844,7 +2726,6 @@ y que **son** tontos en la cuestión de **censurar** a otros ".
 
 वैरिणः विष्णुद्वेषिणः ।
 </details>
-
 
 <details><summary>विजय-राघवः (क)</summary>
 
@@ -2879,7 +2760,6 @@ y que **son** tontos en la cuestión de **censurar** a otros ".
 **स्वास्थिता स्थितिर् न विनाश्येति** तात्पर्यम् । +++(5)+++
 </details>
 
-
 <details><summary>English</summary>
 
 We have to remember that the pursuit of wealth and sense pleasures which are against dharma  
@@ -2901,7 +2781,6 @@ La Prapanna **no debe desviarse** de su estado apropiado
 con respecto a estas tres clases de personas,
 Los adecuados, los inadecuados y los que no son de estos dos.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -2982,7 +2861,6 @@ Los adecuados, los inadecuados y los que no son de estos dos.
 
 </details>
 
-
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
 श्री-भाष्यकाररुपदेशद मुख्य-तात्पर्यवेनॆन्दरॆ :- धर्म-विरुद्धवाद अर्थ-कामगळू, अर्थ-कामगळल्लि प्रावण्यवू प्रपन्ननिगॆ सुतरां कूडदु; मत्तु अर्थ-कामगळु धर्म-विरुद्धवादवल्लवॆम्ब नॆपवन्नु माडिक्कॊण्डु, श्री-यति-वर्यरु अनुकूल-प्रतिकूल अनुभयर विषयदल्लि उपदेशिसिद हागॆ नडॆयदॆ, विपरीतवागि नडिय कूडदु. शास्त्रीय-नियमनानुसारवे आचरणॆ इरतक्कद्दॆम्बभिप्रायवु. इदक्कॆ ऒन्दु निदर्शनवन्नु हेळ बहुदु. भगवद्-भागवत-कैङ्कर्यक्कागि धनार्जनॆयु धर्म-विरुद्धवादुदल्लवु, अदन्नु अदक्कागि स्वर्ण-स्तेयियिन्दलागलि वेश्या-स्त्री-सङ्गदिन्दलागलि धनवन्नु सम्पादिसि ऎन्दिगू माडतक्कद्दल्लवु.
@@ -3003,7 +2881,6 @@ Los adecuados, los inadecuados y los que no son de estos dos.
 
 तत्र अनुकूलाः नानादरणीया इत्येतत् श्रीशाण्डिल्यस्मृतौ 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -3078,7 +2955,6 @@ Que aquellos que son adecuados **no deben ser tratados** sin tener en cuenta **s
 इति प्रत्यपादि । 
 </details>
 
-
 <details><summary>विषयः</summary>
 
 भागवत-कैङ्कर्यम्, भागवतापचारः
@@ -3137,7 +3013,6 @@ Que aquellos que son adecuados **no deben ser tratados** sin tener en cuenta **s
 अनर्चितेत्यर्थः ।
 </details>
 
-
 <details><summary>विजय-राघवः (क)</summary>
 
 [^vr_1_1448]**"गेही** - मनॆय यजमाननु, **अनादृत-सुतं** - तन्न मगनन्नु अनादरणॆ माडुव, **पुरुषं** - पुरषनन्नु कुरितु, **यथा** - हेगॆ, मुन्दॆ **तथा** - ऎन्दिरुवदरिन्द **यथा** ऎन्दु इट्टुकॊळ्ळतक्कद्दु, **नाभिनन्दति** - सन्तोषपडुवदिल्लवो, **तथा** - हागॆये, **भगवान्** - षाड्गुण्य-परिपूर्णनाद सर्वेश्वरनु, **अनर्चित-सद्-भक्तं** - महा-भागवतनाद भक्तनन्नु, पूजिसदवनन्नु कुरितु, **नाभिनन्दति** - सन्तोषिसुवदिल्लवु" **ऎन्रु शोल्लपट्टदु** - ऎन्दु हेळल्पट्टिरुत्तदॆ. 
@@ -3164,7 +3039,6 @@ Que aquellos que son adecuados **no deben ser tratados** sin tener en cuenta **s
 
 प्रतिकूल-संसर्गो न कार्य इत्य्-एतन् महाभारते, 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -3218,7 +3092,6 @@ Que los que **no son adecuados** no deben estar asociados, **se declara** en el 
 संसर्गिणामपि, धर्माविरुद्धाद्यर्थसंसर्गिणामपि, धर्माविरुद्धादपचाराश्च अनन्य॥।
 </details>
 
-
 <details><summary>विजय-राघवः (क)</summary>
 
 २. प्रतिकूलर **संसर्गमागादॆन्नु मिडम्** - सहवासवु कूडदॆन्नुव सन्दर्भदल्लि,
@@ -3253,12 +3126,10 @@ Que los que **no son adecuados** no deben estar asociados, **se declara** en el 
 इति प्रत्यवादि । 
 </details>
 
-
 <details><summary>विश्वास-टिप्पनी</summary>
 
 अत्र सादर-संसर्ग एवोक्तः, न सावधानः शुष्क-व्यवहारः। 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -3276,7 +3147,6 @@ para ellos y para aquellos que se asocian con ellos con respeto,
 No habrá ningún beneficio de bañarse en las aguas sagradas ".
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 ‘‘ये द्विषन्ति महात्मानं न स्मरन्ति च केशवम् ।  
@@ -3289,7 +3159,6 @@ No habrá ningún beneficio de bañarse en las aguas sagradas ".
 भागवतरैप् पूजियादवऩै भगवाऩुगक्क माट्टाऩॆऩ्ऱबडि। प्रतिकूलसंसर्गमे कूडादॆऩ्बदिल् प्रमाणम् ये द्विषन्तीत्यादि । ‘‘स महात्मा सुदुर्लभः’’ ऎऩ्ऱु भगवाऩालेये कॊण्डाडप्पट्ट महात्मावाऩ भागवतऩै ऎवऩ् द्वेषिक्किऱऩो,ऎवऩ् केशवऩैयुम् स्मरिप्पदिल्लैयो। तेषां – अवर्गळुडैय, संसर्गिणामपि – संसर्गमुडैयवर्गळुक्कुम्, पुण्यतीर्थेषु – गङ्गादिपुण्यतीर्थङ्गळिल्, गतिः – गम्यते इति गतिः; स्नानत्ताले प्राप्यमाऩ पापनिवृत्ति मुदलाऩ फलम्। नास्ति - इल्लै अवर्गळुडैय संसर्गिकळुक्के पुण्यतीर्थस्नानङ्गळाल् पापनिवृत्ति यिल्लैयॆऩ्ऱाल् अवर्गळुक्कु गतियिल्लैयॆऩ्बदु कैमुतिकन्यायसिद्धम्। 
 </details>
 
-
 <details><summary>विजय-राघवः (क)</summary>
 
 [^vr_1_1449]**"ये** - यारु, **महात्मानं** - महात्मनागिरुव, **केशवं** - महा-विष्णुवन्नु, **द्विषन्ति** - द्वेषिसुत्तारो, अथवा **न स्मरन्ति च** स्मरसुवदिल्लवो, **तेषां** - अवरुगळिगू मत्तु **संसर्गिणाम् अपि** - अन्थावरॊन्दिगॆ सम्बन्धवुळ्ळवरिगू सह **पुण्य-तीर्थेषु** - गङ्गा-यमुनॆ मॊदलाद पुण्य-तीर्थगळल्लू, **गतिः** - उण्टागुव पुण्य-रूप-फलवु, **न** - इल्लवु; 
@@ -3297,7 +3166,6 @@ No habrá ningún beneficio de bañarse en las aguas sagradas ".
 [^vr_1_1449]: भार शान्ति ३३६-३६
 
 </details>
-
 
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
@@ -3320,7 +3188,6 @@ No habrá ningún beneficio de bañarse en las aguas sagradas ".
 
 ब्रह्म-द्विषः
 </details>
-
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -3379,7 +3246,6 @@ Entonces también se dice:
 “मूढैः पापरतैः” इत्यनेन भगवत्समा...
 </details>
 
-
 <details><summary>विजय-राघवः (क)</summary>
 
 **मूढैः** - आत्म-ज्ञान-रहितरागियू, **पापरतैः** - पाप माडुवदरल्लि आसक्तियुळ्ळवरागियू, **क्रूरैः** – क्रूररागियू इरुव, **भगवच्-छास्त्र-दूषकैः** - भगवन्तन आज्ञा-रूपगळाद श्रुति-पाञ्चरात्र-शास्त्रमॊदलादवुगळन्नु दूषिसुवरॊन्दिगॆ अथवा भगवन्तनन्नू मत्तु आतन शास्तगळन्नू दूषिसुवरॊन्दिगॆ, **सम्बन्धं** - सहवासवन्नु, **नाचरेत्** - माडतक्कद्दल्लवु. **एतैः** - अवरुगळॊन्दिगॆ, **सङ्गमे तु** - संसर्गदल्लियादरो, **भक्तिः** - मॊदलु भक्तियु इद्दुदादरॆ अदू, **नश्यति** - नाशहॊन्दुत्तदॆ." 
@@ -3428,7 +3294,6 @@ Entonces también se dice:
 (सा।प्र) श्रयणात्पश्चात्प्रतिकूल संसर्गस्य बाधकत्वमुक्तम् ।
 </details>
 
-
 <details><summary>विजय-राघवः (क)</summary>
 
 **ऎन्रु** - ऎम्बदागि, **प्रतिकूल-संसर्गम्** - प्रतिकूलरॊन्दिगॆ सेरिरुवदु, **भगवत्प्रेमत्तै** - नमगॆ भगवन्तनल्लिरुव भक्तियन्नु **अळिक्कमॆन्रु** - होगलाडिसुवदॆन्दु **शॊल्लप्पट्टदु** - हेळल्पट्टितु.
@@ -3446,7 +3311,6 @@ Entonces también se dice:
 
 उदासीनास् तृणवत् कार्या इत्य्-एतत् -
 </details>
-
 
 <details><summary>English</summary>
 
@@ -3468,7 +3332,6 @@ Que aquellos que **no son** ni el uno ni el otro
 
 अनुभयरै अनादरित्तु वर्तिक्कवेण्डुमॆऩ्बदिल् प्रमाणङ्गाट्टुगिऱार् उदासीनरै इत्यादिना । 
 </details>
-
 
 <details><summary>विजय-राघवः (क)</summary>
 
@@ -3507,7 +3370,6 @@ Que aquellos que **no son** ni el uno ni el otro
 > **Estás** en **busca** de riqueza y placeres sensoriales;  
 > **Estamos** en busca de Nārāyaṇa. 
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -3559,7 +3421,6 @@ Que aquellos que **no son** ni el uno ni el otro
 (सा।सं) भोग्यत्वनिष्ठाविरोधि भोक्तृत्ववन्त इति तेऽपि अर्थकामपरा यूयमित्यनेन गृह्यन्ते ।
 </details>
 
-
 <details><summary>विजय-राघवः (क)</summary>
 
 **"हे लोकाः** - ओ जनरुगळिरा, **अद्य प्रभृति** - इन्दिनिन्द मुन्दक्कॆ, **यूयं यूयं** - निम्मष्टक्कॆ नीवे, **वयं वयं** - नम्मष्टक्कॆ नावे. **अर्थ-काम-परा यूयं** - नीवुगळु द्रव्यवेनु, काम-सुखगळेनु इवुगळल्लि मनस्सुळ्ळवरु, **नारायण-परा वयं** - नावुगळादरो श्रीमन्-नारायणनल्लि मनस्सुळ्ळवरु. 
@@ -3582,7 +3443,6 @@ Que aquellos que **no son** ni el uno ni el otro
 यूयम् इन्द्रिय-किङ्कराः॥+++(5)+++
 </details>
 
-
 <details><summary>English</summary>
 
 > (So) there cannot be any companionship between you and us.  
@@ -3596,7 +3456,6 @@ Que aquellos que **no son** ni el uno ni el otro
 > **Somos** los siervos del Señor;
 > Ustedes **son los esclavos** de los sentidos. +++(5)+++
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -3621,7 +3480,6 @@ Que aquellos que **no son** ni el uno ni el otro
 अस्यैवमाख्याकिकातद्विवृतिश्च "आमोक्षादनु-
 सरति शास्त्रीयसरणिम्” इति सङ्ग्रहीते - उक्ताख्ययिकातद्विवृत्योः का सङ्गतिरित्याह
 </details>
-
 
 <details><summary>विजय-राघवः (क)</summary>
 
@@ -3713,7 +3571,6 @@ is well known from ślokas like the above ~~following~~.
 इति सूचितं भवति । 
 </details>
 
-
 <details><summary>English</summary>
 
 The words that the prapanna should walk warily (lest he should fall into pitfalls)  
@@ -3735,7 +3592,6 @@ y eso, por esa razón,
 Estos cinco también **deben hacerse** de acuerdo con las medidas cautelares **prescritas** en los Śāstras,  
 Para que **puedan convertirse** en servicios reales y adecuados.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -3783,7 +3639,6 @@ Para que **puedan convertirse** en servicios reales y adecuados.
 (सा।सं) इप्पडि इति ।
 </details>
 
-
 <details><summary>विजय-राघवः (क)</summary>
 
 **इप्पडि** - ई रीतियल्लि ऎन्दरॆ, श्री-भाष्यकाररवरु हीगॆ उपदेशिसिद प्रकार, **मुन्नडि पार्त् नडक्कवेण्डुम्** - मुन्दिन हॆज्जॆयन्नु नोडि जागरूकदिन्द नडॆयबेकु, **ऎन्ररुळिच्चॆय्द अर्थम्** - ऎन्दनुग्रहिसि उपदेशिसिदुदरभिप्रायवु, **शास्त्रैकवेद्यमाकैयाले** - शास्त्रदिन्द मात्रवे तिळियबेकादुदॆम्बर्थवादुदरिन्द, 
@@ -3793,7 +3648,6 @@ Para que **puedan convertirse** en servicios reales y adecuados.
 इदन्नु माडतक्कद्दु, इदन्नु माडकूडदॆम्ब व्यवस्थॆयल्लि शास्त्रवे प्रमाणवु ऎन्दु हेळिरुव हागॆ, शास्त्र-मूलकवे तिळियलु योग्यवादुदरिन्द ऎम्बभिप्रायवु, श्री-भाष्यकाररु **"मुन्नडिपार्तु नडक्कवुम्"** ऎन्दु हेळिदुदरभिप्रायवु शास्त्रीय-नियमनानुसरण माडबेकॆम्बभिप्रायवॆन्दु अप्पणॆकॊडिसिरुत्तारॆ, **शास्त्रीयङ्गळुक्कु** - शास्त्रदल्लि विधिसिरुव नित्य-नैमित्तिकादि-कैङ्कर्यगळन्नु, **उपलक्षणमाग** - गुर्तिसि हेळुवन्थद्दागिरुव, **सारोद्धारम्पण्णि** - सारवादुदन्नु ऎत्ति उदाहरिसि हेळि, **इवररुळिच्चॆय्द** - ई यतिवर्यरु कृपया उपदेशिसिद, **कैङ्कर्यङ्गळुम्** - श्री-भाष्यादि ऐदु विध कैङ्क‌र्यगळन्नू, **तान् वेण्डिनपडि शॆय्यपॊण्णामैयालॆ** - तन्निष्टानुसार माडुवदु युक्तवल्लवादुदरिन्द, **शास्त्रोक्तमान नियमत्तोडॆ** - गुरु-शिष्य-क्रमादिगळे मॊदलाद शास्त्रदल्लि हेळिरुव क्रम-प्रकार, **शॆय्दाल्** - माडिदरॆ, **कैङ्कर्यमामेन्रु सूचितम्** - सर्वेश्वरनु प्रीतनागुव कैङ्कर्यवागुत्तदॆ ऎन्दु सूचिसल्पट्टितु. 
 
 </details>
-
 
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
@@ -3837,7 +3691,6 @@ Se **puede preguntar**:
 
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 >> +++(कृतकृत्यत्वात्)+++ वेण्डिऱ्ऱुच् चॆय्दु  
@@ -3857,7 +3710,6 @@ Se **puede preguntar**:
 
 इत्य् अनुगृहीततया,  
 </details>
-
 
 <details><summary>English</summary>
 
@@ -3891,7 +3743,6 @@ Se **puede preguntar**:
 मुक्तिदशैयिल् ऐच्छिक कैङ्कर्यं स्वरूपमाय् इरुक्क अदु स्वरूपमऩ्ऱॆऩ्ऱु सॊल्लुगिऱदुदाऩ् कूडुमो?  
 ऎऩ्ऩवरुळिच् सॆय्गिऱार्.
 </details>
-
 
 <details><summary>विजय-राघवः (क)</summary>
 
@@ -3932,7 +3783,6 @@ Como dice Aḷavandār,
 ‘‘अशास्त्रमासुरं कृत्स्नं’’(गीतार्थ-सङ्ग्रहः २१।) ऎऩ्ऱु आळवन्दाररुळिच्चॆय्दबडिये  
 </details>
 
-
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
 अशास्त्रमित्यादि । अशास्त्रं कृत्स्नं – शास्त्रीयमल्लाद सर्वकर्ममुम् आसुरम् ऎऩ्ऱन्वयम्। इदु गीतार्थसङ्ग्रहत्तिलुळ्ळदु। 
@@ -3957,7 +3807,6 @@ Como dice Aḷavandār,
 ननु यामुनाचार्यैरपि नित्यनैमित्तिकानां भक्तियोग॥।
 </details>
 
-
 <details><summary>विजय-राघवः (क)</summary>
 
 **"अशास्त्रं** - शास्त्र-विहितवागदे इरुव यज्ञ-तपोदानादि, **कृत्स्नं** – सकल-कर्मवू, **आसुरं** - भगवदाज्ञॆयन्नतिक्रमिसुवदरिन्द आसुरवॆन्दॆनॆसि दोष-युक्तवादुदरिन्द ग्राह्यवल्लवॆम्ब भाववु" **ऎन्रु** - ऎन्दु, आळवन्दार्रु, श्री-यामुनेयरु, **अरुळिच्चॆय्द पडिये** - अप्पणॆ कॊडिसिरुव हागॆये
@@ -3978,7 +3827,6 @@ Como dice Aḷavandār,
 शास्त्र-विरुद्धानां  
 देव-प्रकृतेर् अस्य स्व-रूपाननुरूपतया च  
 </details>
-
 
 <details><summary>English</summary>
 
@@ -4027,7 +3875,6 @@ Esas secciones que **se oponen** a los Śāstras
 मपि तात्पर्यमित्याशङ्कयाह - निजकर्मादीति - ननु शास्त्र प्रेरित: कुर्यात् ।
 </details>
 
-
 <details><summary>विजय-राघवः (क)</summary>
 
 **शास्त्र-विरुद्धङ्गळ्** - शास्त्र-विधिगॆ विरोधवाद कैङ्कर्यगळु, **दैव-प्रकृतियान** - भगवदाज्ञानुसार नडॆयुव स्व-भाववुळ्ळ, **इवन् स्व-रूपत्तुक्कु** - ई कृत-कृत्यनाद प्रपन्नन स्व-रूपक्कॆ, **पॊरुन्दामैयालुम्** - योग्यवल्लदुदरिन्दलू 
@@ -4048,7 +3895,6 @@ Esas secciones que **se oponen** a los Śāstras
 शास्त्रम्, वेदः, स्मृतिः, वैष्णवः, आचारः
 </details>
 
-
 <details><summary>नीलमेघः (सं)</summary>
 
 > श्रुतिस् स्मृतिर् **ममैवाज्ञा**  
@@ -4057,7 +3903,6 @@ Esas secciones que **se oponen** a los Śāstras
 मद्-भक्तोऽपि न वैष्णवः॥  
 (विष्णुधर्मः ६-३१।) 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -4095,13 +3940,11 @@ Esas secciones que **se oponen** a los Śāstras
 मम द्रोहीच सन् ।
 </details>
 
-
 <details><summary>विजय-राघवः (क)</summary>
 
 **"श्रुतिः** - वेदवु, **स्मृति** - स्मृतियू सह, **मम आज्ञैव** - नन्न आज्ञा-रूपवादुदॆ, आदुदरिन्द, **यः** - यावनु, **तां** - आ आज्ञॆयन्नु **उल्लङ्घ्य** - मीरि, **वर्तते** - प्रवर्तिसुत्तानो, **सः** - आतनु, **आज्ञा-च्छेदी** - आज्ञॆयन्नु निराकरिसिदवनु, आदुदरिन्द **मम द्रोही** - ननगॆ द्रोह माडिदवनु, आतनु, **मद्-भक्तो ऽपि** - नन्नन्नु स्मरिसुव भक्तनादरू, **न वैष्णवः** - आतनु विष्णु-सम्बन्धवुळ्ळवनल्लवादुदरिन्द आतनिगॆ याव विध श्रेयस्सू इल्लवॆम्ब भाववु"
 
 </details>
-
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -4113,7 +3956,6 @@ Esas secciones que **se oponen** a los Śāstras
 इति दास्य-ग्राहिणा (स्वामिना) अनुगृहीतत्वाच् च  
 </details>
 
-
 <details><summary>English</summary>
 
 ~~Further~~ Thus it has been said by the Lord, who is entitled to our service. 
@@ -4123,7 +3965,6 @@ Esas secciones que **se oponen** a los Śāstras
 
 ~~ Además ~~ Esto ha sido dicho por el Señor, que tiene derecho a nuestro servicio.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -4135,13 +3976,11 @@ Esas secciones que **se oponen** a los Śāstras
 अडिमैगॊळ्ळुगिऱवऩ् - शेषियाऩ भगवाऩ्, अरुळिच्चॆय्दबडियालुम् शास्त्रातिक्रमम् पण्णुगिऱवऩ् मद्भक्तऩायिरुन्दालुम् मम द्रोही ऎऩ्ऱुम्, वैष्णवऩऩ्ऱॆऩ्ऱुम् अरुळिच् चॆय्दबडियालुमॆऩ्ऱबडि। 
 </details>
 
-
 <details><summary>विजय-राघवः (क)</summary>
 
 **ऎन्रु** - ऎन्दु, **अडिमैकॊळ्ळुगिरवन्** - कैङ्कर्यवन्नु स्वीकरिसुव सर्वेश्वरनु, **अरुळिच्चॆय्दपडियालुम्** - अप्पणॆ कॊडिसिरुवदरिन्दलू, 
 
 </details>
-
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -4181,7 +4020,6 @@ Mientras **viva** en el cuerpo.
 इवऩ् शरीरत्तोडिरुन्द कालम् - मुक्तदशैयिल् भगवदभिप्रायत्तै नेरागत् तॆरिन्दु स्वच्छन्दकैङ्कर्यम् सॆय्यप्पोगिऱवऩाऩालुम् इवऩ् शरीरत्तोडिङ्गिरुन्द कालम्। शास्त्रवश्यऩायडिमैसॆय्यवेण्डुमॆऩ्ऱुदिरुवुळ्ळम् - शरण्याभिप्रायत्तैत् तॆरिविक्किऱ शास्त्रत्तिऱ्कु वश्यऩागवे अदु सॊऩ्ऩबडि सॆय्यवेण्डुमॆऩ्ऱु तिरुवुळ्ळम्।   
 </details>
 
-
 <details><summary>विजय-राघवः (क)</summary>
 
 **इवन् शरीरत्तोडिरुन्दकालम्** - ई प्रपन्ननु शरीरदॊन्दिगिरुव तनकवू, ऎन्दरॆ देहावसानदवरिविगू ऎम्ब भाववु, **शास्त्र-वश्यनाय्** - शास्त्रक्कॆ अधीननागि, **अडिमैशॆय्यवेणुमॆन्रु** - कैङ्कर्यवन्नु माडबेकॆन्दु, **तिरुवुळ्ळम्** - अभिप्रायवु. 
@@ -4189,7 +4027,6 @@ Mientras **viva** en el cuerpo.
 [[P1454]]
 
 </details>
-
 
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
@@ -4229,7 +4066,6 @@ Mientras **viva** en el cuerpo.
 (गीतार्थ-सङ्ग्रहः ३१)  
 </details>
 
-
 <details><summary>विषयः</summary>
 
 भक्तिः, शास्त्रम्
@@ -4252,7 +4088,6 @@ Uno **debe renunciar** a la noción de que estos **son** upāyas o medios (para 
 Uno **debe colocar** el upāya, sin miedo, en Dios;  
 (es decir) uno **debe darse** cuenta de que Bhagavān es solo el upāya) ".
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -4311,13 +4146,11 @@ Uno **debe colocar** el upāya, sin miedo, en Dios;
 तर्ह्यपायतां प्रीत्यैवेत्यनयोरन्यतरनैरर्थक्यमिति यो मनुते ॥।
 </details>
 
-
 <details><summary>विजय-राघवः (क)</summary>
 
 **निज-कर्मादि-भक्त्य्-अन्तं** - तन्न स्वकीय-वर्णाश्रमोचित-नित्य-नैमित्तिक मॊदलाद कर्मगळ मॊदलुगॊण्डु भक्ति-योगद कॊनॆयवरिविगू, इल्लि **आदि**-पददिन्द यज्ञ-यागादिगळु हेळल्पट्टवु. **प्रीत्यैव** - प्रीतियिन्दलेनॆ. **कारितः** - भगवन्तनिन्दले माडिसल्पट्ट वनागि, **कुर्यात्** - माडतक्कद्दु. **उपायतां** - ऒन्दु फलक्कॆ इदु साधनवु ऎम्ब बुद्धियन्नु, **परित्यज्य** - सम्पूर्णवागि त्यजिसि, **तान् तु** - आ साधनवॆम्ब भाववन्नादरॆ, **देवे** – लीला-परनाद सर्वेश्वरनल्लि, **अभीः** - निर्भयनागि, **न्यसेत्** - इडतक्कद्दु; 
 
 </details>
-
 
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
@@ -4342,7 +4175,6 @@ Uno **debe colocar** el upāya, sin miedo, en Dios;
 “उपायतां परित्यज्य" इति विवरणात् व्यक्तम् । 
 </details>
 
-
 <details><summary>English</summary>
 
 In his Gītārtha Sangraha Aḷavandār says (thus).  
@@ -4365,7 +4197,6 @@ y esta idea **se elabora** en
 > "**Habiendo renunciado** a la noción de que estos son upāyas o medios".
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 ऎऩ्ऱु श्रीगीतार्थसंग्रहत्तिल् ‘‘प्रीत्यैव’’ ऎऩ्गिऱववधारणत्ताले साधनत्वबुद्धियै व्यवच्छेदित्तारॆऩ्ऩुमिडम् ‘‘उपायतां परित्यज्य’’ ऎऩ्ऱु विवरिक्कैयाले व्यक्तम्। 
@@ -4383,7 +4214,6 @@ y esta idea **se elabora** en
 ऎऩ्ऱु करुददु॥।
 </details>
 
-
 <details><summary>विजय-राघवः (क)</summary>
 
 **ऎन्रु** - ऎम्बदागि, गीतार्थ-सङ्ग्रहदल्लि **प्रीत्यैव** ऎम्बल्लिरुव **अवधारणत्तालॆ** एव ऎम्ब अव्ययदिन्द, **साधनत्व-बुद्धियै** - ई नित्य-नैमित्तिकादिगळु फलक्कॆ उपायवॆम्ब बुद्धियन्नु **व्यवच्छेदित्तार्** - निषेधिसिदरु, **ऎन्रुमिडम्** ऎन्नुव सन्दर्भवु, **"उपायतां परित्यज्य"** उपायवॆम्बुव बुद्धियन्नु सम्पूर्णवागि त्यजिसि बिट्टु, **ऎन्रु** - ऎम्बदागि **विवरिक्कैयाले** - विस्तरिसिरुवदरिन्द, **सुव्यक्तम्** - निस्सन्देहवागि तोरिबरुत्तदॆ. 
@@ -4391,7 +4221,6 @@ y esta idea **se elabora** en
 [[P1456]]
 
 </details>
-
 
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
@@ -4416,7 +4245,6 @@ y esta idea **se elabora** en
 </details>
  
 
-
 <details><summary>English</summary>
 
 It is true that the love (of the Lord) is indicated  
@@ -4429,7 +4257,6 @@ Es **cierto** que el **amor** (del Señor) **está indicado**
 como **tener** un poder maravilloso de **inspirar** uno  
 a el **servicio prescrito** en el Śāstra.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -4468,13 +4295,11 @@ a el **servicio prescrito** en el Śāstra.
 यनियममिति
 </details>
 
-
 <details><summary>विजय-राघवः (क)</summary>
 
 **शास्त्रीय-कैङ्कर्यत्तिल्** शास्त्र-विहितवाद कैङ्कर्यगळॆन्दु हेळुव स्थळदल्लि **प्रीतियिनुडैय प्रेरकात्वातिशयम्** - इतररु हेळुव हागॆ, प्रीतिगॆ अनुगुणवागि सर्वेश्वरन प्रेरकत्वद आतिशयवु **विविक्षितमानालुम्** - हेळल्पट्टितॆन्दु अभिप्रायपट्टरू, 
 
 </details>
-
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -4495,7 +4320,6 @@ a el **servicio prescrito** en el Śāstra.
 
 </details>
 
-
 <details><summary>English</summary>
 
 But in the words "from the karmas pertaining to one's varṇa and āśrama",  
@@ -4508,7 +4332,6 @@ Pero en las palabras "de los karmas relacionados con el varṇa y āśrama",
 Se muestra que la naturaleza de estos karmas  
 **debe determinarse** solo de los Śāstras.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -4526,7 +4349,6 @@ Se muestra que la naturaleza de estos karmas
 चॆय्गिऱार्।
 </details>
 
-
 <details><summary>विजय-राघवः (क)</summary>
 
 **"निज-कर्मादि-भक्त्य्-अन्तम्"** **ऎङ्गिर** - ऎन्दु हेळिरुव, **इवत्तिन् स्व-रूपत्तुकु**- ई निज-कर्म-शब्द मत्तु भक्ति-योग, इवुगळ स्व-रूपक्कॆ शास्त्रवे प्रमाणवु, **ऎन्रु मिडम्** - ऎन्नुव सन्दर्भवु, **"निज-कर्म"-शब्दत्तालॆ** - **निज-कर्म**दिन्दले **दर्शितवायिऱ्ऱु** - तोरिसल्पट्टितु.
@@ -4534,7 +4356,6 @@ Se muestra que la naturaleza de estos karmas
 [[P1457]]
 
 </details>
-
 
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
@@ -4637,7 +4458,6 @@ Se muestra que la naturaleza de estos karmas
 > मर्यादा-**स्थापनाय** च ॥ 
 </details>
 
-
 <details><summary>English</summary>
 
 > "In order that there may be no violation of dharma,  
@@ -4655,12 +4475,10 @@ Se muestra que la naturaleza de estos karmas
 > Para la **preservación** de la ley moral definida en los Śāstras,
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 अविप्लवाय धर्माणां पालनाय कुलस्य च । संग्रहाय च लोकस्य मर्यादास्थापनाय च ॥ 
 </details>
-
 
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
@@ -4697,7 +4515,6 @@ Se muestra que la naturaleza de estos karmas
 अविप्लवायेति ।
 </details>
 
-
 <details><summary>विजय-राघवः (क)</summary>
 
 **स्व-तन्त्र--प्रपन्नन शास्त्रियानुसरणॆगॆ प्रमाणवु.**
@@ -4705,7 +4522,6 @@ Se muestra que la naturaleza de estos karmas
 **धर्माणां** - वेद-विहितवाद कर्मगळ, **अविप्लवाय** - नाशविल्लदिरुवदक्कागियू, **कुलस्य** - कुलद, इदरल्लि शिष्य-परम्परॆयु सॆरितु, **पालनाय** - रक्षणॆगागियू, **लोकस्य** - तत्त्ववित्तुगळल्लद पामर जनवन्नु **सङ्ग्रहाय** - सरियाद मार्गक्कॆ बरमाडिकॊळ्ळुवदक्कू, **मर्यादा** - शास्त्र-मर्यादॆयन्नु, **स्थापनाय च** - स्थापिसुवदक्कागियू,
 
 </details>
-
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -4737,7 +4553,6 @@ Se muestra que la naturaleza de estos karmas
 > La Prapanna que **es** sabia  
 > **ni siquiera debería pensar en transgredir** las ordenanzas del Veda.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -4772,7 +4587,6 @@ Se muestra que la naturaleza de estos karmas
 लक्ष्मीवचनम् ।
 </details>
 
-
 <details><summary>विजय-राघवः (क)</summary>
 
 [^vr_1_1459]**मम** - लक्ष्मियाद ननगू, मत्तु नन्न पतियाद **देव-देवस्य** - देवतॆगळिगू देवनाद, **शार्ङ्गुणः** - शार्ङ्ग-धनस्सन्नु धरिसिरुव, **विष्णोश् च** -विष्णुविगू कूड, **प्रियाय** सन्तोषार्थवागियू, **मनीषी** - बुद्धियुळ्ळवनु ऎन्दरॆ ई सन्दर्भदल्लि प्रपत्त्यनुष्ठानमाडिदवनु, **वैदिकाचारं** - वेददल्लि विधिसल्पट्ट आचारवन्नु, **मनसापि** - मनस्सिनिन्दलू कूड, **न लङ्घयेत्** - अति क्रमिसतक्कद्दल्लवु," 
@@ -4791,7 +4605,6 @@ Se muestra que la naturaleza de estos karmas
 इति प्रपत्त्य्-अध्याये प्रसिद्धः।
 </details>
 
-
 <details><summary>English</summary>
 
 (It) is well known from the ~~following~~ above ślokas in the chapter on prapatti. 
@@ -4801,7 +4614,6 @@ Se muestra que la naturaleza de estos karmas
 
 (Es) bien **conocido** por el ~~ siguiente ~~ encima de Ślokas en el capítulo sobre Prapatti.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -4830,13 +4642,11 @@ Se muestra que la naturaleza de estos karmas
 आनुकूल्यसङ्कल्पाद्यङ्गपञ्चकव्यतिरिक्तानपेक्षप्रपत्तिप्रकरणपठितत्वात्।
 </details>
 
-
 <details><summary>विजय-राघवः (क)</summary>
 
 **ऎन्रु** - ऎम्बदागि, **शास्त्रीय-नियमम्** - शास्त्र-सम्बन्धवाद क्रमवु, शास्त्रवन्नु अनुसरिसि नडॆयोणवु, **प्रपत्त्यध्यायत्तिलॆ** - लक्ष्मी-तन्त्रद प्रपत्त्यध्यायदल्लि, **प्रसिद्धं** - प्रसिद्धवादुदु,
 
 </details>
-
 
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
@@ -4866,7 +4676,6 @@ Se muestra que la naturaleza de estos karmas
 एतत्-त्यागे जायमानम् अनिष्टञ् च, 
 </details>
 
-
 <details><summary>English</summary>
 
 (Regarding) The evil that would result from the transgression 
@@ -4877,12 +4686,10 @@ Se muestra que la naturaleza de estos karmas
 (Con respecto) el mal que **resultaría** de la **transgresión**
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 इदु तविर्न्द पोदु वरुमनिष्टमुम् 
 </details>
-
 
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
@@ -4906,7 +4713,6 @@ Se muestra que la naturaleza de estos karmas
 
 (सा।वि) इदु तविर्न्द पोदु, .
 </details>
-
 
 <details><summary>विजय-राघवः (क)</summary>
 
@@ -4941,7 +4747,6 @@ Se muestra que la naturaleza de estos karmas
 **अनपेक्षो** ऽपि तां प्रति ।  +++(5)+++
 </details>
 
-
 <details><summary>English</summary>
 
 > “Even a king's favourite, who,  
@@ -4963,14 +4768,12 @@ Se muestra que la naturaleza de estos karmas
 > Incluso él **será empalado** por **haberlo hecho**;
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 यथा हि वल्लभो राज्ञो नदीं राज्ञाप्रवर्तिताम् ।  
 लोकोपयोगिनीं रम्यां बहुसस्यविवर्धनीम् ॥  
 लङ्घयन् शूलमारोहेदनपेक्षोऽपि तां प्रति ।  
 </details>
-
 
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
@@ -4995,7 +4798,6 @@ Se muestra que la naturaleza de estos karmas
 दण्ड्यो।
 </details>
 
-
 <details><summary>विजय-राघवः (क)</summary>
 
 **"यथा हि** - हेगादरॆ, **राज्ञा** - राजन, **वल्लभः** - तुम्बा प्रियनाद पुत्रनु, **राज्ञा** - आ राजनिन्द **प्रवर्तितां** - निर्मिसल्पट्ट, **लोकोपयोगिनीं** - लोकद जनरिगॆ तुम्बा उपयोगकरवाद, **बहु-सस्य-विवर्धनीं** - हॆच्चाद बॆळॆयन्नु वृद्धिपडिसुवदागिरुव, **नदीं** - नदियन्नु **तां प्रति** - अदन्नु कुरितु, **अनपेक्षो ऽपि** - अपेक्षॆ इल्लदवनागिद्दरू, **लङ्घयन्** - अतिक्रमवन्नु नडिसुववनागि ऎन्दरॆ कट्टॆयन्नु ऒडॆदवनागि **शूलम् आरोहेत्** - आ राजन कोपक्के गुरियागि शिक्षिसल्पट्टु गल्लिन मरवन्नु हत्तुवनो,
@@ -5003,7 +4805,6 @@ Se muestra que la naturaleza de estos karmas
 [[P1460]]
 
 </details>
-
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -5040,13 +4841,11 @@ Se muestra que la naturaleza de estos karmas
 > en la medida en que él **viola** mis órdenes.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 एवं विलङ्घयन् मर्त्यो मर्यादां वेदनिर्मिताम् ॥  
 प्रियोऽपि न प्रियोऽसौ मे मदाज्ञाव्यतिवर्तनात्
 </details>
-
 
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
@@ -5075,7 +4874,6 @@ Se muestra que la naturaleza de estos karmas
 (सा।सं) न प्रियोऽसौ मे इत्युक्तिभिर्विभीषिकामात्रं नेत्याह इन्द अदु निऱ्क।
 </details>
 
-
 <details><summary>विजय-राघवः (क)</summary>
 
 **एवं** - आ प्रकारवागिये, **मर्त्यः** - मनुष्यनु, ई सन्दर्भदल्लि प्रपन्ननु, **वेद-निर्मितां** - वेददिन्द निर्मिसल्पट्ट, **मर्यादां** - शास्त्रद ऎल्लॆयन्नु, **विलङ्घयन्** - अतिक्रमिसुववनागि, **प्रियो ऽपि** - इदक्कॆ मॊदलु प्रपत्त्यनुष्ठानदिन्द ननगॆ तुम्बा प्रियनागिद्दरू, **असौ** - ईतनु, **मे** - ननगॆ (इदु लक्ष्मिय वाक्यवु) **मद्-आज्ञा-व्यतिवर्तनात्** - नन्न आज्ञॆयन्नु उल्लङ्घिसुवदरिन्द, **न प्रियः** - प्रियनागुवदिल्लवु"
@@ -5092,7 +4890,6 @@ Se muestra que la naturaleza de estos karmas
 इति +अनन्तरम् अभ्यधायि । 
 </details>
 
-
 <details><summary>English</summary>
 
 (This) is described immediately afterwards as ~~follows~~ above. 
@@ -5103,19 +4900,16 @@ Se muestra que la naturaleza de estos karmas
 (Esto) se describe inmediatamente después, ya que ~~ sigue ~~ arriba.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 ऎऩ्ऱनन्तरञ् जॊल्लप्पट्टदु। 
 </details>
-
 
 <details><summary>विजय-राघवः (क)</summary>
 
 **ऎन्रु** - ऎम्बदागि, **अनन्तरं** - मुन्दॆ, **शॊल्लपट्टदु** - हेळल्पट्टितु. 
 
 </details>
-
 
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
@@ -5145,7 +4939,6 @@ Se muestra que la naturaleza de estos karmas
 यत् किञ्चिद् अनिष्टं जनयेत् । 
 </details>
 
-
 <details><summary>English</summary>
 
 If, having offended the Lord,  
@@ -5161,7 +4954,6 @@ La Prapanna **no busca perdón**,
 **producirá**, antes de **alcanzar** Mukti,
 algún mal u otro de acuerdo con su calificación específica.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -5249,7 +5041,6 @@ algún mal u otro de acuerdo con su calificación específica.
 (सा।सं) अनिष्टोत्पत्तिरास्तां नामेत्यर्थः ।
 </details>
 
-
 <details><summary>विजय-राघवः (क)</summary>
 
 **प्रपन्ननिगॆ शास्त्र-मर्यादोल्लङ्घनदिन्दुण्टागुव भगवदप्रीतिय शमनवु.**
@@ -5259,7 +5050,6 @@ algún mal u otro de acuerdo con su calificación específica.
 [[P1462]]
 
 </details>
-
 
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
@@ -5288,7 +5078,6 @@ algún mal u otro de acuerdo con su calificación específica.
 सत्त्व-प्रकृतेर् +++(→शास्त्रे श्रद्-दधानः)+++ अस्य  
 +++(न निग्रहाधिगतम् → शास्त्राधिगत-)+++भगवद्-अ-प्रीतेर् अधिको नरको नास्ति । +++(5)+++ 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -5353,7 +5142,6 @@ que el **disgusto causado** a Bhagavān.+++(5)+++
 
 </details>
 
-
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
 ई प्रपन्ननु सत्त्व--स्व-भाववुळ्ळवनादुदरिन्दले ईतनिगॆ सात्त्विक-सम्भाषण, गुरूपसदन, भर-न्यासानुष्ठानगळु लभिसिरुत्तवॆ. इवॆल्लवू लभिसिरुवदु तनगॆ भगवत्-प्रीतियु प्राप्तवागलि ऎम्बभिप्रायदिन्दिरुवाग अन्तह प्रीतिगॆ बदलागि अप्रीतियुण्टादरॆ, आतनु तनगॆ नरक-प्राप्तियुण्टाद हागॆ भाविसुवनु ऎम्ब भाववु, प्रपन्ननादुदरिन्द ईतनिगॆ नरक-प्राप्तियेनो इल्लवॆम्बुवदु व्यक्तवु. 
@@ -5398,7 +5186,6 @@ que el **disgusto causado** a Bhagavān.+++(5)+++
 "सुहृदं सर्वभूतानाम्" इति निसर्ग-सुहृद ईश्वरस्याप्रीतिः   
 आशमनम् अस्यारुन्तुदा स्यात् । +++(5)+++
 </details>
-
 
 <details><summary>English</summary>
 
@@ -5524,7 +5311,6 @@ le **dará** el dolor insoportable a Prapanna.
 
 </details>
 
-
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
 सर्वेश्वरनु नमगॆ परम-सुहृत्तागि उपोद्घाताधिकारदल्लि जीवनु सर्वेश्वरनिगॆ हृदयङ्गमनॆन्दू, आतनु कुमारनॆन्दू, पुत्रनॆन्दू, शिष्यनॆन्दू, प्रेष्यनॆन्दू हीगॆल्ला शास्त्रदल्लि हेळल्पट्टिरुवदरिन्द, पिताविगॆ पुत्रनल्लू गुरुविगॆ शिष्यनल्लू औपाधिकवागिये प्रीतियिरुवदन्नु नावु कण्डिरुवाग लोक-पितावागि लोक-गुरुवागियू इरुव सर्वेश्वरनिगॆ चेतनराद नम्मल्लि सहज-सौहार्दवुण्टॆन्दु हेळुवदेनू अतिशयोक्तियागुवदिल्लवु. मत्तु पुत्र-शिष्यर दुष्कृत्यदिन्द पिता-गुरुगळल्लिरुव औपाधिक-प्रीतियू हेगॆ बदलायिसि अप्रीतियन्नुण्टुमाडुत्तदो हागॆये चेतननु देहेन्द्रियगळ सम्बन्ध-मूलक माडुव दुष्कृत्यगळिन्द भगवदप्रीतियुण्टागुवदेनू आश्चर्यवू अल्लवु. आ अप्रीतियन्नु शमनवागुव हागॆ माडुवदु ईतनिगॆ कर्तव्यवु; हागॆ शमनवागुववरिविगू ईतनिगॆ मनो-व्यथॆयु अपारवादुदॆन्दु हेळुवदक्कागि **अरुन्तुदमायिरुक्कुम्** ऎन्दु प्रयोगिसिरत्तारॆ. हीगॆ अरुन्तुदवागिरुवदरिन्द प्रायश्चित्त-रूपवाद पुनश्शरणागतियन्नु माडि सर्वेश्वरन अप्रीतिय शमनवन्नु हॊन्दुत्तानॆम्ब भाववु. आदरॆ कॆलवरु हागॆ तावु माडिदपराधक्कागि शोकिसदॆ, भगवदप्रीतियन्नु पुनश्शरणागति-मूलक कळॆदुकॊळ्ळदे, इरुवदन्नु कण्डिरुवॆयल्ला, अन्तह प्रपन्ननिगॆ अरुत्तदवागिरुत्तदॆन्दु हेगॆ हेळल्पट्टितु ? ऎम्ब शङ्काविगॆ उत्तरवन्नु, **"इङ्गनिरादवऩुक्कु"** ऎम्ब वाक्यद मूलक तिळिसुत्तारॆ.
@@ -5534,7 +5320,6 @@ le **dará** el dolor insoportable a Prapanna.
 [[P1466]]
 
 </details>
-
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -5553,7 +5338,6 @@ le **dará** el dolor insoportable a Prapanna.
 [[१३९]] 
 </details>
 
-
 <details><summary>English</summary>
 
 If the man has no such pain,  
@@ -5569,7 +5353,6 @@ su devoción al maestro
 y su **deseo de prestar servicio** después de mokṣa
 tengo que **ser dudado**.  
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -5597,13 +5380,11 @@ tengo que **ser dudado**.
 इति एवमप्रीतिमनिष्टत्वे नाननुपश्यतः - शङ्किक्कवडुक्कुम्, सन्दिह्येयाताम् ।
 </details>
 
-
 <details><summary>विजय-राघवः (क)</summary>
 
 **इङ्गनिरादवऩुक्कु** - हीगॆ भगवदप्रीतियु अरुन्तुदवागिल्लदवनिगॆ, **इङ्गु पारादवऩुक्कु** ऎन्दु पाठान्तरवादरॆ, भगवदप्रीतियु अनिष्टावहवॆन्दु नोडदवनिगॆ, ऎम्बर्थवु, **स्वामि-विषयत्तिल् प्रावण्यमुम्** - सर्वेश्वरन विषयदल्लि विशेष-नम्रतॆयिन्द सेरिद भक्तियू, **कैङ्कर्य-रूपमान मोक्षत्तिल् अभिरुचियुम्** - भगवत्-कैङ्कर्य-रूपवाद मोक्षदल्लि विशेष आसक्तियू, **शङ्किक्क अडुक्कुम्** - इल्लवॆन्दु सन्देहपडलु साध्यवु. 
 
 </details>
-
 
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
@@ -5640,7 +5421,6 @@ tengo que **ser dudado**.
 **अनुसन्धातुम् अर्हः** । 
 </details>
 
-
 <details><summary>English</summary>
 
 Since this violation of the Lord's command is opposed to the Lord's pleasure  
@@ -5669,7 +5449,6 @@ La observancia de las ordenanzas de los Śāstras **tiene** que **ser entendido*
 En esos lugares de los tres misterios (mantras)  
 donde **se menciona** la eliminación de obstáculos.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -5733,7 +5512,6 @@ donde **se menciona** la eliminación de obstáculos.
 निवृत्तिरूप।
 </details>
 
-
 <details><summary>विजय-राघवः (क)</summary>
 
 **रहस्य-त्रयदल्लि शास्त्रीय-नियमन तोरुव स्थळगळु**
@@ -5741,7 +5519,6 @@ donde **se menciona** la eliminación de obstáculos.
 **इव्वाज्ञातिलङ्घनं** - ई सर्वेश्वरन आज्ञा-रूपवाद शास्त्रीय-नियमनवन्नतिक्रमिसोणवु,  **"प्रहर्षयिष्यामि - (आळ ४६) ऎन्रु"** सन्तोष गॊळिसुवॆनॆन्दु श्री-यामुनॆयवरु हेळिरुव हागॆ, **उद्देश्यैयान भगवत्प्रीतिक्कु** - मुख्यवागि उद्देशिसल्पट्ट भगवत्-प्रीतिगॆ, **विरोधियान पडियालॆ** - विरुद्धवादुदरिन्द, **ई शास्त्रीय-नियमम्** - प्रपन्ननु शास्त्रानुसारवागिये नडॆयबेकॆम्ब विधियु, **रहस्य-त्रयत्तिल्** - मूरु रहस्यगळल्लू, **विरोधि-निवृत्तियै** - भगवत्-प्राप्तिगॆ विरोधियादुदर निवृत्तियन्नु, **अनुसन्धिक्कमिडङ्गळिले** - अनुसन्धानमाडबहुदाद स्थळगळल्लि, **अनुसन्धिक्कप्राप्तम्** - अनुसन्धान माडबहुदु. 
 
 </details>
-
 
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
@@ -5777,7 +5554,6 @@ donde **se menciona** la eliminación de obstáculos.
 उपाय-पूर्ति-विरोधि-शमन-पूर्वं भगवत्-**प्रसादनं भवति** ।  
 </details>
 
-
 <details><summary>English</summary>
 
 In the case of those who have not completed their adoption of prapatti the upāya,  
@@ -5791,7 +5567,6 @@ En el caso de aquellos que **no han completado** su adopción de Prapatti the Up
 La observancia de estas ordenanzas **eliminará** los obstáculos u obstáculos para completar Prapatti  
 y **ganar** para ellos la gracia del Señor.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -5837,7 +5612,6 @@ y **ganar** para ellos la gracia del Señor.
 अधिकारिकळुक्कु, प्रपत्त्यधिकारिणाम् ।
 </details>
 
-
 <details><summary>विजय-राघवः (क)</summary>
 
 **शास्त्रीय-नियमनानुनुसरण-प्रयोजनवु**
@@ -5871,7 +5645,6 @@ En el caso de aquellos cuya adopción del upāya **está completa**,
 **Gana** el favor del Señor
 **eliminando** las causas que podrían provocar su disgusto (en el futuro).
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -5974,13 +5747,11 @@ En el caso de aquellos cuya adopción del upāya **está completa**,
 यदा चाज्ञाकैङ्कर्यं भगवन्मुखोल्लासाय भक्त्यानुष्ठीयते प्रत्यवायपरिहारश्च॥।
 </details>
 
-
 <details><summary>विजय-राघवः (क)</summary>
 
 **पूर्णोपायरुक्कु** - उपाय-पूर्तियुण्टागि कृत-कृत्यराद प्रपन्नरिगू मत्तु भक्ति-योगाधिकारिगळिगू, **अतिलङ्घन-हेतुकाप्रीति** - शास्त्रीय-मार्गवन्नुल्लङ्घिसुवदरिन्दुण्टागुव भगवन्तन अप्रीतियु, **पिरिवादपडिपण्णिक्कॊण्डु** - प्राप्तवागद हागॆ माडिक्कॊण्डु, **भगववत्-प्रीणनमायिरुकुम्** - भगवन्तनिगॆ प्रीतियन्नुण्टुमाडुवन्थाद्दागुवदु. 
 
 </details>
-
 
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
@@ -6014,7 +5785,6 @@ En el caso de aquellos cuya adopción del upāya **está completa**,
 परा तत्-तत्-**फलाप्तये** ॥  
 </details>
 
-
 <details><summary>English</summary>
 
 The paths indicated in the śāstras deal with acts or rites of two kinds: obligatory and permissive.  
@@ -6033,7 +5803,6 @@ y este último para **obtener** los beneficios respectivos.
 
 आज्ञानुज्ञाविभागेन द्विधा शास्त्रीयपद्धतिः । निग्रहानुदयायाद्या परा तत्तत्फलाप्तये ॥  
 </details>
-
 
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
@@ -6071,13 +5840,11 @@ y este último para **obtener** los beneficios respectivos.
 यथा निग्रहानुदयः फलम् एवं तत्तत्कैर्यसिद्धिः फलमित्यर्थः ।
 </details>
 
-
 <details><summary>विजय-राघवः (क)</summary>
 
 **शास्त्रीय-पद्धतिः** - शास्त्रगळल्लि विधिसल्पट्ट कैङ्कर्य-रूप-मार्गवु ऎन्दरॆ प्रवृत्तियु, शास्त्र-धर्मगळॆल्ला भगवत्-कैङ्कर्य-रूपवादुदरिन्द शास्त्रीय-पद्धतिः ऎम्ब प्रयोगवु, **आज्ञानुज्ञा-विभागेन** - आज्ञा-कैङ्कर्यगळॆम्ब अनुज्ञा-कैङ्कर्यगळॆम्ब विभागदिन्द, **द्विधा** - ऎरडु विधवादुदु, **आद्या** - अवुगळल्लि मॊदलनॆयदाद आज्ञा-कैङ्कर्य-रूप--शास्त्रीय-पद्धतियु एतक्कॆन्दरॆ, **निग्रहानुदयाय** - भगवन्-निग्रहवुण्टागदे इरुवदक्कागि; आज्ञा-कैङ्कर्यगळन्नु त्यजिसिदरॆ भगवन्-निग्रहवु प्राप्तवागुत्तदॆ. आदुदरिन्द भगवन्-निग्रह उण्टागदिरुवदक्कागि अज्ञा-कैङ्कर्यगळन्नु शास्त्रीय-पद्धतियन्ननुसरिसि नडॆसुवदु अत्यावश्यकवु; **परा-अपरा** ऎरडनॆयदाद अनुज्ञा-कैङ्कर्य-रूपवाद शास्त्रीय-पद्धतियु एतक्कॆन्दरॆ, **तत्-तत्-फलाप्तये** - आया अनुज्ञा-कैङ्कर्य-प्रकरणदल्लि हेळल्पट्टिरुव भगवन्तन मुखोल्लासवन्नुण्टुमाडुव प्रयोजनक्कागि ऎन्दु भाविसतक्कद्दु.
 
 </details>
-
 
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
@@ -6086,7 +5853,6 @@ y este último para **obtener** los beneficios respectivos.
 [[P1471]]
 
 </details>
-
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -6109,7 +5875,6 @@ y este último para **obtener** los beneficios respectivos.
 **नियमो** ऽतो दुर्-अत्ययः ॥ +++(4)+++  
 </details>
 
-
 <details><summary>English</summary>
 
 Even when a permissible act is performed,  
@@ -6127,7 +5892,6 @@ Se **convierte** en un delito o violación del comando.
 Por lo tanto, la **transgresión** de la regla **prescrita** en el Śastra  
 **no está** en ninguna parte contaminada.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -6181,13 +5945,11 @@ Por lo tanto, la **transgresión** de la regla **prescrita** en el Śastra
 वैपरीत्यमादिशब्दार्थः ।
 </details>
 
-
 <details><summary>विजय-राघवः (क)</summary>
 
 **अनुज्ञया** - कैङ्कर्यवु अनुज्ञा-रूपदिन्द, **प्रवृत्ते ऽपि** - अनुष्ठिसल्पट्टरू कूड, **क्रम-कोपादि-सम्भवे,** **क्रम** - शास्त्र-क्रमद, **कोपादि** - भङ्गवे मॊदलादवुगळ, **सम्भवे** - प्राप्तवागलागि, इल्लि कोप-शब्ददिन्द शास्त्रोल्लङ्घनवू, **आदि**शब्ददिन्द शास्त्रदल्लि हेळिरुव देश-काल-वस्तु अवस्थॆगळिगॆ विरोधवादवू हेळल्पट्टवु, **आज्ञातिक्रम-दोषस् स्यात्** - आज्ञा-कैङ्कर्यगळन्नतिक्रमिसुव दोषवे प्राप्तवागुत्तदॆ. **अतः** - आ कारणद दॆशॆयिन्द, **नियमः** - शास्त्रीय-नियमवु, **दुरत्ययः** - दाटलसाध्यवु, ऎन्दरॆ मीरलु साध्यविल्लवॆम्ब भाववु. 
 
 </details>
-
 
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
@@ -6237,7 +5999,6 @@ Por lo tanto, la **transgresión** de la regla **prescrita** en el Śastra
 जातेष्टिर् उदाहरणम्। 
 </details>
 
-
 <details><summary>English</summary>
 
 When the same rite is prescribed  
@@ -6253,7 +6014,6 @@ ambos para **evitar** una transgresión
 y para **obtener** un beneficio -
 En ese rito, **hay una mezcla** de competencia (adhikāra) según los estudiosos.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -6383,7 +6143,6 @@ En ese rito, **hay una mezcla** de competencia (adhikāra) según los estudiosos
 स्यापि सिद्धि ति प्रसङ्गादाह ।
 </details>
 
-
 <details><summary>विजय-राघवः (क)</summary>
 
 **प्रत्यवाय-परीहारे** - आज्ञा-कैङ्कर्यवु प्राप्ति-विरोधियाद भगवन्-निग्रह-रूप-दोष-निवृत्तियुण्टुमाडुवदागियू, **फलान्तर-समन्विते सति** - बेरॆ फलदॊन्दिगॆ सेरिदुदागियू आगलागि, बेरॆ फलवु यावुदॆन्दरॆ भगवन्-मुखोल्लासवु, **तत्र** - आ आज्ञा-कैङ्कर्यदल्लि **अधिकारं** - अधिकारवु, **संवलितम्** - ऎरडू सेरिदुदागि, **विचक्षणाः** - विद्वांसरु, **प्राहुः** - हेळुत्तारॆ. 
@@ -6391,7 +6150,6 @@ En ese rito, **hay una mezcla** de competencia (adhikāra) según los estudiosos
 [[P1473]]
 
 </details>
-
 
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
@@ -6416,7 +6174,6 @@ En ese rito, **hay una mezcla** de competencia (adhikāra) según los estudiosos
 नित्य-कर्म, काम्य-कर्म
 </details>
 
-
 <details><summary>नीलमेघः (सं)</summary>
 
 नित्य-काम्य-स्वरूपैक्ये  
@@ -6429,7 +6186,6 @@ En ese rito, **hay una mezcla** de competencia (adhikāra) según los estudiosos
 
 स्वर्गार्थाग्निहोत्रेण नित्याग्निहोत्रम् अपि कृतम् भवति, प्रत्यवायो वारितो भवति। 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -6445,7 +6201,6 @@ como uno rito nitya (obligatorio) y también kamya (en aras de un beneficio),
 el acto o el rito **realizado** para el beneficio específico  
 servirá (también) como el **rendimiento** de la NITYA (por esa **actuación** única).
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -6486,7 +6241,6 @@ servirá (también) como el **rendimiento** de la NITYA (por esa **actuación** 
 नित्याग्निहोत्रवत्काम्यप्रयोगादेव नित्यसिद्धिर्भवति
 </details>
 
-
 <details><summary>विजय-राघवः (क)</summary>
 
 **अर्थ - नित्य-काम्य-स्व-रूपैक्ये** - मेलॆ हेळिद रीतियल्लि नित्यवागियू, काम्यवागियू इरुव कर्मगळ स्व-रूपवु ऒन्देयागि प्रमाण-सिद्धवागिरलागि, **विनियोग-पृथक्त्वतः** - प्रत्यवाय-परिहारक्कागियू, काम्य-फलक्कागियू, हीगॆ प्रयोजनवु बेरॆ बेरॆयागिरुवुदरिन्द, **फलार्थं क्रियमाणे ऽपि** - काम्य-फलगळिगागि माडल्पट्टरू कूड, सन्ध्या-वन्दनवे मॊदलादवुगळु, **तन्त्रतः** - ऎन्दरॆ काम्य-फलक्कागि अनुष्ठिसिद कर्म-प्रक्रियॆ मूलकवागिये, तन्त्रद मूलक, **नित्यं भवति** - नित्यवाद आज्ञा-कैङ्कर्यवू सिद्धिसुत्तदॆ, ऎन्दरॆ, काम्य-फलार्थवागि माडिद ऒन्दु सलद कर्मानुष्ठानदिन्दले आज्ञा-कैङ्कर्यवू आगुत्तदॆम्ब भाववु. 
@@ -6502,7 +6256,6 @@ servirá (también) como el **rendimiento** de la NITYA (por esa **actuación** 
 [[P1475]]
 
 </details>
-
 
 <details><summary>विजय-राघवः (क) - अवतारिका</summary>
 
@@ -6678,7 +6431,6 @@ Tal es la opinión de los académicos competentes.
 भावाच्छास्त्रजन्यमतिरूपायां चन्द्रज्योत्नाम् ता विना॥।
 </details>
 
-
 <details><summary>विजय-राघवः (क)</summary>
 
 **अनुज्ञा-मात्र-सिद्धेषु** - अनुज्ञा-मात्रवे ऎन्दु शास्त्र-सिद्धगळाद, **कैङ्कर्येषु** - कैङ्कर्यगळ विषयदल्लि, **अकृतौ** - माडल्पडदे होदरॆ, **तत्-फलालाभः** - आया फलगळ अलाभवॆन्दरॆ प्राप्ति इल्लदे होगोण मात्रवे, **न तु दोषः** - दोषवेनू इल्लवु, 
@@ -6686,7 +6438,6 @@ Tal es la opinión de los académicos competentes.
 [[P1476]]
 
 </details>
-
 
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
@@ -6719,6 +6470,11 @@ Tal es la opinión de los académicos competentes.
 अऩ्ऱिय् अडिक्क्-अडिय्-आर्+++(=घन)+++-इरुळ् +तीर्क्कव् अडिय्+++(=मूलम्)+++ **उळदे**? (24 )+++(5)+++
 </details>
 
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+लोकत्रयपरिमात्रा भगवता "इदं श्रेयः, इदं हेयम्" इति प्रवर्तितेन चतुर्वेदेन भक्तिमतां नित्यसूरीणां स्थितौ स्थिताः स्मः। अद्य अस्माकं संसाररात्रित्वात् अस्य शास्त्रचन्द्रस्य ज्योत्स्नां विना अतिघनान्धकारस्य निवर्तनाय अन्यत् किमपि मूलम् अस्ति किम्?
+</details>
+
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
 [[१४०]] 
@@ -6729,8 +6485,6 @@ Tal es la opinión de los académicos competentes.
 अद्यास्माकं हि रात्रिः, तत् अस्य चन्द्रस्य ज्योत्स्नाम् अन्तरा  
 उपर्य्-उपरि-वर्धमानान्धकार-**निवर्तने उपायो** ऽस्ति किम् ॥ 
 </details>
-
-
 
 <details><summary>English</summary>
 
@@ -6753,7 +6507,6 @@ A nosotros que **vivimos** en la noche oscura (de Saṁsāra),
 **No hay** otra luz que la de esta luna (a saber, los śāstras)  
 **disipar** la oscuridad que **se vuelve** más densa y más densa en cada paso.
 </details>
-
 
 <details><summary>मूलम् (त॰प॰)</summary>
 
@@ -6851,7 +6604,6 @@ A nosotros que **vivimos** en la noche oscura (de Saṁsāra),
 ।
 </details>
 
-
 <details><summary>विजय-राघवः (क)</summary>
 
 **अर्थ - निलमळन्दान्** - वामनावतारदल्लि बलियिन्द मूरु हॆज्जॆय भूमियन्नु बेडि अनन्तर त्रि-विक्रमावतारदल्लि भूमियन्नॆल्ला ऒन्दु हॆज्जॆयिन्दले अळॆदु तन्न निर्हेतुक-कृपॆयन्नु सर्वरिगू प्रदर्शिसिद, श्री-महा-विष्णुवु, **इदु नन्रु** - शास्त्रदल्लि हेळिरुव विधि-निषेध-वाक्यगळिगनुसारवागिरुवदरिन्द, इदु समीचीनवादुदु, आदुदरिन्द अनुष्ठिसतक्कद्दु ऎम्ब भाववु, **इदु तीयदु** - इदु अन्तह विधि-निषेध-वाक्यगळिगॆ विरोधवादुदरिन्द निन्दितवादुदुरिन्द त्याज्यवु ऎम्ब भाववु, **ऎन्रु** - ऎम्बदागि, **नडत्तिय** - हीगॆ धर्म-प्रवृत्तियन्नु माडिसुव, **नान्मरैयाल्** - नाल्कु वेदङ्गळिन्द **अन्बुडै** - निरतिशय-परम-भक्तियुळ्ळ, **वानो‌र् निलैयिल्** - परम-पददल्लिरुव नित्य-मुक्तरुगळ स्थितियल्लि ऎन्दरॆ सदा भगवत्-प्रीतियुण्टागुव हागॆ आतनिगॆ नित्य-कैङ्कर्य माडुत्तिरुव स्थितियल्लि, **निन्रनम्** - निन्तवरादॆवु, प्रतिष्ठितरादॆवु. हीगॆ इदन्नु शास्त्र-मूलकवागिये तिळियबेके? स्वतः तिळियलु साध्यविल्लवो ऎन्दरॆ, साध्यविल्लवॆन्दु हेळुत्तारॆ. **इन्रु** - ई देहवन्नु धरिसिरुव ई संसार-दॆशॆयल्लि, **नमक्कु** - अनादियागि बन्द कर्म-वासनादिगळिन्द आच्छादितवाद ज्ञान--स्व-रूपवुळ्ळ नमगॆ, **इरवादलिल्** - इदु रात्रियागिरुवदरिन्द, आज्ञानान्धकारदल्लिरुवदरिन्द ऎम्बर्थवु, **इम्मतियिन्** - ई वेद-शास्त्रवॆम्ब चन्दिरन, **निलवु** - बॆळदिङ्गळिन, **अन्रि** - हॊरतु, **अडिक्कडि** - पदे पदे, **आर्** - अभिवृद्धि हॊन्दुत्तिरुव, **इरुळ्** - अज्ञानवॆम्ब अन्धकारवन्नु, **तीर्क** - कळॆदुकॊळ्ळलु, **अडियुळदे** - मार्गवुण्टो ऎन्दरॆ, सर्वेश्वरनु तन्न निर्हेतुक-कृपॆयिन्द दयपालिसिद, शास्त्रवॆम्ब चन्दिरन बॆळदिङ्गळ मूलक नम्म अज्ञानवॆम्ब कत्तलन्नु होगलाडिसिकॊळ्ळबेके विना, अदक्कॆ इन्नु याव मार्गवू इल्लवॆम्ब भाववु.
@@ -6859,7 +6611,6 @@ A nosotros que **vivimos** en la noche oscura (de Saṁsāra),
 [[P1479]]
 
 </details>
-
 
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
@@ -6888,7 +6639,6 @@ A nosotros que **vivimos** en la noche oscura (de Saṁsāra),
 
 ## देवाज्ञा-स्रोतांसि
 
-
 <details><summary>विजय-राघवः (क) - अवतारिका</summary>
 
 **अवतारिके** - कैङ्कर्यगळन्नु नडॆसुवाग यावु यावुगळन्नु प्रमाणवागि भाविसतक्कद्दॆन्दु विशदवागि ई श्लोक-मूलक तिळिसुत्तारॆ.
@@ -6896,7 +6646,6 @@ A nosotros que **vivimos** en la noche oscura (de Saṁsāra),
 [[P1482]]
 
 </details>
-
 
 <details open><summary>विश्वास-प्रस्तुतिः (सं॰प॰)</summary>
 
@@ -6914,12 +6663,10 @@ A nosotros que **vivimos** en la noche oscura (de Saṁsāra),
 निमित्त-स्वप्नाद्यैर् अपि निपुणम् **अन्विच्छति** बुधः ॥ ३९ ॥+++(5)+++
 </details>
 
-
 <details><summary>विषयः</summary>
 
 कैङ्कर्यम्
 </details>
-
 
 <details><summary>English</summary>
 
@@ -7191,7 +6938,6 @@ y también de **presagios**, signos, sueños y similares.
 
 </details>
 
-
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
 **तात्पर्य** :-पण्डितनादवनु सर्वेश्वरन अभिमतवन्नु तिळिदु आतनिगॆ इष्टवागुव हागॆ समस्त कार्यगळन्नू कैङ्कर्य-रूपदल्लि माडतक्कद्दॆन्दु हेळुत्तारॆ. आतन अभिमतवन्नु तिळियुवदु हेगॆन्दरॆ हेळुत्तारॆ :-
@@ -7238,7 +6984,6 @@ y también de **presagios**, signos, sueños y similares.
 
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इति श्रीकवितार्किकसिंहस्य सर्वतन्त्रस्वतन्त्रस्य  
@@ -7256,7 +7001,6 @@ y también de **presagios**, signos, sueños y similares.
 शास्त्रीयनियमनाधिकारः सप्तदशः ॥  
 श्रीमते निगमान्तमहादेशिकाय नमः ॥
 </details>
-
 
 <details><summary>४२तमाहोबिल-यतिः</summary>
 

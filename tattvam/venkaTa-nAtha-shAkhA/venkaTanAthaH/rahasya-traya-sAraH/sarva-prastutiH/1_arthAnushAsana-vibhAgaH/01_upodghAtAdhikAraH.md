@@ -33,7 +33,6 @@ title = "०१ उपोद्घाताधिकारः"
 ई अधिकारदल्लि मुमुक्षुवादवनु एनन्नु तिळियतक्कद्दॆम्ब [[ङ्कवु|अंशवु]] ई ग्रन्थदल्लि [[जिज्जानिसल्पडुत्तॆम्बुवदु|जिज्ञासिसल्पडुत्तॆम्बुवदु]] [[सह वागि|सहजवागि]] इल्लि हेळल्पट्टिरुवदरिन्द इदक्कॆ उपोद्घाताधिकार[[नॆन्दु|वॆन्दु]] हॆसरु.
 </details>
 
-
 ## गुरु-वन्दनम्
 <details><summary>४२तमाहोबिल-यतिः - पुनर्-मङ्गलौचित्यम्</summary>
 
@@ -114,8 +113,6 @@ title = "०१ उपोद्घाताधिकारः"
 प्राप्यप्राप्त्रोः स्वरूपोपदेश क्रमश्च क इत्येवमादि प्रश्न प्रतिवचनरूपं तत्तदर्थ
 प्रमाणोपपत्ति सम्मितं शास्त्रोपोद्घाताधिकार मारब्धम्पुनरप्या भगवत्त इतिगुरुपङ्क्ति मभिगम्य कर्म॥।
 </details>
-
-
 
 <details><summary>विजय-राघवः (क) - अवतारिका [यान्त्रिकम्]</summary>
 
@@ -225,7 +222,6 @@ I adore the regular and spotless succession of ācāryas which is well-known to 
 ई श्लोकद मुख्याभिप्रायवेनॆन्दरॆ प्रतियॊन्दु नित्यनैमित्तिकानुष्ठानगळ कालगळल्लियू ग्रन्थकालक्षेपद आरम्भोपसंहारकालगळल्लियू मत्तू ग्रन्थनिर्माणवे मॊदलाद [[शुभभनादि|शुभ]]कार्यगळल्लि [[गुरुप भजनवु|गुरुपङ्क्तिभजनवु]] अत्यावश्यकवॆन्दू मत्तू आ भजनदिन्दले ई चेतननिगॆ ज्ञानविकासवू प्रारम्भिसिद कर्मद निर्विघ्नवाद परिसमाप्तियू ऎन्दु तिळिसि, तावु ईग आरम्भिसिरुव श्रीमद्रहस्यत्रयसारद ज्ञानवु तम्म मनस्सिनल्लि स्थिरवागिरुवदक्कू ग्रन्थपरिसमाप्तिगागियू आचार्यसन्ततियन्नु वन्दिसि [[मङ्ग ४ाचरणॆयन्नु|मङ्गळाचरणॆयन्नु]] माडिरुत्तारॆ.
 </details>
 
-
 <details><summary>विजय-राघवः (क) - अवतारिका [यान्त्रिकम्]</summary>
 
 **अवतारिकॆ** - हिन्दिन श्लोकदल्लि ऎल्ला गुरुसन्ततिगू प्रणामवन्नॆसगि, ई श्लोकद पूर्वार्धदिन्द तमगॆ उपकारकरागि श्रीभाष्यादि कालक्षेपवन्नु उपदेशिसिद किडाम्बि अप्पुळ्ळारॆम्ब गुरुगळन्नू हागॆये उत्तरार्धदिन्द तमगॆ [[तिरुवाय मॊळि|तिरुवाय्मॊळि]] मत्तु इतर रहस्यगळ उपदेशवन्नु माडिद [[तिरुप्पणिकॆयवार्|तिरुप्पणिक्कैयाऴ्वार्]] ऎम्बुवरन्नू नमस्करिसुत्तारॆ.
@@ -321,7 +317,6 @@ I bow to those great men who have refuted the arguments of men[^16] that chop lo
 इल्लि किडाम्बि अप्पुळ्ळारन्नू [[तिरुप्पणिकॆयवाररन्नू|तिरुप्पणिक्कैयाऴ्वाररन्नू]] उद्देशिसि ई श्लोकवन्नु अनुग्रहिसिदरॆन्दु हेळिदरॆ ऎरडु कडॆयल्लि बहुवचन हेगॆन्दरॆ, गौरवदिन्द तम्म [[आचारर|आचार्यर]] विषयदिन्द “[[गुरुभ्यस्तद्दु रुच्छक्ष|गुरुभ्यस्तद्गुरुभ्यश्च]]” ऎम्ब श्लोकदल्लिन हागॆ बहुवचनप्रयोगवॆन्दु भाविसबहुदु, अथवा तम्म गुरुगळु माडिद उपकारद हागॆ इन्नू उपकारकराद अनेकरुण्टु ऎम्ब भावनॆयिन्द बहुवचनवु प्रयोगिसल्पट्टिदॆ ऎन्दू समाधान हेळबहुदु.
 </details>
 
-
 ## धन्यता, प्रवेशः
 <details><summary>विजय-राघवः (क) - अवतारिका [यान्त्रिकम्]</summary>
 
@@ -334,6 +329,11 @@ I bow to those great men who have refuted the arguments of men[^16] that chop lo
 ताळ्+++(=पाद)+++-इणै+++(=द्वयं)+++ **सेर्न्द्**, ऎमक्कुम् अवै+++(=तत्)+++ **तन्द** तगव्+++(=कृपा)+++-उडैयार्  
 मूळुम्+++(=अवर्जनीय)+++-इरुट्कळ्+++(=तमांसि)+++ विळ+++(=भेत्तुं)+++ मुयऩ्ऱ्+++(=उद्यमस्य)+++ **ओदिय** मूऩ्ऱिऩ्+++(=त्रयस्य)+++ उळ्ळम्+++(=आन्तरिकम्)+++  
 +++(प्रति-)+++नाळुम् उगक्कव्+++(=तोषाय)+++ इङ्गे नमक्क् ओर् विधि **वाय्क्किऩ्ऱद्**+++(=आगच्छद् अस्ति)+++ ए ( 7 )
+</details>
+
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+रक्षेत् न्यासभूतान् अस्मानिति पङ्कजवासिनीवल्लभचरणयुगलमाश्रित्यास्माकमपि तद् दत्तवद्भिर्दयालुभिः, विजृम्भमाणानां तमसां विनाशनार्थमभिनिविश्योपदिष्टस्य (रहस्य)त्रयस्य तात्पर्यमनुदिनं सम्यगनुभवितुमत्रास्माकमसदृशो विधिरुपनतो भवति ॥ ७ ॥
 </details>
 
 <details><summary>English</summary>
@@ -582,7 +582,6 @@ Lucky indeed are we in having an opportunity, in this world and every day, of me
 प्रयोजन यावुदॆन्दरॆ: अन्तह मुमुक्षुवु अन्तह सद्गुरुसहायदिन्द ज्ञानवन्नु हॊन्दि, अज्ञानान्धकारगळु दूरीकृतवागि “[[मूनुळ्ळं|मूऩ्ऱिऩुळ्ळम्]]” रहस्यत्रयगळ सारवत्ताद अर्थगळन्नु ग्रहिसिदवनागि, “[[ताळि शेर्‌न्नु|ताळिणै सेर्न्दु]]” शरणागतियन्नु [[नृनुष्टिसि|अनुष्ठिसि]], “[[अड्डॆक्कलु आळुवनु|अडैक्कलम् आळुम्]]” देहावसानानन्तर परमपुरुषन [[कैङ्कररूपवाद|कैङ्कर्यरूपवाद]] निरतिशयानन्दसुखवन्नु हॊन्दुवनु ऎम्बुदे प्रयोजनवु.
 </details>
 
-
 ### जीव-यात्रा
 <details><summary>विजय-राघवः (क) - अवतारिका [यान्त्रिकम्]</summary>
 
@@ -764,7 +763,6 @@ Though the jīva is ever dear to the Lord (Śaurī) like the gem Kaustubha, he f
 [^13_6]: वि. पु. ६.७.१४
 </details>
 
-
 ## जीव-स्वरूपम्
 
 <details><summary>English</summary>
@@ -788,6 +786,11 @@ How the Jīvātmā lost this heritage.
 हृदयङ्-गमऩ् आय्, कुमारऩ् ऎऩ्ऱुम्, पुत्रऩ् ऎऩ्ऱुम्, शिष्यऩ् ऎऩ्ऱुम्,  
 प्रेष्यऩ् ऎऩ्ऱुम्, शेष-भूतऩ् ऎऩ्ऱुम्, दास-भूतऩ् ऎऩ्ऱुम्,  
 अव्वो+++(=तत्तत्)+++ **शास्त्रङ्गळिले प्रतिपन्नऩ्** आय् इरुक्कुम् **जीवात्मा** । 
+</details>
+
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+श्रियः पत्युः सर्वेश्वरस्य श्रीकौस्तुभस्थानीयः सन्, हृदयंगमः "कुमार" इति "पुत्र" इति "प्रेष्य" इति "शेषभूत" इति "दासभूत" इति च तत्तच्छास्त्रेषु प्रतिपन्नोऽस्ति जीवात्मा ।
 </details>
 
 <details><summary>English</summary>
@@ -936,8 +939,6 @@ The individual soul (Jīvātmā) has been declared in the different śāstras as
 [^15_2]: **[[वकुत्त|वगुत्त]]** - प्राप्तनाद.
 </details>
 
-
-
 <details><summary>विजय-राघवः (क) - अवतारिका [यान्त्रिकम्]</summary>
 
 इन्तह अमलनाद जीवात्मनिगॆ अनुरूपनाद [[शेपि यॊब्बनुण्टु|शेषियॊब्बनुण्टु]], अवने सर्वॆश्वरनॆन्दु हेळुत्तारॆ.
@@ -947,6 +948,11 @@ The individual soul (Jīvātmā) has been declared in the different śāstras as
 
 इवऩ् तऩक्कु +++(शास्त्रोक्तानौपाधिक)+++ वगुत्त+++(=उचित)+++ शेषिय् आय्,  
 अयर्व्+++(=अज्ञान)+++-अऱुम्+++(=इतर)+++ अमरर्गळ्+++(→नित्य-सूरीणां)+++ अधिपतिय् आय्, +++(शठकोपोक्तरीत्या)+++ उयर्व्+++(=उत्कृष्ट)+++-अऱव्+++(=इतर)+++-उयर्-नलम्+++(=गुणम्|आनन्दम्)+++ उडैयवऩ् आय्, 
+</details>
+
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+अस्मिन् — स्वस्य स्वभावप्राप्तशेषिणः, अज्ञानशून्यानाममराणामधिपतेः निरतिशयातिशयितानन्दवतः
 </details>
 
 <details><summary>English</summary>
@@ -1011,6 +1017,11 @@ The Lord is his śeṣī for whose purposes (alone) he exists by his very nature
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 +++(शठकोपोक्तरीत्या)+++ नमक्कुम् पूविऩ्+++(→पद्म)+++-मिसै+++(=ऊर्ध्व)+++-नङ्गैक्कुम्+++(=पूर्णायै)+++ इऩ्बऩ्+++(=प्रियन्)+++ आय्, 
+</details>
+
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+अस्माकं पुष्पवासिन्याः पूर्णायाश्च स्निग्धस्य,
 </details>
 
 <details><summary>English</summary>
@@ -1080,11 +1091,15 @@ He loves us as He does the lotus-born Lakṣmī .
 इत्यन्तेन॥
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ञालत्तार्+++(=भूस्थानां)+++ तमक्कुम्, वाऩत्त्-अवर्क्कुम्  
 पॆरुमाऩ् आऩ सर्वेश्वरऩ्
+</details>
+
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+भौमानां परमव्योमस्थानां च स्वामिनः सर्वेश्वरस्य,
 </details>
 
 <details><summary>English</summary>
@@ -1127,7 +1142,6 @@ He is the Lord of men on earth and of the Sūris in Heaven.
 **अर्थ** - इन्तह ज्ञानानन्दामलतादिगळिन्द परिशुद्धनाद जीवात्मनिगॆ [[दॊरॆत केप्तियागियू|दॊरॆयुव शेषियागियू]], **[[आयररुं|अयर्व्-अऱुम्]]** - [[अण्णा नगळ|अज्ञानगळ]] गन्धवे इल्लदिरुव, **[[अमर‌गळ्|अमरर्गळ्]]** - नित्यसूरिगळिगॆ अधिपतियू, **[[उयर् वर|उयर्व्-अऱ]]** - तनगिन्तलू इतरवादवुगळिगॆ [[उच्चा निरवधिका यविल्लदिरुव|उच्छ्रायविल्लदिरुव]], **[[उयर् नलमुड्डॆयव नाय्|उयर्-नलमुडैयवऩाय्]]** - [[नन्दादि|निरवधिकानन्दादि]] कल्याणगुणगणमहोदधियाद, मत्तू **नमक्कुम्** - ईग दुष्कर्मपरिपाकदिन्द नीचरागिरुव नमगू, **[[पूर्वि मिशॆ|पूविऩ्मिसै]]** - कमलालयळाद, **[[नङ्गैकु|नङ्गैक्कुम्]]** - (विलक्षणदिव्यमङ्गळविग्रह, [[कुमारलावण्यादि|सौकुमार्यलावण्यादि]] गुणगळिन्द) परिपूर्णळाद लक्ष्मिगू सह प्रेमपात्रनागि, (अन्दरॆ दीनराद नम्मल्लि परिपूर्णविभवैश्वर्यादिगळुळ्ळ लक्ष्मियल्लू ऒन्दे विधवाद प्रीतियन्निट्टिरुव ऎम्ब भाववु), मत्तू **[[इालत्तार् तमक्कुं|ञालत्तार् तमक्कुम्]]** - भूमियल्लिरुववरिगू, **[[वानत्तवुं|वाऩत्तवर्क्कुम्]]** - वैकुण्ठदल्लिरुववरिगू कूड, **[[पॆरुमानान|पॆरुमाऩाऩ]]** - स्वामियाद, (अन्दरॆ लीलाविभूति, नित्यविभूतिगळाद [[विभूतिप्पयगळिगू|विभूतित्वयगळिगू]] स्वामियाद सर्वॆश्वरनिगू [[केरेपिसम्बन्धवु|शेषिशेषिसम्बन्धवु]] हेळल्पट्टु, सर्वॆश्वरनिगॆ लक्ष्मियु हेगॆ प्रियो, हागॆये ई चेतननू प्रियनॆम्बदागि हेळल्पट्टितु. “[[प्रियोहि ज्ञानिनोर्थ|प्रियो हि ज्ञानिनोऽत्यर्थम्]] [[P149]] [[अहंसच मनप्रियः ” (गीतॆ ६, १२)|अहं स च मम प्रियः” (गीता ७.१७)]] ऎम्ब गीताश्लोकार्थवु इल्लि अनुसन्धेयवु.)
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > “वैकुण्ठे तु परे लोके  
@@ -1136,13 +1150,17 @@ He is the Lord of men on earth and of the Sūris in Heaven.
 ऎऩ्ऱुम्, 
 </details>
 
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+"वैकुण्ठे तु परे लोके श्रिया सार्धं जगत्पतिः । आस्ते" इति,
+</details>
+
 <details><summary>English</summary>
 
 As has been said 
 
 > “[^f30] The Lord of the Universe dwells in the Supreme Region of Vaikuṇṭha   along with Lakṣmī ,"  
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -1186,8 +1204,6 @@ As has been said
 **[[परेलोक|परे लोके]]** - श्रेष्ठवाद लोकवाद, **[[वैकुण्ठेतु|वैकुण्ठे तु]]** - [[वै कुन्तदल्लादरो|वैकुण्ठदल्लादरो]], **[[श्रियासार्धं|श्रिया सार्धम्]]** - लक्ष्मीदेवियॊडनॆ, **[[जग शृतिः|जगत्पतिः]]** - लोकनायकनाद, परमपुरुषनु, [[आस्ते|आस्ते - इरुत्तानॆ,]] ऎम्बदागियू (स्वामियु तन्न लीलाविभूतियाद ई जगत्तन्नॆल्ला व्यापिसिदवनागिद्दरू, तन्न नित्यविभूतियल्लि [[अय्यावताररूपदल्लि|अर्चावताररूपदल्लि]] हेगो हागॆ दिव्यमङ्गळविग्रहयुक्तनागि, तनगॆ तुम्बा प्रियराद नित्यमुक्तरिगॆ दिव्यानुभवगळन्नुण्टुमाडिरुवनॆम्बर्थवु).
 </details>
 
-
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > "ऒण्+++(=उज्ज्वल)+++-तॊडियाळ्+++(=केयूरा)+++ तिरु-मगळुम्,  
@@ -1197,17 +1213,20 @@ As has been said
 ऎऩ्ऱुम् सॊल्लुगिऱप् पडिये  
 </details>
 
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+"उज्ज्वलहस्तवलयायां श्रियां त्वयि चैव सुस्थितयोः" इति चोक्तरीत्या
+</details>
+
 <details><summary>English</summary>
 
 > " [^f31] Thou art ever with Lakṣmī  adorned with shining bracelets". 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 "ऒण्डॊडियाळ् तिरुमगळुम् नीयुमे निलानिऱ्प" वॆऩ्ऱुम् सॊल्लुगिऱप्पडिये 
 </details>
-
 
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
@@ -1232,10 +1251,14 @@ As has been said
 तिरुवनन्ताळ्वा नित्यपरनामवति शय्याविशेषे, शेष इत्यनन्तस्य
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पॆरिय-पिराट्टियारोडे+++(=उदारायाः←पिरान्)+++ कूडत् तॆळि+++(=शुद्ध)+++-विसुम्बिले+++(=खे)+++
+</details>
+
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+श्रीमहालक्ष्म्या सह निर्मले परमव्योम्नि
 </details>
 
 <details><summary>English</summary>
@@ -1251,7 +1274,6 @@ He dwells in the pure world of śuddhasattva ( nitya vibhūti) along with His gr
 
 पॆरियबिराट्टियारोडेगूडत् तॆळिविसुम्बिले
 </details>
-
 
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
@@ -1308,14 +1330,17 @@ He dwells in the pure world of śuddhasattva ( nitya vibhūti) along with His gr
 ऎऩ्गिऱप् पडिये  
 </details>
 
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+"याऽयोध्येत्यपराजितेति विदिता नाकं परेण स्थिता" इत्येवम्
+</details>
+
 <details><summary>English</summary>
 
 for instance, as is said, "It[^f32] is called Ayodhya and Aparajita and is beyond the world of svarga." 
 
 [^f32]: Srigunaratnakosa: 23
 </details>
-
-
 
 <details><summary>मूलम्</summary>
 
@@ -1344,7 +1369,6 @@ for instance, as is said, "It[^f32] is called Ayodhya and Aparajita and is beyon
 नाकं परेण, नाकस्योपरि।
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अयोध्यादि-शब्द-वाच्यम् आऩ कलङ्गाप्+++(=अविनाशि)+++ पॆरु-नगरिले  
@@ -1352,11 +1376,15 @@ for instance, as is said, "It[^f32] is called Ayodhya and Aparajita and is beyon
 कौषीतकि-ब्राह्मणादिगळिलेय् ओदप्पडुगिऱ +++(शेष-रूप-)+++पर्यङ्क-विशेषत्तिले
 </details>
 
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+अयोध्यादिशब्दवाच्यायामक्षोभ्यमहानगर्यां सहस्रस्थूणादिवाक्याम्नाते श्रीमहामणिमण्टपे कौषीतकिब्राह्मणाद्याम्नाते पर्यङ्कविशेषे
+</details>
+
 <details><summary>विश्वास-टिप्पनी</summary>
 
 तच् चाधिक-विस्तारात् त्रि-पाद्-विभूतिर् इत्य् उच्यते, परिपूर्णब्रह्मानुभवाधिकारे यच्च वर्णयिष्यते।
 </details>
-
 
 <details><summary>English</summary>
 
@@ -1422,11 +1450,15 @@ and is seated on a couch, as described in such places as the Koushitaki Brāhman
 [^20_4]: दिव्य श्रीवैकुण्ठदल्लि श्रीमन्नारायणनु [[बिजमाडिसिरुव|विजयमाडिसिरुव]] मण्टपक्कॆ साविर कम्भगळिवॆ ऎम्बदागि [[कौतकी ब्राह्मण|कौषीतकिब्राह्मण]]प्रमाणविदॆ ऎन्दु तिळिसुत्तारॆ. श्रीरङ्गक्षेत्रवु भूवैकुण्ठवॆन्दु निदर्शनमाडुवदक्कागि प्रपन्ननु देहावसानानन्तर हेगॆ होगि परमपद...
 </details>
 
-
 ### शेषः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 "सॆऩ्ऱाल्+++(=गमने)+++ कुडैय्+++(=च्छत्रम्)+++ आम्, इरुन्दाल् सिङ्गासनमाम्" ऎऩ्ऱुम्,  
+</details>
+
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+"गमने छत्रं भवति आसिकायां सिंहासनं भवति" इति
 </details>
 
 <details><summary>English</summary>
@@ -1434,7 +1466,6 @@ and is seated on a couch, as described in such places as the Koushitaki Brāhman
 The Lord is seated on the bed of the serpent called śeṣa  
 who is like an umbrella to the Lord when He moves about and like a throne whenever he is seated.  
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -1447,17 +1478,20 @@ who is like an umbrella to the Lord when He moves about and like a throne whenev
 इरुन्दाल् सिङ्गासऩमाम्, स्थिते सिंहासनंभवति.
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 +++(यामुनोक्तरीत्या)+++ “निवास-शय्यासन” ऎऩ्ऱुञ् चॊल्लुगिऱप् पडिये  
+</details>
+
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+"निवासशय्यासन" इति चोक्तरीत्या
 </details>
 
 <details><summary>English</summary>
 
 As has been described in "the Lord's abode, His bed, and His seat."  
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -1484,12 +1518,16 @@ As has been described in "the Lord's abode, His bed, and His seat."
 सर्व-विध-शरीरङ्गळाले अनुभवित्तु  
 </details>
 
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+सर्वदेशसर्वकालसर्वावस्थोचितानां सर्वविधकैङ्कर्याणां सर्वविधशरीरैरनुभवेन
+</details>
+
 <details><summary>English</summary>
 
 Śeṣa, the serpent, is ever bent on serving the Lord in all places, at all times, and in all situations and  
 enjoys rendering service of all kinds in varied embodied forms.  
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -1509,14 +1547,17 @@ enjoys rendering service of all kinds in varied embodied forms.
 सर्वविधशरीरकळाले “निवासशय्यासनपादुकांशुकोपधानवर्षातपवारणादिभिः। शरीरभेदैस्तव शेषतां गतैः” कैङ्कर्यङ्गळै यनुबवित्तु शेषत्व मे तऩक्कु निरूपकमागैयाले, शेषत्वोचितकैङ्कर्यभेदैश्शेष इत्यन्वर्थ नामप्राप्तमिति भावः- शय्या कस्मिन्नित्यत्राह.
 </details>
 
-
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 शेषत्वमे तऩक्कु निरूपकम् आगैयाले  
 "शेषऩ्" ऎऩ्ऱे तिरु-नामम् आम्-पडिय् आऩ  
 तिरुव्-अनन्ताऴ्वाऩ् आगिऱ  
 तिरुप्-पळ्ळि+++(=[शय्या-]प्रकोष्ठ)+++-मॆत्तैयिले+++(=मृदु-शय्यायाम्)+++
+</details>
+
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+शेषत्वस्यैव स्वनिरूपकत्वादन्वर्थशेषाभिधाने, श्रीमदनन्तसूरिरूपश्रीशय्याविशेषे
 </details>
 
 <details><summary>English</summary>
@@ -1540,6 +1581,11 @@ The Lord shines on the bed of Śeṣa as the Supreme.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वाऩ्-इळव्+++(=युव)+++-अरस् आय्क् कॊण्डु,  
+</details>
+
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+परमव्योमयुवराजरूपेण
 </details>
 
 <details><summary>English</summary>
@@ -1572,7 +1618,6 @@ The Lord shines as ever-youthful Sovereign of Heaven.
 परमपद युवराजः युवा कुमारः एष ब्रह्मलोकस्सम्राड्राजाधिराज इत्यादिकमिह भाव्यं
 </details>
 
-
 ### हितेच्छा
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1580,6 +1625,11 @@ The Lord shines as ever-youthful Sovereign of Heaven.
 ताऩ्+++(→भगवान्)+++ वाऴ्गिऱ वाऴ्वै  
 सर्वात्माक्कळुम् **अनुभवित्तु कृतार्थर् आग वेणुम्**  
 ऎऩ्ऱु **सहृदयऩ्** आय् इरुक्किऱव् इरुप्-पडिय् आग  
+</details>
+
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+विराजमानस्वपरिपाटीं सर्वात्मानोऽप्यनुभूय कृतार्था भवन्त्विति सहृदयतया स्थितस्य स्थितिं तां हेतुमवलम्ब्य
 </details>
 
 <details><summary>English</summary>
@@ -1636,13 +1686,17 @@ It is His gracious desire that all souls should enjoy His blissful state and att
 [^22_2]: **‘पेरिऩ्बम्’** - दॊड्डसुख, पेरिऩ्बत्त अन्दरॆ निरतिशयानन्दवन्नु हॊन्दिद, **‘अडियर् आऩ’** - दासभूतराद, **‘ऒक्क’** - समनागि.
 </details>
 
-
 ### कैङ्कर्ये योग्यता
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 **नित्यानुभवं पण्णुगिऱ**  
 अन्तम्-इल् पेर्+++(=पॆरु)+++-इऩ्बत्त्-अडियर् आऩ नित्य-सूरिगळ् ओड्+++(=सह)+++ ऒक्कत्+++(=इव)+++  
 ताऩुम्+++(→जीवन्)+++ स्वामि-कैङ्कर्यत्तुक्कु स्व-रूप--योग्यतैयालेय् इट्टुप् पिऱन्दु-वैत्तु+++(=स्थापयित्वा)+++
+</details>
+
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+नित्यानुभवं कुर्वाणैरनन्तमहानन्ददासैर्नित्यसूरिभिः सह अविशेषेण स्वरूपयोग्यतया (दायस्येव) स्वामिकैङ्कर्यस्य स्वयमपि सहजप्राप्त्यर्हेऽपि
 </details>
 
 <details><summary>English</summary>
@@ -1700,11 +1754,15 @@ The Jīva is thus entitled, by his essential nature, to the service of His Maste
 
 अनादि-मायैयाले सुप्तऩ् आय्  
 </details>
+
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+अनादिमायया सुप्ते,
+</details>
 <details><summary>English</summary>
 
 But sunk in the sleep of beginningless Maya, 
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -1792,7 +1850,6 @@ But sunk in the sleep of beginningless Maya,
 (सा।सं। इट्टुप् पिऱन्दु वैत्तु, अंशभाक्त्वेन उत्पन्नस्सन् स्थित्वा। अनादिमायैयाले इत्यादि, यथावत्॥
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > “अनेक-जन्म-साहस्रीं  
@@ -1801,6 +1858,11 @@ But sunk in the sleep of beginningless Maya,
 वासना-रेणु-कुण्ठितः”  
 
 ऎऩ्गिऱप् पडिये 
+</details>
+
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+"अनेकजन्मसाहस्रीं संसारपदवीं व्रजन् । मोहश्रमं प्रयातोऽसौ वासनारेणुकुण्ठितः ॥" इत्युक्तरीत्या
 </details>
 
 <details><summary>English</summary>
@@ -1812,7 +1874,6 @@ As has it been said,
 [^f33]: Viṣṇu  Purāṇa: 6-7.10
 
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -1836,7 +1897,6 @@ As has it been said,
 [^23_2]: वि. पु. ६.७.१०; “[[मोहाम्|मोहश्रमम्]]” ऎन्दु पाठान्तरवुण्टु.
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्रकृतिय् आगिऱ पाऴिले+++(=मरौ)+++  
@@ -1844,11 +1904,15 @@ As has it been said,
 पल पिऱप्पुम् पिऱन्दु  
 </details>
 
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+प्रकृतिरूपे मरुकान्तारे निपत्य धावं धावं बहूनि जन्मानि प्राप्य
+</details>
+
 <details><summary>English</summary>
 
 he has fallen into the wilderness of matter (prakṛti), has had repeated births in quick succession, 
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -1877,7 +1941,6 @@ he has fallen into the wilderness of matter (prakṛti), has had repeated births
 प्रयोजन मलभमानः।
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तट्टित् +++(→स्खलित्वा)+++,  
@@ -1885,6 +1948,11 @@ he has fallen into the wilderness of matter (prakṛti), has had repeated births
 अऴुक् कडैन्द्+++(=मथित्वा)+++ ऒळिय्+++(=प्रभा)+++ अऴिन्दप्+++(=नष्ट्वा)+++ पडियाले  
 
 तत्त्व-हित-विषयम् आय् यथावत्-प्रकाश-रहितऩ् आय् निऱ्क;+++(5)+++
+</details>
+
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+पुरुषार्थमनासाद्य आवलम्बमलब्ध्वा मालिन्यमुपेत्य ज्ञानहान्या तत्त्वहितविषययथावत्प्रकाशरहिते सति —
 </details>
 
 <details><summary>English</summary>
@@ -1963,7 +2031,6 @@ has lost the primary aim of existence, has found no comfort or consolation, has 
 [^24_3]: **‘अऴुक्कडैन्दु’** - मालिन्य हॊन्दि, रागद्वेषसुखदुःखाक्रान्तनागि ऎम्ब भाववु. **‘ऒळियऴिन्द पडियाले’** - स्वाभाविकवागि स्वयं प्रकाशवाद धर्मभूतज्ञानक्कॆ कर्ममूलक सङ्कोचवुण्टादुदरिन्द.
 </details>
 
-
 ## व्याध-वर्धित-राजकुमारः
 <details><summary>English</summary>
 
@@ -1981,6 +2048,11 @@ The parable of the prince brought up by huntsmen.
 ऒरु राजा अन्तःपुरत्त् उडऩे  
 वेट्टैक्कुच् चॆऩ्ऱु-विळैयाट्टिले सक्तऩाऩ्  
 अव् अळविले+++(=[काल]माने)+++ वार्त्तैय् अऱिवदऱ्कु मुऩ्बे+++(=प्राक्)+++ वऴि तप्पिऩ राजकुमारऩ्  
+</details>
+
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+यथा कस्मिंश्चिद्राज्ञि अन्तःपुरेण सह मृगयार्थं निष्क्रम्य मृगयाविहारे विशेषसक्ते जाते भाषाज्ञानात्प्रागेव मार्गाद् भ्रष्टो राजकुमारो
 </details>
 
 <details><summary>English</summary>
@@ -2053,6 +2125,11 @@ The condition of the Jīva  in saṁsāra has been aptly described in the follow
 एद्-एऩुम्+++(=कश्-चित्)+++ ऒरु कुरुच्चियिले वळर+++(=वर्धमाने सति)+++, 
 </details>
 
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+ग्रहीतृजनहस्तगतशिशुः सन् यस्मिन् कस्मिंश्चित् कुटीरे वर्धमानो
+</details>
+
 <details><summary>English</summary>
 
 and was brought up in a hamlet by tribesmen who found him wandering about (helpless). 
@@ -2082,7 +2159,6 @@ and was brought up in a hamlet by tribesmen who found him wandering about (helpl
 एदेऩुमॊरु कुऱिच्चियिले वळर्, यस्या
 कस्याञ्चित्कुट्यां प्रविश्य।
 </details>
-
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2153,7 +2229,6 @@ As he grew older, he identified himself with the people who brought him up and t
 > "I was brought up by sages and he was brought up by tanners. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 “माताप्येका पिताप्येको मम तस्य च पक्षिणः । अहं मुनिभिरानीतस्सचानीतो गवाशनैः ॥ 
@@ -2176,7 +2251,6 @@ As he grew older, he identified himself with the people who brought him up and t
 गवाशनाः, किराता:.
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > अहं मुनीनां वचनं शृणोमि  
@@ -2185,6 +2259,11 @@ As he grew older, he identified himself with the people who brought him up and t
 > संसर्गजा दोषगुणा भवन्ति ॥” 
 
 ऎऩ्गिऱप् पडिये वेडुवच्+++(=निषाद)+++ चेरियिल्+++(=कुग्रामे)+++  
+</details>
+
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+इत्युक्तरीत्या व्याधश्रेणीस्थशुकवत्
 </details>
 
 <details><summary>English</summary>
@@ -2226,11 +2305,15 @@ As he grew older, he identified himself with the people who brought him up and t
 [^27_2]: **‘[[वक्किवैत|पऴक्किवैत्त]]’** - अभ्यास माडिसिद; **‘[[पाशुरमे|पासुरमे]]’** - वाक्के, भाषॆये.
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अवर्गळ् पऴक्कि वैत्त पा-सुरमे+++(=भाषां)+++  
 तऩक्कुप् पा-सुरम् आय्
+</details>
+
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+तदभ्यासितां वाणीमेव स्ववाणीत्वेन
 </details>
 
 <details><summary>English</summary>
@@ -2286,12 +2369,16 @@ learnt their language as if it were his own and,
 यथा भवेत्तथा स्थित:.
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अवर्क्कुप् पिऱन्दवर्गळैप् पोलेय्  
 अवर्गळ् ऊणुम् वृत्तिय् उमे  
 तऩक्कूणुम् वृत्तियुम् आय्,
+</details>
+
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+तदौरसवत् तद्भक्ष्यजीविके (वृत्ती) एव स्वभक्ष्यजीविकात्वेन श्रयन्
 </details>
 
 <details><summary>English</summary>
@@ -2325,12 +2412,16 @@ like their own sons, ate their food and lived their life.
 राज्यपालनाचारोपनयनादि संस्कारेषुच।
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तऩ् पिऱविक्क् उरिय+++(=योग्य)+++ भोगङ्गळिलुम्,  
 आचार-संस्कारादिगळिलुम्  
 पुदियद् उण्णादे  
+</details>
+
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+स्वजात्युचितेषु भोगेषु आचारसंस्कारादिषु च प्राथमिकज्ञानेनापि शून्यो
 </details>
 
 <details><summary>English</summary>
@@ -2373,12 +2464,16 @@ Without knowing anything about the enjoyments, the code of conduct and the tradi
 पुदियदुण्णादे, शबरत्वाभिमानानु गुणान्नभक्षण॥।
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 राज-भोग-विरुद्धङ्गळ् आऩ  
 जुगुप्सित-विषयङ्गळिले  
 तऩक्कुप् पेऱुम्+++(=लाभम्)+++ इऴवुम्+++(=हानिम्)+++ हर्ष-शोकङ्गळुम् आय्,
+</details>
+
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+राजभोगविरुद्धेषु जुगुप्सितविषयेषु स्वस्य लाभहानिभ्यां हर्षशोकौ आवहन्,
 </details>
 
 <details><summary>English</summary>
@@ -2492,7 +2587,6 @@ Though there were some wise and sage-like men who knew him as a prince, he was n
 [^28_5]: **‘पेऱुम्’** - लाभ, **‘इऴवुम्’** - नष्ट.
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इप्-पडि भ्रान्ति-सिद्ध शबरत्वाद्य्-अवस्थैयोडे  
@@ -2500,6 +2594,11 @@ Though there were some wise and sage-like men who knew him as a prince, he was n
 उत्तर-जन्मङ्गळिलुम्  
 ऒरु योग्यतै पॆऱ+++(=लाभ)+++-विरग्+++(=कारणम्)+++ इल्लादप् पडियाय्त्  
 तट्टुप्+++(→स्खालित्यम्)+++ पट्टु
+</details>
+
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+एवं भ्रान्तिसिद्धशबरत्वाद्यवस्थया सह यावज्जीवं वर्तने उत्तरजन्मस्वपि योग्यताप्राप्तिविषये उपायशून्यः प्रतिबद्धपुरुषार्थश्चावतिष्ठेत
 </details>
 
 <details><summary>English</summary>
@@ -2600,7 +2699,6 @@ and lived like a savage without even the means of being born in a better life af
 तट्टुप्पट्टु, प्रतिबद्धस्सन्।
 </details>
 
-
 ### देहात्माभिमान-सादृश्यम्
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2609,6 +2707,11 @@ and lived like a savage without even the means of being born in a better life af
 इवऩुम् देहात्माभिमानादिगळाले  
 तऩ्ऩ् उरुक्+++(=योग्यताम्)+++ कॊडुत्तु,  
 वेऱ्ऱ्+++(=अन्य)+++ उरुक् कॊण्डु निऱ्क,  
+</details>
+
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+तथाऽस्मिन्नपि देहात्माभिमानादिभिः स्वस्वरूपं हित्वा पररूपमारोप्य स्थिते सति
 </details>
 
 <details><summary>English</summary>
@@ -2684,7 +2787,6 @@ Such was the condition of the prince who lost his real character and acquired a 
 ई विधवागि जीवात्मनु तन्न स्वरूपक्कॆ [[योग्यवा|योग्यवाद]] मत्तु ऋजुवाद [[मातृवन्नु|मार्गवन्नु]] हेगॆ त्यजिसि, स्वामिय अनुग्रहक्कॆ पात्रनागि पुत्रभावदल्लिरुवनु हेगॆ स्वामिय निग्रहक्कॆ पात्रनागि [[दुर्दॆकॆयन्नु|दुर्दशॆयन्नु]] हॊन्दुवनॆम्बुवदन्नु ई अमोघवाद राजकुमारदृष्टान्तदिन्द बोधिसिदवरागि, इन्नू अन्तह जीवने हेगॆ इन्तह दुरवस्थॆयन्नु कळदुकॊण्डु सद्गुरुवन्नु हॊन्दि, सद्विषयगळल्लि रुचियुळ्ळवनागि, सदुपदेश हॊन्दि पुनः स्वामिकृपॆगॆ पात्रनागि स्वस्वरूप-[[परस्प रूपगळन्नु|परस्वरूपगळन्नु]] तिळिदवनागि निरतिशयानन्दवन्नु हॊन्दि स्वामि-[[कैङ्करदल्लि|कैङ्कर्यदल्लि]] निरतनागुवनॆम्बुवदन्नू आमेलॆ हेळिद राजकुमार-[[निदरनदिन्दलॆ|निदर्शनदिन्दले]] समर्थन माडि व्यक्तपडिसुत्तारॆ.
 </details>
 
-
 ### प्रत्यभिज्ञा, करुणा
 <details><summary>विजय-राघवः (क) - अवतारिका [यान्त्रिकम्]</summary>
 
@@ -2697,6 +2799,11 @@ Such was the condition of the prince who lost his real character and acquired a 
 जाति विशेषत्तैय् अऱिवार् सिल धार्मिकर्  
 ऒरु विरगालेय्+++(=उपायिअन्)+++  
 इवऩै मीट्कप्+++(=प्रत्यानयनं)+++ पॆऱ्ऱु+++(=प्राप्य)+++ अभिमानिक्कव् 
+</details>
+
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+यथा तस्य राजकुमारस्य लक्षणादिभिर्जातिविशेषमभिजानन्तः केचन धार्मिकाः केनचिदुपायेनैनं वशीकृत्य अभिमानं कृत्वा
 </details>
 
 <details><summary>English</summary>
@@ -2758,11 +2865,15 @@ In the case of the prince (of the parable) some generous benefactors who were aw
 वऴि विलक्कि+++(=निष्कास्य)+++
 </details>
 
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+अस्याऽऽगन्तुकं जात्यन्तराभिमानं निराकृत्य
+</details>
+
 <details><summary>English</summary>
 
 They removed from his mind his false identification of himself with the tribesmen
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -2828,6 +2939,11 @@ They removed from his mind his false identification of himself with the tribesme
 विरगु+++(=उपायं)+++ सॆय्दु, 
 </details>
 
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+दृष्टादृष्टसंस्कारादिभिरुत्तरोत्तरभोगतदुपाययोग्यतापादकमुपायं कृत्वा
+</details>
+
 <details><summary>English</summary>
 
 and by discipline and training, physical and spiritual, enabled him to become gradually fit for princely enjoyments and the means of attaining them.
@@ -2880,11 +2996,15 @@ and by discipline and training, physical and spiritual, enabled him to become gr
 [^33_1]: **‘स्वजाति’** - क्षत्रियजाति. उपदेशवु अनुष्ठानविल्लदॆ प्रयोजनकारियागुवदल्लवादुदरिन्द उपदेशिकनल्लि उपदेशमात्रवल्लदॆ अनुष्ठानवू इरबेकॆम्ब अभिप्रायवु.
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इवऩुक्कु स्वजात्य्-अनुरूपम् आऩ गुण-वृत्तङ्गळैत्  
 तङ्गळ् उपदेशानुष्ठानङ्गळाले कुडिप्+++(=कुलम्)+++ पुगुरव्+++(=प्रवेश)+++ इट्टु
+</details>
+
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+अस्मिन् स्वजात्यनुरूपाणि गुणवृत्तानि स्वोपदेशानुष्ठानाभ्यां सुस्थिरं निवेश्य
 </details>
 
 <details><summary>English</summary>
@@ -2922,11 +3042,15 @@ They made him realise, both by precept and by example, what befitted him as a pr
 तङ्गळुपदेश अनुष्ठानङ्गळाले, आत्मीयोपदेशानुष्ठानैः.
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इवऩुक्कु अनेक-दोष-दुष्टङ्गळ् आऩ  
 शबरादि-भोग्य--क्षुद्र-विषयङ्गळैय् अरुवरुप्प्+++(=जुगुप्सां)+++ इत्तु,
+</details>
+
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+अस्यानेकदोषदुष्टेषु शबरादिभोग्यक्षुद्रविषयेषु जुगुप्सामुपजनय्य
 </details>
 
 <details><summary>English</summary>
@@ -2938,7 +3062,6 @@ and thus rendered him capable of hating the mean and gruesome enjoyments of sava
 
 इवऩुक्कु अनेकदोषदुष्टङ्गळाऩ शबरादि भोग्यक्षुद्रविषयङ्गळै यरुवरुप्पित्तु,
 </details>
-
 
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
@@ -2964,12 +3087,16 @@ and thus rendered him capable of hating the mean and gruesome enjoyments of sava
 (सा।सं।) अऱुवऱुप्पित्तु जुगुप्साविषयान्कृत्वा ।
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 राजादि-भोग्यङ्गळ् आऩ अतिशयित-पुरुषार्थङ्गळै  
 आय्न्द्+++(=विचार्य)+++ ऎडुक्क-वल्ल+++(=बल्ल)+++  
 अळव्+++(=मान)+++-उडैमैयैय् उण्डाक्कि निऱुत्तुमाप् +++(=स्थापनं)+++ पोले 
+</details>
+
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+राजादिभोग्यानामतिशायितपुरुषार्थानां विवेचनपूर्वकोपादानप्रयोजकं ज्ञानमुत्पाद्य स्थापयेयुः,
 </details>
 
 <details><summary>English</summary>
@@ -3023,7 +3150,6 @@ and created in him the power of discrimination by which he could choose and pref
 [^34_4]: **‘अळवुडैमै’** - सामर्थ्यवुळ्ळ ज्ञानवन्नु.
 </details>
 
-
 ### जीवय् आचार्योपदेशादि
 
 <details><summary>English</summary>
@@ -3037,6 +3163,11 @@ The applicability of the parable to the Jīva.
 पित्रादि-मुखेन नॊडित्तु+++(=भाषित्वा / त्वरयित्वा)+++
 </details>
 
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+तथा इममात्मानं केषुचित् धार्मिकेषु पित्रादिमुखेन संभाष्य,
+</details>
+
 <details><summary>English</summary>
 
 In the same way, some generous benefactors who are introduced to the Jīva   
@@ -3047,7 +3178,6 @@ by parents and the like
 
 इव्वात्मावुक्कु सिल धार्मिकर् पित्रादिमुखेन नॊडित्तु
 </details>
-
 
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
@@ -3083,7 +3213,6 @@ by parents and the like
 [^35_1]: **‘नॊडित्तु’** - शीघ्रदल्लि.
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > “पुमान् न देवो न नरो  
@@ -3092,6 +3221,11 @@ by parents and the like
 भूपैते कर्म-योनयः ॥” 
 
 ऎऩ्गिऱ पडिये उरु+++(=रूप)+++ वियन्दव्+++(=इतर)+++ इन्-निलैमैयैय् उणर्त्ति+++(=अवगमय्य)+++
+</details>
+
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+इत्युक्तरीत्या देहविलक्षणैतत्स्वरूपस्थितिं प्रबोध्य
 </details>
 
 <details><summary>English</summary>
@@ -3141,10 +3275,14 @@ help him realise that [^f34] “the soul is neither God nor man nor beast nor tr
 [^36_2]: **‘उरु वियन्दविन् निलैमैयै युणर्त्ति’** - ‘उरु’ शरीरक्किन्तलू, ‘वियन्द’ विलक्षणवाद, ‘इन्निलैमैयै’ ई स्थितियन्नु (जीवात्मन स्वरूपस्थितियन्नु), ‘उणर्त्ति’ ज्ञपिसिकॊट्टु (उपदेशिसि).
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अदुक्कु अनुरूपम् आऩ पुरुषार्थ--तद्-उपायङ्गळिले अन्वयिक्कल् आम् पडि विरगु सॆय्दु,
+</details>
+
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+तदनुरूपपुरुषार्थतदुपायेष्वन्वयोपपादकमुपायं कृत्वा
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3170,6 +3308,11 @@ help him realise that [^f34] “the soul is neither God nor man nor beast nor tr
 उडम्बु +++(आत्मभावत्तै)+++ तिऩ्ऩार् पडिय् अऩ्ऱिक्के+++(=इतर)+++  
 ऒरु वॆळिच्+++(=प्रभा)+++-चिऱप्प्+++(=विशेष)+++-उडैयार्क्कु वरुम्  
 गुण-वृत्तङ्गळैय् उण्डाक्कि
+</details>
+
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+देहकबलीकृतस्वरूपत्वदशाहानपूर्वकं प्रकाशातिशयविशेषसंपन्नानां संभवन्ति गुणवृत्तान्युत्पाद्य
 </details>
 
 <details><summary>English</summary>
@@ -3235,11 +3378,15 @@ They enable him to understand that the soul is different from the body and adopt
 हेयोपादेय-विभाग-क्षमऩुम् आक्कि निऱुत्तिऩव् अळविले+++(=माने)+++,  
 </details>
 
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+हेयोपादेयविभागक्षमं कृत्वा स्थापितवत्सु सत्सु
+</details>
+
 <details><summary>English</summary>
 
 and they bring him to a position in which he is capable of distinguishing between what should be rejected and what is worthy of adoption, 
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -3284,7 +3431,6 @@ and they bring him to a position in which he is capable of distinguishing betwee
 [^37_5]: **‘हेयोपादेय’** - यावुदु हेयवु, यावुदु उपादेय (परिग्रहिसतक्कद्दु). देहसम्बन्धवादुदॆल्ला तुच्छवादुदरिन्द हेयवादुदु, आत्मसम्बन्धवादुदॆल्ला उपादेयवादद्दु.
 </details>
 
-
 ### योग्यता-वृद्धिः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -3293,8 +3439,12 @@ and they bring him to a position in which he is capable of distinguishing betwee
 अळव्-उडैमैयैयुम् नेर्-आगक्-कण्डु  
 </details>
 
-<details><summary>English</summary>
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
 
+इदमीयां प्राथमिकस्थितिं धार्मिकविशेषसहवासप्रभवां योग्यतां बुद्धिमत्तां च स्वयं साक्षात्कृत्य
+</details>
+
+<details><summary>English</summary>
 
 Now in the parable, on seeing for themselves the prince's innate fitness, the transformation wrought in him by some worthy men and his intelligence,  
 </details>
@@ -3384,7 +3534,6 @@ Now in the parable, on seeing for themselves the prince's innate fitness, the tr
 [^38_11]: मन्त्रराजपदस्तोत्र.
 </details>
 
-
 ### देशिक-समागमः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -3392,12 +3541,16 @@ Now in the parable, on seeing for themselves the prince's innate fitness, the tr
 ताङ्गळुम् कारुणिकोत्तमर् आय् इरुप्पार् सिल देशिकर्  
 </details>
 
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+परमकारुणिकेन परमशेषिणा प्रेरितैः स्वयं च कारुणिकोत्तमैः सद्भिः कैश्चिद्देशिकैः
+</details>
+
 <details><summary>English</summary>
 
 some teachers being directed by the Supreme Master who is all compassion  
 and being themselves highly compassionate  
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -3439,8 +3592,6 @@ and being themselves highly compassionate
 <details><summary>विजय-राघवः (क) [यान्त्रिकम्]</summary>
 </details>
 
-
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > “ईश्वरस्य च सौहार्दं  
@@ -3451,6 +3602,11 @@ and being themselves highly compassionate
 ह्य् आचार्य-प्राप्ति-हेतवः ।”  +++(5)+++
 
 ऎऩ्गिऱप् पडिये नेर्-पट्टु,
+</details>
+
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+इत्युक्तरीत्या यदृच्छया सन्निधाय
 </details>
 
 <details><summary>English</summary>
@@ -3509,6 +3665,11 @@ these **are** six causes that lead to the acquisition of an ācārya."
 पिऱवियैय् उणर्त्ति+++(=अवगमय्य)+++
 </details>
 
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+यथा तस्य राजकुमारस्य कैश्चित् राजान्तरङ्गैर्यदृच्छया सन्निधाय जन्मतत्त्वमवगमय्य
+</details>
+
 <details><summary>English</summary>
 
 (See previous section)
@@ -3556,11 +3717,15 @@ these **are** six causes that lead to the acquisition of an ācārya."
 अस्यपिऱवियैयुणर्त्ति, राज्ञस्सकाशादुत्पत्तिं ज्ञापयित्वा.
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 मेल्-उळ्ळ प्रियतमङ्गळैयुम्  
 हिततमङ्गळैयुऩ् **तॆळिवित्तु**
+</details>
+
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+भावीनि प्रियतमानि हिततमानि च विशदं ज्ञापयित्वा
 </details>
 
 <details><summary>English</summary>
@@ -3604,12 +3769,16 @@ these **are** six causes that lead to the acquisition of an ācārya."
 मेलुळ्ळ प्रियङ्गळैयुम् हितङ्गळैयुम् तॆळिवित्तु, यौवराज्यादि प्रियाणि स्वर्गादि साधनयागादि हितानि च सम्भयन्ति ज्ञापयित्वा.
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ऒरु विरगालेय् अन्द राजावुक्कुम्  
 राजकुमारऩुक्कुम्  
 परस्पर-संश्लेषाकाङ्क्षैयैय् उत्तम्भिक्कुमाप् पोलेय्  
+</details>
+
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+केनचिदुपायविशेषेण तस्य राज्ञो राजकुमारस्य च परस्परसंश्लेषाकाङ्क्षोत्तम्भ्येत
 </details>
 
 <details><summary>English</summary>
@@ -3667,6 +3836,11 @@ So also with the Jīva  .
 ऎऩ्ऱुम् 
 </details>
 
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+तथाऽस्यापि "नायं देवो न मर्त्यो वा न तिर्यक् स्थावरोऽपि वा । ज्ञानानन्दमयस्त्वात्मा शेषो हि परमात्मनः ॥" इति,
+</details>
+
 <details><summary>English</summary>
 
 As the śāstras say,  
@@ -3677,7 +3851,6 @@ Its essential nature is knowledge and bliss
 and it is entirely dependent on the Supreme Being  
 > and exists solely for His purposes (Śeṣa)" 
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -3716,13 +3889,17 @@ and it is entirely dependent on the Supreme Being
 सूऴ्न्दबुवऩि, तदावृतभुवन।
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > “दासभूतास् स्वतस् सर्वे  
 ह्यात्मानः परमात्मनः” 
 
 ऎऩ्ऱुम् प्रमाणङ्गळ् सॊल्लुगिऱप् पडिये
+</details>
+
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+"दासभूताः स्वतः सर्वे ह्यात्मानः परमात्मनः" इत्येवं च प्रमाणैः प्रतिपादितदिशा,
 </details>
 
 <details><summary>English</summary>
@@ -3747,7 +3924,6 @@ and again,
 [^42_2]: **‘अऩ्ऩ’** - आगताने हुट्टिद. ई अभिप्रायद साम्यवन्ने वाल्मीकिमहर्षियु बहुस्वारस्यवागि व्यक्तपडिसिरुत्तारॆ. सीतॆयु आञ्जनेयन मूलक कळुहिसिकॊट्ट मणिरत्नवन्नु नोडि श्रीरामनु सुग्रीवनन्नु कुरितु हेळुत्तानॆ - “यथा धेनुः स्रवत्येषा स्नेहाद् वत्सस्य दर्शने” (वा.रा. सुन्दरकाण्ड).
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पॊङ्ग्+++(=वृद्ध)+++-ओदं+++(=समुद्र)+++ सूऴ्न्द+++(=परिवृत्त)+++  
@@ -3755,6 +3931,11 @@ and again,
 अङ्ग्-आदुञ्+++(=किञ्चिद्)+++ सोरामेय्+++(=क्षरणं विना)+++ आळ्गिऩ्ऱ  
 सॆङ्-गोल्-उडैय श्रियः-पति नारायणऩ् उडऩे  
 +++(सहोदरवत्)+++ कुडल्+++(=intestine)+++ तुवक्कैत्+++(=सम्बन्धम्)+++ **तॆळिवित्तु**
+</details>
+
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+जृम्भमाणसमुद्रपरिवृतां भुवं परमाकाशलोकं च निश्शेषं परिपालयता सत्प्रभुणा श्रियः पत्या नारायणेन सह स्वाभाविकसहजसंबन्धं विशदं ज्ञापयित्वा
 </details>
 
 <details><summary>English</summary>
@@ -3820,6 +4001,11 @@ His gurus reveal to the Jīva the intimate relation existing between him and Nā
 इवऩुक्कु तत्-प्राप्त्य्-उपायङ्गळिले मुयऩ्ऱु+++(=उद्यम्य)+++,  
 </details>
 
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+अस्य तत्प्राप्त्युपायेषु प्रयत्य
+</details>
+
 <details><summary>विश्वास-टिप्पनी</summary>
 
 कृपा-बाहुल्याद् आचार्याणाम् एवाधिक उद्यमः!
@@ -3830,12 +4016,10 @@ His gurus reveal to the Jīva the intimate relation existing between him and Nā
 These gurus try earnestly to help the Jīva   attain the Lord 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 इवऩुक्कु तत्प्राप्त्युपायङ्गळिले मुयऩ्ऱु,
 </details>
-
 
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
@@ -3913,13 +4097,16 @@ These gurus try earnestly to help the Jīva   attain the Lord
 [^43_2]: **‘मिगुदि’** - हॆच्चु, **‘कुऱैवु’** - कम्मि, **‘अऱ’** - इल्लदहागॆ; अन्दरॆ तुम्बा विस्तारवागियू, तुम्बा ह्रस्ववागियू इल्लदॆ ऎम्ब भाववु.
 </details>
 
-
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इवऩ् पॆऱुगिऱ+++(=लभ्यमान)+++ पेऱे +++(=लाभ)+++    
 तङ्गळुक्कुप् पॊऩ्ऩ्+++(=स्वर्ण)+++-उलगैयुम्, भुवनि मुऴुवदैयुम्+++(=पूर्णम्)+++  
 आळुगैय् आग **उगन्दु**+++(=तुष्ट्वा)+++
+</details>
+
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+एतल्लभ्यं पुरुषार्थमेव स्वस्य कृत्स्नदिव्यविभूतिलीलाविभूतिपालनरूपमभिनन्द्य,
 </details>
 
 <details><summary>English</summary>
@@ -3968,7 +4155,6 @@ and feel that his attainment of the glory of mokṣa  would give them as much de
 [^44_4]: **सम्बन्ध** - शेषिशेषसम्बन्ध. परमात्मनिगू जीवनिगू नवविध सम्बन्धगळन्नु शास्त्रवु बोधिसुत्तदॆ. अवु यावुवॆन्दरॆ - (१) पिता-पुत्र, (२) रक्षक-रक्ष्य, (३) शेषि-शेष, (४) भर्तृ-भार्या, (५) ज्ञातृ-ज्ञेय, (६) स्वामि-स्व, (७) आधाराधेय, (८) शरीरी-शरीर, (९) **भोक्तृ-भोग्य** - हीगॆ ऒम्भत्तु विध सम्बन्धगळू.
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अद्-अडिय्-आग अऩ्ऱ्-ईऩ्ऱ+++(→तद्दिने)+++  
@@ -3977,6 +4163,11 @@ and feel that his attainment of the glory of mokṣa  would give them as much de
 इद्-देशिकर् इव्व्-आत्मावुक्कु  
 अज्ञान-संशय-विपर्ययङ्गळ् तीर-वेण्डुम् ऎऩ्ऱु  
 मिगुदि+++(=अधिक)+++-कुऱैव्+++(=न्यून)+++-अऱच्+++(=इतर)+++ सुरक्कुम् **पा+++(=पाट्)+++-सुरङ्गळैक् कॊण्डु** 
+</details>
+
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+तन्मूलकं तदात्वप्रसूतवत्सगोचरवात्सल्यशालिक्षीरक्षरणोद्यतधेनुन्यायेन एभिर्देशिकैः (देशिकीभूयेत्यर्थः) अस्य जीवात्मनोऽज्ञानसंशयनिवृत्तिमभिसन्धाय अनतिविस्तरसंक्षेपम् उच्यमानैः (आविर्भाव्यमानैः) वचनैः
 </details>
 
 <details><summary>English</summary>
@@ -4056,12 +4247,16 @@ They have as much love to him as the cow to its calf on the day of its birth whe
 [^45_1]: “पिता च रक्षकः शेषी भर्ता ज्ञेयो रमापतिः । स्वाम्य् आधारो ममात्मा च भोक्ता चाद्यो मनुर् हरेः ॥” ऎम्ब श्लोकदल्लि हेळल्पट्टिवॆ. अचित्तिन **स्वरूप** - जडत्व, पराक्त्व (अन्दरॆ इतररिगेने प्रकाशवागिरुवदु). अचित्तिन **स्वभाव** - परिणामित्व.
 </details>
 
-
 ## ज्ञातव्याः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 +++(यामुन-स्तोत्र-रत्नोक्त-- विष्णुपुरा-णकृत्-पराशर-प्रशंसोक्त)+++  
 “तत्त्वेन यश् चिद्-अचिद्-ईश्वर--तत्-स्वभावे”त्य्-आदि-गळिऱ् ‌पडिये  
+</details>
+
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+"तत्त्वेन यश्चिदचिदीश्वरतत्स्वभाव" इत्याद्युक्तरीत्या
 </details>
 
 <details><summary>English</summary>
@@ -4083,10 +4278,14 @@ As stated in the śloka -
 [^46_1]: **‘त्याज्य’** - अल्पास्थिरवादुदरिन्द बिडतक्कवु; **‘उपादेय’** - नित्यस्थिरवादुदागि परिग्रहिसतक्कद्दु.
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ईश्वरऩ्-उडैयवुम् ईशितव्यङ्गळ्-उडैयवुम् स्व-रूप--स्व-भाव--संबन्धङ्गळुम्,  
+</details>
+
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+ईश्वरस्येशितव्यानां च स्वरूपस्वभावसंबन्धाः
 </details>
 
 <details><summary>English</summary>
@@ -4095,7 +4294,6 @@ As stated in the śloka -
 the true nature of the Lord who is the ruler of sentient and non-sentient things that are ruled by Him,  
 of their respective character and of their mutual relations to one another,  
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -4143,12 +4341,16 @@ of their respective character and of their mutual relations to one another,
 ई आचार्यरुगळु उपादेयवादवुगळन्नु [[उपवादिसि|उपपादिसि]] शिष्यनिगॆ तिळिसुवदेनो न्यायवु. हेयवादुदन्नू [[अल्पारवादुदन्नू|अल्पास्थिरवादुदन्नू]] एतक्कॆ तिळिसबेकु? मत्तु ईश्वरप्राप्ति हेगॆ? अदरिन्द फलवेनॆम्बुवदन्नेनो तिळिसुवदु न्यायवु, आदरॆ [[तत्पाप्तिगॆ|तत्प्राप्तिगॆ]] विरोधिगळागि परिणमिसुववुगळन्नु कुरितु आचार्यनु एकॆ तिळिसबेकु, शिष्यनु एकॆ ग्रहिसबेकु ऎम्ब आक्षेपवु तोरबहुदु. त्याज्यवादवुगळावुवु, [[माविरोधिगळावुवु|मोक्षविरोधिगळावुवु]], अवु एतक्कॆ विरोधिगळु, एतक्कॆ त्याज्यगळु ऎन्दु तिळिदुदल्लदॆ, प्राप्तिगॆ अनुकूलवादवुगळ मत्तु उपादेयवादवुगळ माहात्म्यवु चन्नागि अवगाहनॆगॆ बरलारद प्रयुक्त अवश्यवागि ज्ञातव्यगळु ऎम्ब भावनॆयु...
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 भोगापवर्गङ्गळुम्,  
 त्याज्योपादेयङ्गळ् आऩ इवऱ्ऱिऩ्-उडैयव्-उपायङ्गळुम्,  
 अवऱ्ऱिऩ् गति-प्रकारङ्गळुम्,  
+</details>
+
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+भोगापवर्गौ त्याज्योपादेयैतदुपायाः एषां गतिप्रकाराः
 </details>
 
 <details><summary>English</summary>
@@ -4158,7 +4360,6 @@ and of release from that bondage
 and of the respective means for attaining them (one to be rejected and the other to be adopted),  
 of the routes by which the soul travels to its destined abodes  
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -4191,13 +4392,16 @@ of the routes by which the soul travels to its destined abodes
 [^48_1]: **‘प्रतितन्त्रसारोद्धारेण’** - प्रतितन्त्रवॆन्दरॆ नम्म सिद्धान्तक्केने असाधारणवाद अर्थवु; अन्तह नम्म सिद्धान्तार्थवन्नॆल्ला सारवत्तागि उपपादनॆ माडुवदर मूलकवागि ऎम्ब तात्पर्यवु.
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 उक्तानुक्तङ्गळ् आऩ मोक्ष-विरोधिगळ् आगिऱ +++(अत्रानुक्ता)+++ इव्व्-अर्थङ्गळ्,  
 मुमुक्षुव् आऩ इव्व्-आत्मावुक्कु ज्ञातव्यङ्गळ्.  
 </details>
 
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+उक्तानुक्ता मोक्षविरोधिन इत्येतेऽर्थाः मुमुक्षुणा एनेनाऽऽत्मना ज्ञातव्याः ।
+</details>
 
 <details><summary>English</summary>
 
@@ -4287,6 +4491,11 @@ and of the obstacles, expressed and unexpressed, that stand in the way of salvat
 इव्व्-अर्थङ्गळ् ऎल्लाम्  
 अध्यात्म-विषय-शब्द-राशियिल् सार-तमम् आऩ रहस्य-त्रयत्तिले  
 प्रतितन्त्र-सारोद्धारेण **संग्रहिक्कप्पडुगिऱदुगळ्**.
+</details>
+
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+एतेऽर्थाः सर्वेऽपि अध्यात्मविषयशब्दराशौ सारतमे रहस्यत्रये प्रतितन्त्रसारोद्धारेण संगृह्यन्ते (संगृहीताः सन्ति) ।
 </details>
 
 <details><summary>English</summary>
@@ -4403,6 +4612,11 @@ All these things that should be known to every mumukṣu are found concisely sta
 तिरुव्-उडऩ् वन्द सॆऴु+++(=शुद्ध)+++-+++(=कौस्तुभ-)+++मणि-पोल्+ तिरु-माल्+++(=मत्त)+++--इदयम्+++(=हृदयम्)+++  
 मरुव्+++(=सुख)+++-इडम् ऎऩ्ऩ मलर्+++(=पुष्प)+++-अडि +++(शिरसि)+++ चूटुम्+++(=धरणम्)+++ वगै+++(=प्रकार)+++ बॆऱु+++(=प्राप्या)+++ नाम्,  
 +++(यतः -)+++ करुव्+++(=गर्भ)+++-उडऩ्-वन्द कडु+++(=क्रूर)+++-विऩैय्+++(=कर्म)+++ आऱ्ऱिल्+++(=प्रवाहे)+++ विऴुन्द् ऒऴुगाद्+++(=गमनं विना)+++ अरुव्+++(=सूक्ष्म)+++-उडऩ्-ऐन्द्+++(=५ →प्राप्य, प्रापक, फलम्, उपाया, विरोधिनः)+++-अऱिवार् अरुळ्-सॆय्यव् अमैन्दऩरे+++(=पर्याप्ता)+++. ( 8 )
+</details>
+
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+श्रिया सह आविर्भूतस्य श्लाघ्यमणेरिव [अस्माकं] लक्ष्मीवल्लभहृदयं सप्रेमवासस्थानमिति यथोच्येत, तथा चरणारविन्दोत्तंसनभाग्यं प्राप्तवन्तो वयम् आगर्भानुवृत्तक्रूरकर्मनद्यां निपत्य यथा न प्रोह्येमहि, तथा कृपां कर्तुं सूक्ष्मार्थेन सह पञ्चकज्ञाः समुपनताः सन्ति हि ॥ ८ ॥
 </details>
 
 <details><summary>English</summary>
@@ -4641,7 +4855,6 @@ to **save** us from being lost (in that stream).
 [^56_4]: भ.गी. ५.१५.
 </details>
 
-
 <details><summary>विजय-राघवः (क) - अवतारिका [यान्त्रिकम्]</summary>
 
 ई प्रकृतिसम्बन्ध, [[कर|कर्म]], अविद्यॆ, वासना, रुचिगळु परस्पर अनुबन्धिसिकॊण्डु चक्रदोपादियल्लि ऒन्दरिन्दॊन्दु प्राप्तवागुत्तवॆ. आदुदरिन्दले “[[कराविद्यादिचक्र|कर्माविद्यादिचक्र]]” ऎन्दु प्रयोगिसिरुत्तारॆ.
@@ -4664,7 +4877,6 @@ to **save** us from being lost (in that stream).
 तल्-**लब्ध**-स्वावकाश--प्रथम-गुरु-कृपा--**गृह्यमाणः** कदाचिन्  
 मुक्तैश्वर्यान्त-संपन्-निधिर् अपि **भविता** कश्चिद् इत्थं विपश्चित् ॥ ७ ॥
 </details>
-
 
 <details><summary>English</summary>
 
@@ -4871,7 +5083,6 @@ or tastes and aptitudes and prakṛti sambandha or association with matter.
 [^59_4]: भ.गी. ७.३.
 [^59_5]: भ.गी. ७.१९.
 </details>
-
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 

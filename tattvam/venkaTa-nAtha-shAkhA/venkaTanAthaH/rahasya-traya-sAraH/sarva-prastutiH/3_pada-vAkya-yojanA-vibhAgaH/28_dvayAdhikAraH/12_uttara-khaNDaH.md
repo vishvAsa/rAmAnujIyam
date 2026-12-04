@@ -1,6 +1,7 @@
 +++
 title = "१२ उत्तर-खण्डः"
 +++
+
 <details><summary>English</summary>
 
 THE SECOND PART OF DVAYA:
@@ -22,7 +23,6 @@ LA SEGUNDA PARTE DE DVAYA:
 
 इत्थं प्रतीतायाः शरणागतेः, 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -96,7 +96,6 @@ LA SEGUNDA PARTE DE DVAYA:
 ( विष्णुपुराणम् १-९-७३) 
 </details>
 
-
 <details><summary>English</summary>
 
 > "Only so long as prapatti which **can remove** all sins **has not been performed** towards Thee,  
@@ -116,7 +115,6 @@ Sólo mientras **habrá** el **deseo** de **ganar** riqueza,
 sólo mientras **no habrá realización** de que el yo **ser** diferente del cuerpo;  
 sólo durante un tiempo **habrá** el **sufrimiento** del saṁsāra."
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -139,7 +137,6 @@ sólo durante un tiempo **habrá** el **sufrimiento** del saṁsāra."
 
 इत्य्-आद्य्-उक्त-रीत्या सकल-फल-साधनत्वात्, 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -191,7 +188,6 @@ Como **se ha dicho** arriba,
 ( इतिहास-समुच्चयः ३३-११९) 
 </details>
 
-
 <details><summary>English</summary>
 
 > “**Is there** any other who **is** so generous as He  
@@ -203,7 +199,6 @@ and who **can grant** whatever **is desired** ?"
 > “¿Hay** algún otro que **sea** tan generoso como Él?  
 ¿Y quién **puede conceder** lo que **se desee**?
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -223,13 +218,11 @@ and who **can grant** whatever **is desired** ?"
 अर्थितार्थ-परिदान-दीक्षितऩ् आय्
 </details>
 
-
 <details><summary>नीलमेघः (सं)</summary>
 
 इत्य्-उक्त-रीत्या परमोदारस्य शरण्यस्य   
 अर्थिताऽर्थ-परिदान-दीक्षित-रूपेणावस्थितत्वात्, 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -245,7 +238,6 @@ Además, (como **se indicó** anteriormente,) el Salvador **es** sumamente gener
 
 ऎऩ्गिऱबडिये परमोदारऩाऩ शरण्यऩ् अर्थितार्थपरिदानदीक्षितऩाय्
 </details>
-
 
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
@@ -306,7 +298,6 @@ Además, (como **se indicó** anteriormente,) el Salvador **es** sumamente gener
 इत्य्-उक्त-रीत्या ऽवस्थितत्वात्, 
 </details>
 
-
 <details><summary>English</summary>
 
 He **stands** ever ready with the determination  
@@ -328,7 +319,6 @@ porque **se ha dicho**:
 Él **no pierde** nada con ello.  
 Él **nos dará** todo lo que **le pidamos**”.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -367,7 +357,6 @@ porque **se ha dicho**:
 
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > इङ्गु ऎऩ्ऩ फलत्तुक्क् आग प्रपत्ति पण्णुगिऱद् 
@@ -381,7 +370,6 @@ porque **se ha dicho**:
 
 इत्य् अपेक्षायाम्, 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -399,7 +387,6 @@ for which prapatti **should be performed**?
 ¿Para qué prapatti **debería realizarse**?
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 इङ्गु ऎऩ्ऩ फलत्तुक्काग प्रपत्तिपण्णुगिऱदॆऩ्गिऱ अपेक्षैयिले 
@@ -415,7 +402,6 @@ for which prapatti **should be performed**?
 **इङ्गु** - ई शरणागतियन्नु अनुष्ठिसुव सन्दर्भदल्लि, **ऎन्न फलत्तुक्काग** - याव फलक्कागि, **प्रपत्तिपण्णुगिरदु** - भर-न्यासवन्नु अनुष्ठिसुवदु, **ऎङ्गिर अपेक्षैयिले** - ऎन्नुव अपेक्षॆयल्लि, 
 
 </details>
-
 
 #### उत्तरम्
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -435,7 +421,6 @@ for which prapatti **should be performed**?
 चानुरूपः फल-विशेषः [[P343]]  
 उत्तर-खण्डेन 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -463,7 +448,6 @@ y de acuerdo con la propia naturaleza esencial (svarūpa)
 que **encontrará** su único deleite  
 sólo en **ser** Su śeṣa,
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -501,7 +485,6 @@ sólo en **ser** Su śeṣa,
 
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > “तऩक्केय् आगव् ऎऩैक् कॊळ्ळुम् ईदे”( तिरुवाय्मॊऴि २-९-४।) 
@@ -515,7 +498,6 @@ sólo en **ser** Su śeṣa,
 
 इत्य्-उक्त-रीत्या  
 </details>
-
 
 <details><summary>English</summary>
 
@@ -533,12 +515,10 @@ Como **se expresa** en el pasaje:
 el Señor **debería tomarme** como Su **siervo** para Su propio placer",
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 “तऩक्के यागवॆऩैक्कॊळ्ळुमीदे”( तिरुवाय्मॊऴि २-९-४।) ऎऩ्गिऱबडिये 
 </details>
-
 
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
@@ -579,7 +559,6 @@ el Señor **debería tomarme** como Su **siervo** para Su propio placer",
 
 समस्त-विरोधि-निवृत्ति-पर्यन्तया प्रार्थ्यते । 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -650,7 +629,6 @@ la segunda parte **reza** por este final **deseado**
 एतेनानन्य-प्रयोजनत्वं सिध्यति ।
 </details>
 
-
 <details><summary>English</summary>
 
 From this it also **follows** that  
@@ -662,7 +640,6 @@ the jīva **should have** no other interest or object.
 De esto también **se deduce** que  
 la jīva **no debería tener** ningún otro interés u objeto.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -742,14 +719,12 @@ la jīva **no debería tener** ningún otro interés u objeto.
 \- प्राप्यतैक्क् अनुरूपम् आऩ स्वामित्वादिगळुम् 
 </details>
 
-
 <details><summary>नीलमेघः (सं)</summary>
 
 अत्र स-विशेषणो नारायण-शब्दः  
 
 \- प्राप्यताया अनुरूपाणि स्वामित्वादीनि 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -765,12 +740,10 @@ En este contexto, la palabra Nārāyaṇa con el atributo que la califica (a sab
 \- el Señor **siendo** el Maestro y cosas por el estilo
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 इव्विडत्तिले सविशेषणमाऩ नारायणशब्दमुम् प्राप्यतैक्कनुरूपमाऩ स्वामित्वादिगळुम् 
 </details>
-
 
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
@@ -837,7 +810,6 @@ En este contexto, la palabra Nārāyaṇa con el atributo que la califica (a sab
 
 </details>
 
-
 <details><summary>English</summary>
 
 \- and so also the **unsurpassed enjoyability** of the Master who has countless qualities  
@@ -855,7 +827,6 @@ y los dos vibhūtis (glorias) que lo **hacen apto** para **ser** el objeto de **
 (Él) **revela** (lo anterior),  
 principalmente y de acuerdo con los pramāṇas.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -904,7 +875,6 @@ principalmente y de acuerdo con los pramāṇas.
 
 </details>
 
-
 ### श्रीमते
 <details><summary>English</summary>
 
@@ -916,7 +886,6 @@ THE MEANING OF THE WORD ŚRĪMATE (IN THE SECOND PART OF DVAYA):
 EL SIGNIFICADO DE LA PALABRA ŚRĪMATE (EN LA SEGUNDA PARTE DE DVAYA):
 </details>
 
-
 #### प्राप्यौ शेषिणौ
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -927,7 +896,6 @@ EL SIGNIFICADO DE LA PALABRA ŚRĪMATE (EN LA SEGUNDA PARTE DE DVAYA):
 
 इत्थम् उभय-विभूति-विशिष्टस्य प्राप्यत्वे ऽपि 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -991,7 +959,6 @@ Aunque Bhagavān, quien **está** así **dotado** con los dos vibhūtis (Līlā 
 
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 आत्म-हविर्-उद्देश्यरुम् आय्
@@ -1001,7 +968,6 @@ Aunque Bhagavān, quien **está** así **dotado** con los dos vibhūtis (Līlā 
 
 आत्म-हविरुद्देश्यत्वेन 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -1013,12 +979,10 @@ for the offering of the havis of the self, the intended recipients,
 para el **ofrecimiento** del havis del yo, los **destinatarios previstos**,
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 आत्महविरुद्देश्यरुमाय् 
 </details>
-
 
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
@@ -1057,7 +1021,6 @@ para el **ofrecimiento** del havis del yo, los **destinatarios previstos**,
 शेषत्व-प्रतिसंबन्धित्वेन 
 </details>
 
-
 <details><summary>English</summary>
 
 those to whom we are śeṣas 
@@ -1072,7 +1035,6 @@ aquellos para quienes **somos** śeṣas
 
 शेषत्वप्रतिसम्बन्धिकळुमाय् 
 </details>
-
 
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
@@ -1095,7 +1057,6 @@ aquellos para quienes **somos** śeṣas
 तन्-निबन्धन-कैङ्कर्य-लक्ष्यत्वेन च 
 </details>
 
-
 <details><summary>English</summary>
 
 and consequently (the two) to whom our **service is due**
@@ -1105,7 +1066,6 @@ and consequently (the two) to whom our **service is due**
 
 y en consecuencia (los dos) a quienes se debe nuestro **servicio**
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -1139,7 +1099,6 @@ y en consecuencia (los dos) a quienes se debe nuestro **servicio**
 प्रधान-प्राप्य-रूपेण वर्तमानाव्  
 </details>
 
-
 <details><summary>English</summary>
 
 primarily, (therefore) the objects of attainment - 
@@ -1149,7 +1108,6 @@ primarily, (therefore) the objects of attainment -
 
 principalmente, (por lo tanto) los objetos de **logro** -
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -1196,7 +1154,6 @@ principalmente, (por lo tanto) los objetos de **logro** -
 
 इमौ विशिष्ट-दम्पती इति द्योतनार्थम् अत्र श्रीमच्-छब्दः । 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -1368,7 +1325,6 @@ Esta idea...
 ( आळवन्दार्स्तोत्रम् ३९), 
 </details>
 
-
 <details><summary>English</summary>
 
 > " Bhagavān who **is seated** on the serpent Ādiśeṣa with his Spouse" 
@@ -1431,7 +1387,6 @@ quien **es** (en todos los sentidos) **adecuado** a Él."
 
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > “ऒण्+++(=भा)+++-++++(कङ्कण=)+++तॊडियाळ् तिरु-मगळुम् नीयुमे निला निऱ्प”  
@@ -1442,7 +1397,6 @@ quien **es** (en todos los sentidos) **adecuado** a Él."
 
 > "उज्ज्वलाग्रहस्त-वलयायां श्रियां त्वयि चैवाधिवसतोः", 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -1458,7 +1412,6 @@ con sus pulseras brillantes
 **permaneciendo** juntos (como los Gobernantes del mundo)”
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 “ऒण्डॊडियाळ् तिरुमगळुम् नीयुमे निलानिऱ्प”( तिरुवाय्मॊऴि ४-९-१०),
@@ -1469,7 +1422,6 @@ con sus pulseras brillantes
 इदु अनेक-सल उदाहृतवु. १४९, ३४६, ७४३ नेय पुटगळन्नु नोडि.  (तिरु. ४-९-१०) 
 
 </details>
-
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1484,7 +1436,6 @@ con sus pulseras brillantes
 
 इत्य्-आदिष्व् अपि विवक्षितः ।
 </details>
-
 
 <details><summary>English</summary>
 
@@ -1588,12 +1539,10 @@ and **has** herself **attained** the Supreme Object of attainment (Bhagavān)"
 y **ha** ella misma **alcanzado** el Objeto Supremo de b (Bhagavān)"
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 शब्दत्तुक्कु (/इङ्गुऱ्ऱै श्रीशब्दम्) “शृणाति निखिलान् दोषान् श्रीणाति च गुणैर्जगत् । श्रीयते चाखिलैर्नित्यं श्रयते च परं पदम्”( अहिर्बुध्न्य-संहिता) 
 </details>
-
 
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
@@ -1658,7 +1607,6 @@ y **escucha** el **llanto** de los **angustiados** "--
 Aunque la palabra Śrī **usada** aquí **tiene** varios significados **como se indica** en los ślokas anteriores:
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 “श्रयन्तीं श्रीयमाणां च शृणतीं शृण्वतीमपि”( अहिर्बुध्न्य-संहिता) इत्यादिगळिऱ् पडिये अनेकार्थङ्गळुण्डेयागिलुम्, 
@@ -1684,13 +1632,17 @@ Aunque la palabra Śrī **usada** aquí **tiene** varios significados **como se 
 कैङ्कर्य-प्रतिसम्बन्धित्व-परम्।
 </details>
 
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+“श्रिञ् सेवायाम्” इति धातौ सेव्यत्वादीनि उक्त्वा कैङ्कर्य-प्रतिसम्बन्धित्व-परम्।
+</details>
+
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
 "श्रिञ् सेवायाम्" इति धातोर् निष्पन्नः  
 सेव्यत्वादीन् वदन्  
 कैङ्कर्य-प्रतिसम्बन्धित्व-परः ॥
 </details>
-
 
 <details><summary>English</summary>
 
@@ -1707,7 +1659,6 @@ quién **tiene derecho** a (nuestro) **servicio**
 ya que **se deriva** de la raíz verbal Śrī  
 que **significa** "Servicio".
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -1777,7 +1728,6 @@ EL SIGNIFICADO DE NĀRĀYAŅĀYA:
 "श्रीमते" इति शब्देन +++(नारायण-शब्दम् अन्तरा)+++ विशिष्टे +++(कैङ्कर्य-)+++प्रतिसंबन्धिनि प्रतीते ऽपि  
 </details>
 
-
 <details><summary>English</summary>
 
 Though the word Śrīmate by itself **denotes** Bhagavān and His Spouse  
@@ -1789,7 +1739,6 @@ who **are entitled** to our **service**,
 Aunque la palabra Śrīmate por sí sola **denota** Bhagavān y Su Esposa  
 que **tienen derecho** a nuestro **servicio**,
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -1853,7 +1802,6 @@ que **tienen derecho** a nuestro **servicio**,
 अत्र नारायण-शब्दः प्रयुक्तो भवति । 
 </details>
 
-
 <details><summary>English</summary>
 
 yet the word Narayaṇa **is employed** here  
@@ -1869,7 +1817,6 @@ yet the word Narayaṇa **is employed** here
 for this **enjoyment** ( alone) **will generate** the kind of love  
 which **is essential** for all forms of **service**. 
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -1934,7 +1881,6 @@ which **is essential** for all forms of **service**.
 अत्र चतुर्थी तादर्थ्य-मुखेन कैङ्कर्यं सूचयति । 
 </details>
 
-
 <details><summary>English</summary>
 
 Here the dative (or fourth case) which **means** "for Nāriyana" (existing for Him)  
@@ -1946,7 +1892,6 @@ Here the dative (or fourth case) which **means** "for Nāriyana" (existing for H
 Aquí el dativo (o cuarto caso) que **significa** "para Nāriyana" (existiendo para Él)  
 **se refiere** por lo tanto a **servicio**.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -2004,7 +1949,6 @@ Aquí el dativo (o cuarto caso) que **significa** "para Nāriyana" (existiendo p
 तादर्थ्य-मात्रस्य नित्यत्वात् 
 </details>
 
-
 <details><summary>English</summary>
 
 **Existing** for Him' **is** in itself an eternal fact  
@@ -2016,7 +1960,6 @@ Aquí el dativo (o cuarto caso) que **significa** "para Nāriyana" (existiendo p
 **Existir** para Él' **es** en sí mismo un hecho eterno  
 (y **no es necesario orar** por ello).
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -2090,7 +2033,6 @@ y **prestar servicio** a Él:
 Este **es** el significado de namas."
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 “तच्छेषत्वानुसन्धानपूर्वतच्छेषवृत्तिकः" ( पराशरभट्ट-नित्य-ग्रन्थः), 
@@ -2131,7 +2073,6 @@ I (Lakṣmana ) **will perform** all kinds of **service** to You".
 Yo (Lakṣmana) **realizaré** todo tipo de **servicio** para Ti".
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 > अहं सर्वं करिष्यामि
@@ -2148,7 +2089,6 @@ Yo (Lakṣmana) **realizaré** todo tipo de **servicio** para Ti".
 
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इत्य्-आदिगळिऱ् पडिये  
@@ -2160,7 +2100,6 @@ Yo (Lakṣmana) **realizaré** todo tipo de **servicio** para Ti".
 इत्य्-आद्य्-उक्त-रीत्या ऽत्र   
 परिपूर्णानुभव-पूर्वकं कैङ्कर्यं प्रार्थनीयम् । 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -2177,7 +2116,6 @@ Entonces, el qué **se debe orar** aquí
 **precedido** por un **disfrute** pleno y perfecto  
 como **indicado** en los ślokas anteriores y en otros lugares.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -2232,7 +2170,6 @@ como **indicado** en los ślokas anteriores y en otros lugares.
 शरण्यं प्रत्य् अभिमत-प्रार्थनां करोतीत्य् अतः
 </details>
 
-
 <details><summary>English</summary>
 
 Since the jīva while **performing** saraṇagati (with this mantra) **is praying** to the Saviour for what he **desires**,  
@@ -2244,7 +2181,6 @@ Dado que la jīva
 mientras **realiza** saraṇagati (con este mantra)  
 **está orando** al Salvador por lo que **desea**,
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -2304,7 +2240,6 @@ mientras **realiza** saraṇagati (con este mantra)
 अत्र, भवेयम् इति पदम् अध्याहार्यम् । 
 </details>
 
-
 <details><summary>English</summary>
 
 a word like bhaveyam (may I be) **has to be supplied**:  
@@ -2320,7 +2255,6 @@ una palabra como bhaveyam (puedo ser) **tiene que ser proporcionada**:
 > Śrimate Nārāyaṇāya bhaveyam  
 (¡**Puedo ser** para Nārāyaṇa!)
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -2396,7 +2330,6 @@ una palabra como bhaveyam (puedo ser) **tiene que ser proporcionada**:
 तद्-अर्थम् अनन्तरं नमसा सर्वानिष्ट-निवृत्तिः प्रार्थ्यते ॥
 </details>
 
-
 <details><summary>English</summary>
 
 Thus, at first, the **attainment** of the desired end (**service** to the Lord) **is prayed for**  
@@ -2413,7 +2346,6 @@ como **siendo** el más importante;
 a partir de entonces, con la palabra namas,  
 **se ora** por la **eliminación** de todos los **obstáculos** (para la **salvación** y el **servicio**).
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -2481,7 +2413,6 @@ a partir de entonces, con la palabra namas,
 
 </details>
 
-
 ### पति-भुक्त-भोग-प्रशस्तिः
 
 <details><summary>विजय-राघवः (क) - अवतारिका</summary>
@@ -2508,7 +2439,6 @@ a partir de entonces, con la palabra namas,
 **भुङ्क्ते** स्व-भोगम् अखिलं पति-भोग-शेषम् ॥ +++(4)+++
 </details>
 
-
 <details><summary>English</summary>
 
 **Giving up** the idea of his **salvation** by himself or by others as impossible  
@@ -2529,7 +2459,6 @@ y habiéndose **vuelto** libre de todos los pecados
 por su **aversión** a todos los demás objetos de disfrute (aparte del Señor), el prapanna **disfruta** de toda su bienaventuranza.  
 como algo que **es accesorio** del **disfrute** del Señor.
 </details>
-
 
 <details><summary>मूलम् (सं॰प॰)</summary>
 
@@ -2647,7 +2576,6 @@ EL SIGNIFICADO DE LA PALABRA NAMAS --
 अस्य नमसो ऽपि क्रिया-पदम् अध्याहरणीयम्,  
 </details>
 
-
 <details><summary>English</summary>
 
 Here, after the word namas,  
@@ -2659,7 +2587,6 @@ the verb **has to be supplied**
 Aquí, después de la palabra namas,  
 el verbo **tiene que ser suministrado**
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -2726,7 +2653,6 @@ el verbo **tiene que ser suministrado**
 "मद्-अर्थं न भवेयम्" इत्य् उक्तं भवति ।
 </details>
 
-
 <details><summary>English</summary>
 
 so that it **becomes** "na mama syām",  
@@ -2739,7 +2665,6 @@ para que **se convierta** en "na mama syām",
 que **significa**,  
 "**No me dejes ser** para mí mismo".
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -2786,7 +2711,6 @@ que **significa**,
 इति सर्व-विषय-मम-कार-निवृत्ति-मुखेन  
 सर्वानिष्ट-निवृत्तिः प्रार्थ्यत इति वा । 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -2903,7 +2827,6 @@ ya que **pide** la **desaparición** de la noción de 'mío' respecto de todos l
 अत्राप्य् अनुसन्धेयौ । 
 </details>
 
-
 <details><summary>English</summary>
 
 The **objections raised** and the **answers given** thereto  
@@ -2921,7 +2844,6 @@ y la **desaparición** de todos los elementos **indeseables**
 en el caso del Tirumantra  
 **debe tenerse en cuenta** aquí (también).
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -2983,7 +2905,6 @@ en el caso del Tirumantra
 
 </details>
 
-
 ### नमः फलार्थ-पक्षे
 #### सर्वानिष्टानि नमः
 
@@ -3008,7 +2929,6 @@ en el caso del Tirumantra
 अविद्या-कर्म-- तद्-उभय-वासना-रुचि-- प्रकृति-संबन्धादि-रूप-- सर्व-विरोधिषु निवर्त्यमानेष्व् अपि 
 </details>
 
-
 <details><summary>English</summary>
 
 Though this word namas **prays** for the **removal** of all such **hindrances** as  
@@ -3024,7 +2944,6 @@ avidyā (ignorancia), karma, las impresiones e inclinaciones que **han resultado
 el ruchi o gustos  
 y la **asociación** con prakṛti o materia,
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -3074,7 +2993,6 @@ y la **asociación** con prakṛti o materia,
 एतन्-निर्वाचक-श्रुत्य्-उक्त-रीत्या 
 </details>
 
-
 <details><summary>English</summary>
 
 yet it is considered (by some āchāryas) that,  
@@ -3105,7 +3023,6 @@ ellos **son** del Señor;
 na mama  
 (no mío; no para mí)]
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -3162,7 +3079,6 @@ na mama
 
 इत्य् अनुसंदधते ।
 </details>
-
 
 <details><summary>English</summary>
 
@@ -3256,7 +3172,6 @@ y **es disfrutado** por uno mismo.
 इति सिद्धम् ।
 </details>
 
-
 <details><summary>English</summary>
 
 From this it **would follow** that  
@@ -3288,7 +3203,6 @@ el hombre **que realiza** prapatti
 **hace** su **oración** de **conformidad**  
 con este **conocimiento**.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -3422,7 +3336,6 @@ sin **esperar** ninguna **ayuda**
 que **resulta** de la **entrega** de la jīva todas sus **cargas** al Ser Supremo."
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 “परमात्मनि नाराणां सर्वभारसमर्पणात् । सञ्जातं नैरपेक्ष्यन्तु नम इत्युच्यते बुधैः”() 
@@ -3491,7 +3404,6 @@ que **resulta** de la **entrega** de la jīva todas sus **cargas** al Ser Suprem
 इतीहत्य-नमश्-शब्दं श्रीवरद-रामानुजो (यज्ञमूर्तिः) व्याचख्यौ । 
 </details>
 
-
 <details><summary>English</summary>
 
 Arulalapperumal emperumanar **commented** on the word namas **occurring** here  
@@ -3503,7 +3415,6 @@ by the above śloka.
 Arulalapperumal emperumanar **comentó** sobre la palabra namas **que aparece** aquí  
 por el śloka anterior.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -3535,7 +3446,6 @@ por el śloka anterior.
 +++(संसारात्→)+++ स्व-रक्षणे निर्भरत्वम् । 
 </details>
 
-
 <details><summary>English</summary>
 
 The nairapekṣyam **referred to** in that śloka **is being** carefree  
@@ -3551,7 +3461,6 @@ o **sin expectativas** o **requisitos**
 sin el sentido de **responsabilidad**  
 con respecto a la propia salvación.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -3610,7 +3519,6 @@ con respecto a la propia salvación.
 स्व-निर्भरत्व-पर्यन्तं भर-समर्पणम् अत्र विवक्षितं वा भवति । 
 </details>
 
-
 <details><summary>English</summary>
 
 From this freedom from **responsibility**,  
@@ -3628,7 +3536,6 @@ si bharasamarpaṇam **se sugiere** aquí,
 **se pretende la rendición** del bhara  
 en la medida de **ser** despreocupado. 
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -3740,7 +3647,6 @@ si lo **tomamos** de esta forma,
 **será** extremadamente apropiado para esta **interpretación** de que todo el Dvaya **siendo** una **declaración** de bhara-samarpana.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 हविस्समर्पणत्तिल् “इदमिन्द्राय न मम” ऎऩ्ऩुमाप्पोले "अहं श्रीमते नारायणाय" ऎऩ्ऱिङ्गु भरगर्भमाग समर्पित्तु, "नमः" ऎऩ्ऱु तऩ्ऩुडऩ् तुवक्कऱुक्किऱदॆऩ्ऱाल् इस् समर्पणयोजऩैक्कु स्वरसम्।
@@ -3816,7 +3722,6 @@ si lo **tomamos** de esta forma,
 
 </details>
 
-
 #### अङ्गाङ्ग्य्-उक्तिः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -3830,7 +3735,6 @@ si lo **tomamos** de esta forma,
 पूर्व-खण्डो ऽङ्ग-पञ्चक-परः,  
 उत्तर-खण्डो ऽङ्गि-प्रतिपादकः । 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -4056,7 +3960,6 @@ cuando **se haga** la **ofrenda** o **entrega diciendo**:
 “तेन संरक्ष्यमाणस्य” इति श्लोकसङ्ग्रहः ।
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 “यत् संरक्ष्यतया ऽर्प्यते”  
@@ -4068,7 +3971,6 @@ cuando **se haga** la **ofrenda** o **entrega diciendo**:
 “यत् संरक्ष्यतया ऽर्प्यते”  
 ( अहिर्बुध्न्य-संहिता ५२-३६), 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -4086,7 +3988,6 @@ a quien **se hace** la **entrega** del yo**
 por el bien de **salvación** o **protección**,  
 la **respuesta se da** "A Viṣṇu",
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -4136,7 +4037,6 @@ y
 > "**Yo soy** Tu **responsabilidad** (bhara) (con respecto a **protección**)".
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 “तवैवास्मि हि भर”( आळवन्दार्स्तोत्रम् ६०) 
@@ -4154,7 +4054,6 @@ y
 [[P3718]]
 
 </details>
-
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -4174,7 +4073,6 @@ y
 इति अत्राभिप्रेतम्+++(→आर्थम्)+++ इति वा । 
 </details>
 
-
 <details><summary>English</summary>
 
 it **would imply** that the **responsibility** of one's **protection**  
@@ -4188,7 +4086,6 @@ as stated in the above passages.
 y los frutos **que surgen** de la propia **protección** son** de Nārāyaṇa.  
 como **se indica** en los pasajes anteriores.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -4220,7 +4117,6 @@ como **se indica** en los pasajes anteriores.
 स्वस्य संबन्धाभावः प्रदर्श्यते । 
 </details>
 
-
 <details><summary>English</summary>
 
 This namas **discloses** the **severance** of all **connection**  
@@ -4234,7 +4130,6 @@ Este nombre **revela** la **desconexión** de toda **conexión**
 entre un hombre y él mismo y lo que le **pertenece**  
 y también entre él y su **protección** y el fruto **resultante** de ella.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -4273,12 +4168,9 @@ y también entre él y su **protección** y el fruto **resultante** de ella.
 
 </details>
 
-
 ### सङ्गतिः
 
 <details><summary>विजय-राघवः (क) - अवतारिका</summary>
-
-
 
 तनगे अदरल्लि अन्वयविल्लवेम्ब तन्न अहङ्कार-ममकार--निषेधार्थवागि नमश्-शब्दवू आवश्यकवेन्दु मुन्दिन **पर-सम्बन्ध-विधियिलुम्** - ऎन्दारम्भिसि हेळुत्तारे.- 
 
@@ -4295,7 +4187,6 @@ y también entre él y su **protección** y el fruto **resultante** de ella.
 [[P346]]  
 पर-संबन्ध-विधौ, स्व-संबन्ध-निषेधे च तात्पर्याद् एतयो चतुर्थी-नमसोर् द्वयोर् अपि फलम् अस्ति । 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -4377,7 +4268,6 @@ y la **negación** de la **conexión** con uno mismo.
 इति वा । 
 </details>
 
-
 <details><summary>English</summary>
 
 It **may also be** that  
@@ -4445,7 +4335,6 @@ namas **niega** cosas como el hecho de que uno **ser** un **hacedor**
 अयं नमः-शब्दः समर्पणार्थस्य संगतः ।
 </details>
 
-
 <details><summary>English</summary>
 
 Even if we **take** the simple and ordinary **meaning** of namas as namAmi (**I bow** to Nārāyaṇa,)  
@@ -4461,7 +4350,6 @@ Incluso si **tomamos** el **significado** simple y ordinario de namas como namAm
 como la palabra namāmi ("**Me inclino**") **ha sido comentada** en Mantrarājapada stotra  
 como **significado** 'para la **rendición** del yo'.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -4546,7 +4434,6 @@ como **significado** 'para la **rendición** del yo'.
 
 </details>
 
-
 ## भर-न्यास-परत्वे फलम्
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -4564,7 +4451,6 @@ como **significado** 'para la **rendición** del yo'.
 एतद्-अनुरूपः स्वरूपानुबन्धी फल-विशेषो ऽत्र  
 स्वतः प्राप्तः । 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -4584,7 +4470,6 @@ el tipo especial de fruto o fin (es decir, kaiṅkarya) **surge** por sí mismo
 ya que **está** en **conformidad** con la **entrega** del yo  
 y **consistente** con la propia naturaleza esencial (svarūpa).
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -4676,7 +4561,6 @@ y **consistente** con la propia naturaleza esencial (svarūpa).
 शरण-शब्दान्वित-क्रिया-पदे ऽनुसन्धेयम् ।
 </details>
 
-
 <details><summary>English</summary>
 
 In the case of those who **interpret** on the latter part as **indicating** the fruit or object of attainment (namely, kaiṅkarya)  
@@ -4697,12 +4581,10 @@ la idea de la **rendición** de la **responsabilidad** de **protección**
 que **trata** del upāya en el verbo (prapadye) junto con la palabra saranam (upāya).
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 पूर्वोक्तमाऩबडिये फलपरमाग उत्तरखण्डत्तैयनुसन्धिप्पार्क्कु इव्वात्मरक्षाभरसमर्पणम् उपायपरमाऩ पूर्वखण्डत्तिल् शरणशब्दान्वितमाऩ क्रियापदत्तिले अनुसन्धेयम्।
 </details>
-
 
 <details><summary>४२तमाहोबिल-यतिः</summary>
 

@@ -39,6 +39,11 @@ This knowledge is called dharma bhuta jñāna or attributive knowledge.
 चेतनर् ऎऩ्ऱ् ऎडुत्त विशिष्टत्तिले +++(धर्म-भूत-ज्ञानम् इति)+++ विशेषणम् आय्च् चॊरुगि+++(=विद्ध्वा)+++ निऱ्कैय् अडिय्+++(=बीजम्)+++ आग. 
 </details>
 
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+एषामात्मनां सर्वेषां धर्मिस्वरूपवत् धर्मभूतज्ञानेऽपि द्रव्यात्मके सति तत्स्वरूपस्यात्र पार्थक्येनानुपादानं चेतनशब्दोपात्ते विशिष्टे विशेषणतयाऽन्तर्भावनिबन्धनम्।
+</details>
+
 <details><summary>English</summary>
 
 To all these ātmās or souls,  
@@ -130,7 +135,6 @@ Its essential nature has not been separately referred to in the [^es148] passage
 विशेषणमाय् सॊरुगिनिऱ्कैयडियाग, विशेषणतयान्तर्भूयस्थितिमूलक.
 </details>
 
-
 ## स्व-प्रकाशः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -138,6 +142,11 @@ Its essential nature has not been separately referred to in the [^es148] passage
 विषय-प्रकाश-दशैयिले  
 स्वाश्रयत्तुक्कु स्वयं-प्रकाशम् आय् इरुक्कुम्  
 +++(→विषयम् अन्तरा ऽऽत्मानम् अपि प्रकाशयति)+++.  
+</details>
+
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+इदं धर्मभूतज्ञानं विषयप्रकाशनदशायां स्वाश्रयाय स्वयंप्रकाशं भवति।
 </details>
 
 <details><summary>English</summary>
@@ -252,12 +261,16 @@ it reveals its own existence as well).
 तदवच्छिन्नं ज्ञानमपि व्यवह्रियत एव।
 </details>
 
-
 ## विस्तारः
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इदु ईश्वरऩुक्कुम् नित्यरुक्कुम् नित्य-विभुव् आय् इरुक्कुम्.
+</details>
+
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+इदमीश्वरस्य नित्यानां च नित्यविभु।
 </details>
 
 <details><summary>English</summary>
@@ -303,13 +316,17 @@ this attributive knowledge is eternally all-pervasive.
 नित्यंविभुपाय्, ऒरुगालत्तिलुम् सङ्कोचगन्धमिल्लामल् नित्यं विभुपायॆऩ्ऱबडि।
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 मऱ्ऱ्-उळ्ळारुक्कु संसारावस्थैयिल्  
 कर्मानुरूपम् आग +++(निद्रादाव् अपि)+++ बहु-विध-सङ्कोच-विकासवत्त् आय्  
 मुक्तावस्थैयिले नैज-विकासत्ताले  
 पिऩ्बु यावत्-कालम् विभुव् आय् इरुक्कुम्.  
+</details>
+
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+अन्येषां संसारावस्थायां कर्मानुरूपबहुविधसङ्कोचविकासयुक्तं मुक्तावस्थायामेकविकासेन परस्तात् यावत्कालं विभु भवति।
 </details>
 
 <details><summary>English</summary>
@@ -382,7 +399,6 @@ owing to perfect expansion and remains so throughout.
 तदितरावच्छिन्नांशस्तु समूहालम्बनज्ञानांशवदवतिष्ठत
 </details>
 
-
 ## प्रवृत्तिः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -392,6 +408,11 @@ owing to perfect expansion and remains so throughout.
 बद्ध-दशैयिल् सङ्कोच-विकासङ्गळुम्,  
 आनुकूल्य-प्रातिकूल्य-प्रकाशन-मुखत्ताले  
 भोगम् ऎऩ्गिऱव् अवस्थैयैय् अडैगैयुम्+++(=प्राप्ति)+++.
+</details>
+
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+अस्य प्रवृत्तिस्तावत् विषयाणां प्रकाशनम्, प्रयत्नावस्थायां शरीरादीनां प्रेरणम्, बद्धदशायां सङ्कोचविकासौ, आनुकूल्यप्रातिकूल्यप्रकाशमुखेन भोगरूपावस्थावत्त्वं च।
 </details>
 
 <details><summary>English</summary>
@@ -419,7 +440,6 @@ which reveal objects as agreeable or disagreeable.
 </details>
 
 <details><summary>विजय-राघवः (क) - अवतारिका [यान्त्रिकम्]</summary>
-
 
 धर्म भूतज्ञानद प्रवृत्तियु
 
@@ -503,7 +523,6 @@ which reveal objects as agreeable or disagreeable.
 प्रतिकूलानुभवो दुःखमिति भावः।
 </details>
 
-
 ## भोगः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -511,6 +530,11 @@ which reveal objects as agreeable or disagreeable.
 तऩक्क् अनुकूलम् आगव् आदल्  
 प्रतिकूलम् आगव् आदल्  
 ऒऩ्ऱैय् अनुभविक्कै.
+</details>
+
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+भोगो नाम स्वस्यानुकूलतया प्रतिकूलतया वा कस्यचिदर्थस्यानुभवनम्।
 </details>
 
 <details><summary>English</summary>
@@ -553,12 +577,16 @@ as agreeable or disagreeable.
 ज्ञानस्य स्वविषयगतानुकूलत्वादिविषयकतयापि स्वयंप्रकाशोऽनुवृत्तश्चेत्तद्ज्ञानं ...
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ईश्वर-विभूतिय् आऩ सर्व-वस्तुवुक्कुम्  
 आनुकूल्यम् स्व-भावम् आय्+++(5)+++  
 इप्-पडि ईश्वरऩुम् नित्यरुम् मुक्तरुम् अनुभविया-निऱ्क,  
+</details>
+
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+ईश्वरविभूतिभूतानां सर्वेषां वस्तूनाम् आनुकूल्ये स्वाभाविके सति, एवमीश्वरे नित्येषु मुक्तेषु चानुभवत्सु सत्सु,
 </details>
 
 <details><summary>English</summary>
@@ -630,13 +658,17 @@ by Iśvara, the nityas and the souls that have attained mokṣa .
 ...
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 संसारिगळुक्कु काल-भेदत्तालुम्, पुरुष-भेदत्तालुम्, देश-भेदत्तालुम्  
 अल्पानुकूलम् आयुम्, प्रतिकूलम् आयुम्, उदासीनम् आयुम्  
 इरुक्किऱ विभागङ्गळ् ऎल्लाम्  
 इव्-वस्तुगळुक्कु **स्व-भाव-सिद्धङ्गळ् अऩ्ऱु**.
+</details>
+
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+संसारिणां कालभेदेन पुरुषभेदेन देशभेदेन च अल्पानुकूल्यं प्रातिकूल्यमौदासीन्यमित्येते विभागाः सर्वेऽप्येषां वस्तूनां न स्वभावसिद्धाः भवन्ति;
 </details>
 
 <details><summary>English</summary>
@@ -701,13 +733,17 @@ but these variations do not belong to them by nature.
 (सा।वि।) स्वभाव सिद्ध ङ्गळऩ्ऱु, वस्तुस्वभाव कृता न भवन्तीत्यर्थः तर्हि, किं कृता इत्यत्राह।
 </details>
 
-
 ### कर्म-वश्यता
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इद् इवर्गळ्-उडैय कर्मङ्गळुक्क् ईड्+++(=समम्)+++ आग  
 सत्य-संकल्पऩ् आऩ ईश्वरऩ्  
 इवर्गळुक्कु फल-प्रदानम् पण्णिऩ प्रकारम्.  
+</details>
+
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+किंतु एतदीयकर्मानुसारेण सत्यसङ्कल्पेनेश्वरेण एषां विषये कृताः फलदानप्रकाराः।
 </details>
 
 <details><summary>English</summary>
@@ -766,12 +802,15 @@ whose will is irresistible.
 इवर्गळिदि।
 </details>
 
-
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इक् कर्म-फलम् अनुभविक्कैक्कु  
 बद्धरुक्कु स्व-रूप-योग्यतैयुम् सहकारि-योग्यतैयुम् उण्डु.
+</details>
+
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+एतत्कर्मफलानुभवविषये बद्धानां स्वरूपयोग्यता सहकारियोग्यता च स्तः।
 </details>
 
 <details><summary>English</summary>
@@ -811,11 +850,14 @@ both by nature and by auxiliary causes.
 इक्कर्मफलमनुभविक्कैक्किदि धर्मभूतज्ञानस्वरूपं स्वयंप्रकाशमित्युक्तं.
 </details>
 
-
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 +++(कर्मानुभवे)+++ स्व-रूप-योग्यतै पर-तन्त्र-चेतनत्वम्.
+</details>
+
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+स्वरूपयोग्यता परतन्त्रचेतनत्वम्।
 </details>
 
 <details><summary>English</summary>
@@ -863,10 +905,14 @@ because they are sentient beings entirely under the control of another (Iśvara)
 (सा।सं।) भोगावस्थ मित्यर्थः - एवं बद्धे धर्मज्ञानस्यावस्थाभेदमापादयत्कर्मस्वरूपमपि क
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 +++(कर्मानुभवे)+++ सह-कारि-योग्यतै सापराधत्वम्.+++(4)+++
+</details>
+
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+सहकारियोग्यता सापराधत्वम्।
 </details>
 
 <details><summary>English</summary>
@@ -910,7 +956,6 @@ their having committed offences against the Lord.
 सापराधत्वरूपसहकार्योग्यतै यिल्लामैयाले प्रसङ्गियादॆऩ्ऩिल् अपराधमावदु परानिष्ट करणमागैयाले असुर निराकरणादि कळिले सुदर्शनादि कळुक्कदुवु मुण्डिऱे यॆऩ्ऩवरुळिच्चॆय्गिऱार्.
 </details>
 
-
 #### नित्य-मुक्ताः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -918,6 +963,11 @@ their having committed offences against the Lord.
 पर-तन्त्र-चेतनतैयाले स्व-रूप-योग्यतैय् उण्डेय् आगिलुम्  
 ईश्वरानभिमत-विपरीतानुष्ठानम् इल्लामैयाले  
 सह-कारि-योग्यतैय् इल्लै.  
+</details>
+
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+नित्यानां मुक्तानां च परतन्त्रचेतनत्वात् स्वरूपयोग्यतासत्त्वेऽपि ईश्वरानभिमतविपरीतानुष्ठानाभावात् सहकारियोग्यता नास्ति।
 </details>
 
 <details><summary>English</summary>
@@ -960,13 +1010,17 @@ there are no auxiliary causes for such experiences.
 ...
 </details>
 
-
 #### ईश्वरः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ईश्वरऩ् सर्व-प्रशासिताव् आय्  
 ताऩ् ऒरुत्तरुक्कु शासनीयऩ् अऩ्ऱिक्के निऱ्कैयाले  
 पर-तन्त्र-चेतनत्वम् आगिऱ स्व-रूप-योग्यतैयुम् इल्लै.
+</details>
+
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+ईश्वरस्य सर्वप्रशासितृतयाऽनन्यशासनीयतया चावस्थानात् परतन्त्रचेतनत्वरूपा स्वरूपयोग्यताऽपि नास्ति;
 </details>
 
 <details><summary>English</summary>
@@ -1027,10 +1081,14 @@ and with no one else to command Him.
 (सा।सं।) दाचिदस्वप्रकाशं कारयति किमिति प्राप्तेनेत्याह।
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स्व-तन्त्रऩ् आगैयाले स्व-तन्त्राज्ञातिलङ्घनम् आगिऱ सह-कारि-योग्यतैयुम् इल्लै.
+</details>
+
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+स्वतन्त्राज्ञातिलङ्घनरूपा सहकारियोग्यता च नास्ति।
 </details>
 
 <details><summary>English</summary>

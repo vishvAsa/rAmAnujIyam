@@ -27,6 +27,11 @@ title = "०५ नमस्य् अर्थ-त्रय-सङ्ग्र�
 निरुक्त-बलत्ताले पॆऱ्ऱदु।)
 </details>
 
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+(प्रणवस्य एकाक्षरस्य एकपदत्वे सत्यपि अक्षरत्रयं कृत्वा एतानि अक्षराणि पृथक् पदानि गृहीत्वा एकस्य वाक्यार्थस्यानुसन्धानम्, "नमः" इति प्रणामवाचिनः एकस्याव्ययस्य सतः तद्विभज्य वाक्यार्थग्रहणं च निरुक्तबलेन लब्धम्।)
+</details>
+
 <details><summary>मूलम्</summary>
 
 (प्रणवमोरक्षरमायिरुप्पदॊरु पदमायिरुक्क वक्षरत्रयमाक्कि इव्वक्षरङ्गळैत् तऩित्तऩिये पदङ्गळागक्कॊण्डु ऒरु वाक्यार्थमनुसन्धिक्कैयुम्, नमस्सॆऩ्ऱु प्रणामवाचियायिरुप्पदॊरु अव्ययमायिरुक्क इत्तै विभजित्तु वाक्यार्थङ्गॊळ्ळुगैयुम् निरुक्तबलत्ताले पॆऱ्ऱदु।)
@@ -149,7 +154,6 @@ title = "०५ नमस्य् अर्थ-त्रय-सङ्ग्र�
 [[P284]]
 </details>
 
-
 <details><summary>English</summary>
 
 That the word namas has these meanings, viz.,  
@@ -253,7 +257,6 @@ Todos estos **son** Śeṣa solo para Bhagavān ",
 
 </details>
 
-
 <details><summary>English</summary>
 
 THE THREE MEANINGS OF NAMAS: Sthula, Sukṣma and Para 
@@ -263,7 +266,6 @@ THE THREE MEANINGS OF NAMAS: Sthula, Sukṣma and Para
 
 Los tres significados de Namas: Sthula, Sukṣma y Para
 </details>
-
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -277,7 +279,6 @@ Los tres significados de Namas: Sthula, Sukṣma y Para
 
 अस्य नमः-शब्दस्य स्थूल-सूक्ष्म-परा इति त्रीन् अर्थान् विभज्य अहिर्बुध्न्यो व्याचचक्षे --
 </details>
-
 
 <details><summary>English</summary>
 
@@ -621,7 +622,6 @@ que **es inclinado** a
 y que los demás **se inclinan** ante él.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 अज्यायांसोऽपरे सर्वे ज्यायानेको मतः परः । नन्तृनन्तव्यभावेन तेषां तेन समन्वयः ॥
@@ -669,7 +669,6 @@ y que los demás **se inclinan** ante él.
 **एकः** - ऒब्बनाद परमात्मने, **परः** - सर्व-श्रेष्ठनागिरुवदरिन्द, **ज्यायान्** ऎन्दु हेळिसिकॊळ्ळुवनॆम्बुदु, **मतः** - अभिप्रायवु, हागॆये **अपरे सर्वे** - मिक्कवरॆल्लरू **अज्यायांसः "अशुद्धास् ते समस्तास् तु"** ऎन्दु हेळिरुव हागॆ निकृष्टरागि अज्याय-तरगतिगॆ सेरिदवरु ऎम्बुदू, **मतः** - अभिप्रायवु. अवरिब्बरिगू ऎन्दरॆ परमात्मनिगू मत्तु जीवात्म-वर्गक्कू सम्बन्धवुण्टु ऎन्दु हेळल्पट्टितल्ला, आ सम्बन्धवॆन्ताद्दॆन्दु ईग विवरिसि हेळुत्तारॆ- **तेन** - आ उत्कृष्टनाद परमात्मनॊन्दिगॆ, **तेषां** - आ निकृष्टराद जीवात्मर, **समन्वयः** - सम्बन्धवु, हेगॆ ? ऎन्दरॆ **नन्तृ-नन्तव्य-भावेन** - सेविसुव ऎन्दरॆ नमस्करिसुव मत्तु नमस्करिसल्पडलु योग्यवाद भावदिन्द सम्बन्धवॆम्ब भाववु, 
 
 </details>
-
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -778,12 +777,10 @@ Cuando el sensible ser **se inclina hacia** la persona superior **sin esperar** 
 Ese sentimiento **se llama** namana (**inclinado**)
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 नीचोच्चयोस्स्वभावोऽयं नन्तृनन्तव्यतात्मकः । उपाधिरहितेनायं येन भावेन चेतनः ॥ नमति ज्यायसे तस्मै तद्वा नमनमुच्यते ।
 </details>
-
 
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
@@ -849,7 +846,6 @@ for it is this thought that is the cause of the bowing (of the body).
 Y siempre **soy** su Śeṣa ",  
 Porque **es** este **pensamiento** el que **es** la causa de la **inclinación** (del cuerpo).
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -918,7 +914,6 @@ Porque **es** este **pensamiento** el que **es** la causa de la **inclinación**
 
 </details>
 
-
 ### नामनम्
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -958,7 +953,6 @@ Esto **es** seguro.
 Bhagavān, que **es** más alto, **observa** la inclinación del hombre que **es** más bajo  
 y **se dobla** (está **inclinado**) (para **hacerle** gracia).
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -1034,7 +1028,6 @@ this action is called namas.
 Ya que **hace** que Bhagavān **se doble** a favor,  
 Esta acción **se llama** Namas.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -1246,7 +1239,6 @@ The desire for (other) fruit or gain is opposed to this aṅga.
 El **deseo** de (otra) fruta o **ganancia se opone** a este AṅGA.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 अङ्गपूर्तिमिमां शृणु । शाश्वती मम संसिद्धिरियं प्रह्वीभवामि यत् ॥ पुरुषं परमुद्दिश्य न मे सिद्धिरितोऽन्यधा । इत्यङ्गमुदितं श्रेष्ठं फलेप्सा तद्विरोधिनी ॥ 
@@ -1325,7 +1317,6 @@ El **deseo** de (otra) fruta o **ganancia se opone** a este AṅGA.
 तद्-**विरोध उदीर्यते** ॥ 
 </details>
 
-
 <details><summary>English</summary>
 
 Ākiñcanya or being destitute  
@@ -1355,7 +1346,6 @@ El **pensamiento** de que uno **es** independiente
 y **podría actuar** por su propia cuenta  
 **se opone** a esto.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -1457,7 +1447,6 @@ y **podría actuar** por su propia cuenta
 > इत्य् एतत् तु तृतीयकम् ॥  
 </details>
 
-
 <details><summary>English</summary>
 
 The third aṅga is the thought that,  
@@ -1475,7 +1464,6 @@ El **es** misericordioso con todas las criaturas
 y siempre **se ha inclinado** en mostrarles su gracia.  
 Esto **se llama** mahaviśvāsa o fe intensa
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -1621,7 +1609,6 @@ Este **pensamiento se opone** a la fe intensa.
 
 </details>
 
-
 ##### गोप्तृत्व-वरणम्
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1649,7 +1636,6 @@ Este **pensamiento se opone** a la fe intensa.
 इत्य् उत्प्रेक्षा-निमित्तजा ॥
 </details>
 
-
 <details><summary>English</summary>
 
 > The fourth aṅga is the thought that Bhagavān is all-powerful  
@@ -1675,7 +1661,6 @@ El obstáculo para este aṅga
 Él **sería** indiferente a nosotros  
 como **está** sin la calidad de la bondad.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -1866,7 +1851,6 @@ Tanto los que **se mueven** como los que **no se mueven** ...
 **Hacer** lo que es dañino para ellos **se opone** a esto.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 चराचराणि भूतानि सर्वाणि भगवद्वपुः ॥ अतस्तदानुकूल्यम्मे कार्यमित्येव निश्चयः । षष्ठमङ्गं समुद्दिष्टं तद्व्याघातो निराकृतिः ॥ 
@@ -1975,7 +1959,6 @@ Las UPAṅGAS **son** aquellos que **son** accesorios para AṅGas:
 aquí la **evitación** de lo que **se opone** a los respectivos AṅGAs).
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 पूर्णमङ्गैरुपाङ्गैश्च नमनन्ते प्रकीर्तितम् । ’’(अहिर्बुध्न्य-संहिता ५२-१८ मुदल् २३)‘स्थूलोऽयं नमसस्त्वर्थः 
@@ -2014,7 +1997,6 @@ aquí la **evitación** de lo que **se opone** a los respectivos AṅGAs).
 
 </details>
 
-
 ## सूक्ष्मार्थः - जीव-स्वरूपम्
 
 <details><summary>English</summary>
@@ -2026,7 +2008,6 @@ II. THE SUBTLE MEANING - SUKSHMĀRTHA:
 
 II. El significado sutil - Sukshmārtha:
 </details>
-
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2085,7 +2066,6 @@ II. El significado sutil - Sukshmārtha:
 
 </details>
 
-
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
 ई नमश्-शब्दवन्नु ऎरडु पदवागि **न, मः** ऎन्दु भागिसि **मः** ऎन्दरॆ हिन्दॆ उपपादिसिद रीतियल्लि **मम** ऎम्ब षष्ठी-विभक्तिय पदवागि भाविसि, **न मम** ऎम्ब अर्थवु बोधिसल्पडुत्तदॆ. 
@@ -2093,7 +2073,6 @@ II. El significado sutil - Sukshmārtha:
 [[P3148]]
 
 </details>
-
 
 ### म-म
 
@@ -2188,7 +2167,6 @@ Las dos letras "Ma", y "Ma" en "Mama" (mía) **significan** la noción de 'mía'
 बुद्ध्या सात्र **निवार्यते** ।+++(4)+++
 </details>
 
-
 <details><summary>English</summary>
 
 > The thought regarding oneself and those things that are connected with one  
@@ -2217,7 +2195,6 @@ que **son** de tiempo inmemorial (sin inicio).
 > Esta noción **puede ser contrarrestada** por el pensamiento correcto  
 a saber, "me na" (estos **no son** míos).
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -2263,7 +2240,6 @@ a saber, "me na" (estos **no son** míos).
 स शेषः परमात्मनः ।"  
 </details>
 
-
 <details><summary>English</summary>
 
 > The meaning of "me na" is,  
@@ -2281,7 +2257,6 @@ they are śeṣas to the Supreme Being."
 (Mi) cuerpo y otras cosas **no son** mías;  
 **Son** Śeṣas para el ser supremo ".
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -2357,7 +2332,6 @@ Con este **entendimiento** correcto,
 esos **pensamientos** falsos que **pertenecen** a uno mismo **desaparecen**.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 इति बुद्ध्या निवर्तन्ते तास्ताः स्वीया मनीषिकाः ॥ 
@@ -2411,7 +2385,6 @@ esos **pensamientos** falsos que **pertenecen** a uno mismo **desaparecen**.
 स्वातन्त्र्य-स्वत्व-धीमयम् ॥  
 </details>
 
-
 <details><summary>English</summary>
 
 > Owing to those false thoughts that have arisen from false impressions (vāsanas ),  
@@ -2431,7 +2404,6 @@ and which have grown in strength by notions opposed to the true nature of things
 "I am independent,  
 these things are mine." 
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -2551,7 +2523,6 @@ Bhagavān (Viṣṇu) **es** el ser o alma interior de todos.
 
 </details>
 
-
 <details><summary>विजय-राघवः (क) - अवतारिका</summary>
 
 **मुन्दॆ मूरनॆय पर-रूपार्थवन्नु उपदेशिसुत्तारॆ.** 
@@ -2599,12 +2570,10 @@ Bhagavān (Viṣṇu) **es** el ser o alma interior de todos.
 > Así **se ha explicado** el significado sutil,
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 इति ते सूक्ष्म उद्दिष्टः 
 </details>
-
 
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
@@ -2649,7 +2618,6 @@ que **es** diferente (de lo que **se ha dicho** antes).
 
 परमन्यन्निशामय ।   
 </details>
-
 
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
@@ -2717,7 +2685,6 @@ y el visarga (aspirado final) vis., "s" (en "namas") **significa** bhagavān.
 Este **es** el significado **obtenido** de esa palabra (namas):-
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 पन्था नकार उद्दिष्टो मः प्रधान उदीर्यते ॥ विसर्गः परमेशस्तु तत्रार्थोऽयं निरुच्यते । 
@@ -2753,7 +2720,6 @@ Este **es** el significado **obtenido** de esa palabra (namas):-
 **नकारः**- नकारवु, **पन्था** - मार्गवागि ऎन्दरॆ आतनन्नु सेरलु उपायवागि **उद्दिष्टः** - हेळल्पट्टिरुत्तदॆ. **मः** ऎम्बुदु **प्रधानं** - मुखवादुदागि, ऎन्दरॆ मुख्यवाद उपायवागि, **उदीर्यते** - हेळल्पट्टिरुत्तदॆ. **विसर्गस् तु** - विसर्गवादरो, **परमेशः** - सर्वेश्वरनॆन्दु हेळल्पट्टिरुत्तदॆ. इदरिन्द प्रधाननाद सिद्धोपायनु परमात्मने ऎम्बर्थवन्नु ई नमश्-शब्दवु बोधिसुत्तदॆन्दु हेळुत्तारॆ.- **तत्र** - आ नमश्-शब्ददल्लि, अथवा ई परार्थवन्नु हेळुव सन्दर्भदल्लि, **अयम् अर्थः** - ई मुन्दॆ हेळुव अर्थवे, **निरुच्यते** - निरुक्तिय मूलक तोरिबरुत्तदॆ. एनॆन्दरॆ 
 
 </details>
-
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2794,7 +2760,6 @@ y **se llama** puruṣottama -
 (para **alcanzarlo**),  
 Bhagavān **es** él mismo el principal medio **llamado** Namana,
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -2949,7 +2914,6 @@ Bhagavān **es** él mismo el principal medio **llamado** Namana,
 इत्य् अयम् अर्थः स्वतः प्राप्तः । 
 </details>
 
-
 <details><summary>English</summary>
 
 Since, in the above, it is stated that  
@@ -2967,7 +2931,6 @@ Solo el supremo Śeṣī **debe ser inclinado** o **buscado** como **refugio**,
 el ser a quien namas **se debe**  
 **es** el supremo Śeṣī.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -3048,7 +3011,6 @@ el ser a quien namas **se debe**
 +++("भगवान्"→)+++ विशेष-नाम-धेयम्। 
 </details>
 
-
 <details><summary>नीलमेघः (सं)</summary>
 
 > परम-शेषी अमुक 
@@ -3057,7 +3019,6 @@ el ser a quien namas **se debe**
 +++("भगवान् मे परो नित्यम्" इत्यत्र)+++  
 +++("भगवान्"→)+++ विशेष-नाम-धेयम्। 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -3158,7 +3119,6 @@ Se **da** el nombre específico (Bhagavān).
 इति
 </details>
 
-
 <details><summary>English</summary>
 
 In one of the ślokas quoted before,it is said, 
@@ -3172,7 +3132,6 @@ En uno de los Ślokas **citados** antes, **se dice** que,
 
 > "**Hacer** lo que los Śāstras **se oponen** a esto (**evitando** lo que **es** desagradable para él)",
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -3250,7 +3209,6 @@ Y también
 > "**Hacer** el mal con otras criaturas **se opone** a esto (que **haga** lo que le agrade)".
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 ‘‘तद्व्याघातो निराकृतिः’’ ऎऩ्ऱुञ्जॊऩ्ऩ वचनङ्गळुक्कु 
@@ -3266,7 +3224,6 @@ Y también
 
 ऎऩ्ऩवरुळिच् चॆय्गिऱार्।
 </details>
-
 
 <details><summary>विजय-राघवः (क)</summary>
 
@@ -3293,7 +3250,6 @@ Y también
 इत्य्-अत्र तात्पर्यम् । 
 </details>
 
-
 <details><summary>English</summary>
 
 The gist of these sentences is that, 
@@ -3313,7 +3269,6 @@ ocurre un acto deliberado y que **es** desagradable (para el Señor),
 **No hay** la determinación de **hacer** lo que es agradable (para él)  
 y también cosas como la **abstinencia** en el **pensamiento** de **hacer** lo que es desagradable (para él).
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -3355,7 +3310,6 @@ y también cosas como la **abstinencia** en el **pensamiento** de **hacer** lo q
 अनेन स-रुचि परिगृहीतायाः स्वतन्त्र-भगवद्-आज्ञाया विरुद्धं भवति ।
 </details>
 
-
 <details><summary>English</summary>
 
 If, after the performance of prapatti,  
@@ -3371,7 +3325,6 @@ El hombre deliberadamente **hace** lo que es desagradable (para él),
 Él actúa de una manera que **se opone** al b de Bhagavān,  
 a quien **buscó** con entusiasmo (mientras realizaba Prapatti).
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -3452,7 +3405,6 @@ a quien **buscó** con entusiasmo (mientras realizaba Prapatti).
 व्याकरणानुबद्धया स्फुट-व्युत्पत्त्या प्रतीयमानो ऽर्थः । 
 </details>
 
-
 <details><summary>English</summary>
 
 In the ślokas cited above,  
@@ -3524,7 +3476,6 @@ Lo que **parece** obvio de la **derivación** etimológica **según** la gramát
 
 </details>
 
-
 ### सूक्ष्मता
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -3538,7 +3489,6 @@ Lo que **parece** obvio de la **derivación** etimológica **según** la gramát
 वर्ण-साम्यादीन्य् अवलम्ब्य प्रवर्तमानस्य निरुक्तस्य बलेन प्रतीयमानो ऽर्थः । 
 </details>
 
-
 <details><summary>English</summary>
 
 The subtle meaning (sūkṣmārtha) is that which appears from interpretation based on the similarity of syllables on the strength of Nirukta. 
@@ -3548,7 +3498,6 @@ The subtle meaning (sūkṣmārtha) is that which appears from interpretation ba
 
 El significado sutil (sūkṣmārtha) **es** el que **aparece** a partir de la **interpretación basada** en la similitud de las sílabas en la fuerza de Nirukta.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -3603,7 +3552,6 @@ El significado sutil (sūkṣmārtha) **es** el que **aparece** a partir de la *
 रहस्य-शास्त्र-प्रतिपादिताक्षर-निघण्टु-प्रक्रियया प्रतीयमानो ऽर्थः ।  
 [[P287]]
 </details>
-
 
 <details><summary>English</summary>
 
@@ -3675,7 +3623,6 @@ con la ayuda de las **convenciones** con respecto al significado de las letras.
 विविच्य प्रत्यपादि । 
 </details>
 
-
 <details><summary>English</summary>
 
 (In the ślokas cited above), in the first (sthulartha) interpretation,  
@@ -3721,7 +3668,6 @@ y **se explica** la estructura o **constitución** de Sādhyopāya con sus AṅG
 
 </details>
 
-
 ### सूक्ष्मार्थ-सारः - स्वरूप-ज्ञान-शुद्धिः
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3735,7 +3681,6 @@ y **se explica** la estructura o **constitución** de Sādhyopāya con sus AṅG
 अनन्तरं मोक्षोपायाधिकारिणो ऽवश्यापेक्षितं  
 निरपेक्ष-स्वातन्त्र्यादि-निवृत्ति-पूर्वक-- स्वरूप-शोधनम् अकारि । 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -3810,7 +3755,6 @@ a saber, que **no tiene** independencia incondicional.
 
 </details>
 
-
 ### परार्थ-सारः - सिद्धोपायता-प्राधान्यम्
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3883,7 +3827,6 @@ y quién también **es** el objeto a alcanzar.
 
 </details>
 
-
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
 इदु संहितॆयल्लि 
@@ -3948,7 +3891,6 @@ La **rendición** (de uno mismo) **es** más importante que todos los otros upā
 ऎम्बुदु अनसन्धेयवु. 
 
 </details>
-
 
 ## सङ्ग्रहः
 
@@ -4301,7 +4243,6 @@ que **es** como **atrapar** los cuernos
 नान्योऽन्य-शरणा इमे +++(जीवाः)+++॥  
 </details>
 
-
 <details><summary>English</summary>
 
 Since the consideration that has been pointed out in regard to one,  
@@ -4315,7 +4256,6 @@ Desde la **consideración** que **se ha señalado** con respecto a uno,
 **se aplica** igualmente a los demás también,  
 **No se trata** de que nadie sea el salvador de cualquier otro.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -4369,7 +4309,6 @@ Desde la **consideración** que **se ha señalado** con respecto a uno,
 आदरॆ लोकदल्लि कॆलवरु रक्षकरागियू इतररु रक्ष्यरागियू कण्डिरुवॆवु अल्लवे ? ऎन्दरॆ ऐहिकवागियू सोपाधिकवागियू तन्दॆ मग, राजा प्रजॆ, भर्तृ-भार्य, स्वामि-भृत्य, गुरु-शिष्य इन्तह सम्बन्ध-मूलकवागियू इरुव रक्षणॆयु इल्लि हेळल्पडलिल्लवु. बद्ध-दॆशॆयल्लि प्राप्तवागुव दुःखगळ दॆशॆयिन्द बिडुगडॆयन्नुण्टुमाडबहुदु. आगलि, मोक्ष-प्राप्ति-रूप--रक्षणॆयु मुख्यवागि गुरुवू भर-न्यासानुष्ठानक्कॆ कारण-भूतनागि रक्षकनल्लवो ? ऎन्दरॆ गुरुविगू कूड निरपेक्ष-शरण्यत्वविल्लवॆन्दु उपदेशिसुत्तारॆ. इन्तह निरपेक्ष-शरणत्व परमात्मनॊब्बनल्ले नियतवादुदॆन्दु हेळुत्तारॆ. 
 
 </details>
-
 
 <details open><summary>विश्वास-प्रस्तुतिः (सं॰प॰)</summary>
 

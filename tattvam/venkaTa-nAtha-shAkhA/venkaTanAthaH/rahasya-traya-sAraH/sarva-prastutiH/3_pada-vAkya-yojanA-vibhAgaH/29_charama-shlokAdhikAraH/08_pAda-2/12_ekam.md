@@ -1,6 +1,7 @@
 +++
 title = "१२ एकम्"
 +++
+
 <details><summary>English</summary>
 
 THE MEANING OF EKAM IN THE CARAMA ŚLOKA: page564
@@ -23,7 +24,6 @@ LA **RESPUESTA** DE EKAM EN EL CARAMA ŚOKA: página 564
 (1) "माम्" इति पदे एकवचनेनैकत्वे प्रतीते सति 
 </details>
 
-
 <details><summary>English</summary>
 
 (1) While the singular form mām (me) itself **indicates** the idea of 'alone' (ekam),  
@@ -33,7 +33,6 @@ LA **RESPUESTA** DE EKAM EN EL CARAMA ŚOKA: página 564
 
 (1) Mientras que la forma singular mām (yo) misma **indica** la idea de 'solo' (ekam),
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -157,7 +156,6 @@ el **uso** de "ekam" después de "mām" **es** para **sugerir** la identidad del
 y los medios para **alcanzarlo**.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 पिऩ्बुम् एकशब्दम् ’’तऩ्ऩैत्तन्द कऱ्पगम्’’(तिरुवाय्मॊऴि २-७-११)  ऎऩ्गिऱबडिये प्राप्यऩाऩवऩ् ताऩे प्रापकऩाऩबडियाले उपायफलैक्यत्तैच् चॊल्लुगिऱदॆऩ्ऱुम् योजिप्पर्गळ्। 
@@ -261,7 +259,6 @@ Entonces **no tendrás** miedo de ningún tipo".
 इदुक्कु ‘‘मामेकमेव शरणं’’(श्रीभागवतम् ११-१२-१४) ऎऩ्गिऱ समानप्रकरणवाक्यमुमनुगुणम्। 
 </details>
 
-
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
 इन्द योजऩैक्कु समानप्रकरणस्थप्रमाणान्तरवाक्यानुगुण्यमुण्डॆऩ्गिऱार् इदुक्कु मामेकमेव शरणमिति ।  
@@ -359,7 +356,6 @@ Entonces **no tendrás** miedo de ningún tipo".
 [[P378]]
 </details>
 
-
 <details><summary>English</summary>
 
 Since the word "eva" (only) **is** already **present**,  
@@ -377,7 +373,6 @@ por la **existencia** o **uso** de la palabra "ekam" además de únicamente.
 
 (Este **propósito es** la **declaración** de la unidad de los medios y el fin).
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -444,7 +439,6 @@ por la **existencia** o **uso** de la palabra "ekam" además de únicamente.
 केवल-पर्यायः सन्  
 </details>
 
-
 <details><summary>नीलमेघः (सं)</summary>
 
 > ‘‘मुख्यान्य-केवलेष्व् एकम्’’() 
@@ -473,7 +467,6 @@ y '**no hay** otra que esto',
 
 **es**, en esta frase, un mero sinónimo de "ningún otro"
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -567,7 +560,6 @@ y
 > "**Busca** la **protección** sólo de Él (y de ningún otro)".
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 ‘‘मामेव ये प्रपद्यन्ते’’(गीता ७-१४), ‘‘तमेव शरणङ्गच्छ’’(गीता १८-६२) इत्यादिगळिऱ्पडिये अवधारणार्थमाय् 
@@ -607,7 +599,6 @@ y
 इति चाचक्षते । 
 </details>
 
-
 <details><summary>English</summary>
 
 In this way, they **mention** that  
@@ -623,7 +614,6 @@ De esta manera **mencionan** que
 a uno **se le hace entender** que  
 uno **no puede adoptar** un upāya por su propia independencia.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -694,6 +684,11 @@ uno **no puede adoptar** un upāya por su propia independencia.
 रक्षैयिले तऩक्कुम् कर्तृत्वन् तोऱ्ऱि  
 </details>
 
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+कथम् इति चेत् — स्व-रक्षणाय उपयुक्तानि वशीकरणानि शास्त्र-नियुक्तेन स्वेन अनुष्ठीयमानत्वात् रक्षायां स्वस्यापि कर्तृत्वे प्रतिभासमाने
+</details>
+
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
 कथम् इति चेत् —  
@@ -701,7 +696,6 @@ uno **no puede adoptar** un upāya por su propia independencia.
 शास्त्रनियुक्तेन स्वेनानुष्ठानाद्  
 रक्षायां स्वस्यापि कर्तृत्वे प्रतीते  
 </details>
-
 
 <details><summary>English</summary>
 
@@ -722,7 +716,6 @@ Mientras el hombre **adopta**, para su propia **protección**,
 los medios **ordenados** para Él por los śāstras  
 por **propiciar** (al Señor),
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -790,7 +783,6 @@ por **propiciar** (al Señor),
 स्वस्मिन्न् अपि उपायत्वस्याभिमाने प्रसज्यमाने, 
 </details>
 
-
 <details><summary>English</summary>
 
 it **is** just **possible** that he **might think** of himself also as **doing something** for his **protection**  
@@ -840,7 +832,6 @@ quién **es** el Siddhopāya.
 
 इत्थं प्रसक्तम् उपाय-द्वित्वं निवर्तयत्य् एक-शब्दः । 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -937,7 +928,6 @@ la palabra "eka" **niega** que exista algún upāya aparte del Señor **para hac
 जीवस्य कर्तृत्वे प्रामाणिके सत्य् अपि  
 </details>
 
-
 <details><summary>English</summary>
 
 If it **be asked** how this **denial is made**,  
@@ -964,12 +954,10 @@ porque **se dice**: -
 de lo contrario los śāstras **no podrían tener** ningún significado o propósito".
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 अदु कऴिन्दबडि यॆऩ्ऩॆऩ्ऩिल्; ‘‘कर्ता शास्त्रार्थवत्त्वात्’’(ब्रह्मसूत्रम् २-३-३३) ऎऩ्गिऱबडिये जीवऩुक्कु कर्तृत्वम् प्रामाणिकमेयागिलुम् 
 </details>
-
 
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
@@ -1018,7 +1006,6 @@ de lo contrario los śāstras **no podrían tener** ningún significado o propó
 
 इदं पराधीनम् अल्प-विषयं प्रतिहति-योग्यं च वर्तते । 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -1087,7 +1074,6 @@ además de **estar** sujeto a **obstáculos**.
 अत एतत्-कृतोपायानुष्ठानस्यापि  
 </details>
 
-
 <details><summary>English</summary>
 
 Therefore though he **adopts** the upāya,  
@@ -1097,7 +1083,6 @@ Therefore though he **adopts** the upāya,
 
 Por lo tanto, aunque **adopte** el upāya,
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -1151,7 +1136,6 @@ incluso la **oración** de que Tú **debes** ser mi upāya
 **no surgiría** de mí."
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 ‘‘वरद! तव खलु प्रसादादृते शरणमिति वचोऽपि मे नोदियात्’’(वरद-राज-स्तवः ८८) ऎऩ्ऱु सॊल्लुगिऱबडिये
@@ -1175,7 +1159,6 @@ incluso la **oración** de que Tú **debes** ser mi upāya
 तत्-प्रेरितस्य 
 </details>
 
-
 <details><summary>English</summary>
 
 it **is** only on account of the Lord's grace.
@@ -1185,7 +1168,6 @@ it **is** only on account of the Lord's grace.
 
 **es** sólo por la gracia del Señor.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -1198,7 +1180,6 @@ it **is** only on account of the Lord's grace.
 
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अवऩ् सह-कारिय् आगाद बोदु  
@@ -1210,7 +1191,6 @@ it **is** only on account of the Lord's grace.
 तस्मिन्न् +++(भगवति)+++ अ-सह-कुर्वाणे  
 प्रसारणाकुञ्चनयोर् अप्य् असमर्थस्य, 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -1265,7 +1245,6 @@ la jīva **ni siquiera puede estirar** sus extremidades o **doblarlas**.
 तत्-प्रदास्यमान-फलार्थं चातकवत् तद्-उन्मुखतया ऽवतिष्ठमानस्यास्य  
 </details>
 
-
 <details><summary>English</summary>
 
 Therefore he **practises** the upāya  
@@ -1287,7 +1266,6 @@ y **lo admira** como el pájaro chataka
 para la fruta **deseada**  
 **para ser dado** por Él.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -1328,7 +1306,6 @@ para la fruta **deseada**
 
 </details>
 
-
 <details><summary>English</summary>
 
 So it **is** improper for the intelligent **aspirant** to mukti  
@@ -1349,7 +1326,6 @@ y **puede cumplir** sin **obstáculos**.
 
 Este **es**, según estos **comentaristas**, el **significado** de la palabra "eka" (sólo Él y ningún otro).
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -1391,7 +1367,6 @@ Este **es**, según estos **comentaristas**, el **significado** de la palabra "e
 इत्य् अप्य् आचक्षते । 
 </details>
 
-
 <details><summary>English</summary>
 
 (3) **Following** this line of reasoning,  
@@ -1411,7 +1386,6 @@ they **say** also that
 which **is** sādhyopāya  
 as **being** equal to Siddhopāya. 
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -1515,7 +1489,6 @@ as **being** equal to Siddhopāya.
 इयं प्रपत्तिर् भक्ति-योगवत् प्रसादनत्वेन विहिता सत्य् अपि 
 </details>
 
-
 <details><summary>English</summary>
 
 If it be **asked** how,  
@@ -1531,7 +1504,6 @@ la **respuesta es** la **siguiente**:-
 
 Aunque, al igual que el bhakti yoga, el prapatti también **ha sido ordenado** como un **esfuerzo** para **propiciar** (al Señor),
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -1596,7 +1568,6 @@ Aunque, al igual que el bhakti yoga, el prapatti también **ha sido ordenado** c
 [[P379]]  
 </details>
 
-
 <details><summary>English</summary>
 
 yet its **purpose is** merely to **allay** the **displeasure** of the Supreme Ruler  
@@ -1608,7 +1579,6 @@ who **has** innate compassion and other such qualities.
 sin embargo, su **propósito** es simplemente **calmar** el **descontento** del Gobernante Supremo  
 que **tiene** compasión innata y otras cualidades similares.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -1640,7 +1610,6 @@ que **tiene** compasión innata y otras cualidades similares.
 साक्षात्-फलस्य सह-ज--सामर्थ्य-कारुण्य-विशिष्टस्यास्य सङ्कल्प एव कारणं यथा स्यात्, 
 </details>
 
-
 <details><summary>English</summary>
 
 For the direct **attainment** of the **desired** fruit,  
@@ -1654,7 +1623,6 @@ Para la **consecución** directa del fruto **deseado**,
 **es** sólo la voluntad del Señor quien **tiene**, por Su propia naturaleza, la capacidad y la compasión (**necesarias** para **proteger** a la jīva) -  
 **es** sólo Su **voluntad** la que **es** la causa.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -1699,7 +1667,6 @@ Para la **consecución** directa del fruto **deseado**,
 एतद्-आनुकूल्य-सङ्कल्पादि-युक्त- प्रपत्ति-मात्र-व्याज-सापेक्षे, 
 </details>
 
-
 <details><summary>English</summary>
 
 He **accepts** the **responsibility** for **protecting** the prapanna who **is** absolutely **destitute** of upāyas  
@@ -1717,7 +1684,6 @@ y Él mismo **está** en el lugar de upāyas más difíciles como el bhakti yoga
 Él **espera** sólo el vyāja (pretexto o **gesto**) de prapatti  
 **acompañado** de cosas tales como la **voluntad** de **hacer** lo que **le agrada**.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -1748,7 +1714,6 @@ y Él mismo **está** en el lugar de upāyas más difíciles como el bhakti yoga
 निर्-अपेक्षोपायत्वम् एवास्या न्यास-विद्याया वेद्याकारत्वेनावलम्ब्य 
 </details>
 
-
 <details><summary>English</summary>
 
 This nyāsa vidyā **does not require** any ancillary rite or accessory  
@@ -1772,7 +1737,6 @@ y **tiene** esto como su característica distintiva.
 अल्लदॆ बेरॆ इन्नु यावुदर अपेक्षॆ इल्लदवनागि, **निरपेक्षोपायत्ववे** - यावुदर अपेक्षॆ इल्लद इन्तह उपाय-भाववे, **ई न्यास-विद्यैक्कु** - ई भर-न्यासवॆन्नुव ब्रह्म-विद्यॆगॆ, **वेद्याकारमागक्कॊण्ड** - इदे मुख्यवागि तिळियतक्क विशेषवॆन्दु ग्रहिसि, 
 
 </details>
-
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1813,12 +1777,10 @@ como **indicado** en los **siguientes** pasajes:
 > > "Yo **rezo** para que sólo Tú **seas** mi upāya";
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 ‘‘त्वमेवोपायभूतो मे भव’’(अहिर्बुध्न्य-संहिता ३७-३१) ऎऩ्ऱु अपेक्षणीयऩायिरुक्क, 
 </details>
-
 
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
@@ -1835,7 +1797,6 @@ como **indicado** en los **siguientes** pasajes:
 कर्म-योगादिगळिन्द कूडिद, भक्ति-योगक्कॆ नानु अ-समर्थनादुदरिन्द नीने उपाय-स्थानदल्लि निन्तु अनुग्रहिसबॆकु. **ऎन्रु** - ऎम्बदागि **अपेक्षणीयनायिरुक्क** - भगवन्तनु प्रार्थिसल्पट्टिरुवदर मूलक, 
 
 </details>
-
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1854,7 +1815,6 @@ como **indicado** en los **siguientes** pasajes:
 इति, 
 </details>
 
-
 <details><summary>English</summary>
 
 > "I **made** Him the subject of the **thought**  
@@ -1869,12 +1829,10 @@ que el Señor **debe ser** mi upāya.
 Incluso esto **fue posible** sólo en virtud de Su compasión".
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 ’’ऎऩ्ऩुणर्विऩुळ्ळेय् इरुत्तिऩेऩदुवुमवऩदिऩ्ऩरुळे’’(तिरुवाय्मॊऴि ८-८-३) यॆऩ्ऱुम्, 
 </details>
-
 
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
@@ -1927,7 +1885,6 @@ Incluso esto **fue posible** sólo en virtud de Su compasión".
 इति चोक्तरीत्या
 </details>
 
-
 <details><summary>English</summary>
 
 > "O Lord that **mad'st me consent**  
@@ -1943,7 +1900,6 @@ y **me pusiste** bajo Tus pies"
 
 Como **se afirma** en estos pasajes,
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -1996,7 +1952,6 @@ Como **se afirma** en estos pasajes,
 इत्य् एक-शब्दस्य तात्पर्यम् ।
 </details>
 
-
 <details><summary>English</summary>
 
 to **place** the mere vyāja or pretext vis. prapatti,  
@@ -2018,7 +1973,6 @@ para **colocarlo** en pie de igualdad con Él
 
 Este **es** el **significado** de la palabra eka (únicamente, ningún otro).
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -2069,7 +2023,6 @@ Este **es** el **significado** de la palabra eka (únicamente, ningún otro).
 इत्थं सिद्धोपाय-विषये साध्योपायस्य व्याज-मात्र-रूपेणाप्रधानतया चावस्थितिम् अभिप्रेत्य, 
 </details>
 
-
 <details><summary>English</summary>
 
 Taking into **consideration** the fact that Sādhyopāya **is** a mere pretext or **gesture** (vyāja) in relation to Siddhopāya  
@@ -2081,7 +2034,6 @@ and **is without** any importance,
 **Tomando** en **consideración** el hecho de que Sādhyopāya **es** un mero pretexto o **gesto** (vyāja) en relación con Siddhopāya  
 y **no** tiene ninguna importancia,
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -2142,7 +2094,6 @@ y **no** tiene ninguna importancia,
 (1) el **conocimiento** de la **relación** de la śeṣa con la śeshī  
 (2) el mero **conocimiento** de que el Señor es el Siddhopāya,
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -2217,7 +2168,6 @@ y **no** tiene ninguna importancia,
 (3) **no resistencia** (a Su gracia) (4) mera **aceptación** o **receptividad**
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 अनिवारणमात्रम्, अनुमतिमात्रम्, 
@@ -2264,7 +2214,6 @@ y **no** tiene ninguna importancia,
 अ-चिद्-व्यावृत्ति-मात्रम्, चैतन्य-कृत्यम्, चित्तसमाधानम् +++(नैर्भर्यं प्रति)+++, 
 </details>
 
-
 <details><summary>English</summary>
 
 (5) the attitude of **being** different from acit or non-sentient matter  
@@ -2278,7 +2227,6 @@ and (7) (an act for) serenity of mind
 (6) la **actividad** del ser sintiente  
 and (7) (un acto para) la serenidad mental
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -2350,7 +2298,6 @@ and (7) (un acto para) la serenidad mental
 इत्य् एभिः प्रकारैर् अतिवादं कृतवन्तः । 
 </details>
 
-
 <details><summary>English</summary>
 
 \- some (writers) **exaggerated** its insignificance  
@@ -2363,7 +2310,6 @@ by **stating** that prapatti **consists** merely in (the above).
 \- algunos (escritores) **exageraron** su insignificancia  
 **afirmando** que prapatti **consiste** simplemente en (lo anterior).
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -2391,8 +2337,6 @@ by **stating** that prapatti **consists** merely in (the above).
 अति प्रसङ्गांश्च दर्शयति इप्पडि इत्यादिना
 </details>
 
-
-
 ### अतिवाद-परिहारः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2408,8 +2352,6 @@ by **stating** that prapatti **consists** merely in (the above).
 
 इति निर्णयो न युक्तः । 
 </details>
-
-
 
 <details><summary>English</summary>
 
@@ -2427,7 +2369,6 @@ cualquiera de ellos **es** el verdadero significado de prapatti,
 porque el significado (de estas exageraciones) **es** bastante diferente.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 इव्वन्यपरोक्तियैक् कॊण्डु इवैदाऩे यर्थमॆऩ्ऱऱुदियिड वॊण्णादु।
@@ -2443,7 +2384,6 @@ porque el significado (de estas exageraciones) **es** bastante diferente.
 स्व-भावञ् च सदा स्मर’’ 
 
 इत्यादिगळिल् सम्बन्धज्ञानत्तुक्कुम् उज्जीवकत्वन् दोऱ्ऱविल्लैयोवॆऩ्ऩ वरुळिच्चॆय्गिऱार् इव्वन्यपरोक्तियैक् कॊण्डु इति । सिद्धोपायप्राधान्यतात्पर्यकमाऩ इव्वुक्तियैक् कॊण्डॆऩ्ऱबडि। 
-
 
 अऱुदियिडवॊण्णादु - निश्चयिक्कमुडियादु, 
 </details>
@@ -2480,7 +2420,6 @@ porque el significado (de estas exageraciones) **es** bastante diferente.
 (सा।सं :) अन्यपरा, सिद्धोपायप्राधान्यपरा ।
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इवैय् ऎल्लाम् ‘‘शरणं व्रज’’ ऎऩ्गिऱ विधिक्कु विरुद्धङ्गळ् आम्। 
@@ -2491,7 +2430,6 @@ porque el significado (de estas exageraciones) **es** bastante diferente.
 एते सर्वे ऽपि "शरणं व्रज" इति विधेर् विरुद्धाः । 
 </details>
 
-
 <details><summary>English</summary>
 
 All these **interpretations are opposed** to the positive **injunction contained** in "śaraṇam vraja" (**seek me** as Thy Saviour). 
@@ -2501,7 +2439,6 @@ All these **interpretations are opposed** to the positive **injunction contained
 
 Todas estas **interpretaciones se oponen** al **orden positivo contenido** en "śaraṇam vraja" (**búscame** como Tu Salvador).
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -2519,7 +2456,6 @@ Todas estas **interpretaciones se oponen** al **orden positivo contenido** en "�
 इवैयॆल्लाम् इति ।
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अतिप्रसङ्गादि+++(→विधिविरोध)+++-दोषङ्गळुम् उण्डु। 
@@ -2531,8 +2467,6 @@ Todas estas **interpretaciones se oponen** al **orden positivo contenido** en "�
 [[P380]]
 </details>
 
-
-
 <details><summary>English</summary>
 
 They would also **lead to** too wide an application (atiprasaṅga). 
@@ -2542,7 +2476,6 @@ They would also **lead to** too wide an application (atiprasaṅga).
 
 También **conducirían** a una aplicación demasiado amplia (atiprasaṅga).
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -2560,7 +2493,6 @@ También **conducirían** a una aplicación demasiado amplia (atiprasaṅga).
 
 विरोधातिप्रसङ्गादिकळै उपपादिकङ्किऱार्।
 </details>
-
 
 #### सम्बन्ध-ज्ञान-मात्रम्?
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2580,7 +2512,6 @@ También **conducirían** a una aplicación demasiado amplia (atiprasaṅga).
 अस्य वाक्य-मात्र-जन्यत्वे +++("जानीही"त्य् अपि)+++ विधि-विषयत्वं न स्यात् ।
 </details>
  
-
 
 <details><summary>English</summary>
 
@@ -2604,7 +2535,6 @@ entonces, dado que este **conocimiento** surgiría por sí mismo de la oración 
 (**ordenando** 'sepa esto').
 
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -2633,7 +2563,6 @@ entonces, dado que este **conocimiento** surgiría por sí mismo de la oración 
 
 सम्बन्धज्ञानसिद्धोपायप्रतिपत्ती वाक्यमात्रजन्ये वा ?
 </details>
-
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2664,7 +2593,6 @@ y **sin hacer** lo **ordenado** en un vidhi o mandato,
 **oponerse** a (el espíritu de) los mandatos  
 **dirigiendo** a uno hacia upāsanas;
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -2700,7 +2628,6 @@ y **sin hacer** lo **ordenado** en un vidhi o mandato,
 विरोध:
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तत्त्व-ज्ञानम् उडैयवऩुक्कुप्  
@@ -2717,7 +2644,6 @@ y **sin hacer** lo **ordenado** en un vidhi o mandato,
 प्रपत्ति- +++("शरणं व्रज"→)+++विधि- +++(षडङ्गत्वादि-)+++लक्षणानुष्ठान+++(→द्वयोच्चारणादि)+++- वाक्योक्त-रीत्या  
 ऽस्याः स्वरूपम् अङ्गीकार्यम् ॥
 </details>
-
 
 <details><summary>English</summary>
 
@@ -2738,7 +2664,6 @@ aquellos que **describen** o **definen** sus características
 y los que **prescriben** la manera de **adoptarlo** (anushṭhāna)  
 (la **expresión** del Dvaya y similares).
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -2778,7 +2703,6 @@ y los que **prescriben** la manera de **adoptarlo** (anushṭhāna)
 (सा।सं :) द्वितीये प्रपत्तौ पर्यवसानम् ।
 </details>
 
-
 #### सिद्धोपाय-स्वीकारः?
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2817,7 +2741,6 @@ para lo cual **es competente**
 y que esta **rendición debe ser precedida** por la **oración ordenada** en los vidhis o mandatos.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 सिद्धोपायस्वीकारमॆऩ्ऱ पासुरत्तुक्कुम् सिद्धोपायत्तैयऱिन्दु अदु तऩक्कुक् कार्यकरमाम्बडि पण्णुगिऱ विधिप्राप्त प्रार्थनापूर्वक भरन्यासरूपाधिकारिकृत्यत्तिलेयिऱे तात्पर्यम्। 
@@ -2855,7 +2778,6 @@ y que esta **rendición debe ser precedida** por la **oración ordenada** en los
 सिद्धोपाय ज्ञानस्य स्वानुष्ठीयमान विधिसिद्ध भरन्यासोपयोगितया भरन्यास तात्पर्येणैव तथोक्तमिति भावः ।
 </details>
 
-
 #### अनिवारण-मात्रम्?
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2873,7 +2795,6 @@ y que esta **rendición debe ser precedida** por la **oración ordenada** en los
 रक्षकम् ईश्वरम् अयं पूर्वं प्रबलः सन् वारितवांश् चेत्,  
 ईश्वरस्येश्वरत्वं संकुचितं स्यात् ।+++(5)+++ 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -2893,12 +2814,10 @@ This **would imply** that Iśvara **is not omnipotent**
 Esto **implicaría** que Iśvara **no es omnipotente**
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 अनिवारणमात्रमॆऩ्ऱदु विलक्काद मात्रमाऩाल् रक्षकऩाऩ ईश्वरऩै इवऩ् मुऩ्बु प्रबलऩाय् विलक्किऩाऩागिल् ईश्वरऩुडैय ईश्वरत्वम् सङ्कुचितमाम्। 
 </details>
-
 
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
@@ -2941,7 +2860,6 @@ Esto **implicaría** que Iśvara **no es omnipotente**
 अनिवारणमात्रत्वपक्षे निवारणं स्वप्राबल्याद्वा ?
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अपराधत्ताले निग्रहत्तैय् उण्डाक्कि विलक्किऩाऩ् आगिल्  
@@ -2953,7 +2871,6 @@ Esto **implicaría** que Iśvara **no es omnipotente**
 अपराधेन निग्रहम् उत्पाद्य निवारितवांश् चेत्,  
 तर्ह्य् एतेन क्रियमाणया प्रपत्त्या प्रसादन-रूपयैव भाव्यम् । 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -2968,7 +2885,6 @@ o (b) Si **resistencia significa resistir** la gracia del Señor
 al **cometer** un **delito** e **incurrir** en un **castigo**,  
 De ello **se desprendería** que prapatti **es** sólo un medio de **propiciación**.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -2999,7 +2915,6 @@ De ello **se desprendería** que prapatti **es** sólo un medio de **propiciaci�
 (सा।सं :) अपराधैर्निग्रहजननद्वारा वा ?
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > स्व-रक्षणार्थ-व्यापारत्ताले विलक्किऩाऩ् 
@@ -3019,7 +2934,6 @@ De ello **se desprendería** que prapatti **es** sólo un medio de **propiciaci�
 ईश्वरेण मोक्ष-प्रदानं कर्तव्यं प्रसज्येत ॥ +++(5)+++
 </details>
 
-
 <details><summary>English</summary>
 
 (c) If **resistance means resisting** in means of one's own **activity** to **protect** oneself,  
@@ -3035,8 +2949,6 @@ entonces, dado que **no hay** tal **resistencia** de la naturaleza de la activid
 en estados tales como pralaya y suṣupti (**sueño** sin sueños)  
 y así también en el estado de **vigilia** cuando el hombre **es capaz** de **acción** pero **no actúa**, Iśvara **tendría que otorgarle** mokṣa.
 </details>
-
-
 
 <details><summary>मूलम्</summary>
 
@@ -3085,8 +2997,6 @@ y así también en el estado de **vigilia** cuando el hombre **es capaz** de **a
 सर्वमुक्तिः स्यात् ।
 </details>
 
-
-
 #### अनुमति-मात्रम्?
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -3099,7 +3009,6 @@ y así también en el estado de **vigilia** cuando el hombre **es capaz** de **a
 अनुमति-मात्रम् इत्य् उक्तौ  
 तद् उपासकस्यापि तुल्यम् ॥ 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -3158,7 +3067,6 @@ entonces **estaría** en pie de igualdad con upāsana.
 अनुमतिमात्रत्वपक्षे उपासकस्य तदारम्भ एव तत्सत्वान्मोक्षापत्तिः ।
 </details>
 
-
 #### अचिद्-व्यावृत्ति-मात्रम्?
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -3171,7 +3079,6 @@ entonces **estaría** en pie de igualdad con upāsana.
 अचिद्-व्यावृत्ति-मात्रस्य प्रतिकूलता-दशायाम् अपि संभवाद्  
 एतावन्-मात्रं रक्षणीयतायां प्रयोजकं भवितुं नार्हति ॥ +++(5)+++ 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -3221,7 +3128,6 @@ Esto, ciertamente, **no podría ser** la causa de **ser salvo** o **protegido**.
 मात्रत्वे प्रतिकूला अपि मुच्येरन् ।
 </details>
 
-
 #### चैतन्य-कृत्यम्?
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -3238,7 +3144,6 @@ Esto, ciertamente, **no podría ser** la causa de **ser salvo** o **protegido**.
 अस्याः कश्चिद् विशेषो नोक्तः स्यात् । +++(5)+++  
 </details>
 
-
 <details><summary>English</summary>
 
 (6) If prapatti **were to consist** in the mere **activity** of the sentient being,  
@@ -3254,7 +3159,6 @@ no sólo upāsanas, sino otras **actividades** del ser sintiente (como **comer, 
 **sería** la causa de la **salvación**.+++(5)+++  
 Entonces **no habría** diferencia entre prapatti y todas estas **actividades**.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -3311,7 +3215,6 @@ Entonces **no habría** diferencia entre prapatti y todas estas **actividades**.
 आद्ये यत्कि- ञ्चित्कृत्यादेव मोक्षापत्तिः ।
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 "चेतनऩुक्कुत् ताऩे वरुम् अद्" ऎऩ्ऱु विवक्षिक्किल्  
@@ -3324,7 +3227,6 @@ Entonces **no habría** diferencia entre prapatti y todas estas **actividades**.
 उपदेशादयो ऽनपेक्ष्याः स्युः ॥ 
 </details>
 
-
 <details><summary>English</summary>
 
 If it **be said** that prapatti **is** what **happens** to a man of its own accord,  
@@ -3336,7 +3238,6 @@ there would then **be no need** for **instructions** (upadeśa) concerning it.
 Si **se dice** que prapatti **es** lo que **le sucede** a un hombre por sí solo,  
 entonces **no habría necesidad** de **instrucciones** (upadeśa) al respecto.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -3369,8 +3270,6 @@ entonces **no habría necesidad** de **instrucciones** (upadeśa) al respecto.
 द्वितीये उपदेशादि वैय्यर्थ्यम् ।
 </details>
 
-
-
 #### फलानुपयुक्त-चित्त-समाधान-मात्रम्?
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -3385,7 +3284,6 @@ entonces **no habría necesidad** de **instrucciones** (upadeśa) al respecto.
 स्व-स्व-रुच्य्-अनुरूपं प्रतिपुरुषं भिद्येत । 
 </details>
 
-
 <details><summary>English</summary>
 
 (7) If it be said that prapatti **means** serenity of mind without the purpose of **obtaining** any fruit,  
@@ -3397,7 +3295,6 @@ then it **would vary** with different individuals in accordance with their respe
 (7) Si **se dice** que prapatti **significa** serenidad mental sin el propósito de **obtener** ningún fruto,  
 entonces **varía** con diferentes individuos de acuerdo con sus respectivos gustos.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -3475,7 +3372,6 @@ entonces **varía** con diferentes individuos de acuerdo con sus respectivos gus
 अधिकारि-विशेषणम् इति वक्तुं न शक्यम् । 
 </details>
 
-
 <details><summary>English</summary>
 
 (8) If prapatti **were** a mere attribute of the adhikāri  
@@ -3503,7 +3399,6 @@ Así que **no sería** apropiado **llamar** prapatti un atributo del adhikārī.
 (“Aquel que **desea** svarga **debe realizar** Jyotiṣṭoma".  
 En esta frase, el adhikārī **se ve** como aquel que **desea** un **determinado** fruto, a saber, Svarga.)
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -3565,7 +3460,6 @@ En esta frase, el adhikārī **se ve** como aquel que **desea** un **determinado
 विधेयायामेवा स्यामित्थमतिवादाः प्रसजन्ति चेद्भक्तावपि प्रसजेरन्नित्याह ।
 </details>
 
-
 #### उपासके तुल्यता
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -3581,7 +3475,6 @@ En esta frase, el adhikārī **se ve** como aquel que **desea** un **determinado
 उपासनादीनाम् अप्य् एवं +++(कर्तव्य-)+++लोपापादनं सुकरम् । +++(5)+++
 </details>
 
-
 <details><summary>English</summary>
 
 If it **were possible** to **condemn** (the performance of) prapatti in these ways,  
@@ -3595,7 +3488,6 @@ Si fuera posible **condenar** (la actuación de) prapatti de esta manera,
 aunque **está ordenado** como algo **que debe realizarse**,  
 **sería** igualmente posible **condenar** también upāsanas y similares de la misma manera.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -3636,8 +3528,6 @@ aunque **está ordenado** como algo **que debe realizarse**,
 कर्तव्यमिति ।
 </details>
 
-
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अप्-पोदु इम्-मुखङ्गळाले  
@@ -3649,7 +3539,6 @@ aunque **está ordenado** como algo **que debe realizarse**,
 
 तदा एभिर् मुखैः प्रपत्तेर् उपासनादिभ्यो व्यावृत्तेर् अभिधित्सा न निर्वहेत । 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -3664,7 +3553,6 @@ En ese caso, el intento de **distinguir** prapatti de upāsanas y similares
 (que fue el motivo de la **discusión**)  
 **fallaría**.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -3704,7 +3592,6 @@ En ese caso, el intento de **distinguir** prapatti de upāsanas y similares
 अप्पोदुम् इति ।
 </details>
 
-
 #### दृष्टि-विधिः?
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -3728,7 +3615,6 @@ En ese caso, el intento de **distinguir** prapatti de upāsanas y similares
 इति बुद्धिः कर्तव्येति चेत् — 
 </details>
 
-
 <details><summary>English</summary>
 
 If it **be said** that though this Siddhopāya (Iśvara ) **has accepted** the responsibility of **protecting** one  
@@ -3745,7 +3631,6 @@ y **está empeñado en conceder** el (**deseado**) fruto,
 sin embargo el hombre **debe considerar** que  
 esta **aceptación es innecesaria**,
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -3803,7 +3688,6 @@ esta **aceptación es innecesaria**,
 यदि तस्य निरपेक्षत्वमेव वास्तवं तदा
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इदु दृष्टि-विधि-पोले आरोपितम् आदल् +++(तेन प्रपत्तिकर्तव्यताया ऽविरोधी)+++  
@@ -3821,7 +3705,6 @@ esta **aceptación es innecesaria**,
 prapatti **would** then be a case of **meditating** on what **is not true** (drishti vidhi)  
 (and it **would not lead** to mokṣa ).
 
-
 (Drishti vidhi eg. "**Imagine** the mind to be Brahman and **meditate** on it".  
 This kind of **meditation would not +++(directly)+++ lead** to mokṣa.)
 
@@ -3834,14 +3717,12 @@ it **would be opposed** to the idea **contained** in the words of the Lord "śar
 prapatti **sería** entonces un caso de **meditar** sobre lo que **no es cierto** (drishti vidhi)  
 (y **no conduciría** a mokṣa).
 
-
 (Drishti vidhi, por ejemplo: "**Imagina** que la mente es Brahman y **medita** en ello".  
 Este tipo de **meditación no +++(directamente)+++ conduciría** a mokṣa.)
 
 Si **significa** el **pensamiento** de que la **aceptación** por parte de Iśvara también **es innecesaria**,  
 **se opondría** a la idea **contenida** en las palabras del Señor "śaraṇam vraja" (búsqueme como el Salvador).
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -3878,7 +3759,6 @@ Si **significa** el **pensamiento** de que la **aceptación** por parte de Iśva
 (सा।सं :) व्रजेति स्ववचनमेवैकशब्देन विरुद्ध्यत इत्यर्थः ।
 </details>
 
-
 ### निगमनम्
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -3890,7 +3770,6 @@ Si **significa** el **pensamiento** de que la **aceptación** por parte de Iśva
 
 अत ईश्वरः प्रसादनीयः सन् प्रधानः सिद्धोपायः।
 </details>
-
 
 <details><summary>English</summary>
 
@@ -3905,7 +3784,6 @@ Por lo tanto Iśvara **es** el objeto de **propiciación**
 y Él **es** el Siddhopāya  
 y **es** de gran importancia.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -3951,7 +3829,6 @@ y **es** de gran importancia.
 अथभरसमर्पणानन्तरं भरस्वीकर्तुरन्योपायैरनन्वय एकशब्दार्थ इति पक्षमाह ।
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 भक्ति-प्रपत्तिगळ् इरण्डुम् प्रसादनङ्गळ् आय्क् कॊण्डु  
@@ -3962,8 +3839,6 @@ y **es** de gran importancia.
 
 भक्ति-प्रपत्ती द्वे अपि प्रसादन-भूताव् अ-प्रधान-साध्योपायाव् इति 
 </details>
-
-
 
 <details><summary>English</summary>
 
@@ -3976,7 +3851,6 @@ and **are** Sādhyopāyas which **are not** so important.
 Tanto bhakti como prapatti **son** formas de **propiciación**  
 y **son** Sādhyopāyas que **no** son tan importantes.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -4000,7 +3874,6 @@ y **son** Sādhyopāyas que **no** son tan importantes.
 इवै इरण्डऱ्ऱु, अनयोर्द्वयोर्मध्ये ।
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इदैय् इरण्डत्त् ऒऩ्ऱिले  
@@ -4013,7 +3886,6 @@ y **son** Sādhyopāyas que **no** son tan importantes.
 यथाधिकारं स्थितिर् युज्यते ॥
 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -4074,7 +3946,6 @@ en cualquiera de estos dos, **según** su competencia.
 इत्य् आचक्षते ।
 </details>
 
-
 <details><summary>English</summary>
 
 (4) It has also **been stated** by some (ācāryas) that  
@@ -4105,12 +3976,10 @@ de modo que **no es necesario adoptar** ninguno de los medios (como upāsana)
 **prescrito** para la **consecución** del fruto **deseado**.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 अपेक्षितफलत्तुक्कुपायमाग विधित्त साधनान्तरङ्गळै यिडै यिडवेण्डादबडि प्रपत्तिक्कनन्तरम् भरस्वीकारम् पण्णिऩ शरण्यऩ् तऩित्तु निऱ्कुम् निलैयैप्पऱ्ऱ एकशब्दमॆऩ्ऱुञ्जॊल्लुवर्गळ्।
 </details>
-
 
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
@@ -4143,7 +4012,6 @@ de modo que **no es necesario adoptar** ninguno de los medios (como upāsana)
 अपेक्षितेति
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अद् ऎङ्ङऩेय् ऎऩ्ऩिल्;  
@@ -4160,7 +4028,6 @@ de modo que **no es necesario adoptar** ninguno de los medios (como upāsana)
 तद् अनन्तरम् +++(अङ्ग्य्-)+++उपासनादीनाम् अप्य् अनुष्ठाने कृते सति  
 फलोपायो भवन् शरण्यः 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -4179,7 +4046,6 @@ Si una persona **ha realizado** prapatti como aṅga
 y luego **adopta** también upāsanas y similares como angī,  
 el Salvador **se convierte** en el upāya del fruto **deseado**.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -4235,7 +4101,6 @@ el Salvador **se convierte** en el upāya del fruto **deseado**.
 फलोपायेति ।
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अकिञ्चनऩ् आय् विळम्ब-क्षमऩ्-अल्लादव् इवऩ् तिऱत्तिल्+++(=पक्षे)+++  
@@ -4251,7 +4116,6 @@ el Salvador **se convierte** en el upāya del fruto **deseado**.
 अस्य भारं स्वगुणेष्व् आरोप्य, 
 </details>
 
-
 <details><summary>English</summary>
 
 In the case of the man who **adopts** prapatti as a direct and independent means,  
@@ -4265,7 +4129,6 @@ En el caso del hombre que **adopta** prapatti como medio directo e independiente
 **siendo desprovisto** de los otros upAyas e impaciente por la demora,  
 el mismo Iśvara **toma**, sobre sus propias cualidades, la carga que **yace** entre prapatti y Él mismo.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -4314,7 +4177,6 @@ el mismo Iśvara **toma**, sobre sus propias cualidades, la carga que **yace** e
 भक्तं प्रतीत्यर्थः
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > ‘‘शरणं त्वां **प्रपन्ना** ये  
@@ -4337,7 +4199,6 @@ el mismo Iśvara **toma**, sobre sus propias cualidades, la carga que **yace** e
 इति
 </details>
 
-
 <details><summary>English</summary>
 
 As **stated** in the following passages :- 
@@ -4358,7 +4219,6 @@ y **buscarte** como upāya
 ellos también **pasan** más allá del saṁsāra  
 y **alcanza** Tu morada, Vaikuṇṭha”,
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -4390,7 +4250,6 @@ y **alcanza** Tu morada, Vaikuṇṭha”,
 (सा।सं :) शरणं सरणाग इति द्विरुक्त्या मुख्योपायत्वं दर्शितम् ।
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > ’’आऱ्+++(=गतिर् →प्राप्यं)+++ ऎऩक्कु +++(सन्)+++  
@@ -4409,7 +4268,6 @@ y **alcanza** Tu morada, Vaikuṇṭha”,
 [[P382]]
 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -4430,7 +4288,6 @@ y como el upāya para **alcanzarlo**"
 
 \- como **se indica** aquí,
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -4471,7 +4328,6 @@ y como el upāya para **alcanzarlo**"
 तन्दॊऴिन्दायॆऩ्ऱुम् सॊल्लुगिऱबडिये, इत्युक्तरीत्या ।
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 गुण-विशिष्टऩ् आऩ ताऩे निरपेक्ष-फल-प्रदऩ् आय् निऱ्कुम् निलैयै अनुसन्धित्तुक् कॊण्डु  
@@ -4490,7 +4346,6 @@ y como el upāya para **alcanzarlo**"
 
 इत्यत्रोक्तं भवति ।
 </details>
-
 
 <details><summary>English</summary>
 
@@ -4514,7 +4369,6 @@ Por lo tanto, lo que **se dice** en el carama śloka **viene** a esto:-
 > "**Ten** esto en cuenta  
 y **búscame** sólo a Mí para tu **salvación**".
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -4586,7 +4440,6 @@ y **búscame** sólo a Mí para tu **salvación**".
 एकशब्दः (प्रयुक्तः) इत्य् अप्य् आचक्षते ।
 </details>
 
-
 <details><summary>English</summary>
 
 (5) It **is said** by some  
@@ -4618,8 +4471,6 @@ uno **no debe introducir**, en esto,
 ritos auxiliares como **son requeridos** para los vidyās,  
 bajo la **impresión** de que ellos también **forman** upāyas para **propiciarlo**.
 </details>
-
-
 
 <details><summary>मूलम्</summary>
 
@@ -4674,8 +4525,6 @@ bajo la **impresión** de que ellos también **forman** upāyas para **propiciar
 इप्पडिये इत्यादिना ।
 </details>
 
-
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > आज्ञानुज्ञैयाले अनुष्ठिक्कुम् कर्तव्यान्तरङ्गळुम् ऎल्लाम्  
@@ -4687,7 +4536,6 @@ bajo la **impresión** de que ellos también **forman** upāyas para **propiciar
 > आज्ञाऽनुज्ञाभिर् अनुष्ठीयमानानि कर्तव्यान्तराणि सर्वाणि  
 न प्रपत्तेः सहायभूतानि । 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -4705,7 +4553,6 @@ como **se realizan**
 ya sea porque **son** mis comandos  
 o porque **su desempeño es aprobado** por mí.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -4749,7 +4596,6 @@ o porque **su desempeño es aprobado** por mí.
 आज्ञानुपालनादिस्सहकारिकोट्यन्वयभ्रम वारयति ।
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > इप् प्रपत्तियाले वशी-कृतऩ् आय्  
@@ -4763,7 +4609,6 @@ o porque **su desempeño es aprobado** por mí.
 फलं प्रदास्यन्  
 अहम् एक एवास्य क्षणिकोपायस्य प्रतिभूः स्थितो ऽस्मि । 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -4784,7 +4629,6 @@ y **ser** como la única garantía de este upāya
 que **es capaz** de **realizarse** en un instante.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 इप् प्रपत्तियाले वशीकृतऩाय् फलन्दरविरुक्किऱनाऩॊरुवऩुमे इक्क्षणिकोपायत्तुक्कुप् प्रतिभूवाय् निऩ्ऱेऩ्।
@@ -4803,7 +4647,6 @@ que **es capaz** de **realizarse** en un instante.
 सॊऩ्ऩालुम् प्रपत्तिकङ्कु नैरपेक्ष्यं सॊल्लविल्लैये ?
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > इप् प्रपत्ति-फलत्तैप् पऱ्ऱ  
@@ -4814,7 +4657,6 @@ que **es capaz** de **realizarse** en un instante.
 
 > एतत्-प्रपत्ति-फलोद्देशेनान्यत् किम् अप्य् अपेक्षितम् अवश्य-कर्तव्यं नास्ति । 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -4828,7 +4670,6 @@ nothing else **need be performed**.
 > Con respecto al fruto de este prapatti,  
 **no es necesario realizar** nada más.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -4847,7 +4688,6 @@ nothing else **need be performed**.
 अस्मिन्नर्थे एकशब्दव्यङ्ग्यमीश्वरतात्पर्यं दर्शयति इप् प्रपत्तीति ।
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > अत्-तेवैयैत् तुणैय् आगक् कॊण्डु  
@@ -4864,7 +4704,6 @@ nothing else **need be performed**.
 इति तात्पर्यम् । 
 </details>
 
-
 <details><summary>English</summary>
 
 > **I do not require** any such aid in regard 
@@ -4880,7 +4719,6 @@ a mi **determinación** de **salvarte**".
 
 El **significado** del Señor (en el śloka) es el anterior.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -4918,7 +4756,6 @@ El **significado** del Señor (en el śloka) es el anterior.
 इत्य् उक्तं भवति । 
 </details>
 
-
 <details><summary>English</summary>
 
 This **amounts** to **saying** that,  
@@ -4934,7 +4771,6 @@ con excepción de cosas tales como la voluntad de **hacer** lo **que agrada** (a
 **no se deben agregar** otras causas auxiliares   
 en nombre de auxiliares de prapatti.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -5011,7 +4847,6 @@ Como **indicado** (en el Śaraṇāgati Gadya)
 > "Tú que **pronuncias** el Dvaya de una forma u otra"
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 ‘‘येन केनापि प्रकारेण द्वयवक्ता त्वं’’(शरणागति-गद्यम्) ऎऩ्ऱुम्, 
@@ -5061,7 +4896,6 @@ Como **indicado** (en el Śaraṇāgati Gadya)
 येन केनापि प्रपत्तिवाचैवेत्यनयोस्तात्पर्यमुक्तम् ।
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > ‘‘प्रपत्ति-वाचैव निरीक्षितुं वृणे’’(वरदराज-स्तवः ९२) 
@@ -5075,7 +4909,6 @@ Como **indicado** (en el Śaraṇāgati Gadya)
 
 इति चोक्तरीत्या 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -5095,7 +4928,6 @@ y en Varadarāja stava
 Tú que **no puedes ser alcanzado** por bhakti",
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 ‘‘प्रपत्तिवाचैव निरीक्षितुं वृणे’’(वरदराज-स्तवः ९२) ऎऩ्ऱुञ्जॊल्लुगिऱबडिये 
@@ -5111,7 +4943,6 @@ Tú que **no puedes ser alcanzado** por bhakti",
 पूर्ण-प्रपत्त्य्-अर्थम् अपेक्षितस्य ज्ञानस्याभावे ऽपि 
 </details>
 
-
 <details><summary>English</summary>
 
 even though a man **has not** the clear **understanding necessary** for the full and perfect **performance** of prapatti,  
@@ -5121,7 +4952,6 @@ even though a man **has not** the clear **understanding necessary** for the full
 
 aunque un hombre **no tenga** la clara **comprensión necesaria** para la completa y perfecta **ejecución** de prapatti,
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -5153,7 +4983,6 @@ aunque un hombre **no tenga** la clara **comprensión necesaria** para la comple
 अन्यस्य यस्य कस्यचित् परिकरस्यान्वेषण-प्रसङ्गो नास्ति किल ।
 </details>
 
-
 <details><summary>English</summary>
 
 this upāya **will be effective**  
@@ -5168,7 +4997,6 @@ este upāya **será efectivo**
 incluso si **se adopta** de manera menos satisfactoria.  
 Por lo tanto **no hay** ciertamente **ninguna necesidad** de **buscar** ritos o dharmas auxiliares para este upāya.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -5285,8 +5113,6 @@ y, asimismo,
 ननु “नमश्चक्रुर्जनार्दनम्" इत्यत्र
 </details>
 
-
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > ‘‘स राजा परमापन्नो  
@@ -5315,7 +5141,6 @@ and **sought** with devotion Nārāyaṇa, the chief of the gods, the **Saviour*
 y **busqué** con devoción a Nārāyaṇa, el jefe de los dioses, el **Salvador** y el **Gobernante** sobre todo,
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 ‘‘स राजा परमापन्नो देवश्रेष्ठमगात्तदा । शरण्यं सर्वभूतेशं भक्त्या नारायणं हरिम् ॥ 
@@ -5333,7 +5158,6 @@ y **busqué** con devoción a Nārāyaṇa, el jefe de los dioses, el **Salvador
 क्रियाः सर्वा न संशयः ॥ उपवीतं शिखाबन्धमूर्ध्वपुण्ड्रं विना कृतम् । अपवित्रकरस्यैव तद्विप्रस्य
 विफलं भवेत् ॥"
 </details>
-
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -5367,7 +5191,6 @@ y **ayuno** durante seis noches.
 El rey **reconocido** **vio** en su contemplación (dhyāna) al Señor Nārāyaṇa"
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 समाहितो निराहारष्षड्रात्रेणमहायशाः । ददर्श दर्शने राजा देवं नारायणं प्रभुम्’’(हरिवंशः २७-११,१३) 
@@ -5385,7 +5208,6 @@ El rey **reconocido** **vio** en su contemplación (dhyāna) al Señor Nārāya�
 
 </details>
 
-
 <details><summary>English</summary>
 
 (thus) in the story of Brahmadatta in the episode of Saptavyādha … 
@@ -5401,7 +5223,6 @@ El rey **reconocido** **vio** en su contemplación (dhyāna) al Señor Nārāya�
 ऎऩ्ऱु सप्तव्याधोपाख्यानत्तिले ब्रह्मदत्तचरितत्तिलुञ् 
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 जॊऩ्ऩ +++(अनुष्ठान-)+++प्रकारङ्गळुमॆल्लाम् प्रपत्तिक्कङ्गमऩ्ऱु। 
@@ -5412,7 +5233,6 @@ El rey **reconocido** **vio** en su contemplación (dhyāna) al Señor Nārāya�
 उक्ताः +++(अनुष्ठान-)+++प्रकाराः सर्वे ऽपि  
 न प्रपत्तेर् अङ्गानि । 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -5445,7 +5265,6 @@ Pero estos ritos auxiliares que **se describen** (en el Rāmāyaṇa y el Hariva
 तत इत्यादिना ।
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इव्व् इरण्ड् इडमुम्  
@@ -5460,7 +5279,6 @@ Pero estos ritos auxiliares que **se describen** (en el Rāmāyaṇa y el Hariva
 तत्र ते नियमा वक्तुं युक्ताः । 
 </details>
 
-
 <details><summary>English</summary>
 
 In these two places, what **is** of importance  
@@ -5474,7 +5292,6 @@ En estos dos lugares, qué **es** importante
 **es** el **ritual** de **sentarse** con la **intención** de **morir de hambre** hasta morir  
 y por lo tanto las **acciones auxiliares descritas** allí **son** apropiadas.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -5499,7 +5316,6 @@ y por lo tanto las **acciones auxiliares descritas** allí **son** apropiadas.
 एव तत्रविवक्षित इति न नैरकेक्ष्यविरोध इत्यभिप्रायेणाह ।
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इप्-पडि सुकृत-प्रणामत्तिलुङ् कण्डुगॊळ्वदु।
@@ -5509,7 +5325,6 @@ y por lo tanto las **acciones auxiliares descritas** allí **son** apropiadas.
 
 एवं सुकृत-प्रणामे ऽपि द्रष्टव्यम् ॥ 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -5570,7 +5385,6 @@ La misma **explicación es válida** en el caso de namaskāra bien **realizado**
 इममन्योपायैरनन्वयं पूर्वाचारादपि स्थिरीकरोति
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इङ्गु प्रपत्त्य्-अध्यायादिगळिऱ् सॊऩ्ऩव् आनुकूल्य-सङ्कल्पादि-परिकरङ्गळ् ऒऴिय  
@@ -5583,7 +5397,6 @@ La misma **explicación es válida** en el caso de namaskāra bien **realizado**
 प्रपत्त्य्-अध्यायाद्य्-उक्त- +आनुकूल्य-सङ्कल्पादि-व्यतिरेकेण  
 अन्ये के ऽपि नियमा नापेक्षिताः । 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -5660,7 +5473,6 @@ como **se indican** en los capítulos sobre Prapatti.
 शरणागतर् आगिऱ बोदु 
 </details>
 
-
 <details><summary>नीलमेघः (सं)</summary>
 
 आकिञ्चन्यैकधनानां  
@@ -5678,7 +5490,6 @@ como **se indican** en los capítulos sobre Prapatti.
 
 शरणागत्य्-अवसरे  
 </details>
-
 
 <details><summary>English</summary>
 
@@ -5719,7 +5530,6 @@ con solo **estar desprovistos** de todos los upāyas como única riqueza -
 (o) Kapota (a Sibi)  
 y similares,
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -5803,7 +5613,6 @@ y similares,
 सुमुख इति सर्पराजः । फलोपहिततायां प्रपत्तेः परिकरान्तरमपेक्षितमित्यपि नेत्याह -
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अप्-पोदै आनुकूल्यादिगळैय् ऒऴिय  
@@ -5814,7 +5623,6 @@ y similares,
 
 तादात्विकानुकूल्यादि-व्यतिरेकेणान्यां काम् अपि इति-कर्तव्यताम् उच्यमानां न पश्यामः । 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -5828,7 +5636,6 @@ as the will **to do** what **is pleasing**.
 como la voluntad de **hacer** lo que **es agradable**.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 अप्पोदै आनुकूल्यादिगळै यॊऴिय वेऱॊरु इतिकर्तव्यतैयैच् चॊल्लक् कण्डिलोम्।
@@ -5840,7 +5647,6 @@ como la voluntad de **hacer** lo que **es agradable**.
 कण्डिलोम्, नाद्राक्षम् ।  
 (सा।विः) इति कर्तव्यताभिधानं कुत्रापि न दृष्टमित्यर्थः ।
 </details>
-
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -5855,7 +5661,6 @@ como la voluntad de **hacer** lo que **es agradable**.
 क्षण-काल-साध्येन निरपेक्षेण प्रपत्ति-मात्रेण  
 झटिति तेषां शरणागतानां तत्-तद्-अपेक्षित-सिद्धिं चाद्राक्ष्म । 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -5875,12 +5680,10 @@ sin ningún otro requisito,
 por cada uno de estos que **buscaron** **protección** de la misma manera.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 क्षणकालसाध्यमाय् निरपेक्षमाऩ प्रपत्तिमात्रत्ताले कडुग अव्वो शरणागतर्क्कु अव्वो अपेक्षितसिद्धियुङ्गण्डोम्।
 </details>
-
 
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
@@ -5906,7 +5709,6 @@ por cada uno de estos que **buscaron** **protección** de la misma manera.
 (सा।संः) क्षणकालेति ।
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इप्-पडि मोक्षार्थ-प्रपत्तियिलुम्  
@@ -5919,7 +5721,6 @@ por cada uno de estos que **buscaron** **protección** de la misma manera.
 एतद्-उद्दिष्टकाले फल-सिद्धेर् न क्षतिः ।
 </details>
 
-
 <details><summary>English</summary>
 
 Even in prapatti **performed** for the sake of mokṣa, there **is nothing** to **prevent** the **attainment** of the fruit at the **desired** time. 
@@ -5931,7 +5732,6 @@ Incluso en prapatti **realizado** por el bien de mokṣa,
 **no hay nada** que **impida** el **alcance** del fruto  
 en el momento **deseado**.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -5970,7 +5770,6 @@ en el momento **deseado**.
 दृष्टार्थ-प्रपत्तिदृष्टान्तत्ताले अदृष्टार्थ-प्रपत्तियिलुम् फल-सिद्धि अनुमानत्ताले निश्चितमॆऩ्ऱु करुत्तु।
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इदु ‘‘मा शुचः’’ ऎऩ्गिऱ वाक्यत्तिऱ्कुम् तात्पर्यम्।
@@ -5980,7 +5779,6 @@ en el momento **deseado**.
 
 इदं "मा शुचः" इति वाक्यस्यापि तात्पर्यम् । 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -6007,7 +5805,6 @@ Este **es** el **significado** también de las palabras "mā śuchah" (**No te a
 माशुचः ऎऩ्गिऱदु सर्वप्रकारशोकनिषेधपरमागैयाले परिकरान्तराभावफलविलम्बादि प्रयुक्तशोकमुम् निवर्त्यमॆऩ्ऱु करुत्तु-इप्पडि एकशब्दत्तुक्कु परिकरान्तरनैरपेक्ष्यत्तिल् तात्पर्यमागिल् पूर्वं "सर्वधर्मान्परित्यज्य" ऎऩ्गिऱत्तुक्कु नैरपेक्ष्यविधिपरत्वं सॊऩ्ऩबडियाले पौनरुक्त्यं प्रसङ्गियादो?
 </details>
 
-
 ## नैरपेक्ष्यार्थौचित्यम् 
 ### पुनरुक्तिः?
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -6025,7 +5822,6 @@ Este **es** el **significado** también de las palabras "mā śuchah" (**No te a
 दृढीकरणार्था भवितुम् अर्हति । 
 </details>
 
-
 <details><summary>English</summary>
 
 If parityajya **is interpreted** to **mean** that  
@@ -6041,7 +5837,6 @@ no **hay nada** más **requerido** para prapatti,
 esta **interpretación** de la palabra eka **puede considerarse** como **confirmando** o **enfatizando** esto.  
 (Por lo tanto, **no es necesario** que se **considere** como **redundante**).
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -6097,7 +5892,6 @@ esta **interpretación** de la palabra eka **puede considerarse** como **confirm
 (सा।संः) उक्त एकशब्देन तत्प्रपत्तेरपि परिकरान्तर नैरपेक्ष्यसिद्धिरितिदृढीकरणार्थमित्युक्तम् ।
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इदुक्कु अर्थान्तरं +++(→उपायोपेयैक्यम्)+++ विवक्षितम् आगवुम् आम्। 
@@ -6107,7 +5901,6 @@ esta **interpretación** de la palabra eka **puede considerarse** como **confirm
 
 अस्यार्थान्तरं +++(→उपायोपेयैक्यम्)+++ विवक्षितम् इति वा +++(अ-पुनरुक्तिः)+++। 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -6121,12 +5914,10 @@ O **se puede considerar** que la palabra "eka" **tiene** otro significado,
 es decir, la idea de que upāya y upeya **son** lo mismo.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 इदुक्कु अर्थान्तरम् विवक्षितमागवुमाम्। 
 </details>
-
 
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
@@ -6165,7 +5956,6 @@ es decir, la idea de que upāya y upeya **son** lo mismo.
 प्राप्यस्यैव प्रापकत्वमित्यादि ।
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एक-शब्दत्तुक्क् इदु पॊरुळ् आऩाल्  
@@ -6180,8 +5970,6 @@ es decir, la idea de que upāya y upeya **son** lo mismo.
 तत्रोक्तान्य् अर्थान्तराणि ग्राह्माणि ।
 </details>
 
-
-
 <details><summary>English</summary>
 
 If the word eka **is considered** as **stating** that  
@@ -6195,7 +5983,6 @@ Si la palabra eka **se considera** como **que indica** que
 prapatti **no requiere** nada más,  
 entonces la palabra parityajya **puede considerarse** como **que tiene** los otros significados **indicados** antes.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -6249,7 +6036,6 @@ entonces la palabra parityajya **puede considerarse** como **que tiene** los otr
 “अतो शक्ताधिकारत्वम्” इति कारिकोक्तार्थान् ।
 </details>
 
-
 ### सिद्धोपाय-विशेषणम्
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -6273,7 +6059,6 @@ entonces la palabra parityajya **puede considerarse** como **que tiene** los otr
 इति चेत् — 
 </details>
 
-
 <details><summary>English</summary>
 
 If it **be asked** why the word eka **should be used** as an adjective of the Saviour,  
@@ -6293,7 +6078,6 @@ cuando (propiamente hablando),
 sin ningún dharma auxiliar),  
 la **respuesta es** la **siguiente**:
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -6350,7 +6134,6 @@ la **respuesta es** la **siguiente**:
 अहमेक एव सर्वधर्मस्थानाभिषिक्तः ।
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अकिञ्चनऩ् पक्कलिले  
@@ -6370,8 +6153,6 @@ la **respuesta es** la **siguiente**:
 [[P384]]
 </details>
 
-
-
 <details><summary>English</summary>
 
 > The words, "mām ekam" (me alone) **are employed** to **show** that,  
@@ -6389,7 +6170,6 @@ en el caso del hombre **indigente** de otros upāyas,
 > Estos dharmas auxiliares distintos de prapatti **no están** de ninguna manera **conectados** con el Salvador  
 como medio para **propiciarlo**.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -6440,7 +6220,6 @@ como medio para **propiciarlo**.
 मामेकम् ऎऩ्गिऱदु शरण्यविशेषणत्वेनोक्तिरिति भावः ।
 </details>
 
-
 ## सर्व-शब्द-प्रतिद्वन्द्विता
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -6463,7 +6242,6 @@ como medio para **propiciarlo**.
 इत्य् आचक्षते । 
 </details>
 
-
 <details><summary>English</summary>
 
 (6) This is also **stated** by some (commentators) -  
@@ -6481,7 +6259,6 @@ the word eka **stands** here as the counterpart or counterpoise to the word "all
 y en la segunda mitad la palabra "sarva-pāpebhyo" (de todos los pecados),  
 la palabra "eka" **está** aquí como la contraparte o contrapeso de la palabra "todos".
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -6537,7 +6314,6 @@ la palabra "eka" **está** aquí como la contraparte o contrapeso de la palabra 
 श्लोकार्थं सङ्गृह्णाति ।
 </details>
 
-
 ### सिद्धोपाय-विशेषणम्
 
 <details open><summary>विश्वास-प्रस्तुतिः (सं॰प॰)</summary>
@@ -6570,7 +6346,6 @@ la palabra "eka" **está** aquí como la contraparte o contrapeso de la palabra 
 दुष्यन्त इति घुष्यताम् ॥२३॥
 </details>
 
-
 <details><summary>English</summary>
 
 If this be admitted, then the gist of the carama śloka would be:
@@ -6594,7 +6369,6 @@ como **producirá** los respectivos frutos **deseados** por él,
 entonces, yo mismo (soltero como soy) **representaré** a él como el respectivo medio o upāya  
 para **permitirle asegurar** esa fruta.
 </details>
-
 
 <details><summary>मूलम् (सं॰प॰)</summary>
 
@@ -6642,7 +6416,6 @@ para **permitirle asegurar** esa fruta.
 सुदुष्करेणेत्येतदेव ।
 </details>
 
-
 ### साध्योपाय-विशेषणम्
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -6654,7 +6427,6 @@ para **permitirle asegurar** esa fruta.
 अनेन किम् उक्तं भवतीति चेत् — 
 </details>
 
-
 <details><summary>English</summary>
 
 This statement may be explained as follows: 
@@ -6664,7 +6436,6 @@ This statement may be explained as follows:
 
 Esta **afirmación se puede explicar** de la **siguiente** manera:
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -6686,7 +6457,6 @@ Esta **afirmación se puede explicar** de la **siguiente** manera:
 एतदेव विशदयति इत्तालेयॆऩ्
 सॊल्लिऱ्ऱायिऱ्ऱॆऩ्ऩिल् इत्यादिना ।
 </details>
-
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -6728,7 +6498,6 @@ que **no puede alcanzarse** mediante karma yoga, jñāna yoga y bhakti yoga,
 (El lugar **deseado** por el **aspirante** a mukti **es** esa morada suprema  
 del cual el hombre que **alcanza nunca regresa**)
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -6798,7 +6567,6 @@ del cual el hombre que **alcanza nunca regresa**)
 वैधर्येण न साध्य:
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > तेन **तेनाप्यते** तत् तन्  
@@ -6830,7 +6598,6 @@ del cual el hombre que **alcanza nunca regresa**)
 (El ser supremo **se obtiene** por este mismo)".
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 तेनतेनाप्यते तत्तन् न्यासेनैव महामुने । परमात्मा च तेनैव साध्यते पुरुषोत्तमः ॥'' (अहिर्बुध्न्य-संहिता ३७-२५)
@@ -6856,7 +6623,6 @@ del cual el hombre que **alcanza nunca regresa**)
 (सा।सं :) पुरुषोत्तमः परमात्मा च तेनैव, भक्तिस्थानापन्नन्यासेनैव ।
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ऎऩ्गिऱ कट्टळैयिले  
@@ -6874,7 +6640,6 @@ del cual el hombre que **alcanza nunca regresa**)
 तद्-अनुगुणतया पृथक् पृथक् शास्त्रैर् विहितेषूपायेषु  
 ज्ञानाभावेन वा, 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -6895,7 +6660,6 @@ cuando un hombre **cae** en **dolor** porque
 ya sea por **desconocimiento** de los medios  
 **prescrito** en los śāstras para **adquirir** el fruto respectivo,
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -6918,7 +6682,6 @@ ya sea por **desconocimiento** de los medios
 ज्ञाने सति शक्त्य्--अ-भावेन वा, 
 </details>
 
-
 <details><summary>English</summary>
 
 or because even while **possessing** that **knowledge**,  
@@ -6930,7 +6693,6 @@ he **is unable** to **adopt** the prescribed means,
 o porque aun **poseyendo** ese **conocimiento**,  
 él **no puede adoptar** los medios prescritos,
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -6966,7 +6728,6 @@ o porque aun **poseyendo** ese **conocimiento**,
 
 एतयोर् उभयोः सतोर् विलम्बाक्षमत्वेन वा 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -7020,7 +6781,6 @@ cuando el fruto **será alcanzado** de ese modo -
 इत्य्-उक्तं भवति । 
 </details>
 
-
 <details><summary>English</summary>
 
 (when a man **falls** into **grief** in this way)  
@@ -7042,7 +6802,6 @@ Yo mismo **seré** el único upāya
 por tu **consecución** de todos estos frutos,  
 siempre que **sea propiciado** por la **actuación** de prapatti.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -7071,7 +6830,6 @@ siempre que **sea propiciado** por la **actuación** de prapatti.
 अस्यौषधस्यैकस्योपजीवनम् एव पर्याप्तम्, 
 </details>
 
-
 <details><summary>English</summary>
 
 (The Carama Śloka **says**, as it were) :- 
@@ -7092,7 +6850,6 @@ que un mayor número de otros medicamentos **pueden conferirle**.
 Basta, si, en lugar de **caer** en la **desesperación**,  
 usted **toma** este único medicamento.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -7139,7 +6896,6 @@ usted **toma** este único medicamento.
 उपजीविकवमैयुम्, अनुभवितुं शक्तो असि ।
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > इदुव् उऩक्क् अन्द औषधङ्गळाले कऴिक्कप्-पडुम्  
@@ -7163,7 +6919,6 @@ usted **toma** este único medicamento.
 que **pueden curarse** con otros medicamentos.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 इदुवुऩक्कन्द औषधङ्गळाले कऴिक्कप्पडुम् व्याधिकळॆल्लात्तैयुङ्गऴिक्कुम्;
@@ -7186,7 +6941,6 @@ que **pueden curarse** con otros medicamentos.
 स्वयम् एव भोक्तुं शक्याः । 
 </details>
 
-
 <details><summary>English</summary>
 
 > After **taking** this medicine,  
@@ -7199,7 +6953,6 @@ you **can enjoy** all **pleasures**.
 > Después de **tomar** este medicamento,  
 **puedes disfrutar** de todos los **placeres**.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -7233,7 +6986,6 @@ you **can enjoy** all **pleasures**.
 तथाऽयं वर्तते चरमश्लोकः ।
 </details>
 
-
 <details><summary>English</summary>
 
 > Therefore you **need not fall** into **despair** **thinking** that you **have lost** your health and the pleasures."  
@@ -7247,7 +6999,6 @@ This **is**, as it were, the meaning of the Carama śloka.
 
 Este **es**, por así decirlo, el significado del Carama śloka.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -7273,7 +7024,6 @@ Este **es**, por así decirlo, el significado del Carama śloka.
 सिद्धोपाय-प्राधान्यात् शरण्य-विशेषण-रूपेणावस्थाने ऽपि, 
 </details>
 
-
 <details><summary>English</summary>
 
 Though the word "eka" **stands** as the counter-part of the word "sarva" (all)  
@@ -7287,7 +7037,6 @@ Aunque la palabra "eka" **es** como la contraparte de la palabra "sarva" (todos)
 y **califica** al Salvador  
 ya que Él **es** más importante siendo el Siddhopāya,
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -7328,7 +7077,6 @@ ya que Él **es** más importante siendo el Siddhopāya,
 सर्वशब्देति ।
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ‘‘न्यासेनैव’’ ऎऩ्गिऱ बडिये  
@@ -7345,7 +7093,6 @@ ya que Él **es** más importante siendo el Siddhopāya,
 [[P385]]  
 </details>
 
-
 <details><summary>English</summary>
 
 yet it **is** tantamount to **stating** that  
@@ -7361,7 +7108,6 @@ Sólo prapatti **está ordenado** como el único dharma
 en lugar de todos los demás dharmas,  
 como en la frase "solo por nyāsa".
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -7401,7 +7147,6 @@ como en la frase "solo por nyāsa".
 अप्पोदु इति ।
 </details>
 
-
 ### त्रिवर्गार्थस्याप्य् उपायः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -7413,7 +7158,6 @@ como en la frase "solo por nyāsa".
 एतेन "त्रिवर्गार्थिभिर् अपि  
 इयं भगवत्-प्रपत्तिः कर्तुम् अर्हे"ति सिद्धम् । 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -7430,7 +7174,6 @@ incluso aquellos que **desean** los tres fines (aparte de mokṣa (es decir. dha
 **puede realizar prapatti** a Bhagavān  
 por **asegurarlos**.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -7454,7 +7197,6 @@ por **asegurarlos**.
 
 (सा।संः) त्रिवर्गार्थिनामेव भगवत एवाश्रयणीयत्वे सिद्ध इत्यर्थः ।
 </details>
-
 
 ### देवतान्तरे न याच्ञा
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -7496,7 +7238,6 @@ Yo **no te adoraré**.
 Aquí **está** mi anjali para ti.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 अप्पोदु ‘‘त्वयापि प्राप्तमैश्वर्यं यतस्सन्तोषयाम्यहम् । नाहमाराधयामि त्वां तव बद्धोऽयमञ्जलिः’’(विष्णुधर्मः २-१४),
@@ -7511,7 +7252,6 @@ Aquí **está** mi anjali para ti.
 
 अप्पोदु, त्रिवर्गार्थि,कळुक्कुम् भगवदाश्रयणं सिद्धितवळविलॆऩ्गै।
 </details>
-
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -7550,7 +7290,6 @@ o **abstenerse** de hacerlo.
 **Nunca adoraré** a nadie más que a Govinda".
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 ‘‘स त्वं प्रहर वा मा वा मयि व्रजं पुरन्दर । नाहमुत्सृज्य गोविन्दमन्यमाराधयामि भो’’(विष्णुधर्मः ८-२८) इत्यादिगळिऱ्पडिये
@@ -7560,7 +7299,6 @@ o **abstenerse** de hacerlo.
 
 इप्पडि उपेक्षिक्कप्पट्ट नी ऎऩ्ऩिडत्तिल् वज्रायुधत्तैप् पोट्टु कोपत्ताल् अडित्तालुमडि; विट्टालुम् विडु; नाऩ् गोविन्दऩै विट्टु वेऱॊरुवऩै आराधिक्कमाट्टेऩ्। इत्यादिगळिऱ्पडिये - इदु मुदलाऩ परमैकान्तिवचनङ्गळिल् सॊऩ्ऩबडिये, 
 </details>
-
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -7575,7 +7313,6 @@ o **abstenerse** de hacerlo.
 सर्वास्व् अप्य् अवस्थासु  
 अन्यादृश-देवतान्तर-स्पर्श-राहित्यम् उचितम् । 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -7624,7 +7361,6 @@ como **indicado** en ślokas como el anterior.
 योजनायां निष्पन्नं दर्शयति ।
 </details>
 
-
 ### अङ्गाङ्गित्वे प्रपत्तेः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -7640,7 +7376,6 @@ como **indicado** en ślokas como el anterior.
 इयं प्रपत्तिः कर्तुम् अर्हा ; 
 </details>
 
-
 <details><summary>English</summary>
 
 Even those who **seek** other upāyas for **attaining** mokṣa (like bhakti  yoga)  
@@ -7654,7 +7389,6 @@ Incluso aquellos que **buscan** otros upāyas para **alcanzar** mokṣa (como el
 **puede realizar** prapatti  
 para **deshacernos** de los **obstáculos** en el camino (de esos upāyas).  
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -7687,7 +7421,6 @@ para **deshacernos** de los **obstáculos** en el camino (de esos upāyas).
 मोक्षतुक्कु इति ।
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 +++(अन्यथाऽपि)+++ प्राप्ति-विरोधियैक् कऴिक्क वेण्डुवार्क्कुम्  
@@ -7698,7 +7431,6 @@ para **deshacernos** de los **obstáculos** en el camino (de esos upāyas).
 
 +++(अन्यथाऽपि)+++ प्राप्तिविरोधीनि निविवर्तयिषूणाम् अपीयं प्रपत्तिर् एव पर्याप्ता । 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -7711,12 +7443,10 @@ Prapatti **es adecuado** también en el caso de aquellos
 que **quieren deshacerse** de los **obstáculos** para el logro (de Bhagavān), es decir, los pecados.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 प्राप्तिविरोधियैक् कऴिक्क वेण्डुवार्क्कुमिप् प्रपत्तिताऩे यमैयुम्
 </details>
-
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -7782,7 +7512,6 @@ que **puede desearse** (por uno).
 अत्र प्रपत्त्य्-उपाय-विरोधि-निवर्तनस्य प्रकारं  
 श्रीगीताभाष्ये द्वितीय-योजनायाम् अनुजग्राह ; 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -7859,7 +7588,6 @@ en su segunda **interpretación** (del śloka).
 गद्ये ऽनुजग्राह । 
 </details>
 
-
 <details><summary>English</summary>
 
 In the Gadya, he **has declared** that  
@@ -7871,7 +7599,6 @@ prapatti **will help** to **get rid** of the **hindrances** to the **attainment*
 In the Gadya, he **has declared** that  
 prapatti **will help** to **get rid** of the **hindrances** to the **attainment** of Bhagavān.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -7895,8 +7622,6 @@ prapatti **will help** to **get rid** of the **hindrances** to the **attainment*
 
 अत उभयत्राप्य् एकम् अनादृत्य परस्य निरूपणं कृतम् इति न । 
 </details>
-
-
 
 <details><summary>English</summary>
 
@@ -7948,8 +7673,6 @@ in **disregard** of the other.
 
 स्थल-द्वयम् अपि सर्वाभिमत-साधनस्यास्योपायस्य प्रभावोदाहरणपरम् । +++(5)+++
 </details>
-
-
 
 <details><summary>English</summary>
 
@@ -8028,7 +7751,6 @@ que **puede asegurar** todos los extremos **deseados**.
 अधिकार्य्-अन्तर-विषये स्वातन्त्र्येण चावस्थानं च  
 वचन-बल-सिद्धम् । 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -8114,7 +7836,6 @@ Esto **es** evidente por la autoridad de los textos.
 वचनत्ताले इति ॥
 </details>
 
-
 #### विकल्प-वचनम्
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -8135,7 +7856,6 @@ Esto **es** evidente por la autoridad de los textos.
 
 इत्यादिषु प्रसिद्धा । 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -8163,12 +7883,10 @@ por parte de aquellos que **desean prestarme servicio**,
 Yo **no puedo ser alcanzado** por ningún otro medio".
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 इप्पडि नियताधिकारमाग भक्तिप्रपत्तिकळ् विकल्पित्तु निऱ्किऱ निलै “भक्त्या वापि प्रपत्त्या वा महामत’’() इत्यादिगळिले प्रसिद्धम्। 
 </details>
-
 
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
@@ -8250,7 +7968,6 @@ Yo **no puedo ser alcanzado** por ningún otro medio".
 **भक्त्या** वा **लभते** नर’’() 
 </details>
 
-
 <details><summary>English</summary>
 
 (There **is** a well-**known** śloka which **says**):- 
@@ -8273,7 +7990,6 @@ o por **muerte** en las aguas del Gaṅga
 o por namaskāra bien **interpretado**  
 o por bhakti ".
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -8327,7 +8043,6 @@ o por bhakti ".
 कारिकया क्रमेण सङ्गृह्णाति ।
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इत्य्-आदिगळिले  
@@ -8344,7 +8059,6 @@ o por bhakti ".
 तत्-प्राशस्त्यातिशय-प्रत्ययन-मात्रार्थम् ।
 </details>
 
-
 <details><summary>English</summary>
 
 In such passages, those that **are** direct means of **attaining** mukti  
@@ -8358,7 +8072,6 @@ En tales pasajes, aquellos que **son** medios directos para **alcanzar** mukti
 **se indican** junto con otras que **no** son directas sino sólo auxiliares.  
 Esto **es** sólo una manera de **exagerar** la importancia de estos medios indirectos.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -8375,7 +8088,6 @@ Esto **es** sólo una manera de **exagerar** la importancia de estos medios indi
 एवं तर्हि भरन्यास विकल्पोक्तेरपि प्राशस्त्यपरत्वङ्किं न स्यादिति
 चेन्न ।
 </details>
-
 
 ## निगमनम्
 <details><summary>English</summary>
@@ -8420,7 +8132,6 @@ CONCLUSIÓN SOBRE EL SIGNIFICADO DE LA PALABRA EKA pág.575
 (4) la **ausencia** de cualquier relación o conexión entre prapatti y otros upāyas;
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 प्राप्यस्यैव प्रापकत्वं स्वप्राधान्यनिवारणम् ।  
@@ -8455,7 +8166,6 @@ CONCLUSIÓN SOBRE EL SIGNIFICADO DE LA PALABRA EKA pág.575
 प्राप्यस्यैवेति ।
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तद्-अङ्गैर् अप्य् असंबन्धस्,  
@@ -8477,7 +8187,6 @@ CONCLUSIÓN SOBRE EL SIGNIFICADO DE LA PALABRA EKA pág.575
 (5) and likewise, the **absence** of any **relation** or **connection** between prapatti and the aṅgas or ancillary dharmas (karma  yoga, etc.) of other upāyas (like bhakti )  
 and (6) prapatti as a single means of **securing** all **desired** ends without any **distinction** whatsoever.
 
-
 These six meanings have (thus) **been pointed out** by ācāryas for the word eka. 
 </details>
 
@@ -8488,8 +8197,6 @@ y (6) prapatti como un medio único para **asegurar** todos los fines **deseados
 
 Estos seis significados (así) **han sido señalados** por los ācāryas para la palabra "eka".
 </details>
-
-
 
 <details><summary>मूलम्</summary>
 
@@ -8522,7 +8229,6 @@ Estos seis significados (así) **han sido señalados** por los ācāryas para la
 
 परोक्तमेकशब्दार्थं निराकरोति
 </details>
-
 
 ## श्रीमत्त्वम्
 <details><summary>English</summary>
@@ -8576,13 +8282,11 @@ así también Śrī **es** un atributo de Su
 (**inseparable** de Él).
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 केचित्त्विहैकशब्दार्थं शरण्यैक्यं प्रचक्षते ।  
 विशिनष्टि तथापि श्रीर्गुणविग्रहवत् प्रभुम् ॥  
 </details>
-
 
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
@@ -8640,7 +8344,6 @@ así también Śrī **es** un atributo de Su
 विशिनष्टि ।
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 "ईश्वरी सर्व-भूतानाम्" +++(←श्री-सूक्तम्)+++  
@@ -8674,7 +8377,6 @@ y **es** querida por Bhagavān
 y **es declarada** en los śrutis como **compartir** Sus **deberes**  
 y como siempre **empeñada** en **proteger** a aquellos que **buscan** su **ayuda**.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -8787,7 +8489,6 @@ Así también en este contexto, Śrī **debe entenderse**,
 aunque **no se indica claramente**.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 एकं जगदुपादानमित्युक्तेऽपि प्रमाणतः ।  
@@ -8835,8 +8536,6 @@ aunque **no se indica claramente**.
 (सा।संः) अपेक्षितवैशिष्ट्यं, सूक्ष्मचिदचिद्वैशिष्ट्यम् ।
 </details>
 
-
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 **एकोपास्ति-विधाने** ऽपि  
@@ -8872,7 +8571,6 @@ De manera similar, aunque se **ordena** una sola deidad como Salvador a **ser bu
 También **debe ser considerada**  
 como **estar asociada** con Él (en el acto de **salvación**).
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -8924,7 +8622,6 @@ como **estar asociada** con Él (en el acto de **salvación**).
 एकोपास्ति विधानम्।
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यथा गुणादि-**वैशिष्ट्ये**  
@@ -8941,7 +8638,6 @@ como **estar asociada** con Él (en el acto de **salvación**).
 ऽप्य् **अभीष्टं** शास्त्र-चक्षुषाम् ॥  
 </details>
 
-
 <details><summary>English</summary>
 
 The Siddhopāya (namely, Bhagavān ) **is** (of course) single  
@@ -8957,7 +8653,6 @@ pero Sus cualidades **permanecen** con Él (aunque **no se declaran explícitame
 De la misma manera, en opinión de aquellos que **ven** con el ojo del Śāstra,  
 Lakṣmī (Su esposa) **está asociada inseparablemente** con Él como un atributo.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -9012,7 +8707,6 @@ Lakṣmī (Su esposa) **está asociada inseparablemente** con Él como un atribu
 कारणत्वध्येयत्वादि प्रकरणे-
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्रभा-प्रभावतोर् यद्वद्  
@@ -9047,7 +8741,6 @@ el otro también está **presente** por **asociación**. +++(5)+++
 Del mismo modo, cuando cualquiera de (Bhagavān o Śrī) **es mencionado**, el otro también está **presente**  
 en virtud de su **estar** siempre uno con el otro.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -9172,8 +8865,6 @@ en virtud de su **estar** siempre uno con el otro.
 (सा.संः) अन्यथा त्वदिष्टमुपेयत्वमपि न स्यादित्यभिप्रायेणाह ।
 </details>
 
-
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 **स्मरन्ति** चैनां मुनयस्  
@@ -9204,13 +8895,11 @@ que ella **ayuda** (jīvas) a **cruzar** el mar de saṁsāra
 y ambos (Bhagavān y Śrī) **han hablado** en el mismo sentido en tratados (samhitas) como sātvatam.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 स्मरन्ति चैनां मुनयस्संसारार्णवतारिणीम् ।  
 ऊचतुस्स्वयमप्येतत्सात्वतादिषु तावुभौ ॥  
 </details>
-
 
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
@@ -9259,7 +8948,6 @@ y ambos (Bhagavān y Śrī) **han hablado** en el mismo sentido en tratados (sam
 गतः । मल्लोकमचिराल्लब्ध्वा मत्सायुज्यं स गच्छति ॥” इत्यादिष्वित्यर्थः ।
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 उपायोपेय-दशयोर् +++(पूर्वोत्तरार्धयोः)+++  
@@ -9275,7 +8963,6 @@ y ambos (Bhagavān y Śrī) **han hablado** en el mismo sentido en tratados (sam
 +++(तत्रैव द्वये)+++ **इष्टा** च शेषिणी द्वन्द्वे  
 शेष-**वृत्तिर्** यथोचिता ॥  
 </details>
-
 
 <details><summary>English</summary>
 
@@ -9295,13 +8982,11 @@ el del **esfuerzo** por **alcanzar** mokṣa (la primera mitad de Dvaya)
 y eso después de **logro** (la segunda mitad del mismo).
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 उपायोपेयदशयोर्द्वयेऽपि श्रीस्समन्विता ।  
 इष्टा च शेषिणी द्वन्द्वे शेषवृत्तिर्यथोचिता ॥  
 </details>
-
 
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
@@ -9348,7 +9033,6 @@ y eso después de **logro** (la segunda mitad del mismo).
 द्वयाख्यकरणमन्त्रेऽपि ।
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अतो +++(स्पष्ट→)+++ऽनन्य-परानेक-  
@@ -9381,13 +9065,11 @@ el único que **hay que buscar** como el **Salvador**
 **es** el Señor con Su atributo Śrī quien **es** Su consorte.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 अतोऽनन्यपरानेकश्रुतिस्मृत्यनुसारतः ।  
 पत्नीविशिष्ट एवैकः प्रपत्तव्य इहोदितः ॥
 </details>
-
 
 <details><summary>४२तमाहोबिल-यतिः</summary>
 

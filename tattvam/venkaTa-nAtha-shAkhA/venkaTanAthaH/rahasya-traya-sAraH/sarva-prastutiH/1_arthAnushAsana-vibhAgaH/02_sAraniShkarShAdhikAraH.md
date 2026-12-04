@@ -24,8 +24,6 @@ page77
 página77
 </details>
 
-
-
 <details><summary>मूलम्</summary>
 
 ॥ श्रीः ॥  
@@ -45,7 +43,6 @@ página77
 
 श्रीमतॆ श्रीनिवासमहादेशिकाय नमः।
 </details>
-
 
 <details><summary>English</summary>
 
@@ -129,7 +126,6 @@ La segunda parte **significa**:
 Estos, entonces, **son** los "tres misterios o mantras" que **son** lo mejor de lo que **debe ser conocido** y **meditado**.  
 Los **significados** más completos y sutiles de estos mantras **se explican** en capítulos posteriores.
 </details>
-
 
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
@@ -238,7 +234,6 @@ Por lo tanto, los sabios que **tienen miedo** del ciclo de **nacimientos** y **m
 **busca** la mejor esencia **extraída** del océano de néctar **llamado** Upaniṣads  
 que **ha sido custodiado** con gran cuidado por los sabios (es decir) ācāryas anteriores para nuestro **beneficio**.
 </details>
-
 
 <details><summary>मूलम् (सं॰प॰)</summary>
 
@@ -436,7 +431,6 @@ que **ha sido custodiado** con gran cuidado por los sabios (es decir) ācāryas 
 [^26_1]: (१) “[[सर्वम स्टाकरान्तस्थं'|सर्वमष्टाक्षरान्तस्थम्]]” [[ऎरपडिये|ऎऩ्बडिये]] [[तन्न यरिय|तऩ्ऩै अऱिय]] [[वॆल्ला वरन्गळॆयु मरिनु|ऎल्ला वरङ्गळैयुम् अरिन्दु]] [[तरुम्बडिया यिरु यालु|तरुम्बडियायिरुक्कैयालुम्]], चरमश्लोकं (२) “[[सत्वर्धा|सर्वधर्मान्]] परित्यज्य मामेकं शरणं व्रज” [[ऎन्नु|ऎऩ्ऱु]] तान् [[शोल्लुगिर|सॊल्लुगिऱ]] उपाय [[मॊनॆयुमे|मॊऩ्ऱैयुमे]] [[यवलम्बिक|अवलम्बिक्क]] [[सरोपाय|सर्वोपाय-]]फलसिद्धियुण्डा[[मॆनु|गुमॆऩ्ऱु]] [[स्थापियालुं|स्थापिक्कैयालुम्]], द्वयमुं कठश्रुत्यादिगळिल् [[शॆल्लुगिर|सॊल्लुगिऱ]] पडिये [[तन्नॆ हॊरुक्कालु|तऩ्ऩै ऒरुक्काल्]]...
 </details>
 
-
 ## रहस्य-त्रय-माहात्म्यम्
 <details><summary>English</summary>
 
@@ -466,6 +460,11 @@ EL GRAN VALOR DE LOS TRES MANTRAS:
 ऎल्लाव् अर्थङ्गळैयुम् अऱिन्दु-तरुम् बडिय् आय् इरुक्कैयालुम्,  
 </details>
 
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+अस्मिन् रहस्यत्रये श्रीमन्त्रस्य "सर्वमष्टाक्षरान्तस्स्थम्" इत्य्-उक्त-रीत्या स्वार्थे ज्ञाते सर्वार्थज्ञापनस्वभावतयाऽवस्थानात्,
+</details>
+
 <details><summary>English</summary>
 
 Among these three mysteries (mantras), Tirumantra or aṣṭākṣara [^f39]**has been stated** to contain everything within itself  
@@ -477,7 +476,6 @@ and, if it **is** known, the meaning of everything **becomes known**;
 Entre estos tres misterios (mantras), Tirumantra o aṣṭākṣara [^f39]**se ha dicho** que **contiene** todo dentro de sí mismo.  
 y, si **se conoce**, el significado de todo **se vuelve conocido**;
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -523,7 +521,6 @@ y, si **se conoce**, el significado de todo **se vuelve conocido**;
 अष्टाक्षरेणैव मुमुक्षोर्ज्ञेय यावदर्थज्ञानाच्चरमश्लोकविहितै कोपाया वलम्बने ॥।
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 चरम-श्लोकम् 
@@ -535,6 +532,11 @@ y, si **se conoce**, el significado de todo **se vuelve conocido**;
 ताऩ् सॊल्लुगिऱव् उपायम् ऒऩ्ऱैयुमे अवलंबिक्क  
 सर्वोपाय-फल-सिद्धिय् उण्ड् आम्  
 ऎऩ्ऱु स्थापिक्कैयालुम्,  
+</details>
+
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+चरमश्लोकस्य "सर्वधर्मान् परित्यज्य मामेकं शरणं व्रज" इति स्वोक्तस्योपायस्यैकस्यैवावलम्बने सर्वोपायफलसिद्धिर्भवतीत्यर्थस्थापकत्वात्,
 </details>
 
 <details><summary>English</summary>
@@ -559,7 +561,6 @@ el carama śloka, que **dice** (en su primera mitad)
 **establece** que la **adopción** del single significa **enseñado** en él, a saber, autoentrega (o śaranagati)  
 **obtendría** los beneficios de todos los demás medios **prescritos** en otros lugares;
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -598,7 +599,6 @@ el carama śloka, que **dice** (en su primera mitad)
 [[P204]]
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 द्वयमुम्  
@@ -607,6 +607,11 @@ el carama śloka, que **dice** (en su primera mitad)
 
 सर्व-प्रकारत्तालुम्  
 कृत-कृत्यऩ् आक्क-वल्ल वैभवत्तैय् उडैत्त् आय् इरुक्कैयालुम्  
+</details>
+
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+द्वयस्य च कठश्रुत्याद्युक्तरीत्या स्वं सकृदुच्चारितवतो विषये सर्वप्रकारकृतकृत्यत्वापादनौपयिकवैभववत्त्वाच्च
 </details>
 
 <details><summary>विश्वास-टिप्पनी</summary>
@@ -630,7 +635,6 @@ el Dvayam, como **ha sido declarado** en Kaṭha śruti y en otros lugares,
 **es capaz** de **hacer** a un hombre perfecto en el **desempeño** de todos sus **deberes**  
 incluso si **se pronuncia** sólo una vez.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -665,10 +669,14 @@ incluso si **se pronuncia** sólo una vez.
 समर्थ वैभव विशिष्टतया स्थित्याच द्वयमन्त्रस्सारतमत्वा दुपादेयः - सर्वत्र समुच्चय उक्तानुक्त परतयानेयः।
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 रहस्य-त्रयमे मुमुक्षुक्कळुक्कु आदरणीयम्.
+</details>
+
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+रहस्यत्रयमेव मुमुक्षुणा आदरणीयम् ।
 </details>
 
 <details><summary>English</summary>
@@ -680,7 +688,6 @@ Therefore these three mysteries alone are of value to the seeker after salvation
 
 Por lo tanto, estos tres misterios por sí solos **son** de valor para el que **busca** la **salvación**.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -766,7 +773,6 @@ Por lo tanto, estos tres misterios por sí solos **son** de valor para el que **
 [[दपूरकवाद|दपूरकवाद]] भगवत्पा[[|द-]][[कैङ्करगळन्नु|कैङ्कर्यगळन्नु]] कॊडुत्तदॆ. हीगॆ [[कठक्रुतियल्लि|कठश्रुतियल्लि]] ऎल्लि हेळिरुत्तदॆ ऎन्दरॆ “[[यस्सकृ दुच्छार शृंसार तारकोभवति|यः सकृदुच्चारः संसारतारको भवति]]” “[[दयद|द्वयद]] ऒन्दुसल उच्चारवु संसारवन्नु दाटिसुवन्थाद्दु आगुवदु. [[C रहस्यत्रयमे”|“रहस्यत्रयमे”]] ऎम्बल्लि “ऎ” ऎम्ब अवधारण[[तात्प रवेनॆन्दरॆ|तात्पर्यवेनॆन्दरॆ]], मुमुक्षुविगॆ मुख्यवागि इवु मूरु मन्त्रगळ रहस्यार्थगळॆल्ला विशदवागि तिळिदरॆ साकु. [[माव|याव]] मन्त्रगळे आगलि उपनिषद्भागगळे आगलि तिळियबेकॆम्ब [[अवश्यकविल्लवॆम्ब|आवश्यकविल्लवॆम्ब]] भाववु. (“[[कृत कृत्य ”|कृतकृत्य”]]नॆन्दरॆ [[भगवत्पा मैगॆ|भगवत्प्राप्तिगॆ]] एनु माडबेको, आ [[कत्रव्यवन्नु|कर्तव्यवन्नु]] माडि पूरैसिदनॆन्दू, इन्नु अदक्कागि इन्याव उपाय, साधनगळन्नु अवलम्बिसतक्कद्दिल्लवॆन्दू अभिप्रायवु.)
 </details>
 
-
 <details><summary>विजय-राघवः (क) - अवतारिका [यान्त्रिकम्]</summary>
 
 वेदद ऎल्लाभागगळू मुमुक्षुविगॆ [[अवश्यकवादुदल्लवु|आवश्यकवादुदल्लवु]].
@@ -807,13 +813,11 @@ e incluso qué **es** más valioso.
 como ambrosía en el océano.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 असारमल्पसारञ्च सारं सारतरन्त्यजेत् ।  
 भजेत् सारतमं शास्त्रे रत्नाकर इवामृतम् ॥  
 </details>
-
 
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
@@ -864,7 +868,6 @@ como ambrosía en el océano.
 [^511_1]: (१) भार. उद्यो. ६८.५. “[[मायान्नसेवॆ भद्रन्तॆ नवृथा धरमाचरे । शुद्ध भावं गतोभक्ता शास्त्रा द्व जनार्दनम्|नाहं मायां सेवे भद्रं ते न वृथा धर्ममाचरे । शुद्धभावं गतो भक्त्या शास्त्राद् वेद्मि जनार्दनम्]]” ॥ ऎम्बुदु पूरा श्लोकवु. इदु गीतॆयल्लि उपपादितवागिरुवदर सङ्क्षेपोक्तियु. इल्लि “शास्त्रात्” ऎम्बुवदु काकाक्षिन्यायदिन्द शुद्धभाववन्नु हॊन्दुवुदक्कू परमात्मन वेदनरूपवाद [[साक्षा तारक्कू|साक्षात्कारक्कू]] अन्वयवु. आदुदरिन्द **[[कास्मात्|शास्त्रात्]]** - शास्त्रप्रमाणबलदिन्द, **“शुद्धभावङ्गतः”** - [[क योग|कर्मयोग-]]ज्ञानयोगगळ मूलक परिशुद्धान्तःकरणनागि, **[[भक्ता|भक्त्या]]** - भक्तियोगवन्नवलम्बिसुवुदर मूलक, **[[जना र्दनं वेदि|जनार्दनं वेद्मि]]** - उपासनद्वारा जनार्दननन्नु साक्षात्करिसुवॆनु. इन्नु मिक्क [[करगळॆल्ला व्य‌वॆम्ब|कर्मगळॆल्ला व्यर्थवॆम्ब]] भाववु. (२) गीतॆ. १६.२४. (३) भार. शान्ति. २७६.२. इदु भीष्मरु [[युधिष्टरनिगॆ|युधिष्ठिरनिगॆ]] उपदेशमाडुव सन्दर्भवु. गोकपिलसंवाददल्लि कपिलवाक्यवु :- “[[वेदा प्रमाणं लोकानां नवेदाः सृष्टतः कृताः । द्वब्रह्मणि वेदि तव्य शब्द ब्रह्म परञ्चयत् । शब्द ब्रह्मणि निष्णातः परब्रह्माधि गच्छति|वेदाः प्रमाणं लोकानां न वेदाः पृष्ठतः कृताः । द्वे ब्रह्मणी वेदितव्ये शब्दब्रह्म परं च यत् । शब्दब्रह्मणि निष्णातः परं ब्रह्माधिगच्छति]]” लोकद जनरिगॆल्ला वेदगळे प्रमाणवु, वेदगळु तिरस्करिसतक्कद्दल्लवु. ऎरडु ब्रह्मगळन्नु तिळियतक्कद्दु. शब्दब्रह्मरूपवाद वेदगळन्नु यथावत्तागि आसक्तियिट्टु तिळिदरॆ परब्रह्मवन्नु हॊन्दुवनु [[ऎम्बरवु|ऎम्ब भाववु]].
 </details>
 
-
 [^f39]: Nāradīya Kalpa 1-9.
 
 ## शास्त्रैक-प्रामाण्यम्
@@ -881,7 +884,6 @@ LA ÚNICA PRAMĀṆA CON RESPECTO A MOKṢA
 Y EL MEDIO PARA **ALCANZAR** ES ŚĀSTRA:
 </details>
 
-
 <details><summary>विजय-राघवः (क) - अवतारिका [यान्त्रिकम्]</summary>
 
 परब्रह्मस्वरूप, मत्तु [[मोक्षपायादिगळिगॆ|मोक्षोपायादिगळिगॆ]] [[शाब्दवे|शब्दवे]] प्रमाणवु.
@@ -892,6 +894,11 @@ Y EL MEDIO PARA **ALCANZAR** ES ŚĀSTRA:
 परम-पुरुषार्थमुम्  
 तद्-उपायमुम्  
 प्रत्यक्षादि-प्रमाणङ्गळाल् अऱियव् ऒण्णाद+++(=अशक्ति)+++-पडियालेय्  
+</details>
+
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+परमपुरुषार्थस्य तदुपायस्य च प्रत्यक्षादिप्रमाणैर्दुर्ज्ञानतया,
 </details>
 
 <details><summary>English</summary>
@@ -953,12 +960,16 @@ y los medios para lograrlo no son capaces de ser entendidos por la percepción s
 शब्दस्यैव प्रमाणतां परिशेषादाह।
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इवऱ्ऱिऱ्कु +++(सञ्जयेनाश्चर्य-चकिताय सतीर्थ्याय धृतराष्ऱ्ऱ्याय यद् उक्तम् -)+++  
 
 > +++(भक्ति-सहित)+++“शास्त्राद् वेद्मि जनार्दनं +++(न तु त्वं धृतराष्ऱ्ऱ!)+++” 
+</details>
+
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+एतयोर्विषये “शास्त्राद्वेद्मि जनार्दनम्”
 </details>
 
 <details><summary>English</summary>
@@ -983,7 +994,6 @@ Como **se indica** en pasajes como
 शास्त्राद्वेद्मीति – इङ्गु सर्वं वाक्यं सावधारणम् इति न्यायत्ताले एवकारत्तैक् कूट्टुवदु। +++(4)+++
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > “तस्माच् छास्त्रं प्रमाणं ते  
@@ -995,7 +1005,6 @@ Como **se indica** en pasajes como
 > “तस्माच् छास्त्रं प्रमाणं ते  
 कार्याकार्यव्यवस्थितौ ।”
 </details>
-
 
 <details><summary>English</summary>
 
@@ -1020,8 +1029,6 @@ la única autoridad que **debería guiarlo** es Śāstra"
 प्रमाणेष्वेव क्वचित्सारभूतस्याप्युपादेयत्वं सदृष्टान्तमुपपाद्यते।
 </details>
 
-
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > “शब्द-ब्रह्मणि निष्णातः  
@@ -1033,7 +1040,6 @@ la única autoridad que **debería guiarlo** es Śāstra"
 > “शब्द-ब्रह्मणि निष्णातः  
 परम् +++(उपासनात्मकं ज्ञानम्→)+++ ब्रह्माधिगच्छति ॥” 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -1100,10 +1106,14 @@ y "El que **está** bien [^f43] **versado** en los āgamas o vedas **alcanzará*
 इत्युत्तरत्र विवरणात् । 
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ऎऩ्ऱुञ् चॊल्लुगिऱ-पडिये शब्दमे प्रमाणम्. 
+</details>
+
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+इत्य्-उक्त-रीत्या शब्द एव प्रमाणम् ॥
 </details>
 
 <details><summary>English</summary>
@@ -1254,12 +1264,16 @@ Por lo tanto, **prefiere** solo lo que es valioso, como el cisne que **separa** 
 [[P209]]
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सार-भूतम् ऎऩ्गिऱ पदत्ताले  
 प्रतिपन्नम् आऩ निरुपाधिक-सारत्तै विषयी-करिक्किऱ  
 सारतम-शब्दम् उपादेयम् +++("सार-भूत"-विवक्षितम् इति)+++. 
+</details>
+
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+सारभूतमिति पदेन प्रतिपन्नं निरुपाधिकसारं विषयीकुर्वन् सारतमशब्द उपादेयः ।
 </details>
 
 <details><summary>English</summary>
@@ -1362,6 +1376,11 @@ lo que siempre es e incondicionalmente valioso.
 
 बाह्य--कु-दृष्टि-शास्त्रङ्गळ् अत्यन्तासारङ्गळ् आगैयालेय्  
 अन्-उपादेयङ्गळ्. 
+</details>
+
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+बाह्यकुदृष्टिशास्त्राण्यत्यन्तासारत्वादनुपादेयानि ।
 </details>
 
 <details><summary>English</summary>
@@ -1520,13 +1539,17 @@ por lo tanto, **deben ser ignorados**.
 
 </details>
 
-
 ### ऐहिक-फलोपायाः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वेदत्तिल् पूर्व-भागत्तिल्  
 ऐहिक-फल-साधन--कर्म-प्रतिपादकम् आऩ प्रदेशम्  
 अल्प-सारम् आगैयाल् अनुपादेयम्.  
+</details>
+
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+वेदे पूर्वभागे ऐहिकफलसाधनप्रतिपादकः प्रदेशोऽत्यल्पसारत्वादनुपादेयः ।
 </details>
 
 <details><summary>English</summary>
@@ -1556,6 +1579,11 @@ y, por lo tanto, **no se recurrirá**.
 ऐहिक-फलत्तिऱ् काट्टिल् अतिशयित फलत्तैय् उडैत्त्-आगैयाले  
 सिलर्क्कु सारम् ऎऩ्ऩव् आय् इरुन्ददेय् आगिलुम्  
 दुःख-मूलत्वादि दोष-दुष्टम् आगैयाले अनुपादेयम्.  
+</details>
+
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+आमुष्मिकफलसाधनप्रतिपादकांशः ऐहिकफलातिशयितफलकत्वात् केषाञ्चित् सारत्वेन सुवचोऽपि दुःखमूलत्वादिदोषदुष्टत्वादनुपादेयः ।
 </details>
 
 <details><summary>English</summary>
@@ -1633,6 +1661,11 @@ se basan en la tristeOtras características objetables.
 अदिलुम् अत्यन्तातिशयितम् आऩ परमात्मानुभव-सापेक्षर्क्कु अनुपादेयम्. 
 </details>
 
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+आत्मतत्प्राप्तितत्साधनमात्रप्रतिपादकः अंशोऽपि सारतरः सन्नपि ततोऽप्यत्यन्तातिशयितपरमात्मानुभवसापेक्षाणामनुपादेयः ।
+</details>
+
 <details><summary>English</summary>
 
 That part, too, which treats of the realisation of one's own soul and the means thereof, though a little more valuable, is not of value to those who desire the enjoyment of the Supreme Self. 
@@ -1691,6 +1724,11 @@ que desean el disfrute del ser supremo.
 विवेकिक्कु उपादेयम्. 
 </details>
 
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+परमात्मतत्प्राप्तितदुपायप्रकाशकः प्रदेशः सारतमत्वाद्विवेकिन उपादेयः ॥
+</details>
+
 <details><summary>English</summary>
 
 To the man of discerning wisdom, the part of the Veda which treats of the Supreme Brahman, the attainment of Brahman and the means thereof is the most valuable, and is therefore to be preferred.
@@ -1742,7 +1780,6 @@ y, por lo tanto, debe preferirse.
 
 </details>
 
-
 [^f40]: Mahābhārata   : Udyoga Parva: 68-5.
 
 [^f41]: Bhagavadgītā: 16–24
@@ -1770,6 +1807,11 @@ Los tres misterios **son** los más importantes.
 अव्व्-अंशत्तिलुम्  
 प्रधान-प्रतितन्त्रङ्गळ् आऩ तत्त्व-हितङ्गळ् उडैय संग्रहम् आगैयाले  
 मिगवुम्+++(=अत्यन्त)+++ सारतमम् आय् इरुक्कुम् रहस्य-त्रयम् .  
+</details>
+
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+तत्राप्यंशे प्रधानप्रतितन्त्राणां तत्त्वहितानां संग्रहरूपत्वादत्यन्तं सारतमं भवति रहस्यत्रयम् ।
 </details>
 
 <details><summary>English</summary>
@@ -1845,6 +1887,11 @@ y, por lo tanto, para ser más preferido.
 ऎऩ्गिऱप् पडिये  
 </details>
 
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+अतः “बहुभ्यश्च महद्भ्यश्च शास्त्रेभ्यो मतिमान् नरः । सर्वतः सारमादद्यात् पुष्पेभ्य इव षट्पदः ॥” इत्य्-उक्त-रीत्या रहस्यत्रयं मुमुक्षोरस्याऽऽत्मनोऽत्यन्तमुपादेयं भवति ॥
+</details>
+
 <details><summary>English</summary>
 
 As stated in the śloka  [^f45] " From the many and great śāstras, the wise man should choose only that which is most valuable as the bee takes in the honey from the flowers," the jīva who thirsts for mokṣa  should prefer as invaluable these three mysteries (mantrās.)
@@ -1871,7 +1918,6 @@ Estos tres misterios (mantrās).
 
 आगैयाले “बहुभ्यश्च महद्भ्यश्च शास्त्रेभ्यो मतिमान्नरः । सर्वतस्सारमादद्यात् पुष्पेभ्य इव षट्पदः ॥” ऎऩ्गिऱप्पडिये  
 </details>
-
 
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
@@ -2047,8 +2093,6 @@ Estos tres misterios (mantrās).
 
 </details>
 
-
-
 <details><summary>विजय-राघवः (क) - अवतारिका [यान्त्रिकम्]</summary>
 
 **अवतारिकॆ** - श्रुतिगळल्लि उपनिषद्भागगळे तुम्बा सारवत्तागिद्दरू, अवुगळल्लि ई मूरु रहस्यत्रयगळ [[विपयिकवाद|विषयिकवाद]] भागगळे तुम्बा सारतमवादुदॆन्दु ई अधिकारदल्लि [[विकदवागि|विशदवागि]] निष्कर्षिसिद विषयवन्नु ऒन्दु [[पाकुर दिन्द|पाशुरदिन्द]] सङ्ग्रहिसुत्तारॆ. हागॆ सङ्ग्रहिसुव [[सन्दरदल्लि|सन्दर्भदल्लि]] आ सारतमवाद भागवु परमभागवतोत्तमराद [[पूरा चा‌रुगळिन्द|पूर्वाचार्यरिन्द]] हागॆ परिगृहीतवादुदादरॆ, आग अदु शिष्टपरिग्रहवादुदागि, निस्सन्देहवागियू सारतमवॆम्बुवदु स्थापितवादुदागुत्तदॆन्दु योचिसि, ई कारणदिन्दलू अवु तुम्बा उपादेयवॆन्दु हेळुत्तारॆ. हागॆये श्रीकृष्णनू तानु अर्जुननिगॆ उपदेशिसिदुदॆल्ला महाभागवतपरिग्रहवादरेने अदक्कॆ [[माहात्मियुण्टागुत्त कॆन्दुयोचिसि|माहात्म्यवुण्टागुत्तदॆन्दु योचिसि]], श्री [[भिष्माचाररु|भीष्माचार्यरु]] [[करतप्पिदल्लि|शरतल्पदल्लि]] आ [[अङ्कगळन्ने|अंशगळन्ने]] [[दिष्ठर प्रकृतिगळिगॆ|युधिष्ठिर-प्रभृतिगळिगे]] उपदेशिसुव हागॆ माडिदनष्टॆ.
@@ -2061,6 +2105,11 @@ Estos tres misterios (mantrās).
 सुमैय्+++(=भार)+++ आऩ कल्विगळ् सूऴ+++(=पूर्ण)+++-वन्दालुम् "तॊगैय्+++(=गणना[मात्रम्])+++ इवैय्" ऎऩ्ऱु  
 इमैया+++(=अनिमेशक)+++ इमैयवर्+++(=निमेश-चर्म-वन्तः)+++ +++(→उत्कृष्ट-ज्ञानवन्तो नित्यसूरयः)+++ एत्तिय+++(=स्तुत)+++ ऎट्ट्+++(-अक्षर)+++-इरण्ड् ऎण्णिय+++(=गणयन्तः)+++ नम्-  
 समयासिरियर्+++(=समयाचार्याः)+++ सदिर्क्कुम्+++(=चतुरता)+++ तऩि-निलै तन्दऩरे. (9)
+</details>
+
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+अपर्याप्तानीमानीत्याशया लोके (अभ्यस्यमानेषु) अष्टादशसु भारायमाणेषु विद्यास्थानेषु परितः (ग्राह्यत्वाय) समागतेष्वपि, संख्यापूरकाणीमानीति (निश्चित्य) अनिमेषैर्देवैः स्तुतमष्टकं द्वयं च गणयन्तोऽस्मत्समयाचार्याः चातुर्ययुतां विलक्षणां स्थितिं दिदिशुः ॥
 </details>
 
 <details><summary>English</summary>
@@ -2181,7 +2230,6 @@ y el Dos '(a saber) el dvayam y el 'carama śloka'
 आदुदरिन्द ई रहस्यत्रयवे महासारवत्तागि हॆच्चागि उपादेयवागिरुवदु, इवुगळे रत्नगळु. मिक्कॆल्लवू निष्प्रयोजनवादुवु ऎम्ब भाववु.
 
 </details>
-
 
 <details><summary>विजय-राघवः (क) - अवतारिका [यान्त्रिकम्]</summary>
 
@@ -2523,7 +2571,6 @@ será el líder de todos nuestros anfitriones.
 आग हेगॆ अर्थ हेळबहुदु ऎन्दरॆ :- ई मूरर स्वारस्यवन्नु ग्रहिसिदवरु यदि कश्चिदस्ति भुवने - लोकदल्लि यारादरॊब्बरु इद्दरॆ, **सः** - अन्थावरु, **नाथः** - श्रीनाथमुनिगळु; अवरु **सयूथः** - शिष्यराद यामुनेयरन्नू, प्रशिष्यराद श्रीभाष्यकाररन्नू उळ्ळवरु. ई मूरु गुरुगळ विषयदल्लि ग्रन्थकर्तरिगॆ तुम्बा गौरव उण्टॆम्बुवदु गुरुपरम्परासारद कॊनॆयल्लिरुव मूरु पाशुरगळिन्द मूरुजन आचार्यरुगळन्नु कॊण्डाडिरुवदरिन्दले व्यक्तपडुत्तदॆ. अदू अल्लदॆ अवरुगळु नाथरु ऎन्दु मात्र हेळिद्दरॆ साकागित्तु. आदरॆ सयूथवॆम्ब प्रयोगवन्नू सेरिसिरुवदरिन्द ग्रन्थकर्तरु ई अभिप्रायवन्नु मनस्सिनल्लिये बरॆदिरुत्तारॆम्बुवदु तोरिबरुत्तदॆ.
 
 </details>
-
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 

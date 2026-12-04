@@ -21,7 +21,6 @@ title = "२२ परिपूर्णब्रह्मानुभवाध�
 
 </details>
 
-
 <details><summary>English</summary>
 
 (22) THE CHAPTER ON THE FULL AND PERFECT ENJOYMENT OF THE BLISS OF BRAHMAN.  
@@ -33,7 +32,6 @@ page 274
 (22) El capítulo sobre el disfrute completo y perfecto de la dicha de Brahman.
 Página 274
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -218,7 +216,6 @@ y como consecuencia, **adquiere** los ocho atributos (de (libertad del pecado y 
 Y sin ninguna cuestión de su **regreso** nuevamente (a Saṁsāra), **alcanza**, con respecto al disfrute, el parecido perfecto con el Señor.+++(4)+++
 </details>
 
-
 <details><summary>मूलम् (सं॰प॰)</summary>
 
 वितमसि पदे लक्ष्मीकान्तं विचित्रविभूतिकं  
@@ -324,7 +321,6 @@ Y sin ninguna cuestión de su **regreso** nuevamente (a Saṁsāra), **alcanza**
 
 </details>
 
-
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
 **तात्पर्यवु** :- इवनु आतिवाहिकरिन्द सत्करिसल्पट्टु होद स्थळवॆन्ताद्दॆन्दरॆ, ई प्रकृति-मण्डलद हागल्लदॆ विलक्षणवादुदु, अदु तमश्-शब्द--वाच्यवाद प्रकृति-सम्बन्धविल्लदॆ, अ-प्राकृतवादुदु. श्रुतियु **"तमसः परस्तात्"** ऎन्दू, **"तमसस् तु पारे"** ऎन्दू ई दिव्य-वैकुण्ठवन्नु कुरितु हेळिरुत्तदॆ. तमश्-शब्दवु बद्धराद चिद्-विशिष्टवाद प्रकृतियन्नु बोधिसुत्तदॆ. अन्ताद्दरिन्द विवर्जितवादुदॆम्ब भाववु. अदु प्रकृतिगिन्त हेगॆ विलक्षणवॆम्बुवदु तत्त्व-त्रयाधिकारदल्लि उपपादितवागिदॆ (४५८, ५२८-९ पुटगळन्नु पराम्बरिसि). इदु स्वयं-प्रकाशवागि, रजस्-तमो--गुणगळिन्द सेरद शुद्ध-सत्त्ववागि, सर्वेश्वरनिगॆ भोगोपकरणवागि, ई चेतननिगॆ दिव्य-मङ्गळ--विग्रह--प्राप्तिगू श्रियः-पतिय कैङ्कर्यगळिगॆ उपयुक्तवाद उपकरणगळागियू आगुवन्थाद्दु. आ दिव्य-वैकुण्ठदल्लिरुव स्वामियु नित्यानपायिनियाद लक्ष्मी-युक्तनागि लक्ष्मिगू इतररिगू अति मनो-हरनागियू इरुत्तानॆन्दु हेळुवदक्कागि **लक्ष्मी-कान्तं** ऎम्ब प्रयोगवु. द्वयवु पूर्व-खण्डदिन्द उपाय-स्थितियल्लू, उत्तर-खण्डदिन्द उपेय (प्राप्य)-स्थितियल्लू हीगॆ यावागलू लक्ष्मी-विशिष्टवाद रूप उळ्ळवनॆन्दु तिळिसुत्तदॆ. प्राप्यदल्लि लक्ष्मी-विशिष्टनॆम्बभिप्रायवन्नु नम्म पङ्गडदवरॆल्ला ऒप्पिरुत्तारॆयादुदरिन्द इदु निर्विवाद-विषयवु. ई श्रीयः-पतियॆन्तवनॆन्दरॆ **विचित्र-विभूतिकं** ऎन्दु हेळल्पट्टिरुत्तदॆ. विभूति ऎन्दरॆ नियाम्य-वर्गवु. ऒब्ब साधारणनाद राजने अनेक-विचित्र--नियाम्य-वर्गवुळ्ळवनागिरुवाग राजाधिराजनन्नु इन्नु केळबेके ? ई लीला-विभूतिये बहु-विचित्रवु आ नित्य-विभूतियु इन्नू विचित्रतॆयुळ्ळद्दागिरुवदरल्लि सन्देहविल्लवु. हीगॆ आतनु उभय-विभूति--नाथनु. इदन्नु ज्ञानिगळाद महा-भागवतरु बहुवागि पुराणेतिहासगळल्लि वर्णिसिरुत्तारॆ. ई दिव्य-वैकुण्ठवन्नु श्री-भाष्यकाररु श्री-वैकुण्ठ-गद्यदल्लि सङ्ग्रहवागि वर्णिसिरुत्तारॆ. साविर कम्भगळुळ्ळ ई आनन्दमयवॆम्ब हॆसरुळ्ळ महा-मण्टपदल्लि श्री-पर-वासुदेवनु लक्ष्मी-युक्तनागि हेगॆ अनन्त-गरुडादि--नित्यरुगळिन्दलू सेवितनागिरुत्तानॆम्बुदु आ श्री-वैकुण्ठ-गद्य-पठनदिन्द व्यक्तपडुत्तदॆ. ई मुक्तियन्नु हॊन्दुववनु प्राप्यवन्नु कडॆगॆ होगि सेरुवनु; हागॆ सेरलु मार्गवन्नु तोरिसिदवरु यारु ऎन्दरॆ, **सचिव-गमितः,** सर्वेश्वरन आज्ञा-धारकराद अतिवाहिकरिन्द सत्करिसल्पट्टु मुख्यवागि अ-मानवनिन्द करॆदुकॊण्डु होगल्पट्टवनागि प्राप्यवन्नु हॊन्दुवनॆन्दु हेळल्पट्टितु. ई मुक्तात्मन ऐश्वर्यवॆन्थाद्दॆम्बुवदन्नु मुन्दॆ सङ्ग्रहवागि तिळिसुत्तारॆ. प्रथमतः ईतनिगॆ हॊसदागि एनादरू स्व-रूप-प्राप्तियुण्टागुत्तदॆये अथवा मॊदलु इद्दुदे ईग चॆन्नागि प्रकाशिसुत्तदॆये ऎम्ब चर्चॆयल्लि, हॊसदागि एनू उण्टागुवदिल्लवु. ईतनिगॆ नैजवागि इद्द स्व-रूपवु प्रकृति-सम्बन्धदिन्द इदुवरिविगू तिरोहितवागिद्दुदु, ईग प्रकृति-सम्बन्धवू कर्मवू तॊलगिदुदरिन्द, हिन्दिन स्व-स्व-रूपवे आविर्भविसुत्तदे विना हॊसदागि एनू उत्पत्तियागुवदिल्लवु. ई अभिप्रायवु 
@@ -416,7 +412,6 @@ THE NATURE OF THE BLISS OF BRAHMAN :
 La naturaleza de la dicha de Brahman:
 </details>
 
-
 <details><summary>विजय-राघवः (क) - अवतारिका</summary>
 
 **परिपूर्ण-ब्रह्मानुभवद प्रकारवॆन्थाद्दु ?**
@@ -437,7 +432,6 @@ La naturaleza de la dicha de Brahman:
 
 इति चेत् — 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -526,7 +520,6 @@ La **respuesta es** la siguiente:-
 इत्य्-उक्त-रीत्या
 </details>
 
-
 <details><summary>English</summary>
 
 This is thus described (in the following verse):-- 
@@ -546,7 +539,6 @@ Esto **se describe** así (en el siguiente verso):-
 > cuyos ojos **son** tan hermosos como el loto  
 > Y quién **es** el señor del mundo ".
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -597,7 +589,6 @@ Esto **se describe** así (en el siguiente verso):-
 निरतिशय-भोग्यतया **विषयी-कुर्वन् वर्तेत** ।  
 </details>
 
-
 <details><summary>English</summary>
 
 He will in all places, at all times, and in all situations, have,  
@@ -614,12 +605,10 @@ El gobernante supremo con sus innumerables formas,  atributos, glorias y activid
 **sin perderse** ninguno de ellos.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 सर्वदेश सर्वकाल सर्वावस्थैकळिलुम् सर्वेश्वरऩै अनन्तङ्गळाऩ विग्रहगुण विभूतिचेष्टितङ्गळिलॊऩ्ऱुङ्गुऱैयामे निरतिशयभोग्यमाग विषयीकरित्तुक्कॊण्डिरुक्कुम्। 
 </details>
-
 
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
@@ -657,7 +646,6 @@ El gobernante supremo con sus innumerables formas,  atributos, glorias y activid
 [[P1829]]
 
 </details>
-
 
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
@@ -714,7 +702,6 @@ Therefore (the śruti s) speak of perfect similarity.
 Por lo tanto (los śruti s) **hablan** de perfecta similitud.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 इव्वनुभवम् ईश्वरऩुक्कुमिवऩुक्कुमत्यन्ततुल्यमागैयाले परमसाम्यञ्जॊल्लुगिऱदु। 
@@ -770,7 +757,6 @@ Por lo tanto (los śruti s) **hablan** de perfecta similitud.
 
 </details>
 
-
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
 यावुदु ऎन्दरॆ **"निरञ्जनः परमं साम्यम् उपैति"** ऎम्ब श्रुतियल्लू, **"मम साधर्म्यम् आगताः"** इत्यादि-स्मृतियल्लू तोरिबरुव प्रमाणवु ऎन्दु इट्टुकॊळ्ळतक्कद्दु. सर्वज्ञतॆयू उभयत्र साधारणवादुदरिन्दलू, आ सार्वज्ञतॆयु अनुभवक्कॆ कारणवागि, तन्-मूलक आनन्दवू उण्टागुवदु इब्बरिगू साधारणवादुदरिन्दलू, आनन्ददल्लि साम्यवॆम्ब भाववु. ई परम-साम्यवेनु इब्बरिगू ऎल्ला विधदल्लू समवे ऎन्दरॆ भोग - आनन्द मात्रदल्ले विना इतर विषयगळल्लिल्लवु; भगवन्तनिगॆ ई सर्ववू तन्नदागि अदरल्लि ई मुक्तरू सेरिरुवदरिन्द आनन्दवु; ई दासनाद मुक्तनिगादरो ऎल्लवू तन्न स्वामियाद सर्वेश्वरनदे ऎम्ब आनन्दवु. इवॆरडू अत्यन्त-तुल्यवॆम्ब भाववु. **अत्यन्त-तुल्यमागैयाले** ऎन्दु हेळिदुदरिन्दले सर्व-विषयदल्लू तुल्यवल्लवॆम्बुदु तोरिबरुत्तदॆ. ई इब्बर अनन्दवु समवादुदरिन्द, **अत्यन्त-तुल्य**वॆन्दू **परम-साम्य**वॆन्दू हेळल्पट्टितु. व्यत्यास याव सन्दर्भगळल्लॆम्बुदु मुन्दॆ हेळल्पडुत्तदॆ. भगवत्--स्व-रूपवु तुम्बा भोग्यवादुदॆम्बुदक्कॆ नम्माळ्वार्रवर पाशुरवन्नू विष्णु-पुराण-श्लोकवन्नू उदाहरिसिरुत्तारॆ. नम्माळ्वार्रवर तिरुवाय्-मॊळिय ऎरडनॆय पाशुरवु :-
@@ -778,7 +764,6 @@ Por lo tanto (los śruti s) **hablan** de perfecta similitud.
 [[P1831]]
 
 </details>
-
 
 ## भगवत्-स्वरूप-भोग्यता
 
@@ -796,7 +781,6 @@ Por lo tanto (los śruti s) **hablan** de perfecta similitud.
 
 इति 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -837,7 +821,6 @@ Por lo tanto (los śruti s) **hablan** de perfecta similitud.
 मननुणर्वळविलन् पॊरियुणर्ववैयिल ।  
 निननुण‌र् मुळुनल मॆदिर्निगळ् विनु ।  
 मिननिल नॆननुयिर् मिगुनरै यिलने ॥ - (तिरुवाय्मॊऴि १-१-२)
-
 
 इदरर्थवेनॆन्दरॆ :- मनस्सिन मलगळाद काम, क्रोध, लोभ, हर्ष, मान, मद, अ-गुण, विषादवॆम्ब ऎण्टन्नू कळेदुकॊण्डु, हागॆ मलगळु नाशवागुवदरिन्द प्रकाशिसि वृद्धि हॊन्दुव, मानस-ज्ञानवाद योग-बलदिन्द परिच्छेदिसुव हागॆ तोरुवनागि, बाह्येन्द्रिय-गोचरवाद प्रकृतिगिन्तलू विलक्षणनागि, हागॆये ई अणुत्वादि-धर्मगळुळ्ळ चेतननिगिन्तलू विलक्षणनागि, **"सत्यं ज्ञानम् अनन्तं ब्रह्म"** ऎन्दु हेळिरुव हागॆ सम्पूर्ण--ज्ञान--स्व-रूपनू, सम्पूर्णानन्द--स्व-रूपनू आद, भूत-भविष्यद्-वर्तमान--कालगळल्लू निस्समाभ्यधिकनाद, सर्वेश्वरनीग ननगॆ धारकनु. इल्लि **मुळु** ऎम्बुदु मध्यॆ इरुवदरिन्द, **मुळु उणर् मुळुनलम्** ऎन्दु इट्टु कॊळ्ळतक्कद्दु. इदरभिप्रायवेनॆन्दरॆ, सर्व-देश--सर्व-काल--सर्वावस्थॆयल्लू अ-प्रकाश--स्व-रूपवेयागलि, तनगॆ अनुकूलवल्लदे इरुव स्व-रूपवागलि इल्लवॆम्ब भाववु. ई अभिप्रायगळन्नु **"यथा सैन्धव-घनः"** "ऒन्दु हरळु उप्पिनल्लि ऎल्लवू हेगॆ उप्पो हागॆये" **"आनन्दो ब्रह्मति व्यजनात्"** "परमात्म--स्व-रूपवे आनन्दवॆन्दु तिळियतक्कद्दु" इत्यादि-श्रुतिगळु हेळुत्तवॆ.
 
@@ -886,7 +869,6 @@ Por lo tanto (los śruti s) **hablan** de perfecta similitud.
 > y **dura** para siempre ".
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 ‘‘निरस्तातिशयाह्लादसुखभावैकलक्षणा ।  
@@ -894,7 +876,6 @@ Por lo tanto (los śruti s) **hablan** de perfecta similitud.
 (विष्णुपुराणम् ६-५-५९।)  
 ऎऩ्ऱुञ्जॊल्लुगिऱबडिये 
 </details>
-
 
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
@@ -918,7 +899,6 @@ Por lo tanto (los śruti s) **hablan** de perfecta similitud.
 
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 भगवत्-स्वरूपम् भोग्यम् आगप् प्राप्तम्, 
@@ -938,7 +918,6 @@ The Lord's svarūpa is delightful as may be seen from the ~~following~~ above pa
 
 El Svarūpa del Señor **es encantador** como se puede ver de los pasajes anteriores.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -1009,7 +988,6 @@ El Svarūpa del Señor **es encantador** como se puede ver de los pasajes anteri
 
 </details>
 
-
 <details><summary>English</summary>
 
 Other things are enjoyable in this way:  
@@ -1019,7 +997,6 @@ Other things are enjoyable in this way:
 
 Otras cosas son agradables de esta manera:
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -1058,7 +1035,6 @@ Otras cosas son agradables de esta manera:
 
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 राज-महिषिक्कु राजा भोग्यऩ् आऩाल्  
@@ -1086,7 +1062,6 @@ Otras cosas son agradables de esta manera:
 अपि तु विवाहवत्। भार्या हि भर्तुस् स्वं पूर्णतया भुङ्क्ते। 
 </details>
 
-
 <details><summary>English</summary>
 
 If the king is the queen's joy,  
@@ -1103,7 +1078,6 @@ Además de los lugares donde **encuentra** deleite, **son** objetos de alegría 
 Del mismo modo, el Mukta **encuentra** alegría  
 en todo lo **relacionado** con el Señor.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -1129,7 +1103,6 @@ en todo lo **relacionado** con el Señor.
 [[P1834]]
 
 </details>
-
 
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
@@ -1179,7 +1152,6 @@ en todo lo **relacionado** con el Señor.
 किञ्च स बद्धानुभव-बोधको, न मुक्तानुभव-बोधकः। 
 </details>
 
-
 <details><summary>English</summary>
 
 That the Supreme Ruler who has all forms, attributes and the like is an object of enjoyment  
@@ -1191,7 +1163,6 @@ is evident from the śruti s and the smṛtis.
 Que el gobernante supremo que **tiene** todas las formas, atributos y similares **es** un objeto de disfrute  
 **es evidente** por los Śruti s y los Smṛtis.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -1250,7 +1221,6 @@ Que el gobernante supremo que **tiene** todas las formas, atributos y similares 
 
 </details>
 
-
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
 निर्विवादवागि स्थापितवादुदु ऎम्ब भाववु. ई विषयदल्लि कॆलवरु सन्देहपट्टु आतनु निर्विशेषनॆन्दु हेळुवदु सुतरां सरियल्लवॆम्बभिप्रायवु. श्रुति-प्रमाणगळु
@@ -1281,7 +1251,6 @@ Que el gobernante supremo que **tiene** todas las formas, atributos y similares 
 
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इव्व्-अर्थत्तै भूमाधिकरणत्तिले साधित्त् अरुळिऩार्। 
@@ -1291,7 +1260,6 @@ Que el gobernante supremo que **tiene** todas las formas, atributos y similares 
 
 अमुम् अर्थं भ्रमाधिकरणे साधयाम् आस । 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -1342,7 +1310,6 @@ Esta idea **se ha expresado** en la sección sobre Bhima en el Brahma Sūtras.
 
 </details>
 
-
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
 ई भूमाधिकरणद सूत्रवु यावुदॆन्दरॆ :- **भूमा सम्प्रसादाद् अध्युपदेशात्** - भूम-शब्द--वाच्यनु अथवा भूम-गुण--विशिष्टनु परमात्मनु जीवात्मनल्लवु; एकॆन्दरॆ ईतनु, **सम्प्रसादाधि** - ई जीवात्मनिगिन्त अधिकनॆन्दु, **उपदेशात्** - श्रुतियल्लि उपदेशिसिरुवदरिन्द **भूमा** शब्दक्कॆ अर्थवेनॆन्दरॆ :- 
@@ -1368,7 +1335,6 @@ Esta idea **se ha expresado** en la sección sobre Bhima en el Brahma Sūtras.
 [[P1838]]
 
 </details>
-
 
 ### त्रयाणां परम-पद-शब्द-वाच्यत्वम्
 
@@ -1400,12 +1366,10 @@ Porque **es** el objeto final y supremo de **logro**
 **ser** de amabilidad sin igual.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 इवऱ्ऱिल् निरतिशयानुकूल्यत्ताले परमप्राप्यमागै याले भगवत्स्वरूपत्तै परमपदमॆऩ्गिऱदु। 
 </details>
-
 
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
@@ -1479,7 +1443,6 @@ Porque **es** el objeto final y supremo de **logro**
 
 </details>
 
-
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
 श्रीयः-पतिगू परम-पदवॆम्ब हॆसरु. ऎल्लवू अनुकूलवागि तन्-मूलक निरतिशय-सुख--रूपवागि परम-प्राप्यवागिरुवदरिन्द **परम-पद**वॆन्दु आतनु हेळल्पडुवनु. **पद्यते** ऎन्दरॆ **गम्यते** - चेतननिन्द प्राप्यवागि हॊन्दल्पडुवनु, आदुदरिन्द परम-पदवॆम्ब प्रयोगवु.
@@ -1499,7 +1462,6 @@ Porque **es** el objeto final y supremo de **logro**
 स्थान-विशेषोऽपि 
 परम-पदम् इत्य् उच्यते । 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -1535,7 +1497,6 @@ Esa región también **se llama** Paramapada.
 
 </details>
 
-
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
 ऒन्दु देश-विशेषवु प्राप्यवादरेने भगवन्तन परिपूर्णनुभववु दॊरॆतु अदु परम-भोग्यवागुत्तदॆ. अन्तह स्थळवु दिव्य-वैकुण्ठवु, इदक्कू परम-पदवॆन्दु हॆसरु. **पद्यते अस्मिन्** - ऎम्ब व्युत्पत्ति-मूलक, ऎल्लि प्राप्यद प्राप्तियुण्टो अदु परम-पदवु.
@@ -1555,12 +1516,10 @@ Esa región también **se llama** Paramapada.
 
 <details><summary>नीलमेघः (सं)</summary>
 
-
 अस्यानुभवस्याश्रय-रूपेणानुभाव्यत्वाद्  
 भगवद्-विभूति-भूतं ज्ञानानन्द-लक्षणं स्व--स्व-रूपम् अपि  
 परम-पदम् इत्य् उच्यते । 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -1580,7 +1539,6 @@ que también **se encuentra** entre las gloriosas posesiones (Vibhūtis) del Se�
 y que **tiene**, por sus atributos, jñāna y ānanda,  
 También **se llama** (a veces) Paramapada.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -1622,7 +1580,6 @@ También **se llama** (a veces) Paramapada.
 
 </details>
 
-
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
 गुणाष्टकाविर्भाव--स्व--स्व-रूपाविर्भावगळुळ्ळ मुक्त-दॆशॆयल्लिन तन्न स्व-रूपवु ईग चन्नागि प्रकाशिसुव स्थितियल्लिद्दु, परिपूर्ण-ब्रह्मानुभवक्कॆ आश्रयवागिरुवदु, तन्न स्व-रूपवू सह परम-प्राप्यवागि अनुभाव्यवादुदरिन्द परम-पदवॆम्ब शब्दवु इदक्कू अन्वयिसुत्तदॆम्ब तात्पर्यवु.
@@ -1654,7 +1611,6 @@ Junto con los demás,
 Estos tres **tienen**, en común, solo la característica de ser el objeto de logro.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 इवै मूऩ्ऱुक्कुम् मऱ्ऱुळ्ळवऱ्ऱुक्कुम् प्राप्यत्वमात्रमविशिष्टम्। 
@@ -1664,7 +1620,6 @@ Estos tres **tienen**, en común, solo la característica de ser el objeto de lo
 
 इप्पडियागिल् परमपदशब्दवाच्यमाऩ इम्मूऩ्ऱुम् प्राप्यमाय् इतरङ्गळ् अप्राप्यङ्गळॆऩ्ऱु कॊळ्ळवेण्डि वारादोवॆऩ्ऩ वरुळिच् चॆय्गिऱार् इवै मूऩ्ऱुक्कुम् मऱ्ऱुळ्ळवऱ्ऱुक्कुम् प्राप्यत्वमात्रमविशिष्टमिति ।  
 इम् मूऩ्ऱुक्कुप्पोल् मऱ्ऱुळ्ळवैक्कु परमप्राप्यत्वमिल्लाविडिलुम् तिऩैत् तिऩैयुम् विडाळॆऩ्ऱुम्,  
-
 
 > ‘‘सर्वं ह पश्यः पश्यति’’ 
 
@@ -1712,7 +1667,6 @@ Estos tres **tienen**, en común, solo la característica de ser el objeto de lo
 स्व--स्व-रूपस्य च भोग्यत्व-संभवेऽपि 
 </details>
 
-
 <details><summary>English</summary>
 
 It has been said above that such things as Bhagavān's svarūpa, attributes and forms,  
@@ -1734,7 +1688,6 @@ y su propia suurüpa
 
 इप्पडि भगवत्स्वरूपगुणविग्रहादिगळुम् शुद्धसत्त्वाश्रयमाऩ नित्यविभूतियुम् स्वस्वरूपमुम् भोग्यमाऩालुम् 
 </details>
-
 
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
@@ -1797,7 +1750,6 @@ y su propia suurüpa
 इति चेत्- तत्रापि न क्षतिः, 
 </details>
 
-
 <details><summary>English</summary>
 
 It may be asked, 
@@ -1827,12 +1779,10 @@ La **respuesta es** la siguiente:-
 **No hay** nada inconcebible en esto.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 प्रतिकूलमाग प्रत्यक्षादिप्रमाणसिद्धमाय् मुमुक्षुवुक्कु त्याज्यमागशास्त्रङ्गळिऱ्सॊल्लप्पट्ट लीलाविभूतियिल् पदार्थङ्गळ् मुक्तऩुक्कु भोग्य मागक्कूडुमो वॆऩ्ऩिल् अदिलुङ्गुऱैयिल्लै। 
 </details>
-
 
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
@@ -1859,7 +1809,6 @@ La **respuesta es** la siguiente:-
 [[P1841]]
 
 </details>
-
 
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
@@ -1907,7 +1856,6 @@ Lo que **parece desagradable** para el hombre que **padece** (exceso de) bilis
 **se siente** tan agradable cuando la bilis ha **disminuido**.  
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 पित्तोपहतऩुक्कु प्रतिकूलमाऩ पाल् पित्तम् शमित्तालनुकूलमामाप्पोलवुम् 
@@ -1943,7 +1891,6 @@ Lo que **parece desagradable** para el hombre que **padece** (exceso de) bilis
 
 </details>
 
-
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
 हालु पित्त-जाड्यवुळ्ळवनिगॆ कहियागि तोरुत्तदॆ. हालु कहियो ? अल्लवु. जाड्यविरुवदरिन्द हागॆ तोरुत्तदॆ. आ रीतियल्ले ई लीला-विभूतिय वस्तुगळु वास्तववागियू प्रतिकूलवादवुगळागि दुःख-प्रदगळल्लवु, कर्मवॆम्ब व्याधियिन्द हागॆ तोरुत्तवॆ. कर्मवु नशिसिहोदरॆ, अवुगळु प्रतिकूलगळल्लवु; अवुगळिगॆ सहजवाद अनुकूलत्वदिन्द युक्तवागिये तोरुवुवु. आदुदरिन्द संसार-दॆशॆयल्लि प्रतिकूलगळे विना मुक्त-दॆशॆयल्लि अनुकूलवादवुगळे ऎम्ब तात्पर्यवु. ई हालिन दृष्टान्तदल्लि पदार्थवेनो अनुकूलवादुदु, उपाधि इरुव तनक प्रतिकूल, उपाधि तॊलगिदरॆ अनुकूलवागुत्तदॆ. ई दृष्टान्तवेनो ऒप्पतक्कद्दे. आदरॆ कॆलवु पदार्थगळु प्रतिकूलवागिये तोरुत्तवल्ला, ई कारा-गृहवु प्रतिकूलवादुदॆन्दु ऎल्लरू ऒप्पतक्कद्दागिरुत्तदॆ. अदु हेगॆ अनुकूलवॆन्दाक्षेपिसिदरॆ, अदू कूड अनुकूलवागुत्तदॆन्दु ई ऎरडनॆय दृष्टान्तवन्नुपपादिसुत्तारॆ.
@@ -1964,7 +1911,6 @@ Lo que **parece desagradable** para el hombre que **padece** (exceso de) bilis
 पिताविऩ् विभूतिय् ऎऩ्ऱ् **अनुकूलम् आमाप्** पोलवुम् +++(4)+++
 </details>
 
-
 <details><summary>नीलमेघः (सं)</summary>
 
 [[२७४]]  
@@ -1976,7 +1922,6 @@ Lo que **parece desagradable** para el hombre que **padece** (exceso de) bilis
 
 कारा-गृह-संस्थानस्याविनष्टस्यैक सतः पितृ-विभूतित्व-बुद्ध्या ऽऽनुकूल्यवच् च, +++(4)+++
 </details>
-
 
 <details><summary>English</summary>
 
@@ -1998,12 +1943,10 @@ Como símbolo de la gloria de su padre,
 aunque **no ha sufrido** ningún cambio.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 सार्वभौमऩाऩ पिताविऩुडैय सिऱैक्कूडम् सिऱैगिडक्किऱ राजकुमारऩुक्कु अप्पोदु प्रतिकूलमाय् राजा सिऱैक्कूडत्तिऩिऩ्ऱुम् पुऱप्पडविट्टुगन्दु तुल्यभोगऩाग वैत्तवळविल् सिऱैक्कूडमाऩदु कोप्पुक् कुलैयादिरुक्कच् चॆय्दे पिताविऩ् विभूतियॆऩ्ऱनुकूलमामाप्पोलवुम्
 </details>
-
 
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
@@ -2033,13 +1976,11 @@ aunque **no ha sufrido** ningún cambio.
 
 </details>
 
-
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
 (इदक्कॆ मुन्दॆ **भोग्यवर्गत्तिलॆ शेरुगै उपपन्नम्** ऎम्बुदरॊन्दिगॆ अन्वयवु ) बद्ध-दॆशॆयल्लि कर्मानुरूपवागि भगवद्-विश्लेषॆयिरुवदरिन्द प्रतिकूलवे विना, मुक्त-दॆशॆयल्लि कर्मवु तॊलगि भगवत्-संश्लेषॆयुण्टादाग अनुकूलवागुवदरल्लि सन्देहविल्लवॆन्दु सीता-वृतान्त--मूलकवागि उपदेशिसुत्तारॆ; 
 
 </details>
-
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2050,7 +1991,6 @@ aunque **no ha sufrido** ningún cambio.
 ऎऩ्ऱुम् 
 </details>
 
-
 <details><summary>नीलमेघः (सं)</summary>
 
 > ‘‘यस् त्वया सह स स्वर्गो  
@@ -2059,7 +1999,6 @@ aunque **no ha sufrido** ningún cambio.
 
 इति
 </details>
-
 
 <details><summary>English</summary>
 
@@ -2077,7 +2016,6 @@ Se dice en el Rāmāyana: -
 > **Estar sin ti** es el infierno para mí ";
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 ‘‘यस्त्वया सह स स्वर्गो निरयो यस्त्वया विना’’(रामायणम् अयोध्या-काण्डम् ३०-१८) ऎऩ्ऱुम् 
@@ -2094,7 +2032,6 @@ Se dice en el Rāmāyana: -
 
 </details>
 
-
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
 इदु सीता-वाक्यवु. वनदल्लि तुम्बा कष्टवॆन्दु श्री-रामनु जॊतॆयल्लि सीतॆयन्नु करॆदुकॊण्डु होगलु सम्मतिसदिरुव वेळॆयल्लि, तुम्बा दैन्यदिन्द करॆदुकॊण्डु होगबेकॆन्दु बेडि महा--पति-व्रता--शिरो-मणियाद तन्न सिद्दान्तवेनॆम्बुदन्नु तिळिसुत्ताळॆ. पतियाद निन्नॊन्दिगॆ इरुवदे ननगॆ मोक्ष-सुखक्कॆ समानवादुदागि सर्वानुकूलवादुदु निन्नन्नु बिट्टिरुवदे ननगॆ ऎल्ला विधदल्लू प्रतिकूलवादुदागि नरक-वास-समानवादुदु ऎन्दु हेळुत्ताळॆ. ई श्लोकद उत्तरार्धवु =
@@ -2106,7 +2043,6 @@ Se dice en el Rāmāyana: -
 [[P1844]]
 
 </details>
-
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2146,12 +2082,10 @@ de nuevo,
 > ¿De qué sirve la **vida**, la riqueza o los adornos? "
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 ‘‘न हि मे जीवितेनार्थो नैवार्थैर्न च भूषणैः । वसन्त्या-राक्षसीमध्ये विनारामं महारथम्’’(रामायणम् सुन्दरकाण्डम् २६-५) ऎऩ्ऱुम्, 
 </details>
-
 
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
@@ -2169,11 +2103,15 @@ de nuevo,
 "एऱ्+++(=वृषभ)+++ आळुम् इऱैयोऩ्+++(=ईश्वर)+++"-इलुञ् जॊल्लुगिऱ बडिये
 </details>
 
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+"एऱाळुम् इऱैयोऩ्" इत्यत्रापि यथोक्तम् ।
+</details>
+
 <details><summary>विस्तारः (द्रष्टुं नोद्यम्)</summary>
 
 "वृषभ नियामकेनेश्वरेण” (इति दशके च) इत्य्-उक्त-रीत्या
 </details>
-
 
 <details><summary>विश्वास-टिप्पनी</summary>
 
@@ -2203,7 +2141,6 @@ En Tiruvoymozi 4-8 **se dice**:-
 > a saber - mi belleza, mi mente, mi modestia, el brillo de mi tez, mi inteligencia, mi encanto, mis pulseras, mi faja, mi cuerpo y mi propia vida ".
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 एऱाळुमिऱैयोऩिलुञ्जॊल्लुगिऱबडिये
@@ -2227,7 +2164,6 @@ En Tiruvoymozi 4-8 **se dice**:-
 [[P1845]]
 
 </details>
-
 
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
@@ -2265,7 +2201,6 @@ En Tiruvoymozi 4-8 **se dice**:-
 ऎन्दु श्रुतियु मुगिसिरुत्तदॆ. इदॆल्ला भगवत्-सङ्कल्पाधीनवादुदरिन्द, बद्धरिगॆ अल्पानुकूलवागिरुवदु अथवा प्रतिकूलवागिरुवदु, मुक्तरिगॆ पूर्णानुकूलवागिरबहुदॆम्बुदु निस्सन्देहवॆन्दु हेळुत्तारॆ.
 
 </details>
-
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2307,7 +2242,6 @@ Cuando el Jīva **no es bendecido** con la unión con el Señor,
 Cuando **se ha convertido** en un Mukta **disfrutando** sin intermedio (la dicha de) Bhagavān.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 भगवत्संश्लेषमिऩ्ऱिक्के ताऩ् निऩ्ऱबोदु कर्मानुरूपमागत् तऩक्कु प्रतिकूलमायुमल्पानुकूलमायुन्दोऱ्ऱिऩ लीलाविभूतियिल् पदार्थङ्गळ् मुक्तऩाय् निरन्तरभगवदनुभवम् पण्णुगिऱवऩुक्कु निरतिशयभोग्यवर्गत्तिले सॊरुगैयुपपन्नम्। 
@@ -2344,7 +2278,6 @@ Cuando **se ha convertido** en un Mukta **disfrutando** sin intermedio (la dicha
 
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इप्-पडि बद्धरुक्कु  
@@ -2360,7 +2293,6 @@ Cuando **se ha convertido** en un Mukta **disfrutando** sin intermedio (la dicha
 कर्म-बन्ध-रहितान् प्रति अनुकूल-स्वभावतया च स्थितिस्  
 तेषां पदार्थानां भगवद्-इच्छादि-सिद्धा।
 </details>
-
 
 <details><summary>English</summary>
 
@@ -2387,7 +2319,6 @@ mientras que a uno liberó de la esclavitud del karma,
 Esta **es** la naturaleza ordenada para ellos  
 por la voluntad de Dios.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -2416,9 +2347,7 @@ por la voluntad de Dios.
 
 </details>
 
-
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
-
 
 पदार्थगळॆल्ला स्वामि-सङ्कल्पदिन्द अनुकूलवादुवुगळे; आदरॆ कर्म-बलदिन्द बाधकगळु ऎम्ब तात्पर्यवु. 
 
@@ -2445,7 +2374,6 @@ por la voluntad de Dios.
 विशिष्टः श्रीमान् नारायणः प्राप्य इत्य् एतत्  
 श्रीमन्त्रे द्वये च चतुर्थ्य्-अन्त-पदेषु +अभिप्रेतम् । 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -2507,7 +2435,6 @@ quien **tiene**, por su prakāra o modo, todas las cosas cuya amabilidad depende
 
 </details>
 
-
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
 इल्लि स्वेच्छा-सिद्धमान ऎन्दु एकॆ हेळल्पट्टितु ऎन्दरॆ परेच्छा-सिद्धवादुदादरॆ सर्वेश्वरनिगिन्तलू उत्कृष्टवादुदु इन्नॊन्दु वस्तु उण्टॆन्दागुत्तदॆ. अदु अ-सङ्गतवादुदॆन्दु तिळिसुवदक्कागि **स्वेच्छा-सिद्धमान** वॆम्ब प्रयोगवु नारायण-शब्ददल्लिरुव नार शब्दवु नित्यवागिरुव सर्व--चिद्-अचित्तन्नू बोधिसुत्तदॆ. इवुगळिगॆल्ला आधारनागियू, मत्तु अवुगळन्नॆल्ला शरीरवागि हॊन्दि अवुगळिगॆ आत्मावागिरुवदरिन्द, नारायण-शब्ददिन्द सर्व-प्रकार--युक्तनॆम्ब भाववु तोरिबरुत्तदॆ. ई नारायण-शब्दवु चतुर्थ्य्-अन्त--पदवादुदरिन्द ई मुक्तनु माडुव सर्व-विध--कैङ्कर्यवू श्रीमन्-नारायणनिगेने ऎम्बभिप्रायवु तोरिबरुत्तदॆ. इदरिन्द सर्व-प्रकार--युक्तनाद श्रीमन्-नारायणनिगॆ माडुव सर्व-विध-कैङ्कर्यगळू कार्य-रूपवागुवदक्कॆ, कारणवु परिपूर्ण-ब्रह्मानुभववादुदरिन्द, ई चतुर्थ्य्-अन्त--नारायण-शब्दगळु परिपूर्ण-ब्रह्मानुभववन्नू बोधिसुत्तवॆ ऎन्दु तिळियतक्कद्दु.
@@ -2517,7 +2444,6 @@ quien **tiene**, por su prakāra o modo, todas las cosas cuya amabilidad depende
 [[P1850]]
 
 </details>
-
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2534,7 +2460,6 @@ quien **tiene**, por su prakāra o modo, todas las cosas cuya amabilidad depende
 इत्य् एत् अमर्थं गद्याय् असकृद् अनुजग्राह । 
 </details>
 
-
 <details><summary>English</summary>
 
 The service referred to before  
@@ -2549,12 +2474,10 @@ El **servicio** mencionado antes
 y el Bhāṣyakāra lo **ha explicado** en varios lugares en el (Śaraṇāgati) Gadya.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 मुऩ्बु सॊऩ्ऩ कैङ्कर्यम् इप्पडि परिपूर्णानुभवत्ताले पिऱन्द प्रीति विशेषत्तुक्कुप् परीवाहमॆऩ्ऩुमिडत्तैगद्यत्तिले पलगालुमरुळिच्चॆय्दार्।
 </details>
-
 
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
@@ -2617,13 +2540,11 @@ y el Bhāṣyakāra lo **ha explicado** en varios lugares en el (Śaraṇāgati)
 
 </details>
 
-
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
 अल्लि हेळिरुवदेनॆन्दरॆ :- 
 
 > तथा-विध--भगवद्-अनुभव--जनितानवधिकातिशय--प्रीति--कारिताशेषावस्थोचिताशेष-शेषतैक-रति--रूप--नित्य-किङ्करो भवानि 
-
 
 हिन्दिन वाक्यदल्लि उपपादिसल्पट्टन्था परिपूर्ण--भगवद्-अनुभवदिन्दुण्टाद, अवधियिल्लद अतिशयवाद प्रीतियिन्द ऎन्दरॆ भक्तियिन्द माडल्पट्ट, भगवन्तन समस्त अवस्था-विशेषगळिगू योग्यवाद तन्न दासत्वदल्ले मुख्यासक्तियुळ्ळ, कैङ्कर्यवन्नु माडुववनागुवॆनु ऎम्बर्थवु. इदर तात्पर्यवेनॆन्दरॆ, निन्न परिपूर्णानुभवदिन्द निन्नल्लि अवधियिल्लदिरुव विश्वासातिशयवु उण्टागि, आ प्रीत्य्-अतिशयवु निनगॆ सदा दास-भूतनागिरुव नन्नल्लि, निनगॆ सर्वावस्थॆयल्लियू तत्-तद्-अवस्थॆगॆ उचितवाद सर्व-विध--कैङ्कर्यगळन्नू ऎसगुव हागॆ निन्न अनुग्रह उण्टागलि ऎम्बुदु. हीगॆ कैङ्कर्यवु भगवद्-अनुभवदिन्दुत्पन्नवादुदरिन्द, **नारायणाय** ऎम्ब पदद चतुर्थियल्लि तोरुव कैङ्कर्यदिन्द परिपूर्ण-ब्रह्मानुभववु **अभिप्रेतम्** ऎन्दु हेळल्पट्टितु. 
 
@@ -2682,7 +2603,6 @@ FULL AND PERFECT ENJOYMENT OF BHAGAVĀN OVERFLOWS INTO KAIÑKARYA OR SERVICE.
 अनुभव-परीवाह-रूपे केवल-कैङ्कर्ये अन्तर्भूतानि । 
 </details>
 
-
 <details><summary>English</summary>
 
 ( It is said in the śrutis that the mukta eats whatever he wants  
@@ -2713,7 +2633,6 @@ Por lo tanto, **no son** las consecuencias o frutos del karma,
 pero **cae** en la categoría de servicio puro  
 que **es** el **desbordamiento** del **disfrute** perfecto de Brahman.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -2781,7 +2700,6 @@ que **es** el **desbordamiento** del **disfrute** perfecto de Brahman.
 
 </details>
 
-
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
 आ ऊट आटगळू, इतर भोगगळू, तायि, तन्दॆ, भार्या, भ्राता, मुन्तादवरुगळ समागमवू, अदरिन्दुण्टागुव हर्षवू, इवॆल्लक्कू भगवद्-अनुभवदिन्दुण्टाद कैङ्कर्यदल्ले परवसानवॆन्दु हेळल्पट्टितु. हेगॆन्दरॆ मुक्त-दॆशॆयल्लि ईतनिगॆ पुण्य-पाप--रूप--कर्म-सम्बन्धक्कॆ कारणवे इरुवदिल्लवु. 
@@ -2816,7 +2734,6 @@ que **es** el **desbordamiento** del **disfrute** perfecto de Brahman.
 इति सिद्धम् । 
 </details>
 
-
 <details><summary>English</summary>
 
 Thus the ultimate goal of attainment is the full and perfect enjoyment of Brahman  
@@ -2828,7 +2745,6 @@ which extends also to those services that are desired by the mukta.
 Así, el objetivo final de **logro** es el disfrute completo y perfecto de Brahman
 que también **se extiende** a aquellos servicios que desean el Mukta.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -2898,7 +2814,6 @@ que también **se extiende** a aquellos servicios que desean el Mukta.
 
 </details>
 
-
 <details><summary>English</summary>
 
 When this experience has once been attained,  
@@ -2912,7 +2827,6 @@ Cuando **se ha alcanzado** esta experiencia,
 nunca después **cesa**  
 Y esto **es visto** de los siguientes pasajes:
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -2989,7 +2903,6 @@ Ese lugar lo **alcanza** él (la Prapanna) ";
 
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > माम् उपेत्य पुनर् जन्म  
@@ -3023,7 +2936,6 @@ de nuevo,
 > y **nunca nacieron** después en Saṁsāra,  
 > que **es** la morada del sufrimiento y está siempre **cambiante**.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -3080,7 +2992,6 @@ de nuevo,
 > Pero el alma que me **ha alcanzado es**, oh hijo de Kunti, **nunca nacido** de nuevo.,
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 आब्रह्मभुवनाल्लोकाः पुनरावर्त्तिनोऽर्जन! । मामुपेत्यतु कौन्तेय! पुनर्जन्म न विद्यते’’(गीता ८-१५-१६।)
@@ -3103,7 +3014,6 @@ de nuevo,
 
 </details>
 
-
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
 ई सन्दर्भदल्लि 
@@ -3113,7 +3023,6 @@ de nuevo,
 ऎन्दरॆ सत्य-सङ्कल्पनाद परम-पुरुषनु तनगॆ अत्यन्त-प्रियनाद ज्ञानियन्नु हॊन्दिदवनागि ऎन्दिगू आतनिगॆ आवर्तियन्नुण्टुमाडुवदिल्लवॆन्दु, श्री-यति-वर्यरु अप्पणॆ कॊडिसिरुत्तारॆ. 
 
 </details>
-
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -3132,7 +3041,6 @@ de nuevo,
 पुनर्-जन्म **न विन्दति**॥’’,  
 (भारतम् शान्ति-पर्व ३२३-८१)  
 </details>
-
 
 <details open><summary>विश्वास-टिप्पनी</summary>
 
@@ -3159,7 +3067,6 @@ y más
 > **Nunca volverá a nacer**,  
 > Porque **ha alcanzado** todo lo que **tiene** que **ser alcanzado** ".
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -3197,7 +3104,6 @@ y más
 **"यदा** - यावाग, **सः** - आ मुक्तनु, **केवली-भूतः** - प्रकृति-सम्बन्धविल्लदवनागि, **षड्विंशं** - २६ नॆय तत्त्ववाद परमात्मनन्नु, साङ्ख्यर विभाग-प्रकार २४ अचित्-तत्त्वगळु, २५ नॆय तत्त्ववु जीवात्मनु, २६ नॆय तत्त्ववु परमात्मनु, **अनुपश्यति** - साक्षात्करिसि अनुभविसुवनो, **तदा** - आग, **सः** - आ आत्मनु, **सर्व-सिद्धत्वात्** - परिपूर्ण-ब्रह्मानुभवदिन्द सर्व-विध--भोगवू उण्टागुवदरिन्द, **पुनर्जन्म न विन्दति** - पुनर्जन्मवन्नु हॊन्दुवदिल्लवु. इदु श्री-भीष्मरु हेळुव जनक-याज्ञवल्क्य--संवाददल्लि, मिथिलाधिपनिगॆ याज्ञवल्क्यरुपदेशवु." - (भारत. शान्ति ३२८-८१)
 
 </details>
-
 
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
@@ -3251,7 +3157,6 @@ y también
 [^es60]: namo bhagavate Vasudevaya: con OM (o aum) que lo **precede**.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 गत्वा गत्वा निवर्तन्ते चन्द्रसूर्यादयो ग्रहाः ।  
@@ -3264,7 +3169,6 @@ y también
 **"चन्द्र-सूर्यादयो ग्रहाः** - चन्द्र-सूर्यरे मॊदलाद ग्रहगळु, **गत्वा गत्वा** - तम्म तम्म अधिकारगळन्नु हॊन्दिदवरागि, कॊनॆगॆ प्रळय-कालदल्लि, **निवर्तन्ते** - तम्म स्थानदिन्द हिन्तिरुगुवरु, स्थान-भ्रष्टरागुवरु, इल्लि चन्द्र-सूर्यरन्नु मुख्यवागि हेळिरुवदु, अवरु काल-नियामकरागिरुवदरिन्द; हागॆ हेळिरुवदु चतुर्-मुख--ब्रह्म मॊदलादवरिगू कूड उपलक्षणवु; हीगॆ अनेकरिगॆ जन्म-सन्ततिगळुण्टु; इन्नु यारिगॆ पुनरावर्तियिल्लवॆन्दरॆ हेळुत्तारॆ, **द्वादशाक्षर-चिन्तकाः** - द्वादशाक्षर-मन्त्रवन्नु जपिसुववरु, **अद्यापि** - ईगलू कूड, **न निवर्तन्ते** - हिन्तिरुगि ई लोकक्कॆ बन्दु जन्मवन्नॆत्तुवदिल्लवु, - (वि. पु १-६-४०)
 
 </details>
-
 
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
@@ -3294,7 +3198,6 @@ y también
 
 </details>
 
-
 <details><summary>English</summary>
 
 (The same idea is evident also) in: 
@@ -3318,7 +3221,6 @@ and in other passages like this.(end of page 218)
 
 y en otros pasajes como este. (Fin de la página 218)
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -3402,7 +3304,6 @@ y en otros pasajes como este. (Fin de la página 218)
 
 </details>
 
-
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
 हीगॆ मुक्तनिगॆ श्रुतियु, **"न च पुनरावर्तते"** ऎन्दुपदेशिसिद रीतियल्लि पुनरावर्तिगॆ अवकाशवे इल्लवॆन्दु हेळिरुत्तारॆ. ई **"दुःखालयम् अ-शाश्वतम्"** ऎम्बदागि हेळिरुव ई मर्त्य-लोकवन्नु मुक्तनु ऎन्दिगू अपेक्षिसुवदिल्लवु. सर्वेश्वरेनादरू कारणदिन्द अल्लिन्द कळुहिसिबिडुवनो ऎन्दरॆ, भक्तन विषयदल्लि अपार-कारुण्य--महो-दधियादवनु, भक्तनु परम-पदक्कॆ बन्दाने ऎम्ब अवसर-प्रतीक्षॆयल्लिद्दवनु, आ भक्तनिगॆ मुक्तियन्नित्तु, अवनिगॆ पुनः अति दुस्सहवाद दुःखवन्नुण्टुमाडि अल्लिन्द ओडिसिबिडुवने ? आदुदरिन्द पुनरावर्ति-शङ्काविगॆ कारणवे इरुवदिल्लवॆन्दु हेळि, सङ्ग्रह-श्लोकदल्लिरुव **"निवृत्ति-कथोज्झितम्"** ऎम्बुवदर उपपादनवन्नु पूरैसिरुत्तारॆ. ई लीला-विभूतियल्ले इरुव कार्य-रूपवाद लोकगळिन्द पुनरावर्ति इद्दरू, ई लीला-विभूतियन्नतिक्रमिसि, प्रकृति-सम्बन्धविल्लद त्रि-पाद्--विभूतियिन्द पुनरावर्तियिल्लवॆम्ब तात्पर्यवु. 
@@ -3443,7 +3344,6 @@ y en otros pasajes como este. (Fin de la página 218)
 पुनर्-आ-वृत्तिर् न भवतीत्य् उच्यते । 
 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -3528,7 +3428,6 @@ y en este sentido **no habrá retorno** a Saṁsāra.
 
 </details>
 
-
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
 हिन्दॆ भगवत्-प्रीणनवन्नुण्टुमाडुव ईतन सर्व-भोगगळू भगवत्-कैङ्कर्यदल्ले अन्तर्भूतगळॆन्दु हेळल्पट्टितु. अदन्ननुसरिसि इल्लियू कूड **भगवत्-कैङ्कर्यान्तर्भूतमान स्वच्छन्द-विहार**वॆन्दु हेळल्पट्टितु. इन्तह उपभोगगळॆल्ला **स्वच्छन्द**वॆन्दु हेळिदुदरभिप्रायवु, कर्म-मूलकवागि अल्लवॆन्दु हेळुवदक्कागि ऎन्दु तिळियतक्कद्दु. इवु स्वच्छन्दवादरू, भगवन्तन इष्टक्कॆ विरोधवादुदल्लवॆम्ब तात्पर्यवु, **लीला-विभूतियिलॆ पुकन्दालुम्** - ऎन्दु हेळुवदरल्लि मेलॆ उदाहरिसिरुव **"इमान् लोकान्"** ऎम्ब मत्तु **"काम-चारो भवति"** ऎम्ब श्रुत्य्-अर्थगळु अनुसन्धेयगळु, इल्लि **सङ्कोचादि** ऎम्बल्लि **आदि**-शब्ददिन्द अनुभवद अ-भाव--तन्-मूलक--भगवत्-कैङ्कर्य--विच्छेदगळु ग्रहिसल्पट्टवु.
@@ -3549,7 +3448,6 @@ THERE ARE NO DEGREES OF BLISS AMONG THE MUKTAS:
 **No hay** grados de dicha entre los muktas:
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इप्-पडि उत्तरावधिय् इल्लादव् इव्व्-अनुभवम् पॆऱुवार्क्क्  
@@ -3566,7 +3464,6 @@ THERE ARE NO DEGREES OF BLISS AMONG THE MUKTAS:
 इति ज्ञातुम् अशक्यम् । 
 </details>
 
-
 <details><summary>English</summary>
 
 As regards these souls that attain this endless enjoyment of Brahman,  
@@ -3578,7 +3475,6 @@ it is not possible to say whether their last body is that of a deva, a man or ot
 En cuanto a estas almas que **alcanzan** este **disfrute** interminable de Brahman,  
 **No es posible decir** si su último cuerpo **es** el de un Deva, un hombre u otras criaturas.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -3688,7 +3584,6 @@ En cuanto a estas almas que **alcanzan** este **disfrute** interminable de Brahm
 
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ब्रह्मादिगळुक्कुम् मोक्षम् उण्डु। 
@@ -3714,7 +3609,6 @@ Incluso seres como Brahma **tienen** que **alcanzar** Mokṣa.
 ब्रह्मादिगळुक्कुम् मोक्षमुण्डु। 
 </details>
 
-
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
 अन्तिमशरीरम् तॆरियादु ऎऩ्बदै उपपादिक्किऱार् ब्रह्मादिगळुक्कुमित्यादिना । मोक्षमुण्डु इति । 
@@ -3734,7 +3628,6 @@ Incluso seres como Brahma **tienen** que **alcanzar** Mokṣa.
 [[P1862]]
 
 </details>
-
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -3762,7 +3655,6 @@ Incluso seres como Brahma **tienen** que **alcanzar** Mokṣa.
 
 इति महर्षय ऊचुः । 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -3806,7 +3698,6 @@ Entonces también los grandes sabios **dicen**  -
 **अन्ये धर्म-व्याधादयो ऽपि** - इतराद धर्म-व्याधरे मॊदलादवरू कूड **जुगुप्सिते** - मनस्सिगॆ अ-सह्यवाद **वर्णावरत्वे** - नीच-वर्णदल्लि हुट्टिरुवदु, सम्भविसिरुवाग ऎन्दु इट्टुकॊळ्ळतक्कद्दु, **पूर्वाभ्यासात्** - हिन्दिन जन्मदल्लि माडिद उपासन-फलदिन्द, **संसिद्धिम्** - मोक्ष-फलवन्नु **श्रमणी यथा** - शबरियु हेगॆ हॊन्दिदळो हागॆ, **सम्प्राप्ताः** - हॊन्दुत्तारॆ." - (वि. ध. १०-२-२९) **ऎन्रु** - ऎम्बदागि, **महर्षिगळ्** - महर्षिगळु, **शॊन्नार्गळ्** - हेळिरुत्तारॆ. 
 
 </details>
-
 
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
@@ -3859,7 +3750,6 @@ Entonces también los grandes sabios **dicen**  -
 किञ्च +विपरीता ऽपि लौकिकी युक्तिः प्रस्तोष्यते- पित्रानीतभोजन-भोगः परिवारजनैस् सर्वैर् इति। 
 </details>
 
-
 <details><summary>English</summary>
 
 The followers of Anandatirtha take into account the superiority or inferiority of jīvas  
@@ -3877,7 +3767,6 @@ y **mantener** que, de **acuerdo** con estos grados de mérito o demérito (mien
 **Habría** diferencias en el **disfrute**  
 Incluso después de haber alcanzado Mukti.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -3962,7 +3851,6 @@ Incluso después de haber alcanzado Mukti.
 [[P1865]]
 
 </details>
-
 
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
@@ -4102,7 +3990,6 @@ En el **disfrute** de Bhagavān que **ocurre** antes de Mukti,
 **Habría** grados de alegría.  
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 आचारवैकल्यमुडैय मुमुक्षुक्कळुक्कु आनन्दह्रासमुण्डामॆऩ्ऱु सिलर् सॊल्लुम् वचनमाप्तमाऩलुम् मुक्तऩावदऱ्कु मुऩ्ऩे वरुम् भगवदनुभवत्तिल् सङ्कोचत्तैच् चॊल्लिऱ्ऱामत्तऩै। 
@@ -4179,7 +4066,6 @@ En el **disfrute** de Bhagavān que **ocurre** antes de Mukti,
 
 <details><summary>विजय-राघवः (क) - अवतारिका</summary>
 
-
 मुन्दिन वाक्यदिन्द इन्नॊन्दु पूर्व-पक्षक्कॆ समाधानवन्नु हेळुत्तारॆ. कॆलवरिगॆ बहळ कालगळ मुञ्चॆये मुक्तियुण्टागुत्तदॆ. कॆलवरिगॆ ईगलू, कॆलवरिगॆ बहु-कालगळु कळॆद नन्तरवू मुक्तियुण्टागबहुदु. बहु-कालक्कॆ मुञ्चॆ मुक्तियुण्टादवरिगॆ हॆच्चु आनन्दवू, ईचिगॆ उण्टादवरिगॆ कम्मि आनन्दवू उण्टागि हीगॆ आनन्द-तारतम्यवु उण्टागुवदिल्लवे ऎन्दरॆ, ईग विवादास्पदवागिरुवदु आनन्द--स्व-रूपवादुदरिन्द न्यूनाधिक--काल-व्यत्यासविद्दरू स्व-रूप--व्यत्यासविल्लवॆन्दु तिळिसुत्तारॆ.
 
 [[P1873]]
@@ -4199,7 +4085,6 @@ En el **disfrute** de Bhagavān que **ocurre** antes de Mukti,
 न त्व् अर्थ-न्यूनता । 
 </details>
 
-
 <details><summary>English</summary>
 
 It is true that there may be delay or no delay in attaining release from bondage,  
@@ -4218,7 +4103,6 @@ Pero después del **lanzamiento se alcanza** (una vez),
 
 पिऱ्पड मुक्तराऩार्क्कुम् नाळिऴवे पोक्किप् पॊरुळिऴविल्लै। 
 </details>
-
 
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
@@ -4274,7 +4158,6 @@ Pero después del **lanzamiento se alcanza** (una vez),
 
 </details>
 
-
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
 प्राप्यदल्लेनू व्यत्यासविल्लवॆम्बर्थवु. प्रतिबन्धकवागिद्द बन्धद निवृत्तियु कर्मानुगुणवागि काल-व्यत्यासदिन्दुण्टादरू, आनन्द--स्व-रूपदल्लि तारतम्यविल्लवॆम्ब भाववु.
@@ -4325,7 +4208,6 @@ Estos también a veces se **llaman** muktas por cortesía (upacāra),
 ya que **están** muy cerca del objetivo final  
 (Pero en realidad **no son** muktas en el verdadero sentido de la palabra).
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -4447,7 +4329,6 @@ Esta idea **se establece** en el siguiente Śloka -
 > Esto, solo, se **llama** mokṣa ".
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 इव्वर्थम् ‘‘लोकेषु विष्णोर्निवसन्ति केचित् समीपमृच्छन्ति च केचिदन्ये । अन्ये तु रूपं सदृशं भजन्ते सायुज्यमन्ये स तु मोक्ष उक्तः’’(श्रीभागवतम् (?)) ऎऩ्ऱु नियमिक्कैयाले सिद्धम्। 
@@ -4490,7 +4371,6 @@ Esta idea **se establece** en el siguiente Śloka -
 
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
-
 याव अभिप्रायवॆन्दरॆ उभय-विभूति--विशिष्ट--पर-ब्रह्मानुभव--रूपवाद सायुज्यवु, क्षीराब्धि--विष्णु-लोकादिगळल्लि उण्टागदॆ इरुवदरिन्द, इदु मुक्तियागदु, परम-पददल्लि मुक्तियु उभय-विभूति--विशिष्ट--पर-ब्रह्मानुभववन्नुण्टुमाडुवदरिन्द, अन्तह मुक्तिये सायुज्यवॆन्दु हेळल्पडुत्तदॆन्दु ग्रहिसतक्कद्दागिरुत्तदॆ. इन्तह वैलक्षण्यवु सायुज्यक्कॆ उण्टॆन्दु तिळिसुवदक्कागियॆ, **स तु** - ऎम्बल्लि **तु** शब्द-प्रयोगवु. **स तु मोक्षः** ऎन्दरॆ **स एव मोक्षः,** अदे मोक्षवु, मिक्कवल्लवॆम्बर्थवु.
 
 आदरॆ सायुज्यवु ई मेलॆ हेळिद लोकगळल्ले प्राप्तवादरॆ अदू कूड मोक्षवॆन्दे एकॆ अर्थ माडकूडदु ऎन्दाक्षेपिसिदरॆ, अल्लिन सायुज्यक्कॆ **उभय-विभूति--विशिष्ट--परमात्मानुभव**विल्लवादुदरिन्द मोक्षवागुवदिल्लवॆन्दू, ई सायुज्यवु परम-पददल्लुण्टादरेनॆ, सायुज्यवु मोक्षवागुत्तदॆन्दू मुन्दिन वाक्यदिन्द **"इदु परम-पदत्तिले"** ऎन्दारम्भिसि समाधानवन्नु हेळुत्तारॆ.
@@ -4526,7 +4406,6 @@ Este Śloka **declara** que solo Sāyujya en Paramapada es mokṣa.
 
 इदु परमपदत्तिलेसॆऩ्ऱाल् वरुम् सायुज्यमे मोक्षमॆऩ्गिऱदु। 
 </details>
-
 
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
@@ -4580,13 +4459,11 @@ Este Śloka **declara** que solo Sāyujya en Paramapada es mokṣa.
 
 </details>
 
-
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
 सालोक्य, सारूप्य, सामीप्यगळिन्द व्यावृत्तवाद परम-पददल्लि प्राप्तवागुव सायुज्यवे मोक्षवॆम्ब भाववु; **"निरञ्जनः परमं साम्यम् उपैति,"** **"मम साधर्म्यम् आगताः"** इत्यादि-प्रमाणानुसार--परम-पद--प्राप्तियल्लि उण्टागुवदु सायुज्य-शब्द--बोधितवे विना, मिक्क मूरु शब्दगळू अदन्नु बोधिसलारवु. ई अभिप्रायवु, **परम-पदत्तिलॆ वरुम् सायुज्यमे** ऎम्ब प्रयोगदिन्द व्यक्तवु. इतर-लोकगळल्लि उण्टागुव सालोक्यादिगळु आ कारणदिन्द ऎन्दिगू मुक्ति-शब्ददिन्द हेळलु योग्यवल्लवु. ऒन्दु वेळॆ हागॆ प्रयोगविद्दुदादरॆ औपचारिकवॆन्दु भाविसतक्कद्दु. आदुदरिन्द परम-पददल्लि सायुज्यवे यावाग उण्टायितो, आग मिक्क मूरू अदरल्ले अन्तर्गतगळागि, सालोक्यवू, सारूप्यवू सामीप्यवू प्राप्तवागुत्तवॆम्ब भाववु. परम-पददल्ले सालोक्य-मात्रवे, सारूप्य-मात्रवे, सामीप्य-मात्रवे उण्टॆन्दू, आ कारणदिन्द आनन्द-तारतम्य उण्टॆन्दू, हेळुवभिप्रायवु सर्वात्मना श्रुति-स्मृत्य्--आदि--प्रमाण-वचन--विरुद्धवॆन्दु भाविसतक्कद्दु. अदुदरिन्द परम-पददल्लि उण्टागुव सायुज्यदल्ले सालोक्यादिगळॆल्ला अडगिवॆ ऎन्दू, आनन्द-तारतम्यदिन्दुण्टागुव वैषम्यक्कॆ कारणवे इल्लवॆन्दू मुन्दिन वाक्यगळिन्द सिद्धान्तिसि उपदेशिसुत्तारॆ :-
 
 </details>
-
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -4602,7 +4479,6 @@ Este Śloka **declara** que solo Sāyujya en Paramapada es mokṣa.
 सालोक्यादीनां तद्-अन्तर्-भूतत्वात्  
 तत्र नैकस्यापि वैषम्यं भवति । +++(5)+++
 </details>
-
 
 <details><summary>English</summary>
 
@@ -4633,13 +4509,11 @@ Sālokya y similares **se incluyen** dentro de Sāyujya.
 
 <details><summary>विजय-राघवः (क)</summary>
 
-
 **अदुक्कुळ्ळे** - आ परम-पददल्लि लभिसुव सायुज्यदल्ले, **सहस्रत्तिल् शतादिगळैप्पोलॆ** - साविर-सङ्ख्यॆयल्लि नूरु इन्नूरु मुन्नूरु मॊदलाद सङ्ख्यॆगळु हेगॆ अडगिवॆयो हागॆ, **सालोक्यादिगळॆल्लाम्** - सालोक्य, सारूप्य, सामीप्यगळॆल्लवू, **अन्तर्भूतङ्गळ्** - अडगिरुववु. यावाग सायुज्यवे प्राप्तवायितो आग परमात्मन लोकदल्ले इरुवदु, आतन हागॆ चतुर्-भुज, शङ्ख-चक्रादिगळुळ्ळ समानवाद दिव्य-मङ्गळ--विग्रह--प्राप्तियू, हागॆये आतन समासदल्लिरोणवू ऎल्लवू सिद्धिसुत्तवॆम्ब भाववु. **आगैयाल्** - आ कारणदिन्द, **अङ्ग्** - परम-पददल्लि, **ऒरुवरुक्कुम्** - यारॊब्बरिगू, **वैषम्यमिल्लै** - आनन्ददल्लि व्यत्यासविल्लवु, 
 
 [[P1878]]
 
 </details>
-
 
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
@@ -4660,7 +4534,6 @@ Sālokya y similares **se incluyen** dentro de Sāyujya.
 ऎऩ्गिऱव् इडत्तिलुम् इव्व्-अर्थङ् कण्डु कॊळ्वदु। 
 </details>
 
-
 <details><summary>नीलमेघः (सं)</summary>
 
 > ‘‘मोक्षं सालोक्य-सारूप्यं  
@@ -4671,7 +4544,6 @@ Sālokya y similares **se incluyen** dentro de Sāyujya.
 
 इत्य्-अत्राप्य् अयम् अर्थो द्रष्टव्यः ।
 </details>
-
 
 <details><summary>English</summary>
 
@@ -4695,7 +4567,6 @@ La verdad de esta declaración **se puede ver** en el siguiente Śloka:
 > **Anhelo**, oh tú con brazos largos,  
 > Para Sãyujya con ti ".
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -4725,7 +4596,6 @@ La verdad de esta declaración **se puede ver** en el siguiente Śloka:
 [[P1879]]
 
 </details>
-
 
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
@@ -4824,7 +4694,6 @@ Sayujya **significa** la relación entre dos que están unidos en Comunión (Say
 
 </details>
 
-
 <details><summary>English</summary>
 
 One might be sayuk with another,  
@@ -4837,7 +4706,6 @@ although only in the common enjoyment of a certain pleasure.
 Uno **podría ser** Sayuk con otro,  
 aunque solo en el **disfrute** común de un cierto placer.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -4870,7 +4738,6 @@ aunque solo en el **disfrute** común de un cierto placer.
 
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इङ्गु स-प्रकार-ब्रह्मम् आगिऱ भोग्यत्तिले  
@@ -4885,7 +4752,6 @@ aunque solo en el **disfrute** común de un cierto placer.
 सह-भोक्तृत्वेनान्वयात्  
 मुक्तः स-युग् इत्य् उच्यते । 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -4904,7 +4770,6 @@ Ya que Brahman y el Mukta se **comunican** entre sí
 En el **disfrute** de esa dicha,  
 El Mukta **se llama** Sayuk (con Brahman).
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -4942,7 +4807,6 @@ El Mukta **se llama** Sayuk (con Brahman).
 **इङ्गु** - ई सन्दर्भदल्लि ऎन्दरॆ मुक्तनु पर-ब्रह्मनन्नु सेरि सायुज्यवन्नु हॊन्दुवाग, **स-प्रकार-ब्रह्ममागिर** - समस्त-विशेषण--विशिष्टनागिरुव ऎन्दरॆ उभय-विभूति--नाथनागि अनन्त--कल्याण-गुणाकरनागिरुव पर-ब्रह्मनू, **मुक्तनुम् कूड** - मुक्कनू कूड, **भोक्ताक्कळाय्** - भोक्तृगळागि, **अन्वयिक्कैयालॆ** - सम्बन्धिसिकॊण्डिरुवदरिन्द मुक्तनन्नु, **सयुक्कॆन्गिरदु** - सयुक्कॆम्बदागि हेळोणवु. 
 
 </details>
-
 
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
@@ -5002,7 +4866,6 @@ A este respecto, se **puede preguntar**
 > a saber, **comunión** en el **disfrute**  
 > (**¿No sería redundante usar** dos palabras cuando una sería **suficiente**?).
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -5074,7 +4937,6 @@ A este respecto, se **puede preguntar**
 तार-तम्य-विहीनता ॥+++(4)+++  
 </details>
 
-
 <details><summary>English</summary>
 
 The answer is (that there is a difference in meaning between the two words ),  
@@ -5106,7 +4968,6 @@ en el grado o intensidad de su disfrute.
 (Dos hombres **pueden tener** ante ellos el mismo objeto de disfrute  
 Y, sin embargo, uno de ellos **puede disfrutarlo** más intensamente que el otro).
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -5184,7 +5045,6 @@ Y, sin embargo, uno de ellos **puede disfrutarlo** más intensamente que el otro
 
 </details>
 
-
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
 ऎन्दरॆ, साम्यविरोणवु सायुज्यदल्लि भोग्यवु इब्बरिगू समवु, सार्ष्टितॆयल्लि भोगवु समानवु. हेगॆन्दरॆ क्षीरवे मॊदलादवु इब्बरिगू भोग्यवागिरबहुदु. आदरॆ ऒब्बरिगॆ आनुकूल्यातिशयदिन्द अनुकूल-रूप--सुखवु हॆच्चागिरबहुदु. इन्नॊब्बरिगॆ मन्दानुकूल्यदिन्द अष्टु प्रीति-रूप--सुखविल्लदॆ होगि, हीगॆ भोगदल्लि वैषम्यविरबहुदु. परम-पददल्लि हागल्लवु. पर-ब्रह्मनिगू मुक्तनिगू भोग्यवु ऒन्देयागिद्दरू भोगदल्लि व्यत्यासविल्लवु. अदरल्लू समत्व उण्टॆम्ब भाववु. आदुदरिन्द सायुज्य-शब्दक्कॆ भोग्यवु इब्बरिगू समानवागिरोणवॆम्बर्थवु, सार्ष्टिता-शब्दक्कॆ भोग अथवा अनुभववु इब्बरिगू समानवॆम्बर्थवु इदरिन्द सायुज्य-शब्दक्कॆ स्व-रूपैक्य हेळबेकाद आवश्यकतॆयू इल्लवु, सायुज्य-सार्ष्टिता--शब्दगळु भिन्नार्थगळुळ्ळवादुदरिन्द पुनरुक्ति-दोषवू इल्लवॆम्ब भाववु. 
@@ -5203,7 +5063,6 @@ Y, sin embargo, uno de ellos **puede disfrutarlo** más intensamente que el otro
 
 मुक्तस्य जगद्-व्यापाराभावे ऽपि,  
 </details>
-
 
 <details><summary>English</summary>
 
@@ -5342,7 +5201,6 @@ y los hijos y otros que **no lo cultivan**
 Ambos **disfruten** de la fruta del campo cultivado,
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 कृषिपण्णिऩ पितावुम् निर्व्यापारराऩ पुत्रादिगळुम् कृषिफलत्तै भुजिक्कुमाप्पोले 
@@ -5368,7 +5226,6 @@ Ambos **disfruten** de la fruta del campo cultivado,
 व्याप्रियमाणस्येश्वरस्य द्रष्टुर् मुक्तस्य च तुल्यः ।  
 </details>
 
-
 <details><summary>English</summary>
 
 Iśvara who is engaged in the work of the world (Jagad Vyāpāra )  
@@ -5382,7 +5239,6 @@ Iśvara que **se dedica** al **trabajo** del mundo (Jagad Vyāpāra)
 y el mukta que solo lo **presencia**  
 **Tenga** el mismo grado de **disfrute** en la alegría derivada de ese **trabajo**.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -5401,7 +5257,6 @@ y el mukta que solo lo **presencia**
 **जगद्-व्यापारत्ताल् वरुम्** - जगत्तिन सृष्टि-स्थिति-लयादिगळिन्दुण्टागुव, **रसम्** - आनन्दवु, **व्यापरिक्किर** - अन्तर्बहिर् व्यापिसुव शक्तियुळ्ळ **ईश्वरऩुक्कुम्** - सर्वेश्वरनिगू, **पा‌र्त्तिरुक्किर** - नोडुत्तिरुव, **मुक्तऩुक्कुम्** - मुक्तनिगू सह, **तुल्यं** - समानवादुदु.
 
 </details>
-
 
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
@@ -5443,7 +5298,6 @@ y el mukta que solo lo **presencia**
 इत्य् अनुजमाह । 
 </details>
 
-
 <details><summary>English</summary>
 
 The author of the Brahma Sūtras has stated at the beginning of the section : 
@@ -5472,12 +5326,10 @@ y lo **concluye diciendo**:
 > y también por la Linga inferencia".
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 सूत्रकाररुम् ‘‘जगद्व्यापारवर्जं’’(ब्रह्मसूत्रम् ४-४-१७।) ऎऩ्ऱु तुडङ्गि ‘‘भोगमात्रसाम्यलिङ्गाच्च’’(ब्रह्मसूत्रम् ४-४-२१।) ऎऩ्ऱरुळिच्चॆय्दार्। 
 </details>
-
 
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
@@ -5506,7 +5358,6 @@ y lo **concluye diciendo**:
 **सूत्रकाररुम्** - शारीरक-मीमांसा--सूत्रगळन्नु रचिसिद श्री-व्यास-महर्षिगळु, ई अभिप्रायगळन्ने **"जगद्-व्यापार-वर्जं"** (४-४-१७) ऎन्दु **तुडङ्गि** - प्रारम्भिसि, **"भोग-मात्र-साम्य-लिङ्गाच् च"** (४-४-२१) **अरुळिच्चेय्दार्** - कृपया उपदेशिसिरुत्तारॆ. 
 
 </details>
-
 
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
@@ -5564,7 +5415,6 @@ Sakatayana también **ha declarado** lo siguiente:-
 > sāyujyam **consiste** en la igualdad o igualdad del disfrute.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 ‘‘सामरस्यं हि सायुज्यं वदन्ति ब्रह्मवादिनः’’(शाकटायनः)ऎऩ्ऱु शाकटायनऩुम् सॊऩ्ऩाऩ्। 
@@ -5607,7 +5457,6 @@ Sakatayana también **ha declarado** lo siguiente:-
 **सामरस्यं हि** - सम-रसवुळ्ळ भाववन्नल्लवे ऎन्दरॆ **"रसो वै सः, रसग्ं ह्य् एवायं लब्ध्वा ऽऽनन्दी भवति"** ऎन्दु श्रुतियल्लि हेळिरुव हागॆ रसवॆन्दरॆ आनन्दमयनाद पर-ब्रह्मनु, अवनॊन्दिगॆ समानवाद आनन्दवन्नुळ्ळ भाववन्ने ऎम्बर्थवु, **ब्रह्मवादिनः** - ब्रह्म-वित्तुगळु, सायुज्यवॆम्बदागि, **वदन्ति** - हेळुत्तारॆ, **ऎन्रु** - ऎम्बदागि शाकटायनरू, **शॊन्नान्** - हेळिरुत्तारॆ. 
 
 </details>
-
 
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
@@ -5656,7 +5505,6 @@ Refutación de la doctrina de la identidad advaitic:
 "तादृक्" इति च प्रतिपादयन्त्यः श्रुतयोऽपि विरुन्धीरन् । 
 </details>
 
-
 <details><summary>English</summary>
 
 To those (viz. Advaitins) who maintain that the word Sayujyam means oneness or identity with Brahman (aikyam),  
@@ -5696,7 +5544,6 @@ Además, su punto de vista **se opone** también al Śrutis
 que **declara** que el Mukta **obtendrá** un parecido perfecto (Sāmyam) con Brahman  
 y que el Mukta **será** como Brahman.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -5761,7 +5608,6 @@ y que el Mukta **será** como Brahman.
 **शब्द-शक्तियन्रिक्के इरुक्क** - सायुज्य-शब्द--सामर्थ्यवु ऐक्यवॆम्बर्थवल्लदे इरुवाग, **भेद-श्रुतिगळुम्** - परमात्म-जीवात्मरिगॆ भेदवन्नु हेळुव श्रुतिगळू, **विरोधिक्क** - विरोधवादवुगळागिरुवाग, **सायुज्य-शब्दक्कॆ, ऐक्यं पॊरुळाग** - परमात्म-जीवात्मर ऐक्यवे तात्पर्यवागि, **निनैत्तिरुप्पार्क्कु** - ऎणिसिरुववरिगॆ, **मुक्तन्** - मुक्तनु, **परम-साम्यत्तै यडैयुमॆन्रुम्** - परम-साम्यवन्नु हॊन्दुवनॆन्दू, **तादृक्काम् ऎन्रुम्** - परमात्मनिगॆ सदृशनागुवनॆन्दू, **शॊल्लुगिर** हेळुव, श्रुतिगळू सह, **विरोधिक्कुम्** - विरोधवादवुगळागुववु. 
 
 </details>
-
 
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
@@ -5859,7 +5705,6 @@ y que el Mukta **será** como Brahman.
 इति गीताचार्यो ऽप्य् अनुजग्राह । 
 </details>
 
-
 <details><summary>English</summary>
 
 The author of the Gita has conveyed the same idea in :-  
@@ -5871,7 +5716,6 @@ The author of the Gita has conveyed the same idea in :-
 El autor de la Gita **ha transmitido** la misma idea en:-  
 "Ellos **alcanzarán** mi semejanza (Sādharmyam)".
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -5980,7 +5824,6 @@ El autor de la Gita **ha transmitido** la misma idea en:-
 > **Habiendo alcanzado** el omnisciente Brahman, él también **se vuelve** omnisciente.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 इव्वर्थत्तै ‘‘परेण परधर्मी च भवत्येष समेत्यवै । विशुद्धधर्मा शुद्धेन बुद्धेन च स बुद्धिमान् ॥
@@ -6049,7 +5892,6 @@ El autor de la Gita **ha transmitido** la misma idea en:-
 व्य्-उपसर्ग उभयत्र समान इत्य् अप्य् आनन्द-तारतम्याभाव उक्तः। 
 </details>
 
-
 <details><summary>English</summary>
 
 > Having reached Him who is free from the bondage of karma,  
@@ -6065,7 +5907,6 @@ El autor de la Gita **ha transmitido** la misma idea en:-
 > **Habiendo alcanzado** Bhagavān que **está libre** de sufrimiento y tristeza,  
 > Él también se **libera** de ellos.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -6233,7 +6074,6 @@ El autor de la Gita **ha transmitido** la misma idea en:-
 > Él también **se libera** de ellos.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 विमलात्मा च भवति समेत्य विमलात्मना ।  
@@ -6316,7 +6156,6 @@ El autor de la Gita **ha transmitido** la misma idea en:-
 > Habiendo **alcanzado** el ser supremo que es independiente del karma, él también **se vuelve** independiente.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 स्वतन्त्रश्च स्वतन्त्रेणस्वतन्त्रत्वमुपाश्नुते ।  
@@ -6390,7 +6229,6 @@ El autor de la Gita **ha transmitido** la misma idea en:-
 **स्व-तन्त्रेण समेत्य** - अ-कर्म--वश्यनॊन्दिगॆ सेरिदवनागि तानू **स्व-तन्त्रश् च** - अ-कर्म--वश्यनागि, **स्व-तन्त्रत्वम् उपाश्नुते** - भगवन्तन स्वातन्त्र्यवन्ननुभविसुवनु. सदा परमात्मनिगधीननादवनागुवनु ऎम्बर्थवु. 
 
 </details>
-
 
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
@@ -6476,7 +6314,6 @@ El autor de la Gita **ha transmitido** la misma idea en:-
 अयमेव परमार्थ इति महर्षिर् निगमयाम् आस ।  
 </details>
 
-
 <details><summary>English</summary>
 
 The Maharshi (Vyāsa) has also (thus) expressed this idea at great 
@@ -6489,7 +6326,6 @@ El Maharshi (Vyāsa) también (por lo tanto) **ha expresado** esta idea en gran
 Longitud en el discurso entre Vasiṣṭa y Karala  
 y **concluye diciendo** que esta **es** la verdad suprema.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -6513,7 +6349,6 @@ y **concluye diciendo** que esta **es** la verdad suprema.
 
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इङ्गु मुक्तऩै स्वतन्त्रऩ् ऎऩ्गिऱदु कर्मवश्यऩ् अऩ्ऱ् ऎऩ्ऱ बडि। 
@@ -6523,7 +6358,6 @@ y **concluye diciendo** que esta **es** la verdad suprema.
 
 अत्र मुक्त-विषये स्वतन्त्र इत्य्-उक्तिः अकर्मवश्यत्वपरा।| 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -6559,7 +6393,6 @@ Porque **está** libre de la influencia del karma pasado.
 **इङ्गु** - ई मेलिन वसिष्ठ-कराळ--संवाददल्लि, **मुक्तनै स्वतन्त्रनॆङ्गिरदु** - मुक्तनन्नु स्व-तन्त्रनॆन्दु हेळिरुवदु, **कर्म--वश्यनॆन्रपडि** - आग कर्म-वश्यतॆ इल्लदवनॆन्दु हेळिद हागॆम्ब भाववु. 
 
 </details>
-
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -6621,7 +6454,6 @@ como **no estar sujeto** al karma.
 
 </details>
 
-
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
 > दास-भूतास् स्वतस् सर्वे ह्य् आत्मनः परमात्मनः ।  
@@ -6644,7 +6476,6 @@ como **no estar sujeto** al karma.
 [[P1898]]
 
 </details>
-
 
 #### ऐक्य-वाक्य-निर्वाहः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -6682,8 +6513,6 @@ como **no estar sujeto** al karma.
 - लक्ष्मण-सद्-भावे मत्-प्रेषणम् यथा
 </details>
 
-
-
 <details><summary>English</summary>
 
 Thus since in the śrutis, the smṛtis and the sūtras,  
@@ -6713,7 +6542,6 @@ La palabra aikyam o (identidad) en tales pasajes
 > (Aquí Aikyam **significa** amistad,  
 > **identidad** no de sí mismo, sino de intereses).
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -6793,7 +6621,6 @@ La palabra aikyam o (identidad) en tales pasajes
 [[P1899]]
 
 </details>
-
 
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
@@ -7023,13 +6850,11 @@ Si **no se interpretó** de esta manera,
 
 </details>
 
-
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
 इदरिन्द स्व-रूपैक्यदिन्द ऒन्दागि ऎणिसुवदिल्लवॆन्दू, परमात्मनिगॆ जीवात्मनु शरीरवागियू जीवात्मनु परमात्मनिगॆ अन्तरात्मावागियू इरुवदरिन्द देहात्मगळिगॆ हेगॆ एकीभाववो हागॆ एकीभाववॆम्बभिप्रायवु, 
 
 </details>
-
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -7046,7 +6871,6 @@ Si **no se interpretó** de esta manera,
 तेनैतन् **नाभिजानन्ति**  
 पञ्च-विंशकम् अच्युतम् ॥ 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -7065,7 +6889,6 @@ Si **no se interpretó** de esta manera,
 > Quien **es** el 25 en realidad  
 > como **es** idéntico al ser supremo.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -7122,7 +6945,6 @@ Si **no se interpretó** de esta manera,
 
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > जन्म-मृत्यु-भयाद् **भीतास्**  
@@ -7140,7 +6962,6 @@ Si **no se interpretó** de esta manera,
 शुचयस् तत्-परायणाः॥  
 (भारतम् शान्ति-पर्व ३२३-७७-८०)
 </details>
-
 
 <details><summary>English</summary>
 
@@ -7160,7 +6981,6 @@ Si **no se interpretó** de esta manera,
 > y luego **medita** en el ser supremo  
 > como el objeto supremo de logro.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -7207,7 +7027,6 @@ Si **no se interpretó** de esta manera,
 
 </details>
 
-
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
 सर्व-शास्त्रगळ विमर्शनॆयन्नु माडि, अवुगळन्नु पुनः पुनः विचार माडिदवरुगळल्लि अग्रेसररु श्री-व्यास-महर्षियु, अवर दिव्य-सूक्तिगिन्त परमाप्त-वाक्यवु बेरॆ इरलारदु. इल्लि कण्ठोक्तवागि जीवने बेरॆ परमात्मनॆ बेरॆ ऎन्दु पुनः पुनः हेळि स्व-रूपैक्यवु कूडुवदिल्लवॆन्दु बहु स्पुटवागि उपपादिसिरुत्तारॆ. आदरॆ उपनिषत्तुगळल्लि अवुगळ उपब्रह्मणगळल्लू ऐक्यवु हेळिदॆयल्ला, इदन्ननुसरिसि अनेक-ज्ञान--वृद्धरु ऐक्यवन्नु हेळुत्तारल्ला ऎन्दरॆ ऎल्लू स्व-रूपैक्यवु हेळल्पडलिल्लवॆन्दू, जीवात्मनिगॆ परमात्मनु अन्तरात्मावादुदरिन्द ऐक्यवॆन्दु उपदेशिसिरुत्तारॆ. ऎरडू ऒन्दे अल्लवॆन्दु दृढीकरिसि हेळुवदक्कागि जीवात्मनन्नु पञ्चविंशकनॆन्दू, परमात्मनन्नु षड्विंशकनॆन्दू हेळिरुत्तारॆ. इब्बरू स्व-रूपतः ऒब्बरे आगिद्द पक्षदल्लि पञ्चविंशक, षड्विंशकवॆन्दु विवेचनॆ माडि हेळलु साध्यविल्लवष्टे. बाकि २४ तत्त्वगळु यावुवु ऎम्बुवदक्कॆ तत्त्व-त्रयाधिकारद ५१३ नॆय पुटवन्नु पराम्बरिसबहुदु. हीगॆ २४ तत्त्वगळु साङ्ख्यरु विभागिसि हेळिदुदु अचित्-तत्त्वगळु; २५, २६ ऎरडू चित्-तत्त्वगळु, अदरल्लि २५ नॆयदु जीवात्म-तत्त्ववु २६ नॆयदु पर-तत्त्ववु.
@@ -7245,7 +7064,6 @@ He is called the Supreme Being.
 (2) Puruṣottama **es diferente** de Baddha y Mukta.  
 Se le **llama** el ser supremo.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -7393,7 +7211,6 @@ y **se llama** Puruṣa por los Vedas.
 
 <details><summary>विजय-राघवः (क)</summary>
 
-
 (३) इदु 
 
 > नित्यो ऽनित्यानां चेतनश् चेतनानाम् एको बहूनां यो विदधाति कामान् 
@@ -7403,7 +7220,6 @@ y **se llama** Puruṣa por los Vedas.
 [[P1908]]
 
 </details>
-
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -7431,7 +7247,6 @@ El Jīva que **es** inferior al ser supremo
 **se vuelve** sujeto a la esclavitud debido al karma pasado  
 y **alcanza** Mokṣa **meditando** en Brahman.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -7518,7 +7333,6 @@ y **es inseparable** de eso ".
 
 </details>
 
-
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
 > यच् च किञ्चित् जगत्य् अस्मिन् दृश्यते शूयते ऽपि वा ।  
@@ -7548,7 +7362,6 @@ it would be in conflict with thousands of authoritative passages like the above 
 **Estaría en conflicto** con miles de pasajes autorizados como los anteriores ~~ siguientes ~~.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 इत्यादि प्रमाणसहस्रम् विरोधिक्कुम्।  
@@ -7572,7 +7385,6 @@ it would be in conflict with thousands of authoritative passages like the above 
 **इत्यादि** - इवे मॊदलाद, **प्रमाण-सहस्रं** - साविरारु प्रमाणगळु, **विरोधिक्कुम्** - विरोधवादवुगळागुत्तवॆ.
 
 </details>
-
 
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
@@ -7746,7 +7558,6 @@ Iśvara **tiene**, para su definición, los siguientes atributos que son como el
 Estos **son** peculiares para él y son sus características distintivas.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 ईश्वरऩुक्कु छत्रचामरादिगळैप्पोले लक्षणमागच् चॊऩ्ऩजगत्कारणत्व मोक्षप्रदत्व सर्वाधारत्व सर्वनियन्तृत्व सर्वशेषित्व सर्वशरीरत्व सर्वशब्दवाच्यत्व सर्ववेदवेद्यत्व सर्वलोकशरण्यत्व सर्वमुमुक्षूपास्यत्व सर्वफलप्रदत्व सर्वव्याप्तज्ञानानन्दस्वरूपत्व लक्ष्मीसहायत्वादिगळ् प्रतिनियतङ्गळ्। 
@@ -7848,7 +7659,6 @@ Estos **son** peculiares para él y son sus características distintivas.
 
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 मुक्तऩुक्कु आधेयत्व-विधेयत्व-शेषत्वाणुत्वादिगळ् व्यवस्थितङ्गळ्। 
@@ -7858,7 +7668,6 @@ Estos **son** peculiares para él y son sus características distintivas.
 
 मुक्तस्याधेयत्व-विधेयत्व-शेषत्वाणुत्वादीनि व्यवस्थितानि ॥  
 </details>
-
 
 <details><summary>English</summary>
 
@@ -7916,7 +7725,6 @@ Ser atómico (aṇu) y tales otros.
 **मुक्तऩुक्कु** - मुक्तनिगॆ (जात्य्-एक-वचनवु.) अधेयत्व, विधेयत्व, शेषत्व, अणुत्व मॊदलादवुगळु, **व्यवस्थितङ्गळ्** - ऎन्दरॆ सर्वेश्वरनिगॆ अन्वयिसदॆ मुक्तनिगॆ मात्र एर्पट्ट धर्मगळु. 
 
 </details>
-
 
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
@@ -8052,6 +7860,11 @@ y por **quitarle** los males de la vida,
 ऎऩ्ऩिल्; 
 </details>
 
+<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+
+अस्वतन्त्राणां मुक्तानां केनचिद् हेतुना आवृत्तिशङ्का किं न स्यादिति चेत् ।
+</details>
+
 <details><summary>English</summary>
 
 It may be asked whether the mukta  
@@ -8068,7 +7881,6 @@ quien **no es** independiente (de Dios) **puede no**,
 Por alguna razón u otra,  
 **incurrir** en la posibilidad de un **regreso** a Saṁsāra.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -8104,7 +7916,6 @@ Por alguna razón u otra,
 
 सा न स्यात् । 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -8154,7 +7965,6 @@ La **respuesta** a esa pregunta **es**,
 
 </details>
 
-
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
 ई चेतननु मुक्तनाद नन्तर यावुदादरू ऒन्दु कारणदिन्द पुनः ई लीला-विभूतिगेनॆ बरुव सन्दर्भद शङ्का उण्टॆ ऎन्दरॆ अन्तह शङ्कॆगॆ हेगॆ योचिसिदरू कारणवे इल्लवॆन्दुपदेशिसुत्तारॆ. ई शङ्का नाल्कु विधवागिरबहुदॆन्दु ई वाक्यद अवतारिकॆयल्लि तोरिसिरुत्तदॆ. श्रियः-पतियु **"मोक्षयिष्यामि मा शुचः"** ऎन्दु लीला-सारथियागि हेळिद अमोघवाद अमृत-रस--प्रायवाद वाक्किगॆ विरोधवागि ताने ईग **"निवर्तयिष्यामि"** ऎन्दु हेळि आवर्तिसि तन्न सत्य-सङ्कल्पतॆयन्नु हाळुमाडिकॊळ्ळुवने ? हागॆ ऎन्दिगू इल्लवॆम्बुदक्कॆ प्रमाणवन्नु तोरिसुत्तारॆ :- 
@@ -8162,7 +7972,6 @@ La **respuesta** a esa pregunta **es**,
 [[P1919]]
 
 </details>
-
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -8186,7 +7995,6 @@ La **respuesta** a esa pregunta **es**,
 इति स्वयम् एवानुजग्राह किल । 
 </details>
 
-
 <details><summary>English</summary>
 
 for has He not Himself declared :-  
@@ -8208,7 +8016,6 @@ Porque **no** él mismo **ha declarado**?:-
 > Y para siempre **me prestará servicio**.  
 > Siempre **estarán libres** de los males de Saṁsāra ".
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -8247,7 +8054,6 @@ Porque **no** él mismo **ha declarado**?:-
 **"सयुज्यं प्रतिपन्नाः** - परम-पददल्लि परमात्म-सायुज्यवन्नु हॊन्दुववरु, **तीव्र-भक्ताः** - परम-भक्तियुळ्ळवरागि, भक्ति-योग--निष्ठरागि, **तपस्विनः** - **"तस्मान् न्यासम् एषां तपसाम् अतिरिक्तम् आहुः"** ऎन्दरॆ "ई भर-न्यासवु इतर तपस्सुगळिगिन्तलू मेलादुदु ऎन्दु हेळुवरु" ऎन्दु श्रुतियु हेळिरुव हागॆ न्यास-रूप--तपो-निष्ठरु, **ये** - यारो, **ते** - अवरू, **नित्यं** - यावागलू, **मम किङ्कराः** - नन्न दास-भूतरागि, **निरुपद्रवाः** - एनॊन्दू क्लेश-तापगळिल्लदवरागि, **भवन्ति** - आगुवरु" - (परम-संहितॆ) **ऎन्रुताने** - ऎन्दु ताने, **अरुळिच्चॆय्दानिरे** - हेळिरुवष्टे. 
 
 </details>
-
 
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
@@ -8301,7 +8107,6 @@ porque como **ve** todas las cosas **teniendo** a Brahman como su ser interno,
 **No hay posibilidad** de que disfrute de sí mismo como separado (de todo lo demás),  
 y como **ve** por percepción constante (pratyakṣa) las imperfecciones de todos los demás objetos (que Dios).
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -8456,7 +8261,6 @@ y como **ve** por percepción constante (pratyakṣa) las imperfecciones de todo
 
 <details><summary>विजय-राघवः (क)</summary>
 
-
 इदरन्तॆये श्री-देशिकरवरू ई विध शङ्कागळिगॆ कारणविल्लवॆन्दुपदेशिसुवरागि मुक्तन स्वेच्छा-मूलकवागि शङ्का असम्भववॆन्दु हेळिदरु. आदरॆ ताने अपेक्षिसि आवर्तियन्नुण्टुमाडिकॊळ्ळदिद्दरू अ-ज्ञान--मूलकवागलि आवर्तियन्नु हॊन्दुवनो ऎन्दरॆ अन्तह अ-ज्ञानद शङ्कॆगू अवकाशविल्लवॆन्दु तिळिसुत्तारॆ. 
 
 </details>
@@ -8494,7 +8298,6 @@ que él adquirió antes
 ahora **ha alcanzado** la **expansión** sin **ningún descanso** ni **contracción**,
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 चिदचिदीश्वरतत्वत्रय विषयमागवुम् हेयोपादेयविषयमागवुम् मुऩ्बु पिऱन्द ज्ञानमिप्पोदु विच्छेदसङ्कोचङ्गळिल्लादबडि विकसितमायिऱ्ऱु। 
@@ -8527,13 +8330,11 @@ ahora **ha alcanzado** la **expansión** sin **ningún descanso** ni **contracci
 
 </details>
 
-
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
 स्व-स्व-रूपाविर्भाव उण्टागुवदरिन्द शास्त्रादिगळ मूलक उण्टाद ज्ञानक्कॆ नाशवागलि, न्यूनतॆयागलि, इल्लदॆ सदा प्रकाशिसुवन्थाद्दागिरुत्तदॆ. मुमुक्षु-दॆशॆयल्लि ई लोकदल्लिरुवाग ज्ञानक्कॆ विच्छेद-ह्रास-वृद्धिगळुण्टु. मुक्त-दॆशॆयल्लि ज्ञान-तिरोधानविल्लदुदरिन्द सदा सर्वज्ञनागिरुवनु, 
 
 </details>
-
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -8545,7 +8346,6 @@ ahora **ha alcanzado** la **expansión** sin **ningún descanso** ni **contracci
 
 अतः स्वाज्ञान-निबन्धनाऽऽवृत्ति-शङ्का न युज्यते । 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -8591,14 +8391,12 @@ there is no possibility of his ever going back to saṁsāra owing to ajñāna o
 
 </details>
 
-
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
 मुक्तनिगॆ अ-ज्ञानविद्दरल्लवे आवृत्तिय शङ्कावन्नु आरोपिसबहुदु. अ-ज्ञानक्कॆ कारणवे इल्लदिद्दरॆ, **कारणाभावे कार्याभावः** ऎम्बुव हागॆ, आवृत्ति-शङ्कावे उण्टागुवदिल्लवॆम्ब
 भाववु.
 
 </details>
-
 
 ### नेश्वरेच्छया
 
@@ -8642,7 +8440,6 @@ y que **adquirió** por su **conocimiento** distintivo de la naturaleza específ
 Se **ha madurado**, ahora, en el estado de Mukti, en forma de amor supremo,  
 Porque ahora **tiene** una visión de todos los aspectos de la naturaleza distintiva de Bhagavān de la cual incluso los Śāstra-s **son incapaces**.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -8698,7 +8495,6 @@ Porque ahora **tiene** una visión de todos los aspectos de la naturaleza distin
 वा?
 </details>
 
-
 <details><summary>विजय-राघवः (क)</summary>
 
 **भगवद्-विषय-वैलक्षण्य-ज्ञानत्तालॆ** - भगवन्तन विषयवादुदु, प्राकृत-विषयगळिन्द विलक्षणवागि निरतिशय-महिमॆयुळ्ळदु ऎम्ब ज्ञानदिन्द, **मुन्बु पिरन्द** - मुक्त-दॆशॆगॆ मुन्दॆ मुमुक्षावस्थॆयल्लुण्टाद, **भक्ति-शब्द-वाच्यमान** - भक्ति-शब्ददिन्द हेळिसिकॊळ्ळुव, **प्रीति-रूपापन्न-ज्ञानम्** - प्रीति-रूपवागि परिणमिसिद ज्ञानवु, **इप्पोदु** - ई मुक्तावस्थॆयल्लि, **शास्त्रङ्कळुक्कु निलमिल्लाद** - शास्त्रगळिगू कूड हेळुवदक्कागलि अथवा तिळिसुवदक्कागलि साध्यवल्लद, **भगवद्-वैलक्षण्यमॆल्लाम्** - भगवन्तन अ-प्राकृत--विषयवॆल्लवू, **प्रत्यक्षमानपडियाले** - प्रत्यक्षवागुवदरिन्द, **निरतिशय-प्रीति-रूपापन्न-ज्ञानमाय्** - अत्यन्तातिशयवाद प्रीतियागि परिणमिसिद ज्ञानवादुदागि ऎन्दरॆ परमा-भक्ति ऎन्दु हेळिसिकॊळ्ळुव ज्ञान-रूपवागि, **तलैकट्टित्तु** - सम्पूर्णतॆयन्नु हॊन्दितु. 
@@ -8706,7 +8502,6 @@ Porque ahora **tiene** una visión de todos los aspectos de la naturaleza distin
 [[P1924]]
 
 </details>
-
 
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
@@ -8730,7 +8525,6 @@ Porque ahora **tiene** una visión de todos los aspectos de la naturaleza distin
  इवऩोडु परं-परया सम्बन्धम् उडैय तिडर्+++(=उन्नत)+++ निलङ्गळिलुम् **एऱिप्**  
 पायुम्+++(=उत्प्लवं)+++ बडिय् आयिऱ्ऱु। 
 </details>
-
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -8777,7 +8571,6 @@ que su **flujo es** irresistible
 y que su corriente **llega** incluso a esas tierras altas  
 que **están conectados** con él solo en una relación lejana.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -8855,7 +8648,6 @@ que **están conectados** con él solo en una relación lejana.
 
 </details>
 
-
 <details><summary>English</summary>
 
 Therefore it cannot be stated that,  
@@ -8872,7 +8664,6 @@ Aunque **está libre** de karma,
 quien **es** independiente (y todo-poderoso).
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 आगैयाल् कर्ममिल्लैयेयागिलुम् स्वतन्त्रऩाऩ ईश्वरऩुडैय विच्छैयाले पुनरावृत्ति युण्डागिऱ तोवॆऩ्ऱु शङ्गिक्कवॊण्णादु। 
@@ -8885,11 +8676,9 @@ quien **es** independiente (y todo-poderoso).
 
 <details><summary>विजय-राघवः (क)</summary>
 
-
 **आगैयाल्** - आदुदरिन्द ऎन्दरॆ अन्तह मुक्तनल्लि सर्वेश्वरनिगॆ निरवधिकवाद प्रीत्य्-अतिशयवु सर्वदा नित्यवागिरुवदरिन्द, **कर्ममिल्लैये यागिलुम्** - मुक्तनल्लि कर्म-शेषवेनू इल्लदिद्दरू, **स्व-तन्त्रनान ईश्वरनुडैय** - स्व-तन्त्रनाद सर्वेश्वरन, **इच्छॆयालॆ** - इष्ट-प्रकार, **पुनरावृत्तियुण्डागिरदोवॆन्रु** - पुनरावृत्ति एनादरू सम्भविसितो ऎन्दु, **शङ्किक्कवॊण्णादु** - शङ्किसलु साध्यविल्लवु. एकॆन्दरॆ मुन्दिन वाक्यदिन्द कारणवन्नु हेळुत्तारॆ. 
 
 </details>
-
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -8914,7 +8703,6 @@ there is no possibility of his violating the Lord's command in the state of mukt
 Dado que el mukta ya **no está sujeto** a las medidas judiciales de Śāstra,  
 **No hay posibilidad** de que **viole** el mandato del Señor en el estado de Mukti.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -8969,7 +8757,6 @@ Dado que el mukta ya **no está sujeto** a las medidas judiciales de Śāstra,
 
 </details>
 
-
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
 भगवन्तनु एनॊन्दू कारणविल्लदॆ, तन्नन्नु परम-भक्तियिन्द बन्दु सेरिदवनन्नु कै बिट्टु, तन्न परम-पददिन्द तळ्ळिसि बिडुवदिल्लवु. ईगिन मदान्धराद अधिकारिगळ हागॆ भगवन्तनल्लवु, तानु स्व-तन्त्रनादरू मार्गतप्पि ऎन्दिगू नडॆयुवनल्लवु. तानु माडिद विधि-निषेध--वाक्यगळिगॆ कट्टु बिद्दे ऎल्लवन्नू नडॆसुवनु. भगवन्तनु लोकापवादक्कॆ ऎन्दिगू सिक्कुवनल्लवु. श्री-रामने इदक्कॆ निद‌र्शनवु. स्यमन्तकोपाख्यानवु इदन्ने समर्थिसुत्तदॆ. तन्न मनबन्दन्तॆ नडॆसिदुदादरॆ आतनिगॆ वैषम्य-नैर्घृण्यादिगळु सम्भविसुत्तवॆ. आवर्तियुण्टागुवदक्कॆ भगवद्-अप्रीतियुण्टागबेकु. भगवद्-अप्रीतियुण्टागलु मुक्तनु आज्ञातिलङ्घनवन्नु माडबेकु. हिन्दिन पाप-शेषदिन्दलेनादरू भगवन्तनिगॆ अप्रीतियो ऎन्दरॆ पापवॆल्ला कळॆदुहोगिरुत्तदॆ. आगलि, परम-पददल्ले ई मुक्तनु एकॆ आज्ञातिलङ्घनवन्नु माडकूडदु ? 
@@ -8994,7 +8781,6 @@ Dado que el mukta ya **no está sujeto** a las medidas judiciales de Śāstra,
 तत्-प्रीतेर् एव स्व-प्रीति-[हेतु]त्वात्  
 ईश्वराभिमत-विपरीतानुष्ठानं न भवति । 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -9049,7 +8835,6 @@ Como el placer del Señor **es** ahora su placer.
 
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 आगैयाल् कैङ्कर्य-पर्यन्त--परिपूर्ण-ब्रह्मानुभव-रूपम् आऩ मोक्षाख्य-पुरुषार्थम्  
@@ -9061,7 +8846,6 @@ Como el placer del Señor **es** ahora su placer.
 अतः कैङ्कर्य-पर्यन्त--परिपूर्ण-ब्रह्मानुभव-रूपो मोक्षाख्य-पुरुषार्थः  
 पश्चाद् यावद्-आत्म-भावीति सिद्धम् । 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -9080,7 +8864,6 @@ y que **se extiende** al servicio,
 ahora **se ha vuelto** eterno para él  
 (es decir) **Durará** mientras su alma dure.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -9197,11 +8980,9 @@ ahora **se ha vuelto** eterno para él
  
 <details><summary>विजय-राघवः (क)</summary>
 
-
 **आगैयाल्** - हीगॆ मेलॆ उपपादिसिद रीतियल्लि याव विध पुनरावृत्ति-शङ्काविगू कारणवे इल्लदुदरिन्द, कैङ्कर्य-पर्यन्त श्रियः-पतिय अभिमतानुसार ऎल्ला कैङ्कर्यवन्नु माडुव पर्यन्तवाद, परिपूर्ण-ब्रह्मानुभव--रूपवाद, **मोक्षाख्य-पुरुषार्थं** - मोक्षवॆन्दु हेळिसिकॊळ्ळुव पुरुषर्थवु, **मेल्** - अर्चिरादि-मार्ग--मूलक--प्राप्यवन्नु परम-पददल्लि हॊन्दिद नन्तर, **यावद् आत्मभावियायित्तु** - आत्मा हेगॆ नित्यवो शाश्वतवो हागॆये शाश्वतवादुदु ऎम्ब भाववु. 
 
 </details>
-
 
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
@@ -9253,7 +9034,6 @@ El Sutra-Kāra **dijo**:
 > Porque la Escritura lo **dice**".
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 इवैयॆल्लात्तैयुम् निऩैत्तु ‘‘अनावृत्तिश्शब्दादनावृत्तिश्शब्दात्’’(ब्रह्मसूत्रम् ४-४-२२।) ऎऩ्ऱु सूत्रकाररु मरुळिच्चॆय्दार्। 
@@ -9288,7 +9068,6 @@ El Sutra-Kāra **dijo**:
 **इवै यॆल्लात्तैयुम्** - ई शङ्कागळन्नू, अवुगळ निरसनगळन्नू, **निनैत्तु** - मनस्सिनल्लिट्टु **"अनावृत्तिश् शब्दात्, अनावृत्तिश् शब्दात्"** - (शा. सू. ४-४-२२) ऎम्ब कॊनॆय सूत्रदल्लि, **सूत्रकाररुम्** - बादरायणरू व्यास-महर्षियू, **अरुळिच्चॆय्दार्** - कृपया उपदेशिसिरुत्तारॆ. 
 
 </details>
-
 
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
@@ -9345,7 +9124,6 @@ alguna vez **viviremos** debajo de las tobilleras de la asamblea de nuestros āc
 y **disfrutamos** de las delicias que **nunca cambiarán**  
 y que **surgirá** (desde dentro de nosotros) hasta nuestra gran alegría.
 </details>
-
 
 <details><summary>मूलम् (त॰प॰)</summary>
 
@@ -9443,7 +9221,6 @@ y que **surgirá** (desde dentro de nosotros) hasta nuestra gran alegría.
 
 </details>
 
-
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
 **तात्पर्य** - प्राप्यनिगेने प्रापक-भाववु सल्लतक्कद्दॆम्बभिप्रायवन्नु प्रदर्शिसुवरागि, प्राप्ति-फलदल्लि निरतिशय-प्रिय--रूपवाद परिपूर्ण-ब्रह्मानुभवद परीवाह-रूपवाद कैङ्कर्यवु, स्वाचार्य-पर्यन्तवादुदु ऎन्दु तिळिसुत्तारॆ. इदु शबरी-वृत्तान्तदिन्द सुव्यक्तवु. परम-भागवतळाद **"संशित-व्रत"**ळाद तापसियाद शबरियु श्री-रामनन्नु कण्डु धन्यळागि 
@@ -9508,7 +9285,6 @@ y que **surgirá** (desde dentro de nosotros) hasta nuestra gran alegría.
 
 [[P1936]]
 
-
 इदन्नॆल्ला मनस्सिनल्लिट्टे **कुरैकळ्ल् कीळॆ** ऎम्बुदरिन्द परम-पददल्लि भागवत-कैङ्कर्य--पर्यन्तवाद भगवत्-कैङ्कर्यक्कॆ विच्छेदवॆन्दिगू इल्लवॆन्दु, **मारुदलिन्रि** ऎम्बुदरिन्द उपदेशिसिरुत्तारॆ. आदुदरिन्द मुक्तनिगॆ परिपूर्ण-ब्रह्मानुभववू उण्टु, कैङ्कर्यवू उण्टु. आ कैङ्कर्यवु तन्न आचार्य-पर्यन्तवू तन्-मूलक--सर्व--भागवत--पर्यन्तवादुदॆन्दु तिळियतक्कद्दु.
 
 </details>
@@ -9557,7 +9333,6 @@ en el que **hay** un conflicto de cientos de deseos inseguros (para **prestar** 
 y que **son fáciles** de **lograr** para los videntes y Sūris,  
 ¡que **se manifiesten** en mi mente!
 </details>
-
 
 <details><summary>मूलम् (सं॰प॰)</summary>
 
@@ -9685,7 +9460,6 @@ y que **son fáciles** de **lograr** para los videntes y Sūris,
 
 </details>
 
-
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
 **तात्पर्य** - ई अधिकारदल्लि परिपूर्ण-ब्रह्मानुभव--रूप--प्राप्तिय स्व-रूपवॆन्थाद्दॆन्दु उपपादिसल्पट्टितु, ई पर-ब्रह्मानुभववु गुण-विभवैश्वर्यादिगळिन्द युक्तवादुदागि परिपूर्णनाद पर-ब्रह्मन अनुभववॆन्दू हेळल्पट्टितु. अदु ऎल्लरिगू समनॆन्दू समर्थिसल्पट्टितु. अनन्तर ई परिपूर्ण-ब्रह्मानुभवद परीवाहवागि सर्व-विध--कैङ्कर्यगळ प्राप्तियू सह उण्टागुत्तदॆन्दु हेळल्पट्टितु. ई अभिप्रायगळन्नॆल्ला ई श्लोकदिन्द सङ्ग्रहिसुवरागि इन्तह अमोघ-रूप--प्राप्तियु मुन्दॆ लभिसतक्कदादुदरिन्द तत्-प्राप्तियल्लि त्वरातिशयवु तम्म मनस्सिनल्लि जनिसबेकागि प्रार्थिसुत्तारॆ.
@@ -9717,7 +9491,6 @@ y que **son fáciles** de **lograr** para los videntes y Sūris,
 
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इति श्रीकवितार्किकसिंहस्य सर्वतन्त्रस्वतन्त्रस्य  
@@ -9736,7 +9509,6 @@ y que **son fáciles** de **lograr** para los videntes y Sūris,
 श्रीमते गिमान्तमहादेशिकाय नमः ॥
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 इति श्रीकवितार्किकसिंहस्य सर्वतन्त्रस्वतन्त्रस्य  
@@ -9745,7 +9517,6 @@ y que **son fáciles** de **lograr** para los videntes y Sūris,
 परिपूर्णब्रह्मानुभवाधिकारः द्वाविंशः ॥  
 श्रीमते गिमान्तमहादेशिकाय नमः ॥
 </details>
-
 
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
@@ -9830,7 +9601,6 @@ y que **son fáciles** de **lograr** para los videntes y Sūris,
 
 </details>
 
-
 <details><summary>विजय-राघवः (क) - अवतारिका</summary>
 
 **अवतारिकॆ** - ई इप्पत्तॆरडु अधिकारगळिन्दलू ऎन्दरॆ प्रधान-प्रतितन्त्राधिकार मॊदलुगॊण्डु ई परिपूर्ण-ब्रह्मानुभवाधिकारान्त्यदवरॆगू तत्त्व-हित-पुरुषार्थगळु यावुवु ? ऎन्दु उपदेशिसि इवॆल्ला श्रीमद्-रहस्य-त्रयदल्लि अडगिवॆ ऎन्दु तोरिसिदुदन्नॆल्ला ऒन्दु श्लोकदिन्द सत्वरू क्रमवागि अनुसन्धान माडलि ऎम्बाशयदिन्द सङ्ग्रहिसि हेळुत्तारॆ,
@@ -9852,7 +9622,6 @@ y que **son fáciles** de **lograr** para los videntes y Sūris,
 **स्वावस्थार्हं** सपर्या-विधिम् इह नियतं व्य्-आगसं क्वापि **बिभ्रन्**  
 **निर्मुक्त**-स्थूल-सूक्ष्म-प्रकृतिर् **अनुभवत्य्** अ-च्युतं नित्यम् एकः +++(→रामानुजः?)+++॥ ५० ॥ 
 </details>
-
 
 <details open><summary>विश्वास-टिप्पनी</summary>
 
@@ -9899,8 +9668,6 @@ Alguien **puede ser** que **disfrute** de Bhagavān eternamente.
 (Esto Śloka **se refiere** concisamente a la esencia de cada uno de los veintidós capítulos  
 en la primera parte del tratado).
 </details>
-
-
 
 <details><summary>मूलम् (सं॰प॰)</summary>
 
@@ -10037,7 +9804,6 @@ en la primera parte del tratado).
 
 </details>
 
-
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
 **तात्पर्य** - ई परिपूर्ण-ब्रह्मानुभवाधिकारद निगमनदिन्द श्रीमद्-रहस्य-त्रय-सारद **अर्थानुशासन**वॆम्ब प्रथम-भागवु पूरैसितु. ई इप्पत्तॆरडु अधिकारगळिन्द श्रीमद्-रहस्य-त्रयदल्लि तोरिबरुव तत्त्वहित-पुरुषार्थगळ स्व-रूपवेनॆम्बुदन्नू विशदवागि उपदेशिसिरुवदरिन्द इदक्कॆ अर्थानुशासनवॆम्ब हॆसरु. इदु श्रीमद्-रहस्य-त्रय-सारद प्रथम-भागवु. **अर्थानुशासन**वॆन्दरॆ रहस्य-त्रयार्थगळ शिक्षणवु, उपदेशवु. तत्त्ववेनॆम्बुदन्नु मॊदलिन आरु अधिकारगळिन्दलू, हितवेनॆम्बुदन्नु अनन्तर हन्नॆरडु अधिकारगळिन्दलू, पुरुषार्थवन्नु अनन्तर इन्नु मूरु अधिकारगळिन्दलू उपदेशिसिरुत्तारॆ.
@@ -10113,7 +9879,6 @@ en la primera parte del tratado).
 
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इति श्रीकवितार्किकसिंहस्य सर्वतन्त्रस्वतन्त्रस्य  
@@ -10132,7 +9897,6 @@ en la primera parte del tratado).
 श्रीमते निगमान्तमहादेशिकाय नमः ॥
 </details>
 
-
 <details><summary>English</summary>
 
 End of the Part which forms the Exposition of Doctrine.
@@ -10142,7 +9906,6 @@ End of the Part which forms the Exposition of Doctrine.
 
 Fin de la parte que **forma** la exposición de la doctrina.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
