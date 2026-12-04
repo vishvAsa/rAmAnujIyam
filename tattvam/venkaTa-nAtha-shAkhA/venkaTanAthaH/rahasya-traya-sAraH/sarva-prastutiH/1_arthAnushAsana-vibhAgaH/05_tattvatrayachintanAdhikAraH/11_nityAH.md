@@ -79,13 +79,13 @@ and also their absolute dependence (on the Lord)
 
 <details><summary>श्रीशैल-श्रीनिवासः - सार-विवरणी</summary>
 
-नित्यानां स्वरूपभेदानाह।  
-नित्यर्क्कु इति।
+नित्यानां स्वरूपभेदानाह.  
+नित्यर्क्कु इति.
 </details>
 
 <details><summary>परकाल-यतिः - सार-प्रकाशिका-सङ्ग्रहः</summary>
 
-कालकृतपूर्वावधितारम्यमात्रमित्यर्थः।
+कालकृतपूर्वावधितारम्यमात्रमित्यर्थः.
 </details>
 
 
@@ -157,7 +157,7 @@ their enjoyment of the [^es146] śeṣī  is beginningless.
 
 <details><summary>परकाल-यतिः - सार-प्रकाशिका-सङ्ग्रहः</summary>
 
-शेषितत्त्वानुभवमिति
+शेषितत्त्वानुभवमिति.
 </details>
 
 

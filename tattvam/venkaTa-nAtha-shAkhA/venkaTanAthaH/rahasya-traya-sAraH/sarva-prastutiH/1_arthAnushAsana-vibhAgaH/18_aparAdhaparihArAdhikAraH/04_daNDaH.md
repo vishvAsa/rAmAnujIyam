@@ -1788,7 +1788,7 @@ Se puede preguntar
 <details><summary>परकाल-यतिः - सार-प्रकाशिका-सङ्ग्रहः</summary>
 
 भवेयमित्यादिना  
-(सा।सं) मर्षयामि, सहामि ।
+(सा.सं) मर्षयामि, सहामि ।
 </details>
 
 
@@ -1963,6 +1963,13 @@ La **declaración no tiene autoridad** en apoyo de la misma.
 तदनङ्गीकारे बाधकमप्याह आगैयाल्, प्रपन्नऩुक्कु इत्यादिना
 </details>
 
+<details><summary>परकाल-यतिः - सार-प्रकाशिका-सङ्ग्रहः</summary>
+
+वाळाले ओङ्गि, भीषयितुंच्छचेतनाय असिमुद्धृत्येर्थः ।  
+एवं विधपक्षान्तराणामप्यतिवादत्वमिति प्रमाणविरहादनुपपन्नतामुसंहरति ।  
+आगैयाल् इत्यादिना ।
+</details>
+
 
 <details><summary>विजय-राघवः (क)</summary>
 
@@ -2009,11 +2016,6 @@ Incluso cuando los **ha cometido** deliberadamente,
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
 अप्पक्षङ्गळै उपन्यसिक्किऱार् इवऩुक्कित्यादिना । 
-</details>
-
-<details><summary>परकाल-यतिः - सार-प्रकाशिका-सङ्ग्रहः</summary>
-
-वाळाले ओङ्गि, भीषयितुञ्च्छचेतनाय असिमुद्धृत्येर्थः ।
 </details>
 
 
@@ -2117,13 +2119,6 @@ Incluso para aquellos que **están impacientes** por la demora
 <details><summary>श्रीशैल-श्रीनिवासः - सार-विवरणी</summary>
 
 विलम्बं।
-</details>
-
-<details><summary>परकाल-यतिः - सार-प्रकाशिका-सङ्ग्रहः</summary>
-
-एवं विध-
-TTOTT
-पक्षान्तराणामप्यातवादत्वामात प्रमाणावरहादनुपपन्नतामुसहरात आगैयाल् इत्यादिना
 </details>
 
 <details><summary>विजय-राघवः (क)</summary>
