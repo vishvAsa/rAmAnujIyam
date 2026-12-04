@@ -51,4 +51,216 @@ and he will give them all things that they want:
 
 आळ्वाररु हेळुत्तारॆ- मनस्से, भगवन्तनन्नु जन बगॆबगॆयाद नामरूपगळिन्द पूजिसुत्तारष्टॆ. आया ’देवरु’गळु अवरवर कोरिकॆगळन्नु सलिसुत्तारॆन्दु तिळियुत्तारष्टॆ. नावु हीगॆ नोडुवॆवादरू, वास्तववागि, अवरु माडुव भिन्नभिन्नवाद ऎल्ल पूजॆगळू सर्वेश्वरनिगे सल्लुत्तवॆ. अवक्कॆ फलगळु मात्र अवरवर अदृष्टक्कॆ तक्कन्तॆ अवरिगॆ लभिसुत्तवॆ.
 </details>
+
+<details><summary>आऱायिरप्पडि (तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ्)</summary>
+
+(अवरवर्) स्वर्गादिसाधनभूतज्योतिष्टोमादिकर्मनिष्ठराऩ अव्वव पुरुषर्गळ् तन्दामुडैय ज्ञानानुगुणमाग अव्वव इन्द्रादिकळै तन्दामुडैय कर्मङ्गळुक्काराध्यरागवुम् स्वाभिलषितफलप्रदरागवुम् अनुसन्धित्तुक्कॊण्डु अन्द कर्मङ्गळाले आश्रयिप्पार्गळ्। आश्रयिक्कप्पट्ट अव्वव इन्द्रादिदेवतैकळुम् तत्समाराधकाभिलषितफलप्रदानत्तिले कुऱैयुडैयरुमल्लर्। ऎत्ताले यॆऩ्ऩिल्; शास्त्रोक्तमार्गत्ताले अन्दन्द पुरुषर्गळ् इन्द्रादिकळै याश्रयित्तु स्वाभिलषितफलङ्गळैप् पॆऱुम्बडि परमपुरुषऩ् ताऩे अन्द इन्द्रादिदेवतैकळुक्कु अन्तरात्मतया निऩ्ऱु सकलकर्मफलप्रदऩाय् सर्वकर्मसमाराध्यऩायिरुक्कैयाले। इव्वर्थत्तिल् प्रमाणमॆऩ्ऩॆऩ्ऩिल्; * इष्टापूर्तं बहुधा जातं जायमानं विश्वं बिभर्ति भुवनस्य नाभिः, * चतुर्होतारो यत्र संपदं गच्छन्ति देवैः, * यो यो यां यां तनुं भक्तः श्रद्धयार्चितुमिच्छति, * अहं हि सर्वयज्ञानां भोक्ता च प्रभुरेव च, * भोक्तारं यज्ञतपसां, * ये यजन्ति पितॄन् देवान् ऎऩ्ऱु तुडक्कमायुळ्ळ श्रुतिस्मृत्यादिकळ्। आग विप्पाट्टाले सॊल्लिऱ्ऱायित्तॆऩ् ऎऩ्ऩिल्; ऎम्बॆरुमाऩ् सर्वदेवतान्तरात्मतया सर्वकर्मसमाराध्यऩाय् सकलफलप्रदऩायिरुक्कैयाले जगद्रक्षणमुम् तदधीनमॆऩ्गिऱदु। ५।
+</details>
+
+<details><summary>ऒम्बदिनायिरप्पडि (नञ्जीयर्)</summary>
+
+**अवरवर् तमदमदु अऱिवऱि वगैवगै\*  
+अवरवर् इऱैयवर् ऎऩवडि यडैवर्गळ्\*  
+अवरव रिऱैयवर् कुऱैविल रिऱैयवर्\*  
+अवरवर् विधिवऴि अडैयनिऩ् ऱऩरे**
+
+**अव--** अञ्जाम्बाट्टिल्, सकल पदार्थङ्कळुटैय स्थितियुम् ऎम्बॆरुमाऩाले ऎऩ्गिऱदु।
+
+**व्या--** (अवरॆऩ्ऱु तॊडङ्गि) तन्दम् प्रकृत्यनुगुणमाक विविधफलाभि सन्धियैयुटैय अधिकारिकळ्, तन्दामऱिन्द मार्क्गभेदङ्कळाले तङ्गळुडैय अपेक्षिद फलप्रधानशक्तराऩ अव्वव देवतैकळै इवर्गळे नमक्कु असाधारण स्वामिग -ळॆऩ्ऱु आश्रयिप्पर्गळ्।
+
+(अवरवरॆऩ्ऱु तॊडङ्गि) आश्रयणीयर् आश्रयिक्किऱवर्गळुडैय अपेक्षिदम् सॆय्गैक्कुक् कुऱैयुडैयरल्लर्; आश्रयिक्किऱवर्गळ् आश्रयणीयरै विध्युक्तप्रकारमे आश्रयिक्कवुम्, अवर्गळ् अवर्गळुक्कु फलप्रधानशक्तराकवुम्, सर्वेश्वरऩ् अन्तरात्मदया निऩ्ऱाऩ्।
+</details>
+
+<details><summary>पऩ्ऩीरायिरप्पडि (वादिकेसरि-जीयर्)</summary>
+
+** प –** अनन्तरम्, रक्षणरूपैयाऩ स्तिदि, तददीनैयॆऩ्ऱु वैयदिगरण्यत्ताले अरुळिच्चॆय्गिऱार्।
+
+(अव्वोबुरुषार्त्तङ्गळुक्काग), अवर् अवर् – अदिगारिगळ्, तमदमदु – तन्दामुडैय, अऱिवु अऱि वगै वगै – अऱिविऩऱिविऩ् वगैयाले, अवर् अवर् – रुचिक्कु ईडाऩ तेवदैगळै, इऱैयवर् ऎऩ – पलन्दरुम् शेषिगळाग, अडि अडैवर्गळ् – आश्रयिप्पार्गळ्; अवर् अवर् – अव्वव तेवदैगळ्, इऱैयवर् – पलङ्गॊडुत्तु स्वामिगळाग, कुऱैविलर् – कुऱैयिल्लै; इऱैयवर् – सर्वस्वामियाऩवर्, अवरवर् – अव्वो अदिगारिगळ्, विधिवऴि – विधिमार्गत्ताले, अडैय – पलत्तै अडैयुम्बडि, निऩ्ऱऩर् – (अत्तेवदैगळुक्कु अन्तरात्मावाय्) निऩ्ऱार्। अऩ्ऱिये, ‘अवरवर्विधिवऴियडैय’ ऎऩ्ऱु अव्वोदेवदैगळ् तन्दामुडैय पलप्रदत्वादि पदचित्त्यर्त्तमाग वित्युक्तमार्गत्ताले आश्रयिक्कुम्बडि इऱैयवर् आश्रयणीयराय्निऩ्ऱा रॆऩ्ऱुमाम्।
+</details>
+
+<details><summary>ईडु (३६०००-पडि)</summary>
+
+<details><summary>ईडु (मणिप्रवाळम्)</summary>
+
+**ईडु** – अञ्जाम् पाट्टु। स्वरूपम् अवऩधीनमाऩवोपाति स्थितियुम् अवऩधीनै ऎऩ्गिऱार् (अवरवरित्यादि) ऒरुवऩ् ऒरु ग्रुहत्तुक्कुक् कडवऩायिरुक्कुम्; ऒरुवऩ् ऒरु ग्रामत्तुक्कुक् कडवऩायिरुक्कुम्; ऒरुवऩ् ऒरु जनपदत्तुक्कुक् कडवऩायिरुक्कुम्; ऒरुवऩ् त्रैलोक्यत्तुक्कुक् कडवऩायिरुक्कुम्; ऒरुवऩ् चतुर्दशभुवनत्तुक्कुम् कडवऩायिरुक्कुम्; आग चतुर्दश भुवनत्तुक्कुक् कडवऩाऩवऩोडु, ऒरु ग्रुहत्तुक्कुक् कडवऩाऩवऩोडु वासियऱ अवर्गळ् रक्षकरागिऱदुम्, इवै रक्ष्यमाय् उपकारङ्गॊण्डदागिऱदुम्, सर्वेश्वरऩ् अन्तरात्मावाय् निऩ्ऱु नडत्तुगैयाले; अवऩ् इप्पडि नडत्तिक्कॊण्डु पोरादवऩ्ऱु इवर्गळ् रक्षकरागमाट्टार्गळ् ऎऩ्गिऱार्। “न सम्पदाम् समाहारे विपदाम् विनिवर्त्तने । समर्थो दृश्यते कश्चित् तम् विना पुरुषोत्तमम् ॥”, “नहि पालनसामर्थ्यम् रुदे सर्वेश्वरम् हरिम्” – ऎल्ला नऩ्मैगळैयुम् पण्णित्तर वल्लऩाय् विरोदिकळैयुम् पोक्क वल्लऩाऩवऩैयॊऴिय वेऱॊरुवर् पक्कलिल् इन्द रक्षकत्वम् किडवादु।
+
+“यद्वेदादॆळ स्वरः प्रोक्तो वेदान्ते स प्रतिष्ठितः” सॆप्पिले किडन्द आभरणत्तै वाङ्गिप्पूण्डु, पिऩ्ऩैयुम् अव्वाभरणत्तै वाङ्गिच् चॆप्पुक्कुळ्ळे इट्टुवैक्कुमाबोले। आद्यन्त बीजमायिरुक्किऱदु यादॊऩ्ऱु।
+(तस्य प्रकृतिलीनस्य) अदु तऩ्ऩुडैय प्रकृतियिले लीनमायिरुक्किऱदागिऱदु – अगारम्। अदु – रक्षकऩैक् काट्टुवदॊऩ्ऱिऱे।
+(यःपरस्स महेश्वरः) अदुक्कु वाच्यदयाबरऩा यिरुक्किऱाऩ् यावऩॊरुवऩ्, अवऩ् सर्वेश्वरऩॆऩ्ऱदिऱे।
+
+(अवरवर्) तम्मुडैय अनादरमुम्, अवर्गळुडैय वैविध्यमुम् तोऱ्ऱुगिऱदु।
+(तमदमदु) गुणभेदत्ताल् वन्द फलभेदत्तैच् सॊल्लुगिऱदु। (अऱिवऱि) अदुक्कडियाऩ ज्ञानभेदत्तैच् सॊल्लुगिऱदु। (वगै वगै) मार्क्गभेदङ्कळाले। (तमदमदऱिवऱि वगैवगै) चेतनभेदत्तोपातियुम् पोरुमायिऱ्ऱु रुचिभेदङ्कळुम्। तन्दामुडैय गुणानुगुणमाकप् पुऱम्बे आश्रयिप्पारुम्, आश्रयणीयराय् इरुप्पारुमाय् इरुक्कुमिऱे। रजोगुण प्रचुरराय् इरुप्पारुम्, तमोगुण प्रचुरराय् इरुप्पारुम् अळावऩाऩ सत्त्वत्तै उडैयरायिरुप्पारुमायिऱे इरुप्पदु; अप्पडिये गुणानुगुणमाकप् पिऱन्द ज्ञानमुम्। अऱिन्द अऱिन्द वगैगळाले, (अवरवरिऱैयवरॆऩ) अव्ववर् आश्रयणीयरॆऩ्ऱु। (अडियडैवर्गळ्) अव्वव देवतैकळ्ताऩ् दुराराधधेवतैकळाय्, “प्रजैयै अऱुत्तुत्ता, आट्टै अऱुत्तुत्ता” ऎऩ्ऩा निऱ्कच् चॆय्देयुम्, आश्रयणमावदु – अवऱ्ऱिऩ् कालिले कुऩियुमदुक्कु अव्वरुगिल्लैयॆऩ्ऱु इरुक्किऱार् इवर् – स्वगोष्डीप्रसिद्धियाले। ओर् अञ्जलिसाध्य वस्तुवोडेयिऱे तमक्कु वासनै। “अञ्जलिः परमा मुद्रा क्षिप्रम् देवप्रसादिनी।”, “कृतापराधस्य हि ते नान्यत् पश्याम्यहम् क्षमम्।
+अन्तरेणाञ्जलिम् बद्ध्वा लक्ष्मणस्य प्रसादनात्॥” – इळैय पॆरुमाळुडैय ज्याघोषत्तैक् केट्टु महाराजर् कऴुत्तिल् मालैयै अऱुत्तुप् पॊगट्टुक् काबेयमाय्च् चिल व्यापारङ्गळैप् पण्णि, अरुगे निऩ्ऱ तिरुवडियैप् पार्त्तु, “इव्वळविल् नमक्कुच् चॆय्यवडुप्पदॆऩ्?” ऎऩ्ऩ; “अपराधकालत्तिले अनुदाबम् पिऱन्दु मीण्डोमाय्, ऎळियऩ सिल सॆय्गिऱोमल्लोम्; तीरक्कऴिय अपराधम् पण्णिऩबिऩ्बु, इऩि ओरञ्जलि नेरामऱ् पोगादु” ऎऩ्ऱाऩिऱे। इप्पडि गुणाधिकऩाय्, प्राप्तऩायिरुक्किऱवऩोट्टै वासऩैयाले “अडियडैवर्गळ्” ऎऩ्गिऱार्। ‘मामलर् नीर्सुडर् तूबङ्गॊण्डु तॊऴुदॆऴुदुमॆऩ्ऩुमिदु मिकैया’(९-³-९)यिऱे इवर् पऱ्ऱिऩ विषयमिरुप्पदु।
+
+(अवरवरिऱैयवर् कुऱैविलर्) आश्रयिक्किऱवर्गळुडैय इऱैयव रॆऩ्ऩुदल्, अव्वव आश्रयणीयराऩवर्गळॆऩ्ऩुदल्। अवर्गळुक्कु आश्रयणीयराऩवर्गळ् अवर्गळुक्कुप् फलप्रधानशक्तराकैक्कुक् कुऱैयुडैयरल्लर्। अदुक्कडि ऎऩ्ऩॆऩ्ऩिल्, (इऱैयवर्) पॊदुविले “इऱैयवर्” ऎऩ्गिऱार्; अवर्गळोडु, अवर्गळ् आश्रयिक्किऱ देवतैकळोटु, तम्मोडु वासियऱ ऎल्लार्क्कुमॊक्क इऱैयवरागैयाले; “पदिम् विश्वस्य” ऎऩ्गिऱबडिये ऎल्लार्क्कुमॊक्क स्वामियाऩवर्। (अवरवर् विधिवऴियडैय निऩ्ऱऩरे) अव्वव आश्रयणीयर् तन्दामुडैय आगमादिकळिले विधित्तुवैत्त प्रकारङ्गळिले अडैयुम्बडियाग नम् इऱैयवर् अन्तरात्मावाय् निऩ्ऱार्।
+
+अऩ्ऱिक्के, सर्वेश्वरऩ् कामनाधिकारत्तिल् अरुळिच्चॆय्दबडिये अवर्गळ् अडैयुम्बडियाग ऎऩ्ऩुदल्। सर्वेश्वरऩ् इरामडमूट्टुवारैप् पोले मुखम् तोऱ्ऱादे अन्तरात्मावाय् निऩ्ऱु नडत्तुगैयाले अवर्गळुम् आश्रयित्तार्गळाय्, इवर्गळुम् फलप्रधान शक्तरागिऱार्गळित्तऩै; अवऩै ऒऴिन्दवऩ्ऱु इवर्गळ् आश्रयिक्कवुम् माट्टार्गळ्; अवर्गळ् बलप्रधानम् पण्णवुम् माट्टार्गळ् ऎऩ्गिऱार्। ऐयऩ्बाऴियिल् आऩै पोर्क्कु उरित्तामऩ्ऱायिऱ्ऱु, अव्वो देवतामात्रङ्कळुक्कुप् फलप्रधानशक्ति उळ्ळदु।
+</details>
+
+<details><summary>ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+
+<details><summary>अवतारिका - ५</summary>
+
+स्वरूपं तद्-अधीनम् इति-वत् स्थितिर् अपि तद्-अधीनेत्य् आह।
+
+</details>
+
+<details><summary>मूलम् - ५</summary>
+
+ते ते स्व-स्व-ज्ञान-ज्ञान-प्रकारैस् ते ते स्वामिन इति चरणौ समा-श्रयन्ते। तत्-स्वामिनो न्यूनता-रहितास् स्वामी, ते ते विधि-मार्गेण यथा प्राप्नुयुस् तथा स्थितः ॥ ५ ॥
+
+</details>
+
+<details><summary>टीका - ५</summary>
+
+[[P35]] ते ते इत्य्-आदि - कश्चिद् एकस्य गृहस्य निर्वाहकः, कश्चिद् एकस्य ग्रामस्य, कश्चिद् एकस्य जनपदस्य, कश्चित् त्रैलोक्यस्य, कश्चिच् चतुर्दश-भुवनानाम्। एवं चतुर्दश-भुवनाधिपतेर् एक-गृहाधिपतेश् चाविशेषेण तेषां रक्षकत्वम् एतेषां रक्ष्यत्वम् उपकारक-भाक्त्वं च सर्वेश्वरस्यान्तरात्मतया स्थितत्वात् निर्वोढृत्वाद् एव स यदा एवं न निर्वहति तदा न एते रक्षका भवन्तीत्य् आह।
+
+> न सम्पदां समाहारे विपदां विनिवर्तने।  
+> समर्थो दृश्यते कश्चित् तं विना पुरुषोत्तमम्। [आकरो न ज्ञातः]  
+> नहि पालन-सामर्थ्यम् ऋते सर्वेश्वरं हरिम्। (वि॰ १२२.१६)
+
+सर्व-सम्पत्-सम्पादनस्यार्थ्याद् विरोधि-निवारण-शक्तात् तस्माद् ऋते कुत्रचिद् रक्षकत्वं न तिष्ठति।
+
+> यद् वेदादौ स्वरः प्रोक्तो वेदान्ते च प्रतिष्ठितः। (तै॰ ना॰ १०)
+
+लोके मञ्जूषिकाया आभरणम् आदाया अलङ्कुर्वन्ति, पुनर् विमुच्या आभरणं तत्रैवावस्थापयन्ति, तादृश-मञ्जूषिका-वत् यद् आद्यन्त-बीजं तस्य प्रकृति-लीनस्य च स्व-प्रकृतौ लीनो भवति, स चाकारः, स च रक्षकम् अभिदधाति, यः परस् स महेश्वरः अन्य-वाच्यतया परो यस् स सर्वेश्वर इत्य् उक्तं खलु।
+
+ते ते - अनेन स्वानादरस् तेषां वैविध्यं ज्ञायते। स्व-स्व-गुण-भेद-प्रयुक्त-फल-भेद उच्यते। ज्ञान-ज्ञान - तद्-हेतु-ज्ञान-भेद उच्यते। प्रकारैः - मार्ग-भेदैर् इत्य् अर्थः। स्व-स्व-ज्ञान-ज्ञान-प्रकारैः - चेतन-भेद-वद् रुचि-भेदाश् च बहवस् स्व-स्व-गुणानुगुणं बहिर् एव समाश्रयितारस् समाश्रयणीयाश् च तिष्ठन्ति। रजोगुण-प्रचुर-तमोगुण-प्रचुरा मिश्र-सत्त्वाश् च खल्व् अधिकारिणो भवन्ति, तथा गुणानुगुणम् उत्पन्नं ज्ञानम् अपि ज्ञात-ज्ञात-प्रकारेण।
+
+ते ते स्वामिन इति - ते ते आश्रयणीया इति। चरणौ समाश्रयन्ते - ते ते देवा दुराराधनाः प्रजां छित्त्वा देहि, अजं छित्त्वा देहीति वदन्ति; अयञ्च सूरिः, आश्रयणं तच्-चरणयोर् नम्रीभावम् अन्तरा नास्तीति जानाति, स्व-गोष्ठी-प्रसिद्ध्या एकाञ्जलि-साध्य-वस्तुना खलु स्वस्य परिचयः —
+
+> अञ्जलिः परमा मुद्रा क्षिप्रं देव-प्रसादिनी [भरद्वाज-सं॰]  
+> कृतापराधस्य हि ते नान्यत् पश्याम्य् अहं क्षमम्।  
+> अन्तरेणाञ्जलिं बध्वा लक्ष्मणस्य प्रसादनात् (रा॰ कि॰ ३२.११)
+
+बाल-स्वामिनो ज्याघोषं श्रुत्वा महाराजे कण्ठान् मालाम् अवतार्य छित्त्वा त्यक्त्वा कानिचित् कापेय-व्यापारान् कृत्वा समीपस्थं मारुतिं दृष्ट्वा "इदानीम् अस्माकं कर्तव्यं किम्" इति पृच्छति अपराध-काले ऽनुतापोत्पत्त्या ततो निवृत्ताः अल्पं न कुर्मः, अत्यन्तम् अपराधाः कृताः, एवं सति एकाञ्जलि-व्ययम् अन्तरा न गच्छन्ति इत्य् आह। एवं गुणाधिकेन प्राप्तेन तेन सह परिचयेन चरणौ समाश्रयन्ते इत्य् आह।
+
+> महापुष्पं जलं तेजो धूपम् आदाया आदायाश्रयितुम् उद्योगं कुर्मः ॥ ६ ॥ (स॰ ३.३.७)
+
+इत्य् एतद् अपि स्वाश्रित-विषयस्याधिकं [[P36]] खलु।
+
+तत्तत्-स्वामिनो न्यूनता-रहिताः - तत्तत्-स्वामिनः - आश्रयितृणां स्वामिन इति वा, ते ते आश्रयणीया इति वा, तैर् आश्रयणीयास् तेषां फल-प्रदान-शक्ततायां न्यूनता-रहिताः। तत्र हेतुस् स्वामीति। सामान्येन स्वामीत्य् आह, यतस् तेषां तद्-आश्रयणीय-देवतानां स्वस्य चाविशेषेण स्वामी; "पतिं विश्वस्य" (तै॰ ना॰ ११) इति प्रकारेण सर्वेषाम् अविशेषेण स्वामी। ते ते विधि-मार्गेण यथा प्राप्नुयुस् तथा स्थितः - ते ते आश्रयणीयास् स्व-स्वागमादिषु विहित-प्रकारैः प्राप्नुयुस् तथा ऽस्मत्-स्वामी अन्तरात्मतया स्थितः। यद्वा सर्वेश्वरेण कामनाधिकारोक्त-प्रकारेण [^36_2] ते ते यथा प्राप्नुयुस् तथेत्य् अर्थः। सर्वेश्वरो रात्रौ मठे भोजन-प्रदा इवाविदितो ऽन्तरात्मतया स्थितत्वान् निर्वहति, अतस् ते आश्रयितार एते तेषां फल-प्रदान-शक्ताश् च भवन्ति। तद्-अभावे एते नाश्रयेयुः, ते न दद्युरित्य् आह।
+
+शास्तृ-गृह-हस्ती [^36_3] युद्ध-समर्थश् चेत् तत्तद्-देवता-मात्राणां फल-प्रदान-शक्तिस् स्यात् ॥ ५ ॥
+
+[^36_2]: "यो यो यां यां तनुं भक्तश् श्रद्धयार्चितुम् इच्छति" (गी॰ ७.२१) इत्य् उक्त-प्रकारेण।
+[^36_3]: शास्तृ-देवता-गृह-द्वार-वति-कृत्रिम-हस्ती।
+
+</details>
+
+<details><summary>हिन्दी - ५</summary>
+
+भावार्थ — श्रीशठकोप सूरि, पूर्व गाथा में चिदचिदात्मक जगत् का स्वरूप, ईश्वराधीन हैं. यह बताकर इस गाथा में उसकी स्थिति (रक्षण) भी ईश्वराधीन है - यह बता रहे हैं ।
+
++ राजस, तामस और मिश्रसत्व वाले अधिकारिलोग, अपने २ ज्ञान-जन्य रुचि अनुसार इन्द्र, अग्नि आदि देवताओं का, ईश्वर बुद्धि से, आश्रय लेकर आराधन करते हैं । वे आश्रयणीय देवतागण, अपने-अपने आश्रितों को लौकिक फल देने में समर्थ रहते हैं, क्योंकि सर्व स्वामी भगवान् नारायण, उन देवों में अन्तर्यामी बनकर निवास करते हैं ॥ ५ ॥
+
+</details>
+</details>
+
+<details><summary>ईडु (Rangaswami en)</summary>
+
+**1.1:5. The Lord Śrīman Nārāyaṇa is the [[antrātma|antarātma]] to the līlāvibhūti**
+
+**Transliteration**
+
+> “Avaravar tamatama taṟivaṟi vakaivakai  
+> avaravar iṟaiyavar eṉaaṭi aṭaivarkaḷ  
+> avaravar iṟaiyavar kuṟaivilar iṟaiyavar  
+> avaravar vitivaḻi aṭaiyaniṉ ṟaṉarē”.
+
+**Verbal Translation**
+
+Avaravar: the aspirants/the ātmas, who/which are desireless and possessing multifarious grades/qualities; tamatama: their differential attitudes based on their possessed qualities; aṟivaṟi/ aṟivu aṟi: the differentiated knowledge based on their attitude; vakaivakai: the aspirants/ [[P262]] the ātmas, who/which are different grades because of their different tastes, means and goals; avaravar: those Devatas ‘deities’ with respect to the devotees’ desire; iṟaiyavar eṉa: assumed as the masters, who will fulfill their desires; aṭi: feet of the Devatas; aṭaivarkaḷ: the one who reached over and take shelter; avaravar: those Devatas; [[iraiyavar|iṟaiyavar]]: the masters who fulfills the desires of their devotees; kuṟaivilar: by all the means deserved and appropriate; iṟaiyavar: the Lord Śrīman Nārāyaṇa, the Sarveśvaraṉ of all Devatas; avaravar: such aspirants/the ātmas, who/which approached their own Devatas; vitivaḻi: based on their fate whom they propitiate as their Devatas; aṭaiya: being attained the goals; niṉṟaṉarē: the Sarveśvaraṉ, who stays inside these Devatas as inner controller.
+
+**Translation**
+
+> ‘Different grades of aspirants with impact of three guṇas and with their varying degrees of spiritual knowledge and caliber and with varying degrees of taste, seek favours from minor deities, whom they propitiate as their gods, catch hold the feet of them.  
+> The deities, whom they pursue, do not have demerits as the Lord.  
+> If questioned, ‘what is the reason?’, those deities, as destined by their āgamas, bestow boons sought by their devotees to the extent wishes of them.  
+> It is because, the supreme Lord Śrīman Nārāyaṇa, the husband of Śrī Lakṣmī as antaryāmi, stays inside these deities as the inner controller and graciously showers His grace’.
+
+**1.1:5.1. Introduction: The Lord is the akāra of the [[bījākṣra|bījākṣara]] mantra**
+
+As the fourth verse authorized that, the Lord is owner of subject matters of the world, so in this verse, Nammāḻvār emphasizes that, He also owns the right to protect them. Somebody may be owner of a house, somebody may be owner of a small village and somebody else may also be owner of a city. As such, some to the three worlds and like that, somebody may be owner of the fourteen worlds. But, the Lord Śrīman Nārāyaṇa, as the Sarveśvaraṉ invariably stands as the Ātma to all the ātmas and even to the owners of 14 worlds. If the Lord has not ordained them as their ātmas, then, there shall not be the relationship as protectorship as well as the objects, which are protected by. In other words, if the Lord does not stand as antaryāmi, they will not be enjoying the proprietorship. [[P263]] As the pramāṇas report, ‘there is nobody else except Puruṣottama, the God for the condition of earning wealth and to eliminate dangers’[^1_1_111] and ‘ability for protection is to Viṣṇu only and except Him, there is nobody else’[^1_1_112], the proprietorship for the protection is justified only upon the Lord Śrīman Nārāyaṇa, who is capable of doing good and eliminating the bad. With this background, the Taitrīya Upaniṣad appropriately praises the Lord as, ’like getting jewel present in the casket and wears the same, then, put it in the same casket, there is bījākṣram[^1_1_113], which is pronounced at the beginning as well ending of reciting the Veda. Within the [[bījākṣra|bījākṣara]][^1_1_114], the akāra is concealed and this single out the Lord.
+
+[^1_1_111]: “Na sampadām samāhāre [[vupadām|āpadāṁ]] vinivarttane/ samarttho dṛśyate kaścit tam vinā puruṣottamam//” - Purāṇavacanam. See the Bhagavadviṣayam, vol. 1A, (1999), op.cit., p. 292.
+
+[^1_1_112]: “Nahi pālanasāmarthyam ṛte sarveśvaram harim/ sthitau sthitam mahātmānam bhavatyanyasya kasyacit//” - Śrī Viṣṇu Purāṇa 1.22:19.
+
+[^1_1_113]: “Yadvedādau svaraḥ prokto vedānte ca pratiṣṭhitaḥ/ tasya prakṛtilīnasya yaḥ parasya maheśvaraḥ//” - Taitriya Narayana 6:10.
+
+[^1_1_114]: [[Bījākṣram|Bījākṣaram]] - aum, the praṇava mantra. Refer to ōm eṉṉum ōreḻuttu ataṉiṉ uḷḷuyir, āmavaṉ aṟiviṉukku aṟivum āyavaṉ ‘the life of that sacred syllable aum, He is the very sense of sense’ - Kamba Ramāyaṇa: Iraṇiyaṉ vataipaṭalam 76.
+
+**1.1:5.2. Commentary**
+
+**1.1:5.2.1. The Lord is perceived by the various degrees of knowledge and tastes**
+
+‘Different grades of aspirants’. This phrase means the absence of Nammāḻvār’s desire and explicates the different grades of people. ‘With impact of three guṇas and with their varying degrees of’. This long phrase denotes the differences of benefits derived due to the different guṇas. ‘Spiritual knowledge and caliber’. It refers to the difference of spiritual knowledge and caliber due to the difference of benefits, which are acquired by. ‘With varying degrees of taste’. Like peoples are in different grades due to different means, which they are following, the taste of them also will be in different kinds. So, the Āḻvār, by using the repetition of words, tamatama taṟivaṟi [[vakavakai|vakaivakai]] ‘with varying degrees of spiritual knowledge and tastes’ emphasizes the fact that, there are different kinds of tastes. In this context, if questioned, ‘what is the reason for the different kinds of taste?’, it is answered that, the people are different kinds because some are with rājasa guṇa, perhaps some are with tāmasa guṇa and as such, some are with satva guṇa. They are also in different kinds due to their differences in possession of knowledge and caliber with respect to their varied guṇas. So, the fact is realized that, the aspirants with respect to their possessed guṇas are differentiated into two kinds as the aspirants, ‘who obtain’ and ‘who are to be obtained’[^1_1_115]. Here ‘knowledge’ specifically means the knowledge in relation with the ‘benefit’, which is desired by through taste. [[P264]] For the phrase, ‘tamatama taṟivaṟi [[vakavakai|vakaivakai]]’, the Commentator also comments in a different direction. Based on the different kinds of inclinations of aspirants towards the benefit, they follow the different kinds of possible ways to acquire the same. Here, ‘knowledge’ particularly points out the knowledge in relation with ‘means’, which are followed to acquire the benefit. Since, there are so many means to obtain the benefit, Nammāḻvār used the phrase aṟivaṟi [[vakavakai|vakaivakai]] ‘with varying degrees of spiritual knowledge and caliber with varying degrees of tastes’.
+
+[^1_1_115]: From this discussion, it is derived that, there is different kinds of tastes with respect to the guṇas, the different kinds of benefits with respect to the tastes and there is different kinds of sādhanas ‘means’ with respect to the benefits.
+
+**1.1:5.2.2. The Lord Śrīman Nārāyaṇa’s grace is the great**
+
+‘Minor deities whom they propitiate as their gods’. The sentence refers to the truth that, the devotees, by thinking of their minor deities like Agni, Indra etc., as their gods, approach them for favours. ‘Seek favours from minor deities’. The phrase means that, the aspirants shall reach over the feet of their deities. Though as it is, except the prayer to the Lord Śrīman Nārāyaṇa, the method of prayer other minor deities are so hard and tough. It is because to the minor deities, it is prayed by through so many unworthy means and methods. Moreover, they ask their devotees like, ‘by cutting your son and give’, ‘by cutting the goat and give’[^1_1_116]. Since the activities of deities and the method of prayer are as such, Nammāḻvār, instead of mentioning the method of prayer as, ‘praising their gods in the form of ‘perfect prayer’ but, causally stating, ‘catch hold of the feet of them (deities) and take shelter. If questioned, ‘what is the reason to state it as lowly activities?’, Nammāḻvār, by comparing his fellow devotees of the Lord Śrīman Nārāyaṇa with the devotees of minor deities, appropriately answers as, ‘the devotees do not have that much of perfect relationship with their minor deities even to bend down towards the feet of them’. After stating it as such, the Āḻvār glorifies the method of prayer upon the Lord Śrīman Nārāyaṇa. As quoted, ‘the grand hand pose in worship by joining the two hands and performing the prayer at instant makes the God to shower His grace’[^1_1_117], Nammāḻvār placed the truth that, his entirety of knowledge of prayer is only upon the Lord Śrīman Nārāyaṇa, who bestow the benefits as His devotees’ spiritualized ambition. In this context, he also, asserts as, ‘since the Lord Śrīman Nārāyaṇa is superior in possessing [[P265]] merciful qualities and easily approachable, His devotees certainly reach over the merciful feet of Him’.
+
+[^1_1_116]: The phrase, ‘by cutting your son and give’ refers to the story that Ciruttoṇṭa Nāyaṉār, who by cutting his son and gave as food to Śivaperumān. The Phrase, ‘by cutting the goat and give’ refers to the story of the Lord Murugaṉ. Vide: to “maṟikkural aṟuttut tiṉaippirappu irīi” (Kuṟuntokai 263), “ciṟutiṉai malaroṭu viraii maṟiyaṟuttu” (Tirumurukāṟṟuppaṭai 218).
+
+[^1_1_117]: “Añjaliḥ paramāmudrā kṣipram devaprasādinī” - Bharatvāja śamhitai. Refer to Bhagavadviṣayam, vol. 1A, (1999), op.cit., p. 295.
+
+Moreover, as affirmed, ‘worshipping you with flowers, water, lamp and incense is superfluous’[^1_1_118], the Lord Śrīman Nārāyaṇa feels happy if His devotees use very simple activities and method of worshipping Him with easily available flowers, water, etc. So, here, the Commentator praises Nammāḻvār as, ‘his God, the Lord Śrīman Nārāyaṇa is so simple with His devotees’. By thinking about the simplicity of the Lord, the Commentator, through an anecdote from Śrī Rāmāyaṇa, appropriately expounds the accessibility of the Lord. Once, by hearing the bowstring of Śrī Lakṣmaṇa and his jyāghoṣam ‘sound made because of the victory’, Mahārājar (Śrī Jaṭāyuḥ), did some unwanted activities as that of the monkey’s natural habits. Then by returning back to his normal condition, Mahārājar, by seeing Hanumān very humbly, requested him as, ‘though I did awkward activities, in this time, what I have to do?’. As cited, ‘you with these demerits, while seeing Śrī Lakṣmaṇa, you with joined hand pray upon him and except getting his holy grace, there is no other way to pacify him’[^1_1_119], [[Hunumān|Hanumān]] reacted as, ‘after the wrong activities, we are not so simple to escape with curtsy, perhaps though we commit wrong things, don’t we get the time to pray and get excuses from the Lord’. The incident of getting the grace from Śrī Lakṣmaṇa is applicable to Śrī Rāma and so as to also with the Lord Śrīman Nārāyaṇa. Through this anecdote from the great epic, it is understood about the simplicity and greatness of the Lord Śrīman Nārāyaṇa’s grace towards His devotees.
+
+[^1_1_118]: “Toḻutu mā malar nīr cuṭar tūpam koṇṭu eḻutum eṉṉum itu mikai” - TVM 9.3:9.
+
+[^1_1_119]: “Kṛtāparādhasya hi te nānyat paśyāmyaham kṣmam/ antareṇāñjalim baddhvā lakṣmaṇasya prasādanāt//” - Śrī Rāmāyaṇa Kiṣkindhā-Kāṇḍa. Refer to Bhagavadviṣayam, vol. 1A, (1999), op.cit., p. 296.
+
+**1.1:5.2.3. The Lord Śrīman Nārāyaṇa as antaryāmi commands the minor deities**
+
+‘Those deities as destined by their āgamas, bestow the boons sought by their devotees to the extent wishes of them’. It is the undeniable fact that, these deities are all not the second to bestow the boons sought by their devotees. For the phrase ‘those deities’, if it is recognized as, ‘deities, who are prayed by their devotees’, then, the fact is also generously acceptable. In this background, the statement, ‘the deities, whom they pursue, do not have demerits as the Lord’ is self explicative. If so, ‘if [[P266]] questioned, ‘what is reason for the same?’, it is answered as, ‘their gods’. In this context, Nammāḻvār, generally with relevance to the different grades of people mentions the minor deities as, ‘their gods’. Since, as asseverated, ‘the Paramātma is the God for all’[^1_1_120], without the variations, to the devotees of minor deities, to the minor deities and even to the Āḻvār, as the antaryāmi, the Paramātma, who is the Lord Śrīman Nārāyaṇa stands as the God. ‘It is because the supreme Lord Śrīman Nārāyaṇa, the husband of Śrī Lakṣmī as antaryāmi stays inside these deities as the internal controller and graciously showers His grace’. The statement means that, the Lord, by standing as, ‘antaryāmi’ within the ātmas of minor deities, controls them. The minor deities also as in the direction of the Lord and in accordance with their āgama’s statement, ‘you did upāsanā ‘service’ upon me’, bestow the boons to their devotees as they wished.
+
+[^1_1_120]: See the reference number 84 of this decade. Note: For the assertion, avvattēvarkaḷ tattam ākamaṅkaḷilē ‘eṉṉai upācaṉai cey’ eṉṟu vitittu vaitta vaḻikaḷāl ‘in accordance with their āgama’s statement, ‘you did upāsanā ‘service’ upon me’ (1.1:5.2.3) Vide: Purushothama Naidu (2012), op.cit., p.85.
+
+The above statement of the verse shall be commented in a different direction. As the Lord Kṛṣṇa specified in Bhagavad Gītā, ‘whatever celestial form a devotee seeks to worship with faith, I enrich the faith of such a devotee in that form’[^1_1_121], ‘endowed with faith, the devotee worships a particular celestial god and obtains the objects of desire. But in reality, I alone arrange these benefits’[^1_1_122], the supreme Lord Śrīman Nārāyaṇa stands as antaryāmi, i.e., as the Ātma of the ātmas within the minor deities bestow the boons to their devotees. From these exposition of the Bhagavad Gītā, the ultimate truth is delineated that, the Lord Śrīman Nārāyaṇa, as the food provided at irāmaṭam[^1_1_123], without showing the face indifferently, but as the antarātma, provides facilities and controls every things. So, under the guidance of the Lord only, the minor deities have bestowed the benefits to their devotees. In other words, if the God is not within them, the devotees wouldn’t get the benefits. Also, the minor deities wouldn’t have the capacity to bestow the benefits. The Commentator, by referring to an anecdote explains the derived truth. That is, except the Lord Śrīman Nārāyaṇa, the independent capability of the minor deities to bestow the benefits to their devotees is just like the elephants statues at Aiyyaṉpāḻi ‘shrine of Ayyaṉār’, that are not useful in the battle field. Thus, the Āḻvār concludes that, without the Lord Śrīman Nārāyaṇa’s grace, these minor deities are mere statues and they shall not have the ability to bestow boons to their devotees.
+
+[^1_1_121]: “Yo yo yām yām tanum bhaktaḥ śraddhayārccitumicchati/ tasya tasyācalām śraddhām tāmeva vidadhāmyaham//” - Bhagavad Gītā 7:21.
+
+[^1_1_122]: “Sa tayā śraddhayā yuktastasyārādhanamīhate/ labhate ca tataḥ kāmān mayaiva vihitān hi tān//” - Bhagavad Gītā 7:22.
+
+[^1_1_123]: The statement, ‘food provided at irāmaṭam’ means that, in the choultry of South India during night the concerned persons feed food to the people, who resides over there. In Śrīvaiṣṇavism, this is the merciful activity of Tāyār (Śrī Lakṣmī’s [[puruṣakātvam|puruṣakāratvam]]). For more information, it is better to consult with the book, ‘Śrīvacanabhūṣaṇam of Piḷḷai [[Lokācāya|Lokācārya]]’ (2006) translated by the author of this book. (First Chapter pp.90 to 148).
+
+[[P267]]
+</details>
+</details>
+
+<details><summary>कुम्भकोणाण्डवऩ्</summary>
+
+५-अवरवर् तमदम तऱिवऱिवगै-यागम् मुदलिय कर्मङ्गळाल् आरादिक्कप् पडुगिऱ इन्दिरऩ् मुदलिय तेवर्गळुम् पगवददीऩर्गळ् ऎऩ्ऱु सॊल्लप्पडुगिऱदु इप्पाट्टिल्। लोगत्तिल् अन्दन्द पुरुषर्गळ् तङ्गळ् तङ्गळुडैय ञाऩत्तिऩ्बडि तेवर्गळै आच्रयिप्पार्गळ्। सात्विगर्गळ् तेवर्गळै आरादिप्पार् कळ्, रजो कुणमुळ्ळवर्गळ् यक्ष रक्षस्सुगळै आच्रयिप्पार्गळ्। तमोगुण मुळ्ळवर्गळ् पूदप्रेद पिसासङ्गळै आच्रयिप्पार्गळ्। अवर्गळ् तङ्गळ् कर्माविऩ्बडि अन्द तेवदैयै आरादिप्पदऱ्कु वेण्डियवैगळैत् तॆरिन्दु कॊण्डिरुप्पार्गळ्। अवर्गळ् तङ्ग ळुडैय कर्माऩुगुणमाग वन्द पुत्तियुडऩ्, अन्दन्द तेवदैगळ् ताऩ् कर्माविऩाल् तिरुप्ति पण्णप्पडुगिऱार्गळ्, पलङ्गळैयुम् कॊडुप्पार्गळ् ऎऩ्ऱु ऎण्णि यागम् मुदलिय कर्माक्कळैच् चॆय्गिऱार्गळ्। अवरवर्गळ् वेण्डिय पलऩ्गळैयुम् कॊडुक्किऱार्गळ्। अन्द तेवदैगळुम् कुऱैविल्लामल् पलऩ् कॊडुप्पदिल् सक्तियुळ्ळवर्गळ् ताऩ्। अवरवर्गळ् कर्माविऩाल् सास्तिर मुऱैप्पडि आरादिक्कप्पट्टु पलम् कॊडुक्कुम् पडि च्रिय:पदियाऩ नारायणऩ् ताऩ् अन्द तेवर्गळुक्कु अन्दर्यामियायिरुक्किऱाऩ् ऎऩ्गिऱार्। अन्दर्यामियाऩ नारायणऩ् ताऩ् पलऩ् कॊडुक्किऱाऩॆऩ्बदाल् तेवर्गळाल् सॆय्यप्पडुगिऱ रक्षणमुम् (काप्पाऱ्ऱुदलुम्) श्रीमन् नारायणऩ् ताऩ् सॆय्गिऱाऩ्। इप्पडिच् चॊऩ्ऩबडियाल् मादा पिदाक्कळ् काप्पाऱ्ऱुवदुम् अवर्गळुक्कु अन्दर्यामियाऩ पगवाऩ् ताऩ् सॆय्गिऱाऩ् ऎऩ्ऱु पॊरुळ्। इप्पॊरुळ् “सदुर् हो तारो'' ऎऩ्गिऱवेद वाक्यत्तालुम्, “अहम् हि सर्व यक्ञाऩाम् पोक्ता स प्रबुरेवस'' 'पोक्तारम् यक्ञ तब साम्'' ऎऩ्गिऱ स्म्रुदिगळालुम् अऱियलाम्।
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः</summary>
+
+ऎल्लावऱ्ऱिऩ् स्तिदियुम् अवऩुक्कु अदीऩमॆऩ अऱिविक्कक् करुदिऩार्। उलगिल् प्रजैगळ् वेऱु सिलरै आच्रयित्तुत् ताङ्गळ् स्त्तिदि पॆऱ्ऱु वरुवदु कण्गूडायिरुक्क अवऩुक्कु अदीऩम् स्तिदि ऎऩ्ऩक्कूडुमो ऎऩ विऩा ऎऴुमॆऩ्ऱु अदऱ्कु विडैयळिप्पवराय् अम्मुगत्ताले स्त्तिदियॆल्लाम् अवऩुक्कु अदीऩमॆऩ्बदै वॆळियिडत् तिरुवुळङ् गॊण्डु अरुळुगिऱार् -  
+५। अवरवर् तमदमदऱिवऱि वगैवगै  
+अवरवरिऱैयवरॆऩ अडियडैवर्गळ्  
+अवरवरिऱैयवर् कुऱैविलर् इऱैयवर्  
+अवरवर् विदिवऴि यडैय निऩ्ऱऩरे।  
+अवर् अवर् - अऱ्प पलऩ्गळै विरुम्बुम् अन्दन्द अदिगारिगळ्  
+तम तमदु - तङ्गळ् तङ्गळुडैयदाऩ  
+अऱिवु अऱि - अऱिविऩालऱियप्पॆऱ्ऱ  
+वगै वगै - पल तुऱैगळाले  
+इऱैयवर् ऎऩ - (इवर्गळे नमक्कु आरात्यरुम् पलऩळिप्पवरुमॆऩ्ऱु निऩैत्तु  
+अवर् अवर् – अन्दन्द तेवादिगळै  
+अडि अडैवर्गळ् - कालिऱ् पणिन्दु वरुवार्गळ्।  
+अवर् अवर् इऱैयवर् - अन्दन्द अदिगारिगळाल् इऱैयवराग निऩैक्कप्पट्टवरुम्  
+कुऱैवु इलर् - प्रीदियिलुम् अळिप्पदिलुम् ताऴ्च्चियुऱ्ऱारल्लर्।  
+(एऩॆऩिल्)  
+इऱैयवर् - उण्मैयिलॆल्लोरुक्कुम् इऱैवऩाऩ तिरुमाल्  
+अवर् अवर् - अन्दन्द सेदऩर्  
+विदिवऴि - अऩुष्टाऩम् सॆय्दु अदऩ् वायिलाग  
+अडैय - तङ्गळ् कोरिक्कैयैप् पॆऱुमाऱु  
+निऩ्ऱऩरे। - आरात्यऩुम् पलप्रदऩुमाय् निलैत्तिरुक्किऩ्ऱाऩे।  
+इम्मैयिऱ् पल पलऩ्गळैप् पॆऱ राजादिगळैयुम् मऱुमैयिऱ् पॆऱ तेवदान्दरङ्गळैयुम् अडिबणिन्दु इवर्गळे नमक्कु आरात्यर्गळुम् पलऩै अळिप्पवर्गळुमॆऩ्ऱु कूड निऩैत्तु अदऱ्कु एऱ्पट्ट लौगिग वैदिग वगैगळिऱ् सिऱिदुगूड कुऱैविऩ्ऱि सॆयल्गळैच् चॆय्गिऩ्ऱऩर्। अवर्गळाल् इऱैयवराग निऩैक्कप्पट्टवरुक्कु प्रीदियिलो पलऩळिक्कुम् सक्तियिलो वऱुमैयिल्लै। आऩाल् अवर्गळुक्कु अन्द सक्ति स्वाबाविगमऩ्ऱु। अवर्गळ् आदियिले नम् इऱैयवऩै, तिरुनारायणीयमॆऩ्ऱ महाबारदत्तिलुळ्ळ अत्यायत्तिलुम् वेऱिडत्तिलुम् अऱुदियिट्टबडि, वेदत्तिलोदिऩ विदिप्पडि आरादित्तु अव्वारादऩैयिऩ् एऱ्ऱत्ताऴ्वुक्कु एऱ्प सक्तियैप् पॆऱ्ऱऩराऩबडियाले इव्वदिगारिगळ् ताङ्गळ् सॆय्द अऩुष्टाऩत्तिऩ् वायिलाग अवर्गळ् मूलम् पलऩैप् पॆऱुम्बडि अवर्गळुक्कुच् चॆय्युम् सॆयलालेये ताऩुम् प्रीदियडैन्दु पलऩैयुम् सङ्गऱ्पिक्क नम् इऱैयवऩ् सित्तमायिरुक्किऩ्ऱाऩागैयाले अदु इवऩ् मूलम् वन्ददेयाम्। सिऱ्सिल समयम् अवर्गळ् आयुळ् कऴिन्दॊऴिन्दार्गळागिल् अप्पोदुम् इवर्गळिऩ् सॆयल्गळै निऩैत्तु, विडामल् पलऩळिक्कुम्बडि साच्वदऩागवुम् तिरुमाले निऱ्किऩ्ऱवऩ्। आगैयाल् सेदऩर्गळिऩ् सेदऩान्दर मूलमाऩ स्तिदिये ऎम्बॆरुमाऩुक्कु अदीऩमॆऩ्ऱु तॆळिन्दबोदु तेवमऩुष्यादि, सेदऩर्गळुडैयवुम् असेदऩङ्गळुडैयवुम् - मेऩ्मेल् क्षणङ्गळिल् नीडित्तिरुक्कै, वाऴ्क्कै मुदलाऩ सर्वस्तिदिगळुम् अवऩुक्के अदीऩमॆऩ्बदऱ्कु ऐयमेदु ऎऩ्ऱबडि।  
+अऱिवऱिवगैवगै। अऱि अऱि ऎऩ्ऱु पिरित्तु अन्दन्द ञाऩमॆऩ उरैप्पदैविड अऱवु अऱि ऎऩप् पिरित्तु 'अऱिवाल् अऱियप्पडुगिऩ्ऱ' ऎऩ्ऱु उबनिषत् पाष्यगारर् सॆय्द उरै सिऱन्ददाम्। अऱिवावदु पुत्ति - अत्यवसायम्। इदै नाम् सॆय्य वेण्डुमॆऩ्ऱवाऱाऩ मुडिवु। अऱिवॆऩ्ऱ सॊल्लिऩ् मेल् मूऩ्ऱाम् वेऱ्ऱुमै तॊगुत्तल्। मेल् अऱि ऎऩ्ऱदु विऩैप्पगुदियाय् मेलुडऩ् विऩैत्तॊगैयाम्। वगै वगै ऎऩ्ऱदु लौगिग = वैदिगप्रगारङ्गळ्; जबम्, तवम्, यागम्, होमम्, पलि मुदलियवैयुमाम्। इरण्डामडियिल् - अवरवर् ऎऩ्बदु अडैवर्गळॆऩ्बदऱ्कुच् चॆयप्पडुबॊरुळ्। अडियॆऩ्बदु काल्, अन्दन्द ईच्वरर्गळुडैयदॆऩ्ऱु तऩ्ऩडैये तेऱुम्। इऱैयवरॆऩ ऎऩ्बदाले इन्द अदिगारिगळ् उण्मैयऱियामै अन्दर्यामियिऩाल् ऎल्लामॆऩ्बदै विट्टु अवर्गळिडमे ऎल्लावऱ्ऱैयुम् एऱिडुगिऱार्गळॆऩ्ऱदाम्। वेदविदिगळिऩ् मुऴुप्पॊरुळै अवर्गळ् अऱिन्दारल्लर् ऎऩ्बदु प्रहदारण्यगत्तिल् अक्षरवित्यैयिलुम्, कीदैयिल्, ‘येऽप्यन्यदेवताभक्ताः यजन्ते श्रद्धयाऽन्विताः । तेऽपि मामेव कौन्तेय यजन्ति अविधिपूर्वकम्’ 'येप्यन्यदेवदाबक्ता: यजन्दे च्रत्तयान्विदा:। ते२पि मामेव कौन्देय यजन्दि अविदिबूर्वगम्' ऎऩ्ऱ च्लोगत्तिलुम् अऱिविक्कप्पॆऱ्ऱदु। अडियडैवर्गळ् - आरात्यराक्कुगिऱार्गळ्। आरादऩत्तिलुळ्ळ कुऱ्ऱम् कुऱैयै नीक्क सेविक्किऱार्गळ्। अडि ऎऩ्ऱदाल् आबास मीमांसगरिऩ् कॊळ्गै तळ्ळप्पडुगिऱदु। सिल मीमांसगर् सॆय्द कलगत्ताले, 'तेवदैगळुक्कु मूर्त्तियिल्लै, प्रीदियिल्लै, पलऩळिक्क सक्तियिल्लै, कर्मङ्गळे पलऩळिक्किऩ्ऱऩ' ऎऩ्ऱु निऩैत्तु अऩुष्टिप्पवर् सिलर् उळर्। अवर्गळैक्कूड ऎम्बॆरुमाऩ् उबेक्षिक्कामल् वेदत्तिल् ऒरुवाऱुळ्ळ विच्वासत्तैक् कॊण्डु अऩुक्रहिक्किऱाऩॆऩ्ऱाल्, तेवदान्दरङ्गळ् उण्मैयिलिरुप्पदै अऱिन्दार्क्कुप् पलऩ् पॆऱप्पडुवदिल् संसयमेदु? ऎल्ला वऱ्ऱिऱ्कुम् विदि=सास्तिरविदि, ऎम्बॆरुमाऩ् तिरुवुळ्ळमे मुक्कियगारणम्। अन्द मीमांसगरैच् चार्न्दवर् विदिवाक्यङ्गळै मट्टुम् ऒरुवाऱु अऱिन्दवर्। तेवदैगळुक्कु उडल्, प्रीदि मुदलाऩवऱ्ऱै इसैन्दु अऩुष्टिप्पवर् विदिवाक्यङ्गळिऩ् अरुगिलुळ्ळ अर्त्तवादवाक्यङ्गळै ‘स एवैनं भूतिम् गमयति।’ तृप्त एव एनम् इन्द्रः प्रजया पशुभिः तर्पति’ ('स एवैनम् पूदिम् कमयदि।' 'त्रुप्त एव एनम् इन्द्र: प्रजया पसुबिस् तर्बयदि') युम् अऱिन्दवरावर्; ‘यदेव विद्यया करोति श्रद्धया उपनिषदा’ 'यदेव वित्यया करोदि च्रत्तया उबनिषदा' ऎऩ्ऱबडि उबनिषदर्त्तम् आराय्न्दु औबनिषद परमबुरुषऩै अऱिन्दु सॆय्बवरल्लर्। इङ्गु सर्वेच्वरऩ् ऒरुवऩै इसैन्द पिऱगु, वेऱु तेवदैगळैयुम् अवर्गळुक्कु प्रीदि, सक्ति मुदलाऩवऱ्ऱैयुम् कॊळ्ळामल् अदु विषयत्तिल् आबास मीमांसगरैत् तऴुवलामे ऎऩ्ऱ विऩाविऱ्कुम् विडैयाग वन्ददु अवरवरिऱैयवर् कुऱैविलर् ऎऩ्ऱदु।  
+इप्पडि तेवदान्दरङ्गळैत् तळ्ळुवदुबोल् इम्मैयिल् वाऴ्वुक्कुक् कारणमाऩ राजादिगळैयुम् इल्लै यॆऩ्ऩलाम्। इप्पडि ऒरुवर् मऱ्ऱॊरुवरै इल्लैयॆऩ्ऩ उलगमे इल्लैयाम्। पूऩै कण् मूडिऩाल् पूलोगम् अस्तमिक्कुमो? प्रत्यक्ष प्रमाणत्तिऱ्कु विरोदम् वरुवदाल् लौगिग प्रबुक्कळै इसैय वेण्डुमॆऩ्ऩिल्, तेवदैगळ् विषयत्तिलुम् प्रत्यट्चत्तैक् कूऱ मुऩ्वरुम् महाऩ्गळ् पलर् उळर्। वेदमे कण्। अदऩाल् पार्त्त पिऱगु अवर्गळै इल्लैयॆऩ्ऩ वॊण्णादु। आगैयाल् अव् इऱैयवर् वॆऱुम् सॊल् मात्तिरमऩ्ऱि इऱैयवरे यावर्। 'अवर्गळुक्कु उडल् उण्डागिल् ओरिडत्तिल् वन्दिरुक्कुम्बोदु वेऱिडत्तिल् अळिक्कुम् हविस्सै ऎप्पडि पॆऱुवर्। उडलेयिल्लै ऎऩ्ऱाल् ऎङ्गुमे पॆऱमुडियादु। पॆऱ्ऱु पुसिक्कादबोदु प्रीदियेदु? आगवे पलऩळिप्पदुमिल्लै' यॆऩ्बदु कुयुक्तिवादमाम्। अवर्गळुक्कु ऒऩ्ऱिलुम् कुऱै विल्लै। पल उडल् कॊण्डु ऎल्लाम् सॆय्वर्; ओरिडत्तिले इरुन्दुम् सॆय्वरॆऩ्ऱबडि। आऩाल् अन्दर्यामियिऩ् सङ्गऱ्पमिऩ्ऱि ऒऩ्ऱुम् सॆय्य इयलार्। आगैयाल् इवर्गळै कोबुरन्दाङ्गि, ऐयऩ् पाऴि, याऩै, कुदिरै ऎऩ्ऱदु (ऐयऩ्बाऴि सास्ता ऎऩ्ऱ ऐयऩारिऩ् इडम्। अङ्गुळ्ळ प्रदिमै पोर् मुदलियऩ सॆय्युमो)। कुऱैविलर् ऎऩ्बदऱ्कुम् ऎम्बॆरुमाऩै आरादित्ताल् ऎव्वळवु पलऩो, अव्वळवु पलऩैयुम् अवरे अळिप्पर् ऎऩ्बदु पॊरुळल्ल। अदु सास्त्रत्तिऱ्कु मुरणाऩदु। आगैयाल् कीऴ्च्चॊऩ्ऩबडियाम्। अऩ्ऱि, ‘क्षिप्रं हि मानुषे लोके सिद्दिः भवति कर्मजा’ क्षिप्रम् हि मानुषे लोगे सित्ति: पवदि कर्मजा' ऎऩ्ऱबडि अवर्गळ् आसुदोषर् - ऎळिदिल् सन्दोषप्पडुगिऩ्ऱवर्। आगैयाले अवर्गळुक्कु प्रीदियिलो पलऩळिक्क विरैवदिलो कुऱैवु किडैयादु। इक्कुऱैवु सिलर् विषयत्तिले नम् इऱैवऩुक्कु इरुन्दालुम् इरुक्कुम्। एऩॆऩिल्, इवऩ् हिदैषियेयऩ्ऱि प्रियैषियल्लऩ् - ऎऩ्ऱदुमाम्। ‘अवरवरिऱैयवर्' ऎऩ्ऱदाले नमक्कु इऱैयवर् अल्लरॆऩ्ऱदायिऱ्ऱु। इदऱ्कु अन्दन्द इऱैयवर् ऎऩ्ऱ पॊरुळुमाम्। अप्पोदु इऱैयवरॆऩ्ऱदु अवर्गळुक्कुळ्ळ सक्तियै इल्लैयॆऩ्ऩ वॊण्णादॆऩ अऱिविक्कवाम्। अवरवर्क्कु इऱैयवराऩवर् ऎऩ्ऱ पॊरुळिलेये अर्त्त पुष्टियुण्डु।  
+मेले इऱैयवर् ऎऩ्ऱु पॊदुविले सॊऩ्ऩदाल् ऎल्लोरुक्कुम् ऎम्बॆरुमाऩ् इऱैयवऩ् ऎऩ्ऱदायिऱ्ऱु। मुऩ् पासुरत्तिले, 'बहु स्याम्' ऎऩ्ऱ पहुत्वत्तै निऩैत्तु अवर् ऎऩ्ऱु पऩ्मैयैक् कॊण्डदु। इङ्गु पल इऱैयवर्क्कुम् आरात्यऩ् ऎऩ्ऱु सिऱन्द मदिप्पैक् कॊण्डुम् इऱैयवऩ् ऎऩ्ऩामे इऱैयवर् ऎऩ्ऱदु। नाऩ्गामडियिल् तेवदैगळ् वैष्णव महाक्रदुविऩ् अऩुष्टाऩ मूलमाग प्रबुत्वत्तैप् पॆऱुम्बडि निऱ्पदुम्, अदऩ् मूलम् इन्द अदिगारिगळ् अवर्गळिडम् पलऩ् पॆऱुम्बडि निऱ्पदुम्, आरादिक्कप्पट्ट तेवदैगळ् ऒऴिन्दाल् कूड विदिवऴियागवे इवर्गळ् तऩ्ऩिडमिरुन्दे पलऩ् पॆऱुम्बडि ऎम्बॆरुमाऩ् साच्वदमाग निऱ्पदुमॆल्लाम् कॊळ्ळप्पडुम्। श्री तेसिगऩुम् तयासदगत्तिले, 'क्षणविलयिनां शास्त्रार्थानां फलाय निवेशित् पितृसुरगणे निर्वेशात् प्रागपि प्रलयं गते । अधिगतवृषक्ष्माभृन्नाथाम् अकालवशंवदां प्रतिभुवमिह व्याचख्युस्त्वां कृपे निरुपप्लवाम् ॥' ऎऩवरुळिऩार्। इप्पडि इवर् 'अहं हि सर्वयज्ञानां भोक्ता च प्रभुरेव च' ऎऩ्ऱबडि राजाविऩ् सट्टैमेल् मालैयैप् पोट्टाल् राजा उवप्पदु पोल् अवर्गळुक्कुच् चॆय्वदैक् कण्डे ताऩ् उवन्दु पलऩळिप्पदाले अदिगारिगळ् पलऩ् पॆऱ्ऱु विडुगिऱबडियाल् अन्द तेवदैगळ् पलऩळिक्कामल् एय्त्तार्गळॆऩ्ऱु ऒरु कुऱै सॊल्ल वऴियिल्लैयागैयालुम् अवर्गळ् कुऱैवु इलरॆऩ्ग। इङ्गे इरामडमूट्टुवारैप् पोले मुगम् तोऱ्ऱामे निऩ्ऱु नडत्तुगिऱाऩॆऩ्ऱु ऒरु त्रुष्टान्दम् सॊऩ्ऩदैक् कॊळ्ग। तायिऩिडम् कोबित्तु उण्णामल् वॆळिक् किळम्बिऩ पिळ्ळै इरात्तिरि मडत्तिले तङ्गिऩदैक् कण्ड ताय्, ताऩ् नेरिल् कॊण्डु कॊडुत्ताल् उण्णाऩ्, वॆळियेऱुवाऩ् ऎऩ्ऱु अञ्जि ऊणै मडत्तु अदिगारि मूलम् कॊडुक्क पिळ्ळै मडत्तार् तामे कॊडुत्तदाग निऩैत्तिरुक्कुमा पोले इरुप्पदिङ्गॆऩ्ऱदु अदऩ् पॊरुळ्। (५)
+</details>
 </details>

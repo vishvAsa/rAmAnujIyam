@@ -2,3 +2,155 @@
 title = "+०३ पत्तुडैयडि यवर्"
 +++
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>द्रमिडोपनिषत्-सङ्गतिः (वादिकेसरिः)</summary>
+
+दूर-स्थम् अप्य् अथ मुनिः कमला-सहायम्  
+ऐच्छैः समुद्भव-शतैः **सुलभी-भवन्तम्** ।  
+**आख्याय** भक्तिम् अपि तत्र **विधाय** तस्य  
+सेवाम् **चकाङ्क्ष** करण-त्रयतस् तृतीये ॥ १-३
+</details>
+
+<details><summary>आऱायिरप्पडि - प्रवेशम्</summary>
+
+[सर्वेश्वरऩै अदिनीसऩाऩ सेदऩऩ् आच्रयिक्कुम्बडि ऎङ्ङऩेयॆऩ्ऩिल् अडियार्गळिडत्तिल् अवऩुक्किरुक्कुम् सौलप्य कुणत्तै ऎण्णि अरुळिच्चॆय्गिऱार्।]
+</details>
+
+<details><summary>पऩ्ऩीरायिरप्पडि - प्रवेशम्</summary>
+
+**प –** मूऩ्ऱान्दिरुवाय्मॊऴियिल् – मुदल् तिरुवाय्मॊऴियिल् पत्ताम्बाट्टिले “नीर्दॊऱुम्बरन्दुळऩ्” ऎऩ्ऱु नारायण शप्तार्त्तत्तै सूसिप्पिक्कैयालुम्, कीऴिल् तिरुवाय्मॊऴियिल् पत्ताम्बाट्टिल् “वण्बुगऴ्नारणऩ्” ऎऩ्ऱु नारायणशप्तवाच्यदैयैच् चॊल्लुगैयालुम्, “तत्वम् नारायणःपरः” ऎऩ्ऱुम्, “त्येयो नारायणस्सदा” ऎऩ्ऱुम् सकलशास्त्रनिष्कृष्टमाऩ क्रमत्तिले तत्वहितङ्गळ् नारायणऩे ऎऩ्ऱदायिऱ्ऱु; इप्पडि परऩाऩ नारायणऩ् पजनीयऩामिडत्तिल् पजनसौकर्यावहमाऩ शुबाश्रयत्तुक्कु एकान्तमाऩ अवतारप्रयुक्त सौलप्यत्तै प्रकाशिप्पिक्कैक्काग तदुबबादगमाऩ नवनीद सौर्याबदानत्तैयुम्, अवतारकृत सौलप्यत्तिऩुडैय औज्ज्वल्यगरत्वत्तैयुम्, अवताराश्चर्यत्तिऩुडैय तुरवबोगत्वत्तैयुम्, अवतारकृतरूप नामङ्गळिऩुडैय अबरिच्चेत्यदैयैयुम्, सुलबऩाऩवऩुडैय पजनत्तुक्कु उण्डाऩ प्रामाणिगत्वत्तैयुम्, अवतारत्तिलुम् त्रिमूर्त्तिसाम्यम् विवेकिक्कै अरिदॆऩ्ऩुमिडत्तैयुम्, अदिऩुडैय विवेकप्रकारत्तैयुम्, विवेकित्तु पजित्तवऩुडैय विरोदिनिवृत्तियैयुम्, पजनीयऩुडैय साजात्यनिबन्दनमनःक्षोबगरत्वत्तैयुम्, अवताराश्चर्यम् अदिगहनमॆऩ्ऩुमिडत्तैयुम् उबदेशित्तु, एवंविदऩाऩ ईश्वरऩै नाऩ् अनुबविक्कप्पॆऱुवदे! ऎऩ्ऱु प्रीदराय्, सर्वप्रकारत्तालुम् अनुबविक्क उपक्रमिक्किऱार्।
+</details>
+
+<details><summary>ईडु (३६०००-पडि) - प्रवेशम्</summary>
+
+<details><summary>ईडु (मणिप्रवाळम्) - प्रवेशम्</summary>
+
+**ईडु** – सर्वस्‑मात्परऩॆऩ्ऱार् मुदल् तिरुवाय्मॊऴियिल्। परऩागैयाले भजनीयऩॆऩ्ऱार् इरण्डाम् तिरुवाय्मॊऴियिल्। “भजियुङ्कोळ् ऎऩ्ऱु पलगालुम् अरुळिच्चॆय्यानिऩ्ऱीर्; इरुगैमुडवऩै ‘आऩैयेऱु’ ऎऩ्ऱाल् अवऩाले एऱप्पोमो? अप्पडिये सर्वेश्वरऩाय् अवाप्तसमस्तकामऩायिरुक्किऱ अवऩै इन्द क्षुद्रऩाऩ संसारिसचेतनऩाले पऱ्ऱप्पोमो?” ऎऩ्ऩ; ‘अव्वाऩै ताऩे अव्विरुगैमुडवऩुक्कुम् एऱलाम्बडि पडिन्दुगॊडुक्कुमऩ्ऱु एऱत्तट्टिल्लैये; अप्पडिये इस्संसारि सचेतनऩुक्कु भजिक्कलाम्पटि अवऩ् तऩ्ऩैक् कॊडुवन्दु ताऴविट्टु सुलभऩामाकिल् इवऩुक्कु भजिक्कत्तट्टिल्लैये!’ ऎऩ्गिऱार्।
+
+ अवतारन्दऩ्ऩिल् वन्दाल्, भाग्यहीनर्क्कु सजातीयप्रतिपत्तिबण्णि अनर्थप्पट्टुप् पोगवुमाय्, भाग्याधिकर्क्कु “अरियऩॆळियऩागप् पॆऱ्ऱोमे!” ऎऩ्ऱु आश्रयिक्कलाम्बडि इरण्डुक्कुम् पॊदुवायिऱेयिरुप्पदु; “सर्वेश्वरऩ् अरियऩॆऩ्ऱाल् संसारत्तिल् आळ् पऱ्ऱादॆऩ्ऱु अवऩॆळिमैयै उपपादित्तुक्कॊण्टु पोन्दोम्; अदुदाऩे इवर्गळुक्कु ‘इत्तऩैयॆळियऩो’ ऎऩ्ऱु विडुगैक्कु उडलायिऱ्ऱु; अव्वॆळिमैदाऩे आदरिक्कैक्कु उडलायिऱ्ऱदु उमक्कॊरुवरुक्कुमेयिऱे” ऎऩ्ऱु ऎम्बारैप् पार्त्तु उडैयवर् अरुळिच्चॆय्दरुळिऩाराम्।
+
+ सिल धार्मिकर् एरिगल्लिऩाल् सेऱ्ऱिले तलैयै नॊऴुन्दिप् पट्टुप्पोगानिऱ्पर् सिलर्। विडायर् अदिले मुऴुगि विडाय् तीर्न्दु पोगानिऱ्पर्गळ्; विळक्कै एऱ्ऱिऩाल् अदिले विट्टिलॆऩ्ऱु सिल पदार्थङ्कळ् विऴुन्दु मुडिन्दु पोम्; सिलर् अदिऩॊळियिले जीवियानिऱ्पर्गळ्। ‘वचेतनल् विळक्’(पॆरिय तिरुमॊऴि ⁴–³-८)किऱे; इवऩ्दाऩ् ‘आयर् कुलत्तिऩिल् तोऩ्ऱुमणिविळक्’ (तिरुप्पावै-५) किऱे। ‘वॆङ्गदिरोऩ् कुलत्तुक्कोर् विळक्’(पॆरुमाळ् तिरुमॊऴि १०-१)किऱे।
+
+ अवऩ्दाऩ् ‘अऩ्ऱिय वाणऩायिरन्दोळुम् तुणियवऩ्ऱु आऴि तॊट्ट’ (पॆरिय तिरुमॊऴि ⁴–³-८)तुम् इप्पडि वन्दु अवतरित्तु सुलभऩाऩ निलैदऩ्ऩिलेयिऱे।
+अप्पडिये शिशुपालादिकळ्, पूदना शगड यमळार्जुनादिकळुक्कु ऎदिरिट्टु मुडियवुमाय्, अनुकूलित्तु उज्जीविप्पार्क्कु उज्जीविक्कवुमायायिऱ्ऱु अवतारन्दाऩिरुप्पदु। पलगालुम् “अवऩै भजियुङ्कोळ्” ऎऩ्ऩानिऩ्ऱीर्; कण्णाले कण्डालल्लदु भजिक्क विरगिल्लै; भजित्तालल्लतु काण विरगिल्लै; आऩबिऩ्बु आश्रयिक्कुम्बडि ऎङ्ङऩे यॆऩ्ऩ; “तस्मिन् दृष्टे परावरे” ऎऩ्ऱुम्, “विशदे तदनन्तरम्” ऎऩ्ऱुम् सॊल्लुगिऱबडिये सिल वरुत्तत्तोडे काट्चियाय्त् तलैक्कट्टुम् साधनभक्तियैयऩ्ऱु इङ्गुच् चॊल्लुगिऱदु; काणवेणुमॆऩ्ऩुम् आशालेशमुडैयार्क्कु अवऩ् ऎळियऩाम्बडियैयायिऱ्ऱु।
+
+ सर्वाधिकऩ् ताऴनिऱ्कुमऩ्ऱु निवारगरिल्लै। “बहूनि मे व्यदीदानि” ऎऩ्गैयाले अवतारन्दऩ्ऩिल् पुरैयिल्लै; इच्छैताऩे युण्डे; इदुदऩ्ऩै अवतार रहस्यत्तिले ताऩुम् अरुळिच्चॆय्दाऩिऱे – “जन्म कर्म स मे दिव्यम्” ऎऩ्ऱु।
+“ऎऩ्ऩुडैय जन्मङ्गळ् कर्ममडियागवऩ्ऱु, इच्छैयटियाकवायिरुक्कुम्; नाम् पिऱवानिऱ्कच्चॆय्दे पिऱवामैयुम् किडक्कुम्; ताऴ निऩ्ऱ निलैयिले मेऩ्मैयुम् किडक्कुम्; अप्राकृत संस्थानत्तै इतर सजातीयमाक्कि वन्दु पिऱप्पुदोम्; इवऱ्ऱिले ऒऩ्ऱैयऱिन्दवर्गळुक्कुप् पिऩ्ऩै जन्ममिल्लै; नाऩुम् पिऱन्दु अवर्गळुम् पिऱक्कवेणुमो? ईरिऱैयुण्डो?” ऎऩ्ऱु अवऩ् चतुर्थाध्यायत्तिले अरुळिच्चॆय्दबडिगळै उबजीवित्तुक्कॊण्डु “रामकृष्णाद्यवतारङ्कळैप् पण्णिक्कॊण्डु सुलभऩाम्; आऩबिऩ्बु आश्रयणम् कूडुम्; आश्रयियुङ्गोळ्” ऎऩ्गिऱार्।
+
+ अवतारङ्गळै मुऩ्ऩोट्टुक्कॊण्डु, अवतारङ्गळिलुम् नीर्मैक्कु ऎल्लैयाऩ कृष्णावतारत्तिले इऴिन्दु, अदुदऩ्ऩिलुम् परत्वत्तोडु ऒक्कच् चॊल्लाऩ निलैगळैक् कऴित्तु, नवनीदसौर्य नगरक्षोभत्तिले अगप्पट्टु इळमणऱ्पाय्न्दु, “ऎत्तिऱम्” ऎऩ्ऱु मोहित्तुक्किडक्किऱार्; परत्वत्तै अनुसन्धित्तार्, तॆळिन्दिरुन्दु परोपदेशम् पण्णिऩार्; सौलभ्यत्तै अनुसन्धित्तार्, “ऎत्तिऱम्” ऎऩ्ऱु मोहित्तुक् किडक्किऱार्।
+</details>
+
+<details><summary>ईडु (संस्कृत-हिन्दी-अनुवादः) - प्रवेशम्</summary>
+
+<details><summary>दशकावतारिका - ३</summary>
+
+सर्वस्मात् पर इत्य् अवोचत् प्रथम-दशके; परत्वाद् भजनीय इत्य् अवोचत् द्वितीय-दशके; ननु भजतेति बहुकालं वदसि, उभय-हस्त-विकलः 'गजम् आरुह' इत्य् उक्तः कथम् आरोहेत् ? तथा सर्वेश्वरम् अवाप्त-समस्त-कामम् अयं क्षुद्रः संसारि-चेतनः कथम् आश्रयेत ? इति चेत्, स गज एव तद्-उभय-हस्त-विकलो यथाऽऽरोहेत् तथा नम्री भवति चेद् आरोहणे ऽवरोधो नास्ति; तथास्य संसारि-चेतनस्य भजन-योग्यत्वाय स स्वात्मानं नम्रीकृत्य सुलभो भवति चेद् अनेन भजने ऽवरोधो नास्तीत्य् आह । अवतार-प्रस्तावे भाग्य-हीनानां सजातीय-प्रतिपत्त्या अनर्थ पर्यवसानं भवेत्, भाग्याधिकानां दुर्लभः सुलभो जातः खल्व् अस्माकम् इति आश्रयणीयता भवति, अतो ऽवतार उभय-साधारणः । 'सर्वेश्वरो दुर्लभ' इत्य् उक्तौ संसारे ऽधिकारी नास्ति, 
+
+[[P68]]
+अतस् तत्-सौलभ्यम् उपपादयाम; तदैव एतेषाम् 'अयं सुलभः' इति त्याग-निदानं जातम् ; तदेव सौलभ्यम् आदर-निदानं जातं भवत एकस्यैवेति, गोविन्दाचार्यं प्रति रामानुजो ऽवदद् इति श्रुतम् । कैश्चिद् धार्मिकैः तटाके खनिते, कर्दमे मस्तकं प्रवेश्य नश्यन्ति केचन; परिश्रान्ताः स्नात्वा तत्र श्रमं निवर्तयन्ति; दीपे प्रज्वालिते पतङ्गा इव केचन पदार्था निपत्य नश्यन्ति; केचन तत्-प्रकाशे जीवन्ति; 'वेद-शोभन-दीपः' (तिरुमु॰ ४.३.८) खल्व् अयम् । 'गोप-कुले आविर्भवत्-सुन्दर-दीपः' (तिरुपा॰ ५); 'तीक्ष्ण-प्रभस्य कुलस्यैक-दीपः' (पेरुमा॰ तिरु॰ १०.१) खलु । स च 'अमित्र-बाणासुर-सहस्र-स्कन्धान् छेत्तुं तदा सुदर्शनम् अस्पृशत्' (तिरुमु॰ ४.३.८.) एतादृशावतारे सुलभ-स्थितौ; तथैव शिशुपालादीनां पूतना-शकट-यमलार्जुनादीनां च प्रातिकूल्येन नाश-हेतुः, आनुकूल्येन जीवतां जीवन-हेतुश् चावतारो ऽजनि । बहुकालं तं भजतेत्य् अवादीः; नेत्राभ्याम् अदर्शने भजनोपायो नास्ति; भजनं विना दर्शनोपायो नास्ति; एवं सति कथम् आश्रयस् सम्भवति ? इति चेत्, 'तस्मिन् दृष्टे परावरे' (मुं॰ २.२.८) इति 'विशते तद्-अनन्तरम्' (गी॰ १८.५५) इति चोक्त-प्रकारेण कश्चित् प्रयासेन दर्शने पर्यवस्यन्ती साधन-भक्तिर् नात्रोच्यते; द्रष्टुम् आशा-लेशवतां तस्य सौलभ्यम् उच्यते । सर्वाधिको नैच्ये तिष्ठति चेन् निवारको नास्ति; 'बहूनि मे व्यतीतानि' (गी॰ ४.५) इत्य् उक्तत्वाद् अवतारे विप्रलम्भो नास्ति; इच्छा अस्ति; अमुम् अर्थम् अवतार-रहस्ये स्वयम् एवावोचत् । 'जन्म कर्म च मे दिव्यम्' (गी॰ ४.९) मम जन्मानि न कर्म-हेतुकानि, किन्तु इच्छा-प्रयुक्तानि । अस्माकं जायमानानाम् अपि जन्माभावो ऽप्यस्ति; सौलभ्यावस्थायां परत्वम् अपि तिष्ठति; अप्राकृत-संस्थानम् इतर-सजातीयं कृत्वा जायामहे; एतेष्व् एकं जानताम् अपि पुनर्जन्म नास्ति; मयि जायमाने ते ऽपि जायन्ते किम् ? द्वीश्वरत्वम् अस्ति किम् ? इति चतुर्थाध्याये तद्-उक्तान् प्रकारान् उपजीव्य, राम-कृष्णाद्य् अवतारान् कृत्वा सुलभो भवति तथा सत्य् आश्रयणं सम्भवेत्; आश्रयतेत्य् आह । अवतारान् पुरस्कुर्वन् पुरस्कुर्वन्न् अवतारेषु सौलभ्यावधि-भूते कृष्णावतारे ऽवगाह्य तत्रापि परत्वेनैक-कोटौ वक्तुं योग्यानवस्था-विशेषान् विहाय, नवनीत-चौर्य-नगर-क्षोभयोर् अवरुद्ध आर्द्र-हृदयः कीदृशो ऽयमिति मुह्यति; परत्वानुसन्धान-काले वैशद्यं प्राप्तः परोपदेशम् अकरोत्, सौलभ्यम् अनुसन्धत्ते कीदृशो ऽयमिति मुह्यति ।
+
+[[P69]]
+
+</details>
+
+<details><summary>दशकावतारिका हिन्दी - ३</summary>
+
+भावार्थ - आल्वार श्रीशठकोप सूरि ने सहस्रगीति के प्रथम दशक में भगवान् के परत्व का वर्णन किया तथा द्वितीय दशक में उन्होंने संसारिचेतनों को प्रभु का आश्रय लेकर भजन करने की सलाह दी । इस पर जिज्ञासा हुई कि जिसप्रकार दोनों हाथों से विहीन व्यक्ति को 'हाथी पर चढ़ जाओ' कहने पर उसका चढ़ना सम्भव नहीं है, उसी प्रकार 'भगवान् का आश्रय लो' यह कहने पर भी समस्त साधन विहीन यह क्षुद्र मानव, उन परात्पर प्रभु का आश्रयण, किस प्रकार ले सकता है ? इसका समाधान करते हुए श्रीसूरि कहते हैं- यद्यपि दोनों हाथों से विकल पुरुष, हाथी पर नहीं चढ़ सकता, तथापि यदि हाथी स्वयं झुककर उसे चढ़ा ले तो वह चढ़ सकता है । उसी प्रकार संसारी जीवों के भजनयोग्य बनने के लिये वे प्रभु, स्वयं झुककर सुलभ हो जायें तब उनके भजन में कोई बाधा न होगी । अवतार प्रसङ्ग में भाग्यवान् भक्तजन, श्रीप्रभु के सौलभ्य का चिन्तन कर आनन्द विभोर हो जाते हैं; परन्तु भाग्यविहीन शिशुपालादि जैसे आसुरि प्रकृति वाले, उन्हें अपना सजातीय मानकर तिरस्कार कर अनर्थ को प्राप्त करते हैं । लोक में देखा जाता है कि- सबके उपयोग के लिये निर्मित तालाब में भाग्यविहीन मानव, डूबकर मर जाते हैं, किन्तु अन्यलोग उसमें स्नान कर अपनी थकान दूर करते हैं । तथा सबकी सुविधा के लिये जलाये गये दीपक में पतङ्गप्रभृति क्षुद्र जन्तु, जलकर मर जाते हैं, किन्तु अन्य लोग उसके सहारे जीवन-यापन करते हैं । यही न्याय, भगवद्गुणों के विषय में भी घटित होता है ।
+
+श्रीराम-कृष्णादि अवतार काल में भगवान् के परत्व एवं सौलभ्य - ये दोनों गुण, प्रकाशित होते हैं । सेतुबन्धन गोवर्धनोद्धारण, जटायु-पूतनामोक्ष आदि प्रसङ्ग' में परत्व प्रकाशित हुआ है, तथा माखनचोरी, दामोदर लीला आदि प्रसङ्ग, सौलभ्य के प्रकाशक हैं । परमात्मा में केवल परत्व ( सर्वेश्वरत्व) प्रकाशित होने पर उन्हें दुर्लभ समझ कर, कोई अधिकारी ही न मिलते; तथा केवल सौलभ्य भी तिरस्कार का हेतु बन जाता । अतः आश्रयण सौकर्य के लिए दोनों गुणों का प्रकाश अत्यावश्यक है । इसी निमित्त राम कृष्णादि अवतार लेकर वे प्रभु, अति सुलभ बनते हैं, जिससे आश्रयण भी सम्भव होता है ।
+भगवान् के परत्व का अनुभव, चिरकाल तक किया जा सकता है, जबकि कोमल चित्त रसिक भक्तों के लिए सौलभ्य का चिन्तन भी असह्य प्रतीत होता है । ऐसे भक्तों में अग्रगण्य श्री शठकोप सूरि, 'सहस्रगीति' के पूर्व दो दशकों में भगवान् के परत्व का अनुभव कर परोपदेश करते रहे; जबकि तृतीय दशक के आरम्भ में ही श्रीकृष्णावतार की माखन चोरी एवं दामोदर लीलारूपी सौलभ्य का अनुभव कर मूर्छित हो गये और छः महिने तक उसी व्यामोह में निमग्न रहे ।
+
+</details>
+</details>
+
+<details><summary>ईडु (Rangaswami en) - प्रवेशम्</summary>
+
+[[P360]]
+
+**Śrī Lakṣmī, the Goddess of Fortune**  
+**Homage to Śrī Rāmānuja, who is endowed with the grace of the Goddess Śrī Lakṣmī**  
+**Long Live, the Flowery Feet of Māṟaṉ**
+
+**THIRD DECADE (1.3)**
+
+**INTRODUCTION**
+
+**The greatness of the Lord Śrīman Nārāyaṇa’s saulabhyaguṇa**
+
+**The Lord Śrīman Nārāyaṇa is the simple to His devotees**
+
+Nammāḻvār, in the first decade has declared that, the Lord Śrīman Nārāyaṇa is supreme for all. He, in the second decade advised that, since the Lord is supreme, we, the sincere devotees have to worship Him. The Āḻvār, by proceeding, through this decade affirmatively explains the Lord’s saulabhyaguṇa ‘quality of easily approachability’[^1_3_1]. If asked the Āḻvār, ‘you are cheerfully guiding us to worship, shall it be possible for a lame person of two hands to climb an elephant?’, and ‘is it possible for an insignificant samsāri cetana[^1_3_2] to approach the Sarveśvaraṉ, who is the avāptasamastakāmaṉ?’. It is answered that, like an elephant itself facilitates the lame person of two hands, it is possible for him to claim. Like that, if the Lord, out of His saulabhyaguṇa becomes simple to this cetana, shall it not be possible for him to worship the Lord? So, to substantiate this argument, the Āḻvār through this decade amiably delineates the greatness of the Lord’s saulabhyaguṇa. If the argument is accepted, there is a question, ‘why all the cetanas do not attain the Lord by means of worshipping Him?’. It is answered that, the avatāras like Śrī Rāma, Śrī Kṛṣṇa, etc., are common to both unfortunates, such as those with bad karmas and those fortunate with good karmas. [[P361]] The unfortunates treat the avatāra as the normal human being and get ruined their life and the most fortunate, such as the great personalities, astonishingly thinking of the avatāra as, ‘we gained the supreme as simple and achieved the higher dignity in life and gained all the things to obtain the Lord!’. In this context, to understand His saulabhyaguṇa, Uṭaiyavar’s statement[^1_3_3] to Embhār[^1_3_4] is to be remembered. Uṭaiyavar piously affirmed, ‘if we emphasize the Lord’s supremacy, out of fear many people may go away from Him. On the other hand, if we describe the Lord Śrīman Nārāyaṇa’s saulabhyaguṇa to them, they may give up the worldly things and go behind Him. Anyhow, you only, by realizing the Lord’s simplicity, appropriately approached the Lord Śrīman Nārāyaṇa’.
+
+[^1_3_1]: Saulabhyaguṇa - the quality of simplicity.
+
+[^1_3_2]: Samsāri cetana - the ātma, which is revolving within the cycle of births and deaths.
+
+[^1_3_3]: It is the aitihya ‘tradition’ for the fact that, the Lord’s simplicity is cause for both degrading the life as well as achieving the higher status. The explanation starts from the sentence, ‘to understand His saulabhyaguṇa’.
+
+[^1_3_4]: Embhār - the śiṣya of Śrī Rāmānuja, Uṭaiyavar - Śrī Rāmānuja.
+
+**The Lord Śrīman Nārāyaṇa is the lake and the lamp to guide His devotees**
+
+Some kind hearted persons dig a lake[^1_3_5] for the goodness of public. But, some may drown into the lake and commit suicide by themselves. On the contrary, out of it, somebody may quench their thirst. When a lamp is lit, some fire flies may fall into the flame and die, but, somebody may benefit out of the light. If so and if asked, ‘does the Lord become as lake and light?’. As praised, ‘lotus pond’[^1_3_6], ‘with lakes and lovely groves’[^1_3_7], ‘the Lord who shines like a beacon in the Vedic chants’[^1_3_8], ‘the light of the cowherd clan’[^1_3_9] and ‘beacon of the lineage of kings of the solar race’[^1_3_10], the Lord Śrīman Nārāyaṇa is referred to as lake and lamp. If so, ‘is there any place, where the people with bad karma become ruined and people with good karma attained the higher status?’. It is answered. As venerated, ‘then in the yore to vanquish the thousand-armed [[Bāna|Bāṇa]], he wielded His gold discus’[^1_3_11], the Lord took very simple avatāra as the Lord Kṛṣṇa and killed the bad people. Like that, [[Śiśubāla|Śiśupāla]], Pūtanā, Śakaṭāsura, doubled maruta tree, etc., are fought with the Lord’s appropriate the avatāras and were destroyed. But, many good people like, Akrūrar, Mālākārar, etc., were uplifted to superior position by the avatāras of the Lord.
+
+[^1_3_5]: It is the example for the truth, ‘simplicity is cause for both degrading the life, as well as achieving the higher status’.
+
+[^1_3_6]: “Vācat taṭam” - TVM 8.5:1.
+
+[^1_3_7]: “Marakata maṇittaṭam” - TVM 10.1:8. In this context, Kambanāṭār’s following line shall be remembered. Marukkiḷar tāmarai vāca nāṇmalar nerukkiṭu taṭameṉa irunta nītiyāṉ ‘like a fragrant pool full of lotuses was Śrī Rāma with his lotus feet’ - Kambarāmāyaṇam: [[yuddha-kāṇda|Yuddha-Kāṇḍa]] 475.
+
+[^1_3_8]: “Vēṅkaṭa malaimēl mēviya vēta nal viḷakkai” - Periya Tirumoḻi 4.3:8.
+
+[^1_3_9]: “Āyar kulattiṉil tōṉṟum aṇiviḷakkai” - Tiruppāvai 5.
+
+[^1_3_10]: “Veṅ katirōṉ kulattukku ōr viḷakkāyt tōṉṟi” - Perumāḻ Tirumoḻi 10:1.
+
+[^1_3_11]: “Aṉṟiya vāṇaṉ āyiram tōḷum tuṇiya āḻi toṭṭāṉai” - Periya Tirumoḻi 4.3:8.
+
+**The Lord Śrīman Nārāyaṇa takes the avatāras to show Himself to His devotees**
+
+If someone asked Nammāḻvār, ‘you frequently[^1_3_12] guided me to worship the Lord, unless by identifying Him through eye, ‘does it possible [[P362]] to worship Him?’ and ‘unless by worshipping Him, we shall not see Him, then, within the contradictory situation, how it is possible to obtain Him?’. As quoted, ‘through the parabhakti, by perceiving the Lord Śrīman Nārāyaṇa, who possesses Brahmā and Śiva, who are all the higher than human beings as the Lord’s spiritual slaves, the passion, etc., from the mind has evaded’[^1_3_13] and ‘one shall comprehend the supreme personality as, ‘He is’ only through his devotional service and when one is in full consciousness of the supreme Lord with such devotional service, he shall enter into the kingdom of the God’[^1_3_14], the Āḻvār does not recommend the sādhana bhakti, which is difficult one to follow. But, he asserts that, if one has the negligible desire to see Him, the Lord, very simply appears before him. In this background, there is a question, ‘is it possible for the Lord supreme to become so simple for His devotee, who has the slightest aspiration to see Him?’[^1_3_15]. Here, it is to be known that, if the Lord wishes to become simple, nobody would stand before Him. If so, again, there is a question, ‘is it true that, the supreme descends to the world and gets avatāra?’. It is answered. As the Lord Kṛṣṇa announced, ‘both you and I have had many births, O Arjuna. You have forgotten them, while I remember them all, O Parantapa’[^1_3_16], it is discerned that, as the birth of Arjuna, so the Lord Śrīman Nārāyaṇa also in His capacity took the avatāras. As well as the avatāra of the Lord Kṛṣṇa is acceptable, so the birth of Arjuna is also an accepted truth. So, the God takes avatāras for the aspirant, who have even the slightest ambition to recognize Him. Hence, it is concluded that, since the Lord Śrīman Nārāyaṇa is so simple, by all means it is very much easy for the devotee to worship Him.
+
+[^1_3_12]: The word, ‘frequently’ means the verses that appear in the previous decade: “vīṭu ceymiṉ” (TVM 1.2:1), “iṟai cērmiṉ” (1.2:3), “an nalam pulku” (1.2:4) and “iṟai paṟṟē” (TVM 1.2:5).
+
+[^1_3_13]: “Bhidyate hṛdaya granthiś chidyante sarvasamśayāḥ/ kṣiyante cāsya karmāṇi tasmin [[dāṣṭe|dṛṣṭe]] parāvareḥ//” - [[Muṇṭaka|Muṇḍaka]] Upaniṣad. Vide: Bhagavadviṣayam, vol. 1B, (1999), op.cit., p. 451.
+
+[^1_3_14]: “Bhaktyā māmabhijānāti yāvān yaś cāsmi tattvataḥ/ tato mām tattvato jñātvā viśate tadanantaram//” - Bhagavad Gītā 18:55.
+
+[^1_3_15]: The Commentator, by thinking of the verse, pattu uṭai aṭiyavarkku [[eḷyavaṉ|eḷiyavaṉ]] ‘the Lord is easy to reach by devotees through love’ (TVM 1.3:1) points out as, ‘who has the slightest aspiration’.
+
+[^1_3_16]: “Bahūni me vyatītāni janmāni tava cārjuna// tānyaham veda sarvāṇi na tvam vettha parantapa//” - Bhagavad Gītā 4:5.
+
+**The Lord Śrīman Nārāyaṇa’s avatāra is easy to approach**
+
+If asked, ‘Arjuna took birth because of his law of karma, then, what would be the reason for the avatāra of the Lord?’. The answer is that, He takes the avatāra, out of His supreme desire only. In the text, Avatāra Rahasya, the Lord Śrīman Nārāyaṇa Himself conveyed this message through His own words as, ‘He also’[^1_3_17] As the Lord Kṛṣṇa declares, ‘those who understand the divine nature of my birth and activities’[^1_3_18], the Lord’s births and His activities are divine in nature. In other words, the Lord’s avatāra is not out of karma, but, out of His sheer desire only. In this context, it is [[P363]] to be recognized that, even when the Lord takes births with simplicity, they do not make Him change, i.e., even within the simple forms, His supremacy remains with Him only[^1_3_19]. Moreover, the Lord takes avatāra by making the aprākṛtasamasthānam into different sajātīyam[^1_3_20]. In this aspect, it is to be realized that, if one knows the secret of the God’s avatāra, he will not take birth within the material world. In this place, the Commentator humorously avers the words of the Lord, ‘does it necessary for them to take births, even after my birth, because My birth is only to eradicate their births and there are no two kings’[^1_3_21]. Thus, the Āḻvār sincerely advises us as, ‘the Lord, out of His simplicity descends into avatāra as Śrī Rāma, Śrī Kṛṣṇa, etc., and, since it is easy for the aspirants to approach, you also, by accepting the facts of Bhagavad Gītā as supreme principles as well as reliable means for the final emancipation, just approach and obtain the Lord Śrīman Nārāyaṇa’.
+
+[^1_3_17]: In the phrase, ‘he also’, the word, ‘also’ (tāṉum)’ represents the great saints like Śrī Parāśara, etc.
+
+[^1_3_18]: “Janma karma ca me divyamevam yo vetti tattvataḥ/ tyaktvā deham punarjanma naiti māmeti soarjuna//” - Bhagavad Gītā 4:9.
+
+[^1_3_19]: Here, the following line of Paripāṭal shall be compared. Mutaṉmuṟat iṭaimuṟai kaṭaimuṟai toḻiliṉ piṟavāp piṟappilai, piṟappittō rilaiyē ‘You perform the work of [[reation|creation]], sustenance and destruction! There is not a birth that you have not been through! There is none who gave birth to you’ - Paripāṭal 3:71-72.
+
+[^1_3_20]: Aprākṛtasamasthānam - the holy śarīra which is not having the relation with prakṛti. Sajātīya - the state of association with other classes of the existence.
+
+[^1_3_21]: In this context, the phrase, ‘there are no two kings’ refers to the fact that, for a nation, there is only one king and there wouldn’t be two kings. The phrase stresses the specialty of the Lord’s avatāra.
+
+**Nammāḻvār merges with the Lord Śrīman Nārāyaṇa through His saulabhyaguṇa**
+
+The Commentator, after elaborately delineated the above said truth, by critically questioning, ‘when does the Āḻvār start to teach others? and what would be the reason for his mental agitation?’, further proceeds his commentation. Nammāḻvār, at the first, by thinking of the generosity of avatāras[^1_3_22] and by enjoying the Kṛṣṇāvatāra as the pinnacle of saulabhya[^1_3_23], he pleasurably stated that, Kṛṣṇāvatāra is superior to the Lord’s paratva. Then the Āḻvār, by not giving much importance to the Lord’s supremacy, but, to the saulabhyaguṇa of Kṛṣṇāvatāra, he has fully focused his attention on nagarakṣobhā due to His navanītacaurya[^1_3_24]. While thinking of the incident, Nammāḻvār with tender heart[^1_3_25], became mesmerized within the act of the Lord Kṛṣṇa’s butter theft. Eventually he became speechless. Finally, there is a question to the Āḻvār, ‘if it is accepted the discussion, does the Lord’s saulabhyaguṇa attracts the devotee than His paratva?’. As answer, in the first decade, he enjoys the paratva of the Lord and in the second decade, he with clearcut thinking, taught about the greatness of the Lord’s paratva quality to others. Then, while he starts to think about the Lord’s saulabhyaguṇa through this decade, immediately he bewildered and fainted. It implies that, by thinking of the Lord’s saulabhya as, ‘what [[wounder|wonder]] it is!’, he absolutely infatuated with the qualities themselves[^1_3_26].
+
+[^1_3_22]: In this place, ‘by thinking of the generosity of avatāras’ means the mode of approach of, ‘analyzing the importance and the background of avatāras’.
+
+[^1_3_23]: The description, ‘by enjoying the Kṛṣṇāvatāra as the pinnacle of saulabhya’ elucidates the end point of the Lord’s simplicity.
+
+[^1_3_24]: ‘Nagarakṣobhā - the disturbance in the town. Navanītacaurya - the butter theft.
+
+[^1_3_25]: The Commentator, by putting the Tamiḻ word, ‘ iḷamaṇaṟpāytal ‘the state of possessing the kind heart’ specifies the Āḻvār’s tender heart’.
+
+[^1_3_26]: In the context, it is accepted that, saulabhya will be attractive force than the paratva for the aspirants to obtain the Lord.
+
+[[P364]]
+</details>
+</details>
+</details>

@@ -68,4 +68,213 @@ that are like flowers that drip with honey:
 
 आळ्वाररु हेळुत्तारॆ- श्रीदेवियन्नु ऎदॆयल्लिट्टुकॊण्डिरुव माधवने, कुब्जॆय गूनन्नु निवारिसिद परमोपकारिये, गोविन्द, बानॆल्लवू तुम्बि बॆळगुव ज्योतिये, इन्द्रनीलमणिवण्णने, दुष्टनिग्रहमाडुववने, मधुसूदना, जेनुतुम्बि अरळिसुन्दरवागिरुव निन्न पादकमलगळन्नु नानु सेरिकॊळ्ळुवन्तॆ ननगॆ कृपॆ माडु. नानु कडुपापि\!
 </details>
+
+<details><summary>आऱायिरप्पडि (तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ्)</summary>
+
+(माऩेय् नोक्कि) इप्पडि ऎम्बॆरुमाऩुडैय सौशील्यत्ताले आऴ्वार् वशीकृतरायिरुक्कच्चॆय्दे, पिऩ्बुम् ताऩे सॆऩ्ऱु संश्लेषिक्किल् इवर् पण्डु पोले तम्मुडैय अनर्हतानुसन्धानत्ताले अगलुवर्। इवर् तामे नम्मोडे संश्लेषिक्कवेणुम् ऎऩ्ऱु अपेक्षित्तु, पदऱिऩाल् पिऩ्ऩै अवरोडे संश्लेषिक्कैक्कागुम् ऎऩ्ऱु एऱवाङ्गियिरुक्क, इवरुम् अवऩै अपेक्षिक्किऱार्। ऎङ्ङऩे ऎऩ्ऩिल्; लक्ष्मीकटाक्षतत्संश्लेषैकभोगऩागैयाले “माधवऩ्” ऎऩ्ऩुम् तिरुनामत्तैयुडैयऩायिरुन्दु वैत्तु, आश्रितपरित्राणार्थमाग मनुष्यसजातीयऩाय् वन्दु पिऱन्दरुळि, आश्रितर् पक्कलुळ्ळ अवद्यम् पारादे अवर्गळै विषयीकरित्तु, पिऩ्ऩै तद्गतदोषङ्गळैप् पोक्कुम् स्वभावऩाय्, तिर्यग्योनिगतजन्तुक्कळुक्कुम् रक्षकऩाय्, स्वतेजस्सिऩाले आपूरितमाऩ निखिलभुवनङ्गळैयुम् तिरुनाट्टैयुम् उडैयैयाय्, निर्मलमाय् रमणीयमाऩ दिव्यरूपत्तै उडैयैयाय्, आश्रितविरोधिनिरसनस्वभावऩायिरुन्दवऩे!, उऩ् तेऩे मलरुम् तिरुप्पादत्तै विऩैयेऩ् सेरुमाऱु अरुळाय्” ऎऩ्गिऱार्। ५।
+</details>
+
+<details><summary>ऒम्बदिनायिरप्पडि (नञ्जीयर्)</summary>
+
+**माऩेय् नोक्कि मडवाळै मार्विल् कॊण्डाय् मादवा\*  
+कूऩे सिदैय उण्डैविल् निऱत्तिल् तॆऱित्ताय् कोविन्दा\*  
+वाऩार् सोदि मणिवण्णा मदुसूदानी यरुळाय्\*उऩ्  
+तेऩे(य्) मलरुम् तिरुप्पादम् सेरु माऱु विऩैयेऩे**
+
+**अव--** अञ्जाम् पाट्टिल् – इप्पडि इसैन्द आऴ्वार् – “सडक्कॆऩ मुगङ्गाट्टप् पऴैयबडिक्के अगलुवर्; इवर् तामे अर्थिक्कुन्तऩै युम् सॆल्ल मुगङ्गाट्टादे निऱ्पोम्” ऎऩ्ऱु ऎम्बॆरुमाऩ् पेरनिऱ्क, “मीण्डु उऩ् तिरुवडिळिले सेर्त्तु अडिमै सॆय्युम्बडि पार्त्तरुळ वेऩुम्” ऎऩ्ऱु प्रार्थिक्किऱार्।
+
+**व्या--** (माऩेय् ऎऩ्ऱु तॊडङ्गि) माऩिऩ् नोक्कुप्पोले मुग्धमाऩ नोक्कैयुडैय पॆरिय पिराट्टियारैत् तिरुमार्बिले उडैयैयागैयाले ‘माधवऩ्’ ऎऩ्ऩुम् तिरुनामत्तै मुख्यमाक उडैयैयाय्, अनुलेपदायिनियाऩ कूऩियुडैय मऱ्ऱोर् अवयवत् तुक्कुम् वाट्टम् वारामे कूऩे निमिरुम्बडि सुण्डुविल् तॆऱित्ताऱ् पोले अनायासेन निमिर्त्तवऩे! आश्रिदरुडैय अवद्यम् पारादे अवर्गळै विषयीगरित्तु, अवर्गळुडैय अवद्यत्तैप् पिऩ्ऩैयुम् पोक्कुम् ऎऩ्ऱु करुत्तु। (कोविन्दा) तिर्यक्कुक्कळोडुम् संश्लेषि क्कुम् स्वभावऩाऩवऩे!। कूऩे सिदैय उण्डैविल् निऱत्तिल् तॆऱिक्कैयावदु – कूऩियुडैय कूऩ् पोम्बडि मर्मत्तिले पॆरुमाळ् सुण्डु विल्लॆडुत्तुत् तॆऱित्तबडि। “तीम्बुसेर्वदु श्री नन्दगोपर् तिरुमगऩुक्कागैयाले पॆरुमाळ् तीम्बै अवऩ् पक्कलिले वैत्तु, ‘कोविन्दा’ ऎऩ्गिऱदु” ऎऩ्ऱुम् सॊल्लुवर्।
+(वाऩार् ऎऩ्ऱु तॊडङ्गि) तिरुनाडॆल्लाम् निऱैयुम्बडियाऩ तेजस्सैयुम्, स्पृहणीयमाऩ निऱत्तैयुम् उडैयैयाय्, समाश्रिदरुडैय विरोधिकळैप् पोक्कुम् स्वभावऩाऩ नी, उऩ्ऩुडैय निरदिशय भोग्यमाऩ तिरुवडिगळै विऩैयेऩाऩ नाऩ् पॆऱुम्बडि पार्त्तरुळवेणुम्। ऎम्बॆरुमाऩुडैय तिरुवडिगळिले अडिमै सॆय्वोम् ऎऩ्ऱु इवर् इसैन्द पिऩ्बुम् किडैयामैयाले नलिवु पट्टु “विऩैयेऩ्” ऎऩ्गिऱार्।
+</details>
+
+<details><summary>पऩ्ऩीरायिरप्पडि (वादिकेसरि-जीयर्)</summary>
+
+** प** – अनन्तरम्, आश्रिदार्त्तमाऩ व्यापारङ्ग?ैळ युडैयवऩै – “इन्द पन्दानुरूपमाग अनुबवरूप संश्लेषत्तैत् तरवेणुम्” ऎऩ्ऱु अर्थिक्किऱार्।
+
+ माऩेय् – माऩोडॊत्त, नोक्किऩ् – नोक्कै युडैयळाय्, मडवाळै – मडप्पत्तै निरूपगमागवुडैयळाऩ नारीणामुत्तमैयै, मार्बिल् – मार्बिले, कॊण्डाय् – वैत्तुक्कॊण्डवऩाय्, मादवा – अत्ताले मादवऩॆऩ्गिऱ तिरुनामत्तैप् पॆऱ्ऱवऩाय्, (वेऱॊरु अवयवत्तुक्कुक् कुऱैवऱ), कूऩे – कूऩिगूऩे, सिदैय – सिदैयुम्बडि, उण्डैविल् निऱत्तिल् – उण्डैविल्लिऩ्बडियिले (अनायासेन तॆऱित्ताऱ्पोले), तॆऱित्ताय् – निमिर्त्तवऩाय्, कोविन्दा – अऱिविल्लाद पसुक्कळैयुम् (पॆऱाप्पेऱाग) रक्षित्तवऩाय्, वाऩ् – अऱिवुडैयार्देशत्तै, आर् – निऱैक्कुम्, सोदि – ऒळियैयुडैय, मणिवण्णा – माणिक्कम् पोऩ्ऱ वडिवैयुडैयऩाय्, मदुसूदा – (आश्रिदविरोदियाऩ) मदुवै निरचित्तवऩे! नी – नी, उऩ् – उऩ्ऩुडैय, तेऩे – मत्व उत्समाय्, मलरुम् – विगासियाऩ, तिरुप्पादम् – तिरुवडिगळै, विऩैयेऩ् – (इसैन्दबिऩ्बुम् विळम्बिक्कैक्कु अडियाऩ) पाबत्तैयुडैयेऩाऩ नाऩ्, सेरुमाऱु – किट्टुम्बडि, अरुळाय् – कृपैबण्णवेणुम्। इत्ताल् – प्रार्त्तनीयऩुडैय नित्यबुरुषगार योगत्तैयुम्, आश्रिदवक्रदैयैक् कऴिक्कुम् आर्जवाबादगत्वत्तैयुम्, रक्षणाबिनिवेशत्तैयुम्, प्राप्यमाऩ तेशविक्रहवैलक्षण्यत्तैयुम्, प्रदिबन्दगनिवर्त्तगत्वत्तैयुम् सॊल्लिऱ्ऱायिऱ्ऱु। “कूऩेसिदैय’ ऎऩ्गिऱ इडम् – पॆरुमाळ् सुण्डुविल्लाले कूऩिगूऩैच् चिदैत्तबडिसॊल्लिऱ्ऱु’ ऎऩ्बारु मुळर्; अप्पोदु कोविन्दऩॆऩ्ऱु पूमिक्कु रक्षक ऩॆऩ्ऱु कॊळ्वदु।
+</details>
+
+<details><summary>ईडु (३६०००-पडि)</summary>
+
+<details><summary>ईडु (मणिप्रवाळम्)</summary>
+
+**ईडु** – अञ्जाम् पाट्टु। आभिमुख्यम् पण्णिऩ अनन्तरम्, “क्रियदामिदि माम् वद” पोले एवि अडिमैगॊळ्ळवेणुम् ऎऩ्ऱु प्रार्थिक्किऱार् ऎऩ्ऩुदल्; इवर् आभिमुख्यम् पण्णच्चॆय्दे अवऩ् मुगङ्गाट्टादे अल्बम् विळम्बिक्क, अदुबऱ्ऱामै “अरुळाय्” ऎऩ्गिऱार् ऎऩ्ऩुदल्।
+
+ (माऩेय् इत्यादि) अरुळुविप्पारुम् अरुगे उण्डायिरुक्क, “ऎऩक्कु अरुळाय्” ऎऩ्ऱु प्रार्थिक्कवेण्टुकिऱदॆऩ्? (माऩेय् नोक्कि) माऩेय्न्द नोक्कैयुडैयळाय्। एय्गै – पॊरुन्दुगै। माऩोडु ऒत्त नोक्कै – कण्णैयुडैयळाय्। (मडवाळै) आत्मगुणोपेतैयायिरुक्किऱ पॆरियबिराट्टियारै।
+कारियप्पाडऱक् कण्णाले अवऩै ऒरुगाल् नोक्किऩाल्, ऒरुबाट्टम् मऴैविऴुन्दाऱ्पोले कुळिरुम्बडियायिऱ्ऱु नोक्किरुप्पदु। अऩ्ऱिक्के, (मडवाळ्) मडप्पमावदु – तुवट्चियाय्, अवऩ्दाऩ् कण्णाले इवळै नोक्किऩाल् “तॆय्ववण्डु तुदैन्द ऎम्बॆण्मैयम्बू” (९-९-⁴) ऎऩ्गिऱबडिये, वण्डाले आत्तसारमाऩ पूप्पोलेयायिऱ्ऱु इवळिरुप्पदु।
+
+ (मार्बिऱ्कॊण्डाय् मादवा) माम्बऴत्तोडु ऒरु सम्बन्धमिऩ्ऱिक्के यिरुक्कच्चॆय्दे अप्पेरै धरिक्कुमापोलेयिऱे इवऩैयॊऴिय श्रीमान् ऎऩ्ऩुम् पेरै धरिक्किऱवर्कळ्। अङ्ङऩऩ्ऱिक्के, “विष्णुवक्षस्स्थलस्थया” ऎऩ्गिऱबडिये, अवळ्, तिरुमार्बिले नित्यवासम् पण्णुगैयाले “मादवऩ्” ऎऩ्ऩुम् तिरुनामत्तै उडैयवऩे!
+
+ (कूऩे सिदैय) अवळ् अरुगिऩ्ऱिक्केयॊऴियवाऩाल्दाऩ् उऩ्ऩैक् किट्टिऩार्क्कु अवद्यम् वरुमो? “कूऩे सिदैय” ऎऩ्ऱदु – इवळुडैय अल्लाद अवयवङ्गळुक्कु ऒरु वाट्टम् वारादबडि निमिर्त्त अत्तैप्पऱ्ऱ। वनवासहेतु भूतैयाऩ कुब्जैयैच् सॊल्लिऱ्ऱाय्, बाल्यत्तिले सुण्डुविऱ्कॊण्डु तिरियानिऱ्कप् पॆरुमाळ् लीलारसम् अनुभवित्तार् ऎऩ्ऱु उण्डु; अत्तैप्पऱ्ऱच् चॊल्लिऱ्ऱागवुमाम्। अप्पोदु “कोविन्दा” ऎऩ्गिऱदु – भूमिक्कु रक्षकऩाऩवऩ् ऎऩ्गिऱदु।
+
+ अऩ्ऱिक्के, तीम्बुसेरुवदु कृष्णऩुक्केयागैयाले “पोम्बऴि यॆल्लाम् अमणऩ् तलैयोडे” ऎऩ्ऩुमाबोले, अवऩ् तलैयिले एऱिट्टुच् चॊल्लुदल्; अदुवुमऩ्ऱिक्के, सान्दिट्ट कूऩिदऩ्ऩैये सॊल्लिऱ्ऱाय्, वरुत्तमऱच् चुण्डुविल् निमिर्क्कुमाबोले निमिर्त्तवऩ् ऎऩ्ऩुदल्। तॆऱिक्कैयागिऱदु – क्रियैयाय्, निमर्त्ताय् ऎऩ्ऱबडि। कृष्णऩुक्कुम् विल्लुण्डो पिऩ्ऩै? ऎऩ्ऩिल्; ‘वेलिक्कोल् वॆट्टि विळैयाडु विल्लेऱ्ऱि’(पॆरियाऴ्वार् तिरुमॊऴि ₍२-६-१)त् तिरियुमिऱे। “तरुमम् अऱियाक्कुऱुम्बऩैत् तऩ् कैच्चार्ङ्गमदुवे पोल्” (नाच्।तिरु। १४।६) ऎऩ्ऱु विल्लुण्डागवे अरुळिच्चॆय्दुवैत्ताळिऱे।
+(कोविन्दा) तिर्यक्कुगळोडुम् पॊरुन्दु मवऩल्लैयो नी?
+
+ (वाऩार् सोदिमणिवण्णा) अदुक्किडक्क; “भक्तानाम्” ऎऩ्ऩुम् वडिवु पडैत्तवऩल्लैयो? कुप्पियिल् माणिक्कम्बोले त्रिपाद्विभूतियिलुम् अडङ्गादे विम्मुम्बडियायिऱ्ऱु वडिविल् पुगरिरुप्पदु। (मदुसूदा) अव्वडिवै अनुभविप्पार्क्कु वरुम् विरोधियैप् पोक्कुवायुम् नीयऩ्ऱो; मधुवाकिऱ असुरऩैप् पोक्किऩाऱ्पोले ऎऩ् विरोधियैप् पोक्किऩवऩे! (उऩ् तेऩे(य्) मलरुम् तिरुप्पादम्) इवै ऒऩ्ऱुमिल्लैयाऩालुम् अडियिल् उऩ् भोग्यतैयैप् पार्त्ताल्दाऩ् विडप्पोमो? “विष्णोः पदेपरमे मध्व उत्सः” ऎऩ्ऩक्कडवदिऱे; इवर्, ‘पॆरुनिलङ्गडन्द नल्लडिप्पोदिऱे’ (१। ३।१०) आसैप्पट्टदु; इवर् आसैप्पट्टबडिये “तिसैगळ् ऎल्लाम् तिरुवडियाल् तायोऩ्” (१।५।³) ऎऩ्ऱु अत्तिरुवडिगळैये काट्टिच् चेरविट्टाऩ्। “उऩ्देऩे(य्) मलरुम् तिरुप्पादम्” ऎऩ्ऱु अत्तैये अपेक्षिक्किऱार्। (सेरुमाऱु विऩैयेऩे) कलत्तिलिट्ट सोऱ्ऱै विलक्कुवारैप्पोले, नी वन्दु किट्टक्कॊळ्ळ अगलुगैक्कडियाऩ पाबत्तैप् पण्णिऩ नाऩ् सेरुमाऱु अरुळवेणुम्। ताम् इसैन्दबिऩ्बुम् किडैयामैयाले “विऩैयेऩ्” ऎऩ्गिऱार्।
+</details>
+
+<details><summary>ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+
+<details><summary>अवतारिका - ५</summary>
+
+आभिमुख्यकरणानन्तरं "क्रियताम्" इति मां वद (रा॰ आ॰ १५.७) इतिवत् प्रेर्य कैङ्कर्यं स्वीकुर्व् इति प्रार्थयते । यद्वा, अस्मिन्न् आभिमुख्यं कुर्वति स मुखम् अप्रदर्श्येषद्-विलम्बम् अकरोत्, तद्-असहमानः कृपां कुर्व् इत्याह ।
+
+</details>
+
+<details><summary>मूलम् - ५</summary>
+
+हरिणीसदृशनयनभव्यस्त्रियं वक्षसि धृतवन् माधव !, स्थगुमात्र-विनाशाय गुटिकाधनुरिव ऋजुकृतम् ऋजुकृतवान् गोविन्द ! आकाशव्याप्तकान्ति-मणिवर्ण मधुसूदन त्वम् अनुगृहाण, त्वन्-मधुनिस्यन्दिविकस्वरश्रीपादयोः प्राप्त्य् उपायं पापिष्ठस्य ॥ ५ ॥
+
+</details>
+
+<details><summary>टीका - ५</summary>
+
+हरिणीत्यादि — कृपां कारयित्र्यां समीपे स्थितायाम् मय्य् अनुगृहाण इति प्रार्थना किम् इति कर्तव्या । हरिणीसदृशनयनेति — हरिणीनयन-सदृशनयनेत्य् अर्थः । भव्य-स्त्रियम् — आत्म-गुणोपेतां महालक्ष्मीम् । कार्यान्तरम् अन्तरा नेत्रेणैकदा तम् अवलोकयति चेद् एकवारं वृष्टयेव शीतो भवति, तादृशम् अवलोकनम् । यद्वा भव्य-स्त्रियम् — भव्यता विह्वलता, स नेत्रेणासौ पश्यति चेत् — "देव-भृङ्गमदितमत्स्त्रीत्वं सुन्दर-पुष्पम्" (स॰ ९.९.४) इत्य् उक्तरीत्या भ्रमरेणात्तसारपुष्पवद् इयं भवति । वक्षसि धृतवन् माधव ! — आम्रफलेन किञ्चित् सम्बन्ध-भावे ऽपि तन्नामधारीव एतद्-व्यतिरिक्ताः श्रीमान् इति नामधारिणः तथा विना । (तया ऽवलोकिता देवाः) "विष्णुवक्षस्थलस्थया ।" (लक्ष्म्या मैत्रेय सहसा परां निर्वृतिम् आगताः (वि॰ १.९.१०६) ॥) इत्य् उक्तरीत्या तस्य वक्षसि नित्य-वास-करणान् नामवान् इति नामवान् । स्थगुमात्र-विनाशाय — समीपे तस्य अवस्थित्य-भावे ऽपि त्वाम् आश्रयताम् अवद्यं भवेत् किम् ? "स्थगुमात्र-विनाशाय" इत्यनेन अस्या अन्यावयवानाम् अवद्यम् अन्तरा आर्जव-विधानम् उच्यते । अत्र वनवास-हेतुभूता कुब्जा [^5_5_1] विवक्षिता । बाल्ये गुटिकाधनुर् आदाय सञ्चरन् स्वामी लीलारसम् अनुबभूवेति 
+
+[^5_5_1]:  मन्थरा ।
+
+[[P130]]
+
+
+श्रूयते, तद्विवक्षया इदम् अभिहितम् । तदा गोविन्देति — भूमिरक्षकेत्य् अर्थः । यद्वा, दुर्मार्ग-प्रवृत्तेः सर्वस्या अपि कृष्णीयत्वात् सर्वो ऽप्य् अपवादः श्रमण-मस्तक इतिवत् तदुपर्य् आरोप्यते, यद्वा, या चन्दनम् अदात् सा विवक्षिता । अनायासेन गुटिकाचापं यथा ऋजु करोति तथा ऋजु कृतवान् । ऋजुकरणं च क्रिया, कृष्णस्य च चापम् अस्ति किम् ? "वृत्तिकाष्ठं छित्त्वा लीलाचापं धृत्वा सञ्चरति" (पे॰ ति॰ १.६.१) इत्य् उक्तम् "धर्मम् अजानतो धूर्तस्य स्वहस्तगतशाङ्गवत्" (ना॰ तिरु॰ १४,) इति धनुः-सद्भावम् अवोचत् खलु । गोविन्द — तिर्यग्भिर् अपि सङ्गकरण-स्वभावः किल त्वम् । आकाशव्याप्तकान्तिमणिवर्ण — तत् तिष्ठतु, "भक्तानाम्" [^5_5_2] इत्य् उक्त-विग्रहवान् न भवति किम् ? पात्रस्थ-माणिक्यवत् त्रिपाद्-विभूतौ सर्वत्र व्याप्याधिकतया कान्ति-विग्रहस्य वर्तते । मधुसूदन — तादृशविग्रहम् अनुभवतां विरोधिनिवर्तकस् त्वम् एव खलु । मधुनामकम् असुरम् इव मद्-विरोधिनं निवर्तितवान् । त्वन्-मधुस्यन्दिविकस्वरश्रीपादयोः — एतेषु कस्य अप्य् अभावे ऽपि चरणयोस् तव भोग्यता दृष्टा चेत् कथं त्यागसम्भवः । (उरुक्रमस्य [^5_5_3] स हि बन्धुर् इत्था ।) "विष्णोः पदे परमे मध्व उत्सः" (ऋ॰ मं॰ १ सू॰ १५४, मन्त्रः ५) ॥ इति श्रूयते । "महापृथिवीं क्रान्तवतः समीचीन-चरण-कुसुमम्" (स॰ १.३.१०) खल्वयम् अभिलषितवान् । एतदभिलषित-प्रकारेण दिशः सर्वाः श्रीचरणेन स्पृष्टवान् इति तादृशचरणौ प्रदर्श्य् अयोजयत् । त्वन्-मधुस्यन्दि-विकस्वर-श्रीचरणयोः इति — ताव् एव अपेक्षते । प्राप्त्य् उपायं पापिष्ठस्य पात्रे दत्तम् ओदनं विघटयन्त इव त्वयि समीपम् आगच्छति दूरीभवन-हेतु-पापं कृतवतो मम प्राप्त्युपायम् अनुगृहाण | स्वानुमत्य्-अनन्तरम् अप्य् अलाभात् पापिष्ठस्य इति वदति ॥ ५ ॥
+
+
+[^5_5_2]: न ते रूपं न चाकारो नायुधानि न चास्पदम् । तथा ऽपि पुरुषाकारो भक्तानां त्वं प्रकाशसे ॥ (जि.स्तो.)
+[[^5_5_3]]: उरुक्रमस्य विष्णोः परमे पदे = सर्वोत्कृष्टे श्रीपादे, मध्व उत्सः = मधुनः प्रवाहः, मध्व उत्सः = मधुवद् भोग्यभूतपादद्वयम्
+
+</details>
+
+<details><summary>हिन्दी - ५</summary>
+
+भावार्थ — इस गाथा में, भगवान् की ओर अभिमुख होने के पश्चात् 'प्रभो ! दास का कैङ्कर्य स्वीकार करें' यह प्रार्थना की जा रही है ।
+
++ हरिणी के नेत्र समान नेत्र वाली आत्मगुणयुक्त महालक्ष्मी जी को वक्षस्थल पर धारण करने वाले हे माधव ! खिलौने के धनुष के समान कुब्जा के कूबर को अनायास सीधा करने वाले विरोधि-निवर्तक हे मधुसूदन ! हे गोविन्द ! परमपद में सर्वत्र व्याप्त कान्तिमय हे मणिवर्ण ! मुझ पापी को मधु प्रवाहित करने वाले अपने विकसित चरणकमल की प्राप्ति का उपाय प्रदान करने का अनुग्रह करें ॥ ५ ॥
+</details>
+</details>
+
+<details><summary>ईडु (Rangaswami en)</summary>
+
+**1.5:5. Nammāḻvār prayed the Lord to perform the kaiṅkarya**
+
+**Transliteration**
+
+> “Māṉēy nōkki maṭavāḷai mārpiṟ [[koṇtāy|koṇṭāy]] mātavā!  
+> kūṉē citaiya uṇṭaivil niṟattil teṟittāy kōvintā!  
+> vāṉōr cōti maṇivaṇṇā! matucū tā! nī aruḷāyuṉ  
+> tēṉē malarum tiruppātam cēru māṟu viṉaiyēṉē”.
+
+**Verbal Translation**
+
+Māṉēy nōkki: the doe eyed; maṭavāḷai: the [[tendar|tender]] Śrī Lakṣmī; mārpiṟ: in the chest; koṇtāy: you have; mātavā!: Oh! the Lord Mādhavā; kūṉē citaiya: to remove the hunchback; uṇṭaivil: the catapult; niṟattil [[teṟintāy|teṟittāy]]: the clay ball shot to the heart; kōvintā!: Oh! the Lord Gōvinda; vāṉōr cōti maṇivaṇṇā!: Oh! the Lord [[Maṇvaṇṇā|Maṇivaṇṇā]], who gleams of precious gems and sapphire hue radiates the entire heaven; matucūtā!: Oh! Madhusūda, you killed Madhu, the asura; nī aruḷāy: You grace me; uṉ: your; tēṉē malarum tiruppātam: the nectar lotus feet; cērumāṟu viṉaiyēṉē: this sinner who attains (your holy nectar lotus feet).
+
+**Translation**
+
+> ‘Oh! You are called Mādhavā, since you have doe eyed Śrī Lakṣmī in your chest. Oh! Gōvinda, you with a clay ball have shot from a catapult to the heart and removed the hunchback of Mantharaī. Oh! Maṇivaṇṇā, who gleams of precious gems and sapphire hue radiates the entire heaven. Oh! Madhusūdana, you killed Madhu, the asura. You grace me that, this sinner attains your nectar lotus feet’.
+
+[[P526]]
+
+**1.5:5.1. Introduction: Nammāḻvār requested the Lord to grace him**
+
+After the Āḻvār wishfully became the friendly devotee[^1_5_43] of the Lord Śrīman Nārāyaṇa, as referred to, ‘Oh! [[Kākuṭṣtha|Kākutstha]], even if I were to stay with you for hundred years, I shall remain your servant. Thyself selecting some beauteous spot do you tell me - Construct (as asylum)’[^1_5_44], like Śrī Lakṣmaṇa requested Śrī Rāma, Nammāḻvār also prayed the Lord to engage with him through the performance of his kaiṅkarya. To this, there is a different kind of introduction. After the Āḻvār is unable to bear the delay of the Lord, he requested Him to grace to him without further delay.
+
+[^1_5_43]: Out of the previous two stanzas, the Āḻvār satisfied himself to approach the Lord. ‘Why he, through this stanza, requests the Lord to grace him without delay?’. The Commentator, by stating, ‘after the Āḻvār wishfully became the friendly devotee of the Lord’ gives two kinds of answers. The first one is that, he requests the Lord to grace him to perform the kaiṅkarya to His holy feet. The second answer follows. After the requisition, the Lord kept [[ideal|idle]] for some time to become as [[purusārtha|puruṣārtha]] to the Āḻvār. Since the Āḻvār [[P555]] is unable to bear the delay, as such, he requests the Lord to grace him immediately without delay.
+
+[^1_5_44]: See the reference number 33 of the fourth decade.
+
+**1.5:5.2. Commentary**
+
+**1.5:5.2.1. Śrī Lakṣmī graces the Lord’s devotee without expecting his request**
+
+‘Doe eyed Śrī Lakṣmī’. Śrī Lakṣmī’s eyes are similar to the eyes of a deer. If Śrī Lakṣmī looked at the Lord through her eyes with love[^1_5_45], He will cool down like one under the shower of rain. ‘Śrī Lakṣmī (maṭavāḷai)’. The Commentator praised the Periyaprāṭṭī as, ‘like rain from the cloud, she possesses the chilled promising merciful qualities’. The Tamiḻ word, ‘maṭavāḷai (trunk of young and tender banana tree (*[[musa accuminata|Musa acuminata]]*)’ means the quality of flexibility, weakness, humbleness, etc. If so, as reported, ‘a great big beetle came on Garuḍa wings, fed on this flower’s femininity and left’[^1_5_46], if the Lord looks upon the Periyaprāṭṭī, she becomes so soft and tender like the withered flower from the stringed garland, whereas the flowers seem to be honey sucked out by bee. ‘Oh! You are called Mādhavā, since you have doe eyed Śrī Lakṣmī in your chest’. As already stated, ‘if the Lord looks upon Periyapirāṭṭī, she became so soft and tender’, Śrī Lakṣmī is eternally associated with the Lord Śrīman Nārāyaṇa and always resides in the chest of Him[^1_5_47]. Her relation with the Lord is not like an insect named, ‘māmpaḻa uṇṇi, which has no relation with [[māmpalam|māmpaḻam]] ‘mango (mangifera indica)’, not as an individual, though not having direct relation with “Śrī”, but, named him as, “Śrīmān”, but, Śrī Lakṣmī has eternal relation with the Lord. So, the Āḻvār praised Him as, ‘Mādhava you possessed Śrī Lakṣmī in your chest’. The assertion also shall be commented in a different direction. Since Śrī Lakṣmī is nearby with the Lord, ‘why the devotee of [[P527]] the Lord asks Him as, ‘Oh! The Lord grace me?’’. It is because, Śrī Lakṣmī uses to grace the devotees without expecting their request.
+
+[^1_5_45]: Within the expression, ‘If Śrī Lakṣmī looked at the Lord through her eyes with love’, there are two kinds of meanings. First one is, ’who is possessing the eyes’. The second is, ‘eyes’.
+
+[^1_5_46]: “Tūvi am puḷ uṭait teyva vaṇṭu tutainta em peṇmai am pū itu ālō!” - TVM 9.9:4.
+
+[^1_5_47]:
+    > “Tayāavalokitā devā viṣṇuvakṣassthalasthayā/  
+    > lakṣmyā maitreya sahasā parām nirvṛtimāgatāḥ//”  
+    > — *Śrī Viṣṇu Purāṇa* 1.9:104.
+
+**1.5:5.2.2. If a devotee approaches the Lord, the devotee shall not suffer**
+
+‘Oh! Gōvinda, you with a clay ball have shot from a catapult to the heart and removed the hunchback of Mantharaī’. This statement is commented with respect to Śrī Rāma and with respect to Śrī Kṛṣṇa. Śrī Rāma, in his childhood play with a catapult, hit the Mantharaī’s hunched back without hurting the other parts of her śarīra. Because of this act, Mantharaī got angry and it caused for Śrī Rāma’s vanavāsa ‘forest dwelling’ and it finally ended to destroy Rāvaṇa. In this respect, the name ‘Govinda’ is, ‘one who protects the world’. That is, in order to protect the world, he killed Rāvaṇa and the demoniac personalities. It is to be known that, though the Lord takes whichever avatāra and doing mischief, in case, say Śrī Rāma avatāra, only Śrī Kṛṣṇa is accused for it[^1_5_48]. As the proverb, pōmpali ellām amaṇaṉ talaiyōṭē ‘all others’ fault will be ended upon the monk’[^1_5_49], whatever be the mischiefs of the avatāras, only Śrī Kṛṣṇa is charged for them. This incident is commented with respect to Śrī Kṛṣṇa. When hunched back lady gave pure sandalwood to Śrī Kṛṣṇa[^1_5_50], the Lord Kṛṣṇa, out of his catapult, easily straightened her back. ‘If so, is Śrī Kṛṣṇa possesses the bow?’. Here the catapult is symbolically identified as bow. As pointed out, ‘makes a toy bow with a stick cut from the hedge and goes after the cows’[^1_5_51] and ‘the unruly rough has curved eyebrow like the [[Sarṅga|Śārṅga]] bow he wields’[^1_5_52], it is discerned that, the Lord Kṛṣṇa bears the bow in his hand. In this context, the name of the Lord, ‘Govinda’ is mentioned along with the animals like cow. So, by referring to these two incidents, Nammāḻvār adores the Lord Śrīman Nārāyaṇa as, ‘though the Periyaprāṭṭī is not nearer to Him, if a devotee approaches Him, he shall not get the sufferings’.
+
+[^1_5_48]: In this context, the Commentator very clearly elucidated the fact to accuse the Lord Kṛṣṇa. To know the implied meaning of the name, ‘Govinda’, it is advised to refer to Purushothama Naidu, B.R. vol.I (2012), op.cit., p. 243.
+
+[^1_5_49]: There is a story behind the proverb, ‘all others’ fault will be ended upon the monk’. Once in the brāhmaṇa’s house, a robber drilled a hole and robbed the things. Since the wall was wet, it collapsed the house and because of it the robber got killed. The relatives of robber approached the brāhmaṇa for compensation and they made a complaint to the King. The King verdicted that, the brāhmaṇa should give compensation to the robber’s relative because he committed the fault that, he did not construct the house properly. But, brāhmaṇa thought for a while and claimed that, the fault is not because of him but, of the builder because he mixed too much of water to construct the wall, so that, it collapsed and caused death of the robber. The King brought the builder and charged him. By understanding the situation, the builder asserted that, it was the mistake of potter, who gave big pot than the usual and because of it the worker poured more water while mixing the soil and it caused the collapse of wall. The King brought the potter to the court and charged. The potter answered that, since in front of him, a prostitute was roaming here and there, he was attracted by her and lost the focus in making the pot properly. The King brought [[P556]] the prostitute to the court and charged. To the court, the prostitute disagreed that, since the cloth cleaner delayed to deliver her sari in time, I walked here and there and waited to get. Then the King brought the cloth cleaner to his court and charged. At the court, the cloth cleaner pleaded that, since the place, where I dried the cloth had taken by a monk, I was delayed to dry the sari. Then the King brought the monk to his court and charged for the death of robber. Since the monk observed silence, he orally didn’t refuse the charge. So, the foolish King ordered death punishment to the monk. Like that, whoever committed the mischief, Lord Kṛṣṇa is blamed for it.
+
+[^1_5_50]: In the Kṛṣṇāvatāra, hunched backed lady gave pure sandalwood to Śrī Kṛṣṇa. The story of straightened her hunched backed is seen in [[Śrīmath Bhāgavatham|Śrīmad Bhāgavatam]]. See the Purushothama Naidu, B.R. (2012), op.cit., p. 244.
+
+[^1_5_51]: “Vēlik kōl veṭṭi viḷaiyāṭu vil ēṟṟi” - Periyāḻvār Tirumoḻi 2.6:1.
+
+[^1_5_52]: “Tarumam aṟiyāk kuṟumpaṉait taṉ kaic cārṅkam atuvēpōl” - [[Nacciyār|Nācciyār]] Tirumoḻi 14:6.
+
+**1.5:5.2.3. The Lord Śrīman Nārāyaṇa’s devotee will not have enemies**
+
+‘Oh! Maṇivaṇṇā, who gleams of precious gems and sapphire hue, radiates the entire heaven’. The Lord possesses the colour as gem, which is in the beautiful box. Whereas, the radiance of the gem uncontrollably radiates the entirety of the tripādvibhūti[^1_5_53], i.e., the paramapada, the abode of Him. The example directly conveys the truth that, the Lord only for the [[P528]] sake of pleasing His devotees, possesses the divine form[^1_5_54]. ‘Oh! Madhusūdana, you killed Madhu, the asura’. Nammāḻvār adores the Lord as, ‘like the Lord killed Madhu, the asura, He used to kill my enemies’. Out of this statement, the Āḻvār points out the fact that, those who enjoys the divine form of the Lord, will not have enemies because He already killed them without mercy.
+
+[^1_5_53]: Tripādvibhūti, i.e., the paramapada. All these materialistic worlds are one fourth only. Since the paramapada is three fourth, it is called as tripādvibhūti.
+
+[^1_5_54]: “Bhaktānām” - [[Jitantā stottiram|Jitante stotram]]. Verify: Bhagavadviṣayam vol.1B, (1999), op.cit., p. 714.
+
+**1.5:5.2.4. From the Lord Śrīman Nārāyaṇa’s holy feet, the Gaṅgā is overflowing**
+
+‘Your nectar lotus feet’. Through it, the Āḻvār praises the Lord that, His feet is just like sweetness of honey. He adds that, though the devotee does not have any qualifications to consider him as the devotee of the Lord, but, if he watches the nectarean lotus feet of the Lord, which will be enough for his final emancipation. The phrase shall be commented in a different direction. Nammāḻvār, by stating, ‘His lotus-feet measured the earth’[^1_5_55], wished very much to view the Lord’s holy feet. As he wished, the Lord also, as informed, ‘the Lord who measured the Universe’[^1_5_56], showed His nectar lotus feet to the Āḻvār and made him to be with Him. Since the Āḻvār wishes to spot out the Lord’s holy feet, as stated, ‘from the holy feet of the Lord who took Trivikrama avatāra, the honey is overflowing’[^1_5_57], the above phrase shall be commented as, ‘from the Lord’s approachable feet, honey like sweet Gaṅgā is overflowing’.
+
+[^1_5_55]: “Peru nilaṅ kaṭanta nal aṭip pōtu” - TVM 1.3:10.
+
+[^1_5_56]: “Ticaikaḷ ellām tiruvaṭiyāl tāyōṉ” - TVM 1.5:3.
+
+[^1_5_57]:
+    > “Tadasya priyamabhipātho aśyām naro yatra devayavo madanti/  
+    > urukramasya sa hi bandhuritthā viṣṇoḥ pade parame madhva utsaḥ/”  
+    > — *Viṣṇu Sūktam*. Refer to *Bhagavadviṣayam* vol.1B, (1999), *op.cit.*, p. 716.
+
+**1.5:5.2.5. Nammāḻvār requests the Lord to attain His nectar lotus feet**
+
+‘You grace me that, this sinner attains your nectar lotus feet’. For the hungry person, somebody served food to eat. But, somebody else disallowed the same not to eat. Like that, though the Lord wished very much to associate with Nammāḻvār, but, he left out from the side of Him and because of it only, the Āḻvār incurred sin. So, he prayed the Lord as, ‘You grace me that, this sinner attains your nectar lotus feet’. The affirmation also shall be commented as follows. The Āḻvār by changing his mind approached the Lord, but, he didn’t get the holy feet of the Lord. So, to express his pathetic condition, Nammāḻvār requests the Lord as, ‘You grace me that, this sinner attains your nectar lotus feet’.
+
+[[P529]]
+</details>
+</details>
+
+<details><summary>कुम्भकोणाण्डवऩ्</summary>
+
+५-माऩेय् नोक्कि मडवाळै-इप्पडि ऎम् पॆरुमाऩ् आऴ्वारै वसीगरित्तार्। आगिलुम् तामे सॆऩ्ऱु आऴ्वारै सम्च्लेषिक्कविल्लै। ताऩे पोऩाल् मुऩ्बोल् तऩ्ऩुडैय ताऴ्मैयै निऩैत्तु अगलुवर् ऎऩ्ऱु। आऴ्वारे अबेक्षिक्कट्टुम् ऎऩ्ऱु सऱ्ऱु विलगियिरुन्दार्। उडऩे आऴ्वार् ऎम्बॆरु माऩै अबेक्षिक्किऱार्। माऩ् पोऩ्ऱ पार्वैयै उडैयवळायुम् आत्मगुणङ्गळैयुडैयवळुमाऩ पॆरिय पिराट्टियारैत् तिरुमार्बिले तरित्तु मादवऩॆऩ्ऩुम् पेर् पडैत्तवऩे! मडवाळ् ऎम्बॆरुमाऩोडु सम्च्लेषत्तालुण्डाऩ तुवट्चियैयुडैयऩ्। किरुष्णावदारत्तिल् सन्दऩम् कॊडुत्त कूऩियै मऱ्ऱॊरु अवयवत्तिऱ्कु वाट्टम् वरामल् कूऩ् मात्तिरम् सिदैयुम्बडि उण्डैविल्लैत् तॆऱित्ताऱ् पोले निमिर्त्तवऩे! कोविन्दा! पसुक्कळोडुम् पॊरुन्द वर्त्तिप्पवऩे! उऩ्ऩुडैय तेजस्साले पूर्णमाऩ सगल लोगङ्गळैयुम् परम पदत्तैयुमुडैयवऩे! नील रत्ऩम् पोल् अऴगाऩ तिरुमेऩियै युडैयवऩे! मदु ऎऩ्गिऱ असुरऩै सम् हरित्ताप् पोल् विरोदिगळैप् पोक्कुबवऩे! उऩ् तेऩे मलरुम् तिरुप्पादत्तै विऩैयेऩ् सेरुमाऱु किरुबै पण्णियरुळवेण्डुम् ऎऩ्ऱु अबेक्षित्तार्। इप्पाट्टिल् "कूऩेय् सिदैय विल् निऱत्तिल् तॆऱित्ताय्'' ऎऩ्बदऱ्कु इरुवगैयागप् पॊरुळ् कूऱुवर्। श्रीरामावदारत्तिल् अयोत्तियिल् अरण्मऩैयिल् 'कैगेयियिऩ् सेडियाऩ मन्दरैयै श्रीरामऩ् विल्लिल् मण् उण्डैयै वैत्तुक् कूऩिल् विळैयाट्टाग अडिप्पऩाम्। अदऩाल् अवळुक्कु वेदऩै युण्डागुमाम्। अदै मऩदिल् वैत्तुक् कॊण्डु ताऩ् पट्टाबिषेगत्तुक्कु इडैयूऱु सॆय्दाळ् ऎऩ्ऱु सॊल्लुवदुण्डु। इव्वर्त्तम् सॊल्लुम् पोदु कोविन्दा ऎऩ्बदऱ्कु पूमिक्कु अदिबदिये ऎऩ्ऱु पॊरुळ्। श्रीरामऩ् इप्पडि विषममाऩ कार्यङ्गळैक् सॆय्यमाट्टाऩ्। - किरुष्णऩ् ताऩ् विषमम् सॆय्वाऩ् ऎऩ्ऱु किरुष्णावदारत्तिल् सन्दऩम् कॊडुत्त कूऩियिऩ् कूऩै निमिर्त्तु अवळै अऴगियाग आक्किऩाऩ्। अन्द कदैयैच् चॊल्गिऱदु ऎऩ्बार्गळ्।
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः</summary>
+
+अगऩ्ऱवरुम् तॆळिन्दु सेरुम्बडि तऩदु सौसील्यत्तै विळक्किऩ ऎम्बॆरुमाऩैक् कण्डु तॆळिन्दवराय्, सेर्त्तुक्कॊळ्ळ वेण्डुमॆऩ्ऱु प्रार्त्तिक्किऱार्। अवऩे सेर्न्दु सौसील्यत्तैक् काण्बित्तिरुक्क इवर् प्रार्त्तऩै सॆय्वदॆऩ् ऎऩ्ऩिल् - इवरुक्कुण्डाऩ अबिनिवेसम् नाम् सिऱिदु मुगम् काट्टामलिरुन्दालुम् वेण्डिप् पॆऱुम्बडियिरुक्कुमा, अल्लदु वन्दु सेर्न्दवऩै उबेक्षिक्कलागादॆऩ्ऱदु मट्टुमा ऎऩ्ऱु अऱिवदऱ्काग अवऩ् सिऱिदु काल्दाऴ्न्दाऩ्, अदऩाल् प्रार्त्तिक्किऱारॆऩ्ग। अडिमैयिल् ईडुबट्टेयिरुक्कुम् इळैयबॆरुमाळ् पॆरुमाळ् एवि अदऩ् मेल् सॆय्वदे सिऱन्द कैङ्गर्यमामॆऩ्ऱु निऩैत्तु 'स्वयं तु रुचिरे देशे क्रियताम् इति मां वद' ऎऩ्ऱु पर्णसालै कट्टुमिडत्तिऱ्कु इरामबिराऩिऩ् नियमऩत्तै ऎदिर्बार्त्तदुबोल् इवरुम् अवऩ् अरुळिच् चॆय्युम् वगैयिल् अडिमै सॆय्यक् करुदिऩारॆऩ्बदुमुण्डु। सौसील्यत्तै मिक्कदागक् काण्बित्तु नमक्कु अवऩ् अडिमै सॆय्युम्बडि परदन्द्रऩाय् विडुवऩो, 'इमौ स्म मुनिशार्दूल किङ्करौ समुपस्थितौ' ऎऩ्ऱवऩल्लऩो अवऩ्। नायगियिऩ् निलैयिले निऩ्ऱु तूदु विट्टदाल् नायगियिऩ् कालैत् तॊडुवदॆऩ्ऱबडिक्कु इऱङ्गि विडुवऩो। अदु तगादु। अवऩ् तिरुवडि तॊऴुदले नमक्कु वेण्डुमॆऩ्ऱु - अऩैत्तु अदऱ्कुत् तक्कवाऱु अवऩ् अरुळ वेण्डुम् ऎऩ्गिऱारॆऩ्ऩलुमाम् -  
+५। माऩेय्नोक्कि मडवाळै मार्बिऱ्कॊण्डाय् ! मादवा!  
+कूऩेसिदैय उण्डैविल् निऱत्तिल् तॆऱित्ताय् ! कोविन्दा! वाऩार्सोदि मणिवण्णा ! मदुसूदा! नी यरुळायुऩ्  
+तेऩे मलरुम् तिरुप्पादम् सेरुमाऱु विऩैयेऩे। (४९)  
+मादवा! - पॆरियबिराट्टिक्कु नादऩे!  
+माऩ् एय् --माऩ् नोक्कुक्कु ऒप्पाऩ  
+नोक्कि - पार्वैयैयुडैय  
+मडवाळै - मडप्पमुळ्ळवळै  
+मार्बिल् - उऩदु तिरुमार्बिले  
+कॊण्डाय्! - वैत्तुक्कॊण्डवऩे!  
+कोविन्दा! - कोविन्दऩे!  
+उण्डैविल् निऱत्तिल् - उरुण्डैयाऩ विल्लाऩदु तॆऱिक्क, अव्वडिवु तॊलैवदुबोल्  
+कूऩ् ऎ - त्रिवक्रैयिऩ् कूऩ् पागमे  
+सिदैय - अऴिन्दुबोगुम्बडि  
+तॆऱित्ताय्! - ताक्कियॆऴुन्दवऩे-पाय्न्दवऩे!  
+वाऩ् आर् - परमागासम् निऱैयुम्  
+सोदि - ऒळियैयुडैय  
+मणिवण्णा ! - नीलमणिनिऱमाऩ तिरुमेऩियै युडैयवऩे!  
+मदु सूदा! - मदु ऎऩ्ऱ असुरऩै अऴित् तवऩे!  
+विऩैयेऩ् - पाबियाऩ नाऩ्  
+तेऩ् ऎ मलरुम् - मुऴुमैयुम् तेऩागवे मलर्गिऩ्ऱ  
+उऩ् तिरु पादम् - उऩदु मेऩ्मै पॊरुन्दिय तिरुवडिगळै  
+सेरुम् आऱु - अडैयुम्बडियै  
+नी - सिऱन्द सौसील्यमुडैय नी  
+अरुळाय्। तिरुवुळ्ळम् पऱ्ऱवेण्डुम्।  
+मदुसूदा! उऩ्ऩै नाऩ् अणुगलागादॆऩ्ऱु - अगलप् पार्त्तेऩे, अत्तगैय अज्ञाऩत्तै ऎऩक्कु विलक्किऩाये। रजोगुणमुम् तमोगुणमुमे वडिवाऩ मदु कैडबर्गळै अऴित्तु वेदत्तै नाऩ्मुगऩुक्कु मीण्डुम् अरुळिऩदऱ्कु मेलायिऱ्ऱु, सेर वेण्डुमॆऩ्ऱु निऩैत्तिरुन्दुम् अगऩ्ऱ ऎऩ्ऩै मीण्डुम् इन्निलैक्कुक् कॊणर्न्ददु। वेदम् नीङ्गलाग वेऱु वऴियिऱ् पॆऱुवदॆल्लाम् अज्ञाऩमॆऩ्ऱु वेदत्तै अळित्तु उणर्त्तिऩाय्। अदुबोल् उऩदु सौसील्यत्तै अऱियामल् पॆऱ्ऱ ञाऩमॆल्लाम् अज्ञाऩमॆऩ्ऩ वेण्डियदायिऱ्ऱु। इव्वळवु अरुळ् उऩक्कु इयऱ्कैयाऱ्पोल् मादवऩाऩदालुम् निलैत्तदाम्। उलगिल् ऎल्लोरैयुम् श्रीमाऩ् ऎऩ्ऱे अऴैक्किऱार्गळ्। श्रीक्कुम् अवर्गळुक्कुम् ऎऩ्ऩ सम्बन्दम्। माम्बऴवुण्णि ऎऩ्ऱदॊरु उण्णि उण्डु। अदऱ्कु माम्बऴत्तोडु ऒरु सम्बन्दमुमिल्लैयाम्। अदुबोल् इदु। आग नीये तिरुवुडऩ् सम्बन्दम् पॆऱ्ऱवऩ्। इऩि, ऎल्लोरैयुम्, हरि: ऎऩ्ऱु अऴैक्किऱदुबोल् श्रीमाऩ् ऎऩ्गिऱार्गळॆऩ्ऩलाम्। इदु निऱ्क। नी मादवऩ्, पॆरियबिराट्टिक्कु नादऩॆऩ्बदु मट्टुमिल्लै; अवळ् सर्वज्ञैयाय् सर्व सक्तैयायिरुन्दुम् ताऩ्गॊण्ड पॆण्णुरुवत्तिऱ्केऱ्प मडप्पमुळ्ळवळाय् अञ्जिऩ माऩिऩ् पार्वै पोऩ्ऱ पार्वैयुडैयळायिरुक्क अवळदु कण्णऴगिल् ईडुबट्ट नी अवळुक्कु अक्समॊऩ्ऱुम् वारामैक्काग उऩदु तिरुमार्बिले ऎप्पॊऴुदुम् वैत्तुक् कॊण्डाय्। असुरप्रायरैयुम् अऩुक्रहिक्क वेण्डुमॆऩ्गिऱ तिरुवुळ्ळमुळ्ळ अवळुक्कु अव्वाऱु नी नडक्क माट्टायो ऎऩ्ऱे अच्चमाम्। नी अवळुक्कु नादऩाग, अवळ् उऩदु तिरुवडिमलर् वरुड निऩैत्तिरुन्दुम् नी तिरुमार्बिल् वैत्तुक् कॊण्डाडुगिऱाय्। उऩक्कु अऩ्बु अदिगमाऩाल् ऎदैयुम् सॆय्वदु इयऱ्कै।  
+पॆरियबिराट्टि विषयत्तिल् ताऩ् इदु ऎऩ्बदिल्लै।नी कोविन्दऩॆऩ्ऱु पेर् पॆऱप् पुवियिल् अवदरित्तिरुन्दबोदु उऩक्कुप् पूसुम् सान्दळित्तुत् तऩ् अऩ्बैक् काट्टिऩ त्रिवक्रैयैयुम् अऩुक्रहिप्पवऩाय्, अवळुडैय मऱ्ऱ अवयवङ्गळिऩ् अऴगुक्केऱ्प मुदुगुम् आगवेण्डुम्, अवळ् कूऩै मट्टुम् सिदैक्क वेण्डुमॆऩ्ऱु अव्वळवु पॆरिय कूऩुम् इरुन्दविडम् तॆरियामे सिदैयुम्बडि सॆय्वदऱ्काग उरुण्डैयाऩ विल् निमिर्न्दाऱ्पोले निमिर्त्त अवळदु काल्विरलैत् तिरुवडियालुम्, अवळदु मोवाय्क् कट्टैयैत् तिरुक्कैविरल्गळिरण्डालुम् ताक्कि ऒरु पाय्च्चल् पाय्न्दाये। ऎऩ्ऩ उऩदु सौसील्यम्! त्रिवक्रै ऎङ्गे! मादवऩाऩ नी ऎङ्गे!, पिऱगॊरुनाळ् पिराट्टियिऩिडमुळ्ळ अऩ्बैयुम् अवळिडत्तिल् काण्बित्ताय्, इव्वळवुदाऩो। माडुमेय्क्कुम् तॊऴिलुक्कुक् कीऴ्बट्ट तॊऴुल् किडैयादॆऩ्ऩलाम्। - अदऩैयुम् सॆय्दु सर्व रक्षगऩ् ऎऩ्ऱऱिवित्तुक्कॊण्डाय्। माडुगळै मेय्त्तदालुम् मणिवण्णऩाऩ उऩ् अऴगिलीडु पट्ट त्रिवक्रैयै नी उगन्ददालुम् इव्वागासमडङ्गलुम्, परमबदमुम् मुऴुमैयुम् परवुम् पेरॊळि वीसुम् उऩ् मणिवण्णत् तिरुमेऩियिऩिल् नाऩुम् ईडुबट्टेऩ्। उऩ्ऩै मणिवण्णऩ्-मणियैप् पोल् मुन्दाऩैयिल् मुडित्तुक् कॊळ्ळक् कूडियवऩॆऩत् तॆळिन्देऩ्। विऩैयेऩाय् नाऩ् इरुन्दुम् त्रिवक्रैयिऩ् कूऩैच् चिदैत्ताऱ्पोले इव्विऩैयैयुम् पोक्कलामॆऩ्ऱु तिरुवुळम् कॊण्ड नी उऩ्ऩै पाह्यसम्च्लेषम् पण्णविल्लैये ऎऩ्ऱ ऎऩदु वरुत्तम् तीर निऩैत्तिरुप्पदाल् उऩदु तिरुवडित् तामरैगळिले मलर्गळ् समर्प्पित्तु वरुडवुम्, तेऩ् वेऱु तिरुवडि वेऱॆऩ्ऩलागादबडि तेऩागवेयिरुक्कुम् अदऩ् सुवैयैप् पॆऱवुम् अरुळवेण्डुम्। 'सन्तस्तच्चरणं यथा' ऎऩ्ऱबडि ऎऩक्कुत् तिरुवडियिल् कुऱ्ऱेवल् सॆय्वदिलेये आवलाऩबडियाल् अदऩैये अरुळवेण्डुम्। 'तवामृतस्यन्दिनि पादपङ्कजे निवेशितात्मा कथमन्यदिच्छति' अमुदत्तैप् पॆरुक्कुम् अडियाऩदु अण्डगडाहम् वरैयिलाग मलर्न्दु अऩैवरुम् उऩक्कु अडियारॆऩ्बदै विळक्किऱ्ऱे। अप्पोदु पिरमऩ् सेर्त्त तीर्त्तम् मुदलाऩवै कङ्गैयाय् उऩदु तिरुवडि सम्बन्दत्तिऩाले 'विष्णोः पदे परमे मध्व उत्सः' ऎऩ्ऱबडि तेऩाग माऱिऩदे; तेऩ् पोले पोक्यमाऩ विऩैनोय् मरुन्दायिऱ्ऱे। अत्तगैय तिरुवडियैच् चेरुम् विऩैयेऩुक्कुम् विऩैयेऩ् = विऩै एऩ् इरुक्कुमॆऩ्ऱबडि।  
+मार्बिऱ्कॊण्डाय् मादवा। 'तिरुमार्बिल् कॊण्डदाले मादवऩॆऩ्ऱु सॊल्लप्पडुगिऩ्ऱवऩे!' ऎऩ्ऱ पॊरुळ् आगारत्तिऩ्बडि तेऱुम्। मादवऩ् श्रीमाऩ्। श्रीमाऩ् नीये; वेऱु यारुमिल्लैयॆऩ्ऱुम् ईट्टिल् उरैत्तबडि। मार्बिल्गॊण्डालुम्, नी कोयिलिले ऎऴुन्दरुळियिरुक्किऱदु पोल् उऩ्मार्विल् अवळ् विळङ्गुवदाल् नी अवळुक्कुक् कोयिल्बोल् सेषमागत् तोऩ्ऱिऩालुम् अवळैक् कुऱित्तु उऩक्कु सेषित्वमे उण्मैयिलॆऩ अऱिविक्क 'मादवा' ऎऩ्ऱदॆऩ्ऩलुमाम्। यदुवंसत्तिले मदु ऎऩ्ऱ अरसऩॊरुवऩिरुन्ददाल् मदुवम्च्यऩायुम् इवऩ् मादवऩाऩाऩ्। कॊण्डाय् ऎऩ्ऱु इवऩुक्कुळ्ळ अऩ्बुम्, मादवा ऎऩ्ऱु अवळुडैय अऩ्बुम् कुऱिक्कप्पट्टऩ ऎऩ्ऩलुमाम्। इङ्ङऩे मेऱ् पासुरत्तिल्। कूऩे इत्यादिक्कु इरामऩ् विषयमागवुम् उरैसॆय्वर्। अदावदु इरामबिराऩ् पाल्य लीलैयिले कैगेयियिऩ् वेलैक्कारियाऩ कूऩियिऩ् कूऩिल् नोवॆडुक्कुम्बडि तऩ् कैयिलिरुन्द सुण्डुविल्लिऩिऩ्ऱु उण्डैयै विट्टॆऱिन्ददाग इङ्गे सॊल्लप्पडुगिऱदाग। अदु कारणमागवे अवळ् अप्पोदु राजगुमारऩिडम् तऩ् सिऩत्तैक् काण्बिक्कमाट्टादे कऱुवियिरुन्दु पट्टाबिषेग समयत्तिले वऩम् सॆल्ल वऴि सॆय्दऩळ् पोलुमॆऩ्बर्। इदऱ्कु आदारम् उळ्ळदा ऎऩ्बदु निऱ्क। इत्तगैय इळम्बिळ्ळै लीलैयुम् इरामबिराऩुक्कु एऱ्कादेयॆऩ्ऩिल्, एऱ्कादॆऩ्ऱे इदऩैयुम् क्रुष्णऩ् मेल् वैत्ताल् तगुमॆऩ्ऱु तॆरिविक्कवे कोविन्दा ऎऩ्ऱदाम्। 'पल्लायिरवर् इव्वूरिऱ् पिळ्ळैगळ् तीमैगळ् सॆय्वार्, ऎल्ला मुऩ्मेलऩ्ऱिप् पोगादॆम्बिराऩ्' (पॆरियाऴ्-२-८-५) ऎऩ्ऱऩरे। इरामऩ्दाऩे कोविन्दऩागित् तीम्बॆल्लाम् सुमक्किऱवऩ्। कोविन्दा ऎऩ्बदऱ्कु पूमियिल् अवदरित्तवऩे ऎऩ्ऱुम् पॊरुळाम्। । किरुष्णऩुक्कु कोविन्दनामम् प्रसित्तमागैयाले त्रिवक्रैयिऩ् कूऩैच् चिदैत्तदे पॆरुम्बालुम् पॊरुळागक् कॊळ्वर्। इरामविषयमागिल् उण्डैविल् निऱत्तिल् तॆऱित्ताय् ऎऩ्बदऱ्कु उण्डैयुडऩ् विल्लै अल्लदु विल् उण्डैयै, निऱत्तिल् - अवळ् सरीरत्तिल् ऎय्दाय् ऎऩ्ऱदु पॊरुळ्। क्रुष्ण विषयमागिल् उण्डै विल्लिऩ् निऱत्तिले अदैप्पोल् - सुण्डुविल्लै निमिर्त्तुवदु पोल् तॆऱित्ताय् - निमिर्त्तिऩाय् ऎऩ्ऱदाम्। तॆऱित्तायॆऩ्बदु पॊदुवाग क्रियैयैच् चॊल्वदाय् इङ्गे निमिर्त्ता यॆऩ्ऱवाऱु कॊळ्ळप्पडुमॆऩ्ऱार् इ-पडियिल्। उण्मैयिल् तॆऱित्तल्-ताक्कियॆऴुदल्, पाय्दल् ऎऩ्ऱ पॊरुळदागैयाले उण्डैविल् ऎऩ्बदै किरुष्णऩुक्कु उवमैयाक्कि उण्डैविल् ऎऴुवदुबोल् विरैविल् नी पाय्न्दाय् ऎऩ्ऱुरैक्कलाम्। 'उण्डैविल् निऱत्तिल् कूऩ् सिदैय ऎऩ्ऱ पदवुरैप्पडियुमाम्। निमिर्त्तायॆऩ्ऱु सॊल्वदाऩाल् अदैप् पिऱविऩैयागक् कॊण्डु तॆऱिवित्ताय्-ऎऴुवित्ताय् निमिर्त्तायॆऩ्ग। त्रिवक्रैक्कु मूऩ्ऱु वक्रङ्गळ् इरुक्क, कूऩे सिदैय ऎऩ्ऱु कूऩै मट्टुम् सिदैत्तदॆऩ्बदु कूडुमो ऎऩ्ऩिल्, मुगम् पोऩ्ऱ नल्ल अङ्गङ्गळ् अदऩाल् सिदैयविल्लै ऎऩ्बदे एगारत्तिऩ् करुत्ताम्। अऩ्ऱि, कूऩे कूऩ् कूड ऎऩ्ऩलाम्। सामाऩ्यमाऩ वक्रम् सिदैवदु निऱ्क; पॆरिय कूऩ् कूड सिदैन्ददे ऎऩ्ऱु वियन्दबडि।  
+मणिवण्णा-मणियिऩ् स्वबावम् कण्डबोदे कॊळ्ळ विरुम्बप्पडुगै, - मुन्दाऩैयिल् ऎडुत्तु मुडियलाम्बडियिरुक्कै, विऩै विलक्कुगै, पॆरुमै पॆऱुविक्कै, कुप्पैयिलिरुन्दालुम् माणिक्कम् माणिक्कमे' ऎऩ्ऱबडि नीसरोडु सेर्त्तियिलुम् निलैमै माऱामै, पडिप्पु प्रम्मवित्यै पोलऩ्ऱि पामरऩुक्कुम् पऴैय पुण्यत्ताल् तिडेरॆऩ्ऱु पॆऱुम्बडियागै ऎऩ्ऱवाऱाम्; पल कुणङ्गळुळ् इवै सौसील्यत्तैक् काट्टुमवै। तेऩेमलरुम्। 'विष्णोः पदे परमे मध्व उत्सः' ऎऩ्ऱु अवऩदु सिऱन्द पदत्तिल् तेऩिऩ् प्रवाहम् इरुप्पदु ओदप्पॆऱ्ऱदु। इदै कङ्गाप्रवाहयॆऩ्बर् सिला। परमबदत्तिल् अवऩदु अऩुबव प्रवाहमॆऩ्बर् सिलर्। अवऩ् तिरुवडियिल् सॆय्युम् कैङ्गर्याऩुबव प्रवाह मॆऩ्बर् सिलर्। तेऩे। तेऩ् पोऩ्ऱ-पोक्यमाऩ ऎऩ्ऩलुमाम्। ' मलरुम् ऎऩ्ऱदाले त्रिविक्रमावदार मलर्च्चियुम् करुदप् पॆऱ्ऱदाम्। सेरुमाऱु विऩैयेऩ्। विऩैयुडैय नाऩ् सेरुवदै, अल्लदु सेर्वदऱ्कु वेण्डुम् उबायत्तै। आऱु-उबायम्। तिरुवडियिऱ् सेरुगैयावदु कैङ्गर्यम्। इदैविट्टु वेऱु विदमाऩ सम्च्लेषम् इवर् विरुम्बविल्लै। वेऱु वगैयाग सम्च्लेषमागिल् पिरिविऱ् पोले अङ्गुम् विऩैयुण्डॆऩ्ऱु ऎण्णि विऩैयेऩ् ऎऩ्ऱार् पोलुम्। इन्द नाऩ्गामडियिऩ् करुत्तु पॊऴिप्पुरैयिलुम् अवदारिगैयिलुम् सॊल्लप्पट्टदु कण्डुगॊळ्ग, उऩ्ऩोडु सेर नाऩ् तगादवऩॆऩ्ऱु ऎऩ्ऩै नाऩ् निऩैत्तदे विऩै। अव्विऩैयै इऩि विलक्कॆऩ्ऱदुमाम्। (५)  
+==
+</details>
 </details>

@@ -60,4 +60,250 @@ Her mind is confused and she is fascinated with you:’”
 
 नायकि हेळुत्ताळॆ- हंसगळे, निम्म भाग्य हिरिदु. नीवु निम्म हॆण्णुगळॊडनॆ कूडिकॊण्डिद्दीरि. ऒट्टागि,मृदुवागि नडॆदाडुत्ता नलिदाडुत्तिद्दीरि. नीवु ननगॆ उपकारमाडबेकु. नन्न प्रियतमनाद परमपुरुषन बळिगॆ होगि नन्न सङ्कटवन्नु अवनिगॆ अरिकॆ माडबेकु. अनेक जन्मगळिन्दलू नानु पापगळन्नु माडुत्तले बन्दिद्देनॆ. अवुगळॆल्लवू ऒट्टागि नन्नन्नु बाधिसुत्तिवॆ. अवुगळन्नु तॊडॆदु हाकुवुदक्कॆ आगुवुदे इल्लवल्ल ऎम्बुदु नन्न सङ्कट. नन्न मनस्सु पूर्तियागि कलकि होगिदॆ. सर्वनाशवागुत्तिदॆ. ई विषयवन्नुनन्न प्रियतमदल्लि नन्न परवागि अरिकॆमाडुविरा?
 </details>
+
+<details><summary>आऱायिरप्पडि (तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ्)</summary>
+
+(विदियिऩाल्) पापम् पण्णिऩाल् अदु माळुन्दऩैयुम् अनुभविक्क वेण्डावो? ऎऩ्ऩिल्; ऎऩ्ऩुडैय पापमेयो कालमॆल्लाम् अनुभवित्तालुम् माळाददु? ऎऩ्ऱु ऒरुत्ति मदियॆल्लाम् उळ्गलङ्गि अऱिविऴन्दाळ् ऎऩ्ऱु, तऩ्ऩुडैय दिव्यचेष्टितङ्गळाले ऎऩ्ऩैत् तोऱ्पित्तवऩुक्कुच् चॊल्लुङ्गोळ् ऎऩ्ऱु, भाग्यातिशयत्ताले परस्परं संश्लेषित्तु वर्तिक्किऱ सिल अऩ्ऩङ्गळैक् कुऱित्तुच् चॊल्लुगिऱाळ्। ३।
+</details>
+
+<details><summary>ऒम्बदिनायिरप्पडि (नञ्जीयर्)</summary>
+
+**मूऩ्ऱाम् पाट्टु**
+
+**विधियिऩाल् पॆडैमणक्कुम् मॆऩ्ऩडैय अऩ्ऩङ्गाळ्\*  
+मदियिऩाल् कुऱळ्माणाय् उलगिरन्द कळ्वर्क्कु\*  
+मदियिलेऩ् वल्विऩैये माळादो ऎऩ्ऱु\*ऒरुत्ति  
+मदियॆल्लाम् उळ्गलङ्गि मयङ्गुमाल् ऎऩ्ऩीरे**
+
+**अव--** मूऩ्ऱाम् पाट्टिल् – “तान्दाम् पण्णिऩ पाबम् तान्दामे अवश्यम् अनुभविक्क वेण्डावो” ऎऩ्ऱु उपेक्षित्तिरुक्किऱाऩागक् कॊण्डु, “ऎल्लैच्चदिरियाऩ सिन्दयन्दि पाबम् अनुभव विनाश्यमाग लाम्; नाऩ् पण्णिऩ पाबमेयो अनुभव विनाश्यमागादु?” ऎऩ्ऱु ऎम्बॆरुमाऩुक्कु विण्णप्पम् सॆय्यवेणुमॆऩ्ऱु सिल अऩ्ऩङ्गळै अर्थिक्किऱार्।
+
+**व्या--** (विधि ऎऩ्ऱु तॊडङ्गि) नाऩ् पण्णिऩ भाग्यत्ताले, पेडैयोडे संश्लेषित्तु अन्द संश्लेष रसत्ताले आगर्षगमाऩ नडैयैयुडैय अऩ्ऩङ्गाळ्!
+बुद्धि योगत्ताले वामन वेषऩाय्, गुणचेष्टितादिकळाले ईडुबडुत्तुम् स्वभावऩाऩवऩुक्कु। (ऒरुत्ति) ऒरुत्ति ऎऩ्ऩवे ताऩे “इऩ्ऩाळ्” ऎऩ्ऱु अऱिगिऱाऩिऱे ऎऩ्ऱु करुत्तु। (मदियॆल्लाम् ऎऩ्ऱु तॊडङ्गि) भगवत् प्रसादत्ताले मयर्वऱुम्बडि पॆऱ्ऱ ज्ञानप्परप्पॆल्लाम् निश्शेषमागक् कलङ्गि मयङ्गानिऩ्ऱाळ् ऎऩ्ऱु अऱिवियुङ्गोळ्।
+</details>
+
+<details><summary>पऩ्ऩीरायिरप्पडि (वादिकेसरि-जीयर्)</summary>
+
+** प** – अनन्तरम्, अवऱ्ऱिऱ्काट्टिल् नडप्पऴगैयुम् शुद्धियैयुमुडैय सिल अऩ्ऩङ्गळैक् कुऱित्तु, ‘ऎऩ्ऩै अनन्यार्हैयाक्किऩवर्क्कुक् तूदागवेणुम्’ ऎऩ्ऱु अपेक्षिक्किऱाळ्।
+
+ विधियिऩाल् – पाक्यत्ताले, (ऎऩ्ऩैप्पोले तऩियागादबडिये), पॆडै मणक्कुम् – पेडैयोडुङ्गूड पोगसक्तराय्क् कलन्दु, मॆऩ्ऩडैय अऩ्ऩङ्गाळ् – अत्ताले म्रुदुगदिगळाऩ अऩ्ऩङ्गाळ्! मदियिऩाल् – (इन्द्रऩुडैय अपेक्षैयुम् महाबलियौदार्यमुम् अविरुत्तमाम्बडियाऩ) पुत्ति सामर्त्त्यत्ताले, कुऱळ् माणाय् – वामनऩाऩ प्रह्मसारियाय्, उलगु इरन्द – लोकत्तै इरन्दु, (सिऱुगालैक्काट्टिप् पॆरुगालाले यळन्दुगॊण्ड कणक्किले ताऴनिऩ्ऱु कलन्दु ऎट्टादु) निऩ्ऱ, कळ्वर्क्कु – कृत्रिमर्क्कु, मदियिलेऩ् – (अऩ्ऱे इक्कळवऱियप्पॆऱादे) मदिगेडियाऩ ऎऩ्ऩुडैय, वल्विऩैयेयो – (अनुबवविनाश्यमल्लाद) वलिय विऩैयेयो, माळादॆऩ्ऱु – (सिन्दयन्दी प्रप्रुदिगळुडैय विऩैगळ् मुडियच्चॆय्दे) मुडियाददॆऩ्ऱु, ऒरुत्ति – ऒरुत्ति, मदियॆल्लाम् – (नीर्गॊडुत्त) मदियॆल्लाम्, उळ् कलङ्गि – आश्रयत्तोडे कलङ्गि, मयङ्गुम् – मोहियानिऩ्ऱाळ्, ऎऩ्ऩीर् – ऎऩ्ऩुङ्गोळ्।
+ऒरुत्तियॆऩ्ऱाले – “अदु अवऩ्गैयुणरुम्” ऎऩ्ऩुमाबोले तामे अऱिवरॆऩ्ऱु करुत्तु। विधियिऩालॆऩ्ऱदु – पोगशास्त्रमर्यादैयाले यॆऩ्ऱुञ् जॊल्लुवर्।
+इत्ताल् – कडगरुडैय आचारवैलक्षण्य•म् श्रैष्ट्य•न् दोऱ्ऱुगिऱदु।
+</details>
+
+<details><summary>ईडु (३६०००-पडि)</summary>
+
+<details><summary>ईडु (मणिप्रवाळम्)</summary>
+
+ईडु – मूऩ्ऱाम् पाट्टु। “अगल्वदुवो?” ऎऩ्ऱाप्पोले सॊल्लुगिऱ भक्तिवादङ्कळ् नमक्कुत् तॆरियादु; “अवश्यमनुभोक्तव्यम्” ऎऩ्ऱु सॊल्लुगिऱबडिये अनुभवित्ते अऱवेणुम् – ऎऩ्ऱु ईश्वराभिप्रायमाकक् कॊण्डु, “नाऩ् पण्णिऩ पाबमेयो अनुभवित्तालुम् माळाददु? ऎऩ्ऱु सॊल्लुङ्गोळ्” ऎऩ्ऱु सिल अऩ्ऩङ्गळै इरक्किऱाळ्।
+
+ (विधियिऩाल्) नीङ्गळ् शास्त्रम् सॊल्लुगिऱबडिये कलक्कैयाले, पिरिविऩ्ऱिये इरुन्दिगोळ्; इवळ् ‘अडैवु कॆडक् कलक्कैयिऱे ऎऩक्कुप् पिरिवु वन्ददु’ ऎऩ्गिऱाळ्। उङ्गळुडैय भाग्यत्ताले ऎऩ्ऩुदल्। ऎऩ्ऩुडैय भाग्यत्ताले ऎऩ्ऩुदल्।
+
+ अभिमत संश्लेषम् पुण्यफलम्, अभिमत विश्लेषम् पापफलम्;  
+(तङ्गळुडैय सुकृतत्ताले) अऩ्ऱिये इवै सेरविरुक्किऱ इरुप्पु इवळ् भाग्यमाकवुमाम्। पॆरुमाळ् पिराट्टियैप् पिरिन्दु कडलुम् मलैयुम् अरित्तुक्कॊण्डु वारानिऱ्कच् चॆय्दे, राज्यदारङ्कळै इऴन्द महाराजरैक् कण्डु, अवर्गुऱै तीर्त्तबिऩ्बिऱे तम् इऴविल् नॆञ्जु सॆऩ्ऱदु।
+अङ्ङऩऩ्ऱिक्के, इवै कुऱैवऱ्ऱु इरुक्किऱ इदुदाऩ् इवळ् कार्यमा यिरुक्कुमिऱे; नीर्मैयुडैयार्क्कुत् तन्दाम् इऴविलुम् पिऱरुडैय इऴविऱे नॆञ्जिल् मुऱ्पडप्पडुवदु। (पॆडै मणक्कुम्) पेडैयोडे कलक्कुम्। (पेडैयिऩुडैय करुत्तऱिन्दु) अत्तै उगप्पिक्कै।
+
+ (मॆऩ्ऩडैय अऩ्ऩङ्गाळ्) इव्वऩ्ऩ नडैगॊण्डो ऎऩ् कार्यम् सॆय्यप् पुगुगिऱदु? (मॆऩ्ऩडैय अऩ्ऩङ्गाळ्) “सा प्रस्खलन्ती” ऎऩ्ऩुमाबोले।
+इळैयबॆरुमाळुडैय ज्याघोषम् सॆविप्पट्ट अनन्तरम् मधुपानत्ताले वन्द कलक्कमुम् तॆळिन्दु, कऴुत्तिल् मालैयैयुम् अऱुत्तुप्पॊगट्टु, “इच्चीऱ्ऱत्तुक्कु नाम् मुऩ्ऩिऱ्कवॊण्णादु” ऎऩ्ऱु तारैयैप् पुऱप्पडविड, अवळ्, कलवियालुण्डाऩ पारवश्यमडङ्गलुम् नडैयिले तोऱ्ऱप् पुऱप्पट्टाप्पोलेयिरानिऩ्ऱदायिऱ्ऱु इवऱ्ऱिऩ् नडैयुम्। इळैयबॆरुमाळुडैय तिरुवुळ्ळत्तिल् सिविट्कुत् तारैयैयिट्टु आऱ्ऱवेण्डिऱ्ऱु काणुम्। “सा” – ऒरुगलवियुम् पिरिवुम् वेण्डादबडियाऩ नडैयऴगै उडैयवळ्; “प्रस्खलन्ती” – संश्लेषत्ताल् उण्डाऩ तुवट्चियाले तडुमाऱि, अडिमेलडियाग इट्टु वन्दाळ्; “मदविह्वलाक्षी” – मधुपानादिकळाले तऴुदऴुत्त नोक्कैयुडैयळाय् इरुन्दाळ्; “प्रलम्बकाञ्चीगुणहेमसूत्रा” – अरै नूल्वडम् इऴुप्पुण्डु वरुम्बडि पडुक्कैयिऱ् किडन्दबडिये पेणादे वन्दाळ्। “सलक्षणा” – सम्भोग सिह्नङ्गळ् काणलाम्बडि वन्दाळ्। “लक्ष्मण सन्निधानम् जगाम” -“ताय्क्कु ऒळिप्पदुण्डो” ऎऩ्ऱु पुऱप्पट्टु वन्दाळ्। “तारा” – तारैयाऩवळ्।
+“इळैयबॆरुमाळ् तिरुवुळ्ळत्तिल् सिविट्कु ऎत्ताले आऱ्ऱलाम्” ऎऩ्ऱु महाराजरुम् तिरुवडियुमाग विसारित्तु, “वेऱॊऩ्ऱाल् आऱ्ऱुमदल्ल, तारैयैयिट्टु आऱ्ऱवेणुम्” ऎऩ्ऱु तारैयै वरविट्टार्गळ्। “नमिताङ्गयष्टिः” – उरुगुबदत्तिले वळैन्दवै निमिर्क्कवॊण्णादाप्पोले, इत्तुवट्चि निरूपगम् इवळुक्कॆऩ्ऱु तोऱ्ऱुम्बडि इरुन्दाळ्। अप्पडिप्पट्ट नडैयऴगाले अवरैत् तुवक्किक् कारियङ्गॊळ्ळवऱ्ऱु इवैयुम् ऎऩ्ऱिरुक्किऱाळ्।
+
+ (मदियिऩाल्) अवर् साल दूरदर्शिकळ्किटिकोळ्! “रावणऩैप्पोले तलैयऱुत्तुविडवॊण्णादबडि औदार्यम् ऎऩ्ऱॊरु गुणलेशत्तै एऱिट्टुक्कॊण्डिरुन्दाऩ्; इन्द्रऩ् राज्यत्तै इऴन्दु निऩ्ऱाऩ्; इरण्डुक्कुम् अविरुद्धमाकच् सॆय्यलावदॆऩ्?” ऎऩ्ऱु “गोसहस्र प्रदातारम्” ऎऩ्गिऱबडिये कॊडुत्तु वळर्न्द कैयैक्कॊण्डु नीरेऱ्ऱु अवऩुक्कुक् कॊडुत्त विरगर्क्कु। (कुऱळ्) कोडियैक् काणि आक्किऩाऱ्पोले, पॆरियवडिवऴगैक् कण्णाले मुगन्दु अनुभविक्कलाम्पटि सिऱुक्किऩबडि। (माणाय्) ‘उण्डु’ ऎऩ्ऱु इट्टबोदोडु, ‘इल्लै’ ऎऩ्ऱु तळ्ळिक् कदवडैत्तबोदोडु वासियऱ मुगम् मलर्न्दुबोम्बडि इरप्पिले तऴुम्बेऱिऩ वडिवै उडैयऩाऩबडि।
+
+ (उलगिरन्द) तऩ् सङ्कल्पत्ताले उण्डाक्किऩ लोकत्तै “कॊळ्वऩ् नाऩ्” (³-८-९) ऎऩ्ऱु इरन्द। (कळ्वर्क्कु) “वञ्जगर्क्कु’‘ ऎऩ्ऱु तिरुमालैयाण्डाऩ् निर्वहिक्कुम्बडि। ऎम्बॆरुमाऩार्, “ऒऩ्ऱै निऩैत्तु ऒऩ्ऱैच् चॆय्दवर्क्कु” ऎऩ्ऱु अरुळिच्चॆय्वर्। महाबलियै वञ्जित्तदुम् ऎऩ्ऩै वशीकरिक्कैक्काग। कीऴ् ताऩ् “पॆरुनिलङ्गडन्द नल्लडिप्पोदु” (१-³-१०) ऎऩ्ऱिऱे आसैप्पट्टदुम्; “उलगङ्गॊण्ड अडियऩ् अऱिवरुमेऩि मायत्तऩागिलुम् कॊडिय ऎऩ्ऩॆञ्जम् अवऩॆऩ्ऱे किडक्कुम्” (५-³-५) ऎऩ्ऱुम्, “अऩ्ऱॊरुगाल् वैयमळन्द पिराऩ् वाराऩॆऩ्ऱु ऒऩ्ऱॊरुगाल् सॊल्लादु उलगु” (५-४-१०) ऎऩ्ऱुमिऱे इवर् किडप्पदु।
+
+ तिरुमङ्गैयाऴ्वारुम् “मुऩ्ऩम् कुऱळुरुवाय् मूवडि मण् कॊण्डळन्द मऩ्ऩऩ् सरिदैक्के मालागिप् पॊऩ्बयन्देऩ्” (पॆरिय तिरुमॊऴि ९-४-२) ऎऩ्ऱु(म्) इवर्गळॆल्लारुम् ईडुबडुवदु इच्चॆयलुक्किऱे।
+
+ (मदियिलेऩ्) पिरिगिऱ समयत्तिले, “पोगादेगॊळ्” ऎऩ्ऱेऩागिल् इप्पाडु पडादॊऴियलायिऱ्ऱे; अऱिवुगेडियाऩेऩ्। (वल्विऩैये माळादो) इवळॊरु दीर्क्घचिन्तयन्तियायिऱ्ऱु। ऎल्लैच् चदिरियाय् गुरु दर्शनत्तिले मुडिन्दाळिऱे अवळ्।
+
+ “तच्चित्तविमलाह्लाद” इ³त्यादि– अवऩ् पक्कलिले नॆञ्जै वैक्कैयाले, पुण्यफलम् अनुभवित्ताळ्; अन्निऩैविऩ्बडि अनुभविक्कप् पॆऱामैयाले पापफलम् अनुभवित्ताळ्; आगैयाले पुण्यबाबङ्गळ् इरण्डुम् अरैक्षणत्तिले अनुभवित्ताळिऱे अवळ्। (ऒरुत्ति) “ऒरुत्ति” ऎऩ्ऱाळ् अऱियुमो? ऎऩ्ऩिल्; ऎय्दवऩ् कै उणरादो? “इऩ्ऩ काट्टिले माऩ्बेडै एवुडऩे किडन्दु उऴैयानिऩ्ऱदु” ऎऩ्ऱु ऊरिले वार्त्तैयाऩाल्, ऎय्दवऩ् कै उणरादो? “नीयऩ्ऱो ऎय्दाय्” ऎऩ्ऱु सॊल्लवेण्डाविऱे। (ऒरुत्ति) संसारविभूतियिलुळ्ळ इवळ् ऒरुत्तियुमिऱे; संसारिगळ् पुऱम्बे अन्यबरर्; नित्यसूरिगळुक्कु विश्लेषमिल्लै; मऱ्ऱैयाऴ्वार्गळ् इवरुक्कु अवयवमायिरुप्पर्गळ्।
+
+ (मदिगलङ्गि) अऱिवऴिन्दाळ् ऎऩ्ऩुङ्गोळ्। तऩ्ऩऱिवु अऴिन्दाळागिलुम् नाम् कॊडुत्त अऱिवु उण्डु ऎऩ्ऱिरुप्पर्; (मदियॆल्लाम् कलङ्गि) नाम्गॊडुत्त अऱिवु कॊण्डु “तत्तस्य सद्रुशम् भवेत्” ऎऩ्ऱिराळो? ऎऩ्ऱिरुप्पर्; अऱिवु तन्दार् तामऩ्ऱो? ऎऩ्ऱु अऱिवियुङ्गोळ्। ताम् ‘मयर्वऱु‑त्तुत्’ तन्द ज्ञानप्परप्पॆल्लाम् कलङ्गुगैक्कु उडलायिऱ्ऱु ऎऩ्ऩुङ्गोळ्। मेलॆऴच् चिऱिदु कलङ्गिऱ्ऱागिलुम्, पिऩ्ऩैयुम् नाम् कॊडुत्त अऱिवऩ्ऱो? अप्पडि कलङ्गुमो? ऎऩ्बर् – (मदियॆल्लाम् उळ्गलङ्गि) ताम् तन्द \*मयर्वऱु मदिनल मॆल्लाम् अडिमण्डियोडे कलङ्गिऱ्ऱु ऎऩ्ऩुङ्गोळ्। अत्तऩैयो? नाम् इरुन्दोमे; पिऩ्बु नाम् पोऩवाऱे अऱिवु कॊडुत्तुक् कॊळ्ळुगिऱोम् ऎऩ्ऱिरामे – (मयङ्गुमाल्) “मयङ्गिऩाळ्” ऎऩ्ऩिल्, “इऩिप् पोऩाल् सॆय्वदु ऎऩ्?” ऎऩ्ऱिरुप्पर्; मुडियुम् दशैयायिऱ्ऱु ऎऩ्ऩुङ्गोळ्। (ऎऩ्ऩीरे) उङ्गळ् तलैयिल् पऴियैत् तुडैक्कप् पारुङ्गोळ्; अऱिवित्तबिऩ्बु वारादॊऴिन्दाल् अवऩदऩ्ऱो अवद्यम्। आर्त्तध्वनि पॊऱुक्कमाट्टाऩ्, अऱिवियुङ्गोळ्। (ऎऩ्ऩीरे) उङ्गळुक्कु स्वरूपम्; अवऩुक्कु गुणम्; ऎऩक्कु सत्तै; उङ्गळुक्कु ऒरु उक्ति।
+</details>
+
+<details><summary>ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+
+<details><summary>अवतारिका - ३</summary>
+
+'दूरीभवामी'त्य् आदि-वत् उक्तान् भक्तिवादान् न वयं जानीमः । 'अवश्यम् अनुभोक्तव्यम्' इति उक्त-प्रकारेणानुभवेनैव विनाश्यं खल्व् इति ईश्वराभिप्रायं ज्ञात्वा, 'मया कृतं पापम् एव किम् अनुभवेनापि न नश्यति इति' वदता इति,  याचते ।
+
+</details>
+
+<details><summary>मूलम् - ३</summary>
+
+विधिना स्त्रियो हर्षयन्तो मृदुगतयो हंसाः, मत्या वामन-ब्रह्मचारी भूत्वा लोकं याचितवतः कुहकस्य । मतिशून्यायाः क्रूर-पापम् एव न नश्येद् इति काचित् मतिषु सर्वास्व् अन्तः क्षुभिता  वदत ॥ ३ ॥
+
+</details>
+
+<details><summary>टीका - ३</summary>
+
+विधिना - यूयं शास्त्रोक्त-प्रकारेण संश्लिष्टाः । अतो विश्लेषम् अन्तरा स्थिताः । अयम् अक्रमेण संश्लिष्टो ऽतो विश्लेषो ऽजनीत्य् आह । युष्माकं भाग्येनेति वा मम भाग्येनेति वा; अभिमत-संश्लेषः पुण्य-फलम् । अभिमत-विश्लेषः पाप-फलम् । [ भवतां सुकृतेन ] यद् वा एतेषां मिथुनीभूयावस्थानम् अस्याः भाग्यम् । स्वामी स्वामिन्या विश्लेषं प्राप्य समुद्रे, पर्वते चान्विष्यागच्छन् राज्य-दार-परिभ्रष्टं महा-राजं दृष्ट्वा  दूरीकृत्य, अनन्तरं खलु स्व-दुःखे मन आधत्त । अत्र तथा नास्तीति । एषां  कार्यं खलु; शीतल-स्वभावानां स्व-दुःखाद् अन्येषां दुःखं खलु मनसि प्रथमं निविशते ।
+स्त्रियो  - स्त्रीभिः संश्लेषं कृत्वा तासाम् अभिप्रायं ज्ञात्वा ताः प्रहर्षयन्तः । मृदु-गतयो हंसाः - एतद्-हंस-गतिम् आदाय किम् अस्मद्-कार्यं कुरुत । मृदु-गतयो हंसाः - "सा प्रस्खलन्ती"[^4_3_1_Star](रा॰ कि॰ ३३-३७) इतिवत् ।  
+
+[^4_3_1_Star]: मदविह्वलाक्षी प्रलम्ब-काञ्ची-गुण-हेम-सूत्रा । सलक्षणा लक्ष्मण-सन्निधानं जगाम तारा नमिताङ्गयष्टिः ॥ 
+
+[[P100]]
+
+बाल-स्वामि-ज्या-घोष-श्रवणानन्तरं  कण्ठस्थ-मालां छित्त्वा विकीर्यास्य कोपस्य भयेनाग्रे स्थातुम् अशक्तस् ताराम् अग्रे निरगमयत् । सा संश्लेष-जनित-पारवश्यं सर्वं गत्या ज्ञापयन्तीव निर्जगाम । तथैतेषाम् अपि गतिः । बाल-स्वामिनो हृदयौष्ण्यं तारया निवारणीयं जातम्, सा - संश्लेष-विश्लेषानपेक्ष-गति-सौन्दर्यवती । प्रस्खलन्ती -  वैक्लव्येन मन्दं मन्दं पदं विन्यस्यन्त्य् आगता । मद-विह्वलाक्षी - मद्य-पानादिना विह्वल-दृष्टिः ।  - काञ्ची-गुणो  तथा शय्यावस्थित-प्रकारेणासमाहितागता । स-लक्षणा -  । लक्ष्मण-सन्निधानं जगाम मातुः किम् 
+
+[[P101]]
+आवरणीयम् इति निर्गत्यागता । तारा - बाल-स्वामिनो हृदयौष्ण्यं केन निवारणीयम् इति महा-राज-हनुमद्भ्यां विचार्य, अन्येन न निवारयितुं शक्यं तारया निवारणीयम् इति निश्चित्य तारा प्रेषिता । नमिताङ्ग-यष्टिः[^4_3_2] - यथा ताप-परिपाक-नमितं नार्जवं प्राप्नोति तथा एतद्-विह्वलत्वम् अस्याः निरूपकम् इति स्थिता ।
+
+तादृश-गति-सौष्ठवेन तं विह्वलीकृत्य कार्यं कारयेयुर् इति तिष्ठती यम् । मत्या - सो ऽति-दूरदर्शी भोः ! रावणवच्-छिरश्-छेदनायोग्यः, औदार्याभिधम् एकं गुण-लेशं सम्पाद्य स्थितः । इन्द्रो राज्याद् भ्रंशितः । उभयोर् अविरोधेन किं कर्त्तव्यम् इति ।
+
+दक्षिणो दक्षिणं रामो महा-परिघ-सन्निभम् ।  
+ ( उपधाय भुजं महत् (रा॰ यु॰ २.८)  ॥ )
+
+इत्य् उक्त-प्रकारेण दत्त्वाऽभिवृद्धेन हस्तेन जलं गृहीत्वा तस्मै दत्तवतश् चतुरस्य । वामन-- कोटिं काकणिकाम् इव महद्-रूपं नेत्रेण क्रोडीकृत्यानुभवितुं योग्यं ह्रस्वम् अकरोत् । ब्रह्मचारी भूत्वा - "अस्तीति" दाने "नास्तीति" कपाट-पिधाने चाविशेषेण प्रसन्न-मुखो गच्छतीत्य् एवम् याच्ञा-किण-तद्-रूपवान् इत्य् अर्थः । लोकं याचितवतः - स्व-संकल्पोत्पादितं लोकम्  (स॰ ३.८.९) याचितवतः । कुहकस्य - वञ्चकस्येति श्री-मालाकारस्य निर्वाहः, श्रीरामानुजः "एकं विचार्यैकम् अनुतिष्ठतः" इत्य् आह । महाबलेर् वचनम् अपि मां वशीकर्तुम्, पूर्वं "महापृथिवीं क्रान्तवतः समीचीनं चरण-कुसुमम्" (स॰ १.३.१०) इति हि स्वयम् अभिलषितवान् । "लोकग्राहिचरणौ दुर्ज्ञानशरीरो मायावी तथाप्युग्रं मन्मनः स एवेति तिष्ठती"ति (स॰ ५.६.५), "तदैकदा भूमि  नागच्छेत् इति, एकमेकदा न वदेल् लोक" (स॰ ५.४.१०) इति किलायं तिष्ठति । श्री-परकाल-सूरिर अपि "पूर्वं ह्रस्व-रूपो भूत्वा त्रिपद-पृथिवीं प्रतिगृह्य क्रमतो राज-चरित्रस्य व्यामुग्धा रूप-भ्रष्टा जातेति (पे॰ तिरु॰ ९.४.२) एते सर्वे व्यामुह्यन्त्य् एतच्-चरित्रे खलु ।  - विश्लेष-समये "मा गच्छ" इत्य् अवदं चेद् एतद्-अवस्था न स्यात् । मतिभ्रष्टा जाता ।  न नश्येत् - इयम् एका दीर्घ-चिन्तयन्ती । चातुर्य-सीमा  एव ननाश सा । (काचिद् आवसथस्यान्ते स्थित्वा दृष्ट्वा बहिर् गुरून् ।  
+तन्-मयत्वेन गोविन्दं दध्यौ ) । तच्-चित्त-विमलाह्लाद  (वि॰ ५.१३.२.१) क्षणपुण्यचया तदा ।  
+तद्-अप्राप्ति-महद्-दुःख-विलीनाशेष- ॥  
+चिन्तयन्ती  परब्रह्म-स्वरूपिणम् ।
+
+[^4_3_2] ः मृदुपाकेन दीर्घीकर्तुं न शक्यते यथा तथा अस्या नम्रीभावस्य निरूपकमिति भासत इव स्थिता ।
+
+
+[[P102]]
+निरुच्छ्वासतया  गतान्या गोप-कन्यका ॥ इत्यादि ।तस्मिन् मनः संस्थापनात् पुण्य-फलम् अन्वभवत् । तच्-चिन्ता-प्रकारेणानुभवालाभेन पाप-फलम् अन्वभवत् । ततः पुण्य-पापे उभे अपि क्षणार्द्धे ऽन्वभवत् सा । काचिद् -  कथं विद्यात् ? इति चेत्, सन्दधतो हस्तो न जानाति किम् ? "अमुक-वने हरिणी बाणेन सह क्लिश्यती"ति ग्रामे प्रवृत्तौ बाणं प्रेरितवतो हस्तो न स्मरेत् किम् ? त्वं खलु "विद्धवान्" इति न वक्तव्यं खलु । काचित् - संसार-विभूतौ स्थितेष्व् इयम् एकैव । संसारिणो बहिर् एवान्य-पराः, नित्य-सूरीणां विश्लेषो नास्ति, अन्ये सूरयो ऽस्यावयवाः । मतिषु क्षुभिता - मतिभ्रष्टेति वदत । स्वीय-मति-भ्रंशे ऽपि मया दत्ता मतिर् अस्तीति तिष्ठेत् । मतिषु सर्वासु क्षुभिता - मद्-दत्तं ज्ञानम् अवलम्ब्य [^4_3_3_Star] "तत्तस्य सदृशं भवेद्" (रा॰ सु॰ ३६.३०) इति कुतो न  वदेत् । "ज्ञान-प्रदः स्वयं खलु" इति ज्ञापयत स्वयम् । अज्ञानं निवर्त्य दत्त-ज्ञान-विस्तरस्य सर्वस्य क्षोभस्य हेतुर् जातः इति वदत । उपरितन--क्षोभे ऽपि पुनरपि मद्-दत्त-ज्ञानं खलु तथा न क्षुभ्येद् इति वदेत् । मतिषु सर्वासु अन्तः-क्षुभिता - स्व-दत्तो ऽज्ञान-निवृत्ति-मत्यानन्दस् सर्वो ऽपि अधः कर्द्दमेन सह क्षुभित इति वदत । किम् एतावता ? वयं तिष्ठामः खलु । तत्र गत्वा ज्ञानं दद्म इति विलम्बं कुर्यात्, तद्-अभावार्थं मुह्यति (वि॰ ५.१३.२१) । मुमोहेत्य् उक्तौ अथ गत्वा किं कुर्याम् इति तिष्ठेत् । नाश-दशा-गतेति वदत । वदत - युष्मत्-शिरस्य् अपवादं मार्जयत । ज्ञापनानन्तरं नागच्छति चेत् तस्यैवावद्यम् ।  न सहेेत, ज्ञापयत । वदत - युष्माकं स्वरूपम्, तस्य गुणः, मम सत्ता, युष्माकम् एकोक्तिः ॥ ३ ॥
+
+[^4_3_3_Star]: एतत् पश्यतो नायकस्य विश्लेषो न युक्तः इति  खलु । किमिदं संगच्छते ।
+
+</details>
+
+<details><summary>हिन्दी - ३</summary>
+
+भावार्थ — यह ठीक है कि - अपने द्वारा किया गया शुभाशुभ कर्म, अवश्य भोक्तव्य है, फिर भी क्या मेरा पाप कर्म, भोगने पर भी समाप्त नहीं होगा ? इस सन्देश को मेरे स्वामी से कह दो। यह, हंसों के प्रति कहा जा रहा है।
+
++ सौभाग्य से संश्लेष प्राप्त करके स्त्रियों के अभिमत कार्य कर उन्हें हर्षित करने वाले सुन्दर गतिशील हे राजहंसों ! बुद्धिबल से वामन ब्रह्मचारी होकर भूमि की भिक्षा मांगने वाले कपटी भगवान् से जाकर यह सन्देश कह दो कि 'क्या मतिहीन मेरा क्रूर पाप का भोग से अन्त नहीं होगा ?' ऐसा कहती हुई एक अनुपम नायिका, पूर्णतः मतिभ्रष्ट होकर अचेत हो गयी है ॥ ३ ॥
+</details>
+</details>
+
+<details><summary>ईडु (Rangaswami en)</summary>
+
+**1.4:3. The devotee has to earn the grace of the Lord Śrīman Nārāyaṇa**
+
+**Transliteration**
+
+> “Vitiyiṉāl peṭaimaṇakkum meṉṉaṭaiya aṉṉaṅkāḷ!  
+> matiyiṉāl kuṟaḷmāṇāy ulakuiranta kaḷvarkku  
+> matiyilēṉ valviṉaiyē māḷātō eṉṟuorutti  
+> matiellām uḷkalaṅki mayaṅkumāl eṉṉīrē”.
+
+**Verbal Translation**
+
+Vitiyiṉāl: out of the great fortune; peṭaimaṇakkum: by enjoying with the company of spouses; meṉṉaṭaiya: the gentle walk; aṉṉaṅkāḷ!: Oh! Swan; matiyiṉāl: out of the cleverness; kuṟaḷ: the dwarf (the Lord [[Vāmaṇa|Vāmana]]); māṇāy: as brahmacāri; ulaku: the earths; iranta: by begging; kaḷvarkku: to the covetous; matiyilēṉ: I, the ignorant; valviṉaiyē: this cruel karma; māḷātō: will it be never end?; eṉṟu: as the way of; orutti: this girl; matiellām: whole consciousness; uḷkalaṅki: out of the inner confusion; mayaṅkumāl: unknowingly lost; eṉṉīrē: Go and tell.
+
+**Translation**
+
+> ‘Oh! Swan, great fortune has showered you, i.e., the togetherness of your lady bird with gentle walk. The clever dwarf brahmacāri has covertly taken the earths by asking for alms. Go tell Him, ‘this ignorant girl out of confusion has lost her whole consciousness and thinking that, her cruel karma will never end’.
+
+**1.4:3.1. Introduction: Nammāḻvār’s committed sins are not to be eradicated**
+
+As the reflection of the second verse of this decade, Nammāḻvār thinks the following truth as the direction of the holy thinking of the Lord Śrīman Nārāyaṇa, i.e., one ought to experience the result of his own demerits and earn the grace of Lord for his emancipation. The Āḻvār, by minding the same, through this stanza, requests the swan, the messenger to convey the truth to the Lord as, ‘though my committed sins are experienced through the births, yet, they shall not be eradicated’.
+
+[[P445]]
+
+**1.4:3.2. Commentary**
+
+**1.4:3.2.1. The Parāṅkuśa Nāyakī gives importance to the union of swan partner**
+
+‘Oh! Swans, great fortune has showered you, i.e., the togetherness of your lady bird’. Nammāḻvār as the Parāṅkuśa Nāyakī conveys, ‘Oh! Swans, since you get union in the direction of holy text, you are not having the separation, but, since I am trying to get union with the Lord Śrīman Nārāyaṇa without any disciplinary observations like marriage, I am in separation with Him’. In this place, the term, ‘fortune’ is explained. Fortune’ means the ‘swans’ fortune’. In another context, the word refers to the truth that, the result of fortune is union of lovers and the result of misfortune is separation of them. So, the Nāyakī intelligibly uses the statement, ‘Oh! Swans, great fortune has showered upon you, i.e., the togetherness of your lady bird’. By giving importance to the Nāyakī, the term ‘fortune’ shall be commented as ‘the [[Parāṇkusa|Parāṅkuśa]] Nāyakī’s fortune’. To this commentation, there is a question, ‘how the swans are in [[unioun|union]] out of the fortune of the Nāyakī?’. The answer follows with the citation from Śrī Rāmāyaṇa. When Śrī Rāmā was searching Sītāprāṭṭī through the oceans and mountains, he met Sugrīva, who had also lost his wife and kingdom. At that time, Śrī Rāmā cheerfully ensured Sugrīva that, after the proper settlement of him only, he will think about the efforts to solve his own sufferings. So, it is commented that, as Śrī Rāmā to Sugrīva, the Nāyakī of Nammāḻvār’s gracious intention is focused for the sake of the union of the swans. ‘Why Śrī Rāmā at the first eradicate the sufferings of Sugrīva?’. Those who are having nīrmai ‘compassion’[^1_4_58], certainly he will not think about his sufferings, but, gives prime importance to settle the others’ sufferings. So, through the commentation of, ‘the Nāyakī’s fortune’, it is specified that, Nammāḻvār, by not minding his sufferings of separation, gives special importance to the union of swan partner. In another words, by realizing the tune of lady swan’s heart only, the Āvār uses the statement, ‘Oh! Swans, great fortune has showered you, i.e., the togetherness of your lady bird’.
+
+[^1_4_58]: The following verse of the text, Naṉṉeṟi (10) shall be remembered. “Taṅkuṟaitīr vuḷḷār taḷarntu piṟarkṟūum veṅkuṟaitīrk kiṟpār viḻumiyōr; - tiṅkaḷ kaṟaiyiruḷai nīkkak karutātu ulakil niṟaiyiruḷai nīkkumēl niṉru”. ‘The venerable elders will eliminate the acute hardships of others unmindful of decreasing their own setbacks. Similarly the bright moon from the blue sky will eliminate the darkness of the world without thinking of removing the pitch darkness on its own.’
+
+**1.4:3.2.2. The swan’s tender walk is compared with Tārā’s walk**
+
+‘Oh! Swans with gentle walk’. The phrase refers to the Nāyakī’s blissful statement about the swans as, ‘are you going to fulfill my desire [[P446]] of union along with the Lord with such tender walk?’. The Commentator beautifully compares this swans’ tender walk with Tārā’s’ walk as depicted in Śrī Rāmāyaṇa. As quoted, ‘thereupon Tārā, with faltering feet and eyes wild with wine, the golden chains of her zone flowing (about her hips), - graced with auspicious marks, sought Śrī Lakṣmaṇa’s presence with downcast look’[^1_4_59], after Vāli was vanquished and forgetting the help of Śrī Rāmā as personally committed with him, Sugrīva was enjoying the physical union with Tārā. Śrī Rāmā sent Śrī Lakṣmaṇa to check the condition of Sugrīva. Śrī Lakṣmaṇa arrived at the place of Sugrīva with great anger with roaring. By hearing Śrī Lakṣmaṇa’s roar and sound of the string of his arrow, Sugrīva trembled and realized that, his wife Tāra alone can pacify Śrī Lakṣmaṇa’s anger. So, Sugrīva sent her wife to Śrī Lakṣmaṇa. Tāra approached Śrī Lakṣmaṇa as after having enjoyed the sensual pleasure with Sugrīva and had a staggered walk with dress in irregular manner and blurred vision due to the consumption of wine. Thus, the Commentator beautifully compares the swan’s walk with staggered walk of Tārā. ‘Is it acceptable to send Tārā, the queen of the kingdom of Sugrīva to face Śrī Lakṣmaṇa?’. According to Śrī Rāmāyaṇa, it is the well known fact that, Tārā has a motherly affection towards Śrī Lakṣmaṇa. So, though Tārā is the queen, Sugrīva sent her to Śrī Lakṣmaṇa[^1_4_60] to pacify his angry mood out of her motherly affection upon him.
+
+[^1_4_59]: “Sā praskhalantī madaviḥvalākṣī pralambagāñcīguṇahemasūtrā/ salakṣaṇā lakṣmaṇasannidhānam jagāma tārā namitāṅgayaṣtiḥ//” - Śrī Rāmāyaṇa Kiṣkindhā-Kāṇḍa 33:37.
+
+[^1_4_60]: This sentence is rasokti ‘sentence expresses the sense of bliss’. In this context, Tārā is cilēṭai (śleṣa) - Paronomasia ‘figure of speech in which a word or phrase admits of two or more interpretations.’
+
+**1.4:3.2.3. All the Āḻvārs glorified the Lord Śrīman Nārāyaṇa’s act of [[brhmachāri|brahmacāri]]**
+
+‘The clever dwarf brahmacāri has covertly taken the earths by asking for alms’. Unlike Rāvaṇa, who ought to be killed, Māvali had the quality of giving donation. Once, Indra lost his kingdom. For the sake of not having opposition to Rāvaṇa’s status to be killed and Indra’s status of lasting the kingdom, as described, ‘the donor of thousand kine’[^1_4_61], as the one who has hands, which are greatly known the generosity, i.e., the Lord in dwarf form received the world as donation. Moreover, the Nāyakī, through this endorsed the Lord’s grandeur foresight as well as the pleasingly justifiable and balanced attitude as, ‘cāla [[dhūradarśi|dūradarśi]]’[^1_4_62]. ‘Dwarf’. For the sake of enjoying the divine darśana, the Lord as transformed a crore into single unit (kōṭiyai kāṇiyākkiṉāṟpōṉṟu), changed His very big śarīra [[P447]] into small form. ‘Brahmacāri’. The Lord took the form of brahmacāri, the celebrated one, who equally smiled when somebody gave food as alms as well as some denied the same by shutting the door. ‘Covertly taken the earths by asking for alms’. For this statement, the Śrīvaiṣṇava scholar, [[Tirumaliyāṇṭāṉ|Tirumalaiyāṇṭāṉ]] comments as follows. As informed, ‘Oh!, the Wicked Lord who begged three steps and took the earth!’[^1_4_63], the Lord covertly got the earths, which are created out of His own saṅkalpa. But, Emperumāṉar graciously commented this act as, ‘by thinking of something, He did something else’. It expresses that, the Lord cheated Māvali and through the glorified action, He attracted the Nāyakī’s spiritual attraction towards Him. If asked, ‘is the Nāyakī submitted herself to this Lord’s cheating?’. The answer is, ‘yes’. As mentioned, ‘His lotus feet measured the earth’[^1_4_64], it is endorsed through her own words. This truth of ‘asking alms’ is gloriously accepted by the Nāyakī of Nammāḻvār as, ‘may be He is a worldgrabber and hard to understand. Pity, my wicked heart still longs for Him alone’[^1_4_65] and ‘the Lord who measured the earth then shall not come’[^1_4_66]. Tirumaṅgaiyāḻvār also pleasurably accepted the Lord’s activity as, ‘infatuated by the bachelor king, who came in the yore and measured the earth in three strides, I lost my rough to Him’[^1_4_67]. Thus, it is inferred that, all the Āḻvārs have glorified the Lord’s act of clever dwarf brahmacāri who has covertly taken the earths by asking for alms.
+
+[^1_4_61]: “Dakṣiṇo dakṣiṇam rāmo mahā parighasannibham/ [[gosahasrapradātāramupadhāyabhujam|gosahasrapradātāramupadhāya bhujam]] mahat//” - Śrī Rāmāyaṇa [[Uaddhara-Kāṇḍa|Uttara-Kāṇḍa]] 21:7-8.
+
+[^1_4_62]: Cāla [[dhūradarśi|dūradarśi]] - One, who knows the things, which are in distance. In this situation, the Īṭu 36,000 Paṭi commentary states as, “rāvaṇaṉaippōlē talaiyaṟuttuviṭavoṇṇātapaṭi audāryam eṉṟoru guṇaleśalli ēriṭṭuk koṇṭiruntāṉ; indran rājyattai iḻantu niṉṟāṉ; iraṇṭukkum aviruddhamkat ceyyalāvateṉ?” (Refer to Bhagavadviṣayam, vol. 1B, (1999), op.cit., pp. 595-597). If start to explain the background of Indra and Māvali, the pages and time may extend beyond the limit. So, the reader may discuss the background with the traditional Śrīvaiṣṇava scholar.
+
+[^1_4_63]: “Koḷvaṉ nāṉ māvali mūvaṭi” - TVM 3.8:9.
+
+[^1_4_64]: “Peru nilaṅkaṭanta nal aṭi pōtu” - TVM 1.3:10.
+
+[^1_4_65]: “Ulakam [[kōṉṭa|koṇṭa]] aṭiyaṉ, aṟivu aru mēṉi māyattaṉ; ākilum koṭiya eṉ neñcam avaṉ eṉṟē kiṭakkum” - TVM 5.3:5.
+
+[^1_4_66]: “Aṉṟu orukāl vaiyam aḷanta pirāṉ vārāṉ eṉṟu oṉṟu orukāl collātu ulaku” - TVM 5.4:10.
+
+[^1_4_67]: “Muṉṉam kuṟaḷ uru āy, mūvaṭi maṇ koṇṭu aḷanta maṉṉaṉ caritaikkē māl ākip poṉ payantēṉ” - Periya Tirumoḻi 9.4:2.
+
+**1.4:3.2.4. The Nāyakī of Nammāḻvār is the dīrgha Cintayantī**
+
+‘This ignorant girl’. The Nāyakī of Nammāḻvār thought of herself as ignorant girl because while the Lord left her, she should have requested Him not to leave her. Perhaps, if she requested the Lord, she may not suffer out of the separation with Him. Since she not requested Him, at present she suffers. So, she thought of herself as, ‘I am not intelligent’. ‘This ignorant girl is thinking that, her cruel karma will never end’. This announcement positively explicates the true meaning that, since the girl is intelligent and intensely thinking as such, definitely her cruel karma will be altogether nullified. So, the Commentator positively compared the Nāyakī as, ‘dīrgha Cintayantī’[^1_4_68]. Here, the story of Cintayantī is sharply placed. Cintayantī was a Gopī and wanted to see the Lord Kṛṣṇa. But, she caught [[P448]] in a tight situation at her house, where her mother-in-law and others were at the hall way. So, she was unable to go to the Lord Kṛṣṇa’s place. But, she heard the flute music of the Lord Kṛṣṇa and wanted to go to Him immediately. But, due to the restriction of situation, she deeply meditated upon the blissfulness of the Lord Kṛṣṇa and because of it her entire virtues as well as vices were nullified. Moreover, since her good and bad karmas were nullified, suddenly her śarīra at once gave up and her ātma attained the mokṣa. If so, ‘how the Nāyakī nullified the both karmas?’. Śrī Viṣṇu Purāṇa declares, ‘since she put her heart with the Lord Kṛṣṇa, she enjoyed good karma, since she is not able to experience the bliss of the Lord as that of her thinking, she also enjoyed bad karmas. So, she has experienced the both karmas within a half kṣaṇa’[^1_4_69]. So, based on this statement, it is delineated that, the Nāyakī of Nammāḻvār also experienced the good as well as bad karmas. In this context, since the Nāyakī’s state is as that of Cintayantī, she is aptly named as, ‘[[dīrkgha|dīrgha]] Cintayantī’.
+
+[^1_4_68]: Cintayantī is a cowherd girl. The Commentator intelligibly differentiated the Nāyakī of Nammāḻvār from Cintayantī.
+
+[^1_4_69]: “Taccittavimalāhlādakṣiṇapuṇyacayā tadā/ [[tadaprāptimahāduḥkkhavilīnāśeṣapātakā|tadaprāptimahāduḥkhavilīnāśeṣapātakā]]// cintayantī jagatsūtim parabrahma svarūpiṇam/ nirucchvāsatayā muktim gatānyā gopakanyakā//” - Śrī Viṣṇu Purāṇa 5.13:21-22.
+
+**1.4:3.2.5. It is identified that, the Nāyakī of Nammāḻvār is ignorant girl**
+
+‘This ignorant girl’. To this remark, if asked, ‘how it is possible to identify the Nāyakī by the Lord through this general proclamation?’. As answer, the Commentator proceeds his commentary. If a deer is hunted by a particular hunter’s bow and if it is told by somebody as, ‘a deer is hunted through an arrow and it is in the forest’[^1_4_70], then, the hunter can easily identify the hunt. In this situation, it is not necessary to ask the hunter as, ‘do you hunted the deer?’. Like that, if it is stated as, ‘this ignorant girl suffers because of separation’, then, the Lord Śrīman Nārāyaṇa certainly will grasp the Nāyakī of Nammāḻvār, who suffers so much because of the separation with Him. Moreover, she will be identified in another way also. It is delineated that, within the samsāra vibhūti, the Nāyakī alone suffered for the union with the Lord. If asked, ‘why, is it not there somebody else suffer out of separation?’. In this world, all the samsāris are thinking about other things except the Lord. Also, there is no separation for the nityasūris. As well, all the Āḻvārs[^1_4_71] are assumed as the parts of the Nāyakī of Nammāḻvār. So, it is inferred that, if stated as, ‘this ignorant girl’, then definitely the specification points out the Nāyakī of Nammāḻvār.
+
+[^1_4_70]: The Commentator with proper anecdote, made clear the concerned truth.
+
+[^1_4_71]: To Nammāḻvār, Bhūtatāḻvār is head, Poykaiyāḻvār and Pēyāḻvār are the holy eyes, Periyāḻvār is holy face of the Lord Śrīman Nārāyaṇa, Tirumaḻicaiyāḻvār is neck, Kulacēkarāḻvār is holy hands, Toṇṭaraṭippoṭiyāḻvār is chest, Tirumaṅgaiyāḻvār is holy navel and Maturakaviyāḻvār and Śrī Rāmānuja are the holy feet of the Lord. It is the traditional view of Śrīvaiṣṇavism.
+
+[[P449]]
+
+**1.4:3.2.6. The Lord gives divine knowledge to the Nāyakī, but there is separation**
+
+‘Out of confusion has lost her whole consciousness and thinking that, her cruel karma will never end’. The word, ‘consciousness’ signifies the knowledgeable aspects. In this situation of the Nāyakī, the Lord may think that, though she lost herself, but, she possesses the divine knowledge. In this place, it is to be properly analyzed about this mode of thinking of the Lord and the confused state of divine knowledge of the Nāyakī of Nammāḻvār. As announced, ‘if blocking up Laṅkā with his army, that afflictor of hostile hosts Kākutstha took me (hence), that would be worthy of him’[^1_4_72], as [[Sitāpirāṭṭī|Sītāpirāṭṭī]] stayed at Laṅkā, the Nāyakī also stayed in the flower garden with intended thinking of the Lord Śrīman Nārāyaṇa. The above statement, specifies the truth that, the whole extended divine knowledgeable aspects of the Nāyakī without the trace of ignorance has totally confused altogether. It is realized through the response of the Nāyakī towards swans, ‘this divine knowledge, which I possessed is given to me by Him only’[^1_4_73]. The Nāyakī further proceeds, ‘Oh! Swans, if you conveyed this message, then, the Lord may respond as, ‘though the knowledge is externally disturbed and confused, even then, that special knowledge is given by me only. If so, ‘how it is possible to confuse by itself?’’. The Nāyakī, as in response of the Lord, again requests swans to convey the message as, ‘though He grants the pure knowledge, which dispels all the doubts, but, mystically that knowledge has totally confused without the trace of residue’. As in response to the message, the Lord may argue as, ‘is it the matter as such!, though the knowledge, which I gave has lost, she may wait and when I reached over her place, I will give the divine knowledge to her’. Even then, she requests the swan to convey the message to the Lord as, ‘it is not possible to wait for His arrival, but, I altogether lost myself’. Thus, the part of the statement,’her cruel karma will never end’ is crystal clearly self explicated.
+
+[^1_4_72]: See the reference number 9 of this decade.
+
+[^1_4_73]: ‘This divine knowledge, which I possessed is given to me by Him (the Lord) only’ means the jñāna in the form of the bhakti.
+
+**1.4:3.2.7. The Lord Śrīman Nārāyaṇa wouldn’t bear the sufferings of the Nāyakī**
+
+In the above mentioned background, again she requests the swan as, ‘if you convey the message as such, the Lord may respond as, ‘since it [[P450]] is pure knowledge given by Me, does she totally confused?, for this, I think that, she may have some confusion because of her suffering of the separation made by Me’. Without the end, again she requests the swans, ‘if He conveyed His message to me as such, then tell Him that, the unblemished divine knowledge, which He given is totally lost and she is already died’. Furthermore, she placed the further message to the swans as, ‘if you convey this message as such, He may think as, ‘if I reached over her, what I have to do?’. So, till again you pass the message, ‘she somehow and anyhow, totally bewildered and confused and if You have not reached over her place, then, soon she will die’’. Finally, the Nāyakī pacified the swan as, ‘Oh! Dears, please do your duty well as messenger and inform Him all the matters. After receiving all the matters, if He does not come to me, then, it is realized that, He alone is going to bear all the faults and mistakes’. In this context, the Nāyakī uses the apt word, ‘go tell Him (eṉṉīrē)’, which covers the above cited conversations between the Nāyakī and the swans. In this circumstance, to the phrase, ‘go tell Him’, the Commentator uniquely comments in the words of the Nāyakī as, ‘Oh! Swans, when the Lord hears your words, which are aptly expressing my sufferings, certainly He will not bear the sufferings of mine! Definitely He will recognize my sufferings!, and without further delay He will come to me. So, Oh! Swans, please convey all the messages to the Lord Śrīman Nārāyaṇa’.
+
+**1.4:3.2.8. The Nāyakī of Nammāḻvār gets the eternal union with the Lord**
+
+Finally the Commentator, by praising the Lord as, ‘embodiment of the oceanic grace (aruḷāḻi ammāṉ)’ comments that, since He is as such, definitely He fulfills the desire of the Nāyakī of Nammāḻvār to get her union with Him. At the end of commentary part of this verse, for the phrase, ‘go and tell Him (eṉṉīrē)’ the Commentator comments in a different direction. That is, the Nāyakī by requesting the swans as ‘go and tell Him’, explicates the supreme truth that, the svarūpa of swans is possessing the courtesy of passing the message to the Lord Śrīman Nārāyaṇa, the Lord’s inner nature is accepting the message of swans and the inner nature of her (the Nāyakī of Nammāḻvār) is getting the eternal union with the Lord Śrīman Nārāyaṇa.
+
+[[P451]]
+</details>
+</details>
+
+<details><summary>कुम्भकोणाण्डवऩ्</summary>
+
+३-विदियिऩाल् पॆडै मणक्कुम्-ऎऩ्ऩुडैय पाक्यत्ताल् पॆण् पक्षियोडु सेर्न्दिरुक्किऱ अऴगिय नडैयैयुडैय अऩ्ऩबक्षिगळे! नीङ्गळ् सॆऩ्ऱु अप्पॆरुमाऩि टम् सॊल्लुङ्गळ्। पाबङ्गळ् पण्णिऩाल् अऩुबविक्कवेण्डामो ऎऩ्ऱु अवऩ् केट्पाऩ्। केट्टाल् ऎऩ्ऩुडैय पाबम् कालमॆल्लाम् अऩुबवित्तालुम् माळादु ऎऩ्ऱु ऒरुत्ति तऩ् पुत्तियॆल्लाम् उळ् कलङ्गि अऱिविऴन्दु किडक्किऱाळ् ऎऩ्ऱु मदियिऩाल् महाबलियिडम् मण् इरन्दु उलगै अळन्दवऩिडम् सॊल्लुङ्गळ्। विदियिऩाल् नीङ्गळ् सास्तिर मुऱैप्पडि पॆडैमणन्द पडियाल् पिरिविल्लामल् सेर्न्दिरुक्किऱीर्गळ्। नाङ्गळ् तॆय्वम् कूट्टुविक्कच् चेर्न्द पडियाल् पिरिविऩाल् वरुन्दुगिऱोम्। अल्लदु ऎङ्गळुडैय पाक्यत्ताल् नीङ्गळ् सेर्न्दिरुक्किऱीर्गळ्। इल्लाविडिल् श्रीरागवऩ् सुक्रीवऩै मऩैवियोडु सेर्त्तुवैत्तुविट्टुप् पिऩ्बु तऩ् कार्यम् पार्त्तार्। अदुबोल् नाऩुम् सॆय्य वेण्डिवरुम्। आगैयाल् नीङ्गळ् सेर्न्दिरुप्पदु ऎङ्गळ् अत्रुष्टमे कारणम्। अल्लदु उङ्गळुडैय पाक्यत्ताल् नीङ्गळ् आणुम् पॆण्णुमाय्च् चेर्न्दिरुक्किऱीर्गळ्। सेर्न्दिरुप्पदु पुण्यबलम्, पिरिन्दिरुप्पदु पाब पलम्। पॆण् पक्षियिऩ् मऩत्तैत् तॆरिन्दु कॊण्डु अदै सन्दोषप् पडुत्तुगिऱ अऩ्ऩङ्गळे! मॆऩ्मैयुडैय अऩ्ऩङ्गाळ्! अऴगाऩ नडैयुडैय अऩ्ऩङ्गळे! ऎम्बॆरुमाऩुक्कु ऎऩ्ऩिडम् कोबमिरुन्दालुम् उङ्गळ् नडैयैप् पार्त्ताल् कोबम् पोय्विडुम्। इळैयबॆरुमाळ् मिगुन्द कोबत्तुडऩ् वन्दु किष्किन्दैयिल् विल्लुम् कैयुमाय् अन्दप्पुरत्तिऩ् वासलिले निऩ्ऱाऩ्। अप्पोदु महाराजरुम् (सुक्रीवऩुम्) तिरुवडियुम् आलोसऩै सॆय्दु तारैयै विट्टुक् कोबत्तै आऱ्ऱलाम् ऎऩ्ऱार्गळ्। तारैयुम् इरविल् पदियोडु सेर्न्दिरुन्ददाल् वन्द तुवट्चियोडु तडुमाऱि अडिमेल् अडियिट्टु वन्दाळ्। अवऩैक् कण्डदुम् इळैय पॆरुमाळुम् कोबत्तै विट्टु विल्लैत् तरैयिलूऩ्ऱित् तलैगुऩिन्दु मामियार् समीबत्तिल् वन्द मरुमगळैप्पोल् निऩ्ऱाऩ्। अदुबोल् उङ्गळ् नडैयैप् पार्त्तुप् पॆरुमाळुक्कुक् कोबम् माऱुम्। ''मदियिऩाल् कुऱळ् माणाय्” अप्पॆरुमाऩ् मिगवुम् तूर तर्सी। महाबलि रावणऩैप्पोल् तलैयऱुत्तुविड मुडियादबडि ऒळदार्यम् ऎऩ्गिऱ कुणमुडैयवऩायिरुन्दाऩ् इन्दिरऩो राज्यत्तै इऴन्दु निऱ्किऱाऩ्। इरण्डुक्कुम् विरोद मिल्लामल् सॆय्यवेण्डुम् ऎऩ्ऱु मदियाल् कुऱट्पिरम्मसारियाय् वन्दु कॊडुत्तु वळर्न्द कैयाल् मण् इरन्दु इन्दिरऩुक्कुक् कॊडुत्ताऩ्। तऩ्सङ्गल्बत्ताल् उण्डुबण्णिऩ लोगत्तै ''कॊळ्वऩ् नाऩ्" इरन्द वञ्जगऩुक्कुच् चॊल्लुङ्गळ्। “मदियिलेऩ्” अवऩ् पिरिगिऱ समयत्तिले पोगादे ऎऩ्ऱु सॊल्लि यिरुन्दाल् इप्पोदु इप्पाडु पड वेण्डाम्। पिरिवदु कलवियिऩ् ऒरु वगैयॆऩ्ऱु ऎण्णियिरुन्द मदियिलेऩ् पुत्तियिल्लादवऩ्। इव्वाऴ्वार् ऒरु तीर्क्क सिन्दयन्दी। ऒरुत्ति मदियॆल्लाम् उळ्गलङ्गि मयङ् गिऩाळ् ऎऩ्ऱु सॊल्लुङ्गळ्। यार् ऎऩ्ऱु सॊल्ल वेण्डावो ऎऩ्ऱाल् ऒरुत्ति ऎऩ्ऱाल् अवऩुक्के तॆरियुम्। नित्य सूरिगळुक्कुप् पिरिवु इल्लै। संसारिगळुक्कु पगवत् ञाऩम् इल्लै। पुऱम्बे अन्यबरर्। आदलाल् संसारत्तिल् नाऩ् ऒरुत्ति ताऩ् इप्पाडु पडुगिऱवळ् इऩ्ऩगाट्टिले माऩ्बेडै अम्बाल् अडिबट्टु उऴैयादु ऎऩ्ऱु सॊऩ्ऩाल् ऎय्दवऩ् कै उणरादो? नीयल्लवा अम्बॆय्दाय् ऎऩ्ऱु सॊल्ल वेण्डुमो? ऎऩ्ऩै इप्पडिच् चॆय्दवऩ् अवऩागैयाल् अवऩ् ऒरुत्ति ऎऩ्ऱु सॊऩ्ऩाले तॆरिन्दु कॊळ्ळुवाऩ्। मदिगलङ् गिऱ्ऱु ऎऩ्ऱु सॊल्लुङ्गळ्। अवऩ् ताऩ् कॊडुत्त मदि इरुक्किऱदु ऎऩ्ऱु निऩैत्तिरुप्पाऩ्। अवऩ् कॊडुत्तदुवुम् सेर्न्दु मदियॆल्लाम् कलङ्गि मयङ्गुम् ऎऩ्बीर्गळ्। मयङ्गिऩाळ् ऎऩ्ऱु सॊल्लवेण्डाम्। पोय्विट्टाळ् अवळ्, नाम् पोय् सॆय्वदु ऎऩ् ऎऩ्ऱु इरुप्पऩ्। मुडियुम् तसै ऎऩ्ऱु सॊल्लुङ्गळ्। ऎऩ्ऩीरे- उङ्गळ् पऴियैप् पोक्कप् पारुङ्गळ्। नीङ्गळ् सॊल्लि वराददु पोल् अवऩुक्कु अवत्यम् (पाबम्)। अऴुगैक्कुरल् पॊऱुक्क माट्टाऩ् अवऩ्, तॆरिवियुङ्गोळ्। उङ्गळुक्कु स्वरूबम्, अवऩुक्कु कुणम्। ऎऩक्कु सत्तै (उयिर्वरुम्) उङ्गळुक्कु ऒरु वार्त्तै।
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः</summary>
+
+पॆडैयै प्रदाऩमाक्कि नारैयै वेण्डिक्कॊण्डाळ्। अवै पोगामलिरुक्कवे, इरण्डैयुम् प्रदाऩमाक्कि इऩक्कुयिल्गळैक् केट्टाळ्। अवैयुम् पेसत्तिऱमै वाय्त्तिरुप्पदाल् पोगामैक्कु वेण्डुमाऩ पेच्चिलेये इऴिवदागत् तोऩ्ऱिऱ्ऱु। अरुगिले नडैयाडुम् अऩ्ऩङ्गळ् पोगुम् ऎऩ्ऱॆण्णिऩाळ्। पिऱगु आण्गळै प्रदाऩमाक्कि अऩ्ऩङ्गळै वेण्डुगिऱाऩ्। कुयिल् ऎऩ्ऩ पेसुवदाग निऩैत्ताळॆऩ्ऩिल्, 'मुऩ् सॆय्द मुऴुविऩैयाल्' ऎऩ्ऱु नीये विऩैगळिरुप्पदैयुम् कुऱ्ऱम् सॆय्ददैयुम् कूऱिऩाय्। इप्पोदु उऩक्कु अऩुदाबम् पिऱन्ददॆऩ्ऱाल् इऩि पाबम् सेरामलिरुक्कुमत्तऩै सॆय्द विऩैगळै अऩुबवित्तुदाऩे आगवेण्डुमॆऩ्ऱु अवऩ् सॊऩ्ऩालॆऩ् सॆय्वदॆऩ्ऱु कुयिल्गळ् कूऱुवदाग निऩैत्ताळॆऩ्ग। कुयिल्गळ् केट्टदऱ्कु अऩ्ऩत्तिऱ्कु विडैयळिप्पदॆऩ् ऎऩ्ऩिल्, कलक्कत्तिल् अदु इदु ऎऩ्ऱ विवेगमिल्लै यॆऩ्बदु उण्डॆऩ्ऱोमे; अल्लदु कुयिल्गळ् पोगा ऎऩ्ऱु निऩैत्तु अवऱ्ऱिऩ् अरुगिलिरुन्द अऩ्ऩङ्गळै वेण्डुम् पोदु अक्कुयिल्गळिऩ् केळ्विक्कुम् विडैयळित्तु तिडबुत्तियुडऩ् सॆल्लच् चॆय्गिऱाळॆऩ्ऩलुमाम्। कुयिल्गळ् मुऩ्ऩे पोय्च् चॊल्ल अदऩ् मेल् वरुम् केळ्विक्कु अऩ्ऩङ्गळ् सॆऩ्ऱु विडैयळिक्कुम् ऎऩ्बदुमाम्। अऩ्ऩङ्गळ् वॆगु तूरमुम् सॆल्ल वियलुम् -  
+३। विदियिऩाल् पॆडैमणक्कुम् मॆऩ्ऩडैय अऩ्ऩङ्गाळ्!  
+मदियिऩाल् कुऱण्माणाय् उलगिरन्द कळ्वर्क्कु  
+मदियिलेऩ् वल्विऩैये माळादो ऎऩ्ऱॊरुत्ति  
+मदियॆल्ला मुळ्गलङ्गि मयङ्गुमालॆऩ्ऩीरे। (३६)  
+विदियिऩाल् - पाक्य वसत्तिऩाले  
+पॆडै मणक्कुम् - पॆण्डिर्गळ् सेरक् कळिक्किऩ्ऱ  
+मॆल् नडैय - मॆल्लिय नडैयऴगैयु मुडैय  
+अऩ्ऩङ्गाळ्! - अऩ्ऩप्पट्चिगळे!  
+मदियिऩाल् - सॆय्यवेण्डुमदै यऱियुम् तिऱमैयाल्  
+कुऱळ् माण् आय् - वामऩप् पिरम्मसारियागि  
+उलगु इरन्द - तऩ् उलगैये ताऩ् केट्टुप् पॆऱ्ऱवराऩ  
+कळ्वर्क्कु - वञ्जगरिडत्तिले, (नीङ्गळ्)  
+ऒरुत्ति - वियसऩत्तिल् ऒप्पऱ्ऱ अवळ्  
+मदियिलेऩ् - मेल्वरुमदै यऱियाद ऎऩ्ऩुडैय  
+वल् विऩै ए - कॊडिय पावङ्गळ् मट्टुम्  
+माळादो - अऴियामलिरुप्पवैयो  
+ऎऩ्ऱु - ऎऩ निऩैत्तु  
+मदि ऎल्लाम् - इयऱ्कै पुत्तियुम् अळित्त मदियुम् ऎल्लाम्  
+उळ् कलङ्गि - कीऴ्त्तरैयोडु कलक्क मुऱ्ऱदाल्  
+मयङ्गुम् - मयक्कम् पॆऱुम् निलैमैक्कु वन्दाळ्।  
+आल् - वरुत्तम्  
+ऎऩ्ऩीर् - ऎऩ्बीराग।  
+अऩ्ऩङ्गळे, सास्त्र विदिप्पडि पॆडैगळै मणन्ददाले नीङ्गळ् कळित्तिरुक्किऱीर्गळ्। नाऩ् अऱियामे कान्दर्वमुऱैयिल् कलन्ददाल् पिरिवुक्कुरियळाऩेऩ्। उङ्गळुडैय पाक्कियमे पाक्कियम्। इप्पॆडैगळ् पाक्कियम् पण्णिऩदाले उङ्गळोडु सम्च्लेषम् पॆऱ्ऱऩ। ऎऩक्कु पाक्कियमिल्लै। आयिऩुम् नीङ्गळ् इप्पडि सेर्न्दिरुप्पदु ऎऩ्ऩुडैय पाक्कियमॆऩ्ऱे निऩैक्किऱेऩ्। इल्लैयेल्, इरामबिराऩ् सुक्रीवऩै अण्डिऩबोदु अवऩ् इराज्यमुम् मऩैवियुम् इऴन्दिरुक्कवे अवऩ् इऴवैप् पोक्किप् पिऩ्ऩे तऩ् कार्यम् सादित्तदुबोल् नीङ्गळ् पिरिन्दिरुन्दाल् उङ्गळैच् चेर्क्क मुऩ्ऩे वऴि तेडि पिऩ्ऩे यऩ्ऱो ऎऩ् कार्यत्तै सादिक्क वेण्डियदागुम्। अन्द च्रमम् इप्पोदिल्लै। नीङ्गळ् विट्टुप् पिरियामैक्काग मॆऩ्ऩडैयुडैयर् आऩालुम् वाऩत्तिल् उङ्गळ् कदि मिगच् चिऱन्ददु। नीङ्गळ् अऩ्ऩङ्गळल्लीरो। कुयिल्गळ् पोय्च् चॊऩ्ऩालुम् अदऩ् मेल् ऒरु केळ्वि केट्टु विट्टु निऩ्ऱुविडुवाऩ्। अदऱ्कु नीङ्गळ् पोय् सॊल्ल वेण्डुवदॆऩ्ऩवॆऩिल् - मदिच्चिऱप्पुडैयवर् अवर्; नाऩो मदियिल्लादवळ्। मावलियै वदम् सॆय्यामल् इन्दिरऩ् इष्टत्तैप् पूर्त्ति सॆय्वदु ऎव्वाऱॊऩ्ऱाराय्न्दार्। कॊडैयाळियाऩबडियाल् केट्टाल् कॊडुप्पाऩॆऩ्ऱु ऊहित्तार्। तम् उलगैत् तामे केट्पदॆप्पडि ऎऩ्ऱु निऩैत्तु ओर् अन्दणराऩार्। अन्दणऩ् तिरिविक्रम रूबमुडैयऩाग माट्टिलऩागैयाले अळक्कुम् उरुवत्तोडु सॆल्लविल्लै। अप्पडि सॆऩ्ऱु केट्टाल् अवऩदु ऒळदार्यत्तिऱ्कु हाऩि वन्दु अवऩुक्कु अबगीर्त्ति नेरुमो ऎऩ्ऱुम् अञ्जिऩार्। मूऩ्ऱडि पोदुमॆऩ्बदु तोऱ्ऱ माणियुमाऩार्। सिऱुमाणियायिरुन्दाल् सीक्किरम् विवाहत्तिऱ्कु अवगासमिल्लै ऎऩ्ऱु मूऩ्ऱडि पोदुमॆऩ्ऱु पिऱर् निऩैक्कवागुमॆऩ्ऱु कुऱळ् माणियाऩार्। इव्वळवु मदियोडु सॆऩ्ऱु इरन्दवर् अवर्। नाऩो ऎऩ्ऩ वरुमॆऩ्ऱु अऱियादवळ्। आगैयाल् अवरिडम् सॆऩ्ऱु नीङ्गळ् सॊल्ल वेण्डुवदॆऩ्ऩवॆऩ्ऱाल्, 'उम्मैप् पोले मदियिल्लामैयाले कॊडिय विऩैगळैच् चॆय्दिरुक्किऱाळाऩालुम् अवळ् - विऩैगळै यॆल्लाम् अऩुबवित्ते आगवेण्डुम् ऎऩ्बदिल्लामल् एदेऩुमॊरु वियाजत्ताले माळ्विक्किऩ्ऱ पिराऩार्, ऎऩ् विऩैगळ् मट्टुम् माळावॆऩ्ऱु ऎङ्ङऩम् कूऱुवर्। सिन्दयन्दियिऩ् इरुविऩैगळैयुम् इरण्डॊरु नॊडियिले अऴित्तारे, सिन्दयन्दियाऩवळ् उडलै विट्टागिलुम् सेर मुयऩ्ऱाळ्। नाऩ् इव्वुडलिलेये सेर विरुम्बुगिऱेऩॆऩ्ऩिल्, इरुक्कट्टुम्। आगिलुम् पिरार्त्तऩैक्किणङ्गि पक्तर्गळैप् परित्राणम् सॆय्युमवर् पाबङ्गळै माळ्विप्पदिल्लैयो' ऎऩ्ऱॆल्लाम् योसित्तुक्कॊण्डु मदियिल् कुऴप्पम् कॊण्डाळ्। अवळुक्कु इरुन्द मदि पोऩदु मट्टुमल्ल, नीर् मयर्वऱ अरुळिऩ मदिनलमुम् पोयिऱ्ऱु। मेऱ्पुऱम् मट्टुम् कलङ्गिऩाल् विरैविल् तॆळियलाम्। उळ्ळुम् कलङ्गिविट्टदु। इत्तोडु निऩ्ऱिरुन्दाल् नीर् सॆऩ्ऱु सेरुम्बोदु तॆळियवैक्कलाम्। अव्वाऱिऩ्ऱि मयक्कमुम् वरुम् निलैमैयायिऱ्ऱु। मयक्कम् वन्दु कॆट्टाळॆऩ्बदिल्लै। विरैविल् वन्दाल् ताऩ् मयङ्गामलिरुप्पळॆऩ्ऱु सॊल्लुङ्गळॆऩ्ऱबडि।  
+मॆऩ्ऩडैय। पॆडै मणन्दु पुणर्न्द इलच्चिऩै तोऩ्ऱ मॆल्लिय नडैयुडैय नीङ्गळ् इन्निलैमैयैक् कॊण्डु ऎऩ् कळ्वरै वसप्पडुत्त वेण्डुमॆऩ्ऱबडि। इदऱ्कु त्रुष्टान्दमागत् तारै नडैयाल् लक्ष्मणऩ् मऩदै माऱ्ऱिऩदैक् कूऱुवर्। सुक्रीवऩ् मुदलिल् मुऩिन्दुळ्ळ लक्ष्मणऩिडम् अणुग अञ्जित् तारैयै अऩुप्पिऩाऩ्। तारैयाऩवळ् सुक्रीवऩोडु सेर्न्द लक्षणम् तोऱ्ऱ आबरणङ्गळै अणिन्द वण्णमाय् मदत्तिऩाल् सुऴऩ्ऱ कण्गळुडऩ् तडुमाऱि नडन्दु उल्लासमाग वन्दाळ्। 'न कामतन्त्रे तव बुद्धिरस्ति' ऎऩ्ऱु अवळ् सॊऩ्ऩबडि वैराक्य सिगामणियाऩ लक्ष्मणऩुक्कु कोबम् माऱुवदु अदऩालॆङ्ङऩमॆऩ्ऩिल् - इन्द उल्लासत्तिले मूऴ्गि सुक्रीवऩ् कॆट्टाऩत्तऩै यऩ्ऱि, अदु इरामबिराऩिडत्तिल् उबेक्षैयालऩ्ऱॆऩ इवळ् अऱिविक्किऱाळ् ऎऩ्ऱु इङ्गिदमऱिन्ददालॆऩ्ग। मदियिऩाल्। निऩैवु, मदि, पुत्ति, प्रज्ञै ऎऩ नाऩ्गिल्, निऩैवावदु - मुऩ् अऩुबवित्त विषयत्तिले वरुवदु; मदि - वरप्पोवदैप् पऱ्ऱिय आलोसऩै, पुत्तियावदु - तऱ्कालत्तिय निलैयिऩुणर्च्चि, प्रज्ञै - ऎल्लाक् कालत्तैयुम् पऱ्ऱियदाम्। इङ्गे मदियॆऩ्ऱदाल् मेल् सॆय्य वेण्डुवदैयुम् वरुमदैयुम् आराय्न्दाऩवऩ् ऎऩ्ऱदाम्। कळ्वर्क्कु। पिऱर् सॊत्तैत् तॆरियादु कॊळ्बवऩ् तिरुडऩ् कळ्वऩावाऩ्। इवऩ् तऩ् सॊत्तैये पिऱरिडम् इरन्दु पॆऱ्ऱदाल् कळ्वऩावाऩो ऎऩ्ऩिल् - इङ्गे वञ्जगऩ् ऎऩ्ऱदु पॊरुळ्। कुऱळ् माणियाय् इरन्दु पेरुरुवङ्गॊण्डळन्दाऩे। ऒऩ्ऱै निऩैत्तु ऒऩ्ऱैच् चॆय्ददाल् वञ्जगऩ्। इङ्गे ऎऩ्ऩै वञ्जिक्क निऩैत्तु मावलियिऩिडम् इरन्दाऩॆऩ्ऱु इवळ् निऩैत्तुक् कळ्वर् ऎऩ्ऱदॆऩ्बराम् ऎम्बॆरुमाऩार्। अदावदु - नमदु सॊत्तैये नाम् मावलियिडम् इरन्दु पॆऱ्ऱाल्, इप्पडित् तऩ् सॊत्तै इरन्दु पॆऱुगिऱवऩ् नम्मिडमुळ्ळ अवऩ् सॊत्तैयुम् नम्मिडम् इरन्दु पॆऱ नॆरुङ्गि निऱ्पाऩ्' ऎऩ्ऱु निऩैत्तु इन्दप् पिराट्टि मोसम् पोगट्टुमॆऩ्ऱ मदियिऩाल् मावलियै इरन्ददाल् वञ्जगऩॆऩ्ऱबडि। ऒरुत्ति। पेरैच् चॊल्लामल् ऒरुत्तियॆऩ्ऱालुम् इऩ्ऩारॆऩ्ऱु अवऩ् अऱिवाऩ्। इव्वाऱु यारैयुम् अवऩ् वञ्जित्तदिल्लैये यॆऩ निऩैक्किऱाळ्। ऎऩ्ऩीर्। ऎऩ्बीर्; ऎऩ्ऩ वेण्डुमॆऩ्ऱबडि।  
+इङ्गे सर्वानिष्टङ्गळुम् कऴिन्दु अवऩोडु सम्च्लेषम् पॆऱ विरुम्बि नित्य परदन्द्रर्गळाऩ सिष्यर्गळोडु कलन्दु कळित्तु विदिप्पडि ऊऩ्ऱि मुऩ्ऩडि पार्त्तु नडन्दु सदाचारपरर्गळाय् हंसङ्गळ् पोले सुत्त स्वरूबराय् सदसत् विवेगिगळाऩ आसार्यर्गळिऩ् निलैयुम्, सर्वरक्षगङ्गळाऩ अवदारङ्गळै सङ्गऱ्पमात्तिरत्ताले सॆय्दु उलगिलुळ्ळ प्रजैगळैत् ताऩ् पॆऱ प्रयत्ऩम् सॆय्दुगॊण्डु पक्तर्गळिडमुळ्ळ अहिदमाऩ अंसङ्गळै अवर्गळुमऱियामे अबहरित्तुक् काक्कुम् ऎम्बॆरुमाऩिऩ् निलैयुम्, पक्तियॆऩ्गिऱ मदियाम् उबायमिऩ्ऱिये अनादि सञ्जिदङ्गळाऩ विऩैगळॆल्लाम् पोग वऴि तेडि सहायमऱ्ऱुत् तऩिये निऱ्किऱ अगिञ्जनादिगारिगळाऩ प्रबत्ति मार्क्कबररिऩ् निलैयुम् अऱिविक्कप्पडुगिऱदु काण्ग। (३)
+</details>
 </details>

@@ -52,4 +52,181 @@ putting sweet food in your mouth as I used to do:”
 
 नायकि हेळुत्ताळॆ- ऎलॆ पुट्टहक्किये, निन्नन्नु नानु बहळ मुद्दागिबॆळॆसिदॆनल्लवे? सिहियाद उणिसन्नु निन्न निन्न बायल्लि इरिसुत्तिद्दॆनल्लवे? सिहियाद उणिसन्नु निन्न निन्न बायल्लि इरिसुत्तिद्दॆनल्लवे? नन्न प्रेमदूतनागि प्रियतमनाद भगवन्तनल्लिगॆ होगॆन्दू, नन्न गाढप्रेमवन्नू अवन अगलिकॆय सङ्कटवन्नू \(विरह वेदनॆयन्नू\) अवनल्लि प्रकटगॊळिसि बारॆन्दु हेळि कळुहिदॆनल्लवे? नीनु होगि माडिद्दादरू एनु? भगवन्तन सम्मुखदल्लि बायिबिडदन्तॆ इद्दु, नन्न बळिगॆ मत्तॆ बन्दु बिट्टॆयल्ल\! नन्न दुस्थितियन्नु कण्डॆया? नन्न हॊळपु होयितु. सॊबगु होयितु. रत्नदन्थ रूपहोयितु. सॊक्कि सॊरगुत्तिद्देनॆ. ऎन्थ कृतघ्नतॆ निन्नदु\! इन्नु मेलॆ, निन्न विषयदल्लि नानू कृतङ्ञतॆ इल्लदवळु, कण्डॆया\! निन्न कॊक्किगॆ प्रीतियिन्द सिहियाद उणिसन्नु कॊडुववरन्नु नीनु हुडुकिकॊण्डु होगु. नन्नल्लिगॆ मत्तॆ बरबेड\!
 </details>
+
+<details><summary>आऱायिरप्पडि (तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ्)</summary>
+
+(नीयलैये) तऩ्ऩुडैय अवसादत्तैक् कण्डु अवसन्नमागिऱ पूवैयै नोक्कि, ऎऩक्कुरियऩागैये तऩक्कु स्वरूपमायिरुक्किऱवर्क्कु नोयॆऩदु नुवलॆऩ्ऩ नुवलादे यिरुन्दॊऴिन्दाय् नीयलैये? ऎऩ्ऩुयिराऩदु मुडिन्ददु किडाय्। उऩक्कु रक्षकरैत् तेडाय् ऎऩ्ऱु सॊल्लुगिऱाळ्। ८।
+</details>
+
+<details><summary>ऒम्बदिनायिरप्पडि (नञ्जीयर्)</summary>
+
+**नीयलैये? सिऱुबूवाय् नॆडुमालार्क्कु ऎऩ्दूदाय्\*  
+नोयॆऩदु नुवलॆऩ्ऩ नुवलादे इरुन्दॊऴिन्दाय्\*  
+सायलॊडु मणिमामै तळर्न्देऩ्नाऩ्\*इऩिउऩदु  
+वायलगिल् इऩ्ऩडिसिल् वैप्पारै नाडाये**
+
+**अव--** ऎट्टाम् पाट्टिल् – ऒरु पूवैयैक्कुऱित्तु, भगवद् विश्लेषत्ताले तऩक्कु वन्द महावसादत्तैच् सॊल्लुगिऱाळ्।
+
+**व्या--** (नीयलैये ऎऩ्ऱु तॊडङ्गि) इऩ्ऱु ऎऩ् अवसादत्तैक् कण्डु मिगवुम् तळरुगिऱ नीयऩ्ऱो-आश्रिदरुडैय नोवुबॊऱादे अवर्गळ् पक्कलिले अतिव्यामुग्धऩायिरुक्किऱ ऎम्बॆरुमाऩुक्कु विरहव्यसनत्ताले मिगवुम् नॊन्दिरुक्किऱ ऎऩ्ऩुडैय तूदाय् ऎऩ्ऩुडैय महावसदत्तैच् सॊल् ऎऩ्ऩ, सॊल्लादे सॆल्वप् पिळ्ळैत्तऩमडित्ताय्। (सायलॊडु ऎऩ्ऱु तॊडङ्गि) सायलोडे कूड नल्ल निऱत्तै इऴन्देऩ् नाऩ्; इऩि उऩ् प्रकृतियऱिन्दु उऩ्ऩै वळर्प्पारैत् तेडु; नाऩ् मुडिन्देऩ् ऎऩ्ऱु करुत्तु।
+</details>
+
+<details><summary>पऩ्ऩीरायिरप्पडि (वादिकेसरि-जीयर्)</summary>
+
+** प –** अनन्तरम्, ‘निरदिशयवत्सलऩाऩवऩ् पक्कलिले पोय् ऎऩ्नोयै अऱिवित्तिलै’ ऎऩ्ऱु, ताऩ् वळर्त्तदॊरु मुग्धमाऩ पूवैयैप् पार्त्तुच् चॊल्लुगिऱाळ्।
+
+ सिऱुबूवाय् – पाल्यत्ताले सिऱुगिऩ पूवाय्! नॆडुमालार्क्कु – (आश्रिदविषयत्तिल् निरदिशयवात्सल्यत्ताले) पॆरुम्बिच्चराऩवर्क्कु, ऎऩ्दूदाय् – ऎऩ्ऩुडैय तूदाय्च्चॆऩ्ऱु, ऎऩदु – ऎऩ्ऩुडैय, नोय् – विरहव्यादियै, नुवलॆऩ्ऩ – सॊल्लॆऩ्ऩ, नुवलादे – सॊल्लादे, इरुन्दॊऴिन्दाय् – सॆरुक्कडित्तिरुन्दुविट्टाय्, नीयलैये – नीयल्लैयो? नाऩ् – नाऩ्, सायलॊडु – ऒळियोडुगूडिऩ, मणि – श्लाक्यमाऩ, मामै – निऱत्तै, तळर्न्देऩ् – इऴन्देऩ्; इऩि – इप्पडि ईडुबट्टबिऩ्बु, उऩदु – उऩ्ऩुडैयदाऩ, वायलगिल् – वायलगुक्कुळ्ळे पुग, इऩ् अडिसिल् – मदुरमाऩ अडिसिलै, वैप्पारै – ऊट्टुवारै, नाडाय् – पुऱम्बेबोय् आरायवेणुङ्गाण्। इत्ताल् – कडगगिञ्जित्कारम् पण्णाददु तऩ् इऴवॆऩ्ऱु तोऱ्ऱिऱ्ऱु। ‘सिऱुबूवाय्’ ऎऩ्ऱु – कडगरुडैय परुवच्चिऱुमैयुम् उत्तेश्यमॆऩ्ऱु तोऱ्ऱुगिऱदु।
+</details>
+
+<details><summary>ईडु (३६०००-पडि)</summary>
+
+<details><summary>ईडु (मणिप्रवाळम्)</summary>
+
+**ईडु** – ऎट्टाम् पाट्टु। मुऩ्बु इवळ् वार्त्तै सॊल्लिक् कॊण्डाडुगैयाले धरित्तिरुन्त पूवैयाऩदु इवळ् उऱावप्पुक्कवाऱे ताऩुम् उऱावप्पुक्कदु; अत्तैप्पार्त्तु, “मुऩ्बे ऎऩ् दशैयै अऱिवि’ ऎऩ्ऩ, सॆरुक्कडित्तिरुन्दाय्; नाऩो मुडियानिऩ्ऱेऩ्; इऩि उऩ्ऩै रक्षिप्पारैत् तेडप्पाराय्” ऎऩ्गिऱाळ्। पूवै ऎऩ्बदु – नागणवाय्प्पुळ्। अदावदु ऒरुबक्षिविशेषम्।
+
+ (नीयलैये) ‘ऎऩ् दशैयै अऱिविक्कवेणुम्’ ऎऩ्ऩ, अऱिवियादे इरुन्द उऩ्ऩाले वन्ददऩ्ऱो इदु। अऱिवित्ताल् वारादेयिरुन्दाऩागिलिऱे अवऩुक्कुक् कुऱैयावदु।
+
+ भगवल्लाभम् सेर्प्पाराले ऎऩ्ऱिरुक्किऱाळ्; अव्यवधानेन सम्बन्धम् ऎम्बॆरुमाऩोडेयायिरुक्क, आचार्यऩै विरुम्बुगिऱदु – पण्णिऩ उपकारत्तैप् पऱ्ऱविऱे; “आददीत यदो ज्ञानम् तम् पूर्वमभिवादयेत्” ऎऩ्ऩानिऩ्ऱदिऱे।
+(सिऱु पूवाय्) उऩ् परुवम् निरम्बामैयिऱे नम् कार्यत्तैक् कॆडुत्तदु।
+(नॆडुमालार्क्कु) अवर्क्कु व्यामोहत्तै उण्डाक्किक् कॊडुवरवेणुम् ऎऩ्ऱिरुन्दायल्लैये। (ऎऩ् तूदाय्) ऎऩक्कु अवर्बक्कल् व्यामोहन्दाऩ् इल्लामै इरुन्दायुमऩ्ऱे। (वयिऱ्ऱिल् पिऱन्द उङ्गळैक् कॊण्डु अभिमतम् सेर्क्कवेण्डुम्बडियऩ्ऱो ऎऩक्कुण्डाऩ आसै)।
+
+ (नोयॆऩदु) “श्रीभरताऴ्वाऩ् नोय्” ऎऩ्ऱाल् चातुर्थिकमायिराते।
+“जडिलम्” – नल्ल मालै वन्दाल् “पिळ्ळै भरतऩ् मयिरुक्कायिरुन्ददु”
+ऎऩ्ऱायिऱ्ऱु सक्रवर्त्ति वाय्विडुवदु; अवऩायिऱ्ऱु सडैबुऩैन्दिरुक्किऱाऩ्।
+“सीरवचनम्” – नल्ल परिवट्टङ्गण्डाल् “इदु पिळ्ळैक्काम्” ऎऩ्ऱु वाय्विडुवर्गळ्; अवऩऩ्ऱो मरवुरि उडुत्तिरुक्किऱाऩ्। “प्राञ्जलिम्” – अवर्गळ् इरन्दु कॊडुक्कप्पॆऱुमवऩ्, तऩ् अभिमतत्तुक्कुत् ताऩ् इरप्पाळऩा यिरुन्दाऩ्। “पदिदम् भुवि”, – (अङ्गे ‘भरतमारोप्य’) ऎऩ्ऩुम् निलै पॆऱ्ऱदिल्लै। “पडुक्कै उऱुत्तुम्” ऎऩ्ऱु मडियिले कण्वळरुमवऩायिऱ्ऱु तरैक्किडै किडक्किऱाऩ्। “ददर्श रामो दुर्दर्शम्” – वैत्तगण् वाङ्गादे कण्डुगॊण्डिरुक्कुम् पॆरुमाळुक्कुम् कण्वैक्कवॊण्णादबडि इरुक्किऱवऩै।
+“युगान्ते भास्करम् यथा” – पॆरुमाळ् ऒरुवर्क्कुम् कण्वैक्क वॊण्णामैयेयऩ्ऱिक्के, “जगदुपसम्हारम् पिऱक्कप् पुगुगिऱदो” ऎऩ्ऩुम्बडि इरुन्दाऩ्। (नोयॆऩदु नुवलॆऩ्ऩ) ‘ऎऩ् दशैयै अङ्गे सॆऩ्ऱु सॊल्’ ऎऩ्ऩ, सॊल्लादे इरुन्दॊऴिन्दाय्। नुवलादे इरुन्दाय् ऎऩ्ऩुदल्, नुवलादे ऒऴिन्दाय् ऎऩ्ऩुदल् सॆय्य अमैयादो? इरट्टिप्पु ऎऩ्? ऎऩ्ऩिल्; “वन्दॊऴिन्दाऩ्, पोयॊऴिन्दाऩ्” ऎऩ्ऩक् कडवदिऱे; वऴक्कच्चॊल्लिरुक्किऱबडि। इरण्डु धर्मियैयुम् ऒरु उक्ति मात्रत्ताले नोक्कलायिरुक्कवऩ्ऱो नी आऱियिरुन्ददु!
+
+ अदुक्कु इप्पोदु वन्ददॆऩ्? ऎऩ्ऩ (सायलॊडु मणिमामै तळर्न्देऩ् नाऩ्) समुदाय शोभैयोटे निऱत्तिल् पौष्कल्यमुम् इऴन्देऩ्। “इऩिप्पोय् अऱिविक्किऱेऩ्” ऎऩ्ऱु त्वरिक्कप्पुक्कदु; ‘गते जले सेतुबन्धम्’ पोले इऩि अऱिवित्ताल् ऎऩ्ऩ लाभमुण्टु? (इऩि उऩदु इत्यादि) “इऩि उऩक्कु रक्षकरैत् तेडप्पाराय्; अवऩ् वन्दालुम् पोऩ निऱत्तै मीट्कप् पोगादु” ऎऩ्ऱिरुक्किऱाळ्। पॆरिय तिरुमलैनम्बि, तम्मुडैय अन्तिम दशैयिले, तमक्कॊरु वॆण्णॆय्क्काडुम् पिळ्ळैयायिऱ्ऱुत् तिरुवाराधनम्, अवर् तिरुमुऩ्बिल् तिरुत्तिरैयै वाङ्गच्चॊल्लि, “सायलॊडु मणिमामै तळर्न्देऩ् नाऩ्, इऩियुऩदु वायलगिल् इऩ्ऩडिसिल् वैप्पारै नाडाये” ऎऩ्ऱाराम्।
+</details>
+
+<details><summary>ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+
+<details><summary>अवतारिका - ८</summary>
+
+पूर्वम् अनया संभाष्य श्लाघिता धृतसत्ता सारिका, अस्यां खिद्य-मानायां स्वयं खिन्ना । ताम् अवलोक्य प्राग् एव' मद्दशां निवेदयेत्य् उक्ता गर्विता स्थिता । अहं विनष्टा; इतः परं भवद्रक्षकं मृगयस्वेत्य् आह ।
+
+</details>
+
+<details><summary>मूलम् - ८</summary>
+
+त्वं न भवसि बालशारिके ! दीर्घ-व्यामोह-शालिनं मम दूती भूत्वा, व्यथां मम निवेदयेत्य् उक्ताप्य् अनुक्त्वैव स्थिता । छायया सह श्लाघ्य-रूपेण मोचितास्म्य् अहम् इतः परं त्वच्-चंचुपुटे स्वाद्व् अन्नं ददतं मृगयस्व ॥ ८ ॥
+
+</details>
+
+<details><summary>टीका - ८</summary>
+
+त्वं न भवसि - मद्-दशा ज्ञापनीयेत्य् उक्ता गर्विताऽज्ञाप्य स्थिता; तत् त्वया संप्राप्तम् इदम् । ज्ञापने कृते ऽपि यदि स नागच्छेत् तदा तस्य दोषः । "भगवल्-लाभो घटकेन इति जानाति ।" अव्यवधानेन सम्बन्धे भगवता सह स्थिते आचार्ये आदरः, कृतोपकार-कृतः ।
+
+( लौकिकं वैदिकं वापि तथाध्यात्मिकम् एव वा ।  
+"आददीत यतो ज्ञानं तं पूर्वम् अभिवादयेत् (मनु॰ २.११.७) ॥" ) इत्य् उक्तम् ।
+
+बालशारिके -  परिपाकाऽपूर्तिर् मम कार्य-भ्रंशकरी ।
+
+[[P112]] 
+
+दीर्घ-व्यामोह-शालिनम् - तस्य व्यामोहम् उत्पाद्य स आनेतव्य इति  । मम दूती भूत्वा -- मम तद्विषये व्यामोहो नास्तीति न स्थिता, उदर-जातान् युष्मान् अवलंब्याभिमत-प्राप्तिर् यथा कर्त्तव्या स्यात् तथा-विधा खलु मम विद्यमानाऽऽशा । व्यथां मम श्रीभरत-सूरेर् व्यथेत्य् उच्यमानं [^4_8_1] न भवति । "जटिलम् (रा॰अ॰ १०० १) [^4_8_2]" समीचीन-मालां पश्यति चेत्, "वत्सभरत केशयोग्ये"ति हि चक्रवर्ती वदेत् स एव जटां विरच्य स्थितः । चीर-वसनम् - समीचीनं वस्त्रम् अवलोक्येदं वत्सस्येति वदेयुः स एव वृक्ष-त्वचं परिधाय स्थितः ।  तैर् याचा-पूर्वकं दत्तं स्वीकुर्यात् स एव स्वाभिमतस्य स्वयं याचको जातः ।  भुवि - "अङ्के भरतम् आरोप्य (रा॰ अ॰ १००.३)" इति स्थितिर् नावाप्ता । शय्या कर्कशेति अङ्के शयानः, भू-तले पतितः । ददर्श  दुर्दर्शम् - सन्निकृष्टं चक्षुर् अनुपसंहृत्य पश्यतः स्वामिनो ऽपि चक्षुर्-व्यापाराशक्यतया स्थितम् । युगान्ते भास्करं यथा स्वामिन एकस्य चक्षुर्-व्यापाराशक्यो न भवति, जगद्-उपसंहारो भविता किम् ? इति संभावना-योग्यतया स्थितम् । व्यथां मम निवेदयेत्य् उक्ता मद्दशां तत्र गत्वा वदेत्य् उक्ता, अनुक्त्यैव स्थिता -- उभयोर् धर्मिणोर् एकोक्तिमात्रेण रक्षणस्य सुलभत्वे ऽपि त्वं न कृतवती । तस्येदानीं किम् ? इति चेत् - छायया सह श्लाघ्य-रूपेण मोचितास्म्य् अहम् - समुदाय-शोभया सह रूप-पौष्कल्येन वियुक्ता । अथ गत्वा त्वराम् अकरोत् । "गते जले सेतु-बन्धवत्" इतः परं ज्ञापने को लाभो भविष्यति । इतः परं त्वद् इत्यादि - इतः परं तव रक्षकं मृगयस्व । तस्मिन् आगते ऽपि गतं रूपं  शक्यम् इति जानाति । श्रीशैल-पूर्णः, स्वस्यान्तिम-समये स्वस्य नवनीतनृत्यत्कुमार आराध्यः, तद्-अग्रतस् तिरस्करणीम् अपवार्य छायया श्लाघ्य-रूपेण मोचितो ऽहम्, इतः परं  स्वाद्व्-अन्नं ददतं मृगयस्व" इत्य् अवोचद् इति श्रुतम् ॥ ८ ॥
+
+[^4_8_1]: जटिलं चीरवसनं प्राञ्जलिः पतितं भुवि । ददर्श रामो दुर्दर्श युगान्ते भास्करं यथा ॥ 
+
+[^4_8_2]: चतुर्षु दिनेष्वेकवारमागच्छन् ज्वरविशेषः ।
+
+</details>
+
+<details><summary>हिन्दी - ८</summary>
+
+भावार्थ — पूर्व में अपने द्वारा पोषित सारिका से, मेरे मरणासन्न दशा से पूर्व ही स्वामी को सन्देश पहुंचा दो, यह कहा गया; परन्तु वह गर्वित हो मौन रही । तब उससे, मैं अव नष्ट प्राय: हो गयी, आगे अब तुम अपने रक्षक को ढूंढ़ो। यह, इस गाथा से कहा जा रहा है ।
+
++ हे बालशुकी ! 'अत्यधिक भक्तव्यामोह वाले भगवान् के पास जाकर मेरी विरह व्यथा को सुना दो, मेरे यह कहने पर भी तुम चुपचाप बैठी रहीं । क्या तुम अब पूर्ववत् नहीं रही ? मैं अपने सौन्दर्य तथा लावण्य को खो चुकी हूं, अर्थात् मरणासन्न हो चुकी हूं। इससे आगे तुम अपनी चोंच में मधुर आहार देने वाले पुरुष को ढूंढ़ लो ॥ ८ ॥
+
+</details>
+</details>
+
+<details><summary>ईडु (Rangaswami en)</summary>
+
+**1.4:8. The Parāṅkuśa Nāyakī shared her emotion with a bush mynah**
+
+**Transliteration**
+
+> “Nīyalaiyē ciṟupūvāy!neṭumālārkku eṉtūtāy  
+> nōyeṉatu nuvaleṉṉa nuvalātē iruntoḻintāy  
+> cāyaloṭu maṇimāmai taḷarntēṉnāṉ iṉiuṉatu  
+> vāyalakil iṉaṭicil vaippārai nāṭāyē”.
+
+**Verbal Translation**
+
+Nīyalaiyē: is that you/you are; ciṟupūvāy!: ‘Oh! My little young bush mynah; neṭumālārkku: to my distant Neṭumāl; eṉtūtāy: my appeal/as my messenger; nōyeṉatu: my grave sickness of separation; nuvaleṉṉa: convey my appeal; nuvalātē: didn’t respond to my appeal; iruntoḻintāy: you quietly lingered on; cāyaloṭu: along with my lustre; maṇimāmai: my charms; taḷarntēṉ: I have lost; nāṉ: I am; iṉi: after; uṉatu: your; vāyalakil: inside your beak; iṉaṭicil: the delicious food; vaippārai: who can fill; nāṭāyē: seek someone.
+
+[[P473]]
+
+**Translation**
+
+> ‘Oh! My little young bush mynah! you, as my messenger didn’t respond my appeal that you should go to my Neṭumāl, who is passionate towards His devotees and inform Him about my grave illness of separation. But, you quietly lingered on. Alas! I am sinking and I have lost my lustre and my charm. Hence you shall depart and seek someone, who can feed you tiny bits of delicious food’.
+
+**1.4:8.1. Introduction: The Nāyakī requests bush mynah to find someone**
+
+Previously the Nāyakī of Nammāḻvār in the flower garden discussed and shared her emotions with mynah bird. At that time, mynah is sustained by itself. Then, the Nāyakī was exhausted, then, the bird also by itself exhausted. In this context, she continued, ‘though previously[^1_4_122], I told you to convey my state of separation to the Lord Śrīman Nārāyaṇa, but, out of pride, you ignored my request. But, very soon I am going to die. So, it is better for you to find someone, who can take care of you’.
+
+[^1_4_122]: Since it is reported as, ‘you, as my messenger didn’t respond my appeal’ (see the translation of the verse TVM 1.4:8), it is realized that, she had already sent the appropriate messenger to convey as, ‘you should go to my Neṭumāl, who is passionate towards His devotee and inform Him about my grave illness of separation’ Bhagavadviṣayam, voI.,B (1999), op.cit., p. 640). Refer to the subject matter of ‘translation’ part of the verse.
+
+**1.4:8.2. Commentary**
+
+**1.4:8.2.1. Through ācārya only, one has to get the blessings from the Lord**
+
+‘Oh! You’. It is the statement of the Nāyakī to bush mynah. The Nāyakī tells mynah as, ‘though I request you to convey my separation to the Lord, but, you ignored me. So, we have to face the odd situation. If you go and inform the matter to the Lord and if He does not respond the request, then, it shall be His fault. But, at present, it is not correct to specify it as His fault’. In this context, the Commentator introduced an innate fact of the verse that, the devotee has to approach the Lord only through his ācārya. Since the bush mynah is not informing her position to the Lord, through it, the Parāṅkuśa Nāyakī establishes the truth that, as the first, one has to pay obeisance to his ācārya because he gets the jñāna from him. In this background, as quoted, ‘the devotee, by thinking of his different kinds of knowledge gained from his ācārya, as reciprocation, at the first, he has to pay obeisance to him’[^1_4_123], the Nāyakī by watching mynah, calls it as, ‘Oh! You’. Here, it is discerned that, the Nāyakī as the sincere devotee of the Lord pays respect to the ācārya because through him only, one has to get blessings from the Lord.
+
+[^1_4_123]: “Laukikam vaidikam vāpi tathādhyātmikameva vā/ ādadīta yato jñānam tam pūrvamabhivādayet//” - Consult: Bhagavadviṣayam, vol. 1B, (1999), op.cit., pp. 641.
+
+[[P474]]
+
+**1.4:8.2.2. The Nāyakī wished very much to get the union with the Lord**
+
+‘My little young bush mynah!’. Since mynah is youthful, perhaps it is immature and it caused the difficulty for both the Lord as well as the Nāyakī. ‘My Neṭumāl’. The affectionate name declares the fact that, the mynah has to go to the Lord and initiate His love upon her, so that, He shall return back to the Nāyakī for the union with her. ‘You as my messenger didn’t respond my appeal that, you should go to my Neṭumāl, who is passionate towards His devotees and inform Him about my grave illness of separation’. The Commentator comments through the Nāyakī’s communication with mynah as, ‘since you are thinking that, I am not having love upon the Lord, you didn’t go to Him and convey my suffering of separation to Him’. ‘My grave illness of separation’. Like the illness caused by the separation of Śrī Bharatāḻvār with Śrī Rāmapirāṉ is entirely different from the illness of the worldly people[^1_4_124], the Nāyakī’s grave illness of separation is also different from that of them. ‘But, you quietly lingered on’. This phrase is just like the other phrases, ‘he came and stood [[ideal|idle]]’ and ‘he went over there and stood [[ideal|idle]]’. The phrase, ‘but, you quietly lingered on’ means the fact that, though the Nāyakī wishes very much with Nāyaka, who is the Lord, but, at present, both are in the status of separation. In this context, the phrase also indicates the truth that, though the Nāyakī wishes very much for the union with the Lord, but, at present she passively bears the desperate state of separation from Him.
+
+[^1_4_124]: The Commentator, by using the apt T[[amiḻ|Tamiḻ]] word cāturttikam ‘a kind of fever comes periodically once in four days’ described the illness caused by the separation of Śrī [[Bharaḻāvār|Bharatāḻvār]] with Śrī Rāmapirāṉ. Śrī [[Bharaḻāvār|Bharatāḻvār]]’s fever is not as that of the periodical fever of the worldly people. In this context, it is better to look at the following verse from Śrī Kamba Rāmāyaṇa. “Veyartta mēṉiyaṉ viḻipoḻi maḻaiyaṉmū viṉaiyaic ceyirtta cintaiyaṉ terumaral uḻantuḻantu aḻivāṉ ayirttu nōkkiṉum teṉṟicai aṉṟivēṟu aṟiyāṉ payatta tuṉpamē uruvukoṇṭu eṉṉalām paṭiyāṉ”. ‘Body perspiring, eyes shedding tears Hating the past, perplexed and sorrowful Knowing no quarter except the South, The very picture of deep distress’ - Kamba Ramayanam: Yuddha Kandam 37, Release and Return 92. The Commentator also referred to the verse in Śrī Rāmāyaṇa and beautifully commented for each and every word: “Jaṭilam cīravasanam prāñjalim patitam bhuvi/ aṅke bharatamāropya dadarśa rāmo durdarśam yugānte bhāskaram yathā//”. Jaṭilam: When the Monarch Daśaratha sees the garland stringed with beautiful flower, he immediately used to remark that, if Bharata wears this one, then, it is nice for him. But, at present, he is having matted hair only. Cīravasanam: When the Monarch Daśaratha sees the beautiful clothes, he immediately used to convey that this is aptly fit for Bharata. But, at present, he is wearing only dress made out of bark. Prāñjalim: Bharata is one, who used to perform charity to others who showed their joint palms towards him. But, at present, he is always with the joint palms. Patitam bhuvi: Since bed could be irritating Bharata, Śrī Rāma during his sleep used to place him on his lap. But, now, he is lying on the ground. Dadarśa rāmo durdarśam: Śrī Rāma used to see Bharata for always without any gap. But, at present, Śrī Rāma does not have [[P501]] the chance to look into him because he is at the forest. Yugānte bhāskaram yathā: Bharata looks like the Sun at the time of universal dissolution. That is, if Śrī Rāma saws the drastic situation of Bharata, then, he is no more as well as his vibhūti also no more. The phrase also shall be commented as, ‘the situation of Bharata seems to be like the ultimate dissolution of the universe is dawning upon him’. - Śrī Rāmāyaṇa Ayodhyā-Kāṇḍa 100:1.
+
+**1.4:8.2.3. The Nāyakī stopped bush mynah not to go to the Lord**
+
+By hearing the complaint of the Nāyakī, mynah responds, ‘I accepted that, but I didn’t convey your status to the Lord, then, what is the result from your side?’. For this, the Nāyakī answers, ‘alas! I am sinking and I have lost my lustre and my charm’. To it, mynah by stating, ‘if your state is as such, then, I will go and inform the matter to Him’, speedily starts to move towards the Lord. For that, the Nāyakī react, ‘Oh! Mynah, like someone after the floods building a dam, after I [[lasted|lost]] everything, then, what is use of informing my condition to Him?’. Thus, she stopped the mynah not to go to the place of Lord.
+
+[[P475]]
+
+**1.4:8.2.4. The Nāyakī asked mynah to find someone, who can take care of it**
+
+‘Hence you shall depart and seek someone, who can feed you tiny bits of delicious food’. Since the Nāyakī [[lasted|lost]] her lustre and charm, then, there is no scope from her side to feed the mynah. So, even if the Lord turns [[bake|back]] towards her, there will be nothing happened. In this context, the Nāyakī asked the mynah as, ‘you shall depart and seek someone, who can take care of you’. In this place, if the following incident is mentioned, then, the situation of the Nāyakī shall be explicitly understood. Periya Tirumalai Nambi in his old age had a Holy Kṛṣṇa Idol named Veṇṇaikkāṭum Piḷḷai ‘a child, who dances for the butter’ for his tiruvārādhanam ‘daily worship’. He at his last moment asked somebody to remove the screen of Tiruvārādhanap Perumāḷ and in the sense of prayer conveyed to the Lord as, ‘alas! I am sinking and I have lost my lustre and my charm. Hence you shall depart and seek someone, who can feed you tiny bits of delicious food’. Herewith, the overwhelmed devotion of devotee towards the Lord is expressed in a manner of crystal clear. Also, through this incident, the Nāyakī’s embarrassed situation of getting union with the Lord Śrīman Nārāyaṇa is beyond doubt realized.
+</details>
+</details>
+
+<details><summary>कुम्भकोणाण्डवऩ्</summary>
+
+८-नीयलैये सिऱुबूवाय्-ऒरु पूवैप् पक्षियैत् तूदु विडुगिऱाळ्, पूवै - नागणै वाय्प्पुळ्। नाणत्ताङ्गुरुवि ऎऩ्बार्गळ्। वडमॊऴियिल् सारिगा ऎऩ्बार्गळ्। ताऩ् वळर्त्त पूवैप् पक्षि आऴ्वारुडैय क्लेसत्तैप् पार्त्तु नोवु पट्टिरुन्ददु। ऎऩक्कुक् किडैक्क वरियऩायिरुक्किऱ ऎम्बॆरुमाऩुक्कु ऎऩदु नोयैप् पोय्च् चॊल्लॆऩ्ऩ सॊल्लामलिरुन् दाय्, ऎऩ् उयिर् मुडिन्ददु। ऎऩदु समुदाय सोबै अवयव सोबै ऎल्लावऱ्ऱैयुम् इऴन्देऩ्। इऩि उऩक्कु उऩ् वायिल् पाल् सोऱु ऊट्टुवारैत् तेडि सम्बादित्तुक्कॊळ् ऎऩ्गिऱाळ्। इवळ् वळर्त्त पक्षि इवळ् वार्त्तै सॊल्लिक् कॊण्डाडुगैयाल् तरित्तिरुन्ददु। इवळ् इप्पोदु तुक्कप्पडवे अदुवुम् तुक्कप्पट्टदु। अदैप्पार्त्तुच् चॊल्लुगिऱाळ्। मुऩ् ऎऩ् तसैयैप् पार्त्तु अवऩिडम् पोय्च् चॊल्लॆऩ्ऩ सॊल्लामलिरुन्दाय्। अवऩ् आच्रिदरिडत्तिल् आसैयुळ्ळवऩ् इवळ् नोय् ऎऩ्ऱाल् परदाऴ्वाऩ् नोय्बोल्, नाऩ् तळर्न्दु विट्टेऩ्। नी उऩक्कु रक्षगरैत् तेडिक्कॊळ् ऎऩ्ऱबडि, पॆरिय तिरुमलै नम्बि तम्मुडैय तिरुवारादऩमाऩ कण्णऩिडत्तिल् अन्दिम तसैयिल् तिरैयै वाङ्गि अवऩ् मुऩ्बे सायलॊडु मणिमामै तळर्न्देऩ्, इऩियुऩदु वायलगिल् इऩ्ऩडिसिल् वैप्पारै नाडाये ऎऩ्ऱु विण्णप्पित्ताराम्।
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः</summary>
+
+केट्टुक्कॊण्डबडि किळि सॆय्यविल्लै ऎऩ्ऱु पिराट्टिये कूऱिऩाळ्। 'किळियै विड नागणवाय्प्पुळ् नावुम् वायुम् पॆऱ्ऱदुम् नम्मिडम् अऩ्बुडैयदुम् आयिऱ्ऱे; नाम् वळर्क्कुम् अदऩैये तूदुविडुवोमॆऩ्ऱु पार्त्ताळ्। अदु पसियिऩाल् वरुन्दि इवळ् मुगत्तैप् पारानिऩ्ऱु नॊन्दु निऩ्ऱदु। अप्पोदु ताऩ् किळिवरैयिलाऩवऱ्ऱोडु सॊऩ्ऩदैक् केट्टुत् तऩ् तुक्कत्तैक् कण्डु समदुक्कमाय् इरुक्किऱदॆऩ्ऱु निऩैत्ताळ्। समयत्तिल् सॆय्य वेण्डियदऱ्कु एऱ्ऱ तुणिविऩ्ऱिच् चोर्न्दिरुप्पदु तऩक्कुम् पिऱरुक्कुम् नष्टमाय् मुडियुमॆऩ्बदै इदु अऱियविल्लैये यॆऩ्ऱु, 'पूवैये नीये तूदु सॆऩ्ऱुवा' ऎऩ्ऱाळ्। अदु पसियुम् सेरप् परिदवित्तिरुन्ददु। इवळुक्कु ऎऴुन्दिरुन्दु अदऱ्कु अडिसिल् इड सक्तियिल्लै। अडिसिलिट्टुप् पसियैत् तीर्त्तुप् पिऱगु पोय्वरच् चॊल्ललामॆऩ्ऱुगूड इवळाल् निऩैक्क मुडियविल्लै। इत्तऩै तूदुगळुम् एमाऱ्ऱम् सॆय्ददाले, अवऩै इऩि ऎट्टमाट्टोम्। ऎट्टावदु तूदुम् एऱ्कविल्लैये' ऎऩ्ऱे तोऩ्ऱिऱ्ऱु। इदऩाल् तऩक्कु मुडिविऩ्ऱि उय्य वऴियिऩि किडैयादॆऩ्ऱे निऩैक्कुम् निलैयिलिरुप्पाळाय् नम् पूवैदाऩा इदु ऎऩ्ऱु नोक्कि अदऩैये पार्त्तु वरुन्दिक् कूऱुगिऱाळ् -  
+८। नी यलैये सिऱु पूवाय्! नॆडुमालार्क्कॆऩ् तूदाय्  
+नोयॆऩदु नुवलॆऩ्ऩ नुवलादे यिरुन्दॊऴिन्दाय्।  
+सायलॊडु मणिमामै तळर्न्देऩ् नाऩ् इऩियुऩदु  
+वायलगिल् इऩ् अडिसिल् वैप्पारै नाडाये। (४१)  
+सिऱु पूवाय्! - पसि ताङ्गाद सिऱिय सारिगैये!  
+नी अलैये - नी ताऩे,  
+नॆडुमालार्क्कु - नीण्ड ऐच्वर्यमुम् वियामोहमुमुडैयरिडत्तिले  
+ऎऩ् तूदु आय् - ऎऩ्ऩाल् अऩुप्पप्पट्ट तूदागि  
+ऎऩदु नोय् - ऎऩक्कुळ्ळ कादल् नोयै  
+नुवल् - अवरिडम् सॊल्लु  
+ऎऩ्ऩ - ऎऩ्ऱु नाऩ् सॊल्लियुम्  
+नुवलादे - नी सॆऩ्ऱु सॊल्लामल्  
+इरुन्दु ऒऴिन्दाय् - इङ्गे तङ्गिक् कॆट्टाय्।  
+नाऩ् - उऩ्ऩै वळर्त्त नाऩोवॆऩ्ऱाल्  
+मणिमामै - अवयव सौन्दर्यत्तै  
+सायलॊडु - लावण्यत्तुडऩ्  
+तळर्न्देऩ् - मिगक्कुऱैवाग उडैयेऩ्।  
+इऩि - इप्पडियाऩ पिऱगु  
+उऩदु वाय् अलगिल् - उऩ् वायिऩ् पिळप्पुक्कुळ्ळे  
+इऩ् अडिसिल् - इऩिय अऩ्ऩत्तै  
+वैप्पारै - प्रीदियोडु वैत्तु ऊट्टुगिऩ्ऱवरै  
+नाडाय् - नी तेडिक्कॊळ्।  
+मिक्क इळमैयुम् पसि ताङ्गामैयुम् उडैय ऎऩदु नागणवाय्प्पुळ्ळे! नाऩ् तळर्न्दु विट्टेऩ्। नीदाऩे; वेऱु पुळ्ळलैये! सॊऩ्ऩदैक् केट्कामैयिऩाल् ऐयप् पट्टेऩ्। सर्वेच्वरराऩ ऎऩदु कादलरिडम् तूदु सॆल् ऎऩ्ऱाल् अवर् सर्वेच्वरराऩबडियाले यारै आळ ऎङ्गुच् चॆऩ्ऱारो, अवर् नॆडुन्दूरत्तिलिरुप्पार् ऎऩ्ऱु अदऩैये कारणमाक्कि निऩ्ऱुविट्टाय्। अवर् नीण्ड वियामोहमुडैयर्। ऎव्वळवु नाळाऩालुम् अऴियाद वियामोहम् अवरुडैयदु। तऱ्कालप्रीदि वैप्पवरल्लर् ऎऩ्ऱु तॆरिन्दे उऩ्ऩै, तूदु सॆल्' ऎऩ्ऱेऩ्। पोय्च् चॊल्ल वेण्डुवदु नोय्। वेऱु नोयऩ्ऱु; इदु कादल्नोय्। इदऱ्कु वेऱु मरुन्दु ऎदऱ्कु? अवरे मरुन्दु। अवर् किडैक्कप् पॆऱिल् इन्नोय् तीरुमॆऩ्ऱु सॊल् ऎऩ्ऱेऩ्।' उऩ्ऩोडु सॊल्लामलिरुन्दुम् पार्त्तबोदे नी पोग वेण्डुम्। पिऱरोडु पेसिऩदैक् केट्ट पिऱगावदु पोग वेण्डुम्। नेरिल् विळित्तुच् चॊल्लियुम् पोय्च् चॊल्लविल्लै। पोगामैक्कुक् कारणमॊऩ्ऱु ऎऩ्ऩिडमावदु नुवललाम् - अदुवुम् इल्लै। पऱन्दु सॆऩ्ऱिरुन्दाल् अङ्गे पोऩायॆऩ्ऱु ऎण्णि आऱियिरुप्पेऩ्। इङ्गेये इरुन्दुविट्टाय्। इप्पडि इरुन्दॊऴिन्ददु, नी यॊऴिन्दायॆऩ्ऩुम् पडियुमायिऱ्ऱु। नाऩ् ऎऩ्ऩ सॆय्वेऩ्। उऩ् पसि ऎऩक्कुत् तॆरियुम्। ऎऩक्कु असैय मुडियविल्लै। मिगत् तळर्न्देऩ्। ऒव्वोर् अङ्गमुम् मॆलिन्दु अमैप्पॆल्लाम् पोय् ऎलुम्बाय् निऩ्ऱदाले मणिमामै मुऩ्ऩमे पोयिऱ्ऱु। ऎव्वाऱायिऩुम् कादलिगळुक्कु लावण्यम् मट्टुम् इरुक्कुमॆऩ्बर्। अच्चायलुम् सॆऩ्ऱदु। ऒव्वॊरु वेळैयिलुम् उऩक्कुप् पसियॆडुप्पदऱ्कु मुऩ्ऩागवे इऩिय परमाऩ्ऩम् कॊणर्न्दु उऩ् वायलगैप् पिरित्तु नी विऴुङ्गुमाऱु उळ्ळे अडिसिलिट्टु वन्देऩ्। इव्वळवु अऩ्बोडु यार् इऩि इडुवर्गळ्। इन्द निलै उऩक्कु वन्ददु उऩ्ऩालॆऩ्ऱे सॊल्लवेण्डुम्। तूदु सॆऩ्ऱिरुन्दाल् इव्वळवु तळर्च्चि ऎऩक्कु वारादु। अवरावदु उऩ्ऩिडम् प्रीदि वैत्तु इऩ्ऩडिसिल् इडुवर्। नीयलैये इव्वाऱु नडन्दुगॊण्डाय्। तूदुक्कुच् चॆल्लाविट्टालुम् उऩ्ऩैक् कात्तुक्कॊळ्ळवावदु ऎङ्गावदु नाड वेण्डुमॆऩ्ऱबडि।  
+नीयलैये। नीदाऩा? अल्लदु वेऱॊऩ्ऱा ऎऩ्ऱदुमाम्। नीयऩ्ऱो नुवलादिरुन्दॊऴिन्ददु ऎऩ्बदुबोल् नीयल्लैयो नुवलादिरुन्दॊऴिन्दा यॆऩ्ऱदॆऩ्ऩलुमाम्। नीदाऩे इरुन्दाय्। उऩ्ऩालेये उऩक्कु अनिष्टमॆऩ्ऱदुम् करुत्ताम्। पूवाय्। पूवै ऎऩ्बदिऩ् विळि। पूवै - नागणवाय्प्पुळ्; सारिगैयॆऩ्बर्। नॆडुमाल्। नॆडुमै - नीट्चि। माल् - मेऩ्मै। ‘तमीश्वराणां परमं महेश्वरम्’ 'तमीच्वराणाम् परमम् महेच्वरम्' ऎऩ्ऩप्पट्टवऩ् ऎऩ्ऱबडि। नीण्ड वियामोहमुडैयऩ् ऎऩ्बदुमाम्। मुऩ्ऩदु आगरत्तिल्, पिऩ्ऩदु नञ्जीयरुरैयिल्। नोयॆऩदु, परदाऴ्वाऩैप् पार्त्तु 'पुत्र! व्यादि: न ते कच्चित्’ ऎऩ्ऱु मुदलिल् केट्टाळ्। अवरुक्कॆऩ्ऩ नोय्। मुऱै जुरम् वर ऒऩ्ऱुमिल्लै। मुऱै तप्पिऩदालुम् इरामबिराऩै विट्टदालुम् वन्द नोये। अदु पोल् इप् पिराट्टिक्कुम्। नुवलॆऩ्ऩ। सॆऩ्ऱु सॊल् ऎऩ्ऱु नाऩ् सॊल्ल। ऎङ्गे सॊऩ्ऩाळॆऩ्ऩिल्, मुदऱ्पाट्टिले, 'सॆऩ्ऱक्काल्' ऎऩ्ऱदिऩिऩ्ऱु सॆल् ऎऩ्गिऱदु किडैक्कुमा पोल् इङ्गुम् सॊल् ऎऩ्ऱदु किडैक्कुम्। पिऱर्क्कुच् चॊऩ्ऩदैये इदऱ्कुच् चॊऩ्ऩदाग, कलक्कत्तालो, किट्टियिरुन्ददालो निऩैत्ताळॆऩ्ऩलुमाम्। अऩ्ऱि, नुवल् ऎऩ्ऱदोडु वाक्यत्तै मुडित्तुविडलाम्। नीयलैयो? सिऱु पूवाय्, नी तूदाय् नॆडुमालार्क्कु ऎऩदु नोय् नुवल् ऎऩ्ऱदायिऱ्ऱु। अदु पोगविल्लै। अप्पोदु मेले सॊल्लुगिऱाळ् - ऎऩ्ऩ नी नुवलामलिङ्गेये इरुन्दुविट्टाये इत्यादि यॆऩ्ऩलाम्। नुवलादे ऎऩ्ऱु अदऩ् मौऩत्तैच् चॊल्लि अदऩाल् अदुवुम् वरुन्दियिरुन्दमै तॆरिविक्कप्पॆऱुम्। इरुन्दॊऴिन्दाय्। इरुन्दुविट्टाय् इरुन्दायॆऩ्ऱदऱ्के इदु वऴक्कुच्चॊल्। अऩ्ऱि, ऒऴिन्दायॆऩ्ऱु पिरित्तुप् पदवुरैप्पडियुमाम्। सायल् - समुदायसोबै, लावण्यम्। 'अवऩोडु इवऩ् वन्दाऩ्' ऎऩ्ऱाल् अवऩोडु ऎऩ्बदु अप्रदाऩमॆऩ्बर् वड नूलासिरियर्, तमिऴर् अदऱ्के प्रादाऩ्यम् कॊळ्वरॆऩ्बर्। अर्त्तत्तैक् कॊण्डु इन्द विवेगम् पॆऱुवदु नलम्। कीऴे 'ऎऩ्बिऴै कोप्पदु' ऎऩ्ऱ पोदु मणिमामै तळर्न्ददु तॆरिन्ददागैयाले सायल् इङ्गु प्रदाऩमॆऩ्ऩलाम्। अङ्गवमैप्पिऩ् तळर्च्चियाले अडिसिलिड मुडियविल्लैयॆऩ्ऱु अदऱ्कुम् प्रादाऩ्यमुण्डु: तळर्न्देऩ्। इप्पोदुम् अवर्वरिल् मीळ वऴियुण्डॆऩ्ऱु निऩैक्किऱाळ्।  
+मुऩ्ऩे इळङ्गिळिये ऎऩ्ऱु पाल्यम् पणिक्कप् पॆऱ्ऱदु। सिऱु ऎऩ्बदाल् इङ्गुम् अदु तेऱुम्। अङ्गु नाऩ् वळर्त्त ऎऩ्ऱदाले सिष्यराल् पोषिक्कप्पडुम् आसार्यर्गळ् ऎऩ्ऱदुम् तेऱिऱ्ऱु। आऩाल् वळर्त्त ऎऩ्ऱदु मुऩ्ऩे अवर्गळाल् वळर्न्दालुम् पिऩ्ऩे सिष्यरै ऎदिर्बारादबडियाऩमैयैयुम् काट्टुम्। इङ्गु 'इऩ्ऩडिसिल् वैप्पारै नाडाये' ऎऩ्ऱदाल्, इऩ्ऩम् पिऱराल् पोषिक्कप्पडवेण्डुम् निलैमैयिले मीण्डुमिरुप्पदु, वैराक्यच् चिऱप्पाले, नाळैक्कु वेण्डुवदु इदु ऎऩ्ऱु सेगरित्तु वैत्तुक् कॊळ्ळामल् पिऱर्गैयैप् पार्त्तेयिरुप्पदु तेऱुम्। पॆरिय तिरुमलै नम्बिगळ् ताम् तिरुमेऩि तळर्च्चियुऱ्ऱुत् तिरुवारादऩम् सॆय्य इयलामलिरुन्दबोदु तमक्कु आरात्यऩाऩ ‘वॆण्णॆय्क्कु आडुम्बिळ्ळै' यॆऩ्ऱ कण्णमूर्त्तियिऩिडम् सॆऩ्ऱु, 'सायलॊडु मणिमामै' इत्यादियै विण्णप्पित्तुक्कॊण्डारॆऩ इङ्गे ऐदिह्यमुण्डु। (८)
+</details>
 </details>

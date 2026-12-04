@@ -59,4 +59,167 @@ and rests on the vast ocean, he is near me:
 
 आळ्वाररु हेळुत्तारॆ- दुष्टशिक्षण, आश्रित रक्षणक्कागि सन्दर्भक्कॆ तक्कन्तॆ, नाना अवतारगळन्नॆत्तबल्ल चतुरनू, महावराहनागि भूलोकवन्नुद्धरिसिदवनू, दिव्यसुन्दरनू, क्रूरवाद आनॆय दन्तवन्नु मुरिदुकॊण्डु अदरिन्दले अदन्नु नाशपडिसिदवनू, देवतॆगळ योचनॆगू सह सुलभवागि निलुकदवनू, विस्तारवादआळवाद कडलिनन्तॆ गम्भीरवागि, उदारियागि, परिपूर्णनागि, अपारनागि, जगदाश्रयनागि इरुव, नन्न स्वामियाद, आ जगदीश्वरनु नन्नल्लि कृपॆदोरि, नन्नमग्गुलल्ले, ननगॆ आश्रयनागिद्दानॆ.
 </details>
+
+<details><summary>आऱायिरप्पडि (तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ्)</summary>
+
+(सूऴल् पलबल) इप्पडि ऎऩ्ऩुडैय सूऴलिले वन्दु पुगुन्दु, तऩ्ऩुडैय दिव्यचेष्टितङ्गळैयुम्, ब्रह्मादिवाङ्मनसापरिच्छेद्यमाऩ तऩ्ऩुडैय कल्याणगुणङ्गळैयुम् ऎऩक्कुक् काट्टि ऎऩ्ऩै वशीकरित्तु, पिऩ्ऩै ऎऩ् अरुगे ऎऴुन्दरुळिऩाऩ् ऎऩ्गिऱार्। २।
+</details>
+
+<details><summary>ऒम्बदिनायिरप्पडि (नञ्जीयर्)</summary>
+
+**सूऴल् पलबल वल्लाऩ् तॊल्लैयङ् गालत्तु उलगैक्\*  
+केऴलॊऩ् ऱागि यिडन्द केसवऩ् ऎऩ्ऩुडै अम्माऩ्\*  
+वेऴ मरुप्पै ऒचित्ताऩ् विण्णवर्क्कु ऎण्ण लरियाऩ्\*  
+आऴ नॆडुङ्गडल् सेर्न्दाऩ् अवऩॆऩ् ऩरुगलि लाऩे**
+
+**अव--** इरण्डाम् पाट्टिल् – ब्रह्मेशानादिकळुटैय वाङ्मन स्सुक्कळुक्कुम् अभूमियायिरुन्तुवैत्तु, अवर्गळुक्काग क्षीरार्ण वशायियाय्, तऩ्ऩुडैय तिरुववतारङ्गळालुम् गुणचेष्टितङ्कळा लुम् वशीकरित्तु, ऎऩ्ऩैत् तऩक्कु अडिमैयाक्किक्कॊण्डवऩ्, ऎऩक्कुत् तऩ्ऩोट्टै संश्लेष रसम् तरुगैक्काग ऎऩ् अरुगे वन्दु निऩ्ऱाऩ् ऎऩ्ऱु त्रुप्तरागिऱार्।
+
+**व्या--** (सूऴल् ऎऩ्ऱु तॊडङ्गि) सचेतनरैयॆल्लाम् तऩ् पक्कलिले अगप्पडुत्तिक्कॊळ्ळ वल्लवाऩ पा तिरुववतारङ्गळैप् पण्णवल्लऩाय्, वराह कल्पत्तुक्कु मुदलाय्, ताऩ् तिरुववदरिक्कक् कडवऩागैयाले अऴगिदाऩ कालत्तिले, प्रळयार्णव मग्नमाऩ भू लोकत्तै अदिविलक्षणमाऩ अऴगैयुडैय श्रीवराहमाय् अनाया सेन ऎडुत्तरुळि, आर्द्रमाय्, अतिसुन्धरमाऩ केश पाशत्तैयुडै यवऩ्।
+(वेऴ मरुप्पै ऒचित्ताऩ्) कुवलयापीडत्तिऩुडैय कॊम्यै अनायासेन पिडुङ्गिऩवऩ्।
+</details>
+
+<details><summary>पऩ्ऩीरायिरप्पडि (वादिकेसरि-जीयर्)</summary>
+
+**प** – अनन्तरम्, अवतारमुगत्ताले आश्रिदोबगारगऩाऩवऩ्, ऎऩ् अरुगे याऩाऩ् ऎऩ्गिऱार्।
+
+ सूऴल् – (आश्रिदरै वशीकरिक्कैक्कीडाऩ) सूऴ्च्चियैयुडैय अवतारङ्गळै, पल पल – पलवुम्, वल्लाऩ् – (तऩ् इच्चैयाले) पण्णवल्लऩाय्, तॊल्लै – पऴैयदाय्, अम् – (अवतारोबयुक्तमागैयाले) अऴगियदाऩ, कालत्तु – वराहकल्पत्तिऩ् मुदलिले, उलगै – (प्रळयार्णवमक्नमाऩ) लोकत्तै, केऴल् ऒऩ्ऱागि – अत्विदीय वराहमाय्क्कॊण्डु, इडन्द – इडन्दॆडुत्तु, केसवऩ् – (प्रळयजलत्तिले नऩैन्द) मयिरऴगैयुडैय, ऎऩ्ऩुडै अम्माऩ् – ऎऩ् स्वामियाय्, (कृष्णऩाय् वन्दवदरित्तु), वेऴम् – (प्रदिबन्दगमाऩ) कुवलयाबीडत्तै, मरुप्पै ऒचित्ताऩ् – श्रुङ्गबङ्गम् पण्णिऩवऩाय्, (इव्वुबगारम्), विण्णवर्क्कु – (अदिशयिदज्ञानराऩ) तेवर्गळुक्कुम्, ऎण्णल् – निऩैक्क, अरियाऩ् – अरियऩाय्, (पिऩ्ऩैयुम् आश्रिदर्क्कु उदवुगैक्काग), आऴम् – अगादमाय्, नॆडुम् – पॆरुत्त, कडल् – क्षीरार्णवत्तिले, सेर्न्दाऩ् अवऩ् – कण्वळर्न्दरुळिऩवऩ्, ऎऩ् अरुगलिलाऩ् – ऎऩ्अरुगाऩ इडत्तिले याऩाऩ्। अरुगलिलॆऩ्ऱु – एऴांवेऱ्ऱुमै।
+</details>
+
+<details><summary>ईडु (३६०००-पडि)</summary>
+
+<details><summary>ईडु (मणिप्रवाळम्)</summary>
+
+**ईडु** – इरण्डाम् पाट्टु। ऎऩ् परिसरत्तिले वर्त्तित्तवऩ्, अदु सात्मित्त वाऱे, ऎऩ् अरुगे वन्दुनिऩ्ऱाऩ् ऎऩ्गिऱार्।
+
+ (सूऴल् पलबल वल्लाऩ्) इप्पोदु सूऴलॆऩ्गिऱदु अवतारत्तै। अवतारत्तै “सूऴल्” ऎऩ्बाऩॆऩ्? ऎऩ्ऩिल्; सचेतनरै अगप्पडुत्तिक् कॊळ्ळुमदागैयाले।
+जातिभेदत्तैयुम्, अवान्तरभेदत्तैयुम्पऱ्ऱ (पल पल) ऎऩ्गिऱदु। (वल्लाऩ्) कर्मनिभन्धनमाकप् पिऱक्कुमवऩुक्कुम् मुडियाद पिऱविगळैप् पिऱक्कवल्लाऩ्।
+कर्मम् सॆय्यवल्लदऩ्ऱिऱे, अनुग्रहम् सॆय्यवल्लदु। अवऱ्ऱिले ऒरु सूऴल् सॊल्लुगिऱार्, – (तॊल्लै) वाराह कल्पत्तिऩ् आदियिले। (अङ्गालत्तु) तऩ् वडिवैक् कण्णुक्कु इलक्काक्किऩ कालमिऱे; अत्तैप्पऱ्ऱ अम् कालम् ऎऩ्गिऱार्। (उलगै) ऒरु तिरुवडि तिरुवनन्दाऴ्वाऩुक्कागत्ताऩ् इप्पडिप् पडप्पॆऱ्ऱदो? सङ्कल्पत्तुक्कुम् पात्तम्बोराद भूमिक्काकक् किडीर्! (केऴल् ऒऩ्ऱागि) तऩ् मेऩ्मैयोडु अणैन्दिरुप्पदॊरु वडिवैत्ताऩ् कॊळ्ळप्पॆऱ्ऱदो? (ऒऩ्ऱागि) पिऩ्बु सर्वशक्तियाऩ ताऩे “इव्वडिवैक् कॊळ्ळ” ऎऩ्ऩिलुम् ऒण्णादबडि अद्वितीयमायिरुक्किऱबटि। भूमि प्रळयत्तिले अगप्पट्टवाऱे, नीरुक्कुम् सेऱ्ऱुक्कुम् इऱायाद वडिवैक् कॊण्डवित्तऩै अवऩ्दाऩ्; अदु अवऩ्गॊण्ड वडिवागैयाले अऴिवुक्किट्ट वडिवुदऩक्के आलत्ति वऴिक्कवेण्डियिरुक्कुम्; ‘पऩ्ऱियाम् तेसु’ (नाच्चियार् तिरुमॊऴि ११-८)
+इऱे।
+
+ (इडन्द) अज्जादिक्कागवुळ्ळदॊरु गुणमायिऱ्ऱुच् सॆरुक्कु; श्रियःपदि अव्वडिवैक् कॊण्डाल् सॊल्लवेण्डाविऱे। अण्डभित्तियिले सेर्न्द भूमियैप् पुक्कु ऎडुत्तुक्कॊण्डु एऱिऩाऩ्। (केसवऩ्) प्रशस्तगेशऩ्। अप्पोदैत् तिरुमेऩियुम् उळैमयिरुमाय् निऩ्ऱ निलै। (ऎऩ्ऩुडै अम्माऩ्) संसार प्रळयङ्गॊण्ड ऎऩ्ऩै ऎडुत्तवऩ्। (वेऴ मरुप्पै ऒचित्ताऩ्) कुवलया पीडत्तिऩुडैय मरुप्पै अनायासेन मुऱित्तवऩ्। अप्पडिये ऎऩ्ऩुडैय ‘मदक्कळिऱु ऐन्दिऩैयुम् सेरि तिरियामल्’ (मुदल् तिरुवन्दादि – ⁴७) पण्णिऩवऩ्; विरोधिनिरसनशीलऩ् ऎऩ्ऱबडि। (विण्णवर्क्कु ऎण्णल् अरियाऩ्) तऩिये कुवलयापीडत्तोटे पॊरुदवऩ्, ब्रह्मरुद्रादिकळ् मनोरथत्तुक्कुम् अव्वरुगाऩवऩ्। (आऴनॆडुङ्गडल् सेर्न्दाऩ्) अन्द ब्रह्मादिकळ् कूक्कुरल् केट्कत् तिरुप्पाऱ्कडलिले साय्न्दरुळिऩवऩ्। आऴम् – उऱुत्तामैक्कु। नॆडुमै – ‘ताळुम् तोळुम् मुडिगळुम् समऩिलाद पलबरप्पि’ (८-१०-८) वेण्डिऩबडि कण्वळर्न्दरुळुगैक्कु। (अवऩ् ऎऩ् अरुगलिलाऩे) अवर्गळैप्पोले ऎऩक्कु अदूरविप्रकृष्टमाकवुम् निऱ्किऱिलऩ्।
+</details>
+
+<details><summary>ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+
+<details><summary>अवतारिका - २</summary>
+
+मम परिसरे वर्तमानः तत्-सात्म्यानन्तरं[^9_1_6] मत्-समीप आगत्यातिष्ठद् इत्य् आह ।
+
+[^9_1_6]: तस्मिन् जीर्ण-दशां प्राप्ते सति, अर्थात् यदा परिसर-वर्तनं सूरेः सह्यं जातं तदा भगवान् समीपमागमत् ।
+
+</details>
+
+<details><summary>मूलम् - २</summary>
+
+निरोधेषु बहुविधेषु समर्थः प्राक् सुन्दर-काले लोकम्, वराह एको भूत्वोद्धृतवान् केशवो मम स्वामी । गज-दन्तं भग्नवान् दिविषदां चिन्तयितुम् अशक्यः, अगाध-दीर्घ-समुद्र-संगतः स मम समीपे ऽभवत् ॥ २॥
+
+</details>
+
+<details><summary>टीका - २</summary>
+
+[[P184]] 
+
+निरोधेषु बहुविधेषु समर्थः - इदानीं निरोध-शब्देनावतार उच्यते । अवतारस्य निरोध-शब्देनाभिधाने को हेतुः ? चेतनानां ग्रहणे हेतुत्वात् तेषां जाति-भेदाद् अवतार-भेदाच् च बहुविधत्वम् । समर्थः - कर्म-निबन्धन-जनिमतो ऽप्य् असम्भवन्ति जन्मानि कर्तुं शक्तः । न हि कर्मणा कर्तुं शक्यं यद् एव अनुग्रहः कुर्यात्, तत्रैको निरोध उच्यते । प्राग् इत्यादिना - प्राक् - वराह-कल्पादौ । सुन्दर-काले - रूपस्य चक्षुर्-विषयतापादन-कालः खलु; अतः सुन्दर-काल इत्य् अवोचत् । लोकम् - गरुडानन्त-सूरि-निमित्तं किम् एवम् कृतम् ? संकल्पस्याप्य् अपात्र-भूत-भूम्यर्थं खलु । वराह एको भूत्वा - स्व-परत्वानुरूपः कश्चन देहो वाङ्गीकृतः किम् ? एको भूत्वा - पुनरपि सर्वशक्तिना स्वेनायं देहो ऽङ्गी-कर्तव्य इति संकल्पकरणे ऽप्य् अङ्गीकर्तुम् अशक्यः । अद्वितीयः - भूमौ प्रलयाक्रान्तायां जल-कर्दमाभ्यां भय-शून्यं शरीरम् अङ्गीकृतवान् अयं तेन अङ्गीकृतत्वाद् व्ययार्थं कल्पितो देहः स्वस्याप्य् अतिकरण-योग्यो जातः; वराह-तेजः (नाच्या॰ तिरु॰ ११.९) खलु । उद्धृतवान् - तज्-जात्य्-अनुरूप एको गुणो गर्वः, तादृश-शरीरं श्रियः पतिर् अङ्गीकरोति चेत् किम् वक्तव्यम् ? अण्ड-भित्ति-लग्नां भूमिं प्रविश्योद्धृत्योत्तीर्णः । केशवः - प्रशस्त-केशः । तदानीं श्री-विग्रहे सटा-युक्ततया स्थितिर् उच्यते । मम स्वामी - संसार-प्रलयाक्रान्तं माम् उद्धृतवान् । गज-दन्तं भग्नवान् - कुवलयापीडस्य दन्तम् अनायासेन भग्नवान् । तथैव मम "मत्त-गजान् पञ्च ग्राम-सञ्चार-शून्यान् कृतवान्"[^9_2_1] (१ तिरुअं॰ ४७) विरोधि-निरसन-शील इत्य् अर्थः । दिविषदां चिन्तयितुम् अशक्यः - असहायः स कुवलयापीडेन युद्ध-कृद् ब्रह्म-रुद्रादीनां मनोरथ-दूरवर्ती । अगाध-दीर्घ-समुद्र-संगतः - तेषां ब्रह्मादीनाम् आर्त-रवं श्रोतुं क्षीर-समुद्रे ऽशेत । अगाधत्वं मदर्थम् । "दैर्घ्यं चरणौ भुजा-शिरांसि च असदृशानि बहूनि प्रस्तीर्य" (स॰ ८.१०.८) यथेच्छं स्वपितुम् । स मम समीपे ऽभवत् - तेषामिव मम अदूर-विप्रकृष्टो [^9_2_2] न तिष्ठति ॥ २ ॥
+
+[^9_2_1]: पञ्च गजान् = पंचेन्द्रियाणि 
+[^9_2_2]: समीपस्थ इत्यर्थः
+
+</details>
+
+<details><summary>हिन्दी - २</summary>
+
+भावार्थ — सामने वर्तमान भगवान् के दर्शन को जब मैं पचा पाया, तब वे मेरे समीप आकर बिराजमान हो गये; यह इस गाथा से प्रतिपादन कर रहे हैं ।
+
++ अनेक प्रकार के अवतार लेने में समर्थ, वराहकल्प में अद्वितीय वराह होकर भूमि का उद्धार करने वाले, प्रशस्त केश वाले, मेरे स्वामी, कुवलयापीड हाथी के दांत को अनायास तोड़ने वाले, ब्रह्मादि देवों के मनोरथ से परे, विशाल गम्भीर समुद्र पर शयन करने वाले भगवान्, मेरे समीप ही विराजमान हैं ॥ २ ॥
+
+</details>
+</details>
+
+<details><summary>ईडु (Rangaswami en)</summary>
+
+**1.9:2. The Lord Śrīman Nārāyaṇa came nearer to Nammāḻvār**
+
+**Transliteration**
+
+> “Cūḻal palapala vallāṉ tollaiam kālattu ulakaik  
+> kēḻaloṉ ṟāki iṭanta kēcavaṉ eṉṉuṭai ammāṉ  
+> vēḻa muruppai ocittāṉ viṇṇavarkku eṇṇal ariyāṉ  
+> āḻa neṭuṅkaṭal cērntāṉ avaṉeṉ aruka lilāṉē”.
+
+**Verbal Translation**
+
+Cūḻal: the incarnations; palapala: many; vallāṉ: capable to assume; tollai: the ancient; am: the beautiful; kālattu: in the time; ulakai: the universe; kēḻal oṉṟāki: assumed the form of wild Boar; iṭanta: to rescue; kēcavaṉ: one, who have attractive hair; eṉṉuṭai: being my; ammāṉ: the master; vēḻa: Kuvalayāpīḍam, the elephant; muruppai: the tusk; ocittāṉ: the one who have broken; viṇṇavarkku: to the celestials; eṇṇal ariyāṉ: cannot be comprehended; āḻa: the deep; neṭum: the wide; kaṭal: the ocean; cērntāṉ : He reclines; avaṉ: He; eṉ: me/my; arukalilāṉē: He is nearly before me now.
+
+[[P159]]
+
+**Translation**
+
+> ‘Being my master capable of assuming many incarnations, who assumed the form of wild Boar having attractive hair, during the ancient beautiful time, to rescue the universe and broke the tusk of Kuvalayāpīḍam. He reclines in the deep and wide ocean, who cannot comprehend by celestials. He is nearly now before me’.
+
+**1.9:2.1. Introduction: The Lord Śrīman Nārāyaṇa moved towards Nammāḻvār**
+
+Nammāḻvār in this stanza says, ‘the Lord whose presence was into my vicinity and maintained His dignity. But, at present, He came and stood near to me’.
+
+**1.9:2.2. Commentary**
+
+**1.9:2.2.1. The Lord takes the avatāras with the jātibheda and the avāntarabheda**
+
+‘Being my master capable of assuming many incarnations (cūḻal) ’. The Tamiḻ word cūḻal ‘surrounding’ denotes the avatāras. Since the Lord surrounds His devotees through His avatāras, it is mentioned as such. ‘Many (palapala)’. The Āḻvār, by mentioning as, ‘many’ points out the jātibheda ‘distinct species’ as well as avāntarabheda ‘different categories within the species’[^1_9_19]. This explanation refers to the fact, that, the Lord takes the avatāras, which possess jātibheda as well as avāntarabheda. He takes the avatāras not to perform any activities but, only shower His grace to His devotees. The Lord is capable of taking the avatāras that cannot be possible for the jīvātmas, who takes births due to their karmas. In other words, karmas are limited to the jīvātmas only, but, not to the Lord because He possesses the capability to do anything and everything. To express the fact, the Āḻvār praises the Lord as, ‘my master capable of assuming (vallāṉ)’. To explicate this fact, the Āḻvār explains one such avatāra as, ‘my master capable of assuming many incarnations, who assumed the form of wild Boar having attractive hair, during the ancient beautiful time, to rescue the universe and broke the tusk of Kuvalayāpīḍam’.
+
+[^1_9_19]: In this place, the Commentator properly explained the context.
+
+[[P160]]
+
+**1.9:2.2.2. Though the Boar avatāra is lowly, but, it has become radiant**
+
+‘Ancient time’. Since the Lord took the form of wild Boar at the beginning of varāha kalpam, the Āḻvār has noted it as, ‘ancient time’. ‘Beautiful time’. Since the Lord showed His form to the eyesight of His devotees, the Āḻvār pointed out it as, ‘beautiful time’. ‘The universe’. The Lord took the avatāra as wild Boar not for Tiruvaṭi or ‘Ādiśeṣaṉ’, but, to the earth, which is not at all having the qualification to think about the Lord’s form[^1_9_20]. ‘Assumed the form of wild Boar having attractive hair’. Since the Boar avatāra is appropriately associated with the Lord’s supremacy, the Āḻvār quoted it as such. This phrase shall be commented in a different direction. Though the Lord with all powerfulness takes the form, which is unique because even if the Lord wants to take this form once again, perhaps He will not have the capability for it. Moreover, the Lord took the Boar avatāra, which does not shy away from the mud and water. Since the form is taken by the Lord, though it is lowly one, but, it becomes so radiant because of the His glories. Āṇḍāḷ appropriately praises the form as, ‘unwashed dirty swine’[^1_9_21]. ‘To rescue’. Naturally the Boar is so prideful. Since the Lord, husband Śrī Lakṣmī, took the form, naturally He also should have possessed the sense of pride. So, the Lord ferociously dug out the earth from the wall of oval shaped aṇḍam. In order to explicate the fact, the Āḻvār put the apt word, ‘to rescue (iṭanta)’. ‘Wild Boar having attractive hair’. At the time of rescuing the earth, the Lord possessed the form of Boar with the hair at its nap of neck[^1_9_22]. In this context, the name, ‘Keśavaṉ’ derived from the word, ‘kēcam’. Here, kēcam in Tamiḻ means the hair.
+
+[^1_9_20]: The Commentator, by using the following description in Tamiḻ, caṅkalpattukkum pāttam pōrāta pūmi’ explicated the concept very well. Caṅkalpattukkum pāttam pōrāta pūmi the earth, which is not at all having the eligibility to think about the Lord Śrīman Nārāyaṇa’s form.
+
+[^1_9_21]: “Paṉṟi ām tēcu” - Nāyciyār Tirumoḻi 11.8.
+
+[^1_9_22]: The Commentator, by using the proper Tamiḻ word, ‘uḷai’ cleared up the context very well. Uḷai Hair at its nap of the neck.
+
+**1.9:2.2.3. The Lord Śrīman Nārāyaṇa stayed very close to Nammāḻvār**
+
+‘Being my master’. The Lord rescued the Āḻvār from the samsāra, which is at present annihilated. ‘Broke the tusk of Kuvalayāpīḍam’. The Lord without effort broke the tusk of elephant named Kuvalayāpīḍam. Here, the intended truth is that, the Lord destroyed the materialistic attitude of Āḻvār’s indriyas[^1_9_23]. It also indicates the truth that, He destroyed the obstacles, which restrict the Āḻvār to enjoy the Lord’s holy nobilities. ‘He cannot comprehend by celestials’. The Lord as single personality fought with the elephant and He is beyond the thinking of Brahmā, Śiva, etc. ‘He reclines in the deep and wide ocean’. The Lord is performing yoganidrā for the sake [[P161]] to hear the complaints of the Devas like Brahmā. The statement is further commented. As informed, ‘the Lord, who lays on the cool oceanic waters He did create, with outstretched feet, shoulders and crowns, many and matchless’[^1_9_24], the Āḻvār announces that, the Lord performs His yoganidrā upon the deep and wide ocean in all the possible ways with respect to His nature of wishes. To communicate the fact only, the Āḻvār conveys as, ‘the deep and wide ocean’. ‘He is nearly now before me’. The Lord does not stand in between the near and far away distance as that of Brahmā and Śiva, but, He stays very close to the Āḻvār.
+
+[^1_9_23]: Vāri curukki matak kaḷiṟu aintiṉaiyum cēri tiriyāmal cenniṟīi ‘those who tame their five rutted elephant like the indriyas and fix their hearts in steadfast contemplation’ - Mutal Tiruvantāti 47.
+
+[^1_9_24]: “Nāḷum vāykka naṅkaṭku naḷir nīrk kaṭalaip paṭaittu taṉ tāḷum tōḷum, muṭikaḷum camaṉilāta palaparappi” - TVM 8.10:8.
+</details>
+</details>
+
+<details><summary>कुम्भकोणाण्डवऩ्</summary>
+
+२-सूऴल् पल पल वल्लाऩ्-ऎऩ् परिसरत्तिले वन्दिरुन्दवऩ् अदु सात्मित्तवाऱे समीबत्तिल् वन्दु निऩ्ऱाऩ् ऎऩ्गिऱार् “सूऴल् पल पल वल्लाऩ्''। सूऴल् जीवऩ्गळै सुगप्पडुत्तिक् कॊळ्वदाल् अवदारम् ऎऩप्पडुम्। अऩेग अवदारङ्गळैच् चॆय्य वल्लवऩ्। जादि पेदत्तालुम् अदऱ्कुळ् उळ्ळ अवान्दर पेदत्तालुम् पल पल अवदारङ्गळ्। कर्माविऩाल् पिऱक्किऱवऩुक्कु मुडियाद पिऱविगळिल् पिऱप्पऩ्, अदिल् ऒरु सूऴल् सॊल्लुगिऱार् “तॊल्लै अम्गालत्तु'' मुऩ्बु ऒरु अऴगाऩ कालत्तिल्। वराह कल्बत्तिल् ऎऩ्ऱबडि। कालत्तुक्कु अऴगावदु पगवाऩ् वन्दु पिऱप्पदु ताऩ्। केऴलॊऩ्ऱागि इडन्द ऒरु वराहरूबियाग वन्दु पूमियै उयरे ऎडुत्त केसवऩ्। पिरळय जलत्तिले नऩैन्द मयिरऴगैयुडैयवऩ्, “ऎऩ्ऩुडैयम्माऩ्'' ऎऩक्कु स्वामि वेऴमरुप्पै ऒसित्ताऩ् कुवलया पीडम् ऎऩ्गिऱ याऩैयिऩ् तन्दङ्गळै मुऱित्तवऩ्। 'विण्णवर्क्कु" पिरमऩ् मुदलिय तेवर्गळुक्कु निऩैवुक्कु अगप्पडादवऩ्। "आऴनॆडुङ्गडल् सेर्न्दाऩ्। उडम्बुक्कु उऱुत्तादबडि आऴनॆडुङ्गडल् सेर्न्दाऩ् उडम्बुक्कु उऱुत्ताद पडि आऴमाऩ नीण्ड कडलिले सयऩित्तुक् कॊण्डवऩ्'' ऎऩ् अरुगलिलाऩ् ऎऩ् समीबत्तिल् वन्दिरुक्किऱाऩ्।
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः</summary>
+
+सूऴलिल् नेर्न्द अऩुबवत्तैप् पॆऱ्ऱुत् तेऱि मेलऩुबवम् पॆऱ नाऩ् पाङ्गाऩ पडि कण्डु अरुगिले वन्दु निऩ्ऱरुळि आऩन्दत्तै विरुत्ति सॆय्गिऱाऩॆऩ्गिऱाराय्-कीऴ् कण्णबिराऩ् ऎऩ्ऱ विडत्तिले ऎल्ला अवदारङ्गळुमे कॊळ्ळप्पडुम्, ऎल्लाम् प्रक्रुदि मण्डलत्तिलुळ्ळवर्क्कॆल्लाम् सुगमळिक्क एऱ्पट्टऩवादलिऩ्। सिऱप्पाग 'उद्धृतासि वराहेण कृष्णेन' ऎऩ्ऱबडि पूदेवियारुक्कु सुगमळित्त वराहावदारमुम्, श्रीक्रुष्णावदारमुम्, पाऱ्कडलिल् कण्वळर्वदाले कण्णऩॆऩ्ऱ पॆयर् पॆऱुवदाल् अन्दत् तोऱ्ऱमुम् करुदप्पडुमॆऩ विळङ्गुमाऱु पासुरमिट्टरुळुगिऱार् -  
+२ सूऴल् पलबल वल्लाऩ् तॊल्लैयङ् गालत्तुलगैक् केऴलॊऩ्ऱागि यिडन्द केसवऩ् ऎऩ्ऩुडैयम्माऩ्  
+वेऴमरुप्पै यॊसित्ताऩ् विण्णवर्क्कॆण्णलरियाऩ्  
+आऴनॆडुङ्गडल्सेर्न्दाऩ् अवऩॆऩ् अरुगिलिलाऩे। (९०)  
+पल पल - पलयोऩिगळिऱ् पलविदमाऩ  
+सूऴल् - आच्रिदरै वसप्पडुत्तुम् अवदारङ्गळिले  
+वल्लाऩ् - वल्लमै वाय्न्दवऩुम्,  
+अम् तॊल्लै कालत्तु - अऴगिय पऴैय कालत्तिले  
+केऴल् ऒऩ्ऱु आगि - ऒप्पऱ्ऱ वराह रूबमुडैयऩाय्  
+उलगै इडन्द - पूमियैक् कडलिऩ् कीऴिलिरुन्दु ऎडुत्तु वन्द  
+केसवऩ् - सिऱन्द केसमुडैयऩुम्  
+ऎऩ्ऩुडै अम्माऩ् - ऎऩक्कु स्वामिया(ऩ कण्णऩा)य्  
+(कुवलयाबीड)  
+वेऴम् मरुप्पै - याऩैयिऩ् तन्दत्तै  
+ऒसित्ताऩ् - ऒडित्तु कॊण्डवऩुम्  
+विण्णवर्क्कु - प्रह्मादि तेवर्गळुक्कु  
+ऎण्णल् अरियाऩ् - निऩैक्क मुडियादवऩागिये  
+आऴम् नॆडु - आऴमायुम् नीण्डुमुळ्ळ  
+कडल् - तिरुप्पाऱ् कडलिले  
+सेर्न्दाऩ् - पळ्ळि कॊण्डिरुप्पवऩुमाऩ  
+अवऩ् - वॆगु तूरत्तिलिरुन्द अवऩे  
+ऎऩ् अरुगलिलाऩ्।- ऎऩदरुगाऩ इडत्तिले इरुक्किऩ्ऱवऩाऩाऩ्।  
+ऎऩ्ऩुडैय सुऱ्ऱुप्पक्कङ्गळिले इरुक्किऩ्ऱाऩॆऩ्ऱेऩ्। ऎदऱ्काग इदु? ऎऩ्ऩै वसप्पडुत्तवे। इप्पडि पक्तर्गळै वसप्पडुत्तवे अवऩ् पल योऩिगळिऱ् पलगाल् पिऱन्ददु। आग अवदारङ्गळॆल्लाम् सूऴल्गळे। इत्तगैय सूऴल्गळ् सॆय्य अवऩ् ऒरुवऩे वल्लाऩ्। मऱ्ऱबेर् इव्वाऱु पिऱक्कवुम् माट्टिलर्। पिऱन्दालुम् वसप्पडुत्त माट्टिलर्। सत्य सङ्गल्प्पऩाय् सर्व सक्तऩाय् अप्राक्रुद तिरुमेऩियैयुडैय अवॆऩॊरुवऩे वल्लाऩ्। अवऱ्ऱिल् तिर्यक्योऩियिल् पिऱन्ददॊऩ्ऱैप् पारुङ्गळ्। पात्मगल्प्पत्तिऩ् मुडिविले प्रळय जलत्तिले मूऴ्गिऩ पूमियै इडन्दु कॊणर वेण्डुमॆऩ्ऱु अऱ्पुद वराहमाऩाऩ्। अन्द कालम् मिग अऴगियदु। इत्तगैय अवदारत्तैप् पॆऱ्ऱदे। अक्केऴलुम् ऒऩ्ऱे मीण्डुम् अव्वण्णम् पिऱक्क अवऩालुमागादॆऩ्ऩलाम्। अवऩ् कडलिल् मूऴ्गियॆऴुन्दबोदु नऩैन्दु सुरुण्डु सेर्न्द अवऩदु केसङ्गळालेऱ्पट्ट अऴगॊऩ्ऱे पोदुमे। अवऩ् हिरण्याक्षवदम् सॆय्दबोदावदु अन्दगेसङ्गळ् कलैन्ददुण्डो ? अऩायासमाग वदम् सॆय्दाऩ्। कुवलयाबीडत्तै नाऱ्पुऱमिऴुत्तलैन्द पोदुम् अवऩ् मुडिन्द मयिर् मुडि सिऱिदुम् अविऴविल्लैये। अदुबोले अङ्गुम्। ऎऩ्ऩ सॆय्वदॆऩ्ऱु तिगैत्त प्रम्मादिगळुक्कु, पूमियै इडन्दु कॊणर्न्दु निऱुत्तिऩ ताऩ् सेव्यऩैदालुम् केसवऩाऩाऩ्। इप्पडि पूमिक्कु सुगमळित्तु क्रुष्णऩ् ऎऩ्ऱ पॆयर् पॆऱ्ऱु ऎऩक्कु स्वामियाऩदुबोल् कुवलयाबीडत्तै इङ्गुम् अङ्गुम् इऴुत्तुक् कीऴ्विऴच्चॆय्दुम् क्रुष्णऩ् ऎऩ्ऱ पॆयर् कॊण्डु ऎऩक्कु स्वामियाऩाऩ्। इष्ट प्राप्तियुम् अनिष्ट निव्रुत्तियुम् इप्पडि इवऩाले आवदाम्। मरुप्पै यॊसित्तॆडुत्तुक् कॊण्डु मल्लरङ्गम् पुगुन्दु सॆय्ददुम् निऩैयुङ्गळ्। इत्तऩै पिरयासैक्कुत् तक्कवावदऱ्कुदाऩ्बोल् पाऱ्कडलिऱ् कण् वळर्न्दु कण्णऩाऩ्। अङ्गे इरुप्पु विण्णोर्क्काग ऎऩ्बर्। अवर्गळुक्कु अङ्गुम् अवऩ् ऎण्णवुमरियऩे। अवऩे इङ्गे ऎऩक्कुम् सुलबऩागुम्बडि अरुगिल्दाऩे वन्दु निऩ्ऱाऩ्। ऎऩ्ऩ महा कुणमॆऩ्ऱबडि। अरुगलिलाऩ्। अरुगल् समीबम्। अदै इल्लागवुडैयवऩ् अरुगलिल्लाऩ्। अल्लदु अरुगलिल्-समीबत्तिल् इरुन्दाऩ्। आऴनॆडु। - आऴमायिरुप्पदाल् उऱुत्तलिल्लै। नीण्डिरुप्पदाल् ताळ्गळुम् तोळ्गळुम् मुडिगळुम् परप्पियिरुत्तल् कूट्टिऱ्ऱु। आगवे विण्णवर् कूप्पीडु इट्टालुम् केट्कामलिरुक्कुम् पोलुम्। (२)  
+==
+</details>
 </details>

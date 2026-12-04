@@ -37,4 +37,218 @@ title = "+०१ उयर् वऱ - परत्वम्"
 
 एतद्दशकप्रतिपाद्यगुणविशेषः - परत्वम् ॥
 </details>
+
+<details><summary>द्रमिडोपनिषत्-सङ्गतिः (वादिकेसरिः)</summary>
+
+तत्रादिमे तु शतके दशके तद्-आद्ये  
+सम्यग्-गुणाकृति-विभूति-समेतम् ईशम्।  
+**नाध्यक्षयन्** परम् अनुग्रहतस् तदीयात्  
+तद्-दास्य-योजित-मनाः शठ-जिद् बभूव ॥ १-१
+</details>
+
+<details><summary>आऱायिरप्पडि - प्रवेशम्</summary>
+
+(उयर्वऱ उयर्नलम्) अप्राकृतस्वासाधारणदिव्यरूपभूषणायुधमहिषीपरिजनस्थानविशिष्टऩाय्, निखिलजगदुदयविभवादिलीलऩायिरुन्द परमपुरुषऩै युळ्ळबडिये आऴ्वार् ताम् तम्मुडैय तिरुवुळ्ळत्ताले अनुभवित्तु अव्वनुभवजनितमाऩ निरवधिकप्रीतियाले यवऩै यनुभवित्त पडिये पेसुगिऱार्।
+</details>
+
+<details><summary>ईडु (३६०००-पडि) - प्रवेशम्</summary>
+
+<details><summary>ईडु (Rangaswami en) - प्रवेशम्</summary>
+
+[[P212]]
+
+**Śrī Lakṣmī, the Goddess of Fortune**  
+**Homage to Śrī Rāmānuja, who is endowed with the grace of the Goddess Śrī Lakṣmī**  
+**Long Live, the Flowery Feet of Māṟaṉ**
+
+**INTRODUCTION GRACIOUSLY WRITTEN BY VAḌAKKUTTIRUVĪTIPPIḶḶAI IN HIS ĪḌU 36,000 PAḌI COMMENTARY**
+
+**THE MAHĀPRAVEŚAM — The Tirumakaḷ Kēḷvaṉ - The Second**
+
+The Sarveśvaraṉ, as the Śriyaḥpati, the husband of Śrī Lakṣmī, as [[Avāptasamasthkāmaṉ|Avāptasamastakāmaṉ]] possesses self fulfilled wishes reside in Him and as the Samastakalyāṇaguṇātmakaṉ, the holy form contains countless auspicious qualities, always have much of affection for Nammāḻvār. As declared, ‘through countless cycles of births and deaths (I was shifting from one shoulder to another shoulder), Nammāḻvār underwent so many births and deaths as the nityasamsāri. According to the Āḻvār, ‘I have found your feet. My heart is consoled and bathed in a flood of endless joy’, the Lord Śrīman Nārāyaṇa showered His supreme grace upon Nammāḻvār and prompted him as an expert to make an exposition of His love in the first line of Tiruvāymoḻi. In this circumstance, the Lord, out of His specified nirketuka kṛpā, made Nammāḻvār as an expert to know the subject matter of the artthapañcaka comprehensively[^mp2_1].
+
+[^mp2_1]: Though the Commentator previously elucidated that, Tiruvāymoḻi explains about the artthapañcaka, here, he, by thinking that, the text elaborates the meaning of dvayamantra in this second mahāpraveśam, once again starting from, ‘the Sarveśvaraṉ, as the Śriyaḥpati, the husband of Śrī Lakṣmī’ graciously adores Nammāḻvār’s greatness of knowledgeable aspects. Also, it is to be agreed that, he, by thinking that, the Āḻvār’s three prabandhas of Tiruviruttam, Tiruvāciriyam and Periya Tiruvantāti explain the meanings of Tirumantra and carama śloka, specified as, ‘Nammāḻvār through his Tiruvāymoḻi, authoritatively explains the meaning of dvayamantra’. By perusing the mode of [[P217]] presentation, there is a question, ‘why the Āḻvār does not explain the meaning of dvayamantra in order? why he explains the second sentence of the mantra at the first and the [[first second|first]] sentence of it at latter?’. For this, the following proper answer shall be placed. When following the dvayamantra in practice, the upāya stand at the first, then, the phalam ‘fruit’ follows. But, while thinking the subject matter within the knowledge, it is quite nature, the fruit proceeds the first, then, the upāya follows. So, Nammāḻvār, out of the first three decades graciously explains the meaning of second sentence of dvayamantra and out of the fourth, fifth and sixth decades, he describes the meaning of the first sentence of mantra.
+
+[[P213]]
+
+Nammāḻvār through his Tiruvāymoḻi, authoritatively explains the meaning of the dvayamantra. In the text, within the first three decades, he describes the meaning of second sentence of the mantra, within the next three decades, he interprets the first line of the mantra and in the next three decades, he delineates the qualities required to follow the upāya[^mp2_2]. Also, through these three decades, the Āḻvār clarifies his lack of desire towards the ātma along with the things associated with it and explains his nirupādhika sambandha with the Lord[^mp2_3]. In the tenth decade, by explicating the subject matters, which he gained accordingly from the Lord, he completed his Tiruvāymoḻi.
+
+[^mp2_2]: The Commentator, by thinking of the line, kaṭal jñālam kākkiṉṟa miṉṉu nēmiyiṉāy! ‘protector of the earth and ocean! O Bearer of the lightning-discus’ (TVM 7.1:2) commented as, ‘he (Nammāḻvār) delineates the qualities required to follow the upāya’. The Commentator, by minding the line, [[uṅkalōṭu|uṅkaḷōṭu]] eṅkaḷ iṭai illaiyē ‘you and I have nothing in common hence-forth’ (TVM 8.2:7), profounds as, ‘his lack of desire towards the ātma along with the things associated with it’.
+
+[^mp2_3]: By thinking of line nārāyaṇaṉ naṅkaḷ pirāṉ avaṉē ‘He is our Lord Śrīman Nārāyaṇa’ (TVM 9.3:1), the Commentator refers to Nammāḻvār’s causeless relation with the Lord. The proclamation, ‘in the tenth decade, by explicating the subject matters, which he gained accordingly from the Lord, he completed his Tiruvāymoḻi’ means that, at the first, as the Āḻvār requested, toḻutu eḻu ‘worship the feet of the Lord’ (TVM 1.1:1) and he, as reported, avā aṟṟu vīṭupeṟṟa ‘by dispelling the desire, he found liberation’ (TVM 10.10:11) attained the holy feet of the Lord. Nirupādhika sambandha - the relation without reason.
+
+Among the ten decades, within the first decade, Nammāḻvār, by praying, ‘Oh! My mind, to arise from the banks of great oceanic births, let you worship the brightest brilliance of gracious feet of the Lord Śrīman Nārāyaṇa, who is being progressively possessing higher of the highest excellent qualities, which surpasses all the greatness of the Devas ‘the celestial gods’ and others. To nullify the sufferings and to dispel all sorts of my ignorance, He mercifully showered vouchsafed divine wisdom and love in the form of the bhakti and the jñāna’[^mp2_4] confirmed that, one ought to perform the kaiṅkarya to the holy feet of the Lord, who is with spiritual form contained the countless auspicious and benign qualities and they are distinguishably sweet to ever-wakeful celestials. He, by averring, ‘the supreme Lord enshrined in the shining śruti’[^mp2_5], placed the faultless pramāṇas for the explicated subject matters, which are delineated further. The Āḻvār, to respond the question, ‘who has these kind of qualifications?’, sincerely answers that, ‘He is the Lord Śrīman Nārāyaṇa’ and confirmed the dictum of his ‘sincere prayer’ through his verses, ‘the glorious Nārāyaṇa’[^mp2_6], ‘radiant feet’[^mp2_7] and ‘Śrī Nārāyaṇa’[^mp2_8]. Finally, since Nammāḻvār started his sincere prayer as, ‘Oh! My mind, to arise from the banks of great oceanic births, let you worship the brightest brilliance of gracious feet of the Lord Śrīman Nārāyaṇa!’[^mp2_9] and ended as, ‘I shall forever sit and praise, adore and worship Him’[^mp2_10], he, through his mind, words and the śarīra, successfully performed the kaiṅkarya to the Lord. Thus, the Āḻvār ascertained that, to the ātma, performing the kaiṅkarya to the Lord Śrīman Nārāyaṇa[^mp2_11] is the parama puruṣārtha.
+
+[^mp2_4]: “Uyarvu aṟa uyar nalam uṭaiyavaṉ evaṉ? avaṉ - - ayarvu aṟum amararkaḷ atipati evaṉ? avaṉ tuyar aṟu cuṭar aṭi toḻutu eḻu eṉ maṉanē!” - TVM 1.1:1.
+
+[^mp2_5]: “Uḷaṉ cuṭar miku curutiyuḷ” - TVM 1.1:7.
+
+[^mp2_6]: “Vaṇ pukaḻ nāraṇaṉ” - TVM 1.2:10.
+
+[^mp2_7]: “Tiru uṭai aṭikaḷ” - TVM 1.3:8.
+
+[^mp2_8]: “Celva nāraṇaṉ” - TVM 1.10:8. [[P218]] The Commentator, by thinking of the glorified phrases of vaṇpukaḻ nāraṇaṉ ‘the glorious Lord Śrīman Nārāyaṇa’ (TVM 1.2:10), tiru uṭai [[aṭkaḷ|aṭikaḷ]] ‘radiant feet’ (TVM 1.3:8) and celva nāraṇaṉ ‘the Lord Śrīman Nārāyaṇa’ (TVM 1.10:8), uses the [[phase|phrase]], ‘sincere prayer’.
+
+[^mp2_9]: “Toḻutu eḻu, eṉ maṉaṉē” - TVM 1.1:1.
+
+[^mp2_10]: “Ayarppilaṉ alaṟṟuvaṉ taḻuvuvaṉ vaṇaṅkuvaṉ amarntē” - TVM 1.3:10. It is understood that, by stating, ayarppilaṉ, ‘forever’ through his mind, by stating, alaṟṟuvaṉ ‘praise’ through the words and taḻuvuvaṉ ‘adore’, through his śarīra, Nammāḻvār served the Lord through [[mukkraṇaṅkaḷ|mukkaraṇaṅkaḷ]], i.e., ‘‘mind’, ‘words’ and ‘the śarīra’’.
+
+[^mp2_11]: Vaṭakkuttiruvītippiḷḷai, the Commentator, by stating toḻutu eḻu ‘after worshipping, arise’ (TVM 1.1:1) and ending as colpaṇi cey āyiram ‘this decade of the āyiram ‘thousand’ songs rendered in service’ (TVM 1.10:11), he ascertained the truth, ‘performing the kaiṅkarya to the holy feet of the Lord Śrīman Nārāyaṇa is the parama puruṣārtha’.
+
+[[P214]]
+
+Within the second decade, at the first, Nammāḻvār, by praising the Lord, severed his worldly attachment[^mp2_12], which is quite opposite to perform the kaiṅkarya. Next, as asserted, ‘they with radiant light, when I join His band of devotees to perform the [[kaiñkarya|kaiṅkarya]]’[^mp2_13], he also prays the Lord to give the opportunity to perform the kaiṅkarya to His fellow devotees. As such, the Āḻvār as affirmed, ‘enter the world of endless good’[^mp2_14] teaches the others to perform the destined kaiṅkarya. In this context, by realizing the Āḻvār’s spiritual hunger, the Lord with gracious attention starts to show him the gate of the paramapada. But, the Āḻvār, as said, ‘I seek no heaven for myself’[^mp2_15], doesn’t wish to perform the kaiṅkarya for the attainment of the paramapada. But, as he recited, ‘He has taken me as His own’[^mp2_16], humbly avers that, for the sake of the Lord Śrīman Nārāyaṇa’s supreme pleasure only, he wishes to perform the eternal kaiṅkarya to the holy feet of Him. Also, he asserts that, his existence is for the sake of the Lord only. Thus, through it, the Āḻvār ascertained the svarūpa of the [[puruśārtha|puruṣārtha]].
+
+[^mp2_12]: By thinking as, kaḷippum kavarvum aṟṟu, piṟappup piṇi mūppu iṟappu aṟṟu ‘getting rid pleasures worldly and the resultant sufferings, birth and death, old age and pestilence’ (TVM 2.3:10), the Commentator pronounces, ‘Nammāḻvār, by praising the Lord, severed his worldly attachment’.
+
+[^mp2_13]: “Oḷik koṇṭa cōtiyumāy uṭaṉkūṭuvatu eṉṟu kolō” - TVM 2.3:10.
+
+[^mp2_14]: “Nalam antam illātu ōr nāṭu pukuvīr” - TVM 2.8:4.
+
+[^mp2_15]: “Em mā vīṭṭut tiṟamum ceppam” - TVM 2.9:1.
+
+[^mp2_16]: “Taṉakkē āka eṉaik koḷḷum ītē” - TVM 2.9:4.
+
+In the third decade, it is pointed out that, the Lord, by sensing the Āḻvār’s spiritual aspiration and speed to perform the kaiṅkarya[^mp2_17], stands lonely at the Vēṅkaṭam, i.e., Tirumalai and affectionately shows His holy form to His beloved devotees[^mp2_18]. By conceiving the Lord’s form, as explicated, ‘we must perform stintless service’[^mp2_19], the Āḻvār prepared to do the kaiṅkarya to Him. But, as already indicated, he, at the first, by the way of composing verses, performed the kaiṅkarya to the devotees[^mp2_20] of the Lord. Thus, through the first three decades, the meaning of second sentence of the dvayamantra is well explained[^mp2_21].
+
+[^mp2_17]: By thinking of the verse, ītē yāṉ uṉaik koḷvatu eññāṉṟum; eṉ mai tōy cōti maṇvaṇṇā! entāy! ‘Oh! my dark effulgent Lord, here is all I ask for at all times’ (TVM 2.9:2), the Commentator points out the Āḻvār’s aspiration to perform the kaiṅkarya. By thinking of the verses, jñāṉak kai tā; kālak kaḻivu ceyyēlē ‘grant me the hands of knowledge, that I may grasp your precious lotus feet’ (TVM 2.9:2) and eṉṉai; uṉ poṉ aṭi cērttu ollai ‘bind me quickly to your golden feet’ (TVM 2.9.10), the Commentator affirms, ‘the Lord, by sensing the Āḻvār’s spiritual aspiration and speed to perform the kaiṅkarya’. Here the Āḻvār’s speed to perform the kaiṅkarya’ is to be taken [[in to|into]] consideration.
+
+[^mp2_18]: By thinking of the decade, kiḷar oḷi iḷamai ‘ere the radiance of youth’ (TVM 2.10) and oḻivil kālamellām ‘at all times’ (TVM 3.3), the Commentator comments as, ‘stands lonely at Tirumalai and affectionately shows His holy form to His beloved devotees’.
+
+[^mp2_19]: “Vaḻu ilā aṭimai ceyya vēṇṭum nām” - TVM 3.3:1.
+
+[^mp2_20]: By thinking of the decade, payilum cuṭar oḷi mūrttiyai ‘the Lord of effulgent form’ (TVM 3.7), the Commentator praises Nammāḻvār as, ‘he at the first, by the way of composing verses, performed the kaiṅkarya to the devotees’.
+
+[^mp2_21]: ‘Thus, through the first three decades, the meaning of second sentences of dvayamantra is well explained’ means the following fact. The first two words i.e., ‘śrīmatē’ and ‘nārāyaṇāya’ of the second sentence of dvayamantra, i.e., śrīmate nārāyaṇāya namaḥ ‘homage to the Lord Śrīman Nārāyaṇa, the Lord of Śrī’ are defined in the first decade of the Tiruvāymoḻi. The third word, ‘namaḥ’ is described in the third decade of text. Moreover, out of the first two decades, the fact, ‘performing the kaiṅkarya to the Lord should be completed out of the supreme tendency of servitude to the fellow devotees of the Lord’ is well delineated. In continuation, as Nammāḻvār ascertained in the first two decades, he through the third decade graciously expressed his performance of religious austerities and daily duties to show his servitudes towards the devotees of the Lord.
+
+In the subject matter of fourth decade, Nammāḻvār teaches others that, ’feet of Tirunārāyaṇaṉ’[^mp2_22] is the upāya for the puruṣārtha and he also instructs them that, the aiśvarya and the kaivalya are the obstacles for the puruṣārtha as, ‘enjoy a spell of heaven’[^mp2_23] and ‘giving up all else, do attain the heaven’,[^mp2_24]. He, by singing as, ‘pleasure of the five senses and the limited joy of heaven’[^mp2_25], advised himself that, the pleasure of the five indriyas and attainment of heaven are opposite factors for the puruṣārtha. Within the fifth decade, he by praying, ‘you have given me your feet as my sole refugee and path’[^mp2_26], declared that, for the sake of attainment of desired [[P215]] things and removing things, which the devotees heartfully not wished, the Lord graciously gives His holy feet as the proper upāya to his devotees. Within the sixth decade, Nammāḻvār, by giving importance to Periyapirāṭṭī (Śrī Lakṣmī), who acts as, the puruṣakāram between the Lord and the prapanna and as glorified, ‘Oh! the Lord, you bear the inseparable lotus-dame on Your chest! Falling at your feet, this refugeless self has found his refugee’[^mp2_27], explained the status of ācāryas[^mp2_28], as well as Śrī Lakṣmī’s [[puruṣkāratvam|puruṣakāratvam]] ‘mediatorship’ within the prapatti upāya. Thus, within the 4th to 6th decades of Tiruvāymoḻi, the meaning of the first line of the dvayamantra is explained[^mp2_29].
+
+[^mp2_22]: “Tirunāraṇaṇ tāḷ” - TVM 4.1:1.
+
+[^mp2_23]: “Kuṭi maṉṉum iṉ cuvarkkam” - TVM 4.1:9.
+
+[^mp2_24]: “Ellām viṭṭa iṟukaḷ iṟappu” - TVM 4.1:10.
+
+[^mp2_25]: “Aiṅkaruvi kaṇṭa iṉpam, terivu ariya aḷavu illāc ciṟṟiṉpam” - TVM 4.9:10. In this verses covering the references 22-25, [[kuti|kuṭi]] maṉṉum iṉ cuvarkkam ‘enjoy a spell of heaven’ denotes the wealth and ellām viṭṭa iṟukaḷ iṟappu ‘giving up all else, do attain the Heaven’ aims the kaivalya, aiṅkaruvi kaṇṭa iṉpam ‘pleasure of five indriyas’ means the wealth and terivu ariya aḷavu illāc ciṟṟiṉpam ‘limitless (aḷavu il) joy of heaven’ refers to the kaivalya.
+
+[^mp2_26]: “Āṟu eṉakku niṉ pātamē caraṇ ākat tantoḻintāy” - TVM 5.7:10.
+
+[^mp2_27]: “Alarmēl maṅkai uṟai mārpā!, uṉ aṭikkīḻ amarntu pukuntēṉē” - TVM 6.10:10.
+
+[^mp2_28]: Periyapirāṭṭī is Śrī Lakṣmī. ‘Status of ācāryas’ refers to the greatness of ācāryas, which is delineated as in the mode of sending messengers (tūtu viṭutal in Tamiḻ) to the Lord Śrīman Nārāyaṇa for the reunion of the ātma with the Paramātma. In the Tiruvāymoḻi within the two decades, i.e., vaikaḷ pūṅ kaḻivāy ‘Oh! Flocking egrets’ (TVM 6.1) and poṉ ulaku āḷīrō? ‘may you rule the heaven and earth’ (TVM 6.8), the status of ācāryas as messenger is well explained.
+
+[^mp2_29]: The conclusion, ‘thus, within the 4th to 6th decades of Tiruvāymoḻi, the meaning of [[second|first]] line of dvayamantra is explained’ signifies the following fact. To the first line of dvayamantra, i.e., ‘Śrīmān nārāyaṇa caraṇau śaraṇam prapadye, the meaning of first two words of ‘[[śrīmāt|śrīmat]]’and ‘nārāyaṇa caraṇau’ are explained in the 4th decade. The meaning of third word ‘śaraṇam prapadye’ is described in the 5th decade. In continuation, as the Āḻvār ascertained in the fourth and fifth decades, he through the sixth decade expressed his performance of religious austerities and daily duties, which include the status of ācāryas and Śrī Lakṣmī’s [[puruṣkāratvam|puruṣakāratvam]] ‘mediatorship’. Here, it is appropriate to have a look at the holy verse of Divyakavi Piḷḷai [[Perumḷ|Perumāḷ]] Ayyeṅgār’s Tiruvaraṅkattantāti 2. “Ceyyava ḷaikkuru viṉaru ḷāltirut tāḷvaṇaṅki ceyya vaḷaikkulañ cūḻaraṅ kēcaṉ ciritamutu ceyya aḷaikkum puvikkumaṅ kāntacev vāymukuntaṉa ceyya vaḷaikkuñ celampaṇi pātaṅkaḷ cērntaṉame”. ‘Out of the grace of ācārya, by prostrating the holy feet of Śrī Lakṣmī, I have reached over the gracious feet of Tirumāl, who beautifully wears bended anklets. He is the chief of Tiruvaraṅgam, which is surrounded by paddy fields, where conches are in abundance. He has also the holy name Mukunta, who once slightly opened His reddish mouth to engulf the world as well as the butter’.
+
+By considering the seventh decade, though Nammāḻvār has followed the siddhopāya, he suffered[^mp2_30] because the fruit of the upāya is not gained all of a sudden. So, he started to call upon the Lord as, ‘Oh! Bearer of the [[lightening-discus|lightning-discus]], protector of earth and ocean!’[^mp2_31] and continued his call by venerating the blissful qualities of the Lord, who is the supreme being for the upāya, which is followed by His devotees. At that time, the [[Ālvār|Āḻvār]] requested the Lord Śrīman Nārāyaṇa, ‘will you not come to this wicked self, one day, with your conch and discus in hand’[^mp2_32]. As in response to his urge, as narrated, ‘holding the spiral conch white and the discus in hand’[^mp2_33], the Lord appeared before him. In this circumstance, to the Āḻvār, the appearance of the Lord is only the blissful experience of his inner mind[^mp2_34]. But, out of overwhelmed desire, he wanted to have an external sensual perception of the Lord. Since it is not materialized, he graciously explained his separation[^mp2_35] of him with the Lord.
+
+[^mp2_30]: Siddhopāya - The Lord Śrīman Nārāyaṇa Himself stands as the upāya. By thinking of the decade, uḷ nilāviya aivarāl ‘the five indriyas borne on this śarīra’ (TVM 7.1), the Commentator delivers as, ‘he (Nammāḻvār) suffered’.
+
+[^mp2_31]: “Kaṭal jñālam kākkiṉṟa miṉṉu nēmiyiṉāy!” - TVM 7.1:2.
+
+[^mp2_32]: “Kūr ār āḻi veṇ caṅku ēntik koṭiyēṉpāl vārāy” - TVM 6.9:1.
+
+[^mp2_33]: “Veḷḷaic curi caṅkoṭu āḻi ēnti” - TVM 7.3:1.
+
+[^mp2_34]: By grasping the Āḻvār’s experiences explicated in the decades āḻi eḻac caṅkum villum eḻa ‘the discus grew, the conch and the bow also grew (TVM 7.4) and kaṟpār irāma pirāṉai allāl, maṟṟum kaṟparō ‘so would any scholar study about a king other than Śrī Rāma?’ (TVM 7.5), the Commentator previously pointed out the experience of the Āḻvār as, ‘blissful experience of his inner mind’.
+
+[^mp2_35]: By minding the decades of pā maru mūvulakum ‘who created the worlds three’ (TVM 7.6) and ēḻaiyar āvi uṇṇūm ‘are they two sentinels of death’ (TVM 7.7), the Commentator refers to as, ‘graciously explained Nammāḻvār’s separation’.
+
+At the outset of the eighth decade, the following subject matters are discussed. As it is previously mentioned, Nammāḻvār wished very much to witness the divine form of the Lord through his naked eye. But, as proclaimed, ‘you appear before devotees, - informs that they worship, - and accept their offerings’[^mp2_36], the Lord didn’t appear before him. By sensing the Lord’s holy wish, the Āḻvār doubtfully thought of himself as, ‘because of his attachment with the ātma and with things, which are associated with it, the Lord, who has close attachment with His devotees hided Himself’[^mp2_37]. At the outset of this doubtful thinking and longing of the Āḻvār’s wishful thinking to have direct sensual perception of the Lord’s glorious form, he [[P216]] through this decade, exhaustively explained his absence of attachment towards his ātma and the things associated with it[^mp2_38].
+
+[^mp2_36]: “Umar ukantu ukanta uruvam niṉuruvam āki uṉ taṉakku aṉpar āṉār avarukantu amarnta ceykai uṉmāyai” - TVM 8.1:4.
+
+[^mp2_37]: The intended truth shall be compared with Paripāṭal 4:56: maṉakkōḷ niṉakkeṉa vaṭivu vēṟu ilaiyē ‘you manifest in the form that your devotees think of you, you have no special form that you desire’.
+
+[^mp2_38]: By minding the verse, uṅkaḷōṭu eṅkaḷ iṭai illai ‘I have nothing in common hence-forth’ (TVM 8.2:7), the Commentator comments as, ‘exhaustively explains the Āḻvār’s absence of attachment towards the ātma and the things affiliated with it’.
+
+At the whole of the ninth decade, the omniscient Lord, out of His supreme grace, by affectionately questioning Nammāḻvār, ‘why do you have doubt upon Me?’[^mp2_39], showed His causeless relation with the Āḻvār. Then, the Lord peacefully asserts, ‘I am the Omnipotent Śrīman Nārāyaṇa, I will certainly fulfill your all the kinds of wishes’. By hearing the acclaimed inner voice of the Lord, the Āḻvār as uttered, ‘the Lord of boundless great virtues’[^mp2_40] joyfully immersed within His grateful auspicious qualities of wisdom love.
+
+[^mp2_39]: By considering of the decade, ōr āyiramāy ulaku ēḻ aḷikkum ‘the peerless Lord protector of the seven worlds’ (TVM 9.3), the Commentator question in the glorifies voice as, ‘why do you have doubt upon Me?’. Here ‘Me’ refers to the Lord Śrīman Nārāyaṇa.
+
+[^mp2_40]: “Cīlam ellai ilān” - TVM 9.3:11.
+
+Within the tenth decade, by sensing Nammāḻvār’s unbearable pain of not mingling with Him, the Lord has affirmed, ‘the coolness as refuge overwhelms at the city of fascination’[^mp2_41], the Lord Śrīman Nārāyaṇa, for the sake of overpowering coolness against the heat of holy city Tirumōkūr, to pacify the eagerness of the Āḻvār, hailed down and stationed over there. There, the Lord with all the kinds of blessings, graciously showed the arcirādigati to the Āḻvār[^mp2_42]. Also, as Nammāḻvār himself requested and most humbly uttered through his own holy mouth as, ‘you have mingled into me’[^mp2_43], the Lord granted the final puruṣārtha of glorified chance of performing the eternal kaiṅkarya to him.
+
+[^mp2_41]: By realizing the subject matter of the decade, tāḷa tāmarai ‘lotus blossoms’ (TVM 10.1), the Commentator refers to the sūtra “mārggabandhu śaityam, mōhanattē maṭuviṭum” - Ācāryahṛdayam 182.
+
+[^mp2_42]: By comprehending the decade, cūḻ vicumpu aṇi mukil tūriyam muḻaṅkiṉa ‘clouds in the sky played horns like heralds’ (TVM 10.9), the Commentator states as, ‘showed the arcirādigati to the Āḻvār’. Arcirādigati – the root to the paramapada.
+
+[^mp2_43]: “Eṉ avā aṟac cūḻntāyē” - TVM 10.10:10.
+
+[[P219]]
+
+[[P220]]
+
+[[P221]]
+
+[[P222]]
+
+**Śrī Lakṣmī, the Goddess of Fortune**  
+**Homage to Śrī Rāmānuja, who is endowed with the grace of the Goddess Śrī Lakṣmī**  
+**Long Live, the Flowery Feet of Māṟaṉ**
+
+**THE INTRODUCTION GRACIOUSLY WRITTEN BY VAḌAKKUTTIRUVĪTIPPIḶḶAI IN HIS ĪḌU 36,000 PAḌI COMMENTARY**
+
+**THE MAHĀPRAVEŚAM — The Tirumakaḷ Kēḷvaṉ - The Third**
+
+The Sarveśvaraṉ, as the Śriyaḥpati[^mp3_1], the husband of Śrī Lakṣmī, as [[Avāptasamasthkāmaṉ|Avāptasamastakāmaṉ]] possesses self fulfilled wishes reside in Him, as the Samastakalyāṇaguṇātmakaṉ, the holy form contains countless auspicious qualities, always have much of affection for Nammāḻvār. As declared, ‘through countless cycles of births and deaths (I was shifting from one shoulder to another)[^mp3_2], Nammāḻvār underwent so many births and deaths as the nityasamsāri. According to the Āḻvār, ‘I have found your feet. My heart is consoled and bathed in a flood of endless joy’[^mp3_3], the Lord Śrīman Nārāyaṇa showered His supreme grace on Nammāḻvār and prompted him as an expert to make an exposition of His love in the first line of Tiruvāymoḻi.
+
+[^mp3_1]: The different status of Nammāḻvār as described in his Tiruviruttam, [[Tiruvāciriam|Tiruvāciriyam]], [[Perya|Periya]] Tiruvantāti and Tiruvāymoḻi are well compared with that of Śrī Bharatāḻvāṉ. The Commentator, by thinking that, Tiruvāymoḻi expressed the significant importance of the bhakti yoga, he, in the third mahāpraveśam starting as, ‘the Sarveśvaraṉ, as the Śriyaḥpati, the husband of Śrī Lakṣmī’, once again graciously explains the greatness of the knowledgeable aspects of Nammāḻvār.
+
+[^mp3_2]: “Māṟi māṟip pala piṟappum piṟantu” - TVM 2.6:8.
+
+[^mp3_3]: “Aṭiyai aṭaintu, uḷḷam tēṟi īṟu il iṉpattu iru veḷḷam yāṉ mūḻkiṉaṉ” - TVM 2.6:8.
+
+At the first, Nammāḻvār didn’t have proper knowledge about the inner essences of cit, acit and Īśvara. So, the Lord Himself appeared in the heart of the Āḻvār and taught as, ‘the acit as the acetana, has to be eliminated, [[P223]] cit as the cetana, has to be realized by itself and among the acceptable subject matters, the Īśvara, who is the Lord Śrīman Nārāyaṇa is the supreme subject’. When Nammāḻvār comprehends these realities, he has personally understood that, relation with the śarīra became as an obstacle for the spiritual experience of the Godhood. So, he, in the text, Tiruviruttam[^mp3_4], humbly prayed for the grace of the Lord to sever his relation with his śarīra to experience the countless auspicious qualities of Him. In this context, if one detached his relation with the samsāra and reached over the paramapada, he shall perceive the supreme status as well as the affability of the Lord and also enjoy His beautiful form. But, the Lord, out of His grace made the Āḻvār’s acclaimed inner vision to experience His supreme status and His spiritual qualities even within this worldly order and that is even within his life span[^mp3_5]. So, Nammāḻvār through the seven verses of Tiruvāciriyam, without missing anything, joyfully enjoyed the beautiful form of the Lord. Out of that enjoyment, intrinsically the Āḻvār’s desire overwhelmed and undulated the shore of sea on par with the Lord’s grandeur qualities[^mp3_6]. Nammāḻvār peacefully expressed his aspiration as well as enjoyment through his another text, Periya Tiruvantāti. Moreover, as one, who creates appetite, then kindling more and more of hunger and also giving adequate food to appease it the hunger, the Lord initiated and enriched the indomitable and unbounded desire of the [[Ālvār|Āḻvār]] to enjoy His auspiciousness. In this context, his spiritual thirst matured more and more and fruited as the parabhakti, the parajñāna and the paramabhakti[^mp3_7] upon the Lord. After that, to him, the relation of his śarīra also is completely severed. In turn, finally, Nammāḻvār attained the supreme order to perform the eternal [[kiṅkarya|kaiṅkarya]] to the holy feet of the Lord Śrīman Nārāyaṇa. So, he, in his text, Tiruvāymoḻi cordially described the subject matters, i.e., how the devotion intensified by the grace of the Lord, how it matured as the paramabhakti, etc, how the śarīra detached and how he has obtained the final puruṣārtha.
+
+[^mp3_4]: Since starts as, in niṉṟa nīrmai iṉi yām uṟavāmai ‘grant that we may never again attain lowly state’ (Tiruviruttam 1) and ends as, aḻuntār piṟappu ām pollā aruviṉai māya vaṉ cēṟṟu aḷḷal poyn nilattē ‘those who master it will never get stuck in the mysterious quagmire of miserable births’ (Tiruviruttam 100), it is evidently understood that, this truth discussed in the text is the crux of Tiruviruttam.
+
+[^mp3_5]: The Commentator, by thinking of the verses like, cekkar mā mukil uṭuttu ‘wearing the red clouds as vestments’ (Tiruvāciriyam 1), utters as, ‘the Lord, out of His grace made the Āḻvār’s acclaimed inner vision to experience His supreme status and His spiritual qualities even within the worldly order that do is even within his lifespan’.
+
+[^mp3_6]: The meaning of the statement ‘the Āḻvār’s desire overwhelmed and undulated the shore of sea’ shall be understood through the following verse, [[P226]] “Arukum cuvaṭum terivu uṇarōm; aṉpē perukum mika; itu eṉ? pēcīr – parukalām paṇputaiyīr! pār aḷantīr! pāviyēm kaṇ kāṇpu ariya nuṇpu uṭaiyīr! nummai nummakku” ‘Oh! the Lord, sweet as ambrosia! You are too subtle to be seen by our sinner-selves’ eyes. Nor do we know the clues by which to attain you. Yet our love for you swells. How come? Pray speak!’ - Periya Tiruvantāti 8.
+
+[^mp3_7]: Parabhakti is a devotional state that, when the Lord Śrīman Nārāyaṇa is visualized in [[consciouness|consciousness]], there is pleasure, if not, there is pain. Parajñāna means that, realizing the Lord directly through the eye of knowledge. Paramabhakti refers to the supreme spiritual status, that, in separation of the Lord, even ‘existence’ itself shall be obsoleted. That is, paramabhakti is the state of the kaiṅkarya, in it, the ātma eternally enjoys the countless auspicious qualities of the Lord. In this context, the Commentator, by thinking of the verses like, ‘mayarvu aṟa mati nalam aruḷiṉaṉ ‘who dispels all doubt and grants pure knowledge’ (TVM 1.1:1) and ataṉil periya eṉ avā aṟac cūḻntāyē ‘by dispelling my desire, you have mingled into me!’ (TVM 10.10:10), affirmatively comments as, ‘the Lord Śrīman Nārāyaṇa initiated and enriched the indomitable and unbounded desire of the [[Ālvār|Āḻvār]] to enjoy His auspiciousness’.
+
+When Śrī Bharatāḻvāṉ with ever increasing passion attained the supreme order to perform all the kinds of the kaiṅkarya at the satisfaction of Śrī Rāma, his elder brother[^mp3_8], Kaikeyī, his mother called him as, ‘Oh King!’[^mp3_9]. Śrī Bharatāḻvāṉ, by hearing the word, worried much because Śrī [[P224]] Rāma alone possessed [[the for|the]] kingship. As that of Bharata, Nammāḻvār also worried much. This situation is communicated by him through the verses of Tiruviruttam. Śrī Bharatāḻvāṉ, by hearing the information that, Śrī Rāma is mercifully stationed at Tirucitrakūṭa hill, as he expressed, ‘since he can’t bear the pain when seeing a drop of tear even in my eye, if he perceives the burden of these people, does it not he returned back?, since he is having the soft corner for me, does he deny my request, which I am carrying on my head and places the same to his feet?, am I not existing as his latter born little brother to him?, does it not bear the relation of mantra with me?[^mp3_10] and as his disciple, am I not having the qualification for kraya vikrayārham?[^mp3_11], if so, does not he shower his precious grace upon me?’, he, by retaining the disturbed thinking with much of excitement, rushed towards the hill to look Śrī Rāmapirāṉ[^mp3_12]. Here, the Commentator appropriately compared Śrī Bharatāḻvāṉ with [[Nammāḻvar’s|Nammāḻvār’s]] status of overwhelmed ambition to enjoy the countless sacred qualities of the Lord Śrīman Nārāyaṇa. The Āḻvār courteously through the celebrated verses of [[Tiruvāciriam|Tiruvāciriyam]] expressed this status of exhilaration. As expressed, ‘Bharata, finding his desire not fulfilled, touched Śrī [[Rāma’a|Rāma’s]] feet and began to rule at Nandigrāma, expecting the return of Śrī Rāma’[^mp3_13], Śrī Bharatāḻvāṉ for the fourteen years enriched the love for more and more to expect Śrī Rāmapirāṉ’s return. As such, as that of Śrī Bharatāḻvāṉ, Nammāḻvār also cultivated his love towards the Lord for more and more and expressed the same in his Periya Tiruvantāti. Śrī Rāmapirāṉ after [[retuning|returning]], finally did his paṭṭābhiṣeka ‘coronation’. So, Śrī Bharatāḻvāṉ in accordance with his svarūpa[^mp3_14], attained the pēru, i.e., performing the kaiṅkarya to Śrī Rāmapirāṉ. As that of Śrī Bharatāḻvāṉ, Nammāḻvār also through the spiritually loaded esoteric verses of Tiruvāymoḻi, did the kaiṅkarya to the holy feet of the Lord Śrīman Nārāyaṇa.
+
+[^mp3_8]: Starting from, ‘when Śrī Bharatāḻvāṉ with ever increasing passion attained the supreme order to perform all the kinds of the kaiṅkaryas at the satisfaction of Śrī Rāma, his elder brother’ and up to, ‘as that of Śrī Bharatāḻvāṉ, Nammāḻvār also, through the spiritually loaded esoteric verses of the text, Tiruvāymoḻi, did the kaiṅkarya to the holy feet of the Lord Śrīman Nārāyaṇa’, the Commentator compared the varied attitudes and different status of the Āḻvār with that of Śrī Bharatāḻvāṉ. The Āḻvār accordingly composed his prabandhas.
+
+[^mp3_9]: “Uttiṣṭhottiṣṭha kim śeṣe rājan putra mahāyaśaḥ/ tvadvidhā nahiśocanti santas sadasi sattamāḥ//” - Śrī Rāmāyaṇa Ayodhyā-Kāṇḍa. Refer to Bhagavadviṣayam, vol.1A, (1999), op.cit., p. 201.
+
+[^mp3_10]: ‘Relation of mantra’ touches the point that, Śrī [[Vaśiṣṭa|Vasiṣṭha]] taught the mantras to Śrī Rāma, as such, Śrī Rāma taught the same to his brothers.
+
+[^mp3_11]: ‘Kraya vikrayārham’ means purchasing as well as selling things.
+
+[^mp3_12]: “Ebhiśca [[sacivaissārtdham|sacivaissārddham]] śirasā yācito mayā/ bhrātuḥ śiṣyasya dāsasya [[prsādam|prasādam]] kartumarhati//” - Śrī Rāmāyaṇa Ayodhyā-Kāṇḍa. 101:12.
+
+[^mp3_13]: “Sa kāmamanavāpyaiva rāmapādāvupaspruśan/ nandigrāmeakarodrājyam rāmāgamanakāṅkṣayā//” - Śrī Rāmāyaṇa Bāla-Kāṇḍa 1:38.
+
+[^mp3_14]: The phrase, ‘in accordance with his svarūpa’ points out the spiritual gesture of pāratantra śeṣatva, i.e., the ātma’s dependant subservience status upon the Lord Śrīman Nārāyaṇa.
+
+It is delineated that, Ṛg, Yajūr, Sāma and Atharvaṇa, the smṛtis and the other derived texts, the śruti in the form of sound shall be condensed within the Tirumantra of the eight syllables[^mp3_15]. In other words, the condensed version of the Vedas is ‘Tirumantra’, its condensed form is ‘praṇava’ and its abridged version is ‘akāra’[^mp3_16]. Like that, the first decade is condensed version of thousand verses of Tiruvāymoḻi, the first three verses are the concised [[P225]] form of this decade, the first verse is summarized form of the said three holy verses, the first line of Tiruvāymoḻi is still more precised explication of the verse and the first word, uyarvu ‘higher of the highest’ is utmost crux of superbly conveying the subject matter of the first line. In this context, it is to be remembered[^mp3_17] that, the great Ṛṣis, who contributed the excellent epics like Śrī Rāmāyaṇa, Śrī Mahābhārata, etc., have also composed within the condensed as well as expanded versions and hence they shall be authentically perused and transparently understood from their original texts[^mp3_18].
+
+[^mp3_15]: “Ruco yajūmṣi sāmāni tathaivātharvaṇāni ca/ sarvamaṣṭākṣarāntasstham yaccānyadapi vāṅmayam//” - [[Pāṅcarātra|Pāñcarātra]] Agamam. Vide: Bhagavadviṣayam, vol.1A (1999), op.cit., p. 203.
+
+[^mp3_16]: Refer to Tirukkuṟaḷ: “Akara mutala eḻuttellām āti pakavaṉ mutaṟṟē ulaku” ’A’, as its first of letters, every speech maintains, The ‘primal deity’ is first through all the world’s domains. As the letter ‘A’ is the first of all letters, so the eternal God is first in the world’ - Tirukkuṟaḷ 1.
+
+[^mp3_17]: If voiced as, ‘the first line of Tiruvāymoḻi is still more precised explication of the first verse’, in it, a question is raised, ‘where is the [[vikgraha|vigraha]], i.e., svarūpa ‘essential nature or inner essence’ and vibhūti ‘greatness’ of the first verse are codified?’. Since these [[vikgraha|vigraha]] as well as vibhūti are related with ānanda, when it is graciously pointed as nalam ‘good’ in the first verse (TVM 1.1:1), the meaning of the subject matters of [[vikgraha|vigraha]] and vibhūti are derived through [[tree|threefold]] inference. Here it should be known that, when, ‘good (nalam)’ is mentioned, there, the ānanda is automatically derived.
+
+[^mp3_18]: In this context, it is to be noted that, the scholars like Tolkāppiyar also followed the methodology of condensation as well as expansion within their works.
+
+[[P227]]
+
+[[P228]]
+
+**Śrī Lakṣmī, the Goddess of Fortune**  
+**Homage to Śrī Rāmānuja, who is endowed with the grace of the Goddess Śrī Lakṣmī**  
+**Long Live, the Flowery Feet of Māṟaṉ**
+
+**PART - IV**  
+**FIRST CENTUM (1)**[^1_1_1]
+
+[^1_1_1]: The group of hundred verses is mentioned as pattu ‘decade’ and patika ‘cluster of ten verses’ is called ‘Tiruvāymoḻi’. It is better to look at the verse, pattup pāṭṭu oru tiruvāymoḻiyāy, pattut tiruvāymoḻi oru pattāy, ippaṭip pattāṉa āyiram ‘ten verses are considered as one Tiruvāymoḻi, ten Tiruvāymoḻis are termed as one decade, as such of the same, there is thousand’ (Īṭu Commentary, in the part of TVM 2.3:11). In the series, mutarpattu ‘first decade’ means the first 100 pācuraṅkaḷ ‘verses’ and the first Tiruvāymoḻi points out the first decade. Since the term ‘Tiruvāymoḻi’ also refers to the title of text, for clear cut understanding, in this monograph, decade denotes the ten verses and centum means the hundred verses. Though each decade contains 10 verses, in it, there is also one more verse as colophon, i.e., each decade comprises of 11 verses. As such, the first ten decades, i.e., the first centum possesses 100 verses with 10 more verses as colophon. See the Purushothama Naidu, B.R., vol.,II, (2012), op.cit., p. 86.
+
+**FIRST DECADE (1.1)**
+</details>
+</details>
 </details>

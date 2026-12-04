@@ -47,4 +47,129 @@ How can I describe my dear one or forget him?
 
 आळ्वाररु हेळुत्तारॆ- नम्म तन्दॆयू ऒडॆयनू आगिरुव भगवन्तनु सकल कल्याणगुण परिपूर्णनु. जगदादि कारणनागि तानु परमपदवासिगळाद नित्यसूरिगळ मत्तु मेलणलोकगळ वासिगळाद देवतॆगळ निर्वाहवन्नु मात्र नडॆसुत्तिद्दरॆ, अल्लि तन्न हलवारु विशिष्टगुणगळाद सौशील्य, सौलभ्य, वात्सल्यादिगळन्नु व्यर्थवागबहुदाद्दरिन्द, अवुगळ बळकॆगॆ अत्युत्तमवाद भूलोकदल्लि अर्चास्वरूपियागि तिरुक्कूरुङ्गुडिये मुन्ताद नानाक्षेत्रगळल्लि नॆलसिद्दानॆ. पापिगळाद भूलोकवासिगळन्नु उद्धरिसुवुदक्कागिये अवनु भूलोकदल्लि नॆलसिद्दानॆ. कॆम्पुचिन्नक्किन्तलू मिगिलागि निगिनिगि हॊळॆयुव दिव्यसुन्दरमूर्ति अवनु. अत्याकर्षकवाद ज्योतिस्वरूपने अवनु. हीगॆ, भव्यगुणगळ मूलकवू, दिव्यरूपद मूलकवू, विशिष्टकार्यगळ मूलकवू सुप्रसिद्धनाद नम्मॊडॆयनन्नु नानु एनॆन्दु हेळि, याव कारणकॊट्टु मरॆयलादीतु? एनु माडिदरू, अवनन्नु नानु मरयलारॆ. ऎन्दॆन्दिगू मरॆयलारॆ.
 </details>
+
+<details><summary>आऱायिरप्पडि (तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ्)</summary>
+
+(नम्बियै) तऩ्ऩुडैय चापलत्ताले नम्मै विडादॊऴिन्दाल्, अवऩुडैय गुणश्रवणादिकळैप् पण्णादे अन्यपरऩाय् अवऩै मऱन्दिरुन्दालो ऎऩ्ऩिल्, तद्गुणश्रवणमात्रत्ताले चपलऩाय्त् तऩ् पक्कलिले विऴानिऱ्कच्चॆय्दे, अदिऩ् मेले अयर्वऱुम् अमरर्गळोडे कूडत् तिरुक्कुऱुङ्गुडियिले निऩ्ऱरुळि, तऩ्ऩुडैय निरवधिकमाऩ अऴगैक्काट्टि ऎऩ्ऩैत् तोऱ्पित्तुत् तऩ्बक्कलिले विऴविट्टुक् कॊण्डाऩ्। इऩि ऎङ्ङऩे नाऩ् अवऩै मऱक्कुम्बडि? ऎऩ्गिऱार्। ९।
+</details>
+
+<details><summary>पऩ्ऩीरायिरप्पडि (वादिकेसरि-जीयर्)</summary>
+
+** प –** अनन्तरम् अवऩुडैय उपकारकत्वम् मऱक्कप्पोमो? ऎऩ्गिऱार्।
+
+ तॆऩ्गुऱुङ्गुडि – तिरुक्कुऱुङ्गुडियिले, निऩ्ऱ – निऱ्कैयाले, नम्बियै – समस्त कल्याणगुण पूर्णऩाय्, (परमबदत्तिल् वडिविलुङ्गाट्टिल्), अ – ऒप्पमिट्ट, सॆम्बॊऩ् – सॆम्बॊऩ्बोले, तिगऴुम् – उज्ज्वलमाऩ, तिरुमूर्त्तियै – तिरुमेऩियै युडैयऩाय्, उम्बर् – मेलाऩ, वाऩवर् – नित्यसूरिगळुक्कु, आदि – सत्तादिहेतुबूदऩाय्, अम् – सदादर्शनीयमाऩ, सोदियै – परञ्ज्योदिश्शप्तवाच्यऩाय्, ऎम्बिराऩै – (तात्रुशमाऩ वडिवै) ऎऩ्ऩै अनुबविप्पित्तु अडिमैगॊण्डवऩै, ऎऩ्सॊल्लि – ऎत्तैच्चॊल्लि, मऱप्पऩ् – मऱप्पदु? अपूर्णऩ् ऎऩ्ऱु मऱक्कवो? असुलबऩॆऩ्ऱु मऱक्कवो? अनुज्ज्वलविक्रहऩॆऩ्ऱु मऱक्कवो? अविलक्षणबोक्यऩॆऩ्ऱु मऱक्कवो? सुशीलऩल्लऩॆऩ्ऱु मऱक्कवो? ऎऩ्ऱु करुत्तु।
+</details>
+
+<details><summary>ईडु (३६०००-पडि)</summary>
+
+<details><summary>ईडु (मणिप्रवाळम्)</summary>
+
+**ईडु** – ऒऩ्बदाम् पाट्टु। नीर्दाम् इङ्ङऩे किडन्दु पडानिल्लादे, अव् विषयत्तै मऱन्दु संसारिगळोबादि उण्डुडुत्तुत् तिरियमाट्टीरो? ऎऩ्ऩ; नाऩ् ऎत्तैच् चॊल्लि अवऩै मऱप्पदु? ऎऩ्गिऱार्।
+
+ (नम्बियै) कल्याणगुण परिपूर्णऩै। परमपदत्तिल्, गुणङ्कळुक्कु सद्भावमेयिऱे उळ्ळदु; इङ्गेयिऱे गुणङ्कळुक्कुप् पूर्त्ति। (तॆऩ् कुऱुङ्गुडि निऩ्ऱ) ‘कलङ्गाप्पॆरुनगरत्तैक्’ (मूऩ्।तिरु।५१) कलविरुक्कैयाग उडैयवऩ्, अत्तै विट्टु ऎऩ्ऩैप्पऱ्ऱत् तिरुक्कुऱुङ्गुडियिले अव‑सरप्रदीक्षऩाय्क्कॊण्डु स्थावरप्रतिष्ठैयाक निऩ्ऱवऩ्। (नम्बियैत् तॆऩ्गुऱुङ्गुडि निऩ्ऱ) गुणत्तिले कुऱैयुण्डादल्, दूरस्थऩ् ऎऩ्ऩुदल् सॆय्दु नाऩ् मऱक्कवेणुमे। (अच्चॆम्बॊऩे तिगऴुम् तिरुमूर्त्तियै) वडिवऴगिले कुऱैयुण्डाय्त्ताऩ् मऱक्कवो? (अच्चॆम्बॊऩ्) उपमानरहितमाय्, ऒट्टऱ्ऱ सॆम्बॊऩ्बोले निरवधिक तेजोरूपमाय्, वाङ्मनस्सुक्कळालुम् परिच्छेदिक्कवॊण्णात दिव्य मङ्गळ विग्रहत्तैयुटैयवऩै।
+
+ (उम्बर् इत्यादि) अव्वडिवऴगै अनुभविक्क इट्टुप्पिऱन्द नित्यसूरिगळैच् चॊल्लुगिऱदु। आक्कराऩ इव्वरुगिल् वाऩवरैप्पोले यऩ्ऱिये, मेलाऩ नित्यसूरिगळुडैय सत्तादिकळुक्कुम् ताऩे कडवऩाय्, अवर्गळुक्कु अनुभाव्यमाऩ दिव्यमङ्गळ विग्रहत्तैयुटैयवऩै। (ऎम्बिराऩै) अवर्गळ् अनुभविक्कुम् पडियै ऎऩक्कु उपकरित्तवऩै। (ऎऩ्सॊल्लि मऱप्पऩो) अपूर्णऩॆऩ्ऱु मऱक्कवो, असन्निहितऩॆऩ्ऱु मऱक्कवो, वडिवऴगिल्लै यॆऩ्ऱु मऱक्कवो, मेऩ्मैयिल्लैयॆऩ्ऱु मऱक्कवो, ऎऩक्कु उपकारकऩऩ्ऱु ऎऩ्ऱु मऱक्कवो? ऎत्तैच् चॊल्लि मऱप्पऩ् ऎऩ्गिऱार्।
+</details>
+
+<details><summary>ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+
+<details><summary>अवतारिका - ९</summary>
+
+त्वम् अप्य् एवम् अवसादम् अप्राप्य तद्-विषयं विस्मृत्य संसारिवद् भुक्त्वा परिधाय संचरितुं न शक्नोषि किम् ? इत्य् आकाङ्क्षायाम्, अहम् किम् उक्त्वा तं विस्मरामीत्य् आह ।
+
+</details>
+
+<details><summary>मूलम् - ९</summary>
+
+पूर्णं सुन्दर-कुरङ्गपुर-स्थितम्, तत्-पीत-स्वर्ण-सदृशोज्ज्वल-श्रीमूर्तिम् । ऊर्ध्व-देश-वासि-दिविषद्-आदि सुन्दर-ज्योतिः अस्मत्-स्वामिनं किम् उक्त्वा विस्मरिष्यामि ॥ ९ ॥
+
+</details>
+
+<details><summary>टीका - ९</summary>
+
+पूर्णम् -- कल्याण-गुण-परिपूर्णम् । परमपदे गुणानां सद्भावमात्रम्, गुणानां पूर्तिः रत्रैव खलु । सुन्दर-कुरङ्ग-पुर-स्थितम्-- 'अक्षुभ्यन्महानगर-सभः (तृतीयतिरुव॰ ५१) तद्विहाय मां स्वीकर्तुं श्री-कुरङ्ग-नगरे   दिव्य-मङ्गल-विग्रह-युक्तम् । ऊर्ध्वेत्यादि -- तद्-विग्रह-सौन्दर्यानुभवार्थम् उत्पन्ना नित्य-सूरय उच्यन्ते । कृत्रिमार्वाचीन-दिविषद्-विलक्षणोपरितन-नित्यसूरि-सत्तादीनां स्वयं निर्वाहकम्, तद्-अनुभाव्य-दिव्य-मङ्गल-विग्रह-विशिष्टम् । अस्मत्-स्वामिनम् -- तद्-अनुभाव्य-विग्रहं मम उपकृतवन्तम् । किम् उक्त्वा विस्मरिष्यामि -- अपूर्ण इति विस्मरिष्यामि ? असन्निहित इति विस्मरिष्यामि ? सौन्दर्यं नास्ती'ति विस्मरिष्यामि ? परत्वं नास्तीति विस्मरिष्यामि ? ममोपकारको न भवतीति विस्मरिष्यामि ? कं हेतुम् उक्त्वा विस्मरिष्यामि ? इत्य् आह ॥ ९ ॥
+
+</details>
+
+<details><summary>हिन्दी - ९</summary>
+
+भावार्थ — आप भी इस प्रकार दुःख भोगने की अपेक्षा अन्य संसारियों की तरह उन्हें भूलकर खाने-पीने, पहनने के मौज में क्यों नहीं रमते ? इस पर श्रीसूरि कहते हैं कि मैं प्रभु को कैसे भूल सकता हूं ।
+
++ सुन्दर कुरङ्ग नगर में विराजमान, कल्याण गुणों से परिपूर्ण, सुवर्णवर्ण दिव्य मङ्गल- विग्रह से युक्त, ब्रह्मरुद्रादि देवों से विलक्षण परमपद निवासी नित्यसूरियों के निर्वाहक, तेजोराशि, अपने स्वामी को मैं किस आधार पर भूल जाऊँगा । अर्थात् परिपूर्ण, समीपवर्ती, सुन्दर, परत्ववान्, उपकारी भगवान् को मैं कैसे भूल सकूंगा ॥ ९ ॥
+
+</details>
+</details>
+
+<details><summary>ईडु (Rangaswami en)</summary>
+
+**1.10:9. Nammāḻvār has no reason to forget the Lord Śrīman Nārāyaṇa**
+
+**Transliteration**
+
+> “Nampi yaitteṉ kuṟuṅkuṭi niṉṟaac  
+> cempo ṉētika ḻumtiru mūrttiyai  
+> umpar vāṉavar ātiam cōtiyai  
+> empi rāṉaieṉ collima ṟappaṉō”.
+
+**Verbal Translation**
+
+Nampiyai: the Lord; teṉ kuṟuṅkuṭi: the Southern Kurukūr; niṉṟa: resides in; accempoṉē tikaḻum: as an icon shining subtly like molten gold; tiru mūrttiyai: as an icon of divine form; umpar vāṉavar: the celestials above; āti am cōtiyai: the resplendent Lord is the cause; empirāṉai: the Lord, who accepted my servitude; eṉcolli: with what words can I use?; maṟappaṉō: can I forget Him?
+
+**Translation**
+
+> ‘The resplendent Lord is the cause of the celestials above.  
+> He resides in Southern Kurukūr, as an icon of divine form shining subtly like molten gold, Oh, with what words can I use and forget Him, who accepted my servitude?’.
+
+**1.10:9.1. Introduction: It is not possible for Nammāḻvār to forget the Lord**
+
+When asked Nammāḻvār, ‘instead of being with the Lord Śrīman Nārāyaṇa and feeling sufferings, ‘why don’t you just forget Him and eat, dress up and move as the samsāris?’’, the Āḻvār graciously replied, ‘what reason I have to say to forget the Lord?’[^1_10_51].
+
+[^1_10_51]: By thinking of the Āḻvār’s words, ‘Oh!, with what words can I use and forget Him, who accepted my servitude?’, the Commentator properly placed his introduction.
+
+**1.10:9.2. Commentary**
+
+**1.10:9.2.1. The Lord resides at Southern Kurukūr for Nammāḻvār**
+
+‘The Lord (Nampiyai)’. The Lord, who possesses all the good qualities. ‘He resides in Southern Kurukūr’. The Lord, who has the paramapada, but, gave it up and descends over at Southern Kurukūr and resides there and waits for the proper opportune time to capture Nammāḻvār as His own. In this context, it is to be known that, the Lord at the paramapada merely [[P215]] possesses the auspicious qualities[^1_10_52], but, at Southern Kurukūr, He explicitly expressed and exercised them towards His devotees. To openly declare the fact only, the Āḻvār praises the Lord as, ‘He resides in Southern Kurukūr’. In this place, the Āḻvār states that, if the Lord is incomplete in possessing qualities or if He is far away, he may have the chance to forget Him. But, since He is fulfilled personality and standing near to the Āḻvār, he didn’t have the opportunity to forget Him. ‘As an icon of divine form shining subtly like molten gold’. The Lord possesses the radiant divine form with all the felicitous nobilities, which is incomparable with any one and He shines like molten pure [[fed|red]] gold[^1_10_53]. So, the Lord is not comprehensible through mind, words, etc. Moreover, since the Lord resides in Southern Kurukūr with all the kinds of beautiful divine form, the Āḻvār does not have any kind of chance to forget Him.
+
+[^1_10_52]: The Commentator, by using the word, ‘sadbhāvam’ described the context very well. Sadbhāvam - the state of possessing the things at present.
+
+[^1_10_53]: The Commentator, by using the phrase, ‘oṭṭu aṟṟa poṉ’ described the context very well. Oṭṭu aṟṟa poṉ - the pure gold made by melting with fire.
+
+**1.10:9.2.2. The Lord favoured Nammāḻvār by showing His beautiful form**
+
+‘The resplendent Lord is the cause of the celestials above’. Unlike the Devas of the spiritual realm, the nityasūris of the paramapada, but, the Āḻvār simply enjoys the divine beauty of the Lord. It is also commented that, the Lord is cause of the sustenance of the nityasūris and He possesses the divine form with all the religious characteristic features for the sake of getting spiritual experience by them. ‘The Lord (empirāṉai), who accepted my servitude’. The Lord has presented His divine form, which is enjoyed by the nityasūris. In this context, the Āḻvār says as, ‘the Lord presented the same importance of enjoyment to me’[^1_10_54]. ‘Oh!, with what words can I use and forget Him?’. There is no reason to be cited to forget the Lord. To it, the Āḻvār places the following reasons. ‘Shall the Āḻvār has to forget the Lord by stating Him as incomplete?’. It is not possible because the Lord is supremely fulfilled personality. Within this background, ‘shall the Āḻvār has to forget the Lord, by stating that, He is far away?’. It is not possible because He stationed at Southern Kurukūr only for the sake of attracting the Āḻvār. ‘Shall the Āḻvār has to forget the Lord, by stating that, the Lord is not having the physical beauty?’. It is not possible because He is an icon of divine form shining subtly like molten gold. ‘Shall the Āḻvār has to forget the Lord, by stating that, the Lord is not having the supremacy?’. It is not possible because the Lord is worshipped even by the nityasūris. [[P216]] ‘Shall the Āḻvār has to forget the Lord, by stating that, the Lord has not favours him?’. It is not possible to state as such because the Lord favoured him by showing His beautiful form[^1_10_55]. Thus, there is no reason from the Nammāḻvār’s side to forget the Lord Śrīman Nārāyaṇa.
+
+[^1_10_54]: The Commentator, by using the word, ‘paṭi’, clarified the context very well. Paṭi - Paronomasia. It refers to the mode of worship and the Lord’s divine form.
+
+[^1_10_55]: The Commentator properly placed the subject matters with reasons for the Āḻvār not to forget the Lord.
+</details>
+</details>
+
+<details><summary>कुम्भकोणाण्डवऩ्</summary>
+
+९-नम्बियैत् तॆऩ्गुऱुङ्गुडि निऩ्ऱ-अवऩ् नम्मै विडामलिरुन्दालुम्, नाम् वेऱु विषयत्तिलीडुबट्टु अवऩै मऱक्कलामे ऎऩ्ऱाल्, अवऩ् पडिगळैक् कण्डुवैत्तु ऎप्पडि मऱप्पदु ऎऩ्गिऱार्। “उम्बर् वाऩवर्” आदि मेले इरुक्किऱ नित्यासूरिगळुक्कुम् सत्तादिगळुक्कुक् कारण पूदऩाय् "तॆऩ्गुऱुङ्गुडि निऩ्ऱ'' अऴगाऩ कुऱुङ्गुडियिले निऩ्ऱवऩाऩ। नम्बियै परिबूर्णऩाऩ “अच्चॆम् पॊऩे तिगऴुम् तिरुमूर्त्तियै, अप्पडिप्पट्ट उरुक्किविट्ट तङ्गम् पोऩ्ऱ पिरगासिक्किऱ तिव्य मङ्गळ विक्रहत्तैयुडैयवऩाय् अम् सोदियै, अऴगाऩ जोदिस्सै। ऎम्बिराऩै इवैगळैक्काट्टि ऎऩ्ऩै तऩ् पक्कल् विऴुम्बडि सॆय्द ऎऩ् स्वामियै", ऎऩ् सॊल्लि मऱप्पऩो = ऎदैच् चॊल्लि मऱप्पदु? कुणङ्गळाल् पूर्णऩिल्लै ऎऩ्ऱु मऱक्कवो, सौलप्यमिल्लै ऎऩ्ऱु मऱक्कवो? तिरुमेऩि अऴगिल्लै ऎऩ्ऱु मऱक्कवो? मेऩ्मै इल्लै ऎऩ्ऱु मऱक्कवो? नमक्कु उबगारम् सॆय्यविल्लै ऎऩ्ऱु मऱक्कवो ऎत्तैच् चॊल्लि मऱप्पऩ् ऎऩ्गिऱार्।
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः</summary>
+
+आऴ्वीर्! नीर् ऎम्बॆरुमाऩै विट्टगलमाट्टामैक्कु नीरे कारणमाऩीर्। उमदु तेसत्तिलुळ्ळ ऎल्लोरुम् अल्लुम् पगलुम् श्री सॆल्व नारणऩॆऩ्ऱे सॊल्लुम्बडि नीर् पण्णिवैत्तदाल् इप्पोदु उमक्के अदु विरोदमाय् विळैन्ददु। इऩि इन्द तेसंविट्टु नास्तिग तेसम् सॆऩ्ऱाल् अवऩै विडलाम्। अदावदु अवऩै निऩैक्कामलिरुक्कलाम्। अदु आगक् कूडियदिल्लैयागिल्, नीरे इऩि पॆरुमाऩुक्कुच् चिल अवत्यङ्गळैच् चॊल्लि अवऩ् पॆयरै ऒरुवरुम् ऎडुक्कादबडि सिल नाळ् सॆय्दीरागिल् पिऱगु इच् चॊल् केट्क वऴियिल्लैयागैयाले विट्टॊऴिक्कलामॆऩ्ऩ, 'अवऩिडम् ओर् कुऱैयुम् ऎऩक्कुत् तोऩ्ऱविल्लैये। मऩत्तिऱ्पट्टुदाऩे वॆळियिऱ् सॊल्ल वेण्डुम्। आऩाल् इदऱ्कु मुरणाग अवऩ् नम्बि सर्वबूर्णऩ् ऎऩ्ऱे पडुगिऱदु। अदऱ्कुक् कारणमुम् अवऩ् तिरुक्कुऱुङ्गुडि नम्बियायिरुन्दु ऎऩ्ऩैत् तोऩ्ऱुवित्तु आदियिऩिऩ्ऱु कडाक्षित्तदे। अवऩ् इक्कण्णुक्कुम् इलक्कागत् तऩ् अऴगैक् काण्बित्तुम् वसप्पडुत्तिऩाऩ्। आगैयाल् नाऩुम् विडेऩ्' ऎऩ्ऱु नॆरुङ्गुगिऱार् -  
+९ नम्बियैत् तॆऩ्गुऱुङ्गुडिनिऩ्ऱ अच्  
+चॆम्बॊऩेदिगऴुम् तिरुमूर्त्तियै  
+उम्बर्वाऩवर् आदियञ्जोदियै  
+ऎम्बिराऩै ऎऩ् सॊल्लि मऱप्पऩो। (१०८)  
+तॆऩ् कुऱुङ्गुडि - अऴगिय तिरुक्कुऱुङ्गुडि ऎऩ्ऱ तिव्य तेसत्तिले  
+निऩ्ऱ नम्बियै - निलैत्तिरुक्कुम् नम्बि ऎऩ्बवऩम्  
+अ - अप्पडिप्पट्ट, वेद वेत्यमाय्, अप्राक्रुदमाय्  
+सॆम् पॊऩ् ए - सॆम्मैयाऩ पॊऩ् पोलवे  
+तिगऴुम् - उज्ज्वलमाऩ  
+तिरु मूर्त्तियै - मेऩ्मै पॊरुन्दिय मेऩियुडैयवऩुम्,  
+उम्बर् वाऩवर् - मेल्वाऩमाऩ परमबदत्तिलिरुप्पार्क्कु  
+आदि अम् सोदियै - कारणमाय् पोक्यमाऩ कान्दियैयुडैयऩुम्  
+ऎम्बिराऩै - ऎऩक्कुम् उबगारम् सॆय्दवऩुमाऩवऩै  
+ऎऩ् सॊल्लि - ऎऩ्ऩ कुऱैयैक् कूऱि  
+मऱप्पेऩ्। - मऱन्दुविडवल्लेऩ्।  
+परिबूर्णऩै अबरिबूर्णऩॆऩ्ऩमुडियुमो। नाऩ् अवऩै परिबूर्णऩल्लऩ् ऎऩ्ऱालुम् आस्तिग उलगम् एऱ्कादु। तिरुक्कुऱुङ्गुडियिले नम्बि ऎऩ्ऱदै निरूबित्तुक् कॊण्डे विळङ्गुगिऱाऩे। आगैयिऩाले परिबूर्णऩाऩालुम् नमक्कु अरुगे इल्लैयागैयाल् विडलामॆऩ्ऩवुमॊण्णादु। कुणङ्गळ् निऱैन्दिरुन्दालुम् तिरुमेऩि नऩ्ऱाग इल्लै ऎऩ्ऱुविड वॊण्णादु। 'हिरण्मयः पुरुषो दृश्यते हिरण्यश्मश्रुः हिरण्यकेशः आप्रणखात् सर्व एव सुवर्णः' ऎऩ्ऱ वेद वाक्यम् पॊय्यऩ्ऱॆऩ्बदु इङ्गे प्रत्यक्षत्ताले तॆळिवदामे। आयिऩुम् मेऩ्मै वाय्न्दवर् वणङ्गि वऴिबडुम् वस्तुवै विट्टु इवऩै एऩ् पऱ्ऱवेण्डुम् ऎऩ्बदऱ्कुमिल्लै। इव्वाऩत्तिऱ्कु उम्बराऩ वाऩमाम् परमबदत्तिलुळ्ळोर् ऎल्लोरुम् इन्द सोदियैये कारणमुमायुम् पोक्यमायुम् काण्गिऩ्ऱऩरे। आगिल् इव्वळवु पॆरुमैयिरुप्पदालेये नम् निलैक्कु इदु तगादॆऩ्ऱु विडलागादो वॆऩ्ऩिल्, अवर्गळुक्कुप्पोल् नमक्कुम् सममागप् पिराऩाऩ पिऱगु विडमुडियुमो? आगैयाल् अगल निऩैत्तदे अबरादम् ऎऩ्ऱबडि। अच्चॆम् पॊऩ्। अगरच्चुट्टु पॊऩ्ऩुक्कु विसेषणम्। अल्लदु मूर्त्तिक्कु विसेषणमाय् अप्राक्रुदमायुम् वेद वेत्यमायुमिरुप्पदैक् कुऱिक्कुम्। ऒप्पऱ्ऱ ऎऩवुमुरैप्पर्। अम् ऎऩ्बदऩ् पॊरुळाऩ अऴगे अ ऎऩ्बदऱ्कुम् पॊरुळागच् चिलर् कॊळ्ळुवर्। अप्पडिप्पट्ट ऎऩ्बदे पॊरुळ्। अदऱ्कु अऴगाऩ ऎऩ्ऱ पॊरुळिले सिल इडङ्गळिले मुडिवु कॊळ्वदु मट्टु मॆऩ्बदुमुण्डु। सॆम्बॊऩ् तप्त सुवर्णम्। उरुक्कि अऴुक्कॆडुत्त पॊऩ्। सॆम्बॊऩेय् तिगऴुम् ऎऩ्ऱुम् आसार्यर्गळ् पडिक्किऩ्ऱऩर्। सॆम्बॊऩ्ऩुक्कु एय्= ऒप्पाऩ, तिगऴ् ऒळि वीसुगिऩ्ऱ ऎऩ उरैप्पर्। (९)  
+==
+</details>
 </details>

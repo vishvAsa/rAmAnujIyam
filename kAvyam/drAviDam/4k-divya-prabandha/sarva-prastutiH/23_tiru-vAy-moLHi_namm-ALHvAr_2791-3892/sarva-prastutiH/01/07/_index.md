@@ -2,3 +2,107 @@
 title = "+०७ पिऱवित्तुयरऱ ञानत्तुळ्"
 +++
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>द्रमिडोपनिषत्-सङ्गतिः (वादिकेसरिः)</summary>
+
+पुंसः, श्रियः, प्रणयिनः, पुरुषार्थ-सीम्नः  
+निन्दन् फलान्तरपरान् निरवद्य-गन्धात् ।  
+तद्-रस्यतार्ह-गुण-जात-समर्थनेन  
+तत्-**सेवनं** सरसम् **आह** स सप्तमेन ॥ १–७ ॥
+</details>
+
+<details><summary>आऱायिरप्पडि - प्रवेशम्</summary>
+
+[स्वाराधऩाऩ ईश्वरऩुडैय आराधनम् सुखरूपमाय् इरुक्कुम् ऎऩ्ऱु अरुळिच् चॆय्गिऱार्।]
+</details>
+
+<details><summary>पऩ्ऩीरायिरप्पडि - प्रवेशम्</summary>
+
+** प** – एऴान्दिरुवाय्मॊऴियिल्, इप्पडि स्वारादऩाऩालुम् कुडिनीर्बोले आश्रयणम् सरसमायिरादागिल् अह्रुत्यमायिरुक्कुमॆऩ्ऱु निऩैत्तु, आश्रयणत्तिऩुडैय रस्यदैक्कु उऱुब्भाग, आश्रयणीयऩुडैय पावनत्वत्तैयुम्, निरदिशयानन्द योगत्तैयुम्, परदशैयिलुम् अवतारम् अत्यन्त सरस मॆऩ्ऩुमिडत्तैयुम्, इप्पडि सरसऩाऩवऩैप् पिरिय विरगिल्लै यॆऩ्ऩुमिडत्तैयुम्, ताम् विड क्षमरल्लरॆऩ्ऩु मिडत्तैयुम्, अवऩ्दाऩ् अगलत्तेडिलुम् तम्•टैय इसैविल्लामैयैयुम्, ताम् अगलिलुम् अवऩ् नॆगिऴविडा ऩॆऩ्ऩुमिडत्तैयुम्, तम्मै अगऱ्ऱिलुम् तम्नॆञ्जै अगऱ्ऱवॊण्णामैयैयुम्, सर्वप्रकारसंश्लिष्टमाऩ तम्मुडैय आत्मा अगल प्रसङ्गमिल्लै यॆऩ्ऩुमिडत्तैयुम्, निरन्तरानुबवम्बण्णिलुम् तृप्ति पिऱवामैयाले तविर अरिदॆऩ्ऩुमिडत्तैयुम् अरुळिच्चॆय्दु, आश्रयण सारस्यत्तै उबबादित्तरुळुगिऱार्।
+</details>
+
+<details><summary>ईडु (३६०००-पडि) - प्रवेशम्</summary>
+
+<details><summary>ईडु (मणिप्रवाळम्) - प्रवेशम्</summary>
+
+**ईडु** – कीऴिल् तिरुवाय्मॊऴियिले स्वाराधऩॆऩ्ऱार्; अदिल् सॊऩ्ऩ आश्रयणन्दाऩ् भोगरूपमायिरुक्कुम् ऎऩ्गिऱार् इदिल्। भगवत् समाश्रयणमागिऱदुदाऩ्, इदुक्कु इट्टुप्पिऱवाद सर्वेश्वरऩुम् आसैप्पडुम्बडि भोगरूपमायिरुप्पतॊऩ्ऱिऱे।
+
+ “अश्रद्धधानाः पुरुषाः” – विश्वासपूर्वक त्वरा रहितराऩवर्गळ्। “अस्य धर्मस्य” – ऎऩ्ऱाऩिऱे, तऩक्कुम् इऩिदायिरुक्कैयाले। “परन्दब” – विरोधिवर्क्गत्तै उदऱवल्लाय् नीयऩ्ऱो। “अप्राप्य माम् निवर्त्तन्दे” – सॆय्द कुऱ्ऱङ्गळैयडैयप् पॊऱुत्तुत् तङ्गळै नल्वऴिप्पोक्कुम् ऎऩ्ऩै विट्टु, तन्दामुडैय विनाशत्तैच् चूऴ्प्पदाऩ संसारत्तै विरुम्बि अव्वऴिये पोगानिऱ्पर्गळ्। इदुदाऩ् इरुन्दबडि पाराय् ऎऩ्गिऱाऩ्।
+
+ “प्रत्यक्षावगमम्”, “न मांसचक्षुरभिवीक्षते तम्” – ऎऩ्गिऱ नाऩ् प्रत्यक्षभूतऩाऩवऩ्। “धर्म्यम्” – नम्मैक् काण्गै ऒरुदलैयाऩाल् अधर्म्यमाऩालुम् मेल्विऴवेणुम्, इदु अङ्ङऩऩ्ऱिक्के, धर्मात् अनबेदमुमायिरुक्कुम्। “सुसुखम् कर्त्तुम्” – स्मर्त्तव्य विषय सारस्यत्ताले ताऩुम् भोगरूपमायिरुक्कुम्। “अव्ययम्” – कोलिऩ फलङ्कळैक् कॊडुक्कच् चॆय्देयुम् ऒऩ्ऱुम् सॆय्यादोमाय् नम् नॆञ्जिले किडक्कैयाले ताऩ् मुदलऴियादे किडक्कुम्।
+
+ श्रियःपदियाय्, समस्तकल्याण गुणात्मकऩाय्, सकलात्माक्कळुक्कुम् शेषियाय्, निरतिशयानन्दयुक्तऩाय्, “एष ह्येवानन्दयाति” ऎऩ्गिऱबडिये तऩ्ऩैक् किट्टिऩारैयुम् आनन्दिप्पिक्कक्कटवऩाय्; मोक्षदशैयिल् अनुभवम् इऩिदागिऱदुम् अवऩैप्पऱ्ऱि वरुगैयाले यिऱे; अप्पडिये आश्रयणमुम् अवऩैप्पऱ्ऱि वरुगैयाले भोगरूपमा यिरुक्कुमिऱे। इप्पडि साधनसमयमे तॊडङ्गि इऩिय विषयत्तैप् पऱ्ऱानिऱ्कच् चॆय्दे, अवऩैविट्टु क्षुद्रप्रयोजनत्तैक् कॊण्डु अगलुवदे! ऎऩ्ऱु केवलरै निन्दियानिऩ्ऱु कॊण्डु इत्तैयॊऴियिल् ताम् उळरागादबडि तमक्कु इऩिदायिरुक्कैयाले इव्वाश्रयणत्तिऩुडैय इऩिमैयैच् चॊल्लित् तलैक्कट्टुगिऱार्।
+</details>
+
+<details><summary>ईडु (संस्कृत-हिन्दी-अनुवादः) - प्रवेशम्</summary>
+
+<details><summary>दशकावतारिका - ७</summary>
+
+पूर्व-दशके स्वाराध इत्य् उक्तम् अत्र तत्रोक्तम् आश्रयणं भोग-रूपं भवतीत्य् उच्यते । भगवत्-समाश्रयणं चैतद्-अर्थम् अनुत्पन्नस्य सर्वेश्वरस्यापि आशा-विषयो भोग-रूपो भवति खलु । "अश्रद्दधानाः पुरुषाः" (धर्मस्यास्य परंतप । अप्राप्य मां निवर्तन्ते मृत्युसंसारवर्त्मनि ॥ (गी॰ ९.३))
+
+विश्वास-पूर्वक-त्वरा-रहिताः । "अस्य धर्मस्ये"त्य् अगायत्, स्वस्यापि प्रियत्वात् । परंतप - विरोधि-वर्ग-विधूनन-समर्थस् त्वम् एव खलु । अप्राप्य मां निवर्तन्ते कृतान्य् आगांसि क्षमित्वा स्वात्मनः सन्मार्गे प्रवर्तयन्तं मां विहाय । स्वेषां स्वेषां विनाशम् आवहन्तं संसारम् आहत्य तन्-मार्गेण गच्छन्ति । एतत्-स्वरूपं पश्येत्य् आह ।
+(राजविद्याराजगुह्यं पवित्रमिदमुत्तमम्) ।
+"प्रत्यक्षावगमं" (धर्म्यं सुसुखं कर्तुम् अव्ययम् ॥ (गी॰ ९.२)) स्वाध्यायश् चक्षुर् उत एकम् अस्य योगो ऽद्वितीयम् अभिवीक्षणाय ॥  
+ध्यान-मनन-नयनो ऽस्य द्रष्टा । न मांस-चक्षुर् अभिवीक्षते तम् ॥ [^7_0_1] इत्य् उक्तो ऽहम्, प्रत्यक्ष-भूतो भवेयम् । धर्म्यम् --- मद्-दर्शनम् अव्यभिचारि-फलं चेद् अधर्म्यम् अप्य् अतीवादरणीयम् । नैतद् तथा, किंतु धर्माद् अनपेतं भवति । सुसुखं कर्तुम् - स्मर्तव्य-विषय-स्वारस्येन स्वयम् अपि भोग-रूपं भवति  । अव्ययम् --- उद्देश्य-फलेषु दत्तेष्व् अपि "किम् अपि नाकरवम्" इति मद्-हृदये स्थितत्वात् स्वयम् अम्लान-हासं तिष्ठति । श्रियः पतिः, समस्त-कल्याण-गुणात्मकः, सकलात्मनां शेषी, निरतिशयानन्द-युक्तः, (रसो वै सः । रसं ह्य् एव अयम् लब्ध्वा ऽआनन्दो भवति । को ह्य् एव अन्यात् कः प्राण्यात् । यद् एष आकाश आनन्दो न स्यात्) "एष देवानन्दयाति" (तै॰ आनं॰ ७) इत्य् उक्त-प्रकारेण स्वाश्रितानाम् आनन्दयिता । मोक्ष-दशायाम् अनुभवस्य प्रियत्वम्, तद्-विषयकत्वाद् एव । तथैवाश्रयम् अपि तद्-विषयकत्वाद् एव भोग-रूपं भवति हि । एवं साधन-समयम् आरभ्य भोग-विषय-सम्पत्ताव् अपि तं विहाय क्षुद्र-प्रयोजनम् आदाय निवर्तन्ते हन्त ! इति केवलान् निन्दन्, एतद्-अभावे स्वस्य सत्ता-नाशो यथा स्यात् तथा स्वस्य भोग्यत्वाद् अस्याश्रयणस्य भोग्यताम् अभिधाय निगमयति ।
+
+[^7_0_1]: X X (आकरो न लब्धः)
+
+
+[[P155]]
+
+</details>
+
+<details><summary>दशकावतारिका हिन्दी - ७</summary>
+
+पूर्व दशक में, भगवान् की आराधना बहुत सरल है - यह बताया गया। अब इस दशक से वह आराधन अति मधुर होने से भोग्य है, यह बताने जा रहे हैं । यह आराधन, स्वयं भगवान् के लिये भी अभिलषित है । अतएव श्रीरामावतार में, युवराज होने के प्रसङ्ग पर कहा गया है - सह पत्न्या विशालाक्ष्या नारायणमुपागमत्' । अर्थात् भगवान् श्रीराम अर्द्धांगिनी श्रीसीताजी के साथ नारायण स्वरूप श्रीरङ्गनाथ का आराधन करने मन्दिर पधारे।
+
+भगवान् गीताचार्य कहते हैं - 'हे अर्जुन ! इस आराधन रूपी धर्म के प्रति विश्वास पूर्वक त्वरा रहित पुरुष, किये गये अपराधों को क्षमा कर चेतनों को सन्मार्ग पर चलाने वाले मुझ सर्वेश्वर को छोड़कर, अपने स्वरूप का विनाशक संसार का आदर करके पतन की ओर अग्रसर हो रहे हैं ।' इस धर्म में अप्रत्यक्ष परमात्मा भी साधक के प्रत्यक्ष गोचर हो जाते हैं, एवं आराध्य रसमय होने से उनका आराधन भी आरम्भ से ही सरस होता है । आराध्य श्रीप्रभु श्रियः पति समस्त कल्याण गुणों के आश्रय सर्वशेषी एवं असीम आनन्द से युक्त होने से अपने आश्रित भक्तों को भी वैसा ही आनन्द प्रदान करते हैं । परम प्रेमास्पद भगवान् का आराधन, लौकिक पुरुष के आराधन के के समान दुःखरूप न होकर सुख रूप है तथा मोक्ष दशा में भी प्रार्थनीय होने से परम पुरुषार्थ है । इस प्रकार साधन दशा से सुमधुर भगवत्समाराधन के प्राप्त होने पर भी अहो ! कुछ लोग, स्वल्प फल, लेकर उसे छोड़ देते हैं । स्वयं आल्वार के लिये जीवनाधार होने से यह परमभोग्य है ।
+
+</details>
+</details>
+
+<details><summary>ईडु (Rangaswami en) - प्रवेशम्</summary>
+
+[[P93]]
+
+**Śrī Lakṣmī, the Goddess of Fortune**  
+**Homage to Śrī Rāmānuja, who is endowed with the grace of the Goddess Śrī Lakṣmī**  
+**Long Live, the Flowery Feet of Māṟaṉ**
+
+**SEVENTH DECADE (1.7)**
+
+**INTRODUCTION**
+
+**The worship of the Lord Śrīman Nārāyaṇa is pleasurable and enjoyable**
+
+Nammāḻvār, in the sixth decade has said that, the Lord Śrīman Nārāyaṇa is easily worshippable. He, in this decade stated that, the worship of the Lord is so pleasurable. To elaborate this specific issue, the Commentator through this decade, glorifies the Lord as well as clarifies the enjoyableness of the bhakti upon Him. In this background, the Lord is the husband of Śrī Mahālakṣmī, possessor of all the auspicious qualities, master of all the ātmas and containing immeasurable blissfulness[^1_7_1]. As said, ‘He makes happy His devotee, who surrenders to Him’[^1_7_2], the Āḻvār remarks that, the nature of worship towards Him will be always enjoyable. ‘Is it not the Lord’s experience so pleasurable? If so, how the nature of worship upon Him will be so enjoyable?. Since the status of the mokṣa is blissful because of the Lord’s association, the act of worship is also enjoyable because the worship is associated with Him only. Though the Lord is the Sarveśvaraṉ is not surrendered to any one, He Himself enjoys out of the act of worship by his devotee[^1_7_3]. In order to declare the truth, in Bhagavad Gītā, the Lord Kṛṣṇa announces, ‘people who have no faith in this dharma are unable to attain Me, O conqueror of enemies. They repeatedly come back to this world in the cycle of birth and death’[^1_7_4] and ‘this knowledge is the [[P94]] king of sciences and the most profound of all secrets. It purifies those who hear it. It is directly realizable in accordance with dharma, easy to practice and everlasting in effect’[^1_7_5]. So, to the devotee, starting from the worship and until reaching over the mokṣa, all the spiritual activities will be indeed so pleasurable.
+
+[^1_7_1]: By thinking of the line of stanza, piṉṉai neṭum paṇait tōḻ [[makiḻpīṭu|makiḻ pīṭu]] uṭai muṉṉai amarar muḻumuta lāṉē ‘the Lord is first cause of the ancient celestials. He enjoys the embrace of Nappiṉṉai’s bamboo-like arms’ (TVM 1.7:8), the Commentator adores the Lord as, ‘the Lord is the husband of Śrī Mahālakṣmī’. By minding the phrase, nikaril avaṉpukaḻ ‘His infinite glory’ (1.7:10), he comments about the Lord as, ‘possessor of all the auspicious qualities’. He, by thinking of the phrase, uyyak [[koḻkiṉṟa|koḷkiṉṟa]] nātaṉ ‘who unto me reveals all things’ (1.7:5), adores the Lord as, ‘master of all the ātmas’. By thinking of the line evarkkum [[P123]] nalattāl uyarntu uyarntu ‘the Lord of infinite virtues’ (TVM 1.7:2), the Commentator praises the Lord as, ‘containing immeasurable blissfulness’.
+
+[^1_7_2]: “Eṣa [[heyevānandayāti|hyevānandayati]]” - [[Ānantavalli|Ānandavalli]] 7. Refer to Bhagavadviṣayam, vol. 1B, (1999), op.cit., p. 805.
+
+[^1_7_3]: Through the announcement, ‘He Himself enjoys out of the act of worship by his devotee’, the Commentator explains the final status of pleasure as the result of worship to the Lord.
+
+[^1_7_4]:
+    > “Aśraddhadhānāḥ puruṣā dharmasya asya parantapa/  
+    > aprāpya mām nivartante mṛtyu samsāravartmani//”  
+    > — *Bhagavad Gītā* 9:3.
+
+[^1_7_5]:
+    > “Rājavidyā rājaguhyam [[pavitṛamidamuttamam|pavitramidamuttamam]]/  
+    > pratyakṣāvagamam dharmyam susukham kartumavyayam//”  
+    > — *Bhagavad Gītā* 9:2.
+
+    These two ślokas above indicate the view that, the Lord also desires the worship of His devotees.
+
+**Nammāḻvār disregards the kevalars**
+
+The Āḻvār through this decade disregards the kevalars ‘one who is situated in the kaivalya niṣṭai and enjoying oneself after liberation’[^1_7_6] because except the Lord Śrīman Nārāyaṇa, they look up the ulterior benefits. Since Nammāḻvār sustains himself because of the sweetness being associated with the Lord[^1_7_7], he, by explaining the nature of sweetness in worshipping the Lord, completed this decade.
+
+[^1_7_6]: By thinking of the first verse of this decade, the Commentator comments as, ‘the Āḻvār through this decade disregards the kevalars’.
+
+[^1_7_7]: By thinking of the line, eṉṉuḷ irāṉ eṉil, piṉṉai yāṉ [[oṭṭvēṉō?|oṭṭuvēṉō?]] ‘the Lord has entered into my heart, will I ever let Him go?’ (TVM 1.7:6), the Commentator observes as, ‘Nammāḻvār sustains himself because of the sweetness of being associated with the Lord’.
+</details>
+</details>
+</details>

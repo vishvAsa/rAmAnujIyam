@@ -45,4 +45,157 @@ where the hills touch the sky:
 
 आळ्वाररु हेळुत्तारॆ- भगवन्तनिगॆ तारतम्यभावनॆयिल्ल. अवनु पक्षपातमाडुवुदिल्ल. इवरु तन्न समीपदल्लिरुववरु, परिशुद्धरादवरु, पापरहितरु, अमररु, तन्न नित्यकैङ्कर्यदल्लिये तॊडगिरुववरु ऎन्दु परमपदवासिगळाद नित्यसूरिगळ विषयदल्लि भगवन्तनिगॆ वात्सल्य हॆच्चुवुदिल्ल. हागॆये, इवरु पापिगळु, हुट्टु-सावुगळ गॊन्दलदल्लि बिद्दुतॊळलुववरु, कीळादवरु ऎन्दु भूलोकवासिगळाद मर्त्यर विषयदल्लि अवन वात्सल्य कुन्दुवुदिल्ल. अवरन्नु निकृष्टवागि काणुवुदिल्ल. असड्डॆ माडुवुदिल्ल. अवर उद्धारक्कागिये तानिरुवुदु ऎम्बुदन्नु लोकक्कॆ निदर्शनगॊळिसुवुदक्कागिये ऎम्बन्तॆ तम्पु तुम्बिरुव तिरुवॆङ्कटगिरियॆम्ब पवित्रवाद बॆट्टद शिखरदल्लि आ स्वामिये, नित्यसूरिगळिन्द सेवॆयन्नु स्वीकरिसुव स्वामिये, तानिरबेकाद परमपदवन्नु बिट्टु बन्दु, नॆलसिद्दानॆ कण्डिरा\!
 </details>
+
+<details><summary>आऱायिरप्पडि (तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ्)</summary>
+
+(कण्णावाऩ्) अन्द ऐश्वर्यत्तिऩ् मेले, अयर्वऱुम् अमरर्क्कुम् इन्द लोगत्तिलुळ्ळ आत्माक्कळुक्कुमॊक्क दृष्टिभूतऩाय्क् कॊण्डु, अयर्वऱुम् अमरर्गळुक्कुम् प्राप्यमाऩ तिरुमलैयिले निऱ्कैयागिऱ महासम्पत्तै उडैयऩायिरुक्कुम् ऎऩ्गिऱार्। ३।
+</details>
+
+<details><summary>ऒम्बदिनायिरप्पडि (नञ्जीयर्)</summary>
+
+**मूऩ्ऱाम् पाट्टु**
+
+**कण्णा वाऩॆऩ्ऱुम्\*  
+मण्णोर् विण्णोर्क्कु\*  
+तण्णार् वेङ्गड\*  
+विण्णोर् वॆऱ्पऩे**
+
+**अव--** मूऩ्ऱाम् पाट्टिल् – बद्धमुक्तकोटि द्वयत्तोटुम् संश्लेषिक्कैक्कु ईडागत् तिरुमलैयिले वन्दु निऩ्ऱरुळिऩाऩ् ऎऩ्गिऱार्।
+
+**व्या--** (कण्णॆऩ्ऱु तॊडङ्गि) संसारिगळुक्कुम् नित्यसिद् धरुक्कुम् ऎऩ्ऱुम् कण्णागैक्काग; कण्णामवऩ् ऎऩ्ऱुमाम्। (तण् णॆऩ्ऱु तॊडङ्गि) रक्षणीय जन्तुक्कळुक्कु प्रत्यासन्नमागैयाले ईश्वरऩुक्कु श्रमहरमाय् अयर्वऱुम् अमरर्गळुक्कुप् परमप्राप्य माऩ तिरुमलैयिले निऩ्ऱरुळिऩाऩ्।
+</details>
+
+<details><summary>पऩ्ऩीरायिरप्पडि (वादिकेसरि-जीयर्)</summary>
+
+** प** – अनन्तरम्, उबयविबूदिसादारणमाऩ तिरुमलैयिल् स्त्तिदियै अरुळिच्चॆय्गिऱार्।
+
+ (“सक्षुर् तेवानामुद मर्ध्यानाम्” ऎऩ्गिऱबडिये), मण्णोर् – मण्णोर्क्कुम्, विण्णोर्क्कु – विण्णोर्क्कुम्, ऎऩ्ऱुम् – ऎऩ्ऱुमॊक्क, कण्णावाऩ् – कण्णामवऩ्, तण् – कुळिर्त्तियाल्, आर् – मिञ्जियिरुप्पदाय्, वेङ्गडम् – तिरुवेङ्गडमॆऩ्ऱु पेराऩ, विण्णोर् वॆऱ्पऩ् – सूरिसेव्यमाऩ तिरुमलैयैयुडैयवऩ्।
+</details>
+
+<details><summary>ईडु (३६०००-पडि)</summary>
+
+<details><summary>ईडु (मणिप्रवाळम्)</summary>
+
+**ईडु** – मूऩ्ऱाम् पाट्टु। इरट्टै प्रजै पॆऱ्ऱ मादावाऩवळ्, इरुवर्क्कुम् मुलैगॊडुक्कप् पाङ्गाग नडुवे किडक्कुमाबोले, नित्यसूरिगळुक्कुम् संसारिगळुक्कुम् ऒक्क मुगङ्गॊडुक्कैक्कागत् तिरुमलैयिले निऩ्ऱरुळिऩ नीर्मैयै अरुळिच्चॆय्गिऱार्।
+
+ (कण्णावाऩ्) निर्वाहगऩावाऩ् ऎऩ्ऩुदल्; कण्णागैक्काग ऎऩ्ऩुदल्; कण्णामवऩ् ऎऩ्ऩुदल्। कण्णॆऩ्ऱु – निर्वाहगऩ्। “सक्षुर् देवानामुत मर्ध्यानाम्” ऎऩ्गिऱ श्रुत्यर्थत्तै अरुळिच्चॆय्गिऱार्। (मण्णोर् विण्णोर्क्कु ऎऩ्ऱुम् कण्णावाऩ्) नित्यसूरिगळोडु संसारिगळोडु वासियिल्लैयायिऱ्ऱु – तङ्गळ् कारियम् ताङ्गळ् सॆय्दुगॊळ्ळ माट्टामैक्कु।
+(तण्णार् वेङ्गडम्) “कुळिर् अरुवि वेङ्गडम्” (नाच्चियार् तिरुमॊऴि ८-³) ऎऩ्ऩुमाबोले, अवऩुक्कु रक्ष्यम् पॆऱामैयाल् वरुम् ताबत्तैयुम् आऱ्ऱि, इवर्गळुक्कु रक्षकऩैप् पॆऱामैयाल् वरुम् ताबत्तैयुम् आऱ्ऱवऱ्ऱायिरुक्कै।
+
+ (विण्णोर् वॆऱ्पऩे) अवऩ् इरण्डु विभूतियिलुळ्ळार्क्कुम् मुगङ् गॊडुक्क वन्दु निऩ्ऱाऩेयागिलुम्, तिरुमलैदाऩ् नित्यसूरिगळदायिऱ्ऱु।
+“वाऩवर् नाडु” (³-९-९) ऎऩ्ऩुमाबोले (विण्णोर् वॆऱ्पु) ऎऩ्गिऱार्। ‘काऩमुम् वाऩरमु’(नाऩ्मुगऩ् तिरुवन्दादि – ⁴७)माऩ इवऱ्ऱुक्कु मुगङ्गॊडुत्तुक् कॊण्डु निऱ्किऱ नीर्मैयै अनुसन्धित्तु, “इदॆऩ्ऩ नीर्मै!” ऎऩ्ऱु ईडुबट्टिरुक्कैयाले अवर्गळदे तिरुमलै ऎऩ्गिऱार्।
+</details>
+
+<details><summary>ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+
+<details><summary>अवतारिका - ३</summary>
+
+प्रजाद्वय-प्रसवित्री माता, उभयोः स्तन्यं दातुम् उचिततया यथा मध्ये शेते, तथा नित्यसूरीणां संसारिणां च अविशेषेण मुखं दर्शयितुं श्रीवेंकटाचले तिष्ठतः सौलभ्यम् आह ।
+
+</details>
+
+<details><summary>मूलम् - ३</summary>
+
+चक्षुर् भवति सदा, भौमानां दिविषदां च । शैत्यपूर्ण वेंकट, दिविषत्-पर्वतवान् ॥ ३ ॥
+
+</details>
+
+<details><summary>टीका - ३</summary>
+
+चक्षुर् भवति - निर्वाहको भवतीत्य् अर्थः । निर्वहणार्थम् इति वा, नेत्रं भवतीति वा । "चक्षुर् देवानाम्युत मर्त्यानाम्" (यजु॰ ५.६) इति श्रुत्यर्थम् आह । भौमानां दिविषदां च सदा चक्षुर् भवति - नित्यसूरीणां संसारिणाम् अपि विशेषो नास्ति, स्वयं स्वकार्यकरणासामर्थ्ये । शैत्यपूर्ण वेंकटेति - "शीतल निर्झर वेंकट" (नाच्या॰ ति॰ ८.३) इतिवत् तस्य रक्ष्यालाभ-प्रयुक्त-तापस्य एतेषां रक्षकालाभ-प्रयुक्त-तापस्य च निवर्तन-सामर्थ्यम् । दिविषत्-पर्वतवान् --- तस्मिन्न् उभय-विभूति-स्थानाम् अपि मुखं प्रदर्शयितुम् आगत्य तिष्ठत्य् अपि, श्रीपर्वतो नित्यसूरीणाम् । "दिविषद्देशम्" (स॰ २.९.८) इतिवत् दिविषत्-पर्वत इत्याह । "काननवानराणाम्" (नाच्या॰ ४.७) अपि मुखं प्रदर्शयतः स्थितस्य सौलभ्यम् अनुसन्धाय, "किमिदं सौलभ्यम्" इति विस्मिततया स्थितत्वात् तेषाम् एव श्रीपर्वत इत्याह ॥ ३ ॥
+
+</details>
+
+<details><summary>हिन्दी - ३</summary>
+
+भावार्थ — इस गाथा में, जिस प्रकार दो सन्तान को एक साथ जन्म देने वाली माँ, दोनों को दूध पिलाने के लिये उनके बीच में सोती है, उसी प्रकार नित्यमुक्तों और संसारिचेतनों की समान रूप से दर्शन देने के लिये श्रीवेंकटाचल में विराजमान होने वाले श्रीनिवास भगवान् के सौलभ्य गुण का अनुभव करते हैं ।
+
++ परमपद निवासी नित्यमुक्तों तथा भूलोकादि निवासी संसारिचेतनों के निर्वाह करने के लिए भगवान्, शीतल दिव्य वेंकटाचल पर्वत पर विराजमान हैं । अहो ! कैसा सौलभ्य है ॥ ३ ॥
+
+</details>
+</details>
+
+<details><summary>ईडु (Rangaswami en)</summary>
+
+**1.8:3. The Lord Śrīman Nārāyaṇa stationed at Vēṅkaṭam**
+
+**Transliteration**
+
+> “Kaṇṇāvāṉ eṉṟum, maṇṇōrviṇ ṇōrkkut  
+> taṇṇār vēṅkaṭa, viṇṇōr veṟpaṉē”.
+
+[[P136]]
+
+**Verbal Translation**
+
+Kaṇṇāvāṉ: one who dear-as-eye; eṉṟum: for always; maṇṇōr: the mortals; viṇṇōrkku: to the celestials; taṇṇār: abundantly cool; vēṅkaṭa: Vēṅkaṭam; viṇṇōr: the nityasūris; veṟpaṉē: who are worshippable by.
+
+**Translation**
+
+> ‘Always dear-as-eye to celestials and mortals, He resides in the abundantly cool Vēṅkaṭam, which is worshippable by the nityasūris’.
+
+**1.8:3.1. Introduction: The Lord is mother of the nityasūris and the samsāris**
+
+Nammāḻvār, in this stanza clarifies that, just like a mother who positioned in the midst to breast feed her twins[^1_8_15], the Lord mercifully stationed at Vēṅkaṭam, i.e., Tirumalai for both the nityasūris as well as the samsāris.
+
+[^1_8_15]: In this context, the subject matters shall be compared with the following verse of the Kamba Rāmāyaṇam.
+
+    > “Iruviṉaiyum iṭaiviṭā vevviṉaiyum iyaṟṟātē imaiyōr ēttum  
+    > tiruviṉaiyu miṭupatantēr ciṟumaiyaiyum muṟaioppat teḷintu nōkkik  
+    > karuviṉaiyatu ippiṟavikku eṉṟuṉarntaṅ katukaḷaiyum kaṭaiyil jñāṉattu  
+    > aruviṉaiyiṉ perumpakaijñar āṇṭuḷār īṉ ṭiruntumaṭi vaṇaṅkaṟ pālār”
+
+    > ‘There you will find wise men whom we should worship even from  
+    > here Enemies to those acts good and bad which bind, Knowing they  
+    > cause our birth, Looking alike with clear eyes And taking with equal  
+    > thanks Grant fortune the gods, may covet And poverty depending  
+    > on alms’  
+    > — *Kamba Ramayanam*, Kishkindha Kandam: 12. The Dispatch 27.
+
+    > “Muṉivarum maṟaiva lōru muntaināṭ cintai pūṇṭa  
+    > viṉaivaru neṟiyai māṟṟum meyyuṇar vōrum viṇṇōr  
+    > eṉaivarum amarar mātar yāvarum cittar eṉpōr  
+    > aṉaivarum aruvi naṉṉīr nāḷumvan tāṭu kiṉṟār”
+
+    > ‘Rishis, Vedic Brahmins and those, with the knowledge which could  
+    > undo the past, Gods, Goddesses and siddhas frequent that place for  
+    > their sacred path’  
+    > — *Kamba Ramayanam*, [[KishkindaKandam|Kishkindha Kandam]] 14. The Journey Onwards 34.
+
+**1.8:3.2. Commentary**
+
+**1.8:3.2.1. The Lord Śrīman Nārāyaṇa is the controller of celestials and mortals**
+
+‘Dear-as-eye’. As stated, ‘the Lord is dear as eye to the celestials and mortals’[^1_8_16], the Āḻvār glorifies the Lord as, ‘He is the ‘controller’ as well as ‘Savior’ to them’. ‘Always dear-as-eye to celestials and mortals’. Here, the Āḻvār gives preference to the first meaning, i.e., the Lord is ‘controller’ of all, whether they are the nityasūris or the samsāris. ‘Why He is the controller of the nityasūris, who are all fully knowledgeable to know Him as such?’. Though they are as such, they are also fully dependent upon the holy feet of Lord and they consider Him as their controller.
+
+[^1_8_16]: “Cakṣurdevānāmuta martyānām” - Yajūr Veda 4.6:8.
+
+**1.8:3.2.2. The Lord at Vēṅkaṭam shows Himself to nityasūris and samsāris**
+
+‘He resides in the abundantly cool Vēṅkaṭam’. As expressed, ‘the Lord of cool-springs-Vēṅkaṭam’[^1_8_17], the place is removing the distress of both the Lord, who is not having somebody to be protected and the [[jīvatmas|jīvātmas]], who are not having someone, but the Lord Śrīman Nārāyaṇa only as their protector. ‘Vēṅkaṭam, which is worshippable by the nityasūris’. As indicated, ‘the mountain of the nityasūris’[^1_8_18], the Āḻvār venerates the holy mountain as [[P137]] such. Since the Lord, by showing his beautiful face to the monkeys in the forest, the Āḻvār astonishingly thinks as, ‘what is this simplicity!’ and glorifies as, ‘Vēṅkaṭam, which is worshippable by the nityasūris’. So, though the Lord presenting Himself equally to the both the nityasūris as well as the samsāris, the Āḻvār specifies the Vēṅkaṭam as the sanctified place of the nityasūris.
+
+[^1_8_17]: “Kuḷir aruvi vēṅkaṭam” - Nāyciyār Tirumoḻi 8:3. For more clarification of the statement, ‘the place is removing the distress of both the Lord, who is not having somebody to be protected and the [[jīvatmas|jīvātmas]], which are not having someone as their protector’ (see 1.8:3.2.2) the original part of the Īṭu Commentary is placed herewith: “avanukku (to the Lord Śrīman Nārāyaṇa) rakṣyam peṟāmaiyāl varum tāpattaiyum aṟṟi, [[ivarkalukku|ivarkaḷukku]] (to the devotees) rakṣakaṉaip peṟāmaiyāl varum tāpattaiyum āṟṟavaṟṟāyirukkai”. The maṇippravāḷa statement is translated as in the commentary part. Vide: Bhagavadviṣayam, vol. 1B (1999), op.cit., p. 880.
+
+[^1_8_18]: “Vāṉavar nāṭu” - TVM 3.9:9.
+</details>
+</details>
+
+<details><summary>कुम्भकोणाण्डवऩ्</summary>
+
+३-कण्णा वाऩॆऩ्ऱुम्-पूमियिलुळ्ळवर्गळुक्कुम् परमबद वासिगळाऩ-नित्य सूरिगळुक्कुम् कण्णायिरुक्किऱवऩ्। नित्यसूरिगळुक्कुम् सेर्विडमाऩ वेङ्गडम् ऎऩ्ऱ तिरुमलैयिल् वासम् सॆय्गिऱाऩ्। इरट्टैप् पिळ्ळैगळैप् पॆऱ्ऱ तायार् इरण्डु कुऴन्दैगळुक्कुम् नडुवे किडन्दु पाल् कॊडुक्कुमाप् पोल् संसारिगळ्, मुक्तर्गळिरुवरुक्कुम् काट्चि कॊडुप्पदऱ्काग तिरुमलैयिल् निऩ्ऱरुळ्गिऩ्ऱाऩ्। “सक्षर् तेवाऩाम् उद मर्त्याऩाम्'' संसारिगळुक्कुम् नित्य सूरिगळुक्कुम् रक्षगऩाऩवऩ्। कुळिर्न्द तिरुमलै, तण्णार् वेङ्गडम्-ताबत्तैप् पोक्क वल्ल कुळिर्न्द मलै। ईच्वरऩुक्कु रष्य वर्क्कम् (काप्पाऱ्ऱप्पड वेण्डियवर्गळ्) वरविल्लै ऎऩ्गिऱ ताबत्तैयुम् जीवऩ्गळ् रक्षगऩ् पॆऱाद ताबत्तैयुम् पोक्कुम् मलै। तिरुवेङ्गडमलै पूमियिलिरुन्दालुम् अवऩुडैय नीर्मैयै अऩुबविप्पदऱ्काग नित्यसूरिगळ् पडुगाडु किडप्पदाल् विण्णोर् वॆऱ्पु ऎऩ्गिऱार्। वेङ्गडमलैयिल् निऱ्कुम् ऐच्वर्यम् इप्पाट्टिल् सॊल्लप्पट्टदु।
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः</summary>
+
+इऩि अर्च्चावदारङ्गळिलुम् अवऩ् वासियिऩ्ऱि ऎल्लोरुडऩुम् सममाग नडन्दु कॊळ्वदै अरुळिच्चॆय्गिऱार् -  
+३। कण्णावाऩॆऩ्ऱुम्, मण्णोर् विण्णोर्क्कुत्  
+तण्णार् वेङ्गड, विण्णोर् वॆऱ्पऩे। (८०)  
+मण्णोर् विण्णोर्क्कु - प्राक्रुद उलगिलिरुप्पवर्क्कुम् परमबद वासिगळुक्कुम्  
+कण् आवाऩ् - सेर्न्दु निर्वाहगऩागिऩ्ऱ वऩाय्  
+तण् आर् - कुळिर्च्चि निरम्बिऩ  
+वेङ्गडम् - तिरुवेङ्गडमॆऩप्पट्ट  
+विण्णोर् वॆऱ्पऩे - नित्य सूरिगळुडैयदाऩ तिरुमलैयिले अवदरित्तवऩाऩाऩ्।  
+'चक्षुर्देवानामुत मर्त्यानाम्' ऎऩ्गिऱबडि नित्य सूरिगळुक्कुप् पोले प्रक्रुदि सम्बन्दमुळ्ळार्क्कुम् कण्णाग वेण्डुम्, निर्वाहगऩाग वेण्डुम्। अवरवर् तङ्गळ् कण्गळै इमैयाल् मूडि मिक्क परिवुडऩ् इरुप्पदुबोल् ऎऩ्ऩिडम् परिवायिरुक्क वेण्डुम्। कण्-नेत्रम् वऴियैक् काण्बित्तु नडत्तुगिऱदु। अदुबोल् इवऩ् पल उबायङ्गळै अऱिवित्तु नडत्तुगिऩ्ऱवऩाग वेण्डुमॆऩ्ऱु करुदित् तिरुवेङ्गड मॆऴुन्दरुळिऩाऩ्। अवऩ् तिरुवुळ्ळत्तिऱ्कु उळ्ळ तण्मै अव् वेङ्गडत्तिल् तॆरियलायिऱ्ऱु। तयासमुत्रमाऩ अवऩदु तयाप्रवाहङ्गळ् पोऩ्ऱ पल नीररुविगळर्ले ऎप्पोदुम् कुळिर्न्देयिरुक्कुम् अदु। कोडैगालत्तिऱ्कु इन्द तॆय्वमलैयै विट्टुक् कुळिर्न्द इडमॆऩ्ऱु वेऱु आसुर इडम् पोवदु वीणाम्। इदु वेम्-पाबङ्गळैयुमॆल्लाम् पोक्कुमदागैयाल् वेङ्गडमॆऩ्ऩप्पडुगिऱदु।  
+ऎऩ्ऱुम्। इदऩाल् कीऴ्च् चॊऩ्ऩ विबवङ्गळैक् काट्टिलुम् अर्च्चै निलैत्तिरुप्पदै - तिरुवेङ्गडमुडैयाऩ् स्त्तिरमायिरुप्पदैक् कूऱिऩदाम्। ‘विण्णोर्क्कुक् कण्णावाऩ्' ऎऩ्ऱदे पोदुमायिरुक्क मीण्डुम् विण्णोर् वॆऱ्पऩॆऩ्ऱदु ऎऩ् ऎऩ्ऩिल्, मुऩ् सॊऩ्ऩदु ईच्वराबिप्रायत्ताले; विण्णोरुम् तङ्गळ् वॆऱ्पॆऩ् निऩैक्किऱार्गळॆऩ अऱिविक्क मीण्डुम् मॊऴिन्ददॆऩ्बर्। मण्णोर् पोय् वरुवदु मात्तिरम्; अङ्गुळ्ळ प्राणिगळॆल्लाम् विण्णोरे ऎऩ वऱिविक्कवुमाम्। विण्णोरॆऩ्ऱ सॊल् ऒऩ्ऱु पिरम्मादिगळैयुम्, मऱ्ऱॊऩ्ऱु नित्य सूरिगळैयुम् सॊल्वदुमाम्। मण्णोर् अङ्गुच् चॆऩ्ऱबिऱगु विण्णोरुडऩ् सेर्न्दु विण्णोरॆऩ्ऩुम् पडियाय् विडुगिऱार्गळागैयाले इदु विण्णोर्वॆऱ्पे ऎऩ्ऩलुमाम्। 'यत्रारूढैर्महति मनुजैः स्वर्गिभिश्चावतीर्णैः सत्वोन्मेषाद्व्यपगतमिथस्तारतम्यादिभेदैः' ऎऩ्ऱु हंस सन्देसत्तिले अङ्गे अमार्क्कुम् मऩिदर्क्कुम् पागुबाडिल्लै, नित्य सूरि साम्यमेयुௗतॆऩ्ऩप्पट्टदु। इऩि, विण् ओर् ऎऩप् पिरित्तु विण् - परमबदम् अदऩैच् चार्न्द ओर् ऒप्पऱ्ऱ वॆङ्गडमॆऩ्ऱ वॆऱ्पैयुडैयऩ् ऎऩवुमुरैयाम्। ऎम्बॆरुमाऩ् वराहावदारम् कॊण्डु पूमियै इडन्दॆडुत्तु वन्दु निऱुत्तिऩ पिऱगु, नित्यवासम् सॆय्वदऱ्काग नित्यविबूदियिलुळ्ळ मलैयॊऩ्ऱे कॊणर्विक्कप् पॆऱ्ऱदॆऩ्बदु प्रसित्तमऩ्ऱो ?। (३)  
+==
+</details>
 </details>

@@ -47,4 +47,167 @@ he will save us from all sickness:
 
 आळ्वाररु हेळुत्तारॆ- मनस्से, नानीग हेळुवुदन्नु गमनविट्टु केळु. सर्वेश्वरनाद भगवन्तनु ई लोकदल्लि ऎल्लरिगू तायियागि परम वात्सल्यदिन्द, तन्दॆयागि अष्टे प्रेमदिन्द रक्षिसुत्तानॆ. ई लोकदल्लि अवनु ऎल्लॆल्लियू व्यापिसिकॊण्डिद्दानॆ. अत्यन्त आकर्षकसुन्दरनु अवनु\! दिव्यवाद इन्द्रनीलमणिय हागॆ अवन देहकान्ति. ननगू अवने तन्दॆयागि, ऒडॆयनागि, रक्षकनागिद्दानॆ. नीनू नानू अवन दिव्यतिरुवडिगळन्नु दृढवागि आश्रयिसोण. नम्म पूजॆयन्नु तप्पदॆ माडोण. नावु माडुव कॆलसक्कॆ फलवुण्टे ऎन्दु नावु योचिसलेबेकागिल्ल. नम्म कॆलसक्कॆतक्क फल बन्दे बरुवुदु. इदु निश्चय. हीगॆ, दृढवागि नम्बि, नावु नडॆदुकॊण्डॆवादरॆ, नम्म तन्दॆयू स्वामियू आगिरुव सर्वेश्वरनु नम्म सङ्कटगळॆल्लवन्नू तॊडॆदुहाकुवनु. इन्नु मुन्दॆ नमगॆ याव बगॆय सङ्कटगळू बन्दॊदगदन्तॆ नोडिकॊळ्ळुवनु. नम्म ई निलुवन्नु नावु भद्रवागि हिडिदु, निन्तु, सेवॆमाडि, उद्धारगॊळ्ळोण.
 </details>
+
+<details><summary>आऱायिरप्पडि (तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ्)</summary>
+
+(नीयुम्) इप्पडि इरुवरुम् ऒरुवण्णम् ऎम्बॆरुमाऩैक् काणप् पॆऱ्ऱोम्। इऩि अवऩ् नम्मै विडिल् सॆय्वदॆऩ्?" ऎऩ्ऩिल्; "नीयुम् नाऩुम् इप्पडि अवऩै विडादे निऱ्किल्, सर्वात्माक्कळुक्कुम् तायुम् तन्दैयुमाय्, सर्वस्वामियाय्, आश्रितसुलभऩाय्, इप्पडि संश्लिष्टऩायिरुन्दवऩ् ऒरुनाळुम् नम्मै विडाऩ्। नॆञ्जमे! ऎऩ्ऩै विश्वसित्तिरु' ऎऩ्गिऱार्। ६।
+</details>
+
+<details><summary>ऒम्बदिनायिरप्पडि (नञ्जीयर्)</summary>
+
+**नीयुम् नाऩुम् इन् नेर्निऱ्किल्\*मेल्मऱ्ऱोर्  
+नोयुम् सार्गॊडाऩ् नॆञ्जमे! सॊऩ्ऩेऩ्\*  
+तायुम् तन्दैयु माय्इव् वुलगिऩिल्\*  
+वायुम् ईसऩ् मणिवण्णऩ् ऎन्दैये**
+
+**अव--** आऱाम् पाट्टिल् – “इप्पडि सुलभऩाऩवऩ् नम्मै विडा ऩिऱे” ऎऩ्ऩिल्; “नीयुम् नाऩुम् नम् अयोग्यतैयै अनुसन्धित्तु ‘अवऩोडे संश्लेषिप्पोमल्लोम्’ ऎऩ्ऩादे इप्पडि इसैन्दिरु क्किल्, नम्मै ऒरु नाळुम् विडाऩ्” ऎऩ्ऱु तिरुवुळ्ळत्तैक् कुऱित्तुच् चॊल्लुगिऱार्।
+
+**व्या--** (मेल् ऎऩ्ऱु तॊडङ्गि) मेलुळ्ळ कालम् स्वसंश्लेष विरोधिकळैयॆल्लाम् पोक्कि, नम्मोडे संश्लेषम् पण्णुम्; नॆञ्जे! इव्वर्थत्तुक्कु ऎऩ्ऩै विश्वचित्तिरु। (तायुम् ऎऩ्ऱु तॊडङ्गि) तायुम् तमप्पऩुम्बोले परिवुडैयऩाय्, इव्वुलगत्तिले वन्दु तिरुववतारम्बण्णित्तऩ् वडिवऴगैगाट्टित् ताऩिट्ट वऴक्काक्कि अडिमैगॊळ्ळुगिऱवऩ्। ‘भगवल्लाभत्तुक्कु सचेतनर् पक्कल् वेण्डुवदु प्रादिगूल्य निवृत्तिये’ ऎऩ्ऱु इप्पाट्टुक्कुक् करुत्तु।
+</details>
+
+<details><summary>पऩ्ऩीरायिरप्पडि (वादिकेसरि-जीयर्)</summary>
+
+** प** – अनन्तरम्, इप्पडि एकगण्डराय् निऱ्किल्, असादारणबन्द विशिष्टऩाऩवऩ् ऒरुक्लेशप्पडक् कॊडाऩॆऩ्गिऱार्।
+
+ तायायुम् – मातृवत्प्रियबरऩायुम्, तन्दैयायुम् – पितृवत्हितबरऩायुम्, इव्वुलगिऩिल् – (तऩ्वरिसैयऱियाद) इन्दलोकत्तिले, वायुम् – अवतरित्तु वन्दु, ईसऩ् – तऩ् निरुबादिगस्वामित्वमे अडियाग, मणिवण्णऩ् – नीलरत्नम्बोले यिरुक्किऱ वडिवै ऎऩक्कु उपकरित्तु, ऎन्दै – (अव्वऴियाले) ऎऩ्ऩै अडिमैगॊण्ड स्वामियाऩवऩ्, नॆञ्जमे – नॆञ्जमे, नीयुम् – (“तॊऴु” ऎऩ्ऱु नियमिक्कलाम्बडि पव्यमाऩ) नीयुम्, नाऩुम् – (उऩ्ऩैक् करणमागवुडैय) नाऩुम्, इ – कीऴ्च्चॊऩ्ऩ प्रक्रियैयाले, नेर् – विमुगव्यावृत्तियैयुडैयोमाय्, निऱ्किल् – निऱ्किल्, मेल् – मेलुळ्ळ कालमॆल्लाम्, मऱ्ऱु – (स्वानुबवत्तैयॊऴिय) मऱ्ऱुम्, ओर् नोयुम् – नोयायिरुप्पदॊऩ्ऱैयुम्, सार्गॊडाऩ् – अणुगक्कॊडाऩ्; सॊऩ्ऩेऩ् – (इप्परमार्त्तत्तै उऩक्कुच्) चॊऩ्ऩेऩ्। नोयॆऩ्ऱु – अहङ्कारार्त्तगामङ्गळ्, अदुक्कु अडियाऩ शरीरसम्बन्दम्, कर्मसम्बन्दम् तॊडक्कमाऩवै। स्वनिगर्षानुसन्दानमडियाऩ विश्लेषमुमाम्।
+</details>
+
+<details><summary>ईडु (३६०००-पडि)</summary>
+
+<details><summary>ईडु (मणिप्रवाळम्)</summary>
+
+**ईडु** – आऱाम् पाट्टु। ‘इप्पडि सुलभऩाऩवऩ् नम्मै विडाऩिऱे!’ ऎऩ्ऩ, ‘नम् अयोग्यतैयै अनुसन्धित्तु अगलादॊऴियिल् नम्मै ऒरुनाळुम् विडाऩ्’ ऎऩ्ऱु तिरुवुळ्ळत्तुक्कु अरुळिच्चॆय्गिऱार्।
+
+ (नीयुम् नाऩुम् इन्नेर्निऱ्किल्) ‘अप्पुळ्ळिऩ् पिऩ्बोऩ’ (तिरुविरुत्तम् – ³) नीयुम्, उऩ्ऩैप् परिगरमागवुडैय नाऩुम्। फलानुभवम् पण्णविरुक्किऱ नाम् इप्पडि विलक्कादेयिरुक्किल्; “न नमेयम्” ऎऩ्ऩुम् प्रादिगूल्य मनोरथ मिऩ्ऱिक्केयॊऴियिल्। (मेल् मऱ्ऱोर् नोयुम् सार्गॊडाऩ्) निषिद्धानुष्ठानम् पण्णि अगलविडुदल्, तऩ्ऩैयॊऴिय प्रयोजनत्तैक् कॊण्डु अगलविडुदल्, अयोग्यतानुसन्धानम् पण्णि अगलविडुदल्, वेऱॊरु साधनपरिग्रहम् पण्णि अगलविडुदल्, मुऩ्बु पण्णिऩ पापफलानुभवम् पण्णि अगलविडुदल् सॆय्य विट्टुक्कॊडाऩ्। (नॆञ्जे सॊऩ्ऩेऩ्) तिरुक्कोट्टियूर् नम्बियैप्पोले, “पिऱरऱियलागादु भगवद्विषयम्” ऎऩ्ऱुबोलेगाणुम् इवरिरुप्पदु! उपदेशित्तुवैत्तु, “इदम् ते नादबस्काय” ऎऩ्ऱवऩैप्पोले पडुगिऱार् (सॊऩ्ऩेऩ्) ऎऩ्ऱु। द्रौपदि, कुऴल्विरित्तुक् किडक्किऱबडियैप् पार्त्तु, सॆय्वदु काणामल् सॊल्लिक्कॊडुनिऩ्ऱाऩ्; अर्थत्तिऩ् कऩत्तैप् पार्त्तु, “कैप्पट्ट माणिक्कत्तैक् कडलिले पॊगट्टोम्” ऎऩ्ऱु “पदण् पदण्” ऎऩ्ऱाऩिऱे। इऩि प्रतिपत्ति पण्णादार् इऴक्कुमित्तऩै।
+
+ (तायुम् तन्दैयुमाय्) मादाबिदाक्कळैप्पोले परिवऩाय्।
+अवर्गळळवऩ्ऱिक्के – (इव्वुलगिऩिल् वायुम् ईसऩ्) प्रजै किणऱ्ऱिल् विऴुन्दाल् ऒक्कक् कुदिक्कुम् मादावैप्पोले, संसारत्तिले ऒक्क विऴुन्दु ऎडुक्कुमवऩ्। इङ्गु वन्दु अवदरिक्कैक्कु हेतुवॆऩ्? ऎऩ्ऩिल् (ईसऩ्) प्राप्तऩागैयाले। अऩ्ऱिक्के, इङ्गे वन्दु अवतरित्तु ईररसु तविर्क्कैयाले ईसऩाऩाऩ् ऎऩ्ऩवुमाम्। (मणिवण्णऩ् ऎन्दैये) तऩ् वडिवऴगैक्काट्टि (ऎऩ्ऩै मुऱैयिले निऱुत्तिऩाऩ्।) ऎऩ्ऩै विषयान्दर प्रवणऩागादबडि मीट्टु, तऩ् शेषित्वत्तैक् काट्टि, ऎऩ्ऩुडैय शेषत्वत्तै निलैनिऱुत्तिऩवऩ्। तायुम् तन्दैयुमाय् इव्वुलगिऩिल् वायुम् मणिवण्णऩाय् ऎन्दैयाऩ ईसऩ्, नीयुम् नाऩुम् इन्नेर्निऱ्किल् मेल् मऱ्ऱोर् नोयुम् सार्गॊडाऩ्; नॆञ्जमे सॊऩ्ऩेऩ् – “सत्यम् सत्यम्” ऎऩ्गिऱबडिये इदु मॆय्।
+</details>
+
+<details><summary>ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+
+<details><summary>अवतारिका - ६</summary>
+
+एवम् सुलभो ऽस्मान् न त्यजेत् खल्व् इति चेत्, वयम् अयोग्यतानुसन्धानेन न त्यजामश् चेद् अस्मान् कदाचिद् अपि न त्यजेद् इति स्व-मनः प्रत्य् आह ।
+
+</details>
+
+<details><summary>मूलम् - ६</summary>
+
+त्वम् अहं च एवम् तिष्ठावश् चेद् इतः परम् अन्यत्, किंचिद् रोग-सम्बन्धं न घटयेत् हृदया ऽवदम् । माता च पिता च भूत्वैतल्लोके, अवतरन्न् ईशो मणि-वर्णो मत्-स्वामी ॥ ६ ॥
+
+</details>
+
+<details><summary>टीका - ६</summary>
+
+त्वम् अहं च एवम् तिष्ठावश् चेत् -- 'तत्-पक्षिणः (तिरुवि॰ ३) पृष्ठतो गतवत् त्वम् [^10_6_1]' त्वत्-परिकरको ऽहम् अपि फलम् अनुभविष्यन्न् अहम् अपि एवं प्रतिषेधम् अकृत्वा तिष्ठावश् चेत् । 'न नमेयम्' (रा॰ यु॰ ३६.११) इति प्रातिकूल्य-मनोरथ-रहितौ चेत् । इतः परम् अन्यत् किंचिद् रोग-सम्बन्धं न घटयेत् - निषिद्धानुष्ठानेन परित्यागम्, स्व-व्यतिरिक्त-प्रयोजनान्तर-स्वीकारेण परित्यागम्, अयोग्यतानुसन्धानेन परित्यागम्, किंचित्-साधनानुष्ठानेन परित्यागम्, पूर्वकृत-पाप-फलानुभवेन परित्यागं कर्तुं नोत्सहेत । हृदया ऽवदम् -- श्रीगोष्ठीपूर्णवत्, 'अन्यैर् न ज्ञातुं योग्यो भगवद्-विषयः' इतीव किलायं तिष्ठति ।
+
+[^10_6_1]: त्वम् = मनः, 
+
+
+[[P205]]
+
+उपदेशं कृत्वा, "इदं ते नातपस्काय (नाभक्ताय कदाचन । न चाशुश्रूषवे वाच्यं न च मां योऽभ्यसूयति ॥" (गी॰ १८.६७))
+इत्य् उक्तवान् इवानुतपति । अवदम् इति --- द्रौपदी-केश-विकरणं दृष्ट्वा कर्तव्यम् अपश्यन्न् अवदत्; अर्थ-गौरवं दृष्ट्वा 'हस्तगतं माणिक्यं समुद्रे विसृष्टम्' इति 'भद्रं भद्रम्' इत्य् आह खलु । अथ प्रपत्तिम् अकुर्वतां प्रच्युतिर् एव । माता च पिता च भूत्वा - माता-पितृवत् स्नेही सन् । तद्-वैलक्षण्येन -- एतल्लोके ऽवतरन्न् ईशः -- प्रजायां कूपे पतितायां सह-निष्पतन्ती मातेव संसारे सह-निपत्योद्धरन् । अत्रागत्यावतारे हेतुः कः ? इति चेत् - ईशः -- प्राप्तत्वात् । यद्वा अत्रावतीर्य द्वैराज्य-निवर्तनाद् ईशो जातः । मणि-वर्णो मत्-स्वामी -- स्व-विग्रह-सौन्दर्यं प्रदर्श्य मां विषयान्तरान् निवर्त्य, स्व-शेषित्वं प्रदर्श्य, मम शेषत्वं स्थिरीकृतवान् । माता पिता च भूत्वैतल्लोके ऽवतरत् मणि-वर्णो मत्-स्वामी ईशः, त्वम् अहं च एवम् तिष्ठावश् चेद् इतः परम् अन्यत् किंचिद् रोग-सम्बन्धं न घटयेत्, हृदया ऽवदम् - 'सत्यं सत्यम्' [^10_6_2] इत्य् उक्त-प्रकारेण इदं सत्यम् ॥ ६ ॥
+
+[^10_6_2]: भारते ।
+
+</details>
+
+<details><summary>हिन्दी - ६</summary>
+
+भावार्थ — हे मन ! यदि हम अपनी अयोग्यता का अनुसन्धान कर उन्हें न छोड़ें, तब प्रभु हमें कभी नहीं छोड़ेंगे; यह इस गाथा से बता रहे हैं ।
+
++ हे मन ! यदि तुम और हम दोनों, इसी प्रकार निषेध के बिना प्रभु के अभिमुख बने रहेंगे, तब माता और पिता के समान स्नेह करने वाले, इस लोक में अवतार लेकर भक्तों का उद्धार करने वाले, नीलमणि के सदृश हमारे स्वामी, आगे कभी किसी प्रकार का दुःख, हमें नहीं देंगे, यह मैं सत्य कह रहा हूँ ॥ ६ ॥
+
+</details>
+</details>
+
+<details><summary>ईडु (Rangaswami en)</summary>
+
+**1.10:6. The Lord Śrīman Nārāyaṇa will not leave His devotees**
+
+**Transliteration**
+
+> “Nīyum nāṉumin nērniṟkil mēlmaṟṟōr  
+> nōyum cārkoṭāṉ neṅcamē! coṉṉēṉ  
+> tāyun tantaiyu māyiv vulakiṉil  
+> vāyum īcaṉ maṇivaṇṇaṉ entaiyē”.
+
+**Verbal Translation**
+
+Nīyum: you and; nāṉum: and I; innērniṟkil: stand before; mēl: in future; maṟṟu: anything else; ōr nōyum: any sickness; cārkoṭāṉ: enter us anymore; neṅcamē!: Oh! Heart; coṉṉēṉ: just I tell you; tāyum: the mother; tantaiyumāy: and the father; ivvulakiṉil: in this worlds; vāyum: protects; īcaṉ: the Lord; maṇivaṇṇaṉ: the blackish gem hued Lord; entaiyē: the master.
+
+**Translation**
+
+> ‘O Heart, the blackish gem hued Lord, the master protects all the worlds like father and mother.  
+> When you and I stand before Him thus, in future, He shall not let sickness enter us anymore, just I tell you!’.
+
+**1.10:6.1. Introduction: The Lord Śrīman Nārāyaṇa is easily approachable**
+
+In this stanza, the heart of Nammāḻvār observed him, ‘the Lord Śrīman Nārāyaṇa, who is easily approachable, at any cost will not leave us’[^1_10_37]. The Āḻvār responded his heart, ‘though we do not leave Him with [[P207]] the thinking of our disqualification and expecting His help, he wouldn’t leave us’.
+
+[^1_10_37]: The Commentator, by thinking of the Āḻvār’s words, ‘when you and I stand before Him thus, in future, He shall not let sickness enter us anymore’, aptly places his introduction to this stanza.
+
+**1.10:6.2. Commentary**
+
+**1.10:6.2.1. The Lord, out of His graciousness keeps His devotees with Him**
+
+‘When you and I’. The Āḻvār said his heart, ‘you, who went behind the Garuḍāḻvār to search the Lord and me, who have you as my assistance’. ‘Stand before Him’. It denotes the status of Āḻvār that, since we are remaining without excluding Him and having the mind to enjoy the phala of His eternal association. In another way also the phrase shall be commented to codify the intended status of the Āḻvār and his heart. As asseverated, ‘better that I should be riven in twain, but, bend O never will. This is my native fault and nature is incapable of being overcome’[^1_10_38], if the Āḻvār and his heart do not have the above quoted thinking of, ‘we will not worship the Lord’. ‘Thus, in future, He shall not let sickness enter us anymore’[^1_10_39]. In this context, the Āḻvār professed the truth that, the Lord will protect all His devotees from the following five kinds of diseases. As the first, the Lord wouldn’t permit His devotee to leave Him with the thinking of his lowliness and leaving Him. As the second, the Lord wouldn’t permit His devotee to leave Him by getting ulterior benefits from Him. As the third, though the devotee leaves the Lord with the thinking of himself as disqualified to approach Him, He wouldn’t permit the devotee to leave Him. As the fourth, though the devotee pursues the other means like the karma, jñāna, bhakti yogas, He wouldn’t permit the devotee to leave Him. As the fifth, He wouldn’t permit His devotee to leave Him because of the devotee’s status of reaping the result of previous sins, which he earned in his past births. So, the Lord with all His merciful attributes always keeps His devotees with Him only.
+
+[^1_10_38]: See the reference 131 of the third decade.
+
+[^1_10_39]: The Commentator properly comments the Āḻvār’s averment, ‘He (the Lord) shall not let sickness enter us anymore’.
+
+**1.10:6.2.2. Nammāḻvār conveys his heart about the Lord Śrīman Nārāyaṇa**
+
+‘O Heart, just I tell you!’. The announcement is commented in the following three ways of Āḻvār’s exposition to his heart about the subject matter of the Lord. The first explanation follows. The dignity of Āḻvār is compared with the Tirukkōṭṭiyūr Nambi[^1_10_40], who maintained the [[P208]] confidentiality of subject matter of the Lord from others. It is because, Śrī Rāmānuja went to Tirukkōṭṭiyūr Nambi for 18 times and after getting his vow of not telling the subject matter to others, Nambi elucidated the meaning of caramaśloka to him. So, at the first, the Āḻvār didn’t tell the subject matter of the Lord to his heart. As the Lord Kṛṣṇa said Arjuna, ‘this instruction should never be explained to those who are not austere or to those who are not devoted. It should also not to be spoken to those who are averse to listening (to the spiritual topics) and especially not to those who are envious of me’[^1_10_41], after the Āḻvār pointed out the subject matter of the Lord to his heart, he regrets for it. The second commentation follows. The Āḻvār’s situation is compared with that of the Lord Kṛṣṇa. That is, after witnessing the Draupadī’s pitiful condition of loosened hair, revealed the caramaśloka to Arjuna. But, after explaining the śloka, the Lord, by thinking of the greatness of it, He further thought as, ‘Oh! I have thrown the precious gem into the ocean’ and repeated as, pataṇ pataṇ ‘alas! alas!’[^1_10_42]. The third expression follows. The Āḻvār said to his heart, ‘Oh! Heart, I have told you about the valuable subject matter only, but, if somebody is not having faith in this matter, out of it, he wouldn’t get any kind of benefit’. Apart from these, to this assertion, ‘Oh! Heart, just I tell you’, there is also another kind of interpretation. That is, the Āḻvār said to his heart as, ‘Oh! Heart, the blackish gem hued Lord, the master protects all the worlds like father and mother. When you and I stand before Him thus, in future, He shall not let sickness enter us anymore, just I tell you!’. It is also commented in a different way that, as claimed, ‘this is truth, this is truth’[^1_10_43], the Āḻvār, after conveying the subject matter to his heart, he further adds as, ‘this subject matter is the absolute truth’.
+
+[^1_10_40]: To the Āḻvār’s utterance, ‘Oh! Heart, just I tell you!’, the Commentator properly commented.
+
+[^1_10_41]:
+    > “Idam te nātapaskāya nābhaktāya kadācana/  
+    > na cāśuśrūṣave vācyam na ca mām yoabhyasūyati//”  
+    > — *Bhagavad Gītā* 18:67.
+
+[^1_10_42]: The phrase, ‘pataṇ pataṇ’ indicates the sorrowful situation.
+
+[^1_10_43]: ‘Satyam satyam’ is the testimony of [[Viyāsa Bhagavan|Vyāsa Bhagavān]]. The gist of the śloka is, ‘there is no other śāstra greater [[the|than the]] Veda, like that, there is no other God greater [[the|than]] Keśava, this is truth, truth and truth again’. Vide: Bhagavadviṣayam vol. 1B, (1999), op.cit., p. 997 & Purushothama Naidu (2012), vol.I, p.359.The intended meaning shall be derived out of the consolidating the references numbers 40, 41, 42 and 43.
+
+**1.10:6.2.3. The Lord as the master takes the avatāras to maintain His supremacy**
+
+The declaration, ‘Oh! Heart, the blackish gem hued Lord, the master protects all the worlds like father and mother’ is further commented in a different direction. ‘Like father and mother’. The Lord’s protection of His devotee is greater than the father and mother, who take care of their children. ‘The master protects all the worlds’. If a child falls [[in to|into]] the well, the mother also jumps into the same well and protects her child. Like that, the Lord also jumps into the samsāra and protects the jīvātmas of the world. [[P209]] ‘The master’. Since the Lord is the rightful master to be attained by the jīvātmas, He takes the avatāras within the ocean of the samsāra. It shall be commented in another way also. The Lord takes the avatāras within the material world to eliminate the lordship of others and out of it, He maintained His supremacy. ‘The blackish gem hued Lord, the master’. The Lord, by showing His beautiful divine form to the Āḻvār, eliminated his material aspirations. At the same time, the Lord by showing His holistic excellences as Śeṣa ‘master’ to the Āḻvār established his śeṣitva ‘servitude’ towards Him. To explicit this fact only, Nammāḻvār praises the Lord as, ‘the master’.
+</details>
+</details>
+
+<details><summary>कुम्भकोणाण्डवऩ्</summary>
+
+६-नीयुम् नाऩुम् इन्नेर् निऱ्किल्-तायुम् तन्दैयुमाय् इव्वुलगिल् वाऴुमीसऩ् - मादा पिदाक्कळ् पोल् इन्द उलगिल् पलिक्कु मीच्वरऩ् कुऴन्दै किणऱ्ऱिल् विऴुन्दाल् ऒक्कक् कुदिक्कुम् मादावैप् पोले संसारत्तिले वन्दु नम्मै ऎडुप्पवऩ् नमक्कु वगुत्त ईच्वरऩ् मणिवण्णऩ् ऎन्दैये नीलमणि पोऩ्ऱ वर्णत्तैयुडैयवऩ् तऩ्वडिवऴगैक् काट्टि ऎऩ्ऩै निलै 'निऱुत्तियवऩ् ''इन्नेर् निऱ्किल्” नीयुम् नाऩुम् इन्द आबिमुक्यत्तिले निऱ्किल् इदे मादिरि पगवत् विषयत्तिल् ईडुबट्टु निऩ्ऱाल् ऎऩ्ऱबडि। मेल् मऱ्ऱोर् नोयुम् सार्गॊडाऩ् मेलुळ्ळ कालत्तिलुम् ओर् वियादियै सेरवॊट्टाऩ् पगवाऩैप्पिरित्तु वैक्कुम् वियादियै "नम्मिडम् वरवॊट्टाऩ्। मुऩ्बु पण्णिऩ पाव पलम् अनुबविक्कविट्टुक् कॊडाऩ्। विषयप्रवणऩाग विट्टुक् कॊडाऩ् प्रयोजऩान्दरङ्गऩिल् आसैयै उण्डुबण्णि विट्टुक् कॊडाऩ्। अयोक्यऩॆऩ्ऱु अगलविडाऩ् नॆञ्जमे सॊऩ्ऩेऩ्। उत्त्रुत्य पुजमुच्यदे ऎऩ्बदुबोल् नाऩ् सॊऩ्ऩदु सत्यम् ऎऩ्गिऱार्। तिरुक्कोट्टियूर् नम्बियैप्पोल् पगवत् विषयम् पिऱर् अऱियलागादु ऎऩ्ऱुबोल् इवर् इरुप्पदु। तिरौबदि कुऴल् विरित्तुक् किडप्पदैप्पार्त्तु सॆय्वदु काणामल् उबदेसित्तु, पिऩ्बु कैप्पट्ट माणिक्कत्तैक् कडलिले पोट्टोम् ऎऩ्ऱु पदण् पदण् ऎऩ्ऱाऩ् । पिऩ्बु “इदम् ते नादबस्काय” ऎऩ्ऱवऩैप्पोल् पडुगिऱार्। सत्यम् स्त्यम् ऎऩ्गिऱबडि इदु मॆय् ऎऩ्गिऱार्।
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः</summary>
+
+तुञ्जुम्बोदुम् विडादु तॊडरवेण्डुम्। अवऩै अऩुबविक्कविरगाऩ अत्वेषाबि मुक्यादि सम्बत्तुक्कळै अवऩ् अळिप्पाऩ् ऎऩ्ऱार् कीऴ्, इप्पडि अऩुगूलङ्गळै अळित्तालुम् पुण्यबाबमिच्रराऩ नमक्कु अर्त्तगामादिगळागिऱ प्रदिगूलङ्गळुम् वरुमागैयाल् अदऩाल् अवऩ् नम्मै विडुप्पडियामॆऩ्ऩ, प्रदिगूलङ्गळैयुम् कॊडाऩॆऩ्गिऱार् -  
+६ नीयुम् नाऩु मिन्नेर्निऱ्किल् मेल् मऱ्ऱोर्  
+नोयुम् सार्गॊडाऩ् नॆञ्जमे सॊऩ्ऩेऩ्।  
+तायुम् तन्दैयुमाय् इव्वुलगिऩिल्  
+वायुमीसऩ् मणिवण्णऩॆन्दैये। (१०५)  
+नॆञ्जमे - मऩमे!  
+नी उम् नाऩ् उम् - नामिरुवरुम्  
+इ नेर् निऱ्किल् - अवऩै विडलागादॆऩ् ऱिरुन्दाल्  
+वायुम् - मूऴ्गिऩ वरै यॆडुक्क अवदरित्त  
+ईसऩ् - ईच्वरऩुम्  
+मणिवण्णऩ् - नीलरत्ऩम् पोऩ्ऱवऩुम्  
+ऎन्दै - स्वामियुमाऩवऩ्  
+मेल् - अदऱ्कुप् पिऱगु  
+ताय् उम् तन्दै उम् आय् - ऎप्पोदुम् तायागवुम् अप्पऩागवुमिरुन्दु  
+इ उलगिऩिल् - संसारक् कडलिले  
+मऱ्ऱु ओर् नोय् उम् - वेऱु नोय् ऒऩ्ऱुम् (कर्म  
+क्रोदादिगळै)  
+सार् कॊडाऩ्। - सारच् चॆय्याऩ्।  
+सॊऩ्ऩेऩ्। - इदु सत्तियम्।  
+अत्वेष-आबिमुक्याऩुबवादिगळ् वन्दबोदुम्-अहङ्गारममगारङ्गळ् पुगादबडि पार्क्कवेण्डुम्, ऒरुवगै आबत्तुम् नेरामलिरुक्क वेण्डुम्, नाम् अवऩै विडलागादॆऩ्ऱ नेरिले नाम् सेर्न्दु निऩ्ऱोमागिल्, अवऩ् नम्मै, विडाऩ्। अर्त्तगामङ्गळिल् नोक्कुप् पोऩ्ऱ वियादिगळै नम्मिडम् अण्डवॊट्टाऩ्। 'बहवो मे नानात्ययाः कामाः, व्याधिभिः प्रतिपूर्णोऽस्मि' ऎऩ्ऱु उबगोसलऩ् उबनिषत्तिले आसार्यबत्ऩियिऩिडम् विज्ञाबऩम् सॆय्दबडि पलवगैक् कामङ्गळे वियादिगळागुम्। अवऱ्ऱैच् चारविडाऩ्। अप्पडियिरुप्पदऱ्कुक् कारणमॆऩ्ऩवॆऩिल्-अवऩ् ऎप्पोदुमे तायैप् पोल् नमक्कु प्रियङ्गळै अळिक्कवुम्, तन्दैयैप् पोल् हिदङ्गळै अळिक्कवुम् नोक्कुळ्ळवऩ्। तायुम् तन्दैयुमाऩबडियाले ऎदु प्रियमायिरुन्दु हिदमायुमिरुक्कुमो अदैच् चॆय्गिऱवऩ्। अन्द कुणमुळ्ळवऩाऩबडियालेये, (निषद्वरदीर्घिकानिपतितनिजापत्यादित्सावतीर्णपितृक्रमात्) सेऱु निऱैन्द किणऱ्ऱिले विऴुन्द कुऴन्दैयै ऎडुक्कक् किणऱ्ऱिल् कुदित्त तन्दैयैप् पोल् नम्मै मेल् कॊण्डुवर इङ्गु अवदारमुम् सॆय्गिऱाऩ्। वन्द इडत्तिल् तऩदु वल्लमै कुऩ्ऱामल् ऎल्लाम् सॆय्य सक्ति वाय्न्दवऩागवे इरुक्किऱाऩ्। अर्त्त कामङ्गळिले ईडुबट्ट नम्मैत् तऩ् पक्कलिलिऴुक्कत् ताऩे विलैयुयर्न्द नील रत्ऩम् पोऩ्ऱु, कोबिगळैक् कवर्न्दाऱ्पोल् कॊळ्ळक्कूडिय वडिवऴगुमुडैयऩागिऱाऩ्। इप्पडि अवऩ् मुयल्वदऱ्कु अवऩ् स्वामियायिरुप्पदे कारणम्। इत्तगैयवऩ् ऒरु नोयुम् सारक्कॊडाऩ्। आगवे विडाऩॆऩ्ऱबडि।  
+इन्नेर्। 'तुञ्जुम्बोदुम् विडादु' ऎऩ्ऱु कीऴ्च्चॊऩ्ऩ निलै। अप्रदिषेदम् - अदावदु तडुक्कामलिरुक्कै ऎऩवुमुरैप्पर्। मऱ्ऱु। ऎम्बॆरुमाऩोडु पाह्य सम्च्लेषमिल्लैये ऎऩ्ऱुम्, ओर् अऩुबवमिरुन्दालुम् अवऩ् विषयमागवे मऱ्ऱोर् अऩुबवमिल्लैये ऎऩ्ऱुम् क्लेसप्पडुवदु पोऩ्ऱ पगवत् विषय पूर्त्तियिल्लामैयालाम् नोयिरुन्दालुम्, अदैविड वेऱाऩ विषयप् पऱ्ऱु पोऩ्ऱ नोयिल्लै ऎऩ्ऱबडि। सार्गॊडाऩ्। सारवॊट्टाऩ् अणुगवॊट्टाऩ्। इऩि, सार् ऎऩ्ऱदु इडमाय्, नोयुम्-नोय्क्कु, सार्गॊडाऩ्- इडम् अळिक्क माट्टाऩ् ऎऩ्ऩलुमाम्। सॊऩ्ऩेऩ्, 'सत्यम् सत्यम् पुनः सत्यम्' सत्यम् सत्यम् पुन: सत्यम्' ऎऩ्ऱबडि अऱुदियिडुगिऱेऩ् ऎऩ्ऱबडि। मणिवण्णऩ्-मणियैप्पोल् ऎडुत्तु आळुम्बडि सुलबऩाऩवऩ्, अऴगुमुडैयवऩ्। (६)  
+==
+</details>
 </details>
