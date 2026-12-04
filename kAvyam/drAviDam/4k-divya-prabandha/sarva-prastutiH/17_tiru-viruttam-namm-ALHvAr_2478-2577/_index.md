@@ -3,6 +3,10143 @@ title = "+१७ तिरुविरुत्तम्-नम्माऴ्�
 
 +++
 
+<details><summary>Anbil Srinivasan (en)</summary>
+
+*By Anbil Srinivasan (`sadagopan.org`, AV064, English).*
+
+[[P1]] ॥ श्रीः॥  
+श्रीमते रामानुजाय नमः  
+YŒZ
+
+**INTRODUCTION**
+
+Tiruvaaimozhi is a treatise on NammAzhvAr's enjoyment of the auspicious qualities of the Lord, SrIman nArAyaNa. SwAmi Desikan has shown the quality of the Lord as revealed in every verse in this work, in his dramidopanishad tAtparya ratnAvaLi and dramidOpanishad sAram. Those who have studied Tiruvaaimozhi along with these two Sanskrit works of SwAmi Desikan would have had a glimpse of the depth of the AzhvAr's enjoyment of the Lord's guNa's.
+
+Swamy NammAzhwAr's four divya Prabhandhams include Thiruviruttham, ThiruvAsiriyam , Periya ThiruvandhAthi and ThiruvAimozhi. Swamy Desikan was a keen student of Dhivya Prabhandhams in general and Swamy NammAzhwAr's ThiruvAimozhi in particular. Swamy Desikan blessed us with a summary of the Bhagavath GuNAnubhavams of Swamy NammAzhwAr in ThiruvAimozhi through his two scholarly Sanskrit Sri Sookthis: DramidOpanishad Saaram and Taathparya RathnAvaLi. Swamy NammAzhwAr's other three Prabhandhams also celebrate Bhagavath GuNAnubhavam although there are no studies on them to the best of our knowledge.
+
+When this author went through the verses of Tiruviruttam with help of commentaries available, he got some ideas about the Lord's guNa experienced [[P2]] by Sri NammAzhwAr in each of them. These findings shaped into this write-up which is before you. While many of the verses directly throw light on the Lord's qualities, some, however, do so indirectly.
+
+The author humbly presents this contribution with a view to sharing his experience with all. It has been arranged in the order of the verses of Tiruviruttam, giving the particular quality of the Lord highlighted in the verse, followed by the relevant passage from the original verse, within quotes. To help those not familiar with the Tamil language, a gist in English is given below the verse’s line (s).
+
+dAsan Anbil S. Srinivasan [[P4]] Parankusa nayaki thirukkolam - thanks SrI Kannan rajagopalan [[P5]] The Lord's auspicious qualities or His graceful action as shown in the Verses of Tiruviruttam of Sri NammAzhvAr: 1. The Lord's compassion for His devotees makes Him to take births in the mundane world to wipe out the birth-cycle of the devotees.
+
+“पॊय्निऩ्ऱ ञाऩमुम् पॊल्ला ऒऴुक्कुम् अऴुक्कुटम्पयुम्  
+इन्निऩ्ऱ नीर्मै इऩियाम् उऱामै, उयिरळिप्पाऩ्  
+ऎन्निऩ्ऱ योऩिययुमाय्प् पिऱन्ताय् इमैयोर् तलैवा!”  
+
+“poininRa jn~namum pollA ozhukkum azhukkudambum inninRa neermai iniyAm uRAmai, uyiraLippAn enninRa yOniyumAip piRantAi imaiyOr talaivA!”
+
+The AzhvAr addresses the Lord, “Oh the Lord of the devA-s, You took births in all kinds of wombs, in order to prevent us from undergoing hereafter the meanest life in the dirtiest bodies, with wrongful conduct and perverted knowledge”.
+
+2. The Lord has the Lotus Feet to which any one from this world as well as the higher worlds is bound by devotion.
+
+“विण्णाट्टवर् मूमुतुवराम्  
+तॊऴुनीर् इणैयटिक्के अऩ्पयुवुट्टिय वुऴ्कुऴल्...”  
+
+“viNNAttavar mootuvarAm tozhuneer iNaiyadikkE anbuchoottiya soozhkuzhal...”
+
+Besides us, the humans, even the senior most members of the highest worlds, adorn Your Feet lovingly with their heads.
+
+[[P6]] 3. The Lord is pleasant to His devotees, while being destructive to the evil-minded.
+
+“तण्णन्तुऴाय् अऴऱ्पोल् अटुम् चक्करत्तण्णल्”  
+
+“taNNantuzhAi azhaRpOl adum cakkattaNNal”
+
+The Lord holding in hand the Discus, which is refreshing like TuLasi, (a herb, ocymum sanctum) for His devotees, while fierceful to evil-doers. 4. He has the VedA-s as the best authority to know Him
+
+“तऩिनॆञ्चम् मुऩ्ऩवर् पयुळ्ळे कवर्न्ततु” (पयुळ्-करुटऩ्-वेतवटिवऩ्)  
+
+“tani nencam munnavar puLLE kavarntatu” (puL-garudan-vEdavadivan) My heart has been taken away by Garuda, His vehicle. (Garuda is the incarnation of Scriptures.)
+
+5. He is of such kindness as to rush to help without expecting anything in return.
+
+“पऩिप्पयुयल् वण्णऩ्”  
+
+“panippuyal vaNNan”
+
+He is of the nature of dark rainy cloud (which pours cool waters but does not take anything from the earth in return.)
+
+6. He uses the AzhvArs and AchAryas as the Cupid to attract as many devotees as possible. The AzhvArs and AchAryas, being very close to the Lord, by their spiritual knowledge and conduct, attract many disciples who, in turn, become the Lord's devotees.
+
+“पऱवैयिऩ् पाकऩ् मतऩ चॆङ्कोल् नटाविय पुऱ्ऱम् कण्कूर्”  
+
+“paRavaiyin pAgan matana sengOl nadAviya kooRRam kaNdeer”
+
+[[P7]] The Lord, who is the driver of the bird, Garuda, uses Cupid's arrows from which none can escape.
+
+7. They (AzhvArs and AchAryas) are alike the Lord Himself.
+
+“तिरुमाल् कोलम् चुमन्तु”  
+
+“tirumAl kOlam sumantu”
+
+Having the figure of SrIman nArAyaNa 8. The actions and the speeches of the BhAgavtas are just experimental for the services in SrI VaikuNTham.
+
+“काण्किऩ्ऱऩकळुम् केट्किऩ्ऱऩकळुम् काणिल्, इन्नाळ्  
+पाण्कुऩ्ऱनाटर् पयिल्किऩ्ऱऩ, इतॆल्लाम् अऱिन्तोम्  
+माण्कुऩ्ऱमेन्ति तण्मालै वेङ्कटत्तु उम्पर्नम्पयुम्  
+चेण्कुऩ्ऱम् चॆऩ्ऱु पॊरुळ्पटैप्पाऩ् कऱ्ऱ तिण्णऩवे”  
+
+“kANkinRanakaLum kEtkinRanakaLum kANil, innAL pANkunRanAdar payilkinRana, idellAm aRindOm mANkunRmEnti taNmAlai vEngadattu umbarnambum cENkunRam cenRu poruLpadaippAn kaRRa tiNNanavE”
+
+Whatever we see and listen here now from the devotees are only the rehearsals for their roles in SrI VaikuNTham.
+
+9. Our association with them is similar to the one in Sri VaikuNtam.
+
+“तिण् पूञ्चुटर् ऩुति नेमियञ् चॆल्वर्, विण्णाटऩैय  
+[[P8]] वण्पू मणिवल्लि यारे पिरिपवर्ताम्?”  
+
+“tiN pooncudar nuti nEmi amselvar viNNAdanaiya vaN poo maNivalli yArE piribavartAm?”
+
+nEmiyam-selvar-therazhundhur nammazhwar seated under divyadampathithanks SrI Shreyas [[P9]] Who can leave this beautiful, flowering creeper-girl, comparable to Sri VaikuNTham of the Lord with the bright, powerful and sharp Discus in His hand and with full of wealth?
+
+10. The Lord has taken the Tirumala as His resort, in the same form.
+
+“मायोऩ् वटतिरुवेङ्कट नाट”  
+
+“mAyOn vadatiruvEnkada nAda”
+
+Such a wonderful Lord is residing very much in the North TiruvEngatam. 11. He never bears the separation from them (devotees).
+
+“कण्णऩ् विण्णऩैयाय् !  
+पॆरियऩ कातम् पॊरुट्को पिरिवॆऩ,  
+
+“kaNNan viNNanaiyay!
+
+periyana kAtam porutkO pirivena”
+
+Oh! One who is similar to the Lord's Abode of limitless greatness and bliss! Just on my mentioning of the journey I am about to undertake for earning, You are unable to bear even the idea of separation!
+
+12. He is adorned with a pleasant and beautiful TuLasi garland captivating His devotees.
+
+“इतॆल्लाम् इऩवे  
+ईर्किऩ्ऱ चक्करत् तॆम्पॆरुमाऩ् कण्णऩ् तण्णन्तुऴाय्  
+चार्किऩ्ऱ नऩ्नॆञ्चिऩार्”  
+
+“itellAm inavE [[P10]] IrkinRa cakkarattu emperumAn kaNNan taNNantuzhAy cArkinRa nal nenjinAr"
+
+The good mind of mine is devoted to the cool and pleasant TuLasi adorning my Lord, Who is holding a discus which is fierce to the evil-minded. 13. It is unbearable to keep away from Him.
+
+“पार्मुऴुतुम्  
+तुऩिवळर् कातल् तुऴायैत् तुऴावु तण्वाटै तटिन्तु  
+इऩि वळै काप्पवर् आर् ऎऩै ऊऴिकळ् ईर्वऩवे?”  
+
+“pArmuzhutum tunivaLar kAdal tuzhAyait tuzhAvu taNvAdai tadintu ini vaLai kAppavar Ar enai oozhikaL IrvanavE?”
+
+Who will save me from the misery of separation from Him, whose pleasant TuLasi garland is still persisting in my memory?
+
+14. BhAghavatas possess the knowledge and compassion to show us His SrI VaikuNTham.
+
+“नीलच् चुटर्विटुम् मेऩियम्माऩ् विचुम्पूर्  
+तेर्वऩ, तॆय्वमऩ्ऩीर कण्णो इच्चॆऴुङ्कयले?”  
+
+“nIlac chutarvidum mEniyammAn visumboor tErvana, deivamannIra kaNNO icchezhunkayalE?”
+
+Your (Bhagavata's) eyes, which are like healthy fish, remind us of the abode of [[P11]] the Lord, whose body is as bright as a precious bluish stone. 15. Even after the long association, He looks as beautiful as never seen before.
+
+“कटल्कवर्न्त  
+पयुयलोटुलाम् कॊण्टल् वण्णऩ् पयुऩवेङ्कटत् तॆम्मॊटुम्  
+पयलोविलीर्, कॊल्लै काक्किऩ्ऱ नाळुम् पलपलवे”  
+
+“kadal kavarnta puyalOdulAm koNdal vaNNan punavEnkadattu emmodum payalOvileer, kollai kAkkinRa nALum palapalavE”
+
+The Lord, of the Venkata hills, has the colour of the fresh rainy-clouds which have just drawn the water from the sea.
+
+16. When He is with us as long as an age, it appears to be the smallest fraction of a second; when in separation from Him, even the smallest bit of a moment looks like eternity.
+
+“पलपलवूऴिकळायिटुम् अऩ्ऱियोर् नाऴिकैयैप्  
+पलपल पुऱिट्ट पुऱायिटुम् .. .. .. .. .. .. .. .. ..  
+पलपल नाळ् अऩ्पर्पुटिलुम् नीङ्किलुम् याम् मॆलितुम्”  
+
+“palapala oozhikaL aayidum anRiyOr nAzhikaiyaip palapala kooRitta kooRAyidum .. .. .. .. … … .
+
+palapala nAL anbar koodilum neengilum yAm melitum”
+
+The Lady (nAyaki), who has been with her lover and later is separated from him due to fate, speaks to her maid-friend of her inability to bear the separation: “I feel dejected whether my lover is with me or he is away from me; for, when [[P12]] he is with me, even thousands of ages fly like the smallest fraction of a second; when he is separated from me even for a bit of a second, it looks like more than thousands of ages. In both ways I feel miserable.”
+
+17. Even during physical separation, the mind goes after Him.
+
+“इरुळ् पिरिन्तारऩ्पर् तेर्वऴितूरल्”  
+
+“iruL pirindAr anbar tErvazhitooral”
+
+The Lady tells her mind, "Go on the route of the chariot of my lover, who has left me in this darkest night”.
+
+18. The Lord never abandons those who are in touch with Him.
+
+“कण्णऩ् मण्णुम् विण्णुम्  
+कटल्कॊण्टु ऎऴुन्त अक्कालङ्कॊलो?”  
+
+“kaNNan maNNum viNNum kadal kondu ezhunda akkAlankolO?”
+
+The maid-friend tells the Lady (nAyaki), “Please do not worry. This does not look like the time of dissolution, when all the worlds, belonging to the Lord, are swallowed by the raising ocean (praLaya). (She indicates that her lover will never abandon her)
+
+19. He is full of Bliss that kindles such a fervent desire in the minds of devotees who will not be able to bear even the smallest delay in attaining Him.
+
+“चारिकैप् पयुळ्ळर् अन्तण्णन् तुऴायिऱै पुयरुळार्  
+चेरिकैयेऱुम्, पऴि”  
+
+[[P13]] “cArikai puLLar antaNNan tuzhAy iRai kooy aruLAr cEr ikai ERum, pazhi”
+
+Mother of the Lady talks about her daughter, who is in separation from her lover: “He, Who has the fastest bird as His vehicle, doesn't even call my daughter, who is always murmuring, and give her the pleasantly smelling TuLasi from the garland adorning Him. But, she has become the subject matter of gossip in this town”. (She means that her daughter has developed so fervent a love towards Him that she is always murmuring about Him).
+
+20. He is the only One, who has the names and the instruments that will quench the thirst of devotion.
+
+“चिऩ्मॊऴि नोयो कऴिपॆरुन्तॆय्वम्.. .. .. ..  
+.. .. .. .. .. .. .. . .. .. .. . . .. … उलकेऴुमुण्टाऩ्  
+चॊल्मॊऴि मालैयम् तण्णन्तुऴाय् कॊण्टु वुट्टुमिऩे”  
+
+"cinmozhi nOyO kazhiperum deivam .. .. .. .. ulakEzhumuNdAn colmozhi mAlai an taNNantuzhAi kondu coottuminE”
+
+The maid-friend tells the mother of the Lady-love: “The sickness of this Lady, who speaks very little, is concerned about Him, the greatest of the greatest. You should adorn her with His TuLasi garland, uttering the names of the Lord, who had once swallowed all the seven worlds”.
+
+21. Even while in His highest abode, SrIvaikuNtam, the Lord is deeply in love for being easily available in this world.
+
+“विण्णोर्कळ् नऩ्ऩीर्  
+आट्टि अन्तूपम् तरानिऱ्कवे अङ्कु ओर् मायैयिऩाल्  
+[[P14]] ईट्टिय वॆण्णॆय् तॊटुवुण्णप् पोन्तु”  
+
+“viNNOrkaL nannIr Atti andoopam tarA niRkavE angu Or mAyaiyinAl Ittiya veNNai toduvuNNap pOndu”
+
+In SrI VaikuNTham, after giving the Lord a holy bath, the nitya sooris, with the purest and most beautiful garlands in their hands to adorn Him, are offering fragrant incense; during that time, the Lord deceives them for a moment and comes here to eat the butter in the homes of cowherd-women. 22. The Lord has as devotees only those who have the same thoughts and actions like Himself.
+
+“पयुळ्मूळुरुम् कळ्वर्  
+तम्पार् अकत्तॆऩ्ऱुम् आटातऩ तम्मिल् पुटातऩ”  
+
+“puLLoorum kaLvar tam pAr akattenRum AdAtana tammil koodAtana"
+
+The Lord, who is moving on Garuda, never has anything in this world of His that is incompatible to Him. (He does not have anyone and anything not compatible to Him).
+
+23. He takes others too in His control, by attracting their minds through these devotees.
+
+“पयुण्टरीकत्तु अङ्केऴ्  
+वऩमोर् अऩैय कण्णाऩ् कण्णऩ् वाऩ्नाटमरुम् तॆय्वत्तु  
+इऩमोर् अऩैयीर्कळाय्”  
+
+“puNdarIkattu ankEzh [[P15]] vanamOr anaiya kaNNAn kaNNan vAnAdu amrum deivattu inamOr anaiyIrkaLAy”
+
+You are in a way similar to the nitya sooris living in the Abode of the Lord, SrI Krishna with His eyes akin to a lustrous garden full of red lotuses. 24. He wears the fragrant TuLasi garland only for that purpose.
+
+“कळ् ऊरुम् तुऴाय्क्  
+कॊयल्वाय् मलर्मेल्, मऩत्तॊटु ऎऩ्ऩाङ्कॊल् ऎम् कोल्वळैक्के?”  
+
+“kaL Urum tuzhAy koyalvAy malarmEl manattodu ennAmkol em kOl vaLaikkE?”
+
+The mother of the Lady-love says: “What would happen to my daughter wearing beautiful bracelets, whose heart has gone away after the beautiful and fragrant TuLasi garland adorned by the Lord?”
+
+25. There is none who has escaped from that TuLasi.
+
+“नम् कोऩ् उकक्कुम् तुऴाय् ऎऩ् चॆय्यातु इऩि नाऩिलत्ते?”  
+
+"nam kOn ugakkum tuzhAy en ceyyAtu ini nAnilattE?"
+
+What is not achievable for the Tulasi worn happily by our Lord? 26. He is present in TiruvehkA, the holy place which confers benefits after removing all our miseries.
+
+“काल्निलम् तोय्न्तु विण्णोर्तॊऴुम्  
+कण्णऩ् वॆःकावतु अम्पून्-  
+[[P16]] तेऩिळञ्चोलै अप्पालतु, ऎप्-  
+पालैक्कुम् चेमत्ते”  
+
+“kAlnilam tOyntu viNNOr tozhum kaNNan vehkA vatu ampoon tEniLam cOlai appAlatu eppAlaikkum cEmattE”
+
+This is the Lord SrI Krishna's vehkA, where nitya sooris, standing with their legs touching the earth, worship Him; it is situated just adjoining a beautiful and pleasant flower garden, beyond the terrible desert (of all our miseries), conferring bliss on us.
+
+27. He is of so much compassion as to turn even the wicked into the virtuous.
+
+“यामङ्कळ् तोऱु ऎरिवीचुम् नङ्कण्णऩ् अन्तण्णन्तुऴाय्त्  
+तामम् पयुऩैय अव्वाटै ईतो वन्तु तण्णॆऩ्ऱते”  
+
+“yAmangal tORu erivIsum nam kaNNan am taNNanntuzhAyt tAmam punaiya avvAdai ItO vantu taNNenRatE”
+
+That wind, which used to blow heat waves throughout the nights earlier, has now become pleasant, because we are wearing the beautiful and pleasant TuLasi garland of our Lord KaNNan.
+
+28. He is capable of similarly changing even inanimate objects.
+
+“तण्णन् तुऴाय् वळैकॊळ्वतु यामिऴप्पोम्, नटुवे  
+वण्णन्तुऴावि ओर् वाटैययुलावुम्, वळ्वाय् अलकाल्  
+[[P17]] पयुळ्नन्तुऴामे पॊरुनीर्त् तिरुवरङ्का, अरुळाय्  
+ऎण्णम् तुऴावुम् इटत्तु उळवो पण्टुम् इऩ्ऩऩ्ऩवे?”  
+
+“taNNan tuzhAi vaLaikoLvatu yAmizhappOm, naduvE vaNNan tuzhAvi Or vAdai ulAvum, vaLvAy alakAl puL nan tuzhAmE porunIrt tiruvarangA! aruLAy eNNam tuzhAvum idattu uLavO pandum innannavE?”
+
+Oh Lord! You have this SrIrangam which is surrounded by the fast flowing river (KAvEri), with waves so that the birds do not rob it of the conches it is carrying! The cool, pleasant TuLasi robs us of our bracelets; a wind blows in our midst just to rob us of our colour; our mind also becomes restless. Please bless us! Was there such a place ever before?
+
+29. He possesses a lustrous body which makes us to send any inanimate object as a messenger to Him.
+
+“नीलमुण्ट-  
+मिऩ्ऩऩ्ऩ मेऩिप्पॆरुमाऩ् उलकिल् पॆण् तूतु चॆल्ला  
+अऩ्ऩऩ्ऩ नीर्मै कॊलो?”  
+
+“nIlamuNdaminnanna mEnipperumAn ulakil peN tootu cellA annanna nIrmai kolO!"
+
+The Lord has a body, like a lustrous bluish cloud, which is such as to make it impossible for any woman in the world not to send anything as a messenger to Him!
+
+[[P18]] 30. He is having such an Abode which will make any such messenger unwilling to return from there.
+
+The ruler of Srivaikuntam-Nanganallur Lakshminrusimhan temple perumal
+
+[[P19]] “अऩ्ऩम् चॆल्वीरुम् वण्टाऩम् चॆल्वीरुम् तॊऴुतिरन्तेऩ्,  
+मुऩ्ऩम् चॆल्वीर्कळ् मऱवेऩ्मिऩो, कण्णऩ् वैकुन्तऩोटु  
+ऎऩ्ऩॆञ्चिऩारैक् कण्टाल् ऎऩ्ऩैच् चॊल्लि, अवरिटै नीर्  
+इऩ्ऩम् चॆल्लीरो ‘इतुवो तकवु’ ऎऩ्ऱु इचैमिऩ्कळे”  
+
+“annam celvIrum vaNdAnam celvIrum tozhutirantEn!
+
+munnam celvIrkaL maRavEnminO! KaNNan vaikuntanOdu en nenjinAraik kaNdAl ennaic colli aviridai nIr innam cellIrO ‘ituvO takavu?’ enRu isaiminkaLE”
+
+Oh Birds, flying in the sky! I bow and submit this request to you: Don't leave those who have gone ahead of you! Tell them about my condition and ask them, if they have seen my heart at the side of Sri Krishna Who is ruling SrI VaikuNTham. But you are still not going there. Is it proper? Please tell me. (The Lady is addressing the birds flying in the sky to search for her heart which might have gone to the Lord in SrI VaikuNTham and stayed back there). 31. He has His abode in TiruvEnkatam, which too possesses similar Bliss, as SrI vaikuNtam, and makes the BhAghavatas to rush there.
+
+“अम् पॊऩ् मामणिकळ्  
+तिचैमिऩ् मिळिरुम् तिरुवेङ्कटत्तु वऩ्ताळ् चिमयम्  
+मिचैमिऩ् मिळिरिय पोवाऩ् वऴिक्कॊण्ट मेकङ्कळे”  
+
+“am pon mAmanikaL tisaimin miLirum tiruvEnkadattu vantAL cimayam misai min miLiriya pOvAn vazhikkoNda mEgangaLE”
+
+[[P20]] The clouds, with flashes of lightning, are rushing to the top of the TiruvEnkadam hill standing on a strong base. The hill-top is full of elegant gold and lovely gems spreading brightness all sides.
+
+32. He has such a great compassion as to confer an elegant body, similar to His own, to the devotee who attains Him.
+
+“मेकङ्कळो! उरैयीर्, तिरुमाल् तिरुमेऩियॊक्कुम्  
+योकङ्कळ् उङ्कळुक्कु ऎव्वाऱु पॆऱ्ऱीर्?”  
+
+“mEgankaLO! uraiyIr, tirumAl tirumEni okkum yOgangaL ungaLukku evvARu peRRIr?”
+
+Oh Clouds! How did you get such a body similar to that of TirumAl? Please tell me.
+
+[The Lady-love who is in a state of separation from her lover (the Lord) addresses the clouds].
+
+33. He has taken a vow to destroy the wicked in order to help His devotees to lead their lives.
+
+“तिरुच्चक्करत्ताल् अकल् विचुम्पयुम् निलनुम्  
+इरुळार् विऩैकॆटच् चॆङ्कोल् नटावुतिर्"  
+
+“tirucchakkarattAl agal visumbum nilanum iruLAr vinaikedac chengOl nadAvudir”
+
+You are ruling justly in such a way as to ensure that there is no wicked activity anywhere in the heaven as well as in the earthly world.
+
+[[P21]] 34. He is adorning Himself with the cool and beautiful TuLasi garland only for the sake of His devotees who can also enjoy wearing it.
+
+“उऩतु तण्तार्  
+ततैक्किऩ्ऱ तण्णम् तुऴाय् अणिवाऩ् अतुवे मऩमाय्प्  
+पतैक्किऩ्ऱ मातु...”  
+
+“unatu taN tAr tadaikkinRa taNNam tuzhAy aNivAn atuvE manamAyp pataikkinRa mAdu…”
+
+This Lady is languishing, with her heart ever on Your cool, beautiful and unwithering TuLasi for wearing it herself.
+
+35. The divine gift obtained by the BhAgavathas will be enjoyable for their devotees too.
+
+“उलकळन्त  
+माल्पाल् तुऴाय्क्कु मऩमुटैयार्क्कु नल्किऱ्ऱैयॆल्लाम्  
+चोल्वाऩ् पयुकुन्तु, इतुवोर् पऩिवाटै तुऴाकिऩ्ऱते”  
+
+“ulakaLanta mAlpAl tuzhAikku manamudaiyArkku nalkiRRai ellAm chOlvAn pukuntu itu Or panivAdai tuzhAkinRatE”
+
+This cool breeze is caressing my body with a view to robbing me of the entire TuLasi garland --- of the Lord, Who had once measured all the worlds--- that is normally presented to those who long for it.
+
+36. Unable to bear the misery suffered by His devotees, the Lord destroys even Lanka, in order to [[P22]] protect them.
+
+“इलङ्कैक् कुऴा नॆटुमाटम् इटित्त पिराऩार्”  
+
+“ilangaik kuzhA nedumAdam iditta pirAnAr”
+
+The Lord demolished the tall palaces in Lanka (in order to protect the rest of the world).
+
+37. He has the Feet, which provide support as a close friend to the BhAgavatas who are in the very miserable samsAra world.
+
+“अरुविऩैयेऩ् नॆटुङ्कालमुम् कण्णऩ् नीळ् मलर्प्पातम्  
+परविप् पॆऱ्ऱ”  
+
+“aruvinaiyEn nedunkAlmum kaNNan nIL malarppAtam paravip peRRa”
+
+I, having suffered long due to my past sins, got relief by worshipping the flowery feet of KaNNan.
+
+38. He has the feet, which beautify this world as well as the upper world much earlier, for the sake of His devotees.
+
+“कुटमाटि इम्मण्णुम् विण्णुम् कुलुङ्क उलकळन्तु  
+नटमाटिय पॆरुमाऩ्”  
+
+“kudamAdi immaNNum viNNum kulunga ulakaLantu nadamAdiya perumAn”"
+
+The Lord danced on a pot, walked on the earth, and measured the worlds in such a manner that shook this earth as well as the worlds above. [[P23]] 39. He, the Lord of all the worlds, is capable of doing the same with His beautiful eyes.
+
+“ऎमक्कु ऎल्लाविटत्तवुम् पॊङ्कु मुन्नीर्  
+ञालप्पिराऩ् विचुम्पयुक्कुम् पिराऩ् मऱ्ऱुम् नल्लोर् पिराऩ्  
+कोलम् करियपिराऩ् ऎम्पिराऩ् कण्णिऩ् कोलङ्कळे”  
+
+“emakku ellAvidattavum pongu munnIr jn~AlappirAn visumbukkum pirAn maRRum nallOr pirAn kOlam kariyapirAn em pirAn kaNNin kOlangaLE”
+
+Whatever we see at all sides, are the beautiful creations made by the mere glances of the Lord's eyes, Who is the Lord of this earth; the Lord of the heavens above; the Lord of the virtuous; and the Lord having a dark-bluish beautiful body.
+
+40. That is because of His having SrI and BhU Devis as Consorts.
+
+“ञालप्पॊऩ् मातिऩ् मणाळऩ् .. .. ..  
+.. .. .. ऎम्मै नोक्कुवतु ऎऩ्ऱु कॊलो?”  
+
+“jn~Alappon mAdin maNALan … .. ...
+
+.. .. .. emmai nOkkuvatu enRu kolO?”
+
+When is He, the Consort of SrI and BhUdevi, going to look at me? 41. The Lord has Garuda as His vehicle for rushing to protect His devotees who are in trouble.
+
+“ओङ्कु अचुरर् पॊऩ्ऱुम् वकै पयुळ्ळै ऊर्वाऩ्”  
+
+“Ongu asurar ponRum vakai puLLai oorvAn”
+
+[[P24]] The Lord travels on Garuda bird to destroy the demons, if they rise up with all their strength.
+
+puLLai oorvAn-tirupati garudan 42. For the protection of the BhAgavatas, if Garuda is not available, the Lord will consider His legs alone are enough; in case the legs are also not there, His eyes will be suffice for the job.
+
+“मण्णुम् विण्णुम्  
+ऎऩ्काऱ्कु अळविऩ्मै, काण्मिऩ् ऎऩ्पाऩ् ऒत्तुवाऩ्, ऒरुङ्के  
+[[P25]] मऱिन्तुकिटन्तु अलर्न्त मॆऩ्काल् कमलत् तटम्पोल् पॊलिन्तऩ ऎम्पिराऩ्  
+तटङ्कण्कळे”  
+
+“maNNum viNNum enkARku aLavinmai kANmin embAn otthu, orungE maRintu kidantu alarnta menkAl kamalattadam pOl polintana empirAn tadam kaNkaLE”
+
+The broad eyes of the Lord appeared as though saying, “See, even the broad earth and SrI VaikuNTham together are not a match to the space of my feet!” And they bloomed elegantly like a wide pond full of blossomed lotuses with slender stacks, bent on one side.
+
+(The idea conveyed by this description of the Lord’s eyes, by the Lady-love, is that those eyes can achieve even the impossible. The entire universe combined with the bigger parama-padam look tiny, compared to his broad eyes). 43. His elegant complexion, is similarly beyond our comprehension.
+
+“वण्णम् करियतोर् माल्वरै पोऩ्ऱु .. .. ..यवर्क्कुम्  
+ऎण्णुमिटत्ततुवो ऎम्पिराऩ् ऎऴिल् निऱमे”  
+
+“vaNNam kariyatOr mAlvarai pOnRu .. .. ..yavarkkum eNNumidttatuvO empirAn ezhil niRamE.”
+
+Like a mighty black mountain, can any one comprehend my Lord’s beautiful complexion?
+
+44. His complexion and the form might be known a little, but His excellence cannot be comprehended at all.
+
+[[P26]] “निऱमुयर् कोलमुम् पेरुम् उरुवुम् इवैयिवै ऎऩ्ऱु  
+अऱमुयल् ञाऩच् चमयिकळ् पेचिलुम् अङ्कङ्कॆल्लाम्  
+उऱवुयर् ञाऩच्चुटर्विळक्काय् निऩ्ऱतऩ्ऱि ऒऩ्ऱुम्  
+पॆऱमुयऩ्ऱार् इल्लैयाल् ऎम्पिराऩ् तऩ् पॆरुमैयैये”  
+
+“niRamuyar kOlamum pErum uruvum ivaiyivaiyenRu aRamuyal jn~Anac chamayikaL pEcilum, angangellAm uRavuyar jn~Anac chudarviLakkAi ninRtanRi onRum peRamuyanRAr illaiyAl, empirAn tan perumaiyaiyE”
+
+Those Vedic traditionalists who obtained their knowledge through righteous means, may be able to describe, in a small way, the tinge of His body, the unique embellishment, His name and form. All these descriptions may match a little here and there; but, even they might acquire the highest knowledge. But none is there who has made an attempt so far to measure His elegance, which has no parallel.
+
+45. Even if the Lord blesses one devote, the benefit will, however, cover all his generations to come.
+
+“पॆरुङ्केऴलार् तम् पॆरुम्कण् मलर्प् पयुण्टरीकम् नम्मेल्  
+ऒरुङ्के पिऱऴवैत्तार् इव्वकालम्, ऒरुवर् नम्पोल्  
+वरुङ्केऴ्पवर् उळरे? तॊल्लै वाऴियम् वुऴ्पिऱप्पयुम्  
+मरुङ्के वरप्पॆऱुमे, चॊल्लु वाऴि मट नॆञ्चमे!”  
+
+“perunkEzhalAr tam perum kaN malarp puNdarIkam nammEl orunkE piRazhavaittAr ivvakAlam, oruvar nampOl varum kEzhpavar uLaE? tollai vAzhiyam soozh-piRappum [[P27]] marunkE varap-peRumE, sollu vAzhi mada nenchamE!”
+
+Oh, the innocent mind! This time, it will not be easy to save this world, for that mighty Lord VarAha! He has turned His big lotus-like eyes on me. Is there any one else like me? I have lived very long with Him. Can the misery of rebirths ever come near me? Speak!
+
+46. The Lord has many auspicious qualities which will make those who have attained Him, to remain with a determined mind, having no thought of leaving Him ever.
+
+“अप्पॊऩ् पॆयरोऩ्  
+तटनॆञ्चम् कीण्ट पिराऩार् तमतटिक् कीऴ्विटप् पोय्,  
+तिटनॆञ्चमाय् ऎम्मै नीत्तु इऩ्ऱुताऱुम् तिरिकिऩ्ऱते”  
+
+“appon peyarOn tadanencam keeNda pirAnAr tamatadik keezh vidappOi, tidanencamAi emmai neettu inRu tARum tirikinRatE.”
+
+I sent my heart as a messenger to the feet of the Lord Who had easily broken the hard chest of the demon, HiraNya. It also rushed there with determination. But, it has abandoned me who sent it as a messenger, and till now, it is very happily following Him wherever He goes.
+
+47. The Lord has such good qualities which will make the devotees to enjoy Him without any break. In case a break occurs, even friendly objects will appear to be inimical to them.
+
+“तिरिकिऩ्ऱतु वटमारुतम् तिङ्कळ् वॆन्ती मुकन्तु,  
+चॊरिकिऩ्ऱतु अतुवुमतु, कण्णऩ् विण्णूर् तॊऴवे,  
+चरिकिऩ्ऱतु चङ्कम्, तण्णन्तुऴाय्क्कु वण्णम् पयलै  
+विरिकिऩ्ऱतु मुऴुमॆय्ययुम्, ऎऩ्ऩाङ्कॊल् ऎऩ् मॆल्लियऱ्के?”  
+
+[[P28]] “tirikinRatu vadamArutam tingaL ventee mukantu, sorikinRatu atuvum athu, kaNNan viNNoor tozhavE, sarikinRthu changam, taNNam tuzhAikku vaNNam payalai virikinRatu muzhu-meyyum, en enAngkol en melliyaRkE?”
+
+The hot northern breeze blows. The Moon, which is usually pleasant, pours cinders. It is the same as that (the hot air from the north). All these happen to my gentle daughter who could not get fulfilled her wish to continuously worship, without any break, the Paramapadam, the Abode of Krishna; with the result, her bracelet made of conches slips from her hand; Her desire for the pleasant TuLasi garland of the Lord has not been materialized; and so, the golden tinge of her entire body has turned black. What will happen to my girl? (This is the worry of the mother of the Lady-love of the Lord).
+
+48. The Lord gives the full enjoyment to the devotees who are happily experiencing His auspicious qualities, so that their minds do not go after anything else.
+
+“मॆल्लियल् आक्कैक् किरुमि कुरुविल् मिळिर्तन्तु आङ्के  
+चॆल्लिय चॆल्कैत्तु उलकै ऎऩ् काणुम्? ऎऩ्ऩालुम् तऩ्ऩैच्  
+चॊल्लिय वुऴल् तिरुमालवऩ् कवि यातु कऱ्ऱेऩ्?  
+पल्लियिऩ् चॊल्लुम् चॊल्लाक् कॊळ्वतो उण्टु पण्टुपण्टे”  
+
+“melliyal Akkaik kirumi kuruvil miLir-tantu AngE chelliya chelkaittu ulakai en kANum? ennAlum tannaic cholliya soozhal tirumAlavan kavi yAtu kaRREn?
+
+Palliyin chollum chollAk koLvathO uNdu paNdu paNdE”
+
+The slender worm, born in the wound, stays there itself. It is its nature. How it [[P29]] will be aware of the world? It will not. Similarly I am placed. The Consort of Lakshmi cleverly got me sung about Himself. How do I know about His clever words? The chirp of the lizard is considered as an omen since long. Isn’t it? 49. He Himself is used to enjoy again and again the same experience of the devotees.
+
+“पॆरुमाऩ् मतुवुतऩऩ् तामोतरऩ्  
+उण्टुम् उमिऴ्न्तुम् कटाय मण्णेर् अऩ्ऩ ऒण्णुतले”  
+
+“perumAn madhusoodanan dAmOdaran uNdum umizhntum katAya maNNEr anna oNNutalE”
+
+You have the bright beautiful face, similar to that of the world which was saved by the Lord, by swallowing it at the time of the deluge and bringing it out, at the end of the deluge. He is the Over-Lord and also named as Madhu-soodanan and DAmOdaran. (The Lady-love is addressed by her maid-friend). 50. In the matter of enjoying, He shows the similar urgency as His devotees.
+
+“ऒण्णुतल् मामै ऒळि पयवामै विरैन्तु नन्तेर्  
+नण्णुतल् वेण्टुम् वलव कटाकिऩ्ऱु”  
+
+“oNNutal mAmai oLi payavAmai, virainthu nam tEr naNNutal vENdum valava! kadAka inRu.”
+
+Oh, Charioteer! Our chariot should be driven now in such a speed as to reach there, before the golden colour of my lady-love’s body turns into green. (This is uttered by the lover to his charioteer).
+
+[[P30]] 51. For that sake, He will exert Himself even to churn an ocean using a mountain as a staff.
+
+“मलैकॊण्टु मत्ता अरवाल् चुऴऱ्ऱिय मायप्पिराऩ्  
+अलैकण्टु कॊण्ट अमुतम्”  
+
+“malai-koNdu matthA aravAl suzhaRRiya mAyappirAn alai-kaNdu koNda amudam”
+
+mAyappirAn - (Artwork - thanks: Sou. Chitralekha)
+
+[[P31]] Using the mountain (Manthara Mountain) as the churning-rod and the snake (vAsuki) as the rope, the Lord, Who had immense strength, churned the ocean (Milky Ocean) and took the nectar from it. (Here it is implied that the Lord got the nectar after the great effort for the gods and not for Himself. Similarly, He will labour hard for His devotees).
+
+52. In the churning process, He got SrI, His Consort.
+
+“अलर्वाय् मऴैक्कण् मटन्तै अरवणै एऱ”  
+
+“alarvAi mazhzikkaN madanthai arvaNai ERa”
+
+SrI, who lives in the lotus and is with delightful looks, gets on to the Lord’s Serpent-bed (of AdishEShan, in the middle of the Milky Ocean). 53. He is of such great excellence as to make every thing connected with Him to provide the same bliss as His.
+
+“तॆय्वत् तण्णन् तुऴाय्त्  
+तारायिनुम्, तऴैयायिनुम् तण् कॊम्पतायिनुम् कीऴ्  
+वेरायिनुम्, निऩ्ऱ मण्णायिनुम् कॊण्टु वीचुमिऩे”  
+
+“deivat taNNan-thuzhAit thArAyinum, thazhayAyinm, thaN-kombathAyinum, keezh vErAyinum, ninRa maNNAyinum koNdu veesuminE.”
+
+Please fan me with His pleasant TuLasi garland, or its leaves, or its stem, or its root, or even the soil on which it stood.
+
+54. Even though He is in the highest position, He will not hesitate to do the meanest acts for the [[P32]] sake of His devotees.
+
+“नॆय्तॊटुवुण्टु  
+एचुम्पटियऩ्ऩ चॆय्ययुम् ऎम् ईचर् विण्णोर् पिराऩार्.”  
+
+“neythodu vuNdu Esumpadi anna cheyyum em Isar viNNOr pirAnAr.”
+
+Lord of nithyasuris- thanks SrI Satakopa tatachar [[P33]] He is our Lord, also the Lord of nitya sooris of SrI VaikuNTham, Who did reproachable acts like stealing and eating the butter with His own hands, in the cowherd-colony here.
+
+55. He considers that only by such acts His high Abode acquires dignity.
+
+“एऩमॊऩ्ऱाय् मण्तुकळाटि वैकुन्तम्”  
+
+“Enam onRAy maN thukaL Adi vaikuntam”
+
+The VaikuNtham belongs to Him, Who took the incarnation as VarAha, enjoyed the mud of the earth.
+
+56. The Lord’s grace is limitless. He provides total bliss to every limb of His devotee in such a way that others are not aware of it.
+
+“वियलिटम् उण्ट पिराऩार् विटुत्त तिरुवरुळाल्  
+उयलिटम् पॆऱ्ऱुय्न्तम्, अञ्चलम् तोऴि, ओर् तण्तॆऩ्ऱल् वन्तु  
+अयलिटै यारुम् अऱिन्तिलर्, अम्पून्तुऴायिऩ् इऩ् तेऩ्  
+पयुयलुटै नीर्मैयिऩाल्, तटविऱ्ऱु ऎऩ् पयुलऩ्कलऩे”  
+
+“viyalidam uNda pirAnAr viduttha tiruvaruLAl uyalidam peRRuyntham, anjalam thOzhi, Or thaN-thenRal vanthu ayalidai yArum aRinthilar, ampoon-thuzhAyin in thEn puyaludai neermai-yinAl thadaviRRu, en pulan-kalanE”
+
+By the exemplary grace of the Lord, Who swallowed the wide worlds into His stomach, we got a place to survive. Hereafter, we will not be afraid of the northern hot air etc. Oh my friend! A pleasant breeze came carrying the sweet honey drops of TuLasi, like rain drops, and fondled my limbs and ornaments, [[P34]] without anyone nearby noticing it.
+
+57. Our minds are being stirred in devotion by Him, as the ocean which was stirred by Him with His own hands to produce the nectar.
+
+“पयुलक्कुण्टलप् पयुण्टरीकत्त पोर्क्कॆण्टै, वल्लियॊऩ्ऱाल्  
+विलक्कुण्टु उलाकिऩ्ऱु वेल्विऴिक्किऩ्ऱऩ, कण्णऩ् कैयाल्  
+मलक्कुण्टु अमुतम् चुरन्त मऱिकटल् पोऩ्ऱु अवऱ्ऱाल्  
+कलक्कुण्ट नाऩ्ऱु कण्टार्, ऎम्मै यारुम् कऴऱलरे.”  
+
+“pulak-kuNdal ap puNdareekattha pOrk-keNdai, valli OnRAl vilakkuNdu ulAkinRu vEl-vizhikkinRana, kaNNan kaiyAl malakkuNdu amudam surantha maRikadal pOnRu avaRRAl kalakkuNda nAnRu kaNdAr, emmai yArum kazhaRalarE.”
+
+On the lotus-like face (of the Lady-love), with beautiful ear-rings, the fish-like twin eyes, separated by the creeper-like nose, appear to be in pain as though pierced by a spear. The eyes look like the stirred ocean which was churned by the Lord with His own hands. ‘No one who is aware of this fact will find fault with me’ (says the Ladylove).
+
+58. He provides the Bliss exceeding the limits of the world and the sky.
+
+“कऴल् तलमॊऩ्ऱे निलमुऴुतायिऱ्ऱु, ऒरु कऴल् पोय्  
+निऴल्तर, ऎल्ला विचुम्पयुम् निऱैन्ततु, नीण्ट अण्टत्तु  
+उऴऱलर् ञाऩच्चुटर् विळक्काय् उयर्न्तोरै इल्ला  
+अऴऱलर् तामरैक् कण्णऩ्, ऎऩ्ऩो इङ्कु अळक्किऩ्ऱते?”  
+
+“kazhal thalam onRE nilamuzhuthAyiRRu, oru kazhal pOi [[P35]] nizhalthara, ellA visumbum niRainthathu, neeNda aNdaththu uzhaRalar jn~Anac-chudar viLakkAy uyarnthOrai illA azhaRalar thAmaraik kaNNan, ennO ingu aLakkinRathE?”
+
+Just one foot of the Lord covered the entire world. The other foot went up and occupied the entire sky. Is there anything left here to measure for the Lord, Who stays in the mighty Paramapadam; Who is like a lamp of knowledge that spreads light everywhere; Who has neither an equal nor a superior; and Whose eyes are like an unfading lotus grown on the muddy land?
+
+59. His Bliss is such that the devotee cannot bear the delay.
+
+“अळप्परुम् तऩ्मैय ऊऴियङ्कङ्कुल्, अन्तण्णम् तुऴाय्क्कु  
+उळप्पॆरुम् कातलिऩ् नीळियवाय् उळ”  
+
+“aLapparum thanmaiya oozhi am kankul, am thaNNam thuzhAykku uLapperum kAthalin neeLiya vAyuLa”
+
+The nights look longer than the measureless life-time of countless Brahmas, because of the growing desire for the pleasant TuLasi of the Lord. (“oozhi” is a measureless time covering the life-time of countless Brahmas' several kalpas).
+
+60. The Lord is anxious to give the Bliss even to those devotees who are not yet qualified for it.
+
+“मुलैयो मुऴुमुऱ्ऱुम् पोन्तिल, मॊय्पूङ्कुऴल् कुऱिय,  
+कलैयो अरैयिल्लै, नावो कुऴऱुम्, कटल् मण्णॆल्लाम्  
+विलैयो ऎऩ मिळिरुम्, कण् इवळ्परमे? पॆरुमाऩ्  
+[[P36]] मलैयो, तिरुवेङ्कटमॆऩ्ऱु कऱ्किऩ्ऱ वाचकमे.”  
+
+“mulaiyO muzhu muRRum pOnthila, moi poonkuzhal kuRiya, kalaiyO araiyillai, nAvO kuzhaRum, kadal maNNellAm vilaiyO ena miLirum, kaN ivaL paramE? perumAn malaiyO thiruvEnkadam enRu kaRkinRa vAchakamE.”
+
+She is yet a child. Breasts have not yet developed; the hair is still very short; the dress does not remain on her waist; the tongue still babbles; the eyes are not yet steady and they look at the earth and the ocean as if they are purchasable objects. But, how is she uttering repeatedly the words, “Is the Tiruvenkata hill the Lord’s abode?”
+
+61. He has the power to hide His immeasurable greatness in His simplicity without showing even a bit.
+
+“वाचकम् चॆय्वतु नम्परमे? तॊल्लै वाऩवर्तम्  
+नायकऩ्, नायकरॆल्लाम् तॊऴुम् अवऩ्, ञालमुऱ्ऱुम्  
+वेयकम् आयिनुम् चोरावकै इरण्टे अटियाल्  
+तायवऩ्, आय्क्कुलमाय् वन्तु तोऩ्ऱिऱ्ऱु नम् इऱैये !”  
+
+“vAcakam ceyvatu nam paramE? thollai vAnavartham nAyakan, nAykar ellAm thozhumavan, jn~AlamuRRum vEyakam Ayinum chOrA vakai iraNdE adiyAl thAyavan, AykkulmAi vanthu thOnRiRRu nam iRaiyE!”
+
+He is the leader of the ancient nitya sooris! He is being worshipped by all the gods! He, our Lord, Who had measured the entire universe without leaving a bit, [[P37]] by merely two steps, has now appeared in our lowest community! Is it possible to describe His simplicity in words?
+
+62. He is lying on the bed of ananthan, only to protect His devotees.
+
+“उऩ् तिरुवरुळाल् अऩ्ऱिक् काप्परिताल्,  
+.......अरवणैमेल् पळ्ळिकॊण्ट मुकिल् वण्णऩे!”  
+
+“un thiruvaruLAl anRik kApparithAl .......
+
+...... aravaNai mEl paLLikoNda mukil vaNNanE!”
+
+Oh Lord of the colour of the dark clouds, who has taken Adi Sesha as His bed! Without Your grace, it is impossible to save (her).
+
+63. He stays put in devotee’s heart.
+
+“कण्णऩ् तिरुमाल् तिरुमुकम् तऩ्ऩॊटुम् कातल् चॆय्तेऱ्कु  
+ऎण्णम् पयुकुन्तु, अटियेऩॊटु इक्कालम् इरुक्किऩ्ऱवे.”  
+
+“kaNNan thirumAl thirumukam thannodum kAthal ceythERku eNNam pukunthu adiyEnodu ikkAlam irukkinRavE.”
+
+The Lord, SrI’s Consort, Who took the incarnation as KrishNa, has entered into the heart of mine who have developed love for His beautiful face and stays with me even now without leaving me!
+
+64. He feels enough if a name of His is uttered to worship Him.
+
+“करुक्काय् कटिप्पवर्पोल्, तिरुनामच् चॊल् कऱ्ऱऩमे.”  
+
+“karukkAi kadippavar pOl, thirunAmac chol kaRRanamE”
+
+[[P38]] As a person who is not able to get the fruit eats the unripe fruit, we have learnt to utter His name to keep ourselves alive, till we get the perfect Bliss. 65. He graces us fully by His beautiful eyes alone.
+
+“उलकमॆल्लाम्  
+मुऱ्ऱुम् विऴुङ्कि उमिऴ्न्त पिराऩार् .. .. .. .. ..  
+.. .. .. .. .. मिळिर्न्त कण्णाय् ऎम्मै उण्किऩ्ऱवे.”  
+
+“ulakamellAm muRRum vizhungi umizhntha pirAnAr .. .. . .. ... ..
+
+.. .. .. .. ... .. miLirntha kaNNAy emmai uNkinRavE”
+
+The Lord, Who swallowed all the worlds entirely and then spat them out, is swallowing us through His eyes!
+
+66. He graces us with such a knowledge (jn~Anam) which even the great yogis acclaim.
+
+“उण्णातु उऱङ्कातु उणर्वुऱुम् ऎत्तऩै योकियर्क्कुम्  
+ऎण्णाय् मिळिरुम् इयल्विऩवाम् ऎरि नीर् वळिवाऩ्  
+मण्णाकिय ऎम्पॆरुमाऩ् तऩतु वैकुन्तम् अऩ्ऩाळ्  
+कण्णाय् अरुविऩैयेऩ् उयिरायिऩ काविकळे.”  
+
+“uNNAthu uRankAthu uNarvuRum etthannai yOgiyarkkum eNNAy miLiRum iyalvinavAm eri neer vaLI vAn maNNAkiya emperumAn thanathu vaikuntham annAL kaNNAy aruvinaiyEn uyirayina kAvikaLE”
+
+[[P39]] The Lady-love who is just like the SrI vaikuNTham of the Lord, the embodiment of the five elements, is worth enjoyable always; her eyes, like the blue lilies, are the very soul of mine who is sinful, are of the nature which is adorable even by the sages who have attained the highest yogic powers by meditating constantly without food and sleep for a long time. (This is the statement of the hero who is enjoying the bliss that is being provided by the beautiful eyes of his lady-love. He compares the bliss to that which is obtained only in SrI vaikuNTham; that bliss is being held in high esteem by all great yogis).
+
+67. He graces us the fitness to live for ever on His TiruvEnkata hill.
+
+“मातवऩ् कोविन्तऩ् वेङ्कटम् चेर्  
+तूवियम् पेटै अऩ्ऩाळ् कण्कळाय तुणै मलरे”  
+
+“mAdavan Govindan vEnkatam cEr thooviyam pEdai annAL kaNkaLAya thuNai malarE”
+
+She is like the beautiful swan which lives taking as its permanent abode in the TiruvEnkata hill of the Lord, Who is known as Maadavan (the Consort of SrI), and as Govinda (the protector of the cows); her eyes appear like lotus-twins. (This is also a statement of the hero who is enjoying for ever the bliss provided by his lady-love.)
+
+68. For the sake of the devotees, He measures the world and makes it equal to SrI vaikuNTham.
+
+“पॊरुकटल्वुऴ्  
+निलम् ताविय ऎम्पॆरुमाऩ् तऩतु वैकुन्तम् अऩ्ऩाय्”  
+
+“porukadal-soozh nilam thAviya em perumAn thanathu vaikunta mannAy”
+
+[[P40]] Oh, you are comparable to the SrI vaikuNTham of the Lord who measured the world surrounded by the ocean with full of high waves.
+
+69. For the sake of those devotees who have a strong faith that the Lord will certainly shower His grace upon them, He takes pleasure in obtaining all the worlds by even resorting to begging.
+
+“पयुवऩियॆल्लाम्  
+नीर् एऱ्ऱु अळन्त नॆटिय पिराऩ् अरुळा विटुमे?”  
+
+“bhuvaniyellAm neer ERRu aLantha nediya pirAn aruLavidumE?”
+
+Won’t the Lord, who got all the worlds on measurement, by begging from MahAbali, grant His grace to us?
+
+70. In order to provide His grace to the devotees by increasing in multiple terms their love, He is wearing the TuLasi garland on His crown.
+
+“वळैवाय्त् तिरुच्चक्करत्तु ऎङ्कळ् वाऩवऩार् मुटिमेल्  
+तळैवाय् नऱुङ्कण्णित् तण्णन् तुऴाय्क्कु वण्णम् पयलै  
+विळैवाऩ्....”  
+
+“vaLaivAyt thiruchakkaratthu enkaL vAnavanAr mudimEl thaLaivAy naRunkaNNit thaNNan thuzhAykku vaNNam payalai viLaivAn .... ”
+
+The pleasant TuLasi garland, adorning the crown of our Lord, Who is holding the sharp discus in hands and staying in SrI vaikuNTham, kindles in me a great longing for Him.
+
+[[P41]] prahladavaradan with thannanthuzhai malai - thanks SrI Diwakar 41 [[P42]] 71. He has kept, in the world itself, those objects that make us think of Him.
+
+“ऊऴिकळाय् उलकेऴुम् उण्टाऩ् ऎऩ्ऱिलम्, पऴङ्कण्टु  
+आऴिकळाम् पऴ वण्णम् ऎऩ्ऱेऱ्कु अःते कॊण्टु अऩ्ऩै  
+नाऴ् इवळो ऎऩ्नुम् ञालमुण्टाऩ् वण्णम् चॊल्लिऱ् ऱॆऩ्नुम्  
+तोऴिकळो ! उरैयीर्, ऎम्मै अम्मऩै वुऴ्किऩ्ऱवे.”  
+
+“oozhikaLAy ulakEzhum uNdAn enRilam, pazham kaNdu AzhikaLAm pazha vaNNam enRERku ahthE koNdu annai nAzh ivaLO ennum, jn~AlamuNdAn vaNNam colliRRu ennum thOzhikaLO! uraiyeer, emmai ammanai soozhkinRavE.”
+
+I did not mention openly the name or the greatness or the job of my Lord, Who rules the Time and Who kept all the worlds in His stomach. But, on seeing a black fruit, when I just mentioned without any intention, that its colour is like that of the ocean, my mother has taken my words very seriously and complains, ‘This girl doesn’t listen to me; she does things on her own with arrogance; and she describes it as the colour of the Lord Who swallowed the world!’ Oh friends! Please clarify why my mother thinks wrongly of me. (“kaLA pazham” -- a small black edible fruit)
+
+72. He has the TuLasi garland which mitigates the insatiable desire that turns even the things like the pleasant crescent moon, into irritable items.
+
+“वुऴ्किऩ्ऱ कङ्कुल् चुरुङ्का इरुळिऩ् करुम् तिणिम्पै  
+पोऴ्किऩ्ऱ तिङ्कळम् पिळ्ळैययुम् पोऴ्क, तुऴाय् मलर्क्के  
+ताऴ्किऩ्ऱ नॆञ्चत्तॊरु तमियाट्टियेऩ् मामैक्कु इऩ्ऱु  
+वाऴ्किऩ्ऱवाऱु इतुवो? वन्तु तोऩ्ऱिऱ्ऱु वालियते”  
+
+“soozhkinRa kankul churunkA iruLin karum thiNimbai [[P43]] pOzhkinRa thinkaL ampiLLaiyum pOzhka, thuzhAy malarkkE thAzhkinRa nenjatth oru thamiyAttiyEn mAmaikku inRu vAzhkinRavARu ithuvO? vanthu thOnRiRRu vAliyathE.”
+
+Leave the beautiful, pleasant crescent moon, which breaks the utter darkness of this night! (Let it break me too!) This moon is irritable and blackens my skin’s colour, when I am suffering lonely because of my mind is obsessed with the thought of the TuLasi garland of the Lord.
+
+73. He possesses the vigorous Discus which will conquer all the seven worlds for the sake a devotee who is mad after Him.
+
+“चुटरटल् आऴिप्पिराऩ् पॊऴिल् एऴळिक्कुम्  
+चाल्पिऩ् तकैमै कॊलाम्? तमियाट्टि तळर्न्ततुवे.”  
+
+“chudar adal AzhippirAn pozhil EzhaLikkum cAlbin thakaimai kolAm? thamiyAtti thaLarnthathuvE.”
+
+This Lady-love feels desperate. Is it the way the Lord, Who has the bright and vigorous Discus (on His hands), to protect the seven worlds? 74. Only for that sake (protecting the Worlds), He is resting on the Milky Ocean; has swallowed the world; lifted the Govardana hill; and has the TuLasi garland on His crown.
+
+“वरुतिरैप् पायल् तिरुनॆटुङ्कण्  
+वळर्न्तुमऱिवुऱ्ऱुम् वैयम् विऴुङ्किययुम् माल्वरैयैक्  
+किळर्न्तुमऱितरक् कीण्टॆटुत्ताऩ् मुटि वुटु तुऴाय्”  
+
+“varuthiraip pAyal thirunedunkaN [[P44]] vaLarnthum aRivuRRm vaiyam vizhunkiyum mAlvaraiyaikkiLarnthum aRitharak keeNdeduthAn mudi choodu thuzhAi.”
+
+He rests on the wavy ocean, closing His beautiful lengthy eyes, but is aware of everything; He swallows the worlds; He also lifted the big hill, turned it upside-down, and held it as an umbrella; and is adorning the TuLasi garland on His crown.
+
+75. He gives such devotees the Bliss of SrI vaikuNTha life in this world itself.
+
+“अम्माऩ् अटियार् निलाकिऩ्ऱ वैकुन्तमो ऩुम् निलैयिटमे?”  
+
+“ammAn adiyAr nilAkinRa vaikunthamO num nilai idamE?”
+
+Is this world Your living place? Or SrI vaikuNTha of the Lord, where live the liberated and the nitya sooris?
+
+76. Only for them (the devotees), He conquered this world by pervading Himself everywhere without leaving even a bit.
+
+“इटम् पोय् विरिन्तु इव्वुलकळन्ताऩ्”  
+
+“idam pOi virindu ivvulaku aLanthAn.”
+
+By pervading everywhere He measured this world.
+
+77. Only for their (the devotees') sake, He made Lanka a battlefield.
+
+“तॆऩ्पाल् इलङ्कै  
+वॆङ्कळम् चॆय्त नम् विण्णोर् पिराऩार्”  
+
+“tenpAl ilankai [[P45]] vengkaLam ceytha nam viNNOr pirAnAr”
+
+He is our compassionate Lord, Who is the Lord of the nitya sooris made Lanka a worst battle-field.
+
+78. For the same purpose (protection of devotess), He killed narakAsura; and cut off the shoulders of BhANAsura.
+
+“नलिययुम् नरकऩै वीट्टिऱ्ऱुम्, वाणऩ् तिण् तोळ् तुणित्त  
+वलिययुम् पॆरुमैययुम् याम् चॊल्लुम् नीर्त्तल्ल”  
+
+“naliyum narakanai veettiRRum, vANan thiN thOL thuNittha valiyum perumaiyum yAm chollum neertthalla.”
+
+We, being the lowest, are not capable of describing fully the valour and greatness of our Lord, Who killed narakAsura who was harming the world; and cut off the shoulders of BhANAsura.
+
+79. He lifts up the devotees constantly worshipping Him with all humility without even an iota of a gap -- over and above even the nitya sooris.
+
+“चीतऩैये तॊऴुवार् विण्णुळारिनुम् चीरियरे”  
+
+“seethanaiyE thozhuvAr viNNuLArilum seeriyarE.”
+
+Those who are always worshipping Him are greater than even those who are in SrI vaikuNTham.
+
+80. He is capable of providing such Bliss, even if one seeks it just by praying Him.
+
+“पारळन्त  
+पेररचे ऎम्विचुम्परचे ऎम्मै नीत्तु वञ्चित्त  
+[[P46]] ओर् अरचे अरुळाय्”  
+
+“pAr aLantha pErarasE! em visumbarasE! emmai neetthu vanchittha OrarasE! aruLai”
+
+Oh the Emperor Who measured the world! Our Lord in SrI vaikuNTha! Oh Lord Who cheated us by detaching us from You! Grant us Your grace! The emperor-arangan in seshavahanam - thanks SrI Sridhar [[P47]] 81. Separation from Him is felt so painful by the devotees, that they cannot be treated without adorning them with the TuLasi garland of the Lord and taking them to His place, the very old ThiruvEngkatam.
+
+“उऱुकिऩ्ऱ कऩ्मङ्कळ् मेलाऩ ओर्प्पिलराय्, इवळैप्  
+पॆऱुकिऩ्ऱ तायर् मॆय्नॊन्तु पॆऱार्कॊल्? तुऴाय् कुऴल्वाय्त्तु  
+उऱुकिऩ्ऱिलर्, तॊल्लै वेङ्कटम् आट्टवुम् वुऴ्किऩ्ऱिलर्  
+इऱुकिऩ्ऱताल् इवळाकम् मॆल्लावियॆरिकॊळ्ळवे.”  
+
+“uRukinRa kanmangkaL mElAna OrppilarAy, ivaLaip peRukinRa thAyar mey nonthu peRAr kol? thuzhAy kuzhalvAy thuRukinRilar, thollai vEngkatam Attavum soozhkinRilar iRukinRathAl ivaLAkam mellAvi erikoLLavE.”
+
+The mother of this Lady-love has not understood what is to be done to treat her for the disease from which she is suffering. Whatever she is doing only increases her pain and not subdues it; perhaps she didn’t get this daughter through much physical effort! She does not adorn her with the TuLasi garland of the Lord; does not think of taking her to the ancient ThiruvEngkata Hill. Her body is becoming weaker and weaker; the painful separation from Him may lead to her death.
+
+82. He is present there (in ThiruvEnkaTam) to give His gracious look at His devotees.
+
+“ऎरिकॊळ् चॆन्नायिऱु इरण्टुटऩे उतयम् मलैवाय्  
+विरिकिऩ्ऱ वण्णत्त ऎम्पॆरुमाऩ् कण्कळ्”  
+
+“erikoL chennAyiRu iraNdudanE udhayam malaivAy virikinRa vaNNattha em perumAn kaNkaL.”
+
+[[P48]] The Lord's eyes look like two bright suns that have just risen above the mountain.
+
+SrI SrinivAsa PerumAL - Thirupathi - Thanks: Sri AMR Kannan [[P49]] 83. He is present there (in TheiruvEnkaTam) to listen to His names being recited by the devotees with their bodies and hearts melting in devotion.
+
+“मुकिल्वण्णऩ् पेर्  
+किळरिक् किळरिप् पितऱ्ऱुम् मॆल्लाविययुम् नैवुमॆल्लाम्  
+तळरिऩ् कॊलो अऱियेऩ्”  
+
+“mukilvaNNan pEr kiLarik kiLarip pithaRRum mellAviyum naivum ellAm thaLairin kolO aRiyEn.”
+
+Her life-breath and the body look weakened, as she is with great difficulty murmuring the names of the Lord, Who is of the colour of dark rainy cloud. 84. He shines more when He is in the crowds of devotees.
+
+“तैयल् नल्लार्कळ् कुऴाङ्कळ् कुऴिय कुऴिविनुळ्ळुम्  
+ऐयनल्लार्कळ् कुऴिय विऴविनुम् अङ्कङ्कॆल्लाम्  
+कैय पॊऩ्ऩाऴि वॆण्चङ्कॊटुम् काण्पाऩ् अवावुवऩ् नाऩ्  
+मैयवण्णा ! मणिये, मुत्तमे ! ऎऩ्तऩ् माणिक्कमे !”  
+
+“thaiyal nallArkaL kuzhAngkal kuzhiya kuzhuvinuLLum aiyya nallArkaL kuzhiya vizhvinum angkangkellAm kaiyya ponnAshi veNcangkodum kANpAn avAvuvan nAn maiyyavaNNA! maniyE, mutthamE! en than mANikkame!”
+
+Oh, Black gem! My Lord, with the brilliance of blue ruby, pearl and gem! I wish to witness You, with the golden Discus and the white Conch in Your hands, in the midst of a big crowd of beautiful girls; or a gathering of virtuous men; or in [[P50]] crowded festivals; or any such flood of people!
+
+85. He has no equal in excellence, because of the prapatthi or surrender resorted to by devotees at His feet.
+
+“मऱ्ऱॊप्पारै इल्ला  
+आणिप्पॊऩ्ऩे, अटियेनुटैयावि अटैक्कलमे !”  
+
+“maRRoppArai illA ANipponnE, adiyEnudaiya Avi adaikkalamE!”
+
+Oh my Lord with none equal to you! With the brilliance of the rarest kind of gold! This soul of mine, Your servant, is deposited with You. 86. The Lord is not only great in gracing even those who are considered as His equal, but also He is easily submissive to His devotees.
+
+“अटैक्कलत्तु ओङ्कु कमलत्तलर् अयऩ् चॆऩ्ऩियॆऩ्नुम्  
+मुटैक्कलत्तु ऊण् मुऩ्ऩरनुक्कु नीक्कियै, आऴिचङ्कम्  
+पटैक्कलमेन्तियै, वॆण्णॆय्क्कु अऩ्ऱु आच्चि वऩ्ताम्पयुकळाल्  
+पयुटैक्क अलन्ताऩै, ऎम्माऩै, ऎऩ् चॊल्लिप् पयुलम्पयुवऩे?”  
+
+“adaikkalatthu Ongku kamalatthalar ayan chenni ennum mudaikkalatthu ooN mun aranukku neekkiyai, Azhi cangkam padaikkalm Enthiyai, veNNeikku anRu Acchi vanthAmbukaLal pudaikka alanthAnai, emmAnai, en chollip pulambuvanE?”
+
+What can say about my Lord, Who once cleared Siva of the curse of begging for food in the skull of Brahma’s head, Who carries the weapons of discus and [[P51]] conch in hands, Who appeared pathetic when He was bound in strong ropes by Yashoda, the cowherd-woman, for stealing butter?
+
+87. He loves SrI who is the cause for His grace.
+
+“तिरुमाल्”  
+
+“thirumAl”
+
+The Lord is affectionate to SrI.
+
+88. He appears to devotees along with His Consort.
+
+“तिरुमाल् उरुवॊक्कुम् मेरु, अम्मेरुविल् चॆञ्चुटरोऩ्  
+तिरुमाल् तिरुक्कैत् तिरुच्चक्करम् ऒक्कुम्, अऩ्ऩ कण्टुम्  
+तिरुमाल् उरुवोटु अवऩ्चिऩ्ऩमे पितऱ्ऱानिऱ्पतोर्  
+तिरुमाल् तलैक्कॊण्ट नङ्कट्कु ऎङ्के वरुम् तीविऩैये?”  
+
+“thirumAl uruvokkum mEru, ammEruvil cenchudarOn thirumAl thirukkait thirucchkkaram okkum, annakaNdum thirumAl uruvOdu avanchinnamE pithaRRA niRpathOr thirumAl thalaikkoNda nangkatku engE varum theevinaiyE?”
+
+The Meru Mountain is similar to the Consort of SrI. The reddish bright Sun near the Meru Mountain is similar to the Discus held in the hand by the Lord. When I have acquired such a unique devotion for Him as to start blurting His names and His symbols, on merely looking at similar objects, how would I commit sin that may lead to separation from Him?
+
+[[P52]] pushpavalli thayar of Ashtabhujan temple- thanks Smt Sumati Ramesh 52 [[P53]] 89. Just because of His association with Sri, the Lord removes the sins of His devotees and blesses them with the pleasure of serving Him.
+
+“तीविऩैकट्कु अरु नञ्चै, नल्विऩैक्कु इऩ्ऩमुतै,  
+पूविऩै मेविय तेवि मणाळऩै, पयुऩ्मै ऎळ्कातु  
+आविऩै मेय्क्कुम् वल्लायऩै, अऩ्ऱुलकु ईरटियाल्  
+ताविऩ एऱ्ऱै, ऎम्माऩै, ऎञ्ञाऩ्ऱु तलैप्पॆय्वऩे?”  
+
+“theevinaikatku aru nanjai, nalvinaikku innamudai, poovinai mEviya dEvi maNALanai, punmai eLkAthu Avinai mEikkum vallAyanai, anRulaku eeradiyAl thAvina ERRai, emmAnai, ennjn~AnRu thalaip peivanE?”
+
+When will I attain my Lord, Who is the effective poison to the sins of His devotees, Who is the nectar for their virtuous acts, Who is the Consort of SrI who stays in the lotus, Who was once a shepherd efficiently grazing the cows without despising it as a mean job, Who had long ago, proudly measured all the worlds in just two steps?
+
+90. He adds greatness to the devotees’ bodies that are adorned with His feet.
+
+“तलैप्पॆय्तु यानुऩ् तिरुवटि वुटुम् तकैमैयिऩाल्  
+निलैप्पॆय्त आक्कैक्कु नोऱ्ऱ इम्मायम्”  
+
+“thalaippeithu yAn un thiruvadi choodum thakaimiyinAl nilaippeitha Akkaikku nORRa immAyam”
+
+What mysterious act have I done to get this body which proudly carries Your lotus feet on it?
+
+[[P54]] 91. By His excellent qualities and simplicity, the Lord makes the devotees determined not to approach anyone else other than Himself.
+
+“चुरुङ्कुऱि वॆण्णॆय् तॊटुवुण्ट कळ्वऩै, वैयमुऱ्ऱुम्  
+ऒरुङ्कुऱवुण्ट पॆरुवयिऱ्ऱाळऩै, मावलिमाट्टु  
+इरुङ्कुऱळाकि इचैयवोर् मूमुवटि वेण्टिच्चॆऩ्ऱ  
+पॆरुङ्किऱियाऩै अल्लाल्, अटियेऩ् नॆञ्चम् पेणलते.”  
+
+“churunguRi veNNey thoduvuNda kaLvanai, vaiyyamuRRum orunguRa uNda peruvayiRRALanai, mAvalimAttu irungkuRaLaki isaiyavOr moovadi vENdicchenRa perungkiRiyAnai allAl, adiyEn nencham pENalathE.”
+
+I am His servant! My heart will not solicit anyone else other than the Lord, Who stealthily took away the butter collected and saved in a secured pot kept hanging from the ceiling, Who swallowed all the worlds leaving nothing into His wide stomach, Who tactfully approached Emperor mahAbali as a dwarf and begged just three feet of land from him.
+
+92. Not only by His qualities, but even through His forms, He does likewise.
+
+“निऩ् मूमुर्त्ति पल्पुऱ्ऱिलॊऩ्ऱु काणलुमाङ्कॊल्?”  
+
+“nin moorthi palkooRRilonRu kANalumAm kol?”
+
+Can anyone see at least one of the many aspects of Your form? 93. He blesses the seers who praise Him by His names and meditate on His form.
+
+“कालै नऩ्ञाऩत्तुऱै पटिन्ताटिक् कण्पोतु चॆय्तु  
+[[P55]] मालै नऩ्ऩाविल् कॊळ्ळार्, निऩैयारवऩ् मैप्पटिये.”  
+
+“kAlai nal jn~AnatthuRai padinthAdik kaNpOthu ceithu mAlai nal Avil koLLAr, ninai yAr avan maippadiyE.”
+
+There are not many who do not even think of the Lord’s dark form; nor worship Him in the evening uttering His names with devotion closing their eyes; nor do they immerse themselves in spiritual knowledge. (The implied message is that only the virtuous few will devote themselves in these activities and get blessed by Him.)
+
+94. Without such a spiritual knowledge, even if one utters one of His names, the Lord blesses him.
+
+“ऎप्पटि ऊरा मिलैक्कक् कुरुट्टा मिलैक्कुम् ऎऩ्नुम्  
+अप्पटि यानुम् चॊऩ्ऩेऩ्, अटियेऩ् मऱ्ऱु यातु ऎऩ्पऩे.”  
+
+“eppadi oorA milaikkak kuruttA milaikkum ennum appadi yAnum chonnEn, adiyEn maRRu yAthu enbanE.”
+
+I also worship You, like the blind cows make sounds following the cows who do so on their return to their sheds. I am Your servant, what else can I say? 95. The Lord provides only benefits to those who surrender to Him, like a mother and a father.
+
+“यातानुम् पऱ्ऱि नीङ्कुम् विरतत्तै नल्वीटु चॆय्ययुम्  
+माताविऩैप् पितुवैत् तिरुमालै वणङ्कुवऩे.”  
+
+“yAthunum paRRi neengum virathatthai nal veedu ceyyum mAthAvinaip pithuvait thirumAlai vaNanguvanE.”
+
+I surrender to the Consort of SrI, who is like a mother and a father, and Who [[P56]] made me to leave all other paths.
+
+96. He has created quite a number of deities, religions and the means of worship only to kindle such devotion towards Him.
+
+“वणङ्कुम् तुऱैकळ् पलपलवाक्कि, मतिविकऱ्पाल्  
+पिणङ्कुम् चमयम् पलपलवाक्कि, अवैयवैतोऱु  
+अणङ्कुम् पलपलवाक्कि, निऩ्मूमुर्त्ति परप्पि वैत्ताय्!  
+इणङ्कु निऩ्ऩोरै यिल्लाय्! निऩ्कण् वेट्कै ऎऴुविप्पऩे.”  
+
+“vaNangum thuRaikaL palapala Akki, mathi vikaRpAl piNangum camayam palapala Akki, avaiyavaithORu aNangum palapala Akki, nin moorthi parappi vaitthAy!
+
+iNangu ninnOrai illAy! ninkaN vEtkai ezhuvippanE.”
+
+You have created various means of worship! According to the different levels of knowledge of the people, You have created various religions opposed to each other. Within every religion, You have created various deities, through whom You have scattered Your own forms every where! There is none comparable to You at all! I shall develop my devotion only towards You, further and further. 97. He is surrounded by nitya sooris who are worshipping Him continuously, without a break, with the greatest devotion.
+
+“इमैयोर्कळ् कुऴाम्  
+तॊऴुवतुम् वुऴ्वतुम् चॆय् तॊल्लै मालैक् कण्णारक् कण्टु  
+कऴिवतोर् कातलुऱ्ऱार्क्कुम् उण्टो कण्कळ् तुञ्चुतले?”  
+
+“imaiyOrkaL kuzhAm [[P57]] thozhuvathum, soozhvathum cey thollai mAlaik kaNNArak kaNdu kazhivathOr kAthal uRRArkkum uNdO kaNkaL thunchuthalE?”
+
+Will there be any rest by way of sleep for the eyes of those who are blessed with such immense devotion towards the Lord, Who has neither beginning nor an end, and Who is being continuously worshipped by the countless nitya sooris, surrounding Him on all the sides.
+
+98. He has the wonderful quality of simplicity which cannot be fully realized even by the nitya sooris.
+
+“इमैयोर् तमक्कुम्  
+तऩ्चार्विलात तऩिप्पॆरु मूमुर्त्तितऩ् मायम् चॆव्वे  
+नॆञ्चाल् निऩैप्परिताल् वॆण्णॆयूण् ऎऩ्नुम् ईऩच् चॊल्ले.”  
+
+“imaiyOr tamakkum tan cArvilAtha thanipperu moorthi-than mAyam chevvE nenchAl ninaipparithAl veNNei ooN ennum eenac chollE.”
+
+It is almost impossible to imagine, even for the nitya sooris, about the meanest act of stealing and eating the butter (in cowherds’ homes) indulged by the Lord, Who has no one who can be said to be equal to Him, and Who has the pleasantest form which has no parallel at all!
+
+99. The Lord is the only one, Who thus does good to all, without exception, by protecting them and granting the spiritual knowledge to them.
+
+“ईऩच्चॊल्लायिनुमाक, ऎऱितिरै वैयम् मुऱ्ऱुम्  
+एऩत्तुरुवाय् इटन्तपिराऩ्, इरुङ्कऱ्पकम् चेर्  
+[[P58]] वाऩत्तवर्क्कुम् अल्लातवर्क्कुम् मऱ्ऱॆल्ला यवर्क्कुम्  
+ञाऩप्पिराऩै अल्लाल् इल्लै नाऩ् कण्ट नल्लतुवे.”  
+
+“eenac chollAyinum Aka, eRi thirai vaiyam muRRum Enatthuu ruvAy idantha-pirAn, irungkaRpakam cEr vAnatthavarkkum allAthavarkkum maRRellAyavarkkum jn~Anap-pirAnai allAl illai nAn kaNda nallathuvE.”
+
+Let my conclusion be the meanest for some! There is nothing that I know better than my Lord, Who, as the incarnation of VarAha, picked up the world with the horn from the violent waters of the deluge; and Who blessed all the gods, humans and all others like sages, with the spiritual knowledge! bhUvarahan-srimatam [[P59]] 100. Like the Lord, this work about Him will also do good to all who have gone through this; they will be saved from any more miserable births.
+
+“इन्ऩूऱुम् वल्लार् अऴुन्तार् पिऱप्पाम्  
+पॊल्ला अरुविऩै माय वऩ्चेऱ्ऱळ्ळल् पॊय्निलत्ते.”  
+
+“innooRum vallAr azhunthAr piRappAm pollA aruvinai mAya van-chERR aLLal poinilatthE.”
+
+Those, who master these hundred verses, will not fall any more into the muddy waters of births and rebirths, in this deceptive world, which are miserable and cannot be avoided otherwise.
+
+SRI NAMMAZHVAR THIRUVADIGALE SARANAM  
+SURRENDER AT THE FEET OF POORVACHARYARS !  
+SURRENDER AT THE FEET OF PRAKRUTHAM ACHARYAS !  
+
+[[P60]] nammAzhAr thiruvadigaLE charanam - thanks:Sri.AMR.Kannan [[P62]] MAlOlan - SrI Matam [[P63]] à:
+
+नम्माऴ्वार् अरुळिच्चॆय्त  
+रुक्वेत सारमाऩ  
+तिरुविरुत्तम्  
+
+NammAzhvAr aruLicchydha Tiruviruttam (rg Veda Saaram)
+
+तऩियऩ्  
+किटाम्पियाच्चाऩ् अरुळिच्चॆय्ततु  
+करुविरुत्तक्कुऴि नीत्तपिऩ् कामक् कटुङ्कुऴिवीऴ्न्तु,  
+ऒरुविरुत्तम् पुक्कुऴलुऱुवीर्! उयिरिऩ् पॊरुळ्कट्कु,  
+ऒरुविरुत्तम् पुकुतामल् कुरुकैयर् कोऩुरैत्त,  
+तिरुविरुत्तत्तु ओरटि कऱ्ऱिरीर् तिरु नाट्टकत्ते.  
+Taniyan  
+
+KidAmbiyAcchAn aruLiccheythadhu karuviruttakkuzhi neettapin kAmak kadunkuzhiveezhndhu, oruviruttam pukkuzhaluRuveer! uyirin poruLgatku, oruviruttam puguthAmal kurugaiyar kOnuraitta, tiruviruttattu Oradi kaRRireer tirunAttakattE.
+
+YŒZ  
+[[P64]] पॊय्निऩ्ऱ ञाऩमुम् पॊल्ला ऒऴुक्कुम् अऴुक्कुटम्पुम्,  
+इन्निऩ्ऱ नीर्मै इऩियामुऱामै, उयिरळिप्पाऩ्  
+ऎन्निऩ्ऱ योऩियुमाय्प् पिऱन्ताय् इमैयोर् तलैवा!  
+मॆय्निऩ्ऱु केट्टरुळाय्, अटियेऩ् चॆय्युम् विण्णप्पमे.  
+
+1 poyninRa jn~Anamum pollA ozhukkum azhukkudambum, inninRa neermai iniyAm uRAmai, uyiraLippAn enninRa yOniyumAip piRantAy imaiyOr talaivA!
+
+mey ninRu kEttaruLaai, adiyEn ceyyum viNNappamE.
+
+चॆऴुनीर्त्तटत्तुक् कयल् मिळिर्न्तालॊप्पच्, चेयरिक्कण्  
+अऴुनीर्तुळुम्प अलमरुकिऩ्ऱऩ, वाऴियरो  
+मुऴुनीर्मुकिल्वण्णऩ् कण्णऩ् विण्णाट्टवर् मुमूतुवराम्  
+तॊऴुनीर् इणैयटिक्के, अऩ्पु चूट्टिय चूऴ्कुऴऱ्के.  
+
+2 sezhuneert tadattu kayalmiLirntAloppa, sEyarikkaN azhuneer tuLumba alamarukinRana, vAzhiyarO muzhuneer mukilvaNNan kaNNan viNNAttavar mootuvarAm tozhuneer iNaiadikkE, anbu choottiya soozhkuzhaRkE.
+
+कुऴल्कोवलर् मटप्पावैयुम् मण्मकळुम् तिरुवुम्,  
+निऴल्पोल्वऩर् कण्टु निऱ्कुङ्कॊल् मीळुङ्कॊल्, तण्णन्तुऴाय्  
+[[P65]] अऴऱ्पोल् अटुम् चक्करत्तण्णल् विण्णोर् तॊऴक्कटवुम्  
+तऴल्पोल् चिऩत्त, अप् पुळ्ळिऩ् पिऩ्पोऩ तऩिनॆञ्चमे. 3  
+
+kuzhalkOvalar madappAvaiyum maNmagaLum thiruvum, nizhalpOlvanar kaNdu niRkungkol meeLungkol, taNNantuzhAi azhal pOl adum cakkarattaNNal viNNOr tozhakkadavum tazhalpOl sinatta, ap puLLin pinpOna taninencamE.
+
+तऩिनॆञ्चम् मुऩ्ऩवर् पुळ्ळेकवर्न्ततु, तण्णन्तुऴाय्क्कु  
+इऩिनॆञ्चम् इङ्कुक् कवर्वतु यामिलम्, नी नटुवे  
+मुऩिवञ्चप्पेय्च्चि मुलैचुवैत्ताऩ् मुटिचूटुतुऴाय्  
+पऩिनञ्चमारुतमे, ऎम्मतावि पऩिप्पियल्वे?  
+
+4 taninencam munnavar puLLE kavarntatu, taNNantuzhAykku ini nencam inguk kavarvatu yAmilam, nee naduvE munivancap pEycchi mulai suvaittAn mudisUdutuzhAi paninanca mArutamE, emmatAvi panippiyalvE?
+
+पऩिप्पियल्वाक उटैय तण्वाटै, इक्कालम् इव्वूर्  
+पऩिप्पियल्वॆल्लाम् तविर्न्तु ऎरिवीचुम्, अन् तण्णन्तुऴाय्  
+पऩिप्पुयल् चोरुम् तटङ्कण्णि मामैत् तिऱत्तुक्कॊलाम्?  
+पऩिप्पुयल् वण्णण्, चॆङ्कोल् ऒरु नाऩ्ऱु तटावियते? 5  
+
+[[P66]] panipiyalvAga udaiya taNvAdai, ikkAlam ivvUr panipiyalvellAm tavirntu eriveesum, an taNNantuzhAy panippuyal cOrum tadangaNNi mAmaitt tiRattukkolAm panippuyal vaNNaN, chengkOl oru naanRu tadAviyatE?
+
+तटाविय अम्पुम् मुरिन्त चिलैकळुम् पोकविट्टु,  
+कटायिऩ कॊण्टॊल्कुम् वल्लियीतेऩुम्, अचुरर्मङ्कक्  
+कटाविय वेकप् पऱवैयिऩ् पाकऩ् मतऩचॆङ्कोल्  
+नटाविय कूऱ्ऱङ्कण्टीर्, उयिर् कामिऩ्कळ् ञालत्तुळ्ळे.  
+
+6 tadAviya ambum murinda silaikaLum pOgavittu, kadAyina koNdolkum valliyeetEnum, asurarmangak kadAviya vEkap paRavaiyin paagan mathanasengOl nadAviya kooRRangkaNdeer, uyir kAminkaL jn~AlattuLLE.
+
+ञालम् पऩिप्पच् चॆऱित्तु, नऩ्ऩीरिट्टुक् काल्चितैन्तु  
+नीलवल्लेऱु पॊरानिऩ्ऱ वाऩम् इतु, तिरुमाल्  
+कोलम् चुमन्तु पिरिन्तार् कॊटुमै कुऴऱु तण्पूङ्  
+कालङ्कॊलो अऱियेऩ्, विऩैयाट्टियेऩ् काण्किऩ्ऱवे?  
+
+7 jn~Alam panippac cerittu, nanneerittuk kAlsidaintu neelavallERu porAninRa vAnam idhu, tirumAl [[P67]] kOlam sumandu pirindAar kodumai kuzhaRu taNpoong kAlankolO aRiyEn, vinai aattiyEn kaaNkinRavE?
+
+काण्किऩ्ऱऩकळुम् केट्किऩ्ऱऩकळुम् काणिल्, इन्नाळ्  
+पाण्कुऩ्ऱनाटर् पयिल्किऩ्ऱऩ, इतॆल्लाम् अऱिन्तोम्  
+माण्कुऩ्ऱमेन्ति तण्मामलै वेङ्कटत्तु उम्पर्नम्पुम्  
+चेण्कुऩ्ऱम् चॆऩ्ऱु, पॊरुळ्पटैप्पाऩ् कऱ्ऱ तिण्णऩवे.  
+
+8 kaaNkinRanakaLum kEtkinRanakaLum kaaNil, innaaL paaNkunRanAdar payilkinRana, idhellAm aRindOm maaNkunRamEndi taNmAmalai vEngadattu umbarnambum cENkunRam cenRu, poruLpadaippAn kaRRa tiNNanavE.
+
+तिण्पूञ्चुटर्नुति नेमियञ्चॆल्वर्, विण्णाटऩैय  
+वण्पूमणिवल्लि यारे पिरिपवर्ताम?्, इवैयो  
+कण्पूङ्कमलम् करुञ्चुटराटि वॆण्मुत्तरुम्पि  
+वण्पूङ्कुवळै, मटमाऩ् विऴिक्किऩ्ऱ मायितऴे.  
+
+9 tiN pooncudar nuti nEmi amselvar,viN Naadanaiya vaNpoo maNivalli yaarE piribavar tAm, ivaiyO kaN poongkamalam karuncudarAdi veNmuttarumbi vaN poongkuvaLai, madamaan vizhikkinRa maayidazhE.
+
+[[P68]] मायोऩ् वटतिरुवेङ्कट नाट, वल्लिक्कॊटिकाळ्!  
+नोयो उरैक्किलुम् केट्किऩ्ऱिलीर् उरैयीर् नुमतु  
+वायो अतुवऩ्ऱि वल्विऩैयेऩुम् किळियुम् ऎळ्कुम्  
+आयो अटुम् तॊण्टैयो, अऱैयो इतऱिवरिते.  
+
+10 mAyOn vadatiruvEnkada nAda,vallikkodikaaL!
+
+nOyO uraikkilum kEtkinRileer uraiyeer numadhu vAyO aduvanRi valvinaiyEnum kiLiyum eLgum aayO adumtoNdaiyO, aRaiyO idaRivaridE.
+
+अरियऩ याम् इऩ्ऱु काण्किऩ्ऱऩ, कण्णऩ् विण्णऩैयाय्!  
+पॆरियऩ कातम् पॊरुट्को पिरिवॆऩ, ञालमॆय्तऱ्कु  
+उरियऩ वॆण्मुत्तुम् पैम्पॊऩ्ऩुम् एन्ति ओरोकुटङ्कैप्  
+पॆरियॆऩ कॆण्टैक् कुलम्,इवैयो वन्तु पेर्किऩ्ऱवे? 11  
+
+ariyana yAm inRu kaaNkinRana, kaNNan viNNanaiyAy!
+
+periyana kAtam porutkO pirivene, jn~Alam eitaRku uriyena veNmuttum paimponnum Endi OrO kudangaip periyena keNdaik kulam, ivaiyO vandu pErkinRavE?
+
+पेर्किऩ्ऱतु मणि मामै, पिऱङ्कियळ्ळल् पयलै  
+ऊर्किऩ्ऱतु कङ्कुल् ऊऴिकळे, इतॆल्लामिऩवे  
+[[P69]] ईर्किऩ्ऱ चक्करत्तॆम्पॆरुमाऩ् कण्णऩ् तण्णन्तुऴाय्  
+चार्किऩ्ऱ नऩ्ऩॆञ्चिऩार्, तन्तु पोऩ तऩिवळमे.  
+
+12 pErkinRatu maNi mAmai, piRangiyaLLal payalai UrkinRatu kangul Uzhiga LE, itellAm inavE IrkinRa cakkarattu emperumaan kaNNan taNNantuzhAy cArkinRa nal nenjinAar, tandu pOna tanivaLamE.
+
+तऩिवळर् चॆङ्कोल् नटावु, तऴल्वाय् अरचवियप्  
+पऩिवळर् चॆङ्कोल् इरुळ्वीऱ्ऱिरुन्ततु, पार्मुऴुतुम्  
+तुऩिवळर् कातल् तुऴायैत् तुऴावु तण्वाटैतटिन्तु  
+इऩिवळै काप्पवर् आर्, ऎऩै ऊऴिकळ् ईर्वऩवे.  
+
+13 tanivaLar sengOl nadAvu, tazhalvAy arasaviyap panivaLar sengOl iruLveeRRirundadu, pArmuzhutum tunivaLar kAdal tuzhAyait tuzhAvu taN vAdai tadintu ini vaLai kAppavar aar, enai UzhigaL IrvanavE.
+
+ईर्वऩ वेलुम् अञ्चेलुम्, उयिर्मेल् मिळिर्न्तिवैयो  
+पेर्वऩवो वल्ल तॆय्व नल्वेळ्कणै, पेरॊळिये  
+चोर्वऩ नीलच् चुटर्विटुम् मेऩियम्माऩ् विचुम्पूर्  
+तेर्वऩ, तॆय्वमऩ्ऩीर कण्णो? इच्चॆऴुङ्कयले?  
+
+14 [[P70]] eervana vElum anchElum, uyirmEl miLirndivaiyO pErvanavO valla deiva nalvELkaNai, pEroLiyE sOrvana neelac cudarvidum mEniyammAn visumbUr tErvana, deivamanneera kaNNO icchezhunkayalE?
+
+'कयलो नुमकण्कळ्?' ऎऩ्ऱु कळिऱु विऩविनिऱ्ऱीर्,  
+अयलोर् अऱियिलुम् ईतॆऩ्ऩ वार्त्तै, कटल्कवर्न्त  
+पुयलोटुलाम् कॊण्टल् वण्णऩ् पुऩवेङ्कटत्तु ऎम्मॊटुम्  
+पयलोविलीर्, कॊल्लैक् काक्किऩ्ऱ नाळुम् पलपलवे.  
+
+15 ‘kayalO numakaNkaL?’ enRu kaLiRu vinaviniRRIr, ayalOr aRiyilum Idhenna vArttai, kadal kavarnta puyalOdulAm koNdal vaNNan punavEnkadattu emmodum payalOvileer, kollaik kaakkinRa naaLum palapalavE.
+
+पलपल ऊऴिकळ् आयिटुम्, अऩ्ऱियोर् नाऴिकैयैप्  
+पलपल कूऱिट्ट कूऱायिटुम्, कण्णऩ् विण्णऩैयाय्!  
+पलपल नाळऩ्पर् कूटिलुम् नीङ्किलुम् याम्मॆलितुम्  
+पलपल चूऴलुटैत्तु, अम्म! वाऴि इप् पायिरुळे.  
+
+16 palapala oozhigaL aayidum, anRiyOr nAzhigaiyaip palapala kooRitta kooRaayidum, kaNNan viNNanaiyAy!
+
+[[P71]] palapala naaL anbar koodilum neengilum yAm melitum palapala soozhal udaittu, amma! vAzhi ippAy iruLE.
+
+इरुळ् विरिन्ताल् अऩ्ऩ मानीर्त् तिरैकॊण्टु वाऴियरो  
+इरुळ् पिरिन्तारऩ्पर् तेर्वऴितूरल्, अरवणैमेल्  
+इरुळ् विरिनीलक् करुनायिऱुचुटर् काल्वतुपोल्  
+इरुळ् विरिचोतिप्, पॆरुमाऩ् उऱैयुम् ऎऱिकटले!  
+
+17 iruL virindAl anna mAneert tiraikoNdu vAzhiyarO iruL pirindAr anbar tErvazhi tUral, aravaNaimEl iruL viri neelak karunAyiRusudar kAlvadupOl iruL viri cOthip, perumAn uRaiyum eRikadalE!
+
+कटल्कॊण्टु ऎऴुन्ततु वाऩम् अव्वाऩत्तै अऩ्ऱिच्चॆऩ्ऱु  
+कटल्कॊण्टु ऎऴुन्त अतऩाल् इतु, कण्णऩ् मण्णुम् विण्णुम्  
+कटल्कॊण्टु ऎऴुन्त अक्कालङ्कॊलो! पुयऱ् कालङ्कॊलो!  
+कटल्कॊण्ट कण्णीर्, अरुवि चॆय्या निऱ्कुम् कारिकैये. 18  
+
+kadal koNdu ezhundadu vAnam avvAnattai anRicchenRu kadal koNdu ezhunda adanAl idu, kaNNan maNNum viNNum kadal koNdu ezhunda akkAlankolO! puyaR kAlankolO!
+
+kadal koNda kaNNeer, aruvi seyyA niRkum kArikaiyE.
+
+[[P72]] कारिकैयार् निऱै काप्पवर् यारॆऩ्ऱु, कार्कॊण्टु इऩ्ऩे  
+मारिकै एऱि अऱैयिटुम् कालत्तुम्, वाऴियरो  
+चारिकैप् पुळ्ळर् अन्तण्णन् तुऴायिऱै कूयरुळार्  
+चेरिकैयेऱुम्, पऴियाय् विळैन्ततु ऎऩ् चिऩ्मॊऴिक्के.  
+
+19 kArikaiyAr niRai kAppavar yArenRu, kArkoNdu innE mAri kaiyERi aRaiyidum kAalattum, vAzhiyarO cArikaip puLLar antaNNan tuzhAy iRai kooy aruLaar cEri kai Erum, pazhiyAy viLaindatu en sinmozhikkE.
+
+चिऩ्मॊऴि नोयो कऴिपॆरुन्तॆय्वम्, इन् नोयिऩतॆऩ्ऱु  
+इऩ्मॊऴि केट्कुम् इळन्तॆय्वम् अऩ्ऱितु वेल! निल् नी  
+ऎऩ्मॊऴि केण्मिऩ् ऎऩ् अम्मऩैमीर्! उलकेऴुम् उण्टाऩ्  
+चॊल्मॊऴि, मालै अन् तण्णन्तुऴाय् कॊण्टु चूट्टुमिऩे.  
+
+20 cinmozhi nOyO kazhiperun deivam, in nOy inathenRu inmozhi kEtkkum iLandeivam anRitu vEla! nil nee enmozhi kENmin en ammanai meer! ulakEzhum uNdAn colmozhi, mAlay antaNNantuzhAy koNdu coottuminE
+
+चूट्टुनऩ् मालैकळ् तूयऩवेन्ति, विण्णोर्कळ् नऩ्ऩीर्  
+आट्टि अन् तूपम् तरानिऱ्कवे अङ्कु, ओर् मायैयिऩाल्  
+[[P73]] ईट्टिय वॆण्णै तॊटुवुण्णप् पोन्तिमिलेऱ्ऱु वऩ्कूऩ्  
+कोट्टिटै आटिऩै कूत्तु अटलायर् तम् कॊम्पिऩुक्के.  
+
+21 soottunan mAlaigaL tUyana vEndhi,viNNOrgaL nanneer aatti andoopam tarA niRkavE angu, Or mAyaiyinAl Ittiya veNNai toduvuNNap pOndimilERRu van kUn kOttidai aadinai kUttu adal aayar tam kombinukkE.
+
+कॊम्पार् तऴैकै चिऱुनाणॆऱिविलम् वेट्टैकॊण्टाट्टु  
+अम्पार् कळिऱु विऩवुवतु ऐयर् पुळ्ðरुम् कळ्वर्  
+तम्पारकत्तॆऩ्ऱुमाटातऩ तम्मिल् कूटातऩ  
+वम्पार् विऩाच्चॊल्लवो, ऎम्मै वैत्ततु इव् वाऩ्पुऩत्ते? 22  
+
+kombAr tazhaikai siRunAN eRivilam vEttaikoNdaaTTu ambAr kaLiRu vinavuvat aiyar puLLUrum kaLvar tampAr agattu enRum AdAtana tammil koodAtana vambAr vinAccholla vO, emmai vaittatu iv vAnpunattE?
+
+पुऩमो पुऩत्तयले वऴि पोकुम् अरुविऩैयेऩ्  
+मऩमो मकळिर् नुङ्कावल् चॊल्लीर्, पुण्टरीकत्तु अङ्केऴ्  
+वऩमोर् अऩैय कण्णाऩ् कण्णऩ् वाऩाटु अमरुम् तॆय्वत्तु  
+इऩमोर् अऩैयीर्कळाय्, इवैयो नुम् इयल्वुकळे?  
+
+23 [[P74]] punamO punattayalE vazhi pOgum aruvinaiyEn manamO magaLir nungkAval solleer, puNdarIgattu angEzh vanamOr anaiya kaNNaan kaNNan vAnAdu amarum deivattu inamOr anaiyIrgaLaay, ivai yO num iyalvugaLE?
+
+इयल्वायिऩ वञ्च नोय्कॊण्टु उलावुम्, ओरोकुटङ्कैक्  
+कयल् पाय्वऩ पॆरु नीर्क्कण्कळ् तम्मॊटुम्, कुऩ्ऱमॊऩ्ऱाल्  
+पुयल्वायिऩ निरै कात्त पुळ्ðर्ति कळ्ðरुम् तुऴाय्क्  
+कॊयल्वाय् मलर्मेल्, मऩत्तॊटु ऎऩ्ऩाङ्कॊल् ऎम् कोल्वळैक्के? 24  
+
+iyalvAyina vanja nOykoNdu ulAvum, OrO kudangaik kayal pAyvana peru neerrkkaNgaL tammodum, kunRamonRaal puyalvAyina nirai kAtta puLLUrti kaLLUrum tuzhAy koyalvAy malarmEl, manattOdu en aamgol em kOlvaLaikkE?
+
+ऎङ्कोल् वळै मुतला, कण्णऩ् मण्णुम् विण्णुमळिक्कुम्  
+चॆङ्कोल् वळैवु विळैविक्कुमाल्, तिऱल् चेरमरर्  
+तङ्कोऩुटैय तङ्कोऩ् उम्पर् ऎल्लायवर्क्कुम् तङ्कोऩ्  
+नङ्कोऩ् उकक्कुम् तुऴाय्, ऎऩ्चॆय्यातु इऩि नाऩिलत्ते?  
+
+25 emkOl vaLai mudalA, kaNNan maNNum viNNum aLikkum senkOl vaLaivu viLaivikkum mAl, tiRal sEr amarar [[P75]] tamkOnudaiya tam kOn umbar ellAyavarkkum tam kOn nam kOn ugakkum tuzhaAy, en ceyyAtu ini nAnilattE?
+
+नाऩिलम् वाय्क्कॊण्टु नऩ्ऩीरऱमॆऩ्ऱु कोतुकॊण्ट,  
+वेऩिलञ् चॆल्वऩ् चुवैत्तुमिऴ् पालै, कटन्तपॊऩ्ऩे!  
+काल्निलन् तोय्न्तु विण्णोर् तॊऴुम् कण्णऩ् वॆः कावुतु अम्पून्  
+तेऩिळञ् चोलै अप्पालतु, ऎप्पालैक्कुम् चेमत्तते.  
+
+26 nAnilam vAykkoNdu nanneer aRamenRu kOtukoNda, vEnil am selvan suvaittumizh pAlai, kadanta ponnE!
+
+kAl nilam tOyntu viNNOr tozhum kaNNan vehkA vudhu ampoon tEniLam cOlai appAlatu, eppAlaikkum cEmattatE.
+
+चेमम् चॆङ्कोऩ् अरुळे, चॆरुवारुम् नट्पाकुवरॆऩ्ऱु  
+एमम् पॆऱ वैयम् चॊल्लुम् मॆय्ये, पण्टॆल्लाम् अऱैकूय्  
+यामङ्कळ् तोऱॆरि वीचुम् नङ्कण्णऩ् अन् तण्णन्तुऴाय्त्  
+तामम् पुऩैय, अव्वाटै ईतोवन्तु तण्णॆऩ्ऱते.  
+
+27 sEmam sengOn aruLE, seruvArum natpAguvar enRu yEmam peRa vaiyam sollum meyyE, paNdellAam aRaikooy yAmangal toRu eri veesum nam kaNNan am taNNanthuzhAyt tAmam punaiya, avvAdai ItO vandu taNNenRatE.
+
+[[P76]] तण्णन्तुऴाय् वळैकॊळ्वतु यामिऴप्पोम्, नटुवे  
+वण्णम्तुऴावि ओर् वाटैयुलावुम्, वळ्वायलकाल्  
+पुळ्नन्तुऴामे पॊरुनीर्त्तिरुवरङ्का! अरुळाय्  
+ऎण्णम् तुऴावुमिटत्तु, उळवोपण्टुम् इऩ्ऩऩ्ऩवे?  
+
+28 taNNan tuzhAy vaLaikoLvadu yAmizhappOm, naduvE vaNNam tuzhAvi Or vAdai ulAvum, vaLvAy alagAl puL nan tuzhAmE poruneert tiruvarangA! aruLaay eNNam tuzhAvum idattu, uLavO paNdum innannavE?
+
+इऩ्ऩऩ्ऩ तूतु ऎम्मै आळऱ्ऱप् पट्टिरन्ताळ् इवळॆऩ्ऱु  
+अऩ्ऩऩ्ऩ चॊल्ला पॆटैयॊटुम् पोय्वरुम्, नीलमुण्ट  
+मिऩ्ऩऩ्ऩ मेऩिप् पॆरुमाऩुलकिल् पॆण् तूतुचॆल्ला  
+अऩ्ऩऩ्ऩ नीर्मै कॊलो, कुटिच्चीर्मैयिल् अऩ्ऩङ्कळे!  
+
+29 innanna toodu emmai aaL aRRap pattirantaaL ivaL enRu annanna sollAp pedaiyodum pOyvarum, neelamuNda minnanna mEnip perumAn ulakil peN tootu cellA annanna neermai kolO, kudiccIrmaiyil annankaLE!
+
+अऩ्ऩम् चॆल्वीरुम् वण्टाऩम् चॆल्वीरुम् तॊऴुतिरन्तेऩ्  
+मुऩ्ऩम् चॆल्वीर्कळ् मऱवेल्मिऩो कण्णऩ् वैकुन्तऩोटु  
+[[P77]] ऎऩ्ऩॆञ्चिऩारैक् कण्टाल् ऎऩ्ऩैच् चॊल्लि अवरिटै नीर्  
+इऩ्ऩम् चॆल्लीरो, 'इतुवो तकवॆऩ्ऱु' इचैमिऩ्कळे! 30  
+
+annam celveerum vaNdAnam celveerum tozhutirantEn munnam celveerkaL maRavElminO kaNNan vaikuntanOdu en nenjinAraik kaNdAl ennaic colli avaridai neer innam celleerO, ituvO tagavu enRu isaiminkaLE!
+
+इचैमिऩ्कळ् तूतॆऩ्ऱु इचैत्ताल् इचैयिलम्, ऎऩ्तलैमेल्  
+अचैमिऩ्कळ् ऎऩ्ऱाल् अचैयिङ्कॊलाम्, अम्पॊऩ् मामणिकळ्  
+तिचैमिऩ् मिळिरुम् तिरुवेङ्कटत्तुवऩ्ताळ् चिमयम्  
+मिचैमिऩ् मिळिरिय पोवाऩ् वऴिक्कॊण्ट मेकङ्कळे!  
+
+31 isaimingaL toodenRu isaittAl isaiyilam, en talaimEl asaimingaL enRaal asaiyyum kol aam, am pon mAmaNigaL tisaimin miLirum tiruvEnkadattu vantaaL cimayam misai min miLiriya pOvAn vazhikkoNda mEgangaLE!
+
+मेकङ्कळो! उरैयीर्, तिरुमाल् तिरुमेऩि ऒक्कुम्  
+योकङ्कळ् उङ्कळुक्कु ऎव्वाऱु पॆऱ्ऱीर्?, उयिरळिप्पाऩ्  
+माकङ्कळ् ऎल्लाम् तिरिन्तु नऩ्ऩीर्कळ् चुमन्तु नुन्तम्  
+आकङ्कळ् नोव, वरुन्तुम् तवमाम् अरुळ्पॆऱ्ऱते?  
+
+32 [[P78]] mEgankaLO! uraiyeer, tirumAl tirumEni okkum yOgangaL ungaLukku evvARu peRReer?, uyiraLippAn mAgankaL ellAm tirintu nanneergaL sumandu nundam aagankaL nOva, varundum tavamAm aruL peRRatE?
+
+अरुळार् तिरुच्चक्करत्ताल् अकल्विचुम्पुम् निलऩुम्  
+इरुळार् विऩैकॆटच् चॆङ्कोल् नटावुतिर्, ईङ्कोर्पॆण्पाल्  
+पॊरुळो ऎऩुम् इकऴ्वो? इवऱ्ऱिऩ् पुऱत्ताळ् ऎऩ्ऱॆण्णो?  
+तॆरुळोम् अरवणैयीर्, इवळ् मामै चितैक्किऩ्ऱते.  
+
+33 aruLaar tirucchakkarattAl agal visumbum nilanum iruLaar vinaikeda cenkOl nadAvudir, InkOr peNpAl poruLO enum igazhvO? ivaRRin puRattAL enReNNO?
+
+teruLOm aravaNaiyeer, ivaL mAmai sitaikkinRatE.
+
+चितैक्किऩ्ऱतु आऴि ऎऩ्ऱु आऴियैच् चीऱि, तऩ् चीऱटियाल्  
+उतैक्किऩ्ऱ नायकऩ् तऩ्ऩॊटुम् माले, उऩतु तण्तार्  
+ततैक्किऩ्ऱ तण्णन् तुऴायणिवाऩ् अतुवे मऩमाय्प्  
+पतैक्किऩ्ऱ मातिऩ् तिऱत्तु अऱियेऩ् चॆयऱ् पालतुवे.  
+
+34 sitaikkinRatu aazhi yenRu aazhiyaic cIRi, tan seeRadiyAl udaikkinRa nAyagan tannodum mAlE, unadu taN taar [[P79]] tadaikkinRa taNNam tuzhAy aNivAn atuvE manamAy pataikkinRa mAdhin tiRattu aRiyEn seyaR pAladuvE
+
+पाल्वाय्प् पिऱैप्पिळ्ळै ऒक्कलैक् कॊण्टु, पकलिऴन्त  
+मेल्पाल् तिचैप्पॆण् पुलम्पुऱु मालै, उलकळन्त  
+माल्पाल् तुऴाय्क्कु मऩमुटैयार्क्कु नल्किऱ्ऱैयॆल्लाम्  
+चोल्वाऩ् पुकुन्तु, इतुवोर् पऩिवाटै तुऴाकिऩ्ऱते.  
+
+35 pAlvAyp piRaippiLLai okkalaik koNdu, pagal izhanda mElpAl tisaippeN pulambuRu mAlai, ulagaLanta mAlpAl tuzhAykku manamudaiyArkku nalkiRRai ellaam chOlvAan pukuntu, itu Or panivAdai tuzhAkinRatE.
+
+तुऴा नॆटुञ्चूऴिरुळ् ऎऩ्ऱु, तऩ् तण्तारतु पॆयरा  
+ऎऴा नॆटु ऊऴि ऎऴुन्त इक्कालत्तुम्, ईङ्किवळो  
+वऴानॆटुन् तुऩ्पत्तळ् ऎऩ्ऱिरङ्कार् अम्मऩो! इलङ्कैक्  
+कुऴा नॆटुमाटम्, इटित्तपिराऩार् कॊटुमैकळे!  
+
+36 tuzhA nedum soozh irul enRu, tan taN tAr adu peyarA ezhA nedu oozhi ezunda ikkaalattum, InkivaLO vazhA nedun tunbattaL enRirangkAr ammanO! ilankaik kuzha nedumAdam, iditta pirAnAr kodumaigaLE ! 36
+
+[[P80]] कॊटुङ्काल् चिलैयर् निरैकोळुऴवर्, कॊलैयिल्वॆय्य  
+कटुङ्काल् इळैञर् तुटिपटुम् कव्वैत्तु, अरुविऩैयेऩ्  
+नॆटुङ्कालमुम् कण्णऩ् नीळ्मलर्प्पातम् परविप् पॆऱ्ऱ  
+तॊटुङ्काल् ऒचियुम् इटै, इळमाञ्चॆऩ्ऱ चूऴ्कटमे.  
+
+37 kodunkAl silaiyar niraikOL uzhavar, kolaiyil veyya kadunkaal iLain~ar tudipadum kavvaittu, aruvinaiyEn nedunkAlamum kaNNan neeL malarp paadham paravip peRRa todunkAl osiyum idai, iLamAn senRa soozhkadamE.
+
+कटमायिऩकळ् कऴित्तु, तऩ्काल् वऩ्मैयाल् पलनाळ्  
+तटमायिऩ पुक्कु नीर्निलै निऩ्ऱ तवमितुकॊल्,  
+कुटमाटि इम्मण्णुम् विण्णुम् कुलुङ्क उलकळन्तु  
+नटमाटिय पॆरुमाऩ्, उरुवॊत्तऩ नीलङ्कळे.  
+
+38 kadamAyinagaL kazhittu, tam kAl vanmaiyAl pala nAL tadamAyina pukku neernilai ninRa tavamitu kol, kudamAdi immaNNum viNNum kulunga ulakaLantu nadamAdiya perumAn, uruvottana neelankaLE.
+
+नीलत् तटवरै मेल् पुण्टरीक नॆटुन्तटङ्कळ्  
+पोल, पॊलिन्तु ऎमक्कु ऎल्लाविटत्तवुम्, पॊङ्कुमुन्नीर्  
+[[P81]] ञालप्पिराऩ् विचुम्पुक्कुम् पिराऩ् मऱ्ऱुम् नल्लोर् पिराऩ्  
+कोलम् करियपिराऩ्, ऎम्पिराऩ् कण्णिऩ् कोलङ्कळे.  
+
+39 neelat tadavarai mEl puNdarIga nedun tadangaL pOla, polindu emakku ellA vidattavum, ponku munneer jn~Alap pirAn visumbukkum pirAan maRRum nallOr piraan kOlam kariyapirAn, em pirAn kaNNin kOlangaLE.
+
+कोलप् पकल् कळिऱॊऩ्ऱु कल्पुय्य, कुऴाम्विरिन्त  
+नीलक्कङ्कुल् कळिऱॆल्लाम् निऱैन्तऩ, नेरिऴैयीर्!  
+ञालप्पॊऩ्मातिऩ् मणाळऩ् तुऴाय्नङ्कळ् चूऴ्कुऴऱ्के  
+एलप् पुऩैन्तु ऎऩ्ऩैमार्, ऎम्मै नोक्कुवतु ऎऩ्ऱुकॊलो!  
+
+40 kOlap pagal kaLiRonRu kal puyya, kuzhAm virinda neelakkangul kaLiRellaam niRaindana, nErizhaiyeer!
+
+jn~Aala ponmAdin maNaaLan tuzhAy nangaL soozh kuzhaRkE Elap punaindu ennaimAr, emmai nOkkuvatu enRu kolO!
+
+ऎऩ्ऱुम् पुऩ्वाटै इतुकण्टऱितुम्, इव्वाऱु वॆम्मै  
+ऒऩ्ऱुम् उरुवुम् चुवटुम् तॆरियिलम्, ओङ्कचुरर्  
+पॊऩ्ऱुम् वकै पुळ्ळै ऊर्वाऩ् अरुळ् अरुळात इन्नाळ्  
+मऩ्ऱिल् निऱैपऴि तूऱ्ऱि, निऩ्ऱु ऎऩ्ऩै वऩ्काऱ्ऱु अटुमे. 41  
+
+[[P82]] enRum punvAdai idu kaNdaRidum, ivvARu vemmai onRum uruvum suvadum teriyilam, Ongu asurar ponRum vakai puLLai UrvAn aruL aruLaada innaaL manRil niRaipazhi tooRRi, ninRu ennai vankaaRRu adumE.
+
+वऩ्काऱ्ऱु अऱैय ऒरुङ्के मऱिन्तु किटन्तलर्न्त,  
+मॆऩ्काल् कमलत्तटम्पोल् पॊलिन्तऩ, मण्णुम् विण्णुम्  
+ऎऩ्काऱ्कु अळविऩ्मै काण्मिऩ् ऎऩ्पाऩ् ऒत्तुवाऩ् निमिर्न्त  
+तऩ्काल् पणिन्त ऎऩ्पाल्, ऎम्पिराऩ् तटङ्कण्कळे.  
+
+42 vankaaRRu aRaiya orungE maRindu kidantu alarnta, menkAl kamalattadam pOl polintana, maNNum viNNum enkaaRku aLavinmai kaaNmin enbAn ottuvaan nimirnda tankAal paNinda enpAl, empirAn tadam kaNkaLE.
+
+कण्णुम् चॆन्तामरै कैयुम् अवैअटियो अवैये,  
+वण्णम् करियतोर् माल्वरै पोऩ्ऱु, मतिविकऱ्पाल्  
+विण्णुम् कटन्तु उम्पर् अप्पाल् मिक्कुमऱ्ऱु ऎप्पाल् ऎवर्क्कुम्  
+ऎण्णुम् इटत्ततुवो, ऎम्पिराऩतु ऎऴिल्निऱमे?  
+
+43 kaNNum sentAmarai kaiyum avai adiyO avaiyE, vaNNam kariyatOr mAlvarai pOnRu, madivikaRpAl [[P83]] viNNum kadandu umbar appAl mikku maRRu eppAl evarkkum eNNum idattaduvO, empirAnatu ezhilniRamE?
+
+नियमुयर् कोलमुम् पेरुम् उरुवुम् इवैयिवैयॆऩ्ऱु,  
+अऱमुयल् ञाऩच् चमयिकळ् पेचिलुम्, अङ्कङ्कॆल्लाम्  
+उऱवुयर् ञाऩच्चुटर् विळक्काय् निऩ्ऱतऩ्ऱि ऒऩ्ऱुम्  
+पॆऱमुयऩ्ऱार् इल्लैयाल्, ऎम्पिराऩ् तऩ् पॆरुमैयैये.  
+
+44 niyam uyarkOlamum pErum uruvum ivai ivai enRu, aRamuyal jn~Anac camayigaL pEsilum, angangellAm uRavuyar jn~Anac cudarviLakkAy ninRatanRi onRum peRa muyanRaar illaiyAl, empirAn tan perumaiyaiyE
+
+पॆरुङ्केऴलार् तम् पॆरुङ्कण् मलर्प् पुण्टरीकम् नम्मेल्  
+ऒरुङ्के पिऱऴवैत्तार् इव्वकालम्, ऒरुवर् नम्पोल्  
+वरुम् केऴ्पवर् उळरे? तॊल्लै वाऴियम् चूऴ्पिऱप्पुम्  
+मरुङ्के वरप्पॆऱुमे, चॊल्लु वाऴि मटनॆञ्चमे!  
+
+45 perunkEzhalAr tam perum kaN malarp puNdarIgam nammEl orunkE piRazhavaittAr ivvakAlam, oruvar nampOl varum kEzhpavar uLarE? tollai vAzhiyam soozhpiRappum marunkE varappeRumE, sollu vaazhi madanencamE!
+
+[[P84]] मटनॆञ्चम् ऎऩ्ऱुम् तमतॆऩ्ऱुम्, ओर् करुमम् करुति,  
+विटनॆञ्चै उऱ्ऱार् विटवो अमैयुम्, अप्पॊऩ् पॆयरोऩ्  
+तटनॆञ्चम् कीण्ट पिराऩार् तमतटिक् कीऴ्विटप् पोय्त्  
+तिटनॆञ्चमाय्, ऎम्मै नीत्तु इऩ्ऱु ताऱुम् तिरिकिऩ्ऱते.  
+
+46 madanencham enRum tamadenRum, Or karumam karudi, vidanenjai uRRaar vidavO amaiyum, appon peyarOn tadanencam keeNda pirAnAr tamatadik keezhvidap pOy tidanencamAy, emmai neettu inRu taaRum tirikinRatE.
+
+तिरिकिऩ्ऱतु वटमारुतम्, तिङ्कळ् वॆन्ती मुकन्तु  
+चॊरिकिऩ्ऱतु अतुवुमतु कण्णऩ् विण्णूर् तॊऴवे  
+चरिकिऩ्ऱतु चङ्कम् तण्णन्तुऴाय्क्कु वण्णम् पयलै  
+विरिकिऩ्ऱतु मुऴु मॆय्युम्, ऎऩ्ऩाङ्कॊल् ऎऩ् मॆल्लियऱ्के?  
+
+47 tirikinRadu vadamArutam, tingaL ventee mugantu sorikinRadu atuvum atu kaNNan viNNoor tozhavE sarikinRadu changam taNNam ntuzhAykku vaNNam payalai virikinRadu muzhu meyyum, en enaangkol en melliyaRkE?
+
+मॆल्लियल् आक्कैक् किरुमि, कुरुविल् मिळिर्तन्तु आङ्के  
+चॆल्लिय चॆल्कैत्तु उलकै ऎऩ्काणुम्, ऎऩ्ऩालुम् तऩ्ऩैच्  
+[[P85]] चॊल्लिय चूऴल् तिरुमालवऩ् कवियातु कऱ्ऱेऩ्?  
+पल्लियिऩ् चॊल्लुम् चॊल्ला कॊळ्वतो उण्टु पण्टुपण्टे.  
+
+48 melliyal aakkaik kirumi, kuruvil miLirtandu aangE chellia chelgaittu ulagai en kaaNum, ennAlum tannai cholliya soozhal tirumAlavan kavi yAtu kaRREn?
+
+palliyin chollum sollA koLvatO uNdu paNdu paNdE.
+
+पण्टुम् पलपल वीङ्किरुळ् काण्टुम्, इप्पायिरुळ्पोल्  
+कण्टुम् अऱिवतुम् केट्पतुम् यामिलम्, काळवण्ण  
+वण्टुण्तुऴाय्प् पॆरुमाऩ् मतुचूतऩऩ् तामोतरऩ्  
+उण्टुम् उमिऴ्न्तुम् कटाय, मण्णेर् अऩ्ऩ ऒण्णुतले!  
+
+49 paNdum palapala veengiruL kaaNdum, ippAy iruLpOl kaNdum aRivatum kEtpadum yAmilam, kaaLavaNNa vaNdu uNtuzhAyp perumAn madhusUdanan dAmOdaran uNdum umizhntum katAya, maNNEr anna oNNutalE!
+
+ऒण्णुतल् मामै ऒळि पयवामै, विरैन्तु नन्तेर्  
+नण्णुतल् वेण्टुम् वलव! कटाकिऩ्ऱु, तेऩ्नविऩ्ऱ  
+विण्मुतल् नायकऩ् नीळ्मुटि वॆण्मुत्त वाचिकैत्ताय्  
+मण्मुतल् चेर्वुऱ्ऱु, अरुवि चॆय्यानिऱ्कुम् मामलैक्के.  
+
+50 [[P86]] oNNutal mAmai oLi payavAmai, virainthu nam tEr naNNutal vENdum valava! kadAka inRu, tEn navinRa viNmutal nAyagan neeLmudi veNmutta vAsigaittAy maN mudhal sErvuRRu, aruvi seyyA niRkum mAmalaikkE
+
+मलैकॊण्टु मत्ता अरवाल् चुऴऱ्ऱिय मायप्पिराऩ्.  
+अलैकण्टु कॊण्ट अमुतम् कॊळ्ळातु कटल्, परतर्  
+विलैकॊण्टु तन्त चङ्कम् इवै वेरित् तुऴाय्तुणैयात्  
+तुलैकॊण्टु तायम् किळर्न्तु, कॊळ्वाऩ् ऒत्तऴैक्किऩ्ऱते. 51  
+
+malai koNdu mattA aravAl suzhaRRiya mAyappiraan.
+
+alai kaNdu koNda amudam koLLaatu kadal, paratar vilai koNdu tanda sangam ivai vErit tuzhAy tuNaiyA tulai koNdu tAyam kiLarndu, koLvAn ottazhaikkinRatE.
+
+अऴैक्कुम् करुङ्कटल् वॆण्तिरैक्कैकॊण्टु पोय्,अलर्वाय्  
+मऴैक्कण् मटन्तै अरवणैयेऱ, मण्मातर् विण्वाय्  
+अऴैत्तुप् पुलम्पि मुलैमलै मेल्निऩ्ऱुम् आऱुकळाय्  
+मऴैक् कण्ण नीीर्, तिरुमाल् कॊटियाऩ् ऎऩ्ऱु वार्किऩ्ऱते!  
+
+52 azhaikkum karunkadal veNtiraik kaikoNdu pOy, alarvAy mazhaikkaN madanthai aravaNai ERa, maNmaadar viNvAy [[P87]] azhaittup pulambi mulaimalai mEl ninRum aaRukaLAy mazhaik kaNNa neer, tirumAl kodiyAn enRu vArkinRatE!
+
+वारायिऩ मुलैयाळ् इवळ् वाऩोर् तलैमकऩाम्  
+चीरायिऩ तॆय्व नऩ्ऩोयितु, तॆय्वत् तण्णन्तुऴाय्त्  
+तारायिऩुम् तऴै आयिऩुम् तण् कॊम्पतायिऩुम् कीऴ्  
+वेरायिऩुम्, निऩ्ऱ मण्णायिऩुम् कॊण्टु वीचुमिऩे.  
+
+53 vArAyina mulaiyaaL ivaL vAnOr talaimagan Am, seer aayina deiva nal nOyithu, deivat taNNan thuzhAy taarAyinum tazhaiyAyinum taN kombatAyinum keezh vErAyinum, ninRa maNNaayinum koNdu veesuminE.
+
+वीचुम् चिऱकाल् पऱत्तिर्,विण्णाटु नुङ्कट्कु ऎळितु  
+पेचुम् पटियऩ्ऩ पेचियुम् पोवतु, नॆय्तॊटुवुण्टु  
+एचुम् पटियऩ्ऩ चॆय्युम् ऎम्मीचर् विण्णोर् पिराऩार्  
+माचिऩ् मलरटिक् कीऴ्, ऎम्मैच् चेर्विक्कुम् वण्टुकळे.  
+
+54 veesum siRakAl paRattir, viNNaadu ungkatku eLitu pEsum padiyanna pEsiyum pOvatu, neythodu vuNdu Esumpadi anna cheyyum em Isar viNNOr pirAnAr maasin malaradik keezh, emmaic sErvikkum vaNdugaLE.
+
+[[P88]] thiruvahindrapuram hayagrivar 88
+
+[[P89]] वण्टुकळो! वम्मिऩ् नीर्प्पू निलप्पू मरत्तिलॊण्पू,  
+उण्टु कळित्तु उऴल्वीर्क्कु ऒऩ्ऱुरैक्कियम्, एऩमॊऩ्ऱाय्  
+मण्तुकळाटि वैकुन्त मऩ्ऩाळ् कुऴल्वाय्विरैपोल्  
+विण्टुकळ् वारुम्, मलरुळवो नुम्वियलिटत्ते?  
+
+55 vaNdugaLO! vammin neerppU nilappU marattil oN pU, uNdu kaLittu uzhalveerkku onRu uraikkiyam, Enam onRaay maN thukaL aadi vaikuntam annaaL kuzhalvAy viraipOl viNdugaL vArum, malar uLavO num viyalidattE?
+
+वियलिटम् उण्ट पिराऩार् विटुत्त तिरुवरुळाल्,  
+उयलिटम् पॆऱ्ऱुय्न्तम् अञ्चलम् तोऴि, ओर् तण्तॆऩ्ऱल् वन्तु  
+अयलिटैयारुम् अऱिन्तिलर् अम्पून्तुऴायिऩ् इऩ्तेऩ्  
+पुयलुटै नीर्मैयिऩाल्, तटविऱ्ऱु ऎऩ् पुलऩ्कलऩे.  
+
+56 viyalidam uNda pirAnAr viduttha tiruvaruLaal, uyalidam peRRuyntham anjalam tOzhi, Or taN tenRal vandu ayalidaiyArum aRinthilar ampUntuzhAyin in thEn puyaludai neermaiyinAl, tadaviRRu en pulankalanE.
+
+पुलक्कुण्टल् अप्पुण्टरीकत्त पोर्क्कॆण्टै, वल्लियॊऩ्ऱाल्  
+विलक्कुण्टुलाकिऩ्ऱु वेल्विऴिक्किऩ्ऱऩ, कण्णऩ् कैयाल्  
+[[P90]] मलक्कुण्टु अमुतम् चुरन्त मऱिकटल् पोऩ्ऱवऱ्ऱाल्  
+कलक्कुण्ट नाऩ्ऱु कण्टार्, ऎम्मै यारुम् कऴऱलरे.  
+
+57 pulakkuNdal appuNdarIkatta pOr keNdai, valli onRaal vilakkuNdu ulAakinRu vElvizhikkinRana, kaNNan kaiyAl malakkuNdu amudam suranta maRikadal pOnRu avaRRaal kalakkuNda nAnRu kaNdAr, emmai yArum kazhaRalarE.
+
+कऴल्तलम् ऒऩ्ऱे निलमुऴुतायिऱ्ऱु, ऒरुकऴल्पोय्  
+निऴल्तर ऎल्ला विचुम्पुम् निऱैन्ततु, नीण्ट अण्टत्तु  
+उऴऱलर् ञाऩच्चुटर् विळक्काय् उयर्न्तोरै इल्ला  
+अऴऱलर् तामरैक् कण्णऩ्, ऎऩ्ऩो इङ्कु अळक्किऩ्ऱते?  
+
+58 kazhal thalam onRE nilamuzhutAyiRRu, oru kazhal pOy nizhalthara ellAa visumbum niRaintatu, neeNda aNdattu uzhaRalar jn~Anac chudar viLakkAy uyarntOrai illA azhaRalar tAmaraik kaNNan, ennO ingu aLakkinRatE?
+
+अळप्परुन् तऩ्मैय ऊऴियङ्कङ्कुल्, अन् तण्णन्तुऴाय्क्कु  
+उळप्पॆरुङ् कातलिऩ् नीळिय वायुळ, ओङ्कुमुन्नीर्  
+वळप्पॆरुनाटऩ् मतुचूतऩऩ् ऎऩ्ऩुम् वल्विऩैयेऩ्  
+तळप्पॆरु नीळ्मुऱुवल्, चॆय्यवाय तटमुलैये.  
+
+59 [[P91]] aLapparum thanmaiya Uzhi am kankul, am taNNantuzhAykku uLapperum kAthaliln neeLiya vAyuLa, Ongu munneer vaLapperunAaadan madhusUdanan ennum valvinaiyEn taLapperu neeL muRuval, seyyavAya tadamulaiyE.
+
+मुलैयो मुऴुमुऱ्ऱुम् पोन्तिल, मॊय्पूङ्कुऴल् कुऱिय  
+कलैयो अरैयिल्लै नावो कुऴऱुम्, कटल् मण्णॆल्लाम्  
+विलैयो ऎऩ मिळिरुम् कण् इवळ् परमे! पॆरुमाऩ्  
+मलैयो तिरु वेङ्कटमॆऩ्ऱु कऱ्किऩ्ऱ वाचकमे?  
+
+60 mulaiyO muzhu muRRum pOnthila, moi pUnguzhal kuRiya kalaiyO araiyillai nAvO kuzhaRum, kadal maNNellAm vilaiyO ena miLirum kaN ivaL paramE! perumAn malaiyO tiruvEnkadam enRu kaRkinRA vAchkgamE?
+
+वाचकम् चॆय्वतु नम्परमे?, तॊल्लै वाऩवर्तम्  
+नायकऩ् नायकर् ऎल्लाम् तॊऴुमवऩ्, ञालमुऱ्ऱुम्  
+वेयकम् आयिऩुम् चोरावकै इरण्टे अटियाल्  
+तायवऩ्, आय्क्कुलमाय् वन्तु तोऩ्ऱिऱ्ऱु नम्मिऱैये.  
+
+61 vAcagam ceyvatu nam paramE?, tollai vAnavar tam nAyagan nAyagar ellaam tozhum avan, jn~AlamuRRum [[P92]] vEyagam aayinum cOrA vagai iraNdE adiyaal tAyavan, aaykkulamAy vantu tOnRiRRu nam iRaiyE.
+
+इऱैयो इरक्किऩुम् ईङ्कोर् पॆण्पाल्, ऎऩवुम् इरङ्कातु,  
+अऱैयो! ऎऩ निऩ्ऱतिरुम् करुङ्कटल्, ईङ्कु इवळ्तऩ्  
+निऱैयो इऩि उऩ् तिरुवरुळाल् अऩ्ऱिक् काप्परिताल्  
+मुऱैयो, अरवणै मेल् पळ्ळिकॊण्ट मुकिल्वण्णऩे!  
+
+62 iRaiyO irakkinum IngOr peNpAl, enavum irangAtu, aRaiyO! ena ninRa tirum karunkadal, Ingu ivaLtan niRaiyO ini un tiruvaruLaal anRik kApparitAal muRaiyO, aravaNai mEl paLLi koNda mukil vaNNanE!
+
+वण्णम् चिवन्तुळ वाऩाटमरुम् कुळिर्विऴिय,  
+तण्मॆऩ् कमलत् तटम्पोल् पॊलिन्तऩ, तामिवैयो  
+कण्णऩ् तिरुमाल् तिरुमुकम् तऩ्ऩॊटुम् कातल् चॆय्तेऱ्कु  
+ऎण्णम् पुकुन्तु, अटियेऩॊटु इक्कालम् इरुक्किऩ्ऱवे.  
+
+63 vaNNam sivantuLa vAnAdu amarum kuLirvizhiya, taNmen kamalat tadampOl polintana, thAm ivaiyO kaNNan tirumAl tirumugan tannodum kAthal ceythERku eNNam pukuntu, adiyEnodu ikkAalam irukinRavE.
+
+[[P93]] इरुक्कार् मॊऴियाल् नॆऱियिऴुक्कामै, उलकळन्त  
+तिरुत्ताळिणै निलत्तेवर् वणङ्कुवर्, यामुम् अवा  
+ऒरुक्का विऩैयॊटुम् ऎम्मॊटुम् नॊन्तु कऩियिऩ्मैयिऩ्  
+करुक्काय् कटिप्पवर् पोल्, तिरुनामच् चॊल् कऱ्ऱऩमे.  
+
+64 irukkAr mozhiyAl neRi izhukkaamai, ulagaLanda tiruttaaLiNai nilattEvar vaNanguvar, yAmum avA orukkA vinaiyodum emmodum nondu kaniyinmaiyin karukkAy kadippavar pOl, tiru nAmac chol kaRRanamE
+
+कऱ्ऱुप् पिणैमलर्क् कण्णिऩ् कुलम् वॆऩ्ऱु, ओरो करुमम्  
+उऱ्ऱुप् पयिऩ्ऱु चॆवियॊटु उचावि, उलकमॆल्लाम्  
+मुऱ्ऱुम् विऴुङ्कि उमिऴ्न्त पिराऩार् तिरुवटिक्कीऴ्  
+उऱ्ऱुम् उऱातुम्, मिळिर्न्त कण्णाय् ऎम्मै उण्किऩ्ऱवे!  
+
+65 kaRRup piNaimalark kaNNin kulam venRu,OrO karumam uRRup payinRu seviyodu usaavi, ulagamellAm muRRum vizhungi umizhntha pirAnAr tiruvadikkeezh uRRum uRAdum, miLirnta kaNNaay emmai uNkinRavE!
+
+उण्णातु उऱङ्कातु उणर्वुऱुम् ऎत्तऩै योकियर्क्कुम्  
+ऎण्णाय् मिळिरुम् इयल्विऩवाम्, ऎरि नीर् वळिवाऩ्  
+[[P94]] मण्णाकिय ऎम्पॆरुमाऩ् तऩतु वैकुन्तमऩ्ऩाळ्  
+कण्णाय् अरुविऩैयेऩ्, उयिरायिऩ काविकळे.  
+
+66 uNNaatu uRankaatu uNarvuRum ettanai yOgiyarkkum eNNaay miLirum iyalvinavAm, eri neer vaLi vaan maNNaakiya em perumAn tanadu vaikuntham annaaL kaNNaay aruvinaiyEn, uyirAyina kAvikaLE.
+
+कावियुम् नीलमुम् वेलुम् कयलुम् पलपलवॆऩ्ऱु,  
+आवियिऩ् तऩ्मै अळवल्ल पारिप्पु, अचुरर् चॆऱ्ऱ  
+मावियम् पुळ्वल्ल मातवऩ् कोविन्तऩ् वेङ्कटम् चेर्  
+तूवियम् पेटै अऩ्ऩाळ्, कण्कळाय तुणैमलरे.  
+
+67 kAviyum neelamum vElum kayalum palapala venRu, aaviyin tanmai aLavalla paarippu, asurar seRRa mAviyam puLvalla mAdavan gOvindan vEnkatam cEr tooviyam pEdai annaaL, kankaLaaya tuNai malarE.
+
+मलर्न्ते ऒऴिन्तिल मालैयुम् मालैपॊऩ् वाचिकैयुम्  
+पुलन्तोय् तऴैप्पन्तर् तण्टुऱ नाऱ्ऱि, पॊरुकटल्चूऴ्  
+निलन्ताविय ऎम्पॆरुमाऩ् तऩतु वैकुन्तमऩ्ऩाय्!  
+कलन्तार् वरवॆतिर् कॊण्टु, वऩ्कॊऩ्ऱैकळ् कार्त्तऩवे.  
+
+68 [[P95]] malarndE ozhilindila mAlaiyum mAlai pon vAsigaiyum pulanm Oy tazhaippandar taNduRa naaRRi, porukadal sUzh nilam taviya em perumA tanatu vaikunta mannAy!
+
+kalantAr varavetir koNdu, vankonRaikaL kArttanavE.
+
+कारेऱ्ऱु इरुळ्चॆकिल् एऱ्ऱिऩ् चुटरुक्कुळैन्तु, वॆल्वाऩ्  
+पोरेऱ्ऱु ऎतिर्न्ततु पुऩ्तलै मालै, पुवऩियॆल्लाम्  
+नीरेऱ्ऱु अळन्त नॆटियपिराऩ् अरुळाविटुमे?  
+वारेऱ्ऱु इळमुलैयाय्, वरुन्तेल् उऩ् वळैत्तिऱमे.  
+
+69 kAr ERu iruL segil ERRin sudarukkuLaindhu, velvAn pOr ERRu etirndadu puntalai mAlai, bhuvani ellaam neer ERu aLantha nediya pirA aruLaavidumE?
+
+vArERRu iLamulaiyAy, varuntEl un vaLait tiRamE.
+
+वळैवाय्त् तिरुच्चक्करत्तु ऎङ्कळ् वाऩवऩार् मुटिमेल्,  
+तळैवाय् नऱुङ्कण्णित् तण्णन्तुऴाय्क्कु वण्णम् पयलै,  
+विळैवाऩ् मिकवन्तु नाळ्तिङ्कळ् आण्टु ऊऴि निऱ्क ऎम्मै  
+उळैवाऩ् पुकुन्तु, इतुवोर् कङ्कुल् आयिरम् ऊऴिकळे.  
+
+70 vaLaivAy tirucchakkarattu enkaL vAnavanAr mudimEl, taLaivAy naRunkaNNi taNNan tuzhAykku vaNNam payalai, [[P96]] viLaivAn miga vandhu naaL thingaL aaNdu Uzhi niRka emmai uLaivAn pugundu, idu Or kangul aayiram UzhigaLE
+
+ऊऴिकळाय् उलकेऴुम् उण्टाऩ् ऎऩ्ऱिलम्, पऴङ्कण्टु  
+आऴिकळाम् पऴ वण्णम् ऎऩ्ऱेऱ्कु, अःते कॊण्टु अऩ्ऩै  
+नाऴिवळोवॆऩ्ऩुम् ञालमुण्टाऩ् वण्णम् चॊल्लिऱ्ऱॆऩ्ऩुम्  
+तोऴिकळो! उरैयीर्, ऎम्मै अम्मऩै चूऴ्किऩ्ऱवे.  
+
+71 oozhikaLaay ulakEzhum uNdAn enRilam, pazham kaNdu aazhikaLaam pazha vaNNam enRERkku, ahthE koNdu annai nAzh ivaLO enum jn~AlamuNdAn vaNNam colliRR ennum tOzhigaLO! uraiyeer, emmai ammanai sUzhginRavE.
+
+चूऴ्किऩ्ऱ कङ्कुल् चुरुङ्का इरुळिऩ् करुन्तिणिम्पै,  
+पोऴ्किऩ्ऱ तिङ्कळम् पिळ्ळैयुम् पोऴ्क, तुऴाय्मलर्क्के  
+ताऴ्किऩ्ऱ नॆञ्चत्तु ऒरुतमियाट्टियेऩ् मामैक्कु इऩ्ऱु  
+वाऴ्किऩ्ऱवाऱु इतुवो, वन्तु तोऩ्ऱिऱ्ऱु वालियते.  
+
+72 soozhkhinRa kankul churunkA iruLin karum tiNimbai, pOzhkinRa tinkaL ampiLLaiyum pOzhga, tuzhAy malarkkE tAzhkinRa nenjattu oru tamiyAttiyEn mAmaikku inRu vAazhginRavARu ituvO, vanthu tOnRiRu vAliyatE.
+
+[[P97]] वाल् वॆण्णिलवु उलकारच् चुरक्कुम् वॆण् तिङ्कळॆऩ्ऩुम्,  
+पाल्विण् चुरवि चुरमुतिर् मालै, परितिवट्टम्  
+पोलुम् चुटरटलाऴिप्पिराऩ् पॊऴिल् एऴळिक्कुम्  
+चाल्पिऩ् तकैमै कॊलाम्, तमियाट्टि तळर्न्ततुवे?  
+
+73 vAl veNNilavu ulakArac curakkum veN tingaLennum, pAl viN suravi suramudir mAlai, paritivattam pOlum chudar adal AzhippirAn pozhil EzhaLikkum cAlbin tagaimai kolAm, tamiyAtti taLarntatuvE?
+
+तळर्न्तुम् मुऱिन्तुम् वरुतिरैप् पायल्, तिरुनॆटुङ्कण्  
+वळर्न्तुम् अऱिवुऱ्ऱुम् वैयम् विऴुङ्कियुम्, माल्वरैयैक्  
+किळर्न्तुम् अऱितरक् कीण्टॆटुत्ताऩ् मुटि चूटुतुऴाय्  
+अळैन्तुण् चिऱुपचुन् तॆऩ्ऱल्, अन्तो वन्तुलाकिऩ्ऱते!  
+
+74 taLarndum muRindum varutirai pAyal, tirunedunkaN vaLarntum aRivuRRum vaiyam vizhungiyum, mAlvaraiyai kiLarntum aRitarak keeNdeduttAn mudi choodu tuzhAy aLaindu uN siRu pasuntenRal, antO vandu ulAkinRatE!
+
+उलाकिऩ्ऱ कॆण्टै ऒळियम्पु, ऎम् आवियै ऊटुरुवक्  
+कुलाकिऩ्ऱ वॆञ्चिलै वाळ्मुकत्तीर्, कुऩि चङ्किटऱिप्  
+[[P98]] पुलाकिऩ्ऱ वेलैप् पुणरियम् पळ्ळियम्माऩ् अटियार्  
+निलाकिऩ्ऱ वैकुन्तमो, वैयमो नुम् निलैयिटमे?  
+
+75 ulAkinRa keNdai oLi ambu, em aaviyai Uduruvak kulAakinRa vem silai vANmugatteer, kuni sankidaRi pulAkinRa vElai puNariyam paLLi ammAn adiyAr nilAkinRa vaikuntamO, vaiyamO num nilai idamE?
+
+इटम्पोय् विरिन्तु इव्वुलकळन्ताऩ् ऎऴिलार् तण्तुऴाय्,  
+वटम्पोतिऩैयुम् मटनॆञ्चमे, नङ्कळ् वॆळ्वळैक्के  
+विटम्पोल् विरितल् इतुवियप्पे वियऩ् तामरैयिऩ्  
+तटम्पोतु ऒटुङ्क, मॆल्लाम्पल् अलर्विक्कुम् वॆण्तिङ्कळे.  
+
+76 idam pOy virindu ivvulagu aLantAn ezhilAr taNtuzhAy, vadam pOtinaiyum madanenjamE, nangaL veLvaLaikkE vidam pOl virital itu viyappE viyan tAmaraiyin tadampOtu odunga, mel aambal alarvikkum veNtinkaLE.
+
+तिङ्कळम्पिळ्ळै पुलम्पत् तऩ् चॆङ्कोल् अरचुपट्ट  
+चॆङ्कळम् पऱ्ऱि निऩ्ऱु ऎळ्कुपुऩ्मालै, तॆऩ् पालिलङ्कै  
+वॆङ्कळम् चॆय्त नम् विण्णोर् पिराऩार् तुऴाय्तुणैया  
+नङ्कळै मामै कॊळ्वाऩ्, वन्तु तोऩ्ऱि नलिकिऩ्ऱते.  
+
+77 [[P99]] thingaL am piLLai pulampa tan sengO arasupatta sengaLam paRRi ninRu eLgu punmaalai, ten pAl ilankai venkaLam ceyta nam viNNOr pirAnAar tuzhAy tuNaiyA nangaLai mAmai koLvAn, vandu tOnRi naliginRatE.
+
+नलियुम् नरकऩै वीट्टिऱ्ऱुम्, वाणऩ् तिण्तोळ् तुणित्त  
+वलियुम् पॆरुमैयुम् याऩ्चॊल्लुम् नीर्त्तल्ल, मैवरैपोल्  
+पॊलियुम् उरुविल् पिराऩार् पुऩै पून्तुऴाय् मलर्क्के  
+मॆलियुम् मटनॆञ्चिऩार्, तन्तु पोयिऩ वेतऩैये!  
+
+78 naliyum narakanai veettiRRum, vaaNan tiNtOL tuNitta valiyum perumaiyum yaam chollum neerttalla, maivarai pOl poliyum uruvil pirAnAr punai pUntuzhAy malarkkE meliyum mada nenjinAr, tandu pOyina vEtanaiyE!
+
+वेतऩै वॆण्पुरि नूलऩै, विण्णोर् परवनिऩ्ऱ  
+नातऩै ञालम् विऴुङ्कुम् अनातऩै, ञालन्तत्तुम्  
+पातऩैप् पाऱ्कटल् पाम्पणैमेल् पळ्ळि कॊण्टरुळुम्  
+चीतऩैये तॊऴुवार्, विण्णुळारिलुम् चीरियरे.  
+
+79 vEdanai veNpuri nUlanai, viNNOr parava ninRa nAdanai jn~Alam vizhungum anAtanai, jn~Alam tattum [[P100]] pAdanai paaRkadal pAmbaNai mEl paLLi koNdaruLum seetanaiyE tozhuvaar, viNNuLaarilum seeriyarE.
+
+चीर् अरचाण्टु तऩ् चॆङ्कोल् चिलनाळ् चॆलीइक्कऴिन्त,  
+पारर चॊत्तु मऱैन्ततु नायिऱु, पारळन्त  
+पेररचे! ऎम् विचुम्परचे! ऎम्मै नीत्तुवञ्चित्त  
+ओररचे! अरुळाय्, इरुळाय् वन्तु उऱुकिऩ्ऱते.  
+
+80 seer arasANdu tan sengOl sila naL seleeikkazhindha, pArara sottu maRaindatu nAyiRu, pAr aLanda pErarasE! em visumbarase! emmai neettu vancitta OrarasE! aruLaay, iruLaay vantu uRuginRathE.
+
+उऱुकिऩ्ऱ कऩ्मङ्कळ् मेलाऩ ओर्प्पिलराय्, इवळैप्  
+पॆऱुकिऩ्ऱ तायर् मॆय् नॊन्तु पॆऱार्कॊल् तुऴाय्कुऴल्वाय्त्  
+तुऱुकिऩ्ऱिलर् तॊल्लै वेङ्कटमाट्टवुम् चूऴ्किऩ्ऱिलर्  
+इऱुकिऩ्ऱताल् इवळाकम्, मॆल्लावि ऎरिकॊळ्ळवे.  
+
+81 uruginRa kanmangkaL mElAna OrppilarAy, ivaLaip perukinRa tAyar mey nontu peRaar kol tuzhAy kuzhal vAy tuRukinRilar tollai vEngkatam Attavum sUzhkinRilar irukinRatAl ivaL aagam, mellAvi erikoLLavE.
+
+[[P101]] ऎरिकॊळ् चॆन्नायिऱु इरण्टुटऩे उतयम् मलैवाय्,  
+विरिकिऩ्ऱ वण्णत्त ऎम्पॆरुमाऩ्कण्कळ्, मीण्टवऱ्ऱुळ्  
+ऎरिकॊळ् चॆन्ती वीऴ् अचुररैप् पोल ऎम् पोलियर्क्कुम्  
+विरिव चॊल्लीर् इतुवो, वैयमुऱ्ऱुम् विळरियते?  
+
+82 erikoL chennAyiRu iraNdudanE udayam malaivAy, virikinRa vaNNatta em perumAan kaNkaL, meeNdavaRRuL erikoL sentee veezh asuraraip pOla em pOliyarkkum viriva solleer ituvO, vaiyamuRRum viLariyatE?
+
+विळरिक् कुरल् अऩ्ऱिल् मॆऩ्पटैमेकिऩ्ऱ मुऩ्ऱिल् पॆण्णै,  
+मुळरिक् कुरम्पै इतुवितुवाक, मुकिल्वण्णऩ् पेर्  
+किळरिक् किळरिप् पितऱ्ऱुम् मॆल्लावियुम् नैवुमॆल्लाम्  
+तळरिऱ् कॊलो अऱियेऩ्, उय्यलावतु इत् तैयलुक्के!  
+
+83 viLarik kural anRil menpadai mEginRa munRil peNNai, muLarik kurambai itu ituvAga, mukilvaNNan pEr kiLarik kiLarip pitaRRum mellAviyum naivum ellAm taLarin kolO aRiyEn, uyyal Avatu ittaiyalukkE!
+
+तैयल्नल्लार्कळ् कुऴाङ्कळ् कुऴिय कुऴुविऩुळ्ळुम्,  
+ऐयनल्लार्कळ् कुऴिय विऴविऩुम्, अङ्कङ्कॆल्लाम्  
+[[P102]] कैय पॊऩ्ऩाऴि वॆण चङ्कॊटुम् काण्पाऩ् अवावुवऩ् नाऩ्  
+मैयवण्णा! मणिये, मुत्तमे! ऎऩ्ऱऩ् माणिक्कमे!  
+
+84 taiyal nallArgaL kuzhAngaL kuzhiya kuzhuvinuLLum, aiya nallAargaL kuzhiya vizhavinum, angkangkellaam kaiya ponnAzhi veN sangodum kaaNbAn avAvuvan nAn maiyavaNNaa! maNiyE, muttamE! en tan maaNikkamE!
+
+माणिक्कङ् कॊण्टु कुरङ्कॆऱिवॊत्तु इरुळोटु मुट्टि,  
+आणिप्पॊऩ्ऩऩ्ऩ चुटर्पटुमालै, उलकळन्त  
+माणिक्कमे! ऎऩ् मरकतमे! मऱ्ऱॊप्पारै इल्ला  
+आणिप्पॊऩ्ऩे, अटियेऩुटैयावि यटैक्कलमे!  
+
+85 maaNikkam koNdu kurangeRi ottu iruLOdu mutti, aaNipponanna sudar padu mAlai, ulagaLanda maaNikkamE! en maragatamE! maRRoppArai illA aaNipponnE, adiyEnudaiya Avi adaikkalamE!
+
+अटैक्कलत्तु ओङ्कु कमलत्तलरयऩ् चॆऩ्ऩियॆऩ्ऩुम्,  
+मुटैक्कलत् तूण् मुऩ् अरऩुक्कु नीक्कियै, आऴिचङ्कम्  
+पटैक्कलम् एन्तियै वॆण्णॆय्क्कु अऩ्ऱाय्च्चि वऩ् ताम्पुकळाल्  
+पुटैक् कलन्ताऩै, ऎम्माऩै ऎऩ् चॊल्लिप् पुलम्पुवऩे?  
+
+86 [[P103]] adaikkalatu Ongu kamalattalar ayan chenni ennum, mudaikkalattu ooN mun aranukku neekkiyai, aazhi cangkam padaikkalam Entiyai veNNeikku anRu aaycchi vantAmbukaLaal pudaikka alantAnai, emmAnai en cholli pulambuvanE?
+
+पुलम्पुम् कऩकुरल् पोऴ्वाय अऩ्ऱिलुम्, पूङ्कऴिपाय्न्तु  
+अलम्पुम् कऩकुरल् चूऴ्तिरै आऴियुम्, आङ्कवैनिऩ्  
+वलम्पुळ्ळतु नलम् पाटुमितु कुऱ्ऱमाक वैयम्  
+चिलम्पुम् पटि चॆय्वते, तिरुमाल् इत् तिरुविऩैये?  
+
+87 pulambum ganakural pOzhvAya anRilum, pUngazhi pAyntu alambum ganakural sUzhtirai aazhiyum, aangavai nin valambuLLatu nalam pAdum itu kuRRamAga vaiyam silambumpadi seyvatE, tirumAl ittiruvinaiyE?
+
+तिरुमाल् उरुवॊक्कुम् मेरु, अम्मेरुविल् चॆञ्चुटरोऩ्  
+तिरुमाल् तिरुक्कैत् तिरुच्चक्करमॊक्कुम्, अऩ्ऩकण्टुम्  
+तिरुमाल् उरुवोटु अवऩ् चिऩ्ऩमे पितऱ्ऱा निऱ्पतोर्  
+तिरुमाल् तलैक्कॊण्ट नङ्कट्कु, ऎङ्केवरुम् तीविऩैये?  
+
+88 tirumAl uruvokkum mEru, am mEruvil cenchudarOn tirumAl tirukkai tirucchakkaram okkum, annakaNdum [[P104]] tirumAl uruvOdu avan chinnamE pitaRRaa niRpatu Or tirumAl talaikkoNda nangkatku, engE varum teevinaiyE?
+
+तीविऩैकट्कु अरु नञ्चै, नल्विऩैक्कु इऩ्ऩमुतै,  
+पूविऩै मेविय तेवि मणाळऩै, पुऩ्मैयॆळ्कातु  
+आविऩै मेय्क्कुम् वल्लायऩै अऩ्ऱुलकु ईरटियाल्  
+ताविऩ एऱ्ऱै ऎम्माऩै ऎञ्ञाऩ्ऱु तलैप्पॆय्वऩे?  
+
+89 teevinaikatku aru nanjai nalvinaikku innamudai, poovinai mEviya dEvi maNaaLanai, punmai eLgAtu aavinai mEykkum val Ayanai anRu ulaku eeradiyAl tAvina ERRai emmAnai ejn~AnRu talaippeyvanE?
+
+तलैप्पॆय्तु याऩुऩ् तिरुवटि चूटुम् तकैमैयिऩाल्,  
+निलैप्पॆय्त आक्कैक्कु नोऱ्ऱ इम्मायमुम्, मायम्चॆव्वे  
+निलैप्पॆय्तिलात निलैमैयुम् काण्तोऱु अचुरर्कुऴाम्  
+तॊलैप्पॆय्त नेमियॆन्ताय्, तॊल्लैयवूऴि चुरुङ्कलते.  
+
+90 talaippeytu yAn un tiruvadi choodum takaimaiyinAl, nilaippeita aakkaikku nORRa im mAyamum, mAyam sevvE nilaippeytilAta nilaimaiyum kaaNdORu asurar kuzhAm tolaippeyta nEmi entAy, tollai Uzhi surungalatE.
+
+[[P105]] melkote sampathkumaran with vairamudi 105
+
+[[P106]] चुरुङ्कुऱि वॆण्णॆय् तॊटुवुण्ट कळ्वऩै, वैयमुऱ्ऱुम्  
+ऒरुङ्कुऱ उण्ट पॆरुवयिऱ्ऱाळऩै, मावलिमाट्टु  
+इरुङ्कुऱळाकि इचैयवोर् मुमूवटि वेण्टिच्चॆऩ्ऱ  
+पॆरुङ्किऱियाऩै अल्लाल्, अटियेऩ् नॆञ्चम् पेणलते.  
+
+91 churunguRi veNNei toduvuNda kaLvanai, vaiyamuRRum orungura uNda peruvayiRRaaLanai, mAvalimAttu irungkuRaL aagi isaiya Or mUvadi vENdi cenRa perunkiRiyAnai allAl, adiyEn nencham pENalatE.
+
+पेणलम् इल्ला अरक्कर् मुन्नीर पॆरुम्पतिवाय्,  
+नीणनकर् नीळॆरि वैत्तरुळायॆऩ्ऱु, निऩ्ऩैविण्णोर्  
+ताणिलन्तोय्न्तु तॊऴुवर् निऩ्मुमूर्त्ति पल्कूऱ्ऱिलॊऩ्ऱु  
+काणलुमाङ्कॊल् ऎऩ्ऱे, वैकल् मालैयुम् कालैयुमे.  
+
+92 pEN nalam illA arakkar munneera perum pativAy, neeNnagar neeLeri vaittu aruLaay enRu, ninnai viNNOr tAL nilam tOyndu tozhuvar nin moorti palkURRil onRu kaaNalumAm kol enRE, vaigal mAlaiyum kAlaiyumE.
+
+कालै वॆय्योऱ्कु मुऩ्ऩोट्टुक् कॊटुत्त कङ्कुल् कुऱुम्पर्  
+मालै वॆय्योऩ् पट वैयकम् पावुवर्, अऩ्ऩकण्टुम्  
+[[P107]] कालै नऩ्ञाऩत्तुऱै पटिन्ताटिक् कण्पोतु चॆय्तु  
+मालै नऩ्ऩाविल् कॊळ्ळार्, निऩैयारवऩ् मैप्पटिये.  
+
+93 kAlai veyyORku mun Ottukkodutta kangul kuRumbar mAlai veyyOn pada vaiyagam pAvuvar, anna kaNdum kAlai nal jn~AnattuRai padintAdik kaNpOdu, ceithu mAlai nal nAvil koLLaar, ninai yAr avan maippadiyE.
+
+मैप्पटि मेऩियुम् चॆन्तामरैक्कण्णुम् वैतिकरे,  
+मॆय्प्पटियाल् उऩ् तिरुवटि चूटुम् तकैमैयिऩार्,  
+ऎप्पटि ऊरामिलैक्कक् कुरुट्टामिलैक्कुम् ऎऩ्ऩुम्  
+अप्पटि याऩुम् चॊऩ्ऩेऩ् अटियेऩ् मऱ्ऱु यातॆऩ्पऩे?  
+
+94 maippadi mEniyum sentAmaraik kaNNum vaidigarE, meyppadiyal un tiruvadi sUdum tagaimaiyinAr, eppadi Ur aamilaikkak kuruttA milaikkum ennum appadi yAnum chonnEn, adiyEn maRRu yAtu enbanE?
+
+याताऩुम् ओराक्कैयिल् पुक्कु, अङ्काप्पुण्टुम् आप्पविऴ्न्तुम्  
+मुमूतावियिल् तटुमाऱुम् उयिर् मुऩ्ऩमे, अतऩाल्  
+याताऩुम् पऱ्ऱि नीङ्कुम् विरतत्तै नल्वीटु चॆय्युम्  
+माताविऩैप् पितुवै, तिरुमालै वणङ्कुवऩे.  
+
+95 [[P108]] yAtAnum Or Akkaiyil pukku, angu aappuNdum aappavizhndum mUtAviyil tadumARum uyir munnamE, adanAl yAtAnum paRRi neengum viratattai na lveedu ceyyum mAtAvinaip pituvai, tirumAlai vaNanguvanE.
+
+वणङ्कुम् तुऱैकळ् पलपल आक्कि, मतिविकऱ्पाल्  
+पिणङ्कुम् चमयम् पलपल आक्कि, अवैयवैतोऱु  
+अणङ्कुम् पलपल आक्कि निऩ्मुमूर्त्ति परप्पिवैत्ताय्  
+इणङ्कु निऩ्ऩोरै इल्लाय्, निऩ्कण् वेट्कै ऎऴुविप्पऩे.  
+
+96 vaNangum tuRaigaL palapala aakki, mati vikaRpAl piNangum camayam palapala aakki, avaiyavaitOru aNangum palapala aakki nin moortthi parappi vaittAy iNangu ninnOrai illAy, ninkaN vEtkai ezhuvippanE.
+
+ऎऴुवतुम् मीण्टे पटुवतुम् पट्टु, ऎऩै ऊऴिकळ् पोय्क्  
+कऴिवतुम् कण्टु कण्टु ऎळ्कलल्लाल्, इमैयोर्कळ् कुऴाम्  
+तॊऴुवतुम् चूऴ्वतुम् चॆय् तॊल्लैमालैक् कण्णारक् कण्टु  
+कऴिवतोर् कातलुऱ्ऱार्क्कुम्, उण्टो कण्कळ् तुञ्चुतले? 97  
+
+ezhuvatum meeNdE paduvatum pattu, enai UzhigaL pOy kazhivatum kaNdu kaNdu eLkalallAl, imaiyOrkaL kuzhAm [[P109]] tozhuvatum sUzhvatum cey tollai maalai kaNNaarak kaNdu kazhivatOr kAthal uRRaarkkum, uNdO kaNkaL tunchutalE?
+
+तुञ्चा मुऩिवरुम् अल्लातवरुम् तॊटरनिऩ्ऱ,  
+ऎञ्चाप् पिऱवि इटर्कटिवाऩ्, इमैयोर् तमक्कुम्  
+तऩ्चार्विलात तऩिप्पॆरु मुमूर्त्ति तऩ् मायम्चॆव्वे  
+नॆञ्चाल् निऩैप्परिताल्, वॆण्णॆयवूण् ऎऩ्ऩुम् ईऩच्चॊल्ले. 98  
+
+tunchA munivarum allAtavarum todara ninRa, enjAp piRavi idar kadivAn, imaiyOr tamakkum tan cArvilAta tanipperu moortthi tan mAyam chevvE nenchAl ninaipparitAl, veNNey ooN ennum eenac chollE.
+
+ईऩच्चॊल्लायिऩुम् आक, ऎऱितिरै वैयम् मुऱ्ऱुम्  
+एऩत्तु उरुवाय् इटन्तपिराऩ्, इरुङ् कऱ्पकम्चेर्  
+वाऩत्तवर्क्कुम् अल्लातवर्क्कुम् मऱ्ऱॆल्लायवर्क्कुम्  
+ञाऩप् पिराऩै अल्लाल् इल्लै नाऩ् कण्ट नल्लतुवे.  
+
+99 eenac chollAyinum aaga, eRi tirai vaiyam muRRum Enattu urvAy idanta pirAan, irungkaRpakam cEr vAnattavarkkum allAtavarkkum maRRellAyavarkkum jn~Ap pirAnai allAl illai nAn kaNda nalladuvE.
+
+[[P110]] नल्लार् नविल् कुरुकूर् नकराऩ्, तिरुमाल् तिरुप्पेर्  
+वल्लार् अटिक्कण्णि चूटिय माऱऩ् विण्णप्पम् चॆय्त  
+चॊल्लार् तॊटैयल् इन्नूऱुम् वल्लार् अऴुन्तार् पिऱप्पाम्  
+पॊल्ला अरुविऩै मायवऩ् चेऱ्ऱु अळ्ळल् पॊय्न्निलत्ते 100  
+
+nallAr navil kuruhoor nagarAan, tirumAl tiruppEr vallAar adikkaNNi soodiya mARan viNNappam seydha sollAr todaiyal innooRum vallAr azhunthAr piRappAm pollA aruvinai mAya van chERRu aLLal poinnilattE.
+
+नम्माऴ्वार् तिरुवटिकळे चरणम्  
+
+nammAzhvaar tiruvadigaLE SaraNam [[P112]] Sundara simham - ahobila mutt 112
+
+[[P113]] श्रीः  
+SUNDARASIMHAM SERIES OF EBOOKS  
+
+(http://www.sundarasimham.org/e-books.htm)
+
+(The titles below are hyper-linked to individual eBooks. If the pointer is placed over the text and clicked, you can access the titles online)
+
+eBook # Title eBook # Title 1 SrI Stuti 17 Vegasethu stOtram 2 BhU Stuti 18 Panniru nAmam 3 Godha Stuti 19 RAmAnujar Chronology 4 HayagrIva Stotram 20 Charama Surukku 5 Raghuveera Gadyam 21 AahAra Niyamam 6 ParamArta Stuti 22 Gopala Vimsati 7 Sudarshana Ashtakam 23 Navamani MAlai 8 kAmAsikAshtakam 24 Thirumanthira Churukku 9 AshtabhujAshtakam 25 PAdukA Satakam 10 Garuda Dandakam 26 Amruta Ranjani 11 Thirucchinna mAlai 27 PradAna Satakam 12 Arutta Panchakam 28 DevarAjAshtakam 13 Dvaya Churukku 29 HayagrIva Panjaram 14 VairAgya Panchakam 30 GeetArtha Sangraham 15 DasAvatAra slOkam 31 Adaikala Patthu 16 DayA satakam 32 Azhagiyaingar Thaniyans 113 PadukA Sahasram [[P114]] eBook # Title eBook # Title 33 Paramatha Bhangam 54 NacchiyAr Thirumozhi 34 Prabhanda SAram 55 Pillayandhadhi 35 Nrusimha PanchAmrutham 56 Chitra DesikIyam 36 Vaishnava Dinasari 57 SaraNAgati Deepika 37 Mey Viratha Manmiyam 58 Paramapada Sopanam 38 Guna Ratna kOsam 59 Sri Bhashyam Vol1 39 Abheeti Stavam 60 Sri Bhashyam Vol2 40 Mummani KOvai 61 Vaikuntha Stavam 41 Sandhya Devathaas 62 Thiruppavai 42 Injimedu Azhagiya Singar 63 Tattva Padhavee 43 43rd Pattam Jeer 64 Agaramanimaala Stotram 44 44th Pattam Jeer 65 Mangalya Stavam 45 Prakrutam Azhagiya Singar 66 HayagrIva SahasranAmam 46 Rig UpAkarma 67 Narasimha AvatAram 47 Yajur UpAkarma 68 Rahasya Navaneetham 48 SAma UpAkarma 69 Rahasya Padavee 49 Stotra Ratnam 70 Thiruppalliyezhuchchi 50 Amruta svAdini 71 SaranAgathi (Tamil)
+
+51 AdhikAra Sangraham 72 Dehaleesa Stuti 52 Thirumanjana Kattiyam 73 Purusha SUktham 53 SrI Stavam 74 Desika Darsanam 114 [[P115]] eBook # Title eBook # Title 75 Bhagavad dyAna sopanam 95 Sri Venkatesha Ashtottaram (Brahmanda Puranam)
+
+76 SubhAshita Neevi 96 Sri Venkatesha Ashtottaram (Varaha Puranam)
+
+77 NaimisAranyam 97 Famous Five 78 AparyAptAmrutha sopanam 98 Arithmetic and Almighty 79 A Day in Sri Matam 99 Peerless Preceptor 80 ThiruppallANDu 100 SrI Lakshmi Sahasram 81 Thiruvellur 101 Sri Venkatesha Sahasram 82 Vedams ad upanishads 102 PadukA Sahasra Yantrams 83 Thiruviruththam 103 ThirunedunthanDakam 84 ThiruvAsiriyam 104 ThirukkurunthanDakam 85 Periya thiruvandhadhi 105 ThiruvezhukURRirukkai 86 Thiruvaimozhi 106 Manthra Pushpam 87 Desika Sahasranaamam 107 Virodha ParihAram 88 Satha DUshani 108 Oppiliappan vaibhavam 89 Tattva Muktha kalApam 90 Chillarai Rahasyam 91 Srimad RahasaTrayaSAram 92 Fabulous Four 93 Sudarashana Vaibhavam 94 Sri Venkatesha Sooktis 115 Vedams and upanishads [[P116]] ahObilavalli - Chenchulakshmi thAyAr - ahobilam 116
+
+[[P117]] श्रीः  
+AHOBILAVALLI SERIES OF EBOOKS  
+
+(http://www.ahobilavalli.org/ebooks.htm)
+
+(The titles below are hyper-linked to individual eBooks. If the pointer is placed over the text and clicked, you can access the titles online)
+
+eBook # Title eBook # Title 1 DanurmAsa ArAdanam 17 Thiruvellarai 2 SALagrama ArAdanam 18 Achyutha Satakam 3 Mukunda MAlA 19 Sundara kANDam 4 VAsantika parinayam 20 RanganAtha Mahimai Vol 1 5 SampradAya parisuddhi 21 RanganAtha Mahimai Vol 2 6 ThiruppAvai 22 RanganAtha Mahimai Vol 3 7 YatirAja Saptati 23 RanganAtha mahimai Vol 4 8 AthimAnusha Stavam 24 Thiru Vaikunta Vinnagaram 9 Anjali Vaibhavam 25 Thiru ThevanAr Thogai 10 ThiruvellakuLam 26 Thiru Semponsei Koil 11 DevanAyaka Pancasat 27 Thiru Arimeya Vinnagaram 12 NyAsa Dasakam 28 Ramanusar nURRandhAdhi 13 NyAsa Tilakam 29 VishnuSahasranAmam Vol1 14 NyAsa Vimsati 30 VishnuSahasranAmam Vol2 15 PeirazhwAr krishnAnubavam 31 VishnuSahasranAmam Vol3 16 AmalanAthipirAn 32 VishnuSahasranAmam Vol4 117 [[P118]] eBook # Title eBook # Title 33 VishnuSahasranAmam Vol5 54 Bhagavan nAma sahasram - 2 34 VaradarAja Pancasat 55 Bhagavan nAma sahasram - 3 35 Vishnu SUktham 56 Apamarjana Stotram 36 ThirutheRRiambalam 57 PerumAL Thirumozhi 37 Varaha Puranam 58 Jitante Stotram - Vol 1 38 Vasudeva PunyahavAcanam 59 Jitante Stotram - Vol 2 39 Samaveda PunyahavAcanam 60 Jitante Stotram - Vol 3 40 Brahmotsavam 61 Jitante Stotram - Vol 4 41 Homa Havis and Yajna 62 Sri Varadaraja stavam 42 Raghava YadavIyam 63 Acharya Panchasat 43 Yadavabhyudayam 64 Bhagavan Gunaratnasatakam 44 Lakshminarayana Hrdayam 65 Garuda Panchasat 45 RAmAshtaka Kritis 66 Rangaraja Stavam 46 HanUmath vaibhavam 67 Tattva Nirnayam 47 Manasa Aradanam slokam 68 Sundarabahu Stavam 48 Ekadashi & other vrtams 69 Vaibhava PrAkAshika 49 Mahalakshmi Kritis 70 KomalA Dandakam 50 Ahobila Divya Desam 71 ThiruppullAni 51 VaradarAja panchakam 52 SadAchAryAs 53 Bhagavan nAma sahasram - 1 118
+
+[[P119]] F„G  
+MORE TITLES COMING SOON  
+F„G  
+
+119
+</details>
+
+<details><summary>वऴुत्तूर् श्रीधरन् (Ta) (यान्त्रिक-पाठः)</summary>
+
+*OCR via Google Drive (`sadagopan.org`, SV036).*
+
+Fraw
+17
+
+नम्माऴ्वारिऩ् तिरुविरुत्तम्
+
+(मूलम्, पतवुरै ...तमिऴिल्)
+
+Srimath Thirukudamnhai Andaya Srimath Vedantharamanuja Mahadeskan
+
+तॊकुत्तळिप्पवर् ::वऴुत्तूर् श्रीतरऩ्
+
+आण्टवऩ् तिरुवटि
+
+तिरुविरुत्तम्
+
+तऩियऩ्:
+
+ऒरु विरुत्तम् पुक्कु, उऴलुऱुवीर्! ऒरु विरुत्तम् पुकुतामल्, कुरुकैयर् कोऩ् उरैत्त, तिरु विरुत्तत्तु, ओरटि, कऱ्ऱु इरीर् !
+
+तऩियऩ्:
+
+करु
+करु, विरुत्तक्, कुऴि, नीत्तपिऩ् ; कामक्, कटुम् - कुऴि, वीऴ्न्तु ;
+
+ऒरु, विरुत्तम्, पुक्कु ; उऴल्, उऱुवीर्! उयिरिऩम् पॊरुळ्कट्कु - ऒरु, विरुत्तम्, पुकुतामल्; कुरुकैयर्, कोऩ् - उरैत्त,
+
+तिरुविरुत्तत्तु - ओर् - अटि, कऱ्ऱु - इरीर् ! तिरु नाट्टु - अकत्ते
+
+कर्प्पम् आकिऱ,
+
+......
+विरुत्तक् ...
+
+कुऴि ......
+
+नीत्तपिऩ्
+वट्टमाऩ
+
+कुऴियै*,*
+
+विट्ट पिऩ्पु ;
+
+चिऱ्ऱिऩ्प अऩुपवम् आकिय,
+कामक्.....
+
+कटुम् ........
+कॊटिय*,*
+
+कुऴि
+कुऴियिल्,
+
+वीऴ्न्तु ......
+विऴुन्तु ;
+
+ऒरु
+ऒप्पऱ्ऱ,
+
+विरुत्तम् .......
+मिक्क किऴत्तऩत्तै,
+
+पुक्कु ....
+अटैन्तु ;
+
+उऴलुऱुवीर् .......
+अलैन्तु कॊण्टिरुक्कुम् जऩङ्कळे!
+
+उयिरिऩ्
+.....
+उङ्कळ् उयिर्,
+
+पॊरुळ्कट्कु ............. अटैय वेण्टिय पयऩ्कळुक्कु,
+
+ऒरु विरुत्तम् ......
+इटैयूऱु,
+
+पुकुतामल्
+चिऱितुम् नेरातपटि,
+
+कुरुकैयर्.
+तिरुक् कुरुकूरिल् उळ्ळार्क्कु,
+
+कोऩ्
+तलैवर् आऩ नम्माऴ्वार्,
+
+उरैत्त .......
+अरुळिच् चॆय्त,
+
+तिरुविरुत्तत्तु ... तिरुविरुत्तम् ऎऩुम् नूलिल्,
+
+ओर् अटि
+
+कऱ्ऱु
+ऒरु पातत्तै,
+
+अप्यसित्तु उणर्न्तु,
+
+तिरुनाट्टु अकत्ते ..... परम पतत्तिल्,
+
+इरीर् .......
+वाऴ्वीराक !
+
+001 / 100
+
+उयिर् अळिप्पाऩ्, ऎन्निऩ्ऱ योनियुमाय्प् पिऱन्ताय् ! इमैयोर् तलैवा !
+
+अटियेऩ् चॆय्युम् विण्णप्पम्, निऩ्ऱु, केट्टु, अरुळाय् !
+
+पॊय्न्, निऩ्ऱ, ञाऩमुम् ; पॊल्ला, ऒऴुक्कुम् - अऴुक्कु उटम्पुम्
+
+इन्निऩ्ऱ, नीर्मै ; इऩि, याम् - उऱामै ; उयिर् - अळिप्पाऩ्,
+
+ऎन्निऩ्ऱ, योनियुमाय्प्, पिऱन्ताय् ! इमैयोर्, तलैवा!
+
+मॆय्न्, निऩ्ऱु, केट्टु, अरुळाय् ! अटियेऩ्, चॆय्युम्, विण्णप्पमे !
+
+उयिर्................. ऎल्लाप् पिराणिकळैयुम्,
+
+अळिप्पाऩ्
+.........
+रक्षित्तु अरुळ्वतऱ्काक,
+
+ऎन्निऩ्ऱ............ पल वकैप्पट्ट,
+
+योनियुमाय्प् पिऱप्पुकळैयुम् उटैयऩाय्,
+....
+
+पिऱन्ताय् ........... तिरु अवतरित्तवऩे!
+
+मैयोर् ........ तेवर्कळुक्कुत्,
+
+तलैवा
+.....
+. तलैवऩे!
+
+पॊय्न्... पॊय्म्मै,
+
+निऩ्ऱ
+निलै पॆऱ्ऱ,
+
+ञाऩमुम्........... अऱिवुम् ;
+
+पॊल्ला ..... .... Su,
+
+ऒऴुक्कुम् .......
+
+अऴुक्कु .........
+नटत्तैयुम्;
+
+अचुत्तङ्कळोटु कूटिय,
+
+उटम्पुम्............... चरीरमुम् आक, इवऱ्ऱोटु कूटिय,
+
+इन्निऩ्ऱ .......
+इव्वण्णमाऩ,
+
+नीर्मै ......
+पिऱप्पुत् तुऩ्पत्तै ;
+
+इऩि
+इऩिमेल्,
+
+याम्.....
+नाङ्कळ्,
+
+उऱामै
+
+अटियेऩ्
+अटैय मुटियातपटि,
+
+उऩतु अटियवऩाऩ नाऩ् ;
+
+चॆय्युम्.........
+चॊल्लुम्,
+
+ॆ
+OLDE......
+उण्मैयाऩ,
+
+विण्णप्पमे ...... विज्ञापऩत्तै,
+
+निऩ्ऱु
+निऩ्ऱु,
+
+केट्टु
+नी केट्टु,
+
+अरुळाय्
+अरुळ वेण्टुम्!
+
+002 / 100
+
+कण्णऩ् इणै अटिक्के, अऩ्पु चूट्टिय, चूऴ् कुऴऱ्के,
+
+चे अरिक् कण्, अऴु नीर् तुळुम्प अमलरुकिऩ्ऱऩ! वाऴि !
+
+चॆऴुनीर्त्, तटत्तुक्, कयल्, मिळिर्न्ताल् - ऒप्प ; चे - अरिक्, कण् ;
+
+अऴु, नीर्, तुळुम्प - अमलरुकिऩ्ऱऩ ! वाऴि ! अरो;
+
+मुऴु, नीर्, मुकिल्, वण्णऩ् ; कण्णऩ् ; विण् - नाट्टवर् ;
+
+तॊऴु , नीर् - इणै - अटिक्के ; अऩ्पु, चूट्टिय, चूऴ्, कुऴऱ्के!
+मुऴु नीर् ......
+
+मुकिल् वण्णऩ्
+
+कण्णऩ्
+.....
+
+मूतुवर् आम्
+.........
+निऱैन्त नीरै उटैय*,*
+
+काळमेकम् पोल्, निऱत्तै उटैयवऩाऩ,
+
+ऎम्पॆरुमाऩुटैय ;
+
+यावर्क्कुम् मुऱ्पट्टवर् आऩ,
+
+विण् - नाट्टवर् ...
+..... परम पतत्तु नित्य सूरिकळ्,
+
+तॊऴु नीर्............... वणङ्कुम् तऩ्मैयै उटैय,
+
+इणै अटिक्के तिरुवटिकळिऩ् इणैकळिल् ;
+.....
+
+अऩ्पु चूट्टिय ... तऩतु अऩ्पैच् चॆलुत्तिऩ,
+........
+
+चूऴ् कुऴऱ्के.......... अटर्न्त कून्तलै उटैय पॆण्मकळुक्कु ;
+
+मिक्क नीरै उटैय*,*
+
+तटत्तुक्......... ऒरु तटाकत्तिल्;
+
+कयल्....
+कयल् मीऩ्,
+
+मिळिर्न्ताल् ऒप्प..... पिऱऴ्न्ताऱ् पोल्,
+
+चिवन्त वरिकळै उटैय कण्कळ्,
+
+नायकऩुटैय पिरिवै आऱ्ऱामल् पुलम्पिय*,*
+
+नीर् ततुम्प ;
+चे अरिक् कण्
+
+अऴु
+
+नीर्तुळुम्प
+
+अमलरुकिऩ्ऱऩ .....
+तटुमाऱुकिऩ्ऱऩ!
+
+वाऴि
+
+अरो....
+इन्त अऩ्पु निलै ऎऩ्ऱुम् निलैत्तिरुक्क वेण्टुम् !
+
+(अचैच् चॊल्)
+
+003 / 100
+
+अऴल् पोल् अटुम्, चक्करत्तु अण्णल्, कुऴल् कोवलर् मटप्पावैयुम्, मण्मकळुम्, तिरुवुम् निऴल् पोल्वऩर् कण्टु, निऱ्कुम् कॊल्? मीळुम् कॊल्?
+
+-
+कुऴल् - कोवलर्, मटप्, पावैयुम्, मण्, मकळुम् तिरुवुम् ;
+
+निऴल् - पोल्वऩर्, कण्टु, निऱ्कुम् - कॊल्? मीळुम् - कॊल्? तण् - अम् - तुऴाय्
+
+अऴल्, पोल्, अटुम्, चक्करत्तु - अण्णल्, विण्णोर्, तॊऴक्, कटवुम् -
+
+तण्
+तऴल् - पोल् - चिऩत्त, अप्, पुळ्ळिऩ्, पिऩ्, पोऩ, तऩि, नॆञ्चमे !
+
+अम्.......
+
+तुऴाय्..............
+
+अऴल् पोल्
+कुळिर्न्त,
+
+अऴकिय,
+
+तिरुत् तुऴायै उटैयवऩुम् ;
+
+......... असुर राक्षसर्कळै, नॆरुप्पु पोल्,
+
+अऴिक्किऩ्ऱ,
+ABD ..........
+
+चक्करत्तु ....
+तिरु आऴियै उटैयवऩुम् आऩ;
+
+अण्णल्
+...... ऎम्पॆरुमाऩ्;
+
+विण्णोर् ......
+मेल् उलकत्तोर्,
+
+तॊऴक् ...
+वणङ्कुम्पटि,
+
+कटवुम् ....
+एऱि नटत्तुकिऱ ;
+
+तऴल्
+पोल् ......
+पकैवर् तिऱत्तिल् नॆरुप्पु पोल्,
+
+चिऩत्त
+
+पिऩ् पोऩ
+
+तऩि नॆञ्चमे
+
+कुऴल्
+अप् पुळ्ळिऩ्
+.......
+कटुम् कोपत्तै उटैय*,*
+
+अक् करुटाऴ्वाऩतु,
+
+..... पिऩ्ऩे चॆऩ्ऱ,
+
+ऎऩतु तऩिप्पट्ट मऩम् आऩतु ;
+
+पुल्लाङ्कुऴलै उटैयराऩ,
+
+कोवलर्.........
+इटैयरतु,
+
+मटप्..
+कुणवतियाऩ,
+
+पावैयुम् ........
+मकळ् नप्पिऩ्ऩैयुम्,
+
+मण् मकळुम्
+पूमिप् पिराट्टियुम्, तिरुवुम्.....
+पॆरिय पिराट्टियुम्,
+
+निऴल् पोल्वऩर् ... ऎम्पॆरुमाऩुक्कु निऴल् पोल् इरुक्कक्,
+
+कण्टु
+
+निऱ्कुम् कॊल् ...
+
+मीळुम् कॊल् ...
+........
+अवर्कळैप् पार्त्तुक् कॊण्टु,
+
+अव्विटत्तै विटातु निऱ्कुमो अल्लतु,
+
+तिरुम्पि वरुमो?
+
+004 / 100
+
+तऩि नॆञ्चम्, मुऩ्, अवर्, पुळ्ळे, कवर्न्ततु ! पेय्च्चि मुलै चुवैत्ताऩ् तुऴाय्प् पऩि नञ्चम्, मारुतमे ! ऎम्मतु आवि पऩिप्पु, इयल्वे?
+
+तऩि
+तऩि, नॆञ्चम्, मुऩ् - अवर्, पुळ्ळे, कवर्न्ततु ! तण् - अम् - तुऴाय्क्कु -
+
+इऩि, नॆञ्चम् - इङ्कुक्, कवर्वतु - याम् - इलम् ! नी, नटुवे,
+
+मुऩि, वञ्चप्, पेय्च्चि, मुलै, चुवैत्ताऩ्, मुटि, चूटु, तुऴाय्प् -
+
+पऩि, नञ्चम्, मारुतमे ! ऎम्मतु - आवि, पऩिप्पु - इयल्वे?
+
+ऎम्मोटु उऱवऱ्ऱु नीङ्किय*,*
+
+नॆञ्चम् ......... ऎऩ् मऩम्
+ऎऩ् मऩम् मुऴुवतैयुम्,
+
+मुऩ्...
+................. COLD,
+मुऩ्ऩमे,
+
+अवर् ...... ... अवरुटैय,
+
+पुळ्ळे
+करुटप् पऱवैये*,*
+
+कवर्न्ततु ....... पिऱर्क्कु मिच्चम् इल्लातपटि कवर्न्तु कॊण्टु पोयिऱ्ऱु !
+
+तण्
+
+अम्..........
+आतलाल् अप् पॆरुमाऩुटैय कुळिर्न्त,
+
+अऴकिय,
+
+तुऴाय्क्कु....... तिरुत् तुऴाय्क्कु,
+
+कवर्वतु
+..........
+कवर्न्तु कॊण्टु चॆल्वतऱ्कु उरियताऩ,
+
+नॆञ्चम्........... वेऱॊरु नॆञ्चै,
+
+इऩि
+ऩि ........
+इऩि,
+
+इङ्कु
+इव्विटत्तिल्,
+
+WITLD ....
+याम्,
+
+DOULD .......
+................ उटैयोम् अल्लोम्! !
+
+मुऩि
+कोपिक्कुम् तऩ्मै उळ्ळ
+
+वञ्चप् ........
+
+पेय्च्चि
+वञ्चऩैयै उटैयताऩ,
+
+पेय् मकळाऩ पूतऩैयुटैय,
+
+मुलै
+विषम् तटविय मुलैयै*,*
+
+चुवैत्ताऩ्.
+.....
+
+मुटि..
+
+चूटु
+पचैयऱ उरुकिप् पार्त्तु उण्ट कण्ण पिराऩुटैय,
+
+तिरुमुटियिल्,
+
+चूटप्पट्ट,
+
+तुऴाय्प्.......... तिरुत्तुऴायिऩतु,
+
+पऩि ........
+कुळिर्च्चियै उटैय*,*
+
+नञ्चम्............. विषम् पोऩ्ऱ,
+
+मारुतमे .... काऱ्ऱे !
+........
+
+इटैयिल् पुकुन्तु,
+नी.
+नी,
+
+नटुवे.......
+
+ऎम्मतु
+
+आवि
+
+पऩिप्पु
+एऱ्कऩवे नोवु पट्टिरुक्किऱ,
+
+ऎम्मुटैय उयिरै,
+
+मेलुम् नटुङ्कच् चॆय्वतु,
+
+इयल्वे ........... उऩक्कुत् तक्क इयऱ्कैयो? ( तकातु)
+
+005 / 100
+
+तण् वाटै, ऎरि वीचुम्, पऩिप्पुयल्, अम् तण्णम् तुऴाय्प् पऩिप्पुयल् चोरुम्
+
+पऩिप्पुयल्, तटम् कण्णि, मामैत् तिऱत्तुक् कॊलाम् !
+
+पऩिप्पु - इयल्वु - आक, उटैय ; तण्, वाटै, इक्कालम्, इव्वूर्प्,
+
+-
+पऩिप्पु इयल्वु - ऎल्लाम्, तविर्न्तु - ऎरि, वीचुम्, अम् - तण्णम् - तुऴाय्प्,
+
+पऩिप् पुयल्, चोरुम्, तटम् - कण्णि, मामैत्, तिऱत्तुक्, कॊलाम्?
+
+पऩिप्, पुयल्, वण्णऩ्*;* चॆङ्कोल् - ऒरु, नाऩ्ऱु, तटावियते !
+
+पऩिप्पु............. कुळिरच् चॆय्वतैये,
+
+इयल्वु आक इयऱ्कैत् तॊऴिलाक,
+
+उटैय
+.....
+
+..... 2_W,
+
+तण् वाटै..
+
+इक्कालम्
+.....
+कुळिर्न्त काऱ्ऱाऩतु ;
+
+इप्पोतु मात्तिरम्,
+
+इव्वूर्प्
+इव्विटत्तिल् मात्तिरम् ;
+
+पऩिप्पु.......... कुळिरच् चॆय्वताकिय,
+
+इयल्वु.......
+
+ऎल्लाम्
+........
+तऩ्ऩुटैय इयऱ्कैयै*,*
+
+मुऴुतुम्,
+
+तविर्न्तु............ विट्टु,
+
+ऎरि
+.........
+
+वीचुम्
+वॆप्पत्तै,
+
+वीचुकिऩ्ऱतु !
+
+पऩिप् पुयल् ... इव्वाऱु कुळिर्न्त काळमेकम्,
+.......
+
+वण्णऩ् .......... पोऩ्ऱ तऩ्मैयै उटैय ऎम्पॆरुमाऩतु
+
+चॆङ्कोल् .......
+ऎऩ्ऱुम् माऱात कट्टळै;
+
+ऒरु नाऩ्ऱु इव्वॊरु कालत्तिल् मट्टुम्,
+.......
+
+तटावियते ....... कोणलाय्प् पोऩतु
+
+अम्....
+अऴकिय,
+
+तण्णम्........... कुळिर्न्त,
+
+तुऴाय्प्........ अवऩतु तिरुत्तुऴाय् विषयमाक आचैप्पट्टु,
+
+चोरुम् ........
+मऴैत्तुळित्तलै उटैय*,*
+
+पऩिप् पुयल्........ मेकम् पोल्, तटम्
+पॆरिय*,*
+
+कण्णि
+कण्कळै उटैय इवळतु, मामैत्.
+मेऩि निऱत्तै,
+
+तिऱत्तुक्............ अऴिप्पतऱ्को, कॊलाम् .....
+पोलुम्!
+
+006 / 100
+
+वेकप् पऱवै, इऩ् पाकऩ् ; मतऩ चॆङ्कोल्, नटाविय कूऱ्ऱम्, ञालत्तुळ्ळे, कण्टीर्! उयिर् कामिऩ्कळ्!
+
+-
+तटाविय अम्पुम्, मुरिन्त, चिलैकळुम्, पोकविट्टु ;
+
+कटायिऩ, कॊण्टु -ऒल्कुम्, वल्लि - इतु - एऩुम्, अचुरर्, मङ्कक् ; कटाविय, वेकप्, पऱवै - इऩ्, पाकऩ्, मतऩ, चॆङ्कोल्; नटाविय, कूऱ्ऱम्, कण्टीर्! उयिर् कामिऩ्कळ्! ञालत्तुळ्ळे!
+
+इतु
+इव्वटिवाऩतु,
+
+अम्पुम्........
+तटाविय ........... वळैन्त,
+
+............... 88;
+पाणङ्कळैयुम्;
+
+मुरिन्त .........
+ऒटिन्त,
+
+चिलैकळुम् ......... विऱ्कळैयुम् ;
+
+पोकविट्टु
+
+कटायिऩ
+
+कॊण्टु
+
+ऒल्कुम् .........
+> > > ..... कॊळ्ळामल् ऒऴित्तु ;
+
+वल्लि एऩुम् ...
+.........
+
+अचुरर्
+.......
+
+मङ्कक्
+
+कटाविय
+
+वेकप्.....
+
+पऱवै
+
+इऩ्
+
+पाकऩ्
+
+मतऩ
+
+चॆङ्कोल् ........
+उपयोकिक्कत् तक्क अम्पुकळैयुम् विऱ्कळैयुम्,
+
+तरित्तु ;
+
+तुवण्टु किटक्किऱ,
+
+ऒरु पूङ्कॊटि पोऩ्ऱ पॆण् वटिवमाय् इरुन्ततायिऩुम्,
+
+अचुरर्कळ्,
+
+अऴियुम्पटि,
+
+एऱि नटत्तुकिऱ,
+
+विरैवै उटैय*,*
+
+पक्षिराजऩ् आकिय वाहऩत्तुक्कु,
+
+इऩिय,
+
+पाकऩ् आकिय ऎम्पॆरुमाऩतु सम्पन्तम् पॆऱ्ऱ,
+
+मऩ्मतऩुटैय*,*
+
+नटाविय
+
+कूऱ्ऱम् .......
+आळुकैयै*,*
+
+नटत्तुकिऱ,
+
+यमऩाय् इरुक्कुम् !
+
+ञालत्तुळ्ळे इन् निल उलकत्तिले,
+.......
+
+इव्वऴकिय वटिवत्तैक् पार्त्तवर्कळे !
+
+उङ्कळतु उयिरैत्,
+कण्टीर्
+
+उयिर्....
+
+कामिऩ्कळ् .....
+कात्तुक् कॊळ्ळुङ्कळ्! 007/100
+
+तिरुमाल्, कोलम् चुमन्तु ; पिरिन्तार् कॊटुमै कुऴऱु ;तण् पूङ्कालम् कॊलो? विऩैयाट्टियेऩ्, काण्किऩ्ऱऩवे अऱियेऩ्!
+
+ञालम्, पऩिप्पच्, चॆऱुत्तु ; नल् - नीर् - इट्टुक्; काल्, चितैन्तु ;
+
+नील, वल् - एऱु, पॊरानिऩ्ऱ, वाऩम् - इतु ! तिरुमाल्,
+
+कोलम् - चुमन्तु, पिरिन्तार्, कॊटुमै, कुऴऱु, तण्, पूम् -
+
+कालम्, कॊलो? अऱियेऩ्, विऩैयाट्टियेऩ्, काण्किऩ्ऱऩवे !
+
+ञालम्..............
+
+पऩिप्पच् .......
+
+चॆऱुत्तु
+
+नल् नीर् ......
+
+टु
+
+काल्...
+......
+
+..
+उलकम्,
+
+नटुङ्कुम्पटि*;*
+
+ऒऩ्ऱोटु ऒऩ्ऱु नॆरुङ्कि,
+
+तम् उटम्पिऩ् नीरै,
+
+नऩ्ऱाक वॆळियिट्टु,
+
+काल्कळाल्,
+
+तरैयैक् कीऱिक् कॊण्टु,
+चितैन्तु
+
+नील
+करिय,
+
+वल्...
+
+एऱु
+
+पॊरानिऩ्ऱ
+वलिय,
+
+ऎरुतुकळ्,
+
+... पोर् चॆय्यप्पॆऱ्ऱ,
+
+वाऩम् इतु
+.........
+
+तिरुमाल्
+
+कोलम्
+
+चुमन्तु
+आकाचम् आकुम् इतु !
+
+ऎम्पॆरुमाऩुटैय,
+
+वटिवत्तै,
+
+उटैयताय्*;*
+
+पिरिन्तार्............. पिरिन्तु पोऩ
+...
+पिरिन्तु पोऩ नायकऩतु,
+
+कॊटुमैयैक्,
+कॊटुमै
+
+कुऴऱु
+
+तण्
+.....
+कूऱुकिऱ,
+
+कुळिर्न्त,
+
+पूम् कालम् ........
+अऴकिय कार्कालम्,
+
+कॊलो .......
+ताऩो?
+
+विऩैयाट्टियेऩ... ती विऩै उटैय नाऩ्,
+
+काण्किऩ्ऱऩवे .... काण्किऩ्ऱवऱ्ऱै,
+
+अऱियेऩ्
+........
+इऩ्ऩतु ऎऩ्ऱु अऱिकिऱेऩ् इल्लेऩ्!
+
+008 / 100
+
+कुऩ्ऱ नाटर्, माण् कुऩ्ऱम् एन्ति, तण् मा मलै वेङ्कटत्तु, चेण् कुऩ्ऱम् चॆऩ्ऱु, पॊरुळ् पटैप्पाऩ् कऱ्ऱ, तिण् अळवे ! अऱिन्तोम् !
+
+काण्किऩ्ऱऩकळुम् - केट्किऩ्ऱऩकळुम्, काणिल् ; इन्नाळ्,
+
+पाण्कुऩ्ऱनाटर्, पयिल्किऩ्ऱऩ, इतु - ऎल्लाम् - अऱिन्तोम् !
+
+माण्, कुऩ्ऱम् - एन्ति, तण्, मा, मलै, वेङ्कटत्तु - उम्पर्, नम्पुम्,
+
+चेण्, कुऩ्ऱम् -चॆऩ्ऱु ; पॊरुळ्,पटैप्पाऩ्, कऱ्ऱ, तिण् -अऩवे !
+
+मलैकळै उटैत्ताऩ,
+कुऩ्ऱ
+
+नाटर्.
+
+इन्नाळ् .......
+
+पयिल्किऩ्ऱऩ
+नाट्टुक्कुत् तलैवराऩ नायकर्,
+
+ऩ्ऱैय तिऩत्तिल्,
+
+......... पलवाऱाक नटत्तुकिऩ्ऱवैयाऩ ;
+
+काण्किऩ्ऱऩकळुम् काणप् पटुकिऱ चॆय्कैकळुम्,
+....
+
+केट्किऩ्ऱऩकळुम् केट्कप् पटुकिऱ चॊऱ्कळुम् ;
+
+काणिल्
+
+पाण्
+.....
+
+......
+आराय्न्तु पार्क्कुमिटत्तु,
+
+वॆळि उपचारम् मट्टुमाम् !
+
+ऎल्लाम्......... इन्त मिक्क उपचारम् ऎल्लाम्,
+इतु
+
+माण्
+माट्चिमै तङ्किय*,*
+
+कुऩ्ऱम् ....
+कोवर्त्तऩ किरियै,
+
+एन्ति
+कळैप्पिऩ्ऱि ऎटुत्तु ;
+
+तण्
+कुळिर्न्त,
+
+*मा*
+
+वेङ्कटत्तु ........
+
+2 LUJ ........
+
+नम्पुम्.......
+
+चेण् .....
+
+कुऩ्ऱम् ......
+
+चॆऩ्ऱु ...
+
+पॊरुळ्........
+
+पटैप्पाऩ्
+
+कऱ्ऱ
+
+तिण् अऩवे
+चिऱन्त .
+
+तिरुवेङ्कट मलैयिऩ्,
+
+मेल् उलकत्ताराल्,
+
+विरुम्पप् पटुकिऱ,
+
+......... 2шjÿÿ
+उयर्न्त,
+
+चिकरत्तैच्,
+
+चॆऩ्ऱु अटैन्तु ;
+
+अङ्कु पॊरुळ्,
+
+........ ईट्टुम् पॊरुट्टु,
+
+पुतियताक अप्यसित्त,
+
+वलिमैयिऩ् चॆयल्,
+
+अऱिन्तोम् ...
+ऎऩ्ऱु तॆरिन्तु कॊण्टोम् !
+
+009/100
+
+वण्
+पू मणि वल्लि कण्कळ्, पूङ् कमलम् ! करुम् चुटर् आटि, वॆण् मुत्तु अरुम्पि, वण् पूङ्कुवळै, मा इतऴे, मटमाऩ् विऴिक्किऩ्ऱ !
+
+तिण्, पूम् - चुटर्, नुति, नेमि - अम् - चॆल्वर्, विण् - नाटु - अऩैय,
+
+वण्, पू, मणि, वल्लि ! यारे, पिरिपवर्, ताम् ? इवैयो,
+
+कण् ? पूम् - कमलम्, करुम् - चुटर् - आटि, वॆण्, मुत्तु, अरुम्पि,
+
+वण्, पूम् - कुवळै, मट, माऩ्, विऴिक्किऩ्ऱ, मा, इतऴे !
+
+तिण्
+वलिय*,*
+
+पूम्......
+अऴकिय,
+
+चुटर् ................. ऒळि उळ्ळ,
+
+नुति
+कूर्मै उटैत्ताऩ,
+
+नेमि
+तिरु आऴियै उटैय ;
+
+अम्
+अऴकिय ;
+
+चॆल्वर्............. ऎल्ला चॆल्वङ्कळैयुम् उटैय ऎम्पॆरुमाऩतु,
+
+विण् नाटु ...... परम पतत्तै,
+
+अऩैय
+.......
+..... @ÿÿ,
+
+वण्
+
+पू
+अऴकिय,
+
+चिऱन्त,
+
+मणि वल्लि पूङ् कॊटि पोऩ्ऱवळै,
+
+यारे ताम्
+.......
+
+ऎवर् ताम्,
+
+पिरिपवर् .............. पिरिय वल्लार्? [ऎवरुम् अल्लर्]
+
+कण्
+इवळतु कण्कळ्,
+
+वैयो.......... कण्कळाक मात्तिरम् इरुक्किऩ्ऱऩवा?
+
+पूम् कमलम्
+
+वण्
+.........
+तामरै मलर्कळाय् *;*
+
+अऴकिय,
+
+पूम् कुवळै चॆङ्कऴुनीर् मलर्कळुमाय् ;
+.......
+
+मा इतऴे
+.......
+
+करुम्
+
+चुटर्....
+
+आटि
+
+वॆण् मुत्तु
+......
+
+अरुम्पि .......
+पॆरिय इतऴ्कळै उटैयऩवाय् ;
+
+करिय अञ्चऩत्तिऩ्,
+
+ऒळियै*,*
+
+अणिन्तु ;
+
+पिरिवाऱ्ऱामैयाल् उण्टाऩ कण्णीर्, मुत्तुकळ्
+
+तोऩ्ऱप् पॆऱ्ऱु,
+
+मट माऩ् ......... मटप्पत्तै उटैय,
+
+विऴिक्किऩ्ऱ माऩ् पोल विऴिक्किऩ्ऱऩ!
+.........
+
+010 / 100
+
+तिरुवेङ्कट नाट वल्लिक् कॊटिकाळ्!नुमतु वायो? आयो? तॊण्टैयो? अटुम् ! इतु अऱिवु अरिते ! उरैयीर्!
+
+मायोऩ्, वट, तिरुवेङ्कट, नाट; वल्लिक्, कॊटिकाळ्!
+
+नोय् - ओ, उरैक्किलुम्, केट्किऩ्ऱिलीर्! उरैयीर्! नुमतु,
+
+वायो अतु, अऩ्ऱि, वल्विऩैयेऩुम्, किळियुम्, ऎळ्कुम्,
+
+आयो? अटुम्, तॊण्टैयो? अऱैयो? इतु, अऱिवु, अरिते !
+
+आच्चरियमाऩ कुण चेष्टितङ्कळै उटैय ऎम्पॆरुमाऩतु,
+मायोऩ्
+
+वट तिरुवेङ्कट ........ वट तिरुवेङ्कटत्तै,
+
+नाट
+रुप्पिटमाक उटैय*,*
+
+वल्लिक् कॊटिकाळ् पूङ्कॊटि पोऩ्ऱ इळम् पॆण्कळे!
+
+नोय् ओ
+
+उरैक्किलुम् .........
+
+केट्किऩ्ऱिलीर्....
+
+नुमतु....
+
+वायो
+......
+
+अतु अऩ्ऱि ...
+.....
+
+ऎऩ्ऩुटैय कातल् नोयैयो,
+
+नीङ्कळ् तामाक अऱियाविट्टालुम्, नाऩ् चॊऩ्ऩालुम्, केट्किऱतिल्लै!
+
+उङ्कळुटैय
+
+वायिऩ्
+अऴको?
+
+अतु अल्लामल्,
+
+वल्विऩैयेऩुम् ...... कॊटिय तीविऩैयै उटैय नाऩुम्,
+
+किळियुम् ........
+
+ऎळ्कुम्
+
+आयो
+किळियुम्,
+
+तळरुम्पटियाक ;
+
+उङ्कळतु "आयो" ऎऩ्ऱ चॊल्लो?
+
+तॊण्टैयो ... कोवैक्कऩि पोऩ्ऱ अतरमो?
+
+अटुम्
+ऎऩ्ऩै उयिरैक् कॊलै चॆय्युम् !
+
+इतु
+....
+
+अऱिवु ....
+
+अरिते
+इवऱ्ऱिल् इऩ्ऩतु ऎऩ्ऩै वरुत्तुम् ऎऩ्पतु,
+
+अऱिय*,*
+
+मुटियामल् इरुक्किऱतु!
+
+उरैयीर्...
+नीङ्कळ् चॊल्लुङ्कळ्!
+
+अऱैयो
+(इतु मुऱैयिट्टुक् कूऱुम् चॊल्)
+
+011 / 100
+
+कण्णऩ् विण् अऩैयाय् ! पॆरिय, कॆण्टै मीऩ्कळैप् पोऩ्ऱ उऩतु कण्कळ्, ऒळ् मुत्तुम्, पैम्पॊऩ्ऩुम्, वन्तु, पेर्किऩ्ऱऩवे ! ओ!
+
+अरियऩ, याम् - इऩ्ऱु, काण्किऩ्ऱऩ ; कण्णऩ्, विण् - अऩैयाय् !
+
+पॆरियऩ, कातम्, पॊरुट्को, पिरिवु - ऎऩ, ञालम् - ऎय्तऱ्कु -
+
+उरियऩ ऒळ् - मुत्तुम्, पैम्, पॊऩ्ऩुम् - एन्ति, ओरो, कुटङ्कैप्,
+
+पॆरियऩ, कॆण्टैक्कुलम् ; इवै, ओ ! वन्तु, पेर्किऩ्ऱऩवे !
+
+याम्...
+
+इऩ्ऱु ऩ्ऱु ......
+नाम्,
+
+इप्पॊऴुतु,
+
+काण्किऩ्ऱऩ ........... पार्क्किऩ्ऱवै ;
+
+अरियऩ
+
+कण्णऩ्
+...
+उलकत्तिल् वेऱु ऎङ्कुम् पार्प्पतऱ्कु अरुमैयाऩवै !
+
+ऎम्पॆरुमाऩुटैय,
+
+विण् अऩैयाय् ...... परम पतम् पोल् अळवऱ्ऱ इऩ्पम् तरुपवळे!
+
+पॆरियऩ
+
+कातम्.......
+
+पिरिवु
+> > > > अतिक,
+
+तूरङ्कळाऩ पल कातङ्कळिल्,
+
+पिरिन्तु पोवताऩतु,
+
+पॊरुट्को ...... पॊरुळ् चम्पातिप्पतऱ्काकवो?
+
+ऎऩ
+ऎऩ्ऱु याऩ् पॊतुप्पटैयाक उलक निकऴ्च्चियैप् पऱ्ऱिक् केट्क;
+
+ञालम्.............
+ऎल्ला उलकङ्कळैयुम्,
+
+वचप्पटुत्तिक् कॊळ्ळक्,
+
+कूटियवैयायुम्;
+
+तऩित्तऩि,
+ऎय्तऱ्कु
+
+उरियऩ
+
+ओरो
+
+कुटङ्कैप् .......
+ऒरु अकङ्कै अळवुप्पट,
+
+पॆरियऩ
+
+कॆण्टैक्कुलम् ..
+.....
+
+इवै
+पॆरियऩवायुम् उळ्ळ,
+
+कॆण्टै मीऩ्कळिऩ् इऩमाऩ,
+
+इक् कण्कळ् ;
+;,
+ऒळ् मुत्तुम् ........ मुत्तुक्कळैयुम्,
+> > > > पिरिवाऱ्ऱामैयाल् वन्त कण्णीर्त् तुळिकळ् आकिय
+
+पैम् पॊऩ्ऩुम् ...... पचलै निऱम् आकिय पचुम् पॊऩ्ऩैयुम्,
+
+एन्ति ........
+
+वन्तु
+
+पेर्किऩ्ऱऩवे
+......
+कॊण्टु ;
+
+ऎऩ् मुऩ्ऩे वन्तु,
+
+उलावुकिऩ्ऱऩ!
+
+इतु ऎऩ्ऩ वियप्पु !
+
+012/100
+
+पेर्किऩ्ऱ मणि मामै ; ऊर्किऩ्ऱ, पयलै ; इतु ऎल्लाम्, ऎम्पिराऩ्, कण्णऩ्, तण् अम् तुऴाय्, चार्किऩ्ऱ, नल् नॆञ्चिऩार्, तन्तु पोऩ तऩि
+
+वळमे !
+
+पेर्किऩ्ऱऩतु ! मणि, मामै ; पिऱङ्कि - अळ्ळल्, पयलै;
+
+ऊर्किऩ्ऱतु ! कङ्कुल् - ऊऴिकळे ! इतु - ऎल्लाम् - इऩवे
+
+ईर्किऩ्ऱ, चक्करत्तु - ऎम्पॆरुमाऩ्, कण्णऩ्, तण् - अम् - तुऴाय् ;
+
+चार्किऩ्ऱ, नल् - नॆञ्चिऩार्, तन्तु, पोऩ, तऩि, वळमे !
+
+मणि मामै ........ ऎऩतु अऴकिय निऱमाऩतु,
+
+पेर्किऩ्ऱऩतु
+.........
+
+पिऱङ्कि
+विकारप्पट्टु निऩ्ऱतु !
+
+विळङ्कि,
+
+अळ्ळल्
+
+पयलै
+
+ऊर्किऩ्ऱतु
+.....
+अटर्तलै उटैय*,*
+
+.....
+.....
+पयलै निऱमाऩतु,
+
+कङ्कुल्
+...... मेऩ्मेल् परवि निऩ्ऱतु !
+
+इराप् पॊऴुतु,
+
+ऊऴिकळे.
+... पल युकङ्कळाक निऩ्ऱतु !
+
+ऩवे
+इत्तऩ्मै उळ्ळ,
+
+इतु ऎल्लाम् .. इवै ऎल्लाम्;
+
+ईर्किऩ्ऱ
+
+चक्करत्तु. ........
+कॊटियारै अऱुत्तिटुम्,
+
+तिरु आऴियै उटैय*,*
+
+ऎम्पॆरुमाऩ्.
+.........
+ऎऩतु तलैवऩाऩ
+
+कण्णऩ् कण्ण पिराऩुटैय,
+
+तण्
+कुळिर्न्त,
+
+ALD ......
+
+तुऴाय्
+.......
+
+चार्किऩ्ऱ
+अऴकिय,
+
+तिरुत्तुऴायिल्,
+
+आचैप्पट्टुच् चॆल्किऱ,
+
+नल् नॆञ्चिऩार् ..... ऎऩतु नल्मऩम्,
+
+तन्तु पोऩ
+......
+
+तऩि वळमे
+.......
+ताऩ् चॆल्किऱ पोतु ऎऩक्कुक् कॊटुत्तुविट्टुच् चॆऩ्ऱ,
+
+ऒप्पऱ्ऱ चॆल्वङ्कळ् आकुम् !
+
+013 / 100
+
+तुऴायैत् तुळावु, तण् वाटै, तटिन्तु ; इऩि, वळै, काप्पवर् यार् ? ऎऩै, ऊऴिकळ्, ईर्वऩवे!
+
+तऩि, वळर्, चॆङ्कोल्, नटावु, तऴल्, वाय्, अरचु - अवियप्,
+
+पऩि, वळर्, चॆङ्कोल् - इरुळ्, वीऱ्ऱु - इरुन्ततु ! पार्, मुऴुतुम्,
+
+तऩि
+-
+
+तुऩि, वळर्, कातल्, तुऴायैत्, तुऴावु, तण्, वाटै, तटिन्तु,
+
+वळर्.
+इऩि, वळै, काप्पवर् - आर्? ऎऩै - ऊऴिकळ् - ईर्वऩवे!
+
+चॆङ्कोल्
+
+नटावु
+
+तऴल्
+
+पार्
+....
+ऒप्पिल्लामल्,
+
+वळरुम् तऩ्मै उळ्ळ,
+
+तऩतु ऒळि आकिय अरचाट्चियै*,*
+
+ऎङ्कुम् तटै इऩ्ऱिच् चॆलुत्तुकिऱ; वॆप्पम्,
+
+पूमि,
+
+मुऴुतुम्
+..........
+मुऴुवतुम्,
+
+वीऱ्ऱु ......
+अरचु वीऱ्ऱु,
+
+इरुन्ततु इरुन्ततु !
+
+इऩि ........
+.......
+
+तुऩि
+.....
+इऩिमेल्,
+
+तुऩ्पत्तै
+
+वळर् ......... अतिकप् पटुत्तुकिऱ;
+
+कातल् ... ... ऎऩ् आचैक्कु इलक्काऩ,
+.........
+
+तुऴायैत् ...... तलैवऩतु तिरुत् तुऴाय् मालैयै,
+
+तुऴावु .............. अळैन्तु वरुकिऱ,
+
+तण्
+
+वाटै
+
+तटिन्तु ...
+
+वळै
+कुळिर्न्त,
+
+काऱ्ऱै,
+
+तण्टित्तु अऴित्तु ;
+
+मॆलिन्त ऎऩ् कैकळिलिरुन्तु, वळैकळै,
+
+काप्पवर्......... कऴलविटातु तटुत्तुक् काप्पवर्,
+
+आर् ........
+यार् उळर्?
+
+ऊऴिकळ् .......... ऊऴियाक नीळुम् इरात्तिरिकळ्,
+
+ऎऩै
+.... ऎऩ्ऩैप्,
+
+ईर्वऩवे ..... पिळक्किऩ्ऱऩ
+
+014/100
+
+तलैवियिऩ् कण्कळ् ; कयल् मीऩ्कळैप् पोलवुम्, वेल् पोलवुम्, परम पतत्तैप् पोलवुम्, उळ्ळऩ ! इवै मऩ्मतऩतु ऒळियै वॆळिविटुकिऩ्ऱऩ!
+
+ईर्वऩ, वेलुम्, अम् - चेलुम्, उयिर्, मेल्, मिळिर्न्तु -
+वै - ओ ;
+
+पेर्वऩवो - अल्ल!, तॆय्व, नल्, वेळ्, कणै, पेर् - ऒळिये,
+
+चोर्वऩ ; नीलच्, चुटर्, विटु, मेऩि - अम्माऩ्, विचुम्पु - ऊर् ;
+
+तेर्वऩ; तॆय्वम्, अऩ्ऩीरक् कण्णो? इच्, चॆऴुम् - कयल् - ए!
+
+ईर्वऩ ............. पकैयैप् पिळप्पऩवाऩ,
+
+वेलुम्............. वेल्कळ् पोलवुम् ;
+
+अम्......
+अऴकिय,
+
+चेलुम्........... चेल् मीऩ्कळ् पोलवुम् उळ्ळऩवाऩ,
+
+इवै
+......
+......
+इवै,
+
+उयिर् मेल् ...... ऎऩतु उयिरै वचप्पटुत्तुम् पॊरुट्टु,
+
+मिळिर्न्तु ....
+अतऩ् मेल् पाय्न्तु,
+
+पेर्वऩवो .... तै विट्टु नीङ्कुवऩ,
+
+Hva .......
+
+तॆय्व..........
+
+नल्
+.....
+
+Col........
+> > > अल्ल !
+
+तॆय्वत् तऩ्मैयै उटैय,
+
+अऴकिय,
+
+मऩ्मतऩुटैय,
+
+कणै
+अम्पुकळिऩुटैय*,*
+
+पेर् ऒळिये ...... चिऱन्त ऒळियिऩैये,
+
+चोर्वऩ
+ताम् वॆळियिटुवऩ!
+
+नीलच् चुटर्........नील मणियिऩुटैय ऒळियै,
+
+विटु
+... वीचुकिऩ्ऱ,
+
+COLDO........
+तिरुमेऩियै उटैय*,*
+
+अम्माऩ् ...
+... ऎम्पॆरुमाऩतु,
+"
+
+201....
+तिरु नाटाकिय,
+
+...
+परम पतत्तै,
+विचुम्पु
+
+तेर्वऩ ....
+तऩक्कु ऒप्पाकत् तेटुम् तऩ्मै उटैय,
+
+च् चॆऴुम् ....... कॊऴुत्त,
+
+कयल् ए
+..... कयल् मीऩ्कळ् ऎऩ्ऱु चॊल्लत्तक्क इवै ;
+
+तॆय्वम्........... मोहिऩि ऎऩ्ऩुम् पॆण् तॆय्वत्तै
+
+अऩ्ऩीर्क्
+......
+ऒत्त,
+
+कण्णो
+..........
+...... उमतु कण्कळो? 015/100
+
+"कयलो, नुम् कण्कळ्? " ऎऩ्ऱु विऩवि, निऱ्ऱीर्! ऎम्मोटु पयलो इलीर्!
+
+कयलो, नुम्, कण्कळ्? ऎऩ्ऱु, कळिऱु, विऩवि, निऱ्ऱीर्!
+
+अयलोर् - अऱियिलुम् - इतु - ऎऩ्ऩ, वार्त्तै ! कटल्, कवर्न्त,
+
+पुयलोटु - उलाम्, कॊण्टल्, वण्णऩ्, पुऩ, वेङ्कटत्तु,
+
+कळिऱु
+ऎम्मॊटुम्,
+
+पयलो - इलीर् ! कॊल्लै, काक्किऩ्ऱ, नाळुम्, पल, पलवे !
+
+.......याऩै इङ्कु वरक् कण्टीरो?
+
+विऩवि
+ऎऩ्ऱु केट्कत् तॊटङ्कि,
+
+> > > कयल् मीऩ्कळ् तामो?
+नुम्.
+उङ्कळ्,
+
+कण्कळ् ........ कण्कळ्,
+
+कयलो
+
+ऎऩ्ऱु
+
+निऱ्ऱीर् ...
+ऎऩ्ऱु ऎङ्कळ् कण्कळैक् कॊण्टाटिक् कॊण्टु,
+
+> > > काल् पेरामल् निऩ्ऱीर्!
+
+अयलोर्. अयलार्,
+........
+
+अऱियिलुम्....... अऱिन्तालुम् ;
+
+इतु ऎऩ्ऩ इतु ऎऩ्ऩ,
+.......
+
+वार्त्तै
+.........
+
+कटल्
+पॊरुन्तात वार्त्तै? ऎऩ्पर्!
+
+........ कटल् नीरै,
+
+कवर्न्त ..... मुऴुतुम् कॊळ्ळै कॊण्टतुम्;
+.........
+
+पुयलोटु.......... मऴैयोटु,
+
+उलाम् ............. मन्तमाक चञ्चरिप्पतुमाऩ;
+
+कॊण्टल् ...... काळमेकम् पोऩ्ऱ,
+
+वण्णऩ् ........
+
+पुऩ
+कुळिर्न्त तिरुनिऱत्तै उटैय*,*
+
+पल कॊल्लैकळै उटैय,
+
+वेङ्कटत्तु तिरु वेङ्कट मलैयिल्,
+.....
+
+कॊल्लै नाङ्कळ् कॊल्लै,
+........
+
+काक्किऩ्ऱ ........ कात्तु वरुकिऩ्ऱ,
+
+पल पलवे
+........
+मिकप् पल,
+
+नाळुम्............. नाट्कळिल् ऒऩ्ऱिलुम्,
+
+ऎम्मॊटुम् ...... ऎङ्कळोटु,
+
+पयलो............ नीर् पाकम् उटैयीर्,
+
+इलीर् ......... अल्लीर्!
+.......
+
+016/100
+
+कण्णऩ्, विण् अऩैयाय् ! अऩ्पर् पल पल नाळ्, कूटिलुम्, नीङ्किलुम्, याम् मॆलितुम् ! अम्म ! वाऴि ! इप् पाय् इरुळे !
+
+पल, पल - ऊऴिकळ् - आयिटुम् ! अऩ्ऱि - ओर्, नाऴिकैयैप्, पल, पल, कूऱु - इट्ट, कूऱु आयिटुम् ! कण्णऩ्, विण् - अऩैयाय् ! पल, पल, नाळ् - अऩ्पर् ; कूटिलुम्, नीङ्किलुम्, याम् - मॆलितुम्!
+
+पल, पल, चूऴल् - उटैत्तु, अम्म ! वाऴि -इप्, पाय् -
+
+कण्णऩ्
+
+विण्..
+ऎम्पॆरुमाऩुटैय,
+
+परम पतम् पोल्,
+
+अऩैयाय् ..........
+... मिकप् पिरियमाऩवळे!
+इरुळे!
+
+पल पल
+
+ऊऴिकळ् .......
+
+आयिटुम्........
+
+अऩ्ऱि ......
+नायकरैप् पिरिन्त निलैयिल् इरुट् पॊऴुतु, मिकप्पल,
+
+कऱ्पङ्कळाक,
+
+निऱ्कुम्!
+
+अतुवल्लामल्, नायकरैक् कूटि इरुक्कुम् निलैयिल्,
+
+ओर् नाऴिकैयैप् ..... इन्तप् पॊऴुताऩतु, ऒरु नाऴिकैयैप्,
+
+पल पल कूऱु इट्ट
+
+कूऱु आयिटुम् .......
+
+अऩ्पर्.
+....
+पलप् पल पकुप्पुकळ् आक्किय कूऱुकळिल्,
+
+ऒरु कूऱु आकिटुम्!
+
+नायकर्,
+
+पल पल नाळ्
+.... पल पल नाळ्,
+
+कूटिलुम् ...
+
+याम् मॆलितुम्....
+
+नीङ्किलुम् .......
+
+याम् मॆलितुम्...
+कूटि इरुन्तालुम्,
+
+कालम् मिकच् चुरुङ्कुवताल्, याम् वरुन्तुकिऱोम् !
+
+नायकर्, पल पल नाळ् नीङ्कि इरुन्तालुम्,
+
+कालम् मिक वळर्वताल्, याम् वरुन्तुकिऱोम् !
+
+इप् पाय् इरुळे इन्तप् परन्त इरुट् पॊऴुतु,
+
+पल पल
+......
+
+चिऱुमैक्कुम्, पॆरुमैक्कुम्,
+
+चूऴल् उटैत्तु ........ पल उपायम् उटैयताय् इरुक्किऱतु !
+
+अम्म.......
+
+वाऴि
+अन्तो! ऎन्त निलैयिलुम् वरुत्तुकिऱ,
+
+इन्त इरुट् पॊऴुतु वाऴ्क !
+
+017/100
+
+तिरुमाल्, अरवणै मेल्, पळ्ळि कॊळ्ळुम्, अलै वीचुकिऱ कटले, वाऴ्क ! उऩ् अलैकळाल् ; पिरिन्तु चॆऩ्ऱ, तलैवरतु, तेर् चॆऩ्ऱ वऴियै, अऴिक्कातु
+
+ऒऴिवायाक!
+
+इरुळ्, विरुन्ताल् - अऩ्ऩ, मा, नीर्त्, तिरै, कॊण्टु, वाऴियरो!
+
+इरुळ्, पिरिन्तार् - अऩ्पर्, तेर्, वऴि, तूरल् ; अरवु - अणै, मेल्,
+
+इरुळ्, विरि, नीलक्, करु, नायिऱु, चुटर् काल्वतु, पोल्,
+
+इरुळ्, विरि, चोति, पॆरुमाऩ् - उऱैयुम् - ऎऱि, कटले !
+
+इरुळ् विरि ........... इरुळै वॆळि उमिऴ्किऱ,
+
+नीलक्...
+
+करु
+......
+
+नायिऱु
+
+चुटर्...
+
+काल्वतु पोल्
+
+इरुळ् विरि
+.....
+नील रत्तिऩम् पोऩ्ऱ,
+
+करुमै निऱमुटैय ;
+
+सूरिय मण्टलम् ऒऩ्ऱु,
+
+ऒळि,
+
+वीचुवतु पोल् ;
+
+........... करुमै निऱम् मिक्क,
+
+चोति .
+
+पॆरुमाऩ्
+ऒळियै*,*
+
+उटैय तिरुमाल्,
+
+अरवु अणै मेल् चेष चयऩत्तिऩ् मेल्,
+
+उऱैयुम् ......
+....
+
+नित्य वासम् चॆय्किऱ,
+
+ऎऱि कटले ..........
+.............. अलै वीचुकिऱ कटले !
+
+वाऴि ....
+
+इरुळ्
+रुळ् ....
+
+विरिन्ताल्
+
+अऩ्ऩ
+....
+
+मा
+
+नीर्त्.......
+
+तिरै कॊण्टु
+
+इरुळ्
+
+पिरिन्तार् .......
+
+अऩ्पर् ...................
+
+तेर् वऴि
+
+तूरल्
+....
+> > > .......
+वाऴ्वायाक!
+
+इरुळ्,
+
+परप्पिऩाल्,
+
+पोऩ्ऱु,
+
+करुत्त,
+
+नीरै उटैय,
+
+अलैकळाल्,
+
+इरुळिले,
+
+ऎऩ्ऩै विट्टुच् चॆऩ्ऱ,
+
+नायकरुटैय*,*
+
+तेर् पोऩ वऴियै,
+
+अऴिक्कातु ऒऴिवायाक!
+
+018 / 100
+
+कण्णीर् चॊरियुम् कारिकैये ! इतु, कण्णऩतु मण्णैयुम्, विण्णैयुम् ,कवर्न्तु चॆल्लुम्, पिरळय कालमो? अऩ्ऱि, मऴैक् कालमो? अऱियेऩ्!
+
+कटल्, कॊण्टु - ऎऴुन्ततु, वाऩम् ; अव्, वाऩत्तै - अऩ्ऱिच्, चॆऩ्ऱु,
+
+कटल्, कॊण्टु, ऒऴिन्त - अतऩाल् - इतु ! कण्णऩ्, मण्णुम्, विण्णुम्; कटल्, कॊण्टु, ऎऴुन्त - अक्, कालम्, कॊल्-ओ ? पुयल् - कालम् - कॊलो?
+
+कटल्, कॊण्ट, कण् - नीर् ; अरुवि, चॆय्यानिऱ्कुम् - कारिकैये !
+
+कटल् कॊण्ट .... कटल् अळविऩताऩ,
+
+कण् नीर् ....
+कण्णीर्,
+
+अरुवि
+वॆळ्ळत्तै,
+
+चॆय्यानिऱ्कुम् ..... चॊरिन्तु निऱ्कुम्,
+
+कारिकैये .......... अऴकिय नङ्काय् !
+
+वाऩम् ........
+आकायमाऩतु,
+
+कटल् कॊण्टु ..... कटलैक् कवर्न्तु कॊण्टु,
+
+ऎऴुन्ततु.............. किळम्पियतु !
+
+कटल्
+
+..........
+अक्कटल् ताऩ्,
+
+कोपित्तुक् कॊण्टु ;
+
+अव् वाऩत्तै ...
+.....
+तऩ्ऩैक् कवर्न्त आकायत्तै,
+
+चॆऩ्ऱु
+कवर्न्तु, कॊण्टु
+कॊण्टु,
+
+ऒऴिन्त अतऩाल् ... विट्टतऩाल्, इतु
+
+कण्णऩ्
+इन्त निलै उण्टाकिऱतु !
+
+ऎम्पॆरुमाऩुटैय उटैमैयाऩ,
+
+मण्णुम्
+मण् उलकत्तैयुम्, विण्णुम्
+विण् उलकत्तैयुम्,
+
+कटल् कॊण्टु
+......
+
+ऎऴुन्त
+पिरळय समुत्रम् तऩ्ऩुटैयताक आक्किक् कॊण्टु,
+
+मेल् किळर्न्त, अक् कालम्........ अन्तक् कल्पान्त कालम्,
+
+कॊल्
+ताऩो?, पुयल् कालम् ....
+अऩ्ऱि, मऴैक्कालम्
+
+कॊल् ओ
+ताऩो ? अऱियेऩ्!
+
+019 / 10
+
+पुळ्ळर्, तण्णम् तुऴाय्, इऱै, कूय्, अरुळार् ! ऎऩ् चिल् मॊऴिक्के, चेरि, कै एऱुम् पऴियाय्, विळैन्ततु ! वाऴियरो !
+
+कारिकैयार्, निऱै, काप्पवर्, यार् - ऎऩ्ऱु, कार्, कॊण्टु -इऩ्ऩे;
+
+मारि, कै - एऱि, अऱै - इटुम्, कालत्तुम् ; वाऴियरो !
+
+चारिकैप्, पुळ्ळर् - अम् - तण्णम् - तुऴाय् - इऱै, कूय् - अरुळार्!
+
+चेरि, कै - एऱुम् ; पऴि - आय्, विळैन्ततु - ऎऩ्, चिल् - मॊऴिक्के ;
+
+कारिकैयार्
+....
+स्त्रीकळुळ्,
+
+Âmy ....... ऎम्मुऩ् अटक्कत्तै,
+....
+
+काप्पवर्
+.......
+अऴियामल् पातुकात्तुक् कॊळ्ळ वल्लवर्,
+
+यार् ................. W?
+
+ऎऩ्ऱु
+......
+ऎऩ्ऱु करुतिच् चॆरुक्कि,
+
+मारि
+मेकङ्कळ्,
+
+कार्................. करुमै निऱम्,
+
+ऒऴुङ्काक वाऩत्तिऩ् मीतु, एऱि निऩ्ऱु,
+
+अऱै कूवुम्,
+कॊण्टु
+.......... 65 TT,
+कॊण्टु,
+
+इऩ्ऩे .....
+इव्वाऱु*,*
+
+कै एऱि
+
+अऱै इटुम्
+......
+
+कालत्तुम्
+
+चारिकैप्...
+
+पुळ्ळर्
+
+अम्......
+...
+कालत्तिलुम् ;
+
+.... विरैन्त नटैयै उटैय,
+
+करुटप् पऱवैयै वाहऩमाय् उटैय इत् तलैवर्;
+
+अऴकिय*,*
+
+तण्णम्........... कुळिर्न्त,
+
+तुऴाय् .......
+................ तमतु तिरुत् तुऴायै ;
+
+कूय्
+इवळैक् कूवि अऴैत्तु,
+
+इऱै
+चिऱितु,
+
+अरुळार्
+इवळुक्कुक् कॊटुक्क विल्लै!
+
+ऎऩ्.
+ऎऩ् मकळाऩ,
+
+चिल्
+चिल,
+
+मॊऴिक्के......... पेच्चुक्कळै उटैय इवळुक्कु;
+
+चेरि
+इव् वूर् मुऴुतुम्
+
+..... परवुम्,
+........
+कै एऱुम्
+
+पऴि आय्
+.... पऴियाय्प्,
+
+विळैन्ततु पलित्ततु !
+........
+
+वाऴियरो इवळ् इत् तुऩ्पम् नीङ्कि वाऴ्न्तिटुक!
+.........
+
+020 / 100
+
+ऎऩ् अम्मऩैमीर्! ऎऩ् मॊऴि केण्मिऩ्! उलकेऴुम् उण्टाऩ्;चॊल्,मॊऴि ; मालै अम् तण्णम् तुऴाय् कॊण्टु, चूट्टुमिऩे!
+
+चिल् - मॊऴि, नोयो ? कऴि, पॆरुम् तॆय्वम् ! इन् नोय् - इऩतु - ऎऩ्ऱु -
+
+इल् मॊऴि, केट्कुम् - इळम् - तॆय्वम् - अऩ्ऱु इतु ! वेल ! निल्, नी ! ऎऩ्, मॊऴि, केण्मिऩ्! ऎऩ् - अम्मऩैमीर् ! उलकु - एऴुम् - उण्टाऩ्,
+
+चॊल् - मॊऴि; मालै -अम् - तण्णम् - तुऴाय्, कॊण्टु,
+
+चिल् मॊऴि . चिल पेच्चुक्कळे पेचवल्ल इवळुटैय,
+.......
+
+नोयो........... नोयो ऎऩ्ऱाल्;
+
+कऴि पॆरुम् ......... मिकप् पॆरिय*,*
+
+Agwani ........
+
+इन् नोय्
+चूट्टुमिऩे!
+
+............. तॆय्वमाऩ ऎम्पॆरुमाऩ् विषयमाक उण्टाऩतु !
+
+इन्त नोय्,
+
+इऩतु ऎऩ्ऱु ....... इप्पटिप्पट्टतु ऎऩ्ऱु वरैयऱुत्तु
+
+इल् मॊऴि इल्लात मॊऴिकळैप् पटैत्तु,
+
+केट्कुम्........
+......... चॊल्लक् केट्कत् तक्क,
+
+इळम् तॆय्वम् क्षुत्र तॆय्वत्तिऩ् विषयमाक वन्ततु,
+
+अऩ्ऱु इतु
+
+वेल
+
+*नी* निल्
+....
+
+.........
+अऩ्ऱु इतु !
+
+वॆऱियाट्टाळऩे!
+
+नी चऱ्ऱु विलकि निऱ्पायाक!
+
+ऎऩ् अम्मऩैमीर् . ऎऩतु ताय्मार्कळे !
+
+ऎऩ् मॊऴि ..... इवळतु तऩ्मैयै उण्मैयाक अऱिन्त ऎऩतु,
+........
+
+केण्मिऩ् ........... वार्त्तैयैक् केळुङ्कळ् !
+
+लकु एऴुम् ........ ऎल्ला उलकङ्कळैयुम्,
+
+उण्टाऩ् ........... पिरळयम् कॊळ्ळातपटि वयिऱ्ऱिल् कॊण्टु कात्त
+
+ऎम्पॆरुमाऩतु,
+
+चॊल् मॊऴि
+......
+तिरुनामत्तैच्,
+
+कॊण्टु .............. चॊल्लिक् कॊण्टु,
+
+मालै
+अवऩतु मालैयाक उळ्ळ
+
+अम्.....
+अऴकिय*,*
+
+तण्णम्
+कुळिर्न्त,
+
+तुऴाय्
+तिरुत्तुऴायै,
+
+चूट्टुमिऩे
+......
+इवळुक्कुच् चूट्टुङ्कळ्!
+
+021/100
+
+मायैयिऩाल्, ईट्टिय वॆण्णॆय् तॊटु उण्णप् पोन्तु ; इमिल् एऱ्ऱु वऩ् कूऩ् कोट्टु इटै ; अटल् आयर् तम् कॊम्पिऩुक्के, आटिऩै कूत्तु!
+
+चूट्टु, नल् - मालैकळ्*,* तूयऩ - एन्ति ; विण्णोर्कळ्, नल् - नीर् -
+
+आट्टि; अम् - तूपम् - तरानिऱ्कवे - अङ्कु ; ओर्, मायैयिऩाल्,
+
+ईट्टिय, वॆण्णॆय्, तॊटु - उण्णप्, पोन्तु - इमिल् - एऱ्ऱु, वऩ्, कूऩ्,
+
+कोट्टु- टै - आटिऩै, कूत्तु ! अटल् - आयर् - तम्, कॊम्पिऩुक्के!
+
+अङ्कु ..
+....
+... परम पतम् आकिऱ अन्त विपूतियिल्,
+
+विण्णोर्कळ् नित्य सूरिकळ्,
+
+नल् नीर् आट्टि
+......
+
+........
+नऩ्ऱाकत् तिरु मञ्चऩम् समर्प्पित्तु,
+
+तूयऩ
+
+चूट्टु ......
+> > > > परिचुत्तमाऩ,
+
+उऩक्कुच् चूट्टत् तकुन्त,
+
+नल् मालैकळ् .........
+अऴकिय मालैकळैक्,
+
+एन्ति
+कैकळिल् एन्तिक् कॊण्टु निऩ्ऱु ;
+
+अम् तूपम् ................ अऴकिय तूपत्तै,
+
+तरानिऱ्कवे
+..........
+
+ओर्.
+समर्प्पित्तु निऱ्क;
+
+उऩतु ऒप्पऱ्ऱ,
+
+मायैयिऩाल्.......... मायैयिऩाल्;
+
+FFLQW ...........
+आय्प्पाटिप् पॆण्कळ् कटैन्तु चेर्त्त,
+
+वॆण्णॆय् वॆण्णॆयै,
+
+तॊटु
+ऎटुत्तु;
+
+उण्णप् पोन्तु .... अमुतु चॆय्य विरुम्पि वन्तु ;
+
+अटल्....
+
+आयर् तम्
+वलिमैयै उटैय,
+
+इटैयर् कुलत्तिल् पिऱन्त,
+
+कॊम्पिऩुक्के ...पूङ्कॊम्पु पोऩ्ऱ मकळाऩ नप्पिऩ्ऩैयैतिरुमणम् चॆय्य *;*
+
+इमिल्
+मुचुप्पै उटैय,
+
+एऱ्ऱु
+एऴु ऎरुतुकळिऩुटैय,
+
+वऩ् कूऩ् ................ वलिय वळैन्त,
+
+कोट्टु इटै
+...... कॊम्पुकळिल् नटुविल्,
+
+कूत्तु आटिऩै ..........
+..... कूत्ताटि अरुळिऩाय् !
+
+022/100
+
+ऐयर् ; कै, कॊम्पु आर् तऴै ! विऩवुवतु, अम्पु आर् कळिऱु ! पुळ् ऊरुम् कळ्वर् पार् अकत्तु, ऎऩ्ऱुम् आटातऩ ! तम्मिल् कूटातऩ ! विऩाच् चॊल्लवो, ऎम्मै, वैत्ततु, इव्वाऩ् पुऩत्ते ?
+
+कॊम्पु - आर्, तऴै, कै, चिऱु, नाण्, ऎऱिवु - इलम् ; वेट्टै, कॊण्टाट्टु,
+
+अम्पु - आर्, कळिऱु, विऩवुवतु - ऐयर् ; पुळ् - ऊरुम् - कळ्वर्,
+
+तम्, पार् - अकत्तु - ऎऩ्ऱुम् - आटातऩ ! तम्मिल् - कूटातऩ!
+
+वम्पु - आर्, विऩाच्, चॊल्लवो ; ऎम्मै, वैत्ततु - इव्वाऩ्, पुऩत्ते?
+
+ऐयर्
+इप् पॆरियवरुटैय,
+
+कै
+....... कैयिल् उळ्ळतु,
+
+कॊम्पु आर् ....... मरक् किळैयिल् पॊरुन्तिय,
+
+!
+तऴै................ तऴै आकुम् !
+
+चिऱु नाण्
+चिऱिय नाणियै*,*
+
+ऎऱिवु इलम् ........ कै विरलिल् तॆऱित्तु, ऒलि चॆय्तलैक् केट्टिलोम् !
+
+कॊण्टाट्टु इवर् तमक्कुप् पिरियमाक वॆळिक्काट्टुवतु,
+....
+
+वेट्टै............. वेट्टै आकुम् !
+!
+
+विऩवुवतु
+इवर् नम्मै नोक्किक् केट्पतु,
+
+अम्पु आर्... ऎय्यप् पट्ट अम्पोटु पॊरुन्तिय*,*
+
+कळिऱु
+
+ऊरुम्
+...
+
+तम्
+
+ऎऩ्ऱुम्
+याऩैयाम्!, पुळ्.... ........ करुटप् पऱवैयै .
+
+एऱि नटत्तुकिऱ, कळ्वर् ................. मायवराऩ तिरुमालिऩतु,
+
+उरिय पॊरुळ् आकिय, पार् अकत्तु इव् वुलकत्तिल्
+
+ऎक्कालत्तिलुम्, आटातऩ.
+.......
+
+नटवातऩ!
+
+तमक्कुळ्, कूटातऩ ............ ऒऩ्ऱुक्कॊऩ्ऱु पॊरुन्तातऩ !
+
+पुतुमै मिक्क, विऩाच् ............... केळ्विकळुक्कु,
+तम्मिल् .......
+
+वम्पु आर्
+
+चॊल्लवो ...... विटै कूऱुम् पॊरुट्टो, ऎम्मै
+
+व्वाऩ् ..... .... इन्तप् पॆरिय कॊल्लैयिल्,
+
+वैत्ततु
+..... नमतु मुतु कुरवर् कावल् वैत्ततु?
+ऎम्मै,
+
+023 / 100
+
+वाऩ्
+मकळिर्! पुण्टरीकत्तु अम् केऴ् वऩम् ओर् अऩैय कण्णाऩ् ; कण्णऩ्, नाटु अमरुम् तॆय्वत्तु इऩम् ओर् अऩैयीर्कळ् ! नुम् इयल्वुकळ् इवैयो?
+
+पुऩमो? पुऩत्तु, अयले, वऴि, पोकुम्, अरु, विऩैयिऩ्,
+
+मऩमो? मकळिर् ! नुम् - कावल्, चॊल्लीर्! पुण्टरीकत्तु - अम्, केऴ्,
+
+वऩम् - ओर् -अऩैय, कण्णाऩ्, कण्णऩ्, वाऩ् - नाटु - अमरुम् - तॆय्वत्तु -
+
+इऩम् - ओर् - अऩैयीर्कळ् - आय् ; इवैयो, नुम् - इयल्वुकळे ?
+
+मकळिर् .......
+
+नुम् कावल्
+
+पुऩमो
+पॆण्कळे!
+
+उङ्कळ् कावलुक्कु उरिय पॊरुळ्,
+
+इन्तत् तिऩैप् पुऩमो? पुऩत्तु
+
+अयले.....
+अल्लतु इन्तप् पुऩत्तिऩ्,
+
+अरुके,
+
+वऴि पोकुम् ......
+वऴिच् चॆल्लुकिऱ,
+
+अरु
+> विऩैयिऩ् ....... पावियेऩाऩ ऎऩ्ऩुटैय,
+
+मऩमो
+> > > > नॆञ्चमो?
+
+चॊल्लुङ्कळ्!
+चॊल्लीर् ................ OFT!
+
+पुण्टरीकत्तु ... चॆन्तामरै मलरिऩ्,
+.......
+
+अऴकिय*,*
+अम्....
+
+केऴ् ..
+ऒळियै उटैय*,*
+
+वऩम्
+काट्टै,
+
+ओर् अऩैय
+..
+ऒरुवाऱु ऒत्तिरुक्किऱ,
+
+कण्णाऩ्.
+
+............... परम पतत्तिल्,
+तिरुक् कण्कळै उटैयवऩ् आकिय,
+
+कण्णऩ् .................. कण्ण पिराऩतु, वाऩ् नाटु
+
+अमरुम्
+वासम् चॆय्किऱ,
+
+तॆय्वत्तु इऩम् ..... नित्य सूरि वर्क्कत्तै,
+
+ओर्.
+ऒरुवाऱु, अऩैयीर्कळ् आय् .... ऒत्तवर्कळाय् ;
+
+नुम् इयल्वुकळे ...... नीङ्कळ् कॊण्टिरुक्किऱ तऩ्मैकळ्,
+
+इवैयो
+अयलार् मऩत्तैक् कॊळ्ळैत् तकुमो?
+
+024 / 100
+
+पुयल् वाय् ; इऩ निरै कात्त ; पुळ् ऊर्ति ; तुऴाय् मलर् मेल् मऩत्तॊटु ; वञ्च नोय् कॊण्टु, उलावुम्; ऎम् कोल् वळैक्कु, ऎऩ् आम् कॊल् ?
+
+इयल्वु - आयिऩ, वञ्च, नोय्, कॊण्टु - उलावुम् ; ओरो, कुटङ्कैक्,
+
+कयल्, पाय्वऩ, पॆरु, नीर्क्, कण्कळ्, तम्मॊटुम्; कुऩ्ऱम् - ऒऩ्ऱाल्,
+
+पुयल्, वाय् - इऩ, निरै, कात्त, पुळ् - ऊर्ति, कळ् - ऊरुम् - तुऴाय्क्,
+
+कॊयल्, वाय्, मलर्, मेल्; मऩत्तॊटु-ऎऩ्-आम्- कॊल्? ऎम्-कोल् वळैक्के!
+
+इयल्वु आयिऩ .... इयऱ्कै आऩतुम्;
+
+वञ्च
+F.................. पिऱर् अऱियातपटि उळ्ळतुमाऩ,
+
+नोय् ................. कातल् नोयै*,*
+
+उटैयवैयुम्
+कॊण्टु ............ 2ML;
+
+उलावुम्......
+
+ओरो
+
+कुटङ्कैक्
+
+कयल्
+
+पाय्वऩ
+.........
+
+पॆरु नीर्क्....
+
+कण्कळ्
+
+तम्मॊटुम्
+
+पुयल् वाय् ....
+आऱ्ऱामै मिकुतियाल् ऎङ्कुम् परन्तु पार्क्किऱ,
+
+ऒव्वॊऩ्ऱु,
+
+ऒरु अकङ्कै अळवाय् उळ्ळवैयुम् ;
+
+कयल् मीऩ् पोलप्,
+
+पिऱऴ्वऩवायुम् आकिय *;*
+
+.... मिक्क नीर् परप्पै उटैय,
+
+.......
+...
+कण्कळ्,
+
+उटऩुम्;
+
+मुऩ्पु पॆरु मऴै पॆय्त कालत्तु,
+
+कुऩ्ऱम् ऒऩ्ऱाल् .. कोवर्त्तऩ मलैयिऩाल्,
+
+पचुक् कूट्टङ्कळैक्,
+
+कात्तु अरुळिऩवऩुम् ;
+इऩ
+ऩ निरै .....
+
+कात्त
+
+पुळ् ऊर्ति
+
+कळ् ऊरुम् ........
+तेऩ् पॆरुकुम्,
+
+तुऴाय्क्........
+करुट वाहऩऩुमाऩ कण्ण पिराऩतु,
+
+तिरुत् तुऴायिऩुटैय*,*
+
+कॊयल् वाय् ....... पऱिक्कप्पटुतल् पॊरुन्तिऩ,
+
+मलर् मेल् ...... पूविऩ् मेल् आचैप् पट्टुच् चॆऩ्ऱ,
+
+मऩत्तॊटु.......... मऩत्तोटुम्,
+
+ऎम् कोल्
+अऴकिय*,*
+
+वळैक्के
+वळैयल्कळै उटैय ऎऩ् मकळुक्कु,
+
+ऎऩ् आम् कॊल् .... इऩ्ऩुम् ऎऩ्ऩ निलैमै नेरुमो?
+
+025 / 100
+
+ऎल्लार्क्कुम् कोऩ् आऩ कण्णऩ् ; उकक्कुम् तुऴाय्, ऎम् कोल् वळैक्के, चॆङ्कोल् वळैवु, विळैविक्कुम् ! इऩि नाऩिलत्ते, ऎऩ् चॆय्यातु?
+
+ऎम्, कोल्, वळैक्के, मुतल्-आक्, कण्णऩ्, मण्णुम्, विण्णुम् - अळिक्कुम् ;
+
+चॆङ्कोल्, वळैवु, विळैविक्कुम् - आल् ; तिऱल्, चेर् - अमरर्,
+
+तम् - कोऩुटैय, तम् - कोऩ्, उम्पर् - ऎल्ला - अवर्क्कुम् -तम् - कोऩ्
+
+नम् - कोऩ् - उकक्कुम् - तुऴाय्, ऎऩ्, चॆय्यातु इऩि, नाऩिलत्ते ?
+
+तिऱल् चेर् .............. वलिमै पॊरुन्तिय*,*
+
+अमरर् तम् ........ ...... तेवर्कळ् ऎल्लोर्क्कुम्,
+
+कोऩुटैय .......... तलैवऩ् आऩ पिरमऩुक्कुम्,
+
+तम् कोऩ् ...... तलैवऩाय् इरुप्पवऩुम्;
+
+उम्पर्
+-
+
+................ परम पतत्तिल् उळ्ळ नित्यसूरिकळ्,
+
+ऎल्ला अवर्क्कुम् ... ऎल्लोर्क्कुम्,
+
+तम् कोऩ्
+
+नम् कोऩ्
+
+उकक्कुम्
+
+तुऴाय्
+....
+
+ऎम्
+
+CA.....
+...
+
+वळैक्के
+
+मुतल् आक् ........
+
+कण्णऩ्
+....
+तलैवऩाय् इरुप्पवऩुम्;
+
+इव्वुलकत्तिल् उळ्ळ नमक्कुम् तलैवऩाकिय ऎम्पॆरुमाऩ्,
+
+विरुम्पित् तरित्तुळ्ळ*,*
+
+तिरुत्तुऴायाऩतु ;
+
+> > > > ऎऩतु
+कैयिल् उळ्ळ,
+
+अऴकिय*,*
+
+वळै,
+
+निमित्तमाक;
+
+अप् पॆरुमाऩतु,
+
+मण्णुम् ........ ... लीला विपूतियैयुम्,
+
+COOL.......... नित्य विपूतियैयुम्,
+
+अळिक्कुम्.......
+................ LITID,
+
+चॆङ्कोल्
+OFFIC.............
+पातुकाक्किऱ,
+
+तट्टिल्लात कट्टळैयिऩ् नेर्मैक्कुम्,
+
+वळैवु
+..
+ऒरु कोटुतलै,
+
+विळैविक्कुम् .......
+.......... उण्टाक्कियतु!
+
+इऩि
+इङ्ङऩम् आऩपिऩ्पु*,*
+
+नाऩिलत्ते .......
+
+ऎऩ्
+....
+इव्वुलकत्तिल्,
+
+अन्तत् तिरुत्तुऴाय् वेऱु ऎत् तीङ्कैत्ताऩ्,
+
+चॆय्यातु ....... चॆय्यातु? ?
+
+आल्
+(अचैच् चॊल्)
+
+026/100
+
+पॊऩ्ऩे ! विण्णोर् ; काल् निलम् तोय्न्तु, तॊऴुम् कण्णऩ् वॆःका,उतु! अम् पूम् तेऩ् इळम् चोलै अप्पालते ! ऎप्पालैक्कुम्, चेमत्ततु!
+
+नाल् - निलम्, वाय्क्, कॊण्टु, नल् - नीर् - अऱम् - ऎऩ्ऱु, कोतु, कॊण्ट;
+
+वेऩिल् - अम् - चॆल्वऩ्; चुवैत्तु - उमिऴ्, पालै ; कटन्त, पॊऩ्ऩे!
+
+काल्- निलम्-तोय्न्तु ; विण्णोर् - तॊऴुम्, कण्णऩ्, वॆःका - उतु ! अम् - पूम्,
+
+नाल्
+तेऩ् - इळम् - चोलै - अप्पालतु ! ऎप्पालैक्कुम्, चेमत्ततु !
+
+HOULD.......
+मुल्लै, कुऱिञ्चि, मरुतम्, नॆय्तल् ऎऩ्ऩुम् नाल् वकै,
+
+निलङ्कळैयुम्,
+
+वाय्क् कॊण्टु तऩ् किरण मुकत्ताले, वायिल् पॆय्तु कॊण्टु,
+
+नल् नीर् ........
+.....
+
+........... सारमाऩ नीर्प्पचै,
+
+अऱ मॆऩ्ऱु
+
+कोतु कॊण्ट
+....
+
+वेऩिल्........
+
+अम् चॆल्वऩ्
+अऱुम्पटि मॆऩ्ऱु,
+
+असारमाऩ पाकम् इतु ऎऩ्ऱु अऱिन्त,
+
+वॆप्पत्तैत्,
+
+तऩक्कुच् चॆल्वमाक उटैय सूरियऩ्,
+
+चुवैत्तु .................उरुचि पार्त्तु,
+
+उमिऴ् .................... MIŠŠ KÐÍS,
+वॆऱुत्तुक् कऴित्त,
+
+पालै . पालै निलत्तैत्,
+........
+
+कटन्त
+
+पॊऩ्ऩे ......
+...
+ताण्टि वन्त,
+
+पॊऩ् पोऩ्ऱवळे!
+
+विण्णोर् ...... मेल् उलकत्तोर् यावरुम् ;
+
+काल्.......
+निलम् तोय्तल् इल्लात तमतु काल्कळै,
+
+निलम् तोय्न्तु ...... निलत्तिल् पटियुम्पटि,
+
+तॊऴुम् ......
+
+कण्णऩ्
+
+वॆःका
+
+उतु
+
+अम्.....
+
+पूम् तेऩ्
+
+इळम्
+
+चोलै
+
+अप्पालतु
+...
+इङ्कु वन्तु निलैत्तु निऩ्ऱु वणङ्कुम्पटियाऩ,
+
+कण्णपिराऩतु,
+
+तिव्य तेचमाऩ वॆःका,
+
+अटुत्तु उळ्ळतु !
+
+अऴकिय*,*
+
+पूवैयुम् तेऩैयुम् उटैय,
+
+इळमै माऱात,
+
+.... चोलैयाऩतु,
+
+अव्विटत्तु उळ्ळतु !
+
+ऎप्पालैक्कुम् ....... अतु नमतु ऎल्लात् तुऩ्पङ्कळुक्कुम्,
+
+चेमत्ततु
+माऱाय् इऩ्पम् तरुवतु ओर् इटमाम्!
+
+027 / 100
+
+पण्टु ऎल्लाम्, अऱै कूय् ; यामङ्कळ् तोऱुम्, ऎरि वीचु अव् वाटै, नम् कण्णऩ्, अम् तण् अम् तुऴाय्त् तामम् पुऩैय ; ईतो वन्तु, तण् ऎऩ्ऱते !
+
+कूय्
+चेमम् - चॆम् - कोऩ् - अरुळे ; चॆऱुवारुम्, नट्पु - आकुवर् - ऎऩ्ऱु ,
+
+एमम्, पॆऱ, वैयम्, चॊल्लुम्, मॆय्ये ; पण्टु - ऎल्लाम् - अऱै,
+
+यामङ्कळ् - तोऱु - ऎरि, वीचु, नम् - कण्णऩ् - अम् - तण् - अम् - तुऴाय्त्,
+
+तामम्, पुऩैय ; अव् वाटै - ईतो, वन्तु, तण् - ऎऩ्ऱते !
+
+चॆम् कोऩ् ..... ऎल्लाप् पॊरुळ्कळुक्कुम् नेरिल् तलैवऩ् आऩ ऎम्पॆरुमाऩतु
+
+अरुळे.......
+तिरुवरुळे,
+
+चेमम् .......
+नम्मैप् पातुकाप्पतु ऎऩ्ऱु कॊळ्ळ ;
+
+चॆऱुवारुम् ..... पिरतिकूलरुम्,
+
+नट्पु आकुवर् .... अनुकूलर् आवर्,
+
+ऎऩ्ऱु ............... 6T6MI,
+ऎऩ्ऱु,
+
+एमम् पॆऱ उऱुति पॊरुन्त,
+
+वैयम्
+........
+
+......... उलकत्तोर्,
+
+चॊल्लुम् कूऱुकिऱ,
+.......
+
+मॆय्ये ............ उण्मै मॊऴियिऩ् पटिये ;
+
+पण्टु
+मुऩ्पु पिरिन्तिरुन्त कालत्तिल्,
+
+...... TOVOUTLY,
+
+पकैत्तु ऎतिर् वन्तु चण्टैक्कु अऴैत्तु ;
+
+इरवुकळ्,
+ऎल्लाम्
+
+अऱै कूय्
+.......
+
+यामङ्कळ्
+
+तोऱु
+..... CAMI,
+
+ऎरि
+अक्नि ज्वालैयै,
+
+वीचु ................... ऎम् मेल् वीचुकिऩ्ऱ,
+
+अव् वाटै अन्तक् काऱ्ऱाऩतु,
+
+नम् .......... नमतु तलैवऩ् आऩ,
+
+कण्णऩ्
+ऎम्पॆरुमाऩतु,
+
+अम्........
+अऴकिय,
+
+तण्
+कुळिर्न्त,
+
+अम् तुऴाय्त्
+तिरुत् तुऴाय् मालैयै*,*
+
+तामम्
+याम् पॆऱ्ऱु,
+
+पुऩैय
+
+ईतो
+
+तण्
+तरित्ततऩाल्,
+
+तो वन्तु
+वन्तु इप्पॊऴुते,
+
+कुळिर्च्चियाय्*,*
+
+ऎऩ्ऱते ...... इरुक्किऱते !
+
+028 / 100
+
+पॊरु नीर्त् तिरु अरङ्का ! वण्णम् तुऴावि, ओर् वाटै उलावुम्! अरुळाय् !
+
+वळ्
+तण् - अम् - तुऴाय्, वळै कॊळ्वतु, याम् - इऴप्पोम्; नटुवे,
+
+वण्णम् - तुऴावि - ओर्, वाटै - उलावुम्, वळ्, वाय् - अलकाल्,
+
+पुळ् - नन्तु - उऴामे, पॊरु, नीर्त्, तिरु - अरङ्का! अरुळाय् !
+
+ऎण्णम् - तुऴावुम् - इटत्तु ; उळवो, पण्टुम् - इऩ् - अऩ्ऩवे?
+
+कूर्मैयाऩ,
+
+वायिऩ्
+वाय्
+
+अलकाल्
+
+पुळ्
+
+नन्तु
+
+उऴामे
+नुऩियिऩाल् ;
+
+पऱवैकळ्,
+
+तऩ्ऩिटत्तिल् उळ्ळ,
+
+चङ्कैक् कॊत्तातपटि,
+
+पॊरु ................. अलै मोतुकिऱ,
+
+नीर्त्
+काविरि नीर् चूऴ्न्त,
+
+तिरु अरङ्का श्रीरङ्कम् ऎऩ्ऩुम् तिरुप्पतियै उटैयवऩे!
+
+तण्
+....
+
+कुळिर्न्त,
+
+अम्........
+अऴकिय,
+
+तुऴाय्
+उऩ् तिरुत् तुऴायाऩतु,
+
+ऎमतु कै वळैकळै,
+
+कॊळ्ळै कॊळ्वतु ;
+वळै..
+
+कॊळ्वतु .
+
+याम् .................. उऩ् पक्कल् ईटुपट्ट नाम्,
+
+इऴप्पोम्......... वळैयै इऴक्किऱोम्!
+
+ओर्.
+
+वाटै
+
+नटुवे ........
+
+वण्णम्
+ऎमक्कुम् तमक्कुम् सम्पन्तमे इल्लात ऒरु,
+
+काऱ्ऱाऩतु,
+
+इटैयिले पिरवेचित्तु ;
+
+........... ऎमतु मामै निऱत्तैक् कवरुम् पॊरुट्टु,
+
+तुऴावि ......
+.............. तटवित् तेटिक् कॊण्टु,
+
+उलावुम्...... सञ्चरिक्कत् तॊटङ्कुकिऱतु !
+............
+
+अरुळाय् ............ मामै इऴक्कातपटि वन्तु अरुळ वेण्टुम् !
+
+मऩम्,
+OTCOT COOL............ LOCOTLİ,
+ऎण्णम्
+
+ऴावुम्.....
+............
+तटुमाऱुम्,
+
+इटत्तु
+अळविलुम्,
+
+पण्टुम्......
+मुऩ्पुम्,
+
+इऩ् अऩ्ऩवे .. इप्पटिप्पट्ट निलैमैकळ्,
+
+उळवो .....
+वेऱु ऎङ्कुम् उळतो!
+
+029/100
+
+मिऩ् अऩ्ऩ मेऩिप्, पॆरुमाऩ् उलकिल्, पॆण् तूतु चॆल्ला,अऩ्ऩऩ्ऩ नीर्मै, कॊलो?
+
+ऩ्ऩऩ्ऩ, *तूतु* - ऎम्मै - आळ् - अऱ्ऱप्, पट्टु - इरन्ताळ् - इवळ् - ऎऩ्ऱु ,
+
+अऩ्ऩऩ्ऩ, चॊल्लाप्, पॆटैयोटुम्, पोय्, वरुम् ; नीलम् - उण्ट,
+
+मिऩ् - अऩ्ऩ, मेऩिप्, पॆरुमाऩ् - उलकिल् - पॆण्, तूतु, चॆल्ला;
+
+अऩ्ऩऩ्ऩ, नीर्मै, कॊलो? कुटिच्, चीर्मै - इल् - अऩ्ऩङ्कळे !
+
+कुटिच् चीर्मै इल् .... उयर्कुटिप् पिऱप्पाल् वरुम् चिऱप्पु इल्लात,
+
+इन्त अऩ्ऩप् पऱवैकळ् ;
+ऩ्ऩङ्कळे ......
+
+....
+
+......
+इवळ्
+
+आळ् अऱ्ऱप् पट्टु
+
+इऩ्ऩऩ्ऩ तूतु
+
+ऎम्मै
+
+इरन्ताळ् .......
+
+ऎऩ्ऱु .
+
+अऩ्ऩऩ्ऩ
+"इन्तप् पराङ्कुच नायकि आऩवळ्,
+
+तऩक्कु वेऱु आळ् इल्लामैयाल्,
+
+इप्पटिप्पट्ट तूतु आक,
+
+नम्मैक्,
+
+... कुऱै कूऱि वणक्कत्तोटु वेण्टिक् कॊण्टाळ्"
+
+ऎऩ्ऱु ऎण्णि,
+
+अप्पटिप्पट्ट तूतु मॊऴिकळै,
+
+चॊल्लाप् ...... तलैवऩिटम् चॆऩ्ऱु चॊल्लामल्,
+
+पॆटैयोटुम्
+........
+तमक्कु इऩिय पॆण् पऱवैकळोटु,
+
+पोय् वरुम्........ मकिऴ्च्चियाक उलवित् तिरिकिऩ्ऱऩ!
+
+नीलम् उण्ट ............
+नील निऱत्तै उट्कॊण्ट,
+
+मिऩ्ऩल् पोऩ्ऱ,
+मिऩ् अऩ्ऩ
+....
+
+मेऩिप्
+तिरुमेऩियै उटैय,
+
+पॆरुमाऩ्
+ऎम्पॆरुमाऩुटैयताऩ,
+
+उलकिल्
+उलकत्तिल्,
+
+पॆण्
+
+*तूतु* चॆल्ला
+पॆण्कळुक्काक
+
+तूतु चॆल्वतु इल्लात,
+
+अऩ्ऩऩ्ऩ
+अप्पटिप्पट्ट,
+
+नीर्मै कॊलो ...... तऩ्मै उटैमैयो?
+
+030/100
+
+कण्णऩ् वैकुन्तऩोटु, ऎऩ् नॆञ्चिऩारैक् कण्टाल्, अवरिटै, ऎऩ्ऩैच् चॊल्लि, " नीर् इऩ्ऩम् चॆल्लीरो? इतु तकवो? " ऎऩ्ऱु इचैमिऩ्कळे !
+
+अऩ्ऩम् - चॆल्वीरुम्, वण्टाऩम् - चॆल्वीरुम् - तॊऴुतु - इरन्तेऩ् !
+
+मुऩ्ऩम् - चॆल्वीर्कळ्! मऱवेऩ्मिऩो ! कण्णऩ् वैकुन्तऩोटु-
+
+ऎऩ् - नॆञ्चिऩारैक् - कण्टाल् - ऎऩ्ऩैच्, चॊल्लि - अवरिटै, नीर्,
+
+इऩ्ऩम् - चॆल्लीरो? इतुवो? तकवु - ऎऩ्ऱु - इचैमिऩ्कळे!
+
+अऩ्ऩम् चॆल्वीरुम् ..... पऱन्तु चॆल्लुकिऱ अऩ्ऩप् पऱवैकळाकिय उङ्कळैयुम्,
+
+वण्टाऩम् चॆल्वीरुम् .... अप्पटिये चॆल्पवर्कळाकिय वण्टाऩमाकिय उङ्कळैयुम्,
+
+तॊऴुतु इरन्तेऩ् ......... याऩ् वणङ्किप् पिरार्त्तिक्किऱेऩ्!
+
+मुऩ्ऩम् चॆल्वीर्कळ् ........ उङ्कळुळ् मुऩ्ऩे चॆल्पवर्कळ्,
+
+मऱवेऩ्मिऩो .................. ऎऩ् वेण्टुकोळै मऱवातु ऒऴिवीराक!
+
+कण्णऩ्
+किरुष्णावतारम् चॆय्तवऩुम्,
+
+वैकुन्तऩोटु ............ परम पतत्तुक्कुत् तलैवऩ् आकिय पॆरुमाऩुटऩ्,
+
+ऎऩ् नॆञ्चिऩारैक् ........ मुऩ्पु पोयिरुक्किऱ, ऎऩ् मऩत्तै,
+
+कण्टाल्
+अङ्कु नीङ्कळ् पार्त्ताल्,
+
+ऎऩ्ऩैच् चॊल्लि ........... अम्मऩतिटम् ऎऩ्ऩैक् कुऱिप्पिट्टुच् चॊल्लि,
+
+अवरिटै
+अवरिटत्तु,
+
+नीर् ..
+नीर्,
+
+इऩ्ऩम् चॆल्लीरो
+इऩ्ऩुम् पोय्च् चेरातु इरुक्किऱीरो?
+
+इतु तकवो ऎऩ्ऱु
+इतु तकुतियो?
+
+इचैमिऩ्कळे
+ऎऩ्ऱु चॊल्लुङ्कळ्!
+
+31/100
+
+तिरुवेङ्कटत्तु वऴि कॊण्ट मेकङ्कळे! " ऎऩ् तलै मेल् अचैमिऩ्कळ्!" ऎऩ्ऱाल् अचैयुम् कॊल्, आम् ?
+
+-
+इचैमिऩ्कळ्, तूतु - ऎऩ्ऱु - इचैत्ताल्-इ इलम् ! ऎऩ्, तलै, मेल्
+
+अचैमिऩ्कळ् ! ऎऩ्ऱाल् - अचैयुम्-कॊल्-आम्? अम्, पॊऩ्, मा, मणिकळ्,
+
+तिचै, मिऩ्, मिळिरुम् - तिरुवेङ्कटत्तु, वऩ्, ताळ्, चिमयम्,
+
+मिचै ; मिऩ् मिळिरिय, पोवाऩ्, वऴिक्, कॊण्ट, मेकङ्कळे !
+
+अम् पॊऩ्
+....
+
+मा मणिकळ् .......
+
+DMF......
+अऴकिय पॊऩ्ऩुम्,
+
+चिऱन्त इरत्तिऩङ्कळुम्,
+
+तिक्कुकळ् तोऱुम्,
+
+मिऩ् मिळिरुम् ........ . मिऩ्ऩल् पोल् ऒळि वीचुम्,
+
+तिरुवेङ्कटत्तु
+......
+
+वऩ् ताळ्
+...
+तिरु वेङ्कट मलैयिऩतु,
+
+वलिय अटिवारत्तै उटैय,
+
+चिमयम् मिचै ............ चिकरत्तिऩ् मेल्, (चिकरत्तै नोक्कि),
+
+मिऩ् मिळिरिय मिऩ्ऩल्कळ् विळङ्कच्, पोवाऩ्
+चॆल्लुम् पॊरुट्टु,
+
+वऴिक् कॊण्ट......... पिरयाणप् पट्ट,
+
+मेकङ्कळे
+मेकङ्कळाऩवै ;
+
+तूतु इचैमिऩ्कळ् .... " नीङ्कळ् ऎमक्काकत् तूतुक्कु इचैन्तु चॆल्लुङ्कळ् !"
+
+ऎऩ्ऱु इचैत्ताल्..... ऎऩ्ऱु चॊल्लि वेण्टिऩालुम्,
+
+इचै इलम् ................ अतऱ्कु उटऩे उटऩ्पट्टुच् चॆल्लविल्लै!
+
+ऎऩ् तलै मेल्
+
+अचैमिऩ्कळ्
+
+ऎऩ्ऱाल्
+
+अचैयुम्
+....
+
+कॊल् आम् .....
+.......
+"नीङ्कळ् ऎऩ् तलैयिऩ् मेल्
+
+पॊरुन्तुङ्कळ्!"
+
+ऎऩ्ऱु वेण्टिऩाल्,
+
+अवै अङ्कु चॆल्लक्,
+
+कूटुमो?
+
+032 / 100
+
+मेकङ्कळ्! उङ्कळुक्कु, तिरुमाल् तिरुमेऩि ऒक्कुम् योकङ्कळ्, ऎव्वाऱु पॆऱ्ऱीर्? आकङ्कळ् नोव, वरुत्तुम् तवम् आम्, अरुळ् पॆऱ्ऱते !
+
+मेकङ्कळ् - ओ ! उरैयीर्! तिरुमाल्, तिरुमेऩि - ऒक्कुम्,
+
+योकङ्कळ् - उङ्कळुक्कु - ऎव्वाऱु*,* पॆऱ्ऱीर्? उयिर् - अळिप्पाऩ्,
+
+मा, कङ्कळ् - ऎलाम् - तिरिन्तु ; नल् - नीर्कळ्, चुमन्तु ; नुम् तम्,
+
+आकङ्कळ्, नोव, वरुत्तुम् - तवम् - आम् - अरुळ्, पॆऱ्ऱते !
+
+मेकङ्कळे
+मेकङ्कळ् ......& CAGCOT!
+
+तिरुमाल्.
+ओ
+
+............ STL,
+ऎम्पॆरुमाऩतु
+
+तिरुमेऩि ........... तिरुमेऩियै,
+
+ऒक्कुम् .........
+ऒत्तिरुक्कुम् पटियाऩ,
+
+योकङ्कळ्
+........
+उपायङ्कळै;
+
+उङ्कळुक्कु उङ्कळुक्कु सित्तिक्कुम्पटि,
+
+ऎव्वाऱु
+.......
+
+ऎव्वितमाय्,
+
+पॆऱ्ऱीर् .....
+
+उरैयीर् ......
+अटैन्तीर्कळ्?
+
+............. चॊल्लुङ्कळ्!
+
+उयिर् .................. उयिर्कळैप्*,*
+
+अळिप्पाऩ्.
+........
+
+नल्.....
+
+नीर्कळ् .......
+पातुकाक्कुम् पॊरुट्टु ;
+
+नल्ल,
+
+जलत्तैत्*,*
+
+चुमन्तु ..
+तरित्तु;
+
+मा
+> > > ... पॆरिय*,*
+
+कङ्कळ् ऎलाम् ..... वाऩङ्कळिल् ऎल्लाम्,
+
+तिरिन्तु
+सञ्चरित्तु ;
+
+नुम् तम्.....
+................ उङ्कळुटैय, आकङ्कळ्
+
+नोव
+नोकुम्पटि, वरुत्तुम्
+............. 2004, उटम्पुकळ्,
+
+वरुन्तिच् चॆय्त,
+
+तवम् आम्
+तपस्सो, अरुळ्
+अन्त ऎम्पॆरुमाऩतु अरुळैप्*,*
+
+पॆऱ्ऱते............... पॆऱ्ऱ कारणम्?
+
+33/10
+
+अरवु अणैयीर् ! इवळ् मामै चितैक्किऩ्ऱते ! पॆण्पाल् पॊरुळो ऎऩुम् इकऴ्वो? पुऱत्ताळ् ऎऩ्ऱु ऎण्णो? तॆरुळोम्!
+
+अरुळ् - आर्, तिरुच् चक्करत्तार् - अकल्, विचुम्पुम्, निलऩुम् ;
+
+इरुळ् - आर्, विऩै, कॆटच्, चॆङ्कोल्, नटावुतीर् ! ईङ्कु - ओर्, पॆण्पाल्,
+
+पॊरुळो - ऎऩुम् - इकऴ्वो ? इवऱ्ऱिऩ्, पुऱत्ताळ्, ऎऩ्ऱु, ऎण्णो?
+
+तॆरुळोम्, !
+, अरवु - अणैयीर् ! इवळ्, मामै, चितैक्किऩ्ऱते !
+
+अरवु अणैयीर् ....... आति चेष चयऩत्तै उटैयवरे!
+
+अरुळ् आर् .. ........... 51mm hmvig, करुणै निऱैन्त,
+
+तिरुच् चक्करत्तार् .... तिरु आऴियैक् कॊण्टु ;
+
+अकल् विचुम्पुम् ......... परन्त विण् उलकत्तिलुम्,
+
+मण् उलकत्तिलुम्,
+निलऩुम् .................... LDN'T 2 VIVID,
+
+इरुळ् आर् ..........
+इरुळै ऒत्त,
+
+विऩै कॆटच् ...
+कॊटिय विऩै निकऴातपटि,
+
+चॆङ्कोल्
+उमतु
+कट्टळैयै,
+
+नटावुतीर् .....
+................. तटैयिऩ्ऱिच् चॆलुत्तुकिऱीर्!
+
+इवळ्
+इप् पराङ्कुच नायकियिऩुटैय,
+
+मामै.............
+
+ईङ्कु
+
+ओर् पॆण्पाल्
+..........
+
+पॊरुळो ऎऩुम्
+
+इकऴ्वो
+
+इवऱ्ऱिऩ्
+
+पुऱत् ताळ् ऎऩ्ऱु
+
+ऎण्णो
+.....
+मेऩि निऱत्तै, चितैक्किऩ्ऱते .
+... अऴिप्पताऩतु ;
+
+इप् पूवुलकत्तिल्,
+
+ऒरु पॆण्णैक् काप्पतु,
+
+ऒरु पुरुषार्त्तमो ऎऩुम्,
+
+अनातरवो?
+
+विण्, मण्णुक्कु उळ्ळाकामल्,
+
+वॆळियिल् इरुप्पवळ्,
+
+ऎऩ्ऱ ऎण्णमो?
+
+तरुळोम् .......
+....... Afwi.ma!
+
+034 / 100
+
+माले! उऩतु तण् अम् तुऴाय् अणिवाऩ् ; अतुवे मऩमाय्, पतैक्किऩ्ऱ मातिऩ् तिऱत्तु, चॆयऱ्पालतुवे अऱियेऩ्!
+
+चितैक्किऩ्ऱतु -आऴि - ऎऩ्ऱु आऴियैच्, चीऱि ; तऩ् चीऱु - अटियाल्,
+
+उतैक्किऩ्ऱ, नायकम् - तऩ्ऩॊटु, माले! उऩतु, तण् - तार्,
+
+ततैक्किऩ्ऱ, तण् - अम् - तुऴाय् - अणिवाऩ् - अतुवे, मऩम् - आय्प्,
+
+पतैक्किऩ्ऱ, मातिऩ्, तिऱत्तु ; अऱियेऩ्, चॆयऱ्पालतुवे!
+
+माले...
+ऎम्पॆरुमाऩे !
+
+आऴि ........... कूटल् वट्टमाऩतु,
+
+चितैक्किऩ्ऱतु ......... कारियत्तैक् कॆटुक्किऱतु,
+
+ऎऩ्ऱु
+
+आऴियैच्
+
+चीऱि
+
+तऩ्
+...
+....
+ऎऩ्ऱ कारणत्तिऩाल्,
+
+अक् कूटल् वट्टत्तै,
+
+कोपित्तु ;
+
+...
+तऩतु,
+
+चीऱु अटियाल् ... चिऱु काल्कळाल्,
+
+उतैक्किऩ्ऱ ............ उतैक्कुम्पटियाऩ,
+
+नायकम् तऩ्ऩॊटु ... मेम्पाटुटऩे;
+
+उऩतु
+..
+उऩ्ऩुटैयताऩ,
+
+तण् तार्...
+.................... वाटात मलर्कळ्,
+
+ततैक्किऩ्ऱ ...... निऱैन्त,
+
+तण्
+कुळिर्न्त,
+
+अम्
+अऴकिय*,*
+
+तुऴाय्
+तिरुत्तुऴायै,
+
+अणिवाऩ्
+चूटुम् पॊरुट्टु ;
+
+अतुवे
+अतिलेये,
+
+मऩम् आय्प् ...
+करुत्ताय्*,*
+
+पतैक्किऩ्ऱ ......
+
+चॆयऱ्पालतुवे चॆय्यत् तक्कतै, अऱियेऩ्.
+.....
+वरुन्तुकिऱ, मातिऩ् तिऱत्तु
+इम् मङ्कै विषयत्तिल्,
+
+नाऩ् अऱियविल्लै!
+
+035 / 100
+
+उलकु अळन्त माल् पाल् तुऴाय्क्कु मऩमुटैयार्क्कु, नल्किऱ्ऱै ऎल्लाम् चोल्वाऩ् पुकुन्तु, इतु ओर् पऩि वाटै तुऴाकिऩ्ऱतु, ए!
+
+-
+पाल्, वाय्प्, पिऱैप्, पिळ्ळै - ऒक्कलैक्, कॊण्टु, पकल् - इऴन्त ;
+
+मेल्, पाल् - तिचैप्, पॆण्, पुलम्पु, उऱुम्, मालै ; उलकु - अळन्त,
+
+माल्, पाल्- तुऴाय्क्कु, मऩम् - उटैयार्क्कु, नल्किऱ्ऱै - ऎल्लाम्,
+
+चोल्वाऩ्, पुकुन्तु ; इतु - ओर्, पऩि, वाटै, तुऴाकिऩ्ऱते !
+
+पिऱैप्
+अमिरुत किरणत्तै उमिऴ्किऱ इळम् पिळ्ळैच् चन्तिरऩ् आकिऱ,
+
+........
+पाल् वाय्प् .. पाल् माऱात वायै उटैय,
+
+पिळ्ळै .....
+
+ऒक्कलैक्
+
+कॊण्टु .
+......
+
+तऩ् इळम् कुऴन्तैयै*,*
+
+वैत्तुक् कॊण्टु ;
+तऩ् इटैप् पुऱत्तिल् ऒरु पक्कत्तिल्,
+
+पकल् इऴन्त .....
+सूर्यऩ् आकिय कणवऩै इऴन्त,
+
+मेल् पाल् ......
+मेऱ्कुप् पक्कत्,
+
+तिचैप् पॆण् .......
+तिक्काकिय पॆण्;
+
+पुलम्पु उऱुम् ...
+
+मालै
+
+उलकु अळन्त
+वरुन्ति अऴुम्,
+
+मालैप् पॊऴुताऩतु ;
+
+.......
+उलकङ्कळै अळविट्ट,
+
+माल् पाल्..
+तिरुमालिटत्तु उळ्ळ,
+
+तुऴाय्क्कु ......
+तिरुत्तुऴाय्क्कु,
+
+मऩम्
+आचैप्पट्ट नॆञ्चै,
+
+उटैयार्क्कु ....... उटैयवर्कळुक्कु,
+
+नल्किऱ्ऱै
+
+ऎल्लाम्
+
+चोल्वाऩ्
+अरुळ् चॆय्त उतवियै,
+
+मुऴुवतुम्,
+
+कवर्न्तु कॊळ्ळुम् पॊरुट्टु,
+
+पुकुन्तु ................ वन्तु*,*
+
+इतु
+तु पऩि ........
+
+ओर् वाटै
+
+तुऴाकिऩ्ऱतु
+
+ए
+इन्तक् कुळिर्न्त,
+
+काऱ्ऱु ,
+
+... ऎऩ् मेल् तटवुकिऩ्ऱतु!
+
+अन्तो!
+
+036 / 100
+
+इलङ्कैक् कुऴाम् नॆटु माटम् इटित्त पिराऩार् कॊटुमैकळे ! वऴा नॆटुम् तुऩ्पत्तळ् ऎऩ्ऱु इरङ्कार्!
+
+तुऴा
+-
+तुऴा, नॆटुम् - चूऴ् - इरुळ् - ऎऩ्ऱु ; तम् - तण् तार् - अतु, पॆयर् - आ,
+
+ऎऴा, नॆटु - ऊऴि - ऎऴुन्त, इक्, कालत्तुम् ; ईङ्कु - इवळो,
+
+वऴा, नॆटुम्, तुऩ्पत्तळ् - ऎऩ्ऱु - इरङ्कार् - अम्मऩो ! इलङ्कैक्,
+
+नॆटुम् ......
+कुऴाम् - नॆटु, माटम् - इटित्त, पिराऩार्, कॊटुमैकळे!
+
+चूऴ्
+
+इरुळ् ऎऩ्ऱु
+
+एऴा
+
+नॆटु
+कैकळाल् तटवित् तेटुम्पटियाऩ,
+
+मुटिविल्लात,
+
+निऱैन्त,
+
+इरुट्पॊऴुतु ऎऩ्ऱु पेरिट्टुक्कॊण्टु ;
+
+मुऩ्पु ऒरु कालुम् तोऩ्ऱि अऱियात,
+
+नीण्ट,
+
+ऊऴि ऎऴुन्त ......... कल्पम् तोऩ्ऱिऩ,
+
+इक् कालत्तुम् इच् चमयत्तिलुम्;
+
+ईङ्कु
+
+इवळो
+
+तम्.....
+......
+
+तण् तार् अतु .......
+
+पॆयर् आ
+
+ऎऩ्ऱु
+...
+इव्विटत्तु,
+
+तऩिमै पॊऱुक्क माट्टामल् इरुक्किऱ इवळो,
+
+तमतु,
+
+कुळिर्न्त तिरुत् तुऴाय् मालै विषयमाक,
+
+तुऴाय् मालै ऎऩुम् पॆयरैये उरु इ
+
+चॊल्लिक् कॊण्टु,
+
+वऴा नॆटुम् ........... तवऱुतल् इल्लात मिक्क
+तवऱुतल् इल्लात मिक्क मुटिवु इल्लात,
+
+तुऩ्पत्तळ्.
+
+ऎऩ्ऱु
+............
+तुऩ्पम् उटैयवळ्,
+
+ऎऩ्ऱु इवळ् निलैमैयैत् तिरु उळ्ळत्तिल् कॊण्टु,
+
+इरङ्कार् .......
+.............. तलैवर् इरक्कम् कॊण्टु अरुळुवतु इल्लै!
+
+अम्मऩो
+अन्तो!
+
+इलङ्कैक् ...... इलङ्कापुरियिल् उळ्ळ,
+
+कुऴाम्
+कूट्टमाऩ,
+... ForĹLLITOST,
+.......
+
+नॆटु माटम् .... पॆरिय माळिकैकळै,
+
+इटित्त
+...
+
+पिराऩार्
+
+कॊटुमैकळे
+......
+तम् चेऩैकळैक् कॊण्टु इटित्तुत् तळ्ळिय,
+
+तलैवरुटैय,
+
+कॊटुम् चॆयल्कळे
+
+037 / 100
+
+अरुविऩैयेऩ्; नॆटुम् कालमुम् कण्णऩ् नीळ् मलर्प् पातम् परविप् पॆऱ्ऱ, इळ माऩ् ; चूऴ् कटम् चॆऩ्ऱते !
+
+कॊटुम् - काल् - चिलैयर्, निरै, केळ् - उऴवर् ; कॊलैयिल्, वॆय्य,
+
+कटुम् - काल् - इळैञर्, तुटि, पटुम्, कव्वैत्तु ; अरु , विऩैयेऩ्,
+
+नॆटुम् - कालमुम् - कण्णऩ्, नीळ् - मलर्प्, पातम्, परविप्, पॆऱ्ऱ,
+
+तॊटुम् - काल् -ऒचियुम् - इटै ; इळ, माऩ्, चॆऩ्ऱ, चूऴ्, कटमे!
+
+रु विऩैयेऩ् ... अऩुपविक्क मुटियात तीविऩैप् पयऩै उटैय नाऩ्,
+
+नॆटुम् कालमुम्
+
+कण्णऩ्
+.....
+
+....
+वॆकु कालमुम्,
+
+कण्णपिराऩुटैय*,*
+
+नीण्ट तामरै मलर् पोऩ्ऱ तिरुवटिकळै .
+
+वऴिपट्टु,
+...............,
+नीळ् मलर्प् पातम्
+
+परविप्
+
+पॆऱ्ऱ
+
+तॊटुम् काल् ...
+
+ऒचियुम् ......
+
+टै
+......
+
+इळ माऩ्
+
+मकळ्,
+
+चॆऩ्ऱ
+अन्त आरातऩैयिऩ् पयऩाय् ईऩ्ऱ ;
+
+तॊट्टाल्,
+
+ऒटियुम्पटियाऩ मिक मॆल्लिय,
+
+टैयै उटैयवळुम्,
+
+ळमै तङ्किय माऩ् पोऩ्ऱ पार्वै उटैयवळुमाऩ
+
+................... कटन्तु पोऩ,
+
+चूऴ् कटमे ............. परन्त पालै निलम् ;
+
+कॊटुम् काल्......... वळैन्त,
+
+चिलैयर् ................ विऱ्कऴुन्तै उटैयवर्कळुम्,
+
+निरै ..................... पचुक्कूट्टङ्कळैक्,
+
+कोळ्
+> > > > कवर्न्तु कॊळ्वतैये*,*
+
+उऴवर्......
+तॊऴिलाक उटैयवर्कळुम् ;
+
+कॊलैयिल् ......
+कॊलैत् तॊऴिलिल्,
+
+वॆय्य
+
+कटुम् काल्
+कॊटियवर्कळुम्;
+
+नटै विरैन्त काल्कळै उटैयवर्कळुम्;
+
+इळैञर्.........
+इळ वीरर्कळिऩ्,
+
+तुटि
+
+पटुम् कव्वैत्तु
+......
+पऱैकळ्,
+
+ऒलित्तल् आकिय आरवारम् उटैयतु !
+
+038/100
+
+नीलङ्कळ् ; नीर् निलै निऩ्ऱ तवम् इतु कॊल् ? कुटम् आटि, उलकु अळन्तु नटम् आटिय पॆरुमाऩ् उरु ऒत्तऩ !
+
+कटम् - आयिऩकळ्, कऴित्तुत्, तम्, काल्, वऩ्मैयाल्; पल, नाळ्,
+
+तटम् - आयिऩ, पुक्कु, नीर्, निलै, निऩ्ऱ, तवम् - इतु, कॊल्?
+
+कुटम् - आटि - इम्, मण्णुम्, विण्णुम् - कुलुङ्क, उलकु - अळन्तु,
+
+नटम् - आटिय, पॆरुमाऩ् ; उरु - ऒत्तऩ, नीलङ्कळे !
+
+कटम् आयिऩकळ् ...... काटुकळाक उळ्ळवऱ्ऱैक् ,
+
+कटन्तु ऒऴित्तु,
+कऴित्तुत् .......
+
+तटम् आयिऩ ......
+.......
+तटाकङ्कळाक उळ्ळवऱ्ऱिल्,
+
+पुक्कु
+455 ............
+पिरवेचित्तु,
+
+तम्........
+अङ्कु तमतु
+,
+
+काल् वऩ्मैयाल् .... काल्कळिऩ् वलिमैयाल्,
+
+पल नाळ्
+अऩेक कालम्,
+
+*नीर्* निलै निऩ्ऱ ........ नीरिले नीङ्कातु निऩ्ऱु,
+
+तवम् इतु कॊल् चॆय्त इत् तवत्तिऩालेयो,
+......
+
+नीलोत्पलङ्कळ्;
+नीलङ्कळे
+
+कुटम् आटि
+किरुष्ण अवतारत्तिल् कुटक्कूत्तु आटिऩवऩुम्,
+
+इम् मण्णुम्
+त्रिविक्रम अवतारत्तिल् इन्त मण्णुलकमुम्,
+
+कुलुङ्क
+विण्णुम् ................. 1,
+
+उलकु अळन्तु ............ उलकङ्कळै अळविट्टु,
+विण्णुलकमुम्,
+
+नॆकिऴुम्पटि,
+
+नटम् आटिय
+इङ्ङऩम् तिरुविळैयाटल् चॆय्तवऩुमाऩ,
+
+पॆरुमाऩ्
+ऎम्पॆरुमाऩुटैय,
+
+उरु ऒत्तऩ .......
+तिरुमेऩि निऱम् पॆऱ्ऱऩ !
+
+039/100
+
+ञालप् पिराऩ्, विचुम्पिऩ् पिराऩ्, नल्लोर् पिराऩ्, करिय पिराऩ्, ऎम् पिराऩ्, कण्णिऩ् कोलङ्कळ् ; ऎल्ला इटत्तवुम्!
+
+नीलत्, तट, वरै, मेल्; पुण्टरीक, नॆटुम् - तटङ्कळ्,
+
+पोल; पॊलिन्तु - ऎमक्कु - ऎल्ला, इटत्तवुम् ; पॊङ्कु, मुन्नीर्,
+
+ञालप्, पिराऩ्; विचुम्पुक्कुम्, पिराऩ् ; मऱ्ऱुम्, नल्लोर्,
+
+नीलत् .....
+पिराऩ् ;
+
+कोलम् - करिय, पिराऩ् ; ऎम्, पिराऩ्, कण्णिऩ्, कोलङ्कळे!
+
+नील मणि मयमाऩ,
+
+तट वरै मेल् ... पॆरियतॊरु मलै मेल् उळ्ळ,
+
+पुण्टरीक
+पॆरिय चॆन्तामरैप् पूम्,
+
+नॆटुम् तटङ्कळ् ....... पॊय्कैकळ्,
+
+पोल..
+पोल्,
+
+पॊलिन्तु ............... विळङ्कुकिऩ्ऱवैकळुम् ;
+
+ऎमक्कु ...
+ऎमक्कुक्,
+
+ऎल्ला इटत्तवुम् .... काणुम् इटम् तोऱुम् तोऩ्ऱुकिऱवैयुमाय् उळ्ळवै :
+
+पॊङ्कु
+किळर्किऩ्ऱ,
+
+मुन्नीर्. ................... कटल् चूऴ्न्त,
+
+ञालप् पिराऩ् ......
+मण्णुलकत्तुक्कुत् तलैवऩुम्;
+
+विचुम्पुक्कुम् ........... विण्णुलकत्तुक्कुम्,
+
+पिराऩ्
+तलैवऩुम्;
+
+मऱ्ऱुम्
+मऱ्ऱुम् उळ्ळ,
+
+नल्लोर्
+नल्लवर् यावर्क्कुम्,
+
+पिराऩ्
+
+कोलम्
+
+करिय पिराऩ्
+
+ऎम् पिराऩ्
+
+कण्णिऩ्
+तलैवऩुम्;
+
+तिरुमेऩि निऱम्,
+
+करुत्तिरुक्कप् पॆऱ्ऱ पिरपुवुमाऩ ;
+
+ऎम्पॆरुमाऩुटैय,
+
+तिरुक्कण्कळिऩुटैय
+
+कोलङ्कळे
+अऴकुकळे आकुम् !
+
+040 / 100
+
+नेर् इऴैयीर्! ञालप् पॊऩ् मातिऩ् मणाळऩ् तुऴाय् ; नङ्कळ्, चूऴ् कुऴऱ्के, एलप् पुऩैन्तु, ऎऩ्ऩैमार्, ऎम्मै नोक्कुवतु, ऎऩ्ऱु कॊलो?
+
+कोलप्, पकल् - कळिऱु - ऒऩ्ऱु ; कल् - पुय्य ; कुऴाम्, विरिन्त,
+
+नीलक्, कङ्कुल् - कळिऱु - ऎल्लाम्, निरैन्तऩ ! नेर् - इऴैयीर्!
+
+ञालप्, पॊऩ्, मातिऩ्, मणाळऩ्, तुऴाय् ; नङ्कळ्, चूऴ्, कुऴऱ्के,
+
+एलप्, पुऩैन्तु - ऎऩ्ऩैमार् ; ऎम्मै, नोक्कुवतु - ऎऩ्ऱु, कॊलो?
+
+कोलप् ................ अलङ्कारत्तै उटैय*,*
+
+पकल्
+सूर्यऩ् आकिय*,*
+
+कळिऱु ऒऩ्ऱु ...... ऒप्पिल्लात ऒरु याऩै
+
+कल् पुय्य
+,
+
+......... अस्तमऩ पर्वतत्तिल् मऱैय ; कुऴाम् विरिन्त
+
+नीलक्
+
+कङ्कुल् ......
+....
+तिरळाकप् परन्त,
+
+नील निऱत्तै उटैय*,*
+
+इरवु आकिय*,*
+
+कळिऱु ऎल्लाम् ......... याऩैकळ् ऎल्लाम्,
+
+निरैन्तऩ.
+अटैवे ऎतिरे वन्तु चेर्न्तऩ!
+
+नेर् इऴैयीर् ...... तकुतियाऩ आपरणङ्कळै उटैयवर्कळे!
+
+ञालप्
+.....
+.........
+
+पूतेविक्कुम्,
+
+पॊऩ् मातिऩ्
+........
+श्रीतेविक्कुम्,
+
+तुऴाय्
+
+नङ्कळ्
+मणाळऩ् ................... नायकऩाऩ ऎम्पॆरुमाऩ्;
+
+तऩतु तिरुत् तुऴाय् मालैयै*,*
+
+ऎमतु,
+
+चूऴ् कुऴऱ्के ......
+अटर्न्त कून्तलिल्,
+
+एलप् पुऩैन्तु .
+तकुतियाकच् चूट्ट,
+
+ऎऩ्ऩैमार् .......
+........ ऎमतु ताय्मार्,
+
+ऎम्मै
+ऎऩ्ऩैप्,
+
+नोक्कुवतु
+पार्प्पतु,
+
+ऎऩ्ऱु कॊलो ........ ऎऩ्ऱैक्को?
+
+041/100
+
+ओङ्कु अचुरर्, पॊऩ्ऱुम् वकै, पुळ्ळै ऊर्वाऩ् ; अरुळ् अरुळात इन्नाळ्; वऩ्, काऱ्ऱु, मऩ्ऱिल्, निऱै पऴि तूऱ्ऱि, निऩ्ऱु, ऎऩ्ऩै, अटुमे !
+
+ऎऩ्ऱुम्, पुऩ्, वाटै - इतु, कण्टु - अऱितुम् ; इव्, वाऱु, वॆम्मै,
+
+ऒऩ्ऱुम् - उरुवुम् - चुवटुम् - तॆरियिलम् ; ओङ्कु - अचुरर्,
+
+पॊऩ्ऱुम्, वकै, पुळ्ळै - ऊर्वाऩ् - अरुळ् - अरुळात - इन्नाळ् ;
+
+मऩ्ऱिल्, निऱै, पऴि, तूऱ्ऱि; निऩ्ऱु - ऎऩ्ऩै, वऩ्, काऱ्ऱु - अटुमे!
+
+ऎऩ्ऱुम्
+
+पुऩ्.
+.....
+
+वाटै इतु
+ऎप्पॊऴुतुम्,
+
+कॊटुमै चॆय्किऱ,
+
+इन्त वाटैयैक्,
+
+कण्टु अऱितुम् .... कण्टु अऱिवोम् !
+
+इव् वाऱु
+
+वॆम्मै .......
+
+उरुवुम्
+
+चुवटुम्
+....
+इप्पटिप् पट्ट वाटैयिऩ्,
+
+वॆप्पत्तिऩ्,
+
+...
+तऩ्मैयैयुम्,
+
+कुऱिप्पैयुम्,
+
+ऒऩ्ऱुम् .
+................ ऒरु वितत्तालुम्,
+
+तॆरियिलम्
+अऱियोम्!
+
+................. वलिमैयाल् किळर्किऩ्ऱ,
+ओङ्कु
+
+अचुरर्
+अचुरर्कळ्,
+
+पॊऩ्ऱुम् वकै ....
+अऴियुम् पटि,
+
+पुळ्ळै
+करुटप् पऱवैयै*,*
+
+ऊर्वाऩ्
+
+अरुळ्
+...
+
+अरुळात.......
+एऱि नटत्तुकिऱ ;
+
+तऩतु करुणैयाल्,
+
+ऎऩ्ऩै वन्तु कात्तु अरुळात,
+
+इक् कालत्तिल्,
+इन्नाळ्
+
+वऩ् काऱ्ऱु
+...... वलिय वाटैयाऩतु,
+
+ऎऩ्ऩै
+ऎऩ्ऩै,
+
+LOGOTYOU........
+वॆळिये,
+
+निऱै
+परवि निऱैकिऱ,
+
+पऴि
+
+तूऱ्ऱि ...
+
+निऩ्ऱु अटुमे
+पऴिप्पै*,*
+
+अयलारै इट्टु तूऱ्ऱुवित्तु,
+
+..... अप्पाल् पोकामल् निऩ्ऱु अऴिक्किऩ्ऱतु!
+........
+
+"
+042 / 100
+
+ऎम्पिराऩ् तटम् कण्कळे ; तऩ् काल् पणिन्त, ऎऩ्पाल्, ऒरुङ्के मऱिन्तु, किटन्तु
+
+अलर्न्त, मॆऩ् काल्, कमलत् तटम् पोल् पॊलिन्तऩ!
+
+वऩ्, काऱ्ऱु - अऱैय - ऒरुङ्के, मऱिन्तु, किटन्तु - अलर्न्त,
+
+मॆऩ्, काल्- कमलत्, तटम्, पोल्- पॊलिन्तऩ ! मण्णुम्, विण्णुम्,
+
+ऎऩ्, काऱ्कु - अळवु - इऩ्मै, काण्मिऩ् ! ऎऩ्पाऩ् - ऒत्तु, वाऩ्, निमिर्न्त,
+
+तऩ्, काल् - पणिन्त - ऎऩ्, पाल् ; ऎम्, पिराऩ्, तटम् - कण्कळे!
+
+ऎम् पिराऩ् ...... ऎम्पॆरुमाऩुटैय*,*
+
+तटम्
+
+5. COT........
+कण्कळे
+
+मण्णुम्
+
+विण्णुम् .......
+
+ऎऩ् काऱ्कु
+
+अळवु इऩ्मै
+
+काण्मिऩ्
+
+ऎऩ्पाऩ्
+पॆरिय*,*
+
+तिरुक् कण्कळ् आऩवै ;
+
+मण् उलकमुम्,
+
+विण् उलकमुम् आकिय विचालमाऩ इटम् इरण्टुम्;
+
+.. ऎऩतु इरण्टु पातङ्कळिऩ्,
+
+अळवुक्कु इटम् पोतात,
+
+अऱ्पुतत्तैप् पारुङ्कळ् !
+
+ऎऩ्ऱु अन्तन्त उलकिल् इरुन्तार्क्कुक् कूऱि,
+
+ऒत्तु ................. ऒरु वित्तै काट्टुपवऩ् पोऩ्ऱु,
+
+वाऩ्
+मेल् उलकै नोक्कि,
+
+निमिर्न्त ...
+
+तऩ् काल् .....
+
+पणिन्त
+.............
+वळर्न्त,
+
+तऩ्ऩुटैय तिरुवटिकळै,
+
+वणङ्किय,
+
+ऎऩ् पाल्
+...... ऎऩ्ऩिटत्तु,
+
+वऩ् काऱ्ऱु
+पॆरुम् काऱ्ऱु,
+
+अऱैय
+वीचुवताल्,
+
+@úúСä .......
+............... ऒरु पक्कमाकच्,
+
+मऱिन्तु
+चाय्न्तु,
+
+किटन्तु .
+किटन्तु,
+
+मलर्न्त,
+vig....... .......... Dvig,
+
+मॆऩ् काल् ..... मॆल्लिय नाळत्तै उटैय,
+
+कमलत्
+तामरैत्,
+
+तटम् पोल्
+..........
+तटाकम् पोल्,
+
+पॊलिन्तऩ ..
+........
+अऴकु मिक्कु विळङ्किऩ!
+
+043 / 100
+
+कण्णुम्, कैयुम्, अटियुम्, चॆन्तामरैयाऩ, ऎम्पॆरुमाऩतु ऎऴिल् निऱमे ; विण्णुम् कटन्तु, उम्पर् अप्पाल् मिक्कु, मऱ्ऱ ऎप्पाल् यवर्क्कुम्, ऎण्णुम्
+
+टत्ततुवो?
+
+कण्णुम् - चॆन्तामरै, कैयुम् - अवै, अटियो - अवैये *;*
+
+वण्णम्, करियतु - ओर्, माल्, वरै, पोऩ्ऱु ; मति, विकऱ्पाल्,
+
+विण्णुम्, कटन्तु उम्पर्-अप्पाल्, मिक्कु, मऱ्ऱ, ऎप्पाल्, यवर्क्कुम्,
+
+ऎण्णुम् - इटत्ततुवो? ऎम्पिराऩतु - ऎऴिल्, निऱमे !
+
+कण्णुम्
+
+चॆन्तामरै.
+.......
+
+कैयुम्.........
+
+अवै
+...
+
+94 CWT .......
+तिरुक् कण्कळुम्,
+
+चॆन्तामरैप् पूवै ऒप्प*,*
+
+तिरुक् कैकळुम्;
+
+अत् तामरैप् पूवै ऒप्प*,*
+
+तिरुवटिकळुम्,
+
+अवैये............. अत् तामरैप् पूक्कळैये ऒप्प*,*
+
+ऎम्पिराऩतु
+...
+ऎम्पॆरुमाऩुटैय,
+
+ऎऴिल् निऱमे ....... अऴकिय तिरुमेऩि विळक्कम् ;
+
+OCOT COOL .......
+
+करियतु
+निऱत्तिल्,
+
+ओर् माल् वरै .....
+
+पोऩ्ऱु
+कऱुत्तताऩ,
+
+ऒरु पॆरिय मलैयै,
+
+ऒत्तु ;
+
+मति
+ञाऩत्तिऩ्,
+
+विकऱ्पाल् ........... मिकुतियाल्,
+
+विण्णुम् ........... स्वर्क्क लोकत्तारै,
+
+कटन्तु............... मेलिट्टु ;
+;
+
+उम्पर् ................. अतऩ् मेल् इटत्तिल् उळ्ळ सत्यलोकत्तार्क्कुम्,
+
+अप्पाल्,
+अप्पाल्
+.....
+
+मिक्कु
+
+मऱ्ऱ
+
+ऎप्पाल्
+
+यवर्क्कुम्.......
+
+ऎण्णुम् .....
+
+इटत्ततुवो
+चॆऩ्ऱु*,*
+
+अतऩ् मेल् परम पतत्तिल्,
+
+ऎव्विटत्तिल् उळ्ळ,
+
+नित्य सूरिकळुक्कुम्,
+
+इप्पटिप्पट्टतु ऎऩ्ऱु अळविटुम्पटियाऩ
+
+तऩ्मै उटैयतो? (अऩ्ऱु ! )
+
+044 / 100
+
+ऎम्पिराऩ् पॆरुमैयै ; निऱम्, कोलम्, पेर्, उरु इवै इवै ऎऩ्ऱु, ञाऩच् चमयिकळ् पेचिलुम्, अतुवऩ्ऱि ऒऩ्ऱुम्, पॆऱ मुयऩ्ऱार् इल्लै!
+
+निऱम्
+निऱम् - उयर्, कोलमुम्, पेरुम्, उरुवुम् - इवै - इवै - ऎऩ्ऱु ;
+
+अऱम्, मुयल्, ञाऩम्, चमयिकळ्, पेचिलुम् ; अङ्कु - अङ्कु - ऎल्लाम्, उऱवु - उयर्, ञाऩच्, चुटर्, विळक्कु - आय्, निऩ्ऱु - अतु - अऩ्ऱि - ऒऩ्ऱुम्,
+
+पॆऱ, मुयऩ्ऱार् - इल्लैयाल् ; ऎम्, पिराऩ्, पॆरुमैयैये !
+
+तिरुमेऩि निऱमुम्,
+
+उयर् कोलमुम् ............ चिऱन्त अलङ्कारमुम्,
+
+पेरुम्.................
+
+उरुवुम्...............
+तिरुनाममुम्,
+
+वटिवमुम्,
+
+इवै इवै ऎऩ्ऱु ...... इऩ्ऩिऩ्ऩवै ऎऩ्ऱु,
+
+अऱम् मुयल्........... तरुम मार्क्कत्ताल् मुयऩ्ऱु ;
+
+ञाऩम् चमयिकळ्.......... पॆऱ्ऱ ञाऩत्तै उटैय वैतिक सम्प्रतायस्तर्कळ्,
+
+पेचिलुम्..........
+ऒरुवाऱु पिऱर्क्कुच् चॊऩ्ऩालुम्,
+
+अङ्कु अङ्कु ऎल्लाम् .... कीऴ्च् चॊऩ्ऩ निऱम्,अलङ्कारम्,नामम् ऎल्लावऱ्ऱिलुम्,
+
+उऱ उयर् ञाऩच्............ मिक उयर्न्त तमतु ञाऩम् आकिय तिऱत्ताल्,
+
+चुटर् विळक्कु आय्......... चिऱितु विळक्कत्तैप्*,*
+
+ऎम्पिराऩ्.........
+
+पॆरुमैयैये*..*
+पॆऱुकिऩ्ऱतु ऒऴिय,
+
+ऎम्पॆरुमाऩुटैय*,*
+निऩ्ऱतु अऩ्ऱि...
+
+ऒप्पु उयर्वऱ्ऱ महिमैयै*,*
+
+ऒऩ्ऱुम् पॆऱ .............
+ऒरुवकैयालुम् मुऱ्ऱुम् अळविट्टुप् पॆऱुम्पटि,
+
+मुयऩ्ऱार् इल्लै........ मुयऱ्चि चॆय्तार् इल्लै !
+
+आल्..........
+(अचैच् चॊल्)
+
+*045/100*
+
+मट नॆञ्चमे ! पॆरुम् केऴलार्, तम् पॆरुम्, कण्मलर्प् पुण्टरीकम्, नम् मेल्, ऒरुङ्के, पिऱऴ वैत्तार् ! चूऴ् पिऱप्पु, मरुङ्के वरप्पॆऱुमे ?चॊल्लु ! वाऴि !
+
+पॆरुम् - केऴलार्, तम्, पॆरुम् - कण्, मलर्प्, पुण्टरीकम् ; नम्, मेल्, ऒरुङ्के, पिऱऴ, वैत्तार् ! इव् - अकालम् ; ऒरुवर्, नम्, पोल्, वरुम् - केऴ्पवर् - उळरे ? तॊल्लै, वाऴियम्, चूऴ्, पिऱप्पु,
+
+मरुङ्के, वरप्, पॆऱुमे ? चॊल्लु! वाऴि ! मट, नॆञ्चमे!
+
+मट नॆञ्चमे....... पेतै नॆञ्चे!
+
+पॆरुम् केऴलार्..... पिरळय वॆळ्ळत्तिल् अऴुन्तिऩ पूमियै ऎटुप्पतऱ्कु महा वराह रूपि आऩवर्,
+
+इव् अकालम्
+
+तम्.....
+
+पॆरुम्..........
+रक्षिप्पतऱ्कु ऎळियतु अल्लात इक्कालत्तिल्,
+
+तम्मुटैय,
+
+पॆरिय*,*
+
+मलर्प् पुण्टरीकम्.... चॆन्तामरैप् *पूप्* पोऩ्ऱ,
+
+कण्.
+....
+तिरुक् कण्कळै,
+
+नम् मेल्.............. नम् पक्कलिल्,
+
+ऒरुङ्के .............. ऒरु पटिप् पट,
+
+पिऱऴ वैत्तार्....... मिळिर वैत्तार्! (कटाक्क्षित्तु अरुळिऩार्*)*
+
+नम् पोल् वरुम्....... अवरोटु, नम्मैप् पोल्,
+
+केऴ्पवर्...........
+सम्पन्तम् पॊरुन्तियवरुम्,
+ऒरुवर् उळरे..... वेऱु ऒरुत्तर् उण्टो *?* (इल्लै) तॊल्लै............. अवरोटु पऴमैयाऩ,
+
+वाऴियम्............ वाऴ्क्कैयैयुम् याम् उटैयोम्!
+
+चूऴ् पिऱप्पु
+अप्पटिप्पट्ट नमक्कु विटातु चूऴ्किऱ पिऱप्पत् तुऩ्पङ्कळ्,
+
+मरुङ्के ............... अरुकिलुम्,
+
+वरप् पॆऱुमे.......... वरक् कूटुमो*?*
+
+OF...................... ¦Ã...Å!
+
+वाऴि.........
+......... कलक्कम् तॆळिन्तु वाऴ्वायाक!
+
+046/100
+
+ऎऩ् नॆञ्चैप् ; पॊऩ् पॆयरोऩ्, तट नॆञ्चम् कीण्ट पिराऩार्, अटिक् कीऴ्त्, तूतु विटप्, पोय् ; अतु, ऎम्मै नीत्तु ; इऩ्ऱु ताऱुम् तिरिकिऩ्ऱते !
+
+मट, नॆञ्चम् - ऎऩ्ऱुम् - तमतु - ऎऩ्ऱुम् ; ओर्, करुमम् - करुति,
+
+विट, नॆञ्चै - उऱ्ऱार्, विटवो - अमैयुम् ; अप्*,* पॊऩ्, पॆयरोऩ्,
+
+तट, नॆञ्चम् - कीण्ट, पिराऩार्, तमतु - अटिक्, कीऴ्, विटप्, पोय्त्,
+
+तिट, नॆञ्चमाय् ; ऎम्मै, नीत्तु - इऩ्ऱु, ताऱुम्, तिरिकिऩ्ऱते!
+
+मट नॆञ्चम् .......
+
+ऎऩ्ऱुम्
+पेतैमैयै उटैय मऩम्,
+
+ऎऩ्ऱु ऎण्णियुम्,
+
+तमतु ऎऩ्ऱुम्
+........
+नमक्कु अन्तरङ्कमाऩतु ऎऩ्ऱु ऎण्णियुम्,
+
+करुति
+ओर् करुमम् .......
+.............. 2 ш,
+ऒरु कारियत्तै,
+
+नॆञ्चै विट .. मऩतैत् तूतु
+उत्तेचित्तु,
+
+मऩतैत् तूतु पोक विटत्,
+
+उऱ्ऱार् ..
+तुणिन्तवर्,
+
+विटवो....
+अत्तुणिवै विट्टु ऒऴितल्,
+
+अमैयुम्
+तकुति!
+
+u...
+अन्तक् कॊटिय,
+
+पॊऩ् पॆयरोऩ् .... इरणियऩुटैय,
+
+तट नॆञ्चम् ........
+............
+
+कीण्ट
+ufu,
+पॆरिय मार्पै*,*
+
+ऎळितिल् पिळन्तु अरुळिय*,*
+
+पिराऩार् तमतु .........
+> > > > पराक्रमचालियाऩ ऎम्पॆरुमाऩुटैय,
+
+अटिक् कीऴ्
+तिरुवटिकळिले,
+
+विटप्...
+....................... L F G ;
+ऎमतु नॆञ्चैत् तूतु विट;
+
+पोय्त्.......
+*अतु* पोय्*,*
+
+तिट
+
+नॆञ्चम् आय् .
+
+ऎम्मै नीत्तु
+
+इऩ्ऱु ताऱुम्
+
+तिरिकिऩ्ऱते .
+उऱुतियाऩ,
+
+करुत्तु उळ्ळताय् *;*
+
+तूतु विट्टवरुम् उरिमैयाळरुम् आऩ निऩैयातु कैविट्टु,
+
+.... इऩ्ऱु वरैयिल्,
+
+ऎम्पॆरुमाऩैत् तॊटर्न्तु उल्लासमाय्त् तिरिकिऩ्ऱते!
+
+047 / 100
+
+कण्णऩ् विण् *ऊर्* तॊऴवे ;तिङ्कळ्, वॆम् ती चॊरिकिऩ्ऱतु!चङ्कम् चरिकिऩ्ऱतु ! मुऴु मॆय्युम् पचलै विरिकिऱतु ! ऎऩ् मॆल्लियऱ्के, ऎऩ्ऩुम् कॊल् ?
+
+तिरिकिऩ्ऱतु, वट, मारुतम् ! तिङ्कळ्, वॆम् - ती, मुकन्तु,
+
+चॊरिकिऩ्ऱतु ! अतुवुम् - अतु ! कण्णऩ्, विण् - ऊर्, तॊऴवे,
+
+चरिकिऩ्ऱतु, चङ्कम् ! तण् - अम् - तुऴाय्क्कु, वण्णम्, पयलै,
+
+विरिकिऩ्ऱतु ! मुऴु, मॆय्युम्; ऎऩ्ऩुम् - कॊल् - ऎऩ्, मॆल्लियऱ्के
+
+वाटैक्काऱ्ऱु,
+वट मारुतम्
+
+तिरिकिऩ्ऱतु ..............
+उलावुकिऩ्ऱतु!
+
+कुळिर्न्त इयल्पै उटैय चन्तिर मण्टलम्,
+
+............... 6557*,*
+तिङ्कळ्
+
+वॆम् ती ........
+
+मुकन्तु .
+
+चॊरिकिऩ्ऱतु
+
+अतुवुम्
+कॊटिय नॆरुप्पै*,*
+
+वारि,
+
+इऱैक्किऱतु !
+
+वाटैक्काऱ्ऱुम्,
+
+अतु
+अप्पटिये*,* कॊटिय नॆरुप्पै वीचुकिऱतु !
+
+कण्णऩ् ............ कण्णपिराऩुटैय*,*
+......
+
+विण् ऊर् .................. परम पतमाकिय वाचस्ताऩत्तै,
+
+तॊऴवे
+इटैविटामल् तॊऴुतु, अतु किटैक्कामैयाल्,
+
+चङ्कम् .................. कैयिल् अणिन्तुळ्ळ चङ्कु वळै,
+
+चरिकिऩ्ऱतु ................ कऴऩ्ऱु विऴुकिऱतु !
+
+तण् .................. अवऩतु कुळिर्न्त,
+
+अम्.....
+
+तुऴाय्क्कु.
+
+मुऴु मॆय्युम्
+अऴकिय,
+
+तिरुत् तुऴाय् किटैयामैयाल्,
+
+उटम्पु मुऴुवतिलुम्,
+
+वण्णम् पयलै इयऱ्कैयाऩ मामै नीङ्कि, पचप्पु निऱम्,
+
+विरिकिऩ्ऱतु
+......
+
+परवुकिऩ्ऱतु !
+
+ऎऩ् मॆल्लियऱ्के..... मॆऩ्मैयाऩ ऎऩ् मकळुक्के,
+
+ऎऩ्ऩुम् कॊल् .......... याताय् मुटियुमो?
+
+048 / 100
+
+ऎऩ्ऩालुम्, तऩ्ऩैच् चॊल्लिय चूऴल्, तिरुमालवऩ्, कवि यातु कऱ्ऱेऩ्? पल्लियिऩ् चॊल्लुम्, चॊल्लाय्क् कॊळ्वतु उण्टु पण्टे !
+
+मॆल् - इयल् - आक्कैक्, किरुमि ; कुरुविल्, मिळिर्तन्तु - आङ्के,
+
+चॆल्लिय, चॆल्कैत्तु - उलकै - ऎऩ्, काणुम् ? ऎऩ्ऩालुम् - तऩ्ऩैच्,
+
+चॊल्लिय, चूऴल् - तिरुमालवऩ्, कवि, यातु, कऱ्ऱेऩ्?
+
+पल्लियिऩ्, चॊल्लुम् - चॊल्लाक्, कॊळ्वतो-उण्टु, पण्टु, पण्टे !
+
+मॆऩ्मैयाऩ तऩ्मैयै उटैय,
+मॆल् इयल्
+
+आक्कैक् ......... उटम्पै उटैत्ताऩ,
+
+किरुमि ........
+.
+पुऴुवाऩतु*,*
+
+कुरुविल् ............ पुण्णिले,
+
+मिळिर्तन्तु
+
+आङ्के
+.........
+वॆळिप्पट्टु,
+
+अव्विटत्तिलेये*,*
+
+चॆल्लिय
+नटमाटुम्पटियाऩ,
+
+चॆल्कैत्तु ..... स्वपावत्तै उटैयतु !
+
+उलकै
+.....
+उलक नटत्तैयै*,*
+
+ऎऩ् काणुम् ऎव्वाऱु अऱियुम्? (अऱियमाट्टातु )
+......
+
+ऎऩ्ऩालुम् ........ अतुपोल् ऎऩ्ऩैक् कॊण्टुम्,
+
+तऩ्ऩैच्
+तऩ्ऩैप्*,*
+
+चॊल्लिय ..... पाटुवित्त,
+........
+
+चूऴल्.
+चूऴ्च्चियै उटैय,
+
+तिरुमालवऩ् ...... च्रिय: पतियाऩ ऎम्पॆरुमाऩुटैय,
+
+कवि
+पुकऴुरैयै,
+
+यातु कऱ्ऱेऩ् .... याऩ् यातु ऎऩ्ऱु अऱिवेऩ्?
+
+पल्लियिऩ्
+पल्लियिऩ्, चॊल्लुम्.......... वार्त्तैयैयुम्,
+
+चॊल् आक् ... पिऩ् निकऴ्च्चियै मुऩ् कुऱिक्कुम् चॊल्लाकक्,
+.....
+
+कॊळ्वतो ...... कॊळ्ळुतलो, पण्टु पण्टे
+....
+मिक वॆकु कालमाक,
+
+उण्टु
+उळ्ळतु !
+
+049 / 100
+
+पॆरुमाऩ्, मतुचूतऩऩ्, तामोतरऩ्; उण्टुम् उमिऴ्न्तुम्, कटाय, मण्, एर् अऩ्ऩ, ऒळ् नुतले ! इप् पाय् इरुळ् पोल् कण्टुम् अऱिवतुम्, केट्पतुम्, याम् इलम्!
+
+पण्टुम्, पल, पल, वीङ्कु - इरुळ्, काण्टुम्, इप्, पाय् - इरुळ्, पोल् -
+
+कण्टुम् - अऱिवतुम्, केट्पतुम्, याम् - इलम् ! काळ, वण्ण,
+
+वण्टु - उण्, तुऴाय्प्, पॆरुमाऩ्, मतुचूतऩऩ्, तामोतरऩ्,
+
+उण्टुम् - उमिऴ्न्तुम् - कटाय, मण् - एर् - अऩ्ऩ - ऒळ् - नुतले !
+
+करुत्त तिरु निऱत्तैयुम्,
+काळ वण्ण
+.... वण्टु उण् वण्टुकळ् तेऩ् उण्णप् पॆऱ्ऱ,
+......
+
+तुऴाय्प् ............ तिरुत् तुऴाय् मालैयैयुम् उटैय,
+
+पॆरुमाऩ्.
+
+मतुचूतऩऩ्
+........
+
+......
+सर्वेच्वरऩुम् ;
+
+मतुसूतऩऩ् ऎऩ्ऱुम्,
+
+तामोतरऩ् तामोतरऩ् ऎऩ्ऱुम् नामङ्कळै उटैयवऩुमाऩ तिरुमाल्,
+.....
+
+उण्टुम् ........... पिरळय कालत्तिल्, वयिऱ्ऱिल् उट्कॊण्टुम्,
+
+उमिऴ्न्तुम्....... पिरळयम् नीङ्किऩ अळविले वॆळिप् पटुत्तियुम्,
+
+कटाय्
+
+मण्
+
+एर्
+
+अऩ्ऩ
+पातुकाक्कप् पॆऱ्ऱ,
+
+पूमियिऩुटैय,
+
+अऴकै,
+,
+
+ऒत्त,
+
+ऒळ् नुतले ...... ऒळि पॊरुन्तिय नॆऱ्ऱियै उटैयवळे!
+
+LIGOLD .......
+
+पल पल
+पण्टुम्,
+
+..... मिकप् पलवाऩ,
+
+वीङ्कु
+पॆरिय*,*
+
+इरुळ् ........
+इरुट्पॊऴुतुकळै*,*
+
+काण्टुम्.......... पार्त्तिरुक्किऱोम्!
+
+इप् पाय्
+इन्तप्परन्त,
+
+इरुळ् पोल् .... इरुट्पॊऴुतु पोल,
+
+............. याम् वेऱॊरु पॊरुळैक् कण्टु,
+कण्टुम् ........
+
+अऱिवतुम् ......... अऱिवतुम्,
+
+केट्पतुम्........ केट्टु अऱिवतुम्,
+
+याम् इलम् ....... इल्लोम् !
+
+050 / 100
+
+वलव ! ऒळ् नुतल् मामै ऒळि, पयवामै ; नम् तेर्, विरैन्तु नण्णुतल् वेण्टुम् ! मामलैक्के, इऩ्ऱु, कटाक !
+
+वलव
+ऒळ् - नुतल्, मामै, ऒळि, पयवामै ; विरैन्तु, नम् - तेर्,
+
+नण्णुतल्, वेण्टुम् ! वलव ! कटाक ! इऩ्ऱु ; तेऩ्, नविऩ्ऱ,
+
+विण्, मुतल्, नायकऩ् नीळ् - मुटि, वॆळ् - मुत्त, वाचिकैत्तु - आय्
+
+मण्, मुतल्, चेर्वु - उऱ्ऱ, अरुवि, चॆय्या, निऱ्कुम्, मा, मलैक्के !
+
+पाकऩे!
+
+ऒळ् नुतल् ........
+
+मामै ऒळि
+........
+अऴकिय नॆऱ्ऱियै उटैय नायकियिऩ्,
+
+मेऩि नल् निऱत्तिऩ् विळक्कम्,
+
+पचप्पु अटैयातपटि;
+पयवामै
+
+नम् तेर्
+नमतु तेर्,
+
+विरैन्तु
+तुरितमाकच्,
+
+नण्णुतल्
+चॆऩ्ऱु चेर,
+
+वेण्टुम्........
+................. वेण्टुम्!
+
+तेऩ् नविऩ्ऱ ....
+वण्टुकळ् पाटप् पॆऱ्ऱ,
+
+विण् मुतल् .
+.... परम पत नातऩाऩ,
+
+नायकऩ्
+
+नीळ् मुटि
+....
+
+वॆळ् मुत्त ..
+
+वाचिकैत्तु आय्
+पॆरुमाऩतु,
+
+नीण्ट तिरुमुटियिल् तरित्त,
+
+वॆण्णिऱमाऩ मुत्तु,
+
+....
+मालैयिऩ् तऩ्मैयताय्,
+
+मण् मुतल् .......
+मुटि तॊटङ्कि अटिवार निलत्तिल्,
+
+चेर्वु उऱ्ऱ ............ चेरुम्पटियाऩ,
+
+अरुवि.
+
+चॆय्या निऱ्कुम्
+......
+
+इऩ्ऱु कटाक
+नीर्प्पॆरुक्कै,
+
+चॆय्तु निऱ्किऱ, मा मलैक्के ......... पॆरिय तिरुमलैक्कु,
+
+इप्पॊऴुतु तेरै नटत्तुवायाक!
+
+,
+051 / 100
+
+कटल् ; वेरित् तुऴाय्, तुणैयात्, तुलै कॊण्टु, तायम् किळर्न्तु चङ्कम् इवै
+
+कॊळ्वाऩ् ऒत्तु, अऴैक्किऩ्ऱते !
+
+मलै, कॊण्टु, मत्तु - आ - अरवाल् - चुऴऱ्ऱिय, मायप्, पिराऩ् ;
+
+अलै, कण्टु, कॊण्ट - अमुतम्, कॊळ्ळातु, कटल्; परतर्,
+
+विलै, कॊण्टु, तन्त, चङ्कम्- इवै, वेरित्, तुऴाय्, तुणै - आत्,
+
+तुलै, कॊण्टु, तायम् - किळर्न्तु; कॊळ्वाऩ् -ऒत्तु - अऴैक्किऩ्ऱते !
+
+कटल्....
+
+मलै
+कटलाऩतु ;
+
+> > > > मन्तर पर्वतत्तै,
+
+मत्तु आ
+मत्ताकक्,
+
+कॊण्टु
+................. 6;
+कॊण्टु
+
+अरवाल्
+
+चुऴऱ्ऱिय
+
+मायप्
+वासुकि नाकम् आकिय कटै कयिऱ्ऱाल्,
+
+................... तऩ्ऩैक् कटैवतऱ्कुच् चुऴलच् चॆय्त,
+
+पिराऩ् ...,...
+अऱ्पुत चक्ति वाय्न्त,
+
+ऎम्पॆरुमाऩ्,
+
+अलै कण्टु
+.... तऩ्ऩै अलैत्तु
+
+कॊण्ट
+
+अमुतम्
+
+कॊळ्ळातु
+
+वेरित् ....
+
+तुऴाय्
+
+तुणै आत्
+
+तुलै कॊण्टु
+> > > .......
+
+तायम्
+
+किळर्न्तु
+
+परतर्
+.....
+तऩ्ऩिटत्तिलिरुन्तु ऎटुत्तुक् कॊण्ट,
+
+अमिर्तत्तै,
+
+मीण्टुम् वाङ्किक् कॊळ्ळ माट्टामल्;
+
+परिमळत्तै उटैय,
+
+ऎम्पॆरुमाऩतु तिरुत्तुऴायै,
+
+तऩक्कुत् तुणैयाकक् कॊण्टु,
+
+ऒत्तु ऎतिर्वन्तु ;
+
+पङ्काळि उरिमै कॊण्टाटुतल् पोल्,
+
+मेल् ऎऴुन्तु,
+
+नॆय्तल् निल माक्कळाऩ वलैयर्,
+
+ऎऩक्कुक् कॊटुत्त,
+विलै कॊण्टु
+.......
+ऎऩ्ऩिटत्तिल् विलै वाङ्किक् कॊण्टु,
+
+तन्त
+
+चङ्कम् इवै
+इच् चङ्कु वळैकळै,
+
+कॊळ्वाऩ् ऒत्तु ..... मीण्टुम् वाङ्किक् कॊळ्वतु पोऩ्ऱु,
+
+अऴैक्किऩ्ऱते.. चण्टैक्कुक् कूप्पिटुकिऩ्ऱतु !
+.......
+
+052 / 100
+
+मण् मातर्, विण् वाय् अऴैत्तु, पुलम्पि, आऱुकळाय्, मऴैक्, कण्ण नीर्; तिरुमाल् कॊटियाऩ् ऎऩ्ऱु वार्किऩ्ऱते !
+
+अऴैक्कुम् -करुम् - कटल्, वॆळ् - तिरैक्,कैक्, कॊण्टु, पोय् ; अलर्, वाय्,
+
+मऴैक्, कण्, मटन्तै, अरवु - अणै - एऱ, मण्, मातर्, विण्, वाय्,
+
+अऴैत्तुप्, पुलम्पि, मुलै, मलै, मेल् - निऩ्ऱुम् - आऱुकळ् - आय् ,
+
+मऴैक्, कण्ण, नीर्; तिरुमाल्, कॊटियाऩ् - ऎऩ्ऱु, वार्किऩ्ऱते !
+
+अऩ्पोटु अऴैक्किऱ,
+अऴैक्कुम्
+
+करुम् कटल् ......
+............. ऎम्पॆरुमाऩतु तिरुमेऩियाल्, कऱुत्त, तिरुप् पाऱ्कटलाऩतु ;
+
+वॆळ् तिरैक् .......... तऩ्ऩुटैय वॆळुत्त अलैकळ् आकिय,
+
+कैक्
+कैकळाले,
+
+कॊण्टु पोय् ....... ऎटुत्तुक् कॊण्टु पोक ;
+
+अलर् वाय्
+... तामरै मलरिल् वाऴ्पवळुम्,
+
+मऴैक् कण् ..... मऴै पोल् कुळिर्न्त कण्कळै उटैयवळुमाऩ,
+
+मटन्तै
+तिरुमकळ्,
+
+अरवु अणै एऱ .. आतिचेषऩ् आकिय चयऩत्तिऩ् मीतु एऱ ;
+
+मण् मातर्.
+......... अतु कण्टु, पूमिप्*,* पिराट्टि,
+
+विण् वाय् ...............
+
+पुलम्पि अऴैत्तु ...
+
+मुलै मलै मेल्
+....
+आकायत्तिले,
+
+मेक कर्जऩै मुकमाक अऴुतु कूप्पिट्टु,
+
+> > > > तऩतु स्तऩङ्कळ् आकिय मलैकळिऩ् मेल्,
+
+निऩ्ऱुम्.
+
+आऱुकळ् आय्
+..........
+निऩ्ऱुम्,
+
+आऱुकळाकप् पॆरुकविट्ट,
+
+मऴैक् .
+..................... you*,*
+मऴै आकिय*,*
+
+कण्ण नीर्
+..... .....
+
+तिरुमाल्
+...
+कण्णीराऩतु ;
+
+तिरुमाल्,
+
+कॊटियाऩ् ऎऩ्ऱु ..... कॊटियवऩ् ऎऩ्ऱु वॆळियिट्टुप्*,*
+
+वार्किऩ्ऱते
+............
+पॆरुकुकिऩ्ऱतु!
+
+053/100
+
+इवळतु तॆय्व नल् नोय् तीर, वाऩोर् तलै मकऩतु, तुऴाय्त् तार्, तऴै, कॊम्पु, वेर्, निऩ्ऱ मण्, एतावतु कॊण्टु वीचुमिऩे!
+
+वार् - आयिऩ, मुलैयाळ् - इवळ्, वाऩोर्, तलैमकऩ् - आम् ;
+
+चीर् - आयिऩ, तॆय्व, नल् - नोय् - इतु ; तॆय्वत्, तण् - अम् - तुऴाय्त्,
+
+तार् - आयिऩुम् ; तऴै - आयिऩुम् ; तण्, कॊम्पु - अतु - आयिऩुम् ; कीऴ् ,
+
+वेर् - आयिऩुम् ; निऩ्ऱ, मण् - आयिऩुम् ; कॊण्टु, वीचुमिऩे!
+
+वार् आयिऩ ....
+
+...
+........
+मुलैयाळ्
+
+इवळ्
+
+इतु
+
+QUT CTI .......
+
+तलैमकऩ् आम्
+
+चीर् आयिऩ
+कच्चुप् पॊरुन्तिऩ,
+
+तऩत्तै उटैयवळाऩ,
+
+इप् पराङ्कुच नायकियिऩुटैय*,*
+
+इन्त नोयाऩतु ;
+
+.......... तेवर्कळतु,
+
+Ogwa............
+तॆय्व
+
+नल् नोय् ........
+
+तॆय्वत्
+
+तण्.
+....
+
+...
+तलैवऩाऩ तिरुमालिऩतु ;
+
+तकुतियाऩ,
+
+तिरुक् कल्याण कुण विषयमाक उण्टाऩ,
+
+चिऱन्त नल्ल नोय् !
+
+इतऱ्कुप् परिहारमावतु तिव्य*,*
+
+कुळिर्न्त,
+
+अम्
+
+तुऴाय्त्........
+अऴकिय*,*
+
+अप् पॆरुमाऩतु तिरुत् तुऴाय्,
+
+तार् आयिऩुम् ........ मालैयै आयिऩुम् ;
+
+य
+तऴै आयिऩुम् ...... अत्तिरुत् तुऴायिऩतु ओर् इलैयै आयिऩुम् ;
+
+तण् कॊम्पु
+......
+कुळिर्च्चियाऩ अतऩ् किळैयै*,*
+
+अतु आयिऩुम् ...
+.......
+
+कीऴ्
+आयिऩुम् ;
+
+कीऴिल् उळ्ळ,
+
+वेर् आयिऩुम् ........ अतऩ् वेरै आयिऩुम् ;
+
+निऩ्ऱ
+अतऱ्कु इरुप्पिटमाय् निऩ्ऱ,
+
+मण् आयिऩुम्......... मण्णै आयिऩुम् ;
+
+कॊण्टु
+नीङ्कळ् कैक् कॊण्टु,
+
+वीचुमिऩे
+अतऩ् काऱ्ऱु इवळ् मेल् पटुम्पटि वीचुङ्कळ् !
+
+054/100
+
+ऎम् ईचर्, मलर् अटिक्कीऴ्, ऎम्मैच् चेर्विक्कुम् वण्टुकळे ! पेचुम्पटि अऩ्ऩ पेचियुम्, पोवतु!
+
+नॆय्
+
+तॊटु
+वीचुम् - चिऱकाल्, पऱत्तिर् ! विण् - नाटुम्, नुङ्कट्कु - ऎळितु,
+
+पेचुम्पटि - अऩ्ऩ, पेचियुम्, पोवतु ! नॆय्, तॊटु, उण्टु -
+
+एचुम्पटि - अऩ्ऩ, चॆय्युम् - ऎम् - ईचर्, विण्णोर्, पिराऩार्*,*
+
+इल् - मलर् - अटिक्, कीऴ्; ऎम्मैच्, चेर्विक्कुम्, वण्टुकळे!
+माचु-
+
+तिरु आय्प्पाटियिले नॆय्यैक्,
+
+........ कै तॊट्टुक् कवर्न्तु,
+
+उण्टु................ अमुतु चॆय्तु,
+
+एचुम्पटि
+पलरुम् परिहसिक्कुम्पटि,
+
+अऩ्ऩ ................ मऱ्ऱुम् पल अप्पटिप्पट्ट कारियङ्कळैच्,
+
+चॆय्युम् ..........
+.............. OFш, चॆय्तु अरुळिय*,*
+
+ऎम् ईचर्.............. ऎमतु तलैवरुम्,
+
+विण्णोर् ........ मेल् उलकिल् उळ्ळोर्क्कुत्,
+
+पिराऩार्
+..........
+तलैवरुम् आकिय ऎम्पॆरुमाऩुटैय*,*
+
+माचु इल् ......... कुऱ्ऱम् इल्लात,
+
+मलर् अटिक् कीऴ् .... चॆन्तामरै मलर् पोऩ्ऱ तिरुवटिकळिऩ् कीऴे,
+
+ऎम्मैच्...
+ऎम्मै,
+
+चेर्विक्कुम् ......
+अटैविक्क वल्ल,
+
+वण्टुकळे
+ओ
+वण्टुकळे!
+
+पऱत्तिर्.
+वीचुम् चिऱकाल् ..... वेकमाक वीचुकिऩ्ऱ चिऱकुकळाल्,
+
+पऱन्तु चॆल्ल वल्लीर्!
+
+विण् नाटुम्
+अवर् वीऱ्ऱिरुक्कुम् परम पतमुम्,
+
+नुङ्कट्कु
+उङ्कळुक्कुच्,
+
+ऎळितु
+चॆल्ल ऎळितु !
+
+पेचुम्पटि
+नीङ्कळ् ऎऩक्काक अवरिटम् पेचुम्पटियाऩ,
+
+अऩ्ऩ
+अव् वार्त्तैकळै,
+
+पेचियुम् .......
+ऎऩ्ऩिटम् चॊल्लियुम्, पोवतु
+पोक वेण्टुम् !
+
+055 / 100
+
+वण्टुकळो ! ऒऩ्ऱु उरैक्कियम् ! वैकुन्तम् अऩ्ऩाळ्कुऴल् वाय् विरै पोल्, विण्टु, कळ् वारुम् मलर्, नुम् वियल् इटत्ते उळवो?
+
+वण्टुकळो! वम्मिऩ्! नीर्प्, पू, निलप्, पू, मरत्तिल् -ऒळ् - पू,
+
+-
+-
+उण्टु, कळित्तु उऴल्वीर्क्कु ऒऩ्ऱु - उरैक्कियम् ! एऩम् - ऒऩ्ऱु - आय्,
+
+मण् - तुकळ् - आटि, वैकुन्तम् - अऩ्ऩाळ्, कुऴल्, वाय्, विरै, पोल्,
+
+विण्टु, कळ्, वारुम् ; मलर् - उळवो, नुम्, वियल् - इटत्ते ?
+
+वण्टुकळो ........... 6. & CONT!
+
+वम्मिऩ्.
+....
+वारुङ्कळ्!
+
+नीर्प् पू
+
+निलप् पू
+................ नीरिल् उण्टाकिऱ पूवुम्,
+
+निलत्तिल् उण्टाकिऱ पूवुम्,
+
+मरत्तिल् ................... मरत्तिल् उण्टाकिऱ,
+
+ऒळ् पू
+चिऱन्त पूवुम् ऎऩ्किऱ इवै ऎल्लावऱ्ऱिलुम्,
+
+उण्टु .
+तेऩैक् कुटित्तु, कळित्तु.
+कळिप्पु अटैन्तु,
+
+उऴल्वीर्क्कु ............... ऎङ्कुम् तिरिकिऱ उङ्कळुक्कु ;
+
+ऒऩ्ऱु
+याम् इप्पॊऴुतु ऒरु पुतुमैयैच्,
+
+चॊल्लुवोम् !
+उरैक्कियम् ......
+
+एऩम् ऒऩ्ऱु आय्ऒप्पऱ्ऱ ऒरु वराह मूर्त्तियाय्,
+
+मण् तुकळ् आटि
+पूमियिऩ् तूळियै अळैन्त ऎम्पॆरुमाऩुटैय,
+
+................. परम पतत्तै,
+वैकुन्तम्.
+
+अऩ्ऩाळ्
+
+कुऴल् वाय्
+
+विरै पोल् .......
+
+विण्टु
+ऒत्तिरुक्किऩ्ऱ इप् पराङ्कुच नायकियिऩुटैय,
+
+कून्तलिल् इयऱ्कैयाय् अमैन्तुळ्ळ,
+
+परिमळम् पोल,
+
+मलर्न्तु मणम् वीचि,
+
+कळ् वारुम्
+तेऩ् पॆरुकप् पॆऱ्ऱ, मलर् .....
+पूक्कळ्,
+
+नुम् वियल् इटत्ते ... उङ्कळ् आट्चिक्कु उट्पट्ट विचालमाऩ इटत्तिल्,
+
+उळवो
+इरुक्किऩ्ऱतो?
+
+056 / 100
+
+तोऴि ! वियल् इटम् उण्ट पिराऩार् विटुत्त तिरु अरुळाल्, उयल् इटम् पॆऱ्ऱु उय्न्तम् ! अञ्चलम्!
+
+वियल् - इटम् - उण्ट, पिराऩार्, विटुत्त, तिरु - अरुळाल् ;
+
+उयल् - इटम्, पॆऱ्ऱु - उय्न्तम् ! अञ्चलम् - तोऴि ! ओर्, तण्, तॆऩ्ऱल् वन्तु
+
+अयल् - इटै, यारुम् - अऱिन्तिलर् -अम्, पून्, तुऴायिऩ् - इऩ्, तेऩ्,
+
+पुयल् - उटै, नीर्मैयिऩाल्, तटविऱ्ऱु - ऎऩ्, पुलऩ्, कलऩे!
+
+वियल्
+
+इटम्
+......
+
+उण्ट
+...
+विचालमाऩ,
+
+उलकङ्कळै,
+
+तऩ् तिरु वयिऱ्ऱिल् कॊण्टु अरुळिय,
+
+पिराऩार् ............. पिरपु आकिय ऎम्पॆरुमाऩ्,
+
+विटुत्त .
+
+तिरु अरुळाल् ..... चिऱन्त करुणैयिऩाल्;
+
+उयल्
+ऎम्मिटत्तुच् चॆलुत्तिय,
+
+उज्जीविप्पतऱ्कु,
+
+टम् पॆऱ्ऱु ....... इटम् पॆऱ्ऱु,
+
+उय्न्तम्.
+वाऴ्न्तिट्टोम्!
+
+अञ्चलम् ...... इऩि वाटै मुतलियवऱ्ऱुक्कु अञ्च माट्टोम्!
+
+तोऴि .................. वाराय् तोऴि !
+
+ओर् तण्
+ऒरु कुळिर्न्त,
+
+तॆऩ्ऱल् वन्तु ..... तॆऩ्ऱल् काऱ्ऱु वन्तु,
+
+अयल् इटै
+........
+अरुकिल्,
+
+यारुम्
+ऎवरुम्,
+
+अऱिन्तिलर् ........... अऱियातपटि,
+
+अम्........
+अऴकिय*,*
+
+पून् तुऴायिऩ्
+पूक्कळै उटैय तिरुत् तुऴायिऩ्,
+
+इऩ् तेऩ् .......
+इऩिय तेऩ् तुळिकळै,
+
+पुयल् उटै ...
+..........
+मऴै तुळित्तल् पोल्,
+
+नीर्मैयिऩाल् तुळिक्कुम् तऩ्मै उटैयताय्,
+
+ऎऩ् पुलऩ्
+
+कलऩे
+......
+
+.... ऎऩ् अवयवङ्कळिलुम्,
+
+आपरणङ्कळिलुम्,
+
+तटविऱ्ऱु ............. स्पर्चित्ततु!
+
+057 / 100
+
+कण्णऩ् कैयाल् मलक्कुण्टु अमुतम् चुरन्त मऱिकटल् पोऩ्ऱवऱ्ऱाल् कलक्कुण्ट नाऩ्ऱु कण्टार् यारुम्, ऎम्मै, कऴऱलरे!
+
+पुलक्
+पुलक्, कुण्टलप्, पुण्टरीकत्त, पोर्क्, कॆण्टै ; वल्लि - ऒऩ्ऱाल्,
+
+विलक्कुण्टु - उलाकिऩ्ऱ, वेल्, विऴिक्किऩ्ऱऩ ; कण्णऩ्, कैयाल्,
+
+मलक्कुण्टु - अमुतम् - चुरन्त, मऱि, कटल्, पोऩ्ऱवऱ्ऱाल् -
+
+> > कलक्कुण्ट, नाऩ्ऱु, कण्टार्; ऎम्मै, यारुम् - कऴऱलरे !
+
+कुण्टलप्
+अऴकिय,
+
+कुण्टलङ्कळै उटैय,
+
+पुण्टरीकत्त तामरै मलर् पोऩ्ऱताऩ तलैवियिऩ् मुकत्तिल् उळ्ळ
+........
+"
+
+पोर्क्
+
+कॆण्टै
+तम्मिल् ऒऩ्ऱोटु ऒऩ्ऱु ऎतिर्त्तुप् पोर् चॆय्किऱ,
+
+इरण्टु कॆण्टै मीऩ्कळ् पोऩ्ऱ कण्कळ्,
+
+वल्लि ऒऩ्ऱाल् .... मूक्कु आकिय ऒरु कॊटियाल्,
+
+विलक्कुण्टु
+
+उलाकिऩ्ऱ
+कुऱुक्किट्टु इटैयिल् विलक्कप्पट्टु,
+
+तऩित्तऩि चीऱ्ऱत्तोटु उलाविक् कॊण्टु,
+
+वेल् .................. वेलायुतत्तैक् कॊण्टु कुत्तिऩाऱ्पोल्,
+
+विऴिक्किऩ्ऱऩ ...... वरुत्तुवऩाय् नोक्कुकिऩ्ऱऩ !
+
+कण्णऩ् ............ ऎम्पॆरुमाऩुटैय,
+
+कैयाल्
+तिरुक् कैकळाल्,
+
+मलक्कुण्टु कटैन्तु कलक्कप्पट्टु,
+......
+
+अमुतम्
+
+चुरन्त
+...
+तऩ्ऩिटत्तिल् उळ्ळ अमिर्तत्तै,
+
+वॆळिप्पटुत्तिऩ,
+
+मऱि कटल् ........... अलै किळरप् पॆऱ्ऱ कटल्,
+
+पोऩ्ऱु ...... CUT;
+.......
+
+अवऱ्ऱाल्
+..........
+अक् कण्कळाल्
+
+कलक्कुण्ट .......
+कलक्कप्पट्ट, नाऩ्ऱु
+
+कण्टार्
+
+यारुम्..
+.......
+...
+पॊऴुतु,
+
+अक् कण्कळिऩ् निलैमैयै पार्त्तवर्,
+
+ऎवरुम्,
+
+ऎम्मै...... ऎम्मैक्
+...
+
+कऴऱलरे ....
+........
+कुऱ्ऱम् चॊल्ल माट्टार्कळ्!
+
+058/100
+
+उऴऱु अलर् ञाऩच्चुटर् विळक्काय् ; उयर्न्तोरै इल्ला ; अऴऱु अलर् तामरैक् कण्णऩ्, इङ्कु अळक्किऩ्ऱतु ऎऩ्ऩो?
+
+-
+कऴल् - तलम् ऒऩ्ऱे, निलम् - मुऴुतु - आयिऱ्ऱु ; ऒरु, कऴल्, पोय्,
+
+निऴल्, तर - ऎल्ला, विचुम्पुम्, निऱैन्ततु ; नीण्ट - अण्टत्तु –
+
+-
+उऴऱु अलर्, ञाऩच्, चुटर्, विळक्काय् - उयर्न्तोरै - इल्ला
+
+अऴऱु - अलर्, तामरैक्, कण्णऩ् ; ऎऩ्ऩो - इङ्कु - अळक्किऩ्ऱते?
+
+कऴल् तलम् ऒऩ्ऱे .... ऒरु तिरुवटियिटमे,
+
+निलम् मुऴुतु
+
+आयिऱ्ऱु
+
+ऒरु कऴल् ...
+.....
+पूमि मुऴुवतुम्,
+
+ताऩाय्प् परन्ततु!
+
+...... मऱ्ऱॊरु तिरुवटि,
+
+पूमियिल् इटम् इल्लामैयाल् मेले पोय्,
+
+निऴलैत् तरुम्पटि,
+*पोय्*
+
+निऴल् तर
+
+ऎल्ला विचुम्पुम्
+आकाच अवकाचम् मुऴुवतिलुम्,
+
+निऱैन्ततु
+वियापित्ततु!
+
+नीण्ट अण्टत्तु . अळविट ऒण्णा परम पतत्तिल् ऎऴुन्तरुळि इरुप्पवऩुम्,
+
+उऴऱु
+......
+
+..................
+ऎङ्कुम् चॆल्ल वल्ल,
+
+अलर्
+परन्त,
+
+ञाऩच् चुटर् ....
+........
+ञाऩमाऩ ऒळिक्कु,
+
+विळक्काय् .........
+टमाऩ विळक्कु पोऩ्ऱवऩुम् ;
+
+उयर्न्तोरै
+तऩ्ऩिलुम् मेम्पट्टवरै,
+
+इल्ला
+उटैयवर् इल्लातवऩुम् ;
+
+अऴऱु अलर् ......
+..............
+चेऱ्ऱिल् मलर्न्त चॆव्वि माऱात,
+
+तामरैक्
+
+कण्णऩ्
+....
+
+इङ्कु .....
+
+अळक्किऩ्ऱते
+
+ऎऩ्ऩो
+.......
+चॆन्तामरै मलर् पोऩ्ऱ,
+
+तिरुक् कण्कळै उटैयवऩुमाऩ तिरुमाल्,
+
+इन्त लीला विपूतियिल्,
+
+अळक्क वेण्टियतु,
+
+उण्टो?
+
+059 / 101
+
+वल् विऩैयेऩ्, ओङ्कु मुन्नीर्, वळप् पॆरु नाटऩ्, मतु चूतऩऩ् ऎऩ्ऩुम् !
+
+अळप्पु - अरुम्, तऩ्मैय, ऊऴियम् - कङ्कुल् ; अम् - तण् - अम् - तुऴाय्क्कु -
+
+उळप्*,* पॆरुम् - कातलिऩ्, नीळिय - आय्, उळ ! ओङ्कु, मुन्नीर्,
+
+वळप्, पॆरु, नाटऩ्, मतुचूतऩऩ् - ऎऩ्ऩुम् ! वल्, विऩैयेऩ्,
+
+तळप्, पॆरु, नीळ् - मुऱुवल् ; चॆय्य, वाय, तट, मुलैये !
+
+वल् विऩैयेऩ्
+......
+कॊटिय तीविऩैयै उटैय ऎऩतु ,
+
+तळप् पॆरु नीळ् ......... मुल्लै अरुम्पिऩ् अळवाऩ पॆरुमैयैयुम् नीट्चियुम्
+
+उळ्ळ,
+
+मुऱुवल्
+
+चॆय्य वाय
+पल् वरिचैयैयुम्,
+
+चिवन्त वायैयुम्,
+
+तट मुलैये ... पॆरिय तऩङ्कळैयुम् उटैय इप् पॆण् पिळ्ळै,
+
+अळप्पु
+अळविटुवतऱ्कु,
+
+अरियताऩ तऩ्मैयै उटैय,
+
+कऱ्पङ्कळिलुम्,
+अरुम् तऩ्मैय
+
+ऊऴि
+
+अम्........
+
+कङ्कुल् ........
+इराप् पॊऴुतुकळ्;
+अऴकिय नीण्ट,
+
+अम्
+
+तण्
+अऴकिय *,*
+
+कुळिर्न्त,
+
+अम् तुऴाय्क्कु .... तिरुत्तुऴाय् विषयमाक,
+
+उळप्
+ऎऩ् उळ्ळत्तिल्,
+
+पॆरुम् कातलिऩ् ....... वळर्किऩ्ऱ मिक्क वेट्कै पोल,
+
+नीळिय आय् उळ .......... नीण्टऩवाय् उळ्ळऩ !
+
+ओङ्कु मुन्नीर् .......... उयर्न्त कटल् चूऴ्न्त,
+
+वळप् पॆरु नाटऩ्.... वळप्पमुळ्ळ पॆरिय नाट्टै आळुपवऩ्,
+
+मतुचूतऩऩ् ............. मतु ऎऩुम् पॆरुम् अचुरऩै अऴित्तवऩ्,
+
+ऎऩ्ऱु वाय् विट्टुच् चॊल्लि अलऱ्ऱुकिऱाळ्!
+ऎऩ्ऩुम्
+
+060 / 101
+
+मॊय् पूङ्कुऴल्, कुऱिय ! कलैयो, अरै इल्लै ! नावो कुऴऱुम् ! तिरु वेङ्कटमे, पॆरुमाऩ् मलैयो ऎऩ्ऱु कऱ्किऩ्ऱऩर् वाचकमे ! इवळ्, परमे ?
+
+मुलैयो, मुऴु, मुऱ्ऱुम्, पोन्तु - इल ! मॊय्, पूङ्, कुऴल्, कुऱिय !
+
+कलैयो - अरै - इल्लै ! नावो, कुऴऱुम् ! कटल्, मण्, ऎल्लाम्,
+
+विलैयो - ऎऩ, मिळिरुम्! कण् - इवळ्, परमे? पॆरुमाऩ्,
+
+मलैयो? तिरु वेङ्कटम् - ऎऩ्ऱु, कऱ्किऩ्ऱ, वाचकमे!
+
+मुलैयो .................. स्तऩङ्कळो ऎऩिल्,
+
+मुऴु मुऱ्ऱुम्......... मिक मुऴुवतुम्,
+
+पोन्तु इल........
+........... तोऩ्ऱिऩ इल्लै!
+
+मॊय् पूङ् कुऴल् अटर्न्त मॆऩ्मैयाऩ तलै मयिर्कळ्,
+
+कुऱिय
+
+कलैयो
+
+अरै इल्लै ....
+
+नावो
+...
+......
+
+मुटि कूटामल् कुट्टैयाय् उळ्ळऩ!
+
+आटैयो ऎऩिल्,
+
+इटैयिल् पॊरुन्त उटुक्कळ् पटुवतिल्लै !
+
+नाक्को ऎऩ्ऩिल्,
+
+कुऴऱुम्
+
+कण्
+तिरुत्तमाकप् पेचामल् कुतलैच् चॊल् पेचुकिऱतु !
+
+कण्कळो ऎऩ्ऩिल्,
+
+कटल् मण् ऎल्लाम् ..... कटल् चूऴ्न्त उलकम् ऎल्लाम्,
+
+विलैयो ऎऩ............... इवऱ्ऱुक्कु विलैप् पॊरुळो ऎऩ्ऱु चॊल्लुम्पटि,
+
+मिळिरुम्
+
+तिरु वेङ्कटम् .....
+.........
+ऒरु निलैयिल् निल्लामल् पिऱऴ्न्तु नोक्कुकिऩ्ऱऩ!
+
+तिरुवेङ्कटमलै,
+
+ऎऩतु तलैवऩतु
+
+इरुप्पिटमो?
+पॆरुमाऩ्
+
+मलैयो
+
+ऎऩ्ऱु कऱ्किऩ्ऱ
+ऎऩ्ऱु पल कालुम् चॊल्लिप्*,*
+
+वाचकमे
+
+इवळ् परमे कटवतो?
+पयिल्किऱ वार्त्तै,
+
+इळमैप्परुवम् उटैय इवळिटम् उण्टाकक्
+
+061/100
+
+नम् इऱैये, नायकर् ऎल्लाम् तॊऴुमवऩ्,ञालम् मुऱ्ऱुम्,इरण्टे अटियाल्, तायवऩ्; आय्क् कुलम् आय् ; वन्तु तोऩ्ऱिऱ्ऱु ; वाचकम् चॆय्वतु नम् परमे !
+
+वाचकम्, चॆय्वतु, नम्, परमे ! तॊल्लै, वाऩवर्, तम्,
+
+नायकऩ्! नायकर् - ऎल्लाम्, तॊऴुमवऩ्! ञालम् - मुऱ्ऱुम्,
+
+वेयकम् - आयिऩुम्, चोरा, वकै - इरण्टे - अटियाल्,
+
+तायवऩ्! आय्क्, कुलम् - आय्, वन्तु, तोऩ्ऱिऱ्ऱु, नम् - इऱैये !
+
+तॊल्लै.....
+पऴमैयाऩ
+
+तलैवऩुम्;
+वाऩवर् तम्..........
+नित्य सूरिकळुक्कु,
+
+नायकऩ्
+
+नायकर्..
+
+ऎल्लाम्
+
+तॊऴुमवऩ्
+
+आऩवऩुम् ;
+ईच्वरत्वम् पाराट्टुकिऱ पिरमऩ्,
+
+मुतलियोर् ऎल्लोरुम्,
+
+तम् तम् तलैमै पॆऱुम् पॊरुट्टु वणङ्कुम्पटि
+
+ञालम्
+
+मुऱ्ऱुम्
+उलकम्,
+
+मुऴुवतैयुम्,
+
+वेय् अकम् आयिऩुम् ..... ऒरु कोऱ्कुत्तु निलम् आयिऩुम्,
+
+चोरा वकै
+
+इरण्टे अटियाल्.
+
+तायवऩ्
+....
+
+........
+तवऱातपटि, तुळि इटमुम् मिच्चम् आकातपटि,
+
+तऩतु इरण्टे कालटिकळाल्,
+
+........ अळन्तु कॊण्टवऩुम् आकिय*,*
+
+नम् इऱैये .................. नमतु तलैवऩ्,
+
+आय्क् कुलम् आय् .....
+
+वन्तु तोऩ्ऱिऱ्ऱु
+
+वाचकम् चॆय्वतु
+
+नम् परमे
+इटैयर् कुलत्तै उटैयवऩाय्क् कॊण्टु
+
+... अक्कुलत्तिल् वन्तु तोऩ्ऱिय ऎळिमैयै
+
+ऎटुत्तुप् पुकऴ्न्तु कूऱुवतु,
+
+नम्माल् आकक् कटवतो (आकातु)
+
+062 / 101
+
+अरवु अणै मेल् पळ्ळि कॊण्ट मुकिल् वण्णऩे! इवळ्तऩ् निऱैयो, इऩि, उऩ् तिरुवरुळाल् अऩ्ऱिक् काप्पु अरितु ! मुऱैयो?
+
+ऱैयो - इरक्किऩुम् - ईङ्कु ओर्, पॆण्पाल् - ऎऩवुम् - इरङ्कातु ;
+
+अऱैयो ! ऎऩ, निऩ्ऱतु - इरुम् - करुम् - कटल् ; ईङ्कु - इवळ्, तऩ्,
+
+निऱैयो - इऩि - उऩ्, तिरु - अरुळाल् - अऩ्ऱिक्, काप्पु - अरितु - आल् !
+
+मुऱैयो? अरवु - अणै, मेल् - पळ्ळि, कॊण्ट, मुकिल्, वण्णऩे!
+
+इरक्किऩुम् ...... ....... ऎव्वळवु वेण्टिक् कॊण्टालुम्,
+
+ओर् पॆण्पाल् .......
+
+ऎऩवुम्
+
+ईङ्कु
+FG...........
+
+इऱै
+
+इरङ्कातु
+
+करुम् कटल्
+इवळ् ऒरु पॆण् मकळ्,
+
+ऎऩ्ऱु करुतियुम्,
+
+इवळिटत्तिल्,
+
+चिऱितुम्,
+
+इरक्कम् कॊळ्ळामल्,
+
+. करिय कटलाऩतु ,
+
+अऱैयो .
+इवळिटत्तिल् अऱै कूवुकिऩ्ऱतो,
+
+ऎऩ निऩ्ऱु ............... ऎऩ्ऱु चॊल्लुम् निलै निऩ्ऱु,
+
+अतिरुम् ....
+ऒरे वितमाकक् कोषम् चॆय्किऱतु !
+
+इतु ऒरु कॊटुमैये!
+
+अरवु अणै मेल् .... चेष चयऩत्तिऩ् मीतु,
+
+*पळ्ळि* कॊण्ट
+......
+चयऩित्तु अरुळुकिऩ्ऱ,
+
+मुकिल् वण्णऩे काळमेकम् पोऩ्ऱ वटिवुटैयवऩे!
+
+ईङ्कु
+
+इवळ्तऩ्.
+.....
+
+इवळिटत्तिल्,
+
+इवळुटैय,
+
+निऱैक्कुणमो ऎऩ्ऩिल्,
+
+इऩिमेल्,
+
+उऩतु किरुपैयऩाल्,
+
+अल्लातु वेऱु ऒऩ्ऱिऩाल्,
+निऱैयो
+
+इऩि
+
+उऩ् तिरु अरुळाल्
+....
+
+अऩ्ऱिक् ........
+
+काप्पु
+
+अरितु
+
+मुऱैयो .....
+
+आल्
+वळै इङ्ङऩम् उपेक्क्षित्तल् मुऱैमैयो?
+
+(अचैच् चॊल् )
+पातुकात्तु वैक्क,
+
+मुटियातु! !
+
+063 / 100
+
+कण्णऩ् तिरुमाल् तिरुमुकम् तऩ्ऩॊटुम्, कातल् चॆय्तेऱ्कु, अवऩतु तिरुक्कण्कळ्, ऎण्णम् पुकुन्तु, अटियेऩॊटु इरुक्किऩ्ऱऩवे !
+
+वण्णम्, चिवन्तुळ ; वाऩ् -नाटु - अमरुम् - कुळिर्, विऴिय ;
+
+तण्, मॆऩ्, कमलत्, तटम्, पोल्- पॊलिन्तऩ ! ताम् - इवैयो,
+
+कण्णऩ् - तिरुमाल्, तिरुमुकम् - तऩ्ऩॊटुम् - कातल्, चॆय्तेऱ्कु,
+
+ऎण्णम्, पुकुन्तु ; अटियेऩॊटु इक्कालम् - इरुक्किऩ्ऱवे !
+
+वण्णम् चिवन्तुळ ........ तिरुनिऱम् चिवन्तुळवैयुम् ;
+
+.....
+...
+वाऩ् नाटु अमरुम् ......... परम पतम् आऩन्तम् अटैयुम्पटियाऩ,
+
+कुळिर् विऴिय
+कुळिर्न्त पार्वैयै उटैयवैयुम् ;
+
+तण् मॆऩ्
+कुळिर्न्त मॆऩ्मैयाऩ,
+
+कमलत् तटम् पोल्
+........
+तामरैत् तटाकम् पोल्,
+
+पॊलिन्तऩ.
+
+इवैयो ताम् .......
+
+कण्णऩ्
+....
+
+तिरुमाल्
+विळङ्कुकिऩ्ऱवैयुम् आकिय *;*
+
+इत् तिरुक् कण्कळो,
+
+किरुष्णावतारम् चॆय्तवऩुम्,
+
+तिरुमकळ् कणवऩुमाकिय पॆरुमाऩुटैय*,*
+
+तिरुमुकम् तऩ्ऩॊटुम् ... तिरुमुकमण्टलत्तिले,
+
+...... वेट्कै कॊण्टिरुक्किऱ ऎऩ्ऩुटैय,
+कातल् चॆय्तेऱ्कु
+
+ऎण्णम् पुकुन्तु
+.... मऩत्तिल् पिरवेचित्तु,
+
+इक् कालम्
+इप्पॊऴुतुम्,
+
+अटियेऩॊटु ........ विट्टु नीङ्कामल् ऎऩ्ऩोटु,
+
+रुक्किऩ्ऱवे ......
+इरुक्किऩ्ऱऩ!
+
+064/100
+
+उलकु अळन्त, तिरुत् ताळ् इणै ; निलत् तेवर्, इरुक्कु आर् मॊऴि याल्, वणङ्कुवर्! यामुम्, कऩि इऩ्मैयिऩ्, करुक्काय् कटिप्पवर् पोले, तिरु नामच् चॊल् कऱ्ऱऩमे !
+
+इरुक्कु - आर्, मॊऴियाल्, नॆऱि - इऴुक्कामै ; उलकु - अळन्त,
+
+तिरुत्, ताळ् - इणै, निलत् तेवर्, वणङ्कुवर्; यामुम् - अवा,
+
+ऒरुक्का, विऩैयोटुम् - ऎम्मॊटुम्, नॊन्तु, कऩि - इऩ्मैयिऩ् -
+
+करुक्काय्, कटिप्पवर्, पोल्; तिरु, नामच्, चॊल्, कऱ्ऱऩमे !
+
+पूमि तेवर्कळ् आकिय पिरामणर्कळ्,
+निलत् तेवर्.
+
+इरुक्कु आर् .......... वेतङ्कळिल् पॊरुन्तिऩ,
+
+मॊऴियाल् .. .......... मन्तिरङ्कळैक् कॊण्टु ;
+
+उलकु अळन्त ............ 2 VMG HILL, उलकै अळन्तिट्ट,
+
+तिरुत् ताळ् इणै .... ऎम्पॆरुमाऩतु तिरुवटिकळै,
+
+नॆऱि इऴुक्कामै
+.....
+मुऱैमै तवऱामल्,
+
+वणङ्कुवर् ........
+................. वणङ्कि अऩुपविप्पर्!
+
+यामुम्
+नामुम्,
+
+अवा ऒरुक्का ....
+............. ऎमतु आचैयै अटक्क माट्टामल्,
+
+विऩैयोटुम् .......... ऎमतु पावत्तैयुम्,
+
+ऎम्मॊटुम् ................. 6TLOW,
+ऎम्मैयुम्,
+
+वॆऱुत्तुक् कॊण्टु ;
+नॊन्तु
+
+कऩि इऩ्मैयिऩ्
+.......
+
+करुक्काय्
+पऴम् किटैक्कामैयाल्,
+
+पिञ्चैत्,
+
+कटिप्पवर् पोल्
+.........
+तिऩ्पवर् पोल्,
+
+तिरु नामच् चॊल्
+.......
+
+कऱ्ऱऩमे
+अवऩतु तिरु नामङ्कळाकिय चॊऱ्कळैच्,
+
+चॊल्किऱोम् !
+
+065 / 101
+
+उलकम् ऎल्लाम् विऴुङ्कि, उमिऴ्न्त पिराऩार्, तिरुवटिक् कीऴ्,
+
+उऱ्ऱुम्, उऱातुम्, मिळिर्न्त कण्णाय् ; ऎम्मै उण्किऩ्ऱऩवे !
+
+कऱ्ऱुप्, पिणै, मलर्, कण्णिऩ्, कुलम्, वॆऩ्ऱु, ऒरो, करुमम् -
+
+उऱ्ऱुप्*;* पयिऩ्ऱु ; चॆवियॊटु, उचावि ; उलकम् - ऎल्लाम्,
+
+मुऱ्ऱुम्, विऴुङ्कि - उमिऴ्न्त, पिराऩार्, तिरुवटिक्, कीऴ्,
+
+उऱ्ऱुम्, उऱातुम् ; मिळिर्न्त, कण् - आय् ; ऎम्मै - उण्किऩ्ऱऩवे !
+
+कऱ्ऱुप् पिणै
+ळमैयाऩ पॆण् माऩ्कळुटैय*,*
+......
+
+मलर् कण्णिऩ् .... परन्त कण्कळिऩ्,
+
+कुलम्
+चातियै,
+
+वॆऩ्ऱु
+जयित्तु ;
+
+ऒरो करुमम्
+.......
+ऒरु कारियत्तिल्,
+
+उऱ्ऱुप् ................. QUT;
+
+पयिऩ्ऱु .....
+
+चॆवियॊटु
+
+......
+........
+पॊरुन्ति
+
+अक् कारियत्तिल् पऴकि,
+
+अक्कारियत्तैक् कातुकळाल्,
+
+विऩावि, आलोचित्तु,
+
+ऎऩक्कु अऩुकूलमायुम्,
+
+............... पिरतिकूलमायुम्,
+उचावि
+
+उऱ्ऱुम्
+
+उऱातुम् ...........
+
+मिळिर्न्त .
+
+कण् आय्
+तटुमाऱुकिऱ,
+
+> > ............ कण्कळ् आकि,
+......,
+
+उलकम् ऎल्लाम् इवै ऎल्ला उलकङ्कळैयुम्,
+....
+
+मिच्चम् इल्लातपटि पिरळय कालत्तिल् वयिऱ्ऱिऩुळ्कॊण्टु,
+
+पिऩ्पु वॆळियिट्ट,
+मुऱ्ऱुम् विऴुङ्कि
+....
+
+उमिऴ्न्त
+
+पिराऩार्
+
+तिरुवटिक् कीऴ्
+
+ऎम्मै
+ऎम्मैत् तमक्कु उळ्ळाम्पटि,
+ऎम्पॆरुमाऩतु,
+
+तिरुवटिकळिऩ् कीऴे इव्वुलकत्तिल्,
+
+उण्किऩ्ऱऩवे कवर्न्तु कॊळ्किऩ्ऱऩ!
+.....
+
+066 / 101
+
+पराङ्कुच नायकियिऩ् कण्कळ् ; उण्णातु, उऱङ्कातु, उणर्वु उऱुम्, ऎत्तऩै योकियर्क्कुम्, ऎण् आय् मिळिरुम् इयल्पिऩ !
+
+ऎरि
+
+वळि
+
+मण्
+उण्णातु - उऱङ्कातु, उणर्वु उऱुम् ऎत्तऩै, योकियर्क्कुम् ;
+
+ऎण् - आय्, मिळिरुम् - इयल्पिऩ - आम् ; ऎरि, नीर्, वळि, वाऩ्,
+
+मण् - आकिय - ऎम्, पॆरुमाऩ् - तऩतु, वैकुन्तम् - अऩ्ऩाळ्,
+
+कण् - आय् - अरु, विऩैयेऩ् ; उयिर् - आयिऩ ! काविकळे!
+
+अक्ऩि, नीर् ........
+
+..... वायु, वाऩ्
+-
+
+जलम्,
+
+आकाचम्,
+
+पूमि, आकिय
+ऎऩ्ऩुम् पञ्च पूतङ्कळिऩ् वटिवमाऩ,
+
+ऎम्पॆरुमाऩ् तऩतु
+....
+ऎम्पॆरुमाऩुटैय*,*
+
+वैकुन्तम् ....
+
+अऩ्ऩाळ्
+
+कण् आय् .....
+
+अरु
+
+विऩैयेऩ्
+..
+श्रीवैकुण्टत्तै,
+
+ऒत्तु अऩुपविक्कत् तक्कताऩ तलैमकळिऩ्,
+
+कण्कळ् ऎऩ्ऱु पेराय्,
+
+तीर मुटियात,
+
+तीविऩैकळै उटैय ऎऩक्कु,
+
+उयिर् आयिऩ .
+उयिर् निलैयाऩ,
+
+काविकळे
+चॆङ्कऴुनीर्प् पूक्कळ् आऩवै ;
+
+उण्णातु ................. 2 STILL,
+उण्णामलुम्,
+
+उऱङ्कातु
+उऱङ्कामलुम्,
+
+उणर्वु उऱुम् ........... ऎप्पॊऴुतुम्, त्याक रूपमाऩ ञाऩत्तिऱ्कुप् पॊरुन्तिऩ,
+
+ऎत्तऩै
+
+योकियर्क्कुम् ........
+मिक्क योक निलैयै उटैय,
+
+मुऩिवर्कळ् ऎल्लार्क्कुम्,
+
+ऎण् आय्
+अन्त योकत्तै विट्टु,
+
+मिळिरुम्
+पिऱऴ्न्तु तोऩ्ऱुकिऱ,
+
+इयल्पिऩ आम्......
+तऩ्मै उटैयतु आकुम् !
+
+067/100
+
+पराङ्कुच नायकियिऩ् कण्कळिऩ् अऴकु, ऎल्लाप् पूक्कळैयुम् वॆऩ्ऱु विट्टतु !
+
+कावियुम्, नीलमुम्, वेलुम् - कयलुम्, पल, पल, वॆऩ्ऱु ;
+
+आवियिऩ्, तऩ्मै - अळवु - अल्ल, पारिप्पु ; अचुरैच्, चॆऱ्ऱ,
+
+मा, विय, पुळ् वल्ल, मातवऩ्, कोविन्तऩ्, वेङ्कटम्- चेर्,
+
+तूवि - अम्, पेटै - अऩ्ऩाळ् ; कण्कळ् - आय, तुणै, मलरे!
+
+अचुरैच् .......
+
+मा
+
+पुळ्
+.....
+अचुरर्कळै, चॆऱ्ऱ
+
+................. Quш,
+पॆरिय, विय
+अऴित्त*,*
+
+आच्चरियकरमाऩ,
+
+करुटप् पऱवैयै, वल्ल....
+एऱि नटत्तुकिऱ, मातवऩ्......
+तिरुमकळ् कणवऩुम्,
+
+कोविन्तऩ् ........ पचुक्कळैक् काप्पवऩुम् आऩ पॆरुमाऩुटैय*,*
+
+वेङ्कटम्
+......
+तिरुवेङ्कट मा मलैयिल्,
+
+चेर्
+.....
+पॊरुन्ति वाऴ्किऱ
+
+तूवि अम् .......
+चिऱकऴकै उटैय*,*
+
+पेटै...........
+अऩ्ऩप् पेटै,
+
+अऩ्ऩाळ्
+पोऩ्ऱवळतु,
+
+कण्कळ् आय
+कण्कळाकिय
+......
+
+तुणै मलरे .... ऒऩ्ऱोटु ऒऩ्ऱु ऒत्त इरण्टु तामरै मलर्कळ्;
+
+कावियुम् ..... चॆङ्कऴुनीर्प् पूवैयुम्,
+
+नीलमुम् ................ करु नॆय्तल् पूवैयुम्,
+
+वेलुम्
+
+पल पल
+वेल् पटैयैयुम्, कयलुम्
+कयल् मीऩैयुम्,
+
+मऱ्ऱुम् कण्णुक्कु ऒप्पाकुम् माऩ् विऴि मुतलिय, पल
+
+पॊरुट्कळै .
+
+वॆऩ्ऱु
+जयित्तु,
+
+पारिप्पु
+ऎऩ्ऩै वरुत्तत्तुवतऱ्कु अटि कोलिय परप्पु,
+
+आवियिऩ् ........
+............ ऎऩतु उयिरिऩ्, तऩ्मै
+तऩ्मैक्कु एऱ्ऱ,
+
+अळवु अल्ल ....... अळवु अल्ल !
+
+068 / 101
+
+निलम् ताविय, ऎम्पॆरुमाऩ् तऩतु वैकुन्तम् अऩ्ऩाय् ! वऩ् कॊऩ्ऱैकळ् कार्त्तऩवे ! मलर्न्ते ऒऴिन्तिल!
+
+मलर्न्ते, ऒऴिन्तिल! मालैयुम्, मालैप्, पॊऩ्, वाचिकैयुम् ;
+
+पुलम् - तोय्, तऴैप्, पन्तर्, तण्टु - उऱ, नाऱ्ऱि ; पॊरु, कटल्, चूऴ्,
+
+निलम् - ताविय - ऎम्पॆरुमाऩ्, तऩतु, वैकुन्तम् - अऩ्ऩाय् !
+
+कलन्तार्, वरवु - ऎतिर्, कॊण्टु ; वऩ्, कॊऩ्ऱैकळ्, कार्त्तऩवे !
+
+पॊरु
+........
+....... HRV CLOTHAM, अलै मोतुकिऱ,
+
+............. कटलाल् चूऴप् पट्ट,
+कटल् चूऴ्
+
+निलम् .....
+
+ताविय
+
+ऎम्पॆरुमाऩ् तऩतु
+....
+
+वैकुन्तम् .
+...
+
+अऩ्ऩाय्
+पूलोकत्तै,
+
+अळन्तु अरुळिय*,*
+
+ऎम्पॆरुमाऩुटैय,
+
+श्रीवैकुण्टत्तै,
+
+ऒत्तु विळङ्कुकिऱवळे!
+
+कलन्तार्. .................... उऩ्ऩोटु कलन्तु पिरिन्तु चॆऩ्ऱवरुटैय*,*
+
+वरवु
+वरुकैयै, ऎतिर् कॊण्टु
+.....
+मुन्ति ऎतिर्पार्त्तु,
+
+मालैप् पॊऩ्
+
+वाचिकैयुम्
+
+पुलम् तोय्
+वऩ् कॊऩ्ऱैकळ् ....... वलिय कॊऩ्ऱै मरङ्कळ्,
+
+कार्त्तऩवे ............. करु अटैन्तु अरुम्पिऩ !
+
+मालैयुम् .................... LOL,
+मालैकळैयुम्,
+
+...... पॊऩ्ऩाल् आकिय चुरुळ्,
+
+वट्टत्तैयुम्,
+
+मऩोहरमाऩ,
+
+तऴैप् पन्तर् ........
+तऴैकळाल् आकिय पन्तलिले,
+
+तण्टु उऱ
+कॊम्पुकळिले नॆरुङ्क,
+
+नाऱ्ऱि
+तॊङ्कविट्टुक् कॊण्टु,
+
+मलर्न्ते ऒऴिन्तिल ....... मुऴुतुम् मलरविल्लै !
+
+069 / 101
+
+वार् एऱ्ऱु इळ मुलैयाय् !पुवऩिऎल्लाम् अळन्त नॆटिय पिराऩ् अरुळाविटुमे ? उऩ् वळैत् तिऱमे वरुन्तेल् !
+
+कार् - एऱ्ऱु - इरुळ्, चॆकिल् - एऱ्ऱिऩ्, चुटरुक्कु - उळैन्तु ; वॆल्वाऩ्,
+
+पोर् - एऱ्ऱु - ऎतिर्त्तु, पुऩ् - तलै, मालै ; पुवऩि -ऎल्लाम्,
+
+नीर् - एऱ्ऱु - अळन्त, नॆटिय, पिराऩ् - अरुळा, विटुमे ?
+
+वार् - एऱ्ऱु - इळ, मुलैयाळ् ! वरुन्तेल्! उऩ्, वळैत्, तिऱमे !
+
+कार्
+
+एऱ्ऱु
+
+चुटर्.
+
+उळैन्तु
+करुत्त, इरुळ्
+
+ऎरुताऩतु, चॆकिल्
+
+सूरियऩ् आकिय, एऱ्ऱिऱ्कु
+
+इळैत्तु,
+
+मीळ वॆल्लुम् पॊरुट्टु,
+इरुळ् आकिय*,*
+
+चिवन्त,
+
+......
+ऎरुतुक्कु ऎतिरिल्,
+
+वॆल्वाऩ्...
+
+पोर् एऱ्ऱु ..............
+पोर् चॆय्वतै एऱ्ऱुक् कॊण्टु,
+
+ऎतिर्न्तु
+वन्तु ऎतिर् इट्टतु !
+
+मावलि कैयाल् नीरैक् कैयिल् एऱ्ऱु,
+नीर् एऱ्ऱु
+
+पुवऩि ऎल्लाम् ............ ऎल्ला उलकङ्कळैयुम्,
+
+अळन्त.
+
+पिराऩ्
+
+पुऩ् तलै
+
+मालै..............
+
+अरुळा विटुमे
+अळन्तु कॊण्ट, नॆटिय .. नीण्ट वटिवम् उटैय
+
+तलैवऩ्,
+......
+
+अऱ्पुतमाऩ तऩ्मैयै उटैय*,*
+
+मालैप् पॊऴुतिल्,
+
+उऩक्कु अरुळ् चॆय्यातु विटुवऩो?
+
+वार् एऱ्ऱु ............... कच्चै मेल् एऱुविक्कुम्पटि,
+
+इळ
+ळ मुलैयाय् ....
+
+उऩ् वळैत् तिऱमे
+
+वरुन्तेल्........
+वळर्न्त इळमै माऱात तऩङ्कळै उटैयवळे!
+
+उऩ् कैवळै निमित्तमाक,
+
+वरुत्तप्पटाते !
+
+070/100
+
+ऎङ्कळ् वाऩवऩार्*,* तुऴाय्क्कु, वण्णम् पयलै विळैवाऩ्, ऎम्मै, तिङ्कळ् , आण्टु, ऊऴि, उळैवाऩ्!
+
+वळै, वाय्त्, तिरुच्, चक्करत्तु - ऎङ्कळ्, वाऩवऩार्, मुटि, मेल्,
+
+तळै, वाय्, नऱुम् - कण्णित्, तण् - अम् - तुऴाय्क्कु, वण्णम्, पयलै,
+
+विळैवाऩ्, मिक, वन्तु, नाळ्, तिङ्कळ् - आण्टु - ऊऴि, निऱ्क - ऎम्मै
+
+उळैवाऩ्, पुकुन्तु ; इतु ओर् - कङ्कुल् - आयिरम् - ऊऴिकळे !
+
+वळै वाय्त् ..
+........ वट्टमाऩ नुऩियै उटैय*,*
+
+तिरुच् चक्करत्तु ... अऴकिय चक्करत्तै उटैय,
+
+ऎङ्कळ्
+ऎमक्कुत् तलैवरुम् ;
+
+वाऩवऩार् .......... परम पतत्तिल् इरुप्पवरुमाऩ पॆरुमाळुटैय*,*
+
+मुटि
+मेल्
+तिरु मुटियिल् चात्तियुळ्ळ*,*
+
+तळै वाय् ...........कट्टु वाय्न्त,
+
+नऱुम् .................... LAAT 2 TOT,
+
+कण्णित्
+
+तण् अम्
+...
+
+तुऴाय्क्कु
+परिमळम् उळ्ळ,
+
+... मालै वटिवमाऩ,
+
+कुळिर्न्त अऴकिय*,*
+
+तिरुत्तुऴाय्क्कु आचैप् पट्टु,
+
+वण्णम् ....... ऎऩतु मामै निऱम्,
+
+पयलै
+पचलै निऱम्
+
+विळैवाऩ् .......... विञ्चुम्पटि,
+
+मिक वन्तु
+............. अटर वन्तु,
+
+नाळ् .....
+नाळायुम्,
+
+तिङ्कळ्
+..
+मातमायुम्,
+
+आण्टु ................... वरुटमायुम्,
+
+ऊऴि
+कऱ्पमायुम्,
+
+निऱ्क
+निऩ्ऱतु तविर,
+
+ऎम्मै
+... CTLÅMLD,
+
+उळैवाऩ्
+मुऱ्ऱुम् अऴिक्क,
+
+पुकुन्तु
+नॆरुङ्कि,
+
+इतु ओर् कङ्कुल् .... इन्त ऒरु रात्रि ताऩे,
+
+आयिरम्
+
+ऊऴिकळे
+आयिरम्,
+
+कऱ्पमाक निऩ्ऱतु !
+
+071 / 101
+ऎम्मै, अऩ्ऩै चूऴ्किऩ्ऱऩवे उरैयीर्!
+
+ऊऴिकळ् - आय् - उलकु - एऴुम् - उण्टाऩ् - ऎऩ्ऱु - इलम् ! पऴम् - कण्टु
+
+आऴि, कळाम्पऴ, वण्णम् - ऎऩ्ऱेऱ्कु; अःते, कॊण्टु - अऩ्ऩै,
+
+नाऴ् - इवळो - ऎऩ्ऩुम् ! ञालम् - उण्टाऩ्, वण्णम् - चॊल्लिऱ्ऱु - ऎऩ्ऩुम्
+
+तोऴिकळो ! उरैयीर् ! ऎम्मै - अम्मऩै, चूऴ्किऩ्ऱऩवे!
+
+ऊऴिकळ् आय्
+.........
+कालङ्कळुक्कु निर्वाहकऩाय्,
+
+उलकु एऴुम् ............. उलकम् मुऴुवतैयुम्,
+
+उण्टाऩ्
+वयिऱ्ऱिल् वैत्तुक् कात्तु अरुळियवऩ्
+
+ऎऩ्ऱु इलम् ....... ऎऩ्ऱु वॆळिप्पटैयाकक् कूऱिऩोम् इल्लै!
+
+कळाम्पऴम् कण्टु कळाप् पऴत्तैप् पार्त्तु,
+...
+
+पऴम् वण्णम् इप् पऴत्तिऩ् निऱम्,
+........
+
+आऴि ऎऩ्ऱेऱ्कु कटलिऩ् निऱम् ऎऩ्ऱु चॊऩ्ऩ ऎऩक्कु,
+
+अःते कॊण्टु
+
+अऩ्ऩै
+
+वळो नाऴ् ...
+
+ऎऩ्ऩुम्
+> > > .......
+
+.....
+अन्तच् चॊल्लैये पॊरुळाकक् कॊण्टु,
+
+ऎऩतु ताय्*,*
+
+इप् पॆण् पिळ्ळैयो चुतन्तिरमाय् नटप्पवळ्
+
+ऎऩ्ऱु कटुम् चॊल् कूऱुवळ् !
+
+ञालम् उण्टाऩ् .......उलकम् उण्ट अत् तलैवऩतु,
+
+वण्णम् .......
+निऱत्तैच् चॊऩ्ऩवाऱु
+
+चॊल्लिऱ्ऱु ........
+इतु ऎऩ्ऱु
+
+ऎऩ्ऩुम्
+कुऱ्ऱम् कूऱुवळ् !
+
+तोऴिकळो ..... Cara Car!
+
+ऎम्मै
+
+अम्मऩै
+... CTLOGOLD,
+
+ऎमतु ताय्
+
+चूऴ्किऩ्ऱऩवे ........ माऱुपट निऩैत्तु चॊल्लुम् चॊऱ्कळुक्कु,
+
+उरैयीर्........... नीङ्कळ् चमाताऩम् चॊल्लुङ्कळ्!
+
+072/101
+
+तुऴाय् मलर्क्के ताऴ्किऩ्ऱ नॆञ्चत्तु, ऒरु तमियाट्टियेऩ्, मामैक्कु, इऩ्ऱु वाऴ्किऩ्ऱ आऱु, वालियतु वन्तु तोऩ्ऱिऱ्ऱु इतुवो?
+
+चूऴ्किऩ्ऱ, कङ्कुल् - चुरुङ्का - इरुळिऩ्, करुम् - तिणिम्पै ;
+
+पोऴ्किऩ्ऱ, तिङ्कळ् - अम्, पिळ्ळैयुम्, पोऴ्क ! तुऴाय्, मलर्क्के,
+
+ताऴ्किऩ्ऱ, नॆञ्चत्तु - ऒरु, तमियाट्टियेऩ्, मामैक्कु - इऩ्ऱु,
+
+वाऴ्किऩ्ऱ - आऱु - इतुवो ? वन्तु, तोऩ्ऱिऱ्ऱु, वालियते !
+
+चूऴ्किऩ्ऱ
+इटैविटातु चूऴ्न्तु निऱ्किऱ,
+
+रात्तिरियिऩुटैय*,*
+कङ्कुल्
+
+चुरुङ्का
+चुरुङ्कामल् पॆरुकुकिऱ,
+
+रुळिऩ् ......
+इरुळिऩुटैय,
+
+करुम् ......
+करुत्त,
+
+तिणिम्पै
+.............. 6 + MO,
+चॆऱिवै,
+
+पोऴ्किऩ्ऱ
+पिळक्किऩ्ऱ,
+
+अम् पिळ्ळै
+अऴकिय इळम्,
+
+तिङ्कळुम्
+
+पोऴ्क
+
+तुऴाय् मलर्क्के
+..........
+
+ताऴ्किऩ्ऱ
+
+नॆञ्चत्तु
+चन्तिरऩुम्,
+
+ऎऩ्ऩैयुम् पिळक्कट्टुम् !
+
+नायकऩतु तुऴाय् मलरैप् पॆऱुवतऱ्काकवे,
+
+ईटुपटुकिऱ,
+
+...... मऩत्तै उटैय,
+
+ऒरु तमियाट्टियेऩ् .... ऒरु तुणैयुम् इल्लामल् मिक्क तऩिमै उटैय ऎऩ्ऩै
+
+मामैक्कु
+.....
+
+इऩ्ऱु............. इप्पॊऴुतु, वाऴ्किऩ्ऱ आऱु
+
+वालियतु .
+इयल्पाऩ मेऩि निऱत्तुक्कु,
+
+वाऴ्क्कै नेरुम्पटि,
+
+चुत्तमाऩ इळम् पिऱै,
+
+वन्तु तोऩ्ऱिऱ्ऱु........ वन्तु तोऩ्ऱियतु,
+
+इतुवो
+इप्पटियो?
+
+073 / 100
+
+तमियाट्टि तळर्न्तु ; अटल् आऴिप् पिराऩ्, पॊऴिल् एऴ् अळिक्कुम्, चाल्पिऩ् तकैमै कॊल् आम् ?
+
+विण्
+वाल्, वॆण् - निलवु, उलकु - आर, चुरक्कुम्, वॆण्, तिङ्कळ् - ऎऩ्ऩुम्,
+
+पाल्, विण्, चुरवि, चुर, मुतिर्, मालै ; परिति, वट्टम्,
+
+पोलुम्, चुटर् - अटल् - आऴिप्, पिराऩ्, पॊऴिल् - एऴ् - अळिक्कुम्,
+
+चाल्पिऩ्, तकैमै, कॊल्-आम्? तमियाट्टि, तळर्न्ततुवे!
+
+वाल् वॆळ् निलवु .....
+
+LITO.......
+आकायत्तिल् निऩ्ऱु,
+
+मिकवुम् वॆळुत्त निला आकिय,
+
+पालै,
+
+उलकु आर .................. उलकम् ऎङ्कुम् निऱैयुम्पटि,
+
+चुरक्कुम्
+चुरन्तु चॊरिकिऱ,
+
+वॆण् तिङ्कळ् ऎऩ्ऩुम् ... वॆळुत्त चन्तिरऩ् आकिय*,*
+
+चुरवि
+पचुविऩतु,
+
+चुरप्पु,
+चुर
+
+yi.......
+
+मालै............
+
+तमियाट्टि
+
+तळर्न्ततुवे
+
+परिति वट्टम् पोलुम् ...
+......
+
+पोलुम्,
+
+चुटर्.
+मिकप् पॆऱ्ऱ,
+
+मालैप् पॊऴुतिऩिल्,
+
+नायकऩ् वारामैयाल् तऩिमैयै उटैय इवळ्
+
+तळर्च्चियै अटैन्त तऩ्मै,
+
+इत् तिङ्कळ् ऒळियै विऴुङ्कवल्ल सूर्यमण्टलम्
+
+ऒळियै उटैय,
+
+अटल् आऴिप् .... वलिय चक्करायुतम् उटैय,
+........
+
+पिराऩ्
+
+एऴ् पॊऴिल् .....
+
+तकैमै कॊल् आम्
+.......
+अळिक्कुम्.
+अत् तलैवऩ्,
+
+एऴु वकैप्पट्ट उलकङ्कळैयुम्,
+
+रक्षिक्किऩ्ऱ, चाल्पिऩ्
+
+पॆरुमैयो?
+अमैविऩ्,
+
+074 / 100
+
+माल् वरैयैक्, कीण्टु ऎटुत्ताऩ्, मुटि चूटु तुऴाय्, अळैन्तु उण्, चिऱु पचुम् तॆऩ्ऱल्, वन्तु उलाकिऩ्ऱते, अन्तो!
+
+तळर्न्तुम्, मुऱिन्तुम्, वरु, तिरैप्, पायल् ; तिरु, नॆटुम् - कण्,
+
+वळर्न्तुम् - अऱिवुऱ्ऱुम्, वैयम्, विऴुङ्कियुम्; माल्, वरैयैक्,
+
+किळर्न्तु, मऱि, तरक्, कीण्टु - ऎटुत्ताऩ्, मुटि, चूटु, तुऴाय्,
+
+अळैन्तु - उण्, चिऱु, पचुम् - तॆऩ्ऱल्; अन्तो! वन्तु - उलाकिऩ्ऱते !
+
+कॊन्तळित्तु विऴुवतु ऎऴुवताय्क् कऩत्ताले तळर्न्तुम्,
+तळर्न्तुम् ........
+
+मुऱिन्तुम् .......
+
+वरु तिरैप्
+काऱ्ऱाले मुऱिन्तुम्,
+
+वरुकिऱ अलैक् किळर्च्चियै उटैय*,*
+
+पायल्
+
+तिरु नॆटुम् कण्.......
+
+वळर्न्तुम् ........
+
+अऱिवुऱ्ऱुम् ........
+
+वैयम्
+
+विऴुङ्कियुम् .......
+आतिचेषऩ् आकिय चयऩत्तिल्,
+
+अऴकिय नीण्ट तिरुक्कण्कळ्,
+
+उऱङ्कियुम्,
+
+अव्वुऱक्कत्तिल् यावुम् अऱिन्तुम्,
+
+पिरळय कालत्तिल् उलकङ्कळै*,*
+
+वयिऱ्ऱिऩिल् उट्कॊण्टु कात्तुम्,
+
+माल् वरैयैक् ........
+कोवर्त्तऩ किरियै*,*
+
+किळर्न्तु
+मेल् ऎऴुन्तु,
+
+मऱि तरक् ................... कुटैयाक कवियुम्पटि,
+
+कीण्टु ऎटुत्ताऩ् पॆयर्त्तु ऎटुत्तुम् उतवुकिऱ ऎम्पॆरुमाऩतु,
+
+मुटि चूटु तुऴाय्
+......
+
+.......
+तिरु मुटियिल् चूटुकिऱ तिरुत् तुऴायै,
+
+अळैन्तु उण्
+.........
+अळावि उण्ट,
+
+पचुम् चिऱु तॆऩ्ऱल् .... पुतिय इळमैयाऩ तॆऩ्ऱल् काऱ्ऱाऩतु,
+
+अन्तो
+मकिऴ्च्चि उण्टाकुम्पटि,
+
+वन्तु
+............... 67601 C
+ऎऩ् मेल् वन्तु,
+
+उलाकिऩ्ऱते ............ वीचुकिऱतु !
+
+075 / 100
+
+वॆम् चिलै वाळ् मुकत्तीर्, नुम् निलै इटमे, वैकुन्तमो, वैयकमो?
+
+उलाकिऩ्ऱ, कॆण्टै - ऒळि -अम्पु ; ऎम् - आवियै - ऊटु - उरुवक्,
+
+कुलाकिऩ्ऱ, वॆम् - चिलै, वाळ्, मुकत्तीर् ! ; कुऩि, चङ्कु - इटऱिप्,
+
+पुलाकिऩ्ऱ, वेलैप्, पुणरि, अम्, पळ्ळि - अम्माऩ्, अटियार्,
+
+निलाकिऩ्ऱ, वैकुन्तमो? ; वैयमो? नुम्, निलै - इटमे!
+
+उलाकिऩ्ऱ ... कातळवुम् चॆऩ्ऱुम् उलावुकिऩ्ऱ,
+
+कॆण्टै
+.......
+
+........
+कॆण्टै मीऩ् वटिवमाऩ,
+
+ऒळि अम्पु ... ... ऒळियै उटैय कण्कळ् आकिय अम्पु ;
+
+ऎम् आवियै
+
+ऊटु उरुव
+......
+
+कुलाकिऩ्ऱ
+ऎमतु उयिरै,
+
+ऊ टुरुवित् तुळैक्कुम्पटि,
+
+अव् वम्पुकळैप् पिरयोकिप्पतऱ्कु वळैकिऩ्ऱऩ,
+
+वॆम् चिलै पुरुवम् आकिय कॊटिय विल्लै उटैय,
+.......
+
+वाळ् मुकत्तीर् .... ऒळि उटैय मुकम् उटैयवर्कळे !
+
+कुऩि चङ्कु
+वळैन्त वटिवम् उळ्ळ चङ्कुकळै,
+
+इटऱिप् ............ कॊऴित्तु ऎऴुन्तु,
+
+पुलाकिऩ्ऱ
+मीऩ् नाऱ्ऱम् वीचप् पॆऱ्ऱ,
+
+वेलैप्
+.... अलैक् किळर्च्चियै उटैय*,*
+
+पुणरि
+
+अम् पळ्ळि
+कटलै ;
+
+अऴकिय पटुक्कैयाक उटैय,
+
+अम्माऩ् ...... सर्वेच्वरऩतु,
+
+अटियार्......
+......... पक्तर्कळाऩ नित्य मुक्तर्कळ्,
+
+निलाकिऩ्ऱ
+विळङ्कि वाऴप् पॆऱ्ऱ,
+
+वैकुन्तमो श्रीवैकुण्ट लोकमो,
+.....
+
+वैयमो
+.......
+इन्त निलवुलकमो, नुम्
+............... 25,
+उङ्कळतु
+
+निलै इटमे ....
+इरुप्पिटम्?
+
+076 / 100
+
+इव्वुलकु अळन्ताऩ्, ऎऴिल् आर्, तण् तुऴाय् वटम् पोतु इऩैयुम् मट नॆञ्चमे ! इतु वियप्पे!
+
+इटम्, पोय्, विरिन्तु - इव् - उलकु - अळन्ताऩ्, ऎऴिल् - आर्, तण् - तुऴाय्,
+
+वटम्, पोतु - इऩैयुम्, मट, नॆञ्चमे ! ; नङ्कळ्*,* वॆळ्, वळैक्के
+
+विटम्, पोल्, विरितल् - इतु, वियप्पे, वियऩ्, तामरैयिऩ्,
+
+तटम्, पोतु - ऒटुङ्क ; मॆल् आम्पल् - अलर्विक्कुम्, वॆण्, तिङ्कळे
+
+इटम् पोय्
+
+विरिन्तु
+
+इव् उलकु
+
+अळन्ताऩ्
+
+ऎऴिल् आर्
+
+तण् तुऴाय् .......
+
+पोतु वटम्
+
+इऩैयुम्
+... ऎल्ला इटङ्कळिलुम् पोय्,
+
+वळर्न्तु,
+
+इन्त उलकत्तै,
+
+अळन्तु कॊण्टवऩुटैय,
+
+अऴकु निऱैन्त,
+
+कुळिर्न्त तिरुत्तुऴाय्
+
+....... मलर् मालैयैप् पॆऱुम् पॊरुट्टु,
+
+वरुन्तुकिऱ,
+
+मट नॆञ्चमे ........... पेतैमै उटैय मऩमे!
+
+वियऩ् तामरैयिऩ् .... चिऱन्त तामरैयिऩ्,
+
+तटम् पोतु
+पॆरिय मलर्,
+
+ऒटुङ्क
+कुविय ;
+
+मॆल् आम्पल् .......
+पुल्लिय आम्पलै,
+
+अलर्विक्कुम् ......
+मलरच् चॆय्किऱ,
+
+वॆण् तिङ्कळे ......... वॆळ्ळिय चन्तिरऩ्, नङ्कळ्
+नमतु,
+
+वॆळ् वळैक्के ........ वॆळुत्त वळैकळैक् कऴलच् चॆय्वतऱ्काकवे,
+
+विटम् पोल्
+विषम् पोल्,
+
+विरितल्
+ऒळि परवुतल् आकिय,
+
+इतु वियप्पे .......
+इतु ओर् आच्चरियमो? 077 / 100
+
+नम् विण्णोर् पिराऩार् तुऴाय्, तुणैया, नङ्कळै मामै कॊळ्वाऩ्, वन्तु तोऩ्ऱि, नलिकिऩ्ऱते!
+
+तिङ्कळ् - अम्पिळ्ळै, पुलम्पत् ; तऩ्, चॆङ्कोल् - अरचु, पट्ट ;
+
+चॆम् - कळम्, पऱ्ऱि, निऩ्ऱु - ऎळ्कु, पुल् - मालै ; तॆऩ्पाल् - इलङ्कै,
+
+वॆम् - कळम् - चॆय्त, नम्, विण्णोर्, पिराऩार्, तुऴाय्, तुणै - आ,
+
+नङ्कळै, मामै, कॊळ्वाऩ्; वन्तु, तोऩ्ऱि, नलिकिऩ्ऱते !
+
+तिङ्कळ्
+
+अम्पिळ्ळै
+पिऱैच् चन्तिरऩ् आकिय,
+
+अऴकिय तऩ् इळम् पिळ्ळै,
+
+पुलम्पत्........
+तन्तैयै इऴन्तु तऩिप्पट,
+
+चॆङ्कोल् ........... चिवन्त ऒळियै ऎङ्कुम् चॆलुत्तलाकिय चॆङ्कोऩ्मैयै,
+
+तऩ् अरचु पट्ट .... उटैय तऩतु तलैवऩाऩ चूरियऩ् इऱन्तु ऒऴियुम्,
+
+चॆम् कळम् ........... चॆव्वाऩमाकिय चिवन्त पोर्क्कळत्तै,
+
+पऱ्ऱि ....
+अटैन्तु,
+
+निऩ्ऱु
+
+ऎळ्कु
+
+ल् मालै
+नीङ्कमाट्टामल् अङ्कु निऩ्ऱु,
+
+वरुन्तुकिऱ,
+
+चिऱुमैप् पट्ट मालैप् पॊऴुताकिय पॆण्पाल्;
+
+........ तॆऱ्कु तिक्किल् उळ्ळ,
+
+लङ्कापुरियै*,*
+
+........ कॊटिय पोर्क् कळमाकच्,
+तॆऩ्पाल्
+
+लङ्कै ..
+
+वॆम् कळम्
+
+चॆय्त
+
+नम् विण्णोर्
+.....
+
+पिराऩार्
+
+तुऴाय्
+....
+
+तुणै आ......
+.....
+
+•
+चॆय्त,
+
+नमतु तेवाति तेवऩ् आकिय,
+
+तलैवऩतु,
+
+तिरुत् तुऴायैत्,
+
+तऩक्कुत् तुणैयाकक् कॊण्टु,
+
+नङ्कळै
+......
+.......
+नमतु,
+
+मामै
+......
+मामै निऱत्तै,
+
+कॊळ्वाऩ् .... कवर्न्तु कॊळ्वतऱ्कु,
+
+वन्तु
+ऎतिरिल् वन्तु,
+
+तोऩ्ऱि ........
+तोऩ्ऱि,
+
+नलिकिऩ्ऱते .... वरुत्तुकिऱतु!
+........
+
+078/100
+
+मै वरै पोल् पॊलियुम् उरुविल्, पिराऩार्, पुऩै, पूम् तुऴाय् मलर्क्के, मट नॆञ्चिऩार्, तन्तु पोयिऩ, वेतऩैये !
+
+नलियुम्, नरकऩै, वीट्टिऱ्ऱुम् ; वाणऩ्, तिण् - तोळ्, तुणित्त,
+
+वलियुम्, पॆरुमैयुम्, याम्, चॊल्लुम्, नीर्त्तु - अल्ल! मै, वरै, पोल्-
+
+पॊलियुम्, उरुविल् - पिराऩार्, पुऩै, पूम् - तुऴाय्, मलर्क्के,
+
+नलियुम् ......
+मॆलियुम्, मट, नॆञ्चिऩार्; तन्तु*,* पोयिऩ, वेतऩैये !
+
+उलकत्तै वरुत्तुकिऱ,
+
+नरकाचुरऩैक्,
+नरकऩै
+
+वीट्टिऱ्ऱुम्
+....... कॊऩ्ऱतुम्;
+
+वाणऩ्
+पाणासुरऩतु,
+
+तिण् तोळ् ......... वलिय तोळ्कळै,
+
+तुणित्त
+अऱुत्तुत् तळ्ळिय,
+
+वलियुम्
+....... वलिमैयुम्;
+
+पॆरुमैयुम् ...... अप् पोरिल् वॆळिक्काट्टिय पॆरुमैयुम्;
+
+याम् चॊल्लुम् .... ऎळियोमाऩ याम् पुकऴ्न्तु चॊल्लि, नीर्त्तु अल्ल ........ मुटिक्कुम् तऩ्मैयाऩतु अल्ल!
+
+मै वरै पोल् ... अञ्चऩ किरि पोल्,
+
+पॊलियुम् ..........
+............. NOTY,
+विळङ्कुकिऩ्ऱ
+
+उरुविऩ्
+वटिवत्तै उटैय,
+
+पिराऩार्
+अत् तलैवऩतु ,
+
+पुऩै
+
+पूम् तुऴाय्
+....
+
+CH...............
+मलर्क्के
+
+मॆलियुम् ......
+चात्तिय*,*
+
+अऴकिय तिरुत् तुऴाय्,
+
+पूमालैयैप् पॆऱुवतऱ्काकवे,
+
+आचैप् पट्टु वरुन्तुकिऱ,
+
+मट नॆञ्चिऩार् ऎमतु पेतै नॆञ्चु,
+
+तन्तु
+
+विट्टु,
+
+पोयिऩ
+
+वेतऩैये
+.....
+
+ताम् ऎम्मै विट्टुप् पोकुम् पोतु, ऎमक्कुक् कॊटुत्तु
+
+... पोऩवै,
+
+... इत् तुऩ्पङ्कळ्!
+
+079 / 100
+
+पाऱ्कटल्, पाम्पणै मेल्, पळ्ळि कॊण्टु, अरुळुम्, चीतऩैये, तॊऴुवार्, विण् उळारिलुम्, चीरियरे!
+
+वेतऩै ; वॆळ् - पुरि, नूलऩै ; विण्णोर्, परव, निऩ्ऱ,
+
+नातऩै ; ञालम्, विऴुङ्कुम् - अनातऩै ; ञालम् - तत्तुम्,
+
+पातऩैप् ; पाल्-कटल्- पाम्पु - अणै, मेल् - पळ्ळि, कॊण्टु - अरुळुम्,
+
+चीतऩैये, तॊऴुवार् ; विण् - उळारिलुम् - चीरियरे!
+
+वेतऩै............. वेतम् वल्लवऩुम् ;
+
+वॆळ् ........
+चुत्तमाऩ,
+
+पुरि नूलऩै
+........
+यज्ञोपवीतम् उटैयवऩुम्;
+
+विण्णोर् ......... मेलुलकत्तार्,
+
+परव
+तुतिक्क,
+
+निऩ्ऱ नातऩै अवर्कळुक्कुत् तलैवऩाय् निऩ्ऱवऩुम् ;
+
+ञालम्
+.....
+
+.............. पिरळय कालत्तिल्, उलकत्तै,
+
+विऴुङ्कुम्............. वयिऱ्ऱिऩुळ् वैत्तु नोक्कि,
+
+अनातऩै इल्लातवऩुम्;
+अव्वण्णम् तऩै नोक्कुतऱ्कु ऒरु तलैवऩ्
+
+उ उलकत्तै,
+ञालम्
+
+तत्तुम्
+
+पातऩैप्
+अळन्त,
+
+तिरुवटिकळै उटैयवऩुम्;
+
+पाल् कटल्............ तिरुप्पाऱ्कटलिल्,
+
+पाम्पु
+
+अणै मेल्
+......
+तिरु अऩन्ताऴ्वाऩ् आकिय,
+
+पटुक्कैयिऩ् मेल्,
+
+पळ्ळि कॊण्टु ..... योक नित्तिरै कॊण्टु
+
+अरुळुम्
+
+चीतऩैये .....
+
+तॊऴुवार् ....
+अरुळुकिऱ,
+"
+
+कुळिर्न्त तऩ्मै उटैय ऎम्पॆरुमाऩैये*,*
+
+इटैविटातु वणङ्कि अऩुपविक्कप् पॆऱ्ऱवर्,
+
+विण् उळारिलुम् ... परम पतत्तिल् उळ्ळवर्कळै विट,
+
+रियरे...
+चिऱप्पु उटैयवर् आवर्!
+
+080 / 100
+
+पार् अळन्त, पेर् अरचे ! अरुळाय् ! इरुळाय् वन्तु उऱुकिऩ्ऱते !
+
+चीर् - अरचु - आण्टु, तऩ्, चॆङ्कोल्, चिल, नाळ्, चॆलीइक्, कऴिन्त ;
+
+पार् - अरचु - ऒत्तु, मऱैन्ततु, नायिऱु ; पार् - अळन्त,
+
+चीर् .......
+पेर् - अरचे! ऎम्, विचुम्पु - अरचे ! ऎम्मै, नीत्तु, वञ्चित्तु -
+
+ओर् - अरचे ! अरुळाय् ! इरुळ् - आय्, वन्तु - उऱुकिऩ्ऱते !
+
+अरचु आण्टु
+
+तऩ्
+....
+चिऱप्पाक,
+
+राज्य परिपालऩम् चॆय्तु,
+
+..... तऩतु,
+
+चॆङ्कोल् ...... नीति तवऱात आज्ञैयै, चिल नाळ् ......... चिलकालम्,
+
+चॆलुत्ति,
+चॆलीइक् ..... OFVIS,
+......
+
+.............. पिऩ्पु इऱन्तु ऒऴिन्त,
+कऴिन्त ......
+
+.... सार्वपौमऩाऩ ऒरु चक्रवर्त्तियैप्,
+पार् अरचु ........
+
+ऒत्तु................ पोऩ्ऱु,
+
+नायिऱु
+..... सूर्यऩ्,
+
+मऱैन्ततु
+.......
+अस्तमित्ताऩ्!
+
+पार् अळन्त उलकत्तै अळन्तु कॊण्ट,
+.....
+
+पेर् अरचे ...... चिऱन्त तलैवऩे !
+
+ऎम् विचुम्पु
+
+अरचे .......
+....... परम पतत्तुक्कु
+
+...
+नायकऩ् आऩ ऎम् कोमाऩे !
+
+ऎम्मै नीत्तु ऎम्मैत्, तऩिये पिरित्तु,
+
+वञ्चित्तु
+....
+
+वञ्चऩै चॆय्त,
+
+*ओर्* अरचे........ ऒप्पऱ्ऱ तलैवऩे!
+
+अरुळाय्
+
+इरुळ् आय्
+.......
+
+कॊण्टु,
+
+वन्तु
+इङ्ङऩम् नीङ्कि इरातपटि ऎमक्कु वन्तु अरुळ् पुरिवाय् !
+
+अङ्ङऩम् अरुळ् पुरियामैयाल्, इरुळ् मिक्कताय् वळर्न्तु
+
+वन्तु चूऴ्न्तु
+
+उऱुकिऩ्ऱते ऎम्मै वरुत्तुकिऱतु !
+....
+
+081 / 100
+
+कुऴल् वाय्त्, तुऴाय्, तुऱुकिऩ्ऱिलर्! वेङ्कटम् आट्टमुम् चूऴ्किऩ्ऱिलर् ! इवळ् आकम्, मॆल् आवि, ऎरि कॊळ्ळवे, इऱुकिऩ्ऱतु !
+
+उऱुकिऩ्ऱ, कऩ्मङ्कळ्, मेलऩ ! ओर्प्पु - इलर् - आय् ; इवळैप् ,
+
+पॆऱुकिऩ्ऱ, तायर्, मॆय्न्, नॊन्तु, पॆऱार्, कॊल् ; तुऴाय्, कुऴल्, वाय्त् -
+
+तुऱुकिऩ्ऱिलर् ! तॊल्लै, वेङ्कटम् - आट्टमुम्, चूऴ्किऩ्ऱिलर्;
+
+इऱुकिऩ्ऱताल् - इवळ् - आकम्, मॆल् - आवि - ऎरि, कॊळ्ळवे !
+
+ओर्प्पु इलर् आय् .... इवळुटैय नोय्, कारणम्, तीर्क्कुम् उपायङ्कळिल्
+
+तॆळिविल्लातु,
+
+उऱुकिऩ्ऱ
+इवळ् ताय्मार् विटातु पॊरुन्ति नटत्तुकिऩ्ऱ,
+
+कऩ्मङ्कळ्.......
+वॆऱियाट्टु मुतलिय कारियङ्कळ्,
+
+मेलऩ
+मेऩ्मेलुम् उण्टाकिऩ्ऱऩ!
+
+इवळैप्
+इवळैप्,
+
+पॆऱुकिऩ्ऱ तायर् .... पॆऱ्ऱु वळर्क्किऩ्ऱ ताय्मार्,
+
+मॆय्न् नॊन्तु ....... उटम्पु वरुन्तिप्
+
+पॆऱार्कॊल् ......... पॆऱ्ऱार् इल्लैयो?
+
+कुऴल् वाय्त् ...
+
+तुऴाय्
+इवळतु कून्तलिल्,
+
+ऎम्पॆरुमाऩतु तिरुत्तुऴायै,
+
+तुऱुकिऩ्ऱिलर् .......... चूट्टुकिऩ्ऱार् इल्लै !
+
+तिरुवेङ्कटमलैयिल्,
+तॊल्लै ......
+पऴमैयाऩ, वेङ्कटम्
+
+आट्टमुम्........
+इवळैक् कॊण्टु पोय् चेर्क्कवुम्,
+
+चूऴ्किऩ्ऱिलर् ........
+आलोचिक्किऩ्ऱारिल्लै !
+
+वळ् आकम्........
+इवळतु उटम्पु*,*
+
+मॆल् आवि ........
+मॆऩ्मैयाऩ उयिरै,
+
+ऎरि कॊळ्ळवे विरहत् ती कवर्न्तु कॊळ्ळुम्पटि,
+......
+
+इऱुकिऩ्ऱतु .
+... मुटिकिऱवळवाकिऱतु ! आल् .....
+> > > > > > > > > > > > (अचैच् चॊल्)
+
+082/100
+
+ऎम्पॆरुमाऩ् कण्कळ्, अचुररैप् पोल्, ऎम् पोलियऱ्कुम्, विरिव ! वैयम् मुऱ्ऱुम्, विळरियतु, इतुवो? चॊल्लीर्!
+
+-
+ऎरिकॊळ्, चॆम् - ञायिऱु - इरण्टु -उटऩे उतय मलैवाय् ;
+
+विरिकिऩ्ऱ, वण्णत्त - ऎम्पॆरुमाऩ्, कण्कळ् ; मीण्टु - अवऱ्ऱुळ्,
+
+ऎरिकॊळ्, चॆम् - ती, वीऴ् - अचुररैप्, पोल - ऎम्, पोलियर्क्कुम्,
+
+विरिव ! चॊल्लीर् - इतुवो? वैयम्, मुऱ्ऱुम्, विळरियते !
+
+उटऩे
+
+उतय मलैवाय्
+......
+
+विरिकिऩ्ऱ
+
+वण्णत्त
+
+ऎम्पॆरुमाऩ्
+ऎरिकॊळ् ............... CO
+
+चॆम्
+
+इरण्टु
+......
+
+ञायिऱु
+वॆप्पत्तैक् कॊण्ट,
+
+> > > > चिवन्त,
+
+इरण्टु,
+
+सूर्य मण्टलम्,
+
+ऒरुङ्के,
+
+उतय पर्वतत्तिल्,
+
+> > > > तोऩ्ऱि विळङ्कुकिऱ,
+
+तऩ्मै पोऩ्ऱ तऩ्मैयै उटैय,
+
+ऎम्पॆरुमाऩतु,
+
+कण्कळ्
+तिरुक् कण्कळ्,
+
+अवऱ्ऱुळ्.
+अन्त सूर्य वटिवङ्कळिल्,
+
+ऎरिकॊळ्
+ज्वलित्तुक् कॊण्टु तोऩ्ऱुकिऱ,
+
+चॆम् ती .
+चिवन्त नॆरुप्पिल्,
+
+मीण्टु वीऴ् इऱक्किऱ,
+वेऱु पुकलिटम् इल्लामैयाल्, मीण्टुम् वन्तु वीऴ्न्तु
+
+अचुररैप् पोल..... पकैवराऩ कॊटिय मन्तेहरऩ् ऎऩुम् असुरर्कळुक्कुम्
+
+पोल,
+
+ऎम्
+अअनुकूलराऩ मॆल्लिय ऎम्,
+
+पोलियर्क्कुम् ........ पोऩ्ऱोर्क्कुम्,
+
+विरिव
+....
+..
+तापम् चॆय्पवऩाय् परवुकिऩ्ऱऩ !
+
+वैयम् मुऱ्ऱुम् ....... ऎम्पॆरुमाऩ् उलकम् मुऴुवतैयुम्,
+
+विळरियते .
+विरुप्पत्तोटु चॆऴिक्कच् चॆय्युम् मुऱै,
+
+इतुवो
+वो ...
+इतुताऩो?
+
+चॊल्लीर् .......
+चॊल्लुङ्कळ्!
+
+083 / 100
+
+मुकिल् वण्णऩ् पेर् पितऱ्ऱुम्, आवियुम्, नैवुम् ऎल्लाम्, तळरिऩ् कॊलो, उय्यल् आवतु, इत्तैयलुक्के? अऱियेऩ्!
+
+विळरिक्, कुरल् - अऩ्ऱिल्, मॆऩ्, पॆटै, मेकिऩ्ऱ, मुऩ्ऱिल् -
+
+पॆण्णै;
+
+मुळरिक्, कुरम्पै - इतु - इतु - आक ; मुकिल्, वण्णऩ्, पेर्,
+
+किळरिक्, किळरिप्, पितऱ्ऱुम् - मॆल्- आवियुम्, नैवुम् - ऎल्लाम्,
+
+तळरिऩ्, कॊलो? अऱियेऩ्; उय्यल् - आवतु - इत् तैयलुक्के !
+
+विळरिक् .......
+.................. विळरि ऎऩ्ऩुम् इचैयै उटैय*,*
+
+कुरल्
+
+अऩ्ऱिल् ........
+कुरलै उटैय,
+
+अऩ्ऱिल् पऱवै,
+
+मॆऩ् पॆटै ......... मॆल्लिय तऩतु पेटैयै*,*
+
+COLONY .......
+मेकिऩ्ऱ ............... विरुम्पित् तऴुवुतऱ्कु इटमाऩ,
+
+मुऩ्ऱिल् ... मुऩ् वाचलिल् उळ्ळ,
+
+पॆण्णै .... पऩैमरत्तिल् उळ्ळतुम्;
+
+मुळरिक्
+......
+
+कुरम्पै
+
+इतु इतु आक
+...
+
+. मुट्कळै अरिन्तु चॆय्यप् पट्टतुमाऩ,
+
+कूटु;
+
+इप्पटि ऎङ्कुम् ऎतिरिल् इरुक्क ;
+
+मुकिल् वण्णऩ् ..... काळमेक निऱत्तऩ् आऩ नम् तलैवऩतु,
+
+पेर्
+तिरुनामङ्कळै,
+
+किळरिक् किळरिप् ....... वलिवु इऩ्मैयाल्,
+
+पितऱ्ऱुम्
+वरुन्ति ऎटुत्तु ऎटुत्तुक् कूऱि वाय् पितऱ्ऱुम्पटियाऩ
+
+मॆल् आवियुम्......... इवळतु मॆलिवु अटैन्त उयिरुम्,
+
+नैवुम् ................... उटम्पिऩ् इळैप्पुम्,
+
+ऎल्लाम्
+ऎऩ्ऩुम् इवै यावुम्,
+
+तळरिऩ् कॊलो .. मुऴुवतुम् तळर्न्तु ऒऴिन्तालो,
+
+इत् तैयलुक्के... इम् मकळुक्कु,
+
+उय्यल् आवतु
+.......
+
+अऱियेऩ्
+........
+अवऩ् वन्तु चेर उज्जीवऩम् उण्टावतु?
+
+अऱिकिऱेऩ् इल्लै !
+
+084 / 100
+
+मैय वण्णा ! मणिये ! मुत्तमे ! ऎऩ् तऩ् माणिक्कमे ! कैय पॊऩ् आऴि, वॆण् चङ्कॊटुम्, याऩ्, काण्पाऩ्, अवावुवऩ्
+
+तैयल् - नल्लार्कळ्, कुऴाङ्कळ्, कुऴिय, कुऴुविऩ् - उळ्ळुम् ;
+
+ऐय, नल्लार्कळ्, कुऴिय, विऴविऩुम् ; अङ्कु - अङ्कु - ऎल्लाम् ,
+
+कैय, पॊऩ् - आऴि, वॆण्, चङ्कॊटुम्, काण्पाऩ् - अवावुवऩ् - नाऩ्!
+
+मैय, वण्णा! मणिये ! मुत्तमे ! ऎऩ् - तऩ्, माणिक्कमे !
+
+मैय वण्णा
+
+मणिये
+
+मुत्तमे
+...
+
+ऎऩ् तऩ् माणिक्कमे
+
+ऎम्पॆरुमाऩे !
+....
+मैयुटैय निऱम् पोऩ्ऱ करिय तिरु निऱम् उटैयवऩे!
+
+नील मणियैप् पोल्, पोल् निऱत्तैयुम्,
+
+मुत्तैप् पोल्, अऴकैयुम्,
+
+माणिक्कत्तैप् पोल्, ऒळियैयुम् उटैय
+
+तैयल् नल्लार्कळ् ....... अऴकिय स्तिरीकळ्,
+
+कुऴाङ्कळ्
+
+कुऴिय
+
+कुऴुविऩ् उळ्ळुम्
+कूट्टमाय्,
+
+कूटिय,
+
+तिरळिऩ् उळ्ळे आयिऩुम् ;
+
+ऐय नल्लार्कळ् ............. चिऱन्तवर्कळाऩ नल्ल पुरुषर्कळ्,
+
+कुऴिय
+तिरण्ट,
+
+विऴविऩुम् ........
+तिरुविऴाक्कळिल् आयिऩुम् ;
+
+अङ्कु अङ्कु
+इऩ्ऩुम् अप्पटिप्पट्ट,
+
+ऎल्लाम्
+
+कैय
+
+पॊऩ्
+तिरळ्कळ् ऎल्लावऱ्ऱिलुम् आयिऩुम्;
+
+कैकळिल् उळ्ळ,
+
+पॊऩ् निऱमाऩ,
+
+आऴि
+चक्करत्तुटऩुम् ;
+
+वॆण्
+वॆण्णिऱमाऩ,
+
+चङ्कॊटुम्
+चङ्कत्तुटऩुम्;
+
+नाऩ्
+नाऩ्,
+
+काण्पाऩ्
+................ उऩ्ऩैक् काण्पतऱ्कु,
+
+अवावुवऩ्
+आचैप्पटुकिऱेऩ्!
+
+085 / 100
+
+माणिक्कमे! ऎऩ् मरकतमे ! मऱ्ऱु ऒप्पारै इल्ला, आणिप् पॊऩ्ऩे! अटियेऩ् आवि, अटि अटैक्कलमे !
+
+माणिक्कम् - कॊण्टु, कुरङ्कु - ऎऱिवु - ऒत्तु - इरुळोटु, मुट्टि;
+
+आणिप्, पॊऩ् - अऩ्ऩ, चुटर्, पटु, मालै; उलकु - अळन्त, माणिक्कमे! ऎऩ्, मरकतमे ! मऱ्ऱु - ऒप्पारै - इल्ला,
+
+आणिप्, पॊऩ्ऩे ! अटियेऩ् - अटि - आवि - अटैक्कलमे !
+
+उलकु अळन्त
+
+माणिक्कमे
+............... उलकङ्कळै अळन्तु कॊण्ट,
+
+......... माणिक्कम् पोल् चिऱन्तवऩे!
+
+ऎऩ् मरकतमे ............... मरकतप् पच्चै पोल् ऎऩक्कु इऩियऩ् आऩवऩे !
+
+मऱ्ऱु ऒप्पारै
+
+इल्ला
+...
+
+आणिप् पॊऩ्ऩे
+
+उटैयवऩे !
+........
+तऩ्ऩै ऒप्पवर् वेऱु ऎवरैयुम्,
+
+उटैयऩ्
+आकात,
+
+माऱ्ऱु उयर्न्त पॊऩ्पोल्, ऒळियुम् मतिप्पुम्
+
+माणिक्कम् कॊण्टु ... माणिक्कत्ताल्,
+
+......
+कुरङ्कु ऎऱिवु ऒत्तु करुम् कुरङ्कु वीचि ऎऱियप्पट्टाल्, अम्माणिक्कम् अऴिवतु पोल्
+
+आणिप् पॊऩ् .............. माऱ्ऱु उयर्न्त पॊऩ्,
+
+अऩ्ऩ
+.......
+
+चुटर्..
+FL...........................
+पोऩ्ऱु ऒळियै उटैय,
+
+....... सूर्य मण्टलम्, इरुळोटु मुट्टि
+
+पटुम् .....
+
+मालै.............
+
+अटियेऩ्.....
+
+आवि
+
+अटि
+
+अटैक्कलमे
+..........
+इरुळोटु चॆऩ्ऱु किट्टि,
+
+ताऩ् मऱैयप् पॆऱ्ऱ,
+
+मालैप् पॊऴुतिले,
+
+इयल्पिल् उऩक्कुच् चॊन्तमाऩ अटियवळाऩ,
+
+ऎऩतु चॊन्तमाऩ उयिर्;
+
+उऩ् तिरुवटिक्के,
+
+अटैक्कलप् पॊरुळाक ऒप्पिक्कप् पट्टतु !
+
+086/100
+
+आऴि, चङ्कम् पटैक्कलम् एन्तियै ;आय्च्चि, वल् ताम्पुकळाल्, पुटैक्क, अलन्ताऩै ; ऎम्माऩै ; ऎऩ् चॊल्लिप् पुलम्पुवऩे!
+
+अटैक्, कलत्तु - ओङ्कु, कमलत्तु - अलर् - अयऩ्, चॆऩ्ऩि - ऎऩ्ऩुम्,
+
+मुटैक्, कलत्तु - ऊण्, मुऩ् - अरऩुक्कु, नीक्कियै ; आऴि, चङ्कम्,
+
+पटैक्, कलम् - एन्तियै; वॆण्णॆय्क्कु - अऩ्ऱु - आय्च्चि, वल् - ताम्पुकळाल्,
+
+पुटैक्क - अलन्ताऩै - ऎम्माऩै - ऎऩ्, चॊल्लिप्, पुलम्पुवऩे?
+
+अटैक्
+....
+
+कलत्तु
+
+ओङ्कु
+
+कमलत्तु
+
+अलर्.......
+
+अयऩ् ....................
+इलै आकिय,
+
+इटत्तिले,
+
+उयर्न्तु तोऩ्ऱिऩ,
+
+तिरुमालिऩ् नापित् तामरै मलरिले,
+
+वॆळिप्पट्टुत् तोऩ्ऱिऩ,
+
+पिरह्माविऩुटैय*,*
+
+चॆऩ्ऩि ऎऩ्ऩुम् .... तलै आकिय*,*
+
+मुटैक् .........
+मुटै नाऱ्ऱम् उटैय*,*
+
+कलत्तु
+......... पिक्षा पात्तिरत्तिले,
+
+ऊण्
+................ उणवु इरत्तलै,
+
+मुऩ्
+मुऩ् ऒरु कालत्तिल्,
+
+अरऩुक्कु
+
+नीक्कियै .
+
+आऴि
+
+चङ्कम्
+
+पटैक् कलम्
+.......
+
+एन्तियै ........
+...
+चिवऩुक्कुप्*,*
+
+पोक्कि अरुळिऩवऩुम्;
+
+सुतर्चऩ,
+
+पाञ्चजन्यङ्कळै
+
+आयुतङ्कळाक, तिरुक्कैकळिल्,
+
+कॊण्टुळ्ळवऩुम्;
+
+वॆण्णॆय्क्कु .... वॆण्णॆय्क्काक,
+
+अऩ्ऱु ............... कळवुम् कैयुमाकप्,
+
+आय्च्चि
+पुटैपट्ट अन्नाळिल्,
+
+वल् ताम्पुकळाल् .... वलिय कयिऱुकळाल्,
+
+पुटैक्क
+अटिक्क;
+
+अलन्ताऩै
+वरुन्तिऩाऱ् पोल् तोऱ्ऱिऩवऩुम्,
+
+ऎम्माऩै ....... ऎमतु तलैवऩुम् आऩ तिरुमालैक् कुऱित्तु,
+..
+
+ऎऩ् चॊल्लिप् ...... नाऩ् ऎऩ्ऩ ऎऩ्ऱु चॊल्लिप्,
+
+पुलम्पुवऩे
+पुलम्पुवेऩ्?
+
+087 / 100
+
+तिरुमाले ! इतु, कुऱ्ऱम् आक, वैयम्, चिलम्पुम्पटि, इत् तिरुविऩैये चॆय्वते ?
+
+पुलम्पुम् - कऩ, कुरल् -पोऴ्, वाय - अऩ्ऱिलुम् ; पूम्- कऴि, पाय्न्तु *-*
+
+अलम्पुम् - कऩ, कुरल् - चूऴ्, तिरै - आऴियुम्, आङ्कु - अवै, निऩ्,
+
+वलम्, पुळ्ळतु, नलम्, पाटुम् - इतु, कुऱ्ऱम् - आक, वैयम्,
+
+चिलम्पुम्, पटि, चॆय्वते ? ; तिरुमाल्, इत्, तिरुविऩैये !
+
+तिरुमाल्.
+...
+पिराट्टियिटत्तु मोहम् उळ्ळवऩे!
+
+पुलम्पुम् ................. विरह वेतऩैयाल् कत्तुकिऱ,
+
+कऩ कुरल्
+कऩत्त कुरलै उटैय,
+
+पोऴ् वाय
+पिळन्त वायै उटैय,
+
+अऩ्ऱिलुम्
+अऩ्ऱिल् पऱवैयुम् ;
+
+पूम् कऴि.
+
+पाय्न्तु
+अऴकिय कऴियिऩुळ्ळे,
+
+पुकुम्पटि पाय्न्तु,
+
+अलम्पुम् ................... अलैकिऩ्ऱ,
+
+कऩ कुरल्
+....
+
+चूऴ् तिरै
+
+आऴियुम् ......
+
+आङ्कु
+
+अवै
+
+निऩ्
+.
+कम्पीरमाऩ तॊऩियै उटैय,
+
+चूऴ्न्त अलैकळै उटैय,
+
+कटलुम् आकिय ;
+
+अव्विटत्तिल् उळ्ळ,
+
+अन्तन्त वस्तुक्कळ् आऩवै ,
+
+उऩतु,
+
+वलम् पुळ्ळतु ........... वलिमै उटैय करुटप् पऱवैयिऩतु,
+
+नलम् पाटुम् .........
+............... नऩ्मैयै इवळ् ऎटुत्तुप् पाटुकिऩ्ऱ,
+
+इतु
+इतुवे,
+
+कुऱ्ऱम् आक
+कुऱ्ऱमाकक् कॊण्टु
+"
+
+वैयम्...
+उलकत्तार्,
+
+चिलम्पुम् पटि ...............
+मुऱैयिटुम्पटि,
+
+इत् तिरुविऩैये
+.....
+तिरुमकळ् पोऩ्ऱ
+
+चॆय्वते ....
+तुऩ्पप् पटुत्तुवते (इतु तकुतिया?)
+
+088 / 100
+
+ओर् तिरुमाल् तलैक् कॊण्ट नङ्कट्कु, ऎङ्के वरुम्, तीविऩैये !
+
+मेरु
+तिरुमाल् - उरु -ऒक्कुम्, मेरु ! अम्, मेरुविल् - चॆम् - चुटरोऩ्
+
+तिरुमाल्, तिरुक्कैत्, तिरुच्, चक्करम् - ऒक्कुम् ! अऩ्ऩ, कण्टुम्,
+
+तिरुमाल् - उरुवोटु - अवऩ्, चिऩ्ऩमे, पितऱ्ऱानिऱ्पतु-ओर्,
+
+तिरुमाल्, तलैक्, कॊण्ट, नङ्कट्कु ; ऎङ्के, वरुम् - तीविऩैये?
+
+........... महा मेरु मलैयाऩतु,
+
+तिरुमाल् उरु
+
+ऒक्कुम्
+
+अम् मेरुविल्
+तिरुमकळ् केळ्वऩाऩ तलैवऩतु तिरुमेऩियै*,*
+
+ऒत्तिरुक्कुम्!
+
+अन्त महा मेरुविऩ् अरुकिल् विळङ्कुकिऱ,
+
+चॆम् चुटरोऩ् .......... चिवन्त ऒळियै उटैय चूरियऩ्,
+
+तिरुमाल्
+
+तिरुक्कैत्
+
+तिरुच् चक्करम्
+.........
+
+ऒक्कुम्.
+
+अऩ्ऩ
+
+FOOT BLÅ .......
+अत् तलैवऩतु,
+
+अऴकिय कैयिल् उळ्ळ,
+
+..... तिरु आऴियै,
+
+...
+ऒत्तिरुप्पऩ्!
+
+अवऩ् उरुवत्तैयुम्, चक्करत्तैयुम् काणामल्,
+
+अवऱ्ऱिऩ् पोलियाय् उळ्ळतैये कण्टुम्,
+
+तिरुमाल् उरुवोटु ... अवऩ् उरुवत्तैयुम्,
+
+अवऩ् चिऩ्ऩमे
+
+पितऱ्ऱानिऱ्पतु
+.......
+अवऩतु अटैयाळत्तैयुम् नेरिल् कण्टाऱ्पोल्,
+
+... पेरिट्टुक् कूवुम्पटियाऩ,
+
+ओर् तिरुमाल्
+ऒप्पऱ्ऱ चॆल्वमाऩ वेट्कैयै,
+
+तलैक् कॊण्ट ....... एऱ्ऱुक् कॊण्टुळ्ळ,
+
+नङ्कट्कु
+ऎमक्कु,
+
+तीविऩैये
+पिरिवुक्कुक् कारणमाऩ पावम्,
+
+ऎङ्के वरुम् ........
+ऎप्पटि वरक्कटवतु ? (वर माट्टातु)
+
+*089/100*
+
+आविऩै मेय्क्कुम् वल् आयऩै ; अऩ्ऱु, उलकु, ईरटियाल्, ताविऩ एऱ्ऱै ; ऎम्माऩै; ऎञ्ञाऩ्ऱु, तलैप्पॆय्वऩे?
+
+ती, विऩैक्कु - अरु, नञ्चै, नल्, विऩैक्कु - इऩ् - अमुतत्तिऩैप् ;
+
+> > पूविऩै, मेविय, तेवि, मणाळऩैप् ; पुऩ्मै - ऎळ्कातु -
+
+आविऩै, मेय्क्कुम्, वल्- आयऩै ; अऩ्ऱु - उलकु - ईर्-अटियाल्, ताविऩ - एऱ्ऱै - ऎम्माऩै - ऎञ्ञाऩ्ऱु, तलैप्, पॆय्वऩे?
+
+ती विऩैक्कु .
+.............
+अटियार्कळुटैय पावत्तुक्कु,
+अरु नञ्चै ... .............. प्रपलमाऩ विषम् पोऩ्ऱु इरुप्पवऩुम्;
+
+नल् विऩैक्कु
+अवर्कळुटैय कैङ्कर्यम् आकिय नल्विऩैक्कु,
+
+इऩ् अमुतत्तिऩैप् .... इऩिय अमिरुतम् पोल् इऩिप्पाय् इरुप्पवऩुम्;
+
+पूविऩै मेविय .......... तामरै मलरैत् तऩक्कु इटमाकक् कॊण्टु पॊरुन्तिय*,*
+
+तेवि मणाळऩैप्..... तिरुमकळुक्कुक् कणवऩुम्;
+
+पुऩ्मै ऎळ्कातु .......... चिऱुमै करुति इकऴामल्,
+
+आविऩै मेय्क्कुम्..... पचुक्कळै मेय्क्कुम्,
+
+वल् आयऩै............. वलिमै उटैय इटैयऩ् आऩवऩुम्;
+
+अऩ्ऱु
+
+उलकु
+
+*ईर्* अटियाल्.......
+
+ताविऩ एऱ्ऱै.......
+
+ऎम्माऩै.
+
+ऎञ्ञाऩ्ऱु
+मुऩ्पु ऒरु कालत्तिल्,
+
+उलकङ्कळै,
+
+इरण्टु अटियाले,
+
+अळन्तु कॊण्ट मेऩ्मै उटैयवऩुम् आऩ ;
+
+ऎम्पॆरुमाऩै,
+
+...... ऎप्पॊऴुतु,
+
+तलैप् पॆय्वऩे....... चेर्वेऩ्?
+
+090 / 100
+
+निलैप्पु ऎय्त आक्कैक्कु, नोऱ्ऱ इम्मायमुम्, निलैप्पु ऎय्तिलात निलैमैयुम्, काण् तोऱु, तॊल्लै ऊऴि चुरुङ्कलते !
+
+तलैप्, पॆय्तु, याऩ् - उऩ्, तिरु-अटि, चूटुम् - तकैमैयिऩाल् ;
+
+निलैप्पु - ऎय्त - आक्कैक्कु, नोऱ्ऱ - इम्, मायमुम् ; मायम् - चॆव्वे,
+
+निलैप्पु - ऎय्तिलात, निलैमैयुम् काण्तोऱु - अचुरर्, कुऴाम्,
+-
+
+तॊलैप्, पॆय्त, नेमि - ऎन्ताय् ! तॊल्लै - ऊऴि, चुरुङ्कलते ! अचुरर् कुऴाम् ........
+
+तॊलैप् पॆय्त
+........
+
+नेमि.
+
+ऎन्ताय्
+
+याऩ्...
+अचुरर् कूट्टत्तुक्कु,
+
+अऴिवैप् पण्णिऩ,
+
+चक्करायुतत्तै उटैय,
+
+ऎम्पॆरुमाऩे !
+
+नाऩ्,
+
+उऩ् तिरु अटि
+.............. उऩ् तिरुवटित् तामरै मलर्कळै,
+
+चूटुम्
+......
+ऎऩतु तलैमेल् कॊळ्ळुम्पटियाऩ,
+
+तलैमैयिऩाल् ......... अटिमैक् कुणम् आकिय तकुतियिऩाल्,
+
+तलैप् पॆय्तु ............ याऩ् उऩ्ऩैच् चेर्न्तु,
+
+निलैप्पु ऎय्त ...... निलै पॆऱ्ऱु इरुक्कुम्पटियाक,
+
+आक्कैक्कु .................. इव् वुटम्पैप् पॆऱुवतऱ्कुत्,
+
+तवम् चॆय्त,
+नोऱ्ऱ .
+
+इम् मायमुम्
+.......
+इन्त आच्चरियत्तैयुम्,
+
+मायम्
+
+चॆव्वे
+
+निलैप्पु ऎय्तिलात
+.....
+
+निलैमैयुम् .......
+
+काण् - तोऱु ....
+
+तॊल्लै ऊऴि
+पऴमैयाऩ (अलातियाऩ) कालम्
+
+चुरुङ्कलते
+चुरुङ्कुवतिल्लै!
+इन्त मायम्,
+
+ऒरुपटियाक,
+
+निलै निऩ्ऱु मुटिवु पॆऱ माट्टात,
+
+निलैमैयैयुम्;
+
+नोक्कुम्पोतु ऎल्लाम्,
+
+091/100
+
+मावलि माट्टु ; मूवटि वेण्टिच् चॆऩ्ऱ पॆरुम् किऱियाऩै अल्लाल्, अटियेऩ् नॆञ्चम् पेणलते !
+
+चुरुङ्कु, उऱि, वॆण्णॆय्, तॊटु, उण्ट, कळ्वऩै ; वैयम् - मुऱ्ऱुम्,
+
+ऒरुङ्कु - उऱ - उण्ट, पॆरु, वयिऱ्ऱाळऩै ; मावलि, माट्टु
+
+-
+इरुम् - कुऱळ् - आकि - इचैय ओर्, मू -अटि, वेण्टिच्, चॆऩ्ऱ,
+
+पॆरुम् - किऱियाऩै - अल्लाल् ; अटियेऩ् - नॆञ्चम्, पेणलते!
+
+चुरुङ्कु उऱि .. ............ चुरुङ्कक् कट्टप्पट्टुळ्ळ उऱियिले,
+
+वॆण्णॆय् .
+चेमित्तु वैक्कप्पट्ट वॆण्णॆय्यै*,*
+
+तॊटु उण्ट
+......
+वञ्चऩैयाक ऎटुत्तु अमुतु चॆय्त,
+
+कळ्वऩै
+कळ्ळत्तऩम् उटैयवऩुम् ;
+
+वैयम् मुऱ्ऱुम् .............
+............. उलकम् मुऴुवतैयुम्,
+
+ऒरुङ्कु उऱ
+ऒरुचेर विटामल्,
+
+उण्ट....
+.... उट्कॊण्ट,
+
+पॆरु वयिऱ्ऱाळऩै ..... पॆरिय तिरुवयिऱ्ऱै उटैयवऩुम्;
+
+मावलि माट्टु
+. महापलि चक्रवर्त्तियिटत्तिल्,
+
+इरुम् कुऱळ् आकि .......... मिक्क वामऩ वटिवम् उटैयवऩ् आकि,
+
+इचैय
+अवऩ् ताऩे ताऩम् पण्णुवतऱ्कु इचैयुम्पटि,
+
+ओर् मू अटि वेण्टिच्.
+......
+
+चॆऩ्ऱ
+ऒरु मूऩ्ऱु अटि निलत्तै याचित्तुक् कॊण्टु,
+
+ऎऴुन्तरुळिय*,*
+
+पॆरुम् किऱियाऩै ........ मिक्क तन्तिरम् उटैयवऩुम् आऩ तिरुमालै,
+
+अल्लाल्
+
+अटियेऩ् नॆञ्चम्
+
+पेणलते
+अल्लामल् वेऱु ऒरुत्तऩै,
+
+....
+...
+अवऩुक्के अटिमैयाऩ ऎऩ् नॆञ्चम्,
+
+विरुम्पातु !
+
+092/100
+
+विण्णोर् तॊऴुवतु, निऩ् मूर्त्ति पल् कूऱ्ऱिल् ऒऩ्ऱु, काणलुम् आम् कॊल्?
+
+पेण् - नलम् - इल्ला - अरक्कर्, मुन्नीर, पॆरुम्, पति, वाय् ;
+
+नीळ् - नकर्, नीळ् - ऎरि, वैत्तु - अरुळाय् - ऎऩ्ऱु ; निऩ्ऩै, विण्णोर्,
+
+ताळ् - निलम्, तोय्न्तु, तॊऴुवर्! निऩ्, मूर्त्ति, पल्, कूऱ्ऱिल् - ऒऩ्ऱु,
+
+काणलुम् - आम् - कॊल्, ऎऩ्ऱे ; वैकल्, मालैयुम्, कालैयुम् !
+
+उऩ्ऩै विरुम्पि पक्ति चॆय्तल् आकिय,
+पेण्
+
+नलम् इल्ला
+
+अरक्कर् ......
+
+मुन्नीर पॆरुम्
+
+पति वाय् ...
+.....
+नऱ्कुणम् इल्लात,
+
+राक्षसर्कळुटैय,
+
+कटल् आकिय पॆरु नीर् अरणै उटैय,
+
+पॆरिय मलैयिटत्तिल् उळ्ळ,
+
+नीळ् नकर्
+
+नीळ् ऎरि
+......
+
+वैत्तु अरुळाय्
+
+ऎऩ्ऱु
+
+निऩ्ऩै
+
+विण्णोर्
+
+वैकल्
+......
+
+मालैयुम् कालैयुमे
+
+ताळ् निलम् तोय्न्तु
+
+तॊऴुवर् ....
+
+निऩ् मूर्त्ति .
+पॆरिय लङ्का पुरियिल्,
+
+पॆरिय नॆरुप्पै*,*
+
+वैत्तु अऴित्तु अरुळ वेण्टुम्,
+
+....... ऎऩ्ऱु चॊल्लिप् पिरार्त्तित्तु,
+
+..
+उऩ्ऩै
+
+तेवर्कळ्,
+
+नाळ् तोऱुम्,
+
+इरण्टु चन्तिकळिलुम्,
+
+तङ्कळ् काल्कळ् तरैयिल् पटुम्पटि विऴुन्तु,
+
+वणङ्कुवर्!
+
+अवर्कळ् अप्पटि चॆय्वतु, उऩतु वटिवत्तिऩ्,
+
+पल अम्चङ्कळुळ्,
+
+ऒऩ्ऱैयेऩुम्,
+पल् कूऱ्ऱिल् ........
+
+ऒऩ्ऱु
+
+काणलुम् आम्.......
+पार्क्क वेण्टुम्,
+
+कॊल् ऎऩ्ऱे
+ऎऩ्ऱो (अऩ्ऱु ! )
+
+093 / 100
+
+,
+कण् पोतु चॆय्तु, मालै, नल् नाविल्, कॊळ्ळार् ! अवऩ् मैप् पटिये, निऩैयार्!
+
+कालै, वॆय्योऱ्कु, मुऩ्, ओट्टुक्, कॊटुत्त, कङ्कुल् - कुऱुम्पर्;
+
+मालै, वॆय्योऩ्, पट, वैयकम्, पावुवर्! अऩ्ऩ, कण्टुम्,
+
+कालै, नल् - ञाऩत् - तुऱै, पटिन्तु - आटिक्, कण्, पोतु, चॆय्तु,
+
+मालै, नल् - नाविल् - कॊळ्ळार्! निऩैयार्! - अवऩ्, मैप्, पटिये !
+
+उतयकालत्तिल्,
+कालै
+
+वॆय्योऱ्कु ..... चूर्यऩ् आकिय चक्रवर्त्तिक्कु,
+
+मुऩ्
+ऎतिरिल्,
+
+ओट्टुक्.
+निऱ्क मुटियामल् पुऱम् कॊटुत्तु ओटुतलैच्,
+
+कॊटुत्त ... चॆय्त,
+........
+
+कङ्कुल् .......
+
+कुऱुम्पर् .......
+
+मालै
+......
+इरुळ् आकिय,
+
+चिऱ्ऱरचर्कळ् ;
+
+सायङ्कालत्तिल्,
+
+वॆय्योऩ् चूर्यऩ् आकिय पेररचऩ्,
+
+पट
+
+वैयकम्
+.......
+
+अऴिय ;
+
+..
+ताङ्कळ् उलकम् मुऴुवतुम्,
+
+पावुवर् .....
+.............. परवुवार्कळ्!
+
+अऩ्ऩ
+
+कण्टुम्
+अप्पटिप्पट्ट तऩ्मैयैप्,
+
+पार्त्तिरुन्तुम्;
+
+कालै
+पलर्, कालत्तुक्कु एऱ्ऱपटि,
+
+नल् ञाऩत् ........ नल्ल ञाऩम् आकिय,
+
+तुऱै
+तुऱैयिले,
+
+पटिन्तु आटिक् ..... इऱङ्कि मूऴ्कि (पकवत् पक्ति आकिय वॆळ्ळत्तिल् आऴ्न्तु ईटुपट्टु),
+
+कण्
+पक्तिप् परवचत्ताले, कण्कळै,
+
+पोतु चॆय्तु .... कण्कळै मूटिक् कॊण्टु,
+
+मालै.............. ऎम्पॆरुमाऩै,
+
+नल् नाविल् तङ्कळुटैय नल्ल नाविऩाल्,
+........
+
+कॊळ्ळार् ........ पॆयर् कूऱित् तुतियार्!
+
+अवऩ्.
+...
+..
+अवऩतु,
+
+मैप् पटिये करिय तिरुमेऩियै*,*
+
+निऩैयार्
+......
+
+......... निऩैप्पतुम् चॆय्यार्!
+
+094 / 100
+
+वैतिकरे, मॆय्प् पटियाल् उऩ् तिरु अटि चूटुम्, तकैमैयिऩार् पोलवे, याऩुम् चॊऩ्ऩेऩ् ! अटियेऩ्, मऱ्ऱु यातु ऎऩ्पेऩ्?
+
+मैप्, पटि, मेऩियुम्, चॆम् - तामरैक्, कण्णुम्, वैतिकरे,
+
+मॆय्प्, पटियाल् - उऩ्, तिरु - अटि, चूटुम्, तकैमैयिऩार्;
+
+ऎप्पटि, ऊर्, आ, मिलैक्कक्, कुरुटु - आ, मिलैक्कुम्, ऎऩ्ऩुम् -
+
+अप्पटि,याऩुम्, चॊऩ्ऩेऩ् ! अटियेऩ्, मऱ्ऱु यातु - ऎऩ्पऩे?
+
+नील निऱम् चॆऱिन्त,
+मैप् पटि
+
+मेऩियुम् ........
+तिरुमेऩियैयुम्;
+
+चॆम् तामरैक् ...... चॆन्तामरै पोऩ्ऱ,
+
+HTML .............
+
+उऩ्तिरु अटि
+तिरुक् कण्कळैयुम् उटैय*,*
+
+...... उऩतु तिरुवटित् तामरै मलर्कळै,
+
+वैतिकरे ....
+वैतिकर्कळ् तामे,
+
+मॆय्प् पटियाल् ....... उण्मैयाऩ नॆऱियाल्,
+
+चूटुम्
+तम् तलैक्कु मेल् कॊण्टु वणङ्कुम्पटियाऩ,
+
+तकैमैयिऩार् तऩ्मै उटैयवर्कळ्;
+.....
+
+ऎप्पटि
+ऎप्पटि,
+
+ऊर् आ ....
+वॆळिये मेय्न्तु, मीण्टु *ऊर्* वन्तु चेर्न्त कण्तॆरिन्त पचुक्कळ्,
+
+मिलैक्कक् ............ इटम् अऱिन्तु कऩैक्क,
+
+कुरुटु आ.
+कुरुट्टुप्पचुवुम्,
+
+मिलैक्कुम्
+कूटक् कऩैक्कुम्,
+
+ऎऩ्ऩुम्
+
+अप्पटि ..................... अप्पटिये, याऩुम्
+..... ऎऩ्ऱु उलकम् चॊल्लुमो;
+
+........
+नाऩुम्,
+
+चॊऩ्ऩेऩ् .... उऩ्ऩैत् तुतित्तेऩ् !
+
+अटियेऩ्
+
+ऎऩ्पऩे
+.................अटियवऩाऩ नाऩ्, मऱ्ऱु यातु
+.......
+... वेऱु ऎऩ्ऩ ऎऩ्ऱु,
+
+चॊल्लुवेऩ्? 095/100
+
+नीङ्कुम् विरतत्तै, नल् वीटु चॆय्युम्, माताविऩैप्, पितुवै ; तिरुमालै ; वणङ्कुवऩे!
+
+याताऩुम्-ओर् आक्कैयिल् - पुक्कु ; अङ्कु, आप्पुण्टुम् -आप्पु - अविऴ्न्तुम्,
+
+मूतु - आवियिल् - तटुमाऱुम् - उयिर्, मुऩ्ऩमे ; अतऩाल्,
+
+याताऩुम्, पऱ्ऱि ; नीङ्कुम्, विरतत्तै, नल्, वीटु, चॆय्युम्,
+
+माताविऩैप् ; पितुवै ; तिरुमालै ; वणङ्कुवऩे!
+
+उयिर्
+
+मुऩ्ऩमे
+उयिराऩतु ;
+
+नॆटु नाट्कळाकवे,
+
+तु आवियिल् ......... पऴमैयाऩ पल वकैप् पिऱप्पुक्कळुळ्,
+
+याताऩुम्
+
+ओर् आक्कैयिल्
+एतावतु ,
+
+......
+ऒरु चरीरत्तिल्,
+
+पुक्कु....
+
+अङ्कु .....
+पिरवेचित्तु,
+
+अव् वुटम्पिल्,
+
+आप्पुण्टुम्............. कट्टुप् पट्टु निऩ्ऱुम् ;
+
+आप्पु अविऴ्न्तुम् .... अतऩिटत्तिलिरुन्तु तॊटर्च्चि नीङ्कियुम् ;
+
+तटुमाऱुम्........
+
+अतऩाल्
+
+याताऩुम् पऱ्ऱि
+> > > .......
+
+नीङ्कुम्
+
+विरतत्तै
+निलै माऱि अलैयुम् तऩ्मै उटैयतु !
+
+आतलाल्,
+
+> > > > ऎन्त वितत्तिऩालावतु,
+
+> > > > ऎम्पॆरुमाऩै विट्टु विलकुम्पटियाऩ,
+
+कोट्पाट्टै,
+
+नल् वीटु चॆय्युम् ...... नऩ्ऱाक विटुविक्कक् कटवऩ्
+
+माताविऩैप् .......... ताय् पोऩ्ऱवऩुम् ;
+आऩ*;*
+
+पितुवै .
+...
+तन्तै पोऩ्ऱवऩुम् आऩ,
+
+तिरुमालै .............. श्रीमऩ् नारायणऩै,
+
+वणङ्कुवऩे ...
+.........
+चरणम् अटैन्तु इरुप्पेऩ्!
+
+096 / 100
+
+निऩ्ऩोरै इल्लाय् ! वणङ्कुम् तुऱैकळ्, पिणङ्कुम् चमयम्, अवै अवै तोऱुम् अणङ्कुम्, पल पल आक्कि, निऩ् मूर्त्ति, परप्पि वैत्ताय् ! निऩ् कण् वेट्पै ऎऴुप्पुवऩे!
+
+वणङ्कुम् - तुऱैकळ्, पल, पल - आक्कि ; मति, विकऱ्पाल्,
+
+पिणङ्कुम् - चमयम्, पल, पल - आक्कि ; अवै - अवै, तोऱु
+
+अणङ्कुम्, पल, पल - आक्कि ; निऩ्, मूर्त्ति, परप्पि, वैत्ताय् !
+
+इणङ्कुम् - निऩ्ऩोरै - इल्लाय् ! निऩ्कण्, वेट्पै, ऎऴुविप्पऩ्!
+
+वणङ्कुम्........ तॆय्वत्तै वणङ्कुकिऱ,
+
+तुऱैकळ् ...... वकैकळ्,
+
+पल पल............ पलवऱ्ऱै,
+
+आक्कि
+
+मति
+उण्टाक्कि;
+
+अऱिविऩ्,
+
+विकऱ्पाल् ........ वेऱुपाट्टाल्,
+
+पिणङ्कुम्......... ऒऩ्ऱोटु ऒऩ्ऱु माऱुपटुकिऱ,
+
+चमयम् ............ मतङ्कळ्,
+
+पल पल
+
+आक्कि
+पलवऱ्ऱैयुम्,
+
+उण्टाक्कि;
+...... 2LT;
+
+अवै अवै अन्तन्त मतङ्कळ्,
+....
+
+तोऱु
+तोऱुम्,
+
+अणङ्कुम्........ तॆय्वङ्कळ्,
+
+पल पल
+
+आक्कि
+पऱ्पलवऱ्ऱैयुम्,
+
+उण्टाक्कि;
+............ 2_6687;
+
+निऩ् मूर्त्ति ...... इङ्ङऩम् उऩ् वटिवत्तै,
+
+परप्पि ........... परप्पच् चॆय्तु,
+
+वैत्ताय्
+वैत्तुळ्ळाय्!
+
+निऩ्ऩोरै उऩ्ऩोटु,
+
+इणङ्कुम्
+
+इल्लाय्
+.........
+इणैत्तुच् चॊल्लत्तक्क उऩ् पोल्वारै,
+
+ऎवरैयुम् इल्लातवऩे!
+
+निऩ्कण् ........... 2600LCCш*,*
+उऩ्ऩिटत्तिलेये,
+
+वेट्पै ........... पक्तियै*,*
+
+ऎऴुविप्पऩ्. वळरच् चॆय्वेऩ्!
+........
+
+097/100
+
+तॊल्लै मालैक् कण् आरक् कण्टु ; कऴिवतु ओर् कातल् उऱ्ऱार्क्कुम्, कण्कळ्, तुञ्चुतल्, उण्टो?
+
+ऎऴुवतुम्, मीण्टे, पट्टु, ऎऩै - ऊऴिकळ्, पोय्क्,
+
+कऴिवतुम् - कण्टु, कण्टु - ऎळ्कल् - अल्लाल् ; इमैयोर्कळ्, कुऴाम्
+
+तॊऴुवतुम् - चूऴ्वतुम् - चॆय्, तॊल्लै, मालैक्, कण् - आरक्, कण्टु
+
+कऴिवतु - ओर्, कातल् - उऱ्ऱार्क्कुम्; उण्टो, कण्कळ्, तुञ्चुतले, ?
+
+ऎऴुवतुम्
+
+मीण्टे
+
+पटुवतुम्
+
+पट्टु
+
+ऎऩै ऊऴिकळ्.
+सूर्यऩ् उतिप्पतैयुम्,
+
+मऱुपटि,
+
+अस्तमिप्पतैयुम्,
+
+इङ्ङऩम् निकऴ्न्तु,
+
+ऎत्तऩैयो कालङ्कळ्,
+
+पोय्क् कऴिवतुम् ........... चॆऩ्ऱु कऴिवतैयुम्,
+
+कण्टु कण्टु ..
+पार्त्तुप् पार्त्तु,
+
+ऎळ्कल् अल्लाल् ......
+............. वरुन्तुतले अल्लामल्;
+
+इमैयोर्कळ् कुऴाम् ... तेवर्कळ् कूट्टम्,
+
+तॊऴुवतुम् .....
+वणङ्कुवतैयुम्,
+
+परिवारमाकच् चूऴ्न्तु कॊळ्वतैयुम्,
+
+चॆय्
+... चॆय्यप् पॆऱ्ऱ,
+चूऴ्वतुम् ........
+
+तॊल्लै मालैक् ....... आति अन्तम् इल्लातवऩाऩ तिरुमालै,
+
+कण् आरक् कण्टु ........... कण्कळ् तिरुप्ति अटैय सेवित्तु,
+
+कऴिवतु ओर् कातल्
+.........
+
+उऱ्ऱार्क्कुम्
+अवऩ् पक्कल् मिक्कतॊरु वेट्कैयैप्,
+
+पॊरुन्तिऩवर्क्कुम्,
+
+कण्कळ् तुञ्चुतले ....... कण् उऱक्कम् कॊळ्ळुतल्,
+
+(इल्लै)
+20CLT ....................... 2.0T CLT? (Jim) उण्टो
+
+098/100
+
+तऩ् चार्वु इलात, तऩिप् पॆरु मूर्त्ति, वॆण्णॆय् ऊण् ऎऩुम् ईऩच् चॊल्, मायम्, इमैयोर् तमक्कुम्, चॆव्वे, नॆञ्चाल् निऩैप्पु अरितु !
+
+तुञ्चा, मुऩिवरुम् - अल्लातवरुम् - तॊटर, निऩ्ऱ ;
+
+ऎञ्चाप्, पिऱवि - इटर्क्, कटिवाऩ् ; इमैयोर्, तमक्कुम्,
+
+तऩ्, चार्वु - इलात, तऩिप्, पॆरु, मूर्त्ति, तऩ्, मायम्, चॆव्वे,
+
+नॆञ्चाल्, निऩैप्पु-अरितु !-आल्;वॆण्णॆय्-ऊण्-ऎऩ्ऩुम्-ईऩच्,चॊल्ले!
+
+तुञ्चा
+
+मुऩिवरुम्.............
+
+अल्लातवरुम्
+
+तॊटर
+
+निऩ्ऱ
+
+ऎञ्चाप् पिऱवि
+
+टर्क् .......
+
+कटिवाऩ्
+कण् उऱङ्कुतल् इल्लात,
+
+रिषिकळुम्,
+
+तेवर्कळ् मुतलिय मऱ्ऱैयोरुम्,
+
+पिऩ्पऱ्ऱि वऴिपट,
+
+निऱ्पवऩुम् ;
+
+अटियवर्कळुटैय कणक्कऱ्ऱ पिऱवित्,
+
+तुऩ्पङ्कळैयुम्,
+
+................. CUT;
+पोक्कि अरुळ्पवऩुम्
+
+तऩ् चार्वु इलात ...... तऩ्ऩोटु इणैत्तुच् चॊल्लुम्पटि ओर् उवमै पॆऱात,
+
+तऩिप् पॆरु
+ऒप्पऱ्ऱ चिऱन्त,
+
+मूर्त्ति तऩ् .. ......... स्वरूपत्तै उटैयवऩुमाऩ ऎम्पॆरुमाऩतु
+
+वॆण्णॆय्
+वॆण्णॆय्*,*
+
+ऊण् ऎऩ्ऩुम् ........... .... उणवु आयिऱ्ऱु ऎऩुम्,
+
+ईऩच् चॊल्ले . इऴि चॊल्लुक्कु इटमाऩ,
+
+मायम्
+.......
+
+आच्चरियम् ;
+
+इमैयोर् तमक्कुम् .... मेल् उलकत्तार्क्कुम् ;
+
+चॆव्वे
+नऩ्ऱाक,
+
+नॆञ्चाल् .................... g,
+मऩत्ताल्,
+
+निऩैप्पु अरितु ......
+निऩैप्पतऱ्कुम् अरुमैयाऩतु !
+
+आल्
+(अचैच् चॊल् )
+
+099/100
+
+ञाऩप् पिराऩै अल्लाल्, इल्लै; नाऩ् कण्ट नल्लतुवे !
+
+ईऩच्, चॊल् - आयिऩुम् - आक ! ऎऱि, तिरै, वैयम् - मुऱ्ऱुम्,
+
+एऩत्तु - उरु - आय् - इटन्त, पिराऩ् ; इरुम् - कऱ्पकम् - चेर्*,*
+
+वाऩत्तवर्क्कुम् - अल्लातवर्क्कुम्, मऱ्ऱु - ऎल्ला - अवर्क्कुम्,
+
+ञाऩप्, पिराऩै - अल्लाल् - इल्लै ; नाऩ्, कण्ट, नल्लतुवे!
+
+ईऩच् चॊल् ............. ऎऩ्ऩुटैय सित्तान्तम्, चिलरुक्कु इऴि चॊल्,
+
+आयिऩुम् आक
+आयिऩुम् आकुक!
+
+ऎऱि तिरै ............ वीचुकिऱ अलैकळै उटैय,
+
+वैयम् मुऱ्ऱुम् ........
+
+एऩत्तु उरु आय्
+.........
+
+इटन्त
+
+पिराऩ्
+पिरळय वॆळ्ळत्तिल् आऴ्न्त पूमि मुऴुवतैयुम्,
+
+वराह मूर्त्तियाय्*,*
+
+कोट्टाल् कुत्ति ऎटुत्तु वन्त,
+
+...
+तलैवऩुम्;
+
+इरुम् कऱ्पकम् चेर् ..... पॆरिय कल्प विरुक्षङ्कळ् पॊरुन्तिय*,*
+
+वाऩत्तवर्क्कुम् ......... स्वर्क्क लोकत्तिल् उळ्ळ तेवर्कट्कुम्;
+
+अल्लातवर्क्कुम् ......... अवर्कळ् अल्लात मऩितर्कळुक्कुम् ;
+
+मऱ्ऱु ...
+मऱ्ऱुम् उळ्ळ,
+
+ऎल्ला अवर्क्कुम् ........ नाकर् मुतलियोर्क्कुम् ;
+
+ञाऩप्
+
+पिराऩै अल्लाल्
+.......
+
+नाऩ् कण्ट
+अऱिवैक् कॊटुक्किऱ,
+
+तलैवऩुम् आकिय ऎम्पॆरुमाऩै अऩ्ऱि,
+
+नाऩ् अऱिन्त,
+
+नल्लतुवे
+नऱ्पॊरुळ्,
+
+इल्लै.
+वेऱु इल्लै!
+
+100/100
+
+कुरुकूर् नकराऩ् माऱऩ्, विण्णप्पम् चॆय्त इन्नूऱुम् वल्लार्, पॊय् निलत्तु अऴुन्तार्!
+
+नल्लार्, नविल्, कुरुकूर्, नकराऩ् ; तिरुमाल्, तिरुप्पेर्,
+
+वल्लार् - अटिक्, कण्णि, चूटिय ; माऱऩ्, विण्णप्पम् - चॆय्त,
+
+चॊल् - आर्, तॊटैयल् - इन्, नूऱुम्, वल्लार् ; अऴुन्तार्, पिऱप्पु - आम्,
+
+पॊल्ला, वरु, विऩै ; माय, वल्, चेऱ्ऱु - अळ्ळल्, पॊय्, निलत्तु
+
+अऴुन्तार्!
+
+नल्लार् ........... नल्ल कुणङ्कळैयुम्, नल्ल कारियङ्कळैयुमुटैय महाऩ्कळ्,
+
+नविल्
+पुकऴ्न्तु कूऱप् पॆऱ्ऱ,
+
+कुरुकूर् नकराऩ् .... तिरुक् कुरुकूर् ऎऩुम् तिरुप्पतियिल् तिरु अवतरित्तवरुम्,
+
+तिरु माल्
+......... लक्ष्मीपतियाऩ ऎम्पॆरुमाऩतु,
+
+तिरुप् पेर् .............. तिरुनामङ्कळैप्*,*
+
+वल्लार् ......
+पयिऩ्ऱवराऩ अटियार्कळुटैय,
+
+अटिक् कण्णि ......... तिरुवटिकळ् आकिऱ पूमालैयै,
+
+चूटिय
+
+माऱऩ्
+तमतु मुटिक्कु अणियाकक् कॊण्टवरुमाऩ,
+
+नम्माऴ्वार्,
+
+विण्णप्पम् ........... पकवत् सन्निताऩत्तिले विक्ञापऩम्,
+
+चॆय्त
+चॆय्त,
+
+............. चॊऱ्कळैक् कॊण्टु तॊटुक्कप्पट्ट,
+चॊल् आर् ...
+
+तॊटैयल् ...... मालै वटिवमाऩ
+
+इन् नूऱुम् ......
+इन्त *नूऱु* पाचुरङ्कळैयुम्,
+
+वल्लार् .
+
+पिऱप्पु आम्......
+कऱ्ऱु वल्लवर्कळ्,
+
+OUTOT........
+........... कॊटियवै आऩतुम्,
+सम्सारत्तिऱ्कुक् कारणमुम् कारियमुम् आऩतुम्,
+
+अरु विऩै ......
+पोक्क मुटियातऩवायुम् आऩ,
+
+माय
+आच्चरियकरमाऩ,
+
+वल् चेऱ्ऱु ............ कॊटिय चेऱ्ऱिऩ्,
+
+अळ्ळल्
+अटर्त्तियै उटैयतुम् आऩ,
+
+पॊय् निलत्तु
+पॊय् आकिय पिरक्रुति मण्टलत्तिल्,
+
+अऴुन्तार्
+अऴुन्त माट्टार्कळ् ( मुक्तराकप् पॆऱुवार्कळ् ) !
+
+**
+**
+
+तिरुविरुत्तम् मुऱ्ऱुम्
+
+**
+</details>
 
 ## ००१ पॊय् न्निन्ऱ
 
