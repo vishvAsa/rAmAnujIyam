@@ -50,9 +50,13 @@ title = "०७ इतिहासागमाः"
 
 इति ।  
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विश्वास-टिप्पनी</summary>
 
 श्रीवैष्णवैर् बहूदाहृतम् अपि न दृश्यते सद्यस्तनेषु ग्रन्थेषु। 
+</details>
+
 </details>
 
 
@@ -75,9 +79,13 @@ title = "०७ इतिहासागमाः"
 
 इति ।  
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विश्वास-टिप्पनी</summary>
 
 ग्रन्थोऽयं नोपलभ्यते। किन्त्व् अत्रोक्तो न्यायः सङ्गच्छते।
+</details>
+
 </details>
 
 
@@ -104,12 +112,21 @@ title = "०७ इतिहासागमाः"
 मादृशां सततं द्विज ॥  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Seeing a person whose arm is marked with the discus, if someone does not bow to him, then after obtaining a hundred births in animal-wombs, he is born as a worm in excrement.
+</details>
+
 <details><summary>मूलम्</summary>
 
 नारदोऽहमनुप्राप्तस्  
 त्वद्**दर्शन**कुतूहलात्।  
 प्रभवो भगवद्भक्ता  
 मादृशां सततं द्विज ॥
+</details>
+
 </details>
 
 
@@ -121,16 +138,28 @@ title = "०७ इतिहासागमाः"
 चण्डालोऽपि यदृच्छया ॥+++(5)+++  
 </details>
 
+<details><summary>सर्वा अवतारिकाः</summary>
+
 <details><summary>विषयः</summary>
 
 भागवतः, भागवत-कैङ्कर्यम्
 </details>
 
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+In the Brahma-vaivarta-purana: Whoever constantly reviles a mortal whose arm is marked with the discus goes to terrible hell until the dissolution of the created world.
+</details>
 
 <details><summary>मूलम्</summary>
 
 **स्मृतस्** संभाषितो वाऽपि **पूजितो** वा द्विजोत्तम ।  
 **पुनाति** भगवद्भक्तश्चण्डालोऽपि यदृच्छया ॥
+</details>
+
 </details>
 
 

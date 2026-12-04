@@ -8,15 +8,28 @@ title = "१० पृथिवीनिरूपणम्"
 ४६. अप्-पृथिव्योर् मध्यमावस्था-विशिष्टं द्रव्यं **गन्ध-तन्मात्रम्** ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>शिवप्रसादः (हिं)</summary>
 
 अनुवाद – जल के पृथिवी रूप से परिणत होने के पूर्व दोनों के बीच में जी एक सूक्ष्मावस्था होती है, उस अवस्था से विशिष्ट जो द्रव्य होता है, उसे गन्धतन्मात्रा कहते हैं ।
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+46. From that arise the waters. The characteristics of water include possessing cold touch and, while being odorless, possessing a distinctive taste. Although water is by nature white, sweet, and cool, diversity of color, taste, and touch is superimposed upon it because of differences in association with its substrata and other things. It occurs in many forms, such as oceans and rivers. It possesses sound, touch, form, and taste, and is the cause of sprinkling, cohesion, and similar functions.
+</details>
 
 <details><summary>मूलम्</summary>
 
 ४६. अप्पृथिव्योर्मध्यमावस्थाविशिष्टं द्रव्यं गन्धतन्मात्रम् ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+46. From that taste-*tanmātra*, water is produced. Possession of cold touch, absence of smell, and possession of a distinctive taste are characteristics of water. Although its natural condition is white, sweet, and cold, differences in association with a receptacle and other substances produce diverse appearances of color, taste, and touch. It has many forms, such as the ocean and rivers. It possesses sound, touch, form, and taste. It causes sprinkling, moistening, cohesion, and similar effects.
+</details>
+
 </details>
 
 
@@ -33,6 +46,8 @@ title = "१० पृथिवीनिरूपणम्"
 मृत्-पाषाणान्नौषधादि-बहु-प्रकारवती  
 शब्द-स्पर्श-रूप-रस-गन्ध-गुणका धारण-हेतुश् च ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
@@ -58,6 +73,10 @@ title = "१० पृथिवीनिरूपणम्"
 अशीत स्पर्श वाली होती है । उसमें अनुष्ण तेज एवं जल आदि के संसर्ग से पृथिवी कहीं- क्योंकि जल एवं धूप इत्यादि के संसर्ग के होने अन्यथा नहीं । 'यत् कृष्णं तदन्नस्य' इस श्रुति
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+47. The substance possessing the intermediate condition between water and earth is the smell-*tanmātra* (*gandha-tanmātra*).
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -65,9 +84,16 @@ title = "१० पृथिवीनिरूपणम्"
 मृत्पाषाणान्नौषधादिबहुप्रकारवती शब्दस्पर्शरूपरसगन्धगुणका धारणहेतुश्च ।
 </details>
 
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+47. The substance occupying the intermediate state between water and earth is the smell-*tanmātra*.
+</details>
+
 <details><summary>वासुदेवः</summary>
 
 **सुरभिर् इति** । स्वभावत इत्यादिः । **विचित्र-रसा चेति** । क्वचिद् द्रवत्वोपलम्भो ऽपि सलिलातपादि-योगाद् एव । **तद्-गुणत्वाद् इति** । तस्याः पृथिव्या गुणो नील-वर्णस् तद्-विशिष्टत्वात् । **तद्-अवस्थेति** । तमसः प्रकृति-विशेषावस्थत्वेन वायु-पर्यन्तेषु प्राकृत-पदार्थेषु रूपाभावेन तोय-तेजसोर् नील-रूपाभावेन च पारिशेष्यात् पार्थिवत्वं सिद्धम् । प्रयोगश् च - तमो द्रव्यं पार्थिवं च । अबाधित-नीलादि-प्रत्यय-विषयत्वात् । घटादिवत् । न च रूपि-प्रत्यक्षे आलोक-सहकृत-चक्षुषः कारणत्व-दर्शनात् तमः-प्रत्यक्षे तद्-अभावान् न तमसो रूपि-द्रव्यत्वम् इति वाच्यम् । न हि यत् क्वचिद् यद्-अपेक्षं तत् सर्वत्र तद्-अपेक्षम् इति नियमः । स्वेदादि-शैत्य-ग्रहे वायु-सापेक्षस्य स्पर्शनस्यौष्ण्य-ग्रहे तद्-अभाव-सापेक्षत्वात् । **आलोक-अभाव-मात्रम् इति** । काश्यपीयानाम् अयं पक्षः परंतु स न संभवति । तथा सत्यन्धस्योलूकादीनां चा ऽऽलोक-सत्त्व एवान्धकार-प्रतीतिर् जायते सा न स्यात् । अभावस्य प्राङ्-निरस्तत्वाच् च । अभाव-स्वरूपत्वे गाढत्व-विरलत्वाद्य्-अनुपपत्तेश् च । तमः ससर्ज भगवान् इति श्रुति-विरोधश् च । एतेन रूप-दर्शनाभाव-मात्रं तम इत्य् अपि निरस्तम् । 
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -77,6 +103,8 @@ title = "१० पृथिवीनिरूपणम्"
 न द्रव्यान्तरम्  
 इत्य्-आदि-पक्षा निरस्ताः ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>अण्णङ्गराचार्यः</summary>
  
@@ -95,7 +123,6 @@ title = "१० पृथिवीनिरूपणम्"
 अत एव तम प्रकाश का अभावमात्र है,  
 तम को इत्यादि पक्षों का खण्डन उपर्युक्त प्रतिपादन से हो ही गया । 
 </details>
-
 
 <details><summary>शिवप्रसादः (हिं) - टिप्पनी</summary>
 
@@ -142,6 +169,10 @@ title = "१० पृथिवीनिरूपणम्"
 'तमः ससर्ज भगवान्' इत्यादि शास्त्र बतलाते हैं कि श्रीभगवान् ने अन्धकार की सृष्टि की । अन्धकार परमात्मा का शरीर है । इन वाक्यों से होने वाला शब्दबोध तभी प्रमात्व को प्राप्त कर विजयी होगा, यदि अन्धकार द्रव्य हो; क्योंकि द्रव्य की ही सृष्टि होती है तथा द्रव्य ही शरीर बन सकता है । अनुभवा- नुसार यह मानना चाहिए कि आलोक रहित चक्षु अन्धकार द्रव्य को उसी प्रकार प्रत्यक्ष करा देता है, जिस प्रकार आलोकाभाव को प्रत्यक्ष करा देता है ।
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+48. From it arises earth. The characteristics of earth include possessing a distinctive smell and, while possessing taste, possessing a distinctive touch. Earth is naturally fragrant, sweet, may possess dark and other colors, and has a touch that is intrinsically neither hot nor cold. Because of differences produced by cooking or transformation, it assumes many different colors and tastes. It assists by nourishing the mind and the olfactory sense. It exists in many forms, such as clay, stone, food, and medicinal plants. It possesses the five qualities sound, touch, form, taste, and smell, and serves as a basis of support.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -149,7 +180,14 @@ title = "१० पृथिवीनिरूपणम्"
 अत एव आलोकाभावमात्रं तमः, न द्रव्यान्तरमित्यादिपक्षा निरस्ताः ।
 </details>
 
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+48. From the smell-*tanmātra*, earth is produced. Possession of a distinctive smell and, together with taste, possession of a distinctive touch are characteristics of earth. It may be fragrant, sweet, dark-colored and so on. Its inherent touch is neither hot nor cold. Through differences produced by cooking and other transformations it acquires many different colors and tastes. It benefits the mind and the olfactory organ by nourishing them. It occurs in many varieties such as clay, stone, food, herbs, plants, and creepers. It possesses all five qualities - sound, touch, form, taste, and smell - and is a cause of support.
+</details>
+
 <details><summary>वासुदेवः</summary>
 
 **द्रव्यान्तरम् इति** । कौमारिलैर् अङ्गीकृतो ऽयं पक्षः । स च **गौरवाद् एव निरस्तः । इत्यादीति** । आदिना नील-गुण-मात्रं तम इति पक्ष-संग्रहः । अयं च पक्षो नीलम् इति धर्मितया स्फुरणान् निराधार-नैल्योपलम्भायोगाच् च निरस्तः । न च तमसः पार्थिवत्वे तस्य तेजोगत्य्-आगत्य्-अनुविधानं कथम् इति वाच्यम् । यथा-दृष्टि-स्वभाव-व्यवस्थापनात् । यथा ऽयस्कान्त-स्थिति-गत्य्-अनुविधानं पृथग्-द्रव्यस्याप्य् अयसो दृश्यते तद्वत् । न च तमसः पार्थिवत्वे तद्-व्यवहितस्य प्रकाशस्थस्य घटादेः कथं प्रत्यक्षम् इति वाच्यम् । जलादेर् इव तमसः स्वभावाद् एव दृग्-गतेर् अविरुद्धत्वात् ।
+</details>
+
 </details>

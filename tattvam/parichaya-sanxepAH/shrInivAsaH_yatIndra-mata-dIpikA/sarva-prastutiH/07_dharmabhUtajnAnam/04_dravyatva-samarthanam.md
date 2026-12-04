@@ -28,6 +28,8 @@ title = "०४ द्रव्यत्व-समर्थनम्"
 इति ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>अण्णङ्गराचार्यः</summary>
 
 आत्माश्रितस्वभावत्वे ज्ञानस्यात्मनोऽन्यत्र वृत्तिः कथमित्यत्राह **'स्वाश्रयादि**ति । स्वाश्रयमपरित्यज्यैव विकासशक्त्या बहिः प्रसरणं प्रभाया इव ज्ञानस्य सम्भवतीत्यर्थः । 
@@ -145,10 +147,19 @@ title = "०४ द्रव्यत्व-समर्थनम्"
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+9. Since knowledge possesses states of contraction and expansion, it is also a substance. One should not object that knowledge, being a quality of the self, cannot itself be a substance. Just as radiance may be both substance and quality, there is no contradiction in one and the same thing possessing both statuses. The definition of substance is “that which serves as the substratum of states.” Moreover, like radiance, knowledge may extend beyond the location of its own substratum. Inferential formulations are as follows: “Cognition, though functioning as a quality, is a substance, because it possesses expansion and similar states, like radiance”; and “Knowledge is a substance because, apart from conjunction and unseen merit, it is a cause of mental impression (*bhāvanā*), like the self.” 10.
+</details>
 
 <details><summary>मूलम्</summary>
 
 ९. यतः सङ्कोचविकासावस्थावत्, अतो द्रव्यमपि भवति । आत्मगुणभूतस्य ज्ञानस्य द्रव्यत्वं कथमिति न शङ्कनीयम् । प्रभावत् एकस्यैव द्रव्यत्वगुण-त्वयोर्विरोधाभावात् । अवस्थाश्रयो द्रव्यमिति द्रव्यलक्षणम् । स्वाश्रयादन्यत्र वर्तमानत्वमपि प्रभावत् एवोपपद्यते । प्रयोगश्च – “गुणभूता बुद्धिर्द्रव्यम्, प्रसरणादिमत्त्वात् प्रभावत्” । “ज्ञानं द्रव्यम्, संयोगादृष्टान्यत्वे सति भावनाकारणत्वात्, आत्मवत्” इति ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+9. Since knowledge undergoes states of contraction and expansion, it is also a substance. One need not object that knowledge cannot be a substance because it is a quality of the self. Radiance provides the model: the same entity can be both a substance and a quality without contradiction. A substance is that which serves as the locus of different states. Moreover, like radiance, knowledge can extend beyond the immediate location of the entity in which it inheres. This is supported by inferences such as: (1) cognition, though serving as a quality, is a substance because it possesses expansion and other states, like radiance; and (2) knowledge is a substance because, apart from conjunction and unseen causal factors, it serves as a cause of mental impressions, like the self.
 </details>
 
 <details><summary>वासुदेवः</summary>
@@ -163,6 +174,8 @@ title = "०४ द्रव्यत्व-समर्थनम्"
 एवं च केचिद् द्रव्यात्मक-गुणाः, केचित् केवल-गुणा इति द्विविधा गुणाः । पूर्वे ज्ञानादयः । उत्तरे सत्त्व-रजः प्रभृतय इति बोध्यम् । **अनन्तोति** । अत्र च ज्ञाननिष्ठो वेगातिशयः कारणम् । इष्टं च विचित्रवेगित्वं नायनतापनादिमहसाम् । तच् च काष्ठाप्राप्तं युगपत् त्रिचतुरक्षणेन वा विश्वम् आस्कन्दते ।
 </details>
 
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 १०. मुक्त-ज्ञानस्य युगपद् अनन्त-देह-संयोगो  
@@ -170,15 +183,28 @@ title = "०४ द्रव्यत्व-समर्थनम्"
 </details>
 
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>शिवप्रसादः (हिं)</summary>
 
 जिस प्रकार नेत्र तथा सूर्य के तेज का समकाल में ही अनन्त देश से सम्बन्ध होता है, उसी प्रकार मुक्त जीव के ज्ञान का संबन्ध समकाल में ही अनन्त देश से होता है ।
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+The knowledge of a liberated self can simultaneously be connected with infinitely many bodies, just as the rays proceeding from an eye, the sun, and similar luminous sources can extend widely.
+</details>
 
 <details><summary>मूलम्</summary>
 
 १०. मुक्तज्ञानस्य युगपदनन्तदेहसंयोगो नयनसूर्यादितेजोवत् सम्भवति ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+10. Like rays extending from the eye, the sun, and similar sources, the knowledge of a liberated self is capable of being connected simultaneously with infinitely many bodies.
+</details>
+
 </details>
 
 

@@ -1,15 +1,7 @@
 +++
 title = "लक्ष्म्युपायत्वदीपः"
+proofreader = [ "Gemini 4 Hydrogen", "Gemini 4 Neon",]
 +++
-<details><summary>LLM proofreading state</summary>
-
-- **Model / updated:** Gemini 4 Hydrogen + Gemini 3 Flash Preview, 2026-12-02
-- **Scope & progress:**
-  - **Done:** Ran `ocr_helper.fix_gemini_flash_errors`; fixed Sanskrit OCR artifacts; restored `[[P99]]` from PDF p.127 and removed duplicate `[[P150]]`/`[[P202]]`; stripped running page headers; ran `hyphene` on pure Sanskrit `ल.उ.दी`/`मङ्गलम्` blocks; transliterated all Tamil script spans to Devanagari (`aksharamukha_helper.transliterate_tamil` + `manipravaalify`); repaired 43 mixed `ल.क.` pages against the PDF scans via `doc_curation.pdf.ocr.gemini_repair` (`gemini-3-flash-preview` / `gemini-3.5-flash`); uploaded PDF to `shrI-vaiShNava-tattva-granthAH` on Archive.org and submitted catalog row 300 replacement (`Pending="replace"`).
-  - **Remaining (52 pages):** ['P98', 'P100', 'P109', 'P112', 'P113', 'P118', 'P119', 'P123', 'P124', 'P126', 'P127', 'P128', 'P129', 'P130', 'P131', 'P132', 'P133', 'P134', 'P135', 'P137', 'P138', 'P139', 'P141', 'P142', 'P143', 'P144', 'P145', 'P146', 'P148', 'P149', 'P152', 'P153', 'P154', 'P155', 'P157', 'P159', 'P161', 'P177', 'P179', 'P180', 'P181', 'P185', 'P191', 'P192', 'P193', 'P199', 'P203', 'P216', 'P220', 'P222', 'P224', 'P236'] still contain 2019 Drive OCR corruption (`gemini-3-flash` hit daily Free Tier 20 RPD limit across `vv`/`sb`/`kv`/`dokania_mohita_pro`, resetting at `00:00 PT` / `13:30 IST`). Resume via `doc_curation.pdf.ocr.gemini_repair` (checkpoint `/tmp/opencode/laxmy_gemini_repair.jsonl`), then remove this state block and add `proofreader` metadata.
-- **Source & offsets:** `/media/vvasuki/vData/text/granthasangrahaH/AgamaH/vaiShNavaH/shrIvaiShNavaH/parAkAla-svAmI/shrInivAsa_laxmy-upAyatva-dIpaH_shrIvatsAnkAchArya_ta.pdf` (272 PDF pages); `pdf_page = printed_page + 28` for Arabic pages `1..243` (`Pxxiv`=26, `Pxxv`=27).
-</details>
-
 [[Pi]]
 
 ॥ श्रीर् अस्तु ॥
@@ -381,53 +373,312 @@ Swami's taniyan is as follows—
 
 श्रीः
 
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 श्री-हयग्रीवाय नमः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Śrī. Homage to Śrī Hayagrīva.
+</details>
+
+<details><summary>मूलम्</summary>
+
+श्री-हयग्रीवाय नमः ।
+</details>
+
+</details>
 
 ### लक्ष्म्य्-उपायत्व-दीपः
 
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 श्रीमते रामानुजाय नमः ।  
-श्रीमते निगमान्त-महादेशिकाय नमः ॥  
+श्रीमते निगमान्त-महादेशिकाय नमः ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Homage to the venerable Rāmānuja. Homage to the venerable Nigamānta Mahādeśika.
+</details>
+
+<details><summary>मूलम्</summary>
+
+श्रीमते रामानुजाय नमः ।  
+श्रीमते निगमान्त-महादेशिकाय नमः ॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 श्रीमते परकाल-संयमीन्द्र-महादेशिकाय नमः ।  
 श्रीमते श्रीनिवास-परकाल-महादेशिकाय नमः ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Homage to the venerable Parakāla Saṃyamīndra Mahādeśika. Homage to the venerable Śrīnivāsa Parakāla Mahādeśika.
+
+Opening verses
+</details>
+
+<details><summary>मूलम्</summary>
+
+श्रीमते परकाल-संयमीन्द्र-महादेशिकाय नमः ।  
+श्रीमते श्रीनिवास-परकाल-महादेशिकाय नमः ॥
+</details>
+
+</details>
 
 #### लक्ष्म्य्-उपायत्व-दीपः (ल. उ. दी)
 
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 > उपायत्वम् उपेयत्वम् इव व्यासज्य-वृत्तिकम् ।  
 > ययोर् एकं विजयते दिव्यौ तौ दम्पती श्रये ॥ १ ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+1. I take refuge in that divine couple whose being the means, like their being the goal, triumphs as a single property jointly residing in both.
+</details>
+
+<details><summary>मूलम्</summary>
+
+> उपायत्वम् उपेयत्वम् इव व्यासज्य-वृत्तिकम् ।  
+> ययोर् एकं विजयते दिव्यौ तौ दम्पती श्रये ॥ १ ॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > वेदान्त-द्वय-सारार्थो विदितो यत्-प्रसादतः ।  
 > परकाल-गुरोस् तस्य पदाब्जं शरणं भजे ॥ २ ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+2. I seek refuge at the lotus feet of that Parakāla teacher, through whose grace the essential meaning of the two Vedāntas became known to me.
+</details>
+
+<details><summary>मूलम्</summary>
+
+> वेदान्त-द्वय-सारार्थो विदितो यत्-प्रसादतः ।  
+> परकाल-गुरोस् तस्य पदाब्जं शरणं भजे ॥ २ ॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > श्री-श्रीशयोः पदाम्भोजे येन न्यस्त-भरो ऽस्म्य् अहम् ।  
 > तस्य तात-गुरोः पाद-पद्मं शरणम् आश्रये ॥ ३ ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+3. I take refuge at the lotus feet of that father and teacher by whom my burden was deposited at the lotus feet of Śrī and the Lord of Śrī.
+</details>
+
+<details><summary>मूलम्</summary>
+
+> श्री-श्रीशयोः पदाम्भोजे येन न्यस्त-भरो ऽस्म्य् अहम् ।  
+> तस्य तात-गुरोः पाद-पद्मं शरणम् आश्रये ॥ ३ ॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > निगमान्त-गुरुर् भास्वान् निखिलार्थ-प्रकाशकः ।  
 > हृदये मे ऽस्तु सततं यस्योदय-हतं तमः ॥ ४ ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+4. May the sun that is Nigamānta Guru, illuminating every meaning and destroying darkness by his rising, dwell forever in my heart. [Reading: əनɝखिलाHर्थप्रकाशिकः.]
+</details>
+
+<details><summary>मूलम्</summary>
+
+> निगमान्त-गुरुर् भास्वान् निखिलार्थ-प्रकाशकः ।  
+> हृदये मे ऽस्तु सततं यस्योदय-हतं तमः ॥ ४ ॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > रामानुज-गुरुं नत्वा तद्-गुरूंश् च अखिलान् अपि ।  
 > कैङ्कर्यं वाचिकं किञ्चित् कलये कलुषापहम् ॥ ५ ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+5. Having bowed to the teacher Rāmānuja and all his teachers, I undertake a little service through speech that removes impurity.
+</details>
+
+<details><summary>मूलम्</summary>
+
+> रामानुज-गुरुं नत्वा तद्-गुरूंश् च अखिलान् अपि ।  
+> कैङ्कर्यं वाचिकं किञ्चित् कलये कलुषापहम् ॥ ५ ॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > लक्ष्म्याः पुरुषकारत्व-मात्रं न उपायता भवेत् ।  
 > इति केचित् प्रभाषन्ते परास्तन् न तु सांप्रतम् ॥ ६ ॥
+</details>
 
----
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+6. Some maintain that Lakṣmī has only the role of intercessor and is not the means. But that assertion of our opponents is not sound.
+</details>
+
+<details><summary>मूलम्</summary>
+
+> लक्ष्म्याः पुरुषकारत्व-मात्रं न उपायता भवेत् ।  
+> इति केचित् प्रभाषन्ते परास्तन् न तु सांप्रतम् ॥ ६ ॥
+</details>
+
+</details>
 
 #### लक्ष्मी कटाक्षम् ऎऩ्ऩुम् उरैयुडऩ् (लक्ष्मीकटाक्षोरै / ल. क)
 
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 > सर्व-शास्त्रार्थ-निष्णाताः परकाल-गुरूत्तमाः ।  
 > लक्ष्म्य्-उपायत्व-दीपेन विश्व-व्याप्तं घनं तमः ॥ १ ॥
+</details>
 
-> न्यवर्तयन् महात्मानः ते के? क्व अहम् च मन्द-धीः ।  
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+The commentator’s invocation
+
+1. May the excellent Parakāla teachers, thoroughly versed in the meaning of all scriptures, dispel this dense darkness with the Lamp on Lakṣmī’s Being the Means. [Reading: गुरूत्तिमाः for पुरूत्तिमाः; ध्वस्यɞन्त्वमं understood.]
+</details>
+
+<details><summary>मूलम्</summary>
+
+> सर्व-शास्त्रार्थ-निष्णाताः परकाल-गुरूत्तमाः ।  
+> लक्ष्म्य्-उपायत्व-दीपेन विश्व-व्याप्तं घनं तमः ॥ १ ॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+> न्यवर्तयन् महात्मानः ते के?
+
+क्व अहम् च मन्द-धीः ।  
 > तथापि श्री-यति-श्रेष्ठ-परकालाज्ञयाधुना ॥ २ ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+2. Who are those great souls who refuted it, and who am I, of dull understanding? Nevertheless, now, at the command of the illustrious Parakāla, foremost of ascetics,
+</details>
+
+<details><summary>मूलम्</summary>
+
+> न्यवर्तयन् महात्मानः ते के?
+
+क्व अहम् च मन्द-धीः ।  
+> तथापि श्री-यति-श्रेष्ठ-परकालाज्ञयाधुना ॥ २ ॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > परकाल-यतीशानारोपितस्य प्रभावतः ।  
 > लक्ष्म्य्-उपायत्व-दीपस्य व्याख्यां लक्ष्मी-कटाक्षणात् ॥ ३ ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+3. through the power of the Lamp on Lakṣmī’s Being the Means, established by the lord of Parakāla ascetics, and through Lakṣmī’s gracious glance, [I undertake] its explanation.
+</details>
+
+<details><summary>मूलम्</summary>
+
+> परकाल-यतीशानारोपितस्य प्रभावतः ।  
+> लक्ष्म्य्-उपायत्व-दीपस्य व्याख्यां लक्ष्मी-कटाक्षणात् ॥ ३ ॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > श्रीरङ्ग-लक्ष्मणाभिख्य-यतीश्वर-पदाश्रयः ।  
 > श्री-वीरराघवाचार्य-शिष्यः कौशिक-वंशजः ॥ ४ ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+4. Taking refuge at the feet of the lord of ascetics named Śrīraṅga Lakṣmaṇa, a disciple of Śrī Vīrarāghavācārya, born in the Kauśika lineage,
+</details>
+
+<details><summary>मूलम्</summary>
+
+> श्रीरङ्ग-लक्ष्मणाभिख्य-यतीश्वर-पदाश्रयः ।  
+> श्री-वीरराघवाचार्य-शिष्यः कौशिक-वंशजः ॥ ४ ॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > श्री-वासुदेवार्य-सूनुः श्रीवत्साङ्को ऽनुवादनम् ।  
 > तनोति, महताम् आज्ञां शिरसा धारयन् शुभाम् ॥ ५ ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+5. Śrīvatsāṅka, son of Śrī Vāsudeva [Ārya; name uncertain], sets forth the exposition, bearing upon his head the auspicious command of the great ones.
+</details>
+
+<details><summary>मूलम्</summary>
+
+> श्री-वासुदेवार्य-सूनुः श्रीवत्साङ्को ऽनुवादनम् ।  
+> तनोति, महताम् आज्ञां शिरसा धारयन् शुभाम् ॥ ५ ॥
+</details>
+
+<details><summary>लक्ष्मी-कटाक्षम् (श्रीवत्साङ्काचार्यः)</summary>
 
 1. ऎम्बॆरुमाऩ् तिरुवडिगळै ऎम्बॆरुमाऩे ऎप्पडि उपायमाग इरुक्किऱारो अदेबोल् पॆरियबिराट्टियारुम् उपायमागुम् निलै इव्विरुवरिडमुम् सेर्न्देयिरुक्किऱदु. अत्तगैय तिव्य दम्पतिगळाऩ ऎम्बॆरुमाऩैयुम् पॆरियबिराट्टियारैयुम् अडियेऩ् सरणमागप् पऱ्ऱुगिऱेऩ्.
 
@@ -444,26 +695,130 @@ Swami's taniyan is as follows—
 5. श्रीबगवत् रामानुजरैयुम्, अवरदु आचार्यर्गळाऩ श्रीबॆरियनम्बि मुदल् ऎम्बॆरुमाऩ् वरैयिलुमुळ्ळ ऎल्लोर्गळैयुम् वणङ्गि - पिऱमदत्तिऩराल् कलक्कमुऱ्ऱ नम् प्रासीऩ सम्ब्रदायत्तैत् तॆळिवाक्क वायाल् ओदक्कूडिय नूलागिय ऒरु सिऱु कैङ्कर्यत्तै अडियेऩ् सॆय्गिऱेऩ्.
 
 6. “पॆरियबिराट्टिक्कु - नम्मैप्पऱ्ऱि ऎम्बॆरुमाऩिडम् परिन्दु पेसि अनुकूलिप्पदु मट्टुमे उण्डु. ऎम्बॆरुमाऩैप्पोल् मोक्षत्तिऱ्कु उपायमागुम् निलै किडैयादु" ऎऩ्ऱु ऒरु सिलर् कूऱुगिऩ्ऱऩर्. अदु नेरिल्लै.
+</details>
 
----
+</details>
 
-(S.3) "[[ain q4|वेदाहमेतं पुरुषं महान्तम्]]", "आत्मा वा अरे द्रष्टव्यः श्रोतव्यो मन्तव्यो निदिध्यासितव्यः”, “यो ब्रह्माणम् विदधाति पूर्वं यो वै वेदांश् च प्रहिणोति [[तस्मौ तरह|तस्मै तां ह]] देवम् आत्म-बुद्धि-प्रसादम् मुमुक्षुर् वै शरणम् अहम् प्रपद्ये" इत्य् आदिभिः न्यासोपासन-विषयत्वेन प्रतिपन्नस्य ब्रह्मणो लक्षणं "यतो वा इमानि भूतानि जायन्ते ।  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+(ल.उ.दी) “ब्रह्मविद् आप्नोति परम्”, “तम् एवं विद्वान् अमृत इह भवति”, “आत्मा वा अरे द्रष्टव्यः श्रोतव्यो मन्तव्यो निदिध्यासितव्यः”, “यो ब्रह्माणम् विदधाति पूर्वं यो वै वेदांश् च प्रहिणोति तस्मै तꣳ ह देवम् आत्म-बुद्धि-प्रसादम् मुमुक्षुर् वै शरणम् अहम् प्रपद्ये” इत्य् आदिभिः न्यासोपासन-विषयत्वेन प्रतिपन्नस्य ब्रह्मणो लक्षणं “यतो वा इमानि भूतानि जायन्ते ।  
 येन जातानि जीवन्ति ।  
-यत् प्रयन्त्य्-अभिसंविशन्ति ।", "सद् एव सोम्येदम् अग्र आसीत् एकम् एवाद्वितीयं", "आत्मा वा इदम् एक एकाग्र आसीत्, एको ह वै नारायण आसीन् न ब्रह्मा न ईशा नो नेमे द्यावापृथिवी" इत्य्-आदिभिः जगज्-जन्मादि-कारणत्वं प्रतिपादितं तच् च
+यत् प्रयन्त्य्-अभिसंविशन्ति ।”, “सद् एव सोम्येदम् अग्र आसीत् एकम् एवाद्वितीयं”, “आत्मा वा इदम् एक एवाग्र आसीत्, एको ह वै नारायण आसीन् न ब्रह्मा नेशानो नेमे द्यावापृथिवी” इत्य्-आदिभिः जगज्-जन्मादि-कारणत्वं प्रतिपादितं तच् च [[P3]]
+प्रथमरहस्याद्य-प्रणवाद्य्-अक्षरेणापि प्रतिपाद्यते ।
+</details>
 
-[[P3]]
+<details><summary>सर्वाष् टीकाः</summary>
 
-प्रथमरहस्याद्य-प्रणवाद् यक्षरेणापि प्रतिपाद्यते ।  
+<details><summary>GPT-6.2 Sol</summary>
+
+The scriptural basis of the divine couple’s being the means
+
+“The knower of Brahman attains the Supreme.” “Knowing him thus, one becomes immortal here.” “Indeed, dear one, the Self is to be seen, heard about, reflected upon and deeply contemplated.” “Desiring liberation, I take refuge in that God who first creates Brahmā and communicates the Vedas to him, who illuminates the understanding of the self.”
+
+Brahman is established by these and similar statements as the object of surrender and meditation. Its defining characteristic, being the cause of the origination and other processes of the universe, is taught in statements such as:
+
+“That from which these beings are born, by which they live when born, and into which they enter when departing.” “Dear one, this was Being alone in the beginning, one without a second.” “The Self alone was this in the beginning.” “Nārāyaṇa alone existed; neither Brahmā nor Īśāna, nor these heaven and earth.”
+</details>
+
+<details><summary>मूलम्</summary>
+
+(ल.उ.दी) “ब्रह्मविद् आप्नोति परम्”, “तम् एवं विद्वान् अमृत इह भवति”, “आत्मा वा अरे द्रष्टव्यः श्रोतव्यो मन्तव्यो निदिध्यासितव्यः”, “यो ब्रह्माणम् विदधाति पूर्वं यो वै वेदांश् च प्रहिणोति तस्मै तꣳ ह देवम् आत्म-बुद्धि-प्रसादम् मुमुक्षुर् वै शरणम् अहम् प्रपद्ये” इत्य् आदिभिः न्यासोपासन-विषयत्वेन प्रतिपन्नस्य ब्रह्मणो लक्षणं “यतो वा इमानि भूतानि जायन्ते ।  
+येन जातानि जीवन्ति ।  
+यत् प्रयन्त्य्-अभिसंविशन्ति ।”, “सद् एव सोम्येदम् अग्र आसीत् एकम् एवाद्वितीयं”, “आत्मा वा इदम् एक एवाग्र आसीत्, एको ह वै नारायण आसीन् न ब्रह्मा नेशानो नेमे द्यावापृथिवी” इत्य्-आदिभिः जगज्-जन्मादि-कारणत्वं प्रतिपादितं तच् च [[P3]]
+प्रथमरहस्याद्य-प्रणवाद्य्-अक्षरेणापि प्रतिपाद्यते ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 तच् च लक्ष्मी-विशिष्ट-भगवन्-निष्ठम्, न भगवन्-मात्र-निष्ठम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+This is also taught by the first syllable of the praṇava at the beginning of the first sacred mystery. And this characteristic resides in the Lord qualified by Lakṣmī, not in the Lord alone.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तच् च लक्ष्मी-विशिष्ट-भगवन्-निष्ठम्, न भगवन्-मात्र-निष्ठम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > "नित्यैवेषा जगन्माता विष्णोः श्रीर् अनपायिनी ।  
-> यथा सर्व-गतो विष्णुस् तथैवेयं द्विजोत्तम ॥"
+> यथा सर्व-गतो विष्णुस् तथैवेयं द्विजोत्तम ॥  
+"
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+This mother of the universe, Śrī, is indeed eternal and inseparable from Viṣṇu. Just as Viṣṇu is omnipresent, so is she, O best of twice-born men.
+</details>
+
+<details><summary>मूलम्</summary>
+
+> "नित्यैवेषा जगन्माता विष्णोः श्रीर् अनपायिनी ।  
+> यथा सर्व-गतो विष्णुस् तथैवेयं द्विजोत्तम ॥  
+"
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > “त्वं माता सर्व-लोकानां देवदेवो हरिः पिता ।  
 > त्वया च विष्णुना चाम्ब जगद्-व्याप्तं चराचरम् ॥”
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+You are the mother of all worlds, and Hari, the God of gods, is their father. By you and Viṣṇu, Mother, the moving and unmoving universe is pervaded.
+</details>
+
+<details><summary>मूलम्</summary>
+
+> “त्वं माता सर्व-लोकानां देवदेवो हरिः पिता ।  
+> त्वया च विष्णुना चाम्ब जगद्-व्याप्तं चराचरम् ॥”
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > "लक्ष्म्या समस्तं चिद्-अचित्-स्वरूपं व्याप्तं तद्-ईशस्य तु सा ऽपि सर्वम् ।  
-> तथापि साधारणम् ईशितृत्वं श्री-श्रीशयोर् [[द्व्वी|द्वि]] च सदैक-शेषी ॥"
+> तथापि साधारणम् ईशितृत्वं श्री-श्रीशयोर् [[द्व्वी|द्वि]] च सदैक-शेषी ॥  
+"
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+The entire reality of conscious and non-conscious entities is pervaded by Lakṣmī; by her Lord, even she and everything else are pervaded. Nevertheless, lordship is common to Śrī and her Lord, and the two are always one principal (śeṣin).
+
+Variant reading: “The entire universe of conscious and non-conscious entities is pervaded by Lakṣmī.”
+</details>
+
+<details><summary>मूलम्</summary>
+
+> "लक्ष्म्या समस्तं चिद्-अचित्-स्वरूपं व्याप्तं तद्-ईशस्य तु सा ऽपि सर्वम् ।  
+> तथापि साधारणम् ईशितृत्वं श्री-श्रीशयोर् [[द्व्वी|द्वि]] च सदैक-शेषी ॥  
+"
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 *(“लक्ष्म्यास् समस्तश् चिद्-अचित्-प्रपञ्चो व्याप्यः”  
 इति पाठान्तरम्)* इत्य्-आदिभिर् भगवत्-स्वरूपस्यैव तन्-निरूपक-भूत-लक्ष्मी-स्वरूपस्यापि कारणत्व-व्यापकत्व-नियन्तृत्वादिवचनात् "सर्वस्य वशी  
@@ -473,45 +828,268 @@ Swami's taniyan is as follows—
 
 अत एव "कारणं तु ध्येयम्" इत्य्-आदिना जगत्-कारणस्यैव  
 न्यासोपासनविषय-सिद्धोपायतया द्वितीय-तृतीयरहस्य-प्रतिपन्नम् उपायत्वम् अपि लक्ष्मी-विशिष्ट-निष्ठम् एव, तथा च शास्त्रेषु प्रतिपाद्यते ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+For these and similar statements declare causality, pervasion, control and other characteristics not only of the Lord’s essential nature but also of Lakṣmī’s nature, which determines his nature. Moreover, universal lordship is heard of the Lord himself in “सवर्थस्य वशिी सवर्थस्येशिानः” (“the controller of all, the ruler of all”) and “पɦतं əवश्वस्यात्मेश्वरं” (“the Lord of the universe, the ruler of the self”); and of Śrī, whose nature is distinctive, in “अस्येशिाना जगतो əवष्णुपत्नी” (“the mistress of this universe, the wife of Viṣṇu”) and “ईश्वरीं सवर्थभूतानां” (“the mistress of all beings”).
+
+For this very reason, since the cause of the universe itself is the already-established means (siddhopāya) that is the object of surrender and meditation, as stated in “कारणं तु ध्येय” (“the cause is to be meditated upon”), the being-the-means taught by the second and third sacred mysteries likewise resides in the Lord qualified by Lakṣmī. This is taught in the scriptures as follows.
+</details>
+
+<details><summary>मूलम्</summary>
+
+*(“लक्ष्म्यास् समस्तश् चिद्-अचित्-प्रपञ्चो व्याप्यः”  
+इति पाठान्तरम्)* इत्य्-आदिभिर् भगवत्-स्वरूपस्यैव तन्-निरूपक-भूत-लक्ष्मी-स्वरूपस्यापि कारणत्व-व्यापकत्व-नियन्तृत्वादिवचनात् "सर्वस्य वशी  
+सर्वस्येशानः”, “पतिं विश्वस्यात्मेश्वरम्” इत्य्-आदिना  
+भगवत्-स्वरूपस्यैव "अस्येशाना जगतो विष्णु-पत्नी”, “ईश्वरी  
+सर्व-भूतानाम्" इत्य्-आदिना तद्-असाधारण-श्री-स्वरूपस्यापि सर्व-शेषित्व-श्रवणाच् च ।
+
+अत एव "कारणं तु ध्येयम्" इत्य्-आदिना जगत्-कारणस्यैव  
+न्यासोपासनविषय-सिद्धोपायतया द्वितीय-तृतीयरहस्य-प्रतिपन्नम् उपायत्वम् अपि लक्ष्मी-विशिष्ट-निष्ठम् एव, तथा च शास्त्रेषु प्रतिपाद्यते ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > “लक्ष्मीं च मां सुरेशेश द्वयेन शरणं गतः ।  
 > मल्-लोकम् अचिराल्-लब्ध्वा मत्-सायुज्यं स गच्छति ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+O lord of the gods, he who takes refuge in Lakṣmī and me through the Dvaya soon attains my world and attains likeness to me [reading: मत्सारूप्यं].
+</details>
+
+<details><summary>मूलम्</summary>
+
+> “लक्ष्मीं च मां सुरेशेश द्वयेन शरणं गतः ।  
+> मल्-लोकम् अचिराल्-लब्ध्वा मत्-सायुज्यं स गच्छति ॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > निरुपाधि-स्वतंत्रश् च स्वामी नः करुणा-निधिः ।  
 > निरुपाधि-स्वतंत्रा च स्वामिनी नः कृपा-निधिः ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Our master, an ocean of compassion, is independent without qualification; our mistress, a treasure of mercy, is likewise independent without qualification [reading: स्वतन्त्रः and स्वतन्त्रा].
+</details>
+
+<details><summary>मूलम्</summary>
+
+> निरुपाधि-स्वतंत्रश् च स्वामी नः करुणा-निधिः ।  
+> निरुपाधि-स्वतंत्रा च स्वामिनी नः कृपा-निधिः ॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > त्वम् एव सर्व-शास्त्रेषु शरणत्वेन नीयसे ।  
 > आत्मात्मीयं च यत् किञ्चिद् दुर्भरं दुस्त्यजं मम ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+You alone are declared in all scriptures to be the refuge. Whatever belongs to me, including myself, that is difficult to bear or abandon, all that is deposited at your two auspicious lotus feet.
+</details>
+
+<details><summary>मूलम्</summary>
+
+> त्वम् एव सर्व-शास्त्रेषु शरणत्वेन नीयसे ।  
+> आत्मात्मीयं च यत् किञ्चिद् दुर्भरं दुस्त्यजं मम ॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > तत् सर्वं तव विन्यस्तं शुभयोः पाद-पद्मयोः ।  
 > उपेयस्य तव प्राप्त्यै त्वाम् उपायतया वृणे ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+To attain you as the goal, I choose you as the means.
+</details>
+
+<details><summary>मूलम्</summary>
+
+> तत् सर्वं तव विन्यस्तं शुभयोः पाद-पद्मयोः ।  
+> उपेयस्य तव प्राप्त्यै त्वाम् उपायतया वृणे ॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 [[P4]]
-
 > उपायो भव मे देव शरणं भव मे ऽच्युत ।  
 > उपायो भव मे देवि शरणं भव मे ऽम्बुजे ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Be my means, O God; be my refuge, O Acyuta. Be my means, O Goddess; be my refuge, O lotus-born one.
+</details>
+
+<details><summary>मूलम्</summary>
+
+[[P4]]
+> उपायो भव मे देव शरणं भव मे ऽच्युत ।  
+> उपायो भव मे देवि शरणं भव मे ऽम्बुजे ॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > पुष्य मे दुरितं सर्वं पुष्य मे त्वद्-गतां धियम् ।  
 > इत्य्-एवम्-अनुसंधाय मां प्रपद्येत वै गतिम् ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Destroy all my wrongdoing and nourish my understanding directed toward you [conjectural reading: मुष्णीष्व or शिोषय for the first पुष्य].
+</details>
+
+<details><summary>मूलम्</summary>
+
+> पुष्य मे दुरितं सर्वं पुष्य मे त्वद्-गतां धियम् ।  
+> इत्य्-एवम्-अनुसंधाय मां प्रपद्येत वै गतिम् ॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > आदि-देवं जगन्-नाथम् ईशं वा पुरुषोत्तमम् ।  
-> सकृद् एव प्रपन्नस्य कृत्यं नैवावशिष्यते ॥”
+> सकृद् एव प्रपन्नस्य कृत्यं नैवावशिष्यते ॥
+”
+</details>
 
-\- इति भगवत इव देव्या अप्य् उपायत्व-प्रतीतेः ।  
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Reflecting thus, one should surrender to me as the refuge, the primordial God, Lord of the universe, ruler and Supreme Person.
+</details>
+
+<details><summary>मूलम्</summary>
+
+> आदि-देवं जगन्-नाथम् ईशं वा पुरुषोत्तमम् ।  
+> सकृद् एव प्रपन्नस्य कृत्यं नैवावशिष्यते ॥
+”
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+\- इति भगवत इव देव्या अप्य् उपायत्व-प्रतीतेः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+For one who has surrendered thus once, no further duty remains [as a means].
+</details>
+
+<details><summary>मूलम्</summary>
+
+\- इति भगवत इव देव्या अप्य् उपायत्व-प्रतीतेः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 किञ्च, "चन्द्रां प्रभासां यशसा ज्वलन्तीं श्रियं लोके देव-जुष्टाम् उदाराम् ।  
 तां पद्मनेमीं शरणम् अहम् प्रपद्ये  
-ऽलक्ष्मीर् मे नश्यतां त्वां वृणे ।", "वाचः परं प्रार्थयिता प्रपद्येन् नियतः श्रियम्" इति विशेषेण प्रपत्तव्यत्वं श्रुत्यादिभिर् अवगम्यते ।
+ऽलक्ष्मीर् मे नश्यतां त्वां वृणे ।
+
+", "वाचः परं प्रार्थयिता प्रपद्येन् नियतः श्रियम्" इति विशेषेण प्रपत्तव्यत्वं श्रुत्यादिभिर् अवगम्यते ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+From these statements the Goddess’s being the means is understood, just as the Lord’s is. Furthermore, the Veda and other authorities establish that she specifically is to be surrendered to:
+
+“I take refuge in that lotus-bearing Śrī, radiant, resplendent, blazing with glory, honoured by the gods in the world and generous.
+</details>
+
+<details><summary>मूलम्</summary>
+
+किञ्च, "चन्द्रां प्रभासां यशसा ज्वलन्तीं श्रियं लोके देव-जुष्टाम् उदाराम् ।  
+तां पद्मनेमीं शरणम् अहम् प्रपद्ये  
+ऽलक्ष्मीर् मे नश्यतां त्वां वृणे ।
+
+", "वाचः परं प्रार्थयिता प्रपद्येन् नियतः श्रियम्" इति विशेषेण प्रपत्तव्यत्वं श्रुत्यादिभिर् अवगम्यते ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अभिहितं चाभियुक्तैः —
 
 > “यत्-पदाम्भोज-घटिता प्रणतिर् दुर्लभान्य् अपि ।  
 > पदानि परमां मुक्तिं सूते तां श्रियम् आश्रये ॥” इति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+May my misfortune perish; I choose you.” “One who seeks that which is beyond speech should, with discipline, surrender to Śrī.”
+
+The learned have also said:
+
+I take refuge in that Śrī, obeisance at whose lotus feet produces even difficult-to-attain stations and supreme liberation.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अभिहितं चाभियुक्तैः —
+
+> “यत्-पदाम्भोज-घटिता प्रणतिर् दुर्लभान्य् अपि ।  
+> पदानि परमां मुक्तिं सूते तां श्रियम् आश्रये ॥” इति ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अपि च —
 
-> "प्रणिपात-प्रसन्ना हि मैथिली जनकात्मजा ॥  
+> "प्रणिपात-प्रसन्ना हि मैथिली जनकात्मजा ॥
+
 > अलम् एषा परित्रातुं राक्षस्यो महतो भयात् ।  
-> अभियाचाम वैदेहीम् एतत् हि मम रोचते ॥” इति
+> अभियाचाम वैदेहीम् एतत् हि मम रोचते ॥
+” इति
 
 राम-भयार्दितानाम् आर्द्रागसां राक्षसीनां “भवेयं शरणं हि वः” इत्य् अभयं प्रदाय —
 
@@ -519,68 +1097,327 @@ Swami's taniyan is as follows—
 > विधेयानाञ्च दासीनां कः कुप्येद् वानरोत्तम ॥
 
 > पापानां वा शुभानां वा वधार्हाणां प्लवङ्गम ।  
-> कार्यं करुणम् आर्येण न कश्चिन् नापराध्यति ॥" इति
+> कार्यं करुणम् आर्येण न कश्चिन् नापराध्यति ॥
+" इति
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Moreover:
+
+Maithilī, daughter of Janaka, is pleased by prostration. She is able to rescue the demonesses from great fear. Let us address Vaidehī; this indeed is pleasing to me.
+
+To the distressed, offending demonesses afflicted by fear of Rāma, she gave assurance of safety, saying “भवेयं शिरणं əह वः” (“I shall indeed be your refuge”), and said:
+
+O best of monkeys, who would be angry with obedient female servants, dependent on the king’s protection and acting at another’s command? O monkey, a noble person must show compassion to sinners or virtuous persons, even those deserving death. There is no one who does not offend.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अपि च —
+
+> "प्रणिपात-प्रसन्ना हि मैथिली जनकात्मजा ॥
+
+> अलम् एषा परित्रातुं राक्षस्यो महतो भयात् ।  
+> अभियाचाम वैदेहीम् एतत् हि मम रोचते ॥
+” इति
+
+राम-भयार्दितानाम् आर्द्रागसां राक्षसीनां “भवेयं शरणं हि वः” इत्य् अभयं प्रदाय —
+
+> “राजसंश्रयवश्यानां कुर्वतीनां पराज्ञया ।  
+> विधेयानाञ्च दासीनां कः कुप्येद् वानरोत्तम ॥
+
+> पापानां वा शुभानां वा वधार्हाणां प्लवङ्गम ।  
+> कार्यं करुणम् आर्येण न कश्चिन् नापराध्यति ॥
+" इति
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 श्रीरामपरिकरभूतान् मारुतात्मजाद् रक्षणं कुर्वत्या देव्या  
-देवाद् अपि शरण्यत्वं सुस्पष्टम् ।  
+देवाद् अपि शरण्यत्वं सुस्पष्टम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Thus the Goddess’s being a refuge even in relation to the Lord is very clear, since she protected them from the son of the Wind, who belonged to Śrī Rāma’s retinue. The Lord also:
+</details>
+
+<details><summary>मूलम्</summary>
+
+श्रीरामपरिकरभूतान् मारुतात्मजाद् रक्षणं कुर्वत्या देव्या  
+देवाद् अपि शरण्यत्वं सुस्पष्टम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 देवो ऽपि —
 
 > “स पित्रा च परित्यक्तः सुरैश् च समहर्षिभिः ।  
 > त्रींल् लोकान् संपरिक्रम्य तम् एव शरणं गतः ॥
 
-> स तं निपतितं भूमौ शरण्यः शरणागतम् ।
-
+> स तं निपतितं भूमौ शरण्यः शरणागतम् ।  
 [[P5]]
+> वधार्हम् अपि काकुत्स्थः कृपया पर्यपालयत् ॥
+” इत्य् अनन्य-गतिमार्तं प्रपन्नं काकम् एकाङ्ग-वैकल्येन पालयामास ।
+</details>
 
-> वधार्हम् अपि काकुत्स्थः कृपया पर्यपालयत् ॥”
+<details><summary>सर्वाष् टीकाः</summary>
 
-इत्य् अनन्य-गतिमार्तं प्रपन्नं काकम् एकाङ्ग-वैकल्येन पालयामास ।
+<details><summary>GPT-6.2 Sol</summary>
+
+Abandoned by his father, the gods and great sages, he traversed the three worlds and took refuge in him alone. Seeing him fallen on the ground, the refuge of those who surrender, the descendant of Kakutstha, compassionately protected him, though he deserved death.
+
+Thus he protected the distressed crow, which had no other refuge and had surrendered, but with the loss of one eye. And Vibhīṣaṇa said:
+</details>
+
+<details><summary>मूलम्</summary>
+
+देवो ऽपि —
+
+> “स पित्रा च परित्यक्तः सुरैश् च समहर्षिभिः ।  
+> त्रींल् लोकान् संपरिक्रम्य तम् एव शरणं गतः ॥
+
+> स तं निपतितं भूमौ शरण्यः शरणागतम् ।  
+[[P5]]
+> वधार्हम् अपि काकुत्स्थः कृपया पर्यपालयत् ॥
+” इत्य् अनन्य-गतिमार्तं प्रपन्नं काकम् एकाङ्ग-वैकल्येन पालयामास ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > "त्यक्त्वा पुत्रांश् च दारांश् च राघवं शरणं गतः ।  
 > परित्यक्ता मया लङ्का मित्राणि च धनानि च ॥
+</details>
 
-> भवद्-गतं मे राज्यं च जीवितं च सुखानि च ॥”
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Leaving behind sons and wife, I have taken refuge in Rāghava. Laṅkā, friends and riches have been abandoned by me. My kingdom, life and happiness now rest in you.
+</details>
+
+<details><summary>मूलम्</summary>
+
+> "त्यक्त्वा पुत्रांश् च दारांश् च राघवं शरणं गतः ।  
+> परित्यक्ता मया लङ्का मित्राणि च धनानि च ॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+> भवद्-गतं मे राज्यं च जीवितं च सुखानि च ॥
+”
 
 \- इति सर्वं परित्यज्य शरणागतं विभीषणं च वध्यतां वध्यताम् इति निगृहीतवतस् सुग्रीव-प्रमुखान् अनुनीय —
 
 > "श्रूयते हि कपोतेन शत्रुः शरणम् आगतः ।  
-> अर्चितश् च यथान्याय्यं स्वैश् च मांसैर् निमन्त्रितः ॥" इति
+> अर्चितश् च यथान्याय्यं स्वैश् च मांसैर् निमन्त्रितः ॥"
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Having abandoned everything, he came for refuge. The Lord persuaded Sugrīva and the others who had opposed him, saying that he should be killed, and cited the story of the dove:
+
+It is indeed heard that a dove duly honoured an enemy who had come for refuge and invited him to partake of its own flesh.
+</details>
+
+<details><summary>मूलम्</summary>
+
+> भवद्-गतं मे राज्यं च जीवितं च सुखानि च ॥
+”
+
+\- इति सर्वं परित्यज्य शरणागतं विभीषणं च वध्यतां वध्यताम् इति निगृहीतवतस् सुग्रीव-प्रमुखान् अनुनीय —
+
+> "श्रूयते हि कपोतेन शत्रुः शरणम् आगतः ।  
+> अर्चितश् च यथान्याय्यं स्वैश् च मांसैर् निमन्त्रितः ॥"
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+इति
 
 कपोतोपाख्यानम् अप्य् उदाहृत्य,
 
 > “आर्तो वा यदि वा दृप्तः परेषां शरणम् आगतः ।  
 > अरिः प्राणान् परित्यज्य रक्षितव्यः कृतात्मना ॥”
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+And, through the words of Kaṇḍu, he taught that protecting one who has surrendered is the highest duty:
+
+Whether distressed or proud, an enemy who has come seeking another’s refuge must be protected by a self-controlled person, even at the cost of his own life.
+</details>
+
+<details><summary>मूलम्</summary>
+
+इति
+
+कपोतोपाख्यानम् अप्य् उदाहृत्य,
+
+> “आर्तो वा यदि वा दृप्तः परेषां शरणम् आगतः ।  
+> अरिः प्राणान् परित्यज्य रक्षितव्यः कृतात्मना ॥”
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 \- इति कण्डु-वचन-मुखेन शरणागत-रक्षणस्य परम-धर्मत्वं प्रतिपाद्य —
 
 > “मित्र-भावेन सम्प्राप्तं न त्यजेयं कथञ्चन ।  
-> दोषो यद्यपि तस्य स्यात् सताम् एतद् गर्हितम् ॥" इति
+> दोषो यद्यपि तस्य स्यात् सताम् एतद् गर्हितम् ॥
+" इति कथञ्चित् स्वीचकार ।
+</details>
 
-कथञ्चित् स्वीचकार ।  
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Then he accepted him, saying:
+
+I shall never abandon one who comes with the disposition of a friend. Even if he has a fault, this conduct is not censured by the virtuous.
+
+The learned have expressed this as follows:
+</details>
+
+<details><summary>मूलम्</summary>
+
+\- इति कण्डु-वचन-मुखेन शरणागत-रक्षणस्य परम-धर्मत्वं प्रतिपाद्य —
+
+> “मित्र-भावेन सम्प्राप्तं न त्यजेयं कथञ्चन ।  
+> दोषो यद्यपि तस्य स्यात् सताम् एतद् गर्हितम् ॥
+" इति कथञ्चित् स्वीचकार ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 तद् इदम् उक्तम् अभियुक्तैः —
 
 > “मातर् मैथिलि राक्षसीस् त्वयि तदैवार्द्रापराधास् त्वया  
 > रक्षन्त्या पवनात्मजाल् लघु-तरा रामस्य गोष्ठी कृता ।  
 > काकं तं च विभीषणं च शरणम् इत्य्-उक्ति-क्षमौ रक्षतः  
 > सा नस् सान्द्र-महागसस् सुखयतु क्षान्तिस् तवाकस्मिकी ॥” इति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Mother Maithilī, in protecting from the son of the Wind those demonesses who at that very time were guilty of offences against you, you made Rāma’s deeds appear slight. He protected the crow and Vibhīṣaṇa, who were capable of uttering the words of surrender. May that forgiveness of yours, [the closing words are severely corrupt; the general sense is of unsurpassed forgiveness toward grave offenders], flourish. [Conjectural rendering.]
+</details>
+
+<details><summary>मूलम्</summary>
+
+तद् इदम् उक्तम् अभियुक्तैः —
+
+> “मातर् मैथिलि राक्षसीस् त्वयि तदैवार्द्रापराधास् त्वया  
+> रक्षन्त्या पवनात्मजाल् लघु-तरा रामस्य गोष्ठी कृता ।  
+> काकं तं च विभीषणं च शरणम् इत्य्-उक्ति-क्षमौ रक्षतः  
+> सा नस् सान्द्र-महागसस् सुखयतु क्षान्तिस् तवाकस्मिकी ॥” इति ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अतः सर्व-लोक-शरण्याद् अपि शरण्य-भूता सा लक्ष्मीः सर्वाभीष्ट-सिद्ध्य्-अर्थं  
 संसार-निवृत्त्य्-अर्थं च सर्वैर् उपायत्वेन आश्रयणीया,
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Therefore Lakṣmī, who is a refuge even in relation to the refuge of all worlds, should be resorted to by everyone as the means both for attaining all desired things and for release from saṃsāra, since it is enjoined:
+</details>
+
+<details><summary>मूलम्</summary>
+
+अतः सर्व-लोक-शरण्याद् अपि शरण्य-भूता सा लक्ष्मीः सर्वाभीष्ट-सिद्ध्य्-अर्थं  
+संसार-निवृत्त्य्-अर्थं च सर्वैर् उपायत्वेन आश्रयणीया,
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > “सर्व-काम-प्रदां रम्यां संसारार्णव-तारिणीम् ।  
 > क्षि-प्रप्रसादिनीं लक्ष्मीं शरण्याम् अनुचिन्तयेत् ॥
 
-> अनेनैवं प्रपन्नस्य श्रियं देवीं सनातनीम् ।
-
+> अनेनैवं प्रपन्नस्य श्रियं देवीं सनातनीम् ।  
 [[P6]]
-
 > पापानुषङ्गस् सकलः तत्-क्षणाद् एव नश्यति ॥
 
 > प्रायश्चित्त-प्रसङ्गे तु सर्व-पाप-समुद्भवे ।  
-> माम् एकां देवदेवस्य महिषीं शरणं व्रजेत् ॥” इति
+> माम् एकां देवदेवस्य महिषीं शरणं व्रजेत् ॥
+” इति विधानात् ।
+</details>
 
-विधानात् ।  
-एवं श्रुति-स्मृतीतिहास-पुराणादि-सकल-प्रमाण-प्रसिद्धोपायता-शालिन्याः श्रियः श्रीमत्-पदेन शरण्य-भूत-नारायण-विशेषणत्व-प्रतिपादनात् तद्-विशिष्टस्यैव भगवत उपायत्वम् अकामेन अपि उररीकर्तव्यम् ।  
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+One should contemplate as refuge the lovely Lakṣmī, who grants every desire, carries one across the ocean of saṃsāra and is quickly gracious. For one who thus surrenders to the eternal Goddess Śrī by this [means], every connection with sin perishes at that very moment. When expiation is required on account of the accumulation of all sins, one should take refuge in me alone, the queen of the God of gods.
+</details>
+
+<details><summary>मूलम्</summary>
+
+> “सर्व-काम-प्रदां रम्यां संसारार्णव-तारिणीम् ।  
+> क्षि-प्रप्रसादिनीं लक्ष्मीं शरण्याम् अनुचिन्तयेत् ॥
+
+> अनेनैवं प्रपन्नस्य श्रियं देवीं सनातनीम् ।  
+[[P6]]
+> पापानुषङ्गस् सकलः तत्-क्षणाद् एव नश्यति ॥
+
+> प्रायश्चित्त-प्रसङ्गे तु सर्व-पाप-समुद्भवे ।  
+> माम् एकां देवदेवस्य महिषीं शरणं व्रजेत् ॥
+” इति विधानात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+एवं श्रुति-स्मृतीतिहास-पुराणादि-सकल-प्रमाण-प्रसिद्धोपायता-शालिन्याः श्रियः श्रीमत्-पदेन शरण्य-भूत-नारायण-विशेषणत्व-प्रतिपादनात् तद्-विशिष्टस्यैव भगवत उपायत्वम् अकामेन अपि उररीकर्तव्यम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Thus Śrī’s being the means is established by all authorities, including Veda, Smṛti, Itihāsa and Purāṇa. Since the word śrīmat teaches that she qualifies Nārāyaṇa, who is the refuge, even an unwilling person must acknowledge that the Lord qualified by her is the means. This is also specifically enjoined:
+</details>
+
+<details><summary>मूलम्</summary>
+
+एवं श्रुति-स्मृतीतिहास-पुराणादि-सकल-प्रमाण-प्रसिद्धोपायता-शालिन्याः श्रियः श्रीमत्-पदेन शरण्य-भूत-नारायण-विशेषणत्व-प्रतिपादनात् तद्-विशिष्टस्यैव भगवत उपायत्वम् अकामेन अपि उररीकर्तव्यम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 तद् अपि विशिष्य विधीयते —
 
 > “माम् एकं च श्रिया युक्तं भक्ति-युक्तो नरोत्तमः ।  
@@ -593,7 +1430,38 @@ Swami's taniyan is as follows—
 > रक्षिष्यति हरिः श्रीमान् आश्रितान् इति निश्चयात् ॥
 
 > आत्मात्मीय-भरं सर्वं निक्षिप्य श्रीपतेः पदे ।  
-> उपायं वृणु लक्ष्मीशं तम् उपेयं विचिन्तयेत् ॥” इत्य् आदिभिः ।
+> उपायं वृणु लक्ष्मीशं तम् उपेयं विचिन्तयेत् ॥
+” इत्य् आदिभिः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+The best of men, endowed with devotion, should always worship me alone, united with Śrī, through the Dvaya, the jewel of mantras dear to me. Through my grace he soon reaches my world. Taking his stand on his own helplessness, with firm understanding and the conviction that Hari endowed with Śrī will protect those who resort to him at all times, in all places, in every condition and in every way, let him deposit the entire burden of himself and his belongings at the feet of the Lord of Śrī. Choose the Lord of Lakṣmī as the means and contemplate him as the goal.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तद् अपि विशिष्य विधीयते —
+
+> “माम् एकं च श्रिया युक्तं भक्ति-युक्तो नरोत्तमः ।  
+> द्वयेन मन्त्र-रत्नेन मत्-प्रियेण भजेत् सदा ॥
+
+> अचिरात् मत्-प्रसादेन मल्-लोकं च स गच्छति ।  
+> आकिञ्चन्यं समालम्ब्य बुद्ध्यैवं दृढया स्वया ॥
+
+> सर्वदा सर्व-देशेषु सर्वावस्थासु सर्वथा ।  
+> रक्षिष्यति हरिः श्रीमान् आश्रितान् इति निश्चयात् ॥
+
+> आत्मात्मीय-भरं सर्वं निक्षिप्य श्रीपतेः पदे ।  
+> उपायं वृणु लक्ष्मीशं तम् उपेयं विचिन्तयेत् ॥
+” इत्य् आदिभिः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तथा वचनान्तराण्य् अपि —
 
@@ -604,13 +1472,37 @@ Swami's taniyan is as follows—
 > सर्वं तद्-आत्मना न्यस्तं श्रीपते तव पादयोः ॥
 
 > शरणं भव देवेश नाथ लक्ष्मीपते मम ।  
-> अहं मत्-प्राप्त्य्-उपायो वै साक्षाल्-लक्ष्मीपतिस् स्वयं ॥”
+> अहं मत्-प्राप्त्य्-उपायो वै साक्षाल्-लक्ष्मीपतिस् स्वयं ॥
+” इत्यादीनि लक्ष्मी-विशिष्टोपायत्व-प्रतिपादकानि परश्-शतानि सन्ति । [[P7]]
+</details>
 
-इत्यादीनि लक्ष्मी-विशिष्टोपायत्व-प्रतिपादकानि परश्-शतानि सन्ति ।
+<details><summary>सर्वाष् टीकाः</summary>
 
----
+<details><summary>GPT-6.2 Sol</summary>
 
-[[P7]]
+There are also other statements:
+
+Hṛṣīkeśa, together with the Goddess Lakṣmī, who is the embodiment of compassion, is celebrated as the protector in every established doctrine and in Vedānta itself. Whatever I find difficult to relinquish, such as children, wife and actions, all that, together with myself, has been deposited at your feet, O Lord of Śrī. Be my refuge, O God of gods, my master, Lord of Lakṣmī. I myself, the Lord of Lakṣmī, am indeed the direct means here [reading: अत्राभ्युपायः].
+
+There are hundreds of such statements teaching that the Lord qualified by Lakṣmī is the means.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तथा वचनान्तराण्य् अपि —
+
+> “लक्ष्म्या सह हृषीकेशो देव्या कारुण्य-रूपया ।  
+> रक्षकस् सर्व-सिद्धान्ते वेदान्ते ऽपि च गीयते ॥
+
+> यन् मे ऽस्ति दुस्त्यजं किञ्चित् पुत्र-दार-क्रियादिकम् ।  
+> सर्वं तद्-आत्मना न्यस्तं श्रीपते तव पादयोः ॥
+
+> शरणं भव देवेश नाथ लक्ष्मीपते मम ।  
+> अहं मत्-प्राप्त्य्-उपायो वै साक्षाल्-लक्ष्मीपतिस् स्वयं ॥
+” इत्यादीनि लक्ष्मी-विशिष्टोपायत्व-प्रतिपादकानि परश्-शतानि सन्ति । [[P7]]
+</details>
+
+<details><summary>लक्ष्मी-कटाक्षम् (श्रीवत्साङ्काचार्यः)</summary>
 
 #### (ल.क)
 
@@ -699,8 +1591,11 @@ Swami's taniyan is as follows—
 "ऎल्लाबुलऩ्गळैयुम् अडक्किक् काणवेण्डियवराऩ ऎम्बॆरुमाऩ् करुणैये उरुवाऩ पॆरियबिराट्टियारुडऩ् मऩैवियुडऩ् पादुगाप्पार् - ऎऩ्ऱु मन्त्र - तन्द्र - तन्द्रान्दररूपमाऩ ऎल्ला पाञ्जरात्रसिद्धान्तङ्गळिलुम्, वेदान्तङ्गळिलुम् ओदप्पडुगिऱदु."
 
 "ऎऩ्ऩाल् विडवेमुडियाद पिळ्ळै - मऩैवियरिऩ् सॆयल्गळ् मुदलाऩवैगळै ऎल्लाम् अददु अप्पडि अप्पडिये पॆरियबिराट्टियुडऩ् कूडिय तेवरीर् तिरुवडिगळिल् समर्प्पित्तु विट्टेऩ्. पॆरियबिराट्टियुडऩ् कूडिय भगवाऩे! तेवरीरे अडियेऩुक्कुत् तलैवरायुम्, पादुगाप्पाळराघवुम् उळ्ळीर्. अडियेऩ् नल्ल गतियै अडैय उपायमाग पॆरियबिराट्टियुडऩ् कूडिय तेवरीरे तामागवे आगिऱीर्." ऎऩ्ऱु. इऩ्ऩुम् पल नूऱु वसऩङ्गळ् उण्डु.
+</details>
 
----
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 (क.स)
 
@@ -708,30 +1603,114 @@ Swami's taniyan is as follows—
 > समर्थाव् अपि तौ यन् मां नावेक्षेते परन्-तपौ ॥
 
 > आशंसेयं हरिश्रेष्ठः क्षिप्रं मां प्राप्स्यते पतिः ।  
-> अन्तरात्मा च मे शुद्धः तस्मिंश् च बहवो गुणाः ॥”
+> अन्तरात्मा च मे शुद्धः तस्मिंश् च बहवो गुणाः ॥
+”
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Objection concerning Sītā’s dependence on Rāma
+
+Nor should one argue from statements such as the following:
+
+There is no doubt that some great wrongdoing of my own exists, since those two scorchers of enemies, although capable, do not look upon me. I hope that my husband, the foremost of men [transcript corrupt], will soon reach me.
+</details>
+
+<details><summary>मूलम्</summary>
+
+(क.स)
+
+> “ममैव दुष्कृतं किञ्चिन् महद् अस्ति न संशयः ।  
+> समर्थाव् अपि तौ यन् मां नावेक्षेते परन्-तपौ ॥
+
+> आशंसेयं हरिश्रेष्ठः क्षिप्रं मां प्राप्स्यते पतिः ।  
+> अन्तरात्मा च मे शुद्धः तस्मिंश् च बहवो गुणाः ॥
+”
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > “शरैस् तु सङ्कुलां कृत्वा लङ्कां पर-बलार्दनः ।  
-> मां नयेद् यदि काकुत्स्थः तत् तस्य सदृशं भवेत् ॥”
-
-इत्य्-आदिना स्व-रक्षणे भगवद्-अपेक्षा  
+> मां नयेद् यदि काकुत्स्थः तत् तस्य सदृशं भवेत् ॥” इत्य्-आदिना स्व-रक्षणे भगवद्-अपेक्षा  
 भगवद्-गुणापेक्षा स्वानर्हतेत्य्-आदिकम् उक्तम्, काक-वृत्तान्ते  
-स्व-रक्षणासामर्थ्यं च सुप्रसिद्धम् ।  
+स्व-रक्षणासामर्थ्यं च सुप्रसिद्धम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+My inner self is pure, and there are many virtues in him. If the descendant of Kakutstha, the crusher of enemy forces, were to fill Laṅkā with arrows and take me away, that would be worthy of him.
+
+It may be argued that these statements teach her dependence upon the Lord and his qualities for her own protection, and her not being fit [to protect herself independently]; and that in the story of the crow her inability to protect herself is well known.
+</details>
+
+<details><summary>मूलम्</summary>
+
+> “शरैस् तु सङ्कुलां कृत्वा लङ्कां पर-बलार्दनः ।  
+> मां नयेद् यदि काकुत्स्थः तत् तस्य सदृशं भवेत् ॥” इत्य्-आदिना स्व-रक्षणे भगवद्-अपेक्षा  
+भगवद्-गुणापेक्षा स्वानर्हतेत्य्-आदिकम् उक्तम्, काक-वृत्तान्ते  
+स्व-रक्षणासामर्थ्यं च सुप्रसिद्धम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 अतः "स्व-रक्षणे ऽप्य् अशक्तस्य को हेतुः  
-पर-रक्षणे” इति न्यायेन लक्ष्म्या उपायत्वं न संभाव्यते इति ।  
-प्रमाण-सहस्र-प्रतिपन्नोपाय-भावस्य दुर-पह्नवत्व-प्रतिपादनात् ।  
+पर-रक्षणे” इति न्यायेन लक्ष्म्या उपायत्वं न संभाव्यते इति ।
+
+प्रमाण-सहस्र-प्रतिपन्नोपाय-भावस्य दुर-पह्नवत्व-प्रतिपादनात् ।
+
 राक्षसी-रक्षणादेः प्रसिद्धत्वाच् च ।
 
-स्वविरोधि-निरसनायाप्रवृत्तिस् तु स्वतः-सिद्ध-भगवत्-पारतन्त्र्यानुविधानाद् इति उच्यते, न तु असामर्थ्यात् ।  
+स्वविरोधि-निरसनायाप्रवृत्तिस् तु स्वतः-सिद्ध-भगवत्-पारतन्त्र्यानुविधानाद् इति उच्यते, न तु असामर्थ्यात् ।
+
 तद् इदम् उक्तं तत्रैव —
 
 > “असंदेशात् तु रामस्य तपसश् चानुपालनात् ।  
 > न त्वां कुर्मि दशग्रीव भस्म भस्मार्ह तेजसा ॥” इति ।
 
-तस्माल् लक्ष्मी-विशिष्ट एव भगवन्-नारायण उपायत्वेन वरणीय इति भगवद्-भाष्यकाराभिमत-निगमान्त-देशिक-संप्रदायानुयायिनस् सङ्गिरन्ते ।
+तस्माल् लक्ष्मी-विशिष्ट एव भगवन्-नारायण उपायत्वेन वरणीय इति भगवद्-भाष्यकाराभिमत-निगमान्त-देशिक-संप्रदायानुयायिनस् सङ्गिरन्ते । [[P17]]
+</details>
 
----
+<details><summary>सर्वाष् टीकाः</summary>
 
-[[P17]]
+<details><summary>GPT-6.2 Sol</summary>
+
+Therefore, according to the maxim “स्वरक्षणेऽप्यशिüतस्य को हेतुः पररक्षणे” (“What ground is there for another’s protection in one who is incapable even of protecting oneself?”), Lakṣmī’s being the means cannot be admitted. This objection is not valid, because her being the means, established by thousands of authoritative statements, cannot be denied, and because her protection of the demonesses and the like is well known.
+
+Her refraining from removing her own adversaries is rightly explained by conformity to her naturally established dependence upon the Lord, not by incapacity. This is said in that very work:
+
+Because I have not received Rāma’s command and because I preserve my ascetic discipline [conjectural reading: असंदेशिात्तिु रामस्य तपसश्चानुपालनात्], O ten-headed one, I do not reduce you to ashes by my splendour, though you deserve to be reduced to ashes.
+
+Therefore, those who follow the tradition of Nigamānta Deśika, in accordance with the intention of the venerable Bhāṣyakāra, declare that the Lord Nārāyaṇa qualified by Lakṣmī alone is to be chosen as the means.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अतः "स्व-रक्षणे ऽप्य् अशक्तस्य को हेतुः  
+पर-रक्षणे” इति न्यायेन लक्ष्म्या उपायत्वं न संभाव्यते इति ।
+
+प्रमाण-सहस्र-प्रतिपन्नोपाय-भावस्य दुर-पह्नवत्व-प्रतिपादनात् ।
+
+राक्षसी-रक्षणादेः प्रसिद्धत्वाच् च ।
+
+स्वविरोधि-निरसनायाप्रवृत्तिस् तु स्वतः-सिद्ध-भगवत्-पारतन्त्र्यानुविधानाद् इति उच्यते, न तु असामर्थ्यात् ।
+
+तद् इदम् उक्तं तत्रैव —
+
+> “असंदेशात् तु रामस्य तपसश् चानुपालनात् ।  
+> न त्वां कुर्मि दशग्रीव भस्म भस्मार्ह तेजसा ॥” इति ।
+
+तस्माल् लक्ष्मी-विशिष्ट एव भगवन्-नारायण उपायत्वेन वरणीय इति भगवद्-भाष्यकाराभिमत-निगमान्त-देशिक-संप्रदायानुयायिनस् सङ्गिरन्ते । [[P17]]
+</details>
+
+<details><summary>लक्ष्मी-कटाक्षम् (श्रीवत्साङ्काचार्यः)</summary>
 
 (ल.क) इदऩ् मेल् ऒरु पॆरिय केळ्वि. श्रीसीदाबिराट्टि तऩ्ऩैक् कात्तुक्कॊळ्ळ तऩक्कु सामर्त्यम् इल्लै ऎऩ्ऱु सुन्दरगाण्डत्तिल् उळ्ळदे! - “नाऩ् सॆय्द पाबम् सिऱिदेयायिऩुम् - प्रबलमाऩदु. [तुळि विषमुम् कुडम् पालैक् कॆडुत्तुविडुमे! अदु पोल्] इदिल् ऎन्द वगैयिलुम् सन्देहमेयिल्लै. ऎल्ला तिऱमैसालिगळाऩ ऎऩ् कणवराऩ श्रीरामबिराऩुम्, अवरदु तम्बियाऩ श्रीलष्मणऩुम् इदुवरैयिल् ऎऩ्ऩैक् काणवरविल्लैये! इदो ऎदिरिल् इरुक्कुम् कुरङ्गुगळिल् सिऱन्दवराऩ आञ्जनेयरे! ऎऩ् कणवर् विरैविल् ऎऩ्ऩै अडैवार्. ऎऩ् मऩम् तूय्मैयाऩदु - इप्पडि ऎण्णुगिऱदु. ऎम्बॆरुमाऩिडम् पल नल्ल कुणङ्गळ् उळ्ळऩ. पाणङ्गळालेये कडलिऩ् इक्करैवरैयिलुम् पालम् कट्टुवदैप्पोऩ्ऱु पिऩ्ऩलिडच्चॆय्दु इन्द इलङ्गैक्कु वन्दु – ऎङ्गळ् ऎदिरिगळाऩ रावणादिगळैक् कॊऩ्ऱु ऎऩ्ऩै मीट्टु
 
@@ -752,49 +1731,251 @@ Swami's taniyan is as follows—
 काट्टप्पट्टाळ्. ऒरुवरै कॊल्वदैप् पोऩ्ऱ कोरमाऩ सॆयल्गळै पॆरियबिराट्टि सॆय्यमाट्टाळ्. आगवे इत्तगैय तपस्सै पादुगाप्पदाल् रावणादिगळैक् कॊल्लविल्लै.]
 
 इदऩाल् श्रीबॆरियबिराट्टियुडऩ् कूडिय ऎम्बॆरुमाने मोक्षोपायम्-आग वरिक्कत्तक्कवर् ऎऩ्बदु भगवद्-पाष्यगाररिऩ् तिरुवुळ्ळमुगन्द श्रीमन्निगमान्द महादेशिगऩिऩ् तिरुवुळ्ळम् - ऎऩ्बदाग श्रीदेशिग सम्ब्रदायानुयायिगळ् कूऱुगिऩ्ऱऩर्.
+</details>
 
----
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 (ल.उ.दी) तत्राहुस् तत्त्व-दीप-कृतः ।  
-यद्यपि —
-
+यद्यपि —  
 > "या सा भगवतश् शक्तिर् अहन्ता सर्व-भावगा ।  
 > अपृथक्कारिणी सत्ता महानन्दमयी परा ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+The position of the author of the Tattvadīpa
+
+On this the author of the Tattvadīpa says: Although the following and similar passages are found:
+
+That power of the Lord, his I-ness (ahantā), pervades everything. It is the supreme, inseparable existence, consisting of great bliss.
+</details>
+
+<details><summary>मूलम्</summary>
+
+(ल.उ.दी) तत्राहुस् तत्त्व-दीप-कृतः ।  
+यद्यपि —  
+> "या सा भगवतश् शक्तिर् अहन्ता सर्व-भावगा ।  
+> अपृथक्कारिणी सत्ता महानन्दमयी परा ॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > भावाभावानुगा शक्तिस् सर्व-कार्यकरी विभोः ।  
 > स्वातन्त्र्य-रूपा सा विष्णोः प्रस्फुरत्ता जगन्मयी ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+The power that accompanies existence and non-existence accomplishes all the works of the all-pervading Lord. It is Viṣṇu’s own nature, his manifestation consisting of the universe.
+</details>
+
+<details><summary>मूलम्</summary>
+
+> भावाभावानुगा शक्तिस् सर्व-कार्यकरी विभोः ।  
+> स्वातन्त्र्य-रूपा सा विष्णोः प्रस्फुरत्ता जगन्मयी ॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > अहन्ता ब्रह्मणस् तस्य साहम् अस्मि सनातनी ।  
 > आत्मा स सर्व-भूतानाम् अहं-भूतो हरिः स्मृतः ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+I am that eternal I-ness of Brahman. He is the self of all beings; Hari is understood as the subject “I”.
+</details>
+
+<details><summary>मूलम्</summary>
+
+> अहन्ता ब्रह्मणस् तस्य साहम् अस्मि सनातनी ।  
+> आत्मा स सर्व-भूतानाम् अहं-भूतो हरिः स्मृतः ॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > अहं तया [[बिनाहं|विनाहं]] हि निरुपाख्यो न सिद्ध्यति ।  
-> अहम् अर्थं विना ऽहन्ता निराधारा न सिद्ध्यति ॥”
-
-इत्य्-आदिभिर् ब्रह्मणः सकल-कारण-भूतस्य निरतिशयानन्द-युक्तस्य  
+> अहम् अर्थं विना ऽहन्ता निराधारा न सिद्ध्यति ॥
+” इत्य्-आदिभिर् ब्रह्मणः सकल-कारण-भूतस्य निरतिशयानन्द-युक्तस्य  
 सर्व-व्यापकस्य सर्वान्तरात्म-भूतस्य निरवधिक-स्वातन्त्र्य-स्वरूपस्य सकल-नियन्तृतया  
 सर्वस्मात्-परत्वेन सर्व-प्रकार-साधारण-निरूपकत्वेन वस्तु-संस्थान-रूप-जात्यादिवत् देव्याः श्रियः  
 तद्-अहन्ता-रूपत्व-प्रतिपादनात् स्वरूप-वाचि-पदान्तर्भावः, स्वरूप-निरूपकत्व-निबन्धन-स्वरूपानुबन्धित्वं च अस्ति, तथापि तन्-मात्रेण स्व-रूपैक्यासम्भवात् पत्नीत्व-प्रयुक्त-पारतन्त्र्य-स्वाभाव्येन पत्न्य्-अन्तरादिवच् चेतन-समानाकारत्वात् कारणत्वादेः  
 ईश्वरासाधारण्याच् च, तद्-अनुरोधेन  
 तत्-प्रीति-करत्वम् अस्याः स्वरूपम् इति न तत्र साक्षाद् अन्वयः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Without that I-ness, I cannot be established as one devoid of determination; without the subject “I”, I-ness cannot be established, being without a basis.
+
+These passages teach that the Goddess Śrī is the I-ness of Brahman, which is the cause of everything, possesses unsurpassed bliss, is omnipresent, is the inner self of all, is superior to everything as the controller of all, and has unlimited independence. Her being a form common to all modes is like a universal, configuration or the like in an object. Hence she is included in words denoting his essential nature and is inseparably connected with that nature because she determines it. Nevertheless, that alone does not establish identity of essential nature [reading: स्वरूपैüयासम्भवात्]. Because dependence arising from being a wife is natural to her, she is of the same general kind as other conscious beings, such as other wives. Causality and the like belong distinctively to her consort [corrupt reading: धीधरासाधारण्यं, understood as श्रीधरासाधारण्यं]. In accordance with that, her nature consists in doing what pleases him; thus those characteristics do not directly apply to her.
+</details>
+
+<details><summary>मूलम्</summary>
+
+> अहं तया [[बिनाहं|विनाहं]] हि निरुपाख्यो न सिद्ध्यति ।  
+> अहम् अर्थं विना ऽहन्ता निराधारा न सिद्ध्यति ॥
+” इत्य्-आदिभिर् ब्रह्मणः सकल-कारण-भूतस्य निरतिशयानन्द-युक्तस्य  
+सर्व-व्यापकस्य सर्वान्तरात्म-भूतस्य निरवधिक-स्वातन्त्र्य-स्वरूपस्य सकल-नियन्तृतया  
+सर्वस्मात्-परत्वेन सर्व-प्रकार-साधारण-निरूपकत्वेन वस्तु-संस्थान-रूप-जात्यादिवत् देव्याः श्रियः  
+तद्-अहन्ता-रूपत्व-प्रतिपादनात् स्वरूप-वाचि-पदान्तर्भावः, स्वरूप-निरूपकत्व-निबन्धन-स्वरूपानुबन्धित्वं च अस्ति, तथापि तन्-मात्रेण स्व-रूपैक्यासम्भवात् पत्नीत्व-प्रयुक्त-पारतन्त्र्य-स्वाभाव्येन पत्न्य्-अन्तरादिवच् चेतन-समानाकारत्वात् कारणत्वादेः  
+ईश्वरासाधारण्याच् च, तद्-अनुरोधेन  
+तत्-प्रीति-करत्वम् अस्याः स्वरूपम् इति न तत्र साक्षाद् अन्वयः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 [[P20]]
+लक्ष्म्या अपि शेषित्वाद् भगवत एव सर्वाधिक-शेषित्वम् इति श्रुतिर् एव आह — "यः पूर्व्याय वेधसे नवीयसे, सुमज्-जानये विष्णवे ददाशति" इति ।
+</details>
 
-लक्ष्म्या अपि शेषित्वाद् भगवत एव सर्वाधिक-शेषित्वम् इति श्रुतिर् एव आह — "यः पूर्व्याय वेधसे नवीयसे, सुमज्-जानये विष्णवे ददाशति" इति ।  
-जानिर् जाया, सुमतिर् जानिर् यस्य सः सुमज्-जानिः ।  
-अथवा — सुमदा शोभनानन्दा, यद् वा सुमती शोभनवती जानिर् यस्य स सुमज्-जानिः ।  
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+“He who gives to Viṣṇu, the ancient and ever-new creator, whose wife is excellent.”
+
+The Veda itself thus states that the Lord alone has the highest lordship, because he is the principal even of Lakṣmī.
+</details>
+
+<details><summary>मूलम्</summary>
+
+[[P20]]
+लक्ष्म्या अपि शेषित्वाद् भगवत एव सर्वाधिक-शेषित्वम् इति श्रुतिर् एव आह — "यः पूर्व्याय वेधसे नवीयसे, सुमज्-जानये विष्णवे ददाशति" इति ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+जानिर् जाया, सुमतिर् जानिर् यस्य सः सुमज्-जानिः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Jāni means wife; he whose wife is of good understanding (sumati) is sumajjāni.
+</details>
+
+<details><summary>मूलम्</summary>
+
+जानिर् जाया, सुमतिर् जानिर् यस्य सः सुमज्-जानिः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अथवा — सुमदा शोभनानन्दा, यद् वा सुमती शोभनवती जानिर् यस्य स सुमज्-जानिः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Alternatively, sumadā means one of auspicious bliss; or sumatī means auspicious. One whose wife is such is sumajjāni.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अथवा — सुमदा शोभनानन्दा, यद् वा सुमती शोभनवती जानिर् यस्य स सुमज्-जानिः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 तथा यद्यपि देव्याः श्रियः प्रमाण-शत-प्रतिपन्नं स्वतः-सिद्धम् उपायत्वं,  
-तथापि भगवतस् तद्-विशिष्टस्योपायत्वे विवेचनीयो विशेषो ऽस्त्य् एव ।  
-तथा हि भगवतः परम-पुरुषस्य निरङ्कुश-स्वातन्त्र्येण  
-तद्-ऐकान्तिकं विरोधि-निवर्तकत्वादिकम् गुण-जातं तद्-असाधारणम् ।  
-अस्या नारीणाम् उत्तमायाः देव्याः भगवत्-पारार्थ्य-स्वाभाव्यात् तद्-अनुरूपं वात्सल्य-कारुण्यादि-गुण-जातम् एव तद्-असाधारणम् ।
+तथापि भगवतस् तद्-विशिष्टस्योपायत्वे विवेचनीयो विशेषो ऽस्त्य् एव । तथा हि भगवतः परम-पुरुषस्य निरङ्कुश-स्वातन्त्र्येण  
+तद्-ऐकान्तिकं विरोधि-निवर्तकत्वादिकम् गुण-जातं तद्-असाधारणम् । अस्या नारीणाम् उत्तमायाः देव्याः भगवत्-पारार्थ्य-स्वाभाव्यात् तद्-अनुरूपं वात्सल्य-कारुण्यादि-गुण-जातम् एव तद्-असाधारणम् ।
+</details>
 
-उभयोर् उभयान्वये ऽपि स्वरूप-भेद-सूचकत्व-प्राचुर्येणैवम् विभज्यते ।  
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Likewise, although the Goddess Śrī’s naturally established being the means is taught by hundreds of authorities, there is nevertheless a distinction to be considered when the Lord qualified by her is the means. The Supreme Person’s unlimited independence and the group of qualities such as the removal of obstacles exclusively by him are distinctive to him. The group of corresponding qualities, such as tender affection and compassion, is distinctive to this Goddess, the best of women, because her existence for the Lord is natural. Although both possess these qualities,
+</details>
+
+<details><summary>मूलम्</summary>
+
+तथा यद्यपि देव्याः श्रियः प्रमाण-शत-प्रतिपन्नं स्वतः-सिद्धम् उपायत्वं,  
+तथापि भगवतस् तद्-विशिष्टस्योपायत्वे विवेचनीयो विशेषो ऽस्त्य् एव । तथा हि भगवतः परम-पुरुषस्य निरङ्कुश-स्वातन्त्र्येण  
+तद्-ऐकान्तिकं विरोधि-निवर्तकत्वादिकम् गुण-जातं तद्-असाधारणम् । अस्या नारीणाम् उत्तमायाः देव्याः भगवत्-पारार्थ्य-स्वाभाव्यात् तद्-अनुरूपं वात्सल्य-कारुण्यादि-गुण-जातम् एव तद्-असाधारणम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+उभयोर् उभयान्वये ऽपि स्वरूप-भेद-सूचकत्व-प्राचुर्येणैवम् विभज्यते ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+they are distributed according to the predominance of those indicating the distinction of their natures. The teachers have said:
+</details>
+
+<details><summary>मूलम्</summary>
+
+उभयोर् उभयान्वये ऽपि स्वरूप-भेद-सूचकत्व-प्राचुर्येणैवम् विभज्यते ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 तद् उक्तम् आचार्यैः —
 
 > "युवत्वाद्यैस् तुल्ये ऽप्य् अपरवशता-शत्रुशमन-  
 > स्थिरत्वादीन् कृत्वा भगवति गुणान् पुंस्त्व-सुलभान् ।  
 > त्वयि स्त्रीत्वैकान्तान् म्रदिम-पतिपारार्थ्य-करुणा-  
-> क्षमादीन् वा भोक्तुं भवति युवयोर् आत्मनि भिदेति ॥"
+> क्षमादीन् वा भोक्तुं भवति युवयोर् आत्मनि भिदेति ॥
+"
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Although youth and similar qualities are equal in both, the distinction between your natures exists for the sake of enjoyment, placing in the Lord the qualities naturally associated with manhood, such as independence, the subduing of enemies and firmness, and in you those particularly associated with womanhood, such as gentleness, existence for your husband, compassion and forgiveness.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तद् उक्तम् आचार्यैः —
+
+> "युवत्वाद्यैस् तुल्ये ऽप्य् अपरवशता-शत्रुशमन-  
+> स्थिरत्वादीन् कृत्वा भगवति गुणान् पुंस्त्व-सुलभान् ।  
+> त्वयि स्त्रीत्वैकान्तान् म्रदिम-पतिपारार्थ्य-करुणा-  
+> क्षमादीन् वा भोक्तुं भवति युवयोर् आत्मनि भिदेति ॥
+"
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तथा च प्रतिभट-निरासादि-परिकर-भूतस्य  
 दिव्यायुधादेर् उभय-साधारण्ये ऽपि प्रणत-रक्षा-विलम्बासहत्वेन  
@@ -803,30 +1984,117 @@ Swami's taniyan is as follows—
 > "सामान्य-भोग्यम् अपि कौस्तुभ-वैजयन्ती-  
 > पञ्चायुधादि रमणः स्वयम् एव विभ्रत् ।  
 > तद् भारखेदम् इव ते परिहर्तुकामः  
-> श्री-रङ्ग-धाम-मणिमञ्जरि गाहते त्वाम् ॥" इति ।
+> श्री-रङ्ग-धाम-मणिमञ्जरि गाहते त्वाम् ॥
+" इति । एतद् उक्तं भवति ।
+</details>
 
-एतद् उक्तं भवति ।  
-उपाय-भूतस्य ज्ञान-शक्त्यादि-गुण-गण-विशिष्टस्य लक्ष्मी-विशिष्टत्वे ऽप्य् अस्य विशेष्यांश-भूतस्यैव प्राधान्येनोपायत्व-कार्य-करत्वं विशेषणांशस्य तद्-अनुविधायित्व-मात्रम् एव, नैतावतोपायस्य नैरपेक्ष्य-हानिः “कृपया पर्यपालयत्" इत्यादिषु कृपा-साहचर्य-दर्शनात् ।  
-तथात्वम् उक्तम् अस्या अपि —
+<details><summary>सर्वाष् टीकाः</summary>
 
-[[P21]]
+<details><summary>GPT-6.2 Sol</summary>
 
+Thus, although divine weapons and the like, which are instruments for the destruction of adversaries, are common to both, the same teachers have said that they are distinctively borne by the Lord, who always carries the weapons [transcript reads पद्मायुध], because he cannot bear any delay in protecting those who bow to him:
+
+Your beloved himself bears the Kaustubha, Vaijayantī, lotus, weapons and the like, although they are objects of enjoyment common to both. As though wishing to spare you the fatigue of their weight, he approaches you, O cluster of jewels [vocative corrupt; conjectural rendering].
+</details>
+
+<details><summary>मूलम्</summary>
+
+तथा च प्रतिभट-निरासादि-परिकर-भूतस्य  
+दिव्यायुधादेर् उभय-साधारण्ये ऽपि प्रणत-रक्षा-विलम्बासहत्वेन  
+सदा पञ्चायुध-धरस्य भगवत एव असाधारणत्वं तैर् एवोक्तम् —
+
+> "सामान्य-भोग्यम् अपि कौस्तुभ-वैजयन्ती-  
+> पञ्चायुधादि रमणः स्वयम् एव विभ्रत् ।  
+> तद् भारखेदम् इव ते परिहर्तुकामः  
+> श्री-रङ्ग-धाम-मणिमञ्जरि गाहते त्वाम् ॥
+" इति । एतद् उक्तं भवति ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+उपाय-भूतस्य ज्ञान-शक्त्यादि-गुण-गण-विशिष्टस्य लक्ष्मी-विशिष्टत्वे ऽप्य् अस्य विशेष्यांश-भूतस्यैव प्राधान्येनोपायत्व-कार्य-करत्वं विशेषणांशस्य तद्-अनुविधायित्व-मात्रम् एव, नैतावतोपायस्य नैरपेक्ष्य-हानिः “कृपया पर्यपालयत्" इत्यादिषु कृपा-साहचर्य-दर्शनात् ।
+
+तथात्वम् उक्तम् अस्या अपि — [[P21]]
 > "लक्ष्म्या सह हृषीकेशो देव्या कारुण्य-रूपया ।  
-> रक्षकस् सर्व-सिद्धान्ते वेदान्ते ऽपि च गीयते ॥" इति ।
+> रक्षकस् सर्व-सिद्धान्ते वेदान्ते ऽपि च गीयते ॥
+" इति ।
 
 अस्याः कारुण्य-रूपत्वं तद्-अतिशयापादकत्वेन तत्-प्राचुर्येण वा ।  
-अन्यथा चेतन-वस्तुनः कृपा-गुणत्वायोगात् ।  
-एवं सति "अहं मत्-प्राप्त्य्-उपायो वै साक्षाल्-लक्ष्मी-पतिस् स्वयं" इत्य्-उक्तेन "कारुणिकस् स्वयं" इत्य्-उक्तम् ।  
-एतद्-अभिप्रायेण विशिष्ट-तोक्तिः ।  
+अन्यथा चेतन-वस्तुनः कृपा-गुणत्वायोगात् ।
+
+एवं सति "अहं मत्-प्राप्त्य्-उपायो वै साक्षाल्-लक्ष्मी-पतिस् स्वयं" इत्य्-उक्तेन "कारुणिकस् स्वयं" इत्य्-उक्तम् ।
+
+एतद्-अभिप्रायेण विशिष्ट-तोक्तिः ।
+
 अन्यथा सर्वात्मना ऽनन्वये वक्तव्ये सति  
 सकल-श्रुति-स्मृतीतिहासादि-विरोधस् स्यात् ।  
-अस्याः पृथग्-उपायत्व-वचनं भगवत्-प्रेयसीत्व-मुखेन तत्-प्रसादन-द्वारेण ।  
-अन्यथास्याः पारार्थ्यायोगात् ।  
-अतः एव सर्व-कारणत्व-नियन्तृत्वादौ अपि भगवद्-अनुविधायित्वम् एव अस्याः स्वरूपम् इति अवगन्तव्यम् इति ।  
+अस्याः पृथग्-उपायत्व-वचनं भगवत्-प्रेयसीत्व-मुखेन तत्-प्रसादन-द्वारेण ।
+
+अन्यथास्याः पारार्थ्यायोगात् ।
+
+अतः एव सर्व-कारणत्व-नियन्तृत्वादौ अपि भगवद्-अनुविधायित्वम् एव अस्याः स्वरूपम् इति अवगन्तव्यम् इति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+The meaning is this: although Nārāyaṇa, who is the means and is qualified by the host of attributes such as knowledge and power, is also qualified by Lakṣmī, it is principally the qualified entity himself that accomplishes the function of the means; the qualifying entity merely conforms to him. This does not impair the independence of the means, just as the accompaniment of compassion is seen in “कृपया पयर्थपालयत्” (“he protected him out of compassion”). Thus it is also said of her:
+
+Hṛṣīkeśa together with the Goddess Lakṣmī, who is the embodiment of compassion, is celebrated as the protector in every established doctrine and in Vedānta itself.
+
+Her being the embodiment of compassion means that she brings about its increase or that it predominates in her. Otherwise a conscious entity cannot literally be the attribute of compassion. Thus the statement “अहम् मत्राभ्युपायो वै साक्षाल्लक्ष्मीपɚतस्स्वयम्” (“I myself, the Lord of Lakṣmī, am indeed the direct means here”) amounts to saying “the compassionate one himself.” The expression referring to the qualified entity is intended in this sense. Otherwise, if one were to assert her complete non-involvement, there would be a contradiction with all the Vedas, Smṛtis, Itihāsas and the like. Statements of her being the means separately refer to her being the beloved of the Lord and operate through her making him gracious. Otherwise her existence for another would be untenable. For this very reason, even in respect of being the cause of all, the controller and the like, her nature is to be understood as conformity to the Lord.
+</details>
+
+<details><summary>मूलम्</summary>
+
+उपाय-भूतस्य ज्ञान-शक्त्यादि-गुण-गण-विशिष्टस्य लक्ष्मी-विशिष्टत्वे ऽप्य् अस्य विशेष्यांश-भूतस्यैव प्राधान्येनोपायत्व-कार्य-करत्वं विशेषणांशस्य तद्-अनुविधायित्व-मात्रम् एव, नैतावतोपायस्य नैरपेक्ष्य-हानिः “कृपया पर्यपालयत्" इत्यादिषु कृपा-साहचर्य-दर्शनात् ।
+
+तथात्वम् उक्तम् अस्या अपि — [[P21]]
+> "लक्ष्म्या सह हृषीकेशो देव्या कारुण्य-रूपया ।  
+> रक्षकस् सर्व-सिद्धान्ते वेदान्ते ऽपि च गीयते ॥
+" इति ।
+
+अस्याः कारुण्य-रूपत्वं तद्-अतिशयापादकत्वेन तत्-प्राचुर्येण वा ।  
+अन्यथा चेतन-वस्तुनः कृपा-गुणत्वायोगात् ।
+
+एवं सति "अहं मत्-प्राप्त्य्-उपायो वै साक्षाल्-लक्ष्मी-पतिस् स्वयं" इत्य्-उक्तेन "कारुणिकस् स्वयं" इत्य्-उक्तम् ।
+
+एतद्-अभिप्रायेण विशिष्ट-तोक्तिः ।
+
+अन्यथा सर्वात्मना ऽनन्वये वक्तव्ये सति  
+सकल-श्रुति-स्मृतीतिहासादि-विरोधस् स्यात् ।  
+अस्याः पृथग्-उपायत्व-वचनं भगवत्-प्रेयसीत्व-मुखेन तत्-प्रसादन-द्वारेण ।
+
+अन्यथास्याः पारार्थ्यायोगात् ।
+
+अतः एव सर्व-कारणत्व-नियन्तृत्वादौ अपि भगवद्-अनुविधायित्वम् एव अस्याः स्वरूपम् इति अवगन्तव्यम् इति ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 अतः लक्ष्मी-गुण-विग्रह-विशिष्टस्य उपायत्वे  
 यथा विग्रहः शुभाश्रयत्वापादकः, यथा च गुणास् सूप-सदत्वादि तत् तत्-कार्योपयुक्ताः, तथास्या अपि पुरुषकार-कार्योपयोग इति निष्कर्ष इति ।
+</details>
 
----
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Therefore, when he who is qualified by Lakṣmī, his attributes and his form is the means, just as the form makes him an auspicious object of meditation and the attributes are useful for their respective functions, such as his being easily accessible [corrupt reading: सृपसदत्वाɘद], so she too is useful for the function of intercession. This is the conclusion of that position.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अतः लक्ष्मी-गुण-विग्रह-विशिष्टस्य उपायत्वे  
+यथा विग्रहः शुभाश्रयत्वापादकः, यथा च गुणास् सूप-सदत्वादि तत् तत्-कार्योपयुक्ताः, तथास्या अपि पुरुषकार-कार्योपयोग इति निष्कर्ष इति ।
+</details>
+
+<details><summary>लक्ष्मी-कटाक्षम् (श्रीवत्साङ्काचार्यः)</summary>
 
 (ल.क) तत्त्वदीबम् ऎऩ्ऱ नूलै ऎऴुदियवर् इङ्गु कूऱिगिऱार्: (इङ्गु अऩेग प्रमाणङ्गळैक् काट्टुगिऱार्.)
 
@@ -870,9 +2138,12 @@ Swami's taniyan is as follows—
 
 आगवे ऎम्बॆरुमाऩैच् सॊल्वदाल् भगवाऩ् ऎऩ्बदु ऎप्पडि तॆरियवरुगिऱदो, विग्रहविशिष्टः ऎऩ्ऱु सॊऩ्ऩबोदु विक्रहम् उपकारकम्-आऩदु ऎऩ्बदै ऎप्पडि काट्टुगिऱदो - एवमेव इहापि पुरुषकाररूपार्थोपयोगी भवति ऎऩ्ऱु कॊळ्वदु. इदुवे निष्कर्षम्.
 
----
-
 [[P26]]
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 (ल.उ.दी) अर्वाचीनास् तु —
 
@@ -883,45 +2154,283 @@ Swami's taniyan is as follows—
 > अहं मत्-प्राप्त्य्-उपायो वै साक्षाल्-लक्ष्मीपतिस् स्वयं ॥
 
 > लक्ष्मीः पुरुषकारत्वे वल्लभा प्राप्ति-योगिनी ।  
-> एतस्याश् च विशेषो ऽयं निगमान्तेषु शब्द्यते ॥"
+> एतस्याश् च विशेषो ऽयं निगमान्तेषु शब्द्यते ॥
+" इत्य्-अनेन व्यवस्था-वचनेन लक्ष्म्याः पुरुष-कारत्वम् एव, भगवत एवोपायत्वम् इति व्यवस्था सिद्ध्यति ।
+</details>
 
-इत्य्-अनेन व्यवस्था-वचनेन लक्ष्म्याः पुरुष-कारत्वम् एव, भगवत एवोपायत्वम् इति व्यवस्था सिद्ध्यति ।  
-वचनस्य व्यवस्थायाम् एव तात्पर्यं स्व-रसतः प्रतीयते ।  
-तथा हि "अहं मत्-प्राप्त्य्-उपाय" इत्य्-अनेन स्वस्य स्वयम् एवोपायत्वम् उक्त्वा “लक्ष्मीः पुरुष-कारेण वल्लभा प्राप्ति-योगिनी” इति लक्ष्म्याः पुरुष-कारत्वम् एव लक्ष्मी-पतिना प्रतिपादितम् ।  
-ततस् तस्या उपायत्वाभावो व्यक्तः ।  
-अन्यथा "अहं मत्-प्राप्त्य्-उपाय" इतिवत् लक्ष्मीश् च मत्-प्राप्त्य्-उपाय-भूतेति भगवान् एव अवदिष्यत् ।  
-न च तथा अवदत् ।  
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+The position of more recent authors
+
+More recent authors, however, say:
+
+For creatures falling downwards in saṃsāra, the great sages have designated Lakṣmī as the intercessor for attaining me. This is indeed my opinion too; otherwise the definition would not hold. I myself, the Lord of Lakṣmī, am indeed the direct means of attaining me [reading मत्प्राप्त्युपायो for corrupt मत्राभ्युपायो, supported by the subsequent discussion]. Lakṣmī, my beloved, is concerned with attainment through intercession. This distinctive characteristic of hers is proclaimed in the Vedānta.
+
+By this statement laying down a distinction, it is established that Lakṣmī has only the function of intercession and that the Lord alone is the means.
+</details>
+
+<details><summary>मूलम्</summary>
+
+(ल.उ.दी) अर्वाचीनास् तु —
+
+> "मत्प्राप्तिं प्रति जन्तूनां संसारे पतताम् अधः ।  
+> लक्ष्मीः पुरुषकारत्वे निर्दिष्टा परमर्षिभिः ॥
+
+> ममापि च मतं ह्य् एतत् नान्यथा लक्षणं भवेत् ।  
+> अहं मत्-प्राप्त्य्-उपायो वै साक्षाल्-लक्ष्मीपतिस् स्वयं ॥
+
+> लक्ष्मीः पुरुषकारत्वे वल्लभा प्राप्ति-योगिनी ।  
+> एतस्याश् च विशेषो ऽयं निगमान्तेषु शब्द्यते ॥
+" इत्य्-अनेन व्यवस्था-वचनेन लक्ष्म्याः पुरुष-कारत्वम् एव, भगवत एवोपायत्वम् इति व्यवस्था सिद्ध्यति ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+वचनस्य व्यवस्थायाम् एव तात्पर्यं स्व-रसतः प्रतीयते ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+That the statement intends precisely this allocation of functions is naturally understood. Having said, “अहं मत्राभ्युपायः” (I myself am the means),
+</details>
+
+<details><summary>मूलम्</summary>
+
+वचनस्य व्यवस्थायाम् एव तात्पर्यं स्व-रसतः प्रतीयते ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तथा हि "अहं मत्-प्राप्त्य्-उपाय" इत्य्-अनेन स्वस्य स्वयम् एवोपायत्वम् उक्त्वा “लक्ष्मीः पुरुष-कारेण वल्लभा प्राप्ति-योगिनी” इति लक्ष्म्याः पुरुष-कारत्वम् एव लक्ष्मी-पतिना प्रतिपादितम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+thus declaring himself to be the means personally, the Lord of Lakṣmī declares Lakṣmī to have only the intercessory function by saying, “लक्ष्मीः पुरुषकारेण वल्लभा प्राɟप्तयोəगनी” (Lakṣmī, my beloved, is concerned with attainment through intercession).
+</details>
+
+<details><summary>मूलम्</summary>
+
+तथा हि "अहं मत्-प्राप्त्य्-उपाय" इत्य्-अनेन स्वस्य स्वयम् एवोपायत्वम् उक्त्वा “लक्ष्मीः पुरुष-कारेण वल्लभा प्राप्ति-योगिनी” इति लक्ष्म्याः पुरुष-कारत्वम् एव लक्ष्मी-पतिना प्रतिपादितम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+ततस् तस्या उपायत्वाभावो व्यक्तः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Consequently her not being the means is evident.
+</details>
+
+<details><summary>मूलम्</summary>
+
+ततस् तस्या उपायत्वाभावो व्यक्तः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अन्यथा "अहं मत्-प्राप्त्य्-उपाय" इतिवत् लक्ष्मीश् च मत्-प्राप्त्य्-उपाय-भूतेति भगवान् एव अवदिष्यत् । न च तथा अवदत् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Otherwise the Lord would himself have said that Lakṣmī too is the means of attaining him, just as he said that he himself is the means. But he did not say so. On the contrary, he repeatedly declared only her intercession.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अन्यथा "अहं मत्-प्राप्त्य्-उपाय" इतिवत् लक्ष्मीश् च मत्-प्राप्त्य्-उपाय-भूतेति भगवान् एव अवदिष्यत् । न च तथा अवदत् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 प्रत्युत पुरुष-कारत्वम् एव पुनः पुनः प्रतिपादयति स्म ।  
-एवं च लक्ष्म्या उपायत्व-पक्षे जिज्ञासितोपायत्वाकथनम् अनुचितम् स्यात् ।  
+एवं च लक्ष्म्या उपायत्व-पक्षे जिज्ञासितोपायत्वाकथनम् अनुचितम् स्यात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+On the view that Lakṣmī is the means, such a statement concerning the means under inquiry would thus be inappropriate [the reading ɜजज्ञाɛसतोपायत्वकHनम् is retained, although the context may suggest omission of the means under inquiry].
+</details>
+
+<details><summary>मूलम्</summary>
+
+प्रत्युत पुरुष-कारत्वम् एव पुनः पुनः प्रतिपादयति स्म ।  
+एवं च लक्ष्म्या उपायत्व-पक्षे जिज्ञासितोपायत्वाकथनम् अनुचितम् स्यात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 न च "एतस्याश् च विशेषो ऽयम्" इति लक्ष्म्याः पुरुष-कारत्वं विशेष इत्य् उक्त्या  
 उपायत्वम् उभय-साधारणम् इति व्यज्यत इति वाच्यं  
-एतस्या अयम् विशेष इत्य्-अनेन पूर्वोक्तोपायत्वस्य लक्ष्म्य्-अपेक्षया विशेषत्वाभाव एव अवगम्यते ।  
-स च द्वेधा घटते — असम्भवात् अतिव्याप्त्या वा ।  
+एतस्या अयम् विशेष इत्य्-अनेन पूर्वोक्तोपायत्वस्य लक्ष्म्य्-अपेक्षया विशेषत्वाभाव एव अवगम्यते ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Nor should it be said that, by the words “एतस्याश्च əवशिेषोऽयम्” (this is her distinctive characteristic), intercession is said to be her distinctive property and it is thereby suggested that being the means is common to both. What is understood by “this is her distinctive characteristic” is only that the previously mentioned being the means is not distinctive with reference to Lakṣmī.
+</details>
+
+<details><summary>मूलम्</summary>
+
+न च "एतस्याश् च विशेषो ऽयम्" इति लक्ष्म्याः पुरुष-कारत्वं विशेष इत्य् उक्त्या  
+उपायत्वम् उभय-साधारणम् इति व्यज्यत इति वाच्यं  
+एतस्या अयम् विशेष इत्य्-अनेन पूर्वोक्तोपायत्वस्य लक्ष्म्य्-अपेक्षया विशेषत्वाभाव एव अवगम्यते ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+स च द्वेधा घटते — असम्भवात् अतिव्याप्त्या वा ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+This can occur in two ways: non-applicability or over-extension.
+</details>
+
+<details><summary>मूलम्</summary>
+
+स च द्वेधा घटते — असम्भवात् अतिव्याप्त्या वा ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 तत्र असम्भव-रूप-लक्षण-दोषाद् एव लक्ष्म्या उपायत्वं न विशेषः किन्तु पुरुष-कारत्वं विशेष इत्य् उक्तम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Here, because of the defect in a definition consisting in non-applicability, it is said that being the means is not Lakṣmī's distinctive characteristic, but intercession is.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तत्र असम्भव-रूप-लक्षण-दोषाद् एव लक्ष्म्या उपायत्वं न विशेषः किन्तु पुरुष-कारत्वं विशेष इत्य् उक्तम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 [[P27]]
+न चोपायत्वस्य लक्ष्मी-नारायणोभय-साधारण्यान् नारायणे ऽतिव्याप्ततया पुरुष-कारत्वम् एव विशेषः नोपायत्वम् इत्य् उक्तम् इति किं न स्याद् इति वाच्यं ।
+</details>
 
-न चोपायत्वस्य लक्ष्मी-नारायणोभय-साधारण्यान् नारायणे ऽतिव्याप्ततया पुरुष-कारत्वम् एव विशेषः नोपायत्वम् इत्य् उक्तम् इति किं न स्याद् इति वाच्यं ।  
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Nor can it be urged that, since being the means is common to Lakṣmī and Nārāyaṇa and extends to Nārāyaṇa, intercession alone, not being the means, is declared distinctive on account of over-extension. From the words “अहं मत्राभ्युपायो वै” (I indeed am the means) the Lord alone is understood to be the means, not Lakṣmī; hence it is non-applicability here.
+</details>
+
+<details><summary>मूलम्</summary>
+
+[[P27]]
+न चोपायत्वस्य लक्ष्मी-नारायणोभय-साधारण्यान् नारायणे ऽतिव्याप्ततया पुरुष-कारत्वम् एव विशेषः नोपायत्वम् इत्य् उक्तम् इति किं न स्याद् इति वाच्यं ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 "अहं मत्-प्राप्त्य्-उपायो वै” इत्य्-अनेन भगवत एवोपायत्वं प्रतीयते,  
-न लक्ष्म्याः, अतस् तत्रासम्भव एव ।  
-न च लक्ष्मीपतिर् इत्य् उक्त्या विशेषण-भूत-लक्ष्म्याश् चोपायत्वं प्रतीयत इति नासम्भवः, किं तु अतिव्याप्तिर् एव इति वाच्यं ।  
-विशेषार्थस्य विशेष्यान्वय एव स्वरसतः प्रतीयते, न तु विशेषणान्वयः ।  
+न लक्ष्म्याः, अतस् तत्रासम्भव एव ।
+
+न च लक्ष्मीपतिर् इत्य् उक्त्या विशेषण-भूत-लक्ष्म्याश् चोपायत्वं प्रतीयत इति नासम्भवः, किं तु अतिव्याप्तिर् एव इति वाच्यं ।
+
+विशेषार्थस्य विशेष्यान्वय एव स्वरसतः प्रतीयते, न तु विशेषणान्वयः ।
+
 यत्र विशेषणान्वयानङ्गीकारे बाधकम् अस्ति  
 तत्रास्वरसो ऽपि विशेषणान्वयः स्वीकर्तव्यः,  
-यथा लम्ब-कर्णम् आनयेत्यादौ ।  
-यदि बाधकाभाव-मात्राद् एव विशेषणान्वयो ऽपि स्यात् तर्हि चित्रगुम् आनय  
-इत्यादौ गवानयनम् अपि स्यात् बाधकाभावात् ।  
-यत्र विशेष्यान्वय-बाधस् तत्र विशेषणान्वय एव, यथा स्वर्गी ध्वस्त इत्यादौ ।  
+यथा लम्ब-कर्णम् आनयेत्यादौ । यदि बाधकाभाव-मात्राद् एव विशेषणान्वयो ऽपि स्यात् तर्हि चित्रगुम् आनय  
+इत्यादौ गवानयनम् अपि स्यात् बाधकाभावात् ।
+
+यत्र विशेष्यान्वय-बाधस् तत्र विशेषणान्वय एव, यथा स्वर्गी ध्वस्त इत्यादौ ।
+
 एवं च प्रकृते विशेष्यान्वये बाधाभावात् विशेषणान्वयानङ्गीकारे बाधकाभावाच् च विशेष्यान्वय एव, न विशेषणान्वयः ।
 
-अन्यथा लक्ष्मी-पतित्वस्य अपि लक्ष्म्याः विशेषणत्वाविशेषाद् उपायत्वान्वय-प्रसङ्गः ।  
+अन्यथा लक्ष्मी-पतित्वस्य अपि लक्ष्म्याः विशेषणत्वाविशेषाद् उपायत्वान्वय-प्रसङ्गः ।
+
 किञ्चोपायत्वस्य बाधकाभाव-मात्राद् विशेषणान्वयाभ्युपगमे  
 बह्व्-अतिप्रसङ्गः प्राप्नुयात्, “अस्यां स्थिते जगन्नाथं प्रपद्येत जनार्दनम्" इत्यादिषु  
 भगवद्-उपायत्व-प्रतिपादन-प्रकरणेषु  
 जगद्-आदि-बहु-विध-निरूपकाणाम् उपायत्वान्वय-प्रसङ्गः  
 तेषाम् उपायत्वाङ्गीकारे बाधकाभावाच् च ।
+</details>
 
----
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Nor should it be said that, from the expression 'Lord of Lakṣmī', the qualifying Lakṣmī too is understood to be the means, and that it is therefore over-extension rather than non-applicability. A particular predicated meaning is naturally understood as connected with the qualified entity, not with its qualifier. Where there is an impediment [conjecturally read 'to connection with the qualified entity' for the transcript's inconsistent əवशिेषणान्वयाङ्गीकारे], connection with the qualifier, even if unnatural, must be accepted, as in “लम्बकणर्थमानय” (bring the long-eared one). If connection with the qualifier also were to follow merely from the absence of an impediment, then in “ɚचित्रगुमानय” (bring the man possessing variegated cows) the cows too would have to be brought, since there is no impediment. Where connection with the qualified entity is precluded, there is connection with the qualifier alone, as in “स्वगर्गी ध्वस्तः” (the possessor of heaven has fallen [the intended destruction is of his heavenly status]). Here, therefore, since there is no impediment to connection with the qualified entity, and none requiring connection with the qualifier [conjectural interpretation of a contradictory reading], there is connection with the qualified entity alone, not with the qualifier.
+
+Otherwise the property of being the husband of Lakṣmī would itself have to be connected with being the means, since it is no less a qualifier than Lakṣmī is. Further, if connection of being the means with a qualifier is accepted simply because there is no impediment, there will be excessive extension. In passages concerning the Lord's being the means, such as “अस्यां ɠस्Hते जगन्नाHं प्रपयेत जनादर्थनम्” (when she is present, one should surrender to Janārdana, the Lord of the world [read प्रपद्येत]), the many different qualifying entities, such as the world, would also have to be the means, since they equally qualify him and there is no impediment to accepting them as the means.
+</details>
+
+<details><summary>मूलम्</summary>
+
+"अहं मत्-प्राप्त्य्-उपायो वै” इत्य्-अनेन भगवत एवोपायत्वं प्रतीयते,  
+न लक्ष्म्याः, अतस् तत्रासम्भव एव ।
+
+न च लक्ष्मीपतिर् इत्य् उक्त्या विशेषण-भूत-लक्ष्म्याश् चोपायत्वं प्रतीयत इति नासम्भवः, किं तु अतिव्याप्तिर् एव इति वाच्यं ।
+
+विशेषार्थस्य विशेष्यान्वय एव स्वरसतः प्रतीयते, न तु विशेषणान्वयः ।
+
+यत्र विशेषणान्वयानङ्गीकारे बाधकम् अस्ति  
+तत्रास्वरसो ऽपि विशेषणान्वयः स्वीकर्तव्यः,  
+यथा लम्ब-कर्णम् आनयेत्यादौ । यदि बाधकाभाव-मात्राद् एव विशेषणान्वयो ऽपि स्यात् तर्हि चित्रगुम् आनय  
+इत्यादौ गवानयनम् अपि स्यात् बाधकाभावात् ।
+
+यत्र विशेष्यान्वय-बाधस् तत्र विशेषणान्वय एव, यथा स्वर्गी ध्वस्त इत्यादौ ।
+
+एवं च प्रकृते विशेष्यान्वये बाधाभावात् विशेषणान्वयानङ्गीकारे बाधकाभावाच् च विशेष्यान्वय एव, न विशेषणान्वयः ।
+
+अन्यथा लक्ष्मी-पतित्वस्य अपि लक्ष्म्याः विशेषणत्वाविशेषाद् उपायत्वान्वय-प्रसङ्गः ।
+
+किञ्चोपायत्वस्य बाधकाभाव-मात्राद् विशेषणान्वयाभ्युपगमे  
+बह्व्-अतिप्रसङ्गः प्राप्नुयात्, “अस्यां स्थिते जगन्नाथं प्रपद्येत जनार्दनम्" इत्यादिषु  
+भगवद्-उपायत्व-प्रतिपादन-प्रकरणेषु  
+जगद्-आदि-बहु-विध-निरूपकाणाम् उपायत्वान्वय-प्रसङ्गः  
+तेषाम् उपायत्वाङ्गीकारे बाधकाभावाच् च ।
+</details>
+
+<details><summary>लक्ष्मी-कटाक्षम् (श्रीवत्साङ्काचार्यः)</summary>
 
 (ल.क) पुदियवर्गळाऩ सिलर् [एकदेशिगळ्] पिराट्टिक्कु पुरुषकारत्वमे उण्डु - ऎऩ्ऱु पिडिवादमागक् कूऱुगिऱार्गळ्. "मत्प्राप्तिं प्रति जन्तूनां ... एतस्याश्च विशेषोऽयं निगमान्तेषु शब्द्यते ॥" ऎऩ्बऩ पोऩ्ऱ व्यवस्तावसऩङ्गळैक् काट्टुगिऱार्गळ्. [संसारसागरत्तिल् कीऴे विऴुन्दु वरुम् जीवर्गळुक्कु -
 
@@ -937,44 +2446,183 @@ Swami's taniyan is as follows—
 
 मेलुम्, "अस्यां स्थितो जगन्नाथं प्रपद्येत जनार्दनम्" ऎऩ्ऱविडत्तिल् जगत्तुक्कॆल्लाम् तलैवराय् इरुप्पदु, असुर जऩङ्गळै हिंसिप्पदु ऎऩ्ऱु इरु सॊऱ्कळ् विशेषणङ्गळाय् उळ्ळऩ. इन्द इरण्डु विशेषणङ्गळुक्कु प्रबत्तव्य कोडियिल् भगवाऩैप् पोल् सम्बन्धम् कॊळ्ळ वेण्डिवरुम्. इदु ऒरुवरुक्कुम् विरुप्पमाऩदिल्लै.
 
----
-
 [[P30]]
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 (ल.उ.दी) किञ्चैवं सति अखण्डार्थ-वादी विजयेत "सत्यं ज्ञानम् अनन्तं ब्रह्म”  
 इत्यादि-स्वरूप-लक्षण-पर-समानाधिकरण-वाक्येषु  
-तद् आपादितस्य विशेषणानां परस्-परान्वयस्य अभ्युपगम-प्रसङ्गात् ।  
-अभ्युपगमे च तुल्य-न्यायतया चापसिद्धान्तः ।  
+तद् आपादितस्य विशेषणानां परस्-परान्वयस्य अभ्युपगम-प्रसङ्गात् ।
+
+अभ्युपगमे च तुल्य-न्यायतया चापसिद्धान्तः ।
+
 तस्माद् अखण्डार्थ-वादि-निरासार्थं विशेष्यान्वय एव स्व-रसः, न तु विशेषणान्वयः सर्व-वाक्यानां  
-तथैव व्युत्पत्तिर् इति वक्तव्यम् ।  
+तथैव व्युत्पत्तिर् इति वक्तव्यम् ।
+
 तथा च प्रकृते विशेषणान्वयासम्भवेन  
-उपायत्वे साधारण्य-प्रतीतिर् अयुक्ता एव ।
-
-ननु यद्यपि विशेष्य-मात्रान्वय एवोपायत्वस्य प्रतीतिः,  
+उपायत्वे साधारण्य-प्रतीतिर् अयुक्ता एव । ननु यद्यपि विशेष्य-मात्रान्वय एवोपायत्वस्य प्रतीतिः,  
 न विशेषणान्वये, तथापि स्थलान्तरे लक्ष्म्या अप्य्-उपायत्वप्रतीतेर् उपायत्वं साधारणम् इति सिद्धं कृत्वा  
-पुरुष-कारत्वं विशेष इत्य् उक्तिर् इति चेन् न ।  
-उपायत्व-वचनानाम् अन्यथा-सिद्धेर् वक्ष्यमाणत्वात्, स्थलान्तरे ऽप्य् उपायत्व-प्रतीतेर् अभावाद् उपायत्वं  
-न साधारणम् इत्य्-अर्थो ऽनुपपन्नः ।
+पुरुष-कारत्वं विशेष इत्य् उक्तिर् इति चेन् न । उपायत्व-वचनानाम् अन्यथा-सिद्धेर् वक्ष्यमाणत्वात्, स्थलान्तरे ऽप्य् उपायत्व-प्रतीतेर् अभावाद् उपायत्वं  
+न साधारणम् इत्य्-अर्थो ऽनुपपन्नः । नन्व् एवं सति व्यवस्था-वचन-बलाद् वचनान्तराणाम् अन्यथासिद्धिः, तद्-अप्रतिपत्तौ च विशेषणानन्वय-प्रयुक्त-व्यवस्था-सिद्धिर् इति चक्रकाश्रयापत्तिर् इति चेन् न ।
+</details>
 
-नन्व् एवं सति व्यवस्था-वचन-बलाद् वचनान्तराणाम् अन्यथासिद्धिः, तद्-अप्रतिपत्तौ च विशेषणानन्वय-प्रयुक्त-व्यवस्था-सिद्धिर् इति चक्रकाश्रयापत्तिर् इति चेन् न ।  
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Further, on this supposition the advocate of indivisible sentence meaning (akhaṇḍārtha) would triumph. In sentences in which words in the same case express the definition of the nature of Brahman, such as “सत्यं ज्ञानं अनन्तं ब्रह्म” (Brahman is truth, knowledge and infinite), one would have to accept on the same principle the mutual connection of the qualifiers alleged by that advocate. Acceptance would entail abandoning one's own doctrine. Therefore, in order to refute the advocate of indivisible sentence meaning, one must say that connection with the qualified entity alone is natural, not connection with the qualifiers, and that all sentences have been learned in this manner [read əवशिेष्यान्वय for the first əवशिेषणान्वय in the transcript]. Thus, since there is no connection with the qualifier here, the understanding of being the means as a common property is unjustified.
+
+Objection: Although being the means is understood to connect only with the qualified entity and not with the qualifier, in other passages Lakṣmī too is understood to be the means. Having established that it is common, the text declares intercession to be distinctive.
+
+Reply: No, since the statements of her being the means will be explained otherwise below. Since her being the means is not understood even elsewhere, the meaning that being the means is common and not distinctive is untenable.
+</details>
+
+<details><summary>मूलम्</summary>
+
+(ल.उ.दी) किञ्चैवं सति अखण्डार्थ-वादी विजयेत "सत्यं ज्ञानम् अनन्तं ब्रह्म”  
+इत्यादि-स्वरूप-लक्षण-पर-समानाधिकरण-वाक्येषु  
+तद् आपादितस्य विशेषणानां परस्-परान्वयस्य अभ्युपगम-प्रसङ्गात् ।
+
+अभ्युपगमे च तुल्य-न्यायतया चापसिद्धान्तः ।
+
+तस्माद् अखण्डार्थ-वादि-निरासार्थं विशेष्यान्वय एव स्व-रसः, न तु विशेषणान्वयः सर्व-वाक्यानां  
+तथैव व्युत्पत्तिर् इति वक्तव्यम् ।
+
+तथा च प्रकृते विशेषणान्वयासम्भवेन  
+उपायत्वे साधारण्य-प्रतीतिर् अयुक्ता एव । ननु यद्यपि विशेष्य-मात्रान्वय एवोपायत्वस्य प्रतीतिः,  
+न विशेषणान्वये, तथापि स्थलान्तरे लक्ष्म्या अप्य्-उपायत्वप्रतीतेर् उपायत्वं साधारणम् इति सिद्धं कृत्वा  
+पुरुष-कारत्वं विशेष इत्य् उक्तिर् इति चेन् न । उपायत्व-वचनानाम् अन्यथा-सिद्धेर् वक्ष्यमाणत्वात्, स्थलान्तरे ऽप्य् उपायत्व-प्रतीतेर् अभावाद् उपायत्वं  
+न साधारणम् इत्य्-अर्थो ऽनुपपन्नः । नन्व् एवं सति व्यवस्था-वचन-बलाद् वचनान्तराणाम् अन्यथासिद्धिः, तद्-अप्रतिपत्तौ च विशेषणानन्वय-प्रयुक्त-व्यवस्था-सिद्धिर् इति चक्रकाश्रयापत्तिर् इति चेन् न ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 विशेषणानन्वयस्य साधारण्या-प्रतिपत्ति-मूलकत्वाभावात् विधेयस्य विशेष्य-मात्रान्वय एव स्व-रसतस् सर्वत्र प्रतीयते,  
 न विशेषणानन्वय इत्य्-उक्तत्वात्, सर्व-वाक्यानां विधेयस्य विशेष्य-मात्रान्वय-बोधकत्व-व्युत्पत्ति-स्वारस्य बलेन विशेषणानन्वय-सिद्धेः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Objection: This entails circular dependence: the other passages are explained otherwise on the strength of the statement allocating the functions; once they are otherwise explained, commonality is not established; once that is not established, the allocation consequent on non-connection with the qualifier is established [conjecturally read असाधारण्य and əवशिेषणानन्वय where required by the argument].
+</details>
+
+<details><summary>मूलम्</summary>
+
+विशेषणानन्वयस्य साधारण्या-प्रतिपत्ति-मूलकत्वाभावात् विधेयस्य विशेष्य-मात्रान्वय एव स्व-रसतस् सर्वत्र प्रतीयते,  
+न विशेषणानन्वय इत्य्-उक्तत्वात्, सर्व-वाक्यानां विधेयस्य विशेष्य-मात्रान्वय-बोधकत्व-व्युत्पत्ति-स्वारस्य बलेन विशेषणानन्वय-सिद्धेः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 किञ्च, अहम् उपायस् सा पुरुष-कार-भूतेति विभाग-करणेन एकैक-व्यक्ति-नियतत्वेनैकस्य प्रतीतेर् भगवतः पुरुष-कारत्वाभावः लक्ष्म्याश् चोपायत्वाभावो  
-ऽर्थात् सिद्ध्यतीति तद्-बलाद् एव व्यवस्थासिद्धिः ।  
+ऽर्थात् सिद्ध्यतीति तद्-बलाद् एव व्यवस्थासिद्धिः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Reply: No, since non-connection with the qualifier is not dependent on a determination concerning commonality. It has been said that everywhere the predicate is naturally understood to connect only with the qualified entity and not with the qualifier. Non-connection with the qualifier follows from the natural usage whereby all sentences convey the connection of their predicate with the qualified entity alone. Moreover, by making the division 'I am the means; she is the intercessor', each is understood as restricted to one individual. It follows by implication that the Lord is not the intercessor and Lakṣmī is not the means.
+</details>
+
+<details><summary>मूलम्</summary>
+
+किञ्च, अहम् उपायस् सा पुरुष-कार-भूतेति विभाग-करणेन एकैक-व्यक्ति-नियतत्वेनैकस्य प्रतीतेर् भगवतः पुरुष-कारत्वाभावः लक्ष्म्याश् चोपायत्वाभावो  
+ऽर्थात् सिद्ध्यतीति तद्-बलाद् एव व्यवस्थासिद्धिः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 व्यवस्थाबलाद् एवोपायत्व-वचनानाम् अन्यथासिद्धिः, न तु उपायत्व-वचनानाम् अन्यथा-सिद्ध्य्-आदि-बलाद् व्यवस्थासिद्धिः ।
+</details>
 
-ननु वचनान्तरेषूपायत्व-प्रतिपादनेनानेन वचनेनोपायत्वाभाव-प्रतिपादनं विरुद्धम् इति चेन् न ।  
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+The allocation is established by this alone. It is on the strength of this allocation that the statements of her being the means are otherwise explained, not by the otherwise-explaining of those statements that the allocation is established.
+</details>
+
+<details><summary>मूलम्</summary>
+
+व्यवस्थाबलाद् एवोपायत्व-वचनानाम् अन्यथासिद्धिः, न तु उपायत्व-वचनानाम् अन्यथा-सिद्ध्य्-आदि-बलाद् व्यवस्थासिद्धिः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+ननु वचनान्तरेषूपायत्व-प्रतिपादनेनानेन वचनेनोपायत्वाभाव-प्रतिपादनं विरुद्धम् इति चेन् न ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Objection: Other passages declare her to be the means, so this passage's declaration that she is not the means is contradictory.
+</details>
+
+<details><summary>मूलम्</summary>
+
+ननु वचनान्तरेषूपायत्व-प्रतिपादनेनानेन वचनेनोपायत्वाभाव-प्रतिपादनं विरुद्धम् इति चेन् न ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 लक्ष्म्या उपायत्वं नास्तीति शब्द-विधया बोधकत्वाभावेन  
-विरोधाभावात्, अनेन वचनेन स्वार्थप्रतिपत्य्-अनन्तरं व्यवस्थित-विशेषाभिधानमहिम्ना
+विरोधाभावात्, अनेन वचनेन स्वार्थप्रतिपत्य्-अनन्तरं व्यवस्थित-विशेषाभिधानमहिम्ना [[P31]]
+इतर-निषेधस्य गम्यमानार्थत्वात् ।
+</details>
 
-[[P31]]
+<details><summary>सर्वाष् टीकाः</summary>
 
-इतर-निषेधस्य गम्यमानार्थत्वात् ।  
+<details><summary>GPT-6.2 Sol</summary>
+
+Reply: No, because it does not explicitly convey in words that Lakṣmī is not the means. After its own meaning is understood, the negation of the other function is implied by the force of its designation of distinct, allocated characteristics.
+</details>
+
+<details><summary>मूलम्</summary>
+
+लक्ष्म्या उपायत्वं नास्तीति शब्द-विधया बोधकत्वाभावेन  
+विरोधाभावात्, अनेन वचनेन स्वार्थप्रतिपत्य्-अनन्तरं व्यवस्थित-विशेषाभिधानमहिम्ना [[P31]]
+इतर-निषेधस्य गम्यमानार्थत्वात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 “विशेष-निषेधश् शेषाभ्यनुज्ञा-सूचकः” इतिवत् “विशेष-विधिश्  
 शेष-निषेध-सूचकः" इति न्यायात् ।
+</details>
 
----
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Just as “əवशिेषəनषेधश्शिेषाभ्यनुज्ञासूचिकः” (a particular prohibition indicates permission of the remainder), so “əवशिेषəवɚधश्शिेषəनषेधसूचिकः” (a particular prescription indicates prohibition of the remainder).
+</details>
+
+<details><summary>मूलम्</summary>
+
+“विशेष-निषेधश् शेषाभ्यनुज्ञा-सूचकः” इतिवत् “विशेष-विधिश्  
+शेष-निषेध-सूचकः" इति न्यायात् ।
+</details>
+
+<details><summary>लक्ष्मी-कटाक्षम् (श्रीवत्साङ्काचार्यः)</summary>
 
 (ल.क) मेलुम्, अखण्डार्थवादी ऎऩ्ऩप्पट्ट अद्वैतियै श्रीभाष्यकारर् मऱुक्कुम् प्रगरणमे ऒट्टामल् पोय्विडुम्. अदावदु - "सत्यं ज्ञानमनन्तं ब्रह्म" ऎऩ्ऱवाऱाऩ इडङ्गळिल् परमात्म स्वरूपत्तैक् काट्टित्तरुम् इत्तगैय वाक्यङ्गळिल् ऒव्वॊरु सॊल्लालुम् तॆरिविक्कप्पट्ट प्रम्ह विशेषणङ्गळ् यावऱ्ऱिऱ्कुम् ऒऩ्ऱोडु ऒऩ्ऱु अन्वयिप्पदु नीङ्गळ् कूऱुवदैप् पोल् ऒप्पुक्कॊळ्ळ वेण्डिवरुम्. अप्पडि ऒप्पुक्कॊळ्वदु नमदु सिद्धान्तत्तुक्कु विरुद्धम्. आगवे, अखण्डार्थवादी-कळै निरसिप्पदऱ्काग ऎल्लावऱ्ऱिऱ्कुम् विसेष्यमाऩ प्रम्हत्तिल् अन्वयिप्पदे नेरागुम्. ऒऩ्ऱोडॊऩ्ऱु विशेषणान्वयम् तगादु. आगवे इङ्गुम् विशेषणान्वयम् सम्बविक्कादबडियाल्, मोक्षोबायत्तिल् पिराट्टिक्कुम् सम्बन्धमुण्डु ऎऩ्बदु नेरिल्लै - ऎऩ्बदु पूर्वबक्षियिऩ् करुत्तु.
 
@@ -995,29 +2643,228 @@ Swami's taniyan is as follows—
 [[P33]]
 
 मऱ्ऱवैगळ् उण्डु - ऎऩ्बदु ताऩे तॆरियवरुम्] ऎऩ्ऱ न्यायम् पोल - विशेषविधिः शेषनिषेधसूचकः [ऒऩ्ऱै विधित्ताल्, अदैत्तविर मऱ्ऱ सामान्य धर्मङ्गळिल् इडैयूऱाऩवै अङ्गु इल्लै ऎऩ्बदै अदु कुऱिप्पाल् काट्टुम्] ऎऩ्ऱबडिक्कु इप्पडिये पॊरुळ् कॊळ्ळ वेण्डुम्.
+</details>
 
----
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 (ल.उ.दी) वस्तुतस् तु साधारण्य-प्रतीतिर् एवायोग्या  
-उभयोर् एक-रूपोपायत्वस्य दुर्निरूपत्वात्, लक्ष्म्या अनुमन्तृत्व-रूपम् उपायत्वम्, तच् च भगवति नास्ति ।  
-भगवतस् तु सर्व-पाप-निवर्तनानुकूल-सङ्कल्प-रूप-ज्ञानेच्छा-कृतिमत्त्वम् ।  
-तच् च लक्ष्म्या नास्तीति न साधारण्य-प्रयुक्त–दोषलेषावकाशः ।  
-अत एव भगवति विधीयमानोपायत्वस्य विशेषणान्वय-शङ्कापि दूरोत्सारिता ।
+उभयोर् एक-रूपोपायत्वस्य दुर्निरूपत्वात्, लक्ष्म्या अनुमन्तृत्व-रूपम् उपायत्वम्, तच् च भगवति नास्ति ।
+</details>
 
-ननु उपायत्वं कारणत्वं, तच् च अनन्यथा-सिद्ध-नियत-पूर्व-वृत्तित्वम् ।  
-तच् च साधारणम् इति चेन् न ।  
-व्यापार-कर्तृत्व-व्यापार-कर्मत्वोभय-राहित्ये सत्य् अपि कारणत्वं सत्तया कारणत्वम् एव ।  
-एवं-विध-सत्तया कारणत्वं ह्य् अदृष्ट-कालादीनाम् एव ।  
-तद्-अन्येषां तु कारणत्वं तत् तत्-कार्यानुकूल-व्यापार-कर्मत्वेन वा व्यापार-कर्तृत्वेन वा वक्तव्यम् ।  
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+In reality, the very understanding of commonality is untenable, because it is difficult to define being the means in the same form for both. Lakṣmī's being the means consists in being the consenter, and that is not present in the Lord.
+</details>
+
+<details><summary>मूलम्</summary>
+
+(ल.उ.दी) वस्तुतस् तु साधारण्य-प्रतीतिर् एवायोग्या  
+उभयोर् एक-रूपोपायत्वस्य दुर्निरूपत्वात्, लक्ष्म्या अनुमन्तृत्व-रूपम् उपायत्वम्, तच् च भगवति नास्ति ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+भगवतस् तु सर्व-पाप-निवर्तनानुकूल-सङ्कल्प-रूप-ज्ञानेच्छा-कृतिमत्त्वम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+The Lord's being the means consists in possessing knowledge, will and effort in the form of the resolve conducive to the removal of all sin.
+</details>
+
+<details><summary>मूलम्</summary>
+
+भगवतस् तु सर्व-पाप-निवर्तनानुकूल-सङ्कल्प-रूप-ज्ञानेच्छा-कृतिमत्त्वम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तच् च लक्ष्म्या नास्तीति न साधारण्य-प्रयुक्त–दोषलेषावकाशः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+This is not present in Lakṣmī. Consequently there is no commonality and not even scope for the defect mentioned.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तच् च लक्ष्म्या नास्तीति न साधारण्य-प्रयुक्त–दोषलेषावकाशः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अत एव भगवति विधीयमानोपायत्वस्य विशेषणान्वय-शङ्कापि दूरोत्सारिता ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+For this very reason the doubt whether being the means, predicated of the Lord, can connect with the qualifier is far removed.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अत एव भगवति विधीयमानोपायत्वस्य विशेषणान्वय-शङ्कापि दूरोत्सारिता ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+ननु उपायत्वं कारणत्वं, तच् च अनन्यथा-सिद्ध-नियत-पूर्व-वृत्तित्वम् । तच् च साधारणम् इति चेन् न ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Objection: Being the means is causality, and that consists in invariably preceding the effect without being explicable otherwise. This is common to both.
+</details>
+
+<details><summary>मूलम्</summary>
+
+ननु उपायत्वं कारणत्वं, तच् च अनन्यथा-सिद्ध-नियत-पूर्व-वृत्तित्वम् । तच् च साधारणम् इति चेन् न ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+व्यापार-कर्तृत्व-व्यापार-कर्मत्वोभय-राहित्ये सत्य् अपि कारणत्वं सत्तया कारणत्वम् एव ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Reply: No. Causality where neither agency in an operation nor being the object of an operation is present is causality by mere existence.
+</details>
+
+<details><summary>मूलम्</summary>
+
+व्यापार-कर्तृत्व-व्यापार-कर्मत्वोभय-राहित्ये सत्य् अपि कारणत्वं सत्तया कारणत्वम् एव ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+एवं-विध-सत्तया कारणत्वं ह्य् अदृष्ट-कालादीनाम् एव ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Causality of this kind belongs only to such things as unseen merit and time [read अदृष्टकालादीनाम्].
+</details>
+
+<details><summary>मूलम्</summary>
+
+एवं-विध-सत्तया कारणत्वं ह्य् अदृष्ट-कालादीनाम् एव ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तद्-अन्येषां तु कारणत्वं तत् तत्-कार्यानुकूल-व्यापार-कर्मत्वेन वा व्यापार-कर्तृत्वेन वा वक्तव्यम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+For other things causality must be stated either as being the object of an operation conducive to the particular effect or as being its agent.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तद्-अन्येषां तु कारणत्वं तत् तत्-कार्यानुकूल-व्यापार-कर्मत्वेन वा व्यापार-कर्तृत्वेन वा वक्तव्यम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 व्यापार-कर्मत्वस्य कर्त्रधिष्ठेयत्व-रूपत्वेन लक्ष्म्यास् तत्-सम्भवे ऽपि भगवद्-अधिष्ठितचतुर्मुखादिन्यायेन  
 कुलालाद्यधिष्ठितद्-अण्डादि-न्यायेन वा मोक्ष-रूप-कार्यं प्रति भगवत्य्-असम्भवः,  
 पुरुष-कारातिरिक्त-व्यापारासम्भवेन  
-लक्ष्म्याः कारणत्वानुपपत्तिः ।  
-व्यापार-कर्तृत्वेन कारणत्वस्य तु भगवत्य् एव सम्भवः,  
-तस्यैव "मोक्षयिष्यामि" इति सङ्कल्प-रूप-व्यापार-कर्तृत्व-प्रतीतेः ।  
-पुरुषकारातिरिक्त-मोक्षानुकूल-व्यापार-रहितायास् तस्यास् तथाविध-कारणत्वासम्भवान् न उभयोर् एकरूप-कारणत्वस्य असम्भवान् न विशेषणान्वय-प्रसक्तिः ।
+लक्ष्म्याः कारणत्वानुपपत्तिः ।
+</details>
 
-[[P34]]
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Being the object of an operation, which entails being directed by an agent, is impossible for the Lord. Even if possible for Lakṣmī, on the analogy of a stick directed by a potter or of the four-faced Brahmā and others directed by the Lord, her causality with regard to liberation is untenable, since no operation other than intercession is possible for her.
+</details>
+
+<details><summary>मूलम्</summary>
+
+व्यापार-कर्मत्वस्य कर्त्रधिष्ठेयत्व-रूपत्वेन लक्ष्म्यास् तत्-सम्भवे ऽपि भगवद्-अधिष्ठितचतुर्मुखादिन्यायेन  
+कुलालाद्यधिष्ठितद्-अण्डादि-न्यायेन वा मोक्ष-रूप-कार्यं प्रति भगवत्य्-असम्भवः,  
+पुरुष-कारातिरिक्त-व्यापारासम्भवेन  
+लक्ष्म्याः कारणत्वानुपपत्तिः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+व्यापार-कर्तृत्वेन कारणत्वस्य तु भगवत्य् एव सम्भवः,  
+तस्यैव "मोक्षयिष्यामि" इति सङ्कल्प-रूप-व्यापार-कर्तृत्व-प्रतीतेः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Causality through agency in an operation is possible only for the Lord, since he alone is understood as the agent of the operation consisting in the resolve “मोक्षɚयष्याɚम” (I shall liberate you).
+</details>
+
+<details><summary>मूलम्</summary>
+
+व्यापार-कर्तृत्वेन कारणत्वस्य तु भगवत्य् एव सम्भवः,  
+तस्यैव "मोक्षयिष्यामि" इति सङ्कल्प-रूप-व्यापार-कर्तृत्व-प्रतीतेः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+पुरुषकारातिरिक्त-मोक्षानुकूल-व्यापार-रहितायास् तस्यास् तथाविध-कारणत्वासम्भवान् न उभयोर् एकरूप-कारणत्वस्य असम्भवान् न विशेषणान्वय-प्रसक्तिः । [[P34]]
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Since she has no operation conducive to liberation apart from intercession, causality of this kind is impossible for her. As causality in an identical form is impossible for both, there is no occasion for connection with the qualifier.
+</details>
+
+<details><summary>मूलम्</summary>
+
+पुरुषकारातिरिक्त-मोक्षानुकूल-व्यापार-रहितायास् तस्यास् तथाविध-कारणत्वासम्भवान् न उभयोर् एकरूप-कारणत्वस्य असम्भवान् न विशेषणान्वय-प्रसक्तिः । [[P34]]
+</details>
+
+<details><summary>लक्ष्मी-कटाक्षम् (श्रीवत्साङ्काचार्यः)</summary>
 
 (ल.क) मेलुम् पूर्वबक्षि कूऱुगिऱाऩ्: पॆरुमाळ् - पिराट्टि ऎऩ्ऱ इरुवरुक्कुम् ऒरे मादिरियाऩ उपायत्वम् सॊल्लमुडियादु. पिराट्टिक्कु ऎम्बॆरुमाऩ् सॆयलै अप्पडिये नडक्कट्टुम् ऎऩ्ऱ अनुमन्तृत्वम् उण्डु. इदु भगवाऩिडम् किडैयादु. "ऎल्ला वगैयाऩ पाबङ्गळिलिरुन्दुम् पत्त सचेतनऩै मीट्टु मोक्षम् अळिक्किऱेऩ्" - ऎऩ्ऱल्लवो भगवाऩिऩ् सॆयल्. इदु पिराट्टिक्कु इल्लैये?
 
@@ -1032,21 +2879,99 @@ Swami's taniyan is as follows—
 [[P35]]
 
 सदुर्मुगऩाऩ पिरमऩै अदिष्टाऩम् सॆय्ददु पोऩ्ऱुम् जगत्कारणत्वम् मोक्षरूपमाऩ पयऩ् एऱ्पड - परिन्दु पेसुवदु भगवाऩिडत्तिल् - ऎऩ्ऱदैत्तविर वेऱु इल्लादबडियाल् - लक्ष्मिक्कु एऱ्पडादु. जगत्व्यापारङ्गळै साक्षात् आग भगवाऩे सॆय्दरुळ्वदाल् अदु भगवाऩ् ऒरुवरिडम् मट्टिलुमे इरुक्कुम्. एऩॆऩिल् मोक्षयिष्यामि = “उऩ्ऩै संसारबन्दत्तिलिरुन्दु विडुवित्तु मोक्षम् अळिक्कप् पोगिऱेऩ्" ऎऩ्ऱ सङ्कल्परूपमाऩ व्यापारम् भगवाऩ् ऒरुवरे सॆय्वदऩ्ऱो. पुरुषकारमायिरुप्पदु ऎऩ्ऱदु तविर मोक्षानुकूलमाऩ वेऱु व्यापारम् पिराट्टियाल् सॆय्यप्पडविल्लैयागैयाल् भगवाऩुक्कु विशेषमाग पिराट्टि अमैयमुडियादु. उपलक्षणविदया अन्वयमे.
+</details>
 
----
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 (ल.उ.दी) नन्व् एवम् अपि विशेषणान्वयः प्रसज्यत एव सत्तया कारणत्वस्य सम्भवात् भगवतस् सर्व-कार्याकारणत्वेन व्यापार-रूप-कार्यं प्रत्य् अपि कारणत्वस्य आवश्यकतया  
 तत्रापि व्यापारान्तरापेक्षया अनवस्थाप्रसङ्गेन  
-सुदूरं गत्वापि क्वचित् सत्तया कारणत्वं वाच्यम् ।  
-अन्यथा कार्य-मात्रानुत्पाद-प्रसङ्गः ।  
+सुदूरं गत्वापि क्वचित् सत्तया कारणत्वं वाच्यम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Objection: Even thus connection with the qualifier follows, since causality by existence is possible. Since the Lord is the cause of every effect, he must be the cause even of the effect consisting in an operation. If another operation is required there too, an infinite regress follows;
+</details>
+
+<details><summary>मूलम्</summary>
+
+(ल.उ.दी) नन्व् एवम् अपि विशेषणान्वयः प्रसज्यत एव सत्तया कारणत्वस्य सम्भवात् भगवतस् सर्व-कार्याकारणत्वेन व्यापार-रूप-कार्यं प्रत्य् अपि कारणत्वस्य आवश्यकतया  
+तत्रापि व्यापारान्तरापेक्षया अनवस्थाप्रसङ्गेन  
+सुदूरं गत्वापि क्वचित् सत्तया कारणत्वं वाच्यम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अन्यथा कार्य-मात्रानुत्पाद-प्रसङ्गः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+however far one proceeds, at some point causality by mere existence must be admitted.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अन्यथा कार्य-मात्रानुत्पाद-प्रसङ्गः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 तथा च तद् रीत्या मोक्षे ऽपि लक्ष्म्याः कारणत्वं व्यापारं विनैव स्व-रूप-सत्तामात्रेणोपपद्यत इति चेन् न ह्य् अनवस्थापरिहाराय  
 क्वचित् कार्यानुकूल-व्यापार-विशेष-व्यापारान्तरं करणत्वम् अङ्गीकृतम् इत्य् एतावता व्यापार-मुखेन सम्पादयितुं  
-योग्य-मोक्ष-रूप-कार्ये ऽपि तथा वक्तुं शक्यम्, अन्यथा क्वचिद् अपि व्यापारापेक्षा न स्यात् ।  
+योग्य-मोक्ष-रूप-कार्ये ऽपि तथा वक्तुं शक्यम्, अन्यथा क्वचिद् अपि व्यापारापेक्षा न स्यात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Otherwise no effect at all could arise. In like manner Lakṣmī's causality regarding liberation is explicable by the mere existence of her nature without an operation.
+
+Reply: No. Merely because, to avoid infinite regress, causality regarding a particular operation conducive to an effect is accepted without another operation, the same cannot be stated regarding liberation, an effect capable of being accomplished through an operation.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तथा च तद् रीत्या मोक्षे ऽपि लक्ष्म्याः कारणत्वं व्यापारं विनैव स्व-रूप-सत्तामात्रेणोपपद्यत इति चेन् न ह्य् अनवस्थापरिहाराय  
+क्वचित् कार्यानुकूल-व्यापार-विशेष-व्यापारान्तरं करणत्वम् अङ्गीकृतम् इत्य् एतावता व्यापार-मुखेन सम्पादयितुं  
+योग्य-मोक्ष-रूप-कार्ये ऽपि तथा वक्तुं शक्यम्, अन्यथा क्वचिद् अपि व्यापारापेक्षा न स्यात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 तस्माद् व्यापार-मुखेन मोक्ष-कारणत्व-सम्भवेन  
 प्राधान्येन कार्यं प्रति चेतन-भूतायास् तस्यास् सत्तया कारणत्वम् अनुपपन्नम् इति मोक्षं प्रति  
 नाना-विध-कारणत्वस्य अप्य् असम्भवेन उपायत्वस्य न साधारण्यम् इत्य् उपायत्वं भगवतो विशेष एव ।
+</details>
 
----
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Otherwise an operation would be required nowhere. Therefore, since causality regarding liberation is possible through an operation, it is untenable that she, a conscious being, should be a cause by mere existence principally with regard to the effect. Since causality even in these various forms is impossible for her regarding liberation [apart from intercession], being the means is not common and is a distinctive property of the Lord.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तस्माद् व्यापार-मुखेन मोक्ष-कारणत्व-सम्भवेन  
+प्राधान्येन कार्यं प्रति चेतन-भूतायास् तस्यास् सत्तया कारणत्वम् अनुपपन्नम् इति मोक्षं प्रति  
+नाना-विध-कारणत्वस्य अप्य् असम्भवेन उपायत्वस्य न साधारण्यम् इत्य् उपायत्वं भगवतो विशेष एव ।
+</details>
+
+<details><summary>लक्ष्मी-कटाक्षम् (श्रीवत्साङ्काचार्यः)</summary>
 
 (ल.क) वेऱु वगैयिल् मीण्डुम् आक्षेपम्:
 
@@ -1055,46 +2980,263 @@ Swami's taniyan is as follows—
 इदऱ्कु पदिल् - सिल इडङ्गळिल् कल्पक-कार्यम् उण्डाग व्यापारम् सॆय्याविडिऩुम् सत्तामात्रम् इरुन्दाल् पोदुम् ऎऩ्ऱु ऒप्पिऩोम्. अदैक्कॊण्डु इङ्गु मोक्षरूपगार्यत्तिलुम् सॊल्लमुडियादु. इप्पडिच् सॊऩ्ऩाल् ऒरु इडत्तिलुम् व्यापारापेक्षैये इरुक्कादु. आगवे मोक्षरूपमाऩ कार्यम् एऱ्पड पिराट्टियिऩ् सत्तै आवश्यगम्. भगवाऩुक्कु विशेषणबूदैयाय् निऩ्ऱु पिराट्टियुम् कारणमे. आऩबडियाल्
 
 [[P36]]
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 (ल.उ.दी) किञ्च "मत्प्राप्तिं प्रती" त्यादिवचनार्थ-पर्यालोचनायां  
-न केवलं साधारण्याभावः किन्तु भगवदसाधारण्यमेवोपायत्वे सिद्ध्यति ।  
+न केवलं साधारण्याभावः किन्तु भगवदसाधारण्यमेवोपायत्वे सिद्ध्यति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Further, consideration of the meaning of the passage beginning “मत्प्राɫप्तं प्रɚत” (for attaining me) establishes not merely absence of commonality but the exclusivity of the Lord's being the means.
+</details>
+
+<details><summary>मूलम्</summary>
+
+(ल.उ.दी) किञ्च "मत्प्राप्तिं प्रती" त्यादिवचनार्थ-पर्यालोचनायां  
+न केवलं साधारण्याभावः किन्तु भगवदसाधारण्यमेवोपायत्वे सिद्ध्यति ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 तथाहि — मत्प्राप्तिं प्रति लक्ष्मीः पुरुष-कारत्वेन निर्दिष्टा  
 ममापि मतम् एतत्, एतत् पुरुष-कारत्वं लक्ष्म्या इति ममापि सम्मतं, नान्यथा लक्षणं भवेत्, अन्यथा प्रकारान्तराभ्युपगमे  
 पुरुष-कारातिरिक्तोपायत्वाकाराभ्युपगमे न लक्षणं भवेन् मम  
-उपायत्वं लक्षणम् एव न भवेत्, लक्ष्म्याम् अति प्रसक्तेर् इत्य् अर्थः ।  
+उपायत्वं लक्षणम् एव न भवेत्, लक्ष्म्याम् अति प्रसक्तेर् इत्य् अर्थः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Thus: Lakṣmī has been designated as the intercessor for attaining me. This is my opinion too: I too agree that Lakṣmī has this intercessory function. “नान्यHा लक्षणं भवेत्” (otherwise the definition would not hold) means that if another mode, being the means in addition to intercession, were admitted, the property of being the means of attainment would not be a definition at all, since it would extend excessively to Lakṣmī.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तथाहि — मत्प्राप्तिं प्रति लक्ष्मीः पुरुष-कारत्वेन निर्दिष्टा  
+ममापि मतम् एतत्, एतत् पुरुष-कारत्वं लक्ष्म्या इति ममापि सम्मतं, नान्यथा लक्षणं भवेत्, अन्यथा प्रकारान्तराभ्युपगमे  
+पुरुष-कारातिरिक्तोपायत्वाकाराभ्युपगमे न लक्षणं भवेन् मम  
+उपायत्वं लक्षणम् एव न भवेत्, लक्ष्म्याम् अति प्रसक्तेर् इत्य् अर्थः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 जगत्-कारणत्व–मोक्ष-प्रदत्वयोर् ब्रह्म-लक्षणत्वेन बहु-प्रमाण-सिद्धतया मोक्ष-प्रदत्वं ब्रह्म-लक्षणम् इति जगत्-प्रसिद्धम्, अत एव आचार्यैर् अप्य् अनुगृहीतम् "एते हि राज्ञि  
-छत्र-चामरवद् ब्रह्मणो ऽसाधारणं चिह्नम्" इति ।  
-ब्रह्मत्वं च न लक्ष्म्या इत्य्-उत्तरत्र स्थापयिष्यते ।  
-न चास्मिन् वचने उपायत्वाप्रतीतेर् अप्रसक्तम् उपायत्वम् इति तस्य लक्षणत्वाभाव-लक्षणानिष्प्र-सञ्जनं कथम् इव सङ्गच्छेत इति वाच्यं,
+छत्र-चामरवद् ब्रह्मणो ऽसाधारणं चिह्नम्" इति ।
+</details>
 
-[[P37]]
+<details><summary>सर्वाष् टीकाः</summary>
 
-पुरुष-कारत्व–स्वरूप-पर्यालोचनायां तद् अन्तर्गतत्वेनोपायत्व-प्रतीतेर् आवश्यकत्वात् ।  
+<details><summary>GPT-6.2 Sol</summary>
+
+Since many authorities establish being the cause of the world and being the bestower of liberation as defining characteristics of Brahman, it is universally known that bestowing liberation is a definition of Brahman. Hence the teachers too have graciously said, “एते əह राɚज्ञ छत्रचिामरवद्ब्रह्मणोऽसाधारणं ɚचिह्नम्” (these indeed are the distinctive marks of Brahman, like the parasol and fly-whisk in the case of a king).
+</details>
+
+<details><summary>मूलम्</summary>
+
+जगत्-कारणत्व–मोक्ष-प्रदत्वयोर् ब्रह्म-लक्षणत्वेन बहु-प्रमाण-सिद्धतया मोक्ष-प्रदत्वं ब्रह्म-लक्षणम् इति जगत्-प्रसिद्धम्, अत एव आचार्यैर् अप्य् अनुगृहीतम् "एते हि राज्ञि  
+छत्र-चामरवद् ब्रह्मणो ऽसाधारणं चिह्नम्" इति ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+ब्रह्मत्वं च न लक्ष्म्या इत्य्-उत्तरत्र स्थापयिष्यते ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+That Lakṣmī is not Brahman will be established later.
+</details>
+
+<details><summary>मूलम्</summary>
+
+ब्रह्मत्वं च न लक्ष्म्या इत्य्-उत्तरत्र स्थापयिष्यते ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+न चास्मिन् वचने उपायत्वाप्रतीतेर् अप्रसक्तम् उपायत्वम् इति तस्य लक्षणत्वाभाव-लक्षणानिष्प्र-सञ्जनं कथम् इव सङ्गच्छेत इति वाच्यं, [[P37]]
+पुरुष-कारत्व–स्वरूप-पर्यालोचनायां तद् अन्तर्गतत्वेनोपायत्व-प्रतीतेर् आवश्यकत्वात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Nor should it be said that, since being the means is not understood in this statement, there is no occasion for it and hence the allegation of the undesirable consequence that it would not be a definition cannot be coherent. For, on considering the nature of intercession, being a means must necessarily be understood as included within it.
+</details>
+
+<details><summary>मूलम्</summary>
+
+न चास्मिन् वचने उपायत्वाप्रतीतेर् अप्रसक्तम् उपायत्वम् इति तस्य लक्षणत्वाभाव-लक्षणानिष्प्र-सञ्जनं कथम् इव सङ्गच्छेत इति वाच्यं, [[P37]]
+पुरुष-कारत्व–स्वरूप-पर्यालोचनायां तद् अन्तर्गतत्वेनोपायत्व-प्रतीतेर् आवश्यकत्वात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 अथवा — प्रकारान्तरेणोपयोगे ज्ञापकं नास्तीति संसाराधः प्रपतितानां तन्-निवर्तनानुकूल-व्यापार-विचारण–प्रकरण-बलात् तद् आनुकूल्यं पुरुषकार-मुखेन — न तूपायत्व-मुखेन इति सिद्ध्यति — अन्यथा पुरुष-कारत्वाभावे,  
-लक्षणं न भवेत् पुरुष-कारत्वं लक्षणं न भवेद् इत्य् अयम् अर्थो ऽनुपपन्नः, पुरुष-कारत्वानङ्गीकारे तल्-लक्षणत्वाभावस्य इष्टापादन-रूपत्वात् ।  
+लक्षणं न भवेत् पुरुष-कारत्वं लक्षणं न भवेद् इत्य् अयम् अर्थो ऽनुपपन्नः, पुरुष-कारत्वानङ्गीकारे तल्-लक्षणत्वाभावस्य इष्टापादन-रूपत्वात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Alternatively, the meaning is that there is no evidence of her utility in a different mode. Since the context is the inquiry into the operation conducive to removing the condition of those who have fallen downwards in saṃsāra, it is established that her assistance in that regard is through intercession, not through being the means. Otherwise the meaning 'if intercession is absent, intercession would not be a defining characteristic' would be untenable, for if intercession is not accepted, the consequence alleged, namely the absence of its defining character, would be welcome. On the second construction, the word lakṣaṇa means an indicator, and 'would not be' means 'there is none'. The meaning thus comes to this: there is no indicator of Lakṣmī's utility for attaining me in any mode other than intercession, and hence my opinion is that she has intercession alone. Consequently it is quite evident that the Lord alone is the means. Further, by the force of the word svayam (himself), the exclusion of a means other than the Lord is established. Otherwise the word svayam would be purposeless. Thus by the force of svayam and of the expression “एतस्याश्च əवशिेषोऽयम्” (and this is her distinctive property), the meaning understood is that the previously stated being the means is my distinctive property alone, while intercession is her distinctive property alone. The meaning that being the means is common to both but intercession alone is distinctive of her is not understood. The ca in etasyāś ca has the sense of tu (whereas). Or ca denotes conjunction.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अथवा — प्रकारान्तरेणोपयोगे ज्ञापकं नास्तीति संसाराधः प्रपतितानां तन्-निवर्तनानुकूल-व्यापार-विचारण–प्रकरण-बलात् तद् आनुकूल्यं पुरुषकार-मुखेन — न तूपायत्व-मुखेन इति सिद्ध्यति — अन्यथा पुरुष-कारत्वाभावे,  
+लक्षणं न भवेत् पुरुष-कारत्वं लक्षणं न भवेद् इत्य् अयम् अर्थो ऽनुपपन्नः, पुरुष-कारत्वानङ्गीकारे तल्-लक्षणत्वाभावस्य इष्टापादन-रूपत्वात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 द्वितीय-योजनायां लक्षण-शब्दो ज्ञापक-परः, न भवेद् इत्यस्य नास्तीत्यर्थः एवं च सति  
-मत्प्राप्तिं प्रति लक्ष्म्याः पुरुष-कारत्वातिरिक्ताकारेण उपयोग-ज्ञापकं नास्तीति पुरुष-कारत्वम् एव तस्या इति ममाभिमतम् इत्य्-अर्थः पर्यवसन्नो भवति ।  
+मत्प्राप्तिं प्रति लक्ष्म्याः पुरुष-कारत्वातिरिक्ताकारेण उपयोग-ज्ञापकं नास्तीति पुरुष-कारत्वम् एव तस्या इति ममाभिमतम् इत्य्-अर्थः पर्यवसन्नो भवति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Two mutually differentiating definitions of the Lord and Lakṣmī are intended here. By 'this is her distinctive characteristic' it is said that Lakṣmī's intercession distinguishes her from the Lord, and by that very expression it is suggested that the Lord's being the means distinguishes him from Lakṣmī. In “एतस्याश्च əवशिेषोऽयं əनगमान्तेषु शिब्दयते” (and this distinctive characteristic of hers is proclaimed in Vedānta), the word ca conjoins the sense that my being the direct means is proclaimed in Vedānta as my distinctive characteristic.
+</details>
+
+<details><summary>मूलम्</summary>
+
+द्वितीय-योजनायां लक्षण-शब्दो ज्ञापक-परः, न भवेद् इत्यस्य नास्तीत्यर्थः एवं च सति  
+मत्प्राप्तिं प्रति लक्ष्म्याः पुरुष-कारत्वातिरिक्ताकारेण उपयोग-ज्ञापकं नास्तीति पुरुष-कारत्वम् एव तस्या इति ममाभिमतम् इत्य्-अर्थः पर्यवसन्नो भवति ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 ततश् चोपायत्वं भगवत एवेति सुव्यक्तम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Further, if sākṣāt (directly) is construed in the order in which it is heard, it serves no purpose;
+</details>
+
+<details><summary>मूलम्</summary>
+
+ततश् चोपायत्वं भगवत एवेति सुव्यक्तम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 किञ्च, स्वयम्-पद-महिम्ना च भगवद्-व्यतिरिक्तोपायत्वस्य व्यवच्छेद-सिद्धिः, अन्यथा स्वयम्पद-वैयर्थ्यापत्तेः  
 तस्मात् स्वयम्-पद-महिम्ना, “एतस्याश् च विशेषो ऽयम्” इत्य्-उक्तिमहिम्ना च पूर्वोक्तोपायत्वं ममैव विशेषः,  
-एतस्यास् तु पुरुष-कारत्वम् एव विशेष इत्य्-अयम् अर्थः प्रतीयते, उपायत्वम् उभय-साधारणं, पुरुषकारत्वम् एव तस्या विशेष इत्य्-अयम् अर्थस् तु न प्रतीयते, "एतस्याश् च" इत्य्-अत्र चस् त्वर्थः ।  
-यद् वा, चस् समुच्चये ।  
-भगवतो लक्ष्म्याश् च परस्पर-व्यावर्तक-लक्षण-द्वयम् इह विवक्षितम्, "एतस्या अयम् विशेषः" इत्य्-अनेन लक्ष्म्याः पुरुष-कारत्वं भगवद्-अपेक्षया व्यावर्तकम् इत्य् उक्तम्, भगवतस् तूपायत्वं लक्ष्म्यपेक्षया व्यावर्तकम् इति तेनैव व्यज्यते, "एतस्याश् च विशेषो ऽयं निगमान्तेषु शब्द्यते" इत्य्-अत्र  
-मम साक्षाद् उपायत्वं विशेष इति निगमान्तेषु शब्द्यत इत्य्-एवं-रूपार्थस्य च-शब्देन समुचितत्वात् ।
+एतस्यास् तु पुरुष-कारत्वम् एव विशेष इत्य्-अयम् अर्थः प्रतीयते, उपायत्वम् उभय-साधारणं, पुरुषकारत्वम् एव तस्या विशेष इत्य्-अयम् अर्थस् तु न प्रतीयते, "एतस्याश् च" इत्य्-अत्र चस् त्वर्थः । यद् वा, चस् समुच्चये । भगवतो लक्ष्म्याश् च परस्पर-व्यावर्तक-लक्षण-द्वयम् इह विवक्षितम्, "एतस्या अयम् विशेषः" इत्य्-अनेन लक्ष्म्याः पुरुष-कारत्वं भगवद्-अपेक्षया व्यावर्तकम् इत्य् उक्तम्, भगवतस् तूपायत्वं लक्ष्म्यपेक्षया व्यावर्तकम् इति तेनैव व्यज्यते, "एतस्याश् च विशेषो ऽयं निगमान्तेषु शब्द्यते" इत्य्-अत्र  
+मम साक्षाद् उपायत्वं विशेष इति निगमान्तेषु शब्द्यत इत्य्-एवं-रूपार्थस्य च-शब्देन समुचितत्वात् । [[P38]]
+किञ्च, साक्षात् पदस्य यथाश्रुतान्वये प्रयोजनाभावाद् उपाय-पदान्वये परम्परोपायत्व-व्यावृत्ति-मुखेन साक्षाद् उपायत्वं भगवत एव लक्षणतया सिद्ध्यति, लक्ष्म्यास् तु परम्परोपायत्वम्, तच् च पुरुषकारत्वे पर्यवस्यति, न च "एतस्याश् च विशेषो ऽयम्” इति वन् मम उपायत्वं विशेष इति भगवता नोक्तम्, अतः कथं परस्पर-व्यावर्तक-लक्षण-द्वय-परत्वम् इति वाच्यम्, न हि लक्ष्म्या इदम् लक्षणम् इत्य् एतावता स्वस्यापीदम् लक्षणम् इति वक्तव्यम् इति निर्बन्धः, अप्रयोजकत्वात्, अहम् साक्षान्-मत्प्राप्त्युपाय इत्य्-अनेन लक्षणत्वाकारस्य स्फुटत्वान् ममैवोपायत्वं विशेष इति नोक्तम् । किञ्च, च-शब्देन ममोपायत्वं विशेष इति द्योतितत्वात् तथा कण्ठरवेण नोक्तम् ।
+</details>
 
-[[P38]]
+<details><summary>सर्वाष् टीकाः</summary>
 
-किञ्च, साक्षात् पदस्य यथाश्रुतान्वये प्रयोजनाभावाद् उपाय-पदान्वये परम्परोपायत्व-व्यावृत्ति-मुखेन साक्षाद् उपायत्वं भगवत एव लक्षणतया सिद्ध्यति, लक्ष्म्यास् तु परम्परोपायत्वम्, तच् च पुरुषकारत्वे पर्यवस्यति, न च "एतस्याश् च विशेषो ऽयम्” इति वन् मम उपायत्वं विशेष इति भगवता नोक्तम्, अतः कथं परस्पर-व्यावर्तक-लक्षण-द्वय-परत्वम् इति वाच्यम्, न हि लक्ष्म्या इदम् लक्षणम् इत्य् एतावता स्वस्यापीदम् लक्षणम् इति वक्तव्यम् इति निर्बन्धः, अप्रयोजकत्वात्, अहम् साक्षान्-मत्प्राप्त्युपाय इत्य्-अनेन लक्षणत्वाकारस्य स्फुटत्वान् ममैवोपायत्वं विशेष इति नोक्तम् ।  
-किञ्च, च-शब्देन ममोपायत्वं विशेष इति द्योतितत्वात् तथा कण्ठरवेण नोक्तम् ।  
+<details><summary>GPT-6.2 Sol</summary>
+
+it is purposeful if construed with upāya, since it then excludes being an indirect means. Once its connection with upāya is established, being the direct means is established as the defining characteristic of the Lord alone. Lakṣmī is an indirect means, which amounts to intercession. Nor should it be said: the Lord has not said 'being the means is my distinctive characteristic' as he said 'this is her distinctive characteristic'; how, then, can two mutually differentiating definitions be intended? There is no rule that merely because he states that this is Lakṣmī's definition, he must also state that this is his own definition; that requirement serves no purpose. Since its character as a definition is quite evident from 'I am the direct means of attaining me', he did not say 'being the means is my distinctive characteristic alone'. Moreover, because the word ca indicates that being the means is his distinctive characteristic, he did not say it explicitly.
+</details>
+
+<details><summary>मूलम्</summary>
+
+किञ्च, स्वयम्-पद-महिम्ना च भगवद्-व्यतिरिक्तोपायत्वस्य व्यवच्छेद-सिद्धिः, अन्यथा स्वयम्पद-वैयर्थ्यापत्तेः  
+तस्मात् स्वयम्-पद-महिम्ना, “एतस्याश् च विशेषो ऽयम्” इत्य्-उक्तिमहिम्ना च पूर्वोक्तोपायत्वं ममैव विशेषः,  
+एतस्यास् तु पुरुष-कारत्वम् एव विशेष इत्य्-अयम् अर्थः प्रतीयते, उपायत्वम् उभय-साधारणं, पुरुषकारत्वम् एव तस्या विशेष इत्य्-अयम् अर्थस् तु न प्रतीयते, "एतस्याश् च" इत्य्-अत्र चस् त्वर्थः । यद् वा, चस् समुच्चये । भगवतो लक्ष्म्याश् च परस्पर-व्यावर्तक-लक्षण-द्वयम् इह विवक्षितम्, "एतस्या अयम् विशेषः" इत्य्-अनेन लक्ष्म्याः पुरुष-कारत्वं भगवद्-अपेक्षया व्यावर्तकम् इत्य् उक्तम्, भगवतस् तूपायत्वं लक्ष्म्यपेक्षया व्यावर्तकम् इति तेनैव व्यज्यते, "एतस्याश् च विशेषो ऽयं निगमान्तेषु शब्द्यते" इत्य्-अत्र  
+मम साक्षाद् उपायत्वं विशेष इति निगमान्तेषु शब्द्यत इत्य्-एवं-रूपार्थस्य च-शब्देन समुचितत्वात् । [[P38]]
+किञ्च, साक्षात् पदस्य यथाश्रुतान्वये प्रयोजनाभावाद् उपाय-पदान्वये परम्परोपायत्व-व्यावृत्ति-मुखेन साक्षाद् उपायत्वं भगवत एव लक्षणतया सिद्ध्यति, लक्ष्म्यास् तु परम्परोपायत्वम्, तच् च पुरुषकारत्वे पर्यवस्यति, न च "एतस्याश् च विशेषो ऽयम्” इति वन् मम उपायत्वं विशेष इति भगवता नोक्तम्, अतः कथं परस्पर-व्यावर्तक-लक्षण-द्वय-परत्वम् इति वाच्यम्, न हि लक्ष्म्या इदम् लक्षणम् इत्य् एतावता स्वस्यापीदम् लक्षणम् इति वक्तव्यम् इति निर्बन्धः, अप्रयोजकत्वात्, अहम् साक्षान्-मत्प्राप्त्युपाय इत्य्-अनेन लक्षणत्वाकारस्य स्फुटत्वान् ममैवोपायत्वं विशेष इति नोक्तम् । किञ्च, च-शब्देन ममोपायत्वं विशेष इति द्योतितत्वात् तथा कण्ठरवेण नोक्तम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 एवं च व्यवस्था-वचन-बलात् लक्ष्म्या अनुपायत्वे  
-सिद्धे तद् उपायत्व-वचनानां पुरुष-कारत्व-प्रयुक्त-परम्परोपायत्व-पर्यवसानम् एव उचितम् ।  
-न चैवं मुख्यार्थ-त्याग-दोषः, त्यागस्य अनन्यथा-सिद्ध-व्यवस्था-वचन-मूलत्वेन अदोषत्वात् ।  
-एकम् अपि वचनं व्यवस्थापरं चेत् परस्-सहस्रवचनान्य् अपि तद्-अविरुद्धार्थकान्य् एव योजनीयानि ।
+सिद्धे तद् उपायत्व-वचनानां पुरुष-कारत्व-प्रयुक्त-परम्परोपायत्व-पर्यवसानम् एव उचितम् ।
+</details>
 
----
+<details><summary>सर्वाष् टीकाः</summary>
 
-[[P39]]
+<details><summary>GPT-6.2 Sol</summary>
+
+Thus, once Lakṣmī's not being the means is established by the strength of the allocative statement, it is appropriate that the statements of her being the means should culminate in her being an indirect means by virtue of intercession.
+</details>
+
+<details><summary>मूलम्</summary>
+
+एवं च व्यवस्था-वचन-बलात् लक्ष्म्या अनुपायत्वे  
+सिद्धे तद् उपायत्व-वचनानां पुरुष-कारत्व-प्रयुक्त-परम्परोपायत्व-पर्यवसानम् एव उचितम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+न चैवं मुख्यार्थ-त्याग-दोषः, त्यागस्य अनन्यथा-सिद्ध-व्यवस्था-वचन-मूलत्वेन अदोषत्वात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+There is no defect of abandoning the primary meaning, since the abandonment rests on an allocative statement not explicable otherwise.
+</details>
+
+<details><summary>मूलम्</summary>
+
+न चैवं मुख्यार्थ-त्याग-दोषः, त्यागस्य अनन्यथा-सिद्ध-व्यवस्था-वचन-मूलत्वेन अदोषत्वात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+एकम् अपि वचनं व्यवस्थापरं चेत् परस्-सहस्रवचनान्य् अपि तद्-अविरुद्धार्थकान्य् एव योजनीयानि । [[P39]]
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+If even a single statement intends such allocation, thousands of statements must be construed accordingly [the transcript reads तɘद्वरुद्धिाHर्थकान्येव, literally 'as having a meaning contrary to it'; conjecturally read तदəवरुद्धिाHर्थकान्येव, 'as having a meaning not contrary to it'].
+</details>
+
+<details><summary>मूलम्</summary>
+
+एकम् अपि वचनं व्यवस्थापरं चेत् परस्-सहस्रवचनान्य् अपि तद्-अविरुद्धार्थकान्य् एव योजनीयानि । [[P39]]
+</details>
+
+<details><summary>लक्ष्मी-कटाक्षम् (श्रीवत्साङ्काचार्यः)</summary>
 
 (ल.क) "मत्प्राप्तिं प्रति जन्तूनां संसारे पततामधः । लक्ष्मीः पुरुषकारत्वे निर्दिष्टा परमर्षिभिः ॥” ऎऩ्ऱु कीऴे ऎडुत्त वसऩत्तिऩ् करुत्तै आराय्न्दाल् - मोक्षगारणत्वम् तिव्यदम्बदिगळिरुवरुक्कुम् पॊदु ऎऩ्बदिल्लै, भगवाऩ् ऒरुवरुक्के उरियदु - ऎऩ्ऱु एऱ्पडुगिऱदु. इदऩ् करुत्तावदु - ऎऩ्ऩै (भगवाऩ्) अडैय लक्ष्मियाऩवळ् परिन्दु उरैप्पवळाग महर्षिगळाल् काट्टप्पट्टाळ्. इवळ् पुरुषकारमायिरुप्पदु ऎऩक्कुम् सम्मदमे. परिन्दु पेसुवदऱ्कु इदैविडवेऱु लक्षणम् किडैयादु. इप्पडि पिराट्टियैयुम् उपायमागक् कॊळ्वदाऩाल् ऎऩक्कु (भगवाऩुक्कु) ऎऩ्ऱु असाधारणमाग अमैन्द मोक्षोबायत्वरूपमाऩ लक्षणत्तुक्कु अदिव्याप्ति वरुम्. जगत्कारणत्वमुम् मोक्षमळिप्पदुम् परम्बॊरुळाऩ भगवाऩिऩ् लक्षणम्. अरसऩ् ऎङ्गु सॆऩ्ऱालुम् कुडै सामरम् इवैगळ् ऎप्पडि उडऩ् वरुगिऱदो अप्पडिये इङ्गुम्. इदै आचार्यर् - छत्रचामरवद्ब्रह्मणोऽसाधारणं चिह्नम् ऎऩ्ऱु काट्टियरुळिऩार्. लक्ष्मिक्कु प्रम्हसप्तवाच्यत्वम् किडैयादु - ऎऩ्ऱु मेले नाङ्गळ् निरूपणम् पण्णप्पोगिऱोम्.
 
@@ -1111,18 +3253,91 @@ Swami's taniyan is as follows—
 "एतस्याश्च विशेषोऽयम्" ऎऩ्ऱु पुरुषकारत्तै प्रस्तावित्तुक् कूऱियदैप् पोऩ्ऱु - ऎऩक्कु उपायत्वम् विशेषः ऎऩ्ऱु कूऱादबडियाल्, ऎप्पडि इन्द मुडिवुक्कु वरुवदु? ऎऩ्ऱु ऎण्णवेण्डाम्. "साक्षाल्लक्ष्मीपतिः स्वयं" ऎऩ्बदालेये इदु स्पष्टमागत् तॆरिवदाल् तऩित्तु अदैच्चॊल्लविल्लै. मेलुम् च-कारत्ताल् अदु कुऱिप्पाल् उणर्त्तप्पट्ट पडियाल् वायाल् कूऱविल्लै.
 
 ऒरु वसऩम् व्यवस्त्तैयैक् काट्टुवदाऩालुम्, मऱ्ऱुम् पल वसऩङ्गळुक्कुम् अदिलेये नोक्कु कॊण्डु इप्पडित्ताऩ् मुडिवुसॆय्य अमैयुम्. आगवे पिराट्टिक्कु पुरुषकारत्वमे, उपायत्वमिल्लै.
+</details>
 
----
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 (ल.उ.दी) ननु मन्त्र-रत्न-पूर्व-खण्डे लक्ष्म्या मतुप्-प्रत्ययेन  
-वैशिष्ट्य-प्रतीत्या विशिष्टस्यैव शरण्यत्व-प्रतीतेर् विशेषण-भूत-लक्ष्म्याश् च शरण्यत्वाद् एवोपायत्व-लक्ष्मीसम्बन्धस्य पुरुष-करण-व्यापारार्थत्वेनान्यथा-सिद्धत्वात् ।  
+वैशिष्ट्य-प्रतीत्या विशिष्टस्यैव शरण्यत्व-प्रतीतेर् विशेषण-भूत-लक्ष्म्याश् च शरण्यत्वाद् एवोपायत्व-लक्ष्मीसम्बन्धस्य पुरुष-करण-व्यापारार्थत्वेनान्यथा-सिद्धत्वात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Objection: In the first part of the jewel of mantras (the Dvaya), Lakṣmī is understood as a qualifier through the matup suffix; consequently the qualified entity itself is understood as the refuge. Since Lakṣmī, the qualifier, is also the refuge, denial of her being the means is untenable.
+</details>
+
+<details><summary>मूलम्</summary>
+
+(ल.उ.दी) ननु मन्त्र-रत्न-पूर्व-खण्डे लक्ष्म्या मतुप्-प्रत्ययेन  
+वैशिष्ट्य-प्रतीत्या विशिष्टस्यैव शरण्यत्व-प्रतीतेर् विशेषण-भूत-लक्ष्म्याश् च शरण्यत्वाद् एवोपायत्व-लक्ष्मीसम्बन्धस्य पुरुष-करण-व्यापारार्थत्वेनान्यथा-सिद्धत्वात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 एवं तर्ह्य्-उत्तरखण्डस्थमतुप्प्रत्ययेन प्रतीयमानं प्राप्यत्वम् अपि न सिद्ध्येत्, यदि सिद्ध्येत् तर्हि प्रापकत्वम् अपि सिद्ध्येत्, उभयत्र वैशिष्ट्य-प्रतीतेर् वैषम्याभावाद् इति न वाच्यम्, 'माम् एकम्' इत्य्-एकपदेन  
 स्वेतर-कृत्स्न-शरण्यत्व–निवृत्ति-पूर्वकं स्वशरण्यत्वस्य भगवतैव व्यवस्थापितत्वेन  
-पूर्व-खण्डे लक्ष्मीशरण्यत्वाप्रसक्तेः ।  
-अन्यथा नार-शब्दार्थानां सर्वेषां विशेषणत्वाविशेषेणोपायत्व-प्रसङ्गः ।  
-उत्तर-खण्डे तु विशेषणत्वेनान्वय-प्रयुक्त-प्राप्यत्वस्य क्वचिद् अपि बाधकानुपलब्धेः लक्ष्म्याः प्राप्यत्वं युक्तम् एव, वस्तुतस् तु उत्तर-खण्डे निरतिशय-पुरुषार्थस्यैव प्रार्थनीयत्वात् तत्र च विशेषणानन्वये पुरुषार्थ-न्यूनता-प्रसङ्ग-रूप-बाधक-बलाद् विशेषणान्वय-सिद्धिर् इति न पूर्वोक्त-विरोधः ।
+पूर्व-खण्डे लक्ष्मीशरण्यत्वाप्रसक्तेः ।
+</details>
 
-[[P41]]
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Reply: No, because the connection with Lakṣmī is otherwise explicable as being for the sake of the operation of intercession. Nor should it be said that the attainability understood through the matup suffix in the latter part would then also not be established, or if attainability is established, being the means likewise should be established, since qualification is understood alike in both parts [conjectural restoration of the second प्राप्त्वम् as प्रापकत्वम्]. By the word eka in “मामेकम्” (me alone), the Lord himself has laid down his own being the refuge to the exclusion of every refuge other than himself; consequently there is no occasion for Lakṣmī's being the refuge in the first part.
+</details>
+
+<details><summary>मूलम्</summary>
+
+एवं तर्ह्य्-उत्तरखण्डस्थमतुप्प्रत्ययेन प्रतीयमानं प्राप्यत्वम् अपि न सिद्ध्येत्, यदि सिद्ध्येत् तर्हि प्रापकत्वम् अपि सिद्ध्येत्, उभयत्र वैशिष्ट्य-प्रतीतेर् वैषम्याभावाद् इति न वाच्यम्, 'माम् एकम्' इत्य्-एकपदेन  
+स्वेतर-कृत्स्न-शरण्यत्व–निवृत्ति-पूर्वकं स्वशरण्यत्वस्य भगवतैव व्यवस्थापितत्वेन  
+पूर्व-खण्डे लक्ष्मीशरण्यत्वाप्रसक्तेः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अन्यथा नार-शब्दार्थानां सर्वेषां विशेषणत्वाविशेषेणोपायत्व-प्रसङ्गः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Otherwise all the entities denoted by nāra, since they equally qualify him, would have to be the means.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अन्यथा नार-शब्दार्थानां सर्वेषां विशेषणत्वाविशेषेणोपायत्व-प्रसङ्गः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+उत्तर-खण्डे तु विशेषणत्वेनान्वय-प्रयुक्त-प्राप्यत्वस्य क्वचिद् अपि बाधकानुपलब्धेः लक्ष्म्याः प्राप्यत्वं युक्तम् एव, वस्तुतस् तु उत्तर-खण्डे निरतिशय-पुरुषार्थस्यैव प्रार्थनीयत्वात् तत्र च विशेषणानन्वये पुरुषार्थ-न्यूनता-प्रसङ्ग-रूप-बाधक-बलाद् विशेषणान्वय-सिद्धिर् इति न पूर्वोक्त-विरोधः । [[P41]]
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+In the latter part, since nowhere is any impediment found to the attainability consequent on connection as a qualifier, Lakṣmī's attainability is entirely appropriate. In reality, since in the latter part the unsurpassed human goal alone is to be prayed for, and since [without connection with the qualifier] there would be the impediment of a diminished human goal, connection with the qualifier is established; hence there is no contradiction with what was said earlier [conjecturally read əवशिेषणानन्वये].
+</details>
+
+<details><summary>मूलम्</summary>
+
+उत्तर-खण्डे तु विशेषणत्वेनान्वय-प्रयुक्त-प्राप्यत्वस्य क्वचिद् अपि बाधकानुपलब्धेः लक्ष्म्याः प्राप्यत्वं युक्तम् एव, वस्तुतस् तु उत्तर-खण्डे निरतिशय-पुरुषार्थस्यैव प्रार्थनीयत्वात् तत्र च विशेषणानन्वये पुरुषार्थ-न्यूनता-प्रसङ्ग-रूप-बाधक-बलाद् विशेषणान्वय-सिद्धिर् इति न पूर्वोक्त-विरोधः । [[P41]]
+</details>
+
+<details><summary>लक्ष्मी-कटाक्षम् (श्रीवत्साङ्काचार्यः)</summary>
 
 (ल.क) इऩि, त्वयत्तिऩ् पूर्वकण्डत्तिल् "श्रीमन्नारायणचरणौ शरणं प्रपद्ये", उत्तरगण्डत्तिल् "श्रीमते नारायणाय नमः" ऎऩ्ऱु पिरित्तुक् कूऱिय कॊळ्गैयै विळक्क मुऱ्पडुदल्. (इदऱ्कु विरिवाग पदिल् अरुळप् पोगिऱार्). मन्त्ररत्ऩम् ऎऩ्ऩप्पडुम् त्वयत्तिल् उळ्ळ मतुप् ऎऩ्ऱ विगुदियाल् - पिराट्टियोडु कूडिऩ नारायणऩुक्के उपायत्वम् - ऎऩ्ऱु एऱ्पडुगिऱबडियाल् विशेषणमाग पिराट्टिक्कुम् उपायत्वम् कूडुमऩ्ऱो? ऎऩ्बदु सिद्धान्तिगळिऩ् करुत्तु. इदै आक्षेपिक्किऱाऩ् पूर्वबक्षि पिराट्टियिऩ् सम्बन्धम् इङ्गु पूर्वकण्डत्तिल् पुरुषकाररूपमाऩ व्यापारत्तैच् सॆय्वदैक् काट्ट वन्ददु. "इप्पडियाऩाल् उत्तरगण्डत्तिलुळ्ळ मतुप्-प्रत्ययत्ताल् तॆरिविक्कप्पट्ट प्राप्यत्वम् चित्तिक्कादे?” ऎऩ्ऱु आक्षेपिक्कवेण्डाम्. सरमस्लोकत्तिल् "मामेकं शरणं व्रज" ऎऩ्ऱु एक-सप्तत्ताल् भगवाऩैत्तविर मऱ्ऱ ऒरुवरुक्कुम् सरण्यत्वम् किडैयादु ऎऩ्बदु निलैनाट्टप्पट्टबडियाल् - पूर्वकण्डत्तिलुम् अप्पडिये
 
@@ -1131,42 +3346,262 @@ Swami's taniyan is as follows—
 ऒप्पवेण्डुम् - ऎऩ्ऱ निर्बन्दमिल्लै. इप्पडि पिरिवु कॊळ्ळाविडिल् नारम् ऎऩ्बदिल् 'नाराणां अयनम्' ऎऩ्ऱ पॊरुळिल् "नाराः अयनं यस्य" ऎऩ्ऱु करुडबञ्जासत् वसऩम् काट्टिऩबडियाल् नारायणऩुक्कु अमैन्दवर्गळाऩबडियाले सर्वसचेतनर्गळुम् विशेषणमाय् भगवत् त्वेषि उट्पड ऎल्लोरुमे नारम् ऎऩ्ऱ सॊल्लिल् अडङ्गिऩबडियाल् - सर्वरुक्कुम् जीवऩ् शेषबूदऩ् - ऎऩ्ऱु एऱ्पडुम्. इदु सम्ब्रदाय विरुद्धम्. "अडियार्क्कु ऎऩ्ऩै आट्पडुत्तुम् विमलऩ्" ऎऩ्ऱुम्, 'अडियार्क्कु आट्पडुत्ताय् पळ्ळियॆऴुन्दरुळाये" ऎऩ्ऱुम् भगवद्दास्यरसविशेष-ङ्गळै अऱिन्दवर्गळुक्के अऩ्ऱो इवऩ् तासबूदऩ्. इदु चित्तिक्कादु.
 
 मेलुम्, उत्तरगण्डत्तिल् पिराट्टियै विशेषणमागक् कॊळ्वदिल् ऎन्द वसऩत्तिलुम् पादगमिल्लादबडियाल् पिराट्टिक्कुम् प्राप्यत्वम् कूडुम्. उत्तरगण्डत्तिल् निरतिशयपुरुषार्थप्रार्थना एव ऎऩ्बदु सम्ब्रदायमाऩबडियाल् इङ्गु विशेषणत्वेऩ पिराट्टिक्कु अन्वयमिल्लाविडिल् पुरुषार्त्त-न्यूऩदाप्रसङ्गम् - ऎऩ्ऱ इदऩ् तॊडर्चियाग, इदऩालुम् कुऱ्ऱमिल्लै.
+</details>
 
----
+</details>
 
-(ल.उ.दी) ननु पूर्व-खण्डे नार-शब्दार्थ-प्रापकत्वातिप्रसङ्ग-भयेन लक्ष्मी-प्रापकत्व-परित्यागवत् उत्तर-खण्डे ऽपि नार-शब्दार्थत्वातिप्रसङ्ग-भयेन लक्ष्मी-प्राप्यत्व-परित्यागः किं न स्याद् इति चेन् न प्राप्य-स्वरूप-रूप-गुण-विभूतीनां प्राप्यत्वस्य अबाधेन सर्व-सम्मतत्वात् ।  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+(ल.उ.दी) ननु पूर्व-खण्डे नार-शब्दार्थ-प्रापकत्वातिप्रसङ्ग-भयेन लक्ष्मी-प्रापकत्व-परित्यागवत् उत्तर-खण्डे ऽपि नार-शब्दार्थत्वातिप्रसङ्ग-भयेन लक्ष्मी-प्राप्यत्व-परित्यागः किं न स्याद् इति चेन् न प्राप्य-स्वरूप-रूप-गुण-विभूतीनां प्राप्यत्वस्य अबाधेन सर्व-सम्मतत्वात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Objection: Just as Lakṣmī's being the means of attainment is rejected in the first part for fear of the excessive extension of being the means to the entities denoted by nāra, why should her attainability not be rejected in the latter part for fear of excessive extension to those same entities?
+
+Reply: No. It is accepted by everyone without impediment that the nature, form, qualities and manifestations of the entity to be attained are themselves attainable.
+</details>
+
+<details><summary>मूलम्</summary>
+
+(ल.उ.दी) ननु पूर्व-खण्डे नार-शब्दार्थ-प्रापकत्वातिप्रसङ्ग-भयेन लक्ष्मी-प्रापकत्व-परित्यागवत् उत्तर-खण्डे ऽपि नार-शब्दार्थत्वातिप्रसङ्ग-भयेन लक्ष्मी-प्राप्यत्व-परित्यागः किं न स्याद् इति चेन् न प्राप्य-स्वरूप-रूप-गुण-विभूतीनां प्राप्यत्वस्य अबाधेन सर्व-सम्मतत्वात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 न च गुण-विग्रहयोर् अप्य् अनुपायत्व-प्रसङ्गः,  
-ज्ञान-शक्त्य्-आदि-गुणाभावे मोक्ष-प्रदातृत्वं भगवतः कथम् उपपद्येत ।  
+ज्ञान-शक्त्य्-आदि-गुणाभावे मोक्ष-प्रदातृत्वं भगवतः कथम् उपपद्येत ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Nor is there the undesirable consequence of the qualities and the form also being the means. In the absence of qualities such as knowledge and power, how could the Lord be the bestower of liberation?
+</details>
+
+<details><summary>मूलम्</summary>
+
+न च गुण-विग्रहयोर् अप्य् अनुपायत्व-प्रसङ्गः,  
+ज्ञान-शक्त्य्-आदि-गुणाभावे मोक्ष-प्रदातृत्वं भगवतः कथम् उपपद्येत ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 विरोधिपाप-निरसनेष्ट-प्रापणादीनां ज्ञान-शक्त्य्-आदि-साध्यत्वेन  
-तद् उपायत्वावश्यम्-भावात्, तद्-अनङ्गीकारे च मोक्ष-सिद्धिर् न स्यात् ।  
+तद् उपायत्वावश्यम्-भावात्, तद्-अनङ्गीकारे च मोक्ष-सिद्धिर् न स्यात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Since the removal of the obstructing sins and the granting [reading uncertain: प्रपाणाɘद] of the desired result are accomplished by knowledge, power and the like, their being the means must necessarily be admitted; if it is not, liberation would not be established.
+</details>
+
+<details><summary>मूलम्</summary>
+
+विरोधिपाप-निरसनेष्ट-प्रापणादीनां ज्ञान-शक्त्य्-आदि-साध्यत्वेन  
+तद् उपायत्वावश्यम्-भावात्, तद्-अनङ्गीकारे च मोक्ष-सिद्धिर् न स्यात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 एवं-विधदृष्टोपयोगाभावेन लक्ष्म्या उपायत्वानङ्गीकारे बाधकाभावान् न गुण-प्रतिबन्धिमुखेनोपायत्व-सिद्धिः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+As Lakṣmī has no observable utility of this kind, there is no impediment to not accepting her as the means; hence her being the means is not established on the analogy of qualities.
+</details>
+
+<details><summary>मूलम्</summary>
+
+एवं-विधदृष्टोपयोगाभावेन लक्ष्म्या उपायत्वानङ्गीकारे बाधकाभावान् न गुण-प्रतिबन्धिमुखेनोपायत्व-सिद्धिः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 [[P43]]
+अनादि-कालम् आज्ञातिलङ्घनप्रयुक्तभगवच्चित्तकालुष्यविनिवर्तन-कृपोत्तम्भनादिरूपदृष्टमुखेनैव लक्ष्म्याश् चोपायत्वं युक्तम् इति न च वाच्यम्, इदं तु पुरुष-कार-कृत्यं तच् चाङ्गीकृतम् एव, तद् अतिरेकेण दृष्ट-व्यापाराभावेन न गुण-न्याय-प्रवृत्तिः ।
+</details>
 
-अनादि-कालम् आज्ञातिलङ्घनप्रयुक्तभगवच्चित्तकालुष्यविनिवर्तन-कृपोत्तम्भनादिरूपदृष्टमुखेनैव लक्ष्म्याश् चोपायत्वं युक्तम् इति न च वाच्यम्, इदं तु पुरुष-कार-कृत्यं तच् चाङ्गीकृतम् एव, तद् अतिरेकेण दृष्ट-व्यापाराभावेन न गुण-न्याय-प्रवृत्तिः ।  
-न चैवं सति विग्रह-हेतुत्वासिद्धिः, विग्रहस्य "चरणौ" इति विशेषोक्ति-बलेनैव हेतुत्व-सिद्धेः, अन्यथा "अनतिक्रमणीयम् एव चरण-ग्रहणम्", "चरण-ग्रहण-वैयर्थ्या-पत्तेः" अन्यथा-सिद्धेर् वक्तुम् अशक्यत्वात् ।  
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Nor should it be said that Lakṣmī too is appropriately the means through the observable function of removing the displeasure in the Lord's mind arising from transgression of his commands from beginningless time and of strengthening his compassion and the like [read आज्ञातुल्लङ्घन for the corrupt reading]. This is precisely the work of intercession, which has already been accepted. Since apart from it there is no observable operation, the analogy of qualities does not apply.
+</details>
+
+<details><summary>मूलम्</summary>
+
+[[P43]]
+अनादि-कालम् आज्ञातिलङ्घनप्रयुक्तभगवच्चित्तकालुष्यविनिवर्तन-कृपोत्तम्भनादिरूपदृष्टमुखेनैव लक्ष्म्याश् चोपायत्वं युक्तम् इति न च वाच्यम्, इदं तु पुरुष-कार-कृत्यं तच् चाङ्गीकृतम् एव, तद् अतिरेकेण दृष्ट-व्यापाराभावेन न गुण-न्याय-प्रवृत्तिः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+न चैवं सति विग्रह-हेतुत्वासिद्धिः, विग्रहस्य "चरणौ" इति विशेषोक्ति-बलेनैव हेतुत्व-सिद्धेः, अन्यथा "अनतिक्रमणीयम् एव चरण-ग्रहणम्", "चरण-ग्रहण-वैयर्थ्या-पत्तेः" अन्यथा-सिद्धेर् वक्तुम् अशक्यत्वात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Nor does this invalidate the establishment of the causal character of the divine form. The causal character of the form is established by the force of the specific mention of the two feet; otherwise the mention of the feet would be pointless. “अनɚतक्रमणीयमेव चिरणग्रहणम्” (the mention of the feet cannot be passed over), since it cannot possibly be explained otherwise.
+</details>
+
+<details><summary>मूलम्</summary>
+
+न चैवं सति विग्रह-हेतुत्वासिद्धिः, विग्रहस्य "चरणौ" इति विशेषोक्ति-बलेनैव हेतुत्व-सिद्धेः, अन्यथा "अनतिक्रमणीयम् एव चरण-ग्रहणम्", "चरण-ग्रहण-वैयर्थ्या-पत्तेः" अन्यथा-सिद्धेर् वक्तुम् अशक्यत्वात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 किञ्च केवल-दिव्यात्म-स्वरूपस्य विद्या-लम्बनत्वायोगेन  
 शुभाश्रयत्वेन दिव्य-मङ्गल-विग्रहावश्यम्-भावात् "माम्" इति दिव्यात्म-स्वरूपस्य "चरणौ" इति विग्रहस्य चोक्तेर् विशिष्टस्य  
 उपायत्व-सिद्धिः, यद्यपि "माम्" इत्य् अस्य  
 दिव्यात्म-स्वरूप-परत्वम् एव स्व-रसम्, तथापि दिव्य-मङ्गल-विग्रहोपायत्व-साधक-प्रमाणान्तरानुगुण्येन  
-विग्रह-विशिष्ट-दिव्यात्म-स्वरूप-परत्वम् अङ्गीकर्तव्यम् ।  
-न चैवं स्व-रूपातिरिक्त-विग्रह-परत्वे  
-स्व-रूपातिरिक्तत्वाविशेषाल् लक्ष्मीपरत्वम् अपि किं न स्याद् इति वाच्यम् ।  
-"चरणौ" इत्य्-आदि-नियामकवल् लक्ष्मीपरत्वे नियामकानुपलब्धेः ।
+विग्रह-विशिष्ट-दिव्यात्म-स्वरूप-परत्वम् अङ्गीकर्तव्यम् ।
+</details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Further, because the divine essential nature alone is not suitably the support of meditation [conjecturally read əवद्यालम्बनायोगेन], the auspicious divine form must necessarily be present as an auspicious support. The essential divine nature is indicated by mām (me) and the form by caraṇau (the two feet), establishing that the qualified one is the means. Although mām naturally refers to the essential divine nature alone, in conformity with other authorities establishing the auspicious divine form as the means it must be accepted as referring to the essential divine nature qualified by the form.
+</details>
+
+<details><summary>मूलम्</summary>
+
+किञ्च केवल-दिव्यात्म-स्वरूपस्य विद्या-लम्बनत्वायोगेन  
+शुभाश्रयत्वेन दिव्य-मङ्गल-विग्रहावश्यम्-भावात् "माम्" इति दिव्यात्म-स्वरूपस्य "चरणौ" इति विग्रहस्य चोक्तेर् विशिष्टस्य  
+उपायत्व-सिद्धिः, यद्यपि "माम्" इत्य् अस्य  
+दिव्यात्म-स्वरूप-परत्वम् एव स्व-रसम्, तथापि दिव्य-मङ्गल-विग्रहोपायत्व-साधक-प्रमाणान्तरानुगुण्येन  
+विग्रह-विशिष्ट-दिव्यात्म-स्वरूप-परत्वम् अङ्गीकर्तव्यम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+न चैवं स्व-रूपातिरिक्त-विग्रह-परत्वे  
+स्व-रूपातिरिक्तत्वाविशेषाल् लक्ष्मीपरत्वम् अपि किं न स्याद् इति वाच्यम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Nor should it be said that, when the word is thus taken to refer also to a form other than the essential nature, it might likewise refer to Lakṣmī, since she equally is other than the essential nature.
+</details>
+
+<details><summary>मूलम्</summary>
+
+न चैवं स्व-रूपातिरिक्त-विग्रह-परत्वे  
+स्व-रूपातिरिक्तत्वाविशेषाल् लक्ष्मीपरत्वम् अपि किं न स्याद् इति वाच्यम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+"चरणौ" इत्य्-आदि-नियामकवल् लक्ष्मीपरत्वे नियामकानुपलब्धेः ।  
 नन्व् एक-शब्दस्य अनेकार्थ-सम्भवेन  
-कथं व्यवच्छेदार्थकत्वम् इति चेन् न ।  
+कथं व्यवच्छेदार्थकत्वम् इति चेन् न ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+There is no determining indication of reference to Lakṣmī comparable to the mention of the two feet.
+
+Objection: How can eka have the meaning of exclusion, when other meanings of the word are possible?
+</details>
+
+<details><summary>मूलम्</summary>
+
+"चरणौ" इत्य्-आदि-नियामकवल् लक्ष्मीपरत्वे नियामकानुपलब्धेः ।  
+नन्व् एक-शब्दस्य अनेकार्थ-सम्भवेन  
+कथं व्यवच्छेदार्थकत्वम् इति चेन् न ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 अर्थान्तरेषु प्रसिद्धि-प्राचुर्याभावात् एकत्व-संख्या-बोधकत्व-मुखेन व्यवच्छेदार्थे  
-प्रसिद्धि-प्राचुर्याच् च प्रकृते एकपदस्य व्यवच्छेदार्थकत्वम् एव स्व-रसम्, उपायान्तरेभ्यो निवृत्तस्य अहम् एक एवोपाय इति शरण्यान्तर-व्यावृत्तेर् एव कर्तुम् उचितत्वात् ।  
-“तम् एव चाद्यम्", "माम् एव ये प्रपद्यन्ते", "त्वम् एवोपाय-भूतो मे" इत्यादिषु भगवन्-मोक्षोपायत्वस्य असाधारणत्व-प्रतिपादनात् प्रकृते एकपदस्य असाधारणार्थकत्वम् एव युक्तम् ।  
+प्रसिद्धि-प्राचुर्याच् च प्रकृते एकपदस्य व्यवच्छेदार्थकत्वम् एव स्व-रसम्, उपायान्तरेभ्यो निवृत्तस्य अहम् एक एवोपाय इति शरण्यान्तर-व्यावृत्तेर् एव कर्तुम् उचितत्वात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Reply: Since other meanings are not so commonly established, and since the meaning of exclusion through the indication of the number one is commonly established, the meaning of exclusion is natural for eka here. It is appropriate to exclude other refuges by saying that for him who has turned away from other means, I alone am the means. In passages such as “तमेव चिाद्यम्” (that very primal one), “मामेव ये प्रपद्यन्ते” (those who surrender to me alone), and “त्वमेवोपायभूतो मे” (you alone are my means), the Lord's being the means to liberation is declared exclusive; hence here too eka appropriately signifies exclusivity.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अर्थान्तरेषु प्रसिद्धि-प्राचुर्याभावात् एकत्व-संख्या-बोधकत्व-मुखेन व्यवच्छेदार्थे  
+प्रसिद्धि-प्राचुर्याच् च प्रकृते एकपदस्य व्यवच्छेदार्थकत्वम् एव स्व-रसम्, उपायान्तरेभ्यो निवृत्तस्य अहम् एक एवोपाय इति शरण्यान्तर-व्यावृत्तेर् एव कर्तुम् उचितत्वात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+“तम् एव चाद्यम्", "माम् एव ये प्रपद्यन्ते", "त्वम् एवोपाय-भूतो मे" इत्यादिषु भगवन्-मोक्षोपायत्वस्य असाधारणत्व-प्रतिपादनात् प्रकृते एकपदस्य असाधारणार्थकत्वम् एव युक्तम् ।
+
 "माम्" इति पदस्य लक्ष्मी-विशिष्ट-परत्वाद् विशिष्टातिरिक्तस्य शरण्यत्व-व्यावृत्तिः क्रियत इति न च वाच्यम्, विशिष्ट-परत्वे  
-स्वारस्याभावात् प्रमाणाभावाच् च, अहम् माम् इत्य्-आदीनाम् स्वस्व-मात्र-पर्यवसायित्वस्य उत्सर्गतस् सर्व-लोक-सिद्धत्वात् ।  
+स्वारस्याभावात् प्रमाणाभावाच् च, अहम् माम् इत्य्-आदीनाम् स्वस्व-मात्र-पर्यवसायित्वस्य उत्सर्गतस् सर्व-लोक-सिद्धत्वात् ।
+
 "अहम् मनुर् अभवं सूर्यश् च" इत्य्-अत्र  
-प्रबल-बाधक-बलेन स्वातिरिक्तार्थ-स्वीकारः, न चात्र तथा बाधकम् उपलभ्यते ।  
+प्रबल-बाधक-बलेन स्वातिरिक्तार्थ-स्वीकारः, न चात्र तथा बाधकम् उपलभ्यते ।
+
 किञ्च तत्रापृथक्-सिद्ध-विशेषण-वाचि-शब्दानां चरमविशेष्य-भूत-परमात्म-पर्यवसानं  
 वेदान्त-व्युत्पत्ति-सिद्धम् इति भगवत्-परत्वं युक्तं, प्रकृते भगवत एव सर्व-प्रकारितया चरमविशेष्यत्वात् तत्र प्रयुज्यमानाहम्-आदि-शब्दानां लक्ष्म्याम् अपर्य्-अवसान-वृत्तेर् वक्तुम् अशक्यत्वात् ।
+</details>
 
----
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Nor should it be said that, because mām denotes the one qualified by Lakṣmī, refuges other than the qualified one are excluded. There is neither naturalness nor authority for its denoting the qualified one. It is generally established in ordinary usage that aham (I), mām (me) and the like culminate in oneself alone. In “अहं मनुरभवं सूयर्थश्च” (I became Manu and the sun), an object other than oneself is accepted on the force of a strong impediment; no such impediment is found here. Further, in that passage it is established in Vedāntic usage that words signifying inseparably established qualifiers culminate in the Supreme Self, the ultimate qualified entity; hence reference to the Lord is appropriate. Here, since the Lord himself is the ultimate qualified entity by being the possessor of all modes, it cannot be said that the words aham and the like employed of him culminate in Lakṣmī.
+</details>
+
+<details><summary>मूलम्</summary>
+
+“तम् एव चाद्यम्", "माम् एव ये प्रपद्यन्ते", "त्वम् एवोपाय-भूतो मे" इत्यादिषु भगवन्-मोक्षोपायत्वस्य असाधारणत्व-प्रतिपादनात् प्रकृते एकपदस्य असाधारणार्थकत्वम् एव युक्तम् ।
+
+"माम्" इति पदस्य लक्ष्मी-विशिष्ट-परत्वाद् विशिष्टातिरिक्तस्य शरण्यत्व-व्यावृत्तिः क्रियत इति न च वाच्यम्, विशिष्ट-परत्वे  
+स्वारस्याभावात् प्रमाणाभावाच् च, अहम् माम् इत्य्-आदीनाम् स्वस्व-मात्र-पर्यवसायित्वस्य उत्सर्गतस् सर्व-लोक-सिद्धत्वात् ।
+
+"अहम् मनुर् अभवं सूर्यश् च" इत्य्-अत्र  
+प्रबल-बाधक-बलेन स्वातिरिक्तार्थ-स्वीकारः, न चात्र तथा बाधकम् उपलभ्यते ।
+
+किञ्च तत्रापृथक्-सिद्ध-विशेषण-वाचि-शब्दानां चरमविशेष्य-भूत-परमात्म-पर्यवसानं  
+वेदान्त-व्युत्पत्ति-सिद्धम् इति भगवत्-परत्वं युक्तं, प्रकृते भगवत एव सर्व-प्रकारितया चरमविशेष्यत्वात् तत्र प्रयुज्यमानाहम्-आदि-शब्दानां लक्ष्म्याम् अपर्य्-अवसान-वृत्तेर् वक्तुम् अशक्यत्वात् ।
+</details>
+
+<details><summary>लक्ष्मी-कटाक्षम् (श्रीवत्साङ्काचार्यः)</summary>
 
 (ल.क) सिद्धान्ति केट्किऱार् - अनादिगालमाग
 
@@ -1202,16 +3637,72 @@ Swami's taniyan is as follows—
 [[P47]]
 
 ऎऩ्ऱु ऒरु न्यायत्तैक् कॊण्डुवर मुडियादु. अप्पडि ऎल्लाप्पॊरुळुक्कुम् एकादेशियाग = ऎम्बॆरुमाऩे ऎऴुन्दरुळियिरुप्पदाल् एऱ्ऱोम्. इङ्गु विसेष्यमाग, इङ्गु "अहम्" मुदलाऩवैगळुक्कु अपर्यवसानम् ऎऩक्कॊळ्वदु तगादु.
+</details>
 
----
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 (ल.उ.दी) "ननु अहन्ता ब्रह्मणस् तस्य साहम् अस्मि सनातनी" इत्य्-अनेन लक्ष्म्या अहन्तात्वेन प्रतिपादनात् अहम्, माम् इत्यादौ लक्ष्मी-विषयत्वं सिद्धम् इति चेन् न, भगवत्-प्रकारेषु लक्ष्मी-रूप–प्रकारस्य प्राधान्यपरत्वात् तद्-वचनस्य, भगवद्-अहम्-प्रतीतौ लक्ष्मी-विषयत्वं वदता  
-दिव्यात्म-स्वरूप–रूप-ज्ञान-विषयत्वम् उच्यते ।  
-उत धर्म-भूत-ज्ञान-विषयत्वं नाद्यः स्व-रूप–रूप-ज्ञानस्य स्व-रूप–मात्र-विषयकत्वेन आत्मान्तर-विषयकत्वाभावात्, अन्यथा स्वरूपैक्यापत्तेः ।  
+दिव्यात्म-स्वरूप–रूप-ज्ञान-विषयत्वम् उच्यते ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Objection: From “अहन्ता ब्रह्मणस्तस्य साह्मɠस्म सनातनी” (I am that eternal I-ness of Brahman), Lakṣmī is declared to be I-ness, and thus reference to Lakṣmī in aham, mām and the like is established.
+
+Reply: No, because the statement intends the prominence of Lakṣmī as a mode among the modes of the Lord. When you say that Lakṣmī is an object in the Lord's cognition of 'I', do you mean that she is the object of the consciousness constituting his divine essential nature,
+</details>
+
+<details><summary>मूलम्</summary>
+
+(ल.उ.दी) "ननु अहन्ता ब्रह्मणस् तस्य साहम् अस्मि सनातनी" इत्य्-अनेन लक्ष्म्या अहन्तात्वेन प्रतिपादनात् अहम्, माम् इत्यादौ लक्ष्मी-विषयत्वं सिद्धम् इति चेन् न, भगवत्-प्रकारेषु लक्ष्मी-रूप–प्रकारस्य प्राधान्यपरत्वात् तद्-वचनस्य, भगवद्-अहम्-प्रतीतौ लक्ष्मी-विषयत्वं वदता  
+दिव्यात्म-स्वरूप–रूप-ज्ञान-विषयत्वम् उच्यते ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+उत धर्म-भूत-ज्ञान-विषयत्वं नाद्यः स्व-रूप–रूप-ज्ञानस्य स्व-रूप–मात्र-विषयकत्वेन आत्मान्तर-विषयकत्वाभावात्, अन्यथा स्वरूपैक्यापत्तेः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+or of his attributive consciousness (dharma-bhūta-jñāna)? Not the first, since the consciousness constituting the nature has the nature alone as its object and cannot have another object; otherwise identity of essential natures would follow.
+</details>
+
+<details><summary>मूलम्</summary>
+
+उत धर्म-भूत-ज्ञान-विषयत्वं नाद्यः स्व-रूप–रूप-ज्ञानस्य स्व-रूप–मात्र-विषयकत्वेन आत्मान्तर-विषयकत्वाभावात्, अन्यथा स्वरूपैक्यापत्तेः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 न द्वितीयः, भगवद्-धर्म-भूत-ज्ञान-मात्र-गम्यस्य  
 भगवत्स्वरूपरूपज्ञानगम्यभगवद्-अहन्तारूपत्वायोगात् ।
+</details>
 
----
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Not the second, since what is apprehended merely by the Lord's attributive consciousness cannot be the I-ness of the Lord apprehended by the consciousness of his essential nature.
+</details>
+
+<details><summary>मूलम्</summary>
+
+न द्वितीयः, भगवद्-धर्म-भूत-ज्ञान-मात्र-गम्यस्य  
+भगवत्स्वरूपरूपज्ञानगम्यभगवद्-अहन्तारूपत्वायोगात् ।
+</details>
+
+<details><summary>लक्ष्मी-कटाक्षम् (श्रीवत्साङ्काचार्यः)</summary>
 
 (ल.क) केळ्विः "अहन्ता ब्रह्मणस्तस्य साऽहम् अस्मि सनातनी" [परम्बॊरुळाऩ नारायणऩुक्कु ऎप्पोदुमे अवरैविट्टुप् पिरियाद नाऩ् अहन्दा = नाऩ् ऎऩ्गिऱ ऎण्णमे] ऎऩ्ऱु लक्ष्मीवाक्यम्. आगवे "अहम्", "माम्" ऎऩ्ऱु भगवाऩ् तऩ्ऩैक् कूऱुमिडङ्गळिल् ऎल्लाम् इवळैयुम् कॊळ्ळवेण्डुम्. इदै अङ्गेये "अहं तया बिनाहं हि निरुपाख्यो न सिद्ध्यति" ऎऩ्ऱु अहन्दैयिल्लामल् अहमर्त्तमुम्, अहमर्त्तमिल्लाद अहन्दैयुम् चित्तिक्कादाऩबडियाल् ऒऩ्ऱैच् सॊऩ्ऩाल् मऱ्ऱॊऩ्ऱु ताऩे वरुमे! ऎऩ्ऩ वेण्डाम्.
 
@@ -1220,8 +3711,11 @@ Swami's taniyan is as follows—
 [[P48]]
 
 श्रीविष्णुबुराणत्तिल् काट्टियबडि - ऎल्लाप्पॊरुळुम् भगवददिष्टिदमाऩ पडियाल् भगवाऩे ऎऩ्ऱु सामानाधिकरण्यम् उण्डु. चेतनाचेतनद्रव्य-ङ्गळिल् लक्ष्मीरूपमाऩ इन्द तिव्यात्मस्वरूपम् ऎम्बॆरुमाऩैविट्टुप् पिरिक्क मुडियाद विशिष्ट तत्त्वम् पोल् इरुक्किऱदु. "नित्यप्रवृद्धौ व्यापकौ, अतिसंश्लेषात् एकतत्त्वम् इवोदितौ" ऎऩ्ऱु उळ्ळ "इव" ऎऩ्बदै कवऩिक्कवुम्. ऒरे तत्त्वमाऩाल् "इव" ऎऩ्बदु ऒट्टादे. भगवाऩिऩ् धर्मबूद ज्ञाऩम् एऱ्पट्टाल् - पिराट्टियै अऱिन्ददाग आगमुडियादे.
+</details>
 
----
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 (ल.उ.दी) अत्रायं सङ्ग्रहः —
 
@@ -1235,26 +3729,139 @@ Swami's taniyan is as follows—
 > वचः प्रलोभ-मात्रं स्याद् यतो मानस्य मृग्यता ॥
 
 > पञ्चरात्र-पुराणादौ लक्ष्मी-हेतुत्व-कीर्तनम् ।  
-> तस्याः पुरुष-कारत्वं न्यायतस् स्थापितं बुधैः ॥"
+> तस्याः पुरुष-कारत्वं न्यायतस् स्थापितं बुधैः ॥
+"
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Here is a summary:
+
+The natural meaning of aham and the like is never the qualified entity. If there is an impediment, their application to the qualified entity too is accepted on occasion. Even so, the wise should not posit such reference in the word mām in the final verse (caramaśloka), since there is no impediment. A statement such as 'this is posited in accordance with another authority' would be mere enticement, since that authority remains to be sought [read मानस्य]. The learned have established by reasoning that the declaration of Lakṣmī's causality in the Pañcarātra, Purāṇas and the like signifies her intercession.
+
+In “ɛश्रयं लोके देवजुष्टामुदाराम्” (Śrī, generous and favoured by the gods in the world), her generosity is explicable even by her granting the particular desired fruits to the particular qualified persons; even without her granting the fruit of liberation, her generosity is explicable by her causing it to be granted. Indeed, in a miser, owing to the absence of generosity, not only giving but also causing something to be given is not seen. Otherwise, if only directly giving is generosity, then on accepting Lakṣmī as a means consisting in consent [the transcript
+</details>
+
+<details><summary>मूलम्</summary>
+
+(ल.उ.दी) अत्रायं सङ्ग्रहः —
+
+> "स्वारस्यम् अहम् आदेस् तु न विशिष्टे कथञ्चन ।  
+> बाधकं चेद् विशिष्टे ऽपि प्रयोगः क्वचिद् इष्यते ॥
+
+> नैतावतापि चरम-श्लोकस्थे मां-पदे ऽपि च ।  
+> विशिष्ट-परता कल्प्या बाधाभावान् मनीषिभिः ॥
+
+> मानान्तरानुसाराद् हि तत्-कल्पनम् इतीदृशम् ।  
+> वचः प्रलोभ-मात्रं स्याद् यतो मानस्य मृग्यता ॥
+
+> पञ्चरात्र-पुराणादौ लक्ष्मी-हेतुत्व-कीर्तनम् ।  
+> तस्याः पुरुष-कारत्वं न्यायतस् स्थापितं बुधैः ॥
+"
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 “श्रियं लोके देव-जुष्टाम् उदाराम्" इत्य्-अत्र  
-तत् तद् अधिकारि-विशेषं प्रति तत्तदभीष्टफलदानेनाप्य्-औदार्योपपत्तेः मोक्ष-रूप-फल-प्रदत्वाभावे ऽपि दापयितृत्वेनाप्य्-औदार्योपपत्तेश् च ।  
-अत एव लुब्धस्यौदार्याभावेन दातृत्वम् इव दापयितृत्वम् अपि न दृश्यते ।  
+तत् तद् अधिकारि-विशेषं प्रति तत्तदभीष्टफलदानेनाप्य्-औदार्योपपत्तेः मोक्ष-रूप-फल-प्रदत्वाभावे ऽपि दापयितृत्वेनाप्य्-औदार्योपपत्तेश् च ।
+
+अत एव लुब्धस्यौदार्याभावेन दातृत्वम् इव दापयितृत्वम् अपि न दृश्यते ।
+
 अन्यथा साक्षाद्-दातृत्वम् एवौदार्यं चेल् लक्ष्म्याम् अनुमन्तृत्व-रूपोपायत्वाङ्गीकारेण भगवत इव व्यापाराभावाद् औदार्यासिद्धि-प्रसङ्गः ।
 
 [[P49]]
-
 दापयितृत्वम् औदार्यम् इत्य्-एतद् वरम् ।  
 अप्रतिषेध-मात्रम् औदार्यम् इत्य्-अपेक्षया ॥
 
 “कामवत् सा ऽमृतं दुहाना”, “सा नो लोकम् अमृतं दधातु” इत्य्-आदिकम् अपि मोक्ष-प्रदान-प्रयोजकत्व-परम्, दुहाना दधात्व्-इति पदयोर् यथाश्रुतार्थस्य मोक्ष-प्रदान-रूपत्वाभावेन लक्षणया मोक्ष-प्रदानस्य वक्तव्यत्वे  
-सर्व-सम्प्रतिपन्न-पुरुष–कार-व्यापार एव लक्ष्यतां, न तु विप्रतिपन्नं प्रदानम् ।  
+सर्व-सम्प्रतिपन्न-पुरुष–कार-व्यापार एव लक्ष्यतां, न तु विप्रतिपन्नं प्रदानम् ।
+
 अस्तु वा मोक्ष-प्रदाने लक्षणा, अनुमन्तृत्व-रूपोपायत्वस्य अप्रतिषेध-रूपत्वेन  
-एतादृशोपायत्वस्य लक्षणयापि असिद्धेः ।  
-यद्य्-अप्रतिषेध एव लक्षणा, तर्हि क्रिया-बोधन-नियत-धातोर् मुख्यार्थ-बाधे क्रियान्तर-लक्षणाया एवोत्सर्गतः प्राप्तेः पुरुष-कार-व्यापारस्यैव लक्षणीयत्वम् ।  
-एतस्य भाव-रूपत्वेन लघुत्वाच् च ।  
+एतादृशोपायत्वस्य लक्षणयापि असिद्धेः ।
+
+यद्य्-अप्रतिषेध एव लक्षणा, तर्हि क्रिया-बोधन-नियत-धातोर् मुख्यार्थ-बाधे क्रियान्तर-लक्षणाया एवोत्सर्गतः प्राप्तेः पुरुष-कार-व्यापारस्यैव लक्षणीयत्वम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+here has a corrupt reading], her generosity would not be established because she has no operation like that of the Lord. It is better to say that causing something to be given is generosity than that mere non-prohibition is generosity.
+
+“कामवत्साऽमृतं दुहाना” (milking immortality, with desire as her calf), and “सा नो लोकममृतं दधातु” (may she grant us the immortal world), likewise intend her being the instigator of the granting of liberation. Since the literal senses of duhānā (milking) and dadhātu (may she place) are not the granting of liberation, if granting liberation is to be expressed by secondary signification, let the universally accepted operation of intercession be indicated, not the disputed act of granting it. Or let there be secondary signification of granting liberation: since the being-the-means consisting in consent is of the nature of non-prohibition, such being-the-means cannot be established even by secondary signification [conjecturally read अनुपɛसद्धिेः]. If mere non-prohibition is the secondary meaning, then, when the primary meaning of a verbal root conventionally denoting an action is precluded, the indication of another action is generally to be adopted; hence only the operation of intercession should be indicated. This is also simpler because it is positive in nature. To indicate the non-prohibition of something which one is unable to prohibit would be unduly cumbersome, since it would require apprehending several meanings.
+
+If this passage is held to refer to Lakṣmī alone, why should it not refer to Bhū, since a distinctive mark of Lakṣmī is not seen [conjectural negative in असाधारणɚचिह्नदशिर्थनेन]? On the contrary, from “əवश्वस्य भतर्गी जगतः प्रɚतष्ठा” (the sustainer of all, the foundation of the world) and the recognition of the sustaining of the world and the like, it is appropriate to take it
+</details>
+
+<details><summary>मूलम्</summary>
+
+“श्रियं लोके देव-जुष्टाम् उदाराम्" इत्य्-अत्र  
+तत् तद् अधिकारि-विशेषं प्रति तत्तदभीष्टफलदानेनाप्य्-औदार्योपपत्तेः मोक्ष-रूप-फल-प्रदत्वाभावे ऽपि दापयितृत्वेनाप्य्-औदार्योपपत्तेश् च ।
+
+अत एव लुब्धस्यौदार्याभावेन दातृत्वम् इव दापयितृत्वम् अपि न दृश्यते ।
+
+अन्यथा साक्षाद्-दातृत्वम् एवौदार्यं चेल् लक्ष्म्याम् अनुमन्तृत्व-रूपोपायत्वाङ्गीकारेण भगवत इव व्यापाराभावाद् औदार्यासिद्धि-प्रसङ्गः ।
+
+[[P49]]
+दापयितृत्वम् औदार्यम् इत्य्-एतद् वरम् ।  
+अप्रतिषेध-मात्रम् औदार्यम् इत्य्-अपेक्षया ॥
+
+“कामवत् सा ऽमृतं दुहाना”, “सा नो लोकम् अमृतं दधातु” इत्य्-आदिकम् अपि मोक्ष-प्रदान-प्रयोजकत्व-परम्, दुहाना दधात्व्-इति पदयोर् यथाश्रुतार्थस्य मोक्ष-प्रदान-रूपत्वाभावेन लक्षणया मोक्ष-प्रदानस्य वक्तव्यत्वे  
+सर्व-सम्प्रतिपन्न-पुरुष–कार-व्यापार एव लक्ष्यतां, न तु विप्रतिपन्नं प्रदानम् ।
+
+अस्तु वा मोक्ष-प्रदाने लक्षणा, अनुमन्तृत्व-रूपोपायत्वस्य अप्रतिषेध-रूपत्वेन  
+एतादृशोपायत्वस्य लक्षणयापि असिद्धेः ।
+
+यद्य्-अप्रतिषेध एव लक्षणा, तर्हि क्रिया-बोधन-नियत-धातोर् मुख्यार्थ-बाधे क्रियान्तर-लक्षणाया एवोत्सर्गतः प्राप्तेः पुरुष-कार-व्यापारस्यैव लक्षणीयत्वम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+एतस्य भाव-रूपत्वेन लघुत्वाच् च ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+as referring to Bhū, the deity presiding over the earth.
+</details>
+
+<details><summary>मूलम्</summary>
+
+एतस्य भाव-रूपत्वेन लघुत्वाच् च ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 प्रतिषेद्धुम् अशक्यस्य अप्रतिषेधस्य लक्षणीयत्वे  
 अनेकार्थ-प्रतीत्य्-अपेक्षायाम् अतिगौरवम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Nor should it be said that because Lakṣmī is denoted by the word śraddhā in “श्रद्धिया देवो देवत्वमश्नुते” (through faith the god attains godhood), the context refers to Lakṣmī. The word śraddhā does not primarily denote Lakṣmī.
+</details>
+
+<details><summary>मूलम्</summary>
+
+प्रतिषेद्धुम् अशक्यस्य अप्रतिषेधस्य लक्षणीयत्वे  
+अनेकार्थ-प्रतीत्य्-अपेक्षायाम् अतिगौरवम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अस्य वाक्यस्य लक्ष्मी-मात्र-परत्वे  
 असाधारण-चिह्नादर्शनेन भूमि-परत्वं किं न स्यात् — प्रत्युत “विश्वस्य भर्त्री जगतः प्रतिष्ठा" इति विश्वम्-भरत्वादेः प्रत्यभिज्ञानात् पृथि-व्यभिमानि-देवताया भूम्या एव प्रतिपादनं युक्तम्, “श्रद्धया देवो देवत्वम् अश्नुते" इति श्रद्धाशब्देन लक्ष्म्यभिधानात् प्रकरणं लक्ष्मीपरम् इति चेन् न ।  
@@ -1262,15 +3869,51 @@ Swami's taniyan is as follows—
 मुख्यार्थ-सम्बन्धस्य लक्षणा-बीजस्योक्तौ लक्षणया भूमि-बोधनम् अपि स्यात् ।  
 वस्तुतस् तु तपश्-श्रद्धादिपदानाम् आत्म-गुण-परत्वम् एव स्वरसम्, तथा व्याख्यातं च, "स्वयम्-भूः ब्रह्मा परमं तपो यत् श्रद्धा प्रतिष्ठा  
 लोकस्य देवी" इत्य्-आदिना आत्म-गुण-प्राशस्त्यं प्रतिपाद्यते ।  
-देवी-शब्दादिना श्री-सूक्तार्थ-प्रत्यभिज्ञया काठक-वाक्यस्य लक्ष्मीपरत्वम् इति चेन् न, भूसूक्ते ऽपि देवी-शब्दादेर् दर्शनात् शब्दतो ऽर्थतश् च भूसूक्तार्थस्यापि प्रत्यभिज्ञायमानतया भूमिपरत्वं वा स्यात्, "अस्येशाना जगतः” इति ईशानत्व-लिङ्गेन लक्ष्म्य्-उपायत्वसिद्धिर इति चेन् न, ईशानत्वस्य भूमि-साधारण्यात् ।  
-प्रकरणे लक्ष्म्या असाधारण-चिह्नानुपलब्धेः
+देवी-शब्दादिना श्री-सूक्तार्थ-प्रत्यभिज्ञया काठक-वाक्यस्य लक्ष्मीपरत्वम् इति चेन् न, भूसूक्ते ऽपि देवी-शब्दादेर् दर्शनात् शब्दतो ऽर्थतश् च भूसूक्तार्थस्यापि प्रत्यभिज्ञायमानतया भूमिपरत्वं वा स्यात्, "अस्येशाना जगतः” इति ईशानत्व-लिङ्गेन लक्ष्म्य्-उपायत्वसिद्धिर इति चेन् न, ईशानत्वस्य भूमि-साधारण्यात् ।
+</details>
 
-[[P50]]
+<details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT-6.2 Sol</summary>
+
+If Lakṣmī is indicated as the presiding deity of faith through the connection with the primary meaning which is the basis of secondary signification, Bhū too could be indicated by secondary signification. In reality, the natural meaning is that the foremost things, such as austerity and faith, are qualities of the self. It has also been explained accordingly: “स्वयम्भूब्रर्थह्मा परमं तपो यत् श्रद्धिा प्रɚतष्ठा लोकस्य देवी” (the self-existent Brahman, the supreme austerity, faith, the divine foundation of the world) and the like establish the excellence of qualities of the self. Nor should it be said that, from the word devī and the like and the recognition of the meaning of the Śrīsūkta, the Kāṭhaka passage refers to Lakṣmī. Since devī and the like are also seen in the Bhūsūkta, and its meaning too is recognized both verbally and semantically, it could refer to Bhū. Nor is Lakṣmī's being the means established by the strong indication “अस्येशिाना जगतः” (the ruler of this world), since rulership is common to Bhū as well.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अस्य वाक्यस्य लक्ष्मी-मात्र-परत्वे  
+असाधारण-चिह्नादर्शनेन भूमि-परत्वं किं न स्यात् — प्रत्युत “विश्वस्य भर्त्री जगतः प्रतिष्ठा" इति विश्वम्-भरत्वादेः प्रत्यभिज्ञानात् पृथि-व्यभिमानि-देवताया भूम्या एव प्रतिपादनं युक्तम्, “श्रद्धया देवो देवत्वम् अश्नुते" इति श्रद्धाशब्देन लक्ष्म्यभिधानात् प्रकरणं लक्ष्मीपरम् इति चेन् न ।  
+श्रद्धाशब्दस्य लक्ष्म्याम् अमुख्यत्वात्, श्रद्धाभिमानि-देवतात्वेन लक्ष्मी-बोधने  
+मुख्यार्थ-सम्बन्धस्य लक्षणा-बीजस्योक्तौ लक्षणया भूमि-बोधनम् अपि स्यात् ।  
+वस्तुतस् तु तपश्-श्रद्धादिपदानाम् आत्म-गुण-परत्वम् एव स्वरसम्, तथा व्याख्यातं च, "स्वयम्-भूः ब्रह्मा परमं तपो यत् श्रद्धा प्रतिष्ठा  
+लोकस्य देवी" इत्य्-आदिना आत्म-गुण-प्राशस्त्यं प्रतिपाद्यते ।  
+देवी-शब्दादिना श्री-सूक्तार्थ-प्रत्यभिज्ञया काठक-वाक्यस्य लक्ष्मीपरत्वम् इति चेन् न, भूसूक्ते ऽपि देवी-शब्दादेर् दर्शनात् शब्दतो ऽर्थतश् च भूसूक्तार्थस्यापि प्रत्यभिज्ञायमानतया भूमिपरत्वं वा स्यात्, "अस्येशाना जगतः” इति ईशानत्व-लिङ्गेन लक्ष्म्य्-उपायत्वसिद्धिर इति चेन् न, ईशानत्वस्य भूमि-साधारण्यात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+प्रकरणे लक्ष्म्या असाधारण-चिह्नानुपलब्धेः [[P50]]
 विष्णुपत्नीत्य्-उक्त्या अन्य-नियाम्यत्व-प्रतीतेस् स्वान्यानियाम्यत्वे सति  
 सर्वेशानत्वस्य मोक्षोपायत्व-प्रयोजकत्वात् तद्-अभावाद् एव लक्ष्म्यास् तन्-निवृत्तिः ।
+</details>
 
----
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+No distinctive indication of Lakṣmī is found in the context. From viṣṇupatnī (Viṣṇu's wife), her being controlled by another is understood [the transcript's अनन्याəनयम्यत्व is inconsistent with the argument; read अन्यəनयम्यत्व]. Being the means to liberation is consequent upon being lord of all while not being controlled by anyone other than oneself; because this is absent in Lakṣmī, her being the means to liberation is excluded.
+</details>
+
+<details><summary>मूलम्</summary>
+
+प्रकरणे लक्ष्म्या असाधारण-चिह्नानुपलब्धेः [[P50]]
+विष्णुपत्नीत्य्-उक्त्या अन्य-नियाम्यत्व-प्रतीतेस् स्वान्यानियाम्यत्वे सति  
+सर्वेशानत्वस्य मोक्षोपायत्व-प्रयोजकत्वात् तद्-अभावाद् एव लक्ष्म्यास् तन्-निवृत्तिः ।
+</details>
+
+<details><summary>लक्ष्मी-कटाक्षम् (श्रीवत्साङ्काचार्यः)</summary>
 
 (ल.क) इङ्गु सिल (नाऩ्गु) कारिगैगळै अरुळ्गिऱार्:
 
@@ -1306,60 +3949,314 @@ Swami's taniyan is as follows—
 
 [[P53]]
 
-ऎऩ उळ्ळबडियाल् इदु लक्ष्मियैये कुऱिक्कुम् - ऎऩ्ऱु कूऱवुम्
-
 ऎऩ उळ्ळबडियाल् इदु लक्ष्मियैये कुऱिक्कुम् - ऎऩ्ऱु कूऱवुम् मुडियादु. ईशाना ऎऩ्ऱ सॊल्लुम् पूमियैक्कुऱिप्पिडुवदाग वेदङ्गळिलेये पल इडङ्गळिल् वरुगिऱदे. इङ्गु विष्णुप्नी ऎऩ्ऱबडियाल् - विष्णुविऩ् कट्टुप्पाट्टुक्कु अडङ्गियवळ् - ऎऩ्बदु एऱ्पडुगिऱदु. "स्वान्यानियाम्यत्वे सति सर्वेशानत्वम्" ऎऩ्बदे मोक्षोपायत्वम्, आऩबडियाल् लक्ष्मिक्कु इन्द लक्षणम् पॊरुन्दादु.
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 (ल.उ.दी) किञ्च, लक्ष्म्या मोक्षोपायत्वे  
-तन्नियामक-जगत्-कारणत्वम् अपि स्यात् ।  
+तन्नियामक-जगत्-कारणत्वम् अपि स्यात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Moreover, if Lakṣmī were the means to liberation, she would also possess the determining property of being the cause of the world.
+</details>
+
+<details><summary>मूलम्</summary>
+
+(ल.उ.दी) किञ्च, लक्ष्म्या मोक्षोपायत्वे  
+तन्नियामक-जगत्-कारणत्वम् अपि स्यात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 मोक्षोपाय-भूतस्यैव “ताप-त्रयातुरैर् अमृतत्वाय  
-स एव जिज्ञास्यः” इति जिज्ञास्यत्वोक्तेः, जिज्ञास्य-वस्तु-लक्षणतया जगत्-कारणत्वस्य व्यास-पराशरादिभिर् व्यवस्थापितत्वात् ।  
+स एव जिज्ञास्यः” इति जिज्ञास्यत्वोक्तेः, जिज्ञास्य-वस्तु-लक्षणतया जगत्-कारणत्वस्य व्यास-पराशरादिभिर् व्यवस्थापितत्वात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Only that which is the means to liberation is said to be the object of inquiry in “तापत्रयातुरैरमृतत्वाय स एव ɜजज्ञास्यः” (he alone is to be inquired into by those afflicted by the three kinds of suffering, for the sake of immortality). Being the cause of the world has been established by Vyāsa, Parāśara and others as the definition of the entity to be inquired into.
+</details>
+
+<details><summary>मूलम्</summary>
+
+मोक्षोपाय-भूतस्यैव “ताप-त्रयातुरैर् अमृतत्वाय  
+स एव जिज्ञास्यः” इति जिज्ञास्यत्वोक्तेः, जिज्ञास्य-वस्तु-लक्षणतया जगत्-कारणत्वस्य व्यास-पराशरादिभिर् व्यवस्थापितत्वात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 ततश् च जगत्-कारणत्वाभावे लक्ष्म्या मोक्षोपायत्वम् अपि न स्यात्, "कारणं तु ध्येयम्" इत्य्-आदि-श्रुति-शतैः कारण-वस्तु-ध्यानस्यैव मोक्षोपायत्वोक्त्या  
 ध्यान-प्रपदनयोर् विद्यात्वाविशेषेण तुल्य-योग-क्षेमतया न्यास-विद्याया [[जगकारण|जगत्कारण]]  
--वस्तु-विषयत्वम् आवश्यकम् इति जगत्-कारणत्व-स्वीकारो वा मोक्षोपायत्व-परित्यागो वा स्यात् ।  
+-वस्तु-विषयत्वम् आवश्यकम् इति जगत्-कारणत्व-स्वीकारो वा मोक्षोपायत्व-परित्यागो वा स्यात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Consequently, if Lakṣmī is not the cause of the world, she cannot be the means to liberation. Hundreds of Vedic passages such as “कारणं तु ध्येयम्” (the cause is to be meditated upon) declare meditation upon the causal entity alone to be the means to liberation. Since meditation and surrender are equally vidyās and consequently stand on the same footing, the object of the nyāsavidyā must necessarily be the entity which is the cause of the world.
+</details>
+
+<details><summary>मूलम्</summary>
+
+ततश् च जगत्-कारणत्वाभावे लक्ष्म्या मोक्षोपायत्वम् अपि न स्यात्, "कारणं तु ध्येयम्" इत्य्-आदि-श्रुति-शतैः कारण-वस्तु-ध्यानस्यैव मोक्षोपायत्वोक्त्या  
+ध्यान-प्रपदनयोर् विद्यात्वाविशेषेण तुल्य-योग-क्षेमतया न्यास-विद्याया [[जगकारण|जगत्कारण]]  
+-वस्तु-विषयत्वम् आवश्यकम् इति जगत्-कारणत्व-स्वीकारो वा मोक्षोपायत्व-परित्यागो वा स्यात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 यदि लक्ष्म्याः जगत्-कारणत्वम् अभ्युपगम्येत,  
 तर्हि भूम्याश् च जगत्-कारणत्व-व्यापकत्व-सर्वान्तरात्मत्व-मोक्ष-प्रदत्वादीनां भू-सूक्तादि-प्रतिपाद्यानाम् अङ्गीकार-प्रसङ्गः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Either Lakṣmī must be accepted as the cause of the world or her being the means to liberation must be abandoned. If her being the cause of the world is accepted, one would have to accept as belonging to many others the being the cause of the world, all-pervasion, being the inner self of all, bestowing liberation and the like, which are taught in the Bhūsūkta and other texts.
+</details>
+
+<details><summary>मूलम्</summary>
+
+यदि लक्ष्म्याः जगत्-कारणत्वम् अभ्युपगम्येत,  
+तर्हि भूम्याश् च जगत्-कारणत्व-व्यापकत्व-सर्वान्तरात्मत्व-मोक्ष-प्रदत्वादीनां भू-सूक्तादि-प्रतिपाद्यानाम् अङ्गीकार-प्रसङ्गः ।
+</details>
+
+<details><summary>लक्ष्मी-कटाक्षम् (श्रीवत्साङ्काचार्यः)</summary>
 
 (ल.क) मेलुम्, लक्ष्मिक्कु मोक्षोपायत्वम् कॊण्डाल्, अवळुक्कु जगत्कारणत्वमुम् कॊळ्ळनेरिडुम्. इदु सेरादु. तापत्रयातुरैः अमृतत्वाय स एव जिज्ञास्यः ऎऩ्ऱु श्रीभाष्यत्तिल् मोक्षप्रदत्वम् भगवाऩ् ऒरुवरुक्के ऎऩ्बदै कल्वॆट्टैप् पोऩ्ऱु स एव ऎऩ्ऱु निरूपणम् पण्णियदु सेरादु. ऎन्द ब्रह्मम् जिज्ञास्यमो = अऱियत्तक्कदो - अदुवे जगत्कारणम् ऎऩ्बदाग श्रीव्यास - पराशरादिगळ् निलैनाट्टिऩार्गळे! कारणं तु ध्येयः ऎऩ्ऱ
 
 [[P54]]
 
 श्रुतिगळ् कारणवस्तुविऩ् ध्यानत्तालेये मोक्षम् ऎऩ्ऱु तॆरिविक्किऩ्ऱऩ. ध्यानम्-प्रपदनम् इरण्डुम् ब्रह्मत्तै उपासिप्पदे. न्यासविद्या ऎऩ्बदिलुम् जगत्कारणवस्तुविषयत्वम् आवश्यकम्. इदॆल्लाम् इङ्गु तेऱादु. इप्पडियॆल्लाम् सॊल्ल मुऱ्पट्टाल् - जगत्कारणत्वम्- व्यापकत्वम्- सर्वान्तर्यामित्वम् - मोक्षप्रदत्वम् मुदलाऩवैगळ् पुरुषसूक्तत्तिल् तॆरिविक्कप्पट्टबडियाल् - भूमिदेविक्कुम् इवैगळै ऒप्प वेण्डिवरुम्. अदु सिद्धान्त विरुद्धम्.
+</details>
 
-(ल.उ.दी) किञ्च जगत्-कारणत्वस्य ब्रह्म-लक्षणतया ब्रह्म-व्यतिरिक्त-लक्ष्म्यां तद्-अङ्गीकारे ऽतिव्याप्तिस् स्यात् ।  
-लक्ष्मी-विशिष्टस्यैव ब्रह्म-शब्द-वाच्यत्वेन लक्ष्यत्वान् नातिव्याप्तिर् इति न च वाच्यम् ।  
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+(ल.उ.दी) किञ्च जगत्-कारणत्वस्य ब्रह्म-लक्षणतया ब्रह्म-व्यतिरिक्त-लक्ष्म्यां तद्-अङ्गीकारे ऽतिव्याप्तिस् स्यात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Further, since being the cause of the world is a defining characteristic of Brahman, acceptance of that property in Lakṣmī, who is other than Brahman, would entail over-extension.
+</details>
+
+<details><summary>मूलम्</summary>
+
+(ल.उ.दी) किञ्च जगत्-कारणत्वस्य ब्रह्म-लक्षणतया ब्रह्म-व्यतिरिक्त-लक्ष्म्यां तद्-अङ्गीकारे ऽतिव्याप्तिस् स्यात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+लक्ष्मी-विशिष्टस्यैव ब्रह्म-शब्द-वाच्यत्वेन लक्ष्यत्वान् नातिव्याप्तिर् इति न च वाच्यम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Nor should it be said that, because the entity qualified by Lakṣmī alone is denoted by the word Brahman and is the entity defined, there is no over-extension.
+</details>
+
+<details><summary>मूलम्</summary>
+
+लक्ष्मी-विशिष्टस्यैव ब्रह्म-शब्द-वाच्यत्वेन लक्ष्यत्वान् नातिव्याप्तिर् इति न च वाच्यम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 ब्रह्म-शब्द-प्रवृत्ति-निमित्त-पौष्कल्याभावेन ब्रह्म-पद-वाच्यत्वायोगात् निस्समाभ्यधिकत्वादेः प्रवृत्ति-निमित्तान्तर्भावेन लक्ष्म्यास् तद्-अभावात् लक्ष्मी-नायकस्य सर्व-नियामकत्वेन लक्ष्म्याम् अन्तः प्रविश्य  
-नियन्तृत्वेन लक्ष्म्य्-अपेक्षया अधिकत्वात्, "द्वे ब्रह्मणी वेदितव्ये" इत्य्-आदिषु अवर-ब्रह्मणि ब्रह्म-शब्दस्य लक्षणा प्रतिपादिता ।  
-अवरत्वं स्व-व्यतिरिक्त-नियाम्यत्वम् ।  
+नियन्तृत्वेन लक्ष्म्य्-अपेक्षया अधिकत्वात्, "द्वे ब्रह्मणी वेदितव्ये" इत्य्-आदिषु अवर-ब्रह्मणि ब्रह्म-शब्दस्य लक्षणा प्रतिपादिता ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+She cannot be denoted by Brahman, because the grounds for the application of that word are not fully present in her. Having none equal or superior and the like are included among the grounds of application, and these are absent in Lakṣmī, since the Lord of Lakṣmī, being controller of all, enters and controls Lakṣmī, and is thus superior to her.
+</details>
+
+<details><summary>मूलम्</summary>
+
+ब्रह्म-शब्द-प्रवृत्ति-निमित्त-पौष्कल्याभावेन ब्रह्म-पद-वाच्यत्वायोगात् निस्समाभ्यधिकत्वादेः प्रवृत्ति-निमित्तान्तर्भावेन लक्ष्म्यास् तद्-अभावात् लक्ष्मी-नायकस्य सर्व-नियामकत्वेन लक्ष्म्याम् अन्तः प्रविश्य  
+नियन्तृत्वेन लक्ष्म्य्-अपेक्षया अधिकत्वात्, "द्वे ब्रह्मणी वेदितव्ये" इत्य्-आदिषु अवर-ब्रह्मणि ब्रह्म-शब्दस्य लक्षणा प्रतिपादिता ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अवरत्वं स्व-व्यतिरिक्त-नियाम्यत्वम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+In “द्वे ब्रह्मणी वेɘदतव्ये” (two Brahmans are to be known) and similar passages,
+</details>
+
+<details><summary>मूलम्</summary>
+
+अवरत्वं स्व-व्यतिरिक्त-नियाम्यत्वम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 स्व-व्यतिरिक्त-सर्वेश्वर-नियाम्यत्वेनावरात्मत्वे  
-सिद्धे ब्रह्म-शब्दस्य लक्षणैव न च मुख्य-वृत्तिः ।  
-ततश् च लक्ष्म्याश् च
+सिद्धे ब्रह्म-शब्दस्य लक्षणैव न च मुख्य-वृत्तिः । ततश् च लक्ष्म्याश् च
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+the secondary application of the word Brahman to the lower Brahman has been explained. Being lower consists in being controlled by another than oneself. Consequently, since Lakṣmī too is established as a lower self by being controlled by the Lord of all who is other than her, Brahman has only secondary, not primary, application to her.
+</details>
+
+<details><summary>मूलम्</summary>
+
+स्व-व्यतिरिक्त-सर्वेश्वर-नियाम्यत्वेनावरात्मत्वे  
+सिद्धे ब्रह्म-शब्दस्य लक्षणैव न च मुख्य-वृत्तिः । ततश् च लक्ष्म्याश् च
+</details>
+
+<details><summary>लक्ष्मी-कटाक्षम् (श्रीवत्साङ्काचार्यः)</summary>
 
 (ल.क) मेलुम्, जगत्कारणत्वम् ऎऩ्बदु परम्बॊरुळाऩ श्रीमन्नारायणऩुक्कु एऱ्पट्ट तऩित्तऩ्मै. इदुवे ब्रह्मलक्षणमुमागुम्. ब्रह्मम् तविर लक्ष्मियिडम् इदै ऒप्पुक्कॊण्डाल् ब्रह्मलक्षणत्तुक्कु अतिव्याप्तिः वरुम्. "लक्ष्मीविशिष्टः एव ब्रह्मशब्दवाच्यः" ऎऩ्बदु ऎङ्गळ् कॊळ्गै
 
 [[P55]]
 
 ऎऩ्ऱबडियाल् कुऱ्ऱमिल्लै - ऎऩ्ऱु कूऱ मुडियादु. ब्रह्मशब्दप्रवृत्तिनिमित्तपौष्कल्यम् लक्ष्मियिडम् इल्लादबडियाल् इदु कूडादु. "लक्ष्मीनायगऩ् सर्वनियामकऩ्." ऎऩ्ऱबोदु - लक्ष्मिक्कुम् उळ्ळे अनुप्रवेशम् पण्णि ऎम्बॆरुमाऩ् नियमऩम् पण्णुगिऱार् - ऎऩ्बदु एऱ्पडुगिऱबडियाल् लक्ष्मियैविड अदिगमाऩवर् - ऎऩ्बदु ताऩे किडैक्कुमे. द्वे ब्रह्मणी वेदितव्ये इति ह स्म ब्रह्मविदो वदन्ति ऎऩ्ऱ उपनिषत्तिल् अवरब्रह्मत्तिल् ब्रह्मशब्दम् लक्षणया प्रवृत्तिक्कप्पट्टदाय् तॆरिविक्कप्पट्टदे. अवरत्वम् ऎऩ्बदु - स्वव्यतिरिक्तनियाम्यत्वम्! लक्ष्मिक्कु तऩ्ऩैविड मेलाऩ ऎम्बॆरुमाऩाल् नियमिक्कप्पडुम् निलै उण्डु ऎऩ एऱ्पडुगिऱबडियाल् ब्रह्मशब्दम् लक्ष्मीविषयत्तिल् लक्षणैयाल् वरुमे तविर - मुख्यमिल्लै.
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 (ल.उ.दी) यदि लक्ष्म्याः सर्व-नियामकत्वेन  
 भगवन्-नियामकत्वम् अप्य् अभ्युपगम्येत,  
 तर्हि उभयोः सर्व-नियामकत्वेन परस्पर-नियामकत्वे च ईश्वर-द्वित्वापत्तिः,  
-उभयोर् अपि परस्पर-नियाम्यत्वेन निस्समाभ्यधिकत्वाभावाद् उभयोर् अपि अनीश्वरापत्तिश् च, पति-पत्नी-भावानुपपत्तिश् च स्यात् ।  
+उभयोर् अपि परस्पर-नियाम्यत्वेन निस्समाभ्यधिकत्वाभावाद् उभयोर् अपि अनीश्वरापत्तिश् च, पति-पत्नी-भावानुपपत्तिश् च स्यात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+If Lakṣmī, as controller of all, is accepted as controlling the Lord too, then, since each controls all and each controls the other, two Lords would result. Since each is controlled by the other and neither has the property of having no equal or superior, it would also follow that neither is Lord. Their relation as husband and wife would also be untenable. Nor should it be said that, on the analogy of the wife of a sacrificer, she may be a cause through consenting to the Lord's act of creation. Such causality would extend to many others. Since the nature, form, qualities, manifestations, existence, greatness and the like of Lakṣmī depend upon the Lord's resolve, they do not have the natural character of being independent of another.
+</details>
+
+<details><summary>मूलम्</summary>
+
+(ल.उ.दी) यदि लक्ष्म्याः सर्व-नियामकत्वेन  
+भगवन्-नियामकत्वम् अप्य् अभ्युपगम्येत,  
+तर्हि उभयोः सर्व-नियामकत्वेन परस्पर-नियामकत्वे च ईश्वर-द्वित्वापत्तिः,  
+उभयोर् अपि परस्पर-नियाम्यत्वेन निस्समाभ्यधिकत्वाभावाद् उभयोर् अपि अनीश्वरापत्तिश् च, पति-पत्नी-भावानुपपत्तिश् च स्यात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 ननु यजमान-पत्नी-न्यायेन भगवत्-सृष्टि-कर्मणि अनुमन्तृत्वेन कारणत्वम् अस्त्व् इति चेन् न, भूम्याश् च तथाविध-कारणत्व-प्रसङ्गात् लक्ष्म्यास् स्वरूप-रूप-गुण-विभूति-वृहत्त्व-बृह्मणत्वादेः  
 भगवत्-सङ्कल्पाधीनत्वेन अनन्याधीनत्व-रूप-स्वाभाविकत्वाभावान् न जगत्-कारणत्वं,  
 अनन्याधीन-वृहत्त्व-बृह्मणत्वादेर् एव ब्रह्म-शब्द-प्रवृत्ति-निमित्ततया तादृश-प्रवृत्ति-निमित्त-पौष्कल्यस्य भगवद्-एक-निष्ठतया  
 स एव ब्रह्म-शब्द-वाच्यः, स एव जगत्-कारणम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Therefore she is not the cause of the world. Since only existence, greatness and the like that are independent of another constitute the grounds for the application of Brahman, and since the completeness of such grounds is found only in the Lord, he alone is denoted by Brahman; he alone is the cause of the world.
+</details>
+
+<details><summary>मूलम्</summary>
+
+ननु यजमान-पत्नी-न्यायेन भगवत्-सृष्टि-कर्मणि अनुमन्तृत्वेन कारणत्वम् अस्त्व् इति चेन् न, भूम्याश् च तथाविध-कारणत्व-प्रसङ्गात् लक्ष्म्यास् स्वरूप-रूप-गुण-विभूति-वृहत्त्व-बृह्मणत्वादेः  
+भगवत्-सङ्कल्पाधीनत्वेन अनन्याधीनत्व-रूप-स्वाभाविकत्वाभावान् न जगत्-कारणत्वं,  
+अनन्याधीन-वृहत्त्व-बृह्मणत्वादेर् एव ब्रह्म-शब्द-प्रवृत्ति-निमित्ततया तादृश-प्रवृत्ति-निमित्त-पौष्कल्यस्य भगवद्-एक-निष्ठतया  
+स एव ब्रह्म-शब्द-वाच्यः, स एव जगत्-कारणम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > ब्रह्म-शब्द-प्रवृत्तेर् हि निमित्तं पुष्कलं यतः ।  
-> नारायणस् ततो वाच्यो ब्रह्म-शब्देन योगतः ॥  
-> ब्रह्म-शब्दस्य लक्ष्म्यां तु मुख्य-वृत्तिर् न युज्यते ।  
-> लक्षणा वा ऽथवा गौणी निमित्तापूर्णता यतः ॥
+> नारायणस् ततो वाच्यो ब्रह्म-शब्देन योगतः ॥
+</details>
 
-[[P56]]
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Since the ground for the application of the word Brahman is fully present, Nārāyaṇa is denoted by Brahman according to its derivation.
+</details>
+
+<details><summary>मूलम्</summary>
+
+> ब्रह्म-शब्द-प्रवृत्तेर् हि निमित्तं पुष्कलं यतः ।  
+> नारायणस् ततो वाच्यो ब्रह्म-शब्देन योगतः ॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+> ब्रह्म-शब्दस्य लक्ष्म्यां तु मुख्य-वृत्तिर् न युज्यते ।  
+> लक्षणा वा ऽथवा गौणी निमित्तापूर्णता यतः ॥ [[P56]]
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+The primary application of the word Brahman to Lakṣmī is not appropriate; its application is secondary or figurative, since the ground is incomplete.
+</details>
+
+<details><summary>मूलम्</summary>
+
+> ब्रह्म-शब्दस्य लक्ष्म्यां तु मुख्य-वृत्तिर् न युज्यते ।  
+> लक्षणा वा ऽथवा गौणी निमित्तापूर्णता यतः ॥ [[P56]]
+</details>
+
+<details><summary>लक्ष्मी-कटाक्षम् (श्रीवत्साङ्काचार्यः)</summary>
 
 (ल.क) लक्ष्मीक्कुम् सर्वनियामकत्वम् ऒप्पुक्कॊण्डाल् - इरुवरुम् सर्वनियामकर्गळ् ऎऩ्ऱु एऱ्पडुवदाल् परस्परनियामकत्वम् वन्दु - इरण्डु ईश्वरर्गळ् उलगिऱ्कु ऎऩ्ऱागुम्. इदु सरियिल्लै. इरुवरुम् परस्पर नियाम्यर् - ऎऩ्ऱु एऱ्पडुगिऱबडियाल् - इरुवरुक्कुम् - निस्समाभ्यधिकत्वाभावात् - इरुवरुम् ईश्वरर् इल्लै ऎऩ्ऱे एऱ्पडुम्. पदि - पत्ऩीभावमुम् इल्लामल् पोय्विडुम्.
 
 यागत्तिल् यजमाऩऩिऩ् मऩैवि अनुमति अळित्तु ऒत्तुऴैप्पदैप् पोल् - इङ्गुम् आगट्टुमे - ऎऩ्ऩ मुडियादु. इप्पडि अनुमन्तृत्वम् - पूमिक्कुम् उण्डागट्टुम् ऎऩ्ऱाल् - पदिल् कूऱ मुडियादु. लक्ष्मियिल् स्वरूपम्, तिरुमेऩि, नऱ्पण्बुगळ्, लीलाविबूदि-नित्यविबूदि, ऎल्लाप् पॊरुळैयुम् विड पॆरियदाय् इरुप्पदु, तऩ्ऩै आश्रयित्तवर्गळै पॆरियदाक्कुदल् मुदलाऩ ऎल्ला गुणङ्गळुम् भगवत्सङ्कल्पादीनम् - ऎऩ्ऱु शास्त्रम् तॆरिविक्किऱदु. आगवे अनन्याधीन स्वरूपस्वाभाविकत्वादिकळ् इल्लादबडियाल् पिराट्टिक्कु जगत्कारणत्वम् कूडादु. अनन्याधीनबृहत्त्व - बृंहणत्वादिकळे ब्रह्मशब्दप्रवृत्तिनिमित्तम् - ऎऩ्ऱबडियाल् इदु पिराट्टिक्कु कूडादु. इत्तऩै नाऴिगै कूऱियदै "ब्रह्मशब्दप्रवृत्तेर्हि ..... निमित्तापूर्णता यतः" ऎऩ्ऱु इरण्डु श्लोकङ्गळाल् कूऱुगिऱार्.
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 (ल.उ.दी) एतेन यजमान-पत्नी-न्यायेन लक्ष्मी-मोक्ष-प्रदत्व-चोद्यं दत्तोत्तरम् ।  
 अग्नि-सापेक्ष-कर्मादौ विधि-बलात् पत्न्याः कर्तृत्वम् ।  
@@ -1370,47 +4267,232 @@ Swami's taniyan is as follows—
 यदि पत्न्या सहैव भगवता सृष्टि-स्थिति-संहार-मोक्ष-प्रदानादि कर्मानुष्ठेयम् इति विधिस् स्यात् तर्हि प्राकृत-दम्पत्योर् इव दिव्य-दम्पत्योर् अपि कर्म-वश्यत्व-प्रसङ्गः ।  
 पत्नी-कर्तृत्वस्य अनुमन्तृत्वेन  
 सर्व-सम्मतत्वात् सिद्ध-साधनं च दम्पति-प्रपदनं च व्यर्थम् एतत्-साध्याप्रतिषेधस्य प्राग् एव सिद्धेः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+This also answers the assertion that Lakṣmī grants liberation on the analogy of the sacrificer's wife. In rites requiring the sacred fire and the like, the wife has agency by virtue of a prescription. There is no such prescription here. If there were a prescription that the Lord must perform creation, maintenance, dissolution, granting liberation and the like only together with his wife, the divine couple would be subject to ritual obligation like an ordinary material couple. Since the wife's agency as consent is universally accepted, the argument merely establishes what is already established; and surrender to the couple would be pointless, since her non-prohibition of this act has already been established.
+</details>
+
+<details><summary>मूलम्</summary>
+
+(ल.उ.दी) एतेन यजमान-पत्नी-न्यायेन लक्ष्मी-मोक्ष-प्रदत्व-चोद्यं दत्तोत्तरम् ।  
+अग्नि-सापेक्ष-कर्मादौ विधि-बलात् पत्न्याः कर्तृत्वम् ।  
+न चेह तथा विधिर् अस्ति ।
+
+[[P57]]
+
+यदि पत्न्या सहैव भगवता सृष्टि-स्थिति-संहार-मोक्ष-प्रदानादि कर्मानुष्ठेयम् इति विधिस् स्यात् तर्हि प्राकृत-दम्पत्योर् इव दिव्य-दम्पत्योर् अपि कर्म-वश्यत्व-प्रसङ्गः ।  
+पत्नी-कर्तृत्वस्य अनुमन्तृत्वेन  
+सर्व-सम्मतत्वात् सिद्ध-साधनं च दम्पति-प्रपदनं च व्यर्थम् एतत्-साध्याप्रतिषेधस्य प्राग् एव सिद्धेः ।
+</details>
+
+<details><summary>लक्ष्मी-कटाक्षम् (श्रीवत्साङ्काचार्यः)</summary>
 
 (ल.क) यजमाऩबत्ऩि वेळ्वियिल् ऒत्तुऴैप्पदैप् पोल् इङ्गुमागट्टुमे - ऎऩ्बदु इङ्गु नेरिल्लै - वेळ्वियिल् अक्ऩिसापेक्षमाऩ सॆयल्गळिल् विषेविधि वाक्यम् इरुप्पदाल् पत्ऩीक्कुम् अङ्गु सम्बन्धम् कॊळ्वदु न्यायमागुम्. लौगिग पत्ऩी न्यायत्तै इङ्गु कॊण्डुवन्दाल् नेरागादु. एऩॆऩिल् - जगत्सृष्टि- स्तिदि-सम्हार-मोक्षप्रदाऩादिगळुम् पिराट्टियोडु कूडिऩ भगवाऩाल् ताऩ् सॆय्यवेण्डुम् ऎऩ्ऱु विधिवाक्यत्तैक् काट्ट मुडियादे. मेलुम्, लौगिग - दम्पतिगळैप् पोल् तिव्यदम्बदिगळुक्कु एऱ्पडुम्. कर्मवस्यत्वादिगळुम् पिराट्टि ऎम्बॆरुमाऩ् सॆय्युम् सॆयल्गळुक्कु अनुमति अळिक्किऱाळ् - ऎऩ्बदै नाङ्गळुम् ऒप्पुक्कॊळ्गिऱोम्.
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 (ल.उ.दी) ननु "शृणाति निखिलान् दोषान्" इति श्री-शब्द-[[व्युत्पत्तिवलेनैव|व्युत्पत्तिबलेनैव]]  
-पाप-निवर्तकत्व-प्रतीतेः पाप-निवृत्तेर् एव मोक्षत्वान् मोक्षोपायत्वं श्री-शब्द-बलाद् एव सिद्ध्यतीति चेन् न ।  
+पाप-निवर्तकत्व-प्रतीतेः पाप-निवृत्तेर् एव मोक्षत्वान् मोक्षोपायत्वं श्री-शब्द-बलाद् एव सिद्ध्यतीति चेन् न ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Objection: By the very derivation of the word Śrī, “शृणाɚत əनɝखिलान् दोषान्” (she destroys all faults), she is understood as removing sin. Since removal of sin is itself liberation, being the means to liberation is established by the word Śrī alone.
+</details>
+
+<details><summary>मूलम्</summary>
+
+(ल.उ.दी) ननु "शृणाति निखिलान् दोषान्" इति श्री-शब्द-[[व्युत्पत्तिवलेनैव|व्युत्पत्तिबलेनैव]]  
+पाप-निवर्तकत्व-प्रतीतेः पाप-निवृत्तेर् एव मोक्षत्वान् मोक्षोपायत्वं श्री-शब्द-बलाद् एव सिद्ध्यतीति चेन् न ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 शृणातीति दोष-निवर्तनानुकूल-व्यापार-प्रतीतेर् अप्रतिषेधस्य व्यापार-रूपत्वाभावात् कथम् उपायत्व-प्रतीतिर् इति, भू-धातोः प्राप्ति-वाचित्वेन  
-णिज्-अर्थान्तर्भावे सति प्रापकत्वस्य अपि [[भृशब्देन|भूशब्देन]] वक्तुं शक्यत्वाद् भुवो ऽपि उपायत्व-प्रसङ्गः ।  
+णिज्-अर्थान्तर्भावे सति प्रापकत्वस्य अपि [[भृशब्देन|भूशब्देन]] वक्तुं शक्यत्वाद् भुवो ऽपि उपायत्व-प्रसङ्गः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Reply: No. Śṛṇāti conveys an operation conducive to the removal of faults. Since non-prohibition is not an operation, how could her being the means be understood in this way? Since śṛṇāti expresses attainment [the reading is uncertain], if the causative meaning is included, causing attainment too can be expressed by the root śṛ, with the consequence that even the root vṛḍ would express being the means [the root and argument are corrupt; literal tentative rendering].
+</details>
+
+<details><summary>मूलम्</summary>
+
+शृणातीति दोष-निवर्तनानुकूल-व्यापार-प्रतीतेर् अप्रतिषेधस्य व्यापार-रूपत्वाभावात् कथम् उपायत्व-प्रतीतिर् इति, भू-धातोः प्राप्ति-वाचित्वेन  
+णिज्-अर्थान्तर्भावे सति प्रापकत्वस्य अपि [[भृशब्देन|भूशब्देन]] वक्तुं शक्यत्वाद् भुवो ऽपि उपायत्व-प्रसङ्गः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 तस्मात् श्रीयते श्रयते इत्य्-आदि-व्युत्पत्त्या  
-पुरुषकारत्वोपयुक्त-व्यापार-प्रतीतेः श्री-शब्देन पुरुषकारत्वम् एव प्रतीयते, न
+पुरुषकारत्वोपयुक्त-व्यापार-प्रतीतेः श्री-शब्देन पुरुषकारत्वम् एव प्रतीयते, न [[P58]]
+मोक्ष-प्रदातृत्वम् ।
+</details>
 
-[[P58]]
+<details><summary>सर्वाष् टीकाः</summary>
 
-मोक्ष-प्रदातृत्वम् ।  
+<details><summary>GPT-6.2 Sol</summary>
+
+Therefore, from the derivations “श्रीयते श्रयते” (she is resorted to; she resorts to), and the like, an operation conducive to intercession is understood. The word Śrī conveys only intercession, not being the bestower of liberation.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तस्मात् श्रीयते श्रयते इत्य्-आदि-व्युत्पत्त्या  
+पुरुषकारत्वोपयुक्त-व्यापार-प्रतीतेः श्री-शब्देन पुरुषकारत्वम् एव प्रतीयते, न [[P58]]
+मोक्ष-प्रदातृत्वम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 एवं च लक्ष्मी-पुरुषकार-पूर्वक-निरपेक्षोपाय-भगवत्-प्रपदनेनैव मोक्ष-सिद्धिर् इति निरवद्यम् इत्य् आहुः ।
+</details>
 
-मोक्षप्रदातृत्वम्। एवं च लक्ष्मीपुरुषकारपूर्वकनिरपेक्षोपायभगवत्पदनेनैव मोक्षसिद्धिरिति निरवद्यमित्याहुः।
+<details><summary>सर्वाष् टीकाः</summary>
 
-(ल.क) श्रीः ऎऩ्ऱ सॊल्लुक्कु एऱ्पट्ट अऩेग विदमाऩ व्युत्पत्तिगळिल् शृणाति निखिलान् दोषान् ऎऩ्बदुम् ऒऩ्ऱु. इदऱ्कु - ऎल्लाविदमाऩ जीवऩिडमिरुक्कुम् कुऱ्ऱङ्गळैयुम् पोक्कडिक्किऱाळ् - ऎऩ्ऱु पॊरुळ्. इदऩाल् पाबङ्गळैप् पोक्कुवदु पिराट्टिक्कु उळ्ळ उयर्न्दनिलै - ऎऩ्ऱु एऱ्पडुवदाल् - पाबनिवृत्तिये मोक्षमाऩबडियाल् - श्रीसूक्तत्तिऩ् पॊरुळै आराय्न्दालुम् पिराट्टिक्कु मोक्षोपायत्वम् एऱ्पडुमे? - ऎऩ्ऱु केळ्वि. इदुवुम् नेरिल्लै. एऩ्? ऎऩ्ऱाल् - शृणाति ऎऩ्बदु जीवऩिडमुळ्ळ कुऱ्ऱङ्गळै पोक्कुवदऱ्केऱ्ऱ व्यापारङ्गळैच् सॆय्गिऱाळ् ऎऩ्ऱे पॊरुळ्. मेलुम् भूः ऎऩ्ऱ सॊल् पूदेवियैक् काट्टुम्. भावयति इति भूः ऎऩ्ऱु व्युत्पत्तियैक् कॊण्डु, भू प्राप्तौ ऎऩ्ऱ धातुविलिरुन्दु इन्द सॊल्लै व्युत्पऩ्ऩमाक्किऩाल् - पूमिप्पिराट्टिक्कुम् मोक्षोपायत्वम् वन्दुविडुम्. अदै सिद्धान्तत्तिल् ऒरुवरुम् ऒप्पविल्लै. आगवे श्रीयते श्रयते ऎऩ्बऩ पोऩ्ऱ विळक्कङ्गळैक् कॊण्डु पुरुषकारत्तुक्कुत् तेवैयाऩ व्यापारङ्गळैच् सॆय्गिऱाळ् - ऎऩ्ऱे कॊळ्ळ वेण्डुम्. आगवे लक्ष्मियैप् पुरुषकारमागक् कॊण्डु भगवाऩै प्रपत्ति सॆय्वदे मोक्षसिद्धिक्कु वऴि. इदुवरैयिल् महापूर्वपक्षम्.
+<details><summary>GPT-6.2 Sol</summary>
 
-(ल.क) श्रीः ऎऩ्ऱ सॊल्लुक्कु एऱ्पट्ट अऩेग विदमाऩ व्युत्पत्तिगळिल् शृणाति निखिलान् दोषान् ऎऩ्बदुम् ऒऩ्ऱु. इदऱ्कु - ऎल्लाविदमाऩ जीवऩिडमिरुक्कुम् कुऱ्ऱङ्गळैयुम् पोक्कडिक्किऱाळ् - ऎऩ्ऱु पॊरुळ्. इदऩाल् पाबङ्गळैप् पोक्कुवदु पिराट्टिक्कु उळ्ळ उयर्न्दनिलै - ऎऩ्ऱु एऱ्पडुवदाल् - पाबनिवृत्तिये मोक्षमाऩबडियाल् - श्रीसूक्तत्तिऩ् पॊरुळै आराय्न्दालुम् पिराट्टिक्कु मोक्षोपायत्वम् एऱ्पडुमे? - ऎऩ्ऱु केळ्वि. इदुवुम् नेरिल्लै. एऩ्? ऎऩ्ऱाल् - शृणाति ऎऩ्बदु जीवऩिडमुळ्ळ कुऱ्ऱङ्गळै पोक्कुवदऱ्केऱ्ऱ व्यापारङ्गळैच् सॆय्गिऱाळ् ऎऩ्ऱे पॊरुळ्. मेलुम् भूः ऎऩ्ऱ सॊल् पूदेवियैक् काट्टुम्. भावयति इति भूः ऎऩ्ऱु व्युत्पत्तियैक् कॊण्डु, भू प्राप्तौ ऎऩ्ऱ धातुविलिरुन्दु इन्द सॊल्लै व्युत्पऩ्ऩमाक्किऩाल् - पूमिप्पिराट्टिक्कुम् मोक्षोपायत्वम् वन्दुविडुम्. अदै सिद्धान्तत्तिल् ऒरुवरुम् ऒप्पविल्लै. आगवे श्रीयते श्रयते ऎऩ्बऩ पोऩ्ऱ विळक्कङ्गळैक् कॊण्डु पुरुषकारत्तुक्कुत् तेवैयाऩ व्यापारङ्गळैच् सॆय्गिऱाळ् - ऎऩ्ऱे कॊळ्ळ वेण्डुम्. आगवे लक्ष्मियैप् पुरुषकारमागक् कॊण्डु भगवाऩै प्रपत्ति सॆय्वदे मोक्षसिद्धिक्कु वऴि. इदुवरैयिल् महापूर्वपक्षम्.
+Thus it is faultless, they say, that liberation is established only by surrender to the Lord, the independent means, preceded by Lakṣmī's intercession.
+</details>
 
-(ल.क) श्रीः ऎऩ्ऱ सॊल्लुक्कु एऱ्पट्ट अऩेग विदमाऩ व्युत्पत्तिगळिल् शृणाति निखिलान् दोषान् ऎऩ्बदुम् ऒऩ्ऱु. इदऱ्कु - ऎल्लाविदमाऩ जीवऩिडमिरुक्कुम् कुऱ्ऱङ्गळैयुम् पोक्कडिक्किऱाळ् - ऎऩ्ऱु पॊरुळ्. इदऩाल् पाबङ्गळैप् पोक्कुवदु पिराट्टिक्कु उळ्ळ उयर्न्दनिलै - ऎऩ्ऱु एऱ्पडुवदाल् - पाबनिवृत्तिये मोक्षमाऩबडियाल् - श्रीसूक्तत्तिऩ् पॊरुळै आराय्न्दालुम् पिराट्टिक्कु मोक्षोपायत्वम् एऱ्पडुमे? - ऎऩ्ऱु केळ्वि. इदुवुम् नेरिल्लै. एऩ्? ऎऩ्ऱाल् - शृणाति ऎऩ्बदु जीवऩिडमुळ्ळ कुऱ्ऱङ्गळै पोक्कुवदऱ्केऱ्ऱ व्यापारङ्गळैच् सॆय्गिऱाळ् ऎऩ्ऱे पॊरुळ्. मेलुम् भूः ऎऩ्ऱ सॊल् पूदेवियैक् काट्टुम्. भावयति इति भूः ऎऩ्ऱु व्युत्पत्तियैक् कॊण्डु, भू प्राप्तौ ऎऩ्ऱ धातुविलिरुन्दु इन्द सॊल्लै व्युत्पऩ्ऩमाक्किऩाल् - पूमिप्पिराट्टिक्कुम् मोक्षोपायत्वम् वन्दुविडुम्. अदै सिद्धान्तत्तिल् ऒरुवरुम् ऒप्पविल्लै. आगवे श्रीयते श्रयते ऎऩ्बऩ पोऩ्ऱ विळक्कङ्गळैक् कॊण्डु पुरुषकारत्तुक्कुत् तेवैयाऩ व्यापारङ्गळैच् सॆय्गिऱाळ् - ऎऩ्ऱे कॊळ्ळ वेण्डुम्. आगवे लक्ष्मियैप् पुरुषकारमागक् कॊण्डु भगवाऩै प्रपत्ति सॆय्वदे मोक्षसिद्धिक्कु वऴि. इदुवरैयिल् महापूर्वपक्षम्.
+<details><summary>मूलम्</summary>
+
+एवं च लक्ष्मी-पुरुषकार-पूर्वक-निरपेक्षोपाय-भगवत्-प्रपदनेनैव मोक्ष-सिद्धिर् इति निरवद्यम् इत्य् आहुः ।
+</details>
+
+<details><summary>लक्ष्मी-कटाक्षम् (श्रीवत्साङ्काचार्यः)</summary>
 
 (ल.क) श्रीः ऎऩ्ऱ सॊल्लुक्कु एऱ्पट्ट अऩेग विदमाऩ व्युत्पत्तिगळिल् शृणाति निखिलान् दोषान् ऎऩ्बदुम् ऒऩ्ऱु. इदऱ्कु - ऎल्लाविदमाऩ जीवऩिडमिरुक्कुम् कुऱ्ऱङ्गळैयुम् पोक्कडिक्किऱाळ् - ऎऩ्ऱु पॊरुळ्. इदऩाल् पाबङ्गळैप् पोक्कुवदु पिराट्टिक्कु उळ्ळ उयर्न्दनिलै - ऎऩ्ऱु एऱ्पडुवदाल् - पाबनिवृत्तिये मोक्षमाऩबडियाल् - श्रीसूक्तत्तिऩ् पॊरुळै आराय्न्दालुम् पिराट्टिक्कु मोक्षोपायत्वम् एऱ्पडुमे? - ऎऩ्ऱु केळ्वि. इदुवुम् नेरिल्लै. एऩ्? ऎऩ्ऱाल् - शृणाति ऎऩ्बदु जीवऩिडमुळ्ळ कुऱ्ऱङ्गळै पोक्कुवदऱ्केऱ्ऱ व्यापारङ्गळैच् सॆय्गिऱाळ् ऎऩ्ऱे पॊरुळ्. मेलुम् भूः ऎऩ्ऱ सॊल् पूदेवियैक् काट्टुम्. भावयति इति भूः ऎऩ्ऱु व्युत्पत्तियैक् कॊण्डु, भू प्राप्तौ ऎऩ्ऱ धातुविलिरुन्दु इन्द सॊल्लै व्युत्पऩ्ऩमाक्किऩाल् - पूमिप्पिराट्टिक्कुम् मोक्षोपायत्वम् वन्दुविडुम्. अदै सिद्धान्तत्तिल् ऒरुवरुम् ऒप्पविल्लै. आगवे श्रीयते श्रयते ऎऩ्बऩ पोऩ्ऱ विळक्कङ्गळैक् कॊण्डु पुरुषकारत्तुक्कुत् तेवैयाऩ व्यापारङ्गळैच् सॆय्गिऱाळ् - ऎऩ्ऱे कॊळ्ळ वेण्डुम्. आगवे लक्ष्मियैप् पुरुषकारमागक् कॊण्डु भगवाऩै प्रपत्ति सॆय्वदे मोक्षसिद्धिक्कु वऴि. इदुवरैयिल् महापूर्वपक्षम्.
 
 [[P59]]
 
 इनि सिद्धान्तम्:
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 (ल.उ.दी) तद् एतद् अस्मद्-आचार्याः प्रत्याचक्षते,  
 तथा हि, भगवतश् च लक्ष्म्यास् तावद् भगवत्-स्वरूप-वाचि-सर्व-पदाभिधेयत्वं "नागृहीत-विशेषणा" न्यायेन, लक्ष्मी-वाचि-शब्दाभिधेयत्वम् अपृथक्-सिद्ध-विशेषण-वाचिनां विशेष्य-पर्यन्तत्वम् इत्य् आकृत्यधिकरण-न्यायेनाङ्गीकरणीयम् इति
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+The reply of our teachers
+
+Our teachers reject all this. Thus: that Lakṣmī is denoted, like his constituent, by all words denoting the Lord's essential nature must be accepted according to the maxim “नागृहीतəवशिेषण” (a qualified entity cannot be apprehended without apprehending its qualifier). And that the Lord is denoted by words denoting Lakṣmī must be accepted according to the principle of the Ākṛtyadhikaraṇa, that words denoting inseparably established qualifiers extend to the qualified entity. The following authority itself confirms this:
+</details>
+
+<details><summary>मूलम्</summary>
+
+(ल.उ.दी) तद् एतद् अस्मद्-आचार्याः प्रत्याचक्षते,  
+तथा हि, भगवतश् च लक्ष्म्यास् तावद् भगवत्-स्वरूप-वाचि-सर्व-पदाभिधेयत्वं "नागृहीत-विशेषणा" न्यायेन, लक्ष्मी-वाचि-शब्दाभिधेयत्वम् अपृथक्-सिद्ध-विशेषण-वाचिनां विशेष्य-पर्यन्तत्वम् इत्य् आकृत्यधिकरण-न्यायेनाङ्गीकरणीयम् इति
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > “अहन्तया विना ऽहं हि निरुपाख्यो न सिद्ध्यति ।  
-> अहम् अर्थं विना ऽहन्ता निराधारा न सिद्ध्यति ॥” इति  
+> अहम् अर्थं विना ऽहन्ता निराधारा न सिद्ध्यति ॥” इति प्रमाणम् एव द्रढयति ।
+</details>
 
-प्रमाणम् एव द्रढयति ।  
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Without I-ness, the 'I', lacking a defining description, is not established; without the referent of 'I', I-ness, lacking a support, is not established.
+</details>
+
+<details><summary>मूलम्</summary>
+
+> “अहन्तया विना ऽहं हि निरुपाख्यो न सिद्ध्यति ।  
+> अहम् अर्थं विना ऽहन्ता निराधारा न सिद्ध्यति ॥” इति प्रमाणम् एव द्रढयति ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 उप = समीपे स्वरूप-सन्निधाने, स्वरूप-सम्बन्धितया  
 इति यावत्, आख्यायते = प्रतीयते इत्य्-उपाख्या = स्वरूप-निरूपक-धर्मः,  
-तद्-रहितो निरुपाख्यो न सिद्ध्यत्य् अर्थः ।  
-तथा च यत्र यत्र भगवतः कारणत्व-नियन्तृत्वाधारत्व-शेषित्व-व्यापकत्व-रक्षकत्व-मोक्ष-प्रदत्वादिकं श्रूयते, तत्र तत्र लक्ष्म्या अपि तत् सिद्धम् ।  
+तद्-रहितो निरुपाख्यो न सिद्ध्यत्य् अर्थः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Upa means near, in proximity to the essential nature, that is, in relation to the essential nature; ākhyāyate means it is apprehended. Thus upākhyā is a property defining the essential nature. The meaning is that one devoid of it, nirupākhya, is not established.
+</details>
+
+<details><summary>मूलम्</summary>
+
+उप = समीपे स्वरूप-सन्निधाने, स्वरूप-सम्बन्धितया  
+इति यावत्, आख्यायते = प्रतीयते इत्य्-उपाख्या = स्वरूप-निरूपक-धर्मः,  
+तद्-रहितो निरुपाख्यो न सिद्ध्यत्य् अर्थः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तथा च यत्र यत्र भगवतः कारणत्व-नियन्तृत्वाधारत्व-शेषित्व-व्यापकत्व-रक्षकत्व-मोक्ष-प्रदत्वादिकं श्रूयते, तत्र तत्र लक्ष्म्या अपि तत् सिद्धम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Accordingly, wherever the Lord's causality, controlling, supporting, mastership, pervasion, protection, bestowal of liberation and the like are taught, those same properties are established for Lakṣmī too.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तथा च यत्र यत्र भगवतः कारणत्व-नियन्तृत्वाधारत्व-शेषित्व-व्यापकत्व-रक्षकत्व-मोक्ष-प्रदत्वादिकं श्रूयते, तत्र तत्र लक्ष्म्या अपि तत् सिद्धम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 यत्र च लक्ष्म्यास् तत् श्रूयते तत्र तत्र भगवतो ऽपि तत् सिद्धम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+And wherever they are taught of Lakṣmī, they are established for the Lord too.
+</details>
+
+<details><summary>मूलम्</summary>
+
+यत्र च लक्ष्म्यास् तत् श्रूयते तत्र तत्र भगवतो ऽपि तत् सिद्धम् ।
+</details>
+
+<details><summary>लक्ष्मी-कटाक्षम् (श्रीवत्साङ्काचार्यः)</summary>
 
 (ल.क) इऩि सिद्धान्तम्. भगवत्स्वरूपङ्गळै कूऱुम् ऎल्ला सॊऱ्कळालुम् पिराट्टियैयुम् कूऱुम् ऎऩक् कॊळ्वदु - नागृहीतविशेषणा बुद्धिः विशिष्टं ग्राहयति ऎऩ्गिऱ न्यायप्पडियागुम्. पिराट्टि ऎऩ्गिऱ विशेषणम् भगवाऩै विट्टुप् पिरिक्क मुडियादु. इदु तॆरिन्दाल् ताऩ् भगवाऩै अऱियमुडियुम्. इदैये -
 
@@ -1429,8 +4511,30 @@ Swami's taniyan is as follows—
 इङ्गु उप = समीपे, स्वरूपसन्निधाने, स्वरूपसम्बन्धित्वेन इति यावत्। आख्यायते = प्रतीयते इति उपाख्या = स्वरूपनिरूपकधर्मः। तद्रहितः निरुपाख्यो न सिद्ध्यति - इत्यर्थः। - ऎन्ऱु विळक्कम् कॊळ्किऱोम्. आगवे पत्नीसम्बन्धम् औपदेशिकमे. आगवे ऎङ्गॆङ्गु जगत्कारणत्वम् - ऎल्लोरैयुम् कट्टुप्पडुत्तुवदु-शेषित्वम्-ऎङ्गुम् व्यापित्तिरुप्पदु-पादुगाप्पदु- मोक्षमळिप्पदु - ऎऩ्बऩ पोऩ्ऱ धर्मङ्गळैक् कूऱियदो वेदम् - अङ्गॆल्लाम् पिराट्टिक्कुम् सम्बन्धमुण्डु.
 
 लक्ष्मीक्कुत् तॆरिविक्कप्पट्ट पुरुषकारत्वम् = परिन्दु पेसुवदु - ऎऩ्बदु मट्टिलुम् ऎम्बॆरुमाऩुक्कु इल्लै. इदुवे सिद्धान्तम्.
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 (ल.उ.दी) ननु भगवत्-स्वरूप-वाचिनां नारायणादि-शब्दानां
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Objection: Words such as Nārāyaṇa, denoting the Lord's essential nature, are explained as follows:
+</details>
+
+<details><summary>मूलम्</summary>
+
+(ल.उ.दी) ननु भगवत्-स्वरूप-वाचिनां नारायणादि-शब्दानां
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > “नार-शब्देन भूतानां समूहः प्रोच्यते बुधैः ।  
 > तेषाम अयन-भूतत्वान् नारायण इहोच्यते ॥  
@@ -1439,24 +4543,74 @@ Swami's taniyan is as follows—
 > तान्य् एव चायनं यस्मात् तेन नारायणस् स्मृतः ॥”  
 > 
 > “ज्ञान-शक्ति-बलैश्वर्य-वीर्य-तेजांस्य् अशेषतः ।  
-> भगवच्-छब्द-वाच्यानि विना हेयैर् गुणादिभिः ॥”  
+> भगवच्-छब्द-वाच्यानि विना हेयैर् गुणादिभिः ॥”
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+The learned declare that the word nāra denotes the aggregate of beings; because he is their abode, he is called Nārāyaṇa here. The principles born of Nara are therefore known as nārāḥ; since they themselves are his abode, he is remembered as Nārāyaṇa. Knowledge, power, strength, sovereignty, vigour and splendour in their entirety, without undesirable qualities and the like, are denoted by the word Bhagavat. Because of its greatness and its making others great, it is called Brahman.
+</details>
+
+<details><summary>मूलम्</summary>
+
+> “नार-शब्देन भूतानां समूहः प्रोच्यते बुधैः ।  
+> तेषाम अयन-भूतत्वान् नारायण इहोच्यते ॥  
+> 
+> नराज् जातानि [[तत्वानि|तत्त्वानि]] नाराणीति ततो विदुः ।  
+> तान्य् एव चायनं यस्मात् तेन नारायणस् स्मृतः ॥”  
+> 
+> “ज्ञान-शक्ति-बलैश्वर्य-वीर्य-तेजांस्य् अशेषतः ।  
+> भगवच्-छब्द-वाच्यानि विना हेयैर् गुणादिभिः ॥”
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 “बृहत्त्वाद् ब्रह्मणत्वाच् च तद् ब्रह्मेत्य् अभिधीयते ।” इत्य्-आदिभिस् सर्वाधारत्व-सर्व-व्यापकत्वादि-प्रवृत्ति-निमित्तकत्वावगमेन  
 तत्-प्रकार-बुद्धि-जनकतया लक्ष्मी-विशिष्ट-बुद्ध्य्-अजनकत्वात् “नागृहीत-विशेषणा" न्यायेन लक्ष्मी-परत्वं न सम्भवतीति चेन् न ।  
 नारायणादि-शब्दानां योग-रूढत्वाद् रूढ्या  
-भगवत्-स्वरूपोपस्थापन-वेळायां रूढि-निमित्त-लक्ष्मी-स्वरूप-प्रकारक-बोध-जनकतया भास्करादि-शब्दानां रूढ्या सूर्योपस्थापन-वेळायां
-
-[[P61]]
-
+भगवत्-स्वरूपोपस्थापन-वेळायां रूढि-निमित्त-लक्ष्मी-स्वरूप-प्रकारक-बोध-जनकतया भास्करादि-शब्दानां रूढ्या सूर्योपस्थापन-वेळायां [[P61]]
 रूढि-निमित्त-प्रभा-विशेष-प्रकारक-ज्ञान-जनकत्वेन प्रभा-विशिष्ट-परत्ववल् लक्ष्मी-विशिष्ट-परत्व-सम्भवात् ।  
 अत एव ब्रह्म-शब्द-रूढ्य्-अभिप्रायेण  
-भाष्य-कारैर् उक्तं “पुरुषोत्तमो ऽभिधीयते” इति च ।  
+भाष्य-कारैर् उक्तं “पुरुषोत्तमो ऽभिधीयते” इति च ।
+
 योगेन भगवत्-स्वरूपोपस्थापन-दशायाम् अपि योग-निमित्तानां भगवतीव लक्ष्म्याम् अपि प्रमाण-सिद्धत्वेन  
-तत्तन्-निमित्त-विशिष्ट-भगवत्-स्वरूप-प्रतिपादकत्ववत् तत्तद्-योग-निमित्त-विशिष्ट-लक्ष्मी-प्रतिपादकत्व-सम्भवाल् लक्ष्म्या भगवत्-स्वरूप-वाचि-शब्दान्तर्भावो न शक्यापलापः ।  
+तत्तन्-निमित्त-विशिष्ट-भगवत्-स्वरूप-प्रतिपादकत्ववत् तत्तद्-योग-निमित्त-विशिष्ट-लक्ष्मी-प्रतिपादकत्व-सम्भवाल् लक्ष्म्या भगवत्-स्वरूप-वाचि-शब्दान्तर्भावो न शक्यापलापः ।
+
 इयांस् तु विशेषः, रूढ्या भगवत्-स्वरूप-विशेषणतयैव भानं श्रियः,  
 योगेन तु रूढ्य्-उपस्थापित-विशेषण-विशिष्टस्य योग-निमित्त-विशेष्यतया भानात् तस्यास् तद्-विशेष्यतया भानम् इति ।
+</details>
 
-(ल.क) केळ्वि:-
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+From these passages and the like, it is understood that their grounds of application consist in being all things, being all-pervasive and the like. Since these words produce cognition with those properties as modes, not cognition with Lakṣmī as the mode [read अलक्ष्मीəवɛशिष्टबुɛद्धिजनकत्वात्], they cannot refer to Lakṣmī by the maxim of the unapprehended qualifier.
+
+Reply: No. Words such as Nārāyaṇa have both derivation and conventional restriction (yogarūḍhi). When the essential nature of the Lord is presented by conventional usage, they produce a cognition with the essential nature of Lakṣmī, the basis of that usage, as its mode. Thus just as words such as Bhāskara, when presenting the sun by conventional usage, produce cognition with its particular radiance, the basis of conventional usage, as a mode, and consequently refer to the one qualified by radiance according to the maxim of the unapprehended qualifier, so reference to the one qualified by Lakṣmī is possible. For this very reason, with the application of the word Brahman in view, the Bhāṣyakāra has said “ब्रह्मɜण श्रीəनवासे” (in Brahman, the abode of Śrī) and “पुरुषोत्तिमोऽɛभधीयते” (the Supreme Person is denoted). Even when the Lord's essential nature is presented by derivation, since the grounds of derivation are established by authority in Lakṣmī as in the Lord, just as the words denote the essential nature of the Lord qualified by the respective grounds, so they can denote Lakṣmī qualified by those same grounds of derivation. The inclusion of Lakṣmī within the words denoting the essential nature of the Lord cannot be denied. The distinction is only this: by conventional usage Śrī appears solely as the qualifier of the Lord's essential nature; by derivation, since the entity qualified by the qualifier presented by conventional usage appears as qualified by the ground of derivation, she appears as a qualified entity in relation to that ground.
+</details>
+
+<details><summary>मूलम्</summary>
+
+“बृहत्त्वाद् ब्रह्मणत्वाच् च तद् ब्रह्मेत्य् अभिधीयते ।” इत्य्-आदिभिस् सर्वाधारत्व-सर्व-व्यापकत्वादि-प्रवृत्ति-निमित्तकत्वावगमेन  
+तत्-प्रकार-बुद्धि-जनकतया लक्ष्मी-विशिष्ट-बुद्ध्य्-अजनकत्वात् “नागृहीत-विशेषणा" न्यायेन लक्ष्मी-परत्वं न सम्भवतीति चेन् न ।  
+नारायणादि-शब्दानां योग-रूढत्वाद् रूढ्या  
+भगवत्-स्वरूपोपस्थापन-वेळायां रूढि-निमित्त-लक्ष्मी-स्वरूप-प्रकारक-बोध-जनकतया भास्करादि-शब्दानां रूढ्या सूर्योपस्थापन-वेळायां [[P61]]
+रूढि-निमित्त-प्रभा-विशेष-प्रकारक-ज्ञान-जनकत्वेन प्रभा-विशिष्ट-परत्ववल् लक्ष्मी-विशिष्ट-परत्व-सम्भवात् ।  
+अत एव ब्रह्म-शब्द-रूढ्य्-अभिप्रायेण  
+भाष्य-कारैर् उक्तं “पुरुषोत्तमो ऽभिधीयते” इति च ।
+
+योगेन भगवत्-स्वरूपोपस्थापन-दशायाम् अपि योग-निमित्तानां भगवतीव लक्ष्म्याम् अपि प्रमाण-सिद्धत्वेन  
+तत्तन्-निमित्त-विशिष्ट-भगवत्-स्वरूप-प्रतिपादकत्ववत् तत्तद्-योग-निमित्त-विशिष्ट-लक्ष्मी-प्रतिपादकत्व-सम्भवाल् लक्ष्म्या भगवत्-स्वरूप-वाचि-शब्दान्तर्भावो न शक्यापलापः ।
+
+इयांस् तु विशेषः, रूढ्या भगवत्-स्वरूप-विशेषणतयैव भानं श्रियः,  
+योगेन तु रूढ्य्-उपस्थापित-विशेषण-विशिष्टस्य योग-निमित्त-विशेष्यतया भानात् तस्यास् तद्-विशेष्यतया भानम् इति ।
+</details>
+
+<details><summary>लक्ष्मी-कटाक्षम् (श्रीवत्साङ्काचार्यः)</summary>
 
 (ल.क) केळ्वि:- "नारशब्देन भूतानां ... तद्ब्रह्मेत्यभिधीयते।" ऎऩ्बऩ पोऩ्ऱ वसऩङ्गळैक् कॊण्डु ऎम्बॆरुमाऩै - ऎल्लावऱ्ऱिऱ्कुम् आधारमाऩवराघवुम्, ऎङ्गुम् परवि इरुप्पवरायुम् - ऎऩ्बऩ पोऩ्ऱ प्रवृत्ति-निमित्तकराग अऱिगिऱोम्. इङ्गॆल्लाम् लक्ष्मीसम्बन्धम् ऎङ्गुम् काणप्पडविल्लै. आगवे "नागृहीतविशेषण" न्यायत्तैक् कॊण्डु इङ्गु ऎप्पडि पिराट्टियैयुम् वाङ्गिक्कॊळ्ळ मुडियुम्? ऎऩ्बदु केळ्वि.
 
@@ -1468,36 +4622,105 @@ Swami's taniyan is as follows—
 
 विवरिक्कुम्बोदु - "पुरुषोत्तमोऽभिधीयते" ऎऩ्ऱुम् अरुळिऩार्.
 
-अवयवार्त्तत्तैक् कॊण्डु भगवत्स्वरूपत्तैक् काट्ट
-
-अवयवार्त्तत्तैक् कॊण्डु भगवत्स्वरूपत्तैक् काट्ट मुऱ्पडुम् पोदु - योगत्तुक्कु निमित्तमाऩवै भगवाऩिडम्बोल् - पिराट्यिडमुम् पिरमाणङ्गळाल् सित्तिक्किऩ्ऱपडियाल् - भगवत्स्वरूपत्तैक् काट्टुम्पदङ्गळ् यावऱ्ऱिलुम् पिराट्यिऩ् स्वरूपमुम् काट्टप्पट्टदाकिऱदु - ऎऩ्पदिल् कुऱ्ऱमिल्लै.
-
-चित्तङ्गळाऩबडियाल्  
-माऩवै
-
-पिराट्टियिडमुम् प्रमाणङ्गळाल्
-
-भगवत्स्वरूपत्तैक्
-
-काट्टुमिडङ्गळ् यावऱ्ऱिलुम् पिराट्टियिऩ् स्वरूपमुम् काट्टप्पट्टदागिऱदु - ऎऩ्बदिल् कुऱ्ऱमिल्लै.
+अवयवार्त्तत्तैक् कॊण्डु भगवत्स्वरूपत्तैक् काट्ट मुऱ्पडुम् पोदु - योगत्तुक्कु निमित्तमाऩवै भगवाऩिडम्बोल् - पिराट्यिडमुम् प्रमाणङ्गळाल् सिद्दिक्किऩ्ऱपडियाल् - भगवत्स्वरूपत्तैक् काट्टुम्पदङ्गळ् यावऱ्ऱिलुम् पिराट्यिऩ् स्वरूपमुम् काट्टप्पट्टदागिऱदु - ऎऩ्पदिल् कुऱ्ऱमिल्लै.
 
 इदु इङ्गुळ्ळ विसेषम्:- रूडिक्कॊण्डु भगवत्स्वरूप विसेषणमाकवे श्रीक्कु विळङ्गुम् निलै. अवयवार्त्तमाऩ योगत्तैक् कॊण्डोमाऩाल् - रूढ्युपस्थापितविशेषणविशिष्टस्य योगनिमित्तविशेष्यतया भानम् ऎऩ ऒप्पुक्कॊण्डु विशेष्यतया एव भानम् - ऎऩ्ऱु. ऎऩ
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 (लक्ष्म्य्-उपायत्व-दीपः) लक्ष्म्यां नारायणादि-पद-योग-निमित्तत्व-सत्त्वे प्रमाणानि तु "लक्ष्म्याः समस्तं चिद्-अचित्-स्वरूपं व्याप्तं  
-तद्-ईशस्य तु सापि सर्वम्", "व्यापिनी विष्णु-रूपेण सर्व-भावानुगामिनी ।  
-अशेष-भुवनाधारा सङ्कल्प-प्रविजृम्भणी ।  
+तद्-ईशस्य तु सापि सर्वम्", "व्यापिनी विष्णु-रूपेण सर्व-भावानुगामिनी ।
+
+अशेष-भुवनाधारा सङ्कल्प-प्रविजृम्भणी ।
+
 देवी [[पाड्गुण्यसम्पूर्णा|षाड्गुण्यसम्पूर्णा]] ज्ञानानन्द-क्रियामयी”, “राड् असि बृहती", "श्रीर् असीन्द्र-पत्नी" इत्य्-आदीनि द्रष्टव्यानि ।  
 अत एव "सत्यं ज्ञानम् अनन्तं ब्रह्म", “यस् सर्वज्ञस् सर्व-वित्”, “परा ऽस्य शक्तिर् विविधैव श्रूयते स्वाभाविकी [[ज्ञानवलक्रिया|ज्ञानबलक्रिया]] च”, “अपहतपाप्मा  
 विजरो विमृत्युर् विशोको विजिघत्सो ऽपिपासस् सत्य-कामस् सत्य-सङ्कल्पः" इत्य्-आदि-गुण-विशिष्ट-स्वरूप-पर-वाक्यैर् अपि लक्ष्मी-प्रतिपादनम् अपि नानुपपन्नम् ।  
-न चैवं कारण-द्वित्वापत्त्या कारण-वाक्य-गतैक-शब्द-विरोधः "आनीद् अवातस् स्वधया तद् एकम्" इति स्वधा-शब्द-वाच्य-लक्ष्मी-विशिष्टम् एकम् एव जगत्-कारणम् इति प्रतिपादयन्त्या श्रुत्यैव [[P63]]  
+न चैवं कारण-द्वित्वापत्त्या कारण-वाक्य-गतैक-शब्द-विरोधः "आनीद् अवातस् स्वधया तद् एकम्" इति स्वधा-शब्द-वाच्य-लक्ष्मी-विशिष्टम् एकम् एव जगत्-कारणम् इति प्रतिपादयन्त्या श्रुत्यैव [[P63]] “सर्व-शाखा-प्रत्यय”-न्यायेन कारण-वाक्यान्तर-गतैक-शब्दस्य लक्ष्मी-विशिष्टैक्य-परत्वावगमात् ।
+</details>
 
-“सर्व-शाखा-प्रत्यय”-न्यायेन कारण-वाक्यान्तर-गतैक-शब्दस्य लक्ष्मी-विशिष्टैक्य-परत्वावगमात् ।  
-न चानेक-कारणतायां गौरवात् लाघवेन विशेष्य-मात्र-निष्ठम् एकम् एव कारणत्वं कल्प्यम् इति वाच्यम् ।  
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Authorities for the existence in Lakṣmī of the grounds of derivation of Nārāyaṇa and the like should be seen in passages such as:
+
+“लक्ष्म्याः समस्त ɚचिदɚचित्स्वरूपं व्याप्तं तदीशिस्य तु साəप सवर्थम्” — The entire realm of conscious and non-conscious existence is pervaded by Lakṣmī; by her Lord, however, she too and all else are pervaded.
+
+Pervading in the form of Viṣṇu, accompanying all states of being, supporting all worlds without exception, manifesting through resolve, the Goddess is full of the six qualities and consists of knowledge, bliss and activity.
+
+“राडɛस बृहती” — You are sovereign and great.
+
+“श्रीरसीन्द्रपत्नी” — You are Śrī, the wife of Indra [the sovereign].
+
+For this reason, it is not untenable that sentences concerning the essential nature qualified by attributes also teach Lakṣmī, such as “सत्यं ज्ञानमनन्तं ब्रह्म” (Brahman is truth, knowledge and infinite), “यस्सवर्थज्ञस्सवर्थəवत्” (he who knows all, who knows everything in detail), “पराऽस्य शिɡüतɽवंəवधैव श्रूयते स्वाभाəवकी ज्ञानबलəक्रया चि” (his supreme power is heard to be manifold; knowledge, strength and activity are natural to him), and “अपहतपाप्मा əवजरो əवमृत्युɽवंशिोको əवɜजघत्सोऽəपपासस्सत्यकामस्सत्यसङ्कल्पः” (free from sin, age, death, sorrow, hunger and thirst, whose desires and resolves are true).
+</details>
+
+<details><summary>मूलम्</summary>
+
+(लक्ष्म्य्-उपायत्व-दीपः) लक्ष्म्यां नारायणादि-पद-योग-निमित्तत्व-सत्त्वे प्रमाणानि तु "लक्ष्म्याः समस्तं चिद्-अचित्-स्वरूपं व्याप्तं  
+तद्-ईशस्य तु सापि सर्वम्", "व्यापिनी विष्णु-रूपेण सर्व-भावानुगामिनी ।
+
+अशेष-भुवनाधारा सङ्कल्प-प्रविजृम्भणी ।
+
+देवी [[पाड्गुण्यसम्पूर्णा|षाड्गुण्यसम्पूर्णा]] ज्ञानानन्द-क्रियामयी”, “राड् असि बृहती", "श्रीर् असीन्द्र-पत्नी" इत्य्-आदीनि द्रष्टव्यानि ।  
+अत एव "सत्यं ज्ञानम् अनन्तं ब्रह्म", “यस् सर्वज्ञस् सर्व-वित्”, “परा ऽस्य शक्तिर् विविधैव श्रूयते स्वाभाविकी [[ज्ञानवलक्रिया|ज्ञानबलक्रिया]] च”, “अपहतपाप्मा  
+विजरो विमृत्युर् विशोको विजिघत्सो ऽपिपासस् सत्य-कामस् सत्य-सङ्कल्पः" इत्य्-आदि-गुण-विशिष्ट-स्वरूप-पर-वाक्यैर् अपि लक्ष्मी-प्रतिपादनम् अपि नानुपपन्नम् ।  
+न चैवं कारण-द्वित्वापत्त्या कारण-वाक्य-गतैक-शब्द-विरोधः "आनीद् अवातस् स्वधया तद् एकम्" इति स्वधा-शब्द-वाच्य-लक्ष्मी-विशिष्टम् एकम् एव जगत्-कारणम् इति प्रतिपादयन्त्या श्रुत्यैव [[P63]] “सर्व-शाखा-प्रत्यय”-न्यायेन कारण-वाक्यान्तर-गतैक-शब्दस्य लक्ष्मी-विशिष्टैक्य-परत्वावगमात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+न चानेक-कारणतायां गौरवात् लाघवेन विशेष्य-मात्र-निष्ठम् एकम् एव कारणत्वं कल्प्यम् इति वाच्यम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Nor would there be a contradiction of the word eka in the causal passages through the consequence of there being two causes. The Veda itself, in “आनीदवातस्वधया तदेकम्” (that one breathed without wind, with its own power), teaches that the one qualified by Lakṣmī, denoted by the word svadhā, alone is the cause of the world. By the maxim of the unity of the teaching of all branches of the Veda, the word eka in other causal passages is understood as referring to the unity of the entity qualified by Lakṣmī. Nor should it be said that because a plurality of causes is cumbersome, for simplicity a single causality residing in the qualified entity alone should be posited.
+</details>
+
+<details><summary>मूलम्</summary>
+
+न चानेक-कारणतायां गौरवात् लाघवेन विशेष्य-मात्र-निष्ठम् एकम् एव कारणत्वं कल्प्यम् इति वाच्यम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 “सद् एव सोम्य इदम् अग्रे आसीत्" इत्य्-आदौ सूक्ष्म-चिद्-अचित्-विशिष्ट-जगत उपादानत्ववत् लक्ष्मी-विशिष्ट-जगत्-कारणत्वस्यैकस्यैवाङ्गीकारात् न च तत्र मानाभावः "अर्थैकत्वे द्रव्य-गुणयोरैक्य-कर्म्यान् नियमस् स्यात्" इत्य्-अरुणाधिकरण-न्यायेन  
-क्रय-साधनत्वस्य आरुण्यादि-विशिष्टैकहायनी-निष्ठत्ववत् लक्ष्मी-विशिष्ट-निष्ठत्वस्य प्रतीयमानत्वात् ।  
-किञ्च,
+क्रय-साधनत्वस्य आरुण्यादि-विशिष्टैकहायनी-निष्ठत्ववत् लक्ष्मी-विशिष्ट-निष्ठत्वस्य प्रतीयमानत्वात् । किञ्च,
+</details>
 
-(60.क)  
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Just as in “सदेव सोम्येदमग्र आसीत्” (my dear, this was Being alone in the beginning) and the like, the material causality of the entity qualified by subtle conscious and non-conscious reality is accepted, so only one causality of the world residing in the entity qualified by Lakṣmī is accepted. Nor is there a lack of authority. By the maxim of the Aruṇādhikaraṇa, “अHर्वैकत्वे द्रव्यगुणयोरैककम्यार्थɞन्नयमस्स्यात्” (when there is unity of meaning, there is restriction because substance and quality serve one act), just as the means of purchase resides in one yearling cow qualified by redness and the like, the causality of the world is apprehended as residing in the entity qualified by Lakṣmī. Moreover, the Veda and Smṛti say:
+
+By the letter a is denoted Viṣṇu, Hari, the Lord of all worlds. By the letter u is always denoted Lakṣmī, upheld by Viṣṇu. The letter m denotes their servant. Such is the definition of the Praṇava.
+
+The letter a is held to denote Viṣṇu, whose nature is consciousness. They know u to denote Śrī, whose nature is consciousness. O brāhmaṇa, the letter m is taught by the Veda to denote the self that is always subordinate to those two, Śrī and Nārāyaṇa.
+
+Even when authority declares that the material cause of the world is one, the requisite qualification is admitted; so it will be here also. Just as the qualities and the like are connected even when meditation upon one is prescribed, let this also be admitted when resorting to one refuge is prescribed [read शिरणप्रपद्याəवधाने]. Just as being the already-established means is unimpaired when the Lord is qualified by his attributes and the like, so the desired position that he is qualified by his wife is sanctioned by scripture. Just as, when either radiance or the possessor of radiance is mentioned, the other is connected, so it is when either of these two is mentioned, because their co-existence is declared. Therefore, in conformity with many Vedic and Smṛti passages that have no other purport, the one qualified by his wife alone is here declared to be the object of surrender.
+</details>
+
+<details><summary>मूलम्</summary>
+
+“सद् एव सोम्य इदम् अग्रे आसीत्" इत्य्-आदौ सूक्ष्म-चिद्-अचित्-विशिष्ट-जगत उपादानत्ववत् लक्ष्मी-विशिष्ट-जगत्-कारणत्वस्यैकस्यैवाङ्गीकारात् न च तत्र मानाभावः "अर्थैकत्वे द्रव्य-गुणयोरैक्य-कर्म्यान् नियमस् स्यात्" इत्य्-अरुणाधिकरण-न्यायेन  
+क्रय-साधनत्वस्य आरुण्यादि-विशिष्टैकहायनी-निष्ठत्ववत् लक्ष्मी-विशिष्ट-निष्ठत्वस्य प्रतीयमानत्वात् । किञ्च,
+</details>
+
+<details><summary>लक्ष्मी-कटाक्षम् (श्रीवत्साङ्काचार्यः)</summary>
+
+(ल.क)  
 > “अकारेणोच्यते विष्णुस् सर्व-लोकेश्वरो हरिः ।  
 > उद्धृता विष्णुना लक्ष्मीर् उकारेणोच्यते सदा ॥  
 > मकारस् तु तयोर् दास इति प्रणव-लक्षणम्”
@@ -1583,6 +4806,11 @@ Swami's taniyan is as follows—
 > आत्मनः शेष-भूतस्य वाचकः श्रुति-चोदितः ॥”
 
 अळविलडङ्गाद पेरऱिवाळऩाऩ श्रीविष्णुवैक्कूऱुम् अ ऎऩ्ऱ ऎऴुत्तु, उ - ऎऩ्ऱ ऎऴुत्तुम्, अदे पोल् अबरिमिदमाऩ ज्ञाऩमे उरुवाऩ पॆरिय पिराट्टियारैक्कूऱुम्. इत्तगैय श्रीक्कुम् नारायणऩुक्कुम् ऎप्पोदुमे शेषबूदऩाऩ जीवात्मावै म् ऎऩ्ऱ ऎऴुत्तु कूऱुम् -ऎऩ्बदाग श्रुति - ऎऩप्पॊरुळ्.
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 (लक्ष्म्य्-उपायत्व-दीपः) देवतात्ववत् “आग्ना-वैष्णवम् एकादश-कपालम्" इत्य्-आदाव्  
 अग्ना-विष्णूभय-निष्ठैक-लक्ष्मी-नारायणोभय-निष्ठैक-शेषित्वावगमेन  
@@ -1595,10 +4823,81 @@ Swami's taniyan is as follows—
 न द्वितीयः, सूक्ष्म-चित्-अचितोः व्यासज्य-वृत्त्योपादान-कारणत्वाङ्गीकारेण व्यभिचारात्, पूर्वोक्त-श्रुति-स्मृत्यादिभिर् लक्ष्म्याम् व्यासज्य-वृत्ति-कारणत्वावगमेन  
 किम् ऐश्वर्यावच्छिन्न-निरूपितैक्याभावात् ? बाधापत्तेश् च ।  
 हेदुर् अपि उतैश्वर्याधिकरण-भगवत्-स्वरूप-मात्र-निरूपितैक्याभावो विवक्षितः ।  
-न प्रथमः, असिद्धेः, “अस्येशाना जगतो विष्णु-पत्नी”, “ईश्वरी सर्व-भूतानां तामिहोपह्वये श्रियम्", "लक्ष्म्या समस्तं चिद्-अचित्-स्वरूपं व्याप्तं तद्-ईशस्य तु सापि सर्वम् ।  
-तथापि साधारणम् ईशितृत्वं श्री-श्रीशयोर् द्वौ च सदैक-शेषी॥  
-इत्य्-आदिभिर् अखिल-निरूपितैश्वर्यस्यैकस्य उभय-वृत्तित्वावगमात् तद्-अवच्छिन्नैक्यस्यैव लक्ष्म्यां सत्त्वात् ।  
+न प्रथमः, असिद्धेः, “अस्येशाना जगतो विष्णु-पत्नी”, “ईश्वरी सर्व-भूतानां तामिहोपह्वये श्रियम्", "लक्ष्म्या समस्तं चिद्-अचित्-स्वरूपं व्याप्तं तद्-ईशस्य तु सापि सर्वम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Just as in “आग्नावैष्णवमेकादशिकपालम्” (the offering on eleven potsherds belonging to Agni and Viṣṇu), a single deityhood resides jointly in Agni and Viṣṇu, so a single mastership residing jointly in Lakṣmī and Nārāyaṇa is apprehended [read अवगमेन for अनवगमेन]. From the understanding that all constitute their body in this way, the distinction of the nature, continuance and activity of the threefold conscious and non-conscious entities as dependent upon them is understood in the same way, and the causality included therein is established in that very manner. Consequently the claim that there is no direct connection of causality and the like with Lakṣmī because identity of essential nature is impossible, despite inseparable connection grounded in her defining the Lord's nature, is untenable.
+
+The inference intended is: Lakṣmī is not the cause of the world because of absence of identity with the Lord, like an admitted example. Does the absence of causality mean absence of causality residing completely in her individually (paryāptivṛtti), or absence of causality residing jointly (vyāsajyavṛtti)? Not the first, because it establishes what is already accepted. Not the second, because the reason deviates in the case of subtle conscious and non-conscious reality, whose material causality is accepted as residing jointly, and because the conclusion is contradicted by the Vedic and Smṛti passages quoted earlier that establish jointly residing causality in Lakṣmī. Does the reason intend absence of identity, delimited by sovereignty, with the Lord, or absence of identity with the essential nature alone of the Lord who is the locus of sovereignty? Not the first, because it is unestablished. From passages such as
+
+“अस्येशिाना जगतो əवष्णुपत्नी” — The wife of Viṣṇu, ruler of this world;
+
+“ईश्वरीं सवर्थभूतानां ताɚमहोपह्वये ɛश्रयम्” — I invoke here that Śrī, the sovereign of all beings;
+</details>
+
+<details><summary>मूलम्</summary>
+
+(लक्ष्म्य्-उपायत्व-दीपः) देवतात्ववत् “आग्ना-वैष्णवम् एकादश-कपालम्" इत्य्-आदाव्  
+अग्ना-विष्णूभय-निष्ठैक-लक्ष्मी-नारायणोभय-निष्ठैक-शेषित्वावगमेन  
+तथा-विध-सर्व-शरीरत्व-प्रतीत्या तादृशम् एव स्वाधीन-त्रिविध-चेतनाचेतन-स्वरूप-स्थिति-प्रवृत्ति-भेदत्वम् अवगम्यत  
+इति तद्-अन्तर्गत-कारणत्वम् अपि तादृग् एव सिद्ध्यति,  
+ततश् च स्वरूप-निरूपकत्व-निबन्धन-स्वरूपानुबन्धित्वेनैक्यासम्भवात् न कारणत्वादेस् साक्षाल् लक्ष्म्याम् अन्वय इत्य् एतत् तावद् अनुपपन्नम् ।  
+तथाहि, अनेन हि लक्ष्मीर् जगत्-कारणम् न भवति ईश्वरैक्याभावात् सम्मतवद् इत्य् उक्तम् भवति,  
+तत्र कारणत्वाभावः पर्याप्त-वृत्त्या व्यासज्य-वृत्त्या वा ।  
+नाद्यः, सिद्ध-साधनात् ।  
+न द्वितीयः, सूक्ष्म-चित्-अचितोः व्यासज्य-वृत्त्योपादान-कारणत्वाङ्गीकारेण व्यभिचारात्, पूर्वोक्त-श्रुति-स्मृत्यादिभिर् लक्ष्म्याम् व्यासज्य-वृत्ति-कारणत्वावगमेन  
+किम् ऐश्वर्यावच्छिन्न-निरूपितैक्याभावात् ? बाधापत्तेश् च ।  
+हेदुर् अपि उतैश्वर्याधिकरण-भगवत्-स्वरूप-मात्र-निरूपितैक्याभावो विवक्षितः ।  
+न प्रथमः, असिद्धेः, “अस्येशाना जगतो विष्णु-पत्नी”, “ईश्वरी सर्व-भूतानां तामिहोपह्वये श्रियम्", "लक्ष्म्या समस्तं चिद्-अचित्-स्वरूपं व्याप्तं तद्-ईशस्य तु सापि सर्वम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तथापि साधारणम् ईशितृत्वं श्री-श्रीशयोर् द्वौ च सदैक-शेषी॥
+इत्य्-आदिभिर् अखिल-निरूपितैश्वर्यस्यैकस्य उभय-वृत्तित्वावगमात् तद्-अवच्छिन्नैक्यस्यैव लक्ष्म्यां सत्त्वात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+The whole realm of conscious and non-conscious existence is pervaded by Lakṣmī, while by her Lord she too and all else are pervaded. Nevertheless, sovereignty is common to Śrī and the Lord of Śrī, and the two are always a single master.
+
+The unity of sovereignty defined in relation to all is understood to reside in both; thus identity delimited by that sovereignty is present in Lakṣmī herself.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तथापि साधारणम् ईशितृत्वं श्री-श्रीशयोर् द्वौ च सदैक-शेषी॥
+इत्य्-आदिभिर् अखिल-निरूपितैश्वर्यस्यैकस्य उभय-वृत्तित्वावगमात् तद्-अवच्छिन्नैक्यस्यैव लक्ष्म्यां सत्त्वात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 न चरमः, सूक्ष्म-चित्-अचितोः व्यभिचारात् । [[P68]]
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Not the latter, because the reason deviates in the case of subtle conscious and non-conscious reality.
+</details>
+
+<details><summary>मूलम्</summary>
+
+न चरमः, सूक्ष्म-चित्-अचितोः व्यभिचारात् । [[P68]]
+</details>
+
+<details><summary>लक्ष्मी-कटाक्षम् (श्रीवत्साङ्काचार्यः)</summary>
 
 (ल.क) मेलुम् "आग्नावैष्णवम् एकादशकपालम्” ऎऩ्बऩ पोऩ्ऱविडत्तिल् \[अक्ऩि-श्रीविष्णु ऎऩ्ऱ देवतात्वन्द्वत्तै तेवदैयाग उडैयदुम्, पदिऩॊरु मण् अगल्गळिल् स्रबणम् सॆय्दु पङ्गिट्टु वैत्तदुमाऩ सरुवैप्पयऩ्बडुत्ति होमम् सॆय्यक्कडवदु – ऎऩ्बदु इन्द श्रुतिक्कुप् पॊरुळ्.\] देवतात्वन्द्वम् ऎऩ्बदु मीमांसगर्गळ् ऒप्पियदु. अदे पोल् इङ्गुम् लक्ष्मी-नारायणर्गळ् इरुवरुम् समप्रदाऩर्गळाऩ तेवदैगळ्. ऎदिल्? नम्मुडैय स्वादुदममाऩ आत्मरूप हविस्सै होमम् सॆय्युम् पोदु. इदै -
 
@@ -1612,22 +4911,149 @@ Swami's taniyan is as follows—
 सिद्धसाधनमायिऱ्ऱे अदु. व्यासज्ज्यवृत्त्या - ऎऩ्बदुम् कूडादु. सूक्ष्म चित्-अचित् ऎऩ्बवैगळुक्कुम् व्यासज्ज्यवृत्त्या उपादानकारणत्वम् इसैन्दुळ्ळोमे. कीऴे काट्टिय प्रमाणङ्गळैक् कॊण्डु पार्क्कुम्बोदु लक्ष्मिक्कुम् व्यासज्ज्यवृत्त्या कारणत्वम् उण्डु - ऎऩ एऱ्पडुगिऱबडियाल् - श्रुति-स्म्रुत्यादिगळुक्कु विरोदमाय् नाम् कूऱक्कूडादु. नीङ्गळ् काट्टिय कारणमुम् पॊरुन्दादु. पिराट्टिक्कु उळ्ळ ऐच्वर्यम् अवच्छिन्नम् = अदावदु ऎम्बॆरुमाऩुक्कु उळ्ळ ऐच्वर्यत्तै विड कुऱैवुबट्टदु - ऎऩ्बदु पॊरुन्दादे.
 
 ईश्वरीं सर्वभूतानां त्वामिहोपह्वये श्रियम् , लक्ष्म्याः समस्तः ....... द्वौ च सदैकशेषी ऎऩ्बऩ पोऩ्ऱ प्रमाणङ्गळाल् ऐच्वर्यम् दिव्यदम्पतिगळिरुवरिडमुम् इरुप्पदैक् काट्टिऩोमे.
+</details>
 
-(लक्ष्म्य् उपायत्व-दीपः) यद् अपि पत्नीत्व-प्रयुक्त-पारतन्त्र्य-स्वाभाव्येन पत्न्य्-अन्तरादिवच् चेतन-समानाकारत्वाद् इत्य् उक्तम्, तद् अपि न शोभते ।  
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+(लक्ष्म्य् उपायत्व-दीपः) यद् अपि पत्नीत्व-प्रयुक्त-पारतन्त्र्य-स्वाभाव्येन पत्न्य्-अन्तरादिवच् चेतन-समानाकारत्वाद् इत्य् उक्तम्, तद् अपि न शोभते ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Nor is the statement that, because dependence is natural to her on account of her being a wife, she is of the same character as other conscious beings, like other wives, satisfactory. The inference
+</details>
+
+<details><summary>मूलम्</summary>
+
+(लक्ष्म्य् उपायत्व-दीपः) यद् अपि पत्नीत्व-प्रयुक्त-पारतन्त्र्य-स्वाभाव्येन पत्न्य्-अन्तरादिवच् चेतन-समानाकारत्वाद् इत्य् उक्तम्, तद् अपि न शोभते ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 अत्र हि जीवत्वान् ईश्वरत्वादिक चेतन-समानाकारा,  
-पारतन्त्र्य-स्वभावत्वात्, भूम्यादिवद् इति प्रयोगो निष्पद्यते ।  
+पारतन्त्र्य-स्वभावत्वात्, भूम्यादिवद् इति प्रयोगो निष्पद्यते ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+here amounts to this: Lakṣmī has the same character as conscious beings marked by being individual souls, non-sovereignty and the like, because dependence is natural to her, like Bhū and others.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अत्र हि जीवत्वान् ईश्वरत्वादिक चेतन-समानाकारा,  
+पारतन्त्र्य-स्वभावत्वात्, भूम्यादिवद् इति प्रयोगो निष्पद्यते ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 स चानुपपन्नः "यस्या वीक्ष्य मुखं तद्-इङ्गित-पराधीनो विधत्ते  
-ऽखिलम्" इत्य्-आद्य्-उक्त-रीत्या लक्ष्मी-पारतन्त्र्यवति अर्जुन-सारथ्यादिना प्रसिद्धाश्रित-पारतन्त्र्यवति भगवति हेतोर् अनैकान्त्यात् ।  
-अणु-चेतनत्वादिना सोपाधिकत्वाच् च ।  
+ऽखिलम्" इत्य्-आद्य्-उक्त-रीत्या लक्ष्मी-पारतन्त्र्यवति अर्जुन-सारथ्यादिना प्रसिद्धाश्रित-पारतन्त्र्यवति भगवति हेतोर् अनैकान्त्यात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+This is untenable because the reason is inconclusive in the case of the Lord, who is dependent upon Lakṣmī according to the words “यस्या वीक्ष्य मुखिं तɘदɜक्षतपराधीनो əवधत्तिेऽɝखिलम्” (looking upon whose face, he performs everything in dependence upon her glance), and who is famously dependent upon those who resort to him, as in becoming Arjuna's charioteer. Moreover, the property of being an atomic conscious being and the like involve a limiting condition (upādhi). Nor should it be said that it is not a limiting condition because it pervades the reason, being present even in the subject of inference. The all-pervasion of Lakṣmī, established by thousands of authorities such as the following, makes the supposed pervasion of the reason by that limiting condition impossible [the reading वज्रलेपाɚयतत्वात् is obscure; interpreted in accordance with the argument]:
+</details>
+
+<details><summary>मूलम्</summary>
+
+स चानुपपन्नः "यस्या वीक्ष्य मुखं तद्-इङ्गित-पराधीनो विधत्ते  
+ऽखिलम्" इत्य्-आद्य्-उक्त-रीत्या लक्ष्मी-पारतन्त्र्यवति अर्जुन-सारथ्यादिना प्रसिद्धाश्रित-पारतन्त्र्यवति भगवति हेतोर् अनैकान्त्यात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अणु-चेतनत्वादिना सोपाधिकत्वाच् च ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+“अहं रुद्रैवर्थसुɛभश्चराम्यहमाɘदत्यैरुत əवश्र्वैदेवैः। अहं जनाय समदं कृणोम्यहं द्यावापृɚHवी आəववेशि”
+</details>
+
+<details><summary>मूलम्</summary>
+
+अणु-चेतनत्वादिना सोपाधिकत्वाच् च ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 न च तस्य साधन-व्यापकत्वात् नोपाधित्वं, पक्षे ऽप्य् अणु-चेतनत्व-सत्त्वाद् इति वाच्यम्, “अहं रुद्रेभिर् वसुभिश् चराम्य् अहम् आदित्यैर् उत विश्वैर् देवैः ।  
 अहं जनाय समदं कृणोम्य् अहम् द्यावापृथिवी आविवेश”, “या सा भगवती शक्तिः (पाठ-भेदः भगवतश् शक्तिः) अनन्ता सर्व-भावगा ।  
 स्वातन्त्र्य-रूपा सा विष्णोः प्रस्फुरत्ता  
-जगन्मयी", "यथा सर्वगतो विष्णुस् तथैवेयं द्विजोत्तम", "त्वया च विष्णुना चाम्ब व्याप्तम् एतच् चराचरम्” ("यथा मयापि सा व्याप्ता तया व्याप्तो ऽहम् ईश्वरः ।  
-अहं नारायणी नाम सा सत्ता वैष्णवी परा, देशात् कालात् तथा रूपात् परिच्छेदो न मे स्मृतः” [[P70]]
+जगन्मयी", "यथा सर्वगतो विष्णुस् तथैवेयं द्विजोत्तम", "त्वया च विष्णुना चाम्ब व्याप्तम् एतच् चराचरम्” ("यथा मयापि सा व्याप्ता तया व्याप्तो ऽहम् ईश्वरः ।
 
-इत्य्-आदि-प्रमाण-सहस्र-सिद्धत्वाल् लक्ष्मी-विभुत्वस्योक्तोपाधेः साधनाव्यापकत्वस्य वज्र-लेपायितत्वात् ।  
-"श्रद्धया देवो देवत्वम् अश्नुते" इति श्रुतौ च देव-शब्दस्य लक्ष्मी-विशिष्ट-वाचकतया "क्षरं प्रधानम् अमृताक्षरं हरः क्षरात्मानौ ईशते देव एकः" इति श्रुत्या “अस्येशाने”त्य्-आदि-प्रमाणैश् च लक्ष्म्या अप्य् ऐश्वर्यावगमेन अनीश्वरत्व-घटित-साध्यस्य [[वाधाच्च|बाधाच्च]] ।  
+अहं नारायणी नाम सा सत्ता वैष्णवी परा, देशात् कालात् तथा रूपात् परिच्छेदो न मे स्मृतः” [[P70]] इत्य्-आदि-प्रमाण-सहस्र-सिद्धत्वाल् लक्ष्मी-विभुत्वस्योक्तोपाधेः साधनाव्यापकत्वस्य वज्र-लेपायितत्वात् ।
+
+"श्रद्धया देवो देवत्वम् अश्नुते" इति श्रुतौ च देव-शब्दस्य लक्ष्मी-विशिष्ट-वाचकतया "क्षरं प्रधानम् अमृताक्षरं हरः क्षरात्मानौ ईशते देव एकः" इति श्रुत्या “अस्येशाने”त्य्-आदि-प्रमाणैश् च लक्ष्म्या अप्य् ऐश्वर्यावगमेन अनीश्वरत्व-घटित-साध्यस्य [[वाधाच्च|बाधाच्च]] ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+— I move with the Rudras and Vasus, with the Ādityas and all the gods. I bring about battle for the people; I have entered heaven and earth.
+
+“या सा भगवती शिɡüतः अनन्ता सवर्थभावगा। स्वातन्त्र्यरूपा सा əवष्णोः प्रसफुरत्तिा जगन्मयी” — That divine power is infinite, pervading all states of being; she is Viṣṇu's very independence, his manifestation comprising the world.
+</details>
+
+<details><summary>मूलम्</summary>
+
+न च तस्य साधन-व्यापकत्वात् नोपाधित्वं, पक्षे ऽप्य् अणु-चेतनत्व-सत्त्वाद् इति वाच्यम्, “अहं रुद्रेभिर् वसुभिश् चराम्य् अहम् आदित्यैर् उत विश्वैर् देवैः ।  
+अहं जनाय समदं कृणोम्य् अहम् द्यावापृथिवी आविवेश”, “या सा भगवती शक्तिः (पाठ-भेदः भगवतश् शक्तिः) अनन्ता सर्व-भावगा ।  
+स्वातन्त्र्य-रूपा सा विष्णोः प्रस्फुरत्ता  
+जगन्मयी", "यथा सर्वगतो विष्णुस् तथैवेयं द्विजोत्तम", "त्वया च विष्णुना चाम्ब व्याप्तम् एतच् चराचरम्” ("यथा मयापि सा व्याप्ता तया व्याप्तो ऽहम् ईश्वरः ।
+
+अहं नारायणी नाम सा सत्ता वैष्णवी परा, देशात् कालात् तथा रूपात् परिच्छेदो न मे स्मृतः” [[P70]] इत्य्-आदि-प्रमाण-सहस्र-सिद्धत्वाल् लक्ष्मी-विभुत्वस्योक्तोपाधेः साधनाव्यापकत्वस्य वज्र-लेपायितत्वात् ।
+
+"श्रद्धया देवो देवत्वम् अश्नुते" इति श्रुतौ च देव-शब्दस्य लक्ष्मी-विशिष्ट-वाचकतया "क्षरं प्रधानम् अमृताक्षरं हरः क्षरात्मानौ ईशते देव एकः" इति श्रुत्या “अस्येशाने”त्य्-आदि-प्रमाणैश् च लक्ष्म्या अप्य् ऐश्वर्यावगमेन अनीश्वरत्व-घटित-साध्यस्य [[वाधाच्च|बाधाच्च]] ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 न चैतत्-दोष-परिजिहीर्षया पारतन्त्र्य-पदं निरुपाधिक-स्वातन्त्र्याभाव-परम् इति वाच्यम्, “निरुपाधि-स्वतन्त्रश् च स्वामी नः करुणा-निधिः” इति-वत्, “निरुपाधि-स्वतन्त्रा च स्वामिनी नः कृपा-निधिः”, “स्वातन्त्र्य-रूपा सा विष्णोः” इत्य्-आदिभिश् श्रियो ऽपि निरुपाधिक-स्वातन्त्र्यावगमेन हेतोर् असिद्धत्वात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+“यHा सवर्थगतो əवष्णुरस्तHैवेयं ɘद्वजोत्तिम” — As Viṣṇu is everywhere, so indeed is she, O best of the twice-born.
+
+“त्वया चि əवष्णुना चिाम्ब व्याप्तमेतत् चिराचिरम्” — By you and Viṣṇu, O Mother, this moving and unmoving world is pervaded.
+
+Just as she is pervaded by me, so I, the Lord, am pervaded by her. I am named Nārāyaṇī, that supreme existence belonging to Viṣṇu; no limitation of mine by place, time or form is recognized [change of speaker in the quotation as transmitted].
+
+Further, since the word deva in “श्रद्धिया देवो देवत्वमश्नुते” (through faith the god attains godhood) denotes the one qualified by Lakṣmī, and since Lakṣmī's sovereignty too is understood from the Veda “क्षरं प्रधानममृताक्षरं हरः क्षरात्मानावीशिते देव एकः” (the perishable is primordial matter, the immortal and imperishable is Hara; the one God rules over the perishable and the self) and the authorities beginning “अस्येशिाना” (ruler of this world), the proposed conclusion involving non-sovereignty is contradicted. Nor, in order to escape this defect, should the word dependence be taken to mean absence of unconditional independence. Just as it is said “əनरुपाɚधस्वतन्त्रश्च स्वामी नः करुणाəनɚधः” (our master, the treasury of compassion, is unconditionally independent), so the passages “əनरुपाɚधस्वतन्त्रा चि स्वाɚमनी नः कृपाəनɚधः” (our mistress, the treasury of grace, is unconditionally independent) and “स्वातन्त्र्यरूपा सा əवष्णोः” (she is Viṣṇu's very independence) establish her unconditional independence also; hence the reason is unestablished.
+</details>
+
+<details><summary>मूलम्</summary>
+
+न चैतत्-दोष-परिजिहीर्षया पारतन्त्र्य-पदं निरुपाधिक-स्वातन्त्र्याभाव-परम् इति वाच्यम्, “निरुपाधि-स्वतन्त्रश् च स्वामी नः करुणा-निधिः” इति-वत्, “निरुपाधि-स्वतन्त्रा च स्वामिनी नः कृपा-निधिः”, “स्वातन्त्र्य-रूपा सा विष्णोः” इत्य्-आदिभिश् श्रियो ऽपि निरुपाधिक-स्वातन्त्र्यावगमेन हेतोर् असिद्धत्वात् ।
+</details>
+
+<details><summary>लक्ष्मी-कटाक्षम् (श्रीवत्साङ्काचार्यः)</summary>
 
 (ल.क) केळ्विः उलगिल् मऩैवि ऎऩ्बवळ् कणवऩुक्कु अडङ्गियिरुप्पवळ् - ऎऩ्बदै अऱिवोम्. कणवऩैविड सऱ्ऱे स्वातन्त्र्यम् कुऱैन्दवळ् - ऎऩ इत्ताल् ऎऱ्पडुमे. आगवे पत्न्याः पारतन्त्र्यस्वभावेन - नम्मैप् पोऩ्ऱ सचेतऩऩागवे इवळ् इरुक्कलामे - ऎऩ्बदु अडियोडु पॊरुन्ददादु.
 
@@ -1670,72 +5096,565 @@ Swami's taniyan is as follows—
 केळ्विः पिराट्टिक्कु इरुक्कुम् स्वातन्त्र्यम् निरुपाधिकमिल्लै. पाणिग्रहणात् तु सहत्वं कर्मसु ऎऩ्ऱ पोदु - मऩैवियाऩ पिऱगु अवळुक्कुम् कणवऩिऩ् ऎल्ला पॊरुट्कळिलुम् तलैवियाग वरुम् निलै उण्डु - ऎऩ्बदैप् पोऩ्ऱु इङ्गु स्वातन्त्र्यम्-सोपाधिकम् ऎऩ्ऩलामे? ऎऩक् कूऱ मुडियादु.
 
 पदिल्: निरुपाधिस्वतन्त्रश्च स्वामी नः करुणानिधिः ऎऩ्ऱु भगवाऩैक् काट्टियदैप् पोऩ्ऱु - निरुपाधिस्वतन्त्रा च स्वामिनी नः कृपानिधिः ऎऩ्ऱु पिराट्टियैयुम् प्रमाणम् काट्टियदे. इप्पडिये स्वातन्त्र्यरूपा सा विष्णोः [श्रीविष्णुविऩ् स्वातन्त्र्यम् ऎऩ्बदे पिराट्टि ऎऩ्ऱ उरुविल् वन्ददु] ऎऩ्बऩ पोऩ्ऱवैगळैयुम् काण्ग.
+</details>
 
-(लक्ष्म्य्-उपायत्वदीपः) कारणत्वादेर् ईश्वरैकासाधारण्याच् चेत्य् अनुपपन्नम्, किम् अत्र कारणत्वं लक्ष्मी-वृत्ति न भवति ईश्वर-मात्र-वृत्तित्वाल् लक्ष्मी-पतित्ववद् इति विवक्षितम्, उत लक्ष्मीः न जगत्-कारणम् ईश्वर-भिन्नत्वात् सम्मतवद् इति विवक्षितम् ।  
-नाद्यः, पर्याप्त-वृत्तित्वाभावस्य साध्यत्वे सिद्ध-साधनम्, व्यासज्य-वृत्तित्वाभावस्य तत्त्वे बाध इति प्रथमानुमानोक्त-दोषाणाम् अनपायात् ।  
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+(लक्ष्म्य्-उपायत्वदीपः) कारणत्वादेर् ईश्वरैकासाधारण्याच् चेत्य् अनुपपन्नम्, किम् अत्र कारणत्वं लक्ष्मी-वृत्ति न भवति ईश्वर-मात्र-वृत्तित्वाल् लक्ष्मी-पतित्ववद् इति विवक्षितम्, उत लक्ष्मीः न जगत्-कारणम् ईश्वर-भिन्नत्वात् सम्मतवद् इति विवक्षितम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+The claim that causality and the like belong exclusively to the Lord alone is untenable. Is the intended inference that causality does not reside in Lakṣmī because it resides in the Lord alone, like being the husband of Lakṣmī? Or is it that Lakṣmī is not the cause of the world because she is distinct from the Lord, like an admitted example?
+</details>
+
+<details><summary>मूलम्</summary>
+
+(लक्ष्म्य्-उपायत्वदीपः) कारणत्वादेर् ईश्वरैकासाधारण्याच् चेत्य् अनुपपन्नम्, किम् अत्र कारणत्वं लक्ष्मी-वृत्ति न भवति ईश्वर-मात्र-वृत्तित्वाल् लक्ष्मी-पतित्ववद् इति विवक्षितम्, उत लक्ष्मीः न जगत्-कारणम् ईश्वर-भिन्नत्वात् सम्मतवद् इति विवक्षितम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नाद्यः, पर्याप्त-वृत्तित्वाभावस्य साध्यत्वे सिद्ध-साधनम्, व्यासज्य-वृत्तित्वाभावस्य तत्त्वे बाध इति प्रथमानुमानोक्त-दोषाणाम् अनपायात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Not the first: if the conclusion is absence of causality residing completely in her individually, what is already established is established; if it is absence of jointly residing causality, the conclusion is contradicted. The defects stated in the first inference persist.
+</details>
+
+<details><summary>मूलम्</summary>
+
+नाद्यः, पर्याप्त-वृत्तित्वाभावस्य साध्यत्वे सिद्ध-साधनम्, व्यासज्य-वृत्तित्वाभावस्य तत्त्वे बाध इति प्रथमानुमानोक्त-दोषाणाम् अनपायात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 ईश्वर-मात्र-वृत्तित्वाद् इति हेतौ ईश्वरेतरावृत्तित्वम् एव, तद्-वृत्तित्वांशस्य व्यर्थत्वात्, तच् चैश्वर्यावच्छिन्नेतरावृत्तित्वं चेत् - लक्ष्म्या अप्य् ऐश्वर्यावच्छिन्नतया  
-भगवद्-वृत्तित्वाभावम् इव तद्-वृत्तित्वाभावम् अपि न, भगवत्-स्वरूप-मात्रेतरावृत्तित्वं चेद् असिद्धिस् स्यात्, कारणत्वस्य [[P74]]
+भगवद्-वृत्तित्वाभावम् इव तद्-वृत्तित्वाभावम् अपि न, भगवत्-स्वरूप-मात्रेतरावृत्तित्वं चेद् असिद्धिस् स्यात्, कारणत्वस्य [[P74]] भगवत्-स्वरूपेतर-लक्ष्मी-निष्ठत्वस्य प्राग् एव साधितत्वात् ।
+</details>
 
-भगवत्-स्वरूपेतर-लक्ष्मी-निष्ठत्वस्य प्राग् एव साधितत्वात् ।  
-प्रथमानुमानाद् अविशेषेण तत्रोक्त-दोषाणाम् अनपायात् ।  
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+In the reason 'because it resides in the Lord alone', only non-residence in anything other than the Lord need be stated, since the element of residence in him is superfluous. If this means non-residence in anything other than that which is delimited by sovereignty, since Lakṣmī too is delimited by sovereignty, it would no more establish non-residence in her than non-residence in the Lord. If it means non-residence in anything other than the essential nature alone of the Lord, it is unestablished, since causality residing in Lakṣmī, who is distinct from the essential nature of the Lord, has already been established. Not the second inference either, because it is not different from the first inference previously considered [conjectural reading अəवशिेषेण], and the defects stated there persist.
+</details>
+
+<details><summary>मूलम्</summary>
+
+ईश्वर-मात्र-वृत्तित्वाद् इति हेतौ ईश्वरेतरावृत्तित्वम् एव, तद्-वृत्तित्वांशस्य व्यर्थत्वात्, तच् चैश्वर्यावच्छिन्नेतरावृत्तित्वं चेत् - लक्ष्म्या अप्य् ऐश्वर्यावच्छिन्नतया  
+भगवद्-वृत्तित्वाभावम् इव तद्-वृत्तित्वाभावम् अपि न, भगवत्-स्वरूप-मात्रेतरावृत्तित्वं चेद् असिद्धिस् स्यात्, कारणत्वस्य [[P74]] भगवत्-स्वरूपेतर-लक्ष्मी-निष्ठत्वस्य प्राग् एव साधितत्वात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+प्रथमानुमानाद् अविशेषेण तत्रोक्त-दोषाणाम् अनपायात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+The further inference expressed in the words 'her nature consists in pleasing him by approving his action'
+</details>
+
+<details><summary>मूलम्</summary>
+
+प्रथमानुमानाद् अविशेषेण तत्रोक्त-दोषाणाम् अनपायात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 न द्वितीयः, यच् च तद्-अनुमोदन-तत्-प्रीतिकरत्वम् अस्याः लक्ष्मीर् भगवत्-कार्य-जगत्-कारणम् न भवति तद्-अनुमोदेन  
-तत्-प्रीतिकरत्वात् अनुमोदकवद् इत्य् अनुमानम् उक्तम्, तद् यजमान-कर्तृक-कर्मणि कर्तृ-भूतायां तत्-पत्न्यां हेतोर् अनैकान्त्यान् निरस्तम्, “भावाभावानुगा शक्तिस् सर्व-कार्य-करी विभोः” इत्य्-आदिभिर् भगवत्-सम्बन्धि-सर्व-कार्य-कारणत्वस्य लक्ष्म्यां सिद्धत्वाद् बाधित-विषयं चेदम् अनुमानम् ।  
+तत्-प्रीतिकरत्वात् अनुमोदकवद् इत्य् अनुमानम् उक्तम्, तद् यजमान-कर्तृक-कर्मणि कर्तृ-भूतायां तत्-पत्न्यां हेतोर् अनैकान्त्यान् निरस्तम्, “भावाभावानुगा शक्तिस् सर्व-कार्य-करी विभोः” इत्य्-आदिभिर् भगवत्-सम्बन्धि-सर्व-कार्य-कारणत्वस्य लक्ष्म्यां सिद्धत्वाद् बाधित-विषयं चेदम् अनुमानम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+— namely, Lakṣmī is not the cause of the world, which is the Lord's work, because she pleases him through approval, like another person who approves — is refuted by the inconclusiveness of the reason in the wife, who is an agent in a rite performed by the sacrificer. Moreover, this inference has a contradicted conclusion, since Lakṣmī's being the cause of all the Lord's works is established by such passages as “भावाभावानुगा शिɡüतस्सवर्थकायर्थकरी əवभोः” (the power accompanying being and non-being accomplishes all the works of the omnipresent Lord).
+</details>
+
+<details><summary>मूलम्</summary>
+
+न द्वितीयः, यच् च तद्-अनुमोदन-तत्-प्रीतिकरत्वम् अस्याः लक्ष्मीर् भगवत्-कार्य-जगत्-कारणम् न भवति तद्-अनुमोदेन  
+तत्-प्रीतिकरत्वात् अनुमोदकवद् इत्य् अनुमानम् उक्तम्, तद् यजमान-कर्तृक-कर्मणि कर्तृ-भूतायां तत्-पत्न्यां हेतोर् अनैकान्त्यान् निरस्तम्, “भावाभावानुगा शक्तिस् सर्व-कार्य-करी विभोः” इत्य्-आदिभिर् भगवत्-सम्बन्धि-सर्व-कार्य-कारणत्वस्य लक्ष्म्यां सिद्धत्वाद् बाधित-विषयं चेदम् अनुमानम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 एवम् रक्षकत्व-शेषित्वाद्य्-अभाव-साधने ऽपि उक्त-दूषणान्य् एव प्रसरन्ति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+The same objections extend to attempts to establish the absence of her being the protector, master and so on.
+</details>
+
+<details><summary>मूलम्</summary>
+
+एवम् रक्षकत्व-शेषित्वाद्य्-अभाव-साधने ऽपि उक्त-दूषणान्य् एव प्रसरन्ति ।
+</details>
+
+<details><summary>लक्ष्मी-कटाक्षम् (श्रीवत्साङ्काचार्यः)</summary>
 
 (ल.क) जगत्कारणत्वम् मुदलाऩवै ऎम्बॆरुमाऩॊरुवऩुक्के असाधारणमाऩ लक्षणम् - ऎऩ्बदुम् तगादु. लष्मिक्कुक् कणवऩाय् इरुप्पदु ऎप्पडि भगवाऩ् ऒरुवरुक्कु मट्टिलुम् सेरुम् लक्षणमो - अप्पडि इदुवुम् - ऎऩ्ऱु कूऱिऩाल् अदु तप्पु. पर्याप्तवृत्तित्वाभावः साध्यः = पलबेरिडमिरुक्क मुडियाददु - ऎऩ्बदै सादिक्क मुऱ्पट्टाल् अदु नाङ्गळुम् ऒप्पियदे. आगवे सिद्धसाधनम्. व्यासज्यवृत्तित्वाभावसाधने = इरुवरिडमुम् सेर्न्दे इरुप्पदु - ऎऩ्बदैक् कूऱ मुऱ्पट्टाल् - ईश्वरमात्रवृत्तित्वात् ऎऩ्ऱ हेतुविल् ईश्वरऩैत् तविर्न्दवर्गळिडम् इल्लै - ऎऩ्बदु सॊल्ल वेण्डुम्. ईश्वर स्वरूपत्तैविड वेऱाऩ पिराट्टि स्वरूपत्तिलुम् जगत्कारणत्वम् उण्डु ऎऩ्ऱु सादित्तायिऱ्ऱे. ऎम्बॆरुमाऩ् सॆय्दरुळुम् जगत्व्यापारादिगळ् पिराट्टि अनुमोदनम् = सॆय्यलाम् ऎऩ्ऱु ऒप्पुवदु - ऒऩ्ऱैये सॆय्गिऱार् - इदुवे लष्मियिऩ् स्वरूपम् - ऎऩ्ऱु कॊण्डु, लक्ष्मीः भगवत्कार्यजगत्कारणं न भवति, तदनुमोदेन तत्प्रीतिकरत्वात् ऎऩ्ऱु ऒरु अनुमाऩत्तै पूर्वपक्षिगळ् [[P75]]
 
 सॊऩ्ऩार्गळ्. वेळ्वि सॆय्युम् यजमाऩऩ् सॆय्युम् सॆयल्गळिऩ् साक्षात्कर्त्तावागवे इरुक्कुम् यज्ञपत्नी विषयत्तिल् अनैकान्त्यात् = सरिवर पॊरुन्दि वरादबडियाल् मऱुक्कक्कूडियदे. भावाभावानुगा शक्तिः सर्वकार्यकरी विभोः ऎऩ्बऩ पोऩ्ऱ प्रमाणङ्गळ् पिराट्टियै - ऎम्बॆरुमाऩैप् पोऩ्ऱु ऎल्लाच् सॆयल्गळैयुम् सॆय्बवळागवे तॆरिविक्किऩ्ऱऩ. सर्वकार्यकरी ऎऩ्ऱ पोदु ताच्छील्ये इनि प्रत्ययः. सर्वविदमाऩ सॆयल्गळैयुम् उडऩिरुन्दु सॆय्वदैये स्वबावमाग उडैयवळ् - ऎऩ्ऱऩ्ऱो इदऩाल् तेऱुगिऱदु. इन्द इनि प्रत्ययम् "आकेस्तच्छील तद्धर्मतत्साधुकारिषु" (3-2-134) ऎऩ्ऱ अदिगारत्तिल् विधिक्कप्पट्टदु. नम् पूर्वाचार्यर्गळ् सकलशास्त्रपारङ्गतर्गळ्. अवर्गळ् तिरुवाक्कुगळै मऱुक्क मुऱ्पट्टाल् - परिभवमे एऱ्पडुम्. इदे पोल् - सर्वरक्षकत्वसर्वशेषित्वाभावसाधनम् पण्णिऩालुम् ऎडुबडादु.
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 (लक्ष्म्य्-उपायत्व-दीपः) यद् अपि लक्ष्म्या अपि शेषित्वाद् भगवत एव सर्वाधिक-शेषित्वम् इति श्रुतिर् एवाह इति, “यः पूर्व्याये” इत्य्-आदि-श्रुत्य्-उपन्यसनं कृतं  
-तद् अपि न रमणीयम्, सर्वाधिक-शेषित्वम् इत्य् अनेन सर्वाधिकत्वे सति शेषित्वम् इति विवक्षितं चेत् तस्यां श्रुतौ तद्-वाचक-पदाभावाद् असाङ्ग-त्यापत्तेः ।  
-न च "पूर्व्याय वेधसे नवीयसे विष्णवे" इति पदैः कारणत्व-नित्य-नूतनत्व-व्यापकत्वैस् सर्वाधिक्यं प्रतीयत इति वाच्यम्, तेषां लक्ष्मी-साधारण्येन तद्-आयत्ताधिक्यस्य तस्याम् अपि सत्त्वात्, भगवत एव इत्य् अवधारणानुपपत्तेः ।  
-पद-लभ्य-लक्ष्मी-पतित्व-प्रयुक्त-सर्वाधिक्यं प्रतीयत  
-इति नानुपपत्तिर् इति चेत् तर्हि भगवत्-पत्नीत्व-प्रयुक्त-सर्वाधिकस्य लक्ष्मी-वृत्तितया प्रतीतेर् असाधारण्यानुपपत्तिर् एव ।  
-न च भगवत्-पत्नीत्वस्य भूम्यादि-साधारण्यान् न सर्वाधिक्य-प्रयोजकत्वम् इति वाच्यम्, “पत्युर् नो यज्ञ-संयोगे” इत्य्-अनुशासनात् [[P76]]
+तद् अपि न रमणीयम्, सर्वाधिक-शेषित्वम् इत्य् अनेन सर्वाधिकत्वे सति शेषित्वम् इति विवक्षितं चेत् तस्यां श्रुतौ तद्-वाचक-पदाभावाद् असाङ्ग-त्यापत्तेः ।
+</details>
 
-इति "अभयं सर्व-भूतेभ्यो ददाम्य् एतत्-व्रतं मम" इत्य्-उक्त-शरणागत-रक्षण-सप्ततन्तु-दीक्षा-शालिन्या लक्ष्म्या एव मुख्य-पत्नीत्वाद् अन्यासां च "याभिस् त्वं स्तन-बाहु-दृष्टिभिर् इव स्वाभिः  
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+The citation of the Vedic passage beginning “यः पूय्यार्थय” [read पूव्यार्थय] in support of the claim that the Veda itself says that, although Lakṣmī too has mastership, the Lord alone has mastership exceeding all, is likewise unsatisfactory. If 'mastership exceeding all' is intended to mean possessing mastership while being superior to all, the citation is irrelevant because no expression denoting that is present in the Vedic passage. Nor should it be said that, by the words “पूव्यार्थय वेधसे नवीयसे əवष्णवे” (to the ancient, creative, ever-new Viṣṇu), superiority to all is understood through causality, perpetual newness and pervasion.
+</details>
+
+<details><summary>मूलम्</summary>
+
+(लक्ष्म्य्-उपायत्व-दीपः) यद् अपि लक्ष्म्या अपि शेषित्वाद् भगवत एव सर्वाधिक-शेषित्वम् इति श्रुतिर् एवाह इति, “यः पूर्व्याये” इत्य्-आदि-श्रुत्य्-उपन्यसनं कृतं  
+तद् अपि न रमणीयम्, सर्वाधिक-शेषित्वम् इत्य् अनेन सर्वाधिकत्वे सति शेषित्वम् इति विवक्षितं चेत् तस्यां श्रुतौ तद्-वाचक-पदाभावाद् असाङ्ग-त्यापत्तेः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+न च "पूर्व्याय वेधसे नवीयसे विष्णवे" इति पदैः कारणत्व-नित्य-नूतनत्व-व्यापकत्वैस् सर्वाधिक्यं प्रतीयत इति वाच्यम्, तेषां लक्ष्मी-साधारण्येन तद्-आयत्ताधिक्यस्य तस्याम् अपि सत्त्वात्, भगवत एव इत्य् अवधारणानुपपत्तेः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Since these are common to Lakṣmī, the superiority depending on them is present in her also; restriction to the Lord alone is therefore untenable. If it is said that the superiority to all is understood as arising from being the husband of Lakṣmī, as conveyed by “सुमज्जानये” (to him whose wife is excellent), then the very exclusivity is untenable, because superiority to all arising from being the wife of the Lord is understood to reside in Lakṣmī.
+</details>
+
+<details><summary>मूलम्</summary>
+
+न च "पूर्व्याय वेधसे नवीयसे विष्णवे" इति पदैः कारणत्व-नित्य-नूतनत्व-व्यापकत्वैस् सर्वाधिक्यं प्रतीयत इति वाच्यम्, तेषां लक्ष्मी-साधारण्येन तद्-आयत्ताधिक्यस्य तस्याम् अपि सत्त्वात्, भगवत एव इत्य् अवधारणानुपपत्तेः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+पद-लभ्य-लक्ष्मी-पतित्व-प्रयुक्त-सर्वाधिक्यं प्रतीयत  
+इति नानुपपत्तिर् इति चेत् तर्हि भगवत्-पत्नीत्व-प्रयुक्त-सर्वाधिकस्य लक्ष्मी-वृत्तितया प्रतीतेर् असाधारण्यानुपपत्तिर् एव ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Nor should it be said that being the Lord's wife is common to Bhū and the others and therefore does not give rise to superiority to all. According to the grammatical rule “पत्युनार्थो यज्ञसंयोगे” (the substitution of n in pati in connection with sacrifice), Lakṣmī alone is the wife in the primary sense, endowed with the perpetual consecration for protecting those who surrender, expressed in “अभयं सवर्थभूतेभ्यो दद्याम्येतद्व्रतं मम” (I shall give fearlessness to all beings; this is my vow). The others are wives in a secondary sense, solely for enjoyment subject to her, as in “याɛभस्त्वं स्तनबाहुदृɚष्टɛभɗरव स्वाɛभः ɚप्रयं श्लाघसे” (with whom, as with your own breasts, arms and glances, you delight in your beloved). Even if the passage declares his mastership with reference to Lakṣmī, who is superior to all, it does not contradict the mastership residing in the divine couple, culminating in the lordship conducive to being the refuge of all; hence there is no undesirable consequence. Even if the expression means mastership over one superior to all, if superiority of mastership arises from its being defined in relation to many, then the mastership having both as its locus is precisely of that kind. It is understood from the dative following the word Viṣṇu, which is in apposition to sumajjāni, and the restriction is therefore untenable. Nor should it be said that the dative conveys mastership over all, including Lakṣmī, since mastership defined in relation to Lakṣmī is separately expressed by sumajjāni.
+</details>
+
+<details><summary>मूलम्</summary>
+
+पद-लभ्य-लक्ष्मी-पतित्व-प्रयुक्त-सर्वाधिक्यं प्रतीयत  
+इति नानुपपत्तिर् इति चेत् तर्हि भगवत्-पत्नीत्व-प्रयुक्त-सर्वाधिकस्य लक्ष्मी-वृत्तितया प्रतीतेर् असाधारण्यानुपपत्तिर् एव ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+न च भगवत्-पत्नीत्वस्य भूम्यादि-साधारण्यान् न सर्वाधिक्य-प्रयोजकत्वम् इति वाच्यम्, “पत्युर् नो यज्ञ-संयोगे” इत्य्-अनुशासनात् [[P76]] इति "अभयं सर्व-भूतेभ्यो ददाम्य् एतत्-व्रतं मम" इत्य्-उक्त-शरणागत-रक्षण-सप्ततन्तु-दीक्षा-शालिन्या लक्ष्म्या एव मुख्य-पत्नीत्वाद् अन्यासां च "याभिस् त्वं स्तन-बाहु-दृष्टिभिर् इव स्वाभिः  
 प्रियं श्लाघसे” इति तद्-अधीन-भोग-मात्रार्थ-गौण-पत्नीत्वात्, सर्वाधिक-लक्ष्म्य्-अपेक्षया  
 न सर्वाधिकं शेषित्वम् इत्य् उक्ताव् अपि तत्-सर्व-शरण्यत्वोपयुक्त-स्वामित्व-शेषित्वाधिक्यस्य अनेका-निरूप्यत्व-प्रयुक्तत्वे  
-पर्यवसन्न-दिव्य-दम्पति-निष्ठ-शेषित्व-विरोधीति नानिष्टम् ।  
+पर्यवसन्न-दिव्य-दम्पति-निष्ठ-शेषित्व-विरोधीति नानिष्टम् ।
+
 उभयाधिष्ठान-शेषित्वस्यैव तथात्वेन सुमज्जानि-पद-समानाधिकरण-विष्णु-पदोत्तर-चतुर्थ्या  
-ऽवगमाद् अवधारणानुपपत्तिः ।  
-न च लक्ष्मी-प्रभृति-सर्व-शेषित्वम् एव चतुर्थ्या प्रतीयताम् इति वाच्यम्, सुमज्जानि-पदेन लक्ष्मी-निरूपित-शेषित्वस्य पृथग्-अभिधानात् ।  
+ऽवगमाद् अवधारणानुपपत्तिः ।
+
+न च लक्ष्मी-प्रभृति-सर्व-शेषित्वम् एव चतुर्थ्या प्रतीयताम् इति वाच्यम्, सुमज्जानि-पदेन लक्ष्मी-निरूपित-शेषित्वस्य पृथग्-अभिधानात् ।
+
 तस्मान् निखिल-जगत्-कारणत्व-सर्वरक्षकत्व-सर्वशेषित्वादिकं मूलमन्त्राद् युक्तम्, “निरुपाधि-स्वतन्त्रा च स्वामिनी नः कृपा-निधिः", "स्वातन्त्र्य-रूपा सा विष्णोः" इत्य्-आदिभिः निरङ्कुश-स्वातन्त्र्यस्य "देव-जुष्टाम् उदाराम्",
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Therefore [the reading मूलमन्त्रायुüतम् is uncertain; the sense appears to be that the exclusion of Lakṣmī from the properties taught by the root mantra is untenable], the being the cause of the entire world, protector of all, master of all and the like cannot be assigned exclusively to the Lord. Unrestricted independence is established for Lakṣmī by “əनरुपाɚधस्वतन्त्रा चि स्वाɚमनी नः कृपाəनɚधः” (our mistress, the treasury of grace, is unconditionally independent), “स्वातन्त्र्यरूपा सा əवष्णोः” (she is Viṣṇu's very independence) and the like. The entire host of auspicious qualities, beginning with being the means, involving the removal of obstacles and the like, is also established as common to Lakṣmī in accordance with the Veda, Smṛti and tradition, as in the following passages:
+</details>
+
+<details><summary>मूलम्</summary>
+
+न च भगवत्-पत्नीत्वस्य भूम्यादि-साधारण्यान् न सर्वाधिक्य-प्रयोजकत्वम् इति वाच्यम्, “पत्युर् नो यज्ञ-संयोगे” इत्य्-अनुशासनात् [[P76]] इति "अभयं सर्व-भूतेभ्यो ददाम्य् एतत्-व्रतं मम" इत्य्-उक्त-शरणागत-रक्षण-सप्ततन्तु-दीक्षा-शालिन्या लक्ष्म्या एव मुख्य-पत्नीत्वाद् अन्यासां च "याभिस् त्वं स्तन-बाहु-दृष्टिभिर् इव स्वाभिः  
+प्रियं श्लाघसे” इति तद्-अधीन-भोग-मात्रार्थ-गौण-पत्नीत्वात्, सर्वाधिक-लक्ष्म्य्-अपेक्षया  
+न सर्वाधिकं शेषित्वम् इत्य् उक्ताव् अपि तत्-सर्व-शरण्यत्वोपयुक्त-स्वामित्व-शेषित्वाधिक्यस्य अनेका-निरूप्यत्व-प्रयुक्तत्वे  
+पर्यवसन्न-दिव्य-दम्पति-निष्ठ-शेषित्व-विरोधीति नानिष्टम् ।
+
+उभयाधिष्ठान-शेषित्वस्यैव तथात्वेन सुमज्जानि-पद-समानाधिकरण-विष्णु-पदोत्तर-चतुर्थ्या  
+ऽवगमाद् अवधारणानुपपत्तिः ।
+
+न च लक्ष्मी-प्रभृति-सर्व-शेषित्वम् एव चतुर्थ्या प्रतीयताम् इति वाच्यम्, सुमज्जानि-पदेन लक्ष्मी-निरूपित-शेषित्वस्य पृथग्-अभिधानात् ।
+
+तस्मान् निखिल-जगत्-कारणत्व-सर्वरक्षकत्व-सर्वशेषित्वादिकं मूलमन्त्राद् युक्तम्, “निरुपाधि-स्वतन्त्रा च स्वामिनी नः कृपा-निधिः", "स्वातन्त्र्य-रूपा सा विष्णोः" इत्य्-आदिभिः निरङ्कुश-स्वातन्त्र्यस्य "देव-जुष्टाम् उदाराम्",
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > “ज्ञानात्मकं परं रूपं ब्रह्मणो मम चोभयोः ।  
-> शेषम् ऐश्वर्य-वीर्यादि-ज्ञान-धर्मस् सनातनः ॥  
+> शेषम् ऐश्वर्य-वीर्यादि-ज्ञान-धर्मस् सनातनः ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+“देवजुषाम्मुदाराम्” — Generous, favoured by the gods [read देवजुष्टामुदाराम्].
+
+The supreme nature of both Brahman and myself consists of knowledge.
+</details>
+
+<details><summary>मूलम्</summary>
+
+> “ज्ञानात्मकं परं रूपं ब्रह्मणो मम चोभयोः ।  
+> शेषम् ऐश्वर्य-वीर्यादि-ज्ञान-धर्मस् सनातनः ॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 > जगत्-प्रकृति-भावो मे यस् सा शक्तिर् इतीर्यते ।  
-> सृजन्त्या यच्-छ्रमाभावो मम तद् बलम् इष्यते ॥  
+> सृजन्त्या यच्-छ्रमाभावो मम तद् बलम् इष्यते ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+The rest, sovereignty, vigour and the like, are eternal properties of knowledge. My capacity for creating the world is called power; my absence of fatigue while creating is held to be strength.
+</details>
+
+<details><summary>मूलम्</summary>
+
+> जगत्-प्रकृति-भावो मे यस् सा शक्तिर् इतीर्यते ।  
+> सृजन्त्या यच्-छ्रमाभावो मम तद् बलम् इष्यते ॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 > अव्याहतिर् यद्-उद्यन्त्यास् तथैश्वर्यं परं मम ।  
-> विकार-विरहो वीर्यं प्रकृतित्वे ऽपि मे सदा ॥  
+> विकार-विरहो वीर्यं प्रकृतित्वे ऽपि मे सदा ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+My unimpeded state and independence from others constitute my supreme sovereignty [corrupt line, conjectural rendering]. Absence of change even while I abide in primordial matter is always my vigour.
+</details>
+
+<details><summary>मूलम्</summary>
+
+> अव्याहतिर् यद्-उद्यन्त्यास् तथैश्वर्यं परं मम ।  
+> विकार-विरहो वीर्यं प्रकृतित्वे ऽपि मे सदा ॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 > सह-कार्यनपेक्षा मे सर्व-कार्य-विधौ हि या ।  
-> तेजष् षष्ठं गुणं प्राहुस् तम् इमं तत्त्व-वेदिनः ॥  
+> तेजष् षष्ठं गुणं प्राहुस् तम् इमं तत्त्व-वेदिनः ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+My independence of auxiliary agents in the performance of every work is that which the knowers of reality call splendour, the sixth quality. Thus these five qualities are held to be manifestations of knowledge. The Goddess is his inseparable power, possessing his properties.
+
+“अमलेषा पɗरत्रातुं राक्षस्यो महतो भयात्” — O rākṣasīs, she is able to protect you from great fear [read
+</details>
+
+<details><summary>मूलम्</summary>
+
+> सह-कार्यनपेक्षा मे सर्व-कार्य-विधौ हि या ।  
+> तेजष् षष्ठं गुणं प्राहुस् तम् इमं तत्त्व-वेदिनः ॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 > इति पञ्च-गुणा एते ज्ञानस्य स्फूर्तयो मताः ।  
 > तस्यानपायिनी शक्तिर् देवी तद्-धर्म-धर्मिणी ॥”
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+“संसाराणर्थवताɗरणीम्” — She who carries one across the ocean of saṃsāra.
+
+“आत्मəवद्या चि देəव त्वं əवमुɡüतफलदाɚयनी” — O Goddess, you are also the knowledge of the Self, granting liberation as its fruit.
+</details>
+
+<details><summary>मूलम्</summary>
+
+> इति पञ्च-गुणा एते ज्ञानस्य स्फूर्तयो मताः ।  
+> तस्यानपायिनी शक्तिर् देवी तद्-धर्म-धर्मिणी ॥”
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 “अमल् एषा परित्रातुं राक्षस्यो महतो भयात्” “संसारार्णव-तारिणीम्”, “आत्म-विद्या च देवि त्वं विमुक्ति-फल-दायिनी”, “याम् आलम्ब्य  
 सुखेनेमम् दुस्तरं त्रि-गुणोदधिम् ।  
-निस्तरन्त्य् अचिरेणैव व्यक्तं ध्यान-परायणाः”, “जगत्-समस्तं यद्-अपाङ्ग-संश्रयम्”, “श्रेयो न ह्य् अरविन्द-लोचन-मनः-कान्ता-प्रसादाद् ऋते संसृत्य्-अक्षर-वैष्णवाध्वसु नृणां सम्भाव्यते [[P77]]
+निस्तरन्त्य् अचिरेणैव व्यक्तं ध्यान-परायणाः”, “जगत्-समस्तं यद्-अपाङ्ग-संश्रयम्”, “श्रेयो न ह्य् अरविन्द-लोचन-मनः-कान्ता-प्रसादाद् ऋते संसृत्य्-अक्षर-वैष्णवाध्वसु नृणां सम्भाव्यते [[P77]] कर्हिचित्”, "शेष-शेषाशनादि-सर्व-परिजनं भगवतस् तत्-तत्-अवस्थोचित-परिचर्यायाम् आज्ञापयन्त्या”, "स्वस्ति श्रीर् दिशताद् अशेष-जगतां सर्गोपसर्ग-स्थितीः स्वर्गं दुर्गतिम् आपवर्गिक-पदं सर्वं च कुर्वन् हरिः ।
+</details>
 
-कर्हिचित्”, "शेष-शेषाशनादि-सर्व-परिजनं भगवतस् तत्-तत्-अवस्थोचित-परिचर्यायाम् आज्ञापयन्त्या”, "स्वस्ति श्रीर् दिशताद् अशेष-जगतां सर्गोपसर्ग-स्थितीः स्वर्गं दुर्गतिम् आपवर्गिक-पदं सर्वं च कुर्वन् हरिः ।  
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+“यामालम्ब्य सुखिेनेमं दुस्तरं ɛत्रगुणोदɚधम्। əनस्तरन्त्यɚचिरेणैव व्यüतं ध्यानपरायणाः” — Resorting to her, those devoted to meditation easily cross this ocean of the three guṇas, difficult to cross, in a short time indeed.
+
+“जगत्समस्तं यदपाङ्गसंश्रयम्” — The whole world rests upon her sidelong glance.
+
+“श्रेयो न ह्यरəवन्दलोचिनमनःकान्ताप्रसादादृते संसृत्यक्षरवैष्णवाध्वसु नृणां सम्भाव्यते कɽहंɚचित्” — No good for men in the paths of transmigration, the imperishable and the abode of Viṣṇu can ever be conceived apart from the grace of the beloved of the lotus-eyed Lord's heart.
+
+“शिेषशिेषानाɘदसवर्वं पɗरजनं भगवतस्तत्तिद्वस्वोɚचितपɗरचियार्थयामाज्ञापयन्त्या” — By her who commands the entire retinue of the Lord, Śeṣa, Śeṣāśana and the others, in the service appropriate to each [read शिेषशिेषाशिनाɘद
+
+May Śrī bestow well-being! Hari, bringing about the creation, dissolution and maintenance of all the worlds, heaven, evil destinations, the state of liberation and everything else, performs it all looking at her face and dependent upon her glance. Indeed, his play would not otherwise afford him delight, in accordance with their unity of feeling.
+</details>
+
+<details><summary>मूलम्</summary>
+
+“अमल् एषा परित्रातुं राक्षस्यो महतो भयात्” “संसारार्णव-तारिणीम्”, “आत्म-विद्या च देवि त्वं विमुक्ति-फल-दायिनी”, “याम् आलम्ब्य  
+सुखेनेमम् दुस्तरं त्रि-गुणोदधिम् ।  
+निस्तरन्त्य् अचिरेणैव व्यक्तं ध्यान-परायणाः”, “जगत्-समस्तं यद्-अपाङ्ग-संश्रयम्”, “श्रेयो न ह्य् अरविन्द-लोचन-मनः-कान्ता-प्रसादाद् ऋते संसृत्य्-अक्षर-वैष्णवाध्वसु नृणां सम्भाव्यते [[P77]] कर्हिचित्”, "शेष-शेषाशनादि-सर्व-परिजनं भगवतस् तत्-तत्-अवस्थोचित-परिचर्यायाम् आज्ञापयन्त्या”, "स्वस्ति श्रीर् दिशताद् अशेष-जगतां सर्गोपसर्ग-स्थितीः स्वर्गं दुर्गतिम् आपवर्गिक-पदं सर्वं च कुर्वन् हरिः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 यस्या वीक्ष्य मुखं तद्-इङ्गित-पराधीनो विधत्ते  
-ऽखिलं क्रीडेयं खलु नान्यथा ऽस्य रसदा स्याद् ऐकरस्यात् तया", "ऐश्वर्यम् अक्षर-गतिं परमं पदं वा कस्मैचिद् अञ्जलि-भरं वहते वितीर्य ।  
+ऽखिलं क्रीडेयं खलु नान्यथा ऽस्य रसदा स्याद् ऐकरस्यात् तया", "ऐश्वर्यम् अक्षर-गतिं परमं पदं वा कस्मैचिद् अञ्जलि-भरं वहते वितीर्य ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+O Mother, after granting sovereignty, the imperishable state or the supreme abode to someone who bears the gesture of folded hands, you are ashamed, thinking, 'I have done nothing worthy for him.' Tell me, what is this generosity of yours?
+</details>
+
+<details><summary>मूलम्</summary>
+
+यस्या वीक्ष्य मुखं तद्-इङ्गित-पराधीनो विधत्ते  
+ऽखिलं क्रीडेयं खलु नान्यथा ऽस्य रसदा स्याद् ऐकरस्यात् तया", "ऐश्वर्यम् अक्षर-गतिं परमं पदं वा कस्मैचिद् अञ्जलि-भरं वहते वितीर्य ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 अस्मै न किञ्चिद् उचितं कृतम् इत्य् अथाम्ब त्वं लज्जसे कथय को ऽयम् उदार-भावः” इत्य्-आदि-श्रुति-स्मृति-सम्प्रदायानुरोधेन  
-विरोधी-निवर्तकत्वादि-घटितोपायत्व-प्रभृति-समस्त-कल्याण-गुण-गणस्य लक्ष्मी-साधारण्य-सिद्धेः ।  
+विरोधी-निवर्तकत्वादि-घटितोपायत्व-प्रभृति-समस्त-कल्याण-गुण-गणस्य लक्ष्मी-साधारण्य-सिद्धेः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Nor should it be said that, because Lakṣmī's independence can be obstructed by the Lord, its unrestricted nature is unestablished. In accordance with their unity of feeling, their independence is not subject to mutual overpowering; hence obstruction cannot be suspected. The statement that, because the Goddess, the best of women, naturally exists for the Lord, only the corresponding qualities of affection, compassion and the like are distinctive of her, is refuted for this very reason.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अस्मै न किञ्चिद् उचितं कृतम् इत्य् अथाम्ब त्वं लज्जसे कथय को ऽयम् उदार-भावः” इत्य्-आदि-श्रुति-स्मृति-सम्प्रदायानुरोधेन  
+विरोधी-निवर्तकत्वादि-घटितोपायत्व-प्रभृति-समस्त-कल्याण-गुण-गणस्य लक्ष्मी-साधारण्य-सिद्धेः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 न च लक्ष्मी-स्वातन्त्र्यस्य भगवता प्रतिहति-सम्भवेन  
 निरङ्कुशत्वम् असिद्धम् इति वाच्यम्, तयोर् ऐकरस्यातिशयेन स्वातन्त्र्यस्य  
-परस्परानभिमत-विषयत्वाभावेन प्रतिहतेश् शङ्कितुम् अशक्यत्वात् ।  
-नारीणाम् उत्तमाया देव्या भगवत्-पारार्थ्य-स्वाभावात् तद्-अनुरूपं वात्सल्य-कारुण्यादि-गुण-जातम् एव तद्-असाधारणम् इत्य् अप्य् अत एव परास्तम्, भगवतो वात्सल्य-कारुण्याद्य्-अभावे केवल-स्वातन्त्र्ये च सति निष्करुण-स्वातन्त्र्यस्य बाधकत्वेन समाश्रयणीयत्वं दूरोत्सारितं स्यात् ।  
-केवल-कारुण्यादिमत्त्वे अस्वतन्त्र-कारुण्यस्य अकार्य-करत्वेन वैयर्थ्यं खेदावहत्वं च स्यात् ।  
-ऐकरस्यात् तत्-कृपा-कार्य-विघातो नास्तीति  
-न वैय्यर्थ्यादिकम् इति चेत्, तर्हि प्रमाण-सिद्ध-निरङ्कुश-स्वातन्त्र्याङ्गीकारे को विरोधः ? ।  
-पारतन्त्र्य-स्वभाव-विरोध इति चेत्, स च किं स्वातन्त्र्य-शून्यत्वे सति  
-परतन्त्र-स्वभावः, पारतन्त्र्य-मात्रं वा ।  
-नाद्यः, लक्ष्मी-स्वातन्त्र्यस्य बहु-प्रमाण-सिद्धतया विशेषणासिद्धेः ।  
-न द्वितीयः, स्वातन्त्र्य-पारतन्त्र्ययोर् विषयैक्य एव विरोधेन विषय-भेदे विरोधाभावात् ।  
-यच् चैतत्-दोष-भिया उभयोर् उभयान्वये ऽपि स्वरूप-भेद-सूचकत्व-प्राचुर्येणैवम् विभज्यत इत्य्-आदिना ससंवादम् उक्तम्, तद् अयुक्तं, पति-पारार्थ्यस्य लक्ष्म्य्-असाधारणत्वेन स्वरूप-भेद-सूचकत्व-सम्भवे ऽपि इतरेषां "मृदुर् दयालुर् मधुरस् स्थिरस् समः", "अहं [[P78]]
+परस्परानभिमत-विषयत्वाभावेन प्रतिहतेश् शङ्कितुम् अशक्यत्वात् ।
+</details>
 
-रुद्राय धनुर् आतनोमि ब्रह्म-द्विषे शरवे हन्तवा उ”, “गन्ध-द्वारां दुराधर्षां नित्य-पुष्टां करीषिणीम् ।  
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+If the Lord were devoid of affection and compassion and had only independence, his uncompassionate independence, being an impediment, would render him altogether unfit to be resorted to. And if Lakṣmī possessed compassion alone and the like, her dependent compassion, being incapable of accomplishing its effect, would be fruitless and a cause of distress.
+</details>
+
+<details><summary>मूलम्</summary>
+
+न च लक्ष्मी-स्वातन्त्र्यस्य भगवता प्रतिहति-सम्भवेन  
+निरङ्कुशत्वम् असिद्धम् इति वाच्यम्, तयोर् ऐकरस्यातिशयेन स्वातन्त्र्यस्य  
+परस्परानभिमत-विषयत्वाभावेन प्रतिहतेश् शङ्कितुम् अशक्यत्वात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नारीणाम् उत्तमाया देव्या भगवत्-पारार्थ्य-स्वाभावात् तद्-अनुरूपं वात्सल्य-कारुण्यादि-गुण-जातम् एव तद्-असाधारणम् इत्य् अप्य् अत एव परास्तम्, भगवतो वात्सल्य-कारुण्याद्य्-अभावे केवल-स्वातन्त्र्ये च सति निष्करुण-स्वातन्त्र्यस्य बाधकत्वेन समाश्रयणीयत्वं दूरोत्सारितं स्यात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+If it is said that, because of their unity of feeling, there is no obstruction of the effect of her grace and thus no fruitlessness and the like, what contradiction is there in accepting the unrestricted independence established by the authorities? If it is said that there is contradiction with her nature of dependence, does this mean a nature of dependence accompanied by absence of independence, or mere dependence? Not the first, because the qualifier is unestablished, Lakṣmī's independence being established by many authorities.
+</details>
+
+<details><summary>मूलम्</summary>
+
+नारीणाम् उत्तमाया देव्या भगवत्-पारार्थ्य-स्वाभावात् तद्-अनुरूपं वात्सल्य-कारुण्यादि-गुण-जातम् एव तद्-असाधारणम् इत्य् अप्य् अत एव परास्तम्, भगवतो वात्सल्य-कारुण्याद्य्-अभावे केवल-स्वातन्त्र्ये च सति निष्करुण-स्वातन्त्र्यस्य बाधकत्वेन समाश्रयणीयत्वं दूरोत्सारितं स्यात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+केवल-कारुण्यादिमत्त्वे अस्वतन्त्र-कारुण्यस्य अकार्य-करत्वेन वैयर्थ्यं खेदावहत्वं च स्यात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Not the second, since independence and dependence are contradictory only when they concern the same relation [conjectural interpretation of əवपयर्थयैüय]; where they differ there is no contradiction.
+</details>
+
+<details><summary>मूलम्</summary>
+
+केवल-कारुण्यादिमत्त्वे अस्वतन्त्र-कारुण्यस्य अकार्य-करत्वेन वैयर्थ्यं खेदावहत्वं च स्यात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+ऐकरस्यात् तत्-कृपा-कार्य-विघातो नास्तीति  
+न वैय्यर्थ्यादिकम् इति चेत्, तर्हि प्रमाण-सिद्ध-निरङ्कुश-स्वातन्त्र्याङ्गीकारे को विरोधः ?
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+The statement made to avoid this defect, with a supporting citation, that although both possess both sets of qualities, they are divided by their predominance as indicators of the distinction of essential natures, is likewise inappropriate [read तदयुüतम् for तद्युüतम्].
+</details>
+
+<details><summary>मूलम्</summary>
+
+ऐकरस्यात् तत्-कृपा-कार्य-विघातो नास्तीति  
+न वैय्यर्थ्यादिकम् इति चेत्, तर्हि प्रमाण-सिद्ध-निरङ्कुश-स्वातन्त्र्याङ्गीकारे को विरोधः ?
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+। पारतन्त्र्य-स्वभाव-विरोध इति चेत्, स च किं स्वातन्त्र्य-शून्यत्वे सति  
+परतन्त्र-स्वभावः, पारतन्त्र्य-मात्रं वा ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Even if existing for her husband is distinctive of Lakṣmī and can indicate the distinction of essential natures, the other qualities cannot indicate that distinction, since they are understood to be common to both from the following and similar passages:
+
+“मृदुदर्थयालुमर्थधुरɠस्Hरस्सरस्समः” — Gentle, compassionate, sweet, firm, delightful and impartial [the Lord].
+</details>
+
+<details><summary>मूलम्</summary>
+
+। पारतन्त्र्य-स्वभाव-विरोध इति चेत्, स च किं स्वातन्त्र्य-शून्यत्वे सति  
+परतन्त्र-स्वभावः, पारतन्त्र्य-मात्रं वा ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नाद्यः, लक्ष्मी-स्वातन्त्र्यस्य बहु-प्रमाण-सिद्धतया विशेषणासिद्धेः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+“अहं रुद्राय धनुराननोɚम ब्रह्मɘद्वषे शिरवे हन्तवा उ” — I stretch the bow for Rudra, for the arrow to slay the hater of Brahman [read आतनोɚम].
+</details>
+
+<details><summary>मूलम्</summary>
+
+नाद्यः, लक्ष्मी-स्वातन्त्र्यस्य बहु-प्रमाण-सिद्धतया विशेषणासिद्धेः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+न द्वितीयः, स्वातन्त्र्य-पारतन्त्र्ययोर् विषयैक्य एव विरोधेन विषय-भेदे विरोधाभावात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+I invoke here that Śrī, approachable through fragrance, unassailable, ever nourished, rich in fertility, sovereign of all beings.
+</details>
+
+<details><summary>मूलम्</summary>
+
+न द्वितीयः, स्वातन्त्र्य-पारतन्त्र्ययोर् विषयैक्य एव विरोधेन विषय-भेदे विरोधाभावात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यच् चैतत्-दोष-भिया उभयोर् उभयान्वये ऽपि स्वरूप-भेद-सूचकत्व-प्राचुर्येणैवम् विभज्यत इत्य्-आदिना ससंवादम् उक्तम्, तद् अयुक्तं, पति-पारार्थ्यस्य लक्ष्म्य्-असाधारणत्वेन स्वरूप-भेद-सूचकत्व-सम्भवे ऽपि इतरेषां "मृदुर् दयालुर् मधुरस् स्थिरस् समः", "अहं [[P78]] रुद्राय धनुर् आतनोमि ब्रह्म-द्विषे शरवे हन्तवा उ”, “गन्ध-द्वारां दुराधर्षां नित्य-पुष्टां करीषिणीम् ।  
 ईश्वरीम् सर्व-भूतानां तम् इहोपह्वये श्रियम्" इत्य्-आदिभिर् उभय-साधारण्यावगमेन स्वरूप-भेद-सूचकत्वा सम्भवात्, संवादतयोक्त-श्लोकस्य भगवत्य् अपरवशता-शत्रु-शमन-स्थिरत्वादीन् पुंस्त्वे सति  
 सुलभतया लोके दृष्टान् त्वयि च म्रदिम-पति-पारार्थ्य-करुणा-क्षमादीन् स्त्रीत्वे सति  
 सुलभतया लोके दृष्टान् प्रकाशितान् कृत्वा स्थिरत्वादीन् विद्यमानान् अप्य् आच्छाद्य  
@@ -1747,6 +5666,34 @@ Swami's taniyan is as follows—
 कौस्तुभ-वैजयन्ती-समभिव्याहारेण च पञ्चायुधादेर् अपि प्रतिभट-निरास-परिकरत्वाकारेणाप्रतीतेः, लक्ष्म्य्-असाधारण-भूषणानां भगवद्-भोग्यत्ववत् कौस्तुभादेः भगवद्-असाधारण्ये ऽपि लक्ष्मी-भोग्यत्वाविरोधेन स्वतः-सिद्ध-भगवद्-एक-धार्यत्वस्य भार-खेद-परिहरणेच्छा-हेतुकत्वोत्प्रेक्षण-परत्वाच् च उपायत्वे  
 भगवद्-असाधारण्य-प्रतिपादन-परत्वाभावान् न संवादत्वम् ।  
 प्रणत-रक्षा-विलम्बासहत्वस्य लक्ष्म्याम् अपि सत्त्वेन सदा पञ्चायुध-धारण-हेतुत्वा सम्भवात् गायत्र्यादि-रूप-भेदेषु तस्या अपि तद्-धारणस्य प्रमाण-सिद्धत्वात् भगवद्-असाधारणत्वम् अनुपपन्नं च, “स्वयम् एव” इत्य् अवधारणस्यैतत्-रूपाभिप्रायत्वात् न विरोधः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+The verse quoted as supporting the distinction means rather this: having manifested in the Lord independence from others, the subduing of enemies, firmness and the like, which are seen in the world as readily associated with manhood, and having manifested in you gentleness, existence for your husband, compassion, forgiveness and the like, which are seen in the world as readily associated with womanhood, while concealing such qualities as firmness even though they are present, there exists the distinction consisting in intercession and its absence, for enjoyment, that is, for the experience of bliss together with those who resort to you. This meaning is compatible with authority and tradition. Since it does not intend the absence of the qualities conducive to being the means, it does not support that claim.
+
+The verse beginning “सामान्यभोग्यमəप” (although an object of enjoyment common to both), cited to support the argument that because the five weapons and the like, instruments for removing adversaries, are distinctive of the Lord, his being the means in the form of removing obstacles is also distinctive, does not support that claim either. From the word bhogya (object of enjoyment), and from the weapons being mentioned together with the Kaustubha and Vaijayantī, the five weapons and the like are not understood here in their capacity as instruments for removing adversaries. Just as ornaments distinctive of Lakṣmī are objects of enjoyment for the Lord, there is no contradiction in the Kaustubha and the like being objects of Lakṣmī's enjoyment despite being distinctive of the Lord. The verse intends the poetic supposition that the Lord's naturally established wearing of them alone is due to his desire to spare her the fatigue of their weight. It does not intend to establish exclusivity of the Lord's being the means and hence is not a supporting citation. Further, inability to tolerate delay in protecting those who bow is present in Lakṣmī too [read अəवलम्बासहत्व or əवलम्बासहत्व], and so cannot account for the Lord's alone always bearing the five weapons. Her bearing them in distinct forms such as Gāyatrī is established by authority, so their being distinctive of the Lord is untenable. There is no contradiction with the restriction svayam eva (he himself alone), because it concerns this particular form.
+</details>
+
+<details><summary>मूलम्</summary>
+
+यच् चैतत्-दोष-भिया उभयोर् उभयान्वये ऽपि स्वरूप-भेद-सूचकत्व-प्राचुर्येणैवम् विभज्यत इत्य्-आदिना ससंवादम् उक्तम्, तद् अयुक्तं, पति-पारार्थ्यस्य लक्ष्म्य्-असाधारणत्वेन स्वरूप-भेद-सूचकत्व-सम्भवे ऽपि इतरेषां "मृदुर् दयालुर् मधुरस् स्थिरस् समः", "अहं [[P78]] रुद्राय धनुर् आतनोमि ब्रह्म-द्विषे शरवे हन्तवा उ”, “गन्ध-द्वारां दुराधर्षां नित्य-पुष्टां करीषिणीम् ।  
+ईश्वरीम् सर्व-भूतानां तम् इहोपह्वये श्रियम्" इत्य्-आदिभिर् उभय-साधारण्यावगमेन स्वरूप-भेद-सूचकत्वा सम्भवात्, संवादतयोक्त-श्लोकस्य भगवत्य् अपरवशता-शत्रु-शमन-स्थिरत्वादीन् पुंस्त्वे सति  
+सुलभतया लोके दृष्टान् त्वयि च म्रदिम-पति-पारार्थ्य-करुणा-क्षमादीन् स्त्रीत्वे सति  
+सुलभतया लोके दृष्टान् प्रकाशितान् कृत्वा स्थिरत्वादीन् विद्यमानान् अप्य् आच्छाद्य  
+भोक्तुं स्वाश्रितैस् सहानन्दानुभवाय  
+पुरुषकारत्व-तद्-अभाव-रूप-भिदा संवादिता  
+इत्य्-अर्थ-परतया प्रमाण-सम्प्रदायोपपत्त्या  
+उपायत्वोपयुक्त-गुणाभाव-परत्वाभावान् न संवादत्वम्, पञ्चायुधादेर् भगवद्-असाधारण्येन प्रतिभट-निरास-परिकर-विरोधि-निवर्तकत्व-रूपोपायत्वस्यापि तद्-असाधारण्यम् इत्य् अर्थे  
+संवादतयोक्तस्य "सामान्य-भोग्यम् अपि" इत्य्-आदि-श्लोकस्य "भोग्यम्" इत्य् उक्त्या  
+कौस्तुभ-वैजयन्ती-समभिव्याहारेण च पञ्चायुधादेर् अपि प्रतिभट-निरास-परिकरत्वाकारेणाप्रतीतेः, लक्ष्म्य्-असाधारण-भूषणानां भगवद्-भोग्यत्ववत् कौस्तुभादेः भगवद्-असाधारण्ये ऽपि लक्ष्मी-भोग्यत्वाविरोधेन स्वतः-सिद्ध-भगवद्-एक-धार्यत्वस्य भार-खेद-परिहरणेच्छा-हेतुकत्वोत्प्रेक्षण-परत्वाच् च उपायत्वे  
+भगवद्-असाधारण्य-प्रतिपादन-परत्वाभावान् न संवादत्वम् ।  
+प्रणत-रक्षा-विलम्बासहत्वस्य लक्ष्म्याम् अपि सत्त्वेन सदा पञ्चायुध-धारण-हेतुत्वा सम्भवात् गायत्र्यादि-रूप-भेदेषु तस्या अपि तद्-धारणस्य प्रमाण-सिद्धत्वात् भगवद्-असाधारणत्वम् अनुपपन्नं च, “स्वयम् एव” इत्य् अवधारणस्यैतत्-रूपाभिप्रायत्वात् न विरोधः ।
+</details>
+
+<details><summary>लक्ष्मी-कटाक्षम् (श्रीवत्साङ्काचार्यः)</summary>
 
 (ल.क) केळ्विः "यः पूर्व्याय वेधसे नवीयसे सुमज्जानये विष्णवे ददाशति" ऎऩ्गिऱ मन्त्रम् श्रीविष्णुवे सर्वशेषि - कुऱिप्पाग श्रीलक्ष्मिक्कुम् अवरे शेषी - ऎऩ्ऱु तॆरिविक्किऱदु. आगवे ऎम्बॆरुमाऩे सर्वाधिकशेषी ऎऩ्बदु सिद्धिक्किऱदे - ऎऩ्ऱु. [[P79]]
 
@@ -1756,31 +5703,7 @@ Swami's taniyan is as follows—
 
 पत्नी ऎऩ्ऱ सॊल् 'पत्युर्नो यज्ञसंयोगे' (4-1-33) ऎऩ्ऱ सूत्रत्ताल् उरुवाऩदु. वेळ्वियिल् तॊडर्बुडैय प्रदाऩमाऩ (मुदल्) मऩैवियैये पत्ऩी ऎऩ्बर्. ऎम्बॆरुमाऩ् अभयं सर्वभूतेभ्यो ददामि, एतद् व्रतं मम [ऎल्ला भूतङ्गळुक्कुम् (अल्लदु ऎल्लाभूतङ्गळिडमिरुन्दुम्) नाऩ् (भगवाऩ् श्रीरामऩ्) अभयम् अळिक्किऱेऩ्. इदै ऒरु व्रतमाग नाऩ् कॊण्डुळ्ळेऩ्.] ऎऩ्ऱु ऎम्बॆरुमाऩ् [[P80]]
 
-लक्ष्युपायत्वदीपः
-
-अरुळिय सरणागतसम्रक्षणम् ऎऩ्ऱ वेळ्वियिल् ऎम्बॆरुमाऩुडऩ् तीक्षै पॆऱ्ऱवळैप् पोऩ्ऱुळ्ळवळ् पॆरियबिराट्टियार्. इवळे मुख्यपत्नी. मऱ्ऱैयोर् अप्रधाऩैगळ्. इदऩै याभिस्त्वं स्तनबाहुदृष्टिभिरिव स्वाभिः प्रियं श्लाघसे ऎऩ्ऱु श्रीपराशरभट्टर् काट्टियरुळिऩार्. कणवऩुम् मऩैवियुम् सेर्न्दिरुक्कुम्बोदु - मऩैवियिऩ् कैगळ्, कॊङ्गैगळ्, पार्वैगळ् ऎल्लामुम् कणवऩुडऩ् इणैन्दे इरुक्कुम्. ऎम्बॆरुमाऩुक्कु श्रीदेवियैप् पोऩ्ऱु भूमि-नीळादिगळाऩ पलर् देविमार् इरुप्पिऩुम्, अवर्गळुम् पॆरियबिराट्टियुम् पिणङ्गिऩ्ऱि कणवऩुडऩ् इऴैप्पदै इप्पडि श्रीभट्टर् काट्टियरुळिऩार्. परस्परम् विरोधमो, उलगिऩर् पोऩ्ऱु सक्कळत्तिच् सण्डैयो इल्लै - ऎऩ्बदै इप्पडि निदर्शऩत्तुडऩ् विळक्कियरुळिऩार्. पत्नी ऎऩ्गिऱ आत्मा ऎडुत्तुक्कॊण्ड उरुविल् स्तऩ-बाहु-दृष्टिगळ् ऎप्पडि अवयवङ्गळायिरुन्दु - भर्तृभोगत्तिऩ्बोदु ताङ्गळुम् मगिऴ्वॆय्दुगिऩ्ऱऩवो - अप्पडिये इङ्गुमॆऩ्ऱु तात्पर्यम्. इप्पडियिरुप्पदु दिव्यदम्पतिनिष्ठशेषित्वविरोध इल्लै. सर्वाधिकं शेषित्वं ऎऩ्ऱालुम्, उभयाधिष्ठानं च एकं शेषित्वम् ऎऩ्ऱबडियाऩदु इङ्गुम् सुमजानिपदत्ताल् काट्टप्पट्टदु. यः पूर्व्याय वेधसे ऎऩ्ऱ मन्त्रत्तिल् वरुम् चतुर्थीविभक्तिक्कु लक्ष्मीप्रभृतिसर्वशेषित्वन्ताऩ् तॆरिविक्कप्पडुगिऱदु - ऎऩ्बदु तगादु - सुमजानये ऎऩ्ऱ सॊल्लाल् अदैत्तऩियागक् कूऱियायिऱ्ऱे! आगवे ऎल्लावुलगुक्कुम् कारणमायिरुप्पदु, ऎल्लोरैयुम् पादुगाप्पदु, ऎल्लोरुक्कुम् शेषियाय् इरुप्पदु ऎऩ्बऩ मूलमन्त्रादिगळिल् तॆरिविक्कप्पट्टऩ.
-
-इन्द स्वातन्त्र्यम् -
-
-81
-
-अरुळिय सरणागतसम्रक्षणम् ऎऩ्ऱ वेळ्वियिल् ऎम्बॆरुमाऩुडऩ् तीक्षै पॆऱ्ऱवळैप् पोऩ्ऱुळ्ळवळ् पॆरियबिराट्टियार्. इवळे मुख्यपत्नी. मऱ्ऱैयोर् अप्रधाऩैगळ्. इदऩै याभिस्त्वं स्तनबाहुदृष्टिभिरिव स्वाभिः प्रियं श्लाघसे ऎऩ्ऱु श्रीपराशरभट्टर् काट्टियरुळिऩार्. कणवऩुम् मऩैवियुम् सेर्न्दिरुक्कुम्बोदु - मऩैवियिऩ् कैगळ्, कॊङ्गैगळ्, पार्वैगळ् ऎल्लामुम् कणवऩुडऩ् इणैन्दे इरुक्कुम्. ऎम्बॆरुमाऩुक्कु श्रीदेवियैप् पोऩ्ऱु भूमि-नीळादिगळाऩ पलर् देविमार् इरुप्पिऩुम्, अवर्गळुम् पॆरियबिराट्टियुम् पिणङ्गिऩ्ऱि कणवऩुडऩ् इऴैप्पदै इप्पडि श्रीभट्टर् काट्टियरुळिऩार्. परस्परम् विरोधमो, उलगिऩर् पोऩ्ऱु सक्कळत्तिच् सण्डैयो इल्लै - ऎऩ्बदै इप्पडि निदर्शऩत्तुडऩ् विळक्कियरुळिऩार्. पत्नी ऎऩ्गिऱ आत्मा ऎडुत्तुक्कॊण्ड उरुविल् स्तऩ-बाहु-दृष्टिगळ् ऎप्पडि अवयवङ्गळायिरुन्दु - भर्तृभोगत्तिऩ्बोदु ताङ्गळुम् मगिऴ्वॆय्दुगिऩ्ऱऩवो - अप्पडिये इङ्गुमॆऩ्ऱु तात्पर्यम्. इप्पडियिरुप्पदु दिव्यदम्पतिनिष्ठशेषित्वविरोध इल्लै. सर्वाधिकं शेषित्वं ऎऩ्ऱालुम्, उभयाधिष्ठानं च एकं शेषित्वम् ऎऩ्ऱबडियाऩदु इङ्गुम् सुमजानिपदत्ताल् काट्टप्पट्टदु. यः पूर्व्याय वेधसे ऎऩ्ऱ मन्त्रत्तिल् वरुम् चतुर्थीविभक्तिक्कु लक्ष्मीप्रभृतिसर्वशेषित्वन्ताऩ् तॆरिविक्कप्पडुगिऱदु - ऎऩ्बदु तगादु - सुमजानये ऎऩ्ऱ सॊल्लाल् अदैत्तऩियागक् कूऱियायिऱ्ऱे! आगवे ऎल्लावुलगुक्कुम् कारणमायिरुप्पदु, ऎल्लोरैयुम् पादुगाप्पदु, ऎल्लोरुक्कुम् शेषियाय् इरुप्पदु ऎऩ्बऩ मूलमन्त्रादिगळिल् तॆरिविक्कप्पट्टऩ.
-
-इन्द स्वातन्त्र्यम् -
-
-81
-
-अरुळिय सरणागतसम्रक्षणम् ऎऩ्ऱ वेळ्वियिल् ऎम्बॆरुमाऩुडऩ् तीक्षै पॆऱ्ऱवळैप् पोऩ्ऱुळ्ळवळ् पॆरियबिराट्टियार्. इवळे मुख्यपत्नी. मऱ्ऱैयोर् अप्रधाऩैगळ्. इदऩै याभिस्त्वं स्तनबाहुदृष्टिभिरिव स्वाभिः प्रियं श्लाघसे ऎऩ्ऱु श्रीपराशरभट्टर् काट्टियरुळिऩार्. कणवऩुम् मऩैवियुम् सेर्न्दिरुक्कुम्बोदु - मऩैवियिऩ् कैगळ्, कॊङ्गैगळ्, पार्वैगळ् ऎल्लामुम् कणवऩुडऩ् इणैन्दे इरुक्कुम्. ऎम्बॆरुमाऩुक्कु श्रीदेवियैप् पोऩ्ऱु भूमि-नीळादिगळाऩ पलर् देविमार् इरुप्पिऩुम्, अवर्गळुम् पॆरियबिराट्टियुम् पिणङ्गिऩ्ऱि कणवऩुडऩ् इऴैप्पदै इप्पडि श्रीभट्टर् काट्टियरुळिऩार्. परस्परम् विरोधमो, उलगिऩर् पोऩ्ऱु सक्कळत्तिच् सण्डैयो इल्लै - ऎऩ्बदै इप्पडि निदर्शऩत्तुडऩ् विळक्कियरुळिऩार्. पत्नी ऎऩ्गिऱ आत्मा ऎडुत्तुक्कॊण्ड उरुविल् स्तऩ-बाहु-दृष्टिगळ् ऎप्पडि अवयवङ्गळायिरुन्दु - भर्तृभोगत्तिऩ्बोदु ताङ्गळुम् मगिऴ्वॆय्दुगिऩ्ऱऩवो - अप्पडिये इङ्गुमॆऩ्ऱु तात्पर्यम्. इप्पडियिरुप्पदु दिव्यदम्पतिनिष्ठशेषित्वविरोध इल्लै. सर्वाधिकं शेषित्वं ऎऩ्ऱालुम्, उभयाधिष्ठानं च एकं शेषित्वम् ऎऩ्ऱबडियाऩदु इङ्गुम् सुमजानिपदत्ताल् काट्टप्पट्टदु. यः पूर्व्याय वेधसे ऎऩ्ऱ मन्त्रत्तिल् वरुम् चतुर्थीविभक्तिक्कु लक्ष्मीप्रभृतिसर्वशेषित्वन्ताऩ् तॆरिविक्कप्पडुगिऱदु - ऎऩ्बदु तगादु - सुमजानये ऎऩ्ऱ सॊल्लाल् अदैत्तऩियागक् कूऱियायिऱ्ऱे! आगवे ऎल्लावुलगुक्कुम् कारणमायिरुप्पदु, ऎल्लोरैयुम् पादुगाप्पदु, ऎल्लोरुक्कुम् शेषियाय् इरुप्पदु ऎऩ्बऩ मूलमन्त्रादिगळिल् तॆरिविक्कप्पट्टऩ.
-
-इन्द स्वातन्त्र्यम् -
-
-81
-
-अरुळिय सरणागतसम्रक्षणम् ऎऩ्ऱ वेळ्वियिल् ऎम्बॆरुमाऩुडऩ् तीक्षै पॆऱ्ऱवळैप् पोऩ्ऱुळ्ळवळ् पॆरियबिराट्टियार्. इवळे मुख्यपत्नी. मऱ्ऱैयोर् अप्रधाऩैगळ्. इदऩै याभिस्त्वं स्तनबाहुदृष्टिभिरिव स्वाभिः प्रियं श्लाघसे ऎऩ्ऱु श्रीपराशरभट्टर् काट्टियरुळिऩार्. कणवऩुम् मऩैवियुम् सेर्न्दिरुक्कुम्बोदु - मऩैवियिऩ् कैगळ्, कॊङ्गैगळ्, पार्वैगळ् ऎल्लामुम् कणवऩुडऩ् इणैन्दे इरुक्कुम्. ऎम्बॆरुमाऩुक्कु श्रीदेवियैप् पोऩ्ऱु भूमि-नीळादिगळाऩ पलर् देविमार् इरुप्पिऩुम्, अवर्गळुम् पॆरियबिराट्टियुम् पिणङ्गिऩ्ऱि कणवऩुडऩ् इऴैप्पदै इप्पडि श्रीभट्टर् काट्टियरुळिऩार्. परस्परम् विरोधमो, उलगिऩर् पोऩ्ऱु सक्कळत्तिच् सण्डैयो इल्लै - ऎऩ्बदै इप्पडि निदर्शऩत्तुडऩ् विळक्कियरुळिऩार्. पत्नी ऎऩ्गिऱ आत्मा ऎडुत्तुक्कॊण्ड उरुविल् स्तऩ-बाहु-दृष्टिगळ् ऎप्पडि अवयवङ्गळायिरुन्दु - भर्तृभोगत्तिऩ्बोदु ताङ्गळुम् मगिऴ्वॆय्दुगिऩ्ऱऩवो - अप्पडिये इङ्गुमॆऩ्ऱु तात्पर्यम्. इप्पडियिरुप्पदु दिव्यदम्पतिनिष्ठशेषित्वविरोध इल्लै. सर्वाधिकं शेषित्वं ऎऩ्ऱालुम्, उभयाधिष्ठानं च एकं शेषित्वम् ऎऩ्ऱबडियाऩदु इङ्गुम् सुमजानिपदत्ताल् काट्टप्पट्टदु. यः पूर्व्याय वेधसे ऎऩ्ऱ मन्त्रत्तिल् वरुम् चतुर्थीविभक्तिक्कु लक्ष्मीप्रभृतिसर्वशेषित्वन्ताऩ् तॆरिविक्कप्पडुगिऱदु - ऎऩ्बदु तगादु - सुमजानये ऎऩ्ऱ सॊल्लाल् अदैत्तऩियागक् कूऱियायिऱ्ऱे! आगवे ऎल्लावुलगुक्कुम् कारणमायिरुप्पदु, ऎल्लोरैयुम् पादुगाप्पदु, ऎल्लोरुक्कुम् शेषियाय् इरुप्पदु ऎऩ्बऩ मूलमन्त्रादिगळिल् तॆरिविक्कप्पट्टऩ.
-
-इन्द स्वातन्त्र्यम् -
-
-81
+अरुळिय सरणागतसम्रक्षणम् ऎऩ्ऱ वेळ्वियिल् ऎम्बॆरुमाऩुडऩ् तीक्षै पॆऱ्ऱवळैप् पोऩ्ऱुळ्ळवळ् पॆरियबिराट्टियार्. इवळे मुख्यपत्नी. मऱ्ऱैयोर् अप्रदाऩैगळ्. इदऩै याभिस्त्वं स्तनबाहुदृष्टिभिरिव स्वाभिः प्रियं श्लाघसे ऎऩ्ऱु श्रीपराशरभट्टर् काट्टियरुळिऩार्. कणवऩुम् मऩैवियुम् सेर्न्दिरुक्कुम्बोदु - मऩैवियिऩ् कैगळ्, कॊङ्गैगळ्, पार्वैगळ् ऎल्लामुम् कणवऩुडऩ् इणैन्दे इरुक्कुम्. ऎम्बॆरुमाऩुक्कु श्रीदेवियैप् पोऩ्ऱु भूमि-नीळादिगळाऩ पलर् तेविमार् इरुप्पिऩुम्, अवर्गळुम् पॆरियबिराट्टियुम् पिणङ्गिऩ्ऱि कणवऩुडऩ् इऴैप्पदै इप्पडि श्रीभट्टर् काट्टियरुळिऩार्. परस्परम् विरोधमो, उलगिऩर् पोऩ्ऱु सक्कळत्तिच् सण्डैयो इल्लै - ऎऩ्बदै इप्पडि निदर्शऩत्तुडऩ् विळक्कियरुळिऩार्. पत्नी ऎऩ्गिऱ आत्मा ऎडुत्तुक्कॊण्ड उरुविल् स्तऩ-बाहु-दृष्टिगळ् ऎप्पडि अवयवङ्गळायिरुन्दु - भर्तृभोगत्तिऩ्बोदु ताङ्गळुम् मगिऴ्वॆय्दुगिऩ्ऱऩवो - अप्पडिये इङ्गुमॆऩ्ऱु तात्पर्यम्. इप्पडियिरुप्पदु दिव्यदम्पतिनिष्ठशेषित्वविरोध इल्लै. सर्वाधिकं शेषित्वं ऎऩ्ऱालुम्, उभयाधिष्ठानं च एकं शेषित्वम् ऎऩ्ऱबडियाऩदु इङ्गुम् सुमजानिपदत्ताल् काट्टप्पट्टदु. यः पूर्व्याय वेधसे ऎऩ्ऱ मन्त्रत्तिल् वरुम् चतुर्थीविभक्तिक्कु लक्ष्मीप्रभृतिसर्वशेषित्वम्ताऩ् तॆरिविक्कप्पडुगिऱदु - ऎऩ्बदु तगादु - सुमजानये ऎऩ्ऱ सॊल्लाल् अदैत्तऩियागक् कूऱियायिऱ्ऱे! आगवे ऎल्लावुलगुक्कुम् कारणमायिरुप्पदु, ऎल्लोरैयुम् पादुगाप्पदु, ऎल्लोरुक्कुम् शेषियाय् इरुप्पदु ऎऩ्बऩ मूलमन्त्रादिगळिल् तॆरिविक्कप्पट्टऩ.
 
 इन्द स्वातन्त्र्यम् – [[P81]]
 
@@ -1799,7 +5722,7 @@ Swami's taniyan is as follows—
 
 \[उलगैप् पडैक्कुम् ऎऩक्कु तुळियुम् कळैप्पु मुदलाऩवैयिल्लै. इदैये पलम् ऎऩ्बर्\]
 
-> "() q 44॥"
+> “अव्याहतिर् यद् उद्यन्त्या तथै(दै)श्वर्यं परं मम ॥”
 
 \[ऒरु सॆयलैच् सॆय्युम् पोदु तडैयऱ्ऱिरुप्पदे ऐश्वर्यम् ऎऩप्पडुम्\]
 
@@ -1817,95 +5740,19 @@ Swami's taniyan is as follows—
 
 \[इव्विदम् ऐन्दु कुणङ्गळ् इङ्गु कूऱप्पट्टऩ. इवै ज्ञाऩम् = अऱिवु ऎऩ्बदिल् उळ् अडङ्गिय विरिवुगळागुम्. इन्द ऐवगै कुणङ्गळैयुम् ऎप्पोदुम् उडैयवळ् पिराट्टि, ऎम्बॆरुमाऩैप् पोऩ्ऱ धर्मङ्गळिल् ऎदुवुम् कुऱैवऱ्ऱवळ्.\]
 
-"वेरिमाऱाद पूमेलिरुप्पाळ् विऩै तीर्क्कुमे” \[तिरुवाय्मॊऴि 4-5-11: नऱुमणम् ऎप्पोदुम् तुळियुम् कुऱैयाद तामरै पूविऩ् मेल् ऎऴुन्दरुळियिरुक्कुम् पॆरियबिराट्टियार् नम् तीविऩैगळैप् पोक्कियरुळ्वाळ्.\]
+> "वेरिमाऱाद पूमेलिरुप्पाळ् विऩै तीर्क्कुमे”
+
+\[तिरुवाय्मॊऴि 4-5-11: नऱुमणम् ऎप्पोदुम् तुळियुम् कुऱैयाद तामरै पूविऩ् मेल् ऎऴुन्दरुळियिरुक्कुम् पॆरियबिराट्टियार् नम् तीविऩैगळैप् पोक्कियरुळ्वाळ्.\]
 
 > “अलम् एषा परित्रातुं राक्षस्यो महतो भयात्”
 
 \[सुन्दरगाण्डम्: श्रीरामबिराऩिडमिरुन्दु एऱ्पडप्पोगुम् पडुबयङ्गरत्तिलिरुन्दु नम्मै पादुगाक्क इन्द श्रीसीदाबिराट्टि समर्त्तैयाऩवळ् त्रिजडैयिऩ् कूऱ्ऱु.\]
 
+> “संसारार्णवतारिणीम्”
+
 \[कास्यब स्मृतिः संसारमागिय कडलिलिरुन्दु नम्मैक् करैयेऱ्ऱ इन्द पिराट्टि वल्लवळ्.\]
 
-लक्ष्मीउपायत्वदीपः
-
-[ऒरु चॆयलैच् चॆय्य मऱ्ऱॊऩ्ऱिऩ् ऒत्तुऴैप्पै ऩाऩ् ऎदिर्पार्प्पदिल्लै. इदैये तेजस् ऎऩ्बर् आऩ्ऱोर्गळ्]
-
-"इति पञ्च गुणा एते ज्ञानस्य स्फूर्तयो मताः।
-तस्यानपायिनी शक्तिः देवी तद्धर्मधर्मिणी॥"
-[इ्व्वगै ऐन्दु गुणङ्गळ् इङ्गु कूऱप्पट्टऩ. इवै ज्ञानम् = अऱिवु ऎऩ्बदिल् उळ् अडङ्गिय विशेषमागुम्. इन्द ऐवगै गुणङ्गळैयुम् ऎप्पोदुम् उदैयावळ् पिराट्टि, ऎम्बॆरुमाऩैप् पोऩ्ऱ तिऱऩ्गळिल् ऎदुवुम् कुऱैवऱ्ऱवळ्.]
-
-"वेळिमन्ऱागु युदेविहरुप्पाऩ् विऩै तीर्क्कुमे"
-[तिरुवाय्मॊऴि 4-5-11: तिरुमगळ् ऎप्पोदुम् तङ्गियुम् कुऱैयाद तामरै पूविऩ् मेल् ऎऴुन्दरुळियिरुक्कुम् पॆरियपिराट्टियार् - ऩम् तीविऩैगळैप् पोक्कुबवळ्.]
-
-"अलमेषा परित्रातुं राक्षस्यो महतो भयात्"
-[श्रीसुन्दरकाण्डम्: श्रीरामपिराणिडमिरुन्दु एऱ्पडप्पोगुम् पयङ्गरत्तिलिरुन्दु ऩम्मै पादुगाक्क इन्द श्रीसीतापिराट्टि समर्थयाऩावळ् - तिऱमुडैयॊळ् ऎऩ्ऱु.]
-
-"संसारार्णवतारिणीम्"
-[काश्यपस्मृतिः: संसारमागिय कडलिलिरुन्दु ऩम्मै करैयेऱ्ऱ इन्द पिराट्टि वल्लवळ्.]
-
-"आत्मविद्या च देवि! त्वं विमुक्तिफलदायिनी"
-[श्रीविष्णुपुराणम्: परमात्मावै अडैविक्कुम् विद्यावाग देवि (पिराट्टि) इरुन्दु ऎङ्गळुक्कु मोक्षम् ऎऩ्ऱि फलत्तै अरुळ्बवळ् अऩ्ऱो!]
-
-83
-
-[ऒरु चॆयलैच् चॆय्य मऱ्ऱॊऩ्ऱिऩ् ऒत्तुऴैप्पै ऩाऩ् ऎदिर्पार्प्पदिल्लै. इदैये तेजस् ऎऩ्बर् आऩ्ऱोर्गळ्]
-
-"इति पञ्च गुणा एते ज्ञानस्य स्फूर्तयो मताः।
-तस्यानपायिनी शक्तिः देवी तद्धर्मधर्मिणी॥"
-[इ्व्वगै ऐन्दु गुणङ्गळ् इङ्गु कूऱप्पट्टऩ. इवै ज्ञानम् = अऱिवु ऎऩ्बदिल् उळ् अडङ्गिय विशेषमागुम्. इन्द ऐवगै गुणङ्गळैयुम् ऎप्पोदुम् उदैयावळ् पिराट्टि, ऎम्बॆरुमाऩैप् पोऩ्ऱ तिऱऩ्गळिल् ऎदुवुम् कुऱैवऱ्ऱवळ्.]
-
-"वेळिमन्ऱागु युदेविहरुप्पाऩ् विऩै तीर्क्कुमे"
-[तिरुवाय्मॊऴि 4-5-11: तिरुमगळ् ऎप्पोदुम् तङ्गियुम् कुऱैयाद तामरै पूविऩ् मेल् ऎऴुन्दरुळियिरुक्कुम् पॆरियपिराट्टियार् - ऩम् तीविऩैगळैप् पोक्कुबवळ्.]
-
-"अलमेषा परित्रातुं राक्षस्यो महतो भयात्"
-[श्रीसुन्दरकाण्डम्: श्रीरामपिराणिडमिरुन्दु एऱ्पडप्पोगुम् पयङ्गरत्तिलिरुन्दु ऩम्मै पादुगाक्क इन्द श्रीसीतापिराट्टि समर्थयाऩावळ् - तिऱमुडैयॊळ् ऎऩ्ऱु.]
-
-"संसारार्णवतारिणीम्"
-[काश्यपस्मृतिः: संसारमागिय कडलिलिरुन्दु ऩम्मै करैयेऱ्ऱ इन्द पिराट्टि वल्लवळ्.]
-
-"आत्मविद्या च देवि! त्वं विमुक्तिफलदायिनी"
-[श्रीविष्णुपुराणम्: परमात्मावै अडैविक्कुम् विद्यावाग देवि (पिराट्टि) इरुन्दु ऎङ्गळुक्कु मोक्षम् ऎऩ्ऱि फलत्तै अरुळ्बवळ् अऩ्ऱो!]
-
-83
-
-[ऒरु चॆयलैच् चॆय्य मऱ्ऱॊऩ्ऱिऩ् ऒत्तुऴैप्पै ऩाऩ् ऎदिर्पार्प्पदिल्लै. इदैये तेजस् ऎऩ्बर् आऩ्ऱोर्गळ्]
-
-"इति पञ्च गुणा एते ज्ञानस्य स्फूर्तयो मताः।
-तस्यानपायिनी शक्तिः देवी तद्धर्मधर्मिणी॥"
-[इ्व्वगै ऐन्दु गुणङ्गळ् इङ्गु कूऱप्पट्टऩ. इवै ज्ञानम् = अऱिवु ऎऩ्बदिल् उळ् अडङ्गिय विशेषमागुम्. इन्द ऐवगै गुणङ्गळैयुम् ऎप्पोदुम् उदैयावळ् पिराट्टि, ऎम्बॆरुमाऩैप् पोऩ्ऱ तिऱऩ्गळिल् ऎदुवुम् कुऱैवऱ्ऱवळ्.]
-
-"वेळिमन्ऱागु युदेविहरुप्पाऩ् विऩै तीर्क्कुमे"
-[तिरुवाय्मॊऴि 4-5-11: तिरुमगळ् ऎप्पोदुम् तङ्गियुम् कुऱैयाद तामरै पूविऩ् मेल् ऎऴुन्दरुळियिरुक्कुम् पॆरियपिराट्टियार् - ऩम् तीविऩैगळैप् पोक्कुबवळ्.]
-
-"अलमेषा परित्रातुं राक्षस्यो महतो भयात्"
-[श्रीसुन्दरकाण्डम्: श्रीरामपिराणिडमिरुन्दु एऱ्पडप्पोगुम् पयङ्गरत्तिलिरुन्दु ऩम्मै पादुगाक्क इन्द श्रीसीतापिराट्टि समर्थयाऩावळ् - तिऱमुडैयॊळ् ऎऩ्ऱु.]
-
-"संसारार्णवतारिणीम्"
-[काश्यपस्मृतिः: संसारमागिय कडलिलिरुन्दु ऩम्मै करैयेऱ्ऱ इन्द पिराट्टि वल्लवळ्.]
-
-"आत्मविद्या च देवि! त्वं विमुक्तिफलदायिनी"
-[श्रीविष्णुपुराणम्: परमात्मावै अडैविक्कुम् विद्यावाग देवि (पिराट्टि) इरुन्दु ऎङ्गळुक्कु मोक्षम् ऎऩ्ऱि फलत्तै अरुळ्बवळ् अऩ्ऱो!]
-
-83
-
-[ऒरु चॆयलैच् चॆय्य मऱ्ऱॊऩ्ऱिऩ् ऒत्तुऴैप्पै ऩाऩ् ऎदिर्पार्प्पदिल्लै. इदैये तेजस् ऎऩ्बर् आऩ्ऱोर्गळ्]
-
-"इति पञ्च गुणा एते ज्ञानस्य स्फूर्तयो मताः।
-तस्यानपायिनी शक्तिः देवी तद्धर्मधर्मिणी॥"
-[इ्व्वगै ऐन्दु गुणङ्गळ् इङ्गु कूऱप्पट्टऩ. इवै ज्ञानम् = अऱिवु ऎऩ्बदिल् उळ् अडङ्गिय विशेषमागुम्. इन्द ऐवगै गुणङ्गळैयुम् ऎप्पोदुम् उदैयावळ् पिराट्टि, ऎम्बॆरुमाऩैप् पोऩ्ऱ तिऱऩ्गळिल् ऎदुवुम् कुऱैवऱ्ऱवळ्.]
-
-"वेळिमन्ऱागु युदेविहरुप्पाऩ् विऩै तीर्क्कुमे"
-[तिरुवाय्मॊऴि 4-5-11: तिरुमगळ् ऎप्पोदुम् तङ्गियुम् कुऱैयाद तामरै पूविऩ् मेल् ऎऴुन्दरुळियिरुक्कुम् पॆरियपिराट्टियार् - ऩम् तीविऩैगळैप् पोक्कुबवळ्.]
-
-"अलमेषा परित्रातुं राक्षस्यो महतो भयात्"
-[श्रीसुन्दरकाण्डम्: श्रीरामपिराणिडमिरुन्दु एऱ्पडप्पोगुम् पयङ्गरत्तिलिरुन्दु ऩम्मै पादुगाक्क इन्द श्रीसीतापिराट्टि समर्थयाऩावळ् - तिऱमुडैयॊळ् ऎऩ्ऱु.]
-
-"संसारार्णवतारिणीम्"
-[काश्यपस्मृतिः: संसारमागिय कडलिलिरुन्दु ऩम्मै करैयेऱ्ऱ इन्द पिराट्टि वल्लवळ्.]
-
-"आत्मविद्या च देवि! त्वं विमुक्तिफलदायिनी"
-[श्रीविष्णुपुराणम्: परमात्मावै अडैविक्कुम् विद्यावाग देवि (पिराट्टि) इरुन्दु ऎङ्गळुक्कु मोक्षम् ऎऩ्ऱि फलत्तै अरुळ्बवळ् अऩ्ऱो!]
-
-83
+> “आत्मविद्या च देवि ! त्वं विमुक्तिफलदायिनी”
 
 \[श्रीविष्णु पुराणम्: परमात्मावै अडैविक्कुम् विद्यैयाग तेवरीर् (पिराट्टि) इरुन्दु ऎङ्गळुक्कु मोक्षम् ऎऩ्गिऱ पलत्तै अरुळ्बवळ् अऩ्ऱो!\] [[P83]]
 
@@ -1942,11 +5789,11 @@ Swami's taniyan is as follows—
 
 \[श्रीबट्टर्-श्रीगुणरत्ऩगोसम्: (सु.58) अम्मा! ताये! श्रीरङ्गनायगी! यारो ऒरुवऩ् (अवऩ् पडित्तवऩा? स्वरूपम् अऱिन्दवऩा? भगवत्प्रबावङ्गळै तॆरिन्दवऩा? ऒऴुक्कमुळ्ळवऩा? ऎऩ्बऩ पोऩ्ऱवऱ्ऱैप्पारामल्) ऒरु कुम्मिडु पोट्टु तेवरीरैक् कुऱित्तु कैगळैक् कूप्पिऩाऩ् आगिल्, अवऩुक्कु अवऩ् विरुम्बियबडि इह-परलोकत्तिलुळ्ळ [[P85]]
 
-ऐश्वर्यमागिय असचेतनानुबवत्तैयो, कैवल्यत्तैयो, सचेतनानुबवमागिय परमात्मानुबवमागिय मोक्षत्तैयो नीर् अळित्तुविट्टु, "इवऩ् सुमन्दु वन्द अञ्जलियागिय पॆरिय सुमैक्कुत् तक्कबडि नाम् ऒऩ्ऱुमे तरविल्लैये, इऩि ऎऩ्ऩिडम् तरुवदऱ्कु ऎऩ्ऩ इरुक्किऱदु, ऎल्लाम् कॊडुत्तागिविट्टदे" ऎऩ्ऱु सिऱिदे वॆट्कत्तुडऩ् अऴगिय मणवाळऩ् अरुगिल् नीर् वॆट्कप्पडुवदैप् पोल् उळ्ळाय्! ऎऩ्ऩे उमदु वारिवऴङ्गुम् तऩ्मै?\]
+ऐश्वर्यमागिय असचेतनानुबवत्तैयो, सचेतनानुबवमागिय कैवल्यत्तैयो, परमात्मानुबवमागिय मोक्षत्तैयो नीर् अळित्तुविट्टु, "इवऩ् सुमन्दु वन्द अञ्जलियागिय पॆरिय सुमैक्कुत् तक्कबडि नाम् ऒऩ्ऱुमे तरविल्लैये, इऩि ऎऩ्ऩिडम् तरुवदऱ्कु ऎऩ्ऩ इरुक्किऱदु, ऎल्लाम् कॊडुत्तागिविट्टदे" ऎऩ्ऱु सिऱिदे वॆट्कत्तुडऩ् अऴगिय मणवाळऩ् अरुगिल् नीर् वॆट्कप्पडुवदैप् पोल् उळ्ळाय्! ऎऩ्ऩे उमदु वारिवऴङ्गुम् तऩ्मै?\]
 
 ऎऩ्बऩ पोऩ्ऱ वेदवाक्यङ्गळ्, स्मृतिगळ्, पूर्वाचार्य श्रीसूक्तिगळ् इवैगळै अडियॊऱ्ऱि विरोदिगळैप् पोक्कडित्तुम् उपायमाय् निऩ्ऱुम् नमक्कु अरुळ्बवळ् - ऎऩ्ऱ कल्याणगुणङ्गळ् पिराट्टियिडमुम् उण्डे.
 
-लक्ष्मियिऩ् स्वातन्त्र्यत्तुक्कु ऎप्पोदावदु भगवाऩाल् तडै एऱ्पडक्कूडुम् ऎऩ्ऱु कूऱवेण्डाम्. कावुगळ्: रियुऩ्ळ्: ऎङ्गप्पू ऎऩ्ऱबडि इरुवरुम् ऒत्त करुत्तुडैयवराऩबडियाल् लौगिग दम्पतिगळिडैये करुत्तु वेऱ्ऱुमै वरक्कूडुमाप्पोले इङ्गु ऒऱ्ऱुमैक्कु पङ्गमिल्लै.
+लक्ष्मियिऩ् स्वातन्त्र्यत्तुक्कु ऎप्पोदावदु भगवाऩाल् तडै एऱ्पडक्कूडुम् ऎऩ्ऱु कूऱवेण्डाम्. ऐकरस्यजुषोः शेषिदम्पत्योः सर्वकर्मसु ऎऩ्ऱबडि इरुवरुम् ऒत्त करुत्तुडैयवराऩबडियाल् लौगिग दम्पतिगळिडैये कदाचित् करुत्तु वेऱ्ऱुमै वरक्कूडुमाप्पोले इङ्गु ऒऱ्ऱुमैक्कु पङ्गमिल्लै.
 
 नारीणामुत्तमा वधूः ऎऩ्ऩप्पट्टबडियाल् - वात्सल्यम् - कारुण्यादिगळ् इल्लामल् - स्वतन्त्रमागप् पिराट्टि सॆयल्बडुवदु किडैयादु - ऎऩ्बदिल् तात्पर्यम् - ऎऩ्ऱुम् सॊल्लमुडियादु. करुणैयऱ्ऱवरिऩ् स्वातन्त्र्यमुम् पादगमागवे अऩ्ऱो अमैयुम्. स्वातन्त्र्यम् पिराट्टिक्कु ऒप्पामल् कारुण्यत्तै मट्टुम् इसैन्दाल् - इदु जीवर्गळुक्कु तुऩ्बमळिप्पदागवे अमैयुम्. "भगवाऩुम् पिराट्टियुम् ऒऱ्ऱगरुत्तुडैयवरायिऩ पिऩ्बु - पॆरुमाळिऩ् सॆयलै इवळ् तडुप्पदिल्लै" - ऎऩिल् - अदे प्रमाणङ्गळ् पिराट्टिक्कु स्वातन्त्र्यत्तैत् [[P86]]
 
@@ -2016,51 +5863,290 @@ Swami's taniyan is as follows—
 > यस्यां नित्यं नयन-शतकैर् एक-लक्ष्यो महेन्द्रः ॥”
 
 ऎऩ्ऱरुळिऩार्. विरिवु नमदु श्रीस्तुदिव्याक्याऩत्तिल् काण्बदु.
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 (लक्ष्म्य् उपायत्व-दीपः) यद् अप्य् एतत् उक्तम् भवतीत्य्-आदिना लक्ष्मीः प्राधान्येन उपाय-कार्य-कारिणी न भवति, किन्तु तद्-अनुविधायित्व-मात्रवती विशेषणत्वात् दयादि-गुणवत्, अन्यथा नैरपेक्ष्य-हानिर् इत्य् अभिप्रायेण उक्तम्, तद् अपि न घटते, प्राधान्य-विशिष्टोपाये कार्य-करत्वाभावस्य साध्यत्वेन विवक्षितत्वे  
-विशेषणाभाव-प्रयुक्त-विशिष्टाभावस्य लक्ष्म्याम् अङ्गीकारेण सिद्ध-साधनापत्तेः ।  
+विशेषणाभाव-प्रयुक्त-विशिष्टाभावस्य लक्ष्म्याम् अङ्गीकारेण सिद्ध-साधनापत्तेः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+The assertion beginning 'the meaning is this', which intends that Lakṣmī does not principally accomplish the function of the means but merely conforms to him because she is a qualifier, like compassion and other qualities, and that otherwise the independence of the means would be impaired, is likewise untenable. If the conclusion to be proved is absence of accomplishing the function of the means qualified by predominance, it would establish what is already established, since absence of a qualified entity owing to absence of the qualifier [predominance] is accepted in Lakṣmī. If the conclusion to be established is absence of agency, in the sense of predominance, in the function of the means consisting in attainment of the desired object preceded by removal of the undesirable, according to the grammatical rule “स्वतन्त्रः कतार्थ” (the independent participant is the agent), it is contradicted, since considering the following authorities and tradition makes it understood that Lakṣmī too has agency in the sense of independence in protecting:
+</details>
+
+<details><summary>मूलम्</summary>
+
+(लक्ष्म्य् उपायत्व-दीपः) यद् अप्य् एतत् उक्तम् भवतीत्य्-आदिना लक्ष्मीः प्राधान्येन उपाय-कार्य-कारिणी न भवति, किन्तु तद्-अनुविधायित्व-मात्रवती विशेषणत्वात् दयादि-गुणवत्, अन्यथा नैरपेक्ष्य-हानिर् इत्य् अभिप्रायेण उक्तम्, तद् अपि न घटते, प्राधान्य-विशिष्टोपाये कार्य-करत्वाभावस्य साध्यत्वेन विवक्षितत्वे  
+विशेषणाभाव-प्रयुक्त-विशिष्टाभावस्य लक्ष्म्याम् अङ्गीकारेण सिद्ध-साधनापत्तेः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 “स्वतन्त्रः कर्ता" इत्य्-अनुशासनानुरोधेन  
 अनिष्ट-निवृत्ति-पूर्वकेष्ट-प्राप्ति-रूपोपाय-कार्ये प्राधान्य-रूप-कर्तृत्वाभावस्य साध्यत्वे,
 
 > "लक्ष्म्या सह हृषीकेशो देव्या कारुण्य-रूपया ।  
-> रक्षकस् सर्व-सिद्धान्ते वेदान्तेषु च गीयते ॥"
+> रक्षकस् सर्व-सिद्धान्ते वेदान्तेषु च गीयते ॥
+"
 
 "कामवत् सा ऽमृतं दुहाना”, “श्रियं लोके देव-जुष्टाम् उदाराम्”, “सा नो लोकम् अमृतं दधातु”, “ईशाना देवी भुवनस्य अधिपत्नी”, “श्रियं वसाना  
-अमृतत्वम् आयन्”, “सकृद्-विभाता सर्वार्ति-समुद्र-परिशोषिणी”, [[P93]]
-
-“भव-भङ्गापहारिणीं”, “पर-निर्वाण-दायिनी”, “ज्योतिष्मत्य् अमृतावहा”, “आत्म-विद्या च देवि त्वं विमुक्ति-फल-दायिनी”, “ऐश्वर्यम् अक्षर-गतिं परमं पदं वा कस्मैचिद् अञ्जलि-भरं वहते वितीर्य" इत्य्-आदि-प्रमाण-सम्प्रदाय-पर्यालोचने लक्ष्म्या अपि रक्षण-स्वातन्त्र्य-रूप-कर्तृत्व-प्रतीतेर् बाधापत्तेः ।  
+अमृतत्वम् आयन्”, “सकृद्-विभाता सर्वार्ति-समुद्र-परिशोषिणी”, [[P93]] “भव-भङ्गापहारिणीं”, “पर-निर्वाण-दायिनी”, “ज्योतिष्मत्य् अमृतावहा”, “आत्म-विद्या च देवि त्वं विमुक्ति-फल-दायिनी”, “ऐश्वर्यम् अक्षर-गतिं परमं पदं वा कस्मैचिद् अञ्जलि-भरं वहते वितीर्य" इत्य्-आदि-प्रमाण-सम्प्रदाय-पर्यालोचने लक्ष्म्या अपि रक्षण-स्वातन्त्र्य-रूप-कर्तृत्व-प्रतीतेर् बाधापत्तेः ।  
 न च "सह-युक्ते ऽप्रधाने" इत्य्-अनुशासनेन अप्रधाने तृतीया-विधानेन लक्ष्म्या सहेत्य् अत्र तृतीयया तस्या अप्रधानत्वावगमात् स्वातन्त्र्य-रूप-कर्तृत्वं नोपपद्यत इति वाच्यम्, अप्रधाने तृतीया-विधानेन "पुत्रेण सह आगतः पिता” क्षीरेण सहौदनं भुङ्क्ते,  
 इत्य्-आदिषु पुत्र-क्षीरादीनां पित्रोदनाद्य्-अपेक्षया  
 अप्राधान्ये विवक्षिते ऽपि गमनानुकूल-कृति-मत्त्व-रूप-कर्तृत्वस्य, भोजन-क्रियया आप्तुम् इष्टतमत्व-लक्षण-कर्मत्वस्य, च उपात्तैक-धर्मान्वयित्व-रूप-साहित्य-बल-लब्धस्य अनपायवद् अत्रापि भगवद्-अपेक्षया  
-ऽप्राधान्ये विवक्षिते ऽपि रक्षण-क्रियानुकूल-कृतिमत्त्व-रूप-तत्-कर्तृत्वस्य अनपायात् ।  
+ऽप्राधान्ये विवक्षिते ऽपि रक्षण-क्रियानुकूल-कृतिमत्त्व-रूप-तत्-कर्तृत्वस्य अनपायात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Hṛṣīkeśa, together with the Goddess Lakṣmī, the embodiment of compassion, is celebrated as protector in all established doctrines and in the Vedānta.
+
+“कामवत्साऽमृतं दुहाना” — Milking immortality, with desire as her calf.
+
+“ɛश्रयं लोके देवजुष्टामुदाराम्” — Śrī, generous and favoured by the gods in the world.
+
+“सा नो लोकममृतं दधातु” — May she grant us the immortal world.
+
+“ईशिाना देवी भुवनस्याɚधपत्नी” — The ruling Goddess, sovereign mistress of the world.
+
+“ɛश्रयं वसाना अमृतत्वमायन” — Clothing themselves in Śrī, they attained immortality [reading of the participle uncertain].
+
+“सकृɘद्वभाता सवार्थɾतंसमुद्रपɗरशिोəषणी” — Shining forth once, she dries up the ocean of all suffering.
+
+“भवभञ्जप्रहाɗरणी” — She strikes a blow that shatters worldly existence [reading uncertain].
+
+“परəनवार्थणदाɚयनी” — She grants supreme liberation. “ज्योɚतष्पत्यमृतावाहा” — Bringing the Lord of light and immortality [reading and division uncertain].
+
+“आत्मəवद्या चि देəव त्वं əवमुɡüतफलदाɚयनी” — O Goddess, you are also the knowledge of the Self, granting liberation as its fruit.
+
+“ऐश्वयर्थमक्षरगɦतं परमं पदं वा कस्मैɚचिदञ्जɛलभरं वहते əवतीयर्थ” — Having granted sovereignty, the imperishable state or the supreme abode to someone bearing the gesture of folded hands.
+
+Nor should it be said that, according to the grammatical rule “सहयुüते अप्रधाने” (the instrumental case is used for the non-principal participant when joined with saha), since Lakṣmī's non-principal status is understood from the instrumental in lakṣmyā saha (together with Lakṣmī), agency in the sense of independence is untenable. In sentences such as “पुत्रेण सहागतः əपता” (the father came with his son) and “क्षीरेण सहौदनं भुङ्üते” (he eats rice with milk), even when the non-principal status of the son, milk and so forth relative to the father, rice and so forth is intended by prescribing the instrumental for the non-principal, agency consisting in possessing effort conducive to going and objecthood consisting in being the object most desired to be reached by the act of eating do not cease to hold. These are obtained through the accompaniment connecting them to the stated property. Similarly here, even when non-principal status relative to the Lord is intended, agency consisting in possessing effort conducive to the act of protection does not cease to hold. Otherwise, according to the Vedic passage “सोऽश्नुते सवार्थन् कामान्सह ब्रह्मणा əवपɝश्चता” (he enjoys all desires together with the all-knowing Brahman), Brahman himself would not be an object of attainment.
+</details>
+
+<details><summary>मूलम्</summary>
+
+“स्वतन्त्रः कर्ता" इत्य्-अनुशासनानुरोधेन  
+अनिष्ट-निवृत्ति-पूर्वकेष्ट-प्राप्ति-रूपोपाय-कार्ये प्राधान्य-रूप-कर्तृत्वाभावस्य साध्यत्वे,
+
+> "लक्ष्म्या सह हृषीकेशो देव्या कारुण्य-रूपया ।  
+> रक्षकस् सर्व-सिद्धान्ते वेदान्तेषु च गीयते ॥
+"
+
+"कामवत् सा ऽमृतं दुहाना”, “श्रियं लोके देव-जुष्टाम् उदाराम्”, “सा नो लोकम् अमृतं दधातु”, “ईशाना देवी भुवनस्य अधिपत्नी”, “श्रियं वसाना  
+अमृतत्वम् आयन्”, “सकृद्-विभाता सर्वार्ति-समुद्र-परिशोषिणी”, [[P93]] “भव-भङ्गापहारिणीं”, “पर-निर्वाण-दायिनी”, “ज्योतिष्मत्य् अमृतावहा”, “आत्म-विद्या च देवि त्वं विमुक्ति-फल-दायिनी”, “ऐश्वर्यम् अक्षर-गतिं परमं पदं वा कस्मैचिद् अञ्जलि-भरं वहते वितीर्य" इत्य्-आदि-प्रमाण-सम्प्रदाय-पर्यालोचने लक्ष्म्या अपि रक्षण-स्वातन्त्र्य-रूप-कर्तृत्व-प्रतीतेर् बाधापत्तेः ।  
+न च "सह-युक्ते ऽप्रधाने" इत्य्-अनुशासनेन अप्रधाने तृतीया-विधानेन लक्ष्म्या सहेत्य् अत्र तृतीयया तस्या अप्रधानत्वावगमात् स्वातन्त्र्य-रूप-कर्तृत्वं नोपपद्यत इति वाच्यम्, अप्रधाने तृतीया-विधानेन "पुत्रेण सह आगतः पिता” क्षीरेण सहौदनं भुङ्क्ते,  
+इत्य्-आदिषु पुत्र-क्षीरादीनां पित्रोदनाद्य्-अपेक्षया  
+अप्राधान्ये विवक्षिते ऽपि गमनानुकूल-कृति-मत्त्व-रूप-कर्तृत्वस्य, भोजन-क्रियया आप्तुम् इष्टतमत्व-लक्षण-कर्मत्वस्य, च उपात्तैक-धर्मान्वयित्व-रूप-साहित्य-बल-लब्धस्य अनपायवद् अत्रापि भगवद्-अपेक्षया  
+ऽप्राधान्ये विवक्षिते ऽपि रक्षण-क्रियानुकूल-कृतिमत्त्व-रूप-तत्-कर्तृत्वस्य अनपायात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 अन्यथा "सो ऽश्नुते सर्वान् कामान् सह ब्रह्मणा विपश्चिता”  
-इति श्रुत्या ब्रह्मणो ऽपि प्राप्यत्वं न स्यात् ।  
-किञ्च, "सह-युक्ते ऽप्रधाने" इति सूत्रस्य कर्तृ-कारकाद्य्-अतिरिक्त-विषयत्वं महाभाष्ये पतञ्जलिना पुत्रेण सहागतो देवदत्त इत्य्-आदेर् उदाहरणत्वं पराकुर्वता प्रदर्शितम् ।  
+इति श्रुत्या ब्रह्मणो ऽपि प्राप्यत्वं न स्यात् ।
+
+किञ्च, "सह-युक्ते ऽप्रधाने" इति सूत्रस्य कर्तृ-कारकाद्य्-अतिरिक्त-विषयत्वं महाभाष्ये पतञ्जलिना पुत्रेण सहागतो देवदत्त इत्य्-आदेर् उदाहरणत्वं पराकुर्वता प्रदर्शितम् ।
+
 तद्-भाष्यं च, “किम् उदाहरणम् - तिलैस् सह माषान् वपत इति ।  
 नैतत् अस्ति, तिलैर् मिश्री-कृत्य माषा उप्यन्ते, तत्र करण इत्य् एव सिद्धम् ।  
 इदं तर्हि - पुत्रेण सहागतो देवदत्त  
 इत्य् अप्रधाने कर्तरि तृतीया यथा स्यात् ।  
 एतद् अपि नास्ति प्रयोजनम्, प्रधान-कर्तरि लादयो भवन्तीति प्रधान-कर्ता तेनाभिधीयते ।  
 यच् चाप्रधानं, सिद्धा तत्र कर्तरि इत्य् एव तृतीया ।  
-इदं तर्हि पुत्रेण सहागमनं देवदत्तस्य इति, षष्ठ्य् अत्र बाधिका भविष्यति” इत्य्-आदिकम् ।  
-तस्माल् लक्ष्म्य्-एति तृतीयया रक्षण-कर्तृत्व-प्रतिपादनात् बाधो दुरुद्धरः ।  
-तद्-अनुविधायित्वं च तद्-अनुसारेण कर्तृत्वं, करणत्वम् अन्यद् वा ।  
-आद्ये सिद्ध-साधनम्, दृष्टान्ते दयादौ साध्य-वैकल्यं च स्यात् ।  
-द्वितीये, च लक्ष्म्य्-एति तृतीयायाः करणार्थकत्वे पर-शुना सह छिनत्तीति प्रयोगाभावेन सह-शब्द-वैयर्थ्यापत्त्या कर्तृ-साहित्य-बोधक-सह-शब्दानुसारेण च कर्तृत्वस्यैव प्रतीत्या बाधस् स्यात् ।  
-अत एव न तृतीयः, कर्मत्व-सम्प्रदानत्वादीनाम् अत्र अप्रतीतेः, पक्षे बाधात् दृष्टान्ते साध्य-वैकल्यापत्तेश् च । [[P94]]
+इदं तर्हि पुत्रेण सहागमनं देवदत्तस्य इति, षष्ठ्य् अत्र बाधिका भविष्यति” इत्य्-आदिकम् ।
 
-न चैवं सति नैरपेक्ष्य-हानिः, तद्-अभावस्य "स्वतः श्रीस् त्वं विष्णोस् त्वम् असि तत एवैष भगवान् तद्-आयत्तर्द्धित्वे ऽप्य् अभवद् अपराधीन-विभवः ।  
-स्वया दीप्त्या रत्नं भवद् अपि महार्घं न विगुणं न कुण्ठ-स्वातन्त्र्यं भवति च न चान्याहित-गुणम्” इत्य्-अभियुक्तोक्त-विशेषणायत्तातिशयेन विशेष्यस्य न वैगुण्यम् इति साधयद्भिर् आचार्यैर् एव प्रदर्शितत्वेन नैरपेक्ष्य-हानि-रूपानिष्ट-प्रसङ्गानवतारात् ।  
-सूपसदत्व-शुभाश्रयत्व-प्रसादनादि-मुखेन गुण-विग्रह-परिष्कारादि-सापेक्षतयोपायस्य नैरपेक्ष्यं न स्याद् एव ।  
+तस्माल् लक्ष्म्य्-एति तृतीयया रक्षण-कर्तृत्व-प्रतिपादनात् बाधो दुरुद्धरः ।
+
+तद्-अनुविधायित्वं च तद्-अनुसारेण कर्तृत्वं, करणत्वम् अन्यद् वा ।  
+आद्ये सिद्ध-साधनम्, दृष्टान्ते दयादौ साध्य-वैकल्यं च स्यात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Further, Patañjali in the Mahābhāṣya has shown that the rule saha-yukte 'pradhāne concerns a case other than the agent relation, rejecting as its illustration 'Devadatta came with his son'. The Bhāṣya is as follows:
+
+What is the example? 'He sows black gram together with sesame.' This does not work, for the black gram is sown after mixing it with sesame; the instrumental is established there by the rule concerning the instrument alone. Then let this be the example: 'Devadatta came with his son,' so that the instrumental may occur for the non-principal agent. This too is not a purpose of the rule. The verbal endings and the like apply to the principal agent; by what is the principal agent expressed? As for that which is non-principal, the instrumental is already established by the rule concerning the agent alone. Then let this be the example: 'Devadatta's coming together with his son'; the genitive would here preclude the instrumental.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अन्यथा "सो ऽश्नुते सर्वान् कामान् सह ब्रह्मणा विपश्चिता”  
+इति श्रुत्या ब्रह्मणो ऽपि प्राप्यत्वं न स्यात् ।
+
+किञ्च, "सह-युक्ते ऽप्रधाने" इति सूत्रस्य कर्तृ-कारकाद्य्-अतिरिक्त-विषयत्वं महाभाष्ये पतञ्जलिना पुत्रेण सहागतो देवदत्त इत्य्-आदेर् उदाहरणत्वं पराकुर्वता प्रदर्शितम् ।
+
+तद्-भाष्यं च, “किम् उदाहरणम् - तिलैस् सह माषान् वपत इति ।  
+नैतत् अस्ति, तिलैर् मिश्री-कृत्य माषा उप्यन्ते, तत्र करण इत्य् एव सिद्धम् ।  
+इदं तर्हि - पुत्रेण सहागतो देवदत्त  
+इत्य् अप्रधाने कर्तरि तृतीया यथा स्यात् ।  
+एतद् अपि नास्ति प्रयोजनम्, प्रधान-कर्तरि लादयो भवन्तीति प्रधान-कर्ता तेनाभिधीयते ।  
+यच् चाप्रधानं, सिद्धा तत्र कर्तरि इत्य् एव तृतीया ।  
+इदं तर्हि पुत्रेण सहागमनं देवदत्तस्य इति, षष्ठ्य् अत्र बाधिका भविष्यति” इत्य्-आदिकम् ।
+
+तस्माल् लक्ष्म्य्-एति तृतीयया रक्षण-कर्तृत्व-प्रतिपादनात् बाधो दुरुद्धरः ।
+
+तद्-अनुविधायित्वं च तद्-अनुसारेण कर्तृत्वं, करणत्वम् अन्यद् वा ।  
+आद्ये सिद्ध-साधनम्, दृष्टान्ते दयादौ साध्य-वैकल्यं च स्यात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+द्वितीये, च लक्ष्म्य्-एति तृतीयायाः करणार्थकत्वे पर-शुना सह छिनत्तीति प्रयोगाभावेन सह-शब्द-वैयर्थ्यापत्त्या कर्तृ-साहित्य-बोधक-सह-शब्दानुसारेण च कर्तृत्वस्यैव प्रतीत्या बाधस् स्यात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Thus, since agency in protection is taught by the instrumental lakṣmyā, the contradiction cannot be overcome. Does her conformity to the Lord mean agency in accordance with him, being an instrument, or something else? In the first case, what is already established would be established, and the example of compassion and the like would lack the property to be proved. In the second case, if the instrumental lakṣmyā signified the instrument, the word saha would be purposeless, since one does not say 'he cuts together with an axe'; and because according to the word saha, indicating accompaniment of agents, she herself is understood as an agent, the conclusion would be contradicted.
+</details>
+
+<details><summary>मूलम्</summary>
+
+द्वितीये, च लक्ष्म्य्-एति तृतीयायाः करणार्थकत्वे पर-शुना सह छिनत्तीति प्रयोगाभावेन सह-शब्द-वैयर्थ्यापत्त्या कर्तृ-साहित्य-बोधक-सह-शब्दानुसारेण च कर्तृत्वस्यैव प्रतीत्या बाधस् स्यात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अत एव न तृतीयः, कर्मत्व-सम्प्रदानत्वादीनाम् अत्र अप्रतीतेः, पक्षे बाधात् दृष्टान्ते साध्य-वैकल्यापत्तेश् च । [[P94]]
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+For this very reason the third alternative is also untenable, since being an object, recipient and the like are not understood here, and there would be contradiction in the subject and absence of the property to be proved in the example.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अत एव न तृतीयः, कर्मत्व-सम्प्रदानत्वादीनाम् अत्र अप्रतीतेः, पक्षे बाधात् दृष्टान्ते साध्य-वैकल्यापत्तेश् च । [[P94]]
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+न चैवं सति नैरपेक्ष्य-हानिः, तद्-अभावस्य "स्वतः श्रीस् त्वं विष्णोस् त्वम् असि तत एवैष भगवान् तद्-आयत्तर्द्धित्वे ऽप्य् अभवद् अपराधीन-विभवः ।
+
+स्वया दीप्त्या रत्नं भवद् अपि महार्घं न विगुणं न कुण्ठ-स्वातन्त्र्यं भवति च न चान्याहित-गुणम्” इत्य्-अभियुक्तोक्त-विशेषणायत्तातिशयेन विशेष्यस्य न वैगुण्यम् इति साधयद्भिर् आचार्यैर् एव प्रदर्शितत्वेन नैरपेक्ष्य-हानि-रूपानिष्ट-प्रसङ्गानवतारात् ।
+
+सूपसदत्व-शुभाश्रयत्व-प्रसादनादि-मुखेन गुण-विग्रह-परिष्कारादि-सापेक्षतयोपायस्य नैरपेक्ष्यं न स्याद् एव ।
+
 न चैवं लक्ष्म्या अप्य् उपायत्वे, अनन्योपायत्वं भज्येत इति वाच्यम्, तस्या उपेयत्वे,  
 अनन्योपेयत्वम् अपि न स्यात्, लक्ष्म्याः विशेषणत्वेन  
-स्वतन्त्रोपेयान्तर-शून्यत्व-लक्षणानन्योपेयत्व-विरोधो नास्तीति चेत्, प्रकृते ऽपि समानम् इत्य् आचार्यैर् एव परिहृतत्वात् ।  
+स्वतन्त्रोपेयान्तर-शून्यत्व-लक्षणानन्योपेयत्व-विरोधो नास्तीति चेत्, प्रकृते ऽपि समानम् इत्य् आचार्यैर् एव परिहृतत्वात् ।
+
 अत एव अस्याः पृथग्-उपायत्व-वचनं भगवत्-प्रेयसीत्व-मुखेन तत्-प्रसादन-द्वारेण, अन्यथा ऽस्याः पारार्थ्यायोगाद् इत्य्-आदिना विपक्षे  
 बाधकोपन्यास-पुरस्सरं गुण-विग्रहयोस् सूपसदत्व-शुभाश्रयत्व-रूप-कार्यापयोगितया  
-भगवद्-अनुविधायित्व-मात्रवत् भगवत्-प्रसादन-रूप-पुरुषकार-कार्योपयोगित्व-रूप-तद्-अनुविधायित्व-मात्रम् एव अस्यास् स्वरूपम्, न तु उपायत्व-कारणत्व-नियन्तृत्वादिकम् इत्य् उक्तम् अपि परास्तम् ।  
-अबाधितानन्यथासिद्ध-प्रमाण-सम्प्रदायाभ्यां कारणत्व-नियन्तृत्व-शेषित्व-रक्षकत्वादीनां बहुशः स्थापितत्वात् ।  
-पारतन्त्र्यस्य कारणत्वाद्य्-अभावं प्रति अप्रयोजकत्वादेर् उक्तत्वात् तर्कानवताराच् च ।  
+भगवद्-अनुविधायित्व-मात्रवत् भगवत्-प्रसादन-रूप-पुरुषकार-कार्योपयोगित्व-रूप-तद्-अनुविधायित्व-मात्रम् एव अस्यास् स्वरूपम्, न तु उपायत्व-कारणत्व-नियन्तृत्वादिकम् इत्य् उक्तम् अपि परास्तम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Nor does this impair the independence of the means. The absence of such impairment has been demonstrated by the teachers who establish that the excellence of the qualified entity dependent on a qualifier entails no deficiency in it, citing the words of an authoritative teacher:
+
+You are intrinsically the glory of Viṣṇu, and for that very reason, although the Lord's prosperity depends upon you, his greatness is not dependent upon another. A jewel, though exceedingly precious through its own brilliance, is neither defective nor impaired in its independence, nor has its excellence been imparted to it by another.
+
+Consequently the alleged undesirable consequence of impairment of independence does not arise. Otherwise, since the means depends upon the qualifications of attributes, form and so on through accessibility, being an auspicious support and making gracious, its independence would not exist at all. Nor should it be said that, if Lakṣmī too is the means, the absence of any other means is destroyed. For if she is the goal, the absence of any other goal likewise would not exist. If it is said that because Lakṣmī is a qualifier there is no contradiction with absence of any other goal, defined as absence of another independent goal, the teachers themselves have answered that the same applies here too. For this very reason, the statement that her being separately called the means is through her being the Lord's beloved and making him gracious, otherwise her existence for him would be untenable
+</details>
+
+<details><summary>मूलम्</summary>
+
+न चैवं सति नैरपेक्ष्य-हानिः, तद्-अभावस्य "स्वतः श्रीस् त्वं विष्णोस् त्वम् असि तत एवैष भगवान् तद्-आयत्तर्द्धित्वे ऽप्य् अभवद् अपराधीन-विभवः ।
+
+स्वया दीप्त्या रत्नं भवद् अपि महार्घं न विगुणं न कुण्ठ-स्वातन्त्र्यं भवति च न चान्याहित-गुणम्” इत्य्-अभियुक्तोक्त-विशेषणायत्तातिशयेन विशेष्यस्य न वैगुण्यम् इति साधयद्भिर् आचार्यैर् एव प्रदर्शितत्वेन नैरपेक्ष्य-हानि-रूपानिष्ट-प्रसङ्गानवतारात् ।
+
+सूपसदत्व-शुभाश्रयत्व-प्रसादनादि-मुखेन गुण-विग्रह-परिष्कारादि-सापेक्षतयोपायस्य नैरपेक्ष्यं न स्याद् एव ।
+
+न चैवं लक्ष्म्या अप्य् उपायत्वे, अनन्योपायत्वं भज्येत इति वाच्यम्, तस्या उपेयत्वे,  
+अनन्योपेयत्वम् अपि न स्यात्, लक्ष्म्याः विशेषणत्वेन  
+स्वतन्त्रोपेयान्तर-शून्यत्व-लक्षणानन्योपेयत्व-विरोधो नास्तीति चेत्, प्रकृते ऽपि समानम् इत्य् आचार्यैर् एव परिहृतत्वात् ।
+
+अत एव अस्याः पृथग्-उपायत्व-वचनं भगवत्-प्रेयसीत्व-मुखेन तत्-प्रसादन-द्वारेण, अन्यथा ऽस्याः पारार्थ्यायोगाद् इत्य्-आदिना विपक्षे  
+बाधकोपन्यास-पुरस्सरं गुण-विग्रहयोस् सूपसदत्व-शुभाश्रयत्व-रूप-कार्यापयोगितया  
+भगवद्-अनुविधायित्व-मात्रवत् भगवत्-प्रसादन-रूप-पुरुषकार-कार्योपयोगित्व-रूप-तद्-अनुविधायित्व-मात्रम् एव अस्यास् स्वरूपम्, न तु उपायत्व-कारणत्व-नियन्तृत्वादिकम् इत्य् उक्तम् अपि परास्तम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अबाधितानन्यथासिद्ध-प्रमाण-सम्प्रदायाभ्यां कारणत्व-नियन्तृत्व-शेषित्व-रक्षकत्वादीनां बहुशः स्थापितत्वात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+— a statement adducing an impediment to the contrary position and asserting that, just as the attributes and form merely conform to him by being useful for the functions of accessibility and being an auspicious support, her nature consists solely in conformity to the Lord by usefulness for the intercessory function of making him gracious, not in being the means, cause, controller and the like
+</details>
+
+<details><summary>मूलम्</summary>
+
+अबाधितानन्यथासिद्ध-प्रमाण-सम्प्रदायाभ्यां कारणत्व-नियन्तृत्व-शेषित्व-रक्षकत्वादीनां बहुशः स्थापितत्वात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+पारतन्त्र्यस्य कारणत्वाद्य्-अभावं प्रति अप्रयोजकत्वादेर् उक्तत्वात् तर्कानवताराच् च ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+— is also refuted. For causality, controlling, mastership, protection and the like have been established repeatedly by uncontradicted authorities and tradition that cannot be explained otherwise.
+</details>
+
+<details><summary>मूलम्</summary>
+
+पारतन्त्र्यस्य कारणत्वाद्य्-अभावं प्रति अप्रयोजकत्वादेर् उक्तत्वात् तर्कानवताराच् च ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 तस्माल् लक्ष्म्या उपायत्वम् अपि प्रामाणिकम् इति निष्कर्षः । [[P95]]
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+It has been stated that dependence does not entail absence of causality and the like, and no reductio argument arises. Therefore, the conclusion is that Lakṣmī's being the means too is established by authority.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तस्माल् लक्ष्म्या उपायत्वम् अपि प्रामाणिकम् इति निष्कर्षः । [[P95]]
+</details>
+
+<details><summary>लक्ष्मी-कटाक्षम् (श्रीवत्साङ्काचार्यः)</summary>
 
 (ल.क) केळ्वि:- लक्ष्मियाऩवळ् प्रदाऩमाग उपायमागिय निलैयिल् इरुप्पदिल्लै. पिऩ् ऎऩ्ऩ? ऎऩ्ऱाल् - ऎम्बॆरुमाऩैप् पिऩ्बऱ्ऱि - ऎम्बॆरुमाऩिऩ् तयादिगुणङ्गळैप् पोऩ्ऱु विशेषणमाय् अमैगिऱाळ्. इप्पडि इसैयविल्लै - ऎऩ्ऱाल् - ऎम्बॆरुमाऩ् सकलनिरपेक्षन् - ऎऩ्ऱु नाम् ऒप्पियुळ्ळोमे - अदऱ्कु कुऱैबाडु वरुम् - ऎऩ्ऱु.
 
@@ -2077,15 +6163,13 @@ Swami's taniyan is as follows—
 
 मेलुम्, "सहयुक्तेऽप्रधाने" ऎऩ्ऱ सूत्रत्तिलुळ्ळ महाभाष्य विरोदमुम् एऱ्पडुम्. इन्द सूत्रत्तुक्कु उदाहरणमाग एकदेशी काट्टिय पुत्रेण सह आगतो देवदत्तः ऎऩ्बदै मऱुत्तुविट्टु, अप्पडियाऩाल् - किम् उदाहरणम्? ऎऩ्ऱु केट्टुक्कॊण्डु - तिलैः सह माषान् वपत इति ऎऩ्ऱु काट्टिऩार्. इदै "नैतदस्ति, तिलैः मिश्रीकृत्य माषा उप्यन्ते। तत्र 'करणे' इत्येव सिद्धम्" ऎऩ्ऱु मऱुत्तुळ्ळार्. ऎळ्ळुडऩ् कलन्दु उळुन्दै विदैक्कुम् पोदु - तिलैः ऎऩ्ऱविडत्तिल् 'कर्तृकरणयोस्तृतीया' ऎऩ्बदालेये मूऩ्ऱाम् वेऱ्ऱुमै विभक्ति वरलामे, अदऱ्काग तऩित्तु सूत्रम् वेण्डामे? ऎऩ्बदु श्रीपतञ्जलियिऩ् आक्षेपम्. अप्पडियाऩाल् पुत्रेण सह आगतः देवदत्तः ऎऩ्बदु [[P97]]
 
-उदाहरणमागट्टुमे ऎऩ्ऱु केट्टुक्कॊण्डु, kaaiq नास्ति प्रयोजनम्, “प्रधानकर्तरि लादयो भवन्ति" इति प्रधानकर्ता क्तेन अभिधीयते। यच्च अप्रधानम् तत्र कर्तरि इत्येव तृतीया ऎऩ्ऱु विळक्किक्काट्टिविट्टु, अदऩ्बिऱगु - aq ऎऩ्ऱविडत्तिल् यादु क ऎऩ्ऱागुम् ऎऩ्ऱु काट्टिऩार्. आगवे इङ्गु Ø ऎऩ्ऱ पुळिगयाल् THU4jम् तॆरिविक्कप्पट्टबडियाल् म् कट्टायम् एऱ्पडुम्.
+उदाहरणमागट्टुमे - ऎऩ्ऱु केट्टुक्कॊण्डु, एतदपि नास्ति प्रयोजनम्, “प्रधानकर्तरि लादयो भवन्ति" इति प्रधानकर्ता केन अभिधीयते। यच्च अप्रधानम् - तत्र 'कर्तरि' इत्येव तृतीया ऎऩ्ऱु विळक्किक्काट्टिविट्टु, अदऩ्बिऱगु - पुत्रेण सह आगमनं देवदत्तस्य ऎऩ्ऱविडत्तिल् षष्ठीविभक्तियाऩदु बाधिका ऎऩ्ऱागुम् ऎऩ्ऱु काट्टिऩार्. आगवे इङ्गु लक्ष्म्या ऎऩ्ऱ तृतीयाविभक्तियाल् रक्षणकर्तृत्वम् तॆरिविक्कप्पट्टबडियाल् बाधम् कट्टायम् एऱ्पडुम्.
 
-भगवाऩुक्कु लक्ष्मि पुरिबुरि ऎऩ्ऱ कॊळ्गैयुम् तप्पु. इन्द, पिऩ् तॊडर्न्दु सॆयल्बडुवदागिय 3fd4 कयिल् सेर्न्ददु ऎऩ्ऱु कूऱिऩाल् अदु. ऎम्बॆरुमाऩुडैय तयैयुम् नमदु रक्षणत्तिल् पयऩ्बडुवदाल् साÅपु एऱ्पडुम्. "इन्द H - कणत्तै विड वेऱु" ऎऩ्ऱाल् ऎऩ्ऱ पोदु त्रुदीयै करणार्त्तत्तिल् ऎऩ्ऱु मुडिवागुम्. अदु नेरिल्लै. परशुना सह qRA-fi ऎऩ्ऱुदाऩ् प्रयोगमे ऒऴिय - ऎऩ्बदु सादुप्रयोगमिल्लैये.
+भगवाऩुक्कु लक्ष्मि अनुविधायिनी ऎऩ्ऱ कॊळ्गैयुम् तप्पु. इन्द, पिऩ् तॊडर्न्दु सॆयल्बडुवदागिय अनुविधातृत्वम् - कर्तृत्वकोटियिल् सेर्न्ददु ऎऩ्ऱु कूऱिऩाल् अदु सिद्धसाधऩम्. ऎम्बॆरुमाऩुडैय तयैयुम् नमदु रक्षणत्तिल् पयऩ्बडुवदाल् साध्यवैकल्यम् एऱ्पडुम्. "इन्द अनुविधातृत्वम् - करणत्तै विड वेऱु" ऎऩ्ऱाल् - लक्ष्म्या ऎऩ्ऱ पोदु तृतीयै करणार्त्तत्तिल् ऎऩ्ऱु मुडिवागुम्. अदु नेरिल्लै. परशुना छिनत्ति ऎऩ्ऱुदाऩ् प्रयोगमे ऒऴिय - परशुना सह छिनत्ति ऎऩ्बदु साधुप्रयोगमिल्लैये.
 
-अप्पोदु Hē ऎऩ्ऱ सप्तम् वेण्डामे. लक्ष्म्या सह ऎऩ्ऱबोदु कप्वुगळ् तॆरियविल्लैये.
+अप्पोदु सह ऎऩ्ऱ सब्दम् वेण्डामे. लक्ष्म्या सह ऎऩ्ऱबोदु कर्मत्व-सम्प्रदानत्वादिकळ् किडैयादे, तॆरियविल्लैये.
 
-इप्पडियाऩाल् पिराट्टिये किडैयादे, वेण्डामे?
-
-(:) 66060T & FIT. इदै स्वामिदेशिगऩे श्रीगुणरत्ऩगोसत्तिल् (सु.31) वरुम् ऒरु सुलोकत्तैक् काट्टि मऱुत्तुळ्ळार्.
+इप्पडियाऩाल् पिराट्टिये वेण्डामे? (नैरपेक्ष्यहानिः) ऎऩ्ऩक्कूडादु. इदै स्वामिदेशिगऩे श्रीगुणरत्ऩकोशत्तिल् (सु.31) वरुम् ऒरु सुलोकत्तैक् काट्टि मऱुत्तुळ्ळार्.
 
 > “स्वतः श्रीस् त्वं विष्णोस् त्वम् असि तत एवैष भगवान्  
 > त्वद्-आयत्तर्द्धित्वे ऽप्य् अभवद् अपराधीन-विभवः ।  
@@ -2097,6 +6181,11 @@ Swami's taniyan is as follows—
 इव्वळवु दूरम् ऒप्पविल्लै ऎऩ्ऱाल् - अऩन्द कल्याणगुणङ्गळाल् ऎम्बॆरुमाऩ् सूपसदः = नऩ्गु ऎळिदिल् आस्रयिक्कत्तक्कवऩ् ऎऩ्बदुम्, तिरुमेऩि सौन्दर्यादिगळाल् मङ्गळङ्गळै नमक्कु अरुळ्बवऩ् ऎऩ्बदुम्, मऱ्ऱुम् इत्तगैयऩवुम् गुण-विग्रहादिकळुक्कु ऒप्पियबडियाल् - अङ्गुम् नैरपेक्ष्यम् एऱ्पडुम्.
 
 पिराट्टिक्कुम् उपायत्वम् कॊण्डाल् अनन्योपायत्वम् ऎऩ्बदु भगवाऩुक्कु इल्लामल् पोय्विडुमे ऎऩ्ऱु ऎण्णवेण्डाम्. इवळै उपेयगोडियिल् सेर्त्तालुम् अनन्योपेयत्वम् ऎऩ्बदुम् भगवाऩुक्कु चित्तिक्कादे! "विषेणरूपेण पिराट्टि उपायगोडियिल् सेर्गिऱाळ् - ऎऩ्ऱु कॊण्डालुम्, इङ्गुम् इप्पोदुम् अदु समम् - ऎऩ्ऱु आचार्यर् तिरुवुळ्ळप्पडुगिऱार्.
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 (लक्ष्म्य्-उपायत्वदीपः) यद् अप्य् अर्वाचीनैर् अभिहितम्, तत्-प्रमाण-सम्प्रदाय-स्वारस्याज्ञान-विजृम्भितम्, तथाहि लोके  
 अपराधिनाम् अपराध-प्रतिसम्बन्धि-प्राप्ति-कार्ये  
@@ -2106,7 +6195,8 @@ Swami's taniyan is as follows—
 > “जाज्वल्यमानं तं दृष्ट्वा नारसिंहं सुरोत्तमाः ।  
 > पुरस्-कृत्य श्रियं भेजुः शरणं शान्तिकांक्षिणः”
 
-“सीताम् उवाच अतियशाः राघवं च महाव्रतम्” इत्य्-आदिषु परमर्षिभिर् निर्दिष्टेति ससंवादं पुरुष-कारत्वोद्देशेन लक्ष्मी-सम्बन्धित्वं विधीयते ;  
+“सीताम् उवाच अतियशाः राघवं च महाव्रतम्” इत्य्-आदिषु परमर्षिभिर् निर्दिष्टेति ससंवादं पुरुष-कारत्वोद्देशेन लक्ष्मी-सम्बन्धित्वं विधीयते ;
+
 तेन च "सर्वं वाक्यं सावधारणम्” इति न्यायेन  
 पुरुष-कारत्वस्य लक्ष्म्य्-असाधारण्य-प्रतीत्या  
 लक्ष्मी-लक्षणत्वम् अपि सिद्धम्, पुरुष-कारत्वस्य लक्ष्मी-सम्बन्धित्वं  
@@ -2119,6 +6209,60 @@ Swami's taniyan is as follows—
 विष्णु-मनोनुकूले", "आनीद् अवातस् स्वधया तद् एकम्”, “श्रद्धया देवो देवत्वम् अश्नुते”, “तं ह देवम् आत्म-बुद्धि-प्रसादं  
 मुमुक्षुर् वै शरणम् अहं प्रपद्ये", "यं कामये तं तम् उग्रं कृणोमि  
 तं ब्रह्माणं तम् ऋषिं तं सुमेधाम्”,
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+What the more recent authors have said is likewise an outgrowth of ignorance of the natural meaning of authorities and tradition. Thus, in ordinary experience, in the accomplishment of the offender's attainment of the person against whom the offence has been committed, one sees the relation of a mediator and a means. When it is asked, in the accomplishment of attaining the Lord, whose function is that of mediation and whose that of the means, the first verse beginning “मत्प्राɫप्तं प्रɚत” (for attaining me) prescribes the connection of Lakṣmī with intercession, taking intercession as the subject, and adduces agreement with the great sages who designate Lakṣmī as the intercessor for the attainment of the Lord, preceded by release from saṃsāra, for creatures falling downwards in it. The passages include:
+
+Seeing that intensely blazing Narasiṃha, the foremost gods, desiring peace, placed Śrī in front and resorted to him as refuge.
+
+“सीतामुवाचिाɚतयशिाः राघवं चि महाव्रतम्” — [The clause is corrupt and its context is not supplied: it mentions the illustrious one addressing Sītā and Rāghava, devoted to a great vow. The parallel transcript has राघवः instead of राघवम्.]
+
+By the maxim “सवर्वं वाüयं सावधारणम्” (every sentence conveys a restriction), intercession is understood as distinctive of Lakṣmī, and is thus established as a defining characteristic of Lakṣmī. In the half-verse beginning “ममाəप” (my opinion too), having confirmed that the connection of intercession with Lakṣmī and its being her defining characteristic is his own opinion also, he declares that nothing apart from intercession and the properties conducive to it is a defining characteristic of her. By the half-verse beginning “अहं मत्प्राप्ती” [read अहं मत्प्राप्त्युपायः], he prescribes the connection of the entity qualified by Lakṣmī with being the means, taking being the means as the subject: 'I myself, in my very essential nature qualified by Lakṣmī through the relation of being her husband, am the means of attaining me.' By this very statement he confirms the explanation that being the means and the like, apart from intercession, are not defining characteristics of Lakṣmī [the two parallel readings give इɚत व्याख्या and इɚत व्याप्त्या]. Finally, by the verse beginning “लक्ष्मीः पुरुषकारत्वे वल्लभा” (Lakṣmī, my beloved, in the intercessory function), he concludes that the very possession of intercession taught by Vālmīki and others is her distinctive characteristic, while being the means is common to both, as is taught in the Vedānta by passages such as the following:
+
+“əन चि देवीं मातरं ɛश्रयं वासय मे कुले, मातरं पद्ममाɛलनीम्” — Cause the divine Mother Śrī, the Mother adorned with a garland of lotuses, to dwell in my family.
+
+“əवश्वɚप्रये əवष्णुमनोनुकूले” — O beloved of the universe, favourable to Viṣṇu's mind.
+
+“आनीदवातः स्वधया तदेकम्” — That one breathed without wind, with its own power.
+
+“श्रद्धिया देवो देवत्वमश्नुते” — Through faith the god attains godhood.
+
+“ततः ह देवमात्मबुɛद्धिप्रसादं मुमुक्षुवर्वै शिरणमहं प्रपद्ये” — Desiring liberation, I surrender to that God, the source of clarity of the understanding of the self [read तं ह for ततः ह; the first copy has a corrupt reading suggestive of मातृबुɛद्धि].
+</details>
+
+<details><summary>मूलम्</summary>
+
+(लक्ष्म्य्-उपायत्वदीपः) यद् अप्य् अर्वाचीनैर् अभिहितम्, तत्-प्रमाण-सम्प्रदाय-स्वारस्याज्ञान-विजृम्भितम्, तथाहि लोके  
+अपराधिनाम् अपराध-प्रतिसम्बन्धि-प्राप्ति-कार्ये  
+घटकोपाय-सम्बन्ध-दर्शनेन भगवत्-प्राप्ति-रूप-कार्यं प्रति कस्य घटकत्वं कस्योपायत्वम् इत्य्-अपेक्षायां "मत्-प्राप्तिं प्रति” इत्य्-आदि-प्रथम-श्लोकेन संसारे  
+ऽधःपततां जन्तूनां तत्-निवृत्ति-पूर्वक-भगवत्-प्राप्तिं प्रति पुरुषकारत्वे लक्ष्मीः
+
+> “जाज्वल्यमानं तं दृष्ट्वा नारसिंहं सुरोत्तमाः ।  
+> पुरस्-कृत्य श्रियं भेजुः शरणं शान्तिकांक्षिणः”
+
+“सीताम् उवाच अतियशाः राघवं च महाव्रतम्” इत्य्-आदिषु परमर्षिभिर् निर्दिष्टेति ससंवादं पुरुष-कारत्वोद्देशेन लक्ष्मी-सम्बन्धित्वं विधीयते ;
+
+तेन च "सर्वं वाक्यं सावधारणम्” इति न्यायेन  
+पुरुष-कारत्वस्य लक्ष्म्य्-असाधारण्य-प्रतीत्या  
+लक्ष्मी-लक्षणत्वम् अपि सिद्धम्, पुरुष-कारत्वस्य लक्ष्मी-सम्बन्धित्वं  
+तद्-लक्षणत्वं च ममापि सम्मतम् इति दृढी-कृत्य  
+पुरुषकारत्व-तद्-उपयुक्त-धर्मातिरिक्तम् अस्याः लक्षणं न भवेद् इति "ममापि" इत्य्-अर्धेन अभिधाय,  
+मत्-प्राप्त्युपायश् च स्वयं-स्वरूपेण एव पतित्व-सम्बन्धेन लक्ष्मी-विशिष्टो ऽहम् इत्य्-उपायत्वोद्देशेन लक्ष्मी-विशिष्टस्य सम्बन्धित्वम् "अहं मत्-प्राप्ति" इत्य्-अर्धेन विधाय  
+तेनैव पुरुषकारत्वाद्य्-अतिरिक्तोपायत्वादेर् लक्ष्मी-लक्षणत्वाभावम् अतिव्याप्त्या  
+दृढी-कृत्य, वाल्लभ्यादि-प्रयुक्त-पुरुषकारत्व-योग एव एतस्याः विशेषः उपायत्वं तु उभय-साधारणम् इति "नि च देवीं मातरं श्रियं वासय  
+मे कुले, मातरं पद्म-मालिनीम्”, “विश्व-प्रिये  
+विष्णु-मनोनुकूले", "आनीद् अवातस् स्वधया तद् एकम्”, “श्रद्धया देवो देवत्वम् अश्नुते”, “तं ह देवम् आत्म-बुद्धि-प्रसादं  
+मुमुक्षुर् वै शरणम् अहं प्रपद्ये", "यं कामये तं तम् उग्रं कृणोमि  
+तं ब्रह्माणं तम् ऋषिं तं सुमेधाम्”,
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > “अहं रुद्राय धनुर् आतनोमि ब्रह्म-द्विषे शरवे हन्तवा उ ।  
 > अहं जनाय समदं कृणोम्य् अहम् द्यावापृथिवी आविवेश ॥  
@@ -2126,11 +6270,74 @@ Swami's taniyan is as follows—
 > ततो वितिष्ठे भुवनानि विश्वा उतो मम द्यां वर्ष्मणा पस्पृशामि ॥  
 > अहम् एव वात इव प्रवाम्य् आरभमाणा भुवनानि विश्वा ।  
 > परो दिवा पर एना पृथिव्या एतावति महिना सम्बभूव ॥”
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+“यं कामये तं तमुग्रं कृणोɚम तं ब्रह्माणं तमृɥषं तं सुमेधाम्” — Whomever I desire, him I make mighty, him a knower of Brahman, him a seer, him one of good understanding.
+
+I stretch the bow for Rudra, for the arrow to slay the hater of Brahman. I bring about battle for the people; I have entered heaven and earth. I bring forth the father upon the summit of this world. My birthplace is in the waters within the ocean. From there I extend throughout all the worlds and touch yonder heaven with my body [read əवश्वोत for əवश्वोश्वत]. I myself blow like the wind, encompassing all the worlds. Beyond heaven, beyond this earth, so great have I become through my greatness.
+
+“कामवत्सामृतं दुहाना” — Milking immortality, with desire as her calf.
+
+“सा नो लोकममृतं दधातु” — May she grant us the immortal world.
+</details>
+
+<details><summary>मूलम्</summary>
+
+> “अहं रुद्राय धनुर् आतनोमि ब्रह्म-द्विषे शरवे हन्तवा उ ।  
+> अहं जनाय समदं कृणोम्य् अहम् द्यावापृथिवी आविवेश ॥  
+> अहं सुवे पितरम् अस्य मूर्धन् मम योनिर् अप्स्व् अन्तः समुद्रे ।  
+> ततो वितिष्ठे भुवनानि विश्वा उतो मम द्यां वर्ष्मणा पस्पृशामि ॥  
+> अहम् एव वात इव प्रवाम्य् आरभमाणा भुवनानि विश्वा ।  
+> परो दिवा पर एना पृथिव्या एतावति महिना सम्बभूव ॥”
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 "कामवत् सा ऽमृतं दुहाना", "सा नो लोकम् अमृतं दधातु” इत्य्-आदि-निगमान्तेषु प्रतिपाद्यत  
-इति "लक्ष्मीः पुरुषकारत्वे वल्लभा” इत्य्-आदि-श्लोकेन उपसंहृतम् ।  
+इति "लक्ष्मीः पुरुषकारत्वे वल्लभा” इत्य्-आदि-श्लोकेन उपसंहृतम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Thus, since the above meaning is possible, being naturally understood in accordance with other authorities, all that was said from the words 'by this allocative statement' down to 'from the statement I am the means of attaining me, the Lord alone is understood as the means, not Lakṣmī, and hence there is non-applicability here' is refuted.
+</details>
+
+<details><summary>मूलम्</summary>
+
+"कामवत् सा ऽमृतं दुहाना", "सा नो लोकम् अमृतं दधातु” इत्य्-आदि-निगमान्तेषु प्रतिपाद्यत  
+इति "लक्ष्मीः पुरुषकारत्वे वल्लभा” इत्य्-आदि-श्लोकेन उपसंहृतम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 तथा च प्रमाणान्तरानुगुण-स्वरसतः प्रतीयमानोक्तार्थ-परत्व-सम्भवेन इत्य्-अनेन व्यवस्था-वचनेन इत्य्-आदिना "अहं मत्-प्राप्त्युपायो वै" इत्य्-अनेन भगवत एव उपायत्वं प्रतीयते  
 न लक्ष्म्याः, अतस् तत्र असम्भव एव इत्य्-अन्तेन उक्तं सर्वम् अपि निरस्तम् । [[P100]]
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+[The transcript repeats the whole preceding paragraph consecutively in two near-identical versions. The translation presents the paragraph once, using the second version to resolve corruptions in the first; differences affecting interpretation are noted above.]
+</details>
+
+<details><summary>मूलम्</summary>
+
+तथा च प्रमाणान्तरानुगुण-स्वरसतः प्रतीयमानोक्तार्थ-परत्व-सम्भवेन इत्य्-अनेन व्यवस्था-वचनेन इत्य्-आदिना "अहं मत्-प्राप्त्युपायो वै" इत्य्-अनेन भगवत एव उपायत्वं प्रतीयते  
+न लक्ष्म्याः, अतस् तत्र असम्भव एव इत्य्-अन्तेन उक्तं सर्वम् अपि निरस्तम् । [[P100]]
+</details>
+
+<details><summary>लक्ष्मी-कटाक्षम् (श्रीवत्साङ्काचार्यः)</summary>
 
 (ल.क) केळ्वि:- लष्मियै उपायम् ऎऩ्बदु भगवाऩुक्कु इवळ् पुसि ऎऩ्ऱबडियाल् अवऩदु सीऱ्ऱत्तै आऱ्ऱुवाळ् ऎऩ्बदैक्कॊण्डु, इल्लाविडिल् पु ऎऩ्ऱु कीऴे नाम् \[पूर्वबक्षि\] तॆरिवित्तबडि भगवाऩिऩ् तिरुवुळ्ळम् उगन्दु नम्मै स्वीकरिक्कुम्बडियाऩ निलैक्कु माऱ्ऱुवदैये पिराट्टि सॆय्गिऱाळ् - उपायमागि नम्मै नियमिप्पदैच् सॆय्यविल्लै ऎऩ्ऱु इवर्गळ् कूऱुवदु नेरिल्लै.
 
@@ -2196,22 +6403,124 @@ Swami's taniyan is as follows—
 14. “सा नो लोकम् अमृतं दधातु” (इदऱ्कुम् कीऴे उरैयिट्टायिऱ्ऱु)
 
 इप्पडि पल वेदान्त वाक्यङ्गळ् पिराट्टियै ऎम्बॆरुमाऩुक्कु इणैयाग तॆरिविप्पदाल् पूर्वबक्षिगळ् तॆरिवित्तबडि पुरुषकारत्वम् मट्टिलुम् पिराट्टिक्कु ऎऩ्बदु पॊरुन्दादु.
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 (लक्ष्म्य् उपायत्व-दीपः) यच् च - न च लक्ष्मीपतिर् इत्य्-उक्त्या  
 इत्य्-आदिना लक्ष्मी-साधारणोपायत्व-प्रतीति-पक्षम् अनूद्य, विशेषार्थस्य विशेष्य  
 अन्वय एव स्वरसत: प्रतीयत इत्य्-आदिना विशेषार्थस्य विशेष्य  
 अन्वय एव स्वारसिकत्वाद् अङ्गीकार्यः,  
-विशेषणान्वयस् तु [[वाधकैककल्य्यस्तदभावान्न|बाधकैककल्प्यस् तद्-अभावान् न]] कल्प्यत इति सदृष्टान्तं सविपक्ष-[[वाधकोपन्यासं|बाधकोपन्यासं]] च प्रत्यवादि, तद्-अपेशलम्, विशेषार्थस्य इत्य् अस्य पद-विशेष-प्रतिपाद्यार्थस्य इत्य्-अर्थो वा? विशेषण-रूपार्थस्य इत्य्-अर्थो वा? आद्ये "अरुणया एकहायन्या" इत्य् आरुण्य-विशिष्ट-द्रव्यैकहायनी-द्रव्य-वाचि-पदयोः सामानाधिकरण्येन एकहायनी-द्रव्यारुण्य-गुणयोर् अरुणयेति पदेनैव  
-विशेषण-विशेष्य-भावेन सम्बन्धितया  
-अभिहितयोः “क्रयाख्यैक-कर्मान्वयाविरोधात्” इति भाष्येण अर्थैकत्वे सिद्धे सति [[P106]]
+विशेषणान्वयस् तु [[वाधकैककल्य्यस्तदभावान्न|बाधकैककल्प्यस् तद्-अभावान् न]] कल्प्यत इति सदृष्टान्तं सविपक्ष-[[वाधकोपन्यासं|बाधकोपन्यासं]] च प्रत्यवादि, तद्-अपेशलम्, विशेषार्थस्य इत्य् अस्य पद-विशेष-प्रतिपाद्यार्थस्य इत्य्-अर्थो वा?
+</details>
 
-साहित्य-रूप-सम्बन्ध-मात्र-तात्पर्य-ज्ञाने क्रय-रूप-पदार्थ-विशेषस्य आरुण्य-विशिष्टान्वय-प्रतिपादकेन विरोधस् स्यात्, अविरोधाद् इत्य्-अनेन बाधकाभावे  
-विशिष्टान्वय एव स्वारस्यम् इति सूचनात् ।  
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Further, the position that being the means is understood as common to Lakṣmī from the expression 'Lord of Lakṣmī' was restated in the words beginning 'nor, from saying Lord of Lakṣmī'; and it was answered, from the words 'the connection of a particular meaning with the qualified entity alone is naturally understood' onwards, that only such connection should be accepted as natural, while connection with a qualifier is posited solely on account of an impediment and therefore is not to be posited in its absence. This was accompanied by examples and the allegation of an undesirable consequence for the contrary view. That answer is not sound.
+</details>
+
+<details><summary>मूलम्</summary>
+
+(लक्ष्म्य् उपायत्व-दीपः) यच् च - न च लक्ष्मीपतिर् इत्य्-उक्त्या  
+इत्य्-आदिना लक्ष्मी-साधारणोपायत्व-प्रतीति-पक्षम् अनूद्य, विशेषार्थस्य विशेष्य  
+अन्वय एव स्वरसत: प्रतीयत इत्य्-आदिना विशेषार्थस्य विशेष्य  
+अन्वय एव स्वारसिकत्वाद् अङ्गीकार्यः,  
+विशेषणान्वयस् तु [[वाधकैककल्य्यस्तदभावान्न|बाधकैककल्प्यस् तद्-अभावान् न]] कल्प्यत इति सदृष्टान्तं सविपक्ष-[[वाधकोपन्यासं|बाधकोपन्यासं]] च प्रत्यवादि, तद्-अपेशलम्, विशेषार्थस्य इत्य् अस्य पद-विशेष-प्रतिपाद्यार्थस्य इत्य्-अर्थो वा?
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+विशेषण-रूपार्थस्य इत्य्-अर्थो वा?
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Does 'of the particular meaning' mean the meaning conveyed by a particular word, or a meaning in the form of a qualifier?
+</details>
+
+<details><summary>मूलम्</summary>
+
+विशेषण-रूपार्थस्य इत्य्-अर्थो वा?
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+आद्ये "अरुणया एकहायन्या" इत्य् आरुण्य-विशिष्ट-द्रव्यैकहायनी-द्रव्य-वाचि-पदयोः सामानाधिकरण्येन एकहायनी-द्रव्यारुण्य-गुणयोर् अरुणयेति पदेनैव  
+विशेषण-विशेष्य-भावेन सम्बन्धितया  
+अभिहितयोः “क्रयाख्यैक-कर्मान्वयाविरोधात्” इति भाष्येण अर्थैकत्वे सिद्धे सति [[P106]] साहित्य-रूप-सम्बन्ध-मात्र-तात्पर्य-ज्ञाने क्रय-रूप-पदार्थ-विशेषस्य आरुण्य-विशिष्टान्वय-प्रतिपादकेन विरोधस् स्यात्, अविरोधाद् इत्य्-अनेन बाधकाभावे  
+विशिष्टान्वय एव स्वारस्यम् इति सूचनात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+On the first alternative: in “अरुणयैकहायन्या” (with the red yearling cow), when unity of meaning is established by the words denoting the yearling cow qualified by redness being in the same case, the substance, the yearling cow, and the quality, redness, are expressed as connected in the relation of qualifier and qualified by the very word aruṇayā. The Bhāṣya, “क्रयस्यैककमार्थन्वयाəवरोधात्” (because there is no contradiction in the act of purchase being connected with a single object), teaches that the particular meaning consisting in purchase connects with the entity qualified by redness. Thus there would be a contradiction with this Bhāṣya, because 'there being no contradiction' indicates that in the absence of an impediment, connection with the qualified whole is precisely what is natural.
+</details>
+
+<details><summary>मूलम्</summary>
+
+आद्ये "अरुणया एकहायन्या" इत्य् आरुण्य-विशिष्ट-द्रव्यैकहायनी-द्रव्य-वाचि-पदयोः सामानाधिकरण्येन एकहायनी-द्रव्यारुण्य-गुणयोर् अरुणयेति पदेनैव  
+विशेषण-विशेष्य-भावेन सम्बन्धितया  
+अभिहितयोः “क्रयाख्यैक-कर्मान्वयाविरोधात्” इति भाष्येण अर्थैकत्वे सिद्धे सति [[P106]] साहित्य-रूप-सम्बन्ध-मात्र-तात्पर्य-ज्ञाने क्रय-रूप-पदार्थ-विशेषस्य आरुण्य-विशिष्टान्वय-प्रतिपादकेन विरोधस् स्यात्, अविरोधाद् इत्य्-अनेन बाधकाभावे  
+विशिष्टान्वय एव स्वारस्यम् इति सूचनात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 सति च बाधके विशेषणान्वयो ऽस्वरसो ऽपि स्वीकार्यः,  
-यथा लम्ब-कर्णम् आनय इत्य्-आदाव् इति च विरुद्धं स्यात्, न चैवं चित्रगुम् आनय इत्य्-आदौ गवानयनम् अपि स्यात्, बाधकाभावाद् इत्य्-उक्तम् इति वाच्यम्, नीलाम्बरम् आनय इत्य्-आदाव् इव गवानयनस्येष्टत्वात्, तद्-अभावे स्वामित्वादि-रूप-सम्बन्ध-मात्र-तात्पर्य-ज्ञानस्यैव विशेषणान्वय-बोध-बाधकत्वेन गवानयनाभावोपपत्तिः ।  
+यथा लम्ब-कर्णम् आनय इत्य्-आदाव् इति च विरुद्धं स्यात्, न चैवं चित्रगुम् आनय इत्य्-आदौ गवानयनम् अपि स्यात्, बाधकाभावाद् इत्य्-उक्तम् इति वाच्यम्, नीलाम्बरम् आनय इत्य्-आदाव् इव गवानयनस्येष्टत्वात्, तद्-अभावे स्वामित्वादि-रूप-सम्बन्ध-मात्र-तात्पर्य-ज्ञानस्यैव विशेषणान्वय-बोध-बाधकत्वेन गवानयनाभावोपपत्तिः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+The statement that in the presence of an impediment connection with the qualifier, although unnatural, must be accepted, as in “लम्बकणर्थमानय” (bring the long-eared one), would also be contradicted. Nor should it be said that in such a case, as was argued, in “ɚचित्रगुमानय” (bring the man possessing variegated cows) the cows too would have to be brought, because there is no impediment. For, as in “नीलाम्बरमानय” (bring the person with the blue garment), when the intention is understood to be merely the relation of accompaniment, bringing the cows too is desired. In its absence, the very knowledge of the intention of merely a relation such as ownership is an impediment to understanding connection with the qualifier, and thus the cows need not be brought.
+</details>
+
+<details><summary>मूलम्</summary>
+
+सति च बाधके विशेषणान्वयो ऽस्वरसो ऽपि स्वीकार्यः,  
+यथा लम्ब-कर्णम् आनय इत्य्-आदाव् इति च विरुद्धं स्यात्, न चैवं चित्रगुम् आनय इत्य्-आदौ गवानयनम् अपि स्यात्, बाधकाभावाद् इत्य्-उक्तम् इति वाच्यम्, नीलाम्बरम् आनय इत्य्-आदाव् इव गवानयनस्येष्टत्वात्, तद्-अभावे स्वामित्वादि-रूप-सम्बन्ध-मात्र-तात्पर्य-ज्ञानस्यैव विशेषणान्वय-बोध-बाधकत्वेन गवानयनाभावोपपत्तिः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 द्वितीये, “सद् एव सोम्य इदम् अग्रे आसीद् एकम् एव” इत्य्-अत्र एकत्व-विशेषणस्य अविभक्त-नाम-रूपत्व-लक्षणस्य सत्-शब्द-वाच्य-चिद्-अचित्-विशिष्टान्वयः सूक्ष्म-चिद्-अचित्-विशिष्टाभिन्नत्वस्य  
 इदम्-पदार्थ-स्थूल-चिद्-अचित्-विशिष्टान्वयः, “सर्वं खल्व् इदं ब्रह्म  
 तज्जलान्” इत्य्-अत्र तज्जलानित्व-रूप-विशेषणस्य सर्वम् इदम् इति निर्दिष्ट-स्थूल-चिद्-अचित्-विशिष्टान्वयश् च एतेन सङ्गच्छेरन् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+On the second alternative, the following connections could not be accounted for [the transcript reads सङ्गच्छेरन्; conjecturally read न सङ्गच्छेरन्]: in “सदेव सोम्येदमग्र आसीदेकमेव” (my dear, this was Being alone in the beginning, one alone), the qualifier of unity, characterized by the absence of differentiated names and forms, is connected with that which is qualified by conscious and non-conscious reality, denoted by the word sat; and the reality identical with that which is qualified by subtle conscious and non-conscious reality is connected with the entity qualified by gross conscious and non-conscious reality, the meaning of idam (this). In “सवर्वं खिɠल्वदं ब्रह्म तज्जलान्” (all this indeed is Brahman, from which it is born, into which it dissolves, and in which it lives), the qualifier consisting in being born, dissolving and living in that is connected with that which is qualified by gross conscious and non-conscious reality, indicated by sarvam idam (all this).
+</details>
+
+<details><summary>मूलम्</summary>
+
+द्वितीये, “सद् एव सोम्य इदम् अग्रे आसीद् एकम् एव” इत्य्-अत्र एकत्व-विशेषणस्य अविभक्त-नाम-रूपत्व-लक्षणस्य सत्-शब्द-वाच्य-चिद्-अचित्-विशिष्टान्वयः सूक्ष्म-चिद्-अचित्-विशिष्टाभिन्नत्वस्य  
+इदम्-पदार्थ-स्थूल-चिद्-अचित्-विशिष्टान्वयः, “सर्वं खल्व् इदं ब्रह्म  
+तज्जलान्” इत्य्-अत्र तज्जलानित्व-रूप-विशेषणस्य सर्वम् इदम् इति निर्दिष्ट-स्थूल-चिद्-अचित्-विशिष्टान्वयश् च एतेन सङ्गच्छेरन् ।
+</details>
+
+<details><summary>लक्ष्मी-कटाक्षम् (श्रीवत्साङ्काचार्यः)</summary>
 
 (ल.क) केळ्वि:- लक्ष्मीपतिः ऎऩ्बदाल् उपायत्वम् लक्ष्मिक्कुम् उण्डु - ऎऩ्ऱु कूऱियवर्गळिऩ् पक्षत्तै अनुवादम् सॆय्दु "विशेषार्थस्य विशेष्यान्वय एव स्वरसतः प्रतीयते" [विशेषणमागवरुम् सॊल् विशेष्यत्तिल् अन्वयित्तुप् पॊरुळुरैक्कुम् ऎऩ्बदे तॆरिय वरुगिऱदु] ऎऩ्ऱु कॊण्डु अदैये इङ्गु कैक्कॊळ्ळवेण्डुम्. विशेषणत्तुडऩ् अन्वयिप्पदु तगादु - ऎऩ्ऱु दृष्टान्तम् काट्टि पेसिऩीर्गळे - 
 इदु अपेशलम् = नेरिल्लै. विशेषार्थस्य ऎऩ्बदऱ्कु - ऒरु सॊल्लाल् तॆरिविक्कप्पट्ट पॊरुळ् - ऎऩ्ऱु अर्थमा? विशेषणरूपमाऩ पॊरुळुक्कु - ऎऩप् पॊरुळा? मुदल् पक्षत्तिल् अरुणाधिकरणन्यायत्तुक्कु विरोधम् वरुम्. अदावदु:- अरुणाया एकहायन्या पिङ्गाक्ष्या गवा सोमं क्रीणाति ऎऩ्ऱु
@@ -2221,110 +6530,167 @@ Swami's taniyan is as follows—
 (कयणीपिङ्गलाक्ष्या) ऒरु विधिवाक्यम्. सिवन्द निऱ मुळ्ळदुम्, ऒरु वयदु निरम्बियदुम्, मञ्जळाऩ कण्गळै उडैयदुमाऩ पसुवै विलैयागक् कॊडुत्तुविट्टु - सोमयागत्तुक्कु वेण्डिय सोमलदैयै = सीन्दिल् कॊडियै - पॆऱक्कडवदु - ऎऩ्बदु इदऩ् तात्पर्यम्. को - ऎऩ्ऱ पॊरुळ् ऒऩ्ऱे. अदऱ्कु मऱ्ऱवै विशेषणङ्गळ्. एकहायनी ऎऩ्बदु द्रव्यम्, आरुण्यम् गुणम्. इदु अरुणा ऎऩ्ऱ सॊल्लालेये ऒऩ्ऱोडॊऩ्ऱु तॊडर्बुडैयदु - ऎऩ्बदु तॆरिविक्कप् पट्टबडियाल् - "क्रयाख्य-एककर्मान्वयाविरोधात्" ऎऩ्ऱु श्रीभाष्यकारर् काट्टियबडि - विरोदम् एऱ्पडुम्. अर्थैकत्वात् एकं वाक्यं साकाङ्क्षं चेत् ऎऩ्ऱ जैमिऩि सूत्रत्तिल् इदु स्पष्टम्. विशेषणङ्गळ् ऒऩ्ऱोडु ऒऩ्ऱु पादगमिल्लाविडिल् विसेष्यत्तुडऩ् अऩ्वयिप्पदिल् कुऱ्ऱमिल्लै. लम्बकर्णम् आनय ऎऩ्ऱ पोदु - तेवदत्तऩै अऴैत्तु वरुवदिल् - अवऩ् तॊङ्गुगिऱ कादुगळुम् गमनक्रियान्वयत्तैप् पॆऱुगिऩ्ऱऩ. पादगमिल्लैये. चित्रगुम् आनय ऎऩ्ऱ पोदु - नालाविदमाऩ पसुक्कळै वैत्तुक् काप्पवऩाग कोसालैक्कुत् तलैवऩैये अऴैत्तु वरुगिऱोम्. एऩ्? ऎऩिल् - अङ्गु कोक्कळिऩ् तलैवऩै अऴैत्तुवरुवदे वक्तावुक्कु विवक्षितम्, मेलुम् अवऩदु ऎल्ला पसुक्कळैयुम् उडऩ् अऴैत्तु वरुवदुम् मुडियाददु. नीलाम्बरम् आनय ऎऩ्ऱ पोदु - करुप्पु आडै अणिन्दवऩे - मऱ्ऱबोदु वेऱुवगैयाऩ निऱमुळ्ळ आडैयै अणियक्कूडुमाऩ पडियाल् - तऱ्पोदु नान्तरीयकमाग अवऩुडऩ् अवऩदु करुप्पु आडैयुम् आनयऩक्रियैयिल् सम्बन्धप्पडुगिऱदु. आगवे अददु अन्द इडत्तैयुम्, वक्ताविऩ् विवक्षैयैयुम् कॊण्डे मुडिवु सॆय्य वेण्डुम्. इदै यावरुम् ऒप्प वेण्डुम्. प्रकृतत्तिल् - सदेव सोम्येदमग्र आसीत् एकमेवाद्वितीयम् ऎऩ्ऱ पोदु - इदं = ऎऩ्बदाल् विभक्तनामरूपङ्गळाऩ [[P108]]
 
 पलपॊरुळ्कळैक् काट्दि, अग्रे ऎऩ्ऱु प्रळयकालत्तिल् एकम् ऎऩ्ऱु एकत्वविशेषणस्य अविभक्तनामरूपत्वस्य - सच्छब्दवाच्यचिदचिद्विशिष्टान्वयः ऎऩ्बदुम्, सूक्ष्मचिदचिद्विशिष्टाभिन्ऩमाऩदुक्कु इदम् ऎऩ्ऱ सॊल्लिऩ् पॊरुळाऩ स्थूलचिदचिद्विशिष्टान्वयम् ऎऩ्बदुम्, "सर्वं खल्विदं ब्रह्म तज्जलान्" ऎऩ्ऱविडत्तिल् ब्रह्मत्तिडमिरुन्दु तोऩ्ऱि, अदिलेये लयित्तु, अत्ताल् पादुकाक्कप्पडुकिऱदु ऎऩक्कूऱि विशिष्टान्वयमुम् पॊरुन्दामल् पोय्विडुम्.
+</details>
 
-(लक्ष्म्य् उपायत्व-दीपः) अथ मनुषे विधेयार्थ-परतया विशेषार्थ-पदस्य क्रयादीनाम् आरुण्यादि-विशिष्टाविधेयतया तद्-देशे विशिष्टान्वये ऽपि नानुपपत्तिः, उपायत्वस्य तु विधेयतया "ग्रहं सम्मार्ष्टि” इत्य्-अत्र सम्मार्गस्य ग्रह-मात्रान्वयवत् भगवन्-मात्रान्वय एव स्वरस इति ।  
-एवं सति सम्मार्गस्य ग्रहत्वान्वयो ऽपि न स्यात् ।  
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+(लक्ष्म्य् उपायत्व-दीपः) अथ मनुषे विधेयार्थ-परतया विशेषार्थ-पदस्य क्रयादीनाम् आरुण्यादि-विशिष्टाविधेयतया तद्-देशे विशिष्टान्वये ऽपि नानुपपत्तिः, उपायत्वस्य तु विधेयतया "ग्रहं सम्मार्ष्टि” इत्य्-अत्र सम्मार्गस्य ग्रह-मात्रान्वयवत् भगवन्-मात्रान्वय एव स्वरस इति ।
+
+एवं सति सम्मार्गस्य ग्रहत्वान्वयो ऽपि न स्यात् ।
+
 न च ग्रहत्वस्य स्वरूप-निरूपक-धर्मत्वेन  
 तद्-विवक्षायां एकत्व-विवक्षायाम् इव वाक्य-भेद-रूप-बाधकाभावेन  
 तद्-विशिष्टान्वयः स्वीक्रियते इति वाच्यम्, हन्त तर्हि स्वारस्य-विभवं परित्यजतस् तव विशेषणान्वयाभावे  
 बाधकम् एव शरणं स्यात्, तथा सति
 
 > “अहन्ता ब्रह्मणस् तस्य सा ऽहम् अस्मि सनातनी ।  
-> आत्मा स सर्व-भूतानाम् अहम्-भूतो हरिः स्मृतः ॥  
+> आत्मा स सर्व-भूतानाम् अहम्-भूतो हरिः स्मृतः ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Perhaps you think as follows: the expression 'particular meaning' refers to the meaning of the predicate; since purchase and the like are predicated of the entity qualified by redness and the like, there is no difficulty even if there is connection with the qualified whole there. But because being the means is a predicate, just as in “ग्रहं सम्माɽटं” (he wipes the graha vessel) wiping connects with the vessel alone, connection with the Lord alone is natural. If so, wiping would not even connect with the vessel's being a graha. Nor should it be said that because graha-hood is a property defining its essential nature, when it is intended there is no impediment consisting in the splitting of the sentence, as there would be if unity were intended, and hence connection with what is qualified by it is accepted. Well then, abandoning the strength of natural usage, you must resort to an impediment alone in order to establish non-connection with the qualifier. In that case, [consider the following authorities; the sentence continues beyond the present installment]:
+
+I am that eternal I-ness of Brahman.
+</details>
+
+<details><summary>मूलम्</summary>
+
+(लक्ष्म्य् उपायत्व-दीपः) अथ मनुषे विधेयार्थ-परतया विशेषार्थ-पदस्य क्रयादीनाम् आरुण्यादि-विशिष्टाविधेयतया तद्-देशे विशिष्टान्वये ऽपि नानुपपत्तिः, उपायत्वस्य तु विधेयतया "ग्रहं सम्मार्ष्टि” इत्य्-अत्र सम्मार्गस्य ग्रह-मात्रान्वयवत् भगवन्-मात्रान्वय एव स्वरस इति ।
+
+एवं सति सम्मार्गस्य ग्रहत्वान्वयो ऽपि न स्यात् ।
+
+न च ग्रहत्वस्य स्वरूप-निरूपक-धर्मत्वेन  
+तद्-विवक्षायां एकत्व-विवक्षायाम् इव वाक्य-भेद-रूप-बाधकाभावेन  
+तद्-विशिष्टान्वयः स्वीक्रियते इति वाच्यम्, हन्त तर्हि स्वारस्य-विभवं परित्यजतस् तव विशेषणान्वयाभावे  
+बाधकम् एव शरणं स्यात्, तथा सति
+
+> “अहन्ता ब्रह्मणस् तस्य सा ऽहम् अस्मि सनातनी ।  
+> आत्मा स सर्व-भूतानाम् अहम्-भूतो हरिः स्मृतः ॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 > अहन्तया विना अहम् हि निरुपाख्यो न सिद्ध्यति ।  
-> अहम्-अर्थं विना ऽहन्ता निराधारा न सिद्ध्यति ॥  
-> एवं भगवतस् तस्य परस्य ब्रह्मणो मुने ।  
-> सर्व-भावानुगा शक्तिर् ज्योत्स्नेव हिम-दीधितेः ॥  
-> एकं तत् परमं ब्रह्म षाड्गुण्य-स्तिमितं महः ।  
-> भावाभाव-मयी तस्य शक्तिर् एकानपायिनी ॥” [[P109]]
+> अहम्-अर्थं विना ऽहन्ता निराधारा न सिद्ध्यति ॥
+</details>
 
-> “तत्-धर्म-धर्मिणी दिव्या ज्योत्स्नेव हिम-दीधितेः ।  
-> यो ऽसौ नारायणो देवः परमात्मा सनातनः ॥  
-> अहं-भावात्मिका शक्तिस् तस्य तत्-धर्म-धर्मिणी ।  
-> ताव् इमौ एकथैव उक्तौ भेद्य-भेदक-भावतः ॥  
-> पृथक्त्वेन च शास्त्रेषु जगत्-हेतुतयोदितौ ।  
-> नैव शक्त्या विना कश्चित् शक्तिमान् अस्ति कारणम् ॥  
-> न च शक्तिमता शक्तिर् विना काप्य् अवतिष्ठते ।  
-> तत्-तत्-गौरवम् आश्रित्य तन्त्र-वेदान्त-पारगैः ॥  
-> जगत्-हेतुतया देवौ एकैकाव् इव दर्शितौ ।  
-> प्रसुप्ताखिल-कार्यं यत् सर्वतस् समतां गतम् ॥  
-> नाराणाम् अयनं ब्रह्म सर्वावासम् अनाम् अयम् ।  
-> पूर्ण-स्तिमित-षाड्गुण्यम् असमीराम्बरोपमम् ॥  
-> तस्य स्तैमित्य-रूपा या शक्तिश् शून्यत्व-रूपिणी ।  
-> स्वातन्त्र्याद् एव कस्माच्चित् क्वचिद् उन्मेषम् ऋच्छति ॥  
-> सद्-असच्-चित्-अचित्-रूपैः यत्र विश्वं प्रकाशते ।  
-> अस्मिन् उपरते शश्वत् विश्व-कोलाहलोद्गमे ॥  
-> अलक्ष्या कार्यतश् शक्तिर् देवाद् विजहती भिदाम् ।  
-> इन्धनाभावतो ज्वाला वह्नि-भावं यथा गता ॥  
-> ब्रह्म-भावं व्रजत्य् एवं सा शक्तिर् वैष्णवी परा ।  
-> एका शक्तिर् हरेर् विष्णोः सर्व-भावानुगामिनी ॥  
-> देवी [[पाड्गुण्यसम्पूर्णा|षाड्गुण्यसम्पूर्णा]] ज्ञानानन्द-क्रियामयी ।  
-> भाव्य-भावक-भेदेन सा द्विधा भावम् ऋच्छति ॥  
-> या सा शक्तिर् हरेर् आद्या लक्ष्मीर् नाम महामुने ।  
-> या सा सर्वात्मना विष्णोर् भावाभावानुगामिनी ॥  
-> तस्याः अल्पाल्पायुतांशांश-स्व-स्वातन्त्र्य-विजृम्भिता । [[P110]]
+<details><summary>सर्वाष् टीकाः</summary>
 
-> क्रिया-विभूति-भेदेन समुदेतीति वर्णितम् ॥  
-> सङ्कल्पः कोटि-कोट्यंशश् शक्ति-भूतिस् तथा-विधा ।  
-> शक्तिस् सा वैष्णवी सक्ता बहुधा एव प्रजायते ॥  
-> संरक्षणादि-भूम्यन्तः तस्याः कोट्य्-अंश ईरितः ।  
-> या सा शक्तिर् महा-सक्ता विष्णो स तत्-धर्म-धर्मिणी ॥  
-> तस्याः कोट्यर्बुदांशेन शक्ती द्वे कथिते तव ।  
-> परमात्मा परो यो ऽसौ नारायण-समाह्वयः ॥  
-> तस्यानपायिनी शक्तिर् देवी तत्-धर्म-धर्मिणी ।  
-> मायाश्चर्य-करत्वेन पञ्च-कृत्य-करी सदा ॥  
-> व्यापिनी विष्णु-रूपेण सर्व-भावानुगामिनी ।  
-> अशेष-भुवनाधार-सङ्कल्प-प्रविजृम्भिणी ॥  
-> द्वे शक्ती तस्य विद्येते विष्णोस् सर्वार्थ-साधने ।  
-> प्रधान-भूते याभ्यां तु वहत्य् एष जगत्-धुरम् ॥  
-> एका तु इच्छामिका तस्य तथा अन्या तु क्रियात्मिका ।  
-> प्रथमा परमा लक्ष्मीर् जगत्-त्रय-कुटुम्बिनी ॥  
-> तत्-धर्म-धर्मिणीं शक्तिं ब्रह्मणो ऽनपगामिनीम् ।  
-> अनाकाराम् अनौपम्यां लक्षयन्तीं सदा जगत् ॥  
-> श्रयन्तीं श्रीयमाणां च शृणतीं शृण्वतीम् अपि ।  
-> महानन्दां महाभावां निर्विकारां निरेषणाम् ॥  
-> ज्ञान-शक्ति-बलैश्वर्य-वीर्य-तेजः-प्रभाविनीम् ।  
-> अनन्ताम् अन्त-रूपां तम् अभेद्यां सर्व-भेदिनीम् ॥  
-> नन्दां भद्रां जयाञ्चैव रक्तां पूर्णामृताम्बराम् ।  
-> त्रि-रूपाम् अत्रि-रूपां च सर्व-प्रत्यक्ष-सम्मताम् ॥  
-> निषेधैर् अनिषेध्यां तम् अविधेयां विधि-क्रमैः ।  
-> अवाच्यां वाचिकां नित्यं गौरीं लक्ष्मीं सरस्वतीम् ॥” इत्य्-आदि- [[P111]]
+<details><summary>GPT-6.2 Sol</summary>
 
-परश्शत-प्रमाणैर् देव्याः श्रियो भगवत्-स्वरूप-निरूपकत्व-तत्-स्वरूप-रूप-गुण-विभवान्वितत्व-विभूति-भूत-सकल-जगत्-स्वरूप-स्थिति-प्रवृत्ति-हेतुत्व-व्यापन-भरण-स्वाम्यादिकं प्रतिपाद्यत  
-इति ग्रहत्ववद् अस्याः स्वरूप-निरूपकत्वेन  
-उपायत्वस्य एतत्-विशिष्ट-भगवद्-अन्वयत्वे  
-बाधकाभावेन साधक-सत्त्वेन च भवद्-अभिमता व्यवस्था दुरवस्था स्यात् ।  
-इदं च अभ्युपेत्य-वादेन, वस्तुतस् तु उपायत्वोद्देशेन लक्ष्मी-विशिष्ट-भगवत्-सम्बन्धित्वस्य विधेयतया "यद् आग्नेयो  
-ऽष्टाक-पालो ऽमावास्यायां च पौर्णमास्यां च अच्युतो भवति" इत्य्-आदौ एकत्व-पुंस्त्व-द्रव्य-देवता-कालादि-विशेषणानाम् इव लक्ष्म्या अपि विधेय-गतत्वेन विवक्षावश्यं-भावाद् व्यवस्था न सिध्यत्य् एव ।
+Hari is remembered as the self of all beings, as the referent of “I.” Without I-ness, the “I,” lacking a defining description, is not established;
+</details>
 
-(ल.क) इदऩ् मेल् ऒरु केळ्वि:-
+<details><summary>मूलम्</summary>
 
-{'3': 'ग्रहं सम्मार्ष्टि ऎऩ्ऱु ऒरु विधिवाक्यम्. इङ्गु ग्रहम् ऎऩ्ऱु एकवसऩमिरुप्पिऩुम्, अन्दप्प्रकरणत्तिल् अष्टौ ग्रहाः ऎऩ्ऱु ऎट्टु ऎण्णिक्कैयुडऩ् वेऱु वाक्यमिरुक्किऱबडियाल् इङ्गु उळ्ळ एकत्वम् - विवक्षिदमिल्लै. ऒव्वॊरु ग्रहत्तैयुम् = चेमित्तु वैक्कुम् पात्रविशेषत्तैयुम् नऩ्गु तुडैत्तु वैत्तिरुक्क वेण्डियदै इन्द वाक्यम् कूऱुगिऱदु - ऎऩ्ऱु मीमांसगर्गळ् मुडिवु सॆय्दार्गळ्. अदु पोल् इङ्गुम् जगत्कारणत्वम् मुदलाऩवै ऎम्बॆरुमाऩ् ऒरुवरिडम् मट्टिलुमे सम्बन्धप्पट्टदु - ऎऩ्ऱु कॊळ्ळवेण्डुम्. इल्लैयॆऩिल् यागत्तिल् उपयोगप्पडुम् ऎल्ला पॊरुट्कळैयुम् तुडैत्तुवैप्पदैप् पोऩ्ऱु - अरुणया एकहायन्या ऎऩ्ऱ वाक्यत्तैप् पिरितु - आरुण्यम् = सिवप्पु ऎऩ्ऱ निऱम् - यागत्तिल् पयऩ्बडुम् ऎल्ला पॊरुट्कळिलुम् कलक्कवेण्डिवरुम् ऎऩ्ऱु अङ्गु पूर्वपक्षि कूऱियदैप् पोऩ्ऱु इङ्गुम् आगुम्. अदु मीमांसगर् ऒप्पियदिल्लै. अङ्गु ग्रहत्वम् ऎऩ्बदै स्वरूपनिरूपकधर्ममागक्'} [[P112]]
+> अहन्तया विना अहम् हि निरुपाख्यो न सिद्ध्यति ।  
+> अहम्-अर्थं विना ऽहन्ता निराधारा न सिद्ध्यति ॥
+</details>
 
-कॊण्डबडियाल् ऎप्पडि ऎल्लाप्पॊरुट्कळिलुम् = 7634 ग्रहत्वम् ऎऩ्ऱु व्यवहरिक्क मुडियुमाऩ ऎल्लाप्पॊरुट्कळिलुम्, अन्वयत्तै ऒप्पिड क्रहत्व व्यवहारयोक्यमिल्लाद पॊरुट्कळिल् सम्मार्जऩम् ऎऩ्ऱ क्रियैयै इन्द वाक्यत्ताल् कॊळ्ळविल्लै. अदेबोल् इङ्गुम् आगट्टुमे? ऎऩ्ऱु.
-
-इदऱ्कु पदिल्-
-
-इदऱ्कु बदिल्:-
-इप्पडियाऩाल् स्वारस्यत्तिऩ् पॆरुमैयै विट्टुविट्टु - विशेषणान्वयाभावे बाधकम् एऱ्पडुगिऱदु - ऎऩ्बदैये नीङ्गळ् कॊण्डीर्गळ् - ऎऩ्ऱु एऱ्पडुगिऱदु. इप्पडियाऩाल् - मेले काट्टुम् पल प्रमाणङ्गळुक्कु विरोदम् वरुम्. अन्द प्रमाणङ्गळावऩ:-
+<details><summary>लक्ष्मी-कटाक्षम् (श्रीवत्साङ्काचार्यः)</summary>
 
 1.
 > “अहन्ता ब्रह्मणस् तस्य सा ऽहम् अस्मि सनातनी ।  
 > आत्मा स सर्व-भूतानाम् अहम्-भूतो हरिः स्मृतः ॥”
 
 \[परम्बॊरुळाऩ ऎम्बॆरुमाऩिऩ् अहन्दा ऎऩ्बवळ् पऴैयगालम् मुदऱ्कॊण्डे विळङ्गिवरुम् नाऩे (लक्ष्मिये), भगवाऩ् श्रीहरियाऩवर् सर्वबूदर्गळुडैयवुम् नाऩ् ऎऩ्ऱु सॊल्लप्पडुम् आत्मा.\]
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+> एवं भगवतस् तस्य परस्य ब्रह्मणो मुने ।  
+> सर्व-भावानुगा शक्तिर् ज्योत्स्नेव हिम-दीधितेः ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+without the referent of “I,” I-ness, lacking a support, is not established.
+
+Thus, O sage, the power of that Lord, the Supreme Brahman, accompanies all states of being, like the moonlight of the moon.
+</details>
+
+<details><summary>मूलम्</summary>
+
+> एवं भगवतस् तस्य परस्य ब्रह्मणो मुने ।  
+> सर्व-भावानुगा शक्तिर् ज्योत्स्नेव हिम-दीधितेः ॥
+</details>
+
+<details><summary>लक्ष्मी-कटाक्षम् (श्रीवत्साङ्काचार्यः)</summary>
 
 2.
 > “अहन्तया विना ऽहं हि विरूपाख्यो न सिद्ध्यति ।  
 > अहम्-अर्थं विना ऽहन्ता निराधारा न सिद्ध्यति ॥”
 
 \[पॆयर्गुऱिप्पिट्टुच् सॊल्लत्तेवैयाऩ अहन्दा ऎऩ्ऩप्पट्ट नाऩिऩ्ऱि भगवाऩ् चित्तिक्कमाट्टार्. आदारमिल्लामल् ताङ्गप्पडुम् पॊरुळ् उण्डो?\]
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+> एकं तत् परमं ब्रह्म षाड्गुण्य-स्तिमितं महः ।  
+> भावाभाव-मयी तस्य शक्तिर् एकानपायिनी ॥” [[P109]] > “तत्-धर्म-धर्मिणी दिव्या ज्योत्स्नेव हिम-दीधितेः ।  
+> यो ऽसौ नारायणो देवः परमात्मा सनातनः ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+That Supreme Brahman is one, a splendour in which the six qualities are at rest. Its one inseparable power, consisting of being and non-being, is divine and possesses its properties, like the moonlight of the moon.
+
+That eternal Supreme Self, the God Nārāyaṇa, has a power consisting in I-ness, possessing his properties.
+</details>
+
+<details><summary>मूलम्</summary>
+
+> एकं तत् परमं ब्रह्म षाड्गुण्य-स्तिमितं महः ।  
+> भावाभाव-मयी तस्य शक्तिर् एकानपायिनी ॥” [[P109]] > “तत्-धर्म-धर्मिणी दिव्या ज्योत्स्नेव हिम-दीधितेः ।  
+> यो ऽसौ नारायणो देवः परमात्मा सनातनः ॥
+</details>
+
+<details><summary>लक्ष्मी-कटाक्षम् (श्रीवत्साङ्काचार्यः)</summary>
 
 3.
 > “एवं भगवतस् तस्य परस्य ब्रह्मणो मुने ।  
 > सर्व-भावानुगा शक्तिर् ज्योत्स्नेव हिम-दीधितेः ॥” [[P113]]
 
 \[ज्ञाऩसक्त्यादिगळाऩ आऱुगुणङ्गळ् निरम्बियवरुम्, परम्बॊरुळ् ऎऩप्पट्टवरुमाऩ नारायणऩुडैय लक्ति ऎऩ्बदु नाऩे. ऎल्लाप्पॊरुळिलुम् नाऩ् अवरैप्पिऩ् तॊडर्बवळ्. कुळिर्न्द किरणङ्गळै उडैय चन्द्रऩुक्कु निलवु पोल् नाऩ्.\]
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+> अहं-भावात्मिका शक्तिस् तस्य तत्-धर्म-धर्मिणी ।  
+> ताव् इमौ एकथैव उक्तौ भेद्य-भेदक-भावतः ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+These two are spoken of as one, because of their relation as the differentiated and the differentiating,
+</details>
+
+<details><summary>मूलम्</summary>
+
+> अहं-भावात्मिका शक्तिस् तस्य तत्-धर्म-धर्मिणी ।  
+> ताव् इमौ एकथैव उक्तौ भेद्य-भेदक-भावतः ॥
+</details>
+
+<details><summary>लक्ष्मी-कटाक्षम् (श्रीवत्साङ्काचार्यः)</summary>
 
 4.
 > “एकं तत् परमं ब्रह्म षाड्गुण्य-स्तिमितं महः ।  
@@ -2334,23 +6700,119 @@ Swami's taniyan is as follows—
 > अहम् भावात्मिका शक्तिः तस्य तत्-धर्म-धर्मिणी ॥”
 
 \[ज्ञाऩ-सक्त्यादिगळाऩ वॆळियिल् काट्टामलिरुक्कुम् आऱु कुणङ्गळुडऩ् कूडियवरुम्, परम्ब्रम्हम् ऎऩ्ऱु सॊल्लप्पट्टवरुम् नारायण-तेव-परमात्मा-सनादऩऩ् ऎऩ्ऩप्पट्टवरुमाऩ अन्द भगवाऩिऩ् 364 ऎऩ्ऱ ऎण्णमे उरु ऎडुत्त सक्तियाग नाऩ् इरुन्दु ऎप्पोदुम् अवर् अनुष्टिक्कुम् जगत्व्यापारादिगळै अवरुडऩ् नाऩुम् सॆय्दुवरुगिऱेऩ्.\]
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+> पृथक्त्वेन च शास्त्रेषु जगत्-हेतुतयोदितौ ।  
+> नैव शक्त्या विना कश्चित् शक्तिमान् अस्ति कारणम् ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+and they are separately declared in the scriptures to be the cause of the world. No possessor of power whatsoever is a cause without power, nor does power ever exist without its possessor.
+</details>
+
+<details><summary>मूलम्</summary>
+
+> पृथक्त्वेन च शास्त्रेषु जगत्-हेतुतयोदितौ ।  
+> नैव शक्त्या विना कश्चित् शक्तिमान् अस्ति कारणम् ॥
+</details>
+
+<details><summary>लक्ष्मी-कटाक्षम् (श्रीवत्साङ्काचार्यः)</summary>
 
 5.
 > “पृथक्त्वेन च शास्त्रेषु जगद्-हेतुतयोदितौ ॥”
 
 \[इन्द लक्ष्मी-नारायणर्गळागिय इरुवरुम् विशेषणविसेष्यबावत्ताल् तऩित्तुम् एकम् ऎऩ्ऱुम् शास्त्रङ्गळिल् काट्टप्पट्टवर्गळ्. इरुवरुमे ऎल्ला उलगिऱ्कुम् कारणमाऩवर्गळ्.\]
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+> न च शक्तिमता शक्तिर् विना काप्य् अवतिष्ठते ।  
+> तत्-तत्-गौरवम् आश्रित्य तन्त्र-वेदान्त-पारगैः ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Taking account of the respective importance of each, those who have mastered the Tantras and Vedānta have presented the two divine ones
+</details>
+
+<details><summary>मूलम्</summary>
+
+> न च शक्तिमता शक्तिर् विना काप्य् अवतिष्ठते ।  
+> तत्-तत्-गौरवम् आश्रित्य तन्त्र-वेदान्त-पारगैः ॥
+</details>
+
+<details><summary>लक्ष्मी-कटाक्षम् (श्रीवत्साङ्काचार्यः)</summary>
 
 6.
 > “नैव शक्त्या विना कश्चित् शक्तिमान् अस्ति कारणम् ।  
 > न च शक्तिमता शक्तिर् विना काप्य् अवतिष्ठते ॥”
 
 \[जगत्तुक्कुक् कारणमाऩवर् सक्तियिल्लामल् इरुक्क मुडियादु. अदेबोल् सक्तिमाऩाऩ भगवाऩिल्लामल् सक्ति मट्टुम् ऎङ्गुम् इरुक्कादे!\] [[P114]]
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+> जगत्-हेतुतया देवौ एकैकाव् इव दर्शितौ ।  
+> प्रसुप्ताखिल-कार्यं यत् सर्वतस् समतां गतम् ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+as though each separately were the cause of the world.
+</details>
+
+<details><summary>मूलम्</summary>
+
+> जगत्-हेतुतया देवौ एकैकाव् इव दर्शितौ ।  
+> प्रसुप्ताखिल-कार्यं यत् सर्वतस् समतां गतम् ॥
+</details>
+
+<details><summary>लक्ष्मी-कटाक्षम् (श्रीवत्साङ्काचार्यः)</summary>
 
 7.
 > “तत्-तत्-गौरवम् आश्रित्य तन्त्र-वेदान्त-पारगैः ।  
 > जगद्-हेतुतया देवौ एकैकाव् इव दर्शितौ ॥”
 
 \[मीमांसादि शास्त्रङ्गळैयुम् वेदान्तत्तैयुम् करैगण्डवर्गळाऩ महाऩ्गळाल् इन्द लक्ष्मी-नारायणर् ऎऩ्ऱ इरुवरिडमुळ्ळ कौरवत्ताल् इरुवरुमे इव्वुलगिऱ्कुक् कारणमाग - ऒरुवरे पोऩ्ऱु काट्टप्पट्टार्गळ्.\]
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+> नाराणाम् अयनं ब्रह्म सर्वावासम् अनाम् अयम् ।  
+> पूर्ण-स्तिमित-षाड्गुण्यम् असमीराम्बरोपमम् ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Brahman, from which all effects are born [read प्रसूताɝखिलकायर्थम्], which has attained equilibrium on every side, is the abode of the nāras, the abode of all, free from affliction. Its six qualities are full and at rest; it resembles a sky without wind.
+</details>
+
+<details><summary>मूलम्</summary>
+
+> नाराणाम् अयनं ब्रह्म सर्वावासम् अनाम् अयम् ।  
+> पूर्ण-स्तिमित-षाड्गुण्यम् असमीराम्बरोपमम् ॥
+</details>
+
+<details><summary>लक्ष्मी-कटाक्षम् (श्रीवत्साङ्काचार्यः)</summary>
 
 8.
 > “प्रसुप्ताखिल-कार्यं यत् सर्वतस् समतां गतम् ।  
@@ -2358,12 +6820,60 @@ Swami's taniyan is as follows—
 > पूर्ण-स्तिमित-षाड्गुण्यम् असमीराम्बरोपमम् ॥”
 
 \[सचेतनासचेतनवर्गङ्गळुक्कु वऴिगाट्टियाऩबडियाल् नारायणऩ् ऎऩप्पट्टवरुम्, परम्बॊरुळुम्, ऎप्पॊरुळिलुमिरुप्पवरायिऩुम् अवैगळाल् एऱ्पडुम् स्वरूपविकारमो - स्वबावविकारमो अडैयादवरुम्, ऎङ्गुम् यारिडमुम् समराऩवरुम्, ऎल्लावगै (जगत्सृष्ट्यादि) कार्यङ्गळैयुम् सॆय्यामल् सिल नेरम् उळ् अडङ्गियवर् पोल् इरुप्पवरुम्, ज्ञाऩक्त्यादिगळाऩ आऱु कुणङ्गळ् निरम्बप्पॆऱ्ऱवरायिरुप्पिऩुम् अदै वॆळिक्काट्टादवरुम्, आगायत्तैप्पोलुम् अदै काऱ्ऱैप्पोलुम्, ऒरुवरालुम् कण्णाल् काणमुडियादवरुमाऩवरै अऱियवुम्.\]
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+> तस्य स्तैमित्य-रूपा या शक्तिश् शून्यत्व-रूपिणी ।  
+> स्वातन्त्र्याद् एव कस्माच्चित् क्वचिद् उन्मेषम् ऋच्छति ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Its power, whose nature is quiescence and whose form is as though devoid of activity, through its very independence, for some reason, attains manifestation on some occasion [the reading शिɡüतशिून्यत्वरूəपणी is literally “having the form of absence of power”].
+</details>
+
+<details><summary>मूलम्</summary>
+
+> तस्य स्तैमित्य-रूपा या शक्तिश् शून्यत्व-रूपिणी ।  
+> स्वातन्त्र्याद् एव कस्माच्चित् क्वचिद् उन्मेषम् ऋच्छति ॥
+</details>
+
+<details><summary>लक्ष्मी-कटाक्षम् (श्रीवत्साङ्काचार्यः)</summary>
 
 9.
 > “तस्य स्तैमित्य-रूपा या शक्तिः शून्यत्व-रूपिणी ।  
 > स्वातन्त्र्याद् एव कस्माच् चित् क्वचिद् उन्मेषम् ऋच्छति ॥”
 
 \[अन्द ऎम्बॆरुमाऩ् सिलनेरम् ऎदुवुम् सॆय्यामल् इरुप्पार्. अदैयुम् शून्यमाऩ सक्ति ऎऩ्बर्. अवर् सर्वस्वतन्त्रर् - आऩबडियाल् सिलनेरत्तिल् अवरदु सक्ति मेलोङ्गि सॆयल्बडत् तुवङ्गुम्.\] [[P115]]
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+> सद्-असच्-चित्-अचित्-रूपैः यत्र विश्वं प्रकाशते ।  
+> अस्मिन् उपरते शश्वत् विश्व-कोलाहलोद्गमे ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+When the universe shines forth in forms of existent and non-existent reality and consciousness, when this ceaseless tumult of the universe arises [the transition is corrupt], the power, not discernible through its effects, relinquishes distinction from the God. Just as a flame,
+</details>
+
+<details><summary>मूलम्</summary>
+
+> सद्-असच्-चित्-अचित्-रूपैः यत्र विश्वं प्रकाशते ।  
+> अस्मिन् उपरते शश्वत् विश्व-कोलाहलोद्गमे ॥
+</details>
+
+<details><summary>लक्ष्मी-कटाक्षम् (श्रीवत्साङ्काचार्यः)</summary>
 
 10.
 > “सद्-असच्-चित्-अचित्-रूपैः यत्र विश्वं प्रकाशते ।  
@@ -2371,6 +6881,30 @@ Swami's taniyan is as follows—
 > अलक्ष्या कार्यतश् शक्तिः देवाद् विजहती भिदाम् ॥”
 
 \[पुलप्पडुम् पॊरुळ् - कण्णुक्कुप् पुलप्पडाद पॊरुळ्, अऱिवुळ्ळदु-अऱिवऱ्ऱदु ऎऩ्ऱवाऱु पलबडियुळ्ळ प्रबञ्जमाऩदु यारिडम् विळङ्गुगिऱदो - अवर् सिल नेरत्तिल् सॆयल्बडामलिरुन्दाल् उलगिलुळ्ळ कोलाहलम् यावुम् अडङ्गि विडुगिऱदु. कण्णुक्कुप् पुलप्पडाद पोदिलुम् - अदऩ् सॆयल्बाडुगळैक् कॊण्डु असचेतनमाऩ इन्द उलगम् सचेतनऩाऩ परमात्मावाल् इयक्कप्पडुगिऱदु अवुबुगरिगङ्गळैक्कॊण्डु अऱियलाम्.\]
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+> अलक्ष्या कार्यतश् शक्तिर् देवाद् विजहती भिदाम् ।  
+> इन्धनाभावतो ज्वाला वह्नि-भावं यथा गता ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+for lack of fuel, returns to the state of fire,
+</details>
+
+<details><summary>मूलम्</summary>
+
+> अलक्ष्या कार्यतश् शक्तिर् देवाद् विजहती भिदाम् ।  
+> इन्धनाभावतो ज्वाला वह्नि-भावं यथा गता ॥
+</details>
+
+<details><summary>लक्ष्मी-कटाक्षम् (श्रीवत्साङ्काचार्यः)</summary>
 
 11.
 > “इन्धनाभावतो ज्वाला वह्नि-भावं यथा गता ।  
@@ -2379,12 +6913,80 @@ Swami's taniyan is as follows—
 \[कीऴे ऎरियदेवैयाऩ कट्टै मुदलाऩवै इल्लाविडिल् तीयिल् ज्वालै निऩ्ऱु विडुगिऱदु. कॊळ्ळिक्कट्टै ऎऩ्ऱ निलैयै अडैगिऱदु. अदेबोल् इन्द\]
 
 जगत्सृष्ट्यादि सक्तियाऩदु परम्बॊरुळुडऩ् ऒऩ्ऱिप्पोय् - पिरित्तु अऱियाद निलैयै अडैगिऱदु.\]
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+> ब्रह्म-भावं व्रजत्य् एवं सा शक्तिर् वैष्णवी परा ।  
+> एका शक्तिर् हरेर् विष्णोः सर्व-भावानुगामिनी ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+so that supreme power of Viṣṇu attains the state of Brahman [the apparent sequence is uncertain].
+
+The one power of Hari, Viṣṇu, accompanies every state of being.
+</details>
+
+<details><summary>मूलम्</summary>
+
+> ब्रह्म-भावं व्रजत्य् एवं सा शक्तिर् वैष्णवी परा ।  
+> एका शक्तिर् हरेर् विष्णोः सर्व-भावानुगामिनी ॥
+</details>
+
+<details><summary>लक्ष्मी-कटाक्षम् (श्रीवत्साङ्काचार्यः)</summary>
 
 12.
 > “देवी षाड्गुण्य-सम्पूर्णा ज्ञानानन्द-क्रियामयी ।  
 > भाव्य-भावक-भेदेन सा द्विधा भावम् ऋच्छति ॥”
 
 \[ऎल्ला पॊरुट्कळिलुम् तॊडर्न्दु वरक्कूडिय इन्द ज्ञाऩ-श्रीहरिविष्णुविऩ् सक्ति ऒऩ्ऱे आऩन्दमुम् निरम्बिऩवळाय् जगत्सृष्ट्यादि सॆयल्गळैच् सॆय्बवळायुम् इरुन्दु - इदु अवळाल् उण्डाऩदु - इदु उण्डागक् कारणमाऩदु ऎऩ्ऱ इरु उट्पिरिवुडऩ् पॊरुट्कळै व्यापित्तिरुक्किऱाळ्.\] [[P116]]
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+> देवी [[पाड्गुण्यसम्पूर्णा|षाड्गुण्यसम्पूर्णा]] ज्ञानानन्द-क्रियामयी ।  
+> भाव्य-भावक-भेदेन सा द्विधा भावम् ऋच्छति ॥  
+> या सा शक्तिर् हरेर् आद्या लक्ष्मीर् नाम महामुने ।  
+> या सा सर्वात्मना विष्णोर् भावाभावानुगामिनी ॥  
+> तस्याः अल्पाल्पायुतांशांश-स्व-स्वातन्त्र्य-विजृम्भिता ।  
+[[P110]]  
+> क्रिया-विभूति-भेदेन समुदेतीति वर्णितम् ॥  
+> सङ्कल्पः कोटि-कोट्यंशश् शक्ति-भूतिस् तथा-विधा ।  
+> शक्तिस् सा वैष्णवी सक्ता बहुधा एव प्रजायते ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+The Goddess is full of the six qualities and consists of knowledge, bliss and activity. She assumes a twofold state, according to the distinction between what is brought into being and that which brings it into being.
+
+O great sage, that primordial power of Hari named Lakṣmī, who in every respect accompanies the states of Viṣṇu, is described as having a fraction, a tiny ten-thousandth part of her, which manifests through independence and arises in distinct forms of activity and manifestation [the fractional expression is corrupt].
+
+Resolve is embodied in a power that is a fraction of a crore of crores. That power of Viṣṇu, thus engaged, manifests in many ways. From protection down to the earth [reading uncertain], it is said to be a croreth part of her.
+</details>
+
+<details><summary>मूलम्</summary>
+
+> देवी [[पाड्गुण्यसम्पूर्णा|षाड्गुण्यसम्पूर्णा]] ज्ञानानन्द-क्रियामयी ।  
+> भाव्य-भावक-भेदेन सा द्विधा भावम् ऋच्छति ॥  
+> या सा शक्तिर् हरेर् आद्या लक्ष्मीर् नाम महामुने ।  
+> या सा सर्वात्मना विष्णोर् भावाभावानुगामिनी ॥  
+> तस्याः अल्पाल्पायुतांशांश-स्व-स्वातन्त्र्य-विजृम्भिता ।  
+[[P110]]  
+> क्रिया-विभूति-भेदेन समुदेतीति वर्णितम् ॥  
+> सङ्कल्पः कोटि-कोट्यंशश् शक्ति-भूतिस् तथा-विधा ।  
+> शक्तिस् सा वैष्णवी सक्ता बहुधा एव प्रजायते ॥
+</details>
+
+<details><summary>लक्ष्मी-कटाक्षम् (श्रीवत्साङ्काचार्यः)</summary>
 
 13.
 > “या सा सर्वात्मना विष्णोः भावाभावानुगामिनी ॥  
@@ -2392,21 +6994,117 @@ Swami's taniyan is as follows—
 > क्रिया-विभूति-भेदेन समुदेतीति वर्णितम् ॥”
 
 \[महामुऩिये! ऎम्बॆरुमाऩ् श्रीहरियिऩ् सक्ति ऎऩ्बदाग यादॊऩ्ऱु उण्डो - अदु ऎम्बॆरुमाऩैप् पोऩ्ऱु सर्व पदार्त्तङ्गळिलुम् कण्णुक्कुप् पुलप्पडामल् - अन्द ऎम्बॆरुमाऩिऩ् स्वातन्त्र्यम् ऎऩ्ऱ कुणत्तिऩ् पललक्षणङ्गळिल् ऒरु अंशमे इत्तऩै सॆयल्गळैच् सॆय्गिऱदु ऎऩ्ऱुम्, अन्द सॆयले नित्यविबूदियिलुम् - लीलाविबूदियिलुम् यावरुम् ऎदुवुम् सॆयल्बड इरुप्पदाग शास्त्रङ्गळिल् वर्णिक्कप्पट्टुळ्ळदु.\]
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+> संरक्षणादि-भूम्यन्तः तस्याः कोट्य्-अंश ईरितः ।  
+> या सा शक्तिर् महा-सक्ता विष्णो स तत्-धर्म-धर्मिणी ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Of that greatly engaged power of Viṣṇu, possessing his properties, two powers have been described to you as arising through a fraction of a crore and an arbuda [the precise numerical relationship is uncertain].
+</details>
+
+<details><summary>मूलम्</summary>
+
+> संरक्षणादि-भूम्यन्तः तस्याः कोट्य्-अंश ईरितः ।  
+> या सा शक्तिर् महा-सक्ता विष्णो स तत्-धर्म-धर्मिणी ॥
+</details>
+
+<details><summary>लक्ष्मी-कटाक्षम् (श्रीवत्साङ्काचार्यः)</summary>
 
 14.
 > “शक्तिस् सा वैष्णवी सक्ता बहुधा एव प्रजायते ॥”
 
 \[ऎम्बॆरुमाऩिऩ् सङ्कल्पम् ऎऩ्बदिल् कोडियिल् कोडियिऩ् ऒरु अंशमे सक्ति-पूदि ऎऩप्पडुम्. इदु श्रीविष्णु ऒरुवरुक्के उण्डु. इदुवे शास्त्रङ्गळिल् पलबडि अमैवदागक् कूऱप्पडुगिऱदु.\]
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+> तस्याः कोट्यर्बुदांशेन शक्ती द्वे कथिते तव ।  
+> परमात्मा परो यो ऽसौ नारायण-समाह्वयः ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+That supreme Supreme Self who is called Nārāyaṇa has an inseparable power, the Goddess, possessing his properties.
+</details>
+
+<details><summary>मूलम्</summary>
+
+> तस्याः कोट्यर्बुदांशेन शक्ती द्वे कथिते तव ।  
+> परमात्मा परो यो ऽसौ नारायण-समाह्वयः ॥
+</details>
+
+<details><summary>लक्ष्मी-कटाक्षम् (श्रीवत्साङ्काचार्यः)</summary>
 
 15.
 > “तस्याः कोट्यर्बुदांशेन शक्ती द्वे कथिते तव ॥”
 
 \[उलगिऩरैप् पादुगाप्पदु मुदल् उळ्ळवै पूमियिल् अन्द सक्तियिऩ् कोडियिल् ऒरु अंशमागक् काट्टप्पट्टदु. अन्द सक्तिये श्रीलक्ष्मि ऎऩप्पडुबवळ्. इवळ् ऎम्बॆरुमाऩ् सॆय्युम् सकलसॆयल्गळैयुम् सॆय्दुवरुगिऱाळ्. श्रीविष्णुवुक्कु इवळिडम् आसक्ति अदिगम्. इन्द सक्तियिल् पलगोडिगळिऩ् ऒरु अंशमागवे कीऴे सॊऩ्ऩ सृष्टि-स्तित्यादि सक्तिगळ् तॆरिविक्कप्पट्टऩ.\] [[P117]]
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+> तस्यानपायिनी शक्तिर् देवी तत्-धर्म-धर्मिणी ।  
+> मायाश्चर्य-करत्वेन पञ्च-कृत्य-करी सदा ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+By accomplishing marvellous things through māyā, she always performs the five acts.
+</details>
+
+<details><summary>मूलम्</summary>
+
+> तस्यानपायिनी शक्तिर् देवी तत्-धर्म-धर्मिणी ।  
+> मायाश्चर्य-करत्वेन पञ्च-कृत्य-करी सदा ॥
+</details>
+
+<details><summary>लक्ष्मी-कटाक्षम् (श्रीवत्साङ्काचार्यः)</summary>
 
 16.
 > “तस्यानपायिनी शक्तिः देवी तत्-धर्म-धर्मिणी ॥”
 
 \[नारायणऩ् ऎऩ्ऱ तिरुनाममुडैय यादॊरु परमात्मा उण्डो - अवरैप् पोऩ्ऱु ऎल्ला सॆयल्गळैयुम् सॆय्युम् अवरदु सक्तिये - अवरैविट्टु नीङ्गामल् लक्ष्मि ऎऩप्पडुगिऱाळ्.\]
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+> व्यापिनी विष्णु-रूपेण सर्व-भावानुगामिनी ।  
+> अशेष-भुवनाधार-सङ्कल्प-प्रविजृम्भिणी ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Pervading in the form of Viṣṇu, she accompanies all states of being, supports all worlds without exception, and manifests through resolve.
+</details>
+
+<details><summary>मूलम्</summary>
+
+> व्यापिनी विष्णु-रूपेण सर्व-भावानुगामिनी ।  
+> अशेष-भुवनाधार-सङ्कल्प-प्रविजृम्भिणी ॥
+</details>
+
+<details><summary>लक्ष्मी-कटाक्षम् (श्रीवत्साङ्काचार्यः)</summary>
 
 17.
 > “व्यापिनी विष्णु-रूपेण सर्व-भावानुगामिनी ॥”
@@ -2417,42 +7115,244 @@ Swami's taniyan is as follows—
 (iii) सम्हारम्,  
 (iv) मुमुक्षुबास्यैयायिरुन्दु मोक्षमळिप्पदु,  
 (v) ऎम्बॆरुमाऩिडम् परिन्दुबेसि नंविऩैगळै तीर्प्पदु - ऎऩ्बदाग. विरिवु - श्रीमत्रहस्यत्रयसारादिगळिल् कण्डुगॊळ्वदु.\]
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+> द्वे शक्ती तस्य विद्येते विष्णोस् सर्वार्थ-साधने ।  
+> प्रधान-भूते याभ्यां तु वहत्य् एष जगत्-धुरम् ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Viṣṇu has two principal powers for accomplishing all purposes, by means of which he bears the burden of the world.
+</details>
+
+<details><summary>मूलम्</summary>
+
+> द्वे शक्ती तस्य विद्येते विष्णोस् सर्वार्थ-साधने ।  
+> प्रधान-भूते याभ्यां तु वहत्य् एष जगत्-धुरम् ॥
+</details>
+
+<details><summary>लक्ष्मी-कटाक्षम् (श्रीवत्साङ्काचार्यः)</summary>
 
 18.
 > “द्वे शक्ती तस्य विद्येते विष्णोः सर्वार्थ-साधने ॥  
 > प्रधान-भूते, याभ्यां तु वहत्य् एष जगत्-धुरम् ॥”
 
 \[ऎल्ला उलगैयुम् ताङ्गुवदु पिराट्टि तऩ् सङ्कल्पत्ताल् ताऩ्. ऎम्बॆरुमाऩुक्कु उलगिलुळ्ळ ऎप्पॊरुळैयुम् सादिक्क इरण्डु सक्तिगळ् उण्डु. अन्द इरण्डाल् इव्वुलगिऩ् पारत्तै अवर् ताङ्गि वरुगिऱार्.\]
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+> एका तु इच्छामिका तस्य तथा अन्या तु क्रियात्मिका ।  
+> प्रथमा परमा लक्ष्मीर् जगत्-त्रय-कुटुम्बिनी ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+One consists of his will and the other of his activity. The first is the supreme Lakṣmī, the mistress of the household that is the three worlds.
+</details>
+
+<details><summary>मूलम्</summary>
+
+> एका तु इच्छामिका तस्य तथा अन्या तु क्रियात्मिका ।  
+> प्रथमा परमा लक्ष्मीर् जगत्-त्रय-कुटुम्बिनी ॥
+</details>
+
+<details><summary>लक्ष्मी-कटाक्षम् (श्रीवत्साङ्काचार्यः)</summary>
 
 19.
 > “प्रथमा परमा लक्ष्मीः जगत्-त्रय-कुटुम्बिनी ॥” [[P118]]
 
 \[इदिल् ऎम्बॆरुमाऩुक्कु इच्चासक्ति-क्रियासक्ति ऎऩ्ऱु इरुवगै सक्तिगळ् उण्डु. अदिल् इच्चा सक्ति ऎऩ्बदु लष्मिये. इवळे मूवुलगैयुम् तमदु कुटुम्बम् पोल् परिबालित्तु वरुगिऱाळ्.\]
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+> तत्-धर्म-धर्मिणीं शक्तिं ब्रह्मणो ऽनपगामिनीम् ।  
+> अनाकाराम् अनौपम्यां लक्षयन्तीं सदा जगत् ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+That power possesses the properties of Brahman and never departs from it; she is without material form, incomparable, ever perceiving the world, resorting to and resorted to,
+</details>
+
+<details><summary>मूलम्</summary>
+
+> तत्-धर्म-धर्मिणीं शक्तिं ब्रह्मणो ऽनपगामिनीम् ।  
+> अनाकाराम् अनौपम्यां लक्षयन्तीं सदा जगत् ॥
+</details>
+
+<details><summary>लक्ष्मी-कटाक्षम् (श्रीवत्साङ्काचार्यः)</summary>
 
 20.
 > “अनाकाराम् अनौपम्यां लक्षयन्तीं सदा जगत् ॥”
 
 \[ऎम्बॆरुमाऩुक्केऱ्ऱबडि धर्मङ्गळै उडैयवळुम्, ऎम्बॆरुमाऩिऩ् सक्तियाऩवळुम्, अवरैविट्टु इऱैयुम्- तिऩैयळवुम् नीङ्गादवळुम्, इऩ्ऩ उरुविल् ताऩ् इवळ् इरुप्पाळ्- ऎऩ्ऱु कूऱमुडियादवळुम्, इवळुक्कु ऒरुवरुम् निगर् इल्लै ऎऩप्पट्टवळुम्, ऎप्पोदुम् उलगैक् काप्पदिलेये नोक्कुळ्ळवळुम् -\] \[ऎऩ्ऱु मेल् वॆगुदूरम् सॆऩ्ऱ पिऱगु इदऱ्कु विऩैमुऱ्ऱु.\]
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+> श्रयन्तीं श्रीयमाणां च शृणतीं शृण्वतीम् अपि ।  
+> महानन्दां महाभावां निर्विकारां निरेषणाम् ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+destroying faults and hearing [the derivations of Śrī are intended], of great bliss and great being, free from change and desire, endowed with the might of knowledge,
+</details>
+
+<details><summary>मूलम्</summary>
+
+> श्रयन्तीं श्रीयमाणां च शृणतीं शृण्वतीम् अपि ।  
+> महानन्दां महाभावां निर्विकारां निरेषणाम् ॥
+</details>
+
+<details><summary>लक्ष्मी-कटाक्षम् (श्रीवत्साङ्काचार्यः)</summary>
 
 21.
 > “श्रयन्तीं श्रीयमाणां च शृणतीं शृण्वतीम् अपि ॥”
 
 [इदु 'श्री' ऎऩ्ऱ सॊल्लुक्कु निष्पत्तियैयुम्, प्रवृत्तिनिमित्तत्तैयुम् काट्टुम् i) ऎम्बॆरुमाऩै ऎप्पोदुम् नमक्काग परिन्दुप् पेस आच्रयित्तिरुप्पवळुम्, नम्मिडम् वात्सल्यत्ताल् नम्मै ऎप्पोदुम् आच्रयित्तिरुप्पवळुम् ii) विऩै तीर विरुम्बुबवर्गळाल् आच्रयिक्कप्पडुमवळुम्, अल्लदु - ऎम्बॆरुमाऩाल् ऎप्पॊऴुदुम् आच्रयिक्कप्पट्टवळुम् iii) नमदु विऩैगळैप् पोक्कुबवळुम्, अल्लदु - नम्मिडम् ऎम्बॆरुमाऩुक्कु एऱ्पट्ट सीऱ्ऱत्तै आऱ्ऱुबवळुम् iv) नमदु कुऱैगळैक् केट्पवळुम्, ऎम्बॆरुमाऩिडम् नाम् उय्वु पॆऱ वऴियागुम् द्वयत्तैक् केट्टु नमक्कु उपदेशिप्पवळुम्,]
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+> ज्ञान-शक्ति-बलैश्वर्य-वीर्य-तेजः-प्रभाविनीम् ।  
+> अनन्ताम् अन्त-रूपां तम् अभेद्यां सर्व-भेदिनीम् ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+power, strength, sovereignty, vigour and splendour, infinite, having inner form [read literally अन्तरूपाम्; possibly अनन्तरूपाम्, of infinite forms], indivisible and distinguishing all things.
+</details>
+
+<details><summary>मूलम्</summary>
+
+> ज्ञान-शक्ति-बलैश्वर्य-वीर्य-तेजः-प्रभाविनीम् ।  
+> अनन्ताम् अन्त-रूपां तम् अभेद्यां सर्व-भेदिनीम् ॥
+</details>
+
+<details><summary>लक्ष्मी-कटाक्षम् (श्रीवत्साङ्काचार्यः)</summary>
 
 22.
 > “महानन्दां महाभावां निर्विकारां निरेषणाम् ॥” [[P119]]
 
 \[ऎप्पोदुमे आऩन्दमयमाऩवळुम्, अल्लदु, नम्मै मोक्षरूप महानन्दमडैय वैप्पवळुम्, उयर्न्द करुत्तुक्कळै उडैयवळुम्, (सिल्लरै पुत्ति इल्लादवळ् ऎऩ्ऱबडि) ऎत्तऩै पिऴैगळै नाम् सॆय्दालुम् अदै पॊऱुत्तरुळ्वदाल् चित्तविकारमऱ्ऱवळुम्, क्षत्रदेवदैगळैप्पोल् नम्मिडम् ऎदैयुम् ऎदिर्बारादवळुम्-\]
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+> नन्दां भद्रां जयाञ्चैव रक्तां पूर्णामृताम्बराम् ।  
+> त्रि-रूपाम् अत्रि-रूपां च सर्व-प्रत्यक्ष-सम्मताम् ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+She is Nandā (joy), Bhadrā (auspiciousness), Jayā (victory), Raktā (loving or red), full and clothed in immortality [the compound is uncertain]; of three forms and not of three forms, acknowledged by all direct perception;
+</details>
+
+<details><summary>मूलम्</summary>
+
+> नन्दां भद्रां जयाञ्चैव रक्तां पूर्णामृताम्बराम् ।  
+> त्रि-रूपाम् अत्रि-रूपां च सर्व-प्रत्यक्ष-सम्मताम् ॥
+</details>
+
+<details><summary>लक्ष्मी-कटाक्षम् (श्रीवत्साङ्काचार्यः)</summary>
 
 23.
 > “ज्ञान-शक्ति-बलैश्वर्य-वीर्य-तेजः-प्रभाविनीम् ॥”
 
 \[इदुवुम् ऎम्बॆरुमाऩैप्पोऩ्ऱे पेरऱिवु - सॆयल्बडुम् तिऱऩ् ऎदैयुम् ताङ्गुम् पण्बु उबयविबूदिगळुमे सॊत्तागप् पॆऱ्ऱिरुप्पदु, इव्वळवु जगत्व्यापारादिगळैच् सॆय्युम् पोदुम् तुळियुम् शरीरत्तिल् वाट्टमो - मऩदिल् कुऴप्पमो इल्लामै कण्डदुमे ऎल्लोरैयुम् तमदु तिरुवडिगळिल् विऴुम् निलैक्कुक् कॊण्डुवरुम् पण्बु ऎऩ्ऱ इवै ऎल्लाम् इवळ् प्रबावमायिरुक्किऩ्ऱऩ.\]
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+> निषेधैर् अनिषेध्यां तम् अविधेयां विधि-क्रमैः ।  
+> अवाच्यां वाचिकां नित्यं गौरीं लक्ष्मीं सरस्वतीम् ॥
+” इत्य्-आदि- [[P111]] परश्शत-प्रमाणैर् देव्याः श्रियो भगवत्-स्वरूप-निरूपकत्व-तत्-स्वरूप-रूप-गुण-विभवान्वितत्व-विभूति-भूत-सकल-जगत्-स्वरूप-स्थिति-प्रवृत्ति-हेतुत्व-व्यापन-भरण-स्वाम्यादिकं प्रतिपाद्यत  
+इति ग्रहत्ववद् अस्याः स्वरूप-निरूपकत्वेन  
+उपायत्वस्य एतत्-विशिष्ट-भगवद्-अन्वयत्वे  
+बाधकाभावेन साधक-सत्त्वेन च भवद्-अभिमता व्यवस्था दुरवस्था स्यात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+not subject to prohibitions or to the procedure of injunctions, inexpressible yet expressive, eternally Gaurī, Lakṣmī and Sarasvatī.
+
+Hundreds of authorities such as these establish that the Goddess Śrī determines the essential nature of the Lord, possesses the corresponding nature, form, qualities and manifestations, and is the cause of the existence, persistence and activity of the entire universe constituting their glory, as well as its pervader, sustainer and mistress. Since she determines his essential nature, as the property of being a graha (Soma cup) determines the object in the relevant ritual rule, there is no obstacle to the attribution of being the means to the Lord qualified by her; rather, the evidence establishes it.
+</details>
+
+<details><summary>मूलम्</summary>
+
+> निषेधैर् अनिषेध्यां तम् अविधेयां विधि-क्रमैः ।  
+> अवाच्यां वाचिकां नित्यं गौरीं लक्ष्मीं सरस्वतीम् ॥
+” इत्य्-आदि- [[P111]] परश्शत-प्रमाणैर् देव्याः श्रियो भगवत्-स्वरूप-निरूपकत्व-तत्-स्वरूप-रूप-गुण-विभवान्वितत्व-विभूति-भूत-सकल-जगत्-स्वरूप-स्थिति-प्रवृत्ति-हेतुत्व-व्यापन-भरण-स्वाम्यादिकं प्रतिपाद्यत  
+इति ग्रहत्ववद् अस्याः स्वरूप-निरूपकत्वेन  
+उपायत्वस्य एतत्-विशिष्ट-भगवद्-अन्वयत्वे  
+बाधकाभावेन साधक-सत्त्वेन च भवद्-अभिमता व्यवस्था दुरवस्था स्यात् ।
+</details>
+
+<details><summary>लक्ष्मी-कटाक्षम् (श्रीवत्साङ्काचार्यः)</summary>
 
 24.
 > “अनन्ताम् अन्त-रूपां ताम् अभेद्यां सर्व-भेदिनीम् ॥”
 
 \[अऩन्दऩाऩ ऎम्बॆरुमाऩैप् पोऱ्ऱुम् इवळुम् तेसत्तालुम्-कालत्तालुम्-पॊरुळालुम् परिच्चेदम् अऱ्ऱु ऎङ्गुम् व्यापित्तुळ्ळवळ्, ऎम्बॆरुमाऩैप् पोऩ्ऱु संसारात्वाविल् कडैसीयिल् सॆऩ्ऱु सेर वेण्डिय श्रीविष्णुविऩ् परमबदमे इवळदु नित्यस्त्ताऩम् – ऎऩ्ऱबडि, ऎम्बॆरुमाऩै विट्टुप्पिरिक्क मुडियादवळ् अल्लदु इवळदु स्वरूप-रूप-कुण- विबवादिगळ् ऒरुवरालुम् तडुक्क मुडियादु ऎल्लाप् पॊरुट्कळैयुंविड विलक्षणमाऩवळ्\]
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+इदं च अभ्युपेत्य-वादेन, वस्तुतस् तु उपायत्वोद्देशेन लक्ष्मी-विशिष्ट-भगवत्-सम्बन्धित्वस्य विधेयतया "यद् आग्नेयो  
+ऽष्टाक-पालो ऽमावास्यायां च पौर्णमास्यां च अच्युतो भवति" इत्य्-आदौ एकत्व-पुंस्त्व-द्रव्य-देवता-कालादि-विशेषणानाम् इव लक्ष्म्या अपि विधेय-गतत्वेन विवक्षावश्यं-भावाद् व्यवस्था न सिध्यत्य् एव ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Your proposed restriction is therefore in a sorry state. This is said even granting your assumptions. In reality, with being the means as the subject, belonging to the Lord qualified by Lakṣmī is predicated. Thus Lakṣmī necessarily enters into what is intended, being part of the predicate, just as number, masculinity, substance, deity and time do in “पशिुना यजेत” (One should sacrifice with an animal) and “यदाग्नेयोऽष्टाकपालोऽमावास्यायां चि पौणर्थमास्यां चि अच्युतो भवɚत” (The eight-potsherd offering to Agni is invariably present at new and full moon). The restriction is not established at all.
+</details>
+
+<details><summary>मूलम्</summary>
+
+इदं च अभ्युपेत्य-वादेन, वस्तुतस् तु उपायत्वोद्देशेन लक्ष्मी-विशिष्ट-भगवत्-सम्बन्धित्वस्य विधेयतया "यद् आग्नेयो  
+ऽष्टाक-पालो ऽमावास्यायां च पौर्णमास्यां च अच्युतो भवति" इत्य्-आदौ एकत्व-पुंस्त्व-द्रव्य-देवता-कालादि-विशेषणानाम् इव लक्ष्म्या अपि विधेय-गतत्वेन विवक्षावश्यं-भावाद् व्यवस्था न सिध्यत्य् एव ।
+</details>
+
+<details><summary>लक्ष्मी-कटाक्षम् (श्रीवत्साङ्काचार्यः)</summary>
 
 25.
 > “नन्दां भद्रां जयाञ्चैव रक्तां पूर्णामृताम्बराम् ॥”
@@ -2462,59 +7362,537 @@ Swami's taniyan is as follows—
 अल्लदु आश्रितर्गळिडम् अनुदाबम् कलन्द अनुरागमुडैयवळ् तूय्मैयाऩ पट्टवस्त्रम्-\]
 
 इव्वळवुम् पूर्वबक्षि कूऱियदै ऒप्पुक्कॊण्डु वादम् सॆय्वदाय्क् कॊण्डु कूऱियदु. उण्मैयिल्, इङ्गु लक्ष्मियुडऩ् कूडिय भगवाऩिऩ् सम्बन्धम् ताऩ् विदेयम्. आऩबडियाल् नीङ्गळ् (पूर्वबक्षिगळ्) कूऱिऩ व्यवस्तै तगादु. पशुना यजेत ऒरु पसु द्रव्यम्, देवता, कालम् मुदलाऩवैगळ् विशेषणङ्गळाय् नऩ्ऱागवे तॆरिगिऩ्ऱऩ. अदे पोल् त्वयमन्त्रत्तिलुम् लष्मिक्कु विदेयमाग अमैन्दबडियाल् नीङ्गळ् कूऱिय व्यवस्तै तगादु.
+</details>
 
-(लक्ष्म्य् उपायत्व-दीपः) अत एव "सविशेषणे हि" इति न्यायस्य विशेष्यान्वय-बाधे सति एव विशेषणान्वयित्वम्, इतरथा तु विशेष्य-मात्रान्वयित्वम् इत्य्-अर्थ-परत्वम् अत्र विशेष्येत्य्-आदिना उक्तम् अपि प्रत्युक्तम्, बाधकाभावे विशिष्टान्वयस्य बहुशः प्रतिपादितत्वात् ।  
-अन्यथा "बहु स्यां प्रजायेय", "तद् आत्मानम् स्वयम् अकुरुत" इत्य्-आदौ प्रतीयमानोपादानत्वस्य स्वारस्याद् विशेष्य-मात्रान्वयेन स्वरूप-परिणाम-वादी विजयी स्यात् ।  
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+(लक्ष्म्य् उपायत्व-दीपः) अत एव "सविशेषणे हि" इति न्यायस्य विशेष्यान्वय-बाधे सति एव विशेषणान्वयित्वम्, इतरथा तु विशेष्य-मात्रान्वयित्वम् इत्य्-अर्थ-परत्वम् अत्र विशेष्येत्य्-आदिना उक्तम् अपि प्रत्युक्तम्, बाधकाभावे विशिष्टान्वयस्य बहुशः प्रतिपादितत्वात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+This also answers the interpretation of the maxim beginning “सəवशिेषणे ही” (For, in the case of a qualified expression...), according to which the connection is with the qualifier only if connection with the substantive is obstructed, and otherwise with the substantive alone. It has repeatedly been shown that in the absence of an obstacle the connection is with the qualified whole.
+</details>
+
+<details><summary>मूलम्</summary>
+
+(लक्ष्म्य् उपायत्व-दीपः) अत एव "सविशेषणे हि" इति न्यायस्य विशेष्यान्वय-बाधे सति एव विशेषणान्वयित्वम्, इतरथा तु विशेष्य-मात्रान्वयित्वम् इत्य्-अर्थ-परत्वम् अत्र विशेष्येत्य्-आदिना उक्तम् अपि प्रत्युक्तम्, बाधकाभावे विशिष्टान्वयस्य बहुशः प्रतिपादितत्वात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अन्यथा "बहु स्यां प्रजायेय", "तद् आत्मानम् स्वयम् अकुरुत" इत्य्-आदौ प्रतीयमानोपादानत्वस्य स्वारस्याद् विशेष्य-मात्रान्वयेन स्वरूप-परिणाम-वादी विजयी स्यात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Otherwise, in “बहु स्यां प्रजायेय” (May I become many; may I be born forth) and “तदात्मानं स्वयमकुरुते” (That made itself), the natural connection of material causality with the substantive alone would establish the view that Brahman's very essence undergoes transformation.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अन्यथा "बहु स्यां प्रजायेय", "तद् आत्मानम् स्वयम् अकुरुत" इत्य्-आदौ प्रतीयमानोपादानत्वस्य स्वारस्याद् विशेष्य-मात्रान्वयेन स्वरूप-परिणाम-वादी विजयी स्यात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 निर्विकारत्व-श्रुति-विरोधेन विशेष्य-बाधाद् विशेषण-मात्रान्वयेन प्रकृति-मात्रोपादानत्व-वादी विजयेत ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Alternatively, since the scriptures declaring its immutability prevent that connection, the attribution to the qualifier alone would establish the view that prakṛti alone is the material cause.
+</details>
+
+<details><summary>मूलम्</summary>
+
+निर्विकारत्व-श्रुति-विरोधेन विशेष्य-बाधाद् विशेषण-मात्रान्वयेन प्रकृति-मात्रोपादानत्व-वादी विजयेत ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यत् तु, अन्यथेत्य्-आदिना लक्ष्म्या इव तत्-पतित्वस्य अप्य् उपायत्वम् आपादितम्, तद् आपाततः पतित्वस्य  
 स्वामित्व-पर्यवसन्न-शेषित्व-रूपतया "उकारो  
 ऽनन्यार्हं नियमयति सम्बन्धम् अनयोः" इत्य्-अभियुक्तोक्त-रीत्या  
 लक्ष्मी-सम्बन्ध-रूपत्वेन कारुण्य-सौशील्यादि-गुणवत् सूपसदत्वादि-मुखेन उपायत्वस्य इष्टत्वात् । [[P121]]
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+The objection that the Lord's being Lakṣmī's husband would itself become a means, just as Lakṣmī would, is only superficially attractive. His husbandhood is a qualifying property ultimately signifying lordship; as the learned have said, “उकारोऽनन्याहर्वं əनयमयɚत सम्बन्धमनयोः” (The syllable u restricts the relationship between these two to one exclusive of any other). Being the relationship with Lakṣmī, it is indeed accepted as contributing to the means, by making him readily accessible, like compassion, gracious condescension and similar qualities.
+</details>
+
+<details><summary>मूलम्</summary>
+
+यत् तु, अन्यथेत्य्-आदिना लक्ष्म्या इव तत्-पतित्वस्य अप्य् उपायत्वम् आपादितम्, तद् आपाततः पतित्वस्य  
+स्वामित्व-पर्यवसन्न-शेषित्व-रूपतया "उकारो  
+ऽनन्यार्हं नियमयति सम्बन्धम् अनयोः" इत्य्-अभियुक्तोक्त-रीत्या  
+लक्ष्मी-सम्बन्ध-रूपत्वेन कारुण्य-सौशील्यादि-गुणवत् सूपसदत्वादि-मुखेन उपायत्वस्य इष्टत्वात् । [[P121]]
+</details>
+
+<details><summary>लक्ष्मी-कटाक्षम् (श्रीवत्साङ्काचार्यः)</summary>
 
 (ल.क) "सविशेषणे हि" ऎऩ्गिऱ न्यायमुम् विसेष्यत्तिल् सेरुवदऱ्कुत् तडै इरुन्दाल् ताऩ् विशेषणत्तिल् अन्वयिक्कुम् ऎऩ्बदैक् काट्ट वन्ददु. पिराट्टियुम् उत्तेच्यगोडियिल् अन्वयिप्पदाल् इङ्गु ऎन्दविदमाऩ पादगमुम् इल्लै ऎऩ्बदैक् काट्टिऩोमे. इप्पडि ऒप्पविल्लै ऎऩ्ऱाल् - "बहु स्यां प्रजायेय", "तद् आत्मानम् स्वयम् अकुरुत" ऎऩ्बऩ पोऩ्ऱविडङ्गळिल् उपादानत्वम् नऩ्गु विळङ्गुगिऱबडियाल् - विसेष्य मात्रत्तिल् अन्वयिप्पदु ऎऩ्ऱ निलै कॊण्डु "ब्रह्मस्वरूपमे जगत्सृष्ट्यादि वेळैगळिल् परिणमिक्किऱदु” ऎऩ्ऱ परिणामवादि जयिप्पाऩ्. इदे पोल् ऎन्दविदमाऩ विकारत्तैयुम् अडैयादु ब्रह्मम् ऎऩ्ऱु विकारिगळ् विशेषणमात्रान्वयत्तै काट्टुगिऱबडियाल् साङ्ग्यवादि जयिप्पाऩ्. इङ्गु सिलर् इदैक् कॊण्डु लष्मिक्कुम् उपायत्वम् अवळदु पदियैप् पोऩ्ऱु उण्डु- ऎऩ्ऱु कूऱुगिऱार्गळ्. अदु सम्ब्रदायत्तुक्कु मुरणागुम्. "उकारो ऽनन्यार्हम्" ऎऩ्ऱु अष्टच्लोकियिल् श्रीबट्टर् अरुळियदऱ्कु इदु माऱाऩदु. लष्मियुडऩ् ऎम्बॆरुमाऩुक्कु निलैत्त सम्बन्धम् इरुप्पदाल् कारुण्य-शौचील्यादि कुणवाऩाग भगवाऩ् उळ्ळबडियाल् - ऎळिदिल् नम्माल् आच्रयिक्कक् कूडियवऩ् = सूपसदः ऎऩ्बदैक् काट्टवे अदु पयऩ्बट्टदु. इत्तगैय पुरुषकारानुगुणमाऩ उपायत्वम् पिराट्टिक्कु पूर्वबक्षिगळुम् ऒप्पियदे. [[P122]]
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > “आब्रह्म-स्तम्ब-पर्यन्ता जगद्-अन्तर्-व्यवस्थिताः ।  
-> प्राणिनः कर्म-जनित-संसार-वश-वर्तिनः ॥  
+> प्राणिनः कर्म-जनित-संसार-वश-वर्तिनः ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+The argument beginning 'Moreover, being the means...' is likewise incongruous. The Bhāṣyakāra cites the following and similar passages:
+
+From Brahmā down to a clump of grass, living beings situated within the world are subject to transmigration arising from karma.
+</details>
+
+<details><summary>मूलम्</summary>
+
+> “आब्रह्म-स्तम्ब-पर्यन्ता जगद्-अन्तर्-व्यवस्थिताः ।  
+> प्राणिनः कर्म-जनित-संसार-वश-वर्तिनः ॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 > यतस् ततो न ते ध्याने ध्यानिनाम् उपकारकाः ।  
-> अविद्यान्तर्गतास् सर्वे ते हि संसार-गोचराः ॥  
+> अविद्यान्तर्गतास् सर्वे ते हि संसार-गोचराः ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Hence they do not assist meditators in meditation; all are encompassed by ignorance and fall within the sphere of saṃsāra.
+</details>
+
+<details><summary>मूलम्</summary>
+
+> यतस् ततो न ते ध्याने ध्यानिनाम् उपकारकाः ।  
+> अविद्यान्तर्गतास् सर्वे ते हि संसार-गोचराः ॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 > पश्चाद्-उद्भूत-बोधाश् च ध्याने नैवोपकारकाः ।  
-> नैसर्गिको न वै बोधस् तेषाम् अप्य् अन्यतो यतः ॥  
-> तस्मात् तद् अमलं ब्रह्म निसर्गाद् एव बोधवत् ॥”
+> नैसर्गिको न वै बोधस् तेषाम् अप्य् अन्यतो यतः ॥
+</details>
 
-इत्य्-आदि-वचनोपादानेन प्रकृति-संसृष्टस्य तद्-वियुक्तस्य च जीवात्म-स्वरूपस्य ध्येयत्वाभावम् उपपादयद्भिः भाष्य-कारैर् एव समान-न्यायतया प्रपत्ति-विषयत्वाभावस्य अपि प्रतिपादित-प्रायत्वेन जगत उपायत्वस्य निराकृतत्वात् ।  
-न चैवं जगन्नाथम् इति विशेषण-वैयर्थ्यम् ; उपायत्वोपयुक्त-सर्व-स्वामित्व-प्रतिपादनार्थत्वात् तस्य ।  
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Those whose awareness has arisen subsequently are likewise of no assistance, for their awareness is not natural but arises through another.
+</details>
+
+<details><summary>मूलम्</summary>
+
+> पश्चाद्-उद्भूत-बोधाश् च ध्याने नैवोपकारकाः ।  
+> नैसर्गिको न वै बोधस् तेषाम् अप्य् अन्यतो यतः ॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+> तस्मात् तद् अमलं ब्रह्म निसर्गाद् एव बोधवत् ॥” इत्य्-आदि-वचनोपादानेन प्रकृति-संसृष्टस्य तद्-वियुक्तस्य च जीवात्म-स्वरूपस्य ध्येयत्वाभावम् उपपादयद्भिः भाष्य-कारैर् एव समान-न्यायतया प्रपत्ति-विषयत्वाभावस्य अपि प्रतिपादित-प्रायत्वेन जगत उपायत्वस्य निराकृतत्वात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Therefore that stainless Brahman is possessed of knowledge by its very nature.
+
+By demonstrating that the individual self, whether associated with prakṛti or separated from it, is not the object of meditation, the Bhāṣyakāra has virtually demonstrated, by the same reasoning, that it is not the object of surrender either.
+</details>
+
+<details><summary>मूलम्</summary>
+
+> तस्मात् तद् अमलं ब्रह्म निसर्गाद् एव बोधवत् ॥” इत्य्-आदि-वचनोपादानेन प्रकृति-संसृष्टस्य तद्-वियुक्तस्य च जीवात्म-स्वरूपस्य ध्येयत्वाभावम् उपपादयद्भिः भाष्य-कारैर् एव समान-न्यायतया प्रपत्ति-विषयत्वाभावस्य अपि प्रतिपादित-प्रायत्वेन जगत उपायत्वस्य निराकृतत्वात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+न चैवं जगन्नाथम् इति विशेषण-वैयर्थ्यम् ;
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Thus the world's being the means is excluded.
+</details>
+
+<details><summary>मूलम्</summary>
+
+न चैवं जगन्नाथम् इति विशेषण-वैयर्थ्यम् ;
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+उपायत्वोपयुक्त-सर्व-स्वामित्व-प्रतिपादनार्थत्वात् तस्य ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Yet the qualification 'Lord of the world' is not pointless, since it establishes universal lordship, which is relevant to being the means.
+</details>
+
+<details><summary>मूलम्</summary>
+
+उपायत्वोपयुक्त-सर्व-स्वामित्व-प्रतिपादनार्थत्वात् तस्य ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 लक्ष्मीपतिर् इत्य् अत्राप्य् एवं किं न स्याद् इति वाच्यम्, लक्ष्म्याम् उपायत्वान्वये बाधकाभावात् साधक-सहस्राच् च लक्ष्मीपतिर् इत्य् अस्य न तत्-साम्यं सम्भवति ।
+</details>
 
-किञ्च “एवं सति” इत्य्-आदिना अखण्डार्थ-वादि-विजयापादनं च असमञ्जसम् ।  
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Nor can the same explanation be applied to 'Lord of Lakṣmī', since there is no obstacle to connecting being the means with Lakṣmī,
+</details>
+
+<details><summary>मूलम्</summary>
+
+लक्ष्मीपतिर् इत्य् अत्राप्य् एवं किं न स्याद् इति वाच्यम्, लक्ष्म्याम् उपायत्वान्वये बाधकाभावात् साधक-सहस्राच् च लक्ष्मीपतिर् इत्य् अस्य न तत्-साम्यं सम्भवति ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+किञ्च “एवं सति” इत्य्-आदिना अखण्डार्थ-वादि-विजयापादनं च असमञ्जसम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+and there are thousands of proofs
+</details>
+
+<details><summary>मूलम्</summary>
+
+किञ्च “एवं सति” इत्य्-आदिना अखण्डार्थ-वादि-विजयापादनं च असमञ्जसम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 तथा हि आनन्दमयाधिकरण-भाष्ये “तत्त्वम् असि” इत्य्-अत्र तत्-त्वम्-पदयोर् लक्षणा-परिहाराय “अथ उच्येत - समानाधिकरण-वृत्तानाम्” इत्य्-आरभ्य “यथा नीलम् उत्पलम् इति पद-द्वयस्य विशेष्यैकत्व-प्रतिपादन-परत्वेन नीलत्वोत्पलत्व-रूप-विशेषण-द्वयं न विवक्ष्यते”  
 इत्य्-अन्तेन गौर् अनित्या इत्य्-आदाव् इव विशेष्यांशस्य शक्याद् अन्येन रूपेण उपस्थित्य्-अभावाद् विशेषणाविवक्षा-मात्रेण न लक्षणेत्य्-अभिधाय, “तद्-विवक्षायां हि” इत्य्-आदिना अन्योन्य-विशिष्टस्य अन्योन्येन  
 विशेष्टव्यत्वापत्त्या विशेषणानां परस्-पराश्रितत्वं  
 तद्-अविवक्षानङ्गीकारे बाधकम् उक्तं पूर्व-पक्षिणा, “सर्वेष्व् एव वाक्येषु” इत्य्-आदि-सिद्धान्त-ग्रन्थे व्युत्पत्ति-सिद्ध-तत्-पदार्थ-संसर्ग-विशेषस्य एव वाक्यात् प्रतीतिर् आस्थेया, अन्यथा विशेषणांशस्य अविवक्षितत्वे  
-नीलं घटम् आनय इत्य्-उक्ते नीलता-विशिष्टानयनं [[P123]]
+नीलं घटम् आनय इत्य्-उक्ते नीलता-विशिष्टानयनं [[P123]] न स्यात्।
+</details>
 
-न स्यात्। न च नीलत्वोत्पलत्वयोरविवक्षितत्वेऽपि उपलक्षणत्वेन व्यावर्तकत्वसम्भवात् नियमसिद्धिरिति वाच्यम्। नीलं घटमानयेत्युक्ते पूर्वं नीलः पाकेनेदानीं रक्तश्च यो घटः सोऽप्यानीयते। नीलत्वोपलक्षितत्वात् तस्यापि। तस्मात् "सत्यं ज्ञानमनन्तं ब्रह्म" इत्यादिसामानाधिकरण्यनिर्देशेष्वपि सत्यत्वज्ञानत्वानन्तत्वविशिष्टं ब्रह्मशब्दाभिधेयमिति सविशेषमेव ब्रह्म प्रतीयत इत्यभिधाय, न च विशेषणविवक्षायामितरविशिष्टाकारं वस्त्वन्येन विशेष्टव्यम्, अपि तु सर्वैर्विशेषणैस्स्वरूपमेव विशेष्यम्, तथा हि, "भिन्नप्रवृत्तिनिमित्तानां शब्दानामेकस्मिन्नर्थे वृत्तिस्सामानाधिकरण्य"मित्यादिना नीलमुत्पलमित्यादावुद्देश्यविधेयभावस्थले नामार्थयोरभेदेनैवान्वयबोध इत्यत्रार्थपदस्य विशेष्यपरतया नीलत्वाश्रयस्योत्पलत्वाश्रयस्य चाभेदरूपः। नीलत्वोत्पलत्वयोस्तु सामानाधिकरण्यरूपस्संसर्गः प्रतीयते, विशेषणाधिकरणैक्यस्य विशेषणगतैकाधिकरणकत्वस्य च समानसंवित्संवेद्यत्वात् विशेषणानां विशेष्यवृत्तित्वं तत्तत्पदेनैव लभ्यते, परस्पराश्रितत्वस्य अपदार्थत्वाद्वाक्यार्थत्वाप्रसङ्गः, उद्देश्यविधेयभावस्थले तु, सास्नादिमान् गोशब्दवाच्यः, "तप्ते पयसि दध्यानयति, सा वैश्वदेवी" इत्यादौ लोके वेदे च गोशब्दवाच्यत्व-विश्वेदेव-देवताकत्वरूपविशेषणयोस्सास्नादिविशिष्टव्यक्तिपयोविशिष्टदधिवृत्तिरूप-संसर्गः प्रतीयते; तद्वत् प्रकृते च, "सत्यं ज्ञानमनन्तं च यत्तद्ब्रह्मे"ति लक्ष्यतावच्छेदकीभूतब्रह्मशब्दार्थबृहत्त्वविशेषणस्य सत्यत्वज्ञानत्वानन्तत्व-विशिष्टवृत्तित्वं प्रतीयते; सत्यादिपदत्रये तु तदर्थानां परस्परमुद्देश्यविधेयभावाप्रतीत्या पदार्थतावच्छेदकतया प्रतीयमान-सत्यत्वादीनां परस्परं सामानाधिकरण्यरूप एव संसर्गः प्रतीयत इति युक्तम्। परस्पराश्रितत्वस्य तु प्रसक्तिरेव नास्तीत्यर्थपरेण भाष्येण समानाधिकरणव्यधिकरणसाधारण्येन उद्देश्यविधेयभावे सत्यसति च [[P124]]
+<details><summary>सर्वाष् टीकाः</summary>
 
-तत्र विशेषणानां विशेष्य-मात्रान्वयस् स्वारसिक इति नाभिहितम्, किन्तु "विशेषण-विवक्षायाम् इतर-विशिष्टाकारं वस्त्व् अन्येन विशेष्टव्यम्" इत्य्-अनेन यत्र विशिष्टस्य विशेष्टव्यत्वं "सपुत्रो देवदत्तः पिङ्गलः सो ऽस्य मुख्यार्थः" इत्य्-आदौ, विशेषण-वृत्तित्वम् इत्य्-अभिप्राय-सूचनेन यथायोग्यं तात्पर्यानुसारेण विशेष्यान्वयो विशेषणान्वयो विशिष्टान्वयश् च सम्भवतीत्य् एव अभिहितम् ।  
+<details><summary>GPT-6.2 Sol</summary>
+
+for it; the two cases are not alike.
+
+Moreover, the contention that this would lead to the victory of the advocate of an undifferentiated sentence meaning is inappropriate. In the commentary on the Ānandamaya-adhikaraṇa, concerning “तत्त्वमɛस” (That thou art), the opponent attempts to avoid secondary signification of the words tat and tvam. In the passage beginning “अHोच्चिेत-समानाɚधकरणवृत्तिानाम्” [reading corrupt] and ending “यHा नीलमुत्पलɚमɚत पदद्वयस्य əवशिेष्यैकत्वप्रɚतपादनपरत्वेन नीलत्वोत्पलत्वरूपəवशिेषणद्वयं न əववक्ष्यते” (Just as, in 'a blue lotus', the two words aim at establishing the unity of the substantive and the two qualifiers, blueness and lotushood, are not intended), he argues that merely intending a qualifier does not amount to secondary signification, since, as in 'the cow is impermanent', the substantive is not presented under an aspect other than that directly denoted. In the passage beginning “तɘद्ववक्षायां əह” (For if those are intended), the opponent adduces the mutual dependence of the qualifiers as an objection to intending them: the object qualified by one would have to be qualified in turn by the other.
+
+In the passage giving the established conclusion, beginning “सवर्थोष्वेव वाüयेषु” (In all sentences), it is maintained that the meaning of a sentence is the particular relation between the meanings of its words established by linguistic usage.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तथा हि आनन्दमयाधिकरण-भाष्ये “तत्त्वम् असि” इत्य्-अत्र तत्-त्वम्-पदयोर् लक्षणा-परिहाराय “अथ उच्येत - समानाधिकरण-वृत्तानाम्” इत्य्-आरभ्य “यथा नीलम् उत्पलम् इति पद-द्वयस्य विशेष्यैकत्व-प्रतिपादन-परत्वेन नीलत्वोत्पलत्व-रूप-विशेषण-द्वयं न विवक्ष्यते”  
+इत्य्-अन्तेन गौर् अनित्या इत्य्-आदाव् इव विशेष्यांशस्य शक्याद् अन्येन रूपेण उपस्थित्य्-अभावाद् विशेषणाविवक्षा-मात्रेण न लक्षणेत्य्-अभिधाय, “तद्-विवक्षायां हि” इत्य्-आदिना अन्योन्य-विशिष्टस्य अन्योन्येन  
+विशेष्टव्यत्वापत्त्या विशेषणानां परस्-पराश्रितत्वं  
+तद्-अविवक्षानङ्गीकारे बाधकम् उक्तं पूर्व-पक्षिणा, “सर्वेष्व् एव वाक्येषु” इत्य्-आदि-सिद्धान्त-ग्रन्थे व्युत्पत्ति-सिद्ध-तत्-पदार्थ-संसर्ग-विशेषस्य एव वाक्यात् प्रतीतिर् आस्थेया, अन्यथा विशेषणांशस्य अविवक्षितत्वे  
+नीलं घटम् आनय इत्य्-उक्ते नीलता-विशिष्टानयनं [[P123]] न स्यात्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+न च नीलत्वोत्पलत्वयोरविवक्षितत्वेऽपि उपलक्षणत्वेन व्यावर्तकत्वसम्भवात् नियमसिद्धिरिति वाच्यम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Otherwise, if the qualifiers were not intended, upon being told “नीलमुत्पलमानय” (Bring a blue lotus), one would not invariably bring a lotus qualified by blueness [reading नैत्य as नीलत्व].
+</details>
+
+<details><summary>मूलम्</summary>
+
+न च नीलत्वोत्पलत्वयोरविवक्षितत्वेऽपि उपलक्षणत्वेन व्यावर्तकत्वसम्भवात् नियमसिद्धिरिति वाच्यम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नीलं घटमानयेत्युक्ते पूर्वं नीलः पाकेनेदानीं रक्तश्च यो घटः सोऽप्यानीयते।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Nor can it be said that the restriction is established even without intending blueness and lotushood because they serve as incidental identifying marks.
+</details>
+
+<details><summary>मूलम्</summary>
+
+नीलं घटमानयेत्युक्ते पूर्वं नीलः पाकेनेदानीं रक्तश्च यो घटः सोऽप्यानीयते।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नीलत्वोपलक्षितत्वात् तस्यापि।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+For then, when one is told “नीलं घटमानय” (Bring a blue pot),
+</details>
+
+<details><summary>मूलम्</summary>
+
+नीलत्वोपलक्षितत्वात् तस्यापि।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तस्मात् "सत्यं ज्ञानमनन्तं ब्रह्म" इत्यादिसामानाधिकरण्यनिर्देशेष्वपि सत्यत्वज्ञानत्वानन्तत्वविशिष्टं ब्रह्मशब्दाभिधेयमिति सविशेषमेव ब्रह्म प्रतीयत इत्यभिधाय, न च विशेषणविवक्षायामितरविशिष्टाकारं वस्त्वन्येन विशेष्टव्यम्, अपि तु सर्वैर्विशेषणैस्स्वरूपमेव विशेष्यम्, तथा हि, "भिन्नप्रवृत्तिनिमित्तानां शब्दानामेकस्मिन्नर्थे वृत्तिस्सामानाधिकरण्य"मित्यादिना नीलमुत्पलमित्यादावुद्देश्यविधेयभावस्थले नामार्थयोरभेदेनैवान्वयबोध इत्यत्रार्थपदस्य विशेष्यपरतया नीलत्वाश्रयस्योत्पलत्वाश्रयस्य चाभेदरूपः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+one might bring a pot formerly blue but now red through firing, since it too is identified by having been blue. Thus in expressions in co-reference such as “सत्यं ज्ञानमनन्तं ब्रह्म” (Brahman is truth, knowledge and infinity), Brahman is denoted as qualified by truth, knowledge and infinitude; it is a differentiated Brahman that is understood. When the qualifiers are intended, the thing already qualified by one is not the substantive of another; rather its essential nature itself is qualified by them all.
+
+Thus, by the definition “ɛभन्नप्रवृɛत्तिəनɚमत्तिानां शिब्दानामेकɠस्मन्नHर्थो वृɛत्तिस्सामानाɚधकरण्यम्” (Co-reference is the application to one object of words having different grounds of application), in such expressions as 'blue lotus' the connection between nominal meanings is understood as identity in the case of subject and predicate. The meaning of the expression 'object' is the substantive: the locus of blueness and the locus of lotushood are identical.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तस्मात् "सत्यं ज्ञानमनन्तं ब्रह्म" इत्यादिसामानाधिकरण्यनिर्देशेष्वपि सत्यत्वज्ञानत्वानन्तत्वविशिष्टं ब्रह्मशब्दाभिधेयमिति सविशेषमेव ब्रह्म प्रतीयत इत्यभिधाय, न च विशेषणविवक्षायामितरविशिष्टाकारं वस्त्वन्येन विशेष्टव्यम्, अपि तु सर्वैर्विशेषणैस्स्वरूपमेव विशेष्यम्, तथा हि, "भिन्नप्रवृत्तिनिमित्तानां शब्दानामेकस्मिन्नर्थे वृत्तिस्सामानाधिकरण्य"मित्यादिना नीलमुत्पलमित्यादावुद्देश्यविधेयभावस्थले नामार्थयोरभेदेनैवान्वयबोध इत्यत्रार्थपदस्य विशेष्यपरतया नीलत्वाश्रयस्योत्पलत्वाश्रयस्य चाभेदरूपः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नीलत्वोत्पलत्वयोस्तु सामानाधिकरण्यरूपस्संसर्गः प्रतीयते, विशेषणाधिकरणैक्यस्य विशेषणगतैकाधिकरणकत्वस्य च समानसंवित्संवेद्यत्वात् विशेषणानां विशेष्यवृत्तित्वं तत्तत्पदेनैव लभ्यते, परस्पराश्रितत्वस्य अपदार्थत्वाद्वाक्यार्थत्वाप्रसङ्गः, उद्देश्यविधेयभावस्थले तु, सास्नादिमान् गोशब्दवाच्यः, "तप्ते पयसि दध्यानयति, सा वैश्वदेवी" इत्यादौ लोके वेदे च गोशब्दवाच्यत्व-विश्वेदेव-देवताकत्वरूपविशेषणयोस्सास्नादिविशिष्टव्यक्तिपयोविशिष्टदधिवृत्तिरूप-संसर्गः प्रतीयते;
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+As for blueness and lotushood themselves, their relation is that of having a common locus. The identity of the loci of the qualifiers and the sharing of one locus by the qualifiers are cognized in the same cognition. Each word itself establishes the qualifier's presence in the substantive. Mutual inherence of the qualifiers is not the meaning of any word, and hence cannot become the sentence meaning.
+
+But in an expression involving subject and predicate, whether in ordinary speech or in the Veda, such as “सास्नाɘदमान् गोशिब्दवाच्यः” (That which possesses a dewlap and the like is denoted by 'cow') and “तप्ते पयɛस दध्यानयɚत, सा वैश्वदेवी” (He pours curds into heated milk; it belongs to the All-gods), the properties of being denoted by 'cow' and of having the Viśve Devas as deity are understood to reside respectively in the individual qualified by a dewlap and the curds qualified by milk.
+</details>
+
+<details><summary>मूलम्</summary>
+
+नीलत्वोत्पलत्वयोस्तु सामानाधिकरण्यरूपस्संसर्गः प्रतीयते, विशेषणाधिकरणैक्यस्य विशेषणगतैकाधिकरणकत्वस्य च समानसंवित्संवेद्यत्वात् विशेषणानां विशेष्यवृत्तित्वं तत्तत्पदेनैव लभ्यते, परस्पराश्रितत्वस्य अपदार्थत्वाद्वाक्यार्थत्वाप्रसङ्गः, उद्देश्यविधेयभावस्थले तु, सास्नादिमान् गोशब्दवाच्यः, "तप्ते पयसि दध्यानयति, सा वैश्वदेवी" इत्यादौ लोके वेदे च गोशब्दवाच्यत्व-विश्वेदेव-देवताकत्वरूपविशेषणयोस्सास्नादिविशिष्टव्यक्तिपयोविशिष्टदधिवृत्तिरूप-संसर्गः प्रतीयते;
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तद्वत् प्रकृते च, "सत्यं ज्ञानमनन्तं च यत्तद्ब्रह्मे"ति लक्ष्यतावच्छेदकीभूतब्रह्मशब्दार्थबृहत्त्वविशेषणस्य सत्यत्वज्ञानत्वानन्तत्व-विशिष्टवृत्तित्वं प्रतीयते;
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Similarly here, “सत्यं ज्ञानमनन्तं चि यत्तिद्ब्रह्म” (What is true, knowledge and infinite is Brahman), the qualifying property of being denoted by Brahman, delimiting the thing defined, is understood to reside in that which is qualified by truth, knowledge and infinitude.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तद्वत् प्रकृते च, "सत्यं ज्ञानमनन्तं च यत्तद्ब्रह्मे"ति लक्ष्यतावच्छेदकीभूतब्रह्मशब्दार्थबृहत्त्वविशेषणस्य सत्यत्वज्ञानत्वानन्तत्व-विशिष्टवृत्तित्वं प्रतीयते;
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+सत्यादिपदत्रये तु तदर्थानां परस्परमुद्देश्यविधेयभावाप्रतीत्या पदार्थतावच्छेदकतया प्रतीयमान-सत्यत्वादीनां परस्परं सामानाधिकरण्यरूप एव संसर्गः प्रतीयत इति युक्तम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+As between the three words beginning with satya, however, there is no understanding of their meanings as subject and predicate of one another. Truth and the other properties, apprehended as delimiting the word meanings, have merely the relation of sharing a locus. There is no occasion at all for mutual inherence.
+</details>
+
+<details><summary>मूलम्</summary>
+
+सत्यादिपदत्रये तु तदर्थानां परस्परमुद्देश्यविधेयभावाप्रतीत्या पदार्थतावच्छेदकतया प्रतीयमान-सत्यत्वादीनां परस्परं सामानाधिकरण्यरूप एव संसर्गः प्रतीयत इति युक्तम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+परस्पराश्रितत्वस्य तु प्रसक्तिरेव नास्तीत्यर्थपरेण भाष्येण समानाधिकरणव्यधिकरणसाधारण्येन उद्देश्यविधेयभावे सत्यसति च [[P124]] तत्र विशेषणानां विशेष्य-मात्रान्वयस् स्वारसिक इति नाभिहितम्, किन्तु "विशेषण-विवक्षायाम् इतर-विशिष्टाकारं वस्त्व् अन्येन विशेष्टव्यम्" इत्य्-अनेन यत्र विशिष्टस्य विशेष्टव्यत्वं "सपुत्रो देवदत्तः पिङ्गलः सो ऽस्य मुख्यार्थः" इत्य्-आदौ, विशेषण-वृत्तित्वम् इत्य्-अभिप्राय-सूचनेन यथायोग्यं तात्पर्यानुसारेण विशेष्यान्वयो विशेषणान्वयो विशिष्टान्वयश् च सम्भवतीत्य् एव अभिहितम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+The commentary, applicable also to the adhikaraṇa concerning co-reference, has this meaning; it does not assert that whether or not there is subject-predicate relation, the qualifiers naturally connect with the substantive alone. Rather, in the discussion of whether a thing qualified by one property is qualified by another, the intended implication is that where a qualified entity is itself the substantive, as in “सपुत्रो देवदत्तिः əपङ्गलः” (Devadatta together with his son is tawny; the ensuing words of the transcript are uncertain), the property may extend to the qualifier.
+</details>
+
+<details><summary>मूलम्</summary>
+
+परस्पराश्रितत्वस्य तु प्रसक्तिरेव नास्तीत्यर्थपरेण भाष्येण समानाधिकरणव्यधिकरणसाधारण्येन उद्देश्यविधेयभावे सत्यसति च [[P124]] तत्र विशेषणानां विशेष्य-मात्रान्वयस् स्वारसिक इति नाभिहितम्, किन्तु "विशेषण-विवक्षायाम् इतर-विशिष्टाकारं वस्त्व् अन्येन विशेष्टव्यम्" इत्य्-अनेन यत्र विशिष्टस्य विशेष्टव्यत्वं "सपुत्रो देवदत्तः पिङ्गलः सो ऽस्य मुख्यार्थः" इत्य्-आदौ, विशेषण-वृत्तित्वम् इत्य्-अभिप्राय-सूचनेन यथायोग्यं तात्पर्यानुसारेण विशेष्यान्वयो विशेषणान्वयो विशिष्टान्वयश् च सम्भवतीत्य् एव अभिहितम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 तथा च स्वयं यस् साक्षान् मत्-प्राप्त्युपायस् स लक्ष्मी-पतिर् अहम् इत्य्-उपायोद्देशेन लक्ष्मी-विशिष्ट-नारायणत्व-विधानेन उपायत्वे  
-लक्ष्मी-विशिष्टाश्रितत्वम् अपि विहितं चेन् नानुपपत्तिः ।  
+लक्ष्मी-विशिष्टाश्रितत्वम् अपि विहितं चेन् नानुपपत्तिः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+According to fitness and intention there may be connection with the substantive, with the qualifier, or with the qualified whole [the transcript's wording in the sentence introducing this example appears to lack a negative]. Consequently, in 'I myself, the Lord of Lakṣmī, am the direct means to attaining me', being the means is the subject and being Nārāyaṇa qualified by Lakṣmī is predicated.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तथा च स्वयं यस् साक्षान् मत्-प्राप्त्युपायस् स लक्ष्मी-पतिर् अहम् इत्य्-उपायोद्देशेन लक्ष्मी-विशिष्ट-नारायणत्व-विधानेन उपायत्वे  
+लक्ष्मी-विशिष्टाश्रितत्वम् अपि विहितं चेन् नानुपपत्तिः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 न च उपायत्वस्य लक्ष्मी-रूप-विशेषण-वृत्तित्व-रूपम् अपदार्थत्वाद् अवाक्यार्थत्वाच् च कथं प्रतीयत इति वाच्यम्, लक्ष्मी-पतिर् इति पदेन लक्ष्मीपतित्व-रूप-पदार्थतावच्छेदकापेक्षया प्रतीयमान-लक्ष्मी-विशिष्ट-भगवत्-स्वरूपस्य विशेष्यतया उपाय-पदेन उपायत्वापेक्षया
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+If the locus of being the means is thereby prescribed as the qualified whole, there is no difficulty. It cannot be objected that the presence of being the means in the qualifier Lakṣmī is neither a word meaning nor a sentence meaning and therefore cannot be understood. By the word 'Lord of Lakṣmī', the essential nature of the Lord qualified by Lakṣmī is apprehended as the substantive relative to the property delimiting the meaning of that word.
+</details>
+
+<details><summary>मूलम्</summary>
+
+न च उपायत्वस्य लक्ष्मी-रूप-विशेषण-वृत्तित्व-रूपम् अपदार्थत्वाद् अवाक्यार्थत्वाच् च कथं प्रतीयत इति वाच्यम्, लक्ष्मी-पतिर् इति पदेन लक्ष्मीपतित्व-रूप-पदार्थतावच्छेदकापेक्षया प्रतीयमान-लक्ष्मी-विशिष्ट-भगवत्-स्वरूपस्य विशेष्यतया उपाय-पदेन उपायत्वापेक्षया
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 विशेष्यतया प्रतीयमानोपायेन सह अभेदे वाक्येन प्रतीयमाने समान-संवित्-संवेद्यतया उपायत्वे  
-लक्ष्मी-विशिष्टाभिन्न-वृत्तित्वस्य प्रतीतौ विरोधाभावात् ।  
+लक्ष्मी-विशिष्टाभिन्न-वृत्तित्वस्य प्रतीतौ विरोधाभावात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+By the word 'means', the means is apprehended as the substantive relative to being the means. Their identity is understood from the sentence; in the very same cognition it may be understood that being the means resides in what is identical with the Lord qualified by Lakṣmī.
+</details>
+
+<details><summary>मूलम्</summary>
+
+विशेष्यतया प्रतीयमानोपायेन सह अभेदे वाक्येन प्रतीयमाने समान-संवित्-संवेद्यतया उपायत्वे  
+लक्ष्मी-विशिष्टाभिन्न-वृत्तित्वस्य प्रतीतौ विरोधाभावात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 अन्यथा तत्र विशिष्टाभेदस्य अविवक्षितत्वे  
 लक्ष्मी-पतिर् इति विशेषण-वैयर्थ्यं स्यात्, उपायत्वोपयोगी-लक्ष्मी-सम्बन्ध-प्रतिपादकतया तत्-सार्थक्यम् इति चेत् । [[P125]]
+</details>
 
-{'1': 'ध्येयत्वेऩ् निलै कूडादु - ऎऩ्बद़ाग पश्चाद् उद्भूतबोधास्तु ध्याने नैवोपकारकाः। नैसर्गिकॊ न वै बोधः तेषामपि अन्यतॊ यतः॥ ऎऩ्ऱु भगवद्गीतमाऩ ज्ञाऩमुडैयवरायिरुप्पदैक्काट्टि, तस्माद् तद् अमलं ब्रह्म निसर्गादेव बोधवत् ऎऩ्ऱु - परमात्मा ऒरुवरे स्वाभाविकमाऩ-विमलमाऩ ज्ञाऩादिगळै उडैयवराऩबडियाल् ध्येयर् - ऎऩ्ऱु मुडिवु कट्टियद़ु. इङ्गु ऎडुत्त इन्द़ वचऩत्तिल् लक्ष्मीपतिः ऎऩ्ऱु उळ्ळद़ाल् - लक्ष्मियुडऩ् कूडियवऩ़े ध्येयऩस्तु. अद़ावद़ु - उपास्यऩ् ऎऩ्ऱु एऱ्बडुगिऱद़ु. आगवे, ऎम्पेरुमाऩुक्कु स्वाभाविकत्तिलुम् साम्यमे. इद़ऩ्मेल् आनन्द़मयाद़िकरणत्तिल् श्रीभाष्यत्तिल् अखण्डार्थवादिगळै मऱुक्कुम् श्रीभाष्यकाररिऩ् श्रीसूक्तियैक्काट्टि, इङ्गुम् विशेषण भेद़त्ताल् विशेष्यभेद़म् कूडुम् ऎऩ्बदै मऱुक्किऱार् विरिव़ाग. अद़ऱ्कु प्रतिपङ्क्ति मॊऴिपेयर्प्पु सारस्यमाऩालुम् वाचगर्गळ् पुरिन्दुगॊळ्ळुवद़ु कष्टम्. आऩबडियाल् - सङ्ग्रहेण अङ्गुळ्ळ विषयत्तिऩ् सारांशत्तैक् काटुगिऱोम्. "तत् त्वम् असि" ऎऩ्ऱवि़डत्तिल् तत् ऎऩ्ऱ सॊल्लुम्, त्वम् ऎऩ्ऱ सॊल्लुम्, लक्षणया इङ्गु प्रयुक्तङ्गळ् ऎऩ्ऱु सॊल्बद़ु लक्षणैयैक् कॊण्डु पॊरुळ् कॊण्डऩर् अद्वैतिगळ्. इद़ै मऱुक्कत् तॊडङ्गिय नम् श्रीभाष्यकारर् - समानाधिकरणवृत्तानाम् ऎऩ्ऱ ऒरु परिय वाक्यत्तिल् - "यथा नीलम् उत्पलम् इति पद़द्वयस्य विशेष्यैकत्वप्रतिपादनपरत्वेऩ नीलत्व-उत्पलत्वरूपविशेषणद्वयं न विवक्ष्यते" ऎऩ्बद़ु वरैयिलुम् कूऱि, विशेषणाविवक्षामात्रेण न लक्षणा ऎऩ्बदैक्काट्ट, गौः अनित्या ऎऩ्ऱ पोद़ु विशेष्यांशत्तुक्कु शक्याद् अन्येऩ रूपेण उपस्थितिः न ऎऩ्बदैक् कॊण्डु विशेषणाविवक्षामात्रेण न लक्षणा ऎऩ्ऱरुळिऩार्. नी विवक्षिक्किऱाया? इल्लैया? ऎऩ्बदै ऎद़िर्पार्त्तु'} [[P126]]
+<details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT-6.2 Sol</summary>
+
+There is no contradiction. Otherwise, if identity with the qualified whole were not intended, the qualification 'Lord of Lakṣmī' would be pointless. If you say that it is meaningful as establishing the relationship with Lakṣmī which is conducive to being the means, we ask:
+</details>
+
+<details><summary>मूलम्</summary>
+
+अन्यथा तत्र विशिष्टाभेदस्य अविवक्षितत्वे  
+लक्ष्मी-पतिर् इति विशेषण-वैयर्थ्यं स्यात्, उपायत्वोपयोगी-लक्ष्मी-सम्बन्ध-प्रतिपादकतया तत्-सार्थक्यम् इति चेत् । [[P125]]
+</details>
+
+<details><summary>लक्ष्मी-कटाक्षम् (श्रीवत्साङ्काचार्यः)</summary>
+
+ध्येयत्वेऩ् निलै कूडादु - ऎऩ्बद़ाग पश्चाद् उद्भूतबोधास्तु ध्याने नैवोपकारकाः। नैसर्गिकॊ न वै बोधः तेषामपि अन्यतॊ यतः॥ ऎऩ्ऱु भगवद्गीतमाऩ ज्ञाऩमुडैयवरायिरुप्पदैक्काट्टि, तस्माद् तद् अमलं ब्रह्म निसर्गादेव बोधवत् ऎऩ्ऱु - परमात्मा ऒरुवरे स्वाभाविकमाऩ-विमलमाऩ ज्ञाऩादिगळै उडैयवराऩबडियाल् ध्येयर् - ऎऩ्ऱु मुडिवु कट्टियद़ु. इङ्गु ऎडुत्त इन्द़ वचऩत्तिल् लक्ष्मीपतिः ऎऩ्ऱु उळ्ळद़ाल् - लक्ष्मियुडऩ् कूडियवऩ़े ध्येयऩस्तु. अद़ावद़ु - उपास्यऩ् ऎऩ्ऱु एऱ्बडुगिऱद़ु. आगवे, ऎम्पेरुमाऩुक्कु स्वाभाविकत्तिलुम् साम्यमे. इद़ऩ्मेल् आनन्द़मयाद़िकरणत्तिल् श्रीभाष्यत्तिल् अखण्डार्थवादिगळै मऱुक्कुम् श्रीभाष्यकाररिऩ् श्रीसूक्तियैक्काट्टि, इङ्गुम् विशेषण भेद़त्ताल् विशेष्यभेद़म् कूडुम् ऎऩ्बदै मऱुक्किऱार् विरिव़ाग. अद़ऱ्कु प्रतिपङ्क्ति मॊऴिपेयर्प्पु सारस्यमाऩालुम् वाचगर्गळ् पुरिन्दुगॊळ्ळुवद़ु कष्टम्. आऩबडियाल् - सङ्ग्रहेण अङ्गुळ्ळ विषयत्तिऩ् सारांशत्तैक् काटुगिऱोम्. "तत् त्वम् असि" ऎऩ्ऱवि़डत्तिल् तत् ऎऩ्ऱ सॊल्लुम्, त्वम् ऎऩ्ऱ सॊल्लुम्, लक्षणया इङ्गु प्रयुक्तङ्गळ् ऎऩ्ऱु सॊल्बद़ु लक्षणैयैक् कॊण्डु पॊरुळ् कॊण्डऩर् अद्वैतिगळ्. इद़ै मऱुक्कत् तॊडङ्गिय नम् श्रीभाष्यकारर् - समानाधिकरणवृत्तानाम् ऎऩ्ऱ ऒरु परिय वाक्यत्तिल् - "यथा नीलम् उत्पलम् इति पद़द्वयस्य विशेष्यैकत्वप्रतिपादनपरत्वेऩ नीलत्व-उत्पलत्वरूपविशेषणद्वयं न विवक्ष्यते" ऎऩ्बद़ु वरैयिलुम् कूऱि, विशेषणाविवक्षामात्रेण न लक्षणा ऎऩ्बदैक्काट्ट, गौः अनित्या ऎऩ्ऱ पोद़ु विशेष्यांशत्तुक्कु शक्याद् अन्येऩ रूपेण उपस्थितिः न ऎऩ्बदैक् कॊण्डु विशेषणाविवक्षामात्रेण न लक्षणा ऎऩ्ऱरुळिऩार्. नी विवक्षिक्किऱाया? इल्लैया? ऎऩ्बदै ऎद़िर्पार्त्तु [[P126]]
 अन्वयम् वरादु - विशेषणङ्गळ् ऒऩ्ऱोडु ऒऩ्ऱु आश्रयित्तुपिऩ्गे पॊरुळैत् तरुम् - ऎऩ्बदु ऎङ्गुम् नियममे इल्लै. नीलम् उत्पलम् आनय ऎऩ्ऱ पोदु - नियममे नीलत्वविशिष्टमाऩ उत्पलत्तैये कॊळ्गिऱार्. इदु नीङ्गळ् सॊल्लुम्बडि ऒप्पुक्कॊण्डाल् पॊरुन्दादु. इदे पोल् - नीलम् घटम् आनय ऎऩ्ऱपोदु, करुप्पुमण्णाल् सॆय्यप्पट्टु एऱ्कऩवे करुप्पायुम्, अग्निसम्बन्धत्ताल् मेलुम् करुप्पाऩ कुडत्तैयुम् कॊणर्किऱाऩ्, अप्पडि इल्लाद रक्तमृदा निर्मितम्, पाकेन कृष्णं च घटम् आनयति. इन्द वैलक्षण्यम् उङ्गळुक्कुक् कूडादु.
 
 आगवे प्रकृतत्तिल् सत्यं ज्ञानम् अनन्तं ब्रह्म ऎऩ्ऱ पोदुम् सत्यत्व-ज्ञानत्व-अनन्तत्वविशिष्टमाऩ सविशेषमाऩ ब्रह्ममे तॆरिविक्कप्पट्टदागिऱदु. इदै विळक्क वैयाकरणर् कूऱिय - भिन्नप्रवृत्तिनिमित्तानां शब्दानाम् एकस्मिन् अर्थे वृत्तिः सामानाधिकरण्यम् ऎऩ्ऱ सामानाधिकरण्यत्तै विळक्किऩार्. करुऩॆय्दल् ऎऩ्ऱ पूवै आश्रयित्तु - करुमै, नॆय्दल् ऎऩ्ऱ इरण्डु धर्मङ्गळ् इरुक्किऩ्ऱऩ. इदिल् करु ऎऩ्बदु सॆव्वल्लिप् पूवैप् पोऩ्ऱु इदु सिवप्पिल्लै - ऎऩ्बदैक् काट्ट वन्ददु. नॆय्दल् ऎऩ्बदु मल्लि मुदलाऩ पूक्कळै विड वेऱाऩदु ऎऩ्बदैक् काट्ट वन्ददु. इप्पडि इरण्डु धर्मङ्गळ् ऒरे पूवै अण्डि इरुप्पिऩुम्, पॊरुळ् ऒऩ्ऱे. इदैये सामानाधिकरण्यम् ऎऩ्बार्. विशेषणङ्गळुम् ऒरे अधिकरणत्तै आश्रयित्तिरुक्कुम् पोदु इदु पोऩ्ऱ इडत्तिल् समानसंवित्वेद्यत्वम् ऎऩ्बदैक् काण्गिऱोम्. समान = ऒरे मादिरियाऩ, संवित् = ज्ञानत्ताल्, वेद्यत्वम् = अऱियुम् निलै - ऎऩ्ऱु पॊरुळ्. 'सास्नादिमान् गोशब्दवाच्यः' ऎऩ्गिऱ लौकिकवाक्यत्तिल् उद्देश्य-विधेयभावम् इरुक्किऱदु. अदावदु - अलैताडियुडऩ् कूडिय नालुगाल्-वाल् उळ्ळ प्राणी - [[P127]]
 
 गो ऎऩ्ऱ सॊल्लाल् अळैक्कप्पडुगिऱदु - ऎऩ्बदु इदर् पॊरुळ् - इङ्गु सास्नादिमान् ऎऩ्बदै मुऩ्बे अऱिन्दवऩायिऩ् - अवऩ् विषयत्तिल् सास्नादिमान् ऎऩ्बदु पूर्वप्रतिपन्नाकारः ऎऩप्पडुम्. मुऩ्बे तॆरिन्दविषयम् इदु - ऎऩ्ऱपडि. गोशब्दवाच्यः ऎऩ्बदु पुदियदाय् तॆरिविक्कप्पट्ट विषयम्. इदुवे विधेयम् ऎऩप्पडुम्. उद्देश्यवचनं पूर्वं विधेयं तु ततः परम् ऎऩ्ऱ न्यायप्पडि इप्पडि उरैत्तोम्. गोशब्दवाच्यत्व-सास्नादिविशिष्टव्यक्तिरूपसंसर्गः प्रतीयते। इदु लौकिकगोदाहरणम्.
 
-{'2': '"तप्ते पयसि दधि आनयति, सा वैश्वदेवी आमिक्षा" ऎऩ्बदु वैदिकमाऩ उदाहरणम्. नऩ्गु कॊदित्तुवरुम् पालिल् सिऱिदु तयिरै विडवुम्. विट्टदुम् अन्द पाल् कॆट्टियागि कुडैपोऩ्ऱु पात्रत्तिल् मिदक्कुम्. अडियिल् नीराग इरुक्कुम्. इदिल मेले कुडैपोऩ्ऱु कॆट्टियाऩ पगुदिक्कु आमिक्षा ऎऩ्ऱु पॆयर्. इदु ऎल्ला देवर्गळैयुम् कुऱित्तुच् सॆय्युम् वैश्वदेवयागत्तिल् अन्द देवर्गळुक्काऩ होमम् सॆय्यत्तक्क पॊरुळ् - ऎऩ्बदु इन्द वेदवाक्यत्तिऩ् करुत्तु. इङ्गुम् विश्वदेवदेवताकत्वरूपविशेषणविशिष्टपयोविशिष्टः संसर्गः एऱ्पडुगिऱदु. अदेपोल् इङ्गुम् सत्यं ज्ञानं अनन्तं ब्रह्म ऎऩ्ऱ पोदु - लक्ष्यतावच्छेदकीभूतं ब्रह्म ऎऩ्ऱ सत्तत्तिऩ् अर्त्तम्. अदु बृहत्त्व - बृंहणत्वरूपविशेषणविशिष्टमाय् इरुप्पदुडऩ् विकारमऱ्ऱुम्, अऱिवुमयम़ाऩदागवुम्, ऎङ्गुम् ऎप्पोदुम् ऎप्पॊरुळिलुम् व्यापित्तदायुम् इरुक्किऱदु - ऎऩ्गिऱ विशेषणङ्गळुडऩ् कूडियदायुम् इरुक्किऱदु. सत्यम्, ज्ञानम्, अनन्तम् ऎऩ्ऱ मूऩ्ऱु सॊऱ्कळिलुम् ऒऩ्ऱोडॊऩ्ऱु अदऩ्पॊरुळ्कळ् उद्देश्यविधेयभावम् ऎऩ्बदु इल्लै. तऩित्तु मूऩ्ऱु सॊऱ्कळुम् ब्रह्मसत्तत्तिल् तॊडर्पु कॊळ्गिऱदु. आगवे इदैप् पोऩ्ऱविडङ्गळिल् सामानाधिकरण्यत्तै ऒप्पिऩोम्. इवैयावऱ्ऱैयुम् कवनित्ताल् - अन्दन्द\n128'} [[P128]]
-
+"तप्ते पयसि दधि आनयति, सा वैश्वदेवी आमिक्षा" ऎऩ्बदु वैदिकमाऩ उदाहरणम्. नऩ्गु कॊदित्तुवरुम् पालिल् सिऱिदु तयिरै विडवुम्. विट्टदुम् अन्द पाल् कॆट्टियागि कुडैपोऩ्ऱु पात्रत्तिल् मिदक्कुम्. अडियिल् नीराग इरुक्कुम्. इदिल मेले कुडैपोऩ्ऱु कॆट्टियाऩ पगुदिक्कु आमिक्षा ऎऩ्ऱु पॆयर्. इदु ऎल्ला देवर्गळैयुम् कुऱित्तुच् सॆय्युम् वैश्वदेवयागत्तिल् अन्द देवर्गळुक्काऩ होमम् सॆय्यत्तक्क पॊरुळ् - ऎऩ्बदु इन्द वेदवाक्यत्तिऩ् करुत्तु. इङ्गुम् विश्वदेवदेवताकत्वरूपविशेषणविशिष्टपयोविशिष्टः संसर्गः एऱ्पडुगिऱदु. अदेपोल् इङ्गुम् सत्यं ज्ञानं अनन्तं ब्रह्म ऎऩ्ऱ पोदु - लक्ष्यतावच्छेदकीभूतं ब्रह्म ऎऩ्ऱ सत्तत्तिऩ् अर्त्तम्. अदु बृहत्त्व - बृंहणत्वरूपविशेषणविशिष्टमाय् इरुप्पदुडऩ् विकारमऱ्ऱुम्, अऱिवुमयम़ाऩदागवुम्, ऎङ्गुम् ऎप्पोदुम् ऎप्पॊरुळिलुम् व्यापित्तदायुम् इरुक्किऱदु - ऎऩ्गिऱ विशेषणङ्गळुडऩ् कूडियदायुम् इरुक्किऱदु. सत्यम्, ज्ञानम्, अनन्तम् ऎऩ्ऱ मूऩ्ऱु सॊऱ्कळिलुम् ऒऩ्ऱोडॊऩ्ऱु अदऩ्पॊरुळ्कळ् उद्देश्यविधेयभावम् ऎऩ्बदु इल्लै. तऩित्तु मूऩ्ऱु सॊऱ्कळुम् ब्रह्मसत्तत्तिल् तॊडर्पु कॊळ्गिऱदु. आगवे इदैप् पोऩ्ऱविडङ्गळिल् सामानाधिकरण्यत्तै ऒप्पिऩोम्. इवैयावऱ्ऱैयुम् कवनित्ताल् - अन्दन्द
+128 [[P128]]
 इड़ङ्गळुक्कुत् तक्कबड़ि तात्पर्यानुसारेण - विशेष्यान्वयमो, विशेषणान्वयमो, विशिष्टान्वयमो तगुम् - ऎऩ्बदे एऱ्पड़ुगिऱदु. आगवे, ऎवर् साक्षात्ताग अड़ियेऩ् मोक्षमुड़ैय उपायमाऩवरो, अवर् स्वयम् लक्ष्मीपतिये - ऎऩ्ऱ संहितावाक्यङ्गळिलिरुन्दु एऱ्पड़ुगिऱबड़ियाल् उपायोद्देश्येन लक्ष्मीविशिष्टनारायणविधानम् ऎऩ्बदे एऱ्पड़ुगिऱदु. साक्षादुपायमाऩ नारायणऩुक्कु लक्ष्मीपतित्वत्तै विशेषणमागक् काट़्टियबड़ियाल् उपायत्तिल् - लक्ष्मीविशिष्टभिन्नवृत्तित्वम् ऎऩ्बदु एऱ्पड़ुवदिल् विरोधमिल्लै. इप्पड़ियिल्लैयेल् - लक्ष्मीपतिः ऎऩ्ऱ विशेषणम् नियमेऩ अङ्गु इरुप्पदु व्यर्थमागिविड़ुम्. उपायत्वोपयोगियाग लक्ष्मीयैत् तॆरिविप्पदिलेये नोक्कु अऩ्ऱो.
 
 (ल.उ.दी) किमिदमुपायत्वोपयोगित्वम्? उपायत्वजनकत्वम् पुरुषकारसम्बन्धविधया तज्ज्ञापकत्वम्, उपायशरीरप्रविष्टया तत्सत्तासम्पादकत्वं वा। नाद्यः, "एष सेतुर्विधरणः", "अमृतस्यैष सेतुः", "एष ह्येवानन्दयाति", "मोक्षयिष्यामि मा शुचः", "फलमत उपपत्तेः" इत्यादिश्रुतिस्मृतिसूत्रैर्भगवदुपायत्वस्य स्वाभाविकत्वेनान्यसम्बन्धाहितत्वा- सम्भवात्। न द्वितीयः। "लक्ष्मीः पुरुषकारत्वे निर्दिष्टा परमर्षिभिः" इत्यादिना पुरुषकारसम्बन्धस्य ज्ञाततया तज्ज्ञापकत्वात्। न चानेन लक्ष्मीपुरुषकारत्वज्ञानेऽपि भगवति लक्ष्मीसम्बन्धाज्ञानान्न वैयर्थ्यमिति वाच्यम्, "ह्रीश्च ते लक्ष्मीश्च पत्न्यौ", "वल्लभा प्राप्तियोगिनी" इति तत्सम्बन्धस्यापि सिद्धत्वात्, उपायत्वसम्बन्धस्य लक्ष्मीसम्बन्धस्य च भगवति विधाने वाक्यभेदप्रसक्तेश्च,"सम्भवत्येकवाक्यत्वे वाक्यभेदस्तु नेष्यते" इति हि [[P129]]
@@ -2522,32 +7900,189 @@ Swami's taniyan is as follows—
 इडङ्गळुक्कुत् तक्कबडि तात्पर्यानुसारेण विसेष्यान्वयमो, विशेषणान्वयमो, विष्टाऩ्वयमो तगुम् - ऎऩ्बदे एऱ्पडुगिऱदु.
 
 आगवे, ऎवर् साक्षात्ताग अडियेऩ् मोक्षमडैय उपायमाऩवरो, अवर् स्वयम् ऎऩ्ऱ सम्हितावाक्यङ्गळिलिरुन्दु एऱ्पडुगिऱबडियाल् उपायोद्देश्येन लक्ष्मीविशिष्टनारायणत्वविधानम् ऎऩ्बदे एऱ्पडुगिऱदु. साक्षादुपायमाऩ नारायणऩुक्कु लक्ष्मीपतित्वत्तै विशेषणमागक् काट्टियबडियाल् उपायत्तिल् - श्रियः ऎऩ्बदु एऱ्पडुवदिल् विरोदमिल्लै. इप्पडियिल्लैयेल् - श्रिः ऎऩ्ऱ विशेषणम् नियमेऩ अङ्गु इरुप्पदु व्यर्थमागिविडुम्. श्रियाग लक्ष्मीयैत् तॆरिविप्पदिलेये नोक्कु अऩ्ऱो.
+</details>
 
-(लक्ष्म्य् उपायत्व-दीपः) किम् इदम् उपायत्वोपयोगित्वम् ? उपायत्व-जनकत्वम्, पुरुषकार-सम्बन्ध-विधया  
-तद्-ज्ञापकत्वम्, उपाय-शरीर-प्रविष्टतया तत्-सत्ता-सम्पादकत्वं वा ।  
-नाद्यः, "एष सेतुर् विधरणः", "अमृतस्य एष सेतुः", "एष ह्य् एव आनन्दयाति", "मोक्षयिष्यामि मा शुचः", "फलम् अतः उपपत्तेः" इत्य्-आदि-श्रुति-स्मृति-सूत्रैर् भगवद्-उपायत्वस्य स्वाभाविकत्वेन अन्य-सम्बन्धाहितत्वासम्भवात् ।  
-न द्वितीयः ।  
-"लक्ष्मीः पुरुषकारत्वे निर्दिष्टा परमर्षिभिः" इत्य्-आदिना पुरुषकार-सम्बन्धस्य ज्ञाततया तद्-अज्ञापकत्वात् ।  
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+(लक्ष्म्य् उपायत्व-दीपः) किम् इदम् उपायत्वोपयोगित्वम् ?
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+What is this conduciveness to being the means?
+</details>
+
+<details><summary>मूलम्</summary>
+
+(लक्ष्म्य् उपायत्व-दीपः) किम् इदम् उपायत्वोपयोगित्वम् ?
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+उपायत्व-जनकत्वम्, पुरुषकार-सम्बन्ध-विधया  
+तद्-ज्ञापकत्वम्, उपाय-शरीर-प्रविष्टतया तत्-सत्ता-सम्पादकत्वं वा ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Is it production of being the means, making it known by prescribing the relation of intercession, or bringing about its existence by entering into the constitution of the means?
+</details>
+
+<details><summary>मूलम्</summary>
+
+उपायत्व-जनकत्वम्, पुरुषकार-सम्बन्ध-विधया  
+तद्-ज्ञापकत्वम्, उपाय-शरीर-प्रविष्टतया तत्-सत्ता-सम्पादकत्वं वा ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नाद्यः, "एष सेतुर् विधरणः", "अमृतस्य एष सेतुः", "एष ह्य् एव आनन्दयाति", "मोक्षयिष्यामि मा शुचः", "फलम् अतः उपपत्तेः" इत्य्-आदि-श्रुति-स्मृति-सूत्रैर् भगवद्-उपायत्वस्य स्वाभाविकत्वेन अन्य-सम्बन्धाहितत्वासम्भवात् । न द्वितीयः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Not the first: the Lord's being the means is natural, as established by “एष सेतुɽवंधारणः” (He is the sustaining bridge), “अमृतस्यैष सेतुः” (He is the bridge to immortality), “एष ह्येवानन्दयाɚत” (He indeed causes bliss), “मोक्षɚयष्याɚम मा शिुचिः” (I shall liberate you; do not grieve), and “फलमत उपपत्तिेः” (The fruit is from him, because that is reasonable). It cannot be imparted by another relationship.
+</details>
+
+<details><summary>मूलम्</summary>
+
+नाद्यः, "एष सेतुर् विधरणः", "अमृतस्य एष सेतुः", "एष ह्य् एव आनन्दयाति", "मोक्षयिष्यामि मा शुचः", "फलम् अतः उपपत्तेः" इत्य्-आदि-श्रुति-स्मृति-सूत्रैर् भगवद्-उपायत्वस्य स्वाभाविकत्वेन अन्य-सम्बन्धाहितत्वासम्भवात् । न द्वितीयः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+"लक्ष्मीः पुरुषकारत्वे निर्दिष्टा परमर्षिभिः" इत्य्-आदिना पुरुषकार-सम्बन्धस्य ज्ञाततया तद्-अज्ञापकत्वात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Not the second: the intercessory relationship is already made known by “लक्ष्मीः पुरुषकारत्वे əनɼदंष्टा परमɽषंɛभः” (Lakṣmī has been designated for intercession by the great seers). Nor is the expression needed because, although her intercession is known, her relation to the Lord is unknown: “ह्रीश्च ते लक्ष्मीश्च पत्न्यौ” (Hrī and Lakṣmī are your wives) and “वल्लभा प्राɟप्तयोəगनी” (The beloved who brings about attainment) establish that relationship too. Furthermore, prescribing both the relation of being the means and the relation to Lakṣmī in the Lord would divide the sentence.
+</details>
+
+<details><summary>मूलम्</summary>
+
+"लक्ष्मीः पुरुषकारत्वे निर्दिष्टा परमर्षिभिः" इत्य्-आदिना पुरुषकार-सम्बन्धस्य ज्ञाततया तद्-अज्ञापकत्वात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 न च अनेन लक्ष्मी-पुरुषकारत्व-ज्ञाने ऽपि भगवति लक्ष्मी-सम्बन्धाज्ञानान् न वैयर्थ्यम् इति वाच्यम् "ह्रीश् च ते लक्ष्मीश् च पत्न्यौ", "वल्लभा प्राप्ति-योगिनी" इति तत्-सम्बन्धस्य अपि सिद्धत्वात्, उपायत्व-सम्बन्धस्य लक्ष्मी-सम्बन्धस्य च भगवति विधाने  
 वाक्य-भेदापत्तेश् च, "सम्भवति एक-वाक्यत्वे  
-वाक्य-भेदस् तु नेष्यते" इति हि न्याय-विदः ।  
+वाक्य-भेदस् तु नेष्यते" इति हि न्याय-विदः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+The experts in reasoning say, “सम्भवेत्येकवाüयत्वे वाüयभेदस्तु नेष्यते” (When unity of sentence is possible, division of the sentence is not accepted).
+
+Nor can division be avoided by saying that a qualified entity is prescribed. If the Lord qualified by Lakṣmī is the subject and being the means the predicate, by the reasoning of the adhikaraṇa on the singular graha, division would remain: 'I am the means to attaining me; and I am the Lord of Lakṣmī.' If Lakṣmī's relation is intended as a qualifier of the subject, like the singularity of the graha, the objection of pointlessness remains.
+</details>
+
+<details><summary>मूलम्</summary>
+
+न च अनेन लक्ष्मी-पुरुषकारत्व-ज्ञाने ऽपि भगवति लक्ष्मी-सम्बन्धाज्ञानान् न वैयर्थ्यम् इति वाच्यम् "ह्रीश् च ते लक्ष्मीश् च पत्न्यौ", "वल्लभा प्राप्ति-योगिनी" इति तत्-सम्बन्धस्य अपि सिद्धत्वात्, उपायत्व-सम्बन्धस्य लक्ष्मी-सम्बन्धस्य च भगवति विधाने  
+वाक्य-भेदापत्तेश् च, "सम्भवति एक-वाक्यत्वे  
+वाक्य-भेदस् तु नेष्यते" इति हि न्याय-विदः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 न च विशिष्ट-विधानाद् वाक्य-भेदो न शङ्कयः,  
 लक्ष्मी-विशिष्ट-भगवद्-उद्देशेन उपायत्व-विधाने ग्रहैकत्वाधिकरण-न्यायेन  
 अहं मत्-प्राप्त्युपायः, स च लक्ष्मी-पतिः,  
 इति वाक्य-भेद-तादवस्थ्येन ग्रह-गतैकत्ववत् लक्ष्मी-सम्बन्धस्य अप्य् उद्देश्य-गत-विशेषणतया विवक्षितत्वापत्तौ  
 आनर्थक्य-तादवस्थ्यम्, उपायोद्देशेन लक्ष्मी-विशिष्ट-भावत्व-विधाने च "सोमेन  
-यजेत", "अरुणया एक-हायन्या पिङ्गाक्ष्या सोमं क्रीणाति", "यद् आग्नेयो ऽष्टाक-पालो ऽमावास्यायां च पौर्णमास्यां च अच्युतो भवति" इत्य्-आदाव् इव विशिष्ट-विधेर् विशेषणे ऽपि पर्यवसानेन लक्ष्म्या अप्य् उपायत्वम् अनिवार्यम् आपद्येत ।  
-नापि तृतीयः, उपाय-शरीर-प्रविष्टतया उपायत्व-सत्ता-सम्पादकत्वं च आश्रीयत एव इत्य् अस्मद्-इष्ट-सिद्धिर् अविकला स्यात् ।  
+यजेत", "अरुणया एक-हायन्या पिङ्गाक्ष्या सोमं क्रीणाति", "यद् आग्नेयो ऽष्टाक-पालो ऽमावास्यायां च पौर्णमास्यां च अच्युतो भवति" इत्य्-आदाव् इव विशिष्ट-विधेर् विशेषणे ऽपि पर्यवसानेन लक्ष्म्या अप्य् उपायत्वम् अनिवार्यम् आपद्येत ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+If, instead, the means is the subject and being qualified by Lakṣmī is predicated, the prescription of a qualified entity extends to the qualifier, as in “सोमेन यजेत” (One should sacrifice with Soma), “अरुणयैकहायन्या əपङ्गाक्ष्या सोमं क्रीणाɚत” (He purchases Soma with a reddish, one-year-old, tawny-eyed cow), and the aforesaid eight-potsherd offering to Agni. Lakṣmī's being the means would follow unavoidably.
+</details>
+
+<details><summary>मूलम्</summary>
+
+न च विशिष्ट-विधानाद् वाक्य-भेदो न शङ्कयः,  
+लक्ष्मी-विशिष्ट-भगवद्-उद्देशेन उपायत्व-विधाने ग्रहैकत्वाधिकरण-न्यायेन  
+अहं मत्-प्राप्त्युपायः, स च लक्ष्मी-पतिः,  
+इति वाक्य-भेद-तादवस्थ्येन ग्रह-गतैकत्ववत् लक्ष्मी-सम्बन्धस्य अप्य् उद्देश्य-गत-विशेषणतया विवक्षितत्वापत्तौ  
+आनर्थक्य-तादवस्थ्यम्, उपायोद्देशेन लक्ष्मी-विशिष्ट-भावत्व-विधाने च "सोमेन  
+यजेत", "अरुणया एक-हायन्या पिङ्गाक्ष्या सोमं क्रीणाति", "यद् आग्नेयो ऽष्टाक-पालो ऽमावास्यायां च पौर्णमास्यां च अच्युतो भवति" इत्य्-आदाव् इव विशिष्ट-विधेर् विशेषणे ऽपि पर्यवसानेन लक्ष्म्या अप्य् उपायत्वम् अनिवार्यम् आपद्येत ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नापि तृतीयः, उपाय-शरीर-प्रविष्टतया उपायत्व-सत्ता-सम्पादकत्वं च आश्रीयत एव इत्य् अस्मद्-इष्ट-सिद्धिर् अविकला स्यात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Nor is the third alternative an objection, because we indeed accept that, entering into the constitution of the means, she establishes its existence; our desired conclusion remains intact.
+</details>
+
+<details><summary>मूलम्</summary>
+
+नापि तृतीयः, उपाय-शरीर-प्रविष्टतया उपायत्व-सत्ता-सम्पादकत्वं च आश्रीयत एव इत्य् अस्मद्-इष्ट-सिद्धिर् अविकला स्यात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 तस्माद् अखण्डार्थ-वादि-विजयापादनेन स्वाभिलषितार्थ-साधन-प्रत्याशा  
 मरु-मरीचिका-जलेन महा-पिपासोपशमनाशाम् अनुकरोति । [[P130]]
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Thus the hope of establishing your position by alleging that the undifferentiated-meaning theorist would prevail resembles the hope of quenching great thirst with the water of a mirage.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तस्माद् अखण्डार्थ-वादि-विजयापादनेन स्वाभिलषितार्थ-साधन-प्रत्याशा  
+मरु-मरीचिका-जलेन महा-पिपासोपशमनाशाम् अनुकरोति । [[P130]]
+</details>
+
+<details><summary>लक्ष्मी-कटाक्षम् (श्रीवत्साङ्काचार्यः)</summary>
 
 (ल.क) इदऩ्मेल् ऒरु प्रबलमाऩ आक्षेपम्:- इङ्गु पिराट्टिक्कु उपायत्व-उपयोगित्वम् - (1) उपायजनकत्वम् (2) पुरुषकारसम्बन्धविधया तज्ज्ञापकत्वम् (3) उपायशरीरप्रविष्टतया तत्सत्तासम्पादकत्वम् ऎऩ्ऱु मूऩ्ऱु विदम़्.
 
 1. उपायजनकत्वम् = उपायत्तै उण्टाक्कुगै - अदुवुम् कूडादु. "एष सेतुर्विधरणः" परमात्मा ऒरुवरे इक्करैयिलिरुप्पवर्गळै अक्करैक्कुच् सेर्क्कुम् पालम् पोऩ्ऱवर्, उलगै आळ्बवर्, “अमृतस्य एष सेतुः" [मोक्षमुडैयवर्गळुक्कु इवरे पालम्], “एष ह्येवानन्दयाति" [इवरे परमानन्दत्तै अडैविक्किऱार्], “मोक्षयिष्यामि मा शुचः" [अर्जुन! उऩ्ऩै ऎल्लावगै कर्मबन्दङ्गळिलिरुन्दुम् विडुवित्तु मोक्षमुडैयवैक्किऱेऩ्, नी शोकतैत् तविर्], "फलम् अत उपपत्तेः" [अन्त परमात्मानिडमिरुन्ते जीवऩ् शेय्युम् ऎल्लावगैयाऩ भोग-मोक्षसाधऩङ्गळाऩ वेदविहितमाऩ कर्मङ्गळुक्कु फलऩ् ऎऱ्पडुगिऱदु. मऱ्ऱुप्पडि अचेतऩङ्गळाल् फलम् ऎऱ्पडादु] ऎऩ्ऱवाऱ्ऱाऩ श्रुति-स्मृति-सूत्रङ्गळाल् ऎम्पेरुमाऩैत्तविर् मऱ्ऱैयोराल् मोक्षम् ऎऩ्ऱ फलम् कॊडुक्कमुडियादु ऎऩ्पदु नऩ्गु काट्टप्पट्टते! [[P131]]
 
-मोक्षमडैयवैक्किऱेऩ्, नी सोगत्तैत् तविर्\], "फलम् अतः उपपत्तेः" \[अन्द परमात्माविडमिरुन्दे जीवऩ् सॆय्युम् ऎल्लावगैयाऩ -साङ्गळाऩ वेदविहितमाऩ कर्मङ्गळुक्कु पलऩ् एऱ्पडुगिऱदु. मऱ्ऱबडि अपूर्वादिगळाल् पलम् एऱ्पडादु\] ऎऩ्ऱवाऱाऩ 0रुदि- स्मृति-सूत्रङ्गळाल् ऎम्बॆरुमाऩैत्तविर मऱ्ऱैयोराल् मोक्षम् ऎऩ्ऱ पलम् कॊडुक्कमुडियादु ऎऩ्बदु नऩ्गु काट्टप्पट्टदे!
+वाक्यङ्गळाय् कॊण्डु पॊरुळ् कूऱुवदु - वाक्य भेदम् ऎऩ्ऱ कुऱ्ऱमागिदुम् - ऎऩ्ऱऩरे आऩ्ऱोर्गळ्). "लक्ष्मीयुडऩ् कूडिऩ भगवत्तुक्के मोक्षोपायत्वम्" कूऱुगिऱोम्. इप्पौदु वाक्यभेददोषमिल्लैये ऎऩ्ऩवुम् मुडियादु. इव्वळवु दूरम् सुऱ्ऱिवळैत्तालुम्, "भगवाऩ् ताऩ् मोक्षमुडैय उपायम्, अवऩ् लक्ष्मीपति" ऎऩ्ऱे तात्पर्यम् एऱ्पडुगिऱबडियाल् - वाक्यभेदम् अप्पडिये इरुक्किऱदु. कीऴे कूऱियबडि ग्रहैकत्वाधिकरणन्यायत्तै इङ्गु ऎण्णिप्पार्प्पदु.
 
-2. rus\[\[44 ऎऩ्ऱ इरण्डावदु पक्षमुम् कूडादु. "लक्ष्मीः पुरुषकारत्वे निर्दिष्टा" \[मोक्षमडैविक्कुम्बडि ऎम्बॆरुमाऩिडम् परिन्दु पेसुवदु ऎऩ्गिऱ पुरुषकारम् ऎऩ्ऱ सॆयलैच्चॆय्य लक्ष्मि एऱ्पट्टाळ् ऎऩ्बदाग महर्षिगळ् तॆरिविक्किऱार्गळ्. आगवे इदै पुदियदाग विधिप्पदऱ्कु 519म् तेवैयिल्लै. पिराट्टिक्कुम् ऎम्बॆरुमाऩुक्कुम् विट्टुप्पिरिक्कमुडियाद तॊडर्बु ऎऩ्बदै "ह्रीश् च ते लक्ष्मीश् च पत्न्यौ" \[पूमिप्पिराट्टियारुम्, लक्ष्मिप्पिराट्टियारुम्, हे! भगवाऩ्! तेवरीरुक्कु इल्लाळ्गळ् इल्लैया?\], "वल्लभा प्राप्तियोगिनी” \[ऎम्बॆरुमाऩै अडैविक्क ऎऩ्ऱुम् अवऩुडऩ् उळ्ळ प्राणवल्लबै पॆरियबिराट्टियार्\] इत्यादिगळाल् भगवाऩुक्कुम् पिराट्टिक्कुम् उळ्ळ सम्बन्धम् तॆरिविक्कप् पट्टदे.
+[ग्रहं संमार्ष्टि ऎऩ्ऱु श्रुति. ग्रहः = सोम रसत्तै चेन्दि वैक्कुम् पात्रम्. अदै नऩ्गु तुडैत्तु वैत्तिरुक्कवुम् ऎऩ्बदु इन्दवाक्यत्तिऩ् पॊरुळ्. इन्द वाक्यम् ऎन्द यागत्तै कूऱ वन्ददो - अन्ध यागत्तिल् अष्टौ ग्रहाः ऎऩ्बदाग ऎट्टु पात्रङ्गळ् उण्डु. अन्ध ऎट्टिल् एदो ऒऩ्ऱै शुद्धमाय् वैत्तिरुन्ताल् पोदुम्. ग्रहम् ऎऩ्ऱु एकवचऩमऩ्ऱो इङ्गु उळ्ळदु - ऎऩ्बदु पूर्वपक्षम्. इङ्गु एकत्वम् = एकवचऩम्, अविवक्षितम् = मुख्यमिल्लै. अङ्गुळ्ळ ऎल्लापात्रङ्गळैयुमे सम्मार्चऩम् पण्णवेण्डुम् - ऎऩ्ऱु इन्द अधिकरणत्तिल् सिद्धान्तम्. अदेपोल् इङ्गुम्, "ऎऩक्कु मोक्षोपायम् नारायणऩ्, अवऩ् लक्ष्मीपति" ऎऩ्ऱु कॊण्डाल वाक्यभेदम् वरुमे - ऎऩ्बदु करुत्तु.]
 
 “ऎम्बॆरुमाऩैप्पोऩ्ऱु पिराट्टिक्कुम् मोशेषाबायत्तिल् सम्बन्धम् उण्डु” ऎऩ्ऱु तॆरिविप्पदिलुम्, “पिराट्टि ऎम्बॆरुमाऩै विट्टुप्पिरियामलिरुप्पवळ्" ऎऩ्ऱु ऎम्बॆरुमाऩुडऩ् नित्यसम्बन्धत्तैयुम् तॆरिविक्क वन्दवै इवै - ऎऩ्ऱु कूऱिऩाल् - वाक्यबेदम् ऎऩ्ऱ कुऱ्ऱम् एऱ्पडुम्. "सम्भवति एकवाक्यत्वे वाक्यभेदस् तु नेष्यते" (ऒरे वाक्यमागक्कॊण्डु पॊरुळ् उरैक्क वऴियिरुक्कुम् पोदु - पिरित्तु वॆव्वेऱु [[P132]]
 
@@ -2562,24 +8097,173 @@ Swami's taniyan is as follows—
 [सिवन्द निऱमुळ्ळदुम्, ऒरु वयदे निरम्बियदुम्, मञ्जळाऩ कण्गळै उडैयदुम् आऩ पसुमाट्टै विलैयागक् कॊडुत्तु सोमलदैयै - सीन्दिल् कॊडियै (सोमयागत्तिल् इदुवे होमत्तिऱ्काऩ मुक्यमाऩ पॊरुळ्) वाङ्गिवरवुम् - ऎऩ्ऱु इन्द वाक्यत्तुक्कुप् पॊरुळ्. ऒव्वॊरु विशेषणमुम् ऒऩ्ऱोडु ऒऩ्ऱु इणैन्दु विशेष्यमाऩ पसु ऎऩ्बदिल् अन्वयम् पॆऱुगिऱदु. इदै "ग्रहं संमार्ष्टि" इडत्तिल् विळक्किविट्टोम्. मीण्डुम् इङ्गु सङ्ग्रहमागक् काट्टिऩोम्.]
 
 चक्रकाश्रयम् ऎऩ्गिऱ मूऩ्ऱावदु पक्षमुम् नेरिल्लै. उण्मैयिल् इदु कुऱ्ऱमिल्लैये? इदु सिद्धान्तिगळुक्कु इष्टमाऩदे. आगवे श्रीभाष्यत्तिल् अदऱ्के जयम् वरुम् - ऎऩ्ऱु काट्टिय इडत्तै विळक्कि, अङ्गु पोल् इङ्गुम् - ऎऩ्ऱु पूर्वपक्षिगळ् कूऱियवैयावुम् नेरिल्लै. काऩल्नीरिल् नीर् किडैक्कुम्, परुगलाम् ऎऩ्ऱु ऎण्णि ओडुम् मृगङ्गळुक्कु नीर्वेट्कै सान्तमागामल् तुऩ्बमे एऱ्पडुवदैप्पोऩ्ऱु इङ्गु पूर्वपक्षियिऩ् निलैयागुम्.
+</details>
 
-(क..) यद् अपि "उपात्यत्ववचनानाम् अन्यथासिद्धेर् वक्ष्यमाणत्वात्” इत्य्-आरभ्य "सर्व-वाक्यानां विशेष्य-मात्रान्वय-बोधकत्व-व्युत्पत्ति-स्वारस्य-बलेन विधेयस्य विशेषणान्वयासिद्धेः” इत्य्-अन्तेन "अहं मत्-प्राप्ति" इत्य्-आदि-व्यवस्था-वचन-बलाल् लक्ष्म्युपायत्व-पर-वचनानाम् अन्यथासिद्धिः । तद्-अन्यथासिद्धौ च उपायत्वस्य साधारण्याप्रतिपत्तिः । तद्-अप्रतिपत्तौ च
+</details>
 
-विशेषणानन्वयित्व-प्रयुक्त-व्यवस्था-सिद्धिर इति चक्रकाश्रये प्राप्ते - उपायत्वस्य विशेषणानन्वयित्वं  
-साधारण्याप्रतिपत्ति-निबन्धनं न भवति, अपि तु स्वारस्य-निबन्धनम् इति परिहाराभिधानम् ; तद् अपि न जाघटीति ।  
-'ग्रहं सम्मार्ष्टि' इत्य्-अत्र ग्रहत्वस्य विवक्षितत्वेन विधेयस्य सम्मार्गस्य तद्-विशिष्टान्वयस्य स्वारसिकत्वस्य पूर्वम् एव अभिधानात् ।  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+(क..) यद् अपि "उपात्यत्ववचनानाम् अन्यथासिद्धेर् वक्ष्यमाणत्वात्” इत्य्-आरभ्य "सर्व-वाक्यानां विशेष्य-मात्रान्वय-बोधकत्व-व्युत्पत्ति-स्वारस्य-बलेन विधेयस्य विशेषणान्वयासिद्धेः” इत्य्-अन्तेन "अहं मत्-प्राप्ति" इत्य्-आदि-व्यवस्था-वचन-बलाल् लक्ष्म्युपायत्व-पर-वचनानाम् अन्यथासिद्धिः । तद्-अन्यथासिद्धौ च उपायत्वस्य साधारण्याप्रतिपत्तिः । तद्-अप्रतिपत्तौ च विशेषणानन्वयित्व-प्रयुक्त-व्यवस्था-सिद्धिर इति चक्रकाश्रये प्राप्ते - उपायत्वस्य विशेषणानन्वयित्वं  
+साधारण्याप्रतिपत्ति-निबन्धनं न भवति, अपि तु स्वारस्य-निबन्धनम् इति परिहाराभिधानम् ; तद् अपि न जाघटीति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+The reply to the objection of circularity, from 'because the statements of being the means will be otherwise explained' through 'because the natural usage of all sentences establishes that the predicate connects with the substantive alone', does not hold either. The statements concerning Lakṣmī's being the means are to be explained otherwise on the strength of the alleged restrictive statement beginning 'I am the means to attaining me'; on their being otherwise explained, the apprehension of common meanshood would be absent [the transcript omits the negative]; upon its absence the restriction would follow from the alleged non-connection with the qualifier.
+</details>
+
+<details><summary>मूलम्</summary>
+
+(क..) यद् अपि "उपात्यत्ववचनानाम् अन्यथासिद्धेर् वक्ष्यमाणत्वात्” इत्य्-आरभ्य "सर्व-वाक्यानां विशेष्य-मात्रान्वय-बोधकत्व-व्युत्पत्ति-स्वारस्य-बलेन विधेयस्य विशेषणान्वयासिद्धेः” इत्य्-अन्तेन "अहं मत्-प्राप्ति" इत्य्-आदि-व्यवस्था-वचन-बलाल् लक्ष्म्युपायत्व-पर-वचनानाम् अन्यथासिद्धिः । तद्-अन्यथासिद्धौ च उपायत्वस्य साधारण्याप्रतिपत्तिः । तद्-अप्रतिपत्तौ च विशेषणानन्वयित्व-प्रयुक्त-व्यवस्था-सिद्धिर इति चक्रकाश्रये प्राप्ते - उपायत्वस्य विशेषणानन्वयित्वं  
+साधारण्याप्रतिपत्ति-निबन्धनं न भवति, अपि तु स्वारस्य-निबन्धनम् इति परिहाराभिधानम् ; तद् अपि न जाघटीति ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+'ग्रहं सम्मार्ष्टि' इत्य्-अत्र ग्रहत्वस्य विवक्षितत्वेन विधेयस्य सम्मार्गस्य तद्-विशिष्टान्वयस्य स्वारसिकत्वस्य पूर्वम् एव अभिधानात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+To avoid this circle you say that connection of meanshood with the qualifier [read non-connection in context] depends not on apprehension of commonality but on natural usage. This cannot stand.
+</details>
+
+<details><summary>मूलम्</summary>
+
+'ग्रहं सम्मार्ष्टि' इत्य्-अत्र ग्रहत्वस्य विवक्षितत्वेन विधेयस्य सम्मार्गस्य तद्-विशिष्टान्वयस्य स्वारसिकत्वस्य पूर्वम् एव अभिधानात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 "बृहत्त्वं च स्वरूपतो गुणैश् च यत्र अनवधिकातिशयं सो ऽस्य मुख्यार्थः" इति भाष्ये "ब्रह्म-शब्देन च स्वभावतो निरस्त-निखिल-दोषो  
-ऽनवधिकातिशयासंख्येय-कल्याण-गुण-गणः पुरुषोत्तमो ऽभिधीयते" इत्य्-एतद्-विवरण-भूते विधेयस्य ब्रह्म-शब्द-वाच्यत्वस्य स्वरूपतो गुणैश् च निरतिशय-बृहत्त्व-विशिष्ट-वृत्तित्वम् अभिप्रेतम् इति निर्विशेष-परत्व-निरासार्थ-प्रवृत्ते “भगवच्छब्दवत्” इति दृष्टान्त-कथनेन व्यज्यते ।  
+ऽनवधिकातिशयासंख्येय-कल्याण-गुण-गणः पुरुषोत्तमो ऽभिधीयते" इत्य्-एतद्-विवरण-भूते विधेयस्य ब्रह्म-शब्द-वाच्यत्वस्य स्वरूपतो गुणैश् च निरतिशय-बृहत्त्व-विशिष्ट-वृत्तित्वम् अभिप्रेतम् इति निर्विशेष-परत्व-निरासार्थ-प्रवृत्ते “भगवच्छब्दवत्” इति दृष्टान्त-कथनेन व्यज्यते ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+We have already shown that in “ग्रहं सम्माɽटं” (He wipes the Soma cup) graha-hood is intended and the predicate of wiping naturally connects with the object so qualified. In the Bhāṣya, “बृहत्त्वं चि स्वरूपतो गुणैश्च यत्रानवɚधकाɚतशियं सोऽस्य मुख्योऽHर्थः” (That in which greatness in essence and qualities is unsurpassed without limit is the primary meaning of the word), and in its explanation, “ब्रह्मशिब्देन चि स्वभावतो əनरस्तəनɝखिलदोषोऽनवɚधकाɚतशिायासंख्येयकल्यणगुणगणः पुरुषोत्तिमोऽɛभधीयते” (By the word Brahman is denoted the Supreme Person, naturally free of all faults and possessing innumerable auspicious qualities of unlimited excellence), it is intended that the predicate of being denoted by Brahman resides in the one qualified by unsurpassed greatness of nature and qualities.
+</details>
+
+<details><summary>मूलम्</summary>
+
+"बृहत्त्वं च स्वरूपतो गुणैश् च यत्र अनवधिकातिशयं सो ऽस्य मुख्यार्थः" इति भाष्ये "ब्रह्म-शब्देन च स्वभावतो निरस्त-निखिल-दोषो  
+ऽनवधिकातिशयासंख्येय-कल्याण-गुण-गणः पुरुषोत्तमो ऽभिधीयते" इत्य्-एतद्-विवरण-भूते विधेयस्य ब्रह्म-शब्द-वाच्यत्वस्य स्वरूपतो गुणैश् च निरतिशय-बृहत्त्व-विशिष्ट-वृत्तित्वम् अभिप्रेतम् इति निर्विशेष-परत्व-निरासार्थ-प्रवृत्ते “भगवच्छब्दवत्” इति दृष्टान्त-कथनेन व्यज्यते ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 भगवत्-शब्द-वाच्यत्वस्य च ज्ञान-शक्त्यादि-विशिष्ट-वृत्तित्वं
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+This is indicated by the example “भगवच्छब्दवत्” (Like the word Bhagavat), offered in refuting the unqualified Absolute.
+</details>
+
+<details><summary>मूलम्</summary>
+
+भगवत्-शब्द-वाच्यत्वस्य च ज्ञान-शक्त्यादि-विशिष्ट-वृत्तित्वं
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > “तत्र पूज्य-पदार्थोक्ति-परिभाषा-समन्वितः ।  
 > शब्दो ऽयं नोपचारेण ह्य् अन्यत्र ह्य् उपचारतः ॥  
 > ज्ञान-शक्ति-बलैश्वर्य-वीर्य-तेजांस्य् अशेषतः ।  
 > भगवत्-शब्द-वाच्यानि विना हेयैर् गुणादिभिः ॥”
+</details>
 
-इति श्लोकाभ्यां पराशरैर् एव अभिहितम् ।  
-तथा च विधेयस्य विशेष्य-मात्रान्वय-स्वारस्यासिद्धेर् उपायत्वस्य साधारण्याप्रतिपत्त्या एव "मत्-प्राप्तिं प्रति" इत्य्-आदि-वचनानां व्यवस्था-परत्वम् आस्थेयम् इति चक्रकाश्रयो दुष्परिहरः, प्रत्युत उपायत्व-पर-वचनानां भूयस्त्वात् "भूयसां स्याद् बलीयस्त्वम्" इति न्यायेन उक्त-वचनानां व्यवस्था-परत्वाभावस्यैव सिद्धिस् स्यात् ।  
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Parāśara himself has stated that being denoted by Bhagavat resides in the entity qualified by knowledge, power and the other qualities, in these two verses:
+
+There this word, conventionally designating the venerable object, is not figurative; elsewhere it is figurative. Knowledge, power, strength, sovereignty, vigour and splendour in their entirety, without undesirable qualities and the like, are denoted by the word Bhagavat.
+</details>
+
+<details><summary>मूलम्</summary>
+
+> “तत्र पूज्य-पदार्थोक्ति-परिभाषा-समन्वितः ।  
+> शब्दो ऽयं नोपचारेण ह्य् अन्यत्र ह्य् उपचारतः ॥  
+> ज्ञान-शक्ति-बलैश्वर्य-वीर्य-तेजांस्य् अशेषतः ।  
+> भगवत्-शब्द-वाच्यानि विना हेयैर् गुणादिभिः ॥”
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+इति श्लोकाभ्यां पराशरैर् एव अभिहितम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Therefore, if the natural connection of a predicate with the substantive alone is to be established on the basis of non-apprehension of common meanshood [negative supplied], while the restrictive interpretation of 'for attainment of me' is itself dependent upon this, the circle is difficult to escape.
+</details>
+
+<details><summary>मूलम्</summary>
+
+इति श्लोकाभ्यां पराशरैर् एव अभिहितम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तथा च विधेयस्य विशेष्य-मात्रान्वय-स्वारस्यासिद्धेर् उपायत्वस्य साधारण्याप्रतिपत्त्या एव "मत्-प्राप्तिं प्रति" इत्य्-आदि-वचनानां व्यवस्था-परत्वम् आस्थेयम् इति चक्रकाश्रयो दुष्परिहरः, प्रत्युत उपायत्व-पर-वचनानां भूयस्त्वात् "भूयसां स्याद् बलीयस्त्वम्" इति न्यायेन उक्त-वचनानां व्यवस्था-परत्वाभावस्यैव सिद्धिस् स्यात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+On the contrary, since statements of being the means are numerous, by “भूयसां स्याद्बलीयस्त्वम्” (The more numerous are stronger), the absence of such restrictive intention in the cited statement would follow. Moreover, attainment of the Lord is naturally an effect, and so presupposes a means.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तथा च विधेयस्य विशेष्य-मात्रान्वय-स्वारस्यासिद्धेर् उपायत्वस्य साधारण्याप्रतिपत्त्या एव "मत्-प्राप्तिं प्रति" इत्य्-आदि-वचनानां व्यवस्था-परत्वम् आस्थेयम् इति चक्रकाश्रयो दुष्परिहरः, प्रत्युत उपायत्व-पर-वचनानां भूयस्त्वात् "भूयसां स्याद् बलीयस्त्वम्" इति न्यायेन उक्त-वचनानां व्यवस्था-परत्वाभावस्यैव सिद्धिस् स्यात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 किञ्च भगवत्-प्राप्तेः कार्यत्व-स्वाभाव्येन सोपायत्व-सिद्ध्या समान-वित्ति-वेद्यतया तद्-उपायत्वस्य सामान्यतस् सिद्धेर् विधेयत्वा सम्भवेन विशेष्य-मात्रान्वय-प्रत्याशा दूरोत्सारिता । [[P134]]
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+In the same cognition the existence of its means is already established in general. Since it cannot be the newly predicated property, your expectation that the predicate connects with the substantive alone is remote.
+</details>
+
+<details><summary>मूलम्</summary>
+
+किञ्च भगवत्-प्राप्तेः कार्यत्व-स्वाभाव्येन सोपायत्व-सिद्ध्या समान-वित्ति-वेद्यतया तद्-उपायत्वस्य सामान्यतस् सिद्धेर् विधेयत्वा सम्भवेन विशेष्य-मात्रान्वय-प्रत्याशा दूरोत्सारिता । [[P134]]
+</details>
+
+<details><summary>लक्ष्मी-कटाक्षम् (श्रीवत्साङ्काचार्यः)</summary>
 
 (ल.क) केळ्वि:- "उपायत्ववचनानाम् अन्यथासिद्धेः वक्ष्यमाणत्वात्" ऎऩ्ऱु तॊडङ्गि, "ऒरुवाक्यत्तिल् पलविशेषणङ्गळिरुन्दालुम् ऎल्ला विशेषणङ्गळुम् साक्षात्ताग विशेष्यत्तिल् अन्वयित्तु पॊरुळैक् कूऱवल्लदे तविर - वेऱिल्लै, इदुवे स्वारस्यत्तै अडिप्पडैयागक्कॊण्डु पॆरियोर्गळ् मुडिवु सॆय्वदु -" ऎऩ्बदाग विरिवाय् तॆरिवित्तदुम् पॊरुन्दादु.
 
@@ -2597,25 +8281,277 @@ Swami's taniyan is as follows—
 पिराट्टियै मोक्षोपायमागक्कूऱुम् वसऩङ्गळ् पल उळ्ळऩ. आगैयाल् "भूयसां स्यात् बलीयस्त्वम्" ऎऩ्गिऱ न्यायप्पडि - ऎम्बॆरुमाऩैप् पोऩ्ऱु पिराट्टिक्कुम् मोक्षप्रदत्वादिगळ् उण्डु - ऎऩ्बदु एऱ्पडुम्. [[P135]]
 
 भगवाऩ् चित्तोबायऩागिलुम्, अवऩै नाम् अडैवदु ऎऩ्बदु सात्त्यमाऩबडियाल्, "सात्त्यम् यावुम् सोबायम्" ऎऩ्ऱ न्यायप्पडि पिराट्टिक्कुम् अदिल् अन्वयम् एऱ्पडुवदैत् तडुक्क मुडियादु.
+</details>
 
-(लक्ष्म्य्-उपायत्व-दीपः) किञ्चेत्य्-आद्य् अप्य् असत्, एकैक-व्यक्ति-नियततया एकैक-प्रतीत्य्-असिद्धेः ।  
-यदि अहं मत्-प्राप्त्युपाय इत्य् एव श्रूयेत, तदा एकैक-नियततया प्रतीतिस् सम्भाव्येत ।  
-न च एतद् अस्ति, लक्ष्मी-पतिस् स्वयम् इति लक्ष्मी-विशिष्ट-वृत्तितया एव उपायत्व-श्रवणात् ।  
-न च विधेयस्य विशेष्य-मात्रान्वय-स्वारस्यात् तत्-सिद्धिः, तस्य प्राग् एव निरस्तत्वात् ।  
-तेन उपायत्व-वचनानाम् अन्यथा-सिद्धि-बलाद् एव व्यवस्था-सिद्धिर इति चक्रकाश्रय-तादवस्थ्यम् ।  
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+(लक्ष्म्य्-उपायत्व-दीपः) किञ्चेत्य्-आद्य् अप्य् असत्, एकैक-व्यक्ति-नियततया एकैक-प्रतीत्य्-असिद्धेः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+The next contention too is false.
+</details>
+
+<details><summary>मूलम्</summary>
+
+(लक्ष्म्य्-उपायत्व-दीपः) किञ्चेत्य्-आद्य् अप्य् असत्, एकैक-व्यक्ति-नियततया एकैक-प्रतीत्य्-असिद्धेः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यदि अहं मत्-प्राप्त्युपाय इत्य् एव श्रूयेत, तदा एकैक-नियततया प्रतीतिस् सम्भाव्येत ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+If the text merely stated 'I am the means to attaining me', it could be understood as exclusively restricted to a single individual.
+</details>
+
+<details><summary>मूलम्</summary>
+
+यदि अहं मत्-प्राप्त्युपाय इत्य् एव श्रूयेत, तदा एकैक-नियततया प्रतीतिस् सम्भाव्येत ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+न च एतद् अस्ति, लक्ष्मी-पतिस् स्वयम् इति लक्ष्मी-विशिष्ट-वृत्तितया एव उपायत्व-श्रवणात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+But the wording 'I myself am the Lord of Lakṣmī' expressly locates being the means in the qualified whole.
+</details>
+
+<details><summary>मूलम्</summary>
+
+न च एतद् अस्ति, लक्ष्मी-पतिस् स्वयम् इति लक्ष्मी-विशिष्ट-वृत्तितया एव उपायत्व-श्रवणात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+न च विधेयस्य विशेष्य-मात्रान्वय-स्वारस्यात् तत्-सिद्धिः, तस्य प्राग् एव निरस्तत्वात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Nor is exclusivity established by the supposed natural connection of the predicate with the substantive alone, for that has already been refuted.
+</details>
+
+<details><summary>मूलम्</summary>
+
+न च विधेयस्य विशेष्य-मात्रान्वय-स्वारस्यात् तत्-सिद्धिः, तस्य प्राग् एव निरस्तत्वात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तेन उपायत्व-वचनानाम् अन्यथा-सिद्धि-बलाद् एव व्यवस्था-सिद्धिर इति चक्रकाश्रय-तादवस्थ्यम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Thus the restriction depends upon the alternative explanation of the meanshood statements, and the circularity remains.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तेन उपायत्व-वचनानाम् अन्यथा-सिद्धि-बलाद् एव व्यवस्था-सिद्धिर इति चक्रकाश्रय-तादवस्थ्यम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 नन्व् इत्य्-आदिना उपायत्व-प्रतिपादक-वचन-विरोधम् आशङ्क्य  
-उपायत्वाभावस्य अशब्दत्व-कथनेन तत्-परिहरणं भवतो विपरीत-फलदम् ।  
+उपायत्वाभावस्य अशब्दत्व-कथनेन तत्-परिहरणं भवतो विपरीत-फलदम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Your response to the objection that the restrictive statement contradicts those establishing being the means, namely that the absence of meanshood is not directly expressed in words, yields the opposite result.
+</details>
+
+<details><summary>मूलम्</summary>
+
+नन्व् इत्य्-आदिना उपायत्व-प्रतिपादक-वचन-विरोधम् आशङ्क्य  
+उपायत्वाभावस्य अशब्दत्व-कथनेन तत्-परिहरणं भवतो विपरीत-फलदम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 "श्रुति-लिङ्ग-वाक्य-प्रकरण-स्थान-समाख्यानां समवाये पार-दौर्बल्यम् अर्थ-विप्रकर्षात्" इति न्यायेन  
-उपायत्व-श्रुत्या व्यवस्थित-विशेषाभिधान-सामर्थ्य-रूप-लिङ्गस्य बाधितत्वेन उपायत्वाभाव-साधकत्वासम्भवात् ।  
+उपायत्व-श्रुत्या व्यवस्थित-विशेषाभिधान-सामर्थ्य-रूप-लिङ्गस्य बाधितत्वेन उपायत्वाभाव-साधकत्वासम्भवात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+According to “श्रुɚतɛलङ्गवाüयप्रकरणस्Hानसमाख्यानां समवाये पारदौबर्थल्यमHर्थəवप्रकषार्थत्” (When direct statement, indication, sentence, context, position and title concur, each subsequent one is weaker on account of its greater remoteness from the meaning), the indication consisting in the implication of a supposedly restrictive qualification is overridden by direct testimony of meanshood and cannot establish its absence.
+</details>
+
+<details><summary>मूलम्</summary>
+
+"श्रुति-लिङ्ग-वाक्य-प्रकरण-स्थान-समाख्यानां समवाये पार-दौर्बल्यम् अर्थ-विप्रकर्षात्" इति न्यायेन  
+उपायत्व-श्रुत्या व्यवस्थित-विशेषाभिधान-सामर्थ्य-रूप-लिङ्गस्य बाधितत्वेन उपायत्वाभाव-साधकत्वासम्भवात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 "न कलञ्जं भक्षयेत्" इति विशेष-निषेधस्य "न मांसम् अश्नीयात्", "न स्त्रियम् उपेयात्" इत्य्-आदि-निषेध-अन्तरानाक्रान्त-विशेषाभ्यनुज्ञा-सूचकत्व-वत् "लक्ष्मीः पुरुषकारत्वे  
 निर्दिष्टा परमर्षिभिः" इत्य्-आदेः विशेष-विध्यनाक्रान्त-शेष-निषेध-परत्वस्य एव व्यवस्थित-विशेषाभिधानस्य  
 अद्याप्य् असिद्ध्या तत्-सामर्थ्य-रूप-लिङ्गासिद्धेश्च, "एतस्याश् च विशेषो ऽयं निगमान्तेषु शब्द्यते" इति पुरुषकारत्व-निष्ठ-विशेषत्व-विषय-विशेष-विधेर् उपायत्व-निष्ठ-विशेषत्वाभाव-सूचकत्वे विरोधाभाव-न्याय्यत्वाच् च । [[P136]]
+</details>
 
-(60.5) Cogio, “अहं मत्प्राप्त्युपायः " rong rivulgi वाक्यमाय् इरुन्दाल् पूर्वबक्षिगळ् सॊल्वदै ऒप्पलाम्. अप्पडियिल्लैये - कऩिबुरिः पुबु ऎऩ्ऱल्लवो इरुक्किऱदु.
+<details><summary>सर्वाष् टीकाः</summary>
 
-उपायत्व मेलुम् पिराट्टि उपायमे ऎऩ्ऱु काट्टुगिऱ करुङ्गळ् इरुक्किऱबडियाल् पूर्वबक्षिगळ् कूऱ्ऱु नेरिल्लै. "तागurA7- समाख्यानां समवाये पारदौर्बल्यम् अर्थविप्रकर्षात्” ऎऩ्ऱ सर्वसम्मदमाऩ पूर्वमीमांसान्यायत्ताल् पिराट्टिक्कु उपायत्वम् उण्डु ऎऩ्ऱु श्रुति वसऩङ्गळ् तॆरिविप्पदाल् इदऱ्कु इडैयूऱु विळैविप्पदैप् पोऩ्ऱु कोणलाय् अर्थम्गॊण्डु -वसऩङ्गळुक्कुप् पॊरुळ् कूऱ मुऱ्पडुवदु तगादु. न कलञ्जं भक्षयेत् \[उळ्ळिप्पूण्डु मुदलाऩवैगळै उण्णक्कूडादु\] ऎऩ्बऩ पोऩ्ऱ विशेषनिषेदङ्गळालुम्, 7 सर्H4 जिवु ऎऩ्बदुम्, सिg vijणत्तैत् तडुक्कमुडियादु. कणिः करिः ऎऩ्ऱबडियाल् - इन्द पुरुषकारत्वम् ऎम्बॆरुमाऩुक्कु इल्लै - ऎऩ्बदु एऱ्पडुमे तविर, प्रमाणान्दरङ्गळाल् पिराट्टिक्कुच् सॊल्लप्पट्ट मोशेषाबायत्वत्तैत् तडुक्कादु. इदु सम्हितैयिल् "fis" (इन्द पुरुषकारत्वम् पिराट्टिक्कु मट्टिलुमे एऱ्पट्ट विशेषम् ऎऩ्बदाग वेदान्तङ्गळ् तॆरिविक्किऩ्ऱऩ) ऎऩ्ऱु नऩ्गु विळक्किक् काट्टप्पट्टदु.
+<details><summary>GPT-6.2 Sol</summary>
 
-(लक्ष्म्युपायत्वदीपः) यच् च वस्तुतस् तु इत्य्-आदिना उपायत्वस्य साधारण्य-प्रतीतेर् अयोग्यता-पराहतत्वम् उक्तम्, तद् अयोग्यता-पराहतम् एव । तथाहि - उपाय-शब्दस्य कारण-मात्र-वाचित्वं सर्व-सम्प्रतिपन्नम् । रक्षण-कारणत्वस्य च "कृपया पर्यपालयत्", "स तपस् तप्त्वा इदम् सर्वम् असृजत" इत्य्-आदौ कारुण्य-सङ्कल्पादि-साधारण्यं प्रसिद्धम्, अङ्गीकृतं भवद्भिर् गुण-विग्रहयोर् अप्य् उपायत्वं, तस्य च कर्तृ-करणादि-सर्व-साधारण्यात् तादृशस्य तस्य दुर्निरूपत्वम् असिद्धम् । अत एव इत्य्-आदिकम् अपि निरस्तम्, नार-चरण-शब्दोपस्थाप्य-गुण-विग्रह-गतोपायत्वस्य शरण-शब्देन प्रतिपादनाङ्गीकारात् । न च गुण-विग्रह-समर्पक-पद-समभिव्याहार-स्थले तथात्वे ऽपि तद्-रहिते "अहं मत्-प्राप्त्युपाय" इत्य्-अत्र उपाय-शब्दस्य गाम् आनय दोग्धुम् इत्य्-अत्र गो-शब्दस्य धेनु-परत्व-वत् कर्तृ-परत्वौचित्यात् कर्तृत्वस्य लक्ष्मी-साधारण्यम् अयोग्यता-पराहतम् इति वाच्यम्, “अहं दधामि द्रविणं हविष्मते सुप्राप्ये मम यजमानाय सुन्वते”, “अहं राष्ट्री सङ्गमनी वसूनाम्”, “अहं जनाय समदं कृणोमि”, “अहं सुवे पितरम् अस्य मूर्धन्” इत्य्-अत्र द्रविण-पोषण-वसु-प्रापण-समद-करण-रुद्र-जनकोत्पादन-रूप-क्रियानुकूल-कृतिमत्त्व-लक्षण-कर्तृत्वस्य “अहम् एव वात इव प्रवाम्य् आरभमाणा भुवनानि विश्वा” इत्य्-अत्र निखिल-जगद्-उत्पादन-कर्तृत्वस्य च रक्षण-विशेष-कर्तृत्व-पर्यवचन्नस्येव "कामवत् सा ऽमृतं दुहाना", "सा नो लोकम् अमृतं दधातु", "आत्म-विद्या च देवि त्वं विमुक्ति-फल-दायिनी", "भव-भङ्गापहारिणी", "संसारार्णव-तारिणीम्", "लक्ष्म्या सह हृषीकेशो देव्या कारुण्य-रूपया । रक्षकस् सर्व-सिद्धान्ते वेदान्तेषु च गीयते", "वेरि माऱाद पूमेलिरुप्पाळ् विऩै तीर्क्कुमे", "ऐश्वर्यम् अक्षर-गतिं परमं पदं वा कस्मैचिद् अञ्जलि-भरं वहते वितीर्य" - इत्य्-आदिषु मोक्ष-प्रदान-लक्षण-रक्षण-कर्तृत्वस्य अपि लक्ष्मी-साधारण्य-प्रतीतेर् निर्बाधत्वाद् अयोग्यता-शङ्काया एव अयोग्यता-पराहतत्वात् । [[P137]]
+Just as the specific prohibition “न कलञ्जं भक्षयेत्” (One should not eat kalañja, forbidden meat) implies permission concerning what is not covered by other prohibitions such as “न मांसमश्नीयात्” (One should not eat meat) and “न ɠस्त्रयमुपेयात्” (One should not approach a woman), a particular prescription such as “लक्ष्मीः पुरुषकारत्वे əनɼदंष्टा परमɽषंɛभः” can exclude only the remainder not already covered by other prescriptions or prohibitions [the syntax is uncertain]. Furthermore the purported restrictive rule is not established, so its indicative force is not established either. There is no contradiction if “एतस्याश्च əवशिेषोऽयं əनगमान्तेषु शिब्द्यते” (This distinction of hers is declared in the Vedānta) specifies intercession as her distinctive property, and thereby indicates only the absence of distinctiveness, not the absence of meanshood.
+</details>
+
+<details><summary>मूलम्</summary>
+
+"न कलञ्जं भक्षयेत्" इति विशेष-निषेधस्य "न मांसम् अश्नीयात्", "न स्त्रियम् उपेयात्" इत्य्-आदि-निषेध-अन्तरानाक्रान्त-विशेषाभ्यनुज्ञा-सूचकत्व-वत् "लक्ष्मीः पुरुषकारत्वे  
+निर्दिष्टा परमर्षिभिः" इत्य्-आदेः विशेष-विध्यनाक्रान्त-शेष-निषेध-परत्वस्य एव व्यवस्थित-विशेषाभिधानस्य  
+अद्याप्य् असिद्ध्या तत्-सामर्थ्य-रूप-लिङ्गासिद्धेश्च, "एतस्याश् च विशेषो ऽयं निगमान्तेषु शब्द्यते" इति पुरुषकारत्व-निष्ठ-विशेषत्व-विषय-विशेष-विधेर् उपायत्व-निष्ठ-विशेषत्वाभाव-सूचकत्वे विरोधाभाव-न्याय्यत्वाच् च । [[P136]]
+</details>
+
+<details><summary>लक्ष्मी-कटाक्षम् (श्रीवत्साङ्काचार्यः)</summary>
+
+(ल.क) कॊळ्ळलाम्, “अहं मत्प्राप्त्युपायः” ऎऩ्ऱु विळक्कुम् वाक्यमाय् इरुन्दाल् पूर्वपक्षिगळ् सॊल्वदै ऒप्पलाम्. अप्पडियिल्लैये - लक्ष्मीपतिः स्वयम् ऎऩ्ऱल्लवो इरुक्किऱदु.
+
+मेलुम् पिराट्टि उपायमे ऎऩ्ऱु काट्टुगिऱ उपायत्व बोधकवाक्यजालङ्गळ् इरुक्किऱबडियाल् पूर्वपक्षिगळ् कूऱ्ऱु नेरिल्लै. “श्रुतिलिङ्गवाक्य प्रकरणस्थान-समाख्यानां समवाये पारदौर्बल्यम् अर्थविप्रकर्षात्” ऎऩ्ऱ सर्वसम्मदमाऩ पूर्वमीमांसान्यायत्ताल् - पिराट्टिक्कु उपायत्वम् उण्डु ऎऩ्ऱु श्रुति वचऩङ्गळ् तॆरिविप्पदाल् - इदऱ्कु इडैयूऱु विळैविप्पदैप् पोऩ्ऱु कोणलाय् अर्थङ्गॊण्डु - वचऩङ्गळुक्कुप् पॊरुळ् कूऱ मुऱ्पडुवदु तगादु. न कलञ्जं भक्षयेत् [उळ्ळिप्पूण्डु मुदलाऩवैगळै उण्णक्कूडादु] ऎऩ्बऩ पोऩ्ऱ विशेषनिषेधङ्गळालुम्, न मांसम् अश्नीयात् ऎऩ्बदुम्, अग्नीषोमीयपश्वालम्भनजन्यहुतशिष्ट - मांसभक्षणत्तैत् तडुक्कमुडियादु. लक्ष्मीः पुरुषकारत्वे निर्दिष्टा परमर्षिभिः ऎऩ्ऱबडियाल् - इन्द पुरुषकारत्वम् ऎम्बॆरुमाऩुक्कु इल्लै - ऎऩ्बदु एऱ्पडुमे तविर, प्रमाणान्तरङ्गळाल् पिराट्टिक्कुच् सॊल्लप्पट्ट मोक्षोपायत्वत्तैत् तडुक्कादु. इदु संहितैयिल् “एतस्याश्च विशेषोऽयं निगमान्तेषु शब्द्यते” (इन्द पुरुषकारत्वम् पिराट्टिक्कु मट्टिलुमे एऱ्पट्ट विशेषम् ऎऩ्बदाग वेदान्तङ्गळ् तॆरिविक्किऩ्ऱऩ) ऎऩ्ऱु नऩ्गु विळक्किक् काट्टप्पट्टदु.
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+(लक्ष्म्युपायत्वदीपः) यच् च वस्तुतस् तु इत्य्-आदिना उपायत्वस्य साधारण्य-प्रतीतेर् अयोग्यता-पराहतत्वम् उक्तम्, तद् अयोग्यता-पराहतम् एव ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+The claim that the cognition of common meanshood is frustrated by semantic incompatibility is itself incompatible with the facts. Everyone agrees that the word upāya denotes causality generally.
+</details>
+
+<details><summary>मूलम्</summary>
+
+(लक्ष्म्युपायत्वदीपः) यच् च वस्तुतस् तु इत्य्-आदिना उपायत्वस्य साधारण्य-प्रतीतेर् अयोग्यता-पराहतत्वम् उक्तम्, तद् अयोग्यता-पराहतम् एव ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तथाहि - उपाय-शब्दस्य कारण-मात्र-वाचित्वं सर्व-सम्प्रतिपन्नम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+The applicability of the causality of protection to compassion, resolve and the like is well known from “कृपया पयर्थपश्यत्”
+</details>
+
+<details><summary>मूलम्</summary>
+
+तथाहि - उपाय-शब्दस्य कारण-मात्र-वाचित्वं सर्व-सम्प्रतिपन्नम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+रक्षण-कारणत्वस्य च "कृपया पर्यपालयत्", "स तपस् तप्त्वा इदम् सर्वम् असृजत" इत्य्-आदौ कारुण्य-सङ्कल्पादि-साधारण्यं प्रसिद्धम्, अङ्गीकृतं भवद्भिर् गुण-विग्रहयोर् अप्य् उपायत्वं, तस्य च कर्तृ-करणादि-सर्व-साधारण्यात् तादृशस्य तस्य दुर्निरूपत्वम् असिद्धम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+(He looked upon him with compassion [possibly read पयर्थपालयत्, protected]), “स तपस्तप्त्वा इदं सवर्थमसृजत” (Having performed tapas he created all this), and similar passages. You yourselves accept the meanshood of the qualities and the divine form. Since such causality is common to the agent, instrument and other factors, it is not established that it cannot be defined.
+</details>
+
+<details><summary>मूलम्</summary>
+
+रक्षण-कारणत्वस्य च "कृपया पर्यपालयत्", "स तपस् तप्त्वा इदम् सर्वम् असृजत" इत्य्-आदौ कारुण्य-सङ्कल्पादि-साधारण्यं प्रसिद्धम्, अङ्गीकृतं भवद्भिर् गुण-विग्रहयोर् अप्य् उपायत्वं, तस्य च कर्तृ-करणादि-सर्व-साधारण्यात् तादृशस्य तस्य दुर्निरूपत्वम् असिद्धम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अत एव इत्य्-आदिकम् अपि निरस्तम्, नार-चरण-शब्दोपस्थाप्य-गुण-विग्रह-गतोपायत्वस्य शरण-शब्देन प्रतिपादनाङ्गीकारात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+The further argument is likewise refuted: you accept that the word śaraṇa establishes the meanshood residing in the qualities and form presented by the words nāra and caraṇa.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अत एव इत्य्-आदिकम् अपि निरस्तम्, नार-चरण-शब्दोपस्थाप्य-गुण-विग्रह-गतोपायत्वस्य शरण-शब्देन प्रतिपादनाङ्गीकारात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+न च गुण-विग्रह-समर्पक-पद-समभिव्याहार-स्थले तथात्वे ऽपि तद्-रहिते "अहं मत्-प्राप्त्युपाय" इत्य्-अत्र उपाय-शब्दस्य गाम् आनय दोग्धुम् इत्य्-अत्र गो-शब्दस्य धेनु-परत्व-वत् कर्तृ-परत्वौचित्यात् कर्तृत्वस्य लक्ष्मी-साधारण्यम् अयोग्यता-पराहतम् इति वाच्यम्, “अहं दधामि द्रविणं हविष्मते सुप्राप्ये मम यजमानाय सुन्वते”, “अहं राष्ट्री सङ्गमनी वसूनाम्”, “अहं जनाय समदं कृणोमि”, “अहं सुवे पितरम् अस्य मूर्धन्” इत्य्-अत्र द्रविण-पोषण-वसु-प्रापण-समद-करण-रुद्र-जनकोत्पादन-रूप-क्रियानुकूल-कृतिमत्त्व-लक्षण-कर्तृत्वस्य “अहम् एव वात इव प्रवाम्य् आरभमाणा भुवनानि विश्वा” इत्य्-अत्र निखिल-जगद्-उत्पादन-कर्तृत्वस्य च रक्षण-विशेष-कर्तृत्व-पर्यवचन्नस्येव "कामवत् सा ऽमृतं दुहाना", "सा नो लोकम् अमृतं दधातु", "आत्म-विद्या च देवि त्वं विमुक्ति-फल-दायिनी", "भव-भङ्गापहारिणी", "संसारार्णव-तारिणीम्", "लक्ष्म्या सह हृषीकेशो देव्या कारुण्य-रूपया । रक्षकस् सर्व-सिद्धान्ते वेदान्तेषु च गीयते", "वेरि माऱाद पूमेलिरुप्पाळ् विऩै तीर्क्कुमे", "ऐश्वर्यम् अक्षर-गतिं परमं पदं वा कस्मैचिद् अञ्जलि-भरं वहते वितीर्य" - इत्य्-आदिषु मोक्ष-प्रदान-लक्षण-रक्षण-कर्तृत्वस्य अपि लक्ष्मी-साधारण्य-प्रतीतेर् निर्बाधत्वाद् अयोग्यता-शङ्काया एव अयोग्यता-पराहतत्वात् । [[P137]]
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Nor can it be objected that, though this is so where words denoting the qualities and form are present, in their absence in 'I am the means to attaining me' the word upāya properly refers to the agent, just as go in “गामानय दोग्धुम्” (Bring the cow to milk) refers to a female cow, and that agency is incompatible with Lakṣmī. For the following passages establish her agency, consisting in possessing an effort conducive to the acts of nourishing wealth, providing treasures, causing conflict, and producing the father Rudra:
+
+मूधर्थन्” (I bestow wealth upon the offerer of oblations, upon my sacrificer who presses Soma [reading uncertain]; I am the sovereign, gatherer of treasures; I cause conflict for the people; I bring forth the father at the summit of this universe [read सुवे for सुरे]).
+
+“अहमेव वात इव प्रवाम्य आरभमाणा भुवनाəन əवश्वा” (I myself blow forth like the wind, bringing forth all the worlds) establishes her agency in producing the entire universe, which includes agency in particular forms of protection. Likewise the following passages establish that the agency of protecting by granting liberation is shared by Lakṣmī:
+
+“कामवत्सामृतं दुहाना” (Milking immortality, with desire as her calf); “सा नो लोकममृतं दधातु” (May she bestow on us the immortal world); “आत्मəवद्या चि देəव त्वं əवमुɡüतफलदाɚयनी” (O Goddess, you are the knowledge of the self, granting liberation as its fruit); “भवभङ्गहाɗरणी” (Remover of the calamity of worldly existence [reading uncertain]); “संसाराणर्थवताɗरणीम्” (Her who carries one across the ocean of saṃsāra); “लक्ष्म्या सह हृषीकेशिो देव्या कारुण्यरूपया। रक्षकत्वं सवर्थɛसद्धिान्ते वेदान्तेषु चि गीयते” (Hṛṣīkeśa together with Lakṣmī, the Goddess whose form is compassion, is celebrated as protector in all established doctrines and in the Vedāntas [read रक्षकः or construe रक्षकत्वम्]); “वेɗर मारप्रा पूमेɛलरुप्पाळ əवणैतीüकुर्थमे” (She who dwells upon the fragrant flower removes karma [Tamil quotation in a corrupt Devanāgarī transcription]); and “ऐश्वयर्थमक्षरगɦतं परमं पदं वा कस्मैɚचिदञ्जɛलभरं वहते əवतीयर्थ” (Bestowing sovereignty, attainment of the imperishable, or the supreme abode upon someone who bears the weight of folded hands). This cognition is unobstructed. Therefore it is the very doubt about compatibility which is incompatible with the evidence.
+</details>
+
+<details><summary>मूलम्</summary>
+
+न च गुण-विग्रह-समर्पक-पद-समभिव्याहार-स्थले तथात्वे ऽपि तद्-रहिते "अहं मत्-प्राप्त्युपाय" इत्य्-अत्र उपाय-शब्दस्य गाम् आनय दोग्धुम् इत्य्-अत्र गो-शब्दस्य धेनु-परत्व-वत् कर्तृ-परत्वौचित्यात् कर्तृत्वस्य लक्ष्मी-साधारण्यम् अयोग्यता-पराहतम् इति वाच्यम्, “अहं दधामि द्रविणं हविष्मते सुप्राप्ये मम यजमानाय सुन्वते”, “अहं राष्ट्री सङ्गमनी वसूनाम्”, “अहं जनाय समदं कृणोमि”, “अहं सुवे पितरम् अस्य मूर्धन्” इत्य्-अत्र द्रविण-पोषण-वसु-प्रापण-समद-करण-रुद्र-जनकोत्पादन-रूप-क्रियानुकूल-कृतिमत्त्व-लक्षण-कर्तृत्वस्य “अहम् एव वात इव प्रवाम्य् आरभमाणा भुवनानि विश्वा” इत्य्-अत्र निखिल-जगद्-उत्पादन-कर्तृत्वस्य च रक्षण-विशेष-कर्तृत्व-पर्यवचन्नस्येव "कामवत् सा ऽमृतं दुहाना", "सा नो लोकम् अमृतं दधातु", "आत्म-विद्या च देवि त्वं विमुक्ति-फल-दायिनी", "भव-भङ्गापहारिणी", "संसारार्णव-तारिणीम्", "लक्ष्म्या सह हृषीकेशो देव्या कारुण्य-रूपया । रक्षकस् सर्व-सिद्धान्ते वेदान्तेषु च गीयते", "वेरि माऱाद पूमेलिरुप्पाळ् विऩै तीर्क्कुमे", "ऐश्वर्यम् अक्षर-गतिं परमं पदं वा कस्मैचिद् अञ्जलि-भरं वहते वितीर्य" - इत्य्-आदिषु मोक्ष-प्रदान-लक्षण-रक्षण-कर्तृत्वस्य अपि लक्ष्मी-साधारण्य-प्रतीतेर् निर्बाधत्वाद् अयोग्यता-शङ्काया एव अयोग्यता-पराहतत्वात् । [[P137]]
+</details>
+
+<details><summary>लक्ष्मी-कटाक्षम् (श्रीवत्साङ्काचार्यः)</summary>
 
 (ल.क) इङ्गु वस्तुतस्तु ऎऩ्ऱु तॊडङ्गि उपायविषयत्तिल् मीण्डुम् कुऴप्पुवदु - तगादु. उपायः ऎऩ्ऱ सॊल् कारणसामान्यवाचकम् ऎऩ्बदै यावरुम् ऒप्पिऩार्गळ्. इङ्गु चेतऩऩै रक्षिप्पदऱ्कु कारणमाऩदु - कृपया पर्यपालयत् ऎऩ्बदाल् ऎऱ्पडुगिऱदु. स तपस्तप्त्वा इदꣳसर्वमसृजत [अन्द भगवाऩ् नऩ्गु शास्त्रङ्गळिल् कूऱियबडि आराय्न्दु इदो - ऎदिरे नम् कण्गळुक्कुप् पुलऩागुम् इवैयावऱ्ऱैयुम् सृष्टित्तार्] ऎऩ्ऱ पोदु [[P138]]
 
@@ -2633,6 +8569,11 @@ Swami's taniyan is as follows—
 इदैप्पोल् कामवत् सा अमृतं दुहाना \[कऩ्ऱुक्कुट्टियिडम् वात्सल्यत्ताल् अमुदत्तै= पालै - पॊऴियुम् पसुवैप्पोऩ्ऱु - नाऩ् ऎऩ् कुऴन्दैगळाऩ मक्कळुक्कु अमुदत्तै= मोक्षत्तैयुम् कॊडुप्पवळ्\], सा नो लोकम् अमृतं दधातु \[अत्तगैय पिराट्टियार् अऩैवरुक्कुम् मोक्षत्तै अरुळट्टुम्\], आत्म-विद्या च देवि त्वं विमुक्ति-फल-दायिनी \[मोक्षम् ऎऩ्ऱ पलत्तै अरुळुबवळुम् आत्म विद्यैयुम् नीये अऩ्ऱो\], भव-भङ्गापहारिणी \[संसारत्तिल् पिऱन्दु उऴऩ्ऱु वरुम् ऎङ्गळ् तुयरै नी पोक्कुबवळ् अऩ्ऱो\], संसारार्णव-तारिणीम् \[पिऱविप्पॆरुङ्गडलै ताण्डुविक्कुम् कप्पलैप् पोऩ्ऱवळ् अऩ्ऱो नीर्\], लक्ष्म्या सह हृषीकेशो देव्या कारुण्य-रूपया । रक्षकस् सर्व-सिद्धान्ते वेदान्तेषु च गीयते \[करुणैये उरुवाऩ पॆरिय पिराट्टियुडऩ् कूडिय ह्रुषीगेसऩाऩ ऎम्बॆरुमाऩ् नम्मै इङ्गुम् पादुगात्तु मोक्षमुम् अळिप्पवऩ् – ऎऩ्बदाग श्रीबाञ्जरात्रादि आगमङ्गळिलुम्, वेदान्तङ्गळिलुम् तॆरिविक्कप्पट्टुळ्ळदु\], "वेरिमाऱाद पूमेलिरुप्पाळ् विऩैदीर्क्कुमे" (तिरुवाय्मॊऴि). \[नऱुमणम् सिऱिदुम् माऱामलिरुक्कुम् तामरैयै कैगळिल् ताङ्गिवरुबवळुम्, तामरैप्पूविल् वसिप्पवळुमाऩ पॆरियबिराट्टियार्, नमदु तीविऩैगळैत् तीर्प्पाळ्. \[ऎम्बॆरुमाऩै आच्रयिक्क [[P140]]
 
 विरोदियाऩ अनादि सञ्जिद पाबङ्गळैयुम्, उपायम् सॆय्दबिऱगु कैङ्कर्यत्तुक्कु ऎदिरियाऩ पाबङ्गळैयुम् पोक्कुवाऩ् - ऎऩ्ऱबडि], ऐश्वर्यम् अक्षरगतिं परमं पदं वा (इन्द श्रीबट्टरिऩ् सुलोकत्तै कीऴेगाट्टि विरिवाग विळक्कियुळ्ळोम्. कीऴे कण्डुगॊळ्वदु.]
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 (लक्ष्म्य् उपायत्व-दीपः) एतेन "ननु उपायत्वम्" इत्य्-आरभ्य, "मोक्षं प्रति व्यापार-कर्तृत्व-रूप-कारणत्वस्य प्रमाणाभावाद् असम्भवः, व्यापार-कर्मत्व-रूपस्य कारणत्वस्य  
 कुलालाद्य्-अधिष्ठित-दण्डादिवद् भगवद्-अधिष्ठित-चतुर्मुखादिवच् च तस्याः सम्भवे ऽपि तद्-अतिरिक्त-भगवत्-साधारण-करणत्वस्य,  
@@ -2642,6 +8583,28 @@ Swami's taniyan is as follows—
 "लक्ष्म्या सह हृषीकेशः" इत्य्-अत्र तृतीया "पुत्रेण सह आगतो देवदत्तः" इत्य्-अत्र कर्तरि इत्य् एव तृतीया  
 इति प्रतिपादयद्-महाभाष्यानुसारेण कर्तर्य् एव इति प्राग् एव प्रतिपादितत्वाद् उदाहृत-प्रमाणेषु कर्तृत्वस्य स्फुट-प्रतीतेश् च, तस्यैव मोक्षयिष्यामीति सङ्कल्प-रूप-व्यापार-कर्तृत्व-प्रतीतेर् इत्य्-उक्तिः "भवेयं शरणं हि वः" इति सङ्कल्प-रूप-व्यापार-कर्तृत्वस्य  
 तस्याम् अपि प्रतीतेर् निरस्ता । [[P141]]
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+This refutes the whole argument from 'But being the means...' to 'Since even different kinds of causality in relation to liberation are impossible, being the means is not common but distinctive of the Lord alone.' It claimed that Lakṣmī could not be a cause as the agent of an operation for lack of proof; and although she could be the object of an operation, like a stick directed by a potter or like Brahmā directed by the Lord, no causality common with the Lord beyond intercession could be established for her because no operation beyond intercession was possible; and that because she is conscious, she could not be a cause merely by existing, like time or unseen merit, of an effect suitable to be accomplished by an operation. In “लक्ष्म्या सह हृषीकेशिः” (Hṛṣīkeśa together with Lakṣmī), the instrumental case denotes an agent, according to the Mahābhāṣya's treatment of “पुत्रेण सहागतो देवदत्तिः” (Devadatta came together with his son). This has already been shown, and agency is clearly understood in the authorities cited. The claim that he alone is known to be the agent of the operation consisting in the resolve “मोक्षɚयष्याɚम” (I shall liberate) is refuted by the cognition of her own agency in the resolve “भवेयं शिरणं əह वः” (I shall indeed be your refuge).
+</details>
+
+<details><summary>मूलम्</summary>
+
+(लक्ष्म्य् उपायत्व-दीपः) एतेन "ननु उपायत्वम्" इत्य्-आरभ्य, "मोक्षं प्रति व्यापार-कर्तृत्व-रूप-कारणत्वस्य प्रमाणाभावाद् असम्भवः, व्यापार-कर्मत्व-रूपस्य कारणत्वस्य  
+कुलालाद्य्-अधिष्ठित-दण्डादिवद् भगवद्-अधिष्ठित-चतुर्मुखादिवच् च तस्याः सम्भवे ऽपि तद्-अतिरिक्त-भगवत्-साधारण-करणत्वस्य,  
+पुरुष-करणातिरिक्त-व्यापारासम्भवेन  
+तस्याश् चेतनतया व्यापार-मुखेन साधयितुं  
+योग्ये कार्ये कालादृष्टादिवत् सत्तया कारणत्वस्य च असम्भव इत्य्-उक्तं परास्तम् ।  
+"लक्ष्म्या सह हृषीकेशः" इत्य्-अत्र तृतीया "पुत्रेण सह आगतो देवदत्तः" इत्य्-अत्र कर्तरि इत्य् एव तृतीया  
+इति प्रतिपादयद्-महाभाष्यानुसारेण कर्तर्य् एव इति प्राग् एव प्रतिपादितत्वाद् उदाहृत-प्रमाणेषु कर्तृत्वस्य स्फुट-प्रतीतेश् च, तस्यैव मोक्षयिष्यामीति सङ्कल्प-रूप-व्यापार-कर्तृत्व-प्रतीतेर् इत्य्-उक्तिः "भवेयं शरणं हि वः" इति सङ्कल्प-रूप-व्यापार-कर्तृत्वस्य  
+तस्याम् अपि प्रतीतेर् निरस्ता । [[P141]]
+</details>
+
+<details><summary>लक्ष्मी-कटाक्षम् (श्रीवत्साङ्काचार्यः)</summary>
 
 इदु मोक्षपर्यन्तमाऩ पलङ्गळैयुम् मुदलाऩवैगळिल् पिराट्टि ऎम्बॆरुमाऩुडऩ् इणैन्दु अरुळ्गिऱाळ् - ऎऩ्बदु कण्डदु. ननु उपायत्वम् ऎऩ्गिऱ, उपायत्वस्य न साधारण्यम् = मोक्षोपायत्वम् - पॆरुमाळ्-पिराट्टि इरुवरुक्कुम् उण्डाऩाल्, उपायत्वं भगवतो विशेष एव = मोक्षत्तुक्कु उपायमायिरुप्पदु ऎम्बॆरुमाऩ् लक्ष्मी कटाक्षम् ऎऩ्ऩुम् उरैयुडऩ् ऒरुवरुक्के - ऎऩ्गिऱ वरैयिलुम् विरिवाग मऱुत्तुळ्ळदुम् – नेरिल्लै.
 
@@ -2652,35 +8615,207 @@ Swami's taniyan is as follows—
 एऩ्? ऎऩिल् पुत्रेण सह आगतः पिता ऎऩ्ऱ पोदु कर्तृ-तृतीयायै ऎऩ्ऱे महाभाष्यकारर् तिरुवुळ्ळप्पट्टार् - आगमऩरूपक्रियैयिल् इरुवरुक्कुम् सममाऩप्रादाऩ्यम् इरुप्पदैक्कॊण्डु. अदेबोल् लक्ष्म्या सह हृषीकेशः ऎऩ्ऱबोदुम् 'सहयुक्तेऽप्रधाने' ऎऩ्ऱु अप्रदाऩतृतीयायै इल्लै. प्रदाऩकर्तरी ताऩ् ऎऩ्बदु वैयाकरणर्गळुम् ऒप्पियदे. पुत्रेण सह आगतः पिता [[P142]]
 
 ऎऩ्ऱबोदु आर्थप्राधान्यम् पुत्रऩुक्कु इरुन्दालुम्, गमनक्रियान्वयः ऎऩ्बदु इरुवरुक्कुम् तुल्यम्. कीऴ्क्काट्टिय पिराट्टियैप् पऱ्ऱिय प्रमाणवाक्यङ्गळिल् ऎल्ला सॆयल्गळिलुम् पिराट्टिक्कु प्रधानकर्तृत्वम् नऩ्गु तॆरियवरुगिऱबडियाल् पूर्वपक्षिकळ् कूऱियदु नेरिल्लै. भवेयं शरणं हि वः ऎऩ्ऱाळ्ळे. 'हि' ऎऩ्ऱ सॊल् - इदु श्रुति-स्मृत्यादिगळिल् प्रसिद्धम् - ऎऩ्बदैक् काट्टवऩ्ऱो वन्ददु.
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 (लक्ष्म्य्-उपायत्व-दीपः) यद् अपि किञ्च इत्य्-आदिना द्वेधा वचनार्थ-वर्णनम्, तत्र प्रथमे - मम इति पदानुषङ्गस्य उपायत्वम् इत्य्-अध्याहारस्य लक्ष्म्युपायत्व-प्रतिपादक-बहु-प्रमाण-विरोधस्य च आपत्त्या  
-तद्-रहितास्मद्-उक्तार्थ-परत्वस्य एव ज्यायस्त्वात् न स्वारस्य-सम्भवः ।  
-भगवत्-स्वरूप-निरूपकतया लक्ष्म्यास तत्-स्वरूप-वाचि-शब्दान्तर्भावस्य तत्त्व-दीपिका-कारैर् उक्तत्वात् अस्माभिश् च सप्रमाणं सन्यायं च पूर्वम् उपपादितत्वाच् च, स्वरूपतो गुणैश् च अनवधिकातिशय-बृहत्त्वस्य ब्रह्म-शब्द-प्रवृत्ति-निमित्तस्य भाष्य-काराभिमतस्य लक्ष्मी-साधारण्याच् च ।  
+तद्-रहितास्मद्-उक्तार्थ-परत्वस्य एव ज्यायस्त्वात् न स्वारस्य-सम्भवः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+As to the twofold interpretation of the statement, in the first there is the need to carry forward the word 'my', supply 'being the means', and contradict many authorities establishing Lakṣmī's meanshood. Our interpretation, free from those defects, is preferable; the proposed interpretation has no naturalness. That Lakṣmī,
+</details>
+
+<details><summary>मूलम्</summary>
+
+(लक्ष्म्य्-उपायत्व-दीपः) यद् अपि किञ्च इत्य्-आदिना द्वेधा वचनार्थ-वर्णनम्, तत्र प्रथमे - मम इति पदानुषङ्गस्य उपायत्वम् इत्य्-अध्याहारस्य लक्ष्म्युपायत्व-प्रतिपादक-बहु-प्रमाण-विरोधस्य च आपत्त्या  
+तद्-रहितास्मद्-उक्तार्थ-परत्वस्य एव ज्यायस्त्वात् न स्वारस्य-सम्भवः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+भगवत्-स्वरूप-निरूपकतया लक्ष्म्यास तत्-स्वरूप-वाचि-शब्दान्तर्भावस्य तत्त्व-दीपिका-कारैर् उक्तत्वात् अस्माभिश् च सप्रमाणं सन्यायं च पूर्वम् उपपादितत्वाच् च, स्वरूपतो गुणैश् च अनवधिकातिशय-बृहत्त्वस्य ब्रह्म-शब्द-प्रवृत्ति-निमित्तस्य भाष्य-काराभिमतस्य लक्ष्मी-साधारण्याच् च ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+as a determinant of the Lord's essential nature, is included in words denoting his nature has been stated by the author of the Tattvadīpikā and has already been established by us through authority and reasoning. The unsurpassed greatness of essential nature and qualities which the Bhāṣyakāra accepts as the ground for applying the word Brahman is common to Lakṣmī.
+</details>
+
+<details><summary>मूलम्</summary>
+
+भगवत्-स्वरूप-निरूपकतया लक्ष्म्यास तत्-स्वरूप-वाचि-शब्दान्तर्भावस्य तत्त्व-दीपिका-कारैर् उक्तत्वात् अस्माभिश् च सप्रमाणं सन्यायं च पूर्वम् उपपादितत्वाच् च, स्वरूपतो गुणैश् च अनवधिकातिशय-बृहत्त्वस्य ब्रह्म-शब्द-प्रवृत्ति-निमित्तस्य भाष्य-काराभिमतस्य लक्ष्मी-साधारण्याच् च ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 "लक्ष्मी-नारायणाख्यं तद् अतो ब्रह्म सनातनम्", "ब्रह्मणि श्रीनिवासे" इति विशिष्य  
-लक्ष्मी-विशिष्टस्य ब्रह्म-शब्द-वाच्यत्वाभिधानाच् च तस्या अपि लक्ष्यत्वात् तस्याम् अतिप्रसक्त्यापादनं तद्-अर्थं ब्रह्मत्वाभावस्य वक्ष्यमाणत्व-प्रतिज्ञा-वचनं च न सङ्गच्छेते ।  
-न च उपायत्वस्य पुरुषकारत्व-शरीर-प्रविष्टतया पुरुषकारत्व-पदेन उपस्थितत्वात् न अध्याहार-दोष इति वाच्यम् ।  
+लक्ष्मी-विशिष्टस्य ब्रह्म-शब्द-वाच्यत्वाभिधानाच् च तस्या अपि लक्ष्यत्वात् तस्याम् अतिप्रसक्त्यापादनं तद्-अर्थं ब्रह्मत्वाभावस्य वक्ष्यमाणत्व-प्रतिज्ञा-वचनं च न सङ्गच्छेते ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+The specific statements “लक्ष्मीनारायणाख्यं तदतो ब्रह्म सनातनम्” (Therefore that eternal Brahman is named Lakṣmī-Nārāyaṇa) and “ब्रह्मɜण श्रीəनवासे” (In Brahman, the abode of Śrī) expressly say that the Lord qualified by Lakṣmī is denoted by Brahman. She too is included in the thing defined. Thus the objection of overextension of the definition to her, and the promise to establish subsequently that she is not Brahman, are inappropriate.
+</details>
+
+<details><summary>मूलम्</summary>
+
+"लक्ष्मी-नारायणाख्यं तद् अतो ब्रह्म सनातनम्", "ब्रह्मणि श्रीनिवासे" इति विशिष्य  
+लक्ष्मी-विशिष्टस्य ब्रह्म-शब्द-वाच्यत्वाभिधानाच् च तस्या अपि लक्ष्यत्वात् तस्याम् अतिप्रसक्त्यापादनं तद्-अर्थं ब्रह्मत्वाभावस्य वक्ष्यमाणत्व-प्रतिज्ञा-वचनं च न सङ्गच्छेते ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+न च उपायत्वस्य पुरुषकारत्व-शरीर-प्रविष्टतया पुरुषकारत्व-पदेन उपस्थितत्वात् न अध्याहार-दोष इति वाच्यम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Nor can the fault of supplying a word be avoided by saying that meanshood enters into the constitution of intercession and is thus presented by the word puruṣakāra. If a word is supplied the fault remains; if only its meaning is supplied, the fault of carrying forward the earlier word remains.
+</details>
+
+<details><summary>मूलम्</summary>
+
+न च उपायत्वस्य पुरुषकारत्व-शरीर-प्रविष्टतया पुरुषकारत्व-पदेन उपस्थितत्वात् न अध्याहार-दोष इति वाच्यम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 एवम् अपि शब्दाध्याहार-पक्षे तत्-दोष-तादवस्थ्यम्, अर्थाध्याहार-पक्षे  
 तद्-अभावे ऽप्य् अनुषङ्ग-दोषस् स्याद् एव । [[P143]]
+</details>
 
-इन्द ऎऩ्ऱ वाक्यत्तुक्कु इरण्डुविदमाग पॊरुळ्गूऱ मुऱ्पट्टु ताऩुम् कुऴम्बि, पिऱरैयुम् मम ऎऩ्ऱ सॊल्लै कीऴ्वाक्यत्तिलिरुन्दु कूट्टिक्कॊळ्ळ वेण्डुम् (अनुषङ्गः). उपायत्वम् ऎऩ्ऱ सॊल्लै (इदु इङ्गु प्रकरणत्तिल् इल्लाददु) अध्याहारम् पण्णवेण्डुम्. इदु अनुषङ्गत्तै विड अध्याहारम् पॆरिय तप्पु - ऎऩ्बदाय् - पूर्वमीमांसैयिल् अनुषङ्गाधिकरणत्तिल् मुडिवु सॆय्दुळ्ळबडियाल् तप्भागुम्. अनुषङ्गमुम् वेऱु गतियिल्लादबोदे सॆय्यत्तगुम्. इदैयुम् मीमांसगर् अनुषङ्गो वा वाक्यपरिसमाप्तौ ऎऩ्ऱु काट्टिऩार्गळ्. "कट्टायम् अनुषङ्गम् पण्णिये तीरवेण्डुम्, इल्लाविडिल् पॊरुन्दादु" ऎऩ्ऱ निलैयिरुन्दाल् अदु तगुम्. इङ्गु अनुषङ्गमिल्लामलेये स्वरसमाय् वाक्यार्त्तम् कॊळ्ळ वऴियिरुक्कुम्बोदु - एऩ् अन्दक्लेसत्तै अनुबविक्कवेण्डुम्. तत्वदीबिकाकारर् ऎऩ्ऱ महाऩुम् भगवत् स्वरूपत्तिल् अन्तर्बूदै पिराट्टि ऎऩ्बदै ऒप्पुक्कॊण्डार्. अदैये नाङ्गळुम् कूऱिवरुगिऱोम्. "इयऱ्कैयाऩ स्वरूपत्तालुम् अऩन्दमाऩ कल्याण कुणङ्गळालुम् ऎदु मिगवुम् पॆरियदो - अदैये ब्रह्म ऎऩ्ऱ सॊल्लुक्कु प्रवृत्तिनिमित्तमागक्कॊळ्वदु" ऎऩ्ऱ श्रीभाष्यकाररिऩ् तिरुवुळ्ळम् इङ्गु लक्ष्मी विषयत्तिलुम् पॊदुवाय् अमैन्दुळ्ळदे.
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+In the second interpretation, the following and other passages make known the meanshood of both Lakṣmī and Nārāyaṇa in the form of their being the objects of surrender for liberation, effected by the jewel of mantras:
+</details>
+
+<details><summary>मूलम्</summary>
+
+एवम् अपि शब्दाध्याहार-पक्षे तत्-दोष-तादवस्थ्यम्, अर्थाध्याहार-पक्षे  
+तद्-अभावे ऽप्य् अनुषङ्ग-दोषस् स्याद् एव । [[P143]]
+</details>
+
+<details><summary>लक्ष्मी-कटाक्षम् (श्रीवत्साङ्काचार्यः)</summary>
+
+ऎऩ्ऱ सॊल्लै कीऴ्वाक्यत्तिलिरुन्दु कूट्टिक्कॊळ्ळ वेण्डुम् (अनुषङ्गः). उपायत्वम् ऎऩ्ऱ सॊल्लै (इदु इङ्गु प्रकरणत्तिल् इल्लाददु) अध्याहारम् पण्णवेण्डुम्. इदु अनुषङ्गत्तै विड अध्याहारम् पॆरिय तप्पु - ऎऩ्बदाय् - पूर्वमीमांसैयिल् अनुषङ्गाधिकरणत्तिल् मुडिवु सॆय्दुळ्ळबडियाल् तप्भागुम्. अनुषङ्गमुम् वेऱु गतियिल्लादबोदे सॆय्यत्तगुम्. इदैयुम् मीमांसगर् अनुषङ्गो वा वाक्यपरिसमाप्तौ ऎऩ्ऱु काट्टिऩार्गळ्. "कट्टायम् अनुषङ्गम् पण्णिये तीरवेण्डुम्, इल्लाविडिल् पॊरुन्दादु" ऎऩ्ऱ निलैयिरुन्दाल् अदु तगुम्. इङ्गु अनुषङ्गमिल्लामलेये स्वरसमाय् वाक्यार्त्तम् कॊळ्ळ वऴियिरुक्कुम्बोदु - एऩ् अन्दक्लेशत्तै अनुबविक्कवेण्डुम्. तत्वदीबिकाकारर् ऎऩ्ऱ महाऩुम् भगवत् स्वरूपत्तिल् अन्तर्बूदै पिराट्टि ऎऩ्बदै ऒप्पुक्कॊण्डार्. अदैये नाङ्गळुम् कूऱिवरुगिऱोम्. "इयऱ्कैयाऩ स्वरूपत्तालुम् अऩन्दमाऩ कल्याण कुणङ्गळालुम् ऎदु मिगवुम् पॆरियदो - अदैये ब्रह्म ऎऩ्ऱ सॊल्लुक्कु प्रवृत्तिनिमित्तमागक्कॊळ्वदु" ऎऩ्ऱ श्रीभाष्यकाररिऩ् तिरुवुळ्ळम् इङ्गु लक्ष्मी विषयत्तिलुम् पॊदुवाय् अमैन्दुळ्ळदे.
 
 "लक्ष्मीनारायणाख्यं तद् अतो ब्रह्म सनातनम्" \[लक्ष्मीनारायणर् ऎऩ्गिऱ परप्रम्हम् अनादियाऩदु-\] "ब्रह्मणि श्रीनिवासे" \[परप्रम्हम् ऎऩ्ऱु ऎल्लोरालुम् ऒप्पुक्कॊळ्ळप्पट्ट श्रीयुडऩ्गूडिय भगवाऩिडम्\], ऎऩ्बऩ पोऩ्ऱ वसऩङ्गळ् लक्ष्मियुडऩ् कूडिय परमात्मावैये प्रम्ह सप्तत्ताल् सॊल्लुगिऩ्ऱऩ आगवे "लक्ष्मियिडम् प्रम्हलक्षणत्तुक्कु अदिव्याप्त्ति वन्दुविडुम्” ऎऩ्बदु अदिप्रसक्ति पॊरुन्दादु.
 
 परिन्दु पेसुवदु ऎऩ्बदु पुरुषकारः ऎऩ्ऱदु. मोक्षत्तुक्कु उपायमाग इरुप्पदु वेऱु. पुरुषकारमाय् [[P144]]
 
 इरुप्पदुम् ऒरुवगैयिल् मोक्षोपायमे. आगैयाल् ऎन्द दोषमुम् इल्लै. अध्याहारः = इल्लाददैच् सेर्त्तुक् कॊळ्वदु ऎऩ्बदु इरण्डु वगैयागुम् - 1) शब्दाध्याहारः 2) अर्थाध्याहारः ऎऩ्बदाग. शब्दाध्याहारपक्षत्तिल् कीऴे कूऱिय कुऱ्ऱम् अप्पडिये इरुक्कुम्. अर्थाध्याहारपक्षत्तिलुम् अनुषङ्गः ऎऩ्ऱ दोषमुम् वरुम्. अध्याहारत्तैविड अनुषङ्गम् सऱ्ऱु मेलाऩदु. अन्दप्रकरणत्तिल् इल्लाद सॊल्लै कूट्टिक्कॊळ्वदु अध्याहार ऎऩप्पडुम्. मुऩ्बो-पिऩ्बो अन्द प्रकरणत्तिल् इरुप्पदैच् सेर्त्तुक् कॊळ्वदै अनुषङ्गम् ऎऩ्बर्. अनुषङ्गमे इदिल् सिऱन्ददु. नामाग पुदियदाग ऒरु सॊल्लै कल्पित्तुक् कूट्टिक्कॊळ्ळविल्लैये. इदु अनुषङ्गो वा वाक्यपरिसमाप्तौ ऎऩ्ऱ जैमिनिसूत्रत्तिल् तॆळिवाय् अऱियलाम्.
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > “लक्ष्मीं च मां सुरेशेश द्वयेन शरणं गतः ।  
 > मत्-लोकम् अचिराल् लब्ध्वा मत्-सायुज्यं स गच्छति ॥”
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+O lord of the gods, having taken refuge in Lakṣmī and me by the Dvaya, one soon attains my world and comes to union with me.
+</details>
+
+<details><summary>मूलम्</summary>
+
+> “लक्ष्मीं च मां सुरेशेश द्वयेन शरणं गतः ।  
+> मत्-लोकम् अचिराल् लब्ध्वा मत्-सायुज्यं स गच्छति ॥”
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > “माम् एकं च श्रिया युक्तं भक्ति-युक्तो नरोत्तमः ।  
 > द्वयेन मन्त्र-रत्नेन मत्-प्रियेण भजेत् सदा ॥  
-> अचिरान् मत्-प्रसादेन मत्-लोकं च स गच्छति ॥”
+> अचिरान् मत्-प्रसादेन मत्-लोकं च स गच्छति ॥” इत्य्-आदिभिर् लक्ष्मी-नारायणयोर् द्वयोर् अपि मन्त्र-रत्न-करणक-मोक्षार्थ-प्रपदन-विषयत्व-रूपोपायत्व-ज्ञापनेन पुरुष-कारत्वातिरिक्ताकारेण उपयोगे नास्तीत्य् अयोग्यता-पराहतम् ।
+</details>
 
-इत्य्-आदिभिर् लक्ष्मी-नारायणयोर् द्वयोर् अपि मन्त्र-रत्न-करणक-मोक्षार्थ-प्रपदन-विषयत्व-रूपोपायत्व-ज्ञापनेन पुरुष-कारत्वातिरिक्ताकारेण उपयोगे नास्तीत्य् अयोग्यता-पराहतम् ।  
-न चैतद्-अनुसारेण तद्-वचनानां पुरुषकार-प्रपदन-विषयत्वं वक्तुं शक्यम् ।  
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+The best of men, endowed with devotion, should always worship me alone united with Śrī, with the Dvaya, the jewel of mantras dear to me. Soon, by my grace [read अɚचिरात् मत्प्रसादेन], he goes to my world.
+
+Hence the statement that there is no indication of her usefulness in any capacity other than intercession is incompatible with the evidence.
+</details>
+
+<details><summary>मूलम्</summary>
+
+> “माम् एकं च श्रिया युक्तं भक्ति-युक्तो नरोत्तमः ।  
+> द्वयेन मन्त्र-रत्नेन मत्-प्रियेण भजेत् सदा ॥  
+> अचिरान् मत्-प्रसादेन मत्-लोकं च स गच्छति ॥” इत्य्-आदिभिर् लक्ष्मी-नारायणयोर् द्वयोर् अपि मन्त्र-रत्न-करणक-मोक्षार्थ-प्रपदन-विषयत्व-रूपोपायत्व-ज्ञापनेन पुरुष-कारत्वातिरिक्ताकारेण उपयोगे नास्तीत्य् अयोग्यता-पराहतम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+न चैतद्-अनुसारेण तद्-वचनानां पुरुषकार-प्रपदन-विषयत्वं वक्तुं शक्यम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Nor can those passages be explained as concerning the object of surrender for intercession, since the jewel of mantras cannot be the instrument of that surrender.
+</details>
+
+<details><summary>मूलम्</summary>
+
+न चैतद्-अनुसारेण तद्-वचनानां पुरुषकार-प्रपदन-विषयत्वं वक्तुं शक्यम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 तत्र मन्त्र-रत्नस्य करणत्वासम्भवात् ।  
 तस्मात् ततश् च उपायत्वं भगवत एव इति सुव्यक्तम् इत्य्-अयुक्तम् । [[P145]]
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Therefore the assertion that meanshood is clearly the Lord's alone [is refuted; the transcript appears to omit əनरस्तम्].
+</details>
+
+<details><summary>मूलम्</summary>
+
+तत्र मन्त्र-रत्नस्य करणत्वासम्भवात् ।  
+तस्मात् ततश् च उपायत्वं भगवत एव इति सुव्यक्तम् इत्य्-अयुक्तम् । [[P145]]
+</details>
+
+<details><summary>लक्ष्मी-कटाक्षम् (श्रीवत्साङ्काचार्यः)</summary>
 
 > “लक्ष्मीं च मां सुरेशेश! द्वयेन शरणं गतः ।  
 > मत्-लोकम् अचिरात् लब्ध्वा मत्-सायुज्यं स गच्छति ॥”
@@ -2694,32 +8829,276 @@ Swami's taniyan is as follows—
 \[श्री ऎऩप्पट्ट पॆरिय पिराट्टियारुडऩ् कूडिय ऎऩ् ऒरुवऩै, मिगुन्द पक्तियुडऩ् ऎऩक्कु मिगवुम् पिरियमाऩ मन्त्ररत्ऩम् ऎऩप्पट्ट त्वयमन्त्रत्ताल् ऎन्द ऒरु नल्ल मऩिदऩ् आच्रयिक्किऱाऩो - अवऩ् वॆगु विरैविल् ऎऩ् अरुळाल् ऎऩदु सास्वदलोकमाऩ श्रीवैगुण्डत्तै अडैगिऱाऩ्\] ऎऩ्बऩ पोऩ्ऱ पल प्रमाणङ्गळ् मन्त्ररत्ऩत्तै करणमन्त्रमागक्कॊण्डु लष्मी- नारायणर्गळ् ऎऩ्ऱ इन्द तिव्य दम्पतिगळ् इरुवरिडम् मोक्षत्तुक्काग प्रपत्तियैच् सॆय्यवेण्डुम्- ऎऩ्ऱु काट्टुगिऩ्ऱऩ. आगवे "पिराट्टिक्कु पुरुषकारत्वम् तविर - उपायत्वम् किडैयादु” ऎऩ्ऱ वादम् मऱुक्कप्पट्टदागिऱदु.
 
 "इन्द वसऩङ्गळ् यावुम् पुरुषकारप्रपत्तियैये कुऱिप्पिडुवदागक् कूऱलामे" ऎऩ्ऱु केट्कमुडियादु. एऩ् ऎऩिल् - मन्त्ररत्ऩमाऩ त्वयत्तैक् कॊण्डु पुरुषकारप्रपत्तियै सॆय्य ऎङ्गुम् वसऩमिल्लै. इङ्गु द्वयेन मन्त्ररत्नेन ऎऩ्ऱु स्पष्टमाग त्वयम् काट्टप्पट्टदु. त्वयम् प्रपत्तिक्कु करणमन्त्रम्. पुरुषकार प्रपत्तिक्कु चन्द्रां प्रभासां यशसा ज्वलन्तीम् ऎऩ्ऱ श्रीसूक्तमन्त्रमे करणमन्त्रम्. आगवे पूर्वपक्षियिऩ् वादम् ऎडुबडादु. [[P146]]
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 (लक्ष्म्य् उपायत्व-दीपः) किञ्च "स्वयं-पद-महिम्ना" इत्य्-आदिना, "इत्य्-एवं-रूपार्थस्य च-शब्देन समुच्चितत्वात्" इत्य्-अन्तेन उक्तम् अपि, स्वयं-पदस्य  
 अव्यवहित-लक्ष्मीपति-पदान्वये सम्भवति  
-व्यवहितोपाय-पदान्वयस्य अनुचितत्वात् ।  
+व्यवहितोपाय-पदान्वयस्य अनुचितत्वात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+The whole argument from 'by the force of the word svayam' to 'a meaning of this sort is conjoined by the word ca' is also untenable. When svayam can be connected with the immediately adjacent word 'Lord of Lakṣmī', it is inappropriate to connect it with the distant word 'means'.
+</details>
+
+<details><summary>मूलम्</summary>
+
+(लक्ष्म्य् उपायत्व-दीपः) किञ्च "स्वयं-पद-महिम्ना" इत्य्-आदिना, "इत्य्-एवं-रूपार्थस्य च-शब्देन समुच्चितत्वात्" इत्य्-अन्तेन उक्तम् अपि, स्वयं-पदस्य  
+अव्यवहित-लक्ष्मीपति-पदान्वये सम्भवति  
+व्यवहितोपाय-पदान्वयस्य अनुचितत्वात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 तद्-अन्वये ऽपि अहम् एव स्वयं इदं वदामि इति वेदे, स्वयम् एव इदं करोमि इत्य्-आदौ लोके च प्रयोजक-कर्तृत्व-व्यवच्छेद-परत्व-दर्शनेन, परम्परोपायत्व-व्यवच्छेद-परत्वेन साक्षात्-पद-वैयर्थ्यापत्त्या  
 व्यक्त्यन्तर-व्यवच्छेद-परत्वे ऽपि गुण-विग्रहयोर् इव विशेषणत्वेन उपात्ताया लक्ष्म्या अपि व्यवच्छेदासम्भवेन  
-तद्-इतर-व्यवच्छेद-परत्वस्य औचित्यात् ।  
-"एतस्याश् च विशेषो ऽयम्" इत्य्-अत्र चस्य त्वर्थकत्वे - अयं तु एतस्याः विशेषः, उपायत्वं न विशेषः, किन्तु साधारणम् इत्य्-अर्थस्य प्रमाणान्तरानुगुणस्य सम्भवात् ।  
-समुच्चयार्थकत्वे एतस्याः अयं विशेषश् च, उपायत्व-रूपं सामान्यं च निगमान्तेषु शब्द्यते इत्य्-अर्थ-परत्व-सम्भवात् ।  
+तद्-इतर-व्यवच्छेद-परत्वस्य औचित्यात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Even if so connected, in Vedic and ordinary expressions such as “अहमेव स्वयɚमदं वदाɚम” (I myself say this) and “स्वयमेवेदं करोɚम” (I myself do this), it excludes agency through causing another to act. If it excludes indirect meanshood, the word sākṣāt (directly) becomes redundant. Even if it excludes something else, it cannot exclude Lakṣmī, who has been included as a qualifier like the qualities and divine form.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तद्-अन्वये ऽपि अहम् एव स्वयं इदं वदामि इति वेदे, स्वयम् एव इदं करोमि इत्य्-आदौ लोके च प्रयोजक-कर्तृत्व-व्यवच्छेद-परत्व-दर्शनेन, परम्परोपायत्व-व्यवच्छेद-परत्वेन साक्षात्-पद-वैयर्थ्यापत्त्या  
+व्यक्त्यन्तर-व्यवच्छेद-परत्वे ऽपि गुण-विग्रहयोर् इव विशेषणत्वेन उपात्ताया लक्ष्म्या अपि व्यवच्छेदासम्भवेन  
+तद्-इतर-व्यवच्छेद-परत्वस्य औचित्यात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+"एतस्याश् च विशेषो ऽयम्" इत्य्-अत्र चस्य त्वर्थकत्वे - अयं तु एतस्याः विशेषः, उपायत्वं न विशेषः, किन्तु साधारणम् इत्य्-अर्थस्य प्रमाणान्तरानुगुणस्य सम्भवात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+It is proper that it exclude what is other than that qualified whole.
+</details>
+
+<details><summary>मूलम्</summary>
+
+"एतस्याश् च विशेषो ऽयम्" इत्य्-अत्र चस्य त्वर्थकत्वे - अयं तु एतस्याः विशेषः, उपायत्वं न विशेषः, किन्तु साधारणम् इत्य्-अर्थस्य प्रमाणान्तरानुगुणस्य सम्भवात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+समुच्चयार्थकत्वे एतस्याः अयं विशेषश् च, उपायत्व-रूपं सामान्यं च निगमान्तेषु शब्द्यते इत्य्-अर्थ-परत्व-सम्भवात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+In “एतस्याश्च əवशिेषोऽयम्” (And this is her distinction), if ca means 'but', the meaning 'But this is her distinction; meanshood is not distinctive but common' is possible and agrees with other evidence.
+</details>
+
+<details><summary>मूलम्</summary>
+
+समुच्चयार्थकत्वे एतस्याः अयं विशेषश् च, उपायत्व-रूपं सामान्यं च निगमान्तेषु शब्द्यते इत्य्-अर्थ-परत्व-सम्भवात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 एतस्याः इत्य्-अनेनैव अन्वये ऽपि एतस्यास् तु अयं विशेष इत्य्-उक्त्या  
-न अन्येषाम् इत्य् एव प्रतीयते ।  
-भगवत उपायत्वं विशेष इति तु न प्रतीयते ।  
-तु-शब्दस्य पूर्वस्माद् वैलक्षण्य-द्योतकतया पूर्वं भगवत उपायत्वं विशेष इत्य्-अनभिधानात् तद्-अर्थ-परत्वानुपपत्तेः ।  
+न अन्येषाम् इत्य् एव प्रतीयते ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+If it means conjunction, the meaning can be that both this distinctive property and the common property of being the means are declared in the Vedānta.
+</details>
+
+<details><summary>मूलम्</summary>
+
+एतस्याः इत्य्-अनेनैव अन्वये ऽपि एतस्यास् तु अयं विशेष इत्य्-उक्त्या  
+न अन्येषाम् इत्य् एव प्रतीयते ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+भगवत उपायत्वं विशेष इति तु न प्रतीयते ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Even if it is connected with 'of her', it means that this is her own distinction and not that of others.
+</details>
+
+<details><summary>मूलम्</summary>
+
+भगवत उपायत्वं विशेष इति तु न प्रतीयते ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तु-शब्दस्य पूर्वस्माद् वैलक्षण्य-द्योतकतया पूर्वं भगवत उपायत्वं विशेष इत्य्-अनभिधानात् तद्-अर्थ-परत्वानुपपत्तेः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+It does not convey that the Lord's being the means is his distinction. The word 'but' indicates contrast with what precedes, and the preceding statement has not declared the Lord's meanshood to be distinctive, so the proposed meaning is untenable.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तु-शब्दस्य पूर्वस्माद् वैलक्षण्य-द्योतकतया पूर्वं भगवत उपायत्वं विशेष इत्य्-अनभिधानात् तद्-अर्थ-परत्वानुपपत्तेः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 न च 'अहं मत्-प्राप्त्युपायः' इत्य्-अनेन भगवत उपायत्वं विशेष इति "एतस्याश् च विशेषो ऽयम्" इत्य् अस्य उक्तार्थ-परत्वे सिद्धे तत्-महिम्ना 'अहं मत्-प्राप्त्युपायः' इत्य् अस्य भगवद्-असाधारणोपायत्व-परत्व-सिद्धिः, तत्-सिद्धौ च "एतस्याश् च" इत्य् अस्य उक्तार्थ-परत्व-सिद्धिर इत्य् अन्योन्याश्रयात्, चस्य समुच्चय-परत्वे ऽपि उक्त-समुच्चये  
 ऽन्योन्याश्रयः, अनुक्त-समुच्चयश् च उपायत्वासाधारण्यस्य अन्यत्र अप्रसिद्ध्या नोपपद्यते,  
 तस्मात् स्वयं-पद-महिम्ना "एतस्याश् च विशेषो ऽयम्" इत्य्-उक्त-महिम्ना च न व्यवस्था-सिद्धिः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Nor can one derive the exclusive meanshood of the Lord from the alleged meaning of 'this is her distinction', in conjunction with 'I am the means to attaining me', while establishing the alleged meaning of 'this is her distinction' from that exclusive meanshood.
+</details>
+
+<details><summary>मूलम्</summary>
+
+न च 'अहं मत्-प्राप्त्युपायः' इत्य्-अनेन भगवत उपायत्वं विशेष इति "एतस्याश् च विशेषो ऽयम्" इत्य् अस्य उक्तार्थ-परत्वे सिद्धे तत्-महिम्ना 'अहं मत्-प्राप्त्युपायः' इत्य् अस्य भगवद्-असाधारणोपायत्व-परत्व-सिद्धिः, तत्-सिद्धौ च "एतस्याश् च" इत्य् अस्य उक्तार्थ-परत्व-सिद्धिर इत्य् अन्योन्याश्रयात्, चस्य समुच्चय-परत्वे ऽपि उक्त-समुच्चये  
+ऽन्योन्याश्रयः, अनुक्त-समुच्चयश् च उपायत्वासाधारण्यस्य अन्यत्र अप्रसिद्ध्या नोपपद्यते,  
+तस्मात् स्वयं-पद-महिम्ना "एतस्याश् च विशेषो ऽयम्" इत्य्-उक्त-महिम्ना च न व्यवस्था-सिद्धिः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यच् च किञ्चेत्य्-आदिना साक्षाद्-उपायत्वं भगवत एव, लक्ष्म्यास् तु परम्परोपायत्वम्, तच् च पुरुषकारत्वे पर्यवस्यति इत्य्-उक्तम्, तत् साक्षाद्-उपायत्वं लक्ष्मी-विशिष्ट-निष्ठतया प्रतीयत  
-इति प्राक्-प्रतिपादनेनैव निरस्तम् ।  
-अत एव [[P147]]
+इति प्राक्-प्रतिपादनेनैव निरस्तम् ।
+</details>
 
-अहं साक्षात् मत्-प्राप्त्युपाय इत्य्-अनेन लक्षणत्वाकारस्य स्फुटत्वान् मम उपायत्वं विशेष इति नोक्तम् इति परास्तम्, साक्षाद्-उपायस्य साधारण्य-प्रतीत्य्-उपपादनात् ।  
-च-शब्दस्य उक्तानुक्त-समुच्चय-परत्वासम्भवस्य उक्तत्वात् किञ्चेत्य्-आद्य् अपि निरस्तम् ।  
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+This is mutual dependence. If ca is conjunctive, the conjunction of previously expressed things involves the same mutual dependence; conjunction of an unexpressed thing is untenable because exclusive meanshood is not otherwise established. The restriction
+</details>
+
+<details><summary>मूलम्</summary>
+
+यच् च किञ्चेत्य्-आदिना साक्षाद्-उपायत्वं भगवत एव, लक्ष्म्यास् तु परम्परोपायत्वम्, तच् च पुरुषकारत्वे पर्यवस्यति इत्य्-उक्तम्, तत् साक्षाद्-उपायत्वं लक्ष्मी-विशिष्ट-निष्ठतया प्रतीयत  
+इति प्राक्-प्रतिपादनेनैव निरस्तम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अत एव [[P147]] अहं साक्षात् मत्-प्राप्त्युपाय इत्य्-अनेन लक्षणत्वाकारस्य स्फुटत्वान् मम उपायत्वं विशेष इति नोक्तम् इति परास्तम्, साक्षाद्-उपायस्य साधारण्य-प्रतीत्य्-उपपादनात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+therefore follows neither from svayam nor from the statement 'this is her distinction'.
+
+The further claim that the Lord alone is the direct means while Lakṣmī is an indirect means, ultimately amounting to intercession, has already been refuted by establishing that direct meanshood is understood as residing in the Lord qualified by Lakṣmī.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अत एव [[P147]] अहं साक्षात् मत्-प्राप्त्युपाय इत्य्-अनेन लक्षणत्वाकारस्य स्फुटत्वान् मम उपायत्वं विशेष इति नोक्तम् इति परास्तम्, साक्षाद्-उपायस्य साधारण्य-प्रतीत्य्-उपपादनात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+च-शब्दस्य उक्तानुक्त-समुच्चय-परत्वासम्भवस्य उक्तत्वात् किञ्चेत्य्-आद्य् अपि निरस्तम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Thus the claim that he did not expressly say 'being the means is my distinctive property' because its character as a definition was evident from 'I am the direct means to attaining me' is refuted by demonstrating the apprehension of common direct meanshood.
+</details>
+
+<details><summary>मूलम्</summary>
+
+च-शब्दस्य उक्तानुक्त-समुच्चय-परत्वासम्भवस्य उक्तत्वात् किञ्चेत्य्-आद्य् अपि निरस्तम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 एवं च "मत्-प्राप्तिं प्रति" इत्य्-आदेः व्यवस्था-परत्वासिद्ध्या  
-तद्-बलेन उपायत्व-वचनानां पुरुषकारत्व-प्रयुक्त-परम्परोपायत्व-पर्यवसानम् अनुचितम् एव, असति बाधके मुख्यार्थ-त्यागायोगात् ।  
+तद्-बलेन उपायत्व-वचनानां पुरुषकारत्व-प्रयुक्त-परम्परोपायत्व-पर्यवसानम् अनुचितम् एव, असति बाधके मुख्यार्थ-त्यागायोगात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+The additional reasoning about ca is refuted, since it has been shown that the alleged conjunction of expressed or unexpressed matters is impossible. Accordingly, the restrictive intention of the passage 'for attainment of me' is not established. It is improper, on its strength, to reduce the statements of being the means to indirect meanshood arising from intercession. The primary meaning may not be abandoned in the absence of an obstacle.
+</details>
+
+<details><summary>मूलम्</summary>
+
+एवं च "मत्-प्राप्तिं प्रति" इत्य्-आदेः व्यवस्था-परत्वासिद्ध्या  
+तद्-बलेन उपायत्व-वचनानां पुरुषकारत्व-प्रयुक्त-परम्परोपायत्व-पर्यवसानम् अनुचितम् एव, असति बाधके मुख्यार्थ-त्यागायोगात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 अत एव एकम् अपि इत्य्-आद्य् अपि दूरोत्सारितम्, भूयो-ऽनुग्रह-न्यायस्य अनपवादत्वात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+The assertion that even one restrictive statement can override thousands of others is also set aside, for the maxim favouring the greater number has not been overridden.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अत एव एकम् अपि इत्य्-आद्य् अपि दूरोत्सारितम्, भूयो-ऽनुग्रह-न्यायस्य अनपवादत्वात् ।
+</details>
+
+<details><summary>लक्ष्मी-कटाक्षम् (श्रीवत्साङ्काचार्यः)</summary>
 
 (ल.क) ऎम्बॆरुमाऩ् तऩ्ऩैये उपायमागक् कूऱुम् पोदु स्वयम् ऎऩ्ऱार्. अदऩाल् पिराट्टिक्कु इदिल् सम्बन्धमिल्लै - ऎऩ्ऱु एऱ्पडुगिऱदे - ऎऩ्ऱु आरम्बित्तु "इत्येवंरूपार्थस्य चशब्देन समुच्चितत्वात्" ऎऩ्ऱु पूर्वपक्ष ऎऴुदियदुम् नेरिल्लै. अहं मत्प्राप्त्युपायो वै साक्षात् लक्ष्मीपतिः स्वयम् ऎऩ्ऱविडत्तिल् स्वयम् ऎऩ्ऱ सॊल् - अडुत्तु वरुम् लक्ष्मीपतिः ऎऩ्गिऱ सॊल्लोडु अन्वयिक्कुम्. इदै विट्टुविट्टु तळ्ळि इरुक्कुम् उपायः ऎऩ्गिऱदोडु अन्वयिक्कुम् - ऎऩ्ऱु कूऱुवदु अडियोडु पॊरुन्दादु. श्रुतियिल् "अहमेव स्वयम् इदं वदामि" ऎऩ्गिऱ पोदुम् स्वयमेवेदं करोमि ऎऩ्ऱ लौकिकवाक्यत्तिलुम् - नडत्तिक्कॊडुप्पवर् ऎऩ्बदैक् कुऱिप्पिडामल् - साक्षात्ताग ऎवर् सॆय्गिऱारो - अवरैये कूऱुगिऱदु - ऎऩ्बदै ऒप्पियुळ्ळोम्. आगवे इप्पडि विदण्डावादम् सॆय्वदु पॊरुन्दादु. परम्परोपायत्तैक् कूऱुवदाऩाल् साक्षात् ऎऩ्ऱ सॊल् व्यर्थमागुमे. मऱ्ऱोर् व्यक्तियै मऱुक्किऱदु - ऎऩ्ऱु कॊण्डालुम्, उपात्तव्यक्तियिल् कल्याण गुण-तिरुमेऩि मुदलाऩवैगळै ऎप्पडि मऱुक्क मुडियादो, अप्पडि स्वरूपनिरूपकधर्ममाय् अमैन्द पिराट्टियिऩ् सम्बन्धत्तैयुम् ऎन्द निलैयिलुम् मऱुक्क मुडियादु. [[P148]]
 
@@ -2733,65 +9112,526 @@ Swami's taniyan is as follows—
 > लक्ष्मीः पुरुषकारत्वे निर्दिष्टा परमर्षिभिः ॥”
 
 ऎऩ्ऱु कीऴे ऎडुत्त वसऩत्तालुम् "पुरुषकारत्वम् ऒरुवरुक्कु, उपायत्वम् मऱ्ऱॊरुवरुक्कु" ऎऩ्ऱ व्यवस्था एऱ्पडविल्लै. आगवे अदैक्कॊण्डु पिराट्टिक्कु उपायत्वम् कूऱुम् वसऩङ्गळै - पुरुषकारत्वप्रयुक्त - परम्परोपायपरमागक् कॊळ्ळ वऴियिल्लै. इदेबोल् एकमपि ऎऩ्ऱु तॊडङ्गि नीङ्गळ् विळक्कियदुम् नेरिल्लै. "भूयसां स्यात् बलीयस्त्वम्" ऎऩ्ऱ न्यायप्पडियुम् पॊरुन्दादु.
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 (लक्ष्म्य् उपायत्व-दीपः) किञ्च, मन्त्र-रत्न-पूर्व-खण्डे मतुप्-प्रत्ययेन लक्ष्मी-वैशिष्ट्य-प्रतीत्या  
-विशिष्टस्यैव शरण्यत्व-प्रतीतेर् विशेषण-भूत-लक्ष्म्याश् च शरण्यत्वाद् एव उपायत्व-निषेधो नोपपद्यते ।  
-न च लक्ष्मी-सम्बन्धस्य पुरुषकार-व्यापारार्थत्वेन [[P149]]
+विशिष्टस्यैव शरण्यत्व-प्रतीतेर् विशेषण-भूत-लक्ष्म्याश् च शरण्यत्वाद् एव उपायत्व-निषेधो नोपपद्यते ।
+</details>
 
-तेन अन्यथा-सिद्धत्वान् न उपायत्वार्थत्वम् इति वाच्यम् ।  
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Moreover, in the first portion of the jewel of mantras, the suffix matup conveys qualification by Lakṣmī; it is the qualified whole that is understood to be the refuge.
+</details>
+
+<details><summary>मूलम्</summary>
+
+(लक्ष्म्य् उपायत्व-दीपः) किञ्च, मन्त्र-रत्न-पूर्व-खण्डे मतुप्-प्रत्ययेन लक्ष्मी-वैशिष्ट्य-प्रतीत्या  
+विशिष्टस्यैव शरण्यत्व-प्रतीतेर् विशेषण-भूत-लक्ष्म्याश् च शरण्यत्वाद् एव उपायत्व-निषेधो नोपपद्यते ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+न च लक्ष्मी-सम्बन्धस्य पुरुषकार-व्यापारार्थत्वेन [[P149]] तेन अन्यथा-सिद्धत्वान् न उपायत्वार्थत्वम् इति वाच्यम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Since Lakṣmī, the qualifier, is herself a refuge, denial of her meanshood is untenable. Nor can her relationship be explained as merely serving the operation of intercession and not as serving meanshood.
+</details>
+
+<details><summary>मूलम्</summary>
+
+न च लक्ष्मी-सम्बन्धस्य पुरुषकार-व्यापारार्थत्वेन [[P149]] तेन अन्यथा-सिद्धत्वान् न उपायत्वार्थत्वम् इति वाच्यम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 तर्हि उत्तर-खण्ड-स्थ-मतुप्-प्रत्ययेन  
-प्राप्यत्वम् अपि न सिद्ध्येत् ।  
-न च पूर्व-खण्ड-स्थेन तेन पुरुषकार-सम्बन्ध-प्रतीतेर् उत्तर-खण्डे ऽपि तत्-प्रतीतौ प्रयोजनाभावात् प्राप्यत्व-सिद्धिर इति वाच्यम् ।  
-अत्रैव पुरुषकार-सम्बन्ध-प्रतीतिस् तत्र तु उपायत्व-प्रतीतिर् इति वैपरीत्यस्य अपि सुवचत्वात्, वैशिष्ट्य-प्रतीतेर् वैषम्याभावात् ।  
-तद् उभयत्र पुरुषकार-सम्बन्ध-परत्वं तद्-अभावो वा स्यात् ।  
-तत्र आद्ये प्रयोजनाभावात् प्राप्यत्वाभाव-प्रसङ्गाच् च, चरम एव आश्रयणीय इति लक्ष्म्याः अप्य् उपायत्व-सिद्धिर अप्रत्यूहा ।  
-न च उत्तर-खण्डस्य प्राप्य-परतया तत्रत्य-मतुप्-प्रत्ययेन लक्ष्म्याः प्राप्यत्व-सिद्धिर एव उचिता इति वाच्यम्, पूर्व-खण्डस्य उपाय-परत्वेन तत्रत्येन उपायत्व-सिद्धेर् एव औचित्यस्य अप्य् अनिवार्यत्वात् ।  
+प्राप्यत्वम् अपि न सिद्ध्येत् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+If so, her being the goal could not be established by the suffix matup in the second portion either.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तर्हि उत्तर-खण्ड-स्थ-मतुप्-प्रत्ययेन  
+प्राप्यत्वम् अपि न सिद्ध्येत् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+न च पूर्व-खण्ड-स्थेन तेन पुरुषकार-सम्बन्ध-प्रतीतेर् उत्तर-खण्डे ऽपि तत्-प्रतीतौ प्रयोजनाभावात् प्राप्यत्व-सिद्धिर इति वाच्यम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+It cannot be said that the relationship of intercession has already been understood from the suffix in the first portion and that there is no purpose in understanding it again in the second, so that her being the goal is established.
+</details>
+
+<details><summary>मूलम्</summary>
+
+न च पूर्व-खण्ड-स्थेन तेन पुरुषकार-सम्बन्ध-प्रतीतेर् उत्तर-खण्डे ऽपि तत्-प्रतीतौ प्रयोजनाभावात् प्राप्यत्व-सिद्धिर इति वाच्यम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अत्रैव पुरुषकार-सम्बन्ध-प्रतीतिस् तत्र तु उपायत्व-प्रतीतिर् इति वैपरीत्यस्य अपि सुवचत्वात्, वैशिष्ट्य-प्रतीतेर् वैषम्याभावात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+The reverse can equally well be asserted: that intercession is understood here [in the second portion] and meanshood there [in the first], for there is no disparity between the two in the cognition of qualification.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अत्रैव पुरुषकार-सम्बन्ध-प्रतीतिस् तत्र तु उपायत्व-प्रतीतिर् इति वैपरीत्यस्य अपि सुवचत्वात्, वैशिष्ट्य-प्रतीतेर् वैषम्याभावात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तद् उभयत्र पुरुषकार-सम्बन्ध-परत्वं तद्-अभावो वा स्यात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Then either both would refer to intercession or neither would.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तद् उभयत्र पुरुषकार-सम्बन्ध-परत्वं तद्-अभावो वा स्यात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तत्र आद्ये प्रयोजनाभावात् प्राप्यत्वाभाव-प्रसङ्गाच् च, चरम एव आश्रयणीय इति लक्ष्म्याः अप्य् उपायत्व-सिद्धिर अप्रत्यूहा ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+In the former case there would be redundancy and her being the goal would fail to follow. The latter alone is to be accepted, and her meanshood is unobstructed.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तत्र आद्ये प्रयोजनाभावात् प्राप्यत्वाभाव-प्रसङ्गाच् च, चरम एव आश्रयणीय इति लक्ष्म्याः अप्य् उपायत्व-सिद्धिर अप्रत्यूहा ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+न च उत्तर-खण्डस्य प्राप्य-परतया तत्रत्य-मतुप्-प्रत्ययेन लक्ष्म्याः प्राप्यत्व-सिद्धिर एव उचिता इति वाच्यम्, पूर्व-खण्डस्य उपाय-परत्वेन तत्रत्येन उपायत्व-सिद्धेर् एव औचित्यस्य अप्य् अनिवार्यत्वात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Nor can it be said that the second portion concerns the goal and that the suffix there must therefore establish her being the goal, since equally the first portion concerns the means and the suffix there necessarily establishes her being the means.
+</details>
+
+<details><summary>मूलम्</summary>
+
+न च उत्तर-खण्डस्य प्राप्य-परतया तत्रत्य-मतुप्-प्रत्ययेन लक्ष्म्याः प्राप्यत्व-सिद्धिर एव उचिता इति वाच्यम्, पूर्व-खण्डस्य उपाय-परत्वेन तत्रत्येन उपायत्व-सिद्धेर् एव औचित्यस्य अप्य् अनिवार्यत्वात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 न च माम् एकम् इत्य् एक-पदेन स्वेतर-कृत्स्न-शरण्यत्व-निवृत्ति-पूर्वकं स्व-शरण्यत्वस्य भगवतैव स्थापितत्वेन लक्ष्मी-शरण्यत्वाप्रसक्तेः पूर्व-खण्डे पुरुषकार-सम्बन्ध-प्रतीत्य्-अर्थ एव मतुप्-प्रत्ययः,  
-अन्यथा नार-शब्दार्थानाम् सर्वेषां विशेषणत्वाविशेषेण उपायत्व-प्रसङ्गः ।  
-उत्तर-खण्डे तु विशेषणत्वेन अन्वय-प्रयुक्त-प्राप्यत्वे बाधकाभावान् नानुपपत्तिर् इति वाच्यम् ।  
+अन्यथा नार-शब्दार्थानाम् सर्वेषां विशेषणत्वाविशेषेण उपायत्व-प्रसङ्गः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Nor is it tenable to say that in 'me alone' the word eka excludes all refuges other than the Lord himself, that Lakṣmī's being the refuge is consequently inadmissible, that the suffix in the first portion serves only to convey intercession lest all things denoted by nāra likewise become means merely through being qualifiers, whereas in the second portion there is no obstacle to being the goal as a consequence of qualifying the Lord. The author of the Tattvadīpikā has said that Lakṣmī is included in words denoting the Lord's essential nature.
+</details>
+
+<details><summary>मूलम्</summary>
+
+न च माम् एकम् इत्य् एक-पदेन स्वेतर-कृत्स्न-शरण्यत्व-निवृत्ति-पूर्वकं स्व-शरण्यत्वस्य भगवतैव स्थापितत्वेन लक्ष्मी-शरण्यत्वाप्रसक्तेः पूर्व-खण्डे पुरुषकार-सम्बन्ध-प्रतीत्य्-अर्थ एव मतुप्-प्रत्ययः,  
+अन्यथा नार-शब्दार्थानाम् सर्वेषां विशेषणत्वाविशेषेण उपायत्व-प्रसङ्गः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+उत्तर-खण्डे तु विशेषणत्वेन अन्वय-प्रयुक्त-प्राप्यत्वे बाधकाभावान् नानुपपत्तिर् इति वाच्यम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+The statements “अहन्ता ब्रह्मणस्तस्य साह्मɠस्म सनातनी। अहन्त्या əवनाहं əह əनरूपाख्यो न ɛसध्यɚत” (I am that eternal I-ness of Brahman; without I-ness the I is not established as an identifiable entity [reading अहन्तया]) describe her as his I-ness.
+</details>
+
+<details><summary>मूलम्</summary>
+
+उत्तर-खण्डे तु विशेषणत्वेन अन्वय-प्रयुक्त-प्राप्यत्वे बाधकाभावान् नानुपपत्तिर् इति वाच्यम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 लक्ष्म्या भगवत्-स्वरूप-वाचि-शब्दान्तर्भावस्य तत्त्व-दीपिकाकारैर् उक्तत्वात्, “अहन्ता ब्रह्मणस् तस्य सा ऽहम् अस्मि सनातनी ।  
 अहन्तया विना अहम् हि निरुपाख्यो न सिद्ध्यति” इत्य्-आदिभिर् अहन्ता-रूपतया उक्तत्वात् “माम् एकं च श्रिया युक्तम्” इत्य्-आदि-स्थान-प्रमाणानुरोधाच् च, माम् इत्य्-अनेन लक्ष्मी-विशिष्टस्य, एकम् इत्य्-अनेन विशिष्टातिरिक्त-व्यवच्छेदस्य  
-भगवद्-विषय-शरणागतेर् विधेयतया तस्याः [[P150]]
+भगवद्-विषय-शरणागतेर् विधेयतया तस्याः [[P150]] प्रतीतेर् लक्ष्म्य्-उपायत्वस्याबाधात्, तत्-प्रविष्टाहन्तात्मक-लक्ष्मी-रूप-विशेषणस्य "पशुना यजेत" इत्य्-आदौ पुंस्त्वैकत्वादेर् इव विवक्षा-वश्यम्-भावाच् च।
+</details>
 
-प्रतीतेर् लक्ष्म्य्-उपायत्वस्याबाधात्, तत्-प्रविष्टाहन्तात्मक-लक्ष्मी-रूप-विशेषणस्य "पशुना यजेत" इत्य्-आदौ पुंस्त्वैकत्वादेर् इव विवक्षा-वश्यम्-भावाच् च।  
-अन्यथा सर्व-शाखा-प्रत्यय-न्याय-विरोधस् स्यात्। 
+<details><summary>सर्वाष् टीकाः</summary>
 
-अतः लक्ष्म्य्-उपायता-परत्वम् अवर्जनीयम्। 
+<details><summary>GPT-6.2 Sol</summary>
 
-न पूर्व-खण्डे चैवं नार-शब्दान्तर्गत-जगतो ऽप्य् उपायत्व-प्रसक्तिर् इति वाच्यम्।  
-"आब्रह्म-स्तम्ब-पर्यन्ता" इत्य्-आदि-प्रमाण-वाधितत्वस्य प्राग् एवोक्तत्वात्।  
-निरतिशय-पुरुषार्थस्य प्रार्थनीयत्व-वत् निरतिशयोपायत्वस्यैव वरणीयत्वात् [[वरणीयत्वात|वरणीयत्वात्]] “वस्तुतस् तु” इत्य्-आदिकम् अप्य् अपास्तम्।  
-“अस्मद्-अनभिमतत्वाद् एव पूर्व-खण्डे नार-शब्दार्थ-प्रापकत्वादि-प्रसङ्ग-भयेन” इत्य्-आदि-शङ्का-समाधान-ग्रन्थो ऽनुपपन्नः। 
+Passages such as “मामेकम चि ɛश्रया युüतम्” (Me alone united with Śrī [read मामेकं चि]) likewise support this. Thus 'me' conveys the Lord qualified by Lakṣmī, and 'alone' excludes what is other than the qualified whole. There is no obstacle to Lakṣmī's meanshood. Moreover, surrender with the Lord as its object is prescribed; the qualifier Lakṣmī, who constitutes the I-ness of that qualified object, cannot be treated as unintended, any more than masculinity and singularity in “पशिुना यजेत” (One should sacrifice with an animal).
+</details>
 
-किञ्च, बाधकाभावे ऽपि उपाय-विशेषणत्व-स्वारस्य-प्रयुक्तोपायत्वानङ्गीकारे गुण-विग्रहयोर् उपायत्वं न स्यात्।  
+<details><summary>मूलम्</summary>
+
+लक्ष्म्या भगवत्-स्वरूप-वाचि-शब्दान्तर्भावस्य तत्त्व-दीपिकाकारैर् उक्तत्वात्, “अहन्ता ब्रह्मणस् तस्य सा ऽहम् अस्मि सनातनी ।  
+अहन्तया विना अहम् हि निरुपाख्यो न सिद्ध्यति” इत्य्-आदिभिर् अहन्ता-रूपतया उक्तत्वात् “माम् एकं च श्रिया युक्तम्” इत्य्-आदि-स्थान-प्रमाणानुरोधाच् च, माम् इत्य्-अनेन लक्ष्मी-विशिष्टस्य, एकम् इत्य्-अनेन विशिष्टातिरिक्त-व्यवच्छेदस्य  
+भगवद्-विषय-शरणागतेर् विधेयतया तस्याः [[P150]] प्रतीतेर् लक्ष्म्य्-उपायत्वस्याबाधात्, तत्-प्रविष्टाहन्तात्मक-लक्ष्मी-रूप-विशेषणस्य "पशुना यजेत" इत्य्-आदौ पुंस्त्वैकत्वादेर् इव विवक्षा-वश्यम्-भावाच् च।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अन्यथा सर्व-शाखा-प्रत्यय-न्याय-विरोधस् स्यात्।  
+अतः लक्ष्म्य्-उपायता-परत्वम् अवर्जनीयम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Otherwise the rule of understanding all recensions together would be contradicted. Thus the first portion must refer to Lakṣmī's being the means too.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अन्यथा सर्व-शाखा-प्रत्यय-न्याय-विरोधस् स्यात्।  
+अतः लक्ष्म्य्-उपायता-परत्वम् अवर्जनीयम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+न पूर्व-खण्डे चैवं नार-शब्दान्तर्गत-जगतो ऽप्य् उपायत्व-प्रसक्तिर् इति वाच्यम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Nor would the world included in nāra thereby become a means, because its being so is contradicted by the passage beginning “आब्रह्मस्तम्बपयर्थन्ताः”
+</details>
+
+<details><summary>मूलम्</summary>
+
+न पूर्व-खण्डे चैवं नार-शब्दान्तर्गत-जगतो ऽप्य् उपायत्व-प्रसक्तिर् इति वाच्यम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+"आब्रह्म-स्तम्ब-पर्यन्ता" इत्य्-आदि-प्रमाण-वाधितत्वस्य प्राग् एवोक्तत्वात्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+(From Brahmā down to a clump of grass), as explained earlier.
+</details>
+
+<details><summary>मूलम्</summary>
+
+"आब्रह्म-स्तम्ब-पर्यन्ता" इत्य्-आदि-प्रमाण-वाधितत्वस्य प्राग् एवोक्तत्वात्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+निरतिशय-पुरुषार्थस्य प्रार्थनीयत्व-वत् निरतिशयोपायत्वस्यैव वरणीयत्वात् [[वरणीयत्वात|वरणीयत्वात्]] “वस्तुतस् तु” इत्य्-आदिकम् अप्य् अपास्तम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Just as only the unsurpassed goal is to be sought, only the unsurpassed means is to be chosen. This also disposes of the argument beginning 'In reality...'
+</details>
+
+<details><summary>मूलम्</summary>
+
+निरतिशय-पुरुषार्थस्य प्रार्थनीयत्व-वत् निरतिशयोपायत्वस्यैव वरणीयत्वात् [[वरणीयत्वात|वरणीयत्वात्]] “वस्तुतस् तु” इत्य्-आदिकम् अप्य् अपास्तम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+“अस्मद्-अनभिमतत्वाद् एव पूर्व-खण्डे नार-शब्दार्थ-प्रापकत्वादि-प्रसङ्ग-भयेन” इत्य्-आदि-शङ्का-समाधान-ग्रन्थो ऽनुपपन्नः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+and the subsequent objection and reply about avoiding the consequence that everything denoted by nāra is a means in the first portion.
+</details>
+
+<details><summary>मूलम्</summary>
+
+“अस्मद्-अनभिमतत्वाद् एव पूर्व-खण्डे नार-शब्दार्थ-प्रापकत्वादि-प्रसङ्ग-भयेन” इत्य्-आदि-शङ्का-समाधान-ग्रन्थो ऽनुपपन्नः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+किञ्च, बाधकाभावे ऽपि उपाय-विशेषणत्व-स्वारस्य-प्रयुक्तोपायत्वानङ्गीकारे गुण-विग्रहयोर् उपायत्वं न स्यात्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Moreover, if even in the absence of an obstacle one does not accept meanshood arising naturally from being a qualifier of the means, the qualities and form would not be means.
+</details>
+
+<details><summary>मूलम्</summary>
+
+किञ्च, बाधकाभावे ऽपि उपाय-विशेषणत्व-स्वारस्य-प्रयुक्तोपायत्वानङ्गीकारे गुण-विग्रहयोर् उपायत्वं न स्यात्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 न च ज्ञान-शक्त्य्-आदि-गुणाभावे मोक्ष-प्रदातृत्वं  
-विरोधि-पाप-निरसनेष्ट-प्रापणादीनां भगवतः कथम् उपपद्येत, ज्ञान-शक्त्य्-आदि-साध्यत्वेन तद्-उपायत्वावश्यम्भावात् तद्-अनङ्गीकारे मोक्ष-सिद्धिर् न स्यात्।  
-एवंविध-दृष्टोपयोगाभावेन लक्ष्म्या उपायत्वानङ्गीकारे बाधकाभावान् न गुण-प्रतिबन्धि-मुखेन उपायत्व-सिद्धिर इति वाच्यम्, 
+विरोधि-पाप-निरसनेष्ट-प्रापणादीनां भगवतः कथम् उपपद्येत, ज्ञान-शक्त्य्-आदि-साध्यत्वेन तद्-उपायत्वावश्यम्भावात् तद्-अनङ्गीकारे मोक्ष-सिद्धिर् न स्यात्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Nor can one argue that without knowledge, power and the like the Lord's granting liberation would be inexplicable, that removing obstructive sins and procuring the desired fruit must be accomplished by them, that without their meanshood liberation would not be achieved, and that since Lakṣmī has no such demonstrated utility her meanshood can be denied without difficulty and cannot be established by analogy with qualities. Consider:
+</details>
+
+<details><summary>मूलम्</summary>
+
+न च ज्ञान-शक्त्य्-आदि-गुणाभावे मोक्ष-प्रदातृत्वं  
+विरोधि-पाप-निरसनेष्ट-प्रापणादीनां भगवतः कथम् उपपद्येत, ज्ञान-शक्त्य्-आदि-साध्यत्वेन तद्-उपायत्वावश्यम्भावात् तद्-अनङ्गीकारे मोक्ष-सिद्धिर् न स्यात्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+एवंविध-दृष्टोपयोगाभावेन लक्ष्म्या उपायत्वानङ्गीकारे बाधकाभावान् न गुण-प्रतिबन्धि-मुखेन उपायत्व-सिद्धिर इति वाच्यम्,
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+His one inseparable power comprises being and non-being; divine, she possesses his properties, as moonlight belongs to the moon.
+
+Because she pervades the universe in its gross and subtle forms, Lakṣmī, his power, is inseparable from him in both the state of effect and the state of cause.
+</details>
+
+<details><summary>मूलम्</summary>
+
+एवंविध-दृष्टोपयोगाभावेन लक्ष्म्या उपायत्वानङ्गीकारे बाधकाभावान् न गुण-प्रतिबन्धि-मुखेन उपायत्व-सिद्धिर इति वाच्यम्,
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > "भावाभावमयी तस्य शक्तिर् एका ऽनपायिनी।
-> तद्-धर्म-धर्मिणी दिव्या ज्योत्स्नेव हिम-दीधितेः[^150_1]"
-
-इत्य्-अनेन स्थूल-सूक्ष्म-रूप-जगद्-व्यापितया कार्य-कारणावस्थयोर् उभयोर् अपि तद्-अविनाभूता लक्ष्मीर् जगत्-कारणत्व-मोक्ष-प्रदत्वादि-भगवद्-धर्म-धर्मिणी इति तत्-शक्ति-रूपा प्रतिपाद्य  
-तमोनिवर्तकत्वाह्लादकारित्वादि-चन्द्र-धर्म-धर्मि-चन्द्रिका-दृष्टान्त-कथन-पूर्वकं 
-
-> "यो ऽसौ नारायणो देवः परमात्मा सनातनः।
+> तद्-धर्म-धर्मिणी दिव्या ज्योत्स्नेव हिम-दीधितेः[^150_1]" इत्य्-अनेन स्थूल-सूक्ष्म-रूप-जगद्-व्यापितया कार्य-कारणावस्थयोर् उभयोर् अपि तद्-अविनाभूता लक्ष्मीर् जगत्-कारणत्व-मोक्ष-प्रदत्वादि-भगवद्-धर्म-धर्मिणी इति तत्-शक्ति-रूपा प्रतिपाद्य  
+तमोनिवर्तकत्वाह्लादकारित्वादि-चन्द्र-धर्म-धर्मि-चन्द्रिका-दृष्टान्त-कथन-पूर्वकं  
+> "यो ऽसौ नारायणो देवः परमात्मा सनातनः।  
 > अहम् भावात्मिका शक्तिस् तस्य तद्-धर्म-धर्मिणी॥
-> ताव् इमौ एकधैवौक्तौ भेद्य-भेदक-भावतः।
-> पृथक्त्वेन च शास्त्रेषु जगद्-हेतुतयोदितौ॥"
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+She possesses his properties, such as causality of the world and granting liberation; the example is moonlight, which possesses the moon's properties of dispelling darkness and giving delight. Having established this, the text says:
+
+That God Nārāyaṇa is the eternal Supreme Self. I am his power consisting in I-ness, possessing his properties. These two are spoken of as one on account of the relation of qualified and qualifier, and in the scriptures are declared separately as the two causes of the universe.
+
+Thus Śrī, his power and I-ness, is said to possess such properties as being the support of all, all-pervading, ruler of all, of unsurpassed splendour, being the Supreme Self and being the cause of the world.
+</details>
+
+<details><summary>मूलम्</summary>
+
+> "भावाभावमयी तस्य शक्तिर् एका ऽनपायिनी।
+> तद्-धर्म-धर्मिणी दिव्या ज्योत्स्नेव हिम-दीधितेः[^150_1]" इत्य्-अनेन स्थूल-सूक्ष्म-रूप-जगद्-व्यापितया कार्य-कारणावस्थयोर् उभयोर् अपि तद्-अविनाभूता लक्ष्मीर् जगत्-कारणत्व-मोक्ष-प्रदत्वादि-भगवद्-धर्म-धर्मिणी इति तत्-शक्ति-रूपा प्रतिपाद्य  
+तमोनिवर्तकत्वाह्लादकारित्वादि-चन्द्र-धर्म-धर्मि-चन्द्रिका-दृष्टान्त-कथन-पूर्वकं  
+> "यो ऽसौ नारायणो देवः परमात्मा सनातनः।  
+> अहम् भावात्मिका शक्तिस् तस्य तद्-धर्म-धर्मिणी॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+> ताव् इमौ एकधैवौक्तौ भेद्य-भेदक-भावतः।  
+> पृथक्त्वेन च शास्त्रेषु जगद्-हेतुतयोदितौ॥  
+"
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Because she determines and qualifies the essential nature of the substantive, the many Vedāntic texts, “यतो वा इमाəन भूताəन जायन्ते” (From which indeed these beings are born),
+</details>
+
+<details><summary>मूलम्</summary>
+
+> ताव् इमौ एकधैवौक्तौ भेद्य-भेदक-भावतः।  
+> पृथक्त्वेन च शास्त्रेषु जगद्-हेतुतयोदितौ॥  
+"
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इत्याभ्यां भगवद्-अहन्ता-रूपतया तत्-शक्ति-रूपायाः श्रियः सर्वाधारत्व-सर्व-व्यापकत्व-सर्व-नियन्तृत्व-निरतिशय-दीप्त्यादिमत्त्व-परमात्मत्व-जगत्-कारणत्वादि-धर्म-योगित्वाभिधानात् विशेष्यत्व-स्वरूप-निरूपक-विशेषणत्वाभ्यां "यतो वा इमानि भूतानि जायन्ते", "सद् एव सोम्येदम् अग्र आसीत्", "आत्मा वा इदम् एक एवाग्र आसीत्", "ब्रह्मविद् आप्नोति परम्", "[[तरह|तं ह]] देवम् आत्म-बुद्धि-प्रसादं मुमुक्षुर् वै [[P151]] शरणम् अहं प्रपद्ये" इत्य्-आदि-वेदान्त-गणेषु, "तद्-अन्तर्भावात् त्वां  
-न पृथग् अभिधत्ते श्रुतिर् अपि" इत्य्-उक्त-रीत्या सत्त्व-ब्रह्मत्वात्मत्व-देवत्वाद्य्-अनेक-प्रकारेण "एको ह वै नारायण आसीत्", "अहम् एव वात इव प्रवाम्य् आरभमाणा भुवनानि विश्वा", "तम् एव विद्वान् अमृत इह भवति", "श्रियं वसाना अमृतत्वम् आयन्" इत्य्-आदिषु पृथक्त्वेन च लक्ष्मी-नारायणौ जगद्-हेतुतया तद्-उपलक्षित-मोक्ष-प्रदत्वादि-मत्तयोदितौ इत्य् एतयोर् जगत्-कारणत्वादिकम् अलौकिक-प्रमाण-सिद्धम् इत्य्-अभिधायानेनैव 
+न पृथग् अभिधत्ते श्रुतिर् अपि" इत्य्-उक्त-रीत्या सत्त्व-ब्रह्मत्वात्मत्व-देवत्वाद्य्-अनेक-प्रकारेण "एको ह वै नारायण आसीत्", "अहम् एव वात इव प्रवाम्य् आरभमाणा भुवनानि विश्वा", "तम् एव विद्वान् अमृत इह भवति", "श्रियं वसाना अमृतत्वम् आयन्" इत्य्-आदिषु पृथक्त्वेन च लक्ष्मी-नारायणौ जगद्-हेतुतया तद्-उपलक्षित-मोक्ष-प्रदत्वादि-मत्तयोदितौ इत्य् एतयोर् जगत्-कारणत्वादिकम् अलौकिक-प्रमाण-सिद्धम् इत्य्-अभिधायानेनैव
+</details>
 
-> "न हि शक्त्या विना कश्चिच् छक्तिमान् अस्ति कारणम्।
-> न च शक्तिमता शक्तिर् विना काप्य् अवतिष्ठते॥"
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+“सदेव सोम्येदमग्र आसीत्” (Dear one, in the beginning this was Being alone), “आत्मा वा इदमेक एवाग्र आसीत्” (The Self alone was this in the beginning), “ब्रह्मəवदाप्नोɚत परम्” (The knower of Brahman attains the Supreme), “तसह देवमात्मबुɛद्धिप्रसादं मुमुक्षुवर्वै शिरणमहं प्रपद्ये” (Desiring liberation, I take refuge in that God who illumines knowledge of the Self [read तं ह देवं]), and so forth, declare the two under the various expressions of Being, Brahman, Self and deity, in accordance with “तदन्तभार्थवात् त्वां न पृHगɛभधत्तिे श्रुɚतरəप” (Because you are included in him, even revelation does not speak of you separately). In “एको ह वै नारायण आसीत्” (Nārāyaṇa alone existed), “अहमेव वात इव प्रवाम्य आरभमाणा भुवनाəन əवश्वा” (I myself blow like the wind, bringing forth all worlds), “तमेवं əवद्वानमृत इह भवɚत” (Knowing him thus, one becomes immortal here), and
+</details>
+
+<details><summary>मूलम्</summary>
+
+इत्याभ्यां भगवद्-अहन्ता-रूपतया तत्-शक्ति-रूपायाः श्रियः सर्वाधारत्व-सर्व-व्यापकत्व-सर्व-नियन्तृत्व-निरतिशय-दीप्त्यादिमत्त्व-परमात्मत्व-जगत्-कारणत्वादि-धर्म-योगित्वाभिधानात् विशेष्यत्व-स्वरूप-निरूपक-विशेषणत्वाभ्यां "यतो वा इमानि भूतानि जायन्ते", "सद् एव सोम्येदम् अग्र आसीत्", "आत्मा वा इदम् एक एवाग्र आसीत्", "ब्रह्मविद् आप्नोति परम्", "[[तरह|तं ह]] देवम् आत्म-बुद्धि-प्रसादं मुमुक्षुर् वै [[P151]] शरणम् अहं प्रपद्ये" इत्य्-आदि-वेदान्त-गणेषु, "तद्-अन्तर्भावात् त्वां  
+न पृथग् अभिधत्ते श्रुतिर् अपि" इत्य्-उक्त-रीत्या सत्त्व-ब्रह्मत्वात्मत्व-देवत्वाद्य्-अनेक-प्रकारेण "एको ह वै नारायण आसीत्", "अहम् एव वात इव प्रवाम्य् आरभमाणा भुवनानि विश्वा", "तम् एव विद्वान् अमृत इह भवति", "श्रियं वसाना अमृतत्वम् आयन्" इत्य्-आदिषु पृथक्त्वेन च लक्ष्मी-नारायणौ जगद्-हेतुतया तद्-उपलक्षित-मोक्ष-प्रदत्वादि-मत्तयोदितौ इत्य् एतयोर् जगत्-कारणत्वादिकम् अलौकिक-प्रमाण-सिद्धम् इत्य्-अभिधायानेनैव
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+> "न हि शक्त्या विना कश्चिच् छक्तिमान् अस्ति कारणम्।  
+> न च शक्तिमता शक्तिर् विना काप्य् अवतिष्ठते॥
+"
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+“ɛश्रयं वसाना अमृतत्वमायन्” (Clothed in Śrī, they attained immortality), the two are also declared separately as causes of the world and possessors of the associated properties, including granting liberation.
+</details>
+
+<details><summary>मूलम्</summary>
+
+> "न हि शक्त्या विना कश्चिच् छक्तिमान् अस्ति कारणम्।  
+> न च शक्तिमता शक्तिर् विना काप्य् अवतिष्ठते॥
+"
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इति सामान्याकारेण लोक-सिद्धम् अप्य् अभिधानाच् च, भगवत इव लक्ष्म्या अपि उपायत्वानङ्गीकारे  
-ज्ञान-चिकीर्षादि-रूप-व्यापार-द्वारा चैतद्-वचनानाम् एव दृष्टोपयोग-सम्भवात्, गुणादि-समान-न्यायत्वम् अप्रत्य्-ऊहम्।  
+ज्ञान-चिकीर्षादि-रूप-व्यापार-द्वारा चैतद्-वचनानाम् एव दृष्टोपयोग-सम्भवात्, गुणादि-समान-न्यायत्वम् अप्रत्य्-ऊहम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Their causality of the world and the like is thus established by supramundane authority. Further, the general principle familiar from ordinary experience is declared: “न əह शिüत्या əवना कɝश्चच्छɡüतमान् अɠस्त कारणम्। न चि शिɡüतमता शिɡüतɽवंना üवाप्यवɚतष्ठते” (No possessor of power is a cause without power; nor does power ever subsist without its possessor). Like the Lord, Lakṣmī can have demonstrable utility through operations such as knowledge and the desire to act. These very passages obstruct denial of her being the means.
+</details>
+
+<details><summary>मूलम्</summary>
+
+इति सामान्याकारेण लोक-सिद्धम् अप्य् अभिधानाच् च, भगवत इव लक्ष्म्या अपि उपायत्वानङ्गीकारे  
+ज्ञान-चिकीर्षादि-रूप-व्यापार-द्वारा चैतद्-वचनानाम् एव दृष्टोपयोग-सम्भवात्, गुणादि-समान-न्यायत्वम् अप्रत्य्-ऊहम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 इयांस् तु बाधक-भावाच् च, लक्ष्म्यास् सङ्कल्पाश्रयत्वेनोपयोगः, गुणादीनां तद्-अयोग्यत्वात् स्वरूपेणैवेति।
+</details>
 
----
+<details><summary>सर्वाष् टीकाः</summary>
 
-(ल.क) मेलुम्, मन्त्ररत्ऩत्तिल् श्रीमत् ऎऩ्ऱबोदु मदुप् ऎऩ्ऱ प्रत्ययत्ताल् - लक्ष्मी विशिष्टऩे उपायम् ऎऩ्ऱु स्पष्टमाग एऱबडुगिऱबडियाल् - विशेषणमाय् अमैन्द पिराट्टिक्कुम् उपायत्वम् उण्डाऩबडियाल् अदै मऱुप्पदु नेरिल्लै. इङ्गु पूर्वकण्डत्तिल् मदुप् ऎऩ्ऱ प्रत्ययत्तै पुरुषकारकरणरूपमाऩ व्यापारत्तैच् सॆय्बवळ् ऎऩ्ऱदैक् कूऱवन्ददागक् कॊण्डाल् - उत्तरगण्डत्तिल् इदेबोल् मदुप्पुक्कु पॊरुळ् कॊण्डाल् - प्राप्यत्वम् पिराट्टिक्कु एऱ्पडादु. "पूर्वकण्डत्तिल् पुरुषकार सम्बन्धम् काट्टप्पट्टबडियाल् - मीण्डुम् उत्तरगण्डत्ताल् अदैये काट्टुवदिल् प्रयोजऩमिल्लादबडियाल् - प्राप्यत्वम् उत्तर-कण्डत्तुक्कुम् पॊरुळ् - ऎऩ्ऱु कॊळ्गिऱोम्" ऎऩ्बदु अडियोडु तगादु. नी कूऱियदै माऱ्ऱि "उत्तरगण्डत्तिल् मदुप्पुक्कु पुरुषकार सम्बन्धज्ञापकत्वम्, [[P152]]पूर्वकण्डत्तिल् उपायत्व-ज्ञापकम्" ऎऩ्ऱु विपरीतमाग एऩ् पॊरुळ् कॊळ्ळक्कूडादु? मदुप्पाल् वरक्कूडिय वैशिष्ट्यप्रतीतिः इरण्डिडत्तिलुम् तुल्यमायिरुक्किऱदे?
+<details><summary>GPT-6.2 Sol</summary>
+
+The analogy with qualities and so forth therefore holds without difficulty. The difference is only this: Lakṣmī contributes as the locus of resolve; qualities and the like contribute by their very nature, since they cannot be such a locus.
+</details>
+
+<details><summary>मूलम्</summary>
+
+इयांस् तु बाधक-भावाच् च, लक्ष्म्यास् सङ्कल्पाश्रयत्वेनोपयोगः, गुणादीनां तद्-अयोग्यत्वात् स्वरूपेणैवेति।
+</details>
+
+<details><summary>लक्ष्मी-कटाक्षम् (श्रीवत्साङ्काचार्यः)</summary>
+
+(ल.क) मेलुम्, मन्त्ररत्ऩत्तिल् श्रीमत् ऎऩ्ऱबोदु मदुप् ऎऩ्ऱ प्रत्ययत्ताल् - लक्ष्मी विशिष्टऩे उपायम् ऎऩ्ऱु स्पष्टमाग एऱबडुगिऱबडियाल् - विशेषणमाय् अमैन्द पिराट्टिक्कुम् उपायत्वम् उण्डाऩबडियाल् अदै मऱुप्पदु नेरिल्लै. इङ्गु पूर्वकण्डत्तिल् मदुप् ऎऩ्ऱ प्रत्ययत्तै पुरुषकारकरणरूपमाऩ व्यापारत्तैच् सॆय्बवळ् ऎऩ्ऱदैक् कूऱवन्ददागक् कॊण्डाल् - उत्तरगण्डत्तिल् इदेबोल् मदुप्पुक्कु पॊरुळ् कॊण्डाल् - प्राप्यत्वम् पिराट्टिक्कु एऱ्पडादु. "पूर्वकण्डत्तिल् पुरुषकार सम्बन्धम् काट्टप्पट्टबडियाल् - मीण्डुम् उत्तरगण्डत्ताल् अदैये काट्टुवदिल् प्रयोजऩमिल्लादबडियाल् - प्राप्यत्वम् उत्तर-कण्डत्तुक्कुम् पॊरुळ् - ऎऩ्ऱु कॊळ्गिऱोम्" ऎऩ्बदु अडियोडु तगादु. नी कूऱियदै माऱ्ऱि "उत्तरगण्डत्तिल् मदुप्पुक्कु पुरुषकार सम्बन्धज्ञापकत्वम्, [[P152]] पूर्वकण्डत्तिल् उपायत्व-ज्ञापकम्" ऎऩ्ऱु विपरीतमाग एऩ् पॊरुळ् कॊळ्ळक्कूडादु? मदुप्पाल् वरक्कूडिय वैशिष्ट्यप्रतीतिः इरण्डिडत्तिलुम् तुल्यमायिरुक्किऱदे?
 
 इरण्डु कण्डङ्गळिलुम् पुरुषकारत्वमे कूऱियदाग आगट्टुम्, अल्लदु इरण्डिडङ्गळिलुम् इरण्डुमे वेण्डामे - ऎऩ्ऱु कूऱत्तुणिन्दाल् - मुदल् कण्डत्तिल् प्रयोजऩमिल्लादबडियाल् प्राप्यत्वमिल्लै, ऎऩ्ऱु एऱ्पडुगिऱबडियाल् - उत्तरगण्डत्तिल् प्राप्यत्वम् कूऱियदागुम्.
 
@@ -2850,18 +9690,70 @@ Swami's taniyan is as follows—
 एको ह वै नारायण आसीत् ऎऩ्ऱु जगत्कारणम् नारायणऩ् ऒरुवऩे ऎऩ्ऱदैप्पोल् - अहमेव वात इव प्रवाम्यारभमाणा भुवनानि विश्वा ऎऩ्ऱु उळ्ळदु. काऱ्ऱु ऎङ्गुम् परवि विरवि वरुवदैप्पोल् नाऩ् (पिराट्टि) ऎल्ला उलगैयुम् सृष्टिक्कत् तॊडङ्गि वीसिवरुगिऱेऩ् - ऎऩ्ऱदैक् काण्ग. तमेवं विद्वानमृत इह भवति - अन्द परमात्मावै पुरुषसूक्तादिगळिल् तॆरिवित्तबडिये ऎवऩ् नऩ्गु अऱिन्दु उपासऩमो - शरणागतियैयो सॆय्गिऱाऩो अवऩ् इदे जऩ्मत्तिऩ् मुडिविल् मोक्षमडैगिऱाऩ् - ऎऩ्ऱु भगवाऩैप् पऱ्ऱियदु. अदेबोल् - श्रियं वसाना अमृतत्वमायन् - पॆरियबिराट्टियै ऎङ्गुम् वसिप्पवळ् ऎऩ्बदै ऎवर्गळ् उळ्ळबडि अऱिन्दु उपायम् अनुष्टिक्किऱार्गळो- अवर्गळ् मोक्षम् अडैगिऱार्गळ् - ऎऩ्ऱु उळ्ळदु. पिराट्टिक्कु उपायत्वम् ऒप्पविल्लैयागिल् - इदैप्पोऩ्ऱ पल वसऩङ्गळुक्कु विरोदम् वरुम्. भगवान् ऎप्पडि ज्ञाऩ-सिगीर्षा-प्रयत्ऩादिगळैक् कॊण्डु ऒरु सॆयलैच्चॆय्दु मुडिक्किऱारो - अप्पडिये पिराट्टियुम् ऎऩ्बदु कीऴे [[P157]] काट्टप्पट्टदु.
 
 लष्मियाऩवळ् परमसचेतनऩाऩबडियाल् सङ्कल्पाच्रयमाय् निऩ्ऱु उपायमागिऱाळ् - ऎम्बॆरुमाऩिऩ् कल्याणगुणङ्गळुम्, तिरुमेऩि मुदलाऩवैगळुम् असचेतनमाऩबडियाल् सङ्कल्पाच्रयमिल्लै. इव्वळवे वेऱ्ऱुमै.
+</details>
 
----
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 (ल. उ. दी) यद् अपि "चरणौ इति विशेषोक्ति-बलाद् एव" इत्य्-आरभ्य, "लक्ष्मीपरत्वे नियामकानुपलब्धेः" इत्य्-अन्तेनाभिहितम् - तद् अपि श्रीमद् इति विशेषोक्ति-वैयर्थ्यस्य शुभाश्रयत्वेनैव स्वरूप-निरूपकत्वेन  
-विद्यालम्बनत्वस्य "लक्ष्मीं च माम्" इत्य्-उभयोक्तेश्च लक्ष्म्य्-उपायत्व-प्रतिपादक-प्रमाणान्तरानुगुणस्य च समत्वाद् विग्रह-वैलक्षण्योपपादना-सम्भवात् निरस्तम्। 
+विद्यालम्बनत्वस्य "लक्ष्मीं च माम्" इत्य्-उभयोक्तेश्च लक्ष्म्य्-उपायत्व-प्रतिपादक-प्रमाणान्तरानुगुणस्य च समत्वाद् विग्रह-वैलक्षण्योपपादना-सम्भवात् निरस्तम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+The argument from 'by the force of the explicit mention of the two feet' through 'no determining indication is found for reference to Lakṣmī' is also refuted. Explicit mention of Śrīmat would otherwise be pointless; Lakṣmī, by being an auspicious support and determinant of his nature, is likewise an object of the vidyā; and there is the explicit statement “लक्ष्मीं चि माम्” (Lakṣmī and me), along with other corroborating authorities for her meanshood. Consequently the proposed distinction from the divine form cannot be established. Even if eka excludes alternatives, it has been shown to exclude refuges other than the Lord qualified by Lakṣmī.
+</details>
+
+<details><summary>मूलम्</summary>
+
+(ल. उ. दी) यद् अपि "चरणौ इति विशेषोक्ति-बलाद् एव" इत्य्-आरभ्य, "लक्ष्मीपरत्वे नियामकानुपलब्धेः" इत्य्-अन्तेनाभिहितम् - तद् अपि श्रीमद् इति विशेषोक्ति-वैयर्थ्यस्य शुभाश्रयत्वेनैव स्वरूप-निरूपकत्वेन  
+विद्यालम्बनत्वस्य "लक्ष्मीं च माम्" इत्य्-उभयोक्तेश्च लक्ष्म्य्-उपायत्व-प्रतिपादक-प्रमाणान्तरानुगुणस्य च समत्वाद् विग्रह-वैलक्षण्योपपादना-सम्भवात् निरस्तम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एक-शब्दस्य व्यवच्छेद-परत्वे ऽपि लक्ष्मी-विशिष्टातिरिक्त-शरण्यत्व-व्यवच्छेद-परत्वस्योक्तत्वात्, गवादि-शब्दानां स्वरूप-निरूपक-धर्मभूत-गोत्वादि-विशिष्ट-परत्व इव भगवत्-स्वरूप-वाचि-शब्दानाम् अपि तथाभूत-लक्ष्मी-विशिष्ट-परत्व एव स्वारस्यात्, "लक्ष्मीं च मां सुरेशेश", "माम् एकं च श्रिया युक्तम्" इत्य्-आदि-प्रमाण-सहस्र-सत्त्वात्, अहम् माम् इत्य्-आदेर् अपि स्वरूप-निरूपकाहन्ता-विशिष्ट-परत्वस्य न्याय्यत्वात् स्वरूप-मात्र-पर्यवसायित्वस्यौत्सर्गिकत्वा-सिद्धेश्च, 'अहं मनुर् अभवं सूर्यश् च' इत्य्-अत्रापि अपृथक्-सिद्ध-विशेषण-वाचिनां विशेष्य-पर्यन्तत्व-व्युत्पत्ति-बलाद् एव जीव-विशिष्ट-परमात्म-परत्वस्य भाष्यादाव् उक्तत्वाद् बाधक-मात्र-प्रयुक्तत्वा-सिद्धेश्च  
-विशिष्ट-परत्वाभावे विशिष्टोपायत्व-परानेक-प्रमाण-विरोध-रूप-बाधक-सत्त्वाच् च। 
+विशिष्ट-परत्वाभावे विशिष्टोपायत्व-परानेक-प्रमाण-विरोध-रूप-बाधक-सत्त्वाच् च।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Just as the word 'cow' naturally denotes that which is qualified by cowhood, a property determining its nature, words denoting the Lord's nature naturally refer to him qualified by Lakṣmī, who likewise determines it. There are thousands of authorities, such as “लक्ष्मीं चि मां सुरेशिेशि” (Lakṣmī and me, O lord of the gods), “मामेकं चि ɛश्रया युüतम्” (Me alone united with Śrī). It is proper that 'I', 'me' and the like likewise refer to what is qualified by the determinant of its nature; the supposed general rule that they terminate in the bare substantive is unestablished. Even in “अहं मनुरभवं सूयर्थश्च” (I became Manu and the sun), the Bhāṣya explains reference to the Supreme Self qualified by individual selves on the strength of the linguistic rule that words denoting inseparable qualifiers extend to the substantive. It is not established that this is occasioned only by an overriding obstacle. In the absence of qualified reference in the present case, there would be the obstacle of contradiction with many authorities establishing the qualified means.
+</details>
+
+<details><summary>मूलम्</summary>
+
+एक-शब्दस्य व्यवच्छेद-परत्वे ऽपि लक्ष्मी-विशिष्टातिरिक्त-शरण्यत्व-व्यवच्छेद-परत्वस्योक्तत्वात्, गवादि-शब्दानां स्वरूप-निरूपक-धर्मभूत-गोत्वादि-विशिष्ट-परत्व इव भगवत्-स्वरूप-वाचि-शब्दानाम् अपि तथाभूत-लक्ष्मी-विशिष्ट-परत्व एव स्वारस्यात्, "लक्ष्मीं च मां सुरेशेश", "माम् एकं च श्रिया युक्तम्" इत्य्-आदि-प्रमाण-सहस्र-सत्त्वात्, अहम् माम् इत्य्-आदेर् अपि स्वरूप-निरूपकाहन्ता-विशिष्ट-परत्वस्य न्याय्यत्वात् स्वरूप-मात्र-पर्यवसायित्वस्यौत्सर्गिकत्वा-सिद्धेश्च, 'अहं मनुर् अभवं सूर्यश् च' इत्य्-अत्रापि अपृथक्-सिद्ध-विशेषण-वाचिनां विशेष्य-पर्यन्तत्व-व्युत्पत्ति-बलाद् एव जीव-विशिष्ट-परमात्म-परत्वस्य भाष्यादाव् उक्तत्वाद् बाधक-मात्र-प्रयुक्तत्वा-सिद्धेश्च  
+विशिष्ट-परत्वाभावे विशिष्टोपायत्व-परानेक-प्रमाण-विरोध-रूप-बाधक-सत्त्वाच् च।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 "ननु एक-शब्दस्यानेकार्थ-सम्भवेन" इत्य्-आरभ्य "न चात्र बाधकम् उपलभ्यते" इत्य्-अन्त-शङ्का-समाधान-पर-ग्रन्थो निरस्तः।
+</details>
 
----
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Thus the objection and reply from 'But since the word eka may have many meanings...' through 'No obstacle is found here' are refuted [the transmitted ending differs from the earlier wording].
+</details>
+
+<details><summary>मूलम्</summary>
+
+"ननु एक-शब्दस्यानेकार्थ-सम्भवेन" इत्य्-आरभ्य "न चात्र बाधकम् उपलभ्यते" इत्य्-अन्त-शङ्का-समाधान-पर-ग्रन्थो निरस्तः।
+</details>
+
+<details><summary>लक्ष्मी-कटाक्षम् (श्रीवत्साङ्काचार्यः)</summary>
 
 (ल.क) पूर्वबक्षि "चरणौ इति विशेषोक्तिबलादेव" तॊडङ्गडि, "लक्ष्मीपरत्वे नियामकानुपलब्धेः" ईऱाग एदेदो सम्बन्धमिल्लामल् कूऱिऩार्. अदव्वळवुम् श्रीमत् [[P158]] ऎऩ्ऱु काट्टियदाल्. विशेषोक्ति व्यर्त्तमागिविडुम् ऎऩ्ऱु सिद्धान्तम् - मङ्गळङ्गळुक्कु इरुप्पिडमाऩ भगवाऩिऩ् तिरुमेऩि - पिराट्टियुडऩ् कूडियिरुन्दाले - नम् सम्ब्रदायत्तिल् ऒप्पियबडियाल् भगवत्स्वरूपनिरूपग अऩैवरुम्...
 
@@ -2875,28 +9767,158 @@ Swami's taniyan is as follows—
 ऎऩ्ऱ वसऩङ्गळ् पूर्वबक्षिक्कु ऒट्टादवै. अतम् पुरूवु सूर्यश्च अपृथक्-सिद्ध-विशेषण-वाचिनां विशेष्य-पर्यन्तत्वम् ऎऩ्ऱु श्रीभाष्यादिगळिल् मुडिवु सॆय्ददऱ्कु – नाङ्गळ् कूऱियबडि पॊरुळ् कॊण्डदे तगुम्.
 
 इप्पडि निरूपणम् सॆय्दबडियाल् "73 क-क" ऎऩ्ऱु तॊडङ्गि, "" ऎऩ्बदुवरैयिल् पूर्वबक्षि तॆरिवित्तदुम् पॊरुत्तमिल्लाद वादम्. [[P159]]
+</details>
 
----
+</details>
 
-(ल.उ.दी) यच् च "किञ्च" इत्य्-आदिना अपृथक्-सिद्ध-विशेषण-वाचिनां विशेष्य-पर्यन्तत्वस्य वेदान्त-व्युत्पत्ति-सिद्धत्वे ऽपि सर्व-विशेष्य-भूत-भगवद्-स्वरूप-वाचिनां विशेषण-भूत-लक्ष्मी-परत्वं नोपपद्यत इत्य्-उक्तम्।  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+(ल.उ.दी) यच् च "किञ्च" इत्य्-आदिना अपृथक्-सिद्ध-विशेषण-वाचिनां विशेष्य-पर्यन्तत्वस्य वेदान्त-व्युत्पत्ति-सिद्धत्वे ऽपि सर्व-विशेष्य-भूत-भगवद्-स्वरूप-वाचिनां विशेषण-भूत-लक्ष्मी-परत्वं नोपपद्यत इत्य्-उक्तम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+The claim that although Vedāntic linguistic usage establishes the extension of words denoting inseparable qualifiers to the substantive, words denoting the Lord's nature, which is the ultimate substantive of all, cannot refer to Lakṣmī as its qualifier, is likewise refuted.
+</details>
+
+<details><summary>मूलम्</summary>
+
+(ल.उ.दी) यच् च "किञ्च" इत्य्-आदिना अपृथक्-सिद्ध-विशेषण-वाचिनां विशेष्य-पर्यन्तत्वस्य वेदान्त-व्युत्पत्ति-सिद्धत्वे ऽपि सर्व-विशेष्य-भूत-भगवद्-स्वरूप-वाचिनां विशेषण-भूत-लक्ष्मी-परत्वं नोपपद्यत इत्य्-उक्तम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 तच् च "अहन्ता ब्रह्मणस् तस्य साहम् अस्मि सनातनी" इत्य्-आदि-प्रमाणानुसारेणाहन्ता-रूप-लक्ष्मी-परत्वस्य 'अहम्', 'माम्' इत्य्-आदौ भगवद्-स्वरूप-परे ऽपि "नागृहीत-विशेषणा" न्याय-सिद्धत्वात्, शब्दस्य  
-निर्विशेष-प्रमाण-भावं पराकुर्वद्भिस् सत्य-ज्ञानादि-शब्दानां सत्यत्वादि-विशिष्ट-परत्वं वदद्भिश् च भाष्य-कारैस् सूचितत्वाच् च निरस्तम्। 
+निर्विशेष-प्रमाण-भावं पराकुर्वद्भिस् सत्य-ज्ञानादि-शब्दानां सत्यत्वादि-विशिष्ट-परत्वं वदद्भिश् च भाष्य-कारैस् सूचितत्वाच् च निरस्तम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+According to “अहन्ता ब्रह्मणस्तस्य साहमाɠस्म सनातनी” (I am that eternal I-ness of Brahman), the rule “नागृहीतəवशिेषण” (Without apprehending the qualifier...) establishes that 'I' and 'me', even when referring to the Lord's nature, include Lakṣmī in the form of his I-ness. This is also indicated by the Bhāṣyakāra, who rejects words as evidence for an unqualified entity and explains words such as truth and knowledge as denoting something qualified by truth and the like. Nor is it tenable that if Lakṣmī is an object of the Lord's cognition 'I', then, if it is his essential consciousness, identity of their essences must follow because essential consciousness has only itself as object, and if it is merely his attributive knowledge, she cannot be his I-ness cognized by his essential consciousness.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तच् च "अहन्ता ब्रह्मणस् तस्य साहम् अस्मि सनातनी" इत्य्-आदि-प्रमाणानुसारेणाहन्ता-रूप-लक्ष्मी-परत्वस्य 'अहम्', 'माम्' इत्य्-आदौ भगवद्-स्वरूप-परे ऽपि "नागृहीत-विशेषणा" न्याय-सिद्धत्वात्, शब्दस्य  
+निर्विशेष-प्रमाण-भावं पराकुर्वद्भिस् सत्य-ज्ञानादि-शब्दानां सत्यत्वादि-विशिष्ट-परत्वं वदद्भिश् च भाष्य-कारैस् सूचितत्वाच् च निरस्तम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न च लक्ष्म्या भगवद्-अहम्-प्रतीतौ विषयत्वं वदता  
 स्वरूप-ज्ञान-विषयत्वोक्तौ स्वरूपैक्यापत्तिः स्वरूपस्य  
 स्व-मात्र-विषयकत्वात्, भगवद्-स्वरूप-रूप-ज्ञान-गम्य-स्वरूप-ज्ञान-विषयत्वस्य  
-धर्म-भूत-ज्ञान-मात्र-विषयत्वोक्तौ, भगवद्-अहन्ता-रूपत्वायोगाद् इति वाच्यम्।  
+धर्म-भूत-ज्ञान-मात्र-विषयत्वोक्तौ, भगवद्-अहन्ता-रूपत्वायोगाद् इति वाच्यम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Cognizability by essential consciousness is present even in I-ness distinct from the essence and so cannot establish identity with it; it has not been established that the essence has only itself as object. Nor can I-ness be said to be simply the nature of the I, for co-reference in 'me alone' would be disrupted. It has been said: “ɛभन्नप्रवृɛत्तिəनɚमत्तिानां शिब्दानामेकɠस्मन्नHर्थो वृɛत्तिस्सामानाɚधकरण्यम्” (Co-reference is the application to a single thing of words having different grounds of application). Otherwise the advocate of undifferentiated meaning would prevail. Statements describing Lakṣmī as I-ness ought not to be explained away.
+</details>
+
+<details><summary>मूलम्</summary>
+
+न च लक्ष्म्या भगवद्-अहम्-प्रतीतौ विषयत्वं वदता  
+स्वरूप-ज्ञान-विषयत्वोक्तौ स्वरूपैक्यापत्तिः स्वरूपस्य  
+स्व-मात्र-विषयकत्वात्, भगवद्-स्वरूप-रूप-ज्ञान-गम्य-स्वरूप-ज्ञान-विषयत्वस्य  
+धर्म-भूत-ज्ञान-मात्र-विषयत्वोक्तौ, भगवद्-अहन्ता-रूपत्वायोगाद् इति वाच्यम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 स्व-रूपातिरिक्ताहन्तायां व्यभिचारितया  
 तद्-ऐक्यापादकत्वासम्भवात्, स्वरूपस्य  
-स्व-मात्र-विषयकत्वा-सिद्धेश्च। 
+स्व-मात्र-विषयकत्वा-सिद्धेश्च।
+</details>
 
-न चाहन्ताया अहम्-स्वरूपत्वं सुवचम्, 'माम् एकम्' इति सामानाधिकरण्य-भङ्ग-प्रसङ्गात्, "भिन्न-प्रवृत्ति-निमित्तानां शब्दानाम् एकस्मिन् अर्थे वृत्तिस् सामानाधिकरण्यम्" इति ह्य् उक्तम्।  
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Nor does this entail that essential consciousness has everything as object, since it is restricted to not having any object apart from its own essence and its own I-ness. The following is the summary:
+</details>
+
+<details><summary>मूलम्</summary>
+
+स्व-रूपातिरिक्ताहन्तायां व्यभिचारितया  
+तद्-ऐक्यापादकत्वासम्भवात्, स्वरूपस्य  
+स्व-मात्र-विषयकत्वा-सिद्धेश्च।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+न चाहन्ताया अहम्-स्वरूपत्वं सुवचम्, 'माम् एकम्' इति सामानाधिकरण्य-भङ्ग-प्रसङ्गात्, "भिन्न-प्रवृत्ति-निमित्तानां शब्दानाम् एकस्मिन् अर्थे वृत्तिस् सामानाधिकरण्यम्" इति ह्य् उक्तम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+1. All words naturally refer to that which is accompanied by the determinant of its nature. If there is an obstacle somewhere, this is abandoned there, not everywhere.
+
+2. Therefore, even for the words mām and aham in the Caramaśloka, reference to the qualified whole is established, because the absence of an obstacle has been demonstrated
+</details>
+
+<details><summary>मूलम्</summary>
+
+न चाहन्ताया अहम्-स्वरूपत्वं सुवचम्, 'माम् एकम्' इति सामानाधिकरण्य-भङ्ग-प्रसङ्गात्, "भिन्न-प्रवृत्ति-निमित्तानां शब्दानाम् एकस्मिन् अर्थे वृत्तिस् सामानाधिकरण्यम्" इति ह्य् उक्तम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 अन्यथा अखण्डार्थ-वादी विजयी स्यात्।  
-अतो न वचनानां लक्ष्म्या अहन्ता-रूप-पराणाम् अन्यथाकरणं युक्तम्।  
-न चैवं स्व-रूपस्य सर्व-विषयकत्व-प्रसङ्गः, स्व-स्वाहन्ता-व्यतिरिक्त-विषयत्वाभाव-नियतत्वात्।  
-स्वरूप-ज्ञानस्य [[P160]]
+अतो न वचनानां लक्ष्म्या अहन्ता-रूप-पराणाम् अन्यथाकरणं युक्तम्।
+</details>
 
----
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+3. Because the corroborating authorities converge, such an interpretation is proper for the learned, being approved by hundreds of authorities admitting no other purport.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अन्यथा अखण्डार्थ-वादी विजयी स्यात्।  
+अतो न वचनानां लक्ष्म्या अहन्ता-रूप-पराणाम् अन्यथाकरणं युक्तम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+न चैवं स्व-रूपस्य सर्व-विषयकत्व-प्रसङ्गः, स्व-स्वाहन्ता-व्यतिरिक्त-विषयत्वाभाव-नियतत्वात्। स्वरूप-ज्ञानस्य [[P160]]
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+4. Lakṣmī's being the means and the other properties are well established in the absence of an obstacle. They cannot be explained away, nor is that desired by the best of the learned.
+</details>
+
+<details><summary>मूलम्</summary>
+
+न चैवं स्व-रूपस्य सर्व-विषयकत्व-प्रसङ्गः, स्व-स्वाहन्ता-व्यतिरिक्त-विषयत्वाभाव-नियतत्वात्। स्वरूप-ज्ञानस्य [[P160]]
+</details>
+
+<details><summary>लक्ष्मी-कटाक्षम् (श्रीवत्साङ्काचार्यः)</summary>
 
 ऎऩ्ऱु कूऱि, अपृथक्-सिद्ध-विशेषण-वाचिनां विशेष्य-पर्यन्तत्वम् ऎऩ्बदु वेदान्तिगळ् ऒप्पिऩार्गळ् आयिऩुम् ऎल्लावऱ्ऱिऱ्कुम् विशेष्यमाय् इरुक्कुम् भगवत्स्वरूपवाचिगळाऩ सॊऱ्कळ् लक्ष्मी मुदलाऩवर्गळैयुम् सॊल्लुम् - ऎऩ्बदु पॊरुन्दादु.
 
@@ -2905,8 +9927,6 @@ Swami's taniyan is as follows—
 भगवाऩिऩ् अहम् ऎऩ्गिऱ ज्ञाऩत्तिल् लक्ष्मिदेविक्कु विषयत्वम् = इलक्काग इरुप्पदु उण्डु ऎऩ्ऱु सिद्धान्तिगळ् कूऱुवदु उण्मैयायिऩ् लक्ष्मिस्वरूपमुम् नारायण स्वरूपमुम् ऒऩ्ऱागिविडुमे? ऒरेतत्त्वम् पोऩ्ऱु विळङ्गि वरुगिऱार्गळ् - ऎऩ्ऱु उळ्ळदे तविर स्वरूपैक्यम् नाम् ऒप्पविल्लैये - ऎऩ्ऱु केळ्वि ऎऴ - इदऱ्कु पदिल् वरुमाऱु:-
 
 अहन्ता ऎऩ्बदु - भगवत्स्वरूपत्तैविड वेऱाऩ अहन्ता ऎऩ्बदैक् कूऱुम्. अदु परस्परम् ऐक्यत्तैक् काट्टादु. अहन्ताये अहम् स्वरूपम् - ऎऩ्ऱु कूऱमुडियादु. माम् एकम् ऎऩ्ऱु सामानादिगरण्यत्तुक्कु इडैयूऱु वरुमे. "भिन्न-प्रवृत्ति-निमित्तानां शब्दानाम् एकस्मिन् अर्थे वृत्तिस् सामानाधिकरण्यम्" सामानादिगरण्यत्तुक्कु इदु सेरादे. पूर्वबक्षि अखण्डार्थवादी ऎऩ्ऩप्पट्ट अद्वैतिये वॆल्वाऩ्. आगवे लष्मिक्कु "भगवाऩिऩ् अहन्दै इवळ्” ऎऩ्बदैक् काट्टुम् वसऩङ्गळुक्कु इप्पडि कोणल्माणलाग विळक्कम् तरुवदु कूडादु. स्वरूपज्ञाऩमावदु स्व-स्वाहन्ता-व्यतिरिक्त-विषयत्वाभाव-नियतम् आयिऱ्ऱे. [[P161]]
-
----
 
 > स्वारस्यं सर्व-शब्दानां निरूपक-समन्विते।
 > बाधकं चेत् क्वचित् तस्य परित्यागो न सर्वतः॥ १॥
@@ -2927,35 +9947,162 @@ Swami's taniyan is as follows—
 [आगवे सरमसुलोकत्तिल् 'माम्', 'अहम्' ऎऩ्ऱ इरु सॊऱ्कळुक्कुम् पॆरियबिराट्टियुडऩ् कूडिय परमात्मावैत् तॆरिविप्पदिल् ऎन्द विदमाऩ पादगमुम् इल्लै – ऎऩ्ऱु इत्तऩैबोदाय् काट्टियबडियालुम्, पिराट्टियैयुम् सेर्त्तु अनुसन्दिप्पदिल् सादगमाऩ प्रमाणङ्गळैक् काट्टियबडियालुम्, पिराट्टिक्कुम् [[P162]] उपायगोडियिल् तॊडर्बु उण्डु - ऎऩ्बदाग वित्वाऩ्गळ् काट्टियदु मिगवुम् पॊरुत्तमाऩदे.]
 
 [वेऱुवगैयिल् निर्वाहम् पण्णमुडियाद नूऱ्ऱुक्कणक्काऩ प्रमाणङ्गळाल् ऒत्तुक्कॊळ्ळप्पट्टदुम्, तडैयेदुमिल्लाद पडियाल् नऩ्गु निलैनाट्टप्पट्टदुमाऩ पॆरियबिराट्टियारिऩ् मोक्षाबायत्वम्, जगत्कारणत्वम्, अन्तर्यामिऩीत्वम् मुदलाऩवैगळै वेऱुविदमाग इल्लै ऎऩ्ऱु सॊल्लमुडियादु. अदै पण्डितर्गळुम् ऒप्पमाट्टार्गळ्.]
+</details>
 
----
+</details>
 
-(ल.उ.दी) यच् चोक्तं "श्रियं लोके देव-जुष्टाम् उदाराम्" इत्य्-अत्र "तत्-तत्-अधिकारि-विशेषं प्रति" इत्य्-आदिना "अप्रतिषेध-मात्रम् औदार्यम् इत्य्-अपेक्षया दापयितृत्वम् औदार्यम् इत्य् एतद् वरम्" इत्य्-अन्तेन; तच् च 'उदाराम्' इति पद-श्रुतेर् अनवच्छिन्न-विषयायाः सङ्कोचे मानाभावात्, 
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-> "सर्व-काम-प्रदां रम्यां संसारार्णव-तारिणीम्।
-> क्षिप्र-प्रसादिनीं लक्ष्मीं शरण्याम् अनुचिन्तयेत्॥"
+(ल.उ.दी) यच् चोक्तं "श्रियं लोके देव-जुष्टाम् उदाराम्" इत्य्-अत्र "तत्-तत्-अधिकारि-विशेषं प्रति" इत्य्-आदिना "अप्रतिषेध-मात्रम् औदार्यम् इत्य्-अपेक्षया दापयितृत्वम् औदार्यम् इत्य् एतद् वरम्" इत्य्-अन्तेन;
+</details>
 
-इत्य्-आदि-स्वायम्भुवादि-वचनैर् असङ्कुचित-विषयतयोपबृंहितत्वात्, 
+<details><summary>सर्वाष् टीकाः</summary>
 
-> "ऐश्वर्यम् अक्षर-गतिं परमं पदं वा कस्मैचिद् अञ्जलि-भरं वहते वितीर्य।
-> अस्मै न किञ्चिद् उचितं कृतम् इत्य् अथाम्ब त्वं लज्जसे कथय को ऽयम् उदार-भावः॥"
+<details><summary>GPT-6.2 Sol</summary>
 
-इत्य् अभियुक्तैस् तथैव व्याख्यातत्वाच् च, 
+The argument concerning “ɛश्रयं लोके देवजुष्टामुदाराम्” (Śrī, generous and honoured by the gods in the world), from 'in relation to particular eligible persons' through 'rather than mere non-prohibition as generosity, it is better to regard causing another to give as generosity', is likewise refuted.
+</details>
+
+<details><summary>मूलम्</summary>
+
+(ल.उ.दी) यच् चोक्तं "श्रियं लोके देव-जुष्टाम् उदाराम्" इत्य्-अत्र "तत्-तत्-अधिकारि-विशेषं प्रति" इत्य्-आदिना "अप्रतिषेध-मात्रम् औदार्यम् इत्य्-अपेक्षया दापयितृत्वम् औदार्यम् इत्य् एतद् वरम्" इत्य्-अन्तेन;
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तच् च 'उदाराम्' इति पद-श्रुतेर् अनवच्छिन्न-विषयायाः सङ्कोचे मानाभावात्,
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+There is no authority for restricting the unbounded scope of the direct statement udārā (generous).
+</details>
+
+<details><summary>मूलम्</summary>
+
+तच् च 'उदाराम्' इति पद-श्रुतेर् अनवच्छिन्न-विषयायाः सङ्कोचे मानाभावात्,
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+> "सर्व-काम-प्रदां रम्यां संसारार्णव-तारिणीम्।  
+> क्षिप्र-प्रसादिनीं लक्ष्मीं शरण्याम् अनुचिन्तयेत्॥
+" इत्य्-आदि-स्वायम्भुवादि-वचनैर् असङ्कुचित-विषयतयोपबृंहितत्वात्,
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Statements from the Svāyambhuva and other texts amplify it with the indicated scope: “सवर्थकामप्रदां रम्यां संसाराणर्थवताɗरणीम्। ɜक्षप्रप्रसाɘदनीं लक्ष्मीं शिरण्यमनुɚचिन्तयेत्” (One should contemplate as refuge the beautiful Lakṣmī, grantor of every desire, who carries one across the ocean of saṃsāra and is quickly gracious). The learned have interpreted it in just this way:
+</details>
+
+<details><summary>मूलम्</summary>
+
+> "सर्व-काम-प्रदां रम्यां संसारार्णव-तारिणीम्।  
+> क्षिप्र-प्रसादिनीं लक्ष्मीं शरण्याम् अनुचिन्तयेत्॥
+" इत्य्-आदि-स्वायम्भुवादि-वचनैर् असङ्कुचित-विषयतयोपबृंहितत्वात्,
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+> "ऐश्वर्यम् अक्षर-गतिं परमं पदं वा कस्मैचिद् अञ्जलि-भरं वहते वितीर्य।  
+> अस्मै न किञ्चिद् उचितं कृतम् इत्य् अथाम्ब त्वं लज्जसे कथय को ऽयम् उदार-भावः॥
+" इत्य् अभियुक्तैस् तथैव व्याख्यातत्वाच् च,
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Having bestowed sovereignty, attainment of the imperishable, or the supreme abode upon one who merely bears the burden of folded hands, you feel ashamed, O Mother, thinking, 'I have done nothing appropriate for him.' Tell me, what is this generosity? [Read इत्यHाम्ब or इत्यəप अम्ब in the corrupt phrase.]
+</details>
+
+<details><summary>मूलम्</summary>
+
+> "ऐश्वर्यम् अक्षर-गतिं परमं पदं वा कस्मैचिद् अञ्जलि-भरं वहते वितीर्य।  
+> अस्मै न किञ्चिद् उचितं कृतम् इत्य् अथाम्ब त्वं लज्जसे कथय को ऽयम् उदार-भावः॥
+" इत्य् अभियुक्तैस् तथैव व्याख्यातत्वाच् च,
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > "श्रेयो न ह्य् अरविन्द-लोचन-मनः-कान्ता-प्रसादाद् ऋते
 > संसृत्य्-अक्षर-वैष्णवाध्वसु नृणां सम्भाव्यते कर्हिचित्"
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Yāmunācārya confirms the universal scope by the negative concomitance: “श्रेयो न ह्यरəवन्दलोचिनमन:कान्ताप्रसादादृते संसृत्यक्षरवैष्णवाध्वसु नृणां सम्भाव्यते कɽहंɚचित्” (Without the grace of the beloved of the lotus-eyed Lord's heart, no good whatsoever is possible for men on the paths of worldly existence, the imperishable, or Viṣṇu's abode).
+</details>
+
+<details><summary>मूलम्</summary>
+
+> "श्रेयो न ह्य् अरविन्द-लोचन-मनः-कान्ता-प्रसादाद् ऋते
+> संसृत्य्-अक्षर-वैष्णवाध्वसु नृणां सम्भाव्यते कर्हिचित्"
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इति यामुनाचार्यैर् व्यतिरेक-मुखेन सर्व-विषयत्वस्य स्थिरीकृतत्वाच् च, उदार-शब्दस्य 'वितीर्य' इत्य्-अनेन दातृत्व-परतयैव व्याख्यानात्, दापयितृ-परत्वे  
 नाना-शक्ति-कल्पना-गौरवात्, दाता न दापयति, दापयिता न दत्त इति दातृत्व-दापयितृत्वयोर् अनियतत्वेन  
 दातृत्ता-रूपौदार्याभावे ऽपि दापयितृत्व-सम्भवात् लुब्धे  
 दापयितृत्वाभावस्य लोभातिशय-व्यापकतयाप्य् उपपत्तेश् च अनेक-स्वामिकस्य दाने तेषां परस्परं सम्मति-रूपानुमन्तृत्वे ऽपि दातृत्वानपायवत् सर्व-स्वामिन्याः साक्षात्-परम्परा-साधारण-दातृत्वार्थकोदार-शब्देन लक्षणा-दापयितृत्व-क्रोडीकारे ऽपि बाधकाभावात् लक्ष्म्या अपि दातृत्वानपायात्, परम्परा-दातृता-तद्-उभयस्य असङ्कोचेन  
-लक्ष्म्याम् अङ्गीकारे साधकोपन्यासाच् च। 
+लक्ष्म्याम् अङ्गीकारे साधकोपन्यासाच् च।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+The word generous is explained as giving itself by the word vitīrya, 'having bestowed'. Interpreting it as causing another to give entails the cumbersomeness of many assumptions. Giving and causing to give have distinct applications: the giver need not cause someone else to give, and the one causing another to give need not give himself. Thus causing to give is possible even where generosity in the form of giving is absent. The absence of causing to give in a miser may be explained as accompanying extreme miserliness. When something owned by several is given away, their mutual consent does not deprive them of being givers; thus Lakṣmī, mistress of all, does not cease to be a giver. Even if the word generous, understood as giving directly or indirectly, includes causing another to give by extension from indirect giving, there is no obstacle to accepting both without restriction in Lakṣmī, and supporting authorities have been adduced.
+</details>
+
+<details><summary>मूलम्</summary>
+
+इति यामुनाचार्यैर् व्यतिरेक-मुखेन सर्व-विषयत्वस्य स्थिरीकृतत्वाच् च, उदार-शब्दस्य 'वितीर्य' इत्य्-अनेन दातृत्व-परतयैव व्याख्यानात्, दापयितृ-परत्वे  
+नाना-शक्ति-कल्पना-गौरवात्, दाता न दापयति, दापयिता न दत्त इति दातृत्व-दापयितृत्वयोर् अनियतत्वेन  
+दातृत्ता-रूपौदार्याभावे ऽपि दापयितृत्व-सम्भवात् लुब्धे  
+दापयितृत्वाभावस्य लोभातिशय-व्यापकतयाप्य् उपपत्तेश् च अनेक-स्वामिकस्य दाने तेषां परस्परं सम्मति-रूपानुमन्तृत्वे ऽपि दातृत्वानपायवत् सर्व-स्वामिन्याः साक्षात्-परम्परा-साधारण-दातृत्वार्थकोदार-शब्देन लक्षणा-दापयितृत्व-क्रोडीकारे ऽपि बाधकाभावात् लक्ष्म्या अपि दातृत्वानपायात्, परम्परा-दातृता-तद्-उभयस्य असङ्कोचेन  
+लक्ष्म्याम् अङ्गीकारे साधकोपन्यासाच् च।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 उदार-शब्दस्य अप्रतिषेध-रूपानुमन्तृत्वार्थकत्वानङ्गीकारात्, "मोक्षयिष्यामि" इतिवत् "भवेयं शरणं हि वः" इति लक्ष्म्या अपि रक्षण-सङ्कल्प-रूप-व्यापाराश्रयत्व-प्रतीतेश् च निरस्तम्। [[P163]]
+</details>
 
----
+<details><summary>सर्वाष् टीकाः</summary>
 
-(60.5) "श्रियं लोके देवजुष्टामुदाराम्" ऎऩ्ऱ सॊल् अन्दन्द अदिगारिगळ् विषयत्तिल् ऎम्बॆरुमाऩ् कॊडुक्कत् तिरुवुळ्ळम् पट्टबोदु ताऩ् तडुप्पदिल्लै अप्रतिषेधमात्रम् औदार्यम् ऎऩ्बदैविड, दापयितृत्वम् कॊडुक्कवैप्पदु ऎऩ्बदे करुत्तु ऎऩ्ऱु पूर्वबक्षिगळिऩ् कूऱ्ऱु. 
+<details><summary>GPT-6.2 Sol</summary>
+
+We do not accept the interpretation of generous as merely consenting by not prohibiting. Just as 'I shall liberate', so 'I shall indeed be your refuge' establishes Lakṣmī too as the locus of the operation consisting in the resolve to protect.
+</details>
+
+<details><summary>मूलम्</summary>
+
+उदार-शब्दस्य अप्रतिषेध-रूपानुमन्तृत्वार्थकत्वानङ्गीकारात्, "मोक्षयिष्यामि" इतिवत् "भवेयं शरणं हि वः" इति लक्ष्म्या अपि रक्षण-सङ्कल्प-रूप-व्यापाराश्रयत्व-प्रतीतेश् च निरस्तम्। [[P163]]
+</details>
+
+<details><summary>लक्ष्मी-कटाक्षम् (श्रीवत्साङ्काचार्यः)</summary>
+
+(ल.क) "श्रियं लोके देवजुष्टामुदाराम्" ऎऩ्ऱ सॊल् अन्दन्द अदिगारिगळ् विषयत्तिल् ऎम्बॆरुमाऩ् कॊडुक्कत् तिरुवुळ्ळम् पट्टबोदु ताऩ् तडुप्पदिल्लै अप्रतिषेधमात्रम् औदार्यम् ऎऩ्बदैविड, दापयितृत्वम् कॊडुक्कवैप्पदु ऎऩ्बदे करुत्तु ऎऩ्ऱु पूर्वबक्षिगळिऩ् कूऱ्ऱु. 
 
 उदाराम् - तडैयेदुमिल्लाद सॊल्लै इप्पडि सङ्गोसप्पडुत्तिप् पॊरुळ् कॊळ्वदिल् प्रमाणमिल्लै.
 
@@ -2967,136 +10114,734 @@ Swami's taniyan is as follows—
 इदैये, "ऐश्वर्यमक्षरगतिं परमं पदं वा कस्मैचिदञ्जलिभरं वहते वितीर्य । अस्मै न किञ्चिदुचितं कृतमित्यथाम्ब त्वं लज्जसे कथय कोऽयमुदारभावः॥" ऎऩ्ऱु श्रीबरासरबट्टर् श्रीगुणरत्ऩगोसत्तिल् (सु.58) इन्द उदाराम् ऎऩ्बदै विरिवाग विळक्कियुळ्ळदैक् काणवुम्. श्रीमत् आळवन्दारुम् "श्रेयो न ह्यरविन्दलोचनमनःकान्ताप्रसादादृते..." ऎऩ्ऱु इदैये = सकलबलङ्गळैयुम् पिराट्टि तामागवे अरुळ्बवळ् ऎऩ्बदै अरुळिऩार्. 
 
 इङ्गु पट्टर् वितीर्य = अरुळिऩार् ऎऩ्ऱु उरैयिट्टदै कवऩिप्पदु. दापयति ऎऩ्ऱु पॊरुळ् कॊण्डाल् दोषम् एऱ्पडुम्. कॊडुप्पवऩ् कॊडुक्कच् सॆय्वदिल्लै. कॊडुक्कच्चॆय्बवऩ् ताऩ् नेरागक् कॊडुप्पदिल्लै ऎऩ्बदै उलगिल् कण्डोम्. करुमि ऎदैयुम् ऎप्पोदुम् ऒरुवरुक्कुम् कॊडुप्पदिल्लै. ऒरु पॊरुळुक्कु अऩेगर् स्वामिगळायिरुक्कुमिडत्तिल् - कॊडुप्पदु ऒरुवरायिऩुम् ऒरुवरुक्कॊरुवर् सम्मदि ऎऩ्ऱ ऒप्पुदल् इरुक्किऱबडियाल् दातृत्वम् ऎल्लोरुक्कुम् वरुगिऱदु. "विश्वस्य भर्त्री जगतः प्रतिष्ठा" ऎऩ्बऩ पोऩ्ऱ प्रमाणङ्गळ् पिराट्टियैयुम् ऎल्ला सॊत्तुक्कुम् उडैयवळागक् काट्टियबडियाल् - साक्षात् दात्री आगवुम्, दापयित्री आगवुम् इवळुक्कु सर्वसम्बत्प्रदात्रीत्वम् तगुम्. "मोक्षयिष्यामि" ऎऩ्ऱु ऎम्बॆरुमाऩ् अरुळियदैप् पोऩ्ऱु, पिराट्टियुम् "भवेयं शरणं हि वः" ऎऩ्ऱु अरुळियबडियाल् स्पष्टमागत् तॆरिगिऱदे! [[P165]]
+</details>
 
----
+</details>
 
-(ल.उ.दी) वस्तुतस् तु केवल-दातरि दापयितृ-पद-प्रयोगाभावात्, केवलं दापयितरि दातृ-पद-प्रयोगाभावाच् च परम्परा-दातृत्वं दापयितृत्वाद् अन्यद् एव।  
-तद् धि देय-द्रव्य-स्वामित्वे सति स्वाधीन-दातृताक-प्रेरकत्वम्।  
-यथा सर्वेश्वरस्याग्नीन्द्रादि-द्वारा सांसारिक-फल-दातृत्वम्, दापयितृत्वं दातृ-प्रेरक-मात्रम्।  
-तच् च राज-प्रेरके राजान् तरङ्गे दृष्टम्।  
-तत्र दातृ-शब्द-प्रयोगाभावान् नोदार-शब्देन तद्-अभिधान-सम्भवः।  
-परम्परया दातरि दापयितृ-शब्द-प्रयोगस् तु दातृ-प्रेरकत्व-सत्त्व-मात्रेण, न तु तस्यैव दापयितृत्व-रूपत्वेन।  
-तथा सति तथाभूते राजान्तरङ्गे दापयितृ-प्रयोगो न स्यात्।  
-तस्माद् उदार-शब्दस्य दातृ-वाचित्वम् एव, न दापयितृ-वाचित्वम् इति निरवद्यम्। 
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अत एव "कामवत्सा ऽमृतं दुहाना" इत्य्-आरभ्य "अनेकार्थ-प्रतीत्य्-अपेक्षायाम् अतिगौरवम्" इत्य्-अन्तं निरस्तम्।  
+(ल.उ.दी) वस्तुतस् तु केवल-दातरि दापयितृ-पद-प्रयोगाभावात्, केवलं दापयितरि दातृ-पद-प्रयोगाभावाच् च परम्परा-दातृत्वं दापयितृत्वाद् अन्यद् एव।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+In reality, since the expression 'one who causes another to give' is not used for a mere giver and 'giver' is not used for one who merely causes another to give, giving indirectly is distinct from causing another to give.
+</details>
+
+<details><summary>मूलम्</summary>
+
+(ल.उ.दी) वस्तुतस् तु केवल-दातरि दापयितृ-पद-प्रयोगाभावात्, केवलं दापयितरि दातृ-पद-प्रयोगाभावाच् च परम्परा-दातृत्वं दापयितृत्वाद् अन्यद् एव।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तद् धि देय-द्रव्य-स्वामित्वे सति स्वाधीन-दातृताक-प्रेरकत्वम्। यथा सर्वेश्वरस्याग्नीन्द्रादि-द्वारा सांसारिक-फल-दातृत्वम्, दापयितृत्वं दातृ-प्रेरक-मात्रम्। तच् च राज-प्रेरके राजान् तरङ्गे दृष्टम्। तत्र दातृ-शब्द-प्रयोगाभावान् नोदार-शब्देन तद्-अभिधान-सम्भवः। परम्परया दातरि दापयितृ-शब्द-प्रयोगस् तु दातृ-प्रेरकत्व-सत्त्व-मात्रेण, न तु तस्यैव दापयितृत्व-रूपत्वेन। तथा सति तथाभूते राजान्तरङ्गे दापयितृ-प्रयोगो न स्यात्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Indirect giving is the prompting of a giver under one's control while oneself owning the thing to be given. For example, the Lord of all bestows worldly fruits through Agni, Indra and others. Causing another to give, however, is merely prompting the giver; this is seen in a king's intimate adviser who prompts the king. The adviser is not called the giver, so this cannot be what the word generous denotes.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तद् धि देय-द्रव्य-स्वामित्वे सति स्वाधीन-दातृताक-प्रेरकत्वम्। यथा सर्वेश्वरस्याग्नीन्द्रादि-द्वारा सांसारिक-फल-दातृत्वम्, दापयितृत्वं दातृ-प्रेरक-मात्रम्। तच् च राज-प्रेरके राजान् तरङ्गे दृष्टम्। तत्र दातृ-शब्द-प्रयोगाभावान् नोदार-शब्देन तद्-अभिधान-सम्भवः। परम्परया दातरि दापयितृ-शब्द-प्रयोगस् तु दातृ-प्रेरकत्व-सत्त्व-मात्रेण, न तु तस्यैव दापयितृत्व-रूपत्वेन। तथा सति तथाभूते राजान्तरङ्गे दापयितृ-प्रयोगो न स्यात्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तस्माद् उदार-शब्दस्य दातृ-वाचित्वम् एव, न दापयितृ-वाचित्वम् इति निरवद्यम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+When the word 'one who causes another to give' is used for an indirect giver, it is because he also prompts the giver, not because indirect giving itself consists in causing another to give.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तस्माद् उदार-शब्दस्य दातृ-वाचित्वम् एव, न दापयितृ-वाचित्वम् इति निरवद्यम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अत एव "कामवत्सा ऽमृतं दुहाना" इत्य्-आरभ्य "अनेकार्थ-प्रतीत्य्-अपेक्षायाम् अतिगौरवम्" इत्य्-अन्तं निरस्तम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+[The ensuing sentence is textually awkward: the royal adviser still cannot be called a giver.] Thus the word generous signifies giving, not merely causing another to give.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अत एव "कामवत्सा ऽमृतं दुहाना" इत्य्-आरभ्य "अनेकार्थ-प्रतीत्य्-अपेक्षायाम् अतिगौरवम्" इत्य्-अन्तं निरस्तम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 उक्त-रीत्या लक्ष्म्या अपि मोक्षादि-प्रदान-कर्तृत्व-सिद्धेः, प्रमाण-सम्प्रतिपत्ति-सत्त्वेन  
 तद्-असम्प्रतिपत्तेर् अप्रयोजकत्वात् "कामवत्सा  
 ऽमृतं दुहाना" इति रूपकाभेदाध्यवसायाभ्यां लक्ष्म्या धेनुत्वेन रूपणाद् धेन्वाः वत्स-साधनक-क्षीर-कर्मक-दोहन-कर्तृत्ववत्, सङ्कल्प-प्रभृति-कल्याण-गुण-साधन-मोक्ष-कर्मक-दान-कर्तृत्वस्यैव स्व-रसतः प्रतीतेश् च दुहाना दधात्व् इत्य्-अत्र  
-प्रकृत्योर् दान-लक्षकत्वस्यैवोचितत्वात् दातृ-प्रेरणाख्य-पुरुषकरण-व्यापार-लक्षणाया अनेक-पदार्थ-सापेक्षतया अतिगौरवेणानुचितत्वाच् च।  
-उदार-पद-श्रुत्या [[P166]]
+प्रकृत्योर् दान-लक्षकत्वस्यैवोचितत्वात् दातृ-प्रेरणाख्य-पुरुषकरण-व्यापार-लक्षणाया अनेक-पदार्थ-सापेक्षतया अतिगौरवेणानुचितत्वाच् च। उदार-पद-श्रुत्या [[P166]]
+</details>
 
----
+<details><summary>सर्वाष् टीकाः</summary>
 
-(0.5) दातृत्वम् = कॊडुप्पदु वेऱु. पिऱरैक् कॊण्डु तऩ्बॊरुळैक् कॊडुप्पदु दापयितृत्वम्.
+<details><summary>GPT-6.2 Sol</summary>
+
+This also refutes the passage beginning 'Milking immortality with desire as her calf' and ending 'excessive cumbersomeness in requiring cognition of several meanings'. By the direct testimony of the word generous, Lakṣmī's agency in bestowing liberation and the like is established in the aforesaid way. The statement of evidence serves to convey what has not otherwise been obtained [reading uncertain]. “कामवत्साऽमृतं दुहाना” (Milking immortality, with desire as her calf) figuratively identifies Lakṣmī as a cow. Just as a cow is the agent of milking, with milk as its object and the calf as a means, the natural cognition here is agency in giving, with liberation as its object and auspicious qualities beginning with resolve as its means. The verbal roots in 'milking' and 'may she bestow' should be taken as indicating giving. To make them indicate the intercessory operation of prompting the giver is inappropriate, because it requires several distinct word meanings and is excessively cumbersome.
+</details>
+
+<details><summary>मूलम्</summary>
+
+उक्त-रीत्या लक्ष्म्या अपि मोक्षादि-प्रदान-कर्तृत्व-सिद्धेः, प्रमाण-सम्प्रतिपत्ति-सत्त्वेन  
+तद्-असम्प्रतिपत्तेर् अप्रयोजकत्वात् "कामवत्सा  
+ऽमृतं दुहाना" इति रूपकाभेदाध्यवसायाभ्यां लक्ष्म्या धेनुत्वेन रूपणाद् धेन्वाः वत्स-साधनक-क्षीर-कर्मक-दोहन-कर्तृत्ववत्, सङ्कल्प-प्रभृति-कल्याण-गुण-साधन-मोक्ष-कर्मक-दान-कर्तृत्वस्यैव स्व-रसतः प्रतीतेश् च दुहाना दधात्व् इत्य्-अत्र  
+प्रकृत्योर् दान-लक्षकत्वस्यैवोचितत्वात् दातृ-प्रेरणाख्य-पुरुषकरण-व्यापार-लक्षणाया अनेक-पदार्थ-सापेक्षतया अतिगौरवेणानुचितत्वाच् च। उदार-पद-श्रुत्या [[P166]]
+</details>
+
+<details><summary>लक्ष्मी-कटाक्षम् (श्रीवत्साङ्काचार्यः)</summary>
+
+(ल.क) दातृत्वम् = कॊडुप्पदु वेऱु. पिऱरैक् कॊण्डु तऩ्बॊरुळैक् कॊडुप्पदु दापयितृत्वम्.
 
 दापयिता = दातृ-प्रेरक-मात्रम्. दातृ-देय-द्रव्य-स्वामित्वे सति स्वाधीन-दातृताक-प्रेरकत्वम् ऎऩ्बदु कॊडुप्पडुम् पॊरुळुक्कु ताऩ् स्वामियायिरुप्पदुडऩ्, यार् कॊडुक्किऱारो अवरै तऩक्कु अदीऩराग आक्कि - तऩ्सॊल्बडि केट्कवैत्तु कॊडुक्कवैप्पदु ऎऩ्बदुवे ताबयित्रुत्वम्. सर्वेच्वरऩ् – अक्ऩि इन्द्रादिगळैक् कॊण्डु अन्दन्द यागत्तिऩ् पलऩै अरुळुम् पोदु इदै उणरलाम्. कार्यस्तरैक् कॊण्डु अरसऩ् ऒरुवरुक्कु वॆगुमदिप् पॊरुट्कळैक् कॊडुप्पदिलुम् कॊडुप्पदु राजान्दरङ्गऩायिऩुम् राजावैये तादावागक् कॊळ्वदु इदैक् कॊण्डे. राजान्दरङ्गरै उदारः ऎऩ्ऱु ऒरुवरुम् सॊल्वदिल्लै. आगवे उदारः ऎऩ्ऱ सॊल् दातृवैये सॊल्लुम्, दापयितृवैक् कूऱादु. आगवे श्रुतिक्कु पिराट्टियै काट्टुवदिलेये नोक्कम्. 
 
 "कामवत्साऽमृतं दुहाना" ऎऩ्ऱ श्रुतियिलुम् - लक्ष्मियै कऱवैप् पसुवैप् पोऩ्ऱु रूपणम् पण्णि ताय्बसु ऎप्पडि वत्सम् = कऩ्ऱुगुट्टि पिऴैक्क पालैप्पॊऴिगिऱदो अप्पडि पिराट्टि ताऩ् सङ्कल्पम् कॊण्डु - जीवर्गळुक्कु कल्याणगुणङ्गळै अरुळि अदऱ्कुप् पलमाऩ मोक्षम् अरुळुवदु वरैयिलुम् अरुळ्गिऱाळ् ऎऩ्बदे स्वरसमाय् एऱ्पडुगिऱदु. दुहाना, दधातु ऎऩ्ऱ तिङन्दत्तिल् प्रकृतियाऩ दुह्, धा ऎऩ्ऱ इरण्डुम् ताऩत्तैक् काट्टुगिऩ्ऱऩ ऎऩ्बदे तगुन्द पॊरुळागुम्. "तादावाऩ भगवाऩै तूण्डि विडुगिऱाळ्" ऎऩ्ऱु पॊरुळ् कॊळ्वदु अतिगौरवम् आगाणमागुम्, तगादु. [[P167]]
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 (ल.उ.दी) नन्व् एवस्य वाक्यस्य लक्ष्मी-मात्र-परत्वे  
 असाधारण-चिह्न-दर्शनाद् भूमि-परत्वं वा किं न स्यात्, प्रत्युत "विश्वस्य भर्त्री जगतः प्रतिष्ठा" इति विश्वम्भरत्वादेः...
+</details>
 
-प्रत्यभिज्ञानात् पृथिव्य्-अभिमानि-देवतायाः भूम्या एव प्रतिपादनं युक्तम् इत्य्-उक्तम् इति चेन् न, "ईशाना देवी भुवनस्य अधिपत्नी" इत्य्-उत्तर-वाक्ये सर्व-नियन्तृत्व-भगवन्-महिषीत्व-भुवनाधिपत्य-लिङ्गैर् लक्ष्मी-परत्व-निश्चय-सम्भवात्।  
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+The opponent might repeat the argument: if this sentence concerns Lakṣmī alone, why could it not concern Bhū, since a distinctive sign appears? Rather, “əवश्वस्य भत्रर्गी जगतः प्रɚतष्ठा” (Sustainer of the universe, foundation of the world) recalls the property of bearing the universe, and thus appropriately refers to Bhū, the presiding deity of the earth.
+</details>
+
+<details><summary>मूलम्</summary>
+
+(ल.उ.दी) नन्व् एवस्य वाक्यस्य लक्ष्मी-मात्र-परत्वे  
+असाधारण-चिह्न-दर्शनाद् भूमि-परत्वं वा किं न स्यात्, प्रत्युत "विश्वस्य भर्त्री जगतः प्रतिष्ठा" इति विश्वम्भरत्वादेः...
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+प्रत्यभिज्ञानात् पृथिव्य्-अभिमानि-देवतायाः भूम्या एव प्रतिपादनं युक्तम् इत्य्-उक्तम् इति चेन् न, "ईशाना देवी भुवनस्य अधिपत्नी" इत्य्-उत्तर-वाक्ये सर्व-नियन्तृत्व-भगवन्-महिषीत्व-भुवनाधिपत्य-लिङ्गैर् लक्ष्मी-परत्व-निश्चय-सम्भवात्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+No: in the following sentence “ईशिाना देवी भुवनस्याɚधपली” (The ruling Goddess, the sovereign of the world [read अɚधपत्नी]), the signs of universal rulership, being the Lord's crowned queen and sovereignty over the world determine reference to Lakṣmī. Nor can these be suspected to be absent in Lakṣmī or common to the other wives. Just as the Lord's sovereignty is known through “तमीश्र्वराणां परमं महेश्वरम्” (Him, the supreme great Lord of lords) and “सवर्थोश्वरेश्वर: कृष्णः” (Kṛṣṇa is Lord of all lords), Lakṣmī's sovereignty of unlimited excellence is known from:
+</details>
+
+<details><summary>मूलम्</summary>
+
+प्रत्यभिज्ञानात् पृथिव्य्-अभिमानि-देवतायाः भूम्या एव प्रतिपादनं युक्तम् इत्य्-उक्तम् इति चेन् न, "ईशाना देवी भुवनस्य अधिपत्नी" इत्य्-उत्तर-वाक्ये सर्व-नियन्तृत्व-भगवन्-महिषीत्व-भुवनाधिपत्य-लिङ्गैर् लक्ष्मी-परत्व-निश्चय-सम्भवात्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 न चैषां लक्ष्म्याम् असम्भव इतर-पत्नी-साधारण्यं वा शक्य-शङ्कम्, "तम् ईश्वराणां परमं महेश्वरम्", "सर्वेश्वरेश्वरः कृष्णः" इत्य्-आदिभिर् भगवत इव "ईश्वरीं सर्व-भूतानां  
 ताम् इहोपह्वये श्रियम्", "सर्वैश्वर्य-गुणोपेता नित्यं  
 तद्-धर्म-धर्मिणी", "तथापि श्री-श्रीशयोर् द्वौ [[द्वै|द्वौ]] च सदैक-शेषी", "पुंस्-प्रधानेश्वरेश्वरी", "ऐश्वर्य-शीलाद्य्-अनवधिकातिशयासंख्येय-कल्याण-गुण-गणाम्", "शेष-शेषाशनादि-सर्वं परिजनं भगवतस् तत्-तत्-अवस्थोचित-परिचर्यायाम् आज्ञापयन्त्या", "भगवति ब्रूमः  
-कथं त्वां वयम्", "यस्यास् ते महिमानम् आत्मन इव त्वद्-वल्लभो ऽपि प्रभुर् नालं मातुम् इयत्तया निरवधिं नित्यानुकूलं स्वतः", "देवि त्वन्-महिमावधिर् न हरिणा नापि त्वया ज्ञायते", "स्वाभिमत-स्वानुरूप-स्वरूप-रूप-गुण-विभवैश्वर्य-शीलाद्य्-अनवधिक-महिम-महिषी" इत्य्-आदिभिर् लक्ष्म्या अप्य् अनवधिकातिशयैश्वर्यस्य अवगमात्। 
+कथं त्वां वयम्", "यस्यास् ते महिमानम् आत्मन इव त्वद्-वल्लभो ऽपि प्रभुर् नालं मातुम् इयत्तया निरवधिं नित्यानुकूलं स्वतः", "देवि त्वन्-महिमावधिर् न हरिणा नापि त्वया ज्ञायते", "स्वाभिमत-स्वानुरूप-स्वरूप-रूप-गुण-विभवैश्वर्य-शीलाद्य्-अनवधिक-महिम-महिषी" इत्य्-आदिभिर् लक्ष्म्या अप्य् अनवधिकातिशयैश्वर्यस्य अवगमात्।
+</details>
 
-न चैवं "न तत्-समश् चाभ्यधिकश् च दृश्यते" इति ईश्वरस्य निस्समाभ्यधिकत्वं भज्येत इति वाच्यम्, "ह्रीश् च ते लक्ष्मीश् च पत्न्यौ", "अप्रमेयं हि तत् तेजो यस्य सा जनकात्मजा" इति श्रुति-तद्-उपबृंहणाभ्याम् अनवधिकातिशय-महिम-युक्त-लक्ष्मी-पत्नीकत्व-निबन्धनम् अस्य निस्समाभ्यधिक-महिमत्वम् इति स्थापनात् तद्-विरोधानवकाशात्। 
+<details><summary>सर्वाष् टीकाः</summary>
 
-एतच् चाचार्यैर् गद्य-त्रय-भाष्ये ऽभिहितम् -
+<details><summary>GPT-6.2 Sol</summary>
 
-> "यथा प्रभा-गुणोत्कर्षे भास्करो निस्समाधिकः।
-> श्रीमान् अपि तथैव स्यात् पतिः पत्नी-गुणोन्नता"
+“ईश्वरीं सवर्थभूतानां ताɚमहोपह्वये ɛश्रयं” (I invoke here Śrī, mistress of all beings); “सवर्वैश्वयर्थगुणोपेता əनत्यं तद्धिमर्थधɾमंणी” (Endowed with every quality of sovereignty, eternally possessing his properties); “तHाəप साधारणीमीɛशितृत्वं श्रीश्रीशियोद्वार्वै चि सदैकशिेषी” (Nevertheless lordship is common to Śrī and her Lord, the two always constituting one master [read साधारणम्]); “पुंस्प्रधानेश्वरेश्वरी” (Mistress of the Lord of the conscious and primordial matter [compound uncertain]); “ऐश्वयर्थशिीलायनवɚधकाɚतशियासंख्येयकल्याणगुणगणाम्” (Possessing innumerable auspicious qualities of unlimited excellence, including sovereignty and gracious nature); “शिेषशिेषाशिनाɘदसवर्वं पɗरजनं भगवतस्तत्तिदवस्Hोɚचितपɗरचियार्थयामाज्ञापयन्त्या” (Commanding the entire retinue of the Lord, Śeṣa, the eater of serpents and the rest, in service appropriate to each situation); “भगवɚत ब्रूमः कHं त्वां वयम्” (O Bhagavatī, how shall we describe you?); “यस्यास्ते मəहमानमात्मन इव त्वद्वल्लभोऽəप प्रभुनार्थलम मातुɚमत्तिया əनरवɦधं əनत्यानुकूलं स्वतः” (Even your beloved Lord cannot measure your unlimited, intrinsically and eternally favourable greatness, any more than his own [reading corrupt]); “देəव तन्मəहमानवɦधं हɗरणा नाəप त्वया ज्ञायते” (O Goddess, the limit of that greatness is known neither by Hari nor by you); and “स्वाɛभमतस्वानुरूपस्वरूपरूपगुणəवभवैश्वयर्थशिीलायनवɚधकमəहममəहषी” (His beloved queen, corresponding to himself in nature, form, qualities, manifestations, sovereignty and gracious character, of unlimited greatness).
+</details>
 
-इति। 
+<details><summary>मूलम्</summary>
 
-एतच् च न भूम्यादि-साधारणम्, तस्य तद्-गततया यामुनाचार्य-भाष्यकार-श्रीवत्साङ्कमिश्र-भट्टारक-प्रभृतिभिर् आचार्यैर् अनभिधानात्, प्रत्युत "अस्या मम च शेषं हि विभूतिर् उभयात्मिका", "द्वौ च सदैक-शेषी", "उभयाधिष्ठानं चैकं शेषित्वम्" इत्य् उभयाधिष्ठानैक-शेषित्व-साम्राज्येन "सर्व-मङ्गल-दायिनी", [[P168]]
+न चैषां लक्ष्म्याम् असम्भव इतर-पत्नी-साधारण्यं वा शक्य-शङ्कम्, "तम् ईश्वराणां परमं महेश्वरम्", "सर्वेश्वरेश्वरः कृष्णः" इत्य्-आदिभिर् भगवत इव "ईश्वरीं सर्व-भूतानां  
+ताम् इहोपह्वये श्रियम्", "सर्वैश्वर्य-गुणोपेता नित्यं  
+तद्-धर्म-धर्मिणी", "तथापि श्री-श्रीशयोर् द्वौ [[द्वै|द्वौ]] च सदैक-शेषी", "पुंस्-प्रधानेश्वरेश्वरी", "ऐश्वर्य-शीलाद्य्-अनवधिकातिशयासंख्येय-कल्याण-गुण-गणाम्", "शेष-शेषाशनादि-सर्वं परिजनं भगवतस् तत्-तत्-अवस्थोचित-परिचर्यायाम् आज्ञापयन्त्या", "भगवति ब्रूमः  
+कथं त्वां वयम्", "यस्यास् ते महिमानम् आत्मन इव त्वद्-वल्लभो ऽपि प्रभुर् नालं मातुम् इयत्तया निरवधिं नित्यानुकूलं स्वतः", "देवि त्वन्-महिमावधिर् न हरिणा नापि त्वया ज्ञायते", "स्वाभिमत-स्वानुरूप-स्वरूप-रूप-गुण-विभवैश्वर्य-शीलाद्य्-अनवधिक-महिम-महिषी" इत्य्-आदिभिर् लक्ष्म्या अप्य् अनवधिकातिशयैश्वर्यस्य अवगमात्।
+</details>
 
-> "तव स्पर्शाद् ईशं स्पृशति कमले मङ्गल-पदं
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+न चैवं "न तत्-समश् चाभ्यधिकश् च दृश्यते" इति ईश्वरस्य निस्समाभ्यधिकत्वं भज्येत इति वाच्यम्, "ह्रीश् च ते लक्ष्मीश् च पत्न्यौ", "अप्रमेयं हि तत् तेजो यस्य सा जनकात्मजा" इति श्रुति-तद्-उपबृंहणाभ्याम् अनवधिकातिशय-महिम-युक्त-लक्ष्मी-पत्नीकत्व-निबन्धनम् अस्य निस्समाभ्यधिक-महिमत्वम् इति स्थापनात् तद्-विरोधानवकाशात्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Nor does this impair the Lord's being without equal or superior, declared in “न तत्समश्राभ्यɚधकश्च दृश्यते” (None equal or superior to him is seen). Revelation and its amplification, “ह्रीश्र्व ते लक्ष्मीश्र्व पत्न्यौ” (Hrī and Lakṣmī are your wives) and “अप्रमेयं əह तत्तिेजो यस्य सा जनकात्मजा” (Immeasurable indeed is the splendour of him whose wife is Janaka's daughter), establish that his unsurpassed greatness is grounded in having Lakṣmī, possessed of unlimited greatness, as his wife.
+</details>
+
+<details><summary>मूलम्</summary>
+
+न चैवं "न तत्-समश् चाभ्यधिकश् च दृश्यते" इति ईश्वरस्य निस्समाभ्यधिकत्वं भज्येत इति वाच्यम्, "ह्रीश् च ते लक्ष्मीश् च पत्न्यौ", "अप्रमेयं हि तत् तेजो यस्य सा जनकात्मजा" इति श्रुति-तद्-उपबृंहणाभ्याम् अनवधिकातिशय-महिम-युक्त-लक्ष्मी-पत्नीकत्व-निबन्धनम् अस्य निस्समाभ्यधिक-महिमत्वम् इति स्थापनात् तद्-विरोधानवकाशात्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+एतच् चाचार्यैर् गद्य-त्रय-भाष्ये ऽभिहितम् -  
+> "यथा प्रभा-गुणोत्कर्षे भास्करो निस्समाधिकः।  
+> श्रीमान् अपि तथैव स्यात् पतिः पत्नी-गुणोन्नता" इति।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+There is no contradiction. This is also stated by the teachers in the commentary on the three Gadyas:
+
+Just as the sun is without equal or superior through the excellence of its radiance, so the Lord possessed of Śrī is exalted by the qualities of his wife [read पत्नीगुणोन्नतः].
+</details>
+
+<details><summary>मूलम्</summary>
+
+एतच् चाचार्यैर् गद्य-त्रय-भाष्ये ऽभिहितम् -  
+> "यथा प्रभा-गुणोत्कर्षे भास्करो निस्समाधिकः।  
+> श्रीमान् अपि तथैव स्यात् पतिः पत्नी-गुणोन्नता" इति।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+एतच् च न भूम्यादि-साधारणम्, तस्य तद्-गततया यामुनाचार्य-भाष्यकार-श्रीवत्साङ्कमिश्र-भट्टारक-प्रभृतिभिर् आचार्यैर् अनभिधानात्, प्रत्युत "अस्या मम च शेषं हि विभूतिर् उभयात्मिका", "द्वौ च सदैक-शेषी", "उभयाधिष्ठानं चैकं शेषित्वम्" इत्य् उभयाधिष्ठानैक-शेषित्व-साम्राज्येन "सर्व-मङ्गल-दायिनी", [[P168]] > "तव स्पर्शाद् ईशं स्पृशति कमले मङ्गल-पदं
 > तवेदं नोपाधेर् उपनिपतितं श्रीर् असि यतः।
 > प्रसूनं पुष्यन्तीम् अपि परिमलर्द्धिं जिगदिषुः
 > न चैवंत्वाद् एव स्वदत इति कश्चित् कवयते"
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+This is not common to Bhū and the others: Yāmunācārya, the Bhāṣyakāra, Śrīvatsāṅka Miśra, Bhaṭṭāraka and other teachers have not described them as such. On the contrary, the sovereignty of the single lordship residing in both is established by “अस्या मम चि शिेषं əह əवभूɚतरुभयाɟत्मका” (The manifestation belonging to us both is subservient to her and me), “द्वौ चि सदैकशिेषी” (The two always constitute one master), and “उभयाɚधष्ठानं चिैकं शिेəषत्वम्” (One lordship has both as its locus). Moreover, she bestows all auspiciousness on the Lord and others, as stated in “सवर्थमङ्गलदाɚयनी” (Bestower of all auspiciousness) and:
+
+O Kamalā, through contact with you auspiciousness touches the Lords. Yours is not something acquired from an adventitious condition, since you are Śrī herself. Would a poet, wishing to describe the abundant fragrance that enriches a flower, say that it is fragrant because of such an extraneous circumstance? [The final expression is corrupt; the sense of intrinsic auspiciousness is intended.]
+</details>
+
+<details><summary>मूलम्</summary>
+
+एतच् च न भूम्यादि-साधारणम्, तस्य तद्-गततया यामुनाचार्य-भाष्यकार-श्रीवत्साङ्कमिश्र-भट्टारक-प्रभृतिभिर् आचार्यैर् अनभिधानात्, प्रत्युत "अस्या मम च शेषं हि विभूतिर् उभयात्मिका", "द्वौ च सदैक-शेषी", "उभयाधिष्ठानं चैकं शेषित्वम्" इत्य् उभयाधिष्ठानैक-शेषित्व-साम्राज्येन "सर्व-मङ्गल-दायिनी", [[P168]] > "तव स्पर्शाद् ईशं स्पृशति कमले मङ्गल-पदं
+> तवेदं नोपाधेर् उपनिपतितं श्रीर् असि यतः।
+> प्रसूनं पुष्यन्तीम् अपि परिमलर्द्धिं जिगदिषुः
+> न चैवंत्वाद् एव स्वदत इति कश्चित् कवयते"
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > "ऐश्वर्यं यद् अशेष-पुंसि यद् इदं सौन्दर्य-लावण्ययोः
-> रूपं यच् च हि मङ्गलं किम् अपि यल् लोके सद् इत्य् उच्यते।
+> रूपं यच् च हि मङ्गलं किम् अपि यल् लोके सद् इत्य् उच्यते।  
 > तत् सर्वं त्वद्-अधीनम् एव यद् अतः श्रीर् इत्य् अभेदेन वा
-> यद् वा श्रीमद् इतीदृशेन वचसा देवि प्रथाम् अश्नुते॥"
+> यद् वा श्रीमद् इतीदृशेन वचसा देवि प्रथाम् अश्नुते॥
+" इत्य्-आद्य्-उक्त-भगवद्-आदि-सर्व-मङ्गल-प्रदायित्वादिभिश् च, विष्वक्सेनं प्रति भगवतोक्ते -
+</details>
 
-इत्य्-आद्य्-उक्त-भगवद्-आदि-सर्व-मङ्गल-प्रदायित्वादिभिश् च, विष्वक्सेनं प्रति भगवतोक्ते -
+<details><summary>सर्वाष् टीकाः</summary>
 
-> "तथा लक्ष्म्याः प्रभावं च शृणु वक्ष्ये समासतः।
+<details><summary>GPT-6.2 Sol</summary>
+
+Whatever sovereignty and fame there are in a man, whatever beauty and grace of form there are, whatever auspicious thing is called good in this world—all depend upon you alone. Hence, O Goddess, revelation speaks of them either as identical with Śrī or through an expression such as śrīmat, 'possessed of Śrī'. [Reading यशिदोष्पुंɛस as यशिो वा पुंɛस approximately.]
+
+And the Lord says to Viṣvaksena in the divine scripture:
+</details>
+
+<details><summary>मूलम्</summary>
+
+> "ऐश्वर्यं यद् अशेष-पुंसि यद् इदं सौन्दर्य-लावण्ययोः
+> रूपं यच् च हि मङ्गलं किम् अपि यल् लोके सद् इत्य् उच्यते।  
+> तत् सर्वं त्वद्-अधीनम् एव यद् अतः श्रीर् इत्य् अभेदेन वा
+> यद् वा श्रीमद् इतीदृशेन वचसा देवि प्रथाम् अश्नुते॥
+" इत्य्-आद्य्-उक्त-भगवद्-आदि-सर्व-मङ्गल-प्रदायित्वादिभिश् च, विष्वक्सेनं प्रति भगवतोक्ते -
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+> "तथा लक्ष्म्याः प्रभावं च शृणु वक्ष्ये समासतः।  
 > गुणतश् च स्व-रूपेण व्याप्तिस् साधारणी मता॥
-> यथा मया जगद् व्याप्तं स्वरूपेण स्वभावतः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Hear also the greatness of Lakṣmī, which I shall tell you briefly. Pervasion both through qualities and through essential nature is held to be common to us.
+</details>
+
+<details><summary>मूलम्</summary>
+
+> "तथा लक्ष्म्याः प्रभावं च शृणु वक्ष्ये समासतः।  
+> गुणतश् च स्व-रूपेण व्याप्तिस् साधारणी मता॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+> यथा मया जगद् व्याप्तं स्वरूपेण स्वभावतः।  
 > तया व्याप्तम् इदं सर्वं नियन्त्री च तथेश्वरी॥
-> मया व्याप्ता यथा सापि तया व्याप्तो ऽहम् ईश्वरः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Just as the world is naturally pervaded by me through my essential nature, so all this is pervaded by her; she is likewise its controller and mistress.
+</details>
+
+<details><summary>मूलम्</summary>
+
+> यथा मया जगद् व्याप्तं स्वरूपेण स्वभावतः।  
+> तया व्याप्तम् इदं सर्वं नियन्त्री च तथेश्वरी॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+> मया व्याप्ता यथा सापि तया व्याप्तो ऽहम् ईश्वरः।  
 > मम तस्याश् च देवेश वैलक्षण्यम् इदं शृणु॥
-> मच्छेषभूता सर्वेषाम् ईश्वरी मम वल्लभा।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+As she is pervaded by me, so I, the Lord, am pervaded by her. O lord of the gods, hear the distinction between her and me.
+</details>
+
+<details><summary>मूलम्</summary>
+
+> मया व्याप्ता यथा सापि तया व्याप्तो ऽहम् ईश्वरः।  
+> मम तस्याश् च देवेश वैलक्षण्यम् इदं शृणु॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+> मच्छेषभूता सर्वेषाम् ईश्वरी मम वल्लभा।  
 > तस्याश् च जगतश् चाहम् ईश्वरः वेद-विश्रुतः॥
-> अस्या मम च शेषं हि विभूतिर् उभयात्मिका।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+My beloved, subordinate to me, is the mistress of all; I am the Lord of her and of the world, as proclaimed in the Veda.
+</details>
+
+<details><summary>मूलम्</summary>
+
+> मच्छेषभूता सर्वेषाम् ईश्वरी मम वल्लभा।  
+> तस्याश् च जगतश् चाहम् ईश्वरः वेद-विश्रुतः॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+> अस्या मम च शेषं हि विभूतिर् उभयात्मिका।  
 > इति श्रुति-शिरस्-सिद्धं मच्-छास्त्रेष्व् अपि मानद॥
-> तथा भूमिश् च नीला च शेष-भूते मतो मम।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+The manifestation belonging to both of us is subservient to her and me.
+</details>
+
+<details><summary>मूलम्</summary>
+
+> अस्या मम च शेषं हि विभूतिर् उभयात्मिका।  
+> इति श्रुति-शिरस्-सिद्धं मच्-छास्त्रेष्व् अपि मानद॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+> तथा भूमिश् च नीला च शेष-भूते मतो मम।  
 > यथाऽऽत्मनां तु सर्वेषां ज्ञानतो व्याप्तिर् इष्यते॥
-> स्वरूपतस् तु न तयोर् ज्ञानतो व्याप्तिर् इष्यते॥" [[P169]]
+</details>
 
-इति भगवच्-छास्त्रे, 
+<details><summary>सर्वाष् टीकाः</summary>
 
-> "देव-तिर्यङ्-मनुष्येषु पुं-नामा भगवान् हरिः।
-> स्त्रीनाम्नी लक्ष्मीर् मैत्रेय नानयोर् विद्यते परम्॥"
+<details><summary>GPT-6.2 Sol</summary>
 
-इति श्री-विष्णु-पुराणे, 
+This is established in the crown of revelation and also in my scriptures, O giver of honour. Bhū and Nīḷā likewise are held to be subordinate to me.
+</details>
 
-> "अनन्त-नामधेया च शक्ति-चक्रस्य नायिका"
+<details><summary>मूलम्</summary>
 
-इति ब्रह्म-पुराणे च, 
+> तथा भूमिश् च नीला च शेष-भूते मतो मम।  
+> यथाऽऽत्मनां तु सर्वेषां ज्ञानतो व्याप्तिर् इष्यते॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+> स्वरूपतस् तु न तयोर् ज्ञानतो व्याप्तिर् इष्यते॥
+" [[P169]] इति भगवच्-छास्त्रे,
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+As all selves are held to pervade through their knowledge, those two are held to pervade through knowledge, not through their essential nature.
+</details>
+
+<details><summary>मूलम्</summary>
+
+> स्वरूपतस् तु न तयोर् ज्ञानतो व्याप्तिर् इष्यते॥
+" [[P169]] इति भगवच्-छास्त्रे,
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+> "देव-तिर्यङ्-मनुष्येषु पुं-नामा भगवान् हरिः।  
+> स्त्रीनाम्नी लक्ष्मीर् मैत्रेय नानयोर् विद्यते परम्॥
+" इति श्री-विष्णु-पुराणे,
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+In the Viṣṇu Purāṇa it is said, “देवɚतयर्थङ्मनुष्येषु पुंनामा भगवान् हɗरः। स्त्रीनाम्नी लक्ष्मीमर्वैत्रेय नान्योर्र्थəवद्यते परम्” (Among gods, animals and humans, whatever has a masculine name is the Lord Hari, and whatever has a feminine name is Lakṣmī; O Maitreya, nothing exists beyond the two).
+</details>
+
+<details><summary>मूलम्</summary>
+
+> "देव-तिर्यङ्-मनुष्येषु पुं-नामा भगवान् हरिः।  
+> स्त्रीनाम्नी लक्ष्मीर् मैत्रेय नानयोर् विद्यते परम्॥
+" इति श्री-विष्णु-पुराणे,
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+> "अनन्त-नामधेया च शक्ति-चक्रस्य नायिका" इति ब्रह्म-पुराणे च,
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+In the Brahma Purāṇa, “अनन्तनामधेया चि शिɡüतचिक्रस्य नाɚयका” (She has infinite names and is the mistress of the circle of powers). In the Śrīguṇaratnakośa:
+</details>
+
+<details><summary>मूलम्</summary>
+
+> "अनन्त-नामधेया च शक्ति-चक्रस्य नायिका" इति ब्रह्म-पुराणे च,
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > "भोग्या वाम् अपि नान्तरीयकतया पुष्पाङ्गरागैः समं
 > निर्वृत्त-प्रणयातिवाहन-विधौ नीताः परीवाहताम्।
 > देवि त्वाम् अनु नीलया सह मही देव्यस् सहस्रं तथा
-> याभिस् त्वं स्तन-बाहु-दृष्टिभिर् इव स्वाभिः प्रियं श्लाघसे"
+> याभिस् त्वं स्तन-बाहु-दृष्टिभिर् इव स्वाभिः प्रियं श्लाघसे" इति श्री-गुण-रत्न-कोशे च,
+</details>
 
-इति श्री-गुण-रत्न-कोशे च, 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+O Goddess, Bhū together with Nīḷā and a thousand goddesses following you are objects of enjoyment for you both as inseparable accompaniments, like flowers and fragrant ointments; when the principal course of love has been fulfilled, they serve as its overflow. Through them, as through your own breasts, arms and glances, you delight your beloved. [Some readings in this verse are uncertain.]
+</details>
+
+<details><summary>मूलम्</summary>
+
+> "भोग्या वाम् अपि नान्तरीयकतया पुष्पाङ्गरागैः समं
+> निर्वृत्त-प्रणयातिवाहन-विधौ नीताः परीवाहताम्।
+> देवि त्वाम् अनु नीलया सह मही देव्यस् सहस्रं तथा
+> याभिस् त्वं स्तन-बाहु-दृष्टिभिर् इव स्वाभिः प्रियं श्लाघसे" इति श्री-गुण-रत्न-कोशे च,
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > "लक्ष्मीं प्रिय-सखीं देवीं नमाम्य् अच्युत-वल्लभाम्"
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+And in the hymn, “लक्ष्मीɚप्रयसखिीं देवीं नमाम्यच्युतवल्लभाम्” (I bow to the Goddess, the dear friend of Lakṣmī, beloved of Acyuta).
+</details>
+
+<details><summary>मूलम्</summary>
+
+> "लक्ष्मीं प्रिय-सखीं देवीं नमाम्य् अच्युत-वल्लभाम्"
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इति सूक्ते च, "लक्ष्म्यास् स्वरूप-व्याप्त्या" इत्य्-आदिभिश् च भूम्याद्य्-आधिक्यस्य भूम्यादीनां लक्ष्म्य्-अन्तरत्व-तन्-नियाम्यत्व-तद्-विभूतित्वादेश् च प्रतीतेः, "अस्येशाना जगतो विष्णु-पत्नी" इत्य्-आदि-भूम्यादि-पर-वाक्यानाम् अपि लक्ष्मी-विभूति-परतया "आपो वा इदं सर्वं विश्वा  
-भूतान्य् आपः" इत्य्-आदीनां भगवद्-विभूति-परतया भगवत्-पर्यवसायित्ववत् लक्ष्मी-पर्यवसायित्वावश्यंभावात्, "अस्येशाना जगत इति ते ऽधीमहे यां समृद्धिम्" इति लक्ष्मी-परत्व-प्रतिपादनाच् च ऐश्वर्यस्य न भूम्यादि-साधारण्यम्। 
+भूतान्य् आपः" इत्य्-आदीनां भगवद्-विभूति-परतया भगवत्-पर्यवसायित्ववत् लक्ष्मी-पर्यवसायित्वावश्यंभावात्, "अस्येशाना जगत इति ते ऽधीमहे यां समृद्धिम्" इति लक्ष्मी-परत्व-प्रतिपादनाच् च ऐश्वर्यस्य न भूम्यादि-साधारण्यम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+The statements beginning 'pervaded by Lakṣmī's essential nature' and so forth also show her superiority to Bhū and the rest, their being other than her and subject to her control, and their being her manifestations. Consequently, even statements concerning Bhū and the others, such as “अस्येशिाना जगतो əवष्णुपत्नी” (Mistress of this world, wife of Viṣṇu), must ultimately refer to Lakṣmī, since they concern her manifestations, just as “आपो वा इदं सवर्वं əवश्वा भूतान्यापः” (All this indeed is water; all beings are water), concerning the Lord's manifestation, ultimately refers to him. And “अस्येशिाना जगत इɚत तेऽधीमहे यां समृɧद्धिं” (We learn of your greatness in the words 'mistress of this world') explicitly interprets it as referring to Lakṣmī. Thus this sovereignty is not common to Bhū and the others.
+</details>
+
+<details><summary>मूलम्</summary>
+
+इति सूक्ते च, "लक्ष्म्यास् स्वरूप-व्याप्त्या" इत्य्-आदिभिश् च भूम्याद्य्-आधिक्यस्य भूम्यादीनां लक्ष्म्य्-अन्तरत्व-तन्-नियाम्यत्व-तद्-विभूतित्वादेश् च प्रतीतेः, "अस्येशाना जगतो विष्णु-पत्नी" इत्य्-आदि-भूम्यादि-पर-वाक्यानाम् अपि लक्ष्मी-विभूति-परतया "आपो वा इदं सर्वं विश्वा  
+भूतान्य् आपः" इत्य्-आदीनां भगवद्-विभूति-परतया भगवत्-पर्यवसायित्ववत् लक्ष्मी-पर्यवसायित्वावश्यंभावात्, "अस्येशाना जगत इति ते ऽधीमहे यां समृद्धिम्" इति लक्ष्मी-परत्व-प्रतिपादनाच् च ऐश्वर्यस्य न भूम्यादि-साधारण्यम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 "देवी कृताभिषेकायाम् इतरासु तु भट्टिनी।  
-कृताभिषेका महिषी भोगिन्यो ऽन्या नृप-स्त्रियः॥" इति निघण्ट्व्-अनुसारात् अत्रत्य-देवी-शब्दस्य राजाधिराज-भगवन्-महिषी-परतया तन्-महिषीत्वस्य च "प्रहर्षयन्तं महिषीं महाभुजम्", "देव-देव-दिव्य-महिषीम् अखिल-जगन्-मातरम्", "श्रीरङ्गराज-महिषीं श्रियम् आश्रयामः" इत्य्-आदिभिर् लक्ष्म्य्-असाधारणतया अवगमात् भूम्यादिषु देवी-शब्दस्य चौपचारिकत्वेन देव-सम्बन्धि-स्त्रीत्वेनोपपत्तेः। 
+कृताभिषेका महिषी भोगिन्यो ऽन्या नृप-स्त्रियः॥
+
+" इति निघण्ट्व्-अनुसारात् अत्रत्य-देवी-शब्दस्य राजाधिराज-भगवन्-महिषी-परतया तन्-महिषीत्वस्य च "प्रहर्षयन्तं महिषीं महाभुजम्", "देव-देव-दिव्य-महिषीम् अखिल-जगन्-मातरम्", "श्रीरङ्गराज-महिषीं श्रियम् आश्रयामः" इत्य्-आदिभिर् लक्ष्म्य्-असाधारणतया अवगमात् भूम्यादिषु देवी-शब्दस्य चौपचारिकत्वेन देव-सम्बन्धि-स्त्रीत्वेनोपपत्तेः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+According to the lexicon, “देवी कृताɛभषेकायाɚमतरासु तु भəट्टिनी, कृताɛभषेका मəहषी भोəगन्योऽन्या नृपɠस्त्रयः” (Devī denotes the consecrated queen; bhaṭṭinī the others; the consecrated queen is the mahiṣī, the other wives of a king are consorts). The word devī here refers to the queen of the Lord who is king of kings. Her queenhood is distinctive of Lakṣmī, as understood from “प्रहषर्थयन्तं मəहषीं महाभुजम्” (The mighty-armed one delighting his queen), “देवदेवɘदव्यमəहषीमɝखिलजगन्मातरम्” (The divine queen of the God of gods, mother of the whole world), and “श्रीरङ्गराजमəहषीं ɛश्रयमाश्रयामः” (We take refuge in Śrī, queen of the king of Śrīraṅga).
+</details>
+
+<details><summary>मूलम्</summary>
+
+"देवी कृताभिषेकायाम् इतरासु तु भट्टिनी।  
+कृताभिषेका महिषी भोगिन्यो ऽन्या नृप-स्त्रियः॥
+
+" इति निघण्ट्व्-अनुसारात् अत्रत्य-देवी-शब्दस्य राजाधिराज-भगवन्-महिषी-परतया तन्-महिषीत्वस्य च "प्रहर्षयन्तं महिषीं महाभुजम्", "देव-देव-दिव्य-महिषीम् अखिल-जगन्-मातरम्", "श्रीरङ्गराज-महिषीं श्रियम् आश्रयामः" इत्य्-आदिभिर् लक्ष्म्य्-असाधारणतया अवगमात् भूम्यादिषु देवी-शब्दस्य चौपचारिकत्वेन देव-सम्बन्धि-स्त्रीत्वेनोपपत्तेः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 "अस्या मम च शेषं हि विभूतिर् उभयात्मिका" इत्य्-आदिभिः  
-प्राग्-उदाहृत-प्रमाणैर् लक्ष्म्यास् सर्व-शेषित्वावगमवत् भूम्यादेस् तद्-अनवगमाच् च, लक्ष्म्य्-असाधारणैस् सर्वेशानत्व-भगवन्-महिषीत्व-सर्व-शेषित्वैर् लिङ्गैः अस्य वाक्यस्य लक्ष्मी-परत्वम् "आकाशस् तल्-लिङ्गात्" इत्य्-अधिकरण-न्याय-सिद्धम् अनवद्यम्। 
+प्राग्-उदाहृत-प्रमाणैर् लक्ष्म्यास् सर्व-शेषित्वावगमवत् भूम्यादेस् तद्-अनवगमाच् च, लक्ष्म्य्-असाधारणैस् सर्वेशानत्व-भगवन्-महिषीत्व-सर्व-शेषित्वैर् लिङ्गैः अस्य वाक्यस्य लक्ष्मी-परत्वम् "आकाशस् तल्-लिङ्गात्" इत्य्-अधिकरण-न्याय-सिद्धम् अनवद्यम्।
+</details>
 
-अत एव "विश्वस्य भर्त्री" इति विश्वाधारत्वस्य 'जगतः प्रतिष्ठा' इति जगल्-लय-स्थानत्वस्य च [[P170]]
+<details><summary>सर्वाष् टीकाः</summary>
 
-> "अहं मित्रावरुणौ आविभर्म्य् अहम् इन्द्राग्नी अहम् अश्विनौ उभौ।
+<details><summary>GPT-6.2 Sol</summary>
+
+The application of devī to Bhū and the others is figurative and may be accounted for by their relation to God. The previously cited authorities beginning 'the manifestation belonging to both is subservient to her and me' establish universal lordship in Lakṣmī but not in Bhū and the others. Through the distinctive signs of universal sovereignty, being the Lord's queen and being the master of all, this sentence's reference to Lakṣmī is unassailable, established by the reasoning of the adhikaraṇa “आकाशिस्तɢल्लङ्गात्” (Ākāśa means Brahman because of the characteristic sign).
+</details>
+
+<details><summary>मूलम्</summary>
+
+"अस्या मम च शेषं हि विभूतिर् उभयात्मिका" इत्य्-आदिभिः  
+प्राग्-उदाहृत-प्रमाणैर् लक्ष्म्यास् सर्व-शेषित्वावगमवत् भूम्यादेस् तद्-अनवगमाच् च, लक्ष्म्य्-असाधारणैस् सर्वेशानत्व-भगवन्-महिषीत्व-सर्व-शेषित्वैर् लिङ्गैः अस्य वाक्यस्य लक्ष्मी-परत्वम् "आकाशस् तल्-लिङ्गात्" इत्य्-अधिकरण-न्याय-सिद्धम् अनवद्यम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अत एव "विश्वस्य भर्त्री" इति विश्वाधारत्वस्य 'जगतः प्रतिष्ठा' इति जगल्-लय-स्थानत्वस्य च [[P170]] > "अहं मित्रावरुणौ आविभर्म्य् अहम् इन्द्राग्नी अहम् अश्विनौ उभौ।
+
 > अहं सोमम् आ ह सम्बिभर्म्य् अहं त्वष्टारम् उत पूषणं भगम्"
+</details>
 
-> "व्यापिनी विष्णु-रूपेण सर्व-भावानुगामिनी।
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Likewise, the properties of supporting the entire universe in 'sustainer of the universe' and being the locus of its dissolution in 'foundation of the world' are understood from the following authorities:
+
+I bear Mitra and Varuṇa, I bear Indra and Agni, and the two Aśvins; I bear Soma, Tvaṣṭṛ, Pūṣan and Bhaga. [The transmitted Vedic wording has several corrupt syllables.]
+</details>
+
+<details><summary>मूलम्</summary>
+
+अत एव "विश्वस्य भर्त्री" इति विश्वाधारत्वस्य 'जगतः प्रतिष्ठा' इति जगल्-लय-स्थानत्वस्य च [[P170]] > "अहं मित्रावरुणौ आविभर्म्य् अहम् इन्द्राग्नी अहम् अश्विनौ उभौ।
+
+> अहं सोमम् आ ह सम्बिभर्म्य् अहं त्वष्टारम् उत पूषणं भगम्"
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+> "व्यापिनी विष्णु-रूपेण सर्व-भावानुगामिनी।  
 > अशेष-भुवनाधारा सङ्कल्प-प्रविजृम्भिणी॥
-> प्रसुप्ताखिल-कार्यं यत् सर्वतस् समताङ्गतम्।
+
+> प्रसुप्ताखिल-कार्यं यत् सर्वतस् समताङ्गतम्।  
 > नाराणाम् अयनं ब्रह्म सर्वावासम् अनाम् अयम्॥
+
 > पूर्ण-स्तिमितषाङ्गुण्यम् असमीराम्बरोपमम्।
-> तस्य स्तैमित्य-रूपा या शक्तिश् शून्यत्व-रूपिणी।
-> स्वातन्त्र्याद् एव कस्माच् चित् क्वचिद् उन्मेषम् ऋच्छति॥"
+> तस्य स्तैमित्य-रूपा या शक्तिश् शून्यत्व-रूपिणी।  
+> स्वातन्त्र्याद् एव कस्माच् चित् क्वचिद् उन्मेषम् ऋच्छति॥
+" इत्य्-आदि-प्रमाण-पर्यालोचने लक्ष्म्य्-असाधारण्य-प्रतीतेः।
+</details>
 
-इत्य्-आदि-प्रमाण-पर्यालोचने लक्ष्म्य्-असाधारण्य-प्रतीतेः। 
+<details><summary>सर्वाष् टीकाः</summary>
 
-पृथिवी-विश्वम्भरा-शब्द-प्रयोगस्य शची-पत्यादिष्व् इन्द्रादि-प्रयोगवत् सङ्कुचित-विषयत्वेनौपचारिकत्वाच् च न पृथिव्य्-अभिमानि-देवता-रूप-भूमि-परत्व-शङ्कावकाशः। 
+<details><summary>GPT-6.2 Sol</summary>
+
+Pervading in the form of Viṣṇu, following all states of being, she is the support of all worlds and manifests through resolve. Brahman, in which all manifested effects have subsided [reading uncertain], equal on all sides, is the abode of the nāras, the dwelling of all, free of affliction. Its six qualities fully at rest, like windless space, its power in the form of tranquillity, called the form of emptiness, manifests somewhere of its own freedom, for some reason. [The reading स्तौɚमत्यरूपा is taken as स्तैɚमत्यरूपा; the preceding wording is uncertain.]
+
+On examination of such authorities these properties are understood as distinctive of Lakṣmī.
+</details>
+
+<details><summary>मूलम्</summary>
+
+> "व्यापिनी विष्णु-रूपेण सर्व-भावानुगामिनी।  
+> अशेष-भुवनाधारा सङ्कल्प-प्रविजृम्भिणी॥
+
+> प्रसुप्ताखिल-कार्यं यत् सर्वतस् समताङ्गतम्।  
+> नाराणाम् अयनं ब्रह्म सर्वावासम् अनाम् अयम्॥
+
+> पूर्ण-स्तिमितषाङ्गुण्यम् असमीराम्बरोपमम्।
+> तस्य स्तैमित्य-रूपा या शक्तिश् शून्यत्व-रूपिणी।  
+> स्वातन्त्र्याद् एव कस्माच् चित् क्वचिद् उन्मेषम् ऋच्छति॥
+" इत्य्-आदि-प्रमाण-पर्यालोचने लक्ष्म्य्-असाधारण्य-प्रतीतेः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+पृथिवी-विश्वम्भरा-शब्द-प्रयोगस्य शची-पत्यादिष्व् इन्द्रादि-प्रयोगवत् सङ्कुचित-विषयत्वेनौपचारिकत्वाच् च न पृथिव्य्-अभिमानि-देवता-रूप-भूमि-परत्व-शङ्कावकाशः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+The application of the words pṛthivī and viśvambharā to the earth is limited in scope and figurative, like the application of the name Indra to the husband of Śacī. There is no occasion to suspect reference
+</details>
+
+<details><summary>मूलम्</summary>
+
+पृथिवी-विश्वम्भरा-शब्द-प्रयोगस्य शची-पत्यादिष्व् इन्द्रादि-प्रयोगवत् सङ्कुचित-विषयत्वेनौपचारिकत्वाच् च न पृथिव्य्-अभिमानि-देवता-रूप-भूमि-परत्व-शङ्कावकाशः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 "श्रद्धया देवो देवत्वम् अश्नुते" इत्य्-अत्र  
-श्रद्धा-शब्दस्य लक्ष्मी-परत्वेन तत्त्वदीपिकाकारैर् एव व्याख्यानात्। 
+श्रद्धा-शब्दस्य लक्ष्मी-परत्वेन तत्त्वदीपिकाकारैर् एव व्याख्यानात्।
+</details>
 
-श्री-विष्णु-पुराणे श्री-स्तुतौ च "त्वं सिद्धिस् त्वं स्वधा स्वाहा सुधा त्वं लोक-पावनी।  
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+here to Bhū, the presiding deity of the earth. The author of the Tattvadīpikā himself interprets śraddhā in “श्रद्धिया देवो देवत्वमश्र्नुते” (Through Śraddhā the God attains godhood) as Lakṣmī. In the Śrīstuti of the Viṣṇu Purāṇa it is said:
+</details>
+
+<details><summary>मूलम्</summary>
+
+"श्रद्धया देवो देवत्वम् अश्नुते" इत्य्-अत्र  
+श्रद्धा-शब्दस्य लक्ष्मी-परत्वेन तत्त्वदीपिकाकारैर् एव व्याख्यानात्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+श्री-विष्णु-पुराणे श्री-स्तुतौ च "त्वं सिद्धिस् त्वं स्वधा स्वाहा सुधा त्वं लोक-पावनी।
+
 सन्ध्या रात्रिः प्रभा भूतिर् माया श्रद्धा सरस्वती" इति सिद्ध्यादि-विभूतिमत्त्वेन  
-लक्ष्म्यास् सिद्ध्यादि-शब्द-वाच्यत्वस्य पर्यवसान-प्रतीतेः।  
+लक्ष्म्यास् सिद्ध्यादि-शब्द-वाच्यत्वस्य पर्यवसान-प्रतीतेः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+You are Siddhi, Svadhā, Svāhā and Sudhā, purifier of the world; twilight, night, radiance, prosperity, intelligence, Śraddhā and Sarasvatī.
+</details>
+
+<details><summary>मूलम्</summary>
+
+श्री-विष्णु-पुराणे श्री-स्तुतौ च "त्वं सिद्धिस् त्वं स्वधा स्वाहा सुधा त्वं लोक-पावनी।
+
+सन्ध्या रात्रिः प्रभा भूतिर् माया श्रद्धा सरस्वती" इति सिद्ध्यादि-विभूतिमत्त्वेन  
+लक्ष्म्यास् सिद्ध्यादि-शब्द-वाच्यत्वस्य पर्यवसान-प्रतीतेः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 तेषां लक्ष्म्याम् अमुख्यत्वे ऽपि सिद्ध्यादीनां भूम्यादि-विभूतित्वे मानाभावेन लक्षणयापि लक्ष्मी-प्रतिपादकत्वस्यैवोचितत्वाच् च लक्ष्मी-परत्वम् अव्याहतम्।
+</details>
 
----
+<details><summary>सर्वाष् टीकाः</summary>
 
-(0.5) इन्द कामवत्सा अमृतं दुहाना ऎऩ्बदु प्रकरणस्य असाधारणचिह्न अडैयाळम् काणप्पडादबडियाल् पूमिदेवियैप् पऱ्ऱियदागवे इदु इरुक्कट्टुमे ऎऩिल् - "विश्वस्य भर्त्री जगतः प्रतिष्ठा" ऎऩ्ऱु मेले तुक्कीला. तेवतारूपैयायिरुन्दु उलगिऩऱ्कु निलैयाऩ इरुप्पिडमावदुम् पूमिये विश्वम्भरः विश्वम्भरा ऎऩ्ऱ सॊल्लै विळक्किक् काट्टि –
+<details><summary>GPT-6.2 Sol</summary>
+
+Siddhi and the rest are expressed as her manifestations, and their names are understood to terminate in Lakṣmī. Even if they do not primarily denote her, there is no authority for regarding them as manifestations of Bhū or the others, so it is appropriate that they denote Lakṣmī even through secondary signification. The context's reference to Lakṣmī remains unimpeded.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तेषां लक्ष्म्याम् अमुख्यत्वे ऽपि सिद्ध्यादीनां भूम्यादि-विभूतित्वे मानाभावेन लक्षणयापि लक्ष्मी-प्रतिपादकत्वस्यैवोचितत्वाच् च लक्ष्मी-परत्वम् अव्याहतम्।
+</details>
+
+<details><summary>लक्ष्मी-कटाक्षम् (श्रीवत्साङ्काचार्यः)</summary>
+
+(ल.क) इन्द कामवत्सा अमृतं दुहाना ऎऩ्बदु प्रकरणस्य असाधारणचिह्न अडैयाळम् काणप्पडादबडियाल् पूमिदेवियैप् पऱ्ऱियदागवे इदु इरुक्कट्टुमे ऎऩिल् - "विश्वस्य भर्त्री जगतः प्रतिष्ठा" ऎऩ्ऱु मेले तुक्कीला. तेवतारूपैयायिरुन्दु उलगिऩऱ्कु निलैयाऩ इरुप्पिडमावदुम् पूमिये विश्वम्भरः विश्वम्भरा ऎऩ्ऱ सॊल्लै विळक्किक् काट्टि –
 
 > "वेध-स्तृणावधि विहार-परिच्छदं ते विश्वं चराचरतया व्यतिभिद्यमानम् । [[P171]]
 > अम्ब! त्वद्-आश्रिततया परिपोषयन्ती विश्वम्-भरस्य दयिताऽसि..."
@@ -3241,8 +10986,11 @@ Swami's taniyan is as follows—
 मेलुम् "तपसा देवा देवानाम् अग्र आयन्" ऎऩ्ऱ वाक्यत्तिल् तपस् ऎऩ्ऱदु शरणागतियै. शरणागतियै अनुष्टित्ते तेवर्गळ् ऎल्लोरैयुम् विड मुऩ्ऩे वऴिगाट्ट सॆऩ्ऱार्गळ्- ऎऩ्बदु इन्द वाक्यत्तिऩ् तात्पर्यम्.
 
 इऩि इन्द प्रगरणम् मुऴुवदुम् पिराट्टियैप् पुगऴ्न्दु, अत्तगैय पिराट्टिक्कु भर्त्तावाऩ भगवाऩिडम् शरणागतियैच् सॆय्दवर्गळिऩ् पॆरुमैयै वॆळियिड वन्ददु ऎऩ्बदै विरिवागक् काट्टुवोम्.
+</details>
 
----
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 (ल.उ.दी) किञ्च "तपसा देवा देवानाम् अग्र आयन्" इत्य्-आदिना तपः-शब्द-वाच्य-न्यासस्य सर्व-फल-साधनत्वं सूचयन्न् एतस्य विषयत्वेन  
 निर्वर्तकत्वेन पर-ब्रह्माधीनतया तपः-शब्द-वाच्यस्य तस्यैव प्रधानोपायत्वं प्रतिपादयन् रक्षार्थं  
@@ -3251,7 +10999,31 @@ Swami's taniyan is as follows—
 विशेषोपायत्व-स्थिरीकरणाय लक्ष्मी-विशिष्टस्यैव देव-शब्द-वाच्यत्व-प्रतिपादन-पूर्वकं न्यास-प्रधानाङ्ग-भूत-महा-विश्वासाख्य-श्रद्धाभिमानित्व-तत्-प्रदायित्वादि-सूचक-तच्-छब्दाभिधानेन  
 सर्व-लोक-स्थित्यादि-कर्तृत्व-निरतिशय-भगवन्-महिषीत्व-क्रीडा-विजिगीषादिमत्त्व-सर्व-यज्ञ-समाराध्यत्व-तज्-जन्य-प्रीतिमत्त्व-स्व-सङ्कल्पादि-मात्र-सहायत्व-मोक्ष-प्रदत्व-सर्व-शब्द-वाच्यत्व-,  
 भगवत्-प्रधान-विशेषण-भूत-लक्ष्म्याः स्व-सङ्कल्पाधीनाविर्भावत्व-विश्वाधारत्व-जगल्-लय-स्थानत्व-सर्व-नियन्तृत्व-निरतिशय-दीप्ति-युक्त-विग्रहवत्त्व-सर्व-शेषित्व-रूपोपायत्वोपयुक्त-धर्मान् प्रतिपाद्य  
-तथाविध-लक्ष्मी-विषयक-न्यासाभिधानं तपः प्रतिपादयता 
+तथाविध-लक्ष्मी-विषयक-न्यासाभिधानं तपः प्रतिपादयता
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Moreover, by “तपसा देवा देवानग्र आयन्” (Through tapas the gods attained the gods in the beginning) and so forth, the text indicates that nyāsa, denoted by tapas, is the means to every fruit. It establishes that, as nyāsa depends on the Supreme Brahman both as its object and as its accomplisher, that very one denoted by tapas is the principal means. It prescribes its performance, offering the self as oblation to Nārāyaṇa qualified by Lakṣmī, denoted by deva, who manifests by his own resolve for protection, in such words as “प्रHमजं देवं हəवषा əवधेम” (Let us worship the first-born God with oblation). In order to confirm the particular means, having established that the word deva refers to the Lord qualified by Lakṣmī, it names her by the word indicating her being the presiding deity and bestower of śraddhā, which consists in great faith, the principal limb of nyāsa. It establishes in Lakṣmī, the Lord's principal qualifier, such properties relevant to being the means as agency in maintaining all worlds, unsurpassed divine play and desire for victory, omniscience, being the object of propitiation, possessing the pleasure arising from it, needing only resolve and the like as assistance, granting liberation, being denoted by all words, being the Lord's queen, manifesting by her own resolve, supporting the universe, being the locus of its dissolution, ruling all, possessing a form of unsurpassed radiance, and universal lordship. It prescribes tapas, which consists in nyāsa directed to Lakṣmī thus characterized, in the sequence:
+</details>
+
+<details><summary>मूलम्</summary>
+
+(ल.उ.दी) किञ्च "तपसा देवा देवानाम् अग्र आयन्" इत्य्-आदिना तपः-शब्द-वाच्य-न्यासस्य सर्व-फल-साधनत्वं सूचयन्न् एतस्य विषयत्वेन  
+निर्वर्तकत्वेन पर-ब्रह्माधीनतया तपः-शब्द-वाच्यस्य तस्यैव प्रधानोपायत्वं प्रतिपादयन् रक्षार्थं  
+स्व-सङ्कल्पाधीनाविर्भावं देव-शब्द-वाच्यं लक्ष्मी-विशिष्टं नारायणम् आत्म-हविष उद्दिश्य  
+तद्-अनुष्ठानं "प्रथम-जं देव हविषा विधेम" इत्य्-आदिना प्रतिपाद्य  
+विशेषोपायत्व-स्थिरीकरणाय लक्ष्मी-विशिष्टस्यैव देव-शब्द-वाच्यत्व-प्रतिपादन-पूर्वकं न्यास-प्रधानाङ्ग-भूत-महा-विश्वासाख्य-श्रद्धाभिमानित्व-तत्-प्रदायित्वादि-सूचक-तच्-छब्दाभिधानेन  
+सर्व-लोक-स्थित्यादि-कर्तृत्व-निरतिशय-भगवन्-महिषीत्व-क्रीडा-विजिगीषादिमत्त्व-सर्व-यज्ञ-समाराध्यत्व-तज्-जन्य-प्रीतिमत्त्व-स्व-सङ्कल्पादि-मात्र-सहायत्व-मोक्ष-प्रदत्व-सर्व-शब्द-वाच्यत्व-,  
+भगवत्-प्रधान-विशेषण-भूत-लक्ष्म्याः स्व-सङ्कल्पाधीनाविर्भावत्व-विश्वाधारत्व-जगल्-लय-स्थानत्व-सर्व-नियन्तृत्व-निरतिशय-दीप्ति-युक्त-विग्रहवत्त्व-सर्व-शेषित्व-रूपोपायत्वोपयुक्त-धर्मान् प्रतिपाद्य  
+तथाविध-लक्ष्मी-विषयक-न्यासाभिधानं तपः प्रतिपादयता
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > "श्रद्धया देवो देवत्वम् अश्नुते",
 > "श्रद्धा प्रतिष्ठा अस्य लोकस्य देवी",
@@ -3261,23 +11033,137 @@ Swami's taniyan is as follows—
 > "विश्वस्य भर्त्री जगतः प्रतिष्ठा [[तार श्रद्धा|तां श्रद्धां]] हविषा यजामहे",
 > "सा नो लोकम् अमृतं दधातु",
 > "ईशाना देवी भुवनस्य अधिपत्नी"
+</details>
 
-इति सन्दर्भेणास्य लक्ष्मी-प्रतिपादन-परत्वौचित्य-प्रतीतेर् न भूम्यादि-परत्वम्, न वा आत्म-गुण-मात्र-परत्वम्, हविर्-उद्देश्य-देवतात्वादीनाम् अनेकेषां चेतन-विशेष-धर्माणां बाधापत्तेः। 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+“श्रद्धिया देवो देवत्वमश्र्नुते” (Through Śraddhā the God attains godhood); “श्रद्धिा प्रɚतष्ठास्य लोकस्य देवी” (The Goddess Śraddhā is the foundation of this world); “सा नो जुषाणोप यज्ञमागात्” (May she, being pleased, come to our sacrifice); “कामवत्साऽमृतं दुहाना” (Milking immortality with desire as her calf); “श्रद्धिा देवी प्रHमजा ऋतस्य” (The Goddess Śraddhā, first-born of the truth); “əवश्वस्य भत्रर्गी जगतः प्रɚतष्ठा तां श्रद्धिा हəवषा यजामहे” (That Śraddhā, sustainer of the universe and foundation of the world, we worship with oblation); “सा नो लोकममृतं दधातु” (May she bestow upon us the immortal world);
+</details>
+
+<details><summary>मूलम्</summary>
+
+> "श्रद्धया देवो देवत्वम् अश्नुते",
+> "श्रद्धा प्रतिष्ठा अस्य लोकस्य देवी",
+> "सा नो जुषाणा उप यज्ञम् आगात्",
+> "कामवत्सा ऽमृतं दुहाना",
+> "श्रद्धा देवी प्रथम-जा ऋतस्य",
+> "विश्वस्य भर्त्री जगतः प्रतिष्ठा [[तार श्रद्धा|तां श्रद्धां]] हविषा यजामहे",
+> "सा नो लोकम् अमृतं दधातु",
+> "ईशाना देवी भुवनस्य अधिपत्नी"
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+इति सन्दर्भेणास्य लक्ष्मी-प्रतिपादन-परत्वौचित्य-प्रतीतेर् न भूम्यादि-परत्वम्, न वा आत्म-गुण-मात्र-परत्वम्, हविर्-उद्देश्य-देवतात्वादीनाम् अनेकेषां चेतन-विशेष-धर्माणां बाधापत्तेः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+“ईशिाना देवी भुवनस्याɚधपली” (The ruling Goddess, sovereign of the world [read अɚधपत्नी]). Since the propriety of its purport concerning Lakṣmī is understood from the sequence, it cannot refer to Bhū or the others, nor to merely a quality of the self: that would contradict numerous properties distinctive of a conscious being, such as being the deity to whom the oblation is offered.
+</details>
+
+<details><summary>मूलम्</summary>
+
+इति सन्दर्भेणास्य लक्ष्मी-प्रतिपादन-परत्वौचित्य-प्रतीतेर् न भूम्यादि-परत्वम्, न वा आत्म-गुण-मात्र-परत्वम्, हविर्-उद्देश्य-देवतात्वादीनाम् अनेकेषां चेतन-विशेष-धर्माणां बाधापत्तेः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अतः तपः-शब्देन न्यासस्याभिधानं "न्यासो इति ब्रह्मा,  
-ब्रह्मा हि परः, परो हि ब्रह्मा।  
-तानि वा एतान्य् अवराणि तपांसि न्यास एवात्यरेचयत्, तस्मान् न्यासम् एषां तपसाम् अतिरिक्तम् आहुः" इत्य्-आदौ पर-ब्रह्म-सामानाधिकरण्येन न्यासस्य सर्वातिशायित्व-प्रतिपादनेन,  
-तद्वत् "स्वयम्भू ब्रह्म परमं तपो यत्" इति पर-ब्रह्म-सामानाधिकरण्येन च सिद्ध्यति। 
+ब्रह्मा हि परः, परो हि ब्रह्मा।
 
-अत एव "वस्तुतस् तु" इत्य्-आदिकम् अपि निरस्तम्।  
+तानि वा एतान्य् अवराणि तपांसि न्यास एवात्यरेचयत्, तस्मान् न्यासम् एषां तपसाम् अतिरिक्तम् आहुः" इत्य्-आदौ पर-ब्रह्म-सामानाधिकरण्येन न्यासस्य सर्वातिशायित्व-प्रतिपादनेन,  
+तद्वत् "स्वयम्भू ब्रह्म परमं तपो यत्" इति पर-ब्रह्म-सामानाधिकरण्येन च सिद्ध्यति।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Thus the denotation of nyāsa by tapas is established through its declaration as surpassing all, in co-reference with the Supreme Brahman, in “न्यास इɚत ब्रह्मा, ब्रह्मा
+
+Brahman; Brahman is supreme; the supreme is Brahman. These other austerities are inferior; nyāsa alone surpassed them;
+</details>
+
+<details><summary>मूलम्</summary>
+
+अतः तपः-शब्देन न्यासस्याभिधानं "न्यासो इति ब्रह्मा,  
+ब्रह्मा हि परः, परो हि ब्रह्मा।
+
+तानि वा एतान्य् अवराणि तपांसि न्यास एवात्यरेचयत्, तस्मान् न्यासम् एषां तपसाम् अतिरिक्तम् आहुः" इत्य्-आदौ पर-ब्रह्म-सामानाधिकरण्येन न्यासस्य सर्वातिशायित्व-प्रतिपादनेन,  
+तद्वत् "स्वयम्भू ब्रह्म परमं तपो यत्" इति पर-ब्रह्म-सामानाधिकरण्येन च सिद्ध्यति।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अत एव "वस्तुतस् तु" इत्य्-आदिकम् अपि निरस्तम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+hence they declare nyāsa to be beyond these austerities), and similarly in “स्वयम्भु ब्रह्म परमं तपो यत्” (The self-existent Brahman which is supreme tapas), through co-reference with the Supreme Brahman.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अत एव "वस्तुतस् तु" इत्य्-आदिकम् अपि निरस्तम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 तपः-श्रद्धाद्य्-आत्म-गुण-प्राशस्त्यस्यापि प्रतीतेर् आत्म-गुण-प्राशस्त्यं प्रतिपाद्यत  
-इति तत्-परत्व-व्याख्यानस्याप्य् अविरोधात्। 
+इति तत्-परत्व-व्याख्यानस्याप्य् अविरोधात्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Thus the argument beginning 'In reality...' is refuted. There is no contradiction even with the explanation that the passage establishes the excellence of qualities of the self, for the excellence of those qualities is also apprehended through tapas and śraddhā.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तपः-श्रद्धाद्य्-आत्म-गुण-प्राशस्त्यस्यापि प्रतीतेर् आत्म-गुण-प्राशस्त्यं प्रतिपाद्यत  
+इति तत्-परत्व-व्याख्यानस्याप्य् अविरोधात्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 देवी-शब्दस्य लक्ष्म्य्-असाधारण्य-वाचकत्वं कोशाप्त-वाक्यानुरोधात् प्राग् एव प्रतिपादितम् इति श्रीसूक्तार्थ-प्रत्यभिज्ञयास्य काठक-वाक्यस्य लक्ष्मी-परत्वे न किञ्चिद्-बाधकम्। [[P182]]
+</details>
 
----
+<details><summary>सर्वाष् टीकाः</summary>
 
-(60.5) "तपसा देवा देवानामग्र आसन्" - इत्य्-आदौ तपस् ऎऩ्ऱ सॊल्लाल् तॆरिविक्कक्कप्पट्ट शरणागतियैप् पुगऴ्न्ददु, इन्द शरणागति यारिडम् सॆय्वदु ? ऎऩ्बदैक्काट्ट देव ऎऩ्ऱ सॊल्ले परमात्मावैयुम् कूऱुम् - आऩबडियाल् अवरे इदिल् प्रदाऩर् - ऎऩ्ऱु कूऱिऱ्ऱु. नम् यावरैयुम् पादुगाक्क ऎऩ्ऱे स्वयमाग सङ्कल्पत्ताल् आविर्बवित्त - तेवसप्तवाच्यऩै - लष्मीविशिष्ट नारायणऩैक् काट्टि, इन्द आत्मावागिय स्वादुवाऩ हविस् ऎम्बॆरुमाऩुक्कुम् पॆरिय पिराट्टियारुमागिय इरुवरुक्कुम् उरियदु ऎऩ्बदै "प्रथमजं देव हविषा विधेम" ऎऩ्ऱु काट्टियदु. लक्ष्मी-विष्टऩेदाऩ् प्रबत्तव्यऩ् = पिरबत्ति अनुष्टित्तदै स्वीकरिक्क वल्लवऩ् - ऎऩ्बदैक् काट्टि, इवऩैये देवः ऎऩ्ऱ सॊल्लाल् [[P183]] सॊल्लिक्काट्टि शरणागतियिऩ् ऐन्दु अङ्गङ्गळिल् मुक्यमाऩदाऩ महाविच्वासत्तैक् काट्ट श्रद्धा ऎऩ्ऱु च्रत्तैक्कु अबिमाऩिदेवदैयाऩ पॆरियबिराट्टियैक् काट्टियदु.
+<details><summary>GPT-6.2 Sol</summary>
+
+The distinctive denotation of Lakṣmī by devī has already been established in conformity with the lexicon and reliable statements. Accordingly, there is nothing preventing the reference of this Kāṭhaka statement to Lakṣmī through recognition of the meaning of the Śrīsūkta.
+</details>
+
+<details><summary>मूलम्</summary>
+
+देवी-शब्दस्य लक्ष्म्य्-असाधारण्य-वाचकत्वं कोशाप्त-वाक्यानुरोधात् प्राग् एव प्रतिपादितम् इति श्रीसूक्तार्थ-प्रत्यभिज्ञयास्य काठक-वाक्यस्य लक्ष्मी-परत्वे न किञ्चिद्-बाधकम्। [[P182]]
+</details>
+
+<details><summary>लक्ष्मी-कटाक्षम् (श्रीवत्साङ्काचार्यः)</summary>
+
+(ल.क) "तपसा देवा देवानामग्र आसन्" - इत्य्-आदौ तपस् ऎऩ्ऱ सॊल्लाल् तॆरिविक्कक्कप्पट्ट शरणागतियैप् पुगऴ्न्ददु, इन्द शरणागति यारिडम् सॆय्वदु ? ऎऩ्बदैक्काट्ट देव ऎऩ्ऱ सॊल्ले परमात्मावैयुम् कूऱुम् - आऩबडियाल् अवरे इदिल् प्रदाऩर् - ऎऩ्ऱु कूऱिऱ्ऱु. नम् यावरैयुम् पादुगाक्क ऎऩ्ऱे स्वयमाग सङ्कल्पत्ताल् आविर्बवित्त - तेवसप्तवाच्यऩै - लष्मीविशिष्ट नारायणऩैक् काट्टि, इन्द आत्मावागिय स्वादुवाऩ हविस् ऎम्बॆरुमाऩुक्कुम् पॆरिय पिराट्टियारुमागिय इरुवरुक्कुम् उरियदु ऎऩ्बदै "प्रथमजं देव हविषा विधेम" ऎऩ्ऱु काट्टियदु. लक्ष्मी-विष्टऩेदाऩ् प्रबत्तव्यऩ् = पिरबत्ति अनुष्टित्तदै स्वीकरिक्क वल्लवऩ् - ऎऩ्बदैक् काट्टि, इवऩैये देवः ऎऩ्ऱ सॊल्लाल् [[P183]] सॊल्लिक्काट्टि शरणागतियिऩ् ऐन्दु अङ्गङ्गळिल् मुक्यमाऩदाऩ महाविच्वासत्तैक् काट्ट श्रद्धा ऎऩ्ऱु च्रत्तैक्कु अबिमाऩिदेवदैयाऩ पॆरियबिराट्टियैक् काट्टियदु.
 
 इन्द लष्मि तेवियाऩवळ् - ऎल्ला उलगिऩ् इरुप्पुक्कुम् कारणमाऩवळ् - निरतिशयमाऩ विळैयाट्टु, ऎङ्गुम् ऎदिलुम् ऎप्पोदुम् ऎवरुक्कुम् तोल्विये इल्लाद निलैयै अरुळ्बवळ्, ऎल्ला यागङ्गळालुम् आरादिक्कक्कूडियवळ्, ऎन्द नल्ल कार्यम् नाम् सॆय्दालुम् अदाल् मगिऴ्वु अडैबवळ्, तऩ् सङ्कल्पम् ऒऩ्ऱालेये ऎल्ला सॆयल्गळैयुम् सॆय्दु वरुबवळ्, मोक्षमळिप्पवळ्, ऎन्द सॊल्लालुम् तॆरिविक्कप्पडुम् पॆरुमैयै उडैयवळ्, भगवन्नारायणऩुक्कु प्रदाऩ महिषियायिरुप्पवळ्, तऩ् सङ्कल्पत्तालेये - भगवाऩ् अवतारङ्गळैक् कॊळ्ळुम् पोदु तामुम् उडऩ् तोऩ्ऱुबवळ्, ऎल्ला उलगुक्कुम् आदारमाऩवळ्, सर्व जगत्तुम् कडैसियिल् इवळिडमे लयिक्किऱदु ऎऩप्पट्टवळ्, ऎल्लोरैयुम् कट्टुप्पडुत्तुबवळ्, इवरुडैय ऒळिक्कु निगराग वेऱॊरुवरुक्कु ऒळि इरुक्कादु - ऎऩ्ऱ पॆरुमैयै उडैयवळ्, पर-व्यूह-विबव-हार्द-अर्च्चादिगळाऩ ऐन्दु निलैगळिलुम् ऎम्बॆरुमाऩैप्पोऩ्ऱु तिरुमेऩियुडऩ् सेवै सादिप्पवळ्, ऎल्लाप् पॊरुट्कळुक्कुम् शेषिणीयायिरुप्पदु ऎऩ्बऩबोऩ्ऱ मोक्षाबायमाग इरुप्पदऱ्कुत्तेवैयाऩ ऎल्लाधर्मङ्गळुम् ऎम्बॆरुमाऩैप्पोऩ्ऱु निऱैन्दिरुप्पवळ् - ऎऩ्बदै विरिवागक्काट्टियदु.
 
@@ -3296,21 +11182,110 @@ Swami's taniyan is as follows—
 तपः, श्रद्धा, शुक्रम् पोऩ्ऱवै उयर्न्द निलैयैक् कूऱवन्ददु ऎऩ्बदिल् ऎङ्गळुक्कु करुत्तु वेऱुबाडिल्लै. केवलात्मगुणङ्गळुक्कु जगत्सृष्ट्यादि व्यापारङ्गळैच् सॆय्युम् तिऱमै किडैयादु. कुणङ्गळ् यावुम् कुणियाऩ धर्मिविशिष्टधर्मिवाचकम्.
 
 आगवे श्रीसूक्तार्त्तत्तै निऩैवुगूऱुम् सॊऱ्कळ् इङ्गु उळ्ळबडियाल् - इन्द काडगवाक्यम् लष्मियैये जगत्कारणमागक् कूऱुम्.
+</details>
 
----
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 (ल.उ.दी) भूसूक्त-स्थ-देवी-शब्दादेर् औपचारिकतया व्युत्पत्तेः  
-विश्वम्-भरत्वादेर् असङ्कुचितस्य भूम्याम् असम्भवोपपादनाच् च भूसूक्तार्थ-प्रत्यभिज्ञाया असम्भवाद् भूमि-परत्व-शङ्का नावकाशं लभते।  
-"अस्येशाना जगतो" इत्य् अस्या अभियुक्तैर् लक्ष्मी-परतया व्याख्यानात् "तथापि साधारणम् ईशितृत्वं श्री-श्रीशयोर् द्वौ च सदैक-शेषी" इत्य्-उदाहृत-प्रमाण-शतानुरोधात्।  
+विश्वम्-भरत्वादेर् असङ्कुचितस्य भूम्याम् असम्भवोपपादनाच् च भूसूक्तार्थ-प्रत्यभिज्ञाया असम्भवाद् भूमि-परत्व-शङ्का नावकाशं लभते।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Since devī and the other expressions in the Bhūsūkta have figurative derivations, and it has been demonstrated that bearing the universe in the unrestricted sense and the like are impossible in Bhū, the meaning of the Bhūsūkta cannot be recognized here, and the contrary suspicion has no scope.
+</details>
+
+<details><summary>मूलम्</summary>
+
+(ल.उ.दी) भूसूक्त-स्थ-देवी-शब्दादेर् औपचारिकतया व्युत्पत्तेः  
+विश्वम्-भरत्वादेर् असङ्कुचितस्य भूम्याम् असम्भवोपपादनाच् च भूसूक्तार्थ-प्रत्यभिज्ञाया असम्भवाद् भूमि-परत्व-शङ्का नावकाशं लभते।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+"अस्येशाना जगतो" इत्य् अस्या अभियुक्तैर् लक्ष्मी-परतया व्याख्यानात् "तथापि साधारणम् ईशितृत्वं श्री-श्रीशयोर् द्वौ च सदैक-शेषी" इत्य्-उदाहृत-प्रमाण-शतानुरोधात्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+The learned have interpreted “अस्येशिाना जगतः” (Mistress of this world) as referring to Lakṣmī, in accordance with authorities such as “तHाəप साधारणीमीɛशितृत्वं श्रीश्रीशियोद्वार्वै चि सदैकशिेषी” (Nevertheless lordship is common to Śrī and her Lord, the two always one master).
+</details>
+
+<details><summary>मूलम्</summary>
+
+"अस्येशाना जगतो" इत्य् अस्या अभियुक्तैर् लक्ष्मी-परतया व्याख्यानात् "तथापि साधारणम् ईशितृत्वं श्री-श्रीशयोर् द्वौ च सदैक-शेषी" इत्य्-उदाहृत-प्रमाण-शतानुरोधात्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 ईशानत्व-लिङ्गस्य लक्ष्मी-साधारण्य-सिद्धेः, तद्-विभूति-भूत-भूम्यादौ तच्-छ्रवणस्य लक्ष्मी-पर्यवसान-द्योतकतया  
-अन्यथा-सिद्धत्वाच् च न भूमि-साधारण्यम्। 
+अन्यथा-सिद्धत्वाच् च न भूमि-साधारण्यम्।
+</details>
 
-सर्वेशानत्व-सर्व-शेषित्व-सर्वाधारत्व-श्रद्धा-विभूतिकत्व-देव-देव-दिव्य-महिषीत्वादीनाम् अनेक-लिङ्गानां लक्ष्म्य्-असाधारणानाम् अस्मिन् प्रकरणे उपलम्भाद् अनुपलब्धिर् दूरोत्सारिता।  
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+The characteristic sign of sovereignty is established as distinctive of Lakṣmī; its occurrence concerning Bhū and the others, who are her manifestations, is explained as indicating ultimate reference to Lakṣmī. Hence it is not common to Bhū.
+</details>
+
+<details><summary>मूलम्</summary>
+
+ईशानत्व-लिङ्गस्य लक्ष्मी-साधारण्य-सिद्धेः, तद्-विभूति-भूत-भूम्यादौ तच्-छ्रवणस्य लक्ष्मी-पर्यवसान-द्योतकतया  
+अन्यथा-सिद्धत्वाच् च न भूमि-साधारण्यम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+सर्वेशानत्व-सर्व-शेषित्व-सर्वाधारत्व-श्रद्धा-विभूतिकत्व-देव-देव-दिव्य-महिषीत्वादीनाम् अनेक-लिङ्गानां लक्ष्म्य्-असाधारणानाम् अस्मिन् प्रकरणे उपलम्भाद् अनुपलब्धिर् दूरोत्सारिता।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+The many signs distinctive of Lakṣmī—universal rulership, universal lordship, universal support, having Śraddhā as her manifestation, being the queen of the God of gods and so on—are found in this context; the claim of their absence is far removed.
+</details>
+
+<details><summary>मूलम्</summary>
+
+सर्वेशानत्व-सर्व-शेषित्व-सर्वाधारत्व-श्रद्धा-विभूतिकत्व-देव-देव-दिव्य-महिषीत्वादीनाम् अनेक-लिङ्गानां लक्ष्म्य्-असाधारणानाम् अस्मिन् प्रकरणे उपलम्भाद् अनुपलब्धिर् दूरोत्सारिता।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 अन्यथा भूम्यादेः पुरुष-कारत्वस्याप्य् अनङ्गीकारात् 'अमृतं दुहाना', 'अमृतं दधातु' इत्य् अनयोः पुरुषकरण-व्यापार-मुखेन परम्परयापि मोक्ष-प्रदत्व-पर्यवसानासम्भवात् आनर्थक्यम् एव स्यात्। [[P187]]
+</details>
 
----
+<details><summary>सर्वाष् टीकाः</summary>
 
-(0.5) "अस्येशाना जगतो विष्णुपत्नी" ऎऩ्ऱ वाक्यम् औपचारिकवृत्त्या पूमिप्पिराट्टियैक् कूऱुम्. विश्वम्भरा ऎऩ्ऱ सॊल्लिऩ् पॊरुळैक् कॊण्डु आरायुम् पोदु ऎम्बॆरुमाऩिऩ् सक्तियाल्दाऩ् पूमियैक् कूऱुम्. पॆरिय पिराट्टियैक् कूऱुम् पोदु नेरागक् कूऱुम् - ऎऩ्बदै कीऴे विळक्कियुळ्ळोम्. आगवे ऎन्द कुऱ्ऱमुमिल्लै. "अस्येशाना जगतो विष्णुपत्नी" ऎऩ्ऱ श्रुतियैयुम् पूर्वाचार्यराऩ श्रीबट्टबरासरबादर् श्रीगुणरत्ऩगोसत्तिल् - (सु. 13) "श्रीरङ्गराजमहिषीम्" ऎऩ्ऱ सुलोकत्तिल् पॆरियबिराट्टियारैप् पऱ्ऱियदाग अरुळिच्चॆय्दबडियाल् पूर्वाचार्य श्रीसूक्तिक्कु विळक्कि श्रीबाञ्जरात्रग्रन्थङ्गळिलिरुन्दु विरोदमाग पूर्वबक्षि सॊऩ्ऩदु तगादु.
+<details><summary>GPT-6.2 Sol</summary>
+
+Otherwise, since even intercession is not accepted for Bhū and the others, 'milking immortality' and 'may she bestow immortality' could not ultimately refer to granting liberation even indirectly through intercession, and would be meaningless.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अन्यथा भूम्यादेः पुरुष-कारत्वस्याप्य् अनङ्गीकारात् 'अमृतं दुहाना', 'अमृतं दधातु' इत्य् अनयोः पुरुषकरण-व्यापार-मुखेन परम्परयापि मोक्ष-प्रदत्व-पर्यवसानासम्भवात् आनर्थक्यम् एव स्यात्। [[P187]]
+</details>
+
+<details><summary>लक्ष्मी-कटाक्षम् (श्रीवत्साङ्काचार्यः)</summary>
+
+(ल.क) "अस्येशाना जगतो विष्णुपत्नी" ऎऩ्ऱ वाक्यम् औपचारिकवृत्त्या पूमिप्पिराट्टियैक् कूऱुम्. विश्वम्भरा ऎऩ्ऱ सॊल्लिऩ् पॊरुळैक् कॊण्डु आरायुम् पोदु ऎम्बॆरुमाऩिऩ् सक्तियाल्दाऩ् पूमियैक् कूऱुम्. पॆरिय पिराट्टियैक् कूऱुम् पोदु नेरागक् कूऱुम् - ऎऩ्बदै कीऴे विळक्कियुळ्ळोम्. आगवे ऎन्द कुऱ्ऱमुमिल्लै. "अस्येशाना जगतो विष्णुपत्नी" ऎऩ्ऱ श्रुतियैयुम् पूर्वाचार्यराऩ श्रीबट्टबरासरबादर् श्रीगुणरत्ऩगोसत्तिल् - (सु. 13) "श्रीरङ्गराजमहिषीम्" ऎऩ्ऱ सुलोकत्तिल् पॆरियबिराट्टियारैप् पऱ्ऱियदाग अरुळिच्चॆय्दबडियाल् पूर्वाचार्य श्रीसूक्तिक्कु विळक्कि श्रीबाञ्जरात्रग्रन्थङ्गळिलिरुन्दु विरोदमाग पूर्वबक्षि सॊऩ्ऩदु तगादु.
 
 "तथाऽपि साधारणमीशितृत्वं श्रीश्रीशयोः" ऎऩ्ऱु ऎडुत्त वाक्यप्पडि पॆरिय पिराट्टिक्कुम् जगत्कारणत्वादिगळ् उण्डु ऎऩ एऱ्पडुगिऱदु. "ईशाना" ऎऩ्ऱु सॊल्लुम् पॆरियबिराट्टियैये मुख्यम् आगक् कूऱ वल्लदु. ऎल्लोरुक्कुम् तलैवियाय् इरुप्पदु, सर्वसेक्षित्वम्, सर्वादारत्वम्, च्रत्ता ऎऩ्बदै विबूदियाग उडैयनिलै, तेवदेवऩिऩ् तिव्यमहिषियाऩ निलै, इप्पडि अऩेगविदमाऩ अडैयाळङ्गळ् इप्प्रगरणत्तिल् इरुप्पदाल् – कट्टायम् इप्प्रगरणत्ताल् पॆरिय पिराट्टिये तॆरिविक्कप्पट्टवळ्. [[P188]]
 
@@ -3320,13 +11295,40 @@ Swami's taniyan is as follows—
 > निग्रहाद् वारणं काले, सन्धुक्षणम् अनुग्रहे॥" *(चतुश्श्लोकी २)*
 
 ऎऩ्ऱ सन्दुक्षणम् पूमिप्पिराट्टियुम् सॆय्गिऱाळ् ऎऩ्बदाग "प्रकृष्टगुणक श्रिया! वसुधया च सन्धुक्षितः प्रयुक्तकरुणोदधिः प्रशमय स्वशक्त्या स्वयम्" *(श्रीरङ्गराजस्तवे २.२४)*] [[P189]]
+</details>
 
----
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 (ल.उ.दी) यद् अपि "विष्णु-पत्नी" इत्य्-उक्त्या अन्य-नियाम्यत्व-प्रतीतेः स्वान्यान् इयम्यत्वे सति  
 सर्वेशानत्वस्य मोक्षोपायत्व-प्रयोजकत्वात् तद्-अभावाद् एव लक्ष्म्यास् तन्-निवृत्तिर् इत्य्-उक्तम्, तद् अनालोचन-रमणीयम्।  
 लाघवेन सर्वेशानत्वस्यैव तत्-प्रयोजकत्वौचित्यात्, अन्यथा मोक्षोपायत्वाभाव-साधकस्य स्वान्यान् इयम्यत्वे सति  
-सर्वेशानत्वाभाव-रूप-हेतोर् एव प्रबल-प्रमाण-विरोधेन कालात्ययापदिष्टता-पातात, 
+सर्वेशानत्वाभाव-रूप-हेतोर् एव प्रबल-प्रमाण-विरोधेन कालात्ययापदिष्टता-पातात,
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+The argument that, because 'wife of Viṣṇu' conveys subjection to another's control, and because universal lordship together with not being controlled by anyone other than oneself is what qualifies one to be the means of liberation, Lakṣmī cannot be that means, is attractive only without examination. For simplicity, universal lordship alone is properly the determining condition. Otherwise the proposed reason for establishing absence of being the means of liberation, namely the absence of universal lordship combined with freedom from another's control, would be contradicted by stronger evidence and thus be a reason advanced after its conclusion has been disproved.
+
+I bring forth the father at the summit of this universe; my birthplace is in the waters, within the ocean. I myself blow forth like the wind, bringing forth all worlds. [Read अस्य for अस्र्य.]
+
+The supreme nature of both Brahman and me consists of knowledge. The remainder, sovereignty, vigour and the other qualities, is an eternal property of knowledge. That disposition of mine towards producing the world is called power. My absence of fatigue while creating is held to be strength. The absence of obstruction when I desire [read इच्छन्त्याः for उचिन्त्याः] is my supreme sovereignty. My freedom from change even while being the material cause is vigour. My independence of auxiliary causes in accomplishing all effects is the sixth quality, which the knowers of reality call splendour. Thus these five qualities are held to be manifestations of knowledge [read मूतर्थयो for स्मूतर्थयो]. These two are spoken of as one on account of the relation of qualified and qualifier, and separately in the scriptures they are declared as the two causes of the world. No possessor of power is a cause without power, nor does any power subsist without its possessor. Taking account of the importance of each, those who have mastered the Tantras and Vedānta have represented the two divine beings, each as though individually the cause of the world. [Read तत्तिद्गौरवम् and तन्त्रवेदान्तपारगैः.]
+
+Because Lakṣmī's causality is established by these and numerous other authorities; because causality and the like are not clearly understood from the Bhūsūkta and similar texts; and because even if they were understood, everything other than Lakṣmī and Nārāyaṇa is established as their manifestation by passages such as “नान्योɽवंद्यते परम्” (Nothing exists beyond the two), so that causality and the like would ultimately belong to them alone, the objection beginning 'If Lakṣmī is the means of liberation...' and ending with the supposed consequence of accepting those properties in the entities described by the Bhūsūkta is refuted.
+</details>
+
+<details><summary>मूलम्</summary>
+
+(ल.उ.दी) यद् अपि "विष्णु-पत्नी" इत्य्-उक्त्या अन्य-नियाम्यत्व-प्रतीतेः स्वान्यान् इयम्यत्वे सति  
+सर्वेशानत्वस्य मोक्षोपायत्व-प्रयोजकत्वात् तद्-अभावाद् एव लक्ष्म्यास् तन्-निवृत्तिर् इत्य्-उक्तम्, तद् अनालोचन-रमणीयम्।  
+लाघवेन सर्वेशानत्वस्यैव तत्-प्रयोजकत्वौचित्यात्, अन्यथा मोक्षोपायत्वाभाव-साधकस्य स्वान्यान् इयम्यत्वे सति  
+सर्वेशानत्वाभाव-रूप-हेतोर् एव प्रबल-प्रमाण-विरोधेन कालात्ययापदिष्टता-पातात,
+</details>
+
+<details><summary>लक्ष्मी-कटाक्षम् (श्रीवत्साङ्काचार्यः)</summary>
 
 1) "अहं सुवे पितरम् अस्य मूर्धन् मम योनिर् अप्स्व् अन्तः समुद्रे"
 [नाऩ् इन्द सदुर्मुग प्रम्हावै - सिवऩुक्कुम् पितावै – पॆऱ्ऱॆडुत्तेऩ्. नाऩ् नीर्गळुक्कॆल्लाम् इरुप्पिडमाऩ कडलिल् तोऩ्ऱियवळ्.] [[P190]]
@@ -3387,39 +11389,265 @@ Swami's taniyan is as follows—
 इप्पडि अऩेगविडङ्गळिल् लक्ष्मियैयुम् जगत्कारणमागक् काट्टियबडियालुम्, पूसूक्तादिगळिल् पूम्यादिगळुक्कु जगत्कारणत्वम् स्पष्टमागत् तॆरियादबडियालुम् "नानयोर्विद्यते परम्" ऎऩ्ऱु परासर ब्रह्मर्षि मुडिवु सॆय्दबडि तिव्यदम्बदिगळाऩ लक्ष्मी-नारायणर् इरुवर् तविर मऱ्ऱैयोर् जगत्कारणमाग मुडियादु.
 
 इप्पडि नाम् (परगालस्वामि) काट्टियबडियाल् "किञ्च" ऎऩ्ऱु तॊडङ्गि पूर्वबक्षि सॊऩ्ऩदु अत्तऩैयुम् मऱुक्कप्पट्टदु.
+</details>
 
----
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 (ल.उ.दी) यद् अपि "किञ्च" इत्य्-आदिना ब्रह्म-लक्षणस्य जगत्-कारणत्वस्य तद्-अतिरिक्त-लक्ष्म्यां सत्त्वे  
 ऽतिव्याप्तिः, लक्ष्मी-विशिष्टस्य ब्रह्म-पद-वाच्यत्वेन परिहारश् च नोपपद्यते,  
 निस्समाभ्यधिकत्वादेर् अपि तत्-प्रवृत्ति-निमित्तान्तर्भावेन भगवतश् च लक्ष्मी-नियन्तृत्वेन तद्-अधिकत्वात् लक्ष्म्या ब्रह्म-पद-मुख्यत्वायोगात्, प्रत्युत तस्याः स्व-व्यतिरिक्त-नियाम्यत्वेन  
-अवरात्मकत्वात् तद्-अलक्ष्यत्वम् एव प्रकृत्यादिवद् इत्य् अभिहितम्।  
-तद् अपि न मनोहरम्। 
+अवरात्मकत्वात् तद्-अलक्ष्यत्वम् एव प्रकृत्यादिवद् इत्य् अभिहितम्। तद् अपि न मनोहरम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+The further argument was that the definition of Brahman, namely being the cause of the world, would overextend if it were present in Lakṣmī, who is distinct from Brahman; that the objection cannot be overcome by saying the Lord qualified by Lakṣmī is denoted by Brahman, because being without equal or superior is included among the relevant qualifications, and the Lord, being Lakṣmī's controller, is superior to her; that the primary application of the word Brahman to her is therefore impossible; and that, on the contrary, being controlled by another, she is an inferior self, and it is certain that she is not the thing defined, like prakṛti and the like. This too is unconvincing.
+</details>
+
+<details><summary>मूलम्</summary>
+
+(ल.उ.दी) यद् अपि "किञ्च" इत्य्-आदिना ब्रह्म-लक्षणस्य जगत्-कारणत्वस्य तद्-अतिरिक्त-लक्ष्म्यां सत्त्वे  
+ऽतिव्याप्तिः, लक्ष्मी-विशिष्टस्य ब्रह्म-पद-वाच्यत्वेन परिहारश् च नोपपद्यते,  
+निस्समाभ्यधिकत्वादेर् अपि तत्-प्रवृत्ति-निमित्तान्तर्भावेन भगवतश् च लक्ष्मी-नियन्तृत्वेन तद्-अधिकत्वात् लक्ष्म्या ब्रह्म-पद-मुख्यत्वायोगात्, प्रत्युत तस्याः स्व-व्यतिरिक्त-नियाम्यत्वेन  
+अवरात्मकत्वात् तद्-अलक्ष्यत्वम् एव प्रकृत्यादिवद् इत्य् अभिहितम्। तद् अपि न मनोहरम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 "सर्वत्र बृहत्त्व-गुण-योगेन हि ब्रह्म-शब्दः, बृहत्त्वं च स्वरूपेण गुणैश् च यत्रानवधिकातिशयं सो ऽस्य मुख्यार्थः" इति प्रपन्नस्य  
-स्वरूपतो गुणैश् च निरतिशय-बृहत्त्वस्य ब्रह्म-शब्द-प्रवृत्ति-निमित्तस्य "भगवन्-नारायणाभिमतानुरूप-स्वरूप-गुण-विभवैश्वर्य-शीलाद्य्-अनवधिक-महिम-महिषी" इति वेदार्थ-सङ्ग्रहे च भगवद्-भाष्यकारैः लक्ष्मी-निष्ठतया अभिहितत्वेन 
-
-> "येन भावेन भवति वासुदेवस् सनातनः।
+स्वरूपतो गुणैश् च निरतिशय-बृहत्त्वस्य ब्रह्म-शब्द-प्रवृत्ति-निमित्तस्य "भगवन्-नारायणाभिमतानुरूप-स्वरूप-गुण-विभवैश्वर्य-शीलाद्य्-अनवधिक-महिम-महिषी" इति वेदार्थ-सङ्ग्रहे च भगवद्-भाष्यकारैः लक्ष्मी-निष्ठतया अभिहितत्वेन  
+> "येन भावेन भवति वासुदेवस् सनातनः।  
 > भवद्-भावात्मकं ब्रह्म ततस् तच्-छास्त्रगं परम्॥
-> भवान् नारायणो देवो भावो लक्ष्मीर् अहम् परा।
-> लक्ष्मी-नारायणाख्यं तद् अतः ब्रह्म सनातनम्॥"
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+“सवर्थत्र बृहत्त्वगुणयोगेन əह ब्रह्मशिब्दः, बृहत्त्वं चि स्वरूपेण गुणैश्च यत्रानवɚधकाɚतशियं सोऽस्य मुख्योऽHर्थः” (The word Brahman everywhere applies through possession of greatness; that in which greatness in essential nature and qualities is of unlimited excellence is its primary meaning.) The ground of application of the word Brahman thus accepted is unsurpassed greatness in nature and qualities. In the Vedārthasaṅgraha, the venerable Bhāṣyakāra himself declares it to reside in Lakṣmī too: “भगवन्नारायणाɛभमानतुल्यरूपस्वरूपरूपगुणəवभवैश्वयर्थशिीलायनवɚधकमəहममəहषी” (The beloved queen of Bhagavān Nārāyaṇa, corresponding to him in nature, form, qualities, manifestations, sovereignty and gracious character, possessed of unlimited greatness [the opening compound is corrupt]). Furthermore, the word Brahman is applied to the Lord qualified by Lakṣmī in:
+</details>
+
+<details><summary>मूलम्</summary>
+
+"सर्वत्र बृहत्त्व-गुण-योगेन हि ब्रह्म-शब्दः, बृहत्त्वं च स्वरूपेण गुणैश् च यत्रानवधिकातिशयं सो ऽस्य मुख्यार्थः" इति प्रपन्नस्य  
+स्वरूपतो गुणैश् च निरतिशय-बृहत्त्वस्य ब्रह्म-शब्द-प्रवृत्ति-निमित्तस्य "भगवन्-नारायणाभिमतानुरूप-स्वरूप-गुण-विभवैश्वर्य-शीलाद्य्-अनवधिक-महिम-महिषी" इति वेदार्थ-सङ्ग्रहे च भगवद्-भाष्यकारैः लक्ष्मी-निष्ठतया अभिहितत्वेन  
+> "येन भावेन भवति वासुदेवस् सनातनः।  
+> भवद्-भावात्मकं ब्रह्म ततस् तच्-छास्त्रगं परम्॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+> भवान् नारायणो देवो भावो लक्ष्मीर् अहम् परा।  
+> लक्ष्मी-नारायणाख्यं तद् अतः ब्रह्म सनातनम्॥  
+"
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+The state through which the eternal Vāsudeva exists, consisting in your very being, is the supreme Brahman declared in scripture. You are the God Nārāyaṇa; I, the supreme Lakṣmī, am your being. Therefore that eternal Brahman is named Lakṣmī-Nārāyaṇa. [The first two lines are difficult; the interpretation follows the context.]
+</details>
+
+<details><summary>मूलम्</summary>
+
+> भवान् नारायणो देवो भावो लक्ष्मीर् अहम् परा।  
+> लक्ष्मी-नारायणाख्यं तद् अतः ब्रह्म सनातनम्॥  
+"
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 "ब्रह्मणि श्रीनिवासे" इति ब्रह्म-शब्दस्य लक्ष्मी-विशिष्टे प्रयोगेन  
 ब्रह्म-शब्द-वाच्यत्वस्य अनिवार्थत्वात्, निस्समाभ्यधिकस्य च "ह्रीश् च ते लक्ष्मीश् च पत्न्यौ", "अप्रमेयं हि तत् तेजो यस्य सा जनकात्मजा" इति श्रुत्य्-उपबृंहणाभ्याम् "ईष्टे कश्चिज् जगत इति यः पौरुषे सूक्त उक्तस् तं च त्वत्कं पतिम् अधिजगावूत्तरश् चानुवाकः", "वेदान्तास् तत्त्व-चिन्तां मुरभिद्-उरसि यत्-पाद-चिह्नस् तरन्ति", "अपाङ्गा भूयांसो यद्-उपरि परं ब्रह्म  
-तद् अभूत्", "कान्तस् ते पुरुषोत्तमः" इत्य्-आदि-तच्-छ्रुतद्य्-अर्थ-पर-पूर्वाचार्य-सूक्ति-पर्यालोचनेन लक्ष्मी-विशिष्ट-निष्ठत्वम् अकामेनाप्य् आदर्तव्यम्। 
+तद् अभूत्", "कान्तस् ते पुरुषोत्तमः" इत्य्-आदि-तच्-छ्रुतद्य्-अर्थ-पर-पूर्वाचार्य-सूक्ति-पर्यालोचनेन लक्ष्मी-विशिष्ट-निष्ठत्वम् अकामेनाप्य् आदर्तव्यम्।
+</details>
 
-अन्यथा लक्ष्मी-गुणातिशयस्य भगवद्-गुणातिशय-रूपोत्कृष्टावधिमत्त्वेन, "अनवधिकातिशयासंख्येय-कल्याण-गुण-गणाम्", "यस्यास् ते महिमानम् आत्मन इव त्वद्-वल्लभो ऽपि प्रभुर् नालं मातुम् इयत्तया निरवधिं नित्यानुकूलं स्वतः", "देवि त्वन्-महिमावधिर् न हरिणा नापि त्वया ज्ञायते", "स्वानुरूप-स्वरूप-रूप-गुण-विभवैश्वर्य-शीलाद्य्-अनवधिक-महिम-महिषी" इत्य्-आदिभिर् लक्ष्मी-स्वरूप-गुण-विभूत्य्-अतिशय-रूप-महिम्नो ऽनवधिकत्व-प्रतिपादनं विरुध्येत्।  
-न चैवं [[P193]]
+<details><summary>सर्वाष् टीकाः</summary>
 
-च भगवन्-नियाम्यत्वं न स्याद् इति वाच्यम्।  
-विशिष्टत्व-केवलत्व-रूपावच्छेदक-भेदेन निस्समाभ्यधिकत्व-सावधिकत्वयोर् अविरोधात्।  
+<details><summary>GPT-6.2 Sol</summary>
+
+And “ब्रह्माɜण श्रीəनवासे” (In Brahman, Śrīnivāsa [read ब्रह्मɜण]). Consequently her inclusion in the denotation of Brahman is unavoidable. Being without equal or superior must likewise be accepted as residing in the Lord qualified by Lakṣmī, on examination of the revelation and its amplification, “ह्रीश्र्व ते लक्ष्मीश्र्व पत्न्यौ” (Hrī and Lakṣmī are your wives) and “अप्रमेयं əह तत्तिेजो यस्य सा जनकात्मजा” (Immeasurable is the splendour of him whose wife is Janaka's daughter), and the earlier teachers' utterances expounding revelation:
+
+“इष्टे कɠश्र्वजगत इɚत यः पौरुषे सूüत उत्तिरस्तं चि त्वत्कं पɚतɚमधजगावत्तिरश्र्वानुवाकः” (He who, in the latter part of the Puruṣasūkta, is said to rule the world—the following anuvāka declares him to be your husband [reading uncertain]); “वेदान्तास्तत्त्वɚचिन्तां मुरɛभदुरɛस यत्पादɚचिह्नैस्तरɞन्त” (Through whose footprints upon the chest of the slayer of Mura the Vedāntas reach the conclusion of their inquiry into reality); “अपाङ्गा भूयांसो यदुपार परं ब्रह्म तद्भूत” (That supreme Brahman upon whom her abundant sidelong glances fall [passage corrupt]); “कान्तस्ते पुरुषोत्तिमः” (Your beloved is the Supreme Person).
+</details>
+
+<details><summary>मूलम्</summary>
+
+"ब्रह्मणि श्रीनिवासे" इति ब्रह्म-शब्दस्य लक्ष्मी-विशिष्टे प्रयोगेन  
+ब्रह्म-शब्द-वाच्यत्वस्य अनिवार्थत्वात्, निस्समाभ्यधिकस्य च "ह्रीश् च ते लक्ष्मीश् च पत्न्यौ", "अप्रमेयं हि तत् तेजो यस्य सा जनकात्मजा" इति श्रुत्य्-उपबृंहणाभ्याम् "ईष्टे कश्चिज् जगत इति यः पौरुषे सूक्त उक्तस् तं च त्वत्कं पतिम् अधिजगावूत्तरश् चानुवाकः", "वेदान्तास् तत्त्व-चिन्तां मुरभिद्-उरसि यत्-पाद-चिह्नस् तरन्ति", "अपाङ्गा भूयांसो यद्-उपरि परं ब्रह्म  
+तद् अभूत्", "कान्तस् ते पुरुषोत्तमः" इत्य्-आदि-तच्-छ्रुतद्य्-अर्थ-पर-पूर्वाचार्य-सूक्ति-पर्यालोचनेन लक्ष्मी-विशिष्ट-निष्ठत्वम् अकामेनाप्य् आदर्तव्यम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अन्यथा लक्ष्मी-गुणातिशयस्य भगवद्-गुणातिशय-रूपोत्कृष्टावधिमत्त्वेन, "अनवधिकातिशयासंख्येय-कल्याण-गुण-गणाम्", "यस्यास् ते महिमानम् आत्मन इव त्वद्-वल्लभो ऽपि प्रभुर् नालं मातुम् इयत्तया निरवधिं नित्यानुकूलं स्वतः", "देवि त्वन्-महिमावधिर् न हरिणा नापि त्वया ज्ञायते", "स्वानुरूप-स्वरूप-रूप-गुण-विभवैश्वर्य-शीलाद्य्-अनवधिक-महिम-महिषी" इत्य्-आदिभिर् लक्ष्मी-स्वरूप-गुण-विभूत्य्-अतिशय-रूप-महिम्नो ऽनवधिकत्व-प्रतिपादनं विरुध्येत्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Otherwise, the excellence of Lakṣmī's qualities would have the excellence of the Lord's qualities as its upper limit, contradicting the declarations of the limitlessness of her greatness, consisting in excellence of nature, qualities and manifestations:
+
+“अनवɚधकाɚतशियासंख्येय-कल्याणगुणगणाम्” (Possessing innumerable auspicious qualities of unlimited excellence); “यस्यास्ते मəहमानमात्मन इव त्वद्वल्लभोऽəप प्रभुनार्थलम मातुɚमत्तिया əनरवɦधं əनत्यानुकूलं स्वतः” (Even your beloved Lord cannot measure your unlimited, intrinsically favourable greatness, any more than his own [reading corrupt]); “देəव तन्मəहमानवɦधं हɗरणा नाəप त्वया ज्ञायते” (O Goddess, the limit of that greatness is known neither by Hari nor by you); and “स्वानुरूपस्वरूपरूपगुणəवभवैश्वयर्थशिीलायनवɚधकमəहममəहषी” (His queen corresponding to himself in nature, form, qualities, manifestations, sovereignty and gracious character, of unlimited greatness).
+</details>
+
+<details><summary>मूलम्</summary>
+
+अन्यथा लक्ष्मी-गुणातिशयस्य भगवद्-गुणातिशय-रूपोत्कृष्टावधिमत्त्वेन, "अनवधिकातिशयासंख्येय-कल्याण-गुण-गणाम्", "यस्यास् ते महिमानम् आत्मन इव त्वद्-वल्लभो ऽपि प्रभुर् नालं मातुम् इयत्तया निरवधिं नित्यानुकूलं स्वतः", "देवि त्वन्-महिमावधिर् न हरिणा नापि त्वया ज्ञायते", "स्वानुरूप-स्वरूप-रूप-गुण-विभवैश्वर्य-शीलाद्य्-अनवधिक-महिम-महिषी" इत्य्-आदिभिर् लक्ष्मी-स्वरूप-गुण-विभूत्य्-अतिशय-रूप-महिम्नो ऽनवधिकत्व-प्रतिपादनं विरुध्येत्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+न चैवं [[P193]] च भगवन्-नियाम्यत्वं न स्याद् इति वाच्यम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Nor does this imply that she is not controlled by the Lord.
+</details>
+
+<details><summary>मूलम्</summary>
+
+न चैवं [[P193]] च भगवन्-नियाम्यत्वं न स्याद् इति वाच्यम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+विशिष्टत्व-केवलत्व-रूपावच्छेदक-भेदेन निस्समाभ्यधिकत्व-सावधिकत्वयोर् अविरोधात्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Being without equal or superior and having a limit are not contradictory when their delimiters differ, namely the qualified whole and the bare essential nature.
+</details>
+
+<details><summary>मूलम्</summary>
+
+विशिष्टत्व-केवलत्व-रूपावच्छेदक-भेदेन निस्समाभ्यधिकत्व-सावधिकत्वयोर् अविरोधात्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 अवरात्मत्वे स्व-व्यतिरिक्त-नियाम्यत्वं  
 न प्रयोजकम्, किन्त्व् अणु-चेतनत्वादिकम्, अन्यथा वाल्लभ्येन लक्ष्मी-नियाम्ये  
-भगवत्य् अवरात्मत्व-प्रसङ्गः।  
-किञ्च, "ईश्वरी सर्व-भूतानां ताम् इहोपह्वये श्रियम्", "अस्येशाना जगतो विष्णु-पत्नी", "ईशाना देवी भुवनस्य अधिपत्नी" इत्य्-आदिभिर् ईश्वरत्वावगमात् तद्-विरोधाद् अवरात्मत्वं बाधितम्।  
-न चेश्वरीम् इत्य्-अत्र "पुंयोगाद् आख्यायाम्" इति स्त्री-प्रत्ययाद् ईश्वर-स्त्रीत्व-मात्रं प्रतीयत इति सर्व-भूतानाम् इत्य् अस्य [[आनन्वयापत्तिः|अनन्वयापत्तिः]]।  
-न चालुक्-समासेन निर्वाहो युज्यते, सर्व-भूतानाम् ईश्वरीम् इति श्रवणाभावात् स्त्री-प्रत्ययस्य बाहु-लकतयाप्य् उपपत्तेः।  
+भगवत्य् अवरात्मत्व-प्रसङ्गः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Nor is subjection to another the determining condition of being an inferior self. Rather, it is being an atomic conscious entity and the like [read अणुचिेतनत्वाɘदकम् for उपचिेतनत्वाɘदकम्]. Otherwise the Lord, controlled by Lakṣmī through love, would himself be an inferior self.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अवरात्मत्वे स्व-व्यतिरिक्त-नियाम्यत्वं  
+न प्रयोजकम्, किन्त्व् अणु-चेतनत्वादिकम्, अन्यथा वाल्लभ्येन लक्ष्मी-नियाम्ये  
+भगवत्य् अवरात्मत्व-प्रसङ्गः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+किञ्च, "ईश्वरी सर्व-भूतानां ताम् इहोपह्वये श्रियम्", "अस्येशाना जगतो विष्णु-पत्नी", "ईशाना देवी भुवनस्य अधिपत्नी" इत्य्-आदिभिर् ईश्वरत्वावगमात् तद्-विरोधाद् अवरात्मत्वं बाधितम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Moreover, her lordship is known from “ईश्वरी सवर्थभूतानां ताɚमहोपह्वये ɛश्रयम्” (I invoke
+</details>
+
+<details><summary>मूलम्</summary>
+
+किञ्च, "ईश्वरी सर्व-भूतानां ताम् इहोपह्वये श्रियम्", "अस्येशाना जगतो विष्णु-पत्नी", "ईशाना देवी भुवनस्य अधिपत्नी" इत्य्-आदिभिर् ईश्वरत्वावगमात् तद्-विरोधाद् अवरात्मत्वं बाधितम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+न चेश्वरीम् इत्य्-अत्र "पुंयोगाद् आख्यायाम्" इति स्त्री-प्रत्ययाद् ईश्वर-स्त्रीत्व-मात्रं प्रतीयत इति सर्व-भूतानाम् इत्य् अस्य [[आनन्वयापत्तिः|अनन्वयापत्तिः]]।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+here Śrī, mistress of all beings), “अस्येशिाना जगतो əवष्णुपत्नी” (Mistress of this world, wife of Viṣṇu) and “ईशिाना देवी भुवनस्याɚधपली” (The ruling Goddess, sovereign of the world [read अɚधपत्नी]); therefore her being an inferior self is contradicted.
+</details>
+
+<details><summary>मूलम्</summary>
+
+न चेश्वरीम् इत्य्-अत्र "पुंयोगाद् आख्यायाम्" इति स्त्री-प्रत्ययाद् ईश्वर-स्त्रीत्व-मात्रं प्रतीयत इति सर्व-भूतानाम् इत्य् अस्य [[आनन्वयापत्तिः|अनन्वयापत्तिः]]।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+न चालुक्-समासेन निर्वाहो युज्यते, सर्व-भूतानाम् ईश्वरीम् इति श्रवणाभावात् स्त्री-प्रत्ययस्य बाहु-लकतयाप्य् उपपत्तेः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Nor does īśvarī merely mean the wife of a lord on the basis of the feminine suffix prescribed by “पुंयोगादारव्यायाम्” (For a designation arising through association with a male [read आख्यायाम्]).
+</details>
+
+<details><summary>मूलम्</summary>
+
+न चालुक्-समासेन निर्वाहो युज्यते, सर्व-भूतानाम् ईश्वरीम् इति श्रवणाभावात् स्त्री-प्रत्ययस्य बाहु-लकतयाप्य् उपपत्तेः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 तस्माद् विशिष्टत्वाकारेण लक्ष्म्याः ब्रह्म-शब्द-मुख्यार्थत्वम् एव, न गौणत्वम् इति, न ब्रह्म-लक्षणस्य जगत्-कारणत्वस्यातिव्याप्ति-शङ्कावकाशः। [[P194]]
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Then the words 'of all beings' could not be connected. Nor can this be accounted for by a compound retaining the case ending, since the expression is not heard as such a compound. The feminine suffix may also be explained by the latitude of grammatical usage. Accordingly Lakṣmī, as included in the qualified whole, belongs to the primary meaning of Brahman, not to its figurative meaning. There is no scope for suspecting overextension of the definition of Brahman as the cause of the world.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तस्माद् विशिष्टत्वाकारेण लक्ष्म्याः ब्रह्म-शब्द-मुख्यार्थत्वम् एव, न गौणत्वम् इति, न ब्रह्म-लक्षणस्य जगत्-कारणत्वस्यातिव्याप्ति-शङ्कावकाशः। [[P194]]
+</details>
+
+<details><summary>लक्ष्मी-कटाक्षम् (श्रीवत्साङ्काचार्यः)</summary>
 
 (ल.क) मेलुम् 'किञ्च' ऎऩ्ऱु तॊडङ्गि – “परम्बॊरुळुक्कु लक्षणम् जगत्तुक्कुक् कारणमाय् अमैवदु. अदै लक्ष्मिक्कुम् सॊऩ्ऩाल् प्रम्ह लक्षणत्तुक्कु अदिव्याप्ति वरुम्. मेलुम्, लष्मीयैयुम् - परम्बॊरुळ् कट्टुप्पडुत्तुवदाल् पिराट्टियैविड भगवाऩ् मेलाऩवर् ऎऩ्बदु तॆरिय वरुवदाल् - पिराट्टिक्कु ब्रह्म ऎऩ्ऱ सॊल्लाल् मुक्यमाय् कूऱुम् निलै कूडादादलाल् मूलप्रकृति ऎऩ्बदु उलगु पडैक्क कारणमायिऩुम्, अदु स्वतन्त्रमाय् इल्लादबडियाल् - तदलक्ष्यत्वम् ऎप्पडि आगुमो, अप्पडिये इङ्गुम् आगुमे ऎऩ्बदु पूर्वबक्षिगळिऩ् केळ्वि.
 
@@ -3486,27 +11714,107 @@ Swami's taniyan is as follows—
 वाल्लप्यत्ताल् पिराट्टि ऎम्बॆरुमाऩिडम् अवऩैयुम् नियमिक्कुम् निलैबोल् – सिल नेरम् इरुक्कुम्, इदऩाल् ऎम्बॆरुमाऩुक्कु परतन्त्रत्वमिल्लै. इऩि ईश्वरीम् ऎऩ्ऱु उळ्ळबोदु ईश्वरस्य स्त्री ऎऩ्ऱु पॊरुळ् कॊण्डु "पुंयोगादाख्यायाम्" ऎऩ्ऱ सूत्रत्ताल् ङीप् प्रत्ययम् इङ्गु वन्ददाग तोऩ्ऱुगिऱदे. इप्पडि इरुक्क सर्वलोकनियन्द्री ऎऩ्बदु ऎप्पडि किडैक्कुम्? ऎऩ्बदु ऒरु प्रबलमाऩ केळ्वि.
 
 इदऱ्कु पदिल्: इप्पडिक् कॊण्डाल् सर्वभूतानाम् ऎऩ्बदै ऎङ्गे अन्वयिप्पदु? आगवे सर्वबूदङ्गळुक्कुम् इवळे ईश्वरी ऎऩ्बदे श्रुतिक्कु तिरुवुळ्ळम् ऎऩ एऱ्पडुगिऱदु. सर्वभूतानाम् ऎऩ्ऱबोदु षष्टीबहुवसऩत्तुक्कु अलुक समासम् कॊळ्वोमे ऎऩ्ऩवुम् मुडियादु. नीङ्गळ् कूऱियबडि इङ्गु अलुक्समासम् वरवेण्डुमाऩाल् - सर्वभूतानामीश्वरीम् ऎऩ्ऱु इरुन्दिरुक्क वेण्डुम्. अप्पडियिल्लैये. स्त्री [[P200]] प्रत्ययमाऩदु बाहुलकत्वात् बाहुलकं प्रकृतेः तनुदृष्टेः प्रायसमुच्चयनादपि तेषाम्, प्रायसमुच्चयनात्. श्रुतियिल् इरुप्पदऱ्कु उळ्ळबडि पॊरुळ् कॊळ्वदे वैयागरणर् कैयाण्ड मुऱै. नामाग इष्टत्तुक्कु विळैयाडक्कूडादु. आगवे जगत्कारणत्वम् ब्रह्मलक्षणम् ऎऩ्बदु लक्ष्मियिडमुम् पॊरुन्दुम्. ऒरु कुऱ्ऱमुमिल्लै.
+</details>
 
----
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 (ल.उ.दी) ननु यदि लक्ष्म्यास् सर्व-नियामकत्वेन भगवन्-नियामकत्वम् अपि अभ्युपगम्येत,  
 तर्ह्य् उभयोस् सर्व-नियामकत्वेन परस्पर-नियामकत्वेन चेश्वर-द्वित्वापत्तिः,  
 उभयोर् अपि परस्पर-नियाम्यत्वेन निस्समाभ्यधिकत्वस्य अभावाद् उभयोर् अप्य् अनीश्वरत्वापत्तिश् च, पति-पत्नी-भावानुपपत्तिश् च स्याद् इति चेत्, “क्षरात्मानावीशते देव एकः” इति श्रुत्या  
 ईश्वरैक्यावगमेन तद् विरुद्धम् ईश्वर-द्वित्वम् इति ह्य् ईश्वर-द्वित्वम् आपादयतो ऽभिप्रायः, स चानुपपन्नः,  
-देव-शब्दस्य “श्रद्धया देवो देवत्वम् अश्नुते” इति श्रुत्य्-अन्तरानुसारेण च लक्ष्मी-विशिष्ट-भगवद्-वाचकतया तत्-समानाधिकरणैक-शब्दस्य विशिष्टैक्य-परतया विशिष्ट-व्यतिरिक्ते ईश्वरत्वव्यवच्छेदकत्वाद्-विशिष्टस्येश्वरत्वाङ्गीकारे विरोधाभावात्।  
-अन्यथा लक्ष्म्यैश्वर्य-प्रतिपादक-पूर्वोक्त-प्रमाण-सम्प्रदाय-विरोधो दुर्निवारस् स्यात्। 
+देव-शब्दस्य “श्रद्धया देवो देवत्वम् अश्नुते” इति श्रुत्य्-अन्तरानुसारेण च लक्ष्मी-विशिष्ट-भगवद्-वाचकतया तत्-समानाधिकरणैक-शब्दस्य विशिष्टैक्य-परतया विशिष्ट-व्यतिरिक्ते ईश्वरत्वव्यवच्छेदकत्वाद्-विशिष्टस्येश्वरत्वाङ्गीकारे विरोधाभावात्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+If it is objected that accepting Lakṣmī's universal control would also make her the controller of the Lord, and that the two would thus be two Lords through universal and mutual control, and since neither would be without equal or superior owing to mutual subjection neither would be Lord, and that the relation of husband and wife would become impossible, we reply as follows. The intention behind alleging two Lords is that this contradicts the unity of the Lord known from “क्षरात्मानावीशिते देव एकः” (One God rules the perishable and the self). That is untenable: according to the other scriptural passage “श्रद्धिया देवो देवत्वमश्र्नुते” (Through Śraddhā the God attains godhood), deva denotes the Lord qualified by Lakṣmī, and eka in co-reference with it refers to the unity of the qualified whole, excluding any Lord other than it. There is no contradiction in accepting the two persons of that qualified Lord [the compound əवɛशिष्टेश्वरद्वयत्व is interpreted in light of the unity asserted]. Otherwise contradiction with the previously cited authorities and tradition establishing Lakṣmī's sovereignty would be unavoidable.
+
+Nor does being the controller of all entail controlling the Lord. In “सवर्थस्य वशिी सवर्थस्येशिानः” (Controller of all, ruler of all), the word all, in accordance with such authorities as “प्रधानपुरुषेश्वरः” (Lord of primordial matter and conscious selves), “क्षरात्मानावीशिते देव एकः” (One God rules the perishable and the self), and “उतामृतत्त्वस्येशिानः” (And ruler of immortality), and in accordance with semantic fitness, denotes everything other than the locus of the lordship predicated, and does not include the Lord himself.
+</details>
+
+<details><summary>मूलम्</summary>
+
+(ल.उ.दी) ननु यदि लक्ष्म्यास् सर्व-नियामकत्वेन भगवन्-नियामकत्वम् अपि अभ्युपगम्येत,  
+तर्ह्य् उभयोस् सर्व-नियामकत्वेन परस्पर-नियामकत्वेन चेश्वर-द्वित्वापत्तिः,  
+उभयोर् अपि परस्पर-नियाम्यत्वेन निस्समाभ्यधिकत्वस्य अभावाद् उभयोर् अप्य् अनीश्वरत्वापत्तिश् च, पति-पत्नी-भावानुपपत्तिश् च स्याद् इति चेत्, “क्षरात्मानावीशते देव एकः” इति श्रुत्या  
+ईश्वरैक्यावगमेन तद् विरुद्धम् ईश्वर-द्वित्वम् इति ह्य् ईश्वर-द्वित्वम् आपादयतो ऽभिप्रायः, स चानुपपन्नः,  
+देव-शब्दस्य “श्रद्धया देवो देवत्वम् अश्नुते” इति श्रुत्य्-अन्तरानुसारेण च लक्ष्मी-विशिष्ट-भगवद्-वाचकतया तत्-समानाधिकरणैक-शब्दस्य विशिष्टैक्य-परतया विशिष्ट-व्यतिरिक्ते ईश्वरत्वव्यवच्छेदकत्वाद्-विशिष्टस्येश्वरत्वाङ्गीकारे विरोधाभावात्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अन्यथा लक्ष्म्यैश्वर्य-प्रतिपादक-पूर्वोक्त-प्रमाण-सम्प्रदाय-विरोधो दुर्निवारस् स्यात्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Nor does it follow that the Lord ceases to be possessed of Lakṣmī, since accepting his lordship as determined by Lakṣmī, according to “ह्रीश्र्व ते लक्ष्मीश्र्व पत्न्यौ” (Hrī and Lakṣmī are your wives), is not contradictory.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अन्यथा लक्ष्म्यैश्वर्य-प्रतिपादक-पूर्वोक्त-प्रमाण-सम्प्रदाय-विरोधो दुर्निवारस् स्यात्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न च सर्व-नियामकत्वं भगवन्-नियामकत्वापादकम् “सर्वस्य वशी  
 सर्वस्येशानः” इत्य्-अत्र सर्व-शब्दस्य “प्रधान-पुरुषेश्वरः”, “क्षरात्मानावीशते देव एकः”, “उतामृतत्त्वस्येशानः[^201_1]”  
 इत्यादि-प्रमाणानुसारेण योग्यतया च विधीयमानेश्वरत्वाधिकरण-व्यतिरिक्त-कृत्स्न-परतया  
-भगवत्-सङ्ग्राहकत्वाभावात्। 
+भगवत्-सङ्ग्राहकत्वाभावात्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Even on the view accepting intercession alone, if Śrī's ability to control the Lord through love is not accepted, intercession cannot be established [negative supplied to restore the reasoning]. Thus his subjection to her control must be admitted. If such subjection precluded being without equal or superior, the consequent loss of his lordship would be unavoidable.
+</details>
+
+<details><summary>मूलम्</summary>
+
+न च सर्व-नियामकत्वं भगवन्-नियामकत्वापादकम् “सर्वस्य वशी  
+सर्वस्येशानः” इत्य्-अत्र सर्व-शब्दस्य “प्रधान-पुरुषेश्वरः”, “क्षरात्मानावीशते देव एकः”, “उतामृतत्त्वस्येशानः[^201_1]”  
+इत्यादि-प्रमाणानुसारेण योग्यतया च विधीयमानेश्वरत्वाधिकरण-व्यतिरिक्त-कृत्स्न-परतया  
+भगवत्-सङ्ग्राहकत्वाभावात्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न चैवं भगवतो लक्ष्मीशत्त्वाभाव-प्रसङ्गः, “ह्रीश् च ते लक्ष्मीश् च पत्न्यौ” इति लक्ष्मी-निरूपितेश्वरत्वाङ्गीकारे  
 विरोधाभावात्, पुरुष-कारत्व-मात्राङ्गीकार-पक्षे ऽपि श्रियो वाल्लभ्येन भगवन्-नियामकत्वाङ्गीकारेण भगवति निस्समाभ्यधिकत्वाभाव-प्रयोजकत्वे  
 तन्-नियाम्यत्वावश्यं-भावेन तस्य निस्समाभ्यधिकत्वाभाव- [[P201]]  
 प्रयुक्तान् ईश्वरत्वापत्तेर् दुर्वारत्वात्।
+</details>
 
----
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Suppose it is said: by “अनन्या राघवेणाहं भास्करेण प्रभा यHा” (I am inseparable from Rāghava, as radiance from the sun) and “अनन्या əह मया सीता” (Sītā is indeed inseparable from me), Lakṣmī's non-otherness from the Lord is taught. This cannot be identity of essential nature, because that would contradict numerous authorities establishing difference; nor merely inseparability (apṛthaksiddhi), for this is established by many authorities as common to all conscious and unconscious entities [read सवर्थɚचिदɚचित्], and there would be no point in specifically prescribing it as a distinctive property. Therefore the non-otherness predicated of her indicates the absence of defects consequent upon otherness. Thus even though the Lord is controlled by Lakṣmī through love, there are no defects consequent upon being controlled by another.
+</details>
+
+<details><summary>मूलम्</summary>
+
+न चैवं भगवतो लक्ष्मीशत्त्वाभाव-प्रसङ्गः, “ह्रीश् च ते लक्ष्मीश् च पत्न्यौ” इति लक्ष्मी-निरूपितेश्वरत्वाङ्गीकारे  
+विरोधाभावात्, पुरुष-कारत्व-मात्राङ्गीकार-पक्षे ऽपि श्रियो वाल्लभ्येन भगवन्-नियामकत्वाङ्गीकारेण भगवति निस्समाभ्यधिकत्वाभाव-प्रयोजकत्वे  
+तन्-नियाम्यत्वावश्यं-भावेन तस्य निस्समाभ्यधिकत्वाभाव- [[P201]]  
+प्रयुक्तान् ईश्वरत्वापत्तेर् दुर्वारत्वात्।
+</details>
+
+<details><summary>लक्ष्मी-कटाक्षम् (श्रीवत्साङ्काचार्यः)</summary>
 
 (ल.क) केळ्विः ऎल्लोरैयुम् कट्टुप्पडुत्तुमवळ् पॆरियबिराट्टियार् ऎऩ्ऱु कॊण्डु इप्पडि कूऱमुऱ्पट्टाल् भगवाऩै नियमिप्पदुम् पिराट्टिक्कु एऱ्कवेण्डि वरुम्. इवळुक्कु नियामकऩ् भगवाऩ् ऎऩ्बदै ऎल्लोरुम् ऒप्पिऩोम्. इप्पोदु इरुवरुक्कुम् इरुवरुम् नियामकर्गळ् ऎऩ्ऱु एऱ्पडुगिऱबडियाल् उलगिऱ्कु इरण्डु ईश्वरर्गळ् ऎऩ्ऱु ऒप्पियदागुम्. विनिगमऩा विरहेण - इरुवरुमे उलगिऱ्कु तलैवरिल्लै ऎऩ्ऱुम् कूऱ वेण्डिवरुम्. पदि-पत्ऩिबावमुम् ऒप्पियदाग आगादु. "क्षरात्मानाव ईशते देव एकः" (क्षरम् ऎऩ्ऩप्पट्ट मूलप्रकृत्यादिगळैयुम्, जीवरासिगळुक्कुम् तलैवराय् इरुन्दु नडत्तिक्कॊण्डु पोगुमवर् वासुदेवऩाऩ परमात्मा ऒरुवरे) ऎऩ्बऩ पोऩ्ऱ प्रमाणङ्गळुक्कु विरोदमुम् वरुमे?
 
@@ -3515,8 +11823,6 @@ Swami's taniyan is as follows—
 भगवत् स्वरूपनिरूपकमागऩ धर्मङ्गळ् सत्यत्व-ज्ञानत्व-अनन्तत्व-अमलत्व-आनन्दत्वादिकळ्. इवै मट्टिलुम् इल्लै, इवैगळ् प्रदाऩमाऩदु. इदै - "स्वरूपनिरूपकधर्मङ्गळ् सर्वविद्यैगळिलुम् वरुगिऱगणक्किले - अवऱ्ऱिल् प्रदाऩमाऩ इन्द विशेषणमुम् सर्वविद्यैगळिलुम् अनुसन्धेयम्। इदु ताऩ् देवतान्तरव्यावृत्तियैयुम् पण्णिक्कॊण्डु सर्वातिशायियाऩ स्वतन्त्रस्वरूपत्तुक्कु निरूपकम्" ऎऩ्ऱु मूलमन्त्रादिगारत्तिल् श्रीस्वामि देशिकऩ् अरुळियदै इङ्गु अनुसन्दिप्पदु.
 
 इप्पडि पॆरियबिराट्टियारुक्कु शास्त्रङ्गळाल् तॆरिविक्कक्कप्पट्ट पॆरुमैगळै ऒप्पाविडिल् प्रमाणविरोदत्तुडऩ् – सम्ब्रदायविरोदमुम् वरुम्.
-
----
 
 [^201_1]: पुरुष-सूक्ते
 
@@ -3535,22 +11841,79 @@ Swami's taniyan is as follows—
 > "अनन्या हि मया सीता भास्करेण प्रभा यथा"
 
 [ऎऩ्ऩैविट्टुप् पिरिक्कमुडियादबडि ऒत्तक्करुत्तुडैयवळ् सीदै – इदु श्रीरामबिराऩिऩ् तिरुवाक्कु] ऎऩ्बऩ पोऩ्ऱवऱ्ऱाल् तॆरिविक्कप्पट्ट अनन्यत्वम् ऎऩ्बदु - स्वरूपैक्यमिल्लै. अप्पडिगॊण्डाल्, पिराट्टियैयुम् पॆरुमाळैयुम् वॆव्वेऱागत् तॆरिविक्कुम् पलप्रमाणङ्गळ् विरोदिक्कुम्. अपृथक्सिद्धत्वम् ऒरुवरिऩ्ऱि मऱ्ऱॊरुवरिल्लै ऎऩ्गिऱ निलैयुमिल्लै. नम् [[P204]] सिद्धान्तत्तिल् भगवाऩैविड अपृथक्सिद्धः ऎऩ्बदै सर्वविदमाऩ सचेतनासचेतनङ्गळुक्कुम् साधारणमाग ऒप्पियुळ्ळोमे. आगवे पिराट्टियै अनन्यत्वम् ऎऩ्ऱदु - "अन्यत्वप्रयुक्ताः दोषाः न भवन्ति" वॆव्वेऱु (माऱुबट्ट) करुत्तुक्कळै उडैयवर्गळ् ऎऩ्ऱाल् एऱ्पडुम् कुऱ्ऱमिल्लादबडि ऒत्तक्करुत्तुळ्ळवर्गळ् ऎऩ्ऱे कॊळ्ळवेण्डुम्. इप्पडि सिद्धान्तमाऩबडियाल् - पिराट्टि तऩदु वाल्लप्यातिशयत्ताल् भगवाऩै नियमिक्क नेरुम् सन्दर्बङ्गळिलुम् "अन्यनियाम्यत्वप्रयुक्तदोषः न भवति" ऎऩ्ऱे करुत्तु.
+</details>
 
----
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 (ल.उ.दी) तर्हि "सीता मयानन्या" इत्य्-उक्त्या "अहं सीतानन्यः" इत्य्-अर्थस्यापि समान-संविद्-संवेद्यतया प्रतीयमानत्वे  
-भगवन्-नियाम्यत्वे ऽप्य् अन्य-नियाम्यत्व-प्रयुक्त-दोषाभावस्य लक्ष्म्या समानत्वेन अन्य-नियाम्यत्व-प्रयुक्त-निस्समाभ्यधिकत्वाभावस्य तत्-प्रयुक्तानीश्वरत्वस्य च श्री-श्रीशयोर् उभयोर् अप्य् आपादानानवकाशात्। 
+भगवन्-नियाम्यत्वे ऽप्य् अन्य-नियाम्यत्व-प्रयुक्त-दोषाभावस्य लक्ष्म्या समानत्वेन अन्य-नियाम्यत्व-प्रयुक्त-निस्समाभ्यधिकत्वाभावस्य तत्-प्रयुक्तानीश्वरत्वस्य च श्री-श्रीशयोर् उभयोर् अप्य् आपादानानवकाशात्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Then, since in 'Sītā is inseparable from me' the meaning 'I am inseparable from Sītā' is apprehended in the same cognition, even when Lakṣmī is controlled by the Lord the absence of defects arising from subjection to another is equally applicable. There is consequently no scope for alleging either absence of being without equal or superior on account of being controlled by another or the absence of lordship resulting from it, in either Śrī or her Lord [the negative is required by the context].
+</details>
+
+<details><summary>मूलम्</summary>
+
+(ल.उ.दी) तर्हि "सीता मयानन्या" इत्य्-उक्त्या "अहं सीतानन्यः" इत्य्-अर्थस्यापि समान-संविद्-संवेद्यतया प्रतीयमानत्वे  
+भगवन्-नियाम्यत्वे ऽप्य् अन्य-नियाम्यत्व-प्रयुक्त-दोषाभावस्य लक्ष्म्या समानत्वेन अन्य-नियाम्यत्व-प्रयुक्त-निस्समाभ्यधिकत्वाभावस्य तत्-प्रयुक्तानीश्वरत्वस्य च श्री-श्रीशयोर् उभयोर् अप्य् आपादानानवकाशात्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अत एव न पत्नीत्वाविरोधात् पति-पत्नी-भावानुपपत्तिर् अपि, वाल्लभ्येन पति-नियामकत्वे ऽपि तेन पत्नी-नियाम्यत्वे ऽपि पतित्व-विरोधाभावाच् च, प्रत्युत वाल्लभ्येन नियाम्यत्व-नियामकत्वयोः पति-पत्नी-भावोत्कर्षावहत्वात्। [[P205]]
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Nor is the relation of husband and wife impossible through contradiction with wifehood: even if she controls her husband through love, and the husband is controlled by his wife through love, husbandhood is not contradicted. On the contrary, such mutual control and subjection arising from love enhance the excellence of the relation of husband and wife.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अत एव न पत्नीत्वाविरोधात् पति-पत्नी-भावानुपपत्तिर् अपि, वाल्लभ्येन पति-नियामकत्वे ऽपि तेन पत्नी-नियाम्यत्वे ऽपि पतित्व-विरोधाभावाच् च, प्रत्युत वाल्लभ्येन नियाम्यत्व-नियामकत्वयोः पति-पत्नी-भावोत्कर्षावहत्वात्। [[P205]]
+</details>
+
+<details><summary>लक्ष्मी-कटाक्षम् (श्रीवत्साङ्काचार्यः)</summary>
 
 इप्पडि कूऱिऩालुम्, "सीता मयानन्या" ऎऩ्ऱाल् "अहं सीतानन्यः" ऎऩ्ऱ पॊरुळ् ताऩे किडैप्पदाल् = अदऱ्कु समाऩमाऩ अऱिवाल् अऱियप्पड वेण्डियवऩ् भगवाऩ् ऎऩ्ऱ पॊरुळ् किडैप्पदाल् लक्ष्मिक्कु भगवाऩिऩ् नियमऩत्तुक्कु उट्पट्टनिलैयैक् कॊण्डालुम्, वेऱॊरुवरिऩ् नियमऩत्तुक्कु पिराट्टि कट्टुप्पट्टवळ् ऎऩ्बदु इल्लै ऎऩ्ऱ निलै समाऩमाम्. इदऩाल् अन्यनियाम्यत्वप्रयुक्त- निस्समाभ्यधिकत्वाभावम्, अदै मुऩ्ऩिट्टुवरुम् अनीश्वरत्वम् ऎऩ्बदुम्--अवर्गळ् ऎऩ्ऱ इन्द इरुवरुक्कुम् वरट्टुमे ऎऩ्ऱु कूऱमुडियादु. अदऩालेये पिराट्टि पत्ऩियाय् इरुप्पदुम् तडैबडादु. वाल्लप्यत्ताल् उरिमै ऎडुत्तुक्कॊण्डु पदियै पिराट्टि कट्टुप्पडुत्तुम्बोदुम् - इन्द पदि-पत्ऩी पावसम्बन्धत्तुक्कु विरोदम् इल्लै. इऩ्ऩमुम् केट्टाल् वाल्लप्यत्ताल् पिराट्टि नडन्दुक्कॊळ्वदु पदि-पत्ऩीबावत्तुक्कु मेऩ्मैयैये कॊडुक्कुम्.
+</details>
 
----
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 (ल.उ.दी) यच् च ननु इत्य्-आदिना भगवत्-सृष्टि-कर्मणि अनुमन्तृ-रूप-कारणत्वम् आशङ्क्य  
 भूम्यादौ तत्-प्रसञ्जनं कृतम्, तद् अपि "यस्या वीक्ष्य मुखं तद्-इङ्गित-पराधीनो विधत्ते ऽखिलम्", "यद्-भ्रू-भङ्गाः प्रमाणं स्थिर-चर-रचना-तारतम्ये मुरारेः" इत्य्-आदिभिर् अनुमन्तृत्वस्य लक्ष्म्याम् इव भूम्यादाव् अनुपलम्भात् मुख्य-पत्नीत्व-व्यापक-पति-कर्तृक-कर्मानुमन्तृत्व-निवृत्त्या  
 मुख्य-पत्नीत्वस्यैव निवृत्तेः, भगवत इव श्रियो ऽपि कर्तृत्व-रूप-कारणत्वस्यापि बहु-प्रमाण-सिद्धतया प्राग् उपपादितत्वेन  
 तस्य भूम्यादि-साधारण्ये मानाभावाच् च, यजमान-पत्न्या अपि स्नाताहत-वासः-परिधानाद्यात्मक-दीक्षादिरूप-यागान्तर्गत-व्यापार-कर्तृत्वस्यैवोपालब्धेर् न दृष्टान्त-वैषम्यं च।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+The objection that if Lakṣmī's causality in the Lord's act of creation is accepted in the form of consent, the same would follow for Bhū and others, is also refuted. By “यस्या वीक्ष्य मुखिं तɘदङ्əगतपराधीनो əवधत्तिेऽɝखिलम्” (Looking upon whose face, dependent on her indication, he disposes everything) and “यद्भ्रूभङ्गः प्रमाणं ɠस्Hरचिररचिनातारतम्ये मुरारेः” (The movement of whose brows is the standard for Murāri's varying creation of the immovable and movable), such consent is found in Lakṣmī but not in Bhū and the others. The consent to the husband's act which accompanies principal wifehood is absent in them because principal wifehood itself is absent. It has already been established from numerous authorities that Śrī, like the Lord, is a cause as agent; there is no evidence that this is common to Bhū and the others. Furthermore, the proposed example is disanalogous, for even the sacrificer's wife is found to be an agent of operations forming part of the sacrifice, such as initiation involving wearing an unworn garment [the compound is corrupt], and so forth.
+</details>
+
+<details><summary>मूलम्</summary>
+
+(ल.उ.दी) यच् च ननु इत्य्-आदिना भगवत्-सृष्टि-कर्मणि अनुमन्तृ-रूप-कारणत्वम् आशङ्क्य  
+भूम्यादौ तत्-प्रसञ्जनं कृतम्, तद् अपि "यस्या वीक्ष्य मुखं तद्-इङ्गित-पराधीनो विधत्ते ऽखिलम्", "यद्-भ्रू-भङ्गाः प्रमाणं स्थिर-चर-रचना-तारतम्ये मुरारेः" इत्य्-आदिभिर् अनुमन्तृत्वस्य लक्ष्म्याम् इव भूम्यादाव् अनुपलम्भात् मुख्य-पत्नीत्व-व्यापक-पति-कर्तृक-कर्मानुमन्तृत्व-निवृत्त्या  
+मुख्य-पत्नीत्वस्यैव निवृत्तेः, भगवत इव श्रियो ऽपि कर्तृत्व-रूप-कारणत्वस्यापि बहु-प्रमाण-सिद्धतया प्राग् उपपादितत्वेन  
+तस्य भूम्यादि-साधारण्ये मानाभावाच् च, यजमान-पत्न्या अपि स्नाताहत-वासः-परिधानाद्यात्मक-दीक्षादिरूप-यागान्तर्गत-व्यापार-कर्तृत्वस्यैवोपालब्धेर् न दृष्टान्त-वैषम्यं च।
+</details>
+
+<details><summary>लक्ष्मी-कटाक्षम् (श्रीवत्साङ्काचार्यः)</summary>
 
 भगवाऩिऩ् (ल.क) इप्पडि पॆरियबिराट्टियारुक्कु जगत्सृष्ट्यादि सॆयल्गळिल् अनुमन्तृत्वम् = अनुमतियै अळिप्पदैये कॊण्डोमाऩाल् - पूमि-नीळादि तेविगळ् विषयत्तिलुम् इदुवे कूडुमागैयाल् - अवर्गळैविड पॆरियबिराट्टियारुक्कु ऎऩ्ऩ एऱ्ऱम् सॊल्लमुडियुम्? 
 
@@ -3563,24 +11926,89 @@ Swami's taniyan is as follows—
 [मुरारियाऩ ऎम्बॆरुमाऩ्, सरासरङ्गळाऩ सकलबॊरुट्कळिऩ् एऱ्ऱत्ताऴ्वुगळुक्कुप् पॆरियबिराट्टियारिऩ् पुरुव असैवुगळैये प्रमाणमागक् कॊळ्गिऱारो-] ऎऩ्बऩ पोऩ्ऱ पूर्वाचार्य श्रीसूक्तिगळ् भगवाऩिऩ् जगत्सृष्ट्यादिगळै पिराट्टि अनुमोदऩम् सॆय्गिऱाळ् ऎऩ्ऱु काट्टियदैप् पोऩ्ऱु पूमि-नीळैगळ् विषयत्तिल् काट्टविल्लै.
 
 वेळ्वियिल् पोले (पल मऩैविगळ् इरुन्दालुम् वेळ्वियैच् सॆय्युम्बोदु मुदल् मऩैविक्के तीक्षणीयेष्टि, तॊडङ्गि अवप्रुदस्ऩाऩम् वरैयिलुम् यजमाऩऩुडऩ् ऒत्तुऴैक्क वेण्डुम्. इदुवे यज्ञतन्त्रम्.) प्रबऩ्ऩ जऩसम्रक्षण यज्ञत्तिल् भगवाऩुडऩ् कूडियिरुन्दु सॆयल्बडुम् निलैयागुम्. पॆरियबिराट्टिक्के यजमाऩऩैप्पोऩ्ऱु स्नाऩम्, सङ्कल्पम्, आहतवासःपरिधानम् = उलर्न्द पुदिय वस्त्रत्तै उडुत्तिक्कॊळ्वदु. तीक्षै मुदलाऩ वेळ्वियैच् सेर्न्द व्यापारङ्गळै यजमाऩ पत्ऩियुम् सॆय्यक्कडवळ् - ऎऩ्ऱदैप् पोऩ्ऱदु इदु.
+</details>
 
----
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 (ल.उ.दी) यच् च लक्ष्म्याः स्वरूप-रूप-गुण-विभूति-बृहत्त्व-बृंहणत्वादेर् भगवत्-सङ्कल्पाधीनत्वेन  
 अनन्याधीनत्व-रूप-स्वाभाविकत्वाभावान् न जगत्-कारणत्वम्, अनन्याधीन-बृहत्त्व-बृंहणत्वादेर् एव ब्रह्म-शब्द-प्रवृत्ति-निमित्ततया तादृश-प्रवृत्ति-निमित्त-पौष्कल्यस्य भगवद्-एक-निष्ठतया  
-स एव ब्रह्म-शब्द-वाच्यः स एव जगत्-कारणत्वम् इति प्रत्यपादि, तद् अपि न जाघटीति।  
+स एव ब्रह्म-शब्द-वाच्यः स एव जगत्-कारणत्वम् इति प्रत्यपादि, तद् अपि न जाघटीति।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+The argument was that because the greatness and power of making great of Lakṣmī's nature, form, qualities and manifestations depend upon the Lord's resolve, she lacks naturalness in the sense of independence from another and hence cannot be the cause of the world; that only greatness and the power of making great independent of another are the ground for applying Brahman, and this ground in its completeness resides in the Lord alone, so he alone is denoted by Brahman and he alone is the cause of the world.
+</details>
+
+<details><summary>मूलम्</summary>
+
+(ल.उ.दी) यच् च लक्ष्म्याः स्वरूप-रूप-गुण-विभूति-बृहत्त्व-बृंहणत्वादेर् भगवत्-सङ्कल्पाधीनत्वेन  
+अनन्याधीनत्व-रूप-स्वाभाविकत्वाभावान् न जगत्-कारणत्वम्, अनन्याधीन-बृहत्त्व-बृंहणत्वादेर् एव ब्रह्म-शब्द-प्रवृत्ति-निमित्ततया तादृश-प्रवृत्ति-निमित्त-पौष्कल्यस्य भगवद्-एक-निष्ठतया  
+स एव ब्रह्म-शब्द-वाच्यः स एव जगत्-कारणत्वम् इति प्रत्यपादि, तद् अपि न जाघटीति।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 लक्ष्म्या भगवद्-अनन्यत्व-विधायक-प्रमाणानुसारेण  
 पूर्वोक्त-रीत्या भगवतो ऽपि लक्ष्म्य्-अनन्यत्व-सिद्ध्या  
 लक्ष्मी-स्वरूपादि-बृहत्त्वस्य अनन्याधीनत्व-रूप-स्वाभाविकत्वानुपपत्त्यभावात्। [[P207]]
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+This too cannot hold. In conformity with the authorities declaring Lakṣmī's non-otherness from the Lord, the Lord's non-otherness from Lakṣmī has also been established as aforesaid. There is no impossibility of the naturalness, in the sense of not depending upon another, of the greatness of Lakṣmī's nature and the like.
+</details>
+
+<details><summary>मूलम्</summary>
+
+लक्ष्म्या भगवद्-अनन्यत्व-विधायक-प्रमाणानुसारेण  
+पूर्वोक्त-रीत्या भगवतो ऽपि लक्ष्म्य्-अनन्यत्व-सिद्ध्या  
+लक्ष्मी-स्वरूपादि-बृहत्त्वस्य अनन्याधीनत्व-रूप-स्वाभाविकत्वानुपपत्त्यभावात्। [[P207]]
+</details>
+
+<details><summary>लक्ष्मी-कटाक्षम् (श्रीवत्साङ्काचार्यः)</summary>
 
 इदऱ्कुम् मेल् मीण्डुम् केळ्वि:- "पिराट्टिक्कु अवळदु स्वरूपम्-रूपम्-कुणङ्गळ्- विबूदिगळ् ऎल्लोरैयुम् विड पॆरियनिलै (बृहत्त्वम्), तऩ्ऩै अण्डियवर्गळैप् पॆरियनिलैक्कु एऱ्ऱुवदु (बृंहणत्वम्), इदु मुदलाऩवैगळ् यावुम् भगवत् सङ्कल्पत्ताल् अमैन्दऩ. इवैयावुम् अनन्याधीनम् अल्लवाम्. आगवे पिराट्टिक्कु जगत्कारणत्वम् कूडादु. वेऱोरुवरुक्कु अडङ्गाद प्रुहत्त्व- प्रुम्हणत्वादिगळ् ताऩ् प्रम्हम् ऎऩ्ऱ सॊल्लुक्कु उरिय एऱ्ऱम्. अवऩे जगत्कारणम् -" ऎऩ्बदु केळ्वि.
 
 इदऱ्कु पदिल् :- इदुवुम् पॊरुन्दादु. भगवाऩुक्कुम् पिराट्टिक्कुम् अनन्यत्वम्त्तैक् काट्टुम् प्रमाणङ्गळै अनुसरित्तु भगवाऩुक्कुम् पॆरिय पिराट्टियारुक्कुम् मुऩ्बु कूऱियबडिये अनन्यत्वम् चित्तम्, आऩबडियाल् लक्ष्मियिऩ् स्वरूप-रूप-कुण- विबवादिगळाऩ बृहत्त्वम् ऎल्लाम् अनन्याधीनम्, स्वाभाविकम् ऎऩ्ऱुम् एऱ्पडुगिऱदु. अदऩाल् कुऱ्ऱमिल्लै.
+</details>
 
----
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 (ल.उ.दी) वस्तुतस् तु "बृहत्त्वं च स्वरूपेण गुणैश् च यत्रानवधिकातिशयं सो ऽस्य मुख्यो ऽर्थः" इति ब्रह्म-शब्द-प्रवृत्ति-निमित्त-प्रतिपादन-पर-भाष्ये स्वभावत इति विशेषणाभावात् एतद्-विषय-श्रुतप्रकाशिकायां "बृहत्त्व-गुण-मात्र-योगिषु सर्वेषु  
 ब्रह्म-शब्द-प्रयोगाभावात् स्वरूपतो गुणतश् चानवधिकातिशय-बृहत्त्वं प्रवृत्ति-निमित्तम् इत्य् अर्थः" इत्य्-आदिकायां स्वभावत इत्य् अकथनाच् च लक्ष्म्या ब्रह्म-शब्द-वाच्यत्वे नानुपपत्तिः। [[P208]]
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+In reality, in the Bhāṣya establishing the ground of application of Brahman, “बृहत्त्वं चि स्वरूपेण गुणैश्च यत्रानवɚधकाɚतशियं सोऽस्य मुख्योऽHर्थः” (That in which greatness in essential nature and qualities is of unlimited excellence is its primary meaning), the qualification 'naturally' is absent. In the Śrutaprakāśikā on this passage likewise, “बृहत्त्वगुणमात्रयोəगषु सवर्थोषु ब्रह्मशिब्दप्रयोगाभावात् स्वरूपतो गुणत्श्र्वानवɚधकाɚतशियबृहत्त्वं प्रवृɛत्तिəनɚमत्तिɚमत्यHर्थः” (Since the word Brahman is not applied to everything possessing mere greatness, greatness of unlimited excellence in nature and qualities is the ground of application: this is the meaning), 'naturally' is not mentioned. There is therefore no difficulty in Lakṣmī being denoted by Brahman.
+
+Nor is it to be said that, since in the Bhāṣya explaining Brahman, “ब्रह्मशिब्देन चि स्वभावतो əनरस्तəनɝखिलदोषोऽनवɚधकाɚतशियासंख्येयकल्याणगुणगणः पुरुषोत्तिमोऽɛभधीयते” (By the word Brahman is denoted the Supreme Person, naturally free of all faults and possessed of innumerable auspicious qualities of unlimited excellence), the qualification 'naturally' is included, it must be part of the ground of application. The Śrutaprakāśikā on that Bhāṣya says: “इदं चि əवशिेषणद्वयं
+
+शिब्दशिüत्यसङ्कोचिɛसद्धिेः” (These two qualifications are stated as useful in establishing that the word Brahman refers to the Supreme Person through the denotative power of the word and the force of its meaning, but not as grounds of application, since, if greatness is present in qualities too, the unrestricted denotative power of the word is established). Thus it teaches that there is no additional ground of application beyond greatness of unlimited excellence in qualities.
+
+Nor can it be argued that the naturalness expressed by svabhāvataḥ carries forward also to the subsequent expression, 'possessing innumerable auspicious qualities of unlimited excellence', which is stated to establish the denotative power of Brahman as referring to the Supreme Person, as shown by the Śrutaprakāśikā's statements “स्वभावतः” (Naturally) and “अनुषüतेन स्वभावत इɚत पदेन वा əनत्यɛसद्धिव्यावृɛत्तिः” (Or by carrying forward the word 'naturally', the eternally perfected are excluded), so that this qualification is absent in Lakṣmī and the denotative power cannot extend to her. For the statement there, “तेन गुणानामəवद्याकɠल्पतत्वपक्षव्यावृɛत्तिः” (By that, the view that the qualities are imagined by ignorance is excluded), shows that naturalness means the absence of being imagined by ignorance, and this is possible in Lakṣmī's qualities too.
+</details>
+
+<details><summary>मूलम्</summary>
+
+(ल.उ.दी) वस्तुतस् तु "बृहत्त्वं च स्वरूपेण गुणैश् च यत्रानवधिकातिशयं सो ऽस्य मुख्यो ऽर्थः" इति ब्रह्म-शब्द-प्रवृत्ति-निमित्त-प्रतिपादन-पर-भाष्ये स्वभावत इति विशेषणाभावात् एतद्-विषय-श्रुतप्रकाशिकायां "बृहत्त्व-गुण-मात्र-योगिषु सर्वेषु  
+ब्रह्म-शब्द-प्रयोगाभावात् स्वरूपतो गुणतश् चानवधिकातिशय-बृहत्त्वं प्रवृत्ति-निमित्तम् इत्य् अर्थः" इत्य्-आदिकायां स्वभावत इत्य् अकथनाच् च लक्ष्म्या ब्रह्म-शब्द-वाच्यत्वे नानुपपत्तिः। [[P208]]
+</details>
+
+<details><summary>लक्ष्मी-कटाक्षम् (श्रीवत्साङ्काचार्यः)</summary>
 
 "बृहत्त्वं च स्वरूपेण गुणैश्च यत्रानवधिकअतिशयं सोऽस्य मुख्योऽर्थः" ऎऩ्ऱु ताऩ् प्रुहत्त्वत्तुक्कु श्रीभाष्यकारर् अरुळिऩारे तविर स्वभावतः ऎऩ्ऱ विशेषणमिल्लै - ऎऩ्बदै कवऩिक्कवुम्. इदऱ्कु उरैयिट्ट श्रुतप्रकाशिकायाम् "बृहत्त्वगुणमात्रयोगिषु सर्वेषु ब्रह्मशब्दप्रयोगाभावात्स्वरूपतो गुणतश्चानवधिकअतिशयबृहत्त्वं प्रवृत्तिनिमित्तमित्यर्थः" ऎऩ्ऱु उरैयासिरियर् स्वभावतः ऎऩ्ऱु [[P209]] कूऱविल्लै. आगवे लक्ष्मिक्कुम् ब्रह्मशब्दवाच्यत्वम् कॊळ्वदिल् ऎन्द अनुबबत्तियुमिल्लै.
 
@@ -3589,30 +12017,176 @@ Swami's taniyan is as follows—
 इदै विळक्कवन्द च्रुदप्रकाशिगैयिल् "विशेषणद्वयं ब्रह्मशब्दस्य शब्दशक्तेरर्थसामर्थ्याच्च पुरुषोत्तमपरत्वप्रतिपादनोपयोगितयोक्तम्, नतु प्रवृत्तिनिमित्ततया, गुणतोऽपि बृहत्त्वे..." ऎऩ्ऱु उळ्ळदै कवऩिक्कवुम्. इन्द वाक्यत्ताल् प्रवृत्तिनिमित्तस्य गुणतोऽनवधिकातिशयबृहत्त्वातिरिक्तस्य अभावप्रतिपादनात् - ऎऩ्ऱदु पॊरुळ्देऱुम्. प्रम्हसप्तत्तिऩ् शक्त्या मट्टिलुम् कॊण्डु पार्त्ताल् पुरुषोत्तमन् पुरुषोत्तमनैये कूऱुवदऱ्कुत् तगुन्दबडि अनवधिकातिशयासंख्येयकल्याणगुणगणत्वम् ऎऩ्बदै - स्वभावतः - ऎऩ्बदऱ्कु मेले सेर्त्तुक्कॊण्डु पॊरुळ् कॊळ्वदु - ऎऩ्ऱु च्रुदप्रकाशिगैयिल् अरुळिऩार्. 
 
 मेलुम् अङ्गु "अनुषक्तेन स्वभावतः इति पदेन वा नित्यसिद्धव्यावृत्तिः" ऎऩ्ऱ च्रुदप्रकाशिगा वाक्यत्तालुम् विशेषिक्कप्पट्टबडियाल् - ऎऩ्ऱ अन्द निलै पिराट्टियिडम् इल्लैयाऩबडियाल् - प्रम्ह ऎऩ्ऱ सॊल् लक्ष्मियैक् कूऱादु - ऎऩ्ऩ मुडियादु. "तेन गुणानाम् अविद्याकल्पितत्वपक्षव्यावृत्तिः" ऎऩ्ऱु अङ्गुळ्ळ वाक्यत्ताल् स्वाबाविगमाऩ इन्द रूपादिगळ् अविद्यैयाल् कल्पिदमिल्लै ऎऩ्ऱु अद्वैतिगळै मऱुप्पदिल् वन्दवैगळ्. इन्द निलै पिराट्टिक्कुम् उण्डे. [[P210]]
+</details>
 
----
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 (ल.उ.दी) यद्यपि "अनुषक्तेन स्वभावत इति पदेन वा नित्य-सिद्ध-व्यावृत्तिः,  
 तेषां तादृश-गुणकत्वं हि भगवन्नित्येच्छाधीनम्" इति अनन्याधीनत्व-रूपतयापि स्वाभाविकत्वस्य प्रतिपादनं दृश्यते,  
 तथाप्य् अत्र स्वभावत इत्य् अस्य कल्पितत्व-व्यावृत्तिरेवासाधारणप्रयोजनं, न तु नित्य-सिद्ध-व्यावृत्तिः,  
-तस्या नवधिकातिशयत्व-विशेषणेन सिद्धेः।  
-अत एव न तस्य प्रवृत्ति-निमित्तान्तर्भावः, अतिप्रसङ्ग-निरसन-परत्वाभावात्।  
+तस्या नवधिकातिशयत्व-विशेषणेन सिद्धेः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Although naturalness is also presented in the sense of not being dependent on another, in “अनुषüतेन स्वभावत इɚत पदेन वा əनत्यɛसद्धिव्यावृɛत्तिः, तेषां तादृशिगुणकत्वं əह भगवɞन्नत्येच्छाधीनम्” (Or the eternally perfected are excluded by carrying forward the word 'naturally', for their possession of such qualities depends on the eternal will of the Lord), the distinctive purpose of 'naturally' here is only to exclude being imagined, not to exclude the eternally perfected, since the latter exclusion is already established by the qualification 'of unlimited excellence'.
+</details>
+
+<details><summary>मूलम्</summary>
+
+(ल.उ.दी) यद्यपि "अनुषक्तेन स्वभावत इति पदेन वा नित्य-सिद्ध-व्यावृत्तिः,  
+तेषां तादृश-गुणकत्वं हि भगवन्नित्येच्छाधीनम्" इति अनन्याधीनत्व-रूपतयापि स्वाभाविकत्वस्य प्रतिपादनं दृश्यते,  
+तथाप्य् अत्र स्वभावत इत्य् अस्य कल्पितत्व-व्यावृत्तिरेवासाधारणप्रयोजनं, न तु नित्य-सिद्ध-व्यावृत्तिः,  
+तस्या नवधिकातिशयत्व-विशेषणेन सिद्धेः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अत एव न तस्य प्रवृत्ति-निमित्तान्तर्भावः, अतिप्रसङ्ग-निरसन-परत्वाभावात्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Hence it is not part of the ground of application, because it does not serve to remove overextension.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अत एव न तस्य प्रवृत्ति-निमित्तान्तर्भावः, अतिप्रसङ्ग-निरसन-परत्वाभावात्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 न च नित्य-सिद्ध-गुणानाम् अपि जगद्-व्यापारानुगुणत्वेन  
 तद् अनुगुण-भगवद्-गुणापेक्षया सावधिकातिशयत्वस्य तत्रैव व्यासार्यैः अभिधानात् तस्मात्स्व-रूपतो गुणतश् च अनवधिकातिशय-बृहत्त्वम् एव ब्रह्म-पद-प्रवृत्ति-निमित्तम् इति गद्याद्य्-उक्त-रीत्या  
-तच्छालिन्याः श्रियो ऽपि ब्रह्म-शब्द-वाच्यत्वे काचिद् अनुपपत्तिः।  
+तच्छालिन्याः श्रियो ऽपि ब्रह्म-शब्द-वाच्यत्वे काचिद् अनुपपत्तिः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Nor does the possession of innumerable auspicious qualities of unlimited excellence overextend anywhere, for in that very passage their qualities are stated to have limited excellence relative to the Lord's qualities appropriate to his cosmic activity. Thus greatness of unlimited excellence in essential nature and qualities alone is the ground of application of Brahman. There is no difficulty in Śrī, who possesses it in accordance with the Gadyas, being denoted by Brahman. Her causality is likewise unobstructed.
+
+Upon examination of the Śrutaprakāśikā and the Bhāṣya, whether or not naturalness of essential nature is included in the ground of application, the ground of application of Brahman is fully present in Śrī.
+</details>
+
+<details><summary>मूलम्</summary>
+
+न च नित्य-सिद्ध-गुणानाम् अपि जगद्-व्यापारानुगुणत्वेन  
+तद् अनुगुण-भगवद्-गुणापेक्षया सावधिकातिशयत्वस्य तत्रैव व्यासार्यैः अभिधानात् तस्मात्स्व-रूपतो गुणतश् च अनवधिकातिशय-बृहत्त्वम् एव ब्रह्म-पद-प्रवृत्ति-निमित्तम् इति गद्याद्य्-उक्त-रीत्या  
+तच्छालिन्याः श्रियो ऽपि ब्रह्म-शब्द-वाच्यत्वे काचिद् अनुपपत्तिः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 अत एव कारणत्वमप्यव्याहतम्।
+</details>
 
-> "स्वाभाविकत्व-रूपस्य निमित्ते सद्-असत्त्वयोः।
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Hence the Lord qualified by Lakṣmī is denoted by Brahman.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अत एव कारणत्वमप्यव्याहतम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+> "स्वाभाविकत्व-रूपस्य निमित्ते सद्-असत्त्वयोः।  
 > श्रुतप्रकाशिका-भाष्य-पर्यालोचनतः श्रियः॥
-> ब्रह्म-शब्द-प्रवृत्तेर् हि निमित्तं पुष्कलं भवेत्।
-> लक्ष्मी-विशिष्टो भगवान् ब्रह्म-शब्दाभिधस् ततः॥
-> इति निष्कण्टकः पन्थास् सद्भिर् आद्रियतां सदा।
-> लक्ष्म्यां गौणत्व-पक्षस् तु विगुणः प्रसमीक्ष्यताम्॥"
 
-अत एव तेन इत्य्-आदिकम् अपि दूरोत्सारितम्।  
+> ब्रह्म-शब्द-प्रवृत्तेर् हि निमित्तं पुष्कलं भवेत्।  
+> लक्ष्मी-विशिष्टो भगवान् ब्रह्म-शब्दाभिधस् ततः॥
+
+> इति निष्कण्टकः पन्थास् सद्भिर् आद्रियतां सदा।  
+> लक्ष्म्यां गौणत्व-पक्षस् तु विगुणः प्रसमीक्ष्यताम्॥
+"
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Let the good always honour this unobstructed path; let the defective view of a merely figurative application to Lakṣmī be carefully examined. [Read ब्रह्मशिब्दाɛभधः and सɛद्भः.]
+
+This also dismisses the subsequent argument beginning 'By this...' Since Lakṣmī is denoted by Brahman, there is no contradiction in her possessing its defining property of being the cause of the world, and it is established that she is to be inquired into by those afflicted by the threefold suffering who desire immortality.
+</details>
+
+<details><summary>मूलम्</summary>
+
+> "स्वाभाविकत्व-रूपस्य निमित्ते सद्-असत्त्वयोः।  
+> श्रुतप्रकाशिका-भाष्य-पर्यालोचनतः श्रियः॥
+
+> ब्रह्म-शब्द-प्रवृत्तेर् हि निमित्तं पुष्कलं भवेत्।  
+> लक्ष्मी-विशिष्टो भगवान् ब्रह्म-शब्दाभिधस् ततः॥
+
+> इति निष्कण्टकः पन्थास् सद्भिर् आद्रियतां सदा।  
+> लक्ष्म्यां गौणत्व-पक्षस् तु विगुणः प्रसमीक्ष्यताम्॥
+"
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अत एव तेन इत्य्-आदिकम् अपि दूरोत्सारितम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+There is thus no obstacle to her granting liberation.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अत एव तेन इत्य्-आदिकम् अपि दूरोत्सारितम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 लक्ष्म्याः ब्रह्म-शब्द-वाच्यत्वेन  
 तल्-लक्षण-जगत्-कारणत्वाविरोधेन  
 ताप-त्रयातुरैर् अमृतत्वाय जिज्ञास्यत्वस्य सिद्ध्या मोक्ष-प्रदत्वे बाधकाभावात् लक्ष्मीः स्व-पति-कर्तृक-कर्म-कर्त्री पत्नीत्वात् यजमान-पत्नीवद् इत्य्-अनुमानेन लाघव-ज्ञान-बलाल् लक्ष्म्यां स्व-पति-भूत-भगवत्-कर्तृक-मोक्ष-प्रदानादि-कर्म-कर्तृत्व-सिद्धेर् अप्रत्यूहत्वात्। [[P211]]
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Moreover, by the inference, 'Lakṣmī is an agent of acts performed by her husband, because she is his wife, like the sacrificer's wife', and on the strength of the cognition of simplicity [lāghava], Lakṣmī's agency in granting liberation and other acts performed by her husband, the Lord, is established without obstruction.
+</details>
+
+<details><summary>मूलम्</summary>
+
+लक्ष्म्याः ब्रह्म-शब्द-वाच्यत्वेन  
+तल्-लक्षण-जगत्-कारणत्वाविरोधेन  
+ताप-त्रयातुरैर् अमृतत्वाय जिज्ञास्यत्वस्य सिद्ध्या मोक्ष-प्रदत्वे बाधकाभावात् लक्ष्मीः स्व-पति-कर्तृक-कर्म-कर्त्री पत्नीत्वात् यजमान-पत्नीवद् इत्य्-अनुमानेन लाघव-ज्ञान-बलाल् लक्ष्म्यां स्व-पति-भूत-भगवत्-कर्तृक-मोक्ष-प्रदानादि-कर्म-कर्तृत्व-सिद्धेर् अप्रत्यूहत्वात्। [[P211]]
+</details>
+
+<details><summary>लक्ष्मी-कटाक्षम् (श्रीवत्साङ्काचार्यः)</summary>
 
 (ल.क) इङ्गु "स्वभावतः" ऎऩ्ऱु उळ्ळबडियाल् अदीऩमायिरामल् इरुप्पदुवुम् स्वाबाविगम् ऎऩ्ऱु एऱ्पडुगिऱदु. ऎप्पडियायिऩुम् इङ्गु स्वभावतः ऎऩ्बदऱ्कु सॆयऱ्कैमुऱैयिल् सॆय्यप्पट्टदै विलक्कुगिऱदु ऎऩ्बदे असाधारणमाऩ प्रयोजऩम्. नित्य-चित्तर्गळै विलक्कुवदिल्लै. अनवधिकातिशयम् ऎऩ्ऱ विशेषणत्तालेये किडैक्कुम्. इप्पडियाऩडियाल् ताऩ् अदै प्रवृत्तिनिमित्तम्-त्तिल् सेर्क्कविल्लै. ऒरु सॊल् ऎऩ्ऱु इरुन्दाल् – अदु एदो ऒरुवगैयिल् अदिप्रसङ्गत्तैप् पोक्कुवदाग अमैयवेण्डुमे. अदु इङ्गिल्लैये. अनवधिकातिशयम् ऎऩ्बदऱ्कुम् अदिप्रसङ्गम् वरादु. ऎम्बॆरुमाऩिऩ् नित्यचित्तङ्गळाऩ कल्याणगुणङ्गळुम् जगत्व्यापारादिगळुक्कु अनुगुणमागवे अमैन्दऩवाऩ पडियाल् – अदऱ्केऱ्ऱ भगवत्कुणङ्गळै अपेक्षित्तु सावदिगमाऩ अदिसयङ्गळागवे अङ्गु श्रीच्रुदप्रकाशिगाचार्यराल् अरुळियदु पॊरुन्द वेण्डुमे. आगवे स्वरूपत्तालुम् कुणङ्गळालुम् अनवधिकातिशयबृहत्त्वम् ऎऩ्बदे प्रम्हसप्तत्तुक्कु प्रवृत्तिनिमित्तम् ऎऩ्ऱु एऱ्पडुगिऱदु. इन्निलै पॆरियबिराट्टियारुक्कुम् कत्यादिगळाल् व्यवहरिक्कक् कूडुम् आऩबडियाल् अवळैयुम् प्रम्ह सप्तत्ताल् व्यवहरिक्कत् तडैयेदुमिल्लै. अदऩाल् जगत्कारणत्वम् पॆरियबिराट्टियारुक्कुत् तडैयऱ्ऱदु.
 
@@ -3634,43 +12208,318 @@ Swami's taniyan is as follows—
 [इप्पडि मुळ्ळुगल्लऱ्ऱ पॆरियोर्गळाल् आदरिक्कप्पट्ट वऴियैक्काट्टिऩोम्. लक्ष्मियिडम् प्रम्ह सप्तप्रयोगमाऩदु कौणम् मुख्यमिल्लै ऎऩ्ऱ कॊळ्गै अडियोडु पॊरुन्दादु. विगुणम् ऎऩ्ऱऱिवीर्गळाग.]
 
 इव्वळवुदूरम् तॆरिवित्तबडियाल् "तेन" ऎऩ्ऱारम्बित्तु पूर्वबक्षिगळ् सॊऩ्ऩवै वॆगु तॊलैवुक्कुत् तळ्ळप्पट्टदाग अऱियवुम्. लक्ष्मियुम् प्रम्ह सप्तत्ताल् तडैयिऩ्ऱि व्यवहरिक्कप्पडुबवळे ऎऩ्ऱबडियाल् प्रम्हलक्षणमाऩ जगत्कारणत्वमुम् तडैयिऩ्ऱि किडैप्पदाल् - आत्यात्मिग - आदिबौदिग आदिदैविगङ्गळाऩ ताबत्रयङ्गळाल् वरुन्दुमवर्गळाल् मोक्षमडैय पॆरियबिराट्टियैयुम् अऱिन्दु उपासिक्क वेण्डुम् ऎऩ्ऱबडियाल् इवळुक्कु मोक्षप्रदत्वम् ऎऩ्बदुम् तडैयिऩ्ऱि एऱ्पडुगिऱदु. मेलुम्, लक्ष्मीः स्वपतिकर्तृककर्मकर्त्री पत्नीत्वात् यजमानपत्नीवत् [लक्ष्मियाऩवळ् तऩ् कणवराऩ श्रीबगवाऩ् सॆय्युम् ऎल्ला सॆयल्गळैयुम् सॆय्बवळे, भगवाऩिऩ् मऩैवियाऩबडियाल्, वेळ्वियिल् यजमाऩऩिऩ् पत्ऩियैप् पोऩ्ऱु] ऎऩ्ऱ अनुमाऩत्तालुम् लाघवज्ञानम्-त्तिऩ् पलत्तालुम् तऩ् [[P213]] कणवराऩ ऎम्बॆरुमाऩ् सॆय्युम् मोक्षप्रदाऩादि निगिलकर्मगर्त्रीत्वम् पिराट्टिक्कुत् तडैयिऩ्ऱि किडैक्किऱदु.
+</details>
 
----
+</details>
 
-(ल.उ.दी) यद् अप्य् अग्नि-सापेक्ष-कर्मादौ विधि-बलात् पत्नी-कर्तृत्वम्, न चेह तथा विधिर् अस्ति, यदि पत्न्या सहैव भगवता सृष्टि-स्थिति-संहार-मोक्ष-प्रदानादि कर्म अनुष्ठेयम् इति विधिः स्यात् तर्हि प्राकृत-दम्पत्योर् इव दिव्य-दम्पत्योर् अपि कर्म-वश्यत्व-प्रसङ्ग इत्य्-उक्तम्। 
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+(ल.उ.दी) यद् अप्य् अग्नि-सापेक्ष-कर्मादौ विधि-बलात् पत्नी-कर्तृत्वम्, न चेह तथा विधिर् अस्ति, यदि पत्न्या सहैव भगवता सृष्टि-स्थिति-संहार-मोक्ष-प्रदानादि कर्म अनुष्ठेयम् इति विधिः स्यात् तर्हि प्राकृत-दम्पत्योर् इव दिव्य-दम्पत्योर् अपि कर्म-वश्यत्व-प्रसङ्ग इत्य्-उक्तम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+It was said that in fire-dependent rites and the like the wife's agency is established by the force of injunction, and there is no such injunction here; if there were an injunction that the Lord perform creation, maintenance, dissolution, granting liberation and so forth only together with his wife, the divine couple would be subject to prescribed action like a material couple.
+</details>
+
+<details><summary>मूलम्</summary>
+
+(ल.उ.दी) यद् अप्य् अग्नि-सापेक्ष-कर्मादौ विधि-बलात् पत्नी-कर्तृत्वम्, न चेह तथा विधिर् अस्ति, यदि पत्न्या सहैव भगवता सृष्टि-स्थिति-संहार-मोक्ष-प्रदानादि कर्म अनुष्ठेयम् इति विधिः स्यात् तर्हि प्राकृत-दम्पत्योर् इव दिव्य-दम्पत्योर् अपि कर्म-वश्यत्व-प्रसङ्ग इत्य्-उक्तम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तद् अप्य् अनालोचित-रमणीयम्, तथाहि - किम् अत्र स्व-पति-कर्तृक-कर्म-कर्त्रीत्वे  
-अग्नि-सापेक्ष-तत्-कर्म-कर्तृत्वम् प्रयोजकम् इति विवक्षितम्? उत तत्-कर्म-कर्तव्यता-बोधक-विधिमत्त्वम्? किंवा तत्-कर्तृता-बोधक-विधिमत्त्वम्? अथवा  
+अग्नि-सापेक्ष-तत्-कर्म-कर्तृत्वम् प्रयोजकम् इति विवक्षितम्?
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+This too is attractive only when unexamined. What is intended to be the determining condition of being an agent of an act performed by one's husband? Is it agency in that act which depends on fire?
+</details>
+
+<details><summary>मूलम्</summary>
+
+तद् अप्य् अनालोचित-रमणीयम्, तथाहि - किम् अत्र स्व-पति-कर्तृक-कर्म-कर्त्रीत्वे  
+अग्नि-सापेक्ष-तत्-कर्म-कर्तृत्वम् प्रयोजकम् इति विवक्षितम्?
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+उत तत्-कर्म-कर्तव्यता-बोधक-विधिमत्त्वम्?
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Or possession of an injunction conveying the duty to perform that act?
+</details>
+
+<details><summary>मूलम्</summary>
+
+उत तत्-कर्म-कर्तव्यता-बोधक-विधिमत्त्वम्?
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+किंवा तत्-कर्तृता-बोधक-विधिमत्त्वम्?
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Or possession of an injunction conveying agency in that act?
+</details>
+
+<details><summary>मूलम्</summary>
+
+किंवा तत्-कर्तृता-बोधक-विधिमत्त्वम्?
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अथवा  
 विधि-पदोपलक्षित-तत्-कर्तृता-बोधक-प्रमाणवत्त्वम्?
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Or possession of an authority, indicated by the word injunction, conveying agency in it?
+</details>
+
+<details><summary>मूलम्</summary>
+
+अथवा  
+विधि-पदोपलक्षित-तत्-कर्तृता-बोधक-प्रमाणवत्त्वम्?
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 नाद्यः, पति-कर्तृकातिथि-सन्तर्पणादि-कर्तृता-शालिन्यां पत्न्याम् अग्नि-सापेक्ष-तत्-कर्म-कर्तृत्वाभावेन  
-साध्य-व्यापकत्वाभावात्, उक्तोपाध्यभावश् च तत्-कर्मणि अग्नि-सापेक्षत्व-रूप-विशेषणाभावात्।  
+साध्य-व्यापकत्वाभावात्, उक्तोपाध्यभावश् च तत्-कर्मणि अग्नि-सापेक्षत्व-रूप-विशेषणाभावात्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Not the first, for the wife who participates in her husband's entertaining guests and similar acts is not an agent of an act dependent on fire in that instance; hence the proposed condition does not pervade the probandum. The condition is absent in that act because the qualification of dependence on fire is absent. Nor can the condition be taken, dropping the word 'that', as simply being an agent of a fire-dependent act, so that there is no deviation because that wife may also perform the Agnihotra and similar acts.
+</details>
+
+<details><summary>मूलम्</summary>
+
+नाद्यः, पति-कर्तृकातिथि-सन्तर्पणादि-कर्तृता-शालिन्यां पत्न्याम् अग्नि-सापेक्ष-तत्-कर्म-कर्तृत्वाभावेन  
+साध्य-व्यापकत्वाभावात्, उक्तोपाध्यभावश् च तत्-कर्मणि अग्नि-सापेक्षत्व-रूप-विशेषणाभावात्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 न च तत्-पदं विहाय अग्नि-सापेक्ष-कर्म-कर्तृत्वा एव उपाधित्वेन तथा-विधाग्निहोत्रादि-कर्तृतायास् तस्याम् अपि सत्त्वेन व्यभिचाराभाव इति वाच्यम्, तथा सति लक्ष्म्याम् अपि सीताद्य्-अवतार-दशायाम् अग्नि-सापेक्षाग्निहोत्रादि-कर्तृतायाः सत्त्वेन साधन-व्यापकता स्यात्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+For then the condition would pervade the reason in Lakṣmī too, since in her manifestation as Sītā she also participates in fire-dependent acts like Agnihotra, and it could not restrict the inference. [Read अɟग्नसापेक्षकमर्थकतृर्थतायाः where the transcript has कमार्थकतृर्थतायाः.]
+</details>
+
+<details><summary>मूलम्</summary>
+
+न च तत्-पदं विहाय अग्नि-सापेक्ष-कर्म-कर्तृत्वा एव उपाधित्वेन तथा-विधाग्निहोत्रादि-कर्तृतायास् तस्याम् अपि सत्त्वेन व्यभिचाराभाव इति वाच्यम्, तथा सति लक्ष्म्याम् अपि सीताद्य्-अवतार-दशायाम् अग्नि-सापेक्षाग्निहोत्रादि-कर्तृतायाः सत्त्वेन साधन-व्यापकता स्यात्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न द्वितीयः, पति-कर्तृक-गृह-निर्माणादि-कर्तृता-शालिन्यां पत्न्यां गृह-निर्माणादेर् लौकिकत्वेन  
-तत्-कर्तव्यता-बोधक-विधिमत्त्वाभावात्। 
+तत्-कर्तव्यता-बोधक-विधिमत्त्वाभावात्। अत एव न तृतीयः।
+</details>
 
-अत एव न तृतीयः।  
-गृह-निर्माणादि-कर्तृताया लोक-सिद्धत्वात् "अहम् एव वात इव प्रवाम्य् आरभमाणा भुवनानि विश्वा", 
+<details><summary>सर्वाष् टीकाः</summary>
 
-> "लक्ष्म्या सह हृषीकेशो देव्या कारुण्य-रूपया।
-> रक्षकस् सर्व-सिद्धान्ते वेदान्तेषु च गीयते॥"
+<details><summary>GPT-6.2 Sol</summary>
+
+Not the second, because in the wife who is an agent in her husband's construction of a house and the like, there is no Vedic injunction conveying the duty of constructing a house, since such an act is worldly.
+</details>
+
+<details><summary>मूलम्</summary>
+
+न द्वितीयः, पति-कर्तृक-गृह-निर्माणादि-कर्तृता-शालिन्यां पत्न्यां गृह-निर्माणादेर् लौकिकत्वेन  
+तत्-कर्तव्यता-बोधक-विधिमत्त्वाभावात्। अत एव न तृतीयः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+गृह-निर्माणादि-कर्तृताया लोक-सिद्धत्वात् "अहम् एव वात इव प्रवाम्य् आरभमाणा भुवनानि विश्वा",
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+For the same reason, not the third. Agency in constructing a house and the like is established by ordinary experience.
+</details>
+
+<details><summary>मूलम्</summary>
+
+गृह-निर्माणादि-कर्तृताया लोक-सिद्धत्वात् "अहम् एव वात इव प्रवाम्य् आरभमाणा भुवनानि विश्वा",
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+> "लक्ष्म्या सह हृषीकेशो देव्या कारुण्य-रूपया।  
+> रक्षकस् सर्व-सिद्धान्ते वेदान्तेषु च गीयते॥
+"
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Moreover, there are statements conveying Lakṣmī's agency in creating the world and granting liberation, such as “अहमेव वात इव प्रवाम्यरभमाणा भुवनाəन əवश्वा” (I myself blow forth like the wind,
+</details>
+
+<details><summary>मूलम्</summary>
+
+> "लक्ष्म्या सह हृषीकेशो देव्या कारुण्य-रूपया।  
+> रक्षकस् सर्व-सिद्धान्ते वेदान्तेषु च गीयते॥
+"
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इति लक्ष्म्याम् अपि जगत्-सृष्टि-मोक्ष-प्रदानादि-कर्तृता-बोधक-विधि-सत्त्वात् साधना-व्यापकत्वाभावाच् च। [[P214]]
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+bringing forth all the worlds) and “लक्ष्म्या सह हृषीकेशिो देव्या कारुण्यरूपया। रक्षकस्सवर्थɛसद्धिान्ते वेदान्तेषु चि गीयते॥” (Hṛṣīkeśa together with Lakṣmī, the Goddess whose form is compassion, is celebrated as protector in all established doctrines and the Vedāntas). The purported condition
+</details>
+
+<details><summary>मूलम्</summary>
+
+इति लक्ष्म्याम् अपि जगत्-सृष्टि-मोक्ष-प्रदानादि-कर्तृता-बोधक-विधि-सत्त्वात् साधना-व्यापकत्वाभावाच् च। [[P214]]
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अत एव न तुरीयः।  
-तत्-कर्तृता-बोधक-प्रमाण-सहस्र-सत्त्वात्।  
+तत्-कर्तृता-बोधक-प्रमाण-सहस्र-सत्त्वात्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+therefore fails to establish the intended exclusion [the transcript reads साधनव्यापकत्वाभावात्, which is awkward in context].
+</details>
+
+<details><summary>मूलम्</summary>
+
+अत एव न तुरीयः।  
+तत्-कर्तृता-बोधक-प्रमाण-सहस्र-सत्त्वात्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 "आनीद् अवातं स्वधया तद् एकम्" इत्य्-आदि-श्रुति-स्मृत्यादिभिर् भगवत्-कर्तृक-जगत्-सृष्ट्यादि-कर्तृताया लक्ष्म्यां प्रमिततया तद्-व्यतिरेक-साधक-व्यतिरेक-प्रतियोगित्वासम्भवेन  
-कस्याप्य् उपाधित्वेन शङ्कितुम् अशक्यत्वाच् च। 
+कस्याप्य् उपाधित्वेन शङ्कितुम् अशक्यत्वाच् च।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+For the same reason, not the fourth, since thousands of authorities convey her agency. Through revelation and tradition such as “आनीदवातं स्वधया तदेकं” (That one breathed without wind, with its own power), Lakṣmī's agency in the creation of the world and other acts performed by the Lord is established. Nothing can be suspected to be a limiting condition, for no absence of such a condition could establish the absence of that which has been proved in her.
+</details>
+
+<details><summary>मूलम्</summary>
+
+"आनीद् अवातं स्वधया तद् एकम्" इत्य्-आदि-श्रुति-स्मृत्यादिभिर् भगवत्-कर्तृक-जगत्-सृष्ट्यादि-कर्तृताया लक्ष्म्यां प्रमिततया तद्-व्यतिरेक-साधक-व्यतिरेक-प्रतियोगित्वासम्भवेन  
+कस्याप्य् उपाधित्वेन शङ्कितुम् अशक्यत्वाच् च।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यदि जगत्-सृष्ट्यादि-कर्तव्यता-विध्य्-अभावेन  
 तत्-कर्तृत्वाभावस्य तत्-विधि-सत्त्वे  
 कर्म-वश्यत्वस्य च लक्ष्म्याम् आपादनं क्रियेत, तदा भवन्-मते भगवत्य् एतद् दुर्निवारम्, यजमान-पत्न्या  
 यागान्तर्गत-व्यापारानुकूल-कृतिमत्त्व-लक्षण-कर्तृत्व-सत्त्वेन  
-तद्-दृष्टान्तेन लक्ष्म्या जगत्-सृष्ट्यादि-व्यापारानुकूल-कृतिमत्त्वस्यैवानुमन्तृता-विलक्षणस्य साधनेन सिद्ध-साधनानवकाशाच् च।  
-तस्माद् यजमान-पत्नी-न्याये न किञ्चिद् इति निरवद्यम्। [[P215]]
+तद्-दृष्टान्तेन लक्ष्म्या जगत्-सृष्ट्यादि-व्यापारानुकूल-कृतिमत्त्वस्यैवानुमन्तृता-विलक्षणस्य साधनेन सिद्ध-साधनानवकाशाच् च।
+</details>
 
----
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+If it were alleged that in the absence of an injunction to perform creation and the like Lakṣmī could not be their agent, and that if such an injunction existed she would be subject to karma, the same difficulty would be unavoidable for the Lord in your own view. Furthermore, the sacrificer's wife possesses agency in the form of effort conducive to the operations forming part of sacrifice. By this example what is established for Lakṣmī is effort conducive to the operations of creation and the like, distinct from mere consent [read अनुमन्तृत्वəवलक्षणस्य in context]. There is no scope for the objection of proving what is already accepted.
+</details>
+
+<details><summary>मूलम्</summary>
+
+यदि जगत्-सृष्ट्यादि-कर्तव्यता-विध्य्-अभावेन  
+तत्-कर्तृत्वाभावस्य तत्-विधि-सत्त्वे  
+कर्म-वश्यत्वस्य च लक्ष्म्याम् आपादनं क्रियेत, तदा भवन्-मते भगवत्य् एतद् दुर्निवारम्, यजमान-पत्न्या  
+यागान्तर्गत-व्यापारानुकूल-कृतिमत्त्व-लक्षण-कर्तृत्व-सत्त्वेन  
+तद्-दृष्टान्तेन लक्ष्म्या जगत्-सृष्ट्यादि-व्यापारानुकूल-कृतिमत्त्वस्यैवानुमन्तृता-विलक्षणस्य साधनेन सिद्ध-साधनानवकाशाच् च।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तस्माद् यजमान-पत्नी-न्याये न किञ्चिद् इति निरवद्यम्। [[P215]]
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Thus there is no fault whatsoever in the analogy of the sacrificer's wife.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तस्माद् यजमान-पत्नी-न्याये न किञ्चिद् इति निरवद्यम्। [[P215]]
+</details>
+
+<details><summary>लक्ष्मी-कटाक्षम् (श्रीवत्साङ्काचार्यः)</summary>
 
 2) इरण्डावदु पक्षमुम् तगादु. कणवऩ् सॆय्युम् वीडुकट्टुदल् मुदलाऩ सॆयल्गळिल् मऩैवियुम् अन्दन्द वेलैक्कु एऱ्ऱबडि वीडु कट्टुम् तॊऴिलिल् ईडुबडुवदाल् "इप्पडिच्चॆय्दे आगवेण्डुम्" ऎऩ्ऱ विधिवाक्यत्तै इङ्गॆल्लाम् काट्टमुडियादे.
 
@@ -3691,56 +12540,434 @@ Swami's taniyan is as follows—
 
 साक्षात्ताग जगत्सृष्ट्यादिगळैप् पिराट्टि सॆय्वदाय् विधिवाक्यमिल्लादबडियाल्, अप्पडि विधिवाक्यत्तैक् काट्टिऩाल् अदऩाल् कर्मवच्यत्वम् पिराट्टिक्कु वन्दुविडुमे ऎऩ्बीरागिल् - अप्पोदु उङ्गळ् पक्षत्तिल् भगवाऩिडमुम् इदु तडुक्कमुडियाद कुऱ्ऱमाय् अमैयुम्.
 
-यागत्तिल् ऎल्ला वेलैगळैयुम् यजमाऩ पत्ऩी सॆय्वदिल्लै. पत्नीसंयाजातिकळैये साक्षात्तागच् सॆय्गिऱाळ्. मऱ्ऱैय सॆयल्गळिल् अनुमति सॆय्वदे अवळ् कॊण्डदु. इप्पडियिरुक्क वेळ्वियै त्रुष्टान्दमाक्कि जगत्सृष्ट्यादिगळै पिराट्टिक्कुम् उण्डु ऎऩ सादिक्क मुऱ्पडुवदु पॊरुन्दुमा? ऎऩक्केळ्वि. जगत्सृष्ट्यादि व्यापारङ्गळिल् [[P217]] पिराट्टियिऩ् अनुमन्त्रुत्वम् ऎऩ्बदु जगत्सृष्ट्यादि व्यापारङ्गळिल् अवळुम् सॆयल्बडुवदु ऎऩ्बदागुम्. 
+यागत्तिल् ऎल्ला वेलैगळैयुम् यजमाऩ पत्ऩी सॆय्वदिल्लै. पत्नीसंयाजातिकळैये साक्षात्तागच् सॆय्गिऱाळ्. मऱ्ऱैय सॆयल्गळिल् अनुमति सॆय्वदे अवळ् कॊण्डदु. इप्पडियिरुक्क वेळ्वियै त्रुष्टान्दमाक्कि जगत्सृष्ट्यादिगळै पिराट्टिक्कुम् उण्डु ऎऩ सादिक्क मुऱ्पडुवदु पॊरुन्दुमा? ऎऩक्केळ्वि. जगत्सृष्ट्यादि व्यापारङ्गळिल् [[P217]] पिराट्टियिऩ् अनुमन्त्रुत्वम् ऎऩ्बदु जगत्सृष्ट्यादि व्यापारङ्गळिल् अवळुम् सॆयल्बडुवदु ऎऩ्बदागुम्.
+</details>
 
----
+</details>
 
-(ल.उ.दी) अत एव "दम्पति-प्रपदनं च व्यर्थम्" इत्य्-आदिकम् दूरोत्सारितम्।  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+(ल.उ.दी) अत एव "दम्पति-प्रपदनं च व्यर्थम्" इत्य्-आदिकम् दूरोत्सारितम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+For this reason the claim that surrender to the couple is futile is likewise removed.
+</details>
+
+<details><summary>मूलम्</summary>
+
+(ल.उ.दी) अत एव "दम्पति-प्रपदनं च व्यर्थम्" इत्य्-आदिकम् दूरोत्सारितम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 पुरुषकार-प्रपत्त्या रक्षा-विषयाप्रतिषेध-सिद्धौ अपि "शृणाति निखिलान् दोषान् श्रीणाति च गुणैर् जगत्", "वेरिमाड़ात् पूमेल् इरुप्पाल् विनै तीर्क्-कूमे" इत्य्-आदि-प्रमाण-सिद्धानिष्ट-निवृत्ति-पूर्वकेष्ट-प्रापण-रूप-रक्षा-सङ्कल्पाद्य्-आश्रयत्वा-सिद्ध्या तद्-उपयोगे  
-दम्पति-प्रपदनस्यावैयर्थ्यात्, अत एव "शृणाति" इति दोष-निवर्तनानुकूल-व्यापार-प्रतीतेर् अप्रतिषेधस्य व्यापार-रूपत्वाभावात् कथम् उपायत्व-प्रतीतिर् इति परास्तम्।  
-अप्रतिषेधातिरिक्तोपायत्वस्य बहु-प्रमाण-सम्प्रदायानुसारेण स्थापितत्वात्। 
+दम्पति-प्रपदनस्यावैयर्थ्यात्, अत एव "शृणाति" इति दोष-निवर्तनानुकूल-व्यापार-प्रतीतेर् अप्रतिषेधस्य व्यापार-रूपत्वाभावात् कथम् उपायत्व-प्रतीतिर् इति परास्तम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Even though surrender for intercession establishes that she will not prohibit protection [negative supplied in context], it does not establish her being the locus of the resolve and the like to protect by removing what is undesirable and procuring what is desired, established by such authorities as “शृणाɚत əनɝखिलान् दोषान् श्रीणाɚत चि गुणैजर्थगत्” (She destroys all faults and enriches the world with qualities) and the derivation śṛṇāti. Surrender to the couple is therefore not futile, since it is useful for this. Consequently the objection 'Since śṛṇāti conveys an operation conducive to removing faults, how could being the means be understood when non-prohibition is not an operation?'
+</details>
+
+<details><summary>मूलम्</summary>
+
+पुरुषकार-प्रपत्त्या रक्षा-विषयाप्रतिषेध-सिद्धौ अपि "शृणाति निखिलान् दोषान् श्रीणाति च गुणैर् जगत्", "वेरिमाड़ात् पूमेल् इरुप्पाल् विनै तीर्क्-कूमे" इत्य्-आदि-प्रमाण-सिद्धानिष्ट-निवृत्ति-पूर्वकेष्ट-प्रापण-रूप-रक्षा-सङ्कल्पाद्य्-आश्रयत्वा-सिद्ध्या तद्-उपयोगे  
+दम्पति-प्रपदनस्यावैयर्थ्यात्, अत एव "शृणाति" इति दोष-निवर्तनानुकूल-व्यापार-प्रतीतेर् अप्रतिषेधस्य व्यापार-रूपत्वाभावात् कथम् उपायत्व-प्रतीतिर् इति परास्तम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अप्रतिषेधातिरिक्तोपायत्वस्य बहु-प्रमाण-सम्प्रदायानुसारेण स्थापितत्वात्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+is refuted: meanshood beyond non-prohibition has been established in accordance with numerous authorities and tradition.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अप्रतिषेधातिरिक्तोपायत्वस्य बहु-प्रमाण-सम्प्रदायानुसारेण स्थापितत्वात्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न चैवं भू-धातोः प्राप्त्य्-अर्थकत्वेन णिज्-अर्थान्तर्भावे सति  
-प्रापकत्वस्यापि भू-शब्देन वक्तुं शक्यत्वात् भूम्याम् अप्य् उपायत्व-प्रसङ्ग इति वाच्यम्, 'शृणाति निखिलान् दोषान्' इति श्री-शब्दार्थ-निर्वचन-रूप-प्रमाणवत् प्रापकत्व-रूपतया भू-शब्दार्थ-निर्वचन-रूप-प्रमाणाभावात्।  
+प्रापकत्वस्यापि भू-शब्देन वक्तुं शक्यत्वात् भूम्याम् अप्य् उपायत्व-प्रसङ्ग इति वाच्यम्, 'शृणाति निखिलान् दोषान्' इति श्री-शब्दार्थ-निर्वचन-रूप-प्रमाणवत् प्रापकत्व-रूपतया भू-शब्दार्थ-निर्वचन-रूप-प्रमाणाभावात्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Nor does the same reasoning imply that Bhū is a means, on the ground that the root bhṛ conveys attainment and, with inclusion of a causative sense, the word could convey causing attainment. Unlike the authoritative derivation of Śrī, 'she destroys all faults', there is no authoritative derivation of the word referring to Bhū in the sense of procuring attainment [the transcript's भृ/भृम्याम् is uncertain].
+</details>
+
+<details><summary>मूलम्</summary>
+
+न चैवं भू-धातोः प्राप्त्य्-अर्थकत्वेन णिज्-अर्थान्तर्भावे सति  
+प्रापकत्वस्यापि भू-शब्देन वक्तुं शक्यत्वात् भूम्याम् अप्य् उपायत्व-प्रसङ्ग इति वाच्यम्, 'शृणाति निखिलान् दोषान्' इति श्री-शब्दार्थ-निर्वचन-रूप-प्रमाणवत् प्रापकत्व-रूपतया भू-शब्दार्थ-निर्वचन-रूप-प्रमाणाभावात्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 अन्यथा 'अग्रं नयतीत्य् अग्निः' इति व्युत्पत्त्या  
-अग्नेर् अपि मोक्ष-प्रदत्वं स्यात्। 
+अग्नेर् अपि मोक्ष-प्रदत्वं स्यात्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Otherwise, by the derivation “अग्रं नयतीत्यɟग्नः” (Agni is so called because he leads forward), Agni too would grant liberation.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अन्यथा 'अग्रं नयतीत्य् अग्निः' इति व्युत्पत्त्या  
+अग्नेर् अपि मोक्ष-प्रदत्वं स्यात्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न च "अग्निर् अवमो देवतानाम्, विष्णुः परमः" इति श्रुत्या  
 अग्नेर् अवमत्वावगमेन तद्-व्युत्पत्ति-विषयत्वासम्भवः, प्रत्युत "साक्षाद् अप्य् अविरोधं  
-जैमिनिः" इति सूत्र-भाष्यानुरोधेन भगवत्-परत्वम् एव स्याद् इति वाच्यम्, एवं सति "लक्ष्मीं प्रिय-सखीं देवीं", 
+जैमिनिः" इति सूत्र-भाष्यानुरोधेन भगवत्-परत्वम् एव स्याद् इति वाच्यम्, एवं सति "लक्ष्मीं प्रिय-सखीं देवीं",
+</details>
 
-> "महा-विभूतेस् सम्पूर्ण-षाड्गुण्य-वपुषः प्रभोः।
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Nor can it be argued that the scriptural statement “अɟग्नरवमो देवतानाम्, əवष्णुः परमः” (Agni is the lowest of the gods, Viṣṇu the highest) establishes Agni's inferiority and makes that derivation impossible in his case, and that on the contrary it refers to the Lord in conformity with the sūtra and commentary “साक्षादप्यəवरोधं जैɚमəनः” (Jaimini holds that there is no contradiction even in direct reference). For if so, consider “लक्ष्मीɚप्रयसखिीं देवीं” (The Goddess who is Lakṣmī's dear friend), and the following:
+</details>
+
+<details><summary>मूलम्</summary>
+
+न च "अग्निर् अवमो देवतानाम्, विष्णुः परमः" इति श्रुत्या  
+अग्नेर् अवमत्वावगमेन तद्-व्युत्पत्ति-विषयत्वासम्भवः, प्रत्युत "साक्षाद् अप्य् अविरोधं  
+जैमिनिः" इति सूत्र-भाष्यानुरोधेन भगवत्-परत्वम् एव स्याद् इति वाच्यम्, एवं सति "लक्ष्मीं प्रिय-सखीं देवीं",
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+> "महा-विभूतेस् सम्पूर्ण-षाड्गुण्य-वपुषः प्रभोः।  
 > भगवद्-वासुदेवस्य नित्यैवैषानपायिनी॥
-> एकैका वर्तते भिन्ना ज्योत्स्नेव हिम-दीधितेः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+She is eternally inseparable from the Lord Bhagavān Vāsudeva, whose form is full of the six qualities and great manifestations.
+</details>
+
+<details><summary>मूलम्</summary>
+
+> "महा-विभूतेस् सम्पूर्ण-षाड्गुण्य-वपुषः प्रभोः।  
+> भगवद्-वासुदेवस्य नित्यैवैषानपायिनी॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+> एकैका वर्तते भिन्ना ज्योत्स्नेव हिम-दीधितेः।  
 > सर्व-शक्त्यात्मना चैव विश्वं व्याप्य व्यवस्थिता॥
-> सर्वैश्वर्य-गुणोपेता नित्यं तद्-धर्म-धर्मिणी।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+She alone exists distinct, like moonlight from the moon, and remains pervading the universe in the form of all powers.
+</details>
+
+<details><summary>मूलम्</summary>
+
+> एकैका वर्तते भिन्ना ज्योत्स्नेव हिम-दीधितेः।  
+> सर्व-शक्त्यात्मना चैव विश्वं व्याप्य व्यवस्थिता॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+> सर्वैश्वर्य-गुणोपेता नित्यं तद्-धर्म-धर्मिणी।  
 > प्राण-शक्तिः परा ह्य् एषा सर्वेषाम् प्राणिनां भुवि॥
-> शक्तीनाम् अपि सर्वासां योनि-भूता परा फला।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Endowed with all qualities of sovereignty, eternally possessing his properties, she is indeed the supreme vital power of all living beings on earth.
+</details>
+
+<details><summary>मूलम्</summary>
+
+> सर्वैश्वर्य-गुणोपेता नित्यं तद्-धर्म-धर्मिणी।  
+> प्राण-शक्तिः परा ह्य् एषा सर्वेषाम् प्राणिनां भुवि॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+> शक्तीनाम् अपि सर्वासां योनि-भूता परा फला।  
 > यस्माल् लक्ष्म्य्-अंश-भूतास् ताः शक्तयो विश्वगाः सदा॥
-> कारणत्वेन तिष्ठन्ति सृजन्त्य् अस्मिंस् तद्-आज्ञाया।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+She is the supreme source of all powers, bestowing their fruit [the reading परा फला is uncertain]. Since those powers, which are portions of Lakṣmī,
+</details>
+
+<details><summary>मूलम्</summary>
+
+> शक्तीनाम् अपि सर्वासां योनि-भूता परा फला।  
+> यस्माल् लक्ष्म्य्-अंश-भूतास् ताः शक्तयो विश्वगाः सदा॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+> कारणत्वेन तिष्ठन्ति सृजन्त्य् अस्मिंस् तद्-आज्ञाया।  
 > तस्मात् प्रीता जगन्-माता श्रीर् यस्याच्युत-वल्लभ॥
-> सुप्रीताः शक्तयस् तस्य सिद्धिम् इष्टां दिशन्ति च।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+always pervade the universe, remain as causes and create within it at her command, therefore, for him with whom Śrī,
+</details>
+
+<details><summary>मूलम्</summary>
+
+> कारणत्वेन तिष्ठन्ति सृजन्त्य् अस्मिंस् तद्-आज्ञाया।  
+> तस्मात् प्रीता जगन्-माता श्रीर् यस्याच्युत-वल्लभ॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+> सुप्रीताः शक्तयस् तस्य सिद्धिम् इष्टां दिशन्ति च।  
 > एक एव जगत्-स्वामी शक्तिमान् अच्युतः प्रभुः॥
-> तद्-अंशाः शक्तिमन्तो ऽन्ये ब्रह्मेशानादयो ऽवराः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+mother of the world and beloved of Acyuta, is pleased, those powers are exceedingly pleased and grant the desired success.
+
+The Lord Acyuta, possessor of power, alone is master of the universe.
+</details>
+
+<details><summary>मूलम्</summary>
+
+> सुप्रीताः शक्तयस् तस्य सिद्धिम् इष्टां दिशन्ति च।  
+> एक एव जगत्-स्वामी शक्तिमान् अच्युतः प्रभुः॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+> तद्-अंशाः शक्तिमन्तो ऽन्ये ब्रह्मेशानादयो ऽवराः।  
 > तथैवैका परा शक्तिः श्रीस् तस्य करुणाश्रया॥
-> ज्ञानादि-षड्-गुणमयी या प्रोक्ता प्रकृतेः परा।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+The others, Brahmā, Īśāna and the rest, are inferior and possess powers which are portions of his.
+</details>
+
+<details><summary>मूलम्</summary>
+
+> तद्-अंशाः शक्तिमन्तो ऽन्ये ब्रह्मेशानादयो ऽवराः।  
+> तथैवैका परा शक्तिः श्रीस् तस्य करुणाश्रया॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+> ज्ञानादि-षड्-गुणमयी या प्रोक्ता प्रकृतेः परा।  
 > एकैव शक्तिः श्रीस् तस्य द्वितीया परिवर्तते॥
-> परावरेण रूपेण सर्वाकारा सनातनी।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Similarly Śrī is his one supreme power, the abode of compassion, declared to consist of the six qualities beginning with knowledge and to be beyond prakṛti. His power is Śrī alone;
+</details>
+
+<details><summary>मूलम्</summary>
+
+> ज्ञानादि-षड्-गुणमयी या प्रोक्ता प्रकृतेः परा।  
+> एकैव शक्तिः श्रीस् तस्य द्वितीया परिवर्तते॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+> परावरेण रूपेण सर्वाकारा सनातनी।  
 > अनन्त-नामधेया च शक्ति-चक्रस्य नायिका॥
-> जगच् चराचरम् इदं विश्वं व्याप्य व्यवस्थिता।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+the second power undergoes transformation [the juxtaposition of एकैव and ɘद्वतीया is interpreted as contrasting Śrī with the transforming power].
+</details>
+
+<details><summary>मूलम्</summary>
+
+> परावरेण रूपेण सर्वाकारा सनातनी।  
+> अनन्त-नामधेया च शक्ति-चक्रस्य नायिका॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+> जगच् चराचरम् इदं विश्वं व्याप्य व्यवस्थिता।  
 > तस्माद् एकैव परमा श्रीः ज्ञेया विश्व-रूपिणी॥
-> सौम्यासौम्येन रूपेण सा स्थिता वट-बीजवत्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+The eternal one possesses every form, higher and lower, bears infinite names and is the mistress of the circle of powers. She stands pervading this entire universe, movable and immovable.
+</details>
+
+<details><summary>मूलम्</summary>
+
+> जगच् चराचरम् इदं विश्वं व्याप्य व्यवस्थिता।  
+> तस्माद् एकैव परमा श्रीः ज्ञेया विश्व-रूपिणी॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+> सौम्यासौम्येन रूपेण सा स्थिता वट-बीजवत्।  
 > यो यो जगति पुम्भावः स विष्णुर् इति निश्चयः॥
-> यो यस् तु नारी-भावः स्यात् तत्र लक्ष्मीर् व्यवस्थिता।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Therefore she alone is to be known as the supreme one of universal form. She subsists in gentle and fierce forms like the banyan seed [read सौम्यारौद्रेण]. Whatever is male in the world is certainly Viṣṇu;
+</details>
+
+<details><summary>मूलम्</summary>
+
+> सौम्यासौम्येन रूपेण सा स्थिता वट-बीजवत्।  
+> यो यो जगति पुम्भावः स विष्णुर् इति निश्चयः॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+> यो यस् तु नारी-भावः स्यात् तत्र लक्ष्मीर् व्यवस्थिता।  
 > प्रकृतिः पुरुषश् चान्या तृतीया नैव विद्यते॥
-> अथ किं बहुनोक्तेन नर-नारीमयो हरिः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+wherever there is femaleness, Lakṣmī is present. There is prakṛti and there is puruṣa; there is no third.
+</details>
+
+<details><summary>मूलम्</summary>
+
+> यो यस् तु नारी-भावः स्यात् तत्र लक्ष्मीर् व्यवस्थिता।  
+> प्रकृतिः पुरुषश् चान्या तृतीया नैव विद्यते॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+> अथ किं बहुनोक्तेन नर-नारीमयो हरिः।  
 > अनेक-भेद-भिन्नस् तु क्रीडते परमेश्वरः॥
-> महाविभूति-दयितां ये स्तुवन्त्य् अच्युत-प्रियाम्।
-> ते प्राप्नुवन्ति परमां लक्ष्मीं संसिद्ध-चेतनाः॥" [[P218]]
+</details>
 
----
+<details><summary>सर्वाष् टीकाः</summary>
 
-(0.5) "दम्पतिगळ् इरुवरैयुम् शरणागतिसॆय्य वेण्डुम् ऎऩ्बदु वीण्" ऎऩ्ऱु पूर्वबक्षि कूऱिऩार्. इदु अडियोडु पॊय्, पुरुषकारप्रपत्ति पॆरियबिराट्टियारिडम् सॆय्वदु. तॊलैयवुम्, नमक्काग ऎम्बॆरुमाऩिडम् परिन्दु पेसवुम्, इदु मुदलिल् सॆय्दबिऱगु तिव्यदम्बदिगळ् इरुवरिडमुम् सॆय्वदु प्रदाऩमाऩ प्रपत्तियागुम्. ताऩे पुस्तगत्तैप् पार्त्तदाल् वन्द कोळाऱुदाऩ् पूर्वबक्षियै इप्पडियॆल्लाम् पेसवैक्किऱदु. मुऱैप्पडि आचार्यर्गळिडम् शरणागतियैच् सॆय्द पिऱगु, अवर्गळ् उपदेशित्त ओराऩोर्वऴियाय् श्रीमन्नादमुऩिगळ् कालम् तॊडङ्गि सम्ब्रदाय पेदमिऩ्ऱि अनुष्टित्तुवरुम् प्रपत्तिप्रयोगत्तै आचार्यरिडमिरुन्दु उपदेशमागप् पॆऱ्ऱु इदिल् तॆळिवु पॆऱवुम्.
+<details><summary>GPT-6.2 Sol</summary>
+
+What need is there of many words? Hari consists of male and female. The Supreme Lord sports, differentiated in manifold ways.
+</details>
+
+<details><summary>मूलम्</summary>
+
+> अथ किं बहुनोक्तेन नर-नारीमयो हरिः।  
+> अनेक-भेद-भिन्नस् तु क्रीडते परमेश्वरः॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+> महाविभूति-दयितां ये स्तुवन्त्य् अच्युत-प्रियाम्।  
+> ते प्राप्नुवन्ति परमां लक्ष्मीं संसिद्ध-चेतनाः॥
+" [[P218]]
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Those who praise the beloved of the Lord of great manifestations, the beloved of Acyuta, their consciousness perfected, attain the supreme Lakṣmī.
+</details>
+
+<details><summary>मूलम्</summary>
+
+> महाविभूति-दयितां ये स्तुवन्त्य् अच्युत-प्रियाम्।  
+> ते प्राप्नुवन्ति परमां लक्ष्मीं संसिद्ध-चेतनाः॥
+" [[P218]]
+</details>
+
+<details><summary>लक्ष्मी-कटाक्षम् (श्रीवत्साङ्काचार्यः)</summary>
+
+(ल.क) "दम्पतिगळ् इरुवरैयुम् शरणागतिसॆय्य वेण्डुम् ऎऩ्बदु वीण्" ऎऩ्ऱु पूर्वबक्षि कूऱिऩार्. इदु अडियोडु पॊय्, पुरुषकारप्रपत्ति पॆरियबिराट्टियारिडम् सॆय्वदु. तॊलैयवुम्, नमक्काग ऎम्बॆरुमाऩिडम् परिन्दु पेसवुम्, इदु मुदलिल् सॆय्दबिऱगु तिव्यदम्बदिगळ् इरुवरिडमुम् सॆय्वदु प्रदाऩमाऩ प्रपत्तियागुम्. ताऩे पुस्तगत्तैप् पार्त्तदाल् वन्द कोळाऱुदाऩ् पूर्वबक्षियै इप्पडियॆल्लाम् पेसवैक्किऱदु. मुऱैप्पडि आचार्यर्गळिडम् शरणागतियैच् सॆय्द पिऱगु, अवर्गळ् उपदेशित्त ओराऩोर्वऴियाय् श्रीमन्नादमुऩिगळ् कालम् तॊडङ्गि सम्ब्रदाय पेदमिऩ्ऱि अनुष्टित्तुवरुम् प्रपत्तिप्रयोगत्तै आचार्यरिडमिरुन्दु उपदेशमागप् पॆऱ्ऱु इदिल् तॆळिवु पॆऱवुम्.
 
 "शृणाति निखिलान् दोषान् श्रीणाति च गुणैर्जगत्" [श्रीः ऎऩ्ऱ सॊल्लाल् तॆरिविक्कप्पट्ट पिराट्टियाऩवर्, तऩ्ऩिडम् पुरुषकारप्रपत्तियै अनुष्टित्तवर्गळिऩ् ऎल्ला कुऱ्ऱङ्गळैयुम् पोक्कडिक्किऱाळ्. तमदु अऩन्दमाऩ कल्याणगुणङ्गळाल् उलगिऩरै ऎम्बॆरुमाऩै अडैयवैक्किऱाळ्], "वेरिमाऱाद पूमेलिरुप्पाळ् विऩैदीर्क्कुमे" *(तिरुवाय्मॊऴि ४.५.११)* [तुळियुम् वासऩै माऱाद वाडाद पूमेल् उऱैयुम् पॆरियबिराट्टियार् नमदु तीविऩैगळैप् पोक्कुवाळ्] इत्यादिगळाऩ प्रमाणङ्गळाल् संसारनिवृत्तियुम्, इष्टप्राप्तियुम् पिराट्टियिऩ् नमदु अनिष्टमाऩ मोक्षमडैवदागिय सङ्कल्पत्ताल् [[P219]]
 
@@ -3819,49 +13046,256 @@ Swami's taniyan is as follows—
 > ते प्राप्नुवन्ति परमां लक्ष्मीं संसिद्ध-चेतनाः॥"
 
 [महाविभूतिः ऎऩ्ऱु ऎम्बॆरुमाऩुक्कुप् पॆयर्. श्रीप्राम्हबुराणत्तिल् उळ्ळ "महाविभूतिर् भगवान्..." ऎऩ्ऱ च्लोकत्तै (मादवः 73) भगवत्कुणदर्बणत्तिल् श्रीबट्टर् ऎडुत्तरुळियुळ्ळार्. महाविभूतिः ऎऩ्ऩप्पट्ट ऎम्बॆरुमाऩुक्कु महिषियागवुळ्ळ अच्युदप्रियैयाऩ मिग उयर्न्द लष्मियै चित्ति अडैय विरुम्बि ऎवर्गळ् इन्द स्तुदियैक् कॊण्डु तुदिक्किऱार्गळो अवर्गळ् श्रीलक्ष्मि ऎऴुन्दरुळियिरुक्कुम् भगवाऩिऩ् परमबदत्तै अडैगिऱार्गळ्] ऎऩ्ऱु उळ्ळ वसऩङ्गळै कवऩिप्पदु. [[P225]]
+</details>
 
----
+</details>
 
-(ल.उ.दी) तथा अन्यत्र "नित्यैवैषा जगन्-माता विष्णोर् एषा ऽनपायिनी" इत्य्-आरभ्य "देव-तिर्यङ्-मनुष्येषु पुं-नामा भगवान् हरिः।  
-स्त्रीनाम्नी लक्ष्मीः मैत्रेय नानयोर् विद्यते परम्" इत्य्-आदि-पौराणिक-वचनैः "देवि त्वाम् अनु नीलया सह मही देव्यस् सहस्रं तथा" इत्य्-आदि-पूर्वाचार्य-सूक्तिभिश् च भूम्यादीनां लक्ष्मी-विभूतित्वावगमात् तथाविध-व्युत्पत्ति-विषयत्वासम्भवेन "देव-तिर्यङ्-मनुष्येषु पुं-नामा भगवान् हरिः।  
-स्त्रीनाम्नी लक्ष्मीः मैत्रेय नानयोर् विद्यते परम्॥", 
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+(ल.उ.दी) तथा अन्यत्र "नित्यैवैषा जगन्-माता विष्णोर् एषा ऽनपायिनी" इत्य्-आरभ्य "देव-तिर्यङ्-मनुष्येषु पुं-नामा भगवान् हरिः।
+
+स्त्रीनाम्नी लक्ष्मीः मैत्रेय नानयोर् विद्यते परम्" इत्य्-आदि-पौराणिक-वचनैः "देवि त्वाम् अनु नीलया सह मही देव्यस् सहस्रं तथा" इत्य्-आदि-पूर्वाचार्य-सूक्तिभिश् च भूम्यादीनां लक्ष्मी-विभूतित्वावगमात् तथाविध-व्युत्पत्ति-विषयत्वासम्भवेन "देव-तिर्यङ्-मनुष्येषु पुं-नामा भगवान् हरिः।
+
+स्त्रीनाम्नी लक्ष्मीः मैत्रेय नानयोर् विद्यते परम्॥
+",
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Likewise, from the Purāṇic passage beginning “əनत्यैवैषा जगन्माता əवष्णोरेषाऽनपाɚयनी” (This eternal mother of the world is inseparable from Viṣṇu) and continuing to “देवɚतयर्थङ्मनुष्येषु पुंनामा भगवान् हɗरः। स्त्रीनाम्नी लक्ष्मीमर्वैत्रेय नान्योर्र्थəवद्यते परम्” (Among gods, animals and humans, whatever has a masculine name is the Lord Hari, whatever has a feminine name is Lakṣmī; O Maitreya, nothing exists beyond the two), and from the earlier teachers' utterances such as “देəव त्वामनु नीळया सह मही देव्यस्सहस्त्रं तHा” (O Goddess, following you are Mahī with Nīḷā and a thousand goddesses), it is understood that Bhū and the others are Lakṣmī's manifestations. They cannot be the ultimate referent of a derivation of the aforesaid sort.
+</details>
+
+<details><summary>मूलम्</summary>
+
+(ल.उ.दी) तथा अन्यत्र "नित्यैवैषा जगन्-माता विष्णोर् एषा ऽनपायिनी" इत्य्-आरभ्य "देव-तिर्यङ्-मनुष्येषु पुं-नामा भगवान् हरिः।
+
+स्त्रीनाम्नी लक्ष्मीः मैत्रेय नानयोर् विद्यते परम्" इत्य्-आदि-पौराणिक-वचनैः "देवि त्वाम् अनु नीलया सह मही देव्यस् सहस्रं तथा" इत्य्-आदि-पूर्वाचार्य-सूक्तिभिश् च भूम्यादीनां लक्ष्मी-विभूतित्वावगमात् तथाविध-व्युत्पत्ति-विषयत्वासम्भवेन "देव-तिर्यङ्-मनुष्येषु पुं-नामा भगवान् हरिः।
+
+स्त्रीनाम्नी लक्ष्मीः मैत्रेय नानयोर् विद्यते परम्॥
+",
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > "स्व-रूपं स्वातन्त्र्यं भगवत इदं चन्द्र-वदने
-> त्वद्-आश्लेषोत्कर्षाद् भवति खलु निष्कर्ष-समये।
+> त्वद्-आश्लेषोत्कर्षाद् भवति खलु निष्कर्ष-समये।  
 > त्वम् असीर् अतश् श्रीः कमितुर् इदम् इत्थन्त्व-विभवा
-> तद्-अन्तर्भावात् त्वां न पृथग् अभिधत्ते श्रुतिर् अपि॥"
-
-इत्य्-आदि-प्रमाण-सम्प्रदाय-वचने लक्ष्म्या अपि सर्व-शब्दाभिधेयत्व-प्रतीत्या  
+> तद्-अन्तर्भावात् त्वां न पृथग् अभिधत्ते श्रुतिर् अपि॥
+" इत्य्-आदि-प्रमाण-सम्प्रदाय-वचने लक्ष्म्या अपि सर्व-शब्दाभिधेयत्व-प्रतीत्या  
 भगवत इव "साक्षाद् अप्य् अविरोधं जैमिनिः" इति सूत्र-विषयत्व-सम्भवेन  
-भू-शब्दस्यापि व्युत्पत्त्या लक्ष्मी-परत्वम् एव प्रत्युत स्यात्। 
+भू-शब्दस्यापि व्युत्पत्त्या लक्ष्मी-परत्वम् एव प्रत्युत स्यात्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+On the other hand, in the authorities and tradition, “देवɚतयर्थङ्मनुष्येषु पुंनामा भगवान् हɗरः। स्त्रीनाम्नी लक्ष्मीः मैत्रेय नान्योर्र्थəवद्यते परम्॥” (Among gods, animals and humans, whatever has a masculine name is the Lord Hari, whatever has a feminine name is Lakṣmī; O Maitreya, nothing exists beyond the two), and:
+
+O moon-faced one, this essential nature and independence of the Lord becomes, by the excellence of its union with you, manifest in the determination of his very self [the middle expression is corrupt]. Hence you are Śrī, the glory of your beloved extending to his very being; because you are included in him, even revelation does not mention you separately. [The wording त्वमसीरातश्र्रीः and इदɚमत्त्वन्तəवभवा is uncertain.]
+
+Lakṣmī too is understood to be denoted by all words, and so, like the Lord, she can be the subject of the sūtra “साक्षादप्यəवरोधं जैɚमəनः” (Jaimini holds that there is no contradiction even in direct reference).
+</details>
+
+<details><summary>मूलम्</summary>
+
+> "स्व-रूपं स्वातन्त्र्यं भगवत इदं चन्द्र-वदने
+> त्वद्-आश्लेषोत्कर्षाद् भवति खलु निष्कर्ष-समये।  
+> त्वम् असीर् अतश् श्रीः कमितुर् इदम् इत्थन्त्व-विभवा
+> तद्-अन्तर्भावात् त्वां न पृथग् अभिधत्ते श्रुतिर् अपि॥
+" इत्य्-आदि-प्रमाण-सम्प्रदाय-वचने लक्ष्म्या अपि सर्व-शब्दाभिधेयत्व-प्रतीत्या  
+भगवत इव "साक्षाद् अप्य् अविरोधं जैमिनिः" इति सूत्र-विषयत्व-सम्भवेन  
+भू-शब्दस्यापि व्युत्पत्त्या लक्ष्मी-परत्वम् एव प्रत्युत स्यात्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न चैवं विष्णु-पत्नीत्वादिभिः लक्ष्म्या अपि भगवद्-विभूतित्वावगमनेन  
 एतद्व्युत्पत्ति-विषयत्वासम्भवने  
-भगवत एव तद् विषयत्वं किं न स्याद् इति वाच्यम्।  
-"आनीद् अवातं स्वधया तद् एकम्", 
+भगवत एव तद् विषयत्वं किं न स्याद् इति वाच्यम्।
+</details>
 
-> "ताव् इमौ एकधैवोक्तौ भेद्य-भेदक-भावतः।
-> पृथक्त्वेन च शास्त्रेषु जगद्-हेतुतयोदितौ॥"
+<details><summary>सर्वाष् टीकाः</summary>
 
-> "नैव शक्त्या विना कश्चिच् छक्तिमान् अस्ति कारणम्।
-> न च शक्तिमता शक्तिर् विना काप्य् अवतिष्ठते॥"
+<details><summary>GPT-6.2 Sol</summary>
 
-> "तत्-तत्-गौरवम् आश्रित्य मन्त्र-वेदान्त-पारगैः।
-> जगद्-हेतुतया देवौ एकैकाव् इव दर्शितौ॥"
+Consequently, on the contrary, the derivation of the word concerning Bhū could ultimately refer to Lakṣmī. Nor can one object that because Lakṣmī too is known as a manifestation of the Lord by 'wife of Viṣṇu' and similar expressions, she cannot be the referent of this derivation, and therefore the Lord alone should be its referent.
+</details>
 
-"प्रथम-जं देव हविषा विधेम", "[[तरह|तं ह]] देवम् आत्म-बुद्धि-प्रसादं मुमुक्षुर् वै शरणम् अहं प्रपद्ये", "लक्ष्मीं च मां सुरेशेश द्वयेन शरणं गतः", "माम् एकं च श्रिया युक्तं भक्ति-युक्तो नरोत्तमः।  
-द्वयेन मन्त्र-रत्नेन मत्-प्रियेण भजेत् सदा", "लक्ष्म्या सह हृषीकेशो देव्या कारुण्य-रूपया।  
-रक्षकस् सर्व-सिद्धान्ते वेदान्तेषु च गीयते", "अन्योन्येनाविनाभावाद् अन्योन्येन समन्वयात्।  
-तादात्म्यं विद्धि सम्बन्धं मम नाथस्य चोभयोः॥" इत्य्-आदि-बहु-प्रमाणैर् उभयोर् अपि साहित्येन कारणत्व-रक्षकत्वाद्य्-अवगमेन "शृणाति निखिलान् दोषान् श्रीणाति च गुणैर् जगत्।  
+<details><summary>मूलम्</summary>
+
+न चैवं विष्णु-पत्नीत्वादिभिः लक्ष्म्या अपि भगवद्-विभूतित्वावगमनेन  
+एतद्व्युत्पत्ति-विषयत्वासम्भवने  
+भगवत एव तद् विषयत्वं किं न स्याद् इति वाच्यम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+"आनीद् अवातं स्वधया तद् एकम्",
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Consider the numerous authorities:
+</details>
+
+<details><summary>मूलम्</summary>
+
+"आनीद् अवातं स्वधया तद् एकम्",
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+> "ताव् इमौ एकधैवोक्तौ भेद्य-भेदक-भावतः।  
+> पृथक्त्वेन च शास्त्रेषु जगद्-हेतुतयोदितौ॥
+"
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+“आनीदवातं स्वधया तदेकं” (That one breathed without wind, with its own power).
+</details>
+
+<details><summary>मूलम्</summary>
+
+> "ताव् इमौ एकधैवोक्तौ भेद्य-भेदक-भावतः।  
+> पृथक्त्वेन च शास्त्रेषु जगद्-हेतुतयोदितौ॥
+"
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+> "नैव शक्त्या विना कश्चिच् छक्तिमान् अस्ति कारणम्।  
+> न च शक्तिमता शक्तिर् विना काप्य् अवतिष्ठते॥
+"
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+These two are spoken of as one because of the relation of qualified and qualifier, and separately in the scriptures they are declared as the two causes of the universe. No possessor of power is a cause without power, and power does not subsist without its possessor.
+</details>
+
+<details><summary>मूलम्</summary>
+
+> "नैव शक्त्या विना कश्चिच् छक्तिमान् अस्ति कारणम्।  
+> न च शक्तिमता शक्तिर् विना काप्य् अवतिष्ठते॥
+"
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+> "तत्-तत्-गौरवम् आश्रित्य मन्त्र-वेदान्त-पारगैः।  
+> जगद्-हेतुतया देवौ एकैकाव् इव दर्शितौ॥
+"
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Taking account of the importance of each [read गौरवम्], those who have mastered the mantras and Vedānta have represented each of the two divine beings as though individually the cause of the world.
+</details>
+
+<details><summary>मूलम्</summary>
+
+> "तत्-तत्-गौरवम् आश्रित्य मन्त्र-वेदान्त-पारगैः।  
+> जगद्-हेतुतया देवौ एकैकाव् इव दर्शितौ॥
+"
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+"प्रथम-जं देव हविषा विधेम", "[[तरह|तं ह]] देवम् आत्म-बुद्धि-प्रसादं मुमुक्षुर् वै शरणम् अहं प्रपद्ये", "लक्ष्मीं च मां सुरेशेश द्वयेन शरणं गतः", "माम् एकं च श्रिया युक्तं भक्ति-युक्तो नरोत्तमः।
+
+द्वयेन मन्त्र-रत्नेन मत्-प्रियेण भजेत् सदा", "लक्ष्म्या सह हृषीकेशो देव्या कारुण्य-रूपया।
+
+रक्षकस् सर्व-सिद्धान्ते वेदान्तेषु च गीयते", "अन्योन्येनाविनाभावाद् अन्योन्येन समन्वयात्।
+
+तादात्म्यं विद्धि सम्बन्धं मम नाथस्य चोभयोः॥
+" इत्य्-आदि-बहु-प्रमाणैर् उभयोर् अपि साहित्येन कारणत्व-रक्षकत्वाद्य्-अवगमेन "शृणाति निखिलान् दोषान् श्रीणाति च गुणैर् जगत्।
+
 श्रीयते चानिखिलैर् नित्यं श्रयते च परं पदम्" इत्य्-अत्र भगवत्-कर्मक-श्रयण-कर्तृत्वेन निर्ज्ञात-भगवद्-भेदाया लक्ष्म्या एव निखिल-दोष-निवारकत्व-लक्षण-मोक्ष-प्रदत्व-प्रतीत्या च तद्-व्युत्पत्त्या  
 भगवद्-विषयत्व-शङ्काया अनवकाश-पराहतत्वात् 'श्रीयते', 'श्रयते', 'शृणोति', 'श्रावयति' इति व्युत्पत्ति-चतुष्टयस्य पुरुषकारत्व-विषयत्व-सम्भवे ऽपि 'शृणाति', 'श्रीणाति' इति व्युत्पत्त्योस् सकल-दोष-निरासकत्व-  
 तद्-उपयुक्त-सर्व-विषयक-समस्त-कल्याण-गुणैर् आश्रित-गुण-गण-परिपाक-हेतुत्व-परयोः कथञ्चिद् अपि पुरुषकार-विषयत्वासम्भवात्, प्रत्युत 'श्रयते', 'श्रावयति' इति व्युत्पत्ति-द्वयेनैव सामर्थ्यात् परार्थं श्रयते, परोक्तं श्रावयति इत्य् अर्थ-प्रतीत्या  
 पुरुषकारत्व-प्रतीतेः 'श्रीणाति', 'शृणोति', 'श्रीयते', 'शृणाति' इति व्युत्पत्ति-चतुष्टयस्यापि ज्ञान-शक्ति-बलैश्वर्य-वीर्य-तेजस्-सौशील्य-वात्सल्य-कारुण्यादि-सर्व-विषयक-समस्त-कल्याण-गुणैः  
-उपायत्वोपयुक्त- आश्रित-गुण-परिपाक-हेतुत्व-वाक्य-श्रवण- तद्-अनुष्ठित-न्यासोपासन-विषय-भाव-तद्-दोष-निवारण-प्रतिपादन-परस्योपायत्व एव स्वारस्याच् च।  
+उपायत्वोपयुक्त- आश्रित-गुण-परिपाक-हेतुत्व-वाक्य-श्रवण- तद्-अनुष्ठित-न्यासोपासन-विषय-भाव-तद्-दोष-निवारण-प्रतिपादन-परस्योपायत्व एव स्वारस्याच् च।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+“प्रHमजं देवं हəवषा əवधेम” (Let us worship the first-born God with oblation); “तन्त्व देवम् आत्मबुɛद्धिप्रसादं मुमुक्षुवर्वै शिरणमहं प्रपद्ये” (Desiring liberation, I take refuge in that God who illumines knowledge of the Self [read तं ह देवं]); “लक्ष्मीं चि मां सुरेशिेशि द्वयेन शिरणं गतः” (O lord of the gods, having taken refuge in Lakṣmī and me by the Dvaya); “मामेकश्च ɛश्रया युüतं भɡüतयुüतो नरोत्तिमः। द्वयेन मन्त्ररत्नेन मɚप्रयेण भजेत् सदा” (The best of men, endowed with devotion, should always worship me alone united with Śrī by the Dvaya, the jewel of mantras dear to me [read मामेकं चि and मɟत्प्रयेण]); “लक्ष्म्या सह हृषीकेशिो देव्या कारुण्यरूपया। रक्षकस्सवर्थɛसद्धिान्ते वेदान्तेषु चि गीयते॥” (Hṛṣīkeśa together with Lakṣmī, the Goddess whose form is compassion, is celebrated as protector in all established doctrines and the Vedāntas); and “अन्योयेनाəवनाभावादन्त्योयेन समन्वयत्। तादात्म्यं əवɛद्धि संबंधं मम नाHस्य चिोभयोः” (Because of mutual inseparability and mutual association, know the relation of identity to be the relation between me and my Lord [read अन्योन्येन and समन्वयात्]).
+
+By these and other authorities causality, protection and the like are understood as belonging to both conjointly. In addition, in the derivation of the name Śrī:
+
+She destroys all faults; she enriches the world with qualities; she is resorted to by all; and she resorts to the supreme abode [the third quarter is corrupt, read चि əनɝखिलैɽनंत्यं approximately].
+
+Lakṣmī's distinction from the Lord is definitely known through her being the agent of resorting to him. It is she who is understood to grant liberation, consisting in the removal of all faults. Therefore the suspicion that the derivation refers to the Lord is utterly excluded. Although the four derivations śrīyate (she is resorted to), śrayate (she resorts to), śṛṇoti (she hears), and śrāvayati (she causes to hear) may refer to intercession, the two derivations śṛṇāti (she destroys) and śrīṇāti (she enriches), which refer respectively to removing all faults and bringing the qualities of those who take refuge to maturity through all auspicious qualities of universal scope appropriate to that purpose, cannot by any means refer merely to intercession. On the contrary, by the force of their meaning, the two derivations śrayate and śrāvayati alone convey that she resorts to the Lord for another's sake and causes another's words to be heard, and thus establish intercession. The four derivations śrīṇāti, śṛṇoti, śrīyate and śṛṇāti, moreover, naturally refer to meanshood: bringing to maturity the qualities of those who take refuge through her auspicious qualities of universal scope relevant to meanshood, such as knowledge, power, strength, sovereignty, vigour, splendour, gracious condescension, affection and compassion; hearing their words; being the object of their surrender or meditation; and removing their faults, respectively.
+</details>
+
+<details><summary>मूलम्</summary>
+
+"प्रथम-जं देव हविषा विधेम", "[[तरह|तं ह]] देवम् आत्म-बुद्धि-प्रसादं मुमुक्षुर् वै शरणम् अहं प्रपद्ये", "लक्ष्मीं च मां सुरेशेश द्वयेन शरणं गतः", "माम् एकं च श्रिया युक्तं भक्ति-युक्तो नरोत्तमः।
+
+द्वयेन मन्त्र-रत्नेन मत्-प्रियेण भजेत् सदा", "लक्ष्म्या सह हृषीकेशो देव्या कारुण्य-रूपया।
+
+रक्षकस् सर्व-सिद्धान्ते वेदान्तेषु च गीयते", "अन्योन्येनाविनाभावाद् अन्योन्येन समन्वयात्।
+
+तादात्म्यं विद्धि सम्बन्धं मम नाथस्य चोभयोः॥
+" इत्य्-आदि-बहु-प्रमाणैर् उभयोर् अपि साहित्येन कारणत्व-रक्षकत्वाद्य्-अवगमेन "शृणाति निखिलान् दोषान् श्रीणाति च गुणैर् जगत्।
+
+श्रीयते चानिखिलैर् नित्यं श्रयते च परं पदम्" इत्य्-अत्र भगवत्-कर्मक-श्रयण-कर्तृत्वेन निर्ज्ञात-भगवद्-भेदाया लक्ष्म्या एव निखिल-दोष-निवारकत्व-लक्षण-मोक्ष-प्रदत्व-प्रतीत्या च तद्-व्युत्पत्त्या  
+भगवद्-विषयत्व-शङ्काया अनवकाश-पराहतत्वात् 'श्रीयते', 'श्रयते', 'शृणोति', 'श्रावयति' इति व्युत्पत्ति-चतुष्टयस्य पुरुषकारत्व-विषयत्व-सम्भवे ऽपि 'शृणाति', 'श्रीणाति' इति व्युत्पत्त्योस् सकल-दोष-निरासकत्व-  
+तद्-उपयुक्त-सर्व-विषयक-समस्त-कल्याण-गुणैर् आश्रित-गुण-गण-परिपाक-हेतुत्व-परयोः कथञ्चिद् अपि पुरुषकार-विषयत्वासम्भवात्, प्रत्युत 'श्रयते', 'श्रावयति' इति व्युत्पत्ति-द्वयेनैव सामर्थ्यात् परार्थं श्रयते, परोक्तं श्रावयति इत्य् अर्थ-प्रतीत्या  
+पुरुषकारत्व-प्रतीतेः 'श्रीणाति', 'शृणोति', 'श्रीयते', 'शृणाति' इति व्युत्पत्ति-चतुष्टयस्यापि ज्ञान-शक्ति-बलैश्वर्य-वीर्य-तेजस्-सौशील्य-वात्सल्य-कारुण्यादि-सर्व-विषयक-समस्त-कल्याण-गुणैः  
+उपायत्वोपयुक्त- आश्रित-गुण-परिपाक-हेतुत्व-वाक्य-श्रवण- तद्-अनुष्ठित-न्यासोपासन-विषय-भाव-तद्-दोष-निवारण-प्रतिपादन-परस्योपायत्व एव स्वारस्याच् च।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 तस्माद् "श्रीयते श्रयत इत्य्-आदिकं  
 न मोक्ष-प्रदत्वम्" इत्य्-अन्तं निरस्तम्। [[P226]]
+</details>
 
----
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Thus the argument beginning 'by the derivations śrīyate, śrayate and so forth' and ending 'not the granting of liberation' is refuted.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तस्माद् "श्रीयते श्रयत इत्य्-आदिकं  
+न मोक्ष-प्रदत्वम्" इत्य्-अन्तं निरस्तम्। [[P226]]
+</details>
+
+<details><summary>लक्ष्मी-कटाक्षम् (श्रीवत्साङ्काचार्यः)</summary>
 
 (ल.क) मेलुम् मऱ्ऱोरिडत्तिल् [श्रीविष्णुबुराणत्तिल्] "नित्यैवैषा जगन्माता विष्णोः श्रीः अनपायिनी" [इन्द पॆरिय पिराट्टियार् श्रीविष्णुवै विट्टु कणमुम् पिरियामल् ऎप्पोदुम् उळ्ळवळ्] ऎऩ्ऱु तॊडङ्गि, "देवतिर्यङ्मनुष्येषु पुंनामा भगवान् हरिः। स्त्रीनाम्नी लक्ष्मीः मैत्रेय नानयोर्विद्यते परम्" ऎऩ्ऱु पलमुऱै काट्टियबडियुम्, "देवि! त्वामनु नीलया सह मही देव्यः सहस्रं तथा" पोऩ्ऱ पूर्वाचार्य श्रीसूक्तिगळालुम् पूमि-नीळादि तेवियर् लक्ष्मियिऩ् विबूदियैच् सेर्न्दवर्गळ् - ऎऩ्ऱु एऱ्पडुगिऱबडियाल् नाङ्गळ् कूऱियदे तगुम्. 
 
@@ -3914,39 +13348,284 @@ Swami's taniyan is as follows—
 इप्पडि श्रीः ऎऩ्ऱ श्रीसप्तत्तिऩ् नालुविदमाऩ व्युत्पत्तिगळुम् पुरुषकारविषयत्तैये विवरिक्क वन्ददागक् कॊण्डालुम्, शृणाति = नमदु तॊल्लैगळै नीक्कुगिऱाळ्, श्रीणाति = नम् तॊल्लैगळै नीक्कत् तेवैयाऩ समस्तकल्याण कुणङ्गळुडऩ् कूडियवळ् ऎऩ्ऱ इन्द इरण्डु व्युत्पत्तिगळुम् पुरुषकार विषयत्तिल् नयऩम् पण्णमुडियादवैगळ्.
 
 इऩ्ऩमुम् केट्टाल् श्रयते = जीवर्गळैप् पादुगाप्पत् इऱैयुम् अगलामल् भगवाऩै आच्रयित्तिरुक्किऱाळ्, श्रावयति = जीवर्गळिऩ् कुऱैगळै ऎम्बॆरुमाऩ् केट्कुम् पडिच्चॆय्गिऱाळ् - ऎऩ्ऱ पडियाल् इन्द इरण्डु व्युत्पत्तिगळिल् मट्टिलुमे पुरुषकारत्वम् = परिन्दु पेसुवदु – ऎऩ्बदु चित्तिक्कुम्. शृणाति, श्रीणाति, [[P230]] श्रीयते, श्रयते ऎऩ्गिऱ नाऩ्गु व्युत्पत्तिगळालुम् पिराट्टिक्कु उपायमाग इरुप्पदऱ्कुत् तगुन्द ज्ञान-शक्ति-बलैश्वर्य-वीर्य-तेजस्-सौशील्य-वात्सल्य-कारुण्यादिना प्रवर्त्तिक्कुम् समस्त कल्याण कुणङ्गळुडऩ् ऎप्पोदुम् कूडियनिलै विळक्कप्पट्टदु. आच्रिदर्गळिऩ् कुणङ्गळिऩ् परिबागत्तै उण्डु पण्णुगिऱाळ्. जीवऩ् अनुष्टित्त परन्यास – उपासनादिगळाऩ उपायत्ताल् प्रीतियै अडैन्दु - जीवऩिडमुळ्ळ दोषङ्गळैक् कळैगिऱाळ् ऎऩ्बदे स्वरसमाऩ पॊरुळ्. आगवे "श्रीयते श्रयते इत्यादिकं न मोक्षप्रदत्वम्" ऎऩ्बदु अडियोडु पॊरुन्दादु.
+</details>
 
----
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 (ल.उ.दी) एतत् सर्वम् अभिप्रेत्य एक-शब्दार्थ-व्याख्यानावसरे  
 ऽनुगृहीतम् निगमान्त-देशिकैश् चरम्-श्लोकाधिकारे -
+</details>
 
-> "प्राप्यस्यैव प्रापकत्वं स्व-प्राधान्य-निवारणम्।
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Vedānta Deśika’s concluding testimony
+
+Having all this in view, Nigamānta Deśika graciously taught the following in the Caramaśloka-adhikāra, on the occasion of explaining the word eka:
+</details>
+
+<details><summary>मूलम्</summary>
+
+(ल.उ.दी) एतत् सर्वम् अभिप्रेत्य एक-शब्दार्थ-व्याख्यानावसरे  
+ऽनुगृहीतम् निगमान्त-देशिकैश् चरम्-श्लोकाधिकारे -
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+> "प्राप्यस्यैव प्रापकत्वं स्व-प्राधान्य-निवारणम्।  
 > प्रपत्तेर् व्याज-मात्रत्वम् अन्योपायैर् अनन्वयः॥
-> तद्-अङ्गैर अप्य् असम्बन्धः सर्व-साध्येष्व् अभिन्नता।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+The very goal is the means of attainment; one's own primacy is excluded; surrender is merely the occasion; there is no conjunction with other means;
+</details>
+
+<details><summary>मूलम्</summary>
+
+> "प्राप्यस्यैव प्रापकत्वं स्व-प्राधान्य-निवारणम्।  
+> प्रपत्तेर् व्याज-मात्रत्वम् अन्योपायैर् अनन्वयः॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+> तद्-अङ्गैर अप्य् असम्बन्धः सर्व-साध्येष्व् अभिन्नता।  
 > इत्थम् अर्थाः षड् आचार्यैर् एक-शब्देन दर्शिताः॥
-> केचित् तु एक-शब्दार्थं शरण्यैक्यं प्रचक्षते।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+there is no connection even with their subsidiary limbs; and there is no difference in the means for the various ends to be attained. Thus the teachers have shown six meanings of the word eka.
+</details>
+
+<details><summary>मूलम्</summary>
+
+> तद्-अङ्गैर अप्य् असम्बन्धः सर्व-साध्येष्व् अभिन्नता।  
+> इत्थम् अर्थाः षड् आचार्यैर् एक-शब्देन दर्शिताः॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+> केचित् तु एक-शब्दार्थं शरण्यैक्यं प्रचक्षते।  
 > विशिनष्टि तद् आपि श्रीर् गुण-विग्रहवत् प्रभुम्॥
-> ईश्वरी सर्व-भूतानाम् इयं भगवतः प्रिया।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Some here declare the meaning of eka to be the unity of the refuge. Even then, Śrī qualifies the Lord, like his qualities and divine form.
+</details>
+
+<details><summary>मूलम्</summary>
+
+> केचित् तु एक-शब्दार्थं शरण्यैक्यं प्रचक्षते।  
+> विशिनष्टि तद् आपि श्रीर् गुण-विग्रहवत् प्रभुम्॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+> ईश्वरी सर्व-भूतानाम् इयं भगवतः प्रिया।  
 > संश्रित-त्राण-दीक्षायां सह-धर्म-चरी स्मृता॥
-> एकं जगद्-उपादानम् इत्य्-उक्ते ऽपि प्रमाणतः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+This beloved of the Lord, the mistress of all beings, is declared to be his partner in dharma in the undertaking of protecting those who have sought refuge.
+</details>
+
+<details><summary>मूलम्</summary>
+
+> ईश्वरी सर्व-भूतानाम् इयं भगवतः प्रिया।  
+> संश्रित-त्राण-दीक्षायां सह-धर्म-चरी स्मृता॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+> एकं जगद्-उपादानम् इत्य्-उक्ते ऽपि प्रमाणतः।  
 > यथा अपेक्षित-वैशिष्ट्यं तथा अत्रापि भविष्यति॥
-> एकोपास्ति-विधाने ऽपि गुणादीनां यथा अन्वयः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Even when it is declared by authority that the material cause of the world is one, the qualification required in the context is accepted. So it shall be here too.
+</details>
+
+<details><summary>मूलम्</summary>
+
+> एकं जगद्-उपादानम् इत्य्-उक्ते ऽपि प्रमाणतः।  
+> यथा अपेक्षित-वैशिष्ट्यं तथा अत्रापि भविष्यति॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+> एकोपास्ति-विधाने ऽपि गुणादीनां यथा अन्वयः।  
 > तथा एक-शरण-व्रज्या-विधाने ऽप्य् अनुमन्यताम्॥
-> यथा गुणादि-वैशिष्ट्ये सिद्धोपायैक्यम् अक्षतम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Just as qualities and the like are included even when meditation upon one is enjoined, accept the same when the taking of one refuge is enjoined.
+</details>
+
+<details><summary>मूलम्</summary>
+
+> एकोपास्ति-विधाने ऽपि गुणादीनां यथा अन्वयः।  
+> तथा एक-शरण-व्रज्या-विधाने ऽप्य् अनुमन्यताम्॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+> यथा गुणादि-वैशिष्ट्ये सिद्धोपायैक्यम् अक्षतम्।  
 > एवं पत्नी-विशिष्टत्वे ऽप्य् अभिमतं शास्त्र-चक्षुषाम्॥
-> प्रभा-प्रभावतोर् यद्वद् एकोक्ताव् इतरान्वयः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Just as the unity of the already-existent means remains intact when it is qualified by qualities and the like, so it remains intact when qualified by his wife, in the view of those whose eyes are the scriptures.
+</details>
+
+<details><summary>मूलम्</summary>
+
+> यथा गुणादि-वैशिष्ट्ये सिद्धोपायैक्यम् अक्षतम्।  
+> एवं पत्नी-विशिष्टत्वे ऽप्य् अभिमतं शास्त्र-चक्षुषाम्॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+> प्रभा-प्रभावतोर् यद्वद् एकोक्ताव् इतरान्वयः।  
 > एवम् अन्यतरोक्तौ स्यात् सह-वृत्त्यभिधानतः॥
-> स्मरन्ति चैनां मुनयः संसारार्णव-तारिणीम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Just as, when either radiance or the radiant one is mentioned, the other is included, so it is here upon mention of either, because their concomitance is declared.
+</details>
+
+<details><summary>मूलम्</summary>
+
+> प्रभा-प्रभावतोर् यद्वद् एकोक्ताव् इतरान्वयः।  
+> एवम् अन्यतरोक्तौ स्यात् सह-वृत्त्यभिधानतः॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+> स्मरन्ति चैनां मुनयः संसारार्णव-तारिणीम्।  
 > ऊचतुस् स्वयम् अप्य् एतत् सात्त्वतादिषु ताव् उभौ॥
-> उपायोपेय-दशयोर् द्वये ऽपि श्रीस् समन्विता।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+The sages also declare her to be the one who carries beings across the ocean of saṃsāra. The two themselves have stated this in the Sāttvata and other scriptures.
+</details>
+
+<details><summary>मूलम्</summary>
+
+> स्मरन्ति चैनां मुनयः संसारार्णव-तारिणीम्।  
+> ऊचतुस् स्वयम् अप्य् एतत् सात्त्वतादिषु ताव् उभौ॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+> उपायोपेय-दशयोर् द्वये ऽपि श्रीस् समन्विता।  
 > इष्टा च शेषिणि द्वन्द्वे शेष-वृत्तिर् यथोचिता॥
-> अतः अनन्य-परानेक-श्रुति-स्मृत्य्-अनुसारतः।
-> पत्नी-विशिष्ट एवैकः प्रपत्तव्य इहोदितः॥" [[P231]]
+</details>
 
-तद् एवं लक्ष्म्याः पुरुष-कारत्ववद् उपायत्वस्यापि श्रुति-स्मृति-भगवच्-छास्त्र-सम्प्रदाय-सिद्धतया पुरुषकार-प्रपदन-पूर्वकं लक्ष्मी-विशिष्ट-भगवच्-चरणारविन्द-शरणागत्यैव  
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+In both conditions, as the means and as the goal, Śrī is included; and in relation to the couple who are the masters, an appropriate attitude of service is desired.
+</details>
+
+<details><summary>मूलम्</summary>
+
+> उपायोपेय-दशयोर् द्वये ऽपि श्रीस् समन्विता।  
+> इष्टा च शेषिणि द्वन्द्वे शेष-वृत्तिर् यथोचिता॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+> अतः अनन्य-परानेक-श्रुति-स्मृत्य्-अनुसारतः।  
+> पत्नी-विशिष्ट एवैकः प्रपत्तव्य इहोदितः॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Therefore, in accordance with the many revelations and traditional texts admitting no other purport, the one who is declared here as the object of surrender is the Lord qualified by his wife.
+</details>
+
+<details><summary>मूलम्</summary>
+
+> अतः अनन्य-परानेक-श्रुति-स्मृत्य्-अनुसारतः।  
+> पत्नी-विशिष्ट एवैकः प्रपत्तव्य इहोदितः॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+" [[P231]] तद् एवं लक्ष्म्याः पुरुष-कारत्ववद् उपायत्वस्यापि श्रुति-स्मृति-भगवच्-छास्त्र-सम्प्रदाय-सिद्धतया पुरुषकार-प्रपदन-पूर्वकं लक्ष्मी-विशिष्ट-भगवच्-चरणारविन्द-शरणागत्यैव  
 मोक्ष-सिद्धिर इति निष्कण्टको ऽयं घण्टापथः। [[P232]]
+</details>
 
----
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Thus, just as Lakṣmī's intercession is established, her being the means too is established by revelation, tradition, the scriptures of the Lord and the received teaching. Therefore liberation is achieved through taking refuge in the lotus feet of the Lord qualified by Lakṣmī, preceded by surrender to her for intercession. This is the unobstructed royal road.
+</details>
+
+<details><summary>मूलम्</summary>
+
+" [[P231]] तद् एवं लक्ष्म्याः पुरुष-कारत्ववद् उपायत्वस्यापि श्रुति-स्मृति-भगवच्-छास्त्र-सम्प्रदाय-सिद्धतया पुरुषकार-प्रपदन-पूर्वकं लक्ष्मी-विशिष्ट-भगवच्-चरणारविन्द-शरणागत्यैव  
+मोक्ष-सिद्धिर इति निष्कण्टको ऽयं घण्टापथः। [[P232]]
+</details>
+
+<details><summary>लक्ष्मी-कटाक्षम् (श्रीवत्साङ्काचार्यः)</summary>
 
 (लग) इव्वळवैयुम् कॊण्डु श्रीस्वामिदेशिगऩ् 'माम् एकम्' ऎऩ्ऱ सॊल्लै व्याक्याऩिक्कुम् पोदु 'एकम्' ऎऩ्ऱ सॊल्लुक्कु विस्तारमाग पलगारिगैगळै अरुळियुळ्ळार्. अवै वरुमाऱु:-
 
@@ -4005,8 +13684,11 @@ Swami's taniyan is as follows—
 [आदलाल् "वेऱु ऎदैयो सॊल्लवन्दु इडैयिल् इदैयुम् सॊल्लिऱ्ऱु” ऎऩ्ऱबडि इल्लामल् मुक्यत्वत्तैक् कूऱवे वन्द श्रुतिगळ्-स्मृतिगळै अनुसरित्तुप् पार्त्ताल् पॆरियबिराट्टियारुडऩ् कूडिय परमात्मा ऒरुवरे प्रपत्ति सॆय्य वेण्डियवर् ऎऩ्बदाग – इन्द त्वयत्तालुम् तॆरिविक्कप्पट्टदु.]
 
 इव्वळवुदूरम् विरिवाय् परगालस्वामि काट्टियबडियाल् पॆरियबिराट्टियारुक्कु पुरुषकारत्वम्= परिन्दु पेसुदल् ऎऩ्बदैप्पोल् मोक्षाबायत्वमुम् उण्डु ऎऩ्बदाग श्रुतिगळ्- स्मृतिगळ्-भगवत्शास्त्रम् ऎऩ्ऩप्पट्ट आगमसम्हितैगळ् शिष्टासारादिगळाल् एऱ्पट्टबडियाल् पुरुषकारप्रबदऩम् पिराट्टियिडम् मुदलिल् सॆय्दु पिऱगु पॆरियबिराट्टियारुडऩ् कूडिय भगवाऩिऩ् तिरुवडित्तामरैगळिल् शरणागतियै अनुष्टिप्पदु – ऎऩ्ऱ इन्द ऒऩ्ऱालेये मोक्षम् किडैक्कुम् - ऎऩ्ऱु मुळ्-कल्- सेऱु मुदलाऩवैगळ् अऱ्ऱ राजमार्गमाऩ नल्ल वऴियागुम्.
+</details>
 
----
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ### **मुडिवुरै**
 
@@ -4014,6 +13696,28 @@ Swami's taniyan is as follows—
 > सम्यक्-प्राप्तागमान्त-द्वय इह परकालाख्य-सद्-देशिकेन्द्रात्।
 > श्रीमच्-छ्रीशैल-वंशाम्बुधि-विधु-नरसिंहाय्य-तातार्थ-सूनुस्
 > तेने श्री-वेङ्कटार्यः सुजन-हिततमं लक्ष्म्य्-उपायत्वदीपम्॥" [[P237]]
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT-6.2 Sol</summary>
+
+Thus is completed the Lakṣmī-upāyatva-dīpaḥ, among the works composed during the householder stage by Śrīnivāsa Parakāla, foremost of ascetics, whose mind is like a bee hovering around the lotus feet of the venerable Parakāla Saṃyamīndra Mahādeśika, the universal sovereign in determining the doctrine of Śrī Rāmānuja; who had placed the entire burden of his self at the pair of lotus feet of the venerable lion among poets and disputants, the teacher who established the path of the Veda, the supreme itinerant ascetic, independent in all systems of learning, teacher of the two Vedāntas; who through his teacher's compassionate glance acquired the entire treasure of all learning in the two Vedāntas together with their secrets, and who through his grace attained the state of a paramahaṃsa. [Read रामानुज for रावानुज; the succession of titles is retained, though the exact syntactic attachment of some honorifics is uncertain.]
+
+Homage to the venerable Nigamānta Mahādeśika. Homage to the venerable Śrīnivāsa Parakāla Saṃyamīndra Mahādeśika.
+</details>
+
+<details><summary>मूलम्</summary>
+
+### **मुडिवुरै**
+
+> "श्रीमच्-छ्रीशैल-तात-प्रवर-गुरु-पदे न्यस्त-रक्षा-भरस् सन्
+> सम्यक्-प्राप्तागमान्त-द्वय इह परकालाख्य-सद्-देशिकेन्द्रात्।
+> श्रीमच्-छ्रीशैल-वंशाम्बुधि-विधु-नरसिंहाय्य-तातार्थ-सूनुस्
+> तेने श्री-वेङ्कटार्यः सुजन-हिततमं लक्ष्म्य्-उपायत्वदीपम्॥" [[P237]]
+</details>
+
+<details><summary>लक्ष्मी-कटाक्षम् (श्रीवत्साङ्काचार्यः)</summary>
 
 [श्रीमाऩाऩ श्रीसैलदादार्यर् ऎऩ्ऱ प्रबल कुरुवररिऩ् तिरुवडिवारत्तिल् तऩदु आत्मावैप् पादुगाक्क वेण्डिय पारत्तै समर्प्पित्तवरुम्, मेलुम्, श्रीबरगालस्वामि ऎऩ्ऱ तिरुनाममुडैय आचार्यच्रेष्टरिडमिरुन्दु नऩ्गु सेवित्तु उणर्न्द उबयवेदान्तङ्गळै उडैयवरुम् (संस्कृत वेदान्तम्, त्राविड वेदान्तम् आगिय इरण्डु), अदेबोल् श्रीमत्तिरुमलैवंसमागिय कडलै चन्द्रऩैप् पोऩ्ऱु मगिऴ्वित्तु वरुबवराऩ श्रीनरसिंहदादार्यरिऩ् कुमाररुमाऩ श्रीवेङ्गडार्यर् ऎऩ्ऱवर् नल्लोर्गळुक्कु मिगवुम् हितमाऩ इन्द लक्ष्म्युपायत्वदीबम् ऎऩ्ऱ नूलै अरुळिऩार्.
 
@@ -4029,6 +13733,9 @@ Swami's taniyan is as follows—
 श्रीमते निगमान्त-महादेशिकाय नमः ॥
 
 श्रीमते श्रीनिवास-परकाल-संयमीन्द्र-महादेशिकाय नमः ॥
+</details>
+
+</details>
 
 श्रीमत्वेदमार्गप्रदिष्ट्टाबऩासारियरुम्, परिव्राजगाचार्यरुम्, संस्कृत-त्राविड रूप उबय वेदान्ताचार्यरुम्, श्रीमत् कविदार्गिग केसरियाऩ श्रीस्वामि देशिकऩिऩ् तिरुवडिवारत्तिल् आत्मात्मीयङ्गळाऩ सकलबारत्तै उडैयवरुम्, श्रीबगवत्रामानुजाचार्य सिद्धान्तत्तै निलैनाट्टुवदिल् वल्लवरुम्, श्रीबरगाल सम्यमीन्द्रमहादेशिगऩिऩ् तिरुवडित्तामरैगळिल् तेऩ्वण्डैप् पोऩ्ऱु अङ्गुळ्ळ इऩिय तेऩैप् परुगुम् मऩम्बडैत्तवरुम्, अवरदु करुणै पॊऴियुम् तिव्यकटाक्षत्ताल् अडैन्द रहस्यग्रन्थङ्गळ्, वेदान्तयुगळम् मुदलाऩ सत्विद्यैगळागिय सॊत्तै उडैयवरुम्, अवरदु कृपैयाल् मोक्षषाच्रमत्तै अडैन्दवरुमाऩ "श्रीनिवास परगालयतिवरर्” ऎऩ्ऱ महाऩाल् क्रुहस्त्ताच्रमत्तिल् सॆय्यप्पट्ट सम्ब्रदाय नूल्गळिल् लक्ष्म्युपायत्वदीबः ऎऩ्ऱ श्रीगोसम् मुऱ्ऱुप्पॆऱ्ऱदु.
 

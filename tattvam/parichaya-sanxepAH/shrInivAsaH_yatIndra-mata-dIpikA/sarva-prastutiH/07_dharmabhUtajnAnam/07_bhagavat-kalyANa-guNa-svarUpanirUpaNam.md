@@ -29,6 +29,8 @@ title = "०७ भगवत्-कल्याण-गुण-स्वरूप�
 इत्य्-आद्य् ऊह्यम् ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>अण्णङ्गराचार्यः</summary>
 
 ईश्वरगुणानां ज्ञानादीनां स्वरूपविशेषमाह **'तत्र'** इति । नीरन्ध्रेण -- निरन्तरतया । स्वमहत्ताननुसन्धानेन मन्दरेकरसतया[[??]] संश्लेषणं सौशील्यम् । वात्सल्यं स्नेहविशेषः । तक्तार्यं दोषेऽपि गुणत्वबुद्धिः, दोषादर्शनं वा यथासम्प्रदायम् । तद्रक्षापरत्वम् -- आश्रितरक्षातत्परत्वम् । 
@@ -38,7 +40,6 @@ title = "०७ भगवत्-कल्याण-गुण-स्वरूप�
 
 इति हि भगवद्वचनम् । परदुःखासहिष्णुत्वं परदुःखदुःखित्वपर्यवसन्नम् । 'व्यसनेषु मनुष्याणां भृशं भवति दुःखितः' इति स्मरणात् । एतत्प्रयुक्तां च परदुःख[[??]]राचिकीर्षा भगवतोऽस्त्येवेति बोध्यम् । यथासम्प्रदायं मन्तव्यम् । तन्निराकरणम्, परबलनिरसनम् । शिष्टं स्पष्टार्थम् । 
 </details>
-
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
@@ -179,8 +180,19 @@ title = "०७ भगवत्-कल्याण-गुण-स्वरूप�
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+15. Among these, knowledge is direct awareness of everything. Power (*śakti*) is the capacity to accomplish what otherwise appears impossible. Strength (*bala*) is the capacity to sustain. Sovereignty (*aiśvarya*) is the capacity to govern. Energy (*vīrya*) is freedom from undergoing adverse modification. Splendor (*tejas*) is the capacity to overpower others. *Sauśīlya* is the disposition of one who is supremely great to enter into intimate association with the lowly without reserve. *Vātsalya* is regarding defects as virtues, or not seeing the defects of one's dependents. *Mārdava* is inability to endure separation from those who have sought refuge. *Ārjava* is unity of mind, speech, and bodily action. *Sauhārda* is devotion to protecting one's dependents without waiting for them to make a request. *Sāmya* is being equally accessible as a refuge to all without consideration of birth, knowledge, conduct, qualities, and the like. *Kāruṇya* is the desire to remove another's suffering without regard for one's own advantage, or inability to tolerate another's suffering. *Mādhurya* is natural sweetness without dependence upon external conditions, like the sweetness of milk. *Gāmbhīrya* is the unfathomability, from beginning to end, of such dispositions as bestowing grace upon devotees and granting their wishes. *Audārya* is remaining unsatisfied even after giving without limit. *Cāturya* is skill in concealing the faults of those who have sought refuge. *Sthairya* is immovability. *Dhairya* is never allowing one's promise to be broken. *Śaurya* is the capacity to enter into the enemy's forces. *Parākrama* is the power to destroy them. The other qualities are to be understood similarly.
+</details>
 
 <details><summary>मूलम्</summary>
 
 १५. तत्र ज्ञानं नाम सर्वसाक्षात्काररूपम् । शक्तिरघटितघटनासामर्थ्यम् । बलं धारणसामर्थ्यम् । ऐश्वर्यं नियमनसामर्थ्यम् । वीर्यमविकारित्वम् । तेजः पराभिभवनसामर्थ्यम् । महतो मन्दैः सह नीरन्ध्रेण संश्लेषस्वभावत्वं सौशील्यम् । वात्सल्यं दोषेऽपि गुणत्वबुद्धिः, दोषादर्शित्वं वा । आश्रितविरहासहत्वम् मार्दवम् । मनोवाक्कायैकरूप्यमार्जवम् । स्वसत्तानपेक्षत- द्रक्षापरत्वं सौहार्दम्। जन्मज्ञानवृत्तगुणाद्यनपेक्षाया सर्वैराश्रयणीयत्वं साम्यम् । स्वार्थानपेक्षपरदुःखनिराचिकीर्षा कारुण्यम्, परदुःखासहिष्णुत्वं वा । क्षीरवत् उपाध्यभावेऽपि स्वादुत्वम् माधुर्यम्। भक्तानुग्रहवदान्यत्वादेरामूलतो दुरवगाहत्वं गाम्भीर्यम्। अपरिमितं दत्वापि अतृप्तत्वमौदार्यम्। आश्रितदोषगोपनं चातुर्यम् । अकम्पनीयत्वं स्थैर्यम् । अभग्नप्रतिज्ञात्वं धैर्यम् । परबलप्रवेशनसामर्थ्य शौर्यम् । तन्निराकरणम् पराक्रमः इत्याद्यूह्यम् ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+15. Knowledge is the capacity to apprehend everything directly. *Śakti* is the capacity to bring about even what appears impossible. *Bala* is the capacity to sustain everything. *Aiśvarya* is the capacity to govern. *Vīrya* is freedom from being adversely transformed by what one sustains or controls. *Tejas* is the power to overcome others. *Sauśīlya* is the natural disposition whereby one who is supremely great freely mingles with those who are lowly without any sense of separation. *Vātsalya* is regarding faults as though they were virtues, or simply refusing to dwell upon the faults of those who have sought refuge. *Mārdava* is inability to bear separation from one's dependents. *Ārjava* is complete harmony of mind, speech, and body. *Ārjava* means complete correspondence of mind, speech, and body. *Sauhārda* is eager concern for protecting one's dependents even without waiting for a request from them. *Sāmya* is being available as a refuge to everyone without considering birth, learning, conduct, personal qualities, and similar distinctions. *Kāruṇya* is the wish to remove others' suffering without any self-interest; alternatively, it is inability to bear another's suffering. *Mādhurya* is natural sweetness requiring no external condition, like milk. *Gāmbhīrya* is the depth of such qualities as granting grace to devotees and fulfilling their wishes, a depth that cannot be fathomed from beginning to end. *Audārya* is the disposition of remaining unsatisfied even after giving without measure. *Cāturya* is skillfully covering the faults of those who have taken refuge. *Sthairya* is unshakable firmness. *Dhairya* is never allowing one's pledged word to fail. *Śaurya* is the ability to enter the forces of the enemy. *Parākrama* is the capacity to destroy those forces. The remaining qualities are to be understood in the same manner.
+</details>
+
 </details>

@@ -8,6 +8,8 @@ title = "०६ रस-निरूपणम्"
 अस्मद्-आदि-रसनेन्द्रिय-ग्राह्य-विजातीयेतरो रसः । 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>शिवप्रसादः (हिं)</summary>
 
 अनुवाद - हम लोगों की केवल रसनेन्द्रिय से ग्राह्य जो पदार्थ है, उनसे जो विस- जातीय, उनसे भिन्न जो अद्रव्य है, वह रस है । 
@@ -21,10 +23,21 @@ title = "०६ रस-निरूपणम्"
 भा० प्र० - रस को लक्षित करते हुए यतीन्द्रमतदीपिकाकार कहते हैं— अस्म- वादिरसनेन्द्रिय इत्यादि - अर्थात् हमलोगों की केवल रसनेन्द्रिय से गृहीत होने वाले जितने पदार्थ हैं, उनसे विसजातीय जो पदार्थ, उनसे जो भिन्न अद्रव्य हैं, वे रस हैं । 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+Taste is a non-substance apprehended specifically by the tongue of beings such as ourselves and distinct from other categories.
+</details>
 
 <details><summary>मूलम्</summary>
 
 अस्मदादिरसनेन्द्रियग्राह्यविजातीयेतरो रसः । 
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+11. Taste is perceived only by the tongue and is distinct from the other non-substances.
+</details>
+
 </details>
 
 
@@ -40,6 +53,8 @@ title = "०६ रस-निरूपणम्"
 इति रसः ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>शिवप्रसादः (हिं)</summary>
 
 रस छह प्रकार के होते हैं - १. मधुर, २. अम्ल, ३. लवण, ४. तिक्त ५. कटु एवं ६. कषाय । इनमें इख, दुग्ध, गुड़ आदि मधुर रस के अवान्तर भेद हैं । आम, इमली, आंवला आदि के रस - विशेष आम्ल रस के अवान्तर भेद हैं। नमक तथा ऊषर के विकार आदि के रस - विशेष लवण रप के अवान्तर भेद हैं । किम्पाक अर्थात् विषवृक्ष तथा निम्ब आदि के रस तिक्तरस के 'अवान्तर भेद हैं । सोंठ, मरीच, सरसो आदि के रस कटुरस के अवान्तर भेद हैं । हरे, बिभीतक तथा आम्रमञ्जरी के रस कषायरस के अवान्तर भेद हैं । 
@@ -52,6 +67,10 @@ title = "०६ रस-निरूपणम्"
 [[२७२]]
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+It is sixfold: sweet, sour, salty, pungent, astringent, and bitter. The tastes of sugarcane, milk, jaggery, and the like are varieties of sweet. Mango, tamarind, āmalaka, and similar fruits provide varieties of sour. Rock salt and other saline substances are varieties of salty taste. Kimpāka, nimba, and similar things provide varieties of pungent or bitter taste... **[Editorial reconstruction: the OCR's alignment of *kaṭu* and *tikta* examples is inconsistent; the next page continues the list.]** The tastes of harītakī, vibhītaka, young mango shoots, and the like are varieties of astringency.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -63,6 +82,13 @@ title = "०६ रस-निरूपणम्"
 शुण्ठीमरीचीसर्षपादिरसाः कटुभेदाः ।  
 हरीतकीविभीतकचूताङ्कुरादिरसाः कषायभेदाः ।  
 इति रसः ।
+
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+It is sixfold: sweet, sour, salty, pungent, astringent, and bitter. Sugarcane, milk, jaggery, and similar things exemplify sweet taste. Mango, tamarind, āmalaka, and the like exemplify sour taste. Salt and saline preparations exemplify salty taste. Kimpāka and nimba exemplify one of the bitter/pungent classes; the precise ordering of these two taste names in the transcript is corrupt. **[Editorial reconstruction.]** The tastes of harītakī, vibhītaka, tender mango shoots, and the like are varieties of astringency. Dried ginger, pepper, mustard, and similar substances exemplify the sharp or pungent taste. This completes the exposition of taste. 12.
+</details>
 
 </details>
 

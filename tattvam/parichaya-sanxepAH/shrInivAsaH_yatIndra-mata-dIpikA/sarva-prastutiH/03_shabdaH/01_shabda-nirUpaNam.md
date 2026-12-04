@@ -3,9 +3,13 @@ title = "०१ शब्द-निरूपणम्"
 
 +++
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वासुदेवः</summary>
 
 अथ तृतीयो ऽवतारः ।
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -17,12 +21,13 @@ title = "०१ शब्द-निरूपणम्"
 कारण-दोष--बाधक-प्रत्ययाभाववत् वाक्यं वा +++(शब्द-प्रमाणम्)+++।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>अण्णङ्गराचार्यः</summary>
 
 **अनाप्ते**ति । आप्तवाक्यं शब्दप्रमाणमिति तार्किकाः । आप्तो - यथार्थवक्ता । वेदस्य पौरुषेयत्वम् ईश्वरकृतत्वं तेषामभिमतम् । वेदापौरुषेयत्ववादिभिस्सिद्धान्तिभिस्तु अनाप्तानुक्तवाक्यं शब्दप्रमाणमित्युच्यते ।  
 अस्य लक्षणान्तरमाह **कारणदोषे**ति ।  
 </details>
-
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
@@ -38,15 +43,26 @@ title = "०१ शब्द-निरूपणम्"
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+1. After the exposition of inference, verbal testimony (*śabda*) is now explained. Cognition of the meaning of a sentence produced by a statement not uttered by an untrustworthy person is verbal cognition (*śābda-jñāna*). The means that produces this cognition is the *śabda-pramāṇa*. By the phrase “not uttered by an untrustworthy person,” the doctrine that the Veda is of human authorship is rejected. Alternatively, a sentence free from defects in the instrument and from a defeating cognition is a valid verbal means of knowledge.
+</details>
 
 <details><summary>मूलम्</summary>
 
 १. अनुमाननिरूपणानन्तरं शब्दो निरूप्यते । अनाप्तानुक्तवाक्यजनिततदर्थविज्ञानं शाब्दज्ञानम् । तत्करणं शब्दप्रमाणम्। “अनाप्तानुक्त” इत्युक्तत्वात् वेदस्य पौरुषेयत्वमतनिरासः । कारणदोषबाधकप्रत्ययाभाववत् वाक्यं वा ।
 </details>
 
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+1. After explaining inference, we now explain *śabda-pramāṇa*. The cognition of meaning that arises from a sentence uttered by a trustworthy person is called verbal cognition. The means producing that cognition is verbal testimony. By stating that it is “not uttered by an untrustworthy person,” the view that the Veda is humanly authored is rejected. Another way of defining a valid sentence is as one free from defects in its means and from a contrary cognition that defeats it.
+</details>
+
 <details><summary>वासुदेवः</summary>
 
 **अनाप्तेति**। नञ् द्वयं परित्यज्या ऽऽप्तोक्त-वाक्य-जनित-तदर्थ-विज्ञानम् इत्य् उक्तौ तु वेदस्या ऽऽप्तोक्तत्वासिद्धये तस्य पौरुषेयत्वं स्वीकार्यं स्यात् ।
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -57,6 +73,8 @@ title = "०१ शब्द-निरूपणम्"
 इति करण-दोषाभावो बाधक-प्रत्ययाभावश् च ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>अण्णङ्गराचार्यः</summary>
  
 वेदानामपौरुषेयत्वमुपपादयंस्तत्र कारणदोषाद्यभावमाह **सर्गादा**विति । पुरुषबुद्ध्यधीनरचनत्वं पौरुषेयत्वम् । तदभावोऽपौरुषेयत्वम् । ईश्वरस्सन्नपि भगवान् पूर्वानुपूर्वीसमानानुपूर्वीकमेव वेदः प्रतिकल्पं प्रवर्तयतीति सिद्धं वेदानाम्, पौरुषेयत्वम् । नित्यत्वं च तेषां सदा एकविधानुपूर्वीकत्वमेव । 'पूर्वे र्वेभ्यो[[??]] वच एतदूचुः' 
@@ -66,7 +84,6 @@ title = "०१ शब्द-निरूपणम्"
 
 इत्यादिवचनैर्वेदानामपौरुषेयत्वादिसिद्धिः । 'वाचाविरूपनित्यया वृष्णे चोदस्व' इति श्रुतिश्च ऋगादिभेदवत्या वेदवाण्या नित्यत्वमाह मुक्तकण्ठमेव । हे वृष्णे नित्यया वेदवाचा पुरुरूपया ऋगादिकया भगवन्त प्रीणयेत्येतद्वाक्यार्थः । 
 </details>
-
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
@@ -97,14 +114,25 @@ title = "०१ शब्द-निरूपणम्"
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+2. At the beginning of creation Bhagavān repeatedly recollects the Vedas, in the same sequence in which they existed before, and teaches them to the four-faced Brahmā. From this it is established that the Veda is eternal and unauthored by human beings. Consequently it is free from defects of the instrument and from any defeating cognition.
+</details>
 
 <details><summary>मूलम्</summary>
 
 २. सर्गादौ भगवान् चतुर्मुखाय पूर्वपूर्वक्रमविशिष्टान् वेदान् स्मृत्वा स्मृत्वा उपदिश-तीत्युवत्या वेदस्य नित्यत्वमपौरुषेयत्वं च सिद्धमिति करणदोषाभावो बाधकप्रत्ययाभावश्च ।
 </details>
 
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+2. Scripture says that at the beginning of creation Bhagavān remembers the Vedas in the very order in which they existed before and teaches them to the four-faced Brahmā. Hence the eternality and non-human authorship of the Veda are established. For this reason it is not contaminated by sensory or instrumental defects, nor is there a defeating cognition against it.
+</details>
+
 <details><summary>वासुदेवः</summary>
 
 **करणेति** । **करण-दोषो** बाधक-प्रत्ययश् चेत्य् एतत्-उभयाभाव-विशिष्टम् इत्य् अर्थः । अत्रायं प्रयोगः - वेदः प्रमाणं, करण-दोष-बाधक-प्रत्यय-रहितत्वे सति वाक्यत्वात् संप्रतिपन्न-वाक्यवत् । अपौरुषेयत्वात् करण-दोष-राहित्यम् । बाधक-प्रत्ययो ऽपि नास्ति । स ह्य् अनुमानाद् वा श्रुतेर् वा स्मृतेर् वा लौकिक-वाक्याद् वा । ना ऽऽद्यः । तादृशानुमानस्यैवा ऽऽगम-बाधितत्वेनाप्रमाणत्वात् । 
+</details>
+
 </details>
 

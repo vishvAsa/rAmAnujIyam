@@ -85,6 +85,30 @@ O Vasudeva, I am waiting for you to come:”
 
 इदु भगवन्तन निन्दास्तुतिय ऒन्दु निदर्शन. भगवन्त सुळ्ळुगारने? वञ्चकने? अवनॊडनॆ ऒन्दागुवुदक्कॆ अवनन्नु अप्पिकॊळ्ळुवुदक्कॆ, अनेकरिगॆ आशॆयिल्लवे? अवनिगागि कादु कातरगॊण्डवर बळिगॆ भगवन्त धाविसने? निन्दॆगॆ विरुद्धवादद्दे सत्यांश. अदन्ने अरितुकॊळ्ळबेकु.
 </details>
+
+<details><summary>माधवक्कण्णन् (En)</summary>
+
+[[P124]] I believed your deceitful words and waited in Yamuna bank till dawn shivering with fear and cold wind!
+
+Kulasekarazhwar had enjoyed singing on divya desa perumALs (archa murthy) of Srirangam, ThiruvEnkatam, VitthuvakkOdu et al. That anubhavam enables him to enjoy the vibhava avathArams of the Lord now and he begins to enjoy the vibhava avathArams like Krishna and Rama.
+
+He goes now into the period of Krishna, Rama avathArams and takes the roles of Gopikas, Dasaratha and Devaki, Yasodha and others and pours out his anubhavams in soul stirring verses. The sixth dcead is the Gopikas feeling and languishing for Krishna and expressing their anger.
+
+The saasthrAs declare the intimate relationship between the Jeevathma and the Lord. Just as the God is dear to the Jeevathama longing to see Him, He us also equally affectionate, if not more towards the Jeevathma, and desires to have communion with the jeevathma.
+
+In Srivaishnavam, the soul is regarded as daasa or wholly subservient to the God. The jeevathma is called Sesha and the Lord Seshi. Seshathva is a wider philosophical concept employed by Sri Ramanujacharya to define the ontological relationship between God and the jeevathma and the matter. The term dasa is more specific and applies exclusively to individual souls to denote the idea that jeevathma by virtue of its nature is wholly and unconditionally dependent on God and subserves Him. The AzhwArs had adopted the same concept.
+
+The longing of the Jeevathma for the Lord and to be with the Lord develops an intense love for Him (Parama bhakti); The theistic mysticism which is the [[P125]] dominant subject matter of Thiruvaaymozhi and also the prabandhams of PeriyAzhwAr, Thirumangai AzhwAr, Kulasekara azhwAr Andal, is developed on such an intimate relationship that exists between the compassionate loving Supreme Lordship Sriman Narayanan and the devoted, humble subordinate individual jeevathma. The mystic is made to crave for a direct vision and communion with Him with His full glory and is also subjected to severe and extreme anguish during the separation from Him, because of God's enormous love for him (jeeva). The Communion with god is Samslesa and separation from Him is vislesa and these are the two most important states of bhakti (devotion). Thus all such mystic outpourings are meaningful in the context of this loving, mutual relationship and bond that exists between the God and Jeevathama. The outpourings of these God-intoxicated AzhwAr saints manifest vividly their mystic experience of God. These verses cover this aspect of bhakti as a loving relationship between the Jeevathma and God. The mysticism of AzhwArs is of a distinctive type and it differs from that of other mystics. AzhwArs are gifted with divine knowledge (mayarvaRa mathinalam) not only posses a mental attitude of total devotion and dedication to God; but also display it in every mode in their thought, word and deed. The mysticism of Kulasekara PerumAL is of the same pattern as that of PeriyAzhwAr. His experience is also confined to God-incarnate Krishna and Rama. Unlike PeriyAzhwAr, he manifests both joy and grief in his mystic experience of God (says Sri SMS Chari in his book on Theistic Mysticism of Alwars). He assumes the role of milk maids to enjoy the playful deeds of Krishna. This decad (6th) describes the same.
+
+In the sixth decad, Kulasekara AzhwAr assumes the role of different milk maids (Gopikas) and conveys the feeling of anger caused by the misbehavior of Krishna with regard to his affairs with other Gopikas. In the words of Milkmaids, AzhwAr complains: Let us enjoy the first verse.
+
+[[P126]] एर्मलर्प्पूङ्कुऴल् आयर्मातर्* ऎऩैप् पलरुळ्ळ इव्वूरिल्,*उऩ्तऩ्-  
+मार्वु तऴुवुतऱ्कु आचैयिऩ्मै * अऱिन्तऱिन्ते उऩ्तऩ् पॊय्यैक्केट्टु*  
+कूर्मऴैपोल् पऩिक् कूतलॆय्तिक्* कूचि नटुङ्कि यमुऩैयाऱ्ऱिल्*  
+वार् मणल् कुऩ्ऱिल् पुलरनिऩ्ऱेऩ्* वाचुतेवा उऩ् वरवुपार्त्ते (2) 6.1  
+
+yErmalar poonguzhal aayar maadhar yenai palaruLLa ivvooril,unthan maarvu thazhuvuthaRku aasaiyinmai aRinthaRinthE unthan poyyaikkEttu koormazhai pOl panik koodhaleydhi koosi nadungi yamunaiyaaRRil vaarmaNaR kunRil pularaninREn vaasudhEvaa un varavupaarththE 6.1 Awaiting on the sand dunes of the bank of yamuna Oh Son of King Vasudevaa! There are very many several gopis in this very town with the most attractive hairdos, bedecked with most fragrant beautiful flowers have desired to hug and embrace Your strong divine chest, and I am fully aware that even their desires are not fulfilled. In spite of that, I believed and had some faith in your deceitful words and was waiting and standing on the sand dunes in the bank of the river Yamuna until dawn in the expectation of Your arrival (as promised by You), with the trembling body due [[P127]] to the potential fear of being caught or seen by others and also due to the chilling fog.
+</details>
 </details>
 ## ०२ कॆण्डैयॊण् कण्
 
@@ -169,6 +193,20 @@ O Damodara, I know truly how you churn the yogurt!”
 
 “दामोदरा-- कृष्णन चेष्टॆगळन्नू, अवुगळ बगॆगॆ इतरर चाडिय मातुगळन्नू नोडि, केळि सहिसलारदॆ यशोदॆ अवनन्नु ऒरळुकल्लिगॆ हग्गदिन्द कट्टिहाकिद्दरिन्द, कृष्णनु “दामोदर”नाद. दाम\(हग्ग\)वन्नु, उदर\(हॊट्टॆ\)द सुत्तलू उळ्ळवनु-दामोदर.
 </details>
+
+<details><summary>माधवक्कण्णन् (En)</summary>
+
+[[P127]] You entered into that house and pretended helping the beautiful cowherd lady; I have seen them all..
+
+In the sixth decad, Kulasekara AzhwAr assumes the role of different milk maids (Gopikas) and conveys the feeling of anger caused by the misbehaviour of Krishna with regard to his affairs with other Gopikas. In the words of Milkmaids, AzhwAr complains: After experiencing the God through mental perception, the mystic saint develops an urge for a direct communion with God and desires to see Him visually. But this does not happen and suffers from frustration and anguish. When he is overtaken by intense grief and languishing for the Lord, on account of separation from God, he gives the expression of inner feelings in different ways. The grief caused by separation from God which becomes unbearable for a mystic even for a moment is described here in this decad. Let us enjoy the first verse.
+
+कॊण्टै ऒण्कण् मटवाळॊरुत्ति* कीऴै अकत्तुत् तयिर्कटैयक्-  
+कण्टु* ऒल्लै नाऩुम् कटैवऩॆऩ्ऱु* कळ्ळ वऴिियै वऴिित्तुप् पुक्कु*  
+वण्टमर् पूङ्कुऴल् ताऴ्न्तुलाव* वाळ्मुकम् वेर्प्पच् चॆव्वाय्त् तुटिप्प*  
+तऩ्तयिर् नी कटैन्तिट्ट वण्णम्* तामोतरा मॆय्यऱिवऩ् नाऩे  
+
+6.2 koNdai oNkaNN madavaaLorutthi keezhai akatthu thayir kadaiya kaNdu_ollai naanum kadaivanenRu kaLLa vizhiyai vizhiththu pukku [[P128]] vaNdamar poonguzhal thaazhnthulaava vaaNmukam vErppa chevvaai thudippa thanthayir nee kadainthitta vaNNam dhaamOdharaa meyyaRivan naanE 6.2 Damodharaa! In the house eastern side of my home, I myself have seen and witnessed You entering into, and seeing that the attractive most beautiful fish like eyed Gopika was churning the curd alone and all by herself; pretended to offer Your help let me also churn along with you, so that it would be finished faster; Your dark curly tresses lower and swing on the forehead; the most beautiful shining divine face shows droplets of sweat on it; the red coral like lips quiver due to strain and this whole scene aroused her passion by Your looking at her with those deceitful and charming lotus like eyes of Yours and holding her hand for churning the curd. I know and have seen them all.
+</details>
 </details>
 ## ०३ करुमलऎ क्कून्द
 
@@ -250,6 +288,24 @@ as you grow, your magic grows with you:”
 बेरॊब्ब गोपिकृष्णनन्नु \(भगवन्तननु\)मूदलिसुत्ताळॆ- कृष्ण, नीनु कपटि,सुळ्ळुगार, अदक्कॆ ऎष्टु निदर्शनगळु बेकु? ऒब्ब गोपियन्नु नीनु कुडिगण्णिनिन्द नोडिदॆ अवळल्लि प्रेमवन्नु मूडिसिदॆ. अदे समयदल्लि इन्नॊब्बळ कडॆ निन्न मनस्सन्नु हरियगॊट्टॆ. मत्तॊब्बळल्लि निन्न प्रणयवन्नु कुरितु विवरिसि मातनाडिदॆ. बेरॊब्बळुगॆ इन्थ एकान्तस्थळक्कॆ बरबेकॆन्दु सुळ्ळुसूचनॆगळन्नु कॊट्टॆ. गुङ्गुरु कूदलिनवळॊब्बळु निन्नल्लि कोपगॊण्डिद्दळु. अदन्नु कण्डु नीनु अवळिगॆ बगॆबगॆय समाधान हेळि अवळन्नु ऒलिसिकॊण्डॆ. आदरेनु? अवळिगू नीनु सुळ्ळुगारने आदॆ. ऎष्टु जन निन्नन्नु मोहिसि निन्नॊडनॆ इरलु आशिसिदरो अवरॆल्लरिगू नीनु माडिद्दु वञ्चनॆये. नीनु अष्टक्कॆ सुम्मनागलिल्ल. चॆन्नागि,ऎत्तरवागि ऎरडु मत्ति मरगळु जॊतॆयागि बॆळॆदु निन्तिद्दवु. नीनु अदन्नु नोडि सहिसदादॆ. अवॆरडन्नू मुरिदुहाकिदॆ. नीनु माडिद्दॆल्ला अन्यायवे; नुडिदद्दॆल्ला सुळ्ळे; नडॆदद्दॆल्ला वञ्चनॆये
 
 निन्न बॆळवणिगॆये हागॆ. निन्न कपट,सुळ्ळु, वञ्चनॆगळु अदर जॊतॆयल्ले बॆळॆदु बन्दवल्लवे?
+</details>
+
+<details><summary>माधवक्कण्णन् (En)</summary>
+
+[[P128]] As you grow, Your deceitful deeds appear to grow proportionately Swami Thirumangai AzhwAr also gets into the role of Nayaki very many times. When Thirumangai AzhwAr first visits ThirukkaNNamangai, the dhivya Desam to worship the deity at this temple, and as he enters the temple, he is so inspired by the great divine spiritual atmosphere that he pours out his devotional love by singing the glory of Lord. The mere mental perception of the Lord kindles in AzhwAr an intense love and craving for Him and for a direct communion with Him and he immediately resorts thus to the mood of naayaki bhaavam; Now let us enjoy Kulasekara AzhwAr’s nayaki bhaava in 3rd verse of the sixth decad.
+
+[[P129]] Your beautiful glances at the young Gopika
+
+करुमलर्क् कून्तल् ऒरुत्ति तऩ्ऩैक्*  
+कटैक्कणित्तु आङ्के ऒरुत्ति तऩ्पाल् *  
+मरुवि मऩम्वैत्तु* मऱ्ऱॊरुत्तिक्कु उरैत्तु*  
+ऒरु पेतैक्कुप् पॊय्कुऱित्तु*  
+पुरिकुऴल् मङ्कै ऒरुत्ति तऩ्ऩैप्पुणर्ति*  
+अवळुक्कुम् मॆय्यऩल्लै*  
+मरुतिऱुत्ताय् उऩ् वळर्त्तियवूटे*  
+वळर्किऩ्ऱताल् उऩ्तऩ् मायैताऩे  
+
+6.3 [[P130]] karumalar koondhal orutthi thannai kadaikkaNitthu aangE orutthi thanpaal maruvi manamvaitthu maRRorutthikku uraitthu oru pEthaikku poykuRitthu purikuzhal mangai orutthi thannai puNarthi avaLukkum meyyanallai maruthiRuththaai un vaLartthiyoodE vaLarkinRathaal unthan maayaithaanE 6.3 Oh Krishna! You exchanged Your most beautiful deceitful glances at that black haired flower bedecked young Gopika; at the same time, You made the other Gopika believe as if You have lost your mind on her and your love her only; You promised another one I am your servant; You assured the different Gopika that you would meet her at a specific place at the appointed hour (with a false hope); But ultimately You made love to an entirely different one. But even to that one, You are not truthful obviously. Oh Master, the one who went crawling between the two marudha trees! As you grow, Your deceitful affairs also keep increasing proportionally to your age.
 </details>
 </details>
 ## ०४ ताय् मुलैप्पालिल
@@ -333,6 +389,30 @@ Is that also one of your naughty deeds?”
 
 पूतनिय मॊलॆयगॆ बायिहच्चिदॆ. अवळ विषद हालन्नेकुडिदॆ. ऎल्लरू निन्नन्नु हुच्चनॆन्दु परिहास्यमाडतॊडगिदरु. अदे रीतियल्लि नानु मितिमीरिद शुद्धवाद प्रेमदिन्द निनगागि कातरळागि कादुकॊण्डिद्दॆ. नन्न दासियन्नु निन्नल्लिगॆ कळुहिसि निन्नन्नु बरहेळिदॆ. आदरॆ, नीनु माडिद्देनु?नन्नन्नु नीनु मरॆते बिट्टॆ. आ नन्न दासियल्ले ऎल्ल सुखभोगगळन्नू अनुभविसिदॆ. हीगॆ माडबहुदे? हिन्दॆ नीनु माडिद-विषद हालन्नु कुडिद- पापकार्यवु, ईग नीनु माडिद-दासिय सङ्गद-पापकार्यक्कॆ तक्कद्दे अल्लवे?
 </details>
+
+<details><summary>माधवक्कण्णन् (En)</summary>
+
+[[P130]] Isn't it a bit too much for Your mischief, KaNNA!
+
+AndAL the only female AzhwAr presents a unique type of mysticism (says Sri SMS Chari). Though she adopts the symbology of nayaka- nayaki bhaavam and relation to pour out her love to God-incarnate vibhava avathAram of Lord Krishna of Brindhavan, she being herself a bride, did not have to assume the guise of a consort (nayaki), as NammazhwAr and Thirumangai AzhwAr did. It came naturally to her. Further as her life history shows, she was God- [[P131]] intoxicated right from her infancy and developed a craving to marry only Lord Ranganathan, the deity of Srirangam. More of it later I would like to thank Sri U Ve Venkat Kanumalla Swamin for his reference to Geetha Govindham while he referred to my earliest post.
+
+With Regards to today's episode of Lord Krishna's mischief growing proportionately with his age, Please enjoy the following by another BhAgavata, Sri Jayadeva in his immortal work Geeta-Govindam, with 24 Ashtapadis, describes almost similar feelings towards our Lord Sri karishna as:
+
+shlishhyati kaamapi chumbati kaamapi ramayati kaamapi raamaam ।  
+pashyati sasmita chaaru paraam aparaam anugacChati vaamaam ।  
+haririha - - - - kelipare ॥ 4-7  
+
+Such frolicsome Krishna is even clinging to someone,and even kissing someone, and even delighting someone, a delightful damsel, and paying his attention to another beaming and most beautiful girl, and he is going in tow after one with her slanting glances, thus, that gleeful Krishna is now amidst a coterie of ravishing and coy damsels, in a rapture? [a pa 4-7]
+
+Thanks to Venkat Swamin for his permission to share this with you all. Now let us enjoy Kulasekara AzhwAr’s nayaki bhaava verses (4th verse of the sixth decad).
+
+ताय्मुलैप् पालिल् अमुतिरुक्कत्* तवऴ्न्तु तळरन्टै इट्टुच्चॆऩ्ऱु*  
+पेय्मुलै वाय् वैत्तु नञ्चैयुण्टु* पित्तऩॆऩ्ऱे पिऱर् एचनिऩ्ऱाय्*  
+आय्मिकु कातलोटु याऩिरुप्प* याऩ्विट वन्त ऎऩ् तूतियोटे*  
+नीमिकु पोकत्तै नऩ्कुकन्ताय्* अतुवुम् उऩ् कोरम्पुक्कु एऱ्कुमऩ्ऱे 6.4  
+
+thaaymulai paalil amudhirukka thavazhndhu thaLar nadai ittuchchenRu pEymulai vaai vaitthu nanjaiyuNdu piththanenRE piRar yEsaninRaai aaymigu kaathalOdu yaaniruppa yaanvida vantha yen thoothiyOdE [[P132]] neemigu bOgatthai nangukanthaai athuvum un kOrampukku yERkumanRE 6.4 Though You had the most enjoyable mother’s breast milk available to You from Yasodha, You still sucked the poison smeared breasts of demon poothanai and sucked that milk along with her very life itself- thus being called as pitthan (crazy child) by the people of cowherd folks! When I am standing here waiting for You, You enjoyed the communion with the maid whom I sent as my messenger for telling you my pitiable plight. Isn’t it a bit too much for Your mischief?
+</details>
 </details>
 ## ०५ मिन्नॊत्त नुण्णिडैयाळैक्कॊण्डु
 
@@ -413,6 +493,18 @@ Dear one, go back to them now:”
 कण्णिगॆ निजवाद अवळन्नु नीनु कटाक्षिसि कैबीसि, सञ्ज्ञॆ माडिद्दन्नू नोडुत्तले इद्दॆ. अवळन्नु बिट्टु इल्लिगे एतक्कागि बन्दॆ? इन्नू अल्लिगे नडि\!पवित्रनल्लवे नीनु?\(५\)
 
 ई पाशुरदल्लि ऒब्ब गोपिय प्रणय कोपक्कॆ कृष्णनु ऒळगागुत्तानॆ. अवळिगॆ अवनल्लि अपरिमितवाद प्रीति. सदा अवनु अवळ सङ्गडवे इरबेकॆम्ब हम्बल. अवनु परिशुद्धनॆम्ब भावनॆ, नम्बिकॆ, अवळिगॆ इरुत्तदॆ.अन्थवन चर्यॆगळन्नु अवळु कण्णार काणुत्ताळॆ. ऒन्दु नट्टिरुळिनल्लि कृष्णनु ऒब्ब सुन्दरियॊडनॆ अवळ बीदियल्ले नडॆदुहोगुत्तानॆ. पीताम्बरद हॊळॆयुव सॆरगन्नु अवळु मुसुकु माडिकॊण्डिरुत्ताळॆ. इदन्नुप्रणयियाद गोपि गमनिसिरुत्ताळॆ. पाप\! कृष्णन बरविगागि कादुकॊण्डिद्दवळु अवळु. नट्टिरुळादरू अवळु अवनदे ध्यान, अवनदे निरीक्षॆ. अन्थवळ मननोयिसुवन्तॆ कृष्ण बेरॊब्बळ जॊतॆयल्लि अवळ मनॆय मुन्दॆये नडॆदु होगबहुदे? इन्नॊन्दु सल, इन्नॊब्ब गोपिकृष्णन कण्णिगॆ बीळुत्ताळॆ. कृष्णनु अवळन्नु कटाक्षिसुत्तानॆ. अवळन्नु कैसन्नॆ माडि करॆदु, तन्न सम्मतियन्नु सूचिसुत्तानॆ. ई प्रणयप्रसङ्गवन्नू गोपियु गमनिसुत्ताळॆ. अवळिगॆ कृष्णन चर्यॆयन्नु कण्डु जुगुप्सॆयुण्टागुत्तदॆ. परिशुद्धवाद प्रेमदिन्द अवननु पूर्तियागि प्रेमिसुव तन्नन्नु बिट्टु बेरॆ याव याव हॆङ्गसिन सङ्गवन्नु अवनु माडबहुदे ऎन्दु कोपबरुत्तदॆ. “तन्न बळिगॆ अवनु बरलि” ऎन्दु अवळु अवनिगागि समय कादुकॊण्डिरुत्ताळॆ. कृष्णनु अवळ बळिगॆ बरुत्तानॆ. कूडले अवळु अवनिगॆ तक्क गौरवोपचारगळन्नु माडुवुदर बदलागि अवनन्नु मूदलिसि मातनाडि, कडॆगॆ “अवळ जॊतॆयल्ले इरु होगु. इल्लिगेकॆ बन्दॆ”ऎन्नुत्ताळॆ. मत्तॆ, अवन गुणवन्नॆत्ति चुच्चु माताडुत्ताळॆ-”निन्नन्नु “पवित्र”ऎन्नुत्तारॆ. नीनो पवित्रनु?”
+</details>
+
+<details><summary>माधवक्कण्णन् (En)</summary>
+
+[[P132]] Why did You leave that beautiful girl and come here? Go to her only. Andal mystic experience is described by some scholars as bridal mysticism. The word bridal is not quite appropriate says Sri SMS Chari. Andal was not a mere ordinary human being aspiring for matrimonial union with God in the ordinary sense of marriage. She as an amsam of Bhooma devi represents symbologically the individual soul (Jeevathma) which is inseparably related to God (Paramathman). It is immersed in samsaaris afflictions and is separated from God and it therefore, longs for the reunion or to use the symbolic language, the spiritual marriage with her Beloved Lord. More of it later. Now let us enjoy Kulasekara AzhwAr’s nayaki bhaava verses- 5th verse of the sixth decad.
+
+मिऩ्ऩॊत्त नुण् इटैयाळैक् कॊण्टु* वीङ्किरुळ् वायॆऩ्ऱऩ् वीतियवूटे*  
+पॊऩ् ऒत्त वाटै कुक्कूटल् इट्टुप्* पोकिऩ्ऱ पोतुनाऩ् कण्टुनिऩ्ऱेऩ्*  
+कण्णुऱ्ऱवळै नी कण्णालिट्टुक्* कै विळिक्किऩ्ऱतुम् कण्टे निऩ्ऱेऩ्*  
+ऎऩ्ऩुक्कु अवळै विट्टिङ्कु वन्ताय्* इऩ्ऩम् अङ्के नट नम्पि!नीये 6.5  
+
+[[P133]] minnottha nuNN idaiyaaLai koNdu veengiruL vaayenRan veedhiyoodE ponnottha vaadai kukkoodal ittu pOginRa pOthu naan kaNdu ninREn kaNNuRRavaLai nee kaNNaalittu kai viLikkinRadhum kaNdE ninREn yennukku avaLai vittingu vandhaai innam aNGE nada nambi neeyE 6.5 I saw You walking along with the narrow, lightning-like waisted beautiful Gopika in that dark street of mine, covering yourself and her with the golden cloth to hide; While walking I also saw Your mischievous eyes indicating to another girl across the street to come some other time (with Your hand gesture); Why did You leave that innocent girl and come to me oh Sakala paripoorNaa!
 </details>
 </details>
 ## ०६ मऱ् पॊरुदोळुडै
@@ -498,6 +590,20 @@ O dear one, get up and go to them:”
 
 हीगॆल्ला जबरिसि कठिणवाद चुच्चुमातुगळन्नाडिदरू, अवळिगॆ अवनल्लि मितिमीरिद प्रेम. अदक्कागिये अवळु अवनन्नु “नन्न स्वामी”ऎन्नुत्ताळॆ. “ऎद्दु होगु”ऎन्द मात्रक्के अवनु हागॆये माडबेकॆन्दल्ल. अवनु अवळल्लिये उळिदुकॊण्डिरबेकॆम्बुदे अदर इङ्गित. अवळ मनस्सिगॆ शान्तितरुवुदु हागॆये- अवळॊडनॆ इद्दुकॊण्डु, अवळन्नु तृप्तिपडिसि,मनस्सिनल्लि हर्षतुम्बुवुदरिन्द.
 </details>
+
+<details><summary>माधवक्कण्णन् (En)</summary>
+
+[[P133]] Now let us enjoy Kulasekara AzhwAr’s nayaki bhaava verses- 4th verse of the sixth decad.
+
+मऱ्पॊरु तोळुटै वाचुतेवा* वल्विऩैयेऩ् तुयिल् कॊण्टवाऱे*  
+इऱ्ऱै इरविटै एमत्तु ऎऩ्ऩै* इऩ्ऩणै मेलिट्ट कऩ्ऱुनी पोय्*  
+अऱ्ऱै इरवुम् ओर् पिऱ्ऱै नाळुम्* अरिवैयरोटुम् अणैन्तुवन्ताय्*  
+ऎऱ्ऱुक्कु नीयॆऩ् मरुङ्किल् वन्ताय्* ऎम्पॆरुमाऩ् नी ऎऴुन्तरुळे  
+
+6.6 maRporu thOLudai vaasudhEvaa valvinaiyEn thuyil koNdavaaRE iRRai iravidai yEmaththu yennai innaNai mElitta kanRu neepOi aRRai iravum Or piRRai naaLum arivaiyarOdum aNaindhuvandhaai yeRRukku neeyen marungil vandhaai emperumaan nee yezhuntharuLE 6.6 Oh the son of Vasudeva! The one who wrestled with the strong wrestlers (ChaaNoora Mushtikan)! Strong shouldered Lord! The moment this mahaa paapi fell asleep, You walked out of my bed leaving me alone there; the next day and the subsequent days- You have kept Yourself in the company of other ladies of cowherd folks!
+
+[[P134]] But- why do You come now My Nayakaa! My Lord! Please get out of this place don’t make me angry any further.
+</details>
 </details>
 ## ०७ पैयरविन्नणैप्पळ्ळियिनाय् पण्डैयोमल्लोम्
 
@@ -581,6 +687,18 @@ O young one, please go away:”
 
 हच्चिद जिङ्कॆय विशालवाद सुन्दरवाद कण्णुगळवरल्ल नावु. रात्रिगळल्लि हॊत्तल्लद हॊत्तिनल्लि नम्म केरिगॆ नीनु बरुवुदेतक्कॆ? इल्लिये मन्दगमनदिन्द अलॆदाडुत्तिरुवुदेतक्कॆ ? हागॆल्ला हॊत्तुमीरि नम्म केरियल्लि ओडाडुवुदन्नु निल्लिसु. सॊगसाद निन्न उडुगॆयन्नू, दिव्यवाद निन्न मुखवन्नू, आकर्षकवाद निन्न तॊण्डॆहण्णिन तुटिगळन्नू सम्मोहकवाद निन्न मन्दहासवन्नू, सॊबगिन अलुगाडुत्तिरुव तलॆगूदलन्नू कण्डु नावु निन्नल्लि मोहपरवशरागि, निन्न सुळ्ळुमातुगळिगॆ मरुळागि, ऒन्दु सल पडबारद कष्टवन्नु पट्टॆवल्ल\! अष्टे साकु, निन्न सहवास\! नम्मन्नु वञ्चिसलु इन्नु इल्लिगॆ बरबेड. पवित्रनॆनिसिकॊण्डवनल्लवे नीनु? हॊरडु इल्लिन्द\!”
 </details>
+
+<details><summary>माधवक्कण्णन् (En)</summary>
+
+[[P134]] Andal in the bridal mysticism longs thus for reunion and yearns for the spiritual marriage with Her beloved Lord. She is God-minded, God intoxicated; all her deeds and words are always directed towards Him. The mystic experience of God as exhibited in her poetical composition reflects this theological theme and it should, therefore, be characterized as theistic mysticism. Gopikas love is similar and identical to Andal’s. Now let us enjoy Kulasekara AzhwAr’s nayaki bhaava verses-- 7th verse of the sixth decad.
+
+पैयरविऩ् अणैप् पळ्ळियिऩाय्* पण्टैयोम् अल्लोमन्ाम्* नीयुकक्कुम्-  
+मैयरि ऒण्कण्णिऩारुम् अल्लोम्* वैकि ऎम्चेरि वरवॊऴिनी*  
+चॆय्य उटैयुम् तिरुमुकमुम्* चॆङ्कऩि वायुम् कुऴलुम्कण्टु*  
+पॊय्यॊरु नाळ् पट्टते अमैयुम्* पुळ्ळुवम् पेचाते पोकुनम्पी  
+
+6.7 paiyaravinn aNai paLLiyinaai paNdaiyOm allOm naam neeyugakkum maiyari oNkaNNinaarum allOm vaiki yemsEri varavOzhi nee seyya udaiyum thirumukamum sengani vaayum kuzhalumkaNdu poyyoru naaL pattadhE amaiyum puLLuvam pEsaadhE pOku nambee 6.7 ParipoorNa! The One who reclines on the bed of Adhiseshan! We are not as gullible as were earlier to get cheated by your glib talks. We are not any longer those collyrium eyed ladies dressed to earn Your love; Please abstain coming to our residence at odd hours and wee hours; It is enough to have experienced one day seeing those lovely divine beautiful charming smiling face, golden silk [[P135]] cloth around Your waist, the red bimbha fruit like lips, the curly black tresses, believing those blatant lies as truthful words from Your Heart. It is enough. No more. Don’t ever utter those deceitful words again; Go away.
+</details>
 </details>
 ## ०८ ऎन्नैवरुहवॆनक्कूऱित्तिट्टु इनमलर्
 
@@ -662,6 +780,28 @@ and if I see you my anger may go away:”
 <details><summary>गरणि-विस्तारः - DP_७०५ - ०८</summary>
 
 कृष्णन कपटवन्नु अनुभविस गोपियॊब्बळु कोपगॊण्डु अवनिगॆ हेळुत्ताळॆ-”निन्न वञ्चनॆय बलॆगॆ नानु बिद्दॆ, अदर फलवागि कडुनॊन्दॆ. नन्नन्नु कण्डु हॆदरिदन्तॆ नटिसिदॆयल्लवे? नन्न कैगॆ सिक्कदॆ ओडिहोदॆयल्लवे? नोडिको, ई सल ई हत्तिरदल्लि सुळिदाडिदॆयादरॆ, नन्न कैगॆ सिक्किदॆयादरॆ, निन्न मेलिरुव नन्न कोपवन्नु ननगॆ तृप्तियागुवष्टु तीरिसिकॊळ्ळुत्तेनॆ.
+</details>
+
+<details><summary>माधवक्कण्णन् (En)</summary>
+
+[[P135]] In this context of Andal’s mysticism, let us enjoy Sri Anbil Ramaswamy write up about Andal bhakthi: Devotional poetry spontaneously emerging from a Godinfatuated heart like that of GOdha, the sweetheart of Krishna, is sure to contain much more than what appears on the surface. In Tiruppavai and Nachiar Tirumozhi, generations of Acharyas and other scholars have been and still are seeing new meanings and fresh beauties. And, the two provide an inexhaustible goldmine of such delectable material and an incomparably rich fare.
+
+What is said of Valmiki applies with equal force to Godha -. "Tad Upagatha Samaasa Sandhi Yogam, Sama Madhuropana Artha Vaakhya baddham"- For her, the words fall in place so inimitably, that you cannot alter even a comma or a semicolon without damaging the beauty and style of poetry or the depth and sense of the sentiments expressed.
+
+We are simply carried away by the torrential flow of Nachiyar's expressions into the unfathomable depths of her love; She not only loved but she also wedded the Lord. Nachiyar sways our emotions so much that -when her heart throbs, our hearts throb too in unison!; -when her mind melts, our minds melt with empathy!; -when she entreats the Lord, we entreat too!; -When she enjoys the Lord, we share the enjoyment equally!
+
+Here was an Andal; Where comes such another?
+
+Godha indeed stands out as the outstanding exponent of bridal mysticism and [[P136]] in this is regarded as setting a model for the Alwars themselves. Unlike the other Alwars who were all males and had to simulate a 'Nayaki bhava' (the role of a lady love), since she was herself a woman, the bhava came to her naturally. Her only ambition was to marry Lord Ranganatha.
+
+Now let us enjoy Kulasekara AzhwAr’s nayaki bhaava verses- 8th verse of the sixth decad.
+
+ऎऩ्ऩै वरुकवॆऩक् कुऱित्तिट्टु* इऩमलर् मुल्लैयिऩ् पन्तर् नऴील्*  
+मऩ्ऩि अवळैप् पुणरप् पुक्कु* मऱ्ऱॆऩ्ऩैक् कण्टु उऴऱा नकॆि्ऴन्ताय्*  
+पॊऩ्ऩिऱ वाटैयैक् कैयिल्ताङ्किप्* पॊय् अच्चम् काट्टि नी पोतियेलुम्*  
+इऩ्ऩम् ऎऩ् कैयकत्तु ईङ्कॊरुनाळ्* वरुतियेल् ऎऩ्चिऩम् तीर्वऩन्ाऩे 6.8  
+
+yennai varugavena kuRiththittu inamalar mullaiyin pandhar neezhal manni avaLai puNara pukku maRRennai kaNduzhaRaa nekizhnthaai ponniRa vaadaiyai kaiyilthaangi poi achcham kaatti nee pOdhiyElum innam yen kaiyakaththu eengorunaaL varuthiyEl yensinam theervannaanE 6.8 You called me to come to a particular location; You hid yourself behind the cool shadow of mullai flower plants and You hugged someone else who was waiting there for quite sometime; and when You saw me, You slowly released and went away from that place. Holding Your golden silk cloth in Your hand and You pretended as if You were afraid and scared of me while running away. Everything was a lie. You would come back one day and I will vent off my anger that time.
 </details>
 </details>
 ## ०९ मङ्गलनल् वनमालै
@@ -746,6 +886,22 @@ on your flute one day to enthrall us”
 इदुवरॆगॆ बन्द पाशुरगळल्लि, गोपियरु कृष्णनिन्द तम्मतम्म इष्टार्थगळन्नु पूरैसिकॊळ्ळलारदॆ ईर्षॆयिन्दलू कोपदिन्दलू आडिद मातुगळ वर्णनॆ इदॆ. ई पाशुरदल्लि इन्नू कॆलवरु गोपियर “कृष्णनु तम्म केरियल्लि अवन वेणुगानद सवियुणिसन्नु तम्मवरॆगॆ तरलारने? ऒन्दु सलवादरू अदन्नु तावु सवियुवन्तादीते?” ऎम्ब हम्बलविदॆ. अदर जॊतॆगॆ, गोपालकनागि दनकरुगळ हिन्दॆ इतर गोवळ बालकर सङ्गड होगिबरुत्तिद्द बालकृष्णन बलुसुन्दरवादवर्णनॆयिदॆ. कृष्णन रूप मोहकवादद्दु. अवन वेश्ःअवू अदरन्तॆये. तलॆयल्लि सॊगसाद गुङ्गुरुकूदलु. अदर मेलॆ शोभिसुवुदु नविलुगरिय पिञ्छ. किवियल्लि ऒप्पुवन्थ हूगॊञ्चलु. ऎदॆयल्लि आकर्षकवाद वनमालॆ. कैयल्लि दिव्यवाद कॊळलु. मैमेलॆ निगिनिगिसुव नवुराद पीताम्बर. ऎन्थ सूरॆगॊळ्ळुव स्वरूप\! ऎन्थचित्ताकर्षक वेणुगान\!
 
 ऒन्दु केरिय गोपियरु हम्बलिसुत्तारॆ-”यारो कॆलवरु पुण्यात्मगोपियरिगॆ मात्रवे निन्न सङ्गवू निन्न वेणुगानद सवियू दॊरॆयबेके? नमगागि, नम्म केरियल्लि, ऒन्दु सलवादरू आ गानद सवियन्नु अनुभविसुवन्तागबारदे?”
+</details>
+
+<details><summary>माधवक्कण्णन् (En)</summary>
+
+[[P136]] Swami Thirumangai AzhwAr in his ThirunedunthANdakam, after covering the Tatva, Hita, Purusharthas, Para,Vyuha, Vibhava, Antaryami and Archa forms of [[P137]] the Lord in the first ten verses, goes on to declare his Seshatvam to the Lord of many forms through Nayaka-Nayikaa Bhavam in the remaining twenty verses.He gets into the role of Parakala Nayaki and expresses his apeksha (Desire) to the Lord. He says: "Minnum Maamazhai Tavazhum Megavanna, Vinnavar tam Perumaaneh! AruLaai." What he seeks as boon is the Rakshakatvam of the Lord.
+
+Now let us enjoy Kulasekara AzhwAr’s nayaki bhaava verses-- 9th verse of the sixth decad.
+
+मङ्कल नल्वऩ मालै मार्विल् इलङ्क* मयिल् तऴैप् पीलिचूटि*  
+पॊङ्किळ आटै अरैयिल्चात्तिप्* पूङ्कॊत्तुक् कातिल् पुणरप्पॆय्तु*  
+कॊङ्कु नऱुङ् कुऴलार्कळोटु* कुऴैन्तु कुऴल् इऩितु ऊतिवन्ताय्*  
+ऎङ्कळुक्के ऒरुनाळ् वन्तूत* उऩ्कुऴल् इऩ्ऩिचै पोतराते  
+
+6.9 mangala nalvana maalai maarvil ilanga mayil thazhai peelisoodi pongiLa aadai araiyilsaaththi poongoththu kaadhil puNarappeydhu kongu naRunguzhalaarkaLOdu kuzhaindhu kuzhal inithu oodhivandhaai yengaLukkE orunaaL vandhoodha un kuzhal innisai pOdharaadhE 6.9 The most auspicious vanamaalai shines on the divine chest; the peacock feathers adorning the head; the shiny cloth around the waist; the bunch of flowers placed above the ears matching to the dress- with all that, mingling with the honey like fragrant haired women, rejoiced playing the flute divinely while You were coming. Will Your flute not play if You come at least one day towards us and be with us?
+
+[[P138]] inidhu vUdhi vandhAi - sri venugopalan of madurantakam (Thanks: Sri VC Govindarajan) 138
 </details>
 </details>
 ## १० अल्लि मलर्
@@ -846,6 +1002,37 @@ Devaki's Lullaby to Krishna.
 <details><summary>गरणि-अडियनडे - DP_७०७ - १०</summary>
 
 एर्=कॆण्डै, करु, ताय्, मिन्, मऱ् पॊरु, पैयरविन्, ऎन्नै, मङ्गल, अल्लि, \(आलै\)
+</details>
+
+<details><summary>माधवक्कण्णन् (En)</summary>
+
+[[P139]] Those who recite or read these ten verses would never ever get any sorrows or grief for themselves!
+
+These special Rama Krishna avathArams have got a sociality in them. The Sarvagnan, SarvEshwaran, Sarva shakthan, the Supreme Lord- who is unparalleled and Peerless- who has none equal to or above Him oppAril appan- ParamAthmA- PurushOtthaman-Jagath kaarNanan; Jagath rakshakan- The Only One who could grant mOksham [mOksha pradhan]; the Ultimate enjoyment for NithyasUris and mukthAs at Srivaikuntam. One can go on describing and extolling His positions, Roopam, Swaroopam, vibhuthi (rulership) i.e. this world [leelA vibhUthi] and Paramapadham [Nithya vibhUthi], His innumerous kalyANa guNas? In spite of such Greatest qualities, His dayA [compassion] is Supreme and the most important One; manisarkaay-padaathana pattu - For the sake of human beings- what all troubles; births (as avathArams) He undertakes.
+
+He takes the avathArams in the lowly human forms and stoops down so low with such easy accessibility to illiterate Gopas, GopikAs, pasu (cows), pakshis (jatAyu), monkeys, boatmen- hunters (Guha), et al. His sowlabhyam [coming down so low] and sowseelyam [easily accessible for all] is amazingly true and present in such Greatest Parathvam?
+
+He moved with everyone equally and attracted them all with His sowlabhyam and sowseelyam. He is thus possessed with the most wonderful gunAs namely Sowlabhya, Sowseelyams. Rama is addressed as Gunvaan- mentioning this gunA especially.
+
+KrishnAvathAra sowseelyam is Ultimate and there is no match for that. aRivonRum illAdha Aykulatthu- He appeared in the group of cowherd folks who were completely illiterate; having no saasthra jnAnam- did not even know how to eat with right hand or left..[idakkai, valakkai theriyaadha].. He mixed with [[P140]] them as if He had been a cowherd Boy for ages and even Devendran, Chathu mukha BrahmA were all misled. He reared cattle; tendered calves; played with Gopa boys, shared their food, taking a bite from their palms; played with Gopikas and danced with them? He allowed Himself tied down to a mortar by the illiterate Gopa lady (YasodhA) and NammAzhwAr marveled as His such a sowseelyam and fainted for about six months it is told [etthiRam etthiRam]. This sowseelya gunA which can not be seen in anyone else in such grandest proportion is the natural swabhAvam for the Lord.. It is His one of His inherent kalyANa guNa for the sake of us- due to His mercy, dayA on us. How many of us understand that? Hardly any. The Lord Himself says in GitAavajAnanthi maam mUDA !. Sa mahatma sudhurlabha: Ravana talks lowly about Rama coming to the forest, leaving His coronation for His younger brother; Sisupalan talked in un-parliamentary language (sudusol) about the deeds of KaNNan- as cowherd Boy.
+
+avyaktham vyakthimApannam manyanthE maam abuddhaya: ।  
+param bhAva majaanantha: mamaavyayam anutthamam ॥  
+
+I, who was born as the son of Vaudevar, am being considered as if born due to the bondage with Karma;and they do not understand my supreme sowseelya guNaa.The same holds good for all His avathArams. Without understanding His true nature and guNAs, we (people) talk low about His deeds performed during these avathArams. Those who do that are foolish; and who equate Him with them as humans and evaluate His actions in their view point as humans. Still, it continues. Even today such talking goes on.Even sincere devotees sometimes get doubts on His vaali vadham, Gopika dance etc.. The Lord Himself tells Vaali: sookshuma: paramudhuehEya: Dharmam is very subtle; it is not easily comprehensible.
+
+KaNNan played with gopa sthrees But we, srivaishnavites, should never get such thoughts about His grandest deeds. But it is essential to get our doubts cleared so that we reinforce our devotion on [[P141]] Him stronger and it grows in strength. We will have to get these doubts cleared off.
+
+Now let us enjoy Kulasekara AzhwAr’s nayaki bhaava verses- 10th verse of the sixth decad. The last one in this decad
+
+अल्लिमलर्त् तिरुमङ्कै केळ्वऩ् तऩ्ऩै * नयन्तु इळवाय्च्चिमार्कळ्*  
+ऎल्लिप् पॊऴुतिऩिल् एमत्तूटि* ऎळ्कि उरैत्त उरैयतऩै*  
+कॊल्लि नकर्क्किऱै कूटऱ्कोमाऩ्* कुलचेकरऩ् इऩ्ऩिचैयिल् मेवि*  
+चॊल्लिय इऩ्तमिऴ् मालैपत्तुम्* चॊल्ल वल्लार्क्कु इल्लै तुऩ्पन्ताऩे  
+
+6.10 allimalar thirumangai kELvan thannai nayandhu iLavaaychchimaarkaL elli pozhuthinil yEmaththoodi yeLki uraiththa uraiyadhanai kolli nagarkkiRai koodaRkOmaan kulasEkaran innisaiyil mEvi solliya inthamizh maalaipatthum solla vallaarkku illai thunpandhaanE 6.10 The youthful cowherd ladies longed to untie with KaNNan, (the Lord of Mahalakshmi, born of red lotus flower), and waited in the mid nights and wee hours and Kulasekara immersed in that intense bhakti and love of Gopikas, burst out with these words in above verse. Those who recite these most beautiful rhyming tamil verses would never ever get any sorrows or grief for them.
+
+[[P142]] 7th Decad - एऴाम् पत्तु
 </details>
 </details>
 

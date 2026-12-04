@@ -15,6 +15,8 @@ title = "०८ सृष्टि-स्थिति-संहार-कर्�
 अतः सृष्टि-स्थिति-संहार-कर्ता च भवति ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>अण्णङ्गराचार्यः</summary>
 
 **'अयमीश्वर'** इति । अण्डसृष्टिपर्यन्तसमष्टिसृष्टिं स्वयं करेति । तदनन्तरं चतुर्भुखाद्यन्तर्यामितया व्यष्टिसृष्टिं करोतीत्यर्थः । अत्र 
@@ -103,10 +105,21 @@ title = "०८ सृष्टि-स्थिति-संहार-कर्�
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+16. After creating the cosmic egg, Īśvara remains as the indwelling ruler of the four-faced Brahmā, Dakṣa, time, and others and brings about further creation. In the form of Viṣṇu's incarnations and as the indwelling ruler of Manu, time, and others, He becomes the protector. **[Editorial reconstruction: the mūlam continues the triad by implication; the Kannada commentary explicitly supplies Rudra, Time, and Antaka for dissolution.]** Thus He is the agent of creation, maintenance, and dissolution.
+</details>
 
 <details><summary>मूलम्</summary>
 
 १६. अयमीश्वरः अण्डसृष्ट्यनन्तरं चतुर्मुखदक्षकालादिष्वन्तर्यामितया स्थित्वा सृष्टिं करोति । विष्ण्ववताररूपेण मनुकालाद्यन्तर्यामिरूपेण च स्थित्वा रक्षको भवति । रुद्रकालान्तकादीनाम् अन्तर्यामितया संहारमपि करोति । अतः सृष्टिस्थितिसंहारकर्ता च भवति/चेति ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+16. Having produced the cosmic egg, Īśvara remains as the indwelling ruler of the four-faced Brahmā, Dakṣa, time, and other beings and causes the subsequent process of creation. As the Viṣṇu incarnation and as the indwelling ruler of Manu, time, and others, He protects the universe. Remaining as indwelling ruler within Rudra, Time, Antaka, and others, He carries out dissolution. Thus He is the true agent of creation, preservation, and destruction.
+</details>
+
 </details>
 
 

@@ -19,6 +19,8 @@ title = "०४ नित्यत्व-साधनम्"
 जीव-स्वरूपं नित्यम् एव ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>शिवप्रसादः (हिं)</summary>
 
 अनुवाद - वह जीव नित्य हैं, क्योंकि वह पूर्वकाल में अनुभूत विषयों का स्मरण करता है । यहाँ शंका होती है कि यदि जीव नित्य है तो फिर वह उत्पन्न हुआ और नष्ट हो गया इत्यादि प्रकार की प्रतीति कैसे होती है ? तो यह शंका इसलिए उचित नहीं है, क्योंकि मैं पहले ही प्रतिपादित कर चुका हूँ कि जीव का शरीर से होने वाले संबन्ध को उसकी उत्पत्ति कहा जाता है और शरीर से होनेवाले वियोग को जीव का विनाश कहा जाता है । अतएव जीव नित्य ही है । 
@@ -37,10 +39,19 @@ title = "०४ नित्यत्व-साधनम्"
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+5. The individual self is eternal, because it reconnects and identifies objects experienced previously. If it is eternal, how are usages such as “the self is born” and “the self dies” possible? There is no difficulty. The self's conjunction with a body is called birth, and separation from that body is called death. The essential nature of the self itself is eternal.
+</details>
 
 <details><summary>मूलम्</summary>
 
 ५. स च नित्यः । पूर्वानुभूतार्थप्रतिसन्धानात् । नित्यश्चेत् “जीव उत्पन्नो, जीवो नष्ट” इति प्रतीतिः कथम्? इति चेत्, न। जीवस्य देहसम्बन्ध उत्पत्तिः, तद्वियोगो नाश इति प्रतिपादनात् । जीवस्वरूपं नित्यमेव ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+5. The individual self is eternal. One reason is that it recognizes objects experienced previously. If the self is eternal, expressions such as “the self was born” and “the self died” may appear difficult. Here “birth” means the self's acquiring relation with a body, and “death” means separation from that body. The essential self itself remains eternal.
 </details>
 
 <details><summary>वासुदेवः</summary>
@@ -53,4 +64,6 @@ title = "०४ नित्यत्व-साधनम्"
 इति । 
 
 ननु 'विज्ञानघन एवैतेभ्यो भूतेभ्यः समुत्थाय तान्य् एवानु विनश्यति' (बृ०२।४।१२) इति जीव-विनाशः श्रूयते । मैवम् । अस्याः श्रुतेर् लोक-धी-रूढ-अनुवाद-मात्रत्वात् । 
+</details>
+
 </details>

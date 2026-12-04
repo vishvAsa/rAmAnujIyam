@@ -14,6 +14,8 @@ title = "०३ पदार्थसमुद्देशः"
 **कालस्** तु उपाधि-भेदात् त्रि-विधः ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>अण्णङ्गराचार्यः</summary>
 
 **त्रीण्येवे**ति । 'प्रत्यक्षानुमानशब्दभेदादित्यर्थः ।  
@@ -40,7 +42,6 @@ title = "०३ पदार्थसमुद्देशः"
 जड — उस द्रव्य को कहते हैं, जो किसी ज्ञान का विषय बनने पर ही प्रकाशित हो । 
 </details>
 
-
 <details><summary>गोविन्दाचार्यः (En)</summary>
 
 All the sum of things are divisible into two Divisions, (1) Pramāṇa, Authority, or Measurer or Means (of knowledge), and Prameya or the Measured or Object (or Objective) (of know- jedge). 
@@ -61,10 +62,19 @@ Kala or Time is, by reason of limitation or condition (upadhi), threefold.
 2. All knowable things are divided into two kinds, as pramāna (the means of valid knowledge) and prameya (object of valid knowledge). The means of valid knowledge is only threefold.22 The object of valid knowledge is twofold, because of the difference as dra- vya (substance) and adravya (non-substance). Dravya is of two kinds, as jada (material) and ajada ( im - material). Jada is of two kinds, as prakrti (primordial matter) and time. Prakrti is of the nature of twenty- four categories.28 Time is of three kinds owing to limitation. 24 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+The entire class of entities is divided in two as *pramāṇa* and *prameya* - means of valid cognition and objects of valid cognition. There are only three *pramāṇas*. The *prameya* is of two kinds: substance (*dravya*) and non-substance (*adravya*). Substance is of two kinds: insentient (*jaḍa*) and non-insentient (*ajaḍa*). The insentient is of two kinds: *prakṛti* and time. *Prakṛti* consists of twenty-four principles. Time, because of differences of limiting condition, is threefold.
+</details>
 
 <details><summary>मूलम्</summary>
 
 २. सर्वं पदार्थजातं प्रमाणप्रमेयभेदेन द्विधा भिन्नम् । प्रमाणानि त्रीण्येव । प्रमेयं द्विविधम् – द्रव्याद्रव्यभेदात् । द्रव्यं द्विविधम् – जडमजडं चेति । जडं च द्विविधम् – प्रकृतिः कालश्चेति । प्रकृतिश्चतुर्विंशतितत्त्वात्मिका । कालस्तु उपाधिभेदात् त्रिविधः ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+2. All entities are divided into two categories: *pramāṇa* and *prameya*. There are exactly three *pramāṇas*. *Prameya* is of two kinds, substance and non-substance. Substance is of two kinds, insentient and non-insentient. Insentient substance is of two kinds, time and *prakṛti*. *Prakṛti* contains twenty-four *tattvas*. Time is threefold because of differences in limiting conditions.
 </details>
 
 <details><summary>वासुदेवः</summary>
@@ -72,11 +82,15 @@ Kala or Time is, by reason of limitation or condition (upadhi), threefold.
 **त्रीण्येवेति ।** प्रत्यक्षानुमान-शब्द-रूपाणि त्रीण्येवेत्य् अर्थः । इतरेषामेष्व् एवान्तर्भावं वक्ष्यति । **चतुर्विंशति-तत्त्वेति ।** प्रकृति-महद्-अहङ्कार-मनः-श्रोत्र-त्वक्-चक्षुर्-जिह्वा-घ्राण-वाक्-पाणि-पाद-पायूपस्थ-शब्द-तन्मात्र-स्पर्श-तन्मात्र-रूप-तन्मात्र-रस-तन्मात्र-गन्ध-तन्मात्राकाश-वायु-तेजोप्-पृथिवी-रूपाणि चतुर्विंशति-तत्त्वानि । **उपाधि-भेदात् ।** वर्तमान-भूत-भविष्य-रूपोपाधि-भेदात् ।  
 </details>
 
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ३. **अजडं** तु द्विविधम् – पराक् प्रत्यक् चेति ।  
 अजडम् **पराग्** अपि तथा – नित्य-भूतिर् धर्मभूतज्ञानं चेति ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>अण्णङ्गराचार्यः</summary>
 
@@ -94,7 +108,6 @@ Kala or Time is, by reason of limitation or condition (upadhi), threefold.
 
 </details>
 
-
 <details><summary>गोविन्दाचार्यः (En)</summary>
 
 A-jada or the Sentient is twofold; Parāk or outward (objective) and Pratyak or Inward (subjective). 
@@ -107,10 +120,19 @@ Parak or Outward is also twofold: the Nitya- vibhuti or Eternal Estate, and the 
 3. The ajada is of two kinds, as parāk (the exter- nal) and pratyak (the internal). The parāk which is ajada, is in its turn of two kinds, as nityavibhūti (the eternal manifestation) and dharmabhūtajñāna (the attributive consciousness).
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+3. The non-insentient (*ajaḍa*) is of two kinds: outward-facing (*parāk*) and inward-facing (*pratyak*). The outward-facing non-insentient is likewise twofold: the eternal manifestation (*nitya-vibhūti*) and attributive consciousness (*dharmabhūta-jñāna*).
+</details>
 
 <details><summary>मूलम्</summary>
 
 ३. अजडं तु द्विविधम् – पराक् प्रत्यक् चेति । अजडम् परागपि तथा – नित्यविभूतिर् धर्मभूतज्ञानं चेति । (परागपि द्विधा - नित्यभूतिः धर्मभूतज्ञानं चेति ।)
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+3. Non-insentient substance is of two kinds: *parāk* and *pratyak*. The outward-facing non-insentient principle is of two kinds: *nitya-vibhūti* and *dharmabhūta-jñāna*.
 </details>
 
 <details><summary>वासुदेवः</summary>
@@ -118,6 +140,8 @@ Parak or Outward is also twofold: the Nitya- vibhuti or Eternal Estate, and the 
 तथा द्विविधम् ।  
 
 उद्देश-क्रमेणेति । नाम्ना पदार्थ-सङ्कीर्तनम् उद्देशः । लक्षणेति । अव्याप्त्यातिव्याप्त्य्-असम्भव-रूप-दोष-त्रय-रहित-धर्म-वचनं लक्षणम् । यथा लक्षितस्यैतल्-लक्षणम् उपपद्यते न वेति विचारः परीक्षा । **यथावस्थितेति ।** अवस्थितं वस्त्वनतिक्रम्य यो व्यवहार 'इदम् अमुकं वस्तु' इत्यादिस् तद्-अनुगुणं तद्-उपयोगि ज्ञानम् इत्य् अर्थः । यथावस्थितेति ज्ञान-विशेषणं वा । 
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -133,12 +157,13 @@ Parak or Outward is also twofold: the Nitya- vibhuti or Eternal Estate, and the 
 **परमैकान्ती** द्विविधः – दृप्तार्त-भेदात् ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>अण्णङ्गराचार्यः</summary>
 
 **एकान्ती** - भयवत एव मोक्षमैहिकं च फलं कामयमानः - अन्-अन्य-दैवत इति यावत् ।  
 **परमैकान्ती** - भगवत एव तद्-अनुभव-सेवा--तद्-उपकरणातिरिक्तं किम् अपि फलम् अकामयमानः । दृप्तः -- वर्तमानदेहधारणक्षमः, देहान्तरान्वयासहिष्णुः, । आर्तः -- वर्तमानदेहसम्बन्धम् अपि असहमानो भगवत्प्राप्तौ उत्कट-त्वरावान् । 
 </details>
-
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
@@ -154,7 +179,6 @@ Parak or Outward is also twofold: the Nitya- vibhuti or Eternal Estate, and the 
 प्रपन्न - जीव वे हैं, जो एकमात्र श्रीभगवान् को ही अपना रक्षक मानते हैं । 
 
 </details>
-
 
 <details><summary>आदिदेवानन्दः (En)</summary>
 
@@ -187,9 +211,21 @@ The Prapanna or God-resigned is twofold: the Ekūnti or the One-pointed, and the
 The Paramaikanti is twofold: the Drpta" or The Postulant-Patient, and the Arta" or The Postulant-Impatient.
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+4. The inward-facing is also of two kinds, because of the distinction between the individual self (*jīva*) and the Lord (*Īśvara*). The *jīva* is threefold: bound, liberated, and eternal. The bound self is again twofold: one who seeks worldly enjoyment (*bubhukṣu*) and one who seeks liberation (*mumukṣu*). The *bubhukṣu* is twofold: devoted to wealth and desire, or devoted to *dharma*. The one devoted to *dharma* is twofold: devoted to other deities, or devoted to Bhagavān. The *mumukṣu* is twofold: one who seeks *kaivalya* and one who seeks *mokṣa*. The seeker of *mokṣa* is twofold: a practitioner of *bhakti* or a *prapanna* who has taken refuge. The *prapanna* is twofold: an *ekāntin* and a *paramaikāntin*. The *paramaikāntin* is twofold: the assured (*dṛpta*) and the distressed or urgently dependent (*ārta*).
+</details>
+
 <details><summary>मूलम्</summary>
 
 ४. प्रत्यगपि द्विविधः - जीवेश्वरभेदात् । जीवस्त्रिविधः - बद्धमुक्तनित्यभेदात् । बद्धोऽपि द्विविधः – बुभुक्षुमुमुक्षुभेदात् । बुभुक्षुर्द्विविधः – अर्थकामपरो धर्मपरश्चेति । धर्मपरो द्विविधः – देवतान्तरपरो भगवत्परश्चेति । मुमुक्षुर्द्विविधः - कैवल्यपरो मोक्षपरश्चेति । मोक्षपरो द्विविधः – भक्तः प्रपन्नश्चेति । प्रपन्नो द्विविधः – एकान्ती परमैकान्ती चेति । परमैकान्ती द्विविधः – दृप्तार्तभेदात् ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+4. The inward-facing principle is of two kinds: *jīva* and Īśvara. The *jīva* is of three kinds: bound, liberated, and eternal. The bound self is twofold: *bubhukṣu* and *mumukṣu*. The *bubhukṣu* is twofold: one devoted to wealth and desire and one devoted to *dharma*. The one devoted to *dharma* is again twofold: one devoted to other deities and one devoted to Bhagavān. The *mumukṣu* is twofold: one who seeks *kaivalya* and one who seeks *mokṣa*. The seeker of *mokṣa* is twofold: the devotee who follows *bhakti* and the *prapanna*. The *prapanna* is twofold: *ekāntin* and *paramaikāntin*. The *paramaikāntin* is again twofold: *dṛpta* and *ārta*.
+</details>
+
 </details>
 
 
@@ -204,6 +240,8 @@ The Paramaikanti is twofold: the Drpta" or The Postulant-Patient, and the Arta" 
 **अर्चावतारस्** तु – श्रीरङ्ग-वेङ्कटाद्रि--हस्ति-गिरि--यादवाद्रि--घटिकाचलादिषु  
 सकल-मनुज-नयन-विषयतां गतो मूर्ति-विशेषः ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>अण्णङ्गराचार्यः</summary>
 
@@ -229,7 +267,6 @@ The Paramaikanti is twofold: the Drpta" or The Postulant-Patient, and the Arta" 
 
 </details>
 
-
 <details><summary>आदिदेवानन्दः (En)</summary>
 
 5. Iśvara abides in five forms, because of the difference as Para, Vyūha, Vibhava, Antaryāmin and Arcā. Para (the self-transcendent absolute) is uniform (i.e., single and complete). The Vyuha is fourfold, because of the difference as Vasudeva, Sankarṣaṇa, Pradyumna and Aniruddha. Kesava etc. are other types of Vyuhas. Matsya and others are Vibhavas ( incarnations), and they are numberless. The Antar- yāmin (the indweller ) abides in every body. The incar- nations of Arcă are those special forms presented to the vision of all men in sacred shrines like Srirangam, 27 Venkatadri, 28 Hastigiri, Yadavadri, Ghatikācala, 30 etc. 
@@ -250,9 +287,21 @@ Arcă or the Worshippable are those unique Images presented to the eyes of all m
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+5. The Lord exists in five modes: *para*, *vyūha*, *vibhava*, *antaryāmin*, and *arcā*. The *para* has no subordinate division. The *vyūha* is fourfold: Vāsudeva... The *vyūha* is fourfold, through the distinction of Vāsudeva, Saṅkarṣaṇa, Pradyumna, and Aniruddha. Keśava and the others are further *vyūha* forms. The *vibhavas*, beginning with Matsya, are again innumerable. The *antaryāmin* abides within every body. The *arcāvatāra* is the particular divine form that has become visible to the eyes of all human beings at Śrīraṅgam, Veṅkaṭādri, Hastigiri, Yādavādri, Ghaṭikācala, and other sacred places. **[Editorial reconstruction: “Ghaṭikācala” is restored from a severely corrupted place-name.]** 6.
+</details>
+
 <details><summary>मूलम्</summary>
 
 ५. पञ्चधावस्थित ईश्वरः – परव्यूहविभवान्तर्याम्यवतारभेदात् । पर एकधा । व्यूहश्चतुर्द्धा – वासुदेवसङ्कर्षणप्रद्युम्नानिरुद्धभेदात् । केशवादि व्यूहान्तरम् [[अत्रैवान्तर्भवति??]] । मत्स्यादयो विभवाः पुनरनन्ताः । अन्तर्यामी प्रतिशरीरमवस्थितः । अर्चावतारस्तु – श्रीरङ्ग-वेङ्कटाद्रिहस्तिगिरियादवाद्रिघटिकाचलादिषु सकलमनुजनयनविषयतां गतो मूर्तिविशेषः ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+5. Īśvara abides in five modes: *para*, *vyūha*, *vibhava*, *antaryāmin*, and *arcā*. There are no further divisions within the *para* mode. The *vyūha* mode is fourfold: Vāsudeva, Saṅkarṣaṇa, Pradyumna, and Aniruddha. Keśava and the others are further *vyūha* forms. The *vibhava* incarnations such as Matsya and the others are innumerable. The *antaryāmin* dwells in every body. The special divine form that is visible to the eyes of all human beings in sacred places such as Śrīraṅgam, Veṅkaṭādri, Hastigiri, Yādavādri, and Ghaṭikācala is the *arcāvatāra*. **[Editorial reconstruction: one place-name is restored contextually.]** 6.
+</details>
+
 </details>
 
 
@@ -260,6 +309,8 @@ Arcă or the Worshippable are those unique Images presented to the eyes of all m
 
 ६. अद्रव्यं तु सत्त्व-रजस्-तमः-शब्द-स्पर्श-रूप-रस-गन्ध-संयोग-शक्ति-भेदाद् दशधैव ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
@@ -271,16 +322,26 @@ Arcă or the Worshippable are those unique Images presented to the eyes of all m
 
 </details>
 
-
 <details><summary>आदिदेवानन्दः (En)</summary>
 
 6. Adravya is of ten kinds, because of the differ- ence as sattva (goodness), rajas (passion or activity), tamas (darkness or inertia), Śabia (sound), sparśa (touch), rūpa (colour), rasa (taste), gandha ( smell ), samyoga (conjunction) and śakti (potentiality). 
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+Non-substance (*adravya*) is tenfold: *sattva*, *rajas*, *tamas*, sound, touch, form/color, taste, smell, conjunction, and power (*śakti*).
+</details>
 
 <details><summary>मूलम्</summary>
 
 ६. अद्रव्यं तु सत्त्वरजस्तमःशब्दस्पर्शरूपरसगन्धसंयोगशक्तिभेदाद्दशधैव ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+There are ten non-substances: *sattva*, *rajas*, *tamas*, sound, touch, form/color, taste, smell, conjunction, and power.
+</details>
+
 </details>
 

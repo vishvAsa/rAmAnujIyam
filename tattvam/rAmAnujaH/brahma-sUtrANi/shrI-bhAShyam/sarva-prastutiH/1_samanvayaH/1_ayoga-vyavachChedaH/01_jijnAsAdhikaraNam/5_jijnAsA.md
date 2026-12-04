@@ -10,13 +10,14 @@ title = "५ जिज्ञासा"
 +++(लक्षणया - यतो न हीच्छा विधातुम् अर्हा। सन्नन्तप्रयोगो रागतः प्राप्तिं ज्ञापयितुम्।)+++। 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The word 'jijñāsā' is a desiderative formation meaning 'desire to know.'  
 And as in the case of any desire the desired object is the chief thing, the Sūtra means to enjoin knowledge – which is the object of the desire of knowledge.  
 
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -301,6 +302,17 @@ And as in the case of any desire the desired object is the chief thing, the Sūt
 स्वयमेव प्रवर्तत इति वक्ष्यमाण-ग्रन्थेनाविरोधः । 
 </details>
 
+<details><summary>Ranga-Varadau</summary>
+
+Jijñāsā is (literally) the desire to know. As (every) desire has for its basis the thing to be desired, here, that very knowledge (of the Brahman), which is the thing desired, is enjoined.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जानने की इच्छा को जिज्ञासा कहते हैं, इच्छा क्रिया में इष्यमाण वस्तु प्रधान होती है, जिज्ञासा पद में इष्यमाण वस्तु ज्ञान है; इसलिए ब्रह्म जिज्ञासा का तात्पर्य है, ब्रह्म ज्ञान।
+</details>
+</details>
+
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -313,11 +325,12 @@ And as in the case of any desire the desired object is the chief thing, the Sūt
 इत्य् उक्तं भवति ।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The purport of the entire Sūtra then is as follows: 'Since the fruit of works known through the earlier part of the Mīmāṁsā is limited and non-permanent, and since the fruit of the knowledge of Brahman – which knowledge is to be reached through the latter part of the Mīmāṁsā--is unlimited and permanent; for this reason Brahman is to be known, after the knowledge of works has previously taken place.'--
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -363,7 +376,6 @@ The purport of the entire Sūtra then is as follows: 'Since the fruit of works k
 
 </details>
 
-
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 [[२३]] 
@@ -403,4 +415,15 @@ The purport of the entire Sūtra then is as follows: 'Since the fruit of works k
 कर्म-ब्रह्म-मीमांसयोर् ऐकशास्त्र्यात्  
 सूत्रस्य यथोक्त एवार्थ इत्यर्थः । 
 
+</details>
+
+<details><summary>Ranga-Varadau</summary>
+
+What is said is this:—As the (ritualistic) works learnt from the earlier part of the Mīmāṁsā are capable of producing only small and transitory results, and as the knowledge of the Brahman, conclusively dealt with in the latter part (thereof), is capable of producing infinite and indestructible results,—for this reason alone, immediately after the antecedent knowledge of works, the Brahman has to be desired and known.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+मीमांसा के पूर्व भाग से ज्ञात कर्म की अल्प और अस्थिर फलता तथा उत्तर भाग से ज्ञात ब्रह्म ज्ञान की अनन्त और अक्षय फलता से मन में निर्वेद होता है, जिसके फलस्वरूप कर्म तत्त्व को भली भाँति जानकर ब्रह्म तत्त्व को भी जानना चाहिए ऐसा भाव होता है।
+</details>
 </details>

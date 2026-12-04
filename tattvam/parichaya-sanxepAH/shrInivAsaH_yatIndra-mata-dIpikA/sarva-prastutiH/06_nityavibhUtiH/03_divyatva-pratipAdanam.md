@@ -10,6 +10,8 @@ title = "०३ दिव्यत्व-प्रतिपादनम्"
 स्वामिनः कैङ्कर्यम् एव।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>शिवप्रसादः (हिं)</summary>
 
 अनुवाद - जैसे वसन्तोत्सव में लोग अपना वेष परिग्रह करते हैं,  
@@ -27,15 +29,26 @@ title = "०३ दिव्यत्व-प्रतिपादनम्"
 उसी प्रकार मुक्त- जीव भी अपनी इच्छा से तत् तत् शरीरों को धारण करते हैं ।
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+6. The assumption of bodies by liberated beings is solely for service (*kainkarya*) to the Lord, like the assumption of festive dress during the spring festival.
+</details>
 
 <details><summary>मूलम्</summary>
 
 ६. मुक्तानां शरीरपरिग्रहस्तु वसन्तोत्सववेषपरिग्रहादिवत् स्वामिनः कैङ्कर्यमेव।
 </details>
 
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+6. Just as special festive attire is assumed for the spring festival, the liberated souls assume bodies solely for the purpose of rendering service to the Lord.
+</details>
+
 <details><summary>वासुदेवः</summary>
 
 **कैंकर्यम् एवेति** । नित्य-मुक्तानां शरीरादि-परिग्रहो भगवद्-अभिमततत् कैंकर्य-रूप-भोगाय भगवतो ऽपि स्वभोगाय स्वशेष-भूत-नित्य-मुक्तानन्दनाय मुमुक्षूपास्यत्व-सिद्धये चेत्य् उक्तत्वात् । तत्र भगवतः स्वसंकल्पाद् एव शरीरादि-परिग्रहः । नित्य-मुक्तानां तु कदाचित् परम-पुरुषमात्र-संकल्पात् कदाचित् परम-पुरुष-संकल्पानुविधायि-स्वसंकल्पाच् चेति भावः । 
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -46,6 +59,8 @@ title = "०३ दिव्यत्व-प्रतिपादनम्"
 दिव्य-मङ्गल-विग्रह-**गुणाः** ।  
 तस्य व्यापकत्वं गीतादिषु प्रसिद्धम् ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>अण्णङ्गराचार्यः</summary>
 
@@ -60,7 +75,6 @@ title = "०३ दिव्यत्व-प्रतिपादनम्"
 
 ईश्वर के शरीर के षाड्गुण्य का प्रकाशन शुद्धसत्त्व करता है, अतएव नित्यविभूति को षाड्- गुण्य भी कहा जाता है । शाश्वतिक दोषरहित एवं सीमातीत औज्वल्य, सौन्दर्य, सौगन्ध्य, सौकुमार्य, लावण्य, यौवन, मार्दव तथा आर्जव आदि श्रीभगवान् के दिव्य- मङ्गलविग्रह के गुण हैं । श्रीभगवान् के दिव्य मङ्गलविग्रह की व्यापकता गीता आदि में बतलायी गयी है । 
 </details>
-
 
 <details><summary>शिवप्रसादः (हिं) - टिप्पनी</summary>
 
@@ -128,11 +142,21 @@ title = "०३ दिव्यत्व-प्रतिपादनम्"
 गीता का दसवीं एवं ग्यारहवाँ अध्याय, अन्तर्यामी ब्राह्मण, सुबालोपनिषद् आदि में विस्तार के साथ वर्णित हैं ।
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
 
+7. The expression that “the Lord's body possesses the six divine qualities” means that the body manifests those six qualities. The qualities of the divine auspicious form include eternality, absolute freedom from defect, unsurpassed brilliance, beauty, fragrance, delicacy, loveliness, youthfulness, softness, straightness or sincerity, and so forth. Its all-pervasiveness is well known from the *Bhagavad Gītā* and other authorities.
+</details>
 
 <details><summary>मूलम्</summary>
 
 ७. ईश्वरशरीरस्य षाड्गुण्यमिति व्यवहारः पाड्गुण्यप्रकाशकत्वात्। नित्यनिरवद्य- निरतिशयौज्ज्वल्यसौन्दर्यसौगन्ध्यसौकुमार्यलावण्ययौवनमार्दवार्जवादयो दिव्य-मङ्गलविग्रहगुणाः । तस्य व्यापकत्वं गीतादिषु प्रसिद्धम् ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+7. The statement that the Lord's body possesses the six divine qualities is made because that body manifests those six qualities. The qualities of the Lord's divine auspicious body include being eternal, completely free from defect, and possessing unsurpassed brilliance, beauty, fragrance, delicacy, loveliness, youthfulness, softness, rectitude, and many other excellences. The pervasive character of that divine form is established in the *Bhagavad Gītā* and other texts.
+</details>
+
 </details>
 
 
@@ -145,6 +169,8 @@ title = "०३ दिव्यत्व-प्रतिपादनम्"
 प्राकृतवन् न तत्त्वान्तर-व्यपदेशः+++(=??-)+++ ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>शिवप्रसादः (हिं)</summary>
 
 मुक्तजीवों का शरीर नहीं होता है;  
@@ -154,7 +180,6 @@ title = "०३ दिव्यत्व-प्रतिपादनम्"
 अतएव उनमें कार्यकारणभाव का अभाव होने के कारण  
 प्राकृत इन्द्रियों को[[??]] उन्हें तत्त्वान्तर नहीं बतलाया गया है । 
 </details>
-
 
 <details><summary>शिवप्रसादः (हिं) - टिप्पनी</summary>
 
@@ -170,10 +195,21 @@ title = "०३ दिव्यत्व-प्रतिपादनम्"
 अतएव उनको तत्त्वान्तर न बतलाकर पञ्चशक्तिमय कहा गया है ।+++(5)+++  
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+8. Statements that a liberated soul “has no body” refer to the absence of a body produced by karma. Since the senses there are eternal, and therefore no relation of produced cause and effect applies to them, they are not separately enumerated as *tattvas* in the manner of material senses.
+</details>
 
 <details><summary>मूलम्</summary>
 
 ८. मुक्तस्य शरीरादिकं नास्तीति वचनं तु कर्मकृतशरीराभावपरम् । तत्रत्येन्द्रियाणां नित्यत्वात्, अत एव कार्यकारणभावाभावात् प्राकृतवन्न तत्त्वान्तरव्यपदेशः ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+8. The statement “the liberated soul has no body” means only that it lacks a body produced by karma. The senses existing there are eternal. Since there is no causal process of production and destruction among them, they have not been enumerated as separate principles in the way the material senses are.
+</details>
+
 </details>
 
 
@@ -189,6 +225,8 @@ title = "०३ दिव्यत्व-प्रतिपादनम्"
 
 ज्ञानात्मकत्व-प्रतिपादनात् जडत्व-मत-निरासः ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>अण्णङ्गराचार्यः</summary>
   
@@ -285,14 +323,25 @@ title = "०३ दिव्यत्व-प्रतिपादनम्"
 अतएव वह अजड़ है । 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+9. By this is rejected the doctrine that bodies and similar things do not exist in the liberated state. The scriptural statement “beyond darkness” rejects the view that the eternal realm is merely a portion of *prakṛti*. Since it is the substratum of non-material sound, touch, form, taste, and smell, it is distinguished from material space and the other elements. Since it is taught as luminous or knowledge-like in nature, the doctrine that it is inert is rejected.
+</details>
 
 <details><summary>मूलम्</summary>
 
 ९. एतेन तत्र शरीरादिकं नास्तीति मतनिरासः । ‘तमसः परस्तात्’ इत्युक्त्वा प्रकृत्येकदेशवादिमतनिरासः । अप्राकृतशब्दस्पर्शरूपरसगन्धाश्रयत्वात् आकाशा-दिव्यावृत्तिः । ज्ञानात्मकत्वप्रतिपादनात् जडत्वमतनिरासः ।
 </details>
 
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+9. This rejects the doctrine that there are no bodies or related structures in liberation. The scriptural phrase “beyond darkness” also refutes the view that *nitya-vibhūti* is merely one region of *prakṛti*. Since *nitya-vibhūti* serves as the substratum of non-material sound, touch, form, taste, and smell, it is distinguished from material space and the other gross elements. Since it is described as luminous or cognitive in nature, the view that it is simply inert is also rejected.
+</details>
+
 <details><summary>वासुदेवः</summary>
 
 **ज्ञानात्मकत्वेति** । ज्ञानात्मकत्वं चात्र स्वयं-प्रकाशत्वम् एवेति न्याय-सिद्धाञ्जनम् ।
+</details>
+
 </details>
 

@@ -9,11 +9,14 @@ title = "३ ब्रह्मणो जिज्ञासा"
 "कर्तृ-कर्मणोः कृती"ति विशेष-विधानात् ।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The compound 'brahmajijñāsā' is to be explained as 'the enquiry of Brahman,'  
 the genitive case 'of Brahman' being understood to denote the object;  
 in agreement with the special rule as to the meaning of the genitive case, Pāṇini II, 3, 65.  
+</details>
 </details>
 
 <details open><summary>विश्वास-टिप्पनी</summary>
@@ -24,6 +27,8 @@ in agreement with the special rule as to the meaning of the genitive case, Pā�
 तादृशो भ्रमो ऽत्र वारणीय इति प्रयासः। 
 </details>
 
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -130,6 +135,19 @@ in agreement with the special rule as to the meaning of the genitive case, Pā�
 
 </details>
 
+<details><summary>Ranga-Varadau</summary>
+
+Brahmaṇo jijñāsā — Brahmajijñāsā. Brahmaṇaḥ, the genitive of the word Brahman, has (here) the objective significance, in accordance with the special rule—"The genitive followed by a word having a kṛt affix is used to denote the agent or the object." [Pāṇini II. 3. 65]. (Note 8)
+
+> **Note 8:** See Pāṇini III. 1. 93. Kṛdatiṅ. Whenever a rule affecting a root obtains scope for its operation, then the affix which is applied to that root in accordance with that rule, and is other than verbal personal affixes such as mi, si, ti, is called a Kṛt. Generally, a Kṛt is an affix used to form nouns from roots. And a word ending with a Kṛt affix (Kṛdanta) is also called a Kṛt. The word Jijñāsā is a verbal noun and is taken to be a Kṛt here.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+ब्रह्मजिज्ञासा का तात्पर्य है ब्रह्म के जानने की इच्छा। "कर्तृकर्मणोः कृति" इस व्याकरणीय नियमानुसार "ब्रह्मणः" पद कर्मवाच्य षष्ठी विभक्ति का है।
+</details>
+</details>
+
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -145,6 +163,8 @@ in agreement with the special rule as to the meaning of the genitive case, Pā�
 श्रुत-प्रकाशिकायाम् इतोऽपि विस्तारः।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Thibaut</summary>
 
 It might be said that even if we accepted the general meaning of the genitive case – which is that of connexion in general--  
@@ -153,12 +173,10 @@ but in agreement with the principle that the direct denotation of a word is to b
 we take the genitive case 'of Brahman' as denoting the object.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 यद्यपि सम्बन्धसामान्यपरिग्रहेपि जिज्ञासायाः कर्मापेक्षत्वेन कर्मार्थत्वसिद्धिः, तथाप्याक्षेपतः प्राप्तादाभिधानिकस्यैव ग्राह्यत्वात्कर्मणि षष्ठी गृह्यते । 
 </details>
-
 
 <details><summary>श्रुत-प्रदीपिका</summary>
 
@@ -213,6 +231,19 @@ we take the genitive case 'of Brahman' as denoting the object.
 
 </details>
 
+<details><summary>Ranga-Varadau</summary>
+
+Even if the genitive is taken as expressing relation in general, the objective significance (of the genitive) is well established (here), because the desire to know requires an object. Yet again, because what is made out by the direct denotative power (of the genitive in accordance with Pāṇini II. 3. 65) is more acceptable than what is obtained by a process of inference (in accordance with Pāṇini II. 3. 50, where the genitive is declared to be capable of expressing relation in general), the genitive (here) has to be understood in the objective significance. (Note 9)
+
+> **Note 9:** See Pāṇini II. 3. 50.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यद्यपि सामान्य सम्बन्ध स्वीकारने से भी जिज्ञासा कर्म की अपेक्षित कर्मार्थता सिद्ध है, तथापि आक्षेपलब्ध (प्रकारान्तर से प्राप्त) अर्थ की अपेक्षा आभिधानिक (शब्दलब्ध) रूप अर्थ ग्राह्य होता है, इसलिए यहाँ कर्म में षष्ठी विभक्ति मानते हैं।
+</details>
+</details>
+
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -224,11 +255,12 @@ we take the genitive case 'of Brahman' as denoting the object.
 </details>
 
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मूलम्</summary>
 
 न च "प्रतिपदविधाना षष्ठी न समस्यत" इति कर्मणि षष्ठ्याः समासनिषेधः शङ्कनीयः "कृद्योगा च षष्ठी समस्यत" इति प्रतिप्रसव-सद्भावात् । ॥1॥
 </details>
-
 
 <details><summary>श्रुत-प्रदीपिका</summary>
 
@@ -245,7 +277,6 @@ we take the genitive case 'of Brahman' as denoting the object.
 
 </details>
 
-
 <details><summary>श्रुत-प्रकाशिका - सर्पिषो ज्ञानम्</summary>
 
 सर्पिषो ज्ञानम्+++(=प्रवृत्तिः)+++ इत्य्-आदि-प्रयोगेषु, "ज्ञोऽविद्-अर्थस्य करणे" इत्य्-आदि-सूत्र-विहितायां षष्ठयां समास-निषेधस्य सावकाशत्वम् ।  
@@ -260,7 +291,6 @@ we take the genitive case 'of Brahman' as denoting the object.
 न हि तत् सर्वं कृद्योगविहितत्वे सिद्धयति ।  
 अतो नात्र प्रतिप्रसव-प्राप्तिर् इति समास-निषेधस्य सावकाशत्वम् । 
 </details>
-
 
 <details><summary>श्रुत-प्रकाशिका - षष्ठी-व्याख्येयता</summary>
 
@@ -294,5 +324,16 @@ we take the genitive case 'of Brahman' as denoting the object.
 
 यद्वा लुप्तविभक्तिकशब्देन विभक्त्यर्थोपस्थापनं मुख्यं स्यात् । सम्बन्धिनो हि लक्षणा दृष्टा ; न सम्बन्धमात्रस्य । विभक्त्यर्थश्च स्वयं सम्बन्धरूपः । न च सम्बन्धस्य सम्बन्धान्तरानपेक्षत्वेन स्वस्मिन् सम्बन्धि (न्ध) कार्यकरत्वालक्षणा सम्भवतीति वाच्यम्; सम्बन्धस्य स्वपरनिर्वाहकत्वानभिज्ञानामपि विभक्त्यर्थप्रतीतेः । न हि सम्बन्धः [स्व] सत्तया लक्षणाहेतुः; किन्तु ज्ञायमानतयैव । न चेत्, अतिप्रसङ्गात् । एवं लक्षणानुपपत्त्या प्रयोगस्यानन्यथासिद्धत्वात् समस्तशब्देन विभक्त्यर्थबोधनं (र्थोपस्थापनं) मुख्यम् । अमुख्यत्वेपि वा का नः क्षतिः । 
 
+</details>
+
+<details><summary>Ranga-Varadau</summary>
+
+It should not be supposed that because there is the rule—"The genitive prescribed specially for particular words is not to be compounded"—[Pāṇini II. 2. 10. Vārtika], this genitive in the objective significance, (being one such), is prohibited from being compounded (with other words); for, there is the rule of counter-exception (to this), viz. "The genitive, with a kṛt following, is to be compounded." [Pāṇini II. 2. 9. Vārtika].
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"प्रतिपद (कर्म विहित) षष्ठी विभक्ति में समास नहीं होता" इस नियमानुसार यहाँ समास निषेध की शङ्का भी नहीं की जा सकती, क्योंकि "कृद्योगा च षष्ठी समस्यते" इस नियम से कृत् प्रत्यय के योग में विहित षष्ठी के साथ समास का पुनः विधान किया गया है।
+</details>
 </details>
 

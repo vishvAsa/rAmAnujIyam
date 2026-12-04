@@ -12,6 +12,8 @@ title = "०२ भोग्यत्व-निरूपणम्"
 भोग-स्थानानि तु पुर--गो-पुर--प्राकार-मण्डप-विमानोद्यान-पद्मिन्य्-आदीनि ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>अण्णङ्गराचार्यः</summary>
  
 **मुक्ताना**मिति । केवलभगवत्सङ्कल्पात्, क्वचित् क्वचित् भगवत्सङ्कल्पानुविधायिस्वसङ्कल्पाच्च मुक्तानां शरीरादीनि भवन्ति । 'स एकधा भवति [[??]] त्रिधा भवति' 'स यदि पितृलोककामः' (छा०) इत्यादिप्रमाणबलात् ।
@@ -29,10 +31,19 @@ title = "०२ भोग्यत्व-निरूपणम्"
 मा० प्र० - [[१०७]] नित्यविभूति में ईश्वर, नित्य जीव एवं मुक्त जीवों का निवास है । यह नित्यविभूति परमात्मा के सत्यसंकल्प से उपर्युक्त तीनों का भोग्य, भोगोपकरण तथा भोगस्थान होती है ।
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+3. According to the Lord's will, this realm becomes for Īśvara, the eternally free beings, and the liberated beings, respectively, objects of enjoyment, instruments of enjoyment, and places of enjoyment. The objects of enjoyment include the Lord's body and the like. Instruments of enjoyment include sandal paste, flowers, garments, ornaments, weapons, and so forth. Places of enjoyment include gateways, cities, ramparts, halls, celestial mansions, gardens, lotus lakes, and the like.
+</details>
 
 <details><summary>मूलम्</summary>
 
 ३. सा विभूतिरीश्वरस्य नित्यानाम् मुक्तानां च ईश्वरसङ्कल्पात् भोग्यभोगोपकरणभोगस्थानरूपा च भवति । भोग्यमीश्वरशरीरादि । भोगोपकरणानि चन्दन-कुसुमवस्त्रभूषणायुधादीनि । भोगस्थानानि तु पुरगोपुरप्राकारमण्डपविमानोद्यान-पद्मिन्यादीनि ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+According to the resolve of Īśvara, *nitya-vibhūti* assumes forms that serve as objects of enjoyment, instruments of enjoyment, and places of enjoyment for the Lord, the eternal associates, and the liberated souls. Objects of enjoyment include the Lord's divine body. Instruments include sandal paste, flowers, clothing, ornaments, weapons, and so forth. Places of enjoyment include towers, cities, ramparts, halls, celestial residences, gardens, lotus ponds, and similar places.
 </details>
 
 <details><summary>वासुदेवः</summary>
@@ -44,6 +55,8 @@ title = "०२ भोग्यत्व-निरूपणम्"
 इति वचनं तु कर्म-कृतेन्द्रियाभाव-परम् । 'अशरीरं वाव सन्तम्' (छा० ८।१२।१) इत्यादिषु कर्म-कृत-शरीरादि-प्रतिषेधवत् । तत्र कानिचिच् छरीराणि नित्यादीनाम् ईश्वरस्य च नित्येच्छापरिग्रहान् नित्यानि । कानिचिद् अनित्येच्छा-परिग्रहाद् अनित्यानि । मुक्ताश् च कदाचिद् अशरीराः कदाचिच् च सशरीरा इति भाष्यम् । इन्द्रियाणि तु तत्रत्यानि सर्वाण्य् अपि नित्यानि । तत्र व्योमादिवद् एवोपादान-निरपेक्षत्वात् । तत्र कानिचिन् नित्यैर् ईश्वरेण च नित्य-परिगृहीतानि । मुक्तानां तु तत्-परिग्रहः शरीरवत् कादाचित्क एवेति बोध्यम् । नित्य-विभूतिर् अपि त्रिगुणवच् चतुर्विंशति-तत्त्वात्मिका । किम् त्व् एषां तत्त्वानां न प्रकृति-विकृति-भावः । दिव्य-मङ्गल-विग्रहाद् नित्यत्व-श्रवणाद् इति केचित् ।
 </details>
 
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ४. तत्र ईश्वरस्य, नित्यानां च **शरीराणि**  
@@ -52,6 +65,8 @@ title = "०२ भोग्यत्व-निरूपणम्"
 शरीराणि, तेषाम् पित्रादि-सृष्टिः, युगपद्-अनेक-शरीर-परिग्रहा  इत्य्-आदीनि  
 भगवत्-सङ्कल्पाद् एव भवन्ति ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
@@ -83,10 +98,21 @@ title = "०२ भोग्यत्व-निरूपणम्"
 श्रीभगवान् अपने सत्यसंकल्प से ही उससे आविर्भूत गुणाष्टक बना देते हैं ।
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+4. There, the bodies of Īśvara and of the eternally free beings are established by the Lord's eternal will... The bodies of liberated beings, the creation for them of fathers and other forms, their simultaneous assumption of multiple bodies, and similar events occur solely through the Lord's resolve.
+</details>
 
 <details><summary>मूलम्</summary>
 
 ४. तत्र ईश्वरस्य नित्यानां च शरीराणि भगवन्नित्येच्छासिद्धानि । मुक्तानां शरीराणि तेषाम् पित्रादिसृष्टिः युगपदनेकशरीरपरिग्रहा इत्यादीनि भगवत्सङ्कल्पा- देव भवन्ति ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+4. The bodies of Īśvara and of the eternal associates are established by the Lord's eternal will. The bodies of the liberated souls, the production for them of fathers and similar relations, and their simultaneous assumption of many bodies all occur by the Lord's resolve. The bodies of the liberated, the appearance for them of fathers and other related forms, and their assumption of many bodies at one and the same time - all these occur through the Lord's resolve alone.
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -98,6 +124,8 @@ title = "०२ भोग्यत्व-निरूपणम्"
 प्राकृताप्राकृत-संसर्गः कथम् इति न शङ्कनीयम् -  
 राम-कृष्णाद्य्-अवतार-शरीरवद् इति प्रमाणानुसारेण परिहारो द्रष्टव्यः ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>अण्णङ्गराचार्यः</summary>
 
@@ -135,7 +163,19 @@ title = "०२ भोग्यत्व-निरूपणम्"
 उसी प्रकार प्रतिष्ठा के पश्चात् उन अर्चावतार शरीरों में भी दिव्यता आ जाती है ।
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+5. The bodies assumed by the Lord in the *vyūha*, *vibhava*, and *arcā* manifestations are likewise non-material. In the *arcā* manifestations, after consecration, a non-material body becomes manifest there in accordance with the resolve of the Lord who is graciously disposed toward His devotees. One should not object, “How can the material and the non-material come into conjunction?” The resolution is to be understood from authoritative texts exactly as in the case of the bodies of Rāma, Kṛṣṇa, and other incarnations.
+</details>
+
 <details><summary>मूलम्</summary>
 
 ५. भगवतो व्यूहविभवार्चावतारशरीराणि अप्राकृतानि । अर्चावतारेषु प्रतिष्ठानन्त-रम् प्रसादोन्मुखेश्वरसङ्कल्पाधीनम् अप्राकृतं शरीरमत्राविर्भवति । प्राकृताप्राकृत- संसर्गः कथमिति न शङ्कनीयम् । रामकृष्णाद्यवतारशरीरवदिति प्रमाणानुसारेण परिहारो द्रष्टव्यः ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+5. The bodies assumed by the Lord in His *vyūha*, *vibhava*, and *arcā* manifestations are also non-material. In the case of the *arcā* form, following consecration, a non-material divine body manifests there in accordance with the gracious resolve of the Lord. There is no room for the objection that material and non-material entities cannot be associated. The answer is to be understood on the authority of scripture just as in the case of the divine bodies assumed in the incarnations of Rāma, Kṛṣṇa, and others.
+</details>
+
 </details>

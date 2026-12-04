@@ -11,6 +11,8 @@ title = "१३ शरीरविभागः"
 </details>
 
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>शिवप्रसादः (हिं)</summary>
 
 अनुवाद - शरीर दो प्रकार का होता है - नित्य शरीर और अनित्य शरीर ।  
@@ -45,14 +47,26 @@ title = "१३ शरीरविभागः"
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+This may be given as one combined definition. Alternatively, three definitions may be employed separately: that which is invariably supported by a conscious self, that which is invariably controlled by a conscious self, and that which is invariably *śeṣa* to a conscious self. Or, as an extrinsic definition, a body is a substance distinct from Īśvara and His knowledge. **[Editorial reconstruction: the OCR of the final alternative definition is uncertain; the wording has been rendered according to the preserved Kannada commentary.]** 55. Other proposed definitions of body - “the locus of action,” “the locus of the senses,” “the abode of experience,” “that which possesses a head, hands, feet, and so forth” - are rejected.
+</details>
+
 <details><summary>मूलम्</summary>
 
 ५५. शरीरं द्विविधम् – नित्यमनित्यमिति । तत्र नित्यं त्रिगुणद्रव्यकालजीव- शुभाश्रयात्मकमीश्वरशरीरम् । नित्यसूरीणां स्वाभाविकगरुडभुजगादिरूपं च ।
 </details>
 
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+Alternatively, three definitions may be stated: that which is invariably supported by a conscious being; that which is invariably subject to its control; and that which invariably exists for that being as *śeṣa*. As an extrinsic (*taṭastha*) definition, a body may be described as a substance distinct from Īśvara and His knowledge. **[Editorial reconstruction: source reading uncertain.]** 55. Other definitions offered for body - “that which is the locus of activity,” “that which is the locus of the senses,” “that which is the abode of experiences such as pleasure and pain,” or “that which possesses a head, hands, feet, and similar limbs” - are rejected by the preceding definition.
+</details>
+
 <details><summary>वासुदेवः</summary>
 
 **शुभाश्रयेति** । 'आदित्य-वर्णम्' (श्वे० ३।८) इत्य् आदि-श्रुति-प्रतिपादितम् ईश्वर-शरीरं शुभाश्रय-संज्ञकम् । **गरुडादीनाम् इति** । आदि-पदेन मुक्त-संग्रहः । 
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -66,6 +80,8 @@ title = "१३ शरीरविभागः"
 स्व-सङ्कल्प--सह-कृत-कर्म-कृतं केवल-कर्म-कृतं चेति ।  
 पूर्व महतां सौभरि-प्रभृतीनाम्, उत्तरं चान्येषाम् ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
@@ -92,10 +108,21 @@ title = "१३ शरीरविभागः"
 केवल कर्मकृत शरीर क्षुद्र जीवों का है । हम लोगों का शरीर केवल कर्मकृत शरीर है । 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+56. Bodies are twofold: eternal and non-eternal. Among these, the eternal body of Īśvara consists of the three-guṇa substance (*prakṛti*), time, individual selves, and the auspicious divine form. The natural forms of the eternal associates, such as Garuḍa and the divine serpent, are also eternal.
+</details>
 
 <details><summary>मूलम्</summary>
 
 ५६. अनित्यं द्विविधम् – अकर्मकृतं कर्मकृतं चेति । प्रथममीश्वरस्य महदादि-रूपम् । तथा अनन्तगरुडादीनां च इच्छागृहीतं तत्तत् रूपम् । कर्मकृतमपि द्वि- विधम् – स्वसङ्कल्पसहकृतकर्मकृतं केवलकर्मकृतं चेति । पूर्व महतां सौभरि-प्रभृतीनाम्, उत्तरं चान्येषाम् ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+56. A body is either eternal or non-eternal. The body of Īśvara, comprising the three-guṇa *prakṛti*, time, individual selves, and the Lord's divine auspicious form, is eternal. The natural bodies of the eternal associates such as Garuḍa and Śeṣa are likewise eternal.
+</details>
+
 </details>
 
 
@@ -106,6 +133,8 @@ title = "१३ शरीरविभागः"
 स्थावराः शिला-वृक्ष-गुल्म-लतादयः +++(यत्र पापवशाद् अवसन्न् अहल्या-यमलार्जुनादयः)+++ ।  
 जङ्गमश् चतुर्धा – देव-मनुष्य-तिर्यङ्-नारकि-भेदात् ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
@@ -135,15 +164,26 @@ title = "१३ शरीरविभागः"
 तथा रौरवादि नरकों में दुःखों का अनुभव करने वाले शरीर नारकीय शरीर हैं ।
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+57. Non-eternal bodies are of two kinds: those not produced by karma and those produced by karma. The former include the Lord's forms beginning with those constituted from *mahat* and the forms voluntarily assumed by Ananta, Garuḍa, and others. Karma-produced bodies are again twofold: those produced by karma assisted by one's own resolve, and those produced by karma alone. The former belong to great persons such as Saubhari; the latter belong to other ordinary embodied beings.
+</details>
 
 <details><summary>मूलम्</summary>
 
 ५७. पुनः सामान्यतो द्विविधम् – स्थावरजङ्गमभेदात् । स्थावराः शिलावृक्षगुल्म-लतादयः । जङ्गमश्चतुर्द्धा – देवमनुष्यतिर्यङ्नारकिभेदात् ।
 </details>
 
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+57. Non-eternal bodies are of two kinds: those assumed without the operation of karma and those obtained because of karma. Forms of the Lord beginning with those associated with *mahat* belong to the first category. Likewise, forms voluntarily assumed according to their own will by Ananta, Garuḍa, and others are not produced by karma. Karma-produced bodies are themselves of two kinds: those caused by karma together with one's own special resolve, and those caused by karma alone. The first kind occurs in great souls such as Saubhari; the second is the ordinary case for other embodied beings.
+</details>
+
 <details><summary>वासुदेवः</summary>
 
 **देव-मनुष्येति** । असुर-यक्ष-राक्षसादयो ऽपि देव-योनयः । भूलोकवर्ति-ब्रह्म-क्षत्रिय-विट्-शूद्रादयो मनुष्य-योनयः । मृग-पक्षि-सरीसृपादयस् तिर्यग्-योनयः । नारकिणस् तु रौरवादिषु दुःखैकाश्रय-दुस्त्यज-विग्रहाः । 
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -152,6 +192,8 @@ title = "१३ शरीरविभागः"
 
 +++(सीता-द्रौपद्यादिष्व्)+++ अ-योनिज-शरीराण्य् अपि सन्ति ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>अण्णङ्गराचार्यः</summary>
 
@@ -171,15 +213,26 @@ title = "१३ शरीरविभागः"
 योनिज और अयोनिज के भेद से भी शरीर का विभाग हो सकता है; इस बात का निर्देश करते हुए यतीन्द्रमतदीपिकाकार ने कहा कि अयोनिज शरीर भी होते हैं । जैसे—द्रोपदी एवं सीता का शरीर । 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+58. Again, in a general classification, bodies are twofold: stationary and moving. Stones, trees, shrubs, creepers, and the like are stationary. Moving bodies are fourfold: divine, human, animal, and those of beings in hell.
+</details>
 
 <details><summary>मूलम्</summary>
 
 ५८. उद्भिज्जस्वेदजजरायुजाण्डजादिभेदा अपि विभाजकधर्माः । अयोनिजशरीराण्यपि सन्ति ।
 </details>
 
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+58. Bodies may again be divided generally into stationary and moving. Stones, trees, shrubs, creepers, and similar things are stationary. Moving bodies are of four types: those of gods, humans, animals and birds, and beings in the hells.
+</details>
+
 <details><summary>वासुदेवः</summary>
 
 **अयोनिज-शरीराण्य् अपि इति** । एतानि च देवादिषु त्रिष्व् अपि संभवन्ति । प्रजापति-मधु-कैटभ-धृष्टद्युम्नैरावत-स्वेदजादि-दर्शनात् । अत्र व्यष्टि-जीव-शरीराणाम् ईश्वरं प्रति शरीरत्वं सद्वारकम् अद्वारकं चेत्य् एके । सद्वारकं जीव-द्वारकम् । तच् चानुमान-सिद्धम् । अस्मद्-आदि-हस्त-पादादीनां जीव-द्वारेश्वर-नियाम्यत्व-दर्शनात् । किंतु सुषुप्ति-मूर्छाद्य्-अवस्थासु स्वाभाविकम् ईश्वर-नियाम्यत्वम् एव देह-देहिनोर् दृश्यते । इदम् अद्वारक-नियमनं सद्वारक-मात्रत्वे न स्यात् । अतो ऽद्वारकत्वम् अपि तस्य स्वीकार्यम् । न चाद्वारकत्व एकस्य युगपद् अनेकं प्रति शरीरत्वम् अनुपपन्नम् इति वाच्यम् । तल्-लक्षण-योगेन तद्-उपपत्तेः । अनेकं प्रति शेषत्वादिवत् । सद्वारकम् एवेत्य् अन्ये । सुषुप्त्यादिषु जीवस्य ज्ञानेच्छा-रहितत्वे ऽपि तत्-सत्ता-मात्रेण तद्-द्वारैव देह-नियमनात् । दिव्य-मङ्गल-विग्रहाद्य्-अचित्सु तु शरीरत्वम् अद्वारकम् एव ।
+</details>
+
 </details>
 
 [[९३]]

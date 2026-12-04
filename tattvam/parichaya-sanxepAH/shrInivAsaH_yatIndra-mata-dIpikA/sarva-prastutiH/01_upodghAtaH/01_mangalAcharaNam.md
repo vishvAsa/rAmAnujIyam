@@ -3,6 +3,8 @@ title = "०१ मङ्गलाचरणम्"
 
 +++
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>अण्णङ्गराचार्यः</summary>
 
 जयति पुमान् पर एकः श्रुतिशतपरिगीतवैभव श्रीमान् ।  
@@ -44,6 +46,8 @@ title = "०१ मङ्गलाचरणम्"
 ग्रन्थारम्भे कृतं मङ्गलं शिष्य-शिक्षार्थं निबध्नाति — **श्री-वेङ्कटेशम् इति** ।
 </details>
 
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 श्रीवेङ्कटेशं, +++(काञ्ची-)+++करि-शैल-नाथम्  
@@ -51,6 +55,8 @@ title = "०१ मङ्गलाचरणम्"
 कृष्णेन साकं यतिराजम् ईडे  
 स्वप्ने च दृष्टान् मम देशिकेन्द्रान् ॥ १ ॥  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>अण्णङ्गराचार्यः</summary>
 
@@ -118,11 +124,22 @@ title = "०१ मङ्गलाचरणम्"
 I glorify Śrī Venkatesa, Śrī Devaraja the Lord of Kariśaila, Nrsimha (the Lord of) Ghatikadri, 3 and Yatirāja together with Kṛṣṇa;3 and my supreme teachers who were seen by me in a vision. (1) 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+**Śrīḥ.** 1. I praise Śrī Veṅkaṭeśa, Śrī Devarāja, Śrī Narasiṃha, Kṛṣṇa together with Yatirāja, and those eminent teachers who appeared to me in a dream. **[Editorial reconstruction: several proper names and place-epithets in this verse are badly corrupted in the transcript; the sense is restored from the Kannada commentary.]** 2.
+</details>
 
 <details><summary>मूलम्</summary>
 
 श्रीवेङ्कटेशं करिशैलनाथं श्रीदेवराजं घटिकाद्रिसिंहम् ।  
 कृष्णेन साकं यतिराजमीडे स्वप्ने च दृष्टान् मम देशिकेन्द्रान् ॥ १ ॥
+
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+I praise Śrī Veṅkaṭeśa, Śrī Devarāja, Śrī Narasiṃha, Kṛṣṇa together with Yatirāja, and all those eminent ācāryas who manifested themselves to me in a dream. **[Editorial reconstruction:
+</details>
 
 </details>
 
@@ -134,6 +151,8 @@ I glorify Śrī Venkatesa, Śrī Devaraja the Lord of Kariśaila, Nrsimha (the L
 यतीन्द्रमतदीपिकाम् ॥२॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>शिवप्रसादः (हिं)</summary>
 
 अनुवाद - यतिराज श्रीरामानुजाचार्य तथा अपने परमगुरु श्रीवेदान्तदेशिक तथा श्री महाचार्य को प्रणाम करके वेदान्तशास्त्र में प्रविविक्षु जिज्ञासुओं के ज्ञान के लिए यतीन्द्रमत-दीपिका नामक प्रकरण-ग्रन्थ का प्रणयन कर रहा हूँ । 
@@ -143,7 +162,6 @@ I glorify Śrī Venkatesa, Śrī Devaraja the Lord of Kariśaila, Nrsimha (the L
 
 भा० प्र० – 'यथा देवे तथा गुरौ' इस श्रुति के अनुसार इस श्लोक में ग्रन्थकार अपने आचार्यों की स्तुति करते हैं । रामानुजाचार्य विशिष्टाद्वैतदर्शन के भाष्यकार के रूप में प्रख्यात हैं। श्रीनिवासाचार्य श्रीमन्महाचार्य के प्रथम तथा प्रधान शिष्य है । आपने श्रीवेदान्तदेशिक के न्यायपरिशुद्धि नामक ग्रन्थ की विस्तृत व्याख्या की है । श्रीमन्महाचार्य ने वेदान्तदेशिक के प्रख्यात ग्रन्थ 'शतदूषणी' की चण्डमारुत नाम की व्याख्या की है । श्रीमन्महाचार्य श्रीवेदान्ताचार्य के साक्षात् शिष्य थे; अत एव आप श्रीनिवासाचार्य के परमगुरु थे । 
 </details>
-
 
 <details><summary>आदिदेवानन्दः (En)</summary>
 
@@ -155,11 +173,22 @@ I bow to Yatīśvara, Vedantarya7 and Mahāguru; and I begin to compose Yatindra
 'यतीश्वर'मिति । त्रिविधप्रबन्धमुखेन विशिष्टाद्वैतसिद्धान्तप्रतिष्ठापकानाचार्यचरणान् श्रीमद्भाष्यकारश्रुत्यन्तदेशिकमहाचार्यान् प्रणम्याहमेतत्तत्वानभिज्ञाना तत्त्वजिज्ञासूनां कृते यतीन्द्रमतदीपिकां करोमीत्यर्थः । एतेनैतत्सिद्धान्तसिद्धमानमेयरूपो विषयः, तज्जिज्ञासुरधिकारी, एतन्मततत्वाबोधलक्षणं साक्षात् फलं च स्वप्रबन्धस्य निरदिश्यन्त । परम्परया निश्रेयसानुबन्धित्वं चास्य विद्यत इति हार्द्दम् ॥ २ ॥ 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+Having bowed to Yatīśvara, to Vedāntācārya, and to the great preceptor, I compose the *Yatīndramatadīpikā* for the understanding of beginners.
+</details>
 
 <details><summary>मूलम्</summary>
 
 यतीश्वरं प्रणम्याहं वेदान्तार्यं महागुरुम् ।  
 करोमि बालबोधार्थं यतीन्द्रमतदीपिकाम् ॥२॥
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+the transcript corrupts some of the descriptive epithets attached to the names.]** Having bowed to Yatīśvara, Vedāntācārya, and the great guru, I compose this *Yatīndramatadīpikā* for the benefit of those who are beginning the study of this doctrine.
+</details>
+
 </details>
 
 [[२]] 

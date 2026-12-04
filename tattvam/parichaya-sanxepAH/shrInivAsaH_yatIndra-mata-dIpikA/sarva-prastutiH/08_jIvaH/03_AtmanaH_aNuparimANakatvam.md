@@ -14,6 +14,8 @@ title = "०३ आत्मनः अणुपरिमाणकत्वम्
 युगपद्-अनेक-शरीर-परिग्रहोऽपि सम्भवति ।+++(4)+++
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>अण्णङ्गराचार्यः</summary>
 
 **स चाणुपरिमाण** इति । उत्क्रान्तिगत्यागतीनामिति ( ब्रह्ममींमासा) सूत्रे शरीरादुत्क्रमणस्वर्गलोकगमनपुनरागमनादीनां जीवात्मनि श्रुत्या प्रतिपादितत्वाद्विभुत्वे तेषामनुपपत्तेर्मध्यमपरिमाणत्वे चानित्यत्वप्रसङ्गादणुर्जीव इति स्थापितम् ।  
@@ -88,10 +90,19 @@ title = "०३ आत्मनः अणुपरिमाणकत्वम्
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+4. The self is atomic in dimension. This follows from scriptural statements concerning its departure from the body and related movements, and from the general evidence of the authoritative sources. One should not object that, if the self is atomic, simultaneous experience of many objects would be impossible, for such experience is explained through the pervasion of its *dharmabhūta-jñāna*. Through that expansive knowledge, even persons such as Saubhari, and likewise liberated souls, can simultaneously assume many bodies.
+</details>
 
 <details><summary>मूलम्</summary>
 
 ४. स चाणुपरिमाणः । उत्क्रान्त्यादेः श्रवणात् प्रमाणानुसाराच्च । अणुत्वे युगपदनेकविषयानुभवः कथमिति न शङ्कनीयम् । धर्मभूतज्ञानव्याप्त्या उपपत्तेः। एतेनैव सौभरिप्रभृतीनाम् मुक्तानां च युगपदनेकशरीरपरिग्रहोऽपि सम्भवति ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+4. The self is atomic in size. Scriptures describe the self's departure from the body and its movement elsewhere, and this is consistent with the other means of knowledge. One should not object that an atomic self could not experience many objects simultaneously. That is possible through the expansive reach of its *dharmabhūta-jñāna*. Because the self's *dharmabhūta-jñāna* can expand, persons such as Saubhari, and liberated souls as well, are capable of simultaneously possessing many bodies.
 </details>
 
 <details><summary>वासुदेवः</summary>
@@ -116,4 +127,6 @@ title = "०३ आत्मनः अणुपरिमाणकत्वम्
 > विष्णुशक्तिः परा प्रोक्ता क्षेत्रज्ञाख्या तथा परा (वि० पु० ६।७।६१) इत्यादिना संकोच-विकास-योगित्वम् उक्तम् । 
 
 इति वरद-विष्णु-मिश्रोक्तम् अपास्तम् । धर्मभूत-ज्ञानद्वारा तदुपपत्तेर् उक्तत्वात् ।
+</details>
+
 </details>

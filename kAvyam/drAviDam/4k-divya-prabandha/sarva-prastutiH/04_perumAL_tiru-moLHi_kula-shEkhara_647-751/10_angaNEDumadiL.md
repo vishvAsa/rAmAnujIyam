@@ -94,6 +94,26 @@ The Story of Rāma.
 
 कुलशेखररिगॆ कतॆयन्नु मुन्दुवरिसलागलिल्ल. आग अवरिगॆ भरतन नॆनपु तटक्कनॆ बन्दितेनो\! आ चित्रकूट ऎष्टु हॆसरान्तद्दु\! अल्लिगॆ भरतनु होगि श्रीअरामनन्नु सन्दर्शिसि, अवनु कृपॆमाडि अनुग्रहिसिद पादुकॆगळन्नु भक्तियिन्द स्वीकरिसि, श्रीरामनन्नु अगललारदॆ अगलि, श्रीरामनन्तॆये ऋषिजीवनवन्नु हदिनाल्कु वर्षगळ काल नडसिदनु. ई सङ्गतियन्नु नॆनॆदु, भरतनन्थ महाभक्तन हागॆ, तावू सह, ऎन्दॆन्दिगॆ श्रीरामन्नु चित्रकूटदल्लि अवर कण्णुतुम्ब काणुवन्तॆ आगुत्तदॆयो ऎम्ब हम्बल बरुत्तदॆ. कुलशेखररिगॆ भगवन्तनदे हम्बल. अवनन्नु तम्म मनस्सु तणियुवन्तॆ नोडुत्तिरबेकॆम्बुदु अवर हिरियाशॆ.
 </details>
+
+<details><summary>माधवक्कण्णन् (En)</summary>
+
+[[P187]] SampoorNa RaamAyaNam After Darasaratha’s lamenting decad, AzhwAr relishes singing the entire Ramayanam in his last set of verses in PerumAL Thirumozhi. The whole Ramayanam is beautifully narrated in just 11 verses and is sung referring to Thirucchithrakootam Diyya Desam perumAL.The same Lord Sri Rama resides here in this divya desam permanently. Thillai Thirucchitrakootam Pasurams of Kulasekhara are nothing but Sampoorna Ramayanam.The same chitra kootam Rama resides with Sita and Lakshmanan. He salutes the Lord as the one, who enjoyed the bliss with Sita Devi at the foot hills of Chitrakootam.Kulasekhara was moved by the beauty of Tillai nagar that he was reminded of the beauty of the Chitrakootam of the north and called Thillai as Thiruchitrakootam.He is a great Rama Bhaktha and hence moved by the beauty of the Archa murthy of that Kshetram. He saw in Govinda Raja Sri Ramachandra and composed his Sampoorna Ramayanam then and there.
+
+These verses have enshrined themselves containing mantrams, Sundara khaandam (or RamAyaNam) meanings and inner meanings that are commonly understood and commented by our AchaaryAs. We will relish the direct meanings and translation of these wonderful verses.
+
+अङ्कणॆटु मतिळ्पुटै चूऴ् अयोत्ति ऎऩ्ऩुम्*  
+अणनिकरत्तु उलकऩैत्तुम् विळक्कुम् चोति*  
+वॆङ्कतिरोऩ् कुलत्तुक्कोर् विळक्काय्त् तोऩ्ऱि*  
+विण्मुऴुतुम् उयक्कॊण्ट वीरऩ् तऩ्ऩै,*  
+[[P188]] चॆङ्कण् नटॆुङ् करुमुकिलै इरामऩ् तऩ्ऩैत्*  
+तिल्नैलकर्त् तिरुच्चित्र कूटन् तऩ्ऩुळ्*  
+ऎङ्कळ् तऩि मुतल्वऩै ऎम्पॆरुमाऩ् तऩ्ऩै*  
+ऎऩ्ऱु कॊलो कण्कुळिरक् काणुम् नाळे (2)  
+
+10.1 angaNedu mathiLpudaisoozh ayOtthi yennum aNinagaraththu ulaganaitthum viLakkum sOthi vengathirOn kulatthukkOr viLakkaayth thOnRi viNmuzhuthum uyakkoNda veeran thannai, sengaNedunkarumugilai iraaman thannai thillainagar thirucchithra koodanthannuL engaLthani mudhalvanai yemperumaan thannai yenRukolO kaNkuLirak kaaNum naaLE 10.1 The city of AyodhyA (Thanks:Kamat.com)
+
+Filled with the most beautiful places, tall ramparts of the buildings, in the city [[P189]] named Ayoddhi, where Jagath kaaraNan, the Param jyOthi Sriman Narayanan took avathAram as Sri Ramachandra in Surya vamsa, in an unparalleled avathAram, the most valorous One who removed the sorrows of everyone; who has the most beautiful red lotus eyes; who is like dark hued rainy clouds; who enchants everyone with His divine beauty and most beautiful ruddy lined large eyes; who shows Himself at Thillai Chithra kootam divya desam; who is Primordial Chief; Our Master; - such most wonderful Lord- emperumAn- when will I able to enjoy seeing Him and relish His divine beauty?- longs AzhwAr.
+</details>
 </details>
 ## ०२ वन्दॆदिर् ताटैकैतन्नुरत्तैक्कीऴि
 
@@ -179,6 +199,20 @@ praised by three thousand Andaṇars:
 इदु नडॆद कॆलकालद बळिक, कारणान्तरगळिन्द श्रीरामनु सीतालक्ष्मणरॊडनॆ चित्रकूटदल्लिप्रकृतिय भव्यसॊबगिन नडुवॆ आश्रमवास माडबेकायितु. हिन्दॆ, अवनिन्द सहायपडॆदिद्द ऎल्ल ऋषिगळू ऒट्टुगूडि, ऒक्कॊरलिनिन्द श्रीरामन हिरिमॆयन्नू अवन कारुण्यवन्नू हॊगळिदरु.
 
 कुलशेखररु हेळुत्तारॆ”चित्रकूटदल्लि अपूर्व शोभॆयिम्द मॆरॆयुत्तिरुव आ श्रीरामने अणिमणि आसनदल्लि कुळितिरुव सर्वेश्वरनु.दुष्टरन्नु सदॆबडिदु शिष्टरन्नु निर्भयवागि बाळुवन्तॆ माडुव करुणामूर्ति अवनु. बन्नु, ई सुसन्दर्भवन्नु कळॆदुकॊळ्ळदॆ, ऎल्लरू आ सर्वेश्वरनन्नु कण्णुतणिय काणिरि.”
+</details>
+
+<details><summary>माधवक्कण्णन् (En)</summary>
+
+[[P189]] वन्तु ऎतिर्न्त ताटकैतऩ् उरत्तैक् कीऱि*  
+वरुकुरुति पॊऴितर वॆङ्कणै ऒऩ्ऱेवि*  
+मन्तिरङ्कॊळ् मऱैमुऩिवऩ् वेळ्वि कात्तु*  
+वल्लरक्कर् उयिरुण्ट मैन्तऩ् काण्मिऩ्*  
+चॆन्तळिर् वाय् मलर् नकैचेर् चॆऴुन्तण् चोलैत्*  
+तिल्नैलकर्त् तिरुच्चित्र कूटन् तऩ्ऩुळ्*  
+अन्तणर्कळ् ऒरु मुमूवायिरवर् एत्त*  
+अणिमणि आचऩत्तु इरुन्त अम्माऩ् ताऩे  
+
+10.2 vandhu yedhirndha thaadakaithan uratthaik keeRi varukurudhi pozhithara venkaNai onREvi mandhirangoL maRaimunivan vELvi kaatthu vallarakkar uyiruNda maindhan kaaNmin senthaLirvaai malarnagaisEr sezhunthaN sOlai thillainagar thiruchchithrakoodanthannuL andhaNarkaL oru moovaayiravar yEttha aNimaNi aasanatthu irundha ammaan thaanE 10.2 [[P190]] The Lord Sri Ramanachandra who sent the strongest sharp arrow through Thaataka [who had come in front of Him to prevent the yaagams of Sage Viswamitra] with blood pouring out of her chest, killing her, thus saving and protecting the yaagam of the revered vedic sage; the one who also conquered Subhahu and Mareecha who came to stop the same yaagam; He is the same who shows Himself so gracefully and majestically at Thillai Thiruchitrakootam, which is full of charming gardens where fragrant cool flowers are found aplenty; full of red tender leaves with flowers at the centers; which enchants the residents and visitors. Obeisance is paid to this EmperumAn by about three thousands of Srivaishnavas who do not know and want anything other than the Lord Himself as the Only Goal; ananya prayOjanars. He is the One and Only One- Sarveshwaran who sits on Golden throne impregnated with the most precious gem stones in this Diyya Desam.
 </details>
 </details>
 ## ०३ शॆव्वरि नऱ्
@@ -270,6 +304,22 @@ whose cruel bow conquers his mighty enemies:
 
 भगवन्तनन्ने नेरवागि आश्रयिसि, अवन पादसेवॆ माडि तृप्तिपडुवुदु ऎष्टुजनक्कॆ साध्य?भगवद्भक्तरु बहुसङ्ख्यॆयल्लिद्दारल्लवे? अवरन्नु आश्रयिसि, अवर दास्यवन्ने नडसिदरॆ, अदू भगवत्सेवॆये आगुवुदल्लवे? परोक्षवागि नडसुव आ सेवॆयू भगवन्तनिगॆ सेरुत्तदॆ भागवत सेवॆये भगवत्सेवॆ ऎम्बुदल्लवे तत्त्व?
 </details>
+
+<details><summary>माधवक्कण्णन् (En)</summary>
+
+[[P190]] चॆव्वरि नऱ् करुनटॆुङ्कण् चीतैक्काकिच्*  
+चिऩ विटैयोऩ् चिलै इऱुत्तु मऴु वाळेन्ति*  
+वॆव्वरि नऱ् चिलैवाङ्कि वॆऩ्ऱि कॊण्टु*  
+वेल् वेन्तर् पकै तटिन्त वीरऩ् तऩ्ऩै*  
+तॆव्वर् अञ्चु नटॆुम् पुरिचै उयर्न्त पाङ्कर्त्*  
+तिल्नैलकर्त् तिरुच्चित्र कूटन् तऩ्ऩुळ्*  
+ऎव्वरि वॆञ्चिलैत् तटक्कै इरामऩ् तऩ्ऩै*  
+इऱैञ्चुवार् इणैयटिये इऱैञ्चिऩेऩे  
+
+10.3 selvari naR karunedungaNN seethaikkaaki sinavidaiyOn silai iRutthu mazhu vaaLEndhi vevvari naR silaivaangi venRi koNdu vElvEndhar pakaithadintha veeran thannai [[P191]] thevvar anja nedum purisai uyarndha paangar thillainagar thiruchchithrakoodanthannuL yevvari venjilai thadakkai iraaman thannai iRainjuvaar iNaiyadiyE iRainchinEnE 10.3 SrI Rama of Thiruppullani Panguni Uthsavam vidaiyARRi (Thanks Sri Raghuveeradayal)
+
+In order to garland the most beautiful long and large eyed Sita Piraatti, the one who bent (and thus broke) the Siva’s bow; the one who also bent the bow and sent the arrow from the bow of Parasurama and emerged victorious on the way back from Mythila; the most valorous warrior who conquered all the enemy kings; the one who shows Himself as gracefully at Thillai Chitrakootam Divya Desam, which is surrounded by tall ramparts that terrify and scare the enemies. He is the Lord Sri Raman holding the divine bow in His long hands. [Azhwaar describes his daasyaa state to the Bhagavathaas of the Emperumaan [[P192]] of Thillai Thiruchitrakootam in this verse] O Ramachandra! I take refuge at the holy feet of the Bhagavathaas, who have performed SaraNaagathi at your lotus feet.
+</details>
 </details>
 ## ०४ तॊत्तलर् पूञ्जुरिकुऴल्
 
@@ -358,6 +408,20 @@ they will be equal to the gods in the sky:
 कुलशेखररु हेळुत्तारॆ-अन्दु, श्रीरामनु सीतालक्ष्मणरॊडनॆ पुरातन नगरवाद अयोध्यॆगॆ समीपदल्लिरुव पवित्रवाद चित्रकूटदल्लि वासिसुत्तिद्दुदन्नु भक्तरु तम्म कण्णु तणिय नोडि आनन्दिसिदरु. इन्दिगू सह, भूलोकवासिगळिगॆ आ अपरूपवाद भाग्यविदॆ. अवरु चित्रकूटक्कॆ यात्रॆनडसबहुदु. श्रीरामनु वासिसुत्तिद्द पवित्रस्थळवन्नु गुरुत्इसबहुदु. सीतारामलक्ष्मणरन्नु अल्लि, अवरु वासिसुत्तिद्द हागॆये भाविसिकॊळ्ळबहुदु मत्तु तम्म भक्तियन्नु नानारीतियल्लि प्रकटगॊळिसि तृप्तरागबहुदु. अनन्तर, आ भक्तरु तम्म देहवन्ने आ पुरातन नगरवन्नागियू, तम्म अन्तरङ्गवन्ने पवित्रवादा आ चित्रकूटवन्नागियू भाविसिकॊण्डु, तम्म आराश्यदैवनाद सत्यपराक्रमनाद श्रीरामनन्नु तम्म अन्तरङ्गदल्लिये नॆलॆगॊळिसिकॊण्डु, ऎष्टु हॊत्तादरू, तम्म कण्मनगळु तणियुव तनक काणुत्तिरुव भाग्यवन्नू अवरु पडॆयबहुदु. ई अनादृशवाद भाग्य स्वर्गादिवासिगळाद अमररिगॆ बेकॆन्दरू सिगदु. ई विषयदल्लि अवरु भूलोकवासिगळिगॆ ऎन्दिगू समवागलारदु.
 
 कुलशेखरर धाटियल्लि, श्रीरामन भक्तरागि , अवनन्नु तम्म अनन्यदैववन्नागि आरिसिकॊण्डु, तम्म अन्तरङ्गदल्लिये अवनन्नु नॆलॆगॊळिसि, अवन दिव्यसुन्दर मूर्तियन्नु नोडुत्ता नलियुत्ता कालकळॆयुव भक्तमानवरु धन्यरल्लवे\!
+</details>
+
+<details><summary>माधवक्कण्णन् (En)</summary>
+
+[[P192]] तॊत्तलर् पूञ्चुरिकुऴल् कैकेचि चॊल्लाल्*  
+तॊऩ्ऩकरम् तुऱन्तु तुऱैक् कङ्कै तऩ्ऩै*  
+पत्तियुटैक् कुकऩ् कटत्त वऩम् पोय्प् पुक्कुप्*  
+परतऩुक्कु पातुकमुम् अरचुम् ईन्तु*  
+चित्तिरकूटत्तु इरुन्ताऩ् तऩ्ऩै* इऩ्ऱु-  
+तिल्नैलकर्त् तिरुच्चित्र कूटन् तऩ्ऩुळ्*  
+ऎत्तऩैयुम् कण्कुळिरक् काणप् पॆऱ्ऱ*  
+इरु निलत्तार्क्कु इमैयवर् नेर् ऒव्वार् तामे  
+
+10.4 thotthalar poonjurikuzhal kaikEsi sollaal thennakaram thurandhu thuRai gangai thannai patthiyudai kukan kadattha vanampOi pukku bharathanukku paadhukamum arasum eendhu chitthirakoodatthu irundhaan thannai inRu thillainagar thiruchchithrakoodanthannuL yetthanaiyum kaNkuLira kaaNappeRRa irunilatthaarkku imaiyavar nEr ovvaar thaamE 10.4 Leaving the kingdom of Ayodhya heeding to the words and order of the flowed bedecked curly haired Kaikeyi, proceeded to the forest where the most loving Guhan (the hunter and the boatman) resided; granted the most powerful and [[P193]] auspicious pair of Padhukas of Himself to His younger brother Bharatha along with the kingdom. Sri Ramachandra Murthy the one was with Sita Piraatti in Chithra kootam is now here at Thillai Chithra kootam divya desam for all the residents of the earth to enjoy seeing Him at this place. Even the Nityasuris can not match those who are blessed to enjoy seeing Him at this Divya Desam.
 </details>
 </details>
 ## ०५ वलिवणक्कुवरैनॆडुन्दोळ् विरादैक्कॊन्ऱु
@@ -463,6 +527,20 @@ bowing their heads and worshiping him:
 
 इष्टु विषयगळन्नू अडकमाडि इल्लि हेळलागिदॆ.
 </details>
+
+<details><summary>माधवक्कण्णन् (En)</summary>
+
+[[P193]] वलिवणक्कु वरैनटॆुन्तोळ् विरातैक् कॊऩ्ऱु*  
+वण्तमिऴ् मामुऩि कॊटुत्त वरिविल् वाङ्कि*  
+कलैवणक्कु नोक्करक्कि मुमूक्कै नीक्किक्*  
+करऩोटु तूटणऩ् तऩ् उयिरै वाङ्कि*  
+चिलैवणक्कि माऩ्मरिय ऎय्ताऩ् तऩ्ऩैत्*  
+तिल्नैलकर्त् तिरुच्चित्र कूटन् तऩ्ऩुळ्*  
+तलैवणक्किक् कैकूप्पि एत्त वल्लार्*  
+तिरितलाल् तवमुटैत्तु इत् तरणि ताऩे 10.5  
+
+valivaNakku varainedunthOL viraadhai konRu vaNthamizh maamuni koduttha varivil vaangi kalaivaNakku nOkkarakki mookkai neekki karanOdu thoodaNan thann uyirai vaangi silaivaNakki maanmariya yeythaan thannai thillainagar thiruchchithra koodanthannuL thalaivaNakki kaikooppi yEttha vallaar thirithalaal thavamudaitthu itharaNi thaanE 10.5 The One who killed Viraadhan [who had the strong shoulders that would effortlessly conquer the enemies], got the blessed bow from the great Sage [[P194]] Agastya, who [along with Lakshmana] cut the nose of deer eyed SoorpaNakai; who won against Kara, dhooshanas [14000 men army] victoriously; who sent the arrow through the body of Mareechan who came in guise of the golden deer and killed him;- is now here at Thillai Chithratkootam. This earth is indeed sanctified by the movement of those Bhagavathas in this Divya Desam.They raise their hands in salutation to Sri Rama of Chitrakootam with their Anjali mudra (Pasuram 5).
+</details>
 </details>
 ## ०६ तनमरुवुवैतेहिपिरियलुऱ्ऱु त्तळर्
 
@@ -550,6 +628,20 @@ the dear god who stays happily in Thiruchithrakuḍam in Thillai:
 रामलक्ष्मणरु सीतॆयन्नु हुडुकुत्ता पम्पासरोवरद तीरक्कॆ बन्दरु. अल्लि ऒन्दु आश्रम. महाभक्तॆयाद शबरियु कॊट्ट आतिथ्यवन्नु रामनु प्रीतियिन्द स्वीकरिसिदनु. आ क्षेत्रवॆल्ल वानररिगॆ सेरिद्दु. सुग्रीव अल्लिगॆ राज. आदरॆ, अवनु दुरदृष्टदिन्द देशभ्रष्ठनागिद्द. अवन अण्णनाद वालिये अवन राज्यवन्नु कसिदुकॊण्डु अवनन्नु ओडिसिबिट्टिद्दनु. सुग्रीवन नॆच्चिन मन्त्रियाद मारुतियु श्रीरामनिगू सुग्रीवनिगू सख्यवन्नु नॆलॆगॊळिसिदनु. आ सख्यद परिणामवागि रामनु वालियन्नु कॊन्दु, अवनु कसिदुकॊण्डिद्द राज्यवन्नु सुग्रीवनिगॆ कॊडिसिदनु.सुग्रीवनु सीतॆयन्नु हुडुकुवुदरल्लि रामनिगॆ न्रवादनु. कपिगळन्नु ऎल्ल दिक्कुगळिगू अदक्कागि कळुहिसिकॊट्टनु.
 
 दक्षिनदिक्किगॆ मारुतिये मुन्ताद वानररु हॊरटरु. कडलकरॆगॆ अवरु बन्दाग, मारुतियु आ विशालवाद कडलन्नु हारि लङ्कॆयन्नु सेरि, अशोकवनदल्लि सॆरॆयिद्द सीतॆयन्नु कण्डु, रामन क्षेमवन्नु अवळिगॆ तिळिसि, अवळिन्द कुरुहिगागि चूडामणियन्नु पडॆदुकॊण्डनु. आदरॆ, रामन दूतनागि बन्दु यारिगू तिळियदन्तॆ कळ्ळनन्तॆ हिन्तिरुगुवुदे? कूडदु;एनन्नादरू गॊन्दलवन्नॆब्बिसि रावणनिगॆ अवनॆदुरिनल्लि रामन, रामदूतन सामर्थ्यवेनॆन्दु सूचिसिये होगबेकु. अदक्कागि मारुतियु अशोकवनवन्नॆल्ला नाशमाडिदनु. कावलिन राक्षसरन्नु कॊन्दनु. मत्तॆबन्द राक्षससैन्यवन्नु हाळुमाडिदनु. कडॆगॆ, ब्रह्मास्त्रदिन्द बन्धितनागि रावणन आस्थानदल्लि अवनॆदुरिगॆ कुळितु तन्न कर्तव्यवन्नू रावण्नैगॆ बुद्धियन्नू “मात”हेळिदनु. कुपितनाद रावणनु मारुतिय बालक्कॆ बॆङ्किहच्चिसिदाग, अदरिन्दले लङ्कॆयन्नॆल्ला दहिसि, अवन कोपवन्नु इळिसिदनु.
+</details>
+
+<details><summary>माधवक्कण्णन् (En)</summary>
+
+[[P194]] तऩमरुवु वैतेकि पिरियलुऱ्ऱुत्*  
+तळर् वॆय्तिच् चटायुवै वैकुन्तत्तु एऱ्ऱि*  
+वऩमरुवु कवियरचऩ् कातल् कॊण्टु*  
+वालियै कॊऩ्ऱु इलङ्कै नकर् अरक्कर् कोमाऩ्*  
+चिऩमटङ्क मारुतियाल् चुटुवित्ताऩैत्*  
+तिल्नैलकर्त् तिरुच्चित्र कूटन् तऩ्ऩुळ्*  
+इऩितमर्न्त अम्माऩै इरामऩ् तऩ्ऩै*  
+एत्तुवार् इणैयटिये एत्तिऩेऩे 10.6  
+
+thanamaruvu vaidhEki piriyaluRRu thaLarveythi sataayuvai vaikunthaththu yERRi vanamaruvu kaviyarasan kaathal koNdu vaaliyai konRu ilangai nagar arakkar kOmaan sinamadanga maaruthiyaal suduviththaanai thillainagar thiruchchithra koodanthannuL inidhamarndha ammaanai iraaman thannai yEtthuvaar iNaiyadiyE yEtthinene 10.6 [[P195]] tirupathi perumal in ramar kOlam Having lost His only wealth Sita, the remorseful Sri Rama reached where Jatayu, the eagle king, was lying down with his wings cut [earlier by Ravana, while fighting with him, trying and attempting to save Sita] and sent Jatayu to Paramapadham; befriended Sugreevan who was living in fear from his brother Vaali; killed Vaali and coronated Sugreevan, as the monkey king;thorugh His messenger Hanuman, burnt the lankA city the place of Raakshasa king Ravana and tamed his ego and arrogance; - Such most wonderful Lord Sri Ramachandra murthy is beautifully showing himself so sweetly at Thillai Chithra kootam divya desam. I stand here paying my humble obeisance at the lotus feet of ardent devotees of Sri Ramachandra murthy at this Divya Desam.
 </details>
 </details>
 ## ०७ कुरैकडलैयडलम् पाल्
@@ -639,6 +731,20 @@ except Rāma the god of Thiruchithrakuḍam in Thillai:
 
 भक्तशिरोमणियाद कुलशेखरर आडळितवन्नु अन्थ आदर्श राजत्व ऎन्नबहुदल्लवे?
 </details>
+
+<details><summary>माधवक्कण्णन् (En)</summary>
+
+[[P195]] कुरैकटलै अटल् अम्पाल् मऱुक वॆय्तु*  
+कुलैकट्टि मऱु करैयै अतऩाल् एऱि*  
+[[P196]] ऎरिनटॆुवेल् अरक्करॊटुम् इलङ्कै वेन्तऩ्*  
+इऩ्ऩुयिर्कॊण्टु अवऩ् तम्पिक्कु अरचुम् ईन्तु*  
+तिरुमकळोटु इऩितमर्न्त चॆल्वऩ् तऩ्ऩैत्*  
+तिल्नैलकर्त् तिरुच्चित्र कूटन् तऩ्ऩुळ्*  
+अरचमर्न्ताऩ् अटिचूटुम् अरचै अल्लाल्*  
+अरचाक ऎण्णेऩ् मऱ्ऱरचु ताऩे 10.7  
+
+kuraikadalai adalambaal maRuka veydhu kulaikatti maRu karaiyai athanaal yEri yerineduvEl arakkarodum ilangai vEndhan innuyirkoNdu avan thambikku arasum eendhu thirumakaLOdu inithamarntha selvan thannai thillainagar thiruchchithra koodanthannuL arasamarndhaan adisoodum arasai allaal arasaaka yeNNEn maRRarasu thaanE 10.7 Sending the arrow to the large deep noisy ocean and organized for building a bridge made of mountainous rocks, and crossed the ocean with the help of that rocky bridge to reach lankA; killing the asuras, the armies along with their king Ravanan effortlessly in lankA; made his younger brother VibheeshaNan the king; along with the Sri Mahalakshmi, SitA Piraatti and gracefully shows Himself at Thillai Chitra kootam, full of all kinds of wealth. I do not consider any kingdom superior to the one of having the lotus feet of the Lord of Tillai Thiruchitrakootam on my head.
+</details>
 </details>
 ## ०८ अम्बॊनॆडु मणिमाडवयोत्तियॆय्दि
 
@@ -718,6 +824,20 @@ we have no need of sweet nectar:
 <details><summary>गरणि-विस्तारः - DP_७४८ - ०८</summary>
 
 कुलशेखररु हेळुत्तारॆ- श्रीरामनु रावणनन्नु वधिसिद बळिक लङ्काराज्यवन्नुविभीषणनिगॆ ऒप्पिसिदनु. अनन्तर, सीतालक्ष्मणरॊडनॆ अयोध्यॆयन्नुतलुपिदनु. पट्टाभिषिक्तनादनु. अगस्त्यमहर्षिगळ बायिन्दले तानु कॊन्द रावणासुरन पूर्ववृत्तान्तवन्नु विशदवागि केळितिळिदुकॊण्डनु. अल्लदॆ, सीतादेवियु पडॆद तन्न मक्कळाद कुशलवरिन्दले तन्न चरितॆयन्ने केळि आनन्दिसिदनु. नावू सह नम्म स्वामिय दिव्यचरितॆयन्नु-रामायणवन्नु-नम्म किविगळिन्द केळि, कण्णिनिन्द ओदि, पान माडुत्तेवॆ. रामायणद माधुर्य देवतॆगळ अमृतक्किन्तकू हॆच्चु रुचिकर. आद्दरिन्द नमगॆ रामायणवॆम्ब अमृतवे साकु. देवतॆगळ अमृत नमगॆ बेडवे बेड.
+</details>
+
+<details><summary>माधवक्कण्णन् (En)</summary>
+
+[[P196]] अम्पॊऩॆटु मणिमाट अयोत्ति ऎय्ति*  
+अरचॆय्ति अकत्तियऩ् वाय्त् ताऩ्मुऩ् कॊऩ्ऱाऩ्-  
+तऩ्* पॆरुन्तॊल् कतैक् केट्टु मितिलैच् चॆल्वि*  
+[[P197]] उलकुय्यत् तिरुवयिऱु वाय्त्त मक्कळ्*  
+चॆम्पवळत् तिरळ् वाय्त् तऩ् चरितै केट्टाऩ्*  
+तिल्नैलकर्त् तिरुच्चित्र कूटन् तऩ्ऩुळ्*  
+ऎम्पॆरुमाऩ् तऩ् चरितै चॆवियाल् कण्णाल्*  
+परुकुवोम् इऩ्ऩमुतम् मतियोम् इऩ्ऱे  
+
+10.8 ambonedu maNimaada ayOtthi yeythi araseythi akatthiyanvaai thaanmun konRaan thann perunthol kathaikkEttu mithilai selvi ulaguyya thiruvayiRu vaayttha makkaL sempavaLath thiraLvaay thann sarithai kEttaan thillainagar thiruchchithrakoodanthannuL yemperumaan thann sarithai seviyaal kaNNaal parukuvOm innamutham mathiyOminRE 10.8 Reaching back his place of Ayodhya, full of tall and huge buildings made of impregnated gem stones and golden plates and became the unparalleled King of Ayodhya; listening to the old stories of Ravanan from Sage Agastya; heard His own story from the coral mouths of his two sons Lava and Kusa [born from SitA of the most auspicious Mythila], this most beautiful Lord is here at Thillai Chithra kootam Divya Desam. Listening to His divine life story [Ramayanam] with my ears, enjoying His divine beauty with my eyes I would never ever consider any other object as worthy even if it is Devaamrutham (the divine nectar). He alone is my enjoyment and sweetest nectar.
 </details>
 </details>
 ## ०९ शॆऱितवच्चम् पुहन्
@@ -803,6 +923,22 @@ we will not have any trouble in our lives:
 
 श्रीरामनु पवित्रवाद चित्रकूटदल्लि नॆलसिद्दानॆ. अवनन्नु भक्तनु चित्तदल्लिट्टुकॊण्डु, सदा ध्यान माडुत्तिरुववरिगॆ याव बगॆय दुःखवू इल्ल; सङ्कटवू इल्ल.
 </details>
+
+<details><summary>माधवक्कण्णन् (En)</summary>
+
+[[P197]] चॆऱितवच् चम्पुकऩ् तऩ्ऩैच् चॆऩ्ऱु कॊऩ्ऱु*  
+चॆऴु मऱैयोऩ् उयिर्मीट्टुत् तवत्तोऩ् ईन्त*  
+[[P198]] निऱैमणिप् पूण् अणियुम् कॊण्टु इलवणऩ् तऩ्ऩैत्*  
+तम्पियाल् वाऩेऱ्ऱि मुऩिवऩ् वेण्ट*  
+तिऱल् विळङ्कुम् इलक्कुमऩैप् पिरिन्ताऩ् तऩ्ऩैत्*  
+तिल्नैलकर्त् तिरुच्चित्र कूटन् तऩ्ऩुळ्*  
+उऱैवाऩै मऱवात उळ्ळन् तऩ्ऩै -  
+उटैयोम् * मऱ्ऱुऱु तुयरम् अटैयोम् इऩ्ऱे (2)  
+
+10.9 seRithavacchampugan thannai chenRu konRu sezhumaRaiyOn uyirmeettu thavatthOn eentha niRaimaNi pooN aNiyum koNdu ilavaNan thannai thambiyaal vaanERRi munivan vENda thiRal viLangum ilakkumanai pirindhaan thannai thillainagar thiruchchithrakoodanthannuL uRaivaanai maRavaadha uLLanthannai udaiyOm maRRuRu thuyaram adaiyOminRE (2) 10.9 Srimatam Srirama [[P199]] [Sampuka vatham] The Lord who searched and killed Sampukan and got back the son of Vedic Brahmin; who accepted the precious necklace given by Sage Agasthya and blessed the sage; Sent LavaNasura to heaven through killing of him by his youngest brother Satrugnan; due to the curse of Sage Dhurvaasa, Rama had to abandon his younger brother Lakshmana; is now so blissfully residing as Sri Rama in Thillai Chithra kootam Divya Desam, and my mind will never ever forget the Lord of Thillai Thiruchitrakootam. Hence no inauspiciousness will befall me.
+
+[Lakshmana incident, Sampuka vatham appears in Utthara khaaNdam. Regarding Lakshman's abandonment, Sage and Guru Vasishta advised Rama that he had no choice, since Lakshmana transgressed the promise made to Yama Raja that no one should interrupt his conversation with Rama and those, who did would have to be sacrificed. When Durvasa demanded Lakshmana guarding the gate of the conference chamber and threatened to curse Rama, if he did not see him immediately, Lakshmana broke the rule and interrupted the conversation, fully knowing that he has to be sacrificed. Rama's acute sense of carrying out his Raja Dharma put him under tremendous emotional distress and suffering, But he put his duties as a king first and executed the course of Action without hesitation.]
+</details>
 </details>
 ## १० अन्ऱु चराचरङ्गळैवैहुन्दत्तेऱ्ऱि
 
@@ -884,6 +1020,20 @@ and worship him always:
 कुलशेखररु हेळुत्तारॆ-अन्दु, श्रीरामानवातर कालदल्लि, श्रीरामनु राज्यभार नडसि, तन्न अवतारवन्नु परिसमाप्ति माडुव कालदल्लि अवन राज्यदल्लिद्द चराचरगळॆल्लवन्नू अवनु मुक्तिगॆ कळुहिसिदनु. अनन्तर, तानु गरुडारूढनागि, चतुर्भुजनागि, श्रीमन्नारायणने तानागि तोरिकॊण्डाग, मेलणलोकगळवरॆल्लरू ऒट्टागि नॆरॆदु अवनन्नु ऎदुरुगॊण्डरु. हीगॆ, भगवन्तनु वैभवदिन्द तन्न धामवन्नु सेरि, अल्लि आनन्ददिन्द नॆलसिदनु.
 
 आ भगवन्तने ईग पवित्रवाद चित्रकूटदल्लि नॆलॆगॊण्डिद्दानॆ. भक्तरे, नीवु इल्लि आ भगवन्तने आद, अवन अवताररूपनू आद श्रीरामने इल्लि शाश्वतवागि भक्तकोटियन्नु अनुग्रहिसुवुदॆअक्कागिये, नॆलॆसिद्दानॆ. ई विषयवन्नु तिळिदु, स्तुतिसि, अवन पादगळिगॆरगि, अवन पादगळे गतियॆन्दु नम्बि, भगवन्तन विनम्रभक्तरागि बाळिरि.
+</details>
+
+<details><summary>माधवक्कण्णन् (En)</summary>
+
+[[P199]] अऩ्ऱु चराचरङ्कळै वैकुन्तत्तु एऱ्ऱि*  
+अटल् अरवप् पकैयेऱि अचुरर् तम्मै-  
+वॆऩ्ऱु,* इलङ्कु मणिनटॆुन्तोळ् नाऩ्कुम् तोऩ्ऱ*  
+विण्मुऴुतुम् ऎतिर् वरत् तऩ्तामम् मेवि*  
+चॆऩ्ऱिऩितु वीऱ्ऱिरुन्त अम्माऩ् तऩ्ऩैत्*  
+तिल्नैलकर्त् तिरुच्चित्र कूटन् तऩ्ऩुळ्*  
+[[P200]] ऎऩ्ऱुम् निऩ्ऱाऩ् अवऩ् इवऩॆऩ्ऱु एत्ति * नाळुम्  
+इऩ्ऱैञ्चुमिऩो ऎप्पॊऴुतुम् तॊण्टीर् नीरे (2) 10.10  
+
+anRu saraacharangaLai vaikunthaththu yERRi adal arava pakaiyERi asurar thammai venRu,ilangu maNinedunthOL naangum thOnRa viNmuzhuthum yethirvara thann thaamam mEvi senRinidhu veeRRirundha ammaan thannai thillainagar thiruchchithrakoodanthannuL yenRum ninRaan avan ivanenRu yEtthi naaLum inRainchuminO yeppozhuthum thondeer neerE (2) 10.10 He took the complete Ayodhya to Srivaikuntam That day- when Sri Rama chose to ascend and go back to Srivaikuntam after His avathAra mission is accomplished, he had taken the entire Ayodhya to His abode. Sri Rama took everything (the Grass, the creeping ant, the living and [[P201]] non-living, everyone and everything, - everything that was moving, everything that was still- all that was born or created by BrahmA- all that existed in His AyOddya,) to the very best of position (mOksham). He rode on the strongest Garuda, and reached His abode with four hands (and Sankhu and ChakrA), being welcomed by one and all in Nithya vibhoothi, displaying the glow explicitly with His Original splendor [ParanjyOthi]. Such SarvEshwaran, Vaikuntha nAthan Sriya: Pathi Sriman Narayanan is here at Thillai Chithra kootam divya desam permanently. That very Lord is this Sri Raman of this Divya Desan. That Sri Raman of Ayodhya is this very Lord of Thillai Chithrakootam. Oh Servants of the Lord! Please recognize the archa murthy staying forever to bless you as Vaikunta Naathan at Thillai Thiruchitrakootam and eulogize him and perform Nitya Kaimkaryam to Him and receive His full blessings.
 </details>
 </details>
 ## ११ तिल्लैनहर् त्तिरुच्चित्रकूटन्तन्नुळ्
@@ -978,5 +1128,27 @@ they will approach the feet of Nāraṇan who shines with goodness.
 <details><summary>गरणि-अडियनडे - DP_७५१ - ११</summary>
 
 अङ्गण्, वन्दु, शॆव्वरि, तॊत्तु, वलि, तनम्, कुरै,अम्बॊन्, शॆऱि, अन्ऱु, तिल्लै,\(पूनिलाय\).
+</details>
+
+<details><summary>माधवक्कण्णन् (En)</summary>
+
+[[P201]] तिल्नैलकर्त् तिरुच्चित्र कूटन् तऩ्ऩुळ्*  
+तिऱल् विळङ्कु मारुतियोटु अमर्न्ताऩ् तऩ्ऩै*  
+ऎल्लैयिल् चीर्त् तयरतऩ् तऩ् मकऩाय्त् तोऩ्ऱिऱ्ऱु -  
+अतुमुतलात् * तऩ्ऩुलकम् पुक्क तीऱा*  
+कॊल्लियलुम् पटैत्ताऩैक् कॊऱ्ऱ वॊळ्वाळ्*  
+कोऴियर्कोऩ् कुटैक् कुलचेकरऩ् चॊऱ्चॆय्त*  
+नल्लियल् इऩ्तमिऴ् मालै पत्तुम् वल्लार्*  
+नलन्तिकऴ् नारणऩ् अटिक्कीऴ् नण्णु वारे (2)  
+
+10.11 thillainagar thiruchchithrakoodanthannuL thiRalviLangu maaruthiyOdu amarnthaan thannai yellaiyil seerthayarathan thann makanaai thOnRiRu adhumudhalaa thannulagam pukka theeRaa kolliyalum padaitthaanai koRRa voLvaaL [[P202]] Thirukulasekarapuram perumal- (Thanks: Sri Aravind Sethuraman) 202 [[P203]] kOzhiyarkOn kudaikkulasEkaran soRseytha nalliyal inthamizh maalai patthum vallaar nalanthigazh naaraNan adikkeezh naNNu vaarE (2) 10.11 About the Lord Sri Ramachandra murthy, who resides eternally in Thillai chithrakootam along with the strong and divine devotee, Hanumanright from the birth as the son of the greatest King Dasaratha Chakravartthi until his ascension to Srivaikuntam (Paramapadham)
+
+to His very jyOthi is all very nicely and chronologically narrated as the very Ramayanam itself by the king Kulaseakara (who holds the sharp spear that sends all his enemy kings to heaven) and those who read these divine ten verses composed in chaste Tamil would surely be blessed to attain the Lotus Feet of EmperumAn Sriya: Pathi Sriman Narayanan in Srivaikuntam.
+
+The entire tenth Thirumozhi on Thillai ThirucchithirakUtam is a summary of Srimadh RaamaayaNam and here the AzhwAr salutes the heroic acts of VeerarAghavan: 1. Paasuram 2: TatakA vatham; 2. Paasuram 3: ParasurAma Garva Bhangam; 3. Paasuram 5:VirAtha Vatham; 4. pasuram 6: Vaali vatham; SrImAn Madhavakkannan during an upanyasam [[P204]] 5. Paasuram 7: RaavaNa Vatham; paasuram 6. Paasuram 9: Sampuka vatham taking place in the Uttara KhAndham
+
+कुलचेकरप् पॆरुमाळ् तिरुवटिकळे चरणम्  
+
+KulasekarAzhwAr ThiruvaDigaLE saraNam Namo narayana dAsan
 </details>
 </details>

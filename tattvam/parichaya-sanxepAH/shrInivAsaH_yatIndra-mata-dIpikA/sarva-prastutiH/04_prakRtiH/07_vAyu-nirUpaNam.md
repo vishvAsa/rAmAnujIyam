@@ -9,20 +9,33 @@ title = "०७ वायु-निरूपणम्"
 आकाश-वाय्वोर् मध्यमावस्था-विशिष्ट-द्रव्यं **स्पर्श--तन्-मात्रम्** ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>अण्णङ्गराचार्यः</summary>
 
 **'विशिष्टे'**ति । शान्तत्वादिविशेषविशिष्टेत्यर्थः । उद्भूतत्वविशिष्टेति वा । इदं च विशेषणं स्पर्शतन्मात्रेऽतिव्याप्तिवारणाय । तेजःप्रभृतावतिव्याप्तिवारणाय विशेष्यम् ।
-</details> 
+</details>
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
 अनुवाद – आकाश से स्पर्शतन्मात्रा उत्पन्न होता है । आकाश और वायु के बीच में होने वाली सूक्ष्मावस्था से विशिष्ट द्रव्य को स्पर्शतन्मात्रा कहते हैं । 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+34. From space arises touch-tanmātra. The substance in the intermediate state between space and air is touch-tanmātra.
+</details>
 
 <details><summary>मूलम्</summary>
 
 ३४. आकाशात् स्पर्शतन्मात्रम् । आकाशवाय्वोर्मध्यमावस्थाविशिष्टद्रव्यं स्पर्श- तन्मात्रम् ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+34. Touch-tanmātra arises from space. It is the subtle substance occupying the intermediate state between space and air.
+</details>
+
 </details>
 
 
@@ -37,6 +50,8 @@ title = "०७ वायु-निरूपणम्"
 स च त्वग्-इन्द्रियाप्यायकत्वेनोपकरोति ।  
 तस्य शब्द-स्पर्शै गुणौ ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>अण्णङ्गराचार्यः</summary>
 
@@ -77,15 +92,26 @@ title = "०७ वायु-निरूपणम्"
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+35. From that arises air. **[Source continues with its definition on the next page.]** Air is characterized by possessing touch while being devoid of visible form, by being a substance apprehensible specifically by the tactile sense, by possessing a touch that is intrinsically neither hot nor cold, and by being odorless. The experiences in it of cold, heat, fragrance, and the like arise from conjunction with particles of water, sunlight, flowers, and so forth. It assists by nourishing the tactile sense. Its qualities are sound and touch.
+</details>
 
 <details><summary>मूलम्</summary>
 
 ३५. तस्माद्वायुः । विशिष्टस्पर्शवत्त्वे सति रूपशून्यत्वम्, अस्मदादिस्पर्शनैकेन्द्रिय- ग्राह्यद्रव्यत्वम्, अनुष्णाशीतविशिष्टस्पर्शवत्त्वे सति गन्धशून्यत्वमित्यादिकं वायो- र्लक्षणम्। तस्मिन्नानासलिलातपकुसुमाद्यवयवयोगाच्छीतोष्णसौरभादिप्रतीतिः/व्यपदेशः। स च त्वगिन्द्रियाप्यायकत्वेनोपकरोति । तस्य शब्दस्पर्शै गुणौ ।
 </details>
 
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+35. Air arises from that touch-tanmātra... Air is characterized by possessing touch while being without form, by being a substance that can be directly apprehended only by our tactile sense, by possessing a touch that in itself is neither hot nor cold, and by being without smell. Coldness, heat, fragrance, and similar properties are perceived in air because of contact with particles belonging to water, sunlight, flowers, and other objects. It assists the tactile organ by nourishing it. Air possesses two qualities: sound and touch.
+</details>
+
 <details><summary>वासुदेवः</summary>
 
 **विशिष्ट-स्पर्शेति** । इदं रूपादाव् अतिव्याप्ति-वारणाय । पृथिव्याम् अतिव्याप्ति-वारणाय विशेष्य-दलम् । **वायु-विशेष इति** । न तु वायु-मात्रम् । 'एतस्माज् जायते प्राणो मनः सर्वेन्द्रियाणि च । खं वायुर् ज्योतिर् आपः' (मुं० २।१।३) इति सृष्टि-वाक्ये वायु-प्राणयोः सह-पाठात् । नापि वायु-क्रिया । प्राणः स्पन्दत इति प्रयोगात् । अत्र प्राण-क्रिययोर् भेदेन व्यपदेशात् । **स्थावरेषु** । लता-वृक्षादिषु । मूल-निषिक्त-सलिल-दोहद-पार्थिव-धातूनामभ्य्-आदानाद् इति भावः । नख-रोम-दन्त-किणादीनाम् अपि मन्द-प्राणाश्रयत्वं न्याय-तत्त्वे प्रतिपादितम् । **स्पर्शन-प्रत्यक्ष इति** । स्पर्शन-प्रत्यक्षे रूपवत्त्वस्य् अप्रयोजकत्वात् । एतेन पञ्चीकरण-प्रक्रियया वायौ रूप-सत्त्वे ऽपि तस्यानुद्भूतत्वान् न तत्-प्रत्यक्षम् इत्य् अपास्तम् । अत्रेदं बोध्यम् - वायोः स्वभावाद् अदृष्टात्मकेश्वर-संकल्पाद् वा स्वारसिकं तिर्यक्-प्रसरणम् । पार्थिवादि-द्रव्येण वाय्वन्तरेण वा ऽभिघात-वशाद् भ्रमणोर्ध्व-गमनादयः । ते च दूरस्थेन तृण-रज्जु-प्रभृतीनां भ्रमणोर्ध्व-गमनादिभिर् अनुमेयाः । तत्रत्येन तु स्पर्शन-ग्राह्याः । एतेन वायोर् नानात्वम् अपि सिद्धम् । अस्य च सर्वतः पार्थिव-आप्योपरोधे सति स्तम्भो भवतीति न्याय-सिद्धाञ्जने स्पष्टम् ।
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -97,6 +123,8 @@ title = "०७ वायु-निरूपणम्"
 जङ्गमेष्व् इव स्थावरेषु च प्राण-सम्बन्धस् तुल्य एव ।  
 वायोः स्पार्शन-प्रत्यक्षत्वेन +अनुमेय-वाद-निरासः ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>अण्णङ्गराचार्यः</summary>
 
@@ -143,8 +171,19 @@ title = "०७ वायु-निरूपणम्"
 वायु के अनुमेयत्व का खण्डन – करते हुए ग्रन्थकार ने कहा है कि वायु का स्पार्शन प्रत्यक्ष होता है, अतएव वायु को अनुमेय मानने वाले प्राचीन नैयायिकों का मत ठीक नहीं है । कहने का अभिप्राय यह है कि प्राचीन नैयायिक आदि कतिपय दार्श- निक वायु को अनुमेय मानते हैं । वे कहते हैं कि वायु त्वगिन्द्रिय के लिए योग्य विषय नहीं है । त्वगिन्द्रिय के द्वारा तो केवल स्पर्श का प्रत्यक्ष होता है । उस स्पर्श के क्योंकि स्पर्श गुण है । सभी गुण आश्रय द्रव्य के रूप में वायु का अनुमान होता है, अपने आश्रय द्रव्य में रहते हैं । स्पर्श का भी जो आश्रय द्रव्य है, उसे वायु कहते हैं । प्राचीन नैयायिकों का कहना है कि वायु त्वगिन्द्रिय का योग्य वह रूपरहित द्रव्य है । रूपवान् घटादि द्रव्य ही त्वगिन्द्रिय के विषय नहीं है, क्योंकि योग्य विषय देखे जाते नहीं होता है । वायु हैं । जो इन्द्रियों का योग्य विषय नहीं होता है, उसका प्रत्यक्ष भी इन्द्रिय के योग्य विषय नहीं है, अतएव उसका भी प्रत्यक्ष नहीं होता है । किन्तु प्राचीन नैयायिकों का यह कथन समीचीन नहीं है । क्योंकि वायु का त्वगिन्द्रिय सन्निकर्ष होता है । त्वगिन्द्रिय के साथ वायु का सन्निकर्ष होने पर ही पता चलता है कि वायु चल रही है । अनुमान क्रिया में असमर्थ व्यक्ति भी वायु को अच्छी तरह से समझता है । उनका होने वाला ज्ञान प्रत्यक्ष ही होता है । वह अनुमान नहीं हो सकता है । किञ्च उसी वस्तु के साक्षात्कार में रूप की आवश्यकता होती है, जिस वस्तु का साक्षात्कार चक्षुरिन्द्रिय से हो । वायु का त्वगिन्द्रिय से साक्षात्कार होता है, अतएव वायु के साक्षात्कार में रूप अनपेक्षित है । अतएव वायु का प्रत्यक्ष ज्ञान ही होता है, बायु अनुमेय नहीं है ।
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+36. A special form of air that is responsible for sustaining the body and related functions is called *prāṇa*. It is fivefold: *prāṇa*, *apāna*, *vyāna*, *udāna*, and *samāna*. The rule is that *prāṇa* is located in the heart, *apāna* at the anus, *vyāna* throughout the entire body, *udāna* in the throat, and *samāna* in the region of the navel. The relation of *prāṇa* is alike in moving beings and in stationary living beings. Since air is directly perceived by touch, the doctrine that it is known only through inference is rejected.
+</details>
 
 <details><summary>मूलम्</summary>
 
 ३६. तत्र शरीरधारणादिहेतुर्वायुविशेषः प्राणः । स च पञ्चप्रकारः प्राणापानव्यानोदान-समानभेदात् हृदि प्राणो, गुदेऽपानः, सर्वशरीरगो व्यानः, कण्ठे उदानो, नाभिदेशे समान इति नियमः । जङ्गमेष्विव स्थावरेषु च प्राणसम्बन्धस्तुल्य एव । वायोः स्पार्शन- प्रत्यक्षत्वेन अनुमेयवादनिरासः ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+36. A special kind of air that causes the maintenance of the body and related functions is called *prāṇa*. It is of five kinds: *prāṇa*, *apāna*, *vyāna*, *udāna*, and *samāna*. *Prāṇa* is situated in the region of the heart; *apāna* in the region of the anus; *vyāna* throughout the whole body; *udāna* in the throat; and *samāna* in the region of the navel. Just as this relation with *prāṇa* exists in moving beings, it likewise exists in stationary living beings. Air is perceptible to the tactile sense. Therefore the Nyāya-Vaiśeṣika doctrine that air must be known merely by inference is rejected.
+</details>
+
 </details>

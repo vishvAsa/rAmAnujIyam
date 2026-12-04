@@ -3,6 +3,8 @@ title = "+१ अयोग-व्यवच्छेदः"
 +++
 **प्रथमाध्याये प्रथमः पादः ॥**
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>श्रुत-प्रदीपिका</summary>
 
 वरदं द्विरदाद्रिशेखरं  
@@ -52,8 +54,6 @@ title = "+१ अयोग-व्यवच्छेदः"
 
 </details>
 
-
-
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 बहिरर् अन्तस् तमश्-छेदि  
@@ -69,7 +69,6 @@ title = "+१ अयोग-व्यवच्छेदः"
 **उपबृंहित**-वेदाय  
 **नमो** व्यासाय विष्णवे ॥ 3 ॥
 </details>
-
 
 <details><summary>श्रुत-प्रकाशिका</summary>
 
@@ -218,7 +217,6 @@ title = "+१ अयोग-व्यवच्छेदः"
 
 </details>
 
-
 <details><summary>श्रुत-प्रकाशिका - आर्ष-वचन-ग्रहणम्</summary>
 
 परम-र्षि-प्रणीतानि व्याख्येयानि,  
@@ -253,7 +251,6 @@ title = "+१ अयोग-व्यवच्छेदः"
 दुष्-परिहर-बाधकानुपलम्भात् ।  
 </details>
 
-
 <details><summary>श्रुत-प्रकाशिका - ब्रह्म-सूत्रय् आरम्भः</summary>
 
 यद्य् अपि कर्म-मीमांसायां च  
@@ -274,6 +271,7 @@ title = "+१ अयोग-व्यवच्छेदः"
 
 ब्रह्म-सूत्राण्य् एव  
 भगवान् भाष्य-कारः **प्रारभते विवरीतुम्** ॥ 
+</details>
 </details>
 
 
@@ -303,11 +301,12 @@ title = "+१ अयोग-व्यवच्छेदः"
 </details>
 
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Thibaut</summary>
 
 MAY my mind be filled with devotion towards the highest Brahman, the abode of Lakshmi who is luminously revealed in the Upanishads; who in sport produces, sustains, and reabsorbs the entire Universe; whose only aim is to foster the manifold classes of beings that humbly worship him.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -333,7 +332,6 @@ MAY my mind be filled with devotion towards the highest Brahman, the abode of La
 व्याख्यानान्तरेभ्यः स्वग्रन्थस्य वैलक्षण्यं च दर्शयन्न्  
 अर्थात् गुरूपासनरूपं मङ्गलमाचरति - पाराशर्येति ।
 </details>
-
 
 <details><summary>श्रुत-प्रकाशिका - विघ्नवारणम्</summary>
 
@@ -463,8 +461,6 @@ MAY my mind be filled with devotion towards the highest Brahman, the abode of La
 शास्त्रासाधारणस्य परम-प्रयोजनस्य मोक्षस्यैव हि पृथग्-उक्त्य्-अपेक्षा ।  
 </details>
 
-
-
 <details><summary>श्रुत-प्रकाशिका - मङ्गलाचरण-भाष्यता</summary>
 
 > ननु, 
@@ -490,7 +486,6 @@ MAY my mind be filled with devotion towards the highest Brahman, the abode of La
 
 </details>
 
-
 <details><summary>श्रुत-प्रकाशिका - मङ्गलाचरण-योग्यता</summary>
 
 > शाबर-शाङ्करादि-भाष्येषु नमस्कारादर्शनाद्  
@@ -511,6 +506,16 @@ MAY my mind be filled with devotion towards the highest Brahman, the abode of La
 युष्मद्-इत्य्-आदि-ग्रन्थेन प्रत्यग्-अर्थानुसन्धानेनार्थान् मङ्गलाचारः कृतः इति परिहृतम् । 
 </details>
 
+<details><summary>Ranga-Varadau</summary>
+
+May my understanding assume the form of loving devotion to that Highest Brahman who is the Home of Lakṣmī, and to whom the creation, preservation, destruction, etc., of all the worlds is (mere) play, whose main resolve consists in the protection of hosts of multiform subordinate beings, and who is specially seen to shine forth in what constitutes the head of the Vedas. (Note 1, Note 2)
+
+> **Note 1:** Lakṣmī is the name of the goddess of fortune, mercy and beauty. She is otherwise known as Śrī, and is regarded in Hindu Mythology as the wife of Viṣṇu or Nārāyaṇa. In the Taitt. Ār. in the passage "Hrīśca te Lakṣmīśca patnyau," both Lakṣmī, and Hrī or modesty personified, are spoken of as the wives of Viṣṇu.
+
+> **Note 2:** The Upaniṣads are looked upon as forming the head of the Vedas, and are also known as the Vedānta.
+</details>
+</details>
+
 
 ## भाष्यप्रणयनप्रयोजनम्
 
@@ -522,11 +527,12 @@ MAY my mind be filled with devotion towards the highest Brahman, the abode of La
 +++(गायत्र्याऽमृतम् इव)+++ आनीतां तु निजाक्षरैः +++(न तु स्वाभिप्रायारोपणेन)+++ सु-मनसो भौमाः +++(सन्तोऽमृत-वञ्चिता अपि)+++ **पिबन्त्व्** अन्वहम् +++(न त्व् अमृतवत् सकृत्)+++ ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The nectar of the teaching of Parāsara's son (Vyāsa),--which was brought up from the middle of the milk-ocean of the Upanishads – which restores to life the souls whose vital strength had departed owing to the heat of the fire of transmigratory existence – which was well guarded by the teachers of old – which was obscured by the mutual conflict of manifold opinions,--may intelligent men daily enjoy that as it is now presented to them in my words.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -540,6 +546,14 @@ The nectar of the teaching of Parāsara's son (Vyāsa),--which was brought up fr
 
 व्यासस्यैव बादरायणत्वं श्रुतिसिद्धम् । जन्मतः प्रकर्षं च सूचयति पाराशर्यशब्देन । वचः- शब्दोऽर्थपर्यन्तः, वेदवित् इत्यत्र वेदशब्दवत् । वचसः सुधामिति निर्वाहे रूपकप्रकरणानौचित्यं सुधाशब्दामुख्यत्वं च । अमृतत्वहेतुत्वात् सुधात्वरूपणम् । पूर्वभागादप्यव्यवधानेन ब्रह्मप्रतिपादनरूपा सेत्यभिप्राय उपनिष च्छब्दः । उपनिषदां वेदसारत्वाभिप्रायो दुग्धशब्दः ; यथा आरङ्कं च वेदेभ्य ओषधीभ्यो यथामृतम् इति । अब्धि शब्द आनन्त्यपरः । मध्य शब्देन सर्वश्रुतिमुख्यत्वमभिप्रेतम्, मध्यस्य सर्वप्रदेशानुगुण्यात् । अनेन स्वव्याख्येयस्य प्रमाणमूलता अवान्तरविषयश्च दर्शितौ । उद्धृतशब्देनातिनिम्नदेशनिमग्नोद्ग्रहणमभिदधता निःशेषार्थग्रहणं सूचितम् । परम प्रयोजनमाह - संसारेति । संसारस्याग्नित्वं तापत्रयात्मकतया । तत्राप्यवान्तरभेदं विद्यालब्धेः पूर्वं कदाचिदप्यनिर्वाप्यत्वं वैविध्यमनुपरतत्वं च द्योतयति विदीपन शब्दः । अनादिकालं बहुमुखश्रवणादिष्वन्यतमप्रकारेणालब्धपरमात्मानो व्यपगतप्राणाः । प्राणाः परमात्मा, प्राणमेवाभिसंविशन्ति इति श्रौतप्रयोगात् । सञ्जीविनीम् इति परममोक्षहेतुत्वं विवक्षितम् । स्वग्रन्थस्य सत्सम्प्रदायमूलकतामाह - पूर्वेति । आर्थं गुरूपासनं चैतत्कीर्तनमुखेनात्र कृतम् । शङ्करादिव्युदासाय पूर्वशब्दः । सुरक्षितां न परमुपदेशेन, ग्रन्थनिर्माणेनापीति भावः । तर्हि सा किमिति न प्रथितेत्यत्राह - बहुमतीति । बहूनां या मतयः तासां व्याघातो मिथो विरोधः, तेन **दूरस्थिताम्** । न यथावदप्रतिपत्तिमात्रम्, अन्यथा च प्रतिपत्तिरभूदिति भावः । तुशब्दः स्वग्रन्थवैषम्यपरः ।  
 सुधासमाख्यानुगुण्याय ममाक्षरैरित्यनूक्तिः ; गायत्र्यवयवामृताक्षरैर् इत्यर्थः । सुमनसः ; सारासारविवेकादिविचक्षणाः । भौमाः ; अधीत-साङ्ग-सशिरस्-कवेदाः श्रुतकर्ममीमांसा भूलोकवासिनः । देशकालान्तरादिषु वृत्त्यादिसाफल्यमिति भावः । पिबन्तु ; सुधापानवदस्य श्रवणाद्यपि सुखरूपम् इत्यर्थः । अन्वहम् ; भोग्यतातिशयात् गभीरत्वाच्च ।
+</details>
+
+<details><summary>Ranga-Varadau</summary>
+
+May the fair-minded god-like ones of the earth drink in daily the speech-nectar of the son of Parāśara—(the nectar) which has been churned out of the heart of the milky ocean of the Upaniṣads, and quickens such souls as have lost hold of their life in God through the excessive flaming forth of the fire of saṁsāra; (may they drink in that nectar) which has been carefully preserved by ancient teachers and has (hitherto) been held at a distance (from us all) on account of the mutual conflict of many schools of thought, and which is now brought within the reach (of all) by means of (our) appropriate words. (Note 3)
+
+> **Note 3:** Saṁsāra means the circuit of mundane existence consisting of frequent births and frequent deaths and all their consequences.
+</details>
 </details>
 
 ## प्रतिज्ञा
@@ -559,11 +573,12 @@ The nectar of the teaching of Parāsara's son (Vyāsa),--which was brought up fr
 </details>
 
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The lengthy explanation (vr̥tti) of the Brahma-sūtras which was composed by the Reverend Bodhāyana has been abridged by former teachers; according to their views the words of the Sūtras will be explained in this present work.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -573,8 +588,17 @@ The lengthy explanation (vr̥tti) of the Brahma-sūtras which was composed by th
 
 </details>
 
-
 <details><summary>श्रुत-प्रदीपिका</summary>
 
 पूर्वाचार्यग्रन्थाः प्रवर्त्यन्ताम् ; किं ग्रन्थान्तरनिर्माणप्रयत्नगौरवेणेत्यत्राह - भगवदिति । पूर्वाचार्यशब्दोऽत्र विवृतः । शङ्करादिभ्योऽपि ज्ञानाधिक्यपरो भगव च्छब्दः । द्रमिडाचार्यादिग्रन्थोऽतिसङ्क्षिप्तः । तन्मतानुसारेण ; न तु स्वोत्प्रेक्षया । सूत्राक्षराणि ; प्रकृति प्रत्ययानुगुण्येन ; न तु यथाकथञ्चिद्योजयितव्यानीति भावः । व्याङ्भ्यामुपसर्गाभ्यामपेक्षितविस्तरानपेक्षितसङ्कोचौ विवक्षितौ । व्याख्येयं पदम् उपादत्ते - अथेति ।
+</details>
+
+<details><summary>Ranga-Varadau</summary>
+
+Ancient teachers (such as Dramiḍācārya and others) abridged that extensive commentary on the Brahma-Sūtras which was composed by the venerable Bodhāyana. In accordance with their opinion, the words of the sūtras (i.e., aphorisms) are (here) explained. (Note 4, Note 5)
+
+> **Note 4:** Brahma-Sūtras is another name for the Vedānta-Sūtras of Bādarāyaṇa.
+
+> **Note 5:** Accordingly, Bodhāyana is called the Vṛttikāra or the author of the Vṛtti.
+</details>
 </details>

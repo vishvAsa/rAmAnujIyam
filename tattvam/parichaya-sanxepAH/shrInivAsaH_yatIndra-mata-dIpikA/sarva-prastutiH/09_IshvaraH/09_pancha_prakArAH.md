@@ -9,6 +9,8 @@ title = "०९ पञ्च प्रकाराः"
 पर-व्यूह-विभवान्तर्याम्य्-अर्चावतार-रूपेण पञ्च-प्रकारः।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>अण्णङ्गराचार्यः</summary>
 
 **'एवम्प्रकार'** इति । एवम्भूतः सर्वेश्वरः स्वरूपत एक एव स्वासाधारणदिव्यरूपविशिष्टः स्वदिव्यरूपमधिष्ठाय निजेच्छया पञ्चप्रकारं कृत्वा पञ्चप्रकाररूपविशिष्टः पञ्चधावस्थितः परव्यूहादिनामभेदत इत्यर्थः । तत्र परः दिव्यमङ्गलविग्रहविशिष्टः श्रीवैकुण्ठनिलयः श्रीभूनीलानायको नित्यमुक्तानुभावः परवासुदेव इति प्रसिद्धः ।
@@ -51,10 +53,19 @@ title = "०९ पञ्च प्रकाराः"
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+17. Īśvara of this nature exists in five modes: *para*, *vyūha*, *vibhava*, *antaryāmin*, and *arcā*.
+</details>
 
 <details><summary>मूलम्</summary>
 
 १७. एवम्प्रकार ईश्वरः परव्यूहविभवान्तर्याम्यर्चावताररूपेण पञ्चप्रकारः।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+17. Īśvara exists in five modes: *para*, *vyūha*, *vibhava*, *antaryāmin*, and *arcā*.
 </details>
 
 <details><summary>वासुदेवः</summary>
@@ -71,6 +82,8 @@ title = "०९ पञ्च प्रकाराः"
 > मां रहस्य-विदो जनाः ॥ 
 
 इति । 
+</details>
+
 </details>
 
 
@@ -101,6 +114,8 @@ title = "०९ पञ्च प्रकाराः"
 ज्ञान-शक्त्य्-आद्य्-अनन्त-कल्याण-गुण-विशिष्टः, 
 पर-ब्रह्म--पर-वासुदेवादि-शब्द-वाच्यो **नारायणः** ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
@@ -144,10 +159,19 @@ title = "०९ पञ्च प्रकाराः"
 उपर्युक्त प्रकारवाले वैकुण्ठनाथ परमपद में विराजमान रहते हैं । वे सदा भोग-परायण--नित्य-मुक्त-जीवों से सेव्यमान हैं । 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+18. The *para* form is Nārāyaṇa in the three-quarters realm, in the city Śrī Vaikuṇṭha protected by divine guardians such as Kumuda, Kumudākṣa, Puṇḍarīka, Vāmana, Śaṅkukarṇa, Sarvanetra, Sumukha, and Supratiṣṭhita, themselves attended by divine weapons, ornaments, servants, and equipment. Within the divine residence, guarded by gatekeepers such as Caṇḍa, Pracaṇḍa, Bhadra, Subhadra, Jaya, Vijaya, Dhātṛ, and Vidhātṛ, He abides in the Great Jeweled Pavilion upon the serpent couch Śeṣa, on the throne constructed with *dharma* and the other supporting principles. He is endowed with a divine auspicious body, four-armed, accompanied by Śrī, Bhū, and Nīlā, furnished with the divine conch, discus, and other weapons, and adorned with the divine crown and innumerable ornaments... He is experienced by the eternal beings such as Ananta, Garuḍa, and Viṣvaksena and by liberated beings singing the Sāman; He possesses infinite auspicious qualities beginning with knowledge and power and is denoted by words such as Parabrahman and Paravāsudeva. This is Nārāyaṇa in the *para* mode.
+</details>
 
 <details><summary>मूलम्</summary>
 
 १८. तत्र परो नाम त्रिपाद्विभूतौ कुमुदकुमुदाक्षपुण्डरीकवामनशङ्कुकर्णसर्प/र्वनेत्र- सुमुखसुप्रतिष्ठितादिभिः दिव्यायुधभूषणपरिजनपरिच्छदान्वितैः दिव्यनगरपालकैः परिरक्षिते श्रीमद्वैकुण्ठाख्ये पुरे चण्डप्रचण्डभद्रसुभद्र जयविजयधातृविधातृप्रभृतिभिः द्वारपालकैः उपेते श्रीमद्दिव्यालये श्रीमहामणिमण्डपे धर्माद्यष्टपादविरचितसिंहासने शेषपर्यङ्के दिव्यमङ्गलविग्रहविशिष्टश्चतुर्भुजः, श्रीभूनीलासहितः, शङ्खचक्रादि-दिव्यायुधोपेतः, श्रीमत्किरीटादिदिव्यभूषणभूषितः,अनन्तगरुडविष्वक्सेनादिभि-र्नित्यैःसामगानपरैः अन्यैर्मुक्तैश्च अनुभूयमानः, ज्ञानशक्त्याद्यनन्त-कल्याणगुणविशिष्टः,परब्रह्मपरवासुदेवादिशब्दवाच्यो नारायणः ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+18. The Lord in the *para* form, also called Parabrahman and Paravāsudeva, dwells in the three-quarters eternal realm. Śrī Vaikuṇṭha is protected by city guardians such as Kumuda, Kumudākṣa, Puṇḍarīka, Vāmana, Śaṅkukarṇa, Sarvanetra, Sumukha, and Supratiṣṭhita, all accompanied by divine weapons, ornaments, attendants, and paraphernalia. The divine residence is served by gatekeepers such as Caṇḍa, Pracaṇḍa, Bhadra, Subhadra, Jaya, Vijaya, Dhātṛ, and Vidhātṛ. Within the Great Jeweled Pavilion is the divine throne constituted by the eight supports beginning with *dharma*, and upon it the couch of Ādiśeṣa. There Śrīman Nārāyaṇa shines with His divine auspicious form, four arms, Śrī Devī, Bhū Devī, and Nīlā Devī, His conch, discus, and other divine weapons, and His splendid crown and other ornaments. The *para* Lord in Śrī Vaikuṇṭha is experienced by Ananta, Garuḍa, Viṣvaksena, and the other eternal associates, as well as by liberated souls engaged in divine Sāman-song. He possesses endless auspicious qualities such as knowledge and power and is denoted by names such as Parabrahman and Paravāsudeva. This Śrīman Nārāyaṇa is the *para* form.
 </details>
 
 <details><summary>वासुदेवः</summary>
@@ -195,6 +219,8 @@ title = "०९ पञ्च प्रकाराः"
 इत्य् उक्तत्वात् । तद् आह - **मुक्तैश् च इति** । 
 </details>
 
+</details>
+
 ## व्यूहरूपस्य वर्णनम् 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -203,6 +229,8 @@ title = "०९ पञ्च प्रकाराः"
 पर एव उपासनार्थं जगत्-सृष्ट्य्-आद्य्-अर्थं च  
 वासुदेव-सङ्कर्षण-प्रद्युम्नानिरुद्ध-भेदेन चतुर्धावस्थितः।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>अण्णङ्गराचार्यः</summary>
 
@@ -224,9 +252,19 @@ title = "०९ पञ्च प्रकाराः"
 इति (श्रीरङ्ग - उत्तर) पद्यमनुसन्धेयम् ।  
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+19. The *vyūha* is that very *para* Lord abiding in four differentiated modes - Vāsudeva, Saṅkarṣaṇa, Pradyumna, and Aniruddha - for the sake of meditation and for cosmic functions such as creation.
+</details>
+
 <details><summary>मूलम्</summary>
 
 १९. व्यूहो नाम पर एव उपासनार्थं जगत्सृष्ट्याद्यर्थं च वासुदेवसङ्कर्षण- प्रद्युम्नानिरुद्ध भेदेन चतुर्द्धावस्थितः। तत्र षड्गुणपूर्णः श्रीवासुदेवः। 
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+19. The same Supreme Lord differentiates Himself into Vāsudeva, Saṅkarṣaṇa, Pradyumna, and Aniruddha for the convenience of meditation and in order to carry out creation and the other cosmic functions. This is the *vyūha* manifestation.
 </details>
 
 <details><summary>वासुदेवः</summary>
@@ -260,6 +298,8 @@ title = "०९ पञ्च प्रकाराः"
 स सङ्कर्षणः । असौ प्रद्युम्नः । हरिर् अनिरुद्धः । तथा च सङ्कर्षणस्य कार्यं शास्त्र-प्रवर्तनं संहारश् च । प्रद्युम्नस्य धर्म-नयनं सृष्टिश् च । अनिरुद्धस्य तत्त्व-गमनं रक्षणं चेति । अत्रा ऽद्य-व्यूहस्य वासुदेवस्य षड्गुणतया ऽनुसन्धेयत्वात् तस्य परस्माद् अभेदं विवक्षित्वा क्वाचित्-त्रिव्यूहो देव इत्य् उक्तम् इति न तद्-विरोध इति बोध्यम् । प्रत्येकम् इति । केशव-नारायण-माधव-रूपं त्रयं वासुदेवाद् विभाव्यते । गोविन्द-विष्णु-मधुसूदन-रूपं त्रयं सङ्कर्षणात् । त्रिविक्रम-वामन-श्रीधर-रूपं त्रयं प्रद्युम्नात् । हृषीकेश-पद्मनाभ-दामोदर-रूपं त्रयम् अनिरुद्धाद् इति भावः । 
 </details>
 
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तत्र षड्गुण-पूर्णः **श्री-वासुदेवः**,  
@@ -269,11 +309,12 @@ title = "०९ पञ्च प्रकाराः"
 इति गुणविभागः ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>अण्णङ्गराचार्यः</summary>
  
 **'ज्ञानबलाभ्याम्'** इति । कार्यवशादुद्भूताभ्यामिति शेषः । एवमन्यत्रापि गुणद्विके बोध्यम् ।  
 </details>
-
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
@@ -374,10 +415,21 @@ title = "०९ पञ्च प्रकाराः"
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+Śrī Vāsudeva possesses all six principal qualities in fullness. Saṅkarṣaṇa is especially associated with knowledge and strength; Pradyumna with sovereignty and energy; Aniruddha with power and splendor. This is the division of the qualities.
+</details>
 
 <details><summary>मूलम्</summary>
 
 तत्र षड्गुणपूर्णः श्रीवासुदेवः। ज्ञानबलाभ्यां सङ्कर्षणः । ऐश्वर्यवीर्याभ्याम् प्रद्युम्नः । शक्ति तेजोभ्याम् अनिरुद्ध इति गुणविभागः ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+Śrī Vāsudeva possesses all six divine qualities in full. Saṅkarṣaṇa is especially characterized by knowledge and strength, Pradyumna by sovereignty and energy, and Aniruddha by power and splendor.
+</details>
+
 </details>
 
 
@@ -388,6 +440,8 @@ title = "०९ पञ्च प्रकाराः"
 द्वादश-मासानां द्वादशादित्यानां च अधिदैवतानि ।  
 ऊर्ध्वपुण्ड्रेषु तेषाम् एव स्थापनं विधीयते ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>अण्णङ्गराचार्यः</summary>
   
@@ -400,10 +454,21 @@ title = "०९ पञ्च प्रकाराः"
 केशवादि व्यूहान्तरों की संख्या द्वादश होती है । ये बारहों व्यूहान्तर द्वादश मासों तथा द्वादश आदित्यों के अधिष्ठातृ देवता होते हैं । धारण किये जाने वाले द्वादश ऊर्ध्वपुण्ड्रों [[२५०]] में उनकी स्थापना की जाती है । 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+20. From each of these four arise three unmixed secondary *vyūhas*, beginning with Keśava... These twelve secondary *vyūhas* beginning with Keśava are the presiding deities of the twelve months and the twelve Ādityas. Their respective locations are prescribed in the twelve *ūrdhva-puṇḍra* marks.
+</details>
 
 <details><summary>मूलम्</summary>
 
 २०. एतेषु चतुर्षु प्रत्येकं त्रयस्त्रयोऽवतीर्णाः केशवादयो व्यूहान्तराणि द्वादश-मासानां द्वादशादित्यानां च अधिदैवतानि । ऊर्ध्वपुण्ड्रेषु तेषामेव स्थापनं विधीयते ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+20. Each of these four *vyūhas* further gives rise to three subordinate *vyūhas*, yielding the twelve forms beginning with Keśava. These twelve secondary *vyūha* forms beginning with Keśava preside over the twelve months and the twelve Ādityas. They are also to be contemplated in the prescribed twelve *ūrdhva-puṇḍra* locations on the body.
+</details>
+
 </details>
 
 
@@ -423,12 +488,13 @@ title = "०९ पञ्च प्रकाराः"
 इन्द्र-गोप-निभो दामोदरश् चतुष्-पाश-धरः।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>अण्णङ्गराचार्यः</summary>
   
 **मणिप्रभ** इति । इन्द्रनीलमणिनिभश्याम इत्यर्थः ।  
 **'चतुर्गदः'** इति । चतुर्गदाधर इति पाठान्तरम् । एवमग्रेऽपि चतुश्शार्ङ्गधर इत्यादि बोध्यम् । 'पुरस्तात् केशवः पातु चक्री जाम्बूनदप्रभः' इत्यादि द्वादशनामपञ्जरस्तोत्रे केशवादीनामेतेषां वर्णायुधभेदो मूलोक्तप्रकारेण वर्णितोऽस्ति ।
 </details>
-
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
@@ -441,9 +507,19 @@ title = "०९ पञ्च प्रकाराः"
 द्वादश व्यूहान्तरों का निरूपण-चार व्यूहों में से प्रत्येक से तीन-तीन व्यूहान्तरों का आविर्भाव होता है । केशव, नारायण, माधव, गोविन्द, विष्णु, मधुसूदन, त्रिवि - क्रम, वामन, श्रीधर, हृषीकेश, पद्मनाभ और दामोदर, ये द्वादश भगवान् के व्यूहान्तर- रूप कहे जाते हैं । ये क्रमशः बारह महीनों तथा बारह आदित्यों के अधिष्ठातृ देवता होते हैं ( पीछे द्वादश आदित्यों के नाम बतलाए जा चुके हैं ) । इन द्वादश व्यूहान्तरों का स्थान श्रीवैष्णवों के द्वारा धारण किये जाने वाले द्वादश ऊर्ध्वपुण्ड्रों में होता है । इन द्वादश व्यूहान्तरों के स्वरूप का निरूपण यतीन्द्रमतदीपिकाकार ने मूल में यहाँ विस्तृत रूप से किया है । 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+21. Keśava is golden in splendor and bears four discuses. Nārāyaṇa is dark-hued and bears four conches. Mādhava shines like a jewel and bears four maces. Govinda is moon-like in brilliance and bears four Śārṅga bows. Viṣṇu resembles the filament of a lotus and bears four ploughs. Madhusūdana has the hue of a rain-cloud **[Editorial reconstruction: the source reading for the color is uncertain]** and bears four pestles. Trivikrama is fire-colored and bears four swords. Vāmana shines like the rising or youthful sun and bears four thunderbolts. Śrīdhara resembles a white lotus and bears four spears. Hṛṣīkeśa shines like lightning... Hṛṣīkeśa bears four hammers. Padmanābha, radiant like the sun, bears the five weapons. Dāmodara, resembling the indragopa insect in color, bears four nooses.
+</details>
+
 <details><summary>मूलम्</summary>
 
 २१. तत्र कनकप्रभः केशवश्चतुश्चक्रधरः । श्यामो नारायणश्चतुःशङ्खधरः । मणि-प्रभाभो माधवश्चतुर्गदाधरः । चन्द्राभो गोविन्दश्चतुःशार्ङ्गधरः । पद्मकिञ्जल्क-सन्निभो विष्णुश्चतुर्हलधरः । अब्जाभो मधुसूदनश्चतुर्मुसलधरः । अग्निवर्णस्त्रि-विक्रमश्चतुःखड्गधरः । बालसूर्याभो वामनश्चतुर्वज्रधरः । पुण्डरीकाभः श्रीधरश्चतु- ष्पट्टीशधरः । तडित्प्रभो हृषीकेशश्चतुर्मुद्गरधरः । सूर्याभः पद्मनाभः पञ्चायुधधरः। इन्द्रगोपनिभो दामोदरश्चतुष्पाशधरः।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+21. Keśava has a golden radiance and holds four discuses. Nārāyaṇa is dark in complexion and holds four conches. Mādhava shines like a precious jewel and holds four maces. Govinda shines like the moon and holds four Śārṅga bows. Viṣṇu has the radiance of lotus filaments and holds four ploughs. Madhusūdana has a deep cloud-like color and holds four pestles. Trivikrama has the color of fire and holds four swords. Vāmana shines like the young sun and is adorned with four thunderbolt weapons. Śrīdhara has the brilliance of a white lotus and holds four spears. Hṛṣīkeśa has the brilliance of lightning and holds four hammers. Padmanābha shines like the sun and bears the five weapons. Dāmodara is red like the indragopa insect and holds four nooses.
 </details>
 
 <details><summary>वासुदेवः</summary>
@@ -461,6 +537,8 @@ title = "०९ पञ्च प्रकाराः"
 इत्य् उक्तत्वात् । 
 </details>
 
+</details>
+
 ## विभव-रूपस्य वर्णनम् 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -470,9 +548,16 @@ title = "०९ पञ्च प्रकाराः"
 ते च मत्स्यादयो ऽवतार-विशेषाः ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>शिवप्रसादः (हिं)</summary>
 
 अनुवाद - विभव रूप में भगवान् देव-मनुष्यादि के सजातीय रूप से अवतीर्ण होते हैं। श्री भगवान् के प्रसिद्ध तथा प्रधान दश विभव-रूप हैं । ये सभी भगवान् के मत्स्य, कूर्म आदि अवतार - विशेष हैं । 
+</details>
+
+<details><summary>GPT 5.6 Sol.</summary>
+
+22. *Vibhava* is manifestation in a form belonging to the particular class or species into which He descends. It is principally tenfold, consisting of the special incarnations beginning with Matsya.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -481,9 +566,16 @@ title = "०९ पञ्च प्रकाराः"
 स दशधा – ते च मत्स्यादयोऽवतारविशेषाः ।
 </details>
 
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+22. When the Lord descends in a form corresponding to the class of beings among whom He appears, that manifestation is called *vibhava*. The principal *vibhava* incarnations are ten, beginning with Matsya and Kūrma.
+</details>
+
 <details><summary>वासुदेवः</summary>
 
 **विभव इति** । विभवश् च मुख्य-गौण-भेदाद् द्विविधः । तत्र मुख्यः साक्षाद्-अवतारः । गौणस् त्व् आवेशावतारः । आवेशश् च स्वरूपावेशः शक्त्य्-आवेश इति द्विविधः । तत्र स्वरूपावेशः स्वेन रूपेण सहा ऽऽवेशः । स च परशुरामादीनां चेतनानां शरीरेषु स्वासाधारण-विग्रहेण सहा ऽऽवेशः । शक्त्य्-आवेशः कार्य-काले विधि-शिवादि-चेतनेषु शक्ति-मात्रेण स्फुरणम् । अत्र गौणत्वम् इच्छया ऽऽगतं न स्वरूपेण । यथा राम-कृष्णादि-मनुष्यत्वं मत्स्यादि-तिर्यक्त्वं चेच्छया ऽऽगतं तद्वत् । 
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -508,17 +600,30 @@ title = "०९ पञ्च प्रकाराः"
 अर्धर्मिष्ठान् निरस्य पूर्ण-धर्मोत्पादनार्थं कलि-निर्मोचनार्थं **कल्क्य्-अवतारः** ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>शिवप्रसादः (हिं)</summary>
 
 वेदों का अपहरण करने वाले दैत्य हिरण्याक्ष का वध करके ब्रह्मा को वेद रूपी प्रमाण ( शास्त्र ) प्रदान करने के लिए भगवान् मत्स्यावतार के रूप में अवतीर्ण हुए। देवताओं को अजर-अमर बनाने के लिए अमृत [[२५४]] उत्पन्न करने के लिए मन्दराचल पर्वत के आधार रूप से अवतीर्ण होने वाला भगवान् का कूर्मावतार है । संसारसागर में डूबते हुए जीवों का उद्धार करने के लिए तथा अपनी पत्नी भूदेवी का उद्धार करने के लिए अवतीर्ण होने वाला भगवान् का वराहा- वतार है । अपने आश्रित ( प्रह्लाद ) की रक्षा करने के लिए महाराक्षस (हिरण्य कशिपु ) के घर के स्तम्भ से उत्पन्न भगवान् का नरसिंहावतार है । त्रिविक्रम होकर भगवान् अपने चरणारविन्द से उत्पन्न जल के द्वारा संसार का पाप विनष्ट करके संसार की रक्षा करने के लिए अवतीर्ण श्रीभगवान् का वामनावतार है। दुष्ट क्षत्रियों का विनाश करने के लिए होने वाला भगवान् का परशुरामावतार है । शरणागत जीवों की रक्षा रूपी धर्म की संस्थापना हेतु होने वाला भगवान् का अवतार श्रीरामा- वतार है । प्रलम्ब आदि राक्षसों का विनाश करने के लिए होने वाला भगवान् का अवतार बलरामावतार है । मोक्ष के उपाय का ज्ञान प्रदान करने हेतु होने वाला भगवान् का अवतार श्रीकृष्णावतार है । अधार्मिकों का विनाश करके पूर्ण धर्म को प्रवर्तित करने के लिए होने वाला भगवान् का अवतार कल्की अवतार है । 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+23. The Matsya incarnation descended in order to restore the authoritative Vedas to Brahmā by destroying the demons who had stolen them. The Kūrma incarnation descended as the support of Mount Mandara during the production of nectar so that the gods might obtain freedom from old age and death. Desiring to raise beings sunk in the ocean of *saṃsāra*, and in order to lift up His consort Earth, He descended as Varāha. In order to protect His dependent and kill the mighty Asura Hiraṇyakaśipu, He manifested as Narasiṃha from the pillar... Narasiṃha descended from the pillar to protect His dependent and destroy the mighty Asura. Vāmana descended and became Trivikrama, and through the water of Gaṅgā arising from His lotus foot removed the sins of the world and protected it. Paraśurāma descended to remove wicked Kṣatriyas. Śrī Rāma descended to establish the *dharma* of protecting those who seek refuge. Balarāma descended to destroy Pralamba and other enemies. Śrī Kṛṣṇa descended to reveal the means to liberation. Kalki will descend to destroy the unrighteous, establish *dharma* in fullness, and free the world from the domination of Kali.
+</details>
 
 <details><summary>मूलम्</summary>
 
 २३. तत्र वेदापहारिदैत्यनिरसनद्वारा ब्रह्मणे वेदप्रमाणप्रदानार्थमवतीर्णो अवतीर्णो मत्स्याव-तारः। देवानाम् अजरामृतिहेत्वमृतोत्पादने मन्दराधारत्वेनावतीर्णः कूर्मावतारः। संसारसागरोन्मग्नजनोद्धर्तुकामः स्वमहिषीभूम्युद्धरणार्थम् अवतीर्णो वराहावतारः। आश्रितसंरक्षणार्थम् महासुरं हन्तुं स्तम्भे अवतीर्णो नृसिंहावतारः ।
 
 त्रिविक्रमो भूत्वा स्वपादारविन्दोद्भवेन जलेन जगत्पापहरणेन तद्रक्षणार्थम् अवतीर्णो वामनावतारः । दुष्टक्षत्रियनिरसनार्थम् अवतीर्णः परशुरामावतारः । शरणागतरक्षणधर्मस्थापनार्थमवतीर्णः श्रीरामावतारः । प्रलम्बादिनिरसनार्थम् अवतीर्णो बलरामावतारः । मोक्षोपायदर्शनार्थम् अवतीर्णः श्रीकृष्णावतारः । अर्धर्मिष्ठा-न्निरस्य पूर्णधर्मोत्पादनार्थं कलिनिर्मोचनार्थं कल्क्यवतारः ।
+
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+23. Matsya descended to destroy the demon who had stolen the Vedas and thereby restore those means of knowledge to the four-faced Brahmā. Kūrma descended to support Mount Mandara during the churning for nectar, so that the gods might obtain freedom from old age and death. Desiring to rescue beings submerged in the ocean of *saṃsāra*, the Lord descended as Varāha to raise and protect Bhū Devī, His consort. To protect one who had sought refuge and destroy the great Asura Hiraṇyakaśipu, Śrī Narasiṃha manifested from the pillar. Vāmana later expanded as Trivikrama and, through the Gaṅgā water issuing from His lotus foot, removed the sins of the world and protected it. Paraśurāma descended to destroy wicked Kṣatriyas. Śrī Rāma descended to establish the supreme *dharma* of protecting those who have sought refuge. Śrī Balarāma descended to destroy Pralamba and others. Śrī Kṛṣṇa descended to show the world the means to liberation. Kalki will descend to destroy the unrighteous, re-establish *dharma* in completeness, and release the world from Kali.
+</details>
 
 </details>
 
@@ -532,6 +637,8 @@ title = "०९ पञ्च प्रकाराः"
 एवम् मुख्य-गौण-पूर्णावेशाद्य्-अवतारा बहु-प्रकाराः ।  
 तेषु उपास्यानुपास्य-विभागो द्रष्टव्यः ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>अण्णङ्गराचार्यः</summary>
 
@@ -596,10 +703,19 @@ title = "०९ पञ्च प्रकाराः"
 अवतार ग्रहण करते हैं ।  
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+24. Each of these incarnations has innumerable further forms. The thirty-six forms beginning with Padmanābha are also included among *vibhava* manifestations. So too are Dadhivaktra, Hayagrīva, Nara, Nārāyaṇa, and others. Thus there are many classifications such as principal and secondary incarnations, full incarnations, partial incarnations, possession-incarnations (*āveśa*), and so forth. Among these one must distinguish which are proper objects of worship and which are not.
+</details>
 
 <details><summary>मूलम्</summary>
 
 २४. एवं दशावतारेष्वप्येकैकावतारोऽनन्तप्रकारः । षट्त्रिंशद्भेद-भिन्नाः पद्मनाभादयोऽपि । पुनर्दधिभक्तहयग्रीवनरनारायणादयोऽपि । एवम् मुख्यगौणपूर्णावेशाद्यवतारा बहुप्रकाराः । तेषु उपास्यानुपास्यविभागो द्रष्टव्यः ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+24. There are countless forms within each of these incarnational manifestations. The thirty-six forms beginning with Padmanābha are likewise *vibhava* forms. Dadhivaktra, Hayagrīva, Nara, Nārāyaṇa, and others also belong here. There are numerous further classifications - principal incarnations, secondary incarnations, full incarnations, partial incarnations, *āveśa* incarnations, and others. One should determine from the tradition which among them are to be worshipped and which are not.
 </details>
 
 <details><summary>वासुदेवः</summary>
@@ -640,12 +756,16 @@ title = "०९ पञ्च प्रकाराः"
 इत्य् एतादृश-भृगु-शापादिभिर् जात इति कथम् उक्तम् इति वाच्यम् । तत्र शापो व्याज-मात्रम् अवतारस् त्व् इच्छा-प्रयुक्त एवेत्य् आशयात् । 
 </details>
 
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 २५. अवताराणाम् इच्छैव **हेतुः**,  
 न तु कर्म ।  
 **प्रयोजनं** तु दुष्कृति-विनाश-पूर्वकं साधु-परित्राणम् एव ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
@@ -664,10 +784,20 @@ title = "०९ पञ्च प्रकाराः"
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+25. The cause of these incarnations is solely His will, not karma. Their purpose is the protection of the righteous through the destruction of evil-doers.
+</details>
+
 <details><summary>मूलम्</summary>
 
 २५. अवताराणामिच्छैव हेतुः, न तु कर्म । प्रयोजनं तु दुष्कृतिविनाशपूर्वकं साधुपरित्राणमेव ।
 
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+25. The Lord's own resolve, not karma, is the cause of all these incarnations. Their purpose is to protect the righteous by destroying the wicked.
 </details>
 
 <details><summary>वासुदेवः</summary>
@@ -678,6 +808,8 @@ title = "०९ पञ्च प्रकाराः"
 > धर्म-संस्थापनार्थाय सम्भवामि युगे युगे ॥ (गी० ४.८) 
 
 इति । 
+</details>
+
 </details>
 
 ## अन्तर्यामि-रूपस्य वर्णनम् 
@@ -693,12 +825,13 @@ title = "०९ पञ्च प्रकाराः"
 तद्-गत-दोषैर् अ-संस्पृष्टो वर्तते ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>शिवप्रसादः (हिं)</summary>
 
 अनुवाद - जीवों द्वारा स्वर्ग, नरक आदि के अनुभव की दशा में भी जीवात्मा के मित्र रूप से योगियों द्वारा देखे जाने योग्य रूप से जीवों के हृदय प्रदेश में रहने वाला जो भगवान् का रूप है, वही अन्तर्यामी कहलाता है । जीव के साथ रहने पर भी जीव के दोषों से परमात्मा के इस रूप का संस्पर्श नहीं होता है ।
 
 </details>
-
 
 <details><summary>शिवप्रसादः (हिं) - टिप्पनी</summary>
 
@@ -713,14 +846,26 @@ title = "०९ पञ्च प्रकाराः"
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+26. The *antaryāmin* mode is the Lord's form in which, even while the individual self undergoes experiences such as heaven and hell, He remains in the region of the heart as its supreme friend and is directly seen there by yogins. Though present together with the individual self, He remains untouched by the defects belonging to that self.
+</details>
+
 <details><summary>मूलम्</summary>
 
 २६. अन्तर्यामित्वं नाम स्वर्गनरकाद्यनुभवदशायामपि जीवात्मनः सुहृत्त्वेन योगिभिर्द्रष्टव्यतया हृदयप्रदेशावस्थितं रूपम् । जीवेन साकं विद्यमानोऽपि तद्गतदोषैः असंस्पृष्टो वर्तते ।
 </details>
 
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+26. In the *antaryāmin* mode, the Lord remains as the supreme friend of the individual self even while it experiences heaven, hell, and other karmic conditions. He dwells in the region of the heart and can be directly seen there by yogins. Though present together with the individual self, He is untouched by its defects.
+</details>
+
 <details><summary>वासुदेवः</summary>
 
 **अन्तर्यामित्वम् इति** । 'य आत्मानम् अन्तरो यमयति' (बृ० ३.७.३) इति श्रुतिर् अत्र प्रमाणम् । अस्य चान्तर्यामिणः स्थितिर् द्विधा - तत्रैका स्वर्ग-नरक-प्रवेशादि-सर्वावस्थास्व् अपि सकल-चेतनानां सहाय-भूतस्य तांस् त्यक्तुम् असमर्थस्य स्थितिः । अपरा च शुभाश्रयेण विग्रहेण सहितस्य तेषां ध्येयत्वार्थं तान् रक्षितुं च बन्धु-भूतस्य हृदय-कमले स्थितिः । 
+</details>
+
 </details>
 
 
@@ -736,6 +881,8 @@ title = "०९ पञ्च प्रकाराः"
 गृह-ग्राम-नगर-प्रशस्त-देश-शैलादिषु वर्तमानो  
 मूर्ति-विशेषः ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
@@ -793,11 +940,19 @@ title = "०९ पञ्च प्रकाराः"
 हम अनादिकाल से स्वभावप्राप्त भगवदनुसंधानपराङ्मुख जीवों को अपनाने के लिए ही उस वैकुण्ठलोक को त्याग कर अर्चावतार जैसे रूप को धारण कर लेते हैं । श्रीभगवान् का यह रूप हम लोगों के लिए देश और काल के विप्रकर्ष से रहित है । इस रूप में श्रीभगवान् भक्त जैसा चाहता है, उसके अनुकूल ही द्रव्य- मय अपना शरीर बना लेते हैं । श्रीभगवान् की वे मूर्तियाँ भी दिव्यमङ्गलविग्रह रूप होती हैं । 'एहि आश्मानमातिष्ठ आश्मा भवतु ते तनुः ।' अर्थात् हे भगवन् ! आप आएँ, इस आश्मा ( पत्थर की मूर्ति ) में प्रवेश करें, यह आश्मा ही आपका दिव्य मङ्गलविग्रह बन जाय । प्रतिष्ठा के पश्चात् भक्त के द्वारा की जाने वाली इस श्रीत प्रार्थना को सुनकर श्रीभगवान् अपने दिव्यमंगलमय विग्रह को मूर्ति रूप ही बना लेते हैं । अर्चावतार में भगवान् अपने जगन्नियन्तृत्व नामक गुण को छोड़कर स्वयम् अर्चक-परतन्त्र हो जाते हैं । अर्चक की ही इच्छा के अनुसार स्नान, भोजन, शय्या आदि स्वीकार करते हैं । इस रूप में श्रीभगवान् अपने भक्तों द्वारा प्रमादादिवश हुए सभी अपराधों को सहन करते हैं । इस रूप में भी श्रीभगवान् षाड्गुण्य से परिपूर्ण रहते हैं । वे भक्तों के मनोनुकूल ही गृहों, ग्रामों, नगरों तथा श्रेष्ठ वेङ्कटाद्रि, याद- वाद्रि, करिगिरि, वानाद्रि आदि पर्वतों पर तत् तत् रूपों को धारण कर निवास करते हैं तथा अपने सभी भक्तों को श्रीरङ्गनाथ, वेङ्कटेश, वरदराज, सम्पत्कुमार आदि मूर्तियों के रूप में दर्शन दिया करते हैं । इस प्रकार श्रीभगवान् का अर्चावतार रूप सुलभता की पराकाष्ठा है ।
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
 
+27. The *arcā* incarnation is a special divine form unrestricted by distance of place or time. Accepting as His body whatever substance His devotees desire, He becomes present there while retaining a non-material divine body. Dependent upon the worshipper in matters such as bathing, eating, sitting, reclining, and standing, supremely tolerant, yet always complete and perfect, He dwells in homes, villages, cities, sacred regions, mountains, and other places. 28. This *arcā* manifestation is fourfold:
+</details>
 
 <details><summary>मूलम्</summary>
 
 २७. अर्चावतारो नाम देशकालविप्रकर्षरहित आश्रिताभिमतद्रव्यादिकं शरीरतया स्वीकृत्य तस्मिन्नप्राकृतशरीरविशिष्टः सन् अर्चकपराधीनस्नानभोजनासनशयन-स्थितिः सर्वसहिष्णुः परिपूर्णो गृहग्रामनगरप्रशस्तदेशशैलादिषु वर्तमानो मूर्ति-विशेषः ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+27. The *arcā* form is a special manifestation free from restrictions of distance in space and time. The Lord accepts as His body whatever material or form His devotees desire and, within it, is present with His own non-material divine body. He allows Himself to depend upon the worshipper for bathing, food, reclining, standing, and similar services. Though completely perfect in Himself, He displays limitless forbearance and dwells in homes, villages, cities, renowned sacred places, mountains, and many other locations. 28. The *arcā* manifestation is of four kinds:
 </details>
 
 <details><summary>वासुदेवः</summary>
@@ -812,10 +967,14 @@ title = "०९ पञ्च प्रकाराः"
 बिम्बं प्रतिमा । 
 </details>
 
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स च स्वयं-व्यक्त--दैव-सैद्ध-मानुष-भेदाच् चतुविधः ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
@@ -827,13 +986,24 @@ title = "०९ पञ्च प्रकाराः"
 भगवान् के अर्चावतार - रूपों को चार भागों में विभक्त किया जाता है - स्वयम् - व्यक्त, दैव, सैद्ध एवं मानुष । विशिष्टाद्वैतवादियों के अनुसार सम्पूर्ण भारतवर्ष में अष्टोत्तरशत ऐसे अर्चावतार-स्थल हैं, जो दिव्यदेश के नाम से अभिहित किये जाते हैं । इन दिव्यदेशों का श्रीसम्पदाय के प्रवर्तक दश दिव्यसूरियों में कोई न कोई अथवा सभी दिव्यसूरियों ने मङ्गलानुशासन किया है ।
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+self-manifest (*svayaṃ-vyakta*), divine (*daiva*), established by perfected beings (*saiddha*), and humanly established (*mānuṣa*).
+</details>
 
 <details><summary>मूलम्</summary>
 
 स च स्वयंव्यक्तदैवसैद्धमानुषभेदाच्चतुविधः ।
 </details>
 
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+*svayaṃ-vyakta*, self-manifest; *daiva*, established by a divine being; *saiddha*, established by a perfected sage; and *mānuṣa*, established by humans.
+</details>
+
 <details><summary>वासुदेवः</summary>
 
 **स चेति** । देवालयादिष्व् अयं विद्यमानो मूर्ति-विशेषः क्वचित् स्वयं व्यक्तो भवति । क्वचिद् देवैः स्थापितः । क्वचित् सिद्धैः । क्वचिन् मनुष्यैः । तत्रा ऽऽद्य-त्रयम् ऐतिह्याद् अवगन्तव्यम् । चतुर्थस् तुः प्रसिद्ध एव । आर्षस् तूक्तान्तर्भूत एव । 
+</details>
+
 </details>

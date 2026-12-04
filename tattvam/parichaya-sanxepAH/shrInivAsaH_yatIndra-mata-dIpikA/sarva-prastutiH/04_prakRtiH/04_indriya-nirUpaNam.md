@@ -9,6 +9,8 @@ title = "०४ इन्द्रिय-निरूपणम्"
 इन्द्रियं द्वि-विधम् – ज्ञानेन्द्रियं कर्मेन्द्रियं चेति ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>शिवप्रसादः (हिं)</summary>
 
 अनुवाद - जिसका सात्त्विकाहङ्कार उपादानकारण हो, उसे इन्द्रिय कहते हैं । यह इन्द्रिय सामान्य का लक्षण है । इन्द्रियों के दो भेद हैं-ज्ञानेन्द्रियाँ एवं कर्मेन्द्रियाँ । 
@@ -24,10 +26,19 @@ title = "०४ इन्द्रिय-निरूपणम्"
 इन्द्रियों के दो भेद हैं— ज्ञानेन्द्रियाँ तथा कर्मेन्द्रियाँ ।
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+8. Accordingly, a substance whose material cause is sāttvika *ahaṃkāra* is called a sense-organ... ...This is the definition of a sense-organ. Sense-organs are of two classes: organs of cognition (*jñānendriya*) and organs of action (*karmendriya*).
+</details>
 
 <details><summary>मूलम्</summary>
 
 ८. सात्त्विकाहङ्कारोपादानकं द्रव्यमिन्द्रियम् इति इन्द्रियलक्षणम् । इन्द्रियं द्विविधम् – ज्ञानेन्द्रियं कर्मेन्द्रियं चेति ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+8. Thus a sense-organ is defined as a substance having sāttvika *ahaṃkāra* as its material cause... ...This defines the sense-organ: a substance having sāttvika *ahaṃkāra* as its material cause. Sense-organs are of two kinds, organs of cognition and organs of action.
 </details>
 
 <details><summary>वासुदेवः</summary>
@@ -35,12 +46,17 @@ title = "०४ इन्द्रिय-निरूपणम्"
 **इन्द्रिय-लक्षणम् इति** । शरीर-संयुक्तं ज्ञान-करणम् अतीन्द्रियम् इन्द्रियम् इति परोक्त-लक्षणं कर्मेन्द्रियेष्व् अव्याप्तम् । 
 </details>
 
+</details>
+
 ## ज्ञानेन्द्रियम्
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ९. ज्ञान-प्रसरण-शक्तम् इन्द्रियं **ज्ञानेन्द्रियम्** ।  
 तत् षोढा – मनः-श्रोत्र-चक्षुर्-घ्राण-रसना-त्वग्-भेदात् ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
@@ -52,15 +68,26 @@ title = "०४ इन्द्रिय-निरूपणम्"
 ज्ञानेन्द्रियाँ छः है - मन, श्रोत्र, चक्षु, घ्राण, रसना एवं त्वक् । 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+9. An organ capable of extending cognition toward its object is a cognitive sense-organ. These are six: mind, hearing, sight, smell, taste, and touch.
+</details>
 
 <details><summary>मूलम्</summary>
 
 ९. ज्ञानप्रसरणशक्तमिन्द्रियं ज्ञानेन्द्रियम् । तत् षोढा – मनःश्रोत्रचक्षुर्घ्राणरसना- त्वग्भेदात् ।
 </details>
 
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+9. An organ capable of directing cognition outward is a cognitive sense. There are six: mind, ear, eye, nose, tongue, and skin.
+</details>
+
 <details><summary>वासुदेवः</summary>
 
 **मनःश्रोत्रेति** । मनसः कर्मेन्द्रियत्वं तु न । तस्य ज्ञान-द्वारैव कर्म-हेतुत्वात् । तावतैव कर्मेन्द्रियत्वे चक्षुरादाव् अप्य् अतिप्रसङ्गः । मानसं कर्मेति व्यवहारे तु कर्म-शब्दः शुभाशुभ-संकल्पादि-रूप-ज्ञान-वाचीति बोध्यम् । 
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -70,6 +97,8 @@ title = "०४ इन्द्रिय-निरूपणम्"
 बुद्ध्य्-अहङ्कार-चित्तादि-शब्द-वाच्यम्  
 बन्ध-मोक्ष-हेतु-भूतं च ।+++(5)+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>अण्णङ्गराचार्यः</summary>
 
@@ -117,15 +146,26 @@ title = "०४ इन्द्रिय-निरूपणम्"
 वेदान्तपरिभाषाकार इत्यादि के मत का खण्डन हो जाता है ।
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+10. The mind (*manas*) is the sense-organ serving as the instrument of memory and related cognitions. It resides in the region of the heart, is denoted by words such as *buddhi*, *ahaṃkāra*, and *citta* in relevant usages, and is instrumental in both bondage and liberation.
+</details>
 
 <details><summary>मूलम्</summary>
 
 १०. स्मृत्यादिकरणम् इन्द्रियम् मनः । तच्च हृदयप्रदेशवृत्ति बुद्ध्यहङ्कारचित्तादिशब्द- वाच्यम् बन्धमोक्षहेतुभूतं च ।
 </details>
 
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+10. The mind is the organ that gives rise to memory and similar functions. It is situated in the region of the heart. In different contexts it is designated by terms such as *buddhi*, *ahaṃkāra*, and *citta*. This mind is instrumental in both bondage and liberation.
+</details>
+
 <details><summary>वासुदेवः</summary>
 
 **हृदय-देश-वृत्तीति** । इन्द्रियान्तराणाम् अपि हृत्-प्रदेश एव कन्द-स्थानम् । स्थानान्तरेष्व् अपि तेषां यथा-संभवं वृत्तिः । तद् उक्तं भाष्ये- हृदय-स्थानां चेन्द्रियाणां तत् तन् नाडी-भेदैस् तत् तत्-प्रदेश-विशेष-प्रसर्पात् तत्र तत्र कार्य-करत्वम् इति । आत्मनो ऽपि हृत्-प्रदेशे भूयसा वृत्तिः । **बुद्ध्यहंकारेति** । तथा च भाष्यम् - अध्यवसायाभिमान-चिन्ता-रूप-वृत्ति-भेदान् मनः एव बुद्ध्यहंकार-चित्त-शब्दैर् व्यपदिश्यत इति । 
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -135,21 +175,33 @@ title = "०४ इन्द्रिय-निरूपणम्"
 द्वि-जिह्वानां नयन-वृत्ति ।+++(4)+++
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>अण्णङ्गराचार्यः</summary>
 
 **'शब्दादिपञ्चक'** इति । श्रोत्रेणात्वकत्वादेर्वर्णधर्मस्यापि ग्रहणादसम्भवः स्यात् । तद्वारणाय शब्दादिपञ्चके इति विशेषणमुक्तम् । मनस्यतिव्याप्तिवारणाय मात्रपदम् । द्विजिह्वसर्पः चक्षुश्रवाः । एकस्मिन्नेव स्थाने चक्षुश्रोत्रे तस्यार्थः ।  
 </details>
-
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
 शब्द आदि पाँच विषयों में से शब्दमात्र समर्थ इन्द्रिय को श्रोत्रेन्द्रिय कहते हैं । श्रोत्रेन्द्रिय मनुष्य आदि के रहती है । सर्प आदि के वह नेत्र- प्रदेश में रहती है । 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+11. The organ capable of apprehending sound alone among the five sensible qualities is the auditory sense (*śrotra*). In human beings and similar creatures it occupies the region delimited by the cavity or conformation of the ear.
+</details>
 
 <details><summary>मूलम्</summary>
 
 ११. शब्दादिपञ्चके शब्दमात्रग्रहणशक्तमिन्द्रियं श्रोत्रम् । तन्मनुष्यादीनां कर्णशाशष्कुल्यवच्छिन्नप्रदेशवृत्ति /श्रवणकुहरवृत्ति। द्विजिह्वानां नयनवृत्ति ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+11. Of the five sensible qualities - sound, touch, form, taste, and smell - the organ capable of apprehending sound alone is the auditory sense. In human beings it is located in the region shaped by the folds and cavity of the ear; in some other creatures its functional location differs. **[Editorial reconstruction: the last zoological example in the transcript is uncertain.]** 12.
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -159,15 +211,28 @@ title = "०४ इन्द्रिय-निरूपणम्"
 </details>
 
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>शिवप्रसादः (हिं)</summary>
 
 इसी तरह के ग्रहण करने में कर्णकुहर में स्थित रूपमात्र का ग्रहण करने में समर्थ इन्द्रिय को चक्षुरिन्द्रिय कहते हैं । यह सभी के नेत्र प्रदेश में रहती है । 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+12. The organ capable of apprehending form/color alone is the eye. In all ordinary embodied beings it operates through the visual organ.
+</details>
 
 <details><summary>मूलम्</summary>
 
 १२. एवं रूपमात्रग्रहणशक्तमिन्द्रियं चक्षुः । तत् सर्वेषां नयनवृत्ति ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+The sense capable of apprehending form and color alone is the visual sense, and in ordinary beings it functions through the eyes.
+</details>
+
 </details>
 
 
@@ -176,15 +241,28 @@ title = "०४ इन्द्रिय-निरूपणम्"
 १३. गन्ध-मात्र-ग्रहण-शक्तम् इन्द्रियं घ्राणम् । नासाग्र-वृत्ति । ( गजादेः कराग्रवृत्ति )
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>शिवप्रसादः (हिं)</summary>
 
 गन्धमात्र के ग्रहण करने में समर्थ इन्द्रिय को घ्राणेन्द्रिय कहते हैं । यह इन्द्रिय नासिका के अग्रभाग में विद्यमान रहती है । हाथी आदि के सूँड के अग्रभाग में रहती है। 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+13. The organ capable of apprehending smell alone is the olfactory sense. It functions at the tip or region of the nose.
+</details>
 
 <details><summary>मूलम्</summary>
 
 १३. गन्धमात्रग्रहणशक्तमिन्द्रियं घ्राणम् । नासाग्रवृत्ति । ( गजादेः कराग्रवृत्ति )
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+13. The sense capable of apprehending smell alone is the organ of smell; it is situated in the nasal region.
+</details>
+
 </details>
 
 
@@ -193,15 +271,28 @@ title = "०४ इन्द्रिय-निरूपणम्"
 १४. रस-मात्र-ग्रहण-शक्तम् इन्द्रियं **रसनेन्द्रियम्** । जिह्वाग्र-वृत्ति।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>शिवप्रसादः (हिं)</summary>
 
 रस- मात्र के ग्रहण करने में समर्थ इन्द्रिय को रसनेन्द्रिय कहते हैं । यह इन्द्रिय जिह्वा के अग्रभाग में रहती है । 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+14. The organ capable of apprehending taste alone is the gustatory sense. It functions through the tongue.
+</details>
 
 <details><summary>मूलम्</summary>
 
 १४. रसमात्रग्रहणशक्तमिन्द्रियं रसनेन्द्रियम् । जिह्वाग्रवृत्ति।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+14. The sense capable of apprehending taste alone is the tongue or gustatory sense.
+</details>
+
 </details>
 
 
@@ -211,21 +302,33 @@ title = "०४ इन्द्रिय-निरूपणम्"
 नख-दन्त-केशादिषु प्राण-मान्द्य-तारतम्यात् स्पर्शानुपलम्भः ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>अण्णङ्गराचार्यः</summary>
 
 **'नखे'**ति । प्राणसञ्चारे मन्दे ईषत्स्पर्शग्रहः । अत्यन्तमान्द्ये च तस्य, स्पर्शाग्रहः ।  
 </details>
-
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
 स्पर्शमात्र के ग्रहण करने में समर्थ इन्द्रिय को त्वगिन्द्रिय कहते हैं । यह सम्पूर्ण शरीर में रहती है। दांत, नख तथा केश आदि में प्राण अत्यल्प मात्रा में विद्यमान रहता है, अतएव उनमें स्पर्श की प्रतीति बहुत कम होती है । 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+15. The organ capable of apprehending touch alone is the tactile sense. It extends throughout the body. In nails, teeth, hair, and similar structures touch is not distinctly apprehended because the vital function there is comparatively weak.
+</details>
 
 <details><summary>मूलम्</summary>
 
 १५. स्पर्शमात्रग्रहणशक्तमिन्द्रियं त्वगिन्द्रियम् । सर्वशरीरवृत्ति । नखदन्तकेशादिषु प्राणमान्द्यतारतम्यात् स्पर्शानुपलम्भः ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+15. The sense capable of apprehending touch alone is the tactile organ, which pervades the body. Touch is not distinctly felt in nails, teeth, hair, and the like because the vital force functions there only weakly and with varying intensity.
+</details>
+
 </details>
 
 
@@ -234,6 +337,8 @@ title = "०४ इन्द्रिय-निरूपणम्"
 १६. श्रोत्रादीन्द्रियाणाम् भौतिकत्व-प्रतिपादनम्  
 भूताप्यायितृत्वेनौपचारिकम् ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>अण्णङ्गराचार्यः</summary>
  
@@ -245,11 +350,20 @@ title = "०४ इन्द्रिय-निरूपणम्"
 श्रोत्र आदि इन्द्रियों को भौतिक इसलिए कहा जाता है कि इन्द्रियां भूतों से आप्या- यित होती हैं, अतएव उनका भौतिकत्व व्यपदेश औपचारिक हैं । 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+16. Statements that the auditory and other senses are themselves made of the gross elements are figurative; they mean that those senses are nourished or supported by the corresponding elements.
+</details>
 
 <details><summary>मूलम्</summary>
 
 १६. श्रोत्रादीन्द्रियाणाम् भौतिकत्वप्रतिपादनम् भूताप्यायितृत्वेनौपचारिकम् ।
 
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+16. When texts say that hearing and the other senses are elemental or “made of the elements,” the statement is figurative, referring to their being nourished and sustained by the corresponding gross elements.
 </details>
 
 <details><summary>वासुदेवः</summary>
@@ -261,6 +375,8 @@ title = "०४ इन्द्रिय-निरूपणम्"
 इति मोक्ष-धर्म उक्तम् । 
 </details>
 
+</details>
+
 
 [[७४]]
 
@@ -270,6 +386,8 @@ title = "०४ इन्द्रिय-निरूपणम्"
 क्वचित् संयोगः, क्वचित् संयुक्ताश्रयणम्  
 इति वृद्ध-सम्प्रदायः ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>अण्णङ्गराचार्यः</summary>
  
@@ -289,10 +407,19 @@ title = "०४ इन्द्रिय-निरूपणम्"
 यह अर्थज्ञान वृद्धों के सम्प्रदाय से प्राप्त है ।
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+17. According to the ancient tradition, the relation between a sense and its object is in some cases direct conjunction and in other cases the relation of a quality residing in a connected substratum.
+</details>
 
 <details><summary>मूलम्</summary>
 
 १७. एतेषां विषयसम्बन्धः क्वचित् संयोगः क्वचित् संयुक्ताश्रयणमिति वृद्ध-सम्प्रदायः ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+17. The ancient tradition teaches that the relation of these senses to their objects is sometimes direct conjunction and sometimes the relation of something residing in a substratum connected to the sense.
 </details>
 
 <details><summary>वासुदेवः</summary>
@@ -307,12 +434,17 @@ title = "०४ इन्द्रिय-निरूपणम्"
 तत्र वाय्वादि-चतुष्टयं यथा-योग्यं संयोग-संबन्धेन गृह्यते । स्पर्शादयस् तु संयुक्ताश्रयण-संबन्धनेति विवेकः ।
 </details>
 
+</details>
+
 ## कर्मेन्द्रियाणि
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 १८. उच्चारणादिषु अन्यतम-क्रिया-शक्तत्वं **कर्मेन्द्रिय**-सामान्य-लक्षणम् ।  
 तच् च वाक्-पाणि-पाद-पायूपस्थ भेदात् पञ्चधा ऽवस्थितम् ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
@@ -325,10 +457,21 @@ title = "०४ इन्द्रिय-निरूपणम्"
 सतरह ज्ञानेन्द्रियां ज्ञान का साधकतम हैं, उसी तरह कर्मेन्द्रियाँ तत् तत् कर्मों की साधकतम हैं । कर्मेन्द्रियों की संख्या पांच है। पाक, पाणि, पाद, पायु तथा उपस्थ ये पाँच कर्मेन्द्रियाँ हैं । 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+18. The general definition of an organ of action is an organ capable of performing an appropriate activity such as articulation. The organs of action are five: speech, hand, foot, excretion, and generation.
+</details>
 
 <details><summary>मूलम्</summary>
 
 १८. उच्चारणादिषु अन्यतमक्रियाशक्तत्वं कर्मेन्द्रियसामान्यलक्षणम् । तच्च वाक्पाणिपादपायूपस्थ भेदात् पञ्चधावस्थितम् ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+18. The general mark of a motor organ is the capacity to perform a particular action such as articulation. There are five: speech, hand, foot, organ of excretion, and generative organ.
+</details>
+
 </details>
 
 
@@ -339,15 +482,28 @@ title = "०४ इन्द्रिय-निरूपणम्"
 (मूक-)मृगादिषु अ-दृष्ट-विरहात् तद्-अभावः ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>शिवप्रसादः (हिं)</summary>
 
 वर्णों के उच्चारण की क्रिया में जो साधकतम होती है, उस इन्द्रिय को वाक् कहते । वह वागिन्द्रिय हृदय कण्ठ, जिह्वामूल, तालु, दाँत, ओष्ठ, नासिका और मूर्धा, इन आठ स्थानों में रहती है । मूक ( गूँगे आदमी ) तथा मृग आदि में के अभाव के कारण वागिन्द्रिय का अभाव होता है ।  
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+19. Speech is the organ that serves as the instrument for articulating phonemes. It functions through several bodily locations, including the chest/heart region, throat, root of the tongue, palate, teeth, lips, nose, and head or oral cavity. **[Editorial reconstruction: the source lists traditional places of articulation but is OCR-damaged.]** In animals incapable of articulate speech, the relevant karmic capacity is absent.
+</details>
 
 <details><summary>मूलम्</summary>
 
 १९. वर्णोच्चारणकरणमिन्द्रियं वाक् । सा च हृत्कण्ठजिह्वामूलतालुदन्तोष्ठनासा- मूर्द्धरूपस्थानाष्टकवृत्तिः । (मूक-)मृगादिषु अदृष्टविरहात् तदभावः ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+19. The organ that enables the articulation of letters and sounds is speech. It operates through the traditional bodily places of articulation - chest/heart, throat, root of the tongue, palate, tongue, teeth, nose, lips or upper oral region. **[Editorial reconstruction: the transcript conflates some members of the traditional list.]** In animals that lack the karmic basis for articulate speech, this function is absent.
+</details>
+
 </details>
 
 
@@ -357,20 +513,33 @@ title = "०४ इन्द्रिय-निरूपणम्"
 स च मनुष्यादीनाम् अङ्गुल्यादिवृत्तिः । वारणादीनां नासावृत्तिः ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>शिवप्रसादः (हिं)</summary>
 
 शिल्पक्रिया में साधकतम अदृष्ट आदि इन्द्रिय को पाणि कहते हैं । पाणीन्द्रिय मनुष्य आदि के अंगुलियों के अग्रभाग में रहती है। हाथी आदि की नासिका के अग्रभाग में पाणि इन्द्रिय रहती है । 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+20. The hand is the organ serving as the instrument of crafts and manipulative action. In humans it functions through the hands and fingers; in certain animals corresponding functions are performed by other bodily members such as the snout or trunk. **[Editorial reconstruction: the zoological example differs between mūlam and commentary because of OCR corruption.]** 21.
+</details>
 
 <details><summary>मूलम्</summary>
 
 २०. शिल्पादिकरणमिन्द्रियम् पाणिः । स च मनुष्यादीनाम् अङ्गुल्यादिवृत्तिः/अङ्गुल्यप्रवर्ती । वारणादीनां नासावृत्तिः ।
 </details>
 
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+20. The hand is the organ of action used for craft and manipulation. In humans it functions through the hands and fingers; in animals the corresponding manipulative organ may be another bodily member, such as a trunk or snout.
+</details>
+
 <details><summary>वासुदेवः</summary>
 
 **अङ्गुल्यादिष्टतिर् इति** । ननु तालु-पादादिभिर् अपि मौक्तिक-ग्रथन-लिपिकरणादि-शिल्प-दर्शनात् तत्राप्य् एतद्-इन्द्रिय-वृत्तिर् अङ्गीकार्येति चेत् सत्यम् । तत्रांशतो वृत्तिर् अस्त्य् एव । न हीन्द्रियाणां मिथो विरोधः । इन्द्रियान्तर-व्याप्ते देशे इन्द्रियान्तरावस्थानस्य चक्षुः - स्पर्शनादौ दर्शनात् । 
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -380,15 +549,28 @@ title = "०४ इन्द्रिय-निरूपणम्"
 भुजङ्-ग-पतङ्गादीनाम् उर-पक्षादि-वृत्तिः ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>शिवप्रसादः (हिं)</summary>
 
 चलने की क्रिया में जो इन्द्रिय साधकतम होती है, उसे पादेन्द्रिय कहते हैं । पादेन्द्रिय मनुष्यों आदि के चरणों में रहती है । यह इन्द्रिय सर्पों के उरः प्रदेश में तथा पक्षि आदि के पँख आदि में रहती है । 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+The foot is the organ serving as the instrument of locomotion. In human beings and similar creatures it functions through the feet; in snakes, birds, and others it functions through the breast, wings, or other appropriate bodily parts.
+</details>
 
 <details><summary>मूलम्</summary>
 
 २१. सञ्चरणकरणमिन्द्रियम् पादः । स च मनुष्यादीनां चरणवृत्तिः । भुजङ्ग- पतङ्गादीनामुरपक्षादिवृत्तिः ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+21. The organ of locomotion is the foot. In humans it functions through the legs and feet; in snakes, birds, and other creatures locomotion is accomplished through the breast, wings, or corresponding organs.
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -397,20 +579,33 @@ title = "०४ इन्द्रिय-निरूपणम्"
 स च तत्-तद्-अवयव-वृत्तिः +++(नाम मेहने ऽपि)+++।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>शिवप्रसादः (हिं)</summary>
 
 मलादि के त्याग में साधकतम इन्द्रिय को पायु कहते हैं । पायु इन्द्रिय तत् तत् जीवों के तत् तत् अवयवों में रहती है ।
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+22. The organ serving for the evacuation of feces and similar waste is the *pāyu*; it functions through the corresponding bodily aperture.
+</details>
 
 <details><summary>मूलम्</summary>
 
 २२. मलादित्यागकरणमिन्द्रियम् पायुः । स च तत्तदवयववृत्तिः ।
 </details>
 
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+22. The organ by which excrement and similar waste are discharged is the *pāyu*; it functions through the relevant bodily member.
+</details>
+
 <details><summary>वासुदेवः</summary>
 
 **तत् तद्-अवयवेति** । मान्थालादीनां मुखादि-वृत्तिः । तेषाम् आस्येनैव विण्-मूत्र-विसर्गात् । 
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -419,19 +614,33 @@ title = "०४ इन्द्रिय-निरूपणम्"
 स च मेहनादि-वृत्तिः।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>शिवप्रसादः (हिं)</summary>
 
 आनन्दविशेष के करने में साधकतम इन्द्रिय को उपस्थ कहते हैं । उपस्थ इन्द्रिय मनुष्यों के शिश्न आदि में रहती है ।
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+23. The organ producing a distinctive bodily pleasure is the generative organ (*upastha*); it functions through the genital apparatus.
+</details>
 
 <details><summary>मूलम्</summary>
 
 २३. आनन्दविशेषकरणमिन्द्रियम् उपस्थः । स च मेहनादिवृत्तिः।
 </details>
 
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+23. The organ producing a distinctive pleasure is the *upastha*, the generative organ.
+</details>
+
+</details>
+
 
 ## सूक्ष्मता
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 २४. एतानीन्द्रियाण्य् **अणूनि**।  
@@ -443,6 +652,8 @@ title = "०४ इन्द्रिय-निरूपणम्"
 कर्मेन्द्रियाणां शरीर-नाशान् नाश  
 इति पक्षस् तु श्रीभाष्यादि-विरोधेन हेयः ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>अण्णङ्गराचार्यः</summary>
 
@@ -487,10 +698,19 @@ title = "०४ इन्द्रिय-निरूपणम्"
 तथा लोकान्तरों से आगमन प्रतिपादित किया गया है।  
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+24. The sense-organs are atomic or subtle in extent. In entering another body, going to another world, and similar transitions, they accompany the *jīva*. At liberation they cannot proceed into the non-material realm in their material form; therefore they remain here until the cosmic dissolution, or are appropriated by beings lacking such organs. **[Editorial reconstruction: the final alternative is textually difficult, but the commentary gives this sense.]** The view that the organs of action are destroyed when the body is destroyed must be rejected because it conflicts with the *Śrībhāṣya* and related authoritative works.
+</details>
 
 <details><summary>मूलम्</summary>
 
 २४. एतानीन्द्रियाण्यणूनि। परकायप्रवेशलोकान्तरगमनादिषु च जीवेन सह गच्छन्ति। इन्द्रियाणाम् मुक्तिदशायाम् अप्राकृतदेशगमनासम्भवादिहैव यावत्प्रलयं स्थितिः । करणविधुरैरन्यैः परिग्रहो वा । कर्मेन्द्रियाणां शरीरनाशान्नाश इति पक्षस्तु श्रीभाष्यादिविरोधेन हेयः ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+24. All these senses are subtle and atomic. In such events as entering another body and traveling to another world, they accompany the individual self. When liberation occurs, these material senses cannot accompany the *jīva* into the non-material realm, and so they remain within the material order until dissolution, or may be taken up in other embodiments lacking those particular instruments. **[Editorial reconstruction: the last clause is uncertain in the source.]** The doctrine that the motor organs perish when the physical body is destroyed is contrary to the *Śrībhāṣya* and similar works and must therefore be abandoned.
 </details>
 
 <details><summary>वासुदेवः</summary>
@@ -498,11 +718,15 @@ title = "०४ इन्द्रिय-निरूपणम्"
 **अणुनीति** । अणुत्वं चैषाम् उपलब्ध्य-योग्य-परिच्छिन्न-परिमाणत्व-मात्रम् । **सह गमनम् इति** । अणुत्वाद् एवोपपद्यत इति शेषः । 'त एते सर्व एव समाः सर्वे ऽनन्ताः' (बृ० १।५।१३) इत्य् आनन्त्य-श्रुतिस् तु 'अव यो ह वैतान् अनन्तान् उपास्ते' (बृ० १।५।१३) इत्य् उपासन-विधानाद्-उपासन-फल-बाहुल्य-विषया । **इन्द्रियाणाम् इति** । ननु कर्मेन्द्रियाणां शरीरेण सहोत्पत्ति-विनाशौ । न तु शरीरान्तर-गमनम् इति चेन् न । 'प्राणम् उत्क्रामन्तं सर्वे प्राणा अनुत्क्रामन्ति' (बृ० ४।४।२) इति श्रुतेः । सर्प-शब्देन कर्मेन्द्रियाणाम् अपि संग्रहात् । विना प्रमाणं संकोचे मानाभावात् । 'यत्रास्य पुरुषस्य मृतस्याग्निं वाग् अप्येति' (बृ० ३।२।१३) इति श्रुतौ शरीर-नाशे ऽपि कर्मेन्द्रियस्यापि वाचश् चक्षुरादीन्द्रियवद् अविनाश-दर्शनाच् च । अत एव भाष्ये सप्त-गत्यधिकरणे (ब्र० सू० २।४।४) हस्तादीनां जीवेन सह गमनाभावाद् इन्द्रियत्वम् आशङ्क्य तेषाम् इन्द्रियत्वं सिद्धान्तितम् । हस्तादीनि कर्मेन्द्रियाण्य् अपि जीवेन साकं गच्छन्त्य् एव न तु विनश्यन्तीति तद्-आशयः । **इहैवेति** । मुक्त-परित्यक्तानीन्द्रियाणि केनचित् करण-रहितेन जीवेन न गृहीतानि चेत् तेषाम् इहैव जीव-संबन्धं विना ऽपि प्रलय-पर्यन्तं स्थितिः । गृहीतानि चेत् तेन साकम् एव । **भाष्य-विरोधेनेति** । इदम् अनुपदम् एवोक्तम्, 'भाष्याविरोधेन ज्ञेयः' इति पाठे यद्यपि कर्मेन्द्रियाणि जीवेन साकं न गच्छन्ति तथा ऽपि चक्षुरादीनाम् इव तेषाम् अपि जीवोपकरणत्वाविशेषाद् इन्द्रियत्वम् अस्त्य् एवेति न तद्-भाष्य-विरोध इत्य् अर्थः । अत एव वेदान्त-दीपे कर्मेन्द्रियाणि जीवेन साकं न गच्छन्तीत्य् उक्तम् । 
 </details>
 
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 २५. एतेन पुरुषेन्द्रियम्, स्त्रीन्द्रियम्, एकेन्द्रिय-वादः, त्वग्-इन्द्रियैकत्व-स्वीकार  
 इत्य्-आदि-विमत-पक्षा निरस्ताः ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
@@ -516,13 +740,25 @@ title = "०४ इन्द्रिय-निरूपणम्"
 अतएव पुरुषों की इन्द्रियों तथा स्त्रियों की भिन्नता का प्रतिपादन अनुचित है ।
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+25. The foregoing account also rejects such theories as a distinct “male sense,” a distinct “female sense,” the doctrine of only one sense, and the doctrine that the skin alone is the single sense-organ.
+</details>
+
 <details><summary>मूलम्</summary>
 
 २५. एतेन पुरुषेन्द्रियम्, स्त्रीन्द्रियम्, एकेन्द्रियवादः, त्वगिन्द्रियैकत्वस्वीकार इत्यादिविमतपक्षा निरस्ताः ।
 </details>
 
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+25. This exposition also rejects such rival positions as positing a specifically male sense, a specifically female sense, only one sense in total, or the doctrine that the tactile sense alone is the single sense-organ.
+</details>
+
 <details><summary>वासुदेवः</summary>
 
 **पुरुषेन्द्रियम् इति** । जीव-भेदेनेन्द्रिय-भेदस्यात्राविवक्षितत्वात् । तथात्वे चेन्द्रियानन्त्यस्यैव वक्तव्यत्वात् । **एकेन्द्रियेति** । ननु यथैकस्यैव मनसो वृत्ति-भेदास् तस्यैवेन्द्रियस्य पञ्च वृत्तयः । तच् चेन्द्रियम् अन्यद् वा कल्प्यं त्वग्-इन्द्रियम् एव वा ऽस्त्व् इति चेन् न । तथा सति रूपादि-प्रकाशन-शक्ति-नियमो न स्यात् । सर्वत्र शब्दाद्य्-उपलब्धि-प्रसङ्गात् ।
+</details>
+
 </details>
 

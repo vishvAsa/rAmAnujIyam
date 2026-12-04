@@ -9,6 +9,8 @@ title = "०५ स्मृत्य्-आदीनां प्रामा�
 आप्त-प्रणीता **स्मृतिः प्रमाणम्**।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>अण्णङ्गराचार्यः</summary>
 
 **आप्ते**ति । यथार्थद्रष्टृत्वे सति यथार्थं वक्तृत्वमाप्ततमत्वम् । मन्वादीनामाप्ततमत्वं 'यद्वै किञ्चिन मनुरवदत्तभेषजम्' 'स होवाच व्यासं पाराशर्यं' 'ब्रह्मवादिनो वदन्ति' इति श्रुतिसिद्धम् । कापिलादिस्मृतीनां मन्वादित्यश्रुत्यविरुद्धांशे प्रमाणत्वं तद्विरोधे त्वप्रमाणत्वं स्मृत्यनवकाशाधिकरणे (ब्र० मी०) प्रोक्तम् । तत्त्वविपर्यासादयः - परावरतत्त्वव्यत्यासवेदविरुद्धाचारादिप्रतिपादका भागा अप्रमाणमित्यर्थः ।  
@@ -29,9 +31,21 @@ title = "०५ स्मृत्य्-आदीनां प्रामा�
 इस शंका का समाधान करते हुए ग्रन्थकार कहते हैं कि सिद्धान्त में उसी स्मृति को प्रामाणिक माना जाता है, जो श्रुति के अनुकूल ही आचार, व्यवहार एवं प्रायश्चित्त आदि का प्रतिपादन करती हैं। श्रुति के विरुद्ध आचार- व्यवहार आदि का प्रतिपादन करने वाली स्मृति का प्रामाण्य सिद्धान्त में नहीं स्वीकारा जाता है ।
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+27. Smṛti authored by trustworthy persons and teaching conduct, social and legal practice, expiation, and similar matters in a way not contrary to Śruti is also a valid source of knowledge.
+</details>
+
 <details><summary>मूलम्</summary>
 
 २७. अथ श्रुत्यविरुद्धाचारव्यवहारप्रायश्चित्तादिप्रतिपादिका आप्तप्रणीता स्मृतिः प्रमाणम् ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+27. Smṛtis are also authoritative when they have been taught by trustworthy persons and set forth conduct, legal or social practice, expiations, and similar matters without contradicting Śruti.
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -42,6 +56,8 @@ title = "०५ स्मृत्य्-आदीनां प्रामा�
 मन्व्-आदिस्मृत्य्-अविरुद्धांश (अविरुद्धांशा) एव प्रमाणम् ।  
 तत्त्व-विपर्यासात् विरुद्धांशो ऽप्रमाणम् (तत्त्वविपर्यासादिविरुद्धांशा न प्रमाणम्) ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
@@ -55,15 +71,29 @@ title = "०५ स्मृत्य्-आदीनां प्रामा�
 हिरण्यगर्भ आदि भी आप्त हैं, किन्तु उनको त्रैगुण्य के अधीन होकर अतत्त्वोपदेश करते हुए भी देखा गया है । छान्दोग्योपनिषद् के आठवें प्रपाठक में हिरण्यगर्भ ही सर्वप्रथम चार्वाक मत का सूत्रपात करते हुए प्रतीत होते हैं । अतएव इनके द्वारा प्रणीत स्मृति एवं योगशास्त्र भी श्रुति से अनुकूल अंश में ही प्रामाणिक माने जाते हैं । कपिलस्मृति के प्रणेता महर्षि कपिल स्वयं भगवान् के अवतार हैं; किन्तु कपिलस्मृति का प्रामाण्य हम उसी अंश में स्वीकार करते हैं, जिस अंश में उनका मनुस्मृति से कोई विरोध नहीं है । विरोधस्थल में तो मनुस्मृति का ही प्रामाण्य स्वीकार किया जाता है । मनुस्मृति की प्रामाणिकता के समर्थन में कहा भी गया है – 'वेदेषु पौरुषं सूक्तं धर्मशास्त्रेषु मानवम् ।' अर्थात् चारों वेदों में पठित पुरुषसूक्त का जिस तरह से सर्वाधिक प्रामाण्य माना जाता है, उसी तरह से मनु- स्मृति का भी सभी स्मृतियों में प्रामाण्य स्वीकार करना चाहिए ।
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+28. Although Hiraṇyagarbha and others may be trustworthy, they can still come under the influence of the three *guṇas*. Therefore, in Smṛtis composed by them - such as texts associated with Yoga, Kapila, and others - only those portions not contrary to authoritative Smṛtis such as that of Manu are valid. Portions opposed to truth through doctrinal inversion are not valid.
+</details>
+
 <details><summary>मूलम्</summary>
 
 २८. हिरण्यगर्भादीनामाप्तत्वेऽपि तेषां गुणत्रयवश्यत्वसम्भवात् तत्कर्तृकयोगकपिलादिस्मृतीनाम् मन्वादिस्मृत्यविरुद्धांश (अविरुद्धांशा) एव प्रमाणम् । तत्त्वविपर्यासात् विरुद्धांशोऽप्रमाणम् (तत्त्वविपर्यासादिविरुद्धांशा न प्रमाणम्) ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+28. Hiraṇyagarbha and others may indeed be trustworthy, yet because they can still be affected by *sattva*, *rajas*, and *tamas*, only those portions of Smṛtis associated with Yoga, Kapila, and the like that do not contradict authoritative works such as the Manu-smṛti should be accepted as valid. Portions that conflict with such teaching and invert the truth are not authoritative.
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 २९. वेदोपबृंहण-रूपेतिहास-पुराणयोर् अपि **प्रामाण्यं** स्वतः– सिद्धम् ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>अण्णङ्गराचार्यः</summary>
 
@@ -81,9 +111,19 @@ title = "०५ स्मृत्य्-आदीनां प्रामा�
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+29. The authority of the Itihāsas and Purāṇas, which serve to amplify and elucidate the Veda, is self-established.
+</details>
+
 <details><summary>मूलम्</summary>
 
 २९. वेदोपबृंहणरूपेतिहासपुराणयोरपि प्रामाण्यं स्वतः–सिद्धम् ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+29. The validity of the Purāṇas and Itihāsas, which expand and explain the Veda, is intrinsically established.
 </details>
 
 <details><summary>वासुदेवः</summary>
@@ -98,11 +138,15 @@ title = "०५ स्मृत्य्-आदीनां प्रामा�
 उपबृंहणं नाम विदित-सकल-वेद-तदर्थानां स्व-योग-महिम-साक्षात्कृत-वेद-तत्त्वार्थानां वाक्यैः स्वावगत-वेद-वाक्यार्थ-व्यक्तीकरणम् । सकल-शाखानुगतस्य वेद-वाक्यार्थस्याल्प-भाग-श्रवणाद् दुरवगमत्वेन तेन विना निश्चयायोगाद् उपबृंहणं हि कार्यम् एवेति श्री-भाष्यकृद्भिः प्रतिपादितम् । **स्वतः सिद्धम् इति** । मूलभूत-श्रुत्य्-अनुमानाद् एवेत्य् अर्थः । 
 </details>
 
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ३०. तत्र भारत-रामायणयोः क्वचित् क्वचिद् **विरोध-भानेऽपि**  
 तत्त्वांशे वेदान्त-वाक्यवद् **अविरोधो ज्ञेयः** ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>अण्णङ्गराचार्यः</summary>
 
@@ -120,7 +164,19 @@ title = "०५ स्मृत्य्-आदीनां प्रामा�
 महाभारत और रामायण में आपाततः कहीं-कहीं विरोध की प्रतीति होती है, किन्तु तत्त्व के विषय में दोनों ग्रन्थों का ऐकमत्य है । अतएव विद्वानों को चाहिए कि उन दोनों ग्रन्थों में वे उसी तरह सामञ्जस्य स्थापित करें, [[६२]] जिस तरह आपाततः विरुद्ध प्रतीत होने वाले वेदान्त - वाक्यों में सामञ्जस्य स्थापित किया जाता है ।
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+30. Where apparent contradictions occur here and there within the *Mahābhārata* and *Rāmāyaṇa*, those portions that teach the true doctrine should be understood in a manner that preserves consistency, just as one does with Vedānta statements...
+</details>
+
 <details><summary>मूलम्</summary>
 
 ३०. तत्र भारतरामायणयोः क्वचित् क्वचिद्विरोधभानेऽपि तत्त्वांशे वेदान्तवाक्यवदविरोधो ज्ञेयः ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+30. Although here and there in the *Mahābhārata* and *Rāmāyaṇa* apparent contradictions may occur, passages that convey the true doctrinal purport should be understood as non-conflicting, in the same way as Vedānta statements are reconciled... ...the doctrinal portions that establish reality should be interpreted without contradiction, as is done with Vedānta.
+</details>
+
 </details>

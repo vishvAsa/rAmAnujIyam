@@ -10,6 +10,8 @@ title = "०६ आकाश-निरूपणम्"
 क्षीर-दध्नोर् अन्तराल-परिणामवत् +++(=कलिलवत्)+++ ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>शिवप्रसादः (हिं)</summary>
 
 अनुवाद - उसमें भी तामसाहङ्कार तथा आकाश के बीच में होने वाली अवस्था से विशिष्ट द्रव्य शब्दतन्मात्रा कहलाता है ।  
@@ -49,11 +51,22 @@ title = "०६ आकाश-निरूपणम्"
 [[७९]]
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+31. The substance in the intermediate state between tāmasa *ahaṃkāra* and space is the sound-tanmātra, just as there is an intermediate transformation between milk and curd.
+</details>
 
 <details><summary>मूलम्</summary>
 
 ३१. तत्र तामसाहङ्काराकाशयोर्मध्यमावस्थाविशिष्टं द्रव्यं शब्दतन्मात्रम् ।  
 क्षीरदनोरन्तराल( ले कलिल)परिणामवत् ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+31. Sound-tanmātra is the substance in the intermediate state between tāmasa *ahaṃkāra* and manifest space. Its relation to the two is like the intermediate stage in the transformation of milk into curd.
+</details>
+
 </details>
 
 
@@ -66,6 +79,8 @@ title = "०६ आकाश-निरूपणम्"
 “नीलं नभ” इति प्रतीतेः पञ्ची-करण-प्रक्रियया रूपवाँश् च ।  
 एतेनाकाशस्य अजन्यत्व-निरासः।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>अण्णङ्गराचार्यः</summary>
 
@@ -136,15 +151,26 @@ title = "०६ आकाश-निरूपणम्"
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+32. From that arises space. The distinctive marks of space are: while lacking touch, it serves as the substratum of the particular quality sound... ...and by nourishing the auditory sense. Space is perceptible; it has sound as its primary quality and provides room or interval for other objects. The cognition “the sky is blue” is explained by *pañcīkaraṇa*, through which space can participate in color as a mixed gross element. This rejects the view that space is unborn.
+</details>
 
 <details><summary>मूलम्</summary>
 
 ३२. तस्मादाकाशो जायते। अस्पर्शवत्त्वे सति विशिष्टशब्दाधारत्वं श्रोत्राप्यायिकत्वं च आकाशलक्षणमिति । स च प्रत्यक्षः शब्दमात्रगुणकः अवकाशहेतुः । “नीलं नभ” इति प्रतीतेः पञ्चीकरणप्रक्रियया रूपवाँश्च । एतेनाकाशस्य अजन्यत्वनिरासः।
 </details>
 
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+32. Space arises from sound-tanmātra. It is characterized by not possessing touch and by serving as the substratum of the distinctive quality sound... ...and it nourishes the auditory organ. This is space. It is perceptible, has sound as its characteristic sensible quality, and provides the intervals in which other things exist. The perception “the sky is blue” is possible because, according to the process of *pañcīkaraṇa*, gross space participates in portions of the other elements and can therefore possess color in a derivative sense. The doctrine that space is completely unborn is thereby rejected.
+</details>
+
 <details><summary>वासुदेवः</summary>
 
 **अस्पर्शवत्त्वे सतीति** । इदं पृथिव्यादाव् अतिव्याप्ति-वारणाय । काले ऽतिव्याप्ति-वारणाय विशिष्ट-शब्दाधारत्वम् इति । **प्रत्यक्ष इति** । यदोन्मीलनं चक्षुषस् तदैवा ऽऽकाशी ऽयम् इति प्रतीतेः । न च नीरूपस्य कथं चाक्षुष-प्रत्यक्ष-योग्यतेति वाच्यम् । तत्र नील-रूपस्य सत्त्वात् । किंच त्वन्-मते रूपवतो ऽपि तद्-अयोग्यत्व-प्रसङ्गः । तत्रानुभवानुसारेण योग्यता कल्प्यत इति चेत् तुल्यम् आकाशे ऽपि । नीरूपस्यापि रूपस्य प्रत्यक्षत्व-दर्शनाच् च । न च 'रूप-रूपि-रूपैकार्थ-समवेत' एतद्-अन्यतमत्वं प्रत्यक्ष-प्रयोजकम् इति वाच्यम् । समवायान्-अनङ्गीकारेण रूपैकार्थ-समवेतत्वस्यानिरूपणात् । रूपैकार्थ-संबद्धत्वं तत्त्वम् इति चेद् आकाशेऽपि पञ्चीकरण-प्रक्रियया तद् अस्त्य् एवेति बोध्यम् । **अजन्यत्व-निरास इति** । नीरूप-द्रव्यत्व-हेतुना नित्यत्व-साधने स्वरूपासिद्धिः । आकाशे नील-रूप-सत्त्वात् । निरवयवत्व-हेतुर् अपि स्वरूपासिद्ध एव । पञ्चीकरण-प्रक्रियया सावयवत्वात् । **न पृथग् इति** । ननु संयुक्त-संयोग-भूयस्त्वाल्पत्व-निबन्धने परत्वापरत्वे व्यापक-द्रव्य-योगम् अन्तरेण कथं स्याताम् इति चेन् न । आकाश-संबन्धेनैव तत्-सिद्धेः । कल्प्यमानम् अपि दिक्-तत्त्वम् उपाधि-योगेनैव परत्वापरत्वे जनयतीति तादृशोपाधि-योगेना ऽकाशस्यैव परत्वादि-सिद्धौ पर्याप्तत्वात् ।
+</details>
+
 </details>
 
 
@@ -159,12 +185,13 @@ title = "०६ आकाश-निरूपणम्"
 +++("नाभ्याँ आसीद् अन्तरिक्षम्" इतीव)+++ +अन्तरिक्षादि-सृष्टिवद् उपपद्यते ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>अण्णङ्गराचार्यः</summary>
  
 दिशस्तत्वान्तरत्वं निरस्यति **'सूर्ये'**ति । प्राच्यादिव्यवहारविषयत्वमाकाशस्यैव सूर्यपरिस्पन्दाद्युपाधिभिरिति नातिरिक्तदिक्कल्पनमित्यर्थः । परिस्पन्दः गतिभेदः । आदिपदेन सूर्यदर्शनादर्शनयोर्विवक्षा । प्रातर्यत्राकाशप्रदेशे सूर्यः सञ्चरन् प्रथमतो दृश्यते, सैव प्राची । तत्सन्निकृष्टं च मूर्तं पूर्वमित्युच्यते । सायं यत्राकाशप्रदेशे सूर्यः सञ्चरन् दृश्यते, अस्तम् - अदर्शनमुपयाति च, सैव प्रतीची । तत्सन्निकृष्टं च मूर्तं पश्चिममित्युच्यते । उदयकाले सूर्याभिमुखस्य पुंसो दक्षिणपार्श्वीयाकाशप्रदेशोऽवाची । तस्यैव वामपार्श्वीयाकाशप्रदेश उदीची, इति दिग्विभागः कार्य आकाशप्रदेशैरेव । तार्किकैरतिरिक्तं दिक्कल्पनेऽपि तस्या विभुत्वनित्यत्वैकत्वानां तैः स्वीकृतत्वादुपाधिभेदैरेव पूर्वादिकल्पना कार्या । गौरवं त्वधिकं तेषां प्रसज्यत इति भावः ।  
 नतु दिशोऽतिरिक्तत्वाभावे **'दिशः श्रोत्रा'**दिति आकाशात् पृथक्तत्सृष्टिश्रुतिः कथं घटत इत्यत्राह **'दिक्सृष्टि'**रिति । यथाऽन्तरिक्षस्याकाशत्वेऽप्यवान्तरविशेषविवक्षया पृथक् सृष्टिः श्रूयते, एवमेव दिशामपीति भावः ।
 </details>
-
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
@@ -181,9 +208,20 @@ title = "०६ आकाश-निरूपणम्"
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+33. Since usages such as east and west can be accounted for through the positions and movements of the sun and other delimiters within space, there is no need to posit direction (*dik*) as a separate substance. Scriptural statements about the creation of directions can be understood like statements about the creation of the intermediate region and similar spatial differentiations.
+</details>
 
 <details><summary>मूलम्</summary>
 
 ३३. सूर्यपरिस्पन्दादिभिराकाशस्यैव /सूर्यपरिस्पन्दयुक्ताकाशस्यैव प्राच्यादिव्यवहारोपपत्तौ दिगिति न पृथग् द्रव्यकल्पनम् । दिक्सृष्टिस्तु अन्तरिक्षादिसृष्टिवदुपपद्यते ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+33. Expressions such as east and west can be explained by spatial regions delimited through the movement and positions of the sun and other bodies. Therefore no independent substance called direction need be posited. Scriptural references to the creation of directions can be understood in the same way as the creation of the intermediate region and other differentiated spatial conditions.
+</details>
+
 </details>
 
