@@ -11,7 +11,10 @@ title = "०१ निर्वेदः"
 इति निर्विण्णो भूत्वा
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मूलम्</summary>
 
 इति निर्विण्णो भूत्वा
+</details>
 </details>

@@ -161,13 +161,12 @@ The word janmādi means creation, preservation, and destruction. The attributive
 तद्+++(→विशेष्य)+++-गुण-संविज्ञानो बहु-व्रीहिः।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विश्वास-टिप्पनी</summary>
 
 अ-तद्-गुण-संविज्ञानस् तु विशेषण-गुणम् एव वदति, यथा - लम्ब-कर्ण इति। 
 </details>
-
-
-<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 

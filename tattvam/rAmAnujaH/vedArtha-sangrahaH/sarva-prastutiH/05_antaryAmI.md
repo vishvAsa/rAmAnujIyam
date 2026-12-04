@@ -10,6 +10,8 @@ title = "०५ अन्तर्यामी"
 संसार-निर्वर्तनैक-हेतु-भूतः 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>rAghavAchAr</summary>
 
 This world, of the aforesaid nature, consisting of spiritual and physical entities, has the  supreme Spirit, as the ground of its origination, maintenance, destruction and of  the liberation of the individual from transmigratory existence. 
@@ -21,7 +23,6 @@ The Inner Ruler
 Immortal is Bhagavan Narayana who. as Purushottama, is different from all else. He is the sole cause of the origin, continuance and dissolution of the Universe of sentient and non-sentient things described above, as also of granting release from samsara. 
 </details>
 
-
 <details><summary>नीलमेघः</summary>
 
 आगे यह जिज्ञासा उठती है कि श्रुति स्मृति इतिहास और पुराणों में अन्तर्यामिस्वरूप किस प्रकार वर्णित है । उपर्युक्त जिज्ञासा को शान्त करने के लिये श्रीरामानुज स्वामी जी अन्तर्यामिस्वरूप का वर्णन करते हैं । प्रत्यक्ष आदि प्रमाणों से प्रतीत होने वाला यह प्रपञ्च चेतन और अचेतन पदार्थों से परिपूर्ण है । इस प्रपञ्च में अनन्त चेतनपदार्थ तथा प्रकृति परिणामभूत अनन्त अचेतनपदार्थ भरे रहते हैं । अन्तर्यामी श्रीभगवान् ही उपयुक्त चेतनाचेतनमय प्रपञ्च की सृष्टि स्थिति और प्रलय करते हैं अतएव वे जगत्कारण कहलाते हैं । वे जगत्कारण हैं, इतना ही नहीं, किन्तु इन बद्ध चेतनों को संसार से छुड़ाकर आनन्दमय मोक्षपद में पहुँचाने वाले भी वे ही हैं । अतएव वे मोक्षप्रद कहलाते हैं। 
@@ -31,6 +32,7 @@ Immortal is Bhagavan Narayana who. as Purushottama, is different from all else. 
 
 एवंविधचिदचिदात्मकप्रपञ्चस्योद्भवस्थितिप्रलयसंसारनिर्वर्तनैकहेतुभूतः 
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -39,6 +41,8 @@ Immortal is Bhagavan Narayana who. as Purushottama, is different from all else. 
 स्वेतर-समस्त-वस्तु-विलक्षण-स्वरूपो  
 ऽनवधिकातिशयासंख्येय-कल्याण-गुण-गणः 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>rAghavAchAr</summary>
 
@@ -55,11 +59,11 @@ His nature is different from that of all things other than Himself by virtue of 
 साथ ही सभी वस्तुओं से विलक्षण भी हैं । श्रीभगवान् से व्यतिरिक्त जितने पदार्थ हैं उन सबसे श्रीभगवान् अत्यन्त विलक्षण हैं । जगत् में जितने जड़पदार्थ हैं, उनमें विकार इत्यादि दोष रहते हैं, इस जगत् में जितने चेतन हैं उनमें दुःख इत्यादि दोष रहते हैं । श्रीभगवान् एक ही ऐसे पदार्थ हैं जो सभी दोषों से सदा रहित रहते हैं, तथा आश्रितों के  [[१८]]  सभी दोषों को दूर करते रहते हैं । इस दृष्टि से श्रीभगवान् सर्वपदार्थों से विलक्षण सिद्ध होते हैं। किंच, श्रीभगवान् अनन्त आनन्द के भण्डार होते हुये आश्रितों को अपार आनन्द देने वाले हैं। इस दृष्टि से भी श्रीभगवान् सर्वविलक्षण सिद्ध होते हैं । अनन्त ज्ञानानन्द ही श्रीभगवान् का स्वरूप है। किंच, श्रीभगवान् में ऐसे २ कल्याणगुण विद्यमान हैं जिनसे श्रीभगवान् का उपास्यत्व एवं प्राप्यत्व सिद्ध होता है । वे सभी गुण जगत् का कल्याण करने वाले हैं । अतएव कल्याणगुण कहलाते हैं । वे गुण असंख्य हैं, तथा श्रीभगवान् में वे पराकाष्ठा में पहुँचे हुये हैं । 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 समस्तहेयप्रत्यनीकानन्तकल्याणतया च स्वेतरसमस्तवस्तुविलक्षणस्वरूपो 
 ऽनवधिकातिशयासंख्येयकल्याणगुणगणः 
+</details>
 </details>
 
 
@@ -73,6 +77,8 @@ His nature is different from that of all things other than Himself by virtue of 
 इत्य् अन्तर्यामि--स्व-रूपम् । 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>rAghavAchAr</summary>
 
 He is Bhagavan Narayana, the highest Spirit.  He is presented by the entire Vedanta, through variations of terminology as the ‘Soul of  all’, ‘Highest Brahman’, ‘Highest Light’, ‘Highest Reality’, ‘Highest Self’ and ‘Being’.  Such is the nature of the inner Controller. 
@@ -82,7 +88,7 @@ He is Bhagavan Narayana, the highest Spirit.  He is presented by the entire Veda
 
 He is referred to in all the Upanishads in varied terms like sarvatma (the Universal Soul), Parabrahman (the Supreme Brahman), Parajyotis (the Supreme Light or Splendour), Paratattva (the Supreme Truth), Paramatma (tho Supreme Spirit) and Sat (Reality). 
 </details>
- 
+
 <details><summary>नीलमेघः</summary>
 
 अन्तर्यामी श्रीभगवान् सम्पूर्ण उपनिषदों का प्रधान प्रतिपाद्य अर्थ हैं । उपनिषदों में विभिन्न शब्दों से इनका वर्णन पाया जाता है । उनमें कई साधारण शब्द हैं, तथा कई विशेष शब्द हैं । "सर्वात्मा, परब्रह्म परज्योतिः, परतत्त्व परमात्मा, सत्" इत्यादि शब्द साधारण शब्द हैं । ये शब्द प्रकरण आदि के अनुसार श्रीभगवान् के प्रतिपादक होते हुये भी दूसरे अर्थों को बतलाने में भी क्षमता रखते हैं । अतएव ये शब्द साधारण शब्द माने जाते हैं । “भगवान् नारायण और पुरुषोत्तम” इत्यादि विशेष शब्द हैं । ये शब्द एकमात्र श्रीभगवान् के वाचक हैं । अतएव ये शब्द विशेष शब्द माने जाते हैं । उपनिषदों में उपरिनिर्दिष्ट सामान्य शब्द एवं विशेष शब्दों से श्रीभगवान् ही प्रतिपादित है ।  
@@ -97,10 +103,10 @@ He is referred to in all the Upanishads in varied terms like sarvatma (the Unive
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 सर्वात्मपरब्रह्मपरज्योतिःपरतत्त्वपरमात्मसदादिशब्दभेदैर् निखिलवेदान्तवेद्यो भगवान् नारायणः पुरुषोत्तम इत्य् अन्तर्यामिस्वरूपम् । 
+</details>
 </details>
 
 
@@ -113,6 +119,8 @@ He is referred to in all the Upanishads in varied terms like sarvatma (the Unive
 तत्-सामानाधिकरण्येन च  
 **प्रतिपादयन्ति** ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>rAghavAchAr</summary>
 
@@ -164,8 +172,8 @@ Ramanuja argues thus: When we say 'Svetaketu', we refer not only to the bodily f
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 अस्य च वैभवप्रतिपादनपराः श्रुतयः स्वेतरसमस्तचिदचिद्वस्तुजातान्तरात्मतया निखिलनियमनं तच्छक्तितदंशतद्विभूतितद्रूपतच्छरीरतत्तनुप्रभृतिभिः शब्दैस् तत्सामानाधिकरण्येन च प्रतिपादयन्ति ।
+</details>
 </details>

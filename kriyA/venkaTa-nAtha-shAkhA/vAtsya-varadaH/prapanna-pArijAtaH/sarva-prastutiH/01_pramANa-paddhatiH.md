@@ -3,12 +3,15 @@ title = "०१ प्रमाण-पद्धतिः"
 
 +++
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 CHAPTER. I. 
 ON THE AUTHORITIES FOR PRAPATTI. 
 
 The author of this work quotes chiefly from the following authorities: The Vedas; Smritis especially Manu; Mahabharata of Vyasa; Vishnupurana of Parasara and Vishnudharma of Saunaka; Sri-Bhagavata and occasionally Varahapurana and largely the Sastra, that is, the Pancharatra-Agama. 
+</details>
 </details>
 
 
@@ -19,6 +22,8 @@ The author of this work quotes chiefly from the following authorities: The Vedas
 न्यासाख्या स-प्रयोगा ऽसौ(हि)  
 "वसुरण्ये"ति मन्त्रतः ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>English</summary>
 
@@ -34,11 +39,11 @@ story.
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 (7) प्रपत्तिस्तैतिरीयाणां वेदे तावत् (1) विधीयते ।  
 न्यासाख्या सप्रयोगाऽसौ(हि) वसुरण्येति मन्त्रतः ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -53,11 +58,12 @@ story.
 एवं ब्रह्म गुणैः स्तुतम् ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 5.-6. There it is said that the Supreme Brahman, who is the fit object of meditation, who is the cause of all, who is all-pervading and is the Creator of all, is Himself worthy to be sought after-the Brahman whose glory is sung thus- "Thou art (now) the giver of night to the sun &c., as in the previous cycle; Thou art brilliant and beautiful like precious gems." 
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -65,6 +71,7 @@ story.
 प्रपत्तव्यं तथैवेति विभुर्विश्वसृगित्यपि।  
 सूर्यादीनां यथापूर्व तेजःकल्पयिताऽपिच ।  
 वसुवत् रमणीयोऽसीत्येवं ब्रह्म गुणैः स्तुतम् ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -75,16 +82,18 @@ story.
 अनेन द्वय-(/आम्नाय)-रूपिणा ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 7. Making jivatman the oblation, one shall sacrifice him in the glorious fire of the Brahman whose body he is, repeating the (mantra) Om' which is the essence of the Vedas. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 (9) जीवात्मानं हविः कृत्वा तच्छरीरे महीयसि ॥  
 ब्रह्माग्नौ जुहुयादोमित्यनेन द्वय (नाम्नाय) रूपिणा ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -96,11 +105,12 @@ story.
 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 8. Thus the application of Prapatti is declared in the sacred texts to assume the form of Pranav (the sacred syllable Om); where it is represented as a sacrifice in the body of those that know it accordingly. 
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -109,6 +119,7 @@ story.
 (10) तस्यैवं विदुषो यज्ञः  
 शरीरे तत्र कल्पितः।  
 
+</details>
 </details>
 
 
@@ -121,11 +132,12 @@ story.
 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 9. Of the various penances therein mentioned Prapatti otherwise known as Nyasa is stated as the highest. Dvaya is considered in Kathavalli as the significant mantra of Prapatti. 
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -133,6 +145,7 @@ story.
 न्यासाख्याम् आहुरुत्तमाम् ।  
 (11) आम्नातं (2) कठवल्लीषु प्रपत्तेर्वाचकं द्वयम् ॥ (13)  
 
+</details>
 </details>
 
 
@@ -148,12 +161,13 @@ story.
 मुमुक्षुः **शरणं व्रजेत्**॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 10. The Svetasvatara-Samhita Upanishad is cited as a [[21]] highly favourable authority. This Upanishad in speaking about the course of practice also says as follows: 
 11. In order to obtain the knowledge of the self, one who is desirous of salvation should take refuge with Him who at the beginning created Brahma and taught him the Srutis. 
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -161,6 +175,7 @@ story.
 प्राह चोपनिषत् न्यासे यथाऽनुष्ठानदर्शिनी-  
 ब्रह्माणं विदधात्यग्रे यस्तस्मै दिशति श्रुतीः ।  
 आत्मज्ञानप्रकाशं तं मुमुक्षुः शरणं व्रजेत्॥'
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -175,6 +190,8 @@ story.
 **शक्रायेयं प्रपञ्चिता** ॥ (17)  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 12.-18. “A refugee is not forsaken even though he deserves to be killed." Many soriptural passages like this are also authorities on the subject. And in the Sri-sastra (or the Pancharatra Āgama), the Bhagavar (Vishnu) has taught Brahma the Mantra called Dvaya,† beginning with the words Srimannarayana.' In that same way it has been explained by Lakshmi to Indra in the Lakshmi-Tantra. 
@@ -185,13 +202,13 @@ name.
 Dvaya: The sacred mantra of Prapatti. The word signifies "two-fold,' being a combination of two mantras, the mula-mantra and another. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 (13) अपि वध्यं प्रपन्नं न प्रयच्छन्त्येवमादिकाः ।  
 बहवः (4) श्रुतयो मानम् (5) श्रीशास्त्रे भगवानपि ।  
 श्रीमन्नारायणेत्यादि ब्रह्मणे द्वयमुक्तवान् ।  
 (14) लक्ष्मीतन्त्रे (6) कमलया शक्रायेयं प्रपञ्चिता ॥ (17)  
+</details>
 </details>
 
 
@@ -204,16 +221,18 @@ Dvaya: The sacred mantra of Prapatti. The word signifies "two-fold,' being a com
 सर्वोपायानपेक्षिणीम्-  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 14. So also the Sanatkumara-Sambilad mentions with respect that Irapatti yields the fruits of all desires and is independent of all other means. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 (15) तथा सनत्कुमारस्य (7) संहिता वक्ति सादरम् ।  
 पपत्तिं सर्वफलदां सर्वोपायानपेक्षिणीम्-  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -224,16 +243,18 @@ Dvaya: The sacred mantra of Prapatti. The word signifies "two-fold,' being a com
 सर्व-काम-फल-प्रदा ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 15. "Thus in no case does Prapatti stand in need of other means. It yields (of itself) the fruits of all desires to all persons, in all places, and at all times." 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 " प्रपत्तेः क्वचिदप्येवं परापेक्षा न विद्यते ।  
 सा हि सर्वत्र सर्वेषां सर्वकामफलप्रदा ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -250,6 +271,8 @@ Dvaya: The sacred mantra of Prapatti. The word signifies "two-fold,' being a com
 प्रपत्तिः **प्रच्युता भवेत्** ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 16.-17. It severs one's bondage of Sumsāra when it is uttered even once by that one.  
@@ -257,13 +280,13 @@ Dvaya: The sacred mantra of Prapatti. The word signifies "two-fold,' being a com
 As the tie of the missile of Brahma, even though it be unfailing, was snapped at once owing to the distrust of the Rakshasas (in its power) to bind Hanuman, so Prapatti becomes ineffectual from the faithlessness of men, 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 सकृदुच्चारिता येन, तस्य संसारनाशिनी (तारिणी)।  
 राक्षसानामविसम्भात् आञ्जनेयस्य बन्धने।  
 यथा विगलिता सद्यस्त्वमोघाऽप्यस्त्रबन्धना।  
 तथा पुंसामविसम्भात् प्रपत्तिः प्रच्युता भवेत् ॥  
+</details>
 </details>
 
 
@@ -278,13 +301,12 @@ As the tie of the missile of Brahma, even though it be unfailing, was snapped at
 विमुक्तिं प्रणवो यथा ।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 18. Therefore it will give freedom (mükti) to those that repose trust in it. Either in association with other means or by itself Prapatti accomplishes the freedom of those that are desirous of salvation in the same way as Pranava. 
 </details>
-
-
-
 
 <details><summary>मूलम्</summary>
 
@@ -292,6 +314,7 @@ As the tie of the missile of Brahma, even though it be unfailing, was snapped at
 (16) साधनान्तरयुक्ता वा प्रपत्तिः स्वयमेव का।  
 साधयेन्मुक्तिकामानां विमुक्तिं प्रणवो यथा ।  
 
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -304,6 +327,8 @@ As the tie of the missile of Brahma, even though it be unfailing, was snapped at
 साम्प्रतं सार्व-लौकिकम् ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 19-20. The Bhagavan (Vishnu) has clearly said to the attentive Vishvaksena as follows:- 
@@ -311,12 +336,12 @@ It is difficult to practise other means; there is in consequence the danger of l
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 (17) यथाऽऽह (8) भगवान् व्यक्तं विष्वक्सेनाय शृण्वते-  
 " इतरोपायदौष्कर्यात् अधिकारादिहानितः ।  
 उपायमिह वक्ष्यामि साम्प्रतं सार्वलौकिकम् ॥
+</details>
 </details>
 
 
@@ -332,11 +357,12 @@ It is difficult to practise other means; there is in consequence the danger of l
 नृणां काल-स्व-भावतः ॥ (26)
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 21.-22. On account of the evil influence of time,on account of the unsteady nature of the human mind, on account of the attachment of the senses to their objects, on account of indulgence in forbidden acts, and on secount of not doing what is ordained to be done, and on account of the (adverse) nature of the time during which men live,(on account of all these causes), it is not possible to conquer, leader of hosts! the senses and the sensual objects. 
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -344,6 +370,7 @@ It is difficult to practise other means; there is in consequence the danger of l
 विषयेन्द्रियसंयोगात् निषिद्धकरणादपि ।  
 विहिताकरणान्नापि जेतुं शक्यं गणाधिप ।  
 इन्द्रियाणीन्द्रियार्थाश्च नृणां कालस्वभावतः ॥ (26)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -356,6 +383,8 @@ It is difficult to practise other means; there is in consequence the danger of l
 कस्यचिद् **विद्यते न** च ।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 23. Therefore, O great sage! All persons are not qualified for Karmayoga; because such (a qualification) is found to be non-existent in the ease of all the prescribed duties. 
@@ -365,12 +394,12 @@ It is difficult to practise other means; there is in consequence the danger of l
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 तस्मान्न कर्मयोगेऽस्मिन् अधिकारो हि विद्यते ।  
 विहितेषु च सर्वेषु तदभावान्महामते !।  
 ज्ञानयोगेऽप्यभिरतिः (धिकृतिः) कस्यचिद्विद्यते न च ।  
+</details>
 </details>
 
 
@@ -383,6 +412,8 @@ It is difficult to practise other means; there is in consequence the danger of l
 ऐकान्त्याच् **छरणं व्रजेत्** ।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 In the absence of such (an interest) neither affection (priti)† nor higher love (bhaktı)‡ for Me arises in men. 
@@ -393,11 +424,11 @@ In the absence of such (an interest) neither affection (priti)† nor higher lov
 + Love towards equals is priti; and love towards superiors is bhakti. Bhakti when felt for God is lore transcendental, just as reason transcendental becomes faith. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 तदभावान्मयि प्रीतिर्न च भक्तिश्च जायते ।  
 तस्मान्मत्पादयुगलम् ऐकान्त्याच्छरणं व्रजेत् ।  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -408,16 +439,18 @@ In the absence of such (an interest) neither affection (priti)† nor higher lov
 मां **प्रपन्नो विमुच्यते** ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 26. Considering well the bad lot that has befallen him and (considering also) My (attractive) qualities, he who resorts to Me with the full consciousness of My being the only means is freed for ever. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 आत्मनो दुर्दशापत्तिं विमृश्य च गुणान्मम ।  
 मदेकोपायसंवित्तिः मां प्रपन्नो विमुच्यते ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -430,11 +463,12 @@ In the absence of such (an interest) neither affection (priti)† nor higher lov
 **षड्-विधा शरणागतिः**  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 27-28. Resolution to observe conformity (to His will), absence of opposition (to it), faith that He will protect, and solicitation for His protection, resignation of one's self (to Him) (atmanikshepa) and the feeling of helplessnessthese are the six kinds of Saremagati (i. e. refuge seeking). 
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -442,6 +476,7 @@ In the absence of such (an interest) neither affection (priti)† nor higher lov
 रक्षिष्यतीति विश्वासो गोप्तृत्ववरणं तथा ।  
 आत्मनिक्षेपकार्पण्ये षड्विधा शरणागतिः  
 
+</details>
 </details>
 
 
@@ -455,17 +490,19 @@ In the absence of such (an interest) neither affection (priti)† nor higher lov
 कृतकृत्यो भविष्यति ।"  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 29. By means of this Prapatti let a man, led by the feeling that he has no other course, seek refuge with Me, knowing Me to be Madhava (the Lord of Lakshmi). Thus resting in Me he gains the fulfilment of the object of his pursuit. 
 </details>
-
 
 <details><summary>मूलम्</summary>
 
 अनया च प्रपत्त्यैवमाकिञ्चन्यैकपूर्वकम् ।  
 मां माधव इति ज्ञात्वा मां गच्छेच्छरणं नरः ।  
 एवं हि शरणं गच्छन् कृतकृत्यो भविष्यति ।"  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -479,6 +516,8 @@ In the absence of such (an interest) neither affection (priti)† nor higher lov
 **ददाम्य्**, एतद् व्रतं मम ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 SO. The Bhagavan (Vishnu) has thus declared in the Ramayana and in the Mahabharata : 
@@ -487,12 +526,12 @@ SO. The Bhagavan (Vishnu) has thus declared in the Ramayana and in the Mahabhara
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 (18) रामायणे च (9) भगवान् भारते च(10) यथोक्तवान्  
 "सकृदेव प्रपन्नाय तवास्मीति च याचते।  
 अभयं सर्वभूतेम्यो ददाम्येतद् व्रतं मम ॥
+</details>
 </details>
 
 
@@ -504,6 +543,8 @@ SO. The Bhagavan (Vishnu) has thus declared in the Ramayana and in the Mahabhara
 **मोक्षयिष्यामि** मा शुचः ॥ "(35)
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 31. (4 
@@ -511,11 +552,11 @@ Forsaking all rites (dharmas) come to Me alone for shelter; I shall liberate the
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 “सर्वधर्मान् परित्यज्य मामेकं शरणं व्रज ।  
 अहं त्वा सर्वपापेभ्यो **मोक्षषिष्यामि** मा शुचः ॥ "(35)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -526,16 +567,18 @@ Forsaking all rites (dharmas) come to Me alone for shelter; I shall liberate the
 पुराणे वैष्णवे तथा -  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 32. Parasara, who came to know of the truth regarding the Deity through the boon of Vasishtha, has also said in the Vishnupurāna thus. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 (19) वरदानात् वसिष्ठस्य देवतापारमार्थ्यवित्।  
 पराशरः (11) प्रणिजगौ पुराणे वैष्णवे तथा -  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -546,16 +589,18 @@ Forsaking all rites (dharmas) come to Me alone for shelter; I shall liberate the
 अ-शेषाघ-नाशनम् ॥"
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 33. "So long as a man does not take refuge with Thee, the Destroyer of all sins, so long does he find afflic tion and desire, delusion and misery.". 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 " तावदार्तिस्तथा वाञ्छा तावन्मोहः तथाऽसुखम् ।  
 यावन्न याति शरणं त्वामशेषाघनाशनम् ॥"
+</details>
 </details>
 
 
@@ -567,16 +612,18 @@ Forsaking all rites (dharmas) come to Me alone for shelter; I shall liberate the
 ये वै **त्यज** +++(यम-)+++भट! दूरतरेण तान् अपापान् ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 34. Lo, mirmidon! (bhata) keep further away from those sinless beings who say "O Lotus-eyed Vasudeva, Vishnu (the Pervader of the universe), the supporter of the earth, the unchangeable One, the bearer of the conch and the disc, Do Thou be our refuge!" 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 कमलनयन वासुदेव विष्णो धरणिधराच्युत शङ्खचक्रपाणे ।  
 भव शरणमितीरयन्ति ये वै त्यज भट दूरतरेण तान् अपापान् ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -587,17 +634,19 @@ Forsaking all rites (dharmas) come to Me alone for shelter; I shall liberate the
 **ब्रुवन्** वर्णाश्रम क्रियाः-  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 35. While stating the duties of caste and of the orders of life the sage Mann has also referred to the glory of Sannyasa (self-surrender) under the heading "The worship of Nārāyaṇa." 
 </details>
-
 
 <details><summary>मूलम्</summary>
 
 (20) मनुरप्याह (12) भगवान् गूढं सन्यासवैभवम् ।  
 अर्चा नारायणस्येति ब्रुवन् वर्णाश्रम क्रियाः-  
 
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -608,17 +657,19 @@ Forsaking all rites (dharmas) come to Me alone for shelter; I shall liberate the
 मा गङ्गां **मा** कुरून् **गमः।**" (40)+++(5)+++  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 36. "If thou hast no dispute with that Being who lives in thine own heart, who is the Yama, the controller of the senses from within, who dwells in the Vivasvan, the sun, who is the Raja, the Ruler, go not to the Ganges; go not to Kurukshetra." 
 </details>
-
 
 <details><summary>मूलम्</summary>
 
 " यमो वैवस्वतो राजा यस्तवैष हृदि स्थितः ।  
 तेन चेदविवादस्ते मा गङ्गां मा कुरून् गमः।" (40)  
 
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -631,17 +682,19 @@ Forsaking all rites (dharmas) come to Me alone for shelter; I shall liberate the
 मृत्युमृत्योर् **हृदि स्थितिः** ।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 37-38. 'Dwelling in the heart' does not prominently pertain to Yama, the lord of the Southern quarter, but to Him, the Ruler of all beings Who having entered inside, controlls them all, who is hidden even in the soul (atman), and is death even unto the God of death; 
 </details>
-
 
 <details><summary>मूलम्</summary>
 
 (21) दक्षिणाशापतेरत्र न मुख्या हृदयस्थितिः ।  
 अन्तः प्रविष्टः शास्ता यो जनानाम् यमयत्यपि ।  
 आत्मानमन्तरः तस्य मृत्युमृत्योः हृदि स्थितिः ।  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -652,17 +705,19 @@ Forsaking all rites (dharmas) come to Me alone for shelter; I shall liberate the
 पादयोर् आत्मनो ऽर्पणम् । ।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 Hence "ho abides in the heart"; and to have "no dispute with Him" who is the Supreme Ruler of all and lives in the disc of the Sun, is to offer one's self to His feet. 
 </details>
-
 
 <details><summary>मूलम्</summary>
 
 तेन सर्वाधिराजेन विवस्वद्बिम्बवर्तिना।  
 अविवादस्तु तस्यैव पादयोरात्मनोऽर्पणम् । ।  
 
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -673,6 +728,8 @@ Hence "ho abides in the heart"; and to have "no dispute with Him" who is the Sup
 चोरेणात्मापहारिणा।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 39. 
@@ -680,11 +737,11 @@ Hence "ho abides in the heart"; and to have "no dispute with Him" who is the Sup
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 " योऽन्यथा सन्तमात्मानमन्यथा प्रतिपद्यते।  
 किं तेन न कृतं पापं चोरेणात्मापहारिणा।  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -695,17 +752,19 @@ Hence "ho abides in the heart"; and to have "no dispute with Him" who is the Sup
 तीर्थादिस् तैर् **विशुद्ध्यति** ।  +++(5)+++
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 40 Therefore, even the tirthas (holy objects) &c., are made pure by those who have taken refugo with the Lord who is the Ruler of all and abides in the heart of all. 
 </details>
-
 
 <details><summary>मूलम्</summary>
 
 तस्मात् सर्वनियन्तारं सर्वेषां च हृदि स्थितम् ।  
 भगवन्तं प्रपन्ना ये तीर्थादिस्तैर्विशुद्ध्यति ।  
 
+</details>
 </details>
 
 
@@ -719,6 +778,8 @@ Hence "ho abides in the heart"; and to have "no dispute with Him" who is the Sup
 विष्णु-भक्ति-परं मनः "  +++(5)+++
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 41. This idea has been expressed in diverse ways by Saunaka and other great sages:--- 
@@ -726,12 +787,12 @@ Hence "ho abides in the heart"; and to have "no dispute with Him" who is the Sup
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 (22) अर्थोऽयं बहुशः प्रोक्तः शौनकाद्यैर्महर्षिभिः  
 तावद्गच्छेत्तु तीर्थानि सरितश्च सरांसि च ।  
 यावन्नाभूच्च भूपाल ! विष्णुभक्तिपरं मनः "  
+</details>
 </details>
 
 
@@ -744,17 +805,19 @@ Hence "ho abides in the heart"; and to have "no dispute with Him" who is the Sup
 (भागवते)  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 42. "O mighty ruler! devotees like thee, who have themselves become sacred, sanctify the tirthas through the Mace-bearer (God) residing within them." 
 </details>
-
 
 <details><summary>मूलम्</summary>
 
 " भवद्विधा भागवताः तीर्थभूताः स्वयं प्रभो!  
 तीर्थीकुर्वन्ति तीर्थानि स्वान्तःस्थेन गदाभृता "(भागवते)  
 
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -765,17 +828,19 @@ Hence "ho abides in the heart"; and to have "no dispute with Him" who is the Sup
 विष्णु-धर्मे (14) च भारते  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 43. This much of authority for Prapatti is enough. Saunaka and Vyāsa have (respectively) declared thus in the Vishnudharma and the Bhārata:- 
 </details>
-
 
 <details><summary>मूलम्</summary>
 
 प्रमाणमियदेवालं प्रपत्तेः व्यासशौनकौ।  
 प्रोक्तवन्तौ यथा (13) श्रीमद्विष्णुधर्मे (14) च भारते  
 
+</details>
 </details>
 
 
@@ -787,16 +852,18 @@ Hence "ho abides in the heart"; and to have "no dispute with Him" who is the Sup
 सञ्चिन्त्य शरणं व्रज ।"  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 44. "Thou hast uselessly passed through a succession of many births. Considering well any one of them, resort to refuge-seeking." 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 " वृथैव भवतो याता भूयसी जन्मसन्ततिः ।  
 तस्यामन्यतमं जन्म सञ्चिन्त्य शरणं व्रज ।"  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -807,16 +874,18 @@ Hence "ho abides in the heart"; and to have "no dispute with Him" who is the Sup
 नारायणपरो भव ।” (वि.ध. 66-72)  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 45. "O Bharata! thou who art afraid of sins, resigning every other undertaking, become, with all thy heart, devoted to Narayana.” 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 "अथ पातकभीतस्त्वं सर्वभावेन भारत !  
 विमुक्तान्यसमारम्भो नारायणपरो भव ।” (वि.ध. 66-72)  
+</details>
 </details>
 
 
@@ -827,9 +896,12 @@ Hence "ho abides in the heart"; and to have "no dispute with Him" who is the Sup
 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मूलम्</summary>
 
 इति श्री गुरुवरवात्स्यवरदार्यविरचिते प्रपन्नपारिजाते  
 प्रमाणपद्धतिः प्रथमा ॥ श्लोकसङ्ख्या. 50.
 
+</details>
 </details>

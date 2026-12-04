@@ -11,6 +11,8 @@ title = "०६ नित्य-विभूति-निरूपणम्"
 तत् पुनः स्व-प्रकाशता ॥ ६.१॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
 काल-निरूपणानन्तरं क्रमप्-राप्तं शुद्ध-सत्त्वं निरूप्यते ।  
@@ -58,11 +60,11 @@ title = "०६ नित्य-विभूति-निरूपणम्"
 1. Ajadatva (Being other than Jada or inert) is the common characteristic of S'uddhasattva (The substance of pure Sattvaguna), Dharmabhutajñāna (Attributive knowledge), Jiva and Iśvara. Ajaḍatva is nothing but Svayamprakaśatā (Self-luminosity). 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 शुद्धसत्त्वे धर्मभूतज्ञानजीवेश्वरेषु च ।  
 अजडत्वं भवेल्लक्ष्म तत्पुनः स्वप्रकाशता ॥ ६.१॥
+</details>
 </details>
 
 
@@ -75,6 +77,8 @@ title = "०६ नित्य-विभूति-निरूपणम्"
 परस्मै भासमानत्वं  
 **पराक्त्वम्** इति गद्यते ॥ ६.२॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -100,6 +104,7 @@ title = "०६ नित्य-विभूति-निरूपणम्"
 
 मनुगद्यते B. कथ्यते C.
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -109,6 +114,8 @@ title = "०६ नित्य-विभूति-निरूपणम्"
 परिच्छिन्नम् अधो-देशे  
 ऽनन्तम् ऊर्ध्वप्रदेशतः ॥ ६.३॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -125,6 +132,7 @@ title = "०६ नित्य-विभूति-निरूपणम्"
 सत्त्वैकमूर्तिको देशः शुद्धसत्त्वमचेतनम्।  
 परिच्छिन्नमघो देशेऽनन्तमूर्ध्वप्रदेशतः ॥ ६.३॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -133,6 +141,8 @@ title = "०६ नित्य-विभूति-निरूपणम्"
 विष्णोर् नित्य-विभूतिः स्यान्  
 नित्यम् आनन्द-रूपिणी ॥ ६.४॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -171,11 +181,11 @@ title = "०६ नित्य-विभूति-निरूपणम्"
 4. This kind of substance is formed with divine elements described in the hymns of Pañcopanisad. This is the Eternal Wealth of the Lord Visņu and is in the form of Ananda ( Bliss). 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 स्वयम् प्रकाशरूपेयं पञ्चोपनिषदात्मिका ।  
 विष्णोर्नित्यविभूतिः स्यान्नित्यमानन्दरूपिणी ॥ ६.४॥
+</details>
 </details>
 
 
@@ -187,6 +197,8 @@ title = "०६ नित्य-विभूति-निरूपणम्"
 भोग-स्थानमयी मता ॥ ६.५॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
 सेयं विभूतिरिति ; नित्यविभूतिरित्यर्थः । तस्या विविधरूपतामाह- भोग्येति ; भोगकर्मभोगसाधनभोगाधिकरण देशमयीत्यर्थः । मतेति; प्रामाणिक- ग्रन्थेष्वित्यर्थः । 
@@ -197,11 +209,11 @@ title = "०६ नित्य-विभूति-निरूपणम्"
 5. This eternal substance is considered to have assumed different forms of the objects of enjoyment, the means of enjoyment and the places of enjoyment of the Lord Iśvara, the Nityas (Eternal souls) and Muktas (Released souls ). 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 सेयं विभूतिरीशस्य नित्यमुक्तात्मनामपि ।  
 भोग्यभोगोपकरणभोगस्थानमयी मता ॥ ६.५॥
+</details>
 </details>
 
 
@@ -212,6 +224,8 @@ title = "०६ नित्य-विभूति-निरूपणम्"
 **भोग-स्थानं** तु माणिक्य-  
 गोपुरादिकम् उच्यते ॥ ६.६॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -236,6 +250,7 @@ title = "०६ नित्य-विभूति-निरूपणम्"
 भोग्यमीश्वरदेहादि द्वितीयं चन्दनादिकम् ।  
 भोगस्थानं तु माणिक्यगोपुरादिकमुच्यते ॥ ६.६॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -244,6 +259,8 @@ title = "०६ नित्य-विभूति-निरूपणम्"
 मुक्तानां तु शरीरादिस्  
 तत्-सङ्कल्प-कृतो मतः ॥ ६.७॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -259,11 +276,11 @@ title = "०६ नित्य-विभूति-निरूपणम्"
 But those of Muktas are brought about by His (Lord's) Saṁkalpa (Will).
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 देहा ईश्वरनित्यानां नित्येच्छाकल्पिता हरेः ।  
 मुक्तानां तु शरीरादिस्तत्सङ्कल्पकृतो मतः ॥ ६.७॥
+</details>
 </details>
 
 
@@ -272,6 +289,8 @@ But those of Muktas are brought about by His (Lord's) Saṁkalpa (Will).
 श्रीपतेर् व्यूह-विभवार्चावतारतया सतः ।  
 अ-प्राकृत-शरीराणि प्रतिष्ठानन्तरं हरेः …॥ ६.८॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -304,11 +323,11 @@ But those of Muktas are brought about by His (Lord's) Saṁkalpa (Will).
 ८ 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 श्रीपतेर्व्यूहविभवार्चावतारतया सतः ।  
 अप्राकृतशरीराणि प्रतिष्ठानन्तरं हरेः ॥ ६.८॥
+</details>
 </details>
 
 
@@ -321,6 +340,8 @@ But those of Muktas are brought about by His (Lord's) Saṁkalpa (Will).
 तच् च प्रकटनं तस्य  
 **सङ्कल्पाधीनम्** ईर्यते ॥ ६.९॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -350,11 +371,11 @@ But those of Muktas are brought about by His (Lord's) Saṁkalpa (Will).
 This state of thing happens only on His divine Will (Samkalpa). 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 प्रसादोन्मुखतापत्तौ प्रकटानि भवन्ति हि ।  
 तच्च प्रकटनं तस्य सङ्कल्पाधीनमीर्यते ॥ ६.९॥
+</details>
 </details>
 
 
@@ -368,6 +389,8 @@ This state of thing happens only on His divine Will (Samkalpa).
 दृष्टत्वात् तस्य भूयसा ॥ ६.१०॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
 ननु भगवदर्चामूर्तेर प्राकृतत्वे कथमस्याः प्राकृतलोकावतारः ? कथं वा प्राकृतैर्द्रव्यैः संसर्ग इत्याशङ्क्य समाधत्ते - प्राकृतेति । प्राकृताप्राकृतलोकयो- रुभयोरपि भगवद्विभूतित्वात् यथा अखिलहेयप्रत्यनीककल्याणगुणैकतानस्य भगवतो रामकृष्णाद्यात्मना दोषबहुलप्राकृतलोकेऽप्यवतारः प्राकृतद्रव्यैश्च योग उपपद्यते तद्वदिति भावः । 
@@ -380,11 +403,11 @@ This state of thing happens only on His divine Will (Samkalpa).
 10. The objection, viz.-how can there be a contact between the non-material body and material world?-is not sound, because such a contact is often proved in the case of the Lord's incarnations such as Rāma, Krsna and so on. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 प्राकृताप्राकृततनुसंसर्गः कथमित्यलम् ।  
 रामकृष्णावतारादौ दृष्टत्वात्तस्य भूयसा ॥ ६.१०॥
+</details>
 </details>
 
 
@@ -395,6 +418,8 @@ This state of thing happens only on His divine Will (Samkalpa).
 हरेस्, तांस् तु विजानीहि  
 गद्य-त्रय-विचारतः ॥ ६.११॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -411,13 +436,13 @@ This state of thing happens only on His divine Will (Samkalpa).
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 औज्ज्वल्यादिगुणा ये स्युर्दिव्यमङ्गलविग्रहे ।  
 हरेस्तांस्तु विजानीहि गद्यत्रयविचारतः ॥ ६.११॥
 
 1 ये तु A. C.
+</details>
 </details>
 
 
@@ -433,6 +458,8 @@ This state of thing happens only on His divine Will (Samkalpa).
 सम्बन्धाभाव-गोचरम् ॥ ६.१२॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
 "अशरीरं वाव सन्तम्” इति श्रुतिर्मुक्तौ देहाभावं ब्रवीतीति तद्विरोध इत्यत्राह—मुक्तानामिति । सशरीरत्वाशरीरत्वपरयोः श्रुत्योः सगुणनिर्गुणश्रुत्यो- रिवशरीरस्य कर्मकृतत्वाकर्मकृतत्वाभ्यां विरोधः परिहरणीय इति भावः । १२ 
@@ -443,11 +470,11 @@ This state of thing happens only on His divine Will (Samkalpa).
 12. The statement that the Muktas have no body, should mean the absence of such body as caused by Karman. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 मुक्तानामशरीरत्ववचनं यत्तु दृश्यते ।  
 तत्कर्मकृतशारीरसम्बन्धाभावगोचरम् ॥ ६.१२॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -466,6 +493,8 @@ This state of thing happens only on His divine Will (Samkalpa).
 
 इति ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -497,7 +526,6 @@ This state of thing happens only on His divine Will (Samkalpa).
 13. Our revered and ancient Acāryas in Vedanta explain the blissful body of the Lord of Sri thus as said in Purāna : "O Lord of Kamalā, the sense of mind is your disc, knowledge is your sword, ignorance is your sheath, the elements with their gunas are your garland, the two-fold Ahamkaras are your S'ankha (conch) and Sarnga (bow), the ten senses are your arrows, Jivatattva is your Kaustubha Gem, the Prakṛti is your Sri-Vatsa mole, and the Mahat is your Gadā (club).” 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 निरूपयन्ति श्रीनाथदिव्यमङ्गलविग्रहम् ।  
@@ -514,6 +542,7 @@ This state of thing happens only on His divine Will (Samkalpa).
 
 1 अस्मदाद्यवेदान्तदेशिकाः A.
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -522,6 +551,8 @@ This state of thing happens only on His divine Will (Samkalpa).
 विभूतिर् इयम् ईशस्य  
 महती सुमहीयते ॥ ६.१४॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -541,6 +572,7 @@ This state of thing happens only on His divine Will (Samkalpa).
 त्रिपाद्विभूतिवैकुण्ठपरव्योमादिशब्दिता ।  
 विभूतिरियमीशस्य महती सुमहीयते ॥ ६.१४॥
 </details>
+</details>
 
 
 
@@ -553,6 +585,8 @@ This state of thing happens only on His divine Will (Samkalpa).
 वैकुण्ठं नाम नगरम्  
 एतस्यां प्रविजृम्भते ॥ ६.१५॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -567,11 +601,11 @@ This state of thing happens only on His divine Will (Samkalpa).
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 द्वादशावरणोपेतमनेकशतगोपुरम् ।  
 वैकुण्ठं नाम नगरमेतस्यां प्रविजृम्भते ॥ ६.१५॥
+</details>
 </details>
 
 
@@ -582,6 +616,8 @@ This state of thing happens only on His divine Will (Samkalpa).
 तत्र रत्नमय-स्तम्भ-  
 सहस्रा भासते सभा ॥ ६.१६॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -597,11 +633,11 @@ This state of thing happens only on His divine Will (Samkalpa).
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 आनन्दनामकस्तत्र सुदिव्यनिलयः स्फुटः ।  
 तत्र रत्नमयस्तम्भसहस्रा भासते सभा ॥ ६.१६॥
+</details>
 </details>
 
 
@@ -612,6 +648,8 @@ This state of thing happens only on His divine Will (Samkalpa).
 तस्मिन् +++(→अनन्ते)+++ धर्मादि+++(पाद-)+++-सहित-  
 सिंहासनम् उपस्थितम् ॥ ६.१७॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -641,6 +679,7 @@ This state of thing happens only on His divine Will (Samkalpa).
 अनन्तस्तत्र च फणामणितेजोविराजितः ।  
 तस्मिन् धर्मादिसहितसिंहासनमुपस्थितम् ॥ ६.१७॥
 </details>
+</details>
 
  
 
@@ -652,6 +691,8 @@ This state of thing happens only on His divine Will (Samkalpa).
 पद्मम् अष्ट-दलं भाति  
 तत्र शेषोऽस्ति धीमयः ॥ ६.१८॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -671,11 +712,11 @@ This state of thing happens only on His divine Will (Samkalpa).
 18. In it is seen a lotus flower with 8 petals worshipped by Vimala and other maid attendants with chowries in their hands. There is on the lotus, S'eşa who is an embodiment of intellect.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 तत्र चामरवद्धस्तैर्विमलादिभिरर्चितम् ।  
 पद्ममष्टदलं भाति तत्र शेषोऽस्ति धीमयः ॥ ६.१८॥
+</details>
 </details>
 
 
@@ -692,6 +733,8 @@ This state of thing happens only on His divine Will (Samkalpa).
 भाति नारायणात्मना ॥ ६.१९॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
 अनन्तरं शेषपर्यङ्कासीनं भगवन्तं निर्दिशति – तत्रेति । तत्र ; शेषपर्यङ्के । आनन्दमयः ; मानुषानन्दादिप्रजापत्यानन्दपर्यन्तशतगुणितोत्तरानन्दादप्यति- शयितानन्दरूपः। साक्षात् ; विगलितनिखिलकर्मबन्धस्याविर्भूतस्वस्वरूपस्या- त्मनः प्रत्यक्षवेद्यः । सर्ववाचाम्, “यतो वाचो निवर्तन्ते " इत्युक्तरीत्य ब्रह्मा- दीनां सर्वदेवानामपि वाचामविषयः । अद्भुतज्योतिः, “परं ज्योतिरुपसंपद्य,' 
@@ -706,11 +749,11 @@ This state of thing happens only on His divine Will (Samkalpa).
 19. There shines pre-eminently a wonderful Light in the form of Sriman-Nārāyaṇa who is the eternal Bliss and beyond the scope of all speech. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 तत्रानन्दमयः साक्षात्सर्ववाचामगोचरः ।  
 अद्भुतज्योतिराकारो भाति नारायणात्मना ॥ ६.१९॥
+</details>
 </details>
 
 

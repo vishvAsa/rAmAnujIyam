@@ -10,6 +10,8 @@ title = "१२ ईश्वरे शब्द-प्रमाणं न"
 श्रुति-शिरः-**प्रमितो** हि महेश्वरः ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 34\. OBJECTION. This would be true if proof of the existence of the Lord  
@@ -33,6 +35,7 @@ The Naiyāyika tries to uphold the validity of the Āgama, on the ground that it
 ननु च केवलतर्कबलादयं यदि सिषाधयिषापदमीश्वरः ।  
 भवतु नाम तथा सति दूषणं श्रुतिशिरःप्रमितो हि महेश्वरः ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -40,6 +43,8 @@ The Naiyāyika tries to uphold the validity of the Āgama, on the ground that it
 सर्व-ज्ञ--सर्वेश्वर--परम-पुरुष-प्रतिपादकानि नित्यागम-वचनान्य् एव बहुलम् उपलभ्यन्ते  
 कथं तदा तद्-अनुभव-मूल-स्मरण-प्रामाण्यानङ्गीकरणम्?  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -69,6 +74,7 @@ Cf. Vātsyāyana's commentary on the Nyāyasūtra, under IV. i. 21, P.291:[[??]]
 <details><summary>नरसिंहः</summary>
 
 The Prābhākara's position with regard to the authority of statements speaking of a past event (siddha or pariniṣṭhitavastu) is criticised by the Naiyāyika here.
+</details>
 </details>
 
 ### प्रमाणान्तर-गोचरता-सम्भावना न बाधते
@@ -194,6 +200,8 @@ depending on one's particular partisan views.
 > कुतस् तद्-उपनिपात-सम्भावनया ऽनुवादत्वम्,  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 Moreover, the theory is that since another means of knowledge can apply to a fact,  
@@ -206,6 +214,7 @@ since verbal testimony concerning its fact may conceivably turn up?
 
 अपि च प्रवृत्तप्रमाणान्तरमपि स्वगोचरं तद्गोचरतया नावभासयतीति परमपि प्रमाणमेव कुतस्तदुपनिपातसम्भावनयाऽनुवादत्वम्,  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -213,6 +222,8 @@ since verbal testimony concerning its fact may conceivably turn up?
 सम्भाव्यमान-विविध-विप्लवैः प्रमाणान्तरैर् अपवादापादनम्  
 इति यत् किञ्चिद् +++(क्षुद्रम्)+++ एतत् ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -242,6 +253,7 @@ as in the case of Pancaratra.
 
 कथं वा प्रत्यस्तमितसमस्तपुरुषाशयदोषसंस्पर्शनित्यागमभुवः प्रत्ययस्य पूर्वोपमर्दकतयन्नीयमानस्य सम्भाव्यमानविविधविप्लवैः प्रमाणान्तरैरपवादापादनमिति यत्किञ्चिदेतत् ।  
 </details>
+</details>
 
 ### निगमनम्
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -250,6 +262,8 @@ as in the case of Pancaratra.
 > सामान्य-दर्शनावसितासार्वज्ञ्य-विग्रहवत्तादयो दोषा  
 > **नावकाशम् अश्नुवते** हुत-भुजीव शैत्यादयः ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -270,6 +284,7 @@ since Scripture can indeed validly pronounce on God.
 
 इत्थञ्च श्रुतिशतसमधिगतविविधबोधैश्वर्यादिवैभवे भगवति सामान्यदर्शनावसितासार्वज्ञ्यविग्रहवत्तादयो दोषा नावकाशमश्नुवते हुतभुजीव शैत्यादयः ।  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -280,6 +295,8 @@ since Scripture can indeed validly pronounce on God.
 तन्त्रं मिथ्येति **वक्तुं** नः  
 **कथं** जिह्वा **प्रवर्तते** ॥  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -296,6 +313,7 @@ while it is composed by the Omniscient One Himself
 श्रुतिमूर्ध्नि प्रसिद्धेन सर्वज्ञेनैव निर्मितम् ।  
 तन्त्रं मिथ्येति वक्तुं नः कथं जिह्वा प्रवर्तते ॥  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -304,6 +322,8 @@ while it is composed by the Omniscient One Himself
 मीमांसा-मांसलञ् चेतः  
 कथमित्थं **प्रमाद्यति** ॥  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -326,6 +346,7 @@ The Prābhākara explains his position at great length.
 अहो मन्दस्य मीमांसाश्रमहानिर्विजृम्भते ।  
 मीमांसामांसलञ्चेतः कथमित्थं प्रमाद्यति ॥  
 </details>
+</details>
 
 ## कार्य-सम्बन्धे हि व्युत्पत्तिः
 
@@ -336,6 +357,8 @@ The Prābhākara explains his position at great length.
 प्रमाणम् इति हि प्राज्ञाः  
 **मन्यन्ते** मान्य-बुद्धयः ॥  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -356,6 +379,7 @@ sarvapadānāmeva hi svābhāvikī vṛddhavyavahārasiddhā kāryaparatā, lāk
 कार्ये मानान्तरापूर्वे समस्तं वैदिकं वचः ।  
 प्रमाणमिति हि प्राज्ञाः मन्यन्ते मान्यबुद्धयः ॥  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -364,6 +388,8 @@ sarvapadānāmeva hi svābhāvikī vṛddhavyavahārasiddhā kāryaparatā, lāk
 **न** खल्व् अन्य-परे शब्दे  
 व्युत्पत्तेर् अस्ति **सम्भवः** ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -378,6 +404,7 @@ if it concerns something else than a karya.
 पदानां तत्परत्वेन व्युत्पत्तेरवधारणात् ।  
 न खल्वन्यपरे शब्दे व्युत्पत्तेरस्ति सम्भवः ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -386,6 +413,8 @@ if it concerns something else than a karya.
 अन्यथा+++(→कारणान्तरैर्)+++ऽनुपपत्त्य्-उन्नीयमाना शब्द-शक्तिस्  
 तद्-उपपादक-कार्य-पर्यवसायिन्य् +++(इत्य्)+++ **एवावसीयते**,
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -426,6 +455,7 @@ it must have been the first man's statement.
 
 तथा हि वृद्धयोर्व्यवहरतोरेकतरवृद्धप्रयुक्तशब्दश्रवणसमनन्तरजनितान्यतरवृद्धसमवेतचेष्टां दृष्ट्वा अन्यथाऽनुपपत्त्युन्नीयमाना शब्दशक्तिस्तदुपपादककार्यपर्यवसायिन्येवावसीयते,
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -436,6 +466,8 @@ it must have been the first man's statement.
 "नूनम् इतस् सकाशाद् अस्य कार्य-संविद् आविर् आसीत्  
 यद् अयम् एतदनन्तरं प्रवर्तत" इति,
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -452,6 +484,7 @@ that he proceed to his action immediately upon become aware of what he has to do
 
 प्रतीता हि स्वकार्यसन्ताने कार्यसंविदेव तत्तद्विशिष्टचेष्टाहेतुतया तदयमिहापि तादृशीं प्रवृत्तिं पश्यन्नेवमाकलयति - नूनमितस्सकाशादस्य कार्यसंविदाविरासीत् यदयमेतदनन्तरं प्रवर्तत इति,
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -461,6 +494,8 @@ that he proceed to his action immediately upon become aware of what he has to do
 ते प्रथमावगत-प्रधान-भूत-कार्यानुगुणतया  
 तैस् तैर् **अभिधीयन्ते** इत्य् **अध्यवस्यति**, 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -485,6 +520,7 @@ is dependent upon the injunctive denotation of the statement as a whole.
 
 एवं च समस्तव्यवहारानुगतप्रवृत्तिनिमित्तकार्यप्रतिपादनपरतया व्युत्पन्ने शब्दे यत्पदावापोद्धारानुयायिनोयेऽर्थभागास्ते प्रथमावगतप्रधानभूतकार्यानुगुणतया तैस्तैरभिधीयन्ते इत्यध्यवस्यति, 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -495,6 +531,8 @@ is dependent upon the injunctive denotation of the statement as a whole.
 तद्-अपेक्षिताधिकाराद्य्-अनुबन्ध-प्रतिपादन-मुखेन  
 तत्-समन्वयम् **अनुभवन्तीति** ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -534,6 +572,7 @@ tatra liṅādipratyayo niyogārthaśarīramevābhidhadhāti, prakṛtistadviṣ
 
 तत्र च लिङादयोऽव्यभिचरितकार्यसंविदः कार्यशरीरमेव साक्षात्समर्पयन्ति तिङादयस्तु तदपेक्षिताधिकाराद्यनुबन्धप्रतिपादनमुखेन तत्समन्वयमनुभवन्तीति ।  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -542,6 +581,8 @@ tatra liṅādipratyayo niyogārthaśarīramevābhidhadhāti, prakṛtistadviṣ
 अजातातिवृत्त-प्रत्युत्पन्न-विविध-हर्ष-हेतूपनिपाते "ऽयम् अमुने"ति **निर्धृत्य**  
 **प्रतिपत्तुम्** अशक्यत्वात् ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -576,12 +617,15 @@ tathāpi putraste jāta iti vākyasya putrajanmākhyaharṣahetupratipādakatā 
 
 न च पुत्रजननादिस्वरूपावेदनपर्यवसायिनः पदनिचयस्याविरलपुलकोदयवदनविकासादिभिरभिमतसुतजन्मादिप्रतिपादनशक्तिनिश्चयः अजातातिवृत्तप्रत्युत्पन्नविविधहर्षहेतूपनिपातेयममुनेति निर्धृत्य प्रतिपत्तुमशक्यत्वात् ।  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एतेन +++("स्वर्गकामः सोमेन यजते"→)+++ व्युत्पन्नेतर-पद-समभिव्याहृत--वर्तमान-निर्देशेऽपि  
 कार्यैदम्पर्य-विरहित-पद--शक्ति--निश्चय-प्रतिविधिर् +++(लिङ्-आक्षेपेण)+++ **अनुसंधातव्यः** ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -610,6 +654,7 @@ vyutpannetarapadavibhaktyarthāḥ kāṣṭhaiḥ pacati iti vartamānopadeśe'
 
 एतेन व्युत्पन्नेतरपदसमभिव्याहृतवर्तमाननिर्देशेऽपि कार्यैदम्पर्यविरहितपदशक्तिनिश्चयप्रतिविधिरनुसंधातव्यः ।  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -618,6 +663,8 @@ vyutpannetarapadavibhaktyarthāḥ kāṣṭhaiḥ pacati iti vartamānopadeśe'
 इदञ् च पदम्" इत्य् एव  
 तत्र व्युत्पद्यते नरः ॥  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -644,6 +691,7 @@ Cf. Prakaraṇapañcikā* II, P.179:
 पदान्तराणि यादृङ्क्षि व्युत्पद्यन्ते च तादृशम् ।  
 इदञ्च पदमित्येव तत्र व्युत्पद्यते नरः ॥  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -652,6 +700,8 @@ Cf. Prakaraṇapañcikā* II, P.179:
 अथ तद्-बुद्धि-हेतुत्वात्  
 प्रामाण्यं **भूत-गोचरम्** ॥  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -673,6 +723,7 @@ is based on this that they give rise to the notion of karya.
 तानि कार्यान्वितस्वार्थबोधकानीति साधितम् ।  
 अथ तद्बुद्धिहेतुत्वात् प्रामाण्यं भूतगोचरम् ॥  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -681,6 +732,8 @@ is based on this that they give rise to the notion of karya.
 अथ तत्+++(→कार्य-बोध)+++-परता हेतुस् +++(व्युत्पत्तेः)+++,  
 ततश् च **स्याद् असिद्धता** ॥  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -706,11 +759,14 @@ This point will be taken up and confirmed infra §04.
 इष्यते तदनेकान्तं पदेष्विति न शोभते ।  
 अथ तत्परता हेतुस्ततश्च स्यादसिद्धता ॥  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न ह्य् अकार्यरूपे वस्तुनि क्वचिदपि शाब्दी बुद्धिः प्रर्यवस्यति ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -721,6 +777,7 @@ For a notion that arises from a verbal statement can never terminate in any obje
 
 न ह्यकार्यरूपे वस्तुनि क्वचिदपि शाब्दी बुद्धिः प्रर्यवस्यति ।  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -729,6 +786,8 @@ For a notion that arises from a verbal statement can never terminate in any obje
 न शाब्द्य  
 इत्य् उपपद्यत एव तासाम् अ-तत्-पर्यवसानम् ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -759,6 +818,7 @@ According to the Prābhākara, all statements made by human beings are only infe
 
 याः पुनर्लौकिकशब्दश्रवणसमनन्तरभाविन्योऽन्वयावगतयस्ता आनुमानिक्योऽभिहिताः न शाब्द्य इत्युपपद्यत एव तासामतत्पर्यवसानम् ।  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -767,6 +827,8 @@ According to the Prābhākara, all statements made by human beings are only infe
 "अग्निहोत्रञ् जुहोती"ति  
 विधिः कस्माद् **उपेयते** ॥  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -786,6 +848,7 @@ Taittirīya Saṁhitā* V. 9. 1.
 यदि तत्परताग्राहः शब्दानां नैव विद्यते ।  
 अग्निहोत्रञ्जुहोतीति विधिः कस्मादुपेयते ॥  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -794,6 +857,8 @@ Taittirīya Saṁhitā* V. 9. 1.
 पुरुषार्थत्व-लाभाय  
 **विधिर् अभ्युपगम्यते** ॥  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -806,6 +871,7 @@ it is accepted as an injunction in order to ensure that it subserves a purpose,
 अथ तत्र प्रमाणत्वे संवृत्तेऽपि च तावता ।  
 पुरुषार्थत्वलाभाय विधिरभ्युपगम्यते ॥  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -814,6 +880,8 @@ it is accepted as an injunction in order to ensure that it subserves a purpose,
 प्रवृत्तिः, किन्तु तन्-मूलः  
 प्रयोजन-परिग्रहः ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -829,6 +897,7 @@ dependent on the operation of the means of knowledge.
 तदसन्न प्रमाणानां प्रयोजनवशानुगा ।  
 प्रवृत्तिः किन्तु तन्मूलः प्रयोजनपरिग्रहः ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -836,6 +905,8 @@ dependent on the operation of the means of knowledge.
 शिलावलोकनम् **अनभिमतम्**  
 इति कनकावलोकनता **ऽश्रयितुम् उचिता** ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -858,6 +929,7 @@ Veṅkaṭanātha quotes this passage in his Śeśvaramīmāṁsā under I. ii. 
 
 न खलु कनकमभिलषतः शिलावलोकनमनभिमतमिति कनकावलोकनताऽश्रयितुमुचिता ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -866,6 +938,8 @@ Veṅkaṭanātha quotes this passage in his Śeśvaramīmāṁsā under I. ii. 
 न तावद् वर्तमानादि-  
 निर्देशे विधि-कल्पनम् ॥+++(5)+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -880,6 +954,7 @@ contains an injunction.+++(5)+++
 तात्पर्यमेव शब्दानां यावत्कार्ये न कल्पितम् ।  
 न तावद्वर्तमानादि निर्देशे विधिकल्पनम् ॥
 </details>
+</details>
   
 
 ## उपनिषद्-वाक्यावगतिः
@@ -890,6 +965,8 @@ contains an injunction.+++(5)+++
 तत्र-तत्राम्नायमान-ज्ञानोपासनादि-विधि-शेषतया ऽर्थो **व्याकरणीयः**,  
 तद् अयम् अर्थः "सर्वज्ञम् आनन्दम् आत्मानं **जानीयात्**" इति ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -922,6 +999,7 @@ ataśca vedāntānāmapi ātmā jñātavya ityapunarāvṛttaye samāmnātena vi
 
 एवञ्चोपनिषदामपि तत्रतत्राम्नायमानज्ञानोपासनादिविधिशेषतयाऽर्थो व्याकरणीयः, तदयमर्थः सर्वज्ञमानन्दमात्मानं जानीयात् इति ।  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -929,6 +1007,8 @@ ataśca vedāntānāmapi ātmā jñātavya ityapunarāvṛttaye samāmnātena vi
 अ-सत्य् एव रूपे तादृशि  
 तथा विधानोपपत्तेः ।+++(5)+++  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -952,12 +1032,15 @@ brahmasvarūpāṁ ca pramāṇāntarasiddhamevāśrayaṇīyam; brahmaśabdasya
 
 न च तावता स्वरूपमपि सिध्यतीत्यध्यवसेयम् असत्येव रूपे तादृशि तथा विधानोपपत्तेः ।  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यथैतद् अ-पितर्य् एव "पितरञ् जानीयाद्" इति  
 तथा चानुद्गीथ ओङ्कार उद्गीथ-विधानम् इति ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -976,6 +1059,7 @@ or "Know that the[[34]] syllable OM, which is not the udgitha, is the udgitha." 
 
 यथैतदपितर्येव पितरञ्जानीयादिति तथा चानुद्गीथ ओङ्कार उद्गीथविधानमिति ।  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -983,6 +1067,8 @@ or "Know that the[[34]] syllable OM, which is not the udgitha, is the udgitha." 
 तान्य् +++(विधि-वाक्ये→)+++अ-विशेषित-काल--कर्म-विधानाक्षिप्यमाण+-  
 +आमुष्मिक-फल-भोगोचित-चेतन-कर्तृ-प्रतिपादन-पराणि +++(5)+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -1002,11 +1088,14 @@ In this the Prabhakara concurs with the Bhatta. Injunctions without time of frui
 
 यानि पुनरात्मसत्यत्वनित्यत्ववादीनि वाक्यानि तान्यविशेषितकालकर्मविधानाक्षिप्यमाणामुष्मिकफलभोगोचितचेतनकर्तृप्रतिपादनपराणि 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अतो न किञ्चिद् अपि वचो भूते +++(←सिद्धे)+++ ऽर्थे प्रमाणम् ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -1017,6 +1106,7 @@ Therefore, no verbal statement whatever is a means of knowing a thing as such.
 
 अतो न किञ्चिदपि वचो भूतेऽर्थे प्रमाणम् ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1024,6 +1114,8 @@ Therefore, no verbal statement whatever is a means of knowing a thing as such.
 परिनिष्ठित-रुद्र-रोदनादि-प्रतिपादन-परता-वारणोपपादनेन  
 विदूरतर-वर्ति-विधि-पदान्वय-स्तावकतयाऽपि प्रदर्शितः 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -1042,12 +1134,16 @@ On this point see KMS 1.2.1. with Sabara's bhāṣya.
 
 <details><summary>नरसिंहः</summary>
 </details>
+</details>
 
 For instance, for the arthavāda statement “so 'rodīt yadarodīt tat rudrasya rudratvam” (Taittirīya Saṁhitā : I. v. i. 1), the corresponding vidhi-sentence is “barhiṣi rajataṁ na deyam” (Ibid: I. v. i. 2).
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
 अतः (अत एवार्थवादानाममीति पा. ।) सर्वार्थवादानामपि परिनिष्ठितरुद्ररोदनादिप्रतिपादनपरतावारणोपपादनेन विदूरतरवर्तिविधिपदान्वयस्तावकतयाऽपि प्रदर्शितः 
+</details>
 </details>
 
 ## उपसंहारः
@@ -1057,6 +1153,8 @@ For instance, for the arthavāda statement “so 'rodīt yadarodīt tat rudrasya
 आपातायात-श्रद्धा-**विरचित**-विग्रहो ऽयम् **उद्ग्राहितः** पुरुष  
 इत्य् अलम् अतिविस्तरेण ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -1071,11 +1169,14 @@ with which we conclude our extensive discussion.
 
 तस्मादपर्यालोचितपूर्वापरपदतात्पर्याणामापातायातश्रद्धाविरचितविग्रहोऽयमुद्ग्राहितः पुरुष इत्यलमतिविस्तरेण ।  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सिद्धम् इदं - न श्रुतितो ऽप्य् अभिमत-पुरुषातिशयः सिध्यतीति ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -1086,12 +1187,15 @@ with which we conclude our extensive discussion.
 
 सिद्धमिदं न श्रुतितोऽप्यभिमतपुरुषातिशयः सिध्यतीति ।
 </details>
+</details>
 
 ## सिद्ध-वस्तु-परत्वेऽपि नेश्वरः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अपि च भवतु भूतम् अपि वस्तु शास्त्रस्य विषयः, 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -1102,12 +1206,15 @@ Let us, further, suppose that Scripture can indeed convey knowledge of facts;
 
 अपि च भवतु भूतमपि वस्तु शास्त्रस्य विषयः, 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अथ च कथम् इव चोदना-जनित-धियम् **अवधीर्य**  
 धर्माधर्मौ **विजानाति** कश्चिद् इत्य् **अभ्युपेयते**? 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -1121,11 +1228,14 @@ when we take into account the cognition that arises from injunction?
 
 अथ च कथमिव चोदनाजनितधियमवधीर्य धर्माधर्मौ विजानाति कश्चिदित्यभ्युपेयते  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सर्वज्ञता हि प्रसिद्धैर् एव प्रमाणैः यथा-यथम् अर्थान् अवगच्छतोऽपि संगच्छते, 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -1162,6 +1272,7 @@ nirākaraṇavacchakyā na cāsīditi kalpanā॥
 
 सर्वज्ञता हि प्रसिद्धैरेव प्रमाणैः यथायथमर्थानवगच्छतोऽपि संगच्छते, 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1170,6 +1281,8 @@ nirākaraṇavacchakyā na cāsīditi kalpanā॥
 प्रसिद्ध-बुद्ध्य्-उत्पादन-हेतु+++(←श्रम)+++-हान-मुखेन  
 सार्वज्ञ्यं ज्ञापयति ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -1189,6 +1302,7 @@ narāntarapraṇītasya prāmāṇyaṁ gamyate katham ?
 
 न हि तदस्ति वचनं यदस्य प्रसिद्धबुद्ध्युत्पादनहेतुहानमुखेन सार्वज्ञ्यं ज्ञापयति ।  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1196,6 +1310,8 @@ narāntarapraṇītasya prāmāṇyaṁ gamyate katham ?
 तथाऽपि परस्परान्वयाऽनुचित-पदार्थतया  
 ऽर्थवादतयैव समर्थनीयम्
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -1223,6 +1339,7 @@ yatastaṁ pratipadyante dharmameva tato narāḥ ॥
 
 यद्यपि किञ्चिदभविष्यत् तथाऽपि परस्परान्वयाऽनुचितपदार्थतयाऽर्थवादतयैव समर्थनीयम्
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1231,6 +1348,8 @@ yatastaṁ pratipadyante dharmameva tato narāḥ ॥
 प्रथमतर-निपतितापेक्षित-प्रमाणान्तर-विरोधे  
 **कथम् इव जनिम्** अनुभवतीति सम्भावयामः ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -1259,6 +1378,7 @@ i.e, the appropriateness or propriety of a word in collocation with other words;
 
 प्रमाणान्तरावगतयोग्यतादिपुरस्सरी पदेभ्यो वाक्यार्थबुद्धिरुपजायमाना प्रथमतरनिपतितापेक्षितप्रमाणान्तरविरोधे कथमिव जनिमनुभवतीति सम्भावयामः ।  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1267,6 +1387,8 @@ i.e, the appropriateness or propriety of a word in collocation with other words;
 अपि को नु तादात्म्यं  
 **विहन्त्य्** आदित्य-यूपयोः +++(यद्-विषयकार्थवादः प्रसिद्धः)+++ ॥  +++(5)+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -1290,4 +1412,5 @@ The argument is that if perception were not taken as the guiding principle in as
 
 प्रत्यक्षादिप्रतिक्षिप्तगोचरं वचनं यदि ।  
 अपि को नु तादात्म्यं विहन्त्यादित्ययूपयोः ॥  
+</details>
 </details>

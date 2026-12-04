@@ -835,6 +835,8 @@ And this (manifoldness of attributes) is indeed possible only in relation to the
 इत्य् उपदिशति।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विश्वास-टिप्पनी</summary>
 
 **प्रकरणोचिता व्याख्या॥**
@@ -882,8 +884,6 @@ And this (manifoldness of attributes) is indeed possible only in relation to the
 
 इति। 
 </details>
-
-<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 

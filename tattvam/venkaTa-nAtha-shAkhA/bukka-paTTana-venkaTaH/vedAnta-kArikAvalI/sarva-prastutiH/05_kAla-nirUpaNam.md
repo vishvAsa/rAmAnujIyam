@@ -11,6 +11,8 @@ title = "०५ काल-निरूपणम्"
 स कालो द्विविधो मतः ॥ ५.१॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
 तदेवं प्रकृतिकालशुद्धसत्त्वधर्मभूतज्ञानजीवेश्वर भेदभिन्नेषु द्रव्येषु प्रकृति निरूप्यानन्तरं प्राप्तकालं कालं निरूपयितुं प्रकरणान्तरमारभ्यते । सांख्यसौगत- चार्वाकाः कालतत्त्वमत्यन्ताय निनुवते । पाशुपतास्तु कालतत्त्वमभ्युपयन्तोऽपि द्रव्यान्तराणामिवास्यापीश्वरमाया सृज्यत्वमातिष्ठन्ते । यदाह तत्त्वप्रकाशे भोजः- 
@@ -26,11 +28,11 @@ title = "०५ काल-निरूपणम्"
 1. Time is said to be Jada (an inert substance) devoid of the triad of Guņas. It is of two kinds: Akanda (Undivided) and Kanda (Divided). 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 गुणत्रयविहीनो यः स जडः काल उच्यते ।  
 अखण्डखण्डभेदेन स कालो द्विविधो मतः ॥ ५.१॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -40,6 +42,8 @@ title = "०५ काल-निरूपणम्"
 निमेषादि-प्रभेदेन  
 बहुभेदस् त्वसौ +++(खण्डकालो)+++ मतः ॥ ५.२॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -52,11 +56,11 @@ title = "०५ काल-निरूपणम्"
 2. The former is Vibhu (all pervading). It gives rise to the cognition as per past, future and present and has also many divisions as Nimeșa and so on. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 आद्यो विभुर्भूतभाविवर्तमानत्वधीकरः ।  
 निमेषादिप्रभेदेन बहुभेदस्त्वसौ मतः ॥ ५.२॥
+</details>
 </details>
 
 
@@ -67,6 +71,8 @@ title = "०५ काल-निरूपणम्"
 कालः +++(निमेषादि-)+++स्व-कार्यं प्रति तु  
 स्याद् उपादान-कारणम् ॥ ५.३॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -84,11 +90,11 @@ title = "०५ काल-निरूपणम्"
 3. The undivided Time is known to be Nitya (eternal). It acts as Upādāna (material cause) for its various manifestations (as Nimesa etc.). 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 अखण्डकाल एवायं नित्य इत्यवगम्यते ।  
 कालः स्वकार्यं प्रति तु स्यादुपादानकारणम् ॥ ५.३॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -98,6 +104,8 @@ title = "०५ काल-निरूपणम्"
 लीला-विभूताव् ईशानः  
 कालम् आलम्ब्य कार्य-कृत् ॥ ५.४॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -109,11 +117,11 @@ title = "०५ काल-निरूपणम्"
 4. Hence, the effected Time is Anitya, (non- eternal). The Lord in His sportive sphere functions as dependent on Time. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 कार्यरूपस्ततो नैव नित्य इत्यवधार्यताम् ।  
 लीलाविभूतावीशानः कालमालम्ब्य कार्यकृत् ॥ ५.४॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -123,6 +131,8 @@ title = "०५ काल-निरूपणम्"
 **क्रीडा-परिकरः** सोऽयं  
 कालस् तु परमात्मनः ॥ ५.५॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -135,11 +145,11 @@ title = "०५ काल-निरूपणम्"
 5. But in His eternal sphere He functions not dependent on Time. But Time serves as an instrument in his sport. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 एष नित्यविभूतौ तु न कालमवलम्बते ।  
 क्रीडापरिकरः सोऽयं कालस्तु परमात्मनः ॥ ५.५॥
+</details>
 </details>
 
 
@@ -149,6 +159,8 @@ title = "०५ काल-निरूपणम्"
 नित्य-नैमित्तिक--प्राकृत-लयाः कालहेतुकाः । +++(यतिभङ्गः)+++  
 एवं प्रकाशितं काल-स्वरूपस्य निरूपणम् ॥ ५.६॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -172,11 +184,11 @@ title = "०५ काल-निरूपणम्"
 6. The Pralaya (Dissolution) which is known of three kinds namely Nitya (frequent), Naimittika (occasional) and Prākrta (material) is subject to Time. Thus the nature and characteristics of Time have been explained.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 नित्यनैमित्तिकप्राकृतलयाः कालहेतुकाः ।  
 एवं प्रकाशितं कालस्वरूपस्य निरूपणम् ॥ ५.६॥
+</details>
 </details>
 
 

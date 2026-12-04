@@ -10,6 +10,8 @@ title = "११ ब्रह्म-सूत्रे ऽनिराकार�
 > कथं तर्हीदं सूत्रम् "उत्पत्त्यसंभवात्" इति?  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 > 95\. OBJECTION. But then how to explain the sūtra utpattyasaṃbhavāt!? 208
@@ -26,21 +28,24 @@ Brahmasūtra II. ii. -39.
 
 > कथं तर्हीदं सूत्रम् "उत्पत्त्यसंभवात्" इति?  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 किं वाऽस्य सूत्रस्य हृदयम् ? 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 REPLY. What is the intention of the sūtra?
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 किं वाऽस्य सूत्रस्य हृदयम् ? 
+</details>
 </details>
 
 
@@ -54,6 +59,8 @@ REPLY. What is the intention of the sūtra?
 > 
 > इति । 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -71,12 +78,15 @@ OBJECTION. The following: Since it is expounded in the Bhāgavata Śāstra that 
 
 इदमस्य सूत्रस्य [भावः] भागवतशास्त्रे जीवोत्पत्तेः प्रतिपाद्यमानत्वात् तस्याश् च श्रुति-न्याय-विरोधेनासम्भवाद् असमीचीनं शास्त्रम् इति । 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यद्य् एष सूत्रार्थस्  
 तर्हि पञ्चरात्र-शास्त्र-निराकरण-परं सूत्रम् । 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -86,10 +96,10 @@ the sūtra is intended to reject the Pāñcarātra Śāstra.
 ~~then how can the sūtra be intended to reject the Pāñcarātra Śāstra?~~
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 यद्य् एष सूत्रार्थस् तर्हि पञ्चरात्र-शास्त्र-निराकरण-परं सूत्रम् । 
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -98,15 +108,17 @@ the sūtra is intended to reject the Pāñcarātra Śāstra.
 +++(अतो न सिद्धान्त-सूत्रम् इदम्। )+++
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 For the Pāñcarātra Śāstras do not accept that the individual soul has an origin, which assumption would have justified the sūtra's rejection. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 न हि पञ्चरात्र-शास्त्रेषु जीवोत्पत्तिर् अङ्गीकृता येनैवम् उच्यते ।
+</details>
 </details>
 
 
@@ -120,6 +132,8 @@ For the Pāñcarātra Śāstras do not accept that the individual soul has an or
 सङ्कर्षणात् प्रद्युम्न-संज्ञं मनो जायते ।  
 ततोऽनिरुद्ध-नामा अहङ्कारो जायते इति ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -143,12 +157,15 @@ etc.
 
 नन्व् अस्तीदं वचनं वासुदेवः परा प्रकृतिः परमात्मा ततस् सङ्कर्षणो नाम जीवो जायते । सङ्कर्षणात् प्रद्युम्न-संज्ञं मनो जायते । ततोऽनिरुद्ध-नामा अहङ्कारो जायते इति ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अपि तु व्यूह-रूपेण  
 व्यक्तिर् देवस्य कीर्त्यते ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -179,6 +196,7 @@ Cf. Ahirbudhnya Samhitā, ch. V-
 
 अपि तु व्यूह-रूपेण व्यक्तिर् देवस्य कीर्त्यते ।  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -187,6 +205,8 @@ Cf. Ahirbudhnya Samhitā, ch. V-
 वर्णानाम् आनुलोम्येन  
 पूज्य-भेद-प्रसिद्धये ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -270,6 +290,7 @@ C. also Viṣvaksena Saṃhitā XI. 146-147-
 तत्र संव्यवहारार्थं जीव-शब्दः प्रयुज्यते ॥  
 वर्णानाम् आनुलोम्येन पूज्य-भेद-प्रसिद्धये ।  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -280,6 +301,8 @@ C. also Viṣvaksena Saṃhitā XI. 146-147-
 
 इति, 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -300,6 +323,7 @@ To be identified.
 
 इति, 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -312,6 +336,8 @@ To be identified.
 इति ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 Besides, the words 'individual soul,' 'mind' and 'ego' do not denote these tanmātras210 themselves, but refer to a person who is the superintending deity of these orders and whose personality is entirely different from the order he superintends. 
@@ -319,10 +345,10 @@ Besides, the words 'individual soul,' 'mind' and 'ego' do not denote these tanm�
 [210]: tanmātras here in the sense of the "higher evolutes." 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 अपि च जीव-मनोऽहङ्कार-शब्दा न तन्-मात्र-वचनाः अपि तु तत्तद्-अधिष्ठानाधिकृत-विलक्षण-विग्रहवत्-पुरुषाभिधाना इति ।
+</details>
 </details>
 
 
@@ -333,6 +359,8 @@ Besides, the words 'individual soul,' 'mind' and 'ego' do not denote these tanm�
 "तोयेन जीवान्" इत्य् एतद्  
 यजुर्-मूर्ध्नि यथा वचः ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -353,6 +381,7 @@ Taittirīya Āraṇyaka X-i-1b; also Mahānārāyaṇa I-4b.
 तोयेन जीवान् इत्य् एतद्  
 यजुर्-मूर्ध्नि यथा वचः ॥
 </details>
+</details>
 
 #### निर्वाह-सूत्रान्तरम्
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -366,6 +395,8 @@ Taittirīya Āraṇyaka X-i-1b; also Mahānārāyaṇa I-4b.
 इत्य्-अत्रैव सूत्र-कारेण कृत-निर्वाहाः ॥  
 +++(अतो न सिद्धान्त-सूत्रम् इदम्। )+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -388,6 +419,7 @@ Besides, the Author of the Sūtras has already discarded the śruti, smṛti and
 
 अपि च जीवोत्पत्ति-प्रलयादि-गोचराः श्रुति-स्मृति-लोक-वादाः "चराचर-व्यपाश्रयस् तु स्यात् तद्-व्यपदेशो भाक्तस् तद्भाव-भावित्वात्" इत्य्-अत्रैव सूत्रकारेण कृत-निर्वाहाः ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -401,6 +433,8 @@ Besides, the Author of the Sūtras has already discarded the śruti, smṛti and
 अनधिकरणीयम् अधिकरणम् आपद्येत । 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 And since, moreover, the origination of the individual soul out of Brahman has been rejected in the sūtras 
@@ -410,7 +444,6 @@ And since, moreover, the origination of the individual soul out of Brahman has b
 it does not occasion a renewed exposition:  
 an issue which does not need being made a topic would then be made a topic.
 </details>
-
 
 <details><summary>Buitenen - Notes</summary>
 
@@ -427,12 +460,15 @@ Ibid. II. iii. 18.
 किं च "नामात्मा श्रुतेर् नित्यत्त्वाच् च ताभ्यः" इत्य्-अत्रैव ब्रह्मणो जीवोत्पत्तिः श्रुति-स्मृति-न्याय-विरोधेन निरस्ता सती  
 न पुनर् उपन्यासं प्रयोजयतीति अनधिकरणीयम् अधिकरणम् आपद्येत । 
 </details>
+</details>
 
 ### न च कर्तुः करणम्
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एतेन "न च कर्तुः करणम्" इति सूत्रं व्याख्यातम् । 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -452,12 +488,15 @@ Ibid. II. ii 40.
 
 एतेन "न च कर्तुः करणम्" इति सूत्रं व्याख्यातम् । 
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न ह्य् अत्र कर्त्तुः सङ्कर्षणात् करणस्य मनस उत्पत्तिर् उच्यते । 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -465,10 +504,10 @@ for it is not said here
 that the instrument, Sc. the mind, originates from the agent, sc. Saṅkarṣaṇa.  
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 न ह्य् अत्र कर्त्तुः सङ्कर्षणात् करणस्य मनस उत्पत्तिर् उच्यते । 
+</details>
 </details>
 
 
@@ -476,6 +515,8 @@ that the instrument, Sc. the mind, originates from the agent, sc. Saṅkarṣa�
 
 उक्तं हि विलक्षण-पुरुष-वचनाः एते शब्दा इति ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -486,11 +527,14 @@ For we have already stated that these names solely refer to the persons who uper
 
 उक्तं हि विलक्षण-पुरुष-वचनाः एते शब्दा इति ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 किम् इति वा "कर्तुः करणं नोत्पद्यते" +++(इति सूत्रम्)+++?
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -508,10 +552,10 @@ OBJECTION. Then why this sūtra at all?
 > इति । न चैतद्-दृष्टान्तम् अन्तरेणाध्यवसातुं शक्नुमः । न चैवंभूतां श्रुतिम् उपलभामहे ॥ ४३ ॥
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 किम् इति वा कर्तुः करणं नोत्पद्यते ?
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -521,15 +565,17 @@ OBJECTION. Then why this sūtra at all?
 इति चेत्, 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 > For we do not find that instruments, like a hatchet, originate from an agent, like Devadatta, so that an instrument out of an agent makes no sense. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 देवदत्तादेः कर्तुः परशु-प्रभृति-करणोत्पत्त्यदर्शनाद् इति चेत्, 
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -541,6 +587,8 @@ OBJECTION. Then why this sūtra at all?
 
 इति +++(श्रुत्या)+++।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -559,6 +607,7 @@ Muṇḍakopaniṣat II-i-3.
 हन्त हतस् तर्हि अपगत-सकल-करण-कलाप-स्व-महिम-प्रतिष्ठ-ब्रह्मणः प्राण-मनः-प्रभृति-निखिल-करणोत्पत्त्यभ्युपगमः -  
 "एतस्माज् जायते प्राणो मनः सर्वेन्द्रियाणि" इति [श्रुत्या] ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -568,11 +617,12 @@ Muṇḍakopaniṣat II-i-3.
 इदं किं नाभ्युपैषि भोः ॥  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 Or if you do agree on this because it is clearly proved in Revelation, I ask you why you don't agree on it because it is clearly proved in Pañcaratra. 
 </details>
-
 
 <details><summary>नरसिंहः</summary>
 
@@ -587,6 +637,7 @@ nirdoṣajñānajanmatvāt jyotiṣṭomādivākyavat ॥
 अथ श्रुति-प्रसिद्धत्वात् तत् तथैवाभ्युपेयते ।  
 पञ्चरात्र-प्रसिद्धत्वाद् इदं किं नाभ्युपैषि भोः ॥  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -596,6 +647,8 @@ nirdoṣajñānajanmatvāt jyotiṣṭomādivākyavat ॥
 प्रामाण्यं हि समं द्वयोः ॥  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 It is not a very proper procedure to deny things that are proved by smṛti; since both śruti and smṛti spring from perfect knowledge, they are equally valid.
@@ -603,11 +656,11 @@ It is not a very proper procedure to deny things that are proved by smṛti; sin
 [[82]]
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 न हि स्मृति-प्रसिद्धार्थ-परित्यागो ऽतिशोभनः ।  
 निर्दोष-ज्ञान-जन्मत्वात् प्रामाण्यं हि समं द्वयोः ॥  
+</details>
 </details>
 
 ## व्यूह-रूप-भगवत्त्वय् उत्पत्ति-करण-सम्भवौ
@@ -623,13 +676,14 @@ It is not a very proper procedure to deny things that are proved by smṛti; sin
 > इति विकल्प्य  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 > The Author raises the question which one of two alternatives may be true:  
 Are these four equally and independently sovereign,  
 or has one a quaternity of personalities which he has assumed at his own desire?  
 </details>
-
 
 <details><summary>नरसिंहः</summary>
 
@@ -656,6 +710,7 @@ Cf. Śaṅkara on II. ii. 44.
 
 इति विकल्प्य   
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -669,11 +724,12 @@ Cf. Śaṅkara on II. ii. 44.
 इति व्याख्यातं 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 > and then he points out the defect: if they are equally sovereign, none of them can be effects because they are equal; when they are different forms of one, what is the purpose of this division? 
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -682,11 +738,14 @@ Cf. Śaṅkara on II. ii. 44.
 
 इति दूषयतीति व्याख्यातं 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 "विज्ञानादि-भावे वा तद्-अप्रतिषेधः" इति , 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -704,21 +763,24 @@ Brahmasūtra-II-ii-41.
 
 "विज्ञानादि-भावे वा तद्-अप्रतिषेधः" इति । 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तद् अयुक्तम् - अ-सम्भावनीयत्वाद् विकल्पस्य । 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 REFUTATION. That is not correct, because an alternative is impossible. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 तद् अयुक्तम् असम्भावनीयत्वाद् विकल्पस्य । 
+</details>
 </details>
 
 
@@ -729,6 +791,8 @@ REFUTATION. That is not correct, because an alternative is impossible.
 विशेषतश् च पाञ्चरात्रिकैः -  
 वासुदेव एवैकः परा प्रकृतिर् इति वदद्भिः, 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -747,6 +811,7 @@ Cf. Ahirbudhnya Saṁhitā V-28a:
 न हि केनचिद् ईश्वरवादिना अनेकेश्वरं जगद् अभ्युपगतं विशेषतश् च पाञ्चरात्रिकैः -  
 वासुदेव एवैकः परा प्रकृतिर् इति वदद्भिः, 
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -754,11 +819,12 @@ Cf. Ahirbudhnya Saṁhitā V-28a:
 किन्तु स एव भगवान् लीला-विरचित-चतुर्भेदः सकलम् अपि जगत् संरक्षतीति ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 But this one Bhagavān, who has divided Himself into four for reasons of sport, protects the entire world. 
 </details>
-
 
 <details><summary>नरसिंहः</summary>
 
@@ -788,6 +854,7 @@ Cf. Philosophy of Viśiṣṭādvaita, p. 156-
 
 किन्तु स एव भगवान् लीला-विरचित-चतुर्भेदः सकलम् अपि जगत् संरक्षतीति ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -795,6 +862,8 @@ Cf. Philosophy of Viśiṣṭādvaita, p. 156-
 बल-भरतावरजाग्रजादि-प्रादुर्भाववद् उपपत्तेः, 
 </details>
 
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -806,6 +875,7 @@ And this position is not unjustified, because it is justified in the same manner
 न चेदम् अनुपपन्नं -  
 बलभरतावरजाग्रजादिप्रादुर्भाववदुपपत्तेः, 
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -816,6 +886,8 @@ And this position is not unjustified, because it is justified in the same manner
 न विरोत्स्यन्ते  
 एवं सङ्कर्षण-प्रद्युम्नादि-भेदा इति ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -855,6 +927,7 @@ Cf. Ahirbudhnya Saṁhitā ch. 36 Śls. 64, 65.
 
 न चेदमनुपपन्नं बल-भारतावरजाग्रजादिप्रादुर्भाववदुपपत्तेः, यथैव हि भगवतः स्वलीलाविरचितगगन-पवन-हर-विरिञ्च्यादिप्रपञ्चस्य अचिन्त्यमहिमलीलैकप्रयोजनस्य राम-लक्ष्मण-भरत-शत्रुघ्नादिस्वच्छन्दा विग्रहा न विरोत्स्यन्ते एवं सङ्कर्षणप्रद्युम्नादिभेदा इति ।  
 </details>
+</details>
 
 ## शब्द-विप्रतिषेधो न
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -863,6 +936,8 @@ Cf. Ahirbudhnya Saṁhitā ch. 36 Śls. 64, 65.
 "चतुर्षु वेदेष्व्" इति +++(अध्याहृत्य)+++ श्रुति-विप्रतिषेधात्,  
 तन्त्राणां परस्-पर-विप्रतिषेधाद् वा ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -895,10 +970,10 @@ Cf. Śaṅkara on II-ii-45 - 'विप्रतिषेधाच् च'
 तस्मात् असङ्गतैषा कल्पनेति सिद्धम् ॥ ४५ ॥
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 यत्परं विप्रतिषेधात् इति चतुर्षु वेदेषु इति श्रुतिविप्रतिषेधात् तन्त्राणां परस्परविप्रतिषेधाद्वा ।  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -906,15 +981,17 @@ Cf. Śaṅkara on II-ii-45 - 'विप्रतिषेधाच् च'
 अप्रमाणम् इति तत्र श्रुति-विप्रतिषेधस्तु प्रागेव प्रत्युक्तः, 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 The former alternative, incompatibility with Revelation has already been refuted as being without valid basis. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 अप्रमाणमिति तत्र श्रुतिविप्रतिषेधस्तु प्रागेव प्रत्युक्तः, 
+</details>
 </details>
 
 
@@ -923,6 +1000,8 @@ The former alternative, incompatibility with Revelation has already been refuted
 परस्-पर-विप्रतिषेधस् तु  
 प्रधान-गुण--सामान्य-विशेषादि-न्याय- संपादित-वचन-व्यक्तीनां तन्त्राणां नास्त्य् एव 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -940,6 +1019,7 @@ Mutual conflict between the Pañcarātra Tantras themselves, whose terminologica
 
 परस्परविप्रतिषेधस् तु प्रधानगुणसामान्यविशेषादिन्यायसंपादितवचनव्यक्तीनां तन्त्राणां नास्त्येव 
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -955,6 +1035,8 @@ Mutual conflict between the Pañcarātra Tantras themselves, whose terminologica
 
 इति, 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -982,6 +1064,7 @@ Vedāntadeśika too quotes this in his Nyāyapariśuddhi, p.151.
 > न्याय-सम्पादित-व्यक्ति  
 पश्चाद्-वाक्यार्थ-बोधकम्॥ 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -992,6 +1075,8 @@ Vedāntadeśika too quotes this in his Nyāyapariśuddhi, p.151.
 तन्-निराकरण-परतया सूत्रं व्याख्यायमानं  
 व्याख्यातॄणाम् एवाख्यातिं ख्यापयतीत्यलं प्रबन्धेन । +++(4)+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -1014,4 +1099,5 @@ Enough.
 <details><summary>मूलम्</summary>
 
 तस्मात् सूत्रकारेण इदं महोपनिषदम् इत्यादिवचनैर्वेदेभ्योविशेषेणाभिमततरप्रामाण्येषु पञ्चरात्रतन्त्रेष्वविद्यमानजीवोत्पत्तिप्रतिपादनाध्यारोपेण तन्निराकरणपरतया सूत्रं व्याख्यायमानं व्याख्यातॄणामेवाख्यातिं ख्यापयतीत्यलं प्रबन्धेन ।
+</details>
 </details>

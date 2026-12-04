@@ -20,6 +20,8 @@ title = "१३ ब्रह्म-शिवान्तर्यामिता
 इति ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>नीलमेघः</summary>
 
 [[२२७]]  
@@ -46,8 +48,6 @@ title = "१३ ब्रह्म-शिवान्तर्यामिता
 
 </details>
 
-
-
 <details><summary>मूलम्</summary>
 
 महाभारते च ब्रह्मरुद्रसंवादे  
@@ -64,6 +64,7 @@ title = "१३ ब्रह्म-शिवान्तर्यामिता
 इति । 
 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -77,6 +78,8 @@ title = "१३ ब्रह्म-शिवान्तर्यामिता
 इति । 
 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः</summary>
 
@@ -100,7 +103,6 @@ title = "१३ ब्रह्म-शिवान्तर्यामिता
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 तथा तत्रैव
@@ -111,6 +113,7 @@ title = "१३ ब्रह्म-शिवान्तर्यामिता
 > स विषेहे महेश्वरः । 
 
 इति । 
+</details>
 </details>
 
 
@@ -129,6 +132,8 @@ title = "१३ ब्रह्म-शिवान्तर्यामिता
 
 इत्यर्थः ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः</summary>
 
@@ -158,7 +163,6 @@ title = "१३ ब्रह्म-शिवान्तर्यामिता
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 तत्रैव
@@ -170,5 +174,6 @@ title = "१३ ब्रह्म-शिवान्तर्यामिता
 
 इति -  
 अन्तरात्मतयावस्थितनारायणदर्शितपथौ ब्रह्मरुद्रौ सृष्टिसंहारकार्यकराव् इत्यर्थः ।
+</details>
 </details>
 

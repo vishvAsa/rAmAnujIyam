@@ -10,6 +10,8 @@ title = "०३ नानुमानम्"
 नतरां तन्-मूलतया पञ्च-रात्र-स्मृतिः प्रमाणम् ।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 To sum up:  
@@ -34,10 +36,10 @@ its authority is entirely non-existent.
 Relation of means to ends - namely, the Pañcaratra postulation that such tantric ceremonies as consecration (ditsa), etc, are means leading to the summum bonum. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 तस्मादस्मदादिषु अनालोचितपरचेतनातिरेकपरिकल्पनाऽल्पीयसीति नाभिप्रेतसाध्यसाधनसम्बन्धे प्रत्यक्षं प्रमाणं, नतरां तन्मूलतया पञ्चरात्रस्मृतिः प्रमाणम् ।  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -46,6 +48,8 @@ Relation of means to ends - namely, the Pañcaratra postulation that such tantri
 +++(धूम-वह्नयोर् इव)+++ अविनाभावाधारणाधीनोदयम् अनुमानम् उत्पत्तुम् अलम् -   
 न ह्य् अ-दृष्ट-चर-वह्नयस् तद्-अविना-भावितया धूमम् अनुसंदधति ।+++(5)+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -65,7 +69,6 @@ the mountain has fire, because it has smoke,
 as in the case of the kitchen. 
 </details>
 
-
 <details><summary>नरसिंहः</summary>
 
 Vide Siddhitraya: Īśvara°, pp. 233-34, for almost parallel statements.
@@ -77,4 +80,5 @@ Vide Siddhitraya: Īśvara°, pp. 233-34, for almost parallel statements.
 
 न च करणपथदूरवर्तिनि प्रस्तुतवस्तुन्यविनाभावाधारणाधीनोदयमनुमानमुत्पत्तुमलम् -
 न ह्यदृष्टचरवह्नयस्तदविनाभावितया धूममनुसंदधति ।
+</details>
 </details>

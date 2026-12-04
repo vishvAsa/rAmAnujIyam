@@ -13,6 +13,8 @@ title = "०३ वेदान्त-वाक्यानि"
 अत्यर्थ-प्रियस् तत्-प्राप्ति-फलः ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>rAghavAchAr</summary>
 
 1. The crown of Vedas i.e., The Upanishads, which lays down the good of the whole  world, enshrines this truth: A seeker, after first acquiring a true understanding of  the individual self and the Supreme and equipped with the performance of the duties  pertaining to his station in life, must devote himself to the meditation, worship and  adoring salutation of the blessed feet of the supreme Person. This done with immeasurable  joy leads to the attainment of the Supreme. 
@@ -50,10 +52,10 @@ in (2) it is that of Bhaskara, the exponent of one school of Bhedabheda and in
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 अशेषजगद्धितानुशासनश्रुतिनिकरशिरसि समधिगतो ऽयम् अर्थः जीवपरमात्मयाथात्म्यज्ञानपूर्वकवर्णाश्रमधर्मेतिकर्तव्यताकपरमपुरुषचरणयुगलध्यानार्चनप्रणामादिर् अत्यर्थप्रियस् तत्प्राप्तिफलः ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -75,6 +77,8 @@ in (2) it is that of Bhaskara, the exponent of one school of Bhedabheda and in
 वेदान्त-वाक्य-जातम्, 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>rAghavAchAr</summary>
 
 The individual self is subject to beginningless nescience, which has brought about an  accumulation of karma, of the nature of both merit and demerit. The flood of such  karma causes his entry into four kinds of bodies — heavenly, human, animal and plant  beginning with that of Brahma downwards. This ingression into bodies produces the  delusion of identity with those respective bodies (and the consequent attachments and  aversions). This delusion inevitably brings about all the fears inherent in the state of  worldly existence. The entire body of Vedanta aims at the annihilation of these fears. To  accomplish their annihilation they teach the following:  
@@ -87,7 +91,6 @@ The individual self is subject to beginningless nescience, which has brought abo
 The Vedanta aims at making known the goal attainable through such a life of meditation,  the goal being the realization, of the real nature of the individual self and after and through  that realization, the direct experience of Brahman, which is of the nature of bliss  [[10]] infinite and perfect. 
 
 </details>
-
 
 <details><summary>rAjagopAla</summary>
 
@@ -114,10 +117,10 @@ This is the gist of the Upanishads whose aim is to impart distinctive knowledge 
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 अस्य जीवात्मनो ऽनाद्यविद्यासंचितपुण्यपापरूपकर्मप्रवाहहेतुकब्रह्मादिसुरनरतिर्यक्स्थावरात्मकचतुर्विधदेहप्रवेशकृततत्तदभिमानजनितावर्जनीयभवभयविध्वंसनाय देहातिरिक्तात्मस्वरूपतत्स्वभावतदन्तर्यामिपरमात्मस्वरूपतत्स्वभावतदुपासनतत्फलभूतात्मस्वरूपाविर्भावपूर्वकानवधिकातिशयानन्दब्रह्मानुभवज्ञापने प्रवृत्तं हि वेदान्तवाक्यजातम्, 
+</details>
 </details>
 
 ## उदाहरणानि
@@ -126,6 +129,8 @@ This is the gist of the Upanishads whose aim is to impart distinctive knowledge 
 तत् त्वम् असि ।  
 अयम् आत्मा ब्रह्म ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>rAghavAchAr</summary>
 
@@ -140,12 +145,12 @@ The passages to this effect may be illustrated by the following: ‘That  thou a
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 तत् त्वम् असि ।  
 अयम् आत्मा ब्रह्म ।  
 
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -158,11 +163,12 @@ The passages to this effect may be illustrated by the following: ‘That  thou a
 स त आत्मान्तर्याम्य् अमृतः । 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>rAghavAchAr</summary>
 
 ‘He who dwells in the  self, who is in the self, whom the self does not know, whose body this self is, who rules  this self from within, that one is your self, the inner Ruler, the Immortal. (Brh. Ar. 5:7)’;  
 </details>
-
 
 <details><summary>rAjagopAla</summary>
 
@@ -181,12 +187,15 @@ The passages to this effect may be illustrated by the following: ‘That  thou a
 
 य आत्मनि तिष्ठन्न् आत्मनो ऽन्तरो यम् आत्मा न वेद यस्यात्मा शरीरं य आत्मानम् अन्तरो यमयति स त आत्मान्तर्याम्य् अमृतः । 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एष सर्व-भूतान्तरात्मा ऽपहत-पाप्मा  
 दिव्यो देव एको नारायणः ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>rAghavAchAr</summary>
 
@@ -203,10 +212,10 @@ This (Being) is the innermost soul of all beings, free from all imperfections, r
 जीवों का अन्तरात्मा परमात्मा कौन देवता है ? इस अर्थ को एक वाक्य बतलाता है । वह यह है कि " एप सर्वभूतान्तरात्मा श्रपहतपाप्मा दिव्यो देव एको नारायण." अर्थात् पापरहित यह सर्वभूतों का अन्तरात्मा दिव्य देव एक नारायण ही है । इस वाक्य से सिद्ध होता है कि नारायणदेव ही अन्तरात्मा है ।  
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 एष सर्वभूतान्तरात्मापहतपाप्मा दिव्यो देव एको नारायणः ।  
+</details>
 </details>
 
 
@@ -217,11 +226,13 @@ This (Being) is the innermost soul of all beings, free from all imperfections, r
 यज्ञेन दानेन तपसा ऽनाशकेन । 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>rAghavAchAr</summary>
 
 ‘The Brahmanas desire to know this one, through the study of the  Vedas, through sacrifices, charity, austerities and fasting (Brh. Ar. 6:4:22)’; 
 </details>
- 
+
 <details><summary>rAjagopAla</summary>
 
 "The seers of Brahman long to know Him with the help of the Vedic texts, by the performance of sacrifices (yajna) in accordance with varna and asrama, by charitable gifts, by tapas (meditation) and by freedom from desires. Brh. Up. 6-4-22. 
@@ -232,11 +243,10 @@ This (Being) is the innermost soul of all beings, free from all imperfections, r
 वर्णाश्रमधर्मों के अनुष्ठान से ब्रह्मविद्या सिद्ध होती है । इस अर्थ को एक वाक्य बतलाता है । वह यह है कि " तमेतं वेदानुवचनेन ब्राह्मणा विविदिषन्ति यज्ञेन दानेन तपसाऽनाशकेन" अर्थात् ब्राह्मण वेदाध्ययन यज्ञ दान तपस्या और उपवास इत्यादि के द्वारा ब्रह्मविद्या को प्राप्त करना चाहते हैं । इससे सिद्ध होता हैं कि वेदाध्ययन यज्ञ दान और तपस्या इत्यादि के द्वारा ही ब्रह्मविद्या प्राप्त हो सकती है । ये ब्रह्मविद्या के अङ्ग हैं ।  
 </details>
 
-
-
 <details><summary>मूलम्</summary>
 
 तम् एतं वेदानुवचनेन ब्राह्मणा विविदिषन्ति यज्ञेन दानेन तपसानाशकेन । 
+</details>
 </details>
 
 
@@ -244,6 +254,8 @@ This (Being) is the innermost soul of all beings, free from all imperfections, r
 
 ब्रह्मविद् आप्नोति परम् । 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>rAghavAchAr</summary>
 
@@ -268,10 +280,10 @@ NOTE :—According to Ramanuja, the word knows (veda) here means adores
 परब्रह्म को प्राप्त करता है । इससे सिद्ध होता है कि उपासनरूप ब्रह्मविद्या ही ब्रह्मप्राप्ति का साधन है ।  
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 ब्रह्मविद् आप्नोति परम् । 
+</details>
 </details>
  
 
@@ -285,11 +297,13 @@ NOTE :—According to Ramanuja, the word knows (veda) here means adores
 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>rAghavAchAr</summary>
 
 ‘He who knows him thus attains immortality  here. There is no other pathway to this goal (Pu.Suk. 6)’. 
 </details>
- 
+
 <details><summary>rAjagopAla</summary>
 
 "He who knows Him in this manner becomes immortal (free from bonds). There is no other way of attaining" (Purusha Suktu), and there are other texts like it. 
@@ -310,4 +324,5 @@ Note -Knows means worships or adores. Vide Note above.
 
 इत्यादिकम् ।
 
+</details>
 </details>

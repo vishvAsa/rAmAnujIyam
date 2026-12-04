@@ -11,17 +11,19 @@ title = "०८ तन्त्रान्तराद् भेदः"
 विभ्रमाद्य् अपि **संभवि** ॥  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 83\. This argument cannot be extended to other Tantras,  
 for in the various authors of those Tantras error etc. is possible.  
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 न च तन्त्रान्तरेष्वेष न्यायः प्रसरमर्हति ।  
 यतस्तत्तन्निबन्द्धॄणां विभ्रमाद्यपि संभवि ॥  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -32,6 +34,8 @@ for in the various authors of those Tantras error etc. is possible.
 मूलं तैर् एव नेष्यते ॥  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 It is impossible that Perception [[69]] 
@@ -39,11 +43,11 @@ or another means of knowledge forms the basis for the other Tantras,
 and they themselves do also not claim that Scripture is the basis.  
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 प्रत्यक्षादिप्रमाणानां न हि मूलत्वसम्भवः ।  
 तन्त्रान्तरेषु शास्त्रन्तु मूलं तैरेव नेष्यते ॥  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -53,6 +57,8 @@ and they themselves do also not claim that Scripture is the basis.
 प्रत्यक्ष-श्रुति-मूलत्व-  
 कल्पना तेषु **बाध्यते** ॥  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -66,6 +72,7 @@ the view that these Tantras are based on Perception or Scripture is sublated.
 अन्यच्च वेदसिद्धान्तविरुद्धार्थाभिधानतः ।  
 प्रत्यक्षश्रुतिमूलत्वकल्पना तेषु बाध्यते ॥  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -74,6 +81,8 @@ the view that these Tantras are based on Perception or Scripture is sublated.
 चतुर्-विधा हि तत्-सिद्ध-  
 चर्या-मार्गानुसारिणः ॥  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -90,6 +99,7 @@ The followers of the Māheśvara Doctrine are fourfold : Śaivas, Pāśupatas, K
 यथा माहेश्वरे तन्त्रे विरुद्धं बहु जल्पितम् ।  
 चतुर्विधा हि तत्सिद्धचर्यामार्गानुसारिणः ॥  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -98,6 +108,8 @@ The followers of the Māheśvara Doctrine are fourfold : Śaivas, Pāśupatas, K
 शैवास्, तत्र च कापालं  
 मतम् एवं प्रचक्षते ॥  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -146,6 +158,7 @@ For a history and philosophy of these different schools of Śaivism from inscrip
 यथा कापालिकाः कालामुखाः पाशुपतास्तथा ।  
 शैवास्तत्र च कापालं मतमेवं प्रचक्षते ॥  
 </details>
+</details>
 
 ## कापालिकाः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -155,6 +168,8 @@ For a history and philosophy of these different schools of Śaivism from inscrip
 अपवर्ग-फल-**प्राप्तिर्**  
 **न ब्रह्मावगमाद्** इति ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -178,6 +193,7 @@ Passages to be identified.
 मुद्रिकाषट्कविज्ञानात् पुनस्तस्यैव धारणात् ।  
 अपवर्गफलप्राप्तिर्न ब्रह्मावगमादिति ॥
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -190,6 +206,8 @@ Passages to be identified.
 ध्यात्वा निर्वाणम् ऋच्छति ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 As they say, 
@@ -199,12 +217,12 @@ As they say,
 > and meditates upon the self in the vulva posture, attains nirvana." 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 तथाऽहुः ।  
 मुद्रिकाषट्कतत्त्वज्ञः परमुद्राविशारदः ।  
 भगासनस्थमात्मानं ध्यात्वा निर्वाणमृच्छति ॥
+</details>
 </details>
 
 
@@ -218,17 +236,19 @@ As they say,
 च मुद्रा-षट्कं **प्रचक्षते** ॥  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 The six mudrikas of the Kāpālikas are stated to be the earring, necklace, pendent, head ornament, ashes and the sacrificial thread: 
 </details>
-
 
 <details><summary>मूलम्</summary>
 
 तथा -  
 कर्णिकां रुचकञ्चैव कुण्डलञ्च शिखामणिम् ।  
 भस्म यज्ञोपवीतञ्च मुद्राषट्कं प्रचक्षते ॥  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -239,17 +259,19 @@ The six mudrikas of the Kāpālikas are stated to be the earring, necklace, pend
 **न** भूय इह **जायते** ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 there are two more subsidiary mudras described, namely skull and skull-staff.  
 One whose body is marked by these mudras will not be reborn in the world." 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 कपालमथ खट्वाङ्गमुपमुद्रे प्रकीर्तिते ।  
 आभिर्मुद्रितदेहस्तु न भूय इह जायते ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -258,6 +280,8 @@ One whose body is marked by these mudras will not be reborn in the world."
 निन्दित-भगासन-स्थ-देह-ध्यानस्यापवर्ग-साधनत्वं श्रुतयो **मृष्यन्ति**,  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 Now, the śrutis do not bear out their view that the knowledge of such paraphernalia, the wearing of them  
@@ -265,11 +289,10 @@ and the concentration on the body in the immoral vulva posture
 are means to attain release,  
 </details>
 
-
-
 <details><summary>मूलम्</summary>
 
 न चेदृशमुद्रिकाषट्कपरिज्ञान -तद्धारण -निन्दितभगासनस्थदेहध्यानस्यापवर्गसाधनत्वं श्रुतयो मृष्यन्ति, 
+</details>
 </details>
 
 
@@ -280,6 +303,8 @@ are means to attain release,
 **आचक्षते** -
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 for the śrutis expound that  
@@ -287,10 +312,10 @@ release is attainable only by one who has renounced all sensual desires of this 
 and who concentrates on the soul Vasudeva as the cause of the entire Universe: 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 ता ह्यैहिकामुष्मिकसकलविषयाभिलाषविमुखस्य अखिलजगत्कारणवासुदेवात्मभावैकलभ्यं मोक्षमाचक्षते ।  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -301,6 +326,8 @@ and who concentrates on the soul Vasudeva as the cause of the entire Universe:
 
 इत्य्-आद्याः, 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -317,6 +344,7 @@ Taittirīya Āraṇyaka III. xiii. 1; also Śvetāśvatara VI. 15.
 
 तमेव विदित्वा अतिमृत्युमेति नान्यः पन्था अयनाय विद्यते इत्याद्याः, 
 </details>
+</details>
 
 ## कालामुखाः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -326,6 +354,8 @@ Taittirīya Āraṇyaka III. xiii. 1; also Śvetāśvatara VI. 15.
 तत्-प्राशन--लगुड-धारण--सुरा-कुम्भ-स्थापन--तत्-स्थ-देवतार्चनादेर् एव  
 दृष्टादृष्टाभीष्ट-**सिद्धिम् अभिदधानाः** श्रुति-बहिष्कृता एव ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>विश्वास-टिप्पनी</summary>
 
@@ -337,7 +367,6 @@ Taittirīya Āraṇyaka III. xiii. 1; also Śvetāśvatara VI. 15.
 > Many antinomian Kapalika rituals were first developed by Lakula-s/Kalamukha-s, the former just took it further. In his thesis Schwartz compares Ramanuja's description of the Kalamukha to the Pingalamata I believe; it matches up very well, but the latter is not Atimargic per se. - Andra 
 
 </details>
-
 
 <details><summary>Buitenen</summary>
 
@@ -356,6 +385,7 @@ these teachings are outside the Veda.
 
 एवं कालामुखा अपि समस्तशास्त्रप्रतिषिद्धकपालभोजन-शवभस्मस्नान तत्प्राशन -लगुडधारण सुराकुम्भस्थापन तत्स्थदेवतार्चनादेरेव दृष्टादृष्टाभीष्टसिद्धिमभिदधानाः श्रुतिबहिष्कृता एव ।  
 </details>
+</details>
 
 ## पाशुपताः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -364,6 +394,8 @@ these teachings are outside the Veda.
 तद् अपि श्रुति-बहिष्-कृतम् एव ।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 84\. Also some of the teachings of the Pasupatas and the Saivas  
@@ -371,10 +403,10 @@ in which compatible and incompatible elements are indiscriminately mixed
 are likewise outside the Veda, 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 यदपि पाशुपतशैवाभ्यां विरुद्धाविरुद्धसममुग्धं किञ्चिदभिहितं तदपि श्रुतिबहिष्कृतमेव ।  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -382,15 +414,17 @@ are likewise outside the Veda,
 तत्रैषा पाशुपतप्रक्रिया ।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 The Pasupata system is as follows: 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 तत्रैषा पाशुपतप्रक्रिया ।  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -400,6 +434,8 @@ The Pasupata system is as follows:
 स तेषाम् **उपकाराय**  
 पञ्चाध्यायीम् **अचीकॢपत्** ॥  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -427,6 +463,7 @@ Also see ibid:
 जीवाः पशव उच्यन्ते तेषामधिपतिश्शिवः ।  
 स तेषामुपकाराय पञ्चाध्यायीमचीकॢपत् ॥  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -437,6 +474,8 @@ Also see ibid:
 
 इति,  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -474,6 +513,7 @@ For a more detailed explanation of these categories, see Liṅgādhāraṇacandr
 
 इति,  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -483,6 +523,8 @@ For a more detailed explanation of these categories, see Liṅgādhāraṇacandr
 तत्-कला कारणान्तरम् ॥  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 The Cause is of two kinds, material and instrumental.  
@@ -490,11 +532,11 @@ Rudra is the instrumental cause
 and a sixteenth part of him is the material cause.  
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 उपादानं निमित्तञ्च व्याख्यातं कारणं द्विधा ।  
 निमित्तकारणं रुद्रस्तत्कला कारणान्तरम् ॥  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -504,6 +546,8 @@ and a sixteenth part of him is the material cause.
 **योगो** धारणम् उच्यते हृदि धियाम् ओङ्कार-पूर्वन् तथा   
 **दुःखान्तो** हि मतो ऽपवर्ग - इति ते पञ्चापि **संकीर्तिताः** +++(पूर्वश्लोकस्थ-कारणेन सह)+++ ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -543,6 +587,7 @@ Mahat - The highest material evolute.
 योगो धारणमुच्यते हृदि धियामोङ्कारपूर्वन्तथा ।  
 दुःखान्तो हि मतोऽपवर्ग इति ते पञ्चापि संकीर्तिताः ॥
 </details>
+</details>
 
 ## मुक्ति-कल्पना
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -551,15 +596,17 @@ Mahat - The highest material evolute.
 ताम् एव निश्शेष-वैशेषिकात्म-गुणोच्छेद-लक्षणां मुक्तिं **मन्यते**। 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 The system holds that this cessation or release is defined by the annihilation of all the qualities of the differential soul. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 आत्यान्तिकी दुःखनिवृत्तिर्दुखान्तशब्देनोक्ता तामेव निश्शेषवैशेषिकात्मगुणोच्छेदलक्षणां मुक्तिं मन्यते
+</details>
 </details>
 
 
@@ -567,22 +614,26 @@ The system holds that this cessation or release is defined by the annihilation o
 
 इयमेव चेश्वरकल्पना शैवानामन्येषां च ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
 This conception of God is held by the Saivas as well as the others. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 इयमेव चेश्वरकल्पना शैवानामन्येषां च ।  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सेयं सर्वा श्रुति-विरुद्धा कल्पना यतः -  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -599,6 +650,7 @@ This line is wanting in two syllables. Or, this may be taken as a prose passage.
 
 सेयं सर्वा श्रुतिविरुद्धा कल्पना यतः -  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -608,17 +660,19 @@ This line is wanting in two syllables. Or, this may be taken as a prose passage.
 तत्र तत्रासकृच् छृतः ॥  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 it is revealed in śruti that the Supreme Brahman is both the material and the instrumental cause of the Universe.  
 Also, it is repeatedly revealed in the scriptures that release consists in perfect bliss. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 जगन्निमित्तोपादानं परं ब्रह्म श्रुतौ श्रुतम् ।  
 महानन्दात्मको मोक्षस्तत्रतत्रासकृच्छृतः ॥  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -629,17 +683,19 @@ Also, it is repeatedly revealed in the scriptures that release consists in perfe
 किञ्चिन् नैव **प्रतीक्षते** ॥  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 As the authoritativeness of these Tantras is already vitiated by their mutual contradictions,  
 it is not really necessary for them to be rejected with the stick of the Veda. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 परस्परविरोधेन व्याहतैषां प्रमाणता ।  
 त्रयीदण्डप्रतिक्षेपं किञ्चिन्नैव प्रतीक्षते ॥  
+</details>
 </details>
 
 
@@ -651,6 +707,8 @@ it is not really necessary for them to be rejected with the stick of the Veda.
 ततोऽपि श्रुति-बाह्यता ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 85\. Moreover, the Saivas etc. accept stages of life etc.  
@@ -659,11 +717,11 @@ that is proved by the Veda
 and are consequently outside the Veda. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 किञ्च शैवादयोवेदसिद्धवर्णाश्रमाद्बहिः ।  
 कल्पयन्त्याश्रमादीनि ततोऽपि श्रुतिबाह्यता ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -677,6 +735,8 @@ and are consequently outside the Veda.
 
 इति ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -700,6 +760,7 @@ Every school of thought stresses the importance of its own dīkṣā-ceremony. S
 
 इति ।  
 </details>
+</details>
 
 ## तन्त्रान्तर-मूलम्
 ### शिवाप्रणीतता
@@ -708,15 +769,17 @@ Every school of thought stresses the importance of its own dīkṣā-ceremony. S
 न च वाच्यम् "अ-प्रमाण-भूतम् इयन्तं ग्रन्थराशिं कथं प्रत्ययिततरो रुद्रः प्रणयती"ति ।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 86\. Let it not be said, How could Rudra, who is very trustworthy, promulgate such a vast collection of texts which are not authoritative?
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 न च वाच्यम् अप्रमाणभूतमियन्तं ग्रन्थराशिं कथं प्रत्ययिततरो रुद्रः प्रणयतीति ।  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -724,6 +787,8 @@ Every school of thought stresses the importance of its own dīkṣā-ceremony. S
 न च समान-नाम-निर्मातृ-स्मरण-निबन्धनम् इति युक्तम्  
 अति-प्रसङ्गादिति, यतः-
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -736,6 +801,7 @@ Every school of thought stresses the importance of its own dīkṣā-ceremony. S
 
 न च समाननामनिर्मातृस्मरणनिबन्धनमिति युक्तम् अति-प्रसङ्गादिति, यतः-
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -744,6 +810,8 @@ Every school of thought stresses the importance of its own dīkṣā-ceremony. S
 वेद-बाधान्, **न** चान्यत्र +++(पाञ्चरात्रादौ)+++  
 तावता **ऽतिप्रसज्यते** ॥  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -770,6 +838,7 @@ Cf. Tantraśuddha, P.17:
 नामैकत्वकृतभ्रान्तिकल्पनाऽप्युपपद्यते ।  
 वेदबाधान्न चान्यत्र तावताऽतिप्रसज्यते ॥  
 </details>
+</details>
 
 ### प्रमादः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -777,15 +846,17 @@ Cf. Tantraśuddha, P.17:
 प्रमादोऽपि च नात्यन्तं रुद्रादिषु न सम्भवी ।+++(4)+++  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 And error is not entirely impossible in the case of such persons as Rudra etc. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 प्रमादोऽपि च नात्यन्तं रुद्रादिषु न सम्भवी ।  
+</details>
 </details>
 
 ### मोह-शास्त्रम्
@@ -796,6 +867,8 @@ And error is not entirely impossible in the case of such persons as Rudra etc.
 इति नावश्यं प्रमाद एवाश्रयितव्यः,
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 Or else one may reason that since Rudra may have composed such a system  
@@ -804,10 +877,10 @@ because he is known as a promulgator of deceitful doctrines,
 it is not even necessary to assume error on his part. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 यद्वा रुद्रस्य मोहशास्त्रप्रणेतृतयाऽवगतत्वाद् व्यामोहयितुमेव हीदृशशास्त्रप्रणयनमुपपद्यत इति नावश्यं प्रमाद एवाश्रयितव्यः,
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -819,6 +892,8 @@ it is not even necessary to assume error on his part.
 कुहकादीन्द्र-जालानि  
 विरुद्धाचरणानि च ॥  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -842,6 +917,7 @@ For thus it reads in the Varaha Purana,
 त्वं हि रुद्र! महाबाहो! मोहशास्त्राणि कारय ।  
 कुहकादीन्द्रजालानि विरुद्धाचरणानि च ॥  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -852,6 +928,8 @@ For thus it reads in the Varaha Purana,
 
 इति ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -881,6 +959,7 @@ The ptd. text of the purāṇa has the following line in the place of this verse
 
 इति ।  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -888,6 +967,8 @@ The ptd. text of the purāṇa has the following line in the place of this verse
 प्रस्तुत-शैवाद्य्-आगमानां स्वयम् एव  
 वेद-बाह्यत्वं वेद-मार्गाप-भ्रष्ट-जनाधिकारित्वं तद्-व्यामोहैक-प्रयोजनतां च **दर्शयति** ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -898,10 +979,10 @@ that only apostates from the Veda are qualified for these doctrines
 and that their only purpose is just to deceive them. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 तथा तत्रैव भगवान् रुद्रः प्रस्तुतशैवाद्यागमानां स्वयमेव वेदबाह्यत्वं वेदमार्गापभ्रष्टजनाधिकारित्वं तद्व्यामोहैकप्रयोजनतां च दर्शयति ।  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -911,6 +992,8 @@ and that their only purpose is just to deceive them.
 नय-सिद्धान्त-मार्गेण  
 मया शास्त्रं **प्रदर्शितम्** ॥  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -938,6 +1021,7 @@ The ptd. edn. has the following reading:
 ये वेदमार्गनिर्मुक्तास्तेषाम्मोहार्थमेव च ।  
 नयसिद्धान्तमार्गेण मया शास्त्रं प्रदर्शितम् ॥  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -946,6 +1030,8 @@ The ptd. edn. has the following reading:
 शास्त्रेष्व् अभिरतो लोको  
 **न** वेदान् बहु **मन्यते** ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -971,6 +1057,7 @@ Ch. 70. śl. 38b-39a. Variant for the second line:
 तस्मादारभ्य कालात्तु मत्प्रणीतेषु सत्तमाः ।  
 शास्त्रेष्वभिरतो लोको न वेदान् बहु मन्यते ।  
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -978,6 +1065,8 @@ Ch. 70. śl. 38b-39a. Variant for the second line:
 > तथा पाशुपतादीनि  
 > प्रवर्तन्ते कलौ युगे ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -1000,6 +1089,7 @@ Ibid*. śl. 43a. Variant:
 
 तथा पाशुपतादीनि प्रवर्तन्ते कलौ युगे ॥
 </details>
+</details>
 
 ## विरुद्धाचरणम्
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1007,6 +1097,8 @@ Ibid*. śl. 43a. Variant:
 तथा च भगवत्-परिवारत्व-व्यतिरेकेण  
 स्व-प्रधान-पूजां पाशुपतादि-तन्त्र-सिद्धां वेद-बाह्यां दर्शयति । +++(4)+++ 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -1016,10 +1108,10 @@ is different
 and does not form part of the worship of the Bhagavan: 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 तथा च भगवत्परिवारत्वव्यतिरेकेण स्वप्रधानपूजां पाशुपतादितन्त्रसिद्धां वेदबाह्यां दर्शयति ।  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1030,12 +1122,13 @@ and does not form part of the worship of the Bhagavan:
 कनिष्ठम् मोहनं नृणाम् ॥  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 "The said act of worship concerning me which is being observed is really outside the Veda.  
 This ritual called Pasupata is the lowliest and deceives men.188" 
 </details>
-
 
 <details><summary>Buitenen - Notes</summary>
 
@@ -1052,6 +1145,7 @@ To be identified.
 तद्वेदबाह्यं कर्मोक्तं मामुद्दिश्योपसेव्यते ।  
 तद्वै पाशुपतं नाम कनिष्ठम्मोहनं नृणाम् ॥  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1060,6 +1154,8 @@ To be identified.
 इत्य्-आदि-वाक्य-जातानि  
 न लिख्यन्तेऽतिगौरवात् ॥  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -1089,6 +1185,7 @@ The next line ( 41a ) of the purāṇa may also be noted:
 मां विष्णुव्यतिरेकेण पूजयन्ति नराधमाः ।  
 इत्यादिवाक्यजातानि न लिख्यन्तेऽतिगौरवात् ॥  
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1096,16 +1193,18 @@ The next line ( 41a ) of the purāṇa may also be noted:
 व्यक्तञ्च वेदबाह्यत्वम् एतच्-छास्त्रानुगामिनाम् ।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 It is clear enough that those who follow these scriptures  
 are outside the Veda, 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 व्यक्तञ्च वेदबाह्यत्वमेतच्छास्त्रानुगामिनाम् ।  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1117,6 +1216,8 @@ are outside the Veda,
 **भविष्यथ** त्रयी-बाह्या  
 वेद-कर्म-बहिष्-कृताः ॥  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -1139,6 +1240,7 @@ Ch. 71. śl. 40b-41a. Variant for the first line:
 शशाप ताञ्जटाभस्मकपालव्रतधारिणः ।  
 भविष्यथ त्रयीबाह्या वेदकर्मबहिष्कृताः ॥  
 </details>
+</details>
 
 
 
@@ -1154,6 +1256,8 @@ Ch. 71. śl. 40b-41a. Variant for the first line:
 इति, 
 </details>
 
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -1180,21 +1284,24 @@ all these hair-tuft wearing devotees of Rudra are consumed by the fire of Brahma
 स्वच्छन्दव्रतवेषाश्च मिथ्यालिङ्गधरास्तथा ।  
 ब्रह्मशापाग्निनिर्दग्धा रुद्रभक्ता जटाधराः ॥ इति, 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्रसिद्धञ् चैतच् छैवागमेषु ।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 These practices are well-known in the Saiva scriptures: 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 प्रसिद्धञ्चैतच्छैवागमेषु ।  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1206,16 +1313,18 @@ These practices are well-known in the Saiva scriptures:
 इत्यादि ।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 "Rosary, and bracelet in the hand, a hair-tuft on the head, a skull, bathing in ashes etc," 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 रुद्राक्षं कङ्कणं हस्ते जटा चैका च मस्तके ।  
 कपालं भस्मना स्नानम् इत्यादि ।  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1224,16 +1333,18 @@ These practices are well-known in the Saiva scriptures:
 भगवत्-त्यागेन समं वेद-त्यागं कथयति ।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 Similarly, he declares in the Aditya Purana that  
 along with relinquishing the Bhagavan they relinquish the Veda: 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 तथा चैतेषामादित्यपुराणेऽपि भगवत्त्यागेन समं वेदत्यागं कथयति ।  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1245,6 +1356,8 @@ along with relinquishing the Bhagavan they relinquish the Veda:
 
 इति ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -1265,6 +1378,7 @@ Passages to be identified.
 
 इति ।  
 </details>
+</details>
   
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1273,6 +1387,8 @@ Passages to be identified.
 ते च पाषण्डिनो **ज्ञेया**  
 यथा लैङ्गै **समीरितम्** ॥  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -1286,6 +1402,7 @@ for thus it is declared in the Linga Puriņa,
 किञ्चैते वासुदेवस्य मन्दा निन्दां वितन्वते ।  
 ते च पाषण्डिनो ज्ञेया यथा लैङ्गै समीरितम् ॥  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1297,12 +1414,13 @@ for thus it is declared in the Linga Puriņa,
 इति,
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 "Those who consider the Supreme Person to be equal (to Siva)  
 are to be regarded as heretics who are expelled from the Way of the Veda," (not identified.)
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -1310,6 +1428,7 @@ are to be regarded as heretics who are expelled from the Way of the Veda," (not 
 ते वै पाषण्डिनो ज्ञेया वेदमार्गबहिष्कृताः ॥
 
 इति,
+</details>
 </details>
 
 
@@ -1325,12 +1444,13 @@ are to be regarded as heretics who are expelled from the Way of the Veda," (not 
 अपि चेदृशगोचरम् ।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 To conclude, it is these followers of other Tantras of whom it is said, in the smrtis:  
 "Heretics, criminals etc.", that they should not be honoured even with a word;  
 </details>
-
 
 <details><summary>Buitenen - Notes</summary>
 
@@ -1360,6 +1480,7 @@ supra §52.
 पाषण्डिनोविकर्मस्थानित्यादिस्मृतिषूदितम् ॥  
 "या वेद-बाह्या" इत्येतद् अपि चेदृशगोचरम् ।
 </details>
+</details>
 
 ### न वेदाः, न प्रत्यक्षम्
 
@@ -1371,6 +1492,8 @@ supra §52.
 **कल्प्यते** कारणान्तरम् ।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 and the declaration "Which are outside the Veda..."  refers to them.  
@@ -1379,11 +1502,11 @@ that they are based either on Veda or on Perception,
 another cause must be assumed for them. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 तस्मान्न वेदमूलत्वं नापि प्रत्यक्षमूलता ॥  
 तन्त्रान्तराणां युक्तेति कल्प्यते कारणान्तरम् ।  
+</details>
 </details>
 
 ## परतो ऽप्रामाण्यम्
@@ -1395,6 +1518,8 @@ another cause must be assumed for them.
 भवतां ननु दर्शने ।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 87\. OBJECTION. If it is true that for these Tantras another basis must be assumed,  
@@ -1402,11 +1527,11 @@ let the defect be granted.
 But is in your own view knowledge not self-proved? 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 ननु मूलान्तरापेक्षा यदि स्यादस्तु दूषणम् ॥  
 स्वतःप्रमाणं विज्ञानं भवतां ननु दर्शने ।  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1417,6 +1542,8 @@ But is in your own view knowledge not self-proved?
 ताव् अपि द्वाव् इह स्फुटौ ।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 [[74]]   
@@ -1426,11 +1553,11 @@ namely, sublation through ~~Perception~~ origin and through Scripture,
 for both these defects are plain in their case. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 सत्यं तदेव विज्ञानप्रामाण्यमपनीयते ॥  
 बाधकारणदोषाभ्यां तावपि द्वाविह स्फुटौ ।  
+</details>
 </details>
 
 ## नामादि-साम्यम्
@@ -1442,6 +1569,8 @@ for both these defects are plain in their case.
 +++(हेतुना ←)+++ तन्त्रत्वेनाभिधित्सितम् …।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 The equality of Pañcaratra Tantra and those other Tantras  
@@ -1449,11 +1578,11 @@ which has been postulated on the ground that both happen to be Tantra,
 while in fact one of the two is incompatible with Scripture and plainly shows a different provenance,  
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 एवं श्रुतिविरुद्धस्य स्फुटमूलान्तरस्य यत् ॥  
 पञ्चरात्रेण साधर्म्म्यं तन्त्रत्वेनाभिधित्सितम् ।  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1464,15 +1593,17 @@ while in fact one of the two is incompatible with Scripture and plainly shows a 
 यतो मूलत्व-निश्चयः ।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 would mean that Brahmin Murder and Horse Sacrifice are on the same level because both are actions, (which are seen in the scripture, For in that case, we've determined their source).  
 ~~For in the case of Pañcaratra Sastra we have positive certainty that it is based on Scripture and Perception.~~  
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 क्रियात्वेन तु साधर्म्म्यं ब्रह्महत्याऽश्वमेधयोः ॥  
 श्रुतिप्रत्यक्षयोस्तत्र यतोमूलत्वनिश्चयः ।  
+</details>
 </details>

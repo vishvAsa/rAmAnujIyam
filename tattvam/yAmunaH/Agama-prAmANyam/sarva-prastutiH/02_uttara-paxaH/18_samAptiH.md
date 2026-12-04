@@ -10,6 +10,8 @@ title = "१८ समाप्तिः"
 **जीयान्** नाथ-मुनिस् स्व-योग-महिम-प्रत्यक्ष-तत्त्व-त्रयः ॥  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 139\. May Nāthamuni 303 be victorious, he to whom the Three Principles are immediately evident by virtue of his own miraculous power, he by whose pupils the arrogance of the rivals of the Sāttvata Doctrine is terminated after their own view was rent to pieces by variously apposite arguments, he whose spirit is for ever the abode of the feet of Mukunda. 
@@ -17,13 +19,13 @@ title = "१८ समाप्तिः"
 [303]: Predecessor of Yāmuna at Śrīraṅga.  
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 तत्तत्कल्पितयुक्तिभिस्शकलशः कृत्वा तदीयं मतं ।  
 यच्छिष्यैरुदमर्दि सात्त्वतमतस्पर्द्धावतामुद्धतिः ॥  
 यच्चेतत्सतं मुकुन्दचरणद्वन्द्वास्पदं वर्तते ।  
 जीयान्नाथमुनिस्स्वयोगमहिमप्रत्यक्षतत्त्वत्रयः ॥
+</details>
 </details>
 
 
@@ -36,6 +38,8 @@ title = "१८ समाप्तिः"
 सन्तस् सन्तत-गद्य-पद्य-पदवी-**हृद्यानवद्योक्तयः** ।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 May, for the length of this Aeon, play on the pious, enchanting and irreproachable sayings of the extensive collection of prose and verse compositions which eclipse the cleverness of the befuddled, conceited and witless assembly of the evil crowd of the rivals of the Sāttvata doctrine, whose spirit has been increased by the glorious Nāthamunīndra,304 and by which all the unholy powers are cleansed,
@@ -45,11 +49,11 @@ May, for the length of this Aeon, play on the pious, enchanting and irreproachab
 [[122]]
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 आकल्पं विलसन्तु सात्त्वतमतप्रस्पर्द्धिदुष्पद्धतिव्यामुग्धोद्धतदुर्विदग्धपरिषद्वैदग्ध्यविध्वंसिनः ।  
 श्रीमन्नाथमुनीन्द्रवर्द्धितधियोनिर्धूतविश्वाशिवाः सन्तस्सन्ततगद्यपद्यपदवीहृद्यानवद्योक्तयः ।
+</details>
 </details>
 
 
@@ -58,8 +62,11 @@ May, for the length of this Aeon, play on the pious, enchanting and irreproachab
 **इति श्री-यामुन-मुनि-विरचितम् आगम-प्रामाण्यम् ॥**
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मूलम्</summary>
 
 **इति श्री-यामुनमुनिविरचितमागमप्रामाण्यम् ॥**
+</details>
 </details>
 

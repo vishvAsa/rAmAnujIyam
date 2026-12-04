@@ -3,6 +3,8 @@ title = "०४ नियोज्यो नोक्तः स्वर्ग-�
 
 +++
 ## कर्तृत्वोक्त्य्-औचित्यम्
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>नीलमेघः - सङ्गतिः</summary>
 
 "स्वर्ग काम" इत्यादि पद नियोज्यविशेष समर्पक हैं, इस वाद का खण्डन॥
@@ -11,7 +13,6 @@ title = "०४ नियोज्यो नोक्तः स्वर्ग-�
 मीमांसकोक्त कार्य से संबन्ध रखने वाले  
 दूसरे अर्थ का भी खण्डन किया है ।  
 </details>
-
 
 <details><summary>नीलमेघः - यजमानावस्थाः</summary>
 
@@ -36,6 +37,7 @@ title = "०४ नियोज्यो नोक्तः स्वर्ग-�
 इस प्रकार यजमान की  
 तीन अवस्थायें हैं ।  
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -47,6 +49,8 @@ title = "०४ नियोज्यो नोक्तः स्वर्ग-�
 केनावगम्यते +++(हेतुना)+++?  
 +++(यतो नियोज्य-काङ्क्षा नास्ति क्रियापदावयवे क्वचित्। )+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>rAjagopAla</summary>
 
@@ -119,12 +123,12 @@ and we ask "Whence is it inferred?".
 उनका यह सिद्धान्त व्याकरण से विरुद्ध है ।  
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 अपि च स्वर्गकामो यजेतेत्यादिषु  
 लकारवाच्यकर्तृविशेषसमर्पणपराणां स्वर्गकामादिपदानां  
 नियोज्यविशेषसमर्पणपरत्वं शब्दानुशासनविरुद्धं केनावगम्यते ।  
+</details>
 </details>
 
 
@@ -142,6 +146,8 @@ and we ask "Whence is it inferred?".
 
 इति हि +++(अनुमानेन, परम्परया)+++ स्वर्ग-साधनत्व-निश्चयः +++(याग-कर्मणः)+++ । 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः - मीमांसकोक्तिः</summary>
 
@@ -219,6 +225,7 @@ and we ask "Whence is it inferred?".
 
 इति चेत् - नियोज्यत्वान्वयो ऽपि न घटत इति हि स्वर्गसाधनत्वनिश्चयः । 
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -228,6 +235,8 @@ and we ask "Whence is it inferred?".
 +++(न भवतां नियोज्यान्वय इव शास्त्रासिद्धे)+++  
 +++(प्राग्-अ-ज्ञातः)+++ स्वर्ग-साधनत्व-निश्चयः क्रियते …  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः</summary>
 
@@ -241,11 +250,11 @@ and we ask "Whence is it inferred?".
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 स तु शास्त्रसिद्धे  
 कर्तृत्वान्वये स्वर्गसाधनत्वनिश्चयः क्रियते । 
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -262,6 +271,8 @@ and we ask "Whence is it inferred?".
 
 एवम् अत्रापि भवति । 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः</summary>
 
@@ -280,12 +291,12 @@ and we ask "Whence is it inferred?".
 व्याकरण शास्त्र और युक्ति से संगत होता है।  
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 यथा भोक्तुकामो देवदत्तगृहं गच्छेद् इत्युक्ते भोजनकामस्य देवदत्तगृहगमने कर्तृत्वश्रवणाद् एव प्रागज्ञातम् अपि भोजनसाधनत्वं देवदत्तगृहगमनस्यावगम्यते । 
 
 एवम् अत्रापि भवति । 
+</details>
 </details>
 
 ## बुद्धि-कर्तृत्व-कल्पनम् अयुक्तम्
@@ -295,6 +306,8 @@ and we ask "Whence is it inferred?".
 क्रियान्तरे कर्तृत्व-कल्पनं युक्तम् +++(यथा मीमांसकैः बुद्धि-विशेष-कर्तृत्वम् उक्तम्)+++।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>नीलमेघः</summary>
 
 मीमांसकों का यह +++(वक्ष्यमाण)+++ मत समीचीन नहीं  
@@ -302,10 +315,10 @@ and we ask "Whence is it inferred?".
 उसे दूसरी क्रिया का कर्ता मानना अन्याय है ।  
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 न क्रियान्तरं प्रति कर्तृतया श्रुतस्य क्रियान्तरे कर्तृत्वकल्पनं युक्तम् 
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -313,6 +326,8 @@ and we ask "Whence is it inferred?".
 "यजेते"ति हि याग-कर्तृतया श्रुतस्य  
 +++(वक्ष्यमाण-रीत्या)+++ बुद्धौ कर्तृत्व-कल्पनं क्रियते । 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः</summary>
 
@@ -325,12 +340,15 @@ and we ask "Whence is it inferred?".
 
 "यजेते"ति हि यागकर्तृतया श्रुतस्य बुद्धौ कर्तृत्वकल्पनं क्रियते । 
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 बुद्धेः कर्तृत्व-कल्पनम् एव हि **नियोज्यत्वम्** । 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः</summary>
 
@@ -341,10 +359,10 @@ and we ask "Whence is it inferred?".
 उस बुद्धि में नियोज्य पुरुष कर्ता होता है।  
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 बुद्धेः कर्तृत्वकल्पनम् एव हि नियोज्यत्वम् । 
+</details>
 </details>
 
 
@@ -358,6 +376,8 @@ and we ask "Whence is it inferred?".
 इति । 
 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः</summary>
 
@@ -373,7 +393,6 @@ and we ask "Whence is it inferred?".
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 यथोक्तं  
@@ -382,6 +401,7 @@ and we ask "Whence is it inferred?".
 स्वकीयत्वेन बुध्यते । 
 
 इति । 
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -399,6 +419,8 @@ and we ask "Whence is it inferred?".
 इति +++(विपण-)+++गमने कर्तृत्व-कल्पनं न युज्यते ।+++(5)+++
 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः</summary>
 
@@ -439,7 +461,6 @@ and we ask "Whence is it inferred?".
 कार्य खण्डन उपसंहार किया है ।  
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 > यष्टृत्वानुगुणं तद्बोद्धृत्वम् 
@@ -454,4 +475,5 @@ and we ask "Whence is it inferred?".
 
 इति गमने कर्तृत्वकल्पनं न युज्यते ।
 
+</details>
 </details>

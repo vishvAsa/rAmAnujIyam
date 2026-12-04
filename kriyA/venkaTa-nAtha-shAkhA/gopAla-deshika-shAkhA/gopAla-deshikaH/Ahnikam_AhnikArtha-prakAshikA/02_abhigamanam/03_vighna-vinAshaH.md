@@ -9,6 +9,8 @@ title = "०३ विघ्न-विनाशः"
 करिष्यमाण-कैङ्कर्य-प्रतिबन्ध-निवृत्त्यर्थं 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मूलम्</summary>
 
 करिष्यमाणकैङ्कर्यप्रतिबन्धनिवृत्त्यर्थं 
@@ -18,6 +20,7 @@ title = "०३ विघ्न-विनाशः"
 
 कैङ्कर्य-प्रतिबन्धक-निवृत्ति-प्रार्थन-तन्-मन्त्रादिकम् आह **करिष्यमाणे**त्यादिना । 
 </details>
+</details>
 
 <div class="js_include" detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/rAmAnujIyam/kriyA/vangi-vaMsheshvara-kArikA/01_abhigamaH/01_yogAntam/04_pratibandha-nivRttiH/" newLevelForH1="5" includeTitle="false"> </div>  
 
@@ -26,6 +29,8 @@ title = "०३ विघ्न-विनाशः"
 
 इति मन्त्रेण सदाचार्योपदिष्टेन प्रतिबन्धकनिवृत्तिं सम्प्रार्थ्य,
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -66,6 +71,7 @@ title = "०३ विघ्न-विनाशः"
 प्रत्युतानर्थदो भवेत् ॥
 >
 > इति ।
+</details>
 </details>
 
 [[34]]

@@ -9,6 +9,8 @@ title = "०४ न शब्दः"
 येन तन्-मूलतया पञ्च-रात्र-स्मृताः प्रमाणं स्युः।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 10\. Nor do we find scriptural evidence which sets forth  
@@ -24,10 +26,10 @@ Yamuna throughout treats Satvata and Bhāgavata as
 synonymous. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 न चागमस् सात्त्वतसमयसिद्धक्रियाकलापकर्तव्यतोपस्थापनपरः परिदृश्यते, येन तन्मूलतया पञ्चरात्रस्मृताः प्रमाणं स्युः।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -35,6 +37,8 @@ synonymous.
 न चादृश्यमानो +++(विधिर्)+++ ऽप्य् +++(निगमतः)+++ अनुमान-गोचरः,  
 यथैव हि तन्त्र-प्रसिद्ध-दीक्षाऽऽराधन--तत्-फलाभिमत-स्वर्गादि-साध्य-साधन-भावो नानुमान-गोचरः - सम्बन्धावधारण-विरहात्।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -54,12 +58,15 @@ Cf. Tantravārtika, p. 70.
 
 न चादृश्यमानोऽप्यनुमानगोचरः, यथैव हि तन्त्रप्रसिद्धदीक्षाराधनतत्फलाभिमतस्वर्गादिसाध्यसाधनभावो नानुमानगोचरः सम्बन्धावधारणविरहात्, एवं तन्मूलागमोऽपि तत एव नानुमातुं शक्यः ।  
 </details>
+</details>
 
 ## न मूलागमानुमानम्
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवं तन्-मूलागमोऽपि तत एव नानुमातुं शक्यः ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -71,12 +78,15 @@ can be inferred from Scripture.
 
 एवं तन्-मूलागमोऽपि तत एव नानुमातुं शक्यः ।  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न चागमेनापि प्रस्तुत-स्मरण-मूल-भूतागमावगमः सम्भवति।  
 स हि द्वेधा पौरुषेयापौरुषेय-भेदात् ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -100,10 +110,10 @@ since any verbal statement originating from a person is cotemporal with that per
 and the purvapaksin does not admit the existence of an eternal personal deity. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 न चागमेनापि प्रस्तुतस्मरणमूलभूतागमावगमः सम्भवति स हि द्वेधा पौरुषेयापौरुषेयभेदात् ।
+</details>
 </details>
 
 
@@ -116,6 +126,8 @@ and the purvapaksin does not admit the existence of an eternal personal deity.
 मृषैव पुरुषाः यतः ॥  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 Personal speech cannot be proof of it,  
@@ -127,6 +139,7 @@ for persons may lie in order to deceive their hearers.
 न तावत्पौरुषेयेण वचसा तस्य सम्भवाः ।  
 विप्रलब्धुमपि ब्रूयुर्मृषैव पुरुषाः यतः ॥  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -136,6 +149,8 @@ for persons may lie in order to deceive their hearers.
 **व्याचक्षाणा** विचक्षणाः ॥+++(5)+++
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 For even today, we find philosophers  
@@ -143,11 +158,11 @@ who pretend to be scriptural
 and yet expound an interpretation which is wholly unscriptural.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 अद्यत्वेऽपि हि दृश्यन्ते केचिदागमिकच्छलात् ।  
 अनागमिकमेवार्थं व्याचक्षाणा विचक्षणाः ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -160,6 +175,8 @@ and yet expound an interpretation which is wholly unscriptural.
 
 इति शङ्कामहे ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -181,6 +198,7 @@ Manuscript M₇ starts from “vagama” See. Critical Apparatus.
 
 तदिह पञ्चरात्रग्रन्थप्रबन्द्धृणामपि तन्मूलभूतागमावगमपुरःसरी किं स्वनिबन्धनानां वेदमूलत्त्वप्रतिज्ञा, किं वा यथारुचि रचयतां प्ररोचनाय तथा वचनमिति शङ्कामहे ।  
 </details>
+</details>
 
 ### न श्रुति-सिद्धः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -190,6 +208,8 @@ Manuscript M₇ starts from “vagama” See. Critical Apparatus.
 **न** हि +++(पाञ्चरात्रप्रतिख्यापको)+++ **नित्यागमः** कश्चिद्  
 अस्ति तादृशगोचरः ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -207,6 +227,7 @@ Cf. Tantravārtika, p. 70.
 तावता च प्रमाणत्वं व्याहन्येत समीहितम् ।  
 न हि नित्यागमः कश्चिदस्ति तादृशगोचरः ॥
 </details>
+</details>
 
 #### नोपमानात्
 
@@ -218,6 +239,8 @@ Cf. Tantravārtika, p. 70.
 स-दृश-ज्ञान-गोचरा ॥  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 Nor can Analogy prove that Scripture is its basis,  
@@ -227,11 +250,11 @@ which cannot be found by the other means of knowledge,
 be within the scope of the mere knowledge of similitude? 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 न चोपमानात्तन्मूलश्रुतिसिद्धिरसम्भवात् ।  
 कथं ह्यदृष्टपूर्वा सा सदृशज्ञानगोचरा ॥  
+</details>
 </details>
   
 ### नार्थापत्तेः
@@ -242,6 +265,8 @@ be within the scope of the mere knowledge of similitude?
 स्मरणान्यथाऽनुपप्रत्या हि  
 तत्-कल्पना प्रादुर्-भवति ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -279,12 +304,15 @@ The Mīmāṃsaka anticipates this argument from the Siddhāntin.
 
 न चार्थापत्तितस्तन्मूलश्रुतिसिद्धिः, अनुपप्रत्यभावात्, स्मरणान्यथाऽनुपप्रत्या हि तत्कल्पना प्रादुर्भवति ।  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > समरन्ति हि पञ्च-रात्र-प्रणेतारः दीक्षाऽऽराधनाऽऽदि धर्मतया  
 ऽष्टकादीन् इव मन्व्-आदयः ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -302,11 +330,10 @@ aştaka is the name of the 8th day after Full Moon in the winter and śiśira mo
 on which an oblation is performed for the deceased (Manu 4.119; 150).
 </details>
 
-
-
 <details><summary>मूलम्</summary>
 
 समरन्ति हि पञ्चरात्रप्रणेतारः-दीक्षाऽऽराधनादि धर्मतयाऽष्टकादीनिव मन्वादयः ।  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -314,15 +341,17 @@ on which an oblation is performed for the deceased (Manu 4.119; 150).
 > न चाननुभूते वस्तुनि स्मरण-शक्तिर् आविर् भवति,
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 now there can be no tradition of a fact unless that fact has been cognized before; 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 न चाननुभूते वस्तुनि स्मरणशक्तिराविर्भवति,
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -330,17 +359,18 @@ now there can be no tradition of a fact unless that fact has been cognized befor
 > अनुभवश् चेन्द्रिय-लिङ्ग-शब्द--स-दृशानुपपद्यमानार्थ-पूर्वकः, 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 but here we have the tradition of a fact  
 that cannot be proved by Perception, Inference, Verbal Testimony or Analogy; 
 </details>
 
-
-
 <details><summary>मूलम्</summary>
 
 अनुभवश्चेन्द्रियलिङ्गशब्दसदृशानुपपद्यमानार्थपूर्वकः, 
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -349,15 +379,17 @@ that cannot be proved by Perception, Inference, Verbal Testimony or Analogy;
 चोदनाम् एव मूलम् उपकल्पयतीति
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 therefore the cognition of the fact can only have originated from Scripture... 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 ईदृशविषयेऽनुभवः प्रमाणान्तरेभ्योऽनाविर्भवश्चोदनामेव मूलमुपकल्पयतीति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -365,6 +397,8 @@ therefore the cognition of the fact can only have originated from Scripture...
 सिध्येद् अप्य् अयं मनोरथः  
 यदि हि यथार्थत्व-नियमो ऽनुभवानां प्रामाणिकः स्यात्,  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -384,6 +418,7 @@ The above argument is refuted as untenable by the Mīmāṃsaka.
 सिध्येदप्ययं मनोरथः  
 यदि हि यथार्थत्व-नियमो ऽनुभवानां प्रामाणिकः स्यात्,
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -395,6 +430,8 @@ The above argument is refuted as untenable by the Mīmāṃsaka.
 अन्यथाऽपि स्मरणोपपत्तेः।  
 मन्वादि-स्मरणेष्व् इदानीं का वार्ता ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -415,6 +452,7 @@ the Siddhāntin poses this question to the Mīmāṃsaka.
 
 यदा पुना रागद्वेषाभिनिवेशादिवशीकृतान्तःकरणानामयथार्थानुभवभाविता भावनाः स्वानुरूपाः स्मृतीरारचयन्ति कथमिव तदा स्मरणानुपपत्तितः प्रमाणभूता श्रुतिरुपकल्प्येत अन्यथाऽपि स्मरणोपपत्तेः, मन्वादिस्मरणेष्विदानीं का वार्ता ।
 </details>
+</details>
 
 ### अष्टकादौ भेदः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -423,6 +461,8 @@ the Siddhāntin poses this question to the Mīmāṃsaka.
 न ह्य् "अष्टकां दृष्टवताम् इष्ट-साधनम्"  
 इति मतिर् आविर् अस्ति ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -433,11 +473,11 @@ the Siddhāntin poses this question to the Mīmāṃsaka.
 > The observation of the aṣṭaka rite does not produce any perceptual knowledge  
 > that this rite is indeed a means to realize the postulated end.  
 </details>
- 
 
 <details><summary>मूलम्</summary>
 
 ननु तत्रापि प्रागुक्ता युक्तयः पराक्रमन्ते न ह्यष्टकां दृष्टवतामिष्टसाधनमिति मतिराविरस्ति ।  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -445,6 +485,8 @@ the Siddhāntin poses this question to the Mīmāṃsaka.
 > न चानुमानं, सबन्धादर्शनात्,  
 > न च शब्दः, तद्-अनुपलम्भात्।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -454,10 +496,10 @@ Nor is there any scriptural evidence for it,
 for it cannot be found. Nor is there any scriptural evidence for it, for it cannot be found.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 न चानुमानं, सबन्धादर्शनात्, न च शब्दः, तदनुपलम्भात्,
+</details>
 </details>
 
 
@@ -465,6 +507,8 @@ for it cannot be found. Nor is there any scriptural evidence for it, for it cann
 
 > न चानुपलब्धो ऽनुमातुं शक्यः, संबन्धादर्शनाद् एव, 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -477,11 +521,14 @@ because no relation is perceptually given.
 
 > न चानुपलब्धोऽनुमातुं शक्यः, संबन्धादर्शनादेव, 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > न चोपमेयः, सदृशानिरूपणात्, 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -489,16 +536,18 @@ Nor can it be proved, through Analogy,
 as there is no apparent analogue. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 > न चोपमेयः, सदृशानिरूपणात्, 
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > न च कल्पयितुं शक्यः, अनन्तरोक्तत्वात् स्मृत्य्-अन्यथोपपत्तेः ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -507,10 +556,10 @@ because of the reasons given above
 against the argument that it is otherwise unprovable. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 > न च कल्पयितुं शक्यः, अनन्तरोक्तत्वात् स्मृत्यन्यथोपपत्तेः ।  
+</details>
 </details>
 
 
@@ -522,6 +571,8 @@ against the argument that it is otherwise unprovable.
 ततोऽन्यत्रापि **कल्प्यताम्** ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 Now, if it is legitimate in one case  
@@ -530,11 +581,11 @@ because there happens to be a well-established tradition about it among Vedic ex
 well, in Pancarãtra, too, … 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 वेदसंयोगिपुरुषस्मरणानुपपत्तितः ।  
 कल्प्यते चेच् श्रुतिस्तत्र ततोऽन्यत्रापि कल्प्यताम् ॥
+</details>
 </details>
 
   
@@ -545,6 +596,8 @@ well, in Pancarãtra, too, …
 **स्मर्यन्ते** पञ्चरात्रेऽपि  
 संप्रदाय-प्रवर्तकाः ॥+++(4)+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -572,6 +625,7 @@ Vide JRAS for 1911, foot-note on p. 942:
 यतोनारदशाण्डिल्यप्रमुखाः परमर्षयः ।  
 स्मर्यन्ते पञ्चरात्रेऽपि संप्रदायप्रवर्तकाः ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -583,6 +637,8 @@ Vide JRAS for 1911, foot-note on p. 942:
 स्यातां भेदो न युक्तिमान् ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 > The same objections and the same justifications  
@@ -591,13 +647,13 @@ Either both are authoritative or neither is.
 > There are no grounds to show that the two traditions differ in some essential respect. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 ततश् च -  
 
 तुल्याक्षेपसमाधाने पञ्चरात्रमनुस्मृती ।  
 प्रमाणमप्रमाणं वा स्यातां भेदो न युक्तिमान् ॥  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -607,6 +663,8 @@ Either both are authoritative or neither is.
 विशेषः पञ्च-रात्रस्य  
 **वक्तव्यो** वा, +++(येन)+++ स +++(भेद)+++ **उच्यते** ॥  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -625,6 +683,7 @@ This is the reply given by the Mīmāṃsaka.
 त्यज्यतां वा प्रमाणत्वं मन्वादिस्मृतिगोचरम् ।  
 विशेषः पञ्चरात्रस्य वक्तव्यो वा स उच्यते ॥  
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -634,6 +693,8 @@ This is the reply given by the Mīmāṃsaka.
 सूत्र-कारः +++(जैमिनिः)+++ स्फुटी-चक्रे  
 वैलक्षणण्यं विवक्षितम् ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -662,6 +723,7 @@ It is this sūtra that sanctions validity to the smṛtis, provided the rites en
 अपि वा कर्तृसामान्यात् प्रमाणमिति सूत्रयन् ।  
 सूत्रकारः स्फुटीचक्रे वैलक्षणण्यं विवक्षितम् ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -669,6 +731,8 @@ It is this sūtra that sanctions validity to the smṛtis, provided the rites en
 स्मृति-विहितानाम् अष्टकाचमन-संध्योपासनादि-कर्मणां च पित्राद्य्-उपदिष्टत्वात्  
 परम-हित-बुद्ध्या त्रैविद्य-वृद्धानां निर्विशेषमनुष्ठानं दृष्टम्,+++(5)+++  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -686,10 +750,10 @@ examples respectively of nitya (daily recurring), naimittika (occasional) and ka
 sandhya worship = the crepuscular observances.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 तथा हि श्रुतिविहितानामग्निहोत्रदर्शपूर्णमासज्योतिष्टोमादिकर्मणां स्मृतिविहितानामष्टकाचमन -संध्योपासनादिकर्मणां च पित्राद्युपदिष्टत्वात् परमहितबुद्ध्या त्रैविद्यवृद्धानां निर्विशेषमनुष्ठानं दृष्टम्,  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -698,6 +762,8 @@ sandhya worship = the crepuscular observances.
 स्पष्ट-दृष्टाष्टकादि-कर्तव्यता-प्रतीतिः  
 स्वोपपादन-पटीयसीं श्रुतिम् एव मूलभूताम् अवलम्बते ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -708,10 +774,10 @@ that rites of this kind, astaka etc., obviously found to exist, are mandatory
 ultimately derives from Scripture itself. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 तेन तादृशशिष्टत्रैवर्णिकपरिग्रहद्रढिम्ना स्पष्टदृष्टाष्टकादिकर्तव्यताप्रतीतिः स्वोपपादनपटीयसीं श्रुतिमेव मूलभूतामवलम्बते ।  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -721,16 +787,18 @@ ultimately derives from Scripture itself.
 तान्त्रिकाचारान् उपचरतः **पश्यामः** ।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 On the other hand, we find that those who observe the scriptural rites of agnihotra etc.  
 do not observe the Tantric customs in the same manner as they observe such traditional customs as acamana investiture with the sacred thread etc.  
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 न चैवमाचमनोपनयनादीनिव श्रुतिविहिताग्निहोत्रादिपदार्थानुष्ठायिनस्तान्त्रिकाचारानुपचरतः पश्यामः ।  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -738,15 +806,17 @@ do not observe the Tantric customs in the same manner as they observe such tradi
 प्रत्युतैनान् **विगर्हन्ते** कुर्वाणान् वेद-वादिनः ।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 On the contrary, the Vedic experts condemn those who do. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 प्रत्युतैनान् विगर्हन्ते कुर्वाणान् वेदवादिनः ।  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -758,6 +828,8 @@ On the contrary, the Vedic experts condemn those who do.
 **न** हि त्रैवर्णिकाः शिष्टास्  
 तदुक्तार्थान् **उपासते** ॥  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -778,6 +850,7 @@ do not accept the doctrines of Traditions of this kind.
 नैव तत्पञ्चरात्रादि बाह्यस्मरणमर्हति ।  
 न हि त्रैवर्णिकाः शिष्टास्तदुक्तार्थानुपासते ॥  
 </details>
+</details>
 
 ### भागवतानाम् अब्राह्मण्यम्
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -788,6 +861,8 @@ do not accept the doctrines of Traditions of this kind.
 कथम् इव प्रामाण्य-प्रत्यनीक-भूता भ्रम-विप्रलम्भादयः  
 स्मरण-कारणतया कल्प्यन्ते ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -811,6 +886,7 @@ The Siddhāntin questions.
 
 > ननु तत्रापि श्रुतिस्मृतिप्राप्तशिखायज्ञोपवीतादिधारयद्भिर्भागवतब्राह्मणैरहरहरनुष्ठीयमानार्थत्वेन चोदनामूलत्त्वे संभाव्य माने कथमिव प्रामाण्यप्रत्यनीकभूता भ्रमविप्रलम्भादयः स्मरणकारणतया कल्प्यन्ते ।  
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -822,6 +898,8 @@ The Siddhāntin questions.
 यत् त्रैवर्णिक-विद्विष्टाश्  
 शिष्टा भागवता इति ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -844,12 +922,15 @@ The Mīmāṃsaka replies.
 हन्तैवंवादिना साधु प्रामाण्यमुपपादितम् ।  
 यत् त्रैवर्णिकविद्विष्टाश्शिष्टा भागवता इति ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > ननु ते कथम् अ-शिष्टा  
 ये त्रैवर्णिकाग्रगण्या ब्राह्मणाः? 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -859,10 +940,10 @@ and Brahmins are considered to be the highest estate:
 why should they not be exemplary? 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 ननु ते कथमशिष्टा ये त्रैवर्णिकाग्रगण्या ब्राह्मणाः? 
+</details>
 </details>
 
 
@@ -871,16 +952,18 @@ why should they not be exemplary?
 तन् न - तेषां त्रैवर्णिकत्वम् एव नास्ति, दूरे ब्राह्मणभावः, 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 Refutation:  
 Brahmins? Far from it!  
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 तन्न तेषां त्रैवर्णिकत्वमेव नास्ति दूरे ब्राह्मणभावः, 
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -890,6 +973,8 @@ Brahmins? Far from it!
 अन्यतो व्यावर्तमानं  
 नरत्वातिरेकिणं ब्राह्मण्यं नाम जाति-विशेषम् अपरोक्षयामः,
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -910,6 +995,7 @@ Cf. Prakaraṇapañcikā III. p. 30:
 
 न हीन्द्रियसंप्रयोगसमनन्तरं केषुचिदेव देहविशेषेषु अनुवर्तमानमन्यतो व्यावर्तमानं नरत्वातिरेकिणं ब्राह्मण्यं नाम जातिविशेषमपरोक्षयामः,
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -919,6 +1005,8 @@ Cf. Prakaraṇapañcikā III. p. 30:
 दुष्ट-शूद्रादिषु व्यभिचार-दर्शनात्,  
 अतो ऽनिर्विवाद-सिद्ध-वृद्ध-व्यवहार एवात्रावगम-निदानम् ।+++(5)+++  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -932,7 +1020,6 @@ is acceptance of undisputed expressions by older persons,
 which give us irrefutable proof. 
 </details>
 
-
 <details><summary>नरसिंहः</summary>
 
 शिखा-यज्ञो ... Cf. Tantravārtika pp. 5-6.
@@ -944,12 +1031,15 @@ which give us irrefutable proof.
 
 शिखायज्ञोपवीतादयस्तु ब्राह्मणदीनां विधीयमाना न तद्भावमापादयितुं क्षमन्ते, नाप्यवगमयन्ति, दुष्टशूद्रादिषु व्यभिचारदर्शनात्, अतोनिर्विवादसिद्धवृद्धव्यवहार एवात्रावगमनिदानम् ।  
 </details>
+</details>
 
 #### लौकिकाः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न च भागवतेषु ब्राह्मण-पदम् अविशङ्कं लौकिकाः प्रयुञ्जते ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -960,11 +1050,14 @@ Nor do ordinary people, use without hesitation the term Brahmin to describe Bhā
 
 न च भागवतेषु ब्राह्मणपदमविशङ्कं लौकिकाः प्रयुञ्जते ।  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 भवति च भेदेन व्यपदेशः - "इतो ब्राह्मणा, इतो भागवता" इति ।+++(5)+++  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -974,6 +1067,7 @@ There is also a distinct difference in the two appellations: here Brahmins, ther
 <details><summary>मूलम्</summary>
 
 भवति च भेदेन व्यपदेशः -इतो ब्राह्मणा इतो भागवता इति ।  
+</details>
 </details>
 
 #### अब्राह्मणेषु रूढिः
@@ -986,6 +1080,8 @@ There is also a distinct difference in the two appellations: here Brahmins, ther
 
 इति …
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -1002,10 +1098,10 @@ There is also a distinct difference in the two appellations: here Brahmins, ther
 The point is taken up in detail infra §§ 119 f.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 > स्यादेतद् ब्राह्मणेष्वेव कुतश्चिद् गुणयोगात् सात्त्वतभागवतादिव्यपदेशः यथा तेष्वेव परिब्राजकादिशब्दा इति 
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1013,15 +1109,17 @@ The point is taken up in detail infra §§ 119 f.
 तन् न ।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 REFUTATION: The argument is false.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 तन् न ।  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1032,6 +1130,8 @@ REFUTATION: The argument is false.
 शब्दो **नान्यत्र वर्तते** ॥  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 Persons of certain inferior castes are commonly referred to as Satvatas; 
@@ -1039,11 +1139,11 @@ the name is used to denote these castes,
 and not anything else. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 रूढ्या सात्त्वतशब्देन केचित् कुत्सितयोनयः ।  
 उच्यन्ते तेषु सत्स्वेष शब्दो नान्यत्र वर्तते ॥  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1053,6 +1153,8 @@ and not anything else.
 अ-युक्त इति युक्ति-ज्ञा  
 रथ-कार-पदे तथा । +++(5)+++ 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -1070,11 +1172,11 @@ and does not necessarily correspond to the meanings of its [[125]]component part
 Rathakara means by yoga "chariot-maker, cartwright." by rūḍhi a caste which is not at all characterized by this profession
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 रूढिशक्तिप्रतिद्वन्द्वियोगशक्तिपरिग्रहः ।  
 अयुक्त इति युक्तिज्ञा रथकारपदे तथा ।  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1084,6 +1186,8 @@ Rathakara means by yoga "chariot-maker, cartwright." by rūḍhi a caste which i
 यौगिकीं वृत्तिम् अपहाय  
 जाति-विशेषम् अभिनिविशते ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -1100,7 +1204,6 @@ because a cartwright is a śūdra;
 on this point see infra. 
 </details>
 
-
 <details><summary>नरसिंहः</summary>
 
 अपरथा ... There is a Vedic statement “varṣāsu rathakāra ādadhīta”, which enjoins Installation of fire on a Rathakāra. Etymologically the word ‘Rathakāra’ can refer to any person that belongs to the three higher castes, viz., the Brāhmaṇa, the Kṣatriya and the Vaiśya. But conventionally this term refers to a particular communiy bearing the name ‘rathakāra’. The Pūrva Mīmāṃsā, in a separate section called the Rathakāra Adhikaraṇa [VI. i. 44-50] discusses the matter and concludes that the term ‘rathakāra’ occurring in the above Vedic text refers only to one belonging to a separate community called ‘Saudhanvana’, which is another name for the ‘rathakāra’ community. This community is a distinct one, neither Śūdra, nor Vaiśya, nor Kṣatriya. 
@@ -1114,12 +1217,15 @@ Certain Mantras of the Ṛgveda indicate that the terms ‘rathakāra’, ‘sau
 
 अपरथा कथमिव रथकारशब्दोऽध्ययनसिद्धबुद्ध्यङ्गत्वभङ्गेनापि यौगिकीं वृत्तिमपहाय जातिविशेषमभिनिविशते ।  
 </details>
+</details>
 
 #### अद्विजत्वं शास्त्रोक्तम्
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सन्ति च सात्त्वता नाम उपनयनादि-संस्कार-हीना वैश्य-व्रात्यान्वयिनो ऽवर-जन्मानः केचिद्,   
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -1147,6 +1253,7 @@ sāvitrīpatitā vrātyā bhavantyāryavigarhitāḥ ॥
 
 सन्ति च सात्त्वता नाम उपनयनादिसंस्कारहीना वैश्यव्रात्यान्वयिनोऽवरजन्मानः केचिद् यथाऽह मनुः  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1159,6 +1266,8 @@ sāvitrīpatitā vrātyā bhavantyāryavigarhitāḥ ॥
 
 इति,
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -1182,11 +1291,14 @@ Manusmṛti X-23.
 
 इति,
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 भागवत-शब्दश् च सात्त्वतेषु वर्तते इति नात्र कश्चिद् विवादः ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -1196,10 +1308,10 @@ It cannot be disputed
 that Bhagavata is another name for Satvata; 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 भागवतशब्दश्च सात्त्वतेषु वर्तते इति नात्र कश्चिद् विवादः ॥
+</details>
 </details>
 
 
@@ -1214,6 +1326,8 @@ that Bhagavata is another name for Satvata;
 
 इति
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -1245,6 +1359,7 @@ To be traced out.
 
 इति
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1252,6 +1367,8 @@ To be traced out.
 तथा चोदीरित--व्रात्य-प्रसूति-वृत्त्य्-उपायतयेदम् एव स्मरन्ति 
 यद् अमी ह प्रत्यक्षम् एव वृत्त्य्-अर्थम् अनुतिष्ठन्तो दृश्यन्ते  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -1269,6 +1386,7 @@ and with our own eyes we indeed see them pursue this profession.
 तथा चोदीरितव्रात्यप्रसूतिवृत्त्युपायतयेदमेव स्मरन्ति  
 यदमी ह प्रत्यक्षमेव वृत्त्यर्थमनुतिष्ठन्तो दृश्यन्ते
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1279,6 +1397,8 @@ and with our own eyes we indeed see them pursue this profession.
 
 इति,  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -1302,6 +1422,7 @@ Passages to be identified.
 
 तथा चोशना सर्वेषां कृषि शस्त्रोपजीवनम् आचार्यसात्त्वतयोर्देवपूजनम् इति,  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1312,13 +1433,14 @@ Passages to be identified.
 इति,
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 Similarly, in the Brahma Purāṇa-
 
 "He worships the sanctuaries of Visnu by royal decree." 
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -1327,6 +1449,7 @@ Similarly, in the Brahma Purāṇa-
 > विष्णोरायतनानि स पूजयेदाज्ञया राज्ञाम् ।  
 
 इति,
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1339,6 +1462,8 @@ Similarly, in the Brahma Purāṇa-
 इति, 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 Elsewhere (unidentified) the same is stated thus: 
@@ -1349,10 +1474,10 @@ Elsewhere (unidentified) the same is stated thus:
 > as well as to guard it." 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 तथाऽन्यत्रापि सात्त्वतानां च देवायतनशोधनं नैवेद्यशोधनं प्रतिमासंरक्षणम् इति, 
+</details>
 </details>
 
 #### वृत्ति-भेदः
@@ -1367,6 +1492,8 @@ Elsewhere (unidentified) the same is stated thus:
 इति ।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 Manusmṛti X. 40.
@@ -1380,7 +1507,6 @@ Manu (Manu 10.40) declares:
 > "Whether disguised or not, they can be known by their deeds." 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 तथा चेदृशसंदेहव्युदासाय मनोर्वचः -  
@@ -1388,6 +1514,7 @@ Manu (Manu 10.40) declares:
 > प्रच्छन्ना वा प्रकाशा वा वेदितव्याः स्वकर्मभिः ।  
 
 इति ।  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1397,6 +1524,8 @@ Manu (Manu 10.40) declares:
 वृत्तितो देवता-**पूजा**  
 दीक्षा नैवेद्य-भक्षणम् ॥  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -1415,6 +1544,7 @@ See foot-note on p. 3 above.
 अपि चाचारतस्तेषामब्राह्मण्यं प्रतीयते ।  
 वृत्तितो देवतापूजा दीक्षा नैवेद्यभक्षणम् ॥  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1423,6 +1553,8 @@ See foot-note on p. 3 above.
 श्रौत-क्रियाऽननुष्ठानं  
 द्विजैस् सम्बन्ध-वर्जनम् ॥  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -1437,11 +1569,11 @@ omit to perform the shrauta ritual
 and avoid contact with Brahmins.  
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 गर्भाधानादिदाहान्तसंस्कारान्तरसेवनम् ।  
 श्रौतक्रियाऽननुष्ठानं द्विजैस्सम्बन्धवर्जनम् ॥  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1449,15 +1581,17 @@ and avoid contact with Brahmins.
 इत्यादिभिर् अनाचारैर् अब्राह्मण्यं सुनिर्णयम् ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 These and other habits show conclusively that they cannot be Brahmins.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 इत्यादिभिरनाचारैरब्राह्मण्यं सुनिर्णयम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1466,16 +1600,18 @@ These and other habits show conclusively that they cannot be Brahmins.
 ब्रह्म-कर्मस्व् अनधिकारहेतुत्वं, यथा -
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 Smrtis declare that the reason of their disqualification for Vedic rites  
 is this that they perform pūjā to the Deity in order to earn a living: 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 स्मरन्ति हि वृत्तितो देवपूजाया ब्रह्मकर्मस्वनधिकारहेतुत्वं यथा -
+</details>
 </details>
   
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1487,6 +1623,8 @@ is this that they perform pūjā to the Deity in order to earn a living:
 
 इति ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -1503,13 +1641,13 @@ for participation in the sacrifices
 and for officiating in sacrifices." 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 येषां वंशक्रमादेव देवार्चावृत्तितो भवेत् ।  
 तेषामध्ययने यज्ञे याजने नास्ति योग्यता ॥ 
 
 इति ।  
+</details>
 </details>
 
 
@@ -1524,6 +1662,8 @@ and for officiating in sacrifices."
 
 इति ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -1548,7 +1688,6 @@ Their own Parama Samhita states the same prohibition:
 This point is detailed upon infra § 134 f
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 तथा च परमसंहितायां तेषाम् एव वचः -  
@@ -1558,6 +1697,7 @@ This point is detailed upon infra § 134 f
 
 इति ।  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1565,6 +1705,8 @@ This point is detailed upon infra § 134 f
 तद् अपि तेषाम् अब्राह्मण्यम् एवाभिद्योतयति  
 इति ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -1578,6 +1720,7 @@ shows plainly that they are not Brahmins.
 
 यदपि समस्तविशिष्टविगर्हितनिर्माल्यधारणनैवेद्यभक्षणाद्यनुष्ठानं तदपि तेषामब्राह्मण्यमेवाभिद्योतयति इति ।  
 </details>
+</details>
 
 #### शिष्ट-गर्ह्यता
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1586,6 +1729,8 @@ shows plainly that they are not Brahmins.
 विशिष्टाश् चान्द्रायणादि-प्रायश्चित्तानि विदधति  
 कथं तत्-परिग्रहः श्रुति-मूलत्वम् अवगयतीति संभावयामः?  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -1596,10 +1741,10 @@ at the mere sight of them
 all respectable men perform expiatory rites such as candrayana 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 अपि च यदवलोकनादावपि विशिष्टाश्चान्द्रायणादिप्रायश्चित्तानि विदधति कथं तत्परिग्रहः श्रुतिमूलत्वमवगयतीति संभावयामः ।  
+</details>
 </details>
 
 
@@ -1609,16 +1754,18 @@ all respectable men perform expiatory rites such as candrayana
 स्मरन्ति हि देवलकावलोकने प्रायश्चित्तम्।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 Smrti declares that if one sets eyes on a devalaka,  
 it is necessary to perform an expiation.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 स्मरन्ति हि देवलकावलोकने प्रायश्चित्तम् 
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1627,12 +1774,13 @@ it is necessary to perform an expiation.
 वृत्त्यर्थं देवपूजनात् ।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 A devalaka is someone who lives on temple treasure  
 and worships the idol for a livelihood.
 </details>
-
 
 <details><summary>नरसिंहः</summary>
 
@@ -1646,6 +1794,7 @@ and worships the idol for a livelihood.
 देवलकाश् चामी देव-कोशोपजीवित्वाद्  
 वृत्त्यर्थं देवपूजनात् ।  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1656,6 +1805,8 @@ and worships the idol for a livelihood.
 
 इति,
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -1681,6 +1832,7 @@ Passages to be identified.
 
 इति,
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1694,6 +1846,8 @@ Passages to be identified.
 
 इति ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -1727,6 +1881,7 @@ so'dhomukhān pitṝn sarvān ākramya vinipātayet
 
 इति ।  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1734,15 +1889,17 @@ so'dhomukhān pitṝn sarvān ākramya vinipātayet
 अतो देवलकत्त्वम् अकामेनाप्य् अभ्यनुज्ञातव्यम् 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 Those who have been known to worship the God as a hereditary profession are automatically regarded as devalakas. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 अमी पुनर्वंशानुपरम्परया वृत्त्यर्थमेव देवमाराधयन्तो दृश्यन्ते, अतो देवलकत्त्वमकामेनाप्यभ्यनुज्ञातव्यम् 
+</details>
 </details>
 
 
@@ -1757,6 +1914,8 @@ Those who have been known to worship the God as a hereditary profession are auto
 
 इति प्रायश्चित्तं स्मरन्ति, 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -1789,6 +1948,7 @@ The rite of expiation is set forth in the precept:
 
 इति प्रायश्चित्तं स्मरन्ति, 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1798,6 +1958,8 @@ The rite of expiation is set forth in the precept:
 
 इति, 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -1815,7 +1977,6 @@ kalpa either in the sense of "(unorthodox) ritual," or 'astrological mansion'; g
 but probably refers to unorthodox priest engaged in gaNa worship.
 </details>
 
-
 <details><summary>नरसिंहः</summary>
 
 To be identified.
@@ -1828,6 +1989,7 @@ To be identified.
 > अ-वालुका देवलकाः कल्प-देवलका गण-भोग-देवलका भागवत-वृत्तिर् इति चतुर्थः - एते उपब्राह्मणा +++(5)+++
 
 इति, 
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1842,6 +2004,8 @@ To be identified.
 इति, 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 [[14]]  
@@ -1849,7 +2013,6 @@ Also the venerable Vyasa:
 
 > "The Ahvāyakas, Devalakas, Nakṣatragrāmayājakas and Mahapathikas are outcaste Brahmins." 15 
 </details>
-
 
 <details><summary>नरसिंहः</summary>
 
@@ -1866,4 +2029,5 @@ Also the venerable Vyasa:
 एते ब्राह्मणचण्डाला महापथिकपञ्चमाः ॥
 
 इति, 
+</details>
 </details>

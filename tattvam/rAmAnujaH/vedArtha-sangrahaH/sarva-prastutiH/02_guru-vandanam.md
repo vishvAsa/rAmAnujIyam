@@ -11,6 +11,8 @@ title = "०२ गुरु-वन्दनम्"
 तमो येनापास्तं स हि विजयते यामुनमुनिः ॥+++(5)+++
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>rAghavAchAr</summary>
 
 Gloriously triumphs the sage Yamuna, who dispelled the delusive darkness filling the  world in the shape of doctrines devoid of both scriptural authority and reason  maintaining that :— 
@@ -46,10 +48,10 @@ Gloriously triumphs the sage Yamuna, who dispelled the delusive darkness filling
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 परं ब्रह्मैवाज्ञं भ्रमपरिगतं संसरति तत्परोपाध्यालीढं विवशमशुभस्यास्पदम् इति ।श्रुतिन्यायापेतं जगति विततं मोहनम् इदं तमो येनापास्तं स हि विजयते यामुनमुनिः ॥
+</details>
 </details>
 
 

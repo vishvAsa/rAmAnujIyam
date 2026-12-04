@@ -124,7 +124,6 @@ the 'hiding' or 'making to disappear' of light can only mean its destruction.
 
 प्रकाश की अनुत्पाद्यता तो हो नहीं सकती, इसलिए प्रकाश के तिरोधान का तात्पर्य, प्रकाश नाश ही कहना होगा।
 </details>
-</details>
 
 <details><summary>विश्वास-टिप्पनी</summary>
 
@@ -132,5 +131,6 @@ the 'hiding' or 'making to disappear' of light can only mean its destruction.
 तद् अतृप्तिकरम्।  
 ब्रह्मज्ञानोत्पत्तिर् यदि न बाध्यते, कथं तिरोधानं स्यात्?  
 ब्रह्मज्ञानम् अनुभूत्यैव सिद्धम्, न तु शुक्तित्वज्ञानवद् इन्द्रियादिना। 
+</details>
 </details>
 

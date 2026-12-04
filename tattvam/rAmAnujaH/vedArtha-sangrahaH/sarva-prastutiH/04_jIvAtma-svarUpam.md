@@ -10,6 +10,8 @@ title = "०४ जीवात्म-स्वरूपम्"
 ज्ञानानन्दैक-गुणम्। 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>rAghavAchAr</summary>
 
 1\. The essential nature of the individual self is devoid of the manifold distinctions  pertaining to the various modifications of material nature constitutive of the bodies of the  various kinds like heavenly and human.  
@@ -66,10 +68,10 @@ The soul of the Jiva, in its real nature, has none of the varied differences ari
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 जीवात्मनः स्वरूपं देवमनुष्यादिप्रकृतिपरिणामविशेषरूपनानाविधभेदरहितं ज्ञानानन्दैकगुणम्। 
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -81,6 +83,8 @@ The soul of the Jiva, in its real nature, has none of the varied differences ari
 ज्ञान--स्व-रूपम्  
 इत्य् एतावद् एव निर्देश्यम् ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>rAghavAchAr</summary>
 
@@ -103,10 +107,10 @@ When the difference such as exists between gods, men and the like, arising from 
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 तस्यैतस्य कर्मकृतदेवादिभेदे ऽपध्वस्ते स्वरूपभेदो वाचाम् अगोचरः स्वसंवेद्यः, ज्ञानस्वरूपम् इत्य् एतावद् एव निर्देश्यम् ।  
+</details>
 </details>
 
 
@@ -114,6 +118,8 @@ When the difference such as exists between gods, men and the like, arising from 
 
 तच् च सर्वेषाम् आत्मनां समानम् ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>rAghavAchAr</summary>
 
@@ -130,9 +136,9 @@ This is true of all souls.
 ज्ञानस्वरूपता सभी जीवों में समानरूप से संगत होती है ।  
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 तच् च सर्वेषाम् आत्मनां समानम् ।
+</details>
 </details>
 

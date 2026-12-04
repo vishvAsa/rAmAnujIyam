@@ -18,6 +18,8 @@ title = "०८ यः परस् स महेश्वरः"
 दहर-पुण्डरीक-मध्य-स्थाकाशान्तर्-वर्तितयोपास्यत्वम् उक्तम् । 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>नीलमेघः</summary>
 
 > "यः परः स महेश्वरः" 
@@ -76,7 +78,6 @@ title = "०८ यः परस् स महेश्वरः"
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 किंच 
@@ -84,6 +85,7 @@ title = "०८ यः परस् स महेश्वरः"
 > न तस्येशे कश्चन
 
 इति निरस्त-समाभ्यधिक-संभावनस्य पुरुषस्याणोर् अणीयानित्यस्मिन्न् अनुवाके वेदाद्यन्तरूपतया वेदबीजभूतप्रणवस्य प्रकृतिभूताकारवाच्यतया महेश्वरत्वं प्रतिपाद्य दहरपुण्डरीकमध्यस्थाकाशान्तर्वर्तितयोपास्यत्वम् उक्तम् । 
+</details>
 </details>
 
 
@@ -93,6 +95,8 @@ title = "०८ यः परस् स महेश्वरः"
 सर्वस्य वेद-जातस्य  
 प्रकृतिः प्रणव उक्तः ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः</summary>
 
@@ -104,11 +108,14 @@ title = "०८ यः परस् स महेश्वरः"
 
 अयम् अर्थः सर्वस्य वेदजातस्य प्रकृतिः प्रणव उक्तः ।  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्रणवस्य च प्रकृतिर् अकारः । 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः</summary>
 
@@ -119,6 +126,7 @@ title = "०८ यः परस् स महेश्वरः"
 
 प्रणवस्य च प्रकृतिर् अकारः । 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -126,15 +134,17 @@ title = "०८ यः परस् स महेश्वरः"
 स्व-प्रकृति-भूते प्रणवे लीनः । 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>नीलमेघः</summary>
 
 प्रणव से उत्पन्न होने वाले वेद प्रणव में लीन होते हैं,  
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 प्रणवविकारो वेदः स्वप्रकृतिभूते प्रणवे लीनः । 
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -142,6 +152,8 @@ title = "०८ यः परस् स महेश्वरः"
 प्रणवो ऽप्य् अकार-विकार-भूतः  
 स्व-प्रकृताव् अकारे लीनः । 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः</summary>
 
@@ -153,6 +165,7 @@ title = "०८ यः परस् स महेश्वरः"
 
 प्रणवो ऽप्य् अकारविकारभूतः स्वप्रकृताव् अकारे लीनः । 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -162,6 +175,8 @@ title = "०८ यः परस् स महेश्वरः"
 इति सर्व-वाचक-जात--प्रकृति-भूताकार-वाच्यः सर्व-वाच्य-जात--प्रकृति-भूत--नारायणो  
 यः स महेशवर इत्यर्थः । 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः</summary>
 
@@ -182,6 +197,7 @@ title = "०८ यः परस् स महेश्वरः"
 
 तस्य प्रणवप्रकृतिभूतस्याकारस्य यः परो वाच्यः स एव महेश्वर इति सर्ववाचकजातप्रकृतिभूताकारवाच्यः सर्ववाच्यजातप्रकृतिभूतनारायणो यः स महेशवर इत्यर्थः । 
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -197,6 +213,8 @@ title = "०८ यः परस् स महेश्वरः"
 
 इति । 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः</summary>
 
@@ -228,7 +246,6 @@ title = "०८ यः परस् स महेश्वरः"
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 यथोक्तं भगवता
@@ -243,11 +260,14 @@ title = "०८ यः परस् स महेश्वरः"
 इति । 
 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 "अ इति ब्रह्मे"ति च श्रुतेः ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः</summary>
 
@@ -258,10 +278,10 @@ title = "०८ यः परस् स महेश्वरः"
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 "अ इति ब्रह्मे"ति च श्रुतेः ।  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -271,6 +291,8 @@ title = "०८ यः परस् स महेश्वरः"
 इति च । 
 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः</summary>
 
@@ -281,7 +303,6 @@ title = "०८ यः परस् स महेश्वरः"
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 > अकारो वै सर्वा वाग् 
@@ -289,12 +310,15 @@ title = "०८ यः परस् स महेश्वरः"
 इति च । 
 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वाचक-जातस्याकार-प्रकृतित्वं  
 वाच्यजातस्य ब्रह्म-प्रकृतित्वं च सुस्पष्टम् ।+++(5)+++  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः</summary>
 
@@ -304,12 +328,12 @@ title = "०८ यः परस् स महेश्वरः"
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 वाचक-जातस्याकारप्रकृतित्वं  
 वाच्यजातस्य ब्रह्म-प्रकृतित्वं च सुस्पष्टम् ।  
 
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -318,6 +342,8 @@ title = "०८ यः परस् स महेश्वरः"
 अकार-वाच्यो नारायण एव महेश्वर  
 इति सिद्धम् ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः</summary>
 
@@ -336,9 +362,9 @@ title = "०८ यः परस् स महेश्वरः"
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 अतो ब्रह्मणोऽकारवाच्यताप्रतिपादनादकारवाच्यो नारायण एव महेश्वर  
 इति सिद्धम्।
+</details>
 </details>

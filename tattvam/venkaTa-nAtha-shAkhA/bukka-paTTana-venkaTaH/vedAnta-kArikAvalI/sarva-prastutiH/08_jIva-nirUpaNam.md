@@ -11,6 +11,8 @@ title = "०८ जीव-निरूपणम्"
 विलक्षणतया मतः ॥ ८.१॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
 अथ क्रमप्राप्तं जीवनिरूपणमारभते - अणुत्व इति । अणुत्वमल्परिमाण- वत्त्वम् | चैतन्यं ज्ञानाश्रयत्वम् । आभ्यां विशेषणाभ्यां क्रमेण ईश्वरस्य घटादेश्च व्यावृत्तिः । जीवस्याणुत्वं च श्रुत्यादिप्रमाणसिद्धम् । तथाच श्रूयते- 
@@ -44,11 +46,11 @@ title = "०८ जीव-निरूपणम्"
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 अणुत्वे सति चैतन्यं जीवलक्षणमुच्यते ।  
 स च देहेन्द्रियादिभ्यो विलक्षणतया मतः ॥ ८.१॥
+</details>
 </details>
 
 
@@ -61,6 +63,8 @@ title = "०८ जीव-निरूपणम्"
 यद्-धर्म-भूत-विज्ञान-  
 व्याप्तिस् तत्रोपयोगिनी ॥ ८.२॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -101,6 +105,7 @@ title = "०८ जीव-निरूपणम्"
 
 1 स्फुटः B.
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -109,6 +114,8 @@ title = "०८ जीव-निरूपणम्"
 **नित्यः**, प्रतिशरीरं स  
 **भिन्नो** भोक्त्रादि-शब्दितः ॥ ८.३॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -131,13 +138,13 @@ title = "०८ जीव-निरूपणम्"
 3. He is permanent because of his recollection on the objects formerely experienced. The Jivas dwelling in different bodies are individually different and called as Bhoktr (enjoyer) etc. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 पूर्वानुभूतविषयप्रतिसन्धानयोगतः ।  
 नित्यः प्रतिशरीरं स भिन्नो भोक्त्रादिशब्दितः ॥ ८.३॥
 
 शब्दतः B.
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -147,6 +154,8 @@ title = "०८ जीव-निरूपणम्"
 तस्य **स्वयं-प्रकाशत्वं**  
 +++(“अत्रायं पुरुषः स्वयंज्योतिर् भवति ” इत्यादि-)+++प्रत्यक्ष+++(=स्पष्ट)+++--श्रुति--बोधितम् ॥ ८.४॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -203,13 +212,13 @@ title = "०८ जीव-निरूपणम्"
    That he is self-luminous is taught by clear Sruti passages. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 प्रकृत्यपेक्षया देही देहः श्रीमदपेक्षया ।  
 तस्य स्वयंप्रकाशत्वं प्रत्यक्षश्रुतिबोधितम् ॥ ८.४॥
 
 चोदितम् B.
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -219,6 +228,8 @@ title = "०८ जीव-निरूपणम्"
 कर्म-जन्याद् अ-दृष्टाऽप्य-  
 +++(धर्म-भूत-ज्ञान-प्रसरात्मक-)+++विज्ञानाद् इति सञ्जगुः ॥ ८.५॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -258,6 +269,7 @@ title = "०८ जीव-निरूपणम्"
 
 1 कर्मजन्याददृष्टाख्य A. D.
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -267,6 +279,8 @@ title = "०८ जीव-निरूपणम्"
 ब्रह्मादि-स्तम्ब+++(=तृणादि)+++-पर्यन्ता  
 **बद्धाः** संसार-योगिनः ॥ ८.६॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -280,13 +294,13 @@ title = "०८ जीव-निरूपणम्"
 6. The Jivas are of three kinds - Fixed in bondage, Released and Eternal. Of these those fixed in bondage are connected with Samsara (transmigration) and include all Jivas from Brahman (the creator) to small insects. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 बद्धो मुक्तो नित्य इति जीवः स त्रिविधो मतः ।  
 ब्रह्मादिस्तम्बपर्यन्ता बद्धाः संसारयोगिनः ॥ ८.६॥
 
 2 कीटपर्यन्ता A. D.
+</details>
 </details>
 
 
@@ -297,6 +311,8 @@ title = "०८ जीव-निरूपणम्"
 **अर्थ-काम-परास्** तत्र  
 स्वदेहात्माभिमानिनः ॥ ८.७॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -309,13 +325,13 @@ title = "०८ जीव-निरूपणम्"
 7. Those are Bubhuksus (desirous of worldly enjoyments) who are longing for Dharma, Artha and Kama. Of these those who wrongly think that the body is the self are called Arthakāmapara (devoted to wealth and passion). 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 त्रैवर्गिकार्थनिष्णाता बुभुक्षव उदाहृताः ।  
 अर्थकामपरास्तत्र स्वदेहात्माभिमानिनः ॥ ८.७॥
 
 बुभुत्सवः A. D.
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -325,6 +341,8 @@ title = "०८ जीव-निरूपणम्"
 **धर्मस्** त्व् अलौकिक-श्रेयः-  
 साधनं चोदनोदितम् ॥ ८.८॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -345,13 +363,13 @@ title = "०८ जीव-निरूपणम्"
 8. But those who are engaged in performing various sacrifices are called Dharmaparas (devoted to [[९१]] Dharma). That is Dharma which is ordained by the Vedic injunction as the means of heavenly pleasure. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 ते तु धर्मपरास्तत्र यागाद्यर्थानुषङ्गिणः ।  
 धर्मस्त्वलौकिकश्रेयःसाधनं चोदनोदितम् ॥ ८.८॥
 
 अभिमानकाः B.
+</details>
 </details>
 
 
@@ -363,6 +381,8 @@ title = "०८ जीव-निरूपणम्"
 आर्तो+++(=अनुभूत-भ्रष्टैश्वर्य-कामः)+++, +++(आत्म-स्वरूप-ज्ञान-मात्र-)+++जिज्ञासुर्, अर्थार्थीत्य्  
 एवं **भागवताः** स्मृताः ॥ ८.९॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -391,11 +411,11 @@ title = "०८ जीव-निरूपणम्"
 9. Those who worship the other deities Rudra and so on are called Anyadevaparas (devotees of other gods). The Bhagavatas are those who worship Bhagavan Viṣṇu alone. They are of three kinds- Arta (distressed) Jijñāsu (desirous of getting Jñānai.e. self) and Arthārthin (ambitious in getting wealth). 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 रुद्राद्याराधनपरा अन्यदेवपरा मताः ।  
 आर्तो जिज्ञासुरर्थार्थीत्येवं भागवताः स्मृताः ॥ ८.९॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -405,6 +425,8 @@ title = "०८ जीव-निरूपणम्"
 प्रकृतेस् तु वियुक्तस्य  
 स्वात्मनोऽनुभवः परम् ॥ ८.१०॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -420,11 +442,11 @@ title = "०८ जीव-निरूपणम्"
 10. Now the characteristics of the Mumuksus (ambitious for the Eternal Bliss) and Kaivalyaparas (desirous of being aloof from material connection) are described. Kaivalya is the enjoyment of one's own self after the release from material connection. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 मुमुक्षूणां च कैवल्यपराणां लक्ष्म कथ्यते ।  
 प्रकृतेस्तु वियुक्तस्य स्वात्मनोऽनुभवः परम् ॥ ८.१०॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -434,6 +456,8 @@ title = "०८ जीव-निरूपणम्"
 रमण-त्यक्त-पत्नीवत्  
 क्व-चित्-कोणे ऽवतिष्ठते ॥ ८.११॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -459,6 +483,7 @@ title = "०८ जीव-निरूपणम्"
 कैवल्यमर्चिर्मार्गेण गत्वापि परमं पदम् ।  
 रमणत्यक्तपत्नीवत् क्वचित्कोणेऽवतिष्ठते ॥ ८.११॥
 </details>
+</details>
 
 
 
@@ -469,6 +494,8 @@ title = "०८ जीव-निरूपणम्"
 अस्मद्-आर्यास् तु कैवल्यं  
 न +++(मोक्षत्वेन)+++ मन्यन्त इति स्थितम् ॥ ८.१२॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -501,7 +528,6 @@ title = "०८ जीव-निरूपणम्"
 12. This state of Kaivalya is acceptable only to some of our philosophers. But our preceptors do not accept Kaivalya (as Mukti). This is their conclusion. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 कैवल्यमेतत्केषाञ्चिदार्याणामेव सम्मतम् ।  
@@ -510,6 +536,7 @@ title = "०८ जीव-निरूपणम्"
 1 आद्यास्तु A. D.
 
 स्फुटम् C. D.
+</details>
 </details>
 
 
@@ -520,6 +547,8 @@ title = "०८ जीव-निरूपणम्"
 अपशूद्र-नये भक्तौ  
 शूद्रानधिकृतिः स्फुटा ॥ ८.१३॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -536,13 +565,13 @@ title = "०८ जीव-निरूपणम्"
 13. Bhaktas (engaged in Bhaktiyoga) are eager to reach Mukti (Eternal Bliss) by the means of Bhakti- yoga (Devotional meditation) as described before. From the rule of Apaśudradhikarana of the Brahma- sūtra, it is evident that S'ūdras are not qualified for Bhaktiyoga. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 1 भक्ताः पूर्वोक्तभक्त्यैव मुक्तिसम्प्राप्त्यपेक्षिणः ।  
 अपशूद्रनये भक्तौ शूद्रानधिकृतिः स्फुटा ॥ ८.१३॥
 
 1 शक्ताः B.
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -552,6 +581,8 @@ title = "०८ जीव-निरूपणम्"
 पराङ्कुशादिकान् आद्यान्  
 व्यासादीन् अपरान् विदुः ॥ ८.१४॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -570,11 +601,11 @@ title = "०८ जीव-निरूपणम्"
 14. Bhaktas are of two kinds because of the two- fold division of Bhakti as Sadhya and Sadhana (effect and means). The former group includes Parankuśa and others while the latter Vyasa and others. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 साध्यसाधनभक्तिभ्यां भक्ताः स्युर्द्विविधा मताः ।  
 पराङ्कुशादिकानाद्यान् व्यासादीनपरान् विदुः ॥ ८.१४॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -582,6 +613,8 @@ title = "०८ जीव-निरूपणम्"
 मुमुक्षवः **प्रपन्नाश्** चाकिञ्चन्यादिक-योगिनः ।  
 त्रैवर्गिक-परा, मोक्ष-पराश् चेति च ते +++(→ प्रपन्ना)+++ द्विधा ॥ ८.१५॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -598,11 +631,11 @@ title = "०८ जीव-निरूपणम्"
 15. Among the Mumukşus (desirous of Moksa) Prapannas (Self-surrendering devotees) have for their qualifications 'the helplessness' etc. Again they are of two kinds-aspirant for Trivarga and Mokṣa. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 मुमुक्षवः प्रपन्नाश्चाकिञ्चन्यादिकयोगिनः ।  
 त्रैवर्गिकपरा मोक्षपराश्चेति च ते द्विधा ॥ ८.१५॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -612,6 +645,8 @@ title = "०८ जीव-निरूपणम्"
 +++(मोक्ष-परास् तु)+++ सत्-सङ्गाद् अर्थ-वैराग्ये  
 मुमुक्षायां कृतादराः … ॥ ८.१६॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -646,11 +681,11 @@ title = "०८ जीव-निरूपणम्"
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 धर्मार्थकामान् स्वाम्यर्थे येऽन्वतिष्ठंस्त आदिमाः ।  
 सत्सङ्गादर्थवैराग्ये मुमुक्षायां कृतादराः ॥ ८.१६॥
+</details>
 </details>
 
 
@@ -661,6 +696,8 @@ title = "०८ जीव-निरूपणम्"
 असामर्थ्येन भक्त्य्-आदौ  
 प्रपत्त्येकाश्रयाः परे ॥ ८.१७॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -680,13 +717,13 @@ title = "०८ जीव-निरूपणम्"
 17. To acquire the enjoyment of the Lord they rest on great preceptors. They resort to Prapatti alone due to their inability for practising Bhaktiyoga etc. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 भगवद्भोगसम्प्राप्त्यै महाचार्ये समाश्रिताः ।  
 असामर्थ्येन भक्त्यादौ प्रपत्त्येकाश्रयाः परे ॥ ८.१७॥
 
 ! भगवद्बोध B.
+</details>
 </details>
 
 
@@ -698,6 +735,8 @@ title = "०८ जीव-निरूपणम्"
 **एकान्तिनः** फलं मुक्त्या  
 सहान्यद् य उशन्ति ते ॥ ८.१८॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -724,13 +763,13 @@ title = "०८ जीव-निरूपणम्"
 Wise men say that all are qualified for Prapatti. Of these Ekantins are those who long for other objects also along with Mukti. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 सर्वाधिकारितां धीराः प्रपत्तेराचचक्षिरे ।  
 एकान्तिनः फलं मुक्त्या सहान्यद्य उशन्ति ते ॥ ८.१८॥
 
 " सर्वाधिकारतां B.
+</details>
 </details>
 
 
@@ -742,12 +781,15 @@ Wise men say that all are qualified for Prapatti. Of these Ekantins are those wh
 यो मोक्षम् अभिकाङ्क्षति  …॥ ८.१९॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मूलम्</summary>
 
 परमैकान्तिनस् त्वैच्छन्  भगवत्प्रीतिमेव ये ।  
 प्रारब्धं कर्म भुक्त्वैव यो मोक्षमभिकाङ्क्षति ॥ ८.१९॥
 
 1 भगवद्भक्तिमेव D.
+</details>
 </details>
 
 
@@ -758,6 +800,8 @@ Wise men say that all are qualified for Prapatti. Of these Ekantins are those wh
 प्रपत्त्य्-अनन्तरे काले  
 यो मोक्षम् अभिकाङ्क्षति ॥ ८.२०॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -786,6 +830,7 @@ Wise men say that all are qualified for Prapatti. Of these Ekantins are those wh
 प्रपत्त्यनन्तरे काले यो मोक्षमभिकाङ्क्षति ॥ ८.२०॥
 
 </details>
+</details>
 
 
 
@@ -794,6 +839,8 @@ Wise men say that all are qualified for Prapatti. Of these Ekantins are those wh
 सत्सङ्गाद् इति सुश्लोक-द्वयोक्त-गतिमान् नरः ।+++(←यति-भङ्गः)+++  
 आविर्-भूत--स्व-स्व-रूपो मुक्तो ब्रह्मानुभूति-भाक् ॥ ८.२१॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -844,6 +891,7 @@ Wise men say that all are qualified for Prapatti. Of these Ekantins are those wh
 
 2  मान् B.
 </details>
+</details>
 
 
 
@@ -854,6 +902,8 @@ Wise men say that all are qualified for Prapatti. Of these Ekantins are those wh
 स्वेच्छया सर्वलोकेषु  
 सञ्चारोऽस्य न रुध्यते ॥ ८.२२॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -870,11 +920,11 @@ Wise men say that all are qualified for Prapatti. Of these Ekantins are those wh
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 मुक्तस्य भोगमात्रे तु साम्यं श्रुतिषु चोदितम् ।  
 स्वेच्छया सर्वलोकेषु सञ्चारोऽस्य न रुध्यते ॥ ८.२२॥
+</details>
 </details>
 
 
@@ -885,6 +935,8 @@ Wise men say that all are qualified for Prapatti. Of these Ekantins are those wh
 स्वेच्छा च हरिसङ्कल्पायत्ता मुक्तस्य लभ्यते ।  
 अनावर्तन-शास्त्रं तु कर्मावर्त-निषेध-कृत् ॥ ८.२३॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -902,7 +954,6 @@ Wise men say that all are qualified for Prapatti. Of these Ekantins are those wh
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 स्वेच्छा च हरिसङ्कल्पायत्ता मुक्तस्य लभ्यते ।  
@@ -915,6 +966,7 @@ Wise men say that all are qualified for Prapatti. Of these Ekantins are those wh
 ३ कर्मायत्त D.
 
 </details>
+</details>
 
 
 
@@ -926,6 +978,8 @@ Wise men say that all are qualified for Prapatti. Of these Ekantins are those wh
 तत्-कैङ्कर्य-रता **नित्या**  
 अनन्त-गरुडादयः ॥ ८.२४॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -941,13 +995,13 @@ Wise men say that all are qualified for Prapatti. Of these Ekantins are those wh
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 नित्यासङ्कुचितज्ञाना नित्यं भगवदाज्ञया ।  
 तत्कैङ्कर्यरता नित्या अनन्तगरुडादयः ॥ ८.२४॥
 
 कराः B.
+</details>
 </details>
 
 
@@ -960,6 +1014,8 @@ Wise men say that all are qualified for Prapatti. Of these Ekantins are those wh
 एतेषाम् अवतारादिर् इच्छयैव हरेर् इव ।  
 आधिकारिकता ऽमीषाम् ईश्वरेण निरूपिता ॥ ८.२५॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -987,6 +1043,7 @@ Wise men say that all are qualified for Prapatti. Of these Ekantins are those wh
 नियन्त्रिता C. D.
 
 इह B.
+</details>
 </details>
 
 

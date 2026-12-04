@@ -1267,15 +1267,14 @@ Hence, it is understood, even from the nature of the passages relating to (the B
 न च निर्गुण-वाक्य-विरोधः, प्राकृत-हेय-गुण-विषयत्वात् तेषां निर्गुणं, निरञ्जनं, निष्कलं, निष्क्रियं, शान्तम् इत्य् आदिनाम्।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विश्वास-टिप्पनी</summary>
 
 > "अपहत-पाप्मा"-+इत्य्-आद्य्- "अपिपास" इत्य्-अन्तेन हेय-गुणान् प्रतिषिद्ध्य
 
 इति प्रकरणगत-कारणं प्राकृत-हेय-गुण-विषयत्वे वदत्य् अन्यत्र। 
 </details>
-
-
-<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -1603,15 +1602,14 @@ These and other texts declare that to Brahman, whose essential nature is knowled
 अन्यतरस्य मिथ्या-विषयताऽऽश्रयणम् अपि नाशङ्कनीयम्॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विश्वास-टिप्पनी</summary>
 
 तत्-प्रकरण-गत-पद-प्रयोगे योग्या स्याद् इयं प्रत्युक्तिः।  
 अन्यत्र तु निर्गुणत्वस्य निर्वाहान्तराणि वराणि,  
 यथा रूपरसाद्य्-अतीतता, सत्त्वाद्य्-अतीतता च। 
 </details>
-
-
-<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -2033,13 +2031,13 @@ He enjoys all desires together with the all-wise Brahman.
 काम्यन्त इति कामाः – कल्याण-गुणाः।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विश्वास-टिप्पनी</summary>
 
 रूढार्थोऽपि वा भवतु विशिष्य -  
 ब्रह्माभीष्टा लीला-भोगाव् इति। 
 </details>
-
-<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -2520,13 +2518,12 @@ If the text did not mean this, it would be self-contradictory, parts of it sayin
 इत्य् अभिदधातीति +++(कैश्चित्)+++ परिहृतम्।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विश्वास-टिप्पनी</summary>
 
 वरस् तु वक्ष्यमाणः पक्षः।
 </details>
-
-
-<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -2590,6 +2587,8 @@ It has been stated (Note 81)-by the Pūrvapakṣhins-that the scriptural passage
 इत्य्-आदि-ज्ञातृत्व-श्रुति-विरोधश् च॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विश्वास-टिप्पनी</summary>
 
 > न᳓ दृष्टे᳓र् द्रष्टा᳓रम् पश्येर्   
@@ -2601,9 +2600,6 @@ It has been stated (Note 81)-by the Pūrvapakṣhins-that the scriptural passage
 
 इति सस्वरः पाठः। अत्र सर्वान्तरत्वं स्पष्टम् उक्तम्।
 </details>
-
-
-<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 

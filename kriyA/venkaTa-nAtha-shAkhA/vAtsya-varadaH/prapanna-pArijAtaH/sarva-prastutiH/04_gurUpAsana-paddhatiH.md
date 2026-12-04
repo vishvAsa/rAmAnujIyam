@@ -3,11 +3,14 @@ title = "०४ गुरूपासन-पद्धतिः"
 
 +++
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 CHAPTER. IV. 
 ON THE SERVING OF GURU. 
 
+</details>
 </details>
 
 
@@ -19,16 +22,18 @@ ON THE SERVING OF GURU.
 फले **गम्यो गुरुर्** महान् ॥ १ ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 1. A great guru ought to be resorted to by one whose mind is afflicted by samsara, who is afraid of the three miseries of life (adhyatmika pertaining to the sonl; adhibhoutiko pertaining to the external world; adhidaivika: pertaining to God) and who has renounced the fruits either of this world or of the world to come. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 संसारोद्विग्नमनसा तापत्रितयभीरुणा।  
 विरक्तेनेह चामुत्र फले गम्यो गुरुर्महान् ॥ १ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -39,16 +44,18 @@ ON THE SERVING OF GURU.
 तज्-ज्ञानार्थे गुरुं व्रजेत् ।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 2. Having examined the worlds won by karma, the sage (vipra) with a desponding mind knowing that there will be no moksha by action, for the fruit of knowledge (the knowing of Brahman) shall seek a guru spiritual preceptor). 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 परीक्ष्य लोकान् कर्माप्यान् विप्रो निर्विण्णमानसः ।  
 कृतेन मोक्षो नास्तीति तज्ज्ञानार्थे गुरुं व्रजेत् ।  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -63,6 +70,8 @@ ON THE SERVING OF GURU.
 इत्य् एवं श्रुतिराह हि ॥ ४ ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 8-4. 
@@ -70,13 +79,13 @@ He should please the guru who is proficient in the Vedas and conversant with Bra
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 श्रोत्रियं ब्रह्मनिष्ठं तं प्रीणयेद्वस्तुभिः प्रियैः ।  
 तस्मै प्रशान्तचित्ताय शिष्याय प्रणताय च  
 दद्यादष्टाक्षरं सत्यं ब्रह्म नारायणं परम् ।  
 तां ब्रह्मविद्यां प्रवदेदित्येवं श्रुतिराह हि ॥ ४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -87,16 +96,18 @@ He should please the guru who is proficient in the Vedas and conversant with Bra
 भगवान् शास्त्र उक्तवान् ।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 5. Bhagavan has said in the Agama-Šastra both in general and in particular the nature of a guru, of a disciple, and of the knowledge (vidva), and of the time (of initiation). 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 गुरोश्शिष्यस्य विद्याया लक्षण कालमेव च ।  
 सामान्यतो विशेषाच्च भगवान् शास्त्र उक्तवान् ।  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -109,17 +120,19 @@ He should please the guru who is proficient in the Vedas and conversant with Bra
 समो **देशिक उच्यते।**+++(5)+++  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 6. He is called a Desika (spiritual teacher) who is torn of (any of) the three castes, who, with Me alone has taken refuge, who is devoted to the observance of daily and occassional duties, who takes pleasure in serving those that are Mine and is the same towards both what is his and what is others? 
 </details>
-
 
 <details><summary>मूलम्</summary>
 
 “त्रिषु वर्णेषु सम्भूतो मामेव शरणं गतः । (सा. तं)  
 नित्यनैमित्तिकपरो मदीयाराधने रतः ॥
 आत्मीयपरकीयेषु समो देशिक उच्यते।  
+</details>
 </details>
 
 
@@ -131,16 +144,18 @@ He should please the guru who is proficient in the Vedas and conversant with Bra
 शिष्य इत्य् अभिधीयते।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 7. "He is called a disciple who is a believer in God [[98]] and the other world, who is righteous, good-natured, who is a worshipper of Vishnu and who is pure, deep, clever, bold and strong or determined. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 आस्तिको धर्मशीलश्च शीलवान् वैष्णवार्चकः ॥  
 गम्भीरश्चतुरो धीरः शिष्य इत्यभिधीयते।  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -151,16 +166,18 @@ He should please the guru who is proficient in the Vedas and conversant with Bra
 जपं वाऽपेक्षते ह्य् अयम् +++(द्वयमन्त्रः)+++ ।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 8. This mantra (dvava) needs no favourable circumstances (of time and place), no auspicious star, no worshipping of holy objects and the like, and no (contant) repetition or daily utterance. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 नानुकूल्यं न नक्षत्रं न तीर्थादिनिषेवणम् ॥ ८ ॥  
 न पुरश्चरणं नित्यं जपं वाऽपेक्षते ह्ययम् ।  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -171,6 +188,8 @@ He should please the guru who is proficient in the Vedas and conversant with Bra
 निधि-काङ्क्षीव निर्धनः ।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 9. 
@@ -178,11 +197,11 @@ Saluting the guru with any of the full prostrations commencing with that of the 
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 नमस्कृत्य गुरून् दीर्धैः प्रणामैस्त्रिभिरादृतः ॥  
 गृह्णीयात् मन्त्रराजानं (राजं तं) निधिकाङ्क्षीव निर्धनः ।  
+</details>
 </details>
 -  
 
@@ -194,16 +213,18 @@ Saluting the guru with any of the full prostrations commencing with that of the 
 प्रपत्तिं मानसीं दिशेत् ॥  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 10. The guru shall first teach him the lineage of gurus (guruparampara), and having made him pronounce the mantra, dvaya, with all its angas (limbs) shall teach him the mental form of Prapatti. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 परम्परामुपदिशेत् गुरूणां प्रथमं गुरुः ॥  
 वाचयित्वा द्वयं साङ्गां प्रपत्तिं मानसीं दिशेत् ॥  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -214,16 +235,18 @@ Saluting the guru with any of the full prostrations commencing with that of the 
 ग्राहयेद् उपधिं विना ।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 11. Always loving the disciple as his own son, the guru becoming learned and collected shall teach him without any subterfuge (upadhi). 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 अनुकाङ्क्षन् सदा शिष्यं गुरुरौरसपुत्रवत् ॥ ११ ॥
 विद्वान् (विद्यां) समाहितो भूत्वा ग्राहयेदुपधिं विना ।  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -236,17 +259,19 @@ Saluting the guru with any of the full prostrations commencing with that of the 
 कृपया निस्पृहो वदेत् ॥ १३ ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 12.-13. "So also shall he, with compassion and without the hope of reward, teach the disciple who is unruffled in mind, the knowledge of the Upanishads which forster bhakti (viśvāsa) and knowledge (jana) and other knowledge of the self suitable to the condition of the disciple. 
 </details>
-
 
 <details><summary>मूलम्</summary>
 
 तथौपनिषदीं विद्यां विश्वासज्ञानवर्धिनीम् ॥
 अन्यामाध्यात्मिकीं विद्यां शिष्यावस्थानुरूप्यतः ।  
 तस्मै प्रशान्तचित्ताय कृपया निस्पृहो वदेत् ॥ १३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -256,6 +281,8 @@ Saluting the guru with any of the full prostrations commencing with that of the 
 तम् अर्चयेद् यथा-कालं  
 हितं (प्राध्वं) चास्य समाचरेत् " ॥ १४ ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>English</summary>
 
@@ -267,6 +294,7 @@ Saluting the guru with any of the full prostrations commencing with that of the 
 दत्त्वा तु दक्षिणां तस्मै यथाशक्ति यथाविधि ।  
 तमर्चयेद्यथाकालं हितं (प्राध्वं) चास्य समाचरेत् " ॥ १४ ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -276,17 +304,19 @@ Saluting the guru with any of the full prostrations commencing with that of the 
 गुरुर् एव परं धनम् ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 15-16. Also the treatise known as jayasamhita proclaims the glory of guru as ollows: 
 Guru alone is the Supreme Brahman; guru alone is the highest riches; 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 गुरोर्वैभवमाख्याति जयाख्या(तथान्या ?)ऽपि च संहिता-  
 “गुरुरेव परं ब्रह्म गुरुरेव परं धनम् ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -297,16 +327,18 @@ Guru alone is the Supreme Brahman; guru alone is the highest riches;
 गुरुर् एव परा गतिः ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 guru alone is the highest knowledge; gru alone is the highest object of devotion; guru alone is the highest desire; guru alone is the highest God. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 गुरुरेव परा विद्या गुरुरेव परायणम् ।  
 गुरुरेव परः कामो गुरुरेव परा गतिः ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -316,6 +348,8 @@ guru alone is the highest knowledge; gru alone is the highest object of devotion
 अर्चनीयश् च वन्द्यश् च  
 कीर्तनीयश् च सर्वदा ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>English</summary>
 
@@ -327,6 +361,7 @@ guru alone is the highest knowledge; gru alone is the highest object of devotion
 यस्मात्तदुपदेष्टाऽसौ तस्माद् गुरुतरो गुरुः ।  
 अर्चनीयश्च वन्द्यश्च कीर्तनीयश्च सर्वदा ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -336,16 +371,18 @@ guru alone is the highest knowledge; gru alone is the highest object of devotion
 तम् एव शरणं **व्रजेत्** ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 "with love one shall meditate on him, internally repeat his name and bow to him in obeisance; with pleasure serve and worship him; with the thought that he is both the means and the end, take refuge with him solely." 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 ध्यायेज्जपेन्नमेद्भक्त्या भजेदभ्यर्चयेन्मुदा ।  
 उपायोपेयभावेन तमेव शरणं व्रजेत् ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -356,6 +393,8 @@ guru alone is the highest knowledge; gru alone is the highest object of devotion
 **भावयेद्** बुद्धिमान् धिया ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 This is approved of by all the Vedas and by all the sastras. 
@@ -363,12 +402,11 @@ An intelligent man should think of the teacher of draya in this light."
 
 </details>
 
-
-
 <details><summary>मूलम्</summary>
 
 इति सर्वेषु वेदेषु सर्वशास्त्रेषु सम्मतम् ।  
 एवं द्वयोपदेष्टारं भावयेद् बुद्धिमान् धिया ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -379,16 +417,18 @@ An intelligent man should think of the teacher of draya in this light."
 स शिष्यो, नेतरः स्मृतः ॥ २० ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 20. He alone and none else is considered a disciple who for the sake of his guru shall bear his body, wealth, knowledge, clothes, actions, qualities and vital energies. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 शरीरं वसु विज्ञानं वासः कर्म गुणानसून् ।  
 गुर्वर्थं धारयेत् यस्तु स शिष्यो नेतरः स्मृतः ॥ २० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -399,17 +439,19 @@ An intelligent man should think of the teacher of draya in this light."
 **शोषयति** रविर् न तोषयति ॥ २१ ॥+++(4)+++
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 21. With the evil minded who have swerved from duty to guru, even Narayana (God) gets displeased. (Even as) the lotus which is taken out of water the sun nourishes 
 not but withers. " 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 नारायणोऽपि विकृतिं याति गुरोः प्रच्युतस्य दुर्बुद्धेः ।  
 कमलं जलादपेतं शोषयति रविर्न तोषयति ॥ २१ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -420,6 +462,8 @@ not but withers. "
 उभौ नरक-पातिनौ ॥ २२ ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 22. He who harbours the notion of metal in the image-form of God and he who harbours the notion of man in his guru, both these fall into hell. 
@@ -427,11 +471,11 @@ not but withers. "
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 यो विष्णोः प्रतिमाकारे लोहभावं करोति च ।  
 यो गुरौ मानुषं भावम् उभौ नरकपातिनौ ॥ २२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -442,16 +486,18 @@ not but withers. "
 तस्मै द्रुह्येन् न किञ्चन ॥ २३ ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 23. That person from whom one acquires generally and specially the ancient dharmas is the Acharya (spiritual preceptor). In nothing shall one deceive him. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 सामान्यतो विशेषाच्च यस्मात् (यस्तु) धर्मान् सनातनान् ।  
 आचिनोति स आचार्यः तस्मै द्रुह्येन्न किञ्चन ॥ २३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -462,16 +508,18 @@ not but withers. "
 गुरुर् इत्य् अभिधीयते” ॥ २४ ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 24. “The syllable ga is indicative of darkness and ru the dispelling of it. By being the dispeller of darkness he is known as guru." 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 'गु' शब्दस्त्वन्धकाराख्यो 'रु' शब्दस्तन्निरोधकः ।  
 अन्धकारनिरोधित्वात् गुरुरित्यभिधीयते” ॥ २४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -482,16 +530,18 @@ not but withers. "
 विप्राणाम् इति चोदितम् ॥+++(5)+++
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 25. The sage Manu also says that the giver of mantra should be worshiped even though he be a youth, and it is also laid down that among the Vipras seniority arises from the knowledge of the Vedanta. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 मनुरप्याह भगवान् ‘वन्द्यो बालोऽपि मन्त्रदः' ।  
 ज्यैष्ठ्यं वेदार्थविज्ञानात् विप्राणामिति चोदितम् ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -502,16 +552,18 @@ not but withers. "
 ज्ञानेन परिगृह्य तान् ॥ (म. 2\. 151)
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 26. The child Sukracharya, the son of Angiras taught his fathers (the Vedic lore). Judging from knowledge he addressed them as 'children.' 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 “अध्यापयामास पितॄन् शिशुराङ्गिरसः कविः ।  
 पुत्रका इति होवाच ज्ञानेन परिगृह्य तान् ॥ (म. 2\. 151)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -521,6 +573,8 @@ not but withers. "
 देवाश् चैतान् **समेत्योचुः**,  
 न्याय्यं वश् शिशुर् **उक्तवान्** ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>English</summary>
 
@@ -532,6 +586,7 @@ not but withers. "
 ते तमर्थमपृच्छन्त देवान् आगतमन्यवः ।  
 देवाश्चैतान् समेत्योचुः, न्याय्यं वश्शिशुरुक्तवान् ।  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -541,16 +596,18 @@ not but withers. "
 पितेत्य् एव च मन्त्र-दम् ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 23. Even though he be a child, a vipra has the privilege of age; and after giving mantra, he becomes a father. Only the ignorant person is called a child' and the giver of mantra a 'father.' 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 बालोऽपि विप्रो वृद्धस्य पिता भवति मन्त्रदः ।  
 अज्ञं हि बालमित्याहुः पितेत्येव च मन्त्रदम् ॥
+</details>
 </details>
 
 
@@ -562,16 +619,18 @@ not but withers. "
 यो ऽनूचानः स नो महान् ॥+++(5)+++
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 29. Not by advanced years, nor by grey hairs, nor by wealth, nor by relations, the rishis have made the dharmas. He who has learned the Sastras from an unbroken line of teachers (anichana) is our guru. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 न हायनैर्न पलितैः न च वित्तैः (न वित्तेन) न बन्धुभिः ।  
 ऋषयश्चक्रिरे धर्मं योऽनूचानः स नो महान् ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -582,16 +641,18 @@ not but withers. "
 शुद्राणाम् एव जन्मतः " ॥ ३ ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 30. "Among the Vipras (Brahmins) the seniority is from knowledge, among the kshatriyas from volour, among the Vaisyas the seniority is from wealth and among the Sudras alone it is from birth." 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 विप्राणां ज्ञानतो ज्यैष्ठ्यं क्षत्रियाणां तु वीर्यतः ।  
 वैश्यानां धनतो ज्यैष्ठ्यं शुद्राणामेव जन्मतः " ॥ ३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -602,6 +663,8 @@ not but withers. "
 गुरु-वद् वृत्तिम् आचरेत् ॥ ३१ ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 31. All the gurus of the guru ought to be worshipped specially. Towards the wife, sons and other relations of a guru one shall adopt the same behaviour as towards the 
@@ -609,11 +672,11 @@ guru.
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 गुरोश्च गुरवः सर्वे पूजनीया विशेषतः ।  
 गुरुदारसुतादौ तु गुरुवद्वृत्तिमाचरेत् ॥ ३१ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -630,13 +693,14 @@ guru.
 मुच्यते नात्र संशयः ।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 32.-33. If the guru swerves from the path of dharma (virtue) he ought to be advised in private. If a degrading act of a guru is incapable of being removed either by means of advice or devotion (to God on his behalf), or service in the society of good men, one shall, abandoning his company, serve a virtuous teacher. 
 
 (If he) wishes even (then) the welfare of his quondam teacher, he is freed and there is no doubt about this. 
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -645,6 +709,7 @@ guru.
 बोधनाद्दैवभजनात् सत्सङ्गपरिषेवणात्  
 सद्गुरूनुपसेवेत हित्वा तदनुवर्तनम् ॥  
 तस्यापि हितमाकाङ्क्षन् मुच्यते नात्र संशयः ।  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -655,16 +720,18 @@ guru.
 गुरुर् **याचेत** तद्-धितम् ।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 34. If the disciple strays from the path of duty, the guru shall prevent him with effort. He shall pray to the lotus-feet of the Lord of Sri (Vishnu) for the benefit of the disciple. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 यदि शिष्यः पतेन्मार्गात् तं प्रयत्नेन वारयेत् ॥  
 श्रियः पत्युः पदाम्भोजे गुरुर्याचेत तद्धितम् ।  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -675,16 +742,18 @@ guru.
 **वर्जयेद्** अनिवर्तने ।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 35. He shall cause the bhagavatas (devotees of God) bestow their grace on him, himself shall also try to lift him. up. In case he is not reclaimed he shall give up conversation and such other intercourses with him. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 प्रसादयेद्भागवतान् आत्मनापि तमुद्धरेत् ॥  
 तेन सम्भाषणादीनि वर्जयेदनिवर्तने ।  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -693,15 +762,17 @@ guru.
 विसृजेद् गुरु-सन्निधौ ॥ ३६ ॥  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 36.-97. In the presence of a guru one shall not express' [[101]] manifestly his visvasa (love) (for him). 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 न निश्वासमपि व्यक्तं विसृजेद्गुरुसन्निधौ ॥ ३६ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -712,16 +783,18 @@ guru.
 गन्तव्यं वा ततोऽन्यतः" ॥ ३७ ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 Wherever detraction or dispragement of the guru is heard, there a disciple shall either close his ears or quit the place for some other. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 'गुरोर्यत्र परीवादो निन्दा वाऽपि प्रवर्तते । (मनु. 2 201)  
 कर्णौ तत्र पिधातव्यौ गन्तव्यं वा ततोऽन्यतः" ॥ ३७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -732,6 +805,8 @@ Wherever detraction or dispragement of the guru is heard, there a disciple shall
 यस्यास्ति स सुखी भवेत् ॥ ३८ ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 He shall be happy in whom there is the faith "By 
@@ -739,11 +814,11 @@ the grace of guru I shall attain all my desires."
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 आचार्यस्य प्रसादेन मम सर्वमभीप्सितम् ।  
 प्राप्नुयामिति विश्वासो यस्यास्ति स सुखी भवेत् ॥ ३८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -754,16 +829,18 @@ the grace of guru I shall attain all my desires."
 द्वारकाः सर्व एव सः ॥ ३९ ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 39. To whomsoever by a guru is given the knowledge of self-resignation, to him is that guru alone the Vaikuntha (empyrean of Vishnu), the milky ocean, Dvaraka and all. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 येनैव गुरुणा यस्य न्यासविद्या प्रदीयते ।  
 तस्य वैकुण्ठदुग्धाब्धिद्वारकाः सर्व एव सः ॥ ३९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -774,6 +851,8 @@ the grace of guru I shall attain all my desires."
 त्यक्तव्यास् ते मनीषिभिः ॥ ४० ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 40. The all of this world and of the other, is that guru who gives the eight lettered mantra (ashtakshara). Those 
@@ -781,11 +860,11 @@ that do not think so are, by the wise, fit to be forsaken.
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 ऐहिकामुष्मिकं सर्वं गुरुरष्टाक्षरप्रदः ।  
 इत्येवं ये न मन्यन्ते त्यक्तव्यास्ते मनीषिभिः ॥ ४० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -797,6 +876,8 @@ that do not think so are, by the wise, fit to be forsaken.
 </details>
 
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 He, who insults the teacher, who gives one syllable of mantra, say Pranava, after being born a hundred times in the womb of a bitch, shall be born among the chandalas." 
@@ -806,6 +887,7 @@ He, who insults the teacher, who gives one syllable of mantra, say Pranava, afte
 
 “एकाक्षरप्रदातारमाचार्यं योऽवमन्यते । (अत्रि सं.)  
 श्वानयोनिशतं प्राप्य चण्डालेष्वभिजायते " ॥ ४१ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -818,17 +900,19 @@ He, who insults the teacher, who gives one syllable of mantra, say Pranava, afte
 गुरुणा संसृति तरेत् ॥ ४३ ॥+++(5)+++
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 42. Bhagavan Vishnu in the shape of the mighty Varaha has proclaimed for crossing the ocean of births, man's body as the boat, His Self (Atman) as the favourable wind, the guru as the pilot. Therefore, with the help of a guru shall an embodied being cross the ocean of Samsara. 
 </details>
-
 
 <details><summary>मूलम्</summary>
 
 महावराहो भगवानाह जन्माब्धितारणे ।  
 नावं नृतनुम् , आत्मानम् अनुकूलानिलं, गुरुम् ।  
 कर्णधारम् ; अतो देही गुरुणा संसृति तरेत् ॥ ४३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -839,6 +923,8 @@ He, who insults the teacher, who gives one syllable of mantra, say Pranava, afte
 पुमान् भवाब्धि न तरेत्, स हात्महा ॥"
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 43. 
@@ -847,12 +933,12 @@ That man is tha destroyer of self (ātma) who first having secured the boat of h
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 नृदेहमाद्यं प्रतिलभ्य दुर्लभं प्लवं सुकल्यं गुरुकर्णधारकम् ।  
 मयाऽनुकूलेन नभस्वतेरितं पुमान् भवाब्धि न तरेत् , स  
 हात्महा ॥"
+</details>
 </details>
 इति श्रीगुरुवरवात्स्यवरदाचार्यविरचिते  
 प्रपन्नपारिजाते गुरूपासनपद्धतिः चतुर्थी  

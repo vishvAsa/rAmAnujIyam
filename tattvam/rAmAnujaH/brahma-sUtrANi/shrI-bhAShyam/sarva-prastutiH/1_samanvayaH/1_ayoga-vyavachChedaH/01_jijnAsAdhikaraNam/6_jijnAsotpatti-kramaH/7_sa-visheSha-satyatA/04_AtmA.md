@@ -1855,13 +1855,13 @@ At the same time it is practically treated as a quality because it always has th
 मणि-द्युमणि-प्रभृतीनाम् विनाश-प्रसङ्गात्॥+++(4)+++
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विश्वास-टिप्पनी</summary>
 
 भौतिक-विज्ञान-चणाः कथयन्ति यद् अत्र विशीर्णावयवा एव।   
 photon-विकिरणम् भवत्य् एव। 
 </details>
-
-<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -6101,14 +6101,14 @@ And this fact is proved by the rule which declares that self-evident things prov
 अपि तु चाक्षुष-तेजः-प्रतिफलन-रूप--दोष-हेतुः।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विश्वास-टिप्पनी</summary>
 
 आधुनिक-विज्ञानानुसारेणात्र चाक्षुषं नाम  
 न चक्षोर् निर्गतम्, प् 
 रत्युत चक्षुर् गतम् इत्य् अर्थः कार्यः॥
 </details>
-
-<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -7140,6 +7140,8 @@ When it is said 'I did not know myself,' the real import (of that utterance) has
 "ऽहम्" इत्य् अंशस्य विषयः।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विश्वास-टिप्पनी</summary>
 
 अत्र समानस्याहं-शब्द-वाच्यस्य स्वापकालीनम् अविशदाहन्तानुभवः, उत्थानकालीन-जात्यादि-स्मृतिश् च काल-व्यवस्थया ऽविरुद्धौ।  
@@ -7147,8 +7149,6 @@ When it is said 'I did not know myself,' the real import (of that utterance) has
 उभय-विशेषण-सामानाधिकरण्यं चोक्तम्।  
 तद् इदं "पुरा काश्यां दृष्टो देवदत्तः काञ्च्यां दृष्यते" इति प्रसिद्ध-प्रत्यभिज्ञोदाहरणे यथा। 
 </details>
-
-<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 

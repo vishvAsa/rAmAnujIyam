@@ -3,6 +3,8 @@ title: शरनागतिदीपिका
 
 ---
 
+<details><summary>सर्वा अवतारिकाः</summary>
+
 <details><summary>शठकोपः (En) - अवतारिका</summary>
 
 [[P1]] ॥ श्रीः ॥  
@@ -44,6 +46,7 @@ vEdaantaacaarya varyo mE sannidhattaaM sadaa hrudi ॥
 [[P5]] shrI LakShmi HayagrIvar (Thooppul)
 
 Courtsey : Kumudham - Bhakthi Magazine slOkams and Commentary [[P6]] DEsikar in ThEr—Thooppul
+</details>
 </details>
 
 <details><summary>विश्वास-प्रस्तुतिः - 1</summary>
@@ -3541,7 +3544,6 @@ SwAmy DEsikan recalls all these and reminds DhIpa PrakAsan of His own words duri
 जानन् दशानन शतादधिकागसोऽपि  
 पश्यामि दत्तमभयं स्वकृते त्वया मे ॥ 53 ॥
 </details>
-</details>
 
 <details><summary>विश्वास-टिप्पनी</summary>
 
@@ -3552,6 +3554,7 @@ SwAmy DEsikan recalls all these and reminds DhIpa PrakAsan of His own words duri
 
 देशिकोक्त्यन्तरेणेदम् मतम् परास्तम् एव।  
 अग्रिमे हि श्लोके व्याजापेक्षा स्पष्टा। 
+</details>
 </details>
 
 
@@ -3605,11 +3608,11 @@ SwAmy DEsikan’s logic is unassailable indeed! Our Kavi-Taarkika Simham’s poe
 मद्दोष निर्जित गुणो महिषी समक्षं  
 मा भूस्त्वदन्य इव मोघ परिश्रमस्त्वम् ॥ 54 ॥
 </details>
-</details>
 
 <details><summary>विश्वास-टिप्पनी</summary>
 
 अत्र व्याज-भूताऽपि प्रपत्तिर् अपेक्षितेत्य् अभिप्रायः स्पष्टः। 
+</details>
 </details>
 
 

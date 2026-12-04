@@ -10,6 +10,8 @@ title = "१२ ब्रह्म-सूत्रे ऽङ्गीकार�
 श्रुति-न्याय विरोधाद् असामञ्जस्यं प्रतिपाद्य 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 
@@ -24,6 +26,7 @@ who oppose the Author's own accepted doctrine, are unnatural219 because they con
 
 तत्रैष सूत्रार्थः पूर्वं स्वाभिप्रेतसमयपरिपन्थिकपिल-काश्यपसुगत-जिन-पशुपतिमतानां श्रुतिन्याय विरोधादसामञ्जस्यं प्रतिपाद्य 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -31,6 +34,8 @@ who oppose the Author's own accepted doctrine, are unnatural219 because they con
 बुद्धौ सन्निहितानाम् इतर-समयवद् अ-सामञ्जस्यम् आशङ्क्य  
 प्रामाण्यं व्युत्पाद्यते +++(स्थूणा-निखनन-न्यायेन)+++।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -44,12 +49,10 @@ Now, in order to remove the suspicion that the Pancarãtra Tantras (which are hi
 व्युत्पाद्यते = स्थाप्यते।
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 अधुना स्वाभिप्रेतपञ्चरात्रतन्त्राणामपि इतरसमयसमानपरिगणनाद् बुद्धौ सन्निहितानाम् इतरसमयवदसामञ्जस्यम् आशङ्क्य प्रामाण्यं व्युत्पाद्यते ।
 </details>
-
 
 <details><summary>राम-मिश्रः</summary>
 
@@ -62,6 +65,7 @@ Now, in order to remove the suspicion that the Pancarãtra Tantras (which are hi
 
 + व्युत्पाद्यते = स्थाप्यते । 
 </details>
+</details>
 
 ## जीव-करणोत्पत्त्य्-अर्थेन
 ### पूर्वपक्षः
@@ -69,6 +73,8 @@ Now, in order to remove the suspicion that the Pancarãtra Tantras (which are hi
 
 तत्राद्येन सूत्रद्वयेन पूर्वपक्ष उपक्षिप्यते,  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -84,6 +90,7 @@ According to Śaṅkara, all the four aphorisms of the utpattyasambhava section 
 
 तत्राद्येन सूत्रद्वयेन पूर्वपक्ष उपक्षिप्यते,  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -93,15 +100,17 @@ According to Śaṅkara, all the four aphorisms of the utpattyasambhava section 
 प्रतिपाद्यमानायाः संकर्षणाद्युत्पत्तेः असंभवात्। 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 the Pancarãtra likewise has no validity, utpattyasaṃbhavāt, i.e., on account of the impossibility of Saṅkarṣaṇa's origination which is taught there. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 तथा हि पञ्चरात्रशास्त्रम् अप्रमाणम् उत्पत्त्यसंभवात् प्रतिपाद्यमानायाः संकर्षणाद्युत्पत्तेः असंभवात्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -109,15 +118,17 @@ the Pancarãtra likewise has no validity, utpattyasaṃbhavāt, i.e., on account
 > कथम् असंभवः? उभयथा ऽप्यनुपपत्तेः। 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 > Why should it be impossible? Because it cannot be established in either of two possible cases; 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 कथम् असंभवः, उभयथा ऽप्यनुपपत्तेः। 
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -130,11 +141,12 @@ the Pancarãtra likewise has no validity, utpattyasaṃbhavāt, i.e., on account
 द्वेधा व्युत्पत्त्यसंभवः ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 > either the four vyūhas are equally sovereign, or else one God exists in four persons; and in either case there is impossibility of origination. 
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -142,6 +154,7 @@ the Pancarãtra likewise has no validity, utpattyasaṃbhavāt, i.e., on account
 
 किन्तु चत्वार एवैते समानैश्वर्यभागिनः ।
 एको वा स्यात् चतुर्भेदे द्वेधा व्युत्पत्त्यसंभवः ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -151,17 +164,19 @@ the Pancarãtra likewise has no validity, utpattyasaṃbhavāt, i.e., on account
 स्रष्टृसृज्यविभागो हि नैकस्मिन् अवकल्पते ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 > If they are equally sovereign, they cannot be created because they are equal; if only one being is admitted no origination is possible either, since a distribution within one being of creating and created parts is inconceivable.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
 > समानैश्वर्यभागित्वे तुल्यत्वान् नैव सृज्यते ।
 एकात्मत्वे ऽभ्युपेते ऽपि तथोत्पत्तेः असंभवात् ।
 स्रष्टृसृज्यविभागो हि नैकस्मिन् अवकल्पते ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -174,6 +189,8 @@ the Pancarãtra likewise has no validity, utpattyasaṃbhavāt, i.e., on account
 
 इति ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -191,6 +208,7 @@ Brahmasūtra II. ii. 40.
 
 तथा न च कर्तुः करणम् इतश्च अप्रमाणं कर्तुः सङ्कर्षण-संज्ञाज् जीवात् करणस्य प्रद्युम्नसंज्ञस्य मनस उत्पत्त्यसंभवात्, न हि देवदत्तात् परशुरुत्पद्यत इति ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -205,6 +223,8 @@ Brahmasūtra II. ii. 40.
 > 
 > इति।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -228,6 +248,7 @@ since according to the text:
 
 एवं वा न च कर्तुः करणम् इतश्च कर्तुः संकर्षणात् न करणम् उत्पद्यते ब्रह्मण एव समस्तकरणोत्पत्तिश्रुतेः, एतस्माज्जायते प्राणो मनः सर्वेन्द्रियाणि च इति।  
 </details>
+</details>
 
 ### उत्तर-पक्षः - व्यूह-ब्रह्मत्व-मात्रेण 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -237,6 +258,8 @@ since according to the text:
 इति,  
 वा-शब्दात् पक्षो विपरिवर्त्तते ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -253,6 +276,7 @@ Cf. Śrībhāṣya under II.ii. 41- "vijñānādibhāve vā tadapratiṣedhaḥ,
 
 विज्ञानादिभावे वा तदप्रतिषेध इति, वा-शब्दात् पक्षो विपरिवर्त्तते ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -263,15 +287,17 @@ Cf. Śrībhāṣya under II.ii. 41- "vijñānādibhāve vā tadapratiṣedhaḥ,
 इति नैतद् अस्ति।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 What has been said, viz., that there is no validity since in neither case origination of Saṅkarṣaṇa etc. is possible, is untrue: 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 यदुक्तमुभयथाऽपि संकर्षणाद्युत्पत्तेरसंभवादप्रामाण्यमिति नैतदस्ति।  
+</details>
 </details>
 
 
@@ -279,6 +305,8 @@ What has been said, viz., that there is no validity since in neither case origin
 
 तस्यास् सङ्कर्षणाद्य्-उत्पत्तेर् अप्रतिषेधः ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -289,12 +317,15 @@ it is not contradictory that Saṅkarṣaṇa etc. have originated.
 
 तस्यास्सङ्कर्षणाद्युत्पत्तेरप्रतिषेधः ।  
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यदि हि विज्ञानादय एते +++(सङ्कर्षणादयः)+++ न भवेयुः - स्याद् उत्पत्ति-प्रतिषेधः ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -310,6 +341,7 @@ Indeed, it would be contradictory if they were not vijñānādi.
 
 यदि हि विज्ञानादय एते न भवेयुः स्यादुत्पत्तिप्रतिषेधः ।  
 </details>
+</details>
 
 #### विज्ञानादिः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -318,13 +350,14 @@ Indeed, it would be contradictory if they were not vijñānādi.
 तद्-भावे ब्रह्म-भावे उत्पत्तेर् अप्रतिषेधः ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 Vijñānādi is a dvandva compound: "knowledge and beginning," that means: Brahman;   
 thus vijñānādibhāve means brahmabhāve.  
 Inasmuch as they are Brahman (brahmabhāve), the origination is not contradictory. 
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -395,6 +428,7 @@ Inasmuch as they are Brahman (brahmabhāve), the origination is not contradictor
 तद् इदं घञपोश् चेति पाणिनीयानुशासन-विस्मरण-निबन्धनं  
 घञि घस्लादेश-विधानात् ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -406,11 +440,12 @@ Inasmuch as they are Brahman (brahmabhāve), the origination is not contradictor
 इति ।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 That is to say by virtue of the fact that the unique Supreme Soul Vāsudeva, whose omnipotence is unbounded, enters into them through His māyā, a cause-effect relation is justified. 
 </details>
-
 
 <details><summary>नरसिंहः</summary>
 
@@ -448,6 +483,7 @@ The words "ananta eva bhagavān" occuring in 34a, 35a, 36a & 38b quoted above, s
 
 एतदुक्तं भवति एकस्यैव परमात्मनो वासुदेवस्यापरिच्छिन्नशक्तेः स्वमायावेशवशात् कार्यकारणभावोपपत्तिरिति ।  
 </details>
+</details>
 
 #### करणोत्पत्तिः - विप्रतिषेधात्
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -461,6 +497,8 @@ The words "ananta eva bhagavān" occuring in 34a, 35a, 36a & 38b quoted above, s
 तद् अपि तस्य विज्ञानादित्वेन परिहृतम् ।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 The objection that the mind cannot originate from Saṅkarṣaṇa, on the authority of the śruti that the mind originates from Brahman, is invalidated by the fact that he, sc. Saṅkarṣaṇa is vijñānādi, i.e., Brahman.
@@ -468,10 +506,10 @@ The objection that the mind cannot originate from Saṅkarṣaṇa, on the autho
 [[85]]
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 यत्तु न सङ्कर्षणान्मन उत्पद्यते ब्रह्मण एव उत्पत्तिश्रुतेरिति तदपि तस्य विज्ञानादित्वेन परिहृतम् ।  
+</details>
 </details>
 
 ### उत्तर-पक्षः - युक्त्या करणोत्पत्ति-सिद्ध्या
@@ -479,6 +517,8 @@ The objection that the mind cannot originate from Saṅkarṣaṇa, on the autho
 
 अपि च "न च कर्तुः करणम्" इति किमुक्तं भवति? 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -496,6 +536,7 @@ The objection that the mind cannot originate from Saṅkarṣaṇa, on the autho
 
 अपि च न च कर्तुः करणम् इति किमुक्तं भवति ।  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -505,6 +546,8 @@ The objection that the mind cannot originate from Saṅkarṣaṇa, on the autho
 उत यद् यत्र क्वापि +++(क्रियायां)+++ करणं  
 तत् कुतश्चिद् अपि कर्तुर् नोत्पद्यत इति वा ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -521,6 +564,7 @@ or that no instrument of any action whatever originates from any agent whatsoeve
 
 किं यस्याः क्रियाया यत्करणं तत्क्रियाकर्तुर्नोत्पद्यते, उत यद् यत्र क्वापि करणं तत् कुतश्चिदपि कर्तुर्नोत्पद्यत इति वा ।  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -534,6 +578,8 @@ or that no instrument of any action whatever originates from any agent whatsoeve
 नापि स्वोत्पत्तौ +++(सिद्धायाम्)+++ - +++(तदा तस्य)+++ कर्तृत्वात् ।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 If the first view is taken, we have a conflict with Inference, because the argument contains the fallacy of proving the proved.  
@@ -544,11 +590,11 @@ since it itself is the object of the action;
 nor can it be the instrument of the action of being originated, since it itself is the agent of that action. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 तत्राद्ये कल्पे सिद्धसाधनतया अनुमानस्य विप्रतिषेधः,  
 न ह्यत्र सङ्कर्षणात्कर्तुरुत्पद्यमानं मनः स्वोत्पादने करणं कर्मत्वात्, नापि स्वोत्पत्तौ कर्तृत्वात् ।  
+</details>
 </details>
 
 
@@ -560,21 +606,25 @@ nor can it be the instrument of the action of being originated, since it itself 
 कर्तुः कुलालादेर् उत्पत्ति-दर्शनात् ।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 If the alternative view is taken, we have a conflict with Perception, because we see that for instance a pitcher, though it be the instrument of an action of fetching water, yet originates from the agent of such an action, the potter. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 अपरेऽपि कल्पे प्रत्यक्षविप्रतिषेधः उदकाहरणादौ करणभूतानामपि घटादीनां कर्तुः कुलालादेरुत्पत्तिदर्शनात् ।  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तद् इदम् आह - विप्रतिषेधाद् इति ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -590,6 +640,7 @@ Cf. Brahmasūtra: II.ii.42.
 
 तदिदमाह विप्रतिषेधादिति ।  
 </details>
+</details>
 
 ### उत्तर-पक्षः - ब्रह्म-कर्तृत्व-निश्चयेन
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -598,11 +649,12 @@ Cf. Brahmasūtra: II.ii.42.
 **व्याख्यानान्तरम्** उच्यते ।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>En - विश्वासः</summary>
 
 Or, we state an alternative explation for the two sutras.
 </details>
-
 
 <details><summary>Buitenen</summary>
 
@@ -622,6 +674,7 @@ Or, we state an alternative explation for the two sutras.
 
 यद्वा सूत्रद्वयस्यास्य व्याख्यानान्तरमुच्यते ।  
 </details>
+</details>
 
 #### विज्ञानम्
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -632,11 +685,12 @@ Or, we state an alternative explation for the two sutras.
 **निषेधो** ऽतिप्रसङ्गतः ।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 since it is vijñānādi, i.e. "a ground for validity",221 the denial of the validity of Pāñcarātra is not justified, because it entails overextension. 
 </details>
-
 
 <details><summary>Buitenen - Note</summary>
 
@@ -657,6 +711,7 @@ since it is vijñānādi, i.e. "a ground for validity",221 the denial of the val
 विज्ञानादेः प्रमाणत्वहेतोर् भावे न युज्यते ॥  
 पञ्चरात्रप्रमाणत्वनिषेधोऽतिप्रसङ्गतः ।  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -665,6 +720,8 @@ since it is vijñānādi, i.e. "a ground for validity",221 the denial of the val
 निरस्तम् अ-प्रमाणत्वं  
 विज्ञान-ग्रहणाद् इह +++(→"विज्ञानादेर् वा")+++ ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -676,6 +733,7 @@ The invalidity, which is defined by the non-origination of knowledge through rep
 तत्रानुवादसंदेहज्ञानानुत्पत्तिलक्षणम् ॥  
 निरस्तमप्रमाणत्वं विज्ञानग्रहणादिह ।  
 </details>
+</details>
 
 #### आदि
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -685,6 +743,8 @@ The invalidity, which is defined by the non-origination of knowledge through rep
 **आदि**-शब्देन तन्त्राणाम्  
 आप्तोक्तत्वं विवक्षितम् । +++(5)+++ 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -701,6 +761,7 @@ The term ādi is from Brahmasūtra II. ii. 41- 'विज्ञानादि-�
 वक्त्राशयवशप्राप्तमिथ्याशंकाऽपनुत्तये ॥  
 आदिशब्देन तन्त्राणामाप्तोक्तत्वं विवक्षितम् ।  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -711,6 +772,8 @@ The term ādi is from Brahmasūtra II. ii. 41- 'विज्ञानादि-�
 **नित्यावाप्त**-समस्त-काम इति यं **प्राहुस्** त्रयी-पारगाः ।  
 तस्मिन् **विभ्रम-विप्रलम्भन**-मुखा दोषा भवेयुः **कथम्** ॥ +++(4)+++ 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -735,6 +798,7 @@ Cf. The following verse, which, according to tradition, forms the opening verse 
 नित्यावाप्तसमस्तकाम इति यं प्राहुस्त्रयीपारगाः ।  
 तस्मिन् विभ्रमविप्रलम्भनमुखा दोषा भवेयुः कथम् ॥  
 </details>
+</details>
 
 #### विप्रतिषेधात्
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -744,6 +808,8 @@ Cf. The following verse, which, according to tradition, forms the opening verse 
 संकर्षणादि-मूर्तीनां  
 तत्र प्रतिविधीयते +++(वक्ष्यमाण शास्त्रेण)+++॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -760,11 +826,14 @@ Cf. The following verse, which, according to tradition, forms the opening verse 
 उत्पत्त्यसम्भवो यश्च पूर्वसूत्रद्वयोदितः ।  
 संकर्षणादिमूर्तीनां तत्र प्रतिविधीयते ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 "विप्रतिषेधात्" इति पञ्च-रात्र-स्मरणानुमित-भगवत्-प्रत्यक्ष-विप्रतिषेधात् तद्-अनुमित-श्रुति-विप्रतिषेधाद् वेति ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -782,6 +851,7 @@ Brahmasūtra II.ii. 42.
 
 विप्रतिषेधात् इति पञ्चरात्रस्मरणानुमितभगवत्प्रत्यक्षविप्रतिषेधात् तदनुमितश्रुतिविप्रतिषेधाद्वेति ।  
 </details>
+</details>
 
 ## विरुद्ध-प्रमित्य्-उत्पत्त्य्-अर्थेन 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -791,15 +861,17 @@ Brahmasūtra II.ii. 42.
 ऽत्र चित्यन्ते । +++(4)+++ 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 105\. Or there is another interpretation: since the Sūtras intend to illustrate the rules of exegesis, the author first assumes that there is a conflict between Śruti and Pañcaratra, though in fact there is no such conflict, and then reasons this out as follows: 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 यद्वा सूत्राणां न्यायप्रदर्शनपरत्वात् पञ्चरात्रश्रुत्योरसन्तमपि विरोधं कृत्वाऽत्र चित्यन्ते ।  
+</details>
 </details>
 
 ### पूर्व-पक्षः 
@@ -814,11 +886,12 @@ Brahmasūtra II.ii. 42.
 प्रमाणं वेति संशये …॥  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 suppose that Pañcaratra is in conflict with the veda, is this śāstra then, like the statements of Manu etc., valid or invalid? 
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -826,6 +899,7 @@ suppose that Pañcaratra is in conflict with the veda, is this śāstra then, li
 
 सति वेदाविरुद्धत्वे किन्नु मन्वादिवाक्यवत् ।  
 अप्रमाणमिदं शास्त्रं प्रमाणं वेति संशये ॥  
+</details>
 </details>
 
 
@@ -837,17 +911,19 @@ suppose that Pañcaratra is in conflict with the veda, is this śāstra then, li
 +++(वेदवत्→)+++निरपेक्षत्व-हेतुकः ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 This question is thereupon answered: "It is invalid, because of the impossibility of the origination of valid knowledge concerning a conflicting sense;  
 and this impossibility itself is proved on the ground that there is independence of something that is dependent." 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 अप्रमाणं विरुद्धार्थप्रमित्युत्पत्त्य्-असम्भवात् ।  
 असम्भवश्च सापेक्षनिरपेक्षत्वहेतुकः ॥
+</details>
 </details>
 
 
@@ -862,6 +938,8 @@ and this impossibility itself is proved on the ground that there is independence
 
 तद्-विरुद्धायाः प्रमितेर् "उत्पत्त्य्-असम्भवात्" ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -885,6 +963,7 @@ For a discussion on the validity of smṛtis when they are in opposition to more
 यावद्धि सापेक्षं पञ्चरात्रस्मरणं  
 न मूलप्रमाणोपस्थापनमुखेन स्वार्थं प्रमातुमुपक्रमते तावन्निरपेक्षापौरुषेयागमभुवा प्रत्ययेन तदर्थस्यान्यथा परिच्छेदात्तद्विरुद्धायाः प्रमितेरुत्पत्त्य्-असम्भवात् ।  
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -894,6 +973,8 @@ For a discussion on the validity of smṛtis when they are in opposition to more
 प्रत्यक्ष-शास्त्र-शस्त्रेण  
 यावन् मूलं न लूयते ॥ +++(4)+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -913,6 +994,7 @@ yāvat pratyakṣaśāstreṇa mūlameṣāṁ na kṛtyate॥
 तावद्धि पञ्चरात्रस्य मूलश्रुत्यवबोधनम् ।  
 प्रत्यक्षशास्त्रशस्त्रेण यावन्मूलं न लूयते ॥
 </details>
+</details>
 
 #### न च कर्तुः करणं वेदः
 
@@ -922,6 +1004,8 @@ yāvat pratyakṣaśāstreṇa mūlameṣāṁ na kṛtyate॥
 यावता तेषाम् अपि भगवद्-अनुभव-सापेक्षम् एव प्रमाणत्वं -  
 +++(भगवतः)+++ तत्+++(=वेद)+++-कारणत्वात्। 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -940,6 +1024,7 @@ This is the contention of the Naiyāyika. He does not accept the “apauruṣeya
 ननु कथं वेदा वा निरपेक्षा?  
 यावता तेषामपि भगवदनुभवसापेक्षमेव प्रमाणत्वं तत्कारणत्वात्। 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -949,6 +1034,8 @@ This is the contention of the Naiyāyika. He does not accept the “apauruṣeya
 इति 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 Just as the Pāñcarātra Traditions are dependent on His cognition, so are the Vedas too dependent on His cognition.222
@@ -956,10 +1043,10 @@ Just as the Pāñcarātra Traditions are dependent on His cognition, so are the 
 [222]: cf. supra § 18.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 यथैव हि पञ्चरात्रस्मृतयः तदनुभवसापेक्षाः एवं वेदा अपीति 
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -973,6 +1060,8 @@ Just as the Pāñcarātra Traditions are dependent on His cognition, so are the 
 कर्मणि ल्युट्,  
 अपौरुषेया वेदा इति यावत् ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -1002,6 +1091,7 @@ This then means that the Vedas are preterhuman.
 
 तत्रोच्यते न च कर्तुः करणं न कर्तुरीश्वरस्य करणं वेदाः क्रियन्त इति करणम्,  कर्मणि ल्युट्, अपौरुषेया वेदा इति यावत् ।  
 </details>
+</details>
 
 
 ### उत्तरपक्षः
@@ -1009,6 +1099,8 @@ This then means that the Vedas are preterhuman.
 
 विज्ञानादिभावे वा तदप्रतिषेधः।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -1024,22 +1116,25 @@ Brahmasūtra, II. ii. 41.
 
 विज्ञानादिभावे वा तदप्रतिषेधः
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न चैतद् अस्ति पञ्चरात्रशास्त्रम् अप्रमाणमिति। 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
 ~~If, on the other hand,~~ it is not true that the Pāñcarātra Śāstra is invalid, 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 न चैतद् अस्ति पञ्चरात्रशास्त्रम् अप्रमाणमिति। 
+</details>
 </details>
 
 
@@ -1047,16 +1142,18 @@ Brahmasūtra, II. ii. 41.
 
 किम् तर्हि? तद्-अप्रतिषेधः। 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
 then what? tadapratiṣedhaḥ, 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 किम् तर्हि? तद्-अप्रतिषेधः। 
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1065,16 +1162,18 @@ then what? tadapratiṣedhaḥ,
 विरुद्धार्थम् अपि विकल्पेन प्रमाणम् इत्यर्थः ।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 i e. non-rejection of the origination of valid knowledge (namely, even when partly conflicting, the conflicting statement may be valid optionally), 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 प्रमित्युत्पत्तेर् अप्रतिषेधः।  
 विरुद्धार्थम् अपि विकल्पेन प्रमाणम् इत्यर्थः ।  
+</details>
 </details>
 
 
@@ -1083,15 +1182,17 @@ i e. non-rejection of the origination of valid knowledge (namely, even when part
 असम्भवद्--भ्रम-विप्रलम्भ-- भगवद्-अनुभवमूलत्वात्, "विज्ञानादि-भावे"।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 because it is based upon the direct cognition of the Bhagavān in whom error and deceit are impossible as He is a source of vijñāna (vijñānādibhāve): 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 असम्भवद्भ्रमविप्रलम्भभगवदनुभवमूलत्वात्, विज्ञानादिभावे।
+</details>
 </details>
 
 
@@ -1100,15 +1201,17 @@ because it is based upon the direct cognition of the Bhagavān in whom error and
 विज्ञानं विशिष्टं ज्ञानम् - असम्भवत्स्खलनम् इति यावत्, 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 Vijñāna means "knowledge par excellence in which no mistake is possible. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 विज्ञानं विशिष्टं ज्ञानम् असम्भवत्स्खलनम् इति यावत्, 
+</details>
 </details>
 
 
@@ -1120,16 +1223,18 @@ Vijñāna means "knowledge par excellence in which no mistake is possible.
 सम्भाव्यमान-विविध-विप्लवं ज्ञानम्, 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 For since all other authors of Dharmaśāstras are not omniscient, as they are involved in saṃsāra, and since therefore they are also not entirely self-sufficient,  
 various lapses are conceivable in their knowledge. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 अन्येषां हि सर्वधर्मशास्त्र-निबन्धनां सांसारिकत्त्वेनासार्वज्ञ्यात् अनवाप्तकामत्वाच् च सम्भाव्यमानविविधविप्लवं ज्ञानम्, 
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1138,6 +1243,8 @@ various lapses are conceivable in their knowledge.
 श्रुति-शत-समधिगतावितथ- सहज-समस्त-धर्माधर्मादि-साक्षात्-कारम् ज्ञानम्  
 इति विज्ञानम् इत्युक्तम्, 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -1155,6 +1262,7 @@ Cf. Pādma Saṁhitā, Jñānapāda, II. 5b:
 
 भगवतः तु स्वाभाविकनिरङ्कुशैश्वर्यस्य श्रुतिशतसमधिगतावितथसहजसमस्तधर्माधर्मादिसाक्षात्कारम् ज्ञानम् इति विज्ञानम् इत्युक्तम्, 
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1163,6 +1271,8 @@ Cf. Pādma Saṁhitā, Jñānapāda, II. 5b:
 आदिभावे मूलत्वे सति  
 तद्-अप्रतिषेधः प्रमाणम् एव इति । 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -1179,10 +1289,10 @@ When such knowledge is the 'beginning,' i.e. the basis, there is non-rejection, 
 तादृशस्य तस्य आदिभावे मूलत्वे सति तद् अप्रतिषेधः प्रमाणम् एव इति । 
 </details>
 
-
 <details><summary>राम-मिश्रः</summary>
 
 अस्मिन् अर्थे विज्ञानस्य आदिभावो विज्ञानादिभाव इति षष्ठीतत्पुरुषः ज्ञेयः
+</details>
 </details>
 
 

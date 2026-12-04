@@ -18,9 +18,12 @@ Source: [TW](https://archive.org/details/vedAnta-deshika-stutiH/deshika108.pdf)
 तातार्यतनयं भजे
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मूलम्</summary>
 
 निगमान्तगुरोर्नाम्नाम् प्रभावो येन वर्णितः। तं वेङ्कटार्यमनिशं तातार्यतनयं भजे
+</details>
 </details>
 
 
@@ -33,10 +36,13 @@ Source: [TW](https://archive.org/details/vedAnta-deshika-stutiH/deshika108.pdf)
 वन्देऽस्मत्-पितरं गुरुम् ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मूलम्</summary>
 
 सुदर्शनकृपालब्ध वेदतत्वार्थसागरम् ।  
 अनुष्ठित क्रतुशतं वन्देऽस्मत्पितरं गुरुम् ॥
+</details>
 </details>
 
 
@@ -48,10 +54,13 @@ Source: [TW](https://archive.org/details/vedAnta-deshika-stutiH/deshika108.pdf)
 विजय-ध्वजम् आश्रये ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मूलम्</summary>
 
 कुमारतातयाचार्यं सदाचारपरं सदा ।  
 वेदान्ताचार्यसिद्धान्तविजयध्वजमाश्रये ॥
+</details>
 </details>
 
 
@@ -63,10 +72,13 @@ Source: [TW](https://archive.org/details/vedAnta-deshika-stutiH/deshika108.pdf)
 वेङ्कटेश-ह्वयं महः ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मूलम्</summary>
 
 साङ्ख्यसौगतचार्वाकशाङ्करादि तमोनुदम् ।  
 त्रय्यन्तदेशिकं वन्दे वेङ्कटेशह्वयं महः ॥
+</details>
 </details>
 
 
@@ -78,10 +90,13 @@ Source: [TW](https://archive.org/details/vedAnta-deshika-stutiH/deshika108.pdf)
 वक्ष्ये सर्वार्थ-सिद्धिदम् ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मूलम्</summary>
 
 श्रीमद्वेङ्कटनाथस्य नाम्नामष्टोत्तरं शतम् ।  
 संगृह्य तत्प्रसादाय वक्ष्ये सर्वार्थसिद्धिदम् ॥
+</details>
 </details>
 
 
@@ -93,10 +108,13 @@ Source: [TW](https://archive.org/details/vedAnta-deshika-stutiH/deshika108.pdf)
 वरदाचार्य-वीक्षितः ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मूलम्</summary>
 
 घण्टावतारो ऽनन्तार्यतनयो वेङ्कटाधिपः ।  
 श्रीमल्लक्ष्मणयोग्यंशो वरदाचार्यवीक्षितः ॥
+</details>
 </details>
 
 
@@ -108,10 +126,13 @@ Source: [TW](https://archive.org/details/vedAnta-deshika-stutiH/deshika108.pdf)
 प्रसादित-हयाननः ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मूलम्</summary>
 
 रामानुजार्यसन्दृष्टस्सौपर्णमनुचिन्तकः ।  
 तार्क्ष्यदत्तवरश्शुद्धः प्रसादितहयाननः ॥
+</details>
 </details>
 
 
@@ -123,10 +144,13 @@ Source: [TW](https://archive.org/details/vedAnta-deshika-stutiH/deshika108.pdf)
 सुकविस् तर्क-तत्व-वित् ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मूलम्</summary>
 
 अधीतसाङ्गसकलश्रुतिस्मृतिविदग्रणीः ।  
 इतिहासपुराणज्ञस्सुकविस्तर्कतत्ववित् ॥
+</details>
 </details>
 
 
@@ -138,10 +162,13 @@ Source: [TW](https://archive.org/details/vedAnta-deshika-stutiH/deshika108.pdf)
 देवता-पारमार्थ्य-वित् ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मूलम्</summary>
 
 भाष्यकारो भयहरस्सुधाशीदुग्धराशिकृत् ।  
 प्रधानप्रतितन्त्रज्ञो देवतापारमार्थ्यवित् ॥
+</details>
 </details>
 
 
@@ -153,10 +180,13 @@ Source: [TW](https://archive.org/details/vedAnta-deshika-stutiH/deshika108.pdf)
 कृत-कृत्यः कृती सुधीः ॥ ९
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मूलम्</summary>
 
 श्रुतविद्यश्रावयिता श्रुतपालश्श्रुतप्रदः ।  
 श्रितः पाण्डित्यदाता च कृतकृत्यः कृती सुधीः ॥ ९
+</details>
 </details>
 
 [[57]]
@@ -170,10 +200,13 @@ Source: [TW](https://archive.org/details/vedAnta-deshika-stutiH/deshika108.pdf)
 क्षणिकाणु-मतार्दनः ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मूलम्</summary>
 
 निरस्तसाङ्ख्यः प्रत्युक्तयोगः काणादभञ्जनः।  
 अचिच्चैतन्यवादघ्नः क्षणिकाणुमतार्दनः ॥
+</details>
 </details>
 
 
@@ -185,10 +218,13 @@ Source: [TW](https://archive.org/details/vedAnta-deshika-stutiH/deshika108.pdf)
 सप्त-भङ्गी-विलोपनः ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मूलम्</summary>
 
 साकारधी निराकर्ता शून्यवादतमोनुद ।  
 कुदृष्ट्युरगपक्षीशः सप्तभङ्गीविलोपनः ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -199,10 +235,13 @@ Source: [TW](https://archive.org/details/vedAnta-deshika-stutiH/deshika108.pdf)
 पाषण्ड-मत-खण्डनः ।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मूलम्</summary>
 
 भेदाभेदमतछेत्ता धूतयादवकल्पनः ।  
 अनीशवादिदम्भोळिः पाषण्डमतखण्डनः ।  
+</details>
 </details>
 
 
@@ -214,10 +253,13 @@ Source: [TW](https://archive.org/details/vedAnta-deshika-stutiH/deshika108.pdf)
 शुद्ध-सत्त्वमयाकृतिः ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मूलम्</summary>
 
 सम्रक्षितागमश्शङ्खचक्रधारणरक्षिता ।  
 ऊर्ध्वपुण्ड्राङ्कनत्राता शुद्धसत्त्वमयाकृतिः ॥
+</details>
 </details>
 
 
@@ -229,10 +271,13 @@ Source: [TW](https://archive.org/details/vedAnta-deshika-stutiH/deshika108.pdf)
 त्व् अर्चा-सौन्दर्य-सक्त-धीः ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मूलम्</summary>
 
 यत्याचारप्रतिष्ठाता सर्वतन्त्रस्वतन्त्रधीः ।  
 अवताररहस्यज्ञस्त्वर्चासौन्दर्यसक्तधीः ॥
+</details>
 </details>
 
 
@@ -244,10 +289,13 @@ Source: [TW](https://archive.org/details/vedAnta-deshika-stutiH/deshika108.pdf)
 भक्तिमान् भगवत्-प्रियः ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मूलम्</summary>
 
 अर्थपञ्चकतत्वज्ञस्त्वत्रयविशेषवित् ।  
 भक्तियोगविरोधिघ्नो भक्तिमान्भगवत्प्रियः ॥
+</details>
 </details>
 
 
@@ -259,10 +307,13 @@ Source: [TW](https://archive.org/details/vedAnta-deshika-stutiH/deshika108.pdf)
 सम्यग्-ज्ञाता-ऽङ्ग-पञ्चकः ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मूलम्</summary>
 
 ज्ञातैकसारो द्वयविद्विभक्ताधिकृतित्रयः ।  
 चतुश्श्लोक्यर्थसारज्ञस्सम्यग्ज्ञाताङ्गपञ्चकः ॥
+</details>
 </details>
 
 
@@ -274,10 +325,13 @@ Source: [TW](https://archive.org/details/vedAnta-deshika-stutiH/deshika108.pdf)
 नवमैक-रसाश्रयः ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मूलम्</summary>
 
 षडङ्गयोगनिर्णेता सप्ततन्तुकृदुत्तमः ।  
 अष्टाक्षरैकनिरतो नवमैकरसाश्रयः ॥
+</details>
 </details>
 
 
@@ -289,10 +343,13 @@ Source: [TW](https://archive.org/details/vedAnta-deshika-stutiH/deshika108.pdf)
 कोटि-ज्ञान-निवर्तकः ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मूलम्</summary>
 
 दशतात्पर्यविज्ञाता शतकृच्च सहस्रवित् ।  
 स्थूललक्षोऽनेकनानाकोटिज्ञाननिवर्तकः ॥
+</details>
 </details>
 
 
@@ -304,10 +361,13 @@ Source: [TW](https://archive.org/details/vedAnta-deshika-stutiH/deshika108.pdf)
 तथाऽनन्त-गुणाकरः ॥ १९
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मूलम्</summary>
 
 धर्मशङ्कुस्साधुबृन्दवन्दिताङ्घ्रिसरोरुहः ।  
 पद्माक्षनन्दजनकस्तथाऽनन्तगुणाकरः ॥ १९
+</details>
 </details>
 
 [[58]]
@@ -321,10 +381,13 @@ Source: [TW](https://archive.org/details/vedAnta-deshika-stutiH/deshika108.pdf)
 पञ्च-काल-परायणः ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मूलम्</summary>
 
 त्यागशब्दार्थविद्धर्मवेदी विधिविशेषवित् ।  
 उत्तमश्लोकभावज्ञः पञ्चकालपरायणः ॥
+</details>
 </details>
 
 
@@ -336,10 +399,13 @@ Source: [TW](https://archive.org/details/vedAnta-deshika-stutiH/deshika108.pdf)
 निगमाञ्चल-देशिकः ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मूलम्</summary>
 
 सुरसेव्यः पूर्णमनास्सूरीन्द्रप्रतिरूपकः ।  
 कवितार्किकपञ्चास्यो निगमाञ्चलदेशिकः ॥
+</details>
 </details>
 
 
@@ -351,10 +417,13 @@ Source: [TW](https://archive.org/details/vedAnta-deshika-stutiH/deshika108.pdf)
 अनघस् सत्य-वाग् अपि ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मूलम्</summary>
 
 वैद्यो मुनीन्द्रस्सर्वज्ञः उपकर्ता तथैव च ।  
 सत्संप्रदायस्थिरधीरनघस्सत्यवागपि ॥
+</details>
 </details>
 
 
@@ -366,10 +435,13 @@ Source: [TW](https://archive.org/details/vedAnta-deshika-stutiH/deshika108.pdf)
 हिताचरण-तत्-परः ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मूलम्</summary>
 
 साधुवृत्तिर्मुक्तडम्भो जिताक्षो दीर्घबन्धुमान् ।  
 दयाळुश्शासिता सर्वहिताचरणतत्परः ॥
+</details>
 </details>
 
 
@@ -381,10 +453,13 @@ Source: [TW](https://archive.org/details/vedAnta-deshika-stutiH/deshika108.pdf)
 मुद्राङ्कित-कराम्बुजः ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मूलम्</summary>
 
 महागुरुस्स्वर्णवर्णस्सुबाहुः पुण्डरीकदृक् ।  
 पवित्रपाणिर्व्याख्यानमुद्राङ्कितकराम्बुजः ॥
+</details>
 </details>
 
 
@@ -396,10 +471,13 @@ Source: [TW](https://archive.org/details/vedAnta-deshika-stutiH/deshika108.pdf)
 पादाब्ज-कटकोज्ज्वलः ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मूलम्</summary>
 
 सव्यपाणितलन्यस्तदिव्यपुस्तकभूषणः ।  
 परशीर्षन्यस्तवामपादाब्जकटकोज्ज्वलः ॥
+</details>
 </details>
 
 
@@ -411,10 +489,13 @@ Source: [TW](https://archive.org/details/vedAnta-deshika-stutiH/deshika108.pdf)
 सर्व-पापापनुत्तये ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मूलम्</summary>
 
 इतीदं देशिकेन्द्रस्य नाम्नामष्टोत्तरं शतम् ।  
 संकीर्तयेदनुदिनं सर्वपापापनुत्तये ॥
+</details>
 </details>
 
 
@@ -426,10 +507,13 @@ Source: [TW](https://archive.org/details/vedAnta-deshika-stutiH/deshika108.pdf)
 भुक्ति-मुक्ती समशुनुते ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मूलम्</summary>
 
 पठन्नामशतं भक्त्या श्रुत्वा गुरुमुखाम्बुजात् ।  
 प्रसादाद्देशिकेन्द्रस्य भुक्तिमुक्ती समशुनुते ॥
+</details>
 </details>
 
 
@@ -441,10 +525,13 @@ Source: [TW](https://archive.org/details/vedAnta-deshika-stutiH/deshika108.pdf)
 किम् उताऽष्टोत्तरं शतम् ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मूलम्</summary>
 
 एकैकमपि तन्नाम कीर्तयन्सकृदुत्तम् ।  
 सर्वान्कामानवाप्नोति किमुताऽष्टोत्तरं शतम् ॥
+</details>
 </details>
 
 

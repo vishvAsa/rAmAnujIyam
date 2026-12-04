@@ -8,6 +8,8 @@ title = "०१ वर्णनम्"
 तस्यैतस्य परस्य ब्रह्मणो नारायणस्य  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>नीलमेघः</summary>
 
 नित्य विभूति को सिद्ध करते हुये  
@@ -19,10 +21,10 @@ title = "०१ वर्णनम्"
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 तस्यैतस्य परस्य ब्रह्मणो नारायणस्य  
+</details>
 </details>
 
 
@@ -31,16 +33,18 @@ title = "०१ वर्णनम्"
 +अ-परिच्छेद्य-ज्ञानानन्दामलत्व--स्व-रूपवज्--  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>नीलमेघः</summary>
 
 परब्रह्म श्रीमन्नारायण का स्वरूप  
 अपरिच्छेद्य निर्मल एवं ज्ञानानन्दमय है । 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 +अपरिच्छेद्यज्ञानानन्दामलत्वस्वरूपवज्  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -48,6 +52,8 @@ title = "०१ वर्णनम्"
 ज्ञान-शक्ति-बलैश्वर्य-वीर्य-तेजः-प्रभृत्य्-  
 अनवधिकातिशयासंख्येय-कल्याण-गुणवत्--
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः</summary>
 
@@ -57,16 +63,18 @@ title = "०१ वर्णनम्"
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 ज्ञानशक्तिबलैश्वर्यवीर्यतेजःप्रभृत्यनवधिकातिशयासंख्येयकल्याणगुणवत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स्व-संकल्प-प्रवर्त्य--स्वेतर-समस्त-चिद्--अ-चिद्-वस्तु-जातवत्--
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः</summary>
 
@@ -90,11 +98,14 @@ title = "०१ वर्णनम्"
 
 स्वसंकल्पप्रवर्त्यस्वेतरसमस्तचिदचिद्वस्तुजातवत्
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स्वाभिमत-स्वानुरूपैक-रूप--दिव्य-रूप--
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः</summary>
 
@@ -115,16 +126,18 @@ title = "०१ वर्णनम्"
 अपनी निर्दोषता एवं कल्याणगुणाकारता को नहीं छोड़ता है।
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 स्वाभिमतस्वानुरूपैकरूपदिव्यरूप
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तद्-उचित-निरतिशय-कल्याण-विविधानन्त-भूषण--
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः</summary>
 
@@ -140,10 +153,10 @@ title = "०१ वर्णनम्"
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 तद्-उचित-निरतिशय-कल्याण-विविधानन्त-भूषण
+</details>
 </details>
 
 
@@ -153,6 +166,8 @@ title = "०१ वर्णनम्"
 स्व-शक्ति-सदृशापरिमितानन्ताश्चर्य-नानाविधायुध-
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>नीलमेघः</summary>
 
 श्रीभगवान के दिव्यायुध इस प्रकार के हैं कि  
@@ -161,10 +176,10 @@ title = "०१ वर्णनम्"
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 स्वशक्तिसदृशापरिमितानन्ताश्चर्यनानाविधायुध
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -174,6 +189,8 @@ title = "०१ वर्णनम्"
 स्वानुरूप-कल्याण-ज्ञान-क्रियाद्य्--  
 अ-परिमेय-गुणानन्त-परिजन-परिच्छेद--
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः - महिषी</summary>
 
@@ -198,10 +215,10 @@ title = "०१ वर्णनम्"
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 स्वाभिमतानुरूपस्वरूपगुणविभवैश्वर्यशीलाद्यनवधिकमहिममहिषी-  स्वानुरूपकल्याणज्ञानक्रियाद्यपरिमेयगुणानन्तपरिजनपरिच्छेद
+</details>
 </details>
 
 
@@ -210,6 +227,8 @@ title = "०१ वर्णनम्"
 स्वोचित-निखिल-भोग्य-भोगोपकरणाद्य्-  
 अनन्त-महा-विभव+
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः</summary>
 
@@ -227,10 +246,10 @@ title = "०१ वर्णनम्"
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 स्वोचितनिखिलभोग्यभोगोपकरणाद्यनन्तमहाविभव+
+</details>
 </details>
 
 
@@ -240,6 +259,8 @@ title = "०१ वर्णनम्"
 स्व-भाव--दिव्य-स्थानादि--
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>नीलमेघः</summary>
 
 वाक् और मन से  
@@ -248,10 +269,10 @@ title = "०१ वर्णनम्"
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 अवाङ्मनसगोचरस्वरूपस्वभावदिव्यस्थानादि
+</details>
 </details>
 
 
@@ -260,6 +281,8 @@ title = "०१ वर्णनम्"
 नित्यता-निरवद्यता-गोचराश् च  
 सहस्रशः श्रुतयः सन्ति ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः</summary>
 
@@ -272,10 +295,10 @@ title = "०१ वर्णनम्"
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 नित्यतानिरवद्यतागोचराश्च  
 सहस्रशः श्रुतयः सन्ति ।
+</details>
 </details>
 

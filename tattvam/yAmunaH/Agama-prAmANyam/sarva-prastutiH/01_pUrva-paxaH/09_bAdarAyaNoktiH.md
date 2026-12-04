@@ -11,6 +11,8 @@ title = "०९ बादरायणोक्तिः"
 "उत्पत्त्य्-असंभवात्" इति ।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 For this reason the venerable Badarāyaṇa,  
@@ -31,6 +33,7 @@ also refutes the Pancarãtra in his Sutra (BrS. 2.2.42.):
 अत एव च भगवता बादरायणेन त्रयीमार्गप्रत्यनीकभूतकणभुगक्षचरणसुगतमतादिबाह्यसम् अयनिरासावसरेऽस्य तन्त्रस्य निरासः ।  
 उत्पत्त्यसम्भवात् इति ।  
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -41,6 +44,8 @@ also refutes the Pancarãtra in his Sutra (BrS. 2.2.42.):
 न मानवादि-स्मरणैस् समानम् ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 Therefore, as the Vedic experts regard the Pañcaratra doctrine as non-Vedic  
@@ -49,9 +54,9 @@ and because of other reasons which will be advanced in the sequel,
 it cannot be compared with the Tradition of Manu etc. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 त्रयीविदामित्थमसङ्ग्रहेण तथा त्रयीबाह्यपरिग्रहेण ।  
 अनन्तरोक्तैरपि हेतुभिस्तन्न मानवादिस्मरणैस्समानम् ॥
+</details>
 </details>

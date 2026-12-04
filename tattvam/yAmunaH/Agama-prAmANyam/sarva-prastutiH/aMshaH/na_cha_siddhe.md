@@ -11,6 +11,8 @@ title = "न च सिद्धे"
 > +++(समिद्-आहरणादि-)+++कार्य-निष्ठस्यापि तत्+++(←प्रच्युति)+++-प्रसङ्गात्, 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 Nor do statements concerning a fact lack authority  
@@ -18,7 +20,6 @@ because of the consideration that since either a proving or disproving factor ma
 there remains the possibility that this fact is thus repeated or reversed;  
 for the same may equally well happen to a statement concerning, not a fact, but a karya.  
 </details>
-
 
 <details><summary>Buitenen - Notes</summary>
 
@@ -40,12 +41,15 @@ To the Prabhakara this validity is ideal in the case of injunctions concerning a
 
 न च सिद्धे वस्तुनि साधकबाधकयोरन्यतरोपनिपातसम्भवप्रसक्तेर्भावितानुवादविपर्ययपर्यालोचनया तद्गोचरवचसः प्रामाण्यप्रच्युतिः कार्यनिष्ठस्यापि तत्प्रसङ्गात्, 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > +++(लौकिकं←)+++कार्यम् अपि हि मानान्तर-वेद्यम् एव +++("ओदनेन होतव्यम्" इत्यत्र)+++ लौकिकं समिद्-आहरणादि,  
 तच् च मानान्तरेणापि **वेद्यम्** ओदन-पाकवद् इत्य् अभ्युपगमात् ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -73,6 +77,7 @@ $ Vide Prakaraṇapañcikā II, p. 180-
 तच मानान्तरेणापि  
 वेद्यम् ओदन-पाकवत् ॥ " 
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -81,6 +86,8 @@ $ Vide Prakaraṇapañcikā II, p. 180-
 > तत्-प्रतिपादयद् वचः प्रमाणम्,  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 Or if it be claimed that,  
@@ -88,11 +95,10 @@ inasmuch as a karya concerning a categorically different thing like the agnihotr
 therefore the verbal testimony which sets forth such a thing must needs be its authority,
 </details>
 
-
-
 <details><summary>मूलम्</summary>
 
 > अथ विलक्षणाग्निहोत्रादिविषयकार्यस्यासम्भावितमानान्तरतया तत्प्रतिपादयद्वचः प्रमाणम्,  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -101,6 +107,8 @@ therefore the verbal testimony which sets forth such a thing must needs be its a
 > न मानान्तर-गन्ध-सम्बन्ध  
 > इति सर्वं समानम् अन्यत्राभिनिवेशात् ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -111,8 +119,8 @@ depending on one's particular partisan views.
 (it is all the same, depending on what partisan view one takes! )
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 > हन्त तर्हि निरतिशयावबोधैश्वर्यमहानन्दसन्दोहवपुषि भगवति न मानान्तरगन्धसम्बन्ध इति सर्वं समानमन्यत्राभिनिवेशात् ।  
+</details>
 </details>

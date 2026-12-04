@@ -10,6 +10,8 @@ title = "०६ क्षमायाचना"
 प्रियः प्रियाय **+अर्हसि** देव सोढुम् ॥ १० ॥  (भ.गी.११-४४)
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>सुदर्शन-भट्टः</summary>
 
 प्रपत्तिं विवृणोति **तस्मात्** इति ।  
@@ -92,7 +94,6 @@ or it may mean the Prayer preceded by the supreme Faith.
 (d) Therefore prostrating before Thee, with my body bent in adoration, I pray unto Thee, the adorable Master. Thou art like a Father unto a son, like a Friend unto a Friend, affectionate as to a Dear Person. Thou alone canst save me.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 तस्मात् प्रणम्य प्रणिधाय कायं प्रसादये त्वामहमीशमीड्यम् । पितेव पुत्रस्य सखेव सख्युः प्रियः प्रियायार्हसि देव सोढुम् ॥
@@ -101,6 +102,7 @@ or it may mean the Prayer preceded by the supreme Faith.
 <details><summary>विषयः - यदुगिरिग्रन्थोक्तः</summary>
 
 भगवत्-प्रपदन-प्रसाधन-विरोधि-विविधापचार-क्षमायाचना
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -114,6 +116,8 @@ or it may mean the Prayer preceded by the supreme Faith.
 कृतान् क्रियमाणान् करिष्यमाणांश् च  
 सर्वान् अशेषतः **क्षमस्व** ॥ ११ ॥  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>सुदर्शन-भट्टः</summary>
 
@@ -277,7 +281,6 @@ With a view not to exclude any of these categories, the word "Aseshatha :" is us
 (13) Pray grant me forgiveness without reserve of All my sins without exception, sins of various kinds, committed, being committed or to be committed - endless and beginningless, i.e. commission of acts forbidden, omission of acts enjoined to be performed, all committed by mind, or tongue or body towards Thee or Thine Devotees - sins unforgivable (so many in number) whether connected with acts started or not so started. Forgive me, Oh, Lord, my (poor) knowledge or action, however, perverse.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 मनोवाक्कायैरनादिकालप्रवृत्त अनन्त अकृत्यकरण कृत्याकरण भगवदपचार भागवतापचार असह्यापचाररूप नानाविध अनन्तापचारान् आरब्धकार्यान्, अनारब्धकार्यान् कृतान् क्रियमाणान्, करिष्यमाणांश्च सर्वान् अशेषतः क्षमस्व॥(21)
@@ -286,6 +289,7 @@ With a view not to exclude any of these categories, the word "Aseshatha :" is us
 <details><summary>विषयः - यदुगिरिग्रन्थोक्तः</summary>
 
 भगवत्प्रपदनविरोधि विपरीतज्ञान-विपरीतवर्तनयोः क्षमाप्रार्थना
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -296,6 +300,8 @@ With a view not to exclude any of these categories, the word "Aseshatha :" is us
 अद्य+अपि वर्तमानम् वर्तिष्यमाणम् च  
 **सर्वम् क्षमस्व** ॥ १२ ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>सुदर्शन-भट्टः</summary>
 
@@ -358,10 +364,8 @@ When a man performs an act solely out of a desire for gain to himself or to his 
 
 </details>
 
-
-
-
 <details><summary>मूलम्</summary>
 
 अनादिकालप्रवृत्त विपरीतज्ञानं, आत्मविषयं कृत्स्नजगद्विषयं च, विपरीतवृत्तं च अशेषविषयं, अद्यापि वर्तमानं वर्तिष्यमाणं च सर्वं क्षमस्व ।
+</details>
 </details>

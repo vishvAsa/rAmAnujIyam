@@ -10,6 +10,8 @@ title = "१८ उपसंहारः"
 जगद् **वञ्चयितुं विरचितानि** पञ्च-रात्र-तन्त्राणीति मन्यामहे ।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 52\. To sum up. For the reasons set forth above  
@@ -21,10 +23,10 @@ who pretended to teach a path that would lead to heaven and salvation,
 but actually wished to deceive the world.  
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 तदेवमुदीरितन्यायश्रुतिस्मृतीतिहासपुराणन्यायविरुद्धाभिधानेन, समस्तशिष्टजनपरिग्रहविरहेण च, स्वर्गापवर्गावसानोपदेशव्याजेन केनापि जगद्वञ्चयितुं विरचितानि पञ्चरात्रतन्त्राणीति मन्यामहे ।  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -32,15 +34,17 @@ but actually wished to deceive the world.
 ईदृशापस्मृति-विषयम् एव तद्वचः -  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 Concerning its apocryphal character, which we have now exposed, we have the declaration: 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 ईदृशापस्मृतिविषयमेव तद्वचः -  
+</details>
 </details>
 
 
@@ -53,6 +57,8 @@ Concerning its apocryphal character, which we have now exposed, we have the decl
 
 इति ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -73,6 +79,7 @@ Manusmṛti XII. 95.
 
 इति ।  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -80,15 +87,17 @@ Manusmṛti XII. 95.
 एषां वाङ्-मात्रेणापि +अर्चनं निषिध्यते,
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 Those who follow the Veda are forbidden to speak with those who follow such evil paths: 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 ईदृशदुर्मार्गानुगामिन एव तेऽपि एषां वाङ्मात्रेणापि अर्चनं निषिध्यते,
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -105,6 +114,8 @@ Those who follow the Veda are forbidden to speak with those who follow such evil
 
 इति ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -126,6 +137,7 @@ Ibid. IV. 30.
 
 इति ।  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -134,6 +146,8 @@ Ibid. IV. 30.
 अप्रमाणम् इति **प्राप्तम्**  
 एवं **प्रप्ते ऽभिधीयते** ॥  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -157,4 +171,5 @@ From here starts the ‘Siddhānta’.
 
 इत्युपन्यस्तया नीत्या पञ्चरात्रमशेषतः ।  
 अप्रमाणमिति प्राप्तमेवं प्रप्तेऽभिधीयते ॥  
+</details>
 </details>

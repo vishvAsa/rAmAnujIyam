@@ -10,6 +10,8 @@ title = "०८ १४-विद्यास्थानेष्व् अन�
 अन्यथा हीदम् अपि तद्-अन्यतमत्वेन स्मर्येत ।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 Again, another indication of its non-Vedic character is the fact  
@@ -36,6 +38,7 @@ vedāssthānāni vidyānāṃ dharmasya ca caturdaśa ॥
 
 यदपि धर्मप्रमाणतया समस्तास्तिकजनपरिगृहीतेषु चतुर्दशविद्यास्थानेष्वपरिगणनं तदप्यवैद्कत्त्वे लिङ्गम् अन्यथा हीदमपि तदन्यतमत्वेन स्मर्येत ।  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -43,13 +46,15 @@ vedāssthānāni vidyānāṃ dharmasya ca caturdaśa ॥
 तद् अवसीयते - "अ-वैदिकम् एवेदं पञ्च-रात्र-स्मरणम्" इति । 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 but as it is not so recognized, this proves that the Pañcarātra tradition is non-Vedic. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 न च स्मर्यते, तदवसीयते अवैदिकमेवेदं पञ्चरात्रस्मरणमिति । 
+</details>
 </details>

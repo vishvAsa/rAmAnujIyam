@@ -2,9 +2,12 @@
 title = "०७ तारण-प्रार्थना"
 
 +++
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विषयः - यदुगिरिग्रन्थोक्तः</summary>
 
 तत्त्व-तिरोधायक-स्वभाव-माया-तारण-प्रार्थना
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -17,6 +20,8 @@ title = "०७ तारण-प्रार्थना"
 दैवीं गुणमयीं **मायां**,  
 "दास-भूतः शरणागतोऽस्मि, तवास्मि दास" इति वक्तारं **मां तारय** ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>सुदर्शन-भट्टः</summary>
 
@@ -137,6 +142,7 @@ Vaktaaram: Even an utterance of the words "Bhava saranam" gets one to salvation.
 
 स्वस्य गीतोक्त-परज्ञानप्रार्थना
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -146,6 +152,8 @@ Vaktaaram: Even an utterance of the words "Bhava saranam" gets one to salvation.
 प्रियो हि ज्ञानिनो ऽत्यर्थम्  
 अहं, स च मम प्रियः ॥“   (भ.गी. ७-१७)
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>सुदर्शन-भट्टः</summary>
 
@@ -191,7 +199,6 @@ Of these two, Paragnana is prayed for in the first instance by the passage Tesha
 
 </details>
 
-
 <details><summary>वेङ्कट-नाथः</summary>
 
 अथ निर्वेदमान्द्यात् ईषद्विलम्बक्षमाणामत्रत्यविशदज्ञानभक्तयोरपि कैङ्कर्योपयोगितया चतुर्थ्यभिप्रेतफलकोटिघटितत्वात् स्वयम्प्रयोजनं तदुभयं **तेषाम्** इत्य्-आदिना प्रार्थ्यते । 
@@ -225,11 +232,11 @@ Slokas:
 (a) Of them (the four classes of Devotees), the one who is steadfast and concentrates his devotion on me only is above the others - for to him I am excessively dear: So also is he dear to Me. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 “तेषां ज्ञानी नित्ययुक्त एकभक्तिर्विशिष्यते ।  
 प्रियो हि ज्ञानिनोऽत्यर्थमहं स च मम प्रियः ॥“  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -239,6 +246,8 @@ Slokas:
 **आस्थितस्** स हि युक्तात्मा  
 **माम्** एकाम् उत्तमां गतिम् ॥“ (भ.गी. ७-१८)
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>वेङ्कट-नाथः</summary>
 
@@ -256,11 +265,11 @@ Slokas:
 (b) Indeed, I consider: All these (the four classes) are generous; but of them the Gnani the wise is My Inner Self. He, being steadfast in his mind, rests on Me, as the Supreme Goal. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 “उदाराः सर्व एवैते ज्ञानी त्वात्मैव मे मतम् ।  
 आस्थितः स हि युक्तात्मा मामेवानुत्तमां गतिम् ॥“  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -270,6 +279,8 @@ Slokas:
 'वासुदेवस् सर्वम्' इति  
 स महात्मा सुदुर्लभः ॥“  (भ.गी. ७-१९)
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>वेङ्कट-नाथः</summary>
 
@@ -297,17 +308,19 @@ Slokas:
 (c) At the end of many births, a man having realised that Vasudeva is the All, comes to Me, He is Mahatma, rare indeed to find. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 “बहूनां जन्मनामन्ते ज्ञानवान् मां प्रपद्यते ।  
 वासुदेवस्सर्वमिति स महात्मा सुदुर्लभः ॥“
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इति श्लोक-त्रयोदित-**ज्ञानिनं मां कुरुष्व** ॥ १४ ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>वेङ्कट-नाथः</summary>
 
@@ -321,16 +334,15 @@ Slokas:
 (15) Please, Oh! Lord, favour me and make me a Gnaani like the one described in the above three Slokas: 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 इति श्लोकत्रयोदित ज्ञानिनं मां कुरुष्व ॥ १४ ॥
 </details>
 
-
 <details><summary>विषयः - यदुगिरिग्रन्थोक्तः</summary>
 
 स्वस्य गीतोक्त भक्तिज्ञानसम्पन्नत्वापादनप्रार्थना
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -344,6 +356,8 @@ Slokas:
 
 इति स्थान-त्रयोदित-**पर-भक्ति-युतं** मां **कुरुष्व** ॥ १५ ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>सुदर्शन-भट्टः</summary>
 
@@ -365,7 +379,6 @@ The words "Sthaana Traya" are used to denote that the passages are found disconn
 
 </details>
 
-
 <details><summary>वेङ्कट-नाथः</summary>
 
 **परभक्ति**-श्लोकानां भिन्न-प्रकरण-स्थतया **स्थान-त्रय** इत्युक्तम् ।
@@ -384,11 +397,11 @@ Also make me endowed with Parabhakti described in the following three passages i
 (iii) He obtains that supreme devotion to Me." 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 "पुरुषः स परः पार्थ ! भक्त्या लभ्यस्त्वनन्यया", "भक्त्या त्वनन्यया शक्यः" "मद्भक्तिं लभते पराम्"  
 इति स्थानत्रयोदित परभक्तियुक्तं मां कुरुष्व ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -398,6 +411,8 @@ Also make me endowed with Parabhakti described in the following three passages i
 परम-भक्ति+++(=उत्तरोत्तरानुभवाभिनिवेशः)+++**--  
 +एक-स्वभावं** मां **कुरुष्व** ॥ १६ ॥  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>सुदर्शन-भट्टः</summary>
 
@@ -431,7 +446,6 @@ That is why, the qualification pointed natural qualification-a stage not attaina
 Make me also endowed with constant Para Bhakti, Para Gnaana and Parama Bhakati. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 परभक्तिपरज्ञानपरमभक्त्यैकस्वभावं मां कुरुष्व ॥ १६ ॥  
@@ -440,6 +454,7 @@ Make me also endowed with constant Para Bhakti, Para Gnaana and Parama Bhakati.
 <details><summary>विषयः - यदुगिरिग्रन्थोक्तः</summary>
 
 भगवति स्वस्य भक्ति-ज्ञानादि-सहकृत-नित्य-किङ्करत्व-सम्पत्ति-प्रार्थना
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -454,6 +469,8 @@ Make me also endowed with constant Para Bhakti, Para Gnaana and Parama Bhakati.
 +अनवधिक+अतिशय-प्रीति-कारिताशेष-शेषता-+एक-रति-रूप-  
 -**नित्य-किङ्करो भवानि** ॥ १७ ॥  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>सुदर्शन-भट्टः</summary>
 
@@ -515,4 +532,5 @@ I pray that I may become Thy servant in ever constant service to Thee - I having
 <details><summary>मूलम्</summary>
 
 परभक्ति परज्ञान परमभक्तिकृत परिपूर्णानवरत नित्यविशदतम अनन्यप्रयोजन अनवधिकातिशयप्रिय भगवदनुभवोऽहं, तथाविध भगवदनुभवजनित अनवधिकातिशय प्रीतिकारित अशेषावस्थोचित अशेषशेषतैकरतिरूप नित्यकिङ्करो भवानि ॥ १७ ॥  
+</details>
 </details>

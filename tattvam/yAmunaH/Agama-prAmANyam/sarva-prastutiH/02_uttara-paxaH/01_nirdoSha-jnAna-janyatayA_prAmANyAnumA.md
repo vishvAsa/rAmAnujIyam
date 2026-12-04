@@ -11,6 +11,8 @@ title = "०१ निर्दोष-ज्ञान-जन्यतया प�
 ज्योतिष्टोमादि-वाक्यवत्॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 Against this prima-facie case  
@@ -29,6 +31,7 @@ like the scriptural statements on the Vedic sacrifices jyotiştoma etc.
 विवादाध्यासितं तन्त्रं प्रमाणमिति गृह्यताम्।  
 निर्दोषज्ञानजन्मत्वाज्ज्योतिष्टोमादिवाक्यवत्॥
 </details>
+</details>
 
 ## अनुमानय् अवयवाः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -39,6 +42,8 @@ like the scriptural statements on the Vedic sacrifices jyotiştoma etc.
 तत्र पक्षः **परीक्ष्यताम्** ॥  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 54\. Now, such defects as are elicited by the science of logic  
@@ -46,11 +51,11 @@ cannot be detected in this inference.
 Let us consider the Object of the Proposition. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 न तावदनुमानेऽस्मिन् न्यायशास्त्रपरीक्षिताः ।  
 दोषा मृगयितुं शक्यास्तत्र पक्षः परीक्ष्यताम् ॥  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -60,6 +65,8 @@ Let us consider the Object of the Proposition.
 स्वयं सिद्धो विशिष्टस् सन्  
 यः साधयितुम् ईप्सितः ॥+++(5)+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -89,4 +96,5 @@ a non-thing like a hare's horn can be neither S nor P.
 
 पक्षो नाम प्रतिज्ञाऽर्थः स च सिद्धेन केनचित् ।  
 स्वयं सिद्धो विशिष्टस्सन् यः साधयितुमीप्सितः ॥
+</details>
 </details>

@@ -13,6 +13,8 @@ title = "१० क्षुद्र-विद्या-परता"
 इति मन्यामहे । 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 In view of all this it is our opinion that such infrequent good rites- e.g., the worship of the Bhagavān - which are described by the Pañcaratricas  
@@ -81,6 +83,7 @@ This is the norm of all the Pāñcarātra texts. The main concern of their teach
 
 एवं सति यान्यपि लोकं व्यामोहयितुं विद्वेषणोच्चाटनवशीकरणादिक्षुद्रविद्याप्रायमेव बहुलमुपदिशद्भिर्भगवदाराधनादिकतिपयवैदिककर्माणि पाञ्चरात्रिकैर्निर्दिश्यन्ते तान्यनुपयोग्यान्यविस्रम्भणीयानि च श्वदृतिनिक्षिप्तक्षीरवदिति मन्यामहे । 
 </details>
+</details>
 
  
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -91,6 +94,8 @@ This is the norm of all the Pāñcarātra texts. The main concern of their teach
 येन मन्व्-आदि-शास्त्रवत् ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 To sum up,  
@@ -98,9 +103,9 @@ it is not proper to assume that Pancarātra is based on the Veda
 and therefore equally authoritative as the doctrinal works of Manu' and others. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 अतो न वेदमूलत्त्वं पञ्चरात्रस्य युज्यते ।  
 प्रामाण्यं प्रतिपद्येत येन मन्वादिशास्त्रवत् ॥
+</details>
 </details>

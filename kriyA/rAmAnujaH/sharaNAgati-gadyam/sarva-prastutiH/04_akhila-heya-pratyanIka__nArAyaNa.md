@@ -2,10 +2,13 @@
 title = "०४ अखिल-हेय-प्रत्यनीक-चूर्णिका"
 
 +++
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विषयः - यदुगिरिग्रन्थोक्तः</summary>
 
 शरण्यत्वोपपादकानि भगवत्सम्बोधनानि  
 भगवच्छरणागतिश् च
+</details>
 </details>
 
 
@@ -15,6 +18,8 @@ title = "०४ अखिल-हेय-प्रत्यनीक-चूर्�
 स्वेतर-समस्त-वस्तु-विलक्षण,  
 **अनन्त-ज्ञान+आनन्द+एक-स्वरूप** ! 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>सुदर्शन-भट्टः</summary>
 
@@ -89,7 +94,6 @@ Besides, Kalyaana means also good not only to one's self but also to others.
 \*[With no person to surrender myself to, I take shelter unto Thine lotus feet, Oh Sriman Naraayana!, the refuge of all the Helpless] the Enemy of all Evil and the Abode of all beneficient qualities, perfect embodiment (distinct from the forms of all other things) of immeasurable knowledge and of Bliss,
 </details>
 
-
 <details><summary>FX Clooney</summary>
 
 Your proper form is opposite to all that is to be avoided and focused solely on the auspicious,  
@@ -97,10 +101,10 @@ different from all beings other than Yourself,
 solely intelligence and bliss without limit!
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 अखिलहेयप्रत्यनीक कल्याणैकतान! स्वेतर+++(/स्वानितर)+++-समस्तवस्तुविलक्षण ! अनन्तज्ञानानन्दैकस्वरूप!
+</details>
 </details>
 
 ________________________
@@ -112,6 +116,8 @@ ________________________
 औज्वल्य-सौन्दर्य-सौगन्ध्य-सौकुमार्य-लावण्य-यौवन+आद्य्--  
 **अनन्त-गुण-निधि**-दिव्य-रूप !  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>सुदर्शन-भट्टः</summary>
 
@@ -276,14 +282,12 @@ Adi may denote other beauties, like, roundness of limbs length of arms.
 bearing a form agreeable to Thee, Worthy of Thee, unchanging, beyond the reach of thought, Divine in essence wonderful to behold; Ever existing pure and Unsullied; pre-eminently Excellent, of Brilliant Loveliness; Sweet smelling, Charming with the prime of Youthfulness-indeed a Form full of such and a whole treasure of excellences. 
 </details>
 
-
 <details><summary>FX Clooney</summary>
 
 Your divine form is a single form appropriate and pleasing to Yourself,  
 a treasury of unimaginable, divine, wonderful, permanent, flawless, unsurpassed qualities—  
 beginning with splendor, beauty, fragrance, tenderness, handsome demeanor, and youth! 
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -292,6 +296,7 @@ beginning with splendor, beauty, fragrance, tenderness, handsome demeanor, and y
 [^1_pg26]: दिव्यदिव्या इ ।
 
 [^1_pg28]: कल्याणगुणनिधि - इ ।
+</details>
 </details>
 
 
@@ -303,12 +308,15 @@ beginning with splendor, beauty, fragrance, tenderness, handsome demeanor, and y
 +++(गोपालदेशिकाह्निके ऽधिकः पाठः)+++
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मूलम्</summary>
 
 (वत्सल, स्वामिन्, सुशील, सुलभ, सर्वज्ञ, सर्व-शक्ते,  
 परम-कारुणिक, कृतज्ञ, स्थिर, परिपूर्ण, परमोदार,  
 एवं-भूत-मार्दवार्जवाद्य्-अनन्त-कल्याण-गुण-परिपूर्ण,)  
 +++(गोपालदेशिकाह्निके ऽधिकः पाठः)+++
+</details>
 </details>
 
 
@@ -323,6 +331,8 @@ beginning with splendor, beauty, fragrance, tenderness, handsome demeanor, and y
 कृतित्व-कृतज्ञता+आद्य्--  
 असङ्ख्येय-**कल्याण-गुण**-गण+ओघ-**महार्णव!**
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>विश्वास-टिप्पनी</summary>
 
@@ -683,7 +693,6 @@ indeed, without such refuge, they have no value.
 
 </details>
 
-
 <details><summary>वेङ्कट-नाथः</summary>
 
 अथ ईदृश विग्रहाभिव्यङ्गयप्रकृष्टगुणभूयिष्ठतामाह स्वाभाविक इति । अत्र सर्वगुण कन्दभूतैराश्रितानाश्रितगोचरव्यापारभेदसाधारणैर्ज्ञानादिभिः परत्वम्, आश्रितरक्षणैकान्तैः सौशील्यादिभिस्सौलभ्यञ्च व्यज्यते । स्वाभाविक शब्देन नित्यत्वमनन्याधीनत्वं च अत्र विवक्षितम् । ताभ्यां मुक्तनित्य[^2_pg28] ज्ञानादिभ्यो व्यवच्छेदः । तद्वलादिभ्यो व्यवच्छेदस्तु अनवधिकातिशय त्वादपि । **अनवधिकातिशय**-शब्दः -पूर्ववत् । 'पराऽस्य शक्तिर्विविधैव श्रूयते स्वाभाविकी ज्ञानबलक्रिया च (श्वे.उ.६-८) इत्याम्नातं स्वाभाविकत्वं परत्वञ्च सर्वेषुगुणेषु[^3_pg28] योज्यमिति भावः ।
@@ -753,7 +762,6 @@ indeed, without such refuge, they have no value.
 (4) Thou art the Ocean unto which flow rivers of limitless excellent Virtues, all natural to Thee, and useful for the protection of the Devotees, such as, All knowledge, Mighty rulership of the worlds, Untiring virility; Power to act without any outside help; Kind disposition, like that of a cow to its calf. Affectionate tenderness; Gentleness; Truthfulness in Mind and speech and body, Friendliness, Feeling of Equality, Mercifulnesss, Sweetness, Nobility, Generosity, Quickness to respond to the miseries of the Devotees, Firmness in Thy resolve to protect Devotees, Undaunted courage to bring succour to them, Courage to fight for the Devotees: Ability to fight the enemies within their own one camp; Having Thine will ever fuifilled, Having Thy commands irresistable, Thy Deeds fully executed - Always remembering with gratitude (even a little worship) done to Thee. 
 </details>
 
-
 <details><summary>FX Clooney</summary>
 
 You are a great ocean of the host of innumerable auspicious qualities,  
@@ -762,13 +770,13 @@ flawless and superabundant—beginning with intelligence, strength, lordship, va
 all desires fulfilled, all intentions realized, the capability to carry out all resolves, helpfulness and gratitude! 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 स्वाभाविकानवधिकातिशय ज्ञानबलैश्वर्य वीर्यशक्ति तेजस्सौशील्य वात्सल्य मार्दव आर्जव सौहार्द साम्य कारुण्य माधुर्य गाम्भीर्य औदार्य चातुर्य[^1_pg30] स्थैर्य धैर्य शौर्य पराक्रम सत्यकाम सत्सङ्कल्प कृतित्व कृतज्ञताद्यसंख्येय कल्याणगुणगणौघमहार्णव!
 
 [^1_pg30]: 'चातुर्य' इति पदं नास्ति - इ ।
 
+</details>
 </details>
 
 
@@ -787,6 +795,8 @@ all desires fulfilled, all intentions realized, the capability to carry out all 
 नूपुर+  
 आद्य्-**अपरिमित-दिव्य-भूषण** ! 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>सुदर्शन-भट्टः</summary>
 
@@ -909,7 +919,6 @@ Divya means divine, not the ordinary kind the word is to be taken to quality all
 (5) Oh! Narayna! Thou art decorated with all sorts and kinds of ornaments, Worthy of Thee, Most wonderful to behold, Ever lasting, Faultless, Sweet smelling, Soft to touch, Wonderfully splendourous, such as, the Crown bearing the central diadam of lustrous stone, other head ornaments, ear ornaments, necklaces and neck ornaments, garlands, shoulder-bracelets and bracelets in the hands, Sri Vatsa and Kaustubha, pearl garlands, waistlets, lace cloths, gold waist band and leg ornaments and others precious and innumerable. 
 </details>
 
-
 <details><summary>FX Clooney</summary>
 
 Yours are innumerable divine ornaments,  
@@ -923,10 +932,10 @@ a waistband made of a string of pearls,
 a raiment of yellow silk, girdle and anklets, 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 स्वोचितविविधविचित्र अनन्ताश्चर्य नित्यनिरवद्य निरतिशयसुगन्ध निरतिशयसुखस्पर्श निरतशयौज्ज्वल्य किरीट मकुट चूडावतंस मकरकुण्डल ग्रैवेयक हार केयूर कटक श्रीवत्स कौस्तुभ मुक्तादाम उदरबन्धन पीताम्बर काञ्चीगुण नूपुराद्यपरिमित दिव्यभूषण!
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -935,6 +944,8 @@ a raiment of yellow silk, girdle and anklets,
 शङ्ख-चक्र-गदा+असि-शार्ङ्ग+आद्य्--  
 असंख्येय-नित्य-निरवद्य-निरतिशय-**कल्याण-दिव्य+आयुध** ! 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>सुदर्शन-भट्टः</summary>
 
@@ -1036,7 +1047,6 @@ Then comes a passage which describes the splendid attributes of Sri and ends by 
 
 </details>
 
-
 <details><summary>FX Clooney</summary>
 
 Yours are abundant divine weapons,  
@@ -1045,10 +1055,10 @@ suited to Yourself, and of unimaginable potency—
 beginning with the conch, discus, club, sword, and bow! 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 स्वानुरूप अचिन्त्यशक्ति शङ्खचक्र गदासि शार्ङ्गाद्यसंख्येय नित्यनिरवद्य निरतिशय कल्याणदिव्यायुध !
+</details>
 </details>
 
 
@@ -1059,6 +1069,8 @@ beginning with the conch, discus, club, sword, and bow!
 अनवधिक+अतिशय+असङ्ख्येय-**कल्याण-गुण-गण-श्री-वल्लभ** !  
 एवंभूत-भूमि-नीला-नायक !
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>सुदर्शन-भट्टः</summary>
 
@@ -1087,7 +1099,6 @@ Accordingly, it is said in Sri Guna Ratnakosa that Laxshmi pleases Her Lord by m
 
 </details>
 
-
 <details><summary>वेङ्कट-नाथः</summary>
 
 अथ एवंविध भूषणायुधादिविशिष्टस्य निरुपाधिकभोग्यस्य भर्तुः  
@@ -1108,7 +1119,6 @@ Accordingly, it is said in Sri Guna Ratnakosa that Laxshmi pleases Her Lord by m
 
 </details>
 
-
 <details><summary>FX Clooney</summary>
 
 Beloved consort of Śrī, who as a host of innumerable auspicious qualities,  
@@ -1118,10 +1128,10 @@ beginning with proper form, forms, qualities, powers, sovereign rule, and genero
 You are the consort of Bhūmī and Nīlā who are like Śrī!
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 स्वाभिमत नित्यनिरवद्यानुरूप स्वरूप रूप गुण विभव ऐश्वर्य शीलाद्यनवधिकातिशय असंख्येय कल्याणगुणगणश्रीवल्लभ ! एवंभूतभूमिनीलानायक!
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1135,6 +1145,8 @@ You are the consort of Bhūmī and Nīlā who are like Śrī!
 नाना-विध+अनन्त-परिजन-परिचारिका-  
 **परिचरित-चरण-युगल** !
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>सुदर्शन-भट्टः</summary>
 
@@ -1254,7 +1266,6 @@ Enjoyability is its natural attribute.
 **शेषाशनः** - 'त्वदीय भुक्तोज्झित-शेषभोजिना' इति हि प्रसिद्धिः स्तोत्ररत्ने ।
 </details>
 
-
 <details><summary>वेङ्कट-नाथः</summary>
 
 एवं देवीपर्यन्तैः आम्रेडितातिशयस्य परमभोग्यस्य अरण्य-चन्द्रिकात्व-व्युदासाय  
@@ -1280,17 +1291,16 @@ Enjoyability is its natural attribute.
 (8) Thou possessest also innumerable followers and servants, male and female, to minister to Thy wants and comforts, waiting at Thine Feet, whose form, existence and actions are due to Thine will; they are, Aadisesha, Vishvaksena, Garuda, who are endowed with host of beneficient virtues, Unperishing, Pure, Of limitless wisdom and energy for action, Endowed with power to direct and maintain.
 </details>
 
-
 <details><summary>FX Clooney</summary>
 
 Your feet are eternally waited upon by varied and unlimited male and female attendants—  
 first of all Śeṣa, Viṣvaksena, and Garuḍa—whose differences in proper form, continuation, and activity are in accord with Your will, who are of such a nature as find their sole pleasure in being unconditionally dependent, who have a host of endless auspicious qualities—beginning with eternal, flawless and unsur passed knowledge, activity, and lordship! 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 स्वच्छन्दानुवर्ति स्वरूपस्थिति प्रवृत्तिभेद अशेषशेषतैक रतिरूप नित्यनिरवद्यनिरतिशय ज्ञान क्रियैश्वर्याद्यनन्त कल्याणगुणगण शेष शेषाशन गरुडप्रमुख नानाविध अनन्तपरिजन परिचारिका परिचरित चरणयुगल!
+</details>
 </details>
  
 
@@ -1307,6 +1317,8 @@ first of all Śeṣa, Viṣvaksena, and Garuḍa—whose differences in proper f
 +अनन्त-परिमाण-  
 नित्य-निरवद्य-निरतिशय-(श्री)**वैकुण्ठ-नाथ** ! 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>सुदर्शन-भट्टः</summary>
 
@@ -1400,7 +1412,6 @@ Niratisaya the word nothing higher than this, meaning something like Anuttama.
 
 </details>
 
-
 <details><summary>FX Clooney</summary>
 
 Your proper form and proper nature are beyond the limits of the words and minds of the highest yogis! 
@@ -1410,10 +1421,10 @@ of endless measure, of endless great glory, endless in amazement,
 with objects of enjoyment and instruments of enjoyment endless in kind and variety, all pleasing to You.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 परमयोगिवाङ्मनसापरिच्छेद्य स्वरूपस्वभाव ! स्वाभिमत विविध विचित्रानन्त भोग्य भोगोपकरण भोगस्थानसमृद्ध अनन्ताश्चर्य अनन्त महाविभव अनन्तपरिमाण नित्य निरवद्य निरतिशय श्रीवैकुण्ठनाथ !
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1425,6 +1436,8 @@ with objects of enjoyment and instruments of enjoyment endless in kind and varie
 भोक्तृ-वर्ग--भोग+उपकरण--भोग-स्थान-रूप--  
 **निखिल-जगद्+उदय--विभव+++(=स्थिति)+++-लय-लील** ! +++(5)+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>विश्वास-टिप्पनी</summary>
 
@@ -1488,7 +1501,6 @@ The word Nikhila is used to differentiate Iswara from Brahma (The Four-faced) an
 
 </details>
 
-
 <details><summary>वेङ्कट-नाथः</summary>
 
 एवं नित्यविभूतियोग उक्त, अथ तत्प्रतिद्वन्द्विलीलाविभूतियोगं वदन् 'कारणं तु ध्येयः' (अथर्व.२) 'यो ब्रह्माणं विदधाति पूर्वम्' (श्वे.उ.६-१८) इत्य्-आदि-प्रसिद्धस्य मुमुक्षुसमाश्रयणीयस्य 'यतो वा इमानि भूतानि जायन्ते', (तै.उ.भृ.१) 'जन्माद्यस्य यतः' (ब्र.सू. १-१-२) इत्याद्युक्तं लक्षणमप्याह - स्वसङ्कल्प इति । बद्धानाम् ईश्वराभिमतापरिज्ञानेन प्रायशः प्रवृत्तिः इति ज्ञापयितुम् अचित्समभिव्याहारेण सर्वचिदचित्सा धारणं[^2_pg40] सङ्कल्पानुविधायित्वम् उक्तम् । प्रकृत्यादीनां स्वरूपस्थित्योरीश्वरनित्येच्छावशेन नित्यसिद्धत्वमिहाभिप्रेतम् । प्रवृत्तिषु तु सङ्कल्पजन्यत्वम् । प्रकृतेस्स्वरूपं त्र्यैगुण्येन निरूप्यम् । संसारिपुरुषस्य तु सङ्कुचितज्ञानत्वेन । कालस्य तु कलामुहूर्तादिमयत्वेन । त्रयाणां स्थितिः पूर्ववत् । प्रवृत्तिः व्यापारः । अत्र प्रकृतिग्रहणं प्राकृतानामप्युपलक्षणम् । तेन **नारायण**-शब्देन 'नराज्जातानि तत्त्वानि' (म.भा.आनु.१८६-७) इत्याद्युक्तनिरुक्तिस्सूच्यते । प्रकृत्यात्मक जगदुक्त्या वा कार्यतत्वसङ्ग्रहः ।लीलाविभूतेरशेषत्वान्यशेषत्वभ्रमसम्भवस्थानत्वात्त दपनोदनायाऽत्र स्वशेषतैकस्वभावत्वमुक्तम् । शेषत्वस्य शरीरलक्षणत्वसिद्धयै यावत्सत्ताकत्वमिह विवक्षितम् । तथा निरुपाधिकान्यशेषत्वराहित्यं च । अत्र शरीरस्वभावेष्वाधेयत्वादिषु सङ्कल्पानुविधायित्वोक्त्या नियाम्यत्वं शाब्दम् ।आधेयत्वमप्यभिप्रेतम् । प्रकृत्यात्मकत्वं भोग्यभोगोपकरणदौ । समष्टिव्यष्टिपुरुषविभागरूपतया पुरुषात्मकत्वं भोक्तृवर्गे । अत्र भोक्तृत्वं कर्मोपाधिकम् । परमपदे तु निरुपाधिकभोक्तॄणां सतामप्यनुक्तिः तत्रत्यानां स्वाधीनस्वार्थभोक्तृत्वभ्रमराहित्याभिप्रायेण ।
@@ -1508,7 +1520,6 @@ The word Nikhila is used to differentiate Iswara from Brahma (The Four-faced) an
 
 </details>
 
-
 <details><summary>FX Clooney</summary>
 
 Your play consists in the arising, enduring, and dissolution of the whole world  
@@ -1517,10 +1528,10 @@ all endless in kind and variety, made of primal matter, person, and time,
 whose sole proper nature is to be dependent in proper form, continuation, and activity, in accord with Your intentions. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 स्वसङ्कल्पानुविधायि स्वरूपस्थितिप्रवृत्ति स्वशेषतैकस्वभाव प्रकृति पुरुष कालात्मक विविध विचित्रानन्त भोग्य भोक्तृवर्ग भोगोपकरण भोगस्थानरूप निखिलजगदुदय विभव +++(व/)+++लयलील !
+</details>
 </details>
 
 
@@ -1531,6 +1542,8 @@ whose sole proper nature is to be dependent in proper form, continuation, and ac
 महा-विभूते ! श्रीमन् !  
 नारायण ! (श्री-)वैकुण्ठ-नाथ !
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>विश्वास-टिप्पनी</summary>
 
@@ -1635,7 +1648,6 @@ The obstructions are caused by Karma. Vi = without; Vikuntha = without karma or 
 
 </details>
 
-
 <details><summary>वेङ्कट-नाथः</summary>
 
 एवं **नारायण**-शब्दोक्तं शरण्यत्वं यथानिरुक्ति सम्बोधितम् । अथ 'सत्यकाम इत्यादेः पूर्वापरपुनरुक्तिपरिहाराय' 'प्रागुक्तेष्वेवार्थेषु इदं समाख्याष्टकं प्रमाणीक्रियते' इति केचित् व्याचख्युः । तत्र चतुर्णां समाख्यात्वं व्यक्तम् । **सत्यकामादि**-शब्दानां कथञ्चित्समाख्यात्वं कल्प्यम् । परब्रह्मभूत इत्यत्र तु ब्रह्म[^१_pg42]-शब्दमात्रं समाख्या । अन्यथाऽपि नामत्वकल्पने गौरवं स्यात् । अत्र **पर**-शब्देन विशेषणन्त्वौपचारिक प्रयोगव्यवच्छेदार्थम् । **सत्यकाम-सत्यसङ्कल्प**-शब्दौ पूर्वं विशेषणमात्रपरतयोक्तौ । इह तु तत्प्रमाणतया यथाश्रुतितत्तद्विशिष्टविषयतयेति विशेषः । लीलापदसूचितं जगन्निमित्तत्वमपि सत्यसङ्कल्पत्वेन स्थापितम् । जगुदुदयादिलीलात्वद्योतितमुपादानत्वन्तु परब्रह्मभूत इत्यनेनाभिप्रेतम्। 'सर्वं खल्विदं ब्रह्म तज्जलान्' (छां.उ.३-१४-१) इत्याद्यनुसारात् । एवमभेदश्रुतिबलादुपादानत्वेन अभिमतस्य ब्रह्मणस्स्वरूपपरिणामपक्षेण चिदचिद्गतसर्वदोषान्वयश्शङ्क्येत इति तत्परिहाराय स्वयमेव गीतं श्रुत्यर्थमाह पुरुषोत्तम इति । अत्र पञ्चम्यादि विभक्तित्रयेऽपि[^1_pg42] समासो द्रष्टव्यः ।
@@ -1675,12 +1687,10 @@ The obstructions are caused by Karma. Vi = without; Vikuntha = without karma or 
 
 </details>
 
-
 <details><summary>भाष्य उत्तमूर्-वीरराघव-शिष्यः (en)</summary>
 
 (11) Thy will fulfilled, Thy commands carried out, by all, Thou art the Para Brahma, the biggest of persons of great might and wealth; Thou art the Consort of Sri! Oh! Naaraayana, Lord of Vaikuntha
 </details>
-
 
 <details><summary>FX Clooney</summary>
 
@@ -1691,10 +1701,10 @@ The highest Person!
 Possessed of great glory! With Śrī! Nārāyaṇa! Lord of Vaikuṇṭha! 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 सत्यकाम! सत्यसङ्कल्प! परब्रह्मभूत! पुरुषोत्तम! महाविभूते! श्रीमन्! नारायण! वैकुण्ठनाथ !
+</details>
 </details>
 
 
@@ -1702,6 +1712,8 @@ Possessed of great glory! With Śrī! Nārāyaṇa! Lord of Vaikuṇṭha!
 
 अपार-कारुण्य-सौशील्य-वात्सल्य+औदार्य+ऐश्वर्य-सौन्दर्य-महा+उदधे !
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>विश्वास-टिप्पनी</summary>
 
@@ -1801,7 +1813,6 @@ and "Jitam Te" "Victory to you."
 Thou art the ocean filled with beneficient qualities, such as, unlimited mercy, easy accessibility, affectionate kindness, generosity, rulership, extreme comeliness. 
 </details>
 
-
 <details><summary>FX Clooney</summary>
 
 Great ocean of measureless compassion, good disposition, affection, generosity, lordship and beauty! 
@@ -1811,12 +1822,15 @@ Great ocean of measureless compassion, good disposition, affection, generosity, 
 
 अपार कारुण्य सौशील्य वात्सल्य औदार्य ऐश्वर्य सौन्दर्य महोदधे !
 </details>
+</details>
   
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अनालोचित-विशेष+अशेष-लोक-शरण्य !
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>सुदर्शन-भट्टः</summary>
 
@@ -1902,7 +1916,6 @@ To remove any doubt that may arise as to why Iswara should save the soul of Jeev
 
 </details>
 
-
 <details><summary>वेङ्कट-नाथः</summary>
 
 'सर्वस्य शरणं सुहृत्' ( श्वे. उ. ३-१७) 'सुहृदं सर्वभूतानाम्' (भ.गी. ५ - २९ ) 'सर्वलोकशरण्याय' (रा.यु.१७-५५) 'सर्वयोग्यमनायासम्' (वि.ध) इत्य्-आदि प्रसिद्धस्वभावस्य वायस-वानर-राक्षसादिविशेषानादरेणाङ्गीकुर्वतस्ते मादृशजनेऽपि गुणवृत्तादिनिकर्षो न त्यागकारणमित्याह - अनालोचितविशेष इति । अत्र **विशेष**-शब्दविवक्षितम् अनालोचितगुणगण! इति श्रीवैकुण्ठगद्ये व्यञ्जितम् । प्रपत्तेस्सर्वाधिकारत्वमपि अनेनैव प्रकाशितम् । 'दुर्गसंसारकान्तारमपारमभिधावताम् । एकः कृष्णनमस्कारो मुक्तितीरस्य देशिकः' ॥ (वि.ध.१-१८) 'प्रणम्य कृष्णं सहसा' (वि.ध. ४-३५) 'एकोऽपि कृष्णे सुकृतप्रणामः' (म.भा. आ.४६-१२३) इत्य्-आदि-षूक्तम् अल्पयत्नसाद्यत्वमाह - प्रणतार्तिहर! इति । अनेन स्वस्यैवं विधावस्थाहेतुरवतारविशेषोऽप्यनुसंहितः । उक्तं हि स्वयमेव, 'निरस्तेतरभोगाशो वरदं शरणं गतः' (हस्तिगिरिमाहात्म्यम्) इति। 
@@ -1913,8 +1926,6 @@ To remove any doubt that may arise as to why Iswara should save the soul of Jeev
 Thou art again the refuge of the whole world without any distinction (as to race, colour or caste). 
 </details>
 
-
-
 <details><summary>FX Clooney</summary>
 
 The refuge of the whole world without remainder, with no consideration of distinctions! 
@@ -1924,11 +1935,14 @@ The refuge of the whole world without remainder, with no consideration of distin
 
 अनालोचित विशेषाशेषलोक शरण्य !
 </details>
+</details>
  
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्रणत+आर्ति-हर ! आश्रित-वात्सल्य+एक-जलधे !
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>विश्वास-टिप्पनी</summary>
 
@@ -1947,8 +1961,6 @@ The refuge of the whole world without remainder, with no consideration of distin
 Thou removest the distress of those that resort to Thee. Thou art the Ocean of motherly affection towards your Devotees. 
 </details>
 
-
-
 <details><summary>FX Clooney</summary>
 
 You dispel the distress of those offering obeisance to You!  
@@ -1959,12 +1971,15 @@ You are a unique ocean of tenderness for those taking refuge!
 
 प्रणतार्तिहर ! आश्रितवात्सल्यैकजलधे !
 </details>
+</details>
   
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अनवरत-विदित-निखिल-भूत-जात-याथात्म्य ! 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>वेङ्कट-नाथः</summary>
 
@@ -1994,16 +2009,15 @@ You are a unique ocean of tenderness for those taking refuge!
 Thou art All Knowing, knowing all the time the true nature, etc. of all the groups of Beings. 
 </details>
 
-
 <details><summary>FX Clooney</summary>
 
 You are the reality of all beings ever known to You!
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 अनवरत-विदित-निखिल-भूत-जात-याथात्म्य ! 
+</details>
 </details>
 
 
@@ -2011,6 +2025,8 @@ You are the reality of all beings ever known to You!
 
 अशेष-चर+अचर-भूत-निखिल-नियमन-निरत !
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>विश्वास-टिप्पनी</summary>
 
@@ -2022,16 +2038,15 @@ You are the reality of all beings ever known to You!
 Thou dost skilfully control all the movable and immovable Things of the Worlds. 
 </details>
 
-
 <details><summary>FX Clooney</summary>
 
 You are intent upon ordering all moving and unmoving beings without exception! 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 अशेषचराचरभूत निखिलनियमननिरत !
+</details>
 </details>
  
 
@@ -2042,21 +2057,22 @@ You are intent upon ordering all moving and unmoving beings without exception!
 [^1_pg46]: अखिल - इ ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>भाष्य उत्तमूर्-वीरराघव-शिष्यः (en)</summary>
 
 Thou art their Lord, 
 </details>
-
 
 <details><summary>FX Clooney</summary>
 
 You are the one to whom belong without remainder all conscious and non-conscious beings! 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 अशेष चिदचिद्वस्तु शेषिभूत !
+</details>
 </details>
  
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2065,6 +2081,8 @@ You are the one to whom belong without remainder all conscious and non-conscious
 अखिल-जगत्-स्वामिन् !  
 अस्मत्-स्वामिन् ! 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>विश्वास-टिप्पनी</summary>
 
@@ -2124,7 +2142,6 @@ but also the favour shown by Him in granting the Jeeva this birthright to serve 
 the sustainer of all the worlds, their Master, My Master; 
 </details>
 
-
 <details><summary>FX Clooney</summary>
 
 The Lord of the whole world! Our Lord! 
@@ -2134,11 +2151,14 @@ The Lord of the whole world! Our Lord!
 
 निखिल जगदाधार ! अखिल जगत्स्वामिन् ! अस्मत्स्वामिन् ! 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सत्य-काम ! सत्य-सङ्कल्प ! सकल+इतर-विलक्षण ! 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>सुदर्शन-भट्टः</summary>
 
@@ -2194,28 +2214,28 @@ Sakaletara Vilakshana:- If Thou does not undertake this task, how art Thou then 
 न च त्वं परतन्त्र इति भावः ।
 </details>
 
-
 <details><summary>भाष्य उत्तमूर्-वीरराघव-शिष्यः (en)</summary>
 
 Thy desires ever fulfilled, Thy commands scrupulously executed. Distinct from all the others, 
 </details>
-
 
 <details><summary>FX Clooney</summary>
 
 You have all desires fulfilled! Your intentions are ever realized! Different from all other beings! 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 सत्यकाम ! सत्यसङ्कल्प ! सकलेतरविलक्षण !
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अर्थि-कल्पक ! आपत्-सख ! 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>सुदर्शन-भट्टः</summary>
 
@@ -2254,7 +2274,6 @@ Aapatsakhaa conveys the meaning that the dire state of a Being like that of Gaje
 
 </details>
 
-
 <details><summary>वेङ्कट-नाथः</summary>
 
 यद्य् अर्थिनं मां नाद्रियसे,  
@@ -2276,12 +2295,10 @@ Aapatsakhaa conveys the meaning that the dire state of a Being like that of Gaje
 Thou art the wish fulfilling Tree (the giver of all prayers), Friend in Distress, 
 </details>
 
-
 <details><summary>FX Clooney</summary>
 
 The wishing tree for those in want! Friend of those in distress! 
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -2289,11 +2306,14 @@ The wishing tree for those in want! Friend of those in distress!
 
 [^1_pg48]: आपत्सख ! काकुत्स्थ ! - इ
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 श्रीमन् ! नारायण !  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>सुदर्शन-भट्टः</summary>
 
@@ -2350,5 +2370,6 @@ You are with Śrī! Nārāyaṇa!
 <details><summary>मूलम्</summary>
 
 श्रीमन् ! नारायण !  
+</details>
 </details>
 

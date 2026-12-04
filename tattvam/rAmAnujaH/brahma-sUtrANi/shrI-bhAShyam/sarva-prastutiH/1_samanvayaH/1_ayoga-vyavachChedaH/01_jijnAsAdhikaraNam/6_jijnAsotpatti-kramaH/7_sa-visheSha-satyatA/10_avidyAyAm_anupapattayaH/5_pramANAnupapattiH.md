@@ -1116,6 +1116,8 @@ To all this, we make the following reply :-In the cognition 'I am ignorant, I do
 स हि भाव-रूपाज्ञानेऽपि तुल्यः +++(वक्ष्यमाण-रीत्या)+++।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विश्वास-टिप्पनी</summary>
 
 > ज्ञान-प्राग्-अभावो नानुभवितुं शक्यः -  
@@ -1124,10 +1126,6 @@ To all this, we make the following reply :-In the cognition 'I am ignorant, I do
 
 इत्य् आशयः। 
 </details>
-
-
-
-<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -1320,15 +1318,14 @@ Then again, it may be said that the opposite of ignorance consists in the distin
 इति न कश्चिद् विशेषो ऽन्यत्राभिनिवेशात् ॥+++(5)+++
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विश्वास-टिप्पनी</summary>
 
 > एवं त्वया साक्षात्-कृतं न भाव-रूपम् अज्ञानम्, अपि तु विशद-स्वरूप-ज्ञान-प्राग्-अभाव एव स्याद्
 
 इत्य् आक्षेपः।
 </details>
-
-
-<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -5522,6 +5519,8 @@ The use of wild rice (for offerings) in the absence of cultivated rice is due to
 भेदो भूयस्त्व-हेतुकः ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विश्वास-टिप्पनी</summary>
 
 सर्वत्र-वर्तमान-तेजः-पदार्थाधिक-भानाच् चाक-चक्यम् इति प्राचीनानां कल्पना।  
@@ -5531,9 +5530,6 @@ The use of wild rice (for offerings) in the absence of cultivated rice is due to
 इत्य् एव समाधेयम्।  
 यथार्थख्यातिस् त्व् अस्त्य् एव। 
 </details>
-
-
-<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -5741,6 +5737,8 @@ The rule that every thing has the characteristics of every other thing is thus e
 तत्-तत्-कालावसानाः तथा-भूताश् चार्थास् सृज्यन्ते।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विश्वास-टिप्पनी</summary>
 
 > किम् अत्रोपादानम्? 
@@ -5753,8 +5751,6 @@ The rule that every thing has the characteristics of every other thing is thus e
 अतो हि निष्क्रियेष्व् अपीन्द्रियेषु  
 स्वयम् प्रकाशते।
 </details>
-
-<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -6362,6 +6358,8 @@ But in the (perception of the) yellow conch and other such things (by the jaundi
 तत्र पित्त-गत-पीतिमाभिभूतश् शङ्ख-गत-शुक्लिमा न गृह्यते।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विश्वास-टिप्पनी</summary>
 
 > While it was believed for thousands of years that jaundice causes yellow-tinted vision (xanthopsia), modern ophthalmology has revealed that this is largely an ancient medical myth—albeit a very logical and widespread one.  In extremely rare, catastrophic cases of hyperbilirubinemia, small amounts of bile pigment can leak into ocular fluids, but true clinical xanthopsia from jaundice is an exceptional rarity. Rāmānuja was relying on the standard physiological misunderstanding of his time to make an epistemological point about how internal states shape perception.
@@ -6384,8 +6382,6 @@ Deposits in the cornea (from certain drugs or metabolic disorders) can cause yel
 Medication side effects  
 Quinine, thiazide diuretics, and some antibiotics have been reported to cause color vision disturbances.
 </details>
-
-<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -6543,13 +6539,12 @@ They are also, though at a distance, apprehended by means of the ocular rays, wh
 तत्-प्रभाभिभूततया रक्त इति गृह्यते।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विश्वास-टिप्पनी</summary>
 
 द्रव्यान्तर-सम्बन्ध-ग्राहिणी यथार्थ-ख्यातिर् हि।
 </details>
-
-
-<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -6624,6 +6619,8 @@ Although the (coloured) brilliance of the china rose radiates in all directions,
 अ-दृष्ट-वशाच् चाम्बुनो ग्रहणाद् यथाऽर्थत्वम्।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विश्वास-टिप्पनी</summary>
 
 तेजो गृह्यते जल-मरीचिकयोर् इति परिष्कार्यम्।  
@@ -6632,9 +6629,6 @@ Although the (coloured) brilliance of the china rose radiates in all directions,
 इत्य् एव समाधेयम्।  
 द्रव्यान्तर-सम्बन्ध-ग्राहिणी यथार्थख्यातिस् त्व् अस्त्य् एव। 
 </details>
-
-
-<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -10892,6 +10886,8 @@ The word 'thou' which is equated with 'That' sets forth the Brahman whose body i
 द्वयोः पदयोर् लक्षणा च। +++(4)+++
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विश्वास-टिप्पनी</summary>
 
 शाङ्करा लक्षणाम् आश्रित्यापार्थान् वदन्ति। तद् अन्यत्र प्रतिपादितम्। [TW](/AgamaH_brAhmaH/shAnkara-darshanam/tattvam/vishvAsaH/errors_fraud/Logical_errors) ।
@@ -10900,9 +10896,6 @@ The word 'thou' which is equated with 'That' sets forth the Brahman whose body i
 
 इत्य् अर्थं वर्णयन्ति।
 </details>
-
-
-<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -10934,14 +10927,13 @@ If these two forms are given up, then the equation will have also to be given up
 भूत-वर्तमान-काल-सम्बन्धितयैक्य-प्रतीत्य्-अविरोधात्।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विश्वास-टिप्पनी</summary>
 
 "अयं देवदत्तः" इत्य् अभिज्ञानम्।  
 "सोऽयं देवदत्तः" इति प्रत्यभिज्ञानम्।  
 </details>
-
-
-<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -10969,6 +10961,8 @@ Nor is there any need of our assuming implication (lakshaṇā) in sentences [^f
 देश-भेद-विरोधश् च काल-भेदेन परिहृतः।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विश्वास-टिप्पनी</summary>
 
 > सो ऽयं देवदत्तः पुरा काश्यां दृष्टो ऽधुना काञ्च्यां दृश्यते ।
@@ -10981,9 +10975,6 @@ Nor is there any need of our assuming implication (lakshaṇā) in sentences [^f
 इत्य् आक्षेपस्यावकाश एव नास्ति।  
 
 </details>
-
-
-<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 

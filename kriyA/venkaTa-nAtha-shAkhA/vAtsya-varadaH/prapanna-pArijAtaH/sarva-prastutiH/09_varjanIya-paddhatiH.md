@@ -3,10 +3,13 @@ title = "०९ वर्जनीय-पद्धतिः"
 
 +++
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 CHAPTER IX. 
 ON THE KARMAS THAT OUGHT TO BE RENOUNCED. 
+</details>
 </details>
 
 
@@ -18,16 +21,18 @@ ON THE KARMAS THAT OUGHT TO BE RENOUNCED.
 विरुद्धं **वर्जयेत्** सदा (सुधीः) ॥ १॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 1. Of the worldly and Vedic karmas those that ought to be renounced by the Prapannas are here described. One shall always shun what is incongruent with one's own status, place and time. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 वर्जनीयं प्रपन्नानां वर्ण्यते लोकवेदयोः ।  
 स्वावस्थादेशकालानां विरुद्धं वर्जयेत् सदा (सुधीः) ॥ १॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -38,16 +43,18 @@ ON THE KARMAS THAT OUGHT TO BE RENOUNCED.
 शास्त्रोक्तं **न समाचरेत्** ॥ २ ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 2. What is particularly mentioned by Manu and others as contrary to caste and order of life and what is said in the Pancharatra-sastra as inconsistent with one's own duty, shall one not perform. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 वर्णाश्रमविरुद्धं यत् मन्वाद्युक्तं विशेषतः ।  
 स्वाधिकारविरुद्धं च शास्त्रोक्तं न समाचरेत् ॥ २ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -66,6 +73,8 @@ ON THE KARMAS THAT OUGHT TO BE RENOUNCED.
 </details>
 
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 3-4. The reverential going from left to right, keeping the object of circumambulation to the right, round a place where the four roads meet, a tree, an auspicious object and such other acts which are destructive of sins to men, all those acts that are sanctioned by the general sastras but are contrary to the special ones, and the karmas yielding the enjoyments of both the worlds i. e. performed for some particular worldly object and future fruition (kamya), all these the prince of men devoted to one object only (paramekanti) shall not do, as also wearing marks and other tokens which are prescribed in the general sastras but are contrary (to the practices of a Vaishnava). 
@@ -79,6 +88,7 @@ ON THE KARMAS THAT OUGHT TO BE RENOUNCED.
 न कुर्यात् परमैकान्ती काम्यं लोकद्वयप्रदम् ॥  
 सामान्यशास्त्रविहितं विरुद्धं चाङ्कनादिकम् ।  
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -89,16 +99,18 @@ ON THE KARMAS THAT OUGHT TO BE RENOUNCED.
 यथोक्तौ यमशौनकौ-  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 5.. Singing, dancing &c, which are enjoined by the special Agama-sastra-all these shall a Vaishnava do. Yama and Sounaka have thus declared :- 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 गीतनृत्तादिकं यत्तु विशेषागमचोदितम् ॥  
 तत् सर्वं वैष्णवः कुर्यात् यथोक्तौ यमशौनकौ-  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -109,17 +121,19 @@ ON THE KARMAS THAT OUGHT TO BE RENOUNCED.
 तस्मात् पापं त्वया कृतम् ।” (मत्स्य पु)  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 6. "O the purest of men! except the singing of God, no other song of words should be sung by a Brahmin. Therefore (if other songs are sung) sin has been committed by you." 
 </details>
-
 
 <details><summary>मूलम्</summary>
 
 तत् सर्वं वैष्णवः कुर्यात् यथोक्तौ यमशौनकौ-  
 "हरिकीर्तिं (गीतिं) विनैवान्यत् ब्राह्मणेन नरोत्तम ! ॥ ६ ॥  
 भाषागानं न गातव्यं तस्मात् पापं त्वया कृतम् ।” (मत्स्य पु)  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -130,6 +144,8 @@ ON THE KARMAS THAT OUGHT TO BE RENOUNCED.
 **कर्तव्यं** नित्य-कर्मवत्।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 [[318]] 
@@ -137,12 +153,12 @@ ON THE KARMAS THAT OUGHT TO BE RENOUNCED.
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 "विष्णोर्गानं च नृतं च नटनं च विशेषतः ।  
 ब्रह्मन् ! ब्राह्मणजातीनां कर्तव्यं नित्यकर्मवत्।  
 
+</details>
 </details>
 
 
@@ -154,17 +170,19 @@ ON THE KARMAS THAT OUGHT TO BE RENOUNCED.
 महा-पातक-पक्षिणः" ।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 8. The birds of great sins which inhabit the bodies of men who dance in the presence of God are scared away by the clapping of hands &c. 
 </details>
-
 
 <details><summary>मूलम्</summary>
 
 नृत्यतां श्रीपतेरग्रे करसंस्फोटनादिभिः ।  
 उड्डीयन्ते शरीरस्थाः महापातकपक्षिणः" ।  
 
+</details>
 </details>
 
 
@@ -176,16 +194,18 @@ ON THE KARMAS THAT OUGHT TO BE RENOUNCED.
 वैष्णवस् तु **न वर्जयेत्** ।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 9. A Vaishnava shall not give up the mark of the disc of Vishnu and such other tokens which are mentioned in the special sastras, on account of the superiority of a special rule. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 एवं विशेषशास्त्रोक्तं विष्णुचक्राङ्कनादिकम् ।  
 विशेषशास्त्रप्राबल्यात् वैष्णवस्तु न वर्जयेत् ।  
+</details>
 </details>
 
 
@@ -199,17 +219,19 @@ ON THE KARMAS THAT OUGHT TO BE RENOUNCED.
 प्रमाणानां कुतर्कतः ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 10-11. Owing to sparseness of followers in the world, owing to the quality of being an easy means, from the weightiness of the result and also from construing otherwise the authorities (for prapatti) with the help of specious reasoning, some disregard the expediency of Prapatti for the accomplishment of freedom. 
 </details>
-
 
 <details><summary>मूलम्</summary>
 
 लोकेऽनुष्ठानसङ्कोचात् लाघवात् फलगौरवात् ।  
 विमुक्तिसाधनत्वं हि प्रपत्तेरवजानते ।  
 अन्यथा योजनाच्चापि प्रमाणानां कुतर्कतः ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -220,16 +242,18 @@ ON THE KARMAS THAT OUGHT TO BE RENOUNCED.
 आसुरं भावम् **आश्रिताः** ॥ १२ ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 12. They who are wicked and foolish, are deemed the vilest of men. Robbed of their knowledge by Maya (illusion) they have betaken themselves to demoniac nature. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 ते तु दुष्कृतिनो मूढाः नराणामधमाः स्मृताः ।  
 माययाऽपहृतज्ञानाः आसुरं भावमाश्रिताः ॥ १२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -242,17 +266,19 @@ ON THE KARMAS THAT OUGHT TO BE RENOUNCED.
 “नासद्भिः किञ्चिद् **आचरेत्** " ।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 13. Those sinners at the time of birth whom-Vishnu satva shall not glance at, but Brahma or Rudra shall look at as being covered with passion or darkness, with such one shall not speak. For, with the unrighteous, one shall not have any intercourse whatever. 
 </details>
-
 
 <details><summary>मूलम्</summary>
 
 यान्न पश्येज्जायमानान् पापिनो मधुसूदनः ।  
 ब्रह्मा रुद्रोऽथवा पश्येत् रजसा तमसा वृतान् ।  
 तैरालापं न कुर्वीत, “ नासद्भिः किञ्चिदाचरेत् " ।  
+</details>
 </details>
 
 
@@ -264,16 +290,18 @@ ON THE KARMAS THAT OUGHT TO BE RENOUNCED.
 तैस् साकं तु **निषेधति** ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 14. Manu has said the Sastras of the vain questioners of cause to be vulgar and forbids intercourse with them even by mere speech. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 कौतस्कुतानां शास्त्राणि तामसानि वदन्मनुः ।  
 वाङ्मात्रेणापि संसर्गं तैस्साकं तु निषेधति ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -284,17 +312,19 @@ ON THE KARMAS THAT OUGHT TO BE RENOUNCED.
 तमो-निष्ठा हि ताः स्मृताः" ।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 15. Those smritis which are contrary to the Vedas, and those low cults which are sophistical, all these are useless after death; therefore, indeed, they are considered as resting in darkness (low ideas). 
 </details>
-
 
 <details><summary>मूलम्</summary>
 
 "या वेदबाह्याः स्मृतयो याश्च काश्च कुदृष्टयः। (मनु.)  
 सर्वास्ताः निष्फलाः प्रेत्य तमोनिष्ठा हि ताः स्मृताः" ।  
 
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -304,6 +334,8 @@ ON THE KARMAS THAT OUGHT TO BE RENOUNCED.
 हैतुकान् बक-वृत्तींश् +++(←मत्स्याश्य् अपि तपस्वीव तिष्ठति)+++ च  
 वाङ्-मात्रेणापि **नार्चयेत्”** । (मनु.)  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>English</summary>
 
@@ -320,12 +352,12 @@ Manu defines a Bakovratika thus :--
 " He is a dvija (twice-born) acting like the crane who (like a yogi) has a downward look, who is false and cruel, who is always bent on securing his own interest who is rogue and who is falsely modest." 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 "पाषण्डिनो विकर्मस्थान् बैडालव्रतिकाञ्छठान् ।  
 हैतुकान् बकवृत्तींश्च वाङ्मात्रेणापि नार्चयेत्” । (मनु.)  
 
+</details>
 </details>
 
 
@@ -337,16 +369,18 @@ Manu defines a Bakovratika thus :--
 तादृशानि न किञ्चन ।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 17. A Prapanna shall not practise any such (karmas) acts whatsoever by which bindrance arises to Prapatti. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 प्रपत्तेः प्रतिबन्धस्तु जायते यैर्हि कर्मभिः ।  
 प्रपन्नो न निषेवेत तादृशानि न किञ्चन ।  
+</details>
 </details>
 
 
@@ -368,11 +402,12 @@ Manu defines a Bakovratika thus :--
 **न कुर्यात्** तादृशान्य् अपि ॥ २१ ॥  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 18-21. Honoring deities other than God except in the established neages of daily work, following other means than Prapatti, and malice towards holy men, too much indulgence in sensual objects, reviling and otherwise acting in any such way towards Lakshmi, the Lord of Lakshmi and their attendants, and remorseless conduct as long as the body exists, egregious sins devoid of prayaschitta-all such acts also a Prapanna shall not do. 
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -386,6 +421,7 @@ Manu defines a Bakovratika thus :--
 प्रायश्चित्तविहीनानि पातकानि महान्ति च ॥  
 बन्धकानि ; प्रपन्नस्तु न कुर्यात्तादृशान्यपि ॥ २१ ॥  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -395,16 +431,18 @@ Manu defines a Bakovratika thus :--
 रहस्यं च प्रकाशकम् ॥ २२ ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 12. In case there is any connection with these to the good, and if repentence sets in, they shall, then, perform prayaschitta both privately and publicly. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 तेष्वन्वये सति सतामनुतापो भवेत् ; यदि ।  
 प्रायश्चित्तं ततः कुर्याद्रहस्यं च प्रकाशकम् ॥ २२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -415,16 +453,18 @@ Manu defines a Bakovratika thus :--
 कमलोवाच पृच्छते ।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 23. To a repentent Prapanna there is authorisation to prayaschitta only in private. Thus has Lakshmi said to the [[320]] questioning Indra. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 प्रपन्नस्यानुतप्तस्य रहस्ये त्वधिकारिता ।  
 प्रायश्चिते ; यथेन्द्राय कमलोवाच पृच्छते ।  
+</details>
 </details>
 
 
@@ -436,16 +476,18 @@ Manu defines a Bakovratika thus :--
 पराशर-वचो यथा-(वि. पु.)  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 24. In the ways of yore secrecy has been pointed out. to a Prapanna. Implying the same idea the words of Parasara are as follow. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 रहस्यं तु (तत् ?) प्रपन्नस्य दर्शितं पूर्वपद्धतौ ।  
 एतदर्थमभिप्रेत्य पराशरवचो यथा-(वि. पु.)  
+</details>
 </details>
 
 
@@ -457,12 +499,12 @@ Manu defines a Bakovratika thus :--
 **हरि-संस्मरणं** परम् ॥"
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 25. "To a person in whom repentence sets in when a sin is committed, the remembering of God alone is mentioned as the highest atonement (prayaschitta)." 
 </details>
- 
-
 
 <details><summary>मूलम्</summary>
 
@@ -473,6 +515,7 @@ Manu defines a Bakovratika thus :--
 “ कृते पापेऽनुतापो वै यस्य पुंसः प्रजायते । (.-6-40)  
 प्रायश्चित्तं तु तस्यैकं हरिसंस्मरणं परम् ॥"
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -482,17 +525,18 @@ Manu defines a Bakovratika thus :--
 जगुः स्वायम्-भुवादयः ॥"
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 26. "O Maitreya! Swayambhu and other sages havespoken of prayaschitta to be of the same degree as the sin (proportionate to), a severe one for a great sin and a light one for a slight sin." 
 </details>
- 
-
 
 <details><summary>मूलम्</summary>
 
 " पापे गुरूणि गुरुणि स्वल्पान्यल्पे च तद्विदः। (2-6-78)  
 प्रायश्चित्तानि मैत्रेय ! जगुः स्वायम्भुवादयः ॥"
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -503,16 +547,18 @@ Manu defines a Bakovratika thus :--
 **कृष्णानुस्मरणं परम्** ॥” (2-6-39)
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 27. "All prayaschittas are of the nature of austerity (tapas) and rite (karma). Of all of them the constant remembering of Krishna (God) is the highest." 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 " प्रायश्चित्तान्यशेषाणि तपःकर्मात्मकानि वै ।  
 यानि तेषामशेषाणां कृष्णानुस्मरणं परम् ॥” (2-6-39)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -523,16 +569,18 @@ Manu defines a Bakovratika thus :--
 **सम्पूर्णं स्याद्** इति श्रुतिः ॥ २८ ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 28. That those rites which are done in a sacrifice either from negligence or from deviation from the right course become perfect by the remembering alone of God, is the teaching of the Srutis. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 प्रमादात् क्रियते कर्म प्रच्यवेताध्वरेषु यत् ।  
 स्मरणादेव तद् विष्णोः सम्पूर्णं स्यादिति श्रुतिः ॥ २८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -545,17 +593,19 @@ Manu defines a Bakovratika thus :--
 युक्तं द्वादश-वार्षिकम् ॥)  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 29. To him who is devoted to the meditation on God, expiatory rites (Kriyas) end with the setting in of that meditation; but to a foolish unbeliever those of ten year's duration are enjoined. 
 80. As the expiatory rites which ought to be done (kartavya) are prescribed to be of twelve years duration only to an atheist, 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 भगवद्ध्यानयुक्तस्य तद्ध्यानावधिकाः क्रियाः ।  
 नास्तिकस्य तु मूर्खस्य युक्तं द्वादशवार्षिकम् ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -566,18 +616,20 @@ Manu defines a Bakovratika thus :--
 विशुद्धिः परमा मता" ।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 by thus distinguishing the subject, there carr be no confusion of the 'severe one' and the 'light one.' 
 
 31. "The purification that arises to a soul (Kshetrajna) from the knowledge of Isvara (the Lord) is considered the highest." 
 </details>
- 
 
 <details><summary>मूलम्</summary>
 
 एवं विषयभेदेन गुरुलघ्वोर्न सङ्करः ।  
 क्षेत्रज्ञस्येश्वरज्ञानात् विशुद्धिः परमा मता" ।  
+</details>
 </details>
 
 
@@ -589,16 +641,18 @@ by thus distinguishing the subject, there carr be no confusion of the 'severe on
 **शुद्धिर्** जीवस्य **वर्णिता** ॥ ३१ ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 By Yajnavalkya who thus has said, is also described the purification of the soul that arises from a knowledge of the relation of the appropriated and the appropriator (seshaseshi) that exists between the Soul and God (Atman and Iswara). 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 इत्येवं याज्ञवल्क्येन ब्रुवताऽऽत्मेशयोरपि ।  
 शेषशेषित्वविज्ञानात् शुद्धिर्जीवस्य वर्णिता ॥ ३१ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -609,6 +663,8 @@ By Yajnavalkya who thus has said, is also described the purification of the soul
 पङ्क्ति-पावन-पावनः । (वि.ध.)  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 [[321]]  
@@ -617,12 +673,12 @@ meditating on God for a moment he becomes anew an ascetie (lapasvin) and the pur
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 “अतिपापप्रवृत्तोऽपि ध्यायन्निमिषमच्युतम् ।  
 भूयस्तपस्वी भवति पङ्क्तिपावनपावनः । (वि.ध.)  
 
+</details>
 </details>
 
 
@@ -634,17 +690,20 @@ meditating on God for a moment he becomes anew an ascetie (lapasvin) and the pur
 स बाह्याभ्यन्तरश्शुचिः ॥"
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 33. Whether he be holy or unholy or even has fallen into all sorts of undesirable states of life, that person who shall think of God, becomes pure both internally and externally. 
 </details>
- 
+
 <details><summary>मूलम्</summary>
 
 “ अतिपापप्रवृत्तोऽपि ध्यायन्निमिषमच्युतम् ।  
 भूयस्तपस्वी भवति पङ्क्तिपावनपावनः । (वि.ध.)  
 अपवित्रः पवित्रो वा सर्वावस्थां गतोऽपि वा ।  
 यः स्मरेत् पुण्डरीकाक्षं स बाह्याभ्यन्तरश्शुचिः ॥"
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -655,16 +714,18 @@ meditating on God for a moment he becomes anew an ascetie (lapasvin) and the pur
 तद्-**ध्यानावधिकाः क्रियाः** ॥ ३४ ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 34. To such men, meditators on God, mentioned by Sounaka and others who feel repentence when a sin is committed, their expiatory rites end with the setting in of that meditation (ie., on God). 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 इत्यादिशौनकाद्युक्तेः भगवज्ज्ञानिनां नृणाम् ।  
 कृते पापेऽनुतप्तानां तद्ध्यानावधिकाः क्रियाः ॥ ३४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -675,16 +736,18 @@ meditating on God for a moment he becomes anew an ascetie (lapasvin) and the pur
 **प्रपन्नैस् सह संवसेत्** ॥ ३५ ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 85. A Vaishnava, only giving up association with thos that are devoted to other deities than God and also with those that are devoted to other means than Prapatti, shall live with the prapannas. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 देवतान्तरसंसक्तैः सङ्गं त्यक्त्वैव वैष्णवः ।  
 उपायान्तरसक्तैश्च, प्रपन्नैस्सह संवसेत् ॥ ३५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -698,6 +761,8 @@ meditating on God for a moment he becomes anew an ascetie (lapasvin) and the pur
 </details>
 
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 36. A virtuous man (sadhu) shall not resort to a fool, nor a guru shall teach a fool. For, he who betakes himself to an ignorant person enters the darkness; and the knowledge that is given to a fool is seed sown in a barren, saline soil. 
@@ -709,6 +774,7 @@ meditating on God for a moment he becomes anew an ascetie (lapasvin) and the pur
 य आश्रयेदविद्वांसं तमसस्तु तमो विशेत् ॥ ३६ ॥  
 मूर्ख (र्खे ?) दत्तं तु यज्ज्ञानम् उप्तं बीजमिवोषरे ।  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -718,16 +784,18 @@ meditating on God for a moment he becomes anew an ascetie (lapasvin) and the pur
 भ्रश्यते मुक्ति-मार्गतः ॥  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 87. The guru and the disciple shall not at anytime bear malice towards each other. Of these he who is maliciously inclined falls from the path of freedom. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 अन्योन्यस्मै गुरुच्छात्रौ न द्रुह्येतां कदाचन ॥  
 यो द्रुह्यत्यनयोः, सोऽयं भ्रश्यते मुक्तिमार्गतः ॥  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -742,11 +810,12 @@ meditating on God for a moment he becomes anew an ascetie (lapasvin) and the pur
 **वर्जयेद्** वैष्णवोत्तमः ।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 38-39. No person shall have recourse to God (Hari) with a mantra uninstructed by a guru. From cupidity a disciple shall not reproach a righteous guru. An intelligent man shall not appropriate anything without offering it to his guru. A good Vaishnava shall relinquish all those that hate his guru. 
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -754,6 +823,7 @@ meditating on God for a moment he becomes anew an ascetie (lapasvin) and the pur
 गुरुं न गर्हयेच्छिष्यो धार्मिकं त्वर्थलोभतः ।  
 अनिवेद्य गुरोः किञ्चित् नोपयुञ्जीत बुद्धिमान् ॥ ३९ ॥  
 गुरुविद्वेषिणः सर्वान् वर्जयेद्वैष्णवोत्तमः ।  
+</details>
 </details>
 
 
@@ -767,17 +837,19 @@ meditating on God for a moment he becomes anew an ascetie (lapasvin) and the pur
 **संविशेद्** +धरि-मन्दिरम् ॥ ४१ ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 40-41. In a temple of Vishnu a Prapanna shall not commit spitting, and such other defilement; shall not wash his feet; nor walk between God and the altar; nor enter God's temple by any passage which is not intended as a regular [[322]] door way. 
 </details>
-
 
 <details><summary>मूलम्</summary>
 
 विष्ण्वालये न कुर्यात्तु निष्ठीवनमलादिकम् ॥ १० ॥
 पादौन क्षालयेत्तत्र नान्तरा देवपीठयोः ।  
 गच्छेत् प्रपन्नो नाद्वारात् संविशेद्धरिमन्दिरम् ॥ ४१ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -790,17 +862,19 @@ meditating on God for a moment he becomes anew an ascetie (lapasvin) and the pur
 वैष्णवो विष्णु-मन्दिरे ।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 42-43. A Vaishnava shall never enter clothed in a blanket of blackwool; nor in a temple of Vishnu perform any other work but the lighting of lamps &c, the knitting of garlands and such other services of God. 
 </details>
-
 
 <details><summary>मूलम्</summary>
 
 कृष्णकम्बलसंवीतो न विशेज्जातु वैष्णवः ।  
 विना जपादिकं कर्म तन्मालाबन्धनादिकम् ॥  
 अन्यत् कार्यं न कुर्वीत वैष्णवो विष्णुमन्दिरे ।  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -811,16 +885,18 @@ meditating on God for a moment he becomes anew an ascetie (lapasvin) and the pur
 नान्यद् आयतनं **विशेत्** ।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 44. He shall not salute any other deity, nor contemplate any other deity; he shall not go up into any other temple nor enter any other sanctuary. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 नान्यं देवं नमस्कुर्यात् नान्यं देवं निरीक्षयेत् ॥ ४३ ॥  
 नान्यं प्रासादमारोहेत् नान्यदायतनं विशेत् ।  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -831,16 +907,18 @@ meditating on God for a moment he becomes anew an ascetie (lapasvin) and the pur
 **वर्जयेद्** वैष्णवस् तु तान् ।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 45. In the Varahapurana thirtytwo offences against God are especially considered. A Vaishnava shall abstain from them. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 उद्देशतस् तु द्वात्रिंशदपचारा हरेः स्मृताः ॥ ४४ ॥
 पुराणे खलु वाराहे, वर्जयेद्वैष्णवस्तु तान् ।  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -851,16 +929,18 @@ meditating on God for a moment he becomes anew an ascetie (lapasvin) and the pur
 **नात्मार्थे** वैष्णवो **हरेत्** ।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 46. A Vaishnava shall not get, on his own behalf perfumes, flowers,also clothes, jewels, animals, houses and other objects of enjoyment. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 गन्धं पुष्पं तथा वासो भूषणानि पशून् गृहान् ॥  
 तथा भोज्या (ग्या)नि चान्यानि नात्मार्थे वैष्णवो हरेत् ।  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -870,6 +950,8 @@ meditating on God for a moment he becomes anew an ascetie (lapasvin) and the pur
 विष्णोर् विभूति-भूतेषु  
 ममतां **वर्जयेत्** सुधीः ।+++(5)+++  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>English</summary>
 
@@ -881,6 +963,7 @@ meditating on God for a moment he becomes anew an ascetie (lapasvin) and the pur
 कर्तव्या शेषताबुद्धिः नात्मनस्तनयादिषु ॥   
 विष्णोविभूतिभूतेषु ममतां वर्जयेत् सुधीः ।  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -890,16 +973,18 @@ meditating on God for a moment he becomes anew an ascetie (lapasvin) and the pur
 तस्य सर्वे स एव हि ।"  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 48. An Ekanti (one who is devoted to one object) should not be designated with the appellations of Village, family &c, but he should be called by the names of Vishnu. For, his all is that Vishnu. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 "एकान्ती व्यपदेष्टव्यो  नैव ग्रामकुलादिभिः। (वि. सं.)  
 विष्णुना व्यपदेष्टव्यस्तस्य सर्वे स एव हि ।"  
+</details>
 </details>
 
 
@@ -910,6 +995,8 @@ meditating on God for a moment he becomes anew an ascetie (lapasvin) and the pur
 सर्वात्मना प्रपन्नस्य  
 विष्णुम् एकान्तिनस् तथा ।+++(5)+++  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>English</summary>
 
@@ -922,6 +1009,7 @@ meditating on God for a moment he becomes anew an ascetie (lapasvin) and the pur
 सर्वात्मना प्रपन्नस्य विष्णुमेकान्तिनस्तथा ।  
 छायाविलङ्घनादीनि न कुर्याच्च सतां सदा ॥ ४९॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -931,16 +1019,18 @@ meditating on God for a moment he becomes anew an ascetie (lapasvin) and the pur
 विवादं तेषु **वर्जयेत्** ।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 50. He shall not also do crossing the shadows of the holy sages and such other acts. He shall always remain with spiritual men and shall avoid dispute with them. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 छायाविलङ्घनादीनि  न कुर्याच्च सतां सदा ॥ ४९॥
 सद्भिश्च सह वर्तेत विवादं तेषु वर्जयेत् ।  
+</details>
 </details>
 
 
@@ -954,13 +1044,13 @@ meditating on God for a moment he becomes anew an ascetie (lapasvin) and the pur
 **न** च **पृच्छेच्** छुभाशुभे +++(फल-ज्योतिषिकादिभ्यः)+++ ।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 51. The Vishvaksena Samhita of Pancharatra Agama thus enjoins a Prapanna. He shall not evince taste for an unvaishnavic look or love to an unrighteous sastra. 
 52-53. He shall not take a false oath, nor consult (astrologers &c.) for good and evil. 
 </details>
-
-
 
 <details><summary>मूलम्</summary>
 
@@ -968,6 +1058,7 @@ meditating on God for a moment he becomes anew an ascetie (lapasvin) and the pur
 प्रपन्नान् अनुशास्तीत्थं श्रीमत्सेनेशसंहिता-  
 " नावैष्णवग्रन्थरुचिः नासच्छास्त्ररतो भवेत् ।  
 नानृतं शपथं कुर्यात् न च पृच्छेच्छुभाशुभे ।  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -978,16 +1069,18 @@ meditating on God for a moment he becomes anew an ascetie (lapasvin) and the pur
 क्षुद्र-मन्त्रैर् **न साधयेत्** ॥ ५२ ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 With base mantras he shall not effect extraction of poison, exorcism of devils and other evil spirits and the cure of all diseases. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 विषनिर्हरणं चापि पिशाचादिविमोचनम् ।  
 समस्तव्याधिहरणं क्षुद्रमन्त्रैर्न साधयेत् ॥ ५२ ॥
+</details>
 </details>
 
 
@@ -999,6 +1092,8 @@ With base mantras he shall not effect extraction of poison, exorcism of devils a
 **सन्त्यजेद्** यावद् आयुषम् ॥ ५३ ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 [[323]]   
@@ -1006,11 +1101,11 @@ With base mantras he shall not effect extraction of poison, exorcism of devils a
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 न धारयेज्जटाभारं भस्म चैव न धारयेत् ।  
 बाह्यलिङ्गानि सर्वाणि सन्त्यजेद्यावदायुषम् ॥ ५३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1021,17 +1116,18 @@ With base mantras he shall not effect extraction of poison, exorcism of devils a
 नान्यत्रेति मतिर् मम ॥ ५४ ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 55. My idea is that wherever the Vaishnavic course of conduct approved of by wise men is in vogue, in any such place shall he always live and not elsewhere. 
 </details>
 
-
-
 <details><summary>मूलम्</summary>
 
 यत्र यत्र हि नीतिः स्यात् वैष्णवी शिष्टसम्मता ।  
 तत्र तत्र वसेन्नित्यं नान्यत्रेति मतिर्मम ॥ ५४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1044,17 +1140,19 @@ With base mantras he shall not effect extraction of poison, exorcism of devils a
 हीनां वृत्ति **समाश्रयेत्** " ।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 56. Any how for the sake of livelihood one shall not follow the ways of the world. Occupying that profession which is to the approval of the good and is consistent with place and time, he shall not, out of temptation, resort to vulgar means. 
 </details>
-
 
 <details><summary>मूलम्</summary>
 
 न लोकवृत्तिं वर्तेत वृत्तिहेतोः कथञ्चन ।  
 सत्सम्मता तु या वृत्तिः देशकालानुरूपिणी ।  
 तामास्थितो न लोभेन हीनां वृत्ति समाश्रयेत् " ।  
+</details>
 </details>
 
 
@@ -1068,12 +1166,13 @@ With base mantras he shall not effect extraction of poison, exorcism of devils a
 न लोक-चित्त-ग्रहणे रतस्य " ॥५७॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 57-58. Bhagavan Vyasa has, in this connection, pointed out what ought to be rejected by the virtuous :- 
 "There is no moksha to him who takes delight in the science of words (sabda sastra) and also to him who is fond of fine habitation; not to him who is exclusively devoted to food and clothing; nay to him who is bent on captivating the minds of people. 
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -1085,6 +1184,7 @@ With base mantras he shall not effect extraction of poison, exorcism of devils a
 (इति. स. 2-10)  
 न भोजनाच्छादनतत्परस्य न लोकचित्तग्रहणे रतस्य " ॥५७॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1094,16 +1194,18 @@ With base mantras he shall not effect extraction of poison, exorcism of devils a
 मोक्षो ध्रुवो नित्यम् अहिंसकस्य " ॥५८॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 But to him who is of a retiring disposition, of firm practice, who has withdrawn from the pleasures of the senses, whose mind is devoted to the knowledge of the Supreme Spirit, and who is always harmless, moksha is certain." 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 “एकान्तशीलस्य दृढव्रतस्य पञ्चेन्द्रियप्रीतिनिवर्तकस्य ।  
 अध्यात्मविद्यारतमानसस्य मोक्षो ध्रुवो नित्यमहिंसकस्य " ॥५८॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1114,16 +1216,18 @@ But to him who is of a retiring disposition, of firm practice, who has withdrawn
 निर्वेशं+++(=वेतनं)+++ भृतको यथा" ॥५९॥ (मनु. 6-45)
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 59. He shall not welcome death, he shall not welcome life. As the hireling his wage, so shall he abide his time. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 " नाभिनन्देत मरणं नाभिनन्देत जीवितम् ।  
 कालमेव प्रतीक्षेत निर्वेशं भृतको यथा" ॥५९॥ (मनु. 6-45)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1134,16 +1238,18 @@ But to him who is of a retiring disposition, of firm practice, who has withdrawn
 मृत्युं प्रियम् इवातिथिम् ॥ ६० ॥+++(5)+++
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 60. Mostly those people who have not accomplished the object of their lives shrink from death; but those who have accomplished their objects await death like a welcome guest. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 प्रायेणाऽकृतकृत्यत्वात् मृत्योरुद्विजते जनः ।  
 कृतकृत्याः प्रतीक्षन्ते मृत्युं प्रियमिवातिथिम् ॥ ६० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1154,16 +1260,18 @@ But to him who is of a retiring disposition, of firm practice, who has withdrawn
 याचनान् **नश्यति** ध्रुवम् ॥ ६॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 61. A person shall never pray to Vishnu (God) for any other reward than love (Bhakti) and knowledge (gnana) at his feet; for, by so praying he is sure to go to ruin. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 तत्पादभक्तिज्ञानाभ्यां फलमन्यत् कदाचन ।  
 न याचेत् पुरुषो विष्णुं याचनान्नश्यति ध्रुवम् ॥ ६॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1176,6 +1284,8 @@ But to him who is of a retiring disposition, of firm practice, who has withdrawn
 सैषा शान्तिर् अनुत्तमा ।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 62. If an offence is given to a sage either from negligence or from intention, repentant one shall seek him alone for forgivness, otherwise there will be no palliation. 
@@ -1183,12 +1293,12 @@ But to him who is of a retiring disposition, of firm practice, who has withdrawn
 63. Even in the case of an offence againist God this expiation is unsurpassed. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 प्रमादादबुद्धितो वाऽपि यदागः क्रियते सताम् ।  
 अनुतप्तस्तु तानेव क्षामयेन्नान्यथा शमः ॥ ६२ ॥  
 भगवत्यपचारेऽपि सैषा शान्तिरनुत्तमा ।  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1197,15 +1307,17 @@ But to him who is of a retiring disposition, of firm practice, who has withdrawn
 संसर्गं **वर्जयेत्** सुधीः ॥ ६३ ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 A wise man shall avoid all carnality. [[324]] 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 स्त्रीणां स्त्रीसङ्गिनां चैव संसर्गं वर्जयेत् सुधीः ॥ ६३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1216,16 +1328,18 @@ A wise man shall avoid all carnality. [[324]]
 वैद्यो **वैष्णव** उच्यते ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 64. Therefore shall a wise man completely renounce the objects of the senses like poison. An ignorant is called a vulgar man of the world but a wise man, a Vaishnava. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 तस्मात् सर्वात्मना विद्वान् विषयान् विषवत् त्यजेत् ।  
 अविद्यः प्राकृतः प्रोक्तो वैद्यो वैष्णव उच्यते ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1236,16 +1350,18 @@ A wise man shall avoid all carnality. [[324]]
 शास्त्रे ; मन्वादिभिस् तथा ॥ ६५ ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 65. A wise man shall not do anything with any unwise man. This has been said by the Lord in the Pancharatra Sastra, also by Mana and others. 
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 इति ह्युक्तं भगवता शास्त्रे ; मन्वादिभिस्तथा ॥ ६५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1254,15 +1370,17 @@ A wise man shall avoid all carnality. [[324]]
 **वर्जयेद्** वैष्णवोत्तमः ।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 66-67. Therefore a pious Vaishnava skall shun contact with a vulgar man of the world. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 तस्मात् प्राकृतसंसर्गं वर्जयेद्वैष्णवोत्तमः ।  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1275,17 +1393,19 @@ A wise man shall avoid all carnality. [[324]]
 **न कर्तव्यो** ऽधमैस् सह ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 Intermingling is said to be of eight kinds which ought not to be held with anblushing sensualists;-occupying one bed, one seat, sitting in one row with other people, using one pot, intermixing cooked food, conducting sacrificial rites, teaching the Vedas, intermarriage and interdining. 
 </details>
-
 
 <details><summary>मूलम्</summary>
 
 एका शय्याऽऽसनं पङ्क्तिर्भाण्डं पक्वान्नमिश्रणम् ॥  
 याजनाध्यापने यानं तथैव सहभोजनम् ।  
 नवधा सङ्करः प्रोक्तो न कर्तव्योऽधमैस्सह ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1296,16 +1416,18 @@ Intermingling is said to be of eight kinds which ought not to be held with anblu
 **पापं सङ्क्रमते** नृणाम् ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 68. Sins enter into men by conversation, touch and the manner of sleeping, by sitting and lying down together, by the functions of a priest and of an instructor, and by intermarriage. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 संल्लापस्पर्शनस्वापविधानशयनासनात् ।  
 याजनाध्यापनात् यौनात्/यानात् पापं सङ्क्रमते नृणाम् ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1316,17 +1438,19 @@ Intermingling is said to be of eight kinds which ought not to be held with anblu
 सह शय्याऽऽसनाशनात् (बोधा) ॥ ६९
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 69. Through conducting sacrifices, through reaching the Veda and learning them, through lying down, sitting and sleeping together, having associated with a fallen man for a year one falls. 
 </details>
-
 
 <details><summary>मूलम्</summary>
 
 संवत्सरेण पतति पतितेन सहाऽऽचरन् ।  
 याजनाध्यापनात् यौनात्/यानात्  
 सह शय्याऽऽसनाशनात् ‌/ सद्यो न शयनासनात् /न तु यानासनाशनात् (बोधा) ॥ ६९
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1337,16 +1461,18 @@ Intermingling is said to be of eight kinds which ought not to be held with anblu
 सद्यः पातित्य-हेतुता ॥ ७० ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 70. The delineation of this conmmingting (sankara) by Brihaspati and, Manu is diverse. But the power of conducting sacrifices and such other intercourses to cause degra dation is immediate. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 बृहस्पतिमनुभ्यां तु सङ्करस्यानुवर्णितम् ।  
 वैविध्यं याजनादीनां सद्यः पातित्यहेतुता ॥ ७० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1357,16 +1483,18 @@ Intermingling is said to be of eight kinds which ought not to be held with anblu
 निन्दा स्तुतिर् इति स्मृता ॥ ७१ ॥+++(5)+++
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 71. To the high souled Vaishnavas who are devoted to the knowledge of self-surrender (Nyasavidya) the praise of the low sensualists is declared to be a censure and their censure, praise. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 न्यासविद्यैकनिष्ठानां वैष्णवानां महात्मनाम् ।  
 प्राकृताभिष्टुतिर्निन्दा निन्दा स्तुतिरिति स्मृता ॥ ७१ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1377,16 +1505,18 @@ Intermingling is said to be of eight kinds which ought not to be held with anblu
 नारायण-परा वयम् ॥+++(5)+++
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 72–73. © worldlings! henceforth you are yourselves and we are ourselves. You are devoted to worldly prosperity and sensual enjoyments and we are devoted to Narayana (God). 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 “ अद्यप्रभृति हे लोकाः ! यूयं यूयं वयं वयम् ।  
 अर्थकामपरा यूयं नारायणपरा वयम् ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1397,16 +1527,18 @@ Intermingling is said to be of eight kinds which ought not to be held with anblu
 यूयम् इन्द्रिय-किङ्कराः" ॥ ८३ ॥+++(5)+++
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 There can be no intercourse whatever between you and us. You are servants of senses but we are servants of (God) Vishnu. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 नास्ति सङ्गतिरस्माकं युष्माकं च परस्परम् ।  
 वयं तु किङ्करा विष्णोः यूयमिन्द्रियकिङ्कराः" ॥ ८३ ॥
+</details>
 </details>
 इति श्रीगुरुवरवात्स्यवरदाचार्यविरचिते  
 प्रपन्नपारिजाते वर्जनीयपद्धतिः नवमी।  

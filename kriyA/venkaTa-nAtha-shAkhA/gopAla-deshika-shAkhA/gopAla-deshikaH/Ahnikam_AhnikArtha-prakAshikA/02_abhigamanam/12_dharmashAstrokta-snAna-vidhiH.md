@@ -21,6 +21,8 @@ title = "१२ धर्मशास्त्रोक्त-स्नान-�
 जलं **प्रविश्य** त्रिर् **निमज्ज्य**,
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मूलम्</summary>
 
 अथ धर्मशास्त्रोक्तस्नानविधिः प्रसङ्गाल्लिख्यते, पादप्रक्षालनादिसङ्कल्पान्तं पूर्ववत्कृत्वा 
@@ -31,6 +33,7 @@ title = "१२ धर्मशास्त्रोक्त-स्नान-�
 दशकण्ठशिरश्छेदहेतवे सेतवे नमः ॥ 
 
 इत्यादिना भगवन्तमनुज्ञाप्य जलं प्रविश्य त्रिर्निमज्ज्य, 
+</details>
 </details>
 
 <div class="js_include" url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/01/024/15_uduttamaM_varuNa.md"  newLevelForH1="5" includeTitle="false"> </div>  
@@ -56,9 +59,12 @@ title = "१२ धर्मशास्त्रोक्त-स्नान-�
 इति वरुणसूक्तं जपित्वा ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मूलम्</summary>
 
 इति वरुणसूक्तं जपित्वा ।
+</details>
 </details>
 
 
@@ -70,9 +76,12 @@ title = "१२ धर्मशास्त्रोक्त-स्नान-�
 इति द्वाभ्यामवगाह्य 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मूलम्</summary>
 
 इति द्वाभ्यामवगाह्य
+</details>
 </details>
 
 
@@ -80,9 +89,12 @@ title = "१२ धर्मशास्त्रोक्त-स्नान-�
 
 
 ______________
+<details><summary>सर्वा अवतारिकाः</summary>
+
 <details><summary>गोपालदेशिकोक्त-विनियोगः</summary>
 
 इति जलस्थामेध्यांशं दक्षिणतो निरस्य,
+</details>
 </details>
 <div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/01_08_sumitrA/11_yadapA~N_krUray.N.md">
 <details open><summary><h4>विश्वास-प्रस्तुतिः ...{Loading}...</h4></summary>
@@ -96,11 +108,14 @@ ______________
 
 ______________
 
+<details><summary>सर्वा अवतारिकाः</summary>
+
 <details><summary>गोपालदेशिकोक्त-विनियोगः</summary>
 
 इत्यृग्भ्यां तोयं त्रिर् **आलोड्य**,  
 हस्तायाम-प्रमाणं चतुर्-अश्रं  
 तीर्थे पीठम् ओम् इति **विलिख्य**,
+</details>
 </details>
 <div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/01_08_sumitrA/14_atyAshanAd_atIpAnAd.md">
 <details open><summary><h4>विश्वास-प्रस्तुतिः ...{Loading}...</h4></summary>
@@ -140,6 +155,8 @@ ______________
 जाह्नवी त्रिदशेश्वरी ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मूलम्</summary>
 
 नन्दिनी नलिनी सीता
@@ -150,10 +167,14 @@ ______________
 जाह्नवी त्रिदशेश्वरी ॥
 
 </details>
+</details>
+
+<details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>गोपालदेशिकोक्त-विनियोगः</summary>
 
 इति द्वादशगङ्गानामानि सङ्कीर्त्य
+</details>
 </details>
 
 
@@ -165,6 +186,8 @@ ______________
 इति सान्निध्यं प्रार्थ्य, 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मूलम्</summary>
 
 > गङ्गे च यमुने चैव गोदावरि सरस्वति ।  
@@ -173,11 +196,14 @@ ______________
 इति सान्निध्यं प्रार्थ्य, 
 
 </details>
+</details>
 
+<details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>गोपालदेशिकोक्त-विनियोगः</summary>
 
 इति पुण्यतीर्थानि संस्मृत्य
+</details>
 </details>
 <div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/01_08_sumitrA/19_imaM_me.md">
 <details open><summary><h4>विश्वास-प्रस्तुतिः ...{Loading}...</h4></summary>
@@ -202,6 +228,8 @@ ______________
 इत्युक्त्वा, 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मूलम्</summary>
 
 [[61]]
@@ -212,6 +240,7 @@ ______________
 स्नानकाले सदा मम ॥
 
 इत्युक्त्वा,
+</details>
 </details>
 
 
@@ -224,9 +253,12 @@ ______________
 इति निमज्ज्य स्नात्वा,
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मूलम्</summary>
 
 इति निमज्ज्य स्नात्वा,
+</details>
 </details>
 
 <div class="js_include" url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/009/01_Apo_hi.md"  newLevelForH1="2" includeTitle="false"> </div>  
@@ -241,9 +273,12 @@ ______________
 इति तिसृभिः,
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मूलम्</summary>
 
 इति तिसृभिः,
+</details>
 </details>
 
 <div class="js_include" detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/5/6/01_kumbheShTakA__01-04_hiraNyavarNAsh_shuchayaH/" newLevelForH1="5" includeTitle="false"> </div> 
@@ -254,10 +289,13 @@ ______________
 पवमानानुवाकेन च प्रोक्ष्य,  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मूलम्</summary>
 
 इति चतसृभिः,  
 पवमानानुवाकेन च प्रोक्ष्य,  
+</details>
 </details>
 
 
@@ -270,10 +308,13 @@ ______________
 अघमर्षणजपे विनियोगः, तीर्थे निमग्नः, 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मूलम्</summary>
 
 अघमर्षणसूक्तस्याघमर्षण ऋषिः, अनुष्टुप्छन्दः, भाववृत्तो देवता,  
 अघमर्षणजपे विनियोगः, तीर्थे निमग्नः,
+</details>
 </details>
 
 
@@ -291,11 +332,14 @@ ______________
 [[62]]
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मूलम्</summary>
 
 इति षड्वाक्यं द्वादशाष्टौ त्रिर्वा यथाशक्त्यावर्त्य भगवन्तं नारायणं ध्यात्वा तत्पादाम्बुजान्निपतन्तीं स्वमूर्ध्नि गङ्गां ध्यात्वा, तया बाह्यमान्तरञ्च मलं संक्षाल्य,
 
 [[62]]
+</details>
 </details>
 
 <div class="js_include" detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/06_mahA-nArAyaNopaniShat/01_09_yat_pRthivyAm" newLevelForH1="5" includeTitle="false"> </div>  
@@ -333,6 +377,8 @@ ______________
 उपवीती द्विर् **आचामेत्** ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मूलम्</summary>
 
 यथाविधि स्नानाङ्गं देवर्षिपितृतर्पणं कृत्वा, आसीनो द्विराचम्य, निवीती उपरितनवस्त्रं चतुर्गुणीकृत्य, 
@@ -348,10 +394,13 @@ ______________
 इति मन्त्रेण वा निष्पीड्य मणिबन्धे निधाय उपवीती द्विराचामेत् ।
 
 </details>
+</details>
 
 
 
 [[63]]
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आह्निकार्थप्रकाशिका</summary>
 
@@ -369,6 +418,7 @@ ______________
 >> द्विजातीनां विशिष्यते 
 
 इति ।  
+</details>
 </details>
 
 

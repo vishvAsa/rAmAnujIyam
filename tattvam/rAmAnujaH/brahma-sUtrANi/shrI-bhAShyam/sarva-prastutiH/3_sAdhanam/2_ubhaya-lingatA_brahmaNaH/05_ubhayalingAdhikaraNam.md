@@ -3821,6 +3821,8 @@ This (objection) cannot appropriately prevail, namely, that the sentence, "Not s
 तस्मात् प्रकृतैतावत्त्वं ब्रह्मणः प्रतिषेधतीदं वाक्यम्।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विश्वास-टिप्पनी</summary>
 
 अखिलेन प्राग्वर्तमानेन ब्राह्मणेन सोपाधिकम् ब्रह्मोक्त्वा, अन्तिमखण्डे हि निरुपाधिकं तन् निर्दिशतीति शङ्करमतम्। यथा - 
@@ -3836,8 +3838,6 @@ This (objection) cannot appropriately prevail, namely, that the sentence, "Not s
 यस्मिन् न कश्चिद् विशेषोऽस्ति — नाम वा रूपं वा कर्म वा भेदो वा जातिर्वा गुणो वा ;  
 तद्द्वारेण हि शब्दप्रवृत्तिर्भवति ; न चैषां कश्चिद्विशेषो ब्रह्मण्यस्ति ; अतो न निर्देष्टुं शक्यते — इदं तदिति — गौरसौ स्पन्दते ....
 </details>
-
-<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 

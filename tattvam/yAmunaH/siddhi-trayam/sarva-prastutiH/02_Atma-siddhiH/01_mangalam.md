@@ -1,6 +1,8 @@
 +++
 title = "०१ मङ्गलम्"
 +++
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 आत्मसिद्धिः  ।  
@@ -32,6 +34,7 @@ title = "०१ मङ्गलम्"
 श्रीमन्नागपुराभिख्याभिजनो वादिभीकरः  ।  
 अण्णङ्गरार्यदासोऽहं विवृणोमि गुरोर्गिरः    ॥ ८  ॥
 </details>
+</details>
 
 
 <div class="js_include" url="/rAmAnujIyam/vyakti-shlokAdi/yAmunaH/yat-padAmbhoruha.md" newLevelForH1="5" includeTitle="false"> </div>
@@ -44,6 +47,8 @@ title = "०१ मङ्गलम्"
 स्व-**परिचरण-भोगैः** श्रीमति **प्रीयमाणे**  
 **भवतु** मम परस्मिन् पुरुषे भक्ति-भूया    ॥ १  ॥
 </details>
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 May I have the highest bhakti to Sriman[F1_1] (the Consort of Sri or Lakṣmi), the Supreme Puruşa who is ever pleased by souls whose sole enjoyment is in rendering service to the Divine, and to whose will Matter (prakṛti)[F1_3], bound souls (puruşa)[F1_2], time, manifest material nature, released souls and innumerable eternally perfect souls always conform. (St. 1)
@@ -52,6 +57,7 @@ May I have the highest bhakti to Sriman[F1_1] (the Consort of Sri or Lakṣmi), 
 [F1_3]: Prakrti is the primordial source of the material universe. In the state of pralaya (dissolution) it is known as avyakta (the unmanifest); in the state of sarga (evolution) it is called vyakta (the manifest).
 [F1_2]: Visistadvaitism recognises three classes of jivas - baddha (the bound), mukta (the liberated) and nitya (the ever- perfect). Jainism accepts a similar classification.
 </details>
+
 <details><summary>मूलम्</summary>
 
 
@@ -68,4 +74,5 @@ May I have the highest bhakti to Sriman[F1_1] (the Consort of Sri or Lakṣmi), 
 
 सर्जनावनसंहरणसंसारविमोचनानि सङ्कल्पैकनिष्पाद्यानि भगवतो लीलारसाय कल्पन्ते  । एवं लीलाविभूतियोग उक्तः  । अथ नित्यविभूतियोगमाह **नित्यम्** इति  । नित्यमिति पूर्वोत्तरयोरन्वितं मध्यमणिन्यायेन  । सदोद्भूतापहतपाप्मत्वादिस्वरूपैः सर्वज्ञैर्भगवदनुभवजनितप्रीतिकारिताशेषशेषवृत्त्यन्वयत एवाधिगतभोगैरनन्तैरनन्तगरुडविष्वक्सेनादिभिर्नित्यसूरिभिः श्रीमति महावैकुण्ठे दिव्येऽक्षरे धाम्नि सदा निरतिशयप्रीतिमनुभवति नारीणामुत्तमायाः श्रियो वल्लभे पुरुषोत्तमे परब्रह्मणि मम भक्तिप्रचयो भूयादित्याशंसा  । उभयविभूतिनाथे रमानाथे भक्तिर्हि सर्वश्रेयस्करी  । तत्तद्भक्त्याशंसनमुचिततरं  । भक्तिरेव भगवति प्रार्थ्या चेतनैः  । स हि स्वयमेव श्रेयो विदधाति  । तत्तस्मिन्श्वश्रेयःप्रार्थना नोचिततरा भक्तानामिति चानेन ज्ञाप्यते  । अचेतनभेदश्चेतनभेदश्च परमार्थतः, श्रीमन्नारायणस्यैव पारम्यं, सर्वचेतनाचेतनानां तद्विभूतित्वं, निरतिशयप्रेमगर्भतदुपासनस्यैवापवर्गहेतुत्वमविच्छिन्नपूर्णभगवदनुभवगर्भसेवाया एव परमपुमर्थत्वं चेति स्वाभिमताः प्रकरणार्था अत्र संसूचिताः    ॥ १  ॥
 
+</details>
 </details>

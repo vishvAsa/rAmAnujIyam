@@ -9,17 +9,19 @@ title = "०२ पक्ष-सौष्ठवम्"
 प्रामाण्य-नाम्नः पदार्थस्य उभय-वादि-सिद्धत्वात् प्रत्यक्षादौ,  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 In the present case the term which particularizes the object is not unknown,  
 for this term, ie. "validity," is for both parties established with regard to the valid means of knowledge, Perception, Inference, Verbal Testimony etc. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 तत्र न तावदप्रसिद्धविशेषणः पक्षः,  
 प्रामाण्यनाम्नः पदार्थस्य उभयवादिसिद्धत्वात् प्रत्यक्षादौ,  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -27,15 +29,17 @@ for this term, ie. "validity," is for both parties established with regard to th
 नाप्य् अ-प्रसिद्ध-विशेष्यः +++(सविशेषणः पक्षः)+++ पञ्च-रात्र-शास्त्रस्य सर्व-लोक-प्रसिद्धत्वात्, 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 Nor is the subject itself unknown, for the Pañcaratra system is known universally. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 नाप्यप्रसिद्धविशेष्यः पञ्चरात्रशास्त्रस्य सर्वलोकप्रसिद्धत्वात्, 
+</details>
 </details>
 
 ## न सिद्ध-साधनम्
@@ -45,16 +49,18 @@ Nor is the subject itself unknown, for the Pañcaratra system is known universal
 प्रस्तुत-शास्त्र-प्रामण्यस्य प्रतिवादिनो ऽसिद्धत्वात्,+++(4)+++ 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 Nor is the Object to be proved already proved,  
 for this Object, "The Pañcaratra is valid," is not proved for the opponent. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 नापि सिद्धसाधनः, प्रस्तुतशास्त्रप्रामण्यस्य प्रतिवादिनोऽसिद्धत्वात्, 
+</details>
 </details>
 
 ## न प्रत्यक्ष-विरोधः
@@ -63,16 +69,18 @@ for this Object, "The Pañcaratra is valid," is not proved for the opponent.
 न च प्रत्यक्ष-विरुद्धः +++(सविशेषणः पक्षः)+++ अ-प्रामाण्यस्यातीन्द्रियत्वात्, 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 Nor is this Object incompatible with Perception,  
 since its opposite, ie. nonvalidity, is beyond perceptual verifiability. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 न च प्रत्यक्षविरुद्धः अप्रामाण्यस्यातीन्द्रियत्वात्, 
+</details>
 </details>
 
 ## नानुमानतो विरोधो बाह्यत्वादिभिः
@@ -81,16 +89,18 @@ since its opposite, ie. nonvalidity, is beyond perceptual verifiability.
 नाप्य् अनुमानविरुद्धः +++(सविशेषणः पक्षः)+++, अनुपलम्भनात् ।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 Nor is this Object incompatible with Inference,  
 because no inference proving non-validity is found. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 नाप्यनुमानविरुद्धः, अनुपलम्भनात् ।  
+</details>
 </details>
 
 ### न बाह्यत्वाद् अप्रामाण्यम्
@@ -100,16 +110,18 @@ because no inference proving non-validity is found.
 > पञ्च-रात्र-शास्त्रमप्रमाणम् वेद-बाह्यत्वात् बौद्धागमवत् ।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 55\. OBJECTION. But such an inference is actually found: Pañcarātra Sastra is non-authoritative,  
 because it is non-Vedic, like Buddhism, 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 > ननूपलभ्यत एवानुमानम् -पञ्चरात्रशास्त्रमप्रमाणम् वेदबाह्यत्वात् बौद्धागमवत् ।  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -117,15 +129,17 @@ because it is non-Vedic, like Buddhism,
 अत्र ब्रूमः कतरद् इहाप्रामाण्यं सिषाधयिषितम्  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 REFUTATION. We reply, What is this nonauthoritativeness which this reasoning seeks to prove? 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 अत्र ब्रूमः कतरदिहाप्रामाण्यं सिषाधयिषितं  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -135,6 +149,8 @@ REFUTATION. We reply, What is this nonauthoritativeness which this reasoning see
 विदित-पद--तद्-अर्थ--सङ्गतेः श्रोतुः  
 पञ्च-रात्र-शास्त्र-वाक्य-श्रवण-समनन्तरम् उपजायमानं तद्-अर्थ-विषयं ज्ञानम् ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -146,10 +162,10 @@ for the knowledge which arises in a student, who is able to comprehend the relat
 he hears is perceptually evident. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 यदि ज्ञानानुत्पत्ति-लक्षणं ततः प्रत्यक्षविरोधः, प्रत्यक्षं हि विदितपदतदर्थसङ्गतेः श्रोतुः पञ्चरात्रशास्त्रवाक्यश्रवणसमनन्तरमुपजायमानं तदर्थविषयं ज्ञानम् ।  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -162,6 +178,8 @@ he hears is perceptually evident.
 
 इतीदं वचनं "पूजयेन् न वे"ति संशयितं प्रत्ययमुत्पादयति, 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -183,6 +201,7 @@ does not occasion a doubtful cognition:
 
 नापि संशयलक्षणं तत एव विरोधात् न खलु पद्ममध्ये चतुर्बाहुं पूजयेत्पुरुषोत्तमम् इतीदं वचनं पूजयेन्न वेति संशयितं प्रत्ययमुत्पादयति, 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -190,6 +209,8 @@ does not occasion a doubtful cognition:
 अनागत-विपर्ययोत्प्रेक्षायाः प्रत्यक्ष-विरोधात्, अशेष-व्यवहारोच्छेद-हेतुत्वाच् च।  
 प्रपञ्चयिष्यते चैतद् उपरिष्टात् ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -225,6 +246,7 @@ this "non-apprehension of what should be there (yogānupalambha) is the criterio
 इति, तद् आदाय अप्रामाण्य-वचनं प्रत्यक्षेण विरुध्यते ।  
 तथा सति सकल-लोक-व्यवहार-बाधश् चेति भावः । 
 </details>
+</details>
 
 
 
@@ -241,6 +263,8 @@ this "non-apprehension of what should be there (yogānupalambha) is the criterio
 +++(पञ्चरात्र→)+++तद्-विरोधो न दूषणम्" ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 56\. ~~Still, the proposed validity of Pañcarātra militates against Scripture. Since in Pañcarātra Agama we have its meaning conveyed exactly as it is, this conflict between Scripture and Pañcarātra is not vicious only if Pañcaratra is not authoritative.~~
@@ -252,7 +276,6 @@ The claim that Pañcarātra is invalid is opposed by the Pañcarātra Agama itse
 
 > As Pañcarātra itself is invalid, it's opposition (to our inference of invalidity) is not a fault.
 </details>
-
 
 <details><summary>नरसिंहः</summary>
 
@@ -266,6 +289,7 @@ The claim that Pañcarātra is invalid is opposed by the Pañcarātra Agama itse
 पञ्चरात्रागमे स्वार्थस्तथैवेत्यवबोधनात् ।  
 अथ तस्याप्रमाणत्वे तद्विरोधो न दूषणम् ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -274,6 +298,8 @@ The claim that Pañcarātra is invalid is opposed by the Pañcarātra Agama itse
 +++(अस्मत्-प्रयुक्त-)+++अनुमान+++(तः)+++-प्रामाण्ये +++(प्रदर्शिते)+++ तद्+++(=पाञ्चरात्र)+++-अप्रामण्यम् +++(इष्यते)+++  
 इत्य् अन्योन्याश्रयणम् । +++(5)+++ 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -295,7 +321,6 @@ But where we infer it's validity,
 you want it's invalidity (to counter us).
 </details>
 
-
 <details><summary>Buitenen - Notes</summary>
 
 I have difficulty in understanding the argument unless I assume an illogicality. By stating as his ground since in agama we have its meaning exactly conveyed as it is the objector not only agrees with the preceding argumentation that on inferential grounds Pañcaratra is not invalid, but even goes so far as accepting that it is valid in other words, confuse non-invalidity with validity. 
@@ -315,11 +340,14 @@ But I don't see how the objector can reasonably infer the validity of Pañcarāt
 
 हन्त एवं सति तदप्रामाण्येऽनुमानप्रामाण्यम् अनुमानप्रामाण्ये तदप्रामण्यमित्यन्योन्याश्रयणम् ।  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अपि च किम् इदं वेद-बाह्यत्वम्?   
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -335,11 +363,14 @@ But I don't see how the objector can reasonably infer the validity of Pañcarāt
 
 अपि च किमिदं वेदबाह्यत्वं  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यदि वेदान्यत्वं ततः +++(वेद-भिन्नत्वात्)+++ प्रत्यक्षादिभिर् अनैकान्तः ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -349,10 +380,10 @@ we have an occasional application to Perception etc.,
 which are also different from the Veda. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 यदि वेदान्यत्वं ततः प्रत्यक्षादिभिरनैकान्तः ।  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -364,6 +395,8 @@ which are also different from the Veda.
 
 इति,
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -390,11 +423,14 @@ Cf. Nyāyadarśana V. ii. 6: “अविशेषोक्ते हेतौ �
 अथ शब्दत्वे सतीति हेतुर्विशेष्यते ततो निग्रहस्थानम्,  
 यथाऽहुः निर्विशेषहेतुप्रयोगे पुनर्विशेषणोपादानं निग्रहः, इति,
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अनैकान्तिकश्च मन्वादिवाक्यैः ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -406,6 +442,7 @@ which also are language and different from the Veda,
 
 अनैकान्तिकश्च मन्वादिवाक्यैः ।  
 </details>
+</details>
 
 ### अ-वेद-मूलत्वान् न
 
@@ -416,6 +453,8 @@ which also are language and different from the Veda,
 अवेद-मूलतां मन्द  
 **मन्यसे** किन् नु तार्किक? ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -435,6 +474,7 @@ The term ‘Tārkika’ need not necessarily refer to the logician here. Yāmuna
 अथैतद्दोषहानाय वेदबाह्यत्वशब्दतः ।  
 अवेदमूलतां मन्द मन्यसे किन्नु तार्किक? ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -442,6 +482,8 @@ The term ‘Tārkika’ need not necessarily refer to the logician here. Yāmuna
 "शब्दत्वे सत्य् अ-वेद-मूलत्वाद्" इति,  
 ततो वेदैर् अनैकान्त्यम्,   
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -454,16 +496,18 @@ But then there is an occasional application to the Veda itself,
 which does not derive from the Veda! 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 तेनायमर्थः शब्दत्वे सत्यवेदमूलत्वादिति, ततो वेदैरनैकान्त्यम्, 
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अथवा अ-वेदत्वे सति शब्दत्वे सति अ-वेद-मूलत्वाद् इति हेतुः,
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -473,10 +517,10 @@ When the ground is redefined as
 > in case of a language-statement but not a Vedic statement," 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 अथवा अवेदत्वे सति शब्दत्वे सति अवेदमूलत्वादिति हेतुः,
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -489,6 +533,8 @@ When the ground is redefined as
 अनैकान्त्यं **प्रसज्यते** ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 then again there would inevitably be an occasional application to statements of reliable persons  
@@ -497,12 +543,12 @@ and yet are valid, like
 "There are trees on the river-bank." 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 तथापि ।  
 सन्ति नद्यास्तटे वृक्षा इत्याद्याप्तोपदेशनैः ।  
 अवेदमूलैर्दुर्वारमनैकान्त्यं प्रसज्यते ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -513,6 +559,8 @@ and yet are valid, like
 
 अत्रापि "अजीर्णे मन्दम् अश्नीयाद्" इत्यादौ व्यभिचारिता ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -532,6 +580,7 @@ This line runs like a verse.
 
 अथ अवेदत्वे सति शब्दत्वे सति कार्यविषयत्वे सति अवेदमूलत्वं हेतुः, अत्रापि अजीर्णे मन्दमश्नीयादित्यादौ व्यभिचारिता ।  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -543,6 +592,8 @@ This line runs like a verse.
 ब्रह्मविषयाणामेव वचसां बाहुल्यात् ।  
 +++(अतः पक्षोऽसिद्धो भवति)+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -556,10 +607,10 @@ then this ground is partly impertinent, because Pancarātra Sastra does not deal
 since the great majority of its Statements concern Brahman.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 अथोक्तविशेषणविशिष्टत्वे धर्माधर्मविषयत्वेऽपि सत्यवेदमूलत्वादिति हेतुः, ततो भागासिद्धो हेतुः, न हि पञ्चरात्रशास्त्रं कृत्स्नं धर्माधर्मविषयम् ब्रह्मविषयाणामेव वचसां बाहुल्यात् ।  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -570,6 +621,8 @@ since the great majority of its Statements concern Brahman.
 भगवत्-प्रत्यक्षस्य धर्माधर्मादि-समस्त-वस्तु-गोचरस्य श्रुति-शत-प्रसिद्धत्वात्।  
 तच्-चैतद् अनन्तरम् एव वक्ष्यामः। 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -589,12 +642,15 @@ that the Perception of God encompasses all things related to dharma and adharma.
 
 अथ प्रमाणान्तरायोग्यार्थत्वे सतीति विशेषः तत्रापि सैवासिद्धिः, भगवत्प्रत्यक्षस्य धर्माधर्मादिसमस्तवस्तुगोचरस्य श्रुतिशतप्रसिद्धत्वात् तच्चैतदनन्तरमेव वक्ष्यामः  
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तद् अलम् अनेनाशिक्षिताक्षपाद-मतानाम् अ-प्रतिष्ठित-प्रतिभा-विजृम्भितेन ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -608,10 +664,10 @@ of those who have not made a study of Akṣapada's system.
 Akshapada - The founder of the school of logic.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 तदलमनेनाशिक्षिताक्षपादमतानामप्रतिष्ठितप्रतिभाविजृम्भितेन ।  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -621,16 +677,18 @@ Akshapada - The founder of the school of logic.
 अतो नानुमान-विरुद्धः पक्षः ।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 Other conceivable inferences will be presented; and refuted, later on.  
 We conclude therefore, that the proposition "Pañcarātra is authoritative," is not in conflict with Inference.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 संभाव्यमानान्यप्यनुमानान्तराणि परस्तादुपन्यस्य निरस्यन्ते अतो नानुमानविरुद्धः पक्षः ।  
+</details>
 </details>
 
 ### नागम-विरोधः
@@ -639,6 +697,8 @@ We conclude therefore, that the proposition "Pañcarātra is authoritative," is 
 नाप्य् आगम-विरुद्धः -  
 पञ्च-रात्र-शास्त्र-प्रामाण्य-प्रतिपादकस्य "इदम् महोपनिषदम्" इत्य्-आद्य्-आगम-शतस्य प्रदर्शयिष्यमाणत्वात् ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -658,6 +718,7 @@ Mahābhārata ( Critical edn., Poona ) XII. 326. 100a:
 
 नाप्यागमविरुद्धः पञ्चरात्रशास्त्रप्रामाण्यप्रतिपादकस्य इदम्महोपनिषदम् इत्याद्यागमशतस्य प्रदर्शयिष्यमाणत्वात् ।  
 </details>
+</details>
 
 ## न स्व-व्याघातादि
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -665,6 +726,8 @@ Mahābhārata ( Critical edn., Poona ) XII. 326. 100a:
 स्व-वचन+++(→विरोधः)+++--स्वाभ्युपगम+++(→विरोधः)+++--सर्व-लोक-प्रसिद्धि-विरोधाश्  
 **शब्द-विरोध**-प्रकारास् त्व् अनाशङ्कनीया एव, 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -675,10 +738,10 @@ contradiction with one's own thesis;
 or contradiction with universally accepted facts. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 स्ववचन-स्वाभ्युपगम-सर्वलोकप्रसिद्धिविरोधाश्शब्दविरोधप्रकारास्त्वनाशङ्कनीया एव, 
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -686,6 +749,8 @@ or contradiction with universally accepted facts.
 तथा हि न तावत् स्ववचनविरोधः,  
 स हि त्रेधा - उक्तिमात्रविरोधः, धर्मोक्तिविरोधः, धर्म्युक्तिविरोधश् चेति, 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -696,10 +761,10 @@ or utterance of property;
 and of utterance of substance. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 तथा हि न तावत् स्ववचनविरोधः, स हि त्रेधा उक्तिमात्रविरोधः, धर्मोक्तिविरोधः, धर्म्युक्तिविरोधश्चेति, 
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -709,6 +774,8 @@ and of utterance of substance.
 स्वार्थं व्याहन्ति -  
 यथा "यावज्-जीवम् अहं मौनी" इति,+++(5)+++  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -732,6 +799,7 @@ Cf. Ślokavārtika (I. i. 5) śls. 61b-62b:
 तत्र न तावदुक्तिमात्रविरुद्धोऽयं पक्षः,  
 न हि पञ्चरात्रशास्त्रं प्रमाणमिति प्रतिज्ञावचनं स्वार्थं व्याहन्ति यथा यावज्जीवमहं मौनी इति,  
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -742,6 +810,8 @@ Cf. Ślokavārtika (I. i. 5) śls. 61b-62b:
 सर्व-वाक्यानाम् इव मिथ्यात्व-वचनम्,+++(5)+++ 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 Secondly, there is no contradiction through utterance of property,  
@@ -750,10 +820,10 @@ for the authoritativeness predicated of Pañcarātra
 does not cancel the proposition. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 नापि धर्मोक्तिविरोधः, न हि प्रामाण्यं पञ्चरात्रोद्देशेन विधीयमानं पक्षं प्रतिक्षिपति सर्ववाक्यानामिव मिथ्यात्ववचनम्, 
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -764,6 +834,8 @@ does not cancel the proposition.
 न हि जननीत्वम् इव वन्ध्यात्वेन  
 पञ्च-रात्र-शास्त्रत्वं प्रामाण्येन विरुद्धम्, (प्. ३२)+++(5)+++ 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -785,6 +857,7 @@ Cf. ibid*: śl. 63:
 
 नापि धर्म्युक्तिविरोधः, सत्यपि धर्मिणि धर्मान्वयस्याऽविरुद्धत्वात्, न हि जननीत्वमिव वन्ध्यात्वेन पञ्चरात्रशास्त्रत्वं प्रामाण्येन विरुद्धम्, (प्. ३२) 
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -793,6 +866,8 @@ Cf. ibid*: śl. 63:
 तत्र श्रुत्य्-उक्त-धर्मि-विशेष-विरोधः -  
 +++(वेद-)+++विहित-हिंसानाम् इवाधर्मत्व-प्रतिज्ञाने +++(तत्-तत्-परिहारेण)+++ विवादाध्यासस्योपलक्षत्वात्,
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -819,6 +894,7 @@ So far the argument is not for validity but against invalidity.
 न हि विवादाध्यासितस्य प्रामाण्यप्रतिज्ञाने तत्र श्रुत्युक्तधर्मिविशेषविरोधः  
 विहितहिंसानामिवाधर्मत्वप्रतिज्ञाने विवादाध्यासस्योपलक्षत्वात्,
 </details>
+</details>
   
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -826,14 +902,16 @@ So far the argument is not for validity but against invalidity.
 तद् एवं प्रतिपन्नः पक्षः ।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 There is, therefore, no contradiction by language statement;  
 so that we conclude that the proposition is presentable. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 अतो वा नागमविरोधः, तदेवं प्रतिपन्नः पक्षः ।  
+</details>
 </details>

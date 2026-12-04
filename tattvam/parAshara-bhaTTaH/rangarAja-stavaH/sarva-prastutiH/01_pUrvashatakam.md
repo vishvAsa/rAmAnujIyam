@@ -3,6 +3,8 @@ title = "०१ पूर्वशतकम्"
 
 +++
 
+<details><summary>सर्वा अवतारिकाः</summary>
+
 <details><summary>शठकोपः (En) - अवतारिका</summary>
 
 [[P1]] ॥ श्रीः॥  
@@ -115,6 +117,7 @@ May Sri ParASara Bhatta, the son so recognized by Lord RanganAtha Himself (the s
 The author of this Taniyan is Nanjeeyar (1113-1208 C.E), who was a reputed VedAnthi, a very rich man and a great scholar in darsanams other than Sri VisishtAdhvaitham. Bhattar went on a trip to Melkote at the request of AchArya Ramanuja and won the Vedanthin in debates to establish the superiority of VisishtAdhvaitham over all Para mathams. The debate lasted for nine days at the end of which the Vedanthin (MaadhvAchAr) accepted his defeat and became a sishyar of Bhattar. He joined Bhattar at Srirangam, took SanyAsa Aasramam and was the sampradhAya (Darsana) pravarthakar after Bhattar attained Parama Padam.
 
 Nanjeeyar wrote commentaries for ThiruvAimozhi (9,000 padi), Sri Sooktham and SaraNAgathi gadhyam. [[P8]] srirangam Azhwan
+</details>
 </details>
 
 <details><summary>विस्तारः (द्रष्टुं नोद्यम्)</summary>

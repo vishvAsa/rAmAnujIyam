@@ -12,6 +12,8 @@ title = "१५ जीव-जन्मोक्तिः"
 इति **हास्यम्** इदम् महत् ॥  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 49\. Furthermore, that a doctrine destitute of all logic  
@@ -20,13 +22,13 @@ which is rejected by Revelation and Tradition,
 should be Truth is a highly ludicrous contention.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 किञ्च -  
 
 श्रुतिस्मृतिप्रतिक्षिप्तजीवजन्मादिगोचरम् ।  
 न्यायहीनं वचस्तथ्यमिति हास्यमिदम्महत् ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -43,6 +45,8 @@ should be Truth is a highly ludicrous contention.
 
 इति ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -80,6 +84,7 @@ Cf. Bhagavadgītā II. 14:
 
 इति ।  
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -90,6 +95,8 @@ Cf. Bhagavadgītā II. 14:
 इति ।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 OBJECTION.  
@@ -98,10 +105,10 @@ but all that this statement says is that the soul is not destroyed,
 not that it is not born. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 स्यादेतत् उच्छेदाभावमात्रप्रतिपादकमेतद्वचनं न जन्माभावमवगमयतीति ।  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -113,6 +120,8 @@ not that it is not born.
 **न** ह्य् अस्ति **संभवो** भावो  
 जातो नैव क्षरेद् इति ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -134,6 +143,7 @@ does not perish.
 अनुच्छेदाभिधानेन जन्माभावोऽवसीयते ।  
 न ह्यस्ति संभवो भावो जातो नैव क्षरेदिति ॥
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -145,6 +155,8 @@ does not perish.
 प्राक्-सृष्टि-कालाज् जीवानाम्  
 अ-भावो **ऽध्यवसीयते** ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -165,6 +177,7 @@ Chāndogya: VI. ii. 1: ‘सद् एव सोम्येदम् अग्
 सदेव सौम्येदमिति सदेकत्वावधारणात् ।  
 प्राक्सृष्टिकालाज्जीवानामभावोऽध्यवसीयते ।  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -173,6 +186,8 @@ Chāndogya: VI. ii. 1: ‘सद् एव सोम्येदम् अग्
 कथम् एतत् "सद् एवे"ति  
 तद्-एकत्वावधारणम् ।+++(5)+++  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -191,6 +206,7 @@ Chāndogya VI. ii. 1.
 यदि जीवाः पृथग्भूताः प्राक् सृष्टेः स्युः परात्मवत् ।  
 कथमेतत्सदेवेति तदेकत्वावधारणम् ।  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -199,6 +215,8 @@ Chāndogya VI. ii. 1.
 तत् सिसृक्षित-वाय्व्-अम्बु-  
 वियत्-प्रभृति-गोचरम् ॥  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -210,11 +228,11 @@ is with regard to the elements of wind, water and ether
 that were about to be created by sat.  
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 अत्रोच्यते सदेवेति यदेकत्वावधारणम् ।  
 तत्सिसृक्षितवाय्वम्बुवियत्प्रभृतिगोचरम् ॥  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -225,6 +243,8 @@ that were about to be created by sat.
 जननं **निरदेक्ष्यत** ॥+++(5)+++  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 Were the soul excluded by this statement of sat's solitariness,  
@@ -232,11 +252,11 @@ then the soul's origin would have been described in the sequel,
 just as the creation of ether is described.  
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 पर्युदासिष्यताऽनेन वचसा चेतनो यदि ।  
 गगनादेरिवास्यापि जननं निरदेक्ष्यत ॥  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -246,6 +266,8 @@ just as the creation of ether is described.
 तत्-तेजोऽसृजतेत्यादौ  
 जीवसर्गो हि न श्रुतः ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -264,6 +286,7 @@ Ibid: VI. ii. 3.
 न च निर्दिश्यते तेन न जीवो जनिमृच्छति ।  
 तत्तेजोऽसृजतेत्यादौ जीवसर्गो हि न श्रुतः ॥
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -271,6 +294,8 @@ Ibid: VI. ii. 3.
 > ननु च "यतो वा इमानि भूतानि" इत्य्-अत्र  
 > जीवानाम् एव जनन-जीवन-प्रायणाभिसंवेशनानि प्रतीयन्ते?  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -287,6 +312,7 @@ Taittirīya : III. i. 1: "यतो वा इमानि भूतानि �
 
 ननु च यतो वा इमानि भूतानि इत्यत्र जीवानामेव जननजीवनप्रायणाभिसंवेशनानि प्रतीयन्ते ।  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -295,6 +321,8 @@ Taittirīya : III. i. 1: "यतो वा इमानि भूतानि �
 **भ्रामयन्** सर्व-भूतानीत्य्-  
 एवम्-आदिषु दर्शनात् ॥  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -312,6 +340,7 @@ Bhagavadgītā: XVIII, 61b.
 तथा हि भूतशब्दोऽयं जीवानामभिधायकः ।  
 भ्रामयन् सर्वभूतानीत्येवमादिषु दर्शनात् ॥  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -320,6 +349,8 @@ Bhagavadgītā: XVIII, 61b.
 तेन **जायन्त** इत्य्-एतज्  
 **ज्ञायते** जीव-गोचरम् ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -333,11 +364,11 @@ Taitt Up. 3.1.1.
 The whole sentence includes tena jivanti, on which the present exegesis of bhuta is based. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 जीवन्तीति हि शब्दोऽयं जीवेष्वेवावकल्पते ।  
 तेन जायन्त इत्येतज् ज्ञायते जीवगोचरम् ॥
+</details>
 </details>
 
 
@@ -348,6 +379,8 @@ The whole sentence includes tena jivanti, on which the present exegesis of bhuta
 पदम् इदम् इतरस्मिंल् लक्षणा-वृत्ति तेषां  
 बहु-विध-परिणामो **गीयते जीवनञ्** च ॥  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -364,11 +397,11 @@ it is stated that they are variously modified and that they live.
 namely, that they are born (jātāri) and die (prayanti).
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 तदिदमनुपपन्नं भूतशब्दो विहायःपवनहुतभुगम्भोमेदिनीषु प्रसिद्धः ।  
 पदमिदमितरस्मिंल्लक्षणावृत्ति तेषां बहुविधपरिणामो गीयते जीवनञ्च ॥  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -379,6 +412,8 @@ namely, that they are born (jātāri) and die (prayanti).
 अपि **वदति** तदीयञ् जन्म देहानुबन्धि ॥  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 The verb "they live" describes a condition of being analogous to living.  
@@ -386,11 +421,11 @@ And if the word bhuta be used in the sense of individual soul,
 then too the statement declares that the soul is born only in the sense that its entrance into a body is a birth.  
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 प्रथममधिगता ये खादयो भूतशब्दात्तदनुगुणतयाऽर्थं वक्ति जीवन्ति शब्दः ।  
 यदि च भवति जीवे भूतशब्दस्तदानीमपि वदति तदीयञ्जन्म देहानुबन्धि ॥  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -401,6 +436,8 @@ then too the statement declares that the soul is born only in the sense that its
 गौर् जातो गच्छतीति वत् ॥  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 Therefore, when the word bhuta refers to the individual soul,  
@@ -409,11 +446,11 @@ just as it is said that the cow,
 once born walks about. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 अतो जीवपरत्त्वेऽपि भूतशब्दस्य युज्यते ।  
 जायन्त इति शब्दोऽयं गौर्ज्जातो गच्छतीति वत् ॥  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -423,6 +460,8 @@ once born walks about.
 जीवानुत्पत्ति-वादिन्यस्  
 तथा भगवतो वचः ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -442,12 +481,15 @@ Similarly, the word of the Lord:
 तथाजोह्येक इत्याद्याः श्रुतयोऽन्याश्च सन्ति नः ।  
 जीवानुत्पत्तिवादिन्यस्तथा भगवतोवचः ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > प्रकृतिं पुरुषञ्चैव  
 > विद्ध्य् अनादी उभाव् अपि । (Bh G. 18.61.)
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -463,12 +505,15 @@ Bhagavadgītā XIII. 19a.
 
 > प्रकृतिं पुरुषञ्चैव विद्ध्यनादी उभावपि ।
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > अजो नित्यश् शाश्वतोऽयं पुराणः ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -484,6 +529,7 @@ Ibid: II. 20c.
 
 अजो नित्यश्शाश्वतोऽयं पुराणः ।  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -491,6 +537,8 @@ Ibid: II. 20c.
 
 इत्यादि ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -507,6 +555,7 @@ Ibid: II. 20a.
 न जायते म्रियते वा कदाचित् ।  
 इत्यादि ।  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -518,6 +567,8 @@ Ibid: II. 20a.
 चिद्-रूपत्वात् परात्मवत् ॥  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 Finally there is the syllogism:  
@@ -526,11 +577,11 @@ for, while being substantial, it is bodiless,
 as it consists of spirit, like the Supreme Soul. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 न्यायश् च -  
 
 विवादाध्यासितो जीवो न जातु जनिमृच्छति ।  
 द्रव्यत्वे सत्यमूर्तत्वाच्चिद्रूपत्वात्परात्मवत् ॥  
+</details>
 </details>

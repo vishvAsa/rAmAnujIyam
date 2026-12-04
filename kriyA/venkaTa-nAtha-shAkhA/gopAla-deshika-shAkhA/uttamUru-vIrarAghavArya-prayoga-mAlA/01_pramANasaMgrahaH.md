@@ -143,11 +143,14 @@ title = "१ प्रमाणसंग्रहः"
 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मूलम्</summary>
 
 स्नात्वाऽवगाह्य विधिवत् स्नानवस्त्रमधस्त्यजेत् ।  
 तदेव विसृजेदूर्ध्वं कूपाद्युद्धृतवारिणा ॥  
 
+</details>
 </details>
 
 
@@ -159,11 +162,14 @@ title = "१ प्रमाणसंग्रहः"
 नोपर्य् आधस्त्यम् अम्बरम् ।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मूलम्</summary>
 
 (व्याघ्रपादः)
 
 नोत्तरीयमधः कुर्यात् नोपर्याधस्त्यमम्बरम् ।  
+</details>
 </details>
 
 
@@ -175,16 +181,18 @@ title = "१ प्रमाणसंग्रहः"
 सप्त कच्छाः प्रकीर्तिताः ॥  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 front, 2 sides, genital, 2 back-sides, back = 7
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 नह्येदग्रे पुरः कच्छा द्वयं पार्श्वे च गूहनम् ।  
 कटिपार्श्वद्वये पृष्ठे सप्त कच्छाः प्रकीर्तिताः ॥  
+</details>
 </details>
 
 
@@ -196,10 +204,13 @@ front, 2 sides, genital, 2 back-sides, back = 7
 वर्णिभिर् यतिभिस् तथा ॥ 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मूलम्</summary>
 
 पुरः कच्छा पुरो धार्या पश्चात् कच्छा तु पृष्ठतः ।  
 द्वे कच्छे तु सदा धार्ये वर्णिभिर्यतिभिस्तथा ॥ 
+</details>
 </details>
 
 

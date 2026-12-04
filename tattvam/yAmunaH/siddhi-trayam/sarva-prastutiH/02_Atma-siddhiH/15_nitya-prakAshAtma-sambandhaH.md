@@ -4,9 +4,12 @@ title = "१५ नित्य-प्रकाशात्म-सम्बन�
 
 
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विषयः</summary>
 
 Determination of the significance of the term 'prakāśa' and of the nature of its relation to the soul:-
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -15,6 +18,8 @@ Determination of the significance of the term 'prakāśa' and of the nature of i
 यो ऽस्य नित्यो ऽभ्युपेयेत स्वाभाविकश् च?  
 कश् चास्यात्मना सम्बन्धः? ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -26,10 +31,10 @@ What is meant by this illumination (*prakāśa*) which is said to be eternal and
 कः पुनरयं प्रकाशः, योऽस्य नित्योऽभ्युपेयेत स्वाभाविकश्च? कश्चास्यात्मना सम्बन्धः? ।
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 अथ प्रसङ्गात् **प्रकाश**-पदार्थं निर्णेतुं विमर्शम् उपक्षिपति **कः पुनर्** इति । नित्यस्यापि ज्ञानस्य प्रतिकर्म-व्यवस्थोपपादकत्वाच् चैतद्-विमर्शस्य प्रकृतोपयोगिता ।
+</details>
 </details>
 
 ## ज्ञानम् प्रकाशः?
@@ -39,6 +44,8 @@ What is meant by this illumination (*prakāśa*) which is said to be eternal and
 यदि ज्ञानम् एव;  
 सम्बन्धश् चाश्रयाश्रयित्वम्;
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -50,10 +57,10 @@ What is meant by this illumination (*prakāśa*) which is said to be eternal and
 यदि ज्ञानएव; सम्बन्धश्चाश्रयाश्रयित्वम्;
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 **यदी**ति । प्रकाशत इत्य् अत्र धात्व्-अर्थः प्रकाशो ज्ञानम् । आख्यातार्थश् चाश्रयत्वम् इति यदि कथ्यते इत्य् अर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -67,21 +74,22 @@ What is meant by this illumination (*prakāśa*) which is said to be eternal and
 इति ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 then (with regard to the aforesaid syllogism) in order to cite the invariable concomitance of the absence of the sadhya with the absence of the *hetu,* pots and the like must be cited as illustrative examples in the following way:--Whatever possesses a non-eternal illumination or an illumination depending upon something else is other than a knower; like pots, etc.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
 ततो हेत्वभावेन साध्याभावस्य व्याप्तिमुपदर्शयितुं निदर्शनतया घटाद्युपादातव्यम्यदनित्यप्रकाशमन्याधीनप्रकाशं वा तदप्रमातृ, यथा घटादीति ।
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 एतद् दूषयति **तत** इति ।
+</details>
 </details>
 
 
@@ -90,6 +98,8 @@ then (with regard to the aforesaid syllogism) in order to cite the invariable co
 तत्र च विशेष+++(→नित्य-ज्ञान)+++-निषेधस्य सामान्याभ्यनुज्ञाक्षेपकत्वाद्  
 आगन्तुकं ज्ञानं घटादाव् अनुमतम् आपद्येत ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -102,10 +112,10 @@ it would result in the admission that occasional knowledge resides in pots and t
 तत्र च विशेषनिषेधस्य सामान्याभ्यनुज्ञाक्षेपकत्वादागन्तुकं ज्ञानं घटादावनुमतमापद्येत ।
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 **तत्र चे**ति । व्यतिरेक्यु्-दाहरण-वाक्ये नित्य-प्रकाश-रूप-विशेष-निषेधस्य प्रकाश-सामान्याभ्युपगम-पर्यवसायित्वाच् च घटादाव् आगन्तुक-ज्ञान-वत्त्वम् अभ्युपगतं भवेद् इत्य् अर्थः । न चैवं सति तत्र हेत्व्-अभावो ऽज्ञातृत्वं न स्याद् इति वाच्यम् । अनात्मत्वस्यात्राज्ञातृत्व-पदेन विवक्षितत्वात् । प्रकाशाश्रयत्व-मात्रस्य तु साधनायोगः सिद्धत्वाद् इति च बोध्यम् ।
+</details>
 </details>
 
 ## विषयत्वम्?
@@ -115,6 +125,8 @@ it would result in the admission that occasional knowledge resides in pots and t
 विषय-विषयी-भाव एव सम्बन्धः सङ्गीयेत,  
 ततो नित्यवज्-ज्ञान-विषयत्वम् आत्मनः प्रसज्येत ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -126,10 +138,10 @@ In order to obviate this difficulty if it be said that the relation (in question
 अथ तन्माभूदिति विषयविषयिभाव एव सम्बन्धः सङ्गीयेत, ततो नित्यवज्ज्ञानविषयत्वमात्मनः प्रसत्येत ।
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 उक्त-दोष-परिहाराय प्रकारान्तरं शङ्कते **अथ तन् मा भू**द् इति । यदि ज्ञान-विषयत्वं प्रकाशमानत्वम् उच्यते इति यावत् । एतद् अपि दूषयति **तत** इति । नित्य-प्रकाश-वत्त्व-साधनेनात्मनः सार्वदिकं ज्ञान-विषयत्वं प्रसज्यते इत्य् अर्थः ।
+</details>
 </details>
 
 
@@ -139,6 +151,8 @@ In order to obviate this difficulty if it be said that the relation (in question
 +++(इन्द्रियादि-)+++साधन-विशेषायत्तत्वेन नियत इति  
 न +++(प्रकाश-)+++स्वाभाविकत्व-सम्भवः ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -152,13 +166,13 @@ consciousness cannot be an innate property of the soul.
 ज्ञानविषयीकारश्च साधनविशेषायत्तत्वेन नियत इति न स्वाभाविकत्वसम्भवः ।
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 इष्टम् एवेदम् इति चेत्  
 तत्राह **ज्ञाने**ति ।  
 ज्ञानस्य विषय-प्रकाशन-व्यापारो हि इन्द्रियादि-द्वारकः ।  
 अत इतरानपेक्षो नित्यश् च ज्ञान-विषय-भाव आत्मनः दुःसाध इत्य् अर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -168,6 +182,8 @@ consciousness cannot be an innate property of the soul.
 इति चेत्, न,  
 चेतनान्तर-विषयीकारे ऽपि तथा-भाव-दर्शनात् ।+++(4)+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -180,10 +196,10 @@ for even when some other soul is cognised, this dependence on certain causal fac
 अचेतनगोचर एव तथा नियम इति चेन्न, चेतनान्तरविषयीकारेऽपि तथाभावदर्शनात् ।
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 **तथा नियम** इति । करणम् अपेक्ष्यैव विषयीकरणम् इति नियम इत्य् अर्थः । **तथा भावे**ति । करण-व्यापार-सापेक्षत्व-दर्शनाद् इत्य् अर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -196,6 +212,8 @@ for even when some other soul is cognised, this dependence on certain causal fac
 इति वाच्यम् -
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 It cannot be said that this general law, namely, that all objects of consciousness depend on specific causal factors, applies only to cases other than oneself; 
@@ -206,16 +224,18 @@ It cannot be said that this general law, namely, that all objects of consciousne
 न चानात्मगोचर एव साधनसापेक्षत्वनियम इति वाच्यम् ।
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 **न चे**ति । स्वात्म-भिन्न-विषय एव विषयीकारस्य करणापेक्षत्वम् उच्यते इति न च वाच्यम् इत्य् अर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 आत्मनो ऽप्य् आनुमानिकागमिक--योग-ज्ञान-विषयी-कारे तत्-सापेक्षत्व-दर्शनात् ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -227,16 +247,18 @@ for even in regard to oneself, when it becomes the object of inferential knowled
 आत्मनोऽप्यानुमानिकागमिकयोगज्ञानविषयीकारे तत्सापेक्षत्वदर्शनात् ।
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 **आत्मनो ऽपीति** । स्वात्म-प्रकाशने ऽपि शब्द-लिङ्गादिक-करण-सापेक्षत्व-[[दर्शनात्नियमसङ्कोचो|दर्शनान् नियम-सङ्कोचो]] न करणीय इत्य् अर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 विरुद्धे च एकस्यैक-क्रियायां कर्म-कर्तृत्वे, सूच्य्-अग्रस्येवात्मनि वेध्य-वेधकत्वे ।+++(5)+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -248,10 +270,10 @@ Further, in respect of one and the same entity the character of being the object
 विरुद्धे चैकस्यैकक्रियायां कर्मकर्तृत्वे, सूच्यग्रस्येवात्मनिवेध्यवेधकत्वे ।
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 ननु स्वरूप-मात्र-विषयकं नित्य-ज्ञानं सिषाधयिषितम् । अस्य चात्म-विषयीकरणे न करणापेक्षेत्य् अत्राह **विरुद्धे** इति । स्वरूप-मात्रस्यैव कर्तृत्व-कर्मत्वयोर् उपगमो विरुद्धः ।
+</details>
 </details>
 
 
@@ -261,6 +283,8 @@ Further, in respect of one and the same entity the character of being the object
 प्रत्यग्-अर्थस्यौपदेशिकत्वम् आनुमानिकत्वं वा,  
 न स्वरूपतः ।+++(5)+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -272,10 +296,10 @@ Further, in respect of one and the same entity the character of being the object
 नित्यत्वनिरतिशयसूक्ष्मत्वव्यापित्वचित्स्वाभाव्यादिरूपेण प्रत्यगर्थस्यौपदेशिकत्वमानुमानिकत्वं वा, न स्वरूपतः ।
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 स्वरूप-मात्र-ज्ञाने आकार-भेदाद् अविरोध-समर्थनम् अपि न सम्भवतीत्य् आह **नित्यत्वे**त्य् आदि-वाक्य-द्वयेन ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -285,6 +309,8 @@ Further, in respect of one and the same entity the character of being the object
 +++(स-)+++पक्षस्येव शब्दादेर्  
 न स्वतः-सिद्धत्वम् ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -318,7 +344,6 @@ the self, like the counter examples, such as sabda, cannot be said to be self-es
 रूपभेदेन गम्यगमकत्वाङ्गीकारपक्षेऽपक्षस्येव शब्दादेर्न स्वतःसिद्धत्वम् ।
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 **रूपभेदेने**ति । यथा शब्द-शब्दस्य शब्द-शब्द-वाच्यत्वे ऽपि  
@@ -327,6 +352,7 @@ the self, like the counter examples, such as sabda, cannot be said to be self-es
 न स्वयम्-प्रकाशत्वम् अपक्षस्य शब्दस्य,  
 एवं ग्राह्य-ग्राहकतावच्छेदक-धर्म-भेदे पक्षीकृतस्यापि आत्मनो न स्व-प्रकाशत्वं सिध्येद् इत्य् अर्थः । एवं विमर्शकेन पक्ष-द्वयं दूषितम् ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -334,22 +360,30 @@ the self, like the counter examples, such as sabda, cannot be said to be self-es
 </details>
 
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मूलम्</summary>
 
 (इति ज्ञानाश्रयत्वविषयत्वयोः प्रकाशमानत्वरूपत्वे दोषानुकीर्तनम् ।)
 </details>
+</details>
 
 ## वस्तु-धर्मो ज्ञान-कारणम्?
 ### पूर्वपक्षो भाट्टः
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विषयः</summary>
 
 The contention that atma is the seat of prakasa inferred from prakatya-
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अथोच्येत — न प्रकाशो ज्ञानम् ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -361,10 +395,10 @@ As a third alternative, you might hold that illumination is not knowledge,
 अथोच्येत न प्रकाशो ज्ञानम् ।
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 अथ भाट्ट-प्रक्रियाम् अनुवदति **अथोच्येते**ति ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -372,6 +406,8 @@ As a third alternative, you might hold that illumination is not knowledge,
 अपि तु तन्-निमित्तश् चेतनेतर-सर्व-पदार्थ-साधारणो धर्मः +++(प्राकट्याख्यः)+++,  
 यद्-वशात् "प्रकाशत" इति प्रख्योपाख्ये प्रतायेते सर्व-पदार्थेष्व् अविशेषेण; आश्रयाश्रयित्व-लक्षणश् च सम्बन्धस् तेन +++(प्रकाशेन)+++ सह सर्व-भावानाम् ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -383,10 +419,10 @@ but a quality which is dependent upon knowledge and which is found alike in all 
 अपि तु तन्निमित्तश्चेतनेतरसर्वपदार्थसाधारणो धर्मः, यद्वशात्प्रकाशत इति प्रख्योपाख्येप्रतायेते सर्वपदार्थेष्वविशेषेण; आश्रयाश्रयित्वलक्षणश्च सम्बन्धस्तेन सह सर्वभावानाम् ।
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 प्राकट्यं प्रकाशः, आश्रयत्वं च सम्बन्धः । प्रकाशत इति प्रतीति-व्यवहारौ च प्राकट्याश्रयत्वार्थकाव् एव प्राचुर्येण प्रवर्तेते । ज्ञान-जन्यः प्रकाशश् च चेतना-चेतन-सर्व-पदार्थ-साधारणः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -396,6 +432,8 @@ but a quality which is dependent upon knowledge and which is found alike in all 
 
 इति ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -407,16 +445,19 @@ and that, on the strength of the aforesaid reasons themselves, it follows that s
 स च यथोदितसाधनबलादेव सांसिद्धिको नित्यश्चात्मन इति ।
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 स एव नित्यः स्वाभाविकश् चात्मनः साध्यतां ज्ञातृत्व-बलाद् इति शङ्का-ग्रन्थार्थः ।
 </details>
+</details>
 
 ### न ज्ञानातिरेकी प्रकाशः
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विषयः</summary>
 
 Refutation of that view:-
+</details>
 </details>
 
 
@@ -424,6 +465,8 @@ Refutation of that view:-
 
 पराकृतो ऽयं पक्षः ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -435,16 +478,18 @@ But this view has already been refuted.
 पराकृतोऽयं पक्षः ।
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 प्राभाकर-मुखेन निराकरोतीमं पक्षं **पराकृत** इति । ज्ञातता-व्यवहारस्य स्वप्रकाश-ज्ञानत एवोपपत्तेर् न ज्ञान-जन्ये ज्ञातताख्ये धर्मान्तरे प्रमाणं किम् अपीति पराकरण-प्रकारः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न ज्ञानातिरेकी प्रकाशो नाम ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -455,12 +500,15 @@ There is no prakasa distinct from knowledge.
 
 न ज्ञानातिरेकी प्रकाशो नाम ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यद् व्यवहारोपजननानुगुणं ज्ञानं,  
 तत् "प्रकाशत" इत्य् उच्यते ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -471,6 +519,7 @@ There is no prakasa distinct from knowledge.
 
 यद्व्यवहारोपजननानुगुणं ज्ञानं, तत्प्रकाशत इत्युच्यते ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -479,6 +528,8 @@ There is no prakasa distinct from knowledge.
 इति युक्तस्  
 त्रिष्व् अपि एक-रूपः "प्रकाशते"-व्यवहारः ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -490,10 +541,10 @@ Since there arises knowledge conducive to discussion concerning the object known
 ज्ञेयस्य ज्ञातुः स्वात्मनश्च व्यवहारानुगुणं ज्ञानमुदयत इति युक्तः त्रिष्वपि एकरूपः प्रकाशतेव्यवहारः ।
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 **त्रिष्व् अप्य् एके**ति । प्रकाशो ज्ञानम्, तद् अधीन-व्यवहारानुगुण्यं सम्बन्धः प्रकाशते इत्य् अत्राख्यातार्थ इति पक्ष एव ज्ञेय-ज्ञान-ज्ञातृषु एकार्थकता प्रकाशते-व्यवहारस्य घटते इत्य् अर्थः । त्रितय-व्यवहारानुगुण्यापादनं घटादि-ज्ञानस्य स्वभाव इति हार्दम् ।
+</details>
 </details>
 
 #### आश्रय-कल्पन-वैयर्थ्यम्
@@ -503,6 +554,8 @@ Since there arises knowledge conducive to discussion concerning the object known
 तद्-अवस्था तथा-भूत एव  
 पुनः किं चैतन्याश्रयणेन? ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -514,10 +567,10 @@ If the illumination were to be admitted as a separate entity (i.e. if it is dist
 तत्त्वान्तरप्रकाशाभ्युपगमेतात्स्वाभाव्ये झ्र् न ट च पुनः किं चैतन्याश्रयणेन? ।
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 ज्ञानातिरिक्तस्य प्रकाशस्य नित्यस्यात्मन्य् उपगमे तत्र ज्ञानं व्यर्थम् इति चाह **तत्त्वान्तरे**ति ।
+</details>
 </details>
 
 #### न चैतन्यम्
@@ -527,6 +580,8 @@ If the illumination were to be admitted as a separate entity (i.e. if it is dist
 घटादेर् अपि प्रकाशवत्तया चेतनत्व-प्रसङ्गात् ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 It cannot be said that consciousness is nothing but *prakāŝa*; for even objects, such as pots and like, would become conscious entities, inasmuch as they possess *prakāśa*.
@@ -535,6 +590,7 @@ It cannot be said that consciousness is nothing but *prakāŝa*; for even object
 <details><summary>मूलम्</summary>
 
 न च प्रकाश एव तदिति वाच्यम्, घटादेर्पि प्रकाशवत्तया चेतनत्वप्रसङ्गात् ।
+</details>
 </details>
 
 #### ज्ञानं हि चेतना
@@ -547,6 +603,8 @@ It cannot be said that consciousness is nothing but *prakāŝa*; for even object
 इति, +++(ज्ञाने=)+++ संविदीदानीं का वार्ता?
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 If it is said that (consciousness and prakāsa are different and that) *prakāśa* is that which is manifested to the soul when there is possession of knowledge, what about knowledge (samvit)?
@@ -557,18 +615,20 @@ If it is said that (consciousness and prakāsa are different and that) *prakāś
 यद्युच्येत्सति चेतनावत्त्वे पुंसः प्रकाशमानत्वमितिः संविदीदानीं का वार्ता? ।
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 स्व-विषयक-ज्ञाने सत्य् एवात्मनः प्रकाशमानतेति क्षेम-साधारण-प्रयोजकतोपगमान् नात्मनि चैतन्यस्य वैयर्थ्यम् इति शङ्कते **यद्य् उच्येते**ति ।
 
 आक्षिपति **संविद्** इति । संवित्-ज्ञानम् एव, न ज्ञानाश्रयः । तथा च चैतन्य-समवायित्वस्य प्रकाशमानता-प्रयोजकत्वे चैतन्ये तद्-अभावात् प्रकाशमानता न घटेतेति भावः ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 चेतनैव हि सा +++(संवित् ज्ञातृ-प्रकाशिनी)+++, न चेतयते ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -578,6 +638,7 @@ Indeed, samvit is itself consciousness; and it is not possessed of knowledge.
 <details><summary>मूलम्</summary>
 
 चेतनैव हि सा, न चेतयते ।
+</details>
 </details>
 
 ##### ज्ञान-चैतन्य-सम्बन्धः प्रकाशः?
@@ -591,6 +652,8 @@ Indeed, samvit is itself consciousness; and it is not possessed of knowledge.
 कस् तया सम्बन्धः, यस् तन्-निबन्धनम्?
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 If it be said that this quality (i.e. prakāśa). dependent upon the relation in question, may belong to knowledge,  
@@ -602,18 +665,20 @@ If it be said that this quality (i.e. prakāśa). dependent upon the relation in
 अथ संविदस्तत्सम्बन्धाधीनः स धर्म इति चेत्; कस्तया सम्बन्धः, यस्तन्निबन्धनम्? ।
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 > ननु चैतन्य-सम्बन्ध एव प्रकाश-हेतुर् उपेयते 
 
 इति चेत् तत्राह **कस् तये**ति । तया चेतनया । सम्बन्ध-विकल्पेन दूषणम् अत्र क्रियते ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 +++(चैतन्य-संविदोः)+++ नाश्रयाश्रयित्वम्; घटादेस् तद्-अभाव-प्रसङ्गात् ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -625,16 +690,18 @@ It cannot be that of being the container and the contained; for, then, pots and 
 नाश्रयाश्रयित्वम्; घटादेस्तदभावप्रसङ्गात् ।
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 चैतन्यवद् आत्म-समवेतत्वस्य चैतन्य-सम्बन्धत्वे घटादेर् अप्रकाशापत्तिः । तद् आह **घटादेर्** इति ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 +++(चैतन्य-संविदोः)+++ न विषय-विषयीभावः, तस्यैवानिरूपणात् ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -645,11 +712,14 @@ Nor can it be the relation of being the apprehending subject and the object appr
 
 न विषयविषयिभावः, तस्यैवानिरूपणात् ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अनिरूपणं च +++(न्याय-तत्त्व-)+++भ्रान्त्य्-अधिकरण-सिद्धान्तारम्भे संवित्-सिद्धौ चानुसन्धातव्यम् ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -665,12 +735,15 @@ The impossibility of such an analysis may be ascertained from that part of the *
 
 अनिरूपणं च भ्रान्त्यधिकरणसिद्धान्तारम्भे संवित्सिद्धौ चानुसन्धातव्यम् ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 +++(न विषय-विषयीभावो चैतन्य-संविदोः, अन्यथा)+++  
 +++(तद्-अविषयत्वाद्)+++ आत्मनस् स्वस्य चाप्रकाश-प्रसङ्गश् च ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -682,11 +755,11 @@ Moreover, (if the quality of being the apprehending subject (*visayitva*) was th
 आत्मनस्तस्य (/स्वस्य) चाप्रकाश प्रसङ्गश्च ।
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 चैतन्य-विषयत्वस्य तत्त्वे च चैतन्यस्यात्मनश् चाप्रकाशापत्तिः ।  
 तद् आह **आत्मन** इति । आत्मनः संविदः । तस्य पुंसः । प्रकाश-प्रयोजकस्य चैतन्य-विषयत्वस्याङ्गुल्यग्रेणेव स्वात्म-स्पर्शस्याशक्यत्वाच् चैतन्ये, कर्म-कर्तृत्व-विरोधाद् आत्मनि चासम्भव इति हार्दम् ।
+</details>
 </details>
 
 #### प्रकाश-वैरूप्यम्
@@ -700,6 +773,8 @@ Moreover, (if the quality of being the apprehending subject (*visayitva*) was th
 प्राग् एव प्रतिक्षिप्तः ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 The view that *siddhi* is nothing but being the seat of prakāśa which is dependent upon jñāna, and that it is with the aid of that *siddhi* that knowledge is inferred to exist has already been refuted.
@@ -710,7 +785,6 @@ The view that *siddhi* is nothing but being the seat of prakāśa which is depen
 ज्ञानाधीनप्रकाशआश्रयतैव सिद्धिः, तया चानुमेयं ज्ञानमिति पक्षः प्रागेव प्रतिक्षिप्तः ।
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 > ननु कर्म-कर्तृ-विरोधोपगमे  
@@ -720,6 +794,7 @@ The view that *siddhi* is nothing but being the seat of prakāśa which is depen
 
 इत्य्-अत्राह **ज्ञानाधीने**ति । ज्ञानानुमान-प्रतिक्षेपाच् च ज्ञानस्य ज्ञान-रूपतयैव प्रकाशते-व्यवहारो वाच्यः । तथा च प्राकट्येन ज्ञानज-धर्मेणार्थेषु , ज्ञान-रूपतया ज्ञाने, ज्ञानाश्रयतयैव चात्मनि प्रकाशते-व्यवहार इति त्रिष्व् अपि तस्यैकरूप्यासम्भव एतन्-मतम् इति स्थितम् ।
 </details>
+</details>
 
 ##### गुरु-मतेऽपि
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -728,11 +803,12 @@ The view that *siddhi* is nothing but being the seat of prakāśa which is depen
 +++(ज्ञेय-ज्ञान-ज्ञातृषु)+++ व्यवहारानुकूल्ये वैरूप्यम् अशक्य-परिहारम् ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विश्वास-टिप्पनी</summary>
 
 ऐकरूप्यं त्व् इष्यते नित्य-प्रकाशस्यात्र। 
 </details>
-
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -744,18 +820,21 @@ The view that *siddhi* is nothing but being the seat of prakāśa which is depen
 स्वप्रकाशसंविद्वादिनोऽपि व्यवहारानुकूल्ये वैरूप्यमशक्यपरिहारम् ।
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 एवं भाट्ट-मते ज्ञेय-ज्ञान-ज्ञातृषु प्रकाशते-व्यवहारस्यैकरूप्यासम्भवं गुरु-मुखेन प्रोच्य  
 गुरु-मते ऽपि त्रिषु व्यवहारानुगुण्ये ऐकरूप्यासम्भवं विमर्शक उद्भावयति **स्वप्रकाशे**ति ।  
 ज्ञान-विषयतया अर्थे, ज्ञान-रूपतया ज्ञाने, ज्ञानाश्रयतया चात्मनि व्यवहारानुगुण्यं वक्तव्यम् इति गुरु-मते ऽपि वैरूप्यम् अशक्य-परिहारम् इत्य् अर्थः ।
 </details>
+</details>
 
 ## वस्त्व्-अन्तर-प्रकाशने निसृतिः?
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विषयः</summary>
 
 Nyāya refution of the Prabhakara and Bhatta views and the contention that relation of jnana and its viṣaya is through sense contact.
+</details>
 </details>
 
 
@@ -767,6 +846,8 @@ Nyāya refution of the Prabhakara and Bhatta views and the contention that relat
 इत्य् अपि चिन्त्यम् ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 Again, how knowledge, which is inherent in the soul, could generate in the object, which is unrelated to it, a *prākāsā* or discussion is a matter for consideration.
@@ -777,10 +858,10 @@ Again, how knowledge, which is inherent in the soul, could generate in the objec
 आत्मनि समवेतं ज्ञानमसम्बन्धिन्यर्थे प्रकाशं व्यवहारं वा कथं प्रसुवीतेत्यपि चिन्त्यम् ।
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 [[दूषणन्तरमप्याह|दूषणान्तरम् अप्य् आह]] मत-द्वये **आत्मनी**ति ।
+</details>
 </details>
 
 ### न-करण-प्रत्यासत्तेः
@@ -792,6 +873,8 @@ Again, how knowledge, which is inherent in the soul, could generate in the objec
 इति मा वोचः ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 Do not say that it is generated by the proximity of the causes of knowledge. such as the senses and reasons (linga).
@@ -802,10 +885,10 @@ Do not say that it is generated by the proximity of the causes of knowledge. suc
 इन्द्रियलिङ्गादिस्वकारणप्रत्यासत्तिवशादिति मा वोचः ।
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 अत्र शङ्का **इन्द्रिये**ति । यद्-अर्थ-सम्बद्धेन्द्रिय-लिङ्गादिना यज् ज्ञानं जनितम्, तत् तस्मिन्न् अर्थे प्रकटतां व्यवहारानुगुण्यं वा निष्पादयतीति शङ्कार्थः ।
+</details>
 </details>
 
 #### करणानपेक्षतया
@@ -815,6 +898,8 @@ Do not say that it is generated by the proximity of the causes of knowledge. suc
 स्व-निमित्त-कारणम् अनुरुध्य  
 कार्यम् आरभते ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -826,16 +911,18 @@ Indeed, that which has already come to exist does not produce its effect by depe
 न खलु लब्धात्मकं कार्यं स्वनिमित्तकारणमनुरुध्य कार्यमारभते ।
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 प्रतिक्षिपति **न खलु लब्धे**ति । कार्यस्य स्वोत्पत्ताव् एव [[निमित्तकारणपेक्षा|निमित्त-कारणापेक्षा]] । न तु समुत्पन्नस्य स्व-कार्य-जनने ऽपि । अन्यथा [[कुलालसन्निधान एव|कुलाल-सन्निधाने एव]] घटेन जलस्याहरणम्, [[नान्यत्रेपि|नान्यत्रापि]] स्याद् इत्य् अर्थः । ज्ञानस्यैव स्व-कार्य-निष्पादने स्वनिमित्तापेक्षेत्य् आश्रयणे चेदम् अपि वैषम्यं प्रसज्यते इति भावः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 मा भूद् उदकाहरणादि घटादेः कुलालादि-समानाधिष्ठानम् ।+++(4)+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -847,16 +934,18 @@ Activities pertaining to the pot such as, fetching water-cannot be treated as ha
 मा भूदुदकाहरणादि घटादेः कुलालादिसमानाधिष्टानम् ।
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 [[कुलालादिसमानाधिष्ठानङ्कुलालादिसमानाधिकरणम्|कुलालादि-समानाधिष्ठानं कुलालादि-समानाधिकरणम्]] ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न च निमित्त-कारण-नाशे कार्य-नाशः ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -868,10 +957,10 @@ Further, when the efficient cause perishes, there is no destruction of the effec
 न च निमित्तकारणनाशे कार्यनाशः ।
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 वैषम्यान्तरम् अप्य् आह **न चे**ति । अन्यत्र निमित्त-नाशे कार्य-नाशस्यादर्शनात् [[अदर्शनात्ज्ञानस्य|अदर्शनाज् ज्ञानस्यैव]] निमित्त-नाशेन नाशाभ्युपगमेनापि वैषम्यं प्रसक्तं पक्ष-द्वये ऽपीत्य् अर्थः ।
+</details>
 </details>
 
 #### करणनाशे ज्ञान-नाशः
@@ -879,6 +968,8 @@ Further, when the efficient cause perishes, there is no destruction of the effec
 
 नश्यति च इन्द्रिय-सम्प्रयोगादि-नाशे रूपादि-ज्ञानम् ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -889,6 +980,7 @@ but here, when factors—such as, the contact of the senses-perish, knowledge of
 
 नश्यति चेन्द्रियसम्प्रयोगादिनाशे रूपादिज्ञानम् ।
 </details>
+</details>
 
 ### चैतन्येन्द्रिय-सृतिः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -897,6 +989,8 @@ but here, when factors—such as, the contact of the senses-perish, knowledge of
 तेन तेन अर्थेन सन्निकृष्यते,  
 हस्तादिनेव त्वग्-इन्द्रियम् ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -913,10 +1007,10 @@ Therefore, it has to be said that consciousness proceeding outward along with th
 अत इन्द्रियेण सह चैतन्यमपि निस्सृत्य तेनतेनअर्थेन सन्निकृष्यते, हस्तादिनेव त्वगइन्द्रियम् ।
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 कं तर्हि प्रकाशस्य व्यवहारस्य वोपपत्तिः? तत्राह — अत इति । इन्द्रियादि-द्वारा प्रसृतस्य तेन सहार्थ-सन्निकृष्टस्य ज्ञानस्यार्थ-प्रकाशकस्य अर्थप्रकाशव्यवहार-जनकत्वं स्वीकार्यम् अनायत्येति हार्दम् । सिद्धान्तिनां पक्षो ऽयम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -925,6 +1019,8 @@ Therefore, it has to be said that consciousness proceeding outward along with th
 तद्-उपाधिकत्वात् तज्-ज्ञानस्य  
 युक्तं तद्-भावानुविधायित्वम् ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -936,16 +1032,18 @@ If that were so, since the knowledge of the respective objects is dependent upon
 तथा सति हि तदुपाधिकत्वात्तज्ज्ञानस्य युक्तं तद्भावअनुविधायित्वम् ।
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 तथा सतीति । इन्द्रियेण सह प्रवृत्त्यादि-मत्त्वे हि ज्ञानस्य तद्-अर्थ-सन्निकृष्टस्य तत्-प्रकाशकस्येन्द्रियार्थ-सन्निकर्षान्वय-व्यतिरेकानुविधाय्य् अन्वय-व्यतिरेकोपपत्तिरित्य् अर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अन्यथा उत्पन्नं ज्ञानम् इन्द्रियार्थ-सन्निकर्ष-निवृत्तौ किम् इति निवर्तते? ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -957,7 +1055,6 @@ Otherwise, why should the knowledge which has already arisen vanish when the con
 अन्यथोत्पन्नं ज्ञानमिन्द्रियार्थसन्निकर्षनिवृत्तौ किमिति निवर्तते? ।
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 **अन्यथे**ति । इन्द्रियादि-द्वारक-ज्ञानार्थ-सन्निकर्षस्यानुपगमे निमित्त-नाशस्य कार्य-नाशे ऽहेतुत्वाद् इन्द्रियार्थ-सन्निकर्षादि-निवृत्तौ ज्ञान-निवृत्तिर् न स्याद् इत्य् अर्थः ।
@@ -967,12 +1064,15 @@ Otherwise, why should the knowledge which has already arisen vanish when the con
 
 The Nyaya argument that with the disappearance of jnāna, prākatya disappears is untenable because with the disappearance of the efficient cause, the effect need not disappear.
 </details>
+</details>
 
 ### विषय-धर्म-प्रकाश-वादेऽपि
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ज्ञान-जन्य–+++(विषय→)+++अर्थ-धर्म+++(-भूत)+++-प्रकाश--वादिनो ऽपि समानो ऽयं दोषः ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -983,11 +1083,14 @@ The Nyaya argument that with the disappearance of jnāna, prākatya disappears i
 
 ज्ञानजन्यार्थधर्मप्रकाशवादिनोऽपि समानोऽयं दोषः ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 +++(प्रकाशस्य)+++ निमित्त-कारणं हि ज्ञानम् ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -998,12 +1101,15 @@ For knowledge is the efficient cause of prakāśa.
 
 निमित्तकारणं हि ज्ञानम् ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कुतस् तन्-निवृत्ताव् अर्थ-प्रकाशो निवर्तते?  
 कुतो वा यावत् तद्-भावम् अवतिष्ठते? ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -1014,13 +1120,17 @@ Then, why (it may be asked) should the *prakasa* of the objects disappear at the
 
 कुतस्तन्निवृत्तौ अर्थप्रकाशो निवर्तते? कुतो वा यावत्तद्भावमवतिष्ठते ? ।
 </details>
+</details>
 
 
 ### सङ्ख्यापेक्षा-नाशे न सङ्ख्या-नाशः
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विषयः</summary>
 
 That the disappearance of the nimitta kāraṇa need not necessarily lead to the disappearance of the effect is illustrated with the instance of twoness and the like.
+</details>
 </details>
 
 
@@ -1029,6 +1139,8 @@ That the disappearance of the nimitta kāraṇa need not necessarily lead to the
 न च सङ्ख्याादि-निदर्शनेनात्र प्रत्यवस्थानं युक्तम्;
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विश्वास-टिप्पनी</summary>
 
 > ज्ञान-निमित्त-नाशे ज्ञान-नाशः  
@@ -1036,7 +1148,6 @@ That the disappearance of the nimitta kāraṇa need not necessarily lead to the
 
 इत्य् अवस्थानम्।
 </details>
-
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -1065,6 +1176,7 @@ in the same way, when knowledge which is the efficient cause of prakăşa ceases
 
 इति शङ्कते **न चे**ति ।  
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1074,6 +1186,8 @@ in the same way, when knowledge which is the efficient cause of prakăşa ceases
 एक-सङ्ख्यैव सङ्ख्यात्वाद्  
 अन्याप्य् +++(सङ्ख्या)+++ आ-द्रव्य-भाविनी ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -1085,6 +1199,7 @@ in the same way, when knowledge which is the efficient cause of prakăşa ceases
 1.29 असिद्धत्वेन नाशस्य सङ्ख्याया बुद्धिनाशतः ।  
 एकसङ्ख्येव सङ्ख्यात्वादन्याऽप्याद्रव्यभाविनी ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1093,6 +1208,8 @@ in the same way, when knowledge which is the efficient cause of prakăşa ceases
 यावद्-आश्रय-सत्य् एव  
 सम्मता सर्व-वादिनाम् ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -1104,6 +1221,7 @@ in the same way, when knowledge which is the efficient cause of prakăşa ceases
 1.30 सर्वा ह्येकाश्रया सङ्ख्या नित्यानित्यार्थवर्तिनी ।  
 यावदाश्रयसत्येव संमता सर्ववादिनाम् ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1112,6 +1230,8 @@ in the same way, when knowledge which is the efficient cause of prakăşa ceases
 सापि सङ्ख्यात्व-सामान्ये  
 सति कस्मान् न तादृशी ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -1124,10 +1244,10 @@ in the same way, when knowledge which is the efficient cause of prakăşa ceases
 साऽपि सङ्ख्यात्वसामान्ये सति कस्मान्न तादृशी ॥
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 परिहरति **असिद्धत्वेने**ति । अपेक्षा-बुद्धि-नाशेन द्वित्वादि-नाशस्यासिद्धत्वेन न निमित्त-नाशेन कार्य-नाशे द्वित्वादेर् नाशस्य निदर्शनत्वं सम्भवतीत्यर्थः । **एके**ति । यावद्-आश्रय-भावित्वाद् एकत्वस्येव द्वित्वादेः सङ्ख्यात्वान् नापेक्षा-बुद्धि-नाशान् नाश इत्य् अर्थः । असिद्धत्वम् एतेनोपपादितं भवति । फलितो ऽत्र प्रयोगः — द्वित्वादिर् यावद्-आश्रय-सती सङ्ख्यात्वाद् एकत्ववद् इति ॥२९ ॥३० ॥३१ ॥
+</details>
 </details>
 
 #### एकत्वं सङ्ख्या
@@ -1137,6 +1257,8 @@ in the same way, when knowledge which is the efficient cause of prakăşa ceases
 स्वरूपानतिरेकात् ।  
 अतः साधन-विकलम् उदाहरणम् ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -1152,12 +1274,15 @@ An objection may be taken to this argument:-Since number 1 is not a number at al
 
 ननु नैकत्वं सङ्ख्या; स्वरूपानतिरेकात् । अतः साधनविकलमुदाहरणम् ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 मैवम् । सङ्ख्यैव सा;  
 द्रव्यान्तरे ऽप्य् अनुवृत्तेः ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -1167,6 +1292,7 @@ An objection may be taken to this argument:-Since number 1 is not a number at al
 <details><summary>मूलम्</summary>
 
 मैवम् । सङ्ख्यैव सा; द्रव्यान्तरेऽप्यनुवृत्तेः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1180,6 +1306,8 @@ An objection may be taken to this argument:-Since number 1 is not a number at al
 इति सर्व-द्रव्य-साधारण्यम् एकत्वस्य न स्यात् ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 If No. 1 were identical with the very being of the pot or anything else, then, unity cannot be common to all objects, as is suggested in the expressions, *one* pot, *one* cloth and so on.
@@ -1190,10 +1318,10 @@ If No. 1 were identical with the very being of the pot or anything else, then, u
 यदि घटादेः स्वरूपमेवैकत्वम्, ततो घट एकः, पट एक इति सर्वद्रव्यसाधारण्यमेकत्वस्य न स्यात् ।
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 दृष्टान्ते [[हेत्वासिद्धिं|हेत्व्-असिद्धिं]] शङ्कते **ननु नैकत्वम्** इति । परिहरति **मैवम्** इति । **यदी**ति । तत्तद्-व्यक्ति-स्वरूपस्यैवैक-प्रतीति-व्यवहार-नियामकत्वे घट एकः, पट एक इति इत्य्-आद्य्-अनुगत-प्रतीति-व्यवहारानुपपत्तिः । तत्तद्-व्यक्तित्वस्याननुगतत्वात् । एकत्व-सङ्ख्यायास् तथात्वे तु एकत्वेनानुगमाद् अनुगत-प्रतीत्य्-आद्य्-उपपत्तिर् इति भावः । तार्किक-प्रक्रिययेदम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1202,6 +1330,8 @@ If No. 1 were identical with the very being of the pot or anything else, then, u
 सामानाधिकरण्यं घटः पट इति ।  
 अस्ति तु तद् एकत्वस्य ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -1213,10 +1343,10 @@ Indeed, there is no equation of the being of the pot *(ghaṭasvarupa*) with tha
 नहि घटस्वरूपस्य पटस्वरूपेण सम्भवति सामानाधिकरण्यं घटः पट इति । अस्ति तु तदेकत्वस्य ।
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 दृष्टान्ते हेत्व्-असिद्धिं शङ्कते ऽ **ननु नैकत्व** ऽम् इति । परिहरति ऽ **मैव** ऽम् इति । ऽ **यदी** ऽति । तत्तद्-व्यक्ति-स्वरूपस्यैवैक-प्रतीति-व्यवहार-नियामकत्वे घट एकः, पट एक इति इत्य्-आद्य्-अनुगत-प्रतीति-व्यवहारानुपपत्तिः । तत्तद्-व्यक्तित्वस्याननुगतत्वात् । एकत्व-सङ्ख्यायास् तथात्वे तु एकत्वेनानुगमाद् अनुगत-प्रतीत्य्-आद्य्-उपपत्तिर् इति भावः । तार्किक-प्रक्रिययेदम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1229,6 +1359,8 @@ Indeed, there is no equation of the being of the pot *(ghaṭasvarupa*) with tha
 सामानाधिकरण्य-धीः ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 1.32 Being contradictory to other members, unity, like No. 2, must necessarily be a number. In fact, there is no knowledge equating unity with number 2 in the form 'Unity is No. 2.'
@@ -1240,7 +1372,6 @@ Indeed, there is no equation of the being of the pot *(ghaṭasvarupa*) with tha
 एकं द्वाविति न ह्यस्ति सामानाधिकरण्यधीः ॥
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 स्वरूपत्वे बाधकम् उक्त्वैकत्वस्य सङ्ख्यात्वे साधकम् अप्य् आह **सङ्ख्यैकता** ऽति ।  
@@ -1251,11 +1382,15 @@ Indeed, there is no equation of the being of the pot *(ghaṭasvarupa*) with tha
 अत्रेदं बोध्यम् —  
 उद्देश्यतावच्छेदकावच्छिन्न-पर्याप्तेर् द्वित्वादि-सम्बन्धतया भानाद् एकत्वावच्छिन्न-पर्याप्तेश् च द्वित्वादि-सम्बन्धत्वाभावेन न एकं द्वाव् इति प्रयोगः । एकं द्वित्ववद् इति तु स्यान् नाम, अत्र द्वित्व-समवायस्यैव स्वरूप-सम्बन्धेन भानात्, तस्य चैकस्मिन्न् अप्य् अबाधात् । सङ्ख्यान्तर-विरुद्धत्वं च सङ्ख्यान्तर-पर्याप्त्य्-अवच्छेदकावच्छिन्न-पर्याप्तिक-वृत्तिकत्वाभाव-लक्षणम् इति । द्वित्वादेर् यावद्-आश्रय-भावित्वानुमाने दृष्टान्ते साधन-वैकल्यं परहृतम् एतावता ॥ ३२ ॥
 </details>
+</details>
 
 #### यावद्-द्रव्य-भाविता
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विषयः</summary>
 
 Untenability of the argument that numbers commencing from 2 do not last as long as objects last
+</details>
 </details>
 
 
@@ -1271,6 +1406,8 @@ Untenability of the argument that numbers commencing from 2 do not last as long 
 नानात्वे ऽनैकान्तिकत्वात् ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 It may be contended that, like contact (*samyoga*), the numbers commencing from 2 do not last as long as the objects exist, because while they exist in many objects, they are qualities. But such a contention is liable to be charged with anekanta *dosa* in the light of the instance of 'diversity.'
@@ -1280,12 +1417,15 @@ It may be contended that, like contact (*samyoga*), the numbers commencing from 
 
 यत्तु अनेकद्रव्यवृत्तित्वे सति गुणत्वात्संयोगवदयावद्द्रव्यभाविनीद्वित्वादिसङ्ख्येति, तन्ननात्वेऽनैकान्तिकम ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न हि सतोर् अपि घट-पटयोस्  
 तन्-नानात्वं नश्यति ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -1301,6 +1441,7 @@ For as long as the pot and the cloth exist, diversity will never vanish.[^115_18
 
 न हि सतोर्पि घटपटयोस्तन्नानात्वं नश्यति ।
 </details>
+</details>
 
 #### सङ्ख्या–नानात्व-भेदः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1308,6 +1449,8 @@ For as long as the pot and the cloth exist, diversity will never vanish.[^115_18
 न च तद् +++(नानात्वं)+++ द्वित्व-सङ्ख्यैव ।  
 त्रयाणां तद्-अभाव-प्रसङ्गात् ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -1319,12 +1462,15 @@ For (if they were identical) in respect of any three objects there would be the 
 
 न च तत्द्वित्वसङ्ख्यैव । त्रयाणां तदभावप्रसङ्गात् ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न च तद्-एकत्वाभाव-मात्रम् ।  
 +++(शून्यस्य=)+++तुच्छस्यापि नानात्वापत्तेः ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -1335,13 +1481,17 @@ Nor can it be said that diversity is merely the absence of unity. (Hence, the su
 
 न च तदेकत्वाभावमात्रम् । तुच्छस्यापि नानात्वापत्तेः ।
 </details>
+</details>
 
 
 #### प्रकाश-कादाचित्कता
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विषयः</summary>
 
 Cognition of duality and the like is not constant, since it depends on desire to enumerate.
+</details>
 </details>
 
 
@@ -1351,6 +1501,8 @@ Cognition of duality and the like is not constant, since it depends on desire to
 +++(बुध्→)+++बुभुत्सोपरमाच् चापि  
 सत्या+++(ः)+++ एवानवग्रहः ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -1363,18 +1515,21 @@ Cognition of duality and the like is not constant, since it depends on desire to
 बुभुत्सोपरमाच्चापि सत्या एवानवग्रहः ॥
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 सत्-प्रतिपक्षम् आशङ्कतेऽ **यत्त्वनेके**ऽति । परिहरतिऽ **तदि**ऽति । नानात्वम् बहुत्वम् । तस्य च व्यासज्य-वृत्तित्वाद् द्वित्वादिवद् गुणत्वम् एव । न तु भेद-रूपत्वम् । भेदस्याव्यासज्य-वृत्तित्वाद् इति भावः ।
 
 ननु यावद्-आश्रयम् सत्त्वे आश्रयोपलम्भ-काले नियमत एकत्वस्येव द्वित्वादेर् उपलम्भः प्रसज्यते इति चेत् तत्राहऽ **आपेक्षिकत्वा**ऽद् इति । सम्बन्ध्य्-अन्तर-ग्रह-सापेक्ष-ग्रहस्य द्वित्वादेः प्रतियोगिनः सम्बन्ध्य्-अन्तरस्याग्रहणात्, ग्रहणे वा द्वित्वादि-बुभुत्साया अपेक्षा-बुद्धेस् च तद्-बोधे सहकारिण्या विरहेण न सदा ग्रह इति भावः । एवं च निमित्त-नाश-नाश्यत्वस्य न निदर्शनी-भवितुमल्लम् द्वित्वाद अत्य्-उक्तम् भवति । वस्तुतो ऽपेक्षा-बुद्धि-विशेषातिरिक्तम् द्वित्वादिकम् एवाप्रामाणिकम् इति तन्-नाशाधीन-तन्-नाशस्य न तरां प्रसक्तिर् इति बोध्यम् ॥ ३३ ॥
 </details>
+</details>
 
 ### सन्निकर्षतो हि प्रकाशः
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विषयः</summary>
 
 Consciousness illumines objects through contact with them:-
+</details>
 </details>
 
 
@@ -1382,6 +1537,8 @@ Consciousness illumines objects through contact with them:-
 
 अतश् चैतन्यस्यैवेन्द्रिय-द्वारार्थ-सन्निकर्ष एव तद्-भावानुविधानोपपत्तिः ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -1392,11 +1549,14 @@ Therefore, it is only on the admission that consciousness proceeds by way of the
 
 अतश्चैतन्यस्यैवेन्द्रियद्वाराऽर्थसन्निकर्ष एव तद्भावानुविधानोपपत्तिः ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अन्यच् च, अर्थस्य प्रकाशकं हि ज्ञानं भवताम् ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -1408,10 +1568,10 @@ Indeed, on your view, consciousness is the entity which manifests the object.
 अन्यच्च, अर्थस्य प्रकाशकं हि ज्ञानं भवताम् ।
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 ज्ञानस्यार्थ-सन्निकर्षानुपगमे बाधकम् उक्त्वा अर्थ-सन्निकर्षे साधकम् चाहऽ **अन्यच्च** इति ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1419,6 +1579,8 @@ Indeed, on your view, consciousness is the entity which manifests the object.
 सर्वं च प्रकाशकं  
 प्रकाश्य-वस्तु-सन्निकृष्टम् एव प्रकाशकं दृष्टं दीप-प्रभादि ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -1429,11 +1591,14 @@ All manifesting entities, such as, the light issuing from the lamp are found to 
 
 सर्वं च प्रकाशकं प्रकाश्यवस्तुसन्निकृष्टमेव प्रकाशकं दृष्टं दीपप्रभादि ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अतस् तद् अपि तथेति युक्तम् आश्रयितुम् ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -1444,6 +1609,7 @@ Therefore, it is right to admit that consciousness also is of such a nature (i.e
 
 अतस्तदपि तथेति युक्तमाश्रयितुम् ।
 </details>
+</details>
 
 ### अमूर्तस्य क्रिया
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1452,6 +1618,8 @@ Therefore, it is right to admit that consciousness also is of such a nature (i.e
 केयं मूर्तिर् नाम,  
 यद्-विरहिणः क्रिया-ऽयोगः ?
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -1463,22 +1631,27 @@ If it be objected that a formless object like ether cannot be endowed with activ
 व्योमवदमूर्तस्य न क्रियावत्त्वमिति चेत्, केयं मूर्तिर्नाम ? यद्विरहिणः क्रियायोगः ।
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 ज्ञानस्य वहिः-प्रसरणे ऽमूर्तत्व-विरोधम् आशङ्कतेऽ **व्योमवद्** इति । मूर्तत्व-विकल्पेनैनाम् शङ्काम् निरस्यतिऽ **केयम्** इत्यादिना ।
 </details>
+</details>
 
 #### क्वचित्कता
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विषयः</summary>
 
 Jnana is of limited nature.
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यदि पारिभाषिकी - +++(मूर्तत्वं नाम)+++ द्रव्यत्वे सति क्वाचित्कतेति,
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -1489,11 +1662,14 @@ If the reply is that it is a technical term standing for that which, while being
 
 यदि पारिभाषिकी द्रव्यत्वे सति क्वाचित्कतेति ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इष्यत एव सा चैतन्ये ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -1504,12 +1680,15 @@ the attribution of such a form to consciousness is acceptable to us.
 
 इष्यत एव सा चैतन्ये ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न हि तत् सर्व-गतं द्रव्यम्,  
 तथा सति युगपत्-सर्वार्थ-सिद्धि-प्रसङ्गात् ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -1521,10 +1700,10 @@ In fact, consciousness is not an all-pervasive substance. If it were so (i. e. a
 न हि तत्सर्वगतं द्रव्यम्, तथासति युगपत्सर्वअर्थसिद्धिप्रसङ्गात् ।
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 **न हि तद्** इति । बन्ध-दशायाम् ज्ञानस्याविभुत्वम् एवेति भावः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1534,6 +1713,8 @@ In fact, consciousness is not an all-pervasive substance. If it were so (i. e. a
 तद्-अर्थाभिमुखम्,  
 न तद् इन्द्रियान्तरम् अधितिष्ठति ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -1545,16 +1726,18 @@ But, on the view that it pervades a limited area, when it is in contact with one
 क्वाचित्कत्वे तु तद्धि यदैकदैकेन्द्रियेण सम्प्रयुक्तं तदर्थाभिमुखम्, न तदेन्द्रियान्तरमधितिष्ठति ।
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 ऽ **न तद्** इति । एकेन्द्रियाधिष्ठान-काले इन्द्रियान्तर-सम्पृक्तम् सत् तत् न प्रवर्तयति तद्-अर्थ-सन्निकर्षायेत्य्-अर्थः । एवं च अविभु-द्रव्यत्व-लक्षण-मूर्तत्वस्य ज्ञाने सत्त्वाद् अमूर्तत्वम् असिद्धम् इति भावः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अत एव हि युगपज् ज्ञानानुत्पत्तिः ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -1565,6 +1748,7 @@ That is why different kinds of sensory knowledge do not originate simultaneously
 
 अत एव हि युगपज्ज्ञानानुत्पत्तिः ।
 </details>
+</details>
 
 ##### वेगः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1572,6 +1756,8 @@ That is why different kinds of sensory knowledge do not originate simultaneously
 निरतिशय-वेगं च तत्,  
 युगपद् इवातिशीघ्रम् अनेकेन्द्रियाधिष्ठान-दर्शनात् ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -1587,11 +1773,14 @@ That is why different kinds of sensory knowledge do not originate simultaneously
 
 निरतिशयवेगं च तत्, युगपदिवातिशीघ्रमनेकेन्द्रियाधिष्ठानदर्शनात् ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अतो यथोदितम् अमूर्तत्वम् असिद्धम् ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -1602,11 +1791,15 @@ Therefore, it is to be concluded that the character of possessing a form, in the
 
 अतो यथोदितममूर्तत्वमसिद्धम् ।
 </details>
+</details>
 
 #### अस्पर्शवत्तायाम् अपि
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विषयः</summary>
 
 Fallacious to consider what is devoid of touch asūmtari?? (unlimited)
+</details>
 </details>
 
 
@@ -1618,6 +1811,8 @@ Fallacious to consider what is devoid of touch asūmtari?? (unlimited)
 इति चेत्; शब्देनानैकान्तः +++(वक्ष्यमाण-रीत्या)+++।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 If it is urged that form *(murti*) is the quality of possessing touch, and that consciousness, being devoid of such a form, cannot possess any activity, (the reply is) this argument is liable to be charged with anekānta *doșa*, in view of the instance of sound *(sabda*).
@@ -1628,10 +1823,10 @@ If it is urged that form *(murti*) is the quality of possessing touch, and that 
 स्पर्शवत्ता मूर्तिः, तद्वितरहान्निष्क्रियत्वमिति चेत्; शब्देनानैकान्तः ।
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 स्पर्शवत्त्वम् मूर्तत्वम् इति पक्षे दोषम् आहऽ **शब्देन** इति । यस्यास्पर्शत्वम् तस्याक्रियत्वम् इति नियमो ऽसिद्धः । शब्दस्यामूर्तस्यापि क्रिया-वत्त्वात् । तथा च अस्पर्शस्यापि ज्ञानस्य प्रसरणादौ नानुपपत्तिर् इति भावः । अनैकान्त्य-प्रदर्शनम् शब्दे तस्य द्रव्यत्व-मतेन ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1642,11 +1837,12 @@ If it is urged that form *(murti*) is the quality of possessing touch, and that 
 स्पर्श-विहीनो ऽपि ।+++(4)+++
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विश्वास-टिप्पनी</summary>
 
 स्पर्श-विहीनो न शब्द इत्य् आधुनिक-विज्ञानम्। 
 </details>
-
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -1657,12 +1853,15 @@ For the sound emanating from the conch, the mouth and the like, though Devoid of
 
 स खलु शङ्खमुखादेर्दवीयसोऽपि देशात्नोदनविशेषेण लोष्टादिर्इव यावद्वेगं प्रतिष्ठते स्पर्शविहीनोऽपि ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स्पर्श-रहितस्यापि मन-इन्द्रियस्य क्रियावत्त्वं  
 पदार्थ+++(→वैशेषिक)+++-वाक्यार्थ+++(→मीमांसा)+++-विदाम् उभयेषाम् अपि सम्मतम् एव ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -1674,16 +1873,19 @@ The fact that manas, though devoid of touch, is endowed with activity is admitte
 स्पर्शरहितस्यापि मनैन्द्रियस्य क्रियावत्त्वं पदार्थवाक्यार्थविदामुभयेषामपि सम्मतमेव ।
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 तस्य द्रव्यत्वे विमत्याम् अपि सम्प्रतिपन्न-स्थलान्तरे तद् दर्शयत्ऽ **स्पर्श** इति । यद्वा ननु शब्दस्याश्रय-द्वारैव गतिर् वाच्या । शब्दाश्रयस् च वायुः स्पर्शवान् इति न निरुक्त-नियमे क्षतिर् इति चेत् तत्राहऽ **स्पर्श** इति । पदार्थ-विदः काणादाः, वाक्यार्थ-विदो जैमिनीयाः । उभयेषामपि सम्मतम् मनसो निः-स्पर्शस्यापि क्रिया-वत्त्वम् इत्य्-अर्थः ।
 </details>
+</details>
 
 ### भूत-भविष्यद्-विषयता
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विषयः</summary>
 
 Objects, past and future, could come into contact with consciousness:-
+</details>
 </details>
 
 
@@ -1695,6 +1897,8 @@ Objects, past and future, could come into contact with consciousness:-
 कथं वा विषय-भावः, प्रकाशमानत्वम्, सङ्ख्यादि-योगो वा तयोः?  
 यस् तत्र निर्वाहः, स एवात्रास्तु ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -1712,10 +1916,10 @@ How (it may be asked) can objects, past and future, which are non-existent, come
 कथंअतीतानागतयोरसतोश्चैतन्येन सम्प्रयोग इति चेत्, कथं वा विषयभावः, प्रकाशमानत्वम्, सङ्ख्यादियोगो वा तयोः ? यस्तत्र निर्वाहः, स एवात्रास्तु ।
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 अर्थ-सन्नकर्षेण ज्ञानस्यार्थ-प्रकाशकत्वे ऽतीतेनानागतेन वा ऽर्थेन सन्निकर्षायोगाद् ज्ञानन तद्-तद्-अर्थ-प्रकाश-व्यवहारौ न घटेते इति शङ्कतेऽ **कथमतीते** इति । प्रतिबन्दीम् आहऽ **कथं वा** इति । अतीतानागतयोर् वर्तमान-ज्ञान-विषयत्वम् वैशेषिक-मते, वर्तमान-ज्ञानाधीन-प्रकाशाख्य-धर्म-समवायित्वम् भाट्ट-मते, मत-द्वये ऽपि द्वित्वादि-सङ्ख्या च वर्तमानापेक्षा-बुद्धि-जन्या तयोः कथम् घटते इत्य्-अर्थः । उत्तर-तौल्यम् स्फोरयतिऽ **यस्-तत्र** इति । ज्ञान-विषयत्वे ज्ञानाधीन-धर्म-भाक्त्वे वा ज्ञानाधीने वर्तमानत्वम् अर्थस्य नापेक्षितम् इति इत्य् अकामेनापि स्वीकार्यम् । अस्माभिर् अपि ज्ञान-सन्निकर्षस् तथैवोपपाद्यते इति भावः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1724,6 +1928,8 @@ How (it may be asked) can objects, past and future, which are non-existent, come
 ताव् अप्य् अद्यापि विद्येते इति  
 तेन रूपेण बोध-सन्निकर्षे का ऽनुपपत्तिः?+++(4)+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -1740,10 +1946,10 @@ How (it may be asked) can objects, past and future, which are non-existent, come
 अपि चातीततयानागततया च तावप्यद्यापि विद्येते इति तेन रूपेण बोधसन्निकर्षे कानुपपत्तिः ?
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 वस्तुतः सिद्धान्ते ध्वंस-प्रागभाव-भाव-लक्षणावस्थान्तरेण तयोर अपि ज्ञान-काले सत्त्वाद् ज्ञान-सन्निकर्ष उपपद्यत एव इत्य् आहऽ **अपि चे** इति । कानुपपत्तिर् इत्य् अत्र क्वचित् का नामानुपपत्तिर् इति पाठः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1753,6 +1959,8 @@ How (it may be asked) can objects, past and future, which are non-existent, come
 तथा दवीयसि काले सता कल्पाद्य्-अन्त-वर्तिना स्वयम्-भुवादिनेति  
 नालोकं किञ्चित् । +++(4)+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -1770,10 +1978,10 @@ Just as the eye comes into contact with the Dhruva and Simsumàra[^118_190] mand
 किञ्च, यथा दवीयसि देशे सता ध्रुवशिंशुमारादिना दृक्तु सन्निकृष्यते, तथा दवीयसि काले सता कल्पाद्यन्तवर्तिना स्वयम्भुवादिनेति नालोकं किञ्चित् ।
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 नन्व् एवम् अपि तत्-तत्-कालस्य ज्ञानेन ग्रहणम् न स्याद् अद्यतनेन, तस्येदानीम् अभावाद् इत्य् अत्राहऽ **किञ्च** इति । ज्ञानास्याति-वेगितया तत्-तत्-काल-सन्निकर्षेण तत्-तद्-ग्रहणम् उपपन्नम् इत्य्-अर्थः । व्यवहित-काल-सन्निकर्षे ज्ञानस्य निदर्शनम् व्यवहित-देश-सन्निकर्षो ऽतिवेगिनो नायन-तेजसः । दूरत्वे ऽपि बुद्ध्या सन्निकर्षो घटत इत्य्-उक्तम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1783,6 +1991,8 @@ Just as the eye comes into contact with the Dhruva and Simsumàra[^118_190] mand
 बुद्ध्या प्रकाशमानत्वाद्  
 बुद्धि-बोद्धृ-स्वरूपवत् ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -1795,16 +2005,19 @@ Just as the eye comes into contact with the Dhruva and Simsumàra[^118_190] mand
 बुद्ध्या प्रकाशमानत्वाद्बुद्धिबोद्धृस्वरूपवत् ॥
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 इदानीम् बुद्ध्य्-अपेक्षादूरत्वम् एव नेत्य् आहऽ **नातीते** इति । बुद्ध्य्-अदूरत्वम् एव बुद्धि-सन्निकर्षो बोध्य-बोध-बोद्धृ-साधारण इति तु सिद्धान्तः ॥ ३४ ॥
 </details>
+</details>
 
 ### अन्तरालाग्रहणोपपत्तिः
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विषयः</summary>
 
 The non-apprehension of intervening space explained.
+</details>
 </details>
 
 
@@ -1814,21 +2027,22 @@ The non-apprehension of intervening space explained.
 ऽलात+++(=उल्मुक)+++-चक्र-गत-क्रम-वद् देश-भेद-संयोग-विभागाग्रहणाभिमानवत् ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 [[P119]] Moreover, (against the possible objection that if consciousness can get into contact with objects far removed from us by vast stretches of space and time, it must be in contact with those of intervening space and time, it may be replied that) as consciousness moves with extreme rapidity, the false impression arises that there is no awareness of (objects existing in) the intervening space and time; just as the false belief arises, namely, that there is no apprehension of the contact (of the point of light) with different points in space or its separation therefrom -a contact and separation which proceeds in a definite sequence and which resides in the circle traced by the fire-brand (*alatacakra)*.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
 एवं च चैतन्यस्य निरतिशयवेगितयान्तरालदेशकालग्रहणाभिमानोऽलातचक्रगतक्रमवद्देशभेदसंयोगविभागअग्रहणाभिमानवत् ।
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 नन्व् एवम् अपि व्यवहित-देश-काल-सन्निकर्षस्य मध्यवर्ति-देश-काल-सन्निकर्ष-नान्तरीयकतया मध्यवर्तिनाम् अपि ग्रहणं स्याद् इति प्रसङ्गम् इष्टत्वेन परिहरति ऽ **एवं चे** ऽति ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1838,21 +2052,22 @@ The non-apprehension of intervening space explained.
 तद्-गोचरेणैव सन्निकृष्यते;  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 Besides, consciousness, proceeding outward having come into association with that form of the different senses, reasons *(hetu*) and impressions (samskāras) which is invariably related to their respective objects, gets into contact with those objects only which are respectively related to these (i.e., the senses, etc.); 
 </details>
-
 
 <details><summary>मूलम्</summary>
 
 अपि चेन्द्रियलिङ्गसंस्कारादेर्यदअर्थप्रतिनियतं रूपम्, तैनैवोपश्लिष्य निस्सरच्चैतन्यमपि तद्गोचरेणैव सन्निकृष्यते ; 
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 नन्व् एवम् अपि चक्षुषा प्रसृतस्य ज्ञानस्य रसादिभिर् अपि सति सन्निकर्षे तेन रूपस्यैव प्रकाशनं न तु रसादेर् इति व्यवस्था कथम् इत्य् अत्राह ऽ **अपि चे** ऽति । [[रूपम्यदर्थ|रूपम् यद्-अर्थ]] एव व्यवस्थितं बोध-जनन-सामर्थ्यम् । [[तेनतदर्थ|तेन तद्-अर्थ]]-प्रतिनियत-रूपेणेन्द्रियादिना । तद्-गोचरेणैव तत्ताद्-इन्द्रियादि-योग्यार्थेनैव । एवं च चाक्षुष-ज्ञानस्य न रसादिना सन्निकर्ष इति भावः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1861,6 +2076,8 @@ Besides, consciousness, proceeding outward having come into association with tha
 सामान्य-विशेषात्मके वस्तुनि सामान्यांशेनैव सम्बध्यते,  
 यथा वा विधिः प्राप्तांश-परिहारेणाप्राप्तांशम् एव भावनायाः स्पृशति ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -1877,10 +2094,10 @@ just as the significatory potency of words, such as the cow is related only to t
 यथा गवादिपदशक्तिरेकबुद्धिसिद्धेऽपि सामान्यविशेषात्मके वस्तुनि सामान्यांशेनैव सम्बध्यते, यथा वा विधिः प्राप्तांशपरिहारेणाप्राप्तांशमेव भावनायाः स्पृशति ।
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 योग्यांशेनैव सम्बन्धे लौकिकं वैदिकं च निदर्शनं ऽ **यथे** ऽति ऽ **यथा वे** ऽति च । गवादि-पद-शक्तेस् तद्-व्यक्ति-लक्षण-विशेषेण सम्बन्धे तत्तत्-पदाद् व्यक्त्यन्तर-बोधो न स्यात् । सामान्यांशेन सम्बन्धे तु स्याद् इति गवादि-पद-सम्बन्ध-योग्यत्वं सामान्यस्यैव मतम् । विधेश् च प्राप्तार्थे ऽन्वयस्य निरर्थकत्वाद् अप्राप्तेनैवान्वय-योग्यता मता । तेन तेन च तत्तद्-अन्वय इष्यते यथा, एवं तत्तद्-ऐन्द्रियिकादि-ज्ञानस्य तत्तद्-इन्द्रियाद्य्-अर्थेनैव सम्बन्धो मन्तव्यः ; अन्यथान्ध-बधिरादि-विलोप-प्रसङ्गात्, अव्यवस्था-प्रसङ्गाच् चेति भावः । [[भावनान्ययिन्यप्राप्ते|भावनान्वयिन्य् अप्राप्ते]] साधनांश एव विधि-तात्पर्यम् इति मीमांसकाः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1888,6 +2105,8 @@ just as the significatory potency of words, such as the cow is related only to t
 अत इन्द्रियादि-द्वारेण चैतन्यं  
 तद्-अर्थाभिमुखं निर्गच्छतीति न्याय्यम् ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -1899,10 +2118,10 @@ Therefore, here it is legitimate to maintain that consciousness, proceeds throug
 अत इन्द्रियादिद्वारेण चैतन्यं तदअर्थाभिमुखं निर्गच्छतीति न्याय्यम् ।
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 तद्-अर्थाभिमुखम् एवैन्द्रिय-योग्यार्थ-प्रकाशनैक-तत्परम् । सम्बन्ध-मात्रं न सन्निकर्षः । किन्तु [[सम्बन्धविसेषः|सम्बन्ध-विशेषः]] । स च तत्तद्-इन्द्रिय-योग्यार्थेनैव [[तत्तदैन्द्रियिकज्ञनस्येति|तत्तद्-ऐन्द्रियिक-ज्ञानस्येति]] न चाक्षुषादिना रसादेः प्रकाश इति हार्दम् । चाक्षुष-आदि-ज्ञानस्य [[रसादिन|रसादिना]] सम्बन्ध एव नास्तीति तु कश्चन पक्षः । प्रागुक्त-पक्ष एव तु युक्तः ।
+</details>
 </details>
 
 ### शास्त्रोक्तिः
@@ -1915,6 +2134,8 @@ Therefore, here it is legitimate to maintain that consciousness, proceeds throug
 
 इति ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -1931,11 +2152,11 @@ To this effect the Adorable Kṛṣṇa says, "It (the manas) forcibly drags con
 यथाऽह भगवान्" तदस्य हरति प्रज्ञां वायुर्नावमिवाम्भसि " इति ।
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 इन्द्रियार्थाभिमुखतया ज्ञानस्य प्रसरणे श्रीमद्-गीता-वाक्यं प्रमाणयति ऽ **तदस्ये** ऽति । " **इन्द्रियाणां हि चरतां  
 यन्-मनो ऽनुविधीयते** " इति पूर्वार्धम् । आत्म-ग्रहण-प्रवृत्तं ज्ञानम् इन्द्रियार्थ-प्रवणं मन इन्द्रिय-द्वारा विषयाभिमुखं नयतीत्य् अर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1949,6 +2170,8 @@ To this effect the Adorable Kṛṣṇa says, "It (the manas) forcibly drags con
 
 इति ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -1965,16 +2188,19 @@ And Manu says, "From among the several senses even if one sense organ were to pr
 मनुश्च, " इन्द्रियाणां हि सर्वेषां यद्येकं क्षरतीन्द्रियम् । तेनास्य क्षरति प्रज्ञा दृतेः पादादिवोदकम् ॥ " इति ।
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 इन्द्रिय-द्वारा ज्ञानस्य प्रसरणे मनोर् वाक्यम् ऽ **इन्द्रियाणा** ऽम् इति । क्षरति बाह्य-विषयम् अभिसरति । तेनेन्द्रिय-द्वारेण [[चैतन्यमिपि|चैतन्यम् अपि]] निस्सरति चर्म-भस्त्रिका-च्छिद्र-द्वारेव जलम् इत्य् अर्थः ।
 </details>
+</details>
 
 ### नाधार-हानम्
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विषयः</summary>
 
 The objection that consciousness as a quality cannot leave its substrate and proceed elsewhere answered
+</details>
 </details>
 
 
@@ -1986,6 +2212,8 @@ The objection that consciousness as a quality cannot leave its substrate and pro
 तद् अयुक्तम्, प्रहाणानभ्युपगमात् ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 [[P120]] The objection raised-namely, how can consciousness, which is a quality, proceed elsewhere, leaving its substrate?-is hardly reasonable; for it has not been maintained that it leaves its substrate.
@@ -1995,6 +2223,7 @@ The objection that consciousness as a quality cannot leave its substrate and pro
 
 यत्तु गुणश्चैतन्यं गुणिनमपहाय कथमन्यतो यातीति ; तदयुक्तम्, प्रहाणानभ्युपगमात् ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2002,6 +2231,8 @@ The objection that consciousness as a quality cannot leave its substrate and pro
 इतस् ततश् चेतना  
 इन्द्रियादि-द्वारान् निश्चरति ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -2013,10 +2244,10 @@ Consciousness proceeds hither and thither by way of the senses without ever leav
 अप्रहायैवात्मानमितस्ततश्चेतना इन्द्रियादिद्वारान्निश्चरति ।
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 **ऽ अप्रहायैवे ऽ** ति । सङ्कोच-विकाश-शालिनो ज्ञानस्यात्म-धर्मस्यापरित्यज्यैवात्म-सम्बन्धं विकासावस्थया बाह्यार्थ-सम्बन्धो घटत इति यावत् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2024,6 +2255,8 @@ Consciousness proceeds hither and thither by way of the senses without ever leav
 विच्छिन्नायाश् च तस्याः सन्धानासम्भवः  
 शास्त्र एवोक्तः ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -2034,6 +2267,7 @@ That its reunion (with the self) would become impossible were it to lose contact
 
 विच्छिन्नायाश्च तस्याः सन्धानासम्भवः शास्र एवोक्तः ।
 </details>
+</details>
 
 #### गुण-निष्क्रम-सम्भवः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2042,6 +2276,8 @@ That its reunion (with the self) would become impossible were it to lose contact
 शब्द-गन्ध-सूर्यालोक-रत्न-प्रभादयो गति-मन्तो  
 धर्म्य्-अतिवर्तिनश् च ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -2053,16 +2289,18 @@ That its reunion (with the self) would become impossible were it to lose contact
 दृश्यन्ते च गुणा अपि शब्दगन्धसूर्यालोकरत्नप्रभादयो गतिमन्तो धर्म्यतिवर्तिनश्च ।
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 गुणस्याप्य् आश्रयाद् अन्यत्र गमने निदर्शनम् आह ऽ **दृश्यन्त** ऽ इति । [[धर्म्यतिवर्तित्वन्धर्मि|धर्म्यतिवर्तित्वं धर्मि]]-देशाधिक-देश-सम्बन्धित्वम् । गुणत्वं च अयुत-सिद्ध-प्रकारत्व-लक्षणं द्रव्याद्रव्य-साधारणम् अत्र वाच्यम्, शब्द-गन्धयोर् अद्रव्ययोर् आलोक-प्रभयोश् च द्रव्ययोर् गुणत्वेनोपादानात् । गुणस्य गतिमत्त्वादि तु आश्रयांश-द्वारा । न चैवं धर्म्यतिवर्तित्वम् असिद्धम् इति वाच्यम् । प्रसिद्ध-आश्रय-शङ्ख-पुष्पाद्य्-अतिवर्तित्वे तात्पर्यात् । ऽ **दूराद् गन्धो वाती** ऽ इति श्रुतिर् गन्धस्य गतिम् आह । [[गतिमत्त्वऽंशङ्खनादोऽयऽ मित्याद्युपलब्धेर्|गतिमत्त्वम् ऽ शङ्ख-नादो ऽयम् ऽ इत्यादि-उपलब्धेर्]] दूरे ऽपि ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अतिसूक्ष्मो दूर-गमन-धर्मा भौतिको हि शब्दः ।+++(4)+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -2074,16 +2312,19 @@ Indeed, sound (*sabda*) is exceedingly subtle and elemental, and has the quality
 अतिसूक्ष्मो दूरगमनधर्मा भौतिको हि शब्दः ।
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 नन्व् आकाश-गुणत्वाच् छब्दस्याश्रय-द्वारापि गतिर् नोपपद्यत इत्य् अत्राह ऽ **अतिसूक्ष्म** ऽ इति । भौतिकः भूत-जनितः । भेरी-दण्डाभिघात-आदिनोद्भूते वायौ शब्दो जायते । आश्रय-वाय्व्-अंश-विशरण-वशाच् च नाना-दिक्षु तस्यापि सम्बन्धो घटत इति भावः । अतिसूक्ष्मत्वाद् दूर-गन्तृत्वं वायोः । [[आश्रययिण्युपचरित|आश्रयिण्युपचरित]] इति बोध्यम् ।
 </details>
+</details>
 
 ##### शब्दः सर्वत्र?
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विषयः</summary>
 
 The Prabhakara view of sabda refuted-
+</details>
 </details>
 
 
@@ -2093,6 +2334,8 @@ The Prabhakara view of sabda refuted-
 व्यञ्जक-ध्वनि-वशेन  
 प्रादेशिक इव, गत्वर इव चोपलभ्यते । +++(4)+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -2104,10 +2347,10 @@ A possible objection is the following - sabda (sound) is all-pervasive, like eth
 ननु नभ इव विभुः शब्दो व्यञ्जकध्वनिवशेन प्रादेशिक इव गत्वर इव चोपलभ्यते ।
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 नन्व् आकाश-गुणस्य शब्दस्य विभुत्वाद् एव न गमनापेक्षा । यत्-कृते वायवीयत्वं कल्प्येत । व्यञ्जक-योगि-देश एवोपलम्भ-नियमाच् च न विभुत्वे ऽपि सर्वत्रोपलम्भ-प्रसङ्ग इति शङ्कते ऽ **ननु नभ** ऽ इति ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2116,6 +2359,8 @@ A possible objection is the following - sabda (sound) is all-pervasive, like eth
 शब्दस् सर्व-व्यापी  
 एक-द्रव्य-वर्तित्वे सत्य् आकाश-गुणत्वात्, तत्-परिमाणवत् ।+++(4)+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -2127,10 +2372,10 @@ And it may be put in syllogistic form thus-sabda is all-pervasive; for, like the
 तथाहिशब्दः सर्वव्यापी एकद्रव्यवर्तित्वे सत्याकाशगुणत्वात्तपरिमाणवत् ।
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 शब्दस्य विभुत्वं साधयति ऽ **शब्द** ऽ इति । घटाकाश-संयोगादौ व्यभिचार-वारणाय हेतौ विशेषण-दलम् । घटाद्य्-एकत्वादौ तद्-वारणाय विशेष्यम् ।
+</details>
 </details>
 
 ##### शब्दो वायवीयः
@@ -2138,6 +2383,8 @@ And it may be put in syllogistic form thus-sabda is all-pervasive; for, like the
 
 मैवम्, अ-तद्-गुणत्वात् ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -2149,10 +2396,10 @@ And it may be put in syllogistic form thus-sabda is all-pervasive; for, like the
 मैवम्, अतद्गुणत्वात् ।
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 एतद् दूषयति ऽ **मैव** ऽ म् इति । स्वरूपासिद्धिम् आह ऽ **अतद्गुणत्वा** ऽ दिति । आकाश-गुणत्वाभावाद् इत्य् अर्थः । नन्व् आकाश-गुणत्वं शब्दस्य शास्त्र-सिद्धं कथं प्रतिक्षिप्यत इति चेत्; उच्यते । आगमानुसारे आकाशस्यैव न विभुत्वम् इति न तरां तद्-गुणस्य विभुत्वम् । युक्त्या तु केवलया वायवीयत्वम् एव सेत्स्यति शब्दस्येति हार्दम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2160,6 +2407,8 @@ And it may be put in syllogistic form thus-sabda is all-pervasive; for, like the
 वायवीयः शब्दः,  
 तेन नियत-सहोत्पत्तिकत्वात्, तदीय-स्पर्शवत् ।+++(5)+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -2171,10 +2420,10 @@ It really belongs to the air in motion (*vāyu);* for, like touch (sparśa) whic
 वायवीयः शब्दः, तेन नियतसहोत्पत्तिकत्वात्, तदीयस्पर्शवत् ।
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 युक्तिम् एव आह ऽ **वायवीय** ऽ इति ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2183,6 +2432,8 @@ It really belongs to the air in motion (*vāyu);* for, like touch (sparśa) whic
 स तद्-गुण एव,  
 यथा तथाविधा रूपादयः ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -2193,11 +2444,14 @@ Any quality which invariably originates along with a given substance must necess
 
 यश्च येन द्रव्येण नियतसहोत्पत्तिर्गुणः स तद्गुण एव, यथा तथाविधा रूपादयः ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 नियत-सहोत्पत्तिश् च वायुना शब्दः ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -2208,12 +2462,15 @@ And sound invariably originates along with vayu,
 
 नियतसहोत्पत्तिश्च वायुना शब्दः ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 उभयोर् अपि  
 भेरी-दण्ड-वंश-दलनादि- संयोग-विभाग-जत्व-नियमात् ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -2224,6 +2481,7 @@ in as much as both invariably originate together from the contact of the drumsti
 
 उभयोरपि भेरीदण्डवंशदलनादिसंयोगविभागजत्वनियमात् ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2231,6 +2489,8 @@ in as much as both invariably originate together from the contact of the drumsti
 इन्द्रिय-ग्राह्यत्वे सति  
 गुणत्वात् गन्धादि-वत् ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -2242,16 +2502,19 @@ Besides, sabda does originate; for, like smell, it is grasped by the senses and 
 उत्पद्यते च शब्दः इन्द्रियग्राह्यत्वे सति गुणत्वात्गन्धादिवत् ।
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 विभुत्वं प्रतिक्षिप्य नित्यत्वम् अपि शब्दस्य प्रतिक्षिपति मीमांसकाभिमतम् ऽ **उत्पद्यते चे** ऽति । अनेन वायवीयत्वानुमाने शब्दस्य हेतु-विशेष्यांश-असिद्धिर् अपि परिहृता ।
 </details>
+</details>
 
 ##### शब्दः कृतकः
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विषयः</summary>
 
 The Prabhakara view that object is manifested without the relation of consciousness
+</details>
 </details>
 
 
@@ -2262,6 +2525,8 @@ The Prabhakara view that object is manifested without the relation of consciousn
 क्रियोत्तरम् एवोपलभ्यत्वात् संयोगादिवत् ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 [[P121]] Moreover, it is created by human activity: for, like conjunction and so on, it is apprehended only after such activity has taken place.
@@ -2271,12 +2536,15 @@ The Prabhakara view that object is manifested without the relation of consciousn
 
 कृतकश्च, क्रियोत्तरमेवोपलभ्यत्वात्संयोगादिवत् ।
 </details>
+</details>
 
 ###### न कारणानि व्यञ्जकानि
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न च +++(पूर्ववर्ति-शब्द→)++++अभिव्यञ्जकत्वं प्रयत्नादेः कल्प्यम्, गौरवात् ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -2288,10 +2556,10 @@ Nor can it be fancied that human effort and the like are merely aids to the mani
 न चाभिव्यञ्जकत्वं प्रयत्नादेः कल्प्यम्, गौरवात् ।
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 ननु तद्-उत्तर-काल-उपलभ्यत्वं तद्-व्यङ्ग्यत्वाद् अपि घटेतेत्य् अप्रयोजकत्वं हेतोर् इति शङ्कां प्रतिक्षिपति ऽ **न चे** ऽति । गौरवात् तद्-हेतुत्व-कल्पनातस् तद्-अभिव्यक्ति-हेतुत्व-कल्पनायां गौरवात् । विपक्षे गौरव-प्रसङ्गः स्व-पक्षस्यानुग्राहकस् तर्क इति हृदयम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2299,6 +2567,8 @@ Nor can it be fancied that human effort and the like are merely aids to the mani
 तत्-प्रतीति-कारणत्व-कल्पनाद् अपि  
 तत्-कारणत्व-कल्पनैव हि लघ्वी ।+++(5)+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -2309,6 +2579,7 @@ Indeed, rather than assuming that they are the cause of the manifestation of sou
 
 तत्प्रतीतिकारणत्वकल्पनादपि तत्कारणत्वकल्पनैव हि लघ्वी ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2316,6 +2587,8 @@ Indeed, rather than assuming that they are the cause of the manifestation of sou
 एक-देशावस्थितानेकेन्द्रिय-ग्राह्याणि युगपद् अभिव्यञ्जन्ति,  
 यथा प्रदीपो रूप-सङ्ख्या-परिमाणानि करकादींश् चैक-प्रदेश-वर्तिनः ।+++(4)+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -2327,16 +2600,18 @@ Whatever serves as a manifester reveals simultaneously everything which resides 
 अभिव्यञ्जकाश्च एकदेशावस्थितानेकेन्द्रियग्राह्यान्युगपदभिव्यञ्जन्ति, यथा प्रदीपो रूपसङ्ख्यापरिमाणानि करकादींश्चएकप्रदेशवर्तिनः ।
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 अभिव्यक्ति-पक्षे ऽनुपपत्तिम् अप्य् आह ऽ **अभिव्यञ्जकाश्चे** ऽति । उच्चारणस्य वर्ण-अभिव्यञ्जकत्वे युगपद् एव नाना-वर्ण-अभिव्यक्ति-प्रसङ्गः । अभिव्यञ्जकस्यैक-देश-स्थैकेन्द्रिय-ग्राह्य-सर्व-अभिव्यञ्जन-स्वाभाव्याद् इति भावः । वर्ण-अभिव्यञ्जक-पवने वैजात्य-परिकल्पने त्व् अतिगौरवम् व्यक्ति-हेतुत्व-कल्पनम्, व्यक्ति-व्यवस्थित्यै व्यञ्जकैर् वैजात्य-कल्पनं चेत्य् अपि बोध्यम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न चैवं +++(सर्व-शब्द-व्यञ्जकः)+++ ताल्व्-आदि-- संयोग-विभाग-जनित-पवन इति नासौ व्यञ्जकः ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -2347,6 +2622,7 @@ In as much as the air in motion produced by the conjunction and disjunction of t
 
 न चैवं ताल्वादिसंयोगविभागजनितपवन इति नासौ व्यञ्जकः ।
 </details>
+</details>
 
 ###### नित्यत्वे न श्रावणाश्रावण-हेतुः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2356,6 +2632,8 @@ In as much as the air in motion produced by the conjunction and disjunction of t
 +++(अश्रावणाः,)+++ श्रावणाश् चेत्य् अभिव्यक्ति-  
 नियमे नास्ति कारणम् ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -2368,10 +2646,10 @@ In as much as the air in motion produced by the conjunction and disjunction of t
 श्रावणाश्चेत्यभिव्यक्तिनियमे नास्ति कारणम् ॥
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 व्यञ्जकत्वे दोषम् एवोपपादयति सार्ध-श्लोकेन ऽ **नित्यत्वे** ऽति । नित्यत्व-वादिन इति षष्ठ्यन्तम् । मते इति शेषः । एकाश्रयकत्वम् एकेन्द्रिय-ग्राह्यत्वं च विशेषण-द्वयेव सूचितम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2381,6 +2659,8 @@ In as much as the air in motion produced by the conjunction and disjunction of t
 तद्+++(→सर्व-व्यङ्ग्यत्व)+++-अभावात् प्रयत्नोत्थ-  
 मारुतः कारणं ध्वनेः +++(न तु व्यञ्जकम्)+++॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -2394,7 +2674,6 @@ Since in the present case the manifester is not unitary, the *vayu* originating 
 तदभावात्प्रयत्नोत्थमारुतः कारणं ध्वनेः ॥
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 तथा चैकोच्चारेणे सर्व-व्यञ्जन-प्रसङ्गो व्यञ्जकत्व-पक्षे इति निगमयति **देशैक्ये** इति । **तदभावा**दिति ।  
@@ -2402,6 +2681,7 @@ Since in the present case the manifester is not unitary, the *vayu* originating 
 ध्वनेः वर्णस्योच्चारण-प्रयत्नोत्थितः कोष्ठ्य-मारुतस्  
 ताल्वादि-स्थाने ऽभिघातं प्राप्त उत्पादक एव  
 तस्य तस्य वर्णस्येत्य् अर्थः ।
+</details>
 </details>
 
 ###### नानात्वतः
@@ -2412,6 +2692,8 @@ Since in the present case the manifester is not unitary, the *vayu* originating 
 कृतस्य +++(पुनः-)+++कारणायोगाद्,  
 हेतु-पौष्कल्य-भेदतः ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -2424,11 +2706,11 @@ Since in the present case the manifester is not unitary, the *vayu* originating 
 कृतस्य कारणायोगाद्धेतुपौष्कल्यभेदतः ॥
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 व्यङ्ग्यत्वासम्भवाद्  
 उत्पाद्यत्व-पक्षे प्रसक्तं प्रत्युच्चारणं गकारादेर् भिन्नत्वम् अपि सम्मन्तव्यम् एवेत्याह **अत एवे**ति ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2438,6 +2720,8 @@ Since in the present case the manifester is not unitary, the *vayu* originating 
 गादि+++(-शब्द)+++-स्था युगपद् **भान्तो**  
 **न भिन्द्युः** स्वाश्रयान् कथम् ॥+++(4)+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -2450,7 +2734,6 @@ Since in the present case the manifester is not unitary, the *vayu* originating 
 गादिस्था युगपद्भान्तो न भिन्ध्युः स्वाश्रयान् कथम् ॥
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 विरुद्ध-धर्म-उपलम्भाद् अपि भेदं  
@@ -2460,6 +2743,7 @@ Since in the present case the manifester is not unitary, the *vayu* originating 
 व्यञ्जकत्वासम्भवाद् एव  
 व्यञ्जक-धर्मा व्यङ्ग्ये समारोप्यन्त इत्य् अपि दुर्वचम् इत्याशयः ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2468,6 +2752,8 @@ Since in the present case the manifester is not unitary, the *vayu* originating 
 प्रदीप+++(-सदृश-ज्वाला)+++-प्रत्यभिज्ञेव –  
 +++(पूर्वमेव)+++ ज्ञापिता भेद-हेतवः ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -2480,7 +2766,6 @@ even as the recognition of the flame (as self-identical is based on the similari
 1.39 स्थानैक्यायातसादृश्यात् प्रत्यभिज्ञाऽपि नैक्यतः ।  
 प्रदीपप्रत्यभिज्ञेव ज्ञापिता भेदहेतवः ॥
 </details>
-
 
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
@@ -2495,6 +2780,7 @@ even as the recognition of the flame (as self-identical is based on the similari
 आश्रयम् अन्तरा अन्यत्र गमने दृष्टान्तः सूर्य-आलोको मणि-प्रभा च ।  
 द्रव्य-रूपत्वाद् अन्यत्र गमनं सम्भवति । आश्रय-सम्बन्ध-अविच्छेदात् तद्-धर्मत्वं च सुस्थितम् इति प्रघट्टकार्थः ।
 </details>
+</details>
 
 ### सम्बन्धं विना व्यवहारानुगुण्यम्?
 #### प्रकाशश् चैतन्य-संयोगो न
@@ -2502,6 +2788,8 @@ even as the recognition of the flame (as self-identical is based on the similari
 
 नन्व् एवं चैतन्य-संयोगः, संयोग-जो वा कश्चित् प्रकाशः प्राप्तः ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -2513,16 +2801,18 @@ even as the recognition of the flame (as self-identical is based on the similari
 नन्वेवं चैतन्यसंयोगः, संयोगजो वा कश्चित्प्रकाशः प्राप्तः ।
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 एवम् अर्थ-सम्बन्धश् चैतन्यस्योक्तः । प्रकाशते-व्यवहारश् च चैतन्य-सम्बन्ध-प्रयुक्त इत्य् अभिप्रेतम् । अत्र प्राभाकरः शङ्कते ऽ **नन्वेव** ऽ म् इति । चैतन्य-संयोगस्य प्रकाशमानता-व्यवहार-नियामकत्वे चैतन्ये तद्-आश्रये तद्-आश्रये च तद्-व्यवहार-ानुपपत्तिः । चैतन्य-समवायस्य तथात्वे च चैतन्य-तद्-विषययोर् तद्-व्यवहार-ानुपपत्तिः । चैतन्य-सम्बन्ध-मात्रस्य तथात्वे च इन्द्रियादेर् अपि प्रकाश-प्रसङ्गः । अतो [[निमित्तविसेषादेव|निमित्त-विशेषाद् एव]] तत्तज्-ज्ञानस्य तत्तद्-अर्थ-व्यवहार-हेतुत्वं स्वभावतश् च स्व-स्वाश्रय-व्यवहार-हेतुत्वम् एष्टव्यम् इत्य् अनर्थकम् [[अनर्थकमर्तचैतन्य|अतश् चैतन्य]]-सम्बन्ध-कल्पनम् इति समुदिताशयः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 उभयम् अपि तन् न चैतन्ये सम्भवति,  भेदापेक्षत्वात् सम्बन्धस्य ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -2533,6 +2823,7 @@ But in regard to the manifestation of consciousness neither of these alternative
 
 उभयपि तन्न चैतन्ये सम्भवति, भेदापेक्षत्वात्सम्बन्धस्य ।
 </details>
+</details>
 
 #### नात्म-चैतन्य-संयोगः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2540,6 +2831,8 @@ But in regard to the manifestation of consciousness neither of these alternative
 आत्मनो ऽपि न चैतन्येन संयोगः,  
 तद्-धर्मित्वात् ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -2550,11 +2843,14 @@ This conjunction with consciousness cannot occur to the soul either; for the lat
 
 आत्मनोऽपि न चैतन्येन संयोगः, तद्धर्मित्वात् ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न हि धर्म-धर्मिणोः सम्बन्धः संयोगः ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -2565,12 +2861,15 @@ In fact, the relation between the attribute and its substrate is not the relatio
 
 न हि धर्मधर्मिणोः सम्बन्धः संयोगः ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 समवायो हि सः ;  
 अ-युत-सिद्ध-सम्बन्धत्वात् ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -2581,12 +2880,15 @@ but really, it is *samavaya* (inherence); for it is of the nature of the relatio
 
 समवायो हि सः ; अयुतसिद्धसम्बन्धत्वात् ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 संयोगस् तु पृथक्-सिद्धयोर् द्रव्ययोः क्रिया-निमित्ता प्राप्तिः,  
 अ-कार्य-कारणयोर् वा तयोर् +++(पृथक्-सिद्धयोर्)+++ निरन्तर-स्थितिः ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -2598,11 +2900,11 @@ but really, it is *samavaya* (inherence); for it is of the nature of the relatio
 संयोगस्तु पृथक्सिद्धयोर्द्रव्ययोः क्रियानिमित्ता प्राप्तिः, अकार्यकारणयोर्वा तयोर्निरन्तरस्थितिः ।
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 विभु-द्वयस्य संयोगो ऽस्तीति पक्षे क्रियाया अभावात् तत्र संयोगं प्रकारान्तरेण निर्वक्ति ऽ **अकार्ये** ऽति । अवयव-अवयवि-भिन्नयोर् द्रव्ययोर् अन्तरालाव्यवहित-स्थितिः संयोग इत्य् अर्थः । स च अविभौ क्रियया ।  
 विभ्वोस् तु स्वत एवेति भावः । अर्थ-सम्बन्धस्य निरासाद् एव तज्-जन्य-धर्मान्तर-प्रकाश-पक्षो निरस्तः ।
+</details>
 </details>
 
 #### शरीरादि-संयोगे किम्?
@@ -2613,6 +2915,8 @@ but really, it is *samavaya* (inherence); for it is of the nature of the relatio
 +++(न सर्वेऽपीमे प्रकाशन्तय् इति)+++।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 (In order to obviate this difficulty), if *prakāŝa* is taken either as one of these relations, namely, conjunction or inherence of consciousness with objects or any one of the other possible relations of consciousness to objects, then the defects of (such a definition) being too narrow (*avyāpti)* or too broad *(ativyāpti*) may be cited, according to the circumstance of each case, in respect of the knower, knowledge, the known, the body and the senses.
@@ -2622,6 +2926,7 @@ but really, it is *samavaya* (inherence); for it is of the nature of the relatio
 
 चैतन्यसंयोगसमवाययोरन्यतरस्य, सम्बन्धमात्रस्य वा प्रकाशत्वे ज्ञातृज्ञानज्ञेयशरीरेन्द्रियेष्वव्याप्त्यतिव्याप्ती यथायोगमादर्शयितव्ये ।
 </details>
+</details>
 
 
 #### न तत्त्वान्तरम्
@@ -2630,6 +2935,8 @@ but really, it is *samavaya* (inherence); for it is of the nature of the relatio
 तत्त्वान्तर+++(-रूप)+++-प्रकाशाभ्युपगमस् त्व् अनुपलब्धि-बाधितो  
 न दूषणान्तरं प्रयोजयति ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -2641,10 +2948,10 @@ The admission of prakasa as a separate entity, having been effectively discredit
 तत्त्वान्तरप्रकाशाभ्युपगमस्त्वनुपलब्धिबाधितो न दूषणान्तरं प्रयोजयति ।
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 धर्मान्तर-प्रकाशे ऽनुपलब्धि-बाधम् अप्य् आह ऽ **तत्त्वान्तरे** ऽति ।
+</details>
 </details>
 
 #### ज्ञानम् प्रकाशः
@@ -2653,6 +2960,8 @@ The admission of prakasa as a separate entity, having been effectively discredit
 अतो यद्-व्यवहारोदयानुगुणं ज्ञानम्,  
 तत् प्रकाशत इत्य् एवाभ्युपगमो युक्तः ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -2663,6 +2972,7 @@ Therefore, it is but proper to admit the following that entity concerning which 
 
 अतो यद्व्यवहारोदयानुगुणं ज्ञानम्, तत्प्रकाशत इत्येवाभ्युपगमो युक्तः ।
 </details>
+</details>
 
 #### प्रकाश-वैरूप्यं सङ्गतम्
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2671,6 +2981,8 @@ Therefore, it is but proper to admit the following that entity concerning which 
 इत्य् अपर्यनुयोज्यं निमित्त-वैरूप्यम् ।  
 न हि स्वभावाः पर्यनुयोगम् अर्हन्ति ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -2682,11 +2994,11 @@ As the tendency to initiate thought and discussion regarding all these three (i.
 त्रितयव्यवहारानुगुण्यं संविदस्तु स्वभाव इत्यपर्यनुयोज्यं निमित्तवैरूप्यम् । न हि स्वभावाः पर्यनुयोगमर्हन्ति ।
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 **अपर्यनुयोज्य**म् इति ।  
 स्वयम् एव स्वस्य व्यवहार-हेतुः, स्व-आश्रयस्य स्व-समवायात्, विषयस्य तु स्व-निमित्तानुसारता इति प्रयोजक-वैषम्यं न दूषणावहम् इत्य् अर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2696,6 +3008,8 @@ As the tendency to initiate thought and discussion regarding all these three (i.
 निमित्त-भेदानुसारेण व्यवहार-हेतुः संविद्  
 इति युक्तम् आश्रयितुम् ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -2711,21 +3025,28 @@ may be sought to be overcome by the suggestion that knowledge may, with the aid 
 
 एवं चेत्संयोगसमवायविरहिणोऽपि पदार्थस्य निमित्तभेदानुसारेण व्यवहारहेतुः संविदिति युक्तमाश्रयितुम् ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 (इति प्राभाकर-मते भाट्टस्यापि प्रत्यवस्थानम्)
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मूलम्</summary>
 
 (इति प्राभाकरमते भाट्टस्यापि प्रत्यवस्थानम्)
 </details>
+</details>
 
 ### स्व-निमित्त–स्व-कार्ययोर् असम्बन्धः
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विषयः</summary>
 
 The Prabhakarā view refuted
+</details>
 </details>
 
 
@@ -2739,6 +3060,8 @@ The Prabhakarā view refuted
 इति ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 (To this it is replied) it has already been shown (vide p. 104) that an entity does not enter on its own activities by depending on its efficient cause.
@@ -2749,10 +3072,10 @@ The Prabhakarā view refuted
 उच्यते । उक्तमत्र, न निमित्तकारणमनुरुध्य कार्यं स्वकार्यमारभत इति ।
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 गुरु-मते ऽप्युक्ते दोषम् आह विमर्शकः ऽ **उच्यते** ऽ इति । स्व-निमित्त-कारण-वत्य् एव देशे स्व-कार्य-जनकत्वम् अदृष्टम् अन्यत्रेति [[इन्द्रियसन्निकर्षवत्येवअर्थेज्ञानेन|इन्द्रिय-सन्निकर्ष-वत्य् एवार्थे ज्ञानेन]] व्यवहारो निष्पाद्यत इति न सम्यग्य् इति भावः ।
+</details>
 </details>
 
 ### व्यवहारानुगुण-संवित्त्वे
@@ -2762,6 +3085,8 @@ The Prabhakarā view refuted
 व्यवहारानुगुण-संवेदनत्वे ऽपि  
 +++(ज्ञातृ-ज्ञान-ज्ञेयेषु)+++ प्रकाश-पदार्थे प्रवृत्ति-निमित्त-भेदो दुष्परिहर एव -
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -2773,13 +3098,13 @@ If the term prakasa were to signify knowledge conducive to thought and discussio
 व्यवहारअनुगुणसंवेदनत्वेऽपि प्रकाशपदार्थे प्रवृत्तिनिमित्तभेदो दुष्परिहर एव ।
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 दूषणान्तरम् अप्य् आह ऽ **व्यवहारे** ऽति । ज्ञातृ-ज्ञेययोः स्व-व्यवहार-ानुगुण-ज्ञानकत्व-लक्षणः प्रकाशः ।  
 ज्ञानस्य तु स्व-व्यवहार-ानुगुण-ज्ञानत्व-लक्षणः स  
 इति त्रिष्व् अनुगतः प्रकाश-पदार्थो नास्त्य् अनुगत-व्यवहार-नियामक  
 इत्य् अर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2788,6 +3113,8 @@ If the term prakasa were to signify knowledge conducive to thought and discussio
 संविद्-अन्तराभावेन  
 तस्यां +++(संविदि)+++ तद्+++(→संवेदनान्तर)+++-अभाव-प्रसङ्गात् ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -2798,11 +3125,14 @@ If the expression vyavahāranuguṇa-samvedana is taken as a *bahuvrihi* compoun
 
 बहुव्रीहिसमासाश्रयणे संविदन्तराभावेन तस्यां तदभावप्रसङ्गात् ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 +++(व्यवहारानुगुणं संवेदनम् प्रकाश इति)+++ कर्म-धारयाश्रयणे ज्ञातृ-ज्ञेययोर् अ-संवेदनत्वेनाप्रकाश-प्रसङ्गः +++(ज्ञातृ-ज्ञेययोः)+++।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -2812,6 +3142,7 @@ If the expression is taken as a karmadhāraya compound (i.e., if it denotes the 
 <details><summary>मूलम्</summary>
 
 कर्मधारयाश्रयणे ज्ञातृज्ञेययोर्असंवेदनत्वेनाप्रकाशप्रसङ्गः ।
+</details>
 </details>
 
 #### विदितत्व-प्राग्-भावः
@@ -2823,6 +3154,8 @@ If the expression is taken as a karmadhāraya compound (i.e., if it denotes the 
 विदितत्व-प्रतीतिर् व्याहारश् च ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 And the character of being conducive to the starting of an action is to be ascertained from the action itself; but, prior to an action there is the knowledge (prakāsa) that the object concerning which there is activity is already cognised and that there is discussion concerning the same.
@@ -2833,16 +3166,19 @@ And the character of being conducive to the starting of an action is to be ascer
 व्यवहारोदयानुगुण्यं च व्यवहारतोऽवगन्तव्यम् । ततः प्रागेव च भवति विदितत्वप्रतीतिर्व्याहारश्च ।
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 ननु ज्ञानाधीनं व्यवहार-ानुगुण्यम् एवास्तु प्रकाशः । स च अनुगत इत्य् अत्राह ऽ **व्यवहारोदये** ऽति । व्यवहार-योग्यता-रूप-प्रकाशस्य व्यवहारत एवानुमेयतया व्यवहारात् पूर्वम् एव जायमानौ विदितत्व-प्रतीति-व्यवहाराव अनुपपन्नाव इत्य् अर्थः ।
 </details>
+</details>
 
 ## ज्ञानादूरता प्रकाशः
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विषयः</summary>
 
 The true significance of prakāša
+</details>
 </details>
 
 
@@ -2850,6 +3186,8 @@ The true significance of prakāša
 
 > यद्य् एवम्, कस्तर्हि प्रकाशते पदार्थः? ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -2861,16 +3199,18 @@ If so, what is the significance of the term *prakāṣate* (shines forth)?
 यद्येवम्, कस्तर्हि प्रकासतेपदार्थः ? ।
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 एवं विमर्शकेन प्रकाश-पदार्थ आक्षिप्ते तटस्थः शङ्कते ऽ **यद्येव** ऽ म् इति ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > न हि निरवद्यम् एक-रूपं ज्ञातृ-ज्ञेय-ज्ञानानुगतं तम् उपलभामहे ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -2882,10 +3222,10 @@ Indeed, we do not know of a *prakasa* which exists in common in the knower, the 
 न हि निरवद्यमेकरूपं ज्ञातृज्ञेयज्ञानानुगतं तमुपलभामहे ।
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 ऽ **न ही** ऽति । ज्ञान-सम्बन्ध-मात्रस्याप्रकाशमान-अर्थ-साधारण्यात् समवायादेश् चाननुगतत्वाद् अन्यूनानतिरिक्तः प्रकाशते-पदार्थो दुर्निरूप इत्य् अर्थः । प्रकाशते-पदार्थः प्रकाशते-पद-घटक-प्रकृति-प्रत्ययार्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2893,6 +3233,8 @@ Indeed, we do not know of a *prakasa* which exists in common in the knower, the 
 उच्यते ।  
 नूनं भवान् अश्रुत-पूर्वी प्रथमाधिकरणस्य न्याय-तत्त्वे ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -2904,10 +3246,10 @@ Indeed, we do not know of a *prakasa* which exists in common in the knower, the 
 उच्यते । नूनं भवानश्रुतपूर्वी प्रथमाधिकरणस्य न्यायतत्त्वे ।
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 सिद्धान्ती समाधत्ते ऽ **उच्यते** ऽ इत्यादिना । प्रथमाधिकरणस्येति शैषिक-षष्ठी । 
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2919,6 +3261,8 @@ Indeed, we do not know of a *prakasa* which exists in common in the knower, the 
 
 इति ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -2935,7 +3279,6 @@ Indeed, we do not know of a *prakasa* which exists in common in the knower, the 
 अभिहितं हि तत्रेदमनुभवे स्मृतिमुपपादयद्भिः,ऽअनुभवादूरत्वं स्मृतिनिमित्तऽम् इति ।
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 अनुभवे स्मृतिम् अनुभव-विषयिणीं स्मृतिम् ।  
@@ -2947,11 +3290,14 @@ Indeed, we do not know of a *prakasa* which exists in common in the knower, the 
 प्रकृतं किम् आयातं ?  
 तत्राह
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एतद् उक्तं भवति — "संविद्-अदूरत्वं प्रकाश" इति ।+++(4)+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -2963,16 +3309,19 @@ It amounts to this, namely, that prakāśa means not being remote (adura) from e
 एतदुक्तं भवतिसंविददूरत्वं प्रकाश इति ।
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 ऽ **एतदुक्त** ऽ म् इति । संविद्-अदूरत्वं संविदो ऽप्य् अस्तीत्य् उक्त-प्रायम् । तद्-रूप एव प्रकाश-पदार्थस् त्रिष्व् अनुगत इत्य् उक्तं भवतीत्य् अर्थः ।
 </details>
+</details>
 
 ### अदूरत्वम्
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विषयः</summary>
 
 The objections to the concept of adūratva answered
+</details>
 </details>
 
 #### अनुसन्धानाभावः
@@ -2982,6 +3331,8 @@ The objections to the concept of adūratva answered
 दूराद् अन्यस् - तद्-विरुद्धस्, तद्-अभावो वा?  
 तथा विशेषणं लक्षकं वा अदूर इति?
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -2998,10 +3349,10 @@ The objections to the concept of adūratva answered
 आहकिमिदमदूर इति ? दूरादन्यस्तद्विरुद्धस्तदभावो वा ? तथा विशेषणमुपलक्षणं वा अदूर इति ?
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 शङ्कते ऽ **किमिद** ऽ म् इति । नञो नानार्थत्वात् [[प्रकृतेत|प्रकृते]] को ऽर्थ इति जिज्ञासया शङ्का ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3011,6 +3362,8 @@ The objections to the concept of adūratva answered
 इति प्रतीत्या भवितव्यम् ।  
 न च तथा ऽस्ति ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -3022,10 +3375,10 @@ If it is a qualification *(*visēṣaṇa) in each of the three alternatives ali
 विशेषणत्वे पक्षत्रयेऽपि संवेदनदूरत्वअनुसन्धानपूर्विकया प्रकाशत इति प्रतीत्या भवितव्यम् । न च तथाास्ति ।
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 नञो यं कञ्चनाप्य् अर्थम् अभ्युपगम्य शङ्कान्तरं ऽ **तथे** ऽति । दूर-भेदादेः प्रकाश-पदार्थत्वे दूर-ज्ञान-ापूर्विकयैव तत्-प्रतीत्या भवितव्यम् । न च तथा उपलभ्यते । [[तस्योपलक्षणतेवे|तस्योपलक्षणतैव]] त्व् उपलक्ष्याकारान्तरं वाच्यम् । [[नचतदस्ति|न च तद् अस्ति]] । एवं पक्ष-द्वये ऽप्य् अनुपपत्ति-प्रतीतिः [[शङ्कबीजम्|शङ्का-बीजम्]] ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3033,6 +3386,8 @@ If it is a qualification *(*visēṣaṇa) in each of the three alternatives ali
 उपलक्षणत्वे स्वरूपान्तरं वाच्यम् ।  
 न च तद् अवगम्यत इत्य् उक्तम् । 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -3044,10 +3399,10 @@ If it is an upalakṣaṇa what other nature prakasa possesses besides this upal
 उपलक्षणत्वे स्वरूपान्तरं वाच्यम् । न च तदवगम्यत इत्युक्तम् । 
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 विकल्प-असहत्वात् संविद्-अदूरत्वं न प्रकाशः स्याद् इत्याक्षेपो वा ऽ **कि** ऽ म् इत्यादिः ।
+</details>
 </details>
 
 
@@ -3057,21 +3412,22 @@ If it is an upalakṣaṇa what other nature prakasa possesses besides this upal
 उच्यते ; अलम् अस्थाने सम्भ्रमेण ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 (To this) it is replied, 'Enough of this misplaced excitement.'
 </details>
-
 
 <details><summary>मूलम्</summary>
 
 उच्यते ; अलम् अस्थाने सम्भ्रमेण ।
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 परिहरति ऽ **उच्यते** ऽ इति ।
+</details>
 </details>
 
 
@@ -3082,6 +3438,8 @@ If it is an upalakṣaṇa what other nature prakasa possesses besides this upal
 तद्-भावश् च प्रकाशत्वं  
 किम् अत्र बहु जल्प्यते ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -3099,11 +3457,11 @@ If it is an upalakṣaṇa what other nature prakasa possesses besides this upal
 तद्भावश्च प्रकाशत्वं किमत्र बहु जल्प्यते ॥
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 प्रथम-विकल्पं प्रतिवक्ति ऽ **भवत्वनुभवे** ऽति । द्वितीय-कल्पं प्रतिवक्ति ऽ **तद्भावश्चे** ऽति । अनुभव-दूर-भिन्नत्वम् अनुभव-दूर-विरोधित्वं वा प्रकाशत्वम् प्रकाशमानत्वम्, प्रकाश-पदार्थ इति यावत् । अत्र अनुभव-पदं ज्ञान-सामान्यार्थकम् । अत्र इदं हार्दं शाखा-चन्द्र इत्यादिवद् उपलक्ष्य-उपलक्षणयोः सामानाधिकरण्य-निर्देशः ऽ **तद्भावश्च  
 प्रकाशत्व** ऽ म् इति । तथा च संविद्-अदूरत्व-ोपलक्षितो धर्मः प्रकाश इति ॥ ४० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3112,6 +3470,8 @@ If it is an upalakṣaṇa what other nature prakasa possesses besides this upal
 बुद्धि-विप्रकर्ष+++(=दूरत्व)+++--प्रत्यनीक-बोध-- तत्-संसृष्ट-पदार्थ-- स्वरूप-विमर्श एव,  
 बाह्य-प्रकाशवत् ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -3122,12 +3482,15 @@ If it is an upalakṣaṇa what other nature prakasa possesses besides this upal
 
 प्रकाशत इति प्रतिभासोऽपि बुद्धिविप्रकर्षप्रत्यनीकबोधतत्संसृष्ट पदार्थस्वरूपविमर्श एव, बाह्यप्रकाशवत् ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तत्रापि ह्य् आलोके तद्-व्याप्त-भू-भागादौ च  
 प्रकटादि-प्रख्योपाख्ये आलोकादूरत्व-निमित्ते +++(स्तः)+++।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -3138,12 +3501,15 @@ There also the thought and reference 'It shines', arising in respect of the rays
 
 तत्रापि ह्यालोके तद्व्याप्तभूभागादौ च प्रकटादिप्रख्योपाख्ये आलोकादूरत्वनिमित्ते ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यथा च तत्र तन्-निमित्ता सन्तमस-निवृत्तिः,  
 एवम् इहापि ज्ञानादूरत्व-निमित्ता अज्ञान-निवृत्तिः ।+++(4)+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -3154,12 +3520,15 @@ Just as, in the one case, the dispelling of darkness is due to the quality of no
 
 यथा च तत्र तन्निमित्ता सन्तमसनिवृत्तिः, एवमिहापि ज्ञानदूरत्वनिमित्ता अज्ञाननिवृत्तिः ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अत एव चानुभूते ऽनुभवे च  
 उत्तर-काल--तुल्यवत्-स्मरणम् ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -3170,6 +3539,7 @@ That is why at a subsequent time recollection of the object known as also of the
 
 अत एव चानुभूते अनुभवे चोत्तरकालतुल्यवत्स्मरणम् ।
 </details>
+</details>
 
 ### चैतन्य-विषय-संयोगः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3178,6 +3548,8 @@ That is why at a subsequent time recollection of the object known as also of the
 अ-लब्धावकाश इति  
 निरनुयोज्यानुयोग एव ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -3193,12 +3565,15 @@ There being no room for the question as to the precise nature of the relation of
 
 Deciding on the nature of the knowledge relation as samyoga
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 नैरन्तर्य-पद-प्रयायम् अत्यन्त-सामीप्य-मात्रं च संयोगः ।+++(4)+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -3209,12 +3584,15 @@ Besides, *samyoga* is merely close contiguity, which, in its turn, is synonymous
 
 नैरन्तर्यपदप्रयायमत्यन्तसामीप्यमात्रं च संयोगः ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स एव पर-तन्त्राश्रितः समवाय-पद-परिभाषा-भूमिर् वैशेषिकाणाम् इति  
 नार्थान्तरत्वम् ऊरी-कृत्य विकल्पः सम्भवति ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -3225,12 +3603,15 @@ And it is only this *samyoga*, which obtains between inseparable *(ayutasiddha*)
 
 स एव परतन्त्राश्रितः समवायपदपरिभाषाभूमिर्वैशेषिकाणामिति नार्थान्तरत्वमूरीकृत्य विकल्पः सम्भवति ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यथा च संयोगान्तर्भावः समवायस्य,  
 तथा सम्बन्ध-विमर्शे दर्शयिष्यामः ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -3246,12 +3627,15 @@ hence, the question whether the relation of consciousness with objects is samyog
 
 यथा च संयोगान्तर्भावः समवायस्य, तथा सम्बन्धविमर्शे दर्शयिष्यामः ।
 </details>
+</details>
 
 ## ज्ञानादूरता-कृतः प्रकाशो वा
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ज्ञानादूरत्व-प्रयुक्तो व्यवहार-क्षमता-लक्षणो वा परः प्रकाशः ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -3261,6 +3645,7 @@ Or, *prakasa* may be understood in a different sense as denoting the capacity to
 <details><summary>मूलम्</summary>
 
 ज्ञानादूरत्व प्रयुक्तो व्यवहारक्षमतालक्षणो वा परः प्रकाशः ।
+</details>
 </details>
 
 ## इन्द्रियाद्य्-अग्रहणम्
@@ -3274,6 +3659,8 @@ Or, *prakasa* may be understood in a different sense as denoting the capacity to
 चक्षुः-सन्निकृष्ट इव कालिन्दी-पयसि रूप-रसादयः ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 [[P126]] Even when its causal conditions are present in their entirety, either on account of the presence of obstructing factors, or on account of the absence of the capacity for being manifested, *prakāṣa* does not arise in the other qualities of the soul (besides its consciousness), such as being all-pervasive and being unattached, and in the body, senses and the like; just as the colour, taste and the like of the water of the Jamna, which is in contact with the eye, are not manifested.
@@ -3282,6 +3669,7 @@ Or, *prakasa* may be understood in a different sense as denoting the capacity to
 <details><summary>मूलम्</summary>
 
 स च सत्यपि स्वनिमित्तपौष्कल्ये प्रतिबन्धात्योग्यताविरहाद्वा व्यापित्वासङ्गित्वाद्यात्मधर्मान्तरेषु देहेन्द्रियादौ च न सञ्जायते, चक्षुस्सन्निकृष्ट इव कालिन्दीपयसि रूपरसादयः ।
+</details>
 </details>
 
 ### निगमनम्
@@ -3292,6 +3680,8 @@ Or, *prakasa* may be understood in a different sense as denoting the capacity to
 ज्ञान-स्वभाव एव, +अन्यत् +++(विषयजातं)+++  
 करणैः प्रतिपद्यते ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -3304,16 +3694,19 @@ Or, *prakasa* may be understood in a different sense as denoting the capacity to
 ज्ञानस्वभाव एवान्यत्करणैः प्रतिपद्यते ॥
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 प्रकाश-पदार्थ-विचारो वृत्तः प्रासङ्गिकः । विषय-वित्ति-वेलायाम् एवात्मनो वित्ति-अधीनः प्रकाश इति वादस्य निरास-अर्थं प्राग् यत् समर्थितं ज्ञान-स्वभावत्वम् आत्मनो ऽन्यापेक्ष-प्रकाशत्वं च, तन् निगमयति अत इति कारिकया । यतो ज्ञेय-ज्ञान-ज्ञातृ-साधारणः प्रकाशो निर्वक्तुं शक्यते, अतः पक्ष-सपक्ष-ानुगत-प्रकाश-सिद्ध्या सजातीयेति-कारिकोक्त-युक्तया स्वाधीन-स्वप्रकाश आत्मा सिद्धः । स च ज्ञान-स्वभावक एव । न त्व् आगन्तुकम् अस्य ज्ञानम् । चक्षुर्-आदिना प्रसृताच् च धर्म-भूत-ज्ञानाद् अर्थान्तरस्यापि प्रकाशको भवत्य् आत्मेति कारिकार्थः । हान-स्वभाव इति प्राचीन-मुद्रित-पाठस् तु न समीचीनः ॥ ४१ ॥
 </details>
+</details>
 
 ## सुखाद्य्-आगन्तुकता
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विषयः</summary>
 
 The examples of sukha etc. deduced by the purvapaksin not apposite.
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3323,11 +3716,12 @@ The examples of sukha etc. deduced by the purvapaksin not apposite.
 तद् अपि गुणवृत्तापरिज्ञानेन; यतः -   
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 1.42 Even the charge levelled against us, namely, that consciousness, being a special quality of the soul, must, on the analogy of pleasure *(sukha*) and the like, be an occasional quality proceeds from complete ignorance of the true nature of qualities.  
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -3337,6 +3731,7 @@ The examples of sukha etc. deduced by the purvapaksin not apposite.
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 यत्तु सुखादि-निदर्शनेनात्म-विशेष-गुणतया चितेर् आगन्तुकत्वम् उपपादितम्, तद् अपि गुण-वृत्ता-परिज्ञानेन; यतः अथ यद् बोधस्य स्वाभाविकत्व-प्रतिपक्षतया आगन्तुकत्वम् उक्तम्, तद् अनूद्य प्रतिक्षिपति यत्तु सुखादीति । तद् अपीति । गुण-वृत्तं गुण-स्वभावः । स च कः? । तत्राह स्वरूपोपाधय इति । 
+</details>
 </details>
 
 
@@ -3348,6 +3743,8 @@ The examples of sukha etc. deduced by the purvapaksin not apposite.
 नैवं सुखादि, बोधस् तु  
 स्व-रूपोपाधिर् आत्मनः ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -3361,10 +3758,10 @@ but the knowledge of pleasure and pain is not dependent in this manner upon the 
 नैवं सुखादि बोधस्तु स्वरूपोपाधिरात्मनः ॥
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 स्वरूपोपाधित्वं स्वरूप-निरूपकत्वम् । तथा-भूतानां धर्माणां यावद्-आश्रय-भावित्वं स्वभावः । अन्येषां त्व् आगन्तुकत्वम् इति गुण-वृत्तम् । अस्त्व् एवम्, ततः किम्? तत्राह नैवमिति । वैषयिकस्य सुखादेर् आगन्तुकत्वं स्याद् एव । बोधस्य त्व् आत्म-स्वरूप-निरूपकत्वाद् आत्मनश् च नित्यत्वस्य स्थापयिष्यमाणत्वान् नागन्तुकत्वं साधयितुं शक्यत इति भावः ॥ ४२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3372,6 +3769,8 @@ but the knowledge of pleasure and pain is not dependent in this manner upon the 
 यथा च बोधोपाधिर् आत्म-भावः,  
 तथोपपादितम् ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -3388,10 +3787,10 @@ It has already been shown how consciousness is responsible for the self being wh
 यथा च बोधोपाधिरात्मभावः, तथोपपादितम् ।
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 यथा चेति । बोधोपाधिरिति बहुव्रीहिः । ज्ञानाभिन्न-स्वरूप-निरूपक-धर्मक आत्म-पदार्थ इत्य् अर्थः । ज्ञान-वत्त्वेनैवोपलभ्यमानत्व-युक्तया बोधोपाधित्वम् आत्मनः समर्थितम् । विषय-सम्बन्ध-कादाचित्कत्वाद् विषय-उपरक्त-ज्ञानस्य कादाचित्कत्व-प्रतीताव् अपि ज्ञान-स्वरूपं नित्यम् एवेति भावः । यद्यपि ज्ञानस्यात्म-स्वभावत्वे नित्यत्वे च शास्त्रम् अग्रे प्रमाणीकरिष्यते । अथापि युक्ति-प्रधानत्वात् प्रकरणस्यास्य युक्तिर् एव पुरस्कृतेति बोध्यम् । अनेन ज्ञानस्यागन्तुकत्वानुमाने [[स्वूरूपनिरूपक|स्वरूप-निरूपक]]-धर्म-भिन्नत्वम् उपाधिरित्युक्तं भवति ।
+</details>
 </details>
 
 ### इन्द्रिय-धर्मौ
@@ -3400,6 +3799,8 @@ It has already been shown how consciousness is responsible for the self being wh
 सुख-दुःखे च नात्म-धर्मौ,  
 इन्द्रिय-सौष्ठव-नाशयोर् एव तद्-भावोपपादनात् ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -3416,10 +3817,10 @@ Pleasure and pain, on the contrary, are not the qualities of the self;[^126_199]
 सुखदुःखे च नात्मधर्मो, इन्द्रियसौष्ठवनाशयोरेव तद्भावोपपादनात् ।
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 अथ तत्र निदर्शने हेत्वासिद्धिम् अप्य् आह सुखेति । अनुकूल-प्रतिकूल-ज्ञानान्य् एव राद्धान्ते सुख-दुःख-रूपाणि । तेषां च पक्ष-ान्तर्भावान् न निदर्शनता । ज्ञान-विशेषातिरिक्ते च सुख-दुःखे करण-पाटवापाटव-लक्षणे । तयोश् च नात्म-गुणत्वम् इति हेत्वासिद्धिर् दृष्टान्त इति भावः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3427,6 +3828,8 @@ Pleasure and pain, on the contrary, are not the qualities of the self;[^126_199]
 व्याकरिष्यते चैतद् अन्तिम-पदार्थ-समर्थनावसर इति  
 साधन-विकलता च निदर्शनस्य ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -3443,10 +3846,10 @@ This point will be further elaborated when establishing that the soul is in its 
 व्याकरिष्यते चैतदन्तिमपदार्थसमर्थनावसर इति साधनविकलता च निदर्शनस्य ।
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 अन्तिमेति । स्वतःसुखीत्य् एतद्-अंश-समर्थन-ावसर इत्य् अर्थः ।
+</details>
 </details>
 
 ### मनो-धर्माः
@@ -3454,6 +3857,8 @@ This point will be further elaborated when establishing that the soul is in its 
 
 राग-द्वेषादयो ऽपि मनोऽवस्था-विशेषाः न साक्षाद् आत्म-गुणाः ।+++(4)+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -3470,10 +3875,10 @@ This point will be further elaborated when establishing that the soul is in its 
 रागद्वेषादयोऽपि मनोवस्थाविशेषाः न साक्षादात्मगुणाः ।
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 नन्व् एवम् अपि रागादेर् दृष्टान्तता स्यात्, आत्म-विशेष-गुणत्वाद् आगन्तुकत्वाच् चेत्य् अत्राह रागेति । मनोवृत्ति-भेदा रागादयो नात्म-धर्माः । किन्त्व् अग्नि-धर्मस्यौष्ण्यादेस् तत्-संसृष्ट-स्थाल्याम् इव मनो-धर्माणाम् आत्मनि केवलं प्रतीतिः । तथा चोक्तं "निर्वाण-मय एवायम् आत्मा ज्ञान-मयो ऽमलः । दुःख-ाज्ञान-मला धर्माः प्रकृतेस् ते न चात्मनः ॥" इति भावः ।
+</details>
 </details>
 
 #### शब्द-प्रमाणम्
@@ -3488,6 +3893,8 @@ This point will be further elaborated when establishing that the soul is in its 
 
 इति ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -3504,16 +3911,18 @@ Indeed, it is learnt from the scripture: "Desire, will, doubt, faith, steadfastn
 विज्ञायते हि "कामः सङ्कल्पो विचिकित्सा श्रद्धाश्रद्धा धृतिरधृतिर्ह्नीर्धीर्भीरित्येतत्सर्वं मन एवे"ति ।
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 रागादेर् अन्तःकरण-धर्मत्वं श्रुत्याम् अपि प्रतीयत इत्याह विज्ञायत इति ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 गीयते च "इच्छा द्वेषः सुखं दुःखम्" इति ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -3530,16 +3939,19 @@ This fact has also been stated in the Gita in the verse commencing with the word
 गीयते चऽइच्छा द्वेषः सुखं दुःखऽमिति ।
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 अस्मिन्न् अर्थे भगवद्-वचनम् अपि संवादयति गीयते चेति । क्षेत्र-ाश्रितत्वाद् अन्तःकरणस्य तद्-धर्मा रागादयः क्षेत्र-धर्मत्वेनोक्ताः । 
 </details>
+</details>
 
 ##### शरीरम्
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विषयः</summary>
 
 Definition of sarira (body) according to the siddhāntin
+</details>
 </details>
 
 
@@ -3547,6 +3959,8 @@ Definition of sarira (body) according to the siddhāntin
 
 "चेतना-धृतिर्" इति क्षेत्र-लक्षणम् ऐकपद्येन ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -3567,6 +3981,7 @@ As the expression cetanadhṛtiḥ (occurring in this stanza) is one word, it is
 
 नन्व् अत्र चेतनाधृतिरित्य् अपि । पठ्यते । अतो बोधस्यापि नात्म-धर्मत्वम् इत्य् अत्राह चेतनाधृतिरिति । चेतनेति धृतिरिति च न पद-द्वयम् । किन्तु चेतनाधृतिरि ति समस्तम् । चेतनेन, चेतनया वा आधृतिर् यस्येति चेतनाधार्यं नियमतः शरीरम् इति शरीर-लक्ष्मोच्यते ऽत्रेति भावः ।
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3574,15 +3989,17 @@ As the expression cetanadhṛtiḥ (occurring in this stanza) is one word, it is
 चेतनया ध्रियमाणः सङ्घातो हि देहः ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 The body is, in fact, the collection (of the primal elements) which is supported by consciousness. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 चेतनया ध्रियमाणः सङ्घातो हि देहः ।
+</details>
 </details>
 
 
@@ -3590,6 +4007,8 @@ The body is, in fact, the collection (of the primal elements) which is supported
 
 स्व-वृत्त्य्-अनुगुण--चैतन्य-मात्राद् एव प्रवर्तमानं क्षेत्रम् इति यावत् ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -3601,10 +4020,10 @@ It amounts to stating that the body is what enters on its activities only with t
 स्ववृत्त्यनुगुणचैतन्यमात्रादेव प्रवर्तमानं क्षेत्रमिति यावत् ।
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 तद् आह स्ववृत्तीति । वृत्तिः सत्ता, प्रवृत्तिर् वा । [[प्रवर्तमानम्प्रकर्षेण|प्रवर्तमानम् प्रकर्षेण]] वर्तमानं लब्ध-स्थितिकम्; प्रवृत्तिमद्-वा । आत्म-चैतन्य-सम्बन्ध-ाधीन-स्वसत्ता-प्रवृत्ति-सामान्यकं शरीरम् इति फलितो ऽर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3617,6 +4036,8 @@ It amounts to stating that the body is what enters on its activities only with t
 
 इत्य्-आदि-निर्देशः ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -3633,10 +4054,10 @@ That is why descriptions such as the following are found in the *Antaryāmi* Br�
 अत एव ह्यन्तर्यामिब्राह्नाणेऽयस्य पृथिवी शरीरम्ऽऽयस्यापः शरीरम्ऽऽयस्यात्मा शरीरऽमित्यादिनिर्देशः ।
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 इदम् एव शरीर-लक्ष्म साधु । कर-चरणादि-मत्त्वादि-लक्षणानाम् अव्याप्त्यादि-दोषाद् इति हृदये निधाय पृथिव्यादीनां परमात्म-शरीरत्व-पर-श्रौत-वचनान्य् उपादत्ते अत एवेति । भगवद्-सङ्कल्पात्मक-ज्ञानेनैव लब्ध-स्वरूप-स्थिति-प्रवृत्तिकत्वात् सर्वस्य तच्-शरीरत्वं शोश्रुयते मुख्यम् एवेति भावः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3645,6 +4066,8 @@ That is why descriptions such as the following are found in the *Antaryāmi* Br�
 
 इति च पुराणे ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -3660,11 +4083,15 @@ Such descriptions are met with in the purānas also,-"All these constitute His b
 
 ऽतानि सर्वाणि तदूपुऽरिति च पुराणे ।
 </details>
+</details>
 
 ##### धीः
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विषयः</summary>
 
 The significance of dhiḥ' occurring in the sruti texts cited above.
+</details>
 </details>
 
 
@@ -3676,6 +4103,8 @@ The significance of dhiḥ' occurring in the sruti texts cited above.
 न ज्ञप्ति-विषयम् ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 (The upaniṣadic passage quoted above reckons dhiḥ, which is obviously a quality of the soul, as one among the properties not belonging to the soul. Hence, the objector asks) what is meant by dhiḥ (in that text)? (The reply is) it means conjecture (utprekṣa), and does not have knowledge for its significance.
@@ -3686,7 +4115,6 @@ The significance of dhiḥ' occurring in the sruti texts cited above.
 किमिदं धीरिति ? उत्प्रेक्षाभिप्रायं तत्, न ज्ञप्तिविषयम् ।
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 किम् इति । 
@@ -3696,12 +4124,15 @@ The significance of dhiḥ' occurring in the sruti texts cited above.
 
 इति गर्भितं चोद्यम् अत्र । परिहरति उत्प्रेक्षेति । चित्तवृत्ति-विशेषेषु उत्प्रेक्षा धीर् इत्य् उच्यत इत्य् अर्थः । यद्यपि कामादिकानामपि मतम् आत्म-धर्मत्वम् । परं नैते स्वाभाविका आत्मनः, किन्तु कर्माद्य्-उपाधि-निबन्धनाः । कामादि-तत्तद्-बुद्धिवृत्ति-हेतु-व्यापार-वत्तया च मनसस् तत्तद्-अभेद-निर्देश औपचारिकः श्रुतौ कृत इति सिद्धान्तः । अथाप्य् अवस्था-विशेष-विशिष्टस्य ज्ञानस्यैव रागादि-रूपतया ज्ञान-कादाचित्कत्व-ानुमाने न रागादेर् [[दृष्टन्तता|दृष्टान्तता]] सम्भवति । न च विशिष्ट-निदर्शनेन ज्ञान-मात्रस्यागन्तुकत्वं साध्यम् इति वाच्यम् । अवस्था-विशिष्टस्यैवो पलभ्यमानतया [[विशिष्टेज्ञानमात्रे|विशिष्टे ज्ञान-मात्रे]] आगन्तुकत्व-साधनायोगात् । तस्य श्रुति-सिद्धत्वे च तन्-नित्यत्वम् अपि श्रुति-सिद्धम् एवेति धर्मि-ग्राहक-मान-बाधः । असतो ऽवस्था-योगेन च ज्ञान-नित्यत्वम् एव युक्तिमद् इति हार्दम् । यथा-श्रुतं त्व् अभ्युपगम-वादेन ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्याः स्वाभाविकत्वस्य  
 तस्याम् एव श्रुतौ श्रूयमाणत्वात् ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -3711,6 +4142,7 @@ The significance of dhiḥ' occurring in the sruti texts cited above.
 <details><summary>मूलम्</summary>
 
 तस्याः स्वाभाविकत्वस्य तस्यामैव श्रुतौ श्रूयमाणत्वात् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3725,6 +4157,8 @@ The significance of dhiḥ' occurring in the sruti texts cited above.
 
 इति च ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -3742,10 +4176,10 @@ Indeed, the scriptural texts assert.-"There is no cessation of the knowing of a 
 श्रूयते हि "न विज्ञातुर्विज्ञातोर्विपरिलोपो विद्यते" इति, "न हि द्रष्टुर्द्दष्टेर्विपरिलोपो विद्यते अविनाशित्वा"दिति च ।
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 ज्ञान-नित्यत्वे श्रुतिम् उदाहरति श्रूयते हीति । विज्ञातित्व-दृष्टित्वाद्य्-अवस्था-भाजो ज्ञान-स्वरूपस्य नित्यत्वम् अत्र विवक्षितम् । विपरिलोपः विनाशः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3758,6 +4192,8 @@ Indeed, the scriptural texts assert.-"There is no cessation of the knowing of a 
 इति दर्शयति ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 This scriptural text, which establishes that there can be no destruction of knowledge for the very reason that the knower is imperishable indicates hat knowledge is dependent upon the very being of the knower.
@@ -3768,10 +4204,10 @@ This scriptural text, which establishes that there can be no destruction of know
 ज्ञातुरविनाशित्वादेव ज्ञानस्याविनाशमुपपादयन्तीयं श्रुतिर्ज्ञातुः स्वरूपप्रयुक्तं ज्ञानमिति दर्शयति ।
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 नन्व् अत्राविनाशित्वम् एवोक्तम्, नानाद्य्-अनन्तत्वं ज्ञानस्येत्य् अत्राह ज्ञातुरिति । स्वरूप-निरूपकत्वेन नित्यात्म-स्वरूप-प्रयुक्तस्य ज्ञानस्य पुरातनत्वम् अपि फलतीति भावः ।
+</details>
 </details>
 
 ###### द्रष्टुर् दृष्टिः
@@ -3782,6 +4218,8 @@ This scriptural text, which establishes that there can be no destruction of know
 पुल्ँ-लिङ्ग-निर्देश-विरोधात्;  
 +++(अविनाशि-दृष्टेर् एव)+++ हेतोश् च +++(दृष्टि-)+++साध्य-समत्वापत्तेः ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -3798,11 +4236,11 @@ It is not right to contend that (in the text in question) the seer *(draṣṭā
 नच दृष्टिविशेषणतया द्रष्टुरुपादानमिति साम्प्रतम्, पुंल्लिङ्गनिर्देशविरोधात्; हेतोश्च साध्यसमत्वापत्तेः ।
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 न चेति ।  
 अभेदेन दृष्टि-विशेषणत्वं द्रष्टृ-पदस्य न युक्तं, तथा सति द्रष्ठ्या इति स्त्रीलिङ्ग-निर्देशेन हि भाव्यम् इति भावः । शब्द-विरोधम् उक्त्वा अर्थ-विरोधम् आह हेतोश् चेति । साध्य-समत्वम् असिद्धत्वम् । सर्व-काल-वर्तमान-ता-लक्षण-नित्यत्व-रूप-साध्यस्येवाविनाशित्व-रूप-हेतोर् अप्य् असिद्धिरित्य् अर्थः । अविनाशित्वस्यैव साध्यतया तस्यैव हेतुत्वायोग इति वा ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3811,6 +4249,8 @@ It is not right to contend that (in the text in question) the seer *(draṣṭā
 द्रष्टुः स्वरूप-निर्देश-परत्वे ऽपि  
 दृष्टि-पदस्यासमाधेयम् अहेतुत्वम्, स्व-पक्ष-हानिश् च +++(आगन्तुक-ज्ञान-वादिनः, ज्ञानात्मवादिनश् च)+++।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -3827,7 +4267,6 @@ It is not right to contend that (in the text in question) the seer *(draṣṭā
 द्रष्टुः स्वरूपनिर्देशपरत्वेऽपि दृष्टिपदस्यासमाधेयमहेतुत्वम्, स्वपक्षहानिश्च ।
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 अर्थान्तर-परत्वम् आशङ्क्य परिहरति द्रष्टुरिति ।  
@@ -3841,6 +4280,7 @@ It is not right to contend that (in the text in question) the seer *(draṣṭā
 अद्वैत्य्-अभिमते च निरुक्त-श्रुत्य्-अर्थे दूषणम् अत्राभिमतम् ।  
 यथा ज्ञातुर् ज्ञान-स्वरूप-ानतिरेके साध्ये व्यधिकरण-ासिद्धत्वेनात्म-नित्यत्वस्य-ाहेतुत्वम् । ज्ञातुर् अहम्-अर्थस्य आत्मत्वाविनाशित्वोपगमे चापसिद्धिन्त इति ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -3848,6 +4288,8 @@ It is not right to contend that (in the text in question) the seer *(draṣṭā
 अनेक-न्यायागम-सिद्धं  
 युक्तं हेतुतया व्यपदेष्टुम् ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -3859,10 +4301,10 @@ It is but right to adduce as *hetu* the proposition that the soul is eternal-a p
 आत्मनस्तु नित्यत्वमप्रचाल्यमनेकन्यायागमसिद्धं युक्तं हेतुतया व्यपदेष्टुम् ।
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 निरुक्त-श्रुतेर् अभिमतम् अर्थं वक्तुं विषयं विशोधयति वाक्य-द्वयेन आत्मनस् त्व् इति,
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3872,6 +4314,8 @@ It is but right to adduce as *hetu* the proposition that the soul is eternal-a p
 सति कनक इव पैङ्गल्यम्,  
 प्रभेव च प्रदीपे ।+++(4)+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -3883,10 +4327,10 @@ When an object exists, whatever depends upon the very being of that object canno
 नहि सति पदार्थे तत्स्वरूपउपाधयो न भवितुमर्हन्ति, सति कनक इव पैङ्गल्यम्, प्रभेव च प्रदीपे ।
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 न हि सतीति च । नित्यात्म-स्वरूप-निरूपक-धर्मत्वं ज्ञानस्य नित्यत्वे हेतुर् वाक्य-द्वयेन समसूचि ।
+</details>
 </details>
 
 
@@ -3894,9 +4338,12 @@ When an object exists, whatever depends upon the very being of that object canno
 
 
 ## शब्द-प्रमाणम्
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विषयः</summary>
 
 References to origination of knowledge, its loss, doubt, certainty and the like explained.
+</details>
 </details>
 
 
@@ -3910,6 +4357,8 @@ References to origination of knowledge, its loss, doubt, certainty and the like 
 संसारापवर्गावास्थयोर् न जातुचिद् विपरिलोपो विद्यत इति ।+++(4)+++
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 Therefore, this is the true meaning (of the text under consideration)-at no time, whether in the state of worldly existence or that of release is there cessation of knowledge, which is an essential feature of the soul, and which, as a result of its diverse forms of relation with different objects, external and internal, acquires different names, such as seeing, smelling, tasting, speaking, hearing, reflecting, touching and conceiving, and which shines of its own accord.
@@ -3920,10 +4369,10 @@ Therefore, this is the true meaning (of the text under consideration)-at no time
 तेनायमर्थःआत्मस्वभावभूतायाश्चितेर्बाह्याभ्यन्तरविषयविशेषसम्बन्धप्रकारप्राप्तदृष्टिघ्रातिरसयतिवक्तिश्रुतिमतिस्पृष्टिविज्ञातिव्यपदेशभेदायाः स्वात्मावभासिन्याः संसारापवर्गावस्थयोर्न जातुचिद्वपरिलोपो विद्यत इति ।
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 अथ श्रुति-वाक्यार्थम् आह तेनेति । द्रष्टुरिति व्यधिकरण-विशेषणं दृष्टेर् ज्ञानस्य धर्म-भूतस्य । आत्मनो नित्यत्वम् अविनाशित्वाद् आत्मन इत्य् उक्तम् । द्रष्टुरिति धर्मि-निर्देशाच् च आत्म-स्वरूप-निरूपक-धर्मत्वं ज्ञानस्य सिद्धम् । तथा च फलितं हेतुम् आह आत्म-स्वभाव-भूताया इति । नित्यात्म-स्वभावत्वं हेतुः । एतेन व्यधिकरण-ासिद्धि-शङ्का निरस्ता । विषय-विशेष-सम्बन्ध-प्रकारः इन्द्रियादि-द्वारक-प्रसृति-भेदाधीन-चैतन्यार्थ-सम्बन्ध-विशेष-लक्षणः, तेन प्राप्तो दृष्ट्यादि-व्यपदेशो ययेति समासः । दृष्टिश् चाक्षुषम् अध्यक्षम् । घ्रातिर् घ्राणजम् । रसयतिः रासनम् । वक्तिः शाब्दं ज्ञानम् । श्रुतिः श्रावणम् अध्यक्षम् । मतिर् अनुमानम् । स्पृष्टिः स्पार्शनम् अध्यक्षम् । विज्ञातिर् उपासनम्, योगजः साक्षात्कारो वा । स्वात्मावभासिन्याः स्वप्रकाशायाः ।
+</details>
 </details>
 
 ### श्रुतयः
@@ -3943,6 +4392,8 @@ Therefore, this is the true meaning (of the text under consideration)-at no time
 इति ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 (The scriptures declare): "Just as a lump of salt, without any distinction of parts, whether they be not-inner or (they be) not-outer,[^129_211] is filled right through with the same taste, even so this soul, right through, without any distinction of parts, is constituted of knowledge *(prajñanaghana)*; ".. by his own luminosity, by his own light":[^129_212] "O King", said he, "this atman is self-luminous"[^129_213]
@@ -3960,10 +4411,10 @@ Therefore, this is the true meaning (of the text under consideration)-at no time
 ऽस यथा सैन्धवघनोऽनन्तरोऽबाह्यः कृत्स्नो रसघन एव, एवं वा अरे अयमात्मा अनन्तरोऽबाह्यः कृत्स्नः प्रज्ञानघनःऽ तथा, ऽस्वेन भासा स्वेन ज्योतिषा ऽऽआत्मज्योतिः सम्राडिति होवाचऽ इति ।
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 ज्ञानस्यात्म-स्वभावत्वे नित्यत्वे चान्या अपि श्रुतीर् उदाहरति स यथेति । अनन्तर इति बाह्यः, अबाह्य इति आन्तरश् च प्रदेशः सामस्त्येन विवक्षितः । कात्स्नर्यं च आत्मनः स्वरूपतो धर्मतश् च । तथा च ज्ञान-स्वरूपत्वं ज्ञान-स्वभावत्वं च आत्मनः सदा लभ्यते । उक्ते ऽर्थे श्रुत्यन्तरं स्वेन भासा स्वेन ज्योतिषेति । स्वरूपतो धर्मतश् च प्रकाश-रूपत्वम् अत्रोच्यते । आत्मज्योतिरित्य् अपि निरुक्तार्थम् एव । सूर्यादि-ज्योतिर् हि ज्योतिष्मद्-ज्योतीरूपं च, तथा आत्मापि । सूर्यादि-ज्योतिषः प्रकाश इव, आत्मनो ज्योतीरूपं ज्ञानं स्वाभाविकम् इति च अत्र विवक्षितम् ।
+</details>
 </details>
 
 #### अपवर्गे
@@ -3985,6 +4436,8 @@ Therefore, this is the true meaning (of the text under consideration)-at no time
 इति च ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 The Chandogas say that even in the state of release "The seer sees neither death nor sickness, nor the evil in the world. Verily, the seer perceives all.";[^129_214] "The jiva enjoys not thinking of the body cast behind in the midst of his kin"[^129_215]; "He who, with the aid of manas, the celestial eye, experiences all enjoyments and feels joyous"[^129_216].
@@ -4002,16 +4455,19 @@ The Chandogas say that even in the state of release "The seer sees neither death
 तथापवर्गदशायामेवच्छन्दोगाःऽ न पश्यो मृत्युं पश्यति न रोगं नोत दुःखताम् । सर्वं ह पश्यः पश्यतिऽऽनोपजनं स्मरन्ऽ इति,ऽस वा एष एतेन दैवेन चक्षुषा मनसैतान्कामान्पश्यन्रमतेऽ इति च ।
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 मुक्तौ ज्ञानानुवृत्तौ श्रुतिम् उपक्षिपति तथापवर्गेति । स्वाभाविक-आकार-ाविर्भाव-लक्षणायां मुक्तौ ज्ञानानुवृत्त्या ज्ञानस्यात्म-स्वभाव-ानुबन्धित्वं प्रसिध्यतीति भावः ।
 </details>
+</details>
 
 ### प्रयोजनम्
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विषयः</summary>
 
 Though the soul is selfluminous, there is need of scripture to make its nature clearly known.
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4026,6 +4482,8 @@ Though the soul is selfluminous, there is need of scripture to make its nature c
 बोध-स्वभावताम् अस्य द्रढयन्ति ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 [[P130]] And other texts like the following- "The puruşa does know things, but he fails to know what he ought to understand"—which declare that even in the state when all the senses are destroyed knowledge belongs to the soul strongly affirm that knowledge belongs to the soul.
@@ -4036,10 +4494,10 @@ Though the soul is selfluminous, there is need of scripture to make its nature c
 अन्याश्चऽजानात्येवायं पुरुषः, ज्ञातव्यं तु न वेदऽ इत्याद्याः सकलकरणोपरमदशायामप्यात्मनः प्रबोधमभिदधानाः श्रुतयो बोधस्वभावतामस्य द्रढयन्ति ।
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 स्वापे ऽप्य् ज्ञानानुवृत्ति-परां श्रुतिम् आह अन्याश्चेति । सतो ऽपि ज्ञानस्यार्थ-सन्निकर्षाभावात् स्वापे नार्थ-प्रकाश इति जानात्य् एवेत्यादेर् अर्थः ।
+</details>
 </details>
 
 ### उपबृंहणे
@@ -4050,6 +4508,8 @@ Though the soul is selfluminous, there is need of scripture to make its nature c
 
 इत्यादि च पुराणे ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -4066,10 +4526,10 @@ Statements like the following are found in the purāņas also-"The soul is const
 ऽनिर्वाणमय एवायमात्मा ज्ञानमयौऽमलऽ इत्यादि च पुराणे ।
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 नित्यत्वे आत्म-स्वभावत्वे च ज्ञानस्य स्मृतीश् चोदाहरति निर्वाणेति । पुराणे श्रीमति वैष्णवे । ज्ञान-मय इति । मयट् प्राचुर्ये । एवकारो ऽत्रापि सम्बध्यते । ज्ञान-प्रचुर एवेत्य् अवधारणेन निरुक्तार्थ-लाभः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4078,6 +4538,8 @@ Statements like the following are found in the purāņas also-"The soul is const
 
 इत्यादि इतिहासे ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -4089,10 +4551,10 @@ Passages such as the following are found in the itihāsas— "It (the soul), is 
 ऽज्योतिषामपि तज्ज्योतिऽरित्यादि इतिहासे ।
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 ज्योतिषामपि इति महाभारते श्रीभगवद्गीतायाम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4105,13 +4567,14 @@ Passages such as the following are found in the itihāsas— "It (the soul), is 
 आत्मनः क्रियते तथा ॥  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 The revered Saunaka says, 
 
 > "Just as the lustre of the gem is not created by cleansing it of its impurities, even so knowledge (which is the very essence of the soul) is not created by the shedding of imperfections. 
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -4122,6 +4585,7 @@ The revered Saunaka says,
 
 ज्ञान-नित्यत्वादौ स्फुटं श्रीविष्णुधर्म-वचनम् उपक्षिपति भगवान् इत्यादिना । आहेत्य् अध्याहार्यम् ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -4131,16 +4595,18 @@ The revered Saunaka says,
 असतः सम्भवः कुतः ॥  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 > Again, water or space is not created by the digging of a well. Only that which has all along existed is rendered manifest. How can the non-existent ever come into being? 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 यथोदपान-करणात् क्रियते न जलाम्बरम् ।  
 सद् एव नीयते व्यक्तिम् असतः सम्भवः कुतः ॥  
+</details>
 </details>
 
 
@@ -4153,6 +4619,8 @@ The revered Saunaka says,
 
 इति ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -4168,6 +4636,7 @@ The revered Saunaka says,
 
 यथोदपानकरणत्क्रियते न जलाम्बरम् । सदेव नीयते व्यक्तिमसतः सम्भवः कुतः ॥ तथा हेयगुणध्वंसादवबोधादयो गुणाः । प्रकाश्यन्ते न जन्यन्ते नित्या एवात्मनो हि ते ॥"इति ।
 </details>
+</details>
 
 
 ### सूत्रम्
@@ -4179,6 +4648,8 @@ The revered Saunaka says,
 
 इति ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -4195,16 +4666,18 @@ For this very reason the Sūtrakāra says, "That is why (the individual soul is)
 अत एव हि सूत्रकारश्चऽज्ञोऽत एवऽ इति ।
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 उक्तार्थे सूत्रम् अपि प्रमाणम् इत्याह अत एव हीति । अतः श्रुतित एव आत्मा ज्ञः [[ज्ञःज्ञातैवेति|ज्ञात एवेति]] सूत्रार्थः । ज्ञ एवेत्य् अनेन नित्यत्वम् आत्म-स्वभावत्वं च ज्ञानस्य सूत्रकृद्-अभिमतम् । अत एव ज्ञान-नित्यत्वे स्वापे ऽपि प्रकाशः स्याद् इत्याशङ्क्य परिहृतं पुंस्त्वादिवद् इत्य् अनेन ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 (इति धर्म-भूत-ज्ञान-नित्यत्वस्य श्रुत्यादिभिः प्रतिष्ठापनम्)
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -4214,6 +4687,7 @@ For this very reason the Sūtrakāra says, "That is why (the individual soul is)
 <details><summary>मूलम्</summary>
 
 (इति धर्मभूतज्ञाननित्यत्वस्य श्रुत्यादिभिः प्रतिष्ठापनम्)
+</details>
 </details>
 
 ## चैतन्य-विषय-संयोगाः
@@ -4225,6 +4699,8 @@ For this very reason the Sūtrakāra says, "That is why (the individual soul is)
 विषय-संश्लेष-विशेषेषु निश्चय-संशयादि-व्यवहार-भेदः,  
 तत्-तद्-विशेष-भाजि चैतन्ये वा +++(निश्चय-संशयादि-व्यवहार-भेदः)+++।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -4242,11 +4718,11 @@ The usage of the different expressions, doubt (samsaya) and certainty (*niścaya
 तदेवमात्मस्वभावभूतस्य चैतन्यस्य विषयसंश्लेषविशेषेषु निश्चयसंशयादिव्यवहारभेदः, तत्तद्विशेषभाजि चैतन्ये वा ।
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 नन्व् एवं ज्ञानस्यात्म-धर्म-भूतस्य स्वाभाविकत्वे तस्य संशय-निश्चयादि-भेदः स्मृति-अनुभव-भेदश् च कथम्? तत्राह तदेवमिति । युगपत् झटिति, नैरन्तर्येणेति यावत् ।  
 ज्ञान-वासना अनुभवाधीन-संस्कारो ज्ञान-सूक्ष्मांशः । चैतन्यार्थ-संश्लेष-विशेषः, अर्थ-संश्लेष-विशेष-विशिष्टं चैतन्यम् एव वा संशय-निश्चयादि-व्यपदेश-भागित्युक्तम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4256,6 +4732,8 @@ The usage of the different expressions, doubt (samsaya) and certainty (*niścaya
 ज्ञान-वासनानुसारेण संश्लेषः स्मरणम्  
 इत्यादिः ।+++(4)+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -4271,6 +4749,7 @@ The usage of the different expressions, doubt (samsaya) and certainty (*niścaya
 
 चैतन्यस्य विषयेण दृढसंयोगो हि निश्चयः; तस्यैव बहुभिर्युगपददृढसंयोगः संशयः; ज्ञानवासनानुसारेण संश्लेषः स्मरणमित्यादिः ।
 </details>
+</details>
 
 ### ज्ञान-विशेषोत्पत्तिः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4283,6 +4762,8 @@ The usage of the different expressions, doubt (samsaya) and certainty (*niścaya
 इति ।+++(5)+++
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 It has already been stated that what is called knowledge is the conjunction of the object with consciousness which is an attribute of the soul.
@@ -4291,6 +4772,7 @@ It has already been stated that what is called knowledge is the conjunction of t
 <details><summary>मूलम्</summary>
 
 उक्तं च ऽआत्मधर्मस्य चैतन्यस्य विषयेण संयोगो ज्ञानमइत्युच्यतेऽ इति ।
+</details>
 </details>
 
 ### न विषय-ज्ञातृत्वम्
@@ -4303,6 +4785,8 @@ It has already been stated that what is called knowledge is the conjunction of t
 चैतन्येन हि तस्य संयोगः, बाह्य-प्रकाशवत् ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 It cannot be said that since conjunction exists in both (the object and consciousness), the object also would have to be considered the knower. For conjunction with the object is not met with in the object itself. Indeed, the object is in conjunction with consciousness, as with external light.
@@ -4313,10 +4797,10 @@ It cannot be said that since conjunction exists in both (the object and consciou
 नचैवं संयोगस्यउभयाश्रितत्वेन विषयस्यापि ज्ञातृत्वप्रसङ्गः, विषयेण संयोगाभावात्। चैतन्येन हि तस्य संयोगः, बाह्यप्रकाशवत् ।
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 तत्र प्रथम-पक्षे शङ्कते न चैवमिति । संयोगस्य द्विष्ठत्वेन चित्य्-अर्थ-संयोगस्य ज्ञानत्वे विषयस्यापि ज्ञातृत्व-प्रसङ्ग इत्य् अर्थः । चैतन्यस्य ज्ञातृत्व-प्रसङ्गे कथञ्चिद् इष्टापत्ति-सम्भवाद् विषयस्य ज्ञातृत्वं प्रसञ्जितम् । यद्वा [[विषयस्यविषयाश्रयस्य|विषयस्य विषयाश्रयस्य]] । यथा-श्रुते आत्मनो ऽपि तत्तज-ज्ञानाश्रयत्वं न स्यात् पक्षे ऽस्मिन् । अतः स्वाश्रयाश्रयत्व-सम्बन्धेन ज्ञान-वत्त्वम् एव ज्ञातृत्वम् अत्र पक्षे वाच्यम् इति विषये न ज्ञातृत्व-प्रसङ्ग इति । परिहरति विषयेणेति । विषयेणेति हेतौ तृतीया । विषय-शब्दो विषय-व्यापार-परः । [[चातन्येनेत्यत्रापि|चैतन्येनेत्य् अत्रापि]] । अयं भावः अर्थ-ग्रहण-ार्थं व्याप्रियमाणं हि चैतन्यम् एव । तथा च विषय-चैतन्य-संयोगस्य तत्तद्-अर्थ-ज्ञानत्वे ऽपि तस्य स्व-ानुकूल-व्यापृतिमच्-चैतन्याश्रयत्व-सम्बन्धेनात्मन्य् एव सत्त्वात् तस्यैव ज्ञातृत्वं नार्थादेर् इत्य् उपलम्भ-बलाद् व्यवस्थाप्यम्, यथा आलोक-अर्थ-संयोगस्यैव प्रकाशत्वे ऽपि प्रकाशकत्वं स्व-धर्म-भूतालोक-प्रसरण-वशात् सूर्यादेर् एव नार्थस्य तद्वद् इति । यद्वा विषय-ानुयोगिक-संयोगाभावाद् इति विषयेणेत्यादेर् अर्थः । तस्य संयोगः विषय-प्रतियोगिक-संयोगः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4326,6 +4810,8 @@ It cannot be said that since conjunction exists in both (the object and consciou
 न घटादेः ।+++(4)+++
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 Although illumination is only relation with light, the source of light alone, such as the sun, rather than the pot and the like is considered to be the manifester.
@@ -4334,6 +4820,7 @@ Although illumination is only relation with light, the source of light alone, su
 <details><summary>मूलम्</summary>
 
 यथा खलु आलोकसम्बन्धेऽपि प्रकाशे सूर्यादेरेव प्रकाशकत्वं न घटादेः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4350,6 +4837,8 @@ Although illumination is only relation with light, the source of light alone, su
 "स एव जानाती"त्य् उपपद्यते ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 If it be suggested that in as much as light is dependent upon the sun, the latter alone is considered the possessor of this quality (light) and that the manifestation of other objects is due to the conjunction with this quality, (we reply) if that be so, in the present case also, the description 'He knows' legitimately applies only to the self who gets into contact with objects through the aid of consciousness, in as much as the latter is his quality.
@@ -4360,10 +4849,10 @@ If it be suggested that in as much as light is dependent upon the sun, the latte
 अथ सूर्यादितन्त्रत्वादालोकस्य स एव तद्धर्मी तत्सम्बन्धेनअर्थान्तरस्य प्रकाश (क) इत्युच्यते, इहापि तर्हि चैतन्यस्यात्मधर्मत्वात्तेनअर्थान्तरं स्पृशन्स एव जानातीत्युपपद्यते ।
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 एवं प्रथमं पक्षम् उपपाद्य तत्तद्-अर्थ-सम्बद्धं चैतन्यम् एव तत्तद्-अर्थ-ज्ञानम् इति द्वितीयं पक्षं शङ्का-समाधान-मुखेन व्यवस्थापयति अथेति । प्रकाशः प्रकाशकः । [[सूर्यादितन्त्रत्वम्सूर्याद्यधीनस्वरूपस्थितिप्रवृत्तिकत्वं|सूर्यादि-तन्त्रत्वं सूर्याद्य्-अधीन-स्वरूप-स्थिति-प्रवृत्तिकत्वं]] तद्-अपृथक्सिद्ध-विशेषणत्वं च । तत्तद्-अर्थ-सम्बद्धालोकाश्रयस्यैव सूर्यादेः प्रकाशकत्वम् इव तत्तद्-अर्थ-सम्बद्ध-चैतन्य-वत आत्मन एव ज्ञातृत्वम् इत्य् अर्थः । अयम् एव मुख्यः पक्षः । ज्ञातृत्वस्य साक्षाद् आत्मनि सङ्गतेर् इति भावः ।
+</details>
 </details>
 
 ### निगमनम्
@@ -4375,6 +4864,8 @@ If it be suggested that in as much as light is dependent upon the sun, the latte
 अन्यत् +++(वस्तु)+++ तु निमित्त-भेदानुसारेण जानाति, न जानाति चेति ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 From all this it has to be concluded that the soul has certainly consciousness for its essential nature, and is aware of itself at all times; and that in regard to other objects (besides itself), owing to various causal conditions, it has to be said 'He knows', 'He does not know'.
@@ -4385,10 +4876,10 @@ From all this it has to be concluded that the soul has certainly consciousness f
 तत्सिद्धं चैतन्यस्वभाव एवायमात्मा आत्मानं विदन्नेवास्ते; अन्यत्तु निमित्तभेदानुसारेण जानाति न जानाति चेति ।
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 अनन्य-साधन इत्य् उक्तम् अनन्याधीन-सिद्धित्वं चैतन्य-स्वभावत्वं च आत्मनो निगमयति तत्सिद्धमिति । चैतन्य-स्वभाव एव ज्ञातृत्व-स्वभाव एव । अनेन ज्ञानस्यागन्तुकत्वं निरस्तम् । [[आत्मनं|आत्मानं]] विदन्न् एवास्ते नित्यानन्याधीन-स्वप्रकाशवान् एवास्ते । अनेनात्मनः प्रकाशस्यागन्तुकत्वं ज्ञान-प्रयुक्तत्वं च व्यावर्तितम् । निमित्त-भेदानुसारेण इन्द्रिय-लिङ्गादि-ज्ञान-ार्थ-सन्निकर्ष-ोपाध्य्-अन्वय-व्यतिरेकानुविधानतः । शिष्टं स्पष्टम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4396,7 +4887,10 @@ From all this it has to be concluded that the soul has certainly consciousness f
 (इति धर्म-भूत-ज्ञानस्य संशयाद्य्-अवान्तर-भेदोपपादनम्)
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मूलम्</summary>
 
 (इति धर्मभूतज्ञानस्य संशयाद्यवान्तरभेदोपपादनम्)
+</details>
 </details>

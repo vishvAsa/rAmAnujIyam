@@ -13,6 +13,8 @@ title = "१७ पाशुपतादि-समता"
 व्याघातस् स्यात् परस्परम् ॥  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 [[42]]  
@@ -21,13 +23,13 @@ If one replies, let the argument stand,
 we shall have the defect of mutual exclusion. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 किञ्च -  
 
 इत्थं पाशुपतादीनां न्यायः किं दण्डवारितः ।  
 तथाऽस्त्विति यदि ब्रूयाद् व्याघातस्स्यात् परस्परम् ॥  
+</details>
 </details>
   
 
@@ -40,17 +42,19 @@ we shall have the defect of mutual exclusion.
 यद्वद् वेदस्यापौरुषेयता ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 And Vasudeva's authorship of the Tantra, which is commonly known to everybody,  
 can no more be rejected than the preferpersonal origin of the Veda. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 सर्वलोकप्रसिद्धा च वासुदेवप्रणीतता ।  
 न हातुं शक्यते यद्वद्वेदस्यापौरुषेयता ॥
+</details>
 </details>
 
 ## अनुदय-विपर्यास-विशयाः
@@ -64,13 +68,14 @@ can no more be rejected than the preferpersonal origin of the Veda.
 इति ।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 Or else, if someone says that 
 
 > (Is) any of the three means of knowledge is, in the case of ~~Pasupata~~ Tantra, cancelled by non-appearance (sc. of knowledge.), reversion and dubiety, 
 </details>
-
 
 <details><summary>नरसिंहः</summary>
 
@@ -83,6 +88,7 @@ Cf. Slokavārtika ( I. 1. 2 ) śl.54a:
 
 अथो कश्चिद् ब्रूयादनुदयविपर्यासविशयैस्त्रिरूपे प्रामाण्ये कतरदिह जोघुष्यत इति ।  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -94,6 +100,8 @@ Cf. Slokavārtika ( I. 1. 2 ) śl.54a:
 > इति ज्ञात्वा  
 नियमित-मदश् शाम्यतु भवान् ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -114,4 +122,5 @@ Your worship better keep quiet.
 > किन्नु त्वदभिलषितं  
 > लागुडमते तदेवेति ज्ञात्वा  
 > नियमितमदश्शाम्यतु भवान्।
+</details>
 </details>

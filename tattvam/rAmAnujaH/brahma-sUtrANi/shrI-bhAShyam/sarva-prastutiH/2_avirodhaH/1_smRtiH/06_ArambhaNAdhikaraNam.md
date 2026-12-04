@@ -8468,6 +8468,8 @@ The Brahman Himself. who, because of His having all the intelligent and non-inte
 तत् कदाचित् स्वस्मात् +++(→स्व-शरीरान्तरात्)+++ स्व-शरीरतयापि पृथग्-व्यपदेशानर्ह-सूक्ष्म-दशापन्न-चिद्-अचिद्-वस्तु-शरीरम्। तत्-कारणावस्थं ब्रह्म।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विश्वास-टिप्पनी</summary>
 
 अत्र स्वस्मात् स्व-शरीरतया ऽपि पृथग्-व्यपदेशानर्हम् इत्य् उक्त्वा  
@@ -8475,8 +8477,6 @@ The Brahman Himself. who, because of His having all the intelligent and non-inte
 अतः, स्वस्माद् इत्यनेन व्यक्तं "स्वरूपमात्राद्" इति न विवक्षितम्, प्रत्युत सविशेषत् सशरीरात् स्वस्मात् इति ।  
 फलितम् एतत् - स्वशरीरान्तराद् इदं सूक्ष्मदशापन्नं पृथङ् न व्यपदेश्यम्।
 </details>
-
-<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 

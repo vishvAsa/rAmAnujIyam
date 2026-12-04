@@ -9,6 +9,8 @@ title = "१० न वेद-बाह्यम्"
 > किं तर्हि तद्-अर्थ-स्मरणवत् तन्-मूल-भूत-वेद-वाक्य-स्मरणं नानुवर्तते पाञ्च-रात्रिकाणाम् ?  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 89\. OBJECTION.  
@@ -18,10 +20,10 @@ has persisted among the Pañcaratrikas,
 whereas the meaning of these words apparently does persist?  
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 ननु वेदमूला एव चेदेताः पञ्चरात्रस्मृतयः किं तर्हि तदर्थस्मरणवत्तन्मूलभूतवेदवाक्यस्मरणं नानुवर्तते पाञ्चरात्रिकाणाम् ।  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -31,6 +33,8 @@ whereas the meaning of these words apparently does persist?
 > इति युक्तम्,   
 न हि यतः प्रामाण्यं तदेव विस्मर्तुं युक्तम् ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -56,11 +60,14 @@ for it is not proper to forget that from which the meaning's authority derives.
 न चार्थस्मरणस्य प्रयोजनवत्त्वात् तस्य विफलत्वात् तदनादरणीयमिति युक्तम्,   
 न हि यतः प्रामाण्यं तदेव विस्मर्तुं युक्तम् ।  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > अथ विस्मरणोपपत्तये प्रलीन-नित्यानुमेय-शाखा-मूलता आश्रीयते।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -80,6 +87,7 @@ Cf. ibid : I-iii-1, P.73:
 
 अथ विस्मरणोपपत्तये प्रलीननित्यानुमेयशाखामूलता आश्रीयते।  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -88,6 +96,8 @@ Cf. ibid : I-iii-1, P.73:
 > नित्यानुमेय-प्रलीन-शाखयोस्तु स्व-रूप-सिद्धिर् एव दुर्लभा ।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 then whatever doctrine a person adopts  
@@ -95,10 +105,10 @@ he can always make authoritative simply by attributing it to a lost śākhā;
 however, it is hard to prove what a lost or deducible śākhā actually contain. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 > तदा यदेव येन प्रमाणतया परिगृहीतं  स तत्प्रलीनशाखामस्तके निक्षिप्य प्रमाणीकुर्यात्नित्यानुमेयप्रलीनशाखयोस्तु स्वरूपसिद्धिरेव दुर्लभा ।  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -109,6 +119,8 @@ however, it is hard to prove what a lost or deducible śākhā actually contain.
 इति ग्रन्थ-प्रणयन-प्रयास-वैयर्थ्यम् ।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 Or if these traditions are based on an extant Sakha,  
@@ -116,10 +128,10 @@ then others would know it as well as the author,
 and hence his taking the trouble of promulgating these texts would be purposeless. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 अथ विद्यमानशाखामूला एव ताः स्मृतयः तदा तत्प्रणेतृवदन्येऽपि तत एवोपलभेरन् इति ग्रन्थप्रणयनप्रयासवैयर्थ्यम् ।  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -132,6 +144,8 @@ and hence his taking the trouble of promulgating these texts would be purposeles
 तद्-अर्थं **संक्षिप्योपदिदेशेति**  
 न किञ्चिद् अनुपपन्नम् ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -147,10 +161,10 @@ to condense the meaning of the Veda in an easily comprehensible way and to teach
 On this showing, nothing is unestablished.  
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 अत्रोच्यते स खलु भगवान् अमोघसहजसंवेदनसाक्षाद्भवदखिलवेदराशिर्विप्रकीर्णविविधविध्यर्थवादमन्त्रात्मकानेकशाखाध्ययनधारणादिष्वधीरधियो भक्तानवलोक्य तदनुकम्पया लघुनोपायेन तदर्थं संक्षिप्योपदिदेशेति न किञ्चिदनुपपन्नम् ।  
+</details>
 </details>
 
 
@@ -165,6 +179,8 @@ On this showing, nothing is unestablished.
 
 इति, 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -188,6 +204,7 @@ Mahābhārata, śāntiparvan, ch. 348. śl. 64.
 
 इति, 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -195,6 +212,8 @@ Mahābhārata, śāntiparvan, ch. 348. śl. 64.
 तन्त्र-टीका-कृत-परिश्रमाणाम् अनायास-परिहार्या  
 इति नेह प्रपञ्च्यते ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -214,12 +233,15 @@ This is another name for Tantravārtika of Kumārila Bhaṭṭa.
 
 एते च मन्वादिसमस्तस्मरणसाधारणाः पर्यनुयोगास्तन्त्रटीकाकृतपरिश्रमाणामनायासपरिहार्या इति नेह प्रपञ्च्यते ।  
 </details>
+</details>
 
 ## न वेद-निन्दा
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > ननु चेदं वेद-मूलत्वं पञ्च-रात्र-तन्त्राणाम् अनुपपन्नं वेद-निन्दा-दर्शनात्, 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -238,6 +260,7 @@ See p. 17 above, for the pūrvapakṣa-view.
 
 ननु चेदं वेदमूलत्वं पञ्चरात्रतन्त्राणामनुपपन्नं वेदनिन्दादर्शनात्, 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -248,6 +271,8 @@ See p. 17 above, for the pūrvapakṣa-view.
 > 
 > इति, 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -272,6 +297,7 @@ Cf. Aniruddha Saṁhitā Ch. I:
 
 उक्तं हि चतुर्षु वेदेषु पुरुषार्थमलभमानः शाण्डिल्य (प्. ५२) इदं शास्त्रमधीतवान् इति, 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -280,6 +306,8 @@ Cf. Aniruddha Saṁhitā Ch. I:
 अपि तु - निन्दिताद् इतरत् प्रशंसितुं -
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 REFUTATION.  
@@ -287,7 +315,7 @@ This is the objection of someone
 who does not know the distinct meaning of the statement.  
 For this censure does not mean to censure something deserving of censure,  
 but rather to praise something else than that which is censured.
-</details> 
+</details>
 
 <details><summary>नरसिंहः</summary>
 
@@ -319,12 +347,13 @@ but rather to praise something else than that which is censured.
 > इति । [ I, 3, 4 ]
 
 न हि ... Vide Śābarabhāṣya under II-iv-20, P.139, lines 27 & 28.
-</details> 
+</details>
 
 <details><summary>मूलम्</summary>
 
 अनवगतवचनव्यक्तेरयं पर्यनुयोगः, न हि निन्दा निन्द्यं निन्दितुं प्रवर्तते  
 अपि तु  निन्दितादितरत्प्रशंसितुं
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -335,6 +364,8 @@ but rather to praise something else than that which is censured.
 
 इत्य्-अनुदित-होम-निन्दा उदित-होम-प्रशंसार्थेति गम्यते ।+++(5)+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -357,6 +388,7 @@ Cf. also Taittirīya Brāhmaṇa II. 1. 2. 7:
 
 यथैतरेयकब्राह्मणे प्रातः प्रातरनृतं ते वदन्ति इत्यनुदितहोमनिन्दा उदितहोमप्रशंसार्थेति गम्यते।  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -369,6 +401,8 @@ Cf. also Taittirīya Brāhmaṇa II. 1. 2. 7:
 
 इति साम-वेद-निन्दा इतर-वेद-प्रशंसार्था, 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -395,6 +429,7 @@ Manusmṛti IV. 124.
 सामवेदस्तु पित्र्यः स्यात् तस्मात्तस्याशुचिर्ध्वनिः ॥  
 इति सामवेदनिन्दा इतरवेदप्रशंसार्था, 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -412,6 +447,8 @@ Manusmṛti IV. 124.
 इति महा-भारत-प्रशंसार्थेति गृह्यते  
 न वेद-निन्देति ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -440,21 +477,24 @@ but to bestow praise on the Mahabharata.
 
 इति महाभारतप्रशंसार्थेति गृह्यते न वेदनिन्देति ।  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवं पञ्चरात्रप्रशंसेति गम्यते ।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 In this same way the above statement must be taken as praise of the Pancarãtra. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 एवं पञ्चरात्रप्रशंसेति गम्यते ।  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -465,6 +505,8 @@ In this same way the above statement must be taken as praise of the Pancarãtra.
 तथा ऽत्रापि **भविष्यति** ॥  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 Just as the censure of the pre-dawn oblation etc.  
@@ -473,11 +515,11 @@ since elsewhere in the same texts they are praised,
 so will it be in our case too. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 अथानुदितहोमादेरन्यत्र स्तुतिदर्शनात् ।  
 अतत्परत्वं निन्दायास्तथात्रापि भविष्यति ॥  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -485,16 +527,18 @@ so will it be in our case too.
 वेदप्रशंसा बहुशः पञ्चरात्रेऽपि दृश्यते ।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 [[77]]  
 In Pañcaratra, too, we frequently find praise of the Veda; 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 वेदप्रशंसा बहुशः पञ्चरात्रेऽपि दृश्यते ।  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -506,6 +550,8 @@ In Pañcaratra, too, we frequently find praise of the Veda;
 
 इत्यादौ ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -526,6 +572,7 @@ To be identified.
 वेदान्तैरिदमेवोक्तं तत्त्वज्ञानोपपादकैः ॥  
 इत्यादौ ।  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -539,6 +586,8 @@ To be identified.
 इति ।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 91\. Besides in the quotation caturşu vedeşu  (supra §17)  
@@ -546,10 +595,10 @@ the meaning is not that there is no purpose of human importance in the Vedas
 but simply "failing to find the purpose of human importance which is in the Vedas..." 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 अपि च "चतुर्षु वेदेषु" इति नायमर्थः वेदेषु पुरुषार्थो नास्तीति किन्तु यस्तेषु पुरुषार्थस्तमलभमान इति ।  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -558,6 +607,8 @@ but simply "failing to find the purpose of human importance which is in the Veda
 +++(येन "वेदेषु पुरुषार्थो वर्ततय्" इत्य् अर्थं गृह्णीयात्)+++
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 OBJECTION. However, the principal connection in this sentence is between  
@@ -565,10 +616,10 @@ OBJECTION. However, the principal connection in this sentence is between
 not between "purpose of human importance" and "in the Vedas." 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 ननु "पुरुषार्थम्" "अलभमान" इत्यन्वयो न "वेदेषु पुरुषार्थम्" इति, 
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -576,16 +627,18 @@ not between "purpose of human importance" and "in the Vedas."
 मैवं - व्यावर्त्याभावात्,  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 REFUTATION. Don't argue like that,  
 for there is no negation in the sentence. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 मैवं - व्यावर्त्याभावात्,  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -598,6 +651,8 @@ for there is no negation in the sentence.
 इति पञ्च-रात्र-श्रुत्योर् ऐकार्थ्यम् एव प्रतीयते ।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 For it is not so that this purpose of human importance is absent from the Vedas;  
@@ -607,10 +662,10 @@ he learnt the Pañcarātra Sastra,"
 conveys that both Revelation and Pañcaratra have the same meaning.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 न हि वेदेष्वेवायं पुरुषार्थो न लभ्यते अतो वेदेषु यः पुरुषार्थस्तमलभमानः तदभिलाषी पञ्चरात्रशास्त्रमधीतवानिति पञ्चरात्रश्रुत्योरैकार्थ्यमेव प्रतीयते ।  
+</details>
 </details>
 
 ## दीक्षादौ
@@ -624,6 +679,8 @@ conveys that both Revelation and Pañcaratra have the same meaning.
 न ह्य् उपनयनादि-संस्कृतानां ज्योतिष्-टोमादि-कर्माङ्गतया  
 दीक्षादि-संस्कार-विधायकम् "आग्ना-वैष्णवम्" इत्य्-आदि-वाक्यम् अवैदिकं भवति ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -662,6 +719,7 @@ Also cf. Aitareya Brāhmaṇa. I. 1:
 
 यत्पुनरुक्तमुपनयनादिसंस्कृतानां भगवदाराधनार्थतया दीक्षालक्षणसंस्कारविधानादवैदिकत्वमिति तदयुक्तं न ह्युपनयनादिसंस्कृतानां ज्योतिष्टोमादिकर्माङ्गतया दीक्षादिसंस्कारविधायकम् आग्नावैष्णवम् इत्यादिवाक्यमवैदिकं भवति ।  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -671,6 +729,8 @@ Also cf. Aitareya Brāhmaṇa. I. 1:
 तस्य संस्कारान्तरत्व-सिद्धिः,  
 तत्-सिद्धौ च तस्यावैदिकत्व-सिद्धिर् इत्य् अन्योन्याश्रयणात् ।+++(4)+++  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -683,10 +743,10 @@ it is proved that these sacraments are really different;
 and if the latter is proved, it is proved that Pañcaratra Sastra is non Vedic.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 अथ वैदिकसंस्कारात् संस्कारान्तरविधानं हेतुः, तदनुपपन्नं सिद्धे हि पञ्चरात्रशास्त्रस्य अवैदिकत्वे तस्य संस्कारान्तरत्त्वसिद्धिः तत्सिद्धौ च तस्यावैदिकत्वसिद्धिरित्यन्योन्याश्रयणात् ।  
+</details>
 </details>
 
 
@@ -696,17 +756,19 @@ and if the latter is proved, it is proved that Pañcaratra Sastra is non Vedic.
 उत कतिपयेभ्यः संस्कारेभ्यः?  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 Moreover, the ground is either that the Pancarātra sacraments are different from all Vedic sacraments,  
 or that they are different from some Vedic sacraments. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 किञ्च समस्तवैदिकसंस्कारेभ्यः संस्कारान्तरत्वं वा हेतुः,  
 उत कतिपयेभ्यः संस्कारेभ्यः?  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -715,6 +777,8 @@ or that they are different from some Vedic sacraments.
 उपनयनादि-संस्कारस्यापि चौलादि-संस्कारात् संस्कारान्तरत्वेनावैदिकत्व-प्रसङ्गात्, 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 Not the latter alternative,  
@@ -722,10 +786,10 @@ for this would mean that the sacrament of Initiation ctc. is non-Vedic
 because it is different from the sacrament of Tonsure; 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 न तावदनन्तरः कल्पः उपनयनादिसंस्कारस्यापि चौलादिसंस्कारात् संस्कारान्तरत्वेनावैदिकत्वप्रसङ्गात्, 
+</details>
 </details>
 
 
@@ -736,6 +800,8 @@ because it is different from the sacrament of Tonsure;
 असिद्धश्च समस्त-वैदिक-संस्कार-व्यतिरेकः -  
 पञ्च-रात्र-शास्त्रस्यापि वैदिकत्वाद् इत्य् उक्तम् एव ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -750,6 +816,7 @@ is disproved on the ground that Pañcarātra Sastra is Vedic.
 
 न चान्त्यः कल्पः, उक्तदोषानतिवृत्तेः, न ह्युपनयनं समस्तवैदिकसंस्कारेभ्यः संस्कारान्तरमसिद्धश्च समस्तवैदिकसंस्कारव्यतिरेकः पञ्चरात्रशास्त्रस्यापि वैदिकत्वादित्युक्तमेव ।  
 </details>
+</details>
 
 ## विद्या-स्थान-परिगणना
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -761,6 +828,8 @@ is disproved on the ground that Pañcarātra Sastra is Vedic.
 
 इति तद् अपि द्वैपायन-वाल्मीकि-प्रणीत-भारत-रामायणादि-ग्रन्थैर् अनैकान्तिकम् ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -779,6 +848,7 @@ See P.19 above, for pūrvapakṣa.
 
 यदपि धर्मप्रमाणत्वाभिमतचतुर्दशविद्यास्थानेष्वपरिगणितत्वात् पाशुपतादितन्त्रवत् त्रयीबाह्यत्त्वमिति तदपि द्वैपायन -वाल्मीकिप्रणीतभारतरामायणादिग्रन्थैरनैकान्तिकम् ।  
 </details>
+</details>
 
 ## व्यासेनाङ्गीकारः
 
@@ -789,6 +859,8 @@ See P.19 above, for pūrvapakṣa.
 भागवतं शास्त्रं निरस्यतीत्य् उत्प्रेक्ष्येत ।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 The objection that Pancharatra is non-Vedic  
@@ -796,7 +868,7 @@ because it is rejected by the blessed Badarayana is incorrect.
 For how could the blessed dvaipAyana be thought to reject the Bhagavata doctrine,  
 while he himself is a supreme Bhagavata,  
 model for the all the world?
-</details >
+</details>
 
 <details><summary>Buitenen - Notes</summary>
 
@@ -813,6 +885,7 @@ See ibid.
 यत्तु भगवता बादरायणेन निरस्तत्वादिति तदसत्,  
 कथं हि भगवान् द्वैपायनः सकललोकादर्शभूतपरमभागवतो भागवतं शास्त्रं निरस्यतीत्युत्प्रेक्ष्येत ।  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -823,6 +896,8 @@ See ibid.
 **आविध्य** मतिमन्थानं  
 दघ्नो घृतम् **इवोद्धृतम्** ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -842,6 +917,7 @@ Māhābhārata, śānti, 331. 2-3.
 इदं शतसहस्राद्धि भारताख्यानविस्तरात् ।  
 आविध्य मतिमन्थानं दघ्नो घृतमिवोद्धृतम् ॥
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -852,6 +928,8 @@ Māhābhārata, śānti, 331. 2-3.
 ओषधीभ्यो यथाऽमृतम् ॥  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 and curds from milk,  
@@ -860,11 +938,11 @@ the Aranyaka from the Vedas,
 and the amṛta from the herbs 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 नवनीतं यथा दघ्नो द्विपदां ब्राह्मणो यथा ।  
 आरण्यकं च वेदेभ्य ओषधीभ्यो यथाऽमृतम् ॥  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -874,6 +952,8 @@ and the amṛta from the herbs
 साङ्ख्य-योग-कृतान्तेन  
 पञ्च-रात्रानु-**शब्दितम्** ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -892,6 +972,7 @@ Ibid. 326. 100.
 इदं महोपनिषदं चतुर्वेदसमन्वितम् ।  
 साङ्ख्ययोगकृतान्तेन पञ्चरात्रानुशब्दितम् ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -900,6 +981,8 @@ Ibid. 326. 100.
 ऋग्-यजुस्-सामभिर् जुष्टम्  
 अथर्वाङ्गिरसैस् तथा ॥  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -920,6 +1003,7 @@ Ibid. (Gorakhpur edn.) 322. 33a, 41b.
 इदं श्रेय इदं ब्रह्म इदं हितमनुत्तमम् ।  
 ऋग्यजुस्सामभिर्जुष्टमथर्वाङ्गिरसैस्तथा ॥  
 </details>
+</details>
   
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -927,6 +1011,8 @@ Ibid. (Gorakhpur edn.) 322. 33a, 41b.
 
 इति, 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -945,6 +1031,7 @@ Ibid. (Critical edn.) 322.41a.
 भविष्यति प्रमाणं वै एतदेवानुशासनम् ।  
 इति, 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -955,6 +1042,8 @@ Ibid. (Critical edn.) 322.41a.
 **अर्चनीयश्** च **सेव्यश्च**  
 **पूजनीयश्** च माधवः ॥  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -979,6 +1068,7 @@ One of the chief characteristics of the Pañcarātra-religion is its liberal cat
 ब्राह्मणैः क्षत्रियैर्वैश्यैः शूद्रैश्च कृतलक्षणैः ।  
 अर्चनीयश्च सेव्यश्च पूजनीयश्च माधवः ॥  
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -990,6 +1080,8 @@ One of the chief characteristics of the Pañcarātra-religion is its liberal cat
 
 इति । 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -1011,15 +1103,19 @@ Cf. Īśvarasaṁhitā I. 10 for a similar statement.
 
 इति । 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तथा शान्तिपर्वण्यपि  -  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मूलम्</summary>
 
 तथा शान्तिपर्वण्यपि  -  
+</details>
 </details>
 
 
@@ -1030,6 +1126,8 @@ Cf. Īśvarasaṁhitā I. 10 for a similar statement.
 दीक्षिताय विशेषेण  
 प्रसीदेन् नान्यथा हरिः ॥  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -1106,6 +1204,7 @@ Cf. also Aniruddha Saṁhitā ch. IV and Viṣṇu Saṁhitā ch. X for differen
 अवश्यं वैष्णवो दीक्षां प्रविशेत् सर्वयत्नतः ।  
 दीक्षिताय विशेषेण प्रसीदेन्नान्यथा हरिः ॥  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1116,6 +1215,8 @@ Cf. also Aniruddha Saṁhitā ch. IV and Viṣṇu Saṁhitā ch. X for differen
 स्त्रियं च वर्षाकाले  
 तु पञ्चरात्रविधानतः ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -1135,6 +1236,7 @@ To be traced out.
 शरदः समये वैश्यं हेमन्ते शूद्रमेव च ॥  
 स्त्रियं च वर्षाकाले तु पञ्चरात्रविधानतः ॥
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1143,6 +1245,8 @@ To be traced out.
 
 > वेदैश् चतुर्भिस् समितं मेरौ महागिरौ ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -1162,11 +1266,10 @@ Mahābhārata, śānti*, 322. 28b:
 वेदैश्चतुर्भिस्समितं मेरौ महागिरौ ।  
 </details>
 
-
-
 <details><summary>राम-मिश्रः</summary>
 
 (सम -शब्दात्ताद्धितेन इतच्प्रत्ययेन व्युत्पन्नः समितशब्दो भवति तुल्यार्थः ।)
+</details>
 </details>
 
 
@@ -1179,6 +1282,8 @@ Mahābhārata, śānti*, 322. 28b:
 पञ्च-रात्रं निराकुर्यात्  
 कथं द्वैपायनः स्वयम् ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -1197,4 +1302,5 @@ Yāmuna holds Vyāsa, the author of the Mahābhārata to be one with Bādarāya�
 एवमादिवचोभङ्गीशतैस्सादरमीरितैः ॥  
 वेदान्तसारसर्वस्वमात्मीयं परमं मतम् ।  
 पञ्चरात्रं निराकुर्यात् कथं द्वैपायनः स्वयम् ।  
+</details>
 </details>

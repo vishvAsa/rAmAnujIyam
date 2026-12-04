@@ -10,6 +10,8 @@ title = "०१ प्रामाण्यम्"
 परम-पुरुष-विरचित-निरतिशय-निश्रेयस-गोचर-पञ्चरात्र-तन्त्र-प्रामाण्ये **विप्रतिपद्यन्ते** ।+++(5)+++
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 4. There are certain people whose minds are confused by the noise of multitudes of sophisms and falsehoods which are borrowed from anyone that comes and claiming superiority for their own studies and learning, and pretending to protect the Way of the Veda,' they refuse to accept the authority of Pañcaratra Tantra which, being composed by the Supreme Person Himself, leads to unparalleled beatitude. 
@@ -37,17 +39,19 @@ upadiṣṭaṃ pañcarātraṃ tena lokahitaiṣiṇā,
 इह केचिद्यतस्ततोऽवगतकतिपयकुतर्ककल्कविस्फूर्जितविजितमनसस्त्रयीमार्गसंरक्षणव्याजेन निजविमर्शकौशलातिशयमुपदर्शयन्तः  
 परमपुरुषविरचितनिरतिशयनिश्रेयसगोचरपञ्चरात्रतन्त्रप्रामाण्ये **विप्रतिपद्यन्ते** ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वदन्ति च ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 And they contend:
 </details>
-
 
 <details><summary>नरसिंहः</summary>
 
@@ -57,6 +61,7 @@ The Mīmāṃsaka is the pūrvapakṣin here.
 <details><summary>मूलम्</summary>
 
 वदन्ति च ।
+</details>
 </details>
 
 ## सापेक्षता
@@ -68,6 +73,8 @@ The Mīmāṃsaka is the pūrvapakṣin here.
 अनपेक्षम् अथेतरत् ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 It has been decided that Verbal Testimony is a means of knowledge in two ways: dependent testimony which depends on other authority, and independent testimony. 
@@ -78,11 +85,11 @@ It has been decided that Verbal Testimony is a means of knowledge in two ways: d
 shabda, and its synonyms, have been translated variously as Verbal Testimony, Verbal Evidence in general, or Scripture in particular, depending on the context. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 द्वेधा खलु प्रमाणत्वं वचसामवसीयते ।  
 एकम्मानान्तरापेक्षमनपेक्षमथेतरत् ॥
+</details>
 </details>
 
 ### पौरुषेयता
@@ -92,15 +99,17 @@ shabda, and its synonyms, have been translated variously as Verbal Testimony, Ve
 तत्रापि ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 These two kinds are thus distinguished:
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 तत्रापि ।
+</details>
 </details>
 
 
@@ -111,6 +120,8 @@ These two kinds are thus distinguished:
 **आसीदति** प्रमाणत्वम्  
 अनपेक्षत्व-लक्षणम् ॥+++(4)+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -131,12 +142,15 @@ Cf. Prakaraṇapañcikā II. 19:
 न तावत्पुरुषाधीनरचनं वचनं क्वचित् ।  
 आसीदति प्रमाणत्वमनपेक्षत्वलक्षणम् ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पौरुषेयं हि वचः प्रमाणान्तर-प्रतिपन्न-वस्तूपस्थापनायोपादीयमानं  
 वक्तुस् तद्-अर्थ-सिद्धिम् अनुरुध्यमानम् एव प्रमाण-भावम् अनुभवति ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -151,9 +165,9 @@ and which enables the speaker to take this fact for granted.
 prāmāna has generally been rendered with "means of knowledge," sometimes with "criterion." 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 पौरुषेयं हि वचः प्रमाणान्तर-प्रतिपन्न-वस्तूपस्थापनायोपादीयमानं  
 वक्तुस् तद्-अर्थ-सिद्धिम् अनुरुध्यमानम् एव प्रमाण-भावम् अनुभवति ।  
+</details>
 </details>

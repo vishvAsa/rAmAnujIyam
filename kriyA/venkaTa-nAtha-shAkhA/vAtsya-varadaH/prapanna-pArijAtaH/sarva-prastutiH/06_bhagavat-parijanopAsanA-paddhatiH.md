@@ -3,11 +3,14 @@ title = "०६ भगवत्-परिजनोपासना-पद्ध�
 
 +++
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 CHAPTER VI. 
 ON THE WORSHIP OF THE ATTENDANTS ON GOD. 
 
+</details>
 </details>
 
 
@@ -19,6 +22,8 @@ ON THE WORSHIP OF THE ATTENDANTS ON GOD.
 प्रपन्नेन विशेषतः ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 I. 1. Then the goddess Lakshmi ought to be specially worshipped by a Prapanna, along with (the goddesses) Bhumi, Nila and such others, also with Sutravati and other attendants (on Lakshmi). 
@@ -29,6 +34,7 @@ I. 1. Then the goddess Lakshmi ought to be specially worshipped by a Prapanna, a
 अथ लक्ष्मीः समभ्यर्च्या भूमिनीलादिभिस्सह ।  
 सूत्रवत्यादिभिश्चैव प्रपन्नेन विशेषतः ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -38,16 +44,18 @@ I. 1. Then the goddess Lakshmi ought to be specially worshipped by a Prapanna, a
 दिव्या नित्यानपायिनी ॥ २ ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 2. She is the resting place of Gurus, and the ruler of this world, the divine consort of the God of gods and is eternal and imperishable. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 गुरूणां विश्रमस्थानम् ईशानां जगतोऽस्य च ।  
 महिषी देवदेवस्य दिव्या नित्यानपायिनी ॥ २ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -58,16 +66,18 @@ I. 1. Then the goddess Lakshmi ought to be specially worshipped by a Prapanna, a
 **भक्तो** यो भुवि **दुर्लभः**" ॥ ३ ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 3. In the Pancharatra-Sastra, Vishnu has said to the attentive Vishvaksena to the effect that he who is a bhakta of Lakshmi, of Myself and of persons of your stamp,' is rare to meet with on this earth. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 यथाऽऽह भगवाञ्च्छास्त्रे विष्वक्सेनाय शृण्वते-  
 “ लक्ष्म्यां मयि च युष्मासु भक्तो यो भुवि दुर्लभः " ॥ ३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -78,16 +88,18 @@ I. 1. Then the goddess Lakshmi ought to be specially worshipped by a Prapanna, a
 देव-देवस्य वल्लभाम् ॥ ४ ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 4. After collecting all the materials for the worship of Hari, one shall worship therewith the goddess also who is the consort of the; God of gods in the same manner as he worships God. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 अनन्तरं हरेः सर्वैः उपचारैः समाहितः ।  
 तद्वत् समर्चयेत् देवीं देवदेवस्य वल्लभाम् ॥ ४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -98,6 +110,8 @@ I. 1. Then the goddess Lakshmi ought to be specially worshipped by a Prapanna, a
 प्रकारान् आत्मनो **वदन्** -  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 5. After mentioning the five kinds of manifestations like the supreme (Para), the partial (Vyuha) and others of His Self, Hari says in Tatvaratna about her glory as follows:— 
@@ -105,12 +119,11 @@ I. 1. Then the goddess Lakshmi ought to be specially worshipped by a Prapanna, a
 The manifestations of God (Isvara) according to the Pancharatra sastras are fivefold: Para, the essential and supreme manifestation, as it appears in the empyrean, (Vaikuntha) of Vishnu which is only one; Vyuha, the group of partial manifestations which are recognised as fourfold, Vasudeva, Sankarshana, Pradyumna, and Aniruddha; Vibhava, the part manifestations of cosmic energy which are innumerable as seen in the incarnations of Rama, Krishna &c., Antaryamin, the manifestation as abiding inside all beings; Archavatara, the incarnations in the form of holy images for the purpose of worship. These four grades of manifestation lead successively form the lowest image to the highest para. 
 </details>
 
-
-
 <details><summary>मूलम्</summary>
 
 अस्या वैभवमाख्याति तत्त्वतो हि (रत्ने) यथा हरिः ।  
 परव्यूहादिकान् पञ्च प्रकारान् आत्मनो वदन् /विदन्-  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -121,20 +134,21 @@ The manifestations of God (Isvara) according to the Pancharatra sastras are five
 व्याप्तिस् **साधारणी मता** ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 [[161]]  
 6. "Similarly I shall state the nature of Lakshmi, listen to me calmly. Pervasion by quality and substance is considered to be the common nature of both (Her and Me). 
 
 </details>
- 
-
 
 <details><summary>मूलम्</summary>
 
 " तथा लक्ष्म्याः स्वरूपं व वक्ष्ये शृणु समाहितः । (वि. सं.)  
 गुणतश्च स्वरूपेण व्याप्तिस्साधारणी मता ॥
 
+</details>
 </details>
 
 
@@ -146,16 +160,18 @@ The manifestations of God (Isvara) according to the Pancharatra sastras are five
 नियन्त्री च तथेश्वरी ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 7. Just as the universe is pervaded by Me both in essence and quality, all this is pervaded by Her (also). Therefore she is the Disposer and Ruler of all. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 मया यथा जगद् व्याप्तं स्वरूपेण स्वभावतः ।  
 तया व्याप्तमिदं सर्वं नियन्त्री च तथेश्वरी ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -166,17 +182,19 @@ The manifestations of God (Isvara) according to the Pancharatra sastras are five
 **वैलक्षण्यम्** इदं **शृणु** ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 8. "She is pervaded by Me and similarly I, the Lord am also pervaded by Her. Hear, therefore, Senesa! the difference between Me and Her. 
 to Me. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 मया व्याप्ता तथा साऽपि तया व्याप्तोऽहमीश्वरः ।  
 मम तस्याश्च सेनेश ! वैलक्षण्यमिदं शृणु ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -187,16 +205,18 @@ to Me.
 **ईश्वरो** वेद-विश्रुतः ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 9. "My consort who is the ruler of all is subservient To Her as well as the universe that I am the Lord is well-known in the Vedas. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 मच्छेषभूता सर्वेषामीश्वरी वल्लभा मम ।  
 तस्याश्च जगतश्चाहमीश्वरो वेदविश्रुतः ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -207,16 +227,18 @@ to Me.
 मच्-छास्त्रेष्व् अपि मानद ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 10. "That the twofold power of manifestation (Nityavibhuti Etenal manifestation and Lilavibhuti: sportive manifestation) is at the disposal of both Her and Me, is evident, O mānada; (my pride!) from the Vedanta and the Pancharatra-Sastra taught by Me. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 अस्या मम च शेषं हि विभूतिरुभयात्मिका ।  
 इति श्रुतिशिरस्सिद्धं मच्छास्त्रेष्वपि मानद ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -229,17 +251,19 @@ to Me.
 व्याप्तिर् वेदान्तपारग!"।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 11. "In the same way Bhumi and Nila are also considered subservient to Me. As pervasion by intelligence is laid down to all souls, to these two is prescribed only pervasion by quality and not by substance." 
 </details>
-
 
 <details><summary>मूलम्</summary>
 
 तथा भूमिश्च नीला च शेषभूते मते मम ।  
 तथाऽऽत्मनां च सर्वेषां ज्ञानतो व्याप्तिरिष्यते ॥
 स्वरूपतस्तु न तयोः व्याप्तिर्वेदान्तपारग!"।  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -250,16 +274,18 @@ to Me.
 व्याप्तिम् ऐश्वर्यम् आह च-  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 12.-13. In the same sastra elsewhere, Lakshmi Herself has also said about the relation between Herself and Her Lord, their pervasion and rulership. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 अस्मिन् शास्त्रे यथाऽन्यत्र तथा लक्ष्मीरपि स्वयम् ।  
 स्वस्य नाथस्य सम्बन्धं व्याप्तिमैश्वर्यमाह च-  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -272,18 +298,20 @@ to Me.
 स्वात्म-भूता ऽनपायिनी ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 By reason of His being (the Lord and appropriator) inseparably united with Her the Brahman is said to be non-dualistic (advaita.) 
 14. "That Supreme energy of Brahman, which is as is light to the moon, is the goddess Lakshmi, who is coexistent with Brahman in all His conditions, and who is in His own nature indestructible.+++(??)+++ 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 “ अपृथग्भूतशक्तित्वात् ब्रह्माद्वैतं तदुच्यते ॥ (ल. त. 2\. 11.)
 तस्य या परमा शक्तिर् ज्योत्स्नेव हिमदीधितेः ।  
 सर्वावस्थागता देवी स्वात्मभूताऽनपायिनी ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -296,6 +324,8 @@ By reason of His being (the Lord and appropriator) inseparably united with Her t
 साऽहम् **अस्मि** सनातनी।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 "I am that ancient (or eternal) One who is the[[162]] ''I-ness' of Brahman. He, the Brahman, is the (essence) or the inner Self of all beings, and after becoming 'I' of all beings is known as Hari. 
@@ -306,6 +336,7 @@ By reason of His being (the Lord and appropriator) inseparably united with Her t
 अहन्ता ब्रह्मणस्तस्य साऽहमस्मि सनातनी।  
 आत्माऽस्मि सर्वभूतानाम् अहम्भूतो हरिः स्मृतः॥ (ल. तं. 17.)  
 अहन्ता सर्वभूतानां साऽहमस्मि सनातनी।  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -318,6 +349,8 @@ By reason of His being (the Lord and appropriator) inseparably united with Her t
 ततस् तच् छाश्वतं पदम् ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 I am, therefore, that ancient One who is the 'I-ness' of all beings. 
@@ -325,12 +358,12 @@ I am, therefore, that ancient One who is the 'I-ness' of all beings.
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 येन भावेन भवति वासुदेवः सनातनः ॥
 भवतस्तस्य देवस्य स भावोऽहमितीरिता ।  
 भवद्भावात्मकं ब्रह्म ततस्तच्छाश्वतं पदम् ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -340,6 +373,8 @@ I am, therefore, that ancient One who is the 'I-ness' of all beings.
 लक्ष्मी-नारायणाख्यं तत्  
 ततो **ब्रह्म** सनातनम् ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>English</summary>
 
@@ -351,6 +386,7 @@ I am, therefore, that ancient One who is the 'I-ness' of all beings.
 भवान् नारायणो देवो भावो लक्ष्मीरहं परा ।  
 लक्ष्मीनारायणाख्यं तत् ततो ब्रह्म सनातनम् ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -360,16 +396,18 @@ I am, therefore, that ancient One who is the 'I-ness' of all beings.
 सा **ऽहन्ता परिकीर्तिता** ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 18.-19. "The notion of 'I' is got only as united with 'I-ness.' And that which takes its rise in the notion of 'I' is known as 'I-ness.' 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 अहन्तया समायुक्तो (क्रान्तो) ह्यहमर्थः प्रसिद्ध्यति ।  
 अहमर्थसमुत्था च साऽहन्ता परिकीर्तिता ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -379,6 +417,8 @@ I am, therefore, that ancient One who is the 'I-ness' of all beings.
 तादात्म्यं **विद्धि** सम्बन्धं  
 मम नाथस्य चोभयोः" ॥ २०॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>English</summary>
 
@@ -390,11 +430,11 @@ is capable of being viewed in its dual aspect of existence, *bhava*, the essence
 Lakshmi says this essence to be Narayana and attribute to be Herself; and Lakshmi-Narayana is the One Existence, the Brahman. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 अन्योन्यस्या(नेना)विनाभावात् अन्योन्येन समन्वयात् ।  
 तादात्म्यं विद्धि सम्बन्धं मम नाथस्य चोभयोः" ॥ २०॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -407,11 +447,14 @@ Lakshmi says this essence to be Narayana and attribute to be Herself; and Lakshm
 तथैवेयं द्विजोत्तम ! ।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मूलम्</summary>
 
 पराशरस्तु भगवान् आहैनां ब्रह्मरूपिणीम्-  
 “ नित्यैवैषा जगन्माता विष्णोः श्रीरनपायिनी  
 यथा सर्वगतो विष्णुः तथैवेयं द्विजोत्तम ! ।  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -421,6 +464,8 @@ Lakshmi says this essence to be Narayana and attribute to be Herself; and Lakshm
 स्त्रीनाम्नी लक्ष्मीर् मैत्रेय !  
 नानयोर् विद्यते परम्"।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>English</summary>
 
@@ -434,12 +479,11 @@ Lakshmi says this essence to be Narayana and attribute to be Herself; and Lakshm
 22. Among gods, animals and men, the glorious Hari is the masculine name and Lakshmi is the feminine name. O Maitreya! there is nothing higher than these. 
 </details>
 
-
-
 <details><summary>मूलम्</summary>
 
 देवतिर्यङ्मनुष्येषु पुन्नामा भगवान् हरिः ॥
 स्त्रीनाम्नी लक्ष्मीर्मैत्रेय ! नानयोर्विद्यते परम्"।  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -452,18 +496,19 @@ Lakshmi says this essence to be Narayana and attribute to be Herself; and Lakshm
 वात्सल्याद्य्-**उपबृंहिणीम्** ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 23.-26. I salute that consort of the Bestower of boons (Varadavallabha) who by being the Beloved of God, previous to their having recourse to her Lord occupies, of Her own accord, the position of mediatrix to men,-to men that are solely addicted to sinful deeds and are for a long time unworthy and promotes affection, mercy and such other feelings in Her Lord, 
 </details>
-
-
 
 <details><summary>मूलम्</summary>
 
 अपराधैकसक्तानाम् अनर्हाणां चिरं नृणाम् ॥
 भर्तुराश्रयणे पूर्वं स्वयं पुरुषकारताम् ।  
 वाल्लभ्येनानुतिष्ठन्तीं वात्सल्याद्युपबृंहिणीम् ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -474,16 +519,18 @@ Lakshmi says this essence to be Narayana and attribute to be Herself; and Lakshm
 सौन्दर्यादि-**विवर्धिनीम्** ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 who at the time of His becoming the means fosters knowledge, energy and other attributes in Him, who for the enhancement of the enjoyments. of the freed augments the qualities of beauty, &c, 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 उपायसमये भर्तुः ज्ञानशक्त्यादिवर्धिनीम् ।  
 मुक्तानां भोगवृद्ध्यर्थं सौन्दर्यादिविवर्धिनीम् ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -494,17 +541,19 @@ who at the time of His becoming the means fosters knowledge, energy and other at
 **वन्दे** (अर्चेत् ?) वरद-वल्लभाम् "  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 who is endowed with the three capacities of (upayatva, being the means, upeyatva, being the end, and purushakāratā, being the mediatrix), and who dwells in a lotus and is the ruler of the whole world. 
 </details>
-
 
 <details><summary>मूलम्</summary>
 
 आकारत्रयसम्पन्नाम् अरविन्दनिवासिनीम् ॥  
 अशेषजगदीशित्रीं वन्दे (अर्चेत् ?) वरदवल्लभाम् "  
 
+</details>
 </details>
 
 
@@ -516,16 +565,18 @@ who is endowed with the three capacities of (upayatva, being the means, upeyatva
 तत्-तन्-मन्त्रैः **समर्चयेत्** ॥ २७ ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 27. "Similarly one shall worship by their respective mantras Bhumi and Nila and other innumerable consorts. and the important of the eternals (nityasuris). 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 83, तथा भूमिं च नीलां च देवीश्चान्याः सहस्रशः ।  
 नित्यसूरिप्रधानांश्च तत्तन्मन्त्रैः समर्चयेत् ॥ २७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -536,16 +587,18 @@ who is endowed with the three capacities of (upayatva, being the means, upeyatva
 परिवरैस् **समर्चयेत्** ॥२८॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 28. "One shall worship with retinue the minister of Vishnu, Senesa (the commander of the hosts), under the sway of the rod; in whose hand lies the world;which is of the nature of intelligence and non-intelligence (chit and achit) ̧ 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 यद्धस्तवेत्रवशगं जगच् चिदचिदात्मकम् ।  
 विष्णोरमात्यं सेनेशं परिवरैस्समर्चयेत् ॥२८॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -556,16 +609,18 @@ who is endowed with the three capacities of (upayatva, being the means, upeyatva
 चक्रादीन्य् **आयुधानि** च ॥ १९ ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 29. In due order, one shall worship the eternals, Ananta, Garuda, and a host of others with their retinue; the weapons, disc, &c; 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 ये नित्यसूरयोऽनन्तगरुडाद्याः सहस्रशः ।  
 परिवारैः सहैतांश्च चक्रादीन्यायुधानि च ॥ १९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -576,16 +631,18 @@ who is endowed with the three capacities of (upayatva, being the means, upeyatva
 **पूजयेत्** तद्-अनु क्रमात् ॥ ३० ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 the consorts of God; the attendants of Lakshmi, Sútravati and others;-all these and their retinue. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 85, देव्यश्च सूत्रवत्याद्याः या लक्ष्म्याः परिचारिकाः ।  
 ताश्च तत्परिवारं च पूजयेत् तदनु क्रमात् ॥ ३० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -596,16 +653,18 @@ the consorts of God; the attendants of Lakshmi, Sútravati and others;-all these
 **नोपास्यास्** ते मुमुक्षुभिः ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 30. Those gods, who, having casually gone to the temple of Vishnu, serve Him, ought not to be worshipped by mumukshus unless they are ranked in the order of the eternals, [[164]] 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 86, भजन्तो (न्ते) ये तथा विष्णोरागता मन्दिरे पुरा ।  
 विनाऽभिधानं नित्येषु नोपास्यास्ते मुमुक्षुभिः ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -616,10 +675,13 @@ the consorts of God; the attendants of Lakshmi, Sútravati and others;-all these
 बुद्धाद्या ये सहस्रशः ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मूलम्</summary>
 
 ब्रह्मरुद्रार्जुनव्याससहस्रकरभार्गवाः ।  
 ककुत्स्थात्रेयकपिलबुद्धाद्या ये सहस्रशः ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -630,10 +692,13 @@ the consorts of God; the attendants of Lakshmi, Sútravati and others;-all these
 यथेन्द्राग्न्य्-आदि-देवताः ॥ १३ ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मूलम्</summary>
 
 शक्त्यावेशावतारास्ते विष्णोस्तत्कालविग्रहाः ।  
 अनुपास्याः मुमुक्षूणां यथेन्द्राग्न्यादिदेवताः ॥ १३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -645,16 +710,18 @@ the consorts of God; the attendants of Lakshmi, Sútravati and others;-all these
 +++(विष्वक्सेन-संहितायाम्)+++
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 32. And what Vishnu says to the attentive Vishvaksena regarding those in particular that are unworthy of the worship of mumukshus is as follows:-- 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 यथा भगवतैवोक्तं विष्वक्सेनाय शृण्वते ।  
 अधिकृत्य मुमुक्षूणामनुपास्यान् विशेषतः-  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -675,6 +742,8 @@ the consorts of God; the attendants of Lakshmi, Sútravati and others;-all these
 **वित्तेशश्** च तथैव च ।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मूलम्</summary>
 
 "अनर्च्यानपि वक्ष्यामि प्रादुर्भावान् यथाक्रमम् ।  
@@ -684,6 +753,7 @@ the consorts of God; the attendants of Lakshmi, Sútravati and others;-all these
 वेदानां व्यसने तत्र देवेन विनियोजितः ।  
 अर्जुनो धन्विनां श्रेष्ठो जामदग्न्यः प्रतापवान् ।  
 वसूनां पावकश्चापि वित्तेशश्च तथैव च ।  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -696,17 +766,19 @@ the consorts of God; the attendants of Lakshmi, Sútravati and others;-all these
 मम कार्यार्थम् आदरात् ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 33-38. Whoever is of super-human dignity and goodness, is especially favoured by the goddess of fortune, is devoid of love and hatred, and is by himself strong and powerful-know carefully every one of these to be portions of My spirit for the purpose of My work. 
 </details>
-
 
 <details><summary>मूलम्</summary>
 
 यद्यद्विभूतिमत् सत्त्वं श्रिया जुष्टं विशेषतः  
 रागद्वेषविहीनं तु स्वतो बलवदुल्बणम् ।  
 तत्तत् अंशं विजानीयात् मम कार्यार्थमादरात् ॥
+</details>
 </details>
 
 
@@ -720,6 +792,8 @@ the consorts of God; the attendants of Lakshmi, Sútravati and others;-all these
 </details>
 
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 Such persons as these, who are governed by Divine manifestation, are all of them individual souls (jivātmans) and therefore they ought not to be worshipped by the Vaishnavas. 
@@ -730,6 +804,7 @@ Such persons as these, who are governed by Divine manifestation, are all of them
 एवमाद्यास्तु सेनेश ! प्रादुर्भावैरधिष्ठिताः ।  
 जीवात्मानः सर्व एते नोपास्या वै मुमुक्षुभिः ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -739,16 +814,18 @@ Such persons as these, who are governed by Divine manifestation, are all of them
 विरुद्धत्वान् महामते ! ।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 39-40. They are merely entered into, O limitlessly glorious one! by My spirit on purpose, and O Sapient one, they are all unworthy of worship by reason of its being incongruous. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 आविष्टमात्रास्ते सर्वे कार्यार्थममितद्युते ।  
 अनर्च्याः सर्व एवैते विरुद्धत्वान्महामते ! ।  
+</details>
 </details>
 
 
@@ -760,16 +837,18 @@ Such persons as these, who are governed by Divine manifestation, are all of them
 मद्-अंशत्वाद् विशेषतः ।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 And they, even though dwelt in by me, do, indeed, partake of the nature of jtva and are possessed of egotism. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 अहङ्कृतियुताश्चैते जीवमिश्रा ह्यधिष्ठिताः  
 प्रादुर्भावास्तु मुख्या ये मदंशत्वाद्विशेषतः ।  
+</details>
 </details>
 
 
@@ -783,17 +862,19 @@ And they, even though dwelt in by me, do, indeed, partake of the nature of jtva 
 संसृत्य्-उत्तरणाय वै ।"  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 41-42. Those manifestations who, on account of being largely parts of my spirit, are important, who have not given up their own true nature and who are Divine and are of superhuman bodies, and have arisen like one light from another for the protection of the world-those, O Senesa, are indeed worthy of worship for the sake of crossing the ocean of samsăra. 
 </details>
-
 
 <details><summary>मूलम्</summary>
 
 अजहत्स्वस्वभावा हि दिव्याप्राकृतविग्रहाः ।  
 दीपाद्दीपा इवोत्पन्ना जगतो रक्षणाय ते ।  
 अर्च्या एव हि सेनेश ! संसृत्युत्तरणाय वै ।"  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -807,11 +888,14 @@ And they, even though dwelt in by me, do, indeed, partake of the nature of jtva 
 यस्मात् परिमितं फलम् " ॥ (भा. शा. 350)  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मूलम्</summary>
 
 यथाह भगवान् व्यासः पुराणे च पराशरः-  
 " ब्रह्माणं शितिकण्ठं च याश्चान्या देवतास्तु ताः ॥  
 प्रतिबुद्धा न सेवन्ते यस्मात् परिमितं फलम् " ॥ (भा. शा. 350)  
+</details>
 </details>
 
 
@@ -824,16 +908,18 @@ And they, even though dwelt in by me, do, indeed, partake of the nature of jtva 
 (वि. पु. 6.7.77)
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 45. "O tiger of men! Other deities who to the sages are not proper objects of resort-all of them are impure; for the Devas and other gods are sprung from Karma" 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 'अन्ये तु पुरुषव्याघ्र ! चेतसो ये व्यपाश्रयाः ।  
 अशुद्धास्ते समस्तास्तु देवाद्याः कर्मयोनयः ” ॥ 46 ॥(वि. पु. 6.7.77)
+</details>
 </details>
 
 इति श्रीगुरुवरवात्स्यवरदाचार्यविरचिते  

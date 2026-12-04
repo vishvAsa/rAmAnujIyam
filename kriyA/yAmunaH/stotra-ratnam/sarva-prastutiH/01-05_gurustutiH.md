@@ -2,6 +2,8 @@
 title = "०१-०५ गुरुस्तुतिः"
 +++
 
+<details><summary>सर्वा अवतारिकाः</summary>
+
 <details><summary>शठकोपः (En) - अवतारिका</summary>
 
 [[P1]] ॥ श्रीः॥  
@@ -91,8 +93,11 @@ Swami Desikan’s analysis of the architectonics of this Sthothram: Before focus
 
 [[P8]] SlOkams and Commentaries
 </details>
+</details>
 
 ## नाथमुनिः
+
+<details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>वेङ्कतनाथार्यः - सङ्गतिः</summary>
 
@@ -189,6 +194,7 @@ Swami Desikan’s analysis of the architectonics of this Sthothram: Before focus
 
 इह तावत् “आचार्यदेवो भव (तै. उ. शि. ११)” इति तैत्तिरीयाः । “आचार्यवान् पुरुषो वेद (छा. उ. ६.१४.२)” इति छन्दोगाः । “यस्य देवे परा भक्तिर्यथा देवे तथा गुरौ । तस्यैते (ऽ) कथिता ह्यर्थाः प्रकाशन्ते महात्मनः ॥” इति कठाः । रहस्याम्नाये तु “यथा भगवत्येवं वक्तरि भक्तिः” इति । अमानित्वादीन् सम्यग्ज्ञानहेतून् प्रक्रम्य गीयते च “आचार्योपासनं शौचं स्थैर्यमात्मविनिग्रहः (१३.७)” इति । आचार्यप्रसादस्य च सर्वसिद्धिहेतुत्वं बोधायनीये पुराणसारसमुच्चये प्रोक्तम् “देवताया गुरोश्चापि मन्त्रस्यापि प्रकीर्तनात् । ऐहिकामुष्मिकी सिद्धिर्द्विजस्यास्ते न संशयः ॥” इति । सिद्धिरिह ज्ञानादिसमस्तापेक्षितलाभः । उक्तं हि जयाख्यसंहितायाम् (१.६३) “यस्माद्देवो जगन्नाथः कृत्वा मर्त्यमयीं तनुम् । मग्नानुद्धरते लोकान्कारुण्याच्छास्त्रपाणिना ॥ तस्माद्भक्तिर्गुरौ कार्या संसारभयभीरुणा ॥” इति । एवं “देवमिवाचार्यमुपासीत (आप. धर्म. १.६.१३)”, “नम आचार्येभ्यः (छान्दोग्योपनिषत्)” इति ॥ “आचार्यः प्लाविता तस्य ज्ञानं प्लव इहोच्यते (वराहपुराणे)”, “मन्त्रे तद्देवतायां च तथा मन्त्रप्रदे गुरौ । त्रिषु भक्तिस्सदा कार्या सा हि प्रथमसाधनम् ॥ (विष्णुतत्त्वे)”, “मन्त्रनाथं गुरुं मन्त्रं समत्वेनाभिपूजयेत्”, “चक्षुर्गम्यं गुरुं त्यक्त्वा शास्त्रगम्यं तु यस्स्मरेत् । करस्थमुदकं त्यक्त्वा घनस्थमभिवाञ्छति ॥ (विहगेश्वरसंहितायाम्)”, “सुलभं तु गुरुं त्यक्त्वा दुर्लभं य उपासते । बद्धं त्यक्त्वा धनं मूढो गुप्तमन्वेषते क्षितौ ॥ (श्रीसात्त्वते)” इत्यादि वचनशतमिह द्रष्टव्यम् । “स चाऽऽचार्यवंशो ज्ञेयो भवत्याचार्याणामसावसावित्याभगवत्तः (रहस्याम्नाये)” इत्याम्नानात् प्राचार्यभजनमपि कर्तव्यम्, तत्स्वाचार्यस्याप्यधिकं प्रीणनम्, अतोऽत्र गुरोरपि गुरुं नाथमुनिं प्रणमति –
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -231,8 +237,6 @@ Sri Nathamuni is like a deep ocean of divine love ("agadha bhagavad bhakti sindh
 
 This is precisely what the Lord had said in the Srimad Bhagavad Gita (Chapter 12). The Lord had explained the path of knowledge and the path of devotion to the manifest and to the unmanifest. Arjuna has a doubt. He asks the Lord "Those devotees, whoever integrated, those who meditate on you and those again, who meditate on the Imperishable and Unmanifest - which of these have, greater knowledge of Yoga? The Lord replies "Those, who, ever integrated with Me and possessed of supreme faith, worship Me, focussing their minds on Me - these are considered by Me the highest among the Yogins".
 </details>
-</details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -244,6 +248,9 @@ This is precisely what the Lord had said in the Srimad Bhagavad Gita (Chapter 12
 
 नमोऽचिन्त्येति ॥ यद्यप्यत्र गुरुपङ्क्तिः स्वयमभिवन्द्यते, तथाऽपि परप्रतिबोधनार्थं प्रबन्धमुखेनोपकर्तॄणामेवात्र ग्रन्थे निवेशः । अत्र नमश्शब्दः प्रह्वीभावपरः आत्मनिवेदनपरो वा, स तु प्रणिपतनपूर्वकम् इत्युक्तम्, “दण्डवत्प्रणमेद्भूमौ निर्लज्जो गुरुसन्निधौ । शरीरमर्थं प्राणं च सद्गुरुभ्यो निवेदयेत् ॥ (विहगेश्वरसंहिता)” इति विधानात् । नमसश्चात्मनिवेदनपरत्वमीश्वरसंहितायां मन्त्रराजपदस्तोत्रे (११) प्रोक्तम् “नमस्कारात्मकं यस्मै विधायात्मनिवेदनम् । मुक्तदुःखोऽखिलान्कामानश्नुते तं नमाम्यहम् ॥” इति । “गुणैर्दास्यमुपागतः (रामा. कि. ४.१२)” इति चाभिप्रायेणात्र गुरोर्ज्ञानादिगुणगणोक्तिः । ज्ञानमिह “सा विद्या या विमुक्तये (वि. पु. १.१९.४१)”, “संज्ञायते येन तदस्तदोषम् (वि. पु. ६.५.८७)” इत्यादिषूक्तमपवर्गोपयुक्तं परस्वरूपरूपादिज्ञानम् । ईदृशज्ञानवानेव गुरुराश्रयणीयः “भिन्ननावाश्रितस्तब्धो य(त)था पारं न गच्छति । ज्ञानहीनं गुरुं प्राप्य कुतो मोक्षमवाप्नुयात् ॥ (सात्त्वतसंहितायाम्)” इति व्यतिरेकनिन्दनात् । वैराग्यम् – अल्पास्थिरत्वादिदोषविदूषितेषु स्वर्गस्वाराज्यादिषु स्वात्मानुभवमात्रे च निस्स्पृहत्वम् । अचिन्त्यत्वादित्रिकं च द्वन्द्वात् पूर्वत्वात् प्रत्येकमन्वेति । अस्मदादिभिः स्वरूपतः कारणतो विशेषतो विषयतश्च परिच्छेत्तुमशक्यत्वमिहाचिन्त्यत्वम्; कुतर्कैरपह्नोतुमशक्यत्वं वा । अद्भुतत्वमवगतांशस्यापि लोकोत्तरतया आश्चर्ययुक्तत्वम् । अक्लिष्टत्वं “स्वयमागतविज्ञाना निवृत्तिं धर्ममास्थिताः (भार. शान्ति. ३४९.७१)” इतिवत् प्राचीनसुकृतविशेषजनितेन परावरगुरुप्रसादेनायत्नलब्धत्वम्; विरुद्धधर्मसंमर्दरहितत्वं वा । ज्ञानादेरक्षयत्वव्यञ्जनार्थमिह तदाश्रये राशिशब्दः । अचिन्त्यत्वादिविशिष्टौ ज्ञानवैराग्यराशी यस्येति बहुव्रीहिर्वा । तदा तु ज्ञानवैराग्ययोः प्रत्येकं विषयानन्त्येन भेदमनुसन्धाय राशित्वकॢप्तिः । नाथशब्देन – “नामोक्तावर्धोक्तिरपि पूर्णोक्तिकार्यकरी”ति न्यायेन श्रीरङ्गनाथ इति नामधेयं स्वापेक्षितसिद्ध्यै याचनीयत्वं स्वामित्वं च विवक्षितम् । स्वाभाविकं भगवदनन्यार्हशेषत्वं तदिष्टविनियोगसिद्धस्याऽऽचार्यशेषत्वस्य न विरुद्धम् । पापकृतमेवान्यशेषत्वं परिहार्यम् । “नाथाय नाथमुनये (स्तो. २)” इति वक्ष्यमाणेऽप्येवं विवक्षा ग्राह्या । मुनये भक्तिप्रेरिततया प्रकृष्टमननशीलाय । उभयलिङ्गत्ववाचिना भगवच्छब्देन सर्वशेषिणः परभक्तियोग्यत्वं व्यज्यते । महनीयविषये प्रीतिर्भक्तिः । एतद्भक्तिस्सनकादिभिरप्यनुष्ठिता । अशक्यतलस्पर्शत्वमगाधत्वं क्षोभणार्थिभिरक्षोभ्यत्वं च । भक्तेरपारत्वाशोष्यत्वादिख्यापनाय तदाश्रये सिन्धुत्वोक्तिः । भक्तिं वा सिन्धुत्वेन रूपयित्वा बहुव्रीहिः । अत्र मुमुक्षूणां चित्तपरिष्कारभूतेषु बहुषु गुणेषु प्राधान्यतस्त्रय उपात्तः, तत्रापि प्रधानतमत्वव्यक्त्यै भक्तेः पृथगुक्तिः ॥१॥
 </details>
+</details>
+
+<details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>वेङ्कतनाथार्यः - सङ्गतिः</summary>
 
@@ -253,6 +260,7 @@ This is precisely what the Lord had said in the Srimad Bhagavad Gita (Chapter 12
 “नमो नमस्तेऽस्तु सहस्रकृत्वः (गीता. ११.३९)”  
 इतिवद् आदरातिशयात् पुनर्नमस्यति –
 
+</details>
 </details>
 
 
@@ -303,8 +311,6 @@ In the previous sloka, Sri Alavandar had paid obeisance to Sri Nathamuni. Since 
 
 A doubt may arise as to the appropriateness of paying obeisance to the feet of the Acharya, both before and after obtaining liberation ("atra paratra chapi"). Should not the refuge, after obtaining the liberation, be with the Lord? The answer is two fold. Firstly, it is common to refer to those who have obtained liberation from this world as persons who have attained the feet of the Acharya. Secondly, the Bhagavathas are to be worshipped in preference to the Bhagavan.
 </details>
-</details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -316,11 +322,15 @@ A doubt may arise as to the appropriateness of paying obeisance to the feet of t
 
 तस्मै नम इति ॥ तस्मै – “स्वयोगमहिमप्रत्यक्षतत्त्वत्रयः (आगमप्रामाण्ये)” इति सुप्रसिद्धाय । मधुजिच्छब्दः प्रादुर्भावविशेषकृतदुष्कृद्विनाशनं, हिरण्यगर्भादिसाधुपरित्राणं, तद्वदस्मदादिष्वपि रजस्तमःप्रभृतिसर्वदोषनिरासार्हत्वं, वेदाहरणवृत्तान्तेन धर्मसंस्थापनं च सूचयति । अङ्घ्रिशब्देन शुभाश्रयविग्रहद्वाराऽनुरागातिशयहेतुत्वं, तत्रापि शेषभूतस्योद्देश्यतमांशश्च प्रदर्श्यते । सरोजत्वरूपणेन मङ्गलत्वं भोग्यत्वं च व्यञ्जितम् । भगवदङ्घ्रिबलेन मधुर्जितः, अयं तु तद्भोग्यतातिशयेन जित इति भावः । तद्विषयं तत्त्वज्ञानं च तत्पदद्वयमेव मुमुक्षूणां सिद्धोपायः प्राप्यं चेति याथार्थ्यबुद्धिः । “अजायमानो बहुधा विजायते, तस्य धीराः परिजानन्ति योनिम् (उत्तरनारायणानुवाके)”, “अजोऽपि सन्नव्ययात्मा (गीता ४.६)”, “जन्म कर्म च मे दिव्यम् (गीता ४.९)” इत्यादिषूक्तमवताररहस्यज्ञानं वा । अनुराग इह अवतारप्रकाशितगुणविशेषकृतः सुहृन्मित्रादिष्विव स्नेहः । सेवकस्य स्नेहो भक्तिश्च “स्नेहो मे परमो राजन् त्वयि नित्यं प्रतिष्ठितः । भक्तिश्च नियता वीर! भावो नान्यत्र गच्छति ॥ (रामा. उत्त. ४०.१५)” इत्यत्र संबुद्धिद्वयसूचितसेव्यगुणभेदनिबन्धनतया विभज्योच्येते । ज्ञानानुरागयोर्महिमा महत्त्वं, तस्यातिशयः प्रकर्षः, तस्यान्तसीम्ने – परमावधिभूताय । (येऽन्ये) अन्ये योगिनः एतदपेक्षयाऽर्वाचीनाः, तेषां ज्ञानादिकं हि समुद्रे गोष्पदमस्तीतिवदेतस्य ज्ञानादावन्तर्गतं भवतीति भावः । भगवदनुरागातिशयोक्त्या तदितरविषयवैराग्यातिशयोऽप्यर्थसिद्धः । अत्र मुक्तेः पूर्वावस्थायां ज्ञानभक्त्याद्युत्पादनमुखेन शरणत्वम्, परत्र तु मुक्तिदशायां सूरिवच्छेषित्वेन विशिष्टप्राप्यान्तर्भावात् तत्रापि प्राचीनमहोपकारसाक्षात्कारेण विशेषप्रतिपत्तिविषयतयै (तया वे) वेत्याशयः । अपिचेतिवत् चापीत्यव्ययमनतिरिक्तार्थम् । यद्वा, परत्र शरणत्वासंभवप्रतिक्षेपार्थोऽयमपिशब्दः । नित्यं – यावदात्मभावि । यदीयचरणौ – यस्य चरणावित्यर्थः । शरणमिति यथासंभवमुपायत्वप्राप्यत्वरक्षितृत्वादीनां तन्त्रेणोपादानम् । अत्र परत्र चेत्युभाभ्यामन्वयात् । उक्तं च गुरोरपि प्राप्यप्रापकभावेन संश्रयणीयत्वं सात्त्वततन्त्रे “गुरुरेव परं ब्रह्म गुरुरेव परा गतिः । गुरुरेव परा विद्या गुरुरेव परायणम् ॥ गुरुरेव परः कामो गुरुरेव परं धनम् । यस्मात्सदुपदेष्टाऽसौ तस्माद्गुरुतरो गुरुः ॥” इति । अन्यत्र गुरुं प्रस्तुत्य “अर्चनीयश्च वन्द्यश्च कीर्तनीयश्च सर्वदा । ध्यायेज्जपेन्नमेद्भक्त्या भजेदभ्यर्चयेन्मुदा ॥ उपायोपेयभावेन तमेव शरणं व्रजेत् ॥” इति ॥ २ ॥
 </details>
+</details>
+
+<details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>वेङ्कतनाथार्यः - सङ्गतिः</summary>
 
 पुनरपि तमेव स्वनिष्ठा-प्रधा(दा)न-लक्षण-परमौदार्य-विशिष्टं भावयन्  
 “पुनश्च भूयोऽपि नमो नमस्ते (गीता ११.३९) इति न्यायेन प्रणमति –
+</details>
 </details>
 
 
@@ -370,8 +380,6 @@ Sri Alavandar is paying obeisance once again to the crown jewel among the sages 
 
 It is believed that the precepts of Nathamuni referred to here are (perhaps) what were recorded by Nathamuni in his great work "Nyaya Tattva" or the Yogarahasya which have become extinct today. (Please see the Introduction, wherein a reference has been made to the works of Sri Yamunacharya). In those days, the works must have been current and Yamuna has made a reference to them.
 </details>
-</details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -385,8 +393,11 @@ It is believed that the precepts of Nathamuni referred to here are (perhaps) wha
 
 तुष्टूषन्नपि लक्ष्मीशमाचार्यगुणयन्त्रितः । क्रमात्स्वस्य स्तुतौ योक्तुं प्रभुणाऽन्यत्र कृष्यते ॥ १८ ॥ 
 </details>
+</details>
 
 ## पराशरः
+
+<details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>वेङ्कतनाथार्यः - सङ्गतिः</summary>
 
@@ -403,6 +414,7 @@ It is believed that the precepts of Nathamuni referred to here are (perhaps) wha
 
 चानन्य-पराव्यामिश्र--व्यक्त-तात्पर्य--  
 संक्षिप्त-सात्त्विकोपबृंहण-प्रधानतम-पुराण-निर्माणेनात्यन्तोपकारकं पराशरं **प्रणमति** –
+</details>
 </details>
 
 
@@ -446,8 +458,6 @@ In the earlier slokas, Alavandar had paid obeisance to Sri Nathamuni. Here he pa
 
 Why does Sri Yamuna pay obeisance to Parasara? Parasara was the grandson of Vasishta. Due to the enmity between Vasishta and Vishvamitra, Vishvamitra arranged to see that all the one hundred sons of Vasishta were devoured by rakshasas. When Parasara came to know that his father had been killed by a rakshasa, he went about exterminating all the rakshasas. Vasishta interceded 9 and told his grandson that the rakshasas, in general, had not killed his father, that he was showing excessive wrath and that it was only the foolish who displayed their passions in this manner. He advised Parasara that anger eats into one's asceticism and that pious people should show asceticism. Parasara accepted the advice and Vasishta was gratified. At that time, Pulastya, father of the rakshasas arrived there and blessed Parasara that he would master all the branches of knowledge. Since Parasara had not killed all of his (Pulastya's) sons he conferred a boon. He said that he would be the author of the Purana and Samhitas. Thus, when Maitreya asked Parasara to tell him about the creation of the Universe, Parasara replied that he would completely retell the Purana, that the Universe had sprung from Vishnu, that the creation, maintenance, and destruction of the Universe is done by Vishnu, as Vishnu is the Universe. This is the reason why, Yamuna pays obeisance to Parasara.
 </details>
-</details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -477,8 +487,11 @@ Why does Sri Yamuna pay obeisance to Parasara? Parasara was the grandson of Vasi
 
 एतस्य च परिग्रहातिशयस्सर्वसंमतः । तस्मै – उक्तप्रकारपरमौदार्यविशिष्टाय “इतिहासपुराणाभ्याम् (मनु. महा. आ. १.२७३)” इत्यादिना मनुप्रतिपादितवेदभयप्रशमनाय । मुनिवराय – परब्रह्ममननशीलेषु श्रेष्ठाय, तैर्वरणीयायेति वा । मुनिभिर्दत्तवराऽसौ तेषामपि प्रत्युपकर्तेति भावः । “पराशरं मुनिवरम् (वि. पु. १.१.१)” इति पुराणारम्भोक्तिसूचकाभ्यां मुनिवरपराशरशब्दाभ्यां स्वपक्षस्थापकत्वं परपक्षप्रतिक्षेपकत्वं च प्रकाश्येते । परान् – बाह्यकुदृष्टीन् प्रमाणतर्कशरैराशृणातीति पराशरः ॥ ४ ॥
 </details>
+</details>
 
 ## शठकोपः
+
+<details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>वेङ्कतनाथार्यः - सङ्गतिः</summary>
 
@@ -489,6 +502,7 @@ Why does Sri Yamuna pay obeisance to Parasara? Parasara was the grandson of Vasi
 काल-विप्रकर्षेऽपि परम-पुरुष-सङ्कल्पात् कदाचित् प्रादुर्भूय  
 साक्षाद् अपि सर्वोपनिषत्-**सारोपदेष्टारं** पराङ्कुश-मुनिं  
 “माता पिता भ्राता (सुबाल. ६)” इत्य्-आद्य्-उपनिषत्-प्रसिद्ध-भगवत्--स्व-भाव--दृष्ट्या प्रणमति –
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -541,8 +555,6 @@ There is also an interpretation, whereunder, the words "adyasya nah kulapateh" a
 
 Sri Yamuna shows his great humility. It is not just obeisance he is offering. He uses the words "moordhna pranamami".--I offer my salutations by bowing my head. Any one who surrenders, with all his limbs, will undoubtedly reach God earlier.
 </details>
-</details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -557,5 +569,6 @@ Sri Yamuna shows his great humility. It is not just obeisance he is offering. He
 द्रविडोपनिषद्द्रष्टुरस्य याथात्म्यमद्भुतम् । सम्यक् श्रुतवतां नात्र शङ्कनीय उपप्लवः ॥ २२ ॥
 
 “देवगुह्येषु चान्येषु हेतुर्देवि! निरर्थकः” (भार. आनु. २०६.६०) । इत्यादिन्यायदृष्ट्या च तोष्टव्यमिह सूरिभिः ॥ २३ ॥ ॥ ५ ॥
+</details>
 </details>
 

@@ -30,6 +30,8 @@ title = "०९ पाशुपत-निरासः"
 पशुपतिना यद्-उक्तम्, **अपयान्त्य्** अथ+++(→त्वद्-दर्शनानन्तरम्, गौतम-शापात्)+++ तत्-प्रवणाः ॥ ७९ ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 
@@ -72,8 +74,6 @@ Thas cursed, they invented a new faith called Pasupata-Tanten whose teachings ar
 [[145]] 
 
 </details>
-
-
 
 <details><summary>मूलम्</summary>
 
@@ -132,6 +132,7 @@ X२९९
 
 इति । तानधिकृत्य प्रवृत्तं पाशुपतं शास्त्रम् ॥ ७९ ॥
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः - ८०</summary>
@@ -156,6 +157,8 @@ X२९९
 कन्दर्प-द्विप-दर्प-दान-लहरी कादम्बिनी जृम्भते ॥ ८० +++(5)+++
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 Senapati.-Lord! These (Pasupatas) like the Digambaras (Jains) resent our Arya's words, and in order to encourage belief in their creed, resort to such strategems, as the producing of rain out of season (&c) 
@@ -175,8 +178,6 @@ General. Unnatural this! for, (surely) :-
 1. Thus did the spectators of the magic clouds invented by the Pasupatas figure to themselves those clouds in various similies. 
 
 </details>
-
-
 
 <details><summary>मूलम् - ८०</summary>
 
@@ -215,7 +216,6 @@ General. Unnatural this! for, (surely) :-
 कन्दर्पद्विपदर्पदानलहरी कादम्बिनी जृम्भते ॥ ८० ॥
 </details>
 
-
 <details><summary>प्रभावली - ८०</summary>
 
 दिगम्बराः ; जैनाः । वञ्चनोपायेन स्वमते सर्वेषामादराभिवृद्धये प्रयस्यन्ति । तत्र विप्रलम्भने । इमाम्; अकाले जलदोद्गमनरूपाम् । 
@@ -232,7 +232,6 @@ X३००
 X३०१  
 टवी । वर्षाः प्रावृट् , तस्याः कबरी केशपाशस्थानीया । पुरन्दरदिशायाः पूर्वदिगङ्गनायाः अलङ्कारार्थे कस्तूरिका । कन्दर्पगजस्य दर्पण मदेन सञ्जाता मदजलवीचिः । इति जनैरुत्प्रेक्ष्यमाणा इय मेघमाला ऊर्ध्वं प्रसर्पति ॥ ८० ॥
 </details>
-
 
 <details><summary>प्रभाविलासः - ८०</summary>
 
@@ -253,6 +252,7 @@ X३०१
 
 इत्युक्तत्वात् ॥ ८० ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - ८१</summary>
 
@@ -264,6 +264,8 @@ X३०१
 धारा-सिक्त-वसुन्धरा-सुरभयो झञ्झा-समीराङ्कुराः ॥ ८१ ॥+++(5)+++
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 [[147]]  
@@ -273,7 +275,6 @@ Further:-
 (All look flurried and wondering.) 
 
 </details>
-
 
 <details><summary>मूलम् - ८१</summary>
 
@@ -288,16 +289,15 @@ Further:-
 र्धारासिक्तवसुन्धरासुरभयो झञ्झासमीराङ्कुराः ॥ ८१ ॥
 </details>
 
-
 <details><summary>प्रभावली - ८१</summary>
 
 तत्र मन्दवायून् वर्णयति-- प्रत्यग्रेति । तत्क्षणविकसत्कोरकनिबिडिता या नीपानां कदम्बानामटवी, तस्या असाधारणं यथा तथा निर्यन्मकरन्दामृतस्य सौरभ्ये परिमले यः सारांशः, तत्स्पृशः । दन्तिभिः क्रोडीकृताः; उपगृहीताः, आहता इत्यर्थः । वसुन्धरायाः परिमलवन्त इमे कतिचित्समीराङ्कुरा अम्बुमुचा क्रोडात् अङ्कात् निःसरन्तीत्यर्थः ॥ ८१ ॥
 </details>
 
-
 <details><summary>प्रभाविलासः - ८१</summary>
 
 प्रत्यग्रेति । प्रत्यग्रं नूतनं यथा तथा प्रतिबुध्यमानाभिः कलिकाभिः कोरकैः नीरन्ध्राणां नीपाना कदम्बानाम् अटव्या निःसाधारणं निरर्गलं यथा तथा निःसरन्त्या मधुसुधायाः सौरभ्यसारं स्पृशन्तीति तथोक्ताः । अनेन सौरभ्योक्तिः । दन्तिभिः क्रोडीकृता इति मान्द्योक्तिः । झञ्झासमीराङ्कुराः अम्बुमुचां मेघानां क्रोडादालोडनात् उत्पन्नाभिः धाराभिः सिक्ताया वसुन्धरायाः सुरभयो येषां ते तथोक्ताः सन्तः क्षरन्ति निर्गच्छन्ति । अनेन शैत्योक्तिः ॥ ८१ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - ८२</summary>
@@ -317,6 +317,8 @@ Further:-
      प्रभुः प्रतिभटैः कृतां विघटयेत मायामिमाम्---- क
 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>English</summary>
 
@@ -344,7 +346,6 @@ referred to here.)
 )
 
 </details>
-
 
 <details><summary>मूलम् - ८२</summary>
 
@@ -375,18 +376,17 @@ referred to here.)
 
 </details>
 
-
 <details><summary>प्रभावली - ८२</summary>
 
 X३०२  
 ससम्भ्रमाद्भुतम्; वर्षादर्शनात् सम्भ्रमः, अकालातर्कितागमनादद्भुतम् । अमीषाम् ; ऐन्द्रजालिकव्यापाराणाम् । भगवानेवात्र प्रतिकर्तेत्याह -- स कैटभेति । कैटभाख्यान्धकारस्य सूर्यः । मधुः ; मध्वाख्यो राक्षसः, स एव परागः, तस्य झञ्झावातः । हिरण्यासुर एव गिरिः । कालनेमिरेव द्रुमः । अत्र किं बहुना भाषितेन । भजतां भवपयोधेः मुष्टिधयः ; मुष्ट्या चुलकीकृत्य अगस्त्यवत्पाता । एवं सर्वविरोधिनिरासको भगवान् इह कपटकर्मण ऐन्द्रजालिकस्य स्वयमेव निर्मूलनः कथं न भवति ; भवस्येवेत्यर्थः ॥ ८२ ॥
 </details>
 
-
 <details><summary>प्रभाविलासः - ८२</summary>
 
 ।  
 स कैटभेति । मधुर्नाम कश्चित् दैत्यः । हिरण्येति; हिरण्याक्ष- हिरण्यकशिपू । मुष्टिधयः ; नाशक इत्यर्थः । अत्र पूर्वार्धेन वीररसः । तृतीयपादेन शान्तरसः । श्लोकेन समाधानालङ्कारेण भगवद्विषयकरत्याख्यो भावश्च व्यज्यत इत्येषामङ्गाङ्गिभावेन सङ्करः । तेनैकस्यैवानेकरूपतयाद्भुतरसो व्यज्यते ॥ ८२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - ८३</summary>
@@ -398,6 +398,8 @@ X३०२
 गुरुः[^199] -- भक्त-जन-वत्सले भगवति **प्रसेदुषि**  
 किं नाम न **प्रसीदति** ? 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम् - ८३</summary>
 
@@ -414,7 +416,6 @@ X३०२
 
 </details>
 
-
 <details><summary>English</summary>
 
 (Joying and Wondering). Anon all the quarters and sub-quarters of space clear up! 
@@ -422,10 +423,10 @@ Guru. What all not shall clear up, when the Holy, the Lover of votaries, deignet
 
 </details>
 
-
 <details><summary>प्रभावली - ८३</summary>
 
 X३०३  
 तदानीमेवापगमात् विस्मयः । प्रसेदुषि प्रसन्ने सति । दिशां प्रसदनं नाश्चर्यमिति भावः । अथ पाञ्चरात्रिकाणामवैदिकत्वमाशङ्क्य परिहर्तुमुपक्रमते - अमी पुनरित्यादि । 
 
+</details>
 </details>

@@ -2,16 +2,22 @@
 title = "१४ नित्य-चैतन्यवान्"
 +++
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विषयः</summary>
 
 The proof that the soul has consciousness as its eternal and essential nature
 </details>
+</details>
 
 
 ## अ-नित्य-चैतन्यता?
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विषयः</summary>
 
 The purvapakṣa that consciousness is non-eternal and that there are no grounds to prove that it is eternal
+</details>
 </details>
 
 
@@ -21,15 +27,17 @@ The purvapakṣa that consciousness is non-eternal and that there are no grounds
 तन्-मतोपजीविनश् चाभिनव-मीमांसकाः; 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 Those who know the Nyaya and Vaišeṣika darśanas and the Neo-Mimāmsakas who follow their doctrines declare that consciousness is an occasional quality of the soul: 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 ननु आत्मनश्चैतन्यमागन्तुकमिति न्यायवैशेषिकविदः, तन्मतोपजीविनश्चाभिनवमीमांसकाः; 
+</details>
 </details>
 
 ### अर्थ-ग्रहणापेक्षया
@@ -38,15 +46,17 @@ Those who know the Nyaya and Vaišeṣika darśanas and the Neo-Mimāmsakas who 
 अर्थेन्द्रिय-सन्निकर्षाद्य्-अन्वय-व्यतिरेकानुविधानात्; 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 because consciousness depends (for its presence or absence) on the presence or absence of such factors, as the contact of the senses with the objects 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 अर्थेन्द्रियसन्निकर्षाद्यन्वयव्यतिरेकानुविधानात्;
+</details>
 </details>
 
 ### ज्ञानानुभवतः
@@ -55,6 +65,8 @@ because consciousness depends (for its presence or absence) on the presence or a
 "गच्छामि, अगच्छम्" इत्यादि-वद्  
 "जानामि, अज्ञासिषम्" इत्यादि-कालावच्छेद-प्रतीतेः ,
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -65,6 +77,7 @@ and because experiences, such as, 'I know,' 'I knew', are known to be limited by
 
 गच्छामि, अगच्छमित्यादिवत् जानामि, अज्ञासिषमित्यादिकालावच्छेदप्रतीतेः ।
 </details>
+</details>
 
 ### स्वापादि-व्यवस्थायाः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -72,6 +85,8 @@ and because experiences, such as, 'I know,' 'I knew', are known to be limited by
 स्वाप-तुरीयादि-दशासु च बोधाधारत्वे  
 सुप्त-बुद्ध--बद्ध-मुक्तादि-व्यवस्थाभाव-प्रसङ्गाच् च ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -87,12 +102,15 @@ and because experiences, such as, 'I know,' 'I knew', are known to be limited by
 
 स्वापतुरीयादिदशासु च बोधाधारत्वे सुप्तबुद्धबद्धमुक्तादिव्यवस्थाऽभावप्रसंगाच्च ।
 </details>
+</details>
 
 ### प्रतिकर्म-व्यवस्था
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 नित्यस्य च ज्ञानस्य आत्म-समवायिनः प्रतिकर्म-व्यवस्था ऽपि दुर्-उपपादैव ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -103,6 +121,7 @@ Further, in respect of consciousness which is eternal and which is inherent in t
 
 नित्यस्य च ज्ञानस्यात्मसमवायिनः प्रतिकर्मव्यवस्थाऽपि दुरुपपादैव ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -111,6 +130,8 @@ Further, in respect of consciousness which is eternal and which is inherent in t
 एकस्यां संविदि सर्वम् एव प्रकाशेत  
 न वा किञ्चित्, अविशेषात् ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -121,6 +142,7 @@ Indeed, then (i. e. if consciousness is eternal), as it possesses the nature of 
 
 तदा हि प्रकाशनशीलतया तस्याः, एकस्यां संविदि सर्वमेव प्रकाशेत न वा किंचित्, अविशेषात्।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -128,6 +150,8 @@ Indeed, then (i. e. if consciousness is eternal), as it possesses the nature of 
 यद्-अर्थ-सन्निकर्ष-जुषेन्द्रिय-लिङ्गादिना या धीर् जन्यते,  
 तदीयैव सेति व्यवस्था युक्तिमती ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -138,11 +162,15 @@ When it is admitted to have a different character (i. e. when it is occasional),
 
 अन्यदा तु यदर्थसन्निकर्षजुषेन्द्रियलिङ्गादिना या धीर्जन्यते, तदीयैव सेति व्यवस्था युक्तिमती ।
 </details>
+</details>
 
 ### अवस्था-भेदेन?
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विषयः</summary>
 
 The opponent calling in question the siddhantin's position.-
+</details>
 </details>
 
 
@@ -159,6 +187,8 @@ The opponent calling in question the siddhantin's position.-
 इति; 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 It may be contended that consciousness itself, through the medium of the senses and the like, becomes coloured by different objects, and (thereby) comes to be distinguished into such and such a knowledge pertaining to such and such an object: and that as the process of being coloured is accidental, the dependence on the senses, the limitation by time into the past, present, etc., and the distinction of states, such as, sleep and the like become intelligible. 
@@ -168,6 +198,7 @@ It may be contended that consciousness itself, through the medium of the senses 
 
 स्यान्मतम् \इन्द्रियादिप्रणाडिकया चैतन्यैव तेनतेनअर्थेनानुरज्यमानं तत्प्रकाशतया तदीयत्वेन व्यवतिष्ठते, अनुरागस्य चागन्तुकतया इन्द्रियाद्यनुविधानं कालावच्छेदस्स्वापादिव्यवस्था चोपपद्यत इति; 
 </details>
+</details>
 
 #### सन्निकर्ष-भेदः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -176,15 +207,17 @@ It may be contended that consciousness itself, through the medium of the senses 
 अर्थान्तर-सन्निकर्षे ऽर्थान्तरस्य अनुराग-सम्भवात् ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 This (contention) is erroneous. When one object is near, another (which is not near by) cannot be coloured (by it).
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 तदसत् अर्थान्तरसन्निकर्षेऽर्थान्तरस्यानुरागसंभवात् ।।
+</details>
 </details>
 
 
@@ -197,6 +230,8 @@ This (contention) is erroneous. When one object is near, another (which is not n
 अमूर्तस्य आकाशस्येव निष्क्रमण-प्रवेशाद्य्-अनुपपत्तेः ।+++(5)+++
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 If it be said that consciousness itself proceeding outward gets so close a contact (with the object as to be coloured by it), (the reply is :-) not so: for, in the case of a formless object, such as ether, proceeding outward, entering and the like are impossible.
@@ -206,6 +241,7 @@ If it be said that consciousness itself proceeding outward gets so close a conta
 
 चैतन्यमपि तथा निष्क्रम्य सन्निकृष्यत इति चेन्न   ५० अमूर्तस्याकास्येव निष्क्रमणप्रवेशाद्यनुपपत्तेः ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -213,6 +249,8 @@ If it be said that consciousness itself proceeding outward gets so close a conta
 गुणिनम् अपहाय  
 कथम् अन्यतो यास्यति?  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -223,6 +261,7 @@ How can consciousness, which is an attribute, depart from the substance wherein 
 
 गुणश्च चैतन्यं गुणिनमपहाय कथमन्यतो यास्यति ? 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -230,6 +269,8 @@ How can consciousness, which is an attribute, depart from the substance wherein 
 स हि बहिर्-देश-सम्बद्धस्  
 सर्व-लोक-प्रत्यक्षः ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -241,12 +282,15 @@ for the object is perceived by everybody as being located in the place outside.
 नचार्थोऽन्तः प्रविशति ।
 स हि बहिर्देशसंबद्धस्सर्वलोकप्रत्यक्षः ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 जात्यादिषु चानुपपत्तिस् तुल्यैव  
 +++(अमूर्तत्वान् नान्तः प्रवेशम् अर्हतीति)+++ ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -257,11 +301,15 @@ Besides, in the case of (formless) entities, such as generality, the same diffic
 
 जात्यादिषु चानुपपत्तिस्तुल्यैव ।
 </details>
+</details>
 
 #### बहल-विरल-चैचन्ये?
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विषयः</summary>
 
 Refutation of the view that the ātmā (dharmin) and consciousness (dharma) are one:-
+</details>
 </details>
 
 
@@ -272,6 +320,8 @@ Refutation of the view that the ātmā (dharmin) and consciousness (dharma) are 
 बहलो+++(=घनो)+++ विरलश् च ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 [[P91]] It may be said that the inward entity, like the luminous substance, exists in two forms, viz., in a dense, and in a sparse form
@@ -281,11 +331,14 @@ Refutation of the view that the ātmā (dharmin) and consciousness (dharma) are 
 
 अथोच्येत \द्वेधा खल्वयं प्रत्यगर्थोऽवतिष्ठते बहलो विरलश्च ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तत्र बहलः प्रत्यक् चेतन-क्षेत्रज्ञादि-पद-पर्याय आत्मा ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -296,12 +349,15 @@ of these the entity in the dense form is the self and it has the words pratyak, 
 
 तत्र बहल : प्रत्यक् चेतनक्षेत्रज्ञादिपदपर्याय आत्मा ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 विरलस् तु चैतन्य-ज्ञानादि-पदाभिधेयः  
 प्रत्यग्-अर्थ-तन्त्रतया गुण इत्य् उपचर्यते तेजो-वत्,  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -312,12 +368,15 @@ but the entity in the sparse form, referred to by the terms caitanya, jnāna and
 
 विरलस्तु चैतन्यज्ञानादिपदाभिधेयः प्रत्यगर्थतन्त्रतया गुण इत्युपचर्यते तेजोवत्, यथा बहलं तेजः प्रदीपः अग्निरिति ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यथा बहलं तेजः प्रदीपः अग्निरिति ।
 विरलं तु प्रभा ज्योतिर् इति ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -330,6 +389,7 @@ while the same entity in its sparse form is referred to as *prabha* (radiance) a
 यथा बहलं तेजः प्रदीपः अग्निरिति ।
 विरलं तु प्रभा ज्योतिरिति ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -338,6 +398,8 @@ while the same entity in its sparse form is referred to as *prabha* (radiance) a
 
 इति;
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -348,6 +410,7 @@ proceeding outward and coming into contact would be appropriate in the case of c
 
 अतो विरलात्मप्रदेशतया चैतन्यस्याऽऽलोकस्येव गमनं (गमन ?) संयोगादिकमुपपद्यत \इति ।
 </details>
+</details>
 
 #### अमूर्तत्वान् न
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -357,6 +420,8 @@ proceeding outward and coming into contact would be appropriate in the case of c
 बहल-विरलतादि-धर्मानुपपत्तेः ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 But this view is untenable;  
@@ -364,10 +429,10 @@ for, qualities, such as, those of existing in a dense and in a sparse form canno
 and without forms and which has no contact (with anything else).
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 \इदमनुपपन्नम् \निरवयवस्यामूर्तस्यासङ्गस्यात्मनो बहलविरलतादिधर्मानुपपत्तेः ।
+</details>
 </details>
 
 
@@ -379,6 +444,8 @@ and without forms and which has no contact (with anything else).
 तत एवम् अङ्गीकुर्वीमहि ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 We could admit the self to exist in such a manner if we were prepared to admit the following set of qualities, viz., the character of possessing parts, of having forms, of being non-eternal, and of having relations, as belonging to the self.
@@ -387,6 +454,7 @@ We could admit the self to exist in such a manner if we were prepared to admit t
 <details><summary>मूलम्</summary>
 
 यदि हि सावयवत्वमूर्तत्वानित्यत्वसंसर्गित्वादिकमपि धर्मजातमात्मन्यनुमन्वीमहि, ततएवमङ्गीकुर्वीमहि ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -398,6 +466,8 @@ We could admit the self to exist in such a manner if we were prepared to admit t
 आर्हत-मतानुकार-दूषितेनात्म-वादेन।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 But it is unreasonable to make such an admission: for it would result in reducing the self to a non-intelligent entity. This peculiar theory of the self, which stands condemned for the very reason of its imitating the Arhata (Jaina) doctrine, need not detain us any further.
@@ -407,12 +477,16 @@ But it is unreasonable to make such an admission: for it would result in reducin
 
 न च तदनुमन्तुमुचितम् अचेतनत्वापातादित्यलमनेनाऽऽर्हतमतानुकारदूषितेनाऽऽत्मवादेन;
 </details>
+</details>
 
 #### सर्व-व्यापिता?
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>विषयः</summary>
 
 Refutation of the view that consciousness is all-pervasive
+</details>
 </details>
 
 
@@ -421,6 +495,8 @@ Refutation of the view that consciousness is all-pervasive
 अथ मतम् — आत्मा ऽयम्  
 अनवयवेन सर्वतस् सर्वार्थावभासन-समर्थ-चैतन्यानुबन्धस् सर्व-व्यापी ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -431,6 +507,7 @@ Refutation of the view that consciousness is all-pervasive
 
 अथ मतम् \आत्माऽयमनवयवेन सर्वतस्सर्वार्थावभासनसमर्थचैतन्यानुबन्धस्सर्वव्यापी ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -438,6 +515,8 @@ Refutation of the view that consciousness is all-pervasive
 न सर्वम् अस्य परिस्फुरति,  
 तमो-गुण-प्रतिबन्धात् ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -448,6 +527,7 @@ and that although it is of this nature, all objects do not present themselves to
 
 अथ च न सर्वमस्य परिस्फुरति, तमोगुणप्रतिबन्धात् ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -455,6 +535,8 @@ and that although it is of this nature, all objects do not present themselves to
 स्वक-स्वक-पाटवानुसारेण पाटिते तु तमसि  
 ते ते ऽर्थाः प्रतिभासते ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -465,6 +547,7 @@ and that when, with the aid of the sense-organ, wherein the sattva quality predo
 
 सत्त्वोत्कटैस्तु करणैस्स्वकस्वकपाटवानुसारेण पाटिते तु तमसि ते तेऽर्थाः प्रतिभासन्ते ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -473,6 +556,8 @@ and that when, with the aid of the sense-organ, wherein the sattva quality predo
 
 इति; 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -483,6 +568,7 @@ and that thus, without there being any proceeding outward or coming in on the pa
 
 अतोऽन्तरेणापि ज्ञानअर्थयोर्निष्क्रमणप्रवेशौ उपपद्यत एवार्थाविशेषोपरागस्संविद इति 
 </details>
+</details>
 
 #### इन्द्रियादि-ज्ञानाहेतुता-प्रसङ्गः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -492,6 +578,8 @@ and that thus, without there being any proceeding outward or coming in on the pa
 ज्ञान-हेतुत्वाभावात् ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 Even if this were so,  
@@ -500,10 +588,10 @@ for, they are responsible only for helping objects to be illumined (by removing 
 and not for originating knowledge.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 एवमप्यर्थातिशयमात्र हेतुत्वादिन्द्रियलिङ्गादेः ज्ञानस्येव ज्ञापकत्वं न स्यात्, ज्ञानहेतुत्वाभावात् ।
+</details>
 </details>
 
 #### ग्राह्यस्य ग्राहकत्व-प्रसङ्गः
@@ -514,6 +602,8 @@ and not for originating knowledge.
 प्रकाशमानतया ऽर्थस्यापि ज्ञातृत्व-प्रसङ्गात् ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 (It is no escape to say that) the illumination of objects is itself knowledge; since (in that case) the objects also for the reason of their being illumined would have to be considered the knower.
@@ -522,6 +612,7 @@ and not for originating knowledge.
 <details><summary>मूलम्</summary>
 
 नचअर्थप्रकाशस्य ज्ञानत्वम्, प्रकाशमानतयाऽर्थस्यापि ज्ञातृत्वप्रसंगात् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -535,6 +626,8 @@ and not for originating knowledge.
 स एव प्रसङ्गः ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 Even on the view advanced by some that the conjunction of consciousness, which is a quality of the self, with the object is spoken of as knowledge, the same difficulty (the unwelcome result, viz., that the object would have to be considered as the knower) persists, since conjunction exists in both (the self and the object);
@@ -543,6 +636,7 @@ Even on the view advanced by some that the conjunction of consciousness, which i
 <details><summary>मूलम्</summary>
 
 यदाहुरात्मधर्मस्य चैतन्यस्य विषयेण संयोगो ज्ञानमइत्युच्यत इति \तत्रापि संयोगस्योभयनिष्ठतया स एव प्रसङ्गः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -555,6 +649,8 @@ Even on the view advanced by some that the conjunction of consciousness, which i
 इत्य् आत्म-समवायिनोर् एव ज्ञान-भावाभावयोर् अनुभवात् ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 and, in addition, there is contradiction with experience, since the presence or absence of knowledge is experienced to inhere in the self only (and not in the object), as is evident from the experience 'I know this now,' 'I do not know this now.'
@@ -563,6 +659,7 @@ and, in addition, there is contradiction with experience, since the presence or 
 <details><summary>मूलम्</summary>
 
 अनुभवविरोधश्च \अहमिदमिदानीं जानामि, नेदानीआत्मसिद्धिः  ५१ मित्यात्समवायिनोरेव ज्ञानभावाभावयोरनुभवात् ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -576,6 +673,8 @@ and, in addition, there is contradiction with experience, since the presence or 
 उपपद्यते व्यवस्थोपलब्धिः ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 Do not say that, just as in the case of the sun which is unchanging and which possesses hosts of rays which are responsible for manifesting objects, it is the sun, and not the object, that is considered to be the manifester and called like that, (here also, the reference to the self, and not the object, as the possessor of knowledge becomes intelligible). For, in the case of the sun, since the rays are substances, contraction and expansion, contact with objects and separation therefrom, are possible; and hence the consideration (of the sun rather than the object) as the manifester is quite intelligible.
@@ -585,12 +684,15 @@ Do not say that, just as in the case of the sun which is unchanging and which po
 
 अविकृतप्रकाशहेतुकिरणसंहतावप्यहिममहसि प्रकाशकत्व-प्रख्योपाख्यानवदुपपद्यत इति मा वोचः, तत्र हि गभस्तीनां द्रव्यतयाऽऽकुञ्चनप्रसारणद्रव्यान्तरसंयोगविभागादेस्संभवादुपपद्यते व्यवस्थोपलब्धिः ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 चैतन्यं तु गुण इति  
 न तथा व्यवस्थाम् अर्हति ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -601,11 +703,15 @@ Consciousness, on the other hand, is a quality hence, in this case, there is no 
 
 चैतन्यं तु गुण इति न तथा व्यवस्थामर्हति ।
 </details>
+</details>
 
 ### नित्यानित्य-ज्ञाने?
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विषयः</summary>
 
 Untenability of the view that the soul has a two-fold knowledge, (i) eternal and (ii) non eternal
+</details>
 </details>
 
 
@@ -617,6 +723,8 @@ Untenability of the view that the soul has a two-fold knowledge, (i) eternal and
 स्वस्मिन्न् अन्यत्र च ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 It may be said that the knowledge belonging to the self is twofold -one relating to itself, the other to everything else;
@@ -626,11 +734,14 @@ It may be said that the knowledge belonging to the self is twofold -one relating
 
 अथोच्येत \द्विधा हि ज्ञानमात्मनः, स्वस्मिन्नन्यत्र च ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तत्राद्यम् उदयास्तमय-रहितम् आत्म-स्वरूप-प्रयुक्तम् अनवरतम् अनुवर्तते ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -641,6 +752,7 @@ and of these, the former is without a beginning and an end, is dependent on the 
 
 तत्राद्यमुदयास्तमयरहितमात्मस्वरूपप्रयुक्तमनवरतमनुवर्तते ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -649,6 +761,8 @@ and of these, the former is without a beginning and an end, is dependent on the 
 तत्-तद्-भावाभावानुविधायि  
 तत्-तद्-अर्थ-प्रकाशतयोदीयते, लीयते च ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -659,6 +773,7 @@ while the latter, whose very existence is dependent on several occasional factor
 
 इतरत्तु तत्तदर्थसंबन्धीन्द्रियाद्यागन्तुकहेतुभेदायत्तात्मलाभं तत्तद्भावाभावअनुविधायि तत्तदर्थप्रकाशतयोदीयते, लीयते च ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -666,6 +781,8 @@ while the latter, whose very existence is dependent on several occasional factor
 
 इति।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -676,6 +793,7 @@ And it is on this basis that even the distinction of states into those of sleepi
 
 तदपेक्षयैव स्वापजागराद्यवस्थाव्यवस्थाऽपि सङ्गस्यत \इति।
 </details>
+</details>
 
 #### नित्य-ज्ञान-साधनं क्व?
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -684,6 +802,8 @@ And it is on this basis that even the distinction of states into those of sleepi
 यदि नित्यम् आत्मनि ज्ञानम् अस्तीत्य्-अत्र  
 किम् अपि साधनम् उपलभेमहि ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -694,12 +814,16 @@ To this it is said in reply that we may accept this if we notice any proof for t
 
 अभ्युपगच्छेमाप्य् एवं, यदि नित्यमात्मनि ज्ञानमस्तीत्यत्र किमपि साधनमुपलभेमहि ।
 </details>
+</details>
 
 
 ### स्वापय् आश्रय-ज्ञानम्?
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विषयः</summary>
 
 The illustration of the remembrance that there was no elephant at the tank-bund in the morning cited to prove the existence of consciousness in deep sleep is unhelpful:
+</details>
 </details>
 
 
@@ -710,6 +834,8 @@ The illustration of the remembrance that there was no elephant at the tank-bund 
 स्वापादिषु चानुमीयते तात्कालिकस्य विषय-ज्ञानाभावस्य उत्तरोत्तर-कालं परामृश्यमानत्वात् ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 [[P93]] (One may ask : Does not the following argument prove that consciousness is an eternal and not an occasional property of the soul?) It is admitted on all hands that in the state of waking the consciousness of self always exists; but its existence in states of sleep and the like is inferred, for the non-existence of knowledge of objects in those states is remembered on subsequent occasions.
@@ -719,6 +845,7 @@ The illustration of the remembrance that there was no elephant at the tank-bund 
 
 नन्वङ्गीकृतस्तावज्जाग्रदवस्थायां सर्वदाऽऽत्मानुभवः; स्वापादिषु चानुमीयते तात्कालिकस्य विषयज्ञानाभावस्योत्तरोत्तरकालं परामृश्यमानत्वात् ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -726,6 +853,8 @@ The illustration of the remembrance that there was no elephant at the tank-bund 
 तत्-कालीनेन तद्-आश्रय-स्वरूप-ज्ञानेनापि हि भाव्यम्,  
 मध्याह्न-काल-परामृश्यमान इव प्रातस्-समय-परिदृष्ट-- तटाक-तीरादि-वर्तिनि कुञ्जराद्य्-अभावे ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -736,6 +865,7 @@ Whenever the non-existence of a thing is remembered as having existed at a given
 
 यत्कालीनोऽभावः परामृश्यते, तत्कालीनेन तदाश्रयस्वरूपज्ञानेनापि हि भाव्यम्, मध्याह्नकालपरामृश्यमान इव प्रातस्समयपरिदृष्टतटाकतीरादिवर्तिनि कुञ्जराद्यभावे ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -743,6 +873,8 @@ Whenever the non-existence of a thing is remembered as having existed at a given
 स तत्कालीन-स्वरूपानुभववान्,  
 यथा प्रातर्-अनुभूत-तटाक-तीरादिः ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -758,11 +890,14 @@ Whenever the non-existence of a thing is remembered as having existed at a given
 
 यत्कालीनाभावाश्रयतया यः परामृश्यते स तत्कालीनस्वरूपअनुभववान, यथा प्रातरनुभूततटाकतीरादिः ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स्वापादि-कालिकार्थानुभवाभावाश्रयतया चायम् आत्मा परामृश्यते ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -773,11 +908,14 @@ The self is remembered as the locus of the non-existence of the consciousness of
 
 स्वापादिकालिकअर्थअनुभवाभावाश्रयतया चायमात्मा परामृश्यते ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अतस् तत्कालीन-स्वरूपानुभववान् इति; 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -787,6 +925,7 @@ The self is remembered as the locus of the non-existence of the consciousness of
 <details><summary>मूलम्</summary>
 
 अतस्तत्कालीनस्वरूपानुभववानिति; 
+</details>
 </details>
 
 
@@ -798,6 +937,8 @@ The self is remembered as the locus of the non-existence of the consciousness of
 इति स्वाभाव-भूमितया प्रतीतेन प्रातर्-अनवगत-गिरि-तटाकादिना ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 The reply is 'not so'. For, in the light of instances such as, the hill, tank and the like which were not noticed in the morning by a person, and which are known to be the substrate of his non-existence as is evident from his experience 'I was not present there in the morning,' it is clear that your reason is liable to be charged with *anekanta dosa*.
@@ -807,6 +948,7 @@ The reply is 'not so'. For, in the light of instances such as, the hill, tank an
 
 अतस्तात्कालिकस्वरूपअनुभववान्इतिमैवम् \अनैकान्त्यात् 'प्रातस्तत्र नाहमास' म्इति स्वाभावभूमितया प्रतीतेन प्रातरनवगतगिरितटाकादिना ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -814,6 +956,8 @@ The reply is 'not so'. For, in the light of instances such as, the hill, tank an
 विद्यमानत्वे तत्-कालतया ऽवगम-प्राप्तस्य प्रतियोगिनो +++(आश्रयिणः)+++ ऽनवगत्या च भवितव्यम्  
 अभाव-ज्ञानस्येत्य् एतावत् ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -826,6 +970,7 @@ For the cognition of non-existence two conditions would suffice, namely,
 
 अभावप्रतिपत्तिसमये प्रतिपित्सिताभावसमकालवर्तिनस्तदाश्रयस्वरूपस्यावगत्या, विद्यमानत्वे तत्कालतयाऽवगमप्राप्तस्य प्रतियोगिनोऽनवगत्या च भवितव्यमभाव-   ५२   ज्ञानस्येत्येतावत् ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -836,6 +981,8 @@ For the cognition of non-existence two conditions would suffice, namely,
 स्वापे ऽपि सतो ऽनुभवस्य स्मर्तव्यस्य सतस्  
 तदानीम् अस्मरणाच् च ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -851,11 +998,15 @@ Here, even without there being any self-consciousness at the time of sleep, thos
 
 अन्तरेणापि स्वापकालीनमात्मानुभवमिह तदुभयमुपपद्यते, प्रत्यभिज्ञयैव प्रबोधे स्वरूपसिद्धेः; जाग्रदनुभवस्येव पटीयसस्वापेऽपि सतोऽनुभवस्य स्मर्तव्यस्य सतस्तदानीमस्मरणाच्च ।
 </details>
+</details>
 
 #### सुख-स्वाप-परामर्शः
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विषयः</summary>
 
 Nor is the remembrance on waking "I slept well" helpful in proving that there is self-awareness in deep sleep:-
+</details>
 </details>
 
 ##### स्वापे जात्यादिवत्
@@ -868,6 +1019,8 @@ Nor is the remembrance on waking "I slept well" helpful in proving that there is
 +++(स्वापावस्थाक-)+++जाति-वेष-संस्थानादिष्व् इव ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 [[P95]] It cannot be said that experiences, such as 'I slept well,' prove the presence of the cognition of 'I' in the state of sleep; for, experiences such as 'I slept well' (found in the waking state) are based on the consideration of the then existing brightness and briskness of the body and senses; and are not remembrances (of what took place in sleep); even as knowledge of caste, dress, configuration and the like is not remembrance.
@@ -876,6 +1029,7 @@ Nor is the remembrance on waking "I slept well" helpful in proving that there is
 <details><summary>मूलम्</summary>
 
 सुखम्अहम्अस्वाप्समित्यादिवृत्तयश्च तात्कालिकदेहेन्द्रियलाघवपाटवादिपर्यालोचनपूर्विका न स्मृतयः, जातिवेषसंस्थानादिष्विव ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -888,6 +1042,8 @@ Nor is the remembrance on waking "I slept well" helpful in proving that there is
 
 इति ।+++(4)+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -903,6 +1059,7 @@ They too are certainly experienced thus: 'I, belonging to this caste, slept here
 
 तेऽपि हि परामृश्यन्ते, 'एवञ्जातीयोऽहमीदृशेन वेषेणानेन संस्थानेनात्रेयन्तं कालमस्वाप्स' मिति ।
 </details>
+</details>
 
 ##### तमो-वृत्ति-स्मृतिः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -915,6 +1072,8 @@ They too are certainly experienced thus: 'I, belonging to this caste, slept here
 प्रमाणाभावात् ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 Moreover, even if the cognition 'I slept well' were admitted to be a recollection, the remembrance of 'I' pertains only to the self which is known at the time of sleep to be in association with the vṛtti, known as *nidrā* --a *vṛtti* based on the quality of tamas (darkness) which makes for the absence of other vṛttis, like *pramāņa* and *viparyaya*--even as it is known in the waking state to be in association with some vṛtti or other; it does not pertain to either the self which manifests itself (*svaprakāśa*) or to that which shines forth with the aid of a knowledge which is its innate quality; as there is no warrant (for stating that it refers to either of these).
@@ -924,12 +1083,15 @@ Moreover, even if the cognition 'I slept well' were admitted to be a recollectio
 
 अपिच स्मृतित्वेऽपि जाग्रदवस्थायाम्इव निद्रालक्षणया प्रमाणविपर्ययादिवृत्त्यभावकारणतमोगुणालम्बनया प्रतीत्या तत्कालप्रसिद्धस्यात्मनस्स्मरणम्, न तु सहजसंवेदनसिद्धस्य स्वप्रकाशस्य वा; प्रमाणाभावात् ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 निद्रापि प्रमाण-विपर्ययादिवत् वृत्ति-विशेष  
 इति तत्र-भवान् पतञ्जलिः -
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -945,12 +1107,15 @@ The revered Patanjali thinks that *nidrā* (sleep) also, like *pramāṇa*, *vip
 
 निद्रापि प्रमाणविपर्ययादिवत् वृत्तिविशेष इति तत्र भवान् पतञ्जलिः ।
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यद् आह 'अभाव-प्रत्ययालम्बना वृत्तिर् निद्रा' इति ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -966,6 +1131,7 @@ He says, " *Nidrā* (sleep) is the *vṛtti* which has for its object tamas, whi
 
 यदाह 'अभावप्रत्ययालम्बना वृत्तिनिद्रा' इति ।
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -978,6 +1144,8 @@ He says, " *Nidrā* (sleep) is the *vṛtti* which has for its object tamas, whi
 
 इति ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -993,11 +1161,15 @@ The same may be expressed in syllogistic form.--The knowledge of the self-the ma
 
 प्रयोगश्च \विमत्याक्रान्तात्मस्वरूपसिद्धिः, विषयानुभवनिबन्धना आत्मस्वरूपसिद्धित्वात् जाग्रतस्तत्सिद्धिवदिति ।
 </details>
+</details>
 
 ### ज्ञानागन्तुकता
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विषयः</summary>
 
 The contention that the self depends on jnāņa for its manifestation and that jnāna is non-eternal:-
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1005,6 +1177,8 @@ The contention that the self depends on jnāņa for its manifestation and that j
 तथा ऽऽगन्तुकं ज्ञानम्  
 आत्म-विशेष-गुणत्वात् सुखादि-वत् ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -1014,6 +1188,7 @@ Knowledge is an occasional quality; for it is a specific quality of the self, li
 <details><summary>मूलम्</summary>
 
 तथा आगन्तुकं ज्ञानमात्मविशेषगुणत्वात्सुखादिवत् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1026,6 +1201,8 @@ Knowledge is an occasional quality; for it is a specific quality of the self, li
 इति।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 It cannot be maintained that pleasure, pain and like are not the qualities of the self; for, while they are not known to have any other basis, they shine forth as residing in the same substrate wherein self-consciousness resides: as knowledge and the like (which are not known to have any other substrate than the self and which are known to dwell in the self (e.g., we may say 'I am happy').
@@ -1035,11 +1212,15 @@ It cannot be maintained that pleasure, pain and like are not the qualities of th
 
 न च सुखदुःखादयो नात्मगुणाः अप्रसिद्धाश्रयान्तरत्वे सत्यहम्प्रत्ययसामानाधिकरण्येन प्रकाशमानत्वात् ज्ञानवदिति-
 </details>
+</details>
 
 ## स्वतश् चैतन्यम्
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विषयः</summary>
 
 The proof that dharmabhūtajnāna is eternal:-
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1049,6 +1230,8 @@ The proof that dharmabhūtajnāna is eternal:-
 स्व-रूपोपाधि-धर्मत्वात्  
 प्रकाश इव तेजसः ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -1068,6 +1251,7 @@ The proof that dharmabhūtajnāna is eternal:-
 इति प्रत्यवस्थान-प्रसङ्गे ज्ञानस्य नित्यत्वम् तावद् व्यवस्थापयति अत्राहुर् इति । आत्म-स्वरूप-प्रयुक्तम् ज्ञानम् । तच्चात्मनो नित्यत्वान् नित्यम् एव । आत्म-स्वरूप-निरूपक-धर्मत्वाच् च ज्ञानस्य  
 न ज्ञान-रहितम् आत्मनः स्वरूपम् व्यवतिष्ठेत प्रकाश-रहितम् इव तेजः । 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1076,6 +1260,8 @@ The proof that dharmabhūtajnāna is eternal:-
 यद् हि चैतन्य-रहितं  
 न तद् आत्मा घटादि-वत् ॥+++(4)+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -1092,6 +1278,7 @@ Apart from being the substrate of consciousness, the self has no other form. Tha
 
 अतो मुक्ताव् अपि ज्ञानवत्त्वम् उपेयम्, ज्ञान-शून्यस्यानात्मत्वाद् इति श्लोक-द्वयार्थः । 
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1101,6 +1288,8 @@ Apart from being the substrate of consciousness, the self has no other form. Tha
 (बोधेनैवान्यतो भेदे  
 व्यर्था तच्-छक्ति-कल्पना ॥)
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -1113,7 +1302,6 @@ It cannot be said that the soul becomes a soul by virtue of its capacity to know
 (बोधेनैवान्यतो भेदे व्यर्था तच्छक्तिकल्पना ॥)
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 > ननु ज्ञानाभावे ऽपि ज्ञान-शक्तिमद् आत्म-स्वरूपम् मुक्ति-काले 
@@ -1122,6 +1310,7 @@ It cannot be said that the soul becomes a soul by virtue of its capacity to know
 लुप्तम् उत्तरार्धम् अस्य । तत्-स्थाने ऽस्मदीयम् पूरणम् ( ) एतत्-चिह्नान्तर् निवेशितम् ।+++(5)+++  
 नित्यस्य स्वरूप-योग्यत्वे फलावश्यम्भाव-नियमाद् ज्ञान-शक्तिमत्त्वे मुक्तस्य कदाचिद् ज्ञानम् उदियात् । मुक्तौ कदापि ज्ञानस्यानुदयात् तच्छक्तिर् अपि तदा नष्टैवेति आत्म-नाश एव प्रतिज्ञातो भवेत् । स्वरूप-निरूपक-धर्म-निवृत्तौ स्वरूप-निवृत्तेर् अवश्यम्भावाद् इत्य् अर्थः । ननु ज्ञानस्य ज्ञान-शक्तेर् वा नात्मस्वरूपनिरूपकत्वम् । किन्तु आगन्तुकम् अपि तदात्मन एवेष्यते धर्म-भूतम् न घटादेर् इति आत्मात्म-व्यवस्थोपपद्यत इति चेत्; मैवम् ज्ञानस्यात्मस्वरूपनिरूपकधर्मतायाः स्थापयिष्यमाणत्वात्, जडात्मवादस्य त्रय्यन्त-विरुद्धत्वेन सद्भिर् अनादरणीयत्वाच् चेति हार्दम् ॥२४ ॥२५ ॥२६ ॥
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1129,6 +1318,8 @@ It cannot be said that the soul becomes a soul by virtue of its capacity to know
 बुद्धि-सुख-दुःखादि- निःशेष-वैशेषिक-- +आत्म-गुणात्यन्तिकोपरम-लक्षणो हि मोक्षः  
 कण-भक्षाक्ष-चरण +++(=गौतम)+++ --मते ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -1144,6 +1335,7 @@ For in the systems of Kaṇāda and Gautama release consists in the total annihi
 
 चितिशक्त्येति आदि विवृणोति बुद्ध्यादिना ।
 </details>
+</details>
 
 ### शक्तिः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1155,6 +1347,8 @@ For in the systems of Kaṇāda and Gautama release consists in the total annihi
 
 इत्य् अत्र किञ्चित् प्रमाणं क्रमते ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -1170,6 +1364,7 @@ There is no warrant to declare that a substance, which altogether fails to produ
 
 पाषाणकल्पस्य मुक्तात्मनोऽचिद्व्यावर्तकचिच्छक्तयाश्रयणं व्यर्थमित्याह अपि चेति । लुप्तार्धविवरणं स्यादिदम् ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1178,6 +1373,8 @@ There is no warrant to declare that a substance, which altogether fails to produ
 धूम इवार्द्रेन्धन-सम्बन्धिनि धूम-ध्वजे +++(अग्नौ)+++ स्वोत्पादन-सामर्थ्यम्,  
 व्रीह्य्-अङ्कुर इव च स-तुष-तण्डुले ।+++(4)+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -1195,11 +1392,14 @@ resides only in the rice associated with the husk.
 
 देहादिविशिष्टसम्बन्धितया दृश्यमानसुखदुःखज्ञानादिकार्यं विशिष्टवर्तिनीमेवात्मोत्पादशक्तिं कल्पयति, धूम इवार्द्रेन्धनसम्बन्धिनि धूमध्वजे स्वोत्पादनसामर्थ्यम्, व्रीह्य्-अङ्कुर इव च सतुष-तण्डुले ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 देहादि-विशिष्ट-सम्बन्धितया दृश्यमान-सुख-दुःख-ज्ञानादि-कार्यं विशिष्ट-वर्तिनीम् एव आत्मोत्पाद-शक्तिं कल्पयति, धूम इवाद्र्-इन्धन-सम्बन्धिनि धूम-ध्वजे स्वोत्पादन-सामर्थ्यम्, व्रीह्य्-अङ्कुर इव च सतुष-तण्डुले ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -1210,6 +1410,7 @@ Effects, such as, knowledge of pleasure and pain, which are found to be associat
 
 देहादिविशिष्टसम्बन्धितया दृश्यमानसुखदुःखज्ञानादिकार्यं विशिष्टवर्तिनीमेवात्मोत्पादशक्तिं कल्पयति, धूम इवार्द्रेन्धनसम्बन्धिनि धूमध्वजे स्वोत्पादनसामर्थ्यम्, व्रीह्यङ्कुर इव च सतुषतण्डुले ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1218,11 +1419,12 @@ Effects, such as, knowledge of pleasure and pain, which are found to be associat
 +++(व्यर्थं)+++ कृतं तच्-छक्त्य्-आश्रयणेन ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विश्वास-टिप्पनी</summary>
 
 प्रकृते स्वापे ऽप्य् आत्मनः सहज-चैतन्ये सति, शक्ति-मात्र-कल्पनेन किम् इति भावः। 
 </details>
-
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -1233,13 +1435,17 @@ Further, when it is possible to differentiate the soul from the non-soul with th
 
 अपि च बोधे सत्येवात्मनोऽनात्मव्यवच्छेदे सम्भवति कृतं तच्छक्तयाश्रयणेन ।
 </details>
+</details>
 
 
 
 ### आत्माश्रयं ज्ञानम्
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विषयः</summary>
 
 Though jnana is eternal it has atma for its support:-
+</details>
 </details>
 
 
@@ -1256,6 +1462,8 @@ Though jnana is eternal it has atma for its support:-
 आत्मनश् च तद्-विपरीत-स्वभावत्वात्;  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 It is not right to maintain that consciousness itself is the self; because the nature of consciousness is to depend upon a substrate and a correlative, while the self has an opposite character; 
@@ -1270,6 +1478,7 @@ It is not right to maintain that consciousness itself is the self; because the n
 
 ननु नित्यत्वे ज्ञानस्याऽत्मत्वम् अपि इष्यताम् तस्यैवेति शङ्काम् अनूद्य परिहरति न चैवं सतीति । परम् वरम् । तस्येति । विषयाश्रय-सापेक्षस्य ज्ञानस्य तद्-अनपेक्ष-स्वतन्त्रात्म-स्वरूपत्वम् अयुक्तम् इत्य् अर्थः । किञ्च, कल्पनायाम् एव लाघव-गौरव-चर्चावसरः । 
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1277,6 +1486,8 @@ It is not right to maintain that consciousness itself is the self; because the n
 साक्षाच् च चेतयितुर् अहम्-अर्थस्य स्फुरणात्;  
 अनुभव-तर्कागम-बलेन चितिमत आत्म-भावस्य अनन्तरम् एव प्रपञ्चितत्वाच् च ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -1289,16 +1500,19 @@ and because on the strength of every-day experience, reasoning (tarka) and scrip
 साक्षाच्च चेतयितुर्अहमर्थस्य स्फुरणात्; अनुभवतर्कागमबलेन चितिमत आत्मभावस्यानन्तरमेव प्रपञ्चितत्वाच्च ।
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 न तु स्फुट-प्रतिपन्ने बोद्ध्रात्मनीत्य् आह साक्षाच्चेति । अहम् जानामीति ज्ञात्र्-आत्म-प्रत्यक्षस्य भ्रमत्वम् इति चेत् तत्राह अनुभवेति । अनन्तरम् एव अव्यवहित-पूर्वम् एव । ज्ञातुर् आत्मत्व-समर्थने इति यावत् । सत्-प्रमाण-तर्कानुग्रहात् ज्ञात्र्-आत्म-प्रत्यक्षस्य अभ्रान्तित्वम् एव सम्मन्तव्यम् इति भावः ।
 </details>
+</details>
 
 ### विषय-संस्कर्ग-मात्रेण न बोद्धृत्वम्
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विषयः</summary>
 
 Refutation of the view that the conjunction of consciousness with object is jnana:—
+</details>
 </details>
 
 
@@ -1314,6 +1528,8 @@ Refutation of the view that the conjunction of consciousness with object is jnan
 अर्थस्यापि बोद्धृत्व-प्रसङ्गात् ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 Even on the doctrine that consciousness itself becomes the soul, owing to the extraneous superimposition of the quality of knowledge on its accidental relation with objects, it is unreasonable to contend that consciousness itself (which possesses the relation) may (as a consequence of this illegitimate transference) be justifiably treated as the knower. For in as much as the relation dwells in both the relata, the object too would have to be regarded as knower.
@@ -1328,6 +1544,7 @@ Even on the doctrine that consciousness itself becomes the soul, owing to the ex
 
 ननु चैतन्यम् एव आत्मा । विषय-सम्बन्ध एव तस्य बोधो नाम । अतो बोद्धृत्व-प्रतिपत्तिर् आत्मन उपपद्यत इति शङ्कते न च चितिमात्रेति । विषय-चैतन्य-सम्बन्धस्य बोधत्वाभिमतस्य संयोग-रूपत्वे तस्य द्विष्ठत्वाद् विषयस्यापि बोद्धृत्व-प्रसङ्ग इत्याह सम्बन्धस्येति ।
 </details>
+</details>
 
 #### न कार्य-कारण-भाववत्
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1336,6 +1553,8 @@ Even on the doctrine that consciousness itself becomes the soul, owing to the ex
 तत्र जनिमतो जनयितुश् च  
 परस्परापेक्षा-नियम-लक्षण-सम्बन्धः ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -1356,6 +1575,7 @@ It is not right to suggest that, though the relation is found in both the relata
 
 In respect of the self the analogy of the relation of cause and effect does not hold:-
 </details>
+</details>
 
 
 
@@ -1364,6 +1584,8 @@ In respect of the self the analogy of the relation of cause and effect does not 
 "इहापि स +++(कार्य-कारण-भाव)+++ एवे"ति चेत्, न,  
 अपेक्षा-हेत्वभावात् ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -1379,12 +1601,15 @@ In respect of the self the analogy of the relation of cause and effect does not 
 
 चिच्-चेत्ययोर् अपि परस्परापेक्षा-नियम-लक्षणा एव सम्बन्धो ऽस्त्व् इति शङ्कते इहापीति । परिहरति नापेक्षेति । अपेक्षाया हेतुः प्रयोजन-रूपो ऽर्थो नास्तीत्य् अर्थः ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 किम्-अर्थम् अर्थश् चैतन्यम् अपेक्षते,  
 चैतन्यं वा ऽर्थम्?
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -1400,12 +1625,15 @@ Why (we ask) does the object stand in need of consciousness? And why, again, doe
 
 तस्यैव विवरणम् किमर्थम् इत्यादि ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सिद्ध्य्-अर्थम् इति चेत्,  
 कः सिद्ध्य्-अर्थः?
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -1416,6 +1644,7 @@ If you were to reply, (that this dependence is) for the purpose of siddhi, we as
 
 सिद्ध्यर्थमिति चेत्, कः सिद्ध्यर्थः?
 </details>
+</details>
 
 ##### नोत्पत्त्याय् अपेक्षा
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1423,6 +1652,8 @@ If you were to reply, (that this dependence is) for the purpose of siddhi, we as
 न तावद् उत्पत्तिः,  
 तस्या निर्ज्ञात-निमित्तान्तरत्वात् ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -1433,6 +1664,7 @@ It cannot denote origination; for origination is well-known to depend on other c
 
 न तावदुत्पत्तिः, तस्या निर्ज्ञातनिमित्तान्तरत्वात् ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1440,6 +1672,8 @@ It cannot denote origination; for origination is well-known to depend on other c
 प्रसिद्ध-मृद्-दण्ड-चक्र-भ्रमणादि-- पर्याप्त-निमित्तान्तर-शालिनो  
 न चितिम् अपि निज-जनने ऽपेक्षन्ते ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -1450,11 +1684,14 @@ Indeed, pots and the like have for their causes other well-known factors, which 
 
 घटादयो हि प्रसिद्धमृद्दण्डचक्रभ्रमणादिपर्याप्तनिमित्तान्तर शालिनो न चितिमपि निजजननेऽपेक्षन्ते ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 निरस्तश् च विज्ञान-मात्र-वादः ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -1470,11 +1707,14 @@ Indeed, pots and the like have for their causes other well-known factors, which 
 
 नन्व् अर्थानाम् वासना-दोषाच् चैतन्य एव कल्पितत्वाद् अधिष्ठानतया चितो ऽपेक्षा स्याद् एव इत्य् अत्राह निरस्तश्चेति ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 नित्यस्य आत्मन उत्पत्त्य्-अर्थम् अर्थापेक्षेति सुव्याहृतम् ?
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -1493,6 +1733,7 @@ To maintain that the soul which is eternal depends upon objects for its originat
 चित उत्पत्तौ अर्थापेक्षाम् प्रतिक्षिपति नित्यस्येति ।  
 नित्य-चैतन्यस्य अर्थापेक्षोत्पत्ति-वचनम् व्याहततरम् इति भावः ।
 </details>
+</details>
 
 ##### न प्रकाशायापेक्षा
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1501,6 +1742,8 @@ To maintain that the soul which is eternal depends upon objects for its originat
 किं भोः! आत्मा स्वयञ्-ज्योतिर् अप्य् अर्थाधीन-प्रकाशः,  
 यद् असौ तद्-अर्थम् अर्थम् अपेक्षते?
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -1516,11 +1759,14 @@ If you were to say that *siddhi* denotes manifestation, (we ask) Well sir! do yo
 
 तत्-प्रकाशस्य अर्थापेक्षाम् निरस्यति किम् इति ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 महनीयम् इदम् आत्म-वेदित्वम् ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -1536,11 +1782,14 @@ Your understanding of the nature of the soul would indeed be praiseworthy!
 
 महनीयम् इति आदि सोपालम्भम् । अनात्मवेत्तृत्वम् एव एवम् वक्तुः फलति । अर्थानाम् भासकस्य आत्म-ज्योतिषः स्वयम्-प्रकाशत्वाद् इति भावः ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्रकाशश् च न संविद्-अतिरेकी कश्चिद् अर्थ-धर्मः सम्भवतीत्य् आवेदितम् ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -1556,6 +1805,7 @@ Your understanding of the nature of the soul would indeed be praiseworthy!
 
 नन्व् अस्तु प्रकाशे ऽर्थानाम् चिद्-अपेक्षा । तत्राह प्रकाशश्चेति । संविद् एव प्रकाशः । तद्-अर्थम् संविद्-अपेक्षा चेद् आत्माश्रय इति भावः ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1564,6 +1814,8 @@ Your understanding of the nature of the soul would indeed be praiseworthy!
 सर्वदा सर्वार्थ-प्रकाश-प्रसङ्गात्  
 +++(प्रत्युतार्थम् अप्य् अपेक्षते)+++।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -1579,11 +1831,14 @@ Even if it were a quality different from consciousness, it cannot be said to be 
 
 संविद्-अतिरुक्त-प्रकाश-पक्षे ऽपि आह सम्भवन्न् इति । चैतन्य-मात्रापेक्षत्वे अर्थ-प्रकाशस्य नित्यत्व-प्रसङ्ग इत्य् अर्थः ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न हि सदा सन्निहित-समग्र-कारणं कार्यं कदाचिद् भवति ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -1594,6 +1849,7 @@ Indeed, all the causal factors being present at all times, the effect could not 
 
 न हि सदा सन्निहितसमग्रकारणं कार्यं कदाचिद्भवति ।
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1602,6 +1858,8 @@ Indeed, all the causal factors being present at all times, the effect could not 
 नामान्तरेण ज्ञानम् एवाङ्गीकृतम् इति  
 तद्वान् एव आत्मा ऽऽयातः ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -1617,11 +1875,14 @@ If the specific quality (known as manifestation) were treated as an occasional p
 
 आगन्तुक-धर्मवच् चिद्-अपेक्षत्वे च तस्य ज्ञात्र्-आत्म-सिद्धिर् अप्रत्यहेत्य् आह आगन्तुकेति । आगन्तुक-कातिशयश् च स्व-धर्म-भूत-ज्ञान-विकास-रूप एव । तद्-विशिष्टम् ज्ञानम् बोधः । तद्-आश्रय आत्मा इति न बोध-मात्रम् आत्मा इति साम्प्रतम् इति भावः ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 (इति धर्म-भूत-ज्ञानस्य नित्यत्व-साधनम्)
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -1632,11 +1893,15 @@ If the specific quality (known as manifestation) were treated as an occasional p
 
 (इति धर्मभूतज्ञानस्य नित्यत्वसाधनम्)
 </details>
+</details>
 
 ## नागन्तुकता
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विषयः</summary>
 
 The contention that since dharmabhuta jnana is dependent on occasional factors it cannot be eternal:-
+</details>
 </details>
 
 ### आगन्तुकत्वेन नात्मस्वभावः?
@@ -1646,6 +1911,8 @@ The contention that since dharmabhuta jnana is dependent on occasional factors i
 आगन्तुकं क्रिया-रूपम् इति  
 कथं तद्-आत्म-स्वभावः? ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -1661,6 +1928,7 @@ The contention that since dharmabhuta jnana is dependent on occasional factors i
 
 नन्व् एवम् आत्मनो बोध-स्वरूपत्ववद् बोध-स्वभावत्वम् अपि न सम्भवति अनित्यस्य बोधस्य नित्यात्म-स्वभावत्वायोगात् । अर्थि-प्रकाश-कादाचित्कत्वाय बोध-कादाचित्कताया एव मन्तव्यत्वादिति शङ्कते नन्वेवम् इति ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1671,6 +1939,8 @@ The contention that since dharmabhuta jnana is dependent on occasional factors i
 यं +++(पुरुष-निभम्)+++ प्रत्य् असाधारणः  
 तत्-समवेतागन्तुकासाधारण- गमनादि-क्रिया-जन्यो दृष्टः ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -1695,11 +1965,14 @@ To make the matter clear: When results, such as, reaching a certain destination,
 इत्य् अर्थः ।  
 तादधीन्यादिना तद्-असाधारणार्थान्तर-निष्ठ-धर्मत्व-व्यापकम् तन्-निष्ठागन्तुक-क्रिया-जन्यत्वम् इति फलितम् ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तादृशी चार्थ-सिद्धिर् यं पुरुषं प्रत्य् असाधारणी तत्-समवेत-तादृश-क्रिया-जन्येति शक्यम् अनुमातुम् ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -1715,11 +1988,15 @@ Hence, it is but right to infer that the manifestation of objects which resemble
 
 उदाहरणम् उक्त्वोपनय-निगमने प्रदर्शयति तादृशीति । प्रतिज्ञा-हेतू अर्थ-सिद्धौ । अवयव-त्रय-प्रयोगो वा यथेच्छम् । ज्ञेय-निष्ठश् च प्रकाशस् तत्तत्-पुरुषासाधारणः तत्तत्-पुरुषीयागन्तुक-ज्ञान-क्रिया-जन्यः सिषाधयिषितो ऽत्र ।
 </details>
+</details>
 
 ### स्वत्वेनानैकान्त्यम्
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विषयः</summary>
 
 The reply to the foregoing;\-
+</details>
 </details>
 
 
@@ -1729,6 +2006,8 @@ The reply to the foregoing;\-
 मैवम् — अक्रिया-जन्येन ++++(दायाद-)+++ अभाव-प्राप्त-क्षेत्रादि-स्वत्वेन  
 क्षेत्रिणं प्रत्य् असाधारणेन क्षेत्र-ज--व्रीह्य्-आदि-स्वत्वेन चानैकान्त्यात् +++("आगन्तुकत्वेन नात्मस्वभाव" इत्यत्र)+++।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -1753,6 +2032,7 @@ and in view of the fact that the ownership of paddy and other grains grown in th
 
 व्याप्तिम् एव दूषयति मैवम् इत्यादिना । अक्रियेति । कुल-परम्परया प्राप्ते क्षेत्रादौ जन्मत एव स्वत्वम् यस्य भागिनो ऽन्यस्याभावात्, भावे वा दायतः; तत्र तद्-असाधारणे अर्थान्तर-क्षेत्रादि-स्वत्वे तन्-निष्ठ-क्रिया-जन्यत्वम् नास्तीति व्यभिचार इत्य् अर्थः । अभाव-प्राप्तेत्य् अत्र भाव-प्राप्तेति स्वभाव-प्राप्तेति वा अन्यथा वा पाठः सम्भाव्यते । अन्य-क्रियया दैवेन वा स्व-क्षेत्रे पतितानाम् बीजानाम् प्ररूढानाम् स्वत्वे स्वासाधारणे स्वीयागन्तुक-क्रिया-जन्यत्वम् नास्तीति व्यभिचारम् अपि प्रदर्शयति क्षेत्रिणम् इति ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1761,6 +2041,8 @@ and in view of the fact that the ownership of paddy and other grains grown in th
 व्यापार-कालादिना +++(स्वतो निर्व्यापरेण जनकेन)+++ व्यभिचारात्,  
 तद्+++(→कारण)+++-भाव-भावित्वस्य +++(कार्ये)+++ चाविशेषात् ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -1781,6 +2063,7 @@ and in view of the fact that the ownership of paddy and other grains grown in th
 
 तद्भावेति । यथा निर्व्यापारस्यापि व्यापारादेरन्वयव्यतिरेकाभ्यां कारणत्वम्, तथा क्षेत्रिणः सत्त्व एव तन्निरूपितं क्षेत्रादिस्वत्वं सिध्यतीति तत्र तत एव निर्व्यापारस्यापि क्षेत्रिणो जनकत्वं सेत्स्यतीति भावः ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1788,6 +2071,8 @@ and in view of the fact that the ownership of paddy and other grains grown in th
 ननु तत्-सस्य-पालनादि-साधारणम् इति  
 कथम् असाधारण+++(-आगन्तुक)+++-क्रिया-जन्यत्वम् +++(सस्य-फल-स्वत्त्वे)+++?
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -1815,6 +2100,7 @@ how can you maintain that ownership is brought on by a peculiar activity on the 
 न तु क्षेत्रादि-स्वत्वे असाधारण-कारणम् ।  
 तथा च असाधारण-+आगन्तुक-क्रिया-जन्यत्वानुमाने ऽनैकान्त्यम् एवेति भावः ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1823,6 +2109,8 @@ how can you maintain that ownership is brought on by a peculiar activity on the 
 जनक-व्यापारो ऽस्तु;  
 किम् अकॢप्त-कल्पनया? ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -1838,6 +2126,7 @@ Further, even if being alive were admitted to be a peculiar quality, it might as
 
 ननु तद्-व्यापार-जन्यत्वम् एव साध्यते । न त्व् असाधारण-क्रिया-जन्यत्वम् । नातो व्यभिचार इति चेत् तर्ह्य् अर्थान्तरम् इत्याह अपि चैवम् इति । तद् एव बोद्धुर् जीवनम् एव । किम् इति । आगन्तुक-ज्ञान-कल्पना-पार्थेति भावः ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1848,6 +2137,8 @@ Further, even if being alive were admitted to be a peculiar quality, it might as
 स्वत्वं वा किं यथोदितं  
 सति जीवने जायत एव? ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -1863,6 +2154,7 @@ Further, even if being alive were admitted to be a peculiar quality, it might as
 
 सत्यपि तस्मिन्नर्थो न प्रकाशत इति चेत्, स्वत्वं वा किं यथोदितं सति जीवने जायत एव ? ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1871,6 +2163,8 @@ Further, even if being alive were admitted to be a peculiar quality, it might as
 इति चेत्,  
 इहापीन्द्रियादि-प्रत्यासत्तिर् +++(अपेक्ष्यत)+++ इति समानश् चर्चाः ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -1886,6 +2180,7 @@ If it be said that the existence of grains, such as, paddy, is also required, (w
 
 इहापीति । इन्द्रियार्थसन्निकर्षादिसहकारिसम्पत्तौ बोद्धूर्जीवनमेवार्थप्रकाशे जनकमस्त्विति भावः ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1893,6 +2188,8 @@ If it be said that the existence of grains, such as, paddy, is also required, (w
 तदीयासाधारण-धर्म-निमित्त +++(व्रीहि-प्राप्त्य्-आदिः)+++  
 इत्य् एतावत् ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -1909,12 +2206,15 @@ the aforesaid quality which is peculiar to a given person has for its cause a sp
 
 जीवनस्याप्युत्तरोत्तरकालसत्तालक्षणस्य न क्रियारूपत्वमिति न तद्व्यापारजन्यत्वमपि साध्यम् । किन्तु तदसाधारणधर्मजन्यत्वमेवेत्युपसंहरति अत इति ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स चेष्यत एवात्मनश्  
 चैतन्यं रवेर् इव तेजस्वित्वम् ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -1930,11 +2230,15 @@ and (in conformity with this principle) the fact that the special attribute resp
 
 अस्त्वेवम् । तावता भवतो लाभः कः? । तत्राह स चेष्यत एवेति । अस्मदनिष्टं साधयितुं प्रवृत्तस्य भवतोऽर्थान्तरण निग्रहणमेवास्माकं लाभ इति भावः । स्वभावप्राप्तक्षेत्रादिस्वत्वे व्यभिचारादेवागन्तुकधर्मजन्यत्वमपि न साधयितुं शक्यत इति चानुसन्धेयम् ।
 </details>
+</details>
 
 ### न भूत-काल-प्रयोगैः
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विषयः</summary>
 
 Refutation of the view that as cognitions are limited by time they are non-eternal
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1944,6 +2248,8 @@ Refutation of the view that as cognitions are limited by time they are non-etern
 गमनादेर् इव ज्ञानस्यागन्तुकत्वम् अनुमेयम्;  
 आदित्य-प्रकाशेनानैकान्त्यात् ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -1964,6 +2270,7 @@ It is not right to say that, like the act of going, knowledge may be inferred to
 
 एवमर्थप्रकाशकादाचित्कत्वेन ज्ञानागन्तुकत्वसाधनं दूषितम् । प्रकारान्तरेण च तत्साधनं दूषयितुमनुवदति न च हेतुभेदेति । ज्ञानमागन्तुकं कालावच्छिन्नतया प्रतीतेः, गमनादिवत्, ज्ञानमिन्द्रियार्थसन्निकर्षादिजन्यं तद्भावाभावानुविधायिभावाभावत्वातिन्धनादिजन्यपाकादिवदिति प्रयोगद्वयमत्र गर्भितम् । व्यभिचारेणैव दूषयति आदित्येति ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1974,6 +2281,8 @@ It is not right to say that, like the act of going, knowledge may be inferred to
 इति प्रतीतिः ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 Indeed, here also, there are the cognitions 'The sun illumines this place,' 'The sun illuminated it' and 'The sun will illumine it.'
@@ -1982,6 +2291,7 @@ Indeed, here also, there are the cognitions 'The sun illumines this place,' 'The
 <details><summary>मूलम्</summary>
 
 अस्ति हि तत्रापीमं देशमादित्यः प्रकाशयति प्राचीकशत्प्रकाशयिष्यतीति प्रतीतिः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1994,6 +2304,8 @@ Indeed, here also, there are the cognitions 'The sun illumines this place,' 'The
 स्वाभाविकम् आत्मनश् चैतन्य-गुणम् अवच्छिनत्तीति  
 तद्-अपेक्षयैवेन्द्रियाद्य्-अनुविधानम् अतीतानागत-प्रत्युत्पन्नत्व-- प्रत्यय-प्रयोगौ च उपपद्यन्ते ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -2009,11 +2321,15 @@ Indeed, here also, there are the cognitions 'The sun illumines this place,' 'The
 
 स्वाभाविकस्याप्यादित्यप्रकाशस्य तत्तत्प्रकाश्यदेशसम्बन्धस्य कालत्रयपरिच्छिन्नतया तद्विशिष्टविषयिणी कालपरिच्छिन्नत्वप्रतीतिः न प्रकाशस्वरूपस्य कादाचित्कत्वसाधिकेति शङ्कते स्वारसिकत्वेऽपीति । स्वारसिकत्वम्स्वाभाविकत्वम् । विशिष्टे विधिनिषेधौ विशेषणमुपसङ्कामतः सति विशेष्ये बाधे इति न्यायेन विशिष्टे कालावच्छेदप्रतीतिर्विशेषणे पर्यवस्यति । अनित्यत्वानुमानं च विशिष्टविषयम्, नतु स्वरूपमात्रविषयम् । तथा च यद्रूपावच्छिन्नस्य कालावच्छेदप्रतीतिः तस्यानित्यत्वमेव स्वरूपमात्रस्य च न कालावच्छेदप्रतीतिरिति न व्यभिचार इति भावः । स्वरूपमात्रस्य कालावच्छेदप्रतीतिः पक्षेऽप्यसिद्धेति परिहरति इहापीति । योग्यभावःप्रकाशयोग्यता । अवच्छिनत्तिकालावच्छिन्नत्वं यथा भवेत्तथा स्वसम्बन्धेन विशिनष्टि चैतन्यमित्यर्थः । हेतुविशेषानुविधानस्याप्यन्यथासिद्धिमाह तदपेक्षयैवेति । अर्थसम्बन्धापेक्षयैवेत्यर्थः । तथा च प्रथमानुमानस्याप्रयोजकत्वमिति हार्दम् ।
 </details>
+</details>
 
 ### गमनादिवन् न
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विषयः</summary>
 
 Activities of consciousness altogether of a different nature:-
+</details>
 </details>
 
 
@@ -2023,6 +2339,8 @@ Activities of consciousness altogether of a different nature:-
 मणि-द्युमणि-प्रकाशादेर् इवौपाधिको ऽयं भेदः,  
 न तु गमन-पचनादेर् इव स्वाभाविक इति?
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -2038,11 +2356,14 @@ Activities of consciousness altogether of a different nature:-
 
 कालावच्छेदादेरौपाधिकत्वं स्वाभाविकत्वं तत्र तत्र दृष्टम् । ज्ञाने तस्यौपाधिकत्वनिश्चय एकान्ततः कुत इति पुनः शङ्कते कथं पुनरिति । औपाधिकोऽयं भेदःभूतभविष्यत्त्वादिभेदो ज्ञानस्य विषयसम्बन्धौपाधिकः ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ताद्रूप्येणैव प्रत्यक्षत्वात् ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -2058,12 +2379,15 @@ Activities of consciousness altogether of a different nature:-
 
 ताद्रूप्येणैवेति । ज्ञानस्य नित्यात्मस्वभावत्वान्नित्यत्वमिति तत्कालावच्छेदप्रतीतेरौपाधिकत्वं सुनिश्चेयमिति भावः । ज्ञानवत्त्वेनैव साक्षाद्क्रियमाणत्वादात्मा ज्ञानस्वाभाव इत्यर्थः । साक्षात्कारो वृत्तिविशेषः । स चात्मनो ज्ञानवत्त्वेनैवेति यावत् । तेनात्मनः स्वरूपत एव प्रकाशमानस्य स्वापे ज्ञानवत्त्वेनाप्रकाशेऽपि न क्षतिः ।न चैवमपि अहं सुखी, अहं दुःखी, अहमिच्छामि, अहं द्विष्यामीत्यात्मनः साक्षात्कारे ज्ञानवत्त्वेनाप्रकाशादसिद्धत्वं हेतोरिति वाच्यम्; तत्रापि अहम् इति अनुकूल-प्रतिकूल-विषयक-ज्ञानवत्त्वस्य उल्लेखात्; सुखादेरपि ज्ञानावस्थाविशेषत्वाच्च । इच्छादिप्रत्यक्षकाले ज्ञानस्य स्वयम्प्रकाशत्वादिच्छाद्यनुभववत्त्वेनाप्यात्मनो भानाच्च ज्ञानवत्त्वेनैवात्मन उपलम्भः सेत्स्यतीति चानुसन्धेयम् । यद्यपि ज्ञानस्यात्मस्वभावत्वादौ श्रुतिरेव जागर्ति । अथापि युक्तिप्रधानत्वात्प्रकरणस्यास्य युक्तिरेवात्र निदर्शिता । शास्त्रं चाग्रे प्रदर्शयिष्यते ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न हि जातुचिद् अ-तद्-रूपो ऽयम् आत्मा  
 लोष्टादि-वद् दृष्ट-चरः ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -2079,6 +2403,7 @@ Indeed unlike the clod of earth, the soul is never found to be a non-sentient na
 
 न हीति । अचिद्रूपःचैतन्यानाश्रयः । शिष्टं स्पष्टम् ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2086,6 +2411,8 @@ Indeed unlike the clod of earth, the soul is never found to be a non-sentient na
 स तत्-स्वभावः,  
 मरुद् इव स्पर्श-गुणतयैवाध्यक्ष्यमाणः ।+++(5)+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -2096,6 +2423,7 @@ That which is perceived as having a certain quality necessarily possesses it as 
 
 यश्च यद्गुणतयैव साक्षाद्भवति, स तत्स्वभावः, मरुदिव स्पर्शगुणतयैवाध्यक्ष्यमाणः ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2103,6 +2431,8 @@ That which is perceived as having a certain quality necessarily possesses it as 
 स तद्-विरहेणापि स्वरूपत उपलभ्यते,  
 गमनादि-रहिततयेव देवदत्तादिः ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -2113,12 +2443,16 @@ That which does not possess a certain quality as its essential nature may also b
 
 यो यत्स्वभावो न भवति, स तद्विरहेणापि स्वरूपत उपलभ्यते, गमनादिरहिततयेव देवदत्तादिः ।
 </details>
+</details>
 
 
 ## शरीरवन् न
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विषयः</summary>
 
 The illustration of the body not apposite:-
+</details>
 </details>
 
 
@@ -2127,6 +2461,8 @@ The illustration of the body not apposite:-
 +++(नियत-साहचर्ये ऽप्य् आत्मन्य् अस्वभावभूतं चैतन्यम्)+++ शरीरवद् इति चेत्,  
 न, +++(दृष्टान्तस्य)+++ अ-सिद्धत्वात्  +++(वक्ष्यमाण-रीत्या)+++।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -2145,6 +2481,7 @@ If it be said that consciousness is like the body (in being invariably manifeste
 शरीरवत्तयैवोपलभ्यमानस्याप्यात्मनः  
 शरीर-स्वभावकत्वाभावाद् इत्यर्थः । परिहरति असिद्धत्वादिति ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2154,6 +2491,8 @@ If it be said that consciousness is like the body (in being invariably manifeste
 तथा +++(ऽऽत्मा ऽस्वभावभूतेन)+++ चैतन्येनापीति;  
 तन् नैवम्, +++(शरीर-साहित्यस्य वक्ष्यमाण-रीत्या)+++ असिद्धत्वात् ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -2169,11 +2508,14 @@ In other words, you may contend that just as the conscious entity shines forth a
 
 शङ्काग्रन्थस्य विवरणं स्यादेत दित्यादि । सध्रीचीन एव = सहित एव । परिहारग्रन्थस्य विवरणं तन्नैव मित्यादि ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न हि तनु-विशिष्टतयैवायं चेतनः परिस्फुरति ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -2184,6 +2526,7 @@ For what is said of the analogous instance requires proof. Indeed, the conscious
 
 न हि तनुविशिष्टतयैवायं चेतनः परिस्फुरति ।
 </details>
+</details>
 
 ### योग्य्-अनुभवः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2192,6 +2535,8 @@ For what is said of the analogous instance requires proof. Indeed, the conscious
 देहानुसन्धान-विरहेणापि  
 "अहम्" इति स्फुटम् अनुभवात् ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -2207,6 +2552,7 @@ For what is said of the analogous instance requires proof. Indeed, the conscious
 
 शरीरवत्तयैवोपलम्भ आत्मनोऽसिद्धः । योगदशायामवधानदशायामपि शरीरं विनैवात्मनो भानात् । तथाच न व्यभिचार इति भावः ।
 </details>
+</details>
 
 ### जामामीति प्रत्यये ऽभावः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2215,6 +2561,8 @@ For what is said of the analogous instance requires proof. Indeed, the conscious
 शरीर-वर्ण-सन्निवेश+++(=आकृति)+++-निर्भास-शून्यतया तत्त्वान्तर-गोचर इति च  
 प्राग् एवावोचम् ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -2230,6 +2578,7 @@ I have already stated that the cognition 'I know' devoid of the apprehension of 
 
 योगिप्रत्यक्षे आत्मचिन्तने च देहं विनाऽत्मभानमुक्त्वा लौकिकप्रत्यक्षेऽपि तदाह जानामीति ।
 </details>
+</details>
 
 ### शरीर-परिवर्तनानि
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2239,6 +2588,8 @@ I have already stated that the cognition 'I know' devoid of the apprehension of 
 स्वभावानुबन्धित्वेनाश्रयितुम् अ-शक्यत्वात्  
 +++(नात्मा नित्यं शरीर-सहितः)+++।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -2254,6 +2605,7 @@ Further when the bodies become differentiated into several classes, such as, dev
 
 शरीरस्यात्मस्वभावत्वाभावं द्रढयति कर्मेति । तत्तन्मनुष्यादिशरीरविशेषवत्तयैवोपलम्भश्चात्मनोऽसिद्ध इति च हार्दम् । मनस इवेति वैधर्म्यदृष्टान्तः । मनो यथानुवर्तते न तथा शरीरमेकमिति यावत् । मुक्तावस्थायामपि मनोऽनुवृत्त्याशयेनेदम् ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2261,6 +2613,8 @@ Further when the bodies become differentiated into several classes, such as, dev
 पुनर् अनुवृत्ताव् अप्य् अप्रत्यक्षत्वाद्  
 न व्यभिचारित्वम् +++(शरीरात्मासाहचर्य-नियमे)+++।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -2281,6 +2635,7 @@ Although there is continuity of the subtle body *(lingaśarira*), the charge of 
 
 ननु स्थूलशरीरस्य निवृत्तावपि सूक्ष्मशरीरस्य सर्वदानुवृत्तिर्वर्तते । तस्य च नात्मस्वभावत्वमिति तत्र व्यभिचार इति मन्दाशङ्कामपनुदति लिङ्गस्येति । अपिनानुवृत्तिरेव नास्ति प्रलये मोक्षे चेति व्यज्यते । लिङ्गशरीरस्यातीन्द्रियत्वाद्धेत्वभावान्न व्यभिचार इति च भावः ।
 </details>
+</details>
 
 ## स्वाप-मूर्च्छयोर् अ-प्रकटता
 
@@ -2291,6 +2646,8 @@ Although there is continuity of the subtle body *(lingaśarira*), the charge of 
 
 इति चेत्, न, विकल्पासहत्वात् ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -2306,6 +2663,7 @@ Should it be said that if consciousness is an essential attribute of the soul, i
 
 अत्रेडं बोध्यमात्मधर्मभूतज्ञानस्वरूपं तावन्नित्यमेव । किन्तु सङ्खोचविकासशालिनस्तस्य इन्द्रियादिद्वारकप्रसरणादर्थप्रकाशकत्वमिति पुनरर्थप्रकाशकत्वविशिष्टस्यानित्यत्वमिष्यते । अतो विशिष्टविशेषेणानित्यत्वं स्वरूपतो नित्यत्वं च व्यवस्थापितं तस्यात्रेति । अथ नित्यत्वे ज्ञानस्य चतुर्धाऽक्षेपमुपक्षिप्य प्रतिक्षिपति बोधस्वाभाव्य इत्यादिना । ज्ञानस्वभावत्वे पुंसः स्वापमूर्च्छयोः स्वरूपप्रकाशः स्यादिति प्रथमाक्षेपः ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2315,6 +2673,8 @@ Should it be said that if consciousness is an essential attribute of the soul, i
 अथ बोधम् एव,  
 तद्+++(→बोध)+++-अ-विप्रकर्षं+++(=अ-दूरत्वं)+++ वा? ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -2330,12 +2690,15 @@ To make the matter clear :- When this unwelcome position is said to result, do y
 
 प्रकाशपदार्थविकल्पेनैनं परिहरति विकल्पे त्यादिना । ज्ञानातिरिक्तस्य ज्ञानजन्यस्य प्रकाशस्य सत्त्वेऽपि आत्मनि बोधेन तस्याजननं स्वापे तमोगुणप्रतिबन्धाद्गाढान्धकारप्रतिबन्धादिव चाक्षुषस्याजननमिति भावः ।
 </details>
+</details>
 
 ### बोध-जन्य-पदार्थ-धर्मः?
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 आद्ये +++(पदार्थ-प्रकटतार्थे प्रकाशे)+++ तद्+++(→प्रकटतादि)+++-अभावाद् एव न प्रसङ्गः ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -2346,12 +2709,15 @@ On the first alternative, there is no room for this unwelcome position at all, b
 
 आद्ये तदभावादेव न प्रसङ्गः ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अभावश् च प्रकटित एव  
 संवित्-स्वतस्-सिद्धि-समर्थन-समये ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -2362,12 +2728,15 @@ On the first alternative, there is no room for this unwelcome position at all, b
 
 अभावश्च प्रकटित एव संवित्स्वतस्सिद्धिसमर्थनसमये ।
 </details>
+</details>
 
 ### तमोऽभिभवः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 भावे ऽपि तमः-प्रतिबन्धाद् अप्य् अनुदयः सम्भवी ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -2378,12 +2747,15 @@ And even if it were to exist, its non-origination might as well result from the 
 
 भावेऽपि तमःप्रतिबन्धादप्यनुदयः सम्भवी ।
 </details>
+</details>
 
 ### बोधानुवृत्तिः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इतरयोर् अभिमतम् एवापादितम् इत्य् अ-दोषोद्भावनम् ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -2394,6 +2766,7 @@ On the other two alternatives, as what has been said is acceptable to me, no def
 
 इतरयोरभिमतमेवापादितमित्यदोषोद्भावनम् ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2401,6 +2774,8 @@ On the other two alternatives, as what has been said is acceptable to me, no def
 पुरुषस्य स्वापादि-दशासु च तथा-भावो ऽभिमत एवेति  
 न हि तद्-आपादनं दोषाय ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -2416,11 +2791,15 @@ Indeed when the puruṣa possesses consciousness as his essential nature, his po
 
 तथाभावइति । बोधवत्त्वमित्यर्थः ।
 </details>
+</details>
 
 ### न स्वानुभवमात्रे व्यवहारः
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विषयः</summary>
 
 In deep sleep, there are no activities of consciousness:-
+</details>
 </details>
 
 
@@ -2433,6 +2812,8 @@ In deep sleep, there are no activities of consciousness:-
 
 इति; मैवम्, व्यवहारागोचरत्वात् ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -2448,12 +2829,15 @@ If you were to contend that, in case consciousness of oneself were admitted in s
 
 बोधस्य सत्त्वे स्वाप आत्मनो व्यवहारप्रसङ्ग इति द्वितीयाक्षेपः । तमनुभाषते अथ मतम् इति । परिहरति मैवम् इति ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कः खल्व् आत्मनि व्यवहारः?  
 न ह्य् असौ आदातुं हातुम् उपेक्षितुं वा शक्यः ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -2469,6 +2853,7 @@ What is the nature of the activity in regard to the soul (which you think, would
 
 व्यवहारः कायिको वाचिको वाऽपाद्यते । आद्यो न सम्भवतीत्याह कः खल्विति । किंशब्दः क्षेपे । न ह्यसा विति । नित्यप्राप्तत्वादात्मस्वरूपस्येति भावः ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2477,6 +2862,8 @@ What is the nature of the activity in regard to the soul (which you think, would
 इति चेत्, किम् अङ्ग!  
 निर्विकल्पक-बाल-मूकादि- वेदन-विषयो व्यवह्रियत एव?
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>विश्वास-टिप्पनी</summary>
 
@@ -2511,6 +2898,7 @@ there would have to prevail discussion concerning the soul,
 निर्विकल्पकं वाचकशब्दादिविशेषणानुल्लेखि यज्ज्ञानं बालमूकादेः, तत्सत्त्वेऽपि न तद्विषयस्य व्याहरणं दृश्यत इत्यर्थः ।  
 तथा च स्वविषय-व्याहार-व्याप्तिर् ज्ञानस्य नास्तीत्यस्थाने प्रसङ्ग इति भावः ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2520,6 +2908,8 @@ there would have to prevail discussion concerning the soul,
 इति चेत्,  
 समानो ऽयं विधिर् इतरत्रापीति निरनुयोज्यानुयोगः ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -2535,11 +2925,15 @@ If it is argued that the non-origination of discussion in regard to these cases 
 
 करणपाटवव्यवजिहीर्षादिसहकारिविरहात्तत्र व्याहारअनुदय इति चेत्, समानोऽयं विधिरितरत्रापीति निरनुयोज्यानुयोगः ।
 </details>
+</details>
 
 ### न स्मृतिः
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विषयः</summary>
 
 The experiences of the soul in deep sleep need not all be remembered:-
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2547,6 +2941,8 @@ The experiences of the soul in deep sleep need not all be remembered:-
 स्मृति-प्रसङ्ग इति चेत्, न,  
 +++(स्वाप-मूर्च्छयोर्)+++ अ-वृत्तित्वात् ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -2564,6 +2960,7 @@ If you were to say that remembrance would have to occur, (we reply) 'not so'; fo
 तम् अनुवदति स्मृतीति ।  
 परिहरति अवृत्तित्वाद् इति ।
 </details>
+</details>
 
 #### निर्वृत्तिताया संस्काराभावः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2577,6 +2974,8 @@ If you were to say that remembrance would have to occur, (we reply) 'not so'; fo
 
 इति; तद् न, अ-वृत्तित्वात् ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -2592,6 +2991,7 @@ If you were to say that remembrance would have to occur, (we reply) 'not so'; fo
 
 शङ्काविवरणं यद्युच्येते त्यादि । परिहरविवरणं तन्ने त्यादि ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2599,6 +2999,8 @@ If you were to say that remembrance would have to occur, (we reply) 'not so'; fo
 बुद्धि-वृत्ति-विशेषो दर्शन-स्पर्शनादिवद्,  
 येन स्मृति-बीजं संस्कारम् आदधीयाताम् ।+++(4)+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -2614,6 +3016,7 @@ For swoon and sleep, unlike the acts of seeing and touching, are not particular 
 
 न हीति । बुद्धिवृत्तिविशेषः धर्मभूतज्ञानावस्थाविशेषः । स्वापादिकालिकात्मानुभवः स्वभावलक्षण एव, नतु धर्मभूतज्ञानावस्थाविशेषलक्षण इति यावत् । येनेति । ज्ञानवृत्तेरेव स्मृतिबीजसंस्कारजनकत्वमिति भावः ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2621,6 +3024,8 @@ For swoon and sleep, unlike the acts of seeing and touching, are not particular 
 उपरत-व्यापारेषु करणेषु  
 निर्वृत्तिक-सांसिद्धिक+++(=स्वाभाविक)+++-- बोध-स्वरूपेणावस्थान-मात्रम् आत्मनः ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -2638,6 +3043,7 @@ But, really, swoon and sleep are nothing but the very existence of the soul in i
 स्वापादौ स्वाभाविक- धर्म-भूत-ज्ञानवत्त्वेनावस्थानम् एवात्मनः,  
 न तु ज्ञानस्य वृत्तय इति भावः ।
 </details>
+</details>
 
 #### बोध-मात्रान् न संस्कारः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2645,6 +3051,8 @@ But, really, swoon and sleep are nothing but the very existence of the soul in i
 न च बोध-स्वभावत्वाद् एवास्य संस्काराधायकत्वम्,  
 अनवरतोपचीयमान-संस्कारतया निर्मोक्ष-प्रसङ्गात् ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -2660,6 +3068,7 @@ It cannot be said that, for the very reason of its having jñāna as its nature,
 
 न च बोधेति । नित्यस्वविषयकबोधस्वभावकत्वादित्यर्थः । धर्मभूतज्ञानं तावत्नित्यमात्मविषयकम्, इन्द्रियार्थसन्निकर्षादिसहकारिसम्पत्त्या पुनर्विषयग्राहीति एकदेशिमतेनेदम् । यद्वा बोध एव स्वो भावः स्वरूपम्, तत्त्वाच्चिद्रूपत्वादेवास्यऽत्मनः स्वविषयकसंस्कारजनकत्वं किं न स्यादिति शङ्का । परं प्रकरणवशात्पूर्वोक्तरीत्यैवार्थोऽत्र सुसङ्गतः । अस्यनित्यबोधस्य । नित्यबोधस्य संस्कारजनकत्वशङ्कां परिहरति अनवरतेति । तथासति सामग्रीबलात्प्रतिक्षणं सस्कारोदयसम्भवेन संस्कारधाराविश्रमाभावप्रसङ्ग । तथा च क्लेशकर्मविपाकाशयानामात्यन्तिकनिवृत्तिलक्षणमोक्षस्यासिद्धिप्रसङ्गः इत्यर्थः ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2667,6 +3076,8 @@ It cannot be said that, for the very reason of its having jñāna as its nature,
 सदृश-सम्बन्धि-दर्शनादि-- समुद्बोधित-निज-बीजानुसारेण  
 स्मरणम् उपजायते ।+++(4)+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -2682,11 +3093,14 @@ When an experience has served its purpose by leaving behind impressions appropri
 
 नित्यबोधस्वरूपस्य संस्कारजनकत्वेदोषमुक्त्वा निष्प्रयोजनत्वमप्याह अनुभवे चेति । संस्कारकल्पनं हि अनुभूतचरस्याननुभूयमानस्य प्रतिपत्त्यर्थम् । नित्यानुभव एव जाग्रति कः संस्कारकल्पनाया अर्थ इति भावः । स्वानुरूपत्वम् अनुभवसमानविषयकत्वम् । निजबीजम्स्मृतिबीजं, संस्कारः ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न च इहात्म-स्वरूप-बोधस्य जातुचिन् निरोधो जन्म वा; नित्यात्म-सत्ता-प्रयुक्तत्वात् ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -2697,11 +3111,14 @@ But here no origination or obstruction of consciousness of the self can ever exi
 
 न चेहात्मस्वरूपबोधस्य जातुचिन्निरोधो जन्म वा; नित्यात्मसत्ताप्रयुक्तत्वात् ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 निमित्तान्तराभावश् च अनन्तरम् एव व्याकरिष्यते? ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -2712,11 +3129,14 @@ That there is no other cause responsible for the same will presently be shown.
 
 निमित्तान्तरअभावश्चानन्तरमेव व्याकरिष्यते? ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तद् एवम् अनुवर्तमान एव अनुभवे कथं स्मृतिर् उदयम् आसादयेत्? ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -2727,11 +3147,14 @@ Thus, at the very time when an experience continues to exist, how can its rememb
 
 तदेवमनुवर्तमान एवानुभवे कथं स्मृतिरुदयमासादयेत्? ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 य एव अहम् पूर्वेद्युर् आसं स एव अहम् अद्यापीति स्मृति-सम्भिन्न-प्रत्ययो ऽपि कालावच्छिन्न-स्वरूप-गोचरः, न स्वरूप-मात्रे ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -2747,11 +3170,14 @@ Even the awareness- 'I who existed yesterday am the selfsame individual even to-
 
 नन्वात्मविषयिण्यपि स्मृतिर्दृष्टेत्यत्राह य एवाहम् इति । स्मृतिसम्भिन्नप्रत्ययःपूर्वकालावच्छेदांशे स्मृतिरूपो वर्तमानकालावच्छेदांशेऽनुभवरूपश्चात्मस्वरूपगोचरः प्रत्ययः । कालावच्छिन्नेति । आत्मस्वरूपमात्रस्य सदा प्रकाशेऽपि तत्तत्कालाद्यवच्छिन्नस्य वृत्तिग्राह्यतया वृत्तेश्च संस्कारजनकतया निरुक्त प्रत्यय उपपद्यत इत्यर्थः । न स्वरूपमात्रेन स्वरूपमात्रविषयकः ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अ-विशदश् च स्वापादौ स्वानुभवो, निर्विकल्पकश् च ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -2767,6 +3193,7 @@ In sleep and other similar states, the consciousness of the self is indistinct a
 
 नित्यात्मबोधस्य संस्कारजनकत्वे बाधकं प्रयोजनाभावं चाभिधाय तस्य स्वापादिकलिकस्य संस्कारजनकत्वासम्भवमप्यभिधत्ते अविशदश्चेति । तमोगुणाभिभवादविशदः, बाह्यान्तरविशेषणानवगाहनान्निर्विकल्पश्चेत्यर्थः ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2774,6 +3201,8 @@ In sleep and other similar states, the consciousness of the self is indistinct a
 स्मृति-बीजम् आधीयत  
 इति च कुतस् तत्-प्रसङ्गः ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -2789,12 +3218,15 @@ In sleep and other similar states, the consciousness of the self is indistinct a
 
 पटीयसाअनभिभूतेन । स्मृतिबीजं संस्कारः । आधीयतेउत्पाद्यते । अत्रेदं बोध्यं यद्यपि सुप्तोत्थितस्य सुखमहमस्वाप्स मित्यादिप्रतिसन्धानबलात्स्वापकालिकात्मस्वरूपानुभवस्यापि संस्कारजनकत्वमेष्टव्यम् । अथापि एकदेशिमताश्रितवादोऽयम् । अत एवाग्रे अस्तु वा इत्यादिना पक्षान्तरं वक्ष्यति । अनुभवे वर्तमाने तावन्मात्रविषयकस्मृतेरुदयायोगेऽपि प्रत्यवमर्शस्याधिकविषयस्य संस्कारबलादुदये न क्षतिरिति । अधिकमग्रे ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 +++(स्वाप-मूर्च्छयोर् आत्मनि)+++ साम्याच् +++(→आगन्तुक-सुखादि-विशेषाभावात्)+++ चाननुभवाभिमानः   
 +++(कर-चरणादि→)+++शरीर-- तद्-धारण-प्रयत्नाननुसन्धानवत् ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -2823,12 +3255,16 @@ even as there is no knowledge of the effort involved in maintaining the body (wh
 
 यथा वाऽन्तरस्य जागरणे शरीर-धारण-प्रयत्नस्य सदानुवर्तमानस्यापि बुद्धिपूर्वहस्ताद्युत्क्षेपणकाल एव स्फुटावभासेनान्यदाननुभूयमानतेव, तथा प्रकृतेऽपीति भावः । यद्यपि शरीरधारणप्रयत्नस्य जीवनयोनिशब्दितस्यातीन्द्रियत्वमिष्यते तार्किकैः । अथापि अदृष्टत एव जीवनस्योपपत्तेरतीन्द्रिययत्नकल्पनं गुरुभूतम् । जागरे तु प्रयत्नतोऽपि शरीरतदवयवधानणमिष्यते । स च प्रयत्नः प्रत्यक्षयोग्य एव । निद्रायां त्वदृष्टत एव शरीरधारणमिति हार्दमाचार्यतरणानाम् । तत्दृष्टान्तस्यास्य नानुपपत्तिरिति ध्येयम् ।
 </details>
+</details>
 
 ## न स्वाप-मोक्ष-साम्यम्
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विषयः</summary>
 
 Refutation of the contention that if dharmabhutajnana is eternal,  
 it would do away with the distinction between bound and released souls:-
+</details>
 </details>
 
 
@@ -2839,6 +3275,8 @@ it would do away with the distinction between bound and released souls:-
 क्लेश-वासनानां, +++(तमो-)+++गुणाभिभवस्य चैकत्र भावात्,  
 इतरत्र तद्-अत्यन्त-निवृत्तेः ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -2859,6 +3297,7 @@ It cannot be maintained that if (in sleep) the self exists in its essential natu
 
 स्वापेऽपि बोधानुवृत्तौ समाधिमुक्तयोः स्वापाविशेषप्रसङ्ग इत्याक्षेपान्तरमनूद्य परिहरति न चाविकृतेति । अविद्यादिक्लेशः, तमोगुणाभिभवादत्यन्तसङ्कुचितज्ञानत्वं च स्वापे । न हि तदा ज्ञानेन स्वात्मप्रकाशोऽपि । मोक्षे तु क्लेशात्यन्तनिवृत्तिः, आवरणनिवृत्त्या नित्यासङ्कुचितसर्वविषयज्ञानता चेति विशेषः ।
 </details>
+</details>
 
 ## न स्वाप-समाधि-साम्यम्
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2866,6 +3305,8 @@ It cannot be maintained that if (in sleep) the self exists in its essential natu
 अ-सम्प्रज्ञात-समाधाव् अपि  
 परम-वैराग्य-शालिना पटुतर-निरोध-संस्कारेण चरिताधिकारेणापवर्गिणा विशेषः +++(स्वापादेः)+++।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -2892,11 +3333,14 @@ It cannot be maintained that if (in sleep) the self exists in its essential natu
 कृताधिकारेणेत्यर्थः ।  
 अपवर्गिणाअपवर्गोपधायकेन । कैवल्यावस्थात्मसाक्षात्करणयोग्येनेति यावत् । मनसा इति विशेष्यमध्याहार्यम् । चरिताधिकारिणेति पाठे तु कृतात्मनेत्यर्थः, कृतकृत्येनेति वा । एवं चित्स्वरूपत्वं चित्स्वभावत्वं चोपपादितं प्रसक्ताक्षेपपरिहरणेन ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 (इति ज्ञान-नित्यत्वे प्रसक्ताक्षेपाणां परिहरणम्)
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -2907,11 +3351,15 @@ It cannot be maintained that if (in sleep) the self exists in its essential natu
 
 (इति ज्ञाननित्यत्वे प्रसक्ताक्षेपाणां परिहरणम्)
 </details>
+</details>
 
 ## निद्राऽवृत्तित्वेऽपि प्रत्यवमर्शः
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विषयः</summary>
 
 Refutation of the view that nidra is a mode of action:-
+</details>
 </details>
 
 ### पूर्वपक्षः
@@ -2922,6 +3370,8 @@ Refutation of the view that nidra is a mode of action:-
 "सुखम् अहम् अस्वाप्सम्" इत्याद्याः?  
 न ह्य् अननुभूत-गोचराः स्मृतयः सम्भवन्ति ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -2936,6 +3386,7 @@ If sleep is not a form of *vṛtti,* how (it may be asked) can remembrances, suc
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 अथ स्वापेऽपि अनुत्यया वृत्त्यैवात्मनः प्रकाशः सेत्स्यति, कृतं स्वप्रकाशत्वेनेत्यन्तर्निधाय स्वापेऽपि बुद्धिवृत्तिरेष्टव्येति शङ्कते कथं पुन रिति । अत्रायं समुदिताशयःस्वापो नाम तमोगुणानुभवः । रिषदुद्बुद्धसत्त्वसहकृततम आलम्बनत्वे तस्य सुखत्वं, सत्त्वकार्यं च लघुत्वादिर् । इषदुद्बुद्धरजःसहिततम आलम्बनत्वे दुःखत्वं चलत्वादि च । सत्त्वरजसोरत्यन्ताभिभावकप्रोद्बुद्धतम आलम्बनत्वे च गाढमूढत्वादि । स्वापे तम अनुभवे सत्येव तज्जसंस्कारतः प्रबोधे सुखमस्वाप्समित्यादिप्रतिसन्धानस्योपपत्तिः नान्यथेति ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2963,6 +3414,8 @@ If sleep is not a form of *vṛtti,* how (it may be asked) can remembrances, suc
 इति ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 [[P107]] Certainly, remembrances, such as, 'I slept well,' 'My mind is perturbed,' 'My limbs feel light' have for their cause the impressions (*bhāvanas*) produced by experiences relating to the quality of tamas which is associated with the sattva quality and which is preponderant. When there is an excess of tamas and rajas, there arise cognitions-such as 'I slept uneasily,' 'My mind is whirling,' 'My mind is unsteady'. When tamas is wholly preponderant having overpowered sattva and rajas, there arise the following recollections 'I have slept wholly oblivious of everything', 'The limbs of my body feel heavy.' 'My mind is as it were, robbed away,' 'And it is, as it were, covered over'.
@@ -2972,12 +3425,15 @@ If sleep is not a form of *vṛtti,* how (it may be asked) can remembrances, suc
 
 सत्त्वसचिवसमुल्लसिततमोगुणअनुभवभावितभावनायोनिः खलु सुखमहमस्वाप्सं, प्रसन्नं मे मनः, लघूनि मे गात्राणीति प्रत्यवमर्शः; रजस्तमस्समुद्रेके तु दुःखमहमस्वाप्सं, भ्रमत्यनवस्थितं मे चित्तमिति; सत्त्वरजसी त्वभिभूय नितान्तमुद्भूते तमसि गाढमूढं सुप्तोऽस्मि, गुरूणि मे गात्राणि, मुषितमिव मनः, मीलितमिव इति ।
 </details>
+</details>
 
 ### अनुमानतः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सत्यम् एवम् । दत्तोत्तरं ह्य् एतत् ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -2993,12 +3449,15 @@ If sleep is not a form of *vṛtti,* how (it may be asked) can remembrances, suc
 
 अर्धाङ्गीकारेण परिहरति सत्यमेवम् इति । निरुक्तप्रतीतावभ्युपगमः । स्वापस्य तमोगुणालम्बनवृत्तिरूपत्वे, स्मृतिरूपत्वे च स्वापादौ निरुक्तप्रतीतेरनभ्युपगमः । तदाह दत्तोत्तरम् इति ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 नैवामी वासना-योनयः प्रत्ययाः ।  
 अपि तु तात्कालिक-शरीरेन्द्रिय-मनोऽवस्था-विशेष- पर्यालोचन-निमित्ता आनुमानिका इति ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -3014,6 +3473,7 @@ Assuredly, these cognitions do not have impressions (*vāsanās*) for their sour
 
 आनुमानिका इति । वृत्तिसामान्यविरह एव स्वापः । योग्यास्मरणलिङ्गाच्च प्रकाशस्वभावाया वृत्तेरभावस्य तत्कालीनस्यानुमानम् । देहेन्द्रियलाघवादिलिङ्गाच्च सुखत्वादेस्तत्रानुमानम् । पूर्वदिनकृतस्यापरस्मिन्दिने प्रत्यभिज्ञाबलात्स्वापकालिकात्मसत्तांशेऽप्यनुमानरूपैवेयं प्रतीतिरिति भावः ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -3026,6 +3486,8 @@ Assuredly, these cognitions do not have impressions (*vāsanās*) for their sour
 इति ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 Indeed, such cognitions take the following form:- 'On account of the fact that my mind is tranquil, and that the organs are light consequent on the proper assimilation of food, I slept well'; (hence, they must be inferential).
@@ -3034,6 +3496,7 @@ Indeed, such cognitions take the following form:- 'On account of the fact that m
 <details><summary>मूलम्</summary>
 
 एवंरूपा हीमेयतः प्रसन्नं मे मनः, सम्यगाहारपरिणामवशाल्लघूनि चाङ्गानि, अतः सुखमहमस्वाप्समिति ।
+</details>
 </details>
 
 ### ईषत्-स्मृतेः
@@ -3044,6 +3507,8 @@ Indeed, such cognitions take the following form:- 'On account of the fact that m
 अ-विशद-तात्कालिक-- तत्-तद्-अनुकूल-प्रतिकूल-विषय- +अनुसन्धान-निबन्धनतयापि स्मरणम् उपपद्यत इति  
 न वृत्त्य्-अन्तरत्वं निद्रायाः ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -3059,12 +3524,16 @@ Indeed, such cognitions take the following form:- 'On account of the fact that m
 
 **न वृत्त्यन्तरत्वम्** इति । न तमोगुण-विषयक-बुद्धिवृत्ति-रूपत्वम् निद्राया उपगन्तव्यम् । स्वापानुमानाद् एव निरुक्त-प्रतीतेर् निर्वाहाद् इत्य् अर्थः ।
 </details>
+</details>
 
 
 ### योग-सूत्राविरोधः
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विषयः</summary>
 
 The conclusion that nidra is no vrtti will not contradict the yoga-sutra:-
+</details>
 </details>
 
 
@@ -3074,6 +3543,8 @@ The conclusion that nidra is no vrtti will not contradict the yoga-sutra:-
 "अभाव-प्रत्ययालम्बना वृत्तिर् निद्रा"  
 इति ?
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -3094,6 +3565,7 @@ The conclusion that nidra is no vrtti will not contradict the yoga-sutra:-
 
 निद्राया वृत्ति-रूपत्वाभावे पातञ्जल-सूत्रस्य का गतिर् इति शङ्कते **कथं तर्ही**ति ।
 </details>
+</details>
 
 #### निरोधे तात्पर्यम्
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3102,6 +3574,8 @@ The conclusion that nidra is no vrtti will not contradict the yoga-sutra:-
 न वृत्ति-स्वरूपे तात्पर्यं,  
 विपर्ययवत् ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -3121,6 +3595,7 @@ The conclusion that nidra is no vrtti will not contradict the yoga-sutra:-
 भेदाग्रहस्यैव भ्रम-स्थलाभिषिक्तस्य विपर्यय-शब्दितस्य निरोद्धव्यत्व-तात्पर्येण वृत्तित्ववन्  
 निद्राया अपि वृत्तित्वम् कीर्त्यत इति भावः ।
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3128,6 +3603,8 @@ The conclusion that nidra is no vrtti will not contradict the yoga-sutra:-
 न ह्य् अ-तद्-रूप-प्रतिष्ठं मिथ्या-ज्ञानं +++(←विपर्ययत्वेनोक्तं सूत्रे)+++ किञ्चिद् अस्ति,  
 सर्व-संविदाम् अर्थाव्यभिचारात् ।+++(4 ??)+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -3143,12 +3620,15 @@ Indeed, a false knowledge which is not based on the object which it reveals cann
 
 नह्यतद्रूपप्रतिष्ठं मिथ्याज्ञानं किञ्चिदस्ति, सर्वसंविदामर्थाव्यभिचारात् ।
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स च +++(न्याय-तत्त्वे)+++ अधिकरण-सिद्धः ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -3169,12 +3649,15 @@ And this fact has clearly been proved in the *adhikaraṇa*:[F108_177]
 
 **स चे**ति । सर्व-संविदाम् अर्थाव्यभिचारः यथार्थ-ख्यातित्व-लक्षणो न्यायतत्त्व-सास्त्रीयाधिकरण-सिद्ध इत्य् अर्थः ।
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 साधयिष्यते चोपरिष्टात् ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -3185,6 +3668,7 @@ and later it will be established again.
 
 साधयिष्यते चोपरिष्टात् ।
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3192,6 +3676,8 @@ and later it will be established again.
 कैवल्य-भागि यच् चित्,  
 तत्-प्रत्यनीकतया निद्रादेर् निरोध्यत्वेनोपदेशः ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -3207,12 +3693,15 @@ As sleep *(nidrā)* is a hindrance to the soul *(cit)* which is to attain releas
 
 निरोद्धव्यत्वम् चैषाम् कैवल्य-साधन-परिपन्थितयेत्य् आह **कैवल्ये**ति । कैवल्य-भागि यच् चित् मोक्षाधिकृतम् आत्म-स्वरूपम्, तत्-प्रत्यनीकतया तद्-अभिमत-साधन-सिद्धि-विघातकतयैतेषाम् निरोध्यत्वम् इत्य् अर्थः ।
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 (इति निद्राया वृत्ति-रूपत्व-निषेधनम्)
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -3223,11 +3712,15 @@ As sleep *(nidrā)* is a hindrance to the soul *(cit)* which is to attain releas
 
 (इति निद्राया वृत्तिरूपत्वनिषेधनम्)
 </details>
+</details>
 
 ## निद्रा-वृत्ति-पक्षः
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विषयः</summary>
 
 Granting nidra is a vṛtti, from that reason itself:-
+</details>
 </details>
 
 
@@ -3239,6 +3732,8 @@ Granting nidra is a vṛtti, from that reason itself:-
 अनवरतानुवृत्त-बोधतया  
 स्थितमेव पुंसो बोध-स्वभावत्वम् । +++(4)+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -3254,6 +3749,7 @@ Let it be granted that sleep (*nidrā*) is a vṛtti having for its object the m
 
 सुखमहमस्वाप्समिति प्रतीतेः प्रतिसन्धान-रूपत्वम् उपगम्य अप्य् आह **अस्तु वे**ति । ज्ञानवत्त्वेनैव उपलभ्यमानत्वाद् आत्मनः बोध-स्वभावत्वम् उक्तम् । निरुक्त-रीत्या स्वापे ऽपि बोधानुवृत्ति-प्रतिपादनाच् च तद् एव प्रतिष्ठापितम् भविष्यतीति नास्माकम् काचित् क्षतिः । यत्तु हृदयम् वृत्त्यैव आत्मनः प्रकाशो न स्वरूपत इति, तत्त्वाशामोदकायितम् इति च पूर्वोत्तराभ्याम् सुनिरूपितम् भविष्यतीति भावः । स्मरणानि प्रतिसन्धान-रूपाणि ।
 </details>
+</details>
 
 
 ## बोध-कारणानुवृत्ताव् अपि
@@ -3264,6 +3760,8 @@ Let it be granted that sleep (*nidrā*) is a vṛtti having for its object the m
 > बोध-कारणानुवृत्त्या ऽपि बोधानुवृत्तिर् उपपद्यत  
 इति कथं तथा +++(बोध-)+++स्वाभाव्य-निश्चयः? 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -3281,6 +3779,7 @@ Let it be granted that sleep (*nidrā*) is a vṛtti having for its object the m
 
 इति परस्य शङ्कामनुवदति **आहे**ति । 
 </details>
+</details>
 
 
 
@@ -3288,6 +3787,8 @@ Let it be granted that sleep (*nidrā*) is a vṛtti having for its object the m
 
 इत्थम् …
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -3299,10 +3800,10 @@ Let it be granted that sleep (*nidrā*) is a vṛtti having for its object the m
 इत्थम् …
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 परिहरति **इत्थम्** इति । ज्ञानस्वभावत्वनिश्चयोऽनन्तरनिर्दिश्यमानप्रकारेणेत्यर्थः । 
+</details>
 </details>
 
 
@@ -3313,6 +3814,8 @@ Let it be granted that sleep (*nidrā*) is a vṛtti having for its object the m
 तमः स्वापादि-कालीनं  
 न सिध्येद् धेत्व्-असिद्धितः +++(→तमसः स्वतः-प्रकाशाभावात्)+++ ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -3331,12 +3834,15 @@ on the strength of the reason that without knowledge which exists in the very na
 स्वापे कारणायोगात् स्वतःसिद्ध एव तमःप्रकाशको बोध इत्येष्टव्यम् इत्यर्थः ॥२७ ॥
 
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 उपरतानि हि प्रस्वाप-काले सर्वाण्य् एवेन्द्रियाणि सह मनसा ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -3352,12 +3858,15 @@ on the strength of the reason that without knowledge which exists in the very na
 
 श्लोकं स्वयमेव विवृणोति **उपरतानी**ति । अन्यस्य वासुखादेर्वा । उपरतव्यापारत्वात्करणानां स्वापे न ज्ञानवृत्तेरवसरः । 
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 संस्कारस्य च न स्मृतेर् अन्यत्र सामर्थ्यम् ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -3368,12 +3877,15 @@ And the power to produce any knowledge other than remembrances does not belong t
 
 संस्कारस्य च न स्मृतेरन्यत्र सामर्थ्यम् ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न च स्व-प्रकाशं तमः;  
 अर्थान्तर-वर्तिनो ऽप्य् अनिशं प्रकाश-प्रसङ्गात् ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -3385,6 +3897,7 @@ Nor can it be said that tamas may reveal itself; for tamas is not self- luminous
 
 न च स्वप्रकाशं तमः; अर्थान्तरवर्तिनोऽप्यनिशं प्रकाशप्रसङ्गात् ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -3393,6 +3906,8 @@ Nor can it be said that tamas may reveal itself; for tamas is not self- luminous
 स्वभाव-भूतेनोद्भूत-वृत्तेस् तमसो ऽन्यस्य वा आत्म-वर्तिनो गुणस्य स्फुरणम्  
 इति बलाद् अभ्युपगमनीयम् ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -3412,13 +3927,17 @@ forms an essential feature of the soul.
 
 अतः स्वाभाविकेन बोधेनैव तमोगुणप्रकाश इति बलादेष्टव्यं यदि तमोऽनुभवः स्वाप इष्यते । तत्सिद्धं बोधस्वभावत्वमिति भावः । वस्तुतो ज्ञानस्य न स्वापे तमःप्रकाशकत्वमतिसङ्कुचितवृत्तित्वात् । स्वरूपानुभवबलात्सुखत्वेन तदा भासमानस्यात्मनः परामर्शः परं प्रबोध इति तु सिद्धान्तः । **अस्वाप्सम्** इति स्वापकालांशयोस्त्वनुमितिरूपैव निरुक्तप्रतीतिः । नित्यानुभवस्य संस्काराजनकत्वे तु साक्षादेव स्वापकालीनात्मस्वरूपानुभवस्य निरुक्तप्रतिसन्धानहेतुत्वं सुखत्वेनात्मागाहनांश इति च बोध्यम् ।
 </details>
+</details>
 
 
 ## प्रमातृत्वात्
 ### नित्य-प्रकाशः
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विषयः</summary>
 
 The possession of illumination as an innate property is attributed to the soul, because it is a knower.
+</details>
 </details>
 
 
@@ -3426,6 +3945,8 @@ The possession of illumination as an innate property is attributed to the soul, 
 
 नित्य-प्रकाशश् चात्मा प्रमातृत्वात् ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -3438,10 +3959,10 @@ Besides, (to put the same syllogistically)--The soul possesses an eternal illumi
 नित्यप्रकाशश्च आत्मा प्रमातृत्वात् ।
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 बोधस्वभावस्याप्यात्मनो वृत्तिकाल एवास्तु प्रकाशो न सर्वदेत्यत्र तावन्नित्यप्रकाशत्वं साधयति **नित्यप्रकाशश्चे**ति । 
+</details>
 </details>
 
 
@@ -3450,6 +3971,8 @@ Besides, (to put the same syllogistically)--The soul possesses an eternal illumi
 अ-प्रमातृत्व-व्यापक-बद्धं ह्य् अनित्य-प्रकाशत्वं  
 व्यापक-विरुद्ध-प्रमातृत्व-भागिन्य् आत्मनि नात्मानं +++(→नानित्य-प्रकाशत्वं)+++ लभते ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -3470,12 +3993,16 @@ The possession of non-eternal illumination, which is invariably concomitant with
 
 **अप्रमातृत्वे**ति । अप्रमातृत्वरूपं यद्व्यापकं, तद्व्याप्यमित्यर्थः ।
 </details>
+</details>
 
 ### स्वतस्-सिद्ध-प्रकाशः
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>विषयः</summary>
 
 The Soul being the substrate of jnana, is svayamprakāśa-
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3485,6 +4012,8 @@ The Soul being the substrate of jnana, is svayamprakāśa-
 अ-ज्ञातृत्वेन हि व्याप्ता  
 परायत्त-प्रकाशता ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -3499,6 +4028,7 @@ is invariably associated with the quality of being other than a knower.
 1.28 स्वतःसिद्धप्रकाशत्वमप्यस्य ज्ञातृभावतः ।  
 अज्ञातृत्वेन हि याप्ता परायत्तप्रकाशता ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -3506,8 +4036,11 @@ is invariably associated with the quality of being other than a knower.
 </details>
 
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मूलम्</summary>
 
 (इत्यात्मनो ज्ञानस्वभावस्य नित्यस्वप्रकाशत्वसमर्थनम्)
+</details>
 </details>
 

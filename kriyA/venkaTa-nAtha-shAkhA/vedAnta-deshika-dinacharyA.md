@@ -3,6 +3,8 @@ title = "वेदान्त-देशिक-दिनचर्या"
 
 +++
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मङ्गलम्</summary>
 
 श्रीः  
@@ -12,6 +14,7 @@ title = "वेदान्त-देशिक-दिनचर्या"
 श्रीकुमारवरददेशिक विरचिता  
 श्रीमद्वेदान्तदेशिक दिनचर्या ॥
 
+</details>
 </details>
 
 <div class="js_include" detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/rAmAnujIyam/vyakti-shlokAdi/venkaTanAthaH/shrImAn_venkaTanAthAryaH.md" newLevelForH1="5" includeTitle="false"> </div>
@@ -28,6 +31,8 @@ title = "वेदान्त-देशिक-दिनचर्या"
 **वास**-स्थली रङ्ग-पुरी तम् **ईड्यं**  
 श्री-वेङ्कटेशं गुरुम् **आश्रयामः** ॥ 1 ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>English</summary>
 
@@ -52,13 +57,13 @@ Hence, Srirangam is hence described as his nitya vAsa sthalam.
 Except for twelve years spent in Melkote \(ThirunArAyaNapuram\) and Satyagalam during the KalApam time, SvAmi DeSikan spent the longest time of his life at Srirangam and served as the staunch defender of ViSishTAdvaita darSanam against all Para mata vAdins. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 काञ्चीपुरी यस्य हि जन्मभूमिः  
 विहारभूर्वेङ्कटभूधरेन्द्रः ।  
 वासस्थली रङ्गपुरी तमीड्यं  
 श्रीवेङ्कटेशं गुरुमाश्रयामः ॥ 1 ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -68,6 +73,8 @@ Except for twelve years spent in Melkote \(ThirunArAyaNapuram\) and Satyagalam d
 स्याद् रौरवं राज-गृहं स **जीयात्**  
 चिरं गुरुर् वेङ्कट-नाथ-नामा ॥ 2 ॥+++(5)+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>English</summary>
 
@@ -89,13 +96,13 @@ SvAmi DesSikan’s vairAgyam \(dispassion towards material wealth, status in lif
 SvAmi DeSikan’s expression of his total disinterest in material wealth and his clear delineation of what is true wealth is housed in the final Slokam of VairAgya pancakam. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 सम्भावना यस्य हि कालकूटः  
 सभाभुजङ्गी कुणपं तरुण्यः ।  
 स्याद्रौरवं राजगृहं स जीयात्  
 चिरं गुरुर्वेङ्कटनाथनामा ॥ 2 ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -105,6 +112,8 @@ SvAmi DeSikan’s expression of his total disinterest in material wealth and his
 **स्वाध्याय**-युक्तो, निशि **योग**-रूपां  
 निद्रां **समारोहति** तं **नतास्** स्मः ॥ 3 ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>English</summary>
 
@@ -137,13 +146,13 @@ In this Slokam, the observances of SvAmi DeSikan as a prapannan during the five 
 In his Tamil Prabandham of VaiNava dinasari, SvAmi DeSikan himself describes the practices linked to the five divisions of time in the daily life of a VaishNavan with ten pAsurams. SvAmi DeSikan uses two pAsurams for each of the five divisions of time during a day. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 यः प्रातरभ्येत्य हरिं शुचीनि  
 द्रव्याण्युपादाय शुचिः कृतेज्यः ।  
 स्वाध्याययुक्तो निशि योगरूपां  
 निद्रां समारोहति तं नतास्स्मः ॥ 3 ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -153,6 +162,8 @@ In his Tamil Prabandham of VaiNava dinasari, SvAmi DeSikan himself describes the
 यो **ऽत्य्-आदरेणाऽऽस्थित**-योग-शेषः  
 तं वेङ्कटेशं गुरुम् **आश्रयामः** ॥ 4 ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>English</summary>
 
@@ -172,13 +183,13 @@ In the first two Slokams of SrI VaiNava dinasari, SvAmi DeSikan reminds us that 
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 यामे तुरीये यतवाग्रजन्याः  
 विहाय शय्यां विहिताङ्घ्रि शुद्धिः ।  
 योऽत्यादरेणाऽऽस्थितयोगशेषः  
 तं वेङ्कटेशं गुरुमाश्रयामः ॥ 4 ॥
+</details>
 </details>
 
 
@@ -189,6 +200,8 @@ In the first two Slokams of SrI VaiNava dinasari, SvAmi DeSikan reminds us that 
 तत्-काल-योग्यानि तथा-विधानि  
 हृद्यानि पद्यानि **पठन्तम्** ईडे ॥ 5 ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>English</summary>
 
@@ -206,13 +219,13 @@ naiccAnusandhAna pAsurams and Slokams about wasted time are appropriate for reci
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 ततोऽनुसन्धाय ततिं गुरूणां  
 तं चापि देवं रमणं रमायाः ।  
 तत्कालयोग्यानि तथाविधानि  
 हृद्यानि पद्यानि पठन्तमीडे ॥ 5 ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -223,11 +236,12 @@ naiccAnusandhAna pAsurams and Slokams about wasted time are appropriate for reci
 शुभ्रं वस्त्रं **वसानं** तम् अहं **स्मरामि** ॥ 6 ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 aDiyEn thinks about SvAmi DeSikan, who leaves his tirumALikai \(residence\), goes to the banks of river Cauveri, bathes there well in the cool waters, gets up and adorns white vastrams. 
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -235,6 +249,7 @@ aDiyEn thinks about SvAmi DeSikan, who leaves his tirumALikai \(residence\), goe
 कवेरकन्यां कलिताङ्घ्रिशुद्धिः ।  
 ततो विशोध्याऽप्सु निमज्ज्य  
 शुभ्रं वस्त्रं वसानं तमहं स्मरामि ॥ 6 ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -245,11 +260,12 @@ aDiyEn thinks about SvAmi DeSikan, who leaves his tirumALikai \(residence\), goe
 **स्तुवन्तम्** एकाग्र-धिया **स्तुवे** तम् ॥ 7 ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 aDiyEn meditates upon SvAmi DeSikan, who adorns now Urdhva PuNDram, tuLasI stem and lotus aksha mAlAs and performs sandhyA Vandanam with a mind united with sUrya MaNDala madhyaVarti SrIman NaarAyaNan through GaayatrI mahA Mantram. 
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -257,6 +273,7 @@ aDiyEn meditates upon SvAmi DeSikan, who adorns now Urdhva PuNDram, tuLasI stem 
 मालामवन्ध्यां समुपास्य सन्ध्याम् ।  
 सावित्रमीशं सवितुस्त्वथर्चा  
 स्तुवन्तमेकाग्रधिया स्तुवे तम् ॥ 7 ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -266,6 +283,8 @@ aDiyEn meditates upon SvAmi DeSikan, who adorns now Urdhva PuNDram, tuLasI stem 
 श्री-रङ्ग-धामोप-**समेत्य** सेवा-  
 क्रमेण रङ्गेश्वर-पाद-मूलम् ॥ 8 ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>English</summary>
 
@@ -282,13 +301,13 @@ iRaivan initu uRa eNum avar\) and not for their use/ubhayogam \(எம அல �
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 ततस्स पौर्वाह्णिकनित्यकर्म  
 निर्वर्त्य नित्येष्टनिवृत्तिमार्गः ।  
 श्रीरङ्गधामोपसमेत्य सेवा -  
 क्रमेण रङ्गेश्वरपादमूलम् ॥ 8 ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -299,11 +318,12 @@ iRaivan initu uRa eNum avar\) and not for their use/ubhayogam \(எம அல �
 आपाद-चूडं **कलयन्तम् ईडे** ॥ 9 ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 aDiyEn bows before SvAmi DeSikan, who awakens the Lord from His Yoga nidrai with the recital of ThirupaLLiyezucci pAsurams and next eulogizes the Lord with EmperumAnAr’s Sriranga gadyam and other SrI sUktis and wishes PallANDu to the Lord, while enjoying His divya saundaryam from the sacred feet to His radiant crown like ThiruppANAzhvAr in his AmalanAdhipirAn Prabandham. 
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -311,6 +331,7 @@ aDiyEn bows before SvAmi DeSikan, who awakens the Lord from His Yoga nidrai with
 प्रसाद्य तद्गद्यमुखैः प्रबन्धैः ।  
 आशास्य तन्मङ्गलमाप्तवाक्यैः  
 आपादचूडं कलयन्तमीडे ॥ 9 ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -321,11 +342,12 @@ aDiyEn bows before SvAmi DeSikan, who awakens the Lord from His Yoga nidrai with
 गृहं **सुखासीनम्** अहं **स्मरामि** ॥ 10 ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 aDiyEn reflects now on SvAmi DeSikan, who receives tirtha prasAdhams, takes leave of the Lord and returns to his abode, which resembles an ASramam in sanctity and is seated there. 
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -333,6 +355,7 @@ aDiyEn reflects now on SvAmi DeSikan, who receives tirtha prasAdhams, takes leav
 विज्ञाप्य देवाय ततो विसृष्टः ।  
 शनैरुपेत्याऽऽश्रमकल्पमात्म -  
 गृहं सुखासीनमहं स्मरामि ॥ 10 ॥
+</details>
 </details>
 
 
@@ -347,11 +370,12 @@ aDiyEn reflects now on SvAmi DeSikan, who receives tirtha prasAdhams, takes leav
 अ-तन्द्रितं तं गुरुम् **आश्रये** ऽहम् ॥ 11 ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 After returning home, SvAmi DeSikan would travel next to the place of kAlakshepam at his ThirumALikai, where the devoted SishyAs , who did not seek the links with any other AcAryan have assembled to teach them sakala Saastrams with full intensity. 
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -359,6 +383,7 @@ After returning home, SvAmi DeSikan would travel next to the place of kAlakshepa
 शिष्याननन्यान् श्रवणाभिमुख्यान् ।  
 सङ्ग्राहयन्तं सकलानि तन्त्राण्य्  
 अतन्द्रितं तं गुरुमाश्रयेऽहम् ॥ 11 ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -369,11 +394,12 @@ After returning home, SvAmi DeSikan would travel next to the place of kAlakshepa
 **प्रणौमि** दान्तं **प्रतिपादयन्तम्** ॥ 12 ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 aDiyEn prostrates before SvAmi DeSikan, who teaches the esoteric meanings of the clear and deep divya sUktis of AzhvArs, AcAryAs in Tamil and texts like SrI BhAshyam in Sanskrit to SishyAs in a manner appropriate to their learning power like an affectionate father’s conversations with his dear sons. 
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -381,6 +407,7 @@ aDiyEn prostrates before SvAmi DeSikan, who teaches the esoteric meanings of the
 प्रसन्नगम्भीरतया प्रसिद्धाः ।  
 तत्तद्रुचिभ्यस्तनयाविशेषं  
 प्रणौमि दान्तं प्रतिपादयन्तम् ॥ 12 ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -391,6 +418,8 @@ aDiyEn prostrates before SvAmi DeSikan, who teaches the esoteric meanings of the
 **तुष्यन्तम् ईडे** तुष-तुल्य-रुक्मम् ॥ 13 ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 SishyAs with asancala \(unshakable\) bhakti to SvAmi DeSikan, who had assembled earlier in the day, Suddha dravyams with devotion as upAdAna samarpaNams present them to their AcAryan now. The contented AcAryan accepts with joy these dravyams for use in the ijyA ArAdhanam later. The abode of vairAgyam, SvAmi DeSikan, accepts happily the samarpaNams of the SishyAs in an equanimous manner from his poor and wealthy SishyAs since it was his nature to consider the insignificant husk from the paddy \(tusham\) as being equal to the valuable gold \(rukmam\). There was no distinction between “tusham” 
@@ -399,13 +428,13 @@ and “rukmam” in his assessment of their material worth. The fifth pAsuram of
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 शिष्यैरुपादानपरैरनन्यैः  
 समर्पितं भक्तिपुरस्सरं यत् ।  
 तेनैव शुद्धेन यथोदितेन  
 तुष्यन्तमीडे तुषतुल्यरुक्मम् ॥ 13 ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -416,11 +445,12 @@ and “rukmam” in his assessment of their material worth. The fifth pAsuram of
 **वन्दे यजन्तं** वरदं सदारम् ॥ 14 ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 After his Saastra expositions \(pravacanams\) and considering them as upAdAnams, SvAmi DeSikan completed his mAdhyAhnika sandhyA vandanam and then performed the ijyA ArAdhanam for his ArAdhya deivam, Lord VaradarAjan at his home. 
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -428,6 +458,7 @@ After his Saastra expositions \(pravacanams\) and considering them as upAdAnams,
 तां चाप्युपादानपदे निवेश्य ।  
 माध्याह्निकं कर्म समाप्य पश्चात्  
 वन्दे यजन्तं वरदं सदारम् ॥ 14 ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -437,6 +468,8 @@ After his Saastra expositions \(pravacanams\) and considering them as upAdAnams,
 **आराध्य** देवं कमला-सहायम्  
 **आराधये** तं विहितानुयागम् ॥ 15 ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>English</summary>
 
@@ -452,13 +485,13 @@ In the sixth pAsuram of SrI VaiNava dinasari, SvAmi DeSikan’s description of t
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 अतस्करग्राह्यपवित्रपात्रैः  
 अनिन्द्रियोन्मादकरैर्हविर्भिः ।  
 आराध्य देवं कमलासहायम्  
 आराधये तं विहितानुयागम् ॥ 15 ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -468,6 +501,8 @@ In the sixth pAsuram of SrI VaiNava dinasari, SvAmi DeSikan’s description of t
 तथा पुराणाद्य्-अवलोकनैश् च  
 कालं **क्षिपन्तं कलये** गुरुं तम् ॥ 16 ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>English</summary>
 
@@ -481,13 +516,13 @@ The svAdhyAyam stage is described here, the way to spend time pleasantly. It is 
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 यामे चतुर्थे निहतारिवर्गं  
 प्रबन्धनिर्माणविलोकनाद्यैः ।  
 तथा पुराणाद्यवलोकनैश्च  
 कालं क्षिपन्तं कलये गुरुं तम् ॥ 16 ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -498,11 +533,12 @@ The svAdhyAyam stage is described here, the way to spend time pleasantly. It is 
 समीपम् आरात् **प्रणतं स्मरामि** ॥ 17 ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 aDiyEn remembers affectionately SvAmi DeSikan, who after completion of his sAyam sandhyA vandanam and joined thereafter together with his intimate SishyAs to worship his kula deivam of Lord VaradarAjan. 
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -510,6 +546,7 @@ aDiyEn remembers affectionately SvAmi DeSikan, who after completion of his sAyam
 समेत्य च श्रीवरदाह्वयस्य ।  
 सहान्तरङ्गैः कुलदैवतस्य  
 समीपमारात् प्रणतं स्मरामि ॥ 17 ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -521,6 +558,8 @@ aDiyEn remembers affectionately SvAmi DeSikan, who after completion of his sAyam
 प्रसादम् एनं कृत-कृत्यम् **ईडे** ॥ 18 ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 aDiyEn prostrates before SvAmi DeSikan, who recited PallANDus for various EmperumAns and offered his tributes to AzhvArs and AcAryAs. 
@@ -528,7 +567,6 @@ aDiyEn prostrates before SvAmi DeSikan, who recited PallANDus for various Emperu
 He received tIrtha prasAdams thereafter and became a krta krtyar \(one who fulfilled the nitya karmAs\). 
 
 </details>
-
 
 <details><summary>शठकोप-तातार्यः</summary>
 
@@ -545,13 +583,13 @@ He received tIrtha prasAdams thereafter and became a krta krtyar \(one who fulfi
 तत्तत् प्रबन्धैरिति शेषभागाः।
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 आशास्य तन्मङ्गलमच्युतस्य  
 तत्तत्प्रबन्धैश्च तदीयपङ्क्तिम् ।  
 स्तुत्वैकतानं प्रतिगृह्य तीर्थ -  
 प्रसादमेनं कृतकृत्यमीडे ॥ 18 ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -562,11 +600,12 @@ He received tIrtha prasAdams thereafter and became a krta krtyar \(one who fulfi
 **कुर्वाणम् ईडीमहि** वेङ्कटेशम् ॥ 19 ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 After the sAyam sandhyA and worship of the Lord, SvAmi DeSikan sat next to the sannidhi of the EmperumAn on AcArya pITham and performed upadeSams to his SishyAs on special \(viSesha\) and esoteric/subtle meanings \(sUkshma arthams\) of Rahasyams and SrI BhAshyam in his rich and resonant style \(pANi\). aDiyEn salutes this parama karuNika AcAryan, who blessed his SishyAs with SrI BhAshya kAlakshepam thirty times in his life\! 
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -574,6 +613,7 @@ After the sAyam sandhyA and worship of the Lord, SvAmi DeSikan sat next to the s
 अध्यास्य पीठं सरसैर्वचोभिः ।  
 तेषां सुसूक्ष्मार्थविशेषशिक्षां  
 कुर्वाणमीडीमहि वेङ्कटेशम् ॥ 19 ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -583,6 +623,8 @@ After the sAyam sandhyA and worship of the Lord, SvAmi DeSikan sat next to the s
 **अध्यास्य** शुद्धं शयनीयम् अत्र  
 योगाय **सन्नद्धम्** अहं **स्मरामि** ॥ 20 ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>English</summary>
 
@@ -598,13 +640,13 @@ Comments:
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 शिष्याननुज्ञाप्य सुसूक्ष्मबुद्धीन्  
 कृतप्रणामान् कृपया गृहेभ्यः ।  
 अध्यास्य शुद्धं शयनीयमत्र  
 योगाय सन्नद्धमहं स्मरामि ॥ 20 ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -614,6 +656,8 @@ Comments:
 आबद्ध-चित्तं सुसुखं **शयानम्**  
 **आराधये** देशिकम् अस्मदीयम् ॥ 21 ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>English</summary>
 
@@ -625,13 +669,13 @@ This blissful anubhavam is described as “perukiya nalam nilai” by SvAmi DeSi
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 हृत्पुण्डरीके वरदं सदारं  
 निवेश्य तत्पादसरोजयुग्मे ।  
 आबद्धचित्तं सुसुखं शयानम्  
 आराधये देशिकमस्मदीयम् ॥ 21 ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -642,12 +686,12 @@ This blissful anubhavam is described as “perukiya nalam nilai” by SvAmi DeSi
 **भजे भजन्तं** गुरुवेङ्कटेशम् ॥ 22 ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 After enjoying yoga nidrA, SvAmi DeSikan awakens during the fourth yAmam of the night with the thought that “SrIman NaarAyaNan is the para brahmam and we are His eternal, unconditional servants”. aDiyEn salutes this VedAnta Guru. 
 </details>
-
-
 
 <details><summary>मूलम्</summary>
 
@@ -655,6 +699,7 @@ After enjoying yoga nidrA, SvAmi DeSikan awakens during the fourth yAmam of the 
 यामे तुरीये प्रतिबुध्य भूयः ।  
 स्वस्वामिभावाकलनात्मयोगं  
 भजे भजन्तं गुरुवेङ्कटेशम् ॥ 22 ॥
+</details>
 </details>
 
 
@@ -666,6 +711,8 @@ After enjoying yoga nidrA, SvAmi DeSikan awakens during the fourth yAmam of the 
 **जपन्ति** ये ते दुरितं **तरन्ति** ॥ 23 ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 Those who recite and reflect on the auspicious and sacred dinacaryA of the sarva tantra svatantra VedantAcAryan daily like mantra japam will jump over all sins. 
@@ -676,13 +723,13 @@ This is the phala Sruti Slokam of this SrI sUkti.
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 इत्येवमेतामिह सर्वतन्त्र  
 स्वतन्त्रवेदान्तगुरूत्तमस्य ।  
 नित्याभिजप्यां शुभनित्यचर्यां  
 जपन्ति ये ते दुरितं तरन्ति ॥ 23 ॥
+</details>
 </details> 
 
 इति श्रीमद्वेदान्तदेशिक दिनचर्या समाप्ता ॥

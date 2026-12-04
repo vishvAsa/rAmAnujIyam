@@ -10,6 +10,8 @@ title = "०६ वेद-तिरस्कारः"
 इति स्व-वाक्यान्य् एव उपख्यापयन्ति 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 Besides, their own texts relate that  
@@ -21,6 +23,7 @@ presupposes the abandoning of the Way of the Veda;
 
 अपि च तेषां त्रयीमार्गत्यागपुरस्सरः सर्वधर्मोपदेश इति स्ववाक्यान्येव उपख्यापयन्ति 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -29,6 +32,8 @@ presupposes the abandoning of the Way of the Veda;
 
 इत्यादीनि 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -48,6 +53,7 @@ This objection is raised by Śaṅkara in his commentary on the Brahma-sūtra: I
 
 इत्यादीनि 
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -57,6 +63,8 @@ This objection is raised by Śaṅkara in his commentary on the Brahma-sūtra: I
 तत्-प्रसादावगतम् +++(मोक्षाख्यम्)+++ अर्थं  
 पुम्-अर्थतया कथयतीत्य् उत्प्रेक्ष्येत ?+++(5)+++  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -71,6 +79,7 @@ about the means which lead to bliss?
 
 तदिह कथं चतुर्णामपि वेदानां निश्रेयससाधनावबोधकत्वव्युदासेन आरभमाणः तत्प्रसादावगतमर्थं पुमर्थतया कथयतीत्युत्प्रेक्ष्येत ।  
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -80,6 +89,8 @@ about the means which lead to bliss?
 आगमैक-मूलम् अभिदधाना दृश्यन्ते ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 On the contrary,  
@@ -88,17 +99,20 @@ declare that their works which expound as their teaching the means of attaining 
 derive solely from Scripture: 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 मन्वादयो हि विवक्षितसकलसमीहितसाधनावबोधकमागमैकमूलमभिदधाना दृश्यन्ते ।
 </details>
+</details>
 
 'वेदो धर्म-मूलं', 'तद्-विदां च स्मृति-शीले'
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नरसिंहः</summary>
 
 Gautamadharmasūtra: I. 1-2.
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -106,6 +120,8 @@ Gautamadharmasūtra: I. 1-2.
 > वेदोऽखिलो धर्ममूलं  
 > स्मृतिशीले च तद्विदाम् ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -122,11 +138,14 @@ Manusmṛti: II. 6a.
 
 वेदोऽखिलो धर्ममूलं स्मृतिशीले च तद्विदाम् ।  
 </details>
+</details>
   
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > श्रुतिस्मृतिविहितो धर्मः ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -142,6 +161,7 @@ Vasiṣṭhasmṛti: I. 2.
 
 श्रुतिस्मृतिविहितो धर्मः ।  
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -151,6 +171,8 @@ Vasiṣṭhasmṛti: I. 2.
 
 इति च ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -168,4 +190,5 @@ Manusmṛti: II. 7b.
 स सर्वोऽभिहितोवेदे सर्वज्ञानमयो हि सः ।  
 
 इति च ।  
+</details>
 </details>

@@ -15,6 +15,8 @@ title = "१३ भास्कर--यादव-प्रकाशौ"
 अनयोर् अपि (कस्यापि वस्तुनः एकस्यानङ्गीकारात्) जैन-गन्धि-वेदान्तिनाव् इति नामधेयम् **अनुशोश्रूयामहे** । 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 Pupil. Holy sire! (Then) I shall rebut the other variants (of this Advaitic doctrine.) 
@@ -24,7 +26,6 @@ Pupil. Holy sire! (Then) I shall rebut the other variants (of this Advaitic doct
 It is for this reason then we hear that in the manner the Absolute Brahmanupholders (Sankara etc., uphoiders of Brahman divorced of every atribute -or the subjective Idealists) are held to be pseudo-Bauddhas, these (Bhaskara and Yadavaj also are held to be Jaina'-smacking Vedantins. (कस्यापि वस्तुनः एकस्यानङ्गीकारात् जैनगन्धित्वं )
 
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -59,5 +60,6 @@ X३२३
 यदीति । भास्करयादवप्रकाशौ निगमान्तस्थितिनिर्णयप्रवीणौ यदि वेदान्तस्थितिनिश्चयनिपुणौ यदि । अयथाभाषणचातुरीधुरीणैः; स्यादस्ति, स्यान्नास्ति इत्ययथाभाषणचातुरीधुरीणैः । अपरैरार्यैः बालैः । किमिवापराद्धम् ; यथा वाह्या वेदान्त-  
 निर्णयाय न प्रवीणाः, तथा तावपि न वेदान्तनिर्णयप्रवीणावित्यर्थः ॥ ९३ ॥
 
+</details>
 </details>
 

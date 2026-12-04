@@ -32,6 +32,8 @@ title = "चरम-श्लोकाः"
 विश्व-रूपं च माम् अजम् ॥  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 > "The man who, when his mind is in its normal condition,  
@@ -41,7 +43,6 @@ title = "चरम-श्लोकाः"
 > who have the world as my body  
 > and who am not subject to births due to karma 
 </details>
-
 
 <details><summary>Español</summary>
 
@@ -53,13 +54,13 @@ title = "चरम-श्लोकाः"
 > y quién **no estoy** sujeto a los nacimientos debido al karma  
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 **स्थिते** मनसि सुस्वस्थे  
 शरीरे **सति** यो नरः ।  
 धातु-साम्ये **स्थिते - स्मर्ता**  
 विश्व-रूपं च माम् अजम् ॥  
+</details>
 </details>
 
 
@@ -70,6 +71,8 @@ title = "चरम-श्लोकाः"
 अहं **स्मरामि** मद्-भक्तं  
 **नयामि** परमां गतिम् ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>English</summary>
 
@@ -97,4 +100,5 @@ title = "चरम-श्लोकाः"
 काष्ठ-पाषाण-सन्निभम् ।  
 अहं **स्मरामि** मद्-भक्तं  
 **नयामि** परमां गतिम् ॥
+</details>
 </details>

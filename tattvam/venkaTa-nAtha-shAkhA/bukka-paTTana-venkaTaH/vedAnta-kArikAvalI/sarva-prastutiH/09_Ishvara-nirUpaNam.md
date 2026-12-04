@@ -11,6 +11,8 @@ title = "०९ ईश्वर-निरूपणम्"
 **विश्वोपादान-कारणम्** ॥ ९.१॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
 अथेश्वरो निरूप्यते - स्वेतरेति ।  
@@ -69,12 +71,12 @@ title = "०९ ईश्वर-निरूपणम्"
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 स्वेतराखिलशेषित्वमीश्वरस्य तु लक्षणम् ।  
 स सूक्ष्मचिदचिन्मिश्रो विश्वोपादानकारणम् ॥ ९.१॥
 
+</details>
 </details>
 
 
@@ -86,6 +88,8 @@ title = "०९ ईश्वर-निरूपणम्"
 कालाद्य्-अन्तर्यामितया  
 **सहकारि** च **कारणम्** ॥ ९.२॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -106,13 +110,13 @@ title = "०९ ईश्वर-निरूपणम्"
 by His nature of being immanent in time etc.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 सङ्कल्पयुक्त एवैष निमित्तं कारणं मतम् ।  
 कालाद्यन्तर्यामितया सहकारि च कारणम् ॥ ९.२॥
 
 ' संकल्पयुक् स एवैष A. B.
+</details>
 </details>
 
 
@@ -128,6 +132,8 @@ by His nature of being immanent in time etc.
 **निमित्तम्** अपि तन्-मतम् ॥ ९.३॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
 पूर्वव्याख्यातमेवोपादानत्वादिकं लक्षयति-कार्येति । वैविध्यमव- स्थान्तरम् । परिणामयितृत्वं कार्यरूपेण परिणामस्य प्रयोजकत्वम् । 
@@ -141,11 +147,11 @@ by His nature of being immanent in time etc.
 3. That is called the material cause which undergoes different modifications in the form of effect. That is the efficient cause which brings about such modifications. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 कार्यरूपेण वैविध्ययोग्युपादानमुच्यते ।  
 परिणामयितृत्वेन निमित्तमपि तन्मतम् ॥ ९.३॥
+</details>
 </details>
 
 
@@ -158,10 +164,13 @@ by His nature of being immanent in time etc.
 सर्व-विज्ञान-वादतः …॥ ९.४॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मूलम्</summary>
 
 कार्योत्पत्त्युपकारेण सहकारि च तद्भवेत् ।  
 एकविज्ञानसहितसर्वविज्ञानवादतः ॥ ९.४॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -171,6 +180,8 @@ by His nature of being immanent in time etc.
 "तदैक्षते"ति सङ्कल्पान्  
 **निमित्तत्वं** कुलालवत् ॥ ९.५॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -194,11 +205,11 @@ by His nature of being immanent in time etc.
 In consideration of His Will mentioned in the words 'It thought' etc. He is also the efficient cause like the potter. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 उपादानत्वमेवोक्तं मृदादाविव चेश्वरे ।  
 तदैक्षतेति सङ्कल्पान्निमित्तत्वं कुलालवत् ॥ ९.५॥
+</details>
 </details>
 
 
@@ -209,6 +220,8 @@ In consideration of His Will mentioned in the words 'It thought' etc. He is also
 सहकारित्वम् अप्य् अस्यान्तर्यामि-ब्राह्मणोदितम् +++(←“ यः पृथिवीम् अन्तरो यमयति ")+++।  
 सद्-ब्रह्मात्मादयः शब्दाः कारणत्वावबोधिनः …॥ ९.६॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -226,11 +239,11 @@ In consideration of His Will mentioned in the words 'It thought' etc. He is also
 6. His concurrent causation also has been stated in the Antaryami-Brāhmaṇa (The portion of Vedic Text teaching His immanency). The terms such as Sat, Brahman and Atman refer to Him as the cause (of universe). 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 सहकारित्वमप्यस्यान्तर्यामिब्राह्मणोदितम् ।  
 सद्ब्रह्मात्मादयः शब्दाः कारणत्वावबोधिनः ॥ ९.६॥
+</details>
 </details>
 
 
@@ -243,10 +256,13 @@ In consideration of His Will mentioned in the words 'It thought' etc. He is also
 नाम-रूप-विभागानर्हत्वावस्था-समन्वितम् …॥ ९.७॥+++(←यति-भङ्गः)+++
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मूलम्</summary>
 
 तत्र च्छागपशुन्यायान्नारायणपरा मताः ।  
 नामरूपविभागानर्हत्वावस्थासमन्वितम् ॥ ९.७॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -256,6 +272,8 @@ In consideration of His Will mentioned in the words 'It thought' etc. He is also
 नाम-रूप-विभागात् प्राङ्,  
 न हि भेदो ऽवसीयते+++(=निश्चीयते)+++ ॥ ९.८॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -308,18 +326,17 @@ In consideration of His Will mentioned in the words 'It thought' etc. He is also
 ब्रह्मणि स्वेतर-वैलक्षण्यस्य प्रमाण-शत-प्रतिपन्नत्वात् ।  
 </details>
 
-
 <details><summary>कृष्णमाचार्यः (En)</summary>
 
 7-9. The terms mentioned above do mean the Lord Nārāyaṇa in accordance with the rule of interpretation viz. Chaga-Paśu (Goat and Animal).  
 The Brahman has been held to be only one because He was qualified by the sentient and non-sentient things only in their subtlest forms and stood in such a state which did not permit Him to have any classification with different names and forms.  
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 सुसूक्ष्मचिदचिद्युक्तमेकं ब्रह्मात्मकं मतम् ।  
 नामरूपविभागात्प्राङ् न हि भेदोऽवसीयते ॥ ९.८॥
+</details>
 </details>
 
 
@@ -330,6 +347,8 @@ The Brahman has been held to be only one because He was qualified by the sentien
 नाम-रूपाद्य्-अभावेन  
 सच्-छब्देनापि गीयते ॥ ९.९॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -354,6 +373,7 @@ Indeed no classification in the clay can be admitted before it takes any modific
 मृद्घटादावपि ततस्तदेकमिति गीयते ।  
 नामरूपाद्यभावेन सच्छब्देनापि गीयते ॥ ९.९॥
 </details>
+</details>
 
 
 
@@ -364,6 +384,8 @@ Indeed no classification in the clay can be admitted before it takes any modific
 यथा जीवो +++(शरीर-)+++ऽन्तर्-आविष्टो  
 नाम-रूप-विभाग-भाक् … ॥ ९.१०॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -398,6 +420,7 @@ Indeed no classification in the clay can be admitted before it takes any modific
 तदेवान्तःप्रवेशेन नामरूपविभागकृत् ।  
 यथा जीवोऽन्तराविष्टो नामरूपविभागभाक् ॥ ९.१०॥
 </details>
+</details>
 
 
 
@@ -408,6 +431,8 @@ Indeed no classification in the clay can be admitted before it takes any modific
 यथा नीलादयः शब्दा  
 नीलाद्य्-अव्यभिचारिणम् … ॥ ९.११॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -422,11 +447,11 @@ Indeed no classification in the clay can be admitted before it takes any modific
 तथेति भावः ।  
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 देवोऽहमिति शब्दैश्च मुख्यवृत्त्याभिधीयते ।  
 यथा नीलादयः शब्दा नीलाद्यव्यभिचारिणम् ॥ ९.११॥
+</details>
 </details>
 
 
@@ -438,16 +463,18 @@ Indeed no classification in the clay can be admitted before it takes any modific
 यामी सन् नामरूपयोः …॥ ९.१२॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>कृष्णमाचार्यः (En)</summary>
 
 and just as the words like 'blue' [[११०]] etc. denote by their very nature the substance possessed with colour in primary sense, so also the Lord is denoted by all the words in their primary sense because He penetrates all the things and brings about different names and forms. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 विशिष्टमेव मुख्यार्थं वदन्ति निरुपाधिकम् ।  
 तथैव भगवानन्तर्यामी सन्नामरूपयोः ॥ ९.१२॥
+</details>
 </details>
 
 
@@ -458,6 +485,8 @@ and just as the words like 'blue' [[११०]] etc. denote by their very nature
 अ-मुख्यार्थत्वम् एतेषां +++(उदाहृत-जीव-नील-ब्रह्मणाम्)+++  
 परैर् उक्तं न युक्तिमत् ॥ ९.१३॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -482,6 +511,7 @@ Some philosophers opine that these words denote their objects only in the second
 विभागकृत्स तैः शब्दैर्मुख्यवृत्त्याभिधीयते ।  
 अमुख्यार्थत्वमेतेषां परैरुक्तं न युक्तिमत् ॥ ९.१३॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -490,6 +520,8 @@ Some philosophers opine that these words denote their objects only in the second
 विशिष्टम् एव **श्रीमन्तम्  
 अभिधास्यन्ति** युक्तितः ॥ ९.१४॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -516,11 +548,11 @@ Some philosophers opine that these words denote their objects only in the second
 14. All the words, except those which are intended to specify Him in exclusion of His adjuncts, denote Him appropriately as qualified by adjuncts because He is inseparably connected with them. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 शरीराद्यपृथग्भावाच्छब्दा निष्कर्षकेतरे ।  
 विशिष्टमेव श्रीमन्तमभिधास्यन्ति युक्तितः ॥ ९.१४॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -530,6 +562,8 @@ Some philosophers opine that these words denote their objects only in the second
 सामानाधिकरण्येन  
 संयुज्यन्ते, ऽत एव हि ॥ ९.१५॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -545,13 +579,13 @@ Some philosophers opine that these words denote their objects only in the second
 15. By the same reason the usages like All are Brahman" "All are in the form of Brahman " etc. can be sensibly explained in the sense of Samānādhikaranya. (A term which denotes a single thing as possessed with different attributes.)
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 सर्वं ब्रह्मेत्यैतदात्म्यमित्यादिव्यपदिष्टयः ।  
 सामानाधिकरण्येन संयुज्यन्तेऽत एव हि ॥ ९.१५॥
 
 1 तत्त्वतः C.
+</details>
 </details>
 
 
@@ -562,6 +596,8 @@ Some philosophers opine that these words denote their objects only in the second
 विशिष्टाभेदतो ऽभेद-  
 श्रुतयोऽपि सुनिर्वहाः ॥ ९.१६॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -575,11 +611,11 @@ Some philosophers opine that these words denote their objects only in the second
 16. According to our doctrine the Vedic passages teaching the difference (between the Brahman and world) will stand firm because they mean the difference in the essential nature of them. The passages teaching the non-difference (between the Brahman and world) can be explained to mean the non-difference in His gross form.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 स्वरूपभिदया भेदश्रुतयोऽस्मन्मते स्थिताः ।  
 विशिष्टाभेदतोऽभेदश्रुतयोऽपि सुनिर्वहाः ॥ ९.१६॥
+</details>
 </details>
 
 
@@ -595,6 +631,8 @@ Some philosophers opine that these words denote their objects only in the second
 “तद्-अनन्यत्वम् आरम्भण-शब्दादिभ्यः” इत्यादौ)+++
 </details>
 
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -629,11 +667,11 @@ Some philosophers opine that these words denote their objects only in the second
 17. In the Arambhanādikarana and other topics, it has been clearly stated that the effect qualified by the sentient and non-sentient things in their gross form is not different from the cause qualified by the subtle forms of the sentient and non-sentient things.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 कारणात्सूक्ष्मचिदचिद्युक्तात्स्थूलैतदाहितम् ।  
 कार्यं नान्यदिति व्यक्तमारम्भणनयादिषु ॥ ९.१७॥
+</details>
 </details>
 
 
@@ -647,6 +685,8 @@ Some philosophers opine that these words denote their objects only in the second
 तद्-धेय-गुण-राहित्यं  
 बोधयन्ति ततो ध्रुवम् ॥ ९.१८॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -672,7 +712,6 @@ Some philosophers opine that these words denote their objects only in the second
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 निर्गुणत्वपराः काश्चिच्छ्रुतयः सन्ति ता इमाः ।  
@@ -680,6 +719,7 @@ Some philosophers opine that these words denote their objects only in the second
 
 1 यद्वेय C.
 
+</details>
 </details>
 
 

@@ -10,6 +10,8 @@ title = "०२ प्रत्यक्षादिभिर् आगमोक
 स्वर्गापवर्गादि--साध्य-साधन-संबन्धं प्रत्यक्षादीन्य् आवेदयितुं क्षमन्ते ।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 Now, Perception and the other means of knowledge which involve Perception,  
@@ -19,7 +21,6 @@ can be attained by means of such ritual acts as Consecration
 and such devotional acts as worship of the Bhagavan etc.,  
 for this relation of means and ends is not of the order of Perception. 
 </details>
-
 
 <details><summary>नरसिंहः</summary>
 
@@ -62,12 +63,15 @@ mokṣaikaniścayāśśāvasūtakāśaucavarjitāḥ
 
 न च पञ्चरात्रतन्त्रप्रतिपाद्यमानविलक्षणदीक्षापूर्वकभगवदाराधनाभिलषितस्वर्गापवर्गादिसाध्यसाधनसंबन्धं प्रत्यक्षादीन्यावेदयितुं क्षमन्ते ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न हि प्रत्यक्षेण दीक्षाऽऽराधनादीनि निरीक्षमाणास्  
 तेषां निश्रेयस-साधनतां प्रतिपद्यामहे ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -79,6 +83,7 @@ we cannot say that they are means to realize the summum bonum.
 
 न हि प्रत्यक्षेण दीक्षाऽऽराधनादीनि निरीक्षमाणास्तेषां निश्रेयससाधनतां प्रतिपद्यामहे ।
 </details>
+</details>
 
 ## नार्वाचीन-गोचरम् फलादि
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -88,6 +93,8 @@ we cannot say that they are means to realize the summum bonum.
 इति प्रमाणम् अस्ति,  
 यतस् तेषाम् अपि चक्षुरादीन्द्रियं दृश्यमानम् इन्द्रिय-स्वभावं नातिक्रमितुम् उत्सहते ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -99,10 +106,10 @@ for the sense-organs of such persons, too,
 cannot surpass the boundaries of sensitiveness as we know it commonly. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 न चार्वाचीनाः केचिदतिमानुषशक्तयोऽमीषमभिलषितसाधनतामध्यक्षितवन्त इति प्रमाणमस्ति, यतस्तेषामपि चक्षुरादीन्द्रियं दृश्यमानमिन्द्रियस्वभावं नातिक्रमितुमुत्सहते ।  
+</details>
 </details>
   
 ## भगवत्-साक्षिकत्वम्?
@@ -116,6 +123,8 @@ cannot surpass the boundaries of sensitiveness as we know it commonly.
 ध्रुवं **परिनितिष्ठति** ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 5. An objection may be raised here: 
@@ -124,7 +133,6 @@ However, perception of a superior kind is possible, depending on its percipient.
 Perception, therefore, may become perfect  
 if the percipient is perfect. 
 </details>
-
 
 <details><summary>नरसिंहः</summary>
 
@@ -138,6 +146,7 @@ This is the view entertained by the Naiyāyika, as also by the Siddhāntin.
 प्रकृष्यमाणं प्रत्यक्षं दृष्टमाश्रयभेदतः ।  
 अतस्तदाश्रये क्वापि ध्रुवं परिनितिष्ठति ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -147,6 +156,8 @@ This is the view entertained by the Naiyāyika, as also by the Siddhāntin.
 > 
 > इति तद् अपि तथा भवितुम् अर्हति ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -159,10 +170,10 @@ Similarly, we find that finite Perception is considerably widened in air-borne c
 so that Perception might conceivably become infinite in some being.  
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 सर्वं हि सातिशयं निरतिशयदशामनुभवद् दृष्टं वियतीव परिमाणं, सातिशयं च काकोलूकगृध्रादिषु प्रत्यक्षमीक्षितमिति तदपि तथा भवितुमर्हति ।  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -172,6 +183,8 @@ so that Perception might conceivably become infinite in some being.
 अधिक-विषयतयैव हि जगति ज्ञानानि परस्-परम् अतिशेरते ।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 This indeed is the uppermost limit of knowledge  
@@ -180,10 +193,10 @@ for we know from experience
 that knowledges exceed one another as their contents exceed one another. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 इयं च ज्ञानस्य परा काष्ठा या सर्वगोचरता, अधिकविषयतयैव हि जगति ज्ञानानि परस्परमतिशेरते ।  
+</details>
 </details>
 
 
@@ -194,6 +207,8 @@ that knowledges exceed one another as their contents exceed one another.
 निरस्तातिशयाः पुंसि  
 **क्वचित् सन्तीति** सूरयः ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -207,6 +222,7 @@ in an infinite and unequalled condition.
 इत्थमैश्वर्यवैराग्यसामर्थ्यादिगुणा अपि ।  
 निरस्तातिशयाः पुंसि क्वचित्सन्तीति सूरयः ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -217,6 +233,8 @@ in an infinite and unequalled condition.
 इति ।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 Consequently, this Person whose immediate perception encompasses the entire range of things that are present in the world  
@@ -225,10 +243,10 @@ who has immediate perceptual knowledge that Consecration, worship and so forth a
 So what remains unproved? (is improper). 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 अतो यस्यैतदखिलभुवनावलम्बिभावभेदसाक्षात्कारिप्रत्यक्षं स तत्समीक्षितदीक्षाऽऽराधनादिधर्मभावो भगवानेवं व्याचष्टेति किमनुपपन्नमिति ।  
+</details>
 </details>
 
 ### भगवन्-निरतिशय-प्रत्यक्षत्व-तिरस्कारः
@@ -239,6 +257,8 @@ So what remains unproved? (is improper).
 स्व-गोचरम् अतिक्रम्य  
 **नान्यद् आस्कन्दितुं** क्षमः ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -258,6 +278,7 @@ The Mīmāṃsaka refutes the above view. For a detailed discussion see the Sidd
 तन्न प्रत्यक्षविज्ञानप्रकर्षः कल्पितोऽपि वः ।  
 स्वगोचरमतिक्रम्य नान्यदास्कन्दितुं क्षमः ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -268,6 +289,8 @@ The Mīmāṃsaka refutes the above view. For a detailed discussion see the Sidd
 प्रकर्षो **भवितुं युक्तो**  
 दृश्यमान-प्रकर्षवत् +++(न तु स्पृश्यमान-प्रकर्षवत्)+++॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -291,6 +314,7 @@ as between colour and coloured, obtain in one object.
 रूपरूपितदेकार्थसमवायिषु चाक्षुषः ।  
 प्रकर्षो भवितुं युक्तो दृश्यमानप्रकर्षवत् ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -301,6 +325,8 @@ as between colour and coloured, obtain in one object.
 **कथं** प्रत्यक्ष-विज्ञानं  
 विश्वं **बोधयितुं क्षमम्** ॥  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -324,12 +350,15 @@ i.e. also things known only through other means of ... knowledge?
 इन्द्रियान्तरविज्ञानं विश्वं गोचरयेन्न तु ।  
 कथं प्रत्यक्षविज्ञानं विश्वं बोधयितुं क्षमम् ॥  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > ननु तत् +++(भगवत्-प्रत्यक्षं)+++ कॢप्त-सामर्थ्यं  
 > विद्यमानोपलम्भने ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -348,6 +377,7 @@ is directed toward the perceiving of what exists at present.
 
 ननु तत्कॢप्तसामर्थ्यं विद्यमानोपलम्भने ।
 </details>
+</details>
 
 #### सातिशयस्य निरतिशयाप्राप्तिः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -364,6 +394,8 @@ is directed toward the perceiving of what exists at present.
 > इति न हृदयम् अधिरोहति ।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 > Of course, if Perception did not have this function of perceiving what exists at present as its natural function,  
@@ -377,10 +409,10 @@ is a priori impossible
 because it is limited to being Perception! 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 असति हि स्वभावानुबन्धिनि विद्यमानोपलम्भनत्वे प्रत्यक्षतैव परावर्तते, न ह्यजातमतिवृत्तं वाऽवगमयदनुमानादि प्रत्यक्षपक्षनिक्षेपं क्षमते।  तेन अशेषविषयितालक्षणप्रत्यक्षप्रकर्षः स्वभावनियमनिर्मूलितोदय इति न हृदयमधिरोहति ।  
+</details>
 </details>
   
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -394,6 +426,8 @@ because it is limited to being Perception!
 इत्य् अभिनिविशसे  
 बाल इव स्थविर-भावम् ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -414,7 +448,6 @@ the meaning being that the objector takes the view that
 something limited (the boy) is really unlimited (mature adult). 
 </details>
 
-
 <details><summary>नरसिंहः</summary>
 
 The Mīmāṃsaka poses three alternatives against the Naiyāyika’s theory of “Supreme Person” of which this is the first alternative.
@@ -424,6 +457,7 @@ The Mīmāṃsaka poses three alternatives against the Naiyāyika’s theory of 
 
 इदमपि सातिशयेन निरतिशयमनुमिमानः पृष्टो व्याचष्टां सातिशय एव किन्नु तां दशामनुभवति यतः परं न संभवति महिमेत्यभिनिविशसे बाल इव स्थविरभावम् ।  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -431,6 +465,8 @@ The Mīmāṃsaka poses three alternatives against the Naiyāyika’s theory of 
 केनाप्य् अन्येन निरतिशयेन भवितव्यम् इति  
 आहोस्वित् समान-जातीयेनान्येन निरतिशय-दशाम् अधिरूढेन भवितव्यम् इति ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -450,6 +486,7 @@ or the finite gradually becomes infinite.
 
 अथैकस्मिन् सातिशये केनाप्यन्येन निरतिशयेन भवितव्यमिति आहोस्वित्समानजातीयेनान्येन निरतिशयदशामधिरूढेन भवितव्यमिति ।  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -459,6 +496,8 @@ or the finite gradually becomes infinite.
 व्योमेव प्राप्तवैभवम् ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 The former cannot stand,  
@@ -467,11 +506,11 @@ we have never seen a bowl or a similar finite object
 which had the same expansion as space. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 न तावदग्रिमः कल्पः कल्पतेऽनुपलम्भतः ।  
 न हि दृष्टं शरावादि व्योमेव प्राप्तवैभवम् ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -480,6 +519,8 @@ which had the same expansion as space.
 हन्तः! तर्ह्य् एकैकेन घट-मणिकादिना ब्रह्माण्डोदर-विवरम् आपूरितम्  
 इति तत्-प्रतिहततयेतर-भाव-भङ्ग-प्रसङ्गः
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -498,6 +539,7 @@ so that all other things would be pushed out and perish accordingly!
 
 यदि च तदेव सातिशयमसंभावनीयपरप्रकर्षं परिनितिष्ठेत्, हन्तः? तर्ह्येकैकेन घटमणिकादिना ब्रह्माण्डोदरविवरमापूरितमिति तत्प्रतिहततयेतरभावभङ्गप्रसङ्गः
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -506,6 +548,8 @@ so that all other things would be pushed out and perish accordingly!
 कल्पान्तरेऽपि **दुर्-वारं**  
 प्राग्-उदीरित-दूषणम् ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -534,6 +578,7 @@ Manuscript V₁ starts from “dūṣaṇam”, the preceding text being lost. S
 व्योम्नैव लब्धसाध्यत्त्वान्मध्यमः सिद्धसाधनः ।  
 कल्पान्तरेऽपि दुर्वारं प्रागुदीरितदूषणम् ॥
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -543,6 +588,8 @@ Manuscript V₁ starts from “dūṣaṇam”, the preceding text being lost. S
 **दृष्ट-पूर्वस्**, तथाऽन्योन्य-  
 व्याघातः स्थित एव सः ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -563,6 +610,7 @@ vibhu in the sense of "omnipresent, infinite."
 विभुस्तम्भान्तख्याप्तस्तम्भस्सातिशयो न हि ।  
 दृष्टपूर्वस्तथाऽन्योन्यव्याघातः स्थित एव सः ॥
 </details>
+</details>
 
 #### व्योम-निदर्शनं नोचितम्
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -571,6 +619,8 @@ vibhu in the sense of "omnipresent, infinite."
 तद् अपि विमर्शनीयम् एव -  
 परिमाणं हि नाम देशावच्छेदः, इयत्ता-परितोभाव-वेष्टनम् इति यावत् ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -589,12 +639,15 @@ Veṅkaṭanātha in his Nyāyasiddhāñjana, ch. VI. p. 170, quotes from “yad
 
 यदपि वियति परिमाणमिह निदर्शितं तदपि विमर्शनीयमेव परिमाणं हि नाम देशावच्छेदः इयत्ता परितोभाववेष्टनमिति यावत् ।  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न च नभसि तद् अस्तीति  
 कथम् इव तद् इह निदर्शनतया निर्दिश्यते ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -606,6 +659,7 @@ so how can you adduce it as an example?
 
 न च नभसि तदस्तीति कथमिव तदिह निदर्शनतया निर्दिश्यते ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -614,6 +668,8 @@ so how can you adduce it as an example?
 इति पुनर् अपि साध्य-विकलता ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 Besides, if one were to infer extent in space,  
@@ -621,10 +677,10 @@ one would simultaneously infer the possibility that space might be surpassed in 
 And so the illustration again falls short of the thesis. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 यदि च नभसि तदनुमन्वीत तदपि तर्हि सम्भाव्यमानपरप्रकर्षमिति पुनरपि साध्यविकलता ।
+</details>
 </details>
   
 #### अतिशायित-प्रत्यक्षेनापि न
@@ -638,15 +694,17 @@ And so the illustration again falls short of the thesis.
 इत्य् अपि प्रमाणम् अस्ति। 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 Nor is there any evidence for the thesis  
 that a superior perception reveals that Consecration, worship etc. are actually dharma. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 न च अतिशयितेन प्रत्यक्षेण दीक्षाऽऽराधनाऽऽदयो धर्मतया अवबोधिता इत्यपि प्रमाणमस्ति  
+</details>
 </details>
 

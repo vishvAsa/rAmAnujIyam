@@ -11,6 +11,8 @@ title = "०५ सार्वज्ञ्यम्"
 सार्वज्ञ्यं नान्यथेति यत् । 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 Hence we reject our opponent's position. [[61]]  
@@ -34,11 +36,14 @@ Cf. Ślokavārtika under I. 1.2; śl. 111b:
 अत इदम् अपास्तम् -  
 प्रसिद्धैः करणैरेव सार्वज्ञ्यं नान्यथेति यत् । 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यतः श्रुतिरेव तत्र परिपन्थिनी - 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -48,6 +53,7 @@ because śruti contradicts it:
 <details><summary>मूलम्</summary>
 
 यतः श्रुतिरेव तत्र परिपन्थिनी - 
+</details>
 </details>
 
 
@@ -59,6 +65,8 @@ because śruti contradicts it:
 यश् चक्षूंषि पश्यति ।  
 न तस्य कार्यं करणं च विद्यते ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -86,6 +94,7 @@ has neither effect nor instrument;"154
 
 पश्यत्यचक्षुस् शृणोत्यकर्णः यश्चक्षुषा न पश्यति यश्चक्षूंषि पश्यति । न तस्य कार्यं करणं च विद्यते ।   
 </details>
+</details>
  
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -94,6 +103,8 @@ has neither effect nor instrument;"154
 
 इत्य्-आदिका ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -108,6 +119,7 @@ etc.
 
 स्वाभाविकी ज्ञानबलक्रिया च इत्यादिका ।  
 </details>
+</details>
 
 ## नार्थवादः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -115,16 +127,18 @@ etc.
 न चासां गुण-वादत्वं प्रमाणाभावात् ।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 These śrutis do not speak metaphorically,  
 for there is no authority for this assumption.  
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 न चासां गुणवादत्वं प्रमाणाभावात् ।  
+</details>
 </details>
 
 
@@ -136,17 +150,19 @@ for there is no authority for this assumption.
 इति तत्-कल्पना मृषा ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 Metaphorical usage is assumed when the primary meanings of the śrutis make no sense.  
 Since the primary meaning here makes sense, the assumption of metaphorical use is baseless.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 अलब्धमुख्यवृत्तीनां गुणवादसमाश्रयः ॥  
 लभ्यते चेह मुख्योऽर्थ इति तत्कल्पना मृषा ॥ 
+</details>
 </details>
 
 ### न प्रत्यक्षतः
@@ -154,6 +170,8 @@ Since the primary meaning here makes sense, the assumption of metaphorical use i
 
 > नन्व् इहापि मुख्य-अर्थ-भङ्ग-कारणम् अस्ति - प्रमाणान्तर-विरोधः । 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -166,21 +184,24 @@ Since the primary meaning here makes sense, the assumption of metaphorical use i
 
 नन्व् इहापि मुख्य-अर्थ-भङ्ग-कारणम् अस्ति प्रमाणान्तर-विरोधः । 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कुतः प्रमाणान्तरात्, न तावत् प्रत्यक्षात्, 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
 REFUTATION. What other means of knowledge? Not, to start, Perception, 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 कुतः प्रमाणान्तरात्, न तावत् प्रत्यक्षात्, 
+</details>
 </details>
 
 
@@ -189,15 +210,17 @@ REFUTATION. What other means of knowledge? Not, to start, Perception,
 न हि प्रत्यक्षम् उदीरित-पुरुषाभावावभासकम् उदीयमानं दृष्टम्, 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 for we see no Perception occur which shows that the said Person is non-existent. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 न हि प्रत्यक्षम् उदीरित-पुरुषाभावावभासकम् उदीयमानं दृष्टम्, 
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -207,6 +230,8 @@ for we see no Perception occur which shows that the said Person is non-existent.
 इति चेन् न -  
 प्रमाण-गोष्ठी-ज्येष्ठेन शास्त्रेणैवोपलम्भनात्, 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -224,12 +249,15 @@ This line too is metrical.
 
 योग्य-अनुपलम्भाद् अभाव-निश्चय इति चेन् न प्रमाण-गोष्ठी-ज्येष्ठेन शास्त्रेणैवोपलम्भनात्, 
 </details>
+</details>
 
 ### नानुमानतः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 नाप्य् अनुमानात्, 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -240,12 +268,15 @@ Nor does it militate against Inference;
 
 नाप्य् अनुमानात्, 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तद् धि शीघ्र-जन्मागमिक-प्रत्यय-प्रक्षिप्त-प्रतिबन्धं  
 कथम् इव मन्थर-प्रवृत्ति प्रादुर्भवति ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -261,6 +292,7 @@ for how could an Inference which disproves that Person arise at all, slow-moving
 
 तद् धि शीघ्र-जन्मागमिक-प्रत्यय-प्रक्षिप्त-प्रतिबन्धं कथम् इव मन्थर-प्रवृत्ति प्रादुर्भवति ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -269,6 +301,8 @@ for how could an Inference which disproves that Person arise at all, slow-moving
 क्रियात्वेन विरुध्येत  
 शास्त्रं चेत् तन् न बाधते ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -282,6 +316,7 @@ Moreover, if this were so, the relation of sacrificing etc. to heaven, apūrva15
 किं चैवं सति यागादेः स्वर्गापूर्वादि-सङ्गतिः ।  
 क्रियात्वेन विरुध्येत शास्त्रं चेत् तन् न बाधते ॥
 </details>
+</details>
 
 ### न यूपादित्यवत्
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -291,6 +326,8 @@ Moreover, if this were so, the relation of sacrificing etc. to heaven, apūrva15
 विस्पष्ट-दृष्ट-भेदत्वात्  
 काष्ठ-सावित्र-बिम्बयोः ॥ +++(4)+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -309,6 +346,7 @@ The figurative statement “ādityo yūpaḥ” is made on the ground of similar
 यूपादित्यादि-तादात्म्यं प्रत्यक्षेणैव बाधितम् ।  
 विस्पष्ट-दृष्ट-भेदत्वात् काष्ठ-सावित्र-बिम्बयोः ॥
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -317,6 +355,8 @@ The figurative statement “ādityo yūpaḥ” is made on the ground of similar
 तत्र सन्निहित-यूपाञ्जन-विध्य्-एकवाक्यतया  
 अर्थ-वादत्वाद् युक्तं गुण-वादत्वाश्रयणम्,  +++(4)+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -334,11 +374,14 @@ The ṛk to be repeated while anointing the yūpa with ghee is: "añjanti tvāma
 
 अपि च तत्र सन्निहित-यूपाञ्जन-विध्य्-एकवाक्यतया अर्थ-वादत्वाद् युक्तं गुण-वादत्वाश्रयणम्, 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न चेह तथा विध्य्-अन्तरम् अस्ति यच्-छेषतया अर्थ-वादः स्यात् ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -347,10 +390,10 @@ There is no other injunction to which it could be accessory as an arthavāda.157
 157: supra § 36\.  
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 न चेह तथा विध्य्-अन्तरम् अस्ति यच्-छेषतया अर्थ-वादः स्यात् ।
+</details>
 </details>
 
 ### न कल्पित-विधेः
@@ -362,16 +405,18 @@ There is no other injunction to which it could be accessory as an arthavāda.157
 शेषत्वं परिकल्प्यते ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 > Alternatively, inasmuch as the human importance of a statement would be lost if there were no injunction to connect it with, an injunction may be supplemented and then the arthavāda is regarded as accessory to that supplemented injunction.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 अथ विध्य्-अन्वयाभावे पुरुषार्थत्वाहानतः ।  
 अध्य्-आहृत्य विधिं तत्र शेषत्वं परिकल्प्यते ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -385,6 +430,8 @@ There is no other injunction to which it could be accessory as an arthavāda.157
 > 
 > इति, 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -409,21 +456,24 @@ To be identified.
 
 इति, 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तन् न । 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 does not hold good. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 तन् न । 
+</details>
 </details>
 
 #### विध्य्-अनपेक्षा
@@ -435,16 +485,18 @@ does not hold good.
 तथेहापि भविष्यति ॥ +++(5)+++
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 For, we find that statements have human importance also outside any connection with an injunction; in such a case it will be as in the statement “A son has been born to you," and the like. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 ऋते ऽपि विधि-संबन्धाद् दृष्टैव हि पुम्-अर्थता ।  
 "पुत्रस् ते जातः" इत्य्-आदौ तथेहापि भविष्यति ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -453,16 +505,18 @@ For, we find that statements have human importance also outside any connection w
 अन्तरेणापि विधिं पुत्र-जनन-अवगमाद् एव हर्षोत्पत्तेः । 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 Nor need an injunction be supplemented in these cases. For without an injunction, too, joy arises from the information that a son has been born. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 न च तत्र विध्य्-अध्याहारः,  
 अन्तरेणापि विधिं पुत्र-जनन-अवगमाद् एव हर्षोत्पत्तेः । 
+</details>
 </details>
 
 
@@ -473,15 +527,17 @@ Nor need an injunction be supplemented in these cases. For without an injunction
 न विध्य्-अध्याहारम् अपेक्षते ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 Likewise, a statement which is self-sufficient in merely expressing particular actions which questioners want to know in exchanges of question and answer-e.g. "Which action?" "Cooking!"-do not require the supplementation of an injunction. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 तथा "का क्रिया", "पाकः" इत्यादि-प्रश्नोत्तर-व्यवहारेषु प्रष्टृ-जन-जिज्ञासित-क्रिया-विशेष-प्रतिपादन-मात्र-निराकाङ्क्षः शब्दो न विध्य्-अध्याहारम् अपेक्षते ।
+</details>
 </details>
 
 
@@ -492,6 +548,8 @@ Likewise, a statement which is self-sufficient in merely expressing particular a
 "ब्रह्मविद् ब्रह्म भवति",  
 "प्राप्नोति ब्रह्म-वित् परम्" ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -519,6 +577,7 @@ In the upaniṣadic texts the knowledge of brahman is declared to be rewarded by
 इह तु ब्रह्म-विज्ञानं महानन्द-फलं श्रुतम् ॥  
 "ब्रह्मविद् ब्रह्म भवति", "प्राप्नोति ब्रह्म-वित् परम्" ।  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -528,13 +587,14 @@ In the upaniṣadic texts the knowledge of brahman is declared to be rewarded by
 व्यक्ता तस्य पुम्-अर्थता । 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 "the sāman cantor attains with brahman  
 all that he desires:"161  
 the human importance of statements without injunctions is quite clear from these and other scriptural words. 
 </details>
-
 
 <details><summary>Buitenen - Note</summary>
 
@@ -551,6 +611,7 @@ Cf. ibid: “सो ऽश्नुते सर्वान् कामान�
 "अश्नुते ब्रह्मणा सार्धं सर्वान् कामान् स सामगः" ॥  
 इदम्-आदि-त्रयी-वाक्यैर् व्यक्ता तस्य पुम्-अर्थता । 
 </details>
+</details>
 
 
 ## निगमनम्
@@ -559,6 +620,8 @@ Cf. ibid: “सो ऽश्नुते सर्वान् कामान�
 तद् एवम् उदीरित-श्रुति-शत-समधिगतावितथ- सहज-सर्व-साक्षात्-काराकारुण्यादि-कल्याण-गुणैक-राशौ भगवति सिध्यति,  
 सिध्यत्य् एव तद्-अनुभव-मूलतया तन्त्र-प्रामाण्यम् ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -590,4 +653,5 @@ Also cf. Viṣṇusaṁhitā : ch. II:
 
 तद् एवम् उदीरित-श्रुति-शत-समधिगतावितथ-सहज-सर्व-साक्षात्काराकारुण्यादि-कल्याण-गुणैक-राशौ भगवति सिध्यति,  
 सिध्यत्य् एव तद्-अनुभव-मूलतया तन्त्र-प्रामाण्यम् । +++(4)+++
+</details>
 </details>

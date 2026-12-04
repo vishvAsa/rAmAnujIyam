@@ -11,6 +11,8 @@ title = "१० अद्रव्य-निरूपणम्"
 इति **सत्त्वं** द्विधा मतम् ॥ १०.१॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
 पूर्वापरसंगतिप्रदर्शनपूर्वकमद्रव्यनिरूपणं प्रतिजानीते - द्रव्यमिति । अद्र- व्यमिति । आगन्तुकावस्थावद् द्रव्यम् । तदन्यदद्रव्यम् । अद्रव्याणि च दशधा — सत्त्वरजस्तमांसि, शब्दस्पर्शरूपरसगन्धाः, संयोगः, शक्तिश्चेति । इमानि च द्रव्यं प्रत्यपृथक्सिद्धविशेषणानि भवन्ति । अतस्तेषां गुणत्वेन व्यवहारः शास्त्रेषु । वैशेषिकाद्यभिमतानां गुरुत्वद्रवत्वादीनां यथासंभवं क्लृप्तेषु पदार्थेष्वेवान्तर्भावः सिद्धान्तिसंमतः । तत्र प्रथमं सत्त्वं निरूपयिष्यन् तस्य द्वैविध्यमाह — शुद्धसत्त्वमिति । 
@@ -24,12 +26,11 @@ title = "१० अद्रव्य-निरूपणम्"
 
 </details>
 
-
-
 <details><summary>मूलम्</summary>
 
 द्रव्यमेवं निरूप्याथ तदद्रव्यं निरूप्यते ।  
 शुद्धसत्त्वं मिश्रसत्त्वमिति सत्त्वं द्विधा मतम् ॥ १०.१॥
+</details>
 </details>
 
 
@@ -40,6 +41,8 @@ title = "१० अद्रव्य-निरूपणम्"
 रजस् तमो-विमिश्रं तु  
 **मिश्र-सत्त्वं** प्रकीर्तितम् ॥ १०.२॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -66,6 +69,7 @@ title = "१० अद्रव्य-निरूपणम्"
 रजस्तमोभ्यामस्पृष्टमद्रव्यं पूर्वमुच्यते ।  
 रजस्तमोविमिश्रं तु मिश्रसत्त्वं प्रकीर्तितम् ॥ १०.२॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -74,6 +78,8 @@ title = "१० अद्रव्य-निरूपणम्"
 **रजो** लोभ-प्रवृत्त्य्-आदि-  
 निदानं कीर्त्यते, **तमः** /.. ॥ १०.३॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -90,11 +96,11 @@ title = "१० अद्रव्य-निरूपणम्"
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 अतीन्द्रियं प्रकाशादिनिदानं सत्त्वशब्दितम् ।  
 रजो लोभप्रवृत्त्यादिनिदानं कीर्त्यते तमः ॥ १०.३॥
+</details>
 </details>
 
 
@@ -105,6 +111,8 @@ title = "१० अद्रव्य-निरूपणम्"
 **लये** समानि चैतानि,  
 विषमाण्य् **उदयादिषु** ॥ १०.४॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -162,6 +170,7 @@ title = "१० अद्रव्य-निरूपणम्"
 
 1 त्रैगुण्यस्य -निरूपणम् B.
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -170,6 +179,8 @@ title = "१० अद्रव्य-निरूपणम्"
 तालु-भेर्यादि-जत्वेन  
 भूत-पञ्चकवर्त्य् असौ ॥ १०.५॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -188,6 +199,7 @@ title = "१० अद्रव्य-निरूपणम्"
 श्रोत्रग्राह्यो गुणः शब्दो वर्णावर्णात्मना द्विधा ।  
 तालुभेर्यादिजत्वेन भूतपञ्चकवर्त्यसौ ॥ १०.५॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -196,6 +208,8 @@ title = "१० अद्रव्य-निरूपणम्"
 शीतोष्णादि-प्रभेदस् तु  
 शास्त्रान्तर-निरूपितः ॥ १०.६॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -211,11 +225,11 @@ title = "१० अद्रव्य-निरूपणम्"
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 स्पर्शस्त्वगिन्द्रियग्राह्यः पृथिव्यादिचतुष्टये ।  
 शीतोष्णादिप्रभेदस्तु शास्त्रान्तरनिरूपितः ॥ १०.६॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -225,6 +239,8 @@ title = "१० अद्रव्य-निरूपणम्"
 श्वेत-रक्ते पीत-कृष्णे  
 इति भेदाद्, द्विधा ऽऽदिमम्+++(→ श्वेतम्)+++  ॥ १०.७॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -236,11 +252,11 @@ title = "१० अद्रव्य-निरूपणम्"
 7. The quality which is cognoscible by the sense of vision is called colour. It is of four kinds-white, red, yellow and black. Again the first (white) is of two kinds : 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 चक्षुरिन्द्रियनिर्ग्राह्यं रूपमेतच्चतुर्विधम् ।  
 श्वेतरक्ते पीतकृष्णे इति भेदाद् द्विधादिमम् ॥ १०.७॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -250,6 +266,8 @@ title = "१० अद्रव्य-निरूपणम्"
 पृथिवी-जलयोश् चैतद्  
 **अभास्वरम्** उदाहृतम् ॥ १०.८॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -263,11 +281,11 @@ title = "१० अद्रव्य-निरूपणम्"
 8. One of them is brilliant and the other non- brilliant. The brilliant colour is seen in luminous things. The non-brilliant colour is said to exist in earth and water. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 भास्वराभास्वरत्वाभ्यां भास्वरं तेजसि स्थितम् ।  
 पृथिवीजलयोश्चैतदभास्वरमुदाहृतम् ॥ १०.८॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -277,6 +295,8 @@ title = "१० अद्रव्य-निरूपणम्"
 घ्राण-ग्राह्यो गुणो **गन्धो**  
 +++(सुरभ्यसुरभिभेदेन)+++ द्विधा शास्त्रान्तरेष्व् इव ॥ १०.९॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -290,11 +310,11 @@ title = "१० अद्रव्य-निरूपणम्"
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 रसनेन्द्रियनिर्ग्राह्यो रसः षोढा स कीर्तितः ।  
 घ्राणग्राह्यो गुणो गन्धो द्विधा शास्त्रान्तरेष्विव ॥ १०.९॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -304,6 +324,8 @@ title = "१० अद्रव्य-निरूपणम्"
 पृथिवी-जल-तेजःसु  
 **रूपं**, स्पर्शः +++(पृथिवी-जल-तेजःसु)+++ स-वायुषु ॥ १०.१०॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -315,11 +337,11 @@ title = "१० अद्रव्य-निरूपणम्"
 10. Odour abides in earth only. Taste abides in earth and water. Colour abides in earth, water and luminous objects. Touch abides in all the three mentiond above and in wind. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 पृथिव्यामेव गन्धः स्यात्पृथिवीजलयो रसः ।  
 पृथिवीजलतेजःसु रूपं स्पर्शः सवायुषु ॥ १०.१०॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -329,6 +351,8 @@ title = "१० अद्रव्य-निरूपणम्"
 **पञ्चीकरण**-रीत्या तु  
 सर्वे सर्वत्र सङ्गताः ॥ १०.११॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -344,11 +368,11 @@ title = "१० अद्रव्य-निरूपणम्"
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 शब्दः पञ्चसु भूतेषु प्राधान्येनैवमुच्यते ।  
 पञ्चीकरणरीत्या तु सर्वे सर्वत्र सङ्गताः ॥ १०.११॥
+</details>
 </details>
 
 [[१२०]] 
@@ -360,6 +384,8 @@ title = "१० अद्रव्य-निरूपणम्"
 कार्याकार्य-प्रभेदेन  
 स संयोगो द्विधा मतः ॥ १०.१२॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -382,11 +408,11 @@ title = "१० अद्रव्य-निरूपणम्"
 12. That is called Sariyoga (conjunction) which is the cause of the cognition of the substances as conjoined together. Conjunction is considered to be of two kinds-effected and non-effected. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 संयुक्तप्रत्यये हेतुः संयोग इति कथ्यते ।  
 कार्याकार्यप्रभेदेन स संयोगो द्विधा मतः ॥ १०.१२॥
+</details>
 </details>
 
 
@@ -398,6 +424,8 @@ title = "१० अद्रव्य-निरूपणम्"
 विभु-द्वयस्य संयोगः  
 श्रुत्या युक्त्या च मन्यते ॥ १०.१३॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -432,6 +460,7 @@ title = "१० अद्रव्य-निरूपणम्"
 मेषहस्तादिसंयोगः कार्योऽकार्यो विभोर्विभोः ।  
 विभुद्वयस्य संयोगः श्रुत्या युक्त्या च मन्यते ॥ १०.१३॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -440,6 +469,8 @@ title = "१० अद्रव्य-निरूपणम्"
 संयोगाभावरूपो हि  
 **विभागो** न गुणान्तरम् ॥ १०.१४॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -460,6 +491,7 @@ title = "१० अद्रव्य-निरूपणम्"
 तस्मात्कालस्येश्वरेण संयोगोऽपि सुसम्मतः ।  
 संयोगाभावरूपो हि विभागो न गुणान्तरम् ॥ १०.१४॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -468,6 +500,8 @@ title = "१० अद्रव्य-निरूपणम्"
 मणि-मन्त्रादिकेष्व् एषा  
 प्रसिद्धा - सा त्व् **अतीन्द्रिया** ॥ १०.१५॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -517,11 +551,11 @@ title = "१० अद्रव्य-निरूपणम्"
 15. Potency is that quality which helps the causation in all causes. This is seen in gems, mystical spell etc. But it is beyond the scope of the senses. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 सर्वहेतुषु हेतुत्वनिर्वोढ्री शक्तिरिष्यते ।  
 मणिमन्त्रादिकेष्वेषा प्रसिद्धा सा त्वतीन्द्रिया ॥ १०.१५॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -531,6 +565,8 @@ title = "१० अद्रव्य-निरूपणम्"
 द्रवत्व+++(=fluidity)+++-स्नेह-सङ्ख्यान-  
 परिमाणानि वेगकः …॥ १०.१६॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -569,11 +605,11 @@ title = "१० अद्रव्य-निरूपणम्"
 16-18. The eight qualities viz. cognition, etc. and reminiscence are included in Consiousness. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 बुद्ध्यादयोऽष्टौ विज्ञाने भावना चान्तराविशन् ।  
 द्रवत्वस्नेहसङ्ख्यानपरिमाणानि वेगकः ॥ १०.१६॥
+</details>
 </details>
 
 
@@ -584,6 +620,8 @@ title = "१० अद्रव्य-निरूपणम्"
 स्थित-स्थापकम्+++(=Elastic distension)+++ एतस्मिन्  
 संयोगे ऽन्तर् भवत्य् अतः ॥ १०.१७॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -600,11 +638,11 @@ title = "१० अद्रव्य-निरूपणम्"
 Fluidity, vicidity, number, size and speed are nothing but the nature of the relevant substances. Therefore they do not exceed the number of qualities enumerated.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 द्रव्यस्वरूपरूपत्वान्नाधिक्यं यान्ति केवलम् ।  
 स्थितस्थापकमेतस्मिन् संयोगेऽन्तर्भवत्यतः ॥ १०.१७॥
+</details>
 </details>
 
 
@@ -615,6 +653,8 @@ Fluidity, vicidity, number, size and speed are nothing but the nature of the rel
 गुरुत्वस्यापि शक्तित्वान्  
 +++(परिगणनीयतायां)+++ नाधिक्यं क्वापि विद्यते ॥ १०.१८॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -640,6 +680,7 @@ Elasticity is included in conjunction. Like disunion, separateness also is of th
 संयोगाभावरूपत्वात्पृथक्त्वस्य विभागवत् ।  
 गुरुत्वस्यापि शक्तित्वान्नाधिक्यं क्वापि विद्यते ॥ १०.१८॥
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -649,6 +690,8 @@ Elasticity is included in conjunction. Like disunion, separateness also is of th
 पदार्थान्तरताम् अन्ये  
 प्राहुर् वेदान्त-वेदिनः ॥ १०.१९॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -699,6 +742,7 @@ Elasticity is included in conjunction. Like disunion, separateness also is of th
 कर्मणामपि शक्तित्वं केचिदाहुर्मनीषिणः ।  
 पदार्थान्तरतामन्ये प्राहुर्वेदान्तवेदिनः ॥ १०.१९॥
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -708,6 +752,8 @@ Elasticity is included in conjunction. Like disunion, separateness also is of th
 विशिष्टाद्वैत-सिद्धान्त-  
 फक्किका+++(=सङ्क्षेपः)+++ +इत्थं निदर्शिता ॥ १०.२०॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -725,6 +771,7 @@ Elasticity is included in conjunction. Like disunion, separateness also is of th
 प्राचीनग्रन्थपदवीमनुसृत्य यथामति ।  
 विशिष्टाद्वैतसिद्धान्तफक्किकेत्थं निदर्शिता ॥ १०.२०॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -733,6 +780,8 @@ Elasticity is included in conjunction. Like disunion, separateness also is of th
 श्रीमद्-वेङ्कट-दासेन  
 निर्मिता कारिकावली ॥ १०.२१॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -746,11 +795,11 @@ Elasticity is included in conjunction. Like disunion, separateness also is of th
 21. This string of concise verses has been composed by Venkaṭadāsa, the third son of Annayarya. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 अण्णयार्याध्वरीन्द्रस्य तार्तीयीकतनूभुवा ।  
 श्रीमद्वेङ्कटदासेन निर्मिता कारिकावली ॥ १०.२१॥
+</details>
 </details>
 
 
@@ -764,6 +813,8 @@ Elasticity is included in conjunction. Like disunion, separateness also is of th
 मुदम् आधातु-कामेन  
 मयेयं कारिकावली ॥ १०.२२॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -796,13 +847,13 @@ Elasticity is included in conjunction. Like disunion, separateness also is of th
 22. This string of concise verses was composed by me with a desire to please the Lord of great marvellous lustre which is dependent on Lakṣmi.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 निरमायि रमायत्त-  
 परमाद्भुत-तेजसः ।  
 मुदम् आधातु-कामेन  
 मयेयं कारिकावली ॥ १०.२२॥
+</details>
 </details>
 
 
@@ -815,6 +866,8 @@ Elasticity is included in conjunction. Like disunion, separateness also is of th
 समर्पये ऽस्मन्-मत-कारिकावलीं  
 तद्-अङ्गुली-सङ्ख्य-निरूपणाढ्याम् ॥ १०.२३॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -831,13 +884,13 @@ Elasticity is included in conjunction. Like disunion, separateness also is of th
 23. I dedicate at the lotus-feet of the Lord (having the lotus in the navel) which feet seem as presiding deities of Devotional meditation and Self-surrender, the string of concise verses of our system of thought, whose chapters are in the same number as that of the fingers of those feet. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 भक्तिप्रपत्त्योरधिदेवताभ्या-  
 मिवाब्जनाभस्य पदाम्बुजाभ्याम् ।  
 समर्पयेऽस्मन्मतकारिकावलीं  
 तदङ्गुलीसङ्ख्यनिरूपणाढ्याम् ॥ १०.२३॥
+</details>
 </details>
 
 
@@ -848,6 +901,8 @@ Elasticity is included in conjunction. Like disunion, separateness also is of th
 तस्यासौ तनयः समार्जित-नयः श्रीवेङ्कटार्यः सुधीः  
 श्रुत्य्-अन्तान्वय-कारिकालिम् अकरोत् प्रीत्यै महत्यै सताम् ॥ १०.२४॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -869,7 +924,6 @@ Elasticity is included in conjunction. Like disunion, separateness also is of th
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 यः श्रीमच्छठमर्षणान्वयपयः सिन्धोः सुधांशुर्महा-  
@@ -885,13 +939,10 @@ Elasticity is included in conjunction. Like disunion, separateness also is of th
 वेदान्त-कारिकावल्याम् अद्रव्य-निरूपणं नाम दशमं प्रकरणम् 
 </details>
 
-
 <details><summary>कृष्णमाचार्यः (En)</summary>
 
 Thus here ends the tenth chapter entitled the treatment of non-substance, of the work called the Vedantakarikavali composed by Bucci Venkaṭācārya, the third son of Anṇayaryasomapithin, who was the moon of the ocean of S'athamarṣaṇa family and seer of other shore of six darsanas.
 </details>
-
-
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -906,4 +957,5 @@ C and D read the following verses after the colophon :
 स्थितैः सु-नारायण-वाटिकायाम् ।  
 मुक्तावलीयं महद्-आर्य-नामभिर्  
 दृष्टा परिष्कारवती बभूव ॥ 
+</details>
 </details>

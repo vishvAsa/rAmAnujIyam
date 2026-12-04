@@ -12,6 +12,8 @@ title = "०७ पृथक्-संस्कर-लिङ्गम्"
 तद् अवैदिकताम् एवानुकारयति, 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 [[15]]  
@@ -36,11 +38,14 @@ pūjāvidhau bhagavataḥ prakalpante 'dhikāriṇaḥ ।
 
 यदपरम् उपनयनादिसंस्कृतानामधिकृतानां च अग्निहोत्रादिसमस्तवैदिककर्मसु पुनरपि भगवदाराधनाधिकारसिद्धये दीक्षालक्षणसंस्कारवर्णनं तदवैदिकतामेवानुकारयति, 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वैदिकत्वे हि तैर् एव संस्कारैर् भगवद्-आराधनादाव् अप्य् अधिक्रियेरन् ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -48,8 +53,8 @@ for if it were Vedic,
 they would be qualified for Tantric ritual by the regular sacraments. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 वैदिकत्वे हि तैरेवसंस्कारैर्भगवदाराधनादावप्यधिक्रियेरन् ।  
+</details>
 </details>

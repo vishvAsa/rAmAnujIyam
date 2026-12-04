@@ -1,9 +1,12 @@
 +++
 title = "०७ जीवात्म-निरूपणं"
 +++
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 Determination of the nature of the individual self
+</details>
 </details>
 
 
@@ -16,10 +19,13 @@ Determination of the nature of the individual self
 नित्यो +++(अणु-सूक्ष्मतया)+++ व्यापी प्रतिक्षेत्रम्  
 आत्मा भिन्नः स्वतः सुखी ॥ ३ ॥
 </details>
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 The view to be defended here is that the individual self is different from the body, the senses, manas, praņa and intellect; (it) does not depend on anything else (for its knowledge); (it) is eternal, subtle distinct in each body, and is in its essential nature, blissful. (St. 3)
 </details>
+
 <details><summary>मूलम्</summary>
 
 तत्र -
@@ -36,6 +42,7 @@ The view to be defended here is that the individual self is different from the b
 व्यापीत्य् अनेनाणुसूक्ष्मत्वं फलितम् ।  
 स्वतः सुखी स्वरूपत एव अनुकूलप्रकाशलक्षणसुखवान् । सुखस्वरूप इति यावत् । यद्वा स्वाभाविकम् आनन्दित्वम् अस्य; दुःखित्वं त्व् औपाधिकम् एवेति भावः ॥ ३ ॥
 
+</details>
 </details>
 
 

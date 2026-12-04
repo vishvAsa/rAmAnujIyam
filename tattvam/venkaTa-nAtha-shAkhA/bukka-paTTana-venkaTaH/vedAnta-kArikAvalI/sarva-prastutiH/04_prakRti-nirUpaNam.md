@@ -11,6 +11,8 @@ title = "०४ प्रकृति-निरूपणम्"
 तद् उपादान-कारणम् ॥ ४.१॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
 प्रमाणनिरूपणानन्तरं प्रमेयनिरूपणमारभते - यदिति । प्रमाविषयमिति । अत्र च द्वेधा व्याख्या--प्रशब्दस्य प्रथमं माशब्देनान्वये प्रकृष्टा मा प्रमा यथार्थज्ञानम्, तस्या विषय इत्येका । मायाः विषयः माविषयः, मेयमित्यर्थः । प्रकृष्टं मेयं प्रमेयमित्यन्या । प्रथमपक्षे प्रकर्षः संशयविपर्ययादिभिन्नत्वम् । द्वितीये संशयविपर्ययाद्यविषयत्वमिति भिदा । तत्; प्रमेयम् । द्विधा ; द्विप्रकारा । प्रकारद्वयमेवाह — द्रव्यमिति । आद्यं तदिति ; व्यरूपं प्रमेयमित्यर्थः । उपादानेति ; उपादानकारणत्वं द्रव्यत्वमिति द्रव्यलक्षणम् । 
@@ -27,11 +29,11 @@ title = "०४ प्रकृति-निरूपणम्"
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 यत्प्रमाविषयं तत्स्यात्प्रमेयमिति तद् द्विधा ।  
 द्रव्यमद्रव्यमित्याद्यं तदुपादानकारणम् ॥ ४.१॥
+</details>
 </details>
 
 
@@ -42,6 +44,8 @@ title = "०४ प्रकृति-निरूपणम्"
 गुणाश्रयं वा **द्रव्यं** स्यात्  
 तच् च +++(जडत्व-भेदेन)+++ द्वेधा प्रकीर्तितम् ॥ ४.२॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -56,13 +60,11 @@ title = "०४ प्रकृति-निरूपणम्"
 
 </details>
 
-
 <details><summary>कृष्णमाचार्यः (En)</summary>
 
 2. The material cause is that which undergoes a change in its state. Or, it is Dravya which is the abode of Gunas (Attributes). Dravya is said to be of two kinds : Jada and Ajada. 
 
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -70,6 +72,7 @@ title = "०४ प्रकृति-निरूपणम्"
 गुणाश्रयं वा द्रव्यं स्यात्तच्च द्वेधा प्रकीर्तितम् ॥ ४.२॥
 
 1 द्रव्याश्रयं त्वद्रव्यं स्यात् B.
+</details>
 </details>
 
 
@@ -81,6 +84,8 @@ title = "०४ प्रकृति-निरूपणम्"
 सा सत्त्वादि-गुणत्रया ॥ ४.३॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
 तत्र जडलक्षणमाह-अमिश्रेति । रजस्तमोभ्यामित्यादिः । रजस्तमो- भ्याममिश्रितं यत् सत्त्वं सत्त्वगुणः, तद्रहितमित्यर्थः । मिश्रसत्त्ववत्त्वमिति तु लक्षणं न वक्तुं शक्यते, जडभेदे काले अव्याप्तेः । कालो हि सिद्धान्ते गुणत्रय- रहितो नित्यश्च । अत एव तस्याप्राकृतनित्यविभूतावपि सद्भाव उपपद्यते । अत एव – “कालं स पचते तत्र न कालस्तत्र वै प्रभुः” इत्यादिकं संगच्छते । पूर्व प्रत्यक्षनिरूपणे प्रकृतिः काल इति जडस्य द्वैविध्ये उक्तेऽपि प्रकृतौ विशेषं वक्तुं पूर्वोक्तमनुभाषते—जडमिति । सेति; प्रकृतिरित्यर्थः । सत्त्वादिगुणत्रयेति ; सत्त्वादिगुणानां त्रयं यस्यामिति बहुव्रीहिः । सत्त्वादिगुणाश्रयेति पाठस्तु तल्लक्षणस्य शुद्धसत्त्वाश्रये नित्यविभूतावतिव्याप्तेर्नादर्तव्यः । 
@@ -91,7 +96,7 @@ title = "०४ प्रकृति-निरूपणम्"
 
 [[३२]] 
 </details>
- 
+
 <details><summary>कृष्णमाचार्यः (En)</summary>
 
 3. The Jada is that which is devoid of non-mixed Sattvaguna. Jada is of two kinds : Prakrti and Kala. Prakṛti is that which has the three-fold Guna:- Sattva, Rajas and Tamas. 
@@ -106,6 +111,7 @@ title = "०४ प्रकृति-निरूपणम्"
 
 2 गुणाश्रया - C.
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -117,6 +123,8 @@ title = "०४ प्रकृति-निरूपणम्"
 
 1 देशनात् - B.
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -142,11 +150,11 @@ title = "०४ प्रकृति-निरूपणम्"
 4. Prakrti is also named as Kşara, Avidyā and Māyā. It is also called Avyakta when it assumes the kinetic state of becoming manifest. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 प्रकृतिः सा क्षराविद्यामायाशब्दैर्निगद्यते ।  
 कार्योन्मुखत्वावस्था स्यादव्यक्तव्यपदेश भाक् ॥ ४.४॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -156,6 +164,8 @@ title = "०४ प्रकृति-निरूपणम्"
 **अहङ्कारस्** ततस् त्रेधा  
 सात्त्विकत्वादि-भेदभाक् ॥ ४.५॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -175,11 +185,11 @@ title = "०४ प्रकृति-निरूपणम्"
 5. The Mahat comes forth from the Avyakta with three divisions : - Sattvika, Rājasa and Tamasa. The Ahamkara comes forth from Mahat with three divisions:—Sāttvika, Rājasa and Tamasa. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 अव्यक्तान्महदुत्पत्तिः सात्त्विकत्वादिभेदतः ।  
 अहङ्कारस्ततस्त्रेधा सात्त्विकत्वादिभेदभाक् ॥ ४.५॥
+</details>
 </details>
 
 
@@ -191,6 +201,8 @@ title = "०४ प्रकृति-निरूपणम्"
 नामान्तराणि सन्त्य् एषाम्  
 अहङ्कारात्मना सताम् ॥ ४.६॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -209,7 +221,6 @@ title = "०४ प्रकृति-निरूपणम्"
 6. For these three Ahamkaras there are three other names-Vaikarika, Taijasa and Bhutādi respectively. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 वैकारिकस्तैजसश्च भूतादिरिति भेदतः ।  
@@ -219,6 +230,7 @@ title = "०४ प्रकृति-निरूपणम्"
 
 2 वैकारिकाः C.
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -226,6 +238,8 @@ title = "०४ प्रकृति-निरूपणम्"
 तेषु वैकारिकात् सात्त्विकाहङ्काराद् उपस्कृतात् ।  
 एकादशेन्द्रियाणि स्युर् ज्ञान-कर्मेन्द्रियात्मना ॥ ४.७॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -244,11 +258,11 @@ title = "०४ प्रकृति-निरूपणम्"
 7. Among these, from the Sāttvikāhamkāra alias Vaikarika, assisted by the Taijasa, the eleven Indriyas (Organs) come forth with two divisions : - Organs of sense and those of action. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 तेषु वैकारिकात्सात्त्विकाहङ्कारादुपस्कृतात् ।  
 एकादशेन्द्रियाणि स्युर्ज्ञानकर्मेन्द्रियात्मना ॥ ४.७॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -258,6 +272,8 @@ title = "०४ प्रकृति-निरूपणम्"
 तन्-मनः-श्रोत्र-चक्षुस्-त्वग्-  
 घ्राण-जिह्वात्मना मतम् ॥ ४.८॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -280,11 +296,11 @@ title = "०४ प्रकृति-निरूपणम्"
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 ज्ञानप्रसरणे शक्तं ज्ञानेन्द्रियमुदाहृतम् ।  
 तन्मनःश्रोत्रचक्षुस्त्वग्घ्राणजिह्वात्मना मतम् ॥ ४.८॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -294,6 +310,8 @@ title = "०४ प्रकृति-निरूपणम्"
 शब्द-मात्र-ग्रहे शक्तम्   
 इन्द्रियं **श्रोत्रम्** उच्यते ॥ ४.९॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -322,6 +340,7 @@ title = "०४ प्रकृति-निरूपणम्"
 मनः स्मृत्यादिहेतुस्तद्बन्धमोक्षादिकारणम् ।  
 शब्दमात्रग्रहे शक्तमिन्द्रियं श्रोत्रमुच्यते ॥ ४.९॥
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -331,6 +350,8 @@ title = "०४ प्रकृति-निरूपणम्"
 गन्धैक-ग्राहकं **घ्राणं**  
 **रसनं** रस-भासकम् ॥ ४.१०॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -348,11 +369,11 @@ title = "०४ प्रकृति-निरूपणम्"
 10. The sense of sight cognises colour alone. The sense of touch is the means for cognising touch. The sense of smell cognises smell alone. The sense of taste cognises taste alone. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 रूपमात्रग्राहि चक्षुस्त्वक् स्पर्शग्रहकारणम् ।  
 गन्धैकग्राहकं घ्राणं रसनं रसभासकम् ॥ ४.१०॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -362,6 +383,8 @@ title = "०४ प्रकृति-निरूपणम्"
 उच्चारणादि-कर्मैक-  
 शक्तं **कर्मेन्द्रियं** मतम् ॥ ४.११॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -373,11 +396,11 @@ title = "०४ प्रकृति-निरूपणम्"
 11. The contact between these (senses) and their objects is said to be direct conjunction etc. The sense of action is considered to be helpful in the action, utterance of words etc. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 एषां विषयसम्बन्धः संयोगादिः प्रकीर्तितः ।  
 उच्चारणादिकर्मैकशक्तं कर्मेन्द्रियं मतम् ॥ ४.११॥
+</details>
 </details>
 
  
@@ -388,6 +411,8 @@ title = "०४ प्रकृति-निरूपणम्"
 वर्णोच्चारण-हेतुर् **वाक्**  
 **पाणिः** शिल्पादिकारणम् ॥ ४.१२॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -414,6 +439,7 @@ title = "०४ प्रकृति-निरूपणम्"
 पञ्चधा वाक्पाणिपादपायूपस्थप्रभेदतः ।  
 वर्णोच्चारणहेतुर्वाक् पाणिः शिल्पादिकारणम् ॥ ४.१२॥
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -423,6 +449,8 @@ title = "०४ प्रकृति-निरूपणम्"
 **उपस्थः** परमानन्द-  
 हेतुः स्त्री-पुंसयोर् मतः ॥ ४.१३॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -436,11 +464,11 @@ title = "०४ प्रकृति-निरूपणम्"
 13. Foot is helpful for (physical) movement. The organ of excretion brings about the removal of excreta. The organ of generation produces great pleasure between a man and a woman. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 सञ्चारकारणं पादः पायुर्मलनिवृत्तिकृत् ।  
 उपस्थः परमानन्दहेतुः स्त्रीपुंसयोर्मतः ॥ ४.१३॥
+</details>
 </details>
 
 
@@ -449,6 +477,8 @@ title = "०४ प्रकृति-निरूपणम्"
 राजसाहङ्क्रिया-युक्त-तामसाहङ्कृतेः पुनः ।  
 जायते शब्द-तन्मात्रादिकं, भूतादिकारणम् ॥ ४.१४॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -472,11 +502,11 @@ title = "०४ प्रकृति-निरूपणम्"
 14. From the Tamasahamkāra associated with (assisted by) the Rājasahaṁkära are produced the subtle elements of sound etc. which produce the elements and the rest. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 राजसाहङ्क्रियायुक्ततामसाहङ्कृतेः पुनः ।  
 जायते शब्दतन्मात्रादिकं भूतादिकारणम् ॥ ४.१४॥
+</details>
 </details>
 
 
@@ -487,6 +517,8 @@ title = "०४ प्रकृति-निरूपणम्"
 द्रव्यं **तन्-मात्रम्** इत्य् आहुः  
 पञ्चधा भूत-पञ्चभिः … ॥ ४.१५॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -502,11 +534,11 @@ title = "०४ प्रकृति-निरूपणम्"
 15. It is called Tanmatra (subtle element) which assumes the specific and primary subtle forms of the elements. They are five according as the elements are. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 भूतानामेव सूक्ष्मैकपूर्वावस्थाविशेषकृत् ।  
 द्रव्यं तन्मात्रमित्याहुः पञ्चधा भूतपञ्चभिः ॥ ४.१५॥
+</details>
 </details>
 
 
@@ -517,6 +549,8 @@ title = "०४ प्रकृति-निरूपणम्"
 भूतानां स्याद् उपादानं,  
 शब्द-तन्मात्रम् आदिमम् … ॥ ४.१६॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -536,6 +570,7 @@ title = "०४ प्रकृति-निरूपणम्"
 तन्मात्रपञ्चकं शब्दाद्याश्रयत्वेन सम्मतम् ।  
 भूतानां स्यादुपादानं शब्दतन्मात्रमादिमम् ॥ ४.१६॥
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -545,6 +580,8 @@ title = "०४ प्रकृति-निरूपणम्"
 गन्ध-तन्मात्रम् एतत् +++(→तत्-तद्-भूतोपादानं)+++ स्यात्,  
 खानिल-ज्योतिर्-अब्-भुवः … ॥ ४.१७॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -565,6 +602,7 @@ The subtle elements are those of sound, touch, colour, taste and smell. The gros
 
 \* गन्घतन्मात्रमेतेभ्यः B.
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -574,6 +612,8 @@ The subtle elements are those of sound, touch, colour, taste and smell. The gros
 तामसाहङ्कृति-खयोर्  
 मध्यावस्था-युग् आदिमम्+++(→शब्द-तन्मात्रम्)+++ … ॥ ४.१८॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -588,11 +628,11 @@ The subtle elements are those of sound, touch, colour, taste and smell. The gros
 18. The essential nature of the subtle elements is described as following. The first subtle element is in the stage intermediate between Tamasahaṁkāra and Akasa. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 पञ्चभूतानि तन्मात्रस्वरूपं तु निरूप्यते ।  
 तामसाहङ्कृतिखयोर्मध्यावस्थायुगादिमम् ॥ ४.१८॥
+</details>
 </details>
 
 
@@ -604,6 +644,8 @@ The subtle elements are those of sound, touch, colour, taste and smell. The gros
 खम् एव सूर्य-स्पन्देन  
 दिग् इति व्यपदिश्यते ॥ ४.१९॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -626,6 +668,7 @@ The subtle elements are those of sound, touch, colour, taste and smell. The gros
 शब्दतन्मात्रमस्माच्च वियदुत्पद्यते तथा ।  
 खमेव सूर्यस्पन्देन दिगिति व्यपदिश्यते ॥ ४.१९॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -634,6 +677,8 @@ The subtle elements are those of sound, touch, colour, taste and smell. The gros
 **स्पर्श-तन्मात्रम्**, अस्माच् च  
 वायुर् उत्पद्यते क्रमात् ॥ ४.२०॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -647,11 +692,11 @@ The subtle elements are those of sound, touch, colour, taste and smell. The gros
 20. The subtle element of touch is in the stage between the sky (Akās/a) and the air. From this is produced the air. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 द्रव्यं तदाकाशवाय्वोर्मध्यावस्थासुसंयुतम् ।  
 स्पर्शतन्मात्रमस्माच्च वायुरुत्पद्यते क्रमात् ॥ ४.२०॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -661,6 +706,8 @@ The subtle elements are those of sound, touch, colour, taste and smell. The gros
 **रूप-तन्मात्रम्** इत्य्, अस्मात्  
 **तेज** उत्पद्यते क्रमात् ॥ ४.२१॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -676,11 +723,11 @@ The subtle elements are those of sound, touch, colour, taste and smell. The gros
 21. The subtle element of colour is in the stage between air and fire. From this is produced fire. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 मध्यावस्थायुतं वायुतेजसोर्द्रव्यमुच्यते ।  
 रूपतन्मात्रमित्यस्मात्तेज उत्पद्यते क्रमात् ॥ ४.२१॥
+</details>
 </details>
 
 
@@ -691,6 +738,8 @@ The subtle elements are those of sound, touch, colour, taste and smell. The gros
 **रस-तन्मात्रम्** इत्य् अस्मात्  
 **सलिलं** खलु जायते ॥ ४.२२॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -707,11 +756,11 @@ The subtle elements are those of sound, touch, colour, taste and smell. The gros
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 मध्यावस्थायुतं तेजःपयसोर्द्रव्यमुच्यते ।  
 रसतन्मात्रमित्यस्मात्सलिलं खलु जायते ॥ ४.२२॥
+</details>
 </details>
 
 
@@ -725,6 +774,8 @@ The subtle elements are those of sound, touch, colour, taste and smell. The gros
 **गन्ध-तन्मात्रम्** इत्य्, अस्मात्  
 **पृथिवी** समुदेत्यसौ ॥ ४.२३॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -741,11 +792,11 @@ between water and earth.
 From this is produced the earth.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 मध्यावस्थायुतं वारिपृथिव्योर्द्रव्यमुच्यते ।  
 गन्धतन्मात्रमित्यस्मात्पृथिवी समुदेत्यसौ ॥ ४.२३॥
+</details>
 </details>
 
 
@@ -757,6 +808,8 @@ From this is produced the earth.
 तृतीयञ्+++(→अग्निः)+++ च, तुरीयकम्+++(→आपः)+++ …॥ ४.२४॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
 आद्यमिति ; शब्दतन्मात्रमित्यर्थः । शब्दवदिति ; अविशिष्टशब्दवदि- त्यर्थः । अन्यत् ; स्पर्शतन्मात्रमित्यर्थः । 
@@ -765,11 +818,11 @@ From this is produced the earth.
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 आद्यं शब्दवदन्यच्च शब्दस्पर्शवदुच्यते ।  
 रूपशब्दस्पर्शवत्स्यात्तृतीयञ्च तुरीयकम् ॥ ४.२४॥
+</details>
 </details>
 
 
@@ -780,6 +833,8 @@ From this is produced the earth.
 तन्मात्र-पञ्चकं भूत-  
 पञ्चकञ् चैवम् +++(क्रमश)+++ ईरितम् ॥ ४.२५॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -795,11 +850,11 @@ From this is produced the earth.
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 रूपशब्दस्पर्शरसयुक्तं गन्धाधिकं परम् ।  
 तन्मात्रपञ्चकं भूतपञ्चकञ्चैवमीरितम् ॥ ४.२५॥
+</details>
 </details>
 
 
@@ -810,6 +865,8 @@ From this is produced the earth.
 चतुर्-विंशति-सङ्ख्यानां  
 प्रापिता सु-निरूपिता ॥ ४.२६॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -835,6 +892,7 @@ From this is produced the earth.
 
 संभेदं B.
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -844,6 +902,8 @@ From this is produced the earth.
 एकम् एकं विधायांशञ्  
 चतुर्धान्यं विभक्तवान् ॥ ४.२७॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -859,11 +919,11 @@ From this is produced the earth.
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 भूतानि भगवान् सृष्ट्वा द्वेधैकैकं विभक्तवान् ।  
 एकमेकं विधायांशञ्चतुर्धान्यं विभक्तवान् ॥ ४.२७॥
+</details>
 </details>
 
 
@@ -874,6 +934,8 @@ From this is produced the earth.
 चतुर्थांश-युत-स्वांशैः  
 **पञ्च-भूतान्य् अजीजनत्** ॥ ४.२८॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -908,6 +970,7 @@ From this is produced the earth.
 चतुर्धा रचितानंशांस्तत्तदंशे युनक्ति सः ।  
 चतुर्थांशयुतस्वांशैः पञ्चभूतान्यजीजनत् ॥ ४.२८॥
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -918,6 +981,8 @@ From this is produced the earth.
 **व्यपदेशो** जगत्य् **अभूत्** ॥ ४.२९॥
 </details>
 
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -933,11 +998,11 @@ From this is produced the earth.
 29. Each gross element is composed of its own major portion, though each has parts of other elements. Hence the five elements have the respective names as earth, water, fire, air and Ākāsa. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 अन्यभूतांशसत्त्वेऽपि स्वांशभूयस्त्वतः कृतः ।  
 पृथ्व्यप्तेजोऽनिलव्योमव्यपदेशो जगत्यभूत् ॥ ४.२९॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -947,6 +1012,8 @@ From this is produced the earth.
 भूतैर् महद्-अहङ्-कृत्योः  
 सप्ती-कृतिर् उपस्कृता ॥ ४.३०॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -960,11 +1027,11 @@ From this is produced the earth.
 30. The Vedic passage purports also this Pañicī- karana (Five-fold combination). When Mahat and Ahamkara also are taken into consideration for the process, then is formed Saptīkarana (Seven-fold combination). 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 पञ्चीकरणमेतादृगुपलक्षयति श्रुतिः ।  
 भूतैर्महदहङ्कृत्योः सप्तीकृतिरुपस्कृता ॥ ४.३०॥
+</details>
 </details>
 
 
@@ -975,6 +1042,8 @@ From this is produced the earth.
 उपादानानि देहस्य, +इन्द्रियाणि प्रतिपूरुषम् … ॥ ४.३१॥
 </details>
 
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -1006,11 +1075,11 @@ From this is produced the earth.
 31, 32. The five gross elements together with Avyakta, Mahat and Ahamkara act as the inherent or material cause of the human body. But the Indriyas (senses) possessed by different persons are distinct from each other. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 भूतपञ्चकमव्यक्तमेते महदहङ्कृती ।  
 उपादानानि देहस्येन्द्रियाणि प्रतिपूरुषम् ॥ ४.३१॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1021,6 +1090,8 @@ From this is produced the earth.
 **छरीरं** तन् निगद्यते ॥ ४.३२॥
 </details>
 
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -1046,11 +1117,11 @@ They adorn the body like the jewels. That which is invariably controlled by the 
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 भिन्नान्याकल्पकल्पानि शरीरं भूषयन्ति हि ।  
 चेतनैकनियाम्यं यच्छरीरं तन्निगद्यते ॥ ४.३२॥
+</details>
 </details>
 
 
@@ -1062,6 +1133,8 @@ They adorn the body like the jewels. That which is invariably controlled by the 
 भगवन् नित्य-सूरीणां  
 **नित्यं** नैसर्गिकं तु तत् ॥ ४.३३॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -1078,11 +1151,11 @@ They adorn the body like the jewels. That which is invariably controlled by the 
 33. Body is of two types-eternal and non-eternal. The Lord and the Nityasūris have the eternal one which is natural to them.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 शरीरं द्विविधं नित्यमनित्यमिति भेदतः ।  
 भगवन्नित्यसूरीणां नित्यं नैसर्गिकं तु तत् ॥ ४.३३॥
+</details>
 </details>
 
 
@@ -1093,6 +1166,8 @@ They adorn the body like the jewels. That which is invariably controlled by the 
 **अकर्म-कृतम्** ईशादेर्  
 इच्छया परिकल्पितम् ॥ ४.३४॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -1112,11 +1187,11 @@ They adorn the body like the jewels. That which is invariably controlled by the 
 34. The non-eternal one is two-fold according as it is produced and not produced by Karman. That which is not produced by Karman is possessed by the Lord and Nityasūris as contrived at their will. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 अनित्यमपि तद्द्वेधा कर्माकर्मकृतत्वतः ।  
 अकर्मकृतमीशादेरिच्छया परिकल्पितम् ॥ ४.३४॥
+</details>
 </details>
 
 
@@ -1128,6 +1203,8 @@ They adorn the body like the jewels. That which is invariably controlled by the 
 +++(परिणयकाङ्क्षिण ऋषेः)+++ सौभर्यादेर् यथा ऽऽदिमम् ॥ ४.३५॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
 कर्मकृतशरीरभेदमाह–तच्चेति । स्वेच्छासहकृतकर्मकृतं तदसहकृतकेवल- कर्मकृतं चेति द्विधेत्यर्थः । आदिमं स्वेच्छासहवृतं सौभर्यादीनामित्यर्थः । ३५ 
@@ -1138,11 +1215,11 @@ They adorn the body like the jewels. That which is invariably controlled by the 
 35. That which is produced by Karman is of two types-produced with the assistance of one's own [[४९]] desire and produced by Karman only. The bodies of the sage Saubhari and other blessed individuals, belong to the former type. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 तच्च कर्मकृतं द्वेधा स्वेच्छासहकृतं तथा ।  
 कर्ममात्रकृतञ्चेति सौभर्यादेर्यथादिमम् ॥ ४.३५॥
+</details>
 </details>
 
 
@@ -1153,6 +1230,8 @@ They adorn the body like the jewels. That which is invariably controlled by the 
 स्थावरं, जङ्गमञ् चेति,  
 शिलादि **स्थावरं** मतम् ॥ ४.३६॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -1171,6 +1250,7 @@ Bodies like those of ours come under the latter type. Again the bodies could be 
 द्वितीयमस्मदादीनां सामान्येन पुनर्द्विधा ।  
 स्थावरं जङ्गमञ्चेति शिलादि स्थावरं मतम् ॥ ४.३६॥
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1180,6 +1260,8 @@ Bodies like those of ours come under the latter type. Again the bodies could be 
 **योनिजं** देव-मानुष्य-  
 तिर्यग्-आदि-विभागवत् ॥ ४.३७॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -1193,7 +1275,6 @@ Bodies like those of ours come under the latter type. Again the bodies could be 
 37. The movables are two-fold-those born of the womb (Yonija) and not born of the womb (Ayonija). The devine beings, men and animals are Yonijas (viviparous). 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 जङ्गमञ्च द्विधा प्रोक्तं स्याद्योनिजमयोनिजम् ।  
@@ -1201,12 +1282,15 @@ Bodies like those of ours come under the latter type. Again the bodies could be 
 
 1 तिर्यङ्नारकिमेदवत A.B. भेदतः G.
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 उद्भिज्-ज+++(←इतीन्द्रगोप-मण्डूकादय)+++--स्वेद-ज+++(←यूकामत्कुणादयः)++++अण्डोत्थ+++(←पक्ष्यादयः)+++-नारक्य्-आख्यम् **अयोनिजम्** ।  
 एवं पञ्चीकृतानां +++(भूतानां)+++ स्याद् +++(ब्रह्म-)+++अण्डोत्पादकता स्मृता ॥ ४.३८॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -1233,13 +1317,13 @@ Bodies like those of ours come under the latter type. Again the bodies could be 
 38. Those which are not born from the womb (Ayonijas) are frog etc. (coming out from the earth), insects and vermin (produced by sweat or warm vapour), born from the eggs and those inhabitant of the hell. It is those which are thus combined in five that are considered to produce the Anda (cosmic Egg). 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 उद्भिज्जस्वेदजाण्डोत्थनारक्याख्यमयोनिजम् ।  
 एवं पञ्चीकृतानां स्यादण्डोत्पादकता स्मृता ॥ ४.३८॥
 
 उद्भिज्जस्वेदजजराध्वण्डजाख्य A.B. G.
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1249,6 +1333,8 @@ Bodies like those of ours come under the latter type. Again the bodies could be 
 **व्यष्टि-सृष्टिर्** इति द्वेधा  
 सृष्टिर् वेदान्ति-सम्मता ॥ ४.३९॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -1262,11 +1348,11 @@ Bodies like those of ours come under the latter type. Again the bodies could be 
 39. The creation which precedes the production of the Anda is called the collective creation and the other which follows it is called the distributive creation. This two-fold creation is acceptable to all Vedantins. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 अण्डोत्पत्तेः पूर्वसृष्टिः समष्टिरत उत्तरा ।  
 व्यष्टिसृष्टिरिति द्वेधा सृष्टिर्वेदान्तिसम्मता ॥ ४.३९॥
+</details>
 </details>
 
 
@@ -1277,6 +1363,8 @@ Bodies like those of ours come under the latter type. Again the bodies could be 
 विजातीयान्तरावस्था  
 चेत् तत्त्वान्तरम् ईर्यते ॥ ४.४०॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -1299,6 +1387,7 @@ Bodies like those of ours come under the latter type. Again the bodies could be 
 
 1 'अङ्कुरादेः A.B.
 </details>
+</details>
 
 
  
@@ -1307,6 +1396,8 @@ Bodies like those of ours come under the latter type. Again the bodies could be 
 इत्थम् अव्यक्त-महद्-अहङ्-कारेन्द्रिय-नामकैः । +++(←यतिभङ्गः)+++  
 तन्-मात्राणीति तत्त्वानि **चतुर्विंशतिधा** ऽभवन् ॥ ४.४१॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -1323,11 +1414,11 @@ Bodies like those of ours come under the latter type. Again the bodies could be 
 41. Thus came the twenty-four Tattvas - Avyakta, Mahat, Ahamkāra, Indriyas and Tanmatras. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 इत्थमव्यक्तमहदहङ्कारेन्द्रियनामकैः ।  
 तन्मात्राणीति तत्त्वानि चतुर्विंशतिधाभवन् ॥ ४.४१॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1337,6 +1428,8 @@ Bodies like those of ours come under the latter type. Again the bodies could be 
 जीवस्य च प्रकृत्यादीन्य्  
 **उद्भवन्ति** यथायथम् ॥ ४.४२॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -1348,13 +1441,13 @@ Bodies like those of ours come under the latter type. Again the bodies could be 
 42. Matter etc. become the objects, means and places of enjoyments for the Lord and the finite souls. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 भोग्यभोगोपकरणभोगस्थानानि चेशितुः ।  
 जीवस्य च प्रकृत्यादीन्युद्भवन्ति यथायथम् ॥ ४.४२॥
 
 ' भोगस्थानानि भूम्यादिभुवनान्यण्डमीदृशम् . G.
+</details>
 </details>
 
 
@@ -1365,6 +1458,8 @@ Bodies like those of ours come under the latter type. Again the bodies could be 
 **भोग-स्थानं** तु भुवनं  
 तद्-वर्तीन्य् अण्ड-जानि हि ॥ ४.४३॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -1386,6 +1481,7 @@ Bodies like those of ours come under the latter type. Again the bodies could be 
 विषयो भोग्यमक्ष्यादि भोगोपकरणं मतम् ।  
 भोगस्थानं तु भुवनं तद्वर्तीन्यण्डजानि हि ॥ ४.४३॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1394,6 +1490,8 @@ Bodies like those of ours come under the latter type. Again the bodies could be 
 कपित्थ-फलकाकारम्  
 **अण्डं** नाम निगद्यते ॥ ४.४४॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -1407,11 +1505,11 @@ Bodies like those of ours come under the latter type. Again the bodies could be 
 44. The material world is thus envolved out of the five-fold elements. Anda is in the form of wood- apple (Kapittha). 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 एवं पञ्चीकृतैर्भूतैरारब्धं प्राकृतं भवेत् ।  
 कपित्थफलकाकारमण्डं नाम निगद्यते ॥ ४.४४॥
+</details>
 </details>
 
 
@@ -1422,6 +1520,8 @@ Bodies like those of ours come under the latter type. Again the bodies could be 
 **प्लक्ष-द्वीपं** ततो ऽपीक्षु-  
 समुद्रेण प्रवेष्टितम् ॥ ४.४५॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -1440,6 +1540,7 @@ Bodies like those of ours come under the latter type. Again the bodies could be 
 जम्बूद्वीपमिदं सर्वं लवणोदधिनावृतम् ।  
 प्लक्षद्वीपं ततोऽपीक्षुसमुद्रेण प्रवेष्टितम् ॥ ४.४५॥
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1449,6 +1550,8 @@ Bodies like those of ours come under the latter type. Again the bodies could be 
 **कुश-द्वीपं** ततः सर्पिः-  
 समुद्रेण प्रवेष्टितम् ॥ ४.४६॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -1462,11 +1565,11 @@ Bodies like those of ours come under the latter type. Again the bodies could be 
 46. Then there is S'almalidvipa with the sea of wine. Then there is Kusadvipa with the sea of clarified butter.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 ततस्तु शाल्मलिद्वीपं सुरासागरवेष्टितम् ।  
 कुशद्वीपं ततः सर्पिः समुद्रेण प्रवेष्टितम् ॥ ४.४६॥
+</details>
 </details>
 
 
@@ -1477,6 +1580,8 @@ Bodies like those of ours come under the latter type. Again the bodies could be 
 **शाक-द्वीपं** ततः क्षीर-  
 समुद्रेण प्रवेष्टितम् ॥ ४.४७॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -1493,6 +1598,7 @@ Bodies like those of ours come under the latter type. Again the bodies could be 
 क्रौञ्चद्वीपं ततः पश्चाद्दध्यर्णवसमावृतम् ।  
 शाकद्वीपं ततः क्षीरसमुद्रेण प्रवेष्टितम् ॥ ४.४७॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1501,6 +1607,8 @@ Bodies like those of ours come under the latter type. Again the bodies could be 
 सर्वम् एतद् **+हैमभूम्या**  
 ततो **वलय-पर्वतः** ॥ ४.४८॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -1514,11 +1622,11 @@ Bodies like those of ours come under the latter type. Again the bodies could be 
 48. Then there is Puşkaradvipa encircled by the sea of fresh water. All these are encircled by the golden land. Then there is a circle-shaped mountain. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 पुष्करद्वीपमभितः शुद्धाम्बुधिसमावृतम् ।  
 सर्वमेतद्धैमभूम्या ततो वलयपर्वतः ॥ ४.४८॥
+</details>
 </details>
 
 
@@ -1531,6 +1639,8 @@ Bodies like those of ours come under the latter type. Again the bodies could be 
 ततो **ऽण्डम्** एकम् एवं  
 स्याद् भूमेर् ऊर्ध्वम् अधोऽपि च ॥ ४.४९॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -1551,6 +1661,7 @@ Bodies like those of ours come under the latter type. Again the bodies could be 
 अन्धकारावृतः सोऽपि सोऽपि गर्भोदकेन च ।  
 ततोऽण्डमेकमेवं स्याद्भूमेरूर्ध्वमधोऽपि च ॥ ४.४९॥
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1560,6 +1671,8 @@ Bodies like those of ours come under the latter type. Again the bodies could be 
 जल-बुद्बुद-कल्पानि  
 पुराणोक्तान्य् अनुक्रमात् ॥ ४.५०॥+++(5)+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -1574,11 +1687,11 @@ Bodies like those of ours come under the latter type. Again the bodies could be 
 50. Endless (countless) are the Andas of the Great Hari. They are like bubbles of water. They have been enumerated in the order in the Purāņas.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 अण्डान्येतादृशानि स्युरनन्तानि महाहरेः ।  
 जलबुद्बुदकल्पानि पुराणोक्तान्यनुक्रमात् ॥ ४.५०॥
+</details>
 </details>
 
 

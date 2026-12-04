@@ -1,6 +1,8 @@
 +++
 title = "२२-२९ शरणम् प्रपद्ये"
 +++
+<details><summary>सर्वा अवतारिकाः</summary>
+
 <details><summary>वेङ्कतनाथार्यः - सङ्गतिः</summary>
 
 एवं प्राप्यस्य शरण्यस्य  
@@ -8,6 +10,7 @@ title = "२२-२९ शरणम् प्रपद्ये"
 तद्-विश्लेषम् **अ-सहमानस्**  
 तस्मिन्न् एव स्वरूपानुरूप-पुरुषार्थ-विरोधि-निवृत्त्य्-अर्थं  
 स्वाधिकारोचितां **प्रपत्तिं विशदं प्रयुङ्क्ते** –
+</details>
 </details>
 
 
@@ -53,8 +56,6 @@ Before leaving this verse of Yamuna, we may refer also to verse 22 of Kulasekhar
 
 It may be added that this sloka of Yamuna is recited, as a matter of convention, by the Sri Vaishnavaites, when they go to a temple for the worship of the Lord.
 </details>
-</details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -76,9 +77,12 @@ It may be added that this sloka of Yamuna is recited, as a matter of convention,
 
 अत्र प्रपद्य इति वर्तमानव्यपदेशश्च “बर्हिर्देवसदनं दामि” इत्यादिवदनुष्ठानकालाभिप्रायः ॥ २२ ॥
 </details>
+</details>
 
 ## कार्पण्यम्
 ### पापानि
+<details><summary>सर्वा अवतारिकाः</summary>
+
 <details><summary>वेङ्कतनाथार्यः - सङ्गतिः</summary>
 
 अथ सप्त श्लोकाः प्रस्तुतोपाय-प्रयोग-स्थिरी-करणार्थाः ।  
@@ -100,6 +104,7 @@ It may be added that this sloka of Yamuna is recited, as a matter of convention,
 किं तदर्थं प्रपत्त्या  
 
 इत्यत्र स्वस्याकिञ्चनत्वमेव स्थिरीकरोति –
+</details>
 </details>
 
 
@@ -143,8 +148,6 @@ This concept of helplessly standing before the Lord as He is the only refuge is 
 
 We may refer in this connection to Sloka 29 in the Daya Satakam of Vedanta Desika. While Yamuna says that he has com41 mitted sinful deeds thousands of times and that there is no sinful deed that he has not committed, Desika says "O Daya, when the foremost among sinners is present here, how are You able to survive on the limited sins of others, which will not be sufficient to fill your stomach"? 
 </details>
-</details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -160,12 +163,16 @@ We may refer in this connection to Sloka 29 in the Daya Satakam of Vedanta Desik
 
 एवं पूर्वश्लोके सपरिकरोपायान्तराभाव उक्तः । अत्र तु तन्निदानमपायबाहुल्यमनुसंहितम् । शरण्येत्युक्तं मुकुन्देत्यनेन स्थापितम् । तदिह दुर्विषहसंसारनिवर्तनोपायनैराश्यजनितशोकाविष्टः शरण्यगुणाध्यवसायवानपवर्गार्थप्रपत्त्यधिकारीति दर्शितं भवति । तथा चोक्तम् – “अहं भीतोऽस्मि देवेश! संसारेऽस्मिन् भयावहे । त्राहि मां पुण्डरीकाक्ष! न जाने शरणं परम् ॥” (जितन्ते १.८) “वृथैव भवतो याता भूयसी जन्मसन्ततिः । तस्यामन्यतमं जन्म संचिन्त्य शरणं व्रज ॥” (व्यासोक्तिः), “अथ पातकभीतस्त्वं सर्वभावेन भारत! । विमुक्तान्यसमारम्भो नारायणपरो भव ॥” (विष्णुधर्मे ६६. ७२), सर्वयोग्यमनायासमप्रमादमनूपमम् । प्रणतार्तिहरं विष्णुं शरणं गन्तुमर्हसि ॥” इत्यादि ॥ २३ ॥
 </details>
+</details>
+
+<details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>वेङ्कतनाथार्यः - सङ्गतिः</summary>
 
 नन्व् अनादौ संसारे  
 संप्रति केन **विशेषेणाक्रन्द्यत**  
 इत्य(त्रा)नन्य-गतिश् शरण्येत्युभाभ्यां सूचितं रक्ष्य-रक्षकयोर् इतरेतर-लाभ-प्रतिबोधस्याद्यतनत्वम् आह –
+</details>
 </details>
 
 
@@ -205,8 +212,6 @@ In this sloka, Yamuna says that both the saviour and the saved stand benefited. 
 
 Parts of sloka 12 and Sloka 13 of Mukunda Mala may be recalled in this connection. Says Kulasekhara Alwar in the second half of the Sloka 12 "...They struggle in the perilous water of sense indulgence. They have no raft to carry them to any shelter. Lord Vishnu is the only boat which can save them when they surrender to the Lord". And again in Sloka 13: "O mind! Do not be afraid (anxious) as to how you are to cross this ocean of material existence. Devotion to the lotus eyed Lord Krishna, will surely take you to the ocean's shore".
 </details>
-</details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -218,6 +223,9 @@ Parts of sloka 12 and Sloka 13 of Mukunda Mala may be recalled in this connectio
 
 निमञ्जत इति ॥ अनादिप्रवृत्तनिमज्जनमिदानीमप्यनुपरतमित्यभिप्रायेण वर्तमाननिर्देशः । अनन्त – स्वरूपरूपगुणविभूतिभिरपरिच्छेद्य । सर्वत्र सर्वदा सन्निहिते हि त्वयि, “एष ब्रह्म प्रविष्टोऽस्मि ग्रीष्मे शीतमिव ह्रदम् । शाम्यामि परिनिर्वामि सुखमासे च सर्वदा ॥” इत्युक्तं निमज्जनं सर्वेषामनन्यशरणानां प्राप्तम् । अहं तु भवार्णवे निमज्जामि । यद्वा, अनन्तत्वं भवार्णवविशेषणम् । निवर्तकस्य तव माहात्म्यमिव निवर्तनीयः संसारोऽपि मे निरवधिरिति भावः । भवस्यार्णवत्वरूपणेन “संसारार्णवमग्नानां विषयाक्रान्तचेतसाम् । विष्णुपोतं विना नान्यत् किञ्चिदस्ति परायणम् ॥” (विष्णुधर्मे. १-५९), “संसारसागरं घोरम्” (जितंते. १.४) इत्यादिप्रमाणानि सूच्यन्ते । सनकादिवन्न तीरासन्नप्रदेशस्थोऽहमित्यभिप्रायेण अन्तश्शब्दः । इतःपूर्वमनादौ काले न लब्ध इति निर्वेदाभिप्रायेणाद्यतनलाभसन्तोषाभिप्रायेण वा चिरायेत्युक्तम् । मे – कर्मणः प्रवाहैरितःपूर्वमुत्तारोपायानभिज्ञस्य मम । “मामेकं शरणं व्रज” (गीता. १८.६६) इति वादिनं त्वामुपेक्षितवतः इदानीमपि मज्जनहेतूनार्जयतः त्वयैव त्वदाश्रयणाय सङ्कल्पितस्येति भावः । अत्र मे लब्ध इति संबन्धसामान्ये षष्ठी । मे कूलमिवेति वाऽन्वयः । अर्णवान्तर्निमज्जतः कूलमिवेत्याश्चर्यपरम् । अनन्तत्वात् तत्राप्यसौ सन्निहित इति शरण्यसौलभ्यव्यञ्जनं च । लब्धोऽसि – उपायतया लब्धव्यशेषं नास्ति, न च लब्धस्य प्रच्युतिरिति भावः । न केवलं ममैव लाभः; किन्तु त्वयाऽपि लब्धं सर्वसमत्वसंरक्षणाय सदाचार्यवीक्षणादिव्याजविशेषापेक्षिणा तत्संपत्तिसन्तुष्टेनेति तात्पर्यम् । अत्र भगवन् इति संबुद्ध्या तस्यैकस्यैव सर्वहितवेदित्वं तन्निष्पादनशक्त्यादिकं च व्यज्यते । ज्ञानबलादिपूर्णस्य तव पुनरयं महोदयलाभः । ततश्च त्वमेव वेत्सि त्वयाऽपि दुरपह्नवमिति च । इदानीम् – नाथमुनिप्रभृतिसद्गुरुसमीक्षणदशायामित्यर्थः । अयं चापर्यनुयोज्यानादिसामग्रीप्रवाहानुगुण्येन त्वयैव सङ्कल्पितः काल इत्याकूतम् । एकवचनान्तानुत्तमादिशब्दैर्दयापात्रस्य निस्समाभ्यधिकत्वं सूच्यते । समसद्भावेऽप्यधिकनिषेधमात्रं वा विवक्षितम् । पात्रं विषयः । वाङ्मनसापरिच्छेद्यानन्तापराधिनमात्मानमिदमिति साभिनयं निर्दिशति । एतत्परित्यागे कस्मिन् विषये तव दयादिगुणजातं चरितार्थं स्यात्, न ह्यतोऽधिकः कृपाविषयोऽस्ति । “अपि कश्चिन्मुमुक्षुः स्यात्” इति हि त्वत्कृपा जगज्जनयति । अतस्त्वत्प्रपत्तेरन्यन्न मे कर्तव्यमस्ति । आक्रन्दनमप्येतत् अरतिमात्रकृतम् । तव तु स्वीकृतभरस्य “मोक्षयिष्यामि” (गीता. १८.६६) इति स्वेनैवोक्तं कर्तव्यमवशिष्यत इति भावः ॥ २४ ॥
 </details>
+</details>
+
+<details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>वेङ्कतनाथार्यः - सङ्गतिः</summary>
 
@@ -247,6 +255,7 @@ Parts of sloka 12 and Sloka 13 of Mukunda Mala may be recalled in this connectio
 अतस्स्वकर्मविपाकः क्षन्तव्यः, किं क्रन्दितेन? 
 
 इत्यत आह –
+</details>
 </details>
 
 
@@ -288,8 +297,6 @@ Alavandar says that he is accustomed to experiencing miseries, as miseries were 
 
 Alavandar submits that if the Lord does not save him, he who has sought the Lord's protection after surrendering to him, it is the reputation of the Lord that will suffer. He says that he would not suffer because being made to experience some more miseries would be a normal experience for him! 
 </details>
-</details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -303,8 +310,11 @@ Alavandar submits that if the Lord does not save him, he who has sought the Lord
 
 त्वदग्रे अपारकारुण्यस्य सर्वत्र सन्निहितस्य सर्वस्वामिनः सर्वशक्तेः तव सन्निधौ । शरणागतानामिति बहुवचनमन्येष्वपि प्रपन्नेष्वयमेव न्याय इति द्योतनार्थम् । मत्परिभवस्त्वदेकान्तिनां सर्वेषां चित्तक्षोभहेतुरिति वाऽभिप्रेतम् । पराभवः कर्मभिः कामक्रोधादिभिरिन्द्रियैर्विषयैश्च घोरैः त्वद्विमुखीकरणम् । नाथेति संबुद्ध्या भगवतो भरस्वीकारयोग्यत्वं, स्वस्य सनाथत्वेन निर्भरत्वं च व्यनक्ति । उक्तं हि युधिष्ठिरकार्यार्थं बलभद्रं प्रति सात्यकिना – “ये नाथवन्तो हि भवन्ति लोके ते नात्मकर्माणि समारभन्ते । कार्येषु तेषां प्रभवन्ति नाथाश्शैब्यादयो राम! यथा ययातेः ॥” (भार. आर. ९६. २) इति । भगवच्छास्त्रे च “प्रपन्नश्चातको यद्वत्प्रपत्तव्यः कपोतवत् । रक्ष्यरक्षकयोरेतल्लक्ष्यं लक्षणमेतयोः ॥” इति । स्वतन्त्रस्याकर्मवश्यस्य मे शरणागतपरित्यागेऽपि को दोष इत्यत्राह – न तेऽनुरूप इति । ते “स्थिते मनसि (वराहचरमश्लोकः), “सकृदेव (रामा. यु. १८.३३), “सर्वधर्मान्” (गीता. १८. ६६) इत्यादिवादिनः । नानुरूपः न च तद्युक्तम् । “रामो द्विर्नाभिभाषते” (रामा. अयो. १८. ३०), “अनृतं नोक्तपूर्वं मे न च वक्ष्ये कदाचन” (रामा.) इत्यादिस्ववचनविरोधप्रसङ्गात् । ततश्च “तस्य नाम महद्यशः” (तै. ना. १.१.२) इति श्रुतिसिद्धवैपरीत्यं स्यात् । अतो मया सहजदुःखभाजनेन सर्वमपि दुःखं सोढुं शक्यम् । त्वया तु नित्यनिरवद्येन दोषप्रसङ्गो न सोढव्य इत्यनिष्टलाभस्ते मत्तोऽप्यतिरिच्यते । मम च स्वाम्यवद्यप्रसङ्गोऽनिष्टतमः । तस्मान्मद्रक्षणेन द्वयोरनिष्टपरिहारस्त्वयैव कार्य इति भावः । तदिदं व्याजमात्रेण स्वार्थं “रक्षिष्यतीति विश्वास”दार्ढ्यव्यञ्जनपरम् । शेषभूतस्य स्वलाभकथनं स्वार्थप्रार्थनं चायुक्तमिति शङ्का च प्रधानभूतपरलाभोक्त्या परावद्यप्रसङ्गपरिहारप्राधान्येन च निरस्ता ॥ २५ ॥
 </details>
+</details>
 
 ## आकर्षकता
+
+<details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>वेङ्कतनाथार्यः - सङ्गतिः</summary>
 
@@ -329,6 +339,7 @@ Alavandar submits that if the Lord does not save him, he who has sought the Lord
 इति भगवतोऽभिप्रायम् **आशङ्क्य**  
 पूर्वोक्तम् अनन्योपायत्वम् अनन्य-प्रयोजनत्वं चानन्तर-श्लोक-द्वयेन **प्रपञ्चयिष्यन्**  
 स्वस्य भगवत्-पद-प्राप्तौ विलम्बाक्षमत्वं **विज्ञापयति** –
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -359,8 +370,6 @@ ruShaa nirasto.api shishuH stanandhayo na jaatu maatushcharaNau jihaasati Swamy 
 
 This sloka continues from the previous one. In sloka 25, Alavandar had said that if the Lord does not protect, it is the reputation of the Lord that would suffer. Alavandar now has a doubt. Since the Lord is secure about His reputation and since he (Alavandar) had made a confession of his sins, the Lord may refuse to accept him because of his transgressions. He may push him away. Alavandar brings in the simile of the baby clinging to the mother and says that he cannot be pushed away. Alavandar says that he would not give up clinging to the feet of the Lord, even if the Lord wishes to push him away.
 </details>
-</details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -374,6 +383,9 @@ This sloka continues from the previous one. In sloka 25, Alavandar had said that
 
 उक्तमर्थं सर्वलोकसंमतार्थान्तरनिदर्शनेन स्थापयति – रुषेति । अपिशब्द इह स्वतो निरासानर्हत्वं स्तनदंशनादिजनितक्रोधलेशवशात् कदाचित् तत्संभवं च द्योतयति । शिशुः स्तनन्धय इति पदाभ्यां स्वरक्षणे स्वयमसमर्थस्य बालस्य तदेकरक्ष्यत्वं तदेकाधीनजीवनत्वं च सूच्यते । जातु – क्रोधदशायां प्रसाददशायां चेति भावः। मातुरित्यनेन सर्वदोषप्रसहनानुगुणवात्सल्यं व्यज्यते । चरणौ इत्यत्र निरासाय विनियुक्तावपीति काक्वा ग्राह्यम् । हातुमिच्छाऽपि न संभवति, किमुत हानमित्यभिप्रायेण सन्प्रयोगः ॥ २६ ॥
 </details>
+</details>
+
+<details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>वेङ्कतनाथार्यः - सङ्गतिः</summary>
 
@@ -385,6 +397,7 @@ This sloka continues from the previous one. In sloka 25, Alavandar had said that
 पश्चान् मोक्षम् अपि दास्यामि 
 
 इति भगवतोऽभिप्रायमुत्प्रेक्ष्य, विलम्बाक्षमः प्राप्यतया हातुमशक्यत्वं विवृणोति –
+</details>
 </details>
 
 
@@ -424,8 +437,6 @@ In the previous sloka, Yamuna had said that even if the Lord were to push him aw
 
 It is the seeking of or clinging to the feet which is important. Kulasekhara Alwar puts this across, forcefully, in Sloka 25 of Mukunda Mala. "All glories to Lord Narayana!. Without remembrance of His lotus feet, recitation of the scriptures is a cry in wilderness, regular observance of the severe vows enjoined in the Vedas is only a way to lose weight, discharge of prescribed pious duties amounts to mere pouring of oblations onto the ashes and bathing at various sites is no better than an elephant's bath." 
 </details>
-</details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -439,8 +450,11 @@ It is the seeking of or clinging to the feet which is important. Kulasekhara Alw
 
 उक्तमर्थं निदर्शनेन द्रढयति – स्थितेऽरविन्द इति । भोक्तॄणामक्लेशेन भोग्यतमतयोपस्थितवतीत्यभिप्रेतम् । अरविन्दशब्द इह सुरभित्वसुखस्पर्शत्वादिव्यञ्जकः । प्रथमविकसितावस्थामभिप्रेत्याह – मकरन्दनिर्भर इति । मधुव्रतशब्देन तदेकजीवनत्वम्, तत्रापि सारतमग्राहित्वं च व्यज्यते । स्वाभिमतविपरीतैरुपच्छन्दनोपदेशतर्जनादिभिर्दुर्निवारत्वं सूचयितुं तिर्यग्दृष्टान्त उक्तः । इक्षुरकं – कण्टकावृतमस्थिरात्यल्परसं भ्रमरस्पर्शमात्रेऽपि म्लानतामश्नुवानं देवार्चनाद्यनर्हं निर्गन्धं किमपि क्षुद्रपुष्पम् । तन्न वीक्षते अत्यासन्नमपि मकरन्दलिप्सया नाद्रियते । तदुपसदनं तु दूरतो निरस्तमिति भावः ॥ २७ ॥
 </details>
+</details>
 
 ## उपायलाघवेऽपि महाविश्वासः
+<details><summary>सर्वा अवतारिकाः</summary>
+
 <details><summary>वेङ्कतनाथार्यः - सङ्गतिः</summary>
 
 > अथ गुरुतरोपाय-साध्यं पुरुषार्थं लघुतरेणोपायेन कथं लप्स्यसे?  
@@ -449,6 +463,7 @@ It is the seeking of or clinging to the feet which is important. Kulasekhara Alw
 त्वद्-अङ्घ्रिम् इत्य्-आदिश्लोक-द्वयेन निदर्शयन्न्  
 आश्रयण-सौकर्याद् अपि हातुम् अशक्यत्वम् एव स्थापयति ।  
 तत्र प्रथमेन लघुतरकायिक-व्यापार-विशेष-प्रभाव उच्यते –
+</details>
 </details>
 
 
@@ -490,8 +505,6 @@ The word "Anjali" can be interpreted as "am" and "jalayati", meaning what makes 
 
 We may recall in this context, sloka 20 of Mukunda Mala. Says Kulasekhara Alwar, "O lotus-eyed Lord, may our lives be enriched constantly in this manner, palms of our hands reverently brought together in prayer for your Grace and protection. Our heads bowed down and our bodies thrilled by the fervour of devotion, indicated by the hair standing on end, our voice choked with feelings of deep devotion, our eyes swimming in tears of joy as a result of the delight of the nectar of meditation on your lotus feet". The Anjali tersely referred to by Yamuna is elaborated upon by Kulasekhara.
 </details>
-</details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -517,6 +530,9 @@ We may recall in this context, sloka 20 of Mukunda Mala. Says Kulasekhara Alwar,
 
 तदयमञ्जलिर्भक्तिवत् प्रपत्तिवच्च प्रयोजनान्तरपराणां यथार्हं तत्तदभिमतसाधनं स्यात् । अनन्यप्रयोजनानां तूक्तेनैव प्रकारेणापवर्गपर्यवसायीति ॥ २८ ॥
 </details>
+</details>
+
+<details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>वेङ्कतनाथार्यः - सङ्गतिः</summary>
 
@@ -530,6 +546,7 @@ We may recall in this context, sloka 20 of Mukunda Mala. Says Kulasekhara Alwar,
 इत्य्-उक्त-कोसल--जनपद--पादप--न्यायेनानुराग-लेश-मात्रेणापि  
 शरण्य-चित्त-रञ्जनेन  
 प्राप्त-काले परमपुरुषार्थसिद्धिः स्याद् इत्याह –
+</details>
 </details>
 
 
@@ -567,9 +584,6 @@ Just a drop from the nectar-ocean of love to Your feet immediately extinguishes 
 
 One may, with advantage, refer to Sloka 23 of Mukunda mala. Says Kulasekhara, "The holy formula of Sri Krishna is an unparalleled mantra to cut off everything hostile to one's good. It is the sum total of the mantras consisting of the sacred Upanishadic statements. It is the mantra which rescues one from "samsara". It is the mantra that expels the accumulated darkness. It is the only mantra for the attainment of complete Lordship (freedom and mastery). It is the mantra that completely delivers those who are bitten by the snake of addiction to passions. O my tongue, always chant this mantra so that you may attain the fruition of your life." 
 </details>
-</details>
-
-
 
 <details><summary>मूलम्</summary>
 
@@ -580,4 +594,5 @@ One may, with advantage, refer to Sloka 23 of Mukunda mala. Says Kulasekhara, "T
 <details><summary>वेङ्कटनाथार्यः</summary>
 
 उदीर्णेति ॥ उदीर्णः नित्यमप्यात्मानमसत्कल्पं कर्तुमनुपरमेण जाज्वल्यमान इत्यर्थः । संसारः कर्मिणः पुरुषस्य पूर्वपूर्वदेहप्रहाणेनोत्तरोत्तरदेहैरेकीकृत्याविच्छिन्नसंसरणरूपावस्थाप्रवाहः । दवाग्नित्वरूपणेन तापत्रयप्रचुरतया दुस्सहतमत्वम् अन्यैरनुपशमनीयत्वं च व्यज्यते । आर्तिपौष्कल्यवतां प्रपन्नानामविलम्बेन सर्वानिष्टप्रशमनमभिप्रेत्याह – क्षणेन निर्वाप्येति । न केवलमनिष्टप्रशमनमात्रमित्याह – परां च निर्वृतिं प्रयच्छतीति । निर्वृतिः – सुखम् । अत्र संभवन्त्या निर्वृतेः मुक्तानुभवसाम्यम्, मुक्तिदशायां परिपूर्णानुभवरूपत्वं चाभिप्रेत्य परामिति विशेषितम् । त्वच्छब्देन – “एष ह्येवानन्दयाति” (तै. अैन), “रसँ ह्येवायं लब्ध्वाऽऽनन्दी भवति” (आनन्द.) इत्याम्नातमाकारद्वयमभिप्रैति । सूत्रितं च – “तद्धेतुव्यपदेशाच्च” (ब्र. सू.), “अस्मिन्नस्य च तद्योगं शास्ति” (ब्र. सू. १-१-२०) इति । चरणस्यारुणाम्बुजत्वरूपणेन विग्रहस्य श्यामतया परभागशोभा व्यज्यते । अन्योन्यसन्निकर्षजनितशोभयाऽप्यनुरागातिशयहेतुत्वमभिप्रेत्य द्वयोपादानम् । अनुरागः “नाथ! योनिसहस्रेषु या प्रीतिरविवेकिनाम्” इत्यादिनिदर्शिता विषयस्वभावनिबन्धना निरतिशयप्रीतिः । अमृतसिन्धुत्वरूपणेन सञ्जीवनत्वं स्वयंप्रयोजनत्वमक्षय्यत्वं च व्यज्यते । भाग्यविशेषवशात् भगवति निरुपाधिकभोग्यताविर्भावेन स्वयंप्रयोजनभक्तिलेशोऽपि परमभक्तिदशां प्राप्य नित्यकैङ्कर्यपर्यन्तः स्यादित्यभिप्रायेण शीकरशब्दः ॥ २९ ॥
+</details>
 </details>

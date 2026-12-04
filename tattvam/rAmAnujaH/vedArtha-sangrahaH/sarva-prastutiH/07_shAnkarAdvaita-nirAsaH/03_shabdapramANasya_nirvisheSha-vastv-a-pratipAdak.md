@@ -11,6 +11,8 @@ title = "०३ शब्दप्रमाणस्य निर्विशे
 न निर्विशेष-वस्तुनि शब्दः प्रमाणम् । 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>नीलमेघः</summary>
 
 [[६२]]  
@@ -79,10 +81,10 @@ title = "०३ शब्दप्रमाणस्य निर्विशे
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 अपि चार्थभेदतत्संसर्गविशेषबोधनकृतपदवाक्यस्वरूपतालब्धप्रमाणभावस्य शब्दस्य निर्विशेषवस्तुबोधनासामर्थ्यान् न निर्विशेषवस्तुनि शब्दः प्रमाणम् । 
+</details>
 </details>
 
 
@@ -92,6 +94,8 @@ title = "०३ शब्दप्रमाणस्य निर्विशे
 केनचिद् विशेषेण विशिष्टतया ऽवगतस्य वस्तुनो  
 वस्त्व्-अन्तर-गत--विशेष-निषेध-परतया बोधकाः । 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः</summary>
 
@@ -157,11 +161,10 @@ title = "०३ शब्दप्रमाणस्य निर्विशे
 Words like 'without particularities' signify an object understood as qualified by some (attribute) or particularity as being without particularities understood as existing in other objects. 
 </details>
 
-
-
 <details><summary>मूलम्</summary>
 
 निर्विशेष इत्यादिशब्दास् तु केनचिद् विशेषेण विशिष्टतयावगतस्य वस्तुनो वस्त्वन्तरगतविशेषनिषेधपरतया बोधकाः । 
+</details>
 </details>
 
 
@@ -173,6 +176,8 @@ Words like 'without particularities' signify an object understood as qualified b
 - अनेक-पदार्थ-संसर्ग-बोधकत्वाच् च वाक्यस्य ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>rAjagopAla</summary>
 
 Otherwise, they can signify nothing.  
@@ -183,10 +188,10 @@ as they signify the connection existing among more words than one.
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 इतरथा तेषामप्यनवबोधकत्वमेव  
 प्रकृतिप्रत्ययरूपेण पदस्यैवानेकविशेषगर्भत्वादनेकपदार्थसंसर्गबोधकत्वाच्च वाक्यस्य ।
+</details>
 </details>
 

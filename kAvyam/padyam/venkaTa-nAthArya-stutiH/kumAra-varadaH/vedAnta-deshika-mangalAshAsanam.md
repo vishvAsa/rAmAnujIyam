@@ -16,12 +16,15 @@ unicode_script = "devanagari"
 वरदायम् अहं भजे ॥ 0
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मूलम्</summary>
 
 श्रीमल्-लक्ष्मण-योगीन्द्र-  
 सिद्धान्त-विजय-ध्वजम्।  
 विश्वामित्र-कुलोद्भूतं  
 वरदायम् अहं भजे ॥ 0
+</details>
 </details>
 
 
@@ -35,10 +38,13 @@ unicode_script = "devanagari"
 वेङ्कटेशाय मङ्गलम् ॥ 1
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मूलम्</summary>
 
 सर्वतन्त्र स्वतन्त्राय सिंहाय कविवादिनाम्।  
 वेदान्ताचार्यवर्याय वेङ्कटेशाय मङ्गलम् ॥ 1
+</details>
 </details>
 
 
@@ -50,10 +56,13 @@ unicode_script = "devanagari"
 वेङ्कटेशाय मङ्गलम् ॥ 2
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मूलम्</summary>
 
 नभस्यमासि श्रोणायामवतीर्णाय सूरये।  
 विश्वामित्रान्वयायास्तु वेङ्कटेशाय मङ्गलम् ॥ 2
+</details>
 </details>
 
 
@@ -65,10 +74,13 @@ unicode_script = "devanagari"
 अम्बायास् तस्य मङ्गलम् ॥ 3
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मूलम्</summary>
 
 पिता यस्यानन्तसूरिःपुण्डरीकाक्ष यज्वनः।  
 पौत्रो यस्तनयस्तोतारम्बायास्तस्य मङ्गलम् ॥ 3
+</details>
 </details>
 
 
@@ -79,6 +91,8 @@ unicode_script = "devanagari"
 यतीन्द्रांशोऽथवेत्य् एवं  
 वितर्क्यायास् तु मङ्गलम्॥ 4
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -95,6 +109,7 @@ unicode_script = "devanagari"
 यदि च वेङ्कटेशावतार एव,  
 तथाप्य् आवेशावतारो नेति न सिध्यति।
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -105,10 +120,13 @@ unicode_script = "devanagari"
 इत्य् उक्तायास्तु मङ्गलम् ॥ 5
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मूलम्</summary>
 
 श्रीभाष्यकारः पन्थानमात्मना दर्शितं पुनः।  
 उद्धर्तुमागतो नूनमित्युक्तायास्तु मङ्गलम् ॥ 5
+</details>
 </details>
 
 
@@ -120,10 +138,13 @@ unicode_script = "devanagari"
 तस्मै योग्याय मङ्गलम् ॥ 6
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मूलम्</summary>
 
 यो बाल्ये वरदार्यस्य प्राचार्यस्य परां दयाम् ।  
 अवाप्य वृद्धिं गमितस्तस्मै योग्याय मङ्गलम् ॥ 6
+</details>
 </details>
 
 
@@ -135,10 +156,13 @@ unicode_script = "devanagari"
 तस्मै प्राज्ञाय मङ्गलम्॥ 7
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मूलम्</summary>
 
 रामानुजार्यादात्रेयान्मातुलात् सकलाः कलाः।  
 अवाप विंशत्यब्दे यस्तस्मै प्राज्ञाय मङ्गलम्॥ 7
+</details>
 </details>
 
 
@@ -150,10 +174,13 @@ unicode_script = "devanagari"
 तस्मै श्रेष्ठाय मङ्गलम्॥ 8
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मूलम्</summary>
 
 श्रुतप्रकाशिका भूमौ येनादौ परिरक्षिता।  
 प्रवर्तिता च पात्रेषु तस्मै श्रेष्ठाय मङ्गलम्॥ 8
+</details>
 </details>
 
 
@@ -165,10 +192,13 @@ unicode_script = "devanagari"
 तस्मै सेव्याय मङ्गलम् ॥ 9
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मूलम्</summary>
 
 सांस्कृतीभिर्द्रामिडीभिर्बह्वीभिः कृतिभिर्जनान्।  
 यस्समुज्जीवयामास तस्मै सेव्याय मङ्गलम् ॥ 9
+</details>
 </details>
 
 
@@ -180,10 +210,13 @@ unicode_script = "devanagari"
 तस्मै भव्याय मङ्गलम् ॥ 10
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मूलम्</summary>
 
 यः ख्याति लाभ पूजासु विमुखो वैष्णवे जने।  
 क्रयणीयदशां प्राप्तस्तस्मै भव्याय मङ्गलम् ॥ 10
+</details>
 </details>
 
 
@@ -195,10 +228,13 @@ unicode_script = "devanagari"
 मम नाथाय मङ्गलम् ॥ 11
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मूलम्</summary>
 
 यस्मादेव मया सर्व शास्त्रमग्राहि नान्यतः।  
 तस्मै वेङ्कटनाथाय मम नाथाय मङ्गलम् ॥ 11
+</details>
 </details>
 
 
@@ -210,10 +246,13 @@ unicode_script = "devanagari"
 वेङ्कटेशाय मङ्गलम् ॥ 12
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मूलम्</summary>
 
 पित्रे ब्रह्मोपदेष्ट्रे मे गुरवे दैवताय च।  
 प्राप्याय प्रापकायास्तु वेङ्कटेशाय मङ्गलम् ॥ 12
+</details>
 </details>
 
 
@@ -225,10 +264,13 @@ unicode_script = "devanagari"
 भवेन् मङ्गल-भाजनम्॥ 13
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मूलम्</summary>
 
 यः कृतं वरदार्येण वेदान्ताचार्य मङ्गलम्।  
 आशास्तेऽनुदिनं सोऽपि भवेन्मङ्गळ भाजनम्॥ 13
+</details>
 </details>
 
 

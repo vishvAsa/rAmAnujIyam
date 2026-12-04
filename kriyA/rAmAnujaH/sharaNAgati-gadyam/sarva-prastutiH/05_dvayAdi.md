@@ -9,6 +9,8 @@ title = "०५ द्वयादि"
 अनन्य-शरणः त्वत्-पाद+अरविन्द-युगलं **शरणम् अहम् प्रपद्ये** ! ॥ ५ ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>सुदर्शन-भट्टः</summary>
 
 त्वं हि अगतीनां गतिरित्याह **अशरण्य** इति ।  
@@ -71,7 +73,6 @@ Prapadye I surrender. Upto this the first portion of Dvaya Mantra has been expou
 
 </details>
 
-
 <details><summary>वेङ्कट-नाथः</summary>
 
 उत्तरखण्डस्थापेक्षया पूर्वं **श्रीमन् !** इत्याद्युक्तम्, इह तु पूर्वखण्डस्थापेक्षया उक्तैस्स्वभावैः फलितमाह - **अशरण्यशरण्य** इति । स्मर्यते हि 'अगतीनां गतिर्भवान्' (वि.ध. ४-४९) इति । अत एव अनालोचितेत्यादिना न पुनरुक्तिः । तत्र हि तारतम्यानादरे तात्पर्यम् । एतत्सर्वं व्याख्येयविवक्षित प्राप्यप्रापकाकारप्रपञ्चनम् ।
@@ -92,14 +93,12 @@ Prapadye I surrender. Upto this the first portion of Dvaya Mantra has been expou
 
 </details>
 
-
 <details><summary>भाष्य उत्तमूर्-वीरराघव-शिष्यः (en)</summary>
 
 the refuge of the Helpless, the one and the only Refuge (with no others to go for Help)
 
 (12) I seek Thy protection and surrender Myself unto Thine Lotus Feet. (Saranaagati) 
 </details>
-
 
 <details><summary>FX Clooney</summary>
 
@@ -116,11 +115,14 @@ And I, who have no other refuge, surrender at Your lotus feet. (5)
 
 द्वयमन्त्रेण भगवच्छरणागतिः भगवत्प्राप्तिविरोधिदूरीकरणम्, भगवत्प्रसादनं च
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 [अत्र द्वयम् ॥]
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>भाष्य उत्तमूर्-वीरराघव-शिष्यः (en)</summary>
 
@@ -129,7 +131,6 @@ Athra Dvayam :- (So far, Dvaya Mantra has been expounded).
 The explanation of this sentence with Mantra.
 </details>
 
-
 <details><summary>FX Clooney</summary>
 
 Here the dvayam, 
@@ -137,10 +138,10 @@ Here the dvayam,
 (That is, here one recites the dvaya-mantra, the quintessential mantra of surrender or taking refuge.)
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 [अत्र द्वयम् ॥]
+</details>
 </details>
 
 
@@ -151,6 +152,8 @@ Here the dvayam,
 रत्नानि धन-धान्यानि  
 क्षेत्राणि च गृहाणि च +++(भगवद्-आराधनेतर-दृष्ट्या)+++ …॥ ६ ॥  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>सुदर्शन-भट्टः</summary>
 
@@ -226,6 +229,7 @@ The second half of the Sloka mentions other things such as Ratna, etc., as they 
 
 "पितरं मातरं दारान् पुत्रान् बन्धून् सखीन् गुरून् । रत्नानि धनधान्यानि क्षेत्राणि च गृहाणि च ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -234,6 +238,8 @@ The second half of the Sloka mentions other things such as Ratna, etc., as they 
 लोक-विक्रान्त-चरणौ  
 **शरणं ते ऽव्रजं** विभो ॥ ७ ॥  (विह.सं. - जि.स्तो.)
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>सुदर्शन-भट्टः</summary>
 
@@ -344,11 +350,11 @@ Then the word "Saranam" is expounded in the next Sloka.
 and actions relating to them, as well as Kaivalya I prostrate at Thine feet which bestrode the Three worlds.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 सर्वधर्मांश्च संत्यज्य सर्वकामांश्च साक्षरान् ।  
 लोकविक्रान्तचरणौ शरणं तेऽव्रजं विभो! ॥
+</details>
 </details>
 
 
@@ -359,6 +365,8 @@ and actions relating to them, as well as Kaivalya I prostrate at Thine feet whic
 त्वम्+एव विद्या द्रविणम् त्वम् एव  
 **त्वम् एव सर्वम्** मम देव-देव ॥ ८ ॥  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>सुदर्शन-भट्टः</summary>
 
@@ -432,10 +440,10 @@ Bhagavaan is the real father and relation in the matter of protection, etc., and
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 त्वमेव माता च पिता त्वमेव त्वमेव बन्धुश्च गुरुस्त्वमेव । त्वमेव विद्या द्रविणं त्वमेव त्वमेव सर्वं मम देवदेव ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -445,6 +453,8 @@ Bhagavaan is the real father and relation in the matter of protection, etc., and
 **न त्वत्-समो ऽस्तय्** अभ्यधिकः कुतो ऽन्यो  
 लोक-त्रये ऽपय् अप्रतिम-प्रभाव ॥ ९ ॥ (भ.गी. १९-४८)  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>सुदर्शन-भट्टः</summary>
 
@@ -493,4 +503,5 @@ Apramatima Prabhaava pictures His All Mightiness.
 <details><summary>मूलम्</summary>
 
 पिताऽसि लोकस्य चराचरस्य त्वमस्य पूज्यश्च गुरुर्गरीयान् । न त्वत्समोऽस्त्यभ्यधिकः कुतोऽन्यो लोकत्रयेऽप्यप्रतिमप्रभाव ॥
+</details>
 </details>

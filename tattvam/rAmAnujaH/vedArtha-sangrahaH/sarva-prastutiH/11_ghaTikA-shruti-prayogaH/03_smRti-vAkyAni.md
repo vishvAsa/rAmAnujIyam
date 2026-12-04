@@ -8,6 +8,8 @@ title = "०३ स्मृति-वाक्यानि"
 तद्-उपबृंहणैर् -  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>नीलमेघः</summary>
 
 केवल श्रुतियों से ही प्रकृति जीव और ईश्वर में भेद और शरीरात्मभाव सम्बन्ध प्रमाणित होता है,  
@@ -19,10 +21,10 @@ title = "०३ स्मृति-वाक्यानि"
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 इत्यादिश्रुतिशतैस् तदुपबृंहणैः 
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -30,6 +32,8 @@ title = "०३ स्मृति-वाक्यानि"
 > जगत् सर्वं शरीरं ते  
 स्थैर्यं ते वसुधा-तलम् ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः</summary>
 
@@ -47,10 +51,10 @@ title = "०३ स्मृति-वाक्यानि"
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 जगत् सर्वं शरीरं ते स्थैर्यं ते वसुधातलम् ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -60,6 +64,8 @@ title = "०३ स्मृति-वाक्यानि"
 तस्य सृज्यस्य संभूतौ   
 तत् +++(कारणं)+++ सर्वं वै हरेस् तनुः ॥ 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः</summary>
 
@@ -83,10 +89,10 @@ title = "०३ स्मृति-वाक्यानि"
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 यत् किंचित् सृज्यते येन सत्त्वजातेन वै द्विज । तस्य सृज्यस्य संभूतौ तत्सर्वं वै हरेस् तनुः ॥ 
+</details>
 </details>
 
 
@@ -95,6 +101,8 @@ title = "०३ स्मृति-वाक्यानि"
 > अहम् आत्मा गुडाकेश  
 > सर्व-भूताशय-स्थितः ॥  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः</summary>
 
@@ -116,10 +124,10 @@ title = "०३ स्मृति-वाक्यानि"
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 अहम् आत्मा गुडाकेश सर्वभूताशयस्थितः ॥ </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -127,6 +135,8 @@ title = "०३ स्मृति-वाक्यानि"
 > सर्वस्य चाहं हृदि संनिविष्टो  
 > मत्तः स्मृतिर् ज्ञानम् अपोहनं च ॥ 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः</summary>
 
@@ -144,10 +154,10 @@ title = "०३ स्मृति-वाक्यानि"
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 > सर्वस्य चाहं हृदि संनिविष्टो  
 > मत्तः स्मृतिर् ज्ञानम् अपोहनं च ॥ 
+</details>
 </details>
 

@@ -9,6 +9,8 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 "किम् इदं कार्यत्वं नामे"ति वक्तव्यम् । 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>नीलमेघः - सङ्गतिः</summary>
 
 श्रीरामानुजस्वामी जी ने  
@@ -36,6 +38,7 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 
 अपि च कार्यवाक्यार्थवादिभिः किम् इदं कार्यत्वं नामेति वक्तव्यम् । 
 </details>
+</details>
 
 ## कृत्य्-उद्देश्यत्वम् इष्टत्वम्
 
@@ -47,6 +50,8 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 +इति चेत् -  
 किम् इदं कृत्य्-उद्देश्यत्वम्? 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः - अपूर्वम्</summary>
 
@@ -129,11 +134,11 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 कृतिभावभाविता कृत्युद्देश्यता चेति चेत् -  
 किम् इदं कृत्युद्देश्यत्वम् । 
+</details>
 </details>
 
 
@@ -147,6 +152,8 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 पुरुष-व्यापार-रूपायाः कृतेः  
 को ऽयम् +++(अचेतनस्यापि प्रयत्नस्य)+++ अधिकारो नाम । 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः - उद्देश्य-निर्वचनम्</summary>
 
@@ -188,7 +195,6 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 साधन को अपना मानकर उसमें प्रवृत्त होता है ?  
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 > यदधिकृत्य कृतिर्वर्तते  
@@ -200,6 +206,7 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 कोऽयमधिकारो नाम । 
 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -210,6 +217,8 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 हन्त! तर्हीष्टत्वम् एव कृत्य्-उद्देश्यत्वम् +++(तच् च सर्ग-निभे फलेऽपि वर्तते,  
 ततो न भवद्भिर् अपूर्वाख्य-कार्य-लक्षणं वक्तुं शक्तम्)+++ । 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः - पुरुषेष्ट-फलम्</summary>
 
@@ -244,10 +253,10 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 इस प्रकार श्रीरामानुजध्वामी जी ने कार्य के साधारण धर्म कृत्युद्देश्यत्व का खण्डन किया है ।  
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 यत्प्राप्तीच्छया कृतिम् उत्पादयति पुरुषः तत् कृत्युद्देश्यत्वम् इति चेद् धन्त तर्हीष्टत्वम् एव कृत्युद्देश्यत्वम् । 
+</details>
 </details>
 
 ## पुरुष-प्रेरकत्वम् इष्टत्वे सति श्रम-साध्यता
@@ -260,6 +269,8 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 
 इति? 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः</summary>
 
@@ -284,12 +295,15 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 
 अथैवं मनुषे इष्टस्यैव रूपद्वयम् अस्ति । इच्छाविषयतया स्थितिः पुरुषप्रेरकत्वं च । तत्र प्रेरकत्वाकारः कृत्युद्देश्यत्वम् इति? 
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सो ऽयं स्व-पक्षाभिनिवेश-कारितो वृथा-श्रमः । 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः</summary>
 
@@ -316,6 +330,7 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 
 सो ऽयं स्वपक्षाभिनिवेशकारितो वृथाश्रमः । 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -323,6 +338,8 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 स्व-प्रयत्नोत्पत्तिम् अन्तरेणासिद्धिर् एव प्रेरकत्वम् -  
 तत एव प्रवृत्तेः ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः</summary>
 
@@ -335,11 +352,10 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 
 </details>
 
-
-
 <details><summary>मूलम्</summary>
 
 तथा हीच्छाविषयतया प्रतीतस्य स्वप्रयत्नोत्पत्तिम् अन्तरेणासिद्धिर् एव प्रेरकत्वम् - तत एव प्रवृत्तेः । 
+</details>
 </details>
 
 
@@ -351,6 +367,8 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 ततः प्रवर्तते पुरुष  
 इति तत्त्वविदां प्रक्रिया । 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः</summary>
 
@@ -366,10 +384,10 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 इच्छायां जातायाम् इष्टस्य स्वप्रयत्नोत्पत्तिम् अन्तरेणासिद्धिः प्रतीयते चेत् ततश् चिकीर्षा जायते ततः प्रवर्तते पुरुष इति तत्त्वविदां प्रक्रिया । 
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -377,6 +395,8 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 तस्माद् इष्टस्य कृत्य्+++(=प्रयत्न)+++-अधीनात्म-लाभत्वातिरेकि  
 कृत्य्-उद्देश्यत्वं नाम किम् अपि न दृष्यते । 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः</summary>
 
@@ -407,6 +427,7 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 
 तस्माद् इष्टस्य कृत्यधीनात्मलाभत्वातिरेकि कृत्युद्देश्यत्वं नाम किम् अपि न दृष्यते । 
 </details>
+</details>
 
 
 ## पुरुषानुकूलत्वम् = सुखत्वम्
@@ -419,6 +440,8 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 
 इति चेत् - नैवम् । 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः</summary>
 
@@ -443,11 +466,11 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 नहीं माना जा सकता । 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 अथोच्यते इष्टताहेतुश् च पुरुषानुकूलता । तत्पुरुषानुकूलत्वं कृत्युद्देश्यत्वम् 
 इति चेत् - नैवम् । 
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -455,6 +478,8 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 पुरुषानुकूलं **सुखम्** इत्य् अनर्थान्तरम् ।  
 तथा पुरुष-प्रतिकूलं **दुःख**-पर्यायम् ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः</summary>
 
@@ -468,11 +493,11 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 ये दोनों पद एक ही अर्थ के वाचक हैं ।  
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 पुरुषानुकूलं सुखम् इत्य् अनर्थान्तरम् ।  
 तथा पुरुषप्रतिकूलं दुःखपर्यायम् ।  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -480,6 +505,8 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 अतः सुख-व्यतिरिक्तस्य कस्यापि पुरुषानुकूलत्वं न संभवति ।  
 +++(अतो नापूर्वम्/ कार्यम् / कृत्युद्देशः पुरुषानुकूलम् - असुखत्वात्। )+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः</summary>
 
@@ -494,6 +521,7 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 
 अतः सुखव्यतिरिक्तस्य कस्यापि पुरुषानुकूलत्वं न संभवति । 
 </details>
+</details>
 
 ### न सुख-व्यतिरिक्तस्य पुरुषानुकूलता
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -504,6 +532,8 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 
 नैतत् । 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः</summary>
 
@@ -521,11 +551,11 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 ननु च दुःखनिवृत्तेर् अपि सुखव्यतिरिक्तायाः पुरुषानुकूलता दृष्टा । 
 नैतत् । 
+</details>
 </details>
 
 
@@ -536,6 +566,8 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 
 इति हि सुख-दुःखयोर् विवेकः । 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः</summary>
 
@@ -556,10 +588,10 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 यह सर्वमान्य सिद्धान्त है । 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 आत्मानुकूलं सुखम् आत्मप्रतिकूलं दुःखम् इति हि सुखदुःखयोर् विवेकः । 
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -568,6 +600,8 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 तत्प्रतिकूलं दुःखं **चानिष्टम्** । 
 </details>
 
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः</summary>
 
@@ -578,11 +612,11 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 तत्रात्मानुकूलं सुखम् इष्टं भवति ।  
 तत्प्रतिकूलं दुःखं चानिष्टम् । 
+</details>
 </details>
 
 
@@ -592,6 +626,8 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 तन्-निवृत्तिर् अपीष्टा भवति ।  
 तत एवेष्टतासाम्याद् +++(स्वत-)+++**अनुकूलता-भ्रमः** । 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः</summary>
 
@@ -605,7 +641,6 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 नहीं मानी जा सकती ।  
 
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -637,6 +672,7 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 इसलिये दुःखनिवृत्ति अनुकूल  
 नहीं मानी जा सकती ।  
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -646,6 +682,8 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 
 इति च तिस्रो **ऽवस्थाः** । +++(5)+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः</summary>
 
@@ -662,16 +700,18 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 तथा हि प्रकृतिसंसृष्टस्य संसारिणः पुरुषस्यानुकूलसंयोगः प्रतिकूलसंयोगः स्वरूपेणावस्थितिर् इति च तिस्रो ऽवस्थाः । 
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तत्र प्रतिकूल-संबन्ध-निवृत्तिश् चानुकूल-संबन्ध-निवृत्तिश् च **स्वरूपेणावस्थितिर्** एव +++(निद्रादौ यथा)+++। 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः</summary>
 
@@ -714,10 +754,10 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 तत्र प्रतिकूलसंबन्धनिवृत्तिश् चानुकूलसंबन्धनिवृत्तिश् च स्वरूपेणावस्थितिर् एव । 
+</details>
 </details>
 
 
@@ -726,6 +766,8 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 तस्मात् प्रतिकूल-संयोगे वर्तमाने  
 तन्-निवृत्ति-रूपा स्व-रूपेणावस्थितिर् अपीष्टा भवति । 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः</summary>
 
@@ -742,10 +784,10 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 तस्मात् प्रतिकूलसंयोगे वर्तमाने तन्निवृत्तिरूपा स्वरूपेणावस्थितिर् अपीष्टा भवति । 
+</details>
 </details>
 
 
@@ -753,6 +795,8 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 
 तत्रेष्टता-साम्याद् अनुकूलता-भ्रमः ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः</summary>
 
@@ -764,10 +808,10 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 इतना ही है ।  
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 तत्रेष्टतासाम्याद् अनुकूलताभ्रमः ।
+</details>
 </details>
 
 
@@ -778,6 +822,8 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 +++(अपूर्व/कार्यापरनाम-)+++नियोगस्यानुकूलतां वदन्तं  
 प्रामाणिकाः परिहसन्ति । 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः</summary>
 
@@ -796,10 +842,10 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 अतः सुखरूपत्वाद् अनुकूलतायाः नियोगस्यानुकूलतां वदन्तं प्रामाणिकाः परिहसन्ति । 
+</details>
 </details>
 
 ## इष्ट-साधनता, न सुखता
@@ -811,6 +857,8 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 नियोगत्वं+++(=प्रेरकत्वम्)+++ स्थिरत्वम् अपूर्वत्वं च प्रतीयते  
 +++(न तु स्वतः - तेन तन् न सुखम्)+++। 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः</summary>
 
@@ -857,10 +905,10 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 इष्टस्यार्थविशेषस्य निवर्तकतयैव हि नियोगस्य नियोगत्वं स्थिरत्वम् अपूर्वत्वं च प्रतीयते । 
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -871,6 +919,8 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 स्वर्ग-साधनत्व-निश्चयाद् एव भवति ।  
 +++(तेन सुख-साधनम्, न स्वतस् सुखम्।)+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः</summary>
 
@@ -909,6 +959,7 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 
 स्वर्गकामो यजेतेत्य् अत्र कार्यस्य क्रियातिरिक्ता स्वर्गकामपदसमभिव्याहारेण स्वर्गसाधनत्वनिश्चयाद् एव भवति । 
 </details>
+</details>
 
 
 ## अप्रधानता
@@ -927,6 +978,8 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 
 +इति +++(तेनाप्रधानता)+++। 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः</summary>
 
@@ -948,10 +1001,10 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 न च वाच्यं यजेतेत्य् अत्र प्रथमं नियोगः स्वप्रधानतयैव प्रतीयते स्वर्गकामपदसमभिव्याहारात् स्वसिद्धये स्वर्गसिद्ध्यनुकूलता च नियोगस्येति । 
+</details>
 </details>
 
 
@@ -960,6 +1013,8 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 यजेतेति हि  
 धात्व्-अर्थस्य पुरुष-प्रयत्न-साध्यता प्रतीयते । +++(5)+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः</summary>
 
@@ -977,10 +1032,10 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 यही लिङलकार का काम है ।  +++(5)+++
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 यजेतेति हि धात्वर्थस्य पुरुषप्रयत्नसाध्यता प्रतीयते । 
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -988,6 +1043,8 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 स्वर्ग-काम--पद-समभिव्याहाराद् एव  
 धात्व्-अर्थातिरेकिणो नियोगत्वं+++(=प्रेरकत्वम्)+++ स्थिरत्वम् अपूर्वत्वं चेत्यादि । 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः</summary>
 
@@ -1010,11 +1067,10 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 इन अर्थों का विवरण पहले एक बार किया गया है।  
 </details>
 
-
-
 <details><summary>मूलम्</summary>
 
 स्वर्गकामपदसमभिव्याहाराद् एव धात्वर्थातिरेकिणो नियोगत्वं स्थिरत्वम् अपूर्वत्वं चेत्यादि । 
+</details>
 </details>
 
 
@@ -1023,6 +1079,8 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 तच् च +++(स्थिरत्व-नियोगत्वापूर्वत्वादि)+++ स्वर्ग-साधनत्व-प्रतीति-निबन्धनम् । 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>नीलमेघः</summary>
 
 अपूर्व में स्वर्ग साधनत्व प्रतीत होने के कारण ही  
@@ -1030,16 +1088,18 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 तच् च स्वर्गसाधनत्वप्रतीतिनिबन्धनम् । 
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 समभिव्याहृत--स्वर्ग-काम--पदार्थान्वय-योग्यं स्वर्ग-साधनम् एव। 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः</summary>
 
@@ -1060,10 +1120,10 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 समभिव्याहृतस्वर्गकामपदार्थान्वययोग्यं स्वर्गसाधनमेव। 
+</details>
 </details>
 
 
@@ -1074,6 +1134,8 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 
 +इति लोक-व्युत्पत्तिर् अपि तिरस्कृता । 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः</summary>
 
@@ -1088,10 +1150,10 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 कार्यं लिङादयो ऽभिदधतीति लोकव्युत्पत्तिर् अपि तिरस्कृता । 
+</details>
 </details>
 
 
@@ -1103,6 +1165,8 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 
 इत्य् अन्विताभिधायि--पद-संघात--रूप-वाक्य-श्रवण-समनन्तरम् एव प्रतीयते । 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः</summary>
 
@@ -1116,16 +1180,18 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 एतद् उक्तं भवति समभिव्यहृतपदान्तरवाच्यार्थान्वययोग्यम् एवेतरपदप्रतिपाद्यम् इत्यन्विताभिधायिपदसंघातरूपवाक्यश्रवणसमनन्तरम् एव प्रतीयते । 
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तच् च +++("यजेत"-शब्दोक्तं अपूर्व-कार्यं)+++ स्वर्ग-साधनरूपम् । 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः</summary>
 
@@ -1138,10 +1204,10 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 स्वर्गेच्छुपुरुष का कर्तव्य हो सकता है ।  
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 तच् च स्वर्गसाधनरूपम् । 
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1149,6 +1215,8 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 अतः क्रियावद् अनन्यार्थता ऽपि  
 विरोधाद् एव परित्यक्तेति । 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः</summary>
 
@@ -1166,10 +1234,10 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 अतः क्रियावद् अनन्यार्थतापि विरोधाद् एव परित्यक्तेति । 
+</details>
 </details>
 
 
@@ -1180,6 +1248,8 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 घोष-प्रतिवास-योग्यार्थोपस्थापन-परत्वं  
 गङ्गा-पदस्याश्रीयते । 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः</summary>
 
@@ -1196,10 +1266,10 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 अत एव गङ्गायां घोष इत्यादौ घोषप्रतिवासयोग्यार्थोपस्थापनपरत्वं गङ्गापदस्याश्रीयते । 
+</details>
 </details>
 
 
@@ -1209,6 +1279,8 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 इति गङ्गा-पदार्थस्य पेयत्वं  
 न वाक्यार्थान्वयी भवति । 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः</summary>
 
@@ -1238,6 +1310,7 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 
 प्रथमं गङ्गापदेन गङ्गार्थः स्मृत इति गङ्गापदार्थस्य पेयत्वं न वाक्यार्थान्वयीभवति । 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1249,6 +1322,8 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 इति +++("तुष्यतु दुर्जन" इति न्यायेन स्वीकृतं चेद् अपि)+++  
 वाक्यार्थान्वय-समये कार्यस्यानन्यार्थता नावतिष्ठते । +++(5)+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः</summary>
 
@@ -1268,6 +1343,7 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 
 एवम् अत्रापि यजेतेत्येतावन्मात्रश्रवणे कार्यम् अनन्यार्थं स्मृतम् इति वाक्यार्थान्वयसमये कार्यस्यानन्यार्थता नावतिष्ठते । 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1279,6 +1355,8 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 व्युत्पत्ति-काले गवानयनादि-क्रियाया दुःख-रूपाया  
 इष्ट-विशेष-साधनतयैव कार्यता-प्रतीतेः । +++(5)+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः</summary>
 
@@ -1324,6 +1402,7 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 
 व्युत्पत्तिकाले गवानयनादिक्रियाया दुःखरूपाया इष्टविशेषसाधनतयैव कार्यताप्रतीतेः । 
 </details>
+</details>
 
 ## नानुकूलता
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1332,6 +1411,8 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 नियोगस्य सुख-रूप-पुरुषानुकूलतां वदतः  
 स्वानुभव-विरोधश् च । +++(5)+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः</summary>
 
@@ -1347,10 +1428,10 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 नियोग सुख का अनुभव नहीं करते हैं।  
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 अतो नियोगस्य पुरुषानुकूलत्वं सर्वलोकविरुद्धं नियोगस्य सुखरूपपुरुषानुकूलतां वदतः स्वानुभवविरोधश् च । 
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1359,6 +1440,8 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 सिद्धे ऽपि नियोगे  
 वृष्ट्य्-आदि-सिद्धि-निमित्तस्य वृष्टि-व्यतिरेकेण+++(=भेदेन)+++ नियोगस्यानुकूलता नानुभूयते । 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः</summary>
 
@@ -1372,10 +1455,10 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 करीर्या वृष्टिकामो यजेतेत्यादिषु सिद्धे ऽपि नियोगे वृष्ट्यादिसिद्धिनिमित्तस्य वृष्टिव्यतिरेकेण नियोगस्यानुकूलता नानुभूयते । 
+</details>
 </details>
 
 
@@ -1385,6 +1468,8 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 तथाप्य् अ-नियमाद् एव  
 नियोग-सिद्धिर् अवश्याश्रयणीया । +++(5)+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः</summary>
 
@@ -1405,16 +1490,18 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 यद्य् अप्य् अस्मिञ् जन्मनि वृष्ट्यादिसिद्धेर् अनियमस् तथाप्य् अनियमाद् एव नियोगसिद्धिर् अवश्याश्रयणीया । 
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्मिन्न् अनुकूलता-पर्याय-सुखानुभूतिर् न दृश्यते । 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः</summary>
 
@@ -1427,10 +1514,10 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 तस्मिन्न् अनुकूलतापर्यायसुखानुभूतिर् न दृश्यते । 
+</details>
 </details>
 
 
@@ -1438,6 +1525,8 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 
 एवम् उक्त-रीत्या कृति+++(=प्रयत्न)+++-साध्येष्टत्वातिरेकि कृत्य्-उद्देश्यत्वं न दृश्यते ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः</summary>
 
@@ -1457,17 +1546,20 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 एवम् उक्तरीत्या कृतिसाध्येष्टत्वातिरेकि कृत्युद्देश्यत्वं न दृश्यते (विद्यते) ।
 </details>
+</details>
 
 ## न कृतिम् प्रति शेषत्वम्
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः</summary>
 
 कृति के प्रति शेषित्व ही कृत्युद्देश्यत्व है, इस लक्षण का खण्डन॥ 
+</details>
 </details>
 
 
@@ -1483,6 +1575,8 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 
 इति वक्तव्यम् ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>rAjagopAla</summary>
 
@@ -1503,11 +1597,11 @@ The Mimamsaka might now attempt another definition of "that which is aimed at by
 शेष किसे कहना चाहिये ।  
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 कृतिं प्रति शेषित्वं कृत्युद्देश्यत्वमिति चेत्।  
 "किमिदं शेषित्वं? किं च शेषत्वम्?" इति वक्तव्यम्।  
+</details>
 </details>
 
 ### शेषित्वे ऽयुक्त-लक्षणानि
@@ -1522,6 +1616,8 @@ The Mimamsaka might now attempt another definition of "that which is aimed at by
 +++(यद्-विवरणे शेषत्वम् उच्यमानम्,  
 यद्-विवरणे पुनः कार्यत्वम्)+++।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>rAjagopAla</summary>
 
@@ -1570,6 +1666,7 @@ and all along we have been asking for a definition of karya.
 एवं तर्हि "कार्यत्वमेव शेषित्वम्" इत्युक्तं भवति ।  
 कार्यत्वमेव विचार्यते ।  
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1581,6 +1678,8 @@ and all along we have been asking for a definition of karya.
 को ऽयं **परोद्देशो** नामेति ।  
 अयम् एव हि विचार्यते +++(तेनात्माश्रयदोषः)+++। 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>rAjagopAla</summary>
 
@@ -1617,7 +1716,6 @@ It is just this aim which was required to be defined.
 
 </details>
 
-
 <details><summary>नीलमेघः</summary>
 
 [[२७०]]  
@@ -1635,12 +1733,12 @@ It is just this aim which was required to be defined.
 वह रूप क्या है ?  
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 "परोद्देशप्रवृत्तकृतिव्याप्त्यर्हत्वम्शेषत्वम्" इति चेत्,  
 कोऽयं परोद्देशो नामेति ।  
 अयमेव हि विचार्यते । 
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1650,6 +1748,8 @@ It is just this aim which was required to be defined.
 इति चेत् -  
 किम् इदम् **ईप्सितत्वम्** ?  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>rAjagopAla</summary>
 
@@ -1668,12 +1768,12 @@ We ask again, "What is this thing that is desired?".
 प्राप्त करने के लिये अभिमत होता हैं ?  
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 "उद्देश्यत्वं नामेप्सितत्वसाध्यत्वम्" इति चेत् -  
 किम् इदम् ईप्सितत्वम् ।  
 
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1685,6 +1785,8 @@ We ask again, "What is this thing that is desired?".
 +++(यतो न खल् कृतेर् जडस्य प्रयोजनं किञ्चिद् भवितुम् अर्हति)+++।  
 स चेच्छा-विषयः कृत्य्-अधीनात्म-लाभ इति पूर्वोक्त एव +++(स्वर्ग-निभः, न त्व् अपूर्वम्)+++ ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>rAjagopAla</summary>
 
@@ -1731,14 +1833,16 @@ This we have already stated,
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 "कृतिप्रयोजनत्वम्" इति चेत्पुरुषस्य कृत्यारम्भप्रयोजनमेव हि कृतिप्रयोजनम्।  
 स चेच्छाविषयः कृत्यधीनात्मलाभ इति पूर्वोक्त एव ।  
 </details>
+</details>
 
 ### शेष-शेषिणोर् लक्षणम्
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः</summary>
 
@@ -1754,6 +1858,7 @@ This we have already stated,
 
 को शान्त किया है ।  
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1762,6 +1867,8 @@ This we have already stated,
 पर-गतातिशय+++(→न प्रतिकूल!)++++आधानेच्छयोपादेयत्वम् एव यस्य स्वरूपं +++(=नित्य-धर्मः)+++,  
 स **शेषः**, परः **शेषी** । +++(5)+++  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>rAjagopAla</summary>
 
@@ -1784,12 +1891,12 @@ and the other is the seshin.
 जिसका अतिशय कराना है। 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 अयमेव हि सर्वत्र शेषशेषिभावः ।  
 परगतातिशयाधानेच्छयोपादेयत्वमेव यस्य स्वरूपं,  
 स शेषः, परः शेषी ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1799,6 +1906,8 @@ and the other is the seshin.
 यागादि-सिद्धीच्छया  
 ऽन्यत् सर्वम् उपादेयम् ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>rAjagopAla</summary>
 
@@ -1830,6 +1939,7 @@ Sacrifices and the like and the effort to perform them subserve solely the desir
 यागादेस्तत्प्रयत्नस्य चोपादेयत्वं,  
 यागादिसिद्धीच्छयाऽन्यत्सर्वमुपादेयम्।
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1838,6 +1948,8 @@ Sacrifices and the like and the effort to perform them subserve solely the desir
 पुरुष-विशेषातिशयाधानोपादेयत्वम् एव स्वरूपम् । +++(5)+++  
 +++(उषःपुत्र-योद्धृषु (सामुराय्-आख्येषु) दृश्यते तत्। )+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>rAjagopAla</summary>
 
@@ -1855,7 +1967,6 @@ Those who are born slaves to others exist solely (and primarily) for promoting t
 और स्वामी शेषी माने जाते हैं । 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 एवं गर्भदासादीनाम् अपि  
@@ -1865,6 +1976,7 @@ Those who are born slaves to others exist solely (and primarily) for promoting t
 <details><summary>विश्वास-टिप्पनी</summary>
 
 शेषवृत्तेः शेषतैकरसत्वस्य च परा काष्ठा काचिद् उषःपुत्र-योद्धृषु (सामुराय्-आख्येषु) दृश्यते (यद्य् अपि तत्र शेषी मानुषप्रभुः कश्चित्)। तद्-अवगत्यै हगाकुरे-ग्रन्थानुसन्धानं लाभाय स्यात्।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1877,6 +1989,8 @@ Those who are born slaves to others exist solely (and primarily) for promoting t
 सर्वस्य चेश्वरः शेषीति  
 "सर्वस्य वशी" "सर्वस्येशानः" "पतिं विश्वस्ये"त्य्-आद्य् उक्तम् ।+++(5)+++  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>rAjagopAla</summary>
 
@@ -1908,7 +2022,6 @@ Similarly, the essential nature (svarupa) of all things, sentient and non-sentie
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 एवमीश्वरगतातिशयाधानेच्छयोपादेयत्वमेव  
@@ -1917,6 +2030,7 @@ Similarly, the essential nature (svarupa) of all things, sentient and non-sentie
 सर्वमीश्वरशेषत्वमेव  
 सर्वस्य चेश्वरः शेषीति  
 "सर्वस्य वशी" "सर्वस्येशानः" "पतिं विश्वस्ये"त्याद्युक्तम्।  
+</details>
 </details>
 
 ### अपूर्वस्याशेषित्वम्
@@ -1928,6 +2042,8 @@ Similarly, the essential nature (svarupa) of all things, sentient and non-sentie
 इत्य् अयम् अर्थः +++(अपूर्वास्तित्वे)+++ श्रद्-दधानेष्व् एव शोभते ।  
 +++(यतः स्वर्गो हि शेषी, नापूर्वम्। )+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>rAjagopAla</summary>
 
@@ -1965,13 +2081,11 @@ will convince only those who have implicit and unquestioning faith in Mimamsa do
 वह स्वर्ग का शेष ही होगा । 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 कृतिसाध्यं प्रधानं यत्तत्कार्यमभिधीयत  
 इत्ययमर्थः श्रद्दधानेष्वेव शोभते ।
 </details>
-
 
 <details><summary>rAjagopAla - Note</summary>
 
@@ -1987,4 +2101,5 @@ to a knowledge of what either of the two means.
 If one of the words, say sesha, is defined without bringing in the other word,  
 then, the second word seshin may be defined as having a certain relation to sesha;  
 then, one could understand what the two words mean. 
+</details>
 </details>

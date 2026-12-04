@@ -10,10 +10,13 @@ title = "ॐ-अर्थाय"
 स्यात्, तेनोपाय-परो मनुः ॥+++(5)+++  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मूलम्</summary>
 
 ओमर्थाय नमो नारायणायेत्येकवाक्यता ।  
 न्यासोऽत्र नमसोऽर्थस्स्यात्तेनोपायपरो मनुः ॥  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -24,10 +27,13 @@ title = "ॐ-अर्थाय"
 कृत्स्नः +++(शेष-वृत्ति-रूप-मोक्ष-)+++फल-परो मनुः ॥  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मूलम्</summary>
 
 ओमर्थनारायणीयशेषवृत्तिं नमो गिरा ।  
 उपलक्ष्य तदेकात्मा कृत्स्नः फलपरो मनुः ॥  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -39,10 +45,13 @@ title = "ॐ-अर्थाय"
 स्वरूपे, तत्परो मनुः ॥  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मूलम्</summary>
 
 आर्थनारायणस्यैव स्वमहं नास्म्यहं मम ।  
 इति द्विवाक्ये जीवेशस्वरूपे तत्परो मनुः ॥  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -54,10 +63,13 @@ title = "ॐ-अर्थाय"
 उपायैकपरो मनुः ॥  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मूलम्</summary>
 
 आर्थनारायणस्याहं भरत्वेनार्पितो न मे ।  
 भरोऽस्मीति द्विवाक्यस्सन् उपायैकपरो मनुः ॥  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -69,10 +81,13 @@ title = "ॐ-अर्थाय"
 पुम्-अर्थैकपरो मनुः ॥  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मूलम्</summary>
 
 आर्थनारायणस्याहं किङ्करस्तद्विरोधि मे ।  
 न स्यादिति द्विवावाक्यस्सन् पुमर्थैकपरो मनुः ॥  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -84,10 +99,13 @@ title = "ॐ-अर्थाय"
 स्वरूपफलतत्परः ॥  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मूलम्</summary>
 
 आयैवाहं नमो नारायणकैङ्कर्यमस्तु मे ।  
 इति त्रिवाक्यो जीवेशस्वरूपफलतत्परः ॥  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -99,10 +117,13 @@ title = "ॐ-अर्थाय"
 स्याद् इत्याह **त्रिवाक्यतः** ॥  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मूलम्</summary>
 
 आयैवास्मीत्येकवाक्यात् स्वरूपं शेषवाक्ययोः ।  
 अनिष्टं नश्यतादिष्टं स्यादित्याह त्रिवाक्यतः ॥  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -114,10 +135,13 @@ title = "ॐ-अर्थाय"
 स्वरूपोपाय-तत्-परः ॥  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मूलम्</summary>
 
 स्वरूपं तारनमसोरर्थो गोप्तृत्वयाचनम् ।  
 शेषस्स्यातस्त्रिवाक्योऽसौ स्वरूपोपायतत्परः ॥  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -129,8 +153,11 @@ title = "ॐ-अर्थाय"
 शेषं फलपरं **विदुः** ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मूलम्</summary>
 
 केचित्तु चरमश्लोके द्वये चोक्तक्रमादिह ।  
 भरन्यासपरं तारं शेषं फलपरं विदुः ॥
+</details>
 </details>

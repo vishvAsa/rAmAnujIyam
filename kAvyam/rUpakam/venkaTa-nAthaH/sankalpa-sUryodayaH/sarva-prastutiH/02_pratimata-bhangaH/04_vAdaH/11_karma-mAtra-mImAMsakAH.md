@@ -18,6 +18,8 @@ title = "११ कर्म-मात्र-मीमांसकाः"
 कबन्धम् **अनुरुन्धते** ॥ ८७ ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 King.--Holy sire! Are these followers of Prabhakara and Kumārila also to be defeated by thine disciple? 
@@ -33,7 +35,6 @@ Devoid of all defects as the Vedantas are, how in this assembly, can these follo
 (Purva and Uttara Mimamsas, or the Karma and Jnana Kandas, constitute one Science. Hence the former without the latter is a headless trunk and hence lifeless. Vedanta is therefore SrutiSiras or the Head of the Vedas. 
 )
 </details>
-
 
 <details><summary>मूलम् - ८७</summary>
 
@@ -51,7 +52,6 @@ Devoid of all defects as the Vedantas are, how in this assembly, can these follo
 कथं सदसि मीमांसाकबन्धमनुरुन्धते ॥ ८७ ॥
 </details>
 
-
 <details><summary>प्रभावली - ८७</summary>
 
 अयम् ; शिष्यः । अपरः पाराशर्य इव प्रतिष्ठापितवानित्यनेन ग्रन्थकर्त्रा श्रीवेदान्तगुरुवर्येण श्रीपाश्चरात्ररक्षा कृतेति सूचितम् । अथ गुरुकुमारिलशिक्षामुपक्रमते - गुरुकुमारिलेत्यादि । आगमेत्यादि । आगमाः; वेदाः । तद्रक्षण- 
@@ -61,7 +61,6 @@ Devoid of all defects as the Vedantas are, how in this assembly, can these follo
 X३१०  
 प्रवृत्तत्वात् तोषयितव्याः । वेदान्तपरित्यागात् भीषयितव्याः । निगमान्तेषु ; वेदान्तेषु । सकलदोषवर्जितेषु सत्स्वपि अमी; गुरुकुमारिला । सदसि ; सभ्यानां पुरत इत्यर्थः । कबन्धम् ; पूर्वभागव्याख्यारूपमीमासाम् । पूर्वभागमात्रं कथमनुवर्तन्ते ? ॥ ८७ ॥
 </details>
-
 
 <details><summary>प्रभाविलासः - ८७</summary>
 
@@ -74,6 +73,7 @@ X३०९
      व्युत्पत्त्यभावः प्रतिपत्तिदौःस्थ्यमन्येन सिद्धत्वमथाफलत्वम् । 
     एतानि वै सूत्रचतुष्टयेनानारम्भमूलानि निराकृतानि ॥” इति अत्रानुसन्धैयम्
 
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - ८८</summary>
@@ -93,6 +93,8 @@ X३०९
 स्थूणा-निखन-नन्यायेन  
 **स्थिरी-कृतम्** इदं सम्यग्ज्ञानम् । 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>English</summary>
 
@@ -116,13 +118,11 @@ Guru.-(Smiling.)
 
 </details>
 
-
 <details><summary>मूलम् - ८८</summary>
 
 अयं खल्वखिलवैदिकसदः[^210] शिखामणीनामध्यात्मविदां निर्णयः -- पापवत् परित्यक्तकाम्यधर्मैर्नित्यनैमित्तिकानुष्ठान निष्णातैर्विष्णुभक्तैर्भवितव्यमिति । अत एव कर्मब्रह्ममीमांसयोरैकशास्त्र्यमामनन्ति सन्तः ।  
 राजा - ( सपरितोषम् ) भगवन्, यथाश्रुतं सर्वम्[^212] यथाहृदयमुपपाद्य स्वपक्षं रक्षता परपक्षांश्च प्रतिक्षिपता प्रशमितनिगमान्तखेदेन भवदन्तेवासिना स्थूणानिखननन्यायेन स्थिरीकृतमिदं सम्यग्ज्ञानम् । 
 </details>
-
 
 <details><summary>प्रभावली - ८८</summary>
 
@@ -132,11 +132,11 @@ Guru.-(Smiling.)
 दर्शयति - पापवदित्यादि । अयं पूर्वभागनिर्णीतोऽर्थः । विष्णुभक्तैरिति वेदान्तनिर्णीतोऽर्थः । अत एव ; महावाक्यार्थस्यैवं निर्णयादित्यर्थः । सन्तः ; बोधायनादयः । सम्यग्ज्ञानस्य स्थिरीकरणात् परितोषः । हृदयम्; तात्पर्यार्थः । परपक्षप्रतिक्षेपेण प्रशमित निगमान्तखेदो भवति । निखातायाः स्थूणायाः परिमितसञ्चालनेन दृढीकरणं स्थूणानिखननम् । तन्न्यायेन वेदान्तसिद्धं सम्यग्ज्ञानं निश्चलीकृतम् । 
 </details>
 
-
 <details><summary>प्रभाविलासः - ८८</summary>
 
 सन्तः ; बोधायनादयः । " संहितमेतच्छारीरकं जैमिनीयेन  
 X३११ 
 
 षोडशलक्षणेन " इति बोधायनः । " विंशतिलक्षणमेकं शास्त्रम्" इति चाचार्याः । 
+</details>
 </details>

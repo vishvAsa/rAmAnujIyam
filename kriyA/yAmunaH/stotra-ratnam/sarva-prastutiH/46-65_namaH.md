@@ -1,11 +1,14 @@
 +++
 title = "४६-६५ नमः"
 +++
+<details><summary>सर्वा अवतारिकाः</summary>
+
 <details><summary>वेङ्कतनाथार्यः - सङ्गतिः</summary>
 
 एवं प्राप्यं भगवन्तं यथाऽवस्थितम् **अनुसन्धाय**  
 तज्-जनित-हर्ष-प्रकर्षेण परम-पुरुषार्थ-काष्ठा-भूतं  
 निरुपाधिक-**कैङ्कर्यम् अभ्यर्थयते** –
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -46,8 +49,6 @@ Yamuna uses also the word "sanathajivitah". He has become an orphan, essentially
 
 The concluding words "bhavantam praharshayishyami" needs a special comment. Translated literally this means, "when will I make you happy?" (and not when will you make me happy). Where is the question of the devotee making the Lord happy? Is it happiness for the beseecher or the One who blesses when the devotee attains the Lord? Sampradaya tells us that the reclamation of the jiva gives greater happiness to the Lord as it is a gain for the Svami. The pleasure or happiness which the Lord derives from such reclamation makes the jiva also happy, but the source of such happiness is the Lord.
 </details>
-</details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -59,8 +60,11 @@ The concluding words "bhavantam praharshayishyami" needs a special comment. Tran
 
 भवन्तमिति ॥ प्राप्यप्रापकत्वानुगुणप्रागुक्तसर्वाकारपरिपूर्णमित्यर्थः । कर्माधीनसेव्यान्तरनिवृत्तिव्यञ्जनार्थ एवकारः । एतेन “गीतिज्ञो यदि योगेन नाप्नोति परमं पदम् । रुद्रस्यानुचरो भूत्वा तेनैव सह मोदते” इत्यादिषूक्तं रुद्राद्यनुचरणं च व्यवच्छिन्नं भवति । यद्वा, मुक्तस्य स्वेच्छया भगवत्परिजनसेवाऽपि तच्छेषिपर्यन्तत्वबुद्धिपूर्विकेत्यभिप्रायः । अनुचरन् तत्तदवस्थोचितवृत्त्या सेवमान इत्यर्थः । अत्र तु (अत्रत्यसान्तर) अवान्तरसेवाव्यावृत्त्यर्थं निरन्तरमित्युक्तम् । उत्तरावधिराहित्यमभिप्रेत्य वर्तमानव्यपदेशः । “एतमानन्दमयमात्मानमुपसंक्रम्य । इमाल्ँलोकान् कामान्नी कामरूप्यनुसञ्चरन्” (तै. आन.) इति श्रुतिश्चानेन सूच्यते । अत्र “कुरुष्व मामनुचरम्” (रामा. अयो. ३१-२४), “भवांस्तु सह वैदेह्या गिरिसानुषु रंस्यते । अहं सर्वं करिष्यामि जाग्रतस्स्वपतश्च ते ॥” (रामा. अयो. ३१-२७) “तवानुभूतिसंभूतप्रीतिकारितदासताम् । देहि मे कृपया देव न जाने गतिमन्यथा ॥ सर्वावस्थोचिताशेषशेषतैकरतिस्तव । भवेयं पुण्डरीकाक्ष त्वमेवैवं कुरुष्व माम् ॥” इत्यादिकमनुसन्धेयम् । एवंविधकैङ्कर्यसिद्ध्यर्थं प्रयोजनान्तरेच्छा त्वयैव प्रशमनीयेत्यभिप्रायेणाह – प्रशान्तनिश्शेषमनोरथान्तर इति । ऐकान्तिकः एकस्मिन्नेव नियतः । यद्यपि ब्रह्मरुद्रप्राप्तौ क्वचिदपुनरावृत्तिरुच्यते, तथाऽपि “ब्रह्मणा सह ते सर्वे संप्राप्ते प्रतिसञ्चरे । परस्यान्ते कृतात्मानः प्रविशन्ति परं पदम् ॥” (कूर्मपूराणे १२-२७३) इत्युक्तन्यायात् क्रमेण मुक्तिपर्यन्तत्वं तत्राभिप्रेतम् । अतोऽत्र नित्यशब्देन देवतान्तरकिङ्करत्वव्यवच्छेदः । तदेतत् “क्वाहमत्यन्तदुर्बुद्धिः” (जितन्ते १.१८) इत्यादिवादिनं पुण्डरीकं प्रति भगवतोक्तम् – “आगच्छ वत्स भद्रं ते पुण्डरीक महामते । मद्रूपधारी नित्यात्मा मम पादपरिग्रहः ॥” इति । प्रहर्षयिष्यामि त्वद्दासभूतस्य मे त्वत्प्रहर्ष एव प्रधानं प्रयोजनमिति भावः । एवं स्वाधीनस्वार्थकर्तृत्वभोक्तृत्वभ्रमरहितकैङ्कर्यप्रर्थिना कृता भवति । इतः पूर्वं त्वदुपेक्षया त्वत्सनाथोऽपि नाथहीन इवाहमासम् । ईदृशं दैन्यं त्वत्सङ्कल्पादेव हि मे निवर्तिष्यत इत्यभिप्रायेणाह – सनाथजीवित इति ॥ ४६ ॥
 </details>
+</details>
 
 ## कार्पण्यम्, त्वरा
+<details><summary>सर्वा अवतारिकाः</summary>
+
 <details><summary>वेङ्कतनाथार्यः - सङ्गतिः</summary>
 
 > नन्व् एवं मुमुक्षुदशां मया त्वं प्रापितोऽसि;  
@@ -69,6 +73,7 @@ The concluding words "bhavantam praharshayishyami" needs a special comment. Tran
 
 इति भगवदभिप्रायम् आशङ्क्य  
 स्वस्य कार्पण्य-स्थेम्ने विलम्बाक्षमतया त्वरातिशयव्यञ्जनाय च दुर्लभप्रार्थिनं स्वात्मानं निन्दति –
+</details>
 </details>
 
 
@@ -110,8 +115,6 @@ Alavandar says that he does not have the above feelings. Why should he have them
 
 The pitiable condition of the aspirant does not admit of delay. To express his overwhelming eagerness and anxiety to attain the Lord, the hymnologist is indulging in self-deprecation. Actually, Sri Yamuna equals the Nityasuris in his eligible qualities. This line is really intended for the vast number of persons who are ineligible and are seeking to attain the Lord. This is most relevant for all of them, of largely ineligible qualities, who are seeking the Lord, of exemplary qualities.
 </details>
-</details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -123,8 +126,11 @@ The pitiable condition of the aspirant does not admit of delay. To express his o
 
 धिगशुचिमिति ॥ धिक्शब्दयोगात् द्वितीया । ननु “आत्मनिन्दाऽऽत्मपूजा च” इति स्वनिन्दाऽपि निषिद्धा । सत्यम्; न तु सर्वत्र । यथा खल्वाञ्जनेयादेः स्वप्रशंसा क्वचिद्गुणः, तथाऽऽत्मनिन्दाऽप्येतस्य स्वदैन्यख्यापनस्थले, इति । अशुचिं त्वत्कैङ्कर्यविरुद्धप्रकृतिसंस्पृष्टं तदनुबन्धिक्लेशकर्मादिदूषितं (तया) भावशुद्धिरहितत्वेऽपि तद्वत्तां भावयन्तं च । नित्यशुद्धाः सूरयश्शान्तदोषा मुक्ताश्च त्वत्कैङ्कर्ययोग्याः । तत्र कोऽहमिति भावः । नन्वाचार्यवन्तमात्मानं किमर्थं निन्दसीत्यत्राह – अविनीतमिति । यद्वा, आचार्यनियोगे ममावस्थानं स्यात्, तदा क्षत्रबन्धुवत् क्रमेण मुक्तः स्याम्, मम त्वाचार्यवत्ताऽपि विनयाभावात् सात्त्विकविडम्बनार्थैव संवृत्तेति भावः । अयोग्यस्य दुर्लभाभिलाषः “परद्रव्येष्वभिध्यानं मनसाऽनिष्टचिन्तनम् । वितथाभिनिवेशश्च त्रिविधं मानसं स्मृतम् ॥” इति स्मरणादपचारस्स्यात् । अतः पुरोडाशार्थिनः शुन इव मे दण्डघातस्सादिति भयरहितोऽहमित्याह – निर्भयमिति । निर्दयमिति केषांचित्पाठे तु परमभागवतभोग्ये परमामृते विषं सञ्जनयन्तमिति व्याचख्युः । अत्र च मदपराधेन मदनुबन्धिनामपि प्रत्यवायो भवेदिति ज्ञात्वाऽपि प्रवृत्ततया तेषु दयारहितोऽहमिति व्याख्यातुं युक्तम् । माम् – अहङ्कारादिग्रस्तमित्यभिप्रायः । घटदास्यास्सार्वभौमपरिष्वङ्गाभिलाषवत् अनुचितविषयोऽस्य मनोरथ इति सद्भिः परिहास्यतामनुसन्धायाह – अलञ्जमिति । सूरिसेव्यस्य भगवतः स्वसंबन्धानर्हं तुङ्गत्वं व्यनक्ति – परमपुरुषेति । स्वस्य निहीनतमत्वप्रसिद्धिमिदानीमपि दोषानुवृत्तिं चाभिप्रेत्याह – योऽहमिति । योगिषु वर्याः योगिवर्याः भगवद्भक्ताः । तथा च गीयते – “योगिनामपि सर्वेषाम्” (गीता. ६-४७) इत्यादि । तेष्वग्रगण्याः प्रथमपरिगणनीयाः । विधिशिवसनकाद्यैरित्युभयभावनानां ब्रह्मभावनानां च सर्वेषां संग्रहः । ध्यातुमत्यन्तदूरमित्यनेन किं पुनः प्राप्तुमिति व्यज्यते । तव परिजनभावं – स्वानुरूपानन्तगरुडाद्यपरिमितपरिजनवत्तया निरपेक्षं त्वां प्रति किङ्करत्वम् । यद्वा, परिजनक्रियां सेवामित्यर्थः । कामये न मे केवलं सङ्गमात्रं, किन्तु विलम्बाक्षमतीव्रतमश्रद्धावानस्मीत्याशयः । कामतो वृत्तं यस्य सः कामवृत्तः । लोकशास्त्रानादरेणापरीक्षितयथेष्टकारी इत्यर्थः । “लोकयात्रा भयं लज्जा दाक्षिण्यं धर्मशीलता । पञ्च यत्र न विद्यन्ते न कुर्यात्तेन सङ्गितम् ॥” इति सर्वपरित्याज्योऽहं कथं त्वत्प्राप्त्यर्ह इति भावः ॥ ४७ ॥
 </details>
+</details>
 
 ## कार्पण्यम्, महाविश्वासः
+<details><summary>सर्वा अवतारिकाः</summary>
+
 <details><summary>वेङ्कतनाथार्यः - सङ्गतिः</summary>
 
 > यद्येवं स्वेनापि निन्दनीयस्  
@@ -137,6 +143,7 @@ The pitiable condition of the aspirant does not admit of delay. To express his o
 कृपया **स्वयम् एव कुर्व्** 
 
 इत्य् **आह** –
+</details>
 </details>
 
 
@@ -179,8 +186,6 @@ He appeals to Hari. Please see the third line in the sloka. He confesses that he
 
 71 One may refer here to sloka (9) of Mukunda Mala. Says Kulasekhara. "I plunge in the sacred lake called Hari....the depth of the lake is unknown; but the very touch of its waters is most refreshing. I plunge in this lake and drink of the divine light that is its water and leave aside the long drawn weariness of my wanderings in that vast mirage of a world".
 </details>
-</details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -192,10 +197,14 @@ He appeals to Hari. Please see the third line in the sloka. He confesses that he
 
 अपराधेति ॥ “न निन्दितम्” (श्लो. २३) इति पूर्वोक्तमत्र अपराधसहस्रभाजनमित्यनूदितम् । तच्च क्षमादिगुणैकभाजनेन त्वया सर्वं क्षन्तव्यमिति सूचनार्थम् । “निमज्जतः” (श्लो. २४) इति प्रागुक्तं पतितमित्यादिना पुनर्गृहीतम् । ज्ञानिनां पुण्यफलांशोऽपि रागानुवृत्तिहेतुतया अत्यन्तभयावह इत्यभिप्रायेण भीमशब्दः । एवं संसारस्यातिघोरत्वोक्त्याऽपि स्वस्य परप्राप्तौ विलम्बाक्षमत्वं प्रतिष्ठाप्यते । अगतिमित्यनेन प्रागुक्तानन्यगतित्वं स्थूणानिखननन्यायेन स्थिरीक्रियते । शरणागतमिति च पूर्वप्रयुक्तरक्षणव्याजानुवादः । तेन च “शरणं च प्रपन्नानां तवास्मीति च याचताम् । प्रसादं पितृहन्तॄणामपि कुर्वन्ति साधवः ॥” (विष्णुधर्मे १०६-५३) इति सामान्यप्राप्तं त्वयि कैमुत्यसिद्धमिति व्यज्यते । “शरण्य!” (श्लो. २२) इत्युक्तं हरिशब्देन स्थापितम् । समर्थः कारुणिको हि शरण्यः; तत्रानितरसाधारणं भगवतः सामर्थ्यम् । “ब्रह्माणमिन्द्रं रुद्रं च यमं वरुणमेव च । प्रसह्य हरते यस्मात् तस्माद्धरिरितीर्यते ॥” (हर्यष्टके) इति पुराणोक्तम् । तथा कारुणिकत्वं चाश्रितानामनिष्टानि हरतीति विवक्षया व्यञ्जितम् । स्मर्यते हि “हरिर्हरति पापानि” (हर्यष्टके), “देव! प्रपन्नार्तिहर!” इत्यादि । उक्तं च परमसंहितायां – “यस्माद्व्याप्तं जगत्तेन तस्माद्विष्णुरिति स्मृतः । हरणादेव दुःखानां हरिरित्यभिधीयते ॥” इति । “ज्ञातं मया वसिष्ठेन पुरा गीतं महात्मना । महतीमापदं प्राप्य स्मर्तव्यो भगवान् हरिः ॥”, “परमापदमापन्नो मनसा चिन्तयेद्धरिम्” (विष्णुधर्मे ६९-४७) इत्यादिकमप्येतदभिप्रायम् । कृपया लब्धावसरयेत्यभिप्रेतम् । केवलम् इतः परं मद्व्यापारनिरपेक्षमिति भावः । एतेन साधनान्तरनिष्पादनद्वारकं रक्षणं व्यवच्छिद्यते । आत्मसात्कुरु – दासभूतं मामुपायोपेयान्तरवैमुख्यकरणेन स्वकैङ्कर्यैकरसं कुरुष्वेत्याशयः । “धिगशुचिम्” (श्लो. ४७) इति पूर्वोक्तस्वात्मतिरस्कारानुवृत्त्या आत्मन्यनादरद्योतनायात्र मामित्यनुक्तिः ॥ ४८ ॥
 </details>
+</details>
+
+<details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>वेङ्कतनाथार्यः - सङ्गतिः</summary>
 
 “न धर्मनिष्ठोऽस्मि” (श्लो. २२) इत्यारभ्य “अकिञ्चनः”, इत्यन्तेनोक्तं प्रपञ्चयति –
+</details>
 </details>
 
 
@@ -237,8 +246,6 @@ The day when the shining sun is not seen is a gloomy day. "Samsara" has been com
 
 Alavandar is addressing the Lord - bhagavan. The Lord alone is capable of giving him liberation. He is further addressed as Achyuta - one who remains steadfast by His devotees. Alavandar wishes to reinforce his prayer by reminding Him that He is Achyuta and therefore does not address Him by the other names. He calls Samsara as a gloomy day (bhava durdine) to emphasise that it is what is opposed to the salvation of the individual. It is this same samsara which has made him to lose his way meaning that it is what made him to stray from the path of dharma. What does he seek from the Lord? He calls on the Lord to look ('avalokaya'), meaning to have mercy on him, to shower His grace on him so that he gives up his 'aviveka'.
 </details>
-</details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -250,6 +257,9 @@ Alavandar is addressing the Lord - bhagavan. The Lord alone is capable of giving
 
 अविवेकेति ॥ अविवेकरूपैर्घनैरन्धानि प्रकाशरहितानि दिङ्मुखानि यस्य तत् तथोक्तम् । बहुधा – तापत्रयरूपेण, शारीरमानसादितदवान्तरभेदैश्च । संततदुःखवर्षिणि – अविच्छेदेन प्रतिकूलवर्गं सर्वत्र विदधाने । भगवन् – हेयप्रतिभटकल्याणैकतान, त्ववेव मां मोचयितुमर्हसीति भावः । प्रकाशगतिविरोधितया भवस्य दुर्दिनत्वरूपणम् । पथः – कर्मयोगादिनिवृत्तिधर्मरूपमुक्तिमार्गात्; स्खलितं – प्रभ्रष्टमित्यर्थः । माम् – “त्वत्पादमूलं शरणं प्रपद्ये” (श्लो. २२) इति वादिनमिति भावः । अवलोकय – अनुगृह्णीष्वेत्यर्थः । अच्युत – “न त्यजेयं कथञ्चन” (रामा. यु. १८-३) इत्यादिवादिनं त्वामाश्रितः च्युतो न भवतीत्यभिप्रायः । “मूढोऽयमल्पमतिरल्पविचेष्टितोऽयं क्लिष्टं मनोऽस्य विषयैः न मयि प्रसङ्गी । इत्थं कृपां कुरु मयि प्रणतेऽखिलेश त्वां स्तोतुमम्बुजभवोऽपि हि देव! नेशः” (विष्णुधर्मे) इति क्षत्रबन्धूक्तम्, “सोऽहं ते देवदेवेश!” (वि.पु. ५-७-७०) इत्यादि कालियवाक्यं चानुसन्धेयम् ॥ ४९ ॥
 </details>
+</details>
+
+<details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>वेङ्कतनाथार्यः - सङ्गतिः</summary>
 
@@ -258,6 +268,7 @@ Alavandar is addressing the Lord - bhagavan. The Lord alone is capable of giving
 किं त्वद्-अवलोकनेन
 
 इत्यत्र “त्वयाऽपि लब्धम्” (श्लो. २४), “अभूतपूर्वम्” (श्लो. २५) इत्याद्युक्तं मुखान्तरेण शरण्यस्याप्यनिष्टप्रसङ्गं सूचयन् द्रढयति –
+</details>
 </details>
 
 
@@ -305,8 +316,6 @@ Again, says Desika in Saranagati Dipika, "O Master! Every moment I do things whi
 
 "O Bhagavan, enough of Your going on thinking about me. I, the bold one, bear the name of a prapanna. Therefore, make me the object of Your grace, so as to avoid Your getting a bad name (Since You have already promised to protect a person who even entertains the idea of doing prapatti"). 
 </details>
-</details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -318,6 +327,9 @@ Again, says Desika in Saranagati Dipika, "O Master! Every moment I do things whi
 
 न मृषेति ॥ स्ववाक्यसत्यत्वाभिसन्धिद्योतनायात्र व्यतिरेकतोऽन्वयतश्च निर्देशः । परमार्थमेव विज्ञापनं शृणु इत्यत्र नेदं स्वरक्षणप्रोत्साहनमात्रेण प्रयुक्तमित्यवधारणाभिप्रायः । विज्ञापनं – सर्वज्ञेऽपि स्वामिनि दासोचितं स्वकार्यार्थवाक्यमित्यर्थः । शृण्विति चानादरपरिहारपरम् । एकं – रक्ष्यरक्षकयोर्द्वयोरपि लाभार्थतया प्रधानभूतम् । अथवा, इदमेकमेव विज्ञापनम् । वक्ष्यमाणं सर्वमेतत्परिकरबन्ध इति भावः । अग्रतः – न हि त्वं दूरस्थः सन् पुरुषान्तरमुखेन विज्ञाप्यस इति भावः । मे – कर्मयोगादिसुकृतलेशरहितस्यापराधसहस्रभाजनतया सर्वाधिकदुःखभागिनः । अत्र “अधीगर्थदयेशां कर्मणि” (अष्टाध्यायी २.३.५२) इति षष्ठी । तव दयाविषयान्वेषिण इति भावः । तव दयनीय इत्यन्वयः । दुर्लभ इत्यनेनान्वये तु संबन्धसामान्ये षष्ठी नेतव्या । मम च शरण्यान्तरं दुर्लभमित्यभिप्रायेण नाथेति संबुद्धिः । उक्तं हि पूर्वं “चिराय मे कूलमिवासि लब्धः” (श्लो. २४) इति । “पराभवो नाथ! न तेऽनुरूपः” (श्लो. २५) इति प्रागुक्तं चात्र प्रतिसन्धेयम् ॥ ५० ॥
 </details>
+</details>
+
+<details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>वेङ्कतनाथार्यः - सङ्गतिः</summary>
 
@@ -330,6 +342,7 @@ Again, says Desika in Saranagati Dipika, "O Master! Every moment I do things whi
 निवारक-रहित-निरङ्कुश-स्वातन्त्र्यान् **निष्फली-कर्तुं नार्हसि** 
 
 इत्यभिप्रायेणाह –
+</details>
 </details>
 
 
@@ -373,8 +386,6 @@ Alavandar goes on to say that this relationship of Protector - Protectee is fate
 
 Says Desika in Nyasa Dasakam: "O Divine Lord, Remover of the distress of those who bow down! Forgive every thing - my doing forbidden things and not doing things that ought to be done". (Sloka 9).
 </details>
-</details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -386,8 +397,11 @@ Says Desika in Nyasa Dasakam: "O Divine Lord, Remover of the distress of those w
 
 तदहमिति ॥ तत् उक्तस्यार्थस्य सत्यत्वादित्यर्थः । अहं मुमुक्षुः सन्नाकिञ्चन्यधनः । त्वदृते न नाथवान् सर्वशक्तेः परमकारुणिकात् त्वत्तोऽन्येन शरण्यवान् न भवामीत्यर्थः । मदृते त्वमित्यादि । अपरिच्छेद्यापराधफलभूतानन्तदुःखाकरान्मत्तोऽन्येन त्वं दयाविषयवान्न भवसि । मत्परित्यागे मादृशास्सर्वेऽपि तव परित्याज्याः स्युः । एवं सति विषयालाभात् दयागुणस्ते हीयेतेति भावः । सर्वस्मात् संसारिवर्गात् स्वकार्यसिद्ध्यर्थं स्वदोषाधिक्यमारोप्य वा मदृते इत्युक्तम् । विधिनिर्मितम् अनतिक्रमणीयतया दिष्ट्या निर्मितम् । अज्ञातसुकृतविशेषरूपव्याजावलम्बिन्या त्वत्कृपयैवावसरे कॢप्तमिति यावत् । एतमन्वयं – दयावत्त्वदयनीयत्वरूपं संबन्धम् । एतदन्वयमिति केचित् पठन्ति । तत्रापि स एवार्थः । एतयोरावयोः संबन्धमिति वा । भगवन् इत्यनेन मोक्षप्रदत्वमुक्तप्राप्यत्वानुगुणमुभयलिङ्गत्वमुद्घाट्यते । पालय सफलीकुरुष्वेति भावः । मा स्म जीहपः – यद्यप्यहमपर्यनुयोज्यदुष्कर्मवशादिमं संबन्धं हातुमिच्छामि, तथाऽपि त्वया न तथा प्रवर्तनीयोऽहमिति भावः ॥ ५१ ॥
 </details>
+</details>
 
 ## शेषत्वम्, प्रत्यर्पणम्
+
+<details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>वेङ्कतनाथार्यः - सङ्गतिः</summary>
 
@@ -411,6 +425,7 @@ Says Desika in Nyasa Dasakam: "O Divine Lord, Remover of the distress of those w
 > ओमित्येव तदाह”, 
 
 इति च्छान्दोग्याधीतानुज्ञाक्षर-प्रदर्शित-शेषत्वाभ्युपगमेनोत्तरम् आह –
+</details>
 </details>
 
 
@@ -455,8 +470,6 @@ In the fourth line of the sloka the word "aham" is used. This is to be taken to 
 
 Alavandar is submitting to the Lord that he is giving up his attachment to the organs, to the body and not being able to realise the self, he is solely depending on the feet of the Lord and that the Lord should save him (as He did save Gajendra and Draupadi).
 </details>
-</details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -590,6 +603,9 @@ Alavandar is submitting to the Lord that he is giving up his attachment to the o
 भगवन्-निग्रहम् शमिक्कुम्  
 ऎऩ्गिऱ शास्त्रार्थत्तिले तिरुव्-उळ्ळम्।
 </details>
+</details>
+
+<details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>वेङ्कतनाथार्यः - सङ्गतिः</summary>
 
@@ -604,6 +620,7 @@ Alavandar is submitting to the Lord that he is giving up his attachment to the o
 > इत्युक्तात्मापहारादि-दोषः परिहृतो न स्याद्+++(5)+++ 
 
 इत्यत्र स्वोक्ताभिप्रेतं विवृणोति –
+</details>
 </details>
 
 
@@ -644,8 +661,6 @@ In the previous sloka, Alavandar had said that he is offering the body and the '
 
 In this sloka, the Lord has been addressed as "Madhava" to signify his eternal Lordship. We are all dependent on the goddess Sri and She is dependent on the Lord.
 </details>
-</details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -734,9 +749,12 @@ In this sloka, the Lord has been addressed as "Madhava" to signify his eternal L
 
 अस्य श्लोकस्यायमर्थः । हे नाथ – नाथत्वेन पतिं विश्वस्येत्यादि प्रमाणप्रसिद्धऩाऩ भगवाऩे! मम – जीवतया प्रसिद्धऩाऩ अहमर्थमाऩ ऎऩक्कु। यदस्ति – स्वानुबन्धितया प्रमाणसिद्धमाऩ गुणविग्रहादिगळ् यादु उण्डो? योऽस्म्यहं – त्र्यक्षरब्रह्मत्तिल् अदावदु प्रणवत्तिल् तृतीयाक्षरत्तिल् विवक्षितऩाऩ यादॊरु अहमर्थऩाऩ नाऩुण्डो? सकलं – तत् – आत्मात्मीयङ्गळाऩ अन्द सर्वम्। हिशब्देन प्रमाणप्रसिद्धिर्द्योत्यते । तवैव – सर्वकारणतया सर्वरक्षकतया च प्रथमाक्षरप्रकृत्युक्तऩाऩ उऩ्ऩुडैयदे। एवकारत्ताले मध्यमाक्षरसिद्धमाऩ अनन्यार्हत्वं प्रकाश्यते । माधव - इदऩाल् निरुपाधिकसर्वशेषित्वं सूच्यते । चतुर्थियिल् विवक्षितत्तैच् चॊल्लुगिऱदु नियतस्वमिति । नित्यशेषभूतमित्यर्थः । इति प्रबुद्धधीः –नित्यशेषभूतमॆऩ्ऱु त्वत्प्रसादसन्धुक्षितशास्त्रङ्गळाले विकसितबुद्धिः । अथवा – पक्षान्तरेण, किन्नु समर्पयामि ते – ‘‘मया समर्पितः’’ ऎऩ्ऱु सॊऩ्ऩविडत्तिल् शेषत्वज्ञानमिरुन्दालुम् स्वाधीनसमर्पणकर्तृत्वबुद्ध्या किन्नु समर्पयामि ते? न किमपीत्यर्थः । सर्वस्वामिनः सर्वेश्वरस्य तव पूर्वम् अशेषभूतम् इदानीं मया स्वातन्त्र्यस्वामित्वाभिमानपूर्वकं शेषीकर्तव्यं न किञ्चिदस्ति । अतः पूर्वश्लोकोक्तं समर्पणं त्वच्छेषत्वप्रतिपत्तिमात्रकृतम्; न तु मदीयस्य त्वच्छेषत्वापादनरूपमिति भावः ऎऩ्ऱु। 
 </details>
+</details>
 
 
 ## जीवित-शेषे प्रार्थना
+
+<details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>वेङ्कतनाथार्यः - सङ्गतिः</summary>
 
@@ -746,6 +764,7 @@ In this sloka, the Lord has been addressed as "Madhava" to signify his eternal L
 
 इत्य्-अत्र त्वत्-प्राप्ति-त्वरा-जननीं त्वद्-एक-भोग्यत्वानुगुण-भक्तिं देहीत्याह –
 अवबोधितवानिति ॥
+</details>
 </details>
 
 
@@ -789,8 +808,6 @@ Alavandar does not wish to have any other enjoyment and specifically so prays to
 
 In this connection, the episode of Kuchela may be recalled. Kuchela comes home and finds opulence every where. He prays to the Lord that though the Lord had given him, unasked, extreme wealth, he should never forget his devotion to the feet of the Lord. Seeking such devotion is in order. Kulasekhara Alwar says similarly in Mukunda Mala (sloka 15): "O let me not look at those hapless creatures who do not turn their thoughts to Your feet. I will not listen to stories other than those relating to Your pastimes, which stories are worth hearing. O Lord of the universe, let me pay no attention to those who avoid thinking of You. Let me be able to serve You, birth after birth". Thus, while Kulasekhara concludes by praying that he wishes to serve the Lord, birth after birth, Yamuna concludes that he wishes to have that devotion which consists of enjoying Him alone.
 </details>
-</details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -845,6 +862,9 @@ In this connection, the episode of Kuchela may be recalled. Kuchela comes home a
 अत्र भक्ति-ज्ञान-वचनं वक्ष्यमाण-भागवत-कटाक्षादेर् अप्य् उपलक्षणम् ।  
 अवश्यापेक्षित-विषये तु भगवन्तम् एव याचेतेत्य् अपि नियम्यते ॥ ५४ ॥+++(5)+++
 </details>
+</details>
+
+<details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>वेङ्कतनाथार्यः - सङ्गतिः</summary>
 
@@ -854,6 +874,7 @@ In this connection, the episode of Kuchela may be recalled. Kuchela comes home a
 तत्-सन्निकर्षश् च मे स्याद्  
 इत्य् अभिप्रायेणाह –
 तव दास्येति ॥ 
+</details>
 </details>
 
 
@@ -896,8 +917,6 @@ Those who render service to the Lord are "bhagavathas". To render service to tho
 
 In sloka (2) of chapter (2) of the Srimad Bhagavatam, there is an excellent summarization of one who is not devoted to the Lord. Says Sage Saunaka: "A man has really lived, only during those moments of his life, that have been spent in the thought of the Lord. Vain are the lives of the rest, their lifespan being merely food for time to swallow through its jaws of sunrise and sunset. Do not trees live their lifespan? Do not bellows take in and set out air? Do not animals, wild and domestic, eat and mate? Alas, what is human life worth, if it fulfills only these very same functions? He who into whose ears, the Lord's name has not entered, he is a man in form, but only an animal - a dog, a pig, a camel, an ass or the like. That ear into which words dealing with the Lord's excellences have not entered is a mere cavity and nothing more... the eyes that are not 7 accustomed to see the images of the Lord and holy men, are as purposeless as the eyes in the centre of the feathers of a peacock....a man whose heart is unmoved, whose eyes shed not tears and hairs stand on end when the Lord's names are uttered - he verily is possessed of a heart of stone...." That is why Yamuna says that he does not wish to be born even as the four faced Brahma in the houses of ('avasatheshu') of persons who are not the devotees.
 </details>
-</details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -1151,11 +1170,15 @@ In sloka (2) of chapter (2) of the Srimad Bhagavatam, there is an excellent summ
 इति ॥ ५५ ॥
 
 </details>
+</details>
+
+<details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>वेङ्कतनाथार्यः - सङ्गतिः</summary>
 
 एवम् अभागवत-संसर्ग-परिहारेण भागवतैः सन्निकर्षस् तव भवतु,  
 तैस् ते किं साध्यमित्यत्राह – सकृदिति ॥  
+</details>
 </details>
 
 
@@ -1202,8 +1225,6 @@ Why should separation from such devotees be unendurable to the Lord (yad virahah
 
 81 There is a difference between the previous sloka and this sloka. In the previous sloka, the prayer was that he should be born in the house of the devotees whereas in this sloka the hymnologist only seeks that such great souls should glance ('avalokyatam') at him.
 </details>
-</details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -1350,12 +1371,16 @@ Why should separation from such devotees be unendurable to the Lord (yad virahah
 अतस् तादृशावस्थावतां स्वविश्लेषं नोत्पादयतीत्येव तात्पर्यम् ।  
 यत्कर्तृक-वियोगस् ते निराकर्तुमिष्टतम इति वा विवक्षितम् । “अवबोधितवान्” (श्लो.५४) इत्यादिश्लोकत्रयेण स्वयंप्रयोजनोत्तरकृत्ये काम्यनिषिद्धसंभेदप्रसङ्गोऽपि निरस्तः ॥ ५६ ॥
 </details>
+</details>
+
+<details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>वेङ्कतनाथार्यः - सङ्गतिः</summary>
 
 एवमिष्टं सर्वं दास्यामि; अनिष्टं त्विह किं ते निवर्तनीयमित्यत्राह –
 
 न देहमिति ॥ 
+</details>
 </details>
 
 
@@ -1391,8 +1416,6 @@ vinaasam tat satyam madhumathana vijn~aapanam idam ॥
 
 अयं तिरु-वाय्-मॊऴि 4-8 इति दशकस्यानुवादो ऽयम्। 
 </details>
-</details>
-
 
 <details><summary>MS Rajajee (En)</summary>
 
@@ -1405,13 +1428,13 @@ The Lord has been described as "Madhu mathana". Just as the asura was killed, so
 We had earlier quoted sloka (15) of Mukunda Mala. It has relevance here also. Says Kulasekhara: "O Madhava, I cannot look at those who do not have even for a moment devotion to your feet. I will not listen to stories other than those relating to your pastimes, which are worth listening. O Lord of the Universe, let me pay no attention to those who avoid thinking of you. Let me be able to serve you, birth after birth." 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 न देहं न प्राणान्न च सुखमशेषाभिलषितं  
 न चात्मानं नान्यत्किमपि तव शेषत्वविभवात् ।  
 बहिर्भूतं नाथ! क्षणमपि सहे यातु शतधा  
 विनाशं तत्सत्यं मधुमथन! विज्ञापनमिदम् ॥ ५७ ॥
+</details>
 </details>
 
 <details><summary>विस्तारः (द्रष्टुं नोद्यम्)</summary>
@@ -1421,6 +1444,8 @@ We had earlier quoted sloka (15) of Mukunda Mala. It has relevance here also. Sa
 </details>
 
 ## देवस्य प्रधानोपायता
+<details><summary>सर्वा अवतारिकाः</summary>
+
 <details><summary>वेङ्कतनाथार्यः - सङ्गतिः</summary>
 
 > एतत् सर्वम्  
@@ -1429,6 +1454,7 @@ We had earlier quoted sloka (15) of Mukunda Mala. It has relevance here also. Sa
 
 इति पुनर् भगवता पूर्वोक्तार्थ-स्थिरीकरणाय पृष्ट आह –  
 दुरन्तस्येति ॥ 
+</details>
 </details>
 
 
@@ -1470,8 +1496,6 @@ We may recall sloka 47. In that sloka it had been said that though he is not hol
 
 There are two adjectives used to address the Lord - "dayasindho" and "vatsalya jaladhe". They are to specially signify that the listed demerits would be drowned in the ocean that is the Lord. Kulasekhara, in one sloka, calls the Lord as83 "kripajalanidhe" (as compared to the word "dayasindho" used here).
 </details>
-</details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -1494,6 +1518,9 @@ There are two adjectives used to address the Lord - "dayasindho" and "vatsalya j
 तेनैव **गतभीः** – विरोधिभूयस्त्व-दर्शनजन्यभयरहितः ।  
 **इतीच्छामि** – ‘विलासविक्रान्त’ (श्लोक.३०) इत्यादिभिः ‘अवबोधितवानिमां यथा’ (श्लोक. ५४) इत्यादिभिश्चोक्तप्रकारेण निरन्तरेच्छावान् भवामीत्यर्थः ॥ ५८ ॥
 </details>
+</details>
+
+<details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>वेङ्कतनाथार्यः - सङ्गतिः</summary>
 
@@ -1504,6 +1531,7 @@ There are two adjectives used to address the Lord - "dayasindho" and "vatsalya j
 तदा तवानिष्टमेव मया कृतं स्याद् 
 
 इत्यत्राह –
+</details>
 </details>
 
 
@@ -1543,8 +1571,6 @@ Two points are spelt out in this sloka. One is that if the Lord is worshipped by
 
 The Lord is addressed as "Dharanidhara". He is the Sustainer of the Earth. He absorbs all the sins and absolves the true seeker. One should recall the episode in the Srimad Bhagavatam. Mother Earth complains to the Lord that she is unable to bear the weight of the sinners, as they have increased greatly in numbers. The Lord assures her that He will manifest Himself to rid the earth of the sinners. The Lord bears all this weight. One should also recall the Varaha Avatara. The Lord playfully held up the earth, as if it was a ball to be played with by Him.
 </details>
-</details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -1556,13 +1582,17 @@ The Lord is addressed as "Dharanidhara". He is the Sustainer of the Earth. He ab
 
 अनिच्छन्निति ॥ इत आरभ्य सप्तभिः श्लोकैः शिक्षणीयत्वे तन्मुखेन रक्षणीयत्वे च हेतुविशेषा उच्यन्ते । यदीत्यत्र यद्यपीति योज्यं, तथाऽपीति प्रतिनिर्देशात् । पुनश्शब्दोऽन्याभिप्रायत्वेऽपि संग्राह्यत्वरूपविशेषद्योतनार्थः । इतीच्छन्निव इत्यादिना ‘साङ्केत्यं पारिहास्यं वा स्तोभं हेलनमेव वा । वैकुण्ठनामग्रहणमशेषाघ(हरं विदुः)विनाशनम् ॥’ (भगवते ६.२.१४), ‘हरिर्हरति पापानि दुष्टचित्तैरपि स्मृतः । अनिच्छयाऽपि संस्पृष्टो दहत्येव हि पावकः ॥’ (हर्यष्टके १), ‘अवशेनापि यन्नाम्नि कीर्तिते सर्वपातकैः । पुमान् विमुच्यते सद्यः सिंहत्रस्तैर्मृगैरिव ॥’ (वि.पु. ६.८.१९), ‘एतावताऽलमघनिर्हरणाय पुंसां सङ्कीर्तनं भगवतो गुणकर्मनाम्नाम् । आक्रुश्य पुत्रमघवान् यदजामिलोऽपि नारायणेति म्रियमाण उपैति (इत्याय) मुक्तिम् ॥’ (भगवते ६.३.२४), ‘नारायणेति शब्दो(मन्त्रो)ऽस्ति वागस्ति वशवर्तिनी । तथाऽपि नरके घोरे पतन्तीत्येतदद्भुतम् ॥’, ‘रोगापद्भयदुःखेभ्यो मुच्यन्ते नात्र संशयः । अपि नारायणेत्येतच्छब्दमात्रप्रलापिनः ॥’ (नारदीये १.३८) इत्यादीनि प्रमाणानि सूच्यन्ते । रजस्तमश्छन्नः – स्वकर्मोपात्तप्रकृतिगुणभूतरजस्तमोभ्यामावृतज्ञानतया यथावस्थितस्वपरप्रकाशरहित इति भावः । छद्मस्तुतिवचनभङ्गीं कुहनाप्युक्तस्तोत्ररूपकुटिलवाक्यप्रक्रियामित्यर्थः । इत्थंरूपं वचनमवलम्ब्यापि – द्वयार्थविषयच्छद्मवाक्यरूपं व्याजमङ्गीकृत्यापीति यावत् । एवंविधवचनमात्रेऽपि हि यमभयनिवृत्तिः स्मर्यते ‘कमलनयन! वासुदेव! विष्णो! धरणिधराच्युत! शङ्खचक्रपाणे! । भव शरणमितीरयन्ति ये वै त्यज भट! दूरतरेण तानपापान् ॥’ (वि.पु. ३.७.३३) इति । कृपया – स्वसङ्कल्पितयत्किञ्चिद्व्याजमात्रापेक्षिण्येति हृदयम् । त्वमेव – ‘राघवं शरणं गतः’ (रामा. यु. १७.१४) इत्यपरीक्षितवाक्यमवलम्ब्य ‘न त्यजेयं कथञ्चन’ (रामा. यु. १८.३), ‘दोषो यद्यपि तस्य स्यात्’ इति हि त्वयैवोक्तमिति भावः । यद्वा ‘सुहृदं सर्वभूतानाम्’ (गीता. ५.२९), ‘ददामि बुद्धियोगं तम्’ (गीता. १०.१०) इत्यादिवादी । एवकारेण अन्यनैरपेक्ष्यमन्याशक्यत्वं च द्योत्यते । एवंभूतम् – स्वतः सर्वज्ञं त्वामपि विप्रलब्धुमुद्यतमित्यभिप्रायः । धरणिधरेति संबुद्धिः सर्वलोकहितैषिण्या सर्वंसहया क्षमया युक्तस्त्वमिति सूचयति । अत्र वसुन्धरोद्धरणनिदर्शनेन स्वात्मसमुद्धरणार्हत्वमपि प्रकाश्यते । उक्तं हि भगवच्छास्त्रे – ‘नमः सकलकल्याणदायिने चक्रपाणये । विषयार्णवमग्नानां समुद्धरणहेतवे ॥’ इति । मे – अन्यैश्शिक्षयितुमशक्यस्येति भावः । यथोच्यते ‘एकः शास्ता न द्वितीयोऽस्ति’ (भार.आश्व. २७१ अ.), ‘शास्ता विष्णुरशेषस्य’ (वि.पु. १.१७.२०) इति । शिक्षय – छद्मरहितं सम्यगिच्छायुक्तं कुरुष्वेत्यर्थः । ‘शङ्खप्रान्तेन गोविन्दस्तं पस्पर्श कृताञ्जलिम् । उत्तानपादतनयं मुनिवर्यं जगत्पतिः ॥ ततः प्रसन्नवदनस्तत्क्षणान्नृपनन्दनः । तुष्टाव प्रणतो भूत्वा भूतधातारमच्युतम् ॥’ (वि.पु.) इति न्याय इहानुसन्धेयः ॥ ५९ ॥
 </details>
+</details>
 
 ## स्वाभाविक-सम्बन्धः, निर्भरता
+<details><summary>सर्वा अवतारिकाः</summary>
+
 <details><summary>वेङ्कतनाथार्यः - सङ्गतिः</summary>
 
 एवं स्वचेतश्-शिक्षणे  
 ऽन्यान् अपि सामान्यतो विशेषतश् च बहुविधान् हेतून् आह –
 पितेति ॥ 
+</details>
 </details>
 
 
@@ -1602,8 +1632,6 @@ In the previous sloka, Alavandar had said that he had composed the text which wa
 
 In the sloka, two words are used which apparently look similar - "priya suhrut" and "mitram". We have translated them as confidant and a friend. There is a subtle difference between the two. A friend is one where the relationship is on a reciprocal basis while a confidant is one in whom we confide, a person who works for and helps one, without expecting any thing in return.
 </details>
-</details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -1617,8 +1645,11 @@ In the sloka, two words are used which apparently look similar - "priya suhrut" 
 
 अथ त्वदीय इत्यादिना स्वगतान् हेतूनाह । त्वच्छेषत्वप्रतिबोधवानहमस्मीति भावः । त्वद्भृत्यः – त्वयैव भरणीयः, पोषणीयश्च । तव परिजनः – स्वतः त्वत्सेवार्हः स्तुतिरूपसेवायां त्वया नियुक्तश्च । त्वद्गतिः – त्वदेकप्रयोजनः । अहम् – ईदृशीमवस्थां त्वयैव प्रापित इति भावः । प्रपन्नश्च ‘त्वत्पादमूलं शरणं प्रपद्ये’ (श्लो. २२) इति यथाहृदयमहृदयं वा भावितभरन्यासः । एतेन – ‘सोऽहं त्वां शरणमपारमप्रमेयं संप्राप्तः परमपदं यतो न किञ्चित्’ (वि.पु. ५.२३.४७), ‘अहमात्मा न देहोऽस्मि विष्णुशेषोऽपरिग्रहः । तमेव शरणं प्राप्तस्तत्कैङ्कर्यचिकर्षिया ॥’ इत्यादिष्विव स्वनिष्ठा विज्ञाप्यते । भगवत्प्रपन्नस्य चैवं विशेष उच्यते – ‘देवर्षिभूतात्मनृणां पितॄणां न किङ्करो नायमृणी च राजन् । सर्वात्मना यः शरणं शरण्यं नारायणं लोकगुरुं प्रपन्नः ॥’ (भगवते ११.५.४१) इति । त्वद्गतिरहं, प्रपन्नश्चेत्युभाभ्यामनन्यप्रयोजनतया भगवन्तमाश्रितानां नरकादिनिवृत्तिश्च सूच्यते । श्रूयते हि रहस्याम्नाये – ‘तत्किममी यमविषयं गच्छन्ति यमो वैतान् यातयतीति, न भो इत्याह, न खलु भागवता यमविषयं गच्छन्ति, किं तर्हि? हहैवैषां केचिदुपक्लेशा भवन्ति, खञ्जा भवन्ति, काणा भवन्ति’ इत्यारभ्य ‘तानुपक्लेशान् सहेरन्’ इति । वैष्णवे च पुराणे (३.७.१४) ‘स्वपुरुषमभिवीक्ष्य पाशहस्तं वदति यमः किल तस्य कर्णमूले । परिहर मधुसूदनप्रपन्नान् प्रभुरहमन्यनृणां न वैष्णवानाम् ॥’ इति । वामने च (९४.४३) ‘देवं शार्ङ्गधरं विष्णुं ये प्रपन्नाः परायणम् । न तेषां यमसालोक्यं न च ते नरकौकसः ॥’ इति । श्रीनारसिंहे ‘पुण्डरीकाक्ष! देवेश! नरसिंह! त्रिविक्रम! । त्वामहं शरणं प्राप्त इति यस्तं समुद्धर ॥’ इति । तथाऽन्यत्र ‘यस्मिन् कस्मिन् कुले जाता यत्र कुत्र निवासिनः । वासुदेवरता नित्यं यमलोकं न यान्ति ते ॥’ इति । एवं सति – त्वयि भरस्वीकारार्हे, मयि च भरन्यासवाक्यप्रयोक्तरि स्थिते सतीत्याशयः । अहमपीत्यनेन पूर्वोक्तसर्वदोषाकरोऽपि छद्मस्तुतिकर्ताऽपीति सूच्यते । यद्वा, यथा प्राचीनाः पूर्णप्रपत्तिनिष्ठाः त्वया भरत्वेन स्वीकृताः – तथाऽहमपीति भावः । तव – प्रस्तुतप्रभूतभरस्वीकारे प्राप्तस्य समर्थस्य च । न ह्येतादृशं भरं सोढुमहं वाऽन्यो वा त्वद्व्यतिरिक्तः कश्चित् समर्थ इत्यवधारणाभिप्रायः । हिशब्देन ‘मनीषिणो हि ये केचिद् यतयो मोक्षकाङ्क्षिणः । तेषां वै छिन्नतृष्णानां योगक्षेमवहो हरिः ॥’, ‘स्थिते मनसि’ (वराहचरमश्लोकः) इत्यादिप्रमाणप्रसिद्धिर्द्योत्यते; स्वाङ्गीकारस्य सिद्धवत्कारं वा व्यनक्ति । भरः – ‘रक्षितव्यास्त्वया राजन्! गर्भभूतास्तपोधनाः’ (राम.आर. १.२१) इति महर्षिवाक्यप्रकारेण मद्व्यापारनिरपेक्षं रक्षणीय इति भावः ॥ ६० ॥
 </details>
+</details>
 
 ## अनन्य-गतिकता
+
+<details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>वेङ्कतनाथार्यः - सङ्गतिः</summary>
 
@@ -1630,6 +1661,7 @@ In the sloka, two words are used which apparently look similar - "priya suhrut" 
 यद्वा, योगिवंशप्रसूतेन त्वया  
 कथम् अत्यन्ताकिञ्चनत्वं पुरस्कृत्य मय्य् एव भरन्यासः क्रियते?  
 इत्यत्र प्रागुक्तम् (श्लो. २२) अकिञ्चनत्वम् एवासमञ्जवद् अभिजनविरुद्ध-स्वभावतयाऽपि स्थापयति । 
+</details>
 </details>
 
 
@@ -1672,8 +1704,6 @@ Three descriptive phrases have been used to describe the worth of the lineage - 
 
 This prayer of Alavandar to save him from sinking into the abyss of ignorance (samsara) is similar to sloka (34) in Mukunda Mala. Says Kulasekhara: "O Supreme Lord, Bhagavan, You are the most compassionate. So, please show me Your favour and bestow Your mercy upon 87 this helpless soul. You alone can lift me from the ocean of samsara into which I am sinking. O Lord Hari, You are verily the Purushottama, the Supreme Person! (Sloka 34) 
 </details>
-</details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -1685,6 +1715,9 @@ This prayer of Alavandar to save him from sinking into the abyss of ignorance (s
 
 जनित्वा – ‘एतद्धि दुर्लभतरं लोके जन्म यदीदृशम्’ (गीता. ६.४२) इत्युक्तदुर्लभतरं जन्म लब्ध्वाऽपीति भावः । अहमित्यनेनास्मिन् वंशेऽहमेक एव विपरीतवृत्त इति व्यज्यते । वंशे महति – अमानित्वाद्यात्मगुणसम्यग्वृत्तविद्यादिभूयिष्ठे महाभागवतकुले । ‘भूतले श्लाघ्यमेतद्धि कुलं विष्णुपरिग्रहम्’ इति च स्मर्यते । ईदृशवंशजन्मनः कृच्छ्रलभ्यत्वं वाराहे प्रोक्तं ‘वर्णाश्रमाचारपरः सप्तजन्मानि यो द्विजः । एकान्तसूर्यभक्तस्स्यात् स विप्रः सप्तजन्मसु ॥ ततस्तत्पुण्यमाहात्म्याद्रुद्रभक्तो भविष्यति । तथैव सप्त जन्मानि शिवभक्तिपरायणः ॥ महता तेन पुण्येन वैष्णवत्वं लभेत सः । विष्णुभक्तिपरस्तद्वत् सप्तजन्मानि मानवः ॥ एकान्तभगवद्याजी विप्रो भागवतान्वये । ततस्स लभते जन्म देवैरत्यन्तदुर्लभम् ॥’ इति । जगति ख्यातयशसां – ‘यद्वंशोऽधीत्य वेदान्’ इत्याद्युक्तप्रकारेणानुकूलप्रतिकूलरूपसर्वजनप्रसिद्धकीर्तिनाम् । शुचीनां – ‘योऽर्थे शुचिः स हि शुचिर्न मृद्वारिशुचिः शुचिः’, ‘क्षेत्रज्ञस्येश्वरज्ञानात् विशुद्धिः परमा मता’ (याज्ञवल्क्यस्मृतिः ३.३४) इत्यादिप्रसिद्धसर्वप्रकारशुद्धिमताम् । एतेन प्रयोजान्तरसङ्गरूपाशुद्धिराहित्यं चाभिप्रेतम् । युक्तानाम् – आत्मावलोकनक्षमाणाम् । यद्वा, त्वया सह नित्ययोगमाशंसमानानाम्, त्वदनुभवविश्लेषरहितानामिति वा । गुणपुरुषतत्त्वस्थितिविदाम् – त्रिगुणात्मकप्रकृतेः पुरुषस्य च तत्त्वस्थितिं याथात्म्यप्रतिष्ठां विजानताम् । यद्वा, प्रकृतिपुरुषतत्त्वयोः स्वरूपस्वभावादिव्यवस्थितिवेदिनामित्यर्थः । निसर्गादित्यादि । जन्मप्रभृतित्वच्चरणारविन्दनियतभक्तीनामित्यर्थः । ईदृशव्यतिरिक्तो हि निन्दितः पितृभिः ‘मा जनिष्ट’ (वराहपुराणे) इत्यादिना । अत्र युक्तानामित्यादिपदत्रयं स्वपूर्वेषु यथार्हं कर्मयोगज्ञानयोगभक्तियोगान्वयं वा विवक्षति । पापेष्वात्मा बुद्धिर्यस्य स पापात्मा । यद्वा पापमेव स्वरूपं स्वभावो यस्य सोऽहं पापात्मेति स्वनिन्दाप्रकर्षार्थ औपचारिकः प्रयोगः । स्मर्यते हि ‘मानुष्यं प्राप्य लोकेऽस्मिन् मूको वा वधिरोऽपि वा । नापक्रामति संसारात् स खलु ब्रह्महा भवेत् ॥’ इति । वाराहे च ‘लब्ध्वा तु मानुषं देहं पञ्चभूतसमन्वितम् । मामेव न प्रपद्यन्ते ततो दुःखतरं नु किम्? ॥’ इति । नारसिंहे च ‘शुभमिदमुपलभ्य मानुषत्वं सुकृतशतेन वृथेन्द्रियार्थहेतोः । रचयति, कुरुते न मोक्षमार्गम्, स दहति चन्दनमाशु भस्महेतोः ॥’ इति । अधिकारानुरूपमुपायं त्वमेव प्रयच्छे(च्छसी)त्यभिप्रायेण संबोधयति – शरणदेति । यद्वा, मत्स्वभावादसत्कल्पमपि महायोगिवंशजननं त्वत्स्वभावात् त्वमेव प्रस्तुतविषयमच्छिक्षणव्याजतया स्वीकृत्योपायपूर्तिं कुरुष्वेति भावः । तमस्यधोऽधो निमज्जामीत्यन्वयः । तमश्शब्द इह सम्यक्प्रकाशविरुद्धमज्ञानं विपरीतज्ञानं चाभिसन्धत्ते । तमो गुणमयी प्रकृतिर्वा । तमसः समुद्रस्थानीयत्वमभिप्रेत्य मज्जनशब्दः । एतेन स्वपरप्रकाशराहित्यं च सूच्यते । मद्वंश्यास्त्वदनुभवरसे निमज्जन्ति, अहं तु तमसि निमज्जामीति निर्वेदविशेषश्च । ‘महता पुण्यपण्येन क्रीतेयं कायनौस्त्वया । प्राप्तुं दुःखोदधेः पारं त्वर यावन्न भिद्यते ॥’ (वराहपुराणे) इति संसारतरणहेतुतया त्वद्दत्तेन शरीरेणैव संसारे निमज्जामीत्युक्तं भवति । अधोऽध इत्यनेन स्वेनान्यैश्च स्वस्याशक्योद्धरणत्वमभिप्रेतम् । निमज्जामीति वर्तमानव्यपदेशः पापवशात् तादृशस्य तमसोऽद्याप्यनुवृत्तिं द्योतयति । एतेन स्वयमुपायान्तरानर्हस्य मे त्वत्प्राप्त्यर्थं सर्वंसहे त्वयि भरन्यासश्छद्मस्तुतिनिबन्धोऽपि त्वयैव यथावस्थितः कार्य इति विज्ञापितं भवति ॥ ६१ ॥
 </details>
+</details>
+
+<details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>वेङ्कतनाथार्यः - सङ्गतिः</summary>
 
@@ -1698,6 +1731,7 @@ This prayer of Alavandar to save him from sinking into the abyss of ignorance (s
 इति प्रागुक्त-कार्पण्य-स्थेम्ने  
 स्व-दोषाद् भीतस्य शरण्य-गुणैर् आश्वासनीयत्वं द्रढयितुं च  
 ‘पापात्मा’ (श्लो. ६१) इति सङ्गृहीतमेव विस्तृणीते –
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1736,8 +1770,6 @@ I am the epitome of all bad qualities as enlisted here: One who has crossed the 
 I who have transgressed all the regulations of the śāstra s  
 who am mean, fickle-minded, cavious, ungrateful, arrogant, lustful, deceitful, wicked and sinful?"
 </details>
-</details>
-
 
 <details><summary>MS Rajajee (En)</summary>
 
@@ -1749,7 +1781,6 @@ Self-deprecation while worshipping the Lord is a common device used by the great
 
 "After making me say these unique and unvolitional words "I am yours, I have to be protected by you", You should not, like others, stand helplessly before Your queens, with Your virtues, overcome by my sins...."(Sloka 54).
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -2045,14 +2076,18 @@ Self-deprecation while worshipping the Lord is a common device used by the great
 इत्यादिमुक्तविषयश्रुत्युक्ताः सर्वे व्यापाराः स्वाम्य्-अभिमत-कैङ्कर्य-रूपाः सूच्यन्ते ॥ ६२ ॥
 
 </details>
+</details>
 
 ## क्षमा-स्मृतिः, महाविश्वासः
+<details><summary>सर्वा अवतारिकाः</summary>
+
 <details><summary>वेङ्कतनाथार्यः - सङ्गतिः</summary>
 
 एवंविधस्यापि स्वस्य यत् किञ्चिद्-व्याज-मात्रेण  
 सर्वेषाम् अपराधानां क्षन्तव्यत्वे प्राङ्-न्यायम् अपि दर्शयति –
 
 रघुवरेति । 
+</details>
 </details>
 
 
@@ -2090,8 +2125,6 @@ Meaning according to Sri V. Madhavakkannan: Oh the zenith of Raghu vamsa! The va
 
 The episode of Sisupala is well known. It is chronicled in the Srimad Bhagavatham. Jaya and Vijaya, the attendants of the Lord, at Vaikuntha, had prevented the Kumaras from having an audience with Lord Vishnu. The sages cursed them that they should eternally be asuras, after being born in the world. On the intervention of the Lord, the curse was modified. They were to be born as asuras, but thrice and in all the births they were to meet their death at the hands of the Lord. Though they were in constant conflict with the Lord, in each birth, their thoughts were always centred on the Lord. In succession they were born as Hiranyakasipu and Hiranyaksha, Ravana and Kumbhakarna, Sisupala and Dantavaktra. In all the cases, they were killed by the Lord. The manner of death of Sisupala was as follows. In a Rajasuya Yaga conducted by Yudhishthira, all the kings including Krishna, from Dwaraka, had been invited. A question arose, as to whom 'agrapuja' was to be done. Sahadeva suggested that it should be done to Krishna, who had stood by the Pandavas and was a respected elder statesman. Sisupala opposed this and made contemptuous remarks against Krishna, both because of past enmity and because of jealousy. When, in addition to the abusive speech, Sisupala sought to attack Krishna, the Lord beheaded Sisupala with his disc. Says the Bhagavatham (Skanda X Chapter 74) "while all the world looked on, a centre of brilliance, coming out of the dead body of Sisupala, was found to reach Krishna and get absorbed in him, like a meteor falling on the earth. Continously communing in confrontation with the Lord as his enemy, during three births, he attained to his being. For, continuous contemplation turns one into the nature of one contemplated upon....." It is to these two episodes that Alavandar makes a reference and states that there is no transgression that the Lord will not forgive - one has to turn to Him with concentration. He then becomes the refuge.
 </details>
-</details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -2143,6 +2176,9 @@ The episode of Sisupala is well known. It is chronicled in the Srimad Bhagavatha
 ननु देहपातावधिनिरन्तरापराधस्य शिशुपालस्य केन व्याजेन मुक्तिः प्राप्तेति चेत्; इह तावत्प्रागेव भगवल्लोकविशेषवासिनः शापाक्रान्तस्य प्रतिकूलजन्मत्रयान्ते मुक्तिर्भविष्यतीति प्रतिविधाननियतिः परमं निदानम् । अत एव ह्युपात्तचक्रे वधोद्यते भगवति शिशुपालस्य प्रद्वेषसंस्कारभूयस्तयाऽपि निरन्तरस्मृतिमतः प्रकाशितपारम्यं भगवद्रूपं पश्यतोऽनुकूलावस्थाप्राप्तिरुच्यते । ‘अपगतद्वेषानुबन्धो भगवन्तमद्राक्षीत्, तावच्च भगवच्चक्रेणाशु व्यापादितः, तत्स्मरणदग्धाखिलाघसञ्चयो भगवताऽन्तमुपानीतस्तस्मिन्नेव लयमुपययौ’ (वि.पु.) इति ॥ ६३ ॥
 
 </details>
+</details>
+
+<details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>वेङ्कतनाथार्यः - सङ्गतिः</summary>
 
@@ -2150,6 +2186,7 @@ The episode of Sisupala is well known. It is chronicled in the Srimad Bhagavatha
 तथा त्वद्-व्रत-विशेषानुसन्धानान् निर्भरश् चास्मीत्य्  
 अभिप्रायेण ‘सकृदेव प्रपन्नाय’ (रामा.यु. १८.३) इति श्लोकोक्तं ममापि साधारणमित्याह –
 नन्विति । 
+</details>
 </details>
 
 
@@ -2191,8 +2228,6 @@ The hymnologist has this episode in mind and therefore says that if a person sur
 
 We have quoted several slokas of Desika on the subject of 'Prapatti', 'Saranagati', during the course of this work. We will quote two more slokas from Saranagati Dipika. Says Desika: "O Lord, long ago you yourself truly said that compassion to those who seek refuge is the highest virtue. Because You are the one who gives refuge, You are now being reminded by me. Indeed, these undertakings of Yours are meant for people like me, is it not? (Sloka 45) "O Lord, Your forgiveness which was established as true in the case of Kakasura, Siva and others and which always devours the sins of those who try to say 'protect me' should not exclude me among beings" (Sloka 46) 
 </details>
-</details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -2239,6 +2274,7 @@ We have quoted several slokas of Desika on the subject of 'Prapatti', 'Saranagat
 तेभ्यः सर्वेभ्यः समधिकं निरङ्कुश-स्वातन्त्र्येण सर्वेश्वरेणाप्य् अनतिलङ्घनीय-स्वासाधारण-स्वाङ्गीकार-हेतुम् आह –
 अकृत्रिमेति ॥ 
 </details>
+</details>
 
 ## आचार्य-सम्बन्ध-महत्त्वम्
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2276,8 +2312,6 @@ In the first three slokas, obeisance had been offered to Nathamuni. In the last 
 This sloka underscores the fact that service to the feet of the Acharya is a sure pathway to liberation.
 
 </details>
-</details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -2408,7 +2442,6 @@ This sloka underscores the fact that service to the feet of the Acharya is a sur
 इति निर्धार्य तद्-अधीन-भगवत्-प्रसादेन निर्भयः प्रहृष्टश् चासीत्॥
 </details>
 
-
 <details><summary>वेङ्कतनाथार्यः - सङ्गतिः</summary>
 
 इति किल निगमान्त-भागधेय-  
@@ -2435,8 +2468,8 @@ This sloka underscores the fact that service to the feet of the Acharya is a sur
 
 </details>
 
-
 <details><summary>MS Rajajee (En)</summary>
 
 Conclusion: The Stotra Ratna, the hymn of 65 slokas, is a bench mark in Vaishnavite literature. It greatly influenced Bhagavan Ramanuja. This stotra brings out the essential teaching that the Lord is the means, the end and the goal of human endeavour. It also brings out the significance of the Dvayamantra. The sloka brings out clearly the efficacy of 'prapatti' in attaining liberation. The supremacy of Lord Vishnu is highlighted in many a verse, including indicating how the entire universe evolves out of him and is absorbed by him. The sovereignty of the Lord is impressed on us by highlighting His compassion, His beatific form and His eternally benevolent activities. This hymn is the centre piece of the concept of the Supreme Being and the concept of Surrender to him.
+</details>
 </details>

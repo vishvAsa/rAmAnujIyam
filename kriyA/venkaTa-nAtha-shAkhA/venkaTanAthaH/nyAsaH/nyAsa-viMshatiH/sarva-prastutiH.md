@@ -17,6 +17,8 @@ nyAsa viMshati -- vyAkhyA.
 “At the desire of good and godly men” svAmI deshika has himself written a commentary on nyAsa viMshati by way of “di~NmAtra᳚, indicating the way or method. That commentary which is in Sanskrit Prose is given separately at pages 201 to 208. tattva-muktAkalApa is the only other work of deshika in Sanskrit for which he himself has furnished a commentary. That is for tattva, this is for upAya.
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>shaThakopa - Intro</summary>
 
 OVERVIEW OF NYASA VIMSATI 
@@ -32,7 +34,6 @@ adiyEn will follow latter mostly. Then, there are two more commentaries by:
 
 Dr. V.N. VedAntha Desikan Swamy has edited all these commentaries and has given us a beautiful summary for each of these slOkams. adiyEn will attempt to include the highlights from all these commentaries.
 </details>
-
 
 <details><summary>shaThakopa - meters</summary>
 
@@ -52,7 +53,6 @@ The ten slOkams of nyAsa Dasakam are in the short anushtub meter. The twenty two
 One is inclined to think that Swami Desikan chose seven meters to perform his SaraNaagathy to the Saptha PrAkAra Madhyan, Sri RanganAthan. 
 
 </details>
-
 
 <details><summary>shaThakopa - topics, org</summary>
 
@@ -79,6 +79,7 @@ The first two of the twenty two slOkams focus on AcArya lakshaNam, while the thi
 The next 17 slOkams cover the svaroopam of Prapatthi, its five angams, doubts about these angams and samAdhAnam for those doubts. It has been suggested that the magnum opus of Swamy Desikan, Srimad Rahasya thraya Saaram is an elaboration of these seventeen slOkams. 
 
 </details>
+</details>
 
 
 ## गुरुः
@@ -93,6 +94,8 @@ The next 17 slOkams cover the svaroopam of Prapatthi, its five angams, doubts ab
 स्खालित्ये **शासितारं** स्व-पर-हित-परं  
 देशिकं भूष्णुर् **ईप्सेत्**+++(<- आप्)+++ ॥ 1 ॥+++(5)+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>स्व-टीका</summary>
 
@@ -135,7 +138,6 @@ You just want to buy a plane ticket - no need to check for riding skills.)
 जीवात्म-साक्षात्कारस् तु नानालिङ्गैर् एवानुमेयम् इति देशिकः।  
 सत्य् एवम्, परम-पुरुष-स्वरूप-साक्षात्कारोऽपि तादृशैर् लिङ्गैर् एवानुमेयस् स्यात्।
 </details>
-
 
 <details><summary>English</summary>
 
@@ -183,7 +185,6 @@ Swamy Desikan instructs that one who seeks sathgathi \(bhUshNu:\) should seek a 
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 सिद्धं सत्सम्प्रदाये स्थिरधियमनघं  
@@ -194,6 +195,7 @@ Swamy Desikan instructs that one who seeks sathgathi \(bhUshNu:\) should seek a 
 दीर्घबन्धुं दयालुं  
 स्खालित्ये शासितारं स्वपरहितपरं  
 देशिकं भूष्णुरीप्सेत् ॥ 1 ॥
+</details>
 </details>
 
 
@@ -206,6 +208,8 @@ Swamy Desikan instructs that one who seeks sathgathi \(bhUshNu:\) should seek a 
 निष्प्रत्यूहानृशंस्यान्, नियत-रसतया नित्य-शेषित्व-योगात्+++(4)+++  
 **आचार्यः** सद्भिर् अप्रत्य्-उपकरण-धिया देववत् स्याद् **उपास्यः** ॥ 2 ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>स्व-टीका</summary>
 
@@ -231,7 +235,6 @@ Swamy Desikan instructs that one who seeks sathgathi \(bhUshNu:\) should seek a 
 इत्याद्य् अभिप्रेत्य **अप्रत्युपकरणधिया**  इत्युक्तम् ॥ २॥
 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -285,13 +288,13 @@ magnAn uddharatE lOkAn kaaruNyAcchAstrapANinA ||
 It is therefore impossible for us to discharge our debt of gratitude \(indebtedness\) to both the AcAryan and Bhagavaan, who need to be worshipped at the same level. AcAryan is our “nadamAdum dhaivam”.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 अज्ञानध्वान्तरोधादघपरिहरणादात्मसाम्यावहत्वात्  
 जन्मप्रध्वंसिजन्मप्रदगरिमतया दिव्यदृष्टिप्रभावात् ।  
 निष्प्रत्यूहानृशंस्यान्नियतरसतया नित्यशेषित्वयोगात्  
 आचार्यः सद्भिरप्रत्युपकरणधिया देववत् स्यादुपास्यः ॥ 2 ॥
+</details>
 </details>
 
 ## शिष्यः
@@ -303,6 +306,8 @@ It is therefore impossible for us to discharge our debt of gratitude \(indebtedn
 शान्तो दान्तो ऽनसूयुः, शरणम् **उपगतः**, शास्त्र-विश्वास-शाली  
 **शिष्यः**, प्राप्तः परीक्षां, कृत-विद्, अभिमतं तत्त्वतः **शिक्षणीयः** ॥ 3 ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>स्व-टीका</summary>
 
@@ -359,13 +364,13 @@ He is a BhAgavatha sEvAparan. BhAgavatha Kaimkaryam comes natural to him.
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 सद्बुद्धिः साधुसेवी समुचितचरितस्तत्त्वबोधाभिलाषी  
 शुश्रूषुस्त्यक्तमानः प्रणिपतनपरः प्रश्नकालप्रतीक्षः ।  
 शान्तो दान्तोऽनसूयुः शरणमुपगतः शास्त्रविश्वासशाली  
 शिष्यः प्राप्तः परीक्षां कृतविदभिमतं तत्त्वतः शिक्षणीयः ॥ 3 ॥
+</details>
 </details>
 
 
@@ -377,6 +382,8 @@ He is a BhAgavatha sEvAparan. BhAgavatha Kaimkaryam comes natural to him.
 एतस्माद् एव पुंसां भयम्, इतरद् अपि **प्रेक्ष्य मोज्झीस्** तद्-आज्ञाम्  
 इत्य् एकान्तोपदेशः प्रथमम् इह गुरोर् एक-चित्तेन **धार्यः** ॥ 4 ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>स्व-टीका</summary>
 
@@ -438,13 +445,13 @@ pradhAna amsam, tasya ca nityAnusandhEyatvam Aaha \(For the one, who desires Mok
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 स्वाधीनाशेषसत्तास्थितियतनफलं विद्धि लक्ष्मीशमेकं  
 प्राप्यं नान्यं प्रतीया न च शरणतया कञ्चिदन्यं वृणीयाः ।  
 एतस्मादेव पुंसां भयमितरदपि प्रेक्ष्य मोज्झीस्तदाज्ञाम्  
 इत्येकान्तोपदेशः प्रथममिह गुरोरेकचित्तेन धार्यः ॥ 4 ॥
+</details>
 </details>
 
 ## उपाय-विभागः
@@ -457,11 +464,12 @@ pradhAna amsam, tasya ca nityAnusandhEyatvam Aaha \(For the one, who desires Mok
 यच् **चाहुस्** तद्-विकल्पः सम इति कतिचित् तत्-फलस्याविशेषात् ॥ 5 ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>स्व-टीका</summary>
 
 ईदृशोपदेशलब्धसम्यग्ज्ञानस्य पुरुषस्य "अनित्यमसुखं लोकमिमं प्राप्य भजस्व माम्", " मामेकं शरणं व्रज" इत्यादिभिरपवर्गोपायतया विहितयोः भक्तिप्रपत्त्योः अधिकारिव्यवस्थामाह    (/ अधिकारव्यवस्था) - **मोक्षोपय** इति ॥ ५॥
 </details>
-
 
 <details><summary>English</summary>
 
@@ -512,13 +520,13 @@ two paths to mOksham are not equal as some say; they are not indiscriminately av
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 मोक्षोपायार्हतैवं भवति भवभृतां कस्यचित् क्वापि काले  
 तद्वद्भक्तिप्रपत्त्योरधिकृतिनियमस्तादृशा स्यान्नियत्या ।  
 शक्ताशक्तादितत्तत्पुरुषविषयतः स्थाप्यते तद्व्यवस्था  
 यच्चाहुस्तद्विकल्पः सम इति कतिचित्तत्फलस्याविशेषात् ॥ 5 ॥
+</details>
 </details>
 
 
@@ -530,6 +538,8 @@ two paths to mOksham are not equal as some say; they are not indiscriminately av
 तस्मात् कैम्-उत्य-सिद्धं, भगवति तु भर-न्यास-विद्याऽनुभावं  
 धर्म-स्थेयाश् च पूर्वे स्व-कृतिषु बहुधा **स्थापयाञ् चक्रुर्** एवम् ॥ 6 ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>स्व-टीका</summary>
 
@@ -569,13 +579,13 @@ SaraNaagathy done at the feet of a Samartha-KaaruNeekan \(capable and merciful o
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 सानुक्रोशे समर्थे प्रपदनमृषिभिः स्मर्यतेऽभीष्टसिद्ध्यै  
 लोकेऽप्येतत् प्रसिद्धं न च विमतिरिह प्रेक्ष्यते क्वापि तन्त्रे ।  
 तस्मात् कैमुत्यसिद्धं भगवति तु भरन्यासविद्यानुभावं  
 धर्मस्थेयाश्च पूर्वे स्वकृतिषु बहुधा स्थापयाञ्चक्रुरेवम् ॥ 6 ॥
+</details>
 </details>
 
 
@@ -587,6 +597,8 @@ SaraNaagathy done at the feet of a Samartha-KaaruNeekan \(capable and merciful o
 मैवं - घोरापराधैः सपदि गुरु-फले न्यास-मात्रेण लभ्ये  
 शङ्का पार्ष्णि-ग्रहार्हा +++(→गुर्वी)+++ **शमयितुम् उचिता** +++("सकृद् एव प्रपन्नाय"→)+++ हेतुभिस् तत्-तद्-अर्हैः ॥ 7 ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>स्व-टीका</summary>
 
@@ -676,13 +688,13 @@ relationship to us. He can not cut that relationship asunder. He becomes overcom
 Reflections on the episodes relating to SaraNaagathy in Srimath RaamAyaNam \(VibheeshaNa SaraNaagathy\), Mahaa BhAratham \(Lord KrishNaa’s charama slOkam\) and PurANams \(VarAha charama slOkam\) strengthen our Mahaa ViwAsam. **The merciful glances of the SadAcAryan also yield the same** **results. **
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 शास्त्रप्रामाण्यवेदी ननु विधिविषये निर्विशङ्कोऽधिकारी  
 विश्वासस्याङ्गभावे पुनरिह विदुषा किं महत्वं प्रसाध्यम् ।  
 मैवं घोरापराधैः सपदि गुरुफले न्यासमात्रेण लभ्ये  
 शङ्का पार्ष्णिग्रहार्हा शमयितुमुचिता हेतुभिस्तत्तदर्हैः ॥ 7 ॥
+</details>
 </details>
 
 
@@ -694,6 +706,8 @@ Reflections on the episodes relating to SaraNaagathy in Srimath RaamAyaNam \(Vib
 तस्मात् क्षेत्रे तद्-अर्हे सुविदित-समयैर् देशिकैः सम्यग् **उप्तं**  
 मन्त्राख्यं मुक्ति-बीजं परिणति-वशतः **कल्पते** सत्-फलाय ॥ 8 ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>स्व-टीका</summary>
 
@@ -721,7 +735,6 @@ Reflections on the episodes relating to SaraNaagathy in Srimath RaamAyaNam \(Vib
 
 -- इति ॥ ८॥
 </details>
-
 
 <details><summary>English</summary>
 
@@ -762,6 +775,7 @@ Following the logic of Kaimutya neethi, learned people have agreed to the above 
 नेहाभिक्रान्तिनाशो न च विहतिरिह प्रत्यवायो भवेदित्युक्तं कैमुत्यनीत्या प्रपदनविषये योजितं शास्त्रविद्भिः ।  
 तस्मात् क्षेत्रे तदर्हे सुविदित समयैर्देशिकैः सम्यगुप्तं मन्त्राख्यं मुक्तिबीजं परिणतिवशतः कल्पते सत्फलाय ॥ 8 ॥
 </details>
+</details>
 
 
 ## साक्षान्-मोक्ष-कारणता
@@ -772,6 +786,8 @@ Following the logic of Kaimutya neethi, learned people have agreed to the above 
 साक्षान् मोक्षाय चासौ **श्रुत**, इह तु मुधा बाध-शङ्का गुणाढ्ये  
 तन्निष्ठो ह्य् अन्यनिष्ठान् **प्रभुर् अतिशयितुं** कोटि-कोट्य्-अंशतोऽपि ॥ 9 ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>स्व-टीका</summary>
 
@@ -854,6 +870,7 @@ The Sruthi itself states that Prapatthi is the direct cause for Moksham. The 36 
 न्यासः प्रोक्तोऽतिरिक्तं तप इति कथितः स्वध्वरश्चास्य कर्ताऽहिर्बुध्न्योऽप्यन्ववादीदगणि दिविषदाम् उत्तमं गुह्यमेतत् ।  
 साक्षान्मोक्षाय चासौ श्रुत इह तु मुधा बाधशङ्का गुणाढ्ये तन्निष्ठो ह्यन्यनिष्ठान् प्रभुरतिशयितुं कोटिकोट्यंशतोऽपि ॥ 9 ॥
 </details>
+</details>
 
 
 ## नाङ्गमात्रा प्रपत्तिर् उक्ता
@@ -864,6 +881,8 @@ The Sruthi itself states that Prapatthi is the direct cause for Moksham. The 36 
 आख्या-रूपादि-भेदः श्रुत इतर-समः किञ् च भिन्नो ऽधिकारः  
 शीघ्र-प्राप्त्य्-आदिभिः **स्याज् जगुर्** इति च मधूपासनादौ व्यवस्थाम् ॥ 10 ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>स्व-टीका</summary>
 
@@ -883,7 +902,6 @@ The Sruthi itself states that Prapatthi is the direct cause for Moksham. The 36 
 **इतरसमः**  - विद्यान्तरसमः । **किं च** इत्यादिना प्राग्दरिताधिकारि भेद स्मारणम् (/ किं चेत्यादि प्राग्दर्शितधिकारिभेदस्मारणम् । भाष्ये तु प्रपत्तेः …) ) । स्वातन्त्र्येण मोक्षोपायत्वेन व्यावृत्त इहाधिकारो न स्यादिति शङ्कायां मधुविद्याद्य्दाहरणम् । भाष्ये तु प्रपत्तेः भक्त्यङ्गत्वोक्तिः न स्वातन्त्र्य बाधिका; विषय भेदादुभयाकारयोगिषु (/ स्वातन्त्र्यविषयबाधिक, … उभयाधिकारयोगिषु) क्वचिदन्यतरोक्तरविरोध्हात् ॥ १०॥
 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -911,13 +929,13 @@ Further, AcArya RaamAnuja has explicitly stated in His SaraNaagathy Gadhyam that
 Bhakthi is a continuous observance. The time of fruition of bhakthi and Prapatthi are different. Prapatthi bears fruit at the end of one’s life or earlier if desired. Bhakthi yields fruit in a delayed manner. Bhakthi upAyam demands 41 a candidate to be able and knowledgeable. Prapatthi expects the opposite: inability to pursue the rigorous Bhakthi upAyam and inadequacy in intellectual equipment. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 नानाशब्दादिभेदादिति तु कथयता सूत्रकारेण सम्यक्  
 न्यासोपासे विभक्ते यजनहवनवच्छब्दभेदादभाक्तात् ।  
 आख्यारूपादिभेदः श्रुत इतरसमः किञ्च भिन्नोऽधिकारः  
 शीघ्रप्राप्त्यादिभिः स्याज्जगुरिति च मधूपासनादौ व्यवस्थाम् ॥ 10 ॥
+</details>
 </details>
 
 
@@ -930,12 +948,13 @@ Bhakthi is a continuous observance. The time of fruition of bhakthi and Prapatth
 साङ्गे त्व् अष्टाङ्ग-योग-व्यवहृति-नयतः षड्-विधत्वोपचारः ॥ 11 ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>स्व-टीका</summary>
 
 "अङ्गत्वमेव प्रपत्तेः" इति पक्षः परिहृतः ।  
 अथ स्वातन्त्र्येऽपि निरङ्गकत्व-पक्षं परिहरति -- **अवगमितः** - "तदेकोपायता याच्ञा प्रपत्तिः", "अप्राधितो न गोपायेत्", "शरणं च प्रपन्नानाम्" इत्यादिभिः इति शेषः ।** तस्मात्** इत्यादिना "प्रपत्तेः कवचिदप्येवं परापेक्षा न विद्यते" इत्यस्य निर्विषयत्व (/ निरङ्गकत्व) शङ्काव्युदासः । तथा "षड्विधा शरणगतिः" इति वचनात् आग्नेयदि षट्कवत् आनुकूल्य  सङ्कल्पादि षट्कं संभूय एकं कारणं स्यादित्यत्रोत्तरम् -- **साङ्के तु**  इत्यादि । "न्यासः पञ्चाङ्गसंयुतः" इति व्यवस्थापकवचनानुगुणमङ्गाङ्गिभाव समुच्चयेन षड्विधत्व वचनं नेयमिति भावः ॥ ११॥
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -943,6 +962,7 @@ Bhakthi is a continuous observance. The time of fruition of bhakthi and Prapatth
 प्रस्पष्टं लोकदृष्ट्याऽप्यवगमित इह प्रार्थनाद्यङ्गयोगः ।  
 तस्मात् कर्माङ्गकत्वं व्यपनयति परापेक्षणाभाववादः  
 साङ्गे त्वष्टाङ्गयोगव्यवहृतिनयतः षड्विधत्वोपचारः ॥ 11 ॥
+</details>
 </details>
 
 
@@ -955,6 +975,8 @@ Bhakthi is a continuous observance. The time of fruition of bhakthi and Prapatth
 प्राशस्त्यं तत्र तत्र प्रणिदधति ततः सर्ववाक्यैककण्ठ्यम् ॥ 12 ॥
 </details>
 
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>स्व-टीका</summary>
 
@@ -973,6 +995,7 @@ Bhakthi is a continuous observance. The time of fruition of bhakthi and Prapatth
 अङ्गेष्वङ्गित्ववादः फलकथनमिह द्वित्रिमात्रोक्तयश्च  
 प्राशस्त्यं तत्र तत्र प्रणिदधति ततः सर्ववाक्यैककण्ठ्यम् ॥ 12 ॥
 </details>
+</details>
 
 
 ## प्रपत्तिलक्षणम्
@@ -984,11 +1007,12 @@ Bhakthi is a continuous observance. The time of fruition of bhakthi and Prapatth
 यद् वाऽनेकार्थ-भावाद् भवति हि विविधः पालनीयत्व-हेतुः ॥ 13 ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>स्व-टीका</summary>
 
 प्रस्तुत-मुख्योपचार-प्रयोग-व्यवस्थापनाय प्रपत्तिलक्षणं शोधयति -- **प्रणयो**ऽत्र याच्ञा । **आज्ञा**  - आज्ञाकरणम् । **आदि**शब्देन भृतिदानादिसङ्ग्रहः । **अनेकार्थभावात्**  - शरणशब्दस्य अनेकार्थरूढत्वादित्यर्थः । प्रपदनरूपत्वाभावेऽपि केषाञ्चित् गृहागमनादीनां रक्ष्यताहेतुत्वं प्रसिद्धमित्याभेप्रेत्य** भवति च** इत्यादिकमुक्तम् ॥ १३॥
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -996,6 +1020,7 @@ Bhakthi is a continuous observance. The time of fruition of bhakthi and Prapatth
 दृष्टा नात्र प्रपत्तिव्यवहृतिरिह तन्मेलने लक्षणं स्यात् ।  
 गेहागत्यादिमात्रे निपततु शरणागत्यभिख्योपचारात्  
 यद्वाऽनेकार्थभावाद्भवति हि विविधः पालनीयत्वहेतुः ॥ 13 ॥
+</details>
 </details>
 
 
@@ -1008,11 +1033,12 @@ Bhakthi is a continuous observance. The time of fruition of bhakthi and Prapatth
 स्वाभीष्टानन्यसाध्यावधिरिह तु भरन्यासभागोऽङ्गिभूतः ॥ 14 ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>स्व-टीका</summary>
 
 एवं लौकिक-वैदिक-सर्व-प्रपत्तीनां साधारणरूपम् उक्तम् । (/ साधारणरूपत्वमुक्तम्) । अथ मोक्षैकप्रयोजनायां प्रपत्तौ सर्वनिवृत्ति धर्मसाधारणं स्वाभाविक परशेषत्वानुसन्धानादिरूपं विशेषमाह -- **आत्मीयं** \ उपायफलादि । **आत्मा** च **आत्मीया**श्चेति यावन्तः अर्थाः सन्ति प्रमाणसिद्धाः तावतां सर्वेषां भगवच्छेषत्वानुसन्धानं कार्यम् । तच्चानुसन्ध्रानमुपायदशयामपि निवृत्तिधर्मविधिस्वाभाव्यादनुवर्तते । इह चामुत्र च स्वयम्प्रयोजने कैञ्ण्कर्ये स्वत एव भवति । अङ्गिभूतभरन्यासांशस्तु न यावदर्थे; किन्तु यथालोकं यावदनन्यसाध्यं स्वाभीष्टं तावत्येव भवतीत्यर्थः ॥ १४॥
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -1020,6 +1046,7 @@ Bhakthi is a continuous observance. The time of fruition of bhakthi and Prapatth
 तत्त्वज्ञानात्मकं तत् प्रथममथ विधेः स्यादुपाये समेतम् ।  
 कैङ्कर्याख्ये पुमर्थेऽप्यनुषजति तदभ्यर्थनाहेतुभावात्  
 स्वाभीष्टानन्यसाध्यावधिरिह तु भरन्यासभागोऽङ्गिभूतः ॥ 14 ॥
+</details>
 </details>
 
 
@@ -1032,6 +1059,8 @@ Bhakthi is a continuous observance. The time of fruition of bhakthi and Prapatth
 ब्रह्मास्त्रन्याय उक्तस्तदिह न विहतो धर्म आज्ञादिसिद्धः ॥ 15 ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>स्व-टीका</summary>
 
 > सर्वशक्तौ भरं न्यस्यतः सर्वधर्मत्यागवचनात्  
@@ -1041,13 +1070,13 @@ Bhakthi is a continuous observance. The time of fruition of bhakthi and Prapatth
 इत्यत्राह -- **क्वचित्** -- चापलात् अशक्यप्रवृत्ते कस्मिंश्चिदधिकारिणि । **अन्यसम्मेलने** - प्रपत्त्यङ्गच्युतिरिक्तानां तदर्थतया स्वीकृतौ । तत् - तस्मात् धर्माणां स्वरूपत्यागस्य प्रपत्यङ्गत्वभावात् तेषां प्रपत्यङ्गत्वेनानुपादानाच्च  (/ तस्मात् दत्तः सर्वधर्माणां … प्रपथ्यर्थत्वेनाप्रतिपादनाच्च) इत्यर्थः । सर्वधर्मत्यागवचनस्य अत्र सर्वार्विरुद्धेषु अर्थान्तरेषु सम्भवत्सु तत्द्विपरीतार्थकल्पनं न युक्तमिति भावः । एतेन अलेपकादिपक्षाश्च प्रतिक्षिप्ताः ॥ १५॥
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 न्यासादेशेषु धर्मत्यजनवचनतोऽकिञ्चनाधिक्रियोक्ता  
 कार्पण्यं वाऽङ्गमुक्तं भजनवदितरापेक्षणं वाऽप्यपोढम् ।  
 दुःसाधेच्छोद्यमौ वा क्वचिदुपशमितावन्यसम्मेलने वा  
 ब्रह्मास्त्रन्याय उक्तस्तदिह न विहतो धर्म आज्ञादिसिद्धः ॥ 15 ॥
+</details>
 </details>
 
 
@@ -1059,6 +1088,8 @@ Bhakthi is a continuous observance. The time of fruition of bhakthi and Prapatth
 तत् प्राप्य-प्रापकैक्यं सकल-फल-दतां न्यासतो ऽन्यानपेक्षां  
 प्राधान्याद् यं च किञ्चित् **प्रथयति** स परं श्री-सखे मुक्त्य्-उपाये ॥ 16 ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>स्व-टीका</summary>
 
@@ -1078,13 +1109,13 @@ Bhakthi is a continuous observance. The time of fruition of bhakthi and Prapatth
 एतेन निर्विशाद्वैतद्बुद्धि (/ एवं निर्विशेशा ( ????  ) निरस्ताः (/ एवं निर्विशेषा) वेदितन्याः?? ॥ १६॥
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 आदेष्टुं स्वप्रपत्तिं तदनुगुणगुणाद्यन्वितं स्वं मुकुन्दो  
 मामित्युक्त्वैकशब्दं वदति तदुचितं तत्र तात्पर्यमूह्यम् ।  
 तत् प्राप्यप्रापकैक्यं सकलफलदतां न्यासतोऽन्यानपेक्षां  
 प्राधान्याद्यं च किञ्चित् प्रथयति स परं श्रीसखे मुक्त्युपाये ॥ 16 ॥
+</details>
 </details>
 
 
@@ -1097,11 +1128,12 @@ Bhakthi is a continuous observance. The time of fruition of bhakthi and Prapatth
 साध्योपायस्तु भक्तिर्न्यसनमिति पृथक्तद्वशीकारसिद्ध्यै ॥ 17 ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>स्व-टीका</summary>
 
 उक्तार्थस्थिरीकरणाय सामान्यत उपायशब्दार्थं (विवृण्वन्) सिद्धसाध्योपायविशेषौ तत्प्रयोजनं च विभजते -- समर्थितमेव साङ्गभरन्यासं यथावदनुष्टनाय मुखभेदेन शिक्षयन् तद्विषयकर्तव्यशेषं नास्तीत्याह-- **यस्मै**  प्रयोजनाय इति शेषः । **सकृत्**  इत्यनेन उपासनवद्वृत्तिसापेकषत्वं (/ उपासनवदस्यावृत्ति) नास्तीत्युच्यते । "सकृत् कृतः शास्रार्थः" इत्यस्यान्नापवादो नास्ति । प्रत्युत "सकृदेव" इत्यादिभिः अनुग्रह एव । **सदा** --  यावत्फलप्राप्तीत्यर्थः ॥ १७॥
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -1109,6 +1141,7 @@ Bhakthi is a continuous observance. The time of fruition of bhakthi and Prapatth
 शास्त्रे लोके च सिद्धः स पुनरुभयथा सिद्धसाध्यप्रभेदात् ।  
 सिद्धोपायस्तु मुक्तौ निरवधिकदयः श्रीसखः सर्वशक्तिः  
 साध्योपायस्तु भक्तिर्न्यसनमिति पृथक्तद्वशीकारसिद्ध्यै ॥ 17 ॥
+</details>
 </details>
 
 
@@ -1121,6 +1154,8 @@ Bhakthi is a continuous observance. The time of fruition of bhakthi and Prapatth
 यस्मै स न्यस्तभारः सकृदथ तु सदा न प्रयस्येत् तदर्थम् ॥ 18 ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>स्व-टीका</summary>
 
 ननु न्यासनिष्ठमेव  "तस्यैवं विदुषः" इति परामृश्य,  
@@ -1128,13 +1163,13 @@ Bhakthi is a continuous observance. The time of fruition of bhakthi and Prapatth
 सा च "यन्मरणं तदवभृथः" इत्यन्ता यज्ञदृष्टिरूपा च । अतो यावज्जीवं तदर्थं कर्तव्यस्य विधीयमानत्वात्, "न प्रयस्येत् तदर्थम्" इत्यनुपपन्नम् । मैवम् - तत्रापि हि न्यस्तभरस्य कर्तव्यान्तरनैरपेक्ष्यमेव विवक्षितम् । यदि तु प्रस्तुतविद्याङ्गत्तयाऽत्र यज्ञकॢप्तिर्विधीयते तर्हि दर्शपूर्णमासादीनां कॢप्तिर्न वाच्या । तेषां यज्ञोपयोगित्वाभावात् अश्रुतापूर्वतदन्वितयज्ञान्तरकल्पनमनेकशास्त्रार्थदृष्टिविधिकल्पनं (/ अश्रुतपूर्वं) चात्यन्तगौरवोपहतम् । एकस्यावभृतात् पूर्वमन्येषां कॢप्तिश्चानुपपन्ना । तस्मात् "एवं शरणमभ्येत्य भगवन्तं सुदर्शीनम् । अनुष्ठितक्रतुशतो भवत्येव न संशयः" इतिवत् यज्ञादिकं सर्वमस्य स्वतः सम्पन्नं भवतीति स्तुतिमात्रे तात्पर्य ग्राह्यम् । शारीरकभाष्यमपि एतदविरोधेन भाव्यम् ॥ १८॥
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 अत्यन्ताकिञ्चिनोऽहं त्वदपचरणतः सन्निवृत्तोऽद्य नाथ  
 त्वत्सेवैकान्तधीः स्यां त्वमसि शरणमित्यध्यवस्यामि गाढम् ।  
 त्वं मे गोपायिता स्यास्त्वयि निहितभरोऽस्म्येवमित्यर्पितात्मा  
 यस्मै स न्यस्तभारः सकृदथ तु सदा न प्रयस्येत् तदर्थम् ॥ 18 ॥
+</details>
 </details>
 
 
@@ -1146,6 +1181,8 @@ Bhakthi is a continuous observance. The time of fruition of bhakthi and Prapatth
 भक्ति-ज्ञानादि-वृद्धिं परिचरण-गुणान् सत्-समृद्धिं च +++(कैङ्कर्य-)+++युक्तां  
 नित्यं **याचेद्** अनन्यस् तद् अपि भगवतस् तस्य यद् वाऽऽप्तवर्गात् ॥ 19 ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>स्व-टीका</summary>
 
@@ -1180,13 +1217,13 @@ Bhakthi is a continuous observance. The time of fruition of bhakthi and Prapatth
 देवतान्तरेभ्यस् तदीयेभ्यश् च भक्त्यादिकम् अपि न याच्यम् इति सूच्यते ॥ १९॥
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 त्यक्त्वोपायानपायानपि परमजहन्मध्यमां स्वार्हवृत्तिं  
 प्रायश्चित्तं च योग्यं विगत ऋणततिर्द्वन्द्ववात्यां तितिक्षुः ।  
 भक्तिज्ञानादिवृद्धिं परिचरणगुणान् सत्समृद्धिं च युक्तां  
 नित्यं याचेदनन्यस्तदपि भगवतस्तस्य यद्वाऽऽप्तवर्गात् ॥ 19 ॥
+</details>
 </details>
 
 
@@ -1197,16 +1234,18 @@ Bhakthi is a continuous observance. The time of fruition of bhakthi and Prapatth
 कर्म प्रारब्धकार्यं प्रपदनमहिमध्वस्तशेषं द्विरूपं भुक्त्वा स्वाभीष्टकाले विशति भगवतः पादमूलं प्रपन्नः ॥ 20 ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>स्व-टीका</summary>
 
 उक्तप्रकारस्याधिकारिणः स्वाभिमत-काले परम-फल-प्राप्तिम् आह-- प्रपत्यङ्गत्वान्देऽपि "विहितत्वाच्चाश्रमकर्माऽपि" इति न्यायेन स्वतन्त्राधिकारसिद्धे शक्तस्यास्य कर्तव्यम् **आज्ञाकैङ्कर्यम्** । अकरणे प्रत्यवायरहितम् **अनुज्ञाकैङ्करयम्** ।**द्विरूपम्**  इति -- पुण्यपापरूपमित्यर्थः ॥ २०॥
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 आज्ञाकैङ्कर्यवृत्तिष्वनघगुरुजनप्रक्रियानेमिवृत्तिस्स्वार्हानुज्ञातसेवाविधिषु च शकने यावदिष्टं प्रवृत्तः ।  
 कर्म प्रारब्धकार्यं प्रपदनमहिमध्वस्तशेषं द्विरूपं भुक्त्वा स्वाभीष्टकाले विशति भगवतः पादमूलं प्रपन्नः ॥ 20 ॥
+</details>
 </details>
 
 
@@ -1219,6 +1258,8 @@ Bhakthi is a continuous observance. The time of fruition of bhakthi and Prapatth
 विंशत्या न्यासविद्यां व्यवृणुत सुधियां श्रेयसे वेङ्कटेशः ॥ 21 ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>स्व-टीका</summary>
 
 परम-पुरुषार्थ-साधिनीं भगवत्-प्रपत्तिं प्रमाणतः प्रभावतः प्रवक्तृतश् च विशिषन्  
@@ -1227,13 +1268,13 @@ Bhakthi is a continuous observance. The time of fruition of bhakthi and Prapatth
 "यो ब्रह्माणं विदधाति पूर्वम्" इत्यादिकया **श्रुत्या** ; " देवानां दानवानां च," " शरण्यं शरणं च (/ देवानां च शरण्यं शरणं)  त्वामाह्वार्दिव्या महर्षयः ",  " शरणं त्वां प्रपन्ना ये ध्यानयोगविवर्जिताः" इति **स्मृत्यादिभिश्च**;  "स्थिते मनसि सुस्वस्थे", "सकृदेव प्रपन्नाय", " सर्वधर्मान् परित्यज्य" इत्यादिभिः **भगवद्वाक्यवर्गैश्च** । **सिद्धाम्** - प्रमितामित्यर्थः । **भगवच्छब्दः** । **स्वातन्त्रे पारतन्त्र्येपि** - अव्यवधाबेन व्यवधानेन वा मुक्तिसाधनत्वे ; यद्वा स्वतन्त्राङ्गत्वविवादेऽपि इत्यर्थः **गुजननग्रन्थाः** स्तोत्रगद्यादयः ॥ २१॥
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 श्रुत्या स्मृत्यादिभिश्च स्वयमिह भगवद्वाक्यवर्गैश्च सिद्धां  
 स्वातन्त्र्ये पारतन्त्र्येऽप्यनितरगतिभिः सद्भिरास्थीयमानाम् ।  
 वेदान्ताचार्य इत्थं विविधगुरुजनग्रन्थसंवादवत्या  
 विंशत्या न्यासविद्यां व्यवृणुत सुधियां श्रेयसे वेङ्कटेशः ॥ 21 ॥
+</details>
 </details>
 
 
@@ -1246,11 +1287,12 @@ Bhakthi is a continuous observance. The time of fruition of bhakthi and Prapatth
 **न्यस्य** त्वत्-पाद-पद्मे वरद निज-भरं निर्भरो निर्भयोऽस्मि ॥ 22 ॥+++(५)+++
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विश्वास-टिप्पनी</summary>
 
 अन्यैर् उपायैर् अहं संत्यक्त इत्य् उक्तं चारु। 
 </details>
-
 
 <details><summary>स्व-टीका</summary>
 
@@ -1259,13 +1301,13 @@ Bhakthi is a continuous observance. The time of fruition of bhakthi and Prapatth
 अयमत्र मुमुक्षोरनुशासनीयसंम्रहः-- सदाचार्योपसत्तिधूर्वकं सम्यक् ज्ञानं संपाद्य, गुरुतरोपायान्तरनिष्पादनाद्यनुगुणज्ञानशाक्तिविरहान्निर्विण्णः, स्वशक्यसङ्कत्कर्तव्यलधूपायपरामर्शेन प्रत्यवस्थापितः फलसङ्गकर्तृत्वादित्यागयुक्तसाङ्गभरन्यासेन कृतकृत्यः स्वीकृतभरं शरण्यं श्रियःपतिमवलोक्य निभरो निर्भयश्च स्वयम्प्रयोजनकैङ्कर्येण सुखं वर्त इति ॥ २२॥
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 संसारावर्तवेगप्रशमनशुभदृग्देशिकप्रेक्षितोऽहं  
 सन्त्यक्तोऽन्यैरुपायैरनुचितचरितेष्वद्य शान्ताभिसन्धिः ।  
 निःशङ्कस्तत्त्वदृष्ट्या निरवधिकदयं प्रार्थ्य संरक्षकं त्वां  
 न्यस्य त्वत्पादपद्मे वरद निजभरं निर्भरो निर्भयोऽस्मि ॥ 22 ॥
+</details>
 </details>
 
 

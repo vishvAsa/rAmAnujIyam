@@ -3,9 +3,12 @@ title = "०२ अनुमान-निरूपणम्"
 
 +++
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विश्वास-टिप्पनी</summary>
 
 विस्तारः [अत्र](/AgamaH/AryaH/hinduism/branches/nyAya-vaisheShike/pramA/anumitiH/) ।
+</details>
 </details>
 
 
@@ -16,6 +19,8 @@ title = "०२ अनुमान-निरूपणम्"
 तच् च लिङ्ग-परामर्शस्  
 तद्-धेतुर् व्याप्ति-धीर् मता ॥ २.१॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -41,6 +46,7 @@ title = "०२ अनुमान-निरूपणम्"
 
 1. Anumana (Inference) is the instrument of Anumiti (Inferential cognition). The Anumāna is defined as Linga-Paramarśa (Consideration of middle term). Vyāpti-jñāna (Apprehension of invariable concomitance) is said to be the cause of Paramarśa (consideration). 
 </details>
+</details>
 
 
 
@@ -52,22 +58,23 @@ title = "०२ अनुमान-निरूपणम्"
 व्याप्यस्य +++(पर्वतवत्-)+++पक्ष-वृत्तित्व-धीः **परामर्श**-नाम-भाक् ॥ २.२॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
 साहचर्यनियमो व्याप्तिरिति लक्षणे नियमपदार्थं नञ्द्रयघट विविनक्ति—साध्याभावेत्यादि । साध्यस्य वह्न्यादेर्योऽयमभावः, तदधिकरणं तटाकादिः, तदवृत्तित्वं धूमादेरिति लक्षणसमन्वयः । परामर्शलक्षणमाह- व्याप्यस्येति । व्याप्यस्य हेतोः पक्षे पर्वतादौ वर्तमानत्वधीः परामर्श इत्यर्थः । २
 </details>
-
 
 <details><summary>कृष्णमाचार्यः (En)</summary>
 
 2. Vyapti (Invariable concomitance) is that the Hetu (Reason) does not exist where Sadhya (The property to be established) is not found. Paramarśa (consideration) is the knowledge of Vyapya (the middle term) as existing in Paksa (Minor term or the subject). 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 साध्याभावाधिकरणावृत्तित्वं व्याप्तिरुच्यते ।  
 व्याप्यस्य पक्षवृत्तित्वधीः परामर्शनामभाक् ॥ २.२॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -77,6 +84,8 @@ title = "०२ अनुमान-निरूपणम्"
 भूयिष्ठ-साहचर्यैक-  
 ज्ञानेन **व्याप्ति**-धीर् भवेत् ॥ २.३॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -88,11 +97,11 @@ title = "०२ अनुमान-निरूपणम्"
 3. Anumiti is the Cognition produced by Paramarśa, with reference to the fact that Sadhya is existant in Paksa (the subject ). Vyāpti-jñana (Apprehension of invariable concomitance) springs from frequent observation of Sadhya and Reason as invariably concomitant each other. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 तज्जा पक्षे साध्यमतिरनुमित्यात्मिका मता ।  
 भूयिष्ठसाहचर्यैकज्ञानेन व्याप्तिधीर्भवेत् ॥ २.३॥
+</details>
 </details>
 
 
@@ -108,6 +117,8 @@ title = "०२ अनुमान-निरूपणम्"
 **वि-पक्षस्** तद्-अभाववान् ॥ २.४॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
 तत् ; साहचर्यज्ञानम् ।  
@@ -120,11 +131,11 @@ title = "०२ अनुमान-निरूपणम्"
 4. That observation should be held in Sapakṣa (Definite instance). The Sapaksa is that in which the Sadhya is definitely known to have existed. The Pakṣa (the minor term or the subject) is that in which the existence of Sadhya is doubtful. The Vipakṣa (the nagative instance) is that in which Sadhya is known definitely non-existent. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 तत्सपक्षे सपक्षस्तु पूर्वं निश्चितसाध्यकः ।  
 सन्दिग्धसाध्यकः पक्षो विपक्षस्तदभाववान् ॥ २.४॥
+</details>
 </details>
 
 
@@ -141,6 +152,8 @@ title = "०२ अनुमान-निरूपणम्"
 +++(स्वरूप-+आश्रय-उपाधिष्व् एकतमस्य वाऽसिद्धत्वात् पक्ष-धर्माभावे)+++  
 चासिद्धः, सत्-प्रतिपक्षकः  … +++(हेत्वाभासाः)+++॥ २.५॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -202,11 +215,11 @@ title = "०२ अनुमान-निरूपणम्"
 अनित्यत्व-रूपस्य साध्याभावस्य साधको हेतुः कार्यत्वम् इति । ५ 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 अन्वयी व्यतिरेकी च किञ्च हेतुर्द्विलक्षणः ।  
 व्यभिचारी विरुद्धश्चासिद्धः सत्प्रतिपक्षकः ॥ २.५॥
+</details>
 </details>
 
 
@@ -218,6 +231,8 @@ title = "०२ अनुमान-निरूपणम्"
 प्रपञ्चस्तु निरूपितः ॥ २.६॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>कृष्णमाचार्यः (En)</summary>
 
 बाधित इति । अयमेव कालात्ययापदिष्ट इत्यप्युच्यते । साध्याभाववत्प- क्षको हेतुर्बाधितः । यथा वह्निरनुष्णः पदार्थत्वात् जलवदिति। अत्र वह्नौ अनुष्णत्वं नास्ति । एते पञ्चापि हेत्वाभासाः हेतुवदापाततो भासन्ते । निष्कर्षे तु न हेतव इत्यर्थः । तस्मात् ते न साध्यस्य साधकाः । 
@@ -227,7 +242,6 @@ title = "०२ अनुमान-निरूपणम्"
 परबोधनार्थं प्रवृत्तं परार्थम् । ६ 
 </details>
 
-
 <details><summary>कृष्णमाचार्यः (En)</summary>
 
 5-6. The Hetu (Reason) is of two kinds — Anvayin (Positive) and Vyatirekin (Negative). The faulty Reasons are unfit to establish the Sadhya by inference. They are five in number, namely - Vyabhicārin (Transgressing), Viruddha (Adverse), Asiddha (Not-established), Satpratipaksa (Having counter-Reason) and Bādhita (Contradicted). 
@@ -235,11 +249,11 @@ title = "०२ अनुमान-निरूपणम्"
 Thus the inference of Svārtha (For one's own ) has been described in detail. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 बाधितश्चेति पञ्चैते हेत्वाभासा न साधकाः ।  
 एवं स्वार्थानुमानस्य प्रपञ्चस्तु निरूपितः ॥ २.६॥
+</details>
 </details>
 
 
@@ -250,6 +264,8 @@ Thus the inference of Svārtha (For one's own ) has been described in detail.
 **न्यायो** ऽवयव-वाक्यानि  
 +++(वक्ष्यमाणानि)+++ प्रतिज्ञादीनि पञ्च च ॥ २.७॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -273,6 +289,7 @@ Thus the inference of Svārtha (For one's own ) has been described in detail.
 न्यायजन्यः परामर्शः परार्थानुमितेः कृते ।  
 न्यायोऽवयववाक्यानि प्रतिज्ञादीनि पञ्च च ॥ २.७॥
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -282,6 +299,8 @@ Thus the inference of Svārtha (For one's own ) has been described in detail.
 व्याप्त्य्-उक्ति-पूर्व-दृष्टान्त-  
 वाग् **उदाहरणं** भवेत् ॥ २.८॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -295,11 +314,11 @@ Thus the inference of Svārtha (For one's own ) has been described in detail.
 8. Pratijñā is mentioning the Sādhya. Hetu is mentioning the Reason. Udaharana is mentioning the example with the statement of Vyapti (concomitance). 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 प्रतिज्ञा साध्यनिर्देशो हेतुस्तद्वचनं मतम् ।  
 व्याप्त्युक्तिपूर्वदृष्टान्तवागुदाहरणं भवेत् ॥ २.८॥
+</details>
 </details>
 
 
@@ -310,6 +329,8 @@ Thus the inference of Svārtha (For one's own ) has been described in detail.
 उपसंहार-वचनं  
 भवेन् **निगमनं** पुनः ॥ २.९॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -322,11 +343,11 @@ Thus the inference of Svārtha (For one's own ) has been described in detail.
 9. Upanaya is the statement of Vyāpya (Middle term) as existing in Paksa (the subject). Nigamana is the statement concluding the syllogism. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 व्याप्यस्य पक्षवृत्तित्वबोधश्चोपनयो मतः ।  
 उपसंहारवचनं भवेन्निगमनं पुनः ॥ २.९॥
+</details>
 </details>
 
 

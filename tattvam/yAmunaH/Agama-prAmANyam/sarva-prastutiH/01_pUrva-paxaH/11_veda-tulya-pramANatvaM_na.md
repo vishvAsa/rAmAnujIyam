@@ -12,6 +12,8 @@ title = "११ वेद-तुल्य-प्रमाणत्वं न"
 पञ्च-रात्र-स्मरणस्य तु किं वेदेन?
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>नरसिंहः</summary>
 
 The Naiyāyika now argues with the Mīmāṃsaka. His contention is that the Vedas and the Pāñcarātra texts are utterances of one and the same Supreme Being, Who is also the Omniscient Designer-Architect of this wonderful cosmos. He forms the second critic to be refuted by the Siddhāntin, only in so far as the authorship of the Vedas is concerned. For the Siddhāntin, as for the Mīmāṃsaka, the Vedas are revealed, “apauruṣeya”, not composed even by the Supreme.
@@ -36,10 +38,10 @@ of the delegated and indirect authority of the Tradition of Manu etc.
 A Naiyayika. Traditionally, Nyaya does not accept the Mimānsā view that the Vedas have not originated from a person.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 अत्र कश्चिदाह कामं कक्ष्यान्तरितप्रामाण्येषु मन्वादिस्मरणेषु कारणतया वेदाः परिकल्प्यन्ताम्, पञ्चरात्रस्मरणस्य तु किं वेदेन?
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -48,6 +50,8 @@ A Naiyayika. Traditionally, Nyaya does not accept the Mimānsā view that the Ve
 वेदानाम् अपि यद्+++(←ईश्वर)+++-अनुभव-निबन्धनं प्रामाण्यं  
 तद्-अनुभव एव हि पञ्च-रात्र-स्मरणस्य निदानम्,  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -60,10 +64,10 @@ the authority of the latter is not based upon the relation of supporting authori
 and supported authority which characterizes typical smarta injunctions,
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 तन्मूलतयाऽवलम्बितेन वेदानामपि यदनुभवनिबन्धनं प्रामाण्यं तदनुभव एव हि पञ्चरात्रस्मरणस्य निदानम्,  न खलु तुल्यमूलयोरष्टकाचमनस्मरणयोर्मिथोमूलमूलिभावः ।  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -71,6 +75,8 @@ and supported authority which characterizes typical smarta injunctions,
 > न खलु तुल्य-मूलयोर् अष्टकाचमन-स्मरणयोर्  
 मिथो-मूल-मूलि-भावः ।+++(5)+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -82,6 +88,7 @@ In fact, the two traditions of the aştaka rite and the acamana rite are not int
 
 न खलु तुल्यमूलयोरष्टकाचमनस्मरणयोर्मिथोमूलमूलिभावः ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -90,6 +97,8 @@ In fact, the two traditions of the aştaka rite and the acamana rite are not int
 पञ्च-रात्र--श्रुती तद्वन्  
 नापेक्षते परस्परम् ॥  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -101,6 +110,7 @@ In fact, the two traditions of the aştaka rite and the acamana rite are not int
 परस्परमपेक्षेते तुल्यकक्ष्ये न हि स्मृती ।  
 पञ्चरात्रश्रुती तद्वन्नापेक्षते परस्परम् ॥  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -109,6 +119,8 @@ In fact, the two traditions of the aştaka rite and the acamana rite are not int
 कुतस् तन्-मूलता-हानाद्  
 आगमो नावसीदति ॥+++(5)+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नरसिंहः</summary>
 
@@ -126,11 +138,14 @@ why then should the Veda not collapse when the support of Pañcaratra is taken a
 वेदमूलत्वहानेन पञ्चरात्रेऽवसीदति ।  
 कुतस्तन्मूलताहानादागमो नावसीदति ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > आह - "किम् एवं वेदा अपि पुरुषानुभवाधीनप्रामाण्याः पौरुषेया एव?"
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नरसिंहः</summary>
 
@@ -148,6 +163,7 @@ and must therefore naturally derive from a person?
 
 आह - किमेवं वेदा अपि पुरुषानुभवाधीनप्रामाण्याः पौरुषेया एव?
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -155,6 +171,8 @@ and must therefore naturally derive from a person?
 वाक्यत्वं हि पराधीन-रचनत्व-स्वभावम् उपलभ्यमानं  
 कथम् अपरथा ऽवतिष्ठेत? 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नरसिंहः</summary>
 
@@ -175,6 +193,7 @@ How else could they exist at all?
 
 कस्संशयः, वाक्यत्वं हि पराधीनरचनत्वस्वभावमुपलभ्यमानं कथमपरथाऽवतिष्ठेत   
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -183,6 +202,8 @@ How else could they exist at all?
 > 
 > इति चेत्,
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -196,13 +217,13 @@ though nobody has composed it,
 then we reply; 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 >> वेदनाम्नो ग्रन्थस्यायं महिमा   
 > यत्केनचिदसन्दृब्धोऽपि वाक्यत्वेनावतिष्ठत
 > 
 > इति चेत्,
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -211,6 +232,8 @@ then we reply;
 यज् ज्वलनम् अन्तरेणानुच्छिन्न-सन्तानो गगन-तलम् अधिरोहतीति  
 किम् इति न स्यात्?+++(5)+++  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -234,6 +257,7 @@ the mountain has fire, because it has smoke.
 
 हन्त तर्हि पर्वतवर्तिनो धूमस्यायं महिमा यज्ज्वलनमन्तरेणानुच्छिन्नसन्तानो गगनतलमधिरोहतीति किमिति न स्यात् ।  
 </details>
+</details>
 
 ### धर्म-साक्षात्-कारः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -244,6 +268,8 @@ the mountain has fire, because it has smoke.
 > मैवं - यतस् सहज-संवेदन--साक्षात्-कृत-धर्माधर्म एव  
 > भगवान् जगद्-अनुकम्पया वेदम्-अनामानं ग्रन्थम् आरचयतीति ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नरसिंहः</summary>
 
@@ -262,7 +288,6 @@ the mountain has fire, because it has smoke.
 > has had this Book called Veda composed out of compassion for the world. 
 </details>
 
-
 <details><summary>Buitenen - Notes</summary>
 
 avatara "descent, emergence." The meaning is as follows: Dharma is by definition that action which leads to a certain end by suprasensible law. Since the process (the incarnation) is suprasensible, there can be no other authority for it than Scriptural authority. 
@@ -273,21 +298,24 @@ avatara "descent, emergence." The meaning is as follows: Dharma is by definition
 ननु कथमतिक्रान्तमानान्तरावतारे धर्मे ग्रन्थः सन्दृभ्यते,  
 मैवं यतस्सहजसंवेदनसाक्षात्कृतधर्माधर्म एव भगवान् जगदनुकम्पया वेदनामानं ग्रन्थमारचयतीति ।  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 >>किम् अस्ति धर्माधर्म-गोचरम् अपि प्रत्यक्षम्?  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 21\. OBJECTION. But does this intuition or perception also encompass dharma and adharma? 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 किमस्ति धर्माधर्मगोचरमपि प्रत्यक्षम्?  
+</details>
 </details>
 
 
@@ -296,15 +324,17 @@ avatara "descent, emergence." The meaning is as follows: Dharma is by definition
 > बाढं कथम् अन्यथा तनु-भुवनादि-कार्यम् उपजनयति?  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 > REPLY. Certainly. How else would the Bhagavān be able to give rise to such effects as body, world etc.? 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 बाढं कथमन्यथा तनुभुवनादिकार्यमुपजनयति?  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -312,6 +342,8 @@ avatara "descent, emergence." The meaning is as follows: Dharma is by definition
 > स हि तत्र कर्ता भवति  
 > यो यस्योपादानम् उपकरणञ् च साक्षात्-कर्तुं प्रभवति।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -322,12 +354,15 @@ For the maker of such effects must be one who is capable of perceiving their mat
 
 स हि तत्र कर्ता भवति यो यस्योपादानमुपकरणञ्च साक्षात्कर्तुं प्रभवति 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > धर्माधर्मौ च जगद्-उपकरणम्  
 > इति मीमांसकानाम् अपि सम्मतमेव ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -343,10 +378,10 @@ and that person must also be the one who created the Veda at the beginning.
 This envisages the world as the sum total of the fruits (phala) brought about by observance or non-observance of dharma, which is thus instrumental to world creation.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 > धर्माधर्मौ च जगदुपकरणमिति मीमांसकानामपि सम्मतमेव ।
+</details>
 </details>
 
 ### जगत्-कार्यता
@@ -357,17 +392,19 @@ This envisages the world as the sum total of the fruits (phala) brought about by
 प्रतिब्रूयादेनम् -  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 22\. If one contends that such entities as mountains, earth and the like are not effects,  
 the "answer is as follows: 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 > यस्तु ब्रूते गिरिभुवनाऽऽदयो भावा न कार्या इति,  
 प्रतिब्रूयादेनम् -  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -379,6 +416,8 @@ the "answer is as follows:
 तथा सावयवत्वेन  
 **विनाशो** ऽप्य् अवसीयते ॥  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नरसिंहः</summary>
 
@@ -394,13 +433,12 @@ Similarly, from the fact that they are made up of parts
 we conclude that they are subject to destruction. 
 </details>
 
-
-
 <details><summary>मूलम्</summary>
 
 विवादगोचरा भावाः कार्या विश्वम्भरादयः ।  
 विचित्रसन्निवेशत्वान्नरेन्द्रभवनादिबत् ।  
 तथा सावयवत्वेन विनाशोऽप्यवसीयते ॥  
+</details>
 </details>
 
 
@@ -411,6 +449,8 @@ we conclude that they are subject to destruction.
 विनाश्यन्ते यथा तज्-ज्ञैर्  
 अस्माभिः +++(कमण्डलु=)+++करकादयः ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -424,6 +464,7 @@ when we know by what means to destroy them.
 विनश्यन्ति च ये भावास्ते तत्साधनवेदिना ।  
 विनाश्यन्ते यथा तज्ज्ञैरस्माभिः करकादयः ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -431,6 +472,8 @@ when we know by what means to destroy them.
 तेऽपि विमत्य्-आक्रान्ता  
 इति नानैकान्तिकत्वम् आवहन्ति ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नरसिंहः</summary>
 
@@ -446,10 +489,10 @@ but because of this very dubiety
 there can also be not positive certainty that the cause of their destruction is entirely occasional. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 ये पुनरपरिदृष्टबुद्धिमदधिष्ठानतरुपतनादिशकलिता भावाः तेऽपि विमत्याक्रान्ता इति नानैकान्तिकत्वमावहन्ति ।  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -462,6 +505,8 @@ there can also be not positive certainty that the cause of their destruction is 
 अनुमातुम् इहोचितौ ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>नरसिंहः</summary>
 
 ‘महत्त्वे सति क्रियावत्त्वाद्‘ इति यावत्।
@@ -473,13 +518,13 @@ Motion, when there is mass, is sufficient ground to infer in this world
 that an entity which has mass and can move is subject to origination and to destruction. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 किं च -  
 
 महत्तया सनाथेन स्पन्दमानत्वहेतुना ।  
 उत्पत्तिभङ्गौ भावानामनुमातुमिहोचितौ ॥
+</details>
 </details>
 
 
@@ -488,6 +533,8 @@ that an entity which has mass and can move is subject to origination and to dest
 > तद् एवम् उदीरित-न्याय-प्रसिद्धे विश्वम्-भरादि-कार्यत्वे  
 **सिध्यत्य् एव** भगवतस् तद्-उपकरण-धर्माधर्म-साक्षात्-कारित्वम् ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -501,10 +548,10 @@ which are the instrumental causes of origination and annihilation.
 Since they are products, they have been produced by a person (God) who knew the means by which to produce them (dharma and adharma).
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 तदेवमुदीरितन्यायप्रसिद्धे विश्वम्भरादिकार्यत्वे सिध्यत्येव भगवतस्तदुपकरणधर्माधर्मसाक्षात्कारित्वम् ।  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -517,12 +564,13 @@ Since they are products, they have been produced by a person (God) who knew the 
 कर्त्रा केनापि **निर्मिताः** ॥  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 Consequently, the entities here in question, earth, mountains and the like,  
 have been created by a maker who possesses the described knowledge. 
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -530,6 +578,7 @@ have been created by a maker who possesses the described knowledge.
 
 विवादाध्यासिता भावा येऽमी भूभूधरादयः ।  
 ते यथोक्तावबोधेन कर्त्रा केनापि निर्मिताः ॥  
+</details>
 </details>
 
 
@@ -540,6 +589,8 @@ have been created by a maker who possesses the described knowledge.
 **दृष्टन्** तत्, तादृशा कर्त्रा  
 **निर्मितन्** - तद् यथा गृहम् ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -552,6 +603,7 @@ just because it is subject to origination and annihilation, like a house.
 उत्पत्तिनाशभागित्वाद्यदुत्पत्तिविनाशवद् ।  
 दृष्टन्तत्तादृशा कर्त्रा निर्मितन्तद्यथा गृहम् ॥
 </details>
+</details>
 
 ### सृष्टेः सकर्तृकत्वम्
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -563,6 +615,8 @@ just because it is subject to origination and annihilation, like a house.
 >
 > इति …  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नरसिंहः</summary>
 
@@ -604,10 +658,10 @@ by either beginning or ending the universe.
 On this cf. Prakaraṇapañcikā, p. 137 ff. for the Prabhakara view, and Slokavārttika, Sambandhākṣepaparihāra 47-116 for the Bhāṭṭa view.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 न च वाच्यं कर्मणामेव स्वानुष्ठातृ पुरुषसमीहितानि संपादयतामन्तरा नान्तरीयकं तनुभुवनादिकार्यनिर्माणमिति …  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -616,6 +670,8 @@ On this cf. Prakaraṇapañcikā, p. 137 ff. for the Prabhakara view, and Slokav
 **न** कार्याणि **जनयितुम्** उत्सहन्ते  
 अ-चेतनत्वाद् वासीवत्, +++(=क्षुरवत्)+++ 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नरसिंहः</summary>
 Vide Prakaraṇapañcikā; VII. P134:
@@ -638,10 +694,10 @@ unless they are used as an instrument by a spiritual being,
 since they are non-spiritual themselves, like an adze:  
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 यतश्चेतनानधिष्ठितानि तानि न कार्याणि जनयितुमुत्सहन्ते अचेतनत्वाद् वासीवत्,  
+</details>
 </details>
 
 
@@ -650,6 +706,8 @@ since they are non-spiritual themselves, like an adze:
 > न हि चेतनेन तक्ष्णाऽनधिष्ठिता वासी  
 स्वयम् एव यूपादीन्य् आपादयितुम् अलम् ।+++(5)+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -661,6 +719,7 @@ an adze is incapable of effecting by itself such objects as a sacrificial pole,
 
 न हि चेतनेन तक्ष्णाऽनधिष्ठिता वासी स्वयमेव यूपादीन्यापादयितुमलम् ।
 </details>
+</details>
   
 ### अपूर्व-निर्वाहः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -670,6 +729,8 @@ an adze is incapable of effecting by itself such objects as a sacrificial pole,
 **न** हि कर्मोदयात् पूर्वं  
 साक्षात्-कर्तुं **क्षमामहे** ॥+++(5)+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -682,11 +743,11 @@ for before the actual fruition of the ritual act we cannot know their instrument
 apūrva lit. "that which is unprecedented, not known before, se. by other means of knowledge" in Mimāmsā it describes especially that suprasensible power inherent in the act which makes it produce its result.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 न चा पूर्वाण्यधिष्ठाय वयं निर्मातुमीश्वराः ।  
 न हि कर्मोदयात् पूर्वं साक्षात्कर्तुं क्षमामहे ॥
+</details>
 </details>
 
 
@@ -695,6 +756,8 @@ apūrva lit. "that which is unprecedented, not known before, se. by other means 
 > उक्तं हि उपादानोपकरण-साक्षात्-कारिण एव  
 तत्र तत्र कर्तृत्वम् इति ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -712,10 +775,10 @@ only one who knows what instruments are effective in production
 can actually produce. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 उक्तं हि उपादानोपकरणसाक्षात्कारिण एव तत्र तत्र कर्तृत्वमिति ।  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -723,15 +786,17 @@ can actually produce.
 > न च कर्म-जन्यापूर्व-साक्षात्-कार-क्षमः क्षेत्र-ज्ञः कश्चित् प्रज्ञायते प्रतिज्ञायते वा, 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 And there is no embodied soul which is known, or claimed, to be capable of having the required actual knowledge of the apurva that is to arise from the act. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 न च कर्मजन्यापूर्वसाक्षात्कारक्षमः क्षेत्रज्ञः कश्चित् प्रज्ञायते प्रतिज्ञायते वा, 
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -740,6 +805,8 @@ And there is no embodied soul which is known, or claimed, to be capable of havin
 > निखिल-लोकावलोकन-चतुरः कोऽपि निरतिशय-शक्ति-वैचित्र्यः पुरुषो **ऽभ्युपगन्तव्यः**,  
 > तस्य चाप्रतिघ-ज्ञानत्वादयस् सहजाः ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नरसिंहः</summary>
 
@@ -763,10 +830,10 @@ who is able to take in at a glance the entire Universe with dharma and adharma o
 and in whose nature such properties as unrestricted knowledge etc. subsist. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 अतः क्षेत्रज्ञतदुपभोगतत्साधनधर्माधर्मादिनिखिललोकावलोकनच तुरः कोऽपि निरतिशयशक्तिवैचित्र्यः पुरुषोभ्युपगन्तव्यः तस्य चाप्रतिघज्ञानत्वादयस्सहजाः ।  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -780,6 +847,8 @@ and in whose nature such properties as unrestricted knowledge etc. subsist.
 >
 > इति, 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नरसिंहः</summary>
 
@@ -801,11 +870,14 @@ As they say (unidentified source):
 
 इति, 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > इमम् एवार्थं मन्त्रार्थवादेतिहास-पुराण-वादा उपोद्वलयन्ति -
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -817,10 +889,10 @@ Mantras, arthavadas, epic and purana corroborate this point; e.g.
 mantra and arthavada: the terms indicate that the Naiyayika continues to address the Mimimsaka, for these of course are Mimāmsā terms, mantra being the Vedic formula used at the ritual, arthavada the descriptive, noninjunctive passages of Brahmana and later Vedic texts. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 इममेवार्थं मन्त्रार्थवादेतिहासपुराणवादा उपोद्वलयन्ति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -830,6 +902,8 @@ mantra and arthavada: the terms indicate that the Naiyayika continues to address
 
 इत्य् एवम् आदयः ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नरसिंहः</summary>
 
@@ -853,6 +927,7 @@ To be identified.
 
 इत्येवमादयः ।
 </details>
+</details>
 
 ### पाञ्चरात्रस्य साक्षात् प्रणयनम् 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -862,6 +937,8 @@ To be identified.
 चेतनेतरायमाण-जीव-जालावलोकन-जनित-महानुग्रहः +++(5)+++… 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>राममिश्रशास्त्री</summary>
 
 आदिकले - प्रलयकाले।  
@@ -869,7 +946,6 @@ To be identified.
 तथैव चेतना अपि करण-कलेवर-विकला भोग-भाजोनाभूवन्न्  
 इति ते चेतनेतरायमाणा इत्य् उच्यन्ते ।
 </details>
-
 
 <details><summary>Buitenen</summary>
 
@@ -880,10 +956,10 @@ who are almost in a state of non-spiritual stupor,
 their instruments for the experiencing of karmic results- body, senses and other organs-being completely dissolved.  
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 स चायमादिकाले (प्रलयकाले) भगवान् प्रलीननिखिलकरणकलेवरादिभोगोपकरणचेतनेतरायमाणजीवजालावलोकनजनितमहानुग्रहः 
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -891,6 +967,8 @@ their instruments for the experiencing of karmic results- body, senses and other
 > सकलम् अपि जगद् उपजनय्य  
 तद्-अभिलषित-समस्त-सांसारिक-सम्पत्-प्राप्त्युपाय-प्रकाशन-बहुलां त्रयीम् एकतो निर्माय  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नरसिंहः</summary>
 
@@ -910,12 +988,15 @@ by which the souls in transmigration can realize the objects of their desires.
 
 सकलमपि जगदुपजनय्य तदभिलषितसमस्तसांसारिकसम्पत्प्राप्त्युपायप्रकाशनबहुलां त्रयीमेकतो निर्माय  
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > पुनर् अपि विविध-दुरित--+++(तरङ्ग-)+++परम्-पराऽऽकीर्ण--भवार्णव-निमग्नान् उद्विग्नान् अवलोकयन् 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -924,10 +1005,10 @@ being immersed in the ocean of existence
 which is perturbed by wave upon wave of all manner of iniquities,  
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 पुनरपि विविधदुरितपरम्पराकीर्णभवार्णवनिमग्ननुद्विग्नानवलोकयन्  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -935,6 +1016,8 @@ which is perturbed by wave upon wave of all manner of iniquities,
 > परम-करुणतया तप्त-मानसः  
 परम-निश्रेयस-साधन-स्वाराधनावबोध-साधनी-भूताः पञ्च-रात्र-संहिताः सनत्-कुमार--नारदादिभ्यो **ऽभ्यवोचद्** 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -948,12 +1031,15 @@ about the manner in which He should be propitiated to attain to perfect bliss.
 
 परमकरुणतया तप्तमानसः परमनिश्रेयससाधनस्वाराधनावबोधसाधनीभूताः पञ्चरात्रसंहिताः सनत्कुमार-नारदादिभ्योऽभ्यवोचद् 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > इति त्रयी-समान--स्व-तन्त्रानुभव-मूलानि तन्त्राणि  
 कथम् इव यादृश-तादृश-मन्व्-आदि-स्मरण-गोष्ठीम् अधितिष्ठन्ति ?+++(5)+++  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -966,6 +1052,7 @@ can they belong in the company of any Tradition, that of Manu or anyone?
 
 इति त्रयीसमानस्वतन्त्रानुभवमूलानि तन्त्राणि कथमिव यादृशतादृशमन्वादिस्मरणगोष्ठीमधितिष्ठन्ति ।  
 </details>
+</details>
 
 ## वेदापौरुषेयत्वम्
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -975,6 +1062,8 @@ can they belong in the company of any Tradition, that of Manu or anyone?
 कुतश्चिद् उपलभ्येत -  
 **न** चासाव् **उपलभ्यते** ॥  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नरसिंहः</summary>
 
@@ -999,11 +1088,11 @@ For Yamuna, God has all the characteristics He has for the Naiyayika,
 but he proves them from Scripture, not reason.+++(5)+++
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 स्यादेवं यदि वेदानां निर्माताऽपि प्रमाणतः ।  
 कुतश्चिदुपलभ्येत न चासावुपलभ्यते ॥  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1014,6 +1103,8 @@ but he proves them from Scripture, not reason.+++(5)+++
 विपर्यास-प्रसङ्गतः ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 Nor can we infer from the fact that the Veda is word  
@@ -1021,11 +1112,11 @@ that it therefore must have an author,
 for that would entail the total reversion of your special contentions.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 न च वाक्यत्वलिङ्गेन वेदकारोऽनुमीयते ।  
 अभिप्रेतविशेषाणां विपर्यासप्रसङ्गतः ।  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1036,17 +1127,19 @@ for that would entail the total reversion of your special contentions.
 **उच्यमानं विलोक्यते** ।+++(5)+++
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 For an utterance that is perceived to depend for its composition on the agency of some being  
 is also perceived to be uttered by no one but an embodied being …
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 वाक्यं हि यत् पराधीनरचनं संप्रदृश्यते ॥  
 शरीरिणैव तत्सर्वमुच्यमानं विलोक्यते ।  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1058,6 +1151,8 @@ is also perceived to be uttered by no one but an embodied being …
 अनीश्वरस्य निर्माणं  
 वाक्यत्वम् अनुमापयेत् ॥+++(5)+++  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नरसिंहः</summary>
 
@@ -1073,12 +1168,12 @@ whose happiness and unhappiness resulted from his good and evil karman,
 and who therefore cannot be God.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 पुण्यपापनिमित्तञ्च शरीरं सर्वदेहिनाम् ॥  
 एवं पुण्येतराधीनसुखदुःखस्य देहिनः ।  
 अनीश्वरस्य निर्माणं वाक्यत्वमनुमापयेत् ॥  
+</details>
 </details>
 
 ### धर्म-प्रामाण्यता-हानि-प्रसङ्गः
@@ -1089,6 +1184,8 @@ and who therefore cannot be God.
 **न** हि मानान्तरापूर्वे  
 धर्मे तस्यास्ति **संभवः** ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नरसिंहः</summary>
 
@@ -1108,11 +1205,11 @@ there is no exclusive authority of the Vedas.
 That which makes the Veda authoritative, i.e., a means of valid knowledge, is just this that it communicates knowledge of apurva facts, e.g., that a soma sacrifice is a means of attaining heaven, i.e., generally matters pertaining to dharma.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 अपि चैवं प्रमाणत्वं वेदानामपि दुर्लभम् ।  
 न हि मानान्तरापूर्वे धर्मे तस्यास्ति संभवः ॥
+</details>
 </details>
 
 ## अकर्तृकं जगत्
@@ -1126,6 +1223,8 @@ That which makes the Veda authoritative, i.e., a means of valid knowledge, is ju
 > 
 > इति।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नरसिंहः</summary>
 
@@ -1142,10 +1241,10 @@ For we have asserted that
 how else could He produce the world of which dharma and adharma are the instrumental causes? 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 > ननु कथं मानान्तरापूर्वो धर्मः, उक्तं हि साक्षात्करोति धर्माधर्मौ कथमन्यथा तदुपकरणं जगज्जनयति इति,
+</details>
 </details>
 
 
@@ -1156,6 +1255,8 @@ how else could He produce the world of which dharma and adharma are the instrume
 **विद्यते** कोऽपि निर्माता  
 येनैवम् अपि **कल्प्यते** ॥  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नरसिंहः</summary>
 
@@ -1175,11 +1276,11 @@ for no creator of the entire universe can be found
 of whom this can be assumed. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 सत्यमुक्तं कोऽपि निर्माता तद् विश्वस्य जगतो न हि ।  
 विद्यते कोऽपि निर्माता येनैवमपि कल्प्यते ॥  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1190,6 +1291,8 @@ of whom this can be assumed.
 लौकिकैः परिलोकिताः ॥  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 To your argument that the world must be effected  
@@ -1197,11 +1300,11 @@ because it has a complex construction
 can be objected that empiricists distinguish three kinds of entities: 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 विचित्रसन्निवेशत्वयुक्त्या यदपि साधितम् ।  
 तत्रोच्यते त्रिधा भावा लौकिकैः परिलोकिताः ॥  
+</details>
 </details>
 
 
@@ -1214,6 +1317,8 @@ can be objected that empiricists distinguish three kinds of entities:
 सन्दिह्यमान-निर्माणाः  
 केचिद् विश्वम्-भरादयः ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नरसिंहः</summary>
 
@@ -1233,6 +1338,7 @@ and those whose creation remained doubtful, like the earth etc.
 अविद्यमाननिर्माणास्तथाऽन्ये गगनादयः ॥  
 सन्दिह्यमाननिर्माणाः केचिद् विश्वम्भरादयः ।  
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1240,16 +1346,18 @@ and those whose creation remained doubtful, like the earth etc.
 तत्र प्रथम-सन्दर्शित-राशि-द्वये ऽनवकाश एवेश्वर-व्यापारः ।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 In the two first-mentioned cases  
 there is no room for God's activity. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 तत्र प्रथमसन्दर्शितराशिद्वयेऽनवकाश एवेश्वरव्यापारः ।  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1257,6 +1365,8 @@ there is no room for God's activity.
 अद्यवद् एव विश्वम्-भरादयः क्रम-प्राप्तागन्तुकोपचयापचययोर्  
 न युगपद् उदय-विलय-भागिनः। 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नरसिंहः</summary>
 
@@ -1269,10 +1379,10 @@ As to the third, the earth etc. are not involved in a total origination or disin
 but merely, as now, subject to varying degrees of increase and decrease which are adventitious. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 अद्यवदेव विश्वम्भरादयः क्रमप्राप्तागन्तुकोपचयापचययोर्न युगपदुदयविलयभागिनः  
+</details>
 </details>
 
 
@@ -1280,6 +1390,8 @@ but merely, as now, subject to varying degrees of increase and decrease which ar
 
 ईदृशोत्पत्तिभङ्गौ मीमांसकानाम् अपि सम्मताव् एवेति सिद्ध-साधनत्वम् ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -1292,10 +1404,10 @@ The Mimimsaka admits that the universe, being made up of parts, is subject to or
 but never at one time, since all entities presuppose former acts that have brought them about. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 ईदृशोत्पत्तिभङ्गौ मीमांसकानामपि सम्मतावेवेति सिद्धसाधनत्वम् ।  
+</details>
 </details>
 
 ## अपूर्व-निर्वाहानपेक्षा
@@ -1308,10 +1420,13 @@ but never at one time, since all entities presuppose former acts that have broug
 </details>
 
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मूलम्</summary>
 
 बुद्धिमत्कर्तृता याऽपि प्रयासेन समर्थिता ।  
 साध्यते साऽपि सिद्धैव बुद्धिमन्तो हि चेतनाः ॥  
+</details>
 </details>
 
 
@@ -1324,6 +1439,8 @@ but never at one time, since all entities presuppose former acts that have broug
 वयञ्च याग-दानादि  
 साक्षात् कर्तुं **क्षमा** यतः ॥  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नरसिंहः</summary>
 
@@ -1355,12 +1472,12 @@ as is proved for both of us, instrumental therein is quite correct,
 for we can have direct knowledge of these acts, sacrifices, donations and the like.  
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 यागादिभिः स्वभोगाय तत्तदुत्पादयन्ति नः ॥  
 युक्तञ्चोभयसिद्धानां तत्राधिष्ठानकल्पनम् ।  
 वयञ्च यागदानादि साक्षात्कर्तुं क्षमा यतः ॥  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1370,6 +1487,8 @@ for we can have direct knowledge of these acts, sacrifices, donations and the li
 **मा** भूत् **प्रत्यक्षता** तस्य  
 किन् तेनाध्यक्षितेन नः ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नरसिंहः</summary>
 
@@ -1391,11 +1510,11 @@ and the assumption of a God who 'supervises' and controls this power
 because he perceives it is absurd. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 कर्मणः शक्तिरूपं यदपूर्वादिपदास्पदम् ।  
 माभूत् प्रत्यक्षता तस्य किन्तेनाध्यक्षितेन नः ॥
+</details>
 </details>
 
 
@@ -1406,6 +1525,8 @@ because he perceives it is absurd.
 तद्-उपादानोपकरण-भूत--मृद्-दण्ड-चक्रादि-कार्योत्पादन-शक्तिं साक्षात्कृत्य  
 तत् तद् आरभन्ते ।+++(5)+++  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नरसिंहः</summary>
 
@@ -1424,6 +1545,7 @@ before he can actually undertake their production.
 
 न खलु कुलालादयः कुम्भादिकार्यमारिप्समानाः तदुपादानोपकरणभूतमृद्दण्डचक्रादिकार्योत्पादनशक्तिं साक्षात्कृत्य तत्तदारभन्ते ।  
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1434,6 +1556,8 @@ before he can actually undertake their production.
 संप्रत्य्-आकलित-यागादि--तत्-तद्-उत्पादन-पाटवाः पुरुषास् +++(←अनीश्वरा देवा अपि)+++  
 तैर् एव विश्वम्-भरा+++(=भू)+++ऽऽदि-भावान् आविर्भावयन्ति,
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नरसिंहः</summary>
 
@@ -1464,11 +1588,11 @@ through the knowledge they have obtained from eternal Scripture.
 Thus, aided by these causes, they render manifest such products as earth etc.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 यदि परं शक्तिमविदुषामभिलषितसाधनाय तदुपादानादिव्यवहारोऽनुपपन्नः तद्-उपादानादि-व्यवहारो ऽनुपपन्नः।  
 इह तु नित्यागमजन्मना प्रत्ययेन संप्रत्याकलितयागादितत्तदुत्पादनपाटवाः पुरुषास्तैरेव विश्वम्भरादिभावानाविर्भावयन्ति,
+</details>
 </details>
 
 ## धर्म-साक्षात्-काराभावेऽपि सृष्टिः
@@ -1477,6 +1601,8 @@ Thus, aided by these causes, they render manifest such products as earth etc.
 तथा च प्रत्यक्ष-प्रकृति+++(=उपादान)-+++-करणः कर्म-करण-  
 प्रवीणो, नैवान्यः क्षम इति च नास्त्यत्र नियमः ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नरसिंहः</summary>
 
@@ -1491,11 +1617,11 @@ is capable of undertaking an action
 and nobody else.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 तथा च - प्रत्यक्षप्रकृतिकरणः कर्मकरणप्रवीणो
 नैवान्यः क्षम इति च नास्त्यत्र नियमः ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1507,6 +1633,8 @@ and nobody else.
 स एवायम् मेरुर् दिवस-कर-बिम्बञ् च तदिदं  
 धरित्री सैवेति स्फुटम् इह यतो धीर् उदयते ।+++(5)+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नरसिंहः</summary>
 
@@ -1529,7 +1657,6 @@ For the knowledge that does arise in the world of here and now is plainly this:
 'Here is the meru; here is the sun; here is the earth.'
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 अपश्यन्नेवायं प्रकृतिकरणे स्वात्ममनसि   
@@ -1538,6 +1665,7 @@ For the knowledge that does arise in the world of here and now is plainly this:
 बलीयः प्रत्यक्षप्रतिहतमुखत्वेन तदसत् ॥  
 स एवायम्मेरुर्दिवसकरबिम्बञ्च तदिदं  
 धरित्री सैवेति स्फुटमिह यतोधीरुदयते ॥
+</details>
 </details>
 
 ## अकृतं जगत्
@@ -1551,6 +1679,8 @@ For the knowledge that does arise in the world of here and now is plainly this:
 प्रयोगश् च भवति ।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 Recognition conveys to us the knowledge that  
@@ -1560,10 +1690,10 @@ there arise similar persons
 who have the same notion of these entities' present existence.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 शक्नोति हि प्रत्यभिज्ञैव समस्तकालसम्बन्धमेषामवगमयितुम्,  सन्ति हि पूर्वापरकालयोरपि तादृशाः पुरुषाः प्रादुःषन्ति येषामीदृशप्रत्ययाः, प्रयोगश्च भवति ।  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1573,6 +1703,8 @@ who have the same notion of these entities' present existence.
 +++(नरः→)+++ अतीत-कालः, कालत्वाद्  
 इदानीन्तन-कालवत् +++(←सनरः)+++ ॥ +++(5)+++ 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नरसिंहः</summary>
 
@@ -1592,21 +1724,24 @@ because the past is time, like the present.
 महीशैलपतङ्गादिप्रत्यभिज्ञानवन्नरः ।  
 अतीतकालः कालत्वादिदानीन्तनकालवत् ॥  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवम् अनागतेऽपि प्रयोगो दर्शयितव्यः ।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 The same syllogism can be constructed with regard to the future. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 एवमनागतेऽपि प्रयोगो दर्शयितव्यः ।  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1616,6 +1751,8 @@ The same syllogism can be constructed with regard to the future.
 **प्रसज्यते** यतस् तत्र  
 प्रत्यक्षौ भङ्ग-सम्भवौ ॥ +++(4)+++ 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नरसिंहः</summary>
 
@@ -1628,11 +1765,11 @@ This reasoning does not entail the fallacious conclusion that pots etc. are eter
 for in their case origination and annihilation are directly evident. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 न चेदृशप्रयोगेण घटादेरपि नित्यता ।  
 प्रसज्यते यतस्तत्र प्रत्यक्षौ भङ्गसम्भवौ ॥  
+</details>
 </details>
 
 
@@ -1643,6 +1780,8 @@ for in their case origination and annihilation are directly evident.
 **न लभ्यते** ऽविरोधेऽपि  
 तेनात्मेत्य् अस्त्य् **असम्भवः** ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नरसिंहः</summary>
 
@@ -1675,12 +1814,11 @@ because this ground contains a contradiction
 this does not prove that the same ground (recollection) cannot prove the eternality of earth, mountains, etc., when there is no contradiction contained in it (nobody has recollection of a vanishing mountain). 
 </details>
 
-
-
 <details><summary>मूलम्</summary>
 
 विरोधे सति येनात्मा हेतुना नैव लभ्यते ।  
 न लभ्यते ऽविरोधेऽपि तेनात्मेत्यस्त्यसम्भवः ॥
+</details>
 </details>
 
 ### महत्त्वादिना न कृतत्वम्
@@ -1691,6 +1829,8 @@ this does not prove that the same ground (recollection) cannot prove the eternal
 स च प्रत्यभिज्ञा-बल-ध्वस्त-हेतुर्  
 **न** हृद्यत्वम् अद्य **प्रपद्येत** युक्त्या ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नरसिंहः</summary>
 
@@ -1712,6 +1852,7 @@ that the world is subject to origination and annihilation.
 महत्त्वे सति स्पन्दमानत्वयुक्त्या जगज्जन्मभङ्गश्च यः प्रत्यपादि ।  
 स च प्रत्यभिज्ञाबलध्वस्तहेतुर्न हृद्यत्वमद्य प्रपद्येत युक्त्या ॥
 </details>
+</details>
 
 ### अनिष्ट-गुणापत्तिः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1721,6 +1862,8 @@ that the world is subject to origination and annihilation.
 +++(कर्तृ-)+++स्वभाव--दृष्ट-विग्रहवत्त्व-+अनाप्त-कामत्व-+अनीश्वरत्वासार्वज्ञ्यादि-  
 व्याप्ति-वित्त्य्-उपयुक्ततरानेक-विशेषानुषक्तं,  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -1746,11 +1889,14 @@ Vide Karmamīmāṁsā*: pp. 61-62:
 
 अपि च धर्मिविशेषविरुद्धश्चायं हेतुः कार्यत्वादिति कार्यत्वं हि स्वभावदृष्टविग्रहवत्त्वानाप्तकामत्वानीश्वरत्वासार्वज्ञ्यादिव्याप्तिवित्युपयुक्ततरानेकविशेषानुषक्तं
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 **कथम्** इव तत्-प्रत्यनीक-भूताशरीर-नित्य-तृप्त-सर्वज्ञत्वाद्य्-अभिमत-विशेषान् साध्य-धर्मिण्य् **अवगमयति**?+++(5)+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -1765,10 +1911,10 @@ that is, which are the opposite of what would naturally follow?
 'सिसाधयिषिते कर्तरि' इत्य् अर्थः।
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 कथमिव तत्प्रत्यनीकभूताशरीरनित्यतृप्तसर्त्रज्ञत्वाद्यभिमतविशेषान् साध्यधर्मिण्यवगमयति,
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1776,6 +1922,8 @@ that is, which are the opposite of what would naturally follow?
 स्व-शरीर-प्रेरणम् अपि शरीर-सम्बन्धासमवायि-कारणक-प्रयत्नवतो नान्यस्येति  
 न कथंचिद् अशरीरिणः कर्तृत्व-संभवः ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -1786,10 +1934,10 @@ and is impossible of any but just such a producer.
 It follows that under no condition bodiless person can be an agent. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 स्वशरीरप्रेरणमपि शरीरसम्बन्धासमवायिकारणकप्रयत्नवतो नान्यस्येति न कथंचिदशरीरिणः कर्तृत्वसंभवः ॥
+</details>
 </details>
 
 
@@ -1802,6 +1950,8 @@ It follows that under no condition bodiless person can be an agent.
 नित्यत्वेऽवयवित्वञ्च  
 स्याद् अनैकान्तिकन् तव +++("सावयवम् अनित्यम्" इति वदतः)+++ ।+++(5)+++  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -1826,6 +1976,7 @@ whatever has parts must come to an end is not universally true.
 स देहो जन्मवान् मा वा जन्मवत्त्वेऽनवस्थितिः ॥  
 नित्यत्वेऽवयवित्वञ्च स्यादनैकान्तिकन्तव ।  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1833,6 +1984,8 @@ whatever has parts must come to an end is not universally true.
 "अधिकरण-सिद्धान्त-बलतो विशेषास् सिध्यन्ती"त्य्  
 अयम् अपि च पन्था न घटते ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -1855,6 +2008,7 @@ On this question, ef. Tarkabhāṣā 43.
 
 यदप्येतेऽवोचन्नधिकरणसिद्धान्तबलतोविशेषास्सिध्यन्तीत्ययमपि च पन्था न घटते ।
 </details>
+</details>
  
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1862,6 +2016,8 @@ On this question, ef. Tarkabhāṣā 43.
 स हि न्यायो जीवेद् अपि यदि च मानान्तरकृतो ।  
 विरोधो ऽस्यादृष्टः, पुनर् +++(अत्र)+++ अपि विरोधः स्फुटतरः ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -1881,6 +2037,7 @@ In our case, however, the conflict is plain enough.
 स हि न्यायो जीवेदपि यदि च मानान्तरकृतो ।  
 विरोधोऽस्यादृष्टः पुनरपि विरोधः स्फुटतरः ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1890,6 +2047,8 @@ In our case, however, the conflict is plain enough.
 > अथावगमयति - अवगमयत्य् एवासाव्  
 > अ-खिल-त्रैलोक्य-निर्माण-प्रवीणन् तमपि कर्तारम्,  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -1909,6 +2068,7 @@ that it must also convey that there is a producer capable of creating the entire
 
 ननु च अवधृताविनाभावनियममपि यदि न विश्वम्भरादिबुद्धिमन्निमित्ततामवगमयति प्रत्यस्तिमितस्तर्ह्यनुमेयव्यवहारः, अथावगमयति, अवगमयत्येवासावखिलत्रैलोक्यनिर्माणप्रवीणन्तमपि कर्तारम्,  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1916,6 +2076,8 @@ that it must also convey that there is a producer capable of creating the entire
 किन्तु, यावन्तो +++(स-शरीरत्वादि-)+++विशेषाः व्याप्ति-ग्रहण-समय-संविदिताः  
 तान् अप्य् अ-विशेषेणोपस्थापयतीति ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -1925,10 +2087,10 @@ but that it also demonstrates without discrimination as many properties in this 
 as at the moment of grasping the concomitance, are known to obtain in any producer. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 न ब्रूमो नावगमयतीति किन्तु यावन्तो विशेषाः व्याप्तिग्रहणसमयसंविदिताः तानप्यविशेषेणोपस्थापयतीति ।  
+</details>
 </details>
 
 
@@ -1936,6 +2098,8 @@ as at the moment of grasping the concomitance, are known to obtain in any produc
 
 न च तावताऽतिप्रसङ्गः 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -1951,6 +2115,7 @@ Nor do we carry our point too far.
 
 न च तावताऽतिप्रसङ्गः 
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1959,6 +2124,8 @@ Nor do we carry our point too far.
 लिङ्ग-बलाद् आपततो विपरीत-विशेषांस्  
 तत्-प्रमाणम् एव प्रतिरुणद्धि
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -1969,10 +2136,10 @@ then this other means of knowledge may exclude from our term certain contrary pr
 which would have applied on the strength of our inferential mark alone. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 प्रमाणान्तरगोचरे हि लिङ्गिनि लिङ्गबलादापततोविपरीतविशेषांस्तत्प्रमाणमेव प्रतिरुणद्धि
+</details>
 </details>
 
 
@@ -1982,6 +2149,8 @@ which would have applied on the strength of our inferential mark alone.
 यावन्तो ऽन्वय-व्यतिरेकावधारिताविनाभाव-भाजो धर्मास्  
 तान् अप्य् अ-विशेषेणोपस्थापयतीति, 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -2004,6 +2173,7 @@ are indiscriminately established by the deduction,
 
 अत्र पुनरतिपतितमानान्तरकर्मभावे भगवति सिषाधयिषिते यावन्तोऽन्वयव्यतिरेकावधारिताविनाभावभाजो धर्मास्तानप्यविशेषेणोपस्थापयतीति, 
 </details>
+</details>
 
 ### कल्पना-गौरवम्
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2011,6 +2181,8 @@ are indiscriminately established by the deduction,
 तथा च प्राङ्गण-निकट-वर्ति-दूर्वाङ्कुरादिष्व् अनवसित-पुरुष-व्यापार-जन्मस्व् अनैकान्तः,  
 तत्राप्य् अतीन्द्रिय-पुरुषाधिष्ठान-कल्पना कल्पना-मात्रम् एव ।+++(5)+++  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -2032,6 +2204,7 @@ must remain entirely conjectural,
 
 तथा च प्राङ्गणनिकटवर्तिदूर्वाङ्कुरादिष्वनवसितपुरुषव्यापारजन्मस्वनैकान्तः, तत्राप्यतीन्द्रियपुरुषाधिष्ठानकल्पना कल्पनामात्रमेव ।  
 </details>
+</details>
 
 ### सृष्टि-कारणाभावः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2041,6 +2214,8 @@ must remain entirely conjectural,
 क्वचित् **तिष्ठन्न्** इष्टं, किम् अपि फलम् उद्दिश्य करणैः   
 कदाचिद् यत्-किञ्चिज् **जनयति** कुलालादिर् अखिलः ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -2097,6 +2272,7 @@ prāṇināṁ bhakṣaṇāccāpi tasya lālā pravartate॥
 क्वचित्तिष्ठन्निष्टं किमपि फलमुद्दिश्य करणैः   
 कदाचिद्यत्किञ्चिज्जनयति कुलालादिरखिलः ॥
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2106,6 +2282,8 @@ prāṇināṁ bhakṣaṇāccāpi tasya lālā pravartate॥
 **अभिप्रेतं** किञ्चिद् यद् अयम् **असमीक्ष्यैव कुरुते**   
 जगज्-जन्म-स्थेम-प्रविलय-महायासम् अवशः ॥  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -2154,6 +2332,7 @@ na kadācidanīdṛśaṁ jagat kathitaṁ nītirahasyavedibhiḥ॥
 अभिप्रेतं किञ्चिद्यदयमसमीक्ष्यैव कुरुते   
 जगज्जन्मस्थेमप्रविलयमहायासमवशः ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2162,6 +2341,8 @@ na kadācidanīdṛśaṁ jagat kathitaṁ nītirahasyavedibhiḥ॥
 ततः स्व-तन्त्रता-**हानिः**, किञ्च तैर् एव +++(कर्माख्यैर्)+++ हेतुभिर्  
 **उपपन्ने**ऽपि वैचित्र्ये किन् तत् +++(ईश्वर इति)+++ कल्पनयाऽनया ॥+++(4)+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -2222,6 +2403,7 @@ nānātma-gata-śubhāśubha-karma-kalāpāpekṣaḥ sraṣṭā prajāpatiriti
 ततः स्वतन्त्रताहानिः किञ्च तैरेव हेतुभिर्  
 उपपन्नेऽपि वैचित्र्ये किन्तत्कल्पनयाऽनया ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2229,6 +2411,8 @@ nānātma-gata-śubhāśubha-karma-kalāpāpekṣaḥ sraṣṭā prajāpatiriti
 यस् समस्त-जगन्-निर्माण-क्षमः  
 साक्षात्-कृत-धर्माधर्मो वेदान् आरचयति ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -2242,6 +2426,7 @@ and of composing the Vedas.
 
 अतो नास्ति तादृशः पुरुषः यस्समस्तजगन्निर्माणक्षमः साक्षात्कृतधर्माधर्मो वेदानारचयति ।  
 </details>
+</details>
 
 ## वेद-कर्त्र्-अस्मरणम्
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2251,6 +2436,8 @@ and of composing the Vedas.
 तत्-कर्ता स्मर्येत ।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 31\. Moreover, if the Vedas were created by someone,  
@@ -2258,10 +2445,10 @@ this creator would be remembered:
 'He is the one who has composed them." 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 अपि च यदि वेदाः केनचिदसृज्यन्त ततस्तेनामी विरचिता इति तत्कर्ता स्मर्येत ।  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2269,6 +2456,8 @@ this creator would be remembered:
 न च जीर्णकूपादाव् इवास्मरणं युक्तम्,  
 युज्यते हि तत्र +++(कूपादि-)+++प्रयोजनाभावात् कर्त्तुरस्मरणम्,  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -2291,6 +2480,7 @@ na ca himavadādiṣu kūpārāmādivat asmaraṇaṁ bhavitumarhati..
 न च जीर्णकूपादाविवास्मरणं युक्तम्,  
 युज्यते हि तत्र प्रयोजनाभावात् कर्त्तुरस्मरणम्,  
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2299,6 +2489,8 @@ na ca himavadādiṣu kūpārāmādivat asmaraṇaṁ bhavitumarhati..
 अनेक-द्रव्य-त्यागात्मक--बहुतरायास-साध्यानि कर्माणि  
 प्रत्ययिततर-निर्मातृ-स्मरणम् अन्तरेण के वा श्रद्दधीरन्, 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -2309,10 +2501,10 @@ which are to be performed at the expense of great trouble
 involving the loss of various properties? 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 वेदे त्वनेकद्रव्यत्यागात्मकबहुतरायाससाध्यानि कर्माणि प्रत्ययिततरनिर्मातृस्मरणमन्तरेण के वा श्रद्दधीरन्, 
+</details>
 </details>
 
 
@@ -2326,6 +2518,8 @@ involving the loss of various properties?
 अमी +++(भारतादयः)+++ तु यथोक्त+++(←स्मृत-कर्तृ)+++-साधना इति यथोक्त+++(←ईश्वरेतर-कर्तृक)+++-साध्या एव,
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 Consequently, if it cannot be proved of the Vedas  
@@ -2335,10 +2529,10 @@ they can no more prove that God was their author
 than the Mahabharata and similar books can.  
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 तथा हि नित्या वेदाः अस्मर्यमाणस्मरणार्हकर्तृकत्वाद् ये यथोक्तसाध्या न भवन्ति ते यथोक्तसाधना अपि न भवन्ति यथा भारतादयः, अमी तु यथोक्तसाधना इति यथोक्तसाध्या एव,
+</details>
 </details>
 
 
@@ -2346,6 +2540,8 @@ than the Mahabharata and similar books can.
 
 तस्माद् अ-पौरुषेया वेदा इति ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -2356,6 +2552,7 @@ Therefore the Vedas do not originate from a person.
 
 तस्मादपौरुषेया वेदा इति ।  
 </details>
+</details>
 
 ## न तुल्या ऽपौरुषेयता
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2365,6 +2562,8 @@ Therefore the Vedas do not originate from a person.
 तद्-अनुभव-निबन्धनं पञ्च-रात्र-प्रामाण्यमिति ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 In consequence, the contention that the validity of Pañcaratra is based upon the same immediate cognition  
@@ -2373,10 +2572,10 @@ is the contention of those whose discrimination
 has been warped by their bias in favour of their own conclusions. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 स्वसिद्धान्ताभिनिवेशव्यामुग्धबुद्धिभिरभिहितमिदम् - यदनुभवनिबन्धनं वेदप्रामाण्यं तदनुभवनिबन्धनं पञ्चरात्रप्रामाण्यमिति ।  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2384,6 +2583,8 @@ has been warped by their bias in favour of their own conclusions.
 > ननु च किम् इदम् अपौरुषेयत्वं वेदानाम्?  
 यदि नित्य-वर्णारब्धत्वं, समानम् इदं पञ्च-रात्र-तन्त्राणाम् ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -2406,11 +2607,14 @@ The Naiyāyika tries to examine the revealed character (apauruṣeyatva) of the 
 
 ननु च किमिदमपौरुषेयत्वं वेदानाम्,  यदि नित्यवर्णारब्धत्वं समानमिदं पञ्चरात्रतन्त्राणाम् ।  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > अथ पदानां नित्यता, सापि समानैव।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -2422,11 +2626,14 @@ again the same is true.
 
 > अथ पदानां नित्यता, सापि समानैव।  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > न चानुपूर्वी-नित्यता, न हि नित्यानाम् आनुपूर्वी-स्वभाव उपपद्यते।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -2439,10 +2646,10 @@ for sequence cannot be natural to eternal entities.
 Sequence, of course, supposes priority and posteriority of the entities in sequence, while eternals are co-eternal.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 > न चानुपूर्वीनित्यता, न हि नित्यानामानुपूर्वीस्वभाव उपपद्यते।  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2451,6 +2658,8 @@ Sequence, of course, supposes priority and posteriority of the entities in seque
 सा तर्हि तद्+++(=आनुपूर्व्य्)+++-अनित्यत्वाद् एव अनित्येति  
 कः खलु विशेषः पञ्चरात्रश्रुत्योः ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -2461,10 +2670,10 @@ the sequence of the sounds pronounced cannot be eternal.
 So where does the difference lie between Pañçaratra and Vedic revelation? 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 उच्चारणानुपूर्व्यादानुपूर्वी वर्णानामिति चेत् सा तर्हि तदनित्यत्वादेव अनित्येति कः खलु विशेषः पञ्चरात्रश्रुत्योः ।  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2473,6 +2682,8 @@ So where does the difference lie between Pañçaratra and Vedic revelation?
 एकत्र स्व-तन्त्र एव पुरुषस् तां ताम् आनुपूर्वीं **रचयति**  
 इतरत्र पर-तन्त्रो नियमेन पूर्वाध्येतृ-सिद्धाम् एव **विवक्षति**,+++(4)+++ 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -2493,11 +2704,14 @@ This is how the Mīmāṁsaka vindicates his contention.
 
 अयमेव विशेषो यदेकत्र स्वतन्त्र एव पुरुषस्तां तामानुपूर्वीं रचयति इतरत्र परतन्त्रो नियमेन पूर्वाध्येतृसिद्धामेव विवक्षति, 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 +++(अध्ययन-परम्परा-)+++क्रमावान्तर-जातिश् च प्रत्यभिज्ञा-बल-प्रतिष्ठिता नापलापम् अर्हतीत्य् अलं प्रविस्तरेण ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -2521,12 +2735,15 @@ kramāvāntarajati; the difference resides in the createdness of the Pancarātra
 
 क्रमावान्तरजातिश्च प्रत्यभिज्ञाबलप्रतिष्ठिता नापलापमर्हतीत्यलं प्रविस्तरेण ।  
 </details>
+</details>
 
 ## निगमनम्
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सिद्धम् इदं न विलक्षण-पुरुषानुभव-निबन्धन-प्रामाण्य-वर्णनं साधीय इति ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -2541,6 +2758,7 @@ is not viable at all.
 
 सिद्धमिदं न विलक्षणपुरुषानुभवनिबन्धनप्रामाण्यवर्णनं साधीय इति ।  
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2551,6 +2769,8 @@ is not viable at all.
 नरेण केनापि हि तन्त्रम् एतत् ॥  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 Since there is no means of knowledge  
@@ -2559,9 +2779,9 @@ it follows that this Tantra must have been promulgated
 by some human being with the purpose of deceiving the world. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 यतो न साक्षात्कृतपुण्यपापः पुमान् प्रमाणप्रतिपन्नसत्त्वः ।  
 अतो जगन्मोहयितुं प्रणीतं नरेण केनापि हि तन्त्रमेतत् ॥  
+</details>
 </details>

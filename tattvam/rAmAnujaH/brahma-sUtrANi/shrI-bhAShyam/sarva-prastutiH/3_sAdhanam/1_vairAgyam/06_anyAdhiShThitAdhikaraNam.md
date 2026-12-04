@@ -1042,17 +1042,12 @@ but the injunction, "One should not kill", teaches that killing results in sin. 
 इति;
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विश्वास-टिप्पनी</summary>
 
 प्राभाकर-परिहारोऽयम्।
 </details>
-
-
-
-
-
-
-<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 

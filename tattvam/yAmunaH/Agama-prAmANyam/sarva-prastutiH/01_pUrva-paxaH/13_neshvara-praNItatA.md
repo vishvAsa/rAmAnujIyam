@@ -10,6 +10,8 @@ title = "१३ नेश्वर-प्रणीतता"
 प्रामाण्यस्य किम् आगतम् +++(ईश्वर-ग्रन्थ-सम्बन्धः कुतः?)+++ ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 And if there is a person who possesses this peculiar excellency,  
@@ -22,11 +24,11 @@ The relation between God and the texts has to be proved.
 I read yadi ca for api ca.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 अपि चास्ति नरः कश्चित् तादृशातिशयाश्रयः ।  
 सिषाधयिषितग्रन्थप्रामाण्यस्य किमागतम् ॥
+</details>
 </details>
 
 ## सर्व-ज्ञ-वादि-नैकान्तता
@@ -36,15 +38,17 @@ I read yadi ca for api ca.
 > इति पञ्चरात्र-गोत्रानुसारिणः स्मरन्ति ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 43\. OBJECTION. However, those who follow the Pancaratra clan have the tradition that this Pañcaratra has been composed by this person. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 ननु च तादृशपुरुषेण विरचितमिदमिति पञ्चरात्रगोत्रानुसारिणः स्मरन्ति ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -53,6 +57,8 @@ I read yadi ca for api ca.
 तेऽपि स्व-दर्शनादर्शकम् अखिल-जगद्-अध्यक्षम् आचक्षते, तथाऽन्येऽपि ।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 REFUTATION. But why do the Pasupatas then not agree with their view?  
@@ -60,16 +66,18 @@ They, too, claim that the Sovereign of the universe is the promulgator of their 
 and others have the same claims. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 पाशुपता वा किन्न स्मरन्ति, तेऽपि स्वदर्शनादर्शकमखिलजगदध्यक्षमाचक्षते तथाऽन्येऽपि ।  
+</details>
 </details>
   
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न च सर्वेऽमी सर्वज्ञा - विरुद्धार्थोपदेशानुपपत्तेः ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -81,6 +89,7 @@ because then it would be impossible for them to set forth mutually contradictory
 
 न च सर्वेऽमी सर्वज्ञा - विरुद्धार्थोपदेशानुपपत्तेः ।  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -89,6 +98,8 @@ because then it would be impossible for them to set forth mutually contradictory
 तद् इह बहुषु परस्पर-विरुद्धम् अर्थम् अहम्-अहमिकयोपदिशत्सु  
 कतमं सर्व-ज्ञम् **अध्यवसामः** ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -100,10 +111,10 @@ while claiming each for himself the prerogative of omniscience,
 which one do we conclude is the one and only omniscient God? 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 य एव च वादिनामेकस्य वादिनः सर्वज्ञसिद्धौ हेतुर्भवति स सर्वेषां साधारणः तदिह बहुषु परस्परविरुद्धमर्थमहमहमिकयोपदिशत्सु कतमं सर्वज्ञमध्यवसामः ।  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -117,6 +128,8 @@ which one do we conclude is the one and only omniscient God?
 
 इति । 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -141,6 +154,7 @@ To be identified.
 
 इति । 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -149,6 +163,8 @@ To be identified.
 परस्-पर-प्रतीघातात्  
 सर्वाप्रामाण्यम् आवहेत् ॥  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -167,6 +183,7 @@ the result will be that none of them is authoritative, !
 स्वतन्त्राधिगमाधीनं सर्वज्ञपरिकल्पनम् ।  
 परस्परप्रतीघातात्सर्वाप्रामाण्यमावहेत् ॥  
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -178,6 +195,8 @@ the result will be that none of them is authoritative, !
 कथं तन्त्रान्तरैर् एतत्  
 तुल्य-कक्ष्यां **निवेक्ष्यते** ॥  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -199,6 +218,7 @@ The Mīmāṁsaka anticipates the following argument from the Siddhāntin.
 > श्रुतिस्मृतिप्रसिद्धेन वासुदेवेन भाषितम् ।  
 कथं तन्त्रान्तरैरेतत् तुल्यकक्ष्यां निवेक्ष्यते ॥  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -214,6 +234,8 @@ The Mīmāṁsaka anticipates the following argument from the Siddhāntin.
 > > स ब्रह्मा स शिव इति,  
 > तद् विष्णोः परमम् पदम् ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -244,6 +266,7 @@ likewise, "He is Brahma, he is śiva;" (Mahānār Up 11.12.)
 सूर्याचन्द्रमसौ धाता यथापूर्वमकल्पयत् इति, ।  
 तथा स ब्रह्मा स शिव इति, तद्विष्णोः परमम्पदम् ।
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -253,6 +276,8 @@ likewise, "He is Brahma, he is śiva;" (Mahānār Up 11.12.)
 **इतीरयन्ति** श्रुतयोऽस्य भूतिं  
 जगज्-जनि-स्थेम-पिधान-चिह्नाम् ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -272,6 +297,7 @@ characterized by His origination, maintenance and annihilation of the world.
 न तस्य कश्चित् पतिरस्ति लोके न चेशिता तस्य च नैव लिङ्गम् ।  
 इतीरयन्ति श्रुतयोऽस्य भूतिं जगज्जनिस्थेमपिधानचिह्नाम् ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -280,6 +306,8 @@ characterized by His origination, maintenance and annihilation of the world.
 स्थिति-संयम-कर्ताऽसाव्  
 इत्य् **आह** स्म पराशरः ॥  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -302,6 +330,7 @@ Viṣṇupurāṇa I. i. 35. This verse declares that Viṣṇu is both the mate
 विष्णोस्सकाशादुद्भूतं जगत्तत्रैव च स्थितम् ।  
 स्थितिसंयमकर्ताऽसावित्याह स्म पराशरः ॥  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -313,13 +342,14 @@ Viṣṇupurāṇa I. i. 35. This verse declares that Viṣṇu is both the mate
 > इति, 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 Manu, too, declared that He is the lord: 
 
 > "Nārāyaṇa is above the unmanifest, and the World-egg is produced by the unmanifest."93 
 </details>
-
 
 <details><summary>Buitenen - Notes</summary>
 
@@ -338,6 +368,7 @@ This verse does not occur in editions of Manusmṛti with the commentaries of Me
 नारायणः परोऽव्यक्तादण्डमव्यक्तसम्भवम् ।  
 इति, 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -346,6 +377,8 @@ This verse does not occur in editions of Manusmṛti with the commentaries of Me
 तच् चेद् एतच् छ्रुति-पथ-परिभ्रष्ट-तन्त्रैः समानं  
 पातृत्वेन **प्रसजति** तदा सोम-पस् ते सुरा-पैः ॥ +++(5)+++ 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -369,6 +402,7 @@ just because he is a drinker!
 इत्थं नानाश्रुतिमुनिवचस्सन्ततस्तूयमानज्ञानैश्वर्यः परमपुरुषः पञ्चरात्रं व्यधत्त ।  
 तच्चेदेतच्छुतिपथपरिभ्रष्टतन्त्रैः समानं पातृत्वेन प्रसजति तदा सोमपस्ते सुरापैः ॥  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -377,6 +411,8 @@ just because he is a drinker!
 यद् वा देवस् स एव त्रि-भुवन-भवन-त्राण-विध्वंस-हेतुर्  
 वेदान्तैक-प्रमाणः **कथयति** स, कथं वेद-गोष्ठी-बहिः-ष्ठम् ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -402,6 +438,7 @@ The above argument of the Siddhāntin is refuted by the Mīmāṁsaka.
 यद्वा देवस्स एव त्रिभुवनभवनत्राणविध्वंसहेतुः ।  
 वेदान्तैकप्रमाणः कथयति स कथं वेदगोष्ठीबहिःष्ठम् ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -415,6 +452,8 @@ The above argument of the Siddhāntin is refuted by the Mīmāṁsaka.
 
 इत्य्-आद्याः ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -440,6 +479,7 @@ which ascribe omniscience and omnipotence to lord Pasupati as well:
 तथा हि भगवतः पशुपतेरपि सार्वज्ञ्यसर्वैश्वर्यावेदिकाः श्रुतयो बहुलमुपलभ्यन्ते यस्सर्वज्ञस्स सर्ववित् ।  
 तमीश्वराणां परमं महेश्वरम् इत्याद्याः ।  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -449,6 +489,8 @@ which ascribe omniscience and omnipotence to lord Pasupati as well:
 सत्य् अप्य् अन्यत्र तद्वति ॥  
 +++(इति प्रत्याक्षेपः।)+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -464,6 +506,7 @@ who are as it were all-knowing and supreme.
 सर्वज्ञेश्वरशब्दौ च नर्ते देवात्पिनाकिनः ।  
 उत्पत्तिशक्त्या वर्तेते सत्यप्यन्यत्र तद्वति / सर्वज्ञादिनामवत्यपि॥  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -475,6 +518,8 @@ who are as it were all-knowing and supreme.
 अतः सर्वज्ञ-शब्दोऽयं  
 महादेवैक-गोचरः ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -508,6 +553,7 @@ he asks. This term too has to be explained as all-knower', which lands the Panca
 
 Therefore, the Pasupata method of explanation is in sooth, proper- the term sarvajña' refers to Śiva conventionally, while the term 'sarvavit' does so, through etymology. 
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -517,6 +563,8 @@ Therefore, the Pasupata method of explanation is in sooth, proper- the term sarv
 **उपक्षीणानि** सार्वज्ञ्य-  
 सर्वैश्वर्योपपादने ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -529,6 +577,7 @@ in describing this all knowing and sovereign character of Siva.
 तथा च स्कन्दलिङ्गादिपुराणानि पिनाकिनः ॥  
 उपक्षीणानि सार्वज्ञ्यसर्वैश्वर्योपपादने ।  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -540,6 +589,8 @@ in describing this all knowing and sovereign character of Siva.
 **विपर्यासः प्रसज्यते** ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 [[38]]  
@@ -549,12 +600,12 @@ but the reversion of the authority of all Tantras in consequence of their mutual
 applies to this Pasupata Tantra too. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 ततश्च तत्प्रणीतत्वात् प्रामाण्यमनया दिशा ॥  
 प्राप्तं पाशुपतं तन्त्रं तत्रान्योन्यविरोधतः ।  
 सर्वतन्त्रप्रमाणत्वविपर्यासः प्रसज्यते ॥
+</details>
 </details>
 
 
@@ -569,6 +620,8 @@ applies to this Pasupata Tantra too.
 
 इति ?
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -612,6 +665,7 @@ tāmullanghya yajan subhe
 sarvasvenāpi mām devi  
 napnotyājñāvilaṁghanāt. 
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -624,6 +678,8 @@ napnotyājñāvilaṁghanāt.
 इति **निश्चिनुमो** वयम् ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 Thus we conclude that there has been a deceiver  
@@ -632,12 +688,12 @@ and under that name composed the Tantra under
 discussion. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 ततश्च -  
 वासुदेवाभिधानेन केनचिद् विप्रलिप्सुना ।  
 प्रणीतं प्रस्तुतं तन्त्रमिति निश्चिनुमो वयम् ॥
+</details>
 </details>
 
 ## मोहनोद्देशः?
@@ -647,15 +703,17 @@ discussion.
 अस्तु वा समस्तजगदध्यक्षो वासुदेव एवास्य तन्त्रस्य प्रणेता,  तथाऽपि -
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 Or else, suppose that Vasudeva Himself, ruler of the entire universe, was the promulgator of this Tantra; they still say that
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 अस्तु वा समस्तजगदध्यक्षो वासुदेव एवास्य तन्त्रस्य प्रणेता,  तथाऽपि -
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -665,6 +723,8 @@ Or else, suppose that Vasudeva Himself, ruler of the entire universe, was the pr
 एवं किन् नु **नयन् नयन्** निज-महा-माया-गुहा-गव्हरम् ।  
 **व्याजह्रे** किम् इदं न वेति विशये जाते, कथं निर्णयः ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -696,6 +756,7 @@ Viṣṇupurāṇa: ( Jīvānanda's edn. ) Aṁśa : III. chs. 17-18 give the st
 
 Visnupurāna- ( Jivānanda's edn.) Arśa- III. chs. 17 - 18 give the story of Mayamohana, preaching non-Vedic doctrines to demons, with a view to delude them. Other instances of Viṣņu assuming different forms out of his Māyā, are to be found in the Lingapurana and the Kāsikhanda. 
 </details>
+</details>
 
 
 ### वैदिकैर् अनङ्गीकारः
@@ -707,6 +768,8 @@ Visnupurāna- ( Jivānanda's edn.) Arśa- III. chs. 17 - 18 give the story of Ma
 तथा ऽर्हतमतं यथा ॥+++(4)+++
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 Or are we rather to understand that  
@@ -716,11 +779,11 @@ since it is not accepted by the followers of the Veda,
 just as the doctrine of the Jainas is not accepted?
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 प्रत्त्युत भ्रमयन्नेव व्याजहारेति गम्यते ।  
 वैदिकैरगृहीतत्त्वात् तथाऽर्हतमतं यथा ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -728,6 +791,8 @@ just as the doctrine of the Jainas is not accepted?
 वैदिकापरिग्रहश् च प्राग् एव प्रपञ्चित इति,  
 तस्मान् न +++(वेदापेक्षया→)+++स्व-तन्त्रानुभव-मूलतया प्रमाणम् ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -741,10 +806,10 @@ because it derives from the cognition of an independent Person.
 supra § 12.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 वैदिकापरिग्रहश्च प्रागेव प्रपञ्चित इति, तस्मान्न स्वतन्त्रानुभवमूलतया प्रमाणम् ।  
+</details>
 </details>
 
 ## न मन्वादि-स्मृतिवत्
@@ -753,6 +818,8 @@ supra § 12.
 
 नापि मन्वादि-स्मरणवद् इत्य् - अनुपपन्नं पञ्चरात्रस्मरणम् ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -764,10 +831,10 @@ supra § 12.
 supra §11.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 नापि मन्वादिस्मरणवदित्यनुपपन्नं पञ्चरात्रस्मरणम् ।  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -780,6 +847,8 @@ supra §11.
 व्यर्था मिथ्या तथा सति ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 [[39]]   
@@ -787,12 +856,12 @@ If the God has composed the Tantra after having, like manu etc., learnt the mean
 then the assumption that He was independent is purposeless and false.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 यदि मन्वादिवद्देवः शुश्रूषापरितोषितात् ।  
 आचार्याल्लब्धवेदार्थस्तन्त्रमेतदचीक्लपत् ॥  
 स्वातन्त्र्यकल्पनाऽमुष्य व्यर्था मिथ्या तथा सति ।
+</details>
 </details>
 
 
@@ -805,6 +874,8 @@ then the assumption that He was independent is purposeless and false.
 ते च सर्वे **ऽनुसंधेयाः**  
 पुरुषातिशयादयः ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -823,4 +894,5 @@ Vide Ślokavārtika* I. i. 2, śl. 111b, ff.
 अनधीतोऽपि वेदोऽस्य प्रतिभातीत्यलौकिकम् ॥  
 तत्र वार्तिककारेण ये दोषास्समुदीरिताः ।  
 ते च सर्वेऽनुसंधेयाः पुरुषातिशयादयः ॥
+</details>
 </details>

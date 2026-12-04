@@ -22,12 +22,12 @@ What they (the Pūrvapakṣins, or the objectors) further say is as follows:— 
 
 > **Note 24:** These Pūrvapakṣins or objectors are the Advaitins known also as the Māyā-vādins.
 </details>
-</details>
 
 <details><summary>विश्वास-टिप्पनी</summary>
 
 महापूर्वपक्षं पठते स्पष्टतरम् भवति - "कथं कश्चन धीमान् शाङ्कर-मतम् अङ्गीकुर्याद्" इति।  
 सारहीनवादानां तावान् राशिः, येन "सत्यं स्याद्" इति सन्दिह्येत् तादृशः। 
+</details>
 </details>
 
 
@@ -4387,15 +4387,14 @@ without taint"—[A.M. Nār. 7], (Note 31)
 इतराणि च सगुणम् । 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विश्वास-टिप्पनी</summary>
 
 > न च निर्गुण-वाक्य-विरोधः, प्राकृत-हेय-गुण-विषयत्वात् तेषां निर्गुणं, निरञ्जनं, निष्कलं, निष्क्रियं, शान्तम् इत्य् आदिनाम्।
 
 इति प्रतिवक्ष्यति। 
 </details>
-
-
-<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -6154,12 +6153,12 @@ What of it? Such use is not seen in the case of even a single word, when, (in ad
 एकस्येव लक्षणा न दोषाय। +++(5)+++
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विश्वास-टिप्पनी</summary>
 
 अनेन ग्रन्थपीडनेनेष्टाभिप्रायोद्भावनं सम्मतम् :-D।
 </details>
-
-<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -6931,6 +6930,8 @@ How are existence and its differentiation made out when it is realised that a ja
 प्रत्यक्ष-ज्ञानस्य चैक-क्षण-वर्तित्वात्। 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विश्वास-टिप्पनी</summary>
 
 > एक-क्षण-वर्तित्वेऽपि  
@@ -6939,9 +6940,6 @@ How are existence and its differentiation made out when it is realised that a ja
 
 इति प्रतिवक्ष्यति। 
 </details>
-
-
-<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -7456,6 +7454,8 @@ If it have the character of a qualifying attribute, then it has necessarily to b
 भेदे च तस्यापि भेदस् तद्-धर्मस्, तस्यापीत्य् अनवस्था। 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विश्वास-टिप्पनी</summary>
 
 > संवेदनवद् रूपादिवच् च  
@@ -7466,9 +7466,6 @@ If it have the character of a qualifying attribute, then it has necessarily to b
 
 इति प्रति-वक्ष्यते। 
 </details>
-
-
-<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -7498,6 +7495,8 @@ If it be granted that there is a distinction (between the essential nature of th
 भेद-ग्रहणे सति जात्य्-आदि-विशिष्ट-वस्तु-ग्रहणम् इत्य् अन्योऽन्याश्रयणम्। 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विश्वास-टिप्पनी</summary>
 
 जात्य्-आदिवद् भेदोऽपि विशेषो नास्तीति कथम्?  
@@ -7505,9 +7504,6 @@ If it be granted that there is a distinction (between the essential nature of th
 
 > संस्थानम् एव जातिः। … गोत्वादिरेव भेदः।
 </details>
-
-
-<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -7681,6 +7677,8 @@ Now, in all cognitions, existence alone is seen to persist always, and so it alo
 रज्जु-सर्पादिवत्। 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विश्वास-टिप्पनी</summary>
 
 > बाधितस्यैव व्यावृत्तिः।  
@@ -7688,9 +7686,6 @@ Now, in all cognitions, existence alone is seen to persist always, and so it alo
 
 इति रज्जु-सर्पादिष्व् इव व्यावृत्ति-शब्दस्यार्थान्तरं वरं प्रतिवक्ष्यति।
 </details>
-
-
-<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -8011,6 +8006,8 @@ Hence logical exclusion is such a negation of (the cognition of) objects as is b
 सा व्यावर्तमानानाम् अ-पारमार्थ्यं साधयति। 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विश्वास-टिप्पनी</summary>
 
 > देश-कालान्तर-व्यावर्तमानत्वं  
@@ -8020,9 +8017,6 @@ Hence logical exclusion is such a negation of (the cognition of) objects as is b
 
 इति प्रतिवक्ष्यति। 
 </details>
-
-
-<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -9667,13 +9661,12 @@ Indeed, it is not possible to make out the 'antecedent non-existence' of self-ev
 तावन् नावगमयति। +++(4)+++
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विश्वास-टिप्पनी</summary>
 
 कालान्तर-वर्तिन्या अभावं त्व् अवगमयेद् इति वक्ष्यते।
 </details>
-
-
-<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -9897,13 +9890,12 @@ It is not possible to know its 'non-existence' by other means, because it is sel
 इत्य् उत्पत्ति-प्रतिसम्बद्धाश् चान्येऽपि भाव-विकारास् तस्या न सन्ति॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विश्वास-टिप्पनी</summary>
 
 प्राग्-अभावाभावस् तिरस्करिष्यते।  
 </details>
-
-
-<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -10211,13 +10203,12 @@ For whatever reason consciousness is devoid of all distinctions, for that same r
 संविदो व्यावर्तयति।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विश्वास-टिप्पनी</summary>
 
 शुद्धसत्त्वं नात्र परिगणितम्। 
 </details>
-
-
-<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -10305,14 +10296,13 @@ It may, however, be said that the (self's) character of being the knower is esta
 अनुभूतेस् स्वात्मनि कर्तृत्वायोगात्। +++(4)+++
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विश्वास-टिप्पनी</summary>
 
 "शुक्ती रजतम्" इतिवद्  
 "अनुभूतिर् अहम्" इति प्रतीतिर् नास्तीति प्रतिवक्ष्यते। 
 </details>
-
-
-<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -10441,6 +10431,8 @@ To be the knower is, in fact, to be the same as the subject of the predication o
 कथम् इव सम्भवति? 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विश्वास-टिप्पनी</summary>
 
 > (अहंकारो हि देहादिवन् न ज्ञाता।)  
@@ -10449,9 +10441,6 @@ To be the knower is, in fact, to be the same as the subject of the predication o
 
 इति वक्ष्यति। 
 </details>
-
-
-<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 

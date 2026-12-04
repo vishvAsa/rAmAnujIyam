@@ -2,9 +2,12 @@
 title = "०६ पूर्वपक्षाः"
 
 +++
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>rAjagopAla</summary>
 
 The philosophical systems of Sankara (Advaita), and of Bhaskara and Yadavaprakasa (Bhedabheda). 
+</details>
 </details>
 
 
@@ -15,6 +18,8 @@ The philosophical systems of Sankara (Advaita), and of Bhaskara and Yadavaprakas
 विवरणे प्रवृत्ताः केचन  
 निर्विशेष-ज्ञान-मात्रम् एव ब्रह्म, 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>rAghavAchAr</summary>
 
@@ -40,10 +45,10 @@ In their attempt to explain this co-ordination (between Brahman and the self as 
 उन वचनों का अकाट्य प्रामाण्य नहीं ।  
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 तस्य वैभवप्रतिपादनपराणाम् एषां सामानाधिकरण्यादीनां विवरणे प्रवृत्ताः केचन निर्विशेषज्ञानमात्रम् एव ब्रह्म, 
+</details>
 </details>
 
 
@@ -52,6 +57,8 @@ In their attempt to explain this co-ordination (between Brahman and the self as 
 तच् च नित्य-मुक्त--स्व-प्रकाश--स्व-भावम् अपि  
 "तत् त्वम् अस्य्"-आदि-सामानाधिकरण्यावगत-जीवैक्यं,
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>rAghavAchAr</summary>
 
@@ -68,11 +75,11 @@ though Brahman is eternally free and selfevident or self-luminous, it is identic
 आगे अद्वैतवादी कहते हैं कि ब्रह्मज्ञानस्वरूप है, अतएव स्वयंप्रकाश है । स्वयंप्रकाश वस्तु के विषय में अज्ञान हो ही नहीं सकता । अतएव उसका बन्ध भी नहीं है । ब्रह्म नित्यमुक्त है, वह सदा मुक्त ही है कभी उसका बन्ध नहीं होता । स्वप्रकाश ब्रह्म का नित्यमुक्त बने रहना यही स्वभाव है । ऐसा होने पर भी  [[२२]]  यह मानना पड़ता है कि वह ब्रह्म और जीव एक है क्योंकि "तत्त्वमसि' इत्यादि अभेद वाक्य जीव और ब्रह्म में ऐक्य को सिद्ध करते हैं। श्रुति सिद्ध इस ऐक्य की अवहेलना नहीं की जा सकती। 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 तच् च नित्यमुक्तस्वप्रकाशस्वभावम् अपि  
 "तत् त्वम् अस्य्"-आदिसामानाधिकरण्यावगतजीवैक्यं,
+</details>
 </details>
 
 
@@ -80,6 +87,8 @@ though Brahman is eternally free and selfevident or self-luminous, it is identic
 
 ब्रह्मैवाज्ञं बध्यते मुच्यते च, 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>rAghavAchAr</summary>
 
@@ -96,10 +105,10 @@ Brahman itself is in the bondage (of samsara) owing to ignorance or nescience (a
 इस ऐक्य को सिद्ध करने के लिये यह मानना पड़ता है कि नित्यमुक्त स्वप्रकाश वह ब्रह्म ही अविद्या से तिरोहित होकर जीवभाव को प्राप्त होता है, विविध भेद भ्रम का अनुभव करता हुआ संसार बन्ध में फँस जाता है तथा अद्वैतात्मज्ञान से संसार से छूट जाता है ।  
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 ब्रह्मैवाज्ञं बध्यते मुच्यते च, 
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -107,6 +116,8 @@ Brahman itself is in the bondage (of samsara) owing to ignorance or nescience (a
 निर्विशेष-चिन्-मात्रातिरेक+  
 ईश्वरेशितव्याद्य्-अनन्त-विकल्प-रूपं कृत्स्नं जगन् मिथ्या, 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>rAghavAchAr</summary>
 
@@ -125,10 +136,10 @@ The whole Universe with its endless differences like Iswara and sentient beings 
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 निर्विशेषचिन्मात्रातिरेकेश्वरेशितव्याद्यनन्तविकल्परूपं कृत्स्नं जगन्मिथ्या, 
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -138,11 +149,12 @@ The whole Universe with its endless differences like Iswara and sentient beings 
 इतीयम् अवस्था न विद्यते । 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>rAghavAchAr</summary>
 
 That there is some one who is liberated and some one that is  bound is an arrangement that does not exist. 
 </details>
-
 
 <details><summary>rAjagopAla</summary>
 
@@ -154,13 +166,13 @@ the distinction that one is in bondage and that another is free from it has no b
 यहाँ पर यह प्रश्न उठता है कि अद्वैतसिद्धान्त में आत्मा एक माना जाता है, आत्मभेद नहीं माना जाता है । ऐसी स्थिति में बद्ध मुक्त व्यवस्था कैसे बनी रहेगी ? बहुत से जीव मुक्तपद पर पहुँच गये हैं, बहुत से अब भी संसारबन्ध में पड़े हुये हैं । यह अर्थ शास्त्रप्रमाणित है । यही बद्ध मुक्त व्यवस्था है । यह व्यवस्था आत्मभेद मानने पर ही संगत होती है क्योंकि आत्मभेद मानने पर यह कहा जा सकता है कि कई जीव मुक्त हो गये हैं तथा कई जीव बद्ध बने हुये हैं । आत्मभेद न मानने पर इस व्यवस्था को तिलाञ्जलि देनी पड़ेगी। इस प्रश्न के उत्तर में अद्वैतवादी कहते हैं कि कोई जीव बद्ध है, दूसरा जीव मुक्त है ऐसी व्यवस्था है ही नहीं । आत्मैक्य ही सिद्धान्त है । यह व्यवस्था सर्वथा अमान्य है ।  
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 कश्चिद् बद्धः,  
 कश्चिन् मुक्त  
 इतीयम् अवस्था न विद्यते । 
 
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -169,6 +181,8 @@ the distinction that one is in bondage and that another is free from it has no b
 इत्य् अयम् अर्थो मिथ्या । 
 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>rAghavAchAr</summary>
 
@@ -185,12 +199,12 @@ it is also illusory to think that some *souls attained salvation or release from
 प्रश्न – “शुको मुक्तो वामदेवोऽपि मुक्त:" कहकर शास्त्रों में कहा गया है कि श्रीशुकदेव जी मुक्त हुये हैं, तथा श्रीवामदेव जी मुक्त हुये हैं । अब भी अनेक जीवात्मा बद्ध हैं। इसलिये बद्ध मुक्त व्यवस्था को मानना चाहिये । उत्तर - शास्त्र में यह जो कहा गया है कि कई मुक्त हो गये हैं यह बात भी मिथ्या ही है ।  
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 इतः पूर्वं केचन मुक्ता  
 इत्य् अयम् अर्थो मिथ्या । 
 
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -200,6 +214,8 @@ it is also illusory to think that some *souls attained salvation or release from
 तच् छरीरं किम् इति न व्यवस्थितम्। 
 +++(←केषाम् इदम् मतम्??)+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>rAghavAchAr</summary>
 
@@ -280,13 +296,13 @@ only one body is animated by the soul or self and the other bodies are soulless;
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 एकम् एव शरीरं जीववन्  
 निर्जीवानीतराणि,  
 तच्छरीरं किम् इति न व्यवस्थितम्। 
 
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -296,6 +312,8 @@ only one body is animated by the soul or self and the other bodies are soulless;
 शास्त्र-प्रमाता च मिथ्या  
 शास्त्र-जन्यं ज्ञानं च मिथ्या  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>rAghavAchAr</summary>
 
@@ -319,7 +337,6 @@ The acharya or preceptor who teaches divine knowledge is illusory; Sastra or scr
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 आचार्यो ज्ञानस्योपदेष्टा मिथ्या  
@@ -327,12 +344,15 @@ The acharya or preceptor who teaches divine knowledge is illusory; Sastra or scr
 शास्त्रप्रमाता च मिथ्या शास्त्रजन्यं ज्ञानं च मिथ्या  
 
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एतत् सर्वं मिथ्याभूतेनैव शास्त्रेणावगम्यत इति वर्णयन्ति ।+++(5)+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>rAghavAchAr</summary>
 
@@ -355,7 +375,6 @@ doctrine of Maya and illusory appearance.
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 एतत् सर्वं मिथ्याभूतेनैव शास्त्रेणावगम्यत इति वर्णयन्ति ।
@@ -375,6 +394,7 @@ It is not conscious of anything else, for there is nothing else that is real.
 Nothing can be predicated of this chit except that it is or that it is sat. 
 
 </details>
+</details>
 
 
 ## सोपाधिक-बन्ध-मोक्ष-वादः
@@ -385,6 +405,8 @@ Nothing can be predicated of this chit except that it is or that it is sat.
 केनचिद् उपाधि-विशेषेण संबद्धं बध्यते मुच्यते च,  
 नाना-विध-मल-रूप-परिणामास्पदं चेति व्यवस्थिताः ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>rAghavAchAr</summary>
 
@@ -419,10 +441,10 @@ When the Upadhis disappear in mukti, there is no difference at all between Brahm
 आगे श्रीरामानुज स्वामी जी ने द्वितीयमङ्गलाचरण श्लोक के पूर्वार्ध में वर्णित भास्कराचार्य मत की व्याख्या करते हुये यह कहा है कि श्रीभास्कराचार्य द्वैताद्वैत सिद्धान्त को मानने वाले हैं। उन्होंने “तत्त्वमसि" इत्यादि वाक्यों की व्याख्या करते हुये यह सिद्धान्त स्थिर किया है कि परब्रह्म “ग्रपहतपाप्मत्व” इत्यादि समस्तकल्याणगुणों से युक्त है क्योंकि उपनिषद में वर्णित उन गुणों की अवहेलना नहीं की जा सकती है। इसलिये ब्रह्म को सगुण मानना चाहिये । इसी परब्रह्म को "तत्त्वमसि' इत्यादि वाक्यों से जीवाभेद कहा जाता है। इस अभेद का तिरस्कार नहीं कर सकते हैं । यहाँ पर यह विरोध उपस्थित होता है कि परब्रह्म सर्वज्ञत्व इत्यादि कल्याणगुणों से सदा युक्त है, जीव अल्पज्ञत्व और दुःख इत्यादि दोषों से है । इनमें भेद कैसे घटता है । इस विरोध को शान्त करने के लिये यह मानना चाहिये कि जीव और युक्त ब्रह्म में भेद और अभेद दोनों हैं । उनमें अभेद स्वाभाविक है, और भेद औपाधिक है । जिस प्रकार महाकाश और घटाकाश में अभेद स्वाभाविक है, तथा भेद औपाधिक है, उसी प्रकार ब्रह्म और जीव में समझना चाहिये । जिस प्रकार महाकाश घटरूपी उपाधि सम्बन्ध पाकर घटाकारा बन जाता है, उसी प्रकार ब्रह्म अन्तःकरण और देह इत्यादि जड़ उपाधि से सम्बन्ध पाकर जीव बन जाता है । जबतक वह उपाधि से सम्बद्ध रहता है तबतक जीव बनकर रहना होगा तथा तबतक औपाधिक भेद एवं संसारबन्ध बना रहेगा । उपाधिसम्बन्ध छूटते ही जीव संसार से मुक्त होकर परब्रह्म बन जाता है । मोक्ष में जीव और ब्रह्म में अभेद हो जाता है । भेद संसारदशा में है । वह भी औपाधिक है । इस प्रकार जीव और ब्रह्म में भेदाभेद सिद्ध होता है । इनमें भेद औराधिक एवं अभेद स्वाभाविक माना जाता है । यहाँ पर यह प्रश्न उठता है कि  [[२५]]  जिस जढ आधि के कारण ब्रह्म और जीव में औपाधिक भेद होता है, वह जड उपाधि ब्रह्म से भिन्न है या अभिन्न ? इस प्रश्न के उत्तर में श्रीभास्कराचार्य कहते हैं कि वह जड उपाधि ब्रह्म से भिन्न एवं अभिन्न है । यहाँ भेद और अभेद दोनों भी स्वाभाविक हैं। अभेद दृष्टि से विचारने पर यही निर्णय होता है ब्रह्मही जड उपाधि बनकर नानाविध दोषरूपी विकारों को प्राप्त करता रहता है । यही अन्तर है कि जड और ब्रह्म में भेद और अभेद दोनों स्वाभाविक हैं, तथा जीव और ब्रह्म में भेद औपाधिक और अभेद स्वाभाविक है । इस सिद्धान्त में ब्रह्म सगुण है, जगत् सत्य है । अनेक उपाधियों के संयोग से ब्रह्म अनेक जीव बन जाता है । इसलिये बद्ध मुक्त व्यवस्था और शिष्याचार्य व्यवस्था घट जाती है ।  
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 अपरे त्व् अपहतपाप्मत्वादिसमस्तकल्याणगुणोपेतम् अपि ब्रह्मैतेनैवैक्यावबोधेन केनचिद् उपाधिविशेषेण संबद्धं बध्यते मुच्यते च नानाविधमलरूपपरिणामास्पदं चेति व्यवस्थिताः ।
+</details>
 </details>
 
 
@@ -437,6 +459,8 @@ When the Upadhis disappear in mukti, there is no difference at all between Brahm
 वियद्-आदि--नाना-विध--मल-रूप-परिणामास्पदं  
 चेति प्रत्यवतिष्ठन्ते ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>rAghavAchAr</summary>
 
@@ -473,10 +497,10 @@ These two systems are called Bhedabheda (ie) bheda and abheda, because, accordin
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 अन्ये पुनर् ऐक्यावबोधयाथात्म्यं वर्णयन्तः स्वाभाविकनिरतिशयापरिमितोदारगुणसागरं ब्रह्मैव सुरनरतिर्यक्स्थावरनारकिस्वर्ग्यपवर्गिचेतनेषु स्वभावतो विलक्षणम् अविलक्षणं च वियदादिनानाविधमलरूपपरिणामास्पदं चेति प्रत्यवतिष्ठन्ते ।
+</details>
 </details>
 
 

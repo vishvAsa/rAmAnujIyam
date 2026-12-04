@@ -2,9 +2,12 @@
 title = "०३ शास्त्रयोनित्वाधिकरणम्"
 +++
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Thibaut - विषयः</summary>
 
 Sūtra 3: *Śāstra-yonitvāt* (Because Scripture is the source of the knowledge of Brahman) is a foundational text in the *Brahma Sūtras*. Rāmānuja's commentary (*Śrī Bhāṣya*) on this Sūtra, alongside Sudarśana Sūri's commentary (*Śrutaprakāśikā*), addresses the critical philosophical debate of whether Brahman can be known via rational inference (*anumāna*) or solely via Vedic revelation (*śāstra*). 
+</details>
 </details>
 
 

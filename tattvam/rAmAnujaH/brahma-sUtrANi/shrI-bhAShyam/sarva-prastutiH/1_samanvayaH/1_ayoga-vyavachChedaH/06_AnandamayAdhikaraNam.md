@@ -10013,6 +10013,8 @@ And accordingly, He will acquire the character of a mere nothing. Beginning with
 +++(अर्थान्वय-रहित-)+++ जरद्-गव्-आदि-वाक्यवद् अनर्थकं वाच्यानन्तर्गतं च स्यात्॥+++(4)+++
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विश्वास-टिप्पनी</summary>
 
 > > अनन्वितार्थोदाहरणतया शाबर-भाष्य- दर्शितम्, 
@@ -10025,8 +10027,6 @@ And accordingly, He will acquire the character of a mere nothing. Beginning with
 
 इति भाष्यार्थदर्पणे। 
 </details>
-
-<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -10509,12 +10509,12 @@ In the present instance, however, the creation of wonderful intelligent and non-
 ततश् च जीवाद् अन्य आनन्दमयः॥१९॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विश्वास-टिप्पनी</summary>
 
 सूक्ष्माचिद्-वस्त्व् अपेक्ष्यतय् इति तु सिद्धान्तः।  
 </details>
-
-<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 

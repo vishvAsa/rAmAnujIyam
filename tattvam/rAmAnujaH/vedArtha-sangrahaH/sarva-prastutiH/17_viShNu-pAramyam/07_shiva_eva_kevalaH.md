@@ -11,6 +11,8 @@ title = "०७ शिव एव केवलः"
 इत्यादि सर्वं नेयम् ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>नीलमेघः - पूर्व-पक्षः</summary>
 
 [[२१७]]  
@@ -87,8 +89,6 @@ title = "०७ शिव एव केवलः"
 
 </details>
 
-
-
 <details><summary>मूलम्</summary>
 
 उक्तेनैव न्यायेन 
@@ -96,4 +96,5 @@ title = "०७ शिव एव केवलः"
 > न सन् न चासच् छिव एव केवल 
 
 इत्यादि सर्वं नेयम् ।
+</details>
 </details>

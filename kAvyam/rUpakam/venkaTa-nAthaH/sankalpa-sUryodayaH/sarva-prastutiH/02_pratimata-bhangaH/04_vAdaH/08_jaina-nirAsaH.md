@@ -27,6 +27,8 @@ X२९५
 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 (Behind the curtain), (A cry):- 
@@ -47,7 +49,6 @@ Senapati.-Not so, not so. These are Digambaras (a sect of the Jainas) with the m
 )
 
 </details>
-
 
 <details><summary>मूलम् - ७६</summary>
 
@@ -91,7 +92,6 @@ X२९५
 
 </details>
 
-
 <details><summary>प्रभावली - ७६</summary>
 
 आगच्छतो दिगम्बरानालोक्य जनो वदति--पिशाचाः पिशाचा इति । आगच्छन्तीति शेषः । मा मैवम्; जनैर्यथोच्यते, एवं नेत्यर्थः । सौगत- निरसनेन सन्तोषः सता क्षणिकत्वनिरसनेन; विषादः परमाणुकारणत्वेनेति 
@@ -100,10 +100,10 @@ X२९६
 मन्तव्यम् । परोक्षम् ; अनुमानम् । पामरप्रतारणप्रकारमाह-शिथिलेति । शिथिलमूला या सप्तभङ्गी; स्यादस्ति स्यान्नास्तीत्यादिका, तस्याः शिक्षार्थ यो विषमोपन्यासः, अस्ति नास्तीति व्याहतोपन्यास इत्यर्थः ; तेन व्यथया मनः पीडया, विलक्षाः लज्जिताः मलिनाः मलपङ्कधारिणः मन्दान् अज्ञान् विलोभयन्ति वञ्चयन्ति ॥ ७६ ॥
 </details>
 
-
 <details><summary>प्रभाविलासः - ७६</summary>
 
 क्षणिकत्वनिरासेन सन्तोषः । स्वयूथ्यपराजयेन विषादः । शिथिलेति । व्याहतत्वेनोपन्यासक्षण एवं निरस्तप्रायत्वं वक्तुं शिथिलोदयेत्युक्तम् । सप्तभङ्गी - स्यादस्ति, स्यान्नास्ति, स्यादस्ति च नास्ति च, स्यादवक्तव्यः स्यादस्ति चावक्तव्यः स्यान्नास्ति चावक्तव्यः स्यादस्ति च नास्ति चावक्तव्य इत्येवंरूपा । मयूरपिच्छभ्रमणानि ; जीवहिंसापरि- हारार्थानि परव्यामोहनमन्त्रशक्त्यभिनयार्थानि वा ॥ ७६ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - ७७</summary>
@@ -118,6 +118,8 @@ X२९६
 कार्यः स्ववचनादृते ॥ ७७ ॥+++(4)+++
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 Let this Arya be set to controvert these. 
@@ -125,7 +127,6 @@ Let this Arya be set to controvert these.
 King.-77. Where is controverting needed when by their own admission they affirm negation and negate affirmation? 
 
 </details>
-
 
 <details><summary>मूलम् - ७७</summary>
 
@@ -138,16 +139,15 @@ King.-77. Where is controverting needed when by their own admission they affirm 
 क इवान्यः प्रतिक्षेपः कार्यः स्ववचनादृते ॥ ७७ ॥
 </details>
 
-
 <details><summary>प्रभावली - ७७</summary>
 
 प्रतिक्षिप्तमिति । स्यान्नास्तीति निषिद्धं स्यादस्तीति विदधताम् । विहितम् ; एकदेशेन ; अन्याशेन प्रतिषेधतां स्ववचनादृते को वान्यः प्रतिक्षेपः ; स्ववचनमेव तेषां प्रतिक्षेपकमिति भावः ॥ ७७ ॥
 </details>
 
-
 <details><summary>प्रभाविलासः - ७७</summary>
 
 प्रतिक्षिप्तमिति शास्त्रेणेति शेषः ॥ ७७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - ७८</summary>
@@ -170,6 +170,8 @@ X२९७
 दत्तो नूनं स्थिर-शिरसि-जोल्लुञ्छनेनैव दण्डः ॥ ७८ ॥+++(5)+++
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 (Turning to the Guru.) Holy sire! These Philosophers who indulge in several tricks such as Sun-stopping, Rock-splitting, Doll-speaking, etc, shall be vanquished through thy grace alone. 
@@ -184,7 +186,6 @@ Pupil.--(Smiling.)
 
 (The reference is to the prevalent custom of Jains refraining from shaving lest they should hurt the lice Hence they pluck the hair repeating, Jina, Jina! )
 </details>
-
 
 <details><summary>मूलम् - ७८</summary>
 
@@ -213,7 +214,6 @@ X२९७
 र्दत्तो नूनं स्थिरशिरसिजोल्लुञ्छनेनैव दण्डः ॥ ७८ ॥
 </details>
 
-
 <details><summary>प्रभावली - ७८</summary>
 
 तद्वश्व नोपायानां भवत्प्रसाद एव प्रतिक्षेपकः । भक्ष्याभक्ष्येति । सप्तभ- हात् भक्ष्याभक्ष्यादिषु च सर्वत्र ऐकान्त्यं नियमं ये 'विजहति एते विहति न विदन्ति । तेषामेषां निगमपथेऽपि दूषणेनोज्जृम्भितरोषैर्दैवैरेव स्थिराणां
@@ -221,12 +221,12 @@ X२९७
 शिरसिजानां केशानामुल्लुञ्छनमुद्धरणं, तेनैव दण्डो दत्तः ॥ ७८ ॥
 </details>
 
-
 <details><summary>प्रभाविलासः - ७८</summary>
 
 तेषां जीवनादिकमप्यनवस्थितमित्याह - भक्ष्याभक्ष्येति । उल्लु- 
 
 - । मयेऽत्यन्तखेदं सूचयितुं स्थिरेत्युक्तम् । अनेन वज्रं नाम प्रतिमुख उक्तम्, “प्रमुखनिष्ठुरवचनं वज्रम्" इति लक्षणात् ॥ ७८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - ७९</summary>
@@ -237,6 +237,8 @@ X२९७
 
 सेनापतिः - देव, भवत्-प्रताप-तपन-प्रतिहत-दृष्टयो दिवा-भीता[^189] इवानार्याधिष्ठितेषु गिरि-गह्वरेषु[^190] **निभृतं निलीयन्ते** । 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम् - ७९</summary>
 
@@ -255,11 +257,11 @@ X२९७
      गहनगह्वरेषु----क--ङ
 </details>
 
-
 <details><summary>प्रभावली - ७९</summary>
 
 X२९८  
 शेषम् ; दण्डनशेषं तु । भगवति ; गुरौ । महाराजे ; त्वयि च । आयतते ; अधीनं भवति । अवशिष्टो दण्डो युष्माभिरेव कर्तव्य इत्यर्थः । कष्टम् ; पापजनकम् । गिरिगह्वरेषु पर्वतप्रान्तदेशेषु । निभृतं निः सम्भ्रमं गूढा वर्तन्ते । 
 
+</details>
 </details>
 

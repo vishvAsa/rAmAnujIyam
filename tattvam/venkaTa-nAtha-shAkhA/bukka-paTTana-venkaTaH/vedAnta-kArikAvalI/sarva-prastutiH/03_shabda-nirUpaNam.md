@@ -11,6 +11,8 @@ title = "०३ शब्द-निरूपणम्"
 तत्र लक्षण-सङ्गतिः ॥ ३.१॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
 अनाप्तेत्यादि । अनाप्तैरयथार्थभाषिभिरनुक्तं यद्वाक्यं तच्छाब्दप्रमितेः करणम् ; शब्दप्रमाणमित्यर्थः । आप्तोक्तवाक्यमित्युक्तौ वेदस्यापौरुषेयस्यासंग्रहः स्यादिति नञद्वयघटितं लक्षणमुक्तम् । तदेवाह-वेदस्येति । ईश्वरोऽपि वेदस्य प्रवर्तयितैव ; नोत्पादक इति भावः । १ 
@@ -26,6 +28,7 @@ title = "०३ शब्द-निरूपणम्"
 अनाप्तानुक्तवाक्यं यत्तच्छाब्दकरणं स्मृतम् ।  
 वेदस्यापौरुषेयत्वात्तत्र लक्षणसङ्गतिः ॥ ३.१॥
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -36,6 +39,8 @@ title = "०३ शब्द-निरूपणम्"
 तत्+++(→ततः [वेदान्त-वाक्येषु])+++ कार्य-परता-हानेर्  
 अप्रामाण्यं न शङ्क्यताम् ॥ ३.२॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -65,6 +70,7 @@ title = "०३ शब्द-निरूपणम्"
 
 [^1]: सिद्धव्युत्पत्ति - C.
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -74,6 +80,8 @@ title = "०३ शब्द-निरूपणम्"
 पूर्व-भागः कर्मपर  
 उत्तरो ब्रह्म-गोचरः ॥ ३.३॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -85,11 +93,11 @@ title = "०३ शब्द-निरूपणम्"
 3. The Veda has two parts—one dealing with the Karman and the other with the Brahman. The former part deals with the Karman and the latter with the Brahman. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 कर्मब्रह्माभिधायित्वात्स च भागद्वयात्मकः ।  
 पूर्वभागः कर्मपर उत्तरो ब्रह्मगोचरः ॥ ३.३॥
+</details>
 </details>
 
 
@@ -100,6 +108,8 @@ title = "०३ शब्द-निरूपणम्"
 अध्याय-भेदवद् भेदे  
 शास्त्रैक्यं न विरुध्यते ॥ ३.४॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -115,7 +125,6 @@ title = "०३ शब्द-निरूपणम्"
 4. As the text of entire Veda comes under one head (Veda) with its two parts, its explanatory treatise also should come under a single head (Mimāmsā) with its two parts (Purva and Uttara). The internal difference of the subjects of each of the parts does not stands in the way of oneness of Mimamsā as in the case of adhyayas of each part. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 तदैक्यात्पूर्वपरयोर्व्याख्ययोरेकशास्त्रता[^4-2] ।  
@@ -124,6 +133,7 @@ title = "०३ शब्द-निरूपणम्"
 [^4-1]: वेदे – C.
 
 [^4-2]: व्याख्येया ह्येकशास्त्रता - C.
+</details>
 </details>
 
 
@@ -135,6 +145,8 @@ title = "०३ शब्द-निरूपणम्"
 अनुष्ठेयार्थ-गमको  
 **मन्त्रः** स्याद्, **अर्थ-वाद-गीः** … ॥ ३.५॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -149,11 +161,11 @@ title = "०३ शब्द-निरूपणम्"
 5. It is of three kinds : Vidhi, Arthavāda and Mantra. Mantra is that which indicates the thing to be performed by the agent. The term Arthavāda may be defined thus: 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 विध्यर्थवादमन्त्रात्मा त्रिविधः स प्रतीयते ।  
 अनुष्ठेयार्थगमको मन्त्रः स्यादर्थवादगीः ॥ ३.५॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -163,6 +175,8 @@ title = "०३ शब्द-निरूपणम्"
 स त्रिधा ऽपूर्व+++(←"यजेत")+++--नियम+++(←“व्रीहीनवहन्ति")+++-  
 परिसङ्ख्या+++(←"पञ्च पञ्चनखा भक्ष्याः")+++-विभेदतः ॥ ३.६॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -197,6 +211,7 @@ title = "०३ शब्द-निरूपणम्"
 प्रवृत्त्युत्तम्भिका या स्याद्विधिर्वाक्यं प्रवर्तकम् ।  
 स त्रिधापूर्वनियमपरिसङ्ख्याविभेदतः ॥ ३.६॥
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -206,6 +221,8 @@ title = "०३ शब्द-निरूपणम्"
 तेषां स्व-रूप-लक्ष्माणि  
 मन्तव्यानि नयान्तरे ॥ ३.७॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -228,6 +245,7 @@ title = "०३ शब्द-निरूपणम्"
 ' नित्यनैमित्तिके काम्यादिकास्ते — A. C.  
 ' तल्लक्षणस्वरूपाणि द्रष्टव्यानि - C. 
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -237,6 +255,8 @@ title = "०३ शब्द-निरूपणम्"
 व्याकृतिश् चेति वेदस्य  
 षड् **अङ्गानि** प्रचक्षते ॥ ३.८॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -263,11 +283,11 @@ title = "०३ शब्द-निरूपणम्"
 8. Chandas, Kalpa, Siksā, Nirukta, Jyautisa and Vyakaraṇa. Wise men say that these are six auxiliary works of the Veda. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 छन्दः कल्पश्च शिक्षा च निरुक्तं ज्यौतिषं तथा ।  
 व्याकृतिश्चेति वेदस्य षडङ्गानि प्रचक्षते ॥ ३.८॥
+</details>
 </details>
 
 
@@ -278,6 +298,8 @@ title = "०३ शब्द-निरूपणम्"
 वर्ण-निर्णायिका **शिक्षा**,  
 **निरुक्तं** स्वार्थ-बोधकम् ॥ ३.९॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -290,11 +312,11 @@ title = "०३ शब्द-निरूपणम्"
 9. Chandas treats on metre such as anustubh etc. Kalpa deals with the rules and regulations on the performance of S'rauta and other rites. S'ikṣa is a treatise on phonetics. Nirukta gives a glossary on certain important Vedic words. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 अनुष्टुबादिकं छन्दः कल्पः श्रौतादिबोधकः ।  
 वर्णनिर्णायिका शिक्षा निरुक्तं स्वार्थबोधकम् ॥ ३.९॥
+</details>
 </details>
 
 
@@ -306,6 +328,8 @@ title = "०३ शब्द-निरूपणम्"
 सौशब्द्याय व्याकरणम्  
 इति साङ्गे +++(वेदे)+++ प्रमाणता ॥ ३.१०॥+++(5)+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -321,11 +345,11 @@ title = "०३ शब्द-निरूपणम्"
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 अनुष्ठानादिकालस्य निर्णये ज्यौतिषं भवेत् ।  
 सौशब्द्याय व्याकरणमिति साङ्गे प्रमाणता ॥ ३.१०॥
+</details>
 </details>
 
 
@@ -334,6 +358,8 @@ title = "०३ शब्द-निरूपणम्"
 एतन्-मूलतया स्मृत्यादीनां प्रामाण्यम् ईरितम् ।  
 एतद्-विरुद्धं यत्-किञ्चिन् नाश्नुवीत प्रमाणताम् ॥ ३.११॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -353,6 +379,7 @@ title = "०३ शब्द-निरूपणम्"
 एतन्मूलतया स्मृत्यादीनां प्रामाण्यमीरितम् ।  
 एतद्विरुद्धं यत्किञ्चिन्नाश्नुवीत प्रमाणताम् ॥ ३.११॥
 </details>
+</details>
 
 
 [[२८]] 
@@ -364,6 +391,8 @@ title = "०३ शब्द-निरूपणम्"
 तद्-विचारोऽत्र सङ्क्षिप्तो  
 ग्रन्थ-विस्तर-भीरुणा ॥ ३.१२॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -381,11 +410,11 @@ title = "०३ शब्द-निरूपणम्"
 12. Akānksā (mutual expectancy of words) and so on are the means to understand the correct meaning of a sentence. They are not explained here for the fear of bulkiness of the work. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 आकाङ्क्षादिकमेतच्च शाब्दबोधैककारणम् ।  
 तद्विचारोऽत्र सङ्क्षिप्तो ग्रन्थविस्तरभीरुणा ॥ ३.१२॥
+</details>
 </details>
  
 
@@ -396,6 +425,8 @@ title = "०३ शब्द-निरूपणम्"
 **अभिधा** मुख्यवृत्तिः स्याद्  
 वृत्तिर् अन्यौपचारिकी ॥ ३.१३॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -410,11 +441,11 @@ title = "०३ शब्द-निरूपणम्"
 13. Words are of two kinds: Mukhya (of primary denotation) and Aupacārika (of secondary denotation). Mukhya is a word that which denotes its natural meaning. Aupacārika is a word other than the Mukhya. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 मुख्यौपचारिकत्वाभ्यां स शब्दो द्विविधो मतः ।  
 अभिधा मुख्यवृत्तिः स्याद्वृत्तिरन्यौपचारिकी ॥ ३.१३॥
+</details>
 </details>
 
 
@@ -425,6 +456,8 @@ title = "०३ शब्द-निरूपणम्"
 सर्व-शब्दैक-वाच्यत्वं  
 हरेर् इति गदिष्यते ॥ ३.१४॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -441,11 +474,11 @@ title = "०३ शब्द-निरूपणम्"
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 शरीरवाचकाः शब्दाः शरीरिकृतवृत्तयः ।  
 सर्वशब्दैकवाच्यत्वं हरेरिति गदिष्यते ॥ ३.१४॥
+</details>
 </details>
 
 

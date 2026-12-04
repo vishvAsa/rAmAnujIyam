@@ -10,6 +10,8 @@ title = "०१ संवित्-सिद्धिः"
 संवित्सिद्धिः
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मूलम्</summary>
 
 ॥श्रीः॥
@@ -21,13 +23,17 @@ title = "०१ संवित्-सिद्धिः"
 
 सिद्धाञ्जननामकव्याख्योपेता ।
 </details>
+</details>
 
 
 ## ब्रह्मैकत्वम्
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विषयः</summary>
 
 *Enquiry* into the significance of the text *without* a *second'.*   
 *"*Brahman exists, one *only* 
+</details>
 </details>
 
 
@@ -39,11 +45,12 @@ title = "०१ संवित्-सिद्धिः"
 ननु तत्-प्रतिषेधति ॥ १ ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 It is contended that the upanisadic text "Brahman (exists) one only, without a second" denies the existence of everything other than Brahman. 
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -67,6 +74,7 @@ It is contended that the upanisadic text "Brahman (exists) one only, without a s
 
 ब्रह्मवाचिसत्पदविशेषणमद्वितीयपदं ब्रह्मणोऽन्यस्यासत्त्वपरमिति पूर्वपक्षिणामाशयः ॥ १ ॥
 </details>
+</details>
 
 ### आक्षेपः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -77,11 +85,12 @@ It is contended that the upanisadic text "Brahman (exists) one only, without a s
 बहुव्रीहिर् अथोच्यताम् ॥ २ ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 Against this contention we argue as follows:-In what light is the compound word *advitiya* to be understood? Is it a *tatpuruşa* or a bahuvrihi compound? 
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -97,12 +106,16 @@ Against this contention we argue as follows:-In what light is the compound word 
 
 अथवा किं बहुव्रीहिरित्यन्वयः ॥ २ ॥
 </details>
+</details>
 
 #### न द्वितीयम्?
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>विषयः</summary>
 
 *'Advitiya*' cannot *be* taken as a tatpuruşa *compound* 
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -115,10 +128,13 @@ Against this contention we argue as follows:-In what light is the compound word 
 
 
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मूलम्</summary>
 
 पूर्वस्मिन्नुत्तरस्तावत्प्राधान्येन विवक्ष्यते ।  
 पदार्थस्तत्र तद्ब्रह्म ततोऽन्यत्सदृशं तु वा ॥ ३ ॥  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -126,6 +142,8 @@ Against this contention we argue as follows:-In what light is the compound word 
 तद्विरुद्धमथो वा स्यात् त्रिष्वप्यन्यन्न बाधते ।  
 अन्यत्वे सदृशत्वे वा द्वितीयं सिध्यति ध्रुवम् ॥ ४ ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -157,12 +175,15 @@ Against this contention we argue as follows:-In what light is the compound word 
 
 द्वितीयप्रतियोगिकस्य भेदस्य सादृश्यस्य वा प्रतिबोधने प्रतियोगितया द्वितीयसिद्धेर्निष्प्रत्यूहत्वादिति भावः ॥ ३ ॥४ ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 विरुद्धत्वे द्वितीयेन तृतीयं प्रथमं तु वा ।  
 ब्रह्म प्राप्नोति यस्मात्तत्द्वितीयेन विरुध्यते ॥ ५ ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -182,12 +203,15 @@ Against this contention we argue as follows:-In what light is the compound word 
 
 नैतावता द्वितीयस्य कस्यचिद्बाध इति ॥ ५ ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अतः सप्रथमाः सर्वे तृतीयाद्यर्थराशयः ।  
 द्वितीयेन तथा स्पृष्ट्वा स्वस्थास्तिष्ठन्त्यबाधिताः ॥ ६ ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -203,12 +227,15 @@ Against this contention we argue as follows:-In what light is the compound word 
 
 **स्पृष्टा**इति पाठः सम्भाव्यते ॥ ६ ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ननु नञ् ब्रह्मणोऽन्यस्य सर्वस्यैव निषेधकम् ।  
 द्वितीयग्रहणं यस्मात्सर्वस्यवोपलक्षणम् ॥ ७ ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -232,12 +259,15 @@ Against this contention we argue as follows:-In what light is the compound word 
 
 तथा च भेदप्रपञ्चबाधः सिध्यत्यद्वितीयश्रुत्येति ॥ ७ ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 नैवं विषेधो न ह्यस्माद्विदीयस्यावगम्यते ।  
 ततोऽन्यत्तद्विरुद्धं वा सदृशं वात्र वक्ति सः ॥ ८ ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -261,12 +291,15 @@ Against this contention we argue as follows:-In what light is the compound word 
 
 सःअद्वितीयशब्दः ॥ ८ ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 द्वितीयं यस्य नैवास्ति तद्ब्रह्मेति विवक्षिते ।  
 सत्यादिलक्षणोक्तीनामपलक्षणता भवेत् ॥ ९ ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -282,12 +315,15 @@ Against this contention we argue as follows:-In what light is the compound word 
 
 यत्सम्बन्धिनोऽन्यस्ययतो भिन्नस्य सर्वस्याभावः, तद्ब्रह्मेत्यर्थकथने लक्ष्यवृत्त्यसाधारणधर्मरूपस्य लक्षणस्याप्यसत्त्वात्सत्यज्ञानादिलक्षणवाक्यमपलक्षणम्भवेदिति भावः ॥ ९ ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अद्वितीये द्वितीयार्थनास्तितामात्रगोचरे ।  
 स्वनिष्ठत्वान्नञर्थस्य न स्याद्ब्रह्मपदान्वयः ॥ १० ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -313,12 +349,15 @@ Against this contention we argue as follows:-In what light is the compound word 
 
 वाक्यभेदप्रसङ्गश्च तथासतीति भावः ॥ १० ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 द्वितीयशून्यता तत्र ब्रह्मणो न विशेषणम् ।  
 विशेषणे वा तद्ब्रह्म तृतीयं प्रथमं तु वा ॥ ११ ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -350,6 +389,7 @@ Against this contention we argue as follows:-In what light is the compound word 
 
 एवमव्ययीभावपक्षेऽप्यनुपपत्तिरुक्ता ॥ ११ ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -360,6 +400,8 @@ Against this contention we argue as follows:-In what light is the compound word 
 वृत्त्यर्थस्य नञर्थस्य न पदार्थान्तरान्वयः ।  
 सत्या(त्यर्)थान्तरसम्बन्धे षष्ठी यस्येति युज्यते ॥ १४ ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -419,12 +461,15 @@ Against this contention we argue as follows:-In what light is the compound word 
 
 निर्विशेषे च ब्रह्मणि प्रकृत्यर्थे पदार्थान्तरसम्बन्धस्यासत्यत्वात्षष्ठीबहुव्रीहिश्च प्रकृते न घटत इत्यर्थः ॥ १२ ॥१३ ॥१४ ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 द्वितीयवस्तुनास्तित्वं न ब्रह्म न विशेषणम् ।  
 असत्त्वान्न ह्यसद्ब्रह्म भवेन्नापि विशेषणम् ॥ १५ ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -438,12 +483,15 @@ Against this contention we argue as follows:-In what light is the compound word 
 
 असतः सत्पदार्थाभेदस्तद्विशेषणत्वमपि न युज्यते इति भावः ॥ १५ ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्मात्प्रपञ्चसद्भावो नाद्वैतश्रुतिबाधितः ।  
 स्वप्रमाणबलात्सिद्धः श्रुत्या चाप्यनुमोदितः ॥ १६ ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -542,6 +590,7 @@ Against this contention we argue as follows:-In what light is the compound word 
 
 औपनिषदं परं तत्त्वं परं ब्रह्म श्रीमन्नारायण एवेति च विष्णोरिति निर्देशेन ज्ञापितम् ॥ १७ ॥१८ ॥१९ ॥२० ॥२१ ॥२२ ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -552,6 +601,8 @@ Against this contention we argue as follows:-In what light is the compound word 
 यथा प्रधानसङ्ख्येयसङ्ख्यायां नैव गण्यते ।  
 सङ्ख्या पृथक्सती तत्र सङ्ख्येयान्यपदार्थवत् ॥ २५ ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -585,12 +636,15 @@ Against this contention we argue as follows:-In what light is the compound word 
 
 साधर्म्यदृष्टान्तत्वमिदानीं घटते ॥ २३ ॥२४ ॥२५ ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तथा, पादोऽस्य विश्वा भूतानि त्रिपादस्यामृतं दिवि ।  
 इति ब्रुवञ्जगत्सर्वमित्थम्भावे न्यवेशयत् ॥ २६ ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -612,6 +666,7 @@ Against this contention we argue as follows:-In what light is the compound word 
 
 किन्तु विशिष्टब्रह्मस्वरूपान्तर्गतप्रकारतैकरूपत्वलक्षणमेव जगतो ब्रह्मांशत्वमिति व्यज्यते ॥ २६ ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -621,6 +676,8 @@ Against this contention we argue as follows:-In what light is the compound word 
 मेरोरिवाणुर्यस्येदं ब्रह्माण्डमखिलं जगत् ।  
 इत्यादिकाः समस्तस्य तदित्थम्भावतापराः ॥ २८ ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -667,12 +724,15 @@ Against this contention we argue as follows:-In what light is the compound word 
 
 तदित्थम्भावतापराः ब्रह्मापृथक्सिद्धप्रकारत्वप्रतिपादनतत्पराः ॥ २७ ॥२८ ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वाचारम्भणमात्रं तु जगत्स्थावरजङ्गमम् ।  
 विकारजातं, कूटस्थं मूलकारणमेव सत् ॥ २९ ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -754,12 +814,15 @@ Against this contention we argue as follows:-In what light is the compound word 
 
 श्लोकेवाचारम्भणमात्रमित्यस्य वाक्पूर्वव्यवहारायैव निष्पन्नं कार्त्स्न्येनेत्यर्थः ॥ २९ ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अनन्यत्कारणात्कार्यं पावकाद्विस्फुलिङ्गवत् ।  
 मृत्तिकालोहबीजादिनानादृष्टान्तविस्तरैः ॥ ३० ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -775,12 +838,15 @@ Against this contention we argue as follows:-In what light is the compound word 
 
 इदं चानन्यत्वं मृदादिदृष्टान्तैश्च श्रुतिषु निरूपितमिति यावत् ॥ ३० ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 नाशकद्दग्धुमनलस्तृणं मज्जयितुं जलम् ।  
 न वायुश्चलितुं शक्तः तच्छक्त्याप्यायनादृते ॥ ३१ ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -796,6 +862,7 @@ Against this contention we argue as follows:-In what light is the compound word 
 
 केनोपनिषदि प्रसिद्धोऽयमर्थः ॥ ३१ ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -804,6 +871,8 @@ Against this contention we argue as follows:-In what light is the compound word 
 ब्रह्मात्मनाऽत्मलाभोऽयं प्रपञ्चश्चिदचिन्मयः ।  
 इति प्रमीयते ब्राह्मी विभूतिर्न निषिध्यते ॥ ३३ ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -841,12 +910,15 @@ Against this contention we argue as follows:-In what light is the compound word 
 
 ब्रह्माविभूतिभूतस्य प्रपञ्चस्य न निषेधः कृतः शास्त्रेष्विति निरूपितमेतावता ॥ ३२ ॥३३ ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तन्निषेधे समस्तस्य मिथ्यात्वाल्लोकवेदयोः ।  
 व्यवहारास्तु लुप्येरन्तथा स्याद्ब्रह्मधीरपि ॥ ३४ ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -866,12 +938,15 @@ Against this contention we argue as follows:-In what light is the compound word 
 
 असत्यकारणजन्यत्वादसत्यत्वमसत्यविषयत्वं च भवेत्तस्या इति भावः ॥ ३४ ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 व्यावहारिकसत्यत्वान्मृषात्वेऽप्यविरुद्धता ।  
 प्रत्यक्षादेरिति मतं प्रागेव समदूदुषम् ॥ ३५ ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -907,12 +982,15 @@ Against this contention we argue as follows:-In what light is the compound word 
 
 न तु जगद्विभूतिभूतमित्यर्थः ॥ ३६ ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ननु सत्त्वे प्रपञ्चस्य नास्तीति प्रत्ययः कथम् ।  
 असत्त्वे वा कथं तस्मिन्नस्तीति प्रत्ययो भवेत् ॥ ३७ ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -932,6 +1010,7 @@ Against this contention we argue as follows:-In what light is the compound word 
 
 असत्त्वे सद्बुद्धिबोध्यत्वं प्रतिपन्नं तस्य कथं घटेतेति ॥ ३७ ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -940,6 +1019,8 @@ Against this contention we argue as follows:-In what light is the compound word 
 तयोरन्यतरार्थस्य निश्चयाभावहेतुतः ।  
 सदसत्त्वं प्रपञ्चस्य जैनास्तु प्रतिपेदिरे ॥ ३९ ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -975,12 +1056,15 @@ Against this contention we argue as follows:-In what light is the compound word 
 
 पाठान्तरं वा सम्भाव्यते ॥ ३८ ॥३९ ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सत्त्वप्राप्तिं पुरस्कृत्य नास्तीति प्रत्ययोदयात् ।  
 सदा सत्त्वं प्रपञ्चस्य साङ्ख्यास्तु प्रतिपेदिरे ॥ ४० ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -998,6 +1082,7 @@ Against this contention we argue as follows:-In what light is the compound word 
 
 नास्तीति त्वभिव्यक्त्यभावपरा प्रतीतिरित्येतेषामाशयः ॥ ४० ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1005,6 +1090,8 @@ Against this contention we argue as follows:-In what light is the compound word 
 विरोधपरिहारार्थं सत्त्वासतत्वांशभङ्गतः ।  
 सदसद्भ्यामनिर्वाच्यं प्रपञ्चं केचिदूचिरे ॥ ४१ ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -1019,12 +1106,15 @@ Against this contention we argue as follows:-In what light is the compound word 
 
 प्रतीतिबलात्सत्त्वासत्त्वरूपविरुद्धधर्मद्वयापत्तिरूपसङ्कटे प्रसक्ते विरुद्धयोरैकाधिकरण्यानुपपत्तिबलात्सत्त्वमसत्त्वं च विरुद्धं धर्मद्वयं परित्यज्य न सत्नाप्यसदिति सदसदनिर्वचनियं प्रपञ्च निर्वचन्ति शाङ्करा इत्यर्थः ॥ ४१ ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सत्त्वासत्त्वे विभागेन देशकालादिभेदतः ।  
 घटादेरिति मन्वाना व्यवस्थामपरे जगुः ॥ ४२ ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -1056,6 +1146,7 @@ Against this contention we argue as follows:-In what light is the compound word 
 
 प्रतिज्ञाचेयं श्रोतृबुद्धिसमाध्यर्था ॥ ४३ ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1066,6 +1157,8 @@ Against this contention we argue as follows:-In what light is the compound word 
 अतो देशादिभेदेन सदसत्त्वं घटादिषु ।  
 व्यवस्थितं निरस्तत्वा(स्या)द्वादस्येह न सम्भवः ॥ ४६ ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -1141,6 +1234,7 @@ Against this contention we argue as follows:-In what light is the compound word 
 
 इदमेव सिद्धान्तिनामपि सम्मतमिति ॥ ४४ ॥४५ ॥४६ ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1152,6 +1246,8 @@ Against this contention we argue as follows:-In what light is the compound word 
 उक्तं च आदावन्ते च यन्नास्ति नास्ति मध्येऽपि तत्तथा इति ।  
 अतो निश्चितसद्भावः सदा सन्नभ्युयेयताम् ॥ ४९ ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -1254,12 +1350,15 @@ Against this contention we argue as follows:-In what light is the compound word 
 
 तच्च पूर्वोत्तरप्रघट्टकैः प्रतिक्षिप्तप्रायमेवेतिबोध्यम् ॥ ५० ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 श्वेतकेतुमुपादाय तत्त्वमित्यपि यच्छ्रुतम् ।  
 षष्ठप्रपाठके तस्य कुतो मुख्यार्थसम्भवः ॥ ५१ ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -1306,6 +1405,7 @@ Against this contention we argue as follows:-In what light is the compound word 
 
 अनयोर्धर्मयोराश्रयभेदकत्वात्तत्त्वमर्थयोरैक्यं सुदूरनिरस्तमश्वगर्दभयोरिवेत्यर्थः ॥ ५३ ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1313,6 +1413,8 @@ Against this contention we argue as follows:-In what light is the compound word 
 विशेषणे वा चिद्धातोरथवाप्युपलक्षणे ।  
 विरुद्धगुणसङ्कान्तेर्भेदः स्यात्त्वन्तदर्थयोः ॥ ५४ ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -1333,12 +1435,15 @@ Against this contention we argue as follows:-In what light is the compound word 
 
 उपलक्षणत्वेऽपि अज्ञत्वादिनोपलक्ष्यस्य जीवभावस्य सर्वज्ञत्वादिनोपलक्ष्यस्येश्वरभावस्य च वैयधिकरण्यादेव त्वन्तदर्थयोरैक्यं न सिध्यतीत्यर्थः ॥ ५४ ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वाच्यैकदेशभङ्गेन चिदेकव्यक्तिनिष्ठता ।  
 सोऽयं गौरिवत्तत्त्वम्पदयोरित्यपेशलम् ॥ ५५ ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -1360,12 +1465,15 @@ Against this contention we argue as follows:-In what light is the compound word 
 
 एकपदलक्षणयैव विरोधपरिहारे पदद्वयलक्षणाकल्पना न मनोरमेत्यर्थः ॥ ५५ ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 देशकालदशाभेदादेकस्मिन्नपि धर्मिणि ।  
 विरुद्धद्वन्द्वसङ्कान्तेः सोऽयं गौरिति युज्यते ॥ ५६ ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -1391,12 +1499,15 @@ Against this contention we argue as follows:-In what light is the compound word 
 
 तन्न पदद्वयलक्षणा दृष्टान्ते इत्यर्थः ॥ ५६ ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स्वप्रकाशस्य चिद्धातोर्विरुद्धद्वन्द्वसङ्गतौ ।  
 न व्यवस्थापकं किञ्चिद्देशकालदशादिके ॥ ५७ ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -1412,12 +1523,15 @@ Against this contention we argue as follows:-In what light is the compound word 
 
 स्वयम्प्रकाशस्वरूपत्वादज्ञानमप्यविरोधोपपादकं न शक्यशङ्कतस्मिन्निति भावः ॥ ५७ ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 निर्धूतनिखिलद्वन्द्वस्वप्रकाशे चिदात्मनि ।  
 द्वैतानर्थभ्रमाभावाच्छास्त्रं निर्विषयं भवेत् ॥ ५८ ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -1443,6 +1557,7 @@ Against this contention we argue as follows:-In what light is the compound word 
 
 अविद्याया एवासम्भवात्तत्रेति बोध्यम् ॥ ५८ ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1451,6 +1566,8 @@ Against this contention we argue as follows:-In what light is the compound word 
 अविद्योपाधिके जीवे विनाशे नेति यन्मतम् ।  
 क्षुद्रब्रह्मविदामेतन्मतं प्रागेव दूषितम् ॥ ६० ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -1492,6 +1609,7 @@ Against this contention we argue as follows:-In what light is the compound word 
 
 अविद्याया एव बहुसम्मतत्वान्मायाविद्योपाधिभेदवादिनोऽमी क्षुद्रा ब्रह्मविदोऽद्वैतिष्विति च बोध्यम् ॥ ५९ ॥६० ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1501,6 +1619,8 @@ Against this contention we argue as follows:-In what light is the compound word 
 चित्स्वरूपं हि निर्भेदं मायाविद्याद्युपाधिभिः ।  
 विभिन्नमिव विभ्रान्तं विशिष्टं च ... (मतं तव ) ॥ ६२ ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -1527,12 +1647,15 @@ Against this contention we argue as follows:-In what light is the compound word 
 
 तथा च हस्तपादाद्यवच्छिन्नसुखदुःखभोग एकस्यैव यथा जीवस्य, तथा तत्तदुपाधिप्रयुक्तैश्वर्यदुःखादिभोग एकस्यैव ब्रह्मणः प्रसज्यत इति जीवपरस्वभावाव्यवस्थितिरेवेत्यर्थः ॥ ६१ ॥६२ ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तटस्थावस्थिता धर्माः स्वरूपं न स्पृशन्ति किम् ।  
 न हि दण्डिशिरश्छेदाद्देवदत्तो न हिंसितः ॥ ६३ ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -1562,6 +1685,7 @@ Against this contention we argue as follows:-In what light is the compound word 
 
 पदद्वयलक्षणा, ब्रह्मण्येव दोषापत्तिश्चेत्युक्तमेतावता ॥ ६४ ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1569,6 +1693,8 @@ Against this contention we argue as follows:-In what light is the compound word 
 तत्त्वम्पदद्वयं जीवपरतादात्म्यगोचरम् ।  
 तन्मुख्यवृत्ति तादात्म्यमपि वस्तुद्वयाश्रयम् ॥ ६५ ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -1605,12 +1731,15 @@ Against this contention we argue as follows:-In what light is the compound word 
 
 धर्मद्वारकभेदविशिष्टस्वरूपाभेद एव च तादात्म्यं मतमिति विवेकः ॥ ६५ ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 भेदाभेदविकल्पस्तु यस्त्वया परिचोदितः ।  
 अभेदाभेदिनोऽसत्ये बन्धे सति निरर्थकः ॥ ६६ ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -1650,6 +1779,7 @@ Against this contention we argue as follows:-In what light is the compound word 
 
 धर्मतो भेदः स्वरूपतोऽभेद इति वाविरोध इति भावः ॥ ६६ ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1657,6 +1787,8 @@ Against this contention we argue as follows:-In what light is the compound word 
 भेदः परस्परानात्म्यं भावानामेवमेतयोः ॥ ६७ ॥  
 स्वरूपमभ्युपेत्यैव भेदाभेदविकल्पयोः ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -1703,6 +1835,7 @@ Against this contention we argue as follows:-In what light is the compound word 
 
 स्वपरनिर्वाहकसमाधिना स्वरूपसम्बन्धेन वानवस्था परिहार्येति भावः ॥ ७० ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1711,6 +1844,8 @@ Against this contention we argue as follows:-In what light is the compound word 
 तद्वत्तादात्म्यसम्बन्धे श्रुतिप्रत्यक्षमूलके ।  
 श्रुतिदण्डेन दुस्तर्कविकल्पभ्रमवारणम् ॥ ७२ ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -1740,12 +1875,15 @@ Against this contention we argue as follows:-In what light is the compound word 
 
 श्रुतिदण्डेनेति प्रकृततत्त्वमसिवाक्यार्थाभिप्रायेणोक्तम् ॥ ७१ ॥७२ ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 निर्देषापौरुषेयी च श्रुतिरत्यर्थमादरात् ।  
 असकृत्तत्त्वमित्याह तादात्म्यं ब्रह्मजीवायोः ॥ ७३ ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -1790,6 +1928,7 @@ Against this contention we argue as follows:-In what light is the compound word 
 
 एवमविद्यापरिकल्पितजीवेश्वरत्वादिविकल्पपरित्यागेन निर्विशेषचिन्मात्रैक्यन्न्तत्त्वमसिवाक्यार्थ इत्यत्र दूषणजातं प्रोक्तम् ॥ ७४ ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1799,6 +1938,8 @@ Against this contention we argue as follows:-In what light is the compound word 
 नास्तीति शक्यते वक्तुमुक्तौ प्रत्यक्षबाधनात् ।  
 नाप्यन्यसंवित्तन्नाशेऽप्यन्येषामुपलम्भनात् ॥ ७६ ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -1831,6 +1972,7 @@ Against this contention we argue as follows:-In what light is the compound word 
 
 तत्र घटपटादिसंविदां नाधिष्ठानत्वं सम्भवतीत्युक्तं भवति ॥ ७५ ॥७६ ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1842,6 +1984,8 @@ Against this contention we argue as follows:-In what light is the compound word 
 तद्व्यावृत्तिपदेनापि किं सैवोक्ताथ वेतरत् ।  
 सैव चेद्भासतेऽन्यच्चेन्न ब्रूमस्तस्य भासनम् ॥ ७९ ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -1884,12 +2028,15 @@ Against this contention we argue as follows:-In what light is the compound word 
 
 तस्यातिरिक्तत्वे तु पटज्ञाने तदभानेऽपि संविदोभानमक्षतमेवेति समुदिताशयः ॥ ७७ ॥७८ ॥७९ ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 किञ्चास्याः स्वप्रकाशाया नीरूपाया न हि स्वतः ।  
 ऋते विषयनानात्वान्नानात्वावग्रहभ्रमः ॥ ८० ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -1915,12 +2062,15 @@ Against this contention we argue as follows:-In what light is the compound word 
 
 न तु वास्तवो भेदस्तस्यामिति भावः ॥ ८० ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न वस्तु वस्तुधर्मो वा न प्रत्यक्षो न लैङ्गिकः ।  
 घटादिवेद्यभेदोऽपि केवलं भ्रमलक्षणः ॥ ८१ ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -1974,6 +2124,7 @@ Against this contention we argue as follows:-In what light is the compound word 
 
 एवं ज्ञाने विषयभेदेन भेदबुद्धिरयथार्थेत्युक्तम् ॥ ८२ ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1983,6 +2134,8 @@ Against this contention we argue as follows:-In what light is the compound word 
 स्वनिमित्तप्रकाशस्य स्वस्याभावेऽप्यसम्भवात् ॥  
 अनन्यगोचरत्वेन चितोन परतोऽपि च ॥ ८४ ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -2015,12 +2168,15 @@ Against this contention we argue as follows:-In what light is the compound word 
 
 नत्वद्वैतिनामभिमतं वस्तुतः तन्नानात्वमिति बोध्यम् ॥ ८३ ॥८४ ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 किञ्च वेद्यस्य भेदादेर्न चिद्धर्मत्वसम्भवः ।  
 रूपादिवत्, अतः संविदद्वितीया स्वयम्प्रभा ॥ ८५ ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -2046,12 +2202,15 @@ Against this contention we argue as follows:-In what light is the compound word 
 
 यतो निर्भेदत्वं संविदः, अतः किं घटसंविदधिष्ठानमाहोस्वित्पट संविदित्यादिविकल्पजल्पनं यत्, सोऽयं संविद्भेदावलम्बी विकल्पादिवादः संवित्स्वरूपयाथात्म्याज्ञानकार्य इत्यद्वैतिनो मन्यन्त इत्यर्थः ॥ ८६ ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 हन्त ब्रह्मोपदेशोऽयं श्रद्दधानेषु शोभते ।  
 वयमश्रद्दधानाः स्मो ये युक्तिं प्रार्थयामहे ॥ ८७ ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -2071,12 +2230,15 @@ Against this contention we argue as follows:-In what light is the compound word 
 
 अतोऽस्मान्रञ्जयितुं सत्प्रमाणतर्का एवोपादेयाः, न तु शुष्कोपदेशा इति भावः ॥ ८७ ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्रतिप्रमातृविषयं परस्परविलक्षणाः ।  
 अपरोक्षं प्रकाशन्ते सुखदुखादिवद्धियः ॥ ८८ ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -2094,12 +2256,15 @@ Against this contention we argue as follows:-In what light is the compound word 
 
 इष्टश्चेदनुभवविरोध इति भावः ॥ ८८ ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सम्बन्धिव्यङ्ग्यभेदस्य संयोगेच्छादिकस्य नः ।  
 न हि भेदः स्वतो नास्ति नाप्रत्यक्षश्च सम्मतः ॥ ८९ ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -2115,12 +2280,15 @@ Against this contention we argue as follows:-In what light is the compound word 
 
 सिद्धान्ते तत्तत्पुरुषे वर्तमानस्य धर्मभुतज्ञानस्यैकत्वे नित्यत्वेऽपि तत्तदर्थप्रकाशनार्थप्रसरणावस्थाभेदविशिष्टवेषेण नानात्वमनित्यत्वं च सम्मतं, प्रकृतेर्नित्यैकत्वेऽपि तत्परिणामभेदानामिवेत्यवधेयमत्र ॥ ८९ ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यदि सर्वगता नित्या संविदेवा(का)भ्युपेयते ।  
 ततः सर्वं सदा भायात्, न वा किञ्चित्कदाचन ॥ ९० ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -2150,12 +2318,15 @@ Against this contention we argue as follows:-In what light is the compound word 
 
 सिद्धान्ते तु सङ्कोचविकासाभ्यां ज्ञानस्य विषयभेदे सन्निध्यसन्निधी व्यवस्थिते इति बोध्यम् ॥ ९१ ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 नापि कारणभेदेन, नित्यायास्तदभावतः ।  
 न च स्वरूपनानात्वात्, तदेकत्वपरिग्रहात् ॥ ९२ ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -2183,12 +2354,15 @@ Against this contention we argue as follows:-In what light is the compound word 
 
 तद्ग्राह्यग्राहकभेदेन ज्ञानभेदो मन्तव्य एवेति भावः ॥ ९३ ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ननु नः संविदो भिन्नं सर्वं नाम न किञ्चन ।  
 अतः सर्वं सदा भायादित्यकाण्डेऽनुज्यते ॥ ९४ ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -2202,12 +2376,15 @@ Against this contention we argue as follows:-In what light is the compound word 
 
 संविद्भिन्नस्य सर्वस्य विरहादेवास्मन्मते सर्वं सदा भायादित्य स्थानऽन्नुयोगो भवतामित्यर्थः ॥ ९४ ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इदमाख्याहि भोः किं नु नीलादिर्न प्रकाशते ।  
 प्रकाशमानो नीलादिः संविदो वा न भिद्यते ॥ ९५ ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -2221,12 +2398,15 @@ Against this contention we argue as follows:-In what light is the compound word 
 
 किं नीलादिप्रतीतिरेव नास्तीत्युच्यते, उत नीलादेः संविदभिन्नत्वेन तत्प्रतीतिः संवित्प्रतीतिरेवाभिमन्यत इत्यर्थः ॥ ९५ ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 आदौ प्रतीतिसुभगो निर्वाहो लोकवेदयोः ।  
 यतः पदपदार्थादि न किञ्चिदवभासते ॥ ९६ ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -2242,6 +2422,7 @@ Against this contention we argue as follows:-In what light is the compound word 
 
 **कथम्**इति शेषपूरणेन व्याख्येयम् ॥ ९६ ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2249,6 +2430,8 @@ Against this contention we argue as follows:-In what light is the compound word 
 यद्ययं विविधाकारप्रपञ्चः संविदात्मकः ।  
 सापि संवित्तदात्मेति यतो नाना प्रसज्यते ॥ ९७ ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -2265,12 +2448,15 @@ Against this contention we argue as follows:-In what light is the compound word 
 
 एवं वदतोऽपसिद्धान्तश्चेति हार्दम् ॥ ९७ ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 नचाविद्याविलासत्वाद्भेदाभेदानिरूपणा ।  
 सा हि न्यायानपस्पृष्टा जातुषाभरणायते ॥ ९८ ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -2300,6 +2486,7 @@ Against this contention we argue as follows:-In what light is the compound word 
 
 तत्तद्विलासत्वं प्रपञ्चस्य न सेत्स्यतितरामित्याशयः ॥ ९८ ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2309,6 +2496,8 @@ Against this contention we argue as follows:-In what light is the compound word 
 अर्थानर्थान्तरत्वादिविकल्पोऽस्या न युज्यते ।  
 विद्यातोऽर्थान्तरं चासाविति सुव्याहृतं वचः ॥ १०० ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -2341,12 +2530,15 @@ Against this contention we argue as follows:-In what light is the compound word 
 
 अर्थानर्थान्तरत्वादिविकल्पोऽस्या न युज्यतैति वचनंविद्यातोऽर्थान्तरमसाविति च वचनं मिथो विरुद्धमिति यावत् ॥ ९९ ॥१०० ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अथार्थान्तरभावोऽपि तस्यास्ते भ्रान्तिकल्पितः ।  
 हन्तैवं सत्यविद्यैव विद्या स्यात्परमार्थतः ॥ १०१ ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -2360,12 +2552,15 @@ Against this contention we argue as follows:-In what light is the compound word 
 
 भेदानिरूपणे भवदभिमता विद्यैव स्यादविद्येति भावः ॥ १०१ ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 किञ्च शुद्धाजडा संवित्, अविद्येयं तु नेदृशी ।  
 तत्केन हेतुना सेयमन्यैव न निरूप्यते ॥ १०२ ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -2381,12 +2576,15 @@ Against this contention we argue as follows:-In what light is the compound word 
 
 तथा च परमार्थाविद्याविलासो भेदः सर्वोऽपि संविद एकस्या एव सकलार्थप्रकाशकत्वे सर्वदा भासेतेति दोषस्तदवस्थ इति भावः ॥ १०२ ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अपि चेयमविद्या ते यदभावादिरूपिणी ।  
 सा विद्या किं नु संवित्तिर्वेद्यं वा वेदिताथवा ॥ १०३ ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -2402,6 +2600,7 @@ Against this contention we argue as follows:-In what light is the compound word 
 
 तत्र प्रतियोगिभूता विद्या किंरूपेति विकल्पनं विमर्शनार्थम् ॥ १०३ ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2409,6 +2608,8 @@ Against this contention we argue as follows:-In what light is the compound word 
 न हि ज्ञानादृतेऽज्ञानमन्यतस्ते निवर्तते ॥  
 संविदेवेति चेत्तस्या ननु भावादसम्भवः ॥ १०४ ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -2429,12 +2630,15 @@ Against this contention we argue as follows:-In what light is the compound word 
 
 संविदो नित्यसिद्धत्वात्सर्वगतत्वाच्च तदभावरूपाविद्याया असिद्धिरेवेति भावः ॥ १०४ ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 किञ्चेयं तद्विरुद्धा वा, न तस्याः क्वापि सम्भवः ।  
 यतोऽखिलं जगद्व्याप्तं विद्ययवाद्वितीयया ॥ १०५ ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -2466,6 +2670,7 @@ Against this contention we argue as follows:-In what light is the compound word 
 
 एवमविद्यास्वरूपानुपपत्तिरुक्ता ॥ १०६ ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2474,6 +2679,8 @@ Against this contention we argue as follows:-In what light is the compound word 
 न ते जीवादविद्या स्यात्, न च जीवस्तया विना ।  
 न बीजाङ्कुरतुल्यत्वं जीवोत्पत्तेरयोगतः ॥ १०८ ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -2507,6 +2714,7 @@ Against this contention we argue as follows:-In what light is the compound word 
 
 एकजीवस्थानेऽनेकजीवप्रसङ्गाज्जीवानामुत्पादविनाशप्रसङ्गाच्चेतिभावः ॥१०७ ॥१०८ ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2514,6 +2722,8 @@ Against this contention we argue as follows:-In what light is the compound word 
 अविद्याकृतदेहात्मप्रत्ययाधीनता न ते ।  
 ब्रह्मसर्वज्ञभावस्य, तत्स्वाभाविकताश्रुतेः ॥ १०९ ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -2544,12 +2754,15 @@ Against this contention we argue as follows:-In what light is the compound word 
 
 स्वभावस्य दुरतिक्रमत्वात्सदा ब्रह्मणोऽज्ञत्वादनिर्मोक्षप्रसङ्गश्च तथासतीति बोध्यम् ॥ १०९ ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 भेदावभासगर्भत्वादथ सर्वज्ञता मृषा ।  
 तत एवामृषा कस्मान्न स्याच्छब्दान्तरादिवत् ॥ ११० ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -2581,12 +2794,15 @@ Against this contention we argue as follows:-In what light is the compound word 
 
 ते शब्दान्तरादयः शास्त्रभेदकाःतत्तद्विधिवाक्यस्य विभिन्नविभिन्नविधेयकत्वेन भेदव्यवस्थापकाः भेदकप्रमाणभूतास्तान्त्रिकैर्मताः, तन्मूला विधेयभेदप्रत्ययाश्च यथार्था एव यथा ; तथा सर्वज्ञतापि पारमार्थिकार्थभेदगोचरा यथार्थैव किं न स्यादित्यर्थः ॥ १११ ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सर्वज्ञे नित्यमुक्तेऽपि यद्यज्ञानस्य सम्भवः ।  
 तेजसीव तमस्तस्मान्न निवर्तेत केनचित् ॥ ११२ ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -2614,12 +2830,15 @@ Against this contention we argue as follows:-In what light is the compound word 
 
 इति ॥ ११२ ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्रमाणत्वमद्वैतवचसामिति ।  
 नियामकं न पश्यामो निर्बन्धात्तावकादृते ॥ ११३ ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -2649,6 +2868,7 @@ Against this contention we argue as follows:-In what light is the compound word 
 
 विस्तृतं चैतदाकरादाविति विरम्यते ॥ ११३ ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2659,6 +2879,8 @@ Against this contention we argue as follows:-In what light is the compound word 
 रूपभेदः कुतस्त्योऽयं यद्यविद्याप्रसादजः ।  
 ननु सापि तदायत्तेत्यन्योन्याश्रयणं पुनः ॥ ११५ ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -2688,12 +2910,15 @@ Against this contention we argue as follows:-In what light is the compound word 
 
 स्वाभाविकोऽयमिति तु न वक्तुं शक्यते सविशेषत्वभिया परैरिति भावः जीवाविद्यापक्ष इवात्राप्यन्योन्याश्र इति पुनरित्यनेन द्योत्यते ॥ ११४ ॥११५ ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अवस्तुत्वादविद्यायाः .....(नेदं तद्दूषणं यदि) ।  
 वस्तुनो दूषणत्वेन त्वया क्वेदं निरीक्षितम् ॥ ११६ ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -2746,6 +2971,7 @@ Against this contention we argue as follows:-In what light is the compound word 
 
 यथामति पूरितं शोधितं चास्माभिर्मूल एव ( ) चिह्नमध्ये प्रदर्शितमित्यनुसन्धेयम् ॥ ११८ ॥११९ ॥१२० ॥१२१ ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2753,6 +2979,8 @@ Against this contention we argue as follows:-In what light is the compound word 
 अविद्या सा किमेकैव नैका वा तदिदं वद ॥  
 तदाश्रयश्च संसारी तथैको नैक एव वा ॥ १२२ ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -2811,6 +3039,7 @@ Against this contention we argue as follows:-In what light is the compound word 
 
 **स्वाप्नमित्युक्तियुक्ता**इति प्राचीनमुद्रितपाठस्तु न शुद्धः ॥ १२४ ॥१२५ ॥१२६ ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2819,6 +3048,8 @@ Against this contention we argue as follows:-In what light is the compound word 
 त्वदविद्यानिमित्तत्वे यो हेतुस्ते विवक्षितः ।  
 स एव हेतुस्तस्यापि भवेत्सर्वज्ञसिद्धिवत् ॥ १२८ ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -2838,6 +3069,7 @@ Against this contention we argue as follows:-In what light is the compound word 
 
 **सर्वज्ञसिद्धिव**दिति ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2845,6 +3077,8 @@ Against this contention we argue as follows:-In what light is the compound word 
 
 उभौ च यदि सर्वज्ञौ बुद्धिभेदः कथं तयोः ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -2861,12 +3095,15 @@ Against this contention we argue as follows:-In what light is the compound word 
 
 साधकत्वाभिमतस्याभासत्वादिति भावः ॥ १२७ ॥ १२८ ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इत्यन्योन्यविरुद्धोक्तिव्याहते भवतां मते ।  
 मुखमस्तीति यत्किञ्चित्प्रलपन्निव लक्ष्यसे ॥ १२९ ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -2880,12 +3117,15 @@ Against this contention we argue as follows:-In what light is the compound word 
 
 त्वमन्यान्बाधसे त्वदीयान्, त्वां चान्ये त्वदीया एवेति सुन्दोपसुन्दन्यायपराहतं युष्मन्मतमिति भावः ॥ १२९ ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यथा च स्वाप्नमुक्त्युक्तिसदृशी तद्विमुक्तिगीः ।  
 तथैव भवतोऽपीति व्यर्थो मोक्षाय ते श्रमः ॥ १३० ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -2905,6 +3145,7 @@ Against this contention we argue as follows:-In what light is the compound word 
 
 तद्वृथा प्रयासो युष्माकमित्यर्थः ॥ १३० ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2914,6 +3155,8 @@ Against this contention we argue as follows:-In what light is the compound word 
 अभाविन्येव सा मिथ्या भाविनीत्यपदिश्यताम् ।  
 सन्ति च स्वप्नदृष्टानि दृष्टान्तवचनानि ते ॥ १३२ ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -2936,12 +3179,15 @@ Against this contention we argue as follows:-In what light is the compound word 
 
 भवदीयं तत्त्वज्ञानं नाविद्यानिवर्तकं तत्त्वज्ञानत्वात्, स्वाप्नतत्त्वज्ञानवदिति हि सुवचं भवदुपदर्शितदिशैवेति भावः ॥ १३१ ॥१३२ ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ननु नेदमनिष्टं मे यन्मुक्तिर्न भविष्यति ।  
 आत्मनो नित्यमुक्तत्वान्नित्यसिद्धैव सा यतः ॥ १३३ ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -2955,12 +3201,15 @@ Against this contention we argue as follows:-In what light is the compound word 
 
 सामुक्तिः ॥१३३ ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तदिदं शान्तिकर्मादौ वेतालावाहनं भवेत् ।  
 येनैवं सुतरां व्यर्थो ब्रह्मविद्यार्जनश्रमः ॥ १३४ ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -2974,6 +3223,7 @@ Against this contention we argue as follows:-In what light is the compound word 
 
 भवत्प्रवृत्तिविरुद्धं भवदीयं मुक्त्यभावित्वसाधनमिति भावः ॥ १३४ ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2984,6 +3234,8 @@ Against this contention we argue as follows:-In what light is the compound word 
 तथैव नित्यसिद्धात्मस्वरूपानवबोधतः ।  
 संसारिणस्तथाभावो व्यज्यते ब्रह्मविद्यया ॥ १३७ ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -3001,6 +3253,7 @@ Against this contention we argue as follows:-In what light is the compound word 
 
 अयं भावः यद्यपि मुक्तिर्नित्यसिद्धा ब्रह्मविद्यया नोत्पाद्या, अथाप्यविद्याप्रतिबद्धायास्तिरोभूतायास्तस्या अभिव्यक्त्यर्थ एव सफले ब्रह्मविद्यापरिश्रमः, सत एवाप्रकाशमानत्वेनासत इव स्थितस्याभिव्यक्त्यर्थः प्रयत्नो यथा लोके सफलो दृष्टस्तथेति ॥ १३५ ॥१३६ ॥१३७ ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -3009,6 +3262,8 @@ Against this contention we argue as follows:-In what light is the compound word 
 संवित्किं सैव किं वाहं ब्रह्मास्मीतीति कीदृशी ।  
 यदि स्वरूपसंवित्सा, नित्यैवेति न तत्फलम् ॥ १३९ ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -3036,12 +3291,15 @@ Against this contention we argue as follows:-In what light is the compound word 
 
 आद्ये कल्पे दूषणमुच्यते **यदी**त्यर्धेन ॥ १३८ ॥१३९ ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अथ ब्रह्माहमस्मीति संवित्तिर्व्यक्तिरिष्यते ।  
 ननु ते ब्रह्मविद्या सा सैव तस्याः फलं कथम् ॥ १४० ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -3061,12 +3319,15 @@ Against this contention we argue as follows:-In what light is the compound word 
 
 तन्न सम्भवीति भावः ॥ १४० ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 किञ्च सा तत्त्वमस्यादिवाक्यजन्या भवन्मते ।  
 उत्पत्तिमत्यनित्येति मुक्तस्यापि भयं भवेत् ॥ १४१ ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -3137,12 +3398,15 @@ Against this contention we argue as follows:-In what light is the compound word 
 
 दुर्घटत्वात्तत्र पदमञ्चत्यविद्येति चेत्तर्हि तत एव मुक्तावप्यविद्यान्वयप्रसक्तिरिति मुक्तस्यापि भयं भवेदेवेति ॥ १४२ ॥१४३ ॥१४४ ॥१४५ ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 किञ्चैको जीव इत्येतद्वस्तुस्थित्या न युज्यते ।  
 अविद्यातत्समाश्लेषजीवत्वादी मृषा हि ते ॥ १४६ ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -3162,12 +3426,15 @@ Against this contention we argue as follows:-In what light is the compound word 
 
 तथा च मिथ्याभूतस्यैकस्यानेकस्य वा जीवस्योपगमे न विशेषो विनाभिनिवेशादित्यर्थः ॥ १४६ ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्रातिभासिकमेकत्वं प्रतिभासपराहतम् ।  
 यतो नः प्रतिभासन्ते संसरन्तः सहस्रशः ॥ १४७ ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -3181,12 +3448,15 @@ Against this contention we argue as follows:-In what light is the compound word 
 
 स्पष्टोऽर्थः ॥ १४७ ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 आसंसारसमुच्छेदं व्यवहाराश्च तत्कृताः ।  
 अबाधिताः प्रतीयन्ते स्वप्नवृत्तविलक्षणाः ॥ १४८ ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -3212,6 +3482,7 @@ Against this contention we argue as follows:-In what light is the compound word 
 
 तथा च सूत्रं**वैधर्म्याच्च न स्वप्नादिव**दितीति ॥ १४८ ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -3219,6 +3490,8 @@ Against this contention we argue as follows:-In what light is the compound word 
 प्रवृत्तिभेदानुमिता विरुद्धमितिवृत्तयः ।  
 तत्तत्स्वात्मवदन्येऽपि देहिनोऽशक्यनिह्नवाः ॥ १४९ ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -3247,12 +3520,15 @@ Against this contention we argue as follows:-In what light is the compound word 
 
 स्वासमवेतत्वं च तस्य स्वस्य तदा भिन्नसङ्कल्पप्रवृत्तिमत्त्वादेव सुनिश्चेयमिति बोध्यम् ॥ १४९ ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यथानुमेयाद्वह्न्यादेर(रा)नुमाना विलक्षणाः ।  
 प्रत्यक्षं ते (क्ष्यन्ते)तथान्येभ्यो जीवेभ्यो न पृथक्कथम् ॥ १५० ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -3268,12 +3544,15 @@ Against this contention we argue as follows:-In what light is the compound word 
 
 जीवानामैक्यसाधनं वह्नीनामैक्यसाधनवदप्रयोजकमुपलम्भबाधितं चेति हार्दम् ॥ १५० ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न चेञ्चेष्टाविशेषेण परो बोद्धानुमीयते ।  
 व्यवहारोऽवलुप्येत सर्वो लौकिकवैदिकः ॥ १५१ ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -3291,12 +3570,15 @@ Against this contention we argue as follows:-In what light is the compound word 
 
 तेषामुपरोधः प्रसज्यते जीवभेदानुपगम इति भावः ॥ १५१ ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न चौपाधिकभेदेन मेयमातृविभागधीः ।  
 स्वशरीरेऽपि तत्प्रप्तेः शिरःपाण्यादिभेदतः ॥ १५२ ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -3318,12 +3600,15 @@ Against this contention we argue as follows:-In what light is the compound word 
 
 तथा च पादे मे वेदना, शिरसि सुखमित्यादिप्रतिसन्धानानुपत्तिरिति यावत् ॥ १५२ ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 त(य)था तत्र शिरःपाणिपादादौ वेदनोदये ।  
 अनुसन्धानमेकत्वे, तथा सर्वत्र ते भवेत् ॥ १५३ ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -3351,12 +3636,15 @@ Against this contention we argue as follows:-In what light is the compound word 
 
 अतो जीवभेदेनैव वास्तवेन भोगादिसाङ्कर्यं परिहार्यमित्याशयः ॥ १५३ ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्रायणान्नरकक्लेशात्प्रसूतिव्यसनादपि ।  
 चिरातिवृत्ताः प्राग्जन्मभोगा न स्मृतिगोचराः ॥ १५४ ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -3390,6 +3678,7 @@ Against this contention we argue as follows:-In what light is the compound word 
 
 एकमेकाविद्याकल्पितैकजीववादे दूषणानि प्रपञ्चितानि ॥ १५५ ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -3398,6 +3687,8 @@ Against this contention we argue as follows:-In what light is the compound word 
 परवार्तानभिज्ञास्ते स्वस्वस्वप्नेकदर्शिनः ।  
 कथं प्रवर्तयेयुस्तां सङ्गाद्येकनिबन्धनाम् ॥ १५७ ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -3431,12 +3722,15 @@ Against this contention we argue as follows:-In what light is the compound word 
 
 तत्र च दोष उक्त एवेति हार्दम् ॥ १५६ ॥१५७ ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 किञ्च स्वयम्प्रकाशत्वविभुत्वैकत्वनित्यताः ।  
 त्वदभ्युपेता बाधेरन्संविदस्तेऽद्वितीयताम् ॥ १५८ ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -3454,12 +3748,15 @@ Against this contention we argue as follows:-In what light is the compound word 
 
 भवदभिमतैरेव धर्मैः सविशेषत्वं संविदः प्रसज्यत इति भावः ॥ १५८ ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 संविदेव न ते धर्माः, सिद्धायामपि संविदि ।  
 विवाददर्शनात्तेषु ; तद्रूपाणां च भेदतः ॥ १५९ ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -3475,12 +3772,15 @@ Against this contention we argue as follows:-In what light is the compound word 
 
 स्वरूपभेदश्चात्मसिद्धौ निरूपितोऽनुसन्धेयः ॥ १५९ ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न च ते भ्रान्तिसिद्धास्ते येनाद्वैताविरोधिनः ।  
 तत्त्वावेदकवेदान्तवाक्यसिद्धा हि ते गुणाः ॥ १६० ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -3498,12 +3798,15 @@ Against this contention we argue as follows:-In what light is the compound word 
 
 तेषां बाधे तुल्यनयेन संविदोऽपि बाधः स्यादिति द्योत्यते **तत्त्वावेदके**त्यादिना ॥ १६० ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 आनन्दस्वप्रकाशत्वनित्यत्वमहिमाद्यथ ।  
 ब्रह्मस्वरूपमेवेष्टं, तत्रापीदं विविच्यताम् ॥ १६१ ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -3525,12 +3828,15 @@ Against this contention we argue as follows:-In what light is the compound word 
 
 अव्ययानामनेकार्थत्वात् ॥ १६१ ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ब्रह्मेति यावन्निर्दिष्टं तन्मात्रं किं सुखादयः ।  
 अथवा तस्य ते, यद्वा त एव ब्रह्मसञ्ज्ञिनः ॥ १६२ ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -3560,12 +3866,15 @@ Against this contention we argue as follows:-In what light is the compound word 
 
 सैवभवदभिमतविरुद्धैव ॥ १६३ ॥१६४ ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तृतीये ब्रह्म भिद्येत तन्मात्रत्वात्पदे पदे ।  
 तत्समूहोऽथवा ब्रह्म तरुवृन्दवनादिवत् ॥ १६५ ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -3587,12 +3896,15 @@ Against this contention we argue as follows:-In what light is the compound word 
 
 तरुवृन्दस्य वनत्ववत्सत्यादिसमुदायस्य ब्रह्मत्वे, समुदायस्य समुदाय्यनन्यत्वे प्रत्येकपक्षोक्तदूषणानतिवृत्तिः, अतिरिक्तत्वे सांशत्वं गुणत्वं च प्रसज्यते ब्रह्मण इति भावः ॥ १६५ ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्रकर्षश्च प्रकाशश्च भिन्नावेवार्कवर्तिनौ ।  
 तेन न क्वापि वाक्यार्थो विभागोऽस्ति निदर्शनम् ॥ १६६ ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -3610,6 +3922,7 @@ Against this contention we argue as follows:-In what light is the compound word 
 
 अविभागःअखण्डः ॥ १६६ ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -3617,6 +3930,8 @@ Against this contention we argue as follows:-In what light is the compound word 
 
 ज्ञानानन्दादिशब्दानां न सतस्सद्वितीयता ॥ १६७ ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -3641,12 +3956,15 @@ Against this contention we argue as follows:-In what light is the compound word 
 
 परपक्षानुवादकः श्लोकोऽयम् ॥ १६७ ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अपोहाः किं न सन्त्येव, सन्तो वा, नोभयेऽपि वा ।  
 सत्त्वे सत्सद्वितीयं स्यात्जडाद्यात्मकतेतरे (ता परे) ॥ १६८ ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -3672,12 +3990,15 @@ Against this contention we argue as follows:-In what light is the compound word 
 
 मुद्रितपाठोऽशुद्धः ॥ १६८ ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सदसद्व्यतिरेकोक्तिः पूर्वमेव पराकृता ।  
 तथात्वे च घटादिभ्यो ब्रह्मापि न विशिष्यते ॥ १६९ ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -3695,12 +4016,15 @@ Against this contention we argue as follows:-In what light is the compound word 
 
 अपोहानां ब्रह्मस्वरूपत्वे सदसद्विलक्षणत्वे च ब्रह्मणः सदसद्विलक्षणत्वं प्रसज्यते प्रपञ्चस्येवेति भावः ॥ १६९ ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 किञ्चापोह्यजडत्वादिविरुद्धार्थासमर्पणे ।  
 नैव तत्तदपोह्येत तदेकार्थैः पदैरिव ॥ १७० ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -3717,6 +4041,7 @@ Against this contention we argue as follows:-In what light is the compound word 
 तथाच तैर्धर्मैः सविशेषत्वं ब्रह्मणो दुर्वारमित्यर्थः ।
 
 तत्तत्जडत्वादि, अपोह्येतव्यावर्त्येत ॥ १७० ॥
+</details>
 </details>
 
 *{प्रतियोगिनि दृश्ये तु या भावान्तरमात्रधीः ।  
@@ -4143,12 +4468,15 @@ Against this contention we argue as follows:-In what light is the compound word 
 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मूलम्</summary>
 
 ( एतावानेव संविस्तिद्धिभाग उपलभ्यते ) 
 
 इति श्रीमद्विशिष्टाद्वैतसिद्धान्तप्रवर्तनधुरन्धरपरमाचार्यश्रीमद्भगवद्यामुनमुनिसमनुगहीते सिद्धित्रये संवित्सिद्धिः ॥  
 
+</details>
 </details>
 
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>

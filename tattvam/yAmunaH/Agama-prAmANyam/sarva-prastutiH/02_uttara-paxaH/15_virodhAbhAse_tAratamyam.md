@@ -12,11 +12,12 @@ title = "१५ विरोधाभासे तारतम्यम्"
 प्राग् एव **प्रत्यपादयम्** ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 Therefore, even if there were a conflict between the Bhagavan's doctrine and the Veda, there still would be option between them; but we have already expounded that there is no conflict between them at all.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -25,12 +26,15 @@ Therefore, even if there were a conflict between the Bhagavan's doctrine and the
 विरोधेऽपि विकल्पः स्याद् भगवच्छास्त्रवेदयोः ।  
 विरोध एव नास्तीति प्रागेव प्रत्यपादयम् ॥
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > नन्व् अत्र-भवतां +++(शाबर-)+++भाष्यकाराणां विरुद्धांशाप्रामाण्याभिधानं कथम् इव?  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>विश्वास-टिप्पनी</summary>
 
@@ -39,7 +43,6 @@ Therefore, even if there were a conflict between the Bhagavan's doctrine and the
 न च श्रुतप्रकाशिकोक्त-पाञ्चरात्रपाशुपतादि-तुल्यत्व-कथकः कश्चन - यामुनस्य तत्रानङ्गीकारात्।  
 श्रुतिपारम्यवादिनं शबरनिभं गौरवास्पदं गृहीतुम् अलम्। 
 </details>
-
 
 <details><summary>Buitenen</summary>
 
@@ -73,6 +76,7 @@ etc.
 
 नन्वत्र भवतां भाष्यकाराणां विरुद्धांशाप्रामाण्याभिधानं कथमिव,  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -81,6 +85,8 @@ etc.
 वेदानादरो मा भूद् इत्य्-एवम्-परम्, 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 REFUTATION. "If there be conflict, it is carefully eliminated."  
@@ -88,7 +94,6 @@ This statement means that those of frail minds,
 who are not strong enough to plunge into the deep ocean of rules of interpretation, 
 must not be [[97]] disrespectful to the Veda. 
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -100,11 +105,14 @@ must not be [[97]] disrespectful to the Veda.
 अत्रैव वेदस्य सुबोधतरत्वम् उक्तम्।  
 तच् च वेदाङ्गैस् तद्-उपबृंहणेन सिध्यतीति सुवचम्। 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यथैव हि भगवतो जैमिनेः "कर्म-फलोपन्यासः कर्म-श्रद्धा-संवर्धनाये"ति ।+++(5)+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -122,5 +130,6 @@ Cf. Vedārthasaṅgraha, p. 157:
 <details><summary>मूलम्</summary>
 
 यथैव हि भगवतो जैमिनेः कर्मफलोपन्यासः कर्मश्रद्धासंवर्द्धनायेति ।  
+</details>
 </details>
   

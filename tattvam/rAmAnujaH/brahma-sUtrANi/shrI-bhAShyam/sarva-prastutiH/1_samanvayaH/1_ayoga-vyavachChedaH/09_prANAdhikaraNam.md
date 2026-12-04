@@ -177,6 +177,8 @@ Here the word Prana also denotes, like the word Akasa, the Highest Self Himself 
 प्रसिद्धवन् निर्दिष्टात् +++(अग्रेऽप्य् उक्तात्)+++॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विश्वास-टिप्पनी</summary>
 
 > सर्वाणि ह वा इमानि भूतानि  
@@ -184,8 +186,6 @@ Here the word Prana also denotes, like the word Akasa, the Highest Self Himself 
 प्राणम् अभ्युज्जिहते  
 (छा.१.११.५) 
 </details>
-
-<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 

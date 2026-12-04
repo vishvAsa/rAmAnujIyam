@@ -7,6 +7,8 @@ title = "०३ पत्न्यां श्रुतयः"
 > अस्येशाना जगतो विष्णुपत्नी (तै.सं.४.४.१२.१४),
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>नीलमेघः</summary>
 
 अर्थात् - इस जगत की ईश्वरी  
@@ -14,16 +16,18 @@ title = "०३ पत्न्यां श्रुतयः"
 इससे श्रीभगवान की पत्नी सिद्ध होती है ।
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 अस्येशाना जगतो विष्णुपत्नी (तै.सं.४.४.१२.१४),
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ह्रीश्च ते लक्ष्मीश्च पत्न्यौ (तै.आ.पु.३.१३.६)
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः</summary>
 
@@ -34,9 +38,9 @@ title = "०३ पत्न्यां श्रुतयः"
 ऐसी दो महिषी सिद्ध होती हैं ।
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 ह्रीश्च ते लक्ष्मीश्च पत्न्यौ (तै.आ.पु.३.१३.६)
+</details>
 </details>
 

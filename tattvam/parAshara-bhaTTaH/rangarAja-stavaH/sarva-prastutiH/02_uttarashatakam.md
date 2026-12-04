@@ -3,6 +3,8 @@ title = "०२ उत्तरशतकम्"
 
 +++
 
+<details><summary>सर्वा अवतारिकाः</summary>
+
 <details><summary>शठकोपः (En) - अवतारिका</summary>
 
 [[P1]] श्रीः॥  
@@ -57,6 +59,7 @@ HH the 45th PaTTam Srimat Azhagiya Singar has released a SrI sUkti in Sanskrit o
 श्रीवत्साङ्कसुत: श्रीमान् च्रेयसे मे अस्तु पूयसे ॥  
 SrIparASara bhaTTArya: SrIrangeSa purohita: ।  
 SrivatsAnkasuta: SrImAn Sreyase me astu bhUyase ॥
+</details>
 </details>
 
 <details><summary>विस्तारः (द्रष्टुं नोद्यम्)</summary>
@@ -467,11 +470,11 @@ Additional Notes by Dr. VS: Here, Sri ParASara BhaTTar dismisses the Buddhist's 
 न सदसदुभयं वा नोभयस्माद्बहिर्वा जगदिति न किलैकां कोटिमाटीकते तत् ।  
 इति निरुपधि सर्वंसर्विकातो निषेधन् वरद ! सुगतपाशश्चोरलावं विलाव्यः ॥ ६ ॥
 </details>
-</details>
 
 <details><summary>English - राजारामज-शङ्करः</summary>
 
 The world is not existent; nor is it non-existent; nor is it simultaneously both; nor is it beyond existence and non-existence. It also does not align with any of the (above 4) positions" - Thus, O Varada, he negates everything wholesale. He, Sugata, must be chopped to pieces like a thief.
+</details>
 </details>
 
 
@@ -1592,7 +1595,6 @@ There are also extreme karmAs known as abhicAra to harm or kill one's enemies. W
 इत्यनुग्रहबुद्ध्येति भावः ।  
 सर्वीयस्य सर्वजनहितस्य ते तव **रक्षाकूतनिवेदिनी** = रक्षायां परमतात्पर्यस्य प्रकाशिका श्रुतिरपि त्वदीयनित्यशासनरूपेत्यर्थः ।  
 </details>
-</details>
 
 <details><summary>विश्वास-टिप्पनी</summary>
 
@@ -1602,12 +1604,11 @@ There are also extreme karmAs known as abhicAra to harm or kill one's enemies. W
 इतिहास-रसिकास् स्मरेयुः - चिङ्ग्गिज़्-सम्राट् ख्वारॆज़्म्-मरुरक्षोराष्ट्रोत्पाटने तथैवोवाच।
 </details>
 
-
-
 <details><summary>मूलम्</summary>
 
 आज्ञा ते सनिमित्तनित्यविधयः स्वर्गादिकाम्यद्विधिः सोऽनुज्ञा शठचित्तशास्त्रवशतोपायोऽभिचारश्रुतिः ।  
 सर्वे(र्वा/र्वो) यस्य समस्तशासितुरहो ! श्रीरङ्गसर्व स्व ! ते रक्षाकूतनिवेदिनी श्रुतिरसौ त्वन्नित्यशास्तिस्ततः ॥ २१ ॥
+</details>
 </details>
 
 
@@ -2985,13 +2986,12 @@ The guNams allocated to each of the three vyUha mUrtis (SankarshaNapradyumna-ani
 > you protect the world and teach the Truth.  
 > In this way you divide yourself."
 </details>
-</details>
-
 
 <details><summary>मूलम्</summary>
 
 षाङ्गुण्याद्वासुदेवः पर इति स भवान् मुक्तभोग्यो बलाढ्यात् बोधात् सङ्कर्षणस्त्वं हरति वितनुषे शास्त्रमैश्वर्यवीर्यात् ।  
 प्रद्युम्नस्सर्गधर्मौ नयसि च भगवञ्च्छक्तितेजोऽनिरुद्धः बिभ्राणः पासि तत्वं गमयसि च तथा व्यूह्य रङ्गाधिराज ! ॥ ३९ ॥
+</details>
 </details>
 
 
@@ -6315,7 +6315,6 @@ Thy nature to be the means of salvation (upāya ) for the jīva
 and also the object of attainment.  
 Therefore I seek Thee as my upāya without any thought of my own interests."
 </details>
-</details>
 
 <details><summary>Español</summary>
 
@@ -6330,11 +6329,11 @@ Por lo tanto, te **busco** como mi upāya
 sin **pensar** en mis propios intereses ".
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 उपादत्ते सत्तास्थितिनियमनाद्यैश्चिदचितौ स्वमुद्दिश्य श्रीमानिति वदति वागौपनिषदी ।  
 उपायोपेयत्वे तदिह तव तत्त्वं न तु गुणौ अतस्त्वां श्रीरङ्गेशय ! शरणमव्याजमभजम् ॥ ८७ ॥
+</details>
 </details>
 
 
@@ -7191,8 +7190,6 @@ I uttered the word
 Regarding this as my witness, make me Your burden right now, O Bearer of the burden [of the Universe]  
 [Who dwells] in [Śri]rangam!  
 </details>
-</details>
-
 
 <details><summary>राजगोपालः - English</summary>
 
@@ -7248,11 +7245,11 @@ make me Thy burden or responsibility"
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 तव भरोऽहमकारिषि धार्मिकैश्शरणमित्यपि वाचमुदैरिरम् ।  
 इति ससाक्षिकयन्निदमद्य मां कुरु भरं तव रङ्गधुरन्धर ! ॥ १०२ ॥
+</details>
 </details>
 
 

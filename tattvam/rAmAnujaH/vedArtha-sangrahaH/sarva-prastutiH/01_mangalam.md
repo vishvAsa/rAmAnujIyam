@@ -10,11 +10,12 @@ title = "०१ मङ्गलम्"
 निधये विष्णवे नमः ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>rAghavAchAr</summary>
 
 I offer adoration to Vishnu, the all-pervading Supreme Being, who is the overlord of all  sentient and non-sentient entities, who reposes on the primordial Shesa, who is pure  and infinite and in whom abound blissful perfections. (1) 
 </details>
-
 
 <details><summary>rAjagopAla</summary>
 
@@ -24,7 +25,6 @@ of all
 NOTE :-In this Mangala Sloka, Sri Ramanuja offers his obeisance to his Ishtadevata and, at the same time, implicitly and explicitly states briefly, some of the doctrines of his philosophical system. By stating that all things, sentient and non-sentient, depend upon Vishnu, he refers to what is called Vishnu's Lila vibhuti, namely, this world of ours with all its variety, which exists for His play or sport. By saying that Vishnu reclines on the serpent Sesha, He hints at the region of eternal glory, which is Vishnu's Nitya vibhuti. As against Advaitins who hold that Brahman is with out attributes and differentiating features (Bheda), Ramanuja states that Vishnu, who is Brahman, has attributes which are innumerable and auspicious. By the words Aseshachitachit (all sentient and non-sentient things), the author also hints at the existence of many souls and not a single self or aiman, as Advaitins hold. The word Vastu which aseshachitachit qualifies hints at sentient and non-sentient things being real and not illusory as Sankara maintains. By offering his adoration, it may also be inferred that Ramanuja suggests to us the means of attaining Brahman. Sanskrit critics have laid down a rule that the introductory sloka or mangala sloka should give the gist of the book briefly, or at least hint at it. 
 
 </details>
-
 
 <details><summary>नीलमेघः</summary>
 
@@ -64,10 +64,9 @@ NOTE :-In this Mangala Sloka, Sri Ramanuja offers his obeisance to his Ishtadeva
 इस प्रकार श्रीरामानुज स्वामी जी ने प्रथम श्लोक से इष्टदेवतानमस्काररूप मङ्गलाचरण किया, तथा संक्षेप से स्वपक्ष की स्थापना भी की । इनमें मङ्गलाचरण कण्ठोक्त है, स्वपक्षस्थापन अर्थसिद्ध है ।  
 </details>
 
-
-
 <details><summary>मूलम्</summary>
 
 अशेषचिदचिद्वस्तुशेषिणे शेषशायिने ।  
 निर्मलानन्तकल्याणनिधये विष्णवे नमः ॥
+</details>
 </details>

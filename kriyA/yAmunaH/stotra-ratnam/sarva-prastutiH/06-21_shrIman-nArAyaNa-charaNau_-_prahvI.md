@@ -3,6 +3,8 @@ title = "०६-२१ श्रीमन्-नारायण-चरणौ - �
 +++
 ## परत्व-सौलभ्ये, प्रतिज्ञा
 
+<details><summary>सर्वा अवतारिकाः</summary>
+
 <details><summary>वेङ्कतनाथार्यः - सङ्गतिः</summary>
 
 एवमुपकारकान् प्रणम्य  
@@ -12,6 +14,7 @@ title = "०६-२१ श्रीमन्-नारायण-चरणौ - �
 तत्-प्रसाद-**सन्धुक्षित**+++(→दीप्तौ)+++--  
 तत्-प्रबन्धानुसन्धान-**जनित**--ज्ञान-भक्ति-**परिवाह**-रूपे स्तोत्रे  
 प्राप्य-प्रापक-रूप-प्रतिपाद्य-संग्रह-पूर्वकं प्रवर्तते –
+</details>
 </details>
 
 
@@ -59,8 +62,6 @@ In this context, we may refer to two stanzas, in two other great works. Sri Veda
 
 Sri Narayana Bhattathiri in his 'Narayaneeyam' says in Dasaka 100: "O Lord, Thou ocean of mercy, O Krishna, O Lord of Guruvayur! May Thy feet which are the most charming of your limbs to the lordly sages, and to Thy devotees, the feet which are the tender sprouts of the celestial tree which showers on them their desired objects grant me, seated as they always are in my heart, the prosperity of complete bliss supreme, dispelling all my distress". Sri Yamuna calls the Lord "aravinda vilochana". He says that the eyes have the glow of the red lotus. In the 'Narayaneeyam', Bhattathiri describes the eyes as follows: "May Thy pair of eyes, O Lord, be cast on me, who am helpless - those eyes charming with great lustre and of the shape of the wide petals of a red lotus, of very lovely pupils and cooling the world with their charming glances of mercy....." In the Sundara Kanda, Sita is bemoaning her fate. She suffers pangs of agony that she is not able to see Lord Ramachandra while others are able to see Him and have the good fortune to feast their eyes on His eyes, which are like "blossoming petals".
 </details>
-</details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -74,8 +75,11 @@ Sri Narayana Bhattathiri in his 'Narayaneeyam' says in Dasaka 100: "O Lord, Thou
 
 “स्वाध्यायेनार्चयन्त्येके भवन्तं संयमेन च”, “इति वाग्भिः प्रशस्ताभिरयोनिर्विष्णुरीडितः”, “वाग्यज्ञेनार्चितो देवः प्रीयतां मे जनार्दनः”, “आरिराधयिषुः कृष्णं वाचं जिगदिषामि याम् । तया व्याससमासिन्या प्रीयतां पुरुषोत्तमः”, “एष मे सर्वधर्माणां धर्मोऽधिकतमो मतः । यद्भक्त्या पुण्डरीकाक्षं स्तवैरर्चेन्नरस्सदा” (भार. आनु. १५१.८), “आदरेण यथा स्तौति धनवन्तं धनेच्छया । एवं चेद्विश्वकर्तारं को न मुच्येत बन्धनात्”, “सा जिह्वा या हरि स्तौति” (विष्णुधर्मे – १) इत्यादिषु प्रसिद्धां स्वशक्यां वाचिकीं परिचर्यां करिष्यामीत्याह – स्तोष्यामीति । परमार्थगुणवर्णनेन सेविष्य इति भावः । तथा च द्रमिडभाष्यं “नासता स्तुतिरुपपद्यते”, इति । आहुश्च वरदाचार्याः “कथमसता गुणेन कथितेन नुतिर्भवति” (तत्त्वसारे ३२) इति । मुख्यवृत्त्योपचारवृत्त्या वा कस्यचिद्गुणस्यानभिधाने स्तुतित्वं न स्यादिति भावः । गुण्यवच्छिन्नगुणाभिधानं हि स्तोत्रमाहुर्नीतिविदः । “सर्वेश्वरेश्वरः कृष्णः प्रोच्यते यदि पण्डितैः । तथाऽपि स्वल्पमेवोक्तं भूतार्थे कतमा स्तुतिः ॥” (महाभारते) इत्यादिकं तु गुणारोपणेन वचनं स्तुतिरिति लोकदृष्टप्रकारेणोच्यते । स्तोष्यामीत्यत्र प्रधानभूतस्तुतिफलं सर्वशेषिभूतस्तुत्यगामीति हृदयम् । नः – पूर्वोक्तविद्यासन्तानजातानाम् । यद्वा, सर्वदेशकालवर्तिनां सात्त्विकानाम् । कुलधनम् – आपदर्थं संग्राह्यमयत्नलब्धमनुकूलोपायमित्यर्थः । कुलदैवतम् – अनतिलङ्घनीयमाराध्यमुपायनिर्वर्तकं फलप्रदं फलं च । तत् – उक्तप्रकारपरत्वसौलभ्यपरमावधिभूतम् । पादस्यारविन्दत्वरूपणेन लक्ष्मीकरग्रहणयोग्यत्वकान्तिसौरभ्यसौकुमार्यादिकं व्यज्यते । “पुरुषे पुष्करेक्षणे”, “जितं ते पुण्डरीकाक्ष” (भार. मोक्ष. ३४४.४९), “यश्च देवो मया दृष्टः पुरा पद्मायतेक्षणः” (भार. अर. १९२.५१), “मत्स्यः कमललोचनः”, “महावराहस्स्फुटपद्मलोचनः” (वि. पु. १.४.२६), “रामो राजीवलोचनः” (रामा. बाल. २०.२) इत्यादिषु प्रसिद्धमनुग्रहशीलत्वपूर्णत्वव्यञ्जकमाह – अरविन्दविलोचनस्येति । अरविन्दवत् सौम्यं विलोचनं यस्य स तथोक्तः । मम योगिनां महति कुले जन्म, सदाचार्यस्वीकरणमुपकारकेषु प्रावण्यं, तदभिमतचिकीर्षया वीचीतरङ्गवृत्तिक्रमेण प्रारिप्सितपरमात्मस्तुतौ सङ्कल्पश्च भगवत्कटाक्षविशेषस्य फलमिति भावः । उक्तं च मोक्षधर्मे (३५८-७३) “जायमानं हि पुरुषं यं पश्येन्मधुसूदनः । सात्त्विकस्स तु विज्ञेयः स वै मोक्षार्थचिन्तकः” इति । तदन्यदृष्टिगोचरत्वे च दोष उक्तः “पश्यत्येनं जायमानं ब्रह्मा रुद्रोऽथवा पुनः । रजसा तमसा चास्य मानसं समभिप्लुतम्” (भार. मोक्ष. ३५८.७७) इति । किञ्च स्वप्रेरिते मयि तुष्टूषमाणे तज्जनितप्रीत्यतिशयेन शेषपूरणं कर्तुमरविन्दवच्छैत्यविकासशोभादिमता लोचनेन भूयोऽपि मां कटाक्षयत इति धन्यतामात्वनोऽनुसन्धत्ते । उक्तं हि श्रीविष्णुधर्मोत्तरे रुद्रगीतायां “नाधन्यः केशवं स्तौति नाधन्योऽर्चयति प्रभुम् । नमत्यधन्यो न हरिं नाधन्यो वेत्ति माधवम्”, इति ॥६॥
 </details>
+</details>
 
 ### भगवत्-परत्वम्
+<details><summary>सर्वा अवतारिकाः</summary>
+
 <details><summary>वेङ्कतनाथार्यः - सङ्गतिः</summary>
 
 अथ स्तोत्राभ्युपगम-प्रीतेन तच्-**छ्रवण-कौतुकिना** भगवता  
@@ -83,6 +87,7 @@ Sri Narayana Bhattathiri in his 'Narayaneeyam' says in Dasaka 100: "O Lord, Thou
 स्व-रूप--रूप-गुण-विभूतिषु कार्त्स्न्येन **प्रकाशितासु**  
 सर्वैर् अपि विषयानुरूप-स्तुतेर् **अशक्यतां बुद्ध्वा**  
 निवृत्तोद्योगः तत्-प्रवृत्तम् आत्मानम् **उपालभते** –
+</details>
 </details>
 
 
@@ -128,8 +133,6 @@ What does Yamuna mean by saying that even Brahma and Siva cannot adequaely descr
 
 In Skandha II, Chapter 1 of the Srimad Bhagavatham Sri Suka gives a sermon in reply to a question by Parikshit. He advises Parikshit, who is facing imminent death, to meditate on the cosmic Form of the Lord and goes on to describe the Form. In the description, he explains how the Lord encompasses all gods, Brahma, Siva, Vayu, Indra and others. He concludes, ".....He, is the one and only Lord. He enjoys all objects of the world, through the mental modification of all beings. Worship that Lord, who is Truth and Bliss. Do not cultivate attachment for any other...." Hence, no one can really describe the greatness of this ocean that is the Lord. In Sloka 19 of the Mukunda Mala, Kulasekhara Alwar, expresses much the same view. Says he, ".... Once the Lord has been seen, this planet becomes a speck of dust, all the waters of the oceans become mere droplets, fire a petty spark of little consequence, the winds become just a faint sigh, all space but a minute hole, gods like Brahma and Rudra insignificant manifestaitons and the denizens of the heavens become small insects. Indeed, the magnificence of the Lord transcends all limitations....." These are the reasons why Sri Yamuna says that when Brahma and Siva cannot adequately describe the glory of the Lord, it is foolhardy on his part to venture to do so.
 </details>
-</details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -141,8 +144,11 @@ In Skandha II, Chapter 1 of the Srimad Bhagavatham Sri Suka gives a sermon in re
 
 तत्त्वेनेति ॥ यथावत् स्थिताकारेणेत्यर्थः, कार्त्स्न्येनेति वाऽभिप्रायः । यस्य – त्रिविधपरिच्छेदरहिततया निरवधिकगुणविभूतित्वेन श्रुत्यादिप्रसिद्धस्य । महिमा – अत्र निरुपाधिकसार्वज्ञ्यसर्वनियमनशक्त्यादिरूपः । तस्य दुरवगाहत्वादिना अर्णवत्वोक्तिः । तादृशस्य महिम्नोऽतिक्षुद्रविषयाधिष्ठानांशः शीकराणुत्वेन कल्प्यते । अनन्तेषु गुणेष्वेकैकमात्रं वा । शक्यो न मातुम् – वाचा मनसा च परिच्छेत्तुमशक्य इत्यर्थः । श्रूयते हि – “यतो वाचो निवर्तन्ते अप्राप्य मनसा सह” (तै. आ. ९), “यस्यामतं तस्य मतं मतं यस्य न वेद सः । अविज्ञातं विजानतां विज्ञातमविजानताम्” (केनोपनिषत् २), “त्वमेव त्वां वेत्थ योऽसि सोऽसि”, “यो अस्याध्यक्षः परमे व्योमन् सो अङ्ग वेद यदि वा न वेद” (तै. ब्रा. २.८.९.६) इति । एवं विभूतिद्वयैकदेशोऽपि मातुं न शक्य इत्यवगन्तव्यम् । ननु “ईशानस्सर्वविद्यानाम्” (भारते), “ईश्वराज्ज्ञानमन्विच्छेत्” (मात्स्ये ६७.४१) इत्यादिप्रसिद्धवैभेवस्सर्वज्ञनामा च शर्वः, तस्याप्युपदेष्टा सर्ववेदप्रवर्तनाधिकृतश्च पितामहः, सनन्दनादयोऽपि ब्रह्मभावनान्विता इत्युच्यन्ते; वेदाश्च स्वयं सर्वोपदेष्टारः; तत् कथमेतैर्मातुमशक्यत्वमित्यत्राह – अपि शर्वपितामहाद्यैरिति । लोकोत्तरज्ञानैरपीत्यपिशब्दाभिप्रायः । अत्र कालत्रयवर्तिभिरपीति भाव्यम्; तथा चामनन्ति बह्वृचाः – “न ते विष्णो! जायमानो न जातो देव! महिम्नः परमन्तमाप” (ऋक् ७.९९.२) इति । उक्तं चोत्तररामायणे ब्रह्मणा – (रामा. उत्त. ९ सर्गे) “त्वं हि लोकगतिर्देव! न त्वां केचन जानते । ऋते मायां विशालाक्षीं तव पूर्वपरिग्रहाम्” इति । मोक्षधर्मे च भृगुभरद्वाजसंवादे – (भार. मोक्ष.) “प्रजापतिं च रुद्रं चाप्यहमेव सृजामि वै । तौ च मां न विजानीतो मम मायाप्रमोहितौ” इति । ब्रह्मरुद्रसंवादे च – (भार. मोक्ष. ३६१.७) “न स शक्यस्त्वया द्रष्टुं मयाऽन्यैर्वाऽपि सत्तम! । सगुणो निर्गुणो विश्वो ज्ञानदृश्यो ह्यसौ स्मृतः ॥ तवान्तरात्मा मम च ये चान्ये देहिसंज्ञिताः । सर्वेषां साक्षिभूतोऽसौ न ग्राह्यः केनचित्क्वचित्” इति । श्रीविष्णुधर्मे “न यस्य रूपं न बलप्रभावौ न च स्वभावः परमस्य पुंसः । विज्ञायते शर्वपितामहाद्यैस्तं वासुदेवं प्रणमाम्यचिन्त्यम्” इति । वैष्णवे च पुराणे (१.९.५९) – “यन्नायं भगवान् ब्रह्मा जानाति परमं पदम् । तन्नताः स्म जगद्धाम तव सर्वगताच्युत! ॥ यं न देवा न मुनयो न चाहं न च शङ्करः । जानन्ति परमेशस्य तद्विष्णोः परमं पदम् ॥” इति । श्रीवाराहे स्वयं चाह – “यदेतत् परमं ब्रह्म वेदवादेषु पठ्यते । स देवः पुण्डरीकाक्षः स्वयं नारायणः परः ॥ अद्यापि मां न जानन्ति रुद्रेन्द्राः सपितामहाः” इति । भगवद्गीतासु (७.२५) च “नाहं प्रकाशः सर्वस्य योगमायासमावृतः । मूढोऽयं नाभिजानाति लोको मामजमव्ययम्” इति । “मां तु वेद न कश्चन” (गीता ७.२६) इति च । अत्र महिमार्णवशीकराणुर्मातुं न शक्य इत्युक्त्वा महिमस्तुतिमिति वचनात् स्वस्य चापलभूम्ना कार्त्स्न्येन महिमस्तुतावुद्योगः सूच्यते । तदीयमहिमस्तुतिं – तदसाधारणस्य महिम्नः प्रकर्षकथनमित्यर्थः । तदीयस्य – स्तोतव्यतया प्रस्तुतस्य पादारविन्दस्य माहात्म्यवर्णनमिति वा । उद्यताय – उद्युक्ताय । मह्यं – महायोगिभिस्सर्वैरप्यशक्ये प्रवृत्ताय स्वस्मै । नम इति पूजालिङ्गमेवात्र च्छेकोक्त्या निन्दार्थम् । साहसिकाः प्रायो नन्तव्या इति चोपालम्भः । नमोऽस्त्विति सामान्योक्त्या सर्वैः क्रियमाणं नमो मह्यमेवास्तु किमन्येन “नन्तव्यः परमश्शेषी” (अहिर्बुध्न्यसंहिता ५२.७) इत्युक्तेन सर्वेश्वरेणेति व्यज्यते । कवये – क्रान्तदर्शिने, अपरिच्छेद्येऽपि परिच्छेदं पश्यते, अंशतोऽपि स्तोतुमशक्ये सर्वप्रकारवर्णनकौतुकिने सर्वेषां विडम्बनरसावहायेति भावः । अनन्ते भगवति स्ववाचा परिमितत्वावद्यमुद्घाटयन्नहं सर्वैरात्मनः परिहसनीयतां न जानामीत्यभिप्रायेणाह – निरपत्रपायेति ॥ ७ ॥
 </details>
+</details>
 
 ### सौलभ्यम्
+<details><summary>सर्वा अवतारिकाः</summary>
+
 <details><summary>वेङ्कतनाथार्यः - सङ्गतिः</summary>
 
 अथ पार्थ-नयाद् भूयः  
@@ -158,6 +164,7 @@ In Skandha II, Chapter 1 of the Srimad Bhagavatham Sri Suka gives a sermon in re
 **प्रतिसमाहितः**  
 स्तोत्रे “यावानर्थः” (गीता २.४६) इति न्यायात्  
 स्वस्योचित-प्रवृत्तितया **स्वोपालम्भ-निवृत्तिं** सिद्धान्तयति –
+</details>
 </details>
 
 
@@ -201,8 +208,6 @@ In the previous sloka, Sri Yamuna had deprecatingly referred to his limitations 
 
 15 In the Gita, the Lord explains to Arjuna how He is present in every thing in the Universe. When Arjuna requests that he would like to see the Form, the Lord says (Chapter 11) "...Behold My forms, O Arjuna, hundreds upon thousands, manifold, divine, varied in hue and shape. Behold the Adityas, the Vasus, the Rudras, the two Asvins and the Maruts. Behold Arjuna, many marvels not seen before. Behold here, O Arjuna, the whole Universe with its mobile and immobile things centered in My body and whatever else you desire to see...." What does Arjuna see? He saw the Lord ".........with innumerable mouths and eyes, many marvellous aspects, many divine ornaments and many divine weapons. Wearing celestial garlands and raiments, anointed with divine perfumes, full of all wonders, resplendent, boundless and facing all directions. If a thousand suns were to rise at once in the sky, the resplendent splendour may perhaps be like that one". "Arjuna behold the whole Universe with its manifold divisions gathered together in one spot, within the body of the God of gods....." It is no wonder that Alavandar feels that he cannot adequately describe that glory. But would even Brahma not be able to do so? In Skanda VIII chapter 6 of the Srimad Bhagavatham, at the combined instance of the devas who had been worsted by the asuras, Brahma hymns the Supreme Lord. Says he "....May Thou be pleased to fulfil the object with which we, with all the protective deities of the quarters have sought shelter at Thy lotus feet. Where is the need to represent that object further to Thee, who dwellest both within and without all beings and therefore knows the innermost thoughts of all? We, including Siva, the devas and myself are maintaining a separate existence from Thee, as sparks from fire. What power of understanding have we, limited beings before the Lord". How can he adequately describe the glory of the Lord? Obviously, if Brahma cannot adequately describe, the Vedas cannot do so either. There is a verse in the Mukundamala (Sloka 25) wherein Kulasekhara Alwar, refers contemptuously to the inability of the Vedas to help a devotee, in contradistinction to the devotion to the feet of the Lord. Says the Alwar, "All glories to Lord Narayana. Without remembrance of His Lotus feet, recita3 tion of scriptures is a cry in wilderness, regular observance of the vows in the Vedas is only a way to lose weight, the discharge of prescribed pious duties amounts to mere pouring of oblations onto the ashes and bathing at holy places is no better than an elephant's bath...." Such is the power of the devotion to the feet of the Lord. Alavandar speaks about the futility of describing such greatness.
 </details>
-</details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -214,14 +219,18 @@ In the previous sloka, Sri Yamuna had deprecatingly referred to his limitations 
 
 यद्वेति ॥ अशक्तोऽपि स्तौमीत्यन्वयः । अज्ञत्वमप्यत्रान्तर्नीतम् । यथावद्वक्तुं ज्ञातुं चाशक्त इति चोपस्कार्यम्, श्रमावधि यथामतीत्युभयोपादानात् । श्रमोक्तिरसामर्थ्यसूचनार्था, तेन चानुकम्पनीयोऽहमिति व्यज्यते । यथाऽऽह कालियः – “सोऽहं ते देवदेवेश! नार्चनादौ स्तुतौ न च । सामर्थ्यवान् कृपामात्रमनोवृत्तिः प्रसीद मे ॥” (वि. पु. ५.७.७०) इति । यथामतीति मतिक्षयसूचनाय । यथोच्यते – “इषुक्षयान्निवर्तन्ते नान्तरिक्षक्षितिक्षयात् । मतिक्षयान्निवर्तन्ते न गोविन्दगुणक्षयात्” इति । यथामतिवचनं च महाभारते प्रोक्तम् – “यथाज्ञानं तु वक्ष्यामि पुरुषं तं सनातनम् । तस्यैकस्य महत्त्वं हि स चैकः पुरुषस्स्मृतः ॥ महापुरुषशब्दं स बिभर्त्येकः सनातनः” इति । वाशब्दः प्रतिपन्ने स्तुतिशक्तिक्षयात्, स्तुतिशक्तावपि स्तोतव्यविषयज्ञानमान्द्याद्वा निवृत्तिसंभवं व्यनक्ति । अत्र स्तौमीति वर्तमाननिर्देशः स्तुतेर्वर्तमानसामीप्यपरः । अस्यापि वाक्यस्य स्तुत्यात्मकत्वं वा सूचयति । एवमेव – श्रमावधीत्याद्युक्तप्रकारेणेत्यर्थः । एवकारेण निश्शेषस्तुतेरसंभवः स्थिरीक्रियते । अन्यथा परमात्मनः स्तुतिरेव न स्यात्, ततस्तद्विधानम्, “स्तव्यः स्तवप्रियः स्तोत्रं स्तुतिः (सहस्रनामाध्याये) इति तन्नामानि च निरर्थकानि भवेयुरिति भावः । खलुशब्दः श्रुत्यादिप्रसिद्धिं द्योतयति । तेऽपि – लोकोत्तरज्ञानशक्तिमन्तोऽपीत्यर्थः । सदा स्तुवन्तः – स्वरूपनित्यतया वेदानां सदा स्तोतृत्वं युक्तम्, तथा “तद्विप्रासो विपन्यवः” (ऋग्वेदे १.२२.२१) इत्याद्याम्नातानां नित्यसूरीणां च स्यात्, चतुर्मुखादीनां तु प्रवाहनित्यतया यावदधिकारं यथाकालमविच्छिन्नं स्तोतृत्वम् । एवं सर्वेषु कल्पेष्वति विवक्षितम् । वेदशब्देनास्मदाद्यतीन्द्रियपुरुषार्थतदुपायवेदकत्वं व्यज्यते । चतुर्मुखमुखाः – चतुर्मुखप्रधाना विबुधश्रेष्ठाः । स्वमुखैः वेदचतुष्टयप्रवर्तकत्वख्यापनाय चतुर्मुखशब्दः । सर्वैरपि यथावत् स्तोतुमशक्यत्वं च भारतोक्तं – (कर्णपर्वणि ९१.१७) “वर्षायुतैर्यस्य गुणा न शक्या वक्तुं समेतैरपि सर्वदेवैः । महात्मनश्शङ्खचक्रासिपाणेर्जिष्णोर्विष्णोर्वसुदेवात्मजस्य ॥” इति । श्रीविष्णुधर्मे च “सत्त्वादयो न सन्तीशे यत्र च प्राकृता गुणाः । न हि तस्य गुणास्सर्वे सर्वैर्मुनिगणैरपि ॥ वक्तुं शक्या वियुक्तस्य सत्त्वाद्यैरखिलैर्गुणैः ॥” इति । श्रीवैष्ववे च पुराणे (५.७.४९) कालियदाराः “न समर्थाः सुराः स्तोतुं यमनन्तमजं विभुम् । स्वरूपवर्णनं तस्य कथं योषित् करिष्यति ॥ स्त्रियोऽनुकम्प्याः साधूनां मूढा दीनाश्च जन्तवः । यतस्ततोऽस्य दीनस्य क्षम्यतां वदतां वर ॥” इति । वाराहे (७३.३५) च रुद्रगीतासु सप्तमाध्याये “चतुर्मुखायुर्यदि कोटिवक्रो भवेन्नरः क्वापि विशुद्धचेताः । स ते गुणानानयुतैकमंशं वदेन्न वा देववर! प्रसीद ॥” इति । नन्वस्य विषयस्य यथावद्वक्तुमशक्यत्वेऽपि चतुर्मुखादीनां च तव च तारतम्यमस्तीत्यत्र स्वाभिप्रेतमर्थमर्थान्तरन्यासेन द्रढयति महार्णवान्तरिति । अत्यगाधेऽस्मिन् कुलाचलस्याप्यमग्नांशो न स्यादिति भावः । अणुकुलाचलयोश्च मिथः परिमाणगुरुत्ववैषम्येऽपि मज्जनेनादृश्यत्वमविशिष्टमित्यभिप्रायेण को मज्जतोर्विशेष इत्युक्तम् ॥ ८ ॥
 </details>
+</details>
 
 ### श्रवण-प्रार्थना
+
+<details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>वेङ्कतनाथार्यः - सङ्गतिः</summary>
 
 न केवलम् अविशेषः स्तोतृषु,  
 दैन्यातिशयेन शीघ्रं त्वद्-अनुकम्पा-फल-लाभान् ममैवाधिकारः **प्रकृष्यत**  
 इत्य् अभिप्रायेणाह –
+</details>
 </details>
 
 
@@ -265,8 +274,6 @@ O Lord, who confers grace, I deserve Your Grace, not because of the excellence o
 
 A person earns Grace either because of his innate merit or because his condition warrants qualities of pity (mercy). In the previous sloka, Alavandar had said that neither Brahma and others, nor he were in a position to describe the glory and greatness of the Lord, as both were not capable of doing justice to such an effort (except that one may be a mountain and the other an atom). In this sloka, Alavandar highlights another aspect. He says that it may come naturally to Brahma and others to extol the Lord, but he is dull and therefore cannot extol the Lord in a natural, easy flowing manner. He has to do it with strain. He says that his condition is pitiable and therefore there is justification for the Lord to confer grace on him. Alavandar says that it is because of the kindness of the Lord that he is emboldened to write the hymn. How does Alavandar infer that the Lord is kind? He refers to the  Lord as "abja netra" or the Lord whose eyes are like the red lotus. The red lotus is a gentle (tender) flower. The eyes of the Lord are also therefore soft, tender and kind. The glance he directs towards Alavandar has to be necessarily gentle and kind. We must contrast the use of 'abja netra" with the word used in sloka 6 "aravinda vilochanasya".
 </details>
-</details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -288,6 +295,9 @@ A person earns Grace either because of his innate merit or because his condition
 
 **श्रमस्तु सुलभः न तु शक्त्य्-अतिशय-प्रसङ्गः** इति वाऽभिप्रेतम् । मन्दबुद्धेः – अल्पज्ञत्वादित्यर्थः । इतिशब्दो हेत्वर्थः, उद्यमप्रकारपरो वा । अयमुद्यमः “स्तोष्यामि”, “स्तौमि” इति श्लोकद्वयोक्तस्तोत्रोपक्रमः । मम च – ममैवेत्यर्थः । अविरुद्धोऽप्यत्र समुच्चयार्थो मन्दः । ममेति कथितपदावृत्तिर्न; हिरण्यगर्भादेरित्यतिशयितविधेयतात्पर्यादलङ्कार एव । त्वत्कटाक्षात्खल्वहं तुष्टूषुदशां तत्राधिकारातिशयं च प्राप्तः, एवमनुग्रहातिशयव्यञ्जकेनावलोकनदानेन भूयोऽपि मां पालय; येन स्तुतिरियमविघ्ना निष्पद्येतेत्यभिप्रायेणाह – अब्जनेत्रेति ॥ ९ ॥
 </details>
+</details>
+
+<details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>वेङ्कतनाथार्यः - सङ्गतिः</summary>
 
@@ -296,6 +306,7 @@ A person earns Grace either because of his innate merit or because his condition
 
 इति कटाक्षयन्तं भगवन्तं प्रति  
 प्राचीन-प्रभूतोपकार-प्रख्यापनेनाद्यतनानुग्रहस्यानाश्चर्यतामाह –
+</details>
 </details>
 
 
@@ -343,8 +354,6 @@ In the previous sloka, Alavandar had justified his attempt to hymn the Lord. He 
 
 It is due to the Grace of the Lord that creation takes place. He shows His Grace further on those who deserve to be created. If His Grace were not to be there, these worlds would not be there ("tatah amooni bhuvanaani bhavitum eva na alam"). It is because of his Grace, that these worlds have evolved. Alavandar develops the theme further. He says that as one who is naturally interested in the welfare of His subjects irrespective of whether they involve His Grace or not, it is not strange that the Lord should have special love for those who seek the refuge of His feet. Alavandar is thereby stating that just as the Lord had shown His Grace even on the other creations, there was nothing surprising in His showering compassion on him, because of which Alavandar is now readying himself to write the Stotra.
 </details>
-</details>
-
 
 <details><summary>वेङ्कटनाथार्यः</summary>
 
@@ -362,8 +371,11 @@ It is due to the Grace of the Lord that creation takes place. He shows His Grace
 
 अवेक्षणमिह “तदैक्षत” (छा. उ. ६.२.३) “सोऽकामयत” (तै. उ. १.६.२) इत्यादिषूक्तः, “ईक्षतेर्नाशब्दम्” (ब्र. सू. १.१.५), “गौणश्चेन्नाऽऽत्मशब्दात्” (ब्र. सू. १.१.६) इत्यादिसूत्रस्थापितः सानुग्रहः सङ्कल्पः । ततः – त्वदवेक्षणरूपहेत्वभावादित्यर्थः । भुवनानीति कृत्स्नकार्यपरम् । अमूनीति तत्तत्प्रमाणसिद्धभोक्तृभोग्यरूपकार्यजातानाम् अन्याशक्यकरणवैचित्र्याभिप्रायम्; “यतो वा इमानि भूतानि” (तै. भृ. १), “जन्माद्यस्य यतः” (ब्र. सू. १.१.२) इति श्रुतिसूत्रयोरिदंशब्दवत् । नालं – न समर्थानि, कारणाभावे कथं कार्यं स्यादिति भावः । प्रभो – स्वाधीनत्रिविधचेतनाचेतनस्वरूपस्थितिप्रवृत्तिभेद! । भवितुम् – उत्पत्तुं सत्तायोगितया स्थातुं च । एवकारो भवनस्य परसङ्कल्पनैरपेक्ष्यशङ्कां वारयन् प्रवृत्त्यनर्हत्वे कैमुत्यमुद्धाटयति । एवमलब्धसत्ताकानां सत्तापूर्विका प्रवृत्तिश्च त्वदीक्षणमन्तरेण न स्यादित्याह – कुतः प्रवृत्तिरिति । श्रूयते हि, “को ह्येवान्यात् कः प्राण्यात् । यदेष आकाश आनन्दो न स्यात्” (तै. ३.१.२७) इति । अन्तर्यामिब्राह्मणादिकं सर्वमिहानुसन्धेयम् । उक्तं च स्वयमेव मोक्षधर्मे (३५९.५६) “यत्किंचिद्वर्तते लोके सर्वं तन्मद्विचेष्टितम् । अन्यो ह्यन्यच्चिन्तयति स्वच्छन्दं विदधाम्यहम्” इति । अत्र च परमकारणविषये विकल्पसमुच्चयान्यतरबाधाद्यसंभवात् गतिसामान्यन्यायेन कारणवाक्यानि सर्वाणि त्वय्येककण्ठानीति व्यतिरेकोक्त्या सूच्यते । कारणत्वोक्त्यैव “यो ब्रह्माणम्” (श्वे. उ. ६.१८) इत्यादिश्वेताश्वतरमन्त्रोक्तं शरण्यत्वमप्याकृष्टम् । एवम् – भोगमोक्षार्थप्रवृत्त्यौपयिककरणकलेबरदानादिप्रकारेणेत्यर्थः । “स एकाकी न रमेत” (महोपनिषत् १) इत्यनेनाभिप्रेतं विश्वसृष्ट्युपयुक्तं दयमानमनस्त्वं सूचयति – निसर्गसुहृदीति । सर्वसामान्यतः पूर्वोपकारप्रत्पुपकारनिरपेक्षहितैषिणीत्यर्थः । सुहृत्त्वस्य नैसर्गिकत्वं “स्वाभाविकी ज्ञानबलक्रिया च” (श्वे. उ. ६.८) इत्यत्र रक्षणक्रियाया अपि स्वाभाविकत्वोक्त्याऽर्थसिद्धम् । अत्र प्रभुशब्देन सुहृच्छब्देन च “सर्वस्य प्रभुमीशानं सर्वस्य शरणं सुहृत्” (श्वे. उ. ३.१७) इति श्वेताश्वतरवाक्यं सूचितम् । त्वयि – न हि त्वदन्यः कश्चिदेवं प्रमाणसिद्ध इति भावः । सर्वजन्तोरित्येतत् काकाक्षिन्यायात् परत्राप्यन्वेति । “पतिं विश्वस्यात्मेश्वरम्” (तै. उ. २.११.३), “स कारणं करणाधिपाधिपः (श्वे. उ. ६.९), “प्रधानक्षेत्रज्ञपतिर्गुणेशः” (श्वे. उ. ६.१६), “पतिं पतीनां परमं परस्तात्” (श्वे. उ. ६.७), “एष भूतपतिरेष भूतपालः” (कौषीतकी ३.९) इत्यादिषु प्रसिद्धं हि सर्वस्वामित्वम् । एतच्च सर्वेषां स्वार्थोपकारकत्वे सर्वस्य च तदिष्टविनियोगार्हत्वे च हेतुः । न चित्रं – नाद्भुतम् । इदम् – स्तुतिवैगुण्यानादरेण स्तोतरि मयि प्रीतिरूपमित्यर्थः । स एष वात्सल्याख्यो गुणः सर्वाविशेषेण कठवल्ल्यामुक्तः – “अङ्गुष्ठमात्रः पुरुषो मध्य आत्मनि तिष्ठति । ईशानो भूतभव्यस्य न ततो विजुगुप्सते (२.४.१२) इति । उपबृंहितं च “रिपूणामपि वत्सलः” (रामा. यु. ५०.५६) इति । इदमाश्रितवत्सलत्वं न चित्रम् – संप्रतीह स्तोत्रे प्रेरयतस्तव मन्मुखोदितस्तुतिश्रवणेन जगद्व्यापारविहारः सफलः संपद्यत इति भावः । अत्र स्तुतिवैमुख्यनिवर्तनादिलब्धविजयसन्तोषभगवदुक्तिप्रत्युक्तिरूपताऽप्याचार्योक्ता । तथा हि वेत्थ – यथा मम त्वयि वात्सल्यं, यथा च मुग्धभाषिते पित्रोरिव मे भवन्मुखागतस्तुतिवचनश्रवणकौतूहलमिति वदन्तं प्रत्याह – नावेक्षस इति ॥ १० ॥
 </details>
+</details>
 
 ## महत्त्वम्
+<details><summary>सर्वा अवतारिकाः</summary>
+
 <details><summary>वेङ्कतनाथार्यः - सङ्गतिः</summary>
 
 ननु “हिरण्यगर्भः समवर्तताग्रे” (हिरण्यगर्भसूक्तम्),   
@@ -379,6 +391,7 @@ It is due to the Grace of the Lord that creation takes place. He shows His Grace
 इति सर्वजगत्कारणत्वं प्रतीयते ।  
 तदेतत् कथं परब्रह्मलक्षणम्?  
 कथं च तद्योगात् परमपुरुषस्य सर्वस्वामित्वादि? तत्राह –
+</details>
 </details>
 
 
@@ -419,8 +432,6 @@ The Vedas proclaim that first was the Parama Purusha (Narayana). He created Brah
 "Satamakhah" or the one who performed one hundred yajnas is Indra. Alavandar says that Brahma, Siva and Indra are just drops ("viprushah") in the ocean of the greatness of the Lord. In this connection, the earlier comments in respect of Sloka 8 may please be seen. In the presence of the Lord, Brahma, Siva, Indra and others are mere specks. We may also recall the episode of Ajamila, recounted in the Srimad Bhagavatham. Ajamila had led a licentious life. When he was about to die, out of fear, he called the name of his youngest son, Narayana. The attendants of Yama  came there to take him to the abode of Yama. At the same time, the attendants of Lord Narayana came there and after thwarting the attempts of Lord Yama, they took him away (as Ajamila, just before dying had called the name of the Supreme Lord, albeit accidentally). The attendants of Yama were puzzled and went back to their master as to why the directions of Yama could not be implemented. Lord Yama replied"....Different from me, there is an overlord for this world, with its moving and unmoving beings. In Him, all this world is spread, as a piece of cloth is spread on the warp and woof. From a particle of Him are born Brahma and Maheshvara who create, and dissolve the universe. The whole is held by Him as an ox by its nose-string...... The devotees of the Lord are protected from all fears, including that from myself, the God of Death..." Alavandar therefore says that Brahma, Siva and other muktas are but a drop in the ocean of His greatness.
 
 </details>
-</details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -481,6 +492,7 @@ The Vedas proclaim that first was the Parama Purusha (Narayana). He created Brah
 
 तम् इमम् अर्थम् अनन्यथा-सिद्धेन लक्ष्मीपतित्वलिङ्गेन द्रढयति –
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -526,8 +538,6 @@ Because the Lord is the repository of "sattva" qualities, he has a benign eye on
 While commenting on Sloka 7, we had referred to the Srimad Bhagavad Gita. The Lord encompasses all - the universe and all the gods. Alavandar now puts the idea in a different manner. He says that the universe which consists of cit and acit is but one infinitesimal part of the Lord's infinitely vast splendour.
 
 </details>
-</details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -573,6 +583,9 @@ While commenting on Sloka 7, we had referred to the Srimad Bhagavad Gita. The Lo
 
 पुरुषसूक्तेऽपि “पुरुष एवेदं सर्वम्” इत्यादिभिरपरिच्छिन्नत्वं सिद्धम् । तत्रतत्र परिच्छिन्नत्वोक्तीनां तु “अर्भकौकस्त्वात् तद्व्यपदेशाच्च नेति चेन्न, निचाय्यत्वादेवं व्योमवच्च” (ब्र. सू. १.२.७), “अभिव्यक्तेरित्याश्मरथ्यः” (ब्र. सू. १.२.३०), “अल्पश्रुतेरिति चेत्तदुक्तम्” (ब्र. सू. १.३.२०), “हृद्यपेक्षया तु मनुष्याधिकारत्वात्” (ब्र. सू. १.३.२४), “बुद्ध्यर्थः पादवत्” (ब्र. सू. ३.२.३२), “अनेन सर्वगतत्वम् आयामशब्दादिभ्यः” (ब्र. सू. १.२.७) इत्यादिभिः सूत्रैस्तदुपाध्यवच्छेदनिबन्धनत्वं महापुरुषस्यैव सर्वव्यापित्वं च स्थापितम् । अत्र अयुतायुतेत्याद्यंशकॢप्तिरसंख्यातब्रह्माण्डतदावरणादिमहत्तरविभूत्याश्रयप्रदेशातिरिक्तविभूत्यन्तराश्रयापरिमितस्वरूपवैभवसूचनार्था । एतेन प्रतिब्रह्माण्डं ब्रह्मरुद्रादीनामितरेतरानभिज्ञत्वादिकमपि सूच्यते । कस्येत्यादिना महिमैकदेशाधिष्ठेयत्वं वा विवक्षितम् । “विष्टभ्याहमिदं कृत्स्नमेकांशेन स्थितो जगत्” (गीता. १०.४२) इत्यत्राभाष्यत – “मम महिम्नोऽयुतायुतांशेन विष्टभ्याहमवस्थितः” इति । तत्रैव “यस्यायुतायुतांशांशे” (वि. पु. १.९.५३) इत्यादिकमुदाहृतम् । विश्वं – कृत्स्नं कार्यजातम् । चिदचित्प्रविभागः चेतनाचेतनयोः प्रकृष्टं वैषम्यम् । तस्य विचित्रत्वमाश्चर्यत्वमवान्तरविशेषो वा । देवमनुष्यादिरूपभेदेन तत्तदनुगुणज्ञानसुखादिभेदैश्च चेतनप्रविभागः । अचेतनप्रविभागस्तु भूतेन्द्रियादिरूपेण, भोग्यभोगोपकरणादिरूपेण च । स च निर्बाधैः प्रत्यक्षानुमानागमैर्यथासंभवं प्रत्येतव्यः । एवं प्रविभागेन वृत्तं – व्यवस्थितस्वरूपस्थितिव्यापारवत्तया निष्पन्नमित्यर्थः ॥ १२ ॥
 </details>
+</details>
+
+<details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>वेङ्कतनाथार्यः - सङ्गतिः</summary>
 
@@ -584,6 +597,7 @@ While commenting on Sloka 7, we had referred to the Srimad Bhagavad Gita. The Lo
 पुरुषोत्तम एव पर इति **निश्चेतुं न** शक्यम्  
 
 इत्य्-अत्र प्रबलतमोपबृंहण-प्रसिद्धैः परावर-विवेक-लिङ्गभूतैर् उदन्तैर् **उत्तरम् आह** –
+</details>
 </details>
 
 
@@ -627,8 +641,6 @@ Alavandar next refers to "daityapida" - the difficulties created by the daityas 
 
 In the last line of the Sloka, Alavandar says that Siva was. rendered holy by carrying on his head, water issued from the Lord's feet (sva sirodhritena kasya padodakena sa sivah"). The reference is to the river Ganga. The Vishnu Purana tells us (Part II Section IX) that Ganga issues from the toenail of the big toe of Vishnu's left foot. She removes all sins. Ganga then surrounds the moon, who is increased in lustre by her contact. She then falls on the Mount Sumeru and then flows in different directions as Alakananada, Sita, Chakshu and Bhadra. Alakananda, which flows southwards, is borne on the head by Mahadeva, for more than a hundred years. She then issues from the braided locks of Sambhu. It is to this, Sri Yamuna makes a reference to explain the supremacy of the Lord.
 </details>
-</details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -656,6 +668,9 @@ In the last line of the Sloka, Alavandar says that Siva was. rendered holy by ca
 
 अथ रुद्रस्यानीश्वरत्वे हेत्वन्तरमाह – कस्य पादोदकेन स शिव इति । अत्र द्वन्द्वसमासस्थस्यापि पशुपतिमात्रस्य गङ्गाधारणसामर्थ्यात् बुद्ध्या निष्कृष्य स इति परामर्शः । यद्वा, स इति शिवसमाख्याप्रसिद्धिपरम् । तथा चोक्तं श्रीभागवते – “सञ्चिन्तयेद्भगवतश्चरणारविन्दम्” इति प्रक्रम्य, “यच्छौचनिस्सृतसरित्प्रवरोदकेन तीर्थेन मूर्ध्नि विधृतेन शिवश्शिवोऽभूत्” इति । उद्योगपर्वणि चैतदभिप्रायेण प्रोक्तम् – “अत्र गङ्गां महादेवः पतन्तीं गगनाच्च्युताम् । प्रगृह्य प्रददौ लोके मानुषे ब्रह्मवित्तमः ॥” इति । स्पष्टं चैतदीश्वरसंहितायामाराधकेन ब्रह्मणैवोक्तं – “द्रवीभूतस्तदा धर्मो हरिभक्त्या महामुने । गृहीत्वा धर्मपानीयं पदं नाथस्य तुष्टये ॥ क्षालितं परया भक्त्या पाद्यार्घ्यादिभिरर्चितम् । तदम्बु परया भक्त्या दधार शिरसा हरः ॥ पावनार्थं जटामध्ये योग्योऽस्मीत्यवधारणात् । वर्षायुतान्यथ बहून्न मुमोच तथा हरः ॥” इति । यद्येवं गङ्गा पशुपतेरपि पावनी, तर्हि “भवाङ्गपतितं तोयं पवित्रमिति पस्पृशुः ।” (रामा. बाल. ४३.२७) इत्येतत्कथम्? इत्यम्; अत्र हि स्वतः पवित्रत्वस्य स्प्रष्टव्यताहेतुत्वमुच्यते, अश्रुतमनाकाङ्क्षितं चान्यसंसर्गस्य तत्पवित्रताहेतुत्वं कल्पयितुमयुक्तम्; कल्प्यमानेऽपि ज्ञापकहेतुत्वमात्रं कामं कल्प्यताम् । भवेन शिरसा धृतत्वात्पवित्रमिति ज्ञात्वा पस्पृशुरित्यर्थः । सामान्योक्त्या च भवस्यान्येषां च पवित्रत्वमभिप्रेतम् । अत एव “हरस्य गात्रसंसर्शात् पवित्रत्वमुपागता ।” (रामा.) इत्यत्रापि हरस्य शुद्धिप्रदत्वमुपागतेति बोद्धव्यम् ॥ १३ ॥
 </details>
+</details>
+
+<details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>वेङ्कतनाथार्यः - सङ्गतिः</summary>
 
@@ -664,6 +679,7 @@ In the last line of the Sloka, Alavandar says that Siva was. rendered holy by ca
 भगवत एव सर्वेश्वरत्वं च **दृढीकृतम्** ।  
 अथ तयोस् तद्-अन्येषां चानीश्वरतया संमतानाम् अविशेषेण पारतन्त्र्य-सृज्यत्व-संहार्यत्वादि-प्रदर्शकैस् तामसादि-पुराणेष्व् अपि  
 प्रसिद्धतया सर्व-लौकिक-परीक्षक-संमतैर् अशक्यापह्नवैर् आश्चर्य-चेष्टितैः परावर-तत्त्व-विवेकं **प्रतिष्ठापयति** –
+</details>
 </details>
 
 
@@ -707,8 +723,6 @@ In the third line of this sloka appears the word "krantva". We have translated i
 
 Alavandar concludes that one can have no doubt ("sakyasankah") that any one else has the Supreme Lordship ("paravan") or Rulership of this world.
 </details>
-</details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -730,6 +744,9 @@ Alavandar concludes that one can have no doubt ("sakyasankah") that any one else
 
 अथैवमेव परावरत्वविभाजकत्रिविक्रमव्यापारमाह – क्रान्त्वेति । अनेन (विष्णुसूक्ते १) “यस्योरुषु त्रिषु विक्रमणेषु । अधिक्षियन्ति भुवनानि विश्वा ।” इत्यादिप्रतिपादितं विग्रहमहत्त्वादिकं चतुर्मुखस्य तत्पदाराधकत्वं च सूच्यते । तदा ब्रह्मादिसर्वदेवतानां मनुष्यादिवत् स्तोतृत्वं चोक्तं – “सङ्घैः सुराणां दिवि भूतलस्थैः” (विष्णुधर्मे माङ्गल्यस्तवे) इत्यादिना । अथवा क्रान्त्वेत्यनेन सर्वेषामन्तर्बहिश्चावस्थाय यथार्हं तत्तत्कार्यार्थमाक्रमणं विवक्षितम् । अन्तर्यामिब्राह्मणे हि (बृ. उ. ५.७) – “यः पृथिवीमन्तरो यमयति”, “य आत्मानमन्तरो यमयति” (बृ. उ. ५.७.२६) इत्यादिभिः सर्वतत्त्वाधिष्ठातृत्वमुक्तम् । सुबालोपनिषदि (७.१) च – “यः पृथिवीमन्तरे सञ्चरन्” इत्यादिभिस्स एवार्थ उक्तः; अन्ते च विशेषितम् “एष सर्वभूतान्तरात्माऽपहतपाप्मा दिव्यो देव एको नारायणः” इति । अन्यमपि निगरणादिकर्मीमूतब्रह्मरुद्राद्यशक्यमाश्चर्यव्यापारमाह – निगीर्य पुनरुद्गिरति त्वदन्यः क इति । यथोक्तं श्रीसात्त्वते – “त्यजन्तमाहरन्तं च श्वासोच्छ्वासद्वयेन च । आब्रह्मभवनं सर्वं कर्मप्राधानिकं हि यत् ॥” इति । उद्गिरतीति वर्तमाननिर्देशः क्वचित्क्वचित्कल्पे तथा प्रवृत्तिप्रवाहज्ञापनार्थः । तस्य यथापूर्वत्वद्योतनाय पुनश्शब्दः । एवं संहार्यत्वसंहर्तृत्वरक्ष्यत्वरक्षकत्वजन्यत्वजनकत्वाधिष्ठेयत्वाधिष्ठातृत्वादिवैधर्म्यवर्गैरुक्तैश्च पुरुषनिर्णयादिषु प्रपञ्चितैर्हैतुभिः त्वदन्येषु क्वचिदपि स्वातन्त्र्यशङ्का च न स्यादिति निगमनाभिप्रायेणाह – केन वेति । त्वदन्येनेति विशेषणीयम् । वाशब्दश्चकारार्थः; अन्यस्य सर्वस्मात् परस्यात्यन्तासंभावितत्वद्योतनार्थो वा । मुक्तेषु नित्येषु च शक्तिभूयस्त्वेऽपि सर्वशरीरत्वादिलक्षणं स्वातन्त्र्यं नास्ति । किमुत क्षेत्रज्ञेषु हरविरिञ्चादिष्वित्यभिप्रायेण निर्दिशति – एष इति । अत्र सर्वेषामाधारतया नियन्तृतया शेषितया चाधिकः परः । तद्वान् परवान् । प्रामाणिकानां दृढतरबहुप्रमाणसिद्धेऽर्थे तद्विपरीतशङ्काऽपि नोत्पद्यत इत्यभिप्रायेणात्र शङ्काप्रतिक्षेपः । अथवा, मन्दमतीनां श्रुत्यन्तरेपु परान्तरसद्भावशङ्कासंभवेऽपि पूर्वोक्तैरेव न्यायैस्तन्निरासमभिप्रेत्य केनेत्यादिकमुच्यते । उपबृंहणैश्चैतत्सिद्धम्; यथाऽऽश्वमेधिके श्रीवैष्णवधर्मशास्त्रे (११८.३७) – “अनाश्रित्योच्छ्रयो नास्ति मुख्यमाश्रयमाश्रयेत् । रुद्रं समाश्रिता देवा रुद्रो ब्रह्माणमाश्रितः ॥ ब्रह्मा मामाश्रितो राजन्! नाहं कञ्चिदुपाश्रितः । ममाश्रयो न कश्चित्तु सर्वेषामाश्रयो ह्यहम् ॥ इदं रहस्यं कौन्तेय! प्रोक्तवानहमव्ययम् ।” इति । श्रीहरिवंशे (३.८९.२) च देवान् प्रति रुद्रः – “एतदेव परं वस्तु नैतस्मात्परमस्ति वः । एवमेव विजानीध्वमेतद्वः परमं तपः ॥” इति, (हरि. ३.८९.९) “ओमित्येवं सदा विप्राः! पठध्वं ध्यात केशवम्” इति, (हरिवंशे विष्णुपर्व. १३३.१४) “उपास्योऽयं सदा विप्रा! उपायोऽमि हरेस्स्मृतौ” इति च । श्रीवाराहे (७६ अ.) “रुद्रादित्या वसवो ये च साध्या विश्वेऽश्विनौ मरुतश्चोष्मपाश्च । सर्वे भवन्तं शरणं गताः स्मः कुरुष्व पूज्यानिह विश्वमूर्ते ॥” इति । तत्रैव – “नारायणात्परो देवो न भूतो न भविष्यति । एतद्रहस्यं वेदानां पुराणानां च सत्तमम् ॥” (वरा. ७६.४८) इति । ब्राह्मे – “सर्वे विष्णुमया देवाः सर्वे विष्णुमया गणाः । न हि विष्णुसमा काचिद्गतिरन्या विधीयते ॥ इत्येवं सततं वेदा गायन्ते नात्र संशयः ।” इति । आदित्यपुराणे ब्रह्मा – “अहं विष्णोस्तु संभूतः स च सर्वमयो हरिः । न तस्य परतो भूतं विद्यते यत्तदुत्तमम् ॥ पुराणेषु द्विजश्रेष्ठाः! दशस्वष्टासु नान्यथा ।” इति । तत्रवै कालनेमिवधे रुद्रः – “योऽसौ साक्षाद्वेदमूर्तिर्यत्र वेदाः प्रतिष्ठिताः । तं याम शरणं विष्णुं सर्वे सेन्द्रा दिवौकसः ॥” (आदित्यपुराणे) इति ॥ १४ ॥
 </details>
+</details>
+
+<details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>वेङ्कतनाथार्यः - सङ्गतिः</summary>
 
@@ -738,6 +755,7 @@ Alavandar concludes that one can have no doubt ("sakyasankah") that any one else
 कथं च लोके निरीश्वर-वादस् त्रिमूर्तिसाम्यैक्यादिपक्षाश् च **प्रादुःष्युः**?  
 
 इत्यत्र परेषां भगवत्प्रतिपत्त्यभावे हेतुमाह –
+</details>
 </details>
 
 
@@ -786,8 +804,6 @@ He is greater than the greatest because he has an exalted "satva" nature ("param
 
 One can know the greatness of the Lord by reading the scriptures, which are authoritative because they are Satva in tenor. The greatness can be known also from the precepts of the knowers of the Truth ("prakhyata daiva paramartha vidam mataischa). Vyasa, Parasara, Valmiki, Yajnavalkya and Sanaka, are all knowers of the Truth. One's attention is invited to sloka 17 of Mukunda Mala. Kulasekhara Alwar says ".....Hear my fellowmen, to this remedy for the illness of birth and death, given out by ascetics like Yajnavalkya, who are adepts in Yoga. Within You, there is a Supreme Light, the immortal and immeasurable Krishna. That is the supreme medicine. Take it always. That will confer on you absolute bliss". It is to this Alavandar makes a references ("daiva vidam").
 </details>
-</details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -818,6 +834,7 @@ One can know the greatness of the Lord by reading the scriptures, which are auth
 एतेषु मतेष्वेकैकमेव तत्त्वनिर्णयाय पर्याप्तम्; किं पुनः पूर्वोक्तैः शीलरूपादिभिः परस्परं च समुच्चितमित्यभिप्रायेण मतैश्चैत्युक्तम् । आसुरी – तामसी प्रकृतिर्येषां ते आसुरप्रकृतयः, तामसप्रकृतित्वाद्बोद्धुं न शक्नुवन्तीत्यर्थः । आसुरपदोपादानं “राक्षसीमासुरीं च” (गी. ९.१२) इति सहोक्तोपलक्षणम् । दर्शितश्च दैवासुरसर्गविभागो भगवता – (गी. १६.६) “द्वौ भूतसर्गौ लोकेऽस्मिन् दैव आसुर एव च” इत्यादिना । उक्तं च शौनकेन – “द्विविधो भूतसर्गोऽयं दैव आसुर एव च । विष्णुभक्तिपरो दैवो विपरीतस्तथाऽऽसुरः ॥” (वि. ध. १०९.७४) इति । आदित्यपुराणे च – “देवानां च परो धर्मस्सदा यज्ञरताः क्रियाः । स्वाध्यायस्तत्त्ववेदित्वं विष्णुपूजारतिस्तथा ॥ दैत्यानां बहुमानित्वं मात्सर्यं सत्स्वसत्क्रिया । निन्दनं वेदशास्त्राणां हरभक्तिरनुत्तमा ॥” इति । तथा “तस्मिन्नपि हरौ विप्र! स्वबुद्ध्या ये न मोहिताः । कीर्तयिष्यन्ति ते देवा मन्तव्यास्त्वितरेऽसुराः ॥” इति । बोद्धुमित्यत्र सर्वपरिबृढत्वेनेत्युपस्कार्यम् । न प्रभवन्तीत्यनेन तामसप्रकृतिपरवशत्वं व्यज्यते । अवधारणेन कालान्तरेऽप्येतद् दृढीक्रियते । उक्तं हि मनुना (१.२८) “यं तु कर्मणि यस्मिन् स न्ययुङ्क्त प्रथमं विभुः । तदेव स पुनर्भेजे सृज्यमानः पुनःपुनः ॥” इति । महाभारते (सभा. ४२.२१) च “न गाथा गाथिनं शास्ति बहु चेदपि गायति । प्रकृतिं यान्ति भूतानि कुलिङ्गशकुनिर्यथा ॥” इति । “जन्मान्तरसहस्रेषु या बुद्धिर्भाविता पुरा । तामेव भजते जन्तुरुपदेशो निरर्थकः ॥” (इति. समु. २.३२) इति । न हि शास्त्रे सद्भिर्बहुल उपदिष्टे पठितेऽपि सत्त्वोत्कर्षनिमित्तभगवद्भक्तिरहितानां रावणदुर्योधनप्रभृतीनां तत्त्वाध्यवसायः सम्पद्यते । यथाऽऽह सञ्जयः (भार. उद्यो. ६८.२) “विद्या राजन् न ते विद्या मम विद्या न हीयते । विद्याहीनस्तमोध्वस्तो नाभिजानासि केशवम् ॥ मायां न सेवे भद्रं ते न वृथा धर्ममाचरे । शुद्धभावं गतो भक्त्या शास्त्राद्वेद्मि जनार्दनम् ॥” इति । न च जगत्यबोद्धारः सन्तीत्येतावता प्रमाणसिद्धार्थो न स्यात्, अन्यथा वा स्यादिति भावः ॥ १५ ॥
 
 अथ सर्वप्रतिपत्त्रभावनिबन्धनं चोद्यं तत्सद्भावेन परिहरन् परसमृद्धिप्रयोजनतया सत्त्वस्थानां भगवदनुभवलाभेन सन्तुष्यति –
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -859,8 +876,6 @@ What is meant by stating that the sovereign nature of the Lord transcends the th
 Because of His Maya, the Lord is not perceived by all, except by those who have concentrated their mind on Him. In the Srimad Bhagavad Gita, the Lord has said in Chapter VIII - "....know that all those states of Sattva, Rajas and Tamas are from Me alone. But I am not in them; they are in Me. The entire universe is deluded by these three states originating from the gunas (of Prakrithi) and fails to recognize Me, who am beyond them and immutable. For, this divine Maya of Mine consisting of the three Gunas (assumed for purposes for sport) is hard to overcome. But those who take refuge in Me (Prapadyante) alone shall pass beyond the Maya.." One can recall here the hymn of the Vedas which appears in the Srimad Bhagavatham (Skanda X, Chapter 87). "Hail, Hail unto the Supreme Master. Withdraw Thy Maya, constituted of the three gunas, from conquering the knowledge of all Jivas, moving and unmoving, with the pall of ignorance. But in Thee, the controller of Maya, Maya is not the veil of ignorance, as in the Jiva, but thy divine majesty....." The hymn goes on to conclude ".....to practise devotion to Thee and win Thy grace is the way of salvation for man". Alavandar says that this is what the great ones are doing - they are offering their exclusive devotion to the Lord and enjoying the bliss of the glory of the Lord.
 
 </details>
-</details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -879,6 +894,7 @@ Because of His Maya, the Lord is not perceived by all, except by those who have 
 भवताऽपि बलेनेति त्वद्बलमेव स्वबलमुपादाय त्वत्सेवायां प्रवृत्ताः त्वामपि स्ववशीकृत्य त्वत्तोऽपि बलीयांसो भवन्तीति भक्तानां प्रभावातिशयव्यञ्जनार्थोऽपिशब्दः । निगुह्यमानं नितरां प्रच्छाद्यमानम् । पश्यन्ति शास्त्रतः प्रथमं विशदमवगच्छन्ति, पश्चाद्योगबलेन साक्षात्कुर्वन्ति च; यथाऽऽह सनत्सुजातः – “योगिनस्तं प्रपश्यन्ति भगवन्तं सनातनम्” इति । केचिदिति दुर्लभत्वसूचनार्थम् । गीयते (७-१९) हि “स महात्मा सुदुर्लभः” इति । श्रीपौष्करे च “दुर्लभा भगवद्योगभाविनो भुवि मानवाः । तद्दर्शनात् तदालापात् सुलभं शाश्वतं पदम् ॥” इति । अनिशं सर्वजनमोहने कलियुगेऽपीति भावः । उक्तं हि भगवता शौनकेन “कलौ कृतयुगं तस्य, कलिस्तस्य कृते युगे । यस्य चेतसि गोविन्दो हृदये यस्य नाच्युतः ॥” (विष्णुधर्मे. १०९-५७) इति । त्वदनन्यभावाः त्वदेकविषयचित्तवृत्तयः, प्रयोजनान्तरशरण्यान्तरत्यागिन इति भावः । श्रूयते हि “यत्तदद्रेश्यमग्राह्यम्” (मु. १.६.६) इत्यारभ्य “यद्भूतयोनिं परिपश्यन्ति धीराः”, “ज्ञानप्रसादेन विशुद्धसत्त्वस्ततस्तु तं पश्यति निष्कलं ध्यायमानः” (मु. ३.१.८), “नायमात्मा प्रवचनेन लभ्यः” इत्यारभ्य “तस्यैष आत्मा विवृणुते तनूं स्वाम्” (कठ. १.२.२३), “तं दुर्दर्शं गूढमनुप्रविष्टं गुहाहितं गह्वरेष्ठं पुराणम् । अध्यात्मयोगाधिगमेन देवं मत्वा धीरो हर्षशोकौ जहाति ॥” (कठ. १.२.१२) इति । “एष सर्वेषु भूतेषु गूढोऽऽत्मा न प्रकाशते । दृश्यते त्वग्र्यया बुद्ध्या सूक्ष्मया सूक्ष्मदर्शिभिः ॥” (कठ. १.३.१२), “स्वाध्यायश्चक्षुरुत एकमस्य योगो द्वितीयमभिवीक्षणाय । अध्ययनमनननयनोऽस्य द्रष्टा न मांसचक्षुरभिवीक्षते तम् ॥” इति । स्मर्यते च – “ये तमेव प्रपद्यन्ते न ते मुह्यन्ति मानवाः ।”, “भक्त्या त्वनन्यया शक्यः अहमेवंविधोऽर्जुन! । ज्ञातुं द्रष्टुं च तत्त्वेन प्रवेष्टुं च परन्तप ॥” (गीता. ११.५४) इति ॥ १६ ॥
 
 उक्तप्रकारं परिबृढत्वमनितरसाधारणविभूतिमहिम्ना स्थिरीकरोति –
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -917,8 +933,6 @@ The process of creation has to be understood, for one to get a clear understandi
 
 The above detailed explanation has been summarized by Alavandar in Sloka 17. It may be recalled that we had explained how the Virat encompasses earth, water etc. The Vishnu Purana, while dealing with Sarga (creation) {Section II} says "in that cosmic egg sprang mountains and islands, oceans, light, deities, asuras and human beings. And, that egg was environed ten times successively with water, fire, air, ether and bhutadi....." This is what Alavandar is referring to as "dasottarani avaranani".
 </details>
-</details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -977,13 +991,17 @@ The above detailed explanation has been summarized by Alavandar in Sloka 17. It 
 इङ्गु चकारत्ताल् दिव्य-भूषणायुधादिगळ् विवक्षितङ्गळ्। ते – सर्वान्तरात्मावाय् विश्वपतियाय् ओदप्पट्ट उऩक्कु। विभूतयः – नियाम्यङ्गळायुम् शेषभूतङ्गळायुम् उळ्ळवैगळ् इति ।
 
 </details>
+</details>
 
 
 ## गुणान्तराणि, लीला
+<details><summary>सर्वा अवतारिकाः</summary>
+
 <details><summary>वेङ्कतनाथार्यः - सङ्गतिः</summary>
 
 एवं भगवतः **परत्वं प्रपञ्चितम्**;  
 अनन्तरम् आभिगामिक-गुण-मुखेन **सौलभ्यम् उच्यते** –
+</details>
 </details>
 
 
@@ -1031,8 +1049,6 @@ He is pure. There are two types of purity - physical and mental. One who does go
 
 Having listed out the above qualities, Alavandar concludes by stating that the Lord is a nectar ocean of all auspicious attributes ("samasta kalyanaguna amritodadhi").
 </details>
-</details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -1070,11 +1086,15 @@ Having listed out the above qualities, Alavandar concludes by stating that the L
 
 अत्र कल्याणगुणशब्देन निर्गुणश्रुतीनामुूत्सर्गापवादनीत्या हेयगुणविषयत्वसूचनात् कल्याणगुणकार्त्स्न्यवचनाच्च निर्गुणवादः परिमितगुणवादश्च निरस्तः । “यथा रत्नानि जलधेरसंख्येयानि पुत्रक! । तथा गुणा ह्यनन्तस्याप्यसंख्येया महात्मनः ॥” (वराहपुराणे. ७४-४०) इत्यादिकं सूचयता गुणामृतोदधिरित्यनेन गुणानामपरिच्छेद्यत्वं कार्त्स्न्येन भोग्यत्वं च व्यज्यते । ब्रह्मस्वरूपवत्तद्गुणानामपि भोग्यत्वं श्रूयते – “सोऽश्नुते सर्वान् कामान् सह । ब्रह्मणा विपश्चितेति ।” (तै. आन. १.२), “य इहात्मानमनुविद्य व्रजन्त्येतांश्च सत्यान् कामान्” (छा. उ) इति दहरविद्योक्तन्यायात्कामशब्द इह कल्याणगुणपरः ॥ १८ ॥
 </details>
+</details>
+
+<details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>वेङ्कतनाथार्यः - सङ्गतिः</summary>
 
 उक्तानाम् असंख्यातानां गुणानां  
 प्रत्येकम् अनवधिकातिशयत्वम् अभिप्रेत्याह –
+</details>
 </details>
 
 
@@ -1114,9 +1134,6 @@ In the previous sloka, it has been said that the auspicious qualities (attribute
 
 The Taitiriya Upanishad consists of three chapters - the Siksavalli, the Anandavalli and the Briguvalli. The chapters are divided into Aranyakas (lessons). Lesson 8 of Anandavalli says as follows "....This is an assessment of Bliss. Let it be supposed that there is a youth, in the prime of youth and that to him belongs the entire earth laden with all riches. We have in him one measure of human joy. One hundred such units of human joy, a sage full of revelation and free from all cravings will possess. One hundred units of such joy will make the joy of the highest gods. One hundred units of such joy is the joy of Indra, and one hundred units of joy of Indra is the joy of Brihaspati. One hundred units of such joy is the joy of Prajapati while one hundred units of such joy is the joy of Brahma. Thus, the bliss of the best man, Gandharvas, Pitrus, Ajanadevas, Karmadevas, Devas, Indra, Brihaspati, Prajapati and Brahma goes on increasing, with the joy of Brahma being billion million times of the joy of the best man. The Brihadaranyaka Upanishad also has a description of a similar hierarchy of bliss, leading to the bliss that is Brahman. Alavandar says that the Vedas, inspite of such hierarchical calculations are unable to find the limits of the Ananda of the Lord. Sri Yamuna states that when the Upanishads could not calculate in respect of even one attribute (Ananda) of the Lord, how can the Vedas compute the attributes in entirety ("tvad ekaika guna avadhipsaya)? 
 </details>
-</details>
-
-
 
 <details><summary>मूलम्</summary>
 
@@ -1128,6 +1145,9 @@ The Taitiriya Upanishad consists of three chapters - the Siksavalli, the Anandav
 
 उपर्युपरीति ॥ “उपर्यध्यधसः सामीप्ये” (अष्टा. ८.१.७), “उभसर्वतसोः कार्या धिगुपर्यादिषु त्रिषु । द्वितीयाऽऽम्रेडितान्तेषु ततोऽन्यत्रापि दृश्यते” (श्लोकवार्तिकम् २.३.२) इत्यनुशासनात् अत्राब्जभुव इति द्वितीया । पञ्चमी तु अतसर्थप्रत्ययान्तोपरिशब्दयोगादत्रायुक्ता । षष्ठी चाम्रेडितोपरिशब्दयुक्ते विशेषतो द्वितीयाविधानादिह न ग्राह्या । अब्जभुवः पूरुषानिति प्रकॢप्तिकर्मत्वेन सामानाधिकरण्यं वा । अब्जभूशब्देन “पृष्टः प्रोवाच भगवानब्जयोनिः पितामहः” (वि. पु. १.२) इत्यादिप्रसिद्धमौत्पत्तिकवैभवं सूच्यते । एतेनानन्दवल्ल्यां प्रजापतिशब्दविवक्षितं व्याख्यातम् । अपिशब्दोऽसंभावितकॢप्तिद्योतकः । हिरण्यगर्भं सार्वभौममनुष्यस्थाने निवेश्य तत्प्रभृतींश्चतुर्मुखपर्यन्तानविद्यमानानपि पुरुषान् पूर्वपूर्वापेक्षया प्रकर्षेण कल्पयित्वेत्यर्थः । ते ये शतमित्यनुक्रमात् प्रत्यक्षश्रुतिपठितानुक्रमेणाविद्यमानासंख्यातपाठपर्यायाभ्यूहं कृत्वेति भावः । गिर इत्यनेन यथावदर्थाभिधानसामर्थ्यं सूच्यते । “ते ये शतम्” (तै. आन. ८) इत्यादिसमभिव्याहाराद्वेदगिर इति विशेषः सिध्यति । यद्यप्यानन्दवल्ल्यां “सैषाऽऽनन्दस्य मीमांसा” इत्यारभ्यानन्दाख्य एक एव गुणः परिच्छेत्तुमशक्य इत्युक्तम्; तथाऽपि “युवा स्यात्” (तै. आन. ८) इत्यादिना गुणविभूतिप्रकर्षनिबन्धनस्यानन्दप्रकर्षस्योपक्रान्ततया परस्मिन्नपि ब्रह्मणि अनन्तगुणविभूतिनिबन्धनस्य तस्य विवक्षितत्वात्, तन्नान्तरीयकतया सर्वगुणानां निरवधिकत्वं सिध्यतीत्यभिप्रायेणाह – त्वदेकैकगुणावधीप्सयेति । अत्र गुणगुणिभेदव्यपदेशात् भगवत्स्वरूपेण भगवद्गुणानामभेदं वदन्तः प्रत्युक्ताः । सामानाधिकरण्यं तु धर्मधर्मिभावादेवोपपद्यते । अन्यथा तन्मतेऽपि स्वयं निराचिकीर्षितनिर्गुणवादपरिशेषस्स्यात् । अपिशब्दस्सदा स्थिता इत्यत्र वाऽन्वेति । सर्वदोद्युक्ता अपीत्यर्थः । यद्वा सदा स्थिता गिर इति नित्यतया वक्तृदोषोज्झितत्वं व्यज्यते । तदा प्रकल्प्यापि नोद्यमतोऽतिशेरत इत्यन्वयः । पुनःपुनरुपक्रमावस्थैव परिशिष्यत इति भावः । अत्र “तस्येयं पृथिवी सर्वा वित्तस्य पूर्णा स्यात्” (तै. आन. ८) इत्यसंभावितकल्पनयैवोपक्रमः । अतस्समानन्यायतया तादृशकल्पनाप्रवाहेऽपि श्रुतेस्तात्पर्यमुन्नीतम् । पूर्वं (श्लो. ११) नारायणशब्देन संबोधित एवानन्द-वल्ली-स्थ--ब्रह्म-शब्दार्थतयाऽत्र त्वच्छब्देन निर्दिश्यते । “स यश्चायं पुरुषे । यश्चासावादित्ये । स एकः ।” (तै. आन.) इति पुरुषवर्तिनः सर्वान्तर्यामिणः सवितृमण्डलमध्यवर्तिपुण्डरीकाक्षपुरुषेणैक्योपदेशश्चात्र विज्ञानमयादप्यर्थान्तरमानन्दमयं विश्वात्मानं नारायणमेव व्यनक्ति ॥ १९ ॥
 </details>
+</details>
+
+<details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>वेङ्कतनाथार्यः - सङ्गतिः</summary>
 
@@ -1137,6 +1157,7 @@ The Taitiriya Upanishad consists of three chapters - the Siksavalli, the Anandav
 
 इत्यत्र केनचिदाकारेणोभयार्थत्वं विश्वोपकार-व्यापारानन्त्यं च **वदन्**  
 पूर्वोक्त-गुण-प्रकर्षम् एव **स्थिरीकरोति** –
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1177,8 +1198,6 @@ In the previous sloka it has been stated that the divine attributes of the Lord 
 
 An alternate interpretation has also been given to this sloka. Creation, sustenance and dissolution of the universe and attainment of liberation are all a play for the mukta purushas, Brahma and others. The Vedic injunctions fall in line with the inclination of Your devotees. What this means is that Brahma and others have been entrusted the assignment of creation of the universe and other activities. It is because of the grace of the Lord they are able to discharge their duties with ease. They are making the sentient beings as devotees of the Lord. They are showing the path to liberation. All these have become a play for Brahma and others. If so, need one say separately about the capabilities of the Lord? 
 </details>
-</details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -1198,6 +1217,9 @@ An alternate interpretation has also been given to this sloka. Creation, sustena
 
 नन्विह भगवता परमसाम्यमापन्नानां मुक्तानां जगद्व्यापारादेरुक्तिः किं न गृह्यते? उक्तं हि परमसंहितायां “केन रूपेण भिद्यन्ते मुक्ताः तव शरीरिणः । एतदाचक्ष्व मे देव ! गुह्याद्गुह्यतरं परम् ॥” इति ब्रह्मणा पृष्टे प्रत्युक्तम् – “अहमेव भवन्त्येते न भेदः तत्र कश्चन । यथाऽहं विहराम्येवं तथा मुक्ताश्च देहिनः ॥” इति । अतो मुक्तस्य भगवदैक्यात् जगद्व्यापारादि स्यादिति चेत् – मैवम्; तत्रापि “तव शरीरिणः” (परमसंहिता) इत्यनूदितसर्वशरीरित्वानुगुणमैक्यव्यपदेशस्य श्रुतिस्मृतिसिद्धपरमसाम्यविवक्षया नेतव्यत्वात् । “रामसुग्रीवयोरैक्यम्” (रामा. सुन्दर. ३५.५१) इत्यादिन्यायाच्च । अन्यथा “यथाऽहं विहरामि” (परमसंहिता) इत्यादिना दृष्टान्तदार्ष्टान्तिकभावेन भेदव्यपदेशो न घटते । तदिह मुक्तानां विहारसाम्यवचनं “जक्षत् क्रीडन् रममाणः” (छान्द्योग्ये) “सङ्कल्पादेवास्य पितरः समुत्तिष्ठन्ति” (छान्द्योग्ये) इत्युपनिषदुक्तपरिच्छिन्नव्यापारविषयम् । तदेव हि तत्रान्तिमे पटले दर्शितं – “सायुज्यं प्रतिपन्ना ये तीव्रभक्तास्तपस्विनः । किङ्करा मम ते नित्यं भवन्ति निरुपद्रवाः” (परमसंहिता ३०.९४) इति । एवं “मुक्तानां जगद्व्यापारे शक्तिरस्ति, तत्प्राप्तिर्नास्तीति पक्षोऽपि न विचारार्हः । न हि मुक्तानां सर्वशरीरित्वम्, अश्रुतत्वादनुपपतेश्च; तदभावे कथं “बहु स्याम्” (तै. भृगु) इति सङ्कल्पशक्तिः?; तथाविधशक्तिशालिनः तदप्राप्तिश्चात्र दुर्वचा । तथैव नित्यानामपि । उक्तं हि भाष्येऽनन्तपदव्याख्याने “सातिशयस्वरूपगुणा नित्या व्यावृत्ताः” (जन्माद्यधिकरणे) इति । अतो यथोक्त एवार्थः ॥ २० ॥
 </details>
+</details>
+
+<details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>भास्करोक्त-विनियोगः</summary>
 
@@ -1205,6 +1227,7 @@ An alternate interpretation has also been given to this sloka. Creation, sustena
 निरपेक्ष-स्वतन्त्रे निरवधिक-सौलभ्ये भगवति  
 स्वात्मनस् स्व-रूप-निबन्धनं गुण-कृतं च दासत्वम् **अनुभवंस्**  
 तद्-उचितां **वृत्तिम् अप्य् आचरति** –
+</details>
 </details>
 
 
@@ -1244,8 +1267,6 @@ In this sloka, Sri Yamuna offers obeisance to the Lord, after referring to the g
 
 It may appear, as a first reaction, that there is a contradiction between the first senten of the sloka which says that the Lord is beyond the reach of the speech and mind and the second sentence which says that the Lord the sole object of the mind and speech. There is really no contradiction, because in the second sentence what is referred is the "object" (ie) what is sought to be achieved. The glory of the Lord may be beyond description but if the bject is the attainment of the Lord it is possible because the Lord can do anything (He is infinitely powerful) including making us attain Him and He is: finitely merciful ("ananta maha vibhutaye, ananta dayaika sindhave"). The Lord himself has said in the Gita (Chapter IX) "Fix your mind on me, be devoted to Me, worship me and make obeisance to Me; thus linking yourself with me and entirely depending on me, you shall come to me..." Again in Chapter X it is said ".....!n order to shower My grace on them, I, dwelling in their heart, dispel the darkness born of ignorance, by the shining light of wisdom.....On those ever united through meditation with Me and worshipping Me with love, I confer that Yoga of wisdom, through which they come to Me..." In this connection, one may peruse sloka 19 of Mukunda Mala which also speaks about the immeasurable transcendence of the Lord. Says Kulasekhara Alwar "Once the Lord has been seen, this planet becomes a speck of dust, all the waters of the ocean become just a faint sigh, all space but a minute hole, gods like Brahma and Rudra insignificant manifestations and the denizens of the heavens become like small insects. Indeed, the magnificence of the Lord transcends all limitations...." In this sloka, Alavandar uses the words "Namo namo" in every line. This is to emphasise the depth of devotion he has for the Lord.
 </details>
-</details>
- 
 
 <details><summary>मूलम्</summary>
 
@@ -1262,4 +1283,5 @@ It may appear, as a first reaction, that there is a contradiction between the fi
 किंच, सर्वत्र निवृत्तिधर्मसाधारणापेक्षितं तत्त्वज्ञानं निर्ममत्वं च चतुर्थ्यन्तैर्नमोभिश्च स्थिरीक्रियते । अनुकूलाभिसन्धिः प्रतिकूलनिवृत्तिश्चात्र दृश्यत इति तन्मुखेन तदङ्गिका शरणागतिरप्युपक्षिप्ता भवति ।
 
 अथवा, भरन्यासरूपा प्रपत्तिरेवात्र नम इति संग्रहेण प्रस्तूयते । आवृत्तिरिह “सत्यं सत्यं पुनः सत्यमुद्धृत्य भुजमुच्यते” (भार. आनु. १७८.११) इत्यादिवदुक्तस्थिरीकरणार्था । नमश्शब्दस्य शरणागतिविषयत्वं दमयन्तीवृत्तान्ते (महाभीरते आर. ४८.१६) व्यक्तम् – “शरणं प्रति देवानां प्राप्तकालममन्यत” इत्युक्तेऽर्थे “वाचा च मनसा चैव नमस्कारं प्रयुज्य सा” (भार. आर. ४८.१६) इत्यभिधानात् । तथा “सर्वेषामेव लोकानां पिता माता च माधवः । गच्छध्वमेनं शरणं शरण्यं पुरुषर्षभाः! ॥” (भार. आर. १६१.५६) इति मार्कण्डेयोक्तशरणागतिविषयश्च नमश्शव्दः प्रयुज्यते – “एवमुक्तास्त्रयः पार्था यमौ च भरतर्षभाः । द्रौपद्या सहिताः सर्वे नमश्चक्रुर्जनार्दनम् ॥” (भार. आर. १६१.५६) इति । एतत्प्राशस्त्यं च बह्वृचा आमनन्ति “यस्समिधो य आहुतयो वेदेन ददाश मर्त्यो अग्नये । यो नमसा (स) स्वध्वरः ॥” (ऋ. सं. ८.१९.५) इति । उपबृंहितं चैतदहिर्बुध्न्येन “समित्साधनकादीनां यज्ञानां न्यासमात्मनः । नमसा योऽकरोद्देवे स स्वध्वर इतीरितः ॥” (आहि. सं. ३७.३७) इति । यद्वा स्वाधीनस्वार्थकर्तृत्वभोक्तृत्वभ्रमरहिततया प्रार्थयिष्यमाणपरमफलोपक्षेपार्थोऽयं नमश्शब्दः । अत्र भवत्वित्यध्याहार्यम् । उपायप्रयोगात् पूर्वमेव हि फलार्थित्वम् । एतदुपजीवनेनानन्तरश्लोके फलं न कण्ठोक्तम् । अत्र त्वावृत्तिस्तीव्रभक्त्या त्वरातिशयं नित्यानुवृत्तिं च व्यनक्ति ॥ २१ ॥
+</details>
 </details>

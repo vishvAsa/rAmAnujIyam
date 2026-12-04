@@ -3,6 +3,8 @@ title: सर्व-प्रस्तुतिः
 
 ---
 
+<details><summary>सर्वा अवतारिकाः</summary>
+
 <details><summary>श्रीनिवासराघवाचार्यः (Ta) - अवतारिका</summary>
 
 Srl stuti
@@ -407,6 +409,7 @@ Thayar with urchava Perumal – Thiruvinnagaram [[P9]] As AdhikAra ArchA Moorthy
 Sri Ranganayaki Thayar - Srirangam The Kaamya Siddhi from reciting Individual slOkams of SrI Sthuthi: Each Of the 25 slOkams have their own power to grant specific wishes. Scholars have summed up the power of these individual slOkams this way in the AhObila Mata SampradhAyam: 1st SlOkam: MaanAtheetha --- For rise of all MangaLams 2nd SlOkam: AavirbhAva: ---- For gaining control over divine speech 3rd SlOkam: SthOthavyathvam ---- For fulfilment of what one desires 4th SlOkam: Yath Sankalpath ---- For the enrichment of one's DhyAnam 5th SlOkam: NishprathyUha --- For growth in VedAntha VidhyA 6th SlOkam: UddhEsyathvam--- For enhancing happiness of the Mind 7th SlOkam: Pasyantheeshu --- For landing high positions 8th SlOkam: AsyEsAnaa---For destruction of One's sins 9th SlOkam: ThvAmEvAhu: --- For enhanced recognition of one's name/Fame 10th SlOkam: AapannArTi ----For destruction of one's sorrows and fears [[P10]] 11th SlOkam: DhatthE SObhAm --- for gaining Her Lord's anugraham 12th SlOkam: AasamsAram --- For the blessings of a distinguished Education 13th SlOkam: AgrE Bharthu: --- for the fulfilment of Subha Kaaryams 14th SlOkam: AalOkyathvAm --- For neutralization of Curses 15th SlOkam: AarthathrANa -- For gaining everlasting wealth 16th SlOkam: yOgArambha ---- For the growth of one's Bhakthi 17th SlOkam: SrEyaskAmA: ---For attaining High Positions 18th SlOkam: Ureekarthum ---For conquering the vagaries of one's mind 19th SlOkam: JaathAkAnkshA --- For attachment to Dharmam 20th SlOkam: sEvE Devi ! --- For gaining Moksham 21st SlOkam: sAnuprAsa --- For destruction of physical/mental illnesses 22nd SlOkam: SampadhyanthE --- For removal of fears about SamsAram 23rd SlOkam: MaathA Devi ! --- For gaining Kaimkaryams (Kaimkarya PrApthi) 24th SlOkam: KalyANAnAm --- For gaining all desired Phalans 25th SlOkam: Upachitha Guru BhakthE: --- For growth in AchArya Bhakthi The Sankalpam for each of the slOkams for specific siddhi has to be followed by: SrImAn VenkatanATArya: KavitArkika Kesaree VedAnthAchAryavaryO mE sannidhatthAm sadhA hrudhi the SlOkam or the whole Sthuthi should be recited now.
 
 The Japam should be completed with: KavitArkika Simhasya KalyANaguNasAlinE SrImathE VenkatEsAya VedAntha GuravE nama: Now aDiyEn is very happy to start the explanation for the slokams taking quotations from various scholars. The series has been brought out as part of the fund-raising efforts for the upcoming 79th Thirunakshatra mahotsavam of Srimad Azhagiyasingar.
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>

@@ -3,6 +3,8 @@ title: न्यासदशकम्
 
 ---
 
+<details><summary>सर्वा अवतारिकाः</summary>
+
 <details><summary>शठकोपः (En) - अवतारिका</summary>
 
 [[P1]] ॥ श्रीः॥  
@@ -31,6 +33,7 @@ Swamy Desikar Ananda-kaNNeer during Varadan MangalASasanam
 
 srImAn vEnkaTanAthArya: kavitArkikakEsari ।  
 vEdAntAcAryavaryO mE sannidhattAm sada hrudi ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>

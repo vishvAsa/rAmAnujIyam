@@ -12,6 +12,8 @@ title = "०७ धर्मभूतज्ञान-निरूपणादि
 +++(तत्)+++ नित्यं नित्येश्वरेषु तत् ॥ ७.१॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
 अथ धर्मभूतज्ञानं निरूपयितुम् उपक्रमते - धर्म इति ।  
@@ -122,6 +124,7 @@ title = "०७ धर्मभूतज्ञान-निरूपणादि
 
 ' धर्मीभवति - A. B.
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -130,6 +133,8 @@ title = "०७ धर्मभूतज्ञान-निरूपणादि
 सङ्कोचन-विकासाभ्यां  
 नाशोत्पत्ति-विपाक-भाक् ॥ ७.२॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -150,11 +155,11 @@ title = "०७ धर्मभूतज्ञान-निरूपणादि
 2. In respect of those who are under bondage. it (Knowledge) is concealed. In respect of those who are freed from bondage it was formerely concealed. Knowledge is said to be the subject of loss and production, because of its contraction and expansion. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 बद्धेषु तत्तिरोभूतं मुक्तेषु प्राक्तिरोहितम् ।  
 सङ्कोचनविकासाभ्यां नाशोत्पत्तिविपाकभाक् ॥ ७.२॥
+</details>
 </details>
 
 
@@ -167,6 +172,8 @@ title = "०७ धर्मभूतज्ञान-निरूपणादि
 विकास इन्द्रिय-द्वारा  
 ज्ञान-प्रसरणाद् भवेत् ॥ ७.३॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -193,6 +200,7 @@ title = "०७ धर्मभूतज्ञान-निरूपणादि
 सङ्कोच इन्द्रियद्वारा ज्ञानं सङ्कोच्यते यदि ।  
 विकास इन्द्रियद्वारा ज्ञानप्रसरणाद्भवेत् ॥ ७.३॥
 </details>
+</details>
 
 
 10 
@@ -206,6 +214,8 @@ title = "०७ धर्मभूतज्ञान-निरूपणादि
 स्वान्य-निर्वाहकत्वेन +++(→पर-प्रकाशतया सह)+++  
 दीपवत् स्व-प्रकाशता ॥ ७.४॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -292,11 +302,11 @@ title = "०७ धर्मभूतज्ञान-निरूपणादि
 4. In this system, it (knowledge) is held as selfluminous and self-valid. Its self-luminosity is due to the fact that it reveals itself as well as other objects just as the light. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 स्वप्रकाशं स्वतो मानमेतदित्यत्र सम्मतम् ।  
 स्वान्यनिर्वाहकत्वेन दीपवत्स्वप्रकाशता ॥ ७.४॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -306,6 +316,8 @@ title = "०७ धर्मभूतज्ञान-निरूपणादि
 द्रव्यत्वम् अस्य ज्ञानस्य  
 प्रभावद् गुणतापि च ॥ ७.५॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -352,6 +364,7 @@ title = "०७ धर्मभूतज्ञान-निरूपणादि
 तमोविशेषसान्निध्याज्ज्ञानं स्वापे तिरोहितम् ।  
 द्रव्यत्वमस्य ज्ञानस्य प्रभावद्गुणतापि च ॥ ७.५॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -360,6 +373,8 @@ title = "०७ धर्मभूतज्ञान-निरूपणादि
 द्वेष्मीच्छामीति वादस् तु  
 स्मरामीत्य्-आदिवन् मतः ॥ ७.६॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -385,6 +400,7 @@ title = "०७ धर्मभूतज्ञान-निरूपणादि
 धीभेदाः सुखदुःखेच्छाद्वेषयत्ना न ते पृथक् ।  
 द्वेष्मीच्छामीति वादस्तु स्मरामीत्यादिवन्मतः ॥ ७.६॥
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -394,6 +410,8 @@ title = "०७ धर्मभूतज्ञान-निरूपणादि
 ज्ञान-शक्त्योर् विततयो +++(→सौशील्य-वात्सल्यादयः, स्थैर्य-शौर्यादयः)+++  
 ऽनन्ताश् च भगवद्-गुणाः ॥ ७.७॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -420,6 +438,7 @@ title = "०७ धर्मभूतज्ञान-निरूपणादि
 स्मृत्यादयो ज्ञानभेदा अनन्ता जीववृत्तयः ।  
 ज्ञानशक्त्योर्विततयोऽनन्ताश्च भगवद्गुणाः ॥ ७.७॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -428,6 +447,8 @@ title = "०७ धर्मभूतज्ञान-निरूपणादि
 तत्-तत्-स्वरूप-विज्ञानं  
 तद्भाष्येणावगम्यते ॥ ७.८॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -454,6 +475,7 @@ title = "०७ धर्मभूतज्ञान-निरूपणादि
 गद्यत्रये महाचार्यैरयमर्थ उदीरितः ।  
 तत्तत्स्वरूपविज्ञानं तद्भाष्येणावगम्यते ॥ ७.८॥
 </details>
+</details>
 
 
 ## भक्ति-प्रपत्ती
@@ -464,6 +486,8 @@ title = "०७ धर्मभूतज्ञान-निरूपणादि
 अतो भक्ति-प्रपत्ती हि  
 मुक्तौ परम-कारणम् ॥ ७.९॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -501,6 +525,7 @@ title = "०७ धर्मभूतज्ञान-निरूपणादि
 
 1 भक्ति. C
 </details>
+</details>
 
 
 
@@ -512,6 +537,8 @@ title = "०७ धर्मभूतज्ञान-निरूपणादि
 फलाभिसन्धि-रहितं  
 +++(यज्ञादि स्वकर्तव्यान्तं)+++ कर्म+आराधनम्+++(→योग)+++ ईशितुः ॥ ७.१०॥+++(5)+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -550,11 +577,11 @@ title = "०७ धर्मभूतज्ञान-निरूपणादि
 10. Karma-yoga and Jñāna-yoga are said to be the means of Bhakti-yoga. The ritual worship of the Lord without any regard for its fruits is called Karma- yoga. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 कर्मयोगज्ञानयोगौ भक्तौ साधनमूचिरे ।  
 फलाभिसन्धिरहितं कर्माराधनमीशितुः ॥ ७.१०॥
+</details>
 </details>
 
 
@@ -565,6 +592,8 @@ title = "०७ धर्मभूतज्ञान-निरूपणादि
 साक्षाद् इतरथा +++(→कर्म-योगे ज्ञान-योगापेक्षया, तद्विपरीततया)+++ वापि  
 **भक्तौ कारणता** ऽनयोः ॥ ७.११॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -604,11 +633,11 @@ title = "०७ धर्मभूतज्ञान-निरूपणादि
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 विनिर्मलान्तःकरणे चिन्तनं ज्ञानयोगकः ।  
 साक्षादितरथा वापि भक्तौ कारणतानयोः ॥ ७.११॥
+</details>
 </details>
 
 
@@ -619,6 +648,8 @@ title = "०७ धर्मभूतज्ञान-निरूपणादि
 विवेकादिभिरुत्पाद्या  
 दर्शनाकारतां गता ॥ ७.१२॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -642,11 +673,11 @@ title = "०७ धर्मभूतज्ञान-निरूपणादि
 12. The uninterrupted stream of meditation (on the Lord) which is practised with its eight-fold auxiliaries and developed by the application of Viveka and other disciplines so as to reach the state on a par with direct intuition, is called Bhakti-yoga. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 भक्तियोगोऽयमष्टाङ्गोऽविच्छिन्ना स्मृतिसन्ततिः ।  
 विवेकादिभिरुत्पाद्या दर्शनाकारतां गता ॥ ७.१२॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -656,6 +687,8 @@ title = "०७ धर्मभूतज्ञान-निरूपणादि
 सेयं **साधन-भक्तिः** स्यात्  
 प्रपत्त्य्-अङ्गवती मता ॥ ७.१३॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -711,6 +744,7 @@ title = "०७ धर्मभूतज्ञान-निरूपणादि
 तत्तच्छरीरावसानसमये परिणामिनी ।  
 सेयं साधनभक्तिः स्यात्प्रपत्त्यङ्गवती मता ॥ ७.१३॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -719,6 +753,8 @@ title = "०७ धर्मभूतज्ञान-निरूपणादि
 अत एव हरिः साक्षात्  
 सिद्धोपायत्वम् अश्नुते ॥ ७.१४॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -760,11 +796,11 @@ title = "०७ धर्मभूतज्ञान-निरूपणादि
 14. But Phalabhakti (Bhakti as the effect) takes place only by the grace of the Lord. Hence, Hari occupies the place of the direct and self-accomplished means. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 फलभक्तिस्तु भगवदनुग्रहकृता भवेत् ।  
 अत एव हरिः साक्षात्सिद्धोपायत्वमश्नुते ॥ ७.१४॥
+</details>
 </details>
 
 
@@ -778,6 +814,8 @@ title = "०७ धर्मभूतज्ञान-निरूपणादि
 सर्वापि ब्रह्म-विद्येयं  
 ब्रह्म-प्राप्त्य्-उपयोगिनी ॥ ७.१५॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -804,6 +842,7 @@ title = "०७ धर्मभूतज्ञान-निरूपणादि
 अन्तरादित्यविद्यादिभेदात्सा बहुधा मता ।  
 सर्वापि ब्रह्मविद्येयं ब्रह्मप्राप्त्युपयोगिनी ॥ ७.१५॥
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -814,10 +853,13 @@ title = "०७ धर्मभूतज्ञान-निरूपणादि
 प्रातिकूल्यस्य वर्जनम् ॥ ७.१६॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मूलम्</summary>
 
 न्यासविद्या प्रपत्तिः स्यादङ्गपञ्चकयोगिनी ।  
 आनुकूल्यस्य सङ्कल्पः प्रातिकूल्यस्य वर्जनम् ॥ ७.१६॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -827,6 +869,8 @@ title = "०७ धर्मभूतज्ञान-निरूपणादि
 आत्म-निक्षेप--कार्पण्ये  
 **अङ्ग-पञ्चकम्** ईरितम् ॥ ७.१७॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -900,11 +944,11 @@ title = "०७ धर्मभूतज्ञान-निरूपणादि
 16 & 17. Nyāsavidyā is the Prapatti (Self-surrender to God) which has five-fold auxiliaries-namely -determination to be always agreeable to the Lord and His devotees, abstaining from hostility towards them, faith as 'He will surely save me', seeking Him [[८४]] as the saviour, surrendering one's self to Him, and helplessness. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 रक्षिष्यतीति विश्वासो गोप्तृत्ववरणं तथा ।  
 आत्मनिक्षेपकार्पण्ये अङ्गपञ्चकमीरितम् ॥ ७.१७॥
+</details>
 </details>
 
 
@@ -913,6 +957,8 @@ title = "०७ धर्मभूतज्ञान-निरूपणादि
 गुरूपसदनाद् एषा विज्ञातव्या मनीषिभिः ।  
 इयम् उत्तर-पूर्वाघाश्लेष-नाशकृद् उच्यते ॥ ७.१८॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -941,6 +987,7 @@ title = "०७ धर्मभूतज्ञान-निरूपणादि
 गुरूपसदनादेषा विज्ञातव्या मनीषिभिः ।  
 इयमुत्तरपूर्वाघाश्लेषनाशकृदुच्यते ॥ ७.१८॥
 </details>
+</details>
 
 
 
@@ -952,6 +999,8 @@ title = "०७ धर्मभूतज्ञान-निरूपणादि
 अन्योऽस्तीति महाचार्य-  
 शासनं व्यवसीयते ॥ ७.१९॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कृष्णमाचार्यः (सं)</summary>
 
@@ -966,11 +1015,11 @@ title = "०७ धर्मभूतज्ञान-निरूपणादि
 19. Except the offence to Brahmavedins (knowers of Brahman) there is nothing which can resist the Prapatti from functioning. This is the decision contained in the teaching of great Acaryas. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 अपचारान्विना ब्रह्मविदां नास्या विरोधकृत् ।  
 अन्योऽस्तीति महाचार्यशासनं व्यवसीयते ॥ ७.१९॥
+</details>
 </details>
 
  

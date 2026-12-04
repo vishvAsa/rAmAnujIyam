@@ -10,6 +10,8 @@ title = "०६ विष्णुः परमः"
 न खलु भवति तावत्पञ्चरात्रं प्रमाणम् ॥  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 [[64]]
@@ -27,6 +29,7 @@ The doubt expressed here by the opponent is as to who, among the trinity—Brahm
 ननु विरचितनीत्या कश्चिदाम्नायमूर्द्धप्रमितसहजसर्वज्ञानवानस्तु नाम ।  
 स च हरिरिति यावन्नावगम्येत सम्यक् न खलु भवति तावत्पञ्चरात्रं प्रमाणम् ॥  
 </details>
+</details>
 
 ## श्रुतिः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -38,6 +41,8 @@ The doubt expressed here by the opponent is as to who, among the trinity—Brahm
 
 इति ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -53,6 +58,7 @@ The following is a brief exposition of the Supremacy of Nārāyaṇa. The Puru�
 
 अत्यल्पमेतत् न ह्यत्र त्रयीविदो विवदन्ते यद्वासुदेवः परमात्मा अखिलजगत्कारणमिति ।  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -64,6 +70,8 @@ The following is a brief exposition of the Supremacy of Nārāyaṇa. The Puru�
 परा प्रकृतिर्, अध्यक्षो  
 वासुदेवस् तथा ऽपरः ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -94,6 +102,7 @@ For He is revealed in the upaniṣads as the Supreme Soul: "Truth, knowledge, in
 सत्यं ज्ञानमनन्तञ्च तद्विष्णोः परमं पदम् ॥  
 परा प्रकृतिरध्यक्षो वासुदेवस्तथा परः ।  
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -106,6 +115,8 @@ For He is revealed in the upaniṣads as the Supreme Soul: "Truth, knowledge, in
 इत्य्-आदि-वाक्यञ् च ततस् स विष्णुस्  
 त्रयी-शिरः सिद्ध-विशुद्ध-बोधः ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -140,6 +151,7 @@ Therefore Viṣṇu's perfect knowledge is established by the upaniṣads.
 इत्युक्तवाच्यानुगुणंयतो वा इमानि भूतानि सदेव सौम्य ॥  
 इत्यादिवाक्यञ्च ततस्स विष्णुस्त्रयीशिरः सिद्धविशुद्धबोधः ।  
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -149,6 +161,8 @@ Therefore Viṣṇu's perfect knowledge is established by the upaniṣads.
 यतश् चैते स सर्वज्ञः  
 परमात्मेति सम्मतम् ॥  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -165,6 +179,7 @@ Cf. Brahmasūtra I-i-2 : “जन्माद्यस्य यतः” ।
 न चान्यस्माज्जगज्जन्मस्थितिध्वंसाश्श्रुतौ श्रुताः ।  
 यतश्चैते स सर्वज्ञः परमात्मेति सम्मतम् ॥  
 </details>
+</details>
 
 
 ## इतिहास-पुराणादि
@@ -174,6 +189,8 @@ Cf. Brahmasūtra I-i-2 : “जन्माद्यस्य यतः” ।
 द्वैपायन-पराशर--नारद-प्रभृति--महर्षि-वचनेभ्यः प्रतिपद्यामहे।  
 तथा हि -
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -186,6 +203,7 @@ Thus -
 
 अमुमेव परमात्मानं द्वैपायन-पराशरनारदप्रभृतिमहर्षिवचनेभ्यः प्रतिपद्यामहे। तथा हि -
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -195,6 +213,8 @@ Thus -
 सृजत्य् एष महा-विष्णुर्  
 भूत-ग्रामं चराचरम् ॥  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -211,6 +231,7 @@ Mahābhārata (Cr. edn.) XII. 271. 7-8. Variant : महा-बाहो for म
 विष्णौ जगत्स्थितं सर्वमिति विद्धि परन्तप ।  
 सृजत्येष महाविष्णुर्भूतग्रामं चराचरम् ॥  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -219,6 +240,8 @@ Mahābhārata (Cr. edn.) XII. 271. 7-8. Variant : महा-बाहो for म
 अस्मिन् गच्छन्ति विलयम्  
 अस्माच्च प्रभवन्त्युत ॥  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -230,6 +253,7 @@ Mahābhārata (Cr. edn.) XII. 271. 7-8. Variant : महा-बाहो for म
 > एष चाक्षिपते काले काले विसृजते पुनः ।  
 अस्मिन् गच्छन्ति विलयमस्माच्च प्रभवन्त्युत ॥  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -238,6 +262,8 @@ Mahābhārata (Cr. edn.) XII. 271. 7-8. Variant : महा-बाहो for म
 स वै सृजति भूतानि  
 स्थावराणि चराणि च ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -256,6 +282,7 @@ Ibid. XII. 271. 19. Variant : हरिः for मुनिः ।
 > अनादिनिधनः श्रीमान् मुनिर्नारायणः प्रभुः ।  
 स वै सृजति भूतानि स्थावराणि चराणि च ।  
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -263,6 +290,8 @@ Ibid. XII. 271. 19. Variant : हरिः for मुनिः ।
 स ब्रह्म परमं चेति  
 तथाऽन्यत्रापि पठ्यते ॥  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -279,6 +308,7 @@ Ibid. XII. 280. 26 b. Variant परमो for परं ।
 स ब्रह्म परमं चेति  
 तथाऽन्यत्रापि पठ्यते ॥  
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -290,6 +320,8 @@ Ibid. XII. 280. 26 b. Variant परमो for परं ।
 
 इति,
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -308,6 +340,7 @@ Ibid. XII. 200.5. Variants : प्रभुः for परः; इत्य् �
 केशवो भरतश्रेष्ठ! भगवानीश्वरः परः ।  
 पुरुषः सर्वमित्येतच्छ्रूयते बहुधा श्रुतौ ॥
 </details>
+</details>
 
 
 
@@ -320,6 +353,8 @@ Ibid. XII. 200.5. Variants : प्रभुः for परः; इत्य् �
 
 इति,
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -345,6 +380,7 @@ Ibid. XII. 335. 83b-84a.
 
 इति,
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -355,6 +391,8 @@ Ibid. XII. 335. 83b-84a.
 इति वेद-रहस्यन्तु  
 किन् न वेत्सि पुरन्दर ॥  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -375,6 +413,7 @@ To be identified.
 > परमात्मा परः शान्तः पद्मनाभः परायणः ।  
 इति वेदरहस्यन्तु किन्न वेत्सि पुरन्दर ॥  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -385,6 +424,8 @@ To be identified.
 यदि विष्णुरुदासीनो  
 नास्माकं विद्यते शुभम् ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -397,12 +438,15 @@ To be identified.
 आप्ताश्चामरमुख्याश्च देवाश्च स्थानिनो मताः ॥  
 यदि विष्णुरुदासीनो नास्माकं विद्यते शुभम् ।  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इति रुद्रस्य वचनं,  
 तथा भारतमात्स्ययोः ॥  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -415,6 +459,7 @@ Thus Rudra's word.165 Similarly, in the Mahābhārata and Matsya Purāṇa,
 
 इति रुद्रस्य वचनं तथा भारतमात्स्ययोः ॥  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -425,6 +470,8 @@ Thus Rudra's word.165 Similarly, in the Mahābhārata and Matsya Purāṇa,
 
 इति,
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -448,6 +495,7 @@ Cf. also ibid. XIII. App. 13, lines 20-21:
 
 इति,
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -460,6 +508,8 @@ Cf. also ibid. XIII. App. 13, lines 20-21:
 
 इति,
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -482,6 +532,7 @@ To be traced out.
 
 इति,
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -492,6 +543,8 @@ To be traced out.
 
 इति ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -508,6 +561,7 @@ Ch. 73. śl. 52.
 नारायणात्परो देवो न भूतो न भविष्यति ।  
 एतद्रहस्यं वेदानां पुराणानां च सत्तमाः ॥ इति ।  
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -519,6 +573,8 @@ Ch. 73. śl. 52.
 यस्माद् ब्रह्मा ततो रुद्रः  
 ततश् चैवाखिलं जगत् ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -542,6 +598,7 @@ Liṅgapurāṇa: uttarabhāga: Ch. I. śl. 7b-8a. There the reading is:
 स एकः पुरुषः श्रेष्ठः परमात्मा जनार्दनः ।  
 यस्माद् ब्रह्मा ततो रुद्रः ततश्चैवाखिलं जगत् ॥
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -554,6 +611,8 @@ Liṅgapurāṇa: uttarabhāga: Ch. I. śl. 7b-8a. There the reading is:
 
 इति पाराशरं वचः ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -576,6 +635,7 @@ Viṣṇupurāṇa: I. 1. 35. The remainder of the śloka is: ‘जगतो �
 विष्णोस्सकाशादुद्भूतं जगत्तत्रैव च स्थितम् ।  
 स्थितिसंयमकर्ताऽसाविति पाराशरं वचः ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -586,6 +646,8 @@ Viṣṇupurāṇa: I. 1. 35. The remainder of the śloka is: ‘जगतो �
 अण्डस्यान्तस् त्व् इमे लोकाः  
 सप्त-द्वीपा च मेदिनी ॥  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -608,6 +670,7 @@ This verse is not found in the Manusmṛti commented by Bhaṭṭa Medhātithi. 
 नारायणः परोऽव्यक्तादण्डमव्यक्तसंभवम् ।  
 अण्डस्यान्तस्त्विमे लोकाः सप्तद्वीपा च मेदिनी ॥  
 </details>
+</details>
 
 ## निगमनम्
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -619,6 +682,8 @@ This verse is not found in the Manusmṛti commented by Bhaṭṭa Medhātithi. 
 इति निश्चीयते ।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 Therefore, the study of these and similar śrutis, smṛtis, epical texts and Purāṇas proves that Vāsudeva is the universal cause, the Supreme Soul.
@@ -627,6 +692,7 @@ Therefore, the study of these and similar śrutis, smṛtis, epical texts and Pu
 <details><summary>मूलम्</summary>
 
 तस्मादीदृशश्रुतिस्मृतीतिहासपुराणपर्यालोचनया अखिलजगत्कारणं परमात्मा वासुदेव इति निश्चीयते ।  
+</details>
 </details>
 
 ## न शिवादिः
@@ -638,11 +704,12 @@ Therefore, the study of these and similar śrutis, smṛtis, epical texts and Pu
 तस्यैकायन-शाखिनः ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 80\. Nor do the śrutis declare that Rudra is the Supreme Soul, or that any other deity is. On the contrary, the followers of the Ekāyana śākhā 168 say that he has an origin,  
 </details>
-
 
 <details><summary>Buitenen - Notes</summary>
 
@@ -659,6 +726,7 @@ The Pāñcarātrins are the followers of the Ekāyanaśākhā, one of the redact
 न चैवं परमात्मत्वं रुद्रादेः श्रुतिषूदितम् ।  
 प्रत्युतोत्पत्तिम् एवाहुस् तस्यैकायन-शाखिनः ॥
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -668,6 +736,8 @@ The Pāñcarātrins are the followers of the Ekāyanaśākhā, one of the redact
 "यतो हि रुद्रस् सञ्जज्ञे  
 तत् श्रेष्ठं भुवनेष्व्" इति ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -690,12 +760,15 @@ Maitrīyopaniṣat V. 2.
 "तमो वा इदम्" इत्य्-आदौ तथा वेदे ऽपि दृश्यते ।  
 यतो हि रुद्रस् सञ्जज्ञे तत् श्रेष्ठं भुवनेष्व् इति ॥
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 "तत् इद् आस भुवनेषु ज्येष्ठम्" इति ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -711,6 +784,7 @@ Maitrīyopaniṣat V. 2.
 
 "तत् इद् आस भुवनेषु ज्येष्ठम्" इति ।  
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -720,6 +794,8 @@ Maitrīyopaniṣat V. 2.
 "महिमानं निजं लेभे  
 विष्णोर् अभ्यर्थनाद्" इति ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -731,11 +807,14 @@ Similarly, Rudra's position is clearly known to be a result of his karman: "He o
 तथा रौद्रं पदं स्पष्टं कर्म-जन्यं प्रतीयते ॥  
 "महिमानं निजं लेभे विष्णोर् अभ्यर्थनाद्" इति ।  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 "अस्य देवस्ये"ति,  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नरसिंहः</summary>
 
@@ -746,6 +825,7 @@ Ibid. VII. 40. 5.
 
 "अस्य देवस्ये"ति,  
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -755,6 +835,8 @@ Ibid. VII. 40. 5.
 इत्य्-आदिकाश् च श्रुतयो  
 रुद्रोत्पत्तिं वदन्ति वै ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -774,6 +856,7 @@ Cf. Subālopaniṣat II. 1: “ललाटात् क्रोध-जो र�
 "ललाटाद् अभवद्-बिन्दुस् तस्माद् रुद्रो व्यजायत ।"  
 इत्यादिकाश् च श्रुतयो रुद्रोत्पत्तिं वदन्ति वै ।
 </details>
+</details>
 
 
 ### पुराण-वाद-निर्वाहः
@@ -784,6 +867,8 @@ Cf. Subālopaniṣat II. 1: “ललाटात् क्रोध-जो र�
 या वाचस् तास् स्तुति-पराः  
 "श्रोत्रं ब्रह्म" इति गीर् इव ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -804,12 +889,15 @@ Bṛhadāraṇyaka IV. i. 5: “श्रोत्रं वै ब्रह्�
 एवञ्च सति रुद्रादि-महिमा-वेदिका इव ।  
 या वाचस् तास् स्तुति-पराः "श्रोत्रं ब्रह्म" इति गीर् इव ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एतेन रुद्रादीनां परमात्मत्व-प्रतिपादक-पुराण-वादाः  
 प्रत्यक्ष-श्रुति-विरोधान् न मुख्य-अर्थाः । +++(4)+++ 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -821,6 +909,7 @@ Consequently, the passages in the Purāṇas which declare Rudra etc. to be the 
 एतेन रुद्रादीनां परमात्मत्व-प्रतिपादक-पुराण-वादाः  
 प्रत्यक्ष-श्रुति-विरोधान् न मुख्य-अर्थाः ।  
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -830,6 +919,8 @@ Consequently, the passages in the Purāṇas which declare Rudra etc. to be the 
 अ-वैदिकेषु तन्त्रेषु  
 तन्+++(←रुद्रादि)+++-माहात्म्यं हि कथ्यते ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -842,12 +933,15 @@ since their greatness is set forth only in non-Vedic Tantric texts,
 यद् वा त्याज्यतया तन्त्र-सिद्धान्त-प्रतिपादकाः ।  
 अवैदिकेषु तन्त्रेषु तन्-माहात्म्यं हि कथ्यते ॥
 </details>
+</details>
 
 ## वेदानुकूल-पुराणानि
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वेद-सिद्धान्त-मार्गेषु विष्णुर् एव परः स्मृतः ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -863,6 +957,7 @@ This line occurs below. It is from the Bhaviṣya Purāṇa, to be identified.
 
 वेद-सिद्धान्त-मार्गेषु विष्णुर् एव परः स्मृतः ।  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -873,6 +968,8 @@ This line occurs below. It is from the Bhaviṣya Purāṇa, to be identified.
 विष्णु-नामा स वेदेषु  
 वेदान्तेषु च गीयते ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -893,6 +990,7 @@ Viṣṇupurāṇa VI. iv. 39.
 > परमात्मा च सर्वेषाम् आधारः परमेश्वरः ।  
 > विष्णु-नामा स वेदेषु वेदान्तेषु च गीयते ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -903,6 +1001,8 @@ Viṣṇupurāṇa VI. iv. 39.
 वेद-सिद्धान्त-मार्गेषु  
 तन् न जानन्ति मोहिताः ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -923,6 +1023,7 @@ Varāhapurāṇa [Sri Venkatesvara Press, Bombay], Ch. 72. śl. 4.
 > विष्णुर् एव परं ब्रह्म त्रि-भेदम् इह पठ्यते ।  
 > वेद-सिद्धान्त-मार्गेषु तन् न जानन्ति मोहिताः ॥
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -934,6 +1035,8 @@ Varāhapurāṇa [Sri Venkatesvara Press, Bombay], Ch. 72. śl. 4.
 
 इति ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -959,6 +1062,7 @@ Also cf. ibid. Ch. 70, śl. 26a:
 > नारायणात् परो देवो न भूतो न भविष्यति ।  
 > एतद्-रहस्यं वेदानां पुराणानां च सत्तमाः ॥ इति ।
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -972,6 +1076,8 @@ Also cf. ibid. Ch. 70, śl. 26a:
 
 इति ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -994,6 +1100,7 @@ Matsya Purāṇa Ch. 53, śl. 67b-68a.
 
 इति ।
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1007,6 +1114,8 @@ Matsya Purāṇa Ch. 53, śl. 67b-68a.
 
 इति,
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -1029,6 +1138,7 @@ Liṅga Purāṇa [ Pūrva ] Ch. 24, śl. 143.
 > न हि विष्णुम् ऋते का-चिद् गतिर् अन्या विधीयते ।  
 > इत्य् एवं सततं वेदा गायन्ते नात्र संशयः ॥ इति,
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1040,6 +1150,8 @@ Liṅga Purāṇa [ Pūrva ] Ch. 24, śl. 143.
 
 इति,
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -1064,6 +1176,7 @@ Passages to be identified.
 
 इति,
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1078,13 +1191,14 @@ Passages to be identified.
 इति,
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 Likewise in the Bhaviṣyat Purāṇa, "Visnu is traditionally known to be the Supreme in the pathways of the Vedic doctrine. Viṣṇu is the greatest among persons, the most exalted Supreme Person."175 
 
 [175]: The Linga, Vayu and Bhavisyat quotations could not be verified.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -1102,11 +1216,14 @@ All this has already been explained in great detail in the Puruṣanirṇaya176 
 
 [176]: Title of one of Yāmuna's treatises.
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सर्वं चैतत् पुरुष-निर्णये निपुणतरम् उपपादितम् इति नेह प्रपञ्च्यते ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नरसिंहः</summary>
 
@@ -1121,6 +1238,7 @@ Puruṣanirṇaya is another work of Yāmuna, which is yet to be recovered.
 <details><summary>राम-मिश्रः</summary>
 
 पुरुष-निर्णय-नामा भगवन्-महिम-प्रतिपादन-पुरःसरो-देवतान्तर-व्यावर्तन-मुखेन विष्णु-पर-तत्त्व-प्रतिपादन-परो ग्रन्थः परमाचार्य-प्रणीतः ।
+</details>
 </details>
 
 

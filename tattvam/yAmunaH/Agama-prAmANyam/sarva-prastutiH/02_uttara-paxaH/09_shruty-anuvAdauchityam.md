@@ -10,6 +10,8 @@ title = "०९ श्रुत्य्-अनुवादौचित्यम
 कल्पना नेत्य् **अचूचुदम्** ।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 88\. OBJECTION. I made the objections (supra 12) that  
@@ -17,11 +19,11 @@ if its being based on Scripture follows from its being established by the Veda,
 then it cannot be assumed that the author was independent.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 ननु च श्रुतिमूलत्वे वेदादेवार्थसिद्धितः ॥  
 तत्प्रणेतृस्वतन्त्रत्वकल्पना नेत्यचूचुदम् ।  
+</details>
 </details>
 
 
@@ -32,6 +34,8 @@ then it cannot be assumed that the author was independent.
 "तस्याध्यक्षम् इदं सर्वं"  
 "भीषाऽस्माद् इदम्" आदिषु ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -52,5 +56,6 @@ but for God it is revealed in Scripture, e.g.,
 
 नैवं न कल्प्यते पुंसि स्वातन्त्र्यं श्रूयते हि तत् ॥  
 तस्याध्यक्षमिदं सर्वं भीषाऽस्मादिदमादिषु ।  
+</details>
 </details>
 

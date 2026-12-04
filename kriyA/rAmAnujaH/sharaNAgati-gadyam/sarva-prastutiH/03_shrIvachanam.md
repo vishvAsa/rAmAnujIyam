@@ -3,9 +3,12 @@ title = "०३ श्रीवचनम्"
 
 +++
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विषयः - यदुगिरिग्रन्थोक्तः</summary>
 
 स्वस्य भगवच्छरणागतिनैरन्तर्यप्रार्थना
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -26,6 +29,8 @@ title = "०३ श्रीवचनम्"
 यथा+अवस्थिता +++(आफल-सिद्धेर्)+++ ऽविरता +++(तथा)+++  
 **अस्तु मे** ॥ २ ॥  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>सुदर्शन-भट्टः</summary>
 
@@ -337,7 +342,6 @@ for, such indirect means do not last till the end but 'cease at some time on the
 
 </details>
 
-
 <details><summary>वेङ्कट-नाथः</summary>
 
 तत्किमत्रापेक्षितमित्यत्राह -पारमार्थिक इति । **पारमार्थिक**-शब्दस्य चरणारविन्दविशेषणत्वे **अर्थ**-शब्द प्रयोजनवाची । पारमार्थिकम्[^4_pg15] - परमार्थ इत्यर्थः ।
@@ -543,6 +547,7 @@ Bhakti at the lotus feet of the Lord.
 
 प्रार्थनायाः भगवता सफलीकरणम्
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -551,6 +556,8 @@ Bhakti at the lotus feet of the Lord.
 **अस्तु** ते ॥ ३ ॥  
 तया +एव सर्वं **सम्पत्स्यते** ॥ ४ ॥  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>विश्वास-टिप्पनी</summary>
 
@@ -570,7 +577,6 @@ Bhakti at the lotus feet of the Lord.
 "भगवच्-चरण-शरणागती रामानुज-सम्बन्धि-सम्बन्धीनाम् अप्य् अनुगृहीतम्" इत्य् अभिप्रायः,  
 न तु "तैः शर्णागतिर् अनपेक्षितम्" इति विवक्षितं भाति ।
 </details>
-
 
 <details><summary>सुदर्शन-भट्टः</summary>
 
@@ -627,7 +633,6 @@ Says Sri:-"So shall it be, Thus done, All is attained,"
 
 </details>
 
-
 <details><summary>FX Clooney</summary>
 
 (So shall it be Thus done, All is attained).
@@ -636,5 +641,6 @@ Says Sri:-"So shall it be, Thus done, All is attained,"
 <details><summary>मूलम्</summary>
 
 अस्तु ते । तयैव सर्वं संपत्स्यते ।
+</details>
 </details>
 

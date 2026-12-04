@@ -3,11 +3,14 @@ title = "०३ अधिकारि-पद्धतिः"
 
 +++
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 CHAPTER III. 
 ON THE RIGHT OF PRACTICE. 
 
+</details>
 </details>
 
 
@@ -19,6 +22,8 @@ ON THE RIGHT OF PRACTICE.
 सात्त्विकत्वादि-योगतः (गिनः) ।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 The nature of one who is entitled to this Prapatti is stated:- 
@@ -27,12 +32,12 @@ and the like.
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 अनन्योपायशक्तस्य प्राप्येच्छोरधिकारिता।  
 प्रपत्तौ सर्ववर्णस्य सात्त्विकत्वादियोगतः (गिनः) ।  
 
+</details>
 </details>
 
 
@@ -44,16 +49,18 @@ and the like.
 सर्वेषां विहिता यतः ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 2. As prapatti yields the fruits of all desires to all persons in all places, it is prescribed to all persons for the fulfilment of their desires. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 “सा हि सर्वत्र सर्वेषां सर्वकामफलप्रदा” (सन. सं)  
 इति सर्वफलप्राप्तौ सर्वेषां विहिता यतः ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -68,6 +75,8 @@ and the like.
 भूयो भूयः **प्रपञ्च्यते** ॥ ४ ॥  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 3-4. The mantra which is declaratory of Prapatti is heard in Kathavalli and other texts. And in Padmapurana [[95]] in the discourse between Parasara and Vasishtha, it is detailed with all its angas over and again, with the name of the sage (Rishi) (its seer), its metre &c., as being composed 
@@ -75,14 +84,13 @@ of twenty-five letters and of the same import as Pranava.
 
 </details>
 
-
-
 <details><summary>मूलम्</summary>
 
 प्रपत्तेर्वाचको मन्त्रः कठवल्ल्यादिषु श्रुतः ।  
 अर्थ पुराणे पाद्मे तु पराशरवसिष्ठयोः  
 संवादे प्रणवैकार्थः पञ्चविंशतिवर्णकः॥  
 ऋष्यादिसहितः साङ्गः भूयोभूयः प्रपञ्च्यते ॥ ४ ॥  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -93,17 +101,19 @@ of twenty-five letters and of the same import as Pranava.
 शास्त्रे भगवता ऽपि च ।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 5. Therein is prescribed the right of all to it and the pronouncing of it only once. So also elsewhere in the Pancharatra Sastra it is ordained by Bhagavan Vishnu. 
 </details>
-
 
 <details><summary>मूलम्</summary>
 
 तत्र सर्वाधिकारत्वं सकृदुच्चार्यता तथा।  
 विधीयते तथाऽन्यत्र शास्त्रे भगवताऽपि च ।  
 
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -114,17 +124,18 @@ of twenty-five letters and of the same import as Pranava.
 सिद्धेयं लोक-वेदयोः ।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 6. Even to those that are other than the three castes there is. therefore, right to the mantra, dvaya, and it is valid according to the lower sciences of the world and the higher Vedas (by treating as accoording to the subject of special law mentioned therein) and on the authority of taking those that follow a practice (to indicate the practice). 
 </details>
 
-
-
 <details><summary>मूलम्</summary>
 
 त्रैवर्णिकेतरस्यापि द्वये तस्मादधिक्रिया।  
 धर्मिग्राहकमानेन सिद्धेयं लोकवेदयोः ।  
+</details>
 </details>
 
 
@@ -140,6 +151,8 @@ of twenty-five letters and of the same import as Pranava.
 सर्वेषां तान्त्रिकं तु वा ॥ ८ ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 For example, from the authority of the right of carpenters and others to conscerating the fire (agnyādhāna) and such other vedic rituals and of the wife of the sacrificer to the mantra in the ceremony of looking at clarified butter (ajvāvekshana) and others of the kind. 
@@ -147,13 +160,13 @@ Or on account of the danger arising to the proper order of chanting, or on accou
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 यथा हि रथकारादेः अग्न्याधानादिवैदिके ।  
 यथाऽऽज्यावेक्षणादौ तु मन्त्रे पत्न्याः प्रमाणतः ।  
 यद्वाऽऽधीतक्रमापायात् स्वरादेर्वा विलोपतः ।  
 द्वयस्य सर्वाधिकृतिः ; सर्वेषां तान्त्रिकं तु वा ॥ ८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -172,6 +185,8 @@ Or on account of the danger arising to the proper order of chanting, or on accou
 क्षमोऽन्यं नावलम्बितुम् ।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 9. To the ignorant (Karmayogin), the wise (juanın) and the Bhaktas, there is the right to Prapatti. To the ignorant it is proper on account of their inability to know any other means. 
@@ -186,7 +201,6 @@ Or on account of the danger arising to the proper order of chanting, or on accou
 11. Also the Bhakta, always meditating on God with intense love and with his mind not directed to any other object, finds it not possible to depend upon any other means or end. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 अज्ञसर्वज्ञभक्तानां प्रपत्तावधिकारिता ॥  
@@ -195,6 +209,7 @@ Or on account of the danger arising to the proper order of chanting, or on accou
 सर्वज्ञः शरणं याति योगमार्गपराङ्मुखः ।  
 सर्वकालं प्रेमवशात् भजन् भक्तोऽप्यनन्यधीः ।  
 उपायं वाऽप्युपेयं वा क्षमोऽन्यं नावलम्बितुम् ।  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -205,16 +220,18 @@ Or on account of the danger arising to the proper order of chanting, or on accou
 गतिर् गम्यो भवेद् +हरिः"  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 12. That Hari shall be the means and the end to the ignorant (ajna), the wise (Sarvajña) and the Bhaktas, is what has been said by Saunaka in his comment on the mantra, Jitanta" (Victory to Thee, O Lord!): 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 जितन्तामन्त्रविवृतौ शौनकेन यदीरितम् ।  
 अज्ञसर्वज्ञभक्तानां गतिर्गम्यो भवेद्धरिः"  
+</details>
 </details>
 
 
@@ -231,6 +248,8 @@ Or on account of the danger arising to the proper order of chanting, or on accou
 शास्त्रं वक्त्य् अधिकारिणम् ॥ १४ ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 "This Prapatti is the refuge of the ignorant, this alone is the refuge of the wise; this is of those that wish to cross the ocean of samsara, and this of them that desire to attain immortality." 
@@ -238,13 +257,13 @@ Or on account of the danger arising to the proper order of chanting, or on accou
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 "इदं शरणमज्ञानाम् इदमेव विजानताम् । (ल. तं17.100)  
 इदं तितीर्षतां पारम् इदमानन्त्यमिच्छताम् "  
 इति लक्ष्म्या स्वतन्त्रेऽपि प्रपत्तावनुवर्णितम् ।  
 आस्तिक्यादिगुणोपेतं शास्त्रं वक्त्यधिकारिणम् ॥ १४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -257,6 +276,8 @@ Or on account of the danger arising to the proper order of chanting, or on accou
 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 15. In the Pancharatra-Sastra Bhagavan says to the attentive Vishvaksena that  
@@ -264,11 +285,11 @@ Or on account of the danger arising to the proper order of chanting, or on accou
 > he who takes refuge in this way has accomplished the object of his pursuit. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 यथाऽऽह भगवान् शास्त्रे विष्वक्सेनाय शृण्वते ।  
 य एवं शरणं गच्छेत् कृतकृत्यो भविष्यति ।  
+</details>
 </details>
 
 
@@ -281,17 +302,19 @@ Or on account of the danger arising to the proper order of chanting, or on accou
 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 16. This secret doctrine is in accordance with the teaching of the Vedas and the Puranas and in the Vedanta it is praised and declared as the most secret of esoteric doc- 
 trines. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 एतद्रहस्यं वेदानां पुराणानां च सम्मतम् ।  
 गुह्याद्गुह्यं मया प्रोक्तं निगमान्तेषु कीर्तितम्  
+</details>
 </details>
 
 
@@ -310,6 +333,8 @@ trines.
 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 17. It ought not to be divulged to the uninitiated and not at all to an unbeliever (athiest) and not to any who has no faith in guru (guru-bhakti), and in the essential syllable (bija), the collocation of the letters (pinda) and the words (pada,) and such other elements (of his mantra).* 
@@ -320,13 +345,13 @@ trines.
 18. To him who has no initiation this ought not to be divulged by one who wishes him well. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 नादीक्षिताय वक्तव्यं नाभक्ताय कदाचन ।  
 न चाशुश्रूषवे वाच्यं नास्तिकाय कदाचन ।  
 गुरुभक्तिर्न यस्यास्ति, बीजपिण्डपदादिषु  
 नोपदेशस्तु यस्यास्ति, न वक्तव्यं हितार्थिना ।  
+</details>
 </details>
 
 
@@ -338,16 +363,18 @@ trines.
 कथितं यच्छ्रुतं पुरा" ॥ १९ ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 So has Dviradanana! the Lord of the unive told me. By me too has been mentioned too, a bhakta, what was heard before. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 इत्युक्तवान् जगन्नाथो द्विरदानन ! मां प्रति ।  
 मयाऽपि तव भक्तस्य कथितं यच्छ्रुतं पुरा" ॥ १९ ॥
+</details>
 </details>
 
 

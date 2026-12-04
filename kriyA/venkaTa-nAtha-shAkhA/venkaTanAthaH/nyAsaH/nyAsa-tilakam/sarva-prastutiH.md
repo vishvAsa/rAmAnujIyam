@@ -11,6 +11,8 @@ title = "सर्व-प्रस्तुतिः"
 दम्पती जगतां पती ॥ १॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>रामस्वामी (En)</summary>
 
 We utter the word நம: (Namaha) (in the Vedic manner) i.e., as we recite
@@ -19,7 +21,6 @@ therein, i.e., in the Guruparampara, we also worship and choose as our
 protector the Divine Couple, the Rulers of the worlds who are first and
 foremost among them, the Acharyas.
 </details>
-
 
 <details><summary>शठकोपः En</summary>
 
@@ -51,11 +52,11 @@ Swamy Desikan emphasizes the need for “Guru ParamparA prakAsanam” \(the glor
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 गुरुभ्यस्तद्गुरुभ्यश्च नमोवाकमधीमहे ।  
 वृणीमहे च तत्राद्यौ दम्पती जगतां पती ॥ १॥
+</details>
 </details>
 
 ## सकृत् प्रपत्तव्यम्
@@ -67,6 +68,8 @@ Swamy Desikan emphasizes the need for “Guru ParamparA prakAsanam” \(the glor
 माम् **अव्याद्** अभय-मुद्रितः ॥ २॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>रामस्वामी (En)</summary>
 
 May the (right) hand of Lord Ranganatha held in Abhayamudra pose (promising freedom from fear to those who seek refuge in Him) which almost appears to prevent persons who have performed Prapatti from performing it again and again may that hand protect me.
@@ -75,7 +78,6 @@ Sri Rama declared: "ஸக்ருதேவ ப்ரபந்நாய தவ�
 
 May such a hand protect me is the prayer made in the sloka. Great Acharyas are known to tell their sishyas for whom they have performed prapatti "Now that you have become a prapanna, fix your gaze henceforth, and derive comfort and solace from the way it promises protection." It is up to us all to rely on the Feet till prapatti, and thereafter on the Abhaya Hasta. The first half of the famous Charama sloka (Gita) invites us to seek refuge (சரணம்) at the feet; the second half gives us hope and courage with the word மாசுச: Don’t grieve anylonger. This sloka finds a place in Abhayapradana sara where also it is the second sloka.
 </details>
-
 
 <details><summary>शठकोपः En</summary>
 
@@ -128,11 +130,11 @@ The Prapanna’s statement during Prapatthi is “umathu adigalai adaihinrEn \(I
 This then is the message of the abhaya Hastham of the SaraNaagatha Rakshaka KaaruNeekan, Sriman NaarayaNan.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 प्रायः प्रपदने पुंसां पौनःपुन्यं निवारयन् ।  
 हस्तः श्रीरङ्गभर्तुर्मामव्यादभय मुद्रितः ॥ २॥
+</details>
 </details>
 
 ## श्री-प्रपत्तिः
@@ -143,6 +145,8 @@ This then is the message of the abhaya Hastham of the SaraNaagatha Rakshaka Kaar
 तद् आरम्भे तस्या गिरम् **अवदधानेन** मनसा  
 **प्रपद्ये** ताम् एकां श्रियम् अ-खिल-नाथस्य महिषीम् ॥ ३॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>रामस्वामी (En)</summary>
 
@@ -160,7 +164,6 @@ In addition She has Herself said ப்ராயச்சித்த ப்ர�
 
 Slokas 1 and 2 are in Anushtup and sloka 3,4 and 5 are in sikharinea metre.
 </details>
-
 
 <details><summary>शठकोपः En</summary>
 
@@ -218,13 +221,13 @@ In PraNavam based BharanyAsam, we use the word “aum”, “A" \(a\) stands for
 PirAtti are both the means \(uddhEsyathvam\) and Goal \(PrApyam\). 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 अनादेर्निःसीम्नो दुरितजलधेर्यन्निरूपमं  
 विदुः प्रायश्चित्तं यदुरघुधुरीणाशयविदः ।  
 तदारम्भे तस्या गिरमवदधानेन मनसा  
 प्रपद्ये तामेकां श्रियमखिलनाथस्य महिषीम् ॥ ३॥
+</details>
 </details>
 
 
@@ -236,6 +239,8 @@ PirAtti are both the means \(uddhEsyathvam\) and Goal \(PrApyam\).
 अधृष्यत्वं **धूत्वा** कमितुर् +++(विष्णोः)+++ **अभिगम्यत्व-जननीं**  
 श्रियं शीतापाङ्गाम् अहम् अशरणो **यामि शरणम्** ॥  ४॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>रामस्वामी (En)</summary>
 
@@ -254,7 +259,6 @@ In addition She has cool and refreshinng kataksha.
 I seek refuge in such Lakshmi. I am an asarana, having no other refuge.
 
 </details>
-
 
 <details><summary>शठकोपः En</summary>
 
@@ -316,13 +320,13 @@ sadagopan.org
 Srutha PrakAsa AchAryan in his SaraNaagathy vyAkhyAnam states: It is the PoorvAchAryA’s position that we should perform PurushakAra Prapatthi at the sannidhi of Lakshmi and follow it up with a prayer for Her to be UpAyam for the PurushArtham of Moksham with the help of the Moola Mantram \(PurushArtha PrArtanam\) and after getting Her permission utter dhavya mantram for being blessed with the phalan of Moksham. PurushakAra Prapatthi is done first and then Parama PaurushArtha PrArtanam is done. The conclusion is that SrI Devi is not an upalakshaNm, but stands as VisEshaNam and thereby becomes direct upAyam for Moksham. Dhivya dampathis are upAyam and not PerumAl alone. She is ajn~Atha nigrahai \(she does not know what is punishment\). Swamy Desikan says in this context that as aSaraNan \(one without any protection\), he seeks Her out as upAyam \(Sriyam aSaraNa: aham SaraNam yaami \). 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 महेन्द्राग्नाविष्णुप्रभृतिषु महत्त्वप्रभृतिवत्  
 प्रपत्तव्ये तत्त्वे परिणमितवैशिष्ट्यविभवाम् ।  
 अधृष्यत्वं धूत्वा कमितुरभिगम्यत्वजननीं  
 श्रियं शीतापाङ्गामहमशरणो यामि शरणम् ॥ ४॥
+</details>
 </details>
 
 ## विष्णौ
@@ -333,6 +337,8 @@ Srutha PrakAsa AchAryan in his SaraNaagathy vyAkhyAnam states: It is the PoorvAc
 प्रपत्त्या साक्षाद् वा, भजन-शिरसा वाऽपि सुलभं  
 मुमुक्षुर् देवेशं तम् अहम् **अधिगच्छामि शरणम्** ॥ ५॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>रामस्वामी (En)</summary>
 
@@ -355,7 +361,6 @@ It is said that there are 32 Brahma Vidyas enshrined in the Upanishads. While up
 
 The metre of this sloka is Sikharinee.
 </details>
-
 
 <details><summary>शठकोपः En</summary>
 
@@ -406,13 +411,13 @@ Moksham. For, the only other means, Bhakti Yoga has to depend on Prapatthi to ge
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 स्वतःसिद्धः श्रीमानमितगुणभूमा करुणया  
 विधाय ब्रह्मादीन्वितरति निजादेशमपि यः ।  
 प्रपत्त्या साक्षाद्वा भजन शिरसा वाऽपि सुलभं  
 मुमुक्षुर्देवेशं तमहमधिगच्छामि शरणम् ॥ ५॥
+</details>
 </details>
 
 
@@ -424,6 +429,8 @@ Moksham. For, the only other means, Bhakti Yoga has to depend on Prapatthi to ge
 रङ्गे भुजङ्-ग-शयने स महा-भुजङ्गः+++(=आकर्षक-जारः)+++ ॥ ६॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>रामस्वामी (En)</summary>
 
 That Sriman who was easily accesible to the hosts of the lovely damsels of vraja (Gokulam) in the Brindavana region, and made them compliant to Him, – that Sriman who is a great seducer, is now reposing in His Adisesha couch at Rangam (Srirangam) with a view to seduce (draw into Himself) the entire race of mankind.
@@ -433,7 +440,6 @@ Bhujangaha means a sepant also, here Adhisesha, the king of serpants, மஹா 
 Brinda-avana=protection of groups. That is Krishna’s act, Asesha-jana-sangahana, drawing all mankind unto Himself-  that is Ranganatha’s act. With Desika each word has to be enjoyed in all its meanings and suggestions.
 This sloka is in the vasantatilaka metre. 
 </details>
-
 
 <details><summary>शठकोपः En</summary>
 
@@ -451,13 +457,13 @@ When the Lord took the VibhavAvathAram of KrishNa, He enchanted the assembly of 
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 वृन्दानि यः स्ववशयन्व्रजसुन्दरीणाम्  
 वृन्दावनान्तरभुवां सुलभो बभूव ।  
 श्रीमानशेषजनसङ्ग्रहणाय शेते  
 रङ्गे भुजङ्गशयने स महाभुजङ्गः ॥ ६॥
+</details>
 </details>
 
 ## दम्पती-वर्णनम्
@@ -468,6 +474,8 @@ When the Lord took the VibhavAvathAram of KrishNa, He enchanted the assembly of 
 नाभी-पङ्कज-शायिनः श्रुति-सुखैर् अन्योन्य-**बद्ध-स्मितौ**  
 डिम्भस्याम्बुज-सम्भवस्य वचनैर् ओन्-तत्-सद्-इत्य्-आदिभिः ॥ ७॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>रामस्वामी (En)</summary>
 
@@ -492,7 +500,6 @@ Those Dampatee (consorts) are our owners. We are their property. Therefore They 
 Lakshmi together are Seshee. உத்தேச்யத்வம்…. ஏகசேஷித்வ….? (Sri Stuti 6) This sloka is in the Saardoola
 Vikreedita (சார்த்தூல விக்ரீடிதா) metre.
 </details>
-
 
 <details><summary>शठकोपः En</summary>
 
@@ -520,13 +527,13 @@ The divine parents hear this first attempt at speech by Their child and as proud
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 रङ्गास्तीर्णभुजङ्गपुङ्गववपुःपर्यङ्कवर्यं गतौ  
 सर्गस्थित्यवसानकेलिरसिकौ तौ दम्पती नः पती ।  
 नाभीपङ्कजशायिनः श्रुतिसुखैरन्योन्यबद्धस्मितौ  
 डिम्भस्याम्बुजसम्भवस्य वचनैरोन्तत्सदित्यादिभिः ॥ ७॥
+</details>
 </details>
 
 
@@ -537,6 +544,8 @@ The divine parents hear this first attempt at speech by Their child and as proud
 दुरित-हुताशन-स्फुरित--दुर्दम-दुःख-मषी-  
 मलिनित--विश्व-सौध--दुरपह्नव-वर्ण-+++(श्वेत-)+++सुधाम् ॥ ८॥+++(5)+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>रामस्वामी (En)</summary>
 
@@ -553,7 +562,6 @@ The world is now blackened by ink-like soot. Pray have it whitewashed by your �
 the indelible and unwipable chunam(சுண்ணாம்பு) of your kataaksha.
 The sloka is in the Nardhataka metre. It finds a place in Sankalpa Suryodayam also. (Act VI,SI.68)
 </details>
-
 
 <details><summary>शठकोपः En</summary>
 
@@ -575,13 +583,13 @@ Swamy KumAra VaradAcchAr points out that the paramount guNam of the SaraNyan is 
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 घनकरुणारसौघभरितां परितापहरां  
 नयनमहश्छटां मयि तरङ्गय रङ्गपते ।  
 दुरितहुताशनस्फुरितदुर्दमदुःख मषी-  
 मलिनितविश्वसौधदुरपह्नववर्णसुधाम् ॥ ८॥
+</details>
 </details>
 
 ## आचार्यादिभिर् भाग्यम्
@@ -592,6 +600,8 @@ Swamy KumAra VaradAcchAr points out that the paramount guNam of the SaraNyan is 
 यो माहानसिको महान् +++(आत्रेयः किडाम्बि-कुलः)+++ यति-पतेर् **नीतश्** च तत्-पौत्रजान्  
 आचार्यान् इति - रङ्गधुर्य मयि ते स्वल्पावशिष्टो +++(रक्षा-)+++भरः ॥ ९॥+++(5)+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>रामस्वामी (En)</summary>
 
@@ -605,7 +615,6 @@ Lord of Srirangam! You have by your innate love (வாத்ஸல்யம்)
 
 A sense of thankfulness for all that the Lord has bestowed on him in the matter of his spiritual uplift, accompanied by aprayer to complete the gracious act, is voiced in the Sardoola Vikreedita metre.    
 </details>
-
 
 <details><summary>शठकोपः En</summary>
 
@@ -637,13 +646,13 @@ Swamy Desikan now asks Lord RanganthA a question: Having done so much for me alr
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 दुर्मोचोद्भटकर्मकोटिनिबिडोऽप्यादेशवश्यः कृतः  
 बाह्यैर्नैव विमोहितोऽस्मि कुदृशां पक्षैर्न विक्षोभितः ।  
 यो माहानसिको महान्यतिपतेर्नीतश्च तत्पौत्रजान्  
 आचार्यानिति रङ्गधुर्य मयि ते स्वल्पावशिष्टो भरः ॥ ९॥
+</details>
 </details>
 
 ## प्रपत्ति-भाग्यं स्वनिष्ठया
@@ -654,6 +663,8 @@ Swamy Desikan now asks Lord RanganthA a question: Having done so much for me alr
 श्री-रङ्गेश्वर यावद्-आत्म-नियत--त्वत्-पारतन्त्र्योचिता  
 त्वय्य् एव त्वद्-उपाय-धीर्, +++(व्याज-मात्रत्वात्)+++ अपिहित-स्वोपाय-भावा ऽस्तु मे ॥ १०॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>रामस्वामी (En)</summary>
 
@@ -669,7 +680,6 @@ In addition to the above, several facts and details about prapatti are made know
 
 This sloka is also in the Sardoola Vikreedita metre.
 </details>
-
 
 <details><summary>शठकोपः En</summary>
 
@@ -692,13 +702,13 @@ MEANING
 This Prapatthi yOgam will yield immediate phala for the Aarthan / Aartha Prapannan \(One does not want to stay a moment longer on this earth and wishes to start his nithya kaimkaryam to the Lord in Parama Padham right away\). For the Dhruptha Prapannan \(contented Prapannan\) who can wait until the end of his assigned life period, it grants Moksham at the time his body falls on ground. This Prapatthi yOgam does not require any agni kAryam like Bhakthi yOgam. It can be practised by members of all the varNams. It can be practiced by men and women. Prapannan recognizes that it is not the PradhAna upAyam but BhagavAn is the mukhya vishayam \(primary means/PradhAna 43 upAyam\). Prapatthi is a vyAja \(mere pretext to invoke the Lord’s sympathy in one’s favour\) and the Lord is the ancient SiddhOpAyan, who exists as the upAyam before Prapatthi. May this noble SaraNaagathi yOgam become fruitful to adiyEn\!
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 आर्तेष्वाशुफला तदन्यविषयेऽप्युच्छिन्नदेहान्तरा  
 वह्न्यादेरनपेक्षणात्तनुभृतां सत्यादिवद्व्यापिनी ।  
 श्रीरङ्गेश्वर यावदात्मनियतत्वत्पारतन्त्र्योचिता  
 त्वय्येव त्वदुपायधीरपिहितस्वोपायभावाऽस्तु मे ॥ १०॥
+</details>
 </details>
 
 
@@ -710,6 +720,8 @@ This Prapatthi yOgam will yield immediate phala for the Aarthan / Aartha Prapann
 त्वय्य् एकस्मिन्न् अपि **विजहतो** मुक्तवत् साधनत्वं  
 त्वच्-छेषत्व--स्व-रस--रसिकाः सूरयो +++(आचार्य-निष्ठ-भर-समर्पकाः)+++ मे **स्वदन्ताम्** +++(रुच्याम्)+++ ॥ ११॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>रामस्वामी (En)</summary>
 
@@ -725,7 +737,6 @@ This Prapatthi yOgam will yield immediate phala for the Aarthan / Aartha Prapann
 
 Those who answer to this six-fold description are referred to as ஸூர்ய: The suggestion seems to be that they are Muktas even here. அம்ருத இஹ பவதி. They are referred to as ஜீவந்முக்த ஸத்ருஸா:  In Acharya Sataka. The Alwars have time and again sung about this earth itself becoming Heaven, and their indifference about going to Paramapada "அச்சுவை பெறினும் வேண்டேன்" (திருமாலை 2) நின்புகழில் வைகும்தம் சிந்தையிலும் மற்றினிதோ நீ அவர்க்கு வைகுந்தம் என்றருளும் வான் (பெரிய திருவந்தாதி 53) நெடுமாற்கடிமை –திருவாய்மொழி 9-10 may also be referred to here. The prayer  ஸூரயோ மேஸ்வதந்தாம் (May those souls be ever sweet to me is an echo of Nammalwar’s prayer in that Tiruvaymozi. The metre is Mandaakraanta   
 </details>
-
 
 <details><summary>शठकोपः En</summary>
 
@@ -747,13 +758,13 @@ Oh RanganAthaa\! May those great souls, whose souls are entrusted by AchAryAs fo
 In the previous shloka, Sva nishtai performed by an eminently qualified adhikAri was covered. In this shloka, AchArya nishtai is the subject matter. In this mode of performance of one’s Prapatthi, AchAryan performs the Bhara SamarpaNam on behalf of the Mumukshu \(One who desires Moksham\). After Prapatthi, they 46 become VisEsha abhimAna vishaya BhUthar \(special objects of abhimAnam\) for You and develop intense ruchi for Kaimkaryam to You and Your Devi and constantly enjoy reflections on Your anantha kalyANa guNams. All the other PrapannAs have You as their upAyam; AchArya nishtAs on the other hand consider their AchAryan as their upAyam and upEyam. Swamy ParAsara Bhattar says in this context \(AchArya nishtai\): “my burden was made Yours by the AchAryAs; and I too uttered the words spelling out SaraNaagathy”. The result is that adiyEn enjoys the fruits of Prapatthi and engage in AchArya and BhAgavatha Kaimkaryams. It is a blessed state to be\! Swamy Desikan states that he too wishes to enjoy that blessed state. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 त्वय्याचार्यैर्विनिहितभरास्तावका रङ्गनाथ  
 त्वत्कैङ्गर्यप्रवणमनसस्त्वद्गुणास्वादमत्ताः ।  
 त्वय्येकस्मिन्नपि विजहतो मुक्तवत्साधनत्वं  
 त्वच्छेषत्वस्वरसरसिकाः सूरयो मे स्वदन्ताम् ॥ ११॥
+</details>
 </details>
 
 ## कृत-कृत्यता
@@ -764,6 +775,8 @@ In the previous shloka, Sva nishtai performed by an eminently qualified adhikAri
 त्रातारं त्वाम् अभेद्याच् **छरण-वरणतो** नाथ **निर्विघ्नयन्तः**+++(5)+++  
 त्वन्-निक्षिप्तात्म-रक्षां प्रति रभस-जुषः +++(मोक्षम् प्रति)+++ स्व-प्रवृत्तिं **त्यजन्ति** ॥ १२॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>रामस्वामी (En)</summary>
 
@@ -787,7 +800,6 @@ A very important mentality of Prapanna during the post-prapatti period is the to
 This and the next sloka  are in the Sragdhara  metre.
 </details>
 
-
 <details><summary>शठकोपः En</summary>
 
 **avatArikA**: 
@@ -808,13 +820,13 @@ This is a shloka to celebrate the mind set of SvanishtAs who believe firmly that
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 कल्पस्तोमेऽप्यपास्तत्वदितरगतयोऽशक्तिधीभक्तीभूम्ना  
 रङ्गेश प्रातिकूल्यक्षरणपरिणमन्निर्विघातानुकूल्याः ।  
 त्रातारं त्वामभेद्याच्छरणवरणतो नाथ निर्विघ्नयन्तः  
 त्वन्निक्षिप्तात्मरक्षां प्रति रभसजुषः स्वप्रवृत्तिं त्यजन्ति ॥ १२॥
+</details>
 </details>
 
 
@@ -825,6 +837,8 @@ This is a shloka to celebrate the mind set of SvanishtAs who believe firmly that
 रङ्गिन् न्यासान्तरङ्गाखिल-जन-हितता-गोचर--त्वन्-निदेश-  
 प्रीति-प्राप्त--स्व-वर्णाश्रम-शुभ-चरितान् **पासि** धन्यान् अनन्यान् ॥ १३॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>रामस्वामी (En)</summary>
 
@@ -838,7 +852,6 @@ A special point is made in the sloka about the Lord’s mandate. It is calculate
 
 Such prapannas come under the exclusive protection of the Lord.       
 </details>
-
 
 <details><summary>शठकोपः En</summary>
 
@@ -860,13 +873,13 @@ This shloka focuses on additional aspects of the conduct of an ideal Prapannan i
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 त्यक्तोपायव्यपायांस्तदुभयकरणे सत्रपान्सानुतापान्  
 भूयोऽपि त्वत्प्रपत्त्या प्रशमितकलुषान्हन्त सर्वंसहस्त्वम् ।  
 रङ्गिन् न्यासान्तरङ्गाखिलजनहिततागोचरत्वन्निदेश-  
 प्रीतिप्राप्तस्ववर्णाश्रमशुभचरितान्पासि धन्याननन्यान् ॥ १३॥
+</details>
 </details>
 
 ## दुःखम् अप्य् अनुग्रहः
@@ -877,6 +890,8 @@ This shloka focuses on additional aspects of the conduct of an ideal Prapannan i
 **नो चेद्** अमी जगति रङ्ग-धुरीण भूयः  
 क्षोदिष्ठ+++(←क्षुद्र)+++-भोग-रसिकास् तव **न स्मरेयुः** ॥ १४॥+++(5)+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>रामस्वामी (En)</summary>
 
@@ -922,7 +937,6 @@ This
 sloka is in the Vasantha Tilaka metre.
 </details>
 
-
 <details><summary>शठकोपः En</summary>
 
 **Meaning**
@@ -934,13 +948,13 @@ This is commonly seen. If You had willed, You could have wiped out those sorrows
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 शोकास्पदांशमथनः श्रयतां भवाब्धौ  
 रागास्पदांशसहजं न रुणत्सि दुःखम् ।  
 नो चेदमी जगति रङ्गधुरीण भूयः  
 क्षोदिष्ठभोगरसिकास्तव न स्मरेयुः ॥ १४॥
+</details>
 </details>
 
 ## प्रपत्ति-भक्ति-व्यत्यासः
@@ -951,6 +965,8 @@ This is commonly seen. If You had willed, You could have wiped out those sorrows
 रङ्गिन् प्रारब्ध-भङ्गात् फलम् अधिकम्, अनावृत्तिर् उक्ता,+इष्टिवत् स्यात्  
 "नाना शब्दादि-भेदात्" प्रपदन-भजने सूचिते सूत्रकारैः ॥ १५॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>रामस्वामी (En)</summary>
 
@@ -971,7 +987,6 @@ starting from the word கிம்து four points of difference between the 
 
 This sloka is in the Sragdhara metre.  
 </details>
-
 
 <details><summary>शठकोपः En</summary>
 
@@ -1000,13 +1015,13 @@ In Prapatthi yOgam however skips the need for such a choice among the various gu
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 हेतुर्वैधे विमर्शे भजनवदितरत् किं त्वनुष्ठानकाले  
 वेद्यत्वद्रूपभेदो विविध इह स तूपायतान्यानपेक्षा ।  
 रङ्गिन्प्रारब्धभङ्गात्फलमधिकमनावृत्तिरुक्तेष्टिवत्स्यात्  
 नाना शब्दादिभेदात्प्रपदनभजने सूचिते सूत्रकारैः ॥ १५॥
+</details>
 </details>
 
 ## शब्द-भेदाः
@@ -1017,6 +1032,8 @@ In Prapatthi yOgam however skips the need for such a choice among the various gu
 व्यक्त्य्-ऐक्याच् छरणागति-प्रपदन-त्याग++आत्म-निक्षेपण-  
 न्यासाद्येषु तथैव तन्त्र-निपुणैः पर्यायता **स्मर्यते** ॥ १६॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>रामस्वामी (En)</summary>
 
@@ -1056,7 +1073,6 @@ But one can pursue only one of them. And that depends upon his status and capaci
 Lastly the several vidyas in Bhaktiyoga like sadvidya, dahara vidya, Vaiswanara vidya are referred and it is pointed that they all fall under one group: the distinction between them relates to the mode of upasana which may vary according to the taste and proctivities of the upasaka.  
 </details>
 
-
 <details><summary>शठकोपः En</summary>
 
 **avatArikA**: 
@@ -1095,13 +1111,13 @@ Again, all these different words refer to only one meaning. One SamAnya sabdham 
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 भक्तौ रङ्गपते यथा खलु पशुच्छागादिवद् वेदन-  
 ध्यानोपासनदर्शनादिवचसामिच्छन्त्यभिन्नार्थताम् ।  
 व्यक्त्यैक्याच्छरणागतिप्रपदनत्यागात्मनिक्षेपण-  
 न्यासाद्येषु तथैव तन्त्रनिपुणैः पर्यायता स्मर्यते ॥ १६॥
+</details>
 </details>
 
 ## प्रपत्ति-सौलभ्यम्
@@ -1112,6 +1128,8 @@ Again, all these different words refer to only one meaning. One SamAnya sabdham 
 +++(भक्त्य्-अपेक्षया)+++ तद्+++(→प्रपत्ति)+++-भेदो रङ्ग-शायिन्न् अन्-इतर-गतिताऽद्य्-उत्थ-शोकातिरेकात्  
 सद्-विद्यादौ विकल्पस् त्व् अभिमति-भिदया तेन +++("भक्तिर्" इति)+++ तत्रैक-राश्यम् ॥ १७॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>रामस्वामी (En)</summary>
 
@@ -1127,7 +1145,6 @@ But one can pursue only one of them. And that depends upon his status and capaci
 
 Lastly the several vidyas in Bhaktiyoga like sadvidya, dahara vidya, Vaiswanara vidya are referred and it is pointed that they all fall under one group: the distinction between them relates to the mode of upasana which may vary according to the taste and proctivities of the upasaka.  
 </details>
-
 
 <details><summary>शठकोपः En</summary>
 
@@ -1156,13 +1173,13 @@ The question is: If both of the upAyams are equal, why single out Prapatthi, whi
 The answer is: a saadhakan can choose one of the Upanishadic vidhyAs to engage in Bhakthi yOgam. There is a demarcation that Prapatthi yOgam is recommended for one, who is unfit to perform Bhakthi yOgam. That is why a line has been drawn between Prapatthi and Bhakthi yOgams to show that they are distinct entities relevant for the two categories of adhikAris. adhikAra bhEdham is the underlying reason for this differentiation \(VibhAgam\). Bhakthi yOgam is ghanam \(heavy\) and Prapatthi yOgam is light \(laghu\). One who is anarhathan \(unqualified\) for Bhakthi yOgam due to deficiency in sakthi, Jn~Anam, impatience to put up with delays in gaining Moksham, birth in low kulam can choose Prapatthi yOgam. 62
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 विश्वासायासभूम्नोर्न्यसनभजनयोर्गौरवे को विशेषः  
 तत्सद्भावेऽपि धर्मान्तर इव घटते कर्तृभेदाद्विकल्पः ।  
 तद्भेदो रङ्गशायिन्ननितरगतिताद्युत्थशोकातिरेकात्  
 सद्विद्यादौ विकल्पस्त्वभिमतिभिदया तेन तत्रैकराश्यम् ॥ १७॥
+</details>
 </details>
 
 
@@ -1173,6 +1190,8 @@ The answer is: a saadhakan can choose one of the Upanishadic vidhyAs to engage i
 शरण-वरण-वाणी सर्व+++(-फल)+++-हेतुस् तथाऽसौ  
 कृपण-भजन-निष्ठा बुद्धि-दौर्बल्य-काष्ठा ॥ १८॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>रामस्वामी (En)</summary>
 
@@ -1188,7 +1207,6 @@ If without understanding the merit of prapatti, a person takes to Bhaktiyoga for
 
 This sloka is in the malinee metre.
 </details>
-
 
 <details><summary>शठकोपः En</summary>
 
@@ -1208,13 +1226,13 @@ The Prapatthi performed by chEtanams at Your sacred feet has the power to yield 
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 ध्रृवमधिकृतिभेदात्कर्मवद्रङ्गशायिन्  
 फलति फलमनेकं त्वत्पदे भक्तिरेका ।  
 शरणवरणवाणी सर्वहेतुस्तथाऽसौ  
 कृपणभजननिष्ठा बुद्धिदौर्बल्यकाष्ठा ॥ १८॥
+</details>
 </details>
 
 
@@ -1225,6 +1243,8 @@ The Prapatthi performed by chEtanams at Your sacred feet has the power to yield 
 विश्वास-प्रतिबन्धि-चिन्तनम् इदं +++(नारायणत्वं→)+++ **पर्यस्यति** न्यस्यतां  
 रङ्गाधीश रमा-पतित्व-सु-भगं नारायणत्वं तव ॥ १९॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>रामस्वामी (En)</summary>
 
@@ -1249,7 +1269,6 @@ The several qualities of the Lord that are really corollaries derivable from His
 
 This sloka is in Sardoola vikreedita metre.  
 </details>
-
 
 <details><summary>शठकोपः En</summary>
 
@@ -1312,13 +1331,13 @@ Thus His naarAyaNathvam and Swamithvam that are answers for the five doubts that
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 कर्तव्यं सकृदेव हन्त कलुषं सर्वं ततो नश्यति  
 ब्रह्मेशादिसुदुर्लभं पदमपि प्राप्यं मया द्रागिति ।  
 विश्वासप्रतिबन्धिचिन्तनमिदं पर्यस्यति न्यस्यतां  
 रङ्गाधीश रमापतित्वसुभगं नारायणत्वं तव ॥ १९॥
+</details>
 </details>
 
 ## आचार्य-कटाक्षः
@@ -1330,6 +1349,8 @@ Thus His naarAyaNathvam and Swamithvam that are answers for the five doubts that
 त्वन्-मूल-देशिक-**कटाक्ष-निपातम्** आद्यम् ॥ २०॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>रामस्वामी (En)</summary>
 
 Ranganatha ! I am one who has committed very heinous sins; Because of want of strength (Sakthi) I have been unable to take to Gnanayaogam,, Karmayogam or Baktiyogam at any time; I have now uttered the Dwaya mantra by way of prapatti;I reckon that my only strength lies in the setting of Acharya kataksha on me at first by Thy instrumentality.
@@ -1340,7 +1361,6 @@ Though the words in the sloka refer to swamishtai or performance of prapatti by 
 
 This sloka is in the vasantatilaka metre. 
 </details>
-
 
 <details><summary>शठकोपः En</summary>
 
@@ -1365,13 +1385,13 @@ Your benevolence \(Isvarasya souhArtham\) is the prime factor for AchArya Prapat
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 धीकर्मभक्तिरहितस्य कदाऽप्यशक्त्या  
 रङ्गेश भावकलुषप्रणतिद्वयोक्तेः ।  
 मन्ये बलं प्रबलदुष्कृतशालिनो मे  
 त्वन्मूलदेशिककटाक्षनिपातमाद्यम् ॥ २०॥
+</details>
 </details>
 
 
@@ -1382,6 +1402,8 @@ Your benevolence \(Isvarasya souhArtham\) is the prime factor for AchArya Prapat
 +++(उभयाभाव-दृष्टान्तः→)+++ **भुङ्क्ते** भोगान् अ-विदित-नृपः सेवकस्यार्भकादिः  
 त्वत्-सम्प्राप्तौ **प्रभवति** तथा देशिको मे दयालुः ॥ २१॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>रामस्वामी (En)</summary>
 
@@ -1401,7 +1423,6 @@ This sloka tells us in so many words "entust yourself to an Acharya"
 
 Mandaakraanta is the metre of this sloka.
 </details>
-
 
 <details><summary>शठकोपः En</summary>
 
@@ -1442,13 +1463,13 @@ So also my ācārya , who is compassionate, is capable of making me attain Thee,
 तृतीय-दृष्टान्तं तान् अपेक्षिक्कैय्-अण्ड्रिक्क् एय् इरुक्क कृपा-मात्रत्ताल् आचार्यानुष्ठित-प्रपत्ति-विषयी-भूतरैप् पट्र"
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 अन्धोऽनन्धग्रहणवशगो याति रङ्गेश यद्वत्  
 पङ्गुर्नौकाकुहरनिहितो नीयते नाविकेन ।  
 भुङ्क्ते भोगानविदितनृपः सेवकस्यार्भकादिः  
 त्वत्सम्प्राप्तौ प्रभवति तथा देशिको मे दयालुः ॥ २१॥
+</details>
 </details>
 
 
@@ -1459,6 +1480,8 @@ So also my ācārya , who is compassionate, is capable of making me attain Thee,
 **श्रुत्वा** वरं तद्-अनुबन्ध-**मदावलिप्ते**  
 नित्यं **प्रसीद** भगवन् मयि रङ्गनाथ ॥ २२॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>विश्वास-टिप्पनी</summary>
 
@@ -1471,7 +1494,6 @@ So also my ācārya , who is compassionate, is capable of making me attain Thee,
 न चात्र मूले प्रसादमात्रेण मोक्षदानं सूच्यते -  
 कामं प्रपत्तिप्रयोग-गत-क्षुद्र-दोष-क्षमाभिप्रायो ऽस्तु। 
 </details>
-
 
 <details><summary>रामस्वामी (En)</summary>
 
@@ -1489,7 +1511,6 @@ As in sloka 3 ante where Krishna was put before Rama, யது ரகு து
 
 This sloka is in the Vasantatilaka metre.
 </details>
-
 
 <details><summary>शठकोपः En</summary>
 
@@ -1515,13 +1536,13 @@ Oh Ranganatha\! Oh My Lord\! You assured RaamAnujA about the fulfilment of his a
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 उक्त्या धनञ्जयविभीषणलक्ष्यया ते  
 प्रत्याय्य लक्ष्मणमुनेर्भवता वितीर्णम् ।  
 श्रुत्वा वरं तदनुबन्धमदावलिप्ते  
 नित्यं प्रसीद भगवन्मयि रङ्गनाथ ॥ २२॥
+</details>
 </details>
 
 ## लोक-यात्रा-भरो ऽपि तस्य
@@ -1532,6 +1553,8 @@ Oh Ranganatha\! Oh My Lord\! You assured RaamAnujA about the fulfilment of his a
 **विरमति न** कदाचिन् मोहतो हा **हतोऽहं**  
 विषम-विषय-चिन्ता-मेदुरा मे दुराशा ॥ २३॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>रामस्वामी (En)</summary>
 
@@ -1545,7 +1568,6 @@ This sloka in the same form is seen in the Tenth Act of Sankalapa Suryodaya (Slo
 
 In sloka 7 of Ashtabhujashtakam, Desika says that he becomes ashamed when he thinks of how he ascends aloft in the spiritual ladder and how he again falls to the ground, — all this notwithstanding the fact that the Merciful Lord, our Refuge, waits nearby determined to help us– சரண்யபூதே த்வயி பத்தகக்ஷ்யே Malinee is the metre of this sloka. 
 </details>
-
 
 <details><summary>शठकोपः En</summary>
 
@@ -1570,11 +1592,11 @@ The upadEsam about the SaraNaagathy doctrines were concluded with the previous \
 One can not let down the guard against any temptations that will tempt us towards the vishaya sukhams driven by the chEshtais of the indhriyams. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 सकृदपि विनतानां सर्वदे सर्वदेहिन्युपनिषदभिधेये भागधेये विधेये ।  
 विरमति न कदाचिन्मोहतो हा हतोऽहं विषमविषयचिन्तामेदुरा मे दुराशा ॥ २३॥
+</details>
 </details>
 
 
@@ -1585,6 +1607,8 @@ One can not let down the guard against any temptations that will tempt us toward
 **दत्ते** रङ्गी निजम् अपि पदं देशिकादेश-काङ्क्षी,  
 किं ते चिन्ते परम् अभिमतं **खिद्यसे** यत् पुनस् त्वम् ॥ २४॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>रामस्वामी (En)</summary>
 
@@ -1606,7 +1630,6 @@ Readers would have noted that as in the previous sloka, this sloka is not addres
 
 
 </details>
-
 
 <details><summary>शठकोपः En</summary>
 
@@ -1631,13 +1654,13 @@ Lord RanganAthan welcomes and obeys the wishes of the SadAchAryans. He is theref
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 यावज्जीवं जगति नियतं देहयात्रा भवित्री  
 त्यक्ताः सर्वे त्रिचतुरदिनग्लानभोगा नभोगाः ।  
 दत्ते रङ्गी निजमपि पदं देशिकादेशकाङ्क्षी  
 किं ते चिन्ते परमभिमतं खिद्यसे यत् पुनस्त्वम् ॥ २४॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1648,6 +1671,8 @@ Lord RanganAthan welcomes and obeys the wishes of the SadAchAryans. He is theref
 **अणुगुणयितुम् ईहे न** प्रभून् अ-प्रभूतान् ॥ २५॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>रामस्वामी (En)</summary>
 
 When the great Mukunda with infinite , mercy which cannot be shaken even by offences performed again and again is there , bearing loads and loads of our yoga and kshema, I do not desire to propitiate small persons regarding themselves as lords and having their minds tainted by pride, which sticks to them as firmly as the hard cement known as vajralepa.
@@ -1656,7 +1681,6 @@ Swamy Desikan cautons us, in this sloka, against a pitfall in which we are likel
 
 My Lord being there with unbounded mercy towards me which will not vane even if I continue to comit sins again and again, who has taken up the big load of my yoga and kshema as per his promise to Arjuna (யோகக்ஷேமம் வஹாம்யஹம்) Why should I attempt to please and propitiate the haughty men of this world with minds steeped in pride which sticks like வஜ்ரலேபா (a kind of hard cement). A sloka very reminiscent of the poet’s Vairagya Panchakam. (Metre : Malinee). 
 </details>
-
 
 <details><summary>शठकोपः En</summary>
 
@@ -1677,13 +1701,13 @@ The great Mukundhan, the Moksha Daayakan, has taken up the duties as promised of
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 अपि मुहुरपराधैरप्रकम्प्यानुकम्पे  
 वहति महति योगक्षेमवृन्दे मुकुन्दे ।  
 मदकलुषमनीषावज्रलेपावलेपान्  
 अणुगुणयितुमीहे न प्रभूनप्रभूतान् ॥ २५॥
+</details>
 </details>
 
 
@@ -1695,6 +1719,8 @@ The great Mukundhan, the Moksha Daayakan, has taken up the duties as promised of
 स्वामिन्य् आत्मनि वेङ्गटेश्वर-कवेः **स्वेनार्पितो** ऽयं भरः ॥ २६॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>रामस्वामी (En)</summary>
 
 Mother! My speech! Give up uttering words of flattery about men. O ! my body! Be satisfied that what has been got till now is enough. My mind ! I take satisfaction in the feeling that enough of humiliation has been obtained (till now) by the wretched stay before the house front of misers. (All of you understand that) Poet Venkateshwara’s burden (atmarakshaabharam) has been offered by himself to ( placed at the feet of) Ranganatha who is the ultimate end and meaning of all words, whose glory is ever (attended) increased by great bliss, who is the Lord and master of all, and who is the soul of all beings.
@@ -1705,7 +1731,6 @@ In spite of our determination not to praise the rich men of this earth, our spee
 
 The burden of my protection has been consigned to Him By whom? ஸ்வேத By Himself. ஸ்வாமிந் ந்யஸ்யதிமாம் ஸ்வயம் (Nyasa Dasakam 3) and அசீகர த்ஸ்வயம்ஸ்வஸ்மிந் (ibid 10) Of course the word ஸ்வேந  can give the meaning by the poet himself. Whether it is swanishtai or Acharyanishtai, by way of Sathvika Sankalpa (sloka 3 of Nyasa Dasakam quoted above) and sathvika Thyaga (sloka 10) it is the Lord who had the prapatti performed. (Metre-  Sardoola Vikreeditam) 
 </details>
-
 
 <details><summary>शठकोपः En</summary>
 
@@ -1731,13 +1756,13 @@ Therefore my thri KaraNams, worship Him with unwavering focus\!
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 मातर्भारति मुञ्च मानुषचटून्हे देह लब्धैरलं  
 लुब्धद्वारदुरासिकापरिभवैस्तोषं जुषेथा मनः ।  
 वाचः सीमनि रङ्गधामनि महानन्दोन्नमद्भूमनि  
 स्वामिन्यात्मनि वेङ्गटेश्वरकवेः स्वेनार्पितोऽयं भरः ॥ २६॥
+</details>
 </details>
 
 
@@ -1748,6 +1773,8 @@ Therefore my thri KaraNams, worship Him with unwavering focus\!
 मीलच्-चक्षुषि वेल्लित+++(=कम्पित)+++-भ्रुणि मुहुर् दत्तावमानाक्षरे  
 भीमे कस्यचिद् आढ्यकस्य वदने भिक्षा-विलक्षां दृशम् +++(→कदर्याश्रयाम्)+++ ॥ २७॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>रामस्वामी (En)</summary>
 
@@ -1767,7 +1794,6 @@ I shall never again look at such a person, or rather, my eyes abashed at begging
 
 metre: Sardoola Vikreedita.
 </details>
-
 
 <details><summary>शठकोपः En</summary>
 
@@ -1793,13 +1819,13 @@ Oh Ranga\! adiyEn’s mind leaps with joy to perform kaimkaryam for You in a sta
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 दास्यं लास्यवताऽनुमत्य मनसा रङ्गेश्वर त्वत्पदे  
 नित्यं किङ्करवाण्यहं न तु पुनः कुर्यां कदर्याश्रयाम् ।  
 मीलच्चक्षुषि वेल्लितभ्रुणि मुहुर्दत्तावमानाक्षरे  
 भीमे कस्यचिदाढ्यकस्य वदने भिक्षाविलक्षां दृशम् ॥ २७॥
+</details>
 </details>
 
 
@@ -1810,6 +1836,8 @@ Oh Ranga\! adiyEn’s mind leaps with joy to perform kaimkaryam for You in a sta
 "स्वामिन् **पाहि**, **दयस्व** देव, कुशलिन् **जीव**, प्रभो **भावयेति**"  
 आलापान् अवलेपिषु **प्रलपितुं जिह्रेति** जिह्वा मम ॥ २८॥+++(5)+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>रामस्वामी (En)</summary>
 
@@ -1824,7 +1852,6 @@ In the place of kusalam some editions have Kusalin. It will then be an address "
 
 This sloka also is in Sardoola vikreedita metre.
 </details>
-
 
 <details><summary>शठकोपः En</summary>
 
@@ -1841,13 +1868,13 @@ Oh RanganAtha\! You are nirvyAja sahishNu \(one who forgives all aparAdhams with
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 त्वय्येकाञ्जलिकिङ्करे तनुभृतां निर्व्याजसर्वंसहे  
 कल्याणात्मनि रङ्गनाथ कमलाकान्ते मुकुन्दे स्थिते ।  
 स्वामिन्पाहि दयस्व देव कुशलिन्जीव प्रभो भावयेति  
 आलापानवलेपिषु प्रलपितुं जिह्रेति जिह्वा मम ॥ २८॥
+</details>
 </details>
 
 
@@ -1858,6 +1885,8 @@ Oh RanganAtha\! You are nirvyAja sahishNu \(one who forgives all aparAdhams with
 परिमित-देश-काल-फलदान् फल-दाकृतिकान्+++(4)+++  
 **कथम् अधिकुर्महे** विधि-शिव-प्रमुखान् अमुकान् ॥ २९॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>रामस्वामी (En)</summary>
 
@@ -1877,7 +1906,6 @@ This sloka of Desika is very reminiscent of the pasuram of the Alwar. It is on t
 
 (Metre =  Naradhatakam)
 </details>
-
 
 <details><summary>शठकोपः En</summary>
 
@@ -1916,13 +1944,13 @@ are the ones, who grant their boons limited by place and time. How can we get ne
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 त्वयि सति रङ्गधुर्य शरणागतकामदुधे  
 निरुपधिकप्रवाहकरुणापरिणाहवति ।  
 परिमितदेशकालफलदान्फलदाकृतिकान्  
 कथमधिकुर्महे विधिशिवप्रमुखानमुकान् ॥ २९॥
+</details>
 </details>
 
 ## उपसंहारः
@@ -1934,6 +1962,8 @@ are the ones, who grant their boons limited by place and time. How can we get ne
 नित्यासङ्ख्य-विसीम-भूति-गुणयोर् **यायाम्** अनायासतः  
 सेवा-सम्पदम् इन्दिरेश युवयोर् ऐकान्तिकात्यन्तिकीम् ॥ ३०॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>रामस्वामी (En)</summary>
 
@@ -1947,7 +1977,6 @@ There is no longer any let or hindrance in the way of my obtaining sevaasampadam
 
 Swamy Kumaravaradacharya in his short commentary on this sloka draws attention to Ashtakshara mantra and points out how the three words which go to make up that mantra signifying seshatva (pranavam) paaratantriya (Namas நம:) and kainkarya- purushartha (ஆய in நாராயணாய) are elaborated in this sloka. Note how the sloka starts with the word ஓம் which is pranava, though the meaning intended here is respectful acceptance.
 </details>
-
 
 <details><summary>शठकोपः En</summary>
 
@@ -2020,13 +2049,13 @@ Swamy admits exultingly that there is no more hindrance to the dhivya dampathis 
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 ओमित्यभ्युपगम्य रङ्गनृपतेऽनन्योचितां शेषतां  
 स्वातन्त्र्यादिमयीमपोह्य महतीमाद्यामविद्यास्थितिम् ।  
 नित्यासङ्ख्यविसीमभूतिगुणयोर्यायामनायासतः  
 सेवासम्पदमिन्दिरेश युवयोरैकान्तिकात्यन्तिकीम् ॥ ३०॥
+</details>
 </details>
 
 
@@ -2037,6 +2066,8 @@ Swamy admits exultingly that there is no more hindrance to the dhivya dampathis 
 नीतं त्वत्कैस् त्वया वा निरवधिक-दयोद्भूत-बोधादि-रूपं  
 +++(5)+++त्वद्-भोगैक--स्व-भोगं दयितम् अनुचरं त्वत्-कृते **मां कुरुष्व** ॥ ३१॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>रामस्वामी (En)</summary>
 
@@ -2050,7 +2081,6 @@ What happens after this body perishes is dealt with in the second half of this s
 This is what Lakshmana also prays for in the sloka referred to above. க்ருதார்த்தோஹம் பவிஷ்யாமி தவசார்த்த: ப்ரகல்பதேவி become a கிருதார்த்த:one happy and content at having realised his desire; and you too, Rama will have your desires achieved. (Ayodhyakanda31-24)
 Metre:  Sragdhara.
 </details>
-
 
 <details><summary>शठकोपः En</summary>
 
@@ -2100,13 +2130,13 @@ adiyEn has approached a SadAchAryan and have performed now MokshArtha SaraNaagat
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 आचार्याद्रङ्गधुर्य द्वयसमधिगमे लब्धसत्तं तदात्वे  
 विश्लिष्टाश्लिष्टपूर्वोत्तरदुरितभरं यापितारब्धदेहम् ।  
 नीतं त्वत्कैस्त्वया वा निरवधिकदयोद्भूतबोधादिरूपं  
 त्वद्भोगैकस्वभोगं दयितमनुचरं त्वत्कृते मां कुरुष्व ॥ ३१॥
+</details>
 </details>
 
 
@@ -2117,6 +2147,8 @@ adiyEn has approached a SadAchAryan and have performed now MokshArtha SaraNaagat
 इहामुत्राप्य् एष प्रणत-जन-चिन्ता-मणि-गिरिः  
 स्व-पर्यङ्के सेवां **दिशति** फणि-पर्यङ्क-रसिकः ॥ ३२॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>रामस्वामी (En)</summary>
 
@@ -2130,7 +2162,6 @@ The Lord is referred to as ப்ரணதஜந சிந்தாமணி க
 These He bestows on us here in Srirangam and also over there in Paramapada. இஹ அமுத்ரச That is why the Alwars like to continue here where they get all they desire to have. Tondaradippodi Alwar prefers Srirangam to Srivaikuntam. இச்சுவை தவிர யான் போய் இந்திரலோகமாளும் அச்சுவை பெறினும் வேண்டேன் அரங்கமா நகருளானே.
 </details>
 
-
 <details><summary>शठकोपः En</summary>
 
 Swamy Desikan states that this Sri Sookthi arose from his mouth as a direct result of the command of Lord RanganAtha. It is His divine command \(dhivya Ajn~aa\) that arose from His own lotus face \(sva-mukhAmbhOja udhitham\). The Lord of Srirangam is resting happily on His huge bed of Aadhi Seshan like a mountain made up of chinthAmaNi gems and grants all the boons that the devotees desire. For those, who recite this Sri Sookthi of nyAsa tilakam, He blesses them with Kaimkarya PrApatthi to Him in this world as He stays in His reclining posture. In the other world, He grants Kaimkarya saamrAjyam from His seated position on the throne of AadhisEshan. 
@@ -2142,13 +2173,13 @@ Sri D. Ramaswamy IyengAr has a wonderful observation about the origin of this Sr
 May this humble effort to collate the commentary from five AchAryAs please the Lord of Srirangam\! May His divine consort make us the object of Dayaa of Her Lord\! May Swamy Desikan, who opened our eyes to the splendour of SaraNaagathy by building upon the foundation laid by His PoorvAchAryAs live forever in AasthikA’s minds\! 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 विधानं रङ्गेशादधिगतवतो वेङ्गटकवेः  
 स्फुरद्वर्णं वक्त्रे परिकलयतां न्यासतिलकम् ।  
 इहामुत्राप्येष प्रणतजनचिन्तामणिगिरिः  
 स्वपर्यङ्के सेवां दिशति फणिपर्यङ्करसिकः ॥ ३२॥
+</details>
 </details>
 
 इति वेदान्तदेशिकविरचितं न्यासतिलकं सम्पूर्णम् ।

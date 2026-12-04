@@ -2,9 +2,12 @@
 title = "०८ न देहः"
 +++
 ## देहात्मवादः
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 The purva paksha or prima facie view that body is the soul on the evidence of perception. The case for the identity of soul and body
+</details>
 </details>
 
 
@@ -12,19 +15,22 @@ The purva paksha or prima facie view that body is the soul on the evidence of pe
 
 ननु देहम् एवात्मानं प्रत्यक्षतः प्रतिद्यामहे । 
 </details>
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 On the strength of perception we consider the body itself to be the soul.
 </details>
+
 <details><summary>मूलम्</summary>
 
 ननु देहम् एवात्मानं प्रत्यक्षतः प्रतिद्यामहे । 
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 उक्तम् आत्म-तत्त्वम् असहमानः शरीरात्मवादी चार्वाकः प्रत्य्-अवतिष्ठते "ननु देहम् एवे"ति । प्रत्यक्षं हि मुख्यं प्रमाणम् । न च तदतिलङ्घनेन कश्चनार्थः साधयितुं शक्यते ।  
+</details>
 </details>
 
 
@@ -33,10 +39,13 @@ On the strength of perception we consider the body itself to be the soul.
 अहं जानामीति ज्ञाता ह्य् आत्मा  
 "अहम्" इति चकास्ति । 
 </details>
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 In the cognition 'I know', the atman who is indeed the knower, shines, forth as the 'I';
 </details>
+
 <details><summary>मूलम्</summary>
 
 अहं जानामीति ज्ञाता ह्य् आत्मा अहम् इति चकास्ति । 
@@ -46,6 +55,7 @@ In the cognition 'I know', the atman who is indeed the knower, shines, forth as 
 
 प्रत्यक्षं च स्थौल्यादियोगिनं देहम् एव ज्ञातारम् अहम्-अर्थम् आत्मानं प्रतिपादयतीति देह एवात्मेति भावः । 
 </details>
+</details>
 
 
 ### अहङ्कार-सम्बन्धः
@@ -54,10 +64,13 @@ In the cognition 'I know', the atman who is indeed the knower, shines, forth as 
 देहश् चाहङ्कार-गोचरः,  
 "स्थूलो ऽहं कृशो ऽहम्" इति दर्शनात् । 
 </details>
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 and the body is the object of the consciousness of 'I'; as is evident from the cognition 'I am stout', 'I am lean';
 </details>
+
 <details><summary>मूलम्</summary>
 
 देहश् चाहङ्कारगोचरः, स्थूलो ऽहं कृशो ऽहम् इति दर्शनात् । 
@@ -67,19 +80,24 @@ and the body is the object of the consciousness of 'I'; as is evident from the c
 
 देहस्यैवाहम्बुद्धिविषयत्वम् उपपादयति "देहश् चे"त्यादि-वाक्यद्वयेन । 
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 देहस्य हि स्थौल्यादि-योगः । 
 </details>
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 in fact, stoutness and the like relate only to the body;
 </details>
+
 <details><summary>मूलम्</summary>
 
 देहस्य हि स्थौल्यादियोगः । 
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -87,10 +105,13 @@ in fact, stoutness and the like relate only to the body;
 अतस् तत्-समानाधिकरणतया ऽयम् अहङ्कारः  
 शरीरालम्बन इत्य् अवश्यम् आश्रयणीयम् । 
 </details>
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 hence, as the 'I' is put in apposition with ‘lean', 'stout', etc., it must necessarily be admitted to have the body for its object.
 </details>
+
 <details><summary>मूलम्</summary>
 
 अतस् तत्समानाधिकरणतयायम् अहङ्कारः शरीरालम्बन इत्य् अवश्यम् आश्रयणीयम् । 
@@ -101,16 +122,20 @@ hence, as the 'I' is put in apposition with ‘lean', 'stout', etc., it must nec
 "अत" इति । तत्-समानाधिकरणतया देहाभिन्नार्थविषयकतया । इत्थं भावे तृतीया । अयम् अहङ्कारः स्थूलो ऽहम् इत्य् अहं-प्रत्ययः प्रत्यक्ष-रूपः ।  
 शरीरालम्बनः शरीर-विषयकः । शिष्टं स्पष्टम् ।
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इतरथा +++(प्रत्यक्षातिक्रमे)+++ सकल-लौकिक-परीक्षक-व्यवहारोपरोधश् च । 
 </details>
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 Otherwise, all usage, popular and learned, would be meaningless.
 </details>
+
 <details><summary>मूलम्</summary>
 
 इतरथा सकल-लौकिक-परीक्षक-व्यवहारोपरोधश् च । 
@@ -120,6 +145,7 @@ Otherwise, all usage, popular and learned, would be meaningless.
 
 प्रत्यक्षातिक्रमे दोषम् आह "इतरथे"ति । प्रत्यक्ष-मूला हि व्यवहाराः समुपलभ्यन्ते पण्डित-पामर-साधारणा अर्थ-क्रिया-कारिणो मुख्या एव । तद्-विरोधः प्रत्यक्षातिक्रमे प्रसज्यते इत्य् अर्थः । 
 </details>
+</details>
 
 
 ### न लाक्षणिकः
@@ -128,10 +154,13 @@ Otherwise, all usage, popular and learned, would be meaningless.
 न चायं लाक्षणिको व्यवहारः +++(देहपरः)+++,  
 +++(देहातिरिक्तस्य)+++ मुख्य-वृत्ति-भूमेः पृथग् असिद्धत्वात् । 
 </details>
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 It cannot be maintained that here (in statements like 'I am stout') the 'I' denotes the body by a figure of speech (lakṣaṇa), because there is no other place where it can possibly be said to have a primary significance.
 </details>
+
 <details><summary>मूलम्</summary>
 
 न चायं लाक्षणिको व्यवहारः, मुख्यवृत्तिभूमेः पृथग् असिद्धत्वात् । 
@@ -146,6 +175,7 @@ It cannot be maintained that here (in statements like 'I am stout') the 'I' deno
 प्रतिक्षेप-युक्तिम् आह "मुख्ये"ति । अहम्-पद-शक्ति-विषयस्य देह-व्यतिरिक्तस्यानुपलम्भ-निरस्तत्वाद्  
 देह एव मुख्यत्वम् अहम्-प्रत्यय-व्यवहारयोर् इति भावः । 
 </details>
+</details>
 
 ### अवयवाप्रकाशे न विरोधः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -155,10 +185,13 @@ It cannot be maintained that here (in statements like 'I am stout') the 'I' deno
 येन +++("अहं जानामी"त्य् अनेन "हस्तो जानाती"तीव →)+++ तद्-अन्वयाभावाज्  
 "जानामी"ति प्रत्ययः शरीरातिरिक्तम् अवगमयेत् +++(वक्ष्यमान-कारणैः)+++-   
 </details>
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 Again, it cannot be said that if the consciousness of the 'I' as knower has for its object the body which consists of several parts, the knowledge of the body should be accompanied by a knowledge of its parts, colour, etc. But as such a knowledge of bodily parts and colour does not appear, the cognition 'I know' would reveal the presence of something other than the body.
 </details>
+
 <details><summary>मूलम्</summary>
 
 न चानेकावयवयोगि-शरीरालम्बनत्वे ज्ञात्रवभासस्य तदीय-रूपावयवाद्यवभासेनान्वयिना भवितव्यम्, येन तदन्वयाभावाज् जानामीति प्रत्ययः शरीरातिरिक्तम् अवगमयेत्  
@@ -182,6 +215,7 @@ Again, it cannot be said that if the consciousness of the 'I' as knower has for 
 न तु शरीरं सावयवम् इति नियम-फलम् । ज्ञातृत्व-प्रत्यक्षं शरीराविषयकम्, तद्-अवयवाविषयकत्वात् ।  
 यद्य् अवयविविषयं तत्तद्-अवयव-गोचरम्, यथा घटादिप्रत्यक्षम् इत्य् अत्र प्रयोगे निरुक्त-नियमस्योपयोगः ।  
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -189,15 +223,19 @@ Again, it cannot be said that if the consciousness of the 'I' as knower has for 
 बाह्येन्द्रियप्रत्यक्ष एव तथा +++(अवयवि-प्रकाशे ऽवयव-प्रकाश इति)+++ नियम-दर्शनात्,  
 स्वान्तस्य ++++(सुखाद्य्-)+++आन्तरगुणाधारतावभास एव सामर्थ्य-नियमात्,
 </details>
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 Such a necessity (of the knowledge of parts and shapes accompanying the apprehension of an object) is found to exist only in the case of perception arising from the external senses. The capacity of the mind is restricted to the manifestation of the soul's character of being the seat of internal qualities.
 </details>
+
 <details><summary>मूलम्</summary>
 
 बाह्येन्द्रियप्रत्यक्ष एव तथा नियमदर्शनात्   
 स्वान्तस्यान्तरगुणाधारतावभास एव सामर्थ्यनियमात् 
 </details>
+
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 निरुक्त-नियमस्यासम्भवे हेतुम् आह "बाह्ये"ति । सहचार-दृष्टेर् हि नियम-विज्ञानम् ।  
@@ -217,6 +255,7 @@ Such a necessity (of the knowledge of parts and shapes accompanying the apprehen
 
 बाह्यत्वे ऽपि शरीरस्य ज्ञानाद्य्-उपरागेणान्तरत्वम् इत्य् अभिमानः । 
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -224,10 +263,13 @@ Such a necessity (of the knowledge of parts and shapes accompanying the apprehen
 अनवधृतावयव-विशेषस्याप्य् अनेकावयव-योगिनो  
 महिम-गुण-शालिनः त्र्य्-अणुकस्य प्रथम-प्रत्यक्षाभ्युपगमात् +++(अवयवि-प्रकाशे नावयव-ग्रहण-नियमः)+++,  
 </details>
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 In fact, (even in the case of external perception) there is no necessity for the apprehension of number, magnitude, etc., because though its parts are not comprehended, a triad of atoms consisting of many parts and possessing visible magnitude is admitted to be the minimum visible entity;
 </details>
+
 <details><summary>मूलम्</summary>
 
 अनवधृतावयवविशेषस्याप्य् अनेकावयवयोगिनो महिमगुणशालिनः त्र्यणुकस्य प्रथमप्रत्यक्षाभ्युपगमात्,  
@@ -237,16 +279,20 @@ In fact, (even in the case of external perception) there is no necessity for the
 
 अवयवि-गोचर-बाह्य-प्रत्यक्षत्व-व्यापकं तद्-अवयव-गोचरत्वम् इति नियमे ऽपि व्यभिचारम् आह "अनवधृते"ति । त्र्य्-अणुक-चाक्षुषे ऽतीन्द्रियत्वेन तद्-अवयवस्याग्रहाद् व्यभिचार इति भावः । अनेकावयव-योगिनः अनेकावयव-समवेतस्य, स्व-समवेत-समवायेन अनेकावयव-विशिष्टस्य । महिम-गुण-शालिनः महत्-परिमाणवतः । त्रसरेणु-प्रत्यक्षानन्तरं चाक्षुष-द्रव्यत्वादिना तस्य सावयवत्वानुमानाद् उपनीत-द्व्यणुक-भानं द्वितीयादि-त्र्य्-अणुक-प्रत्यक्षे सम्भवतीति व्यभिचार-स्थलं त्र्य्-अणुक-प्रत्यक्षं प्रथमत्वेन विशेषितम् । 
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वायोश् च त्वग्-इन्द्रियेण स्पर्शाधिष्ठान-मात्रतयोपलम्भ-दर्शनाच् च +++(अवयवि-प्रकाशे नावयव-ग्रहण-नियमः)+++। 
 </details>
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 and because air is known to be perceived by the sense of touch only as the seat of contact (and not as a whole consisting of parts).
 </details>
+
 <details><summary>मूलम्</summary>
 
 वायोश् च त्वगिन्द्रियेण स्पर्शाधिष्ठानमात्रतयोपलम्भदर्शनाच् च । 
@@ -255,6 +301,7 @@ and because air is known to be perceived by the sense of touch only as the seat 
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 ननु योग्यावयवकावयवि-बाह्य-प्रत्यक्षस्य तद्-अवयव-गोचरत्वम् इति नियमो ऽस्त्व् इति चेत् तत्रापि तं दोषम् आह "वायोश् चे"ति । स्पर्शवत्त्व-मात्रेण वायु-स्पर्शने तद्-अवयव-विषयकत्वाभावात् तत्र व्यभिचारो निरुक्त-नियमस्येति भावः । सत्य् एवावधाने वाय्व्-अवयवादि-ग्रहः । अन्यदा तु त्वक्-सन्निकृष्टस्य वायोः स्पर्शवत्त्वेनैवोपलम्भ इत्य् अभिमानः । 
+</details>
 </details>
 
 
@@ -266,10 +313,13 @@ and because air is known to be perceived by the sense of touch only as the seat 
 यथा च तत्र बाह्य-प्रत्यक्ष-गोचर एव सङ्ख्या-परिमाणादि-ग्रहण-नियमः  
 +++(तथेहापि)+++।
 </details>
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 Even when something other than the body is taken to be the object of self-consciousness, there is no knowledge of its other qualities; likewise, here too (when the body is the object of self-consciousness, there is no knowledge of its parts and colours).
 </details>
+
 <details><summary>मूलम्</summary>
 
 देहव्यतिरिक्तात्मगोचरत्वे ऽपि यथा तदीयगुणान्तराग्रहणम्, तथेहापि । 
@@ -286,11 +336,15 @@ Even when something other than the body is taken to be the object of self-consci
 
 
 </details>
+</details>
 
 ### अचेतनता?
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 The purvapakşin's criticism of the position that the body is not the self:-
+</details>
 </details>
 
 
@@ -304,10 +358,13 @@ The purvapakşin's criticism of the position that the body is not the self:-
 न शरीर-विशेष-गुणश् चेतन्यम्,  
 अयावच्-छरीर-भावित्वाच् च
 </details>
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 In each of the infinitesimal atoms consciousness is not met with and if it be accepted (that each super-sensible atom possesses consciousness), there will result belief in several thousands of intelligent beings in one and the same body; and as the special quality of the effect cannot but be based on the quality of the cause, and as consciousness does not continue as long as the body lasts, consciousness cannot be a special quality of the body.
 </details>
+
 <details><summary>मूलम्</summary>
 
 एवं च प्रत्येकं परमाणुषु चैतन्यानुपलब्धेः, तदभ्युपगमे चैकशरीर एवानेकसहस्रचेतनापातात्, अकारणगुणपूर्वकस्य कार्यद्रव्यवर्तिनो विशेषगुणस्यासम्भवान् न शरीरविशेषगुणश् चेतन्यम्, 
@@ -323,6 +380,7 @@ In each of the infinitesimal atoms consciousness is not met with and if it be ac
 द्वितीयानुमाने च यो यः कार्य-द्रव्य-विशेष-गुणः स स यावद्-द्रव्य-भावीति सामान्यतो व्यतिरेक-व्याप्तिः पीलु-पाक-नयेन वाच्या । 
 
 </details>
+</details>
 
 
 ### प्रत्यक्ष-बाधा
@@ -332,10 +390,13 @@ In each of the infinitesimal atoms consciousness is not met with and if it be ac
 प्रत्यक्ष-बाधित-विषयतया  
 न पराक्रमितुं क्षमन्ते । +++(5)+++
 </details>
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 These and other kinds of arguments based on reasoning are lacking in force, as they teach what is contradicted by direct perception.
 </details>
+
 <details><summary>मूलम्</summary>
 
 इत्यादयो ऽनुमानभेदाः प्रत्यक्षबाधितविषयतया न पराक्रमितुं क्षमन्ते । 
@@ -351,6 +412,7 @@ These and other kinds of arguments based on reasoning are lacking in force, as t
 
 न पराक्रमितुं क्षमन्ते देह-चैतन्यं बाधितुं न प्रगल्भन्ते । कुतः ? प्रत्यक्ष-बाधित-विषयतया । प्रत्यक्ष-बाधेन निरुक्तानुमानानाम् एव नोदयः सम्भवति । प्रबले उपजीव्यत्वेन प्रत्यक्ष-प्रमाण-बाधनं च दुर्बलैर् एतैर् अनुमाननैर् दुष्करम् इति भावः । 
 </details>
+</details>
 
 ### विशेष-गुणः
 
@@ -359,15 +421,17 @@ These and other kinds of arguments based on reasoning are lacking in force, as t
 +++(अयावद्-द्रव्य-भावितया, अकारण-गुण-पूर्वकतया च)+++ विशेष-गुणत्वे च प्रतिषिध्यमाने  
 देह-+++(साधारण-)+++गुणत्वाभ्युपगम-प्रसङ्गश् च +++(योऽस्माभिर् वारितः)+++। 
 </details>
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 If it (consciousness) be denied to be a special quality, it will amount to its acceptance as a common quality of the body.
 </details>
+
 <details><summary>मूलम्</summary>
 
 विशेषगुणत्वे च प्रतिषिध्यमाने देहगुणत्वाभ्युपगमप्रसङ्गश् च । 
 </details>
-
 
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
@@ -392,6 +456,7 @@ If it (consciousness) be denied to be a special quality, it will amount to its a
 इति भावः । 
 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -402,10 +467,13 @@ If it (consciousness) be denied to be a special quality, it will amount to its a
 
 शरीरम् एव चेतनम् अवगमयन्ति । 
 </details>
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 Moreover, qualities such as the character of owning activities dependent on desires and of being the seat of the senses and the like, which appear in the body and not in such objects as pots, whose non-intelligent character is admitted on all hands, reveal that the body itself is the intelligent being.
 </details>
+
 <details><summary>मूलम्</summary>
 
 अपि चेच्छानुविधायि-क्रियत्वेन्द्रियवत्त्वादयः शरीरे दृश्यमानाः सम्प्रतिपन्नाचैतन्याद् घटादेर् अत्यन्तव्यावर्तमानाः शरीरम् एव चेतनम् अवगमयन्ति । 
@@ -421,6 +489,7 @@ Moreover, qualities such as the character of owning activities dependent on desi
 इन्द्रियवत्त्वादय इत्यादि-पदेन प्राणवत्त्वं ग्राह्यम् ।  
 इच्छानुविधायि-क्रियत्वं साक्षाद्-इच्छाधीन-प्रवृत्तिमत्त्वं देहस्य । घटादेस् तु देह-व्यापार-द्वारकम् एव तद् इति भावः । शरीरं चेतनावति इच्छानुविधायि-क्रियत्वाद् इन्द्रियादिमत्त्वाद् वा यन् नैवं तन् नैवं यथा घटादीति व्यतिरेकानुमानं च देहस्य चैतन्ये ऽत्र वाक्ये गर्भितम् । 
 </details>
+</details>
 
 
 #### अवयवि-विशेष-गुणः
@@ -432,10 +501,13 @@ Moreover, qualities such as the character of owning activities dependent on desi
 देहारम्भक-परमाणु-संश्लेषविशेषाद् एव  
 देहे चैतन्यस्याप्य् आविर्-भावो नानुपपन्नः । +++(4)+++
 </details>
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 It is not improper to maintain that just as the red colour, which is absent in the parts of the areca nut and betel leaf severally, emerges in the whole, on account of a particular combination of these, even so intelligence emerges in the body, only on account of a particular combination of infinitesimal atoms which give rise to it.
 </details>
+
 <details><summary>मूलम्</summary>
 
 क्रमुकफल-ताम्बूलदलावयवादिषु प्रत्येकम् अविद्यमानस्यापि रागस्येवावयविनि संयोगविशेषात्, देहारम्भक-परमाणुसंश्लेषविशेषाद् एव देहे चैतन्यस्याप्य् आविर्भावो नानुपपन्नः । 
@@ -444,6 +516,7 @@ It is not improper to maintain that just as the red colour, which is absent in t
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 कार्य-द्रव्य-विशेष-गुणत्वस्य कारण-गुण-पूर्वकत्व-व्याप्ताव् अनैकान्त्यम् अप्य् आह "क्रमुके"ति । क्रमुक-फल-सम्मिश्र-चूर्णकोपलिप्त-ताम्बूल-पत्रस्य दन्त-सङ्घट्टनैः पूर्वावयव-विनाशे तद्-अवयवानां संश्लेष-विशेषतो निष्पन्ने पिण्डितावयविनि रक्तं रूपम् अवयवेष्व् अविद्यमानं संश्लेष-विशेषत एव तेषाम् उत्पन्नम् इति तत्र व्यभिचार इति भावः । 
+</details>
 </details>
 
 
@@ -456,10 +529,13 @@ It is not improper to maintain that just as the red colour, which is absent in t
 इति चेत्; न; प्रमाणाभावात्  
 +++(यथा हरिद्रा-चूर्णे चूर्णक-जल-संयोगेनैव हि रक्तं रूपं दृष्टम्)+++। 
 </details>
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 There is no warrant for the objection that in the instance cited, from out of the infinitesimal atoms rendered red by the heat generated in the act of chewing (betel leaf and nut) in the order of binaries, etc., red colour emerges strictly only in conformity with the quality of the cause.
 </details>
+
 <details><summary>मूलम्</summary>
 
 चर्वणजनित-हुतवहसंयोग-सम्पादित-पाटलिमभिः परमाणुभिर् द्व्यणुकादिक्रमेण कारणगुणपूर्व एव तत्र रागोदय इति चेत्; न; प्रमाणाभावात् । 
@@ -468,6 +544,7 @@ There is no warrant for the objection that in the instance cited, from out of th
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 आक्षिपति "चर्वणे"ति । दन्त-सम्मर्दैः पूर्वावयविनो द्व्यणुक-पर्यन्तस्य नाशे परमाणुषु स्वतन्त्रेषु चर्वणोद्भूत-मुख्यग्निसंयोग-लक्षण-पाकवशाद् रक्त-रूपस्योत्पत्तेः कारण-गुण-पूर्वकम् एव पिण्डितावयविनि रक्तं रूपम् इति न व्यभिचार इति भाव आक्षेप्तुः । परिहरति "न प्रमाणाभाव" द् इति । संश्लेष-विशेषस्यैव क्वचिद् रूपान्तर-प्रयोजकत्वम् एष्टव्यम् । यथा हरिद्रा-चूर्णे चूर्णक-जल-संयोगेनैव हि रक्तं रूपं दृष्टम् । +++(5)+++
+</details>
 </details>
 
 
@@ -480,10 +557,13 @@ There is no warrant for the objection that in the instance cited, from out of th
 तद्-आरब्धे पटे स्फटम् उपलभमानाः  
 कथं कारण-गुण-पूर्वकत्वम् उक्त-गुणस्याध्यवस्येम ?
 </details>
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 Further, although the special quality of variegated colour is not found in white, black and other threads severally, we clear y perceive it in the cloth made out of these. How, then, can we assert that the quality of the effect is dependent on that of the cause?
 </details>
+
 <details><summary>मूलम्</summary>
 
 अपि च सितासितादितन्तुषु प्रत्येकम् अविद्यमानम् अपि चित्ररूपं विशेषगुणं तदारब्धे पटे स्फटम् उपलभमानाः कथं कारणगुणपूर्वकत्वम् उक्तगुणस्याध्यवस्येम ?
@@ -493,25 +573,29 @@ Further, although the special quality of variegated colour is not found in white
 
 तथात्रापि सम्भवात् पाक-कल्पनायां मानाभाव इति भावः । चर्वण-स्थले पीलु-पाकेनैव रूपान्तरम् इत्य् आग्रहे ऽपि स्थलान्तरे व्यभिचारम् आह "सितासिते"ति । न हि चित्र-पट-स्थले ऽवयवेषु पाक-सम्भवः । न चावयवेषु चित्रं रूपम् । तथा चावयवि-विशेष-गुणस्य स्व-सजातीयावयव-गुण-पूर्वकत्वम् इति नियमस्य चित्र-रूपे ऽनैकान्त्यम् इति भावः । साजात्यं रूपत्वाद्य् अवान्तर-जात्या विवक्षितम् । न हि नील-तन्तुभिः शुक्ल-पटारम्भः । रूपत्वादिना साजात्य-विवक्षायां तु तस्यापि प्रसङ्ग इति । 
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न चावयव-रूपातिरेकेणावयविनि चित्रं नाम रूपान्तरं नास्त्य् एव - अवयविनो ऽचाक्षुषत्व-प्रसङ्गात् +++(वक्ष्यमाण-रीत्या)+++। 
 </details>
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 Again, it cannot be said that over and above the colours of the constituent parts there is no other colour known as variegated colour in the whole; for, in that case, the whole would become imperceptible.
 </details>
+
 <details><summary>मूलम्</summary>
 
 न चावयवरूपातिरेकेणावयविनि चित्रं नाम रूपान्तरं नास्त्य् एव - अवयविनो ऽचाक्षुषत्वप्रसङ्गात् । 
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 ननु चित्रं नाम रूपान्तरं नेष्यते । न चैवं नाना-रूप-तन्तुभिर् आरब्धश् चित्र-पटो नीरूपः स्यात् । रूपादेर् व्याप्य-वृत्तित्व-नियमाद् अव्याप्य-वृत्ति-नाना-रूपवत्त्वस्य तस्मिन्नुपगमासम्भवाद् इति +++(न)+++ वाच्यम् । अवयव-रूपेणैव चाक्षुषत्वोपपत्तौ चित्र-पटस्य नीरूपत्वे ऽपि क्षति-विरहात् । 
+</details>
 </details>
 
 
@@ -520,10 +604,13 @@ Again, it cannot be said that over and above the colours of the constituent part
 अवयव-रूपैर् एव तद्-उपपादने  
 सर्वम् एव कार्य-द्रव्यं नीरूपम् आपद्येत् । +++(4)+++
 </details>
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 If it be said that the whole becomes visible only on account of the colours of the parts, it would follow that all effects would be deprived of their colours.
 </details>
+
 <details><summary>मूलम्</summary>
 
 अवयवरूपैर् एव तदुपपादने सर्वम् एव कार्यद्रव्यं नीरूपम् आपद्येत् । 
@@ -534,16 +621,20 @@ If it be said that the whole becomes visible only on account of the colours of t
 समवाय-स्व-समवायि-समवेतत्वान्यतर-सम्बन्धेनोद्भूत-रूपस्य द्रव्य-चाक्षुषे हेतुत्वोपगमाद्  
 इति चेद् अत्राह "सर्वम् एवे"ति । एवम् अवयव-रूपेणैव चाक्षुषोपपत्तेः सर्वस्याप्य् अवयविनो रूपवत्त्वं नेष्यताम् इत्य् अर्थः । 
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 (ततः) अनुभव-विरोधः, सर्व-व्यवहार-विरोधश् च । 
 </details>
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 That would contradict experience as also all usage.
 </details>
+
 <details><summary>मूलम्</summary>
 
 (ततः) अनुभवविरोधः, सर्वव्यवहारविरोधश्च । 
@@ -554,6 +645,7 @@ That would contradict experience as also all usage.
 इष्यते एवम् एव लाघवाद् इत्य् अत्राह "अनुभवे"ति । साक्षाद्-रूपवत्त्वोपलम्भ-व्यवहारयोर् अबाधितयोः सत्त्वाद् इष्टापत्तिर् नीरूपत्वे ऽवयविनः कर्तुं न शक्यते इत्य् अर्थः । चित्रः पट इति चाबाधित-प्रतीति-व्यवहारतश् चित्रं रूपम् अप्य् एष्टव्यम् इति भावः ।  
 
 </details>
+</details>
 
 ##### करक-काठिन्यम्
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -562,10 +654,13 @@ That would contradict experience as also all usage.
 अ-कारण-गुण-पूर्वकं दृश्यते  
 इत्य् अनैकान्तश् च । 
 </details>
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 As the special quality of hardness existing in ice is not found to be dependent on the quality of the causal substance (water), the argument commits the fallacy of *anaikānta*.
 </details>
+
 <details><summary>मूलम्</summary>
 
 विशषगुणश् च काठिन्यं करकद्रव्यवर्ति अकारणगुणपूर्वकं दृश्यते इत्य् अनैकान्तश् च । 
@@ -579,33 +674,40 @@ As the special quality of hardness existing in ice is not found to be dependent 
 
 इत्य् अत्राह "विशेषगुणश् चे"ति । जलीयस्य करकस्यावयव-संश्लेष-विशेषाद् आरम्भक-सहकारि-वैचित्र्याच् च द्रवत्व-रहितस्य कठिन-स्पर्श उपलभ्यमानो न कारण-गुण-पूर्वकः । जल-परमाणुषु कठिन-स्पर्शस्याभावात् । तथा च करक-स्पर्शे कारण-गुण-पूर्वकत्व-नियमस्य व्यभिचार इति भावः । 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न च संयोग-विशेषः काठिन्यम्; तस्य +++(संयोगस्य)+++ द्विष्ठत्वात् ,  
 अस्य तु +++(काठिन्यस्य)+++ कारक-द्रव्यैक-वर्तित्वात्, स्पर्श-विशेषतया पदार्थ-विद्भिर् अभ्युपगमाच् च ।
 </details>
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 Again, hardness cannot be said to be a particular from of conjunction, because it exists in two objects, while hardness exists in one namely, ice and because people who know the nature of things have admitted hardness to be a form of contact.
 </details>
+
 <details><summary>मूलम्</summary>
 
 न च संयोगविशेषः काठिन्यम्; तस्य द्विष्ठत्वात् ।  
 अस्य तु कारकद्रव्यैकवर्तित्वात्, स्पर्शविशेषतया पदार्थविद्भिरभ्युपगमाच्च ।
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 नन्व्-अवयव-संयोग-विशेष एवास्तु काठिन्यम् । 
 तथा च क्वानैकान्त्यम् इत्य् अत्राह "न च संयोगे"ति । अवयव-संयोग-विशेषस्य काठिन्य-रूपत्वे तस्यावयविन्य् अवृत्तेः कठिनः करक इति प्रतीति-व्यवहारौ न स्याताम् । कथञ्चित् तद्-उपपादने ऽपि चाक्षुष-द्रव्य-वृत्ति-संयोगस्य चाक्षुषत्वात् काठिन्यस्य चक्षुषापि उपलम्भ-प्रसङ्ग इति भावः । "स्पर्शविशेषतये"ति । त्वङ्-मात्र-ग्राह्य-गुणत्वात् काठिन्यं स्पर्श-विशेष एव इति साम्प्रतम् । पदार्थ-विद्भिः काणादैः स्पर्श-विशेषतयैव च तद् अभ्युपगतम् इति भावः ।
 </details>
+</details>
 
 ### दृश्य-द्रष्टृता
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 The attempt to show that the body could at once be the subject and the object of knowledge:-
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -614,10 +716,13 @@ The attempt to show that the body could at once be the subject and the object of
 
 इति चेत्, को विरोधः? 
 </details>
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 It may be asked how can the body which is an object of perception be regarded as the knower.
 </details>
+
 <details><summary>मूलम्</summary>
 
 दृश्यस्य देहस्य कथं द्रष्टृत्वमिति चेत्, को विरोधः? 
@@ -627,6 +732,7 @@ It may be asked how can the body which is an object of perception be regarded as
 
 देहात्मवादे कर्तृ-कर्म-भाव-विरोधम् आशङ्क्य परिहरति "दृश्यस्ये" त्यादिना । "को विरोध" इति । विरुद्धार्थे हि कथन्ता । 
 </details>
+</details>
 
 
 
@@ -635,10 +741,13 @@ It may be asked how can the body which is an object of perception be regarded as
 > अयम् एव, यद् एकस्यां क्रियायाम्  
 एकस्य कर्मत्वं कर्तृत्वं च न घटत इति । 
 </details>
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 What is the contradiction involved in this? The incompatibility lies precisely here-in regard to one act, it is not possible for one and the same substance to be at once the object and the agent of action.
 </details>
+
 <details><summary>मूलम्</summary>
 
 अयमेव, यदेकस्यां क्रियायामेकस्य कर्मत्वं कर्तृत्वं च न घटत इति । 
@@ -648,16 +757,20 @@ What is the contradiction involved in this? The incompatibility lies precisely h
 
 द्रष्टुर् दृश्यत्वे ऽविरोधात् का नाम कथन्तेति भावः । विरोधम् आह "अयम् एवे"ति । तत्-क्रियायां तदैव कस्यचित् कर्तृत्वं कर्मत्वं च न युक्तम् । क्रियया आप्तुम् इष्टतमं हि कर्म साध्य-रूपम् । क्रियाश्रयः कर्त्ता च सिद्ध-रूपः । सिद्ध-साध्ययोर् नैक्यं सम्भवतीति विरोधः कर्तृ-कर्मत्वयोर् इति भावः । 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यद्य् एवं, व्यतिरेक-वादे वा  
 कथम् आत्मनि अहम् इति प्रत्ययः? 
 </details>
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 If this were so, even on the other view (that something other than the body is the self), how can the self (the perceived) appear as the 'I' (the perceiver)?
 </details>
+
 <details><summary>मूलम्</summary>
 
 यद्येवं, व्यतिरेकवादे वा कथमात्मनि अहमितिप्रत्ययः? 
@@ -667,15 +780,19 @@ If this were so, even on the other view (that something other than the body is t
 
 आक्षेप्तुर् मुखेनैव समाधिं वाचयितुं प्रतिबन्दीम् आह "यद्य् एवम्" इति । 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 "रूप-भेदाद्" इति चेत्, समानम् इदं देहात्मवादेऽपि । 
 </details>
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 If it be replied that it is due to a difference of aspect, then it is equally applicable to the doctrine that the body is the self.
 </details>
+
 <details><summary>मूलम्</summary>
 
 रूपभेदादिति चेत्, समानमिदं देहात्मवादेऽपि । 
@@ -688,6 +805,7 @@ If it be replied that it is due to a difference of aspect, then it is equally ap
 इत्य् आकार-भेदाद् अविरोध उच्यते,  
 तन्-न्यायस्य न देहात्मवादे दण्ड-निवारणम् इति भावः ।  
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -698,10 +816,13 @@ If it be replied that it is due to a difference of aspect, then it is equally ap
 कर्मत्वम् एव नास्तीति  
 न पर्यनुयोगावकाशः ।+++(4)+++
 </details>
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 Besides an object (of knowledge, and, for that matter, of any activity) is that which shares the fruit of actions which are found in intimate association with something other than itself; but the body experiences the results of knowledge found intimately associated with itself and hence does not possess the character of being an object. Hence there is no room for the objection (How can the body be both the subject and object?).
 </details>
+
 <details><summary>मूलम्</summary>
 
 अपि च परसमवायिक्रियाफलभागि कर्म, स्वसमवेतज्ञानफलभागिनश्शरीरस्य कर्मत्वमेव नास्तीति न पर्यनुयोगावकाशः ।
@@ -715,22 +836,29 @@ Besides an object (of knowledge, and, for that matter, of any activity) is that 
 
 अस्य ज्ञान-कर्तर्य् अप्य् उपगमान् नात्मानं जानातीत्य् आदेर् अनुपपत्तिः । मुख्यस्यैव तु कर्तृत्वेन विरोध इति । न चामुख्यम् इदं कर्मत्वं नानुशासन-सिद्धम् इति वाच्यम् । "कर्तुर् ईप्सिततमं कर्म" इत्यस्यैव तन्त्रेणास्मिन्न् अपि प्रमाणत्वोपगमात् । कर्तुः ज्ञातुः, क्रियया ज्ञानेन, आप्तुम् इष्टतमं ज्ञातव्यत्वेन अभिमतं कर्मेति चात्र पक्षे ऽक्षरार्थो वाच्यः । अनिष्टस्य ज्ञातस्य तु "तथा युक्तं चानीप्सितम्" इत्य् अनेनैव क्रिया-युक्तं ज्ञानेन विषयतया सम्बद्धम् अनीप्सितं ज्ञेयत्वेन इच्छा-विषय-भूतम् अपि कर्मेति चार्थो ऽमुख्य-कर्मत्व-पक्षे । व्यवहारस्य ज्ञान-फलत्वे ऽपि तद्-आश्रयत्वाभावान् न विषयस्य मुख्यं कर्मत्वम् । आत्मनः स्व-व्यवहाराश्रयत्वे ऽपि तद्-धेतु-स्व-गोचर-स्व-निष्ठ-ज्ञानस्य न पर-समवेतत्वम् इति न तत् । व्यवहारानुगुण्य-लक्षण-ज्ञान-फल-विवक्षायां तु विषयस्य घटादेर् ज्ञान-कर्मत्वं मुख्यं स्यान् नाम । अधिकम् अग्रे वक्ष्यामः । 
 </details>
+</details>
 
 ### निगमनम्
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 Summing up of dehatmavada position with reasons:-
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अतो देह एवात्मेति बार्हस्पत्याः । 
 </details>
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 Therefore, the followers of Brhaspati hold that the body itself is the soul.
 </details>
+
 <details><summary>मूलम्</summary>
 
 अतो देह एवात्मेति बार्हस्पत्याः । 
@@ -740,6 +868,7 @@ Therefore, the followers of Brhaspati hold that the body itself is the soul.
 
 समर्थितं देहात्मत्वं निगमयति "अत" इति । बार्हस्पत्याः बृहस्पति-प्रणीत-लोकायत-तन्त्र-निष्ठाश् चार्वाकाः । ऐश्वर्य-महिम-क्षयायासुराणां  
 वैदिक-श्रद्धा-विलोपकं मोहकं तन्त्रं निर्मितं सुर-गुरुणासुरेन्द्रानुनय-विवशेनेति च प्रसिद्धिः ।  
+</details>
 </details>
 
 
@@ -753,10 +882,13 @@ Therefore, the followers of Brhaspati hold that the body itself is the soul.
 
 इति सूत्रम् ।
 </details>
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 To that effect their sutra runs-intelligence emerges from the elements of earth, water, fire and air just as the intoxicating quality springs from herbs etc.,
 </details>
+
 <details><summary>मूलम्</summary>
 
 तथा च, "पृथिव्यापस्तेजोवायुरिति तत्त्वनि । तेभ्यश्चैतन्यम् । किण्वादिभ्यो मदशक्तिवत्" इति सूत्रम् ।
@@ -766,14 +898,18 @@ To that effect their sutra runs-intelligence emerges from the elements of earth,
 
 देहस्यैव चैतन्ये तत्-सूत्रं प्रमाणयति "तथा चे"ति । पृथिव्यादीति चत्वार्य् एव भूतानि तत्त्वानि । तैः संहत्य निष्पादिते देहे प्रत्येकम् असद् अपि चैतन्यम् उद्भवति । किण्वादिभ्यो निष्पादिते सुरा-द्रव्य इवापूर्वा मद-शक्तिर् इति सूत्रार्थः ।
 </details>
+</details>
 
 
 
 
 ## अहम्-इदम्-प्रयोग-प्रत्यक्षात्
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 THE REFUTATION OF THE DOCTRINE OF THE IDENTITY OF BODY AND SOUL
+</details>
 </details>
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -783,6 +919,8 @@ THE REFUTATION OF THE DOCTRINE OF THE IDENTITY OF BODY AND SOUL
 एकस्यैकत्र वस्तुनि ॥ ४ ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विश्वास-टिप्पनी</summary>
 
 "मम प्राणा उद्गच्छन्ती"त्य्-आदौ प्राणेष्व् अप्य् अहम्-इदं-कारौ।  
@@ -790,28 +928,35 @@ THE REFUTATION OF THE DOCTRINE OF THE IDENTITY OF BODY AND SOUL
 अपि च तादृशो व्यवहारः प्राणातिरिक्तात्मवादिनाम् एव।  
 तस्य समाधानम् अग्रे प्रत्यक्षान्तरेण करिष्यते। 
 </details>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 The body cannot be the soul, because (the doctrine of the identity of the body with the soul is) contradicated by perception. One and the same substance cannot appear as 'this' and 'I' to an identical person. (St. 4)
 </details>
+
 <details><summary>मूलम्</summary>
 
 अत्र प्रतिविधिर्-देहो नात्मा प्रत्यक्षबाधतः ।  
 न खल्व् अहम् इदङ्काराव् एकस्यैकत्र वस्तुनि ॥ ४ ॥
 </details>
+
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 अथ देहात्मवाद-निरासः 'अत्र प्रतिविधिर्' इत्यादिना । अत्र देहस्यात्मत्वे, प्रतिविधिः प्रतिविधानम्, बाधक-प्रमाणम् । बाधो वा । उपन्यस्यते इति शेषः । 'प्रत्यक्ष-बाधतः' इति । इदन्त्वेन ग्रहणम् एव हस्त-गेहादेर् इव देहस्यात्म-भेद-ग्रह-लक्षणं तस्यात्मत्वे बाधकम् इत्य् अर्थः । एतद् एवोपपादयति 'न खलु' इति । अहम्-इदङ्कारौ अहम्-इदम्-प्रत्ययौ । स्वात्म-गोचरो ऽहम्-प्रत्ययः, स्वान्य-गोचरश् चेदम्-प्रत्ययः एकस्य पुंस एकस्मिन्न् एवार्थे न घटते इत्य् अर्थः । 
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अहं जानामीति प्रत्यग्-वृत्तिः।
 </details>
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 Just as the inward (objective) knowledge of 'I' involved in the. conciousness 'I know' exhibits its object to be distinct from pots and the like
 </details>
+
 <details><summary>मूलम्</summary>
 
 अहं जानामीति प्रत्यग्वृत्तिः।
@@ -820,6 +965,7 @@ Just as the inward (objective) knowledge of 'I' involved in the. conciousness 'I
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 विवृणोत्य् एतत् 'अहं जानामी' त्यादिना । प्रत्यग्-वृत्तिः प्रत्यग्-अर्थात्म-विषयिणी । 
+</details>
 </details>
 
 
@@ -830,10 +976,13 @@ Just as the inward (objective) knowledge of 'I' involved in the. conciousness 'I
 निष्कृष्टम् एव स्वविषयम् उपस्थापयति  
 घटादेर् इव;
 </details>
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 it reveals its object to be distinct from the body which is the object of consciousness 'this'.
 </details>
+
 <details><summary>मूलम्</summary>
 
 अहम् इति मतिः इदङ्कारगोचराच् शरीरात् निष्कृष्टम् एव स्वविषयम् उपस्थापयति घटादेर् इव;
@@ -843,6 +992,7 @@ it reveals its object to be distinct from the body which is the object of consci
 
 निष्कृष्टं विलक्षणम् । 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -850,10 +1000,13 @@ it reveals its object to be distinct from the body which is the object of consci
 स्व-विषयम् अहङ्कार-गोचराद् विवेचयति,  
 यथा "अयं घट" इति । 
 </details>
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 Just as the cognition 'This is a pot' (marks off its object as distinct from the object of the consciousness of 'I',) even so the outward knowledge 'this' having the body for its object, distinguishes its object as different from the object of self-consciousness. Otherwise, there will be no basis for the distinction between 'myself' and 'others'.
 </details>
+
 <details><summary>मूलम्</summary>
 
 पराग्वृत्तिर् इदम् इति शरीरविषयिणी च शेमुषी स्वविषयम् अहङ्कारगोचराद् विवेचयति, यथा अयं घट इति,  
@@ -873,6 +1026,7 @@ Just as the cognition 'This is a pot' (marks off its object as distinct from the
 अर्थ-वैलक्षण्याभावे तयोर् अयं न घटते इति ।  
 
 </details>
+</details>
 
 ### न रूपभेदात्
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -882,6 +1036,8 @@ Just as the cognition 'This is a pot' (marks off its object as distinct from the
 न हि देवदत्तो दण्डिनम् आत्मानं  
 "दण्ड्य् अयम्" इति प्रत्येति ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>विश्वास-टिप्पनी</summary>
 
@@ -894,12 +1050,12 @@ Just as the cognition 'This is a pot' (marks off its object as distinct from the
 
 It cannot be urged that one and the same thing may, from different aspects, appear in this manner (as 'I' and 'this') because Devadatta wielding a stick does not understand himself as 'This person possesses a stick' (but only as 'I wield a stick').
 </details>
+
 <details><summary>मूलम्</summary>
 
 न चैकस्मिन्नेव रूपभेदाद् एवं प्रतीतिः -  
 न हि देवदत्तो दण्डिनम् आत्मानं दण्ड्य् अयम् इति प्रत्येति ।
 </details>
-
 
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
@@ -912,11 +1068,15 @@ It cannot be urged that one and the same thing may, from different aspects, appe
 पराग्-वृत्तिर् इदङ्-कार  
 इति व्यवस्थायां नानुपपत्तिर् इति हार्दम् ।
 </details>
+</details>
 
 ### नाङ्ग-भानम्
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 Aham pratyaya (the cognition 'I' or self consciousness) does not involve knowledge of bodily organs; hence the self is distinct from the body:-
+</details>
 </details>
 
 
@@ -926,10 +1086,13 @@ Aham pratyaya (the cognition 'I' or self consciousness) does not involve knowled
 "अहम्" इति स्वात्मानम् अवयतः  
 कर-चरणोदराद्य्-अवयवा न भासन्ते । 
 </details>
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 Moreover, to a person who has controlled the activities of his external senses and attained mental concentration and known the self as the 'I', the knowledge of organs such as hands, legs and belly does not arise.
 </details>
+
 <details><summary>मूलम्</summary>
 
 अन्यच् च, नियमितबहिरिन्द्रियवृत्तेर् अवहितमनसः अहम् इति स्वात्मानम् अवयतः करचरणोदराद्य्-अवयवा न भासन्ते । 
@@ -942,6 +1105,7 @@ Moreover, to a person who has controlled the activities of his external senses a
 इत्य् अरुचेर् आह **अन्येच्चे**ति ।  
 हेत्वन्तरं च देहस्यानात्मत्वे ऽस्तीति यावत् । तद् एवाह **नियमिते**ति । निवारित-बहिर्-इन्द्रिय-प्रवृत्तेर् मानसम् अहम् इति स्वात्मानुसन्धानं न देह-गोचरम्, कर-चरणाद्य्-अविषयकत्वात् । अवयविनः स्थूलं ग्रहणे कतिपय-तद्-अवयव-भानस्यावर्जनीयत्वाद् इति भावः । अवहित-मनसः आत्म-ग्रहणे इदम्-पर-मनसः । अवयतः जानतः । 
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -950,10 +1114,13 @@ Moreover, to a person who has controlled the activities of his external senses a
 "अहम्" इति मति-गोचरे ऽभ्युपगम्यमाने  
 ऽवश्यम् अवयव-प्रतिभासेनाप्य् अन्वयिना भाव्यम् । 
 </details>
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 And if the body which is big and possesses parts were taken to be the object of self-consciousness, a knowledge of the organs must necessarily accompany it.
 </details>
+
 <details><summary>मूलम्</summary>
 
 स्थवीयसि चावयविनि शरीरे अहम् इति मतिगोचरे ऽभ्युपगम्यमाने ऽवश्यम् अवयवप्रतिभासेनाप्य् अन्वयिना भाव्यम् । 
@@ -962,6 +1129,7 @@ And if the body which is big and possesses parts were taken to be the object of 
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 स्थवीयान् अतिशयेन स्थूलः । प्रत्यक्ष-ग्राह्यावयव-समवेत इति विवक्षितम् । 
+</details>
 </details>
 
 
@@ -972,13 +1140,17 @@ And if the body which is big and possesses parts were taken to be the object of 
 अवयवास् तु न केचन प्रथन्त'  
 इति । 
 </details>
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 It is impossible for the body which is big and which owns parts to be known when none of its parts is cognised.
 </details>
+
 <details><summary>मूलम्</summary>
 
 न ह्य् अस्ति संभवः, 'अवयवी स्थवीयान् प्रचकास्ति, अवयवास् तु न केचन प्रथन्त' इति । 
+</details>
 </details>
 
 
@@ -990,10 +1162,13 @@ It is impossible for the body which is big and which owns parts to be known when
 वातायन-विवर-दृश्य-- निर्भाग-त्रस-रेणु-व्यतिरेकेण  
 परमाणु-स्वीकारे कारणाभावात्, 
 </details>
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 The instance of the *tryanuka* (triad of atoms) which was cited as disproving the general proposition (that whenever the whole is perceived its parts also should be perceived) does not really disprove it, for there is no warrant for accepting the existence of infinitesimal atoms over and above the triads which are devoid of parts and which are per ceivable (in sun's rays proceeding) through the hole of the window.
 </details>
+
 <details><summary>मूलम्</summary>
 
 यत् तु त्र्यणुके व्यभिचार इति, तन् न; वातायनविवरदृश्यनिर्भागत्रसरेणुव्यतिरेकेण परमाणुस्वीकारे कारणाभावात्, 
@@ -1009,16 +1184,20 @@ The instance of the *tryanuka* (triad of atoms) which was cited as disproving th
 इति भावः ।  
 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्रत्यक्ष-योग्यावयवस्य तथा+++(→अवयव)+++-प्रतिभास-नियमाद् वा  
 न व्यभिचारः । 
 </details>
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 (Even granting the existence of infinites mal atoms) th's general propos:- tion is not falsified, because it applies only to perceptible parts.
 </details>
+
 <details><summary>मूलम्</summary>
 
 प्रत्यक्षयोग्यावयवस्य तथाप्रतिभासनियमाद् वा न व्यभिचारः । 
@@ -1027,6 +1206,7 @@ The instance of the *tryanuka* (triad of atoms) which was cited as disproving th
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 परमाणु-कल्पनाम् उपगम्याप्याह 'प्रत्यक्षे'ति । प्रत्यक्ष-योग्या अवयवा यस्य, तस्यावयविनः अवयव-भान-व्याप्य-भानवत्त्व-नियमान् न त्र्यणुक-प्रत्यक्षे व्यभिचारः । तद्-अवयवस्यातीन्द्रियत्वाद् इति भावः ।  
+</details>
 </details>
 
 
@@ -1040,10 +1220,13 @@ The instance of the *tryanuka* (triad of atoms) which was cited as disproving th
 अन्तःकरणस्य च केवलस्य  
 अवयविनि वृत्त्य्-असंभवाच् च । 
 </details>
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 Again, it cannot be contended that this rule obtains only in the case of the complex whole cognised by external organs, as there is no warrant (for the same). Besides, in comprehending a whole composed of parts the internal organ, in itself, does not operate.
 </details>
+
 <details><summary>मूलम्</summary>
 
 नचावयविनि बहिरिन्द्रियग्राह्य एवायं नियम इत्य् उत्प्रेक्ष्यम्, प्रमाणाभावात्; अन्तःकरणस्य च केवलस्य अवयविनि वृत्त्यसंभवाच् च । 
@@ -1053,15 +1236,19 @@ Again, it cannot be contended that this rule obtains only in the case of the com
 
 'न चावयविनी'ति । बाह्येन्द्रिय-ज-प्रत्यक्ष एव अवयवि-भान-नियतत्वम् अवयव-भानस्येति कल्पनं स्वोत्प्रेक्षण-मात्रम् । अवयवि-प्रत्यक्षत्व-व्यापकत्वस्यावयव-भाने स्वीकारे बाधकोपलम्भो हि बाह्य-तत्-प्रत्यक्ष-मात्र-विषयकतया नियम-सङ्कोचे मानम् । तद्-अभावाद् इति भावः । ननु मनसा केवलम् अवयवि गृह्यते विना अवयवम् इत्य् अत एव नियमः सङ्कोचनीय इति चेत् तत्राह 'अन्तकरणस्ये'ति । अद्वारीकृत-बहिर्-इन्द्रियस्य मनसः केवले ऽवयव-विशिष्टे वा शरीरादौ बाह्यार्थे ग्रहण-प्रवृत्तेर् असम्भवाच् चेत्य् अर्थः । बाह्यार्थे स्वान्तस्यास्वातन्त्र्यम् इति हि तार्किकाः । अतो न मनसा शरीरस्य ग्रहणं घटेत केवलेन । चैतन्यवत्त्वेन तस्याबाह्यत्वान् मनसा ग्रहणं भवेद् विनावयवेनेति तु न कल्पनीयम् । तच्-चैतन्य एव विगानाद् इति भावः । 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वायोस् तु रूपाद्य्-अभावात्-केवल-स्पर्शाधारतयोपलम्भः । 
 </details>
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 As for the case of air, it is known as the seat of touch only, because it has no colour, etc.;
 </details>
+
 <details><summary>मूलम्</summary>
 
 वायोस् तु रूपाद्य्-अभावात्-केवलस्पर्शाधारतयोपलम्भः । 
@@ -1071,6 +1258,7 @@ As for the case of air, it is known as the seat of touch only, because it has no
 
 निरुक्त-नियमस्य वायु-स्पर्शने ऽनैकान्त्यं परिहरति 'वायोस् तु' इति । रूपादिमद्-अवयवि-प्रत्यक्षस्य तद्-अवयव-गोचरत्वम् इति नियमे नैव दोषः नीरूपत्वाद् वायोः स्पर्शवत्त्व-मात्रेण तस्य स्पार्शनोपगमे ऽपीति भावः । 
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1079,25 +1267,31 @@ As for the case of air, it is known as the seat of touch only, because it has no
 स्पृश्यमान इव घटादाव्  
 इति न तेन व्यभिचारः ।
 </details>
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 besides, even here, as in the case of the pot which is being touched, there is knowledge of such diverse parts; hence, no conflict with the general rule on this score,
 </details>
+
 <details><summary>मूलम्</summary>
 
 तत्रापि तादृशानेकावयवप्रतिभासो ऽस्त्य् एव स्पृश्यमान इव घटादाव् इति न तेन व्यभिचारः ।
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 वस्तुतः वायु-स्पार्शनस्यापि तद्-अवयव-गोचरत्वम् इत्य् आह 'तत्रापी'ति । अवयवि-सन्निकर्षे तद्-अवयव-सन्निकर्षस्यावर्जनीयत्वाद् योग्य-सन्निकृष्टावयव-भानस्यावयवि-भान-नियतत्वेन अवयवि-प्रत्यक्षस्य तद्-अवयव-गोचरत्वम् इति नियमे ऽपि न वायु-स्पर्शने व्यभिचारः । तत्र तद्-अवयवस्यापि भानात्, घट-स्पार्शन इव घटावयवस्येति भावः । 
 </details>
+</details>
 
 ## बाह्यागोचरता
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 Even cognitions like 'I am stout' establish a self distinct from the body-
+</details>
 </details>
 
 
@@ -1107,10 +1301,13 @@ Even cognitions like 'I am stout' establish a self distinct from the body-
 इति शरीरे ऽहं-प्रत्ययो दृश्यत इति,  
 तद् अपि पर्यालोचनीयम् । 
 </details>
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 The contention that from statements such as I am stout', 'I am lean', the self is found to have the body for its object deserves examination
 </details>
+
 <details><summary>मूलम्</summary>
 
 यत् तु स्थूलो ऽहं, कृशो ऽहम् इति शरीरे ऽहंप्रत्ययो दृश्यत इति, तद् अपि पर्यालोचनीयम् । 
@@ -1120,6 +1317,7 @@ The contention that from statements such as I am stout', 'I am lean', the self i
 
 देहात्मत्व-साधिकां प्रत्यक्ष-प्रतीतिं 'यत्तु' इत्यादिना अनूद्य समाधत्ते 'तदपी'त्यादिना । 
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1128,19 +1326,22 @@ The contention that from statements such as I am stout', 'I am lean', the self i
 अहङ्कारो गोचरयति,  
 न पुनश् चाक्षुष इव देहप्रत्ययः स्थौल्य-बाल्यादि-योगि-देह-मात्रम् । 
 </details>
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 Even there, self-consciousness has for its object some entity which is only inside the body; and like the knowledge of the body gained through visual perception, it does not relate to the body only which has the characteristics of stoutness, youthfulness and the like.
 </details>
+
 <details><summary>मूलम्</summary>
 
 तत्राप्य् अन्तःशरीरम् अहमाकारम् एव किम् अपि वस्त्व्-अहङ्कारो गोचरयति, न पुनश् चाक्षुष इव देहप्रत्ययः स्थौल्यबाल्यादियोगिदेहमात्रम् । 
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 शरीरान्तर्-वर्तमानम् अहम्-आकारम् अहन्ता-लक्षणं प्रत्यग्-आत्मानम् एवाहम्-प्रत्ययो विषयीकरोति । स्थूलो ऽहं जानामीत्य् अहम्-प्रत्ययो देह-द्वारा स्थौल्यान्वितान्तरात्म-गोचर एव इति भावः । मानसे प्रत्यये देह-भानं तू उपनय-मर्यादया । स्थूलो ऽहं जानामीति व्यवहारे ऽपि शरीर-वाची स्थूल-शब्दस् तत्-सम्बन्धिन्य् अन्तरात्मन्य् औपचारिकः । सिद्धान्ते तु मुख्य एव । शरीरस्य चेतनं प्रत्य्-अपृथक्-सिद्ध-प्रकारत्वात्, अपृथक्-सिद्ध-प्रकार-वाचिनां च निष्कर्षक-भिन्नानां शब्दानां धर्मिणि मुख्य-वृत्तेर् उपगमात् । अभ्रान्तीय-प्रत्यय-व्यवहारयोर् इत्थं गतिर् निरूपिता । 
+</details>
 </details>
 
 
@@ -1151,10 +1352,13 @@ Even there, self-consciousness has for its object some entity which is only insi
 "ममेदं गृहम्" इतिवत्  
 "ममेदं शरीरम्" इति भेद-प्रतिभासो व्यवहारश् च । 
 </details>
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 Hence the apprehension of difference and the reference This is my body', as in the case of the expression 'This is my house'.
 </details>
+
 <details><summary>मूलम्</summary>
 
 अत एव ममेदं गृहम् इतिवत् ममेदं शरीरम् इति भेदप्रतिभासो व्यवहारश् च । 
@@ -1163,6 +1367,7 @@ Hence the apprehension of difference and the reference This is my body', as in t
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 समानाधिकरण-प्रत्ययस्य देहवद् आत्म-गोचरत्वे व्यधिकरण-प्रत्यय-व्यपदेशानुग्रहो ऽप्य् अस्तीत्य् आह 'अत एवे'ति । 
+</details>
 </details>
 
 
@@ -1173,10 +1378,13 @@ Hence the apprehension of difference and the reference This is my body', as in t
 औपचारिको युक्त आश्रयितुं  
 "ममात्मे"तिवत् । 
 </details>
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 This usage ("This is my body') being based on directly perceived difference, it is not proper to urge that it has to be interpreted figuratively like the expression 'This is my self',
 </details>
+
 <details><summary>मूलम्</summary>
 
 न ह्य् असौ साक्षात्प्रतीतभेदनिमित्तः प्रतायमानः शिलापुत्रकशरीरव्यपदेशवदौपचारिको युक्त आश्रयितुं ममात्मेतिवत् । 
@@ -1187,25 +1395,29 @@ This usage ("This is my body') being based on directly perceived difference, it 
 ममेदं शरीरम् इति भेद-व्यपदेशस्य शिला-पुत्रकस्य शरीरम् इतिवद् औपचारिकत्वम् अस्त्व् इत्य् आशङ्कां व्युदस्यति 'न ह्य् असाव्' इति । प्रतायमानः प्रतन्यमानः विस्तार्यमाणः । प्रचुरं प्रयुज्यमानो लोकेनेति यावत् । 
 प्रचुर-व्यपदेशस्यौपचारिकत्व-कल्पना न साधीयसीति भावः । 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 +++("ममायम् आत्मा"→)+++ तत्रात्म-शब्दस्य आत्मनि वृत्तेर्, +++(अहम्-आत्म-शब्दयोर्)+++ ऐकार्थ्याद्, अविवादाच् च  
 युक्तं तथाऽऽश्रयणम् +++(औपचारिकत्वस्य)+++ । 
 </details>
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 'This is the body of the doll. As the word 'my' denotes the self and as the two words (my and self in the statement "This is my self') have an identical meaning and as there is no dispute concerning this, a figurative interpretation is proper.
 </details>
+
 <details><summary>मूलम्</summary>
 
 तत्रात्मशब्दस्य आत्मनि वृत्तेर् ऐकार्थ्याद् अविवादाच् च युक्तं तथाऽऽश्रयणम् । 
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 'ममायम् आत्मे'त्यस्य तु मत-द्वये ऽपि औपचारिकत्वम् अगत्या वाच्यम् एवेत्य् आह 'तत्रे'ति । ऐकार्थ्यात् अहम्-आत्म-शब्दयोर् अभिन्नार्थकत्वात् । अविवादाच् च अहम्-अर्थात्मनोर् ऐक्ये विवादाभावाच् च । 
+</details>
 </details>
 
 
@@ -1213,10 +1425,13 @@ This usage ("This is my body') being based on directly perceived difference, it 
 
 न चैवम् अत्र  +++(←"ममेदं शरीरम्")+++। 
 </details>
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 But it is not so here (in the statement 'This is my body)
 </details>
+
 <details><summary>मूलम्</summary>
 
 नचैवम् अत्र । 
@@ -1226,6 +1441,7 @@ But it is not so here (in the statement 'This is my body)
 
 'न चैवम् अत्रे'ति । शरीराहं-शब्दयोर् ऐकार्थ्यासिद्धेस् तद्-अर्थैक्ये विवादाच् च 'ममेदं शरीरम्' इति नोपचरितार्थं कल्प्यम् । किन्तु 'ममेदं गृहम्' इतिवन् मुख्य्-अर्थम् एव स्वीकार्यम् इति भावः । 
 </details>
+</details>
 
 ### निगमनम्
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1233,10 +1449,13 @@ But it is not so here (in the statement 'This is my body)
 अतो देह-व्यतिरेकिणश् चेतनस्य प्रत्यक्ष-सिद्धत्वात्  
 सम्बन्धिनि +++(→देहे)+++ लाक्षणिको देहे ऽहंशब्दप्रयोगः ।
 </details>
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 Because a conscous entity distinct from the body is established by perception, the word 'I' (in the proposition 'I am stout)' denotes by a figure of speech, the body which is related to the self.
 </details>
+
 <details><summary>मूलम्</summary>
 
 अतो देहव्यतिरेकिणश् चेतनस्य प्रत्यक्षसिद्धत्वात् सम्बन्धिनि लाक्षणिको देहे ऽहंशब्दप्रयोगः ।
@@ -1248,11 +1467,15 @@ Because a conscous entity distinct from the body is established by perception, t
 
 एवं तर्क-बलाद् अहं जानामीति मानस-प्रत्यक्षस्य सावयव-देह-व्यतिरिक्तात्म-परत्वं व्यवस्थापितम् । 
 </details>
+</details>
 
 ## भ्रम-मूलम्
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 Identity of body with soul illusory-
+</details>
 </details>
 
 
@@ -1264,10 +1487,13 @@ Identity of body with soul illusory-
 आत्मनि तादृश+++(←पूर्वोक्त-रूपादि)+++-रूपान्तराग्रहणेन  
 देहाभेद-प्रतिभास-भ्रमो ऽविवेकिनाम् । 
 </details>
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 With regard to external objects, as there is knowledge of mutually exclusive colours, size, number and configuration, diversity is explicit; but, in the case of the soul, as there is no knowledge of such divergent qualities, to the ignorant there arises the illusion of the body being non-different from the soul.
 </details>
+
 <details><summary>मूलम्</summary>
 
 बाह्यविषयेषु परस्परविरुद्धरूपपरिमाणसंख्यासंनिवेशग्रहणेन व्यतिरेकस्य स्फुटत्वात् आत्मनि तादृशरूपान्तराग्रहणेन देहाभेदप्रतिभासभ्रमो ऽविवेकिनाम् । 
@@ -1290,6 +1516,7 @@ With regard to external objects, as there is knowledge of mutually exclusive col
 सङ्ख्यादिस् तु साधारणत्वान् न भेदक इति ।  
 
 </details>
+</details>
 
 
 ### आत्मेच्छानुसरणतः
@@ -1297,10 +1524,13 @@ With regard to external objects, as there is knowledge of mutually exclusive col
 
 इतश् च - +++(स्व-)+++"इच्छानुविधायि--स्व-व्यापारो ऽयम् आत्मा" । +++(5)+++
 </details>
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 Again, the self has his activities determined by 'his desires;
 </details>
+
 <details><summary>मूलम्</summary>
 
 इतश् च - इच्छानुविधायिस्वव्यापारो ऽयम् आत्मा । 
@@ -1313,15 +1543,19 @@ Again, the self has his activities determined by 'his desires;
 **इतश् चे**ति ।  
 आत्मेच्छानुविधायि-स्व-व्यापारकत्वं देहस्यात्मना तौल्यम् इत्य् अर्थः । 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इच्छयैव हि सङ्कल्पयति, स्मरत्य्, अभ्यूहति च । 
 </details>
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 for, he wills, remembers and infers only at the instance of his desires;
 </details>
+
 <details><summary>मूलम्</summary>
 
 इच्छयैव हि सङ्कल्पयति स्मरत्य् अभ्यूहति च । 
@@ -1333,6 +1567,7 @@ for, he wills, remembers and infers only at the instance of his desires;
 अभ्यूहनं वितर्कणम् उत्प्रेक्षणं वा ।  
 
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1340,19 +1575,26 @@ for, he wills, remembers and infers only at the instance of his desires;
 शरीरम् अपि तद्-इच्छानुविधायि-- शयनासनोत्थानादि-चेष्टम्  
 इति भवत्य् अ-भेद-भ्रमः, शुक्तिरजतादाव् इव ।
 </details>
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 the body too has its activities, such as lying down, sitting and standing, determined by his desires; hence arises the illusion of non-difference as in the case of the shell and silver.
 </details>
+
 <details><summary>मूलम्</summary>
 
 शरीरम् अपि तदिच्छानुविधायिशयनासनोत्थानादिचेष्टम् इति भवत्य् अभेदभ्रमः, शुक्तिरजतादाव् इव ।
 </details>
+</details>
 
 ## विवेकः
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 Yogic perception vouches for the separatness of soul and body.
+</details>
 </details>
 
 
@@ -1363,10 +1605,13 @@ Yogic perception vouches for the separatness of soul and body.
 इदम् इति परिस्फुरतस् स्थूलाद् अवयविनश् शरीरात्  
 पृथग् अपरोक्षयन्त्य् एव ।
 </details>
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 Thinking minds, however, perceive the entity known as 'I' which. has to be recognised as knower and which is devoid of parts to be really distinct from the body which appears as 'this' and which is stout and consists of parts.
 </details>
+
 <details><summary>मूलम्</summary>
 
 प्रणिहितमनसस् तु ज्ञातृतया सिद्ध्यन्तम् अहमाकारम् अर्थम् अनवयवम्, इदम् इति परिस्फुरतस् स्थूलाद् अवयविनश् शरीरात् पृथग् अपरोक्षयन्त्य् एव ।
@@ -1378,11 +1623,15 @@ Thinking minds, however, perceive the entity known as 'I' which. has to be recog
 **प्रणिहिते**ति । प्रणिधानम् अवधानम् । ज्ञातृतया सिद्ध्यन्तं ज्ञातृत्वैकाकारेण प्रकाशमानम् । अनवयवं निरवयवम् । आत्मा हि मनो-गोचरः, स चेत् सावयवः, तथा गृह्यते । न च तथा गृह्यते । किन्तु ज्ञातृत्वैकाकारः । अतो निरवयवः । एक-रूपतया अनवयवतया ग्रह एव च भेदकाकार-ग्रहः । अवहित-मनसो निरुक्त-परामर्शवतश् च मनसा देह-वैलक्षण्येनात्मनः प्रत्यक्षं भवत्य् एवेति भावः । प्रणिहितेति-वाक्यं योगि-प्रत्यक्ष-विषयतयापि योजयितुं शक्यते । एवम् अहं जानामीति प्रत्यक्षस्य देहातिरिक्तात्म-विषयत्वं तर्क-बलेन व्यवस्थापितम् ।
 
 </details>
+</details>
 
 ## अनुमान-प्रयोगाः
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 Arguments in support of the view that body and soul are distinct entities-
+</details>
 </details>
 
 
@@ -1390,10 +1639,13 @@ Arguments in support of the view that body and soul are distinct entities-
 
 भवन्ति च +++(अनुमान-प्रयोगाः)+++
 </details>
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 As the knowledge of bodily parts is absent in the consciousness 'I know'
 </details>
+
 <details><summary>मूलम्</summary>
 
 भवन्ति च 
@@ -1403,6 +1655,7 @@ As the knowledge of bodily parts is absent in the consciousness 'I know'
 
 इदम् एव प्रयोगारूढं प्रदर्शयति **भवन्ति चे**ति । प्रयोगा इति शेषः । 
 </details>
+</details>
 
 ### अहं जानामि
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1410,10 +1663,13 @@ As the knowledge of bodily parts is absent in the consciousness 'I know'
 जानामीति +++("अहं")+++प्रत्ययश् शरीर-विषयो न भवति,  
 +++(अ-प्रकाशमान--तद्-अवयव-प्रतिभासत्वात्)+++
 </details>
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 either it does not have for its object the body
 </details>
+
 <details><summary>मूलम्</summary>
 
 जानामीति प्रत्ययश् शरीरविषयो न भवति, 
@@ -1425,6 +1681,7 @@ either it does not have for its object the body
 अनन्तर-प्रयोगे शरीरातिरिक्त-विषयकत्वं च  
 "अहं जानामी"त्य् अपरोक्षस्य प्रदिदर्शयिषितम् । 
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1432,10 +1689,13 @@ either it does not have for its object the body
 अर्थान्तर-विषयो वा ऽयम् +++(जानामीति प्रत्ययः)+++,  
 अ-प्रकाशमान--तद्-अवयव-प्रतिभासत्वात्, 
 </details>
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 or has for its object something other than the body.
 </details>
+
 <details><summary>मूलम्</summary>
 
 अर्थान्तरविषयो वा ऽयम्, अप्रकाशमानतदवयवप्रतिभासत्वात्, 
@@ -1445,16 +1705,20 @@ or has for its object something other than the body.
 
 उभयत्रापि हेतुर् एक एव शरीरावयवाविषयक-प्रतिभासत्व-रूपः । 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 य एवं-प्रकारः स तथा +++(अवयव-प्रतिभासवान्)+++,  
 यथा "ऽयम् (घटः)" इति प्रतिभासः, 
 </details>
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 Wherever there is absence of apprehension of bodily parts, the body is not the object of knowledge, but something else; as in the case of the consciousness 'This is is a pot'.
 </details>
+
 <details><summary>मूलम्</summary>
 
 य एवंप्रकारः स तथा, यथा अयम् (घटः) इति प्रतिभासः, 
@@ -1465,25 +1729,29 @@ Wherever there is absence of apprehension of bodily parts, the body is not the o
 अन्वय्य्-उदाहरणम् उभयत्र **य एवम्** इति ।  
 "अयम्" इति प्रतिभासः घटो ऽयम् इत्यादि-प्रतिभासः । 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यच् छरीर-विषयम् +++(ज्ञानं)+++, न तत् तथा +++("आत्म-घताद्य्-अवयव-प्रतिभासकम्")+++,  
 यथा उभय-संमतं शरीर-ज्ञानम् +++(←"अहं शरीरं जानामि")+++। 
 </details>
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 The knowledge which has the body for its object is, however, different (that is, there is not absence of knowledge of parts of the body), as in the instance of knowledge of the body accepted by both of us.
 </details>
+
 <details><summary>मूलम्</summary>
 
 यच् छरीरविषयम्, न तत्तथा, यथा उभयसंमतं शरीरज्ञानम् । 
 </details>
 
-
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 
 आद्ये व्यतिरेक्य्-उदाहरणं **यच्-छरीरे** त्यादिना प्रदर्श्यते । 
+</details>
 </details>
 
 ### इदं-कारः
@@ -1492,10 +1760,13 @@ The knowledge which has the body for its object is, however, different (that is,
 तथा शरीरम् अहं-प्रत्यय-गोचरो न भवति,  
 "इदम्" इति गृह्यमाणत्वात्, 
 </details>
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 the body cannot be the object of self-consciousness, because it is known to be 'this'
 </details>
+
 <details><summary>मूलम्</summary>
 
 तथा शरीरम् अहंप्रत्ययगोचरो न भवति, इदम् इति गृह्यमाणत्वात्, 
@@ -1505,6 +1776,7 @@ the body cannot be the object of self-consciousness, because it is known to be '
 
 प्रत्यक्ष-पक्षकम् उक्त्वा शरीर-पक्षकम् अन्वयिनम् आह **तथा शरीरम्** इति । इदम् इति गृह्यमाणत्वं बाह्यत्वेन गृह्यमाणत्वम् । 
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1512,10 +1784,13 @@ the body cannot be the object of self-consciousness, because it is known to be '
 +++(शरीरम् अहं-प्रत्यय-गोचरो न भवति)+++  
 बाह्येन्द्रिय-ग्राह्यत्वाद् वा घटादिवद् इति ।
 </details>
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 or because it is grasped by external senses, as in the case of the pot and the like.
 </details>
+
 <details><summary>मूलम्</summary>
 
 बाह्येन्द्रियग्राह्यत्वाद् वा घटादिवद् इति ।
@@ -1525,12 +1800,16 @@ or because it is grasped by external senses, as in the case of the pot and the l
 
 बाह्यत्वम् इति फलितो हेतुः ।
 </details>
+</details>
 
 
 ## पारार्थ्यत्वात् साङ्खोक्तवत्
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 The Sankhya arguments against the claim that perception establishes identity of body and soul:-
+</details>
 </details>
 
 
@@ -1543,6 +1822,8 @@ The Sankhya arguments against the claim that perception establishes identity of 
 सङ्घातत्वात् परार्थे ऽस्मिन्  
 देहे कथम् इवात्म-धीः ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -1559,6 +1840,7 @@ take this body which exists for the sake of others, for the reason of its being 
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 शरीर-पक्षकानात्मत्व-साधक-प्रयोगे तृतीयं सङ्घातत्व-रूपं हेतुम् उपक्षिपति किं च इति । अपरार्थम् इति । अपरार्थं-स्व-प्रधानम्, स्वम् आत्मानम् अहम्-अर्थ-भूतम् आत्मानम्, आत्मार्थे भोक्तृ-भूताहम्-अर्थात्मार्थे, अन्यच् च परार्थ-जातं च, जानतः विदतः, सङ्घातत्वात् अवयव-सन्निवेश-वत्त्वात्, परार्थे स्व-भिन्न-भोक्तृ-भोगार्थे, देहे ऽस्मिन्, आत्म-बुद्धिः कथं जायेत इति श्लोकार्थः ॥ अत्र अयं प्रयोगः देहो न आत्मा परार्थत्वात् रथादिवत् । न च स्वरूपासिद्धिः । सङ्घातत्वात् देहस्य पारार्थ्य-सिद्धेर् इति भावः ॥५ ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1567,6 +1849,8 @@ take this body which exists for the sake of others, for the reason of its being 
 सर्वस्य शेषितां  
 प्रत्यक्षतः प्रतिपद्यामहे ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -1581,11 +1865,14 @@ We directly perceive that the entire collection of internal and external objects
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 आत्मत्वापरार्थत्वयोः परार्थत्वानात्मत्वयोश् च व्याप्य-व्यापक-भावं श्लोके पूर्वार्धोक्तं विवृणोति सर्वस्य इति । आत्मार्थतां भोक्त्रात्म-भोग-फल-साधनताम् । अनन्यार्थतया फलितं सर्वस्य शेषिताम् इति । सर्वस्य भोग्यस्य भोक्तृत्वेन स्वामितां प्रधानताम् इत्य् अर्थः ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न च शरीरम् अनन्यार्थं ; सङ्घातत्वात् ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -1600,11 +1887,14 @@ Being a collection, the body cannot but exist for the sake of others;
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 शरीरस्य आत्मत्व-व्यापिकाम् अनन्यार्थतां वारयति न च शरीरम् इति ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सङ्घाताः हि सर्वे परार्था दृष्टाः शयनासन-रथादयः ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -1619,6 +1909,7 @@ and all aggregates such as bed, seat and chariot are indeed found to exist for t
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 सङ्घातत्वस्य पारार्थ्येन अविनाभाव-ग्रह-स्थलम् उदाहरति सङ्घाता हि इति । परार्थाः भोक्तृ-पर-भोगार्थाः ।
 </details>
+</details>
 
 ### नात्म-संहतत्वम्
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1630,6 +1921,8 @@ and all aggregates such as bed, seat and chariot are indeed found to exist for t
 
 इति वाच्यम् -
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -1644,12 +1937,15 @@ It cannot be argued that as all collections are known to be for the sake of the 
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 सङ्घात-परस्य संहतत्व-दृष्टेः शरीर-परत्वेन अनुमितस्य आत्मनो ऽपि सङ्घातत्वं स्यात् इति आशङ्काम् अनूद्य प्रतिक्षिपति न च सङ्घाता इति ।
 </details>
+</details>
 
 #### आत्म-पारार्थ्यापत्तिः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तथा सति तस्य अपि परार्थत्व-प्रसङ्गात् ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -1664,6 +1960,7 @@ for, if it were so, the self too would have to exist for the sake of others;
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 तथा सति इति । आत्मा सङ्घात-रूपं संहत-परत्वात् इति अनुमाने प्रतितर्कः अत्र विवक्षितः आत्मा यदि सङ्घातः स्यात् तर्हि परार्थः स्यात् इति । आत्मा न सङ्घातः अपरार्थत्वात् इति प्रत्यनुमानं वा ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1671,6 +1968,8 @@ for, if it were so, the self too would have to exist for the sake of others;
 प्रत्यक्षतः प्रकाशते  
 इति उक्तम् ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -1681,11 +1980,14 @@ but it has already been stated that the self is directly perceived to exist not 
 
 अपरार्थश्चायमात्मा प्रत्यक्षतः प्रकाशत इत्युक्तम् ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 योग्यानुपलम्भ-बाधितं चात्मनि सङ्घातत्वम् ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -1700,6 +2002,7 @@ On account of the non-perception of the collective nature of the self-a nature w
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 सङ्घात-देह-परत्वेन अनुमितस्य आत्मनः सङ्घात-रूपत्वे प्रत्यक्ष-बाधम् अपि आह योग्यानुपलम्भे इति । यद्वा अनुमान-बलात् प्रसक्तम् अपि सङ्घातत्वम् आत्मनः प्रमाणान्तर-विषयीकारतो निवर्त्स्यति इति आह योग्यानुपलम्भेन इति । शरीरं संहत-परार्थम्, सङ्घातत्वात् खट्वादिवत् इति अत्र शरीर-भिन्नत्वम् उपाधिश् च । न च पक्ष-भिन्नत्वस्य उपाधित्वे अनुमान-विलोप-प्रसङ्गः इति वाच्यम् । यत्र पक्षे साध्याभावः प्रमाणान्तरेण निश्चितः तत्र वह्नेर् अनुष्णत्वानुमान इव पक्ष-भिन्नत्वस्य उपाधित्व-सम्भवात् । प्रकृते ऽपि शरीरात्म-वादिनां तत्-अतिरिक्तात्म-वादिनां वा संहत-परार्थत्वाभाव एवोपेयते शरीरस्य इति तत्-भिन्नत्वस्य उपाधित्वे न दोषः इति अभिमतम् ।
 </details>
+</details>
 
 #### अनवस्था-दोषः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1708,6 +2011,8 @@ On account of the non-perception of the collective nature of the self-a nature w
 ततो ऽन्यस्यापि तथा  
 इति न व्यवतिष्ठेत ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -1722,11 +2027,14 @@ If the self exists for the sake of another collection, the latter must also exis
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 सङ्घातत्वस्य संहत-परार्थत्वेन न व्याप्तिः । अनवस्था-पादकत्वात् इति आह सङ्घातान्तरे इति । तस्य अपि साध्य-घटकस्य अपि सङ्घातस्य, तथा सङ्घातान्तरार्थत्वम् । ततः अन्यस्य अपि साध्य-घटक-सङ्घातानुमितस्य । सङ्घातान्तरस्य अपि, तथा सङ्घातान्तरार्थत्वम् ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न च व्यवस्थायां सत्याम् अ-व्यवस्था युक्ता ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -1741,6 +2049,7 @@ But where an end is possible, an unending chain is undesirable.
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 न च व्यवस्थायाम् इति । सङ्घातत्वस्य परार्थत्वेन व्याप्तौ इष्यमाणायां व्यवस्थायां सम्भवत्यां संहत-परार्थत्वेन तस्य व्याप्तेर् आश्रयणम् अनवस्था-प्रयोजकत्वात् न युक्तम् इति भावः ।
 </details>
+</details>
 
 #### संहतत्वं नोपकरोति
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1749,6 +2058,8 @@ But where an end is possible, an unending chain is undesirable.
 परस्य संहतत्वम् अपि प्रयोजकं ;  
 भोक्तृतयैवात्मनः स्वार्थ-सङ्घातं प्रति परत्वोपपत्तेः ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -1763,6 +2074,7 @@ Moreover, when a collection exists for the sake of something else, it is not bec
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 ननु भूयः-सहचार-दर्शनाधीनः हि व्याप्ति-ग्रहः । स च संहत-परार्थत्वेनैव सङ्घातत्वस्य भवेत्, खट्वादौ तथा दर्शनात् इति अतः आह न च सङ्घातस्य इति । परस्य संहतत्वम् अन्तरा एव सङ्घात-प्रयोज्य-नियत-भोग-रूपातिशय-भाक्त्वेन तं प्रति शेषित्व-लक्षणं परत्वं प्राधान्यं सम्भवति इति परार्थत्व-नियमस्य सङ्घाते उपपत्तेः सपक्ष-दृष्टम् अपि परस्य संहतत्वं न अविनाभाव-ग्रहोपयोगि । संहत-परार्थत्वे साध्ये सङ्घातत्व-हेतोर् अप्रयोजकत्वम् इति च भावः ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1770,6 +2082,8 @@ Moreover, when a collection exists for the sake of something else, it is not bec
 दृष्टान्त-दृष्ट-धर्म-मात्रस्यानुरोधेनानुमानम् इच्छतः  
 सर्वानुमानोच्छेद-प्रसङ्गः ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -1784,14 +2098,18 @@ For him who attempts to base his inference on all the qualities of the illustrat
 <details><summary>तिरु-नाङ्गूर्-अण्णङ्गरार्यः</summary>
 सपक्षे दर्शन-मात्रेण व्याप्त्यनुपयोगि-सर्व-धर्मोपरागेण साध्यस्य पक्षे अनुमाने अनुमानाप्रामाण्य-प्रसङ्गश् च इति आह व्याप्त्य्-अनुपयोगिनः अपि इति । पक्षे पर्वते सपक्ष-दृष्ट-महानसीयत्व-कारीषत्वाद्युपरक्त-वह्नेर् अनुमाने अप्रामाण्य-प्रसङ्गः इति भावः । धर्म-मात्रस्य कृत्स्नस्य धर्मस्य । अनुरोधेन व्यापकतावच्छेदक-कोटि-घटनेन । अनुमानं पक्षे तावदाकारोपरक्त-साध्यानुमानम् । सर्वानुमानोच्छेद-प्रसङ्गः अनुमान-मात्र-प्रामाण्य-विलोप-प्रसङ्गः । शिष्टं स्पष्टम् । एवं अहं जानामि इत्यादेर् अहम्-प्रत्ययस्य प्रत्यक्ष-रूपस्य देहातिरिक्त-विषयत्वं व्यवस्थापितं तर्केण । तथा च अहम्-प्रत्यय एव देह-भेद-प्रत्यय-रूपः इति इदम्-कार-गोचरे देहे आत्म-भेदः अपि प्रत्यक्ष-सिद्धः इति अवर्णि ।
 </details>
+</details>
 
 [[P15]]
 
 
 ## कारण-गुणानुसारी कार्य-गुणः
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 Refutation of the Carvaka criticism of arguments that the body and soul are different:-
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1802,11 +2120,12 @@ Refutation of the Carvaka criticism of arguments that the body and soul are diff
 अपि ज्ञानं न तद्-गुणः ॥६ ॥  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 Even though the distinction between the two (the body and self) may not be explicit, consciousness cannot be a quality of the body, as it cannot exist in it and as being quite unlike its other qualities. 
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -1822,6 +2141,7 @@ Even though the distinction between the two (the body and self) may not be expli
 तद्गुणान्तरेत्यत्र तद्गुण इत्यत्र च तच्छब्देन शरीरस्य परामर्शनीयत्वात् ।  
 शरीरे ज्ञानगुणस्योत्पत्तेरयोगाच्छरीरविशेषगुणान्तरवैधर्म्याच्च न ज्ञानं शरीरविशेषगुण इति कारिकार्थः ॥६ ॥
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1830,6 +2150,8 @@ Even though the distinction between the two (the body and self) may not be expli
 कारण-गुण-पूर्वक इति  
 कथम् अ-तत्-पूर्वक-शरीरे चैतन्य-गुणः सम्भवेत्?
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -1847,12 +2169,16 @@ As all the special qualities existing in the effect are dependent of those of th
 कारण-गुण-पूर्वकः स्व-सजातीय-- स्वाश्रय-समवायि-समवेत- गुणासमवायि-हेतुकः ।  
 **सम्भवे**दिति । शरीरावयवेषु ज्ञानस्याभावात्, भावे वा एकस्मिन्नेव देहेऽनेकचेतनप्रसङ्गात्न कारणगुणपूर्वकं शरीरे चैतन्यं भवेत् । विशेषगुणत्वादकारणगुणपूर्वकत्वमपि देहे ज्ञानस्यासम्भवीति भावः । 
 </details>
+</details>
 
 
 ### मद-शक्तिवन् न
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 The illustration that intoxicating quality arises from the mixture of non-intoxicants not apposite :-
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1865,6 +2191,8 @@ The illustration that intoxicating quality arises from the mixture of non-intoxi
 इति, तद् अनुपपन्नम् -
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 Bṛhaspati's teaching-that earth, water. fire and air are the realities and that from these consciousness arises just as the intoxicating quality emerges from herbs, etc.-is untenabie.
@@ -1874,17 +2202,19 @@ Bṛhaspati's teaching-that earth, water. fire and air are the realities and tha
 
 यत्तु बार्हस्पत्यं वचनं - 'पृथिव्यापस्तेजो वायुरिति तत्त्वानि तेभ्यश्चैतन्यं किण्वादिभ्यो मदशक्तिव'दिति, तदनुपपन्नम् ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 शक्तेर् +++(वक्ष्यमाण-रीत्या सर्व-द्रव्य-वृत्तित्वात्)+++ अ-विशेष-गुणत्वेन तथोपपत्तेः ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विश्वास-टिप्पनी</summary>
 
 नैवम्। मद-शक्तिर् विशेष एव। 
 </details>
-
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -1900,6 +2230,7 @@ As power is not a special quality, it may be so (that is, need not be dependent 
 
 शक्तेर् इति । सामान्य-गुणत्वेन शक्तेर् अकारण-गुण-पूर्वकत्वम् उपपद्यते । सर्व-द्रव्य-वृत्तित्वात् च सामान्य-गुणत्वम् । दृश्य-तत्-तत्-कार्येणानुमेयः तत्-प्रति योगी तत्-तत्-कार्येण निरूप्य-स्वरूपः प्रयोजकत्वेन शक्त्य्-आख्यो गुणः सर्वस्मिन्न् अपि द्रव्ये तत्-तत्-कार्य-प्रतिनियतो ऽस्ति इति च **शक्त्यः सर्व-भावानाम् अचिन्त्य-ज्ञान-गोचराः** इति पुराण-रत्न-वचनतो ऽवगम्यत इति भावः ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1909,15 +2240,17 @@ As power is not a special quality, it may be so (that is, need not be dependent 
 शक्त्य्-आख्यो गुणस् साधारणः;
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 In all substances the quality known as causal power concerning the effect, cognisable from their respective effects, is a common quality,
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 सर्वद्रव्येषु तत्तत्कार्यसमधिगम्यस्तत्प्रतियोगीशक्त्याख्यो गुणस्साधारणः;
+</details>
 </details>
 
 
@@ -1929,6 +2262,8 @@ In all substances the quality known as causal power concerning the effect, cogni
 कार्यत्वे सत्य्  
 एक-विध-प्रत्यक्ष-सिद्धतया च विशेष-गुणत्वात् ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -1944,6 +2279,7 @@ but consciousness is not so, because it is admitted to belong to the body only a
 
 **नैवम्** इति । नैवन् न सामान्य-गुणो ज्ञानम् । किन्तु शरीर एव उपगमाद् विशेष-गुणः । द्रव्यत्व-न्यून-वृत्ति-गुणत्वं च तत्त्वम् । सिद्धान्त-प्रक्रिययेदम् । सिद्धान्ते परत्वादि च न गुणान्तरम् । क्षण-सम्बन्धाधिक्यादिनैव परत्वादि-व्यवहार-निर्वाहाद् इति भावः । वैशेषिक-प्रक्रिययापि आह **कार्यत्वे सती**ति । ज्ञानं विशेष-गुणः कार्यत्वे सति एक-विध-प्रत्यक्ष-विषयत्वाद् रूपादि-वत् । सङ्ख्यादेर् द्वीन्द्रिय-ग्राह्यत्वात् तत्र व्यभिचार-वारणाय एक-विधेति प्रत्यक्ष-विशेषणम् । प्रभा-भित्ति-संयोगे व्यभिचार-वारणाय एक-विध-प्रत्यक्ष-विषय-जातिमत्त्वं वक्तव्यम् । संयोगत्व-जातेर् द्वीन्द्रिय-ग्राह्यत्वान् न दोषः । आत्मनो मानस-प्रत्यक्ष-विषयत्वात् तत्र व्यभिचार-वारणाय कार्यत्वे सतीति । एवम् अपि प्रभात्व-जाति-स्वीकारे प्रभायां, वायोः स्पार्शनोपगमे वा वायौ व्यभिचार-वारणाय एक-विध-प्रत्यक्ष-ग्राह्य-जातीय-गुणत्वाद् इति वक्तव्यम् । गुणत्व-प्रवेशे च कार्यत्वे सतीति चिन्त्य-प्रयोजनम् इति बोध्यम् । विशेष-गुण-लक्षणे च ज्ञानादि-भिन्नत्वं न दातुं शक्यं ज्ञानादेर् विशेष-गुणत्वे प्रामाणिके सतीति च भावः । सङ्घात-विशेषावयवि-वादे तु अवयवेषु चैतन्याभावाद् एव देहस्य चैतन्यं न सम्भवतीति च अनुसन्धेयम् अत्र ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1954,11 +2290,12 @@ but consciousness is not so, because it is admitted to belong to the body only a
 नानुपपन्नः ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विश्वास-टिप्पनी</summary>
 
 न हि मादकत्वं तावत् परमाणु-निष्ठो गुण इति वयम् अधुना विद्मो विज्ञान-बलेन। 
 </details>
-
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -1974,12 +2311,16 @@ It is not wrong to maintain that, on the basis of their own quality, form out of
 
 ननु रस-विशेषो गन्ध-विशेषो वा मादको मद-शब्द-वाच्यः । स च विशेष-गुणो न कारण-गुण-पूर्वक इति कार्य-द्रव्य-विसेष-गुणस्य कारण-गुण-पूर्वकत्व-नियमो दुर्वच इत्यत्र आह **द्रव्यादीनाम्** इति । किण्वादीनां सम्मर्दनादिनाव्द्यणुक-पर्यन्त-नाशे स्वतन्त्रैः परमाणुभिर् द्रव्यान्तरावयव-संश्लेष-जनित-मदैर् आरब्धे सुरा-द्रव्ये कारण-गुण-पूर्वक एव गुण इति भावः ।
 </details>
+</details>
 
 
 ### ताम्बूल-रागवन् न
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 Example of redness produced by chewing not apposite :-
+</details>
 </details>
 
 
@@ -1989,6 +2330,8 @@ Example of redness produced by chewing not apposite :-
 पूर्व-द्रव्यावयव-विभागानन्तरं  
 द्रव्यान्तर-संयोग-जनित- रक्तिम-गुणैः कारणैः क्रियते ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -2004,12 +2347,15 @@ The redness caused by betels, etc., is, likewise, produced by causes which posse
 
 अथ ताम्बूल-रस-रागे ऽनैकान्त्यम् उक्त-नियमस्य परिहरति **ताम्बूले**ति । स्पष्टो ऽर्थः ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 दृश्यते हि तत्रावयवेष्व् अपि  
 प्रत्येकं रक्तिम-गुणः ।+++(5)+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -2020,11 +2366,14 @@ hence the red colour perceived in each of their parts too.
 
 दृश्यते हि तत्रावयवेष्वपि प्रत्येकं रक्तिमगुणः ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न च शरीरावयवेषु प्रत्येकं चैतन्यगुणः प्रज्ञायते प्रतिज्ञायते वा,
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>विश्वास-टिप्पनी</summary>
 
@@ -2048,6 +2397,7 @@ Consciousness is not found in the parts of the body individually, nor have they 
 
 **न च शरीरे**ति । प्रज्ञायते उपलभ्यते । प्रतिज्ञायते साध्यते ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2056,11 +2406,12 @@ Consciousness is not found in the parts of the body individually, nor have they 
 अङ्गाङ्गित्वाभावः …
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विश्वास-टिप्पनी</summary>
 
 चेतनस्य चेतनम् अङ्गं न स्याद् इति नास्ति नियमः। +++(5)+++
 </details>
-
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -2077,6 +2428,7 @@ If that were admitted, as it would follow that in one and the same body there mu
 देहावयवेषु चैतन्ये साधकाभावम् उक्त्वा बाधकम् अपि आह **तदुपगम** इति । अङ्गाङ्गित्वाभावः नियाम्य-नियामक-भाव-लक्षण-गुण-प्रधान-भावाभावः । एक-चेतन-नियाम्यत्वे हि शरीरावयवानां व्यवहाराविसंवादो घटते । तेषाम् एव चेतनत्वे तु परस्परानियम्यतया परस्पर-वार्तानभिज्ञतया च व्यवहार-विसंवादः प्रसज्यत इति भावः । 
 
 </details>
+</details>
 
 [[P16]]
 
@@ -2086,6 +2438,8 @@ If that were admitted, as it would follow that in one and the same body there mu
 देवदत्त-दृष्टे इव यज्ञदत्तादेः ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विश्वास-टिप्पनी</summary>
 
 Abby and Brittany Hensel इत्यादयोऽपि द्विशिरस्कशरीराः (Polycephalous) प्रसिद्धा वर्तन्ते,  
@@ -2093,7 +2447,6 @@ Abby and Brittany Hensel इत्यादयोऽपि द्विशिर
 तत्र क्वचिद् एकस्मिन् स्पृष्टोऽपरोऽपि स्पर्शम् अनुभवतीति प्रत्यक्षम्।  
 अतः, तद्-उपरोधेन "एकस्मिन् स्पृष्टेऽपरस्य कथं ज्ञानम्" इति युक्तिर् न सङ्गच्छते। 
 </details>
-
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -2117,11 +2470,15 @@ Just as in respect of what has been seen by Devadatta, there cannot be recogniti
 अन्यान्यत्वाद् इति भावः ।  
 अनिष्टापत्तिर् इष्ट-हानिश् चात्रोक्ते +++(अङ्गाङ्गित्वाभावः, प्रतिसन्धानव्यवहारलोपः →)+++ पद-द्वयेन ।
 </details>
+</details>
 
 ### चित्र-पटवन् न
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 The illustration of parti-coloured cloth unhelpful to the Carvaka :-
+</details>
 </details>
 
 #### चित्रत्वं नानात्वम्
@@ -2134,6 +2491,8 @@ The illustration of parti-coloured cloth unhelpful to the Carvaka :-
 इति, तन् न ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 The statement made before, namely, that the variegated colour found in the cloth is not dependent on the quality of the cause, is erroneous.
@@ -2143,11 +2502,14 @@ The statement made before, namely, that the variegated colour found in the cloth
 
 यत्तु - अकारणगुणपूर्वकं चित्ररूपं पटे इति, तन्न ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 नाना-रूपता हि चित्रता ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -2163,6 +2525,7 @@ The quality of variegated colour is nothing but that of being many coloured;
 
 नानारूपता विभिन्न-जातीय-रूप-समवीयिता ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2172,6 +2535,8 @@ The quality of variegated colour is nothing but that of being many coloured;
 तच्-चित्र-रूपं तन्तुषु संहतेषु दृश्यतय् एव,  
 "चित्रा इमे तन्तवः" इति ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -2187,11 +2552,14 @@ and this (variegated colour) is produced by threads of different colours; hence 
 
 विजातीय-रूपेषु तन्तुषु संहतेषु चित्र-प्रतीतिम् आह **प्रत्येकम्** इति ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 संभूय च तेषां पटारम्भकत्वम् ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -2202,6 +2570,7 @@ The capacity to produce cloth belongs to threads only in their togetherness;
 
 संभूय च तेषां पटारम्भकत्वम् ।
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2209,6 +2578,8 @@ The capacity to produce cloth belongs to threads only in their togetherness;
 एवं "तत्-कारणेष्व् अपि तद्" इति  
 न क्वचित् व्यभिचारः ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -2224,6 +2595,7 @@ thus the variegated colour exists even in the cause of cloth; hence there is now
 
 **एवम्** इति । तत्-कारणेष्व् अपि चित्र-पट-कारणेषु तन्तुष्व् अपि । तत् चित्रं रूपम् ।
 </details>
+</details>
 
 #### नानात्वेऽपि चाक्षुषत्वम्
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2231,6 +2603,8 @@ thus the variegated colour exists even in the cause of cloth; hence there is now
 न चैक-रूप-नियमाभावेन +++(→नानावर्णवत्त्वेन)+++ +अवयविना ऽचाक्षुषत्वम्,  
 महत्त्वैकार्थ-समवायिना रूपवत्त्वेनैव चाक्षुषत्व-सिद्धेः ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -2246,12 +2620,15 @@ It cannot be maintained that the whole (the cloth) becomes invisible inasmuch as
 
 **एकरूप-नियमाभावेने ति** । अव्याप्य-वृत्ति-नानारूप-वति चित्र-पटे व्याप्य-वृत्त्य्-एकरूपाभावेनेत्य् अर्थः । **महत्त्वैकार्थे**ति । लौकिक-विषयतया द्रव्य-चाक्षुषे सामानाधिकरण्येन महत्त्व-विशिष्टोद्भूत-रूपस्य समवायेन हेतुत्व-सम्भवे हेतुतावच्छेदक-कोटौ व्याप्य-वृत्तित्व-विशेषणे प्रयोजनाभावः । तथा च चित्र-पटस्य न चाक्षुषत्वानुपपत्तिर् इति भावः ।
 </details>
+</details>
 
 #### रूपेण रूपारम्भः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अस्तु वा चित्रं नामैको रूप-विशेषः ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -2267,6 +2644,7 @@ Let variegated colour be taken to be one specific colour.
 
 रूपस्य व्याप्य-वृत्तित्व-नियमे ऽप्य् आह **अस्तु वे**ति ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2274,12 +2652,13 @@ Let variegated colour be taken to be one specific colour.
 इति दृष्टम् ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विश्वास-टिप्पनी</summary>
 
 एवं हि विधिकल्प+++(=algorithm)+++-सङ्घटनेन +आत्माख्य-विधिकल्पारम्भः।  
 अथवा कोश-सङ्घटनेन कोशारम्भः। 
 </details>
-
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -2290,6 +2669,7 @@ Even then it is found to be produced by the different colours existing in the ca
 
 स तु रूपैरेव कारणगतैर्नानाविधैरारभ्यत इति दृष्टम् ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2298,12 +2678,13 @@ Even then it is found to be produced by the different colours existing in the ca
 चिति--तन्-मात्रस्यैव तेष्व् असम्भवात् ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विश्वास-टिप्पनी</summary>
 
 विधिकल्पवत्त्वं शरीरगत-परमाणुष्व् अस्ति,  
 तत आत्म-जातीय-विधिकल्पवत्त्वं कोशे सम्भवतीति नास्त्य् आश्चर्यम्। 
 </details>
-
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -2319,12 +2700,15 @@ It cannot be asserted that it is only the consciousness resident in the parts th
 
 **न च एवम्** इति । तन्तु-गत-विविध-रूपैः पटे चित्र-रूपारम्भवद् अवयव-गतैर् अनुद्भूत-चैतन्यैर् देहे उद्भूत-चैतन्यारम्भो ऽस्त्व् इति च न शङ्क्यम् । चिति-तन्-मात्रस्यैव चैतन्य-सामान्यस्यैव मानाभावेन देहावयवेष्व् असम्भवात् । शरीरस्य चैतन्ये तद्-अवयवेषु चैतन्य-कल्पना, तत्-कल्पनायाम् एव शरीरे चैतन्य-सिद्धिर् इत्य् अन्योऽन्य-संश्रयाश् चेति भावः ।
 </details>
+</details>
 
 ### न चैतन्यम्, न सुखादि
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अतो न देह-गुणश् चैतन्यम् ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -2335,11 +2719,14 @@ Therefore, consciousness is not a quality of the body.
 
 अतो न देहगुणश्चैतन्यम् ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एतेन सुखादयो ऽपि शरीरगुणाः प्रत्युक्ताः ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -2355,13 +2742,17 @@ On the same count, the belief that pleasure and other qualities belong to the bo
 
 **एतेने**ति । ज्ञानस्येव सुखादेर् अपि विशेष-गुणस्य न शरीर-धर्मत्व-सम्भव इति भावः । एवं **शरीरे तद्-असम्भवाम्** इति व्याख्यातम् ।
 </details>
+</details>
 
 
 ## मृत-शरीर-दार्ढ्यात्
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 Being distinct from the other qualities of the body consciousness  
 is not an attribute of the body :-
+</details>
 </details>
 
 
@@ -2373,11 +2764,12 @@ is not an attribute of the body :-
 न तद्-गुणो भवितुम् अर्हति,
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विश्वास-टिप्पनी</summary>
 
 मृत-शरीर-वैगुण्यं न भवता सूक्ष्मतया ऽभिज्ञातम्। 
 </details>
-
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -2396,6 +2788,7 @@ and in the absence of counteracting qualities, they cannot be the qualities of t
 
 अथ तद्-गुुणान्तर-वैधर्म्याद् इत्य् एतद् विवृणोति **अपि चे**ति । विरोधि-गुणापातम् अन्तरा पूर्व-गुण-निवर्तक-गुण-प्रसङ्गं विना । कुसुम-विलेपन-गन्धः स्रक्-चन्दन-गन्धः ।
 </details>
+</details>
 
 [[P17]]
 
@@ -2405,11 +2798,12 @@ and in the absence of counteracting qualities, they cannot be the qualities of t
 तथा निवर्तन्ते ।+++(4)+++
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विश्वास-टिप्पनी</summary>
 
 तेेऽपि निवर्तन्ते हि काल-क्रमेण। 
 </details>
-
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -2425,6 +2819,7 @@ Colour and other special qualities of the body, however, do not leave it in the 
 
 **न खलु तद्** इति । **अयं भावः** अग्नि-संयोगेन रूप-परावृत्ताव् अपि तद्-अप्रसङ्गे रूपस्य यावद्-द्रव्य-भावित्वं दृष्टम् । न च ज्ञानादि स्थिरम् एवम् । न च उत्तर-उत्तर-विशेष-गुण एव पूर्व-पूर्व-ज्ञानादि-विरोधीति वाच्यम् । एवम् अपि अन्त्यस्य चिरम् अवस्थान-प्रसङ्गाद् इति ।
 </details>
+</details>
 
 ## प्रत्यक्षाग्राह्यता ज्ञानादेः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2434,6 +2829,8 @@ Colour and other special qualities of the body, however, do not leave it in the 
 बाह्येन्द्रिय-ग्राह्याश् च;
 </details>
 
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -2449,18 +2846,20 @@ The qualities of the body are perceptible to the individual as well as to others
 
 अयावद्-द्रव्य-भावित्त्वं ज्ञानादेः शरीर-विशेष-गुणान्तरतो वैधर्म्यम् इत्य् उक्तं भवति । अथ वैधर्म्यान्तरं द्विधा आह **आत्मन** इति । स्वात्म-मात्र-ग्राह्यत्वं मनो-मात्र-ग्राह्यत्वं च ज्ञानादेः शरीर-विशेष-गुणान्तर-वैधर्म्यम् इति फलितम् ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न च तथा ज्ञानादिर् इति
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विश्वास-टिप्पनी</summary>
 
 किन्त्व् अनुमान-बृंहित-प्रत्यक्ष-ग्राह्य एव ज्ञानादिः।  
 शिराघात-विशेषेषु सत्सु, मस्तिष्क-कोश-नाश-सहितो ज्ञान-लोपो दृश्यते हि। 
 </details>
-
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -2476,11 +2875,14 @@ but not so consciousness, etc.
 
 रूपादयो हि शरीर-गुणाः स्व-पर-ग्राह्या बहिर्-इन्द्रिय-ग्राह्याश् च । **न च तथा ज्ञानादी**ति । अत्र प्रयोगः ज्ञानं न शरीर-विशेष-गुणः अयावद्-द्रव्य-भावित्वात् मनो-मात्र-ग्राह्यत्वाद् वा यन् नैवं तन् नैवं यथा रूपादीति ।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 नासौ तद्गुणः ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -2496,11 +2898,15 @@ Therefore, they cannot be the qualities of the body.
 
 एवं ज्ञानस्य शरीर-धर्मत्वाभाव-साधनेन शरीरस्यात्मत्वं प्रतिक्षिप्तं भवति । यथा देहो नात्मा आज्ञातृत्वाद् घटादि-वद् इति ।
 </details>
+</details>
 
 ## अनुमान-सङ्ग्रहः
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 Additional reasons in support of the view that the body is not the soul.
+</details>
 </details>
 
 ### घटादिवत्त्वात्
@@ -2515,11 +2921,12 @@ Additional reasons in support of the view that the body is not the soul.
 देहो नात्मा घटादिवत् ॥ ७ ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 Further, the body is not the soul, since like a pot, it has a beginning, exists for the sake of others, possesses a particular configuration and has colour, etc., and is an element. 
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -2532,6 +2939,7 @@ Further, the body is not the soul, since like a pot, it has a beginning, exists 
 
 भूतत्वम् बहिरिन्द्रिय-ग्राह्य-विशेष-गुणवत्त्वम् । 
 </details>
+</details>
 
 
 ### मृत-देहवत्त्वात्
@@ -2543,12 +2951,13 @@ Further, the body is not the soul, since like a pot, it has a beginning, exists 
 निषेध्या वर्ष्मणश् चितिः ॥ ८ ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 Again, because the body has holes and is not the possessor of the body and is a body, consciousness cannot be its quality, as in the case of the dead body.  
 These and other logical proofs lead us to reject the view that consciousness is a quality of the body.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -2561,12 +2970,16 @@ These and other logical proofs lead us to reject the view that consciousness is 
 न्याय्यैः प्रतिज्ञाद्य्-अवयव-पञ्चकात्मक- न्याय-प्रतिपाद्य-रूप-पञ्चकोपपन्नैः ।  
 वर्ष्मणः शरीरस्य । चितिः ज्ञानम् ॥७ ॥८ ॥
 </details>
+</details>
 
 
 ## इन्द्रियाश्रयत्वादिना न
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
 Argument based on Negative concomitance indefensible
+</details>
 </details>
 
 
@@ -2579,11 +2992,12 @@ Argument based on Negative concomitance indefensible
 (इति देहात्मवादनिरासप्रकरणम्)  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विश्वास-टिप्पनी</summary>
 
 एवं प्रत्यक्षसङ्गतिमद् अनुमानं जयतीति। 
 </details>
-
 
 <details><summary>R. Ramanuja & K. Srinivasa</summary>
 
@@ -2591,7 +3005,6 @@ Thus the matter having been disposed of in this manner
 with the aid of the aforesaid reasons  
 which point to the major term on the strength of positive concomitance, purely negative concomitance, such as the quality of being the seat of the senses, will be powerless to establish the major term.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -2608,5 +3021,6 @@ which point to the major term on the strength of positive concomitance, purely n
 अन्वयमुखेन अन्वयव्याप्त्या ।  
 अपहृत-विषयतया बाधित-साध्यकतया,  
 उपस्थापयितुं व्यवस्थापयितुम् ।
+</details>
 </details>
 

@@ -14,6 +14,8 @@ title = "०५ जय-घोषः"
 कृतिना सम्प्रति त्वया ॥ ९५ ॥+++(5)+++
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 King.-0, Brahmana best! 
@@ -29,7 +31,6 @@ transmuted.
 
 </details>
 
-
 <details><summary>मूलम् - ९५</summary>
 
 राजा - ब्रह्मन्,  
@@ -43,7 +44,6 @@ transmuted.
 कृती भवति कालोऽयं कृतिना सम्प्रति त्वया ॥ ९५ ॥
 </details>
 
-
 <details><summary>प्रभावली - ९५</summary>
 
 X३२६  
@@ -56,10 +56,10 @@ X३२६
 इत्युक्तेः । एवं त्रिविधपाषण्डिगणसङ्कुलः अयं कालः कलियुगाख्यः सम्प्रति कृतिना कुशलेन विदुषा च त्वया कृतकृत्यो भवति ; कृतयुगीभवति च ॥ ९५ ॥
 </details>
 
-
 <details><summary>प्रभाविलासः - ९५</summary>
 
 तच्चेति । तत्त्वभ्रष्टाः शैवादयः । वृत्तभ्रष्टाः विशिष्टाद्वैतैकदेशिनो दर्शनाभिनिवेशेन त्यक्तवैदिकाचाराः । केचिदुभय भ्रष्टाः कुदृष्टिप्रभृतयः ; ते हि प्रायेणावैदिककर्माभिनिवेशवन्तः । अत्र राजवाक्येनानुवर्तन- प्रतीतेर्दाक्षिण्यं नाम नाट्यालङ्कारः, " दाक्षिण्यं लक्ष्णया वाचा परचित्तानु वर्तनम् " इति लक्षणात् ॥ ९५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - ९६</summary>
@@ -73,6 +73,8 @@ X३२६
 **प्रतारितम्** इदं जगत् **प्रगुणितं** यतीन्द्रोक्तिभिः ॥ ९६ ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 Pupil. Great king! All that, by the grace of this Acharya. 
@@ -81,7 +83,6 @@ and
 1.  What by Kānāda-methods, Kapila-designed drama, what by Kumārila's jargons and Guru-tied knots, what (again) by Tathagata-rigmaroles and others' ravings, was the world imposed upon, hath all now, by Yatindra's deliverances, been restored to sense. 
 
 </details>
-
 
 <details><summary>मूलम् - ९६</summary>
 
@@ -99,13 +100,11 @@ and
 प्रतारितमिदं जगत्प्रगुणितं यतीन्द्रोक्तिभिः ॥ ९६ ॥
 </details>
 
-
 <details><summary>प्रभावली - ९६</summary>
 
 भगवतः प्रभावेणेति । भगवच्छन्दः विवेकपरः ; गुरुपरो वा । उक्तमेव दर्शयति-अद्य हीति । कणादेति । कणादस्य परिपाटयः वैशेषिक-  
 ग्रन्थाः । कपिलस्य कल्पना साङ्ख्यशास्त्राणि । तान्येव नाटकानि, अनृजुत्वात् । कुमारिलस्य भट्टस्य सुभाषितानि सुभाषितसदृशैः ग्रन्थैः । गुरोः प्राभाकरस्य निबन्धनान्येव ग्रन्थयः ; पीडावहत्वात् । तथागतस्य सुगतस्य कथा कथावदनृजुभिः शतैः ग्रन्थशतैः । तदनुसारिणः शङ्करादयः, तेषां प्रलापैः । इदमनुक्तानामप्युपलक्षणम् । वञ्चितं जगत् यतीन्द्रोक्तिभिः श्रीभाष्यादिभिः प्रगुणितं प्रकृष्टज्ञानादिगुणयुक्तं कृतम् ; स्वस्वरूपेऽवस्थापितमिति यावत् ॥ ९६ ॥
 </details>
-
 
 <details><summary>प्रभाविलासः - ९६</summary>
 
@@ -114,6 +113,7 @@ X३२७
 कणादेति । कणादस्य परिपाटिभिः रीतिभिः । प्रगुणितम् ; 
 
 निष्कण्टकीकृतमित्यर्थः ॥ ९६ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - ९७</summary>
@@ -126,6 +126,8 @@ X३२७
 दिवा-भीत+++(=उलूक)+++--प्रेक्षा--दिन-कर--समुत्थान-परुषाः ॥ ९७ ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 
@@ -134,8 +136,6 @@ Further :-
 
 (The blue lotus blossoms at the appearance of the Moon, like the red lotus, at that of the Sun. )
 </details>
-
-
 
 <details><summary>मूलम् - ९७</summary>
 
@@ -150,7 +150,6 @@ Further :-
 दिवाभीतप्रेक्षादिनकरसमुत्थानपरुषाः ॥ ९७ ॥
 </details>
 
-
 <details><summary>प्रभावली - ९७</summary>
 
 यतीन्द्रसूक्तीरभिष्टौति – मुकुन्देति । मुकुन्दाङ्घ्रिविषयिणी या श्रद्धा आदरातिशयः सैव कुमुदवनं तस्य चन्द्रातपसदृशाः । स्वसिद्धान्तेति ; स्वसिद्धान्त एव ध्वान्तं तत्र स्थिरं कुतुकं येषां तेषां दुर्वादिनां परिषदेव 
@@ -159,11 +158,11 @@ X३२८
 दिवाभीतः उलूकः, तस्य प्रेक्षायाः दिनकरस्य सूर्यस्य समुत्थानवत् उदयवत् निष्ठुराः । मुनिवृन्दारकस्य ; मुनीन्द्रस्य श्रीमाष्यकारस्य । गिरः शृण्वत्ताम् जनानाम् अक्षोभ्यां परैरविचाल्यां मोक्षेच्छां ददति ॥ ९७ ॥
 </details>
 
-
 <details><summary>प्रभाविलासः - ९७</summary>
 
 मुकुन्देति। मुनिबृन्दारकः ; मुनिदेवः । स्वसिद्धान्त एव ध्वान्तः,  
 तत्र स्थिरकुतुकानां दुर्वादिनां परिषदेव दिवाभीता उल्लूकाः, तेषां प्रेक्षाया दृष्टेः दिनकरसमुत्थानवत् सूर्योदयवत् परुपाः कठिनाः ॥ ९७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - ९८</summary>
@@ -176,13 +175,14 @@ X३२८
 **पारितोषिकम् अर्हति** ॥ ९८ ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 Senapati. My lord! 
 1.  Master of speech, veteran of worddebate, victor over factions, this (Arya) meriteth honors. 
 
 </details>
-
 
 <details><summary>मूलम् - ९८</summary>
 
@@ -193,12 +193,10 @@ Senapati. My lord!
 परिभूतविपक्षोऽसौ पारितोषिकमर्हति ॥ ९८ ॥
 </details>
 
-
 <details><summary>प्रभावली - ९८</summary>
 
 देवेति विवेकसम्बोधनम् । दुर्वादिविजयादयं पारितोषिकार्ह इत्याह- वशंवदेति । वचोवृत्तिः ; वाग्व्यवहारः; सा वशंवदा स्वाधीना यस्य सः । वादाख्ये आहवे महारथः । परिभूताः पराजिताः विपक्षा येन सः । परितोषेण देयं वस्तु पारितोषिकम् ॥ ९८ ॥
 </details>
-
 
 <details><summary>प्रभाविलासः - ९८</summary>
 
@@ -216,6 +214,7 @@ Senapati. My lord!
 
 इत्युक्तत्वात् । अत्रोपन्यासो नाम प्रतिमुखसन्धेरङ्गमुक्तम्, पारितोषिकदाने वशंवदेत्यादिनोपपत्तिकथनात् । तदुक्तम् - उपपत्तियुतं वाक्यमुपन्यासं प्रचक्षते " इति ॥ ९८ ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - ९९</summary>
 
@@ -226,6 +225,8 @@ Senapati. My lord!
 **परितोषेण** चैवं ते  
 **प्राप्तो** ऽहं पारितोषिकम् ॥ ९९ ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>English</summary>
 
@@ -243,17 +244,16 @@ Pupil.-General !
 परितोषेण चैवं ते प्राप्तोऽहं पारितोषिकम् ॥ ९९ ॥
 </details>
 
-
 <details><summary>प्रभावली - ९९</summary>
 
 X३२९  
 एवम्भूतेन ते परितोषेण चाहं पारितोषिकं प्राप्तवानेव । नेतोऽधिकं वाञ्छामीति भावः ॥ ९९ ॥
 </details>
 
-
 <details><summary>प्रभाविलासः - ९९</summary>
 
 TODO?? There is no commentary of प्रभाविलास for sloka 99. ॥ ९९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - १००</summary>
@@ -268,6 +268,8 @@ TODO?? There is no commentary of प्रभाविलास for sloka 99. �
 एक-भक्त्या परिष्कृतम् ॥ १०० ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 King.--Holy sire! Fair and sweet speaketh he. 
@@ -277,7 +279,6 @@ Senapati. But then.
 1\.   Him, the victor in this assembly proved, this holy Guru's disciple, dight with his (Guru's) love, I should like to honor. 
 
 </details>
-
 
 <details><summary>मूलम् - १००</summary>
 
@@ -290,16 +291,15 @@ Senapati. But then.
 एतं भगवतश्छात्रमेकभक्त्या परिष्कृतम् ॥ १०० ॥
 </details>
 
-
 <details><summary>प्रभावली - १००</summary>
 
 प्रियं च तत् हितं च तदेव । असौ; सेनापतिः । सभाजयितुम् ; पूजयितुम् । सभाजयः ; सभास्थप्रतिवादिजयः । सर्वैः प्रत्यक्षितः सभाजयो यस्य तम् । भगवतः ; भवत इति शेषः । एकभक्तया ; एका मुख्या भक्तिः, तया; अलङ्कृतम् ॥ १०० ॥
 </details>
 
-
 <details><summary>प्रभाविलासः - १००</summary>
 
 सभाजयितुमिति । सभाजयितुम् पूजयितुम् ॥ १०० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - १०१</summary>
@@ -315,6 +315,8 @@ Senapati. But then.
 शुष्कोपन्यास-शिक्षा-पटिम--कटु-**रटद्**-वैरि-विद्वत्-करोटी+++(=शिरोस्थि)+++- 
 कुट्टाक-क्रीडम् अष्टा-पद-कटकम् असौ वामपादे विभर्तु ॥ १०१ ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम् - १०१</summary>
 
@@ -347,8 +349,6 @@ firm in the faded farrago of their teachings.
 
 </details>
 
-
-
 <details><summary>प्रभावली - १०१</summary>
 
 मन्नियोगेन ; मच्छासनेन । त्रय्यन्तेति । अयम्; भगवतः शिष्यः 
@@ -359,10 +359,10 @@ X३३०
 अष्टापदकटकं स्वर्णमञ्जीरं मया दत्तं वामे पादे धारयतु ॥ १०१ ॥
 </details>
 
-
 <details><summary>प्रभाविलासः - १०१</summary>
 
 त्रय्यन्तेति । दिष्टा ; निरूपिता । शुष्कोपन्यासस्य शिक्षाया अभ्यासस्य पटिम्ना दार्ढ्येन कटु कठिनं यथा तथा रटतां प्रलपतां वादिविदुषां करोटीषु शिरोऽस्थिषु कुट्टाकं कुट्टनं, तदेव क्रीडा यस्य तत् । वाम- पादे ; 'पदमदक्षिणं लक्ष्यताम्' इत्युक्तलक्षणवामपादे इत्यर्थः ॥ १०१ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - १०२</summary>
@@ -386,6 +386,8 @@ X३३०
 शिष्यः - यद् आदिशति भगवान् । 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 (Thus saying presents the bangle.)  
@@ -404,8 +406,6 @@ in the promulgation of the Sārīraka Science (1 The Brahma-Sutras and their rig
 
 Pupil.-Aye, as the holy sire directeth.  
 </details>
-
-
 
 <details><summary>मूलम् - १०२</summary>
 
@@ -429,7 +429,6 @@ Pupil.-Aye, as the holy sire directeth.
 शिष्यः - यद् आदिशति भगवान् । 
 </details>
 
-
 <details><summary>प्रभावली - १०२</summary>
 
 अस्त्वेवम्; तथास्तु धारयेत्यर्थः । आधत्ते धारयति । इतः परं 
@@ -442,9 +441,8 @@ X३३१
 यदादिशतीत्यङ्गीकृतवान् । 
 </details>
 
-
-
 <details><summary>प्रभाविलासः - १०२</summary>
 
 सत्कारेति । धनलब्धिः ; धनलाभः ॥ १०२ ॥
+</details>
 </details>

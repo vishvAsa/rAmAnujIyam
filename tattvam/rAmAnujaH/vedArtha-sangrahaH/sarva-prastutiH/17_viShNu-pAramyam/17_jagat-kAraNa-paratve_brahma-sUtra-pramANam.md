@@ -3,9 +3,12 @@ title = "१७ जगत्-कारण-परत्वे ब्रह्म-
 
 +++
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>नीलमेघः</summary>
 
 जगत्कारण परब्रह्म श्रीमन्नारायण से श्रेष्ठ कोई तत्त्व नहीं यह अर्थ ब्रह्मसूत्रों से सिद्ध होता है ।  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -24,6 +27,8 @@ title = "१७ जगत्-कारण-परत्वे ब्रह्म-
 इत्य् आशङ्क्य …
 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः - शैव-मत-त्रयम्</summary>
 
@@ -176,7 +181,6 @@ title = "१७ जगत्-कारण-परत्वे ब्रह्म-
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 तदेतन्निखिलजगन्निमित्तोपादानभूताज्  
@@ -191,12 +195,15 @@ title = "१७ जगत्-कारण-परत्वे ब्रह्म-
 
 इत्याशङ्क्य …
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > +++("वेदान्तं तरती"ति प्राप्त्यर्थेऽपि तरतेः, सेतोः लोक-पृथक्करणे च)+++ सामान्यात् तु  
 > +++("एतं सेतुं तीर्त्वे"ति न परतरतत्त्वसूचकम्)+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः</summary>
 
@@ -258,10 +265,10 @@ title = "१७ जगत्-कारण-परत्वे ब्रह्म-
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 > सामान्यात् तु 
+</details>
 </details>
 
 
@@ -270,6 +277,8 @@ title = "१७ जगत्-कारण-परत्वे ब्रह्म-
 > बुद्ध्य्+++(=उपासना)+++-अर्थः +++("ब्रह्म-चतुष्पाद्" इति)+++ पादवत्  
 > +++(न परिमितता-वाचि)+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः</summary>
 
@@ -307,10 +316,10 @@ title = "१७ जगत्-कारण-परत्वे ब्रह्म-
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 > बुद्ध्य्-अर्थः पादवत्  
+</details>
 </details>
 
 
@@ -319,6 +328,8 @@ title = "१७ जगत्-कारण-परत्वे ब्रह्म-
 > +++(ब्रह्म-परिच्छिन्नत्वम् वाग्-आदिभिर् उपासने)+++  
 > स्थान-विशेषात् +++(गवाक्ष-गत-)+++प्रकाशादिवत् 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः</summary>
 
@@ -353,16 +364,18 @@ title = "१७ जगत्-कारण-परत्वे ब्रह्म-
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 > स्थान-विशेषात् प्रकाशादिवत् 
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > +++(प्राप्यस्य प्रापकत्वेन)+++ उपपत्तेश् च  +++("अमृतस्यैष सेतुर्" इति नान्य-तत्त्व-वाचि)+++ 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः</summary>
 
@@ -393,10 +406,10 @@ title = "१७ जगत्-कारण-परत्वे ब्रह्म-
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 > उपपत्तेश् च  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -404,6 +417,8 @@ title = "१७ जगत्-कारण-परत्वे ब्रह्म-
 > तथा +++("यस्मात् परं नापरम् अस्ति" इति)+++ ऽन्य-प्रतिषेधाद्  
 > +++("ततो यद् उत्तरतरम्" इत्यनेन नान्यवचनम्)+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः</summary>
 
@@ -436,16 +451,18 @@ title = "१७ जगत्-कारण-परत्वे ब्रह्म-
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 > तथान्य-प्रतिषेधाद्  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > अनेन सर्व-गतत्वम् +++(“तेनेदं पूर्णं पुरुषेण सर्वम्"→)+++ आयाम-शब्दादिभ्यः  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः</summary>
 
@@ -469,10 +486,10 @@ title = "१७ जगत्-कारण-परत्वे ब्रह्म-
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 > अनेन सर्वगतत्वमायामशब्दादिभ्यः  
+</details>
 </details>
 
 
@@ -480,6 +497,8 @@ title = "१७ जगत्-कारण-परत्वे ब्रह्म-
 
 इति सूत्र-कारः स्वयम् एव निराकरोति ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>नीलमेघः</summary>
 
@@ -496,8 +515,8 @@ title = "१७ जगत्-कारण-परत्वे ब्रह्म-
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 इति सूत्र-कारः स्वयम् एव निराकरोति ।
+</details>
 </details>

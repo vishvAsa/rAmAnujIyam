@@ -10,6 +10,8 @@ title = "०० मङ्गलादि"
 **पश्यते** विष्णवे नमः ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 1. Homage to Visņu, the sole cause of the origin, subsistence and annihilation of the world, the sole cause of perfect bliss, for whom everything is as instantly evident as a myrobala in the hand.
@@ -21,12 +23,11 @@ To Yamuna, God's omniscience consists in this unlimited percipience,
 so that, as he will argue below (§ 109), the validity of Pancarātra does not rest only on Scripture, but also on Perception. 
 </details>
 
-
-
 <details><summary>मूलम्</summary>
 
 जगज्जन्मस्थितिध्वंसमहानन्दैकहेतवे ।  
 करामलकवद्विश्वं पश्यते विष्ण्वे नमः ॥
+</details>
 </details>
 
 
@@ -37,6 +38,8 @@ so that, as he will argue below (§ 109), the validity of Pancarātra does not r
 सारासार-विचार-कौशल-दशा-पारे परे ऽवस्थिताः  
 सन्तस् **सन्त्य्** अनसूयवो ऽपि बहवः **शंसन्ति** ये मद्-गिरम् ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -55,6 +58,7 @@ This verse brings out the disdain of our author towards some of his contemporari
 सारासारविचारकौशलदशापारे परेऽवस्थिताः  
 सन्तस्सन्त्यनसूयवोऽपि बहवः शंसन्ति ये मद्गिरम् ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -64,11 +68,12 @@ This verse brings out the disdain of our author towards some of his contemporari
 मतम् इदं **विमृशन्तु** विपश्चितः ॥+++(5)+++
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 3. Even erudite scholars may err when their critical acumen is dominated by partisan views; yet, let the sagacious without envy study the Bhāgavata doctrine as I shall present it here. 
 </details>
-
 
 <details><summary>नरसिंहः</summary> 
 
@@ -86,4 +91,5 @@ See article on the ‘Pāñcarātra’ in JRAS for 1911, p. 936.
 
 अभिनिवेशवशीकृतचेतसां बहुविदामपि सम्भवति भ्रमः ।  
 तदिह भागवतं गतमत्सरा मतमिदं विमृशन्तु विपश्चितः ॥
+</details>
 </details>

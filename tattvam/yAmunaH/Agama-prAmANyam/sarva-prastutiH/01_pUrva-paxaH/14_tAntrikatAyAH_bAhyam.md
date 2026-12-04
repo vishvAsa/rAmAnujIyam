@@ -12,6 +12,8 @@ title = "१४ तान्त्रिकतायाः बाह्यम्
 एवं **पाषण्डता** स्मृतेः ॥  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 48\. Moreover, the Saivite, Pasupata, Buddhist, Jainist, Kāpālika and Pañcarātra teachings are traditionally known as heretical. 
@@ -29,6 +31,7 @@ To be identified.
 शैवं पाशुपतञ्चैव बौद्धमप्यार्हतं तथा ।  
 कापालं पञ्चरात्रञ्चेत्येवं पाषण्डता स्मृतेः ॥  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -37,6 +40,8 @@ To be identified.
 **गम्यते** पञ्चरात्रस्य  
 वेद-बाह्यत्व-निश्चयः ॥  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -72,6 +77,7 @@ Hārita in his Dharmaśāstra, says: srutiśca dvividhā, vaidikī tantrikī ca 
 वैदिकं तान्त्रिकं चेति विभागकरणादपि ।  
 गम्यते पञ्चरात्रस्य वेदबाह्यत्वनिश्चयः ॥  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -82,6 +88,8 @@ Hārita in his Dharmaśāstra, says: srutiśca dvividhā, vaidikī tantrikī ca 
 
 इति ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -122,6 +130,7 @@ Also see Śaivasiddhānta P.43:
 शैवं पाशुपतं सौम्यं लागुडञ्च चतुर्विधम् ।  
 तन्त्रभेदः समुद्दिष्टः सङ्करं न समाचरेत् ॥ इति , ।  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -133,6 +142,8 @@ Also see Śaivasiddhānta P.43:
 इत्य् एवं **तन्त्रभेदोक्तिः**  
 पञ्चरात्रेऽपि **दृश्यते** ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -148,4 +159,5 @@ this description of the divisions of Tantra is also found in Pancarātra.
 
 भाक्तं भागवतञ्चैव सात्त्वतं च त्रिधा मतम् ।  
 इत्येवं तन्त्रभेदोक्तिः पञ्चरात्रेऽपि दृश्यते ॥
+</details>
 </details>

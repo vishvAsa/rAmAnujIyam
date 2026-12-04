@@ -21,6 +21,8 @@ title = "१० पाञ्चरात्र-रक्षा"
 **जहति** त इमे मानाटोपं परस्-पर-जीविताः ॥  ८३ ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 King.-Venerable sire! These are versed in the Sātvata-sastra (Pancharatra Tantra, containing the direct oracles of God. (Vide Pancharatras by Govindacharya in J. R. A. S. 1911.)) and seem to be at [[149]] one with the followers of Vēdānta-siddhānta;  
@@ -33,7 +35,6 @@ Though the Deva-hosts prostrate to them, (1. ef. Taittiriya Upanishad - तस�
 they, esteeming each other, owing to their clear perception of the Lord's glory, put down the puff of pride (which may on that account obsess them.) 
 
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -80,6 +81,7 @@ X३०४
 
 इति भरद्वाजस्मरणात् । आदिपदेनेज्यास्वाध्याययोगा उक्ताः, " अभि- गमनोपादानेज्यास्वाध्यायमन्वहं योगः " इत्युक्तत्वात् । नमतीति ; " सर्वेऽस्मै देवा बलिमावहन्ति " इत्युक्तत्वात् ॥ ८३ ॥
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः - ८४</summary>
@@ -93,6 +95,8 @@ X३०४
 +++(परस्परं)+++ श्रुत्योर् इव परीक्षकैः ॥ ८४ ॥+++(5)+++
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 [[150]] 
@@ -105,7 +109,6 @@ Guru.-(Shaking his head and shutting his ears.) Nothing, nothing: (for):-
 1.  Neither conflict nor objection riseth, when the Vedās and the Sātvata are compared. But for judges it is meet to dispel doubts that Skeptics may entertain,--such (doubts) occurring between (parts of) Vedās themselves. 
 
 </details>
-
 
 <details><summary>मूलम् - ८४</summary>
 
@@ -122,7 +125,6 @@ Guru.-(Shaking his head and shutting his ears.) Nothing, nothing: (for):-
 
 </details>
 
-
 <details><summary>प्रभावली - ८४</summary>
 
 प्रतिवक्तव्यम्; दूषणीयम् । न खल्वित्युक्तमुपपादयति--न बाध इति । 
@@ -133,11 +135,11 @@ X३०५
 वेदसात्त्वतयोः; वेदपाश्चरात्रयोः । मिथः; अन्योन्यम् । बाधः ; प्रबलेन दुर्बलस्य पीडा ; स नास्ति । तुल्ययोः पीडनं प्रतिरोधः । सोऽपि नास्ति । बाधप्रतिरोधाभावात् पाञ्चरात्रे परिहर्तव्यदूषणाशो नास्तीत्यर्थः । कर्तव्यं किञ्चिदस्तीत्याह - कुहशामिति । कुदृशां कुदृष्टीना तमः परस्परबाधप्रतिरोधभ्रमो- ऽस्ति । यथान्येषां श्रुत्योर्बाधप्रतिरोधभ्रमे उभयोरपि प्रामाण्यात् विषयव्यवस्था परीक्षकैः कल्प्यते, एवं श्रुतिपाञ्चरात्रयोः कुदृष्टीनां बाधप्रतिरोधभ्रमस्य परिहारो वक्तव्य इत्यर्थः ॥ ८४ ॥
 </details>
 
-
 <details><summary>प्रभाविलासः - ८४</summary>
 
 न बाध इति । अधिकबलेन प्रतिहतिर्बाधः । तुल्यबलेन प्रतिहतिः  
 प्रतिरोधः । श्रुत्योरिवेति । " उदिते जुहोति ” “ अनुदिते जुहोति " इति श्रुत्योरिव भेदाभेदश्रुत्योरिवेति वा ॥ ८४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - ८५</summary>
@@ -150,6 +152,8 @@ X३०५
 सर्वानुश्रव+++(=श्रुति)+++-सार-दर्शि--स-शिरः-**कम्प**--द्वि-जिह्वाशन-  
 क्रीडा-कुण्डल+++(-सर्प)+++-मौलि-रत्न--घृणिभिः+++(=प्रभाभिः)+++ सारात्रिकाः+++(=सनीराजनाः)+++ +++(पाञ्च-रात्र-)+++सूक्तयः ॥ ८५ ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>English</summary>
 
@@ -176,8 +180,6 @@ Also एको वेदः कृते ह्यासीत् । )
 (5 This is with reference to Vihagēsvara (Garutman) Samhita of the Pancharatras, listened to by nodding, when taught by the Guru. )
 
 </details>
-
-
 
 <details><summary>मूलम् - ८५</summary>
 
@@ -207,7 +209,6 @@ Also एको वेदः कृते ह्यासीत् । )
 
 </details>
 
-
 <details><summary>प्रभावली - ८५</summary>
 
 वारयामि; दुदृष्टिभ्रमं वारयामि । शृण्वन्त्विति । साक्षाद्भगवत्प्रणीते भ्रमस्यावकाशो नास्तीति सूच्यते— परमपुरुषेत्यादिना । तन्त्रान्तरवत्; पाशुपतादिवत् । क्वचित्क्वचिद्दोषमुत्प्रेक्षमाणाः ; " वासुदेवात् सङ्कर्षणो जायते " इत्येकदेशगतजीवोत्पत्त्यादिदोषोद्भावकाः । विज्ञानादिभावे वा तदप्रतिषेधः " इति सूत्रकृतव परिहारे कृते तस्यान्यथा वर्णनं कुर्वन्त आत्मानं सूत्रकृतोऽपि पण्डितं मन्यमाना इत्यर्थः । श्रोतव्यं किमित्यत्राह — आरोहन्त्विति । अनवद्या 
@@ -219,7 +220,6 @@ X३०७
 
 **परान्** अपक्षपातिनो व्यासादीन् पाञ्चरात्रप्रामाण्यवादिनः आरोहन्तु आश्रयन्तु । आश्रित्य प्रमाणतया जयन्त्वित्यर्थः । व्यासादिभिः प्रामाण्यस्य स्वग्रन्थे समर्थितत्वात् पक्षपतिभिः युष्माभिः यत्किञ्चिदुच्यताम् नामेति भावः ॥ ८५ ॥
 </details>
-
 
 <details><summary>प्रभाविलासः - ८५</summary>
 
@@ -242,6 +242,7 @@ X३०७
 
 इति लक्षणात् ॥ ८५ ॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - ८६</summary>
 
@@ -262,6 +263,8 @@ X३०७
 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 As authoritative is the Sātvata (Pāncharātra) established by the Holy VyasaNarayana (Incarnate),--(Vyasa) deeply learnt in all the Vedas,-(Vyasa) who dispelled all the inner darkness of the worlds [[152]] by the moon-light of the MahābhārataMoon, born out of the Vedic sea, churned' by his wisdom. 
@@ -277,8 +280,6 @@ And Pārāsarya (2. The son of Parāsara-Vyasa.), the sage, promulgated it by as
 
 Senapati.--Lord! Like another Vyāsa, hath he (the Pupil) established the PāncharātraTantra. 
 </details>
-
-
 
 <details><summary>मूलम् - ८६</summary>
 
@@ -306,7 +307,6 @@ Senapati.--Lord! Like another Vyāsa, hath he (the Pupil) established the Pānch
 
 </details>
 
-
 <details><summary>प्रभावली - ८६</summary>
 
 निरूपितमिति; समर्थितमित्यर्थः । तस्य सर्वज्ञत्वं दर्शयति - निखिलेत्यादिना । निखिलवेदानां व्यसने विभजने व्यसनिना तात्पर्यवता । मतिमन्था- नेत्यादि ; बुद्धिरेव मन्थानदण्डः । निगमसिन्धोः समुदितो यो महाभारतचन्द्रः, तस्य चन्द्रिका तदर्थज्ञानं, तेन निरवशेषं निःशेषं यथा तथा मुषितं भुवनमेव भवनं तस्य उदरम्, उदरशब्देन तदन्तर्वर्तिजन उच्यते, तिमिरम् अज्ञानं येन बादरायण- रूपिणा । तत्र च ; महाभारते । कुत्र पाञ्चरात्रप्रामाण्यं प्रतिपादितमित्यत्राह -- 
@@ -321,7 +321,6 @@ X३०८
 
 इति वचनमत्रानुसन्धेयम् । पाराशर्यः ; व्यासः । तदखिलम् ; पाश्चरात्रशास्त्रमापादमस्तकं प्रमाणमिति प्रकटयति । अन्येषां तन्त्राणां क्वाचित्कं प्रामाण्यम् ; श्रीपाञ्चरात्रं तु सर्वत्र प्रमाणमित्युक्तवान् ॥ ८६ ॥
 </details>
-
 
 <details><summary>प्रभाविलासः - ८६</summary>
 
@@ -350,4 +349,5 @@ X३०८
 भविष्यति प्रमाणं वा एतदेवानुशासनम् ॥ " 
 
 इति ॥ ८६ ॥
+</details>
 </details>

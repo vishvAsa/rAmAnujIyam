@@ -15,6 +15,8 @@ title = "०६ राग-द्वेष-प्रवेशः"
 बन्दीकर्तुं विष्णु-भक्त्या समेताम् ॥ १०३ ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 (Behind the curtain.)  
@@ -26,7 +28,6 @@ For:-
 1.   These demons of dolts, Moha's slaves, called Rāga and Dvesha (Lust and Hate). afore referred to have emerged, in order (after all) to bind irresistibly Virakti (1. Dispassion or Renunciation. ) with Vishnu-bhakti (1. Devotion or Love to Vishnu. ). 
 
 </details>
-
 
 <details><summary>मूलम् - १०३</summary>
 
@@ -40,7 +41,6 @@ For:-
 बन्दीकर्तुं विष्णुभक्त्या समेताम् ॥ १०३ ॥
 </details>
 
-
 <details><summary>प्रभावली - १०३</summary>
 
 उत्तराङ्कपात्रं सूचयितुं पीठिकामारचयति- नेपथ्ये गम्यतामित्यादि । **आगच्छन्तौ** रागद्वेषावालोक्य जनास्तत्रस्थान् वदन्ति - युष्माभिर् **गम्यताम्**, अन्यत्र पलाय्यतामिति । **कष्टं** कृच्छ्रं सम्प्राप्तम् । कष्टापतनं विवृणोति - रागेति । रागः द्वेषः इत्यभिख्यया नाम्ना पूर्वख्यातौ दानवौ 
@@ -50,11 +50,11 @@ X३३२
 साधयन्तु गच्छन्तु, समीहितकार्यसमर्थनाय । निर्मूलनाय; समूलोच्छेदनाय प्रयत्नं कुर्मह इति परितोऽपसृत्य निष्क्रान्ताः सर्वे ॥ १०३ ॥
 </details>
 
-
 <details><summary>प्रभाविलासः - १०३</summary>
 
 पात्रप्रवेशं सूचयति - आः कष्टमित्यादिना । रागद्वेषेति । ख्यात-  
 पूर्वी; ' रागप्रमोहमुखम् ' इत्यत्रेति भावः ॥ १०३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - १०४</summary>
@@ -70,6 +70,8 @@ X३३२
 (इति परिक्रम्य निष्क्रान्ताः सर्वे ) 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 (Alarmed, all listen.) 
@@ -79,7 +81,6 @@ We shall also now strive to totally uproot our foes' might.
 (Thus exeunt all.) 
 
 </details>
-
 
 <details><summary>मूलम् - १०४</summary>
 
@@ -91,12 +92,10 @@ We shall also now strive to totally uproot our foes' might.
 
 </details>
 
-
 <details><summary>प्रभावली - १०४</summary>
 
 इति श्रीनृसिंहराजविरचितायां सङ्कल्पसूर्योदयव्याख्यायां प्रभावल्यां प्रतिमतभङ्गो नाम द्वितीयोऽङ्कः ॥ १०४ ॥
 </details>
-
 
 <details><summary>प्रभाविलासः - १०४</summary>
 
@@ -111,6 +110,7 @@ X३३३
      इत्यात्रेयगोत्रसम्भवेन श्रीमदहोबिलनाम्ना विरचिते - C.
 
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -122,6 +122,8 @@ X३३३
 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 FiniAct II, termed Parapaksha-Pratikshēpa (Refutation of opponents.) 
@@ -130,7 +132,6 @@ AUM.
 SANKALPA-SURYODAYA 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 इति कवितार्किकसिंहस्य सर्वतन्त्र स्वतन्त्रस्य श्रीमट्वेङ्कटनाथस्य वेदान्ताचार्यस्य कृतिषु सङ्कल्पसूर्योदये प्रतिमतभङ्गो[^231] नाम द्वितीयोऽङ्कः । ॥ १०४ ॥
@@ -138,4 +139,5 @@ SANKALPA-SURYODAYA
 [^231]:
      परपक्ष प्रतिक्षेपो - ख. घ.  
 
+</details>
 </details>

@@ -18,6 +18,8 @@ title = "०७ बौद्ध-नाशः"
 स्व-वचन-हताः सर्वे **गर्वं त्यजन्ति** ममाग्रतः ॥ ७२ ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 King.-(With doubt.) Arya! Art thou prepared to subdue these Bauddhas, adepts as they are in juggling arguments ? 
@@ -35,8 +37,6 @@ the Yogāchārās aver this same cosmos as unreal; and the rest (the Madhyamikas
 [[138]] 
 
 </details>
-
-
 
 <details><summary>मूलम् - ७२</summary>
 
@@ -59,7 +59,6 @@ the Yogāchārās aver this same cosmos as unreal; and the rest (the Madhyamikas
 स्ववचनहताः सर्वे गर्वं त्यजन्ति ममाग्रतः ॥ ७२ ॥
 </details>
 
-
 <details><summary>प्रभावली - ७२</summary>
 
 X२९०  
@@ -75,10 +74,10 @@ X२९१
 नानाकाराद्धेतोः केवलमनुमानगम्यं वदति । तदिदं वैभाषिकसौत्रान्तिकाभ्यां क्षणिकत्वेनानुमेयत्वेन च कथितं जगत् योगाचारः अनृतं मिथ्येति वदति । परः ; माध्यमिकः । निखिलम् ; ज्ञातृज्ञेयज्ञानं सर्वमपि मिथ्येति वदति । अनृतमिति । अनृतशब्दस्तुच्छ पर्यायः । एवमन्योन्यं स्वस्ववचनहताः स्ववचनविरोधादेव सर्वम् एते वैभाषिकादयः मम सन्निधौ गर्वहीना वर्तन्ते ॥ ७२ ॥
 </details>
 
-
 <details><summary>प्रभाविलासः - ७२</summary>
 
 आर्य पर्याप्तोऽसीत्यादिना पर्युपासनं नाम प्रतिमुखसन्धेरङ्गमुक्तम्, “इष्टजनानुयः पर्युपासनम्” इति लक्षणात् । बाह्याश्चतुर्विधाः- वैभाषिकसौत्रान्तिकयोगाचारमाध्यमिकभेदात् । तेषु वैभाषिको बाह्यमान्तरं च सर्वे सत्; प्रत्यक्षानुमाने प्रमाणे इति जल्पति । सौत्रान्तिकस्तु बाह्यं बुद्धिवैचित्र्यकृतमनुमेयमाह । योगाचारस्तु विज्ञानातिरिक्तं सर्वे भ्रान्तिकल्पितमाह । त्रयोऽपि क्षणिकवादिनः । माध्यमिकस्तु बाह्यमाभ्यन्तरं च शून्यमेवेति प्रलपति । तदेतदन्योन्यव्याहतिमुपदर्शयन्नाह - कथयतीति ॥ ७२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - ७३</summary>
@@ -88,6 +87,8 @@ X२९१
 +++(क्षणान्तरे बोद्धुर् अनुवर्तनेन)+++ **बुद्ध्वा** बोध्यम् **उदाहरन्ति** विशदं[^168] बुद्धादयश् चेज् जितं +++(क्षणिकवाद-भङ्गतः)+++  
 नो चेद्+धन्त +++(अज्ञात्वैव यत्किञ्चित्प्रलपनाज्)+++ **जितं** पुनस् तद्, इह नस् तूर्यं तु **जोघुष्यते** ॥ ७३ ॥+++(4)+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>English</summary>
 
@@ -100,8 +101,6 @@ Dingnaga: Founder of the Saugata-creed. There is also an implication in this thi
 The meaning is this: -If the present moment vanishes giving place to the next moment, then the teaching of the present moment vanishes, and it is useless; again if the present moment is existent, and the future or the next moment is nonexistent, the teaching also becomes non-existent. Hence, as in either case, if the teaching is to persist, the momentary doctrine must be abandoned. 
 
 </details>
-
-
 
 <details><summary>मूलम् - ७३</summary>
 
@@ -121,7 +120,6 @@ The meaning is this: -If the present moment vanishes giving place to the next mo
 
 नो चेद्धन्त जितं पुनस्तदिह नस्तूर्यं तु जोघुष्यते/ताम् ॥ ७३ ॥
 </details>
-
 
 <details><summary>प्रभावली - ७३</summary>
 
@@ -144,10 +142,10 @@ X२९२
 अबुद्द्ध्वा चेदाश्रयासिद्धेः क्षणिकत्वं गतम् । तथा चास्माभिर्जितम् । उभयथा क्षणिकत्वस्य साधयितुमशक्यत्वात् अस्माभिर्जितमिति नस्तूर्यं भृशं ध्वनति ॥ ७३ ॥
 </details>
 
-
 <details><summary>प्रभाविलासः - ७३</summary>
 
 क्षणिकत्वनिरासेन तान्निरस्यति - दन्तादन्तीति । दिङ्नागो नाम कश्चित् बौद्धमताचार्यः । दिङ्नागानां दन्तादन्तिलम्पटत्वं युक्तमिति ध्वन्यते । बुद्धादयो बोध्यं विशदं बुद्ध्वोदाहरन्तीति चेत्, अस्माभिर्जितम् ; बोधक्षणोदाहरणक्षणयोर्बोद्धुः स्थिरत्वाङ्गीकारात् । अबुद्ध्वा चेत्, पुनर्जितम् ; अज्ञात्वैव यत्किञ्चित्प्रलपनाद् इत्यर्थः ॥ ७३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - ७४</summary>
@@ -174,6 +172,8 @@ X२९२
 इति ।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 Senapati. (Applauding). Lord! Hearing this Arya's tersely sublime and irresistible harangue, cordially appealing to the assembly, the vile Saugatas have fled in every direction, but Madhyamika alonethe leader of the van of the Bauddhas-disregardeth the accusation with temerity, parading his pedantry. He must in particular be uprooted for his bombasts thus: 
@@ -184,8 +184,6 @@ Senapati. (Applauding). Lord! Hearing this Arya's tersely sublime and irresistib
 1.  Let the Vaibhāshika's oration enjoy peace; to the Santrantikas, well-wishings; let the Yogāchāras leave their means of proof; let alone the adherents of Sankara &c. who only follow them (Yogacharas, Accepting Yogachara's doctrine - विज्ञानम् एव सत्, अन्यत्सर्वमसदिति । ). But here emergeth this Madhyamika, bursting with his ability to make and unmake theories of non-entity, the upholder of the monistic doctrine of negation, hard to win by unsophisticated arguments. He attempteth victory. 
 
 </details>
-
-
 
 <details><summary>मूलम् - ७४</summary>
 
@@ -228,7 +226,6 @@ Senapati. (Applauding). Lord! Hearing this Arya's tersely sublime and irresistib
 इति ।  
 </details>
 
-
 <details><summary>प्रभावली - ७४</summary>
 
 सश्लाघम् ; सप्रशंसम् । यद्यपि परिमितं, तथापि बह्वर्थगर्भितं परैरदूष्यं सभ्यमनोहरं च । सौगतहतकाः दशसु दिक्षु प्रविष्टाः । अपितु ; तथापि । अथ माध्यमिक इति प्रसिद्धः बौद्धमताग्रयायी कथितमपि क्षणिकत्वदूषणमनादृत्य प्रागल्भ्यमात्राश्रयतया स्वपाण्डित्यं प्रख्यापयति । उन्मूलयितव्यः ; उद्धरणीयः । विशेषतो निरसनीय इत्यर्थः । तस्य बिरुदं कथयति यश्चैव-आदि ।   
@@ -250,7 +247,6 @@ X२९३
 तद्-अद्वैतवादी ; तद् एवास्ति, अन्यन् नास्तीति वादी ।  
 शून्याद्वैतवादीत्यर्थः । निरुपधिककथा अद्वैतवादः तेन हेतुना **दुर्जयः** । उपधि- । **निर्जिहीते**; वादाय निर्गच्छति ॥ ७४ ॥
 </details>
-
 
 <details><summary>प्रभाविलासः - ७४</summary>
 
@@ -274,6 +270,7 @@ X२९३
 " कपटोऽस्त्री व्याजदम्भोषधयश् छद्मकैतवे" - अमरः ।  
 वितण्डावाद इत्यर्थः ।  
 निर्जिहीते; निर्गच्छति ॥ ७४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - ७५</summary>
@@ -300,6 +297,8 @@ X२९३
 स्वतो-निहत--मुद्गर-**प्रहरण-प्रयासायते** ।॥ ७५ ॥+++(4)+++
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>English</summary>
 
 King.-Arya! This disputatious Pandit-churl, the scholastic of 'total illusion' and 'advocate of negation,' should himself be relegated to negation. 
@@ -317,9 +316,6 @@ inasmuchas his Own wit is unwitted by the arrows of his own self-contradicting a
 There seemeth no occasion therefore to advance any more (on our part), for as much as that would be to club-beat one already beaten.  
 [[141]]
 </details>
-
-
-
 
 <details><summary>मूलम् - ७५</summary>
 
@@ -363,7 +359,6 @@ There seemeth no occasion therefore to advance any more (on our part), for as mu
 स्वतो निहतमुद्गरप्रहरणप्रयासायते ।॥ ७५ ॥
 </details>
 
-
 <details><summary>प्रभावली - ७५</summary>
 
 ' निरुपधिककथा निरधिष्ठानमवाद इति साम्प्रदायिकोऽर्थः 
@@ -375,9 +370,9 @@ X२९४
 । प्रेति । तथाप्यस्माभिरुद्भावितं चेद् दूषणं, तत् दूष्याभावादप्रयोजनं स्यादित्याह- स्वत इति । स्वयमेव खण्डितो यो मुद्गरः मुसलं तस्य पुनः खण्डनवत् व्यर्थो भवति ॥ ७५ ॥
 </details>
 
-
 <details><summary>प्रभाविलासः - ७५</summary>
 
 परस्परेति । परस्परं विघट्टनेन व्याघातेन त्रुटिताभिस्तर्काणामेव  
 शस्त्राणां छटाभिः तिरस्कृता चमत्कृतिश्वमत्कारो यस्य सः । स्वतो निहते पुरुषे मुद्गरेण प्रहरणं वितथमिति न्यायः । तमिममाह — स्वत इति ॥ ७५ ॥
+</details>
 </details>

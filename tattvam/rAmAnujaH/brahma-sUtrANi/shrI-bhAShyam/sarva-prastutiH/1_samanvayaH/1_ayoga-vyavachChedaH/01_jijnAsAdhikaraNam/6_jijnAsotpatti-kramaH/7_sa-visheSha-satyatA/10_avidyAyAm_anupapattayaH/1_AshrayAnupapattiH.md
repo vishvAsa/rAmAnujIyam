@@ -70,6 +70,8 @@ Indeed, residing in what, does it (viz. avidya) produce illusion?
 अविद्या-परिकल्पितत्वाज् जीव-भावस्य।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विश्वास-टिप्पनी</summary>
 
 जीवा अविद्या चानादी इति कश्चन परिहारोऽस्य।  
@@ -78,9 +80,6 @@ Indeed, residing in what, does it (viz. avidya) produce illusion?
 जीवो नाविद्या चेत् -  
 जीव-ब्रह्मणोर् अभेदाद् ब्रह्मैवाश्रयः सम्पद्यते। 
 </details>
-
-
-<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -496,7 +495,6 @@ and hence there is no knowledge which has Brahman for its object.
 जडत्वाद् एव हि शुक्त्यादेः स्वरूप-स्फुरणे ऽपि प्रमाणान्तरापेक्षा, नाधिष्ठानत्वात् ।  
 अतो ऽधिष्ठानत्वं सोपाधिकम् ।
 </details>
-</details>
 
 <details><summary>विश्वास-टिप्पनी</summary>
 
@@ -509,6 +507,7 @@ and hence there is no knowledge which has Brahman for its object.
 किम् उत्तरम्??
 
 वर्तताम् इत्य् उक्त्वा तिरोधानानुपपत्तिश् चिन्त्या। 
+</details>
 </details>
 
 

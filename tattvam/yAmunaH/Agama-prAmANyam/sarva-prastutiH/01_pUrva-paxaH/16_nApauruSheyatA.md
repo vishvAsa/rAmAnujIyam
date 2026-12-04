@@ -11,6 +11,8 @@ title = "१६ नापौरुषेयता"
 तन्त्रं नित्यम् **अतिष्ठिपन्** ॥  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Buitenen</summary>
 
 50\. There are some who notice the logical defects inherent in the view that Scripture of a personal origin,  
@@ -18,11 +20,11 @@ which we have explained above, and having no other course open
 posit that Tantra too must be eternal. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 पश्यन्तः पौरुषेयत्वे दूषणान्युक्तया दिशा ।  
 अनन्यगतयः केचित् तन्त्रं नित्यमतिष्ठिपन् ॥  
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -31,6 +33,8 @@ posit that Tantra too must be eternal.
 कतृ-स्मरण-प्रतिहतम् **अभिधीयत**  
 इत्य् **उपेक्षणीयम्** ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Buitenen</summary>
 
@@ -41,8 +45,8 @@ and hence this position does not deserve our
 notice. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 तदेतत् स्वहृदयनिहितविशदतरकतृस्मरणप्रतिहतमभिधीयत इत्युपेक्षणीयम् ।
+</details>
 </details>

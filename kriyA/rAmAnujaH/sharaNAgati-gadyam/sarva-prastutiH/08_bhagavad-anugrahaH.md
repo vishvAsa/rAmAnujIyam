@@ -3,11 +3,14 @@ title = "०८ भगवद्-अनुग्रहः"
 
 +++
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विषयः - यदुगिरिग्रन्थोक्तः</summary>
 
 भगवता स्वानुग्रहेण  
 शरणागते चेतने  
 प्रार्थितार्थ-निर्वृत्ति-दृढी-कारः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -19,6 +22,8 @@ title = "०८ भगवद्-अनुग्रहः"
 अनन्त-**मदीय+अपचार**-युक्तोऽपि,  
 अनन्त+**असह्य+अपचार**-युक्तोऽपि,  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>सुदर्शन-भट्टः</summary>
 
@@ -93,7 +98,6 @@ In fact, the helpless Prapanna is unable to perform the three Yogas on account o
 
 </details>
 
-
 <details><summary>भाष्य उत्तमूर्-वीरराघव-शिष्यः (en)</summary>
 
 {Then the Lord answers the prayer and says to the devotee}
@@ -104,10 +108,10 @@ you may have sinned grievously against Me or against My people (BhagavatAs)
 or committed unto Me extremely grievous wrongs unforgivable.  
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 एवंभूत मत्कैङ्कर्यप्राप्त्युपायतया अवकॢप्त समस्तवस्तुविहीनोऽपि, अनन्त तद्विरोधिपापाक्रान्तोऽपि, अनन्त मदपचारयुक्तोऽपि, अनन्त मदीयापचारयुक्तोऽपि, अनन्त असह्यापचारयुक्तोऽपि, 
+</details>
 </details>
 
 
@@ -117,6 +121,8 @@ or committed unto Me extremely grievous wrongs unforgivable.
 एतद्+उभय-कार्य-कारण-भूत+अनादि-**विपरीत-वासना**-संबद्धोऽपि  
 एतद्+अनुगुण-**प्रकृति-विशेष**-सम्बद्धोऽपि,   
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>सुदर्शन-भट्टः</summary>
 
@@ -149,7 +155,6 @@ The adjective Vipareeta is in connection with "Ahankaara" with the object of not
 
 </details>
 
-
 <details><summary>वेङ्कट-नाथः</summary>
 
 उक्तानां पापानां निदानं भक्तियोगादिप्रतिबन्धे द्वारभूतम् 'अहङ्कार विमूढात्मा' (भ.गी.३-२७) इत्य्-आदिषु प्रसिद्धं पूर्वं **विपरीतज्ञान**-शब्दोपात्तेष्वन्यतममाह - एतत्कार्येति । कार्यस्याप्यहङ्कारस्यानादित्वं बीजाङ्कुर न्यायात् प्रवाहरूपेण भाव्यम् । 'अथातो अहङ्कारादेशः' (छां.उ.७-२५-१) इत्याद्युक्तयथावस्थित अहङ्कारात् व्यवच्छेदार्थं **विपरीत**-शब्दः, अनहमर्थे अहन्त्वाभिमानात्, स्वातन्त्र्यारोपाच्च विपरीतत्वम् । विमूढत्वम् इह तिरोहित त्वम् ।  
@@ -168,8 +173,6 @@ The adjective Vipareeta is in connection with "Ahankaara" with the object of not
 
 </details>
 
-
-
 <details><summary>भाष्य उत्तमूर्-वीरराघव-शिष्यः (en)</summary>
 
 Your disposition may be such a disposition which hides Me from your vision, i.e., ahankAra which is the cause and result of the above sins.  
@@ -177,10 +180,10 @@ You may be even affected by beginningless and perverted impressions and tendenci
 You may be connected with Prakrti (the cause of the above All). 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 एतत्कार्यकारणभूत अनादि विपरीताहङ्कार विमूढात्मस्वभावोऽपि, एतदुभय कार्यकारणभूत अनादि विपरीतवासनासंबद्धोऽपि, एतदनुगुण प्रकृतिविशेषसंबद्धोऽपि,
+</details>
 </details>
 
 
@@ -194,6 +197,8 @@ You may be connected with Prakrti (the cause of the above All).
 परम-भक्ति+++(=उत्तरोत्तरानुभवाभिनिवेशः)+++--  
 **विघ्न-प्रतिहतो** ऽपि  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>सुदर्शन-भट्टः</summary>
 
@@ -222,7 +227,6 @@ This ignorance and the enjoyment of material objects are the obstructions (Vighn
 
 </details>
 
-
 <details><summary>वेङ्कट-नाथः</summary>
 
 प्रतिसम्बन्धस्याभिमतप्रतिबन्धकत्वे द्वारं प्रपञ्चयति - **एतन्मूल** इति । दुःखस्य संसारोद्वेगजनकत्वमपि सम्भवति । सुखस्य तु संसाररुचि जनकत्वेन विघ्नत्वम् अधिकमित्यभिप्रायेण पूर्वं सुखस्योक्तिः । दुःखवत् सुखमपि आध्यात्मिकादिभेदेन त्रिविधम् । आध्यात्मिकम् - आत्माश्रित अचित्समुदायप्रधानहेतुकम् । तादृशं दुःखं द्विविधम् - शारीरं मानसं चेति । तत्र शारीरम् [^2_pg65]शिरो रोगः[^2_pg65] प्रतिश्यायः' (वि.पु.६-५-३) इत्य्-आदि-नोक्तम् । मानसम् 'कामक्रोधभयद्वेष' (वि.पु.६-५-५) इत्य्-आदिना । आधिभौतिकं तु 'पशुपक्षिमनुष्याद्यैः' (वि.पु. ६-५-७) इत्य्-आदिना । आधिदैविकं च 'शीतोष्ण-वात-वर्षाम्बुवैद्युतादिसमुद्भवम्' (वि.पु. ६-५-८) इति । अत्र **दुःख**-शब्दस्य पूर्वकालिकदुःखविषयत्वात् उत्तरत्र दुःखविघ्नगन्धरहितत्वोक्तेः उत्तरकालस्वास्थ्यपरत्वात् तितिक्षायां वा तात्पर्यादविरोधः । त्रिविधमप्येतत् प्रत्येकमवान्तरहेतुस्वरूपवैषम्यादनन्तप्रकारमिति सूचयितुं **तद्धेतु**-शब्दः । सुखदुःखहेतवश्च स्वरूपतो बुद्धिविषयतयाऽपि परभक्त्यादि विघ्नाः । **तदितर** इति उपेक्षणीयविशेषणम् । उपेक्षणीयविषयश्च तृणादिः, तदनुभवोऽपि अब्रह्मात्मकानुभवरूपत्वेन पूर्वोक्त विपरीतज्ञानविशेषतया स्वरूपतः संस्कारतश्च प्राप्तविषयानुभवविरोधी । ज्ञानसङ्कोचः - तर्कोपदेशसहकृतैः शास्त्रैरपि परावरतत्त्वविषययथावस्थितज्ञान प्रसराभावः । **मच्चरणारविन्दयुगल** इति स्वयमुक्तिरिह न दोषाय, ईश्वरस्य यथाभूतार्थशंसिनः सर्वत्र स्वगुणाविष्क्रियादोषरहितत्वात्, तेनापि चरणयोः स्वाश्रितरक्षणसाधनतया सम्प्रीतिविषयत्वेन स्तुत्यत्वोपपत्तेश्च ।
@@ -239,10 +243,10 @@ You may be even set upon by obstructions to Para bhakti, Para Jn~Ana and Parama 
 the obstructions for which are due to the enjoyment of external (Material) things, which in turn are the objects of pleasure and sorrow or of neither: caused by bodily organs and outside objects (of the earth or divine), all these due to connection with Prakrti.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 एतन्मूल आध्यात्मिक आधिभौतिक आधिदैविक सुखदुःख तद्धेतु तदितरोपेक्षणीय विषयानुभव ज्ञान संकोचरूप मच्चरणारविन्दयुगल ऐकान्तिकात्यन्तिक परभक्ति परज्ञान परमभक्तिविघ्नप्रतिहतोऽपि, 
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -250,6 +254,8 @@ the obstructions for which are due to the enjoyment of external (Material) thing
 येन केनापि प्रकारेण +++(भोग्यतया, नोपायतया)+++ **द्वय-वक्ता** त्वं  
 केवलं मदीयया+एव दयया   
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>सुदर्शन-भट्टः</summary>
 
@@ -285,7 +291,6 @@ and Madeeya connotes that He does not need any other agency for showing His Grac
 
 </details>
 
-
 <details><summary>वेङ्कट-नाथः</summary>
 
 धर्मान्तरनैरपेक्ष्यविशिष्टविधानमपि **द्वयवक्ता** इत्यनेन सूचितम् । न चैतावता प्रपत्तेस्तदविनाभूताङ्गानां वा निवृत्तिः, शरणमहं प्रपद्ये इति पूर्वोक्तानुवादत्वेन प्रपत्युपश्लिष्टस्यैव द्वयवचनस्यात्र विवक्षितत्वात् । येन केनाऽपि इत्यस्य तु 'आर्तो वा यदि वा दृप्तः , (रा.यु.१८-२८) 'मित्रभावेन सम्प्राप्तम् ), (रा.यु. १८-३) 'विभीषणो वा सुग्रीव[^2_pg66] यदि वा रावणः स्वयम्', (रा.यु.१८-३५) इत्याद्युक्ताधिकारिविशेषानियमे तात्पर्यम् । 'शरण्यस्य प्रपन्नेष्वाद रातिशयादीदृशव्याजमात्रानुभाषणम्, इति केचित् । एतेन जीव[^3_pg66] व्यापारनिरपेक्षमोक्षप्रदानादिपक्षश्च निरस्तः । इतः परं त्वत्प्रवृत्त्यन्तरमनपेक्षितमित्याह - केवलम् इति । मदीययैवनान्यदीयता, न सहकार्यन्त सापेक्षयेति भावः । **दया**ऽत्र प्रपत्त्युल्लसिता रक्षणेच्छा ।  
@@ -297,17 +302,16 @@ and Madeeya connotes that He does not need any other agency for showing His Grac
 [^3_pg66]: जीवगत - अ ।
 </details>
 
-
 <details><summary>भाष्य उत्तमूर्-वीरराघव-शिष्यः (en)</summary>
 
 However, you have somehow or other uttered the words of dvaya mantra.  
 By My mere DayA, 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 येनकेनापि प्रकारेण द्वयवक्ता त्वम्, केवलं मदीययैव दयया,
+</details>
 </details>
 
 
@@ -322,11 +326,12 @@ By My mere DayA,
 </details>
 
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कट-नाथः</summary>
 
 कर्मणां सुखदुःखजननशक्तिवत् तिरोधायकत्वादिशक्तिरपि निवृत्तेत्यभिप्रायेण **निश्शेष**-शब्दः । तेन अशेषतः इत्युक्तस्यानूक्तिः । हेतुभूतपापादिसद्भावे पुनरपि विघ्न उत्पद्येतेति तत्परिहारार्थमुक्तम् - सहेतुक इति । **विघ्नाः** पूर्वोक्ताः ।
 </details>
-
 
 <details><summary>भाष्य उत्तमूर्-वीरराघव-शिष्यः (en)</summary>
 
@@ -336,6 +341,7 @@ you will be freed completely from the obstructions to Para Bhakti, Para Jn~Ana, 
 <details><summary>मूलम्</summary>
 
 निश्शेषविनष्ट सहेतुक मच्चरणारविन्दयुगल ऐकान्तिकात्यन्तिक परभक्ति परज्ञान परमभक्तिविघ्नः,
+</details>
 </details>
 
 
@@ -348,6 +354,8 @@ you will be freed completely from the obstructions to Para Bhakti, Para Jn~Ana, 
 पर-ज्ञान+++(=साक्षात्कार)+++--  
 परम-भक्तिः+++(=उत्तरोत्तरानुभवाभिनिवेशः)+++,  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>वेङ्कट-नाथः</summary>
 
@@ -362,16 +370,15 @@ you will be freed completely from the obstructions to Para Bhakti, Para Jn~Ana, 
 [^4_pg67]: प्रतिबन्धक - अ ।
 </details>
 
-
 <details><summary>भाष्य उत्तमूर्-वीरराघव-शिष्यः (en)</summary>
 
 You will also by My grace obtain Para Bhakti, Para Jn~Ana and Parama Bhakti 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 मत्प्रसादलब्ध मच्चरणारविन्दयुगल ऐकान्तिकात्यन्तिक परभक्ति परज्ञान परमभक्तिः,
+</details>
 </details>
 
 
@@ -381,6 +388,8 @@ You will also by My grace obtain Para Bhakti, Para Jn~Ana and Parama Bhakti
 **साक्षात्-कृत**-यथा+अवस्थित-  
 मत्-स्वरूप-रूप--गुण-**विभूति-लीला**+उपकरण-विस्तारः  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>सुदर्शन-भट्टः</summary>
 
@@ -412,16 +421,15 @@ Thus far the word Narayana has been expounded.
 
 </details>
 
-
 <details><summary>भाष्य उत्तमूर्-वीरराघव-शिष्यः (en)</summary>
 
 and be favoured with the direct vision of Me, My form, My attributes, My vibhUtis and also of Moola Prakrti, which is My playground.  
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 मत्प्रसादादेव साक्षात्कृत यथावस्थित मत्स्वरूपरूपगुण विभूति लीलोपकरणविस्तारः,  
+</details>
 </details>
 
 
@@ -431,6 +439,8 @@ and be favoured with the direct vision of Me, My form, My attributes, My vibhUti
 मन्-नियाम्यता--मद्-**दास्य+एक-स्वभाव**+आत्म-स्वरूपः
 </details>
 
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>सुदर्शन-भट्टः</summary>
 
@@ -465,16 +475,15 @@ Thus, the idea that Jeevaatman is independant (of Him) is excluded.
 
 </details>
 
-
 <details><summary>भाष्य उत्तमूर्-वीरराघव-शिष्यः (en)</summary>
 
 You will also realize directly and clearly your own nature (innate quality), i.e., being in ever service to Me and be controlled by Me. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 अपरोक्षसिद्ध मन्नियाम्यता मद्दास्यैकरसात्मस्वभावात्मस्वरूपः,
+</details>
 </details>
 
 
@@ -487,6 +496,8 @@ You will also realize directly and clearly your own nature (innate quality), i.e
 +अनन्य-प्रयोजन-  
 +अनवधिक+अतिशय-प्रिय-**मद्-अनुभवः** त्वं
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>सुदर्शन-भट्टः</summary>
 
@@ -531,16 +542,15 @@ Eka emphasises that the Devotee will not desire for anything else but service.
 पूर्वोक्तमेवानुभवं परमपुरुषार्थत्वप्रतिबोधाय पूर्ववत् पौष्कल्यादिभिः विशिनष्टि - **परिपूर्ण** इति । 
 </details>
 
-
 <details><summary>भाष्य उत्तमूर्-वीरराघव-शिष्यः (en)</summary>
 
 Then, finding your enjoyment only in Me only and desirous of serving Me only and experiencing such enjoyment (as stated above) full clear, eternal, with no goal other than Me and extremely pleasant,
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 मदेकानुभवः, मद्दास्यैकप्रियः, परिपूर्णानवरत नित्यविशदतम अनन्यप्रयोजन अनवधिकातिशयप्रिय मदनुभवस्त्वं, 
+</details>
 </details>
 
 
@@ -553,28 +563,30 @@ Then, finding your enjoyment only in Me only and desirous of serving Me only and
 **नित्य-किङ्करो भव** ॥ १८ ॥  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कट-नाथः</summary>
 
 तत्प्रयुक्तप्रीतिं तत्परिवाहं च - "नित्यकिङ्करो भवानि" इत्यन्तेन प्रार्थितं प्रयच्छति **तथाविध** इति ।
 </details>
-
-
 
 <details><summary>भाष्य उत्तमूर्-वीरराघव-शिष्यः (en)</summary>
 
 you will be My servant for ever and ever as stated above. Take it that you have become My servant as described above.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 तथाविध मदनुभवजनित अनवधिकातिशय प्रीतिकारित अशेषावस्थोचित अशेषशेषतैकरतिरूप नित्यकिङ्करो भव !
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवम्-भूतो ऽसि ॥ १९ ॥  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>सुदर्शन-भट्टः</summary>
 
@@ -624,19 +636,22 @@ This is the great boon and gain.
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 एवम्भूतोऽसि । 
 </details>
+</details>
 
 ## द्वयानुसन्धानम्, श्रीरङ्ग-वासः
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विषयः - यदुगिरिग्रन्थोक्तः</summary>
 
 द्वयार्थ-चिन्तन-सह-कृत-  
 मन्त्रानुसन्धान-युत-  
 यावद्-आयुष-श्रीरङ्गवासस्य  
 भगवता लाभः
+</details>
 </details>
 
 
@@ -650,6 +665,8 @@ This is the great boon and gain.
 अत्र +एव श्रीरङ्गे  
 +++(द्वयानुसन्धान-वासाभ्यां विषय-विमुखः)+++ सुखम् आस्स्व ॥ २० ॥  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>सुदर्शन-भट्टः</summary>
 
@@ -816,7 +833,6 @@ Till when? till the body falls.
 भवत्व् एवं कृत-कृत्यस्योत्तर-कृत्यं फलम् ।
 </details>
 
-
 <details><summary>भाष्य उत्तमूर्-वीरराघव-शिष्यः (en)</summary>
 
 Thus relieved and not troubled by the obstructions in the least degree which are the cause of worldly or divine grieves and sorrows,  
@@ -824,7 +840,6 @@ always uttering dvaya mantra with full understanding of its meaning and signific
 
 You shall reside in Srirangam till the body falls to the ground (death).
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -836,6 +851,7 @@ You shall reside in Srirangam till the body falls to the ground (death).
 निरन्तरायतया भगवन्-मार्ग-प्रयाणानुगुणावस्थायाः  
 उत्क्रमण-समये भगवद्-अनुग्रहतः सिद्धिः
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -844,6 +860,8 @@ You shall reside in Srirangam till the body falls to the ground (death).
 केवलं मदीयया +एव दयया ऽतिप्रबुद्धो  
 माम् एव +अवलोकयन्न्,  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>सुदर्शन-भट्टः</summary>
 
@@ -918,7 +936,6 @@ Avalokayan: Having a Direct vision of Iswara.
 
 </details>
 
-
 <details><summary>वेङ्कट-नाथः</summary>
 
 देहपातदशा कीदृशी ? परमफलं च कदा? इत्याकाङ्क्षायां प्रारब्धशरीरानुवर्तकप्रतिबन्धनिवृत्तौ दयार्णवस्य दिव्यशक्तेः स्वस्य पूर्वकृतरक्षासङ्कल्पानुगुणमन्यैरनिवार्यमुत्तरकृत्यमाह - **शरीरपातसमये** इति । 'वाङ्मनसि '(छां. उ. ६-८-६) इत्य्-आदि-श्रुतिसिद्धाय मनःसम्पत्तेः पूर्वावस्थायामित्यर्थः । एतेन 'निशि नेति चेत् न' (ब्र.सू.४-२-१८) इत्याद्युक्तः कालनियमाभावश्च सूचितः 'ततस्तं म्रियमाणं तू' (वरा.च.श्लो.) इतिवत् । अत्र **तु**-शब्दोऽधिकार्यन्तराद्विशेषमनुग्रहकार्यं द्योतयति । यद्वा, काष्ठपाषाणसन्निभतया स्वेन वा परैर्वा तदानीं प्रबोधस्य दुःसम्पादत्वम् । एवं **तु**-शब्दद्योतितमेव विशेषं व्यनक्ति - केवलम् इत्य्-आदिना ।
@@ -942,10 +959,10 @@ Avalokayan: Having a Direct vision of Iswara.
 You will, by My Grace, attain true knowledge 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 शरीरपातसमये तु केवलं मदीययैव दयया अतिप्रबुद्धः, मामेवावलोकयन्, 
+</details>
 </details>
 
 
@@ -953,6 +970,8 @@ You will, by My Grace, attain true knowledge
 
 अप्रच्युत+++(गुरूपदेशादि)+++-पूर्व-संस्कार-+++(मुक्ति-)+++मनोरथो,  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>सुदर्शन-भट्टः</summary>
 
@@ -993,7 +1012,6 @@ and the desire to attain Iswara.
 
 </details>
 
-
 <details><summary>भाष्य उत्तमूर्-वीरराघव-शिष्यः (en)</summary>
 
 with no diminution of your capacities of consciousness of desires (to go to heaven) 
@@ -1003,6 +1021,7 @@ with no diminution of your capacities of consciousness of desires (to go to heav
 
 अप्रच्युत पूर्वसंस्कारमनोरथः, 
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1010,6 +1029,8 @@ with no diminution of your capacities of consciousness of desires (to go to heav
 जीर्णम् इव वस्त्रं,  
 सुखेन +इमां **प्रकृतिं** स्थूल-सूक्ष्म-रूपां **विसृज्य**
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>वेङ्कट-नाथः</summary>
 
@@ -1027,10 +1048,10 @@ with no diminution of your capacities of consciousness of desires (to go to heav
 and shaking off easily this mortal coil (body) both physical and subtle, 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 जीर्णमिव वस्त्रं सुखेन इमां प्रकृतिं स्थूलसूक्ष्मरूपां विसृज्य,
+</details>
 </details>
 
 
@@ -1049,6 +1070,8 @@ and shaking off easily this mortal coil (body) both physical and subtle,
 +अनवधिक+अतिशय-प्रिय--  
 **मद्-अनुभवस्** त्वं 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>सुदर्शन-भट्टः</summary>
 
@@ -1077,11 +1100,10 @@ Tadaaneem eva without delay - Directly the bonds of Prakrti are released.
 अपेक्षणीयान्तराभावात् न विलम्ब इति भावः । प्रसाद इह तिरोधाय कांशपर्यन्तस्य निग्रहरूपकालुष्यस्य निःशेषनिवृत्त्या सूरिष्विव स्वभावत एवावस्थितं सौहार्दम्, तच्चात्र निर्दुःखनित्यनिरतिशयानन्दमनुभवत्वसावितीच्छैव ।
 </details>
 
-
-
 <details><summary>मूलम्</summary>
 
 तदानीमेव मत्प्रसादलब्ध मच्चरणारविन्दयुगल ऐकान्तिकात्यन्तिक परभक्ति परज्ञान परमभक्तिकृत परिपूर्णानवरत नित्यविशदतम अनन्यप्रयोजन अनवधिकातिशयप्रिय मदनुभवस्त्वं, 
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1090,6 +1112,8 @@ Tadaaneem eva without delay - Directly the bonds of Prakrti are released.
 +अनवधिक+अतिशय-**प्रीति**-कारिताशेषावस्था+उचित+  
 अशेष-शेषता+एक-रति-रूप-**नित्य-किङ्करः भविष्यसि** ॥ २१ ॥  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>भाष्य उत्तमूर्-वीरराघव-शिष्यः (en)</summary>
 
@@ -1106,12 +1130,15 @@ you will at once attain the privilege of constant and ever service (as stated ab
 
 शरणागतस्य शरण्यविषये नैर्भर्यम्
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 मा ते भूद् अत्र संशयः ॥ २२ ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>सुदर्शन-भट्टः</summary>
 
@@ -1140,10 +1167,10 @@ Ma Te bhoot Atra Samsaya: These are words of assurance that what was said alread
 (18) [Assurance by the Lord] Entertain no doubt about it. 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 मा ते भूद् अत्र संशयः ॥ २२ ॥
+</details>
 </details>
 
 
@@ -1167,6 +1194,8 @@ Ma Te bhoot Atra Samsaya: These are words of assurance that what was said alread
 इति मया +एव हि उक्तम् ॥ २३ ॥  
 </details>
 
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>सुदर्शन-भट्टः</summary>
 
@@ -1235,12 +1264,15 @@ Sakrteva, etc. The assurance is for the whole world.
 
 इति मयैव ह्युक्तम् ।
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अतस् त्वं तत्त्वतो मज्-ज्ञान-दर्शन-प्राप्तिषु निस्संशयः सुखम् आस्व ॥ २४ ॥  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>सुदर्शन-भट्टः</summary>
 
@@ -1273,7 +1305,6 @@ Thus ends the commentary by Srutaprakaasika Acharya of Saranaagathi Gadya.
 
 ॥ श्रीमते रामानुजाय नमः ॥
 </details>
-
 
 <details><summary>वेङ्कट-नाथः</summary>
 
@@ -1322,10 +1353,10 @@ Thus ends the translation of the original text ot the Saranaagati Gadya.
 
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 अतस्त्वं तव तत्त्वतो मज्ज्ञानदर्शनप्राप्तिषु निस्संशयः सुखमास्व । २४ ॥  
+</details>
 </details>
 
 
@@ -1339,6 +1370,8 @@ Thus ends the translation of the original text ot the Saranaagati Gadya.
 [^१_pg74]: मन्दिरे पारायणकाले एषः अनुसन्धीयते ।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मूलम्</summary>
 
 [[^१_pg74]तृणीकृतविरिञ्चादि निरङ्कुशविभूतयः ।  
@@ -1351,6 +1384,7 @@ Thus ends the translation of the original text ot the Saranaagati Gadya.
 
 भगवति अन्त्यकालिकस्मृतिप्रार्थना
 </details>
+</details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1360,6 +1394,8 @@ Thus ends the translation of the original text ot the Saranaagati Gadya.
 ताम् एनां भगवन्न् अद्य  
 क्रियमाणां **कुरुष्व** मे ॥  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -1386,6 +1422,7 @@ Thus ends the translation of the original text ot the Saranaagati Gadya.
 
 [^2_pg75]: गद्याधिकारः - अ ।
 
+</details>
 </details>
 
 <dg 75/>

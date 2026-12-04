@@ -152,13 +152,12 @@ Therefore, the Vedanta is not capable of occupying the position of authority in 
 अर्थ-विशेष-बुद्धि-हेतुत्व-निश्चयः,
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विश्वास-टिप्पनी</summary>
 
 अत्रापि कार्य-बुद्धि-प्रवर्तनतो हि शाब्द-बोधम् आहुः?
 </details>
-
-
-<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 

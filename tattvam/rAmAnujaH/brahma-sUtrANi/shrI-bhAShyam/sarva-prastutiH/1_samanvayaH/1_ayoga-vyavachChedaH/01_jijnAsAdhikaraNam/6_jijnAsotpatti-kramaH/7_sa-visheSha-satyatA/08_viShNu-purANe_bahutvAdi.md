@@ -4055,13 +4055,13 @@ But the objection really is to this effect-"The work of creation, &c., is seen i
 तद्-व्यतिरेकेणावस्थितस्यापारमार्थ्यम्। 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विश्वास-टिप्पनी</summary>
 
 अथवा, "सर्व-धारकत्वात् अर्थेषु परमस् त्वम् ईश्वर" इत्य् अर्थे गृहीते ऽपि,  
 न ह्य् अर्थान्तर-मिथ्यात्वं किमप्य् उक्तम्। 
 </details>
-
-<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Thibaut</summary>
 

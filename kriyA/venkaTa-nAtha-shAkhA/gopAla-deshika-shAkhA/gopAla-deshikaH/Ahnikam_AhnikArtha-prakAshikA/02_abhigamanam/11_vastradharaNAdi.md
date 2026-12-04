@@ -11,11 +11,14 @@ title = "११ वस्त्रधरणादि"
 व्याहृतिभिः 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मूलम्</summary>
 
 वस्त्र-खण्ड-द्वयेन प्रत्येकं शिरोऽङ्गं च संमृज्य  
 व्याहृतिभिः 
 
+</details>
 </details>
 
 <div class="js_include" url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/07/056/12_shuchI_vo.md"  newLevelForH1="5" includeTitle="false"> </div>  
@@ -45,6 +48,8 @@ title = "११ वस्त्रधरणादि"
 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मूलम्</summary>
 
 इति मन्त्रेण शुष्कं वासः प्रोक्ष्य, 
@@ -60,6 +65,7 @@ title = "११ वस्त्रधरणादि"
 > अवधूतँरक्षोऽवधूता अरातयः 
 
 इत्यवधूय, 
+</details>
 </details>
 
 <div class="js_include" newlevelforh1="4" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/05_taittirIyopaniShat/02_AvahantI_vitanvAnA.md">
@@ -86,6 +92,8 @@ title = "११ वस्त्रधरणादि"
 मन्त्रस्नानं **कुर्यात्** ।  
 स्नानवस्त्रम् अनिष्पीड्य, स्वपार्श्वे **निक्षिपेत्**, न पुरतः ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -401,6 +409,7 @@ _अन्यथा कृतम्_ अव्यतिस्यूतं न �
 न त्वन्यः ।  
 अतः गृहस्थ-कौपीन-निषेध-कथनम् उपेक्ष्यम् एवेति । 
 </details>
+</details>
 
 [[59]]
 
@@ -408,6 +417,8 @@ _अन्यथा कृतम्_ अव्यतिस्यूतं न �
 
 ततो वक्ष्यमाण-क्रमेण +ऊर्ध्व-पुण्ड्रादि कुर्यात् ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -418,4 +429,5 @@ _अन्यथा कृतम्_ अव्यतिस्यूतं न �
 
 अथ धर्माशास्त्रोक्त-स्नानानि वक्तुम्  
 ऊर्ध्व-पुण्ड्र-धारणानां वक्ष्यमाणत्वम् आह **ततो वक्ष्यमाणे**त्यादिना ।
+</details>
 </details>
