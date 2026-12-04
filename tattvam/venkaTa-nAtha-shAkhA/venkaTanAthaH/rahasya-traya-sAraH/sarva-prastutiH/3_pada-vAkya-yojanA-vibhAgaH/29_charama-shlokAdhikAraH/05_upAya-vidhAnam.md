@@ -67,7 +67,7 @@ a modo de **indicación** del fin a **alcanzar** (por ese upāya).
 उत्तरार्धम् फल निर्देशादिमुखत्ताले विधिशेषम्। 
 </details>
 
-<details><summary>गोपाल-देशिकः - सारास्वादिनी</summary>
+<details><summary>१७५० गोपाल-देशिकः - सारास्वादिनी</summary>
 
 उत्तरार्धम्फलपरमागैयाले
 कृत्स्नमुम् विधिपरमऩ्ऱे?
