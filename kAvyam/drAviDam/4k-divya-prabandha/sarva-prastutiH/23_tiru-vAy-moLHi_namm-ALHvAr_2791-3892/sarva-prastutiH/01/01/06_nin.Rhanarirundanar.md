@@ -33,6 +33,14 @@ and he is the mighty one:
 निन्तिरुववरु, कुळितिरुववरु, मलगिरुववरु, अलॆदाडुववरु, निन्तिरदवरु, कुळितिरदवरु, मलगिरदवरु, अलॆदाडदवरु, इवरु, यावागलू ऒन्दे रीतिय ऒप्पुवन्थ सहजस्वभावदवरु, ऎन्दु तिळियलु \(भाविसलु\) अरियदवरु. इवरु, यावागलू ऒन्दे सहजस्वभावदिन्द कूडिरुव नम्म दृढवन्तरे. 
 </details>
 
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+
+ये तिष्ठन्ति य आसते चिद्-अचितो ये शेरते यान्ति ये
+तिष्ठन्त्य् आदि-निवृत्ति-भाज उभये ते ते यदीयात्मकाः ।
+नो शक्यः सततैक-शील इति यस् [[स्मतुं|स्मर्तुं]] च सर्वात्मको
+यो ऽस्तित्वेन सदैक-रूप-विभवः श्रीमान् स नः संश्रुतः ॥ ६ ॥
+</details>
+
 <details><summary>Satyamurthi Ayyangar (en)</summary>
 
 We have it on the firm authority of the Vedas, that it is our Supreme Lord, who controls and sustains the different postures of standing, sitting, lying and wandering about, of one and all, as well as their abstinance therefrom, Himself being immutable (undergoing no change whatsoever) and yet beyond specific scrutiny and comprehension.

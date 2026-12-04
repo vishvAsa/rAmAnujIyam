@@ -38,6 +38,14 @@ that there is only one god:
 तिळियुत्ता, तिळियुत्ता, इळिदु, व्यापिसि, उन्नतिगॊण्डु, रूपदल्लिहिरिमॆपडॆद ई स्वरूपस्थितियन्नु, तिळिदु तिळिदु तिळिदरू, भगवन्तन \(परमात्मन\) स्वरूपस्थितियन्नु अरियुवुदु बलुकष्ट \(असाध्य\), चेतनरे, विचारमाडुत्ता माडुत्ता हरि, अज, हर ऎम्ब इवरन्नु तिळियुत्ता तिळियुत्ता \(निम्म\) मनस्सिगॆ हिडिदद्दु ऒन्दन्ने जपिसुत्ता जपिसुत्ता उपासनॆ माडिरि. 
 </details>
 
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+
+ह्रस्व-स्थूलोच्च-देहाद्य्-अति-[[विशभिदे|??]] स्व-स्वरूपे श्रुतेन
+ज्ञात्वा ज्ञात्वा विदित्वा बहु-[[मतन|??]]-[[मुखे रीक्षिते|मुखैर् ईक्षिते]] ऽपीह जीवाः !
+ऐशं रूपं सु-[[दुर्ज|दुर्ज्ञं]] हरि-विधि-सञ्ज्ञान् विदित्वा बहूक्त्वा
+चित्ते निष्पन्नम् एकं [[श्रवत|श्रयत]] बहु-विध-ज्ञान-सङ्कीर्तनश् च ॥ ६ ॥
+</details>
+
 <details><summary>Satyamurthi Ayyangar (en)</summary>
 
 [Preamble:]—*Worldlings to the Āḻvār*: “Oh, Saint, to us with limited knowledge, the Trinity, standing in a row, *Brahmā, Viṣṇu* and *Rudra*, appear to be all of the same stature. Pray, enlighten us, as to whether it is actually so or one of them is Superior to the other two or there is yet another Power superior to all the three, so that we may worship that Supreme Authority”.

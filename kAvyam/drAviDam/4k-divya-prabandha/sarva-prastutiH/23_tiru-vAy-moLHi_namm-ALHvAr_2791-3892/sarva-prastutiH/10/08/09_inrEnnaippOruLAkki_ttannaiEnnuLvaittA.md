@@ -36,6 +36,14 @@ and I understood why I was hurt by my senses.
 उद्देशिसिद्दॆनॆ.
 </details>
 
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+
+कृत्वाद्य माम् अपि सद्-अर्थम् अधान् मयि स्वं
+मां बाह्य-गं खलु तदाधित किं चिकीर्षुः ।
+[[शैलोपमोज्वल|शैलोपमोज्ज्वल]]-गृह-[[श्रूयभिधा|श्र्य्-अभिधा]]-पुरीश
+एकोत्तरे ऽभि निविशामि निवेदने ऽहम् ॥ ९ ॥
+</details>
+
 <details><summary>Satyamurthi Ayyangar (en)</summary>
 
 On me, despised and neglected for ages, the Lord has now turned  

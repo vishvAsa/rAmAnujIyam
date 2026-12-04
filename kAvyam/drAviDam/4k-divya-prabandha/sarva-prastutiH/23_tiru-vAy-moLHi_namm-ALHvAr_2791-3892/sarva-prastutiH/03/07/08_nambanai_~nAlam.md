@@ -37,6 +37,14 @@ In all our births, we will worship even those
 who stay in the most sinful hell if they praise the god.
 </details>
 
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+
+श्री-वक्षसम् उत्सृष्ट-भुवं विश्वसनीयं
+स्वर्लोक-ग-सर्वैर् अपि विज्ञातुम् अशक्यम् ।
+कुम्भी-पचि मग्ना अपि [[नोतुं|नौतुं]] प्रसृता ये
+ते ऽस्मद्-बहु-जन्मस्व् अपि मन्-नम्य-कुलास् स्युः ॥
+</details>
+
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
 सप्तम दशक  

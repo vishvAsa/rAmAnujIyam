@@ -25,6 +25,14 @@ composed a thousand pāsurams
 and these are ten wonderful pāsurams among those.  
 </details>
 
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+
+समीप-स्थ-तटाक-श्री-  
+कुरुका-शठ-जित्-कृतौ ।  
+इदं सुन्दर-सन्दर्भे  
+सहस्रे दशकं **पठ** ॥ २
+</details>
+
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
 रम्ये तटाकभूयिष्ठे कुरुकानगरे प्रभोः । शठकोपस्य दिव्योतिसाहस्रे दशकं त्विदम् ||  

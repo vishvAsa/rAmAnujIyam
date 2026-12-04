@@ -37,6 +37,14 @@ You are strong and you ride on an eagle.
 When will the time come that I join with you?
 </details>
 
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+
+[[“कாள எகஈன!|??]]
+हं त्व् इति वदन् शठक ! [[वश्वित|वञ्चित]]-कु-कंस ! ।
+बाण-हृदि वीर्य-हतये भुज-सहस्र-
+[[क! क ரிகா!|??]]
+</details>
+
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
 यांचे पदत्रयतलं हि महाबले त्वं  

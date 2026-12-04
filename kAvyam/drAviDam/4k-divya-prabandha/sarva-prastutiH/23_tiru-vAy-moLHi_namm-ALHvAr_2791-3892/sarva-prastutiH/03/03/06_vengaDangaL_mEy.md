@@ -32,6 +32,14 @@ even if they suffer in their lives because of their bad karma:
 तिरुवॆङ्कटगिरियल्लि नॆलसिरुव सर्वेश्वरनिगॆ नमः ऎन्नुवुदाद कर्तव्यवाद अदन्नु वहिसिकॊण्डवरिगॆ क्रूरवाद ऋणगळु, देहसम्बन्धवाद पापकर्मगळु ऎल्लवू तमतमगॆ तक्कन्तॆ ऒळ्ळॆयदन्ने माडुत्तवॆ. 
 </details>
 
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+
+दह्यन्ते हि ऋणानि सत्यम् अखिलान्य् एवं च तेषां तथा
+पापान्य् उत्तर-काल-जान्य् अपि हितं कैङ्कर्यम् एव प्रभोः ! ।
+स्वाभीष्टं दधते सुखेन सततं प्राप्तं स्वरूपोचितं
+ये तं वेङ्कट-वासिने नम इति [[प्रोक्त|प्रोक्तं]] वहेयुर् भरम् ॥
+</details>
+
 <details><summary>Satyamurthi Ayyangar (en)</summary>
 
 Inclination for selfless service into Vēṅkaṭattuṟaivār (He that dwells in Vēṅkaṭam),  

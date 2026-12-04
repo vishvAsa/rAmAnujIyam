@@ -31,6 +31,14 @@ No troubles will come to them.
 रम.
 </details>
 
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+
+जल-पूर्णाभ्र-वर्णस्य
+ये नामानि पठन्ति ये ।
+ये के ऽपि ते ऽमरा एव
+पापान्य् आयान्ति नान्तिकम् ॥ ८ ॥
+</details>
+
 <details><summary>Satyamurthi Ayyangar (en)</summary>
 
 Those that chant the holy names of the cloud-hued Lord,  
