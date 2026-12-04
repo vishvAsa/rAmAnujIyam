@@ -2758,7 +2758,7 @@ Are they not my very life?"
 > “La comida **ofrecida** por un enemigo **no debe comerse**.  
 (Así también) Un enemigo **no debe recibir** comida para **comer**.  
 **Odias** a los Pandavas, oh rey.  
-¿**No son** mi propia vida? "</details>
+¿**No son** mi propia vida? "
 </details>
 
 

@@ -57,6 +57,8 @@ There are some who maintain that
 upūsanas are opposed to the essential nature (of the jīva ). 
 </details>
 
+<details><summary>Español</summary>
+
 Hay algunos que **mantienen** que
 
 > Incluso entre estos upāyas que **están ordenados** por los Śāstras,  

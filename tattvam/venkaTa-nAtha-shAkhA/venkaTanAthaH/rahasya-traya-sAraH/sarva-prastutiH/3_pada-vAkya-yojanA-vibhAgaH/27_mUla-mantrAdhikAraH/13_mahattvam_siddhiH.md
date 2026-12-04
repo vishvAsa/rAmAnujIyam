@@ -1842,7 +1842,7 @@ Las ocho formas de devoción **son** las siguientes: -
 > (6) **libertad** de hipocresía en las relaciones de uno conmigo;  
 > (7) **Meditación** de mí en todo momento;  
 > (8) y **no considerarme** como uno de quien se **pueden tener** beneficios mundanos.
-details>
+</details>
 
 
 <details><summary>मूलम्</summary>

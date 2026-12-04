@@ -335,7 +335,7 @@ de una **consideración** de la relación peculiar
 <details><summary>English</summary>
 
 (4) THE CONTENTION THAT BEGGING FOR PROTECTION IS INCONSISTENT WITH OUR RELATIONSHIP TO THE SESHI.
-(4) La afirmación de que la mendicidad por la protección es inconsistente con nuestra relación con el Seshi.
+</details>
 
 <details><summary>Español</summary>
 

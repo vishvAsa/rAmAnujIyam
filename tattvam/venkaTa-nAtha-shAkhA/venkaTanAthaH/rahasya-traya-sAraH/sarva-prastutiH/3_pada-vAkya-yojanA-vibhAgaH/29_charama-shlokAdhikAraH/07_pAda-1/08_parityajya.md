@@ -5,7 +5,7 @@ title = "०८ परित्यज्य"
 
 THE MEANING OF PARITYAJYA (HAVING GIVEN UP). 
 page528
-</detailsa>
+</details>
 
 <details><summary>Español</summary>
 
