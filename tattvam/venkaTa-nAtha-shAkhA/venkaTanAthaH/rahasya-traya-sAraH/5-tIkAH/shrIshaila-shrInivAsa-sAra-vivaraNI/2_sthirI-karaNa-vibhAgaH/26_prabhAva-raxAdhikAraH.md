@@ -2,6 +2,7 @@
 title = "२६ प्रभाव-रक्षाधिकारः"
 +++
 [[P६९१]]
+
 <details open><summary>मूलम्</summary>
 
 ॥ श्रियै नमः ॥

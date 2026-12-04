@@ -83,7 +83,7 @@ So also the ma in namas (namo) denotes the individual self in any one of the thr
 
 <details><summary>गोपाल-देशिकः - सारास्वादिनी</summary>
 
-इप्पडिये इति
+इप्पडिये इति -
 </details>
 
 <details><summary>श्रीशैल-श्रीनिवासः - सार-विवरणी</summary>

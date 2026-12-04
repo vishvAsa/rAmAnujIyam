@@ -5218,7 +5218,7 @@ de mantenerlo y controlarlo y similares.
 
 <details><summary>गोपाल-देशिकः - सारास्वादिनी</summary>
 
-(सा।स्वा।) पद्यत इतिभावः।
+(सा.स्वा.) पद्यत इतिभावः.
 </details>
 
 <details><summary>भारद्वाज-श्रीनिवासः - सार-प्रकाशिका</summary>
