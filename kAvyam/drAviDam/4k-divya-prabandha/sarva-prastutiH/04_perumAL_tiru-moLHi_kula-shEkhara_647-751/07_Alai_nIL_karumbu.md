@@ -84,6 +84,28 @@ of singing a lullaby and saying “thālo, thālo” for you:”
 
 माधुर्यवे मूर्तिवॆत्तवनु कृष्ण. आलॆगॆ सिद्धपडिसि इट्टिरुव उद्दनाद कब्बिन जल्लॆय हागॆ. अदर ऒन्दॊन्दु कणदल्लू माधुर्य ह्एगॆ तुम्बिदॆयो हागॆये अवनू. कृष्णन कण्णुगळु विशालवागि हॊळपिनिन्द कूडि आकर्षकवादवु. अरळिद कमलद हूविन हागॆ. अवन मैबण्ण मोहकवादद्दु. कडलिन नीरिनन्तॆ हॊळॆहॊळॆयुव दिव्यश्यामलद वर्ण. अवन देहसौन्दर्य आनॆय करुविगॆ होलिसुवन्थाद्दु- मुद्दागि, कण्णिगॆ इम्पागि, हर्षदायकवागि इरुवुदु. अवन तलॆगूदलु उद्दनागिदॆ. अदु परिमळवन्नु सूसुवुदु. हीगॆ सर्वाङ्ग सुन्दरनागिरुव मगुवन्नु “नन्न मगने” ऎन्दु बायितुम्ब करॆदु जोगुळहाडुव भाग्यवन्नु देवकु पडॆयलिल्लवल्ला\! ऎन्थ दुरदृष्टतायि अवळु\!
 </details>
+
+<details><summary>माधवक्कण्णन् (En)</summary>
+
+[[P142]] Devaki laments how most unfortunate mother that she is!
+
+In the sixth decad, AzhwAr sang in the role of Gopikas and longed for the love of KaNNan with viraha thApam. As a contrast, Kulasekara AzhwAr remembers the position of Devaki who misses the entire pranks, childhood leelas of KaNNan and after Kamsa’s killing, KaNNan comes to see his mother Devaki. AzhwAr takes this opportunity to sing in the role of devaki and laments in this ten as to what all she had missed. A soul stirring and anubhavam laden decad that brings tears to ones eyes if they understand AzhwAr’s anubhavam and Devaki’s role.
+
+AzhwAr pours out his grief for not being able to enjoy the Kutti KaNNan (in Devaki’s role). He cries out through the media of Devaki by simulating emotions motherly tenderness to the child.
+
+Celebration of the Mother-child love through the anubhavam of Devaki vis-avis Bala KrishNan after VasudEvar moved Him to AaypAdi for "safety". The Mother (Devaki), who had to give up her own child and her missing the Aanandham of enjoying her child growing up. Frustrated Devaki thus laments about her misfortune (dourbhAgyam). AzhwAr experiences the sorrow of Devaki and relates it to his vislEsham (separation) from the Lord.
+
+आलै नीळ् करुम्पऩ्ऩवऩ् तालो* अम्पुयत् तटङ् कण्णिऩऩ् तालो*  
+वेलैनीर् निऱत्तऩ्ऩवऩ् तालो* वेऴप् पोतक मऩ्ऩवऩ् तालो*  
+एलवार् कुऴल् ऎऩ्मकऩ् तालो* ऎऩ्ऱॆऩ्ऱु उऩ्ऩै ऎऩ् वायिटै निऱैय*  
+ताल् ऒलित्तिटुम् तिरुविऩै यिल्लात्* तायरिल् कटै यायिऩ ताये (2) 7.1  
+
+[[P143]] aalai neeL karumbannavan thaalO ambuyath thadangkaNNinan thaalO vElai neer niRaththannavan thaalO vEzhap pOthaka mannavan thaalO yElavaar kuzhal yenmagan thaalO yenRenRu unnai yen vaayidai niRaiya thaal oliththidum thiruvinaiyillaa thaayaril kadaiyaayina thaayE (2) 7.1 She sings lullaby to Him now.
+
+Oh My darling son! The One, who is like sugar cane that is just nice for being squeezed to extract sweet juice! Lullaby to You. The One who has large ruddy lined red lotus eyed Lord! Lullaby to you. The blue hued ocean like coloured One! Lullaby. Oh elephant cub like one! The most fragrant haired my dearest son! Lullaby- like that very many times, I would have made you sleep, while enjoying your divine beauty. I am indeed so unfortunate a mother. Such a dhourbhaagya saali.
+
+What an unfortunate mother I am that I could not sing the lullabies for my own dearest child!
+</details>
 </details>
 ## ०२ वडिक्कॊळञ्जनमॆऴुदु शॆम्मालर्
 
@@ -165,6 +187,28 @@ of seeing these things when you are a baby:”
 
 लभिसलिल्लवल्ला, केशवा”ऎन्दु देवकि हलुबुत्ताळॆ.
 </details>
+
+<details><summary>माधवक्कण्णन् (En)</summary>
+
+[[P143]] I am not lucky to see you lying down, so beautifully AzhwAr pours out his grief for not being able to enjoy the Kutti KaNNan (in Devaki’s role). He cries out through the media of Devaki by simulating emotions motherly tenderness to the child.
+
+AzhwAr feels (in the Devaki role) I am not lucky to see you lying down, so beautifully.
+
+वटिक्कॊळ् अञ्चऩम् ऎऴुतु चॆम्मलर्क्कण्*  
+मरुवि मेल् इऩितॊऩ्ऱिऩै नोक्कि*  
+मुटक्किच् चेवटि मलर्च् चिऱु करुन्ताळ्*  
+[[P144]] पॊलियुम् नीर्मुकिल् कुऴविये पोल*  
+अटक्कि आरच् चॆञ्चिऱुविरल् अऩैत्तुम्*  
+अङ्कैयोटु अणैन्तु आऩैयिऱ् किटन्त*  
+किटक्कै कण्टिटप् पॆऱ्ऱिलऩ् अन्तो*  
+केचवा! कॆटुवेऩ् कॆटुवेऩे  
+
+7.2 vatikkoL anjanam yezhudhu semmalarkkaN maruvi mEl inithonRinai nOkki mutakki sEvadi malar siRu karunthaaL poliyum neermugil kuzhaviyE pOla adakki aara senchiRuviral anaiththum angaiyOdu aNaindhu aanaiyiR kidantha kidakkai kaNdidap peRRilan andhO kEsavaa keduvEn keduvEnE 7.2 Oh! Lotus-eyed kuTTi Lord!
+
+Sharp, collyrium laid (mayittu), red lotus like most beautiful eyes; and with those lovely eyes, You gaze intently at a toy (or an object) that is tied above, (over the cradle); the dark outer colour of the small cute Feet and the inner portion is red lotus colour; the upper portion of Your divine body is the dark clouds, His colour is black hued; folding and holding all His five fingers of His little feet together (with his hand) He is lying down like little male elephant, He is so happy lying down. Oh alas! I never enjoyed all those wonderful charming scenes. Not even once and one leela of yours. What a mahaa paapi I am, Kesava!
+
+[[P145]] GovindEti SadhAsthanam GovindEti Sadha Japam GovindEti Sadha Dhyanam Sadha Govinda Keertanam
+</details>
 </details>
 ## ०३ मुन्दैनन् मुऱैयन्
 
@@ -244,6 +288,26 @@ of being your father:”
 <details><summary>गरणि-विस्तारः - DP_७१० - ०३</summary>
 
 वंशपारम्पर्यवागि बन्द उत्तमवाद नडतॆय हॆङ्गसरु बन्दु, मगुवन्नु बलुप्रीतियिन्द, सरदियन्तॆ ऒब्बरागुतलॊब्बरु ऎत्तिकॊण्डु, तम्म तॊडॆय मेलॆ मलगिसिकॊण्डु, प्रीतिय मातुगळिन्द विधविधवागि वर्णिसिकरॆयुत्ता आमेलॆ “अप्प ऎल्लि तोरिसु” ऎन्दु केळुवरु. मगुविगॆ अदनॆल्ला अरितुकॊळ्ळूवष्टु आगदिद्दरू, अदु अकस्मिकवागियादरू तन्दॆयिरुव कडॆगॆ कैचाचिदरागलि, अत्त कडॆगॆ कण्णन्नु हॊरळिसिदरागलि अवरिगॆ ऎष्टु सन्तोषवो\! ई विषयवन्नु देवकिदेवि नॆनॆनॆनॆदु दुःखिसुत्ताळॆ. अवळ भावनॆयल्लि नन्दगोपनिगॆ मगुविन तन्दॆ ऎन्दु करॆसिकॊळ्ळुव भाग्यवुण्टायितल्ल. मगुविन निजवाद तन्दॆयाद वसुदेवनिगॆ आ भाग्यविल्लवल्ला, अवनॆन्थ दुरदृष्टवन्त\! ऎन्निसुत्तदॆ.
+</details>
+
+<details><summary>माधवक्कण्णन् (En)</summary>
+
+[[P145]] AzhwAr feels (in the Devaki role) my husband Vasudeva is the unluckiest father..
+
+मुन्तै नऩ्मुऱै अऩ्पुटै मकळिर्* मुऱैमुऱै तम्तम् कुऱङ्किटै इरुत्ति*  
+ऎन्तैये ऎऩ्तऩ् कुलप् पॆरुञ्चुटरे* ऎऴुमुकिल् कणत्तॆऴिल् कवरेऱे*  
+उन्तैयावऩ् ऎऩ्ऱुरैप्प* निऩ् चॆङ्केऴ् विरलिऩुम् कटैक् कण्णिऩुम्  
+काट्ट*  
+नन्तऩ् पॆऱ्ऱऩऩ् नल्विऩै इल्ला* नङ्कळ् कोऩ् वचुतेवऩ्  
+पॆऱ्ऱिलऩे 7.3  
+
+mundhai nanmuRai anbudai makaLir muRaimuRai thamm thamm kuRangidai yirutthi yendhaiyE yendhan kulapperunchudarE yezhumukil kaNaththezhil kavarERE undhaiyaavan yenRuraippa nin sengEzh viralinum kadai kaNNinum kaatta nandhan peRRanan nalvinai yillaa nangaL kOn vasudhEvan peRRilanE 7.3 The affectionate and close lady members of family relations place the little infant KaNNan on their laps and admire His Beauty. They address Him: my dearest master! Our brightest lamp of our Gopa kulam! Oh jyOthi! Jewel of our family! The most beautiful one who looks like a bull and the dark rain bearing clouds! etc..
+
+[[P146]] [Devaki adds:] when those ladies further ask: show your father is? the little Kutti KaNNan with a side glance, points His little finger at Nandhagopan. He is the most fortunate one. Alas! My husband Vasudeva, the unfortunate one is not blessed with that bhaagyam!
+
+Lovely eyes (Thanks: Sow. Chitralekha)
+
+It has been the tradition that the ladies in the family take the child turn by turn in their waist and lap with love. If asked who your father is, your beautiful fingers and your beautiful glances will point at Nanda. My husband, Vasudeva, having not done adequate good deeds, did not have this privilege. [[P147]] Vasudevasutham devam kamsa chaNoora mardhanam Devaki paramaanandham krishNam vandhE jagadgurum..
 </details>
 </details>
 ## ०४ कळिनिलावॆऴिल् मदि
@@ -329,6 +393,35 @@ of raising my child, yet still I am alive:”
 
 तन्न मगुवाद कृष्णनन्नु तन्न कण्णमुन्दॆ ऊहिसिकॊण्डु देवकि हेळुत्ताळॆ-”कृष्ण, कनरन्नु \(नोडीदवरन्नु\)उन्मत्तगॊळिसुवन्थ बॆळदिङ्गळन्नु चॆल्लुव पूर्णचन्द्रनन्तिरुव दुण्डुमुख निन्नदु. तलॆयल्लि ऎळॆय चिगुरिनन्तॆ कोमलवाद मृदुवाद मत्तु हूविनन्तॆ सुगन्धयुक्तवाद तलॆगूदलु. सुन्दरवाद अर्धचन्द्रनन्तॆ तेजस्सिनिन्द कूडिद ललाट. तावरॆय ऎसळिनन्तॆ विशालवागि आकर्षकवागिरुव कण्णुगळु. माटवागि अन्दवागिरुव पुट्टपुट्ट कैगळु, तोळुगळु, कालुगळु, मत्तु ऎदॆ. इवुगळन्नॆल्ला नोडिनोडि आनन्दिसुव भाग्य ननगॆ बरलिल्ल. नानु पापि. नानु बदुकिरुवुदे व्यर्थ. ई व्यसनवन्नु नन्नल्लि तुम्बिकॊण्डु इन्नू बदुकिद्देनल्ला. नन्न उसिरु निन्तुहोगदल्ला\!”हीगिदॆ, अवळ परिताप.
 </details>
+
+<details><summary>माधवक्कण्णन् (En)</summary>
+
+[[P147]] I missed all your childhood pranks, Krishna !
+
+AzhwAr feels (in the Devaki role) I have missed all Your childhood pranks, Krishna..
+
+कळनििला ऎऴिल्मति पुरै मुकमुम्* कण्णऩे तिण्कै मार्वुम् तिण्तोळुम्*  
+तळिमलर्क् करुङ्कुऴल् पिऱै अतुवुम्* तटङ्कॊळ् तामरैक् कण्कळुम्  
+पॊलिन्त*  
+इळमै इऩ्पत्तै इऩ्ऱु ऎऩ्तऩ् कण्णाल्* परुकुवेऱ्कु इवळ्  
+तायॆऩ निऩैन्त*  
+अळविल् पिळ्ळैमै इऩ्पत्तै इऴन्त* पावियेऩ् ऎऩतावि  
+निल्लाते 7.4  
+
+kaLinilaa yezhil madhi purai mugamum kaNNanE thiNkai maarvum thiNthOLum thaLimalar karunguzhal piRai adhuvum thadangoL thaamarai kaNkaLum polindha iLamai inbaththai yinRu yenthan kaNNaal paruguvERku ivaL thaayena ninaindha aLavil piLLaimai inbaththai izhandha paaviyEn yenadhaavi nillaathE 7.4 AzhwAr enjoys the beauty of Krishna.
+
+[[P148]] Oh Krishna, I now enjoy Your sight as the handsome Young man with the most beautiful full moon like brightest face, the strong yet tender and soft long hands, the wide broad chest, strong shoulders, the tender leaf and dark flowers-like black curls of tresses fall on the forehead which is like the beautiful crescent moon, the large well laid out wide eyes resembling that of red lotus petals, the dark tender eyebrows, and I drink all these collective beauty of Yours now; But I grieve for not having had the pleasure of seeing and enjoying Your beauty as a little child at that age when the infant can not recognize anyone except its mother as its own mother.. How can I endure this life, Krishna?
+
+Handsome young man How unfortunate I have been that I did not have the opportunity to see you in your childhood when a child does not leave its mother? Being cheated thus, sinner that I am, I cannot bear this life.
+
+Let us enjoy Krishna’s beauty when He was born.
+
+[[P149]] तमद्भुतं बालकं अंबुजेक्षणं चतुर्भुजं शङ्खगधार्युदायुधम्।  
+श्रीवत्सलक्ष्मं गलसोभि कौस्तुभं पीताम्बरं सान्द्रपयोद सौभगम्॥  
+-श्रीमद्भागवतम् १०-३-९  
+
+tamadhbhutham baalakam ambhujEkshaNam chathurbhujam sankha gadhAryudhAyudham I Srivathsa Lakshmam galasObhi kousthubham pIthAmbharam sAndhra payOdha soubhagam II ---Srimadh Bhaagavatham: 10.3.9 [From Sri Satakopan Swami’s article] Lotus-eyed, four-armed, adorning the conch, mace and other divya aayudhams, the newly born child had the shining Srivathsam birth mark on its chest and the effulgent KousthubhA gem around its neck. The beautiful child had a golden yellow cloth around its waist and had the hue of the dark blue cloud of the rainy season. The father VasudEvA saw the beautiful black, curly tresses of hair on the child's head, a diadem, ear rings containing precious gem stones, bracelets on its arms, armlets and golden waist girdle. The luminous appearance of this beautiful and extraordinary child with all the alankArams, aabharaNams and natural beauty are described in the above slOka.
+</details>
 </details>
 ## ०५ मरुवुनिन् तिरुनॆऱ्ऱियिल्
 
@@ -410,6 +503,24 @@ Only the divine Yashoda has known that joy:”
 मगुवाद कृष्णनन्नु कुरित इन्नॊन्दु नोटवन्नु देवकि ऊहिसिकॊळ्ळुत्ताळॆ-मगुविगॆ नॆत्तिय चुट्टिबॊट्टन्नु हाकि अलङ्कार माडिद्दारॆ. अदु मगुविन अन्दवन्नु इन्नष्टु हॆच्चिसिदॆ. देवकिगॆ मातृप्रेम उक्किबरुत्तदॆ. मगुविन सुन्दरवाद चॆन्दुटिगळन्नु चुम्बिसबेकॆन्दु आशॆबरुत्तदॆ. मॆल्लगॆ, मगुविन मुखद हत्तिरक्कॆ तन्न मुखवन्नु तरुत्ताळॆ. आग अवळिगॆ तन्न पतिदेवनाद वसुदेवन रूपसौन्दर्य मगुविन मुखदल्लि प्रतिबिम्बिसुत्तदॆ. कूडले, अवळ मनवुब्बुत्तदॆ. अवळु पुळकितळागुत्ताळॆ. आग, मगुवु अदर पुट्ट कैबॆरळन्नु पुट्टबायल्लि हाकिकॊण्डु चित्रविचित्रवाद सद्दन्नु हॊरडिसुत्ता मलगिरुत्तदॆ. देवकिगॆ अदू हर्षतरुवन्थाद्दे. आदरॆ, अदर ध्वनियल्लि, कूगाटदल्लि, अवळु मुद्दु माडुवुदु अदक्कॆ हितविल्लद्दॆम्बन्तॆ कोपद कूगाटवो ऎम्बन्तॆ अवळिगॆ अर्थवागुत्तदॆ. इष्टॆल्ल बरिय कल्पनॆय अनुभववे\! अवळ मुन्दॆ मगुवाद कृष्णनिल्ल\! इदु
 
 बरिय कल्पनॆ ऎन्दु अवळिगॆ मनवरिकॆयादाग,अवळिगॆ बहळ दुःखगॊळ्ळुत्ताळॆ.”तन्नदे आद मगुविन मुद्दिन आटपाटगळन्नु नोडि नलियुव भाग्यवन्नु तानु पडॆयलिल्लवल्ला\! आ भाग्य यशोदॆगॆ उण्टायितल्ला\! अवळु “देवमातॆ ऎनिसिकॊण्डळल्ला\!”ऎन्दु देवकि सङ्कटपडुत्ताळॆ.
+</details>
+
+<details><summary>माधवक्कण्णन् (En)</summary>
+
+[[P149]] Yasodha was blessed with everything.... She even got lovely sweet kisses from you, Krishna.
+
+AzhwAr feels (in the Devaki role): She, yasOdhA was blessed with everything. [[P150]] She even got the lovely, sweet kiss from you.
+
+मरुवुम् निऩ्तिरु नॆऱ्ऱियिल् चुट्टि अचैतर* मणि वायिटै मुत्तम् तरुतलुम्,*  
+उऩ्तऩ् तातैयैप् पोलुम्* वटिवु कण्टुकॊण्टु उळ्ळम् उळ्कुळिर*  
+विरलैच् चॆञ्चिऱु वायिटैच् चेर्त्तु* वॆकुळियाय् निऩ्ऱुरैक्कुम् अव्वुरैयुम्*  
+तिरुविलेऩ् ऒऩ्ऱुम् पॆऱ्ऱिलेऩ्* ऎल्लाम् तॆय्व नङ्कै यचोतै पॆऱ्ऱाळे  
+
+7.5 maruvum ninthiru neRRiyil sutti asaithara maNi vaayidai muththam tharuthalum, unthan thaadhaiyai pOlum vadivu kaNdukoNdu uLLam uLkuLira viralai chenjiRu vaayidai sErththu veguLiyaai ninRuraikkum avvuraiyum thiruvilEn onRum peRRilEn yellaam dhaiva nangai yasOdhai peRRaaLE 7.5 Curly black tresses The movement of your curly black tresses falling over your face and the ornament (neRRi chutti) on Your forehead; kissing with your beautiful sweet [[P151]] mouth; the charming beauty of your body and face, resembling that of your father and enjoyed at that similarity; seeing and enjoying your childish pranks, feeling elated; placing and putting your fingers in your small reddish mouth; uttering rambling words with a quivering mouth, stammering when you are angry; I, the unfortunate one, have not experienced or enjoyed any of the above. Yashoda, the divinely blessed lady, equal to a celestial lady, experienced all of them. Everything of these incidents.
+
+Sri Muralidhar Rangaswami adds: This Pasuram is instructive in that Devaki offers tribute to Yashoda for the latter's Bhagyam for being privy to all the childhood pranks of Lord Krishna. The reference to celestial lady is in the context of the incident where Yashoda successfully tied up Lord Krishna to the mortar. It must be remembered that Yashoda tried several times in vain to tie up the Lord. Each time she tried, Yashoda found to her amazement that the rope was a little short. Determined to accomplish her mission, Yashoda lengthened the rope in every attempt only to find that the rope was not long enough.
+
+Exasperated in her efforts, and realizing the futility of her endeavor, Yashoda implored to the Lord to be bound (by way of scolding the child). Lo and behold! The rope was sufficiently long to tie up the Lord. Thus, Yashoda succeeded where even Parama Yogis, Devas and Maharishis came up short. Brahma, accompanied by the other Devas, Rishis, witnessed this incident and poured out tears of joy at the good fortune of Yashoda who had obtained the grace of Parama Purushan. One may also relate the Vishnu Sahasranamam salutation "Agrahya Shashavata KrishNo" to this incident.
 </details>
 </details>
 ## ०६ तण्णन्तामरैक्कण्णने कण्णा
@@ -495,6 +606,42 @@ What is the use of my mother gave birth to me?”
 
 ई ऎरडु ऊहॆगळू देवकिय पालिगॆ निजवागलिल्ल. अदन्नु नॆनॆयुत्ता अवळु व्यथॆपडुत्ताळॆ-”नन्नन्नु नम्म तायि एतक्कागि हडॆदळो\! नानु कडुपापि\!” ऎन्दु तन्नन्नु ताने हळिदुकॊळ्ळुत्ताळॆ.
 </details>
+
+<details><summary>माधवक्कण्णन् (En)</summary>
+
+[[P151]] AzhwAr feels (in the Devaki role): I am so unfortunate and unlucky to miss eating the remaining food, which you used to leave on the plate.
+
+[[P152]] तण्णन् तामरैक् कण्णऩे कण्णा*  
+तवऴ्न्तॆऴुन्तु तळर्न्ततोर् नटैयाल्*  
+मण्णिल् चॆम्पॊटि आटिवन्तु*  
+ऎऩ्तऩ् मार्विल् मऩ्ऩिटप् पॆऱ्ऱिलेऩ् अन्तो*  
+वण्णच् चॆञ्चिऱु कैविरल् अऩैत्तुम्*  
+वारि वाय्क्कॊण्ट अटिचिलिऩ् मिच्चल्*  
+उण्णप् पॆऱ्ऱिलेऩ् ओ! कॊटु विऩैयेऩ्*  
+ऎऩ्ऩै ऎऩ्चॆय्यप् पॆऱ्ऱतु ऎम्मोये  
+
+7.6 thaNNanthaamarai kaNNanE kaNNaa thavazhnthezhunthu thaLarnthathOr nadaiyaal maNNil sempodi aadivanthu endhan maarvil mannida peRRilEn andhO vaNNa senciRu kaiviral anaiththum vaari vaaykkoNda adisilin michchal uNNa peRRilEn O! koduvinaiyEn yennai yenseyya peRRathu yemmOyE 7.6 Oh! KaNNA! The One who has cool most beautiful red lotus like eyes! Your unsteady walking, falling down and getting up (when you were just learning to walk); your playing in the red dust and embracing me immediately after with all those dirt on Your beautiful body, smeared with dust- I did not experience any such enjoyment. What a dhourbhaagyam! Oh! your taking food with all the five fingers of your little hand and putting it in your mouth; I was not lucky and fortunate enough to eat the food left by you in the plate. I am a great sinner. Oh why did my mother give birth to such unfortunate me!
+
+[When The Lord was born Vasudeva and Devaki are overwhelmed and praise their little darling]. Continuing from the earlier verse (tamadbhutham)
+
+[[P153]] महार्हवैदूर्यकिरीटकुण्डल त्विषा परिष्वक्तसहस्रकुन्तलं।  
+उद्दामकाञ्च्यङ्गदकङ्कनादिभिर्विरोचमनां वसुदेव ऐक्षत॥  
+-श्रीमद्भागवतम् १०-३-१०  
+mahArhavaidUryakirITakuNDala tviShA pariShvaktasahasrakuntala.m ।  
+uddAmakA~ncya~Ngadaka~NkanAdibhirvirocamanA.m vasudeva aikShata ॥  
+
+-Srimadh Bhaagavatham:10.3.10 [From Sri Satakopan Swami article] VasudEvA and DEvakI saw all the signs and symbols of Divinity (MahA purusha LakshaNam) and began to eulogize this divine child.
+
+VasudevA saluted this unique child this way:
+
+विदितोसि भवान्साक्षात्पुरुषः प्रक्रुतेः परः।  
+केवलानुभवानन्द स्वरूपः सर्वबुद्धिदृकœ॥  
+-श्रीमद्भागवतम् १०-३-१३  
+viditosi bhavaansaakShAtpuruShaH prakruteH paraH ।  
+kevalAnubhavAnanda svarUpaH sarvabuddhidRRik ॥  
+
+---Srimadh Bhaagavatham:10.3.13 I recognize who Thou art! You are the Supreme Being (Purusha:) Himself, who transcends prakruthi and are of the nature of pure consciousness-bliss and sarva saakshi.
+</details>
 </details>
 ## ०७ कुऴकनेयॆन् तन्
 
@@ -574,6 +721,18 @@ I don’t have the fortune of feeding you milk like that:”
 देवकि तन्न दौर्भाग्यवन्नु कुरितु, व्यथॆपडुत्ताळॆ. अवळे हडॆद मगुवाद कृष्णनन्नु अवळु ऎत्तिकॊण्डु, अदक्कॆ \(अवनिगॆ\) तन्न मॊलॆयन्नूडलिल्लवल्ला, तायियागि आनन्दिसबहुदाद आ भाग्यवन्नु पडॆयलिल्लवल्ला ऎन्दुबुदु अवळ व्यथॆ.
 
 तायिय मगुवन्नु तन्न मुङ्गैमेलॆ मलगिसिकॊण्डु, अदर बायिगॆ तन्न ऒन्दु मॊलॆयन्नु हच्चिदाग, मगुवु अदक्कॆ हॊन्दिकॊण्डु तन्न पुट्टकैबॆरळुगळिन्द अवळ इन्नॊन्दु मॊलॆयतॊट्टन्नु हिडिदु सवरुत्ता, तिरिचुत्ता, आडिसुत्ता, नॆम्मदियागि हालन्नु कुडियुवुदु. नडूनडुवॆ बगॆबगॆय ध्वनियन्नु हॊरडिसुवुदु. आगाग्गॆ तायिय मुखवन्नु नोडि मुगुळ्नगॆ नगुवुदु. इदु मगु हालुकुडियुत्तिरुवाग तायि काणुव मत्तु पडॆयुव ऒन्दु आनन्दानुभव. देवकि इदु सिक्कदॆ होयितल्ल\!
+</details>
+
+<details><summary>माधवक्कण्णन् (En)</summary>
+
+[[P153]] AzhwAr feels (in the Devaki role): I lost all your most beautiful glances at me. [[P154]] Even Gopis enjoyed them.
+
+कुऴकऩे! ऎऩ्तऩ् कोमळप् पिळ्ळाय्* कोविन्ता ऎऩ् कुटङ्कैयिल् मऩ्ऩि*  
+ऒऴुकु पेरॆऴिल् इळञ्चिऱु तळिर्पोल्* ऒरुकैयाल् ऒरु मुलै मुकम् नरॆुटा*  
+मऴलै मॆऩ्ऩकै इटैयिटै अरुळा* वायिले मुलै इरुक्क ऎऩ् मुकत्ते*  
+ऎऴिल्कॊळ् निऩ् तिरुक्कण्णिणै नोक्कन्तऩ्ऩैयुम्* इऴन्तेऩ् इऴन्तेऩे  
+
+7.7 kuzhakanE yenthan kOmaLa piLLaai GOvindhaa yen kudangaiyil manni ozhugu pErezhil iLanchiRu thaLirpOl orukaiyaaloru mulai mugam nerudaa mazhalai mennagai yidaiyidai aruLaa vaayilE mulai irukka yen mugatthE yezhilkoL ninthirukkaNNiNai nOkka thannaiyum izhandhEn izhandhEnE 7.7 Oh kind hearted one! Oh my beautiful child! Oh Govinda! when I hold you in my right hand, you skid like a flood of beauty (to my lap), with your tender hand rubbing the tip of my breast while your mouth is in my other breast and in between you smile looking at my face. I lost the opportunity of the benefit of your sacred grace by sending you away immediately after birth.
 </details>
 </details>
 ## ०८ मुऴुदुम् वॆण्णॆयळैन्दु
@@ -655,6 +814,44 @@ and when she saw this, she found endless joy:”
 तप्पु माडि सिक्किकॊण्डनॆम्बन्तॆ अळुवुदु\! तायि इन्नेनु माडिबिडुत्ताळो ऎन्दु हॆदरिदन्तॆ नोडुव विलक्षणवाद नोट\! अवन मनस्सु कलकि उद्वेगगॊण्डिदॆ. कोपवो अपमानवो आगिदॆ, ऎन्दु तोरिसुवन्तॆ बायन्नु उब्बिसि, तुटिगळन्नु मुन्दक्कॆ चाचि, दुण्डगॆ माडिकॊण्ड विचित्रवाद रीति\! तायिगॆ मन्निसॆन्दु कैमुगिदु बेडुव बगॆ\! इवुगळन्नॆल्ला यशोदॆ ऒट्टागि कण्डाग, अवळ कोपवॆल्ला मायवागुवुदु. अवळ मनस्सु परमानन्दद ऎल्लॆयन्नु मुट्टुवळु\! ऎन्थ भाग्य अवळदु\!
 
 देवकि हीगॆल्ला नॆनॆदु, तन्न मगने आगिरुव अवन अपरूपवाद आटगळ विलक्षण नोटगळन्नु नोडुव भाग्य तनगॆ ऒदगि बरलिल्लवल्ला ऎन्दु बहळवागि दुःखिसुत्ताळॆ.
+</details>
+
+<details><summary>माधवक्कण्णन् (En)</summary>
+
+[[P154]] AzhwAr feels (in the Devaki role): YasOdhA got the ultimate happiness in her life by bringing you up. She was so fortunate to witness so many leelas and pranks by the Emperumaan, Kutti KaNNan.
+
+मुऴुतुम् वॆण्णॆयळैन्तु तॊट्टुण्णुम्*  
+मुकिऴ् इळञ्चिऱुत् तामरैक् कैयुम्*  
+ऎऴिल्कॊळ् ताम्पुकॊण्टु अटिप्पतऱ्कु ऎळ्कुम् निलैयुम्*  
+वॆण्तयिर् तोय्न्त चॆव्वायुम्*  
+[[P155]] अऴुकैयुम् अञ्चि नोक्कुम् अन्नोक्कुम्*  
+अणिकॊळ् चॆञ्चिऱु वाय् नळॆिप्पतुवुम्*  
+तॊऴुकैयुम् इवै कण्ट अचोतै*  
+तॊल्लै इऩ्पत्तिऩ् इऱुति कण्टाळे  
+
+7.8 muzhudhum veNNai aLaindhu thottuNNum mukizh iLanchiRu thaamaraik kaiyum yezhilkoL thaambukoNdu adippathaRku yeLkum nilaiyum veNthayir thOyndha sevvaayum azhukaiyum anji nOkkum annOkkum aNikoL senchiRu vaai neLippadhuvum thozhukaiyum ivai kaNda asOdhai thollai inbaththin iRudhi kaNdaaLE 7.8 The freshly made butter is in the pot; You entered into the room and took the butter out with Your small hands; You were caught red handed (white handed); You were found licking your hands after dipping it in that pot of butter; When you were beaten with a rope on your small and soft hand, you were standing with a guilty look; your beautiful red lips were quivering; you were apologizing with folded hands; Yashoda who saw all these expressions from You with her own You took the butter out with Your small hands [[P156]] eyes realized the Paratvam and enjoyed eternal bliss. Oh She is so most fortunate.
+
+[When The Lord was born Vasudeva and Devaki are overwhelmed and praise their little darling].
+
+Continuing from the earlier verse (tamadbhutham)
+
+Mother DEvakI eulogized Her child, the Lord this way:
+
+रूपं यत्तत्प्राहुरव्यक्तमाध्यं ब्रह्मज्योथिर्निर्गुणम् निर्विकारम्।  
+सत्तामात्रं निर्विशेषं निरीहं स त्वं साक्षात्विष्णोरध्यात्मदीपः  
+-श्रीमद्भागवतम् १०-३-२४  
+
+rUpam yath tath prAhu: avyaktham aadhyam Brahma jyOthirnirguNam nirvikAram I satthAmAthram nirvisEsham nirIham sa tvam SaakshAth Vishnu: adhyAthm adhIpa: --Srimadh BhAgavatham: 10.3. 24
+
+Meaning:  
+
+O my child! Thou art truly MahA VishNu, the divine light, what the sages describe as the primordial, the unmanifest, the giganatic, the effulgent light beyond the three guNAs, the eternal, the purest, changeless and the desireless one.
+
+Devaki recognizes Her divine child as the master of PrakruthI and the principle behind the whole time doctrine and the driver of the Kaala chakram serving as the basis of the dynamics of the Universe. She is overwhelmed by the magnitude of this concept and recognizes her child as the JagadhAdhAran [[P157]] and performs prapatthi to that divine child.
+
+Devaki salutes You!
+
+Devaki continues with her salutations and reveals His avathAra rahasyam this way: "That Thou, who bearest the whole universe within Thyself at the time of Thy cosmic sleep, hast been born of my womb (mama garbhagOabhUdhahO) is only Thy imitation of human ways to hide Thy identity. [by Sri Satakopan Swami]
 </details>
 </details>
 ## ०९ कुन्ऱिनाल् कुडैकवित्तदुम्
@@ -748,6 +945,18 @@ if you can do it again:”
 
 देवकि इवुगळन्नॆल्ला नॆनॆनॆनॆदु दुःखिसुत्ताळॆ- नन्न प्रीतिय मगने आद कृष्णनु ऎष्टॆष्टो साहस कार्यगळन्नु कडसिद. ऎल्लरिन्दलू हॊगळिसिकॊण्ड. अवुगळल्लि ऒन्दन्नादरू कण्णार कण्डु नलियुव भाग्य ननगॆ इल्लवायिते\! अवनु बॆळॆयुत्ता बॆळॆयुत्ता, इन्नुमुन्दॆयू नडसबहुदाद अनेकानेक अद्भुतसाहसगळल्लि नानु ऒन्दन्नादरू नोडि नलियुव उपायविदॆ ऎन्नुवुदादरॆ, अदु अवन \(आ भगवन्तन\)कृपॆयिन्दले आगबेकु\!
 </details>
+
+<details><summary>माधवक्कण्णन् (En)</summary>
+
+[[P157]] Please bless me to witness those wonderful child hood leelas of Yours! [[P158]] AzhwAr feels (in the Devaki role): Please bless me with those wonderful childhood leelas that you performed.
+
+कुऩ्ऱिऩाल् कुटै कवित्ततुम्* कोलक् कुरवै कोत्ततुम् कुटमाट्टुम्*  
+कऩ्ऱिऩाल् विळवॆऱिन्ततुम्* कालाल् काळियऩ् तलै मितित्ततुम् मुतला*  
+वॆऩ्ऱिचेर् पिळ्ळै नल्विळैयाट्टम् अऩैत्तिलुम्* अङ्कु ऎऩ् उळ्ळम् उळ्कुळिर*  
+ऒऩ्ऱुम् कण्टिटप् पॆऱ्ऱिलेऩ् अटियेऩ्* काणुमाऱु इऩि उण्टॆऩिल् अरुळे  
+
+7.9 kunRinaal kudai kavitthadhum kOla kuravai kOtthathum kudamaattum kanRinaal viLaveRinthathum kaalaal kaaLiyan thalai mithitthathum mudhalaa venRisEr piLLai nalviLaiyaattam anaitthilum angu yen uLLam uLkuLira onRum kaNdida peRRilEn adiyEn kaaNumaaRu ini uNdenil aruLE 7.9 You performed so many amazing and mysterious deeds of holding the huge Govardhana hill as an umbrella to protect the cowherd folks and the cattle; your enchanting playful deed of Rasakrida with the Gopis; your dancing with a calf (killing of Vatsasura in the form of a calf); [kaNru kuNilaa yeRindhaay kuzhal pORRi]; throwing a bela fruit (Kapithasura in the form of a bela fruit) both of them were killed; trodding on the hoods of Kalinga; thinking of your victorious childhood deeds makes my mind elated. I have not been fortunate to see any of your deeds. Please bless me now if there are any opportunities to see your deeds again. [it is told that Krishna reenacted or enabled Devaki see (the recorded version) them all again]
+</details>
 </details>
 ## १० वञ्जमेवियनॆञ्जुडैप्पेय् च्चि
 
@@ -832,6 +1041,30 @@ You have a good mother, Yashoda:”
 अवळिगॆ कृपॆतोरिदॆ. अवळ विषद हालन्नॆल्ला कुडिदॆ. अवळ मै ऒणगुवन्तॆयू, नरगळु उदुरिबीळुवन्तॆयू अवळ सत्ववन्ने हीरिहाकिदॆ. विषवन्नुण्डरू हागॆये बॆळॆदॆयल्ला\! आहा, ऎन्थ मॊलॆयूडीद तायि अवळु\! निनगॆ अवळु तक्क तायिये सरि\! कंसन आयुस्सन्नु मुगिसिद महासमर्थनु नीनु\! कार्मुगिलिनन्थवनु\! नम्मॆल्लर नायकनु\!
 
 अय्यो, नन्न गतियन्नु नोडु. निन्नन्नु हडॆद तायि ऎनिसिकॊण्डवळ मॊलॆयन्नु ऒन्दु सलवादरू उण्डु तृप्तिपडिसिदॆया? अवु नन्नल्लि व्यर्थवागि इवॆयल्ला\! ऒन्दु हॊरॆयन्तॆ अवुगळन्नु हॊत्तिद्दॆनल्ला\! नानु यावकॆलसक्कू बारदवळागि बिद्दिद्देनॆ. ननगॆ समनाद कीळुवस्तुविल्ल\! हेगो, नन्न प्राणवन्नु बिगिहिडिदिट्टुकॊण्डिद्देनॆ. ननगॆ नीनु कृपॆदोरलारॆया?
+</details>
+
+<details><summary>माधवक्कण्णन् (En)</summary>
+
+[[P158]] AzhwAr feels (in the Devaki role): You have got mothers [yasodha and puthanai]; I am useless mother to You!
+
+[[P159]] वञ्चमेविय नञॆ्चुटैप् पेय्च्चि* वरण्टु नार् नरम्ऴॆपक् करिन्तुक्क*  
+नञ्चमार् तरु चुऴि मुलै अन्तो* चुवैत्तु नीयरुळ् चॆय्तु वळर्न्ताय्*  
+कञ्चऩ् नाळ्कवर् करुमुकिल् ऎन्ताय्* कटैप्पट्टेऩ् वऱिते मुलै चुमन्तु*  
+तञ्चमेल् ऒऩ्ऱिलेऩ् उय्न्तिरुन्तेऩ्* तक्कते नल्ल तायैप् पॆऱ्ऱाये 7.10  
+
+vanjamEviya nenjudai pEychchi varaNdu naar narampezha karindhukka nanjamaar tharu suzhi mulai andhO suvaitthu neeyaruL seydhu vaLarndhaai kanjan naaLkavar karumukil yenthaai kadaippattEn veRidhE mulai sumandhu thanjamEl onRilEn uyndhirundhEn thakkadhE nalla thaayai peRRaayE 7.10 The demon Putanai came to you with a mind to kill You with her poison smeared breastmilk; She came to cheat you by posing as Yasodha and You made her breath come out and nerves weakened (through sucking her breast). Oh what a wonder! You sucked her round breast full of poison as if it is tasty (by your grace even poison becomes Amritam. You grew up with such wonderful deeds. You took away the life of Kamsa. Oh my Lord! resembling the most beautiful dark rain laden clouds! Even that demoness made use of her breasts and You sucked from hers. By having purposeless breasts, I stand useless. Except my life, I have nothing useful. You have got mothers (Yashoda and Putanai) befitting you.
+
+Let us enjoy Swami Desikan Gopala vimsathi referring to this incident of killing Putanai
+
+आम्नाय गन्धि रुदित स्फुरिताध रोष्टम् आस्राविलेक्षण मनुक्षण मन्दहासम्।  
+गोपाल डिम्भ वपुषं कुहना जनन्याः प्राण स्तनन्धयमवैमि परं पुमांसम्॥  
+-- गोपाल विंशतिः ३  
+AAMNAAYA GANDHI RUDITA SPHURITAADHAROSHTAM  
+[[P160]] AASRAAVILEKSHANAMANUKSHANA MANDHAHAASAM I  
+GOPAALADIMBHAVAPUSHAM KUHANAAJANANYAA:  
+PRAANASTHANANDHAYAMIVAIMI PARAM PUMAAMSAM II  
+
+--GopAla vimshati 3 [From Sti Satakopan Swami’s article] I visualize and revere Sri Gopala as the Supreme Lord, who took the form of the child born in the cowherd family. He was not an ordinary baby. As he feigned fear at the sight of the approaching evil Puthanaa, he alternately cried and smiled. When he cried, his upper and lower lips quivered from that exertion. At that time, his sweet breath carried the fragrance of the Vedas. He also smiled in between his crying spells. His smile was over the thought of what he planned to do next with the deceitful Puthanaa. He not only helped himself with the poisonous milk from her breast, but also sucked her life through the very same act of responding to her cunning invitation to breast feed him. He drank at one swoop Puthana's milk and her life force and blessed her this way. This certainly is no ordinary child!
 </details>
 </details>
 ## ११ मल्लैमानहर् क्किऱैवन्
@@ -919,6 +1152,36 @@ A Lullaby for Rama.
 <details><summary>गरणि-अडियनडे - DP_७१८ - ११</summary>
 
 आलै, वडि, मुन्दै, कळि, मरुवु, तण्णम्. कुऴहन्, मुऴुदु, कुन्ऱु, वञ्जम्, मल्लै, \(मन्नु\)
+</details>
+
+<details><summary>माधवक्कण्णन् (En)</summary>
+
+[[P160]] Krishna- KaNNA! What a wonderful name!
+
+AzhwAr feels (in the Devaki role): Please bless me with those wonderful childhood leelas that you performed.
+
+मल्लै मनाकर्क्कु इऱैयवऩ् तऩ्ऩै* वाऩ्चॆलुत्ति वन्तीङ्कणै मायत्तु*  
+ऎल्लैयिल् पिळ्ळै चॆय्वऩ काणात्* तॆय्वत् तेवकि पुलम्पिय पुलम्पल्*  
+कॊल्लि कावलऩ् मालटि मुटिमेल्* कोलमाम् कुलचेकरऩ् चॊऩ्ऩ*  
+नल्लिचैत् तमिऴ् मालै वल्लार्कळ्* नण्णुवार् ऒल्लै नारणऩ् उलके (2)  
+
+7.11 [[P161]] mallai maanagarkku iRaiyavan thannai vaanselutthi vandheengaNai maayatthu yellaiyil piLLai seyvana kaaNaa dhaiva dhEvaki pulambiya pulambal kolli kaavalan maaladi mudimEl kOlamaam kulasEkaran sonna nallisai thamizh maalai vallaarkaL naNNuvaar ollai naaraNan ulagE (2)
+
+7.11 Lord in the Krishna Avataram helped Kamsa, the King of wealthy and great Madhura, to attain bliss. In this Avataram Krishna's limitless and extraordinary exploits could not be seen by Devaki even though she gave birth to him. These Tamil songs bringing out the melancholy of Devaki was sung by Kulashekara, the king of Kolli, who adores the feet of the Lord as an ornament on his head, in a sweet tune. Those who recite these songs with understanding will attain Vaikuntam, the abode of Lord Narayana.
+
+Let us conclude this decad with Srirangam Sri TS Sundararajan Swami’s wonderful write up (extract) on Krishna name..
+
+'karshati iti krshNah' [enchanter, therefore krshNa]. Who can ever have his heart's content in speaking of krshNa? To think of krshNa is like spending an evening on the sea-shore; one cannot measure the sea nor know everything about it, but facing the sea of an evening yield its own fulfillment. Some of the Lord's roles came to my mind vividly, and I composed a modest 'anushTubh' which I offer humbly to the bhAgavata-s: "krshNAya vAsudEvAya gItA-SAstra-pradAyinE dEvakI-priya-bAlAya rukmiNyAh patayE nama:"
+
+[[P162]] vAsudEva was not only His name as the Absolute, it was the name most dear to Him too: "vAsudEvas-sarvamiti sa mahAtmA sudurlabhah!"
+
+The Lord's gift of the gItA is forever, and would be a single sufficient gesture of His love for His creatures. The SrIkrshNa-charama-SlOkam [sarva-dharmAn parityajya] should be the anchor-sheet of our career through life.
+
+The sacred name of dEvakI establishes the Lord's "paratva" identity itself in the ChAndOgya upanishad [3:16:6]: "ghOra Angirasa said, Be it for krshNa the son of dEvakI, and became rid of his cravings." Hence the sahasra-nAma listing of this name, "Atma-yOnih svayam jAtah vaikhAnah sAmagAyanah dEvakInandanah srashTA kshitISah pApanASanah."
+
+Thanks to Sri TS Sundararajan swami.
+
+[[P163]] 8th Decad - ऎट्टाम् पत्तु
 </details>
 </details>
 

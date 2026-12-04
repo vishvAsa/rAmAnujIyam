@@ -14,6 +14,8 @@ title = "०३ मतान्तरनिरासः"
 इति कालो निरूपितः ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>अण्णङ्गराचार्यः</summary>
 
 **केचिदि**त्यादि । केचित् कालतत्त्वमेव नास्तीत्याहुः । केचिद्भगवानेव काल इति । केचित्तच्चेष्टैव काल इनि । तन्न युक्तम् । प्रकृतिपुरुषपवत् कालस्यापि रूपान्तरत्वस्य भावद्विभूतित्वस्य च 'रूपान्तरं तद्द्विजकालसंज्ञम्' 'ब्रह्मा दक्षादयः कालः XXX जनार्दनविभूतयः' (वि० पु०) इति स्पष्टं प्रतिपादितत्वात् । सृष्ट्यादिकालेऽपि वर्तमानस्य कालस्य 'सदेव सोम्येदमग्र आसीत्' इति श्रुतस्य तामसमहत्त्वं चानुपपन्नमेवेति बोध्यम् ।  
@@ -69,15 +71,26 @@ title = "०३ मतान्तरनिरासः"
 तो उसे अनुमेय मानने की कोई भी आवश्यकता नहीं है ।
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+9. Some maintain that time does not exist there [in the eternal realm]. Others identify time with *mahat* characterized by *tamas*. Both views are contradicted by scripture and by perception. The Ācāryas teach that time is knowable through all six senses. Thus the doctrine that time is apprehended only by inference is rejected.
+</details>
 
 <details><summary>मूलम्</summary>
 
 ९. केचित्तु तत्र कालो नास्तीति वदन्ति । अन्ये तु तामसो महान् काल इति । उभयेषाम् आगमबाधः प्रत्यक्षबाधश्च । षडिन्द्रियवेद्यः काल इत्याचार्याः । तेन अनुमेयवादनिरासः । इति कालो निरूपितः ।
 </details>
 
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+9. Some say that time does not exist at all in the eternal realm. Others say that *mahat* when dominated by *tamas* is itself time. Both positions conflict with scripture and with direct experience. The Ācāryas say that time is accessible to all six senses. This also rejects the theory that time is known only by inference.
+</details>
+
 <details><summary>वासुदेवः</summary>
 
 **कार्यः** । निमेषादि-रूपः । **क्रीडा-परिकर इति** । निखिल-जगद्-उत्पत्ति-स्थिति-लय-लीलस्य सर्वेश्वरस्यायं कालो लीलोपकरणम् इत्य् अर्थः । सहकारित्वेन चास्य लीलोपकरणत्वम् । ईश्वरेण सृष्ट्य्-आदि-निर्वाह-समये सत्य-संकल्पेन स्वेन कृतस्य काल-नियमस्यानुसारेण तत्-तत्-कालागमनं प्रतीक्ष्य निर्वहणात् । अयं च निमेष-काष्ठादि-रूपेण परिणामात् सृष्टि-विषयो ऽपि भवतीति बोध्यम् । **लीला-विभूताविति** । वैकुण्ठातिरिक्त-सृष्टिर् लीला-विभूतिः । वैकुण्ठ-सृष्टिर् नित्य-विभूतिः । **न स्वातन्त्र्यम् इति** । कालः संपच्यते तत्र न कालस् तत्र वै प्रभुर् इत्य् उक्तत्वात् । **षड्-इन्द्रियेति** । क्षणम् अयं तिष्ठतीत्यादि-प्रकारेण तत्-तत्-अर्थ-विशेषणतया प्रतीतेः । नीरूपस्यापि रूपादेर् इव प्रत्यक्ष-विषयत्वम् इष्टम् एव । अनुमीयमानस् तु न विशेषणम् । न हि वह्निम् अनुमाय वह्निमान् पर्वत इति प्रत्यक्षं भवति । किंच प्रत्यक्ष-प्रतीतौ विशेषणतया दृश्यमानस्य कालस्यानुमेयत्वे प्रत्यक्ष-ज्ञान-विषयीभूतानां घटादि-पदार्थानाम् अप्य् आनुमानिकत्वं प्रसज्येतेति सौत्रान्तिक-वाद-प्रसङ्ग इति बोध्यम् । 
+</details>
+
 </details>
 
 
@@ -88,12 +101,18 @@ title = "०३ मतान्तरनिरासः"
 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>शिवप्रसादः (हिं)</summary>
 
 इस प्रकार श्रीवाधूलकुलतिलक श्रीमन्महाचार्य के प्रधान शिष्य श्रीनिवासा- चार्य द्वारा प्रणीत यतीन्द्रमतदीपिका नामक शारीरक परिभाषा का काल-निरूपण नामक पाँचवाँ अवतार पूर्ण हुआ । 
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+This completes the exposition of time. Thus ends the Fifth Avatāra, called “The Exposition of Time,” in the *Yatīndramatadīpikā* composed by Śrīnivāsadāsa, the first servant of the revered Mahācārya, ornament of the Vādhūla lineage.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -102,9 +121,16 @@ title = "०३ मतान्तरनिरासः"
 
 </details>
 
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+With this, the exposition of time is complete. Thus ends the Fifth Avatāra, called “The Exposition of Time,” in the *Yatīndramatadīpikā* composed by Śrīnivāsadāsa, the first servant of the Mahācārya and ornament of the Vādhūla lineage.
+</details>
+
 <details><summary>वासुदेवः</summary>
 
 इति श्री-यतीन्द्र-मत-दीपिका-प्रकाशे पञ्चमो ऽवतारः ॥
+</details>
+
 </details>
 
 

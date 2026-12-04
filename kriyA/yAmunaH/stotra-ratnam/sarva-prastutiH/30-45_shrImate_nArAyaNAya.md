@@ -23,6 +23,26 @@ title = "३०-४५ श्रीमते नारायणाय"
 कदा नु **साक्षात् करवाणि** चक्षुषा ॥ ३० ॥+++(5)+++
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>शठकोपः (En)</summary>
+
+विलासविक्रान्तपरावरालयं  
+नमस्यदार्तिक्षपणे कृतक्षणम्।  
+धनं मदीयं तव पाद पङ्कजं  
+कदा नु साक्षात्करवाणि चक्षुषा॥३०॥  
+
+vilaasa vikraanta paraavaraalayam
+
+namasyat aarti kshapaNe krutkshNam ।  
+
+dhanam madIyam tava paada pankajam
+
+kadaa nu sakshaaat karavaaNi cakshushaa ॥  
+
+Swamy Adidevananda’s Translation: When shall I see with my eyes, Your Lotus-feet, my dearest treasure, which sportively measured the world high and low, and which are eve ready to destroy the afflictions of those who submit themselves to You.
+</details>
+
 <details><summary>MS Rajajee (En)</summary>
 
 Your lotus feet which measured the earth and the Satyaloka and the feet which get rid of the miseries of those who worship them, which feet are my dearest treasure, when will I be able to see them with these eyes? In the previous slokas, the easy method of attaining the Lord has been described. In the next 17 slokas, the qualities of the Lord are amply explained.
@@ -30,6 +50,7 @@ Your lotus feet which measured the earth and the Satyaloka and the feet which ge
 47 The present sloka begins by referring to the lotus feet of the Lord which measured the earth and the Satyaloka. The reference is to the episode of Mahabali, which is well known. Since Mahabali had conquered all the devas, they sought the intervention of Lord Vishnu, who assumed the form of a brahmachari Vamana, attended a sacrifice of Mahabali, asked and obtained the gift of land covered by three paces, assumed a Cosmic Form and measured the whole of Bali's kingdom in one step and with the second step covered the whole of heaven covering Maharloka, Janaloka, Tapoloka and Satyaloka (Chapter 20 of Skanda VIII of Srimad Bhagavatam). Alavandar refers to these lotus feet which measured the earth and Satyaloka, the feet which get rid of the miseries of those who worship the feet. The Bhagavatam tells us that when the Cosmic Form covered upto the Satyaloka with the second step, Brahma rushed there with the sages and the devotees "....who by the contemplation of the Lord's feet through Bhakti have attained to Satyaloka". Alavandar prays to be one of those devotees.
 
 The feet of the Lord are a treasure. They are the feet which are washed by Ganga, which in turn washes away the sorrows of all people. Alavandar is in a hurry to seek the treasure. He says with urgency "when will I be able to see those Feet." There is another point to be emphasised. Alavandar in his query asks, when will I be able to see them with these eyes. The comparison with the situation in the Gita is obvious. Arjuna has heard the profound words of spiritual wisdom. He has heard about the immortal glory of the Lord. Arjuna then requests the Lord: "If You think that it can be seen by me, then O Lord of Yoga, reveal to me your imperishable Form". The Lord replies "But, surely you cannot see Me with these human eyes of yours. Therefore, I vouchsafe to you the divine eye. With this, you behold My divine power of yoga "(Chapter 11 of the Gita verse 8). Alavandar prays that he wishes to see the Feet (not the Form) with 'these' eyes ("chakshusha kada sakshatkara vani").
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -60,6 +81,26 @@ The feet of the Lord are a treasure. They are the feet which are washed by Ganga
 मदीय-मूर्धानम् **अलङ् करिष्यति** ॥ ३१ ॥+++(4)+++
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>शठकोपः (En)</summary>
+
+[[P34]] कदा पुनः शङ्खरथाङ्गकल्पक-  
+ध्वजारविन्दाङ्कुशवज्रलाञ्छनम्।  
+त्रिविक्रम त्वच्चरणाम्बुजद्वयम्  
+मदीयमूर्धानमलङ्करिष्यति॥३१॥  
+
+kadaa puna: sankha raThaanga kalpaka-
+
+dhvaja aravinda ankusa vajra laanchanam ।  
+
+trivikrama tvat caraNaambuja dvayam
+
+madIya mUrdhaanam alakarishyati ॥  
+
+Swamy Adidevananda’s Translation: Oh Trivikrama! When will Your Lotus-feet, bearing the marks of conch, discus, the wishgranting heavenly tree, banner, lotus, hook (ankusam) and thunderbolt (VajrAyudham), adorn my head?
+</details>
+
 <details><summary>MS Rajajee (En)</summary>
 
 O Trivikrama, when will the pair of Your lotus feet bearing the marks of conch, discus, kalpavriksha (the wish granting heavenly tree), flagstaff, lotus hook and thunderbolt adorn my head? 
@@ -69,6 +110,7 @@ In the previous sloka, a reference was made to the Form of the Lord which measur
 There is a slight variation between the description in the Bhagavatam and in the above sloka. While in the Bhagavatam the Form is described, with the Lord carrying the conch, the mace and the discus in his arms, Yamuna poeticaly says that the pair of his feet were bearing the marks of the conch, the discus, the kalpavriksha, the flagstaff, the lotus, the hook and the thunderbolt.
 
 49 While Yamuna carries forward the theme of the Feet of Trivikrama from the previous sloka, there is a subtle change. In the previous sloka, he had prayed as to when he would be able to see the Feet. In this sloka, he has gone a step(!) further - he wishes to know when he would be able to keep it on his head. Because of this, devout Vaishnavas recite this sloka when the "satari" is kept on their head, after worship is offered in a temple.
+</details>
 </details>
 
 
@@ -107,10 +149,33 @@ There is a slight variation between the description in the Bhagavatam and in the
 विशाल-वक्षस्-स्थल-शोभि-लक्षणम् +++(अनुचरन् कदा प्रहर्षयिष्यामि?)+++॥ ३२ ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>शठकोपः (En)</summary>
+
+विराजमानोज्ज्वल पीतवाससं  
+स्मितातसीसून समामलच्छविम्।  
+निमग्ननाभिं तनुमध्यमुन्नतं  
+विशाल वक्षस्स्थल शोभिलक्षणम्॥३२॥  
+
+viraajamaanojjvala pIta vaasasam
+
+smita atasIsUna sama amala cchhavim ।  
+
+nimagna naabhiM tanumadhyam unnatam
+
+visaala vakshssthala sobhi lakshaNam ॥  
+
+Swamy Adidevananda’s Translation: Who is beautifully clad in shining yellow raiment (Peethaambharam), whose pure splendour is equal to that of a blooming kaayaampoo (a dark blue hued flower), who is endowed with a depressed navel, slender waist, high stature and the shining (Srivatsam) mark on the broad chest. The slOkaas 33 to 40 have the following in its essence: 1. The description of the Divine form of Lord NaarayaNaa in absolute and relative terms i.e., the form in some slOkaas reference is made to the form through similes like blooming lotus, the moon and through Sri Lakshmi Herself.
+
+[[P35]] 2. An introduction to Sri Lakshmi and Her transcendental qualities befitting our Lord and a reference to Sri Vaikuntam itself through Sri Adisesha along with his mod of service to the Lord.
+</details>
+
 <details><summary>विश्वास-टिप्पनी</summary>
 
 अहो भाग्यं वैष्णवानं यद् अस्मद्-देव-च्छवेः स्मारकं खम्। 
 यदा हि दुर्जनेषु विरक्तिर् जायते, गगनदर्शनमात्रेण लोकभृत् सनित्यकिङ्करः, तद्-अनुरक्तिश् चास्मद्-हृदय-वर्तिनी स्मर्यते।
+</details>
 </details>
 
 
@@ -154,6 +219,26 @@ The entire object is to offer worship to the Lord, to serve the Lord. That is wh
 +++(शिथिल=)+++श्लथालकाबन्ध-विमर्द-शंसिभिः +++(अनुचरन् कदा प्रहर्षयिष्यामि?)+++॥ ३३ ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>शठकोपः (En)</summary>
+
+चकासतं ज्याकिणकर्कशैः शुभैः  
+चतुर्भिराजानु विलम्बिभिर्भुजैः।  
+प्रियावतंसोत्पलकर्णभूषण-  
+श्लथालकाबन्धविमर्दशंसिभिः॥३३॥  
+
+cakaasatam jyaakiNa karkasai: subhai:
+
+caturbhiraajaanu vilambibhi: bhujai: ।  
+
+priyaa avatamsa utpala karNa bhuushaNa-
+
+slaTa alaka aabandha vimarda samsibhi: ॥  
+
+Swamy Adidevananda’s Translation: Who shines with four auspicious arms which reach the knees, and have the rough scars of the bowstring, and which speak of their contact with the crest-lily, the ear-ornament and the loose curls of the braid of Your beloved.
+</details>
+
 <details><summary>MS Rajajee (En)</summary>
 
 You (who) shine with the four auspicious arms which reach upto the knees,  
@@ -168,6 +253,7 @@ The arms bear the signs of friction with the bowstring. Yamuna does not draw a d
 The goddess resides on the chest (please see above). Hence when She is resting on the arms of the Lord, her ear ornaments and ornaments worn on the head come into contact with the arms of the Lord and leave a mark. It is to this Alavandar makes a reference.
 
 The goddess has bedecked her head with flowers. Hence, when she is resting on the arms of the Lord, the flowers leave their fragrance on the arms of the Lord. Sri Yamuna refers to this - "priya avatamsa utpala karnabhushana suladha alakabandha vimarda samsibih".
+</details>
 </details>
 
 
@@ -322,6 +408,26 @@ The goddess has bedecked her head with flowers. Hence, when she is resting on th
 +अमृतांशु-बिम्ब-+अम्बु-रुहोज्ज्वल-श्रियम् +++(अनुचरन् कदा प्रहर्षयिष्यामि?)+++ ॥ ३४ ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>शठकोपः (En)</summary>
+
+उदग्रपीनांस विलम्बिकुण्डला-  
+लकावली बन्धुर कम्बुकन्धरम्।  
+मुखश्रिया न्यक्कृत पूर्ण निर्मला-  
+मृतांशुबिम्बाम्बुरुहोज्ज्वलश्रियम्॥३४॥  
+
+udagra pIna amsa vilambi kuNDala-
+
+alakaavalI bandhura kambu kandharam ।  
+
+mukhasriyaa nyakkruta poorNa nirmala-
+
+amrutaamsubimba amburuha ujjvala sriyam ।  
+
+Swamy Adidevananda’s Translation: Whose conch like neck is adorned with curls of hair and earrings hanging over the high and large shoulders, and by the lustrous beauty of whose face the brilliant splendor of the spotless moon and the blooming lotus are put to shame.
+</details>
+
 <details><summary>MS Rajajee (En)</summary>
 
 Whose conch-like neck is adorned by the lustre of the earrings which are extending upto the large and broad shoulders, whose sheen of face surpasses the lustre of the full moon as also the glow of red lotus, in full bloom (when will I serve You and be blessed?) 
@@ -330,6 +436,7 @@ Whose conch-like neck is adorned by the lustre of the earrings which are extendi
 Alavandar is now describing the shoulders, the curls of hair and the worshipful face. It is regarded as a royal sign to have three lines on the neck. The conch is believed to have three lines. Hence, the comparison of the neck to the conch is descriptive of royal excellence. Hence, Alavandar refers to the neck as conchlike ("kambu"). In the previous sloka, we had referred to Hanuman's description of Lord Ramachandra in reply to a query of Sita. In the same description, Hanuman refers to the Lord having three lines on his neck (and his belly). Desika in Sloka 28 of 'Sri Devanayaka Panchasat' says "...O Lord of the divine, my mind blooming beautifully entwines your conchlike neck like the Vanamala garland, which is darkened by Your lustre and which clearly bears the charming impressions of Sri's bangles." The shoulders of the Lord are, as is to be expected, broad and large. The Lord is wearing ear rings. These extend upto the shoulder and have a great shine, a great lustre.
 
 Alavandar describes the sheen of the face as surpassing the lustre of the full bloom ("amritamsu bimba" and "amburuha"). Alavandar compares the face of the Lord to both the moon which is spotless ("nirmala") and to the blooming lotus because they both have an appeal of their own. The moon conveys a sense of serenity, peace and hence of subdued joy while the lotus conveys a sense of tenderness and charm. Desika also has a like statement, while refering to the curls and the face, "...O Lord of the celestials! This night in the Form of Your curly forelocks, through association with your moonlike face, with its beautiful nectar like pleasant53 smile becomes fit for our contemplation to remove the fever of transmigratory existence..." (Sloka 17 of 'Sri Devanayaka Panchasat').
+</details>
 </details>
 
 
@@ -358,6 +465,26 @@ Alavandar describes the sheen of the face as surpassing the lustre of the full b
 ललाट-पर्यन्त-विलम्बितालकम् +++(अनुचरन् कदा प्रहर्षयिष्यामि?)+++ ॥ ३५ ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>शठकोपः (En)</summary>
+
+[[P36]] प्रबुत्त मुक्ताम्बुजचारुलोचनं  
+सविभ्रम भ्रूलतं उज्ज्वलाधरम्।  
+शुचिस्मितं कोमलगण्डं उन्नसं  
+ललाट पर्यन्तविलम्बितालकम्॥३५॥  
+
+prabutta muktaambuja caaru lochanam
+
+savibhrama bhruulatam ujjvalaadharam ।  
+
+sucismitam komalagaNDam unnasam
+
+lalaaTa paryanta vilambita alakam ॥  
+
+Swamy Adidevananda’s Translation: Who has eyes charming like the petals of a fresh and full-blown lotus, gracious creep like brows, shining lips, pleasant smile, soft cheeks, prominent nose, and curls hanging up to the forehead.
+</details>
+
 <details><summary>MS Rajajee (En)</summary>
 
 Who has eyes which are beautiful like a lotus, who has graceful creeperlike brows, shining lips which have a half-smile, soft cheeks, prominent nose, curls hanging upto the forehead (when will I serve You and be blessed?) 
@@ -365,6 +492,7 @@ Who has eyes which are beautiful like a lotus, who has graceful creeperlike brow
 In the previous sloka, the prayer was addressed to the Lord, describing the whole of the face. In this sloka, the reference is to parts of the face - the eyes, the eyebrows, the cheeks, the lips and the nose. The eyes are compared to a fully bloomed lotus ("prabuddha mugdha ambuja"). The eye brows are graceful as creepers ("savibhrama bhrulatam"). The lips of the Lord are shining and He has a half-smile. In addition, the smile is pure ("suchi smitam"). But then, which part of the Lord is not pure? What is sought to be highlighted here is that the smile has no duplicity (unlike the smile of a king, who always practises duplicity). Or, the word "suchi" meaning "white", we can take it as referring to the whiteness of the smile, by way of poetic convention.
 
 In the previous sloka, the curls were described as extending upto the big and broad shoulders. In this sloka, we are told that the curls are hanging down the forehead. ("lalata paryanta vilambitalakam"). The description in this sloka is of the frontal view.
+</details>
 </details>
 
 
@@ -395,6 +523,26 @@ In the previous sloka, the curls were described as extending upto the big and br
 **लसत्** तुलस्या वन-मालयोज्ज्वलम् +++(अनुचरन् कदा प्रहर्षयिष्यामि?)+++ ॥ ३६ ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>शठकोपः (En)</summary>
+
+स्फुरत्किरीटाङ्गद हार कण्ठिका-  
+मणीन्द्र काञ्ची गुण नूपुरादिभिः।  
+रथाङ्ग शङ्खासि गदा धनुर्वरैः  
+लसत्तुलस्या वनमालयोज्ज्वलम्॥३६॥  
+
+sphurat kirITa angada haara kaNTikaa-
+
+maNIndra kaancI guNa noopuraadibhi: ।  
+
+raTanga sankhaasi gadaa dhanurvarai:
+
+lasat tulasyaa vanamaalaya ujjvalam ॥  
+
+Swamy Adidevananda’s Translation: Who is handsome with a shining diadem (kreedam), bracelets (thOLvaLai), garland of pearls, necklace, the kaustubha gem, waistband, anklets etc. and with the divine discus, conch, sword, mace, the divine excellent bow and the most beautiful, soft fragrant tuLasi garland.
+</details>
+
 <details><summary>MS Rajajee (En)</summary>
 
 (You) who are wearing a shining diadem, bracelets, a garland of pearls, a necklace, the kaustubha gem, the girdle and anklets, who has the five weapons, the conch, the discus, the sword, the club and the bow, who is wearing a garland of basil leaves (when will I be able to serve you and be blessed?).
@@ -404,6 +552,7 @@ In this sloka, the description is of the garlands, jewels adorning the Lord and 
 The sloka then goes on to describe the weapons of the Lord. They are the discus (poetically described as "Rathanga"), the conch ("sankha"), the sword ("asi"), the club ("gada"), and the bow ("dhanus").
 
 The Lord is not just having the items of jewelleries and holding the weapons. He is wearing a garland of basil leaves ("thulasya vanamalaya). Alavandar calls it the shining ("lasat") garland. It is to highlight the fact that when the Lord wears a garland, even the garland shines, as it does not ever fade.
+</details>
 </details>
 
 
@@ -448,6 +597,26 @@ The Lord is not just having the items of jewelleries and holding the weapons. He
 यद्-अर्थम् अम्भो-धिर् **अमन्थ्य्** +++(रामावतारे)+++ **अबन्धि** च +++(अनुचरन् कदा प्रहर्षयिष्यामि?)+++ ॥ ३७॥+++(5)+++
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>शठकोपः (En)</summary>
+
+[[P37]] चकर्थ यस्या भवनं भुजान्तरं  
+तव प्रियं धाम यदीय जन्मभूः।  
+जगत् समस्तं यदपाङ्गसंश्रयं  
+यदर्थमम्भोधिरमन्थ्यबन्धि च॥३७॥  
+
+cakarTa yasyaa bhavanam bhujaantaram
+
+tava priyam dhaama yadIya janmabhU: ।  
+
+jagat samastam yad apaanga samsrayam
+
+yadartham ambhodhi: amanTi abandhi ca ॥  
+
+Swamy Adidevananda’s Translation: Who has made his chest the abode of SrI, whose birthplace is Your beloved abode (the milky Ocean), in whose side glance the entire Universe takes refuge and for whose sake the ocean was churned and causewayed.
+</details>
+
 <details><summary>MS Rajajee (En)</summary>
 
 55 Who has made His chest the abode of Sri, whose (Sri's) birthplace is your beloved abode, in whose side-glances the entire universe takes refuge and for whose sake the ocean was churned and bunded (when will I be blessed to serve You?).
@@ -459,6 +628,7 @@ Slokas 37, 38 and 39 describe Sri. The episode relating to the advent of Sri is 
 The entire universe is under her benign glance. That is why in the Lakshmi Ashottaram, there is a description of the goddess as "Srimanmanda Kataakshalabdha Vibhava brahmendra gangaadharam" meaning that it is only due to the grace of the Goddess Lakshmi that Brahma, Siva and Indra regained their powers. This has been put in a slightly different manner in this sloka. Alavandar says that the entire universe is under the sovereignty of Her benign glance ("samastam jagat yad apanga samsrayam").
 
 A similar sloka appears in the "Sristuti" of Vedanta Desika. Says Desika in Sloka 2, "How can people of trivial intellect praise you of innumerable virtues, who appeared from the milky ocean and from the sacrificial ground; whose abode is a forest of lotuses and the chest of Vishnu and whose wealth is the entire universe and the highest abode (Vaikuntha)?".
+</details>
 </details>
 
 
@@ -487,6 +657,26 @@ A similar sloka appears in the "Sristuti" of Vedanta Desika. Says Desika in Slok
 सदा तवैवोचितया तव श्रिया +++(अनुचरन् कदा प्रहर्षयिष्यामि?)+++॥ ३८॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>शठकोपः (En)</summary>
+
+स्ववैश्वरूप्येण सदाऽनुभूतयाऽपि  
+अपूर्ववद्विस्मयमादधानया।  
+गुणेन रूपेण विलासचेष्टितैः  
+सदा तवैवोचितया तव श्रिया॥३८॥  
+
+sva vaisva roopyeNa sadaa anubhUtaya api
+
+apUrvavad vismayam aadadhaanayaa ।  
+
+guNena roopeNa vilaasa ceshTitai:
+
+sadaa tavaiva ucitayaa tava sriyaa ॥  
+
+Swamy Adidevananda’s translation: Please see after slOkam 40
+</details>
+
 <details><summary>MS Rajajee (En)</summary>
 
 Although You enjoy the bliss of perpetual communion with Sri Mahalakshmi through your cosmic form, yet Sri surprises you with her ever fresh attributes, personal charms and sportive enterprises. She is your inestimable fortune, she never leaves you and provides fitting complementarity in your forms like Para, Vyuha, Vibhava and Archa (When will I be able to serve you and be blessed?).
@@ -504,6 +694,7 @@ Why does Yamuna use the word "Vismaya" (ie) "surprises You"? Does the Lord not e
 The words used in the last line are "tavaiva uchitaya" meaning, fitting you alone in every respect. The Goddess has all the qualities that the Lord possesses. There is a sloka in the Sri Stuti (Sloka 9) of Desika which says all follows: "Some say You are the supreme, some say that Your beloved is the supreme. What is the use of these arguments which are vitiated by mutual contradictions and which come up some times and go down some other times? It is to please you that Lord Hari is sporting in the presence of the Vedas. For us, of course, O Goddess, You, the couple constitute the Supreme Godhood". That is why Alavandar says that the Goddess is fitting in every respect.
 
 The Goddess does not leave Him at any time ("tava shriya"). In all the Avataras of the Lord, the Goddess is always present. In the Rama Avatara, she is born as Vaidehi. In the Krishna Avatara, she is born as Rukmini. Even in the Vamana Avatara, it is believed that though Vamana is a brahmachari, the Goddess is inseparably associated with him, covered as she was by the deer skin on his chest.
+</details>
 </details>
 
 
@@ -537,6 +728,20 @@ The Goddess does not leave Him at any time ("tava shriya"). In all the Avataras 
 प्रकाशमानोदर-दिव्य-धामनि +++(अनुचरन् कदा प्रहर्षयिष्यामि?)+++ ॥ ३९ ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>शठकोपः (En)</summary>
+
+तया सहासीनंमनन्तभोगिनि  
+प्रकृष्ट विञ्जानबलैकधामनि।  
+[[P38]] फणामणिव्रातमयूखमण्डल-  
+प्रकाशमानोदरदिव्यधामनि॥३९॥  
+
+tayaa sahaasiinaM ananta bhogini prakR^iShTa vi~njaana balaika dhaamani.
+
+phaNaamaNi vraata mayuukha maNDalaprakaasha maanodara divya dhaamani
+</details>
+
 <details><summary>MS Rajajee (En)</summary>
 
 59 (You who are) seated along with Sri, on the great serpent Ananta, who is the sole seat of excellent knowledge and great strength, in the divine abode in Vaikuntha, the inside of which is illumined by the rays emanating from the cluster of gems in the hoods (when will I be able to serve and be blessed?).
@@ -546,6 +751,7 @@ In this sloka and the next one, Ananta on whom the Lord is resting along with th
 He has been described as "prakrishta vijnana balaika dhaaman". He has great knowledge of the six sastras and is "the abode" of knowledge (vijnana dhama). He is able to bear the Lord who is resting on him. He has to have great strength. Hence he is "balaika dhaama".
 
 Adisesha is reputed to have sparkling gems in his hoods. These gems are shiny and have such lustre that they are lighting up the whole of Vaikuntham. That is why the description has been given as "prakasamaana phanaamanivraata". On such an Adisesha, the Lord and Sri are resting on the middle portion.
+</details>
 </details>
 
 
@@ -574,6 +780,26 @@ Adisesha is reputed to have sparkling gems in his hoods. These gems are shiny an
 यथोचितं शेष **इतीरिते** जनैः  +++(अनुचरन् कदा प्रहर्षयिष्यामि?)+++ ॥ ४० ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>शठकोपः (En)</summary>
+
+निवासशय्यासनपादुकांशुको-  
+पधान वर्षातपवारणादिभिः।  
+शरीरभेदैस्तव शेषतां गतैः  
+यथोचितं शेष इतीरिते जनैः॥४०॥  
+
+nivaasa sayya aasana paaduka amsuka
+
+upadhaana varsha atapa vaaraNa aadibhi: ।  
+
+sarIra bhedai: tava seshataam gatai:
+
+yaTocitam sesha iti Irite janai: ॥  
+
+Swamy Adidevananda’s Translation for SlOkams 38 to 40: Who is seated with tat SrI (MahA LakshmI), who by Her attribute, beauty, agreeable sports and merciful deed is ever a match for You and You alone, and who creates unprecedented delight for You (as one separate) though She is eternally comprehended in Your cosmic form on the Divine ThiruvananthAzhwAn (AdhisEshan), who is the sole seat of excellent knowledge and strength, within the divine abode (Sri Vaikuntam) the inside of which is illuminated by the circle of rays emanating from the clustered gems of his hoods, and who is aptly designated by devotees as sesha on account of the different forms he has assumed for serving You such as residence, couch, seat, sandals, raiments (peethaambaram), pillow and shelter from sun and rain.
+</details>
+
 <details><summary>MS Rajajee (En)</summary>
 
 (You who are resting on Sesha) who has been aptly called by the devotees as Sesha, on account of the different forms he assumes for serving you as a residence, as a couch, as a throne, as sandals, as a pillow and as a shelter from the sun and rain (when will I be able to serve you and be blessed?).
@@ -581,6 +807,7 @@ Adisesha is reputed to have sparkling gems in his hoods. These gems are shiny an
 "Seshatva" means not caring for oneself and doing good for others, always. Since he is serving the Lord at all times as a couch, as a seat, as a throne, as a pillow, as an umbrella etc., he is called Sesha. Since he is first among those who render service, he is called Adisesha. One may not entertain any doubt as to how Adisesha functions as a divine abode ("nivasa"), as a couch ('sayya), throne ("asana") but one may wonder how he is useful as the foot rest or as the umbrella. When the Lord gets off Adisesha, He steps on the coils of Adisesha and then only gets off. When, the Lord is resting, Adisesha spreads out the hood and protects Him. There is a description in the Srimad Bhagavatam. When the Lord is born to Devaki in the middle of the night and Vasudeva is directed to carry the newborn babe across the river, Adisesha walks behind Vasudeva, with the hoods spread out to protect Krishna from the pouring rain. Adisesha is therefore, both the couch and the canopy of the Lord.
 
 Just as Yamuna has described the Lord as resting on Adisesha (who doubles up as manifold other items), Kulasekhara has a picturesque description of the Lord. Says he in, Sloka 39: "Obeisance to Lord Madhava, enemy of the asura Madhu His beautiful form lying on the couch of the serpent Ananta, Is sparkled by the shower of spray from the waves of the milk ocean, Making him bedecked by a cluster of stars".
+</details>
 </details>
 
 
@@ -609,6 +836,28 @@ Just as Yamuna has described the Lord as resting on Adisesha (who doubles up as 
 त्वद्-अङ्घ्रि-संमर्द-किणाङ्क-शोभिना +++(अनुचरन् कदा प्रहर्षयिष्यामि?)+++॥ ४१ ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>शठकोपः (En)</summary>
+
+दासस्सखा वाहनमासनं ध्वजो  
+यस्ते वितानं व्यजनं त्रयीमययः।  
+उपस्थितं तेन पुरो गरुत्मता  
+त्वदङœघिसम्मर्दकिणाङ्क शोभिना॥४१॥  
+
+[[P39]] Daasa: sakhA vaahanam aasanam dhvaja:
+
+yaste vitaanam vyajana trayiimayaya: ।  
+
+upasTitam tena puro garutmataa
+
+tvada anghri sammarda kiNaanka sobhinA ॥  
+
+Swamy Adidevananda’s Translation Having at hand for Your service Garutman who isYour servant, fiend, vehicle, seat, banner, canopy and fan, and whose form is mad up of the three Vedas, and who is beautiful with the scar-sign due to the contact of Your feet.
+
+Swamy Adidevananda comments SlOkaas 41 and 42 further introduces eternal eternal souls like Vainatheya (Peria Thiruvadi - Garudaaazhwan) and Vishvaksenar with their modes of service to our Lord and the uniqueness of these Nithysoories as a result of close contact (saamipya).
+</details>
+
 <details><summary>MS Rajajee (En)</summary>
 
 61 You having Garuda as Your servant, Your friend, Your vehicle, Your seat, Your banner, Your canopy to protect You from the rain and the sun, who is shining as a result of the scars received from the contact with Your feet, whose form is made up of the Vedas (when will I be able to serve You and be blessed?).
@@ -622,6 +871,7 @@ When the Lord is coursing through the skies, He should not be exposed to the sun
 Garuda has some shining scars. This is because, the Lord rushes to the rescue of those who beseech Him, as in the case of Gajendra. Though Garuda is taking the Lord with great speed (to which we will make a reference a little later), the Lord, out of compassion for the supplicants who are beseeching him, wants Garuda to fly faster still and nudges him with his feet. These leave some scars ("tvadt anghri sammarda"). These scars are themselves shining.
 
 What Yamuna has succinctly put in one sloka has been elaborated by Desika into several slokas in his two stotras "Sri Garuda Dandaka" and "Sri Garuda Panchasat". In sloka 1 of Sri Garuda Dandaka, Desika eulogizes Garuda as "I praise Garuda who is seated in the nest of the Vedas, whose shoulders have become the seat for the powerful Lord Vishnu...." While in sloka (2) he refers to Garuda (among other things) by saying "your greatness is established by ascending the victorious banner of the enemy of the demons (that is the banner of Lord Vishnu)..." Yamuna had said that Garuda symbolizes the Vedas. Says Desika in Sloka (2) of Sri Garuda Panchasat: "May that Mantra of Garuda in which Garuda (embodying the Veda) manifests himself within and without along with his import (ie., Lord Vishnu) protect us..." In sloka (3) he says that the Vedas proclaim that the eye of Garuda is the Gayatri-sama, his name the Yajurmantras, his limbs are the metres etc. Yamuna had said that Garuda fans the Lord. Says Desika in Sloka 14 (ibid) that the wind produced by the flapping of the wings was capable of throwing the stars around like cubes of ice and divide the ocean into two halves (Sloka 33) so as to enable Garuda to dive into the nether world. Yamuna has described Garuda as the friend and banner. Says Desika (Ibid, Sloka 46) that Garuda is Lord Vishnu's speedy canopy, the befitting fan, the victorious flag, the friend who decimates enemies and an indispensable servant. While Yamuna says that while Garuda was moving fast, the Lord nudges him with the feet to make him move faster still, Desika puts it differently. Says Desika (Sloka 47, Ibid) "May the magnanimous Lord of Birds, who went ahead of the mind of Lord Vishnu, who was worried at the thought of the elephant in the grip of the crocodile, destroy our predicament of falling into hell...."
+</details>
 </details>
 
 
@@ -649,6 +899,26 @@ What Yamuna has succinctly put in one sloka has been elaborated by Desika into s
 तथा **ऽनुजानन्तम्** उदार-वीक्षणैः +++(अनुचरन् कदा प्रहर्षयिष्यामि?)+++॥ ४२ ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>शठकोपः (En)</summary>
+
+त्वदीय भुक्तोज्झित शेषभोजिना  
+त्वया निसृष्टात्मभरेण यद्यथा।  
+प्रियेण सेनापतिना न्यवेदि तत्  
+तथाऽनुजानन्तमुदारवीक्षणैः॥४२॥  
+
+tvadIya bhuktojjhita sesha bhojinaa
+
+tvayaa nisrushTa aatma bhareNa yadyaTaa ।  
+
+priyeNa senApatinA nyavedi tat
+
+taTaa anu jaanantam udaara veekshaNai: ॥  
+
+Swamy Adidevananda’s translation: Who approves with noble glance whatever communication is brought to You by your beloved chief of hosts (Vishvaksenar), who partakes of the remnants of Your food, and on whom has been bestowed the charge (of Your sovereignty).
+</details>
+
 <details><summary>MS Rajajee (En)</summary>
 
 63 (O Lord) Your Commander-in-chief, Vishvaksena, who eats the left overs,  
@@ -663,6 +933,7 @@ Vishvaksena is the commander-in-chief of the army. He is delegated with authorit
 
 Vishvaksena is referred to as one who eats what is left by the Lord. What is the significance? Any devotee more so a Nityasuri will only eat whatever is the residue, after the food (naivedya) is offered to the Lord. Since among the Nityasuris, he enjoys a special position with the Lord, being "priyena", this point of "seshabhojana" is emphasised. Vishvaksena eats what is left by 6 the Lord and exercises the power given by the Lord (tvaya nisrishta atmabharena).
 
+</details>
 </details>
 
 
@@ -694,6 +965,28 @@ Vishvaksena is referred to as one who eats what is left by the Lord. What is the
 **निषेव्यमाणं** सचिवैर् यथोचितम् +++(अनुचरन् कदा प्रहर्षयिष्यामि?)+++॥ ४३ ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>शठकोपः (En)</summary>
+
+SlOkam 43 brings out the supreme qualities of other nityasooris and mukta Atmaas in their pure state devoid of egoism and material infatuations etc. and thereby glorifying the Lord as His unique attributes. This slOkam also highlights the reality of the jeeva as a sesha to the Lord, who is the seshi and the enjoyment of the jeeva in complete service of the Lord in saamipya (being aware or being near to Lord NaarayaNa).
+
+[[P40]] हताखिल क्लेशमलैः स्वभावतः  
+त्वदानुकूलयैकरसैस्तवोचितैः।  
+गृहीततत्तत्परिचार साधनैः  
+निषेव्यमाणं सचिवैर्यथोचितम्॥४३॥  
+
+hata akhila kleshamalai: svabhaavata:
+
+tvad aanukUlya ekarasai: tavochitai: ।  
+
+gruhIta tat tat paricaara saadhanai:
+
+nishevyamaaNam sacivai: yathochitam ॥  
+
+Swamy Adidevananda’s translation: Who is served by the eternal ones suited to You on account of their being possessing the attributes of omniscience etc, the eternal ones, who are free from all the impurities of afflictions (such as nescience, egoism etc.), whose sole delight consists in being spontaneously devoted to Your service, and who constantly wait upon You with appropriate service.
+</details>
+
 <details><summary>MS Rajajee (En)</summary>
 
 You are attended on by a host of Nityasuris, who by their nature are untainted by afflictions and blemishes, and who by their singular devotion are fully equipped to serve you in the most appropriate manner and are best suited to attend on you (when will I be able to serve you and be blessed?).
@@ -704,6 +997,7 @@ The Nityasuris do not have (have lost) "klesha" and "malaih", that is sorrows an
 
 These nityasuris are singularly (ekarasaih) devoted to serving the Lord (tvat anukulya). They are fully equipped for serving 65 the Lord (tattat parichara sadhanah). "Equipped" here should be interpreted to mean that they have the fan, the whisk etc., for offering service to the Lord.
 
+</details>
 </details>
 
 
@@ -734,11 +1028,34 @@ These nityasuris are singularly (ekarasaih) devoted to serving the Lord (tvat an
 **प्रहर्षयन्तं** महिषीं महा-भुजम् +++(अनुचरन् कदा प्रहर्षयिष्यामि?)+++॥ ४४ ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>शठकोपः (En)</summary>
+
+In slOkam 44, Sri YaamunA gives us a glimpse of the unique and incomparable relationship between the Dhivya Dampathis.
+
+अपूर्व नानारसभाव निर्भर-  
+प्रबद्धया मुग्ध विदग्धलीलया।  
+क्षणाणुवत् क्षिप्तपरादिकालया  
+प्रहर्षयन्तं महिषीं महाभुजम्॥४४॥  
+
+apoorva naanaarasa bhaava nirbhara-
+
+prabhaddayaa mugdha vidagdha leelayaa ।  
+
+kshaNaaNuvat kshipta paraadikaalayaa
+
+praharshayantam mahisShIm mahA bhujam ।  
+
+Swamy Adidevananda’s translation: Who, of long arms, exhilarates Your queen (SrI MahA LakshmI) with lovely and skillful sports which consists of diverse new sentiments and emotions, and which make time measured as eons (yugas and yugas) and so forth appear as a fraction of second.
+</details>
+
 <details><summary>MS Rajajee (En)</summary>
 
 You, who are of long arms, exhilarate Sri with lovely and skilful sport, which consists of diverse and new sentiments and emotions as to make aeons of time pass quickly, like brief moments.
 
 In slokas 37, 38 and part of 39, the reference was to Sri alone. In this sloka, Alavandar is hymning the Lord sporting with Sri. In a sense, this sloka is complementary to sloka (38). In sloka (38), it was mentioned that the Lord enjoys the bliss of perpetual communion with Sri and that Sri surprises the Lord with her ever fresh attributes. In this sloka, the reference is to the "leela" (plays) of the Lord. They are fresh and many ("apoorva" and "nana"). They are to make the Queen ("mahishim") the goddess, in this case, happy. What is the duration of these "leelas"? Two words are used "para" and "adi". The word "para" refers to the lifetime of Brahma while the word "Adi" refers to the lifetime of crores of Brahmas. Though the "leelas" may be for an eternally long time, it appears as if it was for a fraction of a second ("kshana anuvat").
+</details>
 </details>
 
 
@@ -767,6 +1084,26 @@ In slokas 37, 38 and part of 39, the reference was to Sri alone. In this sloka, 
 समर्थम् आपत्-सखम् अर्थि-कल्पकम् +++(अनुचरन् कदा प्रहर्षयिष्यामि?)+++॥ ४५ ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>शठकोपः (En)</summary>
+
+[[P41]] अचिन्त्य दिव्याद्भुत नित्य यौवन-  
+स्वभावलावण्य मयामृतोदधिम्।  
+श्रियः श्रियं भक्त जनैक जीवितमं  
+समर्थमापत्सखंमर्थिकल्पकम्॥४५॥  
+
+achintya divyaadhbhuta nitya yauvana-
+
+svabhaava laavaNya maya amrutodadhim ।  
+
+sriya: sriyam bhakta janaika jIvitam
+
+samarTaM aapat sakham arthikalpakam ।  
+
+Meaning according to Sri V. Madhavakkannan: Incomprehensible, unperceivable, transcendental, most wonderful, eternal, naturally ever Youthful, blue hued nectarine form of Divine Bodied Lord- the One who is the SrI of SrI Mahalakshmi (wealth of Sri Mahalakshmi); who is the very life breadth of His dearest devotes; Most Omniscient, Omnipotent, full of power; Shakthimaan; Sarva Shakthan; who helps (us) in danger (friend in need); who grants everything whatever asked for by His devotees like the kalpaka vruksham.
+</details>
+
 <details><summary>MS Rajajee (En)</summary>
 
 (You) who are the nectar ocean of natural beauty, who have perpetual (eternal) youth, beyond all comprehension, You who are the fortune of the goddess of Fortune herself, are the sustaining force of the devotees, are the great helper in adversity and are a veritable wish-yielding tree to the supplicants (when will I be able to serve you and be blessed?).
@@ -782,6 +1119,7 @@ The Lord is the sustaining force for the devotees ("bhaktajana ekajivitam"), the
 The Lord is the fortune of the goddess of Fortune ("shriyah shriyam"). The goddess gives refuge to all the supplicants. The Lord gives refuge to Sri Herself. It may be recalled that in sloka 12, Yamuna had written "kah Srih sriyah - who else but you (is the source of prosperity even for Sri) the resting place for Lakshmi". It may be mentioned that in Sloka (11) of Mukunda Mala, Kulasekhara Alwar says ".......How can your enemies touch you, your enemies being the sins that you have accumulated, when your master is Sridhara, the husband of goddess Sri...." Parasara Bhattar has expressed identically "Shriyah Shri Rangesayah".
 
 While describing the Lord, in line 4, the word "samartham" (capable) occurs in isolation. What is he capable of? The answer is what is the Lord not capable of? The Lord is capable of making the common devotees experience what Nitya Suris are experiencing.
+</details>
 </details>
 
 

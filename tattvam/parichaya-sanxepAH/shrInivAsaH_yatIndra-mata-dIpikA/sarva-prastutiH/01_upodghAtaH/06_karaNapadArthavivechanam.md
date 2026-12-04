@@ -13,6 +13,8 @@ title = "०६ करणपदार्थविवेचनम्"
 तेन प्रमा-करणम् **प्रमाणम्** इति सिद्धम् ।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>अण्णङ्गराचार्यः</summary>
 
 **अनधिगते**ति । अज्ञातार्थज्ञानजनकप्रमाण-प्रमाकरणमित्यर्थः ।  
@@ -30,24 +32,37 @@ title = "०६ करणपदार्थविवेचनम्"
 
 </details>
 
-
 <details><summary>आदिदेवानन्दः (En)</summary>
 
 10. The instrument (karana) is that which is the best cause (for the production of prama). 34 The best cause is that which is most important. It is said that (instrument) is 'most important' by which knowledge arises without delay. Hence it is established pramāṇa is the cause of valid knowledge. 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+10. An instrument (*karaṇa*) is the most efficacious means. “Most efficacious” means a means possessing a special excellence. That whose presence gives rise to cognition without delay is called “especially efficacious.” Therefore it is established that a *pramāṇa* is the instrument of *pramā*.
+</details>
 
 <details><summary>मूलम्</summary>
 
 १०. साधकतमं करणम् । अतिशयितं साधकं साधकतमम् । यस्मिन् सति अविलम्बेन ज्ञानमुत्पद्यते तत् “अतिशयितम्” इत्युच्यते । तेन प्रमाकरणम् प्रमाणमिति सिद्धम् ।
 </details>
 
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+10. Whatever is the most effective means for producing *pramā* is the instrument. “Most efficacious” means the most principal means. That whose presence causes cognition to arise without delay is called an especially efficacious cause. Hence it is established that *pramāṇa* is what produces *pramā*.
+</details>
+
+</details>
+
 ## धर्मराजाध्वरीन्द्रकृत-प्रमालक्षणखण्डनम्
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अनधिगतार्थ–गन्तृ **प्रमाणम्** इत्यादिकं तु  
 तत्-तद्-वादिभिर् एव निरस्तत्वाद् अनादरणीयम् ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
@@ -83,13 +98,24 @@ title = "०६ करणपदार्थविवेचनम्"
 The definition of pramāņa as one which makes known what is not al- ready known and the like are unacceptable inasmuch as they have been refuted by their own propounders.35
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+Definitions proposed by others, such as “that which makes known a previously unknown object,” and similar formulations, need not be accepted, since they have already been refuted by the respective disputants themselves.
+</details>
 
 <details><summary>मूलम्</summary>
 
 अनधिगतार्थ–गन्तृ प्रमाणमित्यादिकं तु तत्तद्वादिभिरेव निरस्तत्वादनादरणीयम् ।
 </details>
 
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+Other definitions of *pramāṇa*, such as “that which makes known something not previously known,” are not worthy of acceptance, because they have already been rejected by the various schools that propose them.
+</details>
+
 <details><summary>वासुदेवः</summary>
 
 **निरस्तत्वाद् इति** । मायावादिनाम् इदं लक्षणम् । ' अनधिगतार्थ-गन्तृ ' इत्य् अनेन स्मृतोर् निरासः । तस्या अधिगतार्थ-गन्तृत्वात् । एतच् च रक्षणं नैयायिकैः खण्डितम् । धारावाहिक-बुद्धि-स्थले द्वितीयादि-ज्ञानानाम् अनधिगतार्थ-गन्तृत्वाभावेन तल्-लक्षणस्याव्याप्ति-ग्रस्तत्वात् । न चेदानीं घट इत्यादि-प्रतीत्या नीरूपस्यापि कालस्य षड्-इन्द्रिय-वेद्यत्वाभ्युपगमेन द्वितीयादि-ज्ञानानां पूर्व-पूर्व-ज्ञानाविषय-तत्त्-तत्-क्षणाविशेष-विषयत्वेन न तत्राव्याप्तिर् इति वाच्यम् । इदानीं घट इत्यादौ घटादेर् एवेन्द्रिय-वेद्यत्वात् । कालस्य तत्त्वाभ्युपगमे तु 'आकाशे बलाकाः' इत्यादि-प्रतीत्या ऽऽकाशस्यापि चाक्षुष-प्रत्यक्ष-विषयतापत्तेः । न चेष्टापत्तिः । मायावादि-मत आकाशस्याचाक्षुषत्वात् । रामानुज-मते धारावाहिक-ज्ञानस्यैकत्वम् आकाशस्य प्रत्यक्ष-विषयत्वं चास्तीत्य् अन्यद् एतत् । 
+</details>
+
 </details>

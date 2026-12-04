@@ -3,9 +3,13 @@ title = "०१ स्व-रूपम्"
 
 +++
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वासुदेवः</summary>
 
 अथ नवमो ऽवतारः । 
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -16,6 +20,8 @@ title = "०१ स्व-रूपम्"
 सर्वाधारत्वं सर्व-कार्योत्पादकत्वं  
 सर्व-शब्द-वाच्यत्वं, स्व-स्व-ज्ञानेतर-समस्त-द्रव्य-शरीरत्वम् इत्य्-आदीनीश्वर-लक्षणानि ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>अण्णरङ्गाचार्यः</summary>
 
@@ -57,6 +63,10 @@ title = "०१ स्व-रूपम्"
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+1. Now Īśvara is explained. His distinguishing characteristics include being the Lord of all, being the ultimate *śeṣin* to whom all else belongs, being the object worshipped through all prescribed actions, granting every fruit, being the support of all, producing all effects, and having as His body every substance other than Himself and His own knowledge. 2. This Īśvara, qualified by conscious and non-conscious entities in their subtle condition, is the material cause (*upādāna-kāraṇa*) of the universe.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -64,7 +74,14 @@ title = "०१ स्व-रूपम्"
 सर्वेश्वरत्वं सर्वशेषित्वं सर्वकर्माराध्यत्वं सर्वफलप्रदत्वं सर्वाधारत्वं सर्वकार्योत्पादकत्वं सर्वशब्दवाच्यत्वं स्वस्वज्ञानेतरसमस्तद्रव्यशरीरत्वमित्यादीनि ईश्वरलक्षणानि ।
 </details>
 
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+1. We now describe the nature of Īśvara. His characteristics include being Lord of all, being the supreme *śeṣin* of all, being worshipped by all prescribed actions, granting every fruit, being the basis of all things, being the cause of all effects, and possessing as His body all substances other than Himself and His knowledge. 2. Īśvara, together with conscious and non-conscious entities in their subtle state,
+</details>
+
 <details><summary>वासुदेवः</summary>
 
 **स्वज्ञानेति** । स्वज्ञानात् स्वस्माच् चेतरद् यत् समस्तं द्रव्यं तच्-शरीरकत्वम् इत्य् अर्थः । ज्ञानस्य द्रव्यत्वे ऽपि शरीरत्वाभावात् स्वज्ञानपदम् उपात्तम् । अत एवेश्वर-तज्-ज्ञान-व्यतीरिक्तं द्रव्यं शरीरम् इति शरीरलक्षणम् उक्तं न्यायसिद्धाञ्जने । **इत्यादीनीति** । आदिपदेन व्यापकत्वे सति चेतनत्वं सत्य-सङ्कल्पत्वं च ग्राह्यम् । 
+</details>
+
 </details>

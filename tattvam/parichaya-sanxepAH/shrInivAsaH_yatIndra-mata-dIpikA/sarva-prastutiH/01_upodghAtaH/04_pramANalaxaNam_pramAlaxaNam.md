@@ -2,6 +2,7 @@
 title = "०४ प्रमाणलक्षणम्, प्रमालक्षणम्"
 
 +++
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ७. एवम् उद्दिष्टानाम् उद्देश-क्रमेण लक्षण-परीक्षे क्रियेते ।  
@@ -18,6 +19,8 @@ title = "०४ प्रमाणलक्षणम्, प्रमालक�
 अत उक्तम् “यथावस्थितम्” इति ।  
 “यथावस्थित” इति पदेन संशयान्यथा-ज्ञान--विपरीत-ज्ञान--व्यावृत्तिः ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>अण्णङ्गराचार्यः</summary>
 
@@ -53,7 +56,6 @@ title = "०४ प्रमाणलक्षणम्, प्रमालक�
 भा० प्र० - प्रमा का लक्षण – सामान्यतः ज्ञान को दो भागों में विभक्त किया जा सकता है - प्रमा एवं अप्रमा। इस प्रमा को लक्षित करते हुए कहा गया है - 'यथा- वस्थितव्यवहारानुगुणं ज्ञानम् ।' किसी भी वस्तु को दो प्रकार से जाना जा सकता है, जो वस्तु जैसी है उसको ठीक-ठीक उसी प्रकार से जानना तथा उसको उस प्रकार का न जानकर उससे भिन्न प्रकार का अथवा भिन्न रूप से जानना । ग्रन्थकार का अभिप्राय यह है कि यदि ज्ञानमात्र को प्रमा माना जाय तो भ्रम भी एक प्रकार का ज्ञान ही है । अत एव वह भी प्रमा कहलाने लग जायेगा । यदि व्यवहार के अनुकूल ज्ञान को प्रमा कहा जाय तो भी जो व्यक्ति चाकचिक्य आदि दोषों के कारण सीपी को रजत समझ लेता है, वह उसे उठाने का व्यवहार भी करता है, अत एव वह ज्ञान भी व्यवहारानुगुण ज्ञान हुआ । फलतः भ्रमस्थल में ही पुनः प्रमा की अतिव्याप्ति होगी । इस अतिव्याप्ति को दूर करने के लिए कहा गया यथावस्थित व्यवहारानुकूल ज्ञान को प्रमा कहते हैं । सीपी रजत नहीं है। सीपी को सीपी समझकर व्यवहार करना ही यथा- वस्थित व्यवहारानुकूल ज्ञान कहलायेगा और इस प्रकार का ज्ञान ही प्रमा कहलाता है । संशयज्ञान, अन्यथाज्ञान तथा विपरीतज्ञान भी यथावस्थित व्यवहारानुकूल ज्ञान नहीं है । अतएव इनमें भी अब प्रमा की अतिव्याप्ति नहीं हो सकती है ।
 </details>
 
-
 <details><summary>आदिदेवानन्दः (En)</summary>
 
 7. Now the definition and examination of the categories will be attempted in the order in which they have been enumerated above. Of these, the instrument of valid knowledge is pramāna. What is defined (here) is pramāna. The definition is that it (pramāna) has the quality of causing pramā (valid knowledge). Prama is that knowledge which is adapted to practical interests of life as they really are. 31 What is defined (here) is pramā. The definition is that it (pramā) has the quality of knowledge adapted to practical interests of life as they really are. If it be said 'Pramā is knowledge', there would be over-pervasion in the (erroneous) cognition of a nacre in the form, 'this is silver'; hence it is said 'adapted to practical interests of life'. Even then there would be over-pervasion as one may have the percep- tion (of a nacre) in the form, 'this is silver' in a state of delusion; hence it is said 'as they really are'. By the expression ‘as they really are', sarśaya (doubt ), anya- thājñāna (wrong knowledge) and viparītajñāna (con- trary knowledge) are excluded. 
@@ -67,9 +69,21 @@ Of those, Pramāņa or Means of knowledge is the producer (or maker or giver) of
 By this expression, samsaya, anyathā-jñāna and viparīta-jñāna are avoided (which would) otherwise vitiate the definition.
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+7. Having thus enumerated these entities, their definitions and examinations will now be undertaken in the same order. A *pramāṇa* is the instrument of valid cognition (*pramā*). *Pramāṇa* is the definiendum; the property of being the instrument of *pramā* is its definition. *Pramā* is cognition that accords with the object as it actually exists and is consonant with successful practical usage. *Pramā* is the definiendum; its definition is the property of being cognition that accords with the object as it actually exists and with practical usage... ...the property of being such cognition. If one were simply to say, “cognition is *pramā*,” the definition would over-extend to the cognition “this is silver” when one sees mother-of-pearl. Therefore the qualifier “consonant with practical usage” is stated. Even then, over-extension would remain, because during an error one may still proceed with the usage “this is silver.” Therefore “as the object actually exists” is added. By the expression “as it actually exists,” doubt, cognition of an attribute otherwise than it is, and contrary cognition are excluded.
+</details>
+
 <details><summary>मूलम्</summary>
 
 ७. एवमुद्दिष्टानामुद्देशक्रमेण लक्षणपरीक्षे क्रियेते । तत्र प्रमाकरणं प्रमाणम् । प्रमाणं लक्ष्यम् । प्रमाकरणत्वं लक्षणम् । यथावस्थितव्यवहारानुगुणज्ञानम् प्रमा । प्रमा लक्ष्यम् । यथावस्थितव्यवहारानुगुणज्ञानत्वं लक्षणम् । “ज्ञानं प्रमा” इत्युक्ते शुक्तिकायाम् “इदं रजतम्” इति ज्ञाने अतिव्याप्तिः; अत उक्तम् “व्यवहारानुगुणम्” इति । एवमपि तत्रैवातिव्याप्तिः; भ्रान्तिदशायामपि “इदं रजतम्” इति व्यवह्रियमाणत्वात् । अत उक्तम् “यथावस्थितम्” इति । “यथावस्थित” इति पदेन संशयान्यथा-ज्ञानविपरीतज्ञानव्यावृत्तिः ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+7. The enumeration of entities has been given above. We shall now state their definitions and examine them in the same order. A *pramāṇa* is that which serves as the means to a true cognition. This is the definition of *pramāṇa*. The property of producing *pramā* is its defining property. A cognition that corresponds to an object exactly as it exists and that accords with practical activity is *pramā*. The defining characteristic of *pramā* is... This is the definition of *pramāṇa*. Here, the defining property of *pramāṇa* is its capacity to produce *pramā*. *Pramā* is cognition that represents an object as it truly exists and that is suitable for practical dealings. Here *pramā* is the thing to be defined. Its definition is the property of being cognition that is both “as the thing actually exists” and “consonant with practical usage.” If the definition were merely “cognition is *pramā*,” it would wrongly include the cognition “this is silver” that arises in regard to mother-of-pearl. Hence the qualifier “consonant with practical usage” is employed. Yet even then over-extension might occur, because even during error one may act with the thought “this is silver.” Therefore the additional qualifier “as it actually exists” is stated. The expression “as it actually exists” excludes doubt, *anyathā-jñāna*, and contrary cognition.
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -84,6 +98,8 @@ By this expression, samsaya, anyathā-jñāna and viparīta-jñāna are avoided 
 **विपरीत-ज्ञानं** नाम धर्मि-विपर्यासः -  
 यथा वस्तुनो वस्त्व्-अन्तर-ज्ञानम् ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>अण्णङ्गराचार्यः</summary>
 
@@ -116,7 +132,6 @@ By this expression, samsaya, anyathā-jñāna and viparīta-jñāna are avoided 
 विपरीत ज्ञान - उसे कहते हैं, जहाँ पर किसी वस्तु को दूसरी वस्तु समझ लिया जाता है । अश्व को महिष समझ लेना विपरीतज्ञान है । जीव को ही ब्रह्म समझ लेना विपरीतज्ञान है ।
 </details>
 
-
 <details><summary>आदिदेवानन्दः (En)</summary>
 
 8. Samśaya is the recollection of several mutually contradictory attributes when a thing is apprehended; for instance, the (dubitative) cognition in respect of a tall object, 'Is this a stump or man?". 
@@ -135,13 +150,24 @@ Anyathā-jśāna or Wrong Apprehension is the mistaken apperception of one attri
 Viparita-jñāna or Reversed Apprehension is the mistaken apperception of one thing itself for another. (For example the mistaking of the post itself for the person). (This is dharmi- viparyāsa). 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+8. Doubt (*saṃśaya*) is the recollection of several mutually opposed attributes when a qualified subject is apprehended. For example, concerning something characterized by uprightness, the cognition “Is this a post or a man?” Cognition otherwise (*anyathā-jñāna*) is the inversion or misapprehension of an attribute; for example, with respect to the self, whose agency is manifest... ...when agency shines forth in the self, to establish through bad reasoning that this agency is an error is an example of cognition otherwise. Contrary cognition (*viparīta-jñāna*) is inversion regarding the substantive itself - for example, cognition of one object as another object.
+</details>
 
 <details><summary>मूलम्</summary>
 
 ८. धर्मिग्रहणे मिथो विरुद्धानेकविशेष स्मरणम् संशयः । यथा ऊर्ध्वताविशिष्टे “स्थाणुर्वा पुरुषो वा” इति ज्ञानम् । अन्यथाज्ञानं नाम धर्मविपर्यासः । यथा कर्तृत्वेन भासमाने आत्मनि कुयुक्तिभिः कर्तृत्वस्य भ्रान्तत्वोपपादनम् । विपरीत-ज्ञानं नाम धर्मिविपर्यासः । यथा वस्तुनो वस्त्वन्तरज्ञानम् ।
 </details>
 
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+8. When an object is apprehended, the recollection of several mutually contradictory attributes in connection with it is doubt. The cognition concerning an upright object, “Is this a post or a man?” is an example... ...This is the illustration: “Is it a post or a man?” Instead of apprehending the actual attribute or qualifier, apprehending a different attribute or qualifier is *anyathā-jñāna*. Thus, although the agency of the self is manifest, the attempt to establish by bad arguments that such agency is merely an error is an example of it. *Viparīta-jñāna* means wrongly apprehending one substantive object as another object. It is an inversion concerning the substantive itself.
+</details>
+
 <details><summary>वासुदेवः</summary>
 
 **धर्म-विपर्यास इति** । पीतः शङ्ख इतिवत् । **कर्तृत्वेन भासमान इति** । स्वर्गापवर्ग-साधनानुष्ठान-विधान-शास्त्राणाम् अर्थवत्त्वाय कर्तैवा ऽऽत्मेति मन्तव्यम् । प्रकृतेः कर्तृत्वे मोक्ष-साधनभूत-समाध्य्-अभावश् च स्यात् । प्रकृतेर् अन्यो ऽस्मीति समाधौ प्रकृतेः कर्तृत्वायोगात् । तच् च कर्तृत्वं नैमित्तिकम् इति गीता-भाष्य उक्तम् । तथा च भाष्यम् -- 'आत्मनः स्वतः परिशुद्ध-स्वभावस्य पूर्व-पूर्व-कर्म-मूल-सङ्ग-निमित्तं विविध-कर्मसु कर्तृत्वम् ' ( गी० १४ । १९ ) इति । **धर्मिविपर्यास इति** । यथा शुक्ताविदं रजतम् इत्य् अत्र । 
+</details>
+
 </details>

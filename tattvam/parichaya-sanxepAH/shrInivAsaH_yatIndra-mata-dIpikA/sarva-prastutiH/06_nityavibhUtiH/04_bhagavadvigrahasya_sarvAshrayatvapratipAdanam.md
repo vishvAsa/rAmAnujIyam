@@ -27,6 +27,8 @@ title = "०४ भगवद्विग्रहस्य सर्वाश्
 इति सङ्गृह्योक्तम् पद्यम् अनुसन्धेयम् ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>अण्णङ्गराचार्यः</summary>
 
 पूर्वाचार्याणां सङ्ग्रहश्लोकमत्र विषये समुद्धरति **'चेत'** इति । चक्रति - चक्रवदाचरति । मनश्चक्ररूपेण वर्तते भगवतीत्यर्थः । चेतना - ज्ञानम् । अमतिः - अज्ञानम्, तत्संवृति - असिकोशः । मालिका -- स्वगुणैः शब्दादितन्मात्रैः सहितानि भूतानि वनमाला । शार्ङ्गायते - शार्ङ्गवदाचरति । तामसाहङ्काराभिमानि भगवतः श्रीशार्ङ्गं धनुरित्यर्थः । स्वानि - इन्द्रियाणि । महान्त - महत्त्वम् । शिष्टं स्पष्टम् । अयं श्लोकः श्रीमद्वेदान्ताचार्यकुमाराणां श्रीवरदार्याणाम् ।
@@ -130,6 +132,10 @@ title = "०४ भगवद्विग्रहस्य सर्वाश्
 विष्णुपुराण के इसी अर्थं का अनुवाद आचार्यों ने 'चेतश्चक्रति' इत्यादि श्लोक में किया है । 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+10. The Lord's non-material divine auspicious form is the support of all the correspondences described in the chapter on weapons and ornaments. Thus: the individual self (*puruṣa*) has the form of the Kaustubha jewel; *prakṛti* has the form of the Śrīvatsa mark; *mahat* has the form of the mace; sāttvika *ahaṃkāra* has the form of the conch; tāmasa *ahaṃkāra* has the form of the Śārṅga bow; knowledge has the form of the sword; ignorance has the form of its sheath; the mind has the form of the discus; the organs of action and knowledge have the form of arrows; and the subtle and gross elements have the form of the forest garland. The following summarizing verse is to be contemplated: > “The discus is the mind; the sword is knowledge; its sheath is the covering of that knowledge. The elements, with their qualities, become the garland. The twofold *ahaṃkāra* is represented by the conch and Śārṅga. The ten senses are the arrows; the individual self is the Kaustubha jewel; *prakṛti* is Śrīvatsa; and the wise say that the mace is *mahat*.” **[Editorial reconstruction: the Sanskrit verse is heavily corrupted in the transcript; translation follows the Kannada exposition immediately below it.]** 11.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -142,6 +148,11 @@ title = "०४ भगवद्विग्रहस्य सर्वाश्
 
 इति सङ्गृह्योक्तम् पद्यमनुसन्धेयम् ।
 
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+10. The Lord's non-material divine auspicious body is the support for all the symbolic correspondences taught in the chapter on divine weapons and ornaments. The individual self is represented by the Kaustubha jewel. *Prakṛti* is represented by the Śrīvatsa mark. Tāmasa *ahaṃkāra* is represented by the Śārṅga bow. Knowledge is the sword, ignorance its sheath, the mind the discus, the motor and cognitive senses the arrows, and the subtle and gross elements the forest garland. The following verse collecting these teachings should be contemplated: O Lord, the learned identify Your discus with the mind, the sword with knowledge, its sheath with ignorance, Your forest garland with the elements, the two forms of *ahaṃkāra* with the conch and the Śārṅga bow, Your arrows with the ten senses, the Kaustubha jewel with the individual self, the Śrīvatsa mark with *prakṛti*, and Your mace with *mahat*.
 </details>
 
 <details><summary>वासुदेवः</summary>
@@ -166,6 +177,8 @@ title = "०४ भगवद्विग्रहस्य सर्वाश्
 इत्यादि ।
 </details>
 
+</details>
+
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -186,6 +199,8 @@ title = "०४ भगवद्विग्रहस्य सर्वाश्
 तद्-उपरि वाचः परम् (महद्) अद्भूतम् ।  
 एवं नित्य-विभूतिः (सङ्ग्रहेण) निरूपिता ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>अण्णङ्गराचार्यः</summary>
 
@@ -282,15 +297,26 @@ title = "०४ भगवद्विग्रहस्य सर्वाश्
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+This eternal realm is spoken of in four ways as Ānoda, Pramoda, Saṃmoda, and Vaikuṇṭha, and it is infinite. It is also denoted by expressions such as “the three-quarters realm” (*tripād-vibhūti*), Supreme Abode (*parama-pada*), Supreme Space (*parama-vyoman*), Supreme Ether (*paramākāśa*), Immortal Realm (*amṛta*), Heaven (*nāka*), the non-material world, the realm of bliss, Vaikuṇṭha, Ayodhyā, and others. Within this realm is the city called Vaikuṇṭha, furnished with twelve enclosing regions and surrounded by innumerable towers and ramparts. There is the divine residence named Ānanda. Within it is an assembly hall called the Great Jeweled Pavilion (*mahā-maṇi-maṇḍapa*), constructed with many thousands of jeweled pillars. There is Ananta, resplendent with the brilliance of the jewels on his thousand hoods. Upon him is a divine throne constituted by *dharma* and the other principles. Upon that is an eight-petalled lotus, attended by Vimalā and other maidens holding fly-whisks... Upon that lotus is the one who is the abode of supreme knowledge; above him is the Supreme Wonder beyond the reach of speech. **[Editorial reconstruction: the OCR of this brief hierarchical description is uncertain; translation follows the Kannada commentary without expanding beyond it.]** Thus the eternal realm has been explained.
+</details>
 
 <details><summary>मूलम्</summary>
 
 ११. सा विभूतिर् आमोदप्रमोदसम्मोदवैकुण्ठाख्यरूपेण चतुर्विधा पुनरनन्ता त्रिपा-द्विभूतिपरमपदपरमव्योमपरमाकाशामृतनाकाप्राकृतलोकानन्दलोकवैकुण्ठायोध्यादि-शब्दवाच्या च । एतस्यां विभूतौ द्वादशावरणोपेतम् अनेकगोपुरप्राकारैरावृतं वैकुण्ठं नाम नगरम् । तत्र आनन्दनामको दिव्यालयः । तदन्तो रत्नमयानेक-स्तम्भसहस्रैर्विरचिता महामणिमण्डपाख्या सभा । तस्यां सहस्रफणामणितेजो- विराजितोऽनन्तः । तस्मिन् धर्मादिमयदिव्यसिंहासनम्। तदुपरि चामरहस्ताभि- र्विमलादिभिः सेवितम् अष्टदलात्मकं पद्मम् । तदुपरि प्रकृष्टविज्ञानधामा शेषः । तदुपरि वाचः परमद्भूतम् । एवं नित्यविभूतिः निरूपिता ।
 </details>
 
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+11. The eternal realm is described as fourfold - Ānoda, Pramoda, Saṃmoda, and Vaikuṇṭha - and is nevertheless infinite. It is known by many names, including *tripād-vibhūti*, *paramapada*, *paramavyoman*, *paramākāśa*, *amṛta*, *nāka*, the non-material world, the world of bliss, Vaikuṇṭha, and Ayodhyā. In this eternal realm stands the city called Vaikuṇṭha. It possesses twelve surrounding enclosures and is encircled by innumerable towers and defensive walls. Within it is a divine abode called Ānanda. Inside that is the assembly hall known as the Great Jeweled Pavilion, constructed from countless thousands of jeweled pillars. There resides Ananta, shining with the radiance of the jewels upon his thousand hoods. Upon him rests a divine throne composed of *dharma* and other principles. Above it is an eight-petalled lotus attended by Vimalā and others bearing fly-whisks. Upon the throne is the eight-petalled lotus attended by Vimalā and the others. Above it is the one who is the treasury of exalted knowledge, and beyond is the Supreme Wonder that exceeds the power of speech to describe. **[Editorial reconstruction: the transmitted OCR appears to repeat or corrupt the word referring to Śeṣa/Ananta.]** Thus the explanation of *nitya-vibhūti* is complete.
+</details>
+
 <details><summary>वासुदेवः</summary>
 
 **विमलादिभिर् इति** । विमलादयश् च नित्यपारिषद्या इत्य् आहुः ।
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -299,21 +325,34 @@ title = "०४ भगवद्विग्रहस्य सर्वाश्
 विरचितायां यतीन्द्रमतदीपिकायां नित्यविभूतिनिरूपणम्**
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>शिवप्रसादः (हिं)</summary>
 
 इस प्रकार श्रीवाधूलकुलतिलक श्रीमन्महाचार्य के प्रधान शिष्य श्रीनिवासाचार्य द्वारा प्रणीत यतीन्द्रमतदीपिका नामक शारीरक - परिभाषा का नित्य-विभूति नामक छठा अवतार समाप्त हुआ ।
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+Thus ends the Sixth Avatāra, called “The Exposition of the Eternal Vibhūti,” in the *Yatīndramatadīpikā* composed by Śrīnivāsadāsa, the first servant of the revered Mahācārya, ornament of the Vādhūla lineage.
+</details>
 
 <details><summary>मूलम्</summary>
 
 **इति श्रीवाधूलकुलतिलकश्रीमन्महाचार्यस्य प्रथमदासेन श्रीनिवासदासेन  
 विरचितायां यतीन्द्रमतदीपिकायां नित्यविभूतिनिरूपणम्**
 </details>
- 
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+Thus ends the Sixth Avatāra, called “The Exposition of the Eternal Vibhūti,” in the *Yatīndramatadīpikā* composed by Śrīnivāsadāsa, the first servant of the Mahācārya and ornament of the Vādhūla lineage.
+</details>
+
 <details><summary>वासुदेवः</summary>
 
 इति श्री-यतीन्द्र-मत-दीपिका-प्रकाशे षष्ठो ऽवतारः ॥
+</details>
+
 </details>
 
 

@@ -11,6 +11,8 @@ title = "०८ भक्ति-प्रपत्योर् अद्वा�
 अतस् तयोर् एव मोक्षोपायत्वम् ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>अण्णङ्गराचार्यः</summary>
 
 **'ज्ञानविशेषभूतयो'**रिति । अविच्छिन्नस्मृतिसन्तानरूपस्य भगवद्ध्यानस्य स्नेहपूर्वकत्वाद्भक्तिशब्दितस्य, प्रार्थनागर्भभगवदेकोपायत्वाध्यवसायलक्षणप्रपत्तेश्च ज्ञानविशेषरूपत्वमस्त्येवेति ज्ञेयम् । 'कर्मयोगज्ञानयोगप्रभृतीनां भक्तिद्वारैव साधनत्वम्' इति वाक्यस्यानन्तरं 'तत्तत्पुरुषविवक्षयोपायत्वम्' इति पाठः क्वचित् पुस्तके दृश्यते । तस्यायमर्थः 
@@ -39,10 +41,19 @@ title = "०८ भक्ति-प्रपत्योर् अद्वा�
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+16. Something will now be said about the nature of devotion (*bhakti*) and surrender (*prapatti*), which are special forms of cognition. Īśvara, pleased by *bhakti* and *prapatti*, alone grants liberation. Therefore these two alone have the status of direct means to liberation.
+</details>
 
 <details><summary>मूलम्</summary>
 
 १६. ज्ञानविशेषभूतयोर्भक्तिप्रपत्त्योः स्वरूपं किञ्चिदुच्यते – भक्तिप्रपत्तिभ्याम् प्रसन्न ( भक्तिप्रपत्ती व्याजीकृत्य ) ईश्वर एव मोक्षं ददाति । अतस्तयोरेव मोक्षोपायत्वम् ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+16. We now briefly describe the nature of *bhakti* and *prapatti*, which are special forms of cognition. Īśvara, becoming gracious through *bhakti* and *prapatti*, is Himself the one who grants liberation. Hence only these two possess the status of a direct means to *mokṣa*.
 </details>
 
 <details><summary>वासुदेवः</summary>
@@ -54,12 +65,16 @@ title = "०८ भक्ति-प्रपत्योर् अद्वा�
 अस्यार्थः - 'आत्मनि बुद्धे ज्ञाते सति तज्-ज्ञानम् एव क्षेमं मोक्षं प्रापयति’ इति यद् औडुलोमिनोक्तं, तच् छास्त्रैर् विप्रतिषिद्धम् । शास्त्रेषु हि वाक्यार्थ-ज्ञानोत्तरं ध्यान-विधिर् बोध्यते । 'यावद्-आयुषम्' इति मरण-पर्यन्तं ध्यानानुवृत्तिश् च प्रतिपाद्यते । 'यावन् न विमोक्ष्ये' (छा० ६।१४।२) इति शरीरपातावधिश् च मोक्षस्य क्रियते । 'तयोर्ध्वम् आयन्न् अमृतत्वम् एति' (छां.८।६।६) इति नाडी-विशेष-निष्क्रमणं च मोक्षाङ्गत्वेन कथ्यते । अर्चिरादि-मार्गेण गतिश् च मोक्षात् पूर्वं श्रूयते । दोषान्तरम् आह - “बुद्धे चेद्” इति । **“न दुःखम्” इति** । न हि ज्ञानिनां मूर्धाभिषिक्तो ऽपि क्षुधा-दुःखम् एव तावत् क्षणमात्रं सोढुं प्रभवतीति । 
 </details>
 
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 १७. ( भक्त्य्--अ-पृथक्--सिद्धानां )  
 मोक्षोपायत्वेन उक्तानां  
 कर्म-योग--ज्ञान-योग--प्रभृतीनाम् भक्ति-द्वारैव साधनत्वम् ( तत्-तत्-पुरुष-विवक्षयोपायत्वम् )।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
@@ -72,13 +87,24 @@ title = "०८ भक्ति-प्रपत्योर् अद्वा�
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+17. Karma-yoga, jñāna-yoga, and the other disciplines that are sometimes described as means to liberation serve as means only through their relation to *bhakti*.
+</details>
 
 <details><summary>मूलम्</summary>
 
 १७. ( भक्त्यपृथक्सिद्धानां ) मोक्षोपायत्वेन उक्तानां कर्मयोगज्ञानयोगप्रभृतीनाम् भक्तिद्वारैव साधनत्वम् ( तत्तत्पुरुषविवक्षयोपायत्वम् )।
 </details>
 
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+17. Karma-yoga, jñāna-yoga, and other disciplines that are spoken of as means to liberation are means only inasmuch as they lead to *bhakti*.
+</details>
+
 <details><summary>वासुदेवः</summary>
 
 **भक्तिद्वारैवेति** । तद् उक्तं न्याय-सिद्धाञ्जने - 'भक्तियोगः परम-प्राप्त्युपायभूतः । तद्-अशक्तस्य तद्-भक्ति-योग-सिद्ध्यर्थम् आत्मावलोकनम् अपेक्षितम् । तस्य च ज्ञान-योग-कर्म-योगौ द्वौ पृथग् उपायौ । तत्र ज्ञान-योगः स्वात्मावलोकने ऽन्तरङ्गः । तथा ऽपि प्रथमं स दुष्करः । तद्-अनधिकारिणस् तुल्यफलः कर्मयोग एव कार्यः । तद्-अधिकारिणो ऽपि व्यपदेश्यस्य लोक-संग्रहार्थं कर्मयोग एव कार्यः । अशक्तस्य ज्ञान-योगशक्तिं कर्मयोग एवोत्पादयति । तदा कर्मयोगं परित्यज्य ज्ञान-योगम् अनुतिष्ठतो ऽपि न दोषः' इति ।
+</details>
+
 </details>

@@ -23,6 +23,30 @@ title = "०६-२१ श्रीमन्-नारायण-चरणौ - �
 पादारविन्दम् अरविन्द-विलोचनस्य ॥ ६॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>शठकोपः (En)</summary>
+
+[[P16]] यन्मूर्ध्नि मे श्रुतिशिरस्सु च भाति यस्मिन्  
+अस्मन्मनोरथपथः सकलस्समेति।  
+स्तोष्यामि नः कुलधनं कुलदैवतं तत्  
+पादारविन्दमरविन्दविलोचनस्य॥६॥  
+
+yanmUrdhni me sruti sirassu ca bhaati yasmin
+
+asman manoraTa paTa: sakalas sameti ।  
+
+stoshyAmi na: kuladhanam kuladaivatam tat
+
+pAdAra vindam aravinda vilocanasya ॥  
+
+Anvaya Kramam: Yath mE moordhni Sruthi-Sirsussu cha bhaathi, yasmin asman-manOraTa-paTa: sakala : samEthi na: tath na: kula dhanam, Kula dhaivatham aravindha-vilOchanasya tath Paadha-aravindham sthOshyAmi Swamy Adidevananda’s Translation: I shall offer my hymn of praise to the holy feet of the lotus eyed Lord - the feet, which are the sole object of my concluding philosophy of the Vedas (Upanishads). All the currents of our thoughts converge on Him who forms the treasure and tutelary deity of our lineage.
+
+Commentary:  
+
+Through the last five slOkams, AlavanthAr prostrated before the three great helpers (NaaTa Muni, ParAsarar and NammAzhwAr) for the growth of our sampradhAyam and now begins the eulogy of SarvEswaran. He states that the Lord's lotus feet are his eternal and undiminishing wealth and vows to engage in eulogizing them. He elaborates further the glory of those feet as being on his head, on the head of the Upanishads and as a place where all his desires come to an end. He echoes the Thiruvaaimozhi Paasuram passage of AzhwAr (“adicchiyOmtalai misai NeeaNiyAyi AazhiyankaNNaa Unn kOlappAdham: TVM 10.3.6). ALavandhAr recognizes the Lord’s sacred feet as his SirObhUshaNam as well as for the Upanishads. The usage of Kula dhanam (ayathna siddham and savtha: prAptham) in this slOkam refers to UpAyam for Moksham and Kula dhaivatham (PrApya PrApakam and AasrayaNeeyam) stands in for upEyam. Those Thiruvadis are his Father, Mother, Wife, Children and Wealth (Yasmin asmann-manOraTa PaTas-sakalas-samEthi). Those lotus feet of the Lord as his Sarvasvam. The “praapyathvam, sarvAdhikatthvam, Sarva MangaLaakAram and athidhurlabhathvam” of those lotus feet of the Lord are referred to here. “AravindhalOchanasya” is echoed from “JithanthE PuNDareekAksha” of JithanthE sthOthram (Tann kaal paNintha yenn paal EmpirAn tadamkaNkaL: Thiruviruttham: 42). These eyes of the Lord are nithyasoori bhOgyam.
+</details>
+
 <details><summary>MS Rajajee (En)</summary>
 
 I shall now sing the glory of the lotus feet of the Lord, whose eyes possess the glow of the red lotus. The feet of the Lord will adorn my head and will be the crest of the Vedas, the feet whereunto my surging love converges in its entirety and which constitutes my treasure inherited through successive generations, the feet which are the tutelary deity and ultimate destination of our whole clan.
@@ -34,6 +58,7 @@ What does Sri Yamuna mean by referring to the feet, which are adorning one's hea
 In this context, we may refer to two stanzas, in two other great works. Sri Vedanta Desika writes in Sloka (2) of Sri Bhagavad Dhyana Sopanam:......the lotus like feet of Sri Ranganatha, which bear the unbounded fragrance of the Vedas, which are saluted by the Brahmas, with their heads bent down, which manifested on the golden banks of the Cauvery, filled with swans and which are lovingly fondled by the lotus like hands of Lakshmi and Bhudevi, are reflected in the well of my thoughts..." While Sri Yamuna says that the feet are the crest of the Vedas, Sri Desika says that they bear the unbounded fragrance of the Vedas.
 
 Sri Narayana Bhattathiri in his 'Narayaneeyam' says in Dasaka 100: "O Lord, Thou ocean of mercy, O Krishna, O Lord of Guruvayur! May Thy feet which are the most charming of your limbs to the lordly sages, and to Thy devotees, the feet which are the tender sprouts of the celestial tree which showers on them their desired objects grant me, seated as they always are in my heart, the prosperity of complete bliss supreme, dispelling all my distress". Sri Yamuna calls the Lord "aravinda vilochana". He says that the eyes have the glow of the red lotus. In the 'Narayaneeyam', Bhattathiri describes the eyes as follows: "May Thy pair of eyes, O Lord, be cast on me, who am helpless - those eyes charming with great lustre and of the shape of the wide petals of a red lotus, of very lovely pupils and cooling the world with their charming glances of mercy....." In the Sundara Kanda, Sita is bemoaning her fate. She suffers pangs of agony that she is not able to see Lord Ramachandra while others are able to see Him and have the good fortune to feast their eyes on His eyes, which are like "blossoming petals".
+</details>
 </details>
 
 
@@ -69,6 +94,30 @@ Sri Narayana Bhattathiri in his 'Narayaneeyam' says in Dasaka 100: "O Lord, Thou
 मह्यं नमोऽस्तु कवये निरपत्रपाय ॥ ७॥+++(5)+++
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>शठकोपः (En)</summary>
+
+[[P17]] तत्त्वेन यस्य महिमार्णवशीकराणुः  
+शक्यो न मातुमपि शर्वपितामहाद्यैः।  
+कर्तुं तदीय महिमस्तुतिमुद्यताय मह्यां  
+नमोऽस्तु कवये निरपत्रपाय॥७॥  
+
+tattvena yasya mahimArNava sIkarAaNu:
+
+sakyo na maatumapi Sarvapitaa mahaadyai: ।  
+
+kartum tadIya mahimastutim udyataaya mahyam
+
+namoastu kavaye nirapatrapAya ॥  
+
+Anvaya Kramam: yath mahima arNava Seekara aNu: Sarva pithAmaha aadhyai: api tatthvEna maathum na Sakya: Tadheeya mahima sthuthim karthum udhyathayaa nirapathrapaaya KavayE mahyam nama: asthu . Swamy Adidevananda’s Translation: Fie upon me, the impudent poet! Intent as I am to sing the praise of His ocean-like glory, a single particle of whose spray it is not possible even for Siva, Brhama and the like to measure truly
+
+Commentary:  
+
+In the previous slOkam, Alavanthar declared that he is going to eulogize the Lord’s lotus feet. In this slOkam, he takes a step backward form that effort through recognition of his unfitness to engage in such a daring act that is not attempted even by Mahaans with greater Jn~Anam than him. He remembers that even great ones like Brahma dEvan, Sivan fail in their attempt to capture even an iota of the Vaibhavam of the Lord in their eulogies and chides himself for the foolish endeavor. He says: out of my desire to earn the name of kavi, I dared to compose this eulogy, when I know that the qualifications needed for such an effort is way beyond me. The Lord is anantha kalyANa guNa poorNan. I am a man of meagre intellect and solpa Jn~Anam. He states that his foolishness to be laughed at and every one should salute him (mahyam nama: asthu) in a form of nindhA sthuthi. Like Arjuna in the battlefield (Visrujya Sara: Saapam), ALavandhAr desists from his declared intent to praise the Lord. He is angry over his saahasam and shamelessness to venture into eulogizing the Lord, whose limitless auspicious attributes cannot become easy objects of praise.
+</details>
+
 <details><summary>MS Rajajee (En)</summary>
 
 The greatness of the Lord is like an ocean. Even the greatness of a shower particle of a shower of such an ocean cannot be described by Siva, Brahma and sages like Sanandana. Shamelessly, I am venturing to describe in a stotra, the greatness of Sriman Narayana.
@@ -78,6 +127,7 @@ In the previous sloka, Sri Yamuna had stated that he is going to hymn the feet o
 What does Yamuna mean by saying that even Brahma and Siva cannot adequaely describe even a shower-particle of the greatness of the Lord which is like an ocean? One may refer to the13 Srimad Bhagavad Gita. Arjuna asks Lord Krishna as to who he is? The Lord, after replying that He is the Universe, says (Chapter 7) "veiled by my Maya, I am not manifest to all. This deluded world does not recognise Me as the unborn and immutable". Lord Krishna explains that His powers are greater than those of Vayu and Indra, that His lustre is more brilliant than that of Aditya and Agni and that He is the cause of all and the Lord of all. A doubt may still linger - He may be greater than Agni, Vayu, Aditya and Indra, but how is it that even Siva and Brahma cannot even describe His greatness? A reference to the Gita is again necessary. Arjuna tells the Lord that he agrees that Krishna is great, but will he show him the Universal Form? The Lord shows the Vishvaroopa. Arjuna says (Chapter XI)".......I behold, O Lord, in Your body, all the gods, and all the diverse hosts of beings, Brahma, Siva, who is in the seers, the lustrous snakes. With manifold arms, stomachs, mouths and eyes, I behold Your infinite Form on all sides. I see no end, no middle or the beginning too of You, O Lord of the Universe, O You of Universal Form...." The Supreme Lord therefore encompassed both Brahma, Siva and the learned sages. Obviously, they are in no position to describe even a shower particle of the greatness of the Lord.
 
 In Skandha II, Chapter 1 of the Srimad Bhagavatham Sri Suka gives a sermon in reply to a question by Parikshit. He advises Parikshit, who is facing imminent death, to meditate on the cosmic Form of the Lord and goes on to describe the Form. In the description, he explains how the Lord encompasses all gods, Brahma, Siva, Vayu, Indra and others. He concludes, ".....He, is the one and only Lord. He enjoys all objects of the world, through the mental modification of all beings. Worship that Lord, who is Truth and Bliss. Do not cultivate attachment for any other...." Hence, no one can really describe the greatness of this ocean that is the Lord. In Sloka 19 of the Mukunda Mala, Kulasekhara Alwar, expresses much the same view. Says he, ".... Once the Lord has been seen, this planet becomes a speck of dust, all the waters of the oceans become mere droplets, fire a petty spark of little consequence, the winds become just a faint sigh, all space but a minute hole, gods like Brahma and Rudra insignificant manifestaitons and the denizens of the heavens become small insects. Indeed, the magnificence of the Lord transcends all limitations....." These are the reasons why Sri Yamuna says that when Brahma and Siva cannot adequately describe the glory of the Lord, it is foolhardy on his part to venture to do so.
+</details>
 </details>
 
 
@@ -119,6 +169,30 @@ In Skandha II, Chapter 1 of the Srimad Bhagavatham Sri Suka gives a sermon in re
 को मज्जतोर् अणु-कुलाचलयोर् विशेषः ॥ ८॥+++(5)+++
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>शठकोपः (En)</summary>
+
+[[P18]] यद्वा श्रमावधि यथामति वाऽप्यशक्तः  
+स्तौम्येवमेव खलु तेऽपि सदा स्तुवन्तः।  
+वेदाश्चतुर्मुखमुखाश्च महार्णवान्तः  
+को मज्जतोरणुकुलाचलयोर्विशेषः॥८॥  
+
+yadvA sramaavadhi yaTaamati vAapyasakta:
+
+staumyevameva khalu teapi sadaa stuvanta: ।  
+
+vedaas caturmukha mukhAsca mahArNavAnta:
+
+ko majjato: aNukulaacalayo: visesha: ॥  
+
+Anvaya kramam: Yadhvaa asaktha: Sram a avadhi yaTAmathi vaa api sthoumi sadhaa api sthuvantha: tE Vedaa: chathurmuka mukhAsccha yevam yEva khalu mahaa arNava antha: majjathO: aNu kulAchalayO: ka: visEsha: Swamy Adidevananda’s Translation: Yet in spite of my weakness, I am justified in praising him to the limit of my capacity and to the best of my knowledge. For, verily, even the Vedas and the four-faced Brahma, ever engaged in singing his glory, could praise him only in a similar strain. What difference by contrast is there between an atom and a huge mountain range when both are submerged in the great ocean?
+
+Commentary:  
+
+In this slOkam, the disheartened ALvandhAr, who was about to quit in his efforts to eulogize the vaibhavam of the Lord consoles his mind and says that he will do what he can within his limits as the proper thing to do. He says to his mind: It is true that I cannot find the boundary of the Lord’s kalyANa guNams and eulogize him properly. I am an asakthan (powerless one) and yet I am not going to desist from eulogizing Him. There is no rule that only those who fully comprehend the auspicious attributes of the Lord alone can eulogize Him. It is acceptable to eulogize the Lord within the limits of one’s Jn~Anam and saamarTyam. Hence, I am going to eulogize Him instead of backing off. VedAs and the DevAs are always singing His praise (Sadhaapi sthuvantha: tE Vedaa:). Brahma dEvan might praise His Lord a little better than me (Chaturmukha mukhaasccha yEvam yEva khalu). Anticipating protests over his saahasam in dragging a Maha Jn~Ani, the Chathurmuka Brahmaa for comparison, ALavandhAr advances his reasons for such an analysis: kO majjatho: aNu kulAchalayOr visEsha:? An atomic sized thing and a mountain may be both immersed in the ocean. Both have huge differences in size. When they are immersed in the deep ocean, one cannot tell their differences from outside. Similarly, my ukthis (utterances) and BrahmA’s ukthis are like an atom and a mountain. Both of them however will disappear into nothingness, when compared to the vastness of the guNams of the Lord, the KalyAna guNa PoorNan (anavathikaadhisaya asankhyEya KalyANa guNa gaNa arvaNan). ALavandhAr comforts himself with the statements of Poygai [[P19]] AzhwAr (avar avar thaamm thaamm aRinthavARu yEtthi) and Swamy NammAzhwAr (tankaL anbar tamathu soll valatthAl talai talai siRanthu poosippa). They went ahead and eulogized according to the limits of their Jn~Anam and sakthi. Therefore, I am going to eulogize my Lord to my limits. He comforts his mind and says that there is no apachAram from such an endeavor. In the previous slOkam, ALavandhAr used the words: “na sakhya:” In this slOkam, he chooses the word: “sthoumi” and begins the Sthuthi. Instead of using “sthOshyAmi” to indicate the future plans, ALavandhAr uses “sthoumi " to show that he has started his eulogy (present tense).
+</details>
+
 <details><summary>MS Rajajee (En)</summary>
 
 Yet, in spite of my incapability, I am justified in praising Him to the limit of my capacity and to the best of my knowledge. For, even the Vedas and the fourfaced Brahma who are always engaged in singing His glory, all praise Him in the same manner. What difference is there between an atom and a huge mountain, when both are submerged in a great ocean?
@@ -126,6 +200,7 @@ Yet, in spite of my incapability, I am justified in praising Him to the limit of
 In the previous sloka, Sri Yamuna had deprecatingly referred to his limitations in describing the glory of the Lord. In this sloka, he justifies his attempt to do so, inspite of his limitation. He says that he is aware of his incapability to adequately and fully describe the greatness and glory, but would still do so, to the limit of his capability and to the best of his knowledge ('srama avadhi' and "yatha mati"). Why does he do so? Because, even Brahma and the Vedas do not fully know the greatness of the Lord and are yet extolling Him. Their capability may be much greater, but it does not make a great difference, because Maha arnava antah - in a big ocean majjatah - while sinking Anukulachalayoh - between an atom and a big mountain Ko viseshah - what is the difference.
 
 15 In the Gita, the Lord explains to Arjuna how He is present in every thing in the Universe. When Arjuna requests that he would like to see the Form, the Lord says (Chapter 11) "...Behold My forms, O Arjuna, hundreds upon thousands, manifold, divine, varied in hue and shape. Behold the Adityas, the Vasus, the Rudras, the two Asvins and the Maruts. Behold Arjuna, many marvels not seen before. Behold here, O Arjuna, the whole Universe with its mobile and immobile things centered in My body and whatever else you desire to see...." What does Arjuna see? He saw the Lord ".........with innumerable mouths and eyes, many marvellous aspects, many divine ornaments and many divine weapons. Wearing celestial garlands and raiments, anointed with divine perfumes, full of all wonders, resplendent, boundless and facing all directions. If a thousand suns were to rise at once in the sky, the resplendent splendour may perhaps be like that one". "Arjuna behold the whole Universe with its manifold divisions gathered together in one spot, within the body of the God of gods....." It is no wonder that Alavandar feels that he cannot adequately describe that glory. But would even Brahma not be able to do so? In Skanda VIII chapter 6 of the Srimad Bhagavatham, at the combined instance of the devas who had been worsted by the asuras, Brahma hymns the Supreme Lord. Says he "....May Thou be pleased to fulfil the object with which we, with all the protective deities of the quarters have sought shelter at Thy lotus feet. Where is the need to represent that object further to Thee, who dwellest both within and without all beings and therefore knows the innermost thoughts of all? We, including Siva, the devas and myself are maintaining a separate existence from Thee, as sparks from fire. What power of understanding have we, limited beings before the Lord". How can he adequately describe the glory of the Lord? Obviously, if Brahma cannot adequately describe, the Vedas cannot do so either. There is a verse in the Mukundamala (Sloka 25) wherein Kulasekhara Alwar, refers contemptuously to the inability of the Vedas to help a devotee, in contradistinction to the devotion to the feet of the Lord. Says the Alwar, "All glories to Lord Narayana. Without remembrance of His Lotus feet, recita3 tion of scriptures is a cry in wilderness, regular observance of the vows in the Vedas is only a way to lose weight, the discharge of prescribed pious duties amounts to mere pouring of oblations onto the ashes and bathing at holy places is no better than an elephant's bath...." Such is the power of the devotion to the feet of the Lord. Alavandar speaks about the futility of describing such greatness.
+</details>
 </details>
 
 
@@ -158,11 +233,38 @@ In the previous sloka, Sri Yamuna had deprecatingly referred to his limitations 
 इत्य् **उद्यमो ऽयम् उचितो** मम चाब्ज-नेत्र ॥ ९॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>शठकोपः (En)</summary>
+
+[[P20]] किं चैष शक्त्यतिशेयन नतेऽनुकम्प्यः  
+स्तोताऽपि तु स्तुतिकृतेन परिश्रमेण।  
+तत्र श्रमस्तु सुलभो मम मन्दबुध्देः  
+इत्युद्यमोऽयमुचितो मम चाâनेत्र॥९॥  
+
+kim caisha Sakty atiseyana nate anukampya:
+
+stotAapi tu stuti krutena parisrameNa ।  
+
+tatra sramastu sulabho mama mandabudhde:
+
+iti udyamoayam ucito mama ca abja-netra ॥  
+
+Anvaya Kramam: yEsha: sthOthA sakthi adhisayEn atE na anukampya api thu sthuthikruthinE pariSramENa, hE abhja nEthra!
+
+tathra mandha BuddhE: mama thu Srama: sulabha: iti mama cha abhayam udhyama: uchitha: Swamy Adidevananda’s Translation: Moreover, this psalmist deserves to be pitied by You, not for an excellence of poetical gifts, but for his great exertion in praising You. And exertion for the purpose is quite natural to me, who am dull-witted. Oh Lotus-eyed one! This toil of mine is nonetheless meaningful, for, I can rest on Your gracious compassion which will surely be excited by this task which is beyond my capacity.
+
+Commentary:  
+
+ALavandhAr introduces himself as “Yesha: sthOthaa” instead of saying aham sthOthaa. This is the Sanskrit protocol (MaryAdhai) to show respect for the humble poet attempting to eulogize the mighty Lord. Next, ALavandhAr moves away from the statement that he did not have the fitness to praise the Lord compared to great ones like Brahmaa et al. While admitting that unfitness as a reality, he states that he is more qualified than those superior intellects for a different reason. You will see my exertions and will take pity on the strivings of mine as a dim-witted being. Your intrinsic (SvabhAveeka) Dayaa guNam will propel you to take note of my dhainyam (helplessness). You will know that I do not have the skills and cleverness (saamarTyam) to be a superior poet to tackle the mighty task at hand. I will flounder around in my efforts and will be exhausted easily (sulabha Sramam). It would be easy for you to take note of my dhainyam. I will immediately become the object of Your Dayaa. I am a mandha buddhi and do not have the tenacity and endurance like Brahma Devan to persist in my sthuthi. Therefore Your Dayaa should be the path for me to continue with my sthuthi. “Mama cha ayam udhyama: uchitha:” (This effort of mine is very appropriate for me also in the context of Paasura Vaakyam: “Irukku vaay munikkaNangaL yEttha yaanum (mama cha) yEtthinEn”. Your anugraham will be the cause for my effort (anugraha hEthu). You will make it possible for me to [[P21]] complete my effort without obstacles (avignam). Like the prayer of VishNu PurANam (VP) asking for the Lord to cast His lotus soft glances on him, ALavandhAr feels emboldened to engage in the effort to eulogize the Lord: “avalOkana dhAnEnabhuyO maamm paalaya Achyutha” (VP: 1.20.16). Being Nithya sooris with superior Jn~Anam, they praise you “tath viprAsO vipanyavO jaagruvAmsas-samindhathE” /Rg Vedam1.2.7). At VishNu’s Parama Padham (Yath VishNO; Paramam Padham), these mEdhAvis (Nithya Sooris) eulogize effortlessly without tiring. As for myself, the Mandha Buddhi, I too eulogize You empowered by Your karuNaa KatAksham falling on me through your anugraham to this dheenan and mandha mathi.
+</details>
+
 <details><summary>MS Rajajee (En)</summary>
 
 O Lord, who confers grace, I deserve Your Grace, not because of the excellence of my poetic efforts, but because of the strain undergone by me in extolling You. Since I am dull, it is but natural that I should undergo a strain in hymning You. To receive Your Grace is therefore appropriate.
 
 A person earns Grace either because of his innate merit or because his condition warrants qualities of pity (mercy). In the previous sloka, Alavandar had said that neither Brahma and others, nor he were in a position to describe the glory and greatness of the Lord, as both were not capable of doing justice to such an effort (except that one may be a mountain and the other an atom). In this sloka, Alavandar highlights another aspect. He says that it may come naturally to Brahma and others to extol the Lord, but he is dull and therefore cannot extol the Lord in a natural, easy flowing manner. He has to do it with strain. He says that his condition is pitiable and therefore there is justification for the Lord to confer grace on him. Alavandar says that it is because of the kindness of the Lord that he is emboldened to write the hymn. How does Alavandar infer that the Lord is kind? He refers to the  Lord as "abja netra" or the Lord whose eyes are like the red lotus. The red lotus is a gentle (tender) flower. The eyes of the Lord are also therefore soft, tender and kind. The glance he directs towards Alavandar has to be necessarily gentle and kind. We must contrast the use of 'abja netra" with the word used in sloka 6 "aravinda vilochanasya".
+</details>
 </details>
 
 
@@ -205,6 +307,34 @@ A person earns Grace either because of his innate merit or because his condition
 स्वामिन् विचित्रम् इदम् आश्रित-वत्सलत्वम् ॥ १०॥+++(5)+++
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>शठकोपः (En)</summary>
+
+[[P22]] नावेक्षसे यदि ततो भुवनान्यमूनि  
+नालं प्रभो ! वितुमेव कुतः प्रवृत्तिः।  
+एवं निसर्गसुहृति त्वयि सर्वजन्तोः  
+स्वामिन् न चित्रमिदमाश्रितवत्सलत्वम्॥ १०॥  
+
+nAvekshase yadi tato bhuvanAnyamUni
+
+naalamm prabho! bhavitumeva kuta: pravrutti: ।  
+
+evamm nisarga suhruti tvayi sarva janto:
+
+svaamin ! na citram idam aasrita vatsalatvam ॥  
+
+Anvaya Kramam: PrabhO! na avEkshasE yathi , tatha: amUni bhuvanAni bhavithumEva alam . Pravrutthi: kutha: ? SwAmin ! yEvam sarva janthO: nisarga suhrudhi Thvayi Aasritha vathsalathvam idham na chithram .
+
+Swamy Adidevananda’s Translation: Oh Lord! If You do not cast your glance at these worlds, they cannot have even the power to exist; much less can they have any further development. It is not therefore strange that You, Oh Lord! Who is the natural friend of all creatures, cherish those who have sought shelter in You.
+
+Commentary:  
+
+Once ALavandhAr addressed the Lord as Abhja nEthra in the previous slOkam, Lord’s Dayaa GuNam overflowed and He cast His merciful glances on ALavandhaAr. ALavandhAr responded to the glances of the Lord with lotus eyes this way: “Oh PundareekAksha! Your anugraham does not surprise me. During the time of PraLayam, when the Aathma Vargams were powerless like the birds with broken wings, You brought them out of their misery and gave them names and form. You are my creator too and You looked at me today in that context. Hence, it does not surprise me.
+
+Upanishad declares that the Lord cast His merciful glances at the Aathma vargams (Tath Eikshatha --Bahu syAm PrajAyEyEthi). Following the Upanishadic word, “Eikshatha”, ALavandhAr chooses the word “avEkshsE” to record the Lord’s lotus eyes falling on him. If You, my Lord as anugraha visisshtan did not cast Your merciful glances, there would have been no srushti (creation). If Your sankalpam was the cause for creation (uthpatthi), the created beings (uthpannaas) could not exist and move about. If You brought the Aathma Vargams from their dormant state and blessed them to go about their pravrutthi vyApArams through Your nirhEthuka krupaa, it does not surprise me that you propelled me to engage in eulogizing You. Such is the power of Your lotus eyes! I have taken refuge in You as Aaasrithan. Your anugraha visEsham is due to tour Vaathsalyam preethi VisEsham) to me. [[P23]] Your sankalpam is blended with Your anugraham in a tight way. You are Uthpatthi kaaraNan and hence You have the duties of being Rakshikkum SaraNyan (Protector of those who seek Your rakshaNam). All the creation (Sakala uthpatthi) and the Pravrutthi (existence and VyApAram) of those created beings are entirely due to the power of Your anugraha sankalpam. After convincing himself as a qualified one to eulogize the Lord due to His anugraha visEsham, from this slOkam onwards until the next five slOkams AlavandhAr celebrates the limb of Bhagavath Parathvam (Supremacy of the Lord over all Devaas), namely, the Lord’s unique role as Moksha Dhaayakan. No other God has the power to grant Moksham. In this slOkam, ALavandhAr uses gathi SaamAnya NyAyam to establish the Lord’s Parathvam (Supremacy) as natural cause behind Jagath KaaraNathvam.
+</details>
+
 <details><summary>MS Rajajee (En)</summary>
 
 O Lord, if you do not cast your looks at these worlds, they cannot even survive, much less can they develop. O Master, as one naturally interested in the welfare of Your subjects, irrespective of whether they invoke Your Grace or not, it is not strange that you should exhibit special love for those who seek the refuge of Your feet.
@@ -212,6 +342,7 @@ O Lord, if you do not cast your looks at these worlds, they cannot even survive,
 In the previous sloka, Alavandar had justified his attempt to hymn the Lord. He had addressed the Lord as "abja netra". He is now sure of the compassion of the Lord. He now goes on to say that it is no strange ("na chitram") that He would cherish those who seek Him.
 
 It is due to the Grace of the Lord that creation takes place. He shows His Grace further on those who deserve to be created. If His Grace were not to be there, these worlds would not be there ("tatah amooni bhuvanaani bhavitum eva na alam"). It is because of his Grace, that these worlds have evolved. Alavandar develops the theme further. He says that as one who is naturally interested in the welfare of His subjects irrespective of whether they involve His Grace or not, it is not strange that the Lord should have special love for those who seek the refuge of His feet. Alavandar is thereby stating that just as the Lord had shown His Grace even on the other creations, there was nothing surprising in His showering compassion on him, because of which Alavandar is now readying himself to write the Stotra.
+</details>
 </details>
 
 
@@ -259,6 +390,26 @@ It is due to the Grace of the Lord that creation takes place. He shows His Grace
 एतेऽपि यस्य महिमार्णव-विप्रुषस् +++(तत्-तद्-अधिकार-दानेन)+++ ते+++(=तव)+++ ॥ ११॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>शठकोपः (En)</summary>
+
+[[P24]] स्वाभाविकानवधिकातिशयेशितृत्वं  
+नारायण! त्वयि न मृष्यति वैदिकः कः  
+ब्रह्मा शिवः शतमखः परमः स्वराडिति  
+एतेऽपि यस्य महिमार्णवविप्रुषस्ते॥११॥  
+
+svAbhAvika anavadhika atisaya Isitrutvam
+
+nAaraayaNa! tvayi na mrusyati vaidika: ka: ।  
+
+brahmaa siva: satamakha: parama:svaraaDiti
+
+eteapi yasya mahimAarNava viprushaste ॥  
+
+Swamy Adidevananda’s Translation: Oh NaarayaNa! Who is there among the learned adherents of the Vedas that do not acknowledge Your intrinsic Godhood, endowed as You are with unsurpassable excellence? For BrahmA, Siva, Indra and the supreme muktas are but drops in the ocean of Your glory.
+</details>
+
 <details><summary>MS Rajajee (En)</summary>
 
 O Narayana, who is there among the learned adherents of the Vedas, that does not acknowledge Your intrinsic supreme godhood, endowed as You are with unsurpassable excellences? Brahma, Siva, Indra and other Muktas (liberated souls who are not bound by karma) are only a drop in the ocean of Your greatness.
@@ -267,6 +418,7 @@ The Vedas proclaim that first was the Parama Purusha (Narayana). He created Brah
 
 "Satamakhah" or the one who performed one hundred yajnas is Indra. Alavandar says that Brahma, Siva and Indra are just drops ("viprushah") in the ocean of the greatness of the Lord. In this connection, the earlier comments in respect of Sloka 8 may please be seen. In the presence of the Lord, Brahma, Siva, Indra and others are mere specks. We may also recall the episode of Ajamila, recounted in the Srimad Bhagavatham. Ajamila had led a licentious life. When he was about to die, out of fear, he called the name of his youngest son, Narayana. The attendants of Yama  came there to take him to the abode of Yama. At the same time, the attendants of Lord Narayana came there and after thwarting the attempts of Lord Yama, they took him away (as Ajamila, just before dying had called the name of the Supreme Lord, albeit accidentally). The attendants of Yama were puzzled and went back to their master as to why the directions of Yama could not be implemented. Lord Yama replied"....Different from me, there is an overlord for this world, with its moving and unmoving beings. In Him, all this world is spread, as a piece of cloth is spread on the warp and woof. From a particle of Him are born Brahma and Maheshvara who create, and dissolve the universe. The whole is held by Him as an ox by its nose-string...... The devotees of the Lord are protected from all fears, including that from myself, the God of Death..." Alavandar therefore says that Brahma, Siva and other muktas are but a drop in the ocean of His greatness.
 
+</details>
 </details>
 
 
@@ -339,6 +491,26 @@ The Vedas proclaim that first was the Parama Purusha (Narayana). He created Brah
 विश्वं विचित्र-चिद्-अचित्-प्रविभाग-वृत्तम् ॥ १२॥+++(5)+++
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>शठकोपः (En)</summary>
+
+कः श्रीः श्रियः परमसत्त्वसमाश्रयः कः  
+कः पुण्डरीकनयनः पुरुषोत्तमः कः  
+कस्यायुतायुतशतैककलांशकांशे  
+विश्वं विचित्रचिदचित्प्रविभागवृत्तम्॥१२॥  
+
+ka: srI: sriya: paramasattva samaasraya: ka:
+
+ka: puNDarIkanayana: purushottama: ka: ।  
+
+kasyAayutAyuta sataika kalAmSa kaamSe
+
+visvam vicitra cid acit pravibhaaga vruttam ॥  
+
+Swamy Adidevananda’s Translation: Who else but You are the sole resting place of even SrI (Lakshmi), the Goddess of all prosperity and loveliness? Who but You can be the asylum of parama-sattva? Who else is the Lotus-eyed par excellence? Who but You is the Supreme among the pururshas? Who else is there except You, in subdivision of whose billionth part the wonderfully differentiated Universe is complete with its two-fold division of jIvA and prakriti?
+</details>
+
 <details><summary>MS Rajajee (En)</summary>
 
 "Who else but you is the source of "prosperity" even for the goddess Sri? Who else is the repository of the quality of Sattva? Who else has eyes which are like the white lotuses? Who is superior to You? This universe, which consists of both the sentient and insentient, is but one part of the crores of parts, the whole of which is you.
@@ -353,6 +525,7 @@ Because the Lord is the repository of "sattva" qualities, he has a benign eye on
 
 While commenting on Sloka 7, we had referred to the Srimad Bhagavad Gita. The Lord encompasses all - the universe and all the gods. Alavandar now puts the idea in a different manner. He says that the universe which consists of cit and acit is but one infinitesimal part of the Lord's infinitely vast splendour.
 
+</details>
 </details>
 
 
@@ -422,6 +595,26 @@ While commenting on Sloka 7, we had referred to the Srimad Bhagavad Gita. The Lo
 पादोदकेन स शिवस् स्व-शिरो-धृतेन ॥ १३॥+++(5)+++
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>शठकोपः (En)</summary>
+
+[[P25]] वेदापहार गुरुपातक दैत्यपीडा-  
+द्यापद्विविमोचनमहिष्ठफलप्रदानैः।  
+कोऽन्यः प्रजापशुपति परिपाति कस्य  
+पादोदकेन स शिवः स्वशिरोधृतेन॥१३॥  
+
+vedApahAra gurupAtaka daityapIDaa-
+
+aadi aapad vimocana mahishTa phalapradaanai: ।  
+
+koanya: prajA pasupati paripaati kasya
+
+pAdodakena sa siva: svasiro dhrutena ॥  
+
+Swamy Adidevananda’s Translation: Who else saves PrajApati and Pasupati from adversities such as deprival of the Vedas, heavy guilt and harassment by demons, and bestows upon them the greatest benefits? Who else, except You, can make Siva deserve to be called Siva (MangaLam - the auspicious one) by merely bearing on His head the water from Your feet?
+</details>
+
 <details><summary>MS Rajajee (En)</summary>
 
 Who is greater than you? Who had killed the asura who stole the Vedas? Who rid the sin of Siva who severed the head of Brahma? And who saved the people from the evil deeds of Rakshasas? Who is protecting Brahma and Siva? Siva became holy because he bears on his head the waters which had flowed after washing Your feet.
@@ -433,6 +626,7 @@ Alavandar next refers to the Lord saving Siva from the sin of severing the head 
 Alavandar next refers to "daityapida" - the difficulties created by the daityas or the asuras. The puranas are full of stories of the asuras troubling the devas, the devas approaching Brahma and Brahma hymning the Lord to seek his intercession. We propose to refer here only to two mythological stories which refer to Siva being tormented by two asuras, Andhaka and Varika. Lord Narayana saves him on both the occasions. The Vamana purana tells us about a fight between Siva and an asura called Andhaka. Every time, Siva wounded Andhaka, when some drops of blood fell on the ground, some more asuras used to arise from these drops. They would join Andhaka and reinforce him in the battle. Siva was perplexed and approached Lord Narayana for help. The Lord created a "Sakthi" (a force) called Kushakareti. She drank the blood, as the drops fell and the asura was killed. In another mythological story, we are told how Bhasmasura was pursuing Siva, after obtaining a boon from Siva himself. Lord Narayana intervened and saved Siva. It is to these a reference is made by Alavandar when he speaks of "daityapidadi apadvimochana". In the next line, Alavandar asks parenthetically as to who is saving Brahma and Siva ("praja pasupathi paripathi").
 
 In the last line of the Sloka, Alavandar says that Siva was. rendered holy by carrying on his head, water issued from the Lord's feet (sva sirodhritena kasya padodakena sa sivah"). The reference is to the river Ganga. The Vishnu Purana tells us (Part II Section IX) that Ganga issues from the toenail of the big toe of Vishnu's left foot. She removes all sins. Ganga then surrounds the moon, who is increased in lustre by her contact. She then falls on the Mount Sumeru and then flows in different directions as Alakananada, Sita, Chakshu and Bhadra. Alakananda, which flows southwards, is borne on the head by Mahadeva, for more than a hundred years. She then issues from the braided locks of Sambhu. It is to this, Sri Yamuna makes a reference to explain the supremacy of the Lord.
+</details>
 </details>
 
 
@@ -481,6 +675,26 @@ In the last line of the Sloka, Alavandar says that Siva was. rendered holy by ca
 कः, केन वैष परवान् इति शक्य-शङ्कः ॥ १४॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>शठकोपः (En)</summary>
+
+कस्योदरे हरविरिञ्चमुखः प्रपञ्चः  
+को रक्षतीममजनिष्ट च कस्य नाभेः।  
+क्रान्त्वा निगीर्य पुनरुद्गिरति त्वदन्यः  
+कः केन वैष परवानिति शक्यशङ्कः॥१४॥  
+
+kasyodare haravirinca mukha: prapanca:
+
+ko rakshati imam ajanishTa ca kasya nAabhe: ।  
+
+krAntvA nigIrya punarudgirati tvadanya:
+
+ka: kena vaisha paravaaniti Sakyasanka: ॥  
+
+Swamy Adidevananda’s Translation: In whose stomach does the Universe headed by Hara and Virincha rest? Who protects it? From whose navel has it sprung up? Who else but You, striding over all, absorbs the Universe and projects it again? And who is thee that can, even as a matter of doubt, be said to exist as Your superior?
+</details>
+
 <details><summary>MS Rajajee (En)</summary>
 
 Brahma, Siva and the entire universe are within You. You are the protector of the universe. It is from the lotus in Your navel that the universe has originated. At the time of the pralaya, it is into your stomach the entire universe has been resumed and projected again. All these can be done by You and none else. And who, striding, over all even conjecturally, be said to exist as Your superior?
@@ -492,6 +706,7 @@ Alavandar then goes on to ask, parenthetically, who is there in this world who a
 In the third line of this sloka appears the word "krantva". We have translated it as" striding over the world". The reference is obviously to the Trivikrama avatara, when the Lord as Vamana covered the earth in one stride, the heaven in another stride and having nothing else to offer, Bali offered his head as the resting Dace for the third stride (See Sloka 31, coming later). There is an interpretation that this world refers not merely to the Vamana Avatara, but to the omnipresence of the Lord, abiding in all beings, both within and without, so as to keep one pulsating with life. It is said that this is what is referred to when the striding of the Lord is referred to by Alavandar.
 
 Alavandar concludes that one can have no doubt ("sakyasankah") that any one else has the Supreme Lordship ("paravan") or Rulership of this world.
+</details>
 </details>
 
 
@@ -535,6 +750,26 @@ Alavandar concludes that one can have no doubt ("sakyasankah") that any one else
 </details>
 
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>शठकोपः (En)</summary>
+
+[[P26]] त्वां शीलरूपचरितैः परमप्रकृष्ट-  
+सत्त्वेन सात्त्विकतया प्रबलैश्च शास्त्रैः।  
+प्रख्यातदैवपरमार्थविदां मतैश्च  
+नैवासुरप्रकृतयः प्रभवन्ति बोद्धुम्॥१५॥  
+
+tvAm Seela rUpa caritai: paramaprakrushTa-
+
+sattvena saattvikatayA prabalai: ca Saastrai: ।  
+
+prakhyAta daiva paramaartha vidaam matai: ca
+
+naivaasura prakrutaya: prabhavanti boddhum ॥  
+
+Swamy Adidevananda’s Translation: Those of demoniac nature are not able to recognize You by Your easily accessible disposition, loveliness of form and divine deeds -by Your supremely excellent sattvic nature; by the scriptures authoritative on account of their being sattvic in character, and by the precepts of the famous knowers of the supreme truth.
+</details>
+
 <details><summary>MS Rajajee (En)</summary>
 
 You are greater than the greatest. This is known to all, except those of a demoniac nature by i) Your benevolent disposition, ii) by the loveliness of Your Form, iii) by your divine deeds, (iv) by Your exalted Sattva nature, (v) by the accounts in the scriptures which are authoritative because they are Sattva in tenor and (vi) by the precepts of the famous knowers of the supreme truth.
@@ -550,6 +785,7 @@ That the Lord is greater than the greatest is known also from his divine deeds. 
 He is greater than the greatest because he has an exalted "satva" nature ("parama prakrishta sattva"). The Lord had created Brahma to create the universe. The Lord had created Siva for the dissolution of the univere while He as Vishnu was responsible for the sustenance of the Universe. Thus, Brahma represents the Rajasic qualities, while Siva represents the Tamasic qualities. It may be mentioned that the 18 Maha Puranas are also divided into Satva, Rajasic and Tamasic Puranas. The Puranas which extol Sri Maha Vishnu are all regarded as Satva Puranas.
 
 One can know the greatness of the Lord by reading the scriptures, which are authoritative because they are Satva in tenor. The greatness can be known also from the precepts of the knowers of the Truth ("prakhyata daiva paramartha vidam mataischa). Vyasa, Parasara, Valmiki, Yajnavalkya and Sanaka, are all knowers of the Truth. One's attention is invited to sloka 17 of Mukunda Mala. Kulasekhara Alwar says ".....Hear my fellowmen, to this remedy for the illness of birth and death, given out by ascetics like Yajnavalkya, who are adepts in Yoga. Within You, there is a Supreme Light, the immortal and immeasurable Krishna. That is the supreme medicine. Take it always. That will confer on you absolute bliss". It is to this Alavandar makes a references ("daiva vidam").
+</details>
 </details>
 
 
@@ -592,6 +828,26 @@ One can know the greatness of the Lord by reading the scriptures, which are auth
 **पश्यन्ति केचिद्** अनिशं त्वद्-अनन्य-भावाः ॥ १६॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>शठकोपः (En)</summary>
+
+उल्लङिœघत त्रिविधसीमसमातिशायि-  
+संभावनं तव परिब्रढिमस्वभावम्।  
+मायाबलेन भवताऽपि निगूह्यमानं  
+पश्यन्ति केचिदनिशं त्वदनन्यभावाः॥१६॥  
+
+ullanghita trividha sIma samaati Saayi-
+
+sambhaavanam tava paribraDima svabhaavam ।  
+
+maayaabalena bhavataa api nigUhya maanam
+
+pasyanti kecid anisam tvad ananya bhaavaa: ॥  
+
+Swamy Adidevananda’s Translation: Some, who are inseparably united with You in thought and feeling, perceive and realize Your sovereign nature, which transcend considerations of the threefold limits (of time, space and causation) and of another one equal or superior to them and which by the power of Maya is kept mysterious by Yourself.
+</details>
+
 <details><summary>MS Rajajee (En)</summary>
 
 Your sovereign nature transcends the threefold consideration of time, space and causation. It is not possible to even think of one who is Your equal or superior. Through Your Maya, You may conceal your Lordship, but great ones who have concentrated their mind on you, always offer their salutations to You and are experiencing You.
@@ -602,6 +858,7 @@ What is meant by stating that the sovereign nature of the Lord transcends the th
 
 Because of His Maya, the Lord is not perceived by all, except by those who have concentrated their mind on Him. In the Srimad Bhagavad Gita, the Lord has said in Chapter VIII - "....know that all those states of Sattva, Rajas and Tamas are from Me alone. But I am not in them; they are in Me. The entire universe is deluded by these three states originating from the gunas (of Prakrithi) and fails to recognize Me, who am beyond them and immutable. For, this divine Maya of Mine consisting of the three Gunas (assumed for purposes for sport) is hard to overcome. But those who take refuge in Me (Prapadyante) alone shall pass beyond the Maya.." One can recall here the hymn of the Vedas which appears in the Srimad Bhagavatham (Skanda X, Chapter 87). "Hail, Hail unto the Supreme Master. Withdraw Thy Maya, constituted of the three gunas, from conquering the knowledge of all Jivas, moving and unmoving, with the pall of ignorance. But in Thee, the controller of Maya, Maya is not the veil of ignorance, as in the Jiva, but thy divine majesty....." The hymn goes on to conclude ".....to practise devotion to Thee and win Thy grace is the way of salvation for man". Alavandar says that this is what the great ones are doing - they are offering their exclusive devotion to the Lord and enjoying the bliss of the glory of the Lord.
 
+</details>
 </details>
 
 
@@ -632,6 +889,26 @@ Because of His Maya, the Lord is not perceived by all, except by those who have 
 परात् परं ब्रह्म+++(=शुभाश्रयनित्यविग्रहः)+++ च ते विभूतयः ॥ १७॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>शठकोपः (En)</summary>
+
+[[P27]] यदण्डमण्डान्तरगोचरं च यत्-  
+दशोत्तराण्यावरणानि यानि च।  
+गुणाः प्रधानं पुरुषः परं पदं  
+परात्परं ब्रह्म च ते विभूतयः॥१७॥  
+
+yad aNDam aNDaantara gocaram ca yad-
+
+dasottaraaNi aavaraNaani yaani ca ।  
+
+guNaa: pradhaanam purusha: param padam
+
+paraat param brahma ca te vibhuutaya: ॥  
+
+Swamy Adidevananda’s Translation: The cosmic sphere, all that is within it, its enclosures which are more than ten, the three GuNaas, the prakriti, the individual self, the supreme abode (SrI Vaikuntam) and the Brahman (Dhivya Mangala vigraham in the present context) who is higher than the individual self - all these are manifestations of Your splendor
+</details>
+
 <details><summary>MS Rajajee (En)</summary>
 
 The cosmic egg (sphere) consisting of the cosmic worlds, with all their inner contents and the external multiplicity of layers, each of which is ten times bigger than the immediately preceding one, the three gunas, the primordial matter, the individual self, the supreme abode, the Brahman are all the manifestations of Your splendour.
@@ -639,6 +916,7 @@ The cosmic egg (sphere) consisting of the cosmic worlds, with all their inner co
 The process of creation has to be understood, for one to get a clear understanding of this. In Skanda II of chapter 5 of the Srimad Bhagavatham, there is a detailed exposition of creation. After the dissolution, the Supreme Person Vasudeva alone remains. He being desirous of manifesting as the many, takes up Kala (Time), Karma (efficiencies of work) and Svabhava (nature) that approached Him, without any effort on His part. Associated with Him, Time became capable of disturbing the equilibrium of the gunas, Nature of evolving into categories and efficiencies of work enabled the emergence of Mahat-tattva. From the Mahat-tattva came egoity (ahankara) which transformed into the three gunas, Rajas, Tamas and Sattva. From these were evolved space, sound, wind, prana, fire, water, earth, mind etc. The categories required for creation were evolved, but remained separate. The Lord activized them and made them into the macrocosmic and microcosmic types. The combination of these categories produced the cosmic shell in the causal waters. The Lord entered into the shell as the Jiva. Breaking the shell from inside, He came out as the Universal Form. Parts of His body below the waist became the seven inferior worlds and parts of His body above the waist became the seven superior worlds. The 14 worlds therefore came out of the Universal Form. The various parts of the Form became wind, smell, Sun, Moon etc. Thus the Universal Form (Virat) comprises all the elements with the Supreme Lord transcending all the manifestations. Brahma emerged from the navel of the Lord and directed by the Lord, created the worlds. The Lord manifests as the universe of a million forms by assuming the Gunas, though the Lord Himself is not subject to the gunas. The primary descent (or manifestation) of the Lord is the Viratpurusha and all things distinguishable from Him are His vibhutis, divine powers and attributes.
 
 The above detailed explanation has been summarized by Alavandar in Sloka 17. It may be recalled that we had explained how the Virat encompasses earth, water etc. The Vishnu Purana, while dealing with Sarga (creation) {Section II} says "in that cosmic egg sprang mountains and islands, oceans, light, deities, asuras and human beings. And, that egg was environed ten times successively with water, fire, air, ether and bhutadi....." This is what Alavandar is referring to as "dasottarani avaranani".
+</details>
 </details>
 
 
@@ -717,6 +995,26 @@ The above detailed explanation has been summarized by Alavandar in Sloka 17. It 
 समस्त-कल्याण-गुणामृतोदधिः ॥ १८ ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>शठकोपः (En)</summary>
+
+वशी वदान्यो गुणवान् ऋजुः शुचिः  
+मृदुर्दयालुर्मधुरः स्थिरः समः।  
+कृती कृतज्ञस्त्वमसि स्वभावतः  
+समस्तकल्याणगुणामृतोदधिः॥१८॥  
+
+vasI vadaanyo guNavaan rju: suci:
+
+mrudu: dayaalu: madhura: sTira: sama: ।  
+
+kruthi krutajn~a: tvam asi svabhaavata:
+
+samasta kalyaaNa guNa amruta uadhi: ॥  
+
+Swamy Adidevananda’s Translation: You are, by Your own nature, submissive to the will of those that take refuge in You, bountiful, graciously accommodating to the inferior, guileless and reliable, pure, tender, merciful, blissful, firm, free from all self-regarding duties, ever mindful of the services of the devotees and a nectar-ocean of all auspicious attributes.
+</details>
+
 <details><summary>MS Rajajee (En)</summary>
 
 You are, by your own nature, submissive to the will of those that take refuge in you, are large hearted, noble, pure, tender, compassionate, blissful, firm, evenhanded, ever mindful of the services of the devotees and a nectar of ocean of all auspicious attributes.
@@ -732,6 +1030,7 @@ He is noble (gunavan). He never bothers about His greatness. He mixes freely wit
 He is pure. There are two types of purity - physical and mental. One who does good to others, without expecting any return is one who has mental purity. Obviously, when the Lord showers His Grace on those who seek Him, He is not expecting any thing in return. He is tender - a tenderness in body ("komalangah" is how He is addressed) and tenderness in mind and heart. He cannot bear the difficulties of His devotees. A related quality is the quality of being merciful. He is full of bliss. He makes His devotees happy. He is firm - meaning thereby that He firmly holds on to a devotee and does not let go of him. He does not abandon a devotee, because the devotee has some (or many) deficiencies (Later in the stotra we will be seeing how Sri Yamuna pleads that he has all the possible deficiencies and only the Lord can save him). He is even-handed. He does not distinguish people based on accident of birth or based on other considerations. He is selfless, as he does not do any thing for Himself.
 
 Having listed out the above qualities, Alavandar concludes by stating that the Lord is a nectar ocean of all auspicious attributes ("samasta kalyanaguna amritodadhi").
+</details>
 </details>
 
 
@@ -787,6 +1086,26 @@ Having listed out the above qualities, Alavandar concludes by stating that the L
 सदा स्थिता **नोद्यमतो ऽतिशेरते** ॥ १९ ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>शठकोपः (En)</summary>
+
+[[P28]] उपर्युपर्यâभुवोऽपि पूरुषान्  
+प्रकल्प्य ते ये शतमित्यनुक्रमात्।  
+गिरस्त्वदेकैक गुणावधीप्सया  
+सदा स्थिता नोद्यमतोऽतिशेरते॥१९॥  
+
+upar yupary abja bhuvoapi pUrushaan
+
+prakalpya te ye satam iti anukramaat ।  
+
+giras tvad ekaika guNa avadhi Ipsayaa
+
+sadaa sTitaa na udyamato atiserate ॥  
+
+Swamy Adidevananda’s Translation: The eternal Vedic texts which are ever eager to find out the limit of each of Your attributes (beginning with Ananda) by describing in ascending order the bliss of being higher than the lotus0born BrahmA Himself with the words, ‘one hundred such units of bliss etc., do not, in spite of their incessant endeavour, go beyond the first attribute Ananda itself, it being infinite and above all enumeration
+</details>
+
 <details><summary>MS Rajajee (En)</summary>
 
 The Vedic texts attempt to find the limit of Your attributes, by describing in ascending order the bliss of beings higher than the lotus-born Brahma, by using words "one hundred units of such bliss". Inspite of constant endeavour, they fail to do so and do not go beyond the first Ananda, because that is itself Infinite.
@@ -794,6 +1113,7 @@ The Vedic texts attempt to find the limit of Your attributes, by describing in a
 In the previous sloka, it has been said that the auspicious qualities (attributes) of the Lord are innumerable. In this sloka, it is being stated that it is not possible to indicate the limits of these attributes. In order to find out the limits, the Vedas created a being with incomparable attributes of bliss and thereafter went on describing beings whose attributes of bliss were hundred times of the previously stated bliss. After going on like this, they found that 35 the bliss computed at the end did not go beyond the first Ananda of the Lord because that itself was infinite. The Ananda of the Lord is therefore inestimable.
 
 The Taitiriya Upanishad consists of three chapters - the Siksavalli, the Anandavalli and the Briguvalli. The chapters are divided into Aranyakas (lessons). Lesson 8 of Anandavalli says as follows "....This is an assessment of Bliss. Let it be supposed that there is a youth, in the prime of youth and that to him belongs the entire earth laden with all riches. We have in him one measure of human joy. One hundred such units of human joy, a sage full of revelation and free from all cravings will possess. One hundred units of such joy will make the joy of the highest gods. One hundred units of such joy is the joy of Indra, and one hundred units of joy of Indra is the joy of Brihaspati. One hundred units of such joy is the joy of Prajapati while one hundred units of such joy is the joy of Brahma. Thus, the bliss of the best man, Gandharvas, Pitrus, Ajanadevas, Karmadevas, Devas, Indra, Brihaspati, Prajapati and Brahma goes on increasing, with the joy of Brahma being billion million times of the joy of the best man. The Brihadaranyaka Upanishad also has a description of a similar hierarchy of bliss, leading to the bliss that is Brahman. Alavandar says that the Vedas, inspite of such hierarchical calculations are unable to find the limits of the Ananda of the Lord. Sri Yamuna states that when the Upanishads could not calculate in respect of even one attribute (Ananda) of the Lord, how can the Vedas compute the attributes in entirety ("tvad ekaika guna avadhipsaya)? 
+</details>
 </details>
 
 
@@ -827,6 +1147,26 @@ The Taitiriya Upanishad consists of three chapters - the Siksavalli, the Anandav
 त्वदीय-गम्भीर-मनोऽनुसारिणः +++(←“श्रुतिः समृतिर्ममैवाज्ञा”)+++ ॥ २० ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>शठकोपः (En)</summary>
+
+त्वदाश्रितानां जगदुद्भवस्थिति  
+प्रणाश संसार विमोचनादयः।  
+भवन्ति लीला विधयश्च वैदिकाः  
+त्वदीयगम्भीर मनोऽनुसारिणः॥२०॥  
+
+tvad aashritaanaam jagad udbhava sTiti
+
+praNaasa samsaara vimochana aadaya: ।  
+
+bhavanti lIaa vidhayas ca vaidikaa:
+
+tvadIya gambhIra mana anusaariNa: ॥  
+
+Swamy Adidevananda’s Translation: The creation, sustentation and dissolution of the Universe as also release from the transmigratory existence, all of which constitute Your play, and the Vedic injunctions, which are in accord with Your profound will - all these are for the benefit of those who take shelter in You.
+</details>
+
 <details><summary>MS Rajajee (En)</summary>
 
 The creation, sustenance and dissolution of the Universe as also the granting of liberation constitute Your play, for the benefit of those who seek refuge in You. And the vedic mandates are in conformity with Your otherwise unfathomable will.
@@ -836,6 +1176,7 @@ The underlying idea is that the Lord indulges in the repetitive process of creat
 In the previous sloka it has been stated that the divine attributes of the Lord are inestimable. It would then be pointless to say that while his attributes are numerous, there is no one to attain them. Alavandar therefore hastens to say in this sloka that there are many devotees who are available to take advantage of the immense wealth of the Lord.
 
 An alternate interpretation has also been given to this sloka. Creation, sustenance and dissolution of the universe and attainment of liberation are all a play for the mukta purushas, Brahma and others. The Vedic injunctions fall in line with the inclination of Your devotees. What this means is that Brahma and others have been entrusted the assignment of creation of the universe and other activities. It is because of the grace of the Lord they are able to discharge their duties with ease. They are making the sentient beings as devotees of the Lord. They are showing the path to liberation. All these have become a play for Brahma and others. If so, need one say separately about the capabilities of the Lord? 
+</details>
 </details>
 
 
@@ -875,6 +1216,26 @@ An alternate interpretation has also been given to this sloka. Creation, sustena
 नमो नमोऽनन्त-दयैक-सिन्धवे ॥ २१ ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>शठकोपः (En)</summary>
+
+[[P29]] नमो नमो वाङœमनसाति भूमये  
+नमो नमो वाङœमनसैक भूमये।  
+नमो नमोऽनन्त महाविभूतये  
+नमो नमोऽनन्तदयैक सिन्धवे॥२१॥  
+
+namo namo vaang manasa ati bhUmaye
+
+namo namo vaang manasaika bhUmaye ।  
+
+namo namo ananta mahaavibhUtaye
+
+namo namo ananta dayaika sindhave ॥  
+
+Swamy Adidevananda’s Translation: Obeisance again and again to You who are beyond the reach of speech (Vaak) and mind; obeisance again and again to You who are the sole object of speech and mind; obeisance again and again to You of infinite great powers; obeisance again and again to You, the one ocean of infinite mercy.
+</details>
+
 <details><summary>MS Rajajee (En)</summary>
 
 337 Obeisance again and again to you, who are beyond the reach of speech and mind, to You who are the sole object of speech and mind, to You of infinite great powers, to You of infinite mercy.
@@ -882,6 +1243,7 @@ An alternate interpretation has also been given to this sloka. Creation, sustena
 In this sloka, Sri Yamuna offers obeisance to the Lord, after referring to the greatness of the Lord. The Lord is beyond the reach of speech and mind. The Lord is smaller than the smallest and bigger tha he biggest. The Lord Himself has said in the Gita (Chapter X) "......There is no limit to My divine manifestations...Every such ing as is glorious, brilliant and powerful, know that to be a partial manifestation of My glory." The Lord is therefore beyond the reach of speech and mind.
 
 It may appear, as a first reaction, that there is a contradiction between the first senten of the sloka which says that the Lord is beyond the reach of the speech and mind and the second sentence which says that the Lord the sole object of the mind and speech. There is really no contradiction, because in the second sentence what is referred is the "object" (ie) what is sought to be achieved. The glory of the Lord may be beyond description but if the bject is the attainment of the Lord it is possible because the Lord can do anything (He is infinitely powerful) including making us attain Him and He is: finitely merciful ("ananta maha vibhutaye, ananta dayaika sindhave"). The Lord himself has said in the Gita (Chapter IX) "Fix your mind on me, be devoted to Me, worship me and make obeisance to Me; thus linking yourself with me and entirely depending on me, you shall come to me..." Again in Chapter X it is said ".....!n order to shower My grace on them, I, dwelling in their heart, dispel the darkness born of ignorance, by the shining light of wisdom.....On those ever united through meditation with Me and worshipping Me with love, I confer that Yoga of wisdom, through which they come to Me..." In this connection, one may peruse sloka 19 of Mukunda Mala which also speaks about the immeasurable transcendence of the Lord. Says Kulasekhara Alwar "Once the Lord has been seen, this planet becomes a speck of dust, all the waters of the ocean become just a faint sigh, all space but a minute hole, gods like Brahma and Rudra insignificant manifestations and the denizens of the heavens become like small insects. Indeed, the magnificence of the Lord transcends all limitations...." In this sloka, Alavandar uses the words "Namo namo" in every line. This is to emphasise the depth of devotion he has for the Lord.
+</details>
 </details>
  
 

@@ -3,9 +3,13 @@ title = "०१ प्रमेयस्य द्रव्याद्रव्
 
 +++
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वासुदेवः</summary>
 
 अथ चतुर्थो ऽवतारः ।
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -16,6 +20,8 @@ title = "०१ प्रमेयस्य द्रव्याद्रव्
 **द्रव्यम्** उपादानम् ।  
 अवस्थाश्रयम् **उपादानम्** ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>अण्णरङ्गाचार्यः</summary>
 
@@ -50,10 +56,21 @@ title = "०१ प्रमेयस्य द्रव्याद्रव्
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+1. After explaining the means of knowledge, we now explain the objects of knowledge (*prameya*). That which is to be known in a full and definite manner is called *prameya*. It is of two kinds: substance (*dravya*) and non-substance (*adravya*). A substance is an underlying material basis (*upādāna*); more precisely, that which serves as the substratum of successive states is an *upādāna*.
+</details>
 
 <details><summary>मूलम्</summary>
 
 १. प्रमाणनिरूपणानन्तरम् प्रमेयं निरूप्यते । प्रकर्षेण मेयम् प्रमेयम् । तच्च द्विविधम् – द्रव्याद्रव्यभेदात् । द्रव्यम् उपादानम् । अवस्थाश्रयमुपादानम् ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+1. Having explained the *pramāṇas*, we now explain the *prameyas*, the things to be known. A thing that is to be known correctly and thoroughly is a *prameya*. It is of two kinds: substance and non-substance. Substance is a material or underlying cause. That which serves as the support for varying states is an underlying material basis.
+</details>
+
 </details>
 
 
@@ -65,20 +82,33 @@ title = "०१ प्रमेयस्य द्रव्याद्रव्
 इति चेत्, उच्यते ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>शिवप्रसादः (हिं)</summary>
 
 प्रश्न उठता है कि — वैशेषिक आदि ने पदार्थों को सात भागों में विभक्त किया है— द्रव्य, गुण, कर्म, सामान्य, विशेष, समवाय और अभाव; अतएव पदार्थों के द्रव्य एवं अद्रव्य यह दो ही विभाग सिद्धान्त में कैसे किया जाता है ? तो इसका उत्तर यह है कि — 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+2. Objection: Other systems enumerate six or more categories beginning with substance, quality, action, and universal. How, then, can all knowables be divided simply into substance and non-substance? Reply: 3.
+</details>
 
 <details><summary>मूलम्</summary>
 
 २. ननु “द्रव्यगुणकर्मसामान्य” – इत्यादिना मतान्तरस्थैः षोढा परिगणनात् कथं द्रव्याद्रव्यभेदेन द्विधा समर्थनम्? इति चेत्, उच्यते ।
 </details>
 
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+2. Other schools classify entities into categories such as substance, quality, action, and universal, sometimes making six categories. One may therefore ask how it is proper for us to divide *prameya* into only substance and non-substance. The answer follows.
+</details>
+
 <details><summary>वासुदेवः</summary>
 
 **द्रव्याद्रव्येति** । ननु द्रव्यसिद्धावेवाद्रव्यसिद्धिः । अद्द्रव्यस्य द्रव्यप्रतियोगित्वेन द्रव्यासिद्धावसिद्धेः । तथा द्रव्यम् अप्य् अद्रव्य-सिद्धि-पूर्वकम् एव । अवस्थाश्रयत्वं द्रव्यत्वम् इति हि द्रव्यलक्षणं वाच्यम् । तच् च न संभवति । अवस्थाया अद्रव्यत्वेनाद्रव्या-सिद्धाववस्थाया अनिरूपणात् । तथा चान्योन्य-सापेक्षत्वाद् द्रव्यम् अद्रव्यम् इति द्वयम् अपि न सिध्यतीति चेन्मैवम् । किं द्रव्याद्रव्ययोर् उपलम्भानुपपत्तिर् अन्योन्यापेक्षयोच्यते, व्यवहारानुपपत्तिर् वा । न तावद् उपलम्भानुपपत्तिः । एकस्मिन् नेव क्षणे विशेषण-विशेष्ययोर् एक-ज्ञान-ग्रहण-योग्ययोर् विशेषण-विशेष्य-भावेनोपलम्भात् । नापि व्यवहारानुपपत्तिः । व्यवहारो हि व्युत्पत्त्यधीनः । व्युत्पत्तिश् च द्रव्याद्रव्य-शब्दयोर् युगपज् जायत एव । युगपद् एवोपलभ्यमानयोर् आधाराधेययोर् अनयोर् अनुक्रमाद्-द्रव्याद्रव्य-शब्दौ वाचकाविति । तथा च द्रव्याद्रव्य-शब्दयोर् व्युत्पत्तौ व्यवहारे प्रतीतौ च परस्पर-पौर्वापर्याभावान् न काऽप्य् अनुपपत्तिः ।
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -100,6 +130,8 @@ title = "०१ प्रमेयस्य द्रव्याद्रव्
 
 द्रव्यम् अद्रव्यमिति द्विधा विभाग उपपद्यते।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>अण्णरङ्गाचार्यः</summary>
 
@@ -163,15 +195,26 @@ title = "०१ प्रमेयस्य द्रव्याद्रव्
 पदार्थों का द्रव्य एवं अद्रव्य यह दो विभाग करते हैं । 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+It is unnecessarily cumbersome to posit action as five distinct entities - upward movement, downward movement, contraction, expansion, and locomotion. It is more economical to speak of action simply as motion... ...and that motion itself can be explained through conjunction and separation. Likewise, since configuration or class-character itself accounts for what is called a universal, we do not admit a universal over and above the relevant configuration. If one posits a relation of inherence (*samavāya*), another inherence would be required to connect that inherence with its relata, resulting in infinite regress; the relevant cases can instead be explained through the relation of a qualifier residing in something connected. Again, apart from differentiating attributes such as atomicity in the *jīva* and all-pervasiveness in Īśvara, it is needlessly cumbersome to posit some further independent entity called “particularity” (*viśeṣa*). Since action, universal, particularity, and inherence are therefore not accepted as independent substances or categories, the twofold classification into substance and non-substance is justified.
+</details>
 
 <details><summary>मूलम्</summary>
 
 ३. उत्क्षेपणापक्षेपणाकुञ्चनप्रसारणगमनभेदात् कर्म पञ्चधावस्थितमिति कल्पने गौरवात् “चलनात्मकं कर्म” इत्येकधैवोपपत्तेः तस्यापि संयोगमादायैवोपपत्तेः, संस्थानमेव जातिरिति संस्थानातिरेकिसामान्यानङ्गीकारात्, समवाये समवायान्तराङ्गीकारे अनवस्थानात्, तस्यापि संयुक्तविशेषणतयैवोपपत्तेः, जीवेश्वरयोरणुत्वविभु- त्वादिविभाजकधर्ममन्तरेण “विशेष” इति किञ्चित्पदार्थान्तराङ्गीकारे गौरवाच्च कर्म- सामान्यविशेषसमवायानाम् पृथक्त्वेनानङ्गीकारात् द्रव्यमद्रव्यमिति द्विधा विभाग उपपद्यते।
 </details>
 
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+3. It is needlessly elaborate to posit five distinct kinds of action - upward movement, downward movement, contraction, expansion, and locomotion. It is sufficient and more reasonable to treat them under the single notion of motion... It is proper to define action simply as motion, because the fivefold analysis would introduce needless conceptual complexity, and the phenomena involved can be explained by conjunction and related relations. In the same way, the configuration that grounds common recognition can itself account for what others call *jāti*; there is no need to posit an additional universal over and above it. If one accepts *samavāya* in order to connect entities, a further *samavāya* would have to connect that relation to its relata, producing an infinite regress. The relevant relation can instead be explained through a connected qualifier and its substratum. Likewise, the distinguishing properties of the *jīva* and Īśvara - such as atomicity and all-pervasiveness - are sufficient to distinguish them; to posit an additional independent category called *viśeṣa* would be needless multiplication. Since action, universal, particularity, and inherence are not accepted by us as separate fundamental categories, the twofold division of *prameya* into substance and non-substance is entirely reasonable.
+</details>
+
 <details><summary>वासुदेवः</summary>
 
 **गौरवाद् इति** । तत्तद्-दिग्-भेदेन दश-विधत्वस्यापि प्रसङ्गाच् चेत्य् अपि बोध्यम् । **संयोगम् आदायेति** । यो हि संयोगः कर्म-जन्यतया ऽभ्युपेयते स एव तादृश-कर्म-हेतुतया ऽभ्युपगतैः प्रयत्नादृष्टादिभिर् जन्यताम् । न तु मध्ये कर्म । गौरवात् । न हि मध्ये किमपि विशदम् उपलभ्यते । येन गौरव-परिहारः स्यात् । तथा च संयोग एव कर्म । ननु तथात्वे भूतल-घटयोः संयोगो यावद् उपलभ्यते तावद् घटश् चलतीति व्यवहारः कुतो न भवतीति चेन् न । संयोग-संतान-नैरन्तर्य-प्रतीतेश् चलतीति व्यवहार-हेतुत्वाङ्गीकारेणा-दोषात् । यथा भ्रमणे सत्य् अपि प्रतिक्षणं न भ्रमतीति व्यवहारः किंतु निरन्तरतया ऽनुसंधीयमानेष्व् एव क्षणेषु तथैवात्रेति बोध्यम् । न च कर्मणा संयुज्यत इति पृथग्-व्यपदेशाद् भेद-सिद्धिर् इति वाच्यम् । तत्र कर्म-शब्दस्य पूर्व-संयोग-विश्लेषार्थकत्वात् । **संस्थानम् एवेति** । तद् उक्तं श्रीभाष्ये - संस्थानातिरेकिणो ऽनेकेष्व् एकाकार-बुद्धि-बोध्यस्यादर्शनात् तावतैव गोत्वादि-जाति-व्यवहारोपपत्तेर् अतिरेक-वादे ऽपि संस्थानस्य संप्रतिपन्नत्वाच् च संस्थानम् एव जातिः, इति । संस्थानम् अवयव-संनिवेशः । किं चानुवृत्त-धीर् एव सर्वत्र जाति-सद्भावे प्रमाणम् इति वदद्भिः सर्व-शरीरेषु शरीरत्व-जातिः कुतो न स्वीक्रियते । पृथिवीत्वादिना सांकर्याद् इति चेद् घटत्वम् अपि तथैवास्तु । तस्यापि पृथिवीत्वादिना सांकर्यात् । सुवर्णस्य तैजसत्वेन पृथिवीत्वाभाववति सुवर्ण-घटे घटत्वस्य विद्यमानत्वात् । **समवायस्येति** । समवायो हि न प्रत्यक्षः । अपृथक्-सिद्धयोर् वस्तुनोः स्वरूपाद् भिन्नस्य समवायाख्य-संबन्धस्यानुपलभ्यमानत्वात् । ननु घटत्व-विशिष्ट इत्य् आदि-व्यवहारानुपपत्त्या स कल्प्यत इति चेत् समवाय-विशिष्ट-व्यवहारानुपपत्त्या पुनर् अपि समवायान्तरं कल्प्यम् इत्य् अनवस्था स्यात् । अथैतद्-अनवस्था-परिहारार्थं घट-घटत्वाभ्याम् एष समवायः स्वभावाद् एव संबध्यत इत्य् उच्यते तर्हि घट-घटत्वे एव स्वभावान् मिथः संबध्येताम् । किंचैवं ज्ञानार्थयोर् अपि विषय-विषयि-भावादिकं स्वभावातिरेकेण समवायवद् अन्यद् एव संबन्धान्तरं कल्प्यं स्यात् । तथा च संयुक्त-विशेषणतैव समवायो नान्यत् पदार्थान्तरम् इति भावः । **जीवेश्वरयोर् इति** । अणुत्वादयो धर्मा एव विशेषा नान्यत् पदार्थान्तरम् । गौरवात् । यद्यपि समेषु जीवेषु मिथो विभाजक-धर्माः स्वाभाविका न सन्ति तथा ऽपि देश-काल-जाति-गुणाकारादि-भेदेनौपाधिकाः सन्त्य् एव । मुक्तानाम् अपि भूत-पूर्वैर् अमुक्त-दशायां विद्यमानैर् उपलक्षणतया ऽवस्थितैर् भेदो ज्ञातुं शक्यते । योगिनश् चामुं भेदं जानन्त्य् एव । ननु समान-जातीयत्वादि-विशेषण-विशिष्टा मुक्तात्मानः परमाणवश् च परस्पर-व्यावर्तक-धर्मवन्तो द्रव्यत्वाद् घटादिवद् इत्य् अनुमानेन विशेष-सिद्धिरिति वाच्यम् । पृथक्त्वेन सिद्ध-साधनात् । यदि पृथक्त्वत्व-रूपैक-जात्या क्रोडीकृतैः पृथक्त्वैर् वस्तूनाम् इतरेतर-व्यावर्तनं न स्याद् इत्य् उच्यते तर्हि विशेषेष्व् अपि तुल्यम् । तेषाम् अपि विशेषत्व-रूपैकोपाधि-क्रोडीकृतत्वात् । किंच कल्प्यमानस्य विशेषस्य न क्वाप्य् उपयोगः । तथा हि - न तावद् ईश्वरस्य भेद-धियम् उत्पादयन्ति विशेषाः । तद्-धियो नित्यत्वात् । नाप्य् अस्माकम् । विशेषाणाम् अस्मद्-अदृश्यत्वाभावात् । नापि योगिनाम् । तेषां सर्वज्ञत्वेन तत्तद्-रूपेण सर्व-वस्तु-प्रकाशो ऽस्त्य् एवेति विशेषानुपयोगात् । पृथक्त्वेन सिद्धेश् चेति ।
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -183,6 +226,8 @@ title = "०१ प्रमेयस्य द्रव्याद्रव्
 अत्यन्तान्योन्याभावौ तु धर्म्य्-अन्तर-स्वरूपाव् एव ।  
 एतस्य प्रत्यक्षे ऽन्तर्भावः पूर्वमुक्तः ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>अण्णरङ्गाचार्यः</summary>
 
@@ -207,10 +252,19 @@ title = "०१ प्रमेयस्य द्रव्याद्रव्
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+4. By the same reasoning the view that absence (*abhāva*) is a seventh independent category is also rejected, because absence is of the nature of another positive state. Prior absence (*prāgabhāva*) is the series of prior states; destruction or posterior absence (*pradhvaṃsābhāva*) is the series of subsequent states. Absolute absence and mutual absence are themselves the natures of other distinct substrata. It was already stated that cognition of absence is included in perception.
+</details>
 
 <details><summary>मूलम्</summary>
 
 ४. एतेनाभावस्सप्तमपदार्थ इत्यपि निरस्तम् । अभावस्य भावान्तररूपत्वात् । प्रागभावो नाम पूर्वावस्थापरम्परा । प्रध्वंसाभावो नाम उत्तरावस्थापरम्परा अत्यन्तान्योन्याभावौ तु धर्म्यन्तर( गतविशेष )स्वरूपावेव । एतस्य प्रत्यक्षेऽन्तर्भावः पूर्वमुक्तः ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+4. The preceding account also rejects the doctrine that absence is a seventh independent category, for an absence is itself reducible to another positive state. The prior absence of a thing is the continuum of the states that precede its production. Its destruction is the continuum of the states subsequent to its destruction. Absolute absence and mutual absence are simply the natures of other distinct things. We have already said that cognition of absence is included in perception.
 </details>
 
 <details><summary>वासुदेवः</summary>
@@ -218,11 +272,15 @@ title = "०१ प्रमेयस्य द्रव्याद्रव्
 **अभावस्येति** । यो देश-कालादि-भेदो वस्तु-स्वभाव-नियामकः स एव लाघवाद् अभाव-व्यवहारस्यापि नियामको ऽस्तु । किम् अतिरिक्ताभाव-कल्पनेन । अनुपलब्धेश् च । न च रूपादीनाम् अप्य् आश्रय-व्यतिरेकेणानुपलम्भात् त्याग-प्रसङ्ग इति वाच्यम् । तेषाम् अनन्यथा-सिद्ध-बुद्धि-सिद्धत्वात् । अभावस्य तु भाव-विशेषैर् एवान्यथा-सिद्धत्वेन त्यागः समुचित एव । अथ भावस्य कथम् अभावत्वम् इति चेद् भवतो ऽपि कथम् अभावाभावस्य भावत्वम् इति विभावय । **प्रागभाव इति** । अतिरिक्त-प्रागभाव-वादिनो ऽपि क्वचित् प्रागभावस्य भाव-रूपत्वम् आवश्यकम् एव । घट-ध्वंसस्य यः प्रागभावः स घट-रूपो घट-प्रागभाव-रूपश् चेति द्वि-प्रकार इति तेनैवोक्तत्वात् । एवम् एव प्रध्वंसाभावे ऽपि । घट-प्रागभावस्य यो ध्वंसः स घट-रूपो घट-ध्वंस-रूपश् चेति । **धर्म्यन्तर-स्वरूपौ** । अधिकरण-स्वरूपौ ।
 </details>
 
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 उपादानं द्रव्यम् इत्युक्तम् ।  
 गुणाश्रयो द्रव्यम् इति सामान्य-लक्षणं सम्भवति ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>अण्णङ्गराचार्यः</summary>
 
@@ -244,9 +302,20 @@ title = "०१ प्रमेयस्य द्रव्याद्रव्
 यतीन्द्रमतदीपिकाकार ने द्रव्य का एक और लक्षण किया है, वह है— जो गुणों का आश्रय होता है, उसे हम द्रव्य कहते हैं । 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+Substance has been defined as an underlying material basis. A general definition may also be given: that which serves as the substratum of qualities is a substance.
+</details>
 
 <details><summary>मूलम्</summary>
 
 उपादानं द्रव्यमित्युक्तम् । गुणाश्रयो द्रव्यमिति सामान्यलक्षणं सम्भवति ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+We have also defined substance as an underlying material cause. More generally, anything that serves as the support of qualities is a substance.
+</details>
+
 </details>
 

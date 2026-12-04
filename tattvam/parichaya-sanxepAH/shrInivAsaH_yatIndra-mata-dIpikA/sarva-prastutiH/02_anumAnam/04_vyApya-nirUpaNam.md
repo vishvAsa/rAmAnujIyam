@@ -8,15 +8,28 @@ title = "०४ व्याप्य-निरूपणम्"
 ७. व्याप्यं साधनं लिङ्गम् इत्य् अनर्थान्तरम् ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>शिवप्रसादः (हिं)</summary>
 
 अनुवाद – व्याप्य, साधन तथा लिङ्ग, ये तीनों शब्द एक ही अर्थ के वाचक हैं।
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+7. The terms *vyāpya*, *sādhana*, and *liṅga* do not denote different things here; they refer to the same inferential reason in different respects.
+</details>
 
 <details><summary>मूलम्</summary>
 
 ७. व्याप्यं साधनं लिङ्गम् इत्यनर्थान्तरम् ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+7. *Vyāpya*, *sādhana*, and *liṅga* are not three different entities here; the three terms refer to the same inferential factor.
+</details>
+
 </details>
 
 
@@ -27,6 +40,8 @@ title = "०४ व्याप्य-निरूपणम्"
 पञ्च रूपाण्य् अपि सन्ति ।  
 तानि च पक्ष-सत्त्वम्, स-पक्ष-सत्त्वम्, विपक्षात् व्यावृत्तिः, अ-बाधित-विषयत्वम्, अ-सत्-प्रतिपक्षत्वं चेति ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
@@ -56,10 +71,21 @@ title = "०४ व्याप्य-निरूपणम्"
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+8. The inferential reason has two principal features that are limbs of inference: pervasion (*vyāpti*) and presence in the subject (*pakṣadharmatā*). It is also spoken of as possessing five characteristics: presence in the subject (*pakṣa-sattva*), presence in similar instances (*sapakṣa-sattva*), absence from dissimilar instances (*vipakṣa-vyāvṛtti*), an uncontradicted object (*abādhita-viṣayatva*), and absence of an equally strong counter-reason (*asat-pratipakṣatva*).
+</details>
 
 <details><summary>मूलम्</summary>
 
 ८. तस्य द्वे रूपे अनुमित्यङ्गभूते – व्याप्तिः पक्षधर्मता चेति । पञ्चरूपाण्यपि सन्ति । तानि च पक्षसत्त्वम्/धर्मत्वम्/व्यापकत्वम्, सपक्षसत्त्वम् (सपक्षे सत्त्वम्), विपक्षात् व्यावृत्तिः, अबाधितविषयत्वम्, असत्प्रतिपक्षत्वं चेति ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+8. The inferential reason has pervasion and subjecthood-presence as two essential forms, both limbs of *anumiti*. More fully it possesses five characteristics: it occurs in the subject, occurs in positive homologous instances, is absent from contrary instances, concerns a conclusion not defeated by a stronger *pramāṇa*, and has no equally strong counter-inference.
+</details>
+
 </details>
 
 
@@ -68,6 +94,8 @@ title = "०४ व्याप्य-निरूपणम्"
 ९. सिसाधयिषित-धर्म-विशिष्टो धर्मी **पक्षः** ।  
 यथा अग्निमत्त्वादि-साधने पर्वतादिः ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
@@ -82,20 +110,34 @@ title = "०४ व्याप्य-निरूपणम्"
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+9. The subject (*pakṣa*) is the substantive qualified by the property one wishes to establish. Thus, in establishing possession of fire and the like, a mountain is the subject.
+</details>
 
 <details><summary>मूलम्</summary>
 
 ९. सिसाधयिषितधर्मविशिष्टो धर्मी पक्षः । यथा अग्निमत्त्वादिसाधने पर्वतादिः ।
 </details>
 
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+9. The entity that possesses the property which we desire to establish through inference is the *pakṣa*. Thus, when fire is to be established, the mountain is the *pakṣa*.
+</details>
+
 <details><summary>वासुदेवः</summary>
 
 **पर्वतादिर् इति** । तथा च तादृश-पर्वतादिरूप-पक्ष-वृत्तित्वं धूमादेर् अस्तीति प्रथम-रूप-संगतिः । **सिसाधयिषित-सजातीयेति** । सिसाधयिषितो धर्मः पर्वतादि-वृत्तिर् वह्निस् तत्-सजातीयो महानसादिवृत्तिर् वह्निस् तादृश-वह्निरूप- धर्मवान् इत्य् अर्थः । 
 </details>
+
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 १०. सिसाधयिषित--स-जातीय--धर्मवान् **स-पक्षः** । यथा महानसादिः ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
@@ -108,10 +150,19 @@ title = "०४ व्याप्य-निरूपणम्"
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+10. A similar instance (*sapakṣa*) is that which possesses a property of the same kind as the property to be established, as in a kitchen and similar places.
+</details>
 
 <details><summary>मूलम्</summary>
 
 १०. सिसाधयिषितसजातीयधर्मवान् सपक्षः । यथा महानसादिः ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+10. A *sapakṣa* is an example possessing the same type of property as the one we wish to prove by inference. A kitchen and similar places are examples, because there too the concomitance of smoke and fire is observed.
 </details>
 
 <details><summary>वासुदेवः</summary>
@@ -119,10 +170,14 @@ title = "०४ व्याप्य-निरूपणम्"
 **महानसादिर् इति** । तथा च तादृश-महानसादि-रूप-सपक्ष-वृत्तित्वं धूमादेर् अस्तीति द्वितीय-रूप-संगतिः । 
 </details>
 
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ११. साध्य-तज्-जातीय-शून्यो विपक्षः । यथा महाह्रदः (महाह्रदादिः) ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
@@ -138,15 +193,26 @@ title = "०४ व्याप्य-निरूपणम्"
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+11. A dissimilar instance (*vipakṣa*) is one devoid of the probandum and anything of that relevant kind, as in a great lake and similar places.
+</details>
 
 <details><summary>मूलम्</summary>
 
 ११. साध्यतज्जातीयशून्यो विपक्षः । यथा महाह्रदः ।
 </details>
 
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+11. A *vipakṣa* is an instance devoid of the probandum and the relevant similar property. A lake is an example, for fire is absent there.
+</details>
+
 <details><summary>वासुदेवः</summary>
 
 **महाह्रद इति** । तथा च तादृश-महाह्रदरूप-विपक्षावृत्तित्वं धूमस्यास्तीति तृतीय-रूप-संगतिः । 
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -157,6 +223,8 @@ title = "०४ व्याप्य-निरूपणम्"
 यथा – “महाह्रदो ऽग्निमान्” इत्यादि ।  
 तद्-अभावस्तु (तदभाववत्त्वम्) **अ-बाधित-विषयत्वम्** ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
@@ -172,10 +240,19 @@ title = "०४ व्याप्य-निरूपणम्"
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+12. When a stronger *pramāṇa* has certainly established the absence of the probandum in the subject, the inferential reason is said to have a contradicted object (*bādhita-viṣayatva*), as in “the great lake possesses fire.” The absence of such contradiction is *abādhita-viṣayatva*.
+</details>
 
 <details><summary>मूलम्</summary>
 
 १२. प्रबलेन प्रमाणेन पक्षे निश्चितसाध्याभाववत्त्वम् बाधितविषयत्वम् । यथा – “महाह्रदोऽग्निमान्” इत्यादि । तदभावस्तु (तदभाववत्त्वम्) अबाधितविषयत्वम् ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+12. When a powerful *pramāṇa* has certainly shown that the probandum is absent in the subject, the inference has a contradicted object. “The lake possesses fire” is an example. The absence of this defect is *abādhita-viṣayatva*.
 </details>
 
 <details><summary>वासुदेवः</summary>
@@ -183,10 +260,14 @@ title = "०४ व्याप्य-निरूपणम्"
 चतुर्थं दर्शयति - **प्रबलेनेति** । 
 </details>
 
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 १३. सम-बलतया प्रतीयमान-प्रमाणोपरोधाभावो **ऽसत्-प्रतिपक्षत्वम्** ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
@@ -199,14 +280,26 @@ title = "०४ व्याप्य-निरूपणम्"
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+13. The absence of an opposing reason supported by a *pramāṇa* of equal strength is *asat-pratipakṣatva*.
+</details>
 
 <details><summary>मूलम्</summary>
 
 १३. समबलतया प्रतीयमानप्रमाणोपरोधाभावोऽसत्प्रतिपक्षत्वम् ।
 </details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+13. When there is no opposing reason of equal evidential strength against the reason being presented, there is *asat-pratipakṣatva*.
+</details>
+
 <details><summary>वासुदेवः</summary>
 
 पञ्चमं दर्शयति - **समबलतयेति** । 
+</details>
+
 </details>
 
 
@@ -223,15 +316,28 @@ title = "०४ व्याप्य-निरूपणम्"
 १४. एवम्-भूतं व्याप्यं द्वि-विधम् – अन्वय-व्यतिरेकि-केवलान्वयि-भेदात् ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>शिवप्रसादः (हिं)</summary>
 
 अनुवाद — उपर्युक्त प्रकार का व्याप्य दो प्रकार का होता है - अन्वयव्यतिरेकी और केवलान्वयी । 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+14. A pervaded reason possessing these features is of two accepted kinds: one supported by both positive and negative concomitance (*anvaya-vyatirekin*) and one supported by positive concomitance alone (*kevalānvayin*).
+</details>
 
 <details><summary>मूलम्</summary>
 
 १४. एवम्भूतं व्याप्यं द्विविधम् – अन्वयव्यतिरेकिकेवलान्वयिभेदात् ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+14. The inferential reason of the sort described is divided into types such as one with both positive and negative concomitance and one with positive concomitance alone.
+</details>
+
 </details>
 
 
@@ -245,6 +351,8 @@ title = "०४ व्याप्य-निरूपणम्"
 “योऽनग्निस् स निर्धूमः, यथा महाह्रद (ह्रद)” इति ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>शिवप्रसादः (हिं)</summary>
 
 पूर्वोक्त पाँच रूपों से सम्पन्न व्याप्य अन्वयव्यतिरेकी होता है । जैसे— पर्वत अग्निवाला है, व्याप्य क्योंकि वह धूमवाला है । जो-जो धूमवाला होता है, वह वह अग्नि वाला होता है; जैसे  - महानस ।  
@@ -257,10 +365,21 @@ title = "०४ व्याप्य-निरूपणम्"
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+**[Editorial reconstruction: the transcript momentarily describes the division inconsistently; the next two sections make the intended two accepted types clear, with *kevala-vyatirekin* rejected later.]** 15. A *vyāpya* possessing the five characteristics stated above and established through both positive and negative concomitance is an *anvaya-vyatirekin*. For example: “The mountain possesses fire because it possesses smoke. Whatever possesses smoke possesses fire, as does a kitchen. Whatever does not possess fire is smokeless, as is a great lake.” 16.
+</details>
 
 <details><summary>मूलम्</summary>
 
 १५. पूर्वोक्तपञ्चरूपोपपन्नं व्याप्यम् अन्वयव्यतिरेकि । यथा – “पर्वतोऽग्निमान् धूमवत्त्वात्, यो यो धूमवान् स सोऽग्निमान्, यथा “महानसः” “योऽग्निः स निर्धूमः, यथा महाह्रद” इति ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+15. The inferential reason possessing the five characteristics described above and supported by both positive and negative concomitance is called *anvaya-vyatirekin*. Its form is: “The mountain has fire because it has smoke. Whatever has smoke has fire, as in a kitchen. Whatever lacks fire lacks smoke, as in a lake.” 16.
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -269,6 +388,8 @@ title = "०४ व्याप्य-निरूपणम्"
 यथा – “ब्रह्म शब्द-वाच्यं, वस्तुत्वात्, घटवत्” ।  
 विपक्षाभावात् केवलान्वयि चतू-रूपोपपन्नम् ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
@@ -280,10 +401,21 @@ title = "०४ व्याप्य-निरूपणम्"
 केवलान्वयी अनुमान – इसमें केवल अन्वयव्याप्ति का ही ग्रहण होता है । जैसे— ब्रह्म शब्दवाच्य है, क्योंकि वह घट के समान वस्तु है । जो-जो वस्तु वस्तु होती है, वह वह शब्दवाच्य अवश्य होता है । ऐसी कोई भी वस्तु नहीं है, जो शब्दवाच्य न हो, अतएव यहाँ विपक्ष कुछ है ही नहीं । विपक्ष के न होने से इसमें व्यतिरेकव्याप्ति का ग्रहण नहीं होता है । इसीलिए केवलान्वयी हेतु भी विपक्षव्यावृत्तत्व नामक रूप से रहित होने के कारण अपने चार रूपों से ही युक्त होता है । 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+A reason of that kind for which there is no dissimilar instance is a *kevalānvayin*. For example: “Brahman is denotable by a word because it is an entity, like a pot.” Since no *vipakṣa* exists, the *kevalānvayin* has only four of the five characteristics.
+</details>
 
 <details><summary>मूलम्</summary>
 
 १६. तादृशमेव विपक्षरहितं व्याप्यं केवलान्वयि । यथा – “ब्रह्म शब्दवाच्यं, वस्तुत्वात्, घटवत्” । विपक्षाभावात् केवलान्वयि चतूरूपोपपन्नम् ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+A reason of the same general kind for which no contrary instance exists is called *kevalānvayin*. An example is: “Brahman is denotable by a word because it is an entity, like a pot.” Since there is no *vipakṣa*, the *kevalānvayin* has only four of the usual five marks.
+</details>
+
 </details>
 
 
@@ -292,6 +424,8 @@ title = "०४ व्याप्य-निरूपणम्"
 १७. केवल-व्यतिरेकिणि साध्याप्रसिद्धेस्  
 तद्-व्यतिरेक-व्याप्तिर् दुर्ग्रहा । अतः केवल-व्यतिरेकि-निरासः ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
@@ -306,21 +440,35 @@ title = "०४ व्याप्य-निरूपणम्"
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+17. In a merely negative reason (*kevala-vyatirekin*), the probandum is not independently established, and therefore the negative pervasion itself is difficult to apprehend. Hence the *kevala-vyatirekin* is rejected.
+</details>
 
 <details><summary>मूलम्</summary>
 
 १७. केवलव्यतिरेकिणि साध्याप्रसिद्धेस्तद्व्यतिरेकव्याप्तिर् दुर्ग्रहा । अतः केवलव्यतिरेकिनिरासः ।
 </details>
 
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+17. In *kevala-vyatirekin* inference the probandum has not already been established in any positive homologous instance, so its negative pervasion cannot be properly grasped. Therefore we reject *kevala-vyatirekin* inference.
+</details>
+
 <details><summary>वासुदेवः</summary>
 
 **साध्याप्रसिद्धेर् इति** । यथा पृथिवी गन्धवती पृथिवीत्वाद् इत्य् अत्र गन्धो न प्रसिद्धः । पक्ष एव प्रसिद्धश् चेत् सिद्ध-साधनम् । सपक्षे चेत् केवल-व्यतिरकित्व-हानिः । विपक्षे चेद् व्याघातः । अप्रसिद्धे च साध्ये तद् अभाव-व्याप्तिर् दुर्ग्रहा । प्रतियोगि-प्रमितिं विना ऽभाव-प्रमितेर् अयोगात् । नन्व् अस्त्वेवं भाव-साध्यक-स्थले । पृथिवीतरेभ्यो भिद्यते गन्धवत्वाद् इत्य् आद्य्-अभाव-साध्यक-स्थले त्व् अभावाभावस्य भावरूपत्वेन तस्य च भावस्य प्रतियोगि-प्रमितिं विना ऽपि सिद्धत्वात् तद्व्याप्तिः सुग्रहैवेति चेद् भ्रान्तो ऽसि । व्यतिरेकस्य भावात्मत्वे ऽपि व्यतिरेक-व्याप्ति-कथनावस्थायां साध्य-अभावरूपतया कथनम् अवश्यंभावि । यदितरेभ्यो न भिद्यते तद् गन्धवन् न भवतीति हि व्यतिरेक-व्याप्ति-कथनम् । अन्यथा साध्य-प्रतिभटत्वाभावे व्यतिरेक-व्यवहारानुपपत्तेः । ननु शब्दः पृथिव्य्-आद्य्-अष्टद्रव्यातिरिक्त-द्रव्याश्रितः, शब्दत्वाद् इत्य् अत्र साध्यस्य द्रव्याश्रितत्व-रूप-सामान्य-रूपेण प्रसिद्धिर् अस्त्येव । शब्दः क्वचिद् आश्रितो गुणत्वाद् इत्य् अनुमानेन तत्-सिद्धेर् इति चेन् न । सामान्य-रूपेण प्रसिद्धि-सत्त्वे ऽपि साध्यतावच्छेदक-रूपेण प्रसिद्ध्य्-अभावात् । धूम-वह्नि-संबन्ध-प्रतिपत्तौ पदार्थत्वेन तयोः प्रतीतेर् अतन्त्रत्वात् । 
 </details>
+
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 १८. केवलान्वयिनि अन्वयव्यतिरेकिणि च अत्यन्तातीन्द्रियार्थगोचरता निरस्ता +++(शब्दस्य हि च तत्रौचित्यात्)+++ ।
 </details>
 
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
@@ -336,8 +484,19 @@ title = "०४ व्याप्य-निरूपणम्"
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+18. In both the *kevalānvayin* and the *anvaya-vyatirekin*, the claim that inference can have as its object something absolutely beyond all possible sensory relation is rejected.
+</details>
 
 <details><summary>मूलम्</summary>
 
 १८. केवलान्वयिनि अन्वयव्यतिरेकिणि च अत्यन्तातीन्द्रियार्थगोचरता निरस्ता ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+18. In both *kevalānvayin* and *anvaya-vyatirekin* inference, we reject the idea that inference can establish an object utterly beyond any possible basis for apprehending a concomitance.
+</details>
+
 </details>

@@ -19,6 +19,8 @@ title = "०२ स्वतः-प्रमाणं स्व-प्रका�
 आहाङ्कारिक+++(-चक्षुः)+++-तैजस+++(-प्रकाश)+++-भेदाद् भेदः ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>अण्णङ्गराचार्यः</summary>
 
 **'स्वतः प्रामाण्य**मिति । यथावस्थितवस्तुग्रहणस्वाभाव्यात् ज्ञानानां स्वतः प्रामाण्यम् । क्वचिद्दोषबलादप्रामाणमिति भावः । ज्ञानं ज्ञानान्तरेणैव गृह्यते । न स्वत इति तार्किकादीनां मनम् ।  
@@ -29,7 +31,6 @@ title = "०२ स्वतः-प्रमाणं स्व-प्रका�
 इत्यादिना । अत्र ज्ञानं प्रकाशत इति स्वव्यवहारे स्वसजातीयान्तरानपेक्षः स्वसम्बन्धादर्थान्तरे तद्व्यवहारहेतुत्वात् । योऽर्थान्तरे स्वसम्बन्धाद्यद्व्यवहारहेतुः स स्वस्मिन्तव्द्यवहारे न स्वसजातीयान्तरापेक्षः । यथा सत्ता । सा हि घटादावस्तीति व्यवहारहेतुः 'सत्ता सती'ति स्वव्यवहारे न सत्तान्तरापेक्षा । इत्यपि ज्ञानस्य स्वयम्प्रकाशत्वसाधनं श्रीभाष्यादौ निरूपितमनुसन्धेयम् । स्वयम्प्रकाशत्वं ज्ञानस्य वर्तमानदशायां स्वाश्रयं प्रत्येवेति बोध्यम् । आहङ्कारिकतैजसयोर्भेदात् -- आहङ्कारिकत्वतैजसत्वाभ्यां विजातीयत्वात् ।  
 **'भेदः'** इति पदमधिकं प्रतीयते ।
 </details>
-
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
@@ -153,15 +154,26 @@ title = "०२ स्वतः-प्रमाणं स्व-प्रका�
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+4. Every cognition is intrinsically valid (*svataḥ-pramāṇa*) and self-luminous. This may be established inferentially: the cognition under dispute, with respect to the practical awareness concerning itself, functions without depending upon another cognition of its own kind, because it produces that practical awareness without requiring a relation to something homogeneous with itself - like an object, a sense-organ, or a lamp. Nor are the eye and light homogeneous, because the eye is produced from *ahaṃkāra* whereas light is of the nature of *tejas*.
+</details>
 
 <details><summary>मूलम्</summary>
 
 ४. सर्वं ज्ञानं स्वत एव प्रमाणं स्वयम्प्रकाशं च । विप्रतिपन्ना संवित् स्वगतव्यवहारम् प्रति स्वाधीनकिञ्चित्कारा, स्वजातीयसम्बन्धानपेक्ष व्यवहार-हेतुत्वात्, अर्थेन्द्रियदीपवत् । न च चक्षुरालोकयोः सजातीयत्वम्, आहाङ्कारिक- तैजसभेदाद्भेदः ।
 </details>
 
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+4. Every cognition is intrinsically authoritative and self-luminous. Its self-luminosity may also be demonstrated by inference: the cognition under discussion functions independently in producing awareness and practical usage concerning itself; it does not require another cognition of its own class in order to make itself known. Objects, lamps, and sense-organs provide comparable cases of things that produce their relevant effects without requiring another homogeneous item. The eye and illumination are not homogeneous: the eye arises from *ahaṃkāra*, whereas light arises from the principle of *tejas*.
+</details>
+
 <details><summary>वासुदेवः</summary>
 
 **स्वत एवेति** । तद् उक्तं सर्वार्थसिद्धौ - “घटो ऽस्तीति ज्ञानम् उत्पद्यते । तत्र विषयास्तित्वम् एव प्रामाण्यम् । तत् तु तेनैव ज्ञानेन प्रतीयते । अतः स्वतः प्रामाण्यं प्रतीयते । यत्र पुनः शुक्तौ रजत-ज्ञानम् उत्पद्यते, तत्रापि 'रजताम् अस्ति' इति रजतास्तित्वम् एव प्रतीयते । न पुनर् नास्तित्वं तेनैव ज्ञानेन प्रतीयते । अतो विषयास्तित्वं स्वेन, नास्तित्वं च बाधकेन प्रतीयत इति स्वतः प्रामाण्यप्रतीतिर् अप्रामाण्यप्रतीतिः परत इति विभाग इति । किंच यथा जले उष्ण-स्पर्शस्य न स्वतस्त्वम् । किंतु परतस्त्वम् । तस्य स्वतस्त्वं तु तेजसि प्रसिद्धम् । तथा ज्ञाने प्रमाणत्वस्य यदि परतस्त्वं स्यात् तर्हि तस्यान्यत्र क्वचिद् अपि स्वतस्त्वम् आवश्यकम् । तच् च न संभवति । प्रमाणत्वस्य ज्ञानमात्र-निष्ठत्वात् । अतस् तस्य ज्ञाने स्वतस्त्वम् एवाङ्गीकार्यम् इति समासोक्तौ विस्तरः ।
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -173,6 +185,8 @@ title = "०२ स्वतः-प्रमाणं स्व-प्रका�
 ज्ञानस्यैव आत्मत्वम्  
 इत्य्-आदिपक्षा निरस्ताः ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>अण्णङ्गराचार्यः</summary>
 
@@ -381,10 +395,21 @@ title = "०२ स्वतः-प्रमाणं स्व-प्रका�
 इस बात को यतीन्द्रमतदीपिकाकार मूल के 'अनेन' से 'निरस्ताः' पर्यन्त वाक्य के द्वारा प्रतिपादित करते हैं । 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+5. By this are rejected the doctrines that cognition is momentary, that it lasts only three moments, that ordinary empirical cognition is false just as merely apparent cognition is false, that validity is extrinsic (*parataḥ-prāmāṇya*), that cognition itself is the self, and other such positions.
+</details>
 
 <details><summary>मूलम्</summary>
 
 ५. अनेन ज्ञानस्य क्षणिकत्वं, त्रिक्षणावस्थायित्वं,  प्रातिभासिकवत् व्यावहारिकस्यापि मिथ्यात्वम्, परतः प्रामाण्यम्, ज्ञानस्यैव आत्मत्वम् इत्यादिपक्षा निरस्ताः ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+5. The preceding account rejects the doctrines that cognition is momentary; that it endures for only three moments; that empirical cognition, like merely apparent cognition, is false; that the validity of cognition depends upon something external; that cognition itself is the self; and other such theories.
+</details>
+
 </details>
 
 
@@ -392,6 +417,8 @@ title = "०२ स्वतः-प्रमाणं स्व-प्रका�
 
 ६. “स्तम्भः स्तम्भ” इत्यादि-धारा-वाहिक-ज्ञानं तु एकम् एव ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>अण्णङ्गराचार्यः</summary>
 
@@ -402,8 +429,6 @@ title = "०२ स्वतः-प्रमाणं स्व-प्रका�
 
 इति ॥ 
 </details>
-
-
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
@@ -509,10 +534,19 @@ title = "०२ स्वतः-प्रमाणं स्व-प्रका�
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+6. A continuous cognition such as “pillar, pillar...” is in fact one cognition.
+</details>
 
 <details><summary>मूलम्</summary>
 
 ६. “स्तम्भः स्तम्भ” इत्यादिधारावाहिकज्ञानं तु एकमेव ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+6. A continuous cognition such as “pillar, pillar, pillar...” is one cognition, not a succession of wholly different cognitions.
 </details>
 
 <details><summary>वासुदेवः</summary>
@@ -525,4 +559,6 @@ title = "०२ स्वतः-प्रमाणं स्व-प्रका�
 > चिरम् अप्रतिबन्धेन चिरं तिष्ठति भासकम् ॥ 
 
 इति ।
+</details>
+
 </details>

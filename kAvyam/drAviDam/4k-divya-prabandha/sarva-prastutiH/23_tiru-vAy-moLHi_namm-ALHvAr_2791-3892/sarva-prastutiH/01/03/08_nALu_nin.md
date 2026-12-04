@@ -51,4 +51,216 @@ Even when you die, it is best to die worshiping him:
 
 श्रीदेवियन्नु मुन्दिट्टुकॊण्डु भगवत्कृपॆगॆ पात्ररागबेकॆन्नुवुदु विशिष्टाद्वैतद ऒन्दु तत्त्व.
 </details>
+
+<details><summary>आऱायिरप्पडि (तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ्)</summary>
+
+(नाळु निऩ्ऱडुम्) इप्पडि अनन्यप्रयोजनराय्क्कॊण्डु नम् तिरुवुडैयडिगळ् तम् नलङ्गऴल् वणङ्गवे, इडैविडादे निऩ्ऱु नमक्कु बाधकमाय्, अतिकालसञ्चितमाय्, भगवदनुभवविरोधियाऩ नम्मुडैय कॊडुविऩै यॆल्लाम् वणङ्गिऩ अप्पोदे माळुम्। इऩि ऒरुनाळुम् ऒरु कुऱैयिल्लै। नाम् अपेक्षित्तबडि ऎम्बॆरुमाऩै अनुभविक्कप् पॆऱलाम्, इप्पडि सिरगालङ्गूड बलवत्साध्यमाऩ भक्तियोगत्तै साधिक्कैक्कुक् कालमुम् बलमुमिऩ्ऱिये अन्तिमदशापन्नराऩार् इऴन्दु पोमित्तऩैयो? ऎऩ्ऩिल्; अन्द अन्तिमदशैयिले यागिलुम्, ओरञ्जलिमात्रमादल्, ओरुक्तिमात्रमादल्, ऒरु स्मृतिमात्रमादल् अवऩ् तिऱत्तिले सॆय्य, अन्द भक्तियोगत्तिलुम् नऩ्ऱु ऎऩ्गिऱार्। ८।
+</details>
+
+<details><summary>ऒम्बदिनायिरप्पडि (नञ्जीयर्)</summary>
+
+**नाळुम्निऩ् ऱडुनम पऴमैअङ् गॊडुविऩै युडऩे  
+माळुम्\*ओर् कुऱैविल्लै मऩऩग मलमऱक् कऴुवि\*  
+नाळुम्नम् तिरुवुडै यडिगळ्दम् नलङ्गऴल् वणङ्गि\*  
+माळुम् ओरिडत्तिलुम् वणक्कॊडु माळ्वदु वलमे**
+
+**अव--** ऎट्टाम् पाट्टिल् – ऎम्बॆरुमाऩुडैय भजनीयऩागैक्कु निदानमाऩ श्रियःपदित्वत्तैच् चॊल्लानिऩ्ऱुगॊण्डु, भजनोप क्रमगालत्तिले भजन विरोधि सर्वकर्म निवृत्तियुम् उण्डाम् ऎऩ्गिऱार्।
+
+**व्या--** (नाळुमॆऩ्ऱु तॊडङ्गि) नाळ्दोऱुम् इडैविडादे नलिया निऩ्ऱुळ्ळ पऴैयदाय्मिगवुम् क्रूरमाऩ नम्मुडैय कर्मङ्गळ्, आश्रयिक्कत् तॊडङ्गिऩवाऱे निश्शेषमाग नशिक्कुम्; सर्वेष्टङ् गळुम् पूर्णमाम्। (मऩ्ऩॆऩ्ऱु तॊडङ्गि) “ईश्वरऩ् इवऩो मऱ्ऱैयवर्गळो?” ऎऩ्ऱु तॊडक्कमाऩ मनस्सिलुळ्ळ संशयङ्ग- ळैयॆल्लाम् पोक्कि, श्रीमाऩाय् स्वामियाऩ ऎम्बॆरुमाऩुडैय आश्रितापराधम् पाराद तिरुवडिगळै नाळ्दोऱुम् वणङ्गि। (माळु मॆऩ्ऱु तॊडङ्गि) नॆडुङ्गालङ्गूड साधिक्क वेण्डुम् भक्तियोग त्तै साधिक्कक् कालमुम् करणबाडवमुम् इऩ्ऱिक्के चरमदशापन्न -राऩवर्गळ् इऴन्दे पोमित्तऩैयो? ऎऩ्ऩिल्; अद्दशैयिलेयाकि- लुम् प्रणामादिकळॊऩ्ऱिले उपक्रमित्तु अव्वळविले ताऩ् मुडियिल्, अदुवे परमभक्तियिलुम् नऩ्ऱु।
+</details>
+
+<details><summary>पऩ्ऩीरायिरप्पडि (वादिकेसरि-जीयर्)</summary>
+
+** प –** अनन्तरम्, श्रियःपदियाऩ सर्वेश्वरऩ् तिरुवडिगळै आश्रयिक्किल् आश्रयणत्तुक्कुम् प्राप्तिक्कुम् प्रदिबन्दगङ्गळाऩवैयॆल्लाम् कुलैयुम् ऎऩ्गिऱार्।
+
+ मऩऩगम् – मऩऩगत्तै, मलम् अऱ (त्रिमूर्त्तिसाम्याशङ्गैयालुण्डाऩ संशयमागिऱ) मलम् अऱुम्बडि, कऴुवि – (विवेकत्ताले) परिशुद्धमाक्कि, नाळुम् – (नमक्कु अबिमदमाऩ) नाळ्दोऱुम्, नम् – नमक्केगूऱुबट्ट, तिरुवुडै – श्रीमाऩाऩ, अडिगळ्दम् – स्वामियिऩुडैय, नलम् कऴल् – सर्वसमाश्रयणीयमाय् पोक्य•माऩ तिरुवडिगळै, वणङ्गिल् – आश्रयिक्किल्, नाळुम् – नाळ्दोऱुम्, निऩ्ऱु अडुम् – विडादेनिऩ्ऱु परिदबिप्पदाय्, नम – (नाम् पुत्तिपूर्वकमाग) नमक्कुत्तेडिऩ, पऴमै – अनादिचित्तमाय्, अङ्गॊडुविऩै – मिगवुम् क्रूरमाऩ अकृत्यगरणादिबाबङ्गळ्, उडऩे – आश्रयणसमगालत्तिले, माळुम् – नशिक्कुम्; ओर्गुऱैविल्लै – (स्वाबिमदत्तिल्) कुऱैगिडप्पदॊऩ्ऱुमिल्लै; (इप्पडि आश्रयिक्कुमिडत्तिल्) माळुमोरिडत्तिलुम् – शरीरविश्लेषदशैयिलुम्, वणक्कॊडु – आश्रयणत्तोडे, माळ्वदु – मुडियिलुम्, अदुवे, वलम् – प्रबलम्।
+(“स्तित्वास्यामन्दगालेबि प्रह्मनिर्वाणम्रुच्चदि” ऎऩ्ऩुमाबोले)। “वणङ्गि” ऎऩ्ऱु पाडमाय् – वणङ्गवॆऩ्ऱु तिरुत्तिच् चॊल्लुवारुमुळर्।
+</details>
+
+<details><summary>ईडु (३६०००-पडि)</summary>
+
+<details><summary>ईडु (मणिप्रवाळम्)</summary>
+
+**ईडु** – ऎट्टाम् पाट्टु। ऒरु नाळागिलुम् मुऱ्पट्टदु उडलाग आश्रयिक्कच् चॊल्लानिऩ्ऱीर्, अनादिकालम् नाङ्गळ् पण्णिवैत्त पाबङ्गळ् विलक्कावो? इऩि कालन्दाऩ् उण्डो? ऎऩ्ऩ; नीङ्गळ् आश्रयणत्तिले ऒरुप्पडवे विरोधिकळ् अडङ्गलुम् नशिक्कुम्; श्रियःपदिसमाश्रयणमागैयाले कालम् कऴिन्ददु ऎऩ्ऱिरुक्कवुम् वेण्डा; नीङ्गळ् ‘तण्डु काला ऊऩ्ऱि – ऊऩ्ऱित् तळ्ळि’ (तिरुमॊऴि १।³।५) नडक्कुम्बोदु अक्कोलोडे सायवुम् अमैयुम् ऎऩ्गिऱार्।
+
+ (नाळुम् निऩ्ऱडुम्) नाळ्दोऱुम् इडैविडादे निऩ्ऱु हिंसिक्कक् कडवदाऩ।
+परमाणुगतमाऩ पारिमाण्डल्यादिकळ् नित्यमायिरुक्कच् चॆय्दे नित्यबरतन्त्रमायिरुक्कुमाबोलवुम्, भगवत् स्वरूपत्तोबादि गुणङ्कळ् नित्यमायिरुक्कच्चॆय्दे नित्यबरतन्त्रमायिरुक्कुमाबोलवुम्, नित्यवस्तुवाय् नित्य परतन्त्रमाय्प् पोरानिऱ्कच् चॆय्दे अचित्संसर्क्गमुम् नित्यमाय्प् पोरुगिऱदिऱे।
+
+ (नम) “द्विषन्तः पाबकृत्याम्” ऎऩ्गिऱबडिये पिऱरदाय् असल्बिळन्देऱिड वन्ददल्ल; नॆञ्जुणर नामे पण्णिवैत्तवै। “अभूतपूर्वम् मम भावि किम् वा” – ऎऩक्कु, मुऩ्बु अनुभवियातताय्, मेल् अनुभाव्यमा यिरुप्पदॊऩ्ऱुण्डो? “सर्वम् सहे” – ऎल्लाम् पॊऱुक्क वल्लेऩ्। “मे सहजम् हि दुःक्खम्” –  
+तऩ् काय्बॊऱाद कॊम्बुण्डो? ऎऩ्ऱु सॊल्ललाम्बडियायिऱे नामे पण्णिवैक्कुमवै इरुप्पदु। (पऴमै) अदुदाऩ् इऩ्ऱुनेऱ्ऱऩ्ऱिये पऴैयदायिरुक्कै। (अम्) “अम्” ऎऩ्ऱु – क्रौर्यत्तैप् पऱ्ऱच् चॊल्लुगिऱदु। (कॊडु विऩै) अनुभवविनाश्यमायिरुक्कै। (उडऩे माळुम्) आश्रयणगालत्तिले नशिक्कुम्।
+“यथेषीकतूलमग्नौ प्रोदम् प्रदूयेत एवम् हास्य सर्वे पाप्मानः प्रदूयन्ते”, “मेरुमन्दरमात्रोपि” ऎऩ्ऱु सॊल्लुगिऱबडिये।
+विरोधिपोमळवेयो? (ऒर् कुऱैविल्लै) मेलुम् ऒरु विरोधङ्कळ् वारादु ऎऩ्ऩुदल्; स्वाभिमतङ्कळुम् पूर्णमाम् ऎऩ्ऩुदल्।
+
+ “कौन्देय प्रदिजानीहि न मे भक्तः प्रणश्यदि” – अर्जुन! इव्वर्थत्तिल् नम्मै विश्वचित्तु प्रदिज्ञै पण्णु; नम्मैप् पऱ्ऱिऩवर्गळुक्कु अनर्थम् वारादुगाण्! भगवत्समाश्रयणम् पण्णुगैक्कुम् विऩै किडक्कैक्कुम् “अग्निना सिञ्जेत्” पोले, ऎऩ्ऩ सेर्त्तियुण्डु? असङ्गतम्।
+
+ “दुराचारोपि” – सॆय्यक्कडवदल्लादवऱ्ऱैच् चॆय्दुबोरुवदु। “सर्वाशी” – अभोज्यभोजनङ्कळैप् पण्णुवदु। “कृतघ्नः” – उपकरित्त विषयत्तिले अबगारत्तैप् पण्णुवदु। “नास्तिगः” – वैदिक मर्यादैयै इल्लैयॆऩ्ऱु पोरुवदु। “पुरा” – इदुदाऩ् पऴैयदाय् पोरुवदु। “समाश्रयेत्” इत्यादि, “इवऩ् अनुकूलिप्पदु ऎप्पोदो?” ऎऩ्ऱु एऱ्कवे अवसरम् पार्त्तिरुक्किऱवऩैप् पऱ्ऱि अनुकूलिक्कुमागिल्, पिऩ्बु अवऩै निर्दोषऩाग प्रतिपत्तिबण्णुवदु।
+ऎऩ्दाऩ्? ऎऩ्ऩिल्ः “प्रभावात् परमात्मनः” – इवऩैक् कुऱैय निऩैक्कैयावदु, भगवत् प्रभावत्तैक् कुऱैय निऩैक्कैयिऱे। “न वासुदेवभक्तानामशुभम् विद्यते क्वसित्” ऎऩ्ऩुमाबोले।
+
+ इऩि, सॆय्यवेण्डुवदॊऩ्ऱुण्डु – (मऩऩग मलमऱक् कऴुवि) सर्वेश्वरऩ् ब्रह्मरुद्रर्कळ् नडुवे कलसि निऩ्ऱाल् “इवऩो कडवाऩ्, मऱ्ऱैयवर्गळो?” ऎऩ्ऱु संशयिक्कुमदु तविर्न्दु “सर्वेश्वरऩे कडवाऩ्” ऎऩ्गिऱ अन्दःकरण शुद्धियुण्टाकवेणुम्। ‘तिरुवडिदऩ्ऩामम् मऱन्दुम् पुऱन्दॊऴा’ (नाऩ्मुगऩ् तिरुवन्दादि – ६८)तॊऴियुमित्तऩैये वेण्डुवदु। (नाळुम्) अबर्वणि कडल् तीण्डलागादु ऎऩ्ऩुमाबोले ऒरु नियदियिल्लै। (नम् तिरुवुडैयडिगळ् तम्) श्रीमाऩाऩ स्वामियाऩवऩुडय। इत्ताल् नित्ययोगत्तैच् सॊल्लुगिऱदु।
+“सर्वेश्वरऩै आश्रयित्ताऩागिल् अवऩ् फलप्रदऩागिऱाऩ्; पिराट्टियैप् पुरुषकारमागप् पऱ्ऱ वेण्डुगिऱदॆऩ्?” ऎऩ्ऱु नञ्जीयर् भट्टरैक् केट्क, “नाळुम् तम् तिरुवुडैयडिगळ् तम् नलङ्गऴल् वणङ्गि” ऎऩ्ऱु अवळ्•ऩ्ऩाग आश्रयिक्कवेणुम् ऎऩ्ऩा निऩ्ऱदु कण्डीरे!” ऎऩ्ऱु अरुळिच्चॆय्दु, “अवऩै आश्रयिक्कुमिडत्तिल् इवऩ्गुऱ्ऱम् पारादे तऩ्निऴलिले इवऩै वैत्तु, अवऩ्बक्कल् मुगम्बॆऱ्ऱवाऱे कुऱ्ऱत्तैप् पॊऱुप्पिक्कुम् अवळ्मुऩ्ऩागप् पऱ्ऱवेणुम्।” (नलङ्गऴल्) अवळ्मुऩ्ऩागप् पऱ्ऱिऩारुडैय कुऱ्ऱङ्गळैप् पारादे कैक्कॊळ्ळुम् तिरुवडिगळ्। “वणङ्गि” ऎऩ्ऱदु वणङ्ग ऎऩ्ऱबडि। “वणङ्गि” ऎऩ्गिऱ इदु – विऩैयॆच्चमाय्, वणङ्ग ऎऩ्ऩुम् अर्थमायिरुक्कुम्। वणङ्ग, नाळुम् निऩ्ऱडुम् नम् पऴमैयङ्गॊडुविऩै उडऩे माळुम्, ओर् कुऱैविल्लै।
+आऩालुम्, आश्रयणत्तुक्कुक् कालम् तप्पि निऩ्ऱदे ऎऩ्ऩ (माळुमोरिडत्तिलुम्)
+मुडिगिऱ ऒरु क्षणत्तिलुम्।
+
+ (वणक्कॊडु माळ्वदु वलम्) “द्विधाभज्येयमप्येवम् न नमेयम्” ऎऩ्ऩादे, किडक्किऱ सीरैप्पायैक् कव्विक् कविऴ्न्दुगिडन्दु साववुम् अमैयुम्। (वलमे) वरमॆऩ्ऩुदल् – श्रेष्ठमॆऩ्ऩुदल्; बलवत्तरमॆऩ्ऩुदल्।
+अवऩैयुम् आश्रयित्तु वेऱुसिलर्बक्कलिलुम् तलैसाय्क्क इरादे, मुडिगिऱ समयत्तिले आश्रयिक्कवे, पिऩ्ऩैप् पेऱ्ऱोडे तलैक्कट्टुम्। इत्ताल्, जन्मप्रभृति आश्रयित्तालुम् फलमिल्लै भगवद्व्यतिरिक्तर् पक्कल्; आश्रयणत्तिले उपक्रमित्तु मुडिन्दालुम् फलम् तप्पादु भगवद्विषयत्तिल् ऎऩ्गै।
+</details>
+
+<details><summary>ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+
+<details><summary>अवतारिका - ८</summary>
+
+एक-दिवसम् अपि पुरोभूय तेन निदानेनाश्रयतेति वदसि । अनादि-कालम् अस्माभिः कृतानि पापानि न प्रतिबध्नीयुः किम् ? अथ कालो ऽपि नास्तीति शङ्कायां युष्मास्व् आश्रयणोद्युक्तेषु विरोधीनि सर्वाणि नश्येयुः । श्रियः पति-समाश्रयणस्य कालो व्यतीत इति न तिष्ठत । भवन्तो यष्टि-पादम् अवलम्ब्यावलम्ब्य स्खलन्तो यदा गच्छन्ति तदा तद्-यष्टि-सहितानां पतनम् एवालम् इत्य् आह ।
+
+</details>
+
+<details><summary>मूलम् - ८</summary>
+
+सर्वदा स्थित्वा बाधमानान्य् अस्माकं प्राचीनातिक्रूर-पापानि सद्य एव, नश्यन्ति कापि न्यूनता नास्ति मनो ऽन्तर्मलं सम्यक् प्रक्षाल्य । 
+
+[[P84]]
+सर्वदास्माकं श्रीमतः स्वामिनः कल्याण-चरणयोः प्रणामे कृते, मरण-दशायाम् अपि नम्री-भावेन मरणं ज्यायः ॥ ८ ॥
+
+</details>
+
+<details><summary>टीका - ८</summary>
+
+सर्वदेत्यादि - सर्वदा स्थित्वा बाधमानानि - प्रतिदिनं निरन्तरं स्थित्वा बाधां कुर्वन्ति, यथा परमाणु-गतानि पारिमाण्डल्यादीनि नित्यान्य् अपि नित्य-परतन्त्राणि भवन्ति, यथा च भगवत्-स्वरूप-वद् गुणाः नित्या अपि नित्य-परतन्त्रा भवन्ति । नित्य-वस्तु नित्य-परतन्त्रो ऽप्य् अचित्-संसर्गे नित्यो भवति । अस्माकम् - 'द्विषन्तः पापकृत्याम्[^3_8_1]' इत्य् उक्त-प्रकारेणान्यदीयानि नागतानि । मनः-पूर्वकम् अस्माभिः कृतानि । ( अभूत-पूर्वम् मम भावि किं वा ) ' सर्व सहे मे सहजं हि दुःखम् ' ( किन्तु त्वद्-अग्रे शरणागतानां पराभवो नाथ ! न ते ऽनुरूपः (स्तोत्ररत्नम् २५) ) एतत्-पूर्वम् अननुभूतम् इतः परम् अनुभाव्यं किञ्चिद् अस्ति किम् ? सर्वं सहे - समस्तम् अपि सहितुं शक्तः । मे सहजं हि दुःखम् - स्वफलम् असहमाना शाखास्ति किम् ? इति वक्तुं योग्यं खलु स्वेन कृतम् । प्राचीनानि --- तान्य् अपि अद्य पूर्वेद्युर् वा कृतानि न पुरातनानि । अति --- अतीति क्रौर्यम् उच्यते । क्रूर-पापानि --- अनुभव-विनाश्यानि । सद्य एव नश्यन्ति --- आश्रयण-काल एव नश्यन्ति । 'यथैषीका-तूलम् अग्नौ प्रोतं प्रदूयेत एवं हास्य सर्वे पाप्मानः प्रदूयन्ते (छां॰ ५.२४.३)' ( सकृत्-स्मृतो ऽपि गोविन्दो नृणां जन्म-शतैश् चितम् । पापराशिं दहत्य् आशु तूल-राशिम् इवानलः ॥ ) ' मेरु-मन्दर-मात्रो ऽपि ( राशिः पापस्य कर्मणः । केशवं वैद्यम् आसाद्य दुर्व्याधिर् इव नश्यति (वि॰ ध॰.७.८)) ' इत्य् उक्त-प्रकारेण विरोधी-निवृत्तिर् एव न, किन्तु कापि न्यूनता नास्ति - उपर्यपि के ऽपि विरोधिनो नागच्छेयुः, सर्वम् अभिमतं तूर्णं भवेद् इति वा । ( क्षिप्रं भवति धर्मात्मा शश्वच्छान्तिं निगच्छति ) ' कौन्तेय ! प्रतिजानीहि न मे भक्तः प्रणश्यति (गी॰ ९.३१) ' अर्जुन ! एतद्-अर्थे मां विश्वस्य प्रतिज्ञां कुरु अस्मद्-आश्रितानाम् अनर्थो नागच्छेत् । भगवत्-समाश्रयणस्य पाप-सद्भावस्य च अग्निना सिञ्चेद् इत्य् आदाव् इव कथं सामानाधिकरण्यम् सङ्गतम् ? 
+
+[^3_8_1]: शाट्यायनशाखायाम् ।
+
+[[P85]] 
+
+'दुराचारो ऽपि सर्वाशी कृतघ्नो नास्तिकः पुरा । समाश्रयेद् आदिदेवं श्रद्धया शरणं यदि ॥ निर्दोषं विद्धि तं जन्तुं प्रभावात् परमात्मनः [^3_8_2]॥' दुराचारो ऽपि अकर्तव्यं कुर्वन् । सर्वाशी -- अभोज्य-भोजनं कुर्वन् । कृतघ्नः -- उपकारक-विषये ऽपकारं कुर्वन् । नास्तिकः --- वेद-मर्यादा नास्तीति वदन् । पुरा - एतत् सर्वम् अपि प्राचीनम् । समाश्रयेद् आदिदेवम् इत्यादि --- अयम् कदानुकूलो भवेदिति प्रथमम् एव अवसर-प्रतीक्षणेन सञ्चरन्तम् आश्रित्यानुकूलो भवति चेत् स निर्दोष इति प्रतिपत्तिः कर्तव्या । कुत इति चेत् - प्रभावात् परमात्मनः एतस्मिन् अपकर्षानुसन्धानं हि भगवत्-प्रभावे न्यूनतानुसन्धानम् । 'न वासुदेव-भक्तानाम् अशुभं विद्यते क्वचित् (भार॰ अनु॰ १४९.१३२) ।' ( जन्म-मृत्यु-जरा-व्याधि-भयं नैवोपजायते ॥ ) इतिवत् । अथ कर्तव्यम् एकम् अस्ति - मनो ऽन्तर्-मलं सम्यक् प्रक्षाल्य ; सर्वेश्वरो ब्रह्म-रुद्रादि-मध्ये तिष्ठति चेद् अयं वा निर्वाहकस् तो वेति संशय-निवृत्त्या सर्वेश्वर एव निर्वाहक इत्य् अन्तःकरण-शुद्ध्या भवितव्यम् । 'श्रीस्वामिनाम् अविस्मृताव् अपि क्षुद्रदेवता न नमस्यन्तो महानुभावाः' ( तिरुवं॰ १८)[^3_8_3] इति तिष्ठेत् । सर्वदा - अपर्वणि समुद्रो [^3_8_3] ऽस्पृश्य इतिवत् को ऽपि नियमो नास्ति । अस्माकं श्रीमतः स्वामिनः --- अनेन नित्य-योग उच्यते । सर्वेश्वरम् आश्रयति चेत् स फलं प्रददाति । 'श्रीः पुरुषकारतया किमर्थम् आश्रीयते ?' इति वेदान्ती भट्टार्थम् अपृच्छत् । सर्वदास्माकं श्रीमतः स्वामिनः कल्याण-चरणयोः प्रणामे कृते इति तत्-पुरतः आश्रयणं कर्तव्यम् इत्य् उक्तं पश्यसीत्य् उक्त्वा तद्-आश्रयण-समये एतद्-अपराधान् अनालोच्य स्व-च्छायायाम् अमुं कृत्वा तद्-आभिमुख्ये एतद्-अपराधान् क्षमापयन्तीम् इमां पुरस्कृत्याश्रयणं कर्तव्यम् । कल्याण-चरणयोः --- तत्-पुरस्कारेणाश्रितानाम् अपराधान् अनालोच्य स्वीकुर्वतोश् चरणयोः । प्रणाम इति --- प्रणामे कृते । सर्वदा स्थित्वा बाधमानान्य् अस्माकं प्राचीनान्य् अतिक्रूर-पापानि सद्य एव विनश्यन्ति, कापि न्यूनता नास्ति । तथाप्य् आश्रयणस्य कालो व्यतीतः ? इति चेत् - मरण-दशायाम् --- मरणैकक्षणे । 
+
+[^3_8_2] ः भारते । 
+
+[^3_8_3]: 'समुद्र स्नानं पर्वण्येव कर्तव्यं नापर्वणि' इति हि शास्त्रनियमः, तथा चाश्वलायनो निर्णयसिन्धौ - समुद्रे पर्वसु स्नायादमायां च विशेषतः । पापैर्विमुच्यते सर्वैरमायां स्नानमाचरन् ॥ १ ॥ अश्वत्थं मन्दवारे तु सागरं पर्वणि स्ृपशेत । पुनाति पर्वणि स्नानात्तर्पणः सरितां पतिः ॥ २ ॥ कदाचिदपि नैवात्र स्नानं कुर्यादपर्वणि । तथाऽन्यत्र, विना मन्त्रं विना पर्व क्षुरकर्म विना नरैः । कशाग्रेणापि ! 'देवेशि न स्प्रष्टव्यो महोदधिः ॥ ४ ॥ इत्यादि ।
+
+[[P86]]
+
+नम्री-भावेन मरणं ज्यायः - 'द्विधा भज्येयम् अप्य् एवं न नमेयं' ( तु कस्यचित् । एष मे सहजो दोषः स्वभावो दुरतिक्रमः(रा॰ यु॰ ३६.११) ॥) इत्य् अनुक्त्वा शय्या-वस्त्रं कटमधोमुखोऽवलम्ब्य म्रियते तदेवालम् । ज्यायः -- श्रेष्ठमित्यर्थः । 
+बलवत्तरम् इति वा । तं च आश्रित्यान्यान् अप्य् आश्रयितुम् अतिष्ठन् मरण-समये आश्रयति चेत् पश्चात् फलं सिद्धयति । अनेन जन्म-प्रभृत्य् आश्रयणे कृते ऽपि फलं नास्ति भगवद्-व्यतिरिक्त-विषये । आश्रयणम् उपक्रम्यापि म्रियते चेद् अपि फलम् अवश्यं भवति भगवद्-विषये, इत्य् उक्तम् ॥ ८ ॥
+
+
+</details>
+
+<details><summary>हिन्दी - ८</summary>
+
+भावार्थ — भगवत्समाश्रयण में, अनादिकाल से सञ्चित हमारे पाप प्रतिबन्धक नहीं बन जायेंगे ? यह सोचकर डरो मत। तुम्हारे, भगवत्समाश्रयण के लिए उद्योगमात्र से समस्त विरोधी निवृत्त हो जायेंगे । असक्त वृद्धावस्था होने पर भी भगवत्समाश्रयण करना श्रेयस्कर है । यह इस गाथा से प्रतिपादित हो रहा है ।
+
++ विवेक ज्ञान से त्रिमूर्ति में साम्यभाव रूपी मनोमल को धोकर, हमारे नित्य स्वामी लक्ष्मीपति के मङ्गलमय चरणारविन्दों में प्रणाम करने पर, नित्य दुःखप्रद अनादिकाल से प्रवृत्त, भगवदनुभव- विरोधी समस्त पाप नष्ट हो जायेंगे। मरने का समय भी क्यों न हो, भगवान् को नत- मस्तक होकर मरना अच्छा है ॥ ८ ॥
+
+</details>
+</details>
+
+<details><summary>ईडु (Rangaswami en)</summary>
+
+**1.3:8. ‘The act of surrender to the Lord’ eliminates the demerits**
+
+**Transliteration**
+
+> “Nāḷumniṉṟu aṭumnama paḻamaiam koṭuviṉai yuṭaṉē  
+> māḷumōr kuṟaivillai maṉaṉakam malamaṟak kaḻuvi  
+> nāḷumnam tiruvuṭai aṭikaḷtam nalaṅkaḻal vaṇaṅki  
+> māḷumōr iṭattilum vaṇakkoṭu māḷvatu valamē”.
+
+**Verbal Translation**
+
+Nāḷum: for daily; niṉṟu: for always being with us; aṭum: tormenting; nama: stored by us; paḻamai: for all times (existing); am koṭuviṉai: all our cruel sins; uṭaṉē: at once; māḷum: will be vanished; ōr kuṟaivillai: we shall not want/no chance to worry; maṉaṉakam: our mind; [[mālam|malam]]: dirt of misconceived notion of parity; aṟa: cleansing; kaḻuvi: by cleansing through the knowledge; nāḷum: daily; nam: our; tiruvuṭai: by having Tirumakaḷ, i.e., Śrī Lakṣmī; aṭikaḷtam: to the feet; nalam: gracious; kaḻal: felicitous feet; vaṇaṅki: by worshiping; māḷumōr iṭattilum: the last minute, passing the ātma from the śarīra; vaṇakkoṭu: to worship Him; māḷvatu: to die; valamē: it is better.
+
+**Translation**
+
+> ‘By cleansing our mind of dirt of misconceived notion of parity through knowledge, worship daily at the felicitous feet of the Lord, the gracious consort of Tirumakaḷ, then, all our cruel sins, which are tormenting us for all the times will be vanished at once, after that, we shall not want, worship Him until the last minute, passing the ātma from the śarīra’.
+
+[[P394]]
+
+**1.3:8.1. Introduction: The surrender to the Lord for the final emancipation**
+
+One of the aspirants, asked Nammāḻvār, ‘Oh! The great! You are guiding that, atleast one day before of dying, surrender to the Lord. Since the demerits accrued with me for a long time, do they not the obstacle to surrender the holy feet of the Lord?, if so, is there time for me to surrender to Him?’. The Āḻvār wonderfully through this verse answers as, ‘Oh! Dears! When you wish to surrender, instantly the obstacles will be vanished, you know!, you are surrendering to the holy feet of the Lord Śrīman Nārāyaṇa. The husband of Tirumakaḷ, don’t think and [[ideal|idle]] as, ‘the time is passed’. As informed, ‘dragging your weight slowly with a staff in hand’[^1_3_118], you can fall down to His holy feet even with that staff. Yes!, the final emancipation is yours’.
+
+[^1_3_118]: “Taṇṭu kālā ūṉṟi ūṉṟi, taḷḷi naṭavāmuṉ” - Periya Tirumoḻi 1.3:5.
+
+**1.3:8.2. Commentary**
+
+**1.3:8.2.1. ‘The act of surrendering to the Lord’ destroys the devotees’ sins**
+
+‘Tormenting us for all the times’. It means that, it is tormenting us for all the times without break. The Commentator extra ordinarily comments this remark. He avers that, like the paramāṇus are eternally existing and they are subservient to pārimaṇḍala[^1_3_119], the Lord’s svarūpa, His guṇas and His other qualities are permanently existing and they are eternally subservient to Him only. Like that, the ātmas are also immortal and they are eternally subservient to the Lord. Though the inner nature of the ātmas is as such, but, they, from time immemorial, due to the association with the śarīras is eternal[^1_3_120], but, suffer a lot out of law of karma. Here, the Āḻvār makes mention of the law of karma as, ‘tormenting us for all the times’. ‘All our’. As delivered, ‘within the somebody’s karmas, his friends received the good karmas and his enemies received his bad karmas’[^1_3_121], one’s karma is not received from others but, indeed, they by themselves realistically earned by themselves only[^1_3_122]. It is also endorsed by the reference, ‘what unprecedented calamity has not already fallen on me? I always suffer. Suffering has become second nature to me. O, the Lord, it is not right that, they who have taken shelter of you be defeated in this way’[^1_3_123]. ‘Cruel’. The Āḻvār, by sensing the cruelty of karma, comments as, ‘cruel’. ‘All our cruel sins’. He avers as such, because the cruel sins are ought to be experienced and eliminated. ‘Will be vanished at once’. It expresses that, [[P395]] all our cruel sins will be eliminated all of a sudden, even at the time of incurred. Here, the following pramāṇas shall be remembered: ‘like the cotton gets burnt in fire fully, as such, all his sins are fully annihilated’[^1_3_124] and ‘though the cluster of demerits are like the size of mēru mountain, mandara mountain, etc., sudden after obtained Keśava’s grace, it will be destroyed like the bad diseases’[^1_3_125].
+
+[^1_3_119]: Pārimaṇḍala - the size of the paramāṇus.
+
+[^1_3_120]: Since the śarīras are from time immemorial, the Commentator specifies them as, ‘association with the śarīras is eternal’.
+
+[^1_3_121]: “Suḥṛdassādhukṛtyām dviṣantaḥ [[pāpakṛutyām|pāpakṛtyām]]” - Śāṭyāyaṉa sākai. Refer to Bhagavadviṣayam, Vol. 1B, (1999), op.cit., p. 523.
+
+[^1_3_122]: Here, the Commentator uses the phrase, ‘acal piḻantēṟiṭa vantaṉa alla’. It signifies that, the laws of good and bad karmas of somebody are not transferred to others, but, they are earned by themselves only.
+
+[^1_3_123]: “Abhūtapūrvam mama bhāvi kim vā sarvam sahe me sahajam hi duḥkham/ kimtu tvadagre śaraṇāgatānām parābhavo nātha na teanurūpaḥ//” - Stotra Ratnam 25.
+
+[^1_3_124]: “Yatheṣīkatūlamagnau protam [[pradūyeta|pradhūyeta]]/ evam hāsya sarve pāpmānaḥ [[pradūyantē|pradhūyante]]” - Chāndogya Upaniṣad 5:25. Here, the following verse shall be noticed: “Tāyaik kuṭal viḷakkam ceyta tāmōtaraṉait tūyōmāy vantu nām tūmalar tūvit [[toḻytu|toḻutu]], vāyiṉāl pāṭi, maṉattināl cintikka , pōya piḻaiyum pukutaruvāṉ niṉṟaṉavum tīyiṉil tūcu ākum”. ‘Dāmodaraṉ, the prince of Northern Mathura who haunts the clean banks of the great river Yamunā, who was born as the light of the cowherd clan and who was the jewel of His mother’s womb, he will forgive our past misdeeds and even what remains will disappear like cotton unto fire’ - Tiruppāvai 5.
+
+[^1_3_125]: “Merumandaramātroapi rāśiḥ pāpasya karmaṇaḥ/ keśavam vaidyamāsādya durvyādhiriva naśyati//” - Viṣṇu Dharmam. Vide: Bhagavadviṣayam, Vol. 1B, (1999), op.cit., p. 524.
+
+**1.3:8.2.2. ‘The act of worshipping the Lord’ vanishes the devotees’ cruel sins**
+
+‘We shall not want’. It represents that, since we are worshipping the Lord Śrīman Nārāyaṇa, all our cruel sins, which are tormenting us for all the times will be vanished at once. ‘After that, we shall not want’. It means that, after worshipping the Lord, the aspirant as he wishes will attain all the necessary things. As the Lord Kṛṣṇa advises, ‘quickly they become virtuous and attain lasting peace. Oh! son of Kuntī, declare it boldly that, no devotee of mine is ever lost’[^1_3_126], if one attaches himself with the Lord, like things burnt with fire, his demerits will be destroyed. Then, the devotees of the Lord shall not be suffered because of the karmas. Appropriately the Bhāratham also narrates as, ‘if one, who previously possessed the bad conduct, ate the food, which is not to be eatable, did wrongs things to another, who did only good to him, rejected the Vedic principles, etc., surrendered to the holy feet of the Lord, who awaits the time for that individual to show devotion to Him, then, he should be considered as one, who is not sinned’[^1_3_127]. In this context, if asked, ‘why the aspirant is considered as such?’, it is answered. If one sees his sin after his surrendering to the Lord, then, it sorrowfully elucidates that, the accuser is degrading the greatness of the Lord. Here, the statement of the Bhāratam, ‘at no time, there will be destructions to the devotees of the Lord Vāsudeva’[^1_3_128] shall be remembered.
+
+[^1_3_126]: “Kaunteya pratijānīhi na me bhaktaḥ praṇaśyati//” - Bhagavad Gītā 9:31.
+
+[^1_3_127]: “Durācāroapi sarvāśī [[krutaghno|kṛtaghno]] nāstikaḥ purā/ samāśrayedādidevam śraddhayā śaraṇam yadi/ nirdoṣam viddhitam jantum prabhāvāt paramātmanaḥ//” - Śrī Mahābhāratam, [[Sānti|Śānti]] parvam. See the Bhagavadviṣayam, vol. 1B, (1999), op.cit., pp. 525-526.
+
+[^1_3_128]: “Na vāsudevabhaktānāmaśubham vidyate kvacit / janmamṛtyujarāvyādhibhayam vāpyupajāyate//” - Śrī Mahābhāratam, [[Anuāśana|Anuśāsana]] parvam. Refer to Bhagavadviṣayam, vol. 1B, (1999), op.cit., p. 526.
+
+**1.3:8.2.3. The devotee has to worship the Lord Śrīman Nārāyaṇa**
+
+After discussing the above facts, by following the gracious feet of Nammāḻvār, the Commentator proceeds further. After commenting the above facts, as a fresh look, he avers, ‘for you, there is one thing to do’. ‘By cleansing our mind of dirt of misconceived notion of parity through [[P396]] knowledge’. If the [[Sarveśaraṉ|Sarveśvaraṉ]] (the Lord Viṣṇu) stands in the midst of Brahmā and Śiva, by giving up the doubt, the purified mind shall perceive Him as, ‘the [[Sarveśaraṉ|Sarveśvaraṉ]] alone is the master’. If so, if asked, ‘does it be the wrong to think that, the other Devas are the gods?’, as informed, ‘the Lord’s devotees may even forget His name, but, they will never stoop to worship the god-lings’[^1_3_129], to think as such is wrong. ‘Worship daily’. One has to worship the Lord for everyday. To it, there is no rules and regulation just like, forbidden to touch the sea except the parva kālam[^1_3_130]. ‘At the felicitous feet of the Lord, the gracious consort of Tirumakaḷ (Śrī Lakṣmī)’. It specifies that, daily one has to worship the holy feet of the Lord, who is the husband of Tirumakaḷ. In this context, it is to be noted that, Nammāḻvār, through this explanation noticeably avers the eternal relationship of the Lord with Tirumakaḷ. Once [[Nanjīyar|Nañjīyar]] asked Bhaṭṭar, ‘if one obtains [[Śarveśvaraṉ|Sarveśvaraṉ]], He will give the boon, then, why should one obtain the Prāṭṭī (Śrī Lakṣmī) as companion to the Lord?’. Śrī Parāśara Bhaṭṭar responded, ‘it is because, when the devotee surrenders to the holy feet of the Lord, the Prāṭṭī will keep him under Her protection. When the Lord turns up towards her, She, out of her puruṣakāratvam, makes the Lord to accept the devotee without seeing his demerits’. So, it is envisaged that, daily we have to worship the holy feet of the Lord, who is the husband of Tirumakaḷ.
+
+[^1_3_129]: “Tiṟampēṉmiṉ kaṇṭīr; tiruvaṭi taṉ nāmam maṟantum puṟam toḻā māntar - iṟaiñciyum cātuvarāyp pōtuimiṉkaḷ eṉṟāṉ namaṉum - taṉ tūtuvaraik kūvic cevikku” ‘Even Yama the god of death called his messengers aside and whispered, “make no mistake. The Lord’s devotees may even forget his names, but, they will never stoop to worship the god-lings. If you see them, bow to them with courtesy and leave’. - Nāṉmukaṉ Tiruvantāti 68.
+
+[^1_3_130]: [[hhttp://divyaprabandham.koyil.org/index.php/2015/07/thiruvaimozhi-1-3-8-nalum-ninradu/))|http://divyaprabandham.koyil.org/index.php/2015/07/thiruvaimozhi-1-3-8-nalum-ninradu/]]
+
+**1.3:8.2.4. ‘The act of worshipping the Lord’ leads to the final emancipation**
+
+‘Felicitous feet of the Lord’. The compassionate feet of the Lord are as such that, when His devotee approaches Him through the Prāṭṭī’s puruṣakāratvam, He always accepts him without minding his demerits. ‘Worship daily’. So, if we worship daily at the felicitous feet of the Lord, then, all our cruel sins which are tormenting us for all the times will be vanished. ‘At once’. Even at a kṣaṇa of surrendering to the holy feet of the Lord, out of His sheer grace, all our cruel sins will be vanished. ‘Worship Him until the last minute, passing the ātma from the śarīra’. As stated, ‘better that, I should be riven in twin, but, I never will. This is my native fault and nature is incapable of being overcome’[^1_3_131], one shall not be as Rāvaṇa with ahaṅkāra. But, if one is worshipping Him until the last minute, passing the ātma from the śarīra, even if he dies when he is upon the cīraippāy ‘cloth mat’[^1_3_132] with the posture of turned bottom upward, without [[P397]] doubt, he will attain the holy feet of the Lord Śrīman Nārāyaṇa. The Āḻvār proceeds his advice that, if one at the last minute surrenders to the other gods, he will gain nothing. But, if one surrender to the feet of the Lord at the last moment and even if he die immediately, he will obtain the Lord. So, Nammāḻvār very strongly asserts as, ‘worship daily at the felicitous feet of the Lord, the gracious consort of Tirumakaḷ until the last minute, passing the ātma from the śarīra’. From this, it is clearly comprehended that, if one throughout his life surrendered to the other deities, except the Lord Śrīman Nārāyaṇa, finally he gains nothing, but, if one surrenders to the holy feet of the Lord at the last minute even before his death, without doubt, the final emancipation of the mokṣa will be certainly accomplished. The Tamiḻ word, “valam” of the verse means the sense of speciality. The word, “valam” indicates the strength. Also, the word, “valam” is the transformed version of the another word, “varam”. It refers to, ‘boon’. So, it shall be commented that, by surrendering to the Lord Śrīman Nārāyaṇa, the aspirant shall get all the kinds of strength and boons.
+
+[^1_3_131]: “Dvidhā bhajyeyamapyevam na nameyam tu kasyacit/ eṣa me sahajo doṣaḥ svabhāvo [[duratikṛmaḥ|duratikramaḥ]]//” - Śrī Rāmāyaṇa [[Uaddha-Kāṇḍa|Yuddha-Kāṇḍa]] 36:11.
+
+[^1_3_132]: Cīraippāy - mat made by cloth.
+</details>
+</details>
+
+<details><summary>कुम्भकोणाण्डवऩ्</summary>
+
+८-नाळु निऩ्ऱडु नम पऴमै-“नऩ्ऱॆऩ नलम् सॆय्वदु'' ऎऩ्ऱु कडुग पगवाऩै आच्रयियुङ्गोळ्। ऎम्बॆरुमाऩै अऩुबविक्कलाम् ऎऩ्ऱु सॊऩ्ऩीर्। अनादि कालम् नामे पण्णिवैत्त पाबङ्गळ् इरुक्किऩ्ऱऩवे, अवैगळ् विलक्कादो ऎऩ्ऩिल् नाम् आच्रयिक्कवे नम् पावङ्गळॆल्लाम् ताऩागवे नसित्तुप् पोय्विडुम् ऎऩ्गिऱार्। जीवात्माक्कळुक्कु अऩादिगालमाय् असित् संसर्गम् (सरीर सम्बन्दम्) इरुक्किऱबडियाल् नाम् पण्णि वैत्तिरुक्कुम् पाबङ्गळ् कणक्कऱ्ऱिरुक्कुम्। नम् विऩै नामे पण्णिऩ पाबङ्गळ् “त्विषन्द: पाब क्रुत्याम्'' ऎऩ्ऱु सिल पागवदर्गळै नाम् त्वेषित्ताल् अवर्गळ् मरणमडैयुम् पोदु अवर्गळुडैय पाबङ्गळ् नमक्कु वरुम् ऎऩ्गिऱार्गळ्। अप्पडिप्पट्टवैयल्ल, नामे पण्णिऩ पाबङ्गळ्। नॆञ्जऱिय नामे पण्णिऩ पाबङ्गळ्। “सर्वम् सहे मे सहजम् हि तुक्कम्” ऎऩ्ऱु सॊल्ललाम् पडियाऩ पाबङ्गळ्। “तऩ्गाय् पॊऱुक्काद कॊम्बुण्डो?" पऴविऩै - अवैदाऩ् नेऱ्ऱु मुन्दानाळ् पण्णिऩवै अल्ल। अऩादिगालमाय्प् पण्णिऩवै। कॊडुविऩै - अऩुबवित्तालल्लदु पोगादवै, अम्-मिगवुम् क्रूरमाऩवै। उडऩे माळुम्-पगवाऩै आच्रयित्ताल् अन्द क्षणमे नसित्तुप्पोम्। “यदेषीग तूलम्'' ऎऩ्गिऱ वेद वाक्कियत्तिऩ्बडि तीयिऩिल् तूसागुम् ऎऩ्ऱबडि। “मेरुमन्दर मात्रोबि रासि: पाबस्य कर्मण: केसवम् वैत् यमासात्य तुर्व्यादिरिव नच्यदि'' ऎऩ्गिऱ नमदु पाबङ्गळुडैय कुवियल् मेरु मन्दर मलैयळवु इरुन्दालुम् केसवऩागिऱ वैत्यऩै आच्रयित्ताल् तुष्टव्यादि पोल् नसिक्कुम् ऎऩ्गिऱार्गळ्। “ओर् कुऱै विल्लै” ऒरु विरोदमुम् वरादु, पॆरुमाळैप् पूरणमाग अऩुबविक्कलाम्। “नवासुदेव पक्ताऩाम् असुबम् वित्यदे क्वसित्" वासुदेव पक्तर्गळुक्कु ऒरु कुऱैवुम् वरादु। पावङ्गळ् पोवदऱ्कु ऎऩ्ऩ सॆय्य वेण्डुम् ऎऩ्ऱाल् “मऩऩग मलमऱक् कऴुवि" पिरयोजनान्दरङ्गळिल् आसैयै विट्टु विट्टु, पिरमऩो रुत्रऩो रक्षगऩ् ऎऩ्गिऱ निऩैवै विट्टु, पॆरिय पिराट्टियारोडु पिरिविल्लाद सर्वेच्वरऩुडैय तिरुवडिगळै वणङ्ग वेण्डुवदे सॆय्यवडुप्पदु। नाळुम् ऎऩ्ऱैक्कुम् सेविक्कलाम्। “अबर्वणि कडल् तीण्डलागादु'' ऎऩ्बदु पोल् पगवत्समाच्रयणत्तिऱ्कु ऒरु काल नियदि इल्लै। नलङ्गऴल्-कुऱ्ऱङ्गळैप् पॊऱुत्तुक् कैविडाद तिरुवडिगळ्। सर्वेच्वरऩुडैय तिरुवडिगळ्-नाम् वणङ्ग रक्षिक्कुम् ताळ्। आऩालुम् कालम् तप्पिविट्टदे! पक्ति योगम् सॆय्वदऱ्कु पलमुम् कालमुम् पोय् अन्दिमदसै वन्दु विट्टदे ऎऩ्ऱु केट्टाल् “माळुमोरिडत्तिलुम्” ऎऩ्गिऱार्। मरण तसैयिलुम्, ओर् अञ्जलि मात्रमादल् ऒरु नाम सङ्गीर्त्तऩ मात्रम् ऒरु स्मरणमात्रमादल् अवऩ् विषयत्तिल् सॆय्य अदु पक्तियोगत्तिलुम् नऩ्ऱु (सिऱन्ददु) ऎऩ्गिऱार्। इत्ताल् वेऱु तेवदैगळैप् पिऱन्ददु मुदल् आच्रयित्तालुम् पलऩिल्लै। पगवत् विषयत्तिल् सरम तसैयिल् आच्रयित्तालुम् पलम् तप्पादु ऎऩ्ऱबडि।
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः</summary>
+
+पिणक्कुळ्ळवर्गळ् ताङ्गळे विसारित्तुत् तॆळिय वेण्डुमॆऩ्ऱाल्, विसारत्तिले वाऴ्नाळॆल्लाम् सॆऩ्ऱु वयदिऩ् मुडिविलेये, 'तिरुवुडैयडिगळैये पजऩम् सॆय्य वेण्डुम्' ऎऩ्ऱु ऒरुवऩ् तॆळिन्दाल् पिऱगु नाळ् कुऱुगिऩदाले उबाय पूर्त्तियिल्लामल् पलऩैयिऴन्ददाम्। आगैयाल् सन्देहमुळ्ळबोदे पजित्तु वरलामो ऎऩ्ऱु केट्टवरुक्कुम् आऱुदलळिक्किऱार् -  
+८। नाळुम् निऩ्ऱडु नमबऴमै अङ्गॊडु विऩै युडऩे  
+माळुमोर् कुऱैविल्लै मऩऩग मलमऱक् कऴुवि  
+नाळुम् नम् तिरुवुडैयडिगळ् तम् नलम् कऴल्वणङ्गि माळुमोरिडत्तिलुम् वणक्कॊडु माळ्वदु वलमे। (३०)  
+मऩऩ् अगम् - मऩत्तिऩुळ्ळिरुक्कुम्  
+मलम् - प्रयोजनान्दर रागादिगळै  
+अऱ कऴुवि - नऩ्ऱागप्पोक्कि  
+नम् तिरु उडै - नमदु तायाऩ पिराट्टियुडऩ् कूडिऩ  
+नम् अडिगळ् तम् - नमदु स्वामियिऩुडैय  
+नलम् कऴल् - करुणैयैक् किळरुम् तिरुवडिगळै  
+वणङ्गि - पजऩम् सॆय्दाल्  
+नाळ् उम् निऩ्ऱु - विडामल् ऎप्पॊऴुदुम् तॊडर्न्दु निऱ्कुम्  
+नम पऴमै - नम्मुडैयऩवाऩ, अऩादियाऩ  
+अम् कॊडुविऩै - मिगक्कॊडिय कर्मङ्गळॆल्लाम्  
+उडऩे माळुम् - पक्ति उदित्तवुडऩे अऴिन्दु पोम्।  
+नाळुम् - ऒरु नाळुम्  
+ओर् कुऱैवु इल्लै - इष्टप्राप्तियिलुम् कुऱैयिल्लै  
+(पक्ति सित्तिक्काविडिऩुम्)  
+माळुम् ओर् इडत्तिल् उम् - अन्दिम तसैयिल् मट्टुम् कूड  
+वणक्कॊडु - पक्तियैत् तुवङ्गुवदोडु  
+माळ्वदु - मरणमडैवदुम्  
+वलम् ए – तॆळियादवऩ् वॆगुनाळ् सॆय्द पक्तियोगत्तैविडच् चिऱन्ददेयाम्।  
+अऩादि कालमाय्च् चेर्क्कप्पट्ट नम् कॊडिय विऩैगळ् अऩुबविक्कप्पडादवै ऎल्लाम् ऎत्तऩै जऩ्मङ्गळाऩालुम् अऴियामल् तॊडर्न्दे वरुम्। अवऱ्ऱै यॆल्लाम् माय्प्पदु पक्तियोगत्तिऩालाम्। नमक्कुत् तायाय् पुरुषगारमाय् उळ्ळ पॆरियबिराट्टियिऩ् प्रीदिक्कुत् ताऩ् पात्रमावदऱ्कागवुम्, ताऩ् स्वामियायिरुप्पदालुम् ऎम्बॆरुमाऩ् नम्मुडैय विऩैगळै माळ्विक्क निऩैत्तुत् तऩ् विषयमाऩ पक्तियोगम् सॆय्य नियमित्तुळ्ळाऩ्। अवऩदु तिरुवडियै नाम् पजऩम् सॆय्दाल् अदु अवऩदु करुणैयै उडऩे किळरच् चॆय्गिऱदु। पक्तियोगमॆऩ्ऱदु अवऩै प्रीदि रूबमाग त्याऩत्तिले काण्बदाम्। अदु पिऱन्दवुडऩे विऩैगळॆल्लाम् विलगत् तिरुमाल् सङ्गल्प्पिक्किऱाऩ्। इन्द पक्तियोगम् सित्तिप्पदु मऩत्तिलुळ्ळ रागत्वेषादिगळाऩ मलङ्गळॆल्लाम् कऴुवप्पट्ट पिऱगेयाम्। आग इदु वॆगुनाळ् कऴित्ते कूडुवदु। इन्द पक्तियोगमाऩदु च्रवणम्, मऩऩम् इरण्डुमिऩ्ऱि उण्डागादु। मऩऩमावदु - ऐयमऱ इदु ताऩ् परदेवदै ऎऩ्ऱ तॆळिवुक्कु वेण्डुम् विमर्सम्। 'ससंशयान् हेतुबलान् नाध्यावसति माधवः' ऎऩ्ऱदाल् तिरुमाल् विषयमाऩ संसयमुळ्ळवऩुक्कु पक्ति योगम् वरमाट्टादु। संसयत्तोडु पक्ति सॆय्यत् तॊडङ्गि तेवदैयै माऱिमाऱि निऩैत्तुत् तडुमाऱुगिऱवऩिऩ् पक्तियोगत्तै विड, नऩ्गु तॆळिन्दबिऱगु पक्तियोगम् सॆय्य मुडियामऱ् पोऩालुम् अन्दिमदसैयिलुम् अवऩुक्कोर् अञ्जलियै अवऩे परऩ् ऎऩ्ऱ मुडिवोडु सॆय्दाल् अदुवे सिऱन्ददाम्। इऱुदियिलुळ्ळ 'अव्वुऱुदि अडुत्त जऩ्मत्तिल् विरैविल् पक्तियोगत्तै सादित्तुत् तरुम्; कवलै वेण्डामॆऩ्ऱबडि।  
+नाळुम्निऩ्ऱडुम्। 'नाभुक्तं क्षीयते कर्म कल्पकोटिशतैरपि' ऎऩ्ऱबडि ऎव्वळवु नाळाऩालुम् अऩुबवित्तल्लदु माळादवैयागैयाले पादिप्पऩवाऩ। अम् कॊडु। अम् - अऴगिय सिऱन्द। कॊडुमैक्कुच् चिऱप्पावदु मिगवुम् कॊडुमैयागै। उडऩे। प्रारप्तत्तिऩ् अऩुबवत्तिऱ्काग उडल् वॆगुगालम् नीडित्तालुम् सञ्जिदङ्गळाऩ विऩैगळैप् पयऩऱ्ऱऩवाग मुदलिलेये सॆय्दु विडुगिऱाऩ् ऎऩ्ऱदाम्। मऩऩग मलम् ऎऩ्बदऱ्कु तेवदान्दर साम्यादि प्रान्दियॆऩ्ऱ पॊरुळुम् पदिऩॆण्णायिरप्पडियिल् सॊल्लप्पट्टदु। ओर्गुऱैविल्लै ऎऩ्ऱविडत्तिले मूऩ्ऱाम् अडियिलुळ्ळ नाळुम् ऎऩ्ऱ सॊल् सेर्क्कप्पडुमॆऩ्ऱु आगरत्तिल् तोऱ्ऱुगिऱदु। ऒरुनाळुम् ऒरु कुऱैवुमिल्लै। उळ्ळ वाऴ्नाळिलुम्, 'शरीरागोग्यं अर्थांश्च भोगांश्चैव आनुषङ्गिकान्, ददाति ध्यायिनाम् पुंसाम् अपवर्गप्रदो हरिः', 'अनन्याः चिन्तयन्तः – योगक्षेमम् वहाम्यहम्' ऎऩ्ऱबडि तेहयात्रैयुम् पक्तियिऩ् वळर्च्चियुम् नऩ्गु नडवानिऱ्कुम् ऎऩ्ऱबडि। ‘नाळुम्' ऎऩ्बदै वणङ्गि ऎऩ्बदोडु सेर्त्तु नाळ्दोऱुम् वणङ्गि ऎऩ्ऱ पॊरुळ् कॊण्डाल् उडऩे ऎऩ्ऱ सॊल्लुक्कु अव्वळवु पॊरुत्तमिल्लै ऎऩ्ऱुम्, नाळुम् ऎऩ्बदऱ्कु ऒरुनाळ् ऎऩ्ऱ पॊरुळ् स्वरसमऩ्ऱॆऩ्ऱुम् करुदि अव्वाऱु अन्वयिक्कविल्लै ऎऩ्ऩलाम्। ऎदुगैयिऩ्बम् नोक्कि इडम् माऱिऩदाम्। वणङ्गि ऎऩ्ऱदोडेये ऎल्लोरुम् सेप्पर्। इऩि, कऴुवि ऎऩ्ऱदोडु नाळुम् ऎऩ्बदैच् चेर्त्तु पक्तियाम् वणक्कम् उदिक्कुम् वरैयिल् ऎप्पोदुम् रागत्वेषादिगळैक् कऴुव वेण्डुमॆऩ्ऩलाम्। अऱ ऎऩ्बदे पोदुमॆऩ्ऱ करुत्ताले आगरत्तिल् अदऱ्कुम् मुऩ्ऩाऩ वाक्यत्तोडु सेर्त्तदॆऩ्ऩ वेण्डुम्।  
+तिरुवुडैयडिगळ् ऎऩ्ऱदाले कीऴ्प्पाट्टिल् पॊदुविले अवऩॆऩ्ऩप्पट्टवऩ् इऩ्ऩाऩॆऩ्ऱुम्, अङ्गु नारायणऩ् ऎऩ्ऱदुम् तऩि नारायणऩै अऩ्ऱि तिरुमन्दिरत्तिऱ् पोले पॆरियबिराट्टियैयुम् सेर्त्तु अवऩैक् करुदिये ऎऩ्ऱुम् तॆळिवित्तदाम्। 'वेरि माऱाद पूमेलिरुप्पाळ् विऩै तीर्क्कुम्' ऎऩ्ऱु मेलेयुम् अरुळिच् चॆय्वर्। ईट्टिल् इङ्गे पिराट्टिक्कुप् पुरुषगारत्वत्तिऱ्कु इदै प्रमाणमाग नञ्जीयरुक्कु पट्टर् अरुळिऩदागच् चॊऩ्ऩदिऩिऩ्ऱु इवळुक्कु उबायत्वमिल्लै ऎऩ्बदु सित्तिक्कादु। (उबक्रमत्तिले ईट्टिल् सॊऩ्ऩबडि) ईच्वर तत्तुवमाऩ मिदुऩमे आच्रयणवेळैयिलुम् उत्तेच्यम् ऎऩ्बदै नञ्जीयर् इसैन्दु इदु तविर पुरुषगारमागप्पऱ्ऱ वेण्डुवदॆऩ्-पुरुषगारत्वम् पिराट्टिक्कुत् तऩियाग एऩॆऩ्ऱे नञ्जीयर् केट्टदु। अदऱ्कु पट्टर्, ‘सीतामुवाच अतियशाः राघवञ्च महाव्रतम्’ 'सीदामु वास अदियसा: रागवम् स महाव्रदम्' ऎऩ्ऱाऱ् पोलऩ्ऱि तिरुवुडै ऎऩ्ऱु ऎम्बॆरुमाऩुक्कु विसेषणमागत् तिरुवै अरुळिऩदाल् तिरुविऩाल् ऎम्बॆरुमाऩुक्कु मुन्निलैयैक् काट्टिलुम् ऒरु वेऱुबाडुम् तोऱ्ऱुगिऱदु। अदु कुऱ्ऱत्तैप् पॊऱुक्कविसैयाद निलै नीङ्गि निऱ्ऱल्। इदु इवळाल् अवऩुक्कु सित्तिक्किऱदॆऩ विळङ्गुम्' ऎऩ्ऱु इप्पाट्टिऩिऩ्ऱे ‘मामेकाम् देवदेवस्य महिषीम् शरणम् व्रजेत्’ 'मामेगाम् तेवदेववस्य महिषीम् सरणम् व्रजेत्' ऎऩ्ऱु प्रमाण सित्तमाऩ पुरुषगारत्वम् किडैप्पदै अरुळिऩारॆऩ्ऱदे ईट्टिऱ् सॊऩ्ऩदाम्।  
+वणङ्गि। इदु मेले सेरादागैयाल् कीऴे सेरुम्। वणक्कत्तिऩ् करुत्तावुम् माळ्वदिऩ् ऎऴुवायुम् वॆव्वेऱागैयाल् वणङ्ग ऎऩ ऎच्चत्तिरिबाक्कि अन्वयम् कॊळ्वदु। वणङ्गिऩ् ऎऩ्ऱ उरैगाररिऩ् पाडत्तिल् कीऴे अन्वयम् स्वरसमेयाम्। वलमे। पक्ति योगत्तैक् काट्टिलुम् वॆऱुम् वणक्कम् सिऱन्ददामो ऎऩ्ऩिल्, तॆळिवऱ्ऱवऩ् सॆय्युम् पक्तियोगत्तैविडत् तॆळिन्दवऩिऩ् वणक्कमे पॆरिदॆऩ्ऱु करुत्ताम्। ‘श्रेयो हि ज्ञानम् अभ्यासात् – ध्यानात् कर्मफलत्यागः’ ऎऩ्ऱ कीदावसऩम् पोलामिदु। आग ऎम्बॆरुमाऩ् विषयत्तिलुम् पिऱ तेवदै विषयत्तिलुमाग पक्ति योगम् अऩुष्टिप्पदैक् काट्टिलुम्, ऎम्बॆरुमाऩै विट्टुप् पिऱदेवदैगळिडमे पक्ति सॆय्वदैक् काट्टिलुम् ऎम्बॆरुमाऩैप् पऱ्ऱिय तॆळिवुडऩ् ‘स्थित्वाऽस्याम् अन्तकालेऽपि’ ऎऩ्ऱु जीवात्म साक्षात्कारत्तिऱ्कुच् चॊऩ्ऩ कणक्किले ओर् अञ्जलि सॆय्वदो, पडुक्कैयिल् कविऴ्न्दु किडप्पदो कूडुमागिलुम् अदुवे सिऱन्ददॆऩ्ऱबडि। ईट्टिल् इदु तॆळिवाम्। आगरत्तिलुम्, अन्द पक्तियोगत्तिलुम् नऩ्ऱु ऎऩ्ऱविडत्तिल् अन्द ऎऩ्बदु, पिणक्कुडऩ् सॆय्यप्पडुम्' ऎऩ्ऱ पॊरुळदाम्। इप्पाट्टिऱ्कु, तीविऩैगळ् माळ्वदॆऩ्बदु नाळ् तोऱुम् वणङ्गि अन्दिम तसैयिलुम् वणङ्गिऩबोदु अन्दिम प्रत्यान्दमाऩ पजऩम् निऱैवेऱिऩ पोदाम् ऎऩ्ऱो, तिरुवुडैयडिगळ् तम् नलम् कऴल् वणङ्ग, पजऩम् मुदलिल् पॆऱप्पट्टवुडऩे विऩैगळ् माऱुम्; आगिलुम् नमक्कु मगवत् प्राप्तियागिऱ पलऩुक्कु वेण्डुम् वलम् अन्दिमप्रत्ययम्; अदु पॆऱ्ऱु माळ्वदु ऎऩ्ऱो पॊरुळ् कॊळ्वदागिल् ऎल्लाम् मुऩ् सॊऩ्ऩ विषयमेयाम्-आगैयाल् आगरादिगळिल् नाऩ्गामडिक्कु वेऱु वगैक् करुत्तुम् अदऱ्किणङ्ग अवदारिगैयुम् कॊण्डदॆऩ्ग। इन्द नाऩ्गामडियै प्रबत्ति विषयमाक्कि, कीऴ्च् चॊऩ्ऩबडि पक्तियोगम् सॆय्यप् पोदुमाऩ कालम् पॆऱादवर्गळ् पलऩ् पॆऱ तुरिदप्पडुवार्गळागिल् माळुमोरिडत्तिलुम् प्रबत्तियॆऩ्गिऱ वणक्कम् सॆय्दु माळ्वदु। अदु पक्तियोगत्तिऱ् काट्टिलुम् वलम् = सिऱन्ददु प्रारप्तत्तैयुम् कऴिक्कुमागैयाल्। अन्द प्रबत्तिये कायिगम्, वासिगम्, माऩसमॆऩ्ऱ पिरिवुबड आगरत्तिऱ् सॊल्लप्पट्टदु ऎऩ्ऱुरैप्पदुमुण्डु। (८)  
+==
+</details>
 </details>

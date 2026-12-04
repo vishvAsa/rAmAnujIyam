@@ -78,6 +78,54 @@ It is very hard for me, very hard:
 
 गोदादेवि गॆळतियरिगॆ हेळुत्ताळॆ- भगवन्तनु ननगॆ आश्रयवन्नु कॊडलु मुन्दॆबरलिल्ल. अभयहस्तवन्नू नीडलिल्ल. नन्न कडॆगॆ तन्न मुखवन्नू तिरुगिसलिल्ल. कडॆगण्णिनिन्दलू नोडलिल्ल. तन्न पाडिगॆ तानु शेषन मेलॆ पवडिसि योगनिद्रॆयल्लिद्दानल्ला\! ननगॆष्टु दुःखवागिदॆयो इदरिन्द\! अय्यो,अम्मा.
 </details>
+
+<details><summary>शठकोपः-कल्याणी (En)</summary>
+
+[[P289]] tAm ugakkum tam kaiyil Sa’ngamE pOlAvO yAm ugakkum em kaiyil Sa’ngamum EndizhaiyIr tI mugattu nAgaNai mEl SErum tiru ara’ngar Amugattai nOkkArAl ammanE! ammanE!
+
+तामुकक्कुम् तम्कैयिल् चङ्कमे पोलावो,  
+यामुकक्कु मॆङ्कैयिल् चङ्कमु मेन्तिऴैयीर्,  
+तीमुकत्तु नाकणैमेल् चेरुम् तिरुवरङ्कर्,  
+आमुकत्तै नोक्काराल् अम्मऩे ! अम्मऩे !  
+[[P290]] A. TRANSLATION FROM SRI SATHAKOPAN'S TAMIZH TREATISE:  
+
+“Oh my friends, who are adorned with jewelry! Aren’t the bangles that I used to wear in my hands as important to me as the Sa’nkham that emperumAn emperumAn is wearing in His hand is for Him? Then, why is it that He takes away my bangles (i.e., I keep pining for Him and my hands are becoming thinner and thinner, and the bangles keep slipping out)? By comparison, His Sa’nkham never leaves His hand. May be He thinks that it is enough if His Sa’nkham stays put in His hand, and it doesn’t matter if I loose my bangles (Sa’ngam in tamizh also means bracelet). Alas! Alas! That tiru ara’ngan, who is lying on the fierce-looking, fire-spitting anantAzhvAn, is not even looking at my face.
+
+B. ADDITIONAL THOUGHTS FROM SRI PVP:  
+
+tAm ugakkum tam kaiyil Sa’ngamE pOlAvO yAm ugakkum em kaiyil Sa’ngamum: Just as He is fond of the Sa’nkham that He has in His hand, I also am fond of the Sa’nkhu vaLai (bangle) that I am wearing in my hand. If He takes away my Sa’nkhu vaLai, shouldn't He give me His Sa’nkham in return? If He says, 'You are a paratantrai; I am a svatantran; you shall obey what I ordain, but you cannot force Me', that does not sound right because He would be saying that without knowing my pining for Him and thus my weakness. If His response is: 'I shall not give anything I have in my hand; and I shall snatch away what others have in their hand', that would be unacceptable because it is not fair. If His response is: 'We men will do anything we want because it is purusha svabhAvam, and you women should just keep quiet like women and watch', I can say that I know how to make Him bend by doing “maDal Urdal” etc. To my question “Why do you refuse to give me my vaLai that you have in your hand”, if He says “Because I like it”, then can't I ask: “Just like that, I am also fond of the Sa’nkham that you have in your hand; so give that to me”? If He responds: “I am fond of my pA’ncajanyam; how can I give it to you?”, kOdai's response would be: “That was not meant for You; all Your divya Ayudha-s were meant for Your devotees”. (“na te rUpam na cAkAro na AyudhAni na cAspadam” - jitante 1- 5)
+
+ANDAL’s words, 'tAm' and 'yAm' can be interchanged, resulting in a new anubhavam: tAm ugakkum em kaiyil Sa’nkhamE pOlAvO yAm ugakkum tam kaiyyil Sa’nkhamum. EmperumAn seems to take the position that He will not give up the Sa’nkham that is in His hand that is dear to ANDAL, nor will He will give back the Sa’ngam that is in ANDAL's hands that are dear to Him. If it is fair that those who like something should get it, just as you have my kai vaLai (bangle), your kai Sa’nkham must come to my hand. If it is fair that each owner should keep what he or she owns, my kai vaLai must stay with me. The only way these two conditions can simultaneously be fulfilled is if we are united (samSlesham). That is the parama tAtparyam conveyed in these words by ANDAL.
+
+“veLLai viLi Sa’nkhu iDa’nkaiyyil koNDa vimalan” (NT 5-2), so saying kOdai aspired for only one of His AbharaNa-s, namely the Sa’nkham; Just because of this, He took away all her vaLaigaL - “tAn koNDa Sari vaLaigaL” (NT 8-5). “He did not leave even one vaLai for her to wear in the memory that it is dear to Him; He took everything”. If it be asked of ANDAL: [[P291]] “Why can't you desire all His Sa’nkhams instead of only one”, the truth is that just as there is only one ISvaran, there is only one Sa’nkham that is unmatched by any other Sa’nkham. Sa’nkham is an Ayudham in His hand; why did kOdai want the weapon of all the things that He possesses? It is because she does not see it as a weapon in His hand. Just as the bangles in her hand are jewelry for her who is the best among women (nArINAm uttamA vadhUh), she sees the Sa’nkham in emperumAn's Hand as the AbharaNam for the purushottaman. So, there is nothing wrong in desiring that. EndizhaiyIr: ANDAL is addressing the other womenfolk around her as “you who are all wearing lots of jewelry”. For her who is without any jewelry because of her separation from Him, it is surprising that there are those who can manage to keep their jewelry still on themselves unlike her. It is as if these are people who have managed to escape from praLayam!
+
+“nAchchiyAr during mutthukuri utsavam”
+
+[[P292]] rAma finds Himself in a similar state when He loses sItA pirATTi in the forest. In that state, Lord rAma's thoughts are on how come rAvaNa left alone the mates of the male peacocks, since the peacocks were dancing together with their mates merrily.
+
+“mayUrasya vane nUnam rakshasA na hRdA priyA ।  
+tasmAn nRtyati ramyeshu vaneshu saha kAntayA ॥” (rAmA. kishkindA. 1-40)  
+
+tI mugattu: ANDAL is using 'tI mugattu' to refer to Adi Seshan in a reprimanding tone. She feels: AdiSeshan knows my situation; yet, he is giving his body to serve as bed for Him. AdiSeshan might not know the pangs of separation, but he knows the taste of being with Him. Knowing that, he will also know what it means to be separated from Him. Given this, why is He giving his body to emperumAn when He has chosen to be separated from me? She is now referring to tiru anantAzhvAn as 'tI mukham', because he is not helping her to get her emperumAn and instead he is establishing a relationship with Him for himself. tImugattu: Instead of feeling sorry for people suffering like me and showing compassion, this nAgaNai is having a face that looks like it is spewing out fire. sErum tiru ara’ngar: It looks like emperumAn is having His association with tiru anantAzhvAn just to get instruction and training on how to be fierce, rude, without compassion, etc. Or, it can mean that when this tiru ara’ngan goes to sleep on His bed, no other Ayudham is needed but this tiru anantAzhvAn who has faces spewing out fire. emperumAn is ensuring that people like me who are out of His favor keep away from Him and do not approach Him, by associating Himself with this bed of fire-spewing tiru anantAzhvAn. Even if people manage to approach Him, He will destroy those whom He does not like - 'Eynda paNak kadir mEl vevvuyirppa vAi’nda madhu kaiDavarum vayiRu urugi mANDAr' (mUnRAm triuvantAdi 66) - He was lying on AdiSeshan, who is adorned with the lustrous pearls, and when madhu and kaiTabha approached Him, AdiSeshan breathed out a long breath and their very guts burned out completely, and they died instantaneously. sErum: This aran’ganAthar's behavior is just opposite to what is considered normal behavior in this world. This bed was meant for Him and me, who is His nAyaki. And, He is lying there without me!
+
+tiru ara’ngar: He came to tiru ara’ngam from SrIvaikuNTham to help bhaktas in distress. But after coming here, He forgot all that and is lying on tiru anantAzhvAn, falling in love with the softness and cool fragrance of the bed and is sleeping! It would have been all right if He did not help me when He was far away in parama padam, but it is inexcusable that He comes to tiruvaran’gam and then keeps ignoring me.
+
+Amugattu : Alas! I am done! One can bear if a nAyakan foregoes his love for his nAyaki in separation. But, should He forego kaN nOkkam (looking at me)? Or His karuNai (compassion)?
+
+ammanE ammanE: This word depicts fear. ANDAL’s thoughts seem to be: “During separation, when I think of Him, it should be a sweet thought. Now He does not even look at [[P293]] my face, and I am afraid to look at His face. It has come to the situation where now I get fear at His thought as if I have seen a snake or a tiger. Alas! How was He then, and how He is today?”
+
+At least BhIshma could breathe his last by thinking of Hari in the last moment, just as all yogi-s successfully get thoughts about Him in their last moments. Even this may be only for the male folk like BhIshma, and not for womenfolk like me. I may not be able to think of His face even in my last moment.
+
+C. ADDITIONAL THOUGHTS FROM SRI UV:  
+
+Sa’nkham: Sa’nkhu/conch or kai vaLai/bangle. kOdai wants to show that what is in her hand is equal to what is in emperumAn's hand; so, instead of choosing different terms to refer to His Sa’nkham and to her bangles, she chooses the same word “Sa’nkham” to denote the pA’ncajanyam in His hand and the bangles in her hand. Both have sweet sounds to them. EndizhaiyIr: ANDAL calls out to the other womenfolk around her: “Even though I have lost my bangles because of my longing for Him, at least you all hold on to your bangles and don't lose them because of your worry over me. How sad it is that I have become the object of your deep concern and worry”.
+
+Sa’nkhamE pOlAvO: Those who don't normally wear jewelry but make their weapons look like jewelry know the importance of the AbharaNa-s. In this case, can't this emperumAn at least treat my bangles as important as His Sa’nkham?
+
+tI mugattu: : I am here with my whole self scorched by viraha tApam, and He does not feel like even looking at my face. If you say that it is because my face is scorched by this fire that He does not want o look at me, then it does not make sense that He Himself is lying on this AdiSeshan who has a thousand faces spitting scorching fire. This does not seem consistent. If He comes and takes one look at my face, all the scorching on my face will go away.
+
+If it can be said that He is attached to AdiSeshan because he is protecting Him, then by reverse logic, emperumAn should be attached to me because I need His protection. Will you go to tiru ara’ngam and tell Him that it is only fair that He takes me to Him on this nAgaNai? Or, will you at least take away His Sa’nkham and bring it to me? But then again, with the fire-spitting faces of tiru anantAzhvAn, no one can go near Him, no one can convey my suffering to Him, and no one can bring me His pA’ncajanyam. Thus we are at a stalemate, where He won't look at my face, and no one else will look at His face to tell Him of my agony. AdiSeshan is supposed to spit fire from his face only during the praLaya kAlam to destroy the whole world, but it looks like tiru ara’ngan's nAgaNai mugattut-tI has been created for destroying me right now! Alas! Alas ! (ammanE! ammanE!)
+</details>
 </details>
 ## ०२ ऎऴिलुडैयवम्मानैमीर् ऎन्नरङ्गत्तिनमुदर्
 
@@ -153,6 +201,39 @@ Did he take them so he could wear them?
 
 भगवन्तनन्नु पूर्तियागि नम्बिदवरिगॆ, अवनल्लि शरणादवरिगॆ, तम्म तनुमनधन सर्वस्ववन्नू अवनिगॆ अर्पणॆ माडिदवरिगॆ, भगवन्तन पूर्णरक्षणॆयिदॆ. अवर योगक्षेमवन्नु अवने नोडिकॊळ्ळुवनु. इदु भगवन्त हागॆ नडॆदुकॊळ्ळलिल्लवल्ला\! इदे अवळ सङ्कट.
 </details>
+
+<details><summary>शठकोपः-कल्याणी (En)</summary>
+
+[[P294]] ezhil uDaiya ammanaimIr! en ara’ngattu in amudar kuzhal azhagar vAi azhagar kaN azhagar koppUzhil ezhu kamalap pUvazhagar emmAnAr ennuDaiya kazhal vaLaiyait tAmum kazhal vaLaiyE AkkinarE
+
+ऎऴिलुटैय वम्मऩैमीर् ! ऎऩ्ऩरङ्कत् तिऩ्ऩमुतर्,  
+कुऴलऴकर् वायऴकर् कण्णऴकर्, कॊप्पूऴिल्  
+ऎऴुकमलप् पूवऴक रॆम्माऩार्, ऎऩ्ऩुटैय  
+कऴल्वळैयैत् तामुम् कऴल्वळैये याक्किऩरे  
+A. TRANSLATION FROM SRI SATHAKOPAN'S TAMIZH TREATISE:  
+
+Oh my beautiful mothers! My emperumAn is lying beautifully in tiru ara’ngam and is the amRtam (insatiable nectar) for me; His beauty is well known - He is known for His dark blue locks of curly hair; He has the most beautiful mouth and eyes (pavaLa vAi kamalc ce’nkaN); and is exquisitely beautified by the lotus flower that arises from His navel. He has made the bangle that is called a kazhal vaLai (because it can be taken out of the hand), into a kazhalum vaLai (the bangle that is slipping out of the hand) in my case.
+
+B. ADDITIONAL THOUGHTS FROM SRI PVP:  
+
+In the previous pASuram, kOdai described to those who were adorned with AbharaNams, her plight of having lost her AbharaNams. In this pASuram, she is talking to those who are blessed with beauty, about her plight of having lost her beauty. ezhil uDaiya ammanaimIr: Because of their age and position of being elders, kOdai should not normally discuss her viraha tApam with the elderly woman. If anything, she should hide her having lost her beauty because of viraha tApam, and instead make it appear to them that she has not lost it. But instead, she is lamenting to them explaining that her beauty has been taken away (just as SrI rAmapirAn lamented about His pangs of separation to lakshmaNan, even though He should have hidden His feelings from His brother, who is also separated from his wife – rAmA. kishkindA. 1-3).
+
+en ara’ngattu in amudar: This phrase can be enjoyed by looking at it as “en amudar”, “ara’ngattu amudar”, and “in amudar”.
+
+en amudar: He is not just the amRtam that is common like common salt to all the devAs and shared alike by them. He is my own amRtam, special to me alone. ara’ngattu amudar: This is not the amudam that is in SrI vaikuNTham, far removed from all of us; this is the amRtam that is here, near us, in tiru ara’ngam. [[P295]] in amudar: This is not just the amRtam that gives strength to the body; it is the Ananda amRtam that strengthens the life source itself.
+
+kuzhal azhagar, vAi azhagar, kaN azhagar, koppUzhil ezhu kamalap pUvazhagar: The beauty of the meaning of this string of words stands out if we rearrange the sequence as kaN azhagar, kuzhal azhagar, vAi azhagar, kopUzhil ezhu kamalap pUvazhagar. First, kOdai looks at emperumAn’s eyes. Not being able to withstand looking at His eyes directly, (which appear to be piercing her like arrows), kOdai turns her eyes towards His beautiful wavy hair. These beautiful locks of hair naturally lead her to look at His beautiful mouth. Being subdued by the beauty of His mouth, her eyes wander to His triuvADit tAmaraigaL; and on the way, His beautiful navel with the lotus arrests her attention. How come ANDAL is not describing His svarUpa guNa-s, and instead describes the beauty of His tirumEni? Being lovelorn, instead of thinking about His svarUpa guNams, ANDAL falls in love with His tirumEni azhagu now.
+
+Just as one is conquered by His beautiful lotus-like eyes- “jitante puNDarIkAksha namaste visvabhAvana, namastestu hRshIkeSa mahA purusha purvaja :”(jitante 1 - “Oh SentAmaraik kaNNA! You conquered my AtmA; it is not mine; it is yours”), kOdai is here conquered by His beauty even more than His Seshitvam.
+
+emmuDaiya kazhal vaLaiyait tAmum kazhal vaLaiyE AkkinarE: It is not the fault of ara’ngan that my bangles are becoming loose and falling out. I am the one at fault; I chose to wear a kazhal vaLai (the bangle that can be taken out), but He interpreted it to mean that I chose to wear kazhalginRa vaLai (the bangles that are meant to slip out or fall out), and so He has made it come true. So it is not all His fault that my bangles are slipping out. If I had worn a kazhalAda vaLai (a bangle that cannot become loose and fall out), may be it would have stayed in my hand.
+
+C. ADDITIONAL THOUGHTS FROM SRI UV:  
+
+ezhil uDaiya ammanimIr: kOdai recognizes that there are so many people who are beautiful all around, like the ammanaimIr around her. Some people are beautiful in some aspects and others in other aspects. But His beauty is something unique (kuzhal azhagar, vAi azhagar, kaN azhagar, koppUzhil ezhu kamalp pU azhagar), and is not comparable to anything else that is known. In addition to being beautiful in every aspect of His appearance, He is also ‘in amudar’, and above all He is her nAthan. How can she be separated from Him and still have her bangles stay in place?
+
+Note that kOdai used the word Sa’nkham in the previous pASuram with two different meanings, and now she is using the word kazhal vaLai here with two different meanings.
+</details>
 </details>
 ## ०३ पॊङ्गोदम् शूऴ्न्द
 
@@ -220,6 +301,49 @@ and keep it prosperous?
 <details><summary>गरणि-विस्तारः - DP_६०९ - ०३</summary>
 
 भगवन्तनु ईरेळु लोकगळिगू ऒडॆय. अवनु सर्वेश्वर. भूलोकवन्नू मेलण लोकगळन्नू याव रीतियल्लू कॊरतॆ बरदन्तॆ आळतक्क समर्थनु स्वामि. अवनीग श्रीरङ्गदल्लि नॆलसि तन्न आळ्विकॆयन्नुनडसुत्तिद्दानॆ. भगवन्तनु सकलविभूतिपुरुषनु. अवनिगॆ यावुदू अड्डियिल्ल. नन्न कैबळॆगळ नॆपदिन्दलादरू नन्न सङ्कटगळन्नु स्वामियु तीरिसलारनल्ला\! हीगॆ नन्नन्नु विरहसङ्कटदल्लि तॊडगिसि गोळाडुवुदक्कॆ अवकाशकॊडुवुदु भगवन्तन कृपापूर्णनाद न्यायपूर्णवाद आळ्विकॆगॆ कन्दु तन्दुकॊण्डन्तॆ अल्लवे? अदन्नादरू मनदल्लिट्टुकॊण्डु भगवन्तनु ननगॆ ऒळ्ळॆयदु माडबारदे?” ऎन्नुत्ताळॆ गोदादेवि.
+</details>
+
+<details><summary>शठकोपः-कल्याणी (En)</summary>
+
+[[P295]] po’ngu Odam SUzhnda bhuvaniyum viNNulagum a’ngu Adum SOrAmE ALginRa emperumAn [[P296]] Se’ngOl uDaiya tiru ara’ngac celvanAr em kOl vaLaiyAl iDar tIrvar AgAdE
+
+पॊङ्कोतम् चूऴ्न्त पुवऩियुम् विण्णुलकुम्,  
+अङ्कातुञ् चोरामे याळ्किऩ्ऱ वॆम्पॆरुमाऩ्,  
+चॆङ्कोलुटैय तिरुवरङ्कच् चॆल्वऩार्,  
+ऎङ्कोल् वळैया लिटर्तीर्व राकाते !  
+A. TRANSLATION FROM SRI SATHAKOPAN'S TAMIZH TREATISE:  
+
+tiru ara’ngattu SelvanAr is the sovereign ruler of this Earth surrounded by the mighty oceans, as well as SrI vaikuNTham, and is ruling all of these to the point of perfection and with righteousness. Doesn’t He have enough wealth? Did He need to usurp my kOl vaLai (the bangle in my hand) also? I hope that this takes care of His poverty.
+
+B. ADDITIONAL THOUGHTS FROM SRI PVP:  
+
+po’ngu Odam SUzhnda bhuvaniyum: The oceans bound the earth on all four sides. Even though they are pounding the earth with powerful waves on all sides, still they do not exceed the bounds of the earth. Even though this is the rule for even the earth and the oceans, somehow He does not respect any bounds in my case, and freely exceeds them. viNNulagum: paramapadam does not have any bounds like bhUmi does. So He can do whatever He wants there. Even then, He would not cross the bounds there (as He is doing here in the bhUmi which has bounds).
+
+a’ngu Adum SOrAmE ALginRa: This Earth and SrIvaikuNTham are two aspects of His wealth (ubhaya vibhUti). He takes care of both His vibhUti-s without any letdown. When this earth is destroyed, He protects it in His stomach in the sUkshma form, and during sRshTi kAlam, He re-establishes it in a sthUla state. He protects His nitya vibhUti in SrIvaikuNTham by giving the permanent enjoyment of Himself to the nitya-s and muktAs. emperumAn: He is treating me as a third vibhUti by making sure I am not protected as either part of His leelA vibhUti or part of His nitya vibhUti; instead, He treats me as His third vibhUti, and uses me to rule over me by giving me only pain and misery. I do not belong either here or there and am suffering in the middle.
+
+Se’nkOl uDaiya tiruvara’ngac celvanAr: By His mere sa’nkalpam, He makes everyone in SrIvaikuNTham follow His Will; As if this is not enough, He came here and laid down in tiru ara’ngam. But it is not the periya perumAL of tiru ara’ngam who is ruling over the leelA vibhUti and the nitya vibhUti; it is His mere Se’nkOl that is at His command that is taking care of the administration of the ubhaya vibhUti-s. It is not that He is going to get His wealth enriched just by having my vaLai. It is only to torture me that He is doing this.
+
+[[P297]] C. ADDITIONAL THOUGHTS FROM SRI UV:  
+
+Adum SorAme: Earlier, we saw SrI PVP interpret this as “ruling the ubhaya vibhUti-s without any let-down”. The interpretation given by SrI UV is that He is taking care of the bhuvani and paramapadam without ever being tired.
+
+SelvanAr: He is Sriyah pati, and is it not a great wonder that He still needs my vaLai for His sustenance?
+
+iDar tIrvar: It is a wonder that He who rules over all the worlds and paramapadam needs my bangles to remove His poverty - to remove His iDar.
+
+It can be argued: “emperumAn is the svAmi for these bangles also. He is using them as He wishes. What does it matter where my bangles fall out”? It is His tiru uLLam that He makes them fall and He enjoys the situation. He can take them whenever He wants. The ocean with its rising waves is all His. What could we have done if my bangles had fallen out in the ocean? He owns the viNNulagu also; even if He owned only tiru ara’ngam, we could not have retrieved my bangles. He might have given paramapadam to my bangles. Another way to look at this is that the loss of this wealth is one more step in removing ANDAL's worldly belongings. If all attachment to worldly belongings is removed, this leads to removal of all obstacles - iDar tIrdal.
+
+em kOl vaLai: The plural 'em' is used to denote that the bangle is common to both emperumAn and her. The greatness is that He has given her the bangle that is capable of removing even His own poverty.
+
+em kOl vaLaiyAl iDar tIrvar AgAdE: In the previous pASuram, ANDAL made reference “thiruvaranga selvanAr”
+
+[[P298]] to her “kazhal vaLai” or the bangle that is meant to be removed easily. Here she is referring to 'kOl vaLai'. SrI UV distinguishes the two by pointing out that kazhal vaLai-s are the ones that are loosely worn and make jingling sounds when coming into contact with each other, and the kOl vaLai-s are the ones that are worn tightly. In ANDAL’s case, these are also being lost to emperumAn.
+
+iDar tIrvar AgAde: This can be taken to mean that there is nothing that He is going to achieve by having my bangle, and all that results is that you and I keep worrying about it.
+
+D. ADDITIONAL THOUGHTS FROM SRI PBA:  
+
+ANDAL feels: Even though He is “avApta samasta kAman - He Who already has whatever He wants”, He made it appear that He was deficient in some way, and stole my bangles. So be it! Let His dAridryam be removed by this act of His!
 </details>
 </details>
 ## ०४ मच्चणिमाड मदिळरङ्गर्
@@ -294,6 +418,48 @@ and ask for them?
 
 माडबेकाद प्रमेयवेनिदॆ? नन्नन्नु कण्णीरिडीसबेकाद्देनिदॆ? कॊरगिसबेकाद्देनिदॆ? हागॆ अवन आशॆयिद्दरॆ ई बीदियल्लिये नम्म मनॆगॆ बिजय माडिसबारदे? नन्न कैयिन्दले अदन्नु सन्तोषदिन्द नानु कॊडुवाग स्वीकरिसबारदे?
 </details>
+
+<details><summary>शठकोपः-कल्याणी (En)</summary>
+
+[[P298]] maccaNi mADa madiL ara’nga vAmananAr paccaip paSum dEvar tAm paNDu nIr ERRa piccaik kuRai Agi ennuDaiya pey vaLai mEl iccai uDaiyarEl itteruvE pOdArE
+
+मच्चणि माट मतिळरङ्कर् वामऩऩार्,  
+पच्चैप् पचुन्तेवर् ताम्पण्टु नीरेऱ्ऱ,  
+पिच्चैक् कुऱैयाकि यॆऩ्ऩुटैय पॆय्वळैमेल्,  
+इच्चै युटैयरे लित्तॆरुवे पोतारे?  
+A. TRANSLATION FROM SRI SATHAKOPAN'S TAMIZH TREATISE:  
+
+ara’nganAr is living in tiru ara’ngam that has tall mAdam-s (houses) and forts; He incarnated Himself as vAmanan and is the purest paraman. He begged for, and got, three feet of land from mahAbali in His vAmana incarnation. If He feels that He is not satisfied with the wealth He usurped from mahAbali and feels that He needs my bangles as well, can’t He at least walk through my street and come to me and ask for my bangles?
+
+B. ADDITIONAL THOUGHTS FROM SRI PVP:  
+
+ara’nga vAmananAr: Just as He did in His vAmana avatAram, He is determined to get the possession of all the souls that really are His property, and is lying down in tiru ara’ngam patiently with this determination. It looks as if He is saying: “Unless my wish is fulfilled, I [[P299]] will not leave this place”.
+
+maccaNi mADa madiL ara’ngar: He knew how to build tall palaces for Himself, but He has not learned even the ABC of how to behave towards me who is His nAyaki! All He knows is how to decorate His Living place, tiru ara’ngam, with tall mADam-s and forts. vAmananAr: This short person. (There is a saying in the world : “alpannukkuc celvam vandAl ardha rAttiriyil kuDai piDippAn” - Quote is from puttUr SrI kRshNasvAmi aiya’ngAr - when a lowly person attains enormous wealth, he will not know how to behave himself, and will start behaving stupidly and indulge in acts such as unfolding the umbrella in the middle of the night and walking around the streets to display his newly possessed wealth)! This vAmanan who is short in form acquired this huge wealth from mahAbali, and does not know how to conduct Himself towards me, with all this enormous newly possessed wealth at His disposal!
+
+vAmananAr: ANDAL must have listened several times to her father saying “cattiram Endit tani oru mANiyAi, uttara vEdiyil ninRa oruvanai, kattiriyar kANak kANi muRRum koNDa pattirAkAran (periyAzhvAr tirumozhi 1-9-6). So she must have got attached to this vAmanan naturally, and desires Him.
+
+paccaip paSum dEvar: the most beautiful dEvar. In this sense, it is impossible to be at peace with oneself without having association with Him one way or the other. SrI bharatAzhvAn declares:
+
+megha SyAmam mahA bAhum sthira sattvam dhRuDa vratam ।  
+kadA drakshyAmahe rAmam jagatah Soka nASanam ॥ (ayodhyA. 83.8)  
+
+An alternate interpretation for” paccaip paSum devar” is that He is the Supreme Divine Person with all the perfect guNa-s in fullness. Like the term paccaip paSum pon which refers to unadulterated pure gold, paccaip paSum dEvar refers to His quality of being the Supreme Person with all the divine guNa-s in perfection. nammAzhvAr says that when He takes His incarnations in human and other forms, He still has all His divine qualities like parattvam in fullness ( “Adiya’njOti uruvAi a’ngu vaittu i’ngu piRanda” - tiruvAimozhi 3-5-5). piccaik kuRai Agi ennuDaiya pei vaLai mEl iccai uDaiyarEl – If He desires my bangles because of the deficiency in His piccai from mahAbali. This can be interpreted in two ways: 1. He begged and got the land from mahA bali who was attached to his possessions, and did not get His bikshA from someone who had the realization that everything really belonged to Him anyway. So now, He wants to remove this deficiency in His piccai by getting the piccai from ANDAL who does not have any attachment to anything she possesses.
+
+2. He had begged for the land from mahAbali in order to help the deva-s who were His aDiyargaL. So He had received bikshA FOR His aDiyArgaL, but had not got bikshA FROM His aDiyArgaL . In order to remove this deficiency, now He is getting [[P300]] ANDAL’s bangles and is thus removing this blemish.
+
+itteruvE pOdArE: “nADi nam teruvE vandiTTu” (nAcciyAr tirumozhi 4-5); can’t He come to our street to get this piccai from me? Can’t He show me the naDai azhagu that He showed to the asura by name mahAbali in his yAgasAlai?
+
+C. ADDITIONAL THOUGHTS FROM SRI UV:  
+
+When kOdai’s friends and mothers tell her that emperumAn might enjoy her vaLaigaL just as He enjoyed her pUmAlai, she says: That is fine with me; if He really wants to enjoy my vaLaigaL, He can come to me in person and get them. Why is He feeling shy? piccai kuRaiyAgi: He asked for three feet of land from mahAbali but received only two feet of land. So may be He feels His piccai has not been completely fulfilled, since He did not receive what He asked for. I am not like that asuran. Does He doubt that I would say no if He comes and asks me? If He comes and asks me to give me my vaLai, I will gladly give all my vaLaigaL. And my sickness would have disappeared also.
+
+paccaip paSum dEvar: This is like paccaip poi - Unadulterated, pure. He is pure deva unlike the other deva-s who have only temporary devattvam - when their karma expires, their devattvam also expires. Unlike that, He is the only deva who is deva always - divyo deva eko nArAyaNah.
+
+D. ADDITIONAL THOUGHTS FROM SRI PBA:  
+
+If He feels that He did not get what He wanted from mahAbali and wants to remedy this shortfall by getting my vaLai from me, all He has to do is walk in front of me in my street just as He walked in the sacrificial ground in front of mahAbali, and get the vaLai from me.
+</details>
 </details>
 ## ०५ पॊल्लाक्कुऱळुरुवाय् प्पॊऱ्
 
@@ -367,6 +533,55 @@ that we have in our hands:
 
 
 भगवन्त सकलविभूति पुरुष. सकलसद्गुण सम्पन्न, ज्ञाननिधि. परमकारुणिक. भक्तनादरो दीन, दरिद्र, अकिञ्चन, भगवन्तन कृपॆगागि, अवन आश्रयक्कागि, सदा हम्बलिसुत्ता, अवनन्नु सेरलिल्लवल्ला ऎन्दु सङ्कटपडुत्ता, अवने गतियॆन्दु नम्बि अवनॊन्दिगॆ ऒन्दागुवुदक्कॆ सदाकातर पडुत्ता इरतक्कवनु. भक्तशिरोमणियाद गोदादेविय परिस्थिति हीगिदॆ.
+</details>
+
+<details><summary>शठकोपः-कल्याणी (En)</summary>
+
+[[P300]] pollAk kuRaL uruvAip poRkaiyil nIrERRu ellA ulagum aLandu koNDa emperumAn nallArgaL vAzhum naLir ara’nga nAgaNaiyAn illAdOm kaipporuLum eiduvAn ottuLanE
+
+पॊल्लाक् कुऱळुरुवाय्प् पॊऱ्कैयिल् नीरेऱ्ऱु,  
+ऎल्ला वुलकु मळन्तुकॊण्ट वॆम्पॆरुमाऩ्,  
+नल्लार्कळ् वाऴुम् नळिररङ्क नाकणैयाऩ्,  
+इल्लातोम् कैप्पॊरुळु मॆय्तुवा ऩॊत्तुळऩे  
+[[P301]] A. TRANSLATION FROM SRI SATHAKOPAN'S TAMIZH TREATISE:  
+
+He came in the form of the deceitful dwarf form, begged three feet of land from mahAbali, received the bikshA from him on His beautiful hands and snatched all the worlds from him. This emperumAn, who is resting on His snake bed in beautiful tiru ara’ngam populated by noble people, is not only taking the bangles from me who has really nothing to start with; it looks like He is going to take away my body also.
+
+B. ADDITIONAL THOUGHTS FROM SRI PVP:  
+
+pollAk kuRaL uruvAi: Just so that vAmananAr will not get any dhRshTi dosham, kOdai refers to His form as “pollA”, thus doing dhRshTi parihAram. Or, it may be because, if she says azhagiya kuRal uru or beautiful vAmana rUpam, others may get confused and compare this with other ordinary things that are considered beautiful in this world; since this beauty has nothing comparable to it in this world, she is calling this ‘pollAk kuraL uru’.
+
+kuRaL uruvAi: Just as milk when boiled down to one-eighth of its initial volume would taste very sweet, vAmana rUpam is a sweetened version of His true form.
+
+poRkaiyil nIr ERRu: While normally those who offer bikshA offer it in a mud vessel, mahAbali had the great honor of giving bikshA to a golden vessel in the form of the golden hands of emperumAn (pORkalam, not maN kalam).
+
+ellA ulagum aLandu koNDa: It looks like it is His nature that if He gets something from anyone, He will get all that belongs to them in toto, and send them to the deepest netherworld in the process (sending that person to the lowest position possible). He is one who gets great pleasure by pushing those who give alms to Him in the deepest ditch/well possible (referring to mahAbali’s case). As her father said He is “iRaippozhudil pAtALam k a l a v i r u k k a i k o D u t t u u g a n d a emmAn” (periyAzhvAr tirumozhi 4-9-7) - in a fraction of a second, He gave the ownership of “pollAk kuRaLuru_edited”
+
+[[P302]] pAtAla lokam to mahAbali and was very pleased in the process. emperumAn: Because of this nature of His, He has put me in a position such that I cannot belong to anyone else but Him. “mUvaDi maN koNDaLanda mannan SaridaikkE mAlAgip pon payandEn” (periya tirumozhi 9-4-2) - His aDiyAr-s become so enchanted and engrossed in these acts of His, and totally surrender to Him and lose all other interest in life. Knowing fully well that He will take away everything if she gives Him anything at all, instead of being careful with Him, she gladly gets engrossed in Him, and now is in the state of losing all her belongings including her body.
+
+nallArgaL vAzhum: The significance that is associated with living in a divya deSam in our sampradAyam is brought out here by SrI PVP. Those who do not have any other interest in life except Him, live in divya deSam-s such as tiru ara’ngam. periyAzhvAr has said :” maRaip perum tI vaLarrttiruppAr varu virundai aLittirruppAr SiRappuDaiya maRaiyavar vAzh tiru ara’ngam enbaduvE” (periyAzhvAr tirumozhi 4-8-2); nAcciyAr communicates the same idea in “vE’nkaTattaip padiyAga vAzhvIrgAL” - NT 8-9.
+
+naLir ara’ngam: The “cool” tiru ara’ngam. By living there and getting engrossed in the service of emperumAn, one will not be conscious of any of the tApa traya-s: AdhyAtmikam - ailments associated with the body and the mind, Adhibhoudikam - those that are caused by other bhUta-s such as animals, birds, etc., and Adhidaivikam - those caused by divine causes such as fire, water, heat, cold, etc.
+
+nAgaNaiyAn: He is lying on tiru anantAzhvAn, without me, His nAyaki! illAdOm kaipporuLum: I do not have the bhAgyam to get on His bed; I have nothing that belongs to me or, unlike mahAbali, I do not have anything He likes or, I do not have any other savior but Him.
+
+SrI PVP adds some alternate interpretations for this pASuram from an alternate source: naLir ara’ngam: He who is living in such as a great place such as tiruara’ngam, but is now indulging in acts that only those who kill womenfolk will commit. nallArgaL vAzhum ara’ngam: The place which attracts all the blessed folks who come here to live. It is a place where all the AzhvArs flocked to (aRRa paRRar suRRi vAzhum andaNIr ara’ngam- tiruccanda viruttam 52)
+
+nallArgaL: “People who do not have to struggle doing any sAdhanA-s or anushThAnam”. Since the param poRuL (who is normally accessible only in paramapadam) is easily and readily accessible here, those who chose this place as their place of living, spend time in nothing else but bhagavad anubhavam. Is there anything else in life for them except enjoying periya perumAL in that tiruppati? They tremble at the thought of getting paramapadam - What will I do if I get paramapadam, and have to leave this bhAgyam of having tiru ara’ngan’s darSanam? As toNDar aDippoDi AzhvAr said: “iccuvai tavira yAn pOi indira lOkam ALum accuvai perinum vENDEn ara’ngamA nagar uLAnE” (tirumAlai 2) [[P303]] A couple of examples of the greatness of trivuara'ngam as extolled by AcArya-s and bhAgavata-s is given: 1. When SrI BhaTTar was suffering from sores in his back, periya perumAL asked him if he was scared. BhaTTar responded: Oh my Great Lord! Of course I am scared! You have already given me Your promise that I will go to paramapadam, and so this is no concern for me. But what else can I do except being scared at the thought that when I leave this world for paramapadam, I will miss Your cool face, the tazhumbu of Your tirumaN kAppu and Your enchanting smile?
+
+Another instance cited: 2. SoTTai nambi (one of ALavandAr's sons) said something offensive about tirukkOTTiyUr nambi, one of the important Sishya-s of ALavandAr. tirukkOTTiyUr nambi asked SoTTai nambi to get away from him; so SoTTai nambi went to the SOzha king's palace and was doing rAja sevai and lived as a loukikar. When he reached his last days on earth, some people wanted to see if he is still holding firm belief in vaishNavam (even though he had been living as a loukikan) and asked him what was occupying his thoughts in those last days. He said: ALavandAr's tiruvaDi sambandham will definitely earn me paramapadam. If I go there, I will check whether SrI vaikuNTha nAthan's face is as sweet and pleasant as namperumAL's tirumukha maNDalam. If it is not, I will break open the wall in vaikuNTham and come back to SrIra’ngam. The only concern I have is that in doing that, I would have transgressed the Vedic declaration that a mumukshu does not ever return to this earth after reaching SrIvaikuNTham.
+
+nAgaNaiyAn: Instead of reaching the ultimate goal of having His darSanam in SrIvaikuNTham in His seated posture, this beauty of His as He is lying down on the snake bed in tiru ara’ngam is even more beautiful.
+
+illAdOm kaip poruLum: Since we and everything we possess are His anyway, we don’t have anything of our own to start with. So He does not have to indulge in acts that make it appear that He is taking away all things from me.
+
+C. ADDITIONAL THOUGHTS FROM SRI UV:  
+
+pollAkkuRaL uru: the deceitful vAmana avatAram.
+
+poRkkaiyil: When emperumAn extended His hand, mahAbali is enchanted by its beauty and gives what is asked of him.
+
+nallAr: Those who are best trained in j~nAna, anushThAna, vairAgya, etc.; they do not make others suffer and are not deceitful. ANDAL is thinking aloud: I thought the reason for their greatness comes from their living in the tiru ara’nga kshetram. But even though He is living in nallArgaL vAzhum ara’ngam, still it doesn’t seem like He is having any nalla guNam; He only has nAgaNaiyAn’s two tongues (double-talker) and the na’nju (poison). Because the other residents of tiru ara’ngam are tolerating Him and keeping Him with them, [[P304]] just for that reason they can be called nallArgaL. Look at His pollA’ngu; He is stealing things from us, who do not have anything. Is it fair if He usurps things without asking us? So, ara’ngan is much worse than vAmanan, who asked for things that mahAbali had in his possession and got them after getting his consent from him. He did not take away anything that He did not ask for. So, vAmanan is better in this sense compared to this ara’ngan. SrI UV’s anubhavam is that because kOdai is comparing vAmanan with tiru ara’ngan and feeling that vAmanan was at least fairer to mahAbali than ara’ngan has been to her, she uses only singular and not plural when she talks about ara’ngan (nAgaNaiyAn, eiduvAn, ottu uLan).
 </details>
 </details>
 ## ०६ कैप्पॊरुळ् कळ्
@@ -448,6 +663,68 @@ and now he has stolen my heart:
 
 बिट्ट. ई देहदल्लि इन्नेनिदॆ? देहक्कॆ अन्दवन्नु तरुव सौष्ठववू होयितु. देहसौन्दर्यवू इल्लदायितु. देह बडवायितु. देहक्कॆ अलङ्कारवॆनिसिद कैबळॆगळू कळचिहोदवु. कान्तियिल्लद शक्तियिल्लद, अन्दविल्लद, आत्मनिल्लद ई देहदिन्द एनु फल? आत्मवन्नू अन्दवन्नू पडॆदुकॊण्ड भगवन्त ई बरिय देहवन्नु मात्र एतक्कॆ बिट्टुहोदनो\! अदन्नू कॊण्डुहोगलिल्लवल्ला\!
 </details>
+
+<details><summary>शठकोपः-कल्याणी (En)</summary>
+
+[[P304]] kaip poruLgaL munnamE kaik koNDAr kAviri nIr SeippuraLa ODum tiru ara’ngac-celvanAr epporuTkum ninRu Arkkum eidAdu nAn maRaiyin SoRporuLAi ninRAr en meip poruLum koNDArE
+
+कैप्पॊरुळ्कळ् मुऩ्ऩमे कैक्कॊण्टार्, काविरिनीर्  
+चॆय्प्पुरळ वोटुम् तिरुवरङ्कच् चॆल्वऩार्,  
+ऎप्पॊरुट्कुम् निऩ्ऱार्क्कु मॆय्तातु,नाऩ्मऱैयिऩ्  
+चॊऱ्पॊरुळाय् निऩ्ऱारॆऩ् मॆय्प्पॊरुळुम् कॊण्टारे  
+A. TRANSLATION FROM SRI SATHAKOPAN'S TAMIZH TREATISE:  
+
+tiru ara’ngam is made wealthy by the waters of the river kAvEri which cause a rich growth of all kinds of crops. The Lord of this place makes Himself easily available to the lowliest of the devotees, and at the same time is unreachable even for the highest among us who try to reach Him by our own efforts. He is the essence of all the vedas. He has already taken away all my belongings, and now He has taken over my body as well.
+
+B. ADDITIONAL THOUGHTS FROM SRI PVP:  
+
+kAviri nIr SeippuraLa ODum tiru ara’ngac-celvanAr: Even the waters of kAvEi which have no intelligence of any kind, flow of their own accord to offer sustenance and enrichment to the crops in this kshetram. Why is it that tiru ara’ngap perumAL who has everything He needs, and who lives in this kind of great kshetram where even the acetana vastu is offering protection to other things, still takes away everything that belongs to me (instead of protecting me)?
+
+epporuTkum ninRu: He is a great saulabhyan to His devotees - He made Himself easily [[P305]] available to a hunter-woman like Sabari, a monkey like SugrIvan and an iDaicci like yaSOdai. However, see the next sequence of words.
+
+Arkkum eidAdu: He is unreachable even by those who have great knowledge and strive to reach Him through their own efforts. In the phrases Arkkum eidAdu and epperuTkum ninRu, kOdai is reflecting what nammAzhvAr said : ArumOr nilaimaiyan ena aRivariya emperumAn, ArumOr nilaimaiyan ena aRiveLiya emperumAn - (tiruvAimozhi 1-3-4). nAn maRaiyin SoRporuLAi ninRAr: He stood as the One meaning of all the words in the four veda-s (“vedaiSca sarvairahameva vedya:” I am the one who is known by all the veda-sgItai 15-15). kOdai’s father also said in periyAzhvAr tirumozhi 4-3-11 vEdAnta vizhupporuLin mEl irunda viLakku.
+
+en meyp poruLum koNDArE: He took away my AtmA and the body that belongs to it. What follows is a vyAkyAnam that Sri PVP quotes from another source for kaip poruLgaL munnamE kaik koNDAr: munnamE can signify right from her early childhood, even when she was the age of being breast-fed. periyAzhvAr inculcated the love for emperumAn in her even when she was a baby.
+
+There is similarity between the way lakshmaNa was brought up by sumitrA, and the way ANDAL was brought up by periyAzhvAr - both were brought up with emphasis on service to perumAL as their life’s objective. sumitrA kept instructing lakshmaNa right from his childhood:
+
+sRshTas-tvam vana vAsAya svanuraktas-suhRj-jane ।  
+rAme pramAdam mA kArshIh putra! bhrAtari gacchati ॥ (rAmA. ayodh. 40-5)  
+
+“My child! You are born only to live in the forest; you are deeply attached to your brother rAma; serve Him well”.
+
+SumitrA was feeding rAma bhakti to lakshmaNa side by side with the milk that she was feeding him. In bAla kANDam 18-27, we have sage vAlmIki declare that lakshmaNa was deeply attached to rAma from the early childhood –
+
+bAlyAt prabhRti susnigdho lakshmaNo lakshmivardhanah ।  
+rAmasya loka rAmasya bhrAtur-jyeshThasya nityaSah ॥  
+
+Analogously, even as ANDAL was appearing in this world, she probably had already lost her bangles because of her separation from Him.
+
+kAviri nIr SeippuraLa ODum tiru ara’ngac-celvanAr: The vyAkhyAna kartA draws a great analogy between the mercy of the water that voluntarily goes to the crops and making them grow, and the Mercy of tiru ara’ngan that automatically flows to His devotees with no reason that justifies His Mercy. The waters of tiru ara’ngam reach the crops on their own and make them grow without any effort whatsoever on the part of the crops; similarly tiru ara’ngap perumAn bestows His blessings on the jIva-s for no reason other than that He will not stop [[P306]] short of blessing the devotee. Those who may resort to their own effort to reach Him do not necessarily achieve Him in the end, and so it is not their effort that gets them to Him; it is His own Mercy that gets Him to them. “kAviri nIr Seip puraLa ODuvadu” reminds one of all these qualities of emperumAn .
+
+tiru ara’ngac-celvanAr: The mahimA of the kshetram is such that it is as if perumAL gets His greatness because He lives there, not the other way round. epporuTkum ninRu: “Being accessible to everything easily”. The extent to which emperumAn’s soulabhyam goes is illustrated by the fact that He puts Himself in a position where He surrenders to sugrIva, and seeks Him as His master, while the truth is the other way round.
+
+As sage vAlmIki says in kishkindA kANDam,
+
+esha datvA ca vittAni prApya cAnuttamam yaSa: ।  
+lokanAtha: purA bhUtvA sugrIvam nAthamicchati ॥ (kishkindA. 4-18)  
+pitA yasya purA hyAsIt SaraNyo dharmavatsalah ।  
+tasya putrah SaraNyaSca sugrIvam SaraNam gatah ॥ (kishkindA. 4-19)  
+
+(This rAmapirAn who bestowed His blessings on others infinitely, and who had the highest kIrti and was the leader of the whole Universe, today wishes to have sugrIvan as His nAthan).
+
+emperumAn has both pAratantRyam and svAtantRyam; it might appear that the two do not go with each other; but, His svAtantRyam is such that He makes His pAratantRyam a great quality in Him. If one who does not have any leadership qualities stoops low, does it make it a great quality in him? No. So, svAtantRyam and pAratantRyam in the right quantities will always go together. He is one who does not have a nAthan (because He is the nAthan for everyone); it is common for one to crave for something one does not have; so, He craved for a nAthan for Himself and aspired to have sugrIvan as His nAthan. He made Himself so simple that He let Himself be beaten and tied up by the farm girl yaSOdai [kaNNi nuN SiruttAmbinAl kaTTuNNap paNNiya perumAyan]. He let a forest girl like Sabari do antara’nga kai’nkaryam to Him (like iLaiya perumAl is always doing). All these are shown by the phrase epporuTkum ninRu.
+
+One time, emperumAnAr was explaining parattvam (mEnmai), and soulabhyam (eLimai.). embAr, who was listening to it, was so involved that he was full of tears. emperumAnAr blessed him saying when people find out His eLimai, they think that He is too low, ignore Him and keep away from Him; you, on the other hand are thinking that such a great an emperumAn is this easily approachable.
+
+Arkkum eidAdu: While He is so easily accessible to His devotees, He is totally inaccessible even to the likes of brahmA and Siva: toNDar aDip poDi AzhvAr sings this aspect of emperumAn in the following pASuram: [[P307]] peNNulAm SaDaiyinAnum piramanum unnaik kANbAn eNNilA Uzhi Uzhi tavam SeydAr veLgi niRpa, viN uLAr viyappa vandu Anaikku anRu aruLai Inda kaNNaRA! Unnai ennO? kaLaikaNAk karudumARE! - tirumAlai 44. epporuTkum ninRu Arkkum eidAdu: An alternate interpretation is that though He is the antaryAmi in all the things, He cannot be known by anyone. en meyp poruLum koNDArE: That paramAtmA, who is praised by veda-s, appeared before my eyes, and with a great loving relationship, took away my body. Just as His devotees who are trying to enjoy His svarUpam and guNam end up appreciating His tirumEni, He also does the same in respect to His devotees. Just as kOdai longs for the union with His tirumEni, He also wants her body and so takes it away.
+
+C. ADDITIONAL THOUGHTS FROM SRI UV:  
+
+meip poruL: This term can be interpreted to refer to the soul instead of body: The poruL or the support behind the mei or the body or the object that is behind the body or residing in the body etc.
+
+epporTkum ninRArkkum eidAdu: Instead of looking at this collection of words as epportuTkum ninRu, Arkkum eidAdu, as SrI PVP interpreted it, SrI UV looks at it as epporuTkum ninRarkkum - the likes of brahmA and rudra who stand as the abhimAna devatA-s for all objects around us, eidAdu - unreachable for these devatA-s. Alternatively, epporuTkum ninRu can mean that He is the one who bestows everything to anyone who wishes it - koLLak kuRaivilan vENDiRRellAm tarum. Is He suffering from poverty? He has the most prosperous tiru ara’ngam with the river kAvEri flowing everywhere and making all lands rich. PirATTi is always with Him, thus making Him very wealthy. He is one who is unreachable even for devas, who claim that they bestow boons to mankind. He has immeasurable aiSvaryam in His nitya vibhUti as well. He is above all things and all demi-gods. That is how all the veda-s extol Him; they all claim that He is the antaryAmi in all cetana acetanams. He is the meaning of all veda-s too. With all this wealth, He had to come and take away all my wealth and my soul too, without even asking me. My soul became a big thing for Him, even though He is the wealthiest. In a sense, it is meaningless for me to grieve that I lost my bangles, when I do not even possess a healthy body.
+</details>
 </details>
 ## ०७ उण्णादुऱङ्गादु ऒलिकडलैयूडऱुत्तु,
 
@@ -523,6 +800,56 @@ and thinks only of making himself happy:
 
 कडलिगे सेतुवॆ कट्टि अदन्नु ऎरडागि ऒडॆयलिल्लवे? नन्नन्थ ऒब्ब दीन हॆङ्गसु भगवन्तन विषयदल्लि पडुत्तिरुव विरह वेदनॆयन्नु गमनिसबारदे? नन्न ऒत्तासॆगॆ ई कूडले बरबारदे? नन्न सङ्कटवन्नु हरिसबारदे? नन्न व्यथॆयन्नॆल्ला लॆक्किसदॆ, तन्न हिन्दिन मनोव्यथॆगळन्नॆल्ला मरॆतु, सुखसन्तोषगळल्लिये तॊडगिबिडबहुदे? अवन्ने तन्न सद्गुणगळॆन्दु परिगणिसबहुदे?
 </details>
+
+<details><summary>शठकोपः-कल्याणी (En)</summary>
+
+[[P307]] uNNAdu uRa’ngAdu oli kaDalai UDaRuttu peNNAkkai AppuNDu tAm uRRa pEdellAm [[P308]] tiNNAr madiL SUzh tiru ara’ngac-celvanAr eNNAdE tammuDaiya nanmaigalE eNNuvarE
+
+उण्णा तुऱङ्का तॊलिकटलै यूटऱुत्तु,  
+पॆण्णाक्कै याप्पुण्टु तामुऱ्ऱ पेतॆल्लाम्  
+तिण्णार् मतिळ्चूऴ् तिरुवरङ्कच् चॆल्वऩार्,  
+ऎण्णाते तम्मुटैय नऩ्मैकळे यॆण्णुवरे  
+A. TRANSLATION FROM SRI SATHAKOPAN'S TAMIZH TREATISE:  
+
+azhagiya maNavALan, the Lord of SrIra’ngam which is protected by strong walls that won’t yield even during the mahA praLaya, fell in love with a woman, sItA, when He had taken the incarnation as rAma . Being lovelorn, He spent His time fasting and loosing His sleep over her. He had to build a dam over the ocean to cross la’nkA. He has forgotten all the humiliations He went through for a woman and now thinks only of His greatness, and keeps torturing me in the process.
+
+B. ADDITIONAL THOUGHTS FROM SRI PVP:  
+
+The list of humiliations (tAm uRRa pEdu) is countless.
+
+uNNAdu: After sItA was separated from Him, there was no one to feed rAma with great affection, and so He was not eating well. If you were to say that lakshmaNa was there, the answer is not so. As per periya tirumozhi 8-10-1, He was” mAmalar ma’ngai maNa nOkkam uDaiyAn “- His food was to have sItA in front of Him, and when She was gone, there was no food for Him.
+
+uRa’ngAdu: He did not sleep either.
+
+anidras satatam rAma: suptopi ca narottama: ।  
+sIteti madhurAm vANIm vyAharan pratibudhyate ॥ (rAmA. sundara. 36-44)  
+
+oli kaDalai UDaRuttu: When He built the dam across the ocean, it was after becoming the Sishyan of a rAkshasa, namely vibhIshaNan, and surrendering to samudra rAjan under his instructions.
+
+peNNAkkai AppuNDu: He was so obsessed with the body of a woman (He was bound to the tirumEni of pirATTi). Akkai also denotes a creeper, and so perumAL who is the kaRpaga maram is bound by pirATTi who is the kaRpagak koDi.
+
+tAm uRRa pEdellAm eNNAdE: He forgot all the humiliations He went through. He who is supposed to have the mental strength comparable to the Himalaya Mountain (samudra iva gAmbhIrye dhairyeNa himavAniva - rAmAyaNam bAlakANDa 1.17), lost all that mental [[P309]] strength in that state, and does not remember that either. He had to resort to help from monkeys and squirrels, and does not recall that also.
+
+tammuDaiya nanmaigaLE eNNuvarE: “He Who thinks only of His welfare”. He thinks that it is a sign of His greatness that those who are separated from Him have to really struggle hard to get Him by performing nonbu, falling at the feet of kAman, playing the kUDal game and sending messengers to Him. Forgetting all the sufferings that He went through when He was separated from sItA, and hot-headed by the wealth of the ubhaya vibhUti that He has as He is lying on His snake-bed in tiru ara’ngam, He watches the pangs of separation that I am going through, and thinks that it is a proof of His greatness. SrI PVP gives the following interpretations from another vyAkyAnam: uNNAdu etc: If I am not eating and not sleeping now, it is because He set an example for me by not sleeping and not eating when He was separated from His beloved sItA. So it is not my fault that I am not able to eat or sleep being separated from Him; it is entirely His fault.
+
+Akkai AppuNDu: He kept thinking about pirATTi's tirumEni and was not able to see ANDAL’s Atma svarUpam and Atma guNam.
+
+tAm uRRa: He was the disciple of the great sage vasishTha, but could not get over His kAmam and suffered so much because of it. What else can be expected of a brainless girl like me except going through the suffering that I am going through. He even wailed to His own brother about how he was tortured by the separation from sItA, “Only those who are blessed (to be with their beloved) can enjoy pampA river’s breeze” - dhanyA lakshmaNa sevante pampo pavana mArutam” (rAmA. kishkindA. 1-115)
+
+eNNAdE: How is He able to forget all His previous humiliation? It is the sheer possession of His immense aiSvaryam of being the Lord of tiru ara’ngam; nothing else.
+
+C. ADDITIONAL THOUGHTS FROM SRI UV:  
+
+SelvanAr - He always has pirATTi in His vaksha sthalam - this was true in His vAmana incarnation, and it was true in His rAma incarnation also, and it is true always no matter what His incarnation is. Still, He could not bear the separation of a bodily form of pirATTi in the form of sItA. He ended up surrendering to sugrIva first. Then the same vibhIshaNa who first described Him as sarvaloka SaraNyan directed Him to surrender to samudra rAjan, and He complied with that. He fasted for three days and prayed to samudra rAjan without sleep, and when samudra rAjan did not comply, He had to resort to all kinds of efforts such as throwing rocks and stones, getting angry, building a dam, etc., before claiming victory. Such was His desire for a woman at that time. Why doesn’t He have the same desire for me now? All because He now thinks of His greatness and nothing else. May be, He thinks that there is no rAvaNan to take me away, and so He can just lie down on His snake-bed and have me with no effort whatsoever.
+
+[[P310]] Maybe, He will always be unable to bear the separation from the tirumEni of pirATTi no matter what form She assumes, because they are both one tattvam together. The SAstra declares : “eka tattvam ivoditau”. Or, one could argue that He might have gone to such a great length to get back sItA because this was His responsibility to His kulam. If it is argued that this does not mean that He has to be interested in ANDAL's tirumEni now, she explains further in the next pASuram.
+
+D. ADDITIONAL THOUGHTS FROM SRI PBA:  
+
+ANDAL feels: People tell me that it is unfair for an ordinary human girl like me to accuse this Almighty emperumAn in these terms. Let me tell you all what kind of mEnmai this emperumAn had in His rAmAvatAam. He went around and behaved like a mad person (pEdu), sleepless and hungry, building dams across the ocean, etc., all because of desire for a woman. Is this consistent with His greatness? And if the answer is yes, then it is just as fine that He should now take efforts in my case as well. It is not fair that He now thinks that He is great and I have to suffer to get Him.
+
+It is interesting to note the different meanings given for the same word “pEdu” - SrI PVP calls it “eLimai” (simplicity); SrI PBA calls it “paittiyam” (madness); SrI UV calls it “varuttam” (hardship)!
+</details>
 </details>
 ## ०८ पाशिदूर् त्तु
 
@@ -594,6 +921,71 @@ I cannot forget them:
 
 
 अर्हवल्लद कॊळकु हन्दिय रूप\! अदर देहवॆल्ल कॊळकु रॊच्चिनिन्द तुम्बिद्दु. नीरु मैयिन्द सुरियुत्तिद्दद्दु. पाचियिन्द मुच्चिहोद भूदेविगॆ कॊळकिनिन्द तुम्बिद हन्दियरूप अनुरूपवे अल्लवे? गोदादेवि इदन्नु स्मरिसिकॊळ्ळुत्ताळॆ. ईग भगवन्तनु दिव्यतेजस्सिनिन्द शूभिसुत्ता दिव्यसुन्दरनागि श्रीरङ्गदल्लि नॆलसिद्दानॆ. ईगलू अवनिगॆ ऒब्ब हॆङ्गसन्नु उद्धरिसबेकाद कॆलसवॊदगि बन्दिदॆ. अवळॊब्ब सामान्यळाद दीनळादवळु; भगवन्तनल्लि अनुरक्तळादवळु. अवळिगॆ अनुगुणवाद रूपवन्नु भगवन्त धरिसि बन्दिद्दानल्लवे? अथवा, शरणागतनु यारे आगलि, अवनु हेगे इरलि, अवनन्न् कैबिडुवुदिल्ल ऎन्दु अवनु कॊट्ट मातन्नु अवनीग मरॆतेबिट्टिद्दानो? भगवन्त अदन्नु मरॆतरू सह, आ मातु भक्तन हृदयान्तराळदल्लि भद्रवागि तळवूरिबिट्टिदॆयल्ला\! भगवन्त तन्न आश्वासनॆयन्नु पूरैसुववरॆगॆ, अवनाडुद मातुगळु भक्तन मनदल्लि हागॆये हॆप्पुगट्टिकॊण्डिरवॊल्लदे? भगवन्तन दयॆ बन्दाग, अवु सत्यवागलि\! हीगॆ भाविसिकॊळ्ळुवुदक्कू आगदन्तॆ, कडलिन प्रबलवाद अलॆगळन्तॆ मनस्सन्नु कलकि अवु बाधिसुत्तिवॆयल्ला, ऎन्नुत्ताळॆ गोदादेवि.
+</details>
+
+<details><summary>शठकोपः-कल्याणी (En)</summary>
+
+[[P310]] pASi tUrttuk kiDanda pAr magaTkkup paNDoru nAL mASuDambil nIr vArA mAnam ilAp panRiyAm tESuDaiya dEvar tiru ara’ngac-celvanAr pESi iruppanagaL pErkkavum pErAvE
+
+पाचितूर्त् तुक्किटन्त पार्मकट्कु, पण्टॊरुनाळ्  
+माचुटम्पिल् नीर्वार माऩमिलाप् पऩ्ऱियाम्,  
+तेचुटैय तेवर् तिरुवरङ्कच् चॆल्वऩार्,  
+पेचि यिरुप्पऩकळ् पेर्क्कवुम् पेरावे  
+A. TRANSLATION FROM SRI SATHAKOPAN'S TAMIZH TREATISE:  
+
+Having said how much He went through for SrIdevi in the previous Slokam, now she is referring to how much He went through for bhUdevi. At one time, when bhUmidevi was submerged in deep waters and accumulating moss all over her body (due to hiraNyAkshan's kidnapping), this great tiru ara’ngac-celvan took the form of a varAha (boar). Dripping with dirty waters all over His body, without even being ashamed of the form that He took that naturally revels in dirty waters, He immediately came to her rescue. I cannot get over the words that He has given before in the form of the varAha carama Slokam - that if anyone [[P311]] remembered Him during his/her lifetime, He will remember that soul at the final moment and give moksham to that soul. (Alternate meaning: I cannot forget the words He spoke to me when we were together - I will not be separated from you, and I won’t live if I am separated from you).
+
+tiru ara’ngac celvanAr, who has great tejas, took a mAnamillAp paNRi rUpam that was covered with dirt, just to embrace bhUmidevi and rescue her from the ocean. The varAha carama Slokam, the great philosophy that was expounded to bhUmidevi by varAha mUrti, states the following: When at the end of life, His bhaktas lie flat like stone or wood without any smaraNai, He creates in them a thought about Himself and takes them to His abode through the arcirAdi mArgam.
+
+sthite manasi susvasthe SarIre sati yo nara: ।  
+dhAtusAmye sthite smartA viSvarupam ca mAmajam ॥  
+tatastam mriyamANam tu kAshTa pAshANa sannibham ।  
+aham smarAmi madbhaktam nayAmi paramAm gatim ॥  
+
+Since varAha murti has gone back on His words, ANDAL is taking the liberty to declare a chiding ma’ngaLAsAsanam on Him as “ mAnam ilAp panRi”.
+
+B. ADDITIONAL THOUGHTS FROM SRI PVP:  
+
+pAsi tUrttuk kiDanda pAr magatku: During praLaya kAlam, the bhUmi was under the ocean waters for a long time and thus was covered with green moss. It was only bhUmi or the world that got covered with moss; how can it be said that bhUmi pirATTi was covered with moss? The world or bhUmi is considered bhUmi pirATTi’s body. Thus, the moss that covered the bhUmi is covering bhUmi pirATTi. Just as loving husbands will not worry about their own appearance when their beloved wives are not able to beautify themselves for whatever reason, when bhUmi pirATTi was covered with moss, emperumAn did not care about moss and mud, and took the form of a boar.
+
+paNDu oru nAL: That was the day, the day of His embrace; today, when I am separated from Him, is this a day?
+
+mASuDambil nIr vArA mAnam ilAp panRiyAm: The body He assumed in His varAha incarnation is worse than anything one can imagine. The mumumkshu-s consider this human body as azhukku uDambu (nammAzhvAr in tiruviruttam 1), that is worth shedding. The body He assumed in the varAha incarnation was certainly inferior to this azhukku uDambu of the mumukshu-s. Then there are the samsAri-s who love this azhukku uDambu and keep purifying and decorating this worthless body. The form He assumed was even less than this low-level body. He assumed a form that revels in dirt and was not even ashamed that the body was full of dirt and filth. He took the form of a mAnam illAp panRi. mAnam ilA: He completely forgets His greatness, and takes the form of a human being, nay, even worse, the form of a boar, and declares shamelessly: I am not a deva, nor a gandharva, nor a yaksha, nor an asura. I am born your relative. You cannot think of me of any [[P312]] other way.
+
+nAham devo na gandharvo na yaksho na ca dAnava: ।  
+aham vo bAndhavo jAto naitat cintyamito’nyathA ॥  
+
+(vishNu purANam 5-13-12)
+
+He stooped so low that He took to lowly foods like bulbs (kOraik kizha’ngu) that are the staple foods of boars and became identified with them. When mArican came as the magic deer, the other deer smelled him and realized that he was not their kind and ran away with fear. But, when He came as a boar, He came shamelessly just like any other pig, and when other forest boars smelled Him, they thought He was one of them and came closer. He did not even distinguish Himself from them in any way.
+
+'mAnam illA' can also mean 'without abhimAnam' - without the pride and self-respect that He is ISvaran.
+
+panRiyAm tEsuDaiya dEvar: The luster that came because of His lowering Himself for His aDiyArgaL. It is not because of His karma that He took that form (tanakku vENDu uruk koNDu - tiruvAimozhi 6-4-7); He did that to protect what belonged to Him, and so the luster of rakshakatvam is associated with this form. tiru ara’ngac-celvanAr: We could not serve Him when He came as varAham; in order to remove that void in us, He came to tiru ara’ngam and is resting there so that we can serve Him. SelvanAr pESi iruppanagaL: Those who are rich do not care about what they say. Without even thinking what effects their words would cause, they will keep saying whatever comes to their minds. He has made declarations of His vow to protect His devotees through SrI varAha carama Slokam, SrI rAma carama Slokam and SrI kRshNa carama Slokam. I trusted all His words, and I am now suffering.
+
+pErkkavum pErAvE: I am trying to forget all those words of Him, but I am not able to remove them from my heart. Even though He does not remember all the suffering He went through when He fell in love with the body of a woman - sItA pirATTi, and even though He now chooses to forget me and thinks of His own welfare, I am not able to forget Him and continue to live - (koDiya en ne’njam avan enRE kiDakkum- tiruvAimozhi 6-4-7).
+
+C. ADDITIONAL THOUGHTS FROM SRI UV:  
+
+mASu uDambil: All that He wanted to make sure was to avoid the mASu that He could not protect His wife - He did not care that He had to assume the mASu uDambu in order to retrieve her from the depths of the ocean moss.
+
+“tEsuDaiya dEvar”
+
+[[P313]] pESi iruppanagaL: Soon after He retrieved bhUdevi from the depths of the ocean, she complemented Him on all the efforts He took on her behalf, and He told her how deeply He was in love with her etc. How can He be so different and uncaring now to her? If all those words He uttered to her at that time are lies, then His words through the varAha caram Slokam where He said that He will protect His devotees and take them to His abode can also be false in her case.
+
+D. ADDITIONAL THOUGHTS FROM SRI PBA:  
+
+Just because He wanted to be seated next to bhUmidevi, He had to inherit a body. But did He have to inherit the body that even the likes of us who have azhukku uDambu feel revulsion for - that of a dirty pig, which does not even seem to feel shame that it has a dirty body?
+
+panRiyAm teSuDaiya devar: No matter what form He takes, His powers are not diminished in any way. Even though He took the form of a pig, it is not the form that resulted out of any karma, and so the tejas that is natural to Him is still exhibiting itself in His varAha form [svAmi deSikan lists this as one of the 6 avatAra rahasya-s in SrI SaraNAgati dIpikA 17 - nAnAvidhaih akapaTaih ajahat-svabhAvaih
+
+aprAkRtaih nija-vihAravaSena-siddhaih ।  
+
+AtmIya-rakshaNa-vipaksha- vinASanArthaih
+
+SamsthApayasyanagha janmabhir_Adyadharmam ॥ ]  
+
+Out of her intense praNaya rosham, ANDAL chides emperumAn as mAnam illap panRi; but, lest those who don't know His greatness misuse her words, she immediately reminds them that He is “tESu uDaiya dEvar”.
 </details>
 </details>
 ## ०९ कण्णालङ्कोडित्तुक्कन्नितन्नैक्कैप्पिडिप्पान् तिण्णार्न्दिरुन्द
@@ -670,6 +1062,47 @@ will help me as he helped Rukmani:
 गोदादेवि हेळुत्ताळॆ- रुक्मिणियन्नु उद्धरिसिद हागॆये ईग इन्नॊब्ब हॆण्णिन उद्धारवागबेकागिदॆ. अदु गोदादेविय रूपदल्लिरुव नीळादेविय कैहिडियुव कार्य. अवळु कातरळागिकादु निन्तिद्दाळॆ. भगवन्त अवळन्नू कैबिडनॆन्दु दृढवागि नम्बिद्दाळॆ.
 
 इल्लि इन्नॊन्दु चमत्कारद मातिदॆ. हॆण्णिन कुलक्के स्वामियादवन हॆसरेनु? गोदादेवि अदन्नु, सम्प्रदायक्कॆ अनुगुणवागि हेळदॆ, अदन्नु बळसु मातिनिन्द हेळिद्दाळॆ. “हॆण्णिन कुलक्के स्वामियु वासिअलु अपेक्षिसुव स्थळद हॆसरू श्रीरङ्ग”ऎन्नुत्ताळॆ. “स्थळद हॆसरू” ऎम्बुदरल्लि “अदरल्लि इन्नॊन्दु हॆसरू अडगिदॆ; आ हॆसरू अदे” ऎन्दु गूढवागि हेळलागिदॆ. गोदादेविय आशॆय स्वामियू श्रीरङ्गवे; अवनिरुव ऊॠ श्रीरङ्गवे\!
+</details>
+
+<details><summary>शठकोपः-कल्याणी (En)</summary>
+
+[[P313]] kaNNAlam kODittuk kanni tannaik kaip piDippAn tiNNArndu irunda SiSupAlan tESu azhindu aNNandu irukkavE A’ngu avaLaik kaip piDitta peNNALan pENum Ur pErum ara’ngamE
+
+कण्णालङ् कोटित्तुक् कऩ्ऩितऩ्ऩैक् कैप्पिटिप्पाऩ्,  
+तिण्णार्न् तिरुन्त चिचुपालऩ् तेचऴिन्तु,  
+अण्णान् तिरुक्कवे याङ्कवळैक् कैप्पिटित्त,  
+पॆण्णाळऩ् पेणुमूर् पेरु मरङ्कमे  
+[[P314]] A. TRANSLATION FROM SRI SATHAKOPAN'S TAMIZH TREATISE:  
+
+In this pASuram, ANDAL reminds herself of the incident where Lord kRshNa saved rukmiNi from SiSupAlan. SiSupAlan was absolutely sure that he was going to marry rukmiNi, and had made all the marriage arrangements. In the meantime, rukmiNi cried out to Him - SrutvA guNAn bhuvana sundara…. (SrImad bhAgavatam 10.52.37). Even as SiSupAlan was hot-headedly gazing skyward with certainty of this futile dream of his – to marry rukmiNi, bhagavAn came like a lightning and rescued rukmiNi and married her even before SiSupAlan could realize what had happened. Here, ANDAL is praising this Lord of tiru ara’ngam for His demonstrated Mercy to those who seek His protection.
+
+B. ADDITIONAL THOUGHTS FROM SRI PVP:  
+
+In the first six pASurams of this tirumozhi, ANDAL was referring to His having taken ownership of all that belongs to her. In the seventh, she referred to the difficulties He went through for sItA pirATTi earlier, but the careless disposition with which He is enjoying her misery now, without even being aware of the miseries He went through earlier. In the eighth, she said that even if she wanted to forget Him, thoughts about Him haunted her and she could not forget Him. In the current pASuram, she recalls how He saved rukmiNi from SiSupAlan, and considers this to be an indication that He is the savior of all women in distress, and so still has the hope that He will come to her. Being helped by Him without fail, all women can dance with joy in ara’ngam (the term for the dance stage). It is no wonder that the place where that emperumAn, who is a protector of womenfolk, is living is also called tiru ara’ngam. So ANDAL consoles herself that He will definitely come and help her.
+
+Even though bhagavAn gave the carama Slokam to arjunan, we humans fondly trust that His word applies to all us and so we hold on to our lives with this trust that ultimately He will protect us. BhagavAn is common to all, and so if He says something to arjunan, it is like His saying the same thing to all of us. So also, ANDAL looks at the instance of His helping rukmiNi, and fondly hopes that this is sufficient proof that He will help her as well. kaNNAlam kODittu: SiSupAlan spent all his wealth in the festivities for his proposed marriage with Sri rukmiNi. [kODittal is a word that is commonly used to explain elaborate preparations for anything]
+
+kanni tannaik kaip piDippAn: Just like someone going through a lot of trouble to smell a fresh flower which has never been smelt by anyone before, SiSupAlan went through hoops to gain the hand of this kanni, rukmiNi.
+
+tiNNArndirunda SiSupAlan: tiNNArndiruttal - to be of the firm belief, to be absolutely certain. Just as we go around leading our lives with the firm wrong belief that our AtmA belongs to us even though it truly belongs to emperumAn, SiSupAlan was of the firm belief that rukmiNi belonged to him, even though she truly belonged to emperumAn. tESu azhindu aNNandu irukkavE: Two interpretations are given for this; one before [[P315]] kaNNan came and took away rukmiNi, and the other after He came and rescued her. Before kaNNan came, SiSupAlan had lost the luster that comes with humility (aDakkam) and thinking proudly of himself as maNavAlap piLLai, never looked down and was holding his head high looking at the sky.
+
+After kaNNan came and took away rukmiNi and disgraced SiSupAlan, SiSupAlan could not dare look at anyone’s face, and so was staring at the sky instead, filled with shame. A’ngu avaLaik kaip piDitta: The quickness with which kaNNan came and took rukmiNi’s hand looked like He thought it sufficient that all the pUrvA’nga-s for the marriage “A’ngu avaLaik kaip piDittaan”
+
+[[P316]] have been already completed by SiSupAlan, and all He had left to do was to take her hand. peNNALan: This action of His (namely rescuing His devotee who sought His protection) was not meant only for rukmiNi; ANDAL sees this act as a confirmation that He will protect all those who are born as women and who seek His protection. pErum ara’ngamE: just as He is peNNALan, His place is also called SrIra’ngam - a place that periya pirATTiyAr enjoys living in (ara’ngam denotes a dancing place; pirATTi dances in glee in His place, thus hinting that all women can live in happiness here).
+
+C. ADDITIONAL THOUGHTS FROM SRI UV:  
+
+In the previous pASuram, we saw to what extent bhagavAn went to protect bhUmidevi. kOdai's friends point out that emperumAn took great trouble to save bhUmidevi because she was His wife, and the whole world knew it, and so it was His duty to protect her; If He does not protect her, it will be a dishonor to Him, and so He had no choice except to protect her. But in kOdai's case, all that happened is that kOdai got married to Him in her dream; no one else in the world will accept this as proof that kOdai is married to Him. In this situation, if He doesn’t come and save kOdai, He is not going to be dishonored. So the friends advise kOdai that she is wasting her time hoping that He is going to come and protect her. So kOdai is defending ara’ngan in this pASuram.
+
+peNNALan: rukmiNi is not the only one He saved. He killed narakAsuran and married several girls. The AyarpADi girls did nOnbu to get Him as their husband and He fulfilled their wishes too.
+
+ara’ngamE: What is special about ANDAL emphasizing tiru ara’ngam instead of say pARkaDal? When He is lying down in pARkaDal, He is useful only for bhUmidevi. Since He married many more girls, He decided pARkaDal is not the right place for Him and so He came to tiru ara’ngam. Unlike other mUrti-s who are in standing or sitting postures and involved in taking care of the worlds’ affairs, ara’ngan is lying down on painnAgaNai, a pose that all girls love to see. ra’ngam means the dancing stage. Does that sound like a place for an old man to be lying down? Far from it, this is the place for all to dance with joy thinking of this nitya yauvana mUrti.
+
+To show that tiru ara’ngan is young at heart, kOdai uses the word peNNALan. How did ANDAL who wanted be marrying kaNNan ended up marrying tiru ara’ngan? This pASuram is quoted as the support. Just like Him, she also can assume any form she wants, and all the rUpam-s He takes are pati rUpam-s for her.
+
+D. ADDITIONAL THOUGHTS FROM SRI PBA:  
+
+The “um” suffix in “Urum ara’ngamE” emphasizes that not only He is peNNALan, but the place He lives is also the place where the women can dance with joy.
 </details>
 </details>
 ## १० शॆम्मैयुडैय तिरुवरङ्गर्
@@ -761,6 +1194,73 @@ He lies to us, but how can we prove it?”
 <details><summary>गरणि-अडियनडे - DP_६१६ - १०</summary>
 
 ताम्, ऎऴिल्, पॊङ्गु, मच्चु, पॊल्ला, कै,उण्णा, पाशि, कण्णालम्, शॆम्मै, \(मऱ्ऱु\)
+</details>
+
+<details><summary>शठकोपः-कल्याणी (En)</summary>
+
+[[P317]] Semmai uDaiya tiru ara’ngar tAm paNitta meimmaip peru vArttai viTTucittar kETTiruppar tammai ugappArait tAm ugappar ennum Sol tammiDaiyE poyyAnAl SAdippAr yAr iniyE
+
+चॆम्मै युटैय तिरुवरङ्कर् ताम्पणित्त,  
+मॆय्म्मै पॆरुवार्त्तै विट्टुचित्तर् केट्टिरुप्पर्,  
+तम्मै युकप्पारैत् तामुकप्प रॆऩ्ऩुम्चॊल्,  
+तम्मिटैये पॊय्याऩाल् चातिप्पा रारिऩिये  
+A. TRANSLATION FROM SRI SATHAKOPAN'S TAMIZH TREATISE:  
+
+tiru ara’nganAr, who says what He thinks and does what He says, has declared before that He will not give up anyone who has approached Him in a spirit of friendship, under any circumstance, even if that person has flaws in character. My father, periyAzhvAr, has absolute faith in His word, and so has absolutely no concern whatever and leads his life in peace. I, being his daughter, follow his footsteps. If this emperumAn does not keep up His word and makes a lie of the well-known ancient declaration (varAha carama Slokam), then who has the authority to go and correct Him? (All we can do for our part is to love Him and live without any worry and the complete belief and trust that He will take care of us).
+
+B. ADDITIONAL THOUGHTS FROM SRI PVP:  
+
+Semmai uDaiya tiru ara’ngar: Semmai means nErmai. The cetana-s exhibit inconsistency in thought, word and deed (manasyanyat vacasyanyat karmaNyanyat durAtmanAm- SrI kRshNasvAmi aiya’ngAr). In order to redeem these types of cetana-s, He exhibits identity and consistency in His thought, word, and deed. This is the Semmai referred to here. As gItAcAryan claims in gItai 5-29, suhRdam sarvabhUtAnAm, He always wishes only good for every one in His heart. He is lying down in tiru ara’ngam carrying out His own words that He shall save even those who commit sins. He Himself said “na tyajeyam” when He took the incarnation as rAma - the declaration that He will not forsake anyone who seeks refuge in Him.
+
+tAm paNitta: It is this great emperumAn who Himself has declared. meimmaip peru vArttai viTTucittar kETTiruppar: His words are true (meimmai), they are great, unique, special, and easy to follow for anyone (peru vArttai). SrI kRshNa carama Slokam says, “Surrender all your burdens to me and I will take care of you; do not despair”. He gave this advice to arjunan. Since emperumAn treats everyone equally, these words are [[P318]] for everyone. periyAzhvAr would have heard these himself, and he has taught me all these. I have surrendered myself totally to Him. If He does not fulfill His words now, then whom can we blame for that?
+
+viTTucittar kETTiruppar: My father, viTTUcittar would have heard (from his AcAryar) kaNNan's words to arjunan: “I will take care of all your duties; do not worry about anything; leave all your burdens to me and be devoid of any worry”. And having listened to that, he lived his life accordingly.
+
+tammai ugappArait tAm ugappar ennum Sol: “The saying that emperumAn loves everyone who is devoted to Him”. If one is asked: “Who will you be good to?”, one can respond - “I am good to those who are good”; this is a common practice in the world. It is also common to state it another way: nallavarukku tIyavan uNDO? - will there be enemies for good people? The term “Sol” refers to these two common, worldly statements. If tiru ara’ngan starts making these statements false, is there anyone who can question Him and tell Him that He is not supposed to act like that? Can anyone force Him to like all those who like Him by telling Him: “ummai ugandavaLai nIrum ugakka vENum”?
+
+C. ADDITIONAL THOUGHTS FROM SRI UV:  
+
+In the last pASuram, kOdai tells the folks around her that emperumAn is a savior of all women who need His help, and gives the examples of His acts in His vibhava incarnation. They counter by saying that may be He could do all that help because He was in His vibhava avatAram, in flesh and blood among the people who needed His help. It is futile for ANDAL to expect the same kind of help when He is lying down without uttering a word or even “meimai peruvArtthai kETTa vishNuchitthar”
+
+[[P319]] moving, in His arcAvatAram. kOdai’s reply is: Far from it. Don’t you all remember my father periyAzhvAr’s declaration - eyiRRiDai maN kONDa endai irAp pagal Oduvittu ennaip payiRRip paNi Seyyak koNDAn (periyAzhvAr tirumozhi 5.2.3)? My father declares that pArmagaL kELvan is keeping him at His service day and night. He told my father that He wants to wear everyday the flower garland that I wear first. Is this happening in vibhava incarnation or arcA incarnation? He is true to His words always, and He is the One who has declared through the varAha carama Slokam and gItA carama Slokam that He will always protect those who surrender to Him. That is why He is Semmai uDaiyavar. My father is a witness to all these.
+
+My father also believes in the statement “tammai ugappArai tAm ugappar tiru ara’ngar”. emperumAn reciprocates the love that one exhibits towards Him any time, in any birth, or anywhere.
+
+priyo hi jn~Aninotyartham aham sa ca mama priyah (gItA 7.17) ye yathA mAm prapadyante tAmstathaiva bhajAmyaham(gItA 4.11) ye bhajanti tu mAm bhaktyA mayi te teshu cApyaham (gItA 9.29) If He finds us not believing in His words and not loving Him, then, He can say, “you didn’t love me; so, I don’t love you”, and so, all the above statements will still be true. But, we are all love for Him and if He still falsifies these, what can we do? It will just show that there is no guarantee that those who love Him will get back His love. If I share with you folks all the promises He has made to me, you would brush them off saying these are the typical promises made by men to women. That is why I am sharing with you what He has told my father, viTTu cittar. If you don’t believe that also, how can I prove beyond this? Unless He comes and proves His love to me in person, I have no way of proving it to you.
+
+sAdippAr yAr iniyE: Who can punish Him, or who can advise Him (if He acts in such a way falsifying the statement that He will love those who love Him)?
+
+D. ADDITIONAL THOUGHTS FROM SRI PBA:  
+
+Just as viTTucittar lived his life by following the words of bhagavAn kRshNa in the gItA, kOdai declares that she will live her life the same way, with the full confidence that He will not forsake her.
+
+[[P320]] SrI: SrI ANDAL sameta SrI ra'ngamannAr tiruvaDigaLE SaraNam
+
+श्रीआण्टाळ् समेत श्रीरङ्कमऩ्ऩार् तिरुवटिकळे चरणम्  
+NACCIYAR TIRUMOZHI XII- MARRU IRUNDIRGATKU  
+नाच्चियार् तिरुमॊऴि 12 - मऱ्ऱिरुन्तीर्  
+
+**INTRODUCTION**
+
+A. TRANSLATION FROM SRI SATHAKOPAN'S TAMIZH TREATISE:  
+
+kOdai continues to live based on two hopes: 1. His word that He will not forsake His devotee under any circumstance; and 2. Even if He slips from His word because He is svantantran and can do whatever He likes, He has another trait in addition to His svAtantRyam; He is subservient to His aDiyArgaL, and since she is periyAzhvAr's daughter, she can depend on this association; He cannot forsake periyAzhvAr and hence his daughter. So she is bound to reach Him.
+
+But time flies and there is no sign of bhagavAn; kOdai's tApam increases by leaps and bounds, and she wants to reach Him immediately and wants to go to His temple and ask Him why He is torturing her like this. Since she does not have energy left in her body anymore to go anywhere by herself, she pleads with her folks to please take her to His places like mathura, AyarpADi, gOkulam, dvArakai etc., find where He is right now, and entrust her at His Feet. This is the topic of this tirumozhi - maRRu irundIrgaTku. This tirumozhi describes the heartrending plea of ANDAL to Her Lord during her viSlesham. All of the cetanas' hearts should experience this anubhavam that kOdai is demonstrating to us. She starts appropriately with vaDa mathurA in search of her Lord. That is where it all started with His avatAram inside a prison as the child of vasudeva and devaki. AyarpADi came next in His life (orutti mahanAip pirandu--). The second pASuram therefore shifts to AyarpADi. The third pASuram says, please take me to the gates of nandagOpan’s residence. The fourth pASuram takes her mind to the banks of yamunai. nandagopan's family moved closer to bRndAvanam after pUtanA samhAram and other incidents, which made the parents afraid of staying in gOkulam (AyarpADi). The fifth one takes her to yamunA maDu, where kALiyan was conquered through kALi’nga nartanam. The 8th and the 9th take her to gOvardhanam and dvArakA. Final pASuram refers to SrIvaikuNTham. There is a logic in the flow of ANDAL's thoughts in tracing Lord kRshNa's life from His childhood to His bAla leelA-s and then His life at a later stage at dvArakA, and finally to His abode of SrI vaikunTham as a result of chanting this tirumozhi .
+
+[[P321]] B. ADDITIONAL THOUGHTS FROM SRI PVP:  
+
+perumAL has svAtantRyam, but He also is bound by ASrita pAratantRyam. When it comes to periyAzhvAr, His svAtantRyam will lose out to His subservience to His devotee, periyAzhvAr. Since ANDAL has taken refuge in periyAzhvAr, she is bound to attain Him. With this conclusion, she has taken refuge in periyAzhvAr. She chose periyAzhvAr's sambandham instead of directly depending on Him because she was not sure about how He will exercise His svAtantRyam, left to Himself. This is how she rested her hopes on her association with periyAzhvAr as her definite savior in the just concluded tirumozhi. In the current tirumozhi, she is going back to approaching Him directly. Why? Because she is thinking aloud about His svAtantRyam again, and is concluding that it is because of His unquestionable svAtantRyam that He has no choice except to protect His devotees. Everything in the Universe is His property, He is the sole Owner of everything, and if He does not protect His belonging, He is the loser and no one else; so He has no alternative except to protect it. Because of His svAtantRyam, He can protect anything He wants any time He wants, and there is no one who can stop Him. So His svAtantRyam is the precise reason that He has no choice except to be the sole Protector of His belongings. Normally, an owner doesn't do things to loose his belongings. Thus, His svAtantRyam becomes an upAyam for us to reach Him and not to loose Him. When we wish to do something, He makes sure that there is no obstacle in our path and this is made possible only because He is a svAtantRyan. Thus, feeling happy about her being periyAzhvAr's daughter, kOdai tries to hold onto emperumAn also in the eleventh (tAm ugakkum) tirumozhi.
+
+In spite of her reaching to Him again, He did not come and solve her pangs of separation from Him. She could wait for Him till He comes; that is her svarUpam. But, her wish is to get to Him at the earliest possible moment. Now, she starts doing things that are contrary to her own svarUpam to attempt to reach Him without waiting for Him to come to her. She wants to go to Him and see His face herself; but she doesn't have the strength to walk and go to Him. She starts thinking that her folks, feeling sorry about her sad plight, will have to help her achieve her goal. Since she cannot walk and He will not come to her, she thinks it is the duty of her folks to take her to Him. She now pleads with them: please take me to mathurA, AyppADi and other places where my nAthan is.
+
+C. ADDITIONAL THOUGHTS FROM SRI UV:  
+
+Listening to kOdai's firm belief in emperumAn's words, her folks tell her that she should rather try to wait patiently like periya pirATTi who waited in aSoka vanam. They are not able to explain kOdai's condition to the rest of the town folks, and are totally frustrated and exhausted. So they are advising kOdai to hide all her thoughts and act normal. She obviously is unable to do that, and unwilling to do it also. She contemplated on going to tiruara'ngam and try to relieve her folks of their predicament because of her, but she was worried that the [[P322]] same story will repeat itself if she goes to tiruara'ngam. If emperumAn does not immediately accept her there, then the elders will be subjected to the same predicament in a different place. So she decides that it is best if she goes directly to kaNNan wherever He is, and considers this to be the best solution for all. So in the current tirumozhi, she is pleading with her people to take her to wherever kaNNan is, and leave her there.
+
+D. ADDITIONAL THOUGHTS FROM SRI PBA:  
+
+kOdai tells her people: “You are not in a position to understand my condition; I am experiencing the intense desire to reach Him, and all the words you are telling me are in vain. I am not in a position to respond to words you tell me in the spirit of telling me what is good for me. Just take me to the vicinity of the places where kaNNan will be, and drop me somewhere in that region. This is the best you can do for me”.
 </details>
 </details>
 

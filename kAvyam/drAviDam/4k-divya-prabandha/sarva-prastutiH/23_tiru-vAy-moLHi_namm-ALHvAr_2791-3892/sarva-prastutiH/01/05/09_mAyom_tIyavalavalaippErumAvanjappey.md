@@ -62,4 +62,163 @@ I have joined him and I will not be separated from him:
 
 आळ्वाररु हेळुत्तारॆ- भूलोकवासिगळिगॆ परमाश्चर्यकारकनागि, परमपदवासिगळाद नित्यसूरिगळ ऒडॆयनागि, परमसुन्दरियाद श्रीदेविय पतियागि, ऎल्लक्कू आदिकारणनागि, ऎल्ल जीविगळ तायियागि, दिव्यमङ्गळ विग्रहनागि शोभिसुव सर्वलोकेश्वरनन्नु आश्रयिसुवुदरिन्द नावु ऎन्दिगू हाळागुवुदिल्ल. उद्धारगॊळ्ळुत्तेवॆ.
 </details>
+
+<details><summary>आऱायिरप्पडि (तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ्)</summary>
+
+(मायोम्) सर्वेश्वरऩाय् अयर्वऱुममरर्गळधिपतियायिरुन्दु वैत्तु, आश्रितपरित्राणार्थमाग स्वासाधारणदिव्यरूपत्तोडे वन्दु पिऱन्दरुळि, आश्रितविरोधिनिरसनैकस्वभावऩाय् अनालोचितगुणदोषमाग, समस्ताश्रितजनपरित्राणैकधारकऩाय्, अत एव ऎऩक्कु स्वामियायिरुन्द ऎम्बॆरुमाऩुडैय इन्द आश्रितसंश्लेषैकधारकत्वस्वरूपसिद्ध्यर्थं अवऩैप् पऱ्ऱि, पिऩ्ऩै ऒरुगालमुम् विडेऩ् ऎऩ्गिऱार्। ९।
+</details>
+
+<details><summary>ऒम्बदिनायिरप्पडि (नञ्जीयर्)</summary>
+
+**मायोम् तीय वलवलैप् पॆरुमा वञ्जप् पेय्वीय\*  
+तूय कुऴवि याय्विडप्पालमुदा अमुदु सॆय्दिट्ट  
+मायऩ्\*वाऩोर् तऩित्तलैवऩ् मलराळ् मैन्दऩ् ऎव्वुयिर्क्कुम्  
+तायोऩ्\*तम्माऩ् ऎऩ्ऩम्माऩ् अम्मा मूर्त्ति यैच्चार्न्दे**
+
+**अव--** ऒऩ्बदाम् पाट्टिल् – “परिवराऩ यशोदादिकळुटैय वॆण्णॆय् उऩक्कु अम्रुदसमम्; ऎऩ्ऩुडैय स्पर्शम् उऩक्कु नञ्जोडु ऒक्कुम्; नाऩ् अगलुगैये युक्तम्” ऎऩ्ऱु आऴ्वार् विण्णप् पञ्जॆय्य, “पूदऩै नञ्जु बाधकमऩ्ऱिक्के यॊऴिन्दाऱ्पोले उम्मुडैय दोषम् बाधकमऩ्ऱु” ऎऩ्ऱु ऎम्बॆरुमाऩ् अरुळिच् चॆय्य, “अङ्ङऩेयागिल् अगल्वेऩल्लेऩ्” ऎऩ्ऱु समाहितरागिऱार्।
+
+**व्या--** (मायोम् ऎऩ्ऱु) मायक्कडवोमल्लोम्; (तीयवलवलै ऎऩ्ऱु तॊडङ्गि) पॊल्लाद नॆञ्जैयुडैयळाय्वैत्तु यशोदैप् पिराट्टियैप्पोले मिगवुम् पुगऴानिऩ्ऱदुम् सॆय्दु, ईश्वरऩाऩ तऩक्कुम् इऩ्ऩाळ् ऎऩ्ऱु तॆरियादबडि मिगुन्दिरुन्द वञ्जऩैयैयु मुडैयळायुळ्ळ पूदऩै मुडियुम्बडि, ईश्वरत्व ज्ञानम् कलवादबडि वॆऱुम्बिळ्ळैयायिरुक्कच्चॆय्दे नच्चुप्पाले अम्रुदमाम्बडि अमुदुसॆय्दु नम्मै उळोमाक्किऩ आश्चर्यभूतऩ्। (वाऩोर् तऩित् तलैवऩ् ऎऩ्ऱु तॊडङ्गि) अयर्वऱुममरर्गळुक्कु अद्वितीयऩाऩ अधिपतियुमाय्, श्रियःपदियुमाय्, ऎल्लावुयिरुक्कुम् ताय्बोल् परिवऩु माय्, सर्वेश्वरऩुमाय् वैत्तुत् तऩ्ऩुडैय गुणवत्तैयैक् काट्टि ऎऩ्ऩै अडिमैगॊण्ड पॆरियोऩैप्पऱ्ऱि।
+</details>
+
+<details><summary>पऩ्ऩीरायिरप्पडि (वादिकेसरि-जीयर्)</summary>
+
+** प –** अनन्तरम्, सर्वात्मवत्सलऩाऩ स्वामियैक् किट्टि उज्जीविक्कक्कडवोमॆऩ्गिऱार्।
+
+ तीय – कॊडिय निऩैवैयुडैयळाय्, अलवलै – वाय्बाऱि एत्तुमवळायुळ्ळ, पॆरु – अळविऱन्दु, मा – पॆरुत्त, वञ्जम् – वञ्जनत्तैयुडैयळाऩ, पेय् – पेय्च्चि, वीय – मुडियुम्बडि, तूय – पुरैयऱ्ऱ, कुऴवियाय् – पिळ्ळैत्तऩत्तैयुडैयऩाय्, विडप्पाल् – विषङ्गलन्दबाल्, अमुदा – अम्रुदमाम्बडि, अमुदुसॆय्दिट्ट – अमुदुसॆय्द, मायऩ् – आश्चर्यस्वबावऩाय्, वाऩोर् – नित्यसूरिगळुक्कुम्, तऩित्तलैवऩ् – अत्विदीयनिर्वाहगऩाय्, मलराळ् – तामरैयैप् पिऱप्पिडमागवुडैय लक्ष्मिक्कु, मैन्दऩ् – पोक्यमाऩ यौवनत्तैयुडैयऩाय्, ऎव्वुयिर्क्कुम् – सर्वात्माक्कळुक्कुम्, तायोऩ् – मातृवत् वत्सलऩाय्, तम्माऩ् – तऩक्कुत्ताऩे ईश्वरऩाय्, ऎऩ् अम्माऩ् – ऎऩ्ऩै अगलामल् आगविट्ट स्वामियाय्, अम्मा मूर्त्तियै – (अदुक्कडियाऩ) विलक्षणविक्रहत्तै युडैयवऩै, सार्न्दु – किट्टि, मायोम् – इरण्डुदलैयैयुम् मुडित्तुक्कॊळ्ळक् कडवोमल्लोम्।
+पिरियादिरुक्क, इरण्डु तलैयुम् सत्तै पॆऱु मॆऩ्ऱु करुत्तु।
+</details>
+
+<details><summary>ईडु (३६०००-पडि)</summary>
+
+<details><summary>ईडु (मणिप्रवाळम्)</summary>
+
+**ईडु** – ऒऩ्बदाम् पाट्टु। “तिरुवाय्प्पाडियिल् यशोदादिकळ् वॆण्णॆयो पादि धारकङ्काणुम् नीर् तण्णिदाग निऩैत्तिरुक्किऱ उडम्बु” ऎऩ्ऱाऩ्; “भावबन्धमुळ्ळवर्कळुटैय वॆण्णॆय् उऩक्कु धारकम्; अदिल्लाद ऎऩ्ऩोट्टै स्पर्शम् उऩक्कु नञ्जु” ऎऩ्ऱार्; “नञ्जोदाऩ्? नञ्जाऩमै कुऱैयिल्लैये?” ऎऩ्ऱाऩ् अवऩ्; इवरुम् “इदु नञ्जे; इदुक्कॊरु कुऱैयिल्लै” ऎऩ्ऱार्; “आऩाल्, पूदऩैयुडैय नञ्जु धारकमाऩ नमक्कु आगाददिल्लैगाणुम्” ऎऩ्ऱाऩ्; ऎऩ्ऩप् पॊरुन्दुगिऱार्। अऩ्ऱिक्के, “पूदऩैयै मुडित्ताऱ्पोले, ‘नाऩ् अल्लेऩ्’ ऎऩ्ऱु अगलप्पुग ऎऩ् निर्बन्धत्तैप् पोक्किऩाऩ्” ऎऩ्बारुम् उण्डु।
+
+ (मायोम्) “पिरिगैयावदु विनाशम्” ऎऩ्ऱु इरुक्कैयाले, इऩि अगऩ्ऱु मायक्कडवोमल्लोम् ऎऩ्गिऱार्। नाऩुम् ऎऩ्ऩोडु सम्बन्धमुटैयारुम् मुडियक्कडवोमल्लोम्। अऩ्ऱिये, इरण्डु तलैयैयुम् अऴित्तुक् कॊळ्ळक्कडवोमल्लोम्। (तीय इत्यादि) “स्तन्यम् तद्विषसम्मिश्रम् रस्यमासीज्जगद्गुरोः” ऎऩ्गिऱबडिये – जगत्तुक्कु वेर्प्पऱ्ऱाऩवऩै मुडिक्कप्पार्त्त नॆञ्जिल् तीमैयै उडैयळाय्, यशोदैप् पिराट्टियैप्पोले परिवुदोऱ्ऱ जल्बित्तुक्कॊण्डु वरुवाळाय्, स्वदस् सर्वज्ञऩाऩवऩुम् “ताय्” ऎऩ्ऱु भ्रमिक्कुम्पटि तोऱ्ऱिऩ महावञ्जगैयाऩ पूदऩै मुडियुम्बडियाग। (तूय कुऴवियाय्) ऐश्वरमाऩ मेऩ्मैयुम् नडैयाडानिऱ्कच्चॆय्दे, अदु तोऱ्ऱादबडि कलप्पऱ्ऱ पिळ्ळैत्तऩत्तै उडैयऩाय्। इवऩुक्कुप् पिळ्ळैत्तऩत्तिल् कुऱैयिल्लैयागिल्, अदिऩ् कार्यम् काणादॊऴिवाऩॆऩ्? ऎऩ्ऩिल्; (विडप्पालमुदा) विषम् अम्रुदमाम् मुहूर्त्तत्तिलेयायिऱ्ऱुप् पिऱन्ददु। धर्मियै वेऱाक्क वॊण्णामैयाले विरोधित्त आसुरप्रकृतिगळ् मुडिय प्राप्तम्। (मायऩ्) विषम् अम्रुदमाम्बडि अमुदुसॆय्दु, तऩ्ऩैत्तन्दु नम्मै उण्डाक्किऩ आश्चर्यभूतऩ्। (“ऎऩक्कुमल्ल, पिऱर्क्कुमल्ल, अवऩुक्के” ऎऩ्ऱु अवळ् अनन्यार्हमाक्कुगैयाले अम्रुदमायिऱ्ऱु)।
+
+ पूदऩैयुडैय विषम् अम्रुदमाम्बडि अमुदुसॆय्दवऩ्दाऩ् आर्? ऎऩ्ऩिल्; (वाऩोर् तऩित्तलैवऩ्) ‘अयर्वऱुम् अमरर्’कळुक्कुत् तऩित्तलैवऩाऩवऩ्।
+(मलराळ् मैन्दऩ्) अवर्गळ् परिन्दु परिसर्यैबण्ण, पॆरियबिराट्टियारुम् ताऩुमायिरुक्कुमवऩ्। “तेविमारावार् तिरुमगळ् पूमि एव मऱ्ऱमरराट्चॆय्वार्” (८-१-१) ऎऩ्गिऱबडिये। (मैन्दऩ्) अवळुक्कु मिडुक्काऩवऩ्; अवळोट्टैच् चेर्त्तियाले नित्यमाऩ नवयौवनत्तै उडैयवऩ् ऎऩ्ऩुदल्। (अवळोट्टैच् चेर्त्तियाले अऴगिय मणवाळप्पॆरुमाळाय् इरुक्किऱवऩ् ऎऩ्ऩुदल्।) (ऎव्वुयिर्क्कुम् तायोऩ्) सकलात्माक्कळुक्कुम् ताय्बोले परिवऩाऩवऩ्।
+(तम्माऩ्) सर्वेश्वरऩ्। (ऎऩ्ऩम्माऩ्) नाऩ् तऩ्ऩै अगऩ्ऱु मुडिन्दुबोगादबडि नोक्किऩवऩ्। नित्यसूरिगळुम् मऱ्ऱुमुळ्ळ सकलात्माक्कळुम् ऒरुदट्टुम्, नाऩ् ऒरुदट्टुमाम्बडि ऎऩ्बक्कलिले विशेषकटाक्षत्तैप् पण्णिऩवऩ् ऎऩ्ऱुमाम्।
+(अम्मा मूर्त्तियैच् चार्न्दे) विलक्षणमाऩ तिरुमेऩियैयुडैय अम्महाबुरुषऩैक् किट्टि मायक्कडवोमल्लोम्।
+</details>
+
+<details><summary>ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+
+<details><summary>अवतारिका - ९</summary>
+
+‘श्रीगोकुले यशोदा-दीनां नवनीतवद्-धारकं हि त्वया हेयतयानुसंहितं शरीरम्’ इत्य् अवोचत् ; ‘भाव-बन्धवतां नवनीतं तव धारकम् अस्तु, तच्-छून्यस्य मम स्पर्शो विषं तव’ इत्य् अवोचत् ; ‘विषं किम्’ विष-भावे न्यूनता नास्ति किम् ? इत्य् अपृच्छत् सः ; अयम् अपि ‘इदं विषम् एव, तत्र न्यूनता नास्ती’ इत्य् अवोचत् ; तर्हि, ‘यस्य मम पूतनाया विषं धारकं जातम्, तस्यानिष्टं नास्ती’ इत्य् उक्तः संश्लिष्यति । यद्वा, पूतनाम् इव नाहं संश्लिष्यामीति मयि दूरं जिगमिषति मन्-निर्बन्धम् अनाशयद् इत्य् आहेति केचित् ।
+
+</details>
+
+<details><summary>मूलम् - ९</summary>
+
+न नश्यामः क्रूर-बहु-प्रलपन-शीलाति-महा-वञ्चक-पिशाची-नाशाय, परिशुद्ध-शिशुर् भूत्वा विष-दुग्धम् अमृतत्वेन पीतवन्तम् । मायिनं दिविषद्-अद्वितीय-नायकं कुसुमाङ्गना-युवानं सर्वात्मनाम्, मातरम् आत्मेश्वरं मत्-स्वामिनं सुन्दर-महा-मूर्तिम् आश्रित्य ॥ ६ ॥
+
+</details>
+
+<details><summary>टीका - ९</summary>
+
+न नश्यामः - विश्लेषस्य विनाशत्वेनाभिमततयातः परं विश्लिष्य न नश्याम इत्य् आह । अहम् मत्-सम्बन्धिनश् च न नश्यामः । यद्वा, उभयकोटी[^5_9_1] अपि न नश्यामः । क्रूरेत्यादि - ( तस्याः स्तनं पपौ कृष्णः प्राणस् सह ननाद च ।) 'स्तन्यं तद्-विष-संमिश्रं रस्यमानो जगद्गुरोः (हरिवं॰ ५३) ॥' इत्य्-उक्त-रीत्या जगतो मूलभूतं नाशयितुं विचारितवती हृदये क्रूरा, यशोदा-देवीव सस्नेहं जल्पन्ती सत्य् आगता ।
+
+[^5_9_1]: दासं स्वामिनं च ।
+
+[[P136]]
+स्वतः सर्वज्ञस्यापि मातृत्व-भ्रम-योग्याविर्भूता महा-वञ्चिका पूतना यथा नश्येत् तथा । परिशुद्ध-शिशुर् भूत्वा - ऐश्वर्ये परत्वे सत्य् अपि तस्य प्रकाशो यथा न स्यात् तथा निर्लेप-शैशव-युक्तो भूत्वा । अस्य शैशवे न्यूनताया विरहे तत्-कार्यं कुतो न दृश्यते[^5_9_2] ? विष-दुग्धम् अमृतत्वेन - विषस्य अमृतत्वावह-मुहूर्ते ऽयम् उत्पन्नः, धर्मिणोर् [^5_9_3] अन्यथा कर्त्तुम् अशक्यतया विरोध्यासुर-प्रकृतेर् विनाशो युक्तः । मायिनम् - विषम् अमृतत्वेन पीत्वा स्वात्मानं दत्त्वा अस्माकं सत्तापादकम् आश्चर्यभूतम् । पूतनाया विषम् अमृतत्वेन पीतवान् कः ? इत्य् अत आह - दिविषद्-अद्वितीय-नायकम् - विस्मृति-शून्यामराणाम् अद्वितीय-नायकम् । कुसुमाङ्गना-युवानम् - तैः स्नेहेन परिचर्या-करणार्थं श्री-महा-लक्ष्म्या सह स्थितम् । 'देव्यौ भवतः श्री-भूमी प्रेरिता अन्ये ऽमराः दास्यं कुर्युर्' (स॰ ८.१.१) इत्य् उक्तम् । युवानम् -- तस्याः संश्लेषेण नित्य-यौवनं प्राप्तम् । सर्वात्मनां मातरम् -- सर्वेषाम् आत्मनां मातृवत्-स्नेहिनम् । आत्मेश्वरम् -- सर्वेश्वरम् । मत्-स्वामिनम् -- अहम् स्वात्म-विश्लेषेण यथा न नश्येयं, तथा मां रक्षितवन्तम् । नित्यसूरयो ऽन्ये च सकलात्मानश् च तुलायाम् एकतो ऽहम् एकतस् तथा मयि विशेष-कटाक्षं कृतवन्तम् इति वा । सुन्दर-महा-मूर्तिम् आश्रित्य -- विलक्षण-दिव्य-विग्रह-विशिष्टं तं महापुरुषम् आश्रित्य न नश्यामः ॥ ६ ॥
+ 
+
+[^5_9_2]: यदि शैशवे न्यूनता नास्ति तदा विषकार्यं मरणं कुतो न दृश्यत इति चेत् जन्म-मुहूर्त-प्रभावोऽयम् ।
+
+[^5_9_3]: पर-वस्तुनो नित्यसूरिप्रभोः ।
+
+</details>
+
+<details><summary>हिन्दी - ९</summary>
+
+भावार्थ — पूर्व गाथा में श्रीसूरि के संश्लेष को भगवान् ने मक्खन की तरह अपना धारक बताया। इस पर श्रीसूरि ने अपने संश्लेष को 'विष' तुल्य बताया। इस पर प्रभु ने पूतना के विष को पान करने वाले मुझे त्रिष भी धारक है, यह कहकर संश्लेष के लिए राजी कर लिया ।
+
++ क्रूर हृदय, बहुत बकने वाली, अति कपटी, राक्षसी पूतना का विनाश करने के लिये विशुद्ध बालक होकर, उसके विष मिलाये दूध को अमृतरूप में पीने वाले, अत्याश्चर्य स्वभाव वाले, नित्यसूरियों के नायक, लक्ष्मी के पति, सब आत्माओं के प्रति माता के समान वात्सल्यभाव रखने वाले, सर्व स्वामी, मेरे रक्षक, दिव्य मंगल विग्रह वाले भगवान् का आश्रय लेकर, हम अपना उज्जी- वन करेंगे। उनसे दूर हटकर अपना विनाश नहीं ॥ ९ ॥
+
+</details>
+</details>
+
+<details><summary>ईडु (Rangaswami en)</summary>
+
+**1.5:9. The Lord Śrīman Nārāyaṇa ceased Nammāḻvār’s thought**
+
+**Transliteration**
+
+> “Māyōm tīya alavalaip perumā vañcap pēyvīyat  
+> tūya kuḻavi yāyviṭappāl amutā amutu ceytiṭṭa  
+> māyaṉ [[vānōr|vāṉōr]] taṉittalaivaṉ malarāḷ maintaṉ evvuyirkkum  
+> tāyōṉ tammāṉ eṉammāṉ ammā mūrti yaiccārntē”.
+
+**Verbal Translation**
+
+Māyōm: I wouldn’t separate from the Lord; tīya: the evil intention; alavalai: the loquacious; perumā vañca: you, the highly treacherous; pēyvīya: drank her life to the bones; tūya: the pure hearted; kuḻaviyāy: as child; viṭappāl: the poisonous milk; amutā: the nectar; amutu ceytiṭṭa: He sucked; māyaṉ: one, the wonder Lord; [[vānōr|vāṉōr]] taṉittalaivaṉ: the unique Lord of celestials; malarāḷ maintaṉ: the spouse of the lotus born Śrī Lakṣmī; evvuyirkkum tāyōṉ: the mother of the all creations; tammāṉ: the independent/ controller of Himself; eṉammāṉ: my master; ammā mūrtiyai: the Lord who has distinct and great form; cārntē: (I have) approached.
+
+**Translation**
+
+> ‘The unique Lord of celestials, our independent Lord and the protector is spouse of the lotus born Śrī Lakṣmī, beautiful holy form compassionate like a mother to all creation and my master. Like the pure hearted child He sucked the poisonous milk as it were nectar from the breast of she devil Pūtanā, the highly treacherous and loquacious and drank her life to the bones. I have approached such wonder Lord who has distinct and great form. So, we wouldn’t separate from the Lord Śrīman Nārāyaṇa’[^1_5_74].
+
+[^1_5_74]: Within the two kinds of introduction, the first one is based on the Āḻvār’s words, ‘He sucked the poisonous milk as it were nectar’. The second one is based on his words, ‘she devil Pūtanā, the highly treacherous and loquacious and drank her life to the bones’.
+
+**1.5:9.1. Introduction: The Lord Śrīman Nārāyaṇa accepts all the things**
+
+Through this stanza also, the interaction between the Lord and Nammāḻvār is continued. The Lord pacifies the Āḻvār, ‘though you think that your śarīra is lowly one, but, it sustains my existence like butter given by Yaśodā, etc., at Tiruvāyppāṭi. The Āḻvār replies, ‘since the people of cow-herd community have firm relation with you, the butter given by them becomes sustenance for you. But, since I have no relation with you, [[P539]] my association with you shall be poisonous’. For it, the Lord responds, ‘Oh! Is it poisonous to me? Let it be as such, nothing wrong if it is as such!’. To it, the Āḻvār strongly reacts, ‘yes, my association would be poisonous one to You! Today, my association with you bears demerit’. The Lord concludes the argument with the Āḻvār, ‘you should know that, the poison of she devil Pūtanā is not became poisonousness to me. So, I accept all the things and to me nothing is to be rejected’. By hearing all sorts of points conveyed by the Lord and by not having anything from his side, finally the Āḻvār satisfied himself and accepted to have association with the Lord. In this context, it is of the Scholars’ opinion that, like the Lord Kṛṣṇa killed Pūtanā, the Lord Śrīman Nārāyaṇa completely ceased the thought of the Āḻvār. So, Nammāḻvār also, arrested his thinking of leaving from the side of the Lord.
+
+**1.5:9.2. Commentary**
+
+**1.5:9.2.1. The Lord Kṛṣṇa sucked Pūtanā’s poisonous milk as the nectar**
+
+‘So, we wouldn’t separate from the Lord Śrīman Nārāyaṇa’. Nammāḻvār takes oath that, since the separation with the Lord Śrīman Nārāyaṇa is like death, here after we wouldn’t separate from Him. The word, ‘we’ means the Āḻvār and his associates such as his fellow devotees, relatives, friends, dependence, etc. It also specifically indicates that, the Lord and the Āḻvār at any circumstance shall not separate from each other. ‘He sucked the poisonous milk as it were nectar from the breast of she devil Pūtanā’. As pointed out, ‘to save the world, the Lord Kṛṣṇa killed Pūtanā and became as Universal Preceptor and to Him, the poisonous breast milk became nectar’[^1_5_75], Pūtanā, the highly treacherous had the intention to kill the Lord, who is the root cause of universe. She approached Him with the varied sweet words like Yaśodā. At that time, she wonderfully appeared as svatassarvajñana, ‘naturally fully knowledgeable’ by herself and appears to be compassionate mother as Yaśodā to the Lord. ‘Like the pure hearted child He sucked the poisonous milk as it were nectar from the breast of she devil Pūtanā, the highly treacherous and loquacious and drank her life to the bones’. Though Pūtanā came to the the Lord Kṛṣṇa for breast feed Him, but, like the pure hearted child, He sucked the poisonous milk as it were nectar from the breast of she devil Pūtanā, the [[P540]] highly treacherous and loquacious and drank her life to the bones. ‘Like pure hearted child’. Though the Lord possesses all the stupendous qualities, he behaved like innocence child[^1_5_76]. ‘Though he possesses all the qualifications as child, then, why he was not killed by the poison?’. Nammāḻvār answered, ‘He sucked the poisonous milk as it were nectar’. It means that, at the time of sucking the milk from the breast, the poisonous milk became nectar to the Lord Kṛṣṇa.
+
+[^1_5_75]: “Tasyāḥ stanam papau kṛṣṇaḥ prāṇaissaha nanāda ca/ stanyam tadviṣasammiśram rasyamāsījjagadguroḥ//”- Hari Vamsam 53.
+
+[^1_5_76]: In this context, the Commentator, by using the word, ‘aiśvaryamāṉa’ praises the Lord as, ‘the Lord possesses all the stupendous qualities’.
+
+**1.5:9.2.2. The Lord Śrīman Nārāyaṇa is the wonderful divine personality**
+
+In the context noted above, ‘if poison transformed into nectar, then, why Pūtanā died?’. Naturally, she devil Pūtanā as dharmi ‘subject possessing qualities’ of her own dharma, i.e., inherent qualities. But, the inherent qualities of Pūtanā are not good for her as well as for others. Moreover, since out of her own nature of ahaṅkāra, possessed the utter bad qualities only, the Lord Kṛṣṇa does not want to change Pūtanā’s inherent qualities like changing the poisonous milk into nectar. So, because she possessed the unchangeable bad qualities like Rāvaṇa and since there is no other option, she was killed by the Lord. It should be known that, the Lord’s avatāra itself is the sole cause for the destruction of asuras like Pūtanā[^1_5_77]. ‘The wonder Lord’. Naturally, the Lord possesses the amazing qualities. He, out of them, protected Himself and the others by changing the poison into nectar. If the Lord died out of the poisoned milk, automatically all the human beings shall be died. Moreover, if anything given to the Lord with purity, He used to take it with pleasure. It is the Lord’s specified nature. Pūtanā offered the poisonous milk only to the Lord Kṛṣṇa and it is not for herself or for others’ destruction. In this context, the Śrīvaiṣṇava theological truth should be learned that, though the [[Pūtaṉa|Pūtanā]]’s breast milk is poisonous, but as poison, it possessed the purified state of poisonousness. So, He took the poison pleasurably by changing it into nectar. To explicate the fact only, Nammāḻvār called the Lord as, ‘wonder Lord’.
+
+[^1_5_77]: The Commentator, with proper treatment explains the context properly. Here the following lines of the Tamiḻ Veda shall be remembered: amararkaḷ amutē acurarkaḷ nañcu ‘(the Lord Kṛṣṇa is) ambrosia to the Devas, but He is poison to asuras’. Vide: Purushothama Naidu, B.R. (2012), op.cit., p. 254.
+
+**1.5:9.2.3. The Lord possesses the distinct form and protects His devotees**
+
+If asked, ‘who was great personality, who sucked the poisonous milk as it were nectar from the breast of she devil Pūtanā?’. To it, as answer, Nammāḻvār praised the Lord as, ‘the unique Lord of celestials’ It means that, He is the Lord of ever wakeful celestials. Moreover, as stated, [[P541]] ‘Your spouse Śrī and Bhū command and all the celestials serve’[^1_5_78], in order to serve with much affection by the celestials, He stationed at the paramapada along with Śrī Lakṣmī. ‘The protector is spouse of the lotus born Śrī Lakṣmī, beautiful holy form’. The Commentator comments it as, ‘the Lord is all the ways suitable for lotus born Śrī Lakṣmī’. It shall be also commented in a different direction as, ‘since He has eternal relation with Śrī Lakṣmī, the Lord is so youthful’. ‘Compassionate like mother to all creation’. The Lord possesses the motherly affection towards all the ātmas. ‘Our independent Lord’. It refers to the fact that, the Lord is Sarveśvaraṉ. ‘My master’. It is commented as, ‘the Lord made Nammāḻvār not to leave from His side and give up his life’. The phrase shall be commented in a new direction. The Lord specifically graces the Āḻvār to maintain his supremacy, which is higher than all the jīvātmas and even the nityasūris. ‘I have approached such wonder Lord who has distinct and great form’. It is commented through the words of Āḻvār as, ‘I am surrendering to the wonder Lord who has a distinct and great form and He will certainly protect us’.
+
+[^1_5_78]: “Tevimār āvār tirumahaḷ, pūmi; ēva maṟṟu amarar āṭceyvār” - TVM [[8.1:l|8.1:1]].
+</details>
+</details>
+
+<details><summary>कुम्भकोणाण्डवऩ्</summary>
+
+९-मायोम् तीयवलवलै-आऴ्वार् पॆरुमाळैप् पार्त्तु उम्मिडत्तिल् अऩ्बुळ्ळवर्गळ् वैत्त वॆण्णॆय् उमक्कु अम्रुदम् पोऩ्ऱदु। ऎऩ्ऩुडैय स्पर्सम् विषम् पोऩ्ऱदु ऎऩ्ऱार्। अदऱ्कुप् पॆरुमाळ् ऎऩक्कु विषमुम् पोक्यम्, पॆऱ्ऱदाय् पोल् वन्द पेय्च्चि नञ्जुम् रुसिगरमायिरुन्ददु पोलवुम् अमैयुम् ऎऩ्ऱार्। उडऩे आऴ्वार् समादाऩमडैगिऱार्। पूदऩै तायुरुक् कॊण्डु वन्दाळ्। जगत् कारणमाऩ वस्तुवैयुम् अऴिक्क निऩैत्त तीमै नॆञ्जिले इरुन्ददु। ताय् पोल् परिवु तोऩ्ऱुम्बडि पेसिक् कॊण्डु वन्दाळ्। अन्द पूदऩै मायुम्बडि अवळुडैय विडम् कलन्द स्तऩ्यत्तै अमुदु सॆय्दाऩ्। तूय कुऴवि-कलप्पिल्लाद पिळ्ळैत् तऩत्तैयुडैय कुऴन्दै। विडप्पालै अमुदमाय् अमुदु सॆय्दाऩ्। विषमुम् अम्रुदमागुम्बडियाऩ मुगूर्त्तत्तिले पिऱन्दाऩ् आच्चर्य पूदऩ्। नित्य सूरिगळुक्कु अत्विदीयऩाऩ तलैवऩ्। पॆरियबिराट्टियारुक्कु नित्य युवावायिरुप्पवऩ्। ऎल्लावुयिर्गळुक्कुम् ताय्बोल् अऩ्बुळ्ळवऩ्, सर्वेच्वरऩ् ऎऩ् अम्माऩ्। नाऩ् अगऩ्ऱु पोय्, मुडियादबडि नोक्किऩ ऎऩ् स्वामि, अप्पडि विलक्षणमाऩ तिरुमेऩियैयुडैयवऩैक् किट्टि इऩिप् पिरिय माट्टेऩ्।
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः</summary>
+
+वॆण्णॆयॆल्लाम् उण्डदुम् उऩ्ऩुडैय परत्वत्तै मऱैत्तु सौसील्यत्तैच् चिऱप्पागक् काण्बिक्कत् तिरुवुळम् कॊण्डे। विषत्तैयुम् अमुदाक्क वल्ल उऩ्ऩै पसियिऩालो मरुन्दुक्कागवो वॆण्णॆय् कळवु सॆय्दायॆऩ्ऩवॊण्णादे ऎऩ्ऱु मऱ्ऱॊरुबडियालुम् कीऴ्च्चॊऩ्ऩदै स्ताबिक्किऩ्ऱाराय् परत्वम् कलन्द सौसील्यत्तैप् पगर्न्दु तमक्कुळ्ळ विबरीद पुत्तियाम् पिसासियुम् पूदऩैयैप् पोलॊऴिन्ददॆऩ्ऱु नॆरुङ्गि, ' ऎऩ्ऩोडु सेर्क्कै उऩक्कु नञ्जॆऩ्ऱु नाऩ् निऩैत्तदुम् तवऱु; नञ्जुम् उऩक्कु अमुदामे' यॆऩ मगिऴ्न्दरुळुगिऱार्--सौसील्यत्तिलिऴिन्द आऴ्वार् मीण्डुम् अगल्वदागवुम्, 'अगलवेण्डा। उम्मुडैय सेर्क्कै ऎऩक्कु विषम् पोऩ्ऱदॆऩ्ऱु निऩैक्कवेण्डा। विषमुम् ऎऩक्कु अमुदमागुम्' ऎऩ्ऱु पूदना सम्हारत्तैक् काण्बिक्क उडऩे सौसील्यत्तैप् पुगऴ्गिऱार् ऎऩवुम् अवदारिगै सॆय्वर्। मीण्डुम् अगऩ्ऱदऱ्कुक् कारण मुण्डाक्किक् कॊळ्ग।  
+९। मायोम् तीयवलवलैप् पॆरुमावञ्जप् पेय् वीयत्  
+तूय कुऴवि याय् विडप् पाल् अमुदा अमुदुसॆय्दिट्ट  
+मायऩ् वाऩोर् तऩित्तलैवऩ् मलराळ् मैन्दऩ् ऎव्वुयिर्क्कुम् तायोऩ् तम्माऩ् ऎऩ्ऩम्माऩ् अम्मामूर्त्तियैच् चार्न्दे। (५३)  
+तूय कुऴवि आय् - सुत्तमाऩ कुऴन्दैयागि-  
+तीय - कॊडिय नॆञ्जिऩळुम्  
+अलवलै - पेच्चुवळम् उडैयळुम्  
+पॆरु मा वञ्जम् - मिगप्पॆरिय एमाऱ्ऱच् चॆयल् उडैयळुमाऩ  
+पेय् वीय - पेय्च्चियाऩ पूदऩै अऴियुम् पडि  
+विडम् पाल् - अवळुडैय स्तन्यविषत्तै  
+अमुदु आ --अम्रुदत्तिऩ् वगैयिले  
+अमुदु सॆय्दिट्ट- पोक्यमाग उण्डवऩाऩ  
+मायऩ् - अवळ् वञ्जत्तिऱ्कु मेलाऩ मायै युडैयऩुम्  
+वाऩोर् तऩि तलैवऩ् - नित्यसूरिगळुक्कु ऒरे नादऩुम्,  
+मलराळ्। मैन्दऩ् - मलर्मगळाऩ तिरुविऩ् पर्त्तावाऩ नित्य युवावुम्;  
+ऎ उयिर्क्कु उम् तायोऩ् - सर्व जीवर्क्कुम् ताय् पोऩ्ऱवऩुम्,  
+तम्माऩ् - आत्मेच्वरऩुम्,  
+ऎऩ् अम्माऩ् - ऎऩक्कु इष्टऩाऩ स्वामियुमाऩ  
+अम्मा मूर्त्तियै - अऴगिय मेऩ्मैयाऩ तिरु मेऩियुडैयऩै  
+सार्न्दु मायोम् - नॆरुङ्गिऩदाल् अऴियामलिरुप्पोम्।  
+अगऩ्ऱिरुक्क वेण्डुमॆऩ्ऱु ऎण्णिऩ आऴ्वारुक्कु इऩि अगलुगै अऴिगैये ऎऩ्ऱ तिडमुण्डायिऱ्ऱु। आगवे इऩि अगलोमॆऩ्ऩ वेण्डुम् इडत्तिले इऩि अऴियोमॆऩ्ऱार्। पऩ्मैयाल् इरण्डु तलैक्कुम् अऴिविल्लैयॆऩ्ऱ तॆऩ्बर्। तम्मै विट्टाल् अवऩ् अऴिवाऩागैयालुम् अवऩैत् ताम् अणुग वेण्डुमॆऩ्ऱु कॊण्डारॆऩ्ऱबडि। 'अम्मामूर्त्तियैच् चार्न्दु मायोम्' ऎऩ्ऱ समानगर्त्रुगत्वत्तिऱ्किणङ्ग मायोमॆऩ्ऱ पऩ्मै तम्मैयुम् तम् करणगळेबरङ्गळैयुम् तम्मोडु सेर्न्दु अणुगुमवरैयुम् पऱ्ऱिऩदाम्। तीय इत्यादियाल् पूदऩैयिऩ् मऩो वाक्कायच् चॆयल्गळ् कूऱप्पडुम्। अलवलै। परिवुदोऱ्ऱप् पुगऴ्न्दु पलवाऱु पेसिवन्दाळागैयाल्।पॆरु मावञ्जम्। अऴिक्कवरुगै तॆरियामल् वरुगै मट्टुमऩ्ऱि, ताय्बोल् वरुगैयुम्, पाल् पोल् विषत्तै ऊट्टुगैयुम् उडैयवळ्। तूयगुऴवि। अन्निलैयिलुम् अवळै माय्त्तु नऱ्कदियळिक्क निऩैत्त पवित्रऩ्। तूय = अवदार तसैयिलुम् अगिलहेय प्रदिबडऩ्। अऩ्ऱि, पसुम् कुऴन्दै- कुऴवित् तऩ्मै मट्टुम् तोऩ्ऱ, 'परत्वम् तोऩ्ऱादबडियाऩ कुऴन्दै ऎऩ्ऩलुमाम्। परत्वम् अवळ् मऩदिल् पट्टिरुन्दाल् तॊट्टिरुक्क माट्टाळे। अमुदा। रस्यमाग। मायऩ्। कुऴवि पेयै अऴिप्पदुम् विषम् अमुदादलुमाऩ सेराच्चेर्त्तियाल् अऱ्पुदऩ्। तलै वॆव्वेऱु तोऩ्ऱुम् लीला विबूदिक्कुम् उण्मैयिल् इवऩे तलैवऩ्। नित्य विबूदियिलो निर्विवादमाग ऒप्पऱ्ऱ तलैवऩागत् तॊऴप्पडुगिऩ्ऱाऩॆऩ्ऩ, वाऩोर् तऩित्तलैवऩॆऩ्ऱार्, इरुविबूदिगळालुम् आरादिक्कप्पडुगै पिराट्टियोडु सेर्न्द पिराऩुक्के ऎऩ्ऩ मलराळ् मैन्दऩ् ऎऩ्ऱदु। अवळुडैय मऩोरद पूर्त्तिक्कागवे अवळोडु ताऩुम् ऎवर्क्कुम् तायागिऩ्ऱाऩागैयाल् इवऩ् तायोऩ्।  
+तम्माऩ्। तम् ऎऩ्ऱदु तऱ्कात्तलाय् तऩ्ऩैत् ताऩे कात्तुक्कॊळ्ळुगिऱ माऩ्। तऩ्ऩैक् काक्क वेऱॊऩ्ऱै अबेक्षियादवऩ् 'आत्मेच्वरम्' ऎऩ्ऱोदप्पट्टवऩ्। - अम्मा मूर्त्तियै। अम्-अऴगिय अल्लदु। अ-अप्पडिप्पट्ट- अप्राक्रुदमाऩ, मा-करिय-अल्लदु, मेऩ्मै वाय्न्द - श्रीमत्ताऩ, तिरुमेऩियैयुडैयऩै। मेऩ्मैयिल् ज्ञानानन्द स्वरूबत्वादिगळुम् सेरुम्। मामूर्त्तिये तूय कुऴवियायिऱ्ऱु। सार्न्दे। सार्न्दे मायोम्। सारामऱ्पोऩाल् माय्वोम्। सेर्न्दाल् स्वरूबहाऩि ऎऩ्ऱु निऩैत्तदु तवऱॆऩ्ऱदायिऱ्ऱु। (९)  
+==
+</details>
 </details>

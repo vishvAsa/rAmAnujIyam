@@ -2,6 +2,7 @@
 title = "१० मुक्तः"
 
 +++
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 २३. मुक्तो नाम  
@@ -57,6 +58,8 @@ title = "१० मुक्तः"
 उत्तरावधि-रहित-ब्रह्मानुभववान्।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>अण्णङ्गराचार्यः</summary>
 
 **'आविर्भूतगुणाष्टक'** इति । अनादेः कालात् कर्मकृतप्रकृतिसम्बन्धतस्तिरोभूतं प्रजापतिवाक्योदितमपहतपाप्मत्वविजरत्वविमृत्युत्वविशोकत्वविजिघत्सत्वापिपासत्वं सत्यकामत्वं सत्यसङ्कल्पत्वलक्षणं गुणाष्टकं जीवात्मनो नैजं रूपमुपासनादिप्रसन्नभगवत्सङ्कल्पेनाविर्भवति आत्यन्तिकं बन्धनिवृत्तिलक्षणेमोक्षे । तथा च श्रूयते 
@@ -66,7 +69,6 @@ title = "१० मुक्तः"
 (छान्दो) इति । ब्रह्ममीमांसाचतुर्थाध्यायचतुर्थपादे च मुक्तभोगादिर्निरूपितः ।  
 **'उत्तरावधिरहिते'**ति । विनाशरहितेत्यर्थः । ब्रह्मानुभवेऽस्यान्वयः । 
 </details>
-
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
@@ -243,11 +245,22 @@ title = "१० मुक्तः"
 आविर्भूतगुणाष्टकः इत्यादि - मुक्तावस्था में जीव के आठों दिव्य गुण, जो 'एष आत्मापहतपाप्मा०' इत्यादि प्रजापति - वाक्य में कहे गये हैं, आविर्भूत हो जाते हैं । मुक्तजीव को अनन्त काल तक श्रीभगवान् का अनुभव होता रहता है । 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+23. A liberated soul is one who, after adopting the means, performs the daily and occasional duties that are commands of Bhagavān as service and as ends in themselves, while avoiding offenses against Bhagavān and His devotees. At the end of the body, such a person transfers merit and demerit to friends and enemies respectively; then, according to the process beginning “speech enters mind,” the self rests in the Supreme Self dwelling in the heart, enters the channel called *suṣumṇā*, which is the gateway to liberation, departs through the aperture of Brahman at the crown of the head, and, together with the indwelling Lord, travels by the rays of the sun to the realm of fire. On the path, being honored by the presiding deities of day, the bright fortnight, Uttarāyaṇa, and the year, and by Vāyu, the soul pierces the solar orb and goes through the opening of the sky to the solar realm... Thereafter, attended and guided by the groups of *ātivāhika* deities associated with the moon, lightning, Varuṇa, Indra, and Prajāpati, the soul passes through their respective regions. It crosses Virajā, the river marking the boundary between *prakṛti* and Vaikuṇṭha; abandons the subtle body; and, through the touch of a non-human divine being, becomes furnished with a non-material divine body. Four-armed and adorned with the ornaments of Brahman, it receives permission from the gatekeepers named Indra and Prajāpati and enters the divine city Śrī Vaikuṇṭha. It passes through the gateway with its long ramparts and banners marked by Garuḍa and Ananta; beholds the immortal lake called Airammadīya and the sacred fig tree called Somasavana; is honored by five hundred divine maidens, described by the phrase “a hundred bearing garlands” and similar expressions; is adorned with divine fragrances and other ornaments; bows to Ananta, Garuḍa, Viṣvaksena, and the other residents there and is honored by them; reaches the Great Jeweled Pavilion; and, drawing near the divine couch, bows to its own Ācāryas... Approaching the couch, the liberated soul beholds Bhagavān upon Ananta, who is above the lotus resting upon the seat constituted by *dharma* and the other supporting principles. He is served by Vimalā and others bearing fly-whisks; accompanied by Śrī, Bhū, and Nīlā; equipped with the divine weapons such as conch and discus; adorned with a blazing crown, makara-shaped earrings, neck ornaments, garlands, armlets, bracelets, Śrīvatsa, Kaustubha, pearl-garlands, waist ornaments, yellow garments, jeweled girdle, anklets, and innumerable other divine ornaments; and is an ocean of immeasurable and exalted auspicious qualities. Having seen Him, the liberated soul bows its head at the pair of His lotus feet, ascends the couch by His permission, and is placed upon His lap. Asked by Him, “Who are you?”, the soul answers, “I am a mode or expression of Brahman.” Receiving His gracious glance, and overwhelmed by the supreme joy produced by experiencing Him, the liberated soul becomes devoted to every form of service appropriate to Him in every place, every time, and every state... ...its eight qualities become fully manifest, and it possesses an experience of Brahman that has no final limit.
+</details>
 
 <details><summary>मूलम्</summary>
 
 २३. मुक्तो नाम उपायपरिग्रहणानन्तरं नित्यनैमित्तिकभगवदाज्ञाकैङ्कर्यरूपाणि स्वयम्प्रयोजनतया कुर्वन्, भगवद्भागवतापराधांश्च वर्जयन्, देहावसानकाले सुकृत-दुष्कृते मित्रामित्रयोर्निक्षिपन्, “वाङ् मनासि” इत्यादिप्रकारेण हार्दे परमात्मनि विश्रम्य मुक्तिद्वारभूतसुषुम्नाख्यनाड्याम् प्रविश्य ब्रह्मरन्ध्रान्निष्क्रम्य हार्देन साकं सूर्यकिरणद्वारा अग्निलोकं गत्वा दिनपूर्वपक्षोत्तरायणसंवत्सराभिमानि-देवताभिर्वायुना च पथि सत्कृतः, सूर्यमण्डलम् भित्वा नभोरन्ध्रद्वारा /रथचक्ररन्ध्रद्वारा सूर्यलोकं गत्वा अनन्तरं चन्द्रविद्युद्वरुणेन्द्रप्रजापतिभिर्मार्गदर्शिभिः आतिवाहिकगणैः सोपचारैः सह तत्तल्लोकानतीत्य प्रकृतिवैकुण्ठसीमपरिच्छेदिकां विरजां तीर्त्वा सूक्ष्मशरीरं विहाय अमानवकरस्पर्शात् अप्राकृतदिव्यविग्रहयुक्तः, चतुर्भुजो ब्रह्मा-लङ्कारेणालङ्कृतः, इन्द्रप्रजापतिसञ्ज्ञकनगरद्वारपालकाभ्यनुज्ञया श्रीवैकुण्ठाख्यं दिव्यनगरम् प्रविश्य गरुडानन्तयुक्तपताकालङ्कृतदीर्घप्राकारसहितगोपुरमतीत्य ऐरम्मदाख्यामृतसरः सोमसवनाख्याश्वत्थं च दृष्ट्वा “शतम् मालाहस्ता” इत्युक्तपञ्चशतदिव्याप्सरोगणैरुपचरितः, ब्रह्मगन्धादिभिरलङ्कृतः, तत्रस्थानन्त-गरुडविष्वक्सेनादीन् प्रणम्य तैर्बहुमतः, महामणिमण्डपमासाद्य पर्यङ्कसामीपे स्वाचार्यान् प्रणम्य पर्यङ्कसमीपं गत्वा तत्र धर्मादिपीठोपरिकमले अनन्ते विमलादिभिश्चामरहस्ताभिः सेव्यमानं श्रीभूनीलासमेतं
 शङ्खचक्रादिदिव्या-युधोपेतं जाज्वल्यमानकिरीटमकरकुण्डलग्रैवेयहारकेयूरकटकश्रीवत्सकौस्तुभ-मुक्तादामोदरबन्धनपीताम्बरकाञ्चीगुणनूपुराद्यपरिमितदिव्यभूषणभूषितम् अपरिमि-तोदारकल्याणगुणसागरम् भगवन्तं दृष्ट्वा तत्पादारविन्दयुगले शिरसा प्रणम्य पादेन पर्यङ्कमारुष्य तेन स्वाङ्के स्थापितः, “कोऽसि” इति पृष्टः, “ब्रह्मप्र- कारोऽस्मि” इत्युक्त्वा तेन कटाक्षितः, तदनुभवजनितहर्षप्रकर्षात् सर्वदेशसर्वकाल-सर्वावस्थोचितसर्वविधकैङ्कर्यरतिः, आविर्भूतगुणाष्टकः,उत्तरावधिरहितब्रह्मानुभववान्।
+
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+23. The process by which one becomes liberated is described as follows. After adopting the means to liberation, the aspirant continues to perform the daily and occasional duties that constitute the Lord's commands, treating them as service valuable in itself, and carefully avoids offenses against Bhagavān and His devotees. At the end of bodily life, merit and demerit are left respectively with friends and enemies. According to the teaching beginning “speech enters the mind,” the soul joins the Supreme Self dwelling in the heart, enters the *suṣumṇā* channel that serves as the route to liberation, and leaves the body through the *brahmarandhra*. Together with the indwelling Lord, it travels by the rays of the sun to the realm of fire. Along the way the presiding deities of day, the bright fortnight, Uttarāyaṇa, and the year, together with Vāyu, honor and guide it. Piercing the solar sphere through an opening in the sky, it reaches the solar realm; thereafter it is guided by the *ātivāhikas* presiding over the moon, lightning, Varuṇa, Indra, Prajāpati, and the further stages of the path. The liberated traveler crosses Virajā, the river forming the boundary between *prakṛti* and Vaikuṇṭha, and leaves behind the subtle body. By the touch of the hand of a non-human divine being, the soul receives a non-material divine body, becomes four-armed, and is adorned with divine ornaments. With the permission of the gatekeepers called Indra and Prajāpati, it enters the divine city Śrī Vaikuṇṭha. Passing through the great gateway with its long ramparts and banners bearing the insignia of Garuḍa and Ananta, the soul sees the nectar-lake Airammadīya and the sacred fig tree Somasavana. It is honored by five hundred divine maidens, described in scripture in groups such as “a hundred with garlands in their hands,” and is adorned with divine fragrance and other celestial embellishments. It then bows to Garuḍa, Ananta, Viṣvaksena, and the others dwelling there and is honored by them. Reaching the Great Jeweled Pavilion, the liberated soul bows to its own Ācāryas near the divine couch and proceeds toward the couch itself. The liberated soul approaches the couch and beholds Bhagavān enthroned above Ananta, on the lotus rising over the seat constituted by *dharma* and the other principles. The Lord is accompanied by Śrī Devī, Bhū Devī, and Nīlā Devī; served by Vimalā and others holding fly-whisks; armed with the divine conch, discus, and other weapons; and adorned with a radiant crown, makara earrings, neck ornaments, garlands, armlets, bracelets, the Śrīvatsa mark, the Kaustubha gem, strings of pearls, waist ornaments, yellow garments, girdle, anklets, and innumerable other divine ornaments. He is an ocean of limitless, exalted auspicious qualities. Seeing the Lord, the liberated soul bows its head at His two lotus feet, ascends the divine couch with His permission, and is lovingly seated upon His lap. When the Lord asks, “Who are you?”, the soul answers, “I am a mode of Brahman.” The Lord casts His gracious glance upon the soul. Filled with supreme joy born of the divine experience, the liberated being becomes eager for every form of service appropriate to the Lord in every place, at every time, and under every condition. The liberated being's eight natural qualities become manifest, and it enjoys Brahman without end.
+</details>
 
 </details>
 
@@ -259,6 +272,8 @@ title = "१० मुक्तः"
 जगद्-व्यापार-वर्जनस्य प्रतिपादनात् ।  
 तस्य नानात्वं सर्व-लोक-सञ्चरणं च सम्भवति ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>अण्णङ्गराचार्यः</summary>
   
@@ -285,10 +300,19 @@ title = "१० मुक्तः"
 'मम साधर्म्य - मागताः' ( गी० १४ ) इस गीता - वाक्य में भी भगवान् मुक्तजीवों की ब्रह्मसाम्या- पत्ति का प्रतिपादन करते हैं । इसके विषय में विशिष्टाद्वैती विद्वान् महर्षि बादरायण के सूत्रों का पर्यालोचन करते हुए कहते हैं कि शास्त्रों में जीव की जो ब्रह्मसाम्यापत्ति बतलायी गयी है, उसका अभिप्राय जीवों को ब्रह्म के सदृश भोगमात्र की समता के प्रतिपादन में है, न कि सभी प्रकार की समता में । महर्षि बादरायण का कहना है कि 'भोगमात्रसाम्यलिङ्गाच्च' अर्थात् जीव और ब्रह्म की भोगमात्र की समता मुक्तावस्था में होती है । इस अर्थ में प्रमाण है – 'सोऽश्नुते सर्वान् कामान् सह ब्रह्मणा विपश्चिता ।' अर्थात् मुक्तजीव सर्वज्ञ ब्रह्म के साथ सभी काम्यपदार्थों को प्राप्त कर लेता है । जिस प्रकार एक सेर लोहे और एक सेर सोने में भार की समानता होने पर भी उन दोनों के मूल्य में महान् अन्तर होता है, उसी प्रकार ब्रह्म और मुक्तजीव में भोग की समता होने पर भी दोनों में नियाम्य-नियामकत्व, जगद्व्यापाररहितत्व तथा जगद्व्यापार- सहितत्व आदि धर्मों को लेकर महान् अन्तर है । महर्षि बादरायण कहते हैं कि- ‘जगद्व्यापारवर्जं प्रकरणादसन्निहितत्वाच्च ।' अर्थात् मुक्त का लक्षण जगद्व्यापार- रहित होना है, क्योंकि यदि जगद्व्यापार रूप सम्पूर्ण जगत् की सृष्टि, स्थिति एवं प्रवृत्ति का नियमन मुक्त का लक्षण होता तो 'यतो वा इमानि भूतानि जायन्ते येन जातानि जीवन्ति, यत् प्रयन्ति, अभिसंविशन्ति तद्विजिज्ञासस्व तद्ब्रह्म' ( तै० उ० भृ० व० १ ) श्रुति को अपना विषय बनाकर प्रवृत्त होने वाले 'जन्माद्यस्य यतः' ( ब्र० सू० १।१।२ ) सूत्र में ब्रह्म का लक्षण नहीं कहा जाता । चूंकि इस सूत्र से ब्रह्म का लक्षण कहा गया है तथा यह 'यतो वा' श्रुति ब्रह्म के लक्षण के प्रकरण में पढी गयी है, अतएव जगद्व्यापार मुक्तजीव का लक्षण नहीं हो सकता है । अतएव जीव और ब्रह्म [[२१५]] में भोगमात्र की समता है, सभी प्रकार की नहीं । मुक्तजीव नाना हैं तथा उनका सभी लोकों में संचरण होता है ।
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+24. The scriptural teaching that the liberated soul attains equality with Brahman refers to equality in enjoyment, because scripture expressly excludes participation in the cosmic functions of creation, governance, and so forth. The liberated soul can assume many forms and can travel through all worlds.
+</details>
 
 <details><summary>मूलम्</summary>
 
 २४. मुक्तस्य ब्रह्मसाम्यापत्तिश्रुतिस्तु भोगसाम्यमाह - जगद्व्यापारवर्जनस्य प्रतिपादनात् । तस्य नानात्वं सर्वलोकसञ्चरणं च सम्भवति ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+24. Scriptural statements that the liberated soul attains equality with Brahman mean equality in blissful experience. The liberated soul does not become equal to the Lord in cosmic activities such as creation, since scripture expressly excludes such functions. A liberated soul may assume many forms and may move through all worlds.
 </details>
 
 <details><summary>वासुदेवः</summary>
@@ -306,6 +330,8 @@ title = "१० मुक्तः"
 इत्यत्र मोक्षम् इत्यस्य मोक्षत्वेन भासमानं सालोक्यं सारूप्यं च न प्रार्थये किंतु वस्तुतः मोक्ष-रूपं सायुज्यम् एवेच्छामीत्य् अर्थः। एतेन सालोक्यादि-भेदेन मोक्षे तारतम्यम् अस्तीत्य् अपास्तम्। सालोक्यादिषु क्वचिन् मुक्ति-शब्द-प्रयोगस् तु भाक्तः। मुक्ति-तारतम्यं वदद्भिस् तु मुक्तिर् एव शिक्षणीया। सर्व-कर्म-निवृत्तौ स्वतः-प्राप्त-ब्रह्मानुभवे तारतम्यायोगात् ॥
 </details>
 
+</details>
+
 ## सर्व-लोक-सञ्चरणत्वम् 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -319,6 +345,8 @@ title = "१० मुक्तः"
 अतो मुक्तो भगवत्-सङ्कल्पायत्त-स्वेच्छया  
 सर्वत्र सञ्चरति ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>अण्णङ्गराचार्यः</summary>
  
@@ -337,10 +365,21 @@ title = "१० मुक्तः"
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+25. One should not object that, since scripture teaches the liberated soul's non-return, it cannot travel in this world. What is denied is return caused by karma. Voluntary travel according to its own will is entirely possible. Thus, in dependence upon Bhagavān's resolve, the liberated soul moves everywhere according to its own desire.
+</details>
 
 <details><summary>मूलम्</summary>
 
 २५. ननु मुक्तस्य अनावृत्तित्वप्रतिपादनात् अस्मिन् लोके सञ्चारः कथमिति चेत् न; कर्मकर्तृत्वस्यैव निषेधात् स्वेच्छया सञ्चरणोपपत्तेः । अतो मुक्तोभगवत्सङ्कल्पायत्तस्वेच्छया सर्वत्र सञ्चरति ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+25. There is no difficulty in saying that a liberated soul may visit this world even though scripture declares that it does not “return.” What is denied is involuntary rebirth produced by karma. Voluntary movement according to its own will is not denied. Thus, always dependent upon Bhagavān's resolve, the liberated soul may travel anywhere according to its own desire.
+</details>
+
 </details>
 
 

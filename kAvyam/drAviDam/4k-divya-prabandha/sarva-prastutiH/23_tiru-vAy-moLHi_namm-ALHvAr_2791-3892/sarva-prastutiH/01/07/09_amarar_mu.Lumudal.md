@@ -44,4 +44,160 @@ surely he will not have the heart to leave me:
 
 सम्पूर्णवागि नित्यसूरिगळ ऎल्लक्कू कारणनागिरुव, आदियन्नु, अमररिगॆ अमृतवन्नु \(तन्दु\) कॊट्टवनन्नु, गोवळर मगुवन्नु, आशॆगॊण्ड नन्न आत्मवु परिपूर्णवागि कलकल्पट्टु इन्नू चॆन्नागि \(भद्रवागि\) आशॆपट्टु कूडिकॊण्डिदॆ. इन्नु अगलबल्लुदे?
 </details>
+
+<details><summary>आऱायिरप्पडि (तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ्)</summary>
+
+(अमरर्) अयर्वऱुम् अमरर्गळ् अधिपतियाय्, अर्थिकल्पकऩाय्, निरतिशयसौन्दर्यत्तै उडैयऩाऩ ऎम्बॆरुमाऩोडे पृथङ्निर्देशानर्हमाम् पडि संश्लेषिक्कैयाले, इऩि ऎऩ्ऩालुम् अवऩै विडमुडियादु ऎऩ्गिऱार्। ९।
+</details>
+
+<details><summary>ऒम्बदिनायिरप्पडि (नञ्जीयर्)</summary>
+
+**अमरर् मुऴुमुदल् आगिय आदियै\*  
+अमरर्क्कु अमुदीन्द आयर् कॊऴुन्दै\*  
+अमर वऴुम्बत् तुऴाविऎऩ् ऩावि\*  
+अमरत् तऴुविऱ्ऱु इऩि अगलुमो?**
+
+**अव--** ऒऩ्बदाम् पाट्टिल् – ताम् अवऩोडु कलन्द कलवियिऩ् मिगुदियाल् विश्लेष सम्भावनैयिल्लै ऎऩ्गिऱार्।
+
+**व्या--** (अमरर् ऎऩ्ऱु तॊडङ्गि) अयर्वऱुम् अमरर्गळुक्कु ऎल्लाम् ताऩे कारणमायिरुप्पाऩाय्, इज्जगत्तुक्कुम् कारणमाय्, क्षुद्रमाऩ प्रयोजनङ्गळै वेण्डिऩ ब्रह्कादिकळुक्कुम् अवर्गळ् अपेक्षिदङ्गळै कॊडुप्पदु सॆय्दु, इडैच्चादियिल् वन्दु, अवर्गळ् उळरागत् ताऩुम् उळऩाऩवऩै। (अमर ऎऩ्ऱु तॊडङ्गि) मिगवुम् नॆरुङ्गक् कलसि, ऎऩ् आत्मा ऒरुवरालुम् पिरिक्क वॊण्णाद पडि संश्लेषित्तदु।
+</details>
+
+<details><summary>पऩ्ऩीरायिरप्पडि (वादिकेसरि-जीयर्)</summary>
+
+** प –** अनन्तरम्, सर्वप्रकारत्तालुम् अवऩै संश्लेषित्त ऎऩ् आत्मा इऩि अगल प्रसङ्गमुण्डो? ऎऩ्गिऱार्।
+
+ अमरर् – नित्यसूरिगळुडैय, मुऴु – स्वरूपस्त्तिदि प्रवृत्तिगळॆल्लावऱ्ऱुक्कुम्, मुदलागिय – हेतुवाय्क्कॊण्डु, आदियै – प्रधानऩाऩवऩाय्, अमरर्क्कु – अमरर्क्कु, अमुदु – (अवर् आसैप्पट्ट) अम्रुदत्तै, ईन्द – कॊडुत्तवऩाय्, आयर् – (तऩ्ऩोडु उऱवुडैयराऩ) आयर्गळुक्कु, कॊऴुन्दै – तलैवऩाऩवऩै, ऎऩ् आवि – ऎऩ् आत्मावाऩदु, अमर – (अनन्यार्हमाऩ) पॊरुत्तम् पिऱक्कुम्बडियागवुम्, अऴुम्ब – (स्वातन्त्र्यादिगळाऩ इडैत्तुरुम्बु अऱुम्बडि) कलप्पुप् पिऱक्कवुम्, तुऴावि – (स्वरूपादिसमस्तविषयत्तिलुम्बुक्कु) सञ्जरित्तु, अमर – इप्पडिप्रुदक्स्तित्यादिगळिल्लादबडि, तऴुविऱ्ऱु – उगन्दुगलन्ददु; इऩि अगलुमो – इऩि अगल प्रसङ्गमुण्डो? अऴुम्बुदल् – सॆऱियक्कलत्तल्।
+</details>
+
+<details><summary>ईडु (३६०००-पडि)</summary>
+
+<details><summary>ईडु (मणिप्रवाळम्)</summary>
+
+**ईडु** – ऒऩ्बदाम् पाट्टु। “ताऩुम् किल्लाऩ्” (१।७।८) ऎऩ्गिऱ प्रसङ्गन्ताऩ् ऎऩ्? एकद्रव्यम् ऎऩ्ऩलाम्बडियाऩ इत्तै ऎङ्ङऩे पिरिक्कुम्बडि? ऎऩ्गिऱार्।
+
+ (अमरर् मुऴु मुदलागिय) नित्यसूरिगळुडैय स्वरूपस्थित्यादिकळ् तऩ्ऩधीनमाम्पटि इरुक्किऱवऩै। (आदियै) इदु तॊडङ्गि लीलाविभूति विषयमायिरुक्किऱदु। तऩ्बक्कल् भावबन्धम् सत्ताप्रयुक्तमऩ्ऱिक्के यिरुक्किऱवर्गळुक्कुम् तऩ्ऩै वऴिबडुगैक्कु उऱुब्भागक् करणकळेबरङ्कळैक् कॊडुक्कुमवऩै। (अमरर्क्कु अमुदु ईन्द) अवऩ् कॊडुत्त करणङ्गळैक् कॊण्डु, “ऎङ्गळुक्कु नी वेण्डा, उप्पुच्चाऱु अमैयुम्” ऎऩ्बार्क्कुक् कडलैक् कडैन्दु अम्रुदत्तैक् कॊडुक्कुमवऩै। (आयर् कॊऴुन्दै) “अव्वम्रुदम् वेण्डा, नी अमैयुम्” ऎऩ्बार्क्काग वन्दु अवतरित्तुत् तऩ्ऩैक् कॊडुक्कुमवऩै।
+
+ (अमर इत्यादि) इप्पडि उभयविभूतियुक्तऩायिरुक्किऱवऩैक् किट्टिच् चॆऱिन्दु ऎङ्गुम् पुक्कु अनुभवित्तु, ऎऩ्ऩुडैय आत्मावाऩदु एकद्रव्यम् ऎऩ्ऩलाम्बडि कलन्ददु। (इऩि अगलुमो) इरण्डु वस्तुवागिलऩ्ऱो पिरिक्कलावदु; प्रकारप्रकारिगळुक्कु एकत्वबुद्धिपिऱन्दाल् पिरिक्कप्पोमो? जादि गुणङ्कळोपाति त्रव्यमाऩदुक्कुम् नित्यतदाश्रयत्वम् उण्डागिल् पिरिक्कप्पोमो?
+</details>
+
+<details><summary>ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+
+<details><summary>अवतारिका - ९</summary>
+
+"स्वयम् अपि न शक्नुयाद्" इति कः प्रसङ्गः ? "एकद्रव्यम्" इति[^7_9_1] व्यपदेशार्हम् इदं कथं विश्लेष-योग्यम् इत्य् आह ।
+
+[^7_9_1]: आत्मद्रव्यम् ।
+
+</details>
+
+<details><summary>मूलम् - ९</summary>
+
+अमराणां सर्व-कारणम् आदिम्, अमराणाम् अमृतं दत्तवन्तं गोप-किसलयम् ।  
+सम्यक् पूर्त्या ऽवगाह्य मदात्मा, सम्यग् आलिङ्गितवान् इतः परं त्यजेत् किम् ॥ ९ ॥
+
+</details>
+
+<details><summary>टीका - ९</summary>
+
+सर्व-कारणम् — स्वाधीनं नित्यसूरीणां स्वरूप-स्थित्यादिकं यस्य तम् ।
+
+आदिम् — इतः परं लीला-विभूति-विषयः । स्वविषये सत्ता-प्रयुक्त-भाव-बन्ध-शून्यानाम् अपि स्वम् आश्रयितुम् उपयुक्तानि करण-कलेबराणि ददतम् ।
+
+अमराणाम् अमृतं दत्तवन्तम् — तद्-दत्तानि करणानि प्राप्य, "अस्माकं त्वं नापेक्षितः, लवणसारो ऽलम्" इति वदतां समुद्रं मथित्वा ऽमृतं दत्तवन्तम् ।
+
+गोप-किसलयम् — "तद्-अमृतं नापेक्षितं त्वम् एव अलम्" इति वदताम् अवतीर्य स्वात्मानं दत्तवन्तम् ।
+
+सम्यग् इत्यादि — एवम् उभय-विभूति-युक्तं प्राप्य निबिडतया सर्वं प्रविश्यानुभूय, मदीय आत्मैकं द्रव्यम् इति व्यपदेशार्हो मिलित्वा स्थितः ।
+
+[[P167]] 
+
+
+इतः परं त्यजेत् किम् — वस्तु-द्वयं चेद् वियुज्येत, प्रकार-प्रकारिणोर् एक-बुद्ध्य्-उत्पत्तौ कथं वियुज्येत ? जाति-गुणयोर् इव द्रव्यस्यापि [^7_9_2] नित्य-तद्-आश्रयता-सत्त्वे ऽपि वियुज्येत किम् ॥ ९ ॥
+
+[^7_9_2]: प्रभा-प्रभावतोरिव ।
+
+
+</details>
+
+<details><summary>हिन्दी - ९</summary>
+
+भावार्थ — वस्तुतः मेरी आत्मा का भगवान् से विछोह होने का प्रसङ्ग भी नहीं उठता; कारण 'दोनों एक ही वस्तु हैं' इस व्यवहार के योग्य अत्यन्त मिले हुए तत्त्व को कौन अलग कर सकता है ? इस अभिप्राय को, प्रस्तुत गाथा से व्यक्त कर रहे हैं ।
+
++ नित्यमुक्तों के स्वरूप स्थिति और प्रवृत्तियों के नियामक, संसारिचेतनों को देह, इन्द्रियादि प्रदान करने वाले, इन्द्रादि देवों को अमृत पिलाने वाले, गोपबालक, उभयविभूतिनाथ भगवान् का सम्यक अनुभव कर, मेरी आत्मा उनके साथ इस प्रकार समा गयी हैं कि अब इसे कोई प्रथक नहीं कर सकता ॥ ९ ॥
+
+</details>
+</details>
+
+<details><summary>ईडु (Rangaswami en)</summary>
+
+**1.7:9. The Lord Śrīman Nārāyaṇa and Nammāḻvār became a single subject**
+
+**Transliteration**
+
+> “Amarar muḻumutal ākiya ātiyai  
+> amararkku amutuīnta āyar koḻuntai  
+> amara aḻumpat tuḻāvieṉ āvi  
+> amarat taḻuviṟṟu iṉiaka lummō?”.
+
+**Verbal Translation**
+
+Amarar: the nityasūris; muḻu: to depend upon for their sustenance; mutal ākiya: have it as the primate; ātiyai: the chief from time immemorial; amararkku: to the Devas; amutu: the ambrosia; īnta: gave; āyar: the cow-herd clan; koḻuntai: the chief; amara: to become fit; aḻumpa: to blend into; tuḻāvi: after analyzing the many aspects; eṉ: my; āvi: the ātma; amara: without separation; taḻuviṟṟu: being embraced; iṉi akalummō?: then, does there any question of separation?
+
+**Translation**
+
+> ‘The primate, on whom, the nityasūris depend upon for their sustenance. He, the chief of the cow-herd clan, gave ambrosia to the Devas. My ātma, after analyzing the many aspects, has embraced and became fit to blend into Him without separation. Then, is there any question of separation?’.
+
+**1.7:9.1. Introduction: The Lord Śrīman Nārāyaṇa couldn’t leave Nammāḻvār**
+
+Nammāḻvār personally questions, ‘is there any reason to declare that, even the Lord is able to leave me?’. To it, he himself answers it in question form, ‘when I and the Lord become as one subject, how it is possible to separate?’[^1_7_60].
+
+[^1_7_60]: By thinking of the Āḻvār’s word, ‘then, is there any question of separation?’, the Commentator places his introduction to this stanza.
+
+**1.7:9.2. Commentary**
+
+**1.7:9.2.1. The Lord Kṛṣṇa gave Himself to the cow-herd community**
+
+‘The primate, on whom, the nityasūris depend upon for their sustenance’. The Lord is the controller of [[svarupa|svarūpa]], [[stiti|sthiti]], [[ect.|etc.]], of the nityasūris. [[P117]] ‘The primate’. The Lord gives the indriyas and śarīras even to the individual, who does not know the truth that, they are not separated from Him[^1_7_61]. Here, through the phrase ‘the primate’, the discussion starts with the nature of the līlāvibhūti. ‘Gave ambrosia to the Devas’. After getting the divinized indriyas and śarīras, the Devas asked not the grace of the Lord but, to get the salt water, i. e., ambrosia only. As in response, to them also, He churned the ocean and gave the same. ‘He, the chief of the cow-herd clan’. He took Kṛṣṇāvatāra in the cow-herd community and gave Himself to them, who does not need the above mentioned ambrosia but, Himself only.
+
+[^1_7_61]: The Āḻvār states, ‘the primate, on whom, the nityasūris depend upon for their sustenance’. Then he indicates, ‘through the phrase, ‘the primate’, the discussion starts with the nature of the līlāvibhūti’. If so, what is the reason for this expression? For it, starting from, ‘the Lord gives the indriyas and śarīras even to the individuals, who does not know the truth that, they are not separated from Him’, the Commentator gives the answer. That is, though as the nityasūris, the worldly people are having the relationship with the Lord. Though as such, they are not aware of the same. So, the Lord makes them to have the capability to relate themselves with Him. To explicit the fact only, the Āḻvār praises the Lord as, ‘The primate’. In the expression, ‘on whom’ refers to the Īśvara ‘master’, who is the Lord Śrīman Nārāyaṇa.
+
+**1.7:9.2.2. If two objects possess the [[nityatadāśarayatva|nityatadāśrayatva]], there is no separation**
+
+‘My ātma, after analyzing many aspects, has embraced and became fit to blend into Him without separation’. The Āḻvār rejoices, ‘my self mingled as a single entity with the Lord and by all the means and ways, it enjoyed the Lord Śrīman Nārāyaṇa, who is the chief of the two worlds[^1_7_62]. ‘Then, is there any question of separation?’. If there are two objects, there is the possibility to separate, but, since the Lord and the Āḻvār become one entity, there is no possibility to separate. ‘If so, does the Āḻvār points out the mingling of inner natures of the Lord and himself?’. To it, the Āḻvār responds, ‘if the knowledge arises as, ‘prakāras and prakāri are one’, then, there is no possibility at all to separate them’. In this place, if asked, ‘if there is matter and its quality, there is no possibility to separate, then, does it applicable to note that, the ātma and śarīra are inseparable?’. It is answered, ‘just like subject and its attributes, if an object possesses the nityatadāśrayatva quality[^1_7_63], then, there is no possibility of separation’. In this place, it should be known that, since the ātma is spiritual and śarīra is material, there is the possibility to separate with each other.
+
+[^1_7_62]: ‘(The) chief of the two worlds’. In the stanza, the statement, ‘the primate, on whom, the nityasūris depend upon for their sustenance’ points out the nityavibhūti. At the same time starting from the phrase, ‘the primate’ and the entire stanza refers to the [[līlavibhūti|līlāvibhūti]]. So, by combining the both expressions, the Āḻvār specifies as, ‘the Lord Śrīman Nārāyaṇa is the chief of the two worlds’.
+
+[^1_7_63]: ‘If two object possesses the nityatadāśrayatva quality’ means, ‘if the knowledge of the nityatadāśrayatva is flourishing out from the buddhi. Nityatadāśrayatva - one quality eternally associated with the other quality. Example, though lamp and its flame are two objects, but, both are inseparable.
+</details>
+</details>
+
+<details><summary>कुम्भकोणाण्डवऩ्</summary>
+
+९-अमरर् मुऴु मुदलागिय आदियै-एऩ् पिरिक्कमुडियादु ऎऩ्ऱाल् ऒरे त्रव्यम् ऎऩ्ऱु सॊल्लुम्बडि कलन्द पिऩ्बु ऎप्पडिप् पिरिप्पदु ऎऩ्गिऱार्। “अमरर् मुऴु मुदलागिय'' नित्य सूरिगळुडैय स्वरूबम् स्तिदि प्रव्रुत्ति ऎल्लावऱ्ऱिऱ्कुम् कारण माऩवऩै, ऎल्लाम् तऩ्ऩ तीऩमाय् इरुप्पवऩै, 'आदियै लीला विबूदियिलुळ्ळार्क्कुम् करणगळेबरङ्गळैक् कॊडुक्कुमवऩै' ''अमरर्क्कु अमुदीन्द' इन्दिरऩ् मुदलिय तेवर्गळुक्कु अम्रुदम् कॊडुत्तवऩै। “आयर् कॊऴुन्दै” इडैयर्गळुक्कुत् तलैवऩाऩ अवऩै। आग उबय विबूदि नादऩै। ऎऩ् आत्मा अमर, नाऩ् वेऱॊरु वरुक्कु उरियऩ् ऎऩ्गिऱ प्रमम् पोम्बडि वळुम्ब, नॆरुक्कमाग (स्वादन्द्र्य प्रमङ्गळागिऱ तण्णीर् तुऱुम्बु अऱुम्बडि)। “तुऴावि” अवऩुडैय कुणादिगळ् ऎल्लावऱ्ऱैयुम् अऩुबवित्तु। तऴुविऱ्ऱु-तऩि वस्तु ऎऩ्ऱु सॊल्ल मुडियादबडि कलन्ददु (सम्च्लेषित्तदु) इऩि यॆऩ्ऩालुम् अवऩै विड मुडियादु।
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः</summary>
+
+ऎऩ्ऩै नॆगिऴ्क्किलुमॆऩ्ऱदाले नॆगिऴ्वदु उण्डॆऩ निऩैक्कवेण्डा। अवऩ् ऎऩ्ऩैयुम् नॆगिऴ्क्क किल्लाऩ्। पिऩ्ऩैबणैत्तोळै अवऩ् तऴुविऩाल् अवऩिडमिरुन्दु अदु विलक्कुण्णाददु पोल् ऎऩ् आवि अवऩै अमरत् तऴुवियुळ्ळदागैयाले अवऩ् मीट्चि पॆऱ वऴियिल्लै। 'रामसुक्रीवयोरैक्यम्' ऎऩ्ऱाऱ् पोले ऎऩ् आविक्कुम् सेर्क्कै तिडमायिऱ्ऱु। आगवे ऎऩ् आवियुम् अवऩै विडमाट्टादॆऩ्गिऱार् -  
+९। अमरर्मुऴुमुदलागिय आदियै  
+अमरर्क्कमुदीन्द आयर्गॊऴुन्दै  
+अमर अऴु(ळु)म्बत् तुऴावि यॆऩ् आवि  
+अमरत् तऴुविऱ्ऱु इऩि यगलुमो? (७५)  
+ऎऩ् आवि - ऎऩदु आत्मावाऩदु  
+अमर मुऴु मुदल् आगिय - नित्य सूरिगळुक्कु ऎल्ला अंसङ्गळिलुम् कारणमाऩवऩाय्  
+आदियै - नमक्कुम् कारणमायिरुप्पवऩुम्  
+अमरर्क्कु - वॆगुगालम् अऴियामैयै विरुम्बियवर्क्कु  
+अमुदु ईन्द - कडऱ्साऱ्ऱैयुम् अळित्तवऩाय्  
+आयर् कॊऴुन्दै - कोबरॆल्लोरुक्कुम् पोक्यऩुमाऩवऩै  
+अमर - नाऩॆऩ्ऱ सॊल् अवऩिल् अमरुम्बडियुम्  
+अऴुम्ब - नाऩॆऩ्ऱ पुत्ति अवऩैयुम् कूट्टिक्कॊळ्ळुम्बडियुम्  
+तुऴावि - अवऩोडु नॆरुङ्गि  
+अवऩुम् तऩ्ऩिडम् अमर्न्दिरुक्कुम्बडि  
+तऴुविऱ्ऱु - अणैत्तुक् कॊण्डदु।  
+इऩि - इप्पडियाऩ पिऱगु  
+अगलुमो? - ऎऩ् आवियुम् अगलादु; अवऩुम् अगलाऩ्।  
+नित्य सूरिगळुडैय स्वरूब स्त्तिदि प्रव्रुत्तिगळ् ऎल्लावऱ्ऱिऱ्कुम् कारणमागि अव्विबूदियिऩ् अऩुबवमुळ्ळवऩे इव्विबूदियिल् उळ्ळारैयुम् अवर्गळैप् पोलाक्क आसैप्पट्टु जगत्स्रुष्ट्यादि कारणमागि, इन्द प्राक्रुद जीवर्गळिल्, तऩ्ऩैये पऱ्ऱुगिऩ्ऱवरैये अऩुक्रहिप्पदु, मऱ्ऱवरुक्किल्लै ऎऩ्ऱु सिलर् निऩैत्तुविडादबडि वेऱु पलऩुक्कागत् तऩ्ऩैप् पऱ्ऱुवाराऩ तेवर्गळ् पोऩ्ऱार्क्कुम् अमुदुबोऩ्ऱ अऱ्प पलऩ्गळै अळित्तुम्, मऩिसरिलुम् मिग नीसराऩ इडैयरुम् तऩ्ऩै परमबोक्यमाग निऩैक्कुम्बडि अवर्गळ् इडैयिले तोऩ्ऱियुम् परत्वसौलप्यादिगळुक्कु मुक्किय इडमाऩवऩै ऎऩ् आत्मा परिबूरणमागक् कलन्दुविट्टदु - अवऩे तऩक्कु आत्मा, अवऩुक्कुत् ताऩ् सेषऩे ऎऩ्ऱु तॆळिन्दुविट्टदु। अवऩुम्, ‘स महात्मा सूदुर्लभः’ 'स महात्मा सुदुर्लब:' ऎऩ्ऱु नॆरुङ्गियरुळिऩाऩ्। आगैयाल् नाऩुमगलेऩ्; अवऩुम् अगला ऩॆऩ्ऱबडि।  
+अमर अळुम्ब ऎऩ्बदऱ्कु 'प्रुदङ्निर्देसानर्हमाम्बडि' ऎऩ आगरवुरै पिरित्तुच् चॊल्लत्तगादबडि ऎऩ्ऱदु अदऩ् पॊरुळ्। मिगवुम् नॆरुङ्ग ऎऩ्ऱऩर् नञ्जीयर्। एगत्रव्य मॆऩ्ऩलाम्बडि ऎऩ्ऱऩर् पिऩ्ऩुळ्ळार्। अमर -अनन्यार्हत्वम् सित्तिक्कुम्बडि। अऴुम्ब -स्वादन्द्र्यम् पडादबडि कलक्क ऎऩ्ऱऩर् उरैगारर्। इदै आदरित्तदु साक्षात्स्वामियुरै। अमर अळुम्ब। परमप्राप्यऩाम्बडि ऎऩ्ऱऩर् मऱ्ऱोर्। पदवुरैप् पडियुमाम्। अमर। अवऩे उबायमॆऩ्ऩुम्बडि। अळुम्ब अवऩे प्राप्यमॆऩ्ऩुम्बडि ऎऩ्ऩलुमाम्। अमर - नाऩ् ऎऩ्ऱ सॊल्लुम् पुत्तियुम् अवऩिडम् अमरुम्बडि; अळुम्ब अवऩे उबायोबेयमाम्बडि ऎऩ्ऩलुमाम्। अमरत् तऴुविऱ्ऱु ऎऩ्बदऱ्कुम् उबायोबेयमागप् पऱ्ऱिऱ्ऱु ऎऩप् पॊरुळाम्। अळुम्ब ऎऩ्ऱ सॊल् अबूर्वमाऩदु पोलुम्। (९)  
+==
+</details>
 </details>

@@ -11,6 +11,8 @@ title = "०४ अन्तर्-आदित्य-दहर-विद्य�
 ( 'हरस् स्मरहरो भर्ग' इत्य्-अकारान्त एव रुद्र-परः ) ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>अण्णङ्गराचार्यः</summary>
 
 गायत्रीप्रतिपाद्यान्तरादित्यविद्याया भर्गशब्दश्रवणाद्रुद्रपरत्वशङ्का प्रसक्ता प्रतिषेधति **नन्वि**त्यादिना । अकारान्त एव भर्गशब्दो रुद्रवाची । 'हरस्स्मरहरो भर्ग' इति कोशात् । मन्त्रे तु तकारान्तो भर्गश्शब्दोऽस्ति । स च तेजोवाची । निरतिशयतेजस्त्वं च मुक्तोपसृप्यस्य परज्योतिषो दिव्यमूर्तेरप्राकृतपरमव्योमनिलयनस्य 'दिव्यो देव एको नारायणः' (सुबालो) इति श्रुतिप्रसिद्धस्य श्रीमतो नारायणस्यैव सङ्गच्छते । 
@@ -26,9 +28,21 @@ title = "०४ अन्तर्-आदित्य-दहर-विद्य�
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+8. Nor should one suspect that the Antarāditya-vidyā concerns Rudra. Its reference to Viṣṇu is established by many authoritative sources, and this is also supported by the grammatical form of the word *bharga* used there. **[Editorial reconstruction: the grammatical detail is obscure in the OCR; the doctrinal claim is clear.]** 9. Nor should one infer that the Dahara-vidyā concerns Rudra merely because Rudra is described as an indwelling ruler within Nārāyaṇa...
+</details>
+
 <details><summary>मूलम्</summary>
 
 ८. ननु ( न तु )  अन्तरादित्यविद्या रुद्रपरेति शङ्का (नु ) न कर्तव्या - तस्या विष्णुपरत्वस्यैव बहु-प्रमाणेषु सिद्धत्वात् । भर्गश्शब्दस्य सकारान्तत्वप्रतिपादनाच्च ( 'हरस्स्मरहरोभर्ग' इत्यकारान्त एव रुद्रपरः ) ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+8. The suspicion that the Antarāditya-vidyā concerns Rudra is also unfounded. Numerous authoritative passages establish that its object is Viṣṇu. The grammatical form of the word *bharga* in the passage is also cited in support of this conclusion.
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -48,12 +62,13 @@ title = "०४ अन्तर्-आदित्य-दहर-विद्य�
 **नारायण एव** ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>अण्णङ्गराचार्यः</summary>
 
 नन्वेवमपि 'शम्भुराकाशमध्ये ध्येयः' (अ० शि०) इति श्रवणात् नारायणस्य च दहराकाशरूपत्वादत्तदन्तर्वर्ती शम्भुरेव ध्येय  इत्यायात[[??]], दहरविद्याया तस्मिन् यदन्तस्तदुपासितव्यमिति वचनादित्याशङ्कामनूद्य निरस्यति **'तर्हि'** इत्यादिना । दहरविद्याया 'किं तदन्तर्वर्तते यदन्वेष्टव्यमिति स्वयमेव विजिज्ञास्य 'तस्मिन् कामाः समाहिताः' इति काम्यमानानां कल्याणगुणानामेव तदन्तर्वर्तित्वं वर्णितम् । ते च कामा अपहतपाप्मत्वादयः सत्यसङ्कल्पत्वान्ता 'एष आत्माऽपहतपाप्मा XXX सत्यसङ्कल्पः' इत्युत्तरवाक्येनाभिहिताः । ततश्च दहराकाशस्य हार्दस्य परमपुरुषस्य तदन्तर्वर्तिगुणजातस्येव च दहरविद्यायामुपास्यत्वात् न रुद्रस्यात्र गन्धोऽपि विद्यत इत्याशयः । एवं तर्हि अथर्वशिखादिवाक्यानां का गतिरित्यत्राह 'एवं सर्वविद्यास्वप्यूह्यम्' इति । सर्वैश्वर्यसम्पन्नः शम्भुराकाशमध्ये ध्येय इति वाक्ये हृदयसुषिराकाशवर्ती विश्वकल्याणकारी 'विश्वशम्भुवम्' 'शाश्वतं शिवमच्युतम्' (तै० ना०) इति श्रुतं 'स्वयम्भूश्शम्भुरादित्यः, रुद्रो बहुशिरा' इति नामसहस्रे गीतं श्रीमान्नारायण एव शम्भुशब्देनानूद्य मुमुक्षुध्येयत्वेनोच्यते इति समन्वयः कृतः । यत्र यत्रोपासनाप्रकरणे शिवेन्द्रादिजीवलिङ्गानां सद्भावः, तत्र तत्र शिवेन्द्रादिशरीरकपरमात्मोपासनं विवक्षितम् । सर्वव्याख्यानाधिकरणश्रुतप्रकाशिकादिषु द्रष्टव्यो विस्तरः । तद्विशिष्टः - प्रकृतिपुरुषविशिष्टः । वैशिष्ट्यं च शरीरात्मभावतः । अत्रायं तत्त्वसारीयश्लोकस्समुदाहर्तव्यः - कस्त्वं तत्त्वविदस्मि वस्तुपरमं किंतर्हि विष्णुः कथं तत्त्वेदम्परं तैत्तिरीयकमु[[??]]त्रय्यन्तसन्दर्शनात् । अन्यैस्तर्हि गिरिः कथं गुणवशादत्राह रुद्रः कथं तद्दृष्ट्या कथमुद्भवत्यवतरत्यन्यत् कथं नीयताम् ॥ इति ॥
 मतान्तरस्थैः – शाङ्करमतनिष्ठैः । तात्पर्यं -- वेदान्तानां तात्पर्यवर्णनम् । तस्य — नारायणस्य । इति शब्दार्थः ॥
 </details>
-
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
@@ -82,8 +97,19 @@ title = "०४ अन्तर्-आदित्य-दहर-विद्य�
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+The Dahara-vidyā does not therefore become Rudra-centered. What is prescribed there for meditation is the collection of auspicious qualities belonging to Nārāyaṇa who dwells within. The same mode of interpretation is to be applied to all the other *vidyās*. Hence Nārāyaṇa alone is the Supreme Brahman, endowed with all auspicious qualities, distinct from *prakṛti* and the individual selves while being qualified by them, and He alone is the cause of the universe.
+</details>
 
 <details><summary>मूलम्</summary>
 
 ९. तर्हि दहरविद्यायाम् आकाशशब्दवाच्यनारायणान्तर्यामितया रुद्रस्य प्रतिपाद-नात् दहरविद्या रुद्रपरा इति न शङ्कनीयम् । नारायणान्तर्वर्तिगुणजातस्यैव उपास्यत्वेन तत्राभिधानात् । एवं सर्वविद्यास्वप्यूह्यम् । अतः समस्तकल्याण-गुणात्मकम् प्रकृतिपुरुषाभ्याम् भिन्नं ताभ्यां विशिष्टम् परम् ब्रह्म जगत्कारणं नारायण एव ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+9. Likewise, the Dahara-vidyā should not be regarded as a meditation on Rudra merely because Rudra is spoken of in relation to the indwelling Nārāyaṇa. The Dahara-vidyā does not become a meditation on Rudra on account of such language. The qualities prescribed for meditation there are the auspicious qualities of Nārāyaṇa. The same interpretive principle applies to all the other *vidyās*. Therefore Śrīman Nārāyaṇa alone is the Supreme Brahman: He possesses all auspicious qualities, is distinct from *prakṛti* and the individual selves, is nevertheless qualified by them, and is the cause of the universe.
+</details>
+
 </details>

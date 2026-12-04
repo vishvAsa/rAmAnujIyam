@@ -61,4 +61,180 @@ and he is always near me:
 
 आळ्वाररु हेळुत्तारॆ- मूरुलोकगळ नायकनू, श्री, भू, नीळा \(नप्प्न्नैदेवि\) देवियर पतियू, आश्चर्याद्भुतकारियाद श्रीकृष्णनागि अवतरिसिदवनू, ब्रह्माण्डवन्ने कबळिसि आलदॆलॆय मेलॆ पाल्गडलल्लि बहुकाल पवडिसिरुववनू, आद नम्म स्वामियु नन्न नडुविनल्लि \(ऎळॆय मगुवागि\) बन्दु सेरिद्दानल्ल\! नानॆष्टु भाग्यवन्त\! स्वामिय कृपॆनन्न मेलॆ ऎष्टु अपारवागिदॆ\!
 </details>
+
+<details><summary>आऱायिरप्पडि (तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ्)</summary>
+
+(उडऩमर्) इऩि मेल् अवऩ् कलन्दरुळिऩ क्रमत्तैच् चॊल्लुगिऱार्। पॆरिय पिराट्टियारुम् श्रीभूमिप्पिराट्टियारुम् नप्पिऩ्ऩैप् पिराट्टियुम् अवऩुक्कु दिव्यमहिषिकळ्। पृथिव्यन्तरिक्षादिसर्वलोकङ्गळुम् अवऩुक्कु लीलोपकरणम्। इन्द लोकङ्गळिऩुडैय सृष्टिस्थितिसंहारादिकळ् अवऩुक्कु लीलै। इऩ्ऩुम् अपर्यन्तमाय् आश्चर्यमाऩ कल्याणगुणङ्गळै उडैयऩायिरुन्द कण्णऩ् यशोदैप्पिराट्टि ऒक्कलैयिले इरुन्दरुळुमाप् पोले, ऎऩ्ऩुडैय ऒक्कलैयिले एऱियरुळिऩाऩ् ऎऩ्गिऱार्। ४।
+</details>
+
+<details><summary>ऒम्बदिनायिरप्पडि (नञ्जीयर्)</summary>
+
+**उडऩमर् कादल् मगळिर् तिरुमगळ् मण्मगळ् आयर्  
+मडमगळ्\*ऎऩ्ऱिवर् मूवर् आळुम् उलगमुम् मूऩ्ऱे\*  
+उडऩवै ऒक्क विऴुङ्गि आलिलैच् चेर्न्दवऩ् ऎम्माऩ्\*  
+कडल्मलि मायप् पॆरुमाऩ् कण्णऩ्ऎऩ् ऒक्कलै याऩे**
+
+**अव--** नालाम् पाट्टिल् – सर्वेश्वरऩाय्, अत्याश्चर्यभूत ऩाय्, ऎऩक्कु स्वामियाऩ कृष्णऩ् ऎऩ् ऒक्कलैयिले वन्दिरुन् दाऩ् ऎऩ्ऱु प्रीदरागिऱार्।
+
+**व्या--** (उडऩ् अमर् कादल् मगळिर्) अवऩोडु निरन्तर संश्ले षादि रसत्तैयुडैय पिराट्टिमार्। (आळुम् उलगमुम् मूऩ्ऱे) कीऴुम् मेलुम् नडुवुमुळ्ळ लोकङ्गळादल्, त्रिविध सचेतनरादल्। (उडऩ् अवै ऒक्क विऴुङ्गि आलिलैच् चेर्न्दवऩ्) तऩ् व्भूतियिल् प्रळयापद्गत माऩवऱ्ऱैत् तरम् पारादे ऒरुगाले विऴुङ्गि आलिलैयिले कण्वळ र्न्दरुळिऩवऩ्। (कडल् मलि मायप्पॆरुमाऩ्) कडलिल् मिक्किरुन्दुळ्ळ आश्चर्यङ्गळैयुडैय सर्वेश्वरऩ्।
+</details>
+
+<details><summary>पऩ्ऩीरायिरप्पडि (वादिकेसरि-जीयर्)</summary>
+
+** प** – अनन्तरम्, पूर्णऩाय् सर्वरक्षकऩाऩवऩ् ऎऩ्मरुङ्गिले इरानिऩ्ऱा ऩॆऩ्गिऱार्।
+
+ उडऩ् – कूडियिरुन्दु, अमर् – तरिक्कुम्बडियाऩ, कादल् – कादलैयुडैय, मगळिर् – पिराट्टिमार्, तिरुमगळ् – (अदिशयिदसम्बत्रूपैयाऩ) लक्ष्मि, मण्मगळ् – (क्षमादत्त्वमाऩ) पूमि, आयर्मडमगळ् – (अनुरूपमाऩ) आबिजात्यन्दऩ्ऩैयुम्, आत्म कुणत्तैयुमुडैय नप्पिऩ्ऩै, ऎऩ्ऱु – ऎऩ्ऱु प्रधानदया प्रसिद्धैगळाऩ, इवर् – इवर्गळ्, मूवर् – मूवर्; आळुम् – रक्षणीयमाऩ, उलगमुम् – जगत्तुम्, मूऩ्ऱे – (स्वर्गलोक पर्यन्तमाऩ कृतगलोकमुम्, जनस्तपस्सत्यरूपमाऩ अकृतगलोकमुम्, महर्लोकमागिऱ कृतगाकृतगलोकमुमागिऱ) मूऩ्ऱायिरुक्कुम्; (पिरळयगालत्तिले), अवै – अवऱ्ऱै, उडऩ् – तारदम्यविबागरहितमाग, ऒक्क – एकोत्योगत्तिले, विऴुङ्गि – विऴुङ्गि, आलिलै – आलिलैयिले, सेर्न्दवऩ् – कण्वळर्न्दु, ऎम्माऩ् – (इव्वबदानत्ताले) ऎऩ्ऩै अडिमैगॊण्ड स्वामियाय्, कडल् – क्षीरार्णवत्तिले, मलि – कण्वळरुम् अबिवृत्तियैयुडैयऩाय्, मायम् – आश्चर्यगुणसेष्टिदङ्गळाले, पॆरुमाऩ् – अनवदिगस्वबावऩाऩ, कण्णऩ् – कृष्णऩाऩवऩ्, ऎऩ् ऒक्कलैयाऩ् – (यशोदैबक्कल् पोले) ऎऩ् ऒक्कलैयिले याऩाऩ्। ‘कडलिऩ् मिगुत्त मायम्’ ऎऩ्ऱुमाम्।
+</details>
+
+<details><summary>ईडु (३६०००-पडि)</summary>
+
+<details><summary>ईडु (मणिप्रवाळम्)</summary>
+
+**ईडु** – नालाम् पाट्टु। मेऩ्मै अदु; अगटितघटना सामर्द्यम् अदु; इप्पडि इरुक्किऱवऩ्, यसोदैप् पिराट्टि मरुङ्गिले इरुक्कुमाबोले ऎऩ् मरुङ्गिले वन्दिरुक्कै तऩक्कुप् पॆऱाप्पेऱाग निऩैत्तिरानिऩ्ऱाऩ् ऎऩ्गिऱार्।
+
+ (उडऩमर् कादल् मगळिर्) उडऩे अमरवेण्डुम्बडियाऩ कादलैयुडैय पिराट्टिमार्; “अगलगिल्लेऩ् इऱैयुम्” (६-१०-१०) ऎऩ्ऱायिऱ्ऱु इवर्गळिरुप्पदु। अवर्गळ् आरॆऩ्ऩिल्, – (तिरुमगळ्) सर्वेश्वरऩुक्कु प्रधान महिषियाय्, पट्टत्तुक्कु उरियळाय्, “न कश्चिन्नापराध्यति” ऎऩ्ऱिरुक्कुम् पॆरियबिराट्टियार्; (मण्मगळ्) मुदलिले “कुऱ्ऱम् पार्क्कक् कडवदो?” ऎऩ्ऱु अवऩुक्कुप् पॊऱैक्कु उवात्ताय्प् पॊऱै विळैयुम्बडियाऩ श्रीभूमिप्पिराट्टि; (आयर् मडमगळ्) अनुभवसुखम्ताऩाय्, तऩ् वडिवऴगाले तुवक्कित् तिरुवुळ्ळत्तिल् कुऱ्ऱम् पडादबडि इरुक्कुम् नप्पिऩ्ऩैप्पिराट्टि। तिरुमगळ् – अवऩ् ऐश्वर्यम्; मण्मगळ् – अदु विळैयुम् भूमि; आयर् मडमगळ् – अत्तै भुजिक्किऱ भोक्तावाऩवळ् ऎऩ्ऱुमाम्। (इवर् मूवर्) मेऩ्मैक्कुम् पुरुषकारत्तुक्कुम् तऩित्तऩिये अमैन्दिरुक्किऱ इवर्गळ् मूवर्। (आळुम् उलगमुम् मूऩ्ऱे) अवर्गळुडैय पडुक्कैप्पऱ्ऱु इरुक्किऱबडि।
+त्रिविधचेतनरैयुम् सॊल्लुदल्; कीऴुम्, मेलुम्, नडुवुमाऩ लोकङ्गळैच् चॊल्लुदल्।
+
+ (उडऩ् अवै ऒक्क विऴुङ्गि) अवऱ्ऱिल् ऒऩ्ऱुम् पिरिगदिर्प्पडादबडि एक कालत्तिले तऩ् तिरुवयिऱ्ऱिले वैत्तु; विभूतिद्वयमुम् रक्ष्यवर्क्ग मॆऩ्ऱाल्, तिरुवयिऱ्ऱिले वैक्कुमदु, प्रळयत्तुक्कुक् कर्मीभविक्कुम् ऎल्लैयिलेयागिऱदु। (आलिलैच् चेर्न्दवऩ्) सकललोकङ्गळैयुम् वयिऱ्ऱिले वैत्तु ऒरु भवऩाऩ आलन्दळिरिले साय्न्दरुळिऩवऩ्। अघटितघटना सामर्थ्यत्तैयुटैयवऩ्। (ऎम्माऩ्) अच्चॆयलाले ऎऩ्ऩै ऎऴुदिक् कॊण्डवऩ्।
+पत्रालम्बनम् पण्णिक्किडीर् अडिमैगॊण्डदु! कीऴिल् अघटितघटनासामर्थ्यत्तुक्कु मेले ऒरु अघटितघटनासामर्थ्यमायिऱ्ऱु इदु।
+“न नमेयम्” ऎऩ्ऱिरुन्द ऎऩ्ऩै अनन्यार्हमाक्किऩबडि। (कडल् इत्यादि) तिरुप्पाऱ्कडलिले कुऱैवऱवन्दु वर्त्तिप्पाऩाय्, आश्चर्यमाऩ सेष्टिदङ्गळैयुडैय सर्वेश्वरऩ्। अऩ्ऱिक्के, कडलिऱ्काट्टिल् मिक्क आश्चर्यत्तैयुडैय सर्वेश्वरऩ् ऎऩ्ऱुमाम्। (कण्णऩ्) अन्द आश्चर्यङ्गळ् ऎल्लाम् तऩ्बक्कलिले काणलाम्बडियिरुक्किऱ कृष्णऩ्। (ऎऩ् ऒक्कलैयाऩे) यसोदैप्पिराट्टि मरुङ्गिले इरुक्कुमाबोले ऎऩ् मरुङ्गिले इरानिऩ्ऱाऩ्।
+</details>
+
+<details><summary>ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+
+<details><summary>अवतारिका - ४</summary>
+
+परत्वं तत्, अघटित-घटना-सामर्थ्यं तत्; एवं भूतः, यशोदा-देव्य्-अवलग्न इव मद्-अवलग्नावस्थितिम् अलभ्य-लाभं मत्वा तिष्ठतीत्य् आह ।
+
+</details>
+
+
+<details><summary>मूलम् - ४</summary>
+
+[[P186]]  
+सहावस्थानानुरागाङ्गनाः श्रीयङ्गना भूम्य्-अङ्गना गोप-मुग्धाङ्गना, इत्य् एतास् तिस्रः ताभिः रक्षणीय-लोकास् त्रयः । सह तान् एकदा निगीर्य वट-पत्र-संगतो मत्-स्वामी, समुद्राधिक-मायः स्वामी-कृष्णो मद्-अवलग्न-लग्नः ॥ ४॥
+
+</details>
+
+<details><summary>टीका - ४</summary>
+
+सहावस्थानानुरागाङ्गना - सहावस्थान-हेतुर् अनुरागी यासां ता देव्यः । 'विश्लेष्टुं न शक्नोमि क्षणमपि' (स॰ १.७.१०) इति खलु तास् तिष्ठन्ति । कास् ताः ? इति चेत्, श्रीयङ्गना - सर्वेश्वरस्य प्रधान-महिषी राज्याभिषेकार्हा, (पापानां वा शुभानां वा वधार्हाणां प्लवङ्गम ! । कार्यं करुणम् आर्येण) "न कश्चिन् नापराध्यति" (रा॰ यु॰ ९१६.४४) ॥ इति वदन्ती महा-लक्ष्मीः । भूम्य्-अङ्गना - प्रथमम् अपराधो ऽवलोकनीयः किम् ? इति वदन्ती तस्या अपि क्षमाया उपाध्याया । क्षमोत्पत्ति-स्थानं श्री-भूमि-देवी । गोप-मुग्धाङ्गना - अनुभव-सुख-रूपा, स्वसौन्दर्येण वशीकृत्य तन्-मनस्य् अपराधो यथा न भासेत तथा वर्तमाना नीला-देवी । श्रीयङ्गना तस्यैश्वर्यम् । भूम्य्-अङ्गना तद्-उत्पत्ति-स्थानम् । गोप-मुग्धाङ्गना तद् भुञ्जाना भोक्त्री[^9_4_1] । इत्य् एतास् तिस्रः - परत्वस्य, पुरुषकारत्वस्य च प्रत्येकं पर्याप्तास् तिस्रः । रक्षणीय-लोकास् त्रयः - तासां स्त्री-धनम् । अनेन त्रिविध-चेतना उच्यन्ते । यद्वा, ऊर्ध्वम् अधो मध्ये च विद्यमाना लोका उच्यन्ते । सह तान् एकदा निगीर्य - तत्रैकमप्य् अपरित्यज्य, कात्स्न्येनेति यावत् । एक-काले स्वोदरे स्थापयित्वा । विभूति-द्वयम् अपि रक्ष्यं चेच् छ्रीमद्-उदरे स्थापयति प्रलयस्य कर्मीभाव-सीमायाम् । वट-पत्र-संगतः - सकलान् अपि लोकान् उदरे संस्थाप्यैकस्मिन् सद्योजात-वट-पल्लवे शेते । अघटित-घटना-सामर्थ्यवान् । मत्-स्वामी - तेन व्यापारेण मां लिखितवान् । पत्रावलम्बनं कृत्वा खलु दास्यं स्वीकृतवान् । पूर्वाघटित-घटना-सामर्थ्योपरि इदम् एकम् अघटित-घटना-सामर्थ्यम् । "न नमेयम्" इति स्थितं माम् अनन्यार्हम् अकरोत् (स॰ १.७.१०) । समुद्रेत्यादि - अत्र समुद्र-शब्देन समुद्र-स्थो लक्ष्यते । क्षीर-समुदरे ऽसंकोचम् आगत्य वर्तमानो ऽधिकाश्चर्य-चेष्टितवान् सर्वेश्वरः । यद्वा समुद्राद् अप्य् अधिकाश्चर्यवान् सर्वेश्वरः । कृष्णः तादृशाश्चर्याणां सर्वेषां निदर्शन-स्थान-भूतः कृष्णः । मद्-अवलग्न-लग्नः - यशोदा-देव्याः मध्य-प्रदेश इव मम मध्य-प्रदेशे तिष्ठति ॥ ४ ॥
+
+[^9_4_1]: ऐश्वर्यानुभवित्री ।
+
+
+[[P187]]
+
+</details>
+
+<details><summary>हिन्दी - ४</summary>
+
+भावार्थ — अघटित घटना सामर्थ्यवान् भगवान्, यशोदा के समान मेरी गोद में बैठ गये हैं; यह इस गाथा से बता रहे हैं ।
+
++ नित्य सहवास योग्य अनुराग वाली, त्रिलोकी की स्वामिनी श्रीदेवी, भूदेवी और नीला- देवी के नायक, तीनों लोकों को एक साथ निगल कर वटपत्र पर शयन करने वाले, मेरे स्वामी,
+से भी अधिक आश्चर्यमय, सर्वेश्वर श्रीकृष्ण, मेरी गोद में विराजमान हैं ॥ ४ ॥
+
+</details>
+</details>
+
+<details><summary>ईडु (Rangaswami en)</summary>
+
+**1.9:4. The Lord Śrīman Nārāyaṇa is performing the impossible activities**
+
+**Transliteration**
+
+> “Uṭaṉ amar kātal makaḷir tirumakaḷ maṇmakaḷ āyar  
+> maṭamakaḷ eṉṟivar mūvar āḷum ulakamum mūṉṟē  
+> uṭaṉavai okka viḻuṅki ālilaic [[cērntāvaṉ|cērntavaṉ]] emmāṉ  
+> kaṭalmali māyap perumāṉ kaṇṇaṉeṉ okkalai yāṉē”.
+
+**Verbal Translation**
+
+Uṭaṉ: being together; amar: seated; kātal: the love; makaḷir: the queens/ consorts; tirumakaḷ: Śrī Mahālakṣmī; maṇmakaḷ: Śrī Bhūmidevī; āyar maṭamakaḷ: Śrī Nīlādevī; eṉṟivar mūvar: these three well known; āḷum: rules; ulakamum: the worlds; mūṉṟē: also the three; uṭaṉavai: without any distinction; okka: evenly; viḻuṅki: swallowed; ālilai: the fig leaf; cērntāvaṉ: one who lied down; emmāṉ: my Lord, the master; kaṭalmali māyap perumāṉ: the more wondrous than the ocean; kaṇṇaṉ: the Lord Kaṇṇaṉ; eṉ: mine; okkalaiyāṉē: He has raised to my lap now.
+
+[[P164]]
+
+**Translation**
+
+> ‘Three well known queens, Śrī Mahālakṣmī, Śrī Bhūmidevī and Śrī Nīlādevī love to be seated with Him. The worlds that He rules are also three. My Lord, the master is more wondrous than the ocean, He swallowed them all during the total annihilation evenly without any distinction and lied down as a child floating on a fig leaf. The Lord Kaṇṇaṉ has raised to my lap now’.
+
+**1.9:4.1. Introduction: The Lord seated at Nammāḻvār’s hip**
+
+The Āḻvār, in this stanza asserts that, the Lord is capable of performing impossible activities. But, He has seated Himself in the Āḻvār’s hip just like He was seated on Yaśodā’s hip. The Lord thought that, He being seated in the Āḻvār’s hip is His great fortune[^1_9_34].
+
+[^1_9_34]: The Commentator, by thinking of Āḻvār’s words, ‘(He) lied down as a child floating on a fig leaf. The Lord Kaṇṇaṉ has risen to my lap now’, properly placed the introduction of this stanza (TVM 1.9:4).
+
+**1.9:4.2. Commentary**
+
+**1.9:4.2.1. The Lord’s three queens establish the Lord’s supremacy**
+
+‘Love to be seated with Him’. The divine consorts possess great love upon the Lord Śrīman Nārāyaṇa and to be always seated along with Him. Since it is averred as, ‘Oh, the Lord, you bear the inseparable lotus dame on your chest!’[^1_9_35], the Āḻvār praises, ‘love to be seated with Him’. ‘Who they are all?’. ‘Śrī Mahālakṣmī, Śrī Bhūmidevī and Śrī Nīlādevī’. ‘Śrī Mahālakṣmī’. As referred to, ‘I heard from you, the Deva about the great virtue of keeping patience towards others’ mistakes’[^1_9_36], Śrī Mahālakṣmī is the principal consort of the Lord and she is always keeping patience towards others, even though they commit mistakes. ‘Śrī Bhūmidevī’. She is the one, who teaches[^1_9_37] the Lord as, ‘have you even see the mistakes?’ and also she is one, who possesses forbearance, the core. ‘Śrī Nīlādevī’. She is the one, who keeps the Lord engaged by her beauty and also she hides the mistakes of others from the Lord. To the three consorts, there is another way of explanation. Śrī Mahālakṣmī is the Lord’s aiśvarya ‘spiritual wealth’, wherever Śrī Bhūmidevī is present, there the wealth is growing and Śrī Nīlādevī is the one, who enjoys the wealth[^1_9_38]. ‘Three well known queens’. These three queens are separately engaging to establish the Lord’s supremacy and separately performing puruṣakāra in between the Lord and [[P165]] His devotees. ‘The worlds that He rules are also three’. It intends the dowry of the Lord’s three queens[^1_9_39]. This assertion shall be commented in a different direction. It means the top, middle and bottom layers of the universe. This shall be also commented in another way. By considering the three world as, ākupeyar ‘a name or word, which by long usage is secondarily applied to denote something connected with the thing originally denoted by it’, these three represents the three types of the cetanas, i.e., nityamukta ‘the eternally freed ātma’, mukta ‘the liberated ātma’ and baddha ‘the bounded ātma’.
+
+[^1_9_35]: “Akalakillēṉ iṟaiyum eṉṟu alarmēl maṅkai uṟai mārpā!” - TVM 6.10:10.
+
+[^1_9_36]: See the reference number 120 of the fourth decade.
+
+[^1_9_37]: The Commentator, by using the Tamiḻ word, ‘uvāttāy’ explained the context very well. Uvāttāy upāttiyāyaiyāy the teachings of a guru. Refer to the line, ‘aracaṉ uvāttiyāṉ tāy tantai tammuṉ ‘there is no comparable personalities before the nobles, who are all the King, guru, Mother, Father and Brother’. - Ācārakkōvai 16.
+
+[^1_9_38]: The Commentator, by using the proper word, ‘bhōktāvāṉavaḷ’ described the context very well. Bhōktāvāṉavaḷ the lady, who enjoys.
+
+[^1_9_39]: The Commentator, by using the proper word, ‘paṭukkaippaṟṟu’ delineated the context very well. Paṭukkaippaṟṟu - the dowry of the ladies.
+
+**1.9:4.2.2. The Lord descends from the paramapada to the milky ocean**
+
+‘He swallowed them all during the total annihilation evenly without any distinction’. The Lord consumed the three worlds without missing anything and protects the same within His stomach. ‘Has He consumed the three kinds of the cetanas?’. It is not so. Though the Āḻvār generally referred to as, ‘without any distinction (uṭaṉavai)’, the utterance does not mean the three kinds of the cetanas[^1_9_40], but, only the baddhātmas, which are being taken back by the Lord during praḷaya. ‘Lied down as a child floating on a fig leaf’. The Lord, by consuming all the worlds in His stomach and He rested on a banyan leaf. It directly signifies that, the Lord possesses the [[aghaṭitaghaṭanāsāmartyam|aghaṭitaghaṭanāsāmarthyam]][^1_9_41]. Also, it refers to the fact that, the Lord, through making written bond with His devotees and accepted their servitude[^1_9_42]. It is considered that, adding one more aghaṭitaghaṭanāsāmartyam along with the Lord’s previously stated one. In this context, the Āḻvār has maintained the individual standing as, ‘bend I never will’[^1_9_43], but, now the Lord, out of His grace made him as His own property. ‘My Lord, the master is more wondrous than the ocean’. The Lord from the paramapada descending into the milky ocean (Tiruppāṟkaṭal) and resting over there without any defects with all the kinds of religious attributes. The statement shall be commented in a new direction. That is, the Lord is one, who have much amazing qualities which are greater than the ocean. ‘The Lord Kaṇṇaṉ’. The Lord Kṛṣṇa manifests with all the above mentioned aspects in the glorified form. ‘The Lord Kaṇṇaṉ has raised to my lap now’. It explains that, just like Lord Kṛṣṇa as Kaṇṇaṉ sat on His mother Yaśodā’s hip, at present, He as child sat on the Āḻvār’s hip[^1_9_44].
+
+[^1_9_40]: Refer to the line, paṉmaiyum orumaiyum pālaṟi vanta ‘the appellative verb, denoting plural and singular in such manner, are not different from these of gender already mentioned’ (Tolkāppiyam (sol.) Vinai Iyal 221 cūttiram). Note: Tolkāppiyanār, the author of Tolkāppiyam through the sūtra expresses that, in the end or termination of the sentence, the noun along with the explicative verb denoting personal class of beings including men, the gods and demons (uyartiṇaitterinilaiviṉai) shall be also used for the sentence, possessing the boundaries (īṟu), which are used as specified verb (kuṟippu viṉai). In the sentence, though the uyartiṇaitterinilaiviṉai possessed the twenty three boundaries, among them, the eleven boundaries, showing the time factors are not used but, only the twelve boundaries, not showing the time factor are used for the explanation. In the same way, though there is the statement related with three kinds of the cetanas, i.e., the nityamuktas, the muktas and the baddhātmas, but, among them, this context means the baddhātmas only, which are annihilated during the mahāpraḷaya. Here, the other two cetanas are not counted for this fruitful expression. Note: The author of the book knows Tamiḻ Grammar, but, he is not expert within the area. So, he humbly requests the reader that, if he wants to know the theme within the background of Tamiḻ Grammar, it is better to consult with the traditional scholar, who is expert in Tamiḻ Grammar.
+
+[^1_9_41]: Aghaṭitaghaṭanā [[sāmaryam|sāmarthyam]] the ability to do the rare activities.
+
+[^1_9_42]: The Commentator, by using the word, ‘pattirālambaṉam’ explained the context very well. Pattirālambaṉam recording in the palmyra leaf. This is a kind of written bond for making somebody as one’s slave.
+
+[^1_9_43]: See the reference number 131 of the third decade.
+
+[^1_9_44]: The Commentator, by thinking of the Lord Kaṇṇaṉ, comments as, ‘just like the Lord Kṛṣṇa as Kaṇṇaṉ sat on His mother [[Yaśodāprāṭṭī’s|Yaśodāpirāṭṭi’s]] hip, at present the Lord as child sat on the Āḻvār’s hip’.
+
+[[P166]]
+</details>
+</details>
+
+<details><summary>कुम्भकोणाण्डवऩ्</summary>
+
+४-उडऩमर् कादल् मगळिर्-सर्वोत्क्रुष्टऩुम् अगडिद कडना सक्तऩुमाऩ सर्वेच्वरऩ् यसोदैप्पिराट्टि इडुप्पिले इरुक्कुमाप् पोल् ऎऩ् इडुप्पिले वन्दु अमर्न्दाऩ् ऎऩ्गिऱार्। “तिरुमगळ् मण्मगळ् आयर् मडमगळ्'' लष्मीदेवि, पूदेवि, इडैयर् कुलत्तिले वन्दवदरित्तिरुन्द मडप्पत्तैयुडैय नीळादेवि, उडऩमर् कादल् मगळिर्, सेर्न्दु एगासऩत्तिले इरुक्कुम् मिगुन्द आसैयुडैय महिषिगळ् मूवर्, आळुम् उलगमुम् मूऩ्ऱे--अवऩाल् आळप्पडुम् उलगङ्गळ् क्रुदगम्, अक्रुदगम्, क्रुदगाक्रुदगम् ऎऩ्ऱु मूऩ्ऱुलगङ्गळ् (अदावदु सॆय्यप्पट्ट पॊरुळ्गळ् सॆय्यप् पडाद पॊरुळ्गळ् इरण्डु विदमाऩ पॊरुळ्गळ्। इवैगळ् उळ्ळऩवागप् पिरिक्कप्पडुम् मूऩ्ऱु लोगङ्गळ्। अल्लदु संसारि जीवऩ्गळ्, मुक्तियडैन्द जीवऩ्गळ् नित्यर्गळ् ऎऩ्गिऱ मूवगै जीवऩ्गळुम् इवर्गळ् पगवाऩाल् आळप्पडुगिऱार्गळ्। “उडऩ् अवै ऒक्क विऴुङ्गि” अन्द लोगङ्गळै सममाग, तारदम्यम् इल्लामल्। उडऩ् कूड “विऴुङ्गि' उळ्ळे विऴुङ्गि वयिऱ्ऱिले वैत्तु, “आलिलै सेर्न्दवऩ्। आलिलैयिल् सयऩित्तुक् कॊण्डवऩ्। अम्माऩ् ऎऩक्कु स्वामि। 'कडल् मलि मायप् पॆरुमाऩ् " समुत्तिरत्तैक् काट्टिलुम् अदिगमाऩ आच्चर्य सेष्टि तङ्गळैयुडैयऩाऩ सर्वेच्वरऩ्, कण्णऩ्, किरुष्णऩ् ऎऩ् ऒक्कलै याऩे। ऎऩ् इडुप्पिल् एऱियरुळिऩाऩ्।
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः</summary>
+
+ऎल्लाच् चुवैगळैयुम् तरुगिऱाऩॆऩ्गिऱीर्। सात्मिक्क सात्मिक्क अऩुबवमळिक्किऩ्ऱवऩ् ऎल्लामळिप्पदु तगुमो ऎऩ्ऩ, ऎल्लाम् ऒरे समयत्तिलळिक्कामल् अडैवाग अळिक्किऩ्ऱाऩॆऩ्ऱु विडैयळिक्कक् करुदि, तम् तिरुमेऩियिले अवऩ् सम्च्लेषङ्गळिलॊव्वॊऩ्ऱै ऒव्वॊरु पाट्टिले अरुळिच्चॆय्गिऱार्। इवैये कीऴ्च् चॊऩ्ऩ कदियाम्। अन्द सम्च्लेषङ्गळिल् तमदु मरुङ्गिल् सेर्क्कैयै मुदलिल् अरुळिच् चॆय्गिऱार्। मरुङ्गिल् सेर्न्दिरुप्पदु कुऴन्दैक्के तगुमादल् पऱ्ऱि ऎम्बॆरुमाऩ् कुऴन्दैयाय् यसोदैप् पिराट्टियिऩ् इडुप्पिल् पोल् इवरदु इडुप्पिलुम् सेर निऩैत्तदु सॊल्लप्पडुम्। कुऴन्दैयै ऎडुत्ते इडिप्पिल् कॊळ्ळवेणुम्, नाऩो एदो अऩुबवित्त वण्णमिरुक्किऱेऩ्। अप्पोदु इवऩे इडुप्पिलेऱुम् सिसुवागित् ताऩे एऱि विळङ्गुगिऱाऩ्। इह्दॆऩ्ऩ विन्दैयॆऩक् करुदि अरुळिच्चॆय्गिऱार् -  
+४ उडऩमर् कादल्मगळिर् तिरुमगळ् मण्मगळायर्—  
+मडमगळॆऩ्ऱिवै मूवर्, आळुमुलगमुम् मूऩ्ऱे  
+उडऩवै यॊक्क विऴुङ्गि आलिलैच् चेर्न्दवऩॆऩ्ऩम्माऩ्  
+कडल् मलिमायप् पॆरुमाऩ् कण्णऩॆऩ् ऒक्कलैयाऩे। (९२)  
+तिरुमगळ् - पॆरियबिराट्टियार्  
+मण् मगळ् - पूमिप् पिराट्टियार्  
+आयर् मड मगळ् - इडैयर् वंसत्तियवळाऩ मडप्पमुळ्ळ पॆण् नप्पिऩ्ऩै  
+ऎऩ्ऱ इवर् - ऎऩप्पडुमिवर्  
+मूवर् - मूऩ्ऱु पेरुम्  
+उडऩ् अमर् - कूडवे अमर्न्दिरुक्किऩ्ऱ  
+कादल् मगळिर् - अनुरागमुळ्ळ स्तिरीगळ् (तिव्य महिषिगळ्) आवर्।  
+उलगम् मूऩ्ऱु उम् - लोगङ्गळ् मूऩ्ऱुमे  
+आळुम् - अवऩालाळप् पडुगिऩ्ऱवैयाम्  
+(अल्लदु)  
+आळुम् उलगम् उम् - आळप्पडुम् उलगङ्गळुम्  
+मूऩ्ऱु। - मूऩ्ऱुमाम्।  
+अवै - अऴिक्क वेण्डुम् उलगै  
+उडऩ् ऒक्क - कूडवे ऒरे समयत्तिल् सममाम्बडि  
+विऴुङ्गि - उट्कॊण्डु  
+आल् इलै - आलन् दळिरिले  
+सेर्न्दवऩ् - पळ्ळिगॊण्डिरुन्दवऩुम्  
+ऎऩ् अम्माऩ् - ऎऩदु स्वामियुम्  
+कडल् मलि - कडलुक्कु मेलाऩ (मिगप् पॆरिय)  
+मायम् - मायै युडैयऩुम्  
+पॆरुमाऩ् - सर्वेच्वरऩुमाऩ  
+कण्णऩ् - कण्ण पिराऩ्,  
+ऎऩ् ऒक्कलैयाऩ् - ऎऩदु मरुङ्गिऩ् पक्कत्तिले सेर्न्दुळाऩ्।  
+पलविदमाऩ अऩुबवङ्गळै अळिक्कुम् पिराऩ् कण्णऩाय् यसोदैप् पिराट्टियिऩ् इडुप्पिल् वीऱ्ऱिरुन्द वण्णम् ऎऩदु ऒक्कलैयिलुमाऩाऩ्। इप्पडि ऎऩ्ऩैत् तायाक्कित् तऩ्ऩैक् कुऴन्दैबोलाक्किक् कॊण्डदु ऒरु मायमे। इवऩै ऒरु निमिषमुम् विट्टुप् पिरियामल् कूडवे यिरुक्किऩ्ऱऩर् तिव्यमहिषिगळ्। ऒरुत्ति, इरण्डु पेरल्ल; मूऩ्ऱु पेर्गळ्। पॆरिय पिराट्टियारुम् पूमिप्पिराट्टियारुमे ऎप्पोदुम् उडऩिरुप्पवर्गळॆऩ्ऱु पॆरुम्बालुम् अर्च्चा मूर्त्तिगळैक् कण्डु निऩैक्क वेण्डा। नप्पिऩ्ऩैयुम् विडादवळे। क्रुष्णावदारत्तिले इडैयऩाय् इळम्बिरायत्तिल् इरुन्दबोदुम् अवऩै विडवॊण्णाद कादल् कॊण्डु कुम्बगऩ् पॆण्णागप् पिऱन्दु मडप्पम् मुदलाऩ स्त्री लक्षणङ्गळॆल्लाम् पॆऱ्ऱिरुन्दु पलर् कादल् कॊण्डिरुक्क, ताऩ् अवऩिडमे कादल् कॊण्डु अवऩै ऎरुदेऴु अडर्त्तलै सुल्गमाक्कि मऱ्ऱ इरुवर् अवऩैप् पॆऱुवदऱ्कु मुऩ्ऩमे सेर्न्दऩळे। आग मूवरुम् विट्टुप् पिरियाद तिव्य महिषिगळ्। अदु पोल् आळुम् उलगमुम् ऒऩ्ऱल्ल, इरण्डल्ल; मूऩ्ऱाम्। अवैयावऩ, पूमि आगायम् स्वर्क्क मॆऩ्ऱवै, कीऴ् लोगम् नडुलोगम् मेल्लोगम् ऎऩ्ऱऩवुमाम्। नित्यर्, मुक्तर्, पत्तरॆऩ्ऱ सेदऩरुमाम्। प्रक्रुदि, क्षरबुरुषरॆऩ्ऱ पत्तर्, अक्षरबुरुषराऩ सुत्त रॆऩ्ऩलुमाम्। क्रुदगम्, अक्रुदगम्; करुदगाक्रुदगम् ऎऩ्ऩलुमाम्। अन्दक् कादल् मगळिरैयुम् अव्वुलगङ्गळैयुमुडैयऩाग वन्दाऩा, ऎल्लावऱ्ऱैयुम् विट्टु विट्टा, अऱियेऩ्। कुऴन्दैयागवऩ्ऱो ऎऩ् मरुङ्गिल् सेर्न्ददु। इवऩ् प्रळयत्तिलॊरु कुऴवियायिरुन्दबोदुळ्ळ मायत्तैप् पार्त्ताल् इवऩ् मायत्तिऱ्कळवेयिल्लै। प्रळयक् कडलिले ऒरु मिगच् चिऱिय आलन्दळिरिले इरुन्दाऩ्। ‘निऩ्ऱिरुन्दाऩा, वीऱ्ऱिरुन्दाऩा, तिरुमेऩि मुऴुदुम् पडप् पळ्ळि कॊण्डेयिरुन्दाऩ्। अत्तिरुमेऩियिल् तिरुवयिऱ्ऱिले इव्वुलगॆल्लाम् विऴुङ्गि वैत्तिरुन्दाऩ्। विऴुङ्गिऩदु ऒऩ्ऱिऩ्बिऩ् मऱ्ऱॊऩ्ऱाग ऎऩ्ऩादबडि ऒरे समयत्तिल् ऎल्लावऱ्ऱैयुम् विऴुङ्गिऩाऩ्। पिरयाळप्पट्टु विऴुङ्गिऩाऩ् ऎऩ्बदिल्लै। सिऱिय कबळम्बोल् इलगुवागवे। - ऒक्क-पॊरुन्दवे विऴुङ्गिऩाऩ्। विऴुङ्गियुळ्ळ अवै ऎव्वाऱु अङ्गे तङ्गिऩ ऎऩ्ऱु पार्क्कुमळविल् ऎल्लाम् ऒक्कवे इरुन्दऩ। इवऩिरुन्द कडलुक्कु मेलाऩदु इवऩ् मायै। इव्वळवु आच्चर्यमुडैयऩ् ऎऩक्कु यसोदैक्कु पव्यप्पट्टदुबोल् पव्यप्पट्ट कुऴन्दैयाऩाऩ् ऎऩ्ऱबडि।  
+उडऩमर् कादल् मगळिर्। आगरप्पडि इदु विदेयम्। तिरुमगळ् इत्यादि उत्तेच्यम्। माऱ्ऱयुमुरैप्पर्। इप्पडिये मेलिलुम्। मगळिर् ऎऩ्बदु पऩ्मै; पॆण्मणिगळ्। इवर्गळ् पत्ऩिगळ्, तिव्य महिषिगळ् ऎऩवऱिविक्क कादल् मगळिर् ऎऩ्ऱदु। अवर्गळुक्कु विसेषणम् उडऩमर् ऎऩ्ऱदु। कूड अमर्न्दिरुप्पदिल् कादलैयुडैय मगळिर् ऎऩवुम्, ऎम्बॆरुमाऩिऩ् कादलुक्कु विषयमाऩ मगळिर् ऎऩवुम्, उडऩ् अमर्-सहजमाऩ अनादि सित्तमाऩ कादलैयुडैय मगळिर् ऎऩवुमुरैप्पर्। उडऩ्-कूडियिरुन्दे, अमर्-तरिक्कुम् पडियाऩ कादलैयुडैयरॆऩ्ऱऩर् उरैगारर्। ऎऩ्ऱिवर्- ऎऩ्ऱ इवर्। तॊगुत्तल् विगारम्। उलगमुम् मूऩ्ऱे। इदऱ्कुप् पल पॊरुळ्गळ् कूडुमॆऩ्ऱु कीऴे कूऱिऩोम्। नित्य विबूदियैयुम् कूडक् कूट्टुवदुमुण्डु। अप्पडियागिल् अवैयॊक्क विऴुङ्गि ऎऩ्ऱदु सेरुमो। अदु अऴियाददायिऱ्ऱे ऎऩ्ऩिल्-क्रुदगम्, अक्रुदगम्, क्रुदगाक्रुदगम् ऎऩ्ऱवाऱॆल्लाम् कूऱिऩालुम् कूडुवदिल्लै।-आलिलैयिऱ् पळ्ळिगॊळ्वदु अवान्दर प्रळयत्तिले। अदिल् पूमि अन्दरिक्षम् स्वर्क्कमॆऩ्ऱु आगरत्तिऱ् सॊऩ्ऩ मूऩ्ऱे अऴियुम्। महर्लोगम् क्रुदगाक्रुदगम्; अऴिन्ददुम् अऴियाददुमायिरुप्पदाल् मीण्डुम् स्रुष्टियिल् पूरणमागच् चॆय्यप्पड वेण्डियदिल्लैयादलिऩ्। जनोलोगम्, तबो लोगम्, सत्य लोगम् ऎऩ्ऱ मूऩ्ऱुम् अऴिवदेयिल्लै। आगवे अक्रुदगम्-मीण्डुम् पिरमऩदु पगल्गळिल् पण्णप्पडुगिऱऩवल्ल। आग ऎल्लावऱ्ऱैयुम् विऴुङ्गि ऎऩ्ऱदु सेरादे। अदऱ्कागवे आगरत्तिल् मुदलिलेये मुऩ् सॊऩ्ऩ मूऩ्ऱैये कॊण्डदु। मऱ्ऱवर् पक्षत्तिलो वॆऩ्ऩिल्, 'उलगमुम् मूऩ्ऱे' ऎऩ्ऱविडत्तिल् उलगम् ऎऩ्बदु उत्तेच्यम्, मूऩ्ऱु ऎऩ्बदु विदेयम्। अन्द वाक्यत्तिले मूऩ्ऱॆऩ्ऱदऱ्केऱ्प ऎल्लाम् कॊण्डालुम्, मेल्वाक्यत्तिल् उलगम् ऎऩ्ऱ उत्तेच्यमाऩ सॊल्लिऩ् पॊरुळे पॊदुवाग अवैयॆऩप्पडुमे अल्लदु 'मूऩ्ऱु उलगङ्गळुम्' ऎऩवल्ल। आऩदु पऱ्ऱि विऴुङ्गक्कूडिय उलगमे अवै यॆऩ्ऱदऩ् पॊरुळामॆऩ्ग। कडल् मलि ऎऩ्बदऱ्कु कडल्-पाऱ्कडलिल्, मलि-पळ्ळिगॊण्डु कण्वळर्न्दु अबिविरुत्तियैयुडैय मायप् पॆरुमाऩ् ऎऩ उरैगारर् उरैत्तदु। मायत्तिऱ्के मलि ऎऩ्बदु विसेषणमाय् कडलुक्कु मेलाऩ मायमुडैय पॆरुमाऩॆऩ्ऱ पॊरुळ् ऎल्लोरुम् इसैन्ददाम्। ऒक्कलैयाऩ्। नाबिक्कुक् कीऴ् पादम् वरैयिल् ऎल्लाम् असुत्तमाऩबडियाले अदऩै आऴ्वार् विट्टॊऴित्तऩर्। अङ्गुमॊरुविद सेर्क्कै मुऩ् पासुरत्तिलाम्। (४)  
+==
+</details>
 </details>

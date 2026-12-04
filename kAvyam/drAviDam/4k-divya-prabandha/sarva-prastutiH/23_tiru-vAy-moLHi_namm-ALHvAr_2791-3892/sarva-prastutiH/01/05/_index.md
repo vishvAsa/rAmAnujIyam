@@ -2,3 +2,132 @@
 title = "+०५ वळवेऴुलहिन् मुदलाय"
 +++
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आऱायिरप्पडि - प्रवेशम्</summary>
+
+[ईश्वरऩ् तऩ्ऩुडैय शीलगुणत्ताले आऴ्वारुडैय विश्लेषत्तै सहिक्क माट्टामल् सेर्त्तुक् कॊण्डदै अरुळिच्चॆय्गिऱार्।]
+
+(वळवेऴुलगु) इप्पडि आऴ्वार् ऎम्बॆरुमाऩै विश्लेषित्तु अत्यन्तम् अवसन्नराय्, तेवरीरुडैय निरवधिककृपैयाले अडियेऩुडैय सर्वापराधङ्गळैयुम् क्षमित्तरुळि अडिमै कॊण्डरुळ वेणुम्' ऎऩ्ऱु ऎम्बॆरुमाऩै अपेक्षिक्क, ऎम्बॆरुमाऩुम् तम्मोडु सर्वविधसंश्लेषम् पण्णुगैक्कु ईडाम् पडि ऎऴुन्दरुळ, अवऩुडैय सर्वप्रकारत्तालुमुळ्ळ निरतिशयोत्कर्षत्तैयुम्, तम्मुडैय सर्वप्रकारत्तालुमुळ्ळ निरतिशयनिकर्षत्तैयुम् पार्त्तु, "इप्पडि हीनऩाऩ नाऩ् अवऩ् तिरुवडिगळिल् अडिमै सॆय्यिल् अवऩुक्कु अवद्यावहमादलाल् अवऩुक्कु अवद्यावहमाम् पडि अडिमै सॆय्दु उज्जीविक्कैयिल्, अडिमै सॆय्यादे मुडिन्दु पोमदुवे ऎऩक्कु आत्मलाभम्। आऩबिऩ्बु इऩि आत्मान्तमाग अवऩ् तिऱत्तुप् पडुवेऩल्लेऩ्' ऎऩ्ऱु पार्त्तु, परमपुरुषचरणारविन्दपरिचरणत्तिऩिऩ्ऱुम् निवृत्तराय्, इदुक्कु मुऩ्बु इप्पडि निरूपियादे ऎम्बॆरुमाऩ् तिऱत्तुप् पट्टदुक्कुत् तम्मै गर्हिक्किऱार्।
+</details>
+
+<details><summary>पऩ्ऩीरायिरप्पडि - प्रवेशम्</summary>
+
+** प** – अञ्जान्दिरुवाय्मॊऴियिल्, इप्पडि कडगमुगत्ताले इव्वाऴ्वार् तम् तशैयै अऱिवित्त अनन्तरम्, इवरार्त्ति तीरुम्बडियाग “अळवियऩ्ऱ एऴुलगत्तवर् पॆरुमाऩ्गण्णऩ्” ऎऩ्ऱु प्रकृतमाऩ प्रकारत्तिले स्वामित्व सौशील्य विशिष्टऩाय्क् कॊण्डु अव्वळविले वन्दु सन्निहितऩाऩ सर्वेश्वरऩुडैय निरवदिग सौशील्यत्तै अरुळिच्चॆय्वदाग, तदुबबादगमाऩ अवऩुडैय सर्वेश्वरत्वत्तैयुम्, सर्वगारणत्वत्तैयुम्, अशेषजनसंश्लेषत्तैयुम्, विबूदित्वयनिर्वाहगत्वत्तैयुम्, आश्रिदार्त्त प्रवृत्तियैयुम्, पोक्यमाऩ स्वबावनामयोगत्तैयुम्, पोक्यदाप्रकाशगमाऩ सौलप्यत्तैयुम्, आश्रिदविषयव्यामोहत्तैयुम्, सर्वात्म वत्सलत्वत्तैयुम्, आश्रिदोबगारादिशयत्तैयुम् अनुसन्दित्तु, “इप्पडि विलक्षणऩाऩ सर्वेश्वरऩै, अत्यन्तनिकृष्टराऩ नाम् अणुगुगै अवत्यावहम्; अदिशयिदज्ञानर् अणुगिलुम् अङ्गुत्तैक्कु मालिन्यगरम्” ऎऩ्ऱु अगलप्पुग, इवरैत् तऩ् शीलत्तैक् काट्टि आगविडत् तेड, समाहितराय् अनुबवित्तवर्, पिऩ्ऩैयुम् अव्वनुसन्दानत्ताले अगल, तऩ्ऩुडैय हेयप्रादिबट्यत्तैयुम् आश्रिदव्यामोहत्तैयुम् प्रकाशिप्पित्तु आगविट्टुक्कॊळ्ळ, समाहितराय्, तम्बक्कल् ईश्वरऩुक्कुप् पिऱन्द उपकारकत्वत्तैयुम् मेलुण्डाऩ पारिप्पैयुम् अनुबवित्तु सन्दुष्टरागिऱार्।
+</details>
+
+<details><summary>ईडु (३६०००-पडि) - प्रवेशम्</summary>
+
+<details><summary>ईडु (मणिप्रवाळम्) - प्रवेशम्</summary>
+
+**ईडु** – सर्वेश्वरऩ् सर्वस्मात्परऩागैयाले अवऩै आश्रयिप्पार्क्कु ऒरु कुऱैयिल्लै ऎऩ्ऱार्; अन्द आश्रयणन्दाऩ् – पुरुषोत्तमऩै आश्रयिक्किऱदागैयाले फलत्तोटे व्याप्तमायल्लदिरादु ऎऩ्ऱार्;
+भजिप्पार्क्काकत् ताऩ् अवतरित्तु सुलभऩागैयाले भजिक्कत्तट्टिल्लै ऎऩ्ऱार्; सुलभऩाऩवऩ्दाऩ् अपराधसहऩागैयाले फलत्तोटे व्याप्तमायल्लदिरादु ऎऩ्ऱार्; अयोग्यतानुसन्धानम् पण्णि अगलुवारैयुम् तऩ् सॆल्लामैयैक्काट्टिप् पॊरुन्दविट्टुक्कॊळ्ळुम् शीलवाऩ् ऎऩ्गिऱार् इदिल्।
+
+ कीऴ् कलङ्गित् तूदुविट्टविडम् प्रेमगार्यम्; इङ्गु अगलप्पार्क्किऱविडम् ज्ञानगार्यम्; “मयर्वऱ मदिनलमरुळिऩऩ्” (१-१-१) ऎऩ्ऱु भक्तिरूपापन्न ज्ञानमिऱे इवर्दाम् पॆऱ्ऱदु। दूतप्रेषण व्याजत्ताले तम्मुडैय आऱ्ऱामैयै अऱिवित्त अनन्तरम्, “इवरै इङ्ङऩे नोवुबडविट्टो मागादे!” ऎऩ्ऱ पिऱ्पाट्टुक्कु नॊन्दु आऩैक्कु उदववन्दु तोऱ्ऱिऩाऱ्पोले अरैगुलैयत् तलैगुलैय वन्दु तोऱ्ऱिऩाऩ्। अवऩुडैय वैलक्षण्यत्तैयुम्, तम्मुडैय स्वरूपत्तैयुम् कण्डार्; “धार्मिकऩ् वैत्त तण्णीर्प्पन्दलै अऴिप्पारैप्पोले, नित्यसूरिगळुक्कु अनुभाव्यमाऩ वस्तुवै नाम् किट्टि दूषिक्कप् पार्प्पोमल्लोम्, अगलुमित्तऩै” ऎऩ्ऱु पार्त्तार्। “अगऩ्ऱाल् जीविक्कवल्लरो?” ऎऩ्ऩिल्; मुडियुमित्तऩैये; शेषिक्कु अदिशयत्तै विळैक्कत्तेडुमवर्गळ् तन्दाम् विनाशम् पारार्गळिऱे; पॆरुमाळुक्कुम् देवदूतऩुक्कुम् मन्द्रम् प्रवृत्तमाऩ समयत्तिले, दुर्वासर्, “ऎऩ्ऩै उळ्ळे पुगविडवेणुम्” ऎऩ्ऩ, “इवऩैत् तगैन्दु पॆरुमाळुक्कु अवद्यत्तै विळैप्पदिल्, नाम् अगऩ्ऱु मुडियवमैयुम्” ऎऩ्ऱु पार्त्तु, अवऩैप्पुगविट्टु “यदिप्रीतिर् महाराज यद्यनुग्राह्यता मयि । जहि माम् निर्विशङ्गस्त्वम् प्रदिज्ञामनुबालय ॥” ऎऩ्ऱु विडैगॊण्डारिऱे इळैयबॆरुमाळ्; “त्यजेयम् राघवम् वंशे भर्त्तुर्मा परिहास्यदि” ऎऩ्ऱु विडैगॊण्डाळिऱे पिराट्टि। अप्पडिये इवरुम्।
+
+ “ऊरुणियिले कळ्ळियै वॆट्टियॆऱिवारैप्पोलवुम्, अम्रुदत्तिले नञ्जैक् कलन्दाऱ्पोलवुम्, नित्यसूरिगळुक्कु अनुभाव्यमाऩ वस्तुवै, नाम् पुक्कु अऴिक्कैयावदॆऩ्” ऎऩ्ऱु इवर् अगलप्पुग, “इवरै इऴन्दोमागादे” ऎऩ्ऱु ईश्वरऩ्, “आऴ्वीर्! अगलप्पार्त्तीरो” ऎऩ्ऩ, “अडियेऩ् अगलप्पार्देऩ्” ऎऩ्ऩ, “नीर्, नमक्कु अवद्यम् वरुमॆऩ्ऱऩ्ऱो अगलप्पार्त्तदु; नीर् अगलवे ‘इव्विषयम् अधिकृताधिकारमाकाते!’ ऎऩ्ऱु नमक्कु आळ् पऱ्ऱादु; इप्पडि तण्णियराग निऩैत्तिरुक्किऱ नीरॊरुवरुम् नम्मैक् किट्टवे, ‘सर्वाधिकारम्’ ऎऩ्ऱु तोऱ्ऱुम्; आऩबिऩ्बु नीर् अगलुमदुगाणुम् नमक्कु अवद्यम्; इऩित्ताऩ्, नमक्कु आगादारिल्लै ऎऩ्ऩुमिडम् पण्डे अडिबट्टुक्काणुम् किडप्पदु” ऎऩ्ऱु, “नाम् गुणागुण निरूपणम् पण्णादे ऎल्लार् तलैयिलुम् नम् कालै वैत्तोम् कण्डीरे” ऎऩ्ऱु ताऩ् तिरुवुलगळन्दरुळिऩ सॆळलभ्यत्तैक्काट्ट, “आगिल् किट्टुवोम्” ऎऩ्ऱु पारा, “ऒरु गुणाधिक्यमेयो वेण्डुवदु? नम्माल् वरुम् गुणमुम् अवऩुक्कु वेण्डा” ऎऩ्ऱु अगलप्पुग, “उम्माल् वरुम् गुणाधिक्यमेयऩ्ऱो वेण्डाददु? उम्माल् वरुम् नाऩ्दाऩ् वेणुमो? वेण्डावो?” ऎऩ्ऱु, (नीर् अयोग्यरॆऩ्ऱु  
+अगलुगिऱदु सत्ताहानि; किट्टुवदु सत्ताधारकङ्काणुम्। आऩबिऩ्बु) “नीर् अयोग्यरॆऩ्ऱु अगलुमदिलुम् संश्लेषिक्किऱदु तिरुवाय्प्पाडियिल् वॆण्णॆयोबादि नमक्कु धारकङ्काणुम्; इऩि नीर् अगलिल् तिरुवाय्प्पाडियिल् वॆण्णॆय् विलक्किऩार् पुक्क लोकम् पुगुवीर् किडीर्; नीर् अगलमदु नमक्कु सत्ताहानि” ऎऩ्ऱु, “मित्रभावेन सम्ब्राप्तम्” ऎऩ्ऱु, “अवऩ्बक्कलुळ्ळदु पोट्कऩागवुमाम्; नाम् अवऩै विडिल् उळोमागोम्” ऎऩ्ऱु सेर्त्तुक्कॊण्डाऱ्पोलवुम्, “बन्धुवधम्पण्णि जीविक्कप्पार्क्किऱिलेऩ्” ऎऩ्ऱ अर्जुनऩै, “करिष्ये  
+वचनम् तव” ऎऩ्ऩप्पण्णिऩाऱ्पोलवुम् तम्मै वरुन्दि इसैवित्तु संश्लेषोन्मुखऩाऩबटिये संश्लेषित्तुत् तलैक्कट्टिऩाऩ् ऎऩ्गिऱार्।
+</details>
+
+<details><summary>ईडु (संस्कृत-हिन्दी-अनुवादः) - प्रवेशम्</summary>
+
+<details><summary>दशकावतारिका - ५</summary>
+
+सर्वेश्वरस्य सर्वस्मात् परत्वात् तम् आश्रयतां न काचिन् न्यूनतेत्य् अवोचत् । तद्-आश्रयणस्य पुरुषोत्तमाश्रयण-रूपत्वात् फल-व्याप्तिं विना न तिष्ठेद् इत्य् अवोचत् । भजतां स्वयम् अवतीर्य सुलभतया स्थितत्वाद् भजने विरोधो नास्तीत्य् अवोचत् । सुलभस्य स्वस्यापराध-सहत्वात् फल-व्याप्त्य-भावो नास्तीत्य् अवोचत् । अयोग्यतानुसन्धानं कृत्वा पश्चाद् गच्छतो ऽपि स्वस्य तद्-विरहासहत्वं प्रदर्श्य मेलयितृ-शीलवान् इत्य् आहात्र । प्राक् क्षोभेन दूत-प्रेषणं प्रेम-कार्यम् । अत्र पश्चाद् गमन-चिन्तनं ज्ञान-कार्यम् । "अज्ञान-निवृत्तिमत्यानन्दं दत्तवान्" (स॰ १.१.१) इति भक्ति-रूपापन्नं ज्ञानं खल्व् अनेन प्राप्तम् ।
+
+दूत-प्रेषण-व्याजेन स्व-क्लेश-ज्ञापनानन्तरम् इमम् एवम् क्लेशानुभववन्तम् अकुर्म इति पश्चाद्-भावेन [^5_5_1_Star] दुःखितः, गजस्य रक्षणं कर्तुं यथागतस् तथा स्रग्-भूषणादिकम् अयथायथं दधान आगत्य पुरतो ऽभवत् । तस्य वैलक्षण्यं स्व-स्वरूपं चापश्यत् । धार्मिक-कल्पित-प्रपां विनाशयन्त इव नित्य-सूरिणाम् अनुभाव्यं वस्तु सम्प्राप्य न दूषयामः पश्चाद् गच्छाम इति व्याचायरयत् । 
+
+[^5_5_1_Star]: विलम्बकरणेन ।
+
+[[P120]]
+
+पश्चाद् गत्वा जीवितुं शक्नोति किम् ? इति चेत्, नश्येद् एव । शेषिणो ऽतिशयं मृगयन्तः, स्वस्य विनाशं न पश्यन्ति । स्वामिनो देव-दूतस्य मन्त्रे प्रवृत्ते सति दुर्वासाः "माम् अन्तर्-गन्तुम् अनुमन्यस्वेत्य् अवोचत्" । एतं प्रतिरुध्य स्वामिनो ऽवद्योत्पादनाद् आत्म-विनाश एवोचित इति विचार्य तं प्रवेश्य - "यदि प्रीतिर् महाराज यद्यनुग्राह्यता मयि । जहि मां निर्विशङ्कस् त्वं प्रतिज्ञामनुपालय (रा॰ उ॰ १०६.४) ॥" इत्य् उक्त्वा ऽगच्छद् बाल-स्वामी, ( न खल्व् अद्यैव सौमित्रे ! जीवितं जाह्नवी-जले ।)
+"त्यजेयं राघवं वंशे भर्त्ता मां परिहास्यति (रा॰ उ॰ ४८.८) ॥" इत्य् उक्त्वा गच्छत्-स्वामिनी, तथायम् अपि । ग्रामोपजीव्ये महावृक्षं निक्षिपन्त इवामृते विषं योजयन्त इव च नित्य-सूरिणाम् अनुभाव्यं वस्तु वयं प्रविश्य कथं विनाशयाम इत्यस्मिन् पश्चात् गन्तुम् उद्युक्ते, अयं गत एव खल्व् इति विचार्येश्वरः "भो सूरे ! पश्चाद् गन्तुं पश्यसि किम् ?" इत्य् अपृच्छत् । "दासः पश्चाद् गन्तुम् अपश्यम्" इत्य् अवोचत् । "भवान् अस्माकम् अवद्यं भवेद् इति विचार्य वियोगम् इच्छति, भवान् विश्लिष्यति चेद् अयम् विषयो ऽधिकृताधिकार इति किंकरो मम दुर्लभः स्यात् । एवम् अपकृष्टत्वेन जानंस् त्वम्, माम् आश्रयसि चेत् सर्वाधिकारत्वं मम ज्ञायेत; अतो भवतः पश्चाद्-गमनं ममावद्यम् । अथ ममानधिकारी नास्तीति पूर्वम् एव चरण-ताडितं [^5_5_2] खलु । वयं गुणागुण-निरूपणम् अकृत्वा सर्वेषां शिरस्सु पादम् अक्षिपामेति त्वम् अपश्यः खलु", इति स्वयं
+
+[^5_5_2]: प्रसिद्ध-मार्गः खलु ।
+
+[[P121]]
+
+लोक-क्रमण-सौलभ्यं प्रदर्शयति । तर्हि समीपे भवाम इति सूरौ विचिन्तयति, तर्हि किञ्चिद् गुणाधिक्यम् एवापेक्षितम् ? अस्मद्-आहितं गुणाधिक्यं तस्य नापेक्षितमिति पुनर्विश्लेषोन्मुखो जातः । "भवद्-आहितं गुणाधिक्यं खलु नापेक्षितम्, भवद्-आयत्तो ऽहं नापेक्षितः किम् ?" इत्य् उक्त्वा "भवान् अयोग्य" इति विश्लिष्यतीत्य् अतः [^5_5_3] संश्लेष एव श्री-गोकुले नवनीत-वद्-धारक इति । भवान् विश्लिष्यति चेच् छ्री-गोकुले नवनीतं विघटयतां प्राप्यं लोकं प्राप्नुयात्, भवद्-विश्लेषो ऽस्माकं सत्ता-हानिरिति । "मित्रभावेन सम्प्राप्तं न त्यजेयं कथंचन ।  
+दोषो यद्यपि तस्य स्यात्सतामेतदगर्हितम् (रा॰ यु॰ १८.३) ॥"
+
+इति तस्मिन् विद्यमानं कापट्यम् एव, वयं तं त्यजामश् चेत् सन्तो न भवाम इति तं यथा ऽमेलयत्, बन्धु-वधं कृत्वा न जीवाम इति वदन्तम् अर्जुनम्, ( नष्टो मोहः स्मृतिर्लब्धा त्वत्प्रसादान् मया ऽच्युत । स्थितो ऽस्मि गतसन्देहः ) "करिष्ये वचनं तव (गी॰ १८.७३) ॥" इति यथा चाकरोत् तथा मां बलात्कारेणानुमन्वानं कृत्वा संश्लेषोन्मुखे सति संश्लिष्य समापितवान् इत्य् आह ।
+
+[^5_5_3]: भवतः, अयोग्यत्वानुसन्धानेन दूर-गमनापेक्षया समीपे स्थितिर् मम सत्ता-धारिका भवति खलु ।
+
+</details>
+
+<details><summary>दशकावतारिका हिन्दी - ५</summary>
+
+श्रीशठकोप सूरि की कृति सहस्रगीति का आविर्भाव, भगवान् के अनेक दिव्यगुणों के प्रकाशनार्थ हुआ है। इसके प्रथमशतक के प्रथमदशक में भगवान परात्पर तत्त्व हैं, अतएव उनके आश्रितों को किसी प्रकार की न्यूनता न होगी, यह विषय प्रतिपादन किया गया । दूसरे दशक में उन प्रभु की भजनीयता; तीसरे में सोलभ्य तथा चौथे में अपराधों की सहन-शीलता (क्षमा) इन गुणों का अनुभव किया गया । अब पांचवें दशक में, अपनी अयोग्मता का चिन्तन कर व्यचारयत् ।
+
+पीछे हटने वाले मुझ जैसे तुच्छ व्यक्ति को भी, स्वयं के लिये विरह असह्य बताकर मिलाने वाले हैं- यह कहते हुए प्रभु के शील, गुण का निरूपण कर रहे हैं ।
+पूर्व दशक में वर्णित प्रकार से श्रीसूरि ने भगवान् के पास दूतों को भेजा। उधर भगवान् सन्देश पाते ही उसे श्रीगजेन्द्र के आर्तनाद के समान मानकर अति शीघ्र उनके पास पधारे। तब अपनी हीनता और श्रीप्रभु की महत्ता का ख्याल कर 'अहो ! में सबके उपयोग में आने वाले तालाब में थूहर डालने वालों तथा अमृत में विष मिलाने वालों की तरह, नित्यमुक्तों के अनुभव योग्य प्रभु को अपने स्पर्श से दूषित करने जा रहा हूँ' यह कहते हुए श्रीसूरि, भगवान् से दूर हटने लगे । यहाँ पर यह चिन्तनीय है कि पहले भगवान् के वियोग से दुःखी होकर दूत भेजना सूरिगत प्रेम का कार्य है । अनन्तर पीछे हटने का विचार, उनके स्वरूप ज्ञान का परिणाम है । कारण- भगवत्कृपा से उन्हें, अज्ञान निवृत्ति पूर्वक भक्तिरूपापन्न ज्ञान प्राप्त हो चुका था । यद्यपि भगवान् से पीछे हटकर श्रीसूरि का जीवित रहना भी असम्भव है तथापि ' अपने स्वामी को किसी भी प्रकार का दोष, स्पर्श करने न पावे' ऐसी भावना वाले सेवक, अपने जीवन की परवाह नहीं करते। इसका  एक उदाहरण श्रीलक्ष्मणजी हैं । जब ब्रह्मा भेजे हुए यमराज और श्रीराम का गुप्त वार्तालाप हो रहा था, उस समय दुर्वासा ऋषि, भगवान् के दर्शनार्थ उपस्थित हुए । तब श्रीलक्ष्मणजी ने 'इन्हें रोककर अपने प्रभु को दोषी बनाने की अपेक्षा मेरा मरना ही श्रेयस्कर है' यह विचार कर ऋषि को प्रभु के पास पहुंचा दिया | पश्चात् दोनों अतिथियों के चले जाने पर 'हे प्रभो ! यदि आपकी मुझ पर प्रीति है तथा यदि मैं अनुग्रह का पात्र होने लायक हूं, तब आप निश्संकोच होकर मुझे त्याग दीजिये ' यह कहते हुए प्रभु के पास से चले गये और उनके वियोग में प्राण त्याग दिया । यही रीति, आल्वार के विषय में घटित होती है । इधर श्रीशठकोप सूरि को पीछे हटते देखकर भक्तवत्सल भगवान् ने कहा- हे सूरि ! जिस अभिप्राय से आप पीछे हट रहे हो, इससे तो मेरा अनिष्ट ही होगा । गुण-दोष का ख्याल करके आश्रय देने पर मुझे कोई अधिकारी ही नहीं मिलेगा। दूसरी बात, आपका संश्लेष, गोकुल निवास काल में मक्खन के समान मुझे अत्यन्त अभिमत है; यह कहते हुए भगवान् ने श्रीसूरि को हृदय से लगाया । एवं प्रकार से इस दशक में प्रभु के 'शील' गुण का अनुभव किया जा रहा है ।
+
+</details>
+</details>
+
+<details><summary>ईडु (Rangaswami en) - प्रवेशम्</summary>
+
+[[P505]]
+
+**Śrī Lakṣmī, the Goddess of Fortune**  
+**Homage to Śrī Rāmānuja, who is endowed with the grace of the Goddess Śrī Lakṣmī**  
+**Long Live, the Flowery Feet of Māṟaṉ**
+
+**FIFTH DECADE (1.5)**
+
+**INTRODUCTION**
+
+**Nammāḻvār has gained the parajñāna through the bhakti**
+
+Nammāḻvār, in the first decade declared that, those who surrendered to the holy feet of the Lord Śrīman Nārāyaṇa shall not have demerits. He, in the second decade conveyed the truth that, since surrendered to the holy feet of [[Puruṣothama|Puruṣottama]], the phala ‘fruit’ will be certainly obtained. He, in the third decade has specified that, since the Lord, out of His saulabhyaguṇa takes the avatāras, the devotees are loyal to them. He, in the fourth decade has asserted that, since the Lord magnanimously forgives the demerits of His devotees, definitely the fruit will be attained. Nammāḻvār through this decade glorifies that, the Lord is such a śīlavāṉ ‘humble one to mix with everybody’ and He convinces His devotees, who even move away from Him by thinking of their lowliness[^1_5_1]. In this context, the Lord shows His ‘emptiness’ to the devotees. The Lord’s emptiness means that, He will never be [[ideal|idle]] without His devotees. If the situation is as such, there is a question, ‘in the previous decade, the Āḻvār, out of overwhelmed desire for union with the Lord sent the messengers, but, over here, what is the reason to move away from the side of Lord?’. The Āḻvār, previously out of love, sent the messenger to the Lord, but, over here, he out of his jñāna moves away from Him. ‘Is the Āḻvār possessing [[P506]] both the qualities?’. As said, ‘the Lord dispels all doubts and grants pure knowledge’ (TVM 1.1:1), since the Lord provided him the pure knowledge, he gained the parajñāna, which is matured through the bhakti. Also from this, it is derived that, because of this parajñāna, the Āḻvār possessed both the qualities of love and the jñāna.
+
+[^1_5_1]: By thinking of the Āḻvār’s words, toḻutu eḻu ‘Oh! My mind, to arise from the banks of great oceanic births, let you worship the brightest brilliance of gracious feet of the Lord Śrīman Nārāyaṇa’ (TVM 1.1:1), the Commentator comments, ‘those who are surrendered to the holy feet of the Lord Śrīman Nārāyaṇa shall not have demerits’. By minding the Āḻvār’s words, paṟṟilaṉ īcaṉum, muṟṟavum niṉṟaṉaṉ ‘the supreme Lord, being solely attached with His devotees, ’He is All-in-one worldly things’ (1.2:6), he states, ‘since surrendered to the holy feet of [[Puruṣothama|Puruṣottama]], the phala ‘fruit’ will be certainly achieved’. He, by thinking of the Āḻvār’s words, ākkai, viṭumpoḻutu eṇṇē ‘once you dedicate yourself to Him, all your sins will be ceased, await then, the day when the physical body falls [[of|off]]’ (1.2:9), comments, ‘the fruit will be certainly achieved’. The Commentator, by thinking of the Āḻvār’s words, ēḻ ulakattavar perumāṉ ‘master of the cetanas, the residents of immeasurable seven types of the worlds (1.4:11), comments, ‘since the Lord magnanimously forgives the demerits of His devotees, definitely the fruit will be attained’. By thinking of the Āḻvār’s words, tiruvaṭiyāl tāyōṉ ‘He is the mother of all the ātmas’ (TVM 1.5:3), the Commentator comments the Lord as, śīlavāṉ.
+
+**Nammāḻvār started to leave from the Lord Śrīman Nārāyaṇa’s side**
+
+If asked, ‘how the Āḻvār through this decade appropriately explains the Lord’s śīlam?’. In the previous decade, the Āḻvār sent the messengers to the Lord for his union with Him. As in response, the Lord with very hurriedly, i.e., literally with cloth and hair flying loose arrived at the Āḻvār’s place as He came to rescue the elephant, [[Gajenrdrāḻvāṉ|Gajendrāḻvāṉ]]. At that time, the Āḻvār personally observed the Lord’s greatness as well as his current nature of being bound with the śarīra. At that time, he thought as, ‘just like destroying the graceful person’s taṇṇīrpantal ‘place where drinking water, butter milk etc., are given to passers by during the hot season’, I should not approach the Lord, who is praised by the nityasūris. So it is better to leave the place’. If asked, ‘is it possible for the Āḻvār to survive after leaving the place? and what would be happening if he leaves away from the Lord?’. Definitely he will be dead. ‘Then why did he leave the place?’. It is answered that, those who wish to glorify his master, wouldn’t give much importance to his personal loss. Once Śrī Rāma and the [[Devadhūtha|Devadūta]] ‘heavenly messenger’ have discussed some personal matters in private quarters. At that time, the [[Devadhūtha|Devadūta]] instructed Śrī Lakṣmaṇa not to allow anybody inside the room and if anybody entered, then the death sentence will be given to him. But, unfortunately, [[Dhurvāsa|Durvāsa]] Ṛṣi wanted to enter the private quarters. At that time, Śrī Lakṣmaṇa feared much that, if he denied [[Dhurvāsa|Durvāsa]], definitely he might have cursed him, then, that would cause pain to Śrī Rāma. So, Śrī Lakṣmaṇa permitted the Ṛṣi to enter the room. Then, he also entered the room to accept the punishment. At that time, Śrī Lakṣmaṇa prayed Śrī Rāma as, ‘Oh!, the great king, if you have any love or affection for me, it is better for you to satisfy your promise by fearlessly slaying me’[^1_5_2]. As such, there is also another incident occurred in Śrī Rāmāyaṇa. When Sītāprāṭṭī was left alone in the banks of Gaṅgā, she assured Śrī Lakṣmaṇa, ‘Oh!, the Saumitri, I shall just renounce my life in the waters [[P507]] of Jāhnavī? But, I desist from this for it shall bring about the termination of my husband’s race’[^1_5_3]. Just like Śrī Lakṣmaṇa and Sītāprāṭṭī[^1_5_4] who gave importance to the glory of Śrī Rāma, Nammāḻvār also thought as, ‘like throwing milk hedge in a pond[^1_5_5] and mixing the poison in ambrosia, it is not appropriate to approach the Lord, who is enjoying by the nityasūris’. So, the Āḻvār, by giving importance to the glory of the Lord, started to leave from Him.
+
+[^1_5_2]:
+    > “Yadi prītir mahārāja yadyanugrāhyatā mayi/  
+    > jahi mām nirviśaṅkastvam pratijñāmanupālaya//”  
+    > — *Śrī Rāmāyaṇa [[Uattara-Kāṇḍa|Uttara-Kāṇḍa]]* 106:4.
+
+[^1_5_3]:
+    > “Na [[khaldvadyaiva|khalvadyaiva]] saumitre jīvitam jāhnavījale/  
+    > tyajeyam rāghavam vamśe bharttur mā parihāsyati//”  
+    > — *Śrī Rāmāyaṇa [[Uattara-Kāṇḍa|Uttara-Kāṇḍa]]* 48:8.
+
+[^1_5_4]: In this place, Sītāprāṭṭī thought as, ‘if I died, the world shall find fault with Śrī Rāma. Since I shall not become as the cause for the demerit of him, I am living’. Note: If Sītāprāṭṭī gives up her life, then the world will give up the reputation toward Śrī Rāma (nāṉ (Sītāprāṭṭī) jīvitattai [[tyjittāl|tyajittāl]] [[perumālai|perumāḷai]] (Śrī Rāma) lōkam tyajikkum (Bhagavadviṣayam vol.1B, (1999), op.cit., p. 674).
+
+[^1_5_5]: The Commentator used the Tamiḻ word, ‘ūruṇi’ to refer to the pond. Here, ‘ūruṇi’ denotes that, it is the water source for the public.
+
+**Among the devotees, nobody is disqualified to approach the Lord**
+
+When the Āḻvār is leaving, the Lord, by thinking as, ‘Oh! I cannot lose him’, asked him, ‘do you think to leave Me?’. The Āḻvār responds, ‘yes I, the servant of You wishes to leave You’. The Lord reacts, ‘you, think that, your service shall degrade Me by leaving from My side, if so, then, the others also by assuming that, those who are well versed with the jñāna and the [[anuṣṭāṇa|anuṣṭhāna]] alone can reach over Me, then, shall leave Me. On the other hand, if you, by considering yourself as lowly servant of Myself, approach me, then, others shall feel that, all, without the variations of high or low, pleasant or unpleasant can easily approach Me[^1_5_6]. So, if you leave, then, it shall cause real embarrassment to Me! Moreover, I have established the fact, that, nobody is disqualified to approach Me. Have you not notice that, I, while simply measuring the world, without identifying the good and bad put My lotus feet upon everyone?’.
+
+[^1_5_6]: The Lord Śrīman Nārāyaṇa is so generous for all. It indicates the truth that, all have to place themselves to the hospitable feet of the Lord.
+
+**‘Presence of Nammāḻvār by the side of Lord Śrīman Nārāyaṇa’ is His dhārakam**
+
+The Āḻvār, after hearing the Lord’s graceful words thought to approach Him. Though he thought as such, even then, he unnecessarily wished to leave the Lord. At that time, the Āḻvār thought, ‘if the Lord gets gratefulness out of my approach to Him, then, it shall mean that, He didn’t have such glorious previously. Since it is also not acceptable, it is still better to leave Him’. So, once again the Āḻvār started to leave from the side of the Lord[^1_5_7]. At that time, the Lord asserted the Āḻvār, ‘though you are thinking as a lowly personality, then, you should understand my divine status, i.e., your association is My dhārakam ‘that which serves to cross or overcome and sustenance’, like butter at Tiruvāyppāṭi. Even then, if you [[P508]] want to leave me, you will also go to the hell like the thieves, who took away the butter from me at Tiruvāyppāṭi. So, if you leave Me, then it causes My glorified sustenance will be questionable’. Thus, the Lord by all means convinced Nammāḻvār and made him as His associate for always.
+
+[^1_5_7]: By thinking of the line, aṭiyeṉ ciṟiya jñāṉattaṉ, aṟital ārkkum ariyāṉai - aṭiyēṉ [[kāṇpā|kāṇpāṉ]] alaṟṟuvaṉ ‘Alas! When even great minds fail to understand him, I, of lowly intellect, weep to see him’(TVM 1.5:7), the Commentator specifies the Āḻvār’s status as, ‘once again Āḻvār started to leave from the side of the Lord’.
+
+**The Lord’s act is comparable with Śrī Rāmāyaṇa and Bhagavad Gītā**
+
+The above said act of the Lord making the Āḻvār to be with Him shall be comparable with the incidents of Śrī Rāmāyaṇa and the [[Bhagvad|Bhagavad]] Gītā. As expressed in Śrī Rāmāyaṇa, ‘Vibhīṣaṇa has come here as friend so I cannot forsake him by any means. And if he has come with any evil intent it is not culpable for the pious to afford him shelter’[^1_5_8], like Śrī Rāma associated with Vibhīṣaṇa, the Lord made association with the Āḻvār. In [[Bhagvad|Bhagavad]] Gītā, it is stated that, Arjuna, by thinking, ‘I don’t want to get great wealth to rule the country as king out of the killing of my kiths and kins’, stood [[ideal|idle]] with the mind of not to fight. At the time the Lord Kṛṣṇa cleared his doubts and convinced him to fight. Then Arjuna, as praised, ‘Oh!, infallible one, by your grace my illusion has been dispelled and I am situated in knowledge. I am now free from doubts and I shall act according to your instructions’[^1_5_9], started to fight with the grace and guidance of the Lord Kṛṣṇa. Like the Lord Kṛṣṇa nullified Arjuna’s doubts, the Lord Śrīman Nārāyaṇa also wiped out all the doubts of Nammāḻvār and made association with the Āḻvār. Thus, the Commentator affably described the Lord’s glorified wisdom and His wishful association with Nammāḻvār[^1_5_10].
+
+[^1_5_8]: See the reference number 31 of the third decade.
+
+[^1_5_9]:
+    > “[[Naṣto|Naṣṭo]] mohas smṛtirlabdhā tvatprasādānmayācyuta/  
+    > sthitoasmi gatasandehaḥ kariṣye vacanam tava//”  
+    > — *Bhagavad Gītā* 18:73.
+
+[^1_5_10]: By minding, cārnta iru val viṉaikaḷum carittu māyap paṟṟu aṟuttu ‘deriving out my twin karmas, he cut asunder my Māyā-bonds’ (TVM 1.5:10), the Commentator points out as, ‘the Lord’s wishful association with Nammāḻvār’.
+</details>
+</details>
+</details>

@@ -2,12 +2,15 @@
 title = "०८ पञ्चीकरणम् पाकश् च"
 
 +++
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 १३. पञ्चीकरण-प्रक्रियया सर्व-भूतेषु सर्व-गुणानां विद्यमानत्वेऽपि  
 प्राधान्याभिप्रायेण +उक्तम् इति  
 न विरोधः ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
@@ -39,10 +42,21 @@ title = "०८ पञ्चीकरणम् पाकश् च"
 अतएव यह कैसे कहा जा सकता है कि पृथिवी उत्पत्ति-काल में नीली थी, उसका नील रूप स्वाभाविक है, पाकज नहीं ? तो इसका उत्तर है कि जिस प्रकार उत्पन्न होते समय में जल अभास्वर- शुक्ल नामक गुण से तथा शीतस्पर्श से युक्त रहता है, उसी प्रकार यह मानना चाहिए कि उत्पन्न होते समय पृथिवी नील रूप से युक्त होती है । 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+When smell is perceived in air, water, and the like, it is due to association with earthly particles; the attribution is secondary, like the expression “the iron burns” when fire associated with the iron is what actually burns.
+</details>
 
 <details><summary>मूलम्</summary>
 
 पञ्चीकरणप्रक्रियया सर्वभूतेषु सर्वगुणानां विद्यमानत्वेऽपि प्राधान्याभिप्रायेणोक्तमिति न विरोधः ।  
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+13. According to *pañcīkaraṇa*, all these qualities are present in all the gross elements. Yet when a particular quality is said to belong specifically to one element, this refers to its predominance there.
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -54,11 +68,12 @@ title = "०८ पञ्चीकरणम् पाकश् च"
 इति गन्धः ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>अण्णङ्गराचार्यः</summary>
  
 **'पीलुपाके'**ति । पीलुः परमाणुः । तत्र पाक इति काणादानां मतम् । सच्छिद्रे पिण्डे अग्न्यवयवसम्पर्कादेव पूर्वरूपनाशरूपान्तरोत्पत्त्युपपत्तेः पूर्वपिण्डनाशो नाभ्युपेय इत्याशयः । आश्रयः पिण्डः, (घटादिः) ।  
 </details>
-
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
@@ -67,7 +82,6 @@ title = "०८ पञ्चीकरणम् पाकश् च"
 गुणान्तरों की उत्पत्ति उपपन्न हो जाने के कारण,  
 पिलुपाक, पिठरपाक आदि को मानने वालों के मत का निरास हो जाता है । 
 </details>
-
 
 <details><summary>शिवप्रसादः (हिं) - टिप्पनी</summary>
 
@@ -162,11 +176,22 @@ title = "०८ पञ्चीकरणम् पाकश् च"
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+13. Although, through the process of *pañcīkaraṇa*, all the qualities are in some sense present in all the gross elements, the foregoing statements assigning a particular quality to a particular element are made with reference to predominance. There is therefore no contradiction. Other qualities arise through transformation. Since this can be explained without supposing the destruction of the underlying substratum, the doctrine of those who hold that cooking transforms atomic particles themselves (*pīlu-pāka-vāda*) is rejected. This completes the exposition of smell.
+</details>
 
 <details><summary>मूलम्</summary>
 
 पाकाद्गुणान्तरोत्पत्तिः स्वाश्रये ।  
 स्वाश्रयनाशाभावादेवोपपत्तेः पीलु (पाकवादि) पाकादिमतनिरासः ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+Hence there is no contradiction. Other qualitative variations arise through transformation or cooking. Further qualities can arise through processes such as heating without requiring the destruction of the underlying substance. The doctrine of *pīlu-pāka*, according to which the ultimate particles themselves must be destroyed or radically transformed in cooking, is therefore rejected. This completes the treatment of smell.
+</details>
+
 </details>
 
 

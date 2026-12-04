@@ -86,6 +86,22 @@ O my dear son, that is what I did to you!”
 
 विधियिल्लदॆ हीगॆ रामनन्नु काडिगॆ कळुहिसिकॊट्ट बळुक, तायियाद कौसल्यॆ अवनन्नु नॆनॆनॆनॆदु विलपिसुत्ताळॆ. अवळॆन्नुत्ताळॆ-”ओ नन्न ऒळ्ळॆय मगनाद रामने, निन्न युवराजपट्टाभिषेकवन्नु नोडि नलियुव बदलागि निन्नन्नु काडिगॆ अट्टि दुःखिसुव दौर्भाग्य ननगॆ ऒदगितल्ला\!”
 </details>
+
+<details><summary>माधवक्कण्णन् (En)</summary>
+
+[[P175]] King Dasaratha laments for having sent Rama to the forest (from the words of Kulasekara perumAn)
+
+After enjoying Krishna as a child, Kulasekara AzhwAr is attracted by Lord Rama as a child. Posing himself as the mother Kowsalya, he burst out with great joy singing the lullabies for Lord Rama. The ten verses devoted for this purpose contain a poetic description of the important divine deeds performed during the Ramavatharam.
+
+When Kulasekara AzhwAr thinks of Rama as a prince, he is attracted by the motive of father-son, as different from mother-child role. He identifies himself with Dasaratha, who banished his dearest son Rama to the DhaNdakaraNya forest and suffered the grief of separation. In order to express his feeling over this tragic event, AzhwAr in the words of Darasaratha king pours out his sorrow in ten verses. A really soul stirring set of verses! It brings tears to our eyes when we recite the verses.
+
+वऩ्ताळिऩ् इणै वणङ्कि * वनळकरम् तॊऴुतेत्त मऩ्ऩऩ् आवाऩ्-  
+निऩ्ऱायै* अरियणैमेल् इरुन्तायै* नटॆुङ्काऩम् पटरप्पोकु-  
+ऎऩ्ऱाळ्,* ऎम् इरामावो* उऩैप् पयन्त कैकेचि तऩ्चॊऱ् केट्टु*  
+नऩ्ऱाक नाऩिलत्तै आळ्वित्तेऩ्* नऩ्मकऩे उऩ्ऩै नाऩे (2)  
+
+9.1 vanthaaLin iNai vaNangi vaLanagaram thozhudhEttha mannan aavaan ninRaayai ariyaNaimEl irundhaayai nedungaanam padarap pOku yenRaaL,yem iraamaavO unaippayandha kaikEsi thansoR kEttu nanRaaga naanilatthai aaLvitthEn nanmaganE unnai naanE (2) 9.1 [[P176]] Source of Joy -SrI Rama of vaduvoor 176 [[P177]] My Raamaa! You, who should have been sitting on this strong throne; the local rulers and chieftains falling at your feet out of respect and reverence, who is source of joy to me, who should have been coronated as a king- have been asked to go to the forest. What a pity, I banished you to the impenetrable forest yielding to the words of your step mother Kaikeyi! Oh my son, the one who always obeys me and my words always! I have very beautifully made you as the king for this earth.
+</details>
 </details>
 ## ०२ वॆव्वायेन् वॆव्वुरैकेट्टु
 
@@ -172,6 +188,16 @@ What can I do?”
 
 कुलशेखररु कौसल्यॆय ध्वनियॊन्दिगॆ तम्म ध्वनियन्नू कूडिसुत्तिद्दारॆ ऎन्निसुत्तदॆ. “निन्न कालुगळिगॆ ऎष्टु नोवागिदॆयो\! कल्लुमुळ्ळुगळिरुव कग्गाडिनल्लि तिरुगाडिदॆयल्ला\! निन्न पादगळन्नु हिसुकले, तॊळॆयले? निन्न कष्टवन्नु नीगिसलु नानॆन्थ सेवॆसल्लिसलि? निन्नॊडनॆ नानु इरुवन्तॆ आगलिल्लवल्ला\! निन्नॊडनॆ इद्दुकॊण्डु, निनगॆ सेवॆ माडुत्ता इरुवुदर बदलागि व्यर्थवाद जीवनवन्नु नडसुवुदरिन्द एनु प्रयोजन? नन्न दैववे, नन्न रामने, नानेनुमाडलि?” मातृवात्सल्यद भक्तिय ऒन्दु निदर्शन इदु ऎन्नबहुदु.
 </details>
+
+<details><summary>माधवक्कण्णन् (En)</summary>
+
+[[P177]] वॆव्वायेऩ् वॆव्वुरै केट्टु* इरुनिलत्तै वेण्टाते विरैन्तु* वॆऩ्ऱि-  
+मैवाय कळिऱु ऒऴिन्तु तेरॊऴिन्तु मावॊऴिन्तु* वऩमे मेवि*  
+नयॆ्वाय वेल् नटॆुङ्कण्* नेरिऴैयुम् इळङ्कोवुम् पिऩ्पु पोक*  
+ऎव्वाऱु नटन्तऩै ऎम् इरमावो* ऎम्पॆरुमाऩ् ऎऩ्चॆय्केऩे  
+
+9.2 vevvaayEn vevvurai kEttu irunilatthai vENdaathE viraindhu venRi maivaaya kaLiRu ozhindhu thErozhindhu maavozhindhu vanamE mEvi neyvaaya vEl nedungaNN nErizhaiyum iLangOvum pinpu pOga yevvaaRu nadandhanai yem iramaavO yemperumaan yenseykEnE 9.2 My Raamaa! Listening to my cruel words from this mouth and not desirous of ruling the kingdom, leaving all the strong mountain like horses, elephants, chariots, that can enable you to attain victory effortlessly, you proceed towards the forest immediately along with large, spear like eyed SitA PiraaTTi and the darling younger brother. How did you dare proceed to the forest? How did you choose to go to the forest? Forsaking all those affectionate citizens of Ayodhya, how did you go? How did you walk through the rugged paths with Sita? Oh my master! What will I do? You are the savior of mankind.
+</details>
 </details>
 ## ०३ कॊल्लणैवेल् वरिनॆडुङ्गण्
 
@@ -252,6 +278,16 @@ O dark king of the dynasty of Kahustha?”
 <details><summary>गरणि-विस्तारः - DP_७३२ - ०३</summary>
 
 कौसल्यॆयु तन्न प्रीतिय मगनाद श्रीरामनन्नु काडिगॆ कळुहिसिद बळिक. काडिनल्लि अवनु पडबहुदाद कष्टगळन्नु नॆनॆनॆनॆदु दुःखिसुत्ताळॆ. कौसल्यॆ हेळुत्ताळॆ-”मगने ऎन्थ समर्थनु नीनु\! बिल्लन्नु बग्गिसि, अदक्कॆ बाणतॊडिसि, सदा सन्नद्धनागिरुवॆ. दृढवाद तोळुगळन्नु पडॆदिरुवॆ. इल्लि, नम्मॊडनॆ नीनिरुवाग ऎल्ल बगॆयल्लू सुखवागि बाळुवुदन्नु कलितिद्दॆ. निनगॆ मलगलु सुप्पत्तिगॆयित्तु. बरिगालिनल्लि नीनु नडॆयुत्तले इरलिल्ल. ईग निन्न गतियन्नु नॆनॆदु ननगॆ बलु दुःखवागुत्तदॆ. कडुपापि नानु\! निन्नन्नु काडिगॆ अट्टिदॆनल्ला\! काडुमृगगळिन्द तुम्बिरुव दट्टवाद काडिनल्लि नीनु बरिगालिनल्लि अलॆदाडुत्ता, मरद नॆरळिनल्लि ऒरटु कल्लिनमेलॆये मलगि नीनु निद्रिसुवुदन्नु कलियबेकायितल्ला\! कडुकष्टद जीवनक्कॆ नीनु हेगादरू हॊन्दिकॊळ्ळुत्तीयो\! ऎष्टॆष्टु कष्टपडुत्तीयो\! ऎष्टु सङ्कटवन्ननुभविसुत्तीयो\!”
+</details>
+
+<details><summary>माधवक्कण्णन् (En)</summary>
+
+[[P178]] कॊल्लणै वेल् वरिनटॆुङ्कण्* कोचलैतऩ् कुलमतलाय् कुऩिविल् एन्तुम्*  
+मल्लणैन्त वरैत्तोळा* वल्विऩैयेऩ् मऩमुरुक्कुम् वकैये कऱ्ऱाय्*  
+मॆल्लणैमेल् मुऩ्तुयिऩ्ऱाय् इऩ्ऱु इऩिप्पोय्* वियऩ्काऩ मरत्तिऩ् नऴील्*  
+कल्लणैमेल् कण् तुयिलक् कऱ्ऱऩैयो* काकुत्ता करिय कोवे 9.3  
+
+kollaNai vEl varinedungaN kOsalaithann kulamathalaai kunivil yEndhum mallaNaindha varaitthOLaa valvinaiyEn manamurukkum vagaiyE kaRRaai mellaNaimEl munthuyinRaai inRu inippOi viyankaana maratthin neezhal kallaNaimEl kaNthuyila kaRRanaiyO kaakutthaa kariya kOvE 9.3 Oh Rama! The darling son of Kosala kulam- the lineage of Kowsalya, long eyed lady! The Lord with strongest shoulders carrying the divine bow! Even this mahaapaapi’s stone heart gets melted at you. Kaakustha! Dark coloured handsome one! My Master! How can you, who had spent all the earlier years sleeping on royal soft beds, sleep now in the forest under the shade of the trees on the bed made of dry leaves and rocky stones?
 </details>
 </details>
 ## ०४ वापोहु वाविन्नम्
@@ -344,6 +380,16 @@ yet my heart does not split in two:"
 
 कौसल्यॆ परितपिसुत्ताळॆ-”ओ नन्न रामा, निन्न प्रीतिय तन्दॆ निन्न अगलिकॆयन्नु तडॆदुकॊळ्ळलारदॆ तीरिकॊण्डरु. नानादरो इन्नू उळिदिद्देनॆ. निन्नन्नु अगलिद बळिक नन्न ऎदॆ ऎरडागि ऒडॆदु होगलिल्लवल्ला\! कडुपापि नानल्लवे?”
 </details>
+
+<details><summary>माधवक्कण्णन् (En)</summary>
+
+[[P178]] वापोकु वा इऩ्ऩम् वन्तु ऒरुकाल् कण्टुपो * मलराळ् कून्तल्*  
+वेय् पोलुम् ऎऴिल्तोळि तऩ्पॊरुट्टा* विटैयोऩ् तऩ् विल्लैच् चॆऱ्ऱाय्*  
+मापोकु नटॆुङ्काऩम्* वल्विऩैयेऩ् मऩमुरुक्कुम् मकऩे* इऩ्ऱु-  
+नीपोक ऎऩ्ऩॆञ्चम् * इरुपिळवाय्प् पोकाते निऱ्कु माऱे 9.4  
+
+vaapOgu vaa innam vandhu orukaal kaNdupO malaraaL koondhal vEy pOlum yezhilthOLi thanporuttaa vidaiyOn than villaichcheRRaai maapOgu nedungaanam valvinaiyEn manamurukkum maganE inRu [[P179]] neepOga yennenjam irupiLavaai pOgaathE niRkumaaRE 9.4 vA-pOhu-vA innam-thirukkutanthai-ramar [[P180]] Come here; go back; again come back? - I used ask you so that I could keep enjoying your gait and your beauty in the front and the back. Please come and see me again. The Lord, who broke the strong Siva dhanus (bow of Siva) to wed the most beautiful, flower bedecked fragrant haired Sita Piraatti! I am a mahaa paapi. Even that stone heart of mine breaks when I think of your entry into the big forest inhabited by wild elephants.
+</details>
 </details>
 ## ०५ पॊरुन्दार् कैवेल्
 
@@ -427,6 +473,16 @@ Surely I must have done bad karma: What can I do to stop you?”
 रीतियल्लू कुलोत्तमनॆनिसिकॊण्डिद्द तन्न प्रियतमनाद हिरिय मगनन्नु कडुकष्टदल्लि सिक्किसि, अवन कष्टसङ्कटगळन्नु नॆनॆदु दशरथनु दुःखिसुत्तिरुवन्तॆ ई पाशुरदल्लि तिळिसलागिदॆ. धर्मसङ्कटदल्लि सिक्किबिद्दाग, ऎन्थ प्रज्ञावन्तनादरू तप्पु माडुत्तानॆ. अनन्तर, अतीव पश्चात्तापक्कॆ तुत्तागुत्तानॆ ऎम्बुदन्नु इदु तोरिसुत्तदॆ.
 
 दशरथनु हलुबुत्तानॆ-मगने, नानु बलुकॆट्टवनु, महापापि, धर्मिष्ठनाद सुसंस्कृतनाद केकय राजन मगळागि हुट्टिद कैकेयि एको महाक्रूरियागि नडॆदुकॊण्डळु. आ कडुपापिय मातन्नुकेळिद नानु गत्यन्तरविल्लदॆ, निन्नन्नु काडिगॆ होगॆन्दॆ. यारू ऒळहोगलु इच्छिसद भयङ्करवाद काडन्नु नीनु, अवळ मातिनन्तॆ, आशॆयिन्द प्रवेशिसिदॆयल्ला\! दारियुद्दक्कू बलुचूपाद कल्लिन हरळुगळ मेलॆ बरिगालिनल्लिनीनु नडॆदुहोगुवॆयल्ला\! निन्न कोमलवाद पादगळल्लि रक्त सुरियुवुदल्ला\! उरिबिसिलिन बेगॆय जॊतॆगॆ तडॆयलारद हसिवू यातनॆयू कूडिकॊण्डु निन्नन्नु बहळ क्रूरवागि बाधिसुत्तवॆयल्ला\! सुकुमारनाद निन्नन्नु इष्टॆल्ल कष्टगळिगॆ ईडुपडिसिद नानॆष्टु कॆट्टपापि\!
+</details>
+
+<details><summary>माधवक्कण्णन् (En)</summary>
+
+[[P180]] पॊरुन्तार् कै वेल् नुतिपोल् परल्पाय* मॆल्लटिकळ् कुरुति चोर*  
+विरुम्पात काऩ्विरुम्पि वॆयिलुऱैप्प* वॆम्पचि नोय् कूर * इऩ्ऱु -  
+पॆरुम् पावियेऩ् मकऩे पोकिऩ्ऱाय्* केकयर्कोऩ् मकळाय्प् पॆऱ्ऱ*  
+अरुम्पावि चॊऱ्केट्ट अरुविऩैयेऩ्* ऎऩ्चॆय्केऩ् अन्तो याऩे 9.5  
+
+porundhaar kaivEl nudhipOl paralpaaya melladikaL kuruthi sOra virumbaadha kaanvirumbi veyiluRaippa vembasi nOi koora inRu perumpaaviyEn maganE pOginRaai kEkayarkOn makaLaai peRRa arumpaavi soRkEtta aruvinaiyEn yenseykEn andhO yaanE 9.5 The stones in the forest are like the sharp spears that are held by our enemies; they will hurt and prick your heel when you walk on them. Blood would ooze out of those feet. The hot sun would scorch on the top; at the right time you would not get the right food. You would get only those fruits and roots. None would are go to such forest. But you chose to go to such a forest, my darling son! Just because I asked you to go, you went to the forest desirously today. This cruel father of yours listened to that cunning daughter of Kekaya king, Kaikeyi. Oh alas! What will I do?
 </details>
 </details>
 ## ०६ अम्मावॆन्ऱु कन्दऴैक्कुम्
@@ -512,6 +568,16 @@ Surely I have done terrible deeds, yet I am still alive:”
 
 समवाद मट्टवाद नॆलद मेलॆ मनुष्यनु एनु बेकादरू माडबहुदु. अदु अवनिगॆ हितवागिरुत्तदॆ. इळिजारिन नॆलदल्लिरुव मनुष्यनु एनुमाडिदरू अवनिगॆ अदु ऒन्दु बगॆय हिंसॆये आगुत्तदॆ. कौसल्यॆय स्थिति ईग इळिजारिनदु.
 </details>
+
+<details><summary>माधवक्कण्णन् (En)</summary>
+
+[[P181]] अम्मावॆऩ्ऱु उकन्तऴैक्कुम् * आर्वच्चॊल् केळाते अणिचेर् मार्वम्*  
+ऎऩ्मार्वत्तु इटैयऴुन्तत् तऴुवाते* मुऴुचाते मोवातु उच्चि*  
+कैम्माविऩ् नटैयऩ्ऩ मॆऩ्ऩटैयुम्* कमलम्पोल् मुकमुम् काणातु*  
+ऎम्माऩै ऎऩ्मकऩै इऴन्तिट्ट* इऴितकैयेऩ् इरुक्किऩ्ऱेऩे 9.6  
+
+ammaavenRu ugandhazhaikkum aarvachchol kELaadhE aNisEr maarvam yenmaarvaththu idaiyazhundha thazhuvaadhE muzhusaadhE mOvaadhu uchchi kaimmaavin nadaiyanna mennadaiyum kamalampOl mukamum kaaNaadhu yemmaanai yenmaganai izhandhitta izhithakaiyEn irukkinREnE 9.6 appaaa! Aiyaa! ? How nicely and lovingly you used to call me; Happily you used to address me. I am not able to hear such words now. I am not able to immerse into the greatest enjoyment of hugging you tightly with those ornaments on Your chest pressing on my chest. I am not able to smell your forehead embracing You. Not able to enjoy that lovely elephant like manly gait of Yours and unable to relish seeing that most beautiful red lotus face of Yours. My master, my darling son- I performed that cruelest deed of sending You to the forest and am still breathing and not dead yet.
+</details>
 </details>
 ## ०७ पूमरुवुनऱुङ्गुजिपुन् शडैयाप्पुनैन्दु
 
@@ -596,6 +662,16 @@ you are learned men of the Vedas: Tell me!”
 वेदपारङ्गतराद ब्राह्मणरु ज्ञानिगळु. अवरिगॆ नीतियावुदु धर्म यावुदु ऎम्बुदु चॆन्नागि गॊत्तिदॆ. सुमन्त्रनु दशरथन नॆच्चिन मन्त्रि. राजनिगॆ कालक्कॆ सरियाद समञ्जसवाद सलहॆगळन्नु कॊडतक्कवनु अवनु. वसिष्ठरु कुलपुरोहितरु. राजवंशद अभ्युदयवन्ने सदा कोरतक्कवरु अवरु. अदन्ने अवरु सदालक्ष्यदल्लिट्टिरुववरु. रामनिगॆ युवराजपट्टवन्नु कट्टुवुदु युक्तवॆन्दू, धर्मवॆन्दू अवरॆल्ल तिळिदिद्दरु. मुहूर्तवन्निट्टु अदक्कागि ऎल्लवन्नू अणिमाडिकॊण्डिद्दरु.
 
 आदरॆ,अदु कडॆगॆ नडॆदद्दु हेगॆ? अदक्कॆ प्रतियागि अवरेनु माडियारु? कौसल्यॆय प्रश्नॆगळिगॆ उत्तरवेनॆन्दु अवरिगॆ गॊत्तु. अदन्नु हेळिसाधिसुव पुरुषार्थवेनु? रामन्नु काडिगॆ अट्टिद्दू आयितु. अतीववाद दुःखवन्नु तन्दुकॊण्डद्दू आयितु.
+</details>
+
+<details><summary>माधवक्कण्णन् (En)</summary>
+
+[[P181]] पूमरुवु नऱुङ्कुञ्चि पुऩ् चटैयाय्प् पुऩैन्तु* पून् तुकिल्चेर् अल्कुल्*  
+कामर् ऎऴिल् वऴिल् उटुत्तुक् कलऩ् अणियातु *अङ्कङ्कळ् अऴकु माऱि*  
+एमरुतोळ् ऎऩ्पुतल्वऩ्* याऩिऩ्ऱु चॆलत्तक्क वऩन्ताऩ् चेर्तल्*  
+तूमऱैयीर् इतुतकवो* चुमन्तिरऩे वचिट्टऩे चॊल्लीर् नीरे 9.7  
+
+[[P182]] poomaruvu naRunkunji punsadaiyaai punaindhu poondhukilsEr alkul kaamar yezhil vizhal udutthu kalan aNiyaadhu angangaL azhagu maaRi yEmaruthOL yenputhalvan yaaninRu selatthakka vanandhaan sErthal thoomaRaiyeer ithuthagavO sumanthiranE vasittanE solleer neerE 9.7 EmaruthOL enputhalvan-thiruvahindrapuram-ramanavami day Oh vedic Brahmins! Minister Sumanthrar! My Guru Sage Vasishta! That fragrant flower like tresses have changed to matted locks like the sages; discarding the royal clothing and changed into the dress made of hard rough, tough wood peels without wearing the ornaments; the beauty of body still remains unchanged not supplemented by artificial enhancement (with ornaments and royal dresses); My son- of whom even the enemies are scared of- has gone to the forest now. Instead of this oldie who needs to go forest leaving all comforts (as vaanaprastham), without enjoyment of royal facilities and youth, he has gone. Oh erudite scholars, you tell. Is that appropriate or Correct ? Is it raja dharmam?
 </details>
 </details>
 ## ०८ पॊन् पॆऱ्ऱारॆऴिल्
@@ -697,6 +773,16 @@ O Kaikeyi, how could you live happily in this large world?”
 
 बदुकिद्दु, सुखसन्तोषगळिन्द कालकळॆयुत्तिरुवॆयॆन्नुवॆया? ऎल्लवन्नू कळॆदुकॊण्डु, ऎल्लर बायल्लियू बिद्दु, बैगुळन्नु तिन्नुव निनगॆ सुखसन्तोषगळु निजवागि इवॆये? नीने योचिसु, कैकेयी”
 </details>
+
+<details><summary>माधवक्कण्णन् (En)</summary>
+
+[[P183]] पॊऩ् पॆऱ्ऱार् ऎऴिल्वेतप् पुतल्वऩैयुम्* तम्पियैयुम् पूवै पोलुम्*  
+मिऩ्पऱ्ऱा नुण्मरुङ्कुल् मॆल्लियल् ऎऩ् मरुकिकैयुम् * वऩत्तिल् पोक्कि*  
+निऩ्पऱ्ऱा निऩ्मकऩ्मेल् पऴि विळैत्तिट्टु* ऎऩ्ऩैयुम् नीळ्वाऩिल् पोक्क*  
+ऎऩ्पॆऱ्ऱाय् कैकेची* इरुनिलत्तिल् इऩिताक इरुक्किऩ्ऱाये  
+
+9.8 ponpeRRaar yezhilvEdha pudhalvanaiyum thambiyaiyum poovai pOlum minpaRRaa nuNmarungul melliyal yen marukikaiyum vanatthil pOkki ninpaRRaa ninmagan mEl pazhi viLaitthittu yennaiyum neeL vaanil pOkka yenpeRRaai kaikEsee iru nilatthil inithaaka irukkinRaayE 9.8 [Dasaratha curses Kaikeyi for being responsible to send Rama along with his younger brother and Sita] Oh Kaikaeyi! The eldest brother Rama, who had learnt the Vedas and saasthras from the learned teachers, his younger brother Lakshmanan, the most beautiful parrot like sweet talker Sita Piratti, the one who has narrow waist like the lightning, the tender and soft daughter in-law of mine- You had sent all three of them to the cruel forest and wanted to let you dearest loving son Bharatha rule this kingdom; and you want to send me to the upper world unable to bear with all these heart breaking pains of leaving my son. By doing all these-what have you gained, Kaikeyi? You are still living happily on this earth.
+</details>
 </details>
 ## ०९ मुन्नॊरुनाळ् मऴुवाळिशिलैवाङ्गि
 
@@ -783,6 +869,17 @@ O king with long, strong arms:”
 
 दशरथ चक्रवर्तिगॆ हिरिय मगनागि, अयोध्याधिपत्यवन्नु नडसुवुदक्कॆ ऎल्ल विधदल्लू तक्कवनागि, प्रजॆगळिगॆ अच्चुमॆच्चिन युवराजनागबेकागिद्दवनु श्रीराम. अवनन्नु तटक्कनॆ काडिगॆ होगु ऎन्दाग, अदर कडुकष्टगळन्नु अरितवनागिद्दरू अवुगळन्नु लॆक्किसदॆ, तन्न सुखवन्नू, तन्न हिरिमॆयन्नू मरॆतु, वनवासक्कॆ सिद्धनाद. तन्दॆय गौरववन्नू कापाडलु, अवन सत्यवाक्कन्नु नडसिकॊडलु सिद्धनाद मगनन्नु ऎष्टॆष्टु हॊगळिदरू तीरदु. तन्दॆयु निजवागि आशिसबेकाद मग रामनन्तॆ सुपुत्रनागबेडवे\! आद्दरिन्दले, दशरथनॆन्नुवुदु” निन्नन्नु एळु जन्मगळल्लियू मगनन्नागि पडॆदुकॊळ्ळबेकॆम्ब आशॆ नन्नदु”ऎन्दु. तन्दॆय मातन्नु परिपालिसुव सुपुत्रनॊब्बनिवनॆन्दु ऒन्दु जन्मदल्लि मात्रवे हॆसरु बन्दरॆ सालदु. एळुजन्मगळल्लू हागॆये नडॆदु बन्दितॆन्दरॆ, “तन्दॆय मातन्नु मगनु नडसिकॊडबेकु” ऎम्ब विषयक्कॆ अदु उत्तम निदर्शनवागुवुदल्लवे?
 </details>
+
+<details><summary>माधवक्कण्णन् (En)</summary>
+
+[[P183]] मुऩ्ऩॊरुनाळ् मऴुवाळि चिलैवाङ्कि* अवऩ् तवत्तै मुऱ्ऱुम् चॆऱ्ऱाय्*  
+उऩ्ऩैयुम् उऩ् अरुमैयैयुम् * उऩ्मोयिऩ् वरुत्तमुम् ऒऩ्ऱाकक्  
+कॊळ्ळातु*  
+[[P184]] ऎऩ्ऩैयुम् ऎऩ् मॆय्युरैयुम् मॆय्याकक् कॊण्टु* वऩम् पुक्क ऎन्ताय्*  
+निऩ्ऩैये मकऩाकप् पॆऱप् पॆऱुवेऩ्* एऴ्पिऱप्पुम् नटॆुन्तोळ् वेन्ते 9.9  
+
+munnorunaaL mazhuvaaLi silaivaangi avan thavatthai muRRum seRRaai unnaiyum un narumaiyaiyum unmOyin varutthamum onRaagak koLLaathu yennaiyum yen meyyuraiyum meyyaagak koNdu vanam pukka yenthaai ninnaiyE maganaakap peRappeRuvEn yEzhpiRappum nedunthOL vEndhE 9.9 That day- You took Parasurama’s bow and you could tame him and his tapO bhalam (the power of his penance) with your divine arrow. Such a strong one! Your lienage, Your status, position, Your power without thinking of any of these; without thinking even for a fraction of a second about my heart breaking pains of separation from you, and the grief of Your mother Kowasalya; You proceeded to the dense forest merely because I have uttered a word (that was forced and thrust upon me) and You blindly followed me and my word as the Only thing to be obeyed. My dearest master! Appaa Raamaaa! Strong large shouldered king! May I be blessed to be Your father in all my future births PLEASE. That would be my parama bhaagyam. Where and who else can one get such a son?
+</details>
 </details>
 ## १० तेनहुमामलर् क्कून्दल्
 
@@ -862,6 +959,17 @@ O king of the dynasty of Manu:”
 <details><summary>गरणि-विस्तारः - DP_७३९ - १०</summary>
 
 युवराज पट्टाभिषेकक्कॆ ऎल्लवू अणिगॊण्डित्तु. अयोध्यानगरवन्नु अलङ्करिसि सिद्धपडिसिद्दरु. आग केळिसितु गूनु देहद तॊत्तिन पिसुमातु\! अदन्नु पट्टुहिडिदु साधिसिकॊण्डळु कैकेयी. पाप\! दशरथनेनु माडियानु\! ऎन्दो हिन्दॊम्मॆ अवनन्नु कष्टदिन्द पारुमाडिद कैकेयिगॆ अवळु कोरिद ऎरडु वरगळन्नु कॊडुवुदागि मातुकॊट्टिद्दनु. अदन्ने ईग नडसिकॊडु ऎन्दळु कैकेयि\! आ मातिनन्तॆ, युवराजनागबेकागिद्द रामनु वनवास माडबेकायितु. रामनु तन्दॆ कॊट्टमातन्नु नडॆसिकॊडलु सन्तोषदिन्द काडिगॆ हॊरडलुसिद्धनादनु. सुन्दरियरू सद्गुणवतियरू आद तायि कौसल्यॆगू तायि सुमित्रॆगू कडु दुःखप्राप्तवायितु. तनगॆ अत्यन्त प्रियनाद रामनिगॆ तुम्ब केडु माडिदुदागि भाविसि दशरथनु मरुगिदनु. रामनिल्लद नगर ऎष्टु सुन्दरवादरेनु? ऎष्टु अलङ्कृतवादरेनु? अवनुहेगॆ अदन्नु अलक्षिसि, काडिन वासवन्ने आशिसि, हॊरटुबिट्टनो तानू हागॆये रामनिल्लद अयोध्यॆयन्नु तॊरॆदु, मेलण लोकवासक्कॆ हॊरटुबिडुवुदागि दशरथनु निर्धरिसिदनु. रामनिल्लद कडॆ बदुकि दुःखिसुत्तिरुवुदर बदलागि मरणवे लेसल्लवे\! रामन मेलण दशरथन वात्सल्यद मितियॆष्टॆम्बुदन्नु इदु सूचिसुत्तदॆ.
+</details>
+
+<details><summary>माधवक्कण्णन् (En)</summary>
+
+[[P184]] तेऩकु मामलर्क् कून्तल्* कौचलैयुम् चुमित्तिरैयुम् चिन्तै नोव*  
+कूऩुरुविऩ् कॊटुन् तॊऴुत्तै चॊऱ्केट्ट* कॊटियवळ्तऩ् चॊऱ्कॊण्टु*  
+इऩ्ऱु-  
+काऩकमे मिकविरुम्पि* नी तुऱन्त वनळकरैत् तुऱन्तु* नाऩुम्-  
+वाऩकमे मिकविरुम्पिप् पोकिऩ्ऱेऩ्* मऩुकुलत्तार् तङ्कळ् कोवे 9.10  
+
+[[P185]] thEnagu maamalar koondhal kausalaiyum sumitthiraiyum sinthai nOva koonuruvin kodunthozhutthai soRkEtta kodiyavaLthann soRkoNdu inRu kaanakamE mikavirumbi nee thuRandha vaLanagaraith thuRandhu naanum vaanagamE mikavirumbi pOkinREn manukulatthaar thangaL kOvE 9.10 The biggest and grandest of the kings of Manu kulam! Giving grief and pains to those Kowsalya and Sumithra, listening to the hunch back Manthara’s words, Kaikeyi, the most cruel and cunning one sent you to the forest. You went heeding to her instructions and desirously proceeded to the forest. Ignoring the pomp, grandeur of the kingdom of Ayodhya that is decorated for your ascension to throne, You proceeded to that forest. Let me also go desirously to that upper world (being unable to bear any more of the separation from you) Grandest of the kings of manukulam-thillaivilagam Ramar
 </details>
 </details>
 ## ११ एरार्न्द करुनॆडुमालिरामनाय्
@@ -953,6 +1061,18 @@ God Rama of Thillai Chitrakuḍam.
 <details><summary>गरणि-अडियनडे - DP_७४० - ११</summary>
 
 वन्ऱाळ्, वॆव्वाय्, कॊल्लणै, वापोहु, पॊरुन्दार्
+</details>
+
+<details><summary>माधवक्कण्णन् (En)</summary>
+
+[[P185]] एरार्न्त करुनटॆुमाल् इरामऩाय्* वऩम्पुक्क अतऩुक्कु आऱ्ऱा*  
+तारर्न्त तटवरैत्तोळ् तयरतऩ् ताऩ् पुलम्पिय* अप् पुलम्पल् तऩ्ऩै*  
+[[P186]] कूरार्न्त वेल्वलवऩ् कोऴियर्कोऩ् * कुटैक् कुलचेकरऩ् चॊऱ्चॆय्त*  
+चीरार्न्त तमिऴ्मालै इवै वल्लार्* ती नऱॆिक्कण् चॆल्लार् तामे (2) 9.11  
+
+yEraarndha karunedumaal iraamanaay vanampukka adhanukku aaRRaa thaararndha thadavaraitthOL thayarathan thaann pulambiya appulambal thannai kooraarndha vElvalavan kOzhiyarkOn kudaikkulasEkaran soRseydha seeraarndha thamizhmaalai ivaivallaar thee neRikkaNN sellaar thaamE (2) 9.11 When the most divinely beautiful Lord VishNu took avathram as Lord Rama and when he went to the forest as per his avathara mission, his father could not bear the pangs of separation from his son Rama. Dasaratha chakravarrtthi, the mountain like strong shouldered king cried, lamented about Rama leaving him and proceeding to the forest. That laments and bursting out was recited by Kulasekara who is the king of uRaiyoor, and those who read (or recite) these ten verses in chaste Tamil, would never ever go on wrong track in their lives.
+
+[[P187]] 10th Decad - पत्ताम् पत्तु
 </details>
 </details>
 

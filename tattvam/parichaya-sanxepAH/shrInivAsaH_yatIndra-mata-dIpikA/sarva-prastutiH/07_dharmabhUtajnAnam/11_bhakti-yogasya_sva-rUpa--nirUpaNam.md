@@ -11,11 +11,12 @@ title = "११ भक्ति-योगस्य स्व-रूप--नि�
 तैल-धारावद् अविच्छिन्न-स्मृति-सन्तान-रूपः ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>अण्णङ्गराचार्यः</summary>
 
 **स्मृतिसन्ताने**ति । तत्तद्विद्योक्तगुणादिविशिष्टं भगवत्स्मृतिसन्ततिरूपम् इत्यर्थः ।
 </details>
-
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
@@ -109,15 +110,26 @@ title = "११ भक्ति-योगस्य स्व-रूप--नि�
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+8. Knowledge is a quality, because it satisfies the definition: “That which has the nature of depending upon another entity is its quality,” just as a distinguishing attribute and similar properties depend upon their substratum. 9.
+</details>
 
 <details><summary>मूलम्</summary>
 
 २०. भक्तियोगो नाम यमनियमासनप्राणायामप्रत्याहारधारणाध्यानसमाधि- रूपाष्टाङ्गवाँस्तैलधारावदविच्छिन्नस्मृतिसन्तानरूपः ।
 </details>
 
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+Its self-luminosity may also be demonstrated by inference: the cognition under discussion functions independently in producing awareness and practical usage concerning itself; it does not require another cognition of its own class in order to make itself known.
+</details>
+
 <details><summary>वासुदेवः</summary>
 
 **यम-नियमेति** । यमादीनां स्वरूपं योगसूत्रे प्रतिपादितम् । तथा हि - 'अहिंसा-सत्यास्तेय-ब्रह्मचर्यापरिग्रहा यमः' (यो० सू० २।३०) । 'शौच-संतोष-तपः-स्वाध्यायेश्वर-प्रणिधानानि नियमः' (यो० सू० २।३२) । 'स्थिरसुखम् आसनम्' (यो० सू० २।४६) । आस्यते ऽनेनेत्य् आसनं पद्मासनादि । तद् यदा स्थिरं निष्कम्पं सुखम् अनुद्वेजनीयं च भवति तदा तद् योगाङ्गतां भजत इत्य् अर्थः । 'तस्मिन् सति श्वास-प्रश्वासयोर् गतिविच्छेदः प्राणायामः' (यो० सू० २।४९) । तस्मिन् सति, आसन-स्थैर्ये सतीत्य् अर्थः । 'स्व-स्व-विषय-संप्रयोगाभावे चित्तस्य स्वरूपानुकार इवेन्द्रियाणां प्रत्याहारः' (यो० सू० २।५४) । इन्द्रियाणि स्व-स्व-विषयेभ्यः प्रत्याह्रियन्ते प्रतिकूलतया ह्रियन्ते यस्मिन्निति प्रत्याहारः । चक्षुरादीन्द्रियाणां रूपादि-विषय-प्रवृत्त्यभावे सति, इन्द्रियाणि चित्त-स्वरूप-मात्रानुकारीणि यद् भवन्ति स प्रत्याहार इत्य् अर्थः । 'देश-बन्धाश् चित्तस्य धारणा' (यो० सू० ३।१) । ध्येय-स्वरूपे देशे चित्तस्य बन्धो विषयान्तर-परिहारेण यत् स्थिरीकरणं सा चित्तस्य धारणेत्य् अर्थः । 'तत्र प्रत्ययैकतानता ध्यानम्' (यो० सू० ३।२) । तत्र ध्येय-स्वरूपे प्रत्ययस्य ज्ञानस्यैकतानता तद्-आलम्बनतयैव निरन्तरम् उत्पत्तिर् ध्यानम् इत्य् अर्थः । 'तद् एवार्थमात्र-निर्भासं स्वरूप-शून्यम् इव समाधिः' (यो० सू० ३।३) । सम्यग् आधीयत एकाग्री क्रियते यत्र मनः स समाधिर् इति । **साधन-सप्तकेति** । अत्र विवेकादिषु कारणत्वं व्यासज्यवृत्ति, न तु प्रत्येकपर्याप्तम् । 
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -126,21 +138,33 @@ title = "११ भक्ति-योगस्य स्व-रूप--नि�
 अनवसाद+अनुद्धर्ष-रूप-**साधन-सप्तक**-जन्यः ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>अण्णङ्गराचार्यः</summary>
 
 **'विवेके'**ति । विवेकादेः साधनसप्तकस्य भगवद्ध्यानहेतुत्वं वाक्यकारेणोक्तम् । विवृतं च श्रीभाष्ये लघुसिद्धान्ते । जातिदुष्टं कलञ्जादि । आश्रयदुष्टं पतिताद्यन्नम् । निमित्तदुष्टं केशकीटाद्युपहतम् । त्रिविधदोषरहितशुद्धान्नसेवया स्वदेहस्य विविक्तत्वापादनं विवेकः । कामानभिष्वङ्गः - काम्येषु विषयेषु अतिसङ्गराहित्यम् । आलम्बनं शुभाश्रयभूतं भगवद्दिव्यमङ्गलविग्रहादि । विरोधी - भक्तेर्विरोधी । अनुगृहीता - परिनिष्पादिता । दर्शनसमानाकारा - भावनाप्रकर्षाद्विशदावभासरूपा ।
 </details>
-
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
 वह भक्तियोग - विवेक, विमोक, अभ्यास, क्रिया, कल्याण, अनवसाद एवं अनुद्धर्ष - इन सात साधनों से उत्पन्न होता है । 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+Since knowledge possesses states of contraction and expansion, it is also a substance. One should not object that knowledge, being a quality of the self, cannot itself be a substance.
+</details>
 
 <details><summary>मूलम्</summary>
 
 २१. स च विवेकविमोकाभ्यासक्रियाकल्याणानवसादानुद्धर्षरूपसाधनसप्तकजन्यः ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+Objects, lamps, and sense-organs provide comparable cases of things that produce their relevant effects without requiring another homogeneous item.
+</details>
+
 </details>
 
 
@@ -155,6 +179,8 @@ title = "११ भक्ति-योगस्य स्व-रूप--नि�
 **अनुद्धर्षस्** तुष्ट्यभावः -  
 अतिसन्तोषश् च विरोधीत्य् अर्थः ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
@@ -194,15 +220,26 @@ title = "११ भक्ति-योगस्य स्व-रूप--नि�
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+Just as radiance may be both substance and quality, there is no contradiction in one and the same thing possessing both statuses. The definition of substance is “that which serves as the substratum of states.” Moreover, like radiance, knowledge may extend beyond the location of its own substratum. Inferential formulations are as follows: “Cognition, though functioning as a quality, is a substance, because it possesses expansion and similar states, like radiance”; and “Knowledge is a substance because, apart from conjunction and unseen merit, it is a cause of mental impression (*bhāvanā*), like the self.” 10.
+</details>
 
 <details><summary>मूलम्</summary>
 
 २२. तत्र विवेको नाम जात्याश्रयनिमित्तादुष्टादन्नात्कायशुद्धिः । विमोकः कामान-भिष्वङ्गः । अभ्यासः पुनः पुनरालम्बनसंशीलनम् । शक्तितः पञ्चमहायज्ञा- द्यनुष्ठानं क्रिया । सत्यार्जवदयादानाहिंसानभिध्याः कल्याणानि । अनवसादो दैन्याभावः । अनुद्धर्षस्तुष्टयभावः । अतिसन्तोषश्च विरोधीत्यर्थः ।
 </details>
 
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+The eye and illumination are not homogeneous: the eye arises from *ahaṃkāra*, whereas light arises from the principle of *tejas*. 5. The preceding account rejects the doctrines that cognition is momentary; that it endures for only three moments; that empirical cognition, like merely apparent cognition, is false; that the validity of cognition depends upon something external; that cognition itself is the self; and other such theories. 6. A continuous cognition such as “pillar, pillar, pillar...” is one cognition, not a succession of wholly different cognitions. 7. It may be objected that if knowledge is eternal on scriptural authority, distinctions such as waking and deep sleep could not occur. There is no such difficulty. Fire has the capacity to burn, but even when a combustible object is nearby, burning does not occur if a restraining gem or some comparable inhibitor is present. In the same way, the presence or absence of a particular form of *tamas* that obscures knowledge accounts for dream, deep sleep, and the other states. It is also like masculinity and similar capacities, which remain concealed in childhood and become manifest in youth. 8. Whatever by its nature resides in another entity is a quality of that entity, as in the case of qualifying attributes. Since knowledge falls under this definition, knowledge is a quality. 9. Since knowledge undergoes states of contraction and expansion, it is also a substance. One need not object that knowledge cannot be a substance because it is a quality of the self. Radiance provides the model: the same entity can be both a substance and a quality without contradiction. A substance is that which serves as the locus of different states. Moreover, like radiance, knowledge can extend beyond the immediate location of the entity in which it inheres.
+</details>
+
 <details><summary>वासुदेवः</summary>
 
 **जातीति** । जातिदुष्टं कलञ्जगृञ्जनादि । आश्रय-दुष्टं पतितादि-स्वामिकम् । निमित्तदुष्टम् उच्छिष्टादि । एतत्-त्रिविध-दोष-रहिताद् अन्नात् काय-शुद्धिर् विवेक इत्य् अर्थः । **आलम्बनेति** । आलम्बनं शुभाश्रयस् तस्य संशीलनं पुनः पुनः परिशोधनम् । **सत्येति** । सत्यं भूतहितम् । आर्जवं वाक्-कायानामैक-रूप्यम् । दया स्वार्थ-निरपेक्ष-परदुःखासहिष्णुत्वम् । दानं लोभराहित्यम् । अहिंसा कायेन वाचा मनसा च परपीडा-निवृत्तिः । आदिपदाद् अनभिव्यासंग्रहः । अभिध्या परकीये स्वबुद्धिः । यद्वा निष्कलङ्क-चिन्ता । अथवा परकृतापराधचिन्ता । तद्-राहित्यम् अनभिध्या । **दैन्येति** । दैन्यं चाभीष्ट-कार्यप्रवृत्त्यक्षमत्वम् । तच् च देवकाल-वैषम्याच् छोकवस्त्वाद्यनुस्मृतेश् च भवति ।
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -212,6 +249,8 @@ title = "११ भक्ति-योगस्य स्व-रूप--नि�
 स **चान्तिम-प्रत्यय** एतच्-छरीरावसाने वा  
 शरीरान्तरावसाने वा भवति ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>अण्णङ्गराचार्यः</summary>
   
@@ -234,10 +273,21 @@ title = "११ भक्ति-योगस्य स्व-रूप--नि�
 शरीर-पातकाल में भी अपने ध्येय श्रीभगवान् के स्वरूप, रूप, ऐश्वयं तथा संबन्ध आदि का स्मरण होते रहना ही अन्तिम प्रत्यय कहलाता है । अन्तिम प्रत्यय- सम्पन्न योगी ही मोक्षाधिकारी होता है । 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+The knowledge of a liberated self can simultaneously be connected with infinitely many bodies, just as the rays proceeding from an eye, the sun, and similar luminous sources can extend widely.
+</details>
 
 <details><summary>मूलम्</summary>
 
 २३. एवं साधनसप्तकानुगृहीता भक्तिः दर्शनसमानाकारा अन्तिमप्रत्ययावधिका च भवति। स चान्तिमप्रत्यय एतच्छरीरावसाने वा शरीरान्तरावसाने वा भवति ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+This is supported by inferences such as: (1) cognition, though serving as a quality, is a substance because it possesses expansion and other states, like radiance; and (2) knowledge is a substance because, apart from conjunction and unseen causal factors, it serves as a cause of mental impressions, like the self.
+</details>
+
 </details>
 
 
@@ -248,6 +298,8 @@ title = "११ भक्ति-योगस्य स्व-रूप--नि�
 प्रपत्त्य्-अङ्गिका च ।
 </details>
 
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>अण्णङ्गराचार्यः</summary>
 
@@ -265,7 +317,6 @@ title = "११ भक्ति-योगस्य स्व-रूप--नि�
 
 इत्यत्र पर्वभेदास्त्रयोऽपि कीर्तिता इति विभाव्यम् ।  
 </details>
-
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
@@ -304,15 +355,26 @@ title = "११ भक्ति-योगस्य स्व-रूप--नि�
 इन तीन क्रमों वाली भक्ति ही प्रपत्ति का अङ्ग बनती है । 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+11. The words *jñāna*, *mati*, *prajñā*, *saṃvit*, *dhiṣaṇā*, *dhī*, *manīṣā*, *śemuṣī*, *medhā*, *buddhi*, and others are synonyms for cognition.
+</details>
 
 <details><summary>मूलम्</summary>
 
 २४. वेदनध्यानोपासनादिशब्दवाच्या भक्तिः परभक्तिपरज्ञानपरमभक्तिरूपक्रमवती प्रपत्त्यङ्गिका च ।
 </details>
 
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+10. Like rays extending from the eye, the sun, and similar sources, the knowledge of a liberated self is capable of being connected simultaneously with infinitely many bodies. 11. *Jñāna*, *mati*, *prajñā*, *saṃvit*, *dhiṣaṇā*, *dhī*, *manīṣā*, *śemuṣī*, *medhā*, *buddhi*, and similar terms are synonyms denoting cognition.
+</details>
+
 <details><summary>वासुदेवः</summary>
 
 **प्रपत्त्यङ्गकेति** । प्रपत्यङ्गभूतेत्य् अर्थः । 
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -324,6 +386,8 @@ title = "११ भक्ति-योगस्य स्व-रूप--नि�
 “मद्-भक्त-जन-वात्सल्यम्” इत्य्-आदिषु स्तुति-नमस्-कारादिषु च  
 भक्ति-शब्द-प्रयोग औपचारिकः ।+++(5)+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>अण्णङ्गराचार्यः</summary>
  
@@ -343,7 +407,6 @@ title = "११ भक्ति-योगस्य स्व-रूप--नि�
 
 इत्युक्तेषु नवविधेषु च प्रकारेषु प्रीत्या क्रियमाणत्वोपाधिना भक्तिशब्दः प्रयुज्यते । एतेऽपि श्रवणादयः परभक्तेर्निष्पादका मताः, तत्स्वरूपान्तर्गताश्च । मुख्या भक्तिस्तु मोक्षप्रापिका परमभक्तिरित्याशयः । 
 </details>
-
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
@@ -400,13 +463,24 @@ title = "११ भक्ति-योगस्य स्व-रूप--नि�
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+Cognition itself, according to differences of conditioning circumstances, assumes the forms of pleasure, pain, desire, aversion, effort, and so forth. There is no proof for positing something distinct from cognition as that which gives rise to pleasure and the like. Usages such as “I desire” and “I hate” can be explained as referring to particular forms of cognition just like the usage “I remember.” 12.
+</details>
 
 <details><summary>मूलम्</summary>
 
 २५. सा द्विविधा – साधनभक्तिफलभक्तिभेदात् । उक्तसाधनजन्या साधनभक्तिः । फलभक्तिस्तु ईश्वरकृपाजन्या श्रीपराङ्कुशनाथादिनिष्ठा । “मद्भक्तजनवात्सल्यम्” इत्यादिषु स्तुतिनमस्कारादिषु च भक्तिशब्दप्रयोग औपचारिकः ।
 </details>
 
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+Through differences of limiting conditions, cognition itself takes the forms called pleasure, pain, desire, aversion, effort, and so forth. There is no valid means of knowledge establishing some entity other than cognition that produces pleasure and the rest. Expressions such as “I desire” and “I hate,” like “I remember,” can therefore be understood as referring to particular modes of cognition. 12.
+</details>
+
 <details><summary>वासुदेवः</summary>
 
 **साधनमतिर् इति** । सा च व्यासादिनिष्ठा । **श्रीपराङ्कुशनाथादीति** । पराङ्कुशनाथाश् चायं श्रीरामानुजाचार्यात् प्राचीन-तमस् ताम्र-पर्णी-तीर-निवासीति प्रसिद्धिः । 
+</details>
+
 </details>

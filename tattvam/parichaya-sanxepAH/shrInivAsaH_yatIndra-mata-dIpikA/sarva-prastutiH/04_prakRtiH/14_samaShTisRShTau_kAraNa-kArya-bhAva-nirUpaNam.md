@@ -10,6 +10,8 @@ title = "१४ समष्टिसृष्टौ कारण-कार्�
 अनन्तर-सृष्टिर् **व्यष्टि-सृष्टिः** ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>शिवप्रसादः (हिं)</summary>
 
 [[९४]] अनुवाद - उपर्युक्त प्रकार से पञ्चीकृत भूतों से ही ब्रह्माण्ड उत्पन्न होता है । ब्रह्माण्ड की उत्पत्ति से पहले की सृष्टि को समष्टि सृष्टि कहते हैं । ब्रह्माण्ड की उत्पत्ति से बाद की सृष्टि को व्यष्टि सृष्टि कहते हैं ।  
@@ -35,10 +37,19 @@ title = "१४ समष्टिसृष्टौ कारण-कार्�
 सृष्टि दो प्रकार की होती है— समष्टि सृष्टि और व्यष्टि सृष्टि । ब्रह्माण्ड की उत्पत्ति से पूर्व की सृष्टि समष्टि सृष्टि कहलाती है । ब्रह्माण्ड की उत्पत्ति के पश्चात् होने वाली सृष्टि को व्यष्टि सृष्टि कहते हैं ।
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+59. According to modes of birth there are also the divisions *udbhijja* (sprouting from the earth), *svedaja* (arising from moisture), *jarāyuja* (womb-born), and *aṇḍaja* (egg-born). There are also bodies that are *ayoni-ja*, not born through a womb or ordinary generative source.
+</details>
 
 <details><summary>मूलम्</summary>
 
 ५९. एवम् पञ्चीकृतानाम् भूतानामेवाण्डोत्पादकत्वम् । अण्डोत्पादनात् पूर्वसृष्टिः समष्टिसृष्टिः, अनन्तरसृष्टिर्व्यष्टिसृष्टिः ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+59. According to the manner in which bodies are born, they are classified as *udbhijja*, those that sprout forth; *svedaja*, those arising from moisture; *jarāyuja*, those born from a womb; and *aṇḍaja*, those born from eggs. Besides these ordinary modes, there are also bodies called *ayoni-ja*, which are not born from a womb or ordinary generative source.
 </details>
 
 <details><summary>वासुदेवः</summary>
@@ -53,12 +64,16 @@ title = "१४ समष्टिसृष्टौ कारण-कार्�
 ततश् च यथा कश्चिन् मृज्-जलादीन् मेलयित्वैकं द्रव्यं कृत्वा भित्तिं करोति तथैश्वर एतत् सर्वं मेलयित्वा तैर् एकम् अण्डं सृजतीति भावः । 
 </details>
 
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ६०. महद्-आदीनाम् उत्पत्तिर् नाम  
 तालीय-पलाश+++(=पर्ण)+++-ताटङ्क+++(=कुण्डल)+++-न्यायेन +अवस्थान्तरापत्तिर् एव +++(न पदार्थान्तर-सृष्टिः)+++ -  
 सेना-वन-राश्य्-आदि-व्यवहारवत् +++(→क्रोडीकरणम् इव)+++ ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>अण्णङ्गराचार्यः</summary>
 
@@ -74,7 +89,6 @@ title = "१४ समष्टिसृष्टौ कारण-कार्�
 जिस प्रकार सेना, वन, राशि आदि के व्यवहार-स्थल में  
 कारण द्रव्य ही अवस्थान्तर को प्राप्त कर कार्य बन जाते हैं,  
 </details>
-
 
 <details><summary>शिवप्रसादः (हिं) - टिप्पनी</summary>
 
@@ -125,10 +139,21 @@ title = "१४ समष्टिसृष्टौ कारण-कार्�
 कार्यरूप से कोई नवीन पदार्थ उत्पन्न होता हो, ऐसी बात नहीं है ।
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+60. From the gross elements that have undergone *pañcīkaraṇa*, the cosmic egg (*aṇḍa*) is produced. Creation prior to the production of the cosmic egg is called aggregate creation (*samaṣṭi-sṛṣṭi*); creation subsequent to the production of the egg is called individual or differentiated creation (*vyaṣṭi-sṛṣṭi*).
+</details>
 
 <details><summary>मूलम्</summary>
 
 ६०. महदादीनामुत्पत्तिर्नाम तालीयपलाशताटङ्कन्यायेन अवस्थान्तरापत्तिरेव । सेनावनराश्यादिव्यवहारवत् ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+60. The cosmic egg arises from the five gross elements after they have undergone *pañcīkaraṇa*. Creation occurring before the production of the cosmic egg is called *samaṣṭi-sṛṣṭi*, aggregate creation; creation taking place after the production of the egg is called *vyaṣṭi-sṛṣṭi*, differentiated creation.
+</details>
+
 </details>
 
 
@@ -138,6 +163,8 @@ title = "१४ समष्टिसृष्टौ कारण-कार्�
 तत्र पूर्वावस्था-प्रहाणेन विजातीयावस्थान्तर-प्राप्तौ  
 तत्त्वान्तर-व्यपदेशः पृथिवी-पर्यन्त एव ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>अण्णङ्गराचार्यः</summary>
 
@@ -153,10 +180,21 @@ title = "१४ समष्टिसृष्टौ कारण-कार्�
 पृथिवी - पर्यन्त तत्त्वान्तर का व्यपदेश होता है । 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+61. The “production” of *mahat* and the succeeding principles is really their assumption of another state, according to the illustration of the palmyra-leaf ornament (*tālīya-palāśa-tāṭaṅka-nyāya*). It is analogous to usages such as “army,” “forest,” and “heap,” where a new designation follows upon a particular configuration of underlying constituents.
+</details>
 
 <details><summary>मूलम्</summary>
 
 ६१. पूर्वापरावस्थाविशेषसम्बन्धमात्रेण कार्यकारणभेदव्यवहारः । तत्र पूर्वावस्था-प्रहाणेन विजातीयावस्थान्तरप्राप्तौ तत्त्वान्तरव्यपदेशः पृथिवीपर्यन्त एव ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+61. The “production” of *mahat* and the subsequent *tattvas* is their attainment of a different condition, according to the maxim illustrated by an ornament made from a palmyra leaf. It is comparable to the conventional use of collective expressions such as “army,” “forest,” and “heap.” 62. The conventional distinction between cause and effect is made because a substance is related first to a particular earlier state and later to a particular succeeding state.
+</details>
+
 </details>
 
 
@@ -165,15 +203,28 @@ title = "१४ समष्टिसृष्टौ कारण-कार्�
 ६२. इत्थम् प्रकृति-महद्-अहङ्कारैकादशेन्द्रिय--तन्-मात्र-पञ्चक--भूत-पञ्चक--विभागेन चतुर्-विंशति-तत्त्वानि वर्णितानि ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>शिवप्रसादः (हिं)</summary>
 
 इस प्रकार प्रकृति, महान्, अहङ्कार, ग्यारह इन्द्रियाँ, पञ्चतन्मा- त्राएँ तथा पञ्चमहाभूत इस विभाग के अनुसार चौबीस तत्त्वों का वर्णन किया गया । 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+62. The distinction in usage between cause and effect rests merely on association with a particular earlier state and a particular later state. When the previous state is relinquished and a different state of another kind is attained, the designation of a different *tattva* is employed, up to the production of earth.
+</details>
 
 <details><summary>मूलम्</summary>
 
 ६२. इत्थम् प्रकृतिमहदहङ्कारैकादशेन्द्रियतन्मात्रपञ्चकभूतपञ्चकविभागेन चतुर्विंशति तत्त्वानि वर्णितानि ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+When a substance gives up its prior state and acquires another state, one speaks of the production of a new *tattva*. This mode of description continues down to the production of the earth-principle.
+</details>
+
 </details>
 
 
@@ -182,6 +233,8 @@ title = "१४ समष्टिसृष्टौ कारण-कार्�
 ६३. एतेन न्यूनाधिक-सङ्ख्यातत्व-वादिनो बाह्याः पाशुपताश् च निरस्ताः ।  
 परमाणु-कारणत्व-वादिनोऽपि निरस्ताः ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>अण्णङ्गराचार्यः</summary>
 
@@ -208,15 +261,26 @@ title = "१४ समष्टिसृष्टौ कारण-कार्�
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+63. Thus the twenty-four principles have been described under the divisions: *prakṛti*, *mahat*, *ahaṃkāra*, the eleven senses, the five *tanmātras*, and the five gross elements.
+</details>
 
 <details><summary>मूलम्</summary>
 
 ६३. एतेन न्यूनाधिकसङ्ख्यातत्ववादिनो बाह्याः पाशुपताश्च निरस्ताः । परमाणु- कारणत्ववादिनोऽपि निरस्ताः ।
 </details>
 
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+63. In this manner the twenty-four *tattvas* have been described: *prakṛti*, *mahat*, *ahaṃkāra*, eleven senses, five *tanmātras*, and five gross elements.
+</details>
+
 <details><summary>वासुदेवः</summary>
 
 **न्यूनाधिकेति** । शून्यम् एव तत्त्वम् इति शून्य-वादिनो बौद्धाः । अशेष-विशेष-प्रत्यनीकं चिन्-मात्रं ब्रह्मैकम् एव तत्त्वम् इति माया-वादिनः । स्वतन्त्रास्वतन्त्र-भेदेन द्विविधं तत्त्वम् इति पूर्ण-प्रज्ञाचार्याः । पृथिव्य्-आदीनि चत्वारि भूतानि तत्त्वानीति चार्वाकाः । प्रकृत्य्-आदीनि चतुर्विंशति-संख्याकानि तत्त्वानि जीवेन सह पञ्चविंशतिर् इति निरीश्वर-सांख्याः । ईश्वरेण सह षड्विंशतिर् इति सेश्वर-सांख्याः । एते सर्वे निरस्ता इत्य् अर्थः । पाशुपत-मतं च सर्व-दर्शन-संग्रहाद् अवसेयम् । **परमाणु-कारणत्वेति** । नैयायिकाः परमाणूनाम् उपादान-कारणत्वं वदन्ति । तत्र किं परमाणवः सावयवा निरवयवा वा । आद्ये तेषाम् अप्य् अवयवानां सावयवत्वम् इत्य् अनवस्था अन्त्ये परमाणूनां मिथः संयोग एव न संभवति । संयोगो हि किञ्चिद्-अंशावच्छेदेनैव भवति । इतरथा सर्वेषु परमाणुष्व् एक-परमाणु-प्रदेश-मात्र-अवस्थितेषु स्वाधिक-देश-व्यापि-कार्यारम्भो न स्यात् । अवयवास्पृष्टे प्रदेशे ऽवयविनः स्थितेर् अदर्शनात् । न चावयव-नाशाद् अवयवि-नाशे क्षणम् अनाधारो ऽवयवीति वाच्यम् । तथा कल्पनायाम् अपि पूर्वं तन्तु-संधानवच्छिन्न-प्रदेशे पटस्य वृत्तेर् अकल्पनात् । तथा च द्व्यणुकाद्य्-आरम्भानुपपत्तौ मेरु-सर्षपादि-विचित्र-भेदासिद्धिः । किं च दिग्-भेदेन परमाणूनां सावयवत्वावश्यं-भावेन निरवयवत्वं दुर्वचम् इति बोध्यम् ।
+</details>
+
 </details>
 
 

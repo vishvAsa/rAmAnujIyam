@@ -82,6 +82,53 @@ Does his beautiful red coral mouth taste sweet?
 
 आनॆय दन्तवन्नु मुरिद माधव-ऎम्बल्लि कृष्णनन्नु कॊल्लबेकॆम्ब कंसन मोसद जालदल्लि सेरिद्द कुवलयापीडवॆम्ब मद्दानॆय विषय सूचितवागिदॆ.
 </details>
+
+<details><summary>शठकोपः-कल्याणी (En)</summary>
+
+[[P182]] karuppUram nARumO kamalappU nARumO tiruppavaLa SevvAi tAn tittittu irukkumO maruppu oSitta mAdhavan tan vAic cuvaiyum nARRamum viruppuRRu kETkinREn Sol Azhi veN Sa’ngE!
+
+करुप्पूरम् नाऱुमो कमलप्पू नाऱुमो,  
+तिरुप्पवळच् चॆव्वाय्ताऩ् तित्तित् तिरुक्कुमो,  
+मरुप्पॊचित्त मातवऩ्ऱऩ् वाय्च्चुवैयुम् नाऱ्ऱमुम्,  
+विरुप्पुऱ्ऱुक् केट्किऩ्ऱेऩ् चॊल्लाऴि वॆण्चङ्के  
+
+ÔkaruppUram nARumO”
+
+A. TRANSLATION FROM SRI SATHAKOPAN'S TAMIZH TREATISE:  
+
+In the first pASuram of the seventh tirumozhi, kOdai asks pA’ncajanyam about kaNNan's adharAmRtam with great longing: “Oh, white conch, who has the blessing of getting the sambandham of kaNNan's beautiful lips. I would like to ask you this: please tell me how the taste of the adhara-s (lips) of kaNNapirAn (who killed the elephant, kuvalayApIDam, by breaking its tusks) is, since you are the most experienced one in this regard. Does the fragrance of bhagavAn's mouth resemble that of kaRpUram (edible camphor - paccaik kaRpUram in tamizh)? Or, is it like the sugandham emanating from freshly blossomed lotus [[P183]] flower? Do the mugil vaNNan's red lips taste sweet like rock candy? Please explain to me clearly how His mouth tastes and how it smells, for I am longing for the anubhavam of these.
+
+B. ADDITIONAL THOUGHTS FROM SRI PVP:  
+
+karuppUram nARumO kamalappU nARumO: The smell of kaRpUram (paccaik kaRpUram) is stinging and has a pungent taste (kAram in tamizh); lotus flower feels somewhat cold. kaNNan's tiruppavaLa SevvAi's smell will not have any of the defects of these two objects, but will have only the good aspects. He is described in the veda-s as sarvagandhah sarva-rasah - (chAndogya 3.14.2). These lips and mouth that ANDAL is longing for are the part of this great tirumEni.
+
+tiruppavaLac-cevvAi tAn tittittu irukkumO: ANDAL gave two alternatives when she was asking about the smell of His tiru-adharam, but is now giving only one choice when it came to asking about the taste of bhagavAn's mouth. It is as if the person who is immersed in water can't think of anything else. Now kOdai is already lost in His anubhavam, and is not able to think of several things. So she is not asking whether His mouth tastes like honey or rock candy etc. In fact, the minute she saw His red lips, she has not been able to concentrate on anything else. He is the abode of the best of the sapta sparSa rUpa rasa ganda-s and so He is the food for all the indriya-s. (Note that He is hRshIkeSa or hRshIkAnAm ISah - He controls our indriya-s as He wishes).
+
+maruppu oSitta mAdhavan - He Who broke the tusk of the elephant - kuvalayApIDam. When rAma destroyed several rAkshasa-s including kara and dUshaNa single-handedly, sItA pirATTi could not control her great joy, and embraced rAma and hugged Him.
+
+tam dhRshtvA satruhantAram maharshINam sukhAvaham ।  
+babhUva hRshtA vaidehI bhartAram parishasvaje ॥ (rAmA. AraNya. 30-40).  
+
+ANDAL has the same feeling and wants to embrace her kaNNan for His brave act of destroying kuvalayApIDam.
+
+viruppuRRuk-kETkinREn: I am asking with the sincere desire to have the anubhavam myself.
+
+In gItA 9.1, bhagavAn tells arjuna that the reason He is teaching the great secret about bhakti yoga and the knowledge to free oneself from all evil to arjuna, is because he (arjuna) is free from asUyA, and sees the qualities of bhagavAn as they are meant to be seen - as kalyANa guNa-s, and not find faults or defect in them instead. In gItA 18.67, Lord kRshNa tells arjuna that the SAstra that has been taught to him should never be revealed to anyone who is not austere, not a devotee, or does not wish to listen to the knowledge about Him, and certainly not to one who analyzes His qualities and finds faults in them. This last category is a definite NO-NO (idam te nAtapaskAya).
+
+In the case of ANDAL, she does not need to be told that first she has to accept His [[P184]] guNa-s without finding fault with them, and then only desire to know His qualities. She does not have to first get rid of her “jealousy” and then develop a love, thereby prolonging the time to get to emperumAn. One doesn't have to tell her about loving Him. kOdai doesn't have to be told, because she already has great love towards Him and thus she is proceeding to the next step viz. asking the Sa’nkham for the knowledge about bhagavAn. Azhi veN San’gE: The veN-Sa’ngu is huge in shape; ANDAL says that now the conch has to behave in a broad-minded way, and respond to her questions. The Sa’ngu was born in the Ocean that serves to support a multitude of life forms; ANDAL expects the conch to now tell her all about bhagavAn and help support her life also.
+
+The bright white color of the veN Sa’ngu is so striking that it registers in ANDAL's mind; she now expects the response from the conch such that it really registers in her mind and pleases her.
+
+veN San’gE: The Sa’ngu keeps getting whiter and whiter (i.e., paler and paler) in spite of being constantly associated with Him (meaning Sa’ngam is having viraha tApam and is becoming whiter and paler from love, even though it has the constant accompaniment of emperumAn); so, the veN Sa’ngu should certainly understand ANDAL's pining in love for Him.
+
+C. ADDITIONAL THOUGHTS FROM SRI UV:  
+
+SevvAi tAn: The word ‘tAn’ (only) is significant, and suggests that neither karuppUram nor kamalappU will have the smell or taste anywhere near comparable to the taste of kaNNan’s coral-red lips and mouth.
+
+tittittiRukkumO - Will anything be more delightfully tasty than these? The veda-s describe bhagavAn as “sarva gandhaH sarva rasaH’ - He is the abode of all the auspicious fragrance and tastes. Thus, everything about Him is full of supreme fragrance and taste. But ANDAL, who is His nAyaki, has the special anubhavam of His coral-red lips. AzhI veN Sa’ngE! - You are pure and without any jealousy etc. I know you won’t hide anything. So I am asking you.
+
+Sol - You tell me. You are the prime source of the sound that emanates from His mouth. He uses you in the battlefield to scare the enemies, and He also uses you to call His devotees in a melodious way. Since I am one who is composing this garland for Him with my Sol (words), I am asking you.
+</details>
 </details>
 ## ०२ कडलिल् पिऱन्दु
 
@@ -155,6 +202,39 @@ when he conquers the evil Asurans:
 
 शङ्खद जन्मद गुट्टन्नु विवरिसुवाग, श्रीकृष्णन जन्मद गुट्टन्नू परोक्षवागि हेळलागुत्तिदॆ, ऎन्दु तिळिदवरु हेळुत्तारॆ. रूपकवन्नु बिडिसुव गोजिगॆ इल्लि होगिल्ल. बिडिसलु साध्य ऎन्निसुत्तदॆ.
 </details>
+
+<details><summary>शठकोपः-कल्याणी (En)</summary>
+
+[[P184]] kaDalil piRandu karudAdu pa’ncajanan uDalil vaLarndu pOi UzhiyAn kait-talat tiDaril kuDiyErit-tIya aSurar naDalaip paDa muzha'ngum tORRattAi naR-ca'ngE
+
+[[P185]] कटलिल् पिऱन्तु करुतातु, पञ्चचऩऩ्  
+उटलिल् वळर्न्तुपो यूऴियाऩ् कैत्तलत्  
+तिटरिल्,कुटियेऱित् तीय वचुरर्,  
+नटलैप् पटमुऴङ्कुम् तोऱ्ऱत्ताय् नऱ्चङ्के !  
+A. TRANSLATION FROM SRI SATHAKOPAN'S TAMIZH TREATISE:  
+
+“Oh! Beautiful Sa’ngE! How lucky you are that even though you had a very ordinary birth and life initially (born in the salty ocean and growing up in the body of the rAkshasa by name pa’ncajanan), you have the bhAgyam of leading your life in the highest of places one can aspire for, viz. bhagavAn's Hands, and you now induce terror in the hearts of the evil asuras”.
+
+Through the phrase “tIya asurar naDalaip-paDa muzha’ngum tORRattAi”, ANDAL echoes the meaning of the phrase “yasya dhvanir dAnava darpa-hantA” in pa’ncAyudha stotram, which means “the sound emanating from which (conch) puts an end to the pride of the asura-s”.
+
+B. ADDITIONAL THOUGHTS FROM SRI PVP:  
+
+ANDAL is appealing to pA’ncajanyam that just as he is inducing terror into the hearts of the evil asura-s, he should induce joy into the hearts of the devotees like her. Just as his sound destroys those who do not love emperumAn, he should make those who love Him, lead a good life. Instead of taking the reference to the birth of pA’ncajanyam in the salty ocean with a negative connotation, one can also interpret that pA’ncajanyam was born in the ocean that nurtures enormous forms of life and thus serves a selfless purpose for the sake of these life forms. ANDAL reminds pA’ncajanyam of the selfless nature of the place of his birth, and asks him to echo this and selflessly help others like her. Just as the Sa’nkham grew up in the asura's body in spite of his dosham, it must help kOdai also ignoring her faults.
+
+pa’ncajanan uDalil vaLarndu: Sa’nkham earned the name pA’ncajanyam because of growing in the asuran pa’ncajanan's body.
+
+tIya aSurar naDalaip paDa muzha’ngum tORRattAi - In emperumAn’s battles with the wicked and the cruel asura-s, you have the distinction of making the sound that causes great pain and anguish to the asura-s.
+
+SrI PVP draws a parallel between the life of kaNNan and that of pA’ncajanyam, and suggests that it is no wonder that pA’ncajanya AzhvAn has great similarities to perumAL (in one sense, even better than perumAL - see next paragraph). kaNNan was born in one place (in the prison to devaki), grew up in a different place (tiruvAippADi), settled in a third place [[P186]] (dvArakA), and destroyed the asura by name kamsan and others. So also, pA’ncajanyam was born in the ocean, grew up in an asura's body, lived in bhagavAn's tiruk-kai, and terrorized the asura-s by its very sound. “sagosho dhArtarAshtrAnAm hRdayAni vyadArayat” (gItA 1-19) - that pA’ncajanya sound tore apart the hearts of dhRtarAshtra's sons. “yasya nAdena daityAnAm bala hAnir-ajAyata” (vishNu purANam 5-21-29) - with pA’ncajanyam's sound, the asuras’ strength completely dissipated.
+
+nal Sa’ngE: In a sense, the Sa’nkham is one step better than emperumAn, who creates this world based on karmA, calculating the good and bad that the created beings do, and rewarding the good and punishing the bad; the Sa’nkham treats even the bad as good (it grew in the body of an asura).
+
+kOdai's talking about pA’ncajanyam as being born in one place, being brought up in another and doing something in a third place reminds SrI PVP of SrI na’njIyar, who left all his wealth, took to sanyAsa ASramam, and came to SrI BhaTTar to serve him. SrI anantAzhvAn told SrI na’njIyar that for the latter to have a real new birth, he should be born in tirumantram (get svarUpa j~nAnam - namely, he should realize that he belongs only to emperumAn and he should serve only Him), should grow up in dvayam (know that emperumAn who has pirATTi with Him is his only upAyam) and stay put in the meaning of dvayam (do all kai’nkaryams with this knowledge).
+
+C. ADDITIONAL THOUGHTS FROM SRI UV:  
+
+naRcangE: pUrvAcAriyars (like SrI PVP) say that here, Sa’ngam is considered on par with bhagavAn. Since both were born in one place, brought up in another place and finally ended up in a different place, and thus share a commonality, emperumAn likes Sa’ngam very much. This is probably the reason why He likes us also. We also follow three rahasyams or secrets - tAraka, poshaka and bhogyams; we are born in tirumantram (we get our knowledge about Seshatvam; that gives us life and becomes tArakam), are brought up in carama rahasyam (that gives us hitam - it tells us about emperumAn’s rule ‘You follow the easy path of surrender to Me and I will protect you’; that becomes poshakam) and take abode in dvayam (‘dvayam arthAnusandAnena saha sadaivam vaktA’ - we indulge in dvayam and its meanings all the time). So, He thinks of us as His equals and protects us.
+</details>
 </details>
 ## ०३ तडवरैयिन् मीदे
 
@@ -226,6 +306,37 @@ the king of northern Madura:
 
 “वीऱ्ऱिरु”-ऎम्बुदक्कॆ “ऒड्डोलगदल्लिरु”, अनादृश गौरवदिन्दिरु”, “ऒण्टियागिरु”, “निश्चिन्तॆयिन्दिरु”-ऎन्दु अर्थ बरुत्तदॆ.
 </details>
+
+<details><summary>शठकोपः-कल्याणी (En)</summary>
+
+[[P186]] taDavaraiyin mIdE sarat kAla candiran iDai uvAvil vandu ezhundAlE pOl nIyum vaDa maduraiyAr mannan vAsudEvan kaiyil kuDiyERi vIRRirundAi kOlap perum Sa’ngE!
+
+[[P187]] तटवरैयिऩ् मीते चरऱ्काल चन्तिरऩ्,  
+इटैयुवा विल्वन् तॆऴुन्ताले पोल्,नीयुम्  
+वटमतुरै यार्मऩ्ऩऩ् वाचुते वऩ्कैयिल्,  
+कुटियेऱि वीऱ्ऱिरुन्ताय् कोलप् पॆरुञ्चङ्के!  
+A. TRANSLATION FROM SRI SATHAKOPAN'S TAMIZH TREATISE:  
+
+“Oh, big and beautiful Sa’ngE! Just as the moon rises on a pourNami day in the autumn season with eye-sparkling brilliant whiteness atop the eastern mountain, you also appear majestically in the hands of vaDa-maduraiyAr mannan, kaNNan” “vaDamaduraiyAr mannan vAsudEvan”
+
+[[P188]] In this pASuram, ANDAL is revealing the meaning of the third part relating to pA’ncajanyam in SrI pa’ncAyudha stOtram “tam pA’ncajanyam SaSi kOTi Subhram Sa’nkham sadA'ham SaraNam prapadye”. The special luster of the Sarat-kAla candran is called “Sarat-candra DavaLam”. kOdai prays to the Sa’ngam: “You are so lucky to live in the hands of vAsudEvan every day. How can I describe your bhAgyam? Without making a big fuss, please describe that vAsudEvan's triuppavaLa vaI-'s guNa viSeshams”.
+
+B. ADDITIONAL THOUGHTS FROM SRI PVP:  
+
+taDavaraiyin mIdE: kOdai's father, periyAzhvAr refers to emperumAn's shoulder as “taDavarait tOL” (periyAzhvAr tirumozhi 5-4-4) - Shoulders that are broad like the huge mountains. The scene of pA’ncajanyam sitting on His shoulder looks like the moon appearing on top of the mountain. During sarat kAlam (autumn), the sky is clear of clouds; thus, the moon appears extraordinarily white. kOdai compares the whiteness of the Sa’nkham to this extremely white moon.
+
+vaDa-maduraiyAr mannan ...: The Sa’nkham's greatness is all the more pronounced because it has permanently and inseparably made as its dwelling the tiruk-kai of vAsudeva, the chief of the people in mathurA.
+
+kOlap perum Sa’ngE: The Sa’nkham is not only beautiful by itself, it adds to the beauty of bhagavAn because of its presence in His hands.
+
+vaDa maduraiyAr mannan vAsudEvan kaiyil: “vaDa maduraiyAr mannan” shows His greatness, vAsudevan (vasudeva's son) refers to His nIrmai ( a composite word representing many of His kalyANa guNam-s ) and kaiyil symbolizes His beauty. AzhvArs have the anubhavam of referring to these three together.
+
+C. ADDITIONAL THOUGHTS FROM SRI UV:  
+
+iDai uvA - The term ‘uvA’ refers to both the amAvAsyA and the pourNami. The word ‘iDai’ is added by ANDAL to eliminate the amAvAsyA’.
+
+vAsudevan - Refers to both para-vAsudevan - The Supreme Lord in SrI vaikuNTham, as well as kaNNan in His vibhava incarnation as the son of vasudeva. vAsudevan kaiyil kuDiyERi vIRRirundAi - You are seated majestically on vAsudevan’s hands. Prior to being seated on His hands, you did not have any fame worth mentioning. Similarly, the moon that majestically appears atop the udyagiri mountains, did not have any fame worth mentioning when it was inside the ocean. Now I am separated from him, and I need to be united with Him in order to get my natural color and shine again.
+</details>
 </details>
 ## ०४ चन्दिरमण्डलम् पोल्
 
@@ -294,6 +405,44 @@ does not have the fortune that you have:
 
 शङ्खवु दामोदरनाद भगवन्तन कैयल्लि दुण्डगॆ इदॆ. अदु पूर्ण चन्द्रनन्तॆ इदॆ. अवन कैतुम्ब इदॆ. अदक्कू अवनिगू स्वल्पवू स्थळविल्लदन्तॆ ऐक्यतॆ इदॆ. अल्लदॆ, अदु भगवन्तन ऎडगिविगॆ अत्यन्त समीफदल्लिदॆ. अदरिन्द, अवन कैयल्लि रहस्यवन्नु हेळुत्तिरुवन्तॆ कण्डुबरुत्तदॆ. ऎडॆबिडदॆ भगवन्तनॊडनॆ इरुवुदू, अवनल्लि आत्मीयतॆयन्नु पडॆदिरुवुदू ऒन्दु भाग्यवे सरि. ई भाग्य देवेन्द्रनिगू सिक्कुवुदल्ल. आद्दरिन्द, देवेन्द्रनु भगवन्तन कैयल्लिरुव बलमुरि शङ्खक्कॆ समनल्ल.
 </details>
+
+<details><summary>शठकोपः-कल्याणी (En)</summary>
+
+[[P188]] candira maNDalam pOl dAmOdaran kaiyil andaram onRu inRi ERi avan Seviyil [[P189]] mandiram koLvAyE pOlum valampuriyE indiranum unnODu Selvattukku ElAnE
+
+चन्तिर मण्टलम्पोल् तामोतरऩ्कैयिल्,  
+अन्तर मॊऩ्ऱिऩ्ऱि येऱि यवऩ्चॆवियिल्,  
+मन्तिरम् कॊळ्वायो पोलुम् वलम्पुरिये,  
+इन्तिरऩु मुऩ्ऩोटु चॆल्वत्तुक् केलाऩे  
+A. TRANSLATION FROM SRI SATHAKOPAN'S TAMIZH  
+TREATISE:  
+
+“Oh, valampuri Sa’ngE! When you are permanently seated in dAmOdaran's divine hand, like the candra maNDalam, it appears as if you are murmuring some secret into emperumAn's ear. Your soubhAgyam is much higher than devarAjan’s (indiran's) wealth; even indiran cannot vie with your luck. BhagavAn has given you His adhara sambandham, and now He has given you karNa (ear) sambandham also.
+
+B. ADDITIONAL THOUGHTS FROM SRI PVP:  
+
+chandira maNDalam pOl dAmodaran kaiyil - The Sa’nkham in bhagavAn’s hand makes it appear that He is carrying the candra maNDalam in His hand. His holding the brilliant conch in His hand is similar to the rich princes carrying a shining container (pani nIrk-kuppi in tamizh - a container of cold water) in their hands to comfort themselves periodically. dAmOdaran: (kaNNi nuN SiRuttAmbinAl kaTTuNNap paNNiya perumAyan) - The rope mark in His stomach suggests that He was a bhavyan (very obedient child) to yaSodA, and allowed her to tie Him up with no difficulty whatsoever. kOdai tells pA’ncajanyam: “Shouldn't you also be as respectful and obedient to His aDiyArgaL as He is, and help us?” andaram onRu inRi ERi: You have climbed on to His hands without any interruption. Unlike even His nAyakis who may be away from Him intermittently, His Sa’nkham is with Him constantly without fail. We can also take this to mean that the Sa’nkham does not behave like unworthy relatives who cling to people when they are doing well and leave them when disaster strikes.
+
+avan Seviyil mandiram koLvAyE pOlum: It appears as if you are doing secret mantra AlOcanai in His ear, saying “there are several devotees who cannot bear any separation from You”. Please let Him know about me too.
+
+valampuriyE: While most Sa’nkhams are iDampuri (with a circle that goes anti- “valampuriyE”
+
+[[P190]] clockwise), you are valampuri (with a circle that goes clockwise) and thus you are special. You must show this specialty in your actions also viz. by uniting with Him the likes of me who have no other interest than Him.
+
+indiranum unnODu Selvattukku ElAnE: Even indra won’t compare with you in your wealth. Why would kOdai consider Indra to be a wealthy person to start with? kOdai is in the state of mind of a gopi. Indra was able to control the rain as he wished, giving the impression to the cowherd girls that he had such powers that he was to be considered an ArAdhya devatA, and deserved to have celebrations offering worship to him - “indiranukku enRu AyargaL eDutta ezhil vizhavu” (periya tirumozhi 2-3-4). So she considers him a person who has enormous wealth.
+
+An alternate interpretation that is consistent with ANDAL’s upbringing as periyAzhvAr’s daughter is more appealing. periyAzhvAr is a parama vedAnti “vEdAnta vizhupporuLin mElirunda viLakkai viTTucittan virittananE” (periyAzhvAr tirumozhi 4-3-11). ANDAL being the daughter of the great periyAzhvAr, knew the parattvam of perumAl and knew that the antaryAmi in indra was none other than bhagavAn, and so was fully aware that any reference to indra was really only a reference to bhagavAn directly or indirectly. Taking the reference to indra as a reference to vishNu, how is it that the wealth of pA’ncajanym is still superior to that of bhagavAn’s wealth? bhagavAn's wealth is His svAtantRyam or Total Independence. But this independence is lost the moment a prapanna surrenders to Him, because bhagavAn immediately becomes subservient to this prapannan. Thus His aiSvaryam is not permanent in this sense. However, the aiSvaryam of pA’ncajanya AzhvAn is purely in being subservient to bhagavAn, and so this is permanent and never ceases.
+
+rAma ended up crowning bharata as the crown prince since lakshmaNa refused to budge no matter how much He tried to persuade him. But lakshmaNa is the one who is known as lakshmi-sampannaH (one who is endowed with enormous wealth) by vAlmIki. This is because when rAma had to forego His crown (before going to the forest), lakshmaNa wore his pAratantRya sAmrAjya crown (he was adorned by kai’nkarya lakshmi). Just like lakshmaNa, pA’ncajanyam’s pAratantRya wealth is special.
+
+C. ADDITIONAL THOUGHTS FROM SRI UV:  
+
+avan Seviyil mandiram koLvAyE pOlum -Your position on bhagavAn’s shoulders looks as if you are secretly instructing Him on something. Since you are a valampuri Sa’nkham, you have a natural sound in you. Is this the sound of your secret consultations to Him? If so, can you come to me and give me the secret about His coral lips and mouth as well? indiran etc - SrI UV does not agree with the interpretations given by SrI PVP, namely, that ANDAL, like other gopi-s, thinks that indra is a very wealthy deva, or that she is really calling emperumAn by the term indra, because bhagavAn is the antaryAmi in indra. He feels that the term ‘indra’ in the current context should be taken as the reference to devendran [[P191]] only.
+
+But it is not necessary to take ANDAL to the level of an ordinary AyarpADi girl in order to stick with this meaning. After all, indra is the king of all the three worlds. In this sense, he is superior to the higher deva-s such as brahmA and rudra. Even when he lost his wealth, he got it back by the Grace of mahAlakshmi.
+
+How is Sa’nkham superior in wealth to that of indra? It is true that indra, being the elder brother of upendra (bhagavAn in one of His forms), does have the bhAgyam of muttering things into his Younger Brother’s ears, like the Sa’nkham does. But he is one who gets angry sometimes, and does not communicate with upendran. So he is not as lucky as the Sa’nkham, which never leaves emperumAn under any circumstance. Nor does he have the bhAgyam being seated on bhagavAn’s hands, or enjoying His vAi amudam. So Sa’nkham is the wealthier one, by all counts.
+</details>
 </details>
 
 ## ०५ उन्नोडुडने ऒरुकडलिल्
@@ -361,6 +510,38 @@ of the king Madhusūdanan:
 <details><summary>गरणि-विस्तारः - DP_५७१ - ०५</summary>
 
 शङ्खवन्नुद्देशिसि गोदादेवि हेळुत्ताळॆ- पाञ्चजन्यवे, नीनु हुट्टिद कडलिनल्लिये ऎष्टॆष्टो वस्तुगळु हुट्टलिल्लवे? हागॆये बॆळॆयलिल्लवे? अवुगळल्लि यावुदु ऒळ्ळॆयदु, यावुदु कॆट्टद्दु, यावुदरल्लि कीळु स्वभावविदॆ, यावुदरल्लि श्रेष्ठसंस्कृतियिदॆ ऎन्दु योचिसुववरु उण्टे? निनगिन्तलू स्वरूपदल्लियू स्वभावदल्लियू उत्तमरागिरुववरु बहुमन्दि इरबहुदल्लवे? आदरू सह, निन्न भाग्यवॆन्थाद्दु कण्डॆया\! बहुकालदिन्दलू नीनु भगवन्तन कैयल्लि नॆलसिरुवॆ. अवन निकटवर्तियागिरुवॆ. अवन अधरामृतवन्नु पानमाडुत्तिरुवॆ. निन्न जॊतॆयल्लिये हुट्टिबॆळॆदवरिगे इल्लद ई विशिष्टभाग्य ननगू बरुवुदॆन्दु हम्बलिसले?
+</details>
+
+<details><summary>शठकोपः-कल्याणी (En)</summary>
+
+[[P191]] unnODu uDanE oru kaDalil vAzhvArai innAr inaiyAr enRu eNNuvAr illai kAN mannAgi ninRa madhuSudan vAi amudam pannALum uNginrAi pA’ncaSanniyamE!
+
+उऩ्ऩो टुटऩे यॊरुकटलिल् वाऴ्वारै,  
+इऩ्ऩा रिऩैयारॆऩ् ऱॆण्णुवा रिल्लैकाण्,  
+मऩ्ऩाकि निऩ्ऱ मतुचूतऩ् वायमुतम्,  
+पऩ्ऩाळु मुण्किऩ्ऱाय् पाञ्चचऩ् ऩियमे  
+A. TRANSLATION FROM SRI SATHAKOPAN'S TAMIZH TREATISE:  
+
+Oh pA’ncajanya! Countless number of other conches were born along with you in the same ocean; but nobody even gives as much as an independent name to them, or thinks about their svabhAvam as an independent entity. You are the most blessed of all, because since long you have been having the parama bhAgyam of tasting the vAi amudam of madhusUdanan, who is the Lord of all.
+
+kOdai tells pAncajanyam: “You have the bhAgyam of staying permanently in the left hand of bhagavAn and you have given Him the tirunAmam “iDa’nkai Sa’ngam uDaiyAn”.
+
+B. ADDITIONAL THOUGHTS FROM SRI PVP:  
+
+mannAgi ninRa madhusUdan: BhagavAn is the King of all kings; He is the brahmasvarUpi; He is the ISvaran and the Father of all and the prajApati.
+
+[[P192]] “rAjAdhi rAjas sarveshAm vishNur brahma mayo mahAn ।  
+ISvaram tam vijAnIma: sa pitA sa prajApati: ॥ (bhAra - ASva 43-13)  
+
+madhusUdan - The Slayer of the asura by name madhu. This is not to be just seen as a name for this reason, but it signifies bhagavAn's guNa of removing the obstacles of His devotees always.
+
+pannALum uNginRAi: It is as if ANDAL is telling pA’ncajanyam - While it is I and the nAyaki-s of emperumAn who should be having His vAi amudam always, instead, you are enjoying it always, thereby depriving the anubhavam to us, His nAyaki-s, and making it available to us only rarely.
+
+pA’ncaSanniyamE: kOdai, who is the daughter of periyAzhvAr, is falling at the feet of pA’ncajanyam, born in the body of the asuran - pa’ncajanan! The saying “birth in a higher lineage will bring greatness, and in a lower lineage will bring lowliness” has been falsified now. The Sa’nkham born from pa’ncajanan's body is having nityAnubhavam of emperumAn, and ANDAL is struggling to get pA’ncajanyam's attention.
+
+C. ADDITIONAL THOUGHTS FROM SRI UV:  
+
+None of the other things that were born with you in the ocean got to be famous or special like you. You are a special being born in the ocean, but, you were also a lowly being inside the asuran’s body. This is a strong dosham or lowliness for you. Still, no one else got your big bhAgyam. Even though I was born as periyAzhvAr’s daughter, I never got even for one day, the vAi amudam of emperumAn, whereas you get it so many times.
 </details>
 </details>
 
@@ -432,6 +613,66 @@ into the divine water that comes from his mouth:
 
 गोदादेवि हेळुत्ताळॆ- पाञ्चजन्यवे, कृष्ण अन्थ समर्थनागिरुवाग, नीनु हेगॆ भगवन्तन कैसेरुवन्तायितु? याव पुण्यफलदिन्द निनगॆ अवन अधरतीर्थदल्लि मुळुगि आडुवन्तायितु? आ सुकृत विशेष नगऊ उण्टे?
 </details>
+
+<details><summary>शठकोपः-कल्याणी (En)</summary>
+
+[[P192]] pOit-tIrtam ADAdE ninRa puNar marudam SAittu IrttAn kait talattE ERik kuDi koNDu SEit tIrthamAi ninRa Se’nkaNmAl tannuDaiya vAit tIrtham pAindu ADa vallAi valampuriyE!
+
+पोय्त्तीर्त्त माटाते निऩ्ऱ पुणर्मरुतम्,  
+चाय्त्तीर्त्ताऩ् कैत्तलत्ते येऱिक् कुटिकॊण्टु,  
+चेय्त्तीर्त्त माय्निऩ्ऱ चॆङ्कण्माल् तऩ्ऩुटैय  
+वाय्त्तीर्त्तम् पाय्न्ताट वल्लाय् वलम्पुरिये  
+A. TRANSLATION FROM SRI SATHAKOPAN'S TAMIZH TREATISE:  
+
+“People make long trips to holy tIrtham-s (like ga’ngA, kAvEri etc) and do puNya snAnams hoping to be sanctified. Oh valampuri Sa’nkE! You do not even have to move from [[P193]] your spot; you got easily blessed with tasting the most holy adharAmRtam (which is holier than all the the puNya tIrtham-s) of kaNNapirAn, who felled playfully the two marudam trees. There is no one in this world equal to you, who are a great bhAgyaSAli!
+
+B. ADDITIONAL THOUGHTS FROM SRI PVP:  
+
+pOit-tIrtham ADAdE: Without having to go to far-away places to take a holy bath. There are people in this world that will travel hundreds of miles to take a dip in salty water (oceans) to purify themselves, while you stay put in one place and enjoy the paramabhOgya tIrtha snAnam.
+
+ninRa puNar marudam SAittu IrttAn: He Who felled the twin marudam trees that were standing intertwined with each other. The gandharvA-s named naLa and kUbara were turned into twin maruda trees by the curse of sage nArada. The asuran who was ordered by kamsan to kill kaNNan merged into the twin maruda trees, and waited for the right moment to kill kaNNan. kuTTi kRshNan, who was tied to the mortar by yaSOdai, pulled the mortar and went between the twin trees, thus felling them (thereby killing the asura). kaNNan then gleefully looked back at the noise of the falling trees with great playfulness. ERik kuDi koNDu: Because kaNNan took His incarnation as a human being, He did pitru-vAkya paripAlanam, and had to hide His conch, discus, etc., as ordered by His parents. Thus the Sa’nkham, cakram etc. became invisible (This occurred when vasudeva and devaki prayed to mahAvishNu to conceal His nArAyaNa svarUpam with His four hands from kamsan). Now it looks as though pA’ncajanyam felt that it was because he was hidden out of sight that kaNNan was subject to so many dangers from kamsan. Having a strong determination not to leave Him any second from now on, SrI pA’ncajanya AzhvAn occupied a place on His hand and decided to stay there forever.
+
+SEit tIrthamAi ninRa vAit-tIrtham: The sacred waters from the mouth of bhagavAn that the Sa’nkham is enjoying all the time are the best, sweetest and holiest. His pAvanam or holiness is conveyed in the following Sloka-s: - pAvanas sarva lokAnAm tvameva raghunandana - (rAmA. uttara. 82-9) - “raghunandana! You alone are the One who purifies all the worlds!”
+
+-pavitrANam hi govinda: pavitram paramucyate ।  
+puNyAnAmapi puNyosau ma’ngaLAnAm ca ma’ngaLam ॥  
+
+(bhAratam - vanaparva-tIrtha yAtrA 88-26)
+
+“gOvindan is considered to the purest of all that are pure; He is the best puNyam of all puNyams; He is the most austere of all austerities”.
+
+nammAzhvAr refers to this parama-pAvanattvam of bhagavAn through the use of the word “tIrthan” in tiruvAimozhi (“tIrthan ulagaLanda SevaDi” 2-8-6). Needless to say that [[P194]] His vAit-tIrtham is the best of all holy tIrtham-s.
+
+Se’nkaNmAl tannuDaiya: “Se’nKaN” refers to bhagavAn's beautiful lotus-flower-like red eyes - puNDarIkAkshan. His two eyes look like two lotuses blossoming fresh at the site of the rising Sun.
+
+vAit-tIrtham pAindu ADa vallAi - You who are able to repeatedly take deep dips in the sacred and holiest of waters from the mouth of emperumAn.
+
+valampuriyE: The reference here is again to the special nature of the valampuri Sa’ngu. Not only is pA’ncajanyam's anubhavam special, but his shape is also special.
+
+C. ADDITIONAL THOUGHTS FROM SRI UV:  
+
+pOit tIrtham ADAdE ninRa puNar marudam - SrI PVP interprets the phrase ‘pOittIrtham ADAdE’ as an adjective that applies to the Sa’nkham (Oh Divine Conch! You don’t have to go anywhere to take a sacred bath). SrI UV gives an alternate interpretation, using the phrase as an adjective for the marudam trees. The marudam trees, which are really two devas cursed by nArada to be the marudam trees till kaNNan would relieve them of their curse, failed to take bath in sacred waters according to SAstra-s, and so there are standing as marudam trees.
+
+naLakUbaran and maNigrIvan (devas) went to a divya tIrtham, but instead of taking bath following SAstric injunctions, they bathed naked even when nAradar came there; so they were made to stand as maruda maram.
+
+SEit-tIrtham - The holy waters that are far away, and not easily accessible to anyone. BhagavAn’s vAit-tIrtham is SEit-tIrtham.
+
+vAittIrtham - SEit-tIrtham - Only after one takes a bath in sacred rivers in the earth (like ga’nges etc) and is purified and absolved of all sins, one can reach emperumAn. He is not easily reachable; thus called SEit-tIrthan.
+
+That He is a tIrthan (Purifier) is evident from AzhvAr’s sUkti-s such as “tIrthan ulagaLanda SevaDi mEl”. We have to take a bath in this tIrthan with SraddhA (genuine interest and desire), and He will gradually give His kaTAksham through the corner of His eyes, and our sins will evaporate forever. svAmi deSikan says in his dayA Satakam (43): “nAbhI padma sphuraNa subhagA navya nIlotpalAbhA
+
+krIDA Sailam kamapi karuNe vRNvatI venkaTAkhyam ।  
+
+SItA nityam prasadanavatI SraddadhAnAvagAhyA
+
+divyA kAcit jayati mahatI dIrghikA tAvakInA” ॥  
+
+bhagavAn is the tIrthan who is standing in tiruve’nkaTam Hills like a reservoir of water with the beautiful lotus-flower arising out of His navel, with His tirumEni’s blue luster resembling the beautiful flowers all around, and with a cool and patient disposition towards [[P195]] His devotees. He is waiting there for the interested devotees to go and prostrate, so that He can remove their sins and purify them.
+
+But, Oh pA’ncajanya! You did not take a bath in any river; you just went to the SEittIrtham (His vAi amudam) that no one who approaches Him can get (even pirATTi-s get it only once in a while). You are not just getting a little of that. You are swimming in it. When emperumAn blows you, His vAi amudam gets into you along with the air from His mouth; thus you get not only amudam.from His lips, but also the whole tiruvAi tIrtha amudam. You have emperumAn who is even better than the SeitIrtham.
+
+The term SEit-tIrtham - the purifying waters that are far, far away, only refers to emperumAn’s vAit-tIrtham, and nothing else.
+</details>
 </details>
 ## ०७ शॆङ्गमलनाण् मलर्
 
@@ -495,6 +736,61 @@ Your good fortune is truly wonderful.
 <details><summary>गरणि-विस्तारः - DP_५७३ - ०७</summary>
 
 कॆन्दावरॆ हू आगले बिरिदिदॆ. परिमळदिन्दलू कान्तियिन्दलू मधुविनिन्दलू तुम्बिदॆ. अदर मेलॆ शुद्धबिळिय हंसवु कुळितु मधुपान माडुत्ता सुखवागि तन्नन्ने तानु मरॆतिदॆ. हागॆये, विशिष्टदेहकान्तियिन्दलू, परिमळदिन्दलू, सॊबगिनिन्द कूडिद कण्णुगळिन्दलू कूडिद भगवन्तन कैयन्नु शुद्धवाद बिळिय शङ्खवु सेरि अल्लि सुखवागि, निश्चिन्तॆयिन्द निद्रिसुत्तिदॆ. हंसद सौख्यप्रकृति नियमक्कॆ अनुगुणवादद्दु. आदरॆ, शङ्खक्कॆ बन्दिरुव अपरूपवाद भाग्य तुम्ब श्रेष्ठवादद्दु मत्तु सुन्दरवादद्दु. ऎरडु नोटगळन्नू नोडुववर भाग्य ऎन्थाद्दो\!
+</details>
+
+<details><summary>शठकोपः-कल्याणी (En)</summary>
+
+[[P195]] Se’nkamala nAN malar mEl tEn nugarum annam pOl Se’nkaN karumEni vAsudEvan uDaiya a’n-kait-talam ERi anna vaSam Seyyum Sa’ngaraiyA! un Selvam SAla azhagiyadE
+
+चॆङ्कमल नाण्मलर्मेल् तेऩुकरु मऩ्ऩम्पोल्,  
+चॆङ्कट् करुमेऩि वाचुते वऩुटैय,  
+अङ्कैत् तलमेऱि अऩ्ऩ वचञ्चॆय्युम्,  
+चङ्करैया ! उऩ्चॆल्वम् चाल वऴकियते !  
+A. TRANSLATION FROM SRI SATHAKOPAN'S TAMIZH TREATISE:  
+
+Oh king of all Sa’nkhams! You get to take a nap on the hand of kaNNapirAn, who has red-hued, lotus-like eyes and dark-hued tirumEni. This is comparable to the white swan drinking nectar from the freshly blossomed red lotus flower. Your wealth is the greatest of all!
+
+SrImad bhAgavatam expresses the same sentiments in first skandam chapter 11, Slokam 1:
+
+sa uccakASe dhavaLOdara: daropi urukramasya adhara-SoNa-SoNimA ।  
+dAdhmAyamAna: karaka’nja sampuTe yathA'bjakhaNDe kalahamsa utsvana: ॥  
+
+(The white and fat-bowelled conch shell, being gripped by the hand of Lord kRshNa and sounded by Him, appeared to be reddened by the touch of His transcendental lips. It seemed that a white swan was playing in the stems of red lotus flowers.)
+
+[[P196]] B. ADDITIONAL THOUGHTS FROM SRI PVP:  
+
+tEn nugarum annam pOl: Like a swan that is drinking the honey (from a freshly blossomed lotus-flower). One meaning for the word annam in tamizh is the swan or the beautiful white hamsa pakshi. Comparison is made between the beautiful white hamsa pakshi seated on the just-blossomed beautiful red lotus flower, and the beautiful white pA’ncajanyam seated on the beautiful reddish palm of BhagavAn vAsudeva. The honey that the hamsa pakshi is enjoying from the fresh red lotus flower is compared to bhagavAn's adharAmRtam from His beautiful reddish lips.
+
+nammAzhvAr 9.7.3:”Sek-kamalatt-alar pOlum kaN kai kAl Se’n-kani vAi ak-kamalat-ilai pOlum tirumEni aDigaLukkE”. bhagvAn's tirumEni is compared to the green lotus leafs; all the parts of His body are like the dense beautiful lotus flowers that are so dense that they completely hide the water in the pond; and the beautiful white pA’ncajanyam switches from one hand to the other like the beautiful white hamsa bird that keeps switching its beak from flower to flower to taste the honey. In the case of pA’ncajanyam, it is the adharAmRtam from the beautiful reddish lips of bhagavAn. This beautiful white hue of pA’ncajanyam in the setting of the vibrant colors of bhagavAn's tiru-mEni and tiru-avayava-s is like it is adding to the beauty of the combination of these different colors (tiru-mEnikku para-bhAgamAna veNmai).
+
+Se’n-kaN: Describes bhagavAn’s lotus-flower colored reddish eyes. The reddish hue in bhagavAn's eyes expresses His vAtsalyam or affection to all His devotees. This is enjoyed as follows: SrI PVP quotes the taiittirIya upanishad “ahm-annam aham-annam aham-annam; ahamannAdo'ham-ahamannAdo'ham-ahamnnAdah” -(I am like annam (food) for paramAtmA; I am paramAtmA's annam; I am paramAtmA's annam; I am the one who consumes annam, which is pleasing to paramAtmA; I consume annam; I consume annam.). Using the word ‘food’ for the word ‘annam’, it declares in part that the devotee is the food for bhagavAn, and He enjoys the devotee as His food (sustenance). It also can be because of the satisfaction that bhagavAn is getting from His contact with pA’ncajanyam who has had the adharAmRtam (annam in the meaning of food) to his heart's content. It also can be because of the satisfaction of bhagavAn having enjoyed the “food” (annam here being used in its second meaning of food) - pA’ncajanyam in this case - to His heart's content. Just as annam pleases one who is hungry, the sparSam of the great pA’mcajanyam is very pleasing to emperumAn and His red eyes show His vAtsalyam (compassionate love for all).
+
+annavaSam Seyyum: People sleeping on a bed normally toss and turn from side to side in order for the food to digest. pA’ncajanyam also does the same thing, changing from one hand of bhagavAn to the other after tasting His adharAmRtam, as if to get to sleep. . Sa’ngaraiyA: “Oh king of all Sa’nkhams!” How can ANDAL assign kingship to Sa’nkham? ANDAL confers this title on pA’ncajanya AzhvAn because of his closeness and [[P197]] attachment to bhagavAn. This is analogous to vAlmIki conferring the title “vAnara rAjan” on sugrIva long before he is crowned by Lord rAma, for the same reason viz. his attachment and closeness to Lord rAma. Thus we have in bAla kANDam 1-6:
+
+“tato vAnara rAjena vairAnugathanam prati ।  
+rAmAyAveditam sarvam praNayAt du:khitena ca ॥ “  
+
+Similarly, jaTAyu is referred to as the “gRdhra rAja” by Lord rAma -
+
+“gRdhra rAjyam parityajya pitru paitAmaham mahat ।  
+mama hetorayam prANAn mumoca patageSvara: ॥ “ (AraN. 68.23)  
+C. ADDITIONAL THOUGHTS FROM SRI PBA:  
+
+The essence of this pASuram is captured by AzhvAn in Slokam 55 of sundara bAhu stavam: srImad vanAdripati pANi-talAbja yugmam
+
+ArUDhayor-vimala Sa’nkha-ratA’ngayostu ।  
+
+ekobjam_ASrita ivottama rAjahamsa:
+
+padmapriyorka iva tatsamito dvitIya: ॥  
+
+srImad vanAdripati = thirumAlirum SOlai azhagar; paNitalam - palm of the hand; abjam - lotus (abja = born in, usually in water); yugmam - pair, couple; ArUDha - seated on. ANDAL also refers to”UzhiyAn kaittalattu iDaril kuDiyERi … tORRattAi nal Sa’ngE” (NT 7.2) and “vaDa mathuraiyAr mannan vAsudEvan kaiyil kuDiyERi vIRRirundAi kOlap perum Sa’ngE” (NT 7.3).
+
+Like ANDAL, kUrattAzhvAn also sings about the Sa’ngu and cakram [the word yugmam denotes twins/pair] - vimala Sa’nkha rathA’ngayostu.
+
+vimala - shining like silver; Sa’nkha - pA’ncajanya AzhvAn; ratA’ngah - cakkarattAzhvAn (literally, the wheel of a carriage); eka: abjam ASrita uttama rAjahamsa iva [One of the two - the conch, is seated on one of bhagavAn's hands like a faultless rAjahamsam that is seated on a lotus].
+
+Se’n_kamala nAN malar mEl tEn nugarum annam pOl - like a swan that is drinking the honey on a beautiful lotus flower. dvitIyah tatsamita: padmapriya: arka ivaarka = The other one [i.e. cakram] is seated on the other hand of bhagavAn like the Sun on a lotus. Summary: The two hands of thirumAliru’ncOlai azhagar are like lotuses. On one of those lotuses, the Sa’nkham is seated like a rAjahamsam, drinking the honey from the lotus flower. On the other lotus, sudarSana AzhvAn is seated like the Sun.
 </details>
 </details>
 ## ०८ उण्बदु शॊल्लिल्
@@ -560,6 +856,39 @@ and they complain loudly about your good luck,
 गोदादेवि हेळुत्ताळॆ- पाञ्चजन्यवे, नीनु परमस्वार्थि;एकॆन्नुवॆयो, केळु. हॆण्णिन कुलवे आशॆपडुव ऎरडु सौख्यगळन्नु नीनु अवरिगॆ इल्लदन्तॆ माडिबिट्टिद्दी. भगवन्तन अधरामृतवन्नु उण्णुत्ता नीनु आनन्ददल्लि मैमरॆतिद्दी. अवन कैतलदल्ले सदा मलगि सुखनिद्दॆ माडुत्ती. इडिय स्त्रीकुलवे आशॆपडुवुदु इवॆरडक्के-ऎन्दरॆ, भगवन्तन अधरामृतद सवियूट मत्तु अवन दृढालिङ्गन-पाञ्चजन्यवे, नीनु हीगॆ माडबहुदे? इदु याव न्याय? ई निन्न कॆलसदिन्द हॆण्णुकुलक्के सङ्कट ऒदगिदॆयल्ला. सहजवागि अवरिगॆल्ल निन्न मेलॆ असूयॆ हॆच्चिदॆ. ऎल्लरू कूडि दॊड्द गद्दलवन्ने ऎब्बिसिबिट्टिद्दारॆ. ईगलादरू, नीनु अवरिगॆ निन्न स्थानवन्नु बिट्टुकॊडलारदे?
 
 गोदादेविय मातिनल्लि स्त्रीसहजवाद असूयॆयन्नु व्यक्तपडिसुत्ताळॆ. तनगॆ लभिसबेकाद स्थळवन्नू सौख्यवन्नू तनगॆ इल्लदन्तॆ तडॆदु, शङ्खवॊन्दु अदन्नु सूरॆगॊळ्ळुत्तिदॆयल्ला, तनगॆ सङ्कटवुण्टुमाडिदॆयल्ला, भगवन्तनॊडनॆ कूडिरुव भाग्यवन्नु इल्लदन्तॆ माडिदॆयल्ला ऎम्ब विषयवन्नु स्त्रीकुलक्के ऒदगिबन्द कष्टसङ्कटवॆम्बन्तॆ विवरिसिहेळिद्दाळॆ.
+</details>
+
+<details><summary>शठकोपः-कल्याणी (En)</summary>
+
+[[P198]] uNbadu Sollil ulagaLandAn vAi amudam kaN paDai koLLil kaDal vaNNan kait talattE peN paDaiyAr un mEl perum pUSal SaRRuginRAr paNbu ala SeiginRai pA’ncaSanniyamE!
+
+उण्पतु चॊल्लि लुलकळन्ताऩ् वायमुतम्,  
+कण्पटै कॊळ्ळिल् कटल्वण्णऩ् कैत्तलत्ते,  
+पॆण्पटैया रुऩ्मेल् पॆरुम्पूचल् चाऱ्ऱुकिऩ्ऱार्,  
+पण्पल चॆय्किऩ्ऱाय् पाञ्चचऩ् ऩियमे !  
+A. TRANSLATION FROM SRI SATHAKOPAN'S TAMIZH TREATISE:  
+
+“The food that you consume is the vAi amudam of the One who measured the three worlds with His Feet; the place where you sleep is the hand of emperumAn whose trirumEni has the hue resembling the Ocean. All the womenfolk are justifiably raising a hue and cry because of your actions that are causing great concern to them, because they are deprived of those pleasures.
+
+B. ADDITIONAL THOUGHTS FROM SRI PVP:  
+
+uNbadu Sollil ... kait talattE: Rich people in the world keep eating and sleeping all the time. You also do the same in a special way - you eat emperumAn's vAi amudam and sleep in His hand that is softer than the lotus flower.
+
+All His devotees have one thing in common that they share - the worship of His tiruvaDi and surrendering at His Feet; not so for you - you get to feast on His vAi amudam, which is the special right and privilege of His nAyaki-s. emperumAn feeds you His vAi amudam, you get to keep always looking through the corner of your eyes at His tirumEni that drives away all fatigue, and you nap in His tirukkai. You are also like the sukhavAsi-s who eat the parama bhogya prasAdams given in the temples, wear the garlands they receive as prasAdams and just lie down on the temple prakArams.
+
+peN paDaiyAr un mEl perum pUSal SaRRuginRAr: AyppADi girls and womenfolk in SrImathurA, who depend for their survival on His beautiful tirumEni and His vAi amudam, are complaining about you (for taking away the Selvam that is to be enjoyed by them all). paNbu ala SeyginRai: (paNbu allAdana SeiginRAi) - You are indulging in activities that are totally out of character. What you are doing is not characteristic or typical of what parama bhAgavata-s engaging in bhagavad-vishayam would do. They will never go and enjoy bhagavAn all by themselves and all for themselves. Those who are dear and close to Him [[P199]] would not enjoy Him selfishly and “all by themselves”, but make sure all the other bhAgavata-s also share the same pleasure with them.
+
+pA’ncaSanniyamE: No wonder your selfish actions are consistent with your background and birth - you were born in an asuran's stomach; your action is in accordance with your birth (meaning that is the reason why you are not sharing Him with us all). This is not the behavior of a parama-bhAgavata, as shown by ANDAL's father and by ANDAL - ANDAL magnanimously calls everyone to enjoy Him with her (“pOduvIr pOduminO” - triuppAvai 1; ellArum pOndArO - tiruppAvai 15), and her father shows the same path and example (“vAzhATpaTTu ninRIr uLLIrEl” - tiruppallANDu 3). Thus she has the greatness of enjoying Him with all other bhAgavata-s; she is complaining now that pA’ncajanyam does not have even a trace of that magnanimity.
+
+C. ADDITIONAL THOUGHTS FROM SRI UV:  
+
+ulagu aLandAn vAi amudam: The greatness of “ulagu ALandAn” is more immeasurable than the worlds He measured. There is no way to describe the greatness of His vAi amudam. kaDal vaNNan kait-talattE - Similarly, it is impossible to describe the greatness of His hands also.
+
+pA’ncaSanniyamE! - Even after having feasted on the greatest of tIrtha-s, and sitting on the hands of the Supreme Being, you are not getting even a trace of the character that is compatible with those bhAgyam-s. His vAi amudam is the common property of everyone, just as His tiruvaDi is. You do not even get down from His hand even when you sleep. It is said that people who live in divya kshetrams acquire good character; not so in your case. paNbu ala SeiginrAi - This can be also be interpreted as “paN pala SeiginRAi - You are doing a lot of kai’nkaryam (in a mocking sense).
+
+D. ADDITIONAL THOUGHTS FROM SRI PBA:  
+
+ANDAL is saying - “What you (pA’ncajanyam) do is patently unjust. Those who are truly involved in bhagavad-anubhavam do not enjoy Him by themselves - ekah svAdu na bhu’njIta - in_kani tani arundAn, but always gather all the others who have similar desire of enjoying Him.”
 </details>
 </details>
 ## ०९ पदिनारामायिरवर् देविमार्
@@ -630,6 +959,33 @@ drinking the nectar that all others want to drink?
 गोदादेवि हेळुत्ताळॆ- शङ्खवे निन्नदु बलुदॊड्ड भाग्य. अदक्किन्तलू
 
 हॆच्चिन आग्रहवू असूयॆयू निन्न मेलिदॆ. एकॆ ऎन्नुवॆया? कृष्ण भगवन्तनिगॆ हदिनारु साविर मडदियरु. अवरॆल्लरू श्रीपतिय अधरामृतवन्नु जेनन्नु सविदन्तॆ अत्यादरदिन्द उण्डु तणियबेकॆन्दु कादुकॊण्डिद्दारॆ. मडदियराद अवरिगॆ इदु सहजवे. अवर आशॆ तणियबेडवे? अदक्कॆ अवकाश कॊडबेडवे? वरिगॆ अड्डियागि नीनु अवरिगू भगवन्तनिगू नडुवॆ प्रवेशिसिद्दी. भगवन्तन अधरामृतवन्नॆल्ला नीने सूरॆगॊळ्ळुत्तिद्दीयॆ. आद्दरिन्द, अवरॆल्लरू निन्नमेलॆ आग्रहगॊळ्ळुवुदू असूयॆगॊळ्ळुवुदू सहजवल्लवे?
+</details>
+
+<details><summary>शठकोपः-कल्याणी (En)</summary>
+
+[[P199]] padinARAm Ayiravar dEvimAr pArttiruppa madhu vAyil koNDAR-pOl mAdhavan tan vAi amudam poduvAga uNbadanai pukku nI uNDakkAl cidaiyArO unnODu Selvap perum Sa’ngE
+
+[[P200]] पतिऩाऱा मायिरवर् तेविमार् पार्त्तिरुप्प,  
+मतुवायिल् कॊण्टाऱ्पोल् मातवऩ्ऱऩ् वायमुतम्,  
+पॊतुवाक वुण्पतऩैप् पुक्कुनी युण्टक्काल्,  
+चितैयारो वुऩ्ऩोटु चॆल्वप् पॆरुञ्चङ्के !  
+A. TRANSLATION FROM SRI SATHAKOPAN'S TAMIZH TREATISE:  
+
+Oh prosperous great Sa’nku! Wouldn't all the sixteen thousand devI-s of kaNNan be antagonistic with you, if you keep single-handedly dominating the enjoyment of mAdhavan's vAi amudam as if you are drinking honey, when in fact all the bhAgavata-s are supposed to be together in enjoying Him?
+
+Did you know that on the one side, ordinary girls from AyppADi and mathurA are getting mad at you, and on the other, dvArakApati's sixteen thousand devi’s are forming enmity with you? They who were competing between themselves to see when they can get maNivaNNan kaNNan's vAi amudam, now stand disappointed that you are having monopoly over their nAyakan nArAyaNan's vAi amudam.
+
+B. ADDITIONAL THOUGHTS FROM SRI PVP:  
+
+padinARAm Ayiravar dEvimAr pArttiruppa: ANDAL seems to be wondering aloud about pA’ncajanyam: “What a way to look after your own stomach at the expense of sixteen thousand others who are waiting on the side for a chance to have their share of His vAi amudam which is public property of all the bhakta-s!”
+
+SidaiyArO unnODu: If they make you an outcaste saying “you do not belong to our gOshThi (group)”, you will lose the great honor of having His vAi amudam and fall down to the level of eating mud and silt. What will you do if the sixteen thousand devi-s follow my father's words- “kUzhATpaTTu ninRIrgaLai e’ngaL kuzhuvinil pugudal oTTOm” (tiruppAllANDu 3), and expel you from their goshThi? These are a set of people who enjoy emperumAn only with the consent and permission of fellow-bAghavatas (“SAdu kOTTiyuL koLLap paDuvArE” - periyAzhvAr tirumozhi 3-6-11), and you are making them mad.
+
+Selvap perum Sa’ngE: (Just because you occupy a place in His Hand), you are acting with great ego without knowing the consequences of your actions. Little do you know that His aiSvaryam has as its basis our aiSvaryam, and you keep thinking your aiSvaryam is greater than ours.
+
+C. ADDITIONAL THOUGHTS FROM SRI UV:  
+
+Selvap perum Sa’ngE! - Behave yourself in a responsible way so that you can continue to have the glory as “Selvap perum Sa’ngu”. His vAi amudam is not like ordinary honey that is available everywhere.
 </details>
 </details>
 ## १० पाञ्चशन्नियत्तैप्पऱ् पनापनॊडुम्
@@ -713,6 +1069,62 @@ The cloud messenger
 <details><summary>गरणि-अडियनडे - DP_५७६ - १०</summary>
 
 करुप्पूरम्, कडल्, तडवरै, चन्दिरन्, उन्नोडु, पोय्, शॆङ्गमलम्, उण्बदु, पदिनाऱु, पाञ्च,\(विण्\)
+</details>
+
+<details><summary>शठकोपः-कल्याणी (En)</summary>
+
+[[P201]] pA’ncaSanniyattaip paRpanAbhanODum vAinda perum cuRRam Akkiya oN puduvai Eynda pugazh paTTar pirAn kOdai tamizh Iraindum Ayndu Etta vallAr avarum aNukkarE
+
+पाञ्चचऩ् ऩियत्तैप् पऱ्पना पऩोटुम्,  
+वाय्न्त पॆरुञ्चुऱ्ऱ माक्किय वण्पुतुवै,  
+एय्न्तपुकऴ्प् पट्टर्पिराऩ् कोतैतमि ऴीरैन्तुम्,  
+आय्न्तेत्त वल्ला रवरु मणुक्करे  
+A. TRANSLATION FROM SRI SATHAKOPAN'S TAMIZH TREATISE:  
+
+These ten tamizh pASurams were composed by the enormously famous ANDAL who was born in beautiful SrIvilliputtUr as the daughter of periyAzhvAr; they were meant to praise the very close relation that pA’ncajanyam has with emperumAn. Those who learn and chant these pASurams in praise of Him, will become close to the Lord just like the pA’cajanyam. ANDAL sings here that the bhAgyam of the Sa’ngam (“uraga mellaNaiyAn kaiyil uRai Sa’ngam”) is the greatest, since the Sa’ngam has the opportunity to establish an on-going relationship with emperumAn's adharam and it has the soubhAgyam of staying in vAsudevan's tirukkai (“Se’nkaN karumEni vAsudEvan's” kaittalam). paTTarpirAn kOdai ends the 7th tirumozhi stating that those who chant these ten pASurams will get the bhAgyam to do antara’nga kai’nkaryam to bhagavAn.
+
+B. ADDITIONAL THOUGHTS FROM SRI PVP:  
+
+aNukkarE: This term refers to intimacy and closeness (aNukkar = aNNiyar - those who are close and intimate). kOdai gets mad at pA’ncajanyam for not answering her question and cuts off her relationship with pA’ncajanyam, saying “whoever learns these ten pASurams will also get the right to get mad at pA’ncajanyam by becoming very close to emperumAn”. pA’ncajanyam obviously was very intimate with bhagavAn and very close to Him. ANDAL declares in this pASuram that those who chant these ten pASuram-s with devotion will be as close to bhagavAn as pA’ncajanyam is. Those who learn and chant these ten pASurams will be as near and dear to Him as kOdai is. Her nearness to Him is such that she can freely chide pA’ncajanya AzhvAn and get angry at him.
+
+pA’ncajanniyattaip paRpanAbhanODum vAinda perum cuRRam Akkiya kOdai: kOdai who has created a close relationship between pA’ncajanyam and emperumAn. This is because kOdai is angry at pA’ncajanyam, and says that pA’ncajanyam belongs to padmanAbhan, and does not want to have anything to do with the Sa’ngam anymore and [[P202]] wants to cut off her relationship with the Sa’nkham.
+
+“pAnchajanyam-thanks glimpseofkrishna.com”
+
+paRpanAbhanODum: “One Who has a navel from which the lotus arises” – a reference to His great, exquisite beauty. kOdai says to pA’ncajanyam: “We are helpless and you are usurping our food, namely emperumAn's vAi amudam and feeding on it all by yourself selfishly. Go ahead and enjoy this sundara vaDivam of the Lord also, without letting the other bhaktas and devi-s have any part of this anubhavam (nIyE anubhavittu vAzhndu pO - SrI kRshNa svAmi aiya’ngAr).”
+
+oN puduvai Eynda pugazh paTTar pirAn kOdai: “kOdai, who made her appearance in the radiant SrI villiputtUr and one who is full of name and fame and who is the daughter of periyAzhvAr”. How famous is kOdai? Her fame is such that if people ask: “How can ANDAL get mad at SrI pA’ncajanyam who is very close to emperumAn?”, the response will be: “Why not? She is the daughter of periyAzhvAr; so she has the right to chide even SrI pA’ncajanyam, and if she is angry at pA’ncajanyam it is justified”; that is how famous she is all over the world.
+
+The phrases “oN puduvai” and “Eynda pugazh” can be used as adjectives for paTTarpirAn also. periyAzhvAr's Eynda pugazh is that he made emperumAn appear in front of himself by establishing the paratattva nirNayam in front of the pANDiyan king, and singing paLLANDu to emperumAn.
+
+[[P203]] C. ADDITIONAL THOUGHTS FROM SRI UV:  
+
+padmanAbhanODum - The ‘um’ signifies parattvam. The name also signifies that He is the Lord of the likes of brahmA and rudra.
+
+SuRRamAkkiya - ANDAL endeared pA’ncajanyam to padmanAbhan in a special way, because of her deep and intense love of bhagavAn, and because pA’ncajanyam was occupying a position close to His ears (to keep murmuring private words in His ears), and close to His lips (as if to keep drinking the vAi amudam). The purpose for which the nitya sUri - pA’ncjanyam is in the hand of emperumAn is obviously for protecting the devotees. aNukkar - aNugik kaLittiruppar - Those who can approach Him intimately and enjoy the bhAgyam of nitya kai’nkaryam.
+
+[[P204]] SrI SrI ANDAL samEta SrI RangamannAr tiruvaDigaLE SaraNam
+
+श्री  
+श्री आण्टाळ् समेत श्री रङ्कमऩ्ऩार् तिरुवटिकळे चरणम्  
+NACCIYAR TIRUMOZHI VIII - VINNILA MELAPPU  
+नाच्चियार् तिरुमॊऴि - 8 - विण्णील मेलाप्पु  
+
+**INTRODUCTION**
+
+A. TRANSLATION FROM SRI SATHAKOPAN'S TAMIZH TREATISE  
+
+kOdai does not get any response from the great pA’ncajanya AzhvAn in spite of all the praise that she heaped on him. Month after month passed, ending in rainy season with the associated lightning and dark clouds. The dark, blue-hued clouds reminded kOdai of kaNNan and caused even more pain in her heart. At the time of vastrApaharaNam, He had made a promise to her that He will come back to her during the rainy season, and then left her. Now, ANDAL is suddenly sad that He has not kept His promise. She decided to tell her plight to the clouds and send them as her messenger to gOvindan, who is stationed in tirumalai.
+
+B. ADDITIONAL THOUGHTS FROM SRI PVP:  
+
+In the previous tirumozhi, ANDAL had conversed with pA’ncajanyam about emperumAm’s vAi amudam. This brings her thoughts closer to emperumAn, and now she is sending the clouds as her messenger to Him. In this tirumozhi, ANDAL declares her love for tiruvE’nkaTam uDaiyAn. As has been pointed out earlier, ANDAL is in a special position (compared to the other AzhvAr-s who were born as males) to be able to express her extreme love towards bhagavAn in the role of a nAyaki. This natural expression of her feelings of love to Him as His nAyaki can be felt in these pASuram-s.
+
+Sa’nkham has as its only reason for prominence, its being associated with Him. It is only a means to Him, like dharma being only the means to the dharmI who is the object to be attained through dharma. SrI pA’ncajanyam is only a SeshabhUtan, as he is dependent on emperumAn, and emperumAn is the dharmi (prAkAri) without whom the Sa’nkham does not have any existence or appearance. ANDAL is now directly addressing emperumAn through the clouds as her messenger.
+
+In tamizh literature, there is a stage of separation between the nAyakan and nAyaki where the former promises the latter that he will be back during the rainy season, and the nAyaki suffers from separation when the nAyakan does not show up as promised. ANDAL is in this stage of separation from kaNNan who left her promising that He will return at the start of the [[P205]] rainy season, and now she sees the clouds but not kaNNan. The color of the clouds reminds her of kaNNan, and their thunderous sound reminds her of the pA’ncajanyam in His hand. So she thinks her kaNNan has come, but lo! He is not there. She asks the clouds about emperumAn. Of course, they do not respond to her. She becomes very sad and sends them as her messenger since the clouds have a relationship with tiruvE’nkaTam uDaiyAn by virtue of their living in the same mountain.
+
+In rAmAvatAram, sItA sends hanumAn, who knew vyAkaraNams established by indiran and was a great scholar, as her messenger to rAma. Since in vibhavAtAram the Lord could talk, embrace, etc., this made sense. Now, in arcAvatAram, kOdai sends the clouds as her messenger, without even thinking that clouds cannot talk, and without realizing that all she can do is worship the arcA mUrti but not expect Him to embrace her etc. How do we explain ANDAL's actions? puttUr SrI kRshNasvAmi aiya’ngAr quotes a passage from meghadUtam (1.5) “ kAmArthA hi prakRti kRpaNAS cetanA'cetaneshu “ which says that those who are scorched by love are unaware of their actions and try to send messages to their partners through animate or inanimate objects such as the cloud etc. Then the question arises: “How is it that a person like ANDAL subjects herself to kAmam like worldly people?” We should understand that in ANDAL's case it is her extreme bhakti to Him that expresses itself in this form. Just as ordinary mortals who are in love cannot bear to live when separated from their loved one, the bhakta cannot live in the absence of bhagavAn. This being the case with pirATTi, the AzhvArs who were born men assumed the role of pirATTi and expressed their devotion in their pASuram-s. ANDAL is doing nothing different, except that she does not have to assume any new role to be a nAyaki. By birth she is a woman, and she can naturally express her devotion to Him in the role of a nAyaki. SrI kRshNasvAmi aiya’ngAr describes this in the following terms: “Expressing the bhakti towards emperumAn using the language of a nAyaki is like “paLLa maDai” for ANDAL; the love of the AzhvArs who try to use nAyakI bhAvam towards emperumAn to show their extreme bhakti is like “ meTTu maDai”.
 </details>
 </details>
 

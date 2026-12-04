@@ -3,9 +3,13 @@ title = "०१ अद्रव्य-लक्षणं तद्-भेदा�
 
 +++
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वासुदेवः</summary>
 
 अथ दशमो ऽवतारः ।
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -18,6 +22,8 @@ title = "०१ अद्रव्य-लक्षणं तद्-भेदा�
 सत्त्व-रजस्-तमांसि शब्द-स्पर्श-रूप-रस-गन्धाः संयोगः शक्तिर्  
 इति **दश-प्रकारम्** एव ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>अण्णङ्गराचार्यः</summary>
 
@@ -65,13 +71,24 @@ title = "०१ अद्रव्य-लक्षणं तद्-भेदा�
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+1. Having completed the exposition of substances, we now explain the non-substances (*adravyas*) that come next in sequence. That which is incapable of conjunction is a non-substance. Non-substances are exactly ten: *sattva*, *rajas*, *tamas*, sound, touch, form/color, taste, smell, conjunction, and power (*śakti*).
+</details>
 
 <details><summary>मूलम्</summary>
 
 १. एवं द्रव्यनिरूपणानन्तरं क्रमप्राप्तम् अद्रव्यं निरूप्यते । संयोगरहितम् अद्रव्यम् । तत् अद्रव्यं च सत्त्वरजस्तमांसि शब्दस्पर्शरूपरसगन्धाः संयोगः शक्तिरिति दशप्रकारमेव ।
 </details>
 
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+1. Having explained substances, we now proceed in due order to non-substances. A non-substance is that which cannot itself enter into conjunction. There are ten non-substances: *sattva*, *rajas*, *tamas*, sound, touch, form, taste, smell, conjunction, and power.
+</details>
+
 <details><summary>वासुदेवः</summary>
 
 **संयोगरहितम् इति** । द्रव्ययोर् एव संयोग इति नियमात् । **सत्त्वेति** । ननु सत्त्व-रजस्-तमसां द्रव्याभेदेन द्रव्यत्वम् एव इति चेन् न । 'रचनानुपपत्तेश् च' (ब्र० सू० २।२।१) इति सूत्रस्थ-भाष्य-विरोधात् । तत्र हि चकाराद् अन्वयस्यानैकान्त्यं समुच्चिनोतीत्य् उपक्रम्य सत्त्वादयो द्रव्य-धर्मा न तु द्रव्य-स्वरूपम् । सत्त्वादयो हि पृथिव्यादि-द्रव्य-गत-लघुत्व-प्रकाशादि-हेतुभूतास् तत्-स्वभाव-विशेषा एव न तु मृद्-धिरण्यादि-वद् द्रव्यतया कार्यान्विता उपलभ्यन्ते । गुणा इत्य् एव च सत्त्वादीनां प्रसिद्धिर् इत्य् उक्तम् । सत्त्वादीनां द्रव्यत्वस्याप्रामाणिकतया गुण-शब्दस्यास्वारस्यम् अयुक्तम् इति श्रुतप्रकाशिकायाम् उक्तम् । वेदान्त-दीपे ऽपि चकारात् सत्त्वादीनां द्रव्य-गुणत्वेन शौक्ल्यादेर् इवोपादान-कारणत्वासंभवं समुच्चिनोति । सत्त्वादयो हि कार्य-गत-लाघव-प्रकाशादि-हेतुभूताः कारण-भूत-पृथिव्यादि-गतास् तत्-तत्-स्वभाव-विशेषा इत्य् उक्तम् । सत्त्व-रजस्-तमसां शब्दादि-पञ्चानां च भूताद्यनुपादानानां गुणत्वम् । तद्-उपादानानां तन्मात्रत्वाद् द्रव्यत्वम् इति तु कृष्णावधूत-पण्डितैर् उक्तम् । 
+</details>
+
 </details>

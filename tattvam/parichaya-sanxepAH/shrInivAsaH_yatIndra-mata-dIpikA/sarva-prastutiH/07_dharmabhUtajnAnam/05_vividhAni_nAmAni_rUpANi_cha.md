@@ -12,6 +12,8 @@ title = "०५ विविधानि नामानि रूपाणि �
 “स्मरामि” इत्यादिवत् ज्ञान-विशेषेणोपपत्तेः ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>अण्णङ्गराचार्यः</summary>
 
 **'सुखादे'**रिति । सुखजनकमनुकूलविषयज्ञानमेवानुकूलत्वेन भासमानं सुखम् । प्रतिकूलत्वेन भासमानं ज्ञानमेव प्रतिकूलविषयं दुःखम् । इच्छाद्वेषयोरपि ज्ञानावस्थाविशेषरूपत्वमेव । अपेक्षात्मकं ज्ञानम् इच्छा । अनिष्टात्मकज्ञानमेव द्वेषः । कार्याध्यवसायलक्षणं प्रयत्नः इति बोध्यं ज्ञानविशेषत्वं यथायोग्यम् ।  
@@ -47,15 +49,26 @@ title = "०५ विविधानि नामानि रूपाणि �
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+11. The words *jñāna*, *mati*, *prajñā*, *saṃvit*, *dhiṣaṇā*, *dhī*, *manīṣā*, *śemuṣī*, *medhā*, *buddhi*, and others are synonyms for cognition. Cognition itself, according to differences of conditioning circumstances, assumes the forms of pleasure, pain, desire, aversion, effort, and so forth. There is no proof for positing something distinct from cognition as that which gives rise to pleasure and the like. Usages such as “I desire” and “I hate” can be explained as referring to particular forms of cognition just like the usage “I remember.” 12.
+</details>
 
 <details><summary>मूलम्</summary>
 
 ११. ज्ञानम् मतिः प्रज्ञा संवित् धिषणा धीः मनीषा शेमुषी मेधा बुद्धिरित्येवमादयः शब्दा ज्ञानपर्यायाः । बुद्धिरेवोपाधिभेदात् सुखदुःखेच्छाद्वेषप्रयत्नरूपा । सुखादिजनकज्ञानातिरेके प्रमाणाभावात् । “इच्छामि द्वेष्मि” इति व्यवहारस्य “स्मरामि” इत्यादिवत् ज्ञानविशेषेणोपपत्तेः ।
 </details>
 
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+11. *Jñāna*, *mati*, *prajñā*, *saṃvit*, *dhiṣaṇā*, *dhī*, *manīṣā*, *śemuṣī*, *medhā*, *buddhi*, and similar terms are synonyms denoting cognition. Through differences of limiting conditions, cognition itself takes the forms called pleasure, pain, desire, aversion, effort, and so forth. There is no valid means of knowledge establishing some entity other than cognition that produces pleasure and the rest. Expressions such as “I desire” and “I hate,” like “I remember,” can therefore be understood as referring to particular modes of cognition.
+</details>
+
 <details><summary>वासुदेवः</summary>
 
 **सुखादीति** । सुखादि-जनकतया सुखादि-व्यतिरिक्त-ज्ञानाङ्गीकारे प्रमाणाभावाद् इत्य् अर्थः । एतद् उक्तं भवति - विषय-ज्ञानानि विषयाधीन-विशेषाणि सुख-दुःख-मध्यस्थ-साधारणानि भवन्ति । तत्र येन विषय-विशेषेण विशेषितं ज्ञानं सुखस्य जनकम् इत्य् अभिमतं, तद् विषय-ज्ञानम् एव सुखम् । तद्-अतिरेकि पदार्थान्तरं नोपलभ्यते । तेनैव च सुखित्व-व्यवहारोपपत्तेर् इति । **उपपत्तेर् इति** । वैषयिक-सुख-दुःख-स्वरूपत्वं च ज्ञानस्य विषयाधीनम् इति विषयस्यापि सुख-दुःख-शब्द-वाच्यत्वम् अस्त्य् एवेति सुखं स्वर्गः इत्यादि-व्यवहारोपपत्तिः । अत एव वेदार्थ-संग्रहे — 'विषयायत्तत्वाज् ज्ञानस्य सुख-रूपतया ब्रह्मैव सुखम्' इत्य् उक्तम् ।
+</details>
+
 </details>
 
 

@@ -3,9 +3,13 @@ title = "०१ नित्य-विभूति-निरूपणम्"
 
 +++
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वासुदेवः</summary>
 
 अथ षष्ठो ऽवतारः ।
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -16,6 +20,8 @@ title = "०१ नित्य-विभूति-निरूपणम्"
 पराक्त्वे सति +अजडत्वम् -  
 तत्तु स्वयम्-प्रकाशत्वे सति, परस्मा एव भासमानत्वम् ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>अण्णङ्गराचार्यः</summary>
 
@@ -32,7 +38,6 @@ title = "०१ नित्य-विभूति-निरूपणम्"
 पराक् होते हुए अजड़ होना यह धर्मं शुद्धसत्त्व तथा धर्मभूतज्ञान, इन दोनों में समान रूप से पाया जाता है ।  
 पराक् होते हुए अजड़ होने का अर्थ है स्वयम् प्रकाश होते हुए दूसरे के लिए प्रकाशित होना ।  
 </details>
-
 
 <details><summary>शिवप्रसादः (हिं) - टिप्पनी</summary>
 
@@ -58,11 +63,20 @@ title = "०१ नित्य-विभूति-निरूपणम्"
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+1. Now the eternal realm (*nitya-vibhūti*) is explained. The common characteristic of pure *sattva*, *dharmabhūta-jñāna*, the individual self, and Īśvara is non-inertness (*ajaḍatva*). Non-inertness means self-luminosity (*svayaṃ-prakāśatva*). Of these, the characteristic common to pure *sattva* and *dharmabhūta-jñāna* is being non-inert while being outwardly directed (*parāk*): that is, although self-luminous, they also appear as objects to another consciousness.
+</details>
 
 <details><summary>मूलम्</summary>
 
 १. अथ नित्यविभूतिर्निरूप्यते । शुद्धसत्त्वधर्मभूतज्ञानजीवेश्वरसाधारणं लक्षणम् अजडत्वम् । अजडत्वं नाम स्वयम्प्रकाशत्वम् । तत्र शुद्धसत्त्वधर्मभूतज्ञान-साधारणं लक्षणम् – पराक्त्वे सति अजडत्वम् - तत्तु स्वयम्प्रकाशत्वे सति परस्मा एव भासमानत्वम् ।
 
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+1. We now describe *nitya-vibhūti*. Being non-inert is the characteristic common to pure *sattva*, *dharmabhūta-jñāna*, the individual self, and Īśvara. Non-inertness means self-luminosity. Among these, the characteristic common specifically to pure *sattva* and *dharmabhūta-jñāna* is that, while being non-inert and self-luminous, they are also objects presented to another knower.
 </details>
 
 <details><summary>वासुदेवः</summary>
@@ -84,6 +98,8 @@ title = "०१ नित्य-विभूति-निरूपणम्"
 अवश्यं चैतत् सर्वैर् अभ्युपेयम् । अन्यथा मायावादिमते ऽप्य् एकत्वावधारणेन प्रलये मायाया विलयापत्तिः । औपाधिक-भेदवादिमते चोपाध्यंशप्रध्वंसः स्यात् । यदि मायोपाधिविलयस् तैर् अभ्युपगम्येत तर्हि ब्रह्मणस् तद्-उपहितत्वाभावेन विश्व-प्रसूत्यभावाद् अनुपहितस्य जगत्कारणत्वान् अभ्युपगमात् कारण-वाक्यं दत्त-जलाञ्जलि स्याद् इत्य् अवधेयम् । 
 </details>
 
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 २. **शुद्ध-सत्त्वं** नाम त्रि-गुण-द्रव्य-व्यतिरिक्तत्वे सति सत्त्ववत्त्वम्;  
@@ -95,6 +111,8 @@ title = "०१ नित्य-विभूति-निरूपणम्"
 पञ्चोपनिषन्-मन्त्र-प्रतिपाद्यतया पञ्चोपनिषद्-आत्मिका ।  
 अ-प्राकृत-पञ्च-शक्तिमत्तया पञ्च-शक्तिमयीति निगद्यते ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>अण्णङ्गराचार्यः</summary>
 
@@ -167,13 +185,24 @@ title = "०१ नित्य-विभूति-निरूपणम्"
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+2. Pure *sattva* is that which possesses *sattva* while being distinct from the substance composed of the three *guṇas*. Or it may be defined as that which is distinct in kind from the realm in which ignorance is completely removed. **[Editorial reconstruction: the second definition is textually corrupt in the OCR; translation follows the intelligible syntactic sense.]** This *vibhūti* is infinite in the upward direction, bounded in the downward direction, non-conscious, and self-luminous. Because it brings bliss, it is called Ānanda. Since it is taught by the mantras of the five Upaniṣads, it is said to be constituted by the five Upaniṣadic principles. Since it possesses five non-material powers, it is called “composed of five powers” (*pañca-śaktimayī*).
+</details>
 
 <details><summary>मूलम्</summary>
 
 २. शुद्धसत्त्वं नाम त्रिगुणद्रव्यव्यतिरिक्तत्वे सति सत्त्ववत्त्वम्; निःशेषाविद्या- निवृत्तिदेशविजातीयान्यत्वं वा । सा विभूतिरूर्ध्वप्रदेशे अनन्ता । अधःप्रदेशे परिच्छिन्ना अचेतना स्वयम्प्रकाशा च । आनन्दावहत्वादानन्दनामिका । पञ्चो-पनिषन्मन्त्रप्रतिपाद्यतया पञ्चोपनिषदात्मिका । अप्राकृतपञ्चशक्तिमत्तया पञ्च-शक्तिमयीति निगद्यते ।
 </details>
 
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+2. Pure *sattva* is a substance distinct from the material substance constituted by the three *guṇas* and possessing *sattva* alone. It is altogether different in nature from the region associated with ignorance. This *vibhūti* is infinite above and bounded below. It is non-conscious and self-luminous. Because it produces bliss, this realm is itself called Ānanda. Since it is set forth by the mantras of the five Upaniṣads, it is described as being of the nature of the five Upaniṣads. Since it consists of five non-material powers, it is also called “composed of the five powers.” 3.
+</details>
+
 <details><summary>वासुदेवः</summary>
 
 **शुद्धसत्त्वं नामेति** । तमोरहितत्वे सति सत्त्ववत्त्वम् इत्य् अपि लक्षणं बोध्यम् । शुद्धसत्त्वे प्रमाणं तु 'आदित्य-वर्णं तमसः परस्तात्' (श्वे० ३।८) 'यो अस्याध्यक्षः परमे व्योमन्' (तै० ब्रा० २।८।९) 'सहस्र-स्थूणे विमिते दृढ उग्रे यत्र देवानाम् अधि देव आस्ते' 'तद् विष्णोः परमं पदं सदा पश्यन्ति सूरयः' (नृ० पू० ५।१०) इत्यादि श्रुतयः । तद्-विष्णोः इत्य् अत्र व्यतिरेक-निर्देश-बलात् स्वरूपाद् भेदे सिद्धे पद-शब्द-स्वारस्यात् सदा दृश्यत्व-बलाच् च सदा पश्यद् अनेकद्रष्टृ विशिष्ट-स्थान-विशेष-विधिर् इति विशिष्ट-विधिर् बोध्यः । तच् चा ऽकाशं सनातनम् इति रामायणं दिव्यं स्थानम् अजरं चाप्रमेयम् इति महाभारतं चात्र प्रमाणम् । **अनन्तेति** । श्रुतौ नित्य-विभूतेर् आनन्त्यस्य तमः-परत्वस्य च प्रतिपादनेना ऽऽनन्त्यतमः-परत्वयोर् विरुद्धयोर् एकत्र समावेशाय केनचित्-प्रदेशेना ऽऽनन्त्यं केनचित्-प्रदेशेन च तमः-परत्वम् अगत्या कल्प्यत इत्य् आशयः । **स्वयं-प्रकाशेति** । केचित् तु निरतिशय-दीप्ति-योगाद् अस्याः स्वयं-प्रकाशत्व-व्यपदेशः । एवम् एवात्यन्तानुकूल-रूप-रस-गन्धादि-योगाद् आनन्द-व्यपदेश इत्य् आहुः ।
+</details>
+
 </details>

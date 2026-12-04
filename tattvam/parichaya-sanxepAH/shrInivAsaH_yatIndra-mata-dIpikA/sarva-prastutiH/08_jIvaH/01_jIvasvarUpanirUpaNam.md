@@ -3,9 +3,13 @@ title = "०१ जीवस्वरूपनिरूपणम्"
 
 +++
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वासुदेवः</summary>
 
 अथाष्टमो ऽवतारः ।
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -17,6 +21,8 @@ title = "०१ जीवस्वरूपनिरूपणम्"
 **आत्मत्वं** शरीर-प्रतिसम्बन्धित्वम् ।  
 **कर्तृत्वं** सङ्कल्प-ज्ञानाश्रयत्वम् ।+++(4)+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>अण्णङ्गराचार्यः</summary>
 
@@ -82,10 +88,21 @@ title = "०१ जीवस्वरूपनिरूपणम्"
 कर्तृत्व गुण जीव और ईश्वर दोनों में पाया जाता है । 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+1. Now the individual self is explained. Inwardness (*pratyaktva*), consciousness (*cetanatva*), selfhood (*ātmatva*), agency (*kartṛtva*), and similar features are characteristics common to both the individual self and Īśvara. *Pratyaktva* means that the self is manifest to itself by itself. *Cetanatva* means being the substratum of knowledge. *Ātmatva* means standing in relation to a body. *Kartṛtva* means being the substratum of resolve and cognition connected with action.
+</details>
 
 <details><summary>मूलम्</summary>
 
 १. अथ जीवो निरूप्यते । प्रत्यक्त्वचेतनत्वात्मत्वकर्तृत्वादीनि ईश्वरजीवसाधार-णानि लक्षणानि । प्रत्यक्त्वं नाम स्वयमेव स्वस्मै भासमानत्वम् । चेतनत्वं ज्ञानाश्रयत्वम् आत्मत्वं शरीरप्रतिसम्बन्धित्वम् । कर्तृत्वं सङ्कल्पज्ञानाश्रयत्वम् ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+1. We now explain the nature of the individual self. *Pratyaktva*, consciousness, selfhood, and agency are characteristics common to the individual self and to Īśvara. *Pratyaktva* is self-manifestation: the self shines to itself without requiring another knower. Consciousness means being the substratum of knowledge. Selfhood means possessing a relation to a body. Agency means being the substratum of the resolve and cognition involved in action.
+</details>
+
 </details>
 
 
@@ -97,6 +114,8 @@ title = "०१ जीवस्वरूपनिरूपणम्"
 स्वतः-शेषत्वे सति चेतनत्वम् ।  
 एवम् आधेयत्व-विधेयत्व--पराधीन-कर्तृत्व--परतन्त्रत्वादिकम् ऊह्यम् ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>अण्णङ्गराचार्यः</summary>
 
@@ -149,15 +168,26 @@ title = "०१ जीवस्वरूपनिरूपणम्"
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+2. Having given these common definitions, the special characteristics of the individual self are now stated: it is conscious while being atomic in size; it is conscious while being intrinsically *śeṣa*, existing for the sake of another. In the same manner one should understand its properties of being supported, being controlled, exercising agency dependently, being subordinate, and so forth.
+</details>
 
 <details><summary>मूलम्</summary>
 
 २. एवं सामान्यलक्षणलक्षितस्य जीवस्य विशेषलक्षणानि उच्यन्ते – अणुत्वे सति चेतनत्वम्, स्वतः शेषत्वे सति चेतनत्वम् । एवम् आधेयत्वविधेयत्व-पराधीनकर्तृत्वपरतन्त्रत्वादिकमूह्यम् ।
 </details>
 
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+2. We now state the special characteristics of the individual self, in addition to the common characteristics already mentioned. The individual is conscious while being atomic in dimension. It is also conscious while being intrinsically *śeṣa*, belonging to and existing for the Lord. Likewise, being supported, controlled, dependent in agency, subordinate, and similar properties are to be understood as characteristics of the individual self.
+</details>
+
 <details><summary>वासुदेवः</summary>
 
 **शेषत्वे सतीति** । शेषत्वं च यथेष्ट-विनियोगार्हत्वम् । चेतनत्वमात्रोक्तावीश्वरे ऽतिव्याप्तिः । शेषत्व-मात्रोक्तावचित्पदार्थेष्वतिव्याप्तिर् अत उभयोपादानम् । जीवश्चायं परमात्मना स्वेच्छानुसारेण विनियुज्यत एवेति लक्षण-समन्वयः । **आधेयत्वेति** । आधेयत्वम् आश्रितत्वम् । विधेयत्वं नियाम्यत्वम् ।
+</details>
+
 </details>
 
 

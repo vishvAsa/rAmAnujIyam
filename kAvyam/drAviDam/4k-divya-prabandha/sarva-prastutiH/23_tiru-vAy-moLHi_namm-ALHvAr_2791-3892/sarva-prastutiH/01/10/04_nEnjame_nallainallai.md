@@ -53,4 +53,158 @@ See, even in sleep you think unceasingly of that young one:
 
 “तुञ्जु” – ऎम्बुदक्कॆ ’निद्दॆ, सोमारितन, सॊरगु, सावु, कुग्गुविकॆ, इरुविकॆ, तूगाडुविकॆ” ऎन्दर्थवागुत्तदॆ. इवुगळल्लि तक्कद्दन्नु हॊन्दिसिकॊण्डु इल्लि अर्थमाडबहुदॆनिसुत्तदॆ.
 </details>
+
+<details><summary>आऱायिरप्पडि (तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ्)</summary>
+
+(नॆञ्जमे) इप्पडि ताम् अरुळिच्चॆय्वदऱ्कु मुऩ्बे तम्मुडैय तिरुवुळ्ळम् अवऩुडैय तिरुवडिगळिले विऴुन्दबडियैक् कण्डु उगन्दु, नल्लै नल्लै। उऩ्ऩैप् पॆऱ्ऱाल् नमक्कु मुडियाददॆऩ्? इऩि ऎमक्कु ऎऩ्ऩ कुऱैयुण्डु?” ऎऩ्ऱु तम्मुडैय तिरुवुळ्ळत्तैक् कॊण्डाडि, "इऩि ऒरु दशैयिलुम् अवऩै विडादे किडाय्” ऎऩ्गिऱार्। ४।
+</details>
+
+<details><summary>ऒम्बदिनायिरप्पडि (नञ्जीयर्)</summary>
+
+**नॆञ्ज मेनल्लै नल्लैउऩ् ऩैप्पॆऱ्ऱाल्  
+ऎऩ्सॆय् योम्\*इऩि ऎऩ्ऩ कुऱैविऩम्\*  
+मैन्द ऩैमल राळ्मण वाळऩै\*  
+तुञ्जुम् पोदुम् विडादु तॊडर्गण्डाय्**
+
+**अव--** नालाम् पाट्टिल् – तम्मुडैय निकर्षानुसन्धानत्तैप् पण्णि, ‘विश्लेषत्ताले मुडियवेण्डुम् दशै वन्देयागिलुम् अवऩै विडादे पऱ्ऱु’ ऎऩ्ऱु तिरुवुळ्ळत्ताय्क् कुऱित्तु अरुळिच्चॆय्गि ऱार्।
+
+**व्या--** (नॆञ्जमे नल्लै नल्लै) ‘अत्यन्त विलक्षणमायिरुन् ददु उऩ्बडि’ ऎऩ्ऱु तम्मुडैय नॆञ्जैक् कॊण्डाडुगिऱार्। (उऩ्ऩै ऎऩ्ऱु तॊडङ्गि) भगवद्विषयम् ऎऩ्ऩिल् प्रदिगूलियादे पाङ्गा यिरुक्किऱ उऩ्ऩैप् पॆऱ्ऱाल्, इऩि नमक्कु साधिक्क मुडियाद तुण्डो? नमक्कु इऩि ऎऩ्ऩ कुऱैयुण्डु? (मैन्दऩै ऎऩ्ऱु तॊडङ्गि) नित्यमाऩ यौवनत्तै उडैयऩाय्। (मलराळ् मणवा ळऩै) निरदिशय भोग्यमाऩ पॆरिय पिराट्टियारुक्कु भोक्तावा युळ्ळवऩै।
+</details>
+
+<details><summary>पऩ्ऩीरायिरप्पडि (वादिकेसरि-जीयर्)</summary>
+
+** प** – अनन्तरम्, तम्मुडैय नियोगत्तुक्कु ईडाग नॆञ्जु इसैन्दवाऱे उगन्दु, इऩि ऒरुगालुम् विडादे अनुबविक्कप् पारॆऩ्गिऱार्।
+
+ नॆञ्जमे – (अऱिवुक्कु आश्रयमाऩ) नॆञ्जे! नल्लै नल्लै – (नी सॆय्दबडि) नऩ्ऱु नऩ्ऱु! उऩ्ऩैप्पॆऱ्ऱाल् – उऩ्ऩैप्पॆऱ्ऱाल्, ऎऩ् सॆय्योम् – ऎक्कारियम् सॆय्दु तलैक्कट्टोम्? इऩि – (उऩ् इसैवु) पॆऱ्ऱबिऩ्बु, ऎऩ्ऩगुऱैविऩम् – असात्यमाय्क् कुऱैगिडप्पदॊऩ्ऱै युडैयोमो? (आऩबिऩ्बु), मैन्दऩै – नित्ययौवन स्वबावऩाय्, मलराळ् – निरदिशयबोक्यबूदैयाऩ लक्ष्मिक्कु, मणवाळऩै – पोक्तावाऩवऩै, तुञ्जुम्बोदुम् – नाम् मुडियुमळविलुम्, विडादु – विडादे, तॊडर्गण्डाय् – निरन्तरानुवृत्तिबण्णप्पार्। तुञ्जुदलावदु – निगर्षानुसन्दानत्ताले वन्द विश्लेष मॆऩ्ऱु करुत्तु।
+</details>
+
+<details><summary>ईडु (३६०००-पडि)</summary>
+
+<details><summary>ईडु (मणिप्रवाळम्)</summary>
+
+**ईडु** – नालाम् पाट्टु। ताम् सॊऩ्ऩबोदे मेल्विऴुन्दु तॊऴुदवाऱे नॆञ्जैक् कॊण्डाडि, ‘निकर्षानुसन्धानम्पण्णि नाऩ् विश्लेषित्त समयत्तिलुम् नी विडादेगॊळ्’ ऎऩ्गिऱार्।
+
+ (नॆञ्जमे नल्लै नल्लै) सॊऩ्ऩ कारियत्तैच् चडक्कॆऩच्चॆय्द सत्पुत्रर्गळै मडियिले वैत्तुक् कॊण्डाडुम् मादाबिदाक्कळैप्पोले, इवरुम् मार्विले अणैत्तुक् कॊण्डाडुगिऱार् नॆञ्जै। (नॆञ्जमे नल्लै नल्लै) नल्लै ऎऩ्ऩ अमैयादो? “नल्लै नल्लै” ऎऩ्गिऱ वीप्सैक्कुक् करुत्तॆऩ्? ऎऩ्ऩिल्; इवर्दाम् अवऩ्बक्कल् तूदुविडुमाबोले, तऩक्कु इवर् तूदुविडवेण्डुम्बडि इवर्दम्मै विट्टु अवऩ्बक्कलिले निऱ्कवल्ल नॆञ्जागैयाले; “ऎऩ् नॆञ्जिऩारैक् कण्डाल् ऎऩ्ऩैच् चॊल्लि अवरिडै नीर् इऩ्ऩञ्जॆल्लीरो” (तिरुविरुत्तम् – ³०) ऎऩ्ऩुम्बडि ‘मुन्दुऱ्ऱ नॆञ्जु’(पॆरियदिरुवन्दादि – १) आगैयाले “नल्लै नल्लै” ऎऩ्गिऱ मीमिसै।
+
+ ऎऩ्ऩै इप्पडि श्लाघिक्किऱदॆऩ्? ऎऩ्ऩ (उऩ्ऩैप् पॆऱ्ऱाल् ऎऩ्सॆय्योम्) नी ऎऩ्ऩोडु ऒरुमिडऱाऩबिऩ्बु, ऎऩक्कुच् चॆय्य मुडियाददुण्डो? नॆञ्जु ऒत्तबिऩ्बु मुडियाददुण्डो? फलम् तरुगैक्कु ईश्वरऩुण्डु; विलक्कामैक्कु नीयुण्डु; इऩिच् चॆय्यमुडियाददुण्डो? (इऩि ऎऩ्ऩ कुऱैविऩम्) “उऩ्ऩैप्पॆऱ्ऱाल् ऎऩ्सॆय्योम्” ऎऩ्ऱु साध्यांशमुण्टाकच् सॊऩ्ऩविडम् तप्पच्चॊऩ्ऩोम्; उऩ्बक्कल् विलक्कामैये पऱ्ऱासाग अवऩ् कार्यम् सॆय्वाऩायिरुन्दाल्, साध्यांशन्ताऩ् उण्डो, अवऩ् उपायभावम् नित्यनिरपेक्षमाऩाल् साध्यांशम् उण्डो? आऩाल् पिऩ्ऩै, कृत्यांशमॆऩ् ऎऩ्ऩ; साध्यांशमुण्टुकिटाय्! ऎऩ्गिऱार् – (मैन्दऩै इत्यादि)। नाऩ् अवऩैक् किट्टक्कॊळ्ळ, ‘वळवेऴुलगु’ (१-५) तलैयॆडुत्तु अगलप्पार्प्पदॊऩ्ऱुण्डु; नी अप्पोदु अवऩै विडादेगिडाय्। (मैन्दऩै) इव्विषयत्तै – कॆडुवाय्! सिलराले विडप्पोमो? (मैन्दु – इऩिमै, अऴगु, मिडुक्कु)। (मलराळ् मणवाळऩै) पॆरियबिराट्टियार् “अगलगिल्लेऩ् इऱैयुम्” (६-१०-१०) ऎऩ्ऩुम् विषयत्तैयऩ्ऱो नाऩ् उऩ्ऩै “विडादेगिडाय्” ऎऩ्गिऱदु।
+(तुञ्जुम्बोदुम्) “अयोग्यऩ्” ऎऩ्ऱु अगलुम्बोदुम्। विश्लेषम् विनाशबर्यायम् ऎऩ्गै। “मुहूर्त्तमबि जीवावः” ऎऩ्ऩुमदिऱे – इवर्क्कुत् तुञ्जुगैयागिऱदु। नाऩ् अवऩै अगऩ्ऱु मुडियुमऩ्ऱुम्, नी अवऩै विडादे तॊडरप्पार्गिडाय्! इव्वेप्पङ्गुडिनीरैयऩ्ऱो नाऩ् उऩ्ऩैक् कुडिक्कच्चॊल्लुगिऱदु! पिराट्टि “अगलगिल्लेऩ् इऱैयुम्” (६-१०-१०) ऎऩ्गिऱ विषयत्तैयऩ्ऱो नाऩ् उऩ्ऩै अनुभविक्कच् सॊल्लुगिऱदु।
+</details>
+
+<details><summary>ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+
+<details><summary>अवतारिका - ४</summary>
+
+एवं स्वेनाभिधान-समय एव त्वरितम् अभजत्। तदनन्तरं मनः प्रशस्य, निकर्षानुसन्धानेन मया विश्लेष-करण-समये ऽपि त्वं मा त्यजेत्य् आह।
+
+</details>
+
+<details><summary>मूलम् - ४</summary>
+
+हे चेतः! साधु साधु त्वां लब्धवन्तश् चेत् किं कर्तुं न शक्नुम इतः परं केनापूर्णा वयम्। युवानं कुसुमाङ्गना-नायकम्, मरण-काले ऽप्य् अजहद् अनुसर ॥ ४ ॥
+
+</details>
+
+<details><summary>टीका - ४</summary>
+
+हे चेतः ! साधु साधूक्तकार्यं झटिति कुर्वतः पुत्रान् अङ्कम् आरोप्य प्रशंसन्तौ माता-पितराविव, अयम् अपि वक्षस्य् आलिङ्ग्य प्रशंसति मनः । साध्व् इति एकवारम् अभिधानं नालं किम् ? वीप्सायाः को ऽभिप्रायः ? इति चेत्, यथा ऽस्य, तं प्रतीवैतत्-प्रत्य् अपि दूतप्रेषणम् आवश्यकं स्यात् तथा इमं विहाय तत्-पार्श्वे स्थातुं सामर्थ्य-वत्त्वात् । 'मम मनांसि[^10_4_1] पश्यसि चेन् माम् उक्त्वा तत्-समीपम् इदानीम् अपि न गच्छेः' (तिरुवि॰ ३०) इति वक्तव्यं यथा स्यात् तथा पूर्वं गतत्वाच् च साधु साध्व् इति वीप्सा । किमर्थम् एवं श्लाघसे ? त्वां लब्धवन्तश् चेत् किं कर्तुं न शक्नुमः - त्वं मया सहैककण्ठं जातं चेत्, मम कर्तुम् अशक्यम् अस्ति किम् ? मनस्-साहाय्ये सति न निर्वाह्यं किमप्य् अस्ति किम् ? फलं दातुम् ईश्वरो ऽस्ति, प्रतिषेधम् अकर्तुं त्वं तिष्ठसि । अथ कृत्वा निर्वाह्यं किमप्य् अस्ति किम् । इतः परं केनापूर्णाः - 'त्वां लब्धवन्तश् चेत् किं कर्तुं न शक्नुमः ?' इति साध्यांशम् अङ्गीकृत्याभिधानं विस्मृत्य कृतम् ; त्वयि प्रतिषेधाभावम् आलम्ब्य स कार्यं कर्तुम् उद्युक्तश् चेत् साध्यांशः को वा ? तद्-उपायभावो नित्य-निरपेक्षश् चेत् साध्यांशः कः ? 
+
+[^_10_4_1]: अवाऽऽदरे बहुवचनम् ।
+
+[[P203]]
+
+
+तर्हि पुनः कृत्यांशः कः ? इति चेत्, साध्यांशो ऽस्तीत्य् आह - युवानम् इत्यादिना - 'मयि तत्-समीपगे, 'माहात्म्य-विशिष्ट-सप्तलोक्य्'(स॰ १.५.१) उत्थित्या विश्लेषौन्मुख्यम् इति किंचिद् अस्ति; त्वं तदानीं तं मा परित्यज' । युवानम् - अमुं विषयं दुष्ट ! केचित् त्यक्तुं शक्नुयुः किम् ? 'युवानम्' इत्य् अनेन भोग्यता सौन्दर्यं पराक्रमश् च स्मर्यते । कुसुमाङ्गना-नायकम् - श्रीमहा-लक्ष्म्या' विश्लेष्टुं न शक्नोमि क्षणम् अपि' (स॰ ६.१०) इत्य् अभिधीयमानं विषयं खलु ! त्वाम् अहं मा त्यजेति वदामि । मरण-काले - अयोग्यतानुसन्धानेन विश्लेष-काले । विश्लेषो विनाश-पर्यायः । 'मुहूर्तम् अपि जीवावः' (रा॰ अयो॰ ५३.३१ )।  इत्युक्तं खलु । अस्य मरणं मम तद्-विश्लेषेण नाश-समये, त्वं तम् अत्यजन् अनुसर्तुं विचारय । एतन् निम्ब-नीरं खलु त्वाम् अहं पिबेति वदामि । लक्ष्म्या 'विश्लेष्टुं न शक्नोमी' त्य् अभिहितं विषयं खलु त्वाम् अहम् अनुभवेति वदामि ॥ ४ ॥
+
+</details>
+
+<details><summary>हिन्दी - ४</summary>
+
+भावार्थ — स्वाधीन मन के तत्काल भगवद्भजन में लग जाने पर उसकी प्रशंसा करते हुए 'तुम मुझे अपनी होनता का चिन्तन कर पीछे हटते समय भी नहीं छोड़ना, इस भाव को प्रस्तुत गाथा से व्यक्त कर रहे हैं ।
+
++ वाह ! वाह ! मेरे मन ! तुम्हें प्राप्त कर हम क्या नहीं कर सकेंगे ? अब क्या कमी है ? तुम, नित्ययुवा - सुन्दर भोग्य पराक्रमी, लक्ष्मीनाथ का, विश्लेषकाल में भी अविच्छिन्न भजन करते रहो ॥ ४ ॥
+
+</details>
+</details>
+
+<details><summary>ईडु (Rangaswami en)</summary>
+
+**1.10:4. Nammāḻvār instructs his heart to hold on the Lord Śrīman Nārāyaṇa**
+
+**Transliteration**
+
+> “Neñca mē!nallai nallaiuṉ ṉaippeṟṟāl  
+> eṉcey yōmiṉi eṉṉa kuṟaiviṉam  
+> mainta ṉaimala rāḷmaṇa vāḷaṉait  
+> tuñcum pōtumvi ṭātu toṭarkaṇtāy”.
+
+**Verbal Translation**
+
+Neñcamē!: Oh! Heart; nallai nallai: good, good; uṉṉaippeṟṟāl: with your help coming; eṉceyyōm: what can we not do?; iṉi: further; eṉṉa: what; kuṟaiviṉam: do we lack?; maintaṉai: the eternally youthful prince; malarāḷ: the lotus dame Śrī Lakṣmī; maṇavāḷaṉai: one who married; tuñcumpōtum: if we are finished; viṭātu: by holding on; [[toṭarkaṇtāy|toṭarkaṇṭāy]]: hold on Him relentlessly.
+
+**Translation**
+
+> ‘My Lord is the eternally youthful prince who married the lotus dame Śrī Lakṣmī.  
+> Good, good, Oh!  
+> Heart, with your help coming, what can we not do further?  
+> Now what do we lack?  
+> Henceforth, if we are finished, hold on Him relentlessly’.
+
+**1.10:4.1. Introduction: Nammāḻvār glorifies his heart**
+
+Nammāḻvār through this stanza glorifies his heart as, ‘at the time of giving instruction to you, you worship the Lord Śrīman Nārāyaṇa and even if I leave Him by thinking of my lowliness, you have to hold Him’[^1_10_27].
+
+[^1_10_27]: The Commentator, by thinking of the Āḻvār’s words, neñcamē nallai nallai ‘good, good, O Heart!’, says as, ‘glorifies his heart’. He, by thinking of the Āḻvār words, tuñcumpōtum viṭātu koḻ ‘if we are finished, hold on to Him relentlessly’, he requests his heart as, ‘even if I leave the Lord by thinking of my lowliness, you (heart) have to hold Him’.
+
+**1.10:4.2. Commentary**
+
+**1.10:4.2.1. Nammāḻvār and his heart jointly glorify the Lord Śrīman Nārāyaṇa**
+
+‘Good, good, Oh! Heart’. Just like parents put their children in their lap, who completed the task as their instruction, the Āḻvār also put his heart in his chest[^1_10_28]. As informed, ‘if you see my heart with Vaikuṇṭha the Lord Kṛṣṇa, tell Him — my heart — about me, impress upon Him and ask, ‘do you still not go back? Is this proper?’[^1_10_29], just like the Āḻvār sent messenger to the Lord, he also sent the messenger to his heart, which is already [[P203]] reached over the Lord and leaving him behind. To proclaim the fact only the Āḻvār repeatedly utters, ‘good, good, Oh! Heart’. ‘Oh! Heart, with your help coming, what can we not do further?’. After hearing the Āḻvār’s word, his heart questions him as, ‘why are you praising me like this?’. To it, the Āḻvār answers as, ‘Oh! Heart, when you are synchronized with me, does there anything not to do?’. As in response, the heart reacted, ‘have the result for the action is accomplished?’ To it, the Āḻvār replied, ‘the Lord is there to grant the result and you are here for non-separation with the Lord, then, is there anything not possible to accomplish?’. So, with the help of heart, the Āḻvār can get all the things from the Lord. ‘Now what do we lack?’. In this context, to his heart, the Āḻvār delivers, ‘it is mistaken to state as, ‘is there anything not possible to accomplish?’[^1_10_30], because by sensing yours’ act of non-separation with the Lord, He Himself out of [[nirketuha|nirketuka]] kṛpā grants all the things to me. Since He grants all the possible things to me without expecting the spiritual inclination from my side, ‘is there anything not possible to accomplish?’’. It means that, out of the supreme grace of the Lord, everything will be accomplished for the spiritual betterment of Āḻvār. Thus, the discussion between the Āḻvār and his heart comprehensibly glorifies the Lord’s [[nirketuha|nirketuka]] kṛpā.
+
+[^1_10_28]: The Commentator wonderfully comments the context.
+
+[^1_10_29]: “Eṉ neñciṉāraik kaṇṭāl eṉṉaic colli avariṭai nīr iṉṉam collīrō? ‘Do you still not go back? Is this proper?’ - Tiruviruttam 30. Here, it is to be remembered the stanza of Tiruvaraṅkak Kalambakam 24: “Nīrirukamaṭamaṅkaimīrkiḷikaṭā mirukkamatukaramelā niṟaintirukkamaṭavaṉṉamuṉṉaniraiyā yirukkavuraiyāmalyā āri rukkilumeṉ neñca mallatoru vañca maṟṟatuṇai illāiyeṉṟu āta rattivaṉoṭu tūtu viṭṭapiḻai yāri ṭatturaicey tāṟuvēṉ? cīri rukkumaṟai muṭivu teṭariya tiruva raṅkaraiva ṇaṅkiyē tiruttu ḻāytarilvi rumpi yēkoṭu tirumpi yēvarutal iṉṟiyē vāri rukkumulai malarma ṭantaiyuṟai mārpi lēpriya tōḷilē mayaṅki yiṉpuṟa muyaṅki eṉṉaiyum maṟantu taṉṉaiyum maṟantatē” ‘My endearing maids of innocence! You are all, along with a lot of parrots, bees in full and fair swans are remaining in front of me. Notwithstanding your lovely presence, without sending any one of [[P226]] you as credible messenger, I have deputed my mind, thinking that, nobody else is apt to do it, towards the divine presence of the Lord Raṅganātaswami of Śrīraṅgam. Let me now console myself by deeply thinking of having committed that blunder. But, what the mind has committed was that, it has, instead of returning after conveying my grievances to the worshippable Lord who is beyond the reach of the Vedas, the Great and to come back with the garland of the tuḷacī leaves, if it was presented by the Lord, went ahead happily and passionately rested itself on the fair breast and broad shoulders of Periya Prāṭṭiyār (Śrī [[Mahālakṣṃī|Mahālakṣmī]]) who ensconces herself on the lotus flower with her breasts tightened by her brassieres. The mind has thus forgotten me and forgot itself and did not return back from Periya Prāṭṭiyār’.
+
+[^1_10_30]: The announcement, ‘is there anything not possible to accomplish?’ is the utterance of bhakta (upāsakar). The statement, ‘now what do we lack?’ is the utterance of prapanna. Based on the poetic expressions, niṉṉaiyē tāṉ vēṇṭi niṟpaṉ aṭiyēṉē ‘I have no refugee other than your benevolent grace’ ([[Perumāl|Perumāḷ]] Tirumoḻi 5:9) of Kulacēkarāḻvār and [[vālum|vāḻum]] cōmpar ‘live at your portal as idlers’ (Tirumālai 38) of Toṇṭaraṭippoṭiyāḻvār, the Commentator, by using the word, sādhyāmśam, aptly comments the context very well. In this place, the derived truth is that, if the devotee raises up to the state of prapanna and expecting nothing from the Lord’s side, He through His nirketuka kṛpā showers everything to His devotees. Sādhyāmśam – action, which is eligible to do.
+
+**1.10:4.2.2. Nammāḻvār advises his heart as, ‘relentlessly hold on the Lord’**
+
+The heart again asked the Āḻvār, ‘if it is so, then, what I have to do?’. As answer, the Āḻvār replied as, ‘there is one thing to do, that is, as stated, vaḷa ēḻ ulaku mutalāya ‘cause of the seven worlds’[^1_10_31], when the Lord approaches us, you have to catch hold of Him instead of ignoring Him within that ample opportunity’. So, this conversation refers to the fact that, the Āḻvār’s heart is always thinking about the Lord’s glory. ‘My Lord is the eternally youthful prince’. The devotee shall not leave the Lord, who is the eternally youthful prince[^1_10_32]. ‘The Lord, who married the lotus dame Śrī Lakṣmī ’. As praised, ‘Oh, the Lord!, you bear the inseparable lotus dame on your chest’[^1_10_33], just like the Lord is always associated with the Āḻvār, the Āḻvār instructs his heart as, ‘you never leave the Lord’. ‘Henceforth If we are finished (tuñcum pōtum)’. It expresses that, if the Āḻvār finished by himself with the thinking of his lowliness. In this context, the Tamiḻ word, [[P204]] tuñcutal ‘finishing’ also connotes the other Tamiḻ word, pirital ‘separation’. Here, the word, pirital also signifies the state of deadliness. With this [[back ground|background]], it is to be understood that, the word, ‘tuñcum pōtum’ appropriately points out the fact, ‘henceforth if we are finished with the sense of deadliness’. ‘Hold on Him relentlessly’. As announced, ‘Oh! Rāghava, deprived of you neither Sītā nor I can live for a moment, like fish taken out of water, without you’[^1_10_34], the Āḻvār advises his heart as, ‘hold on the Lord relentlessly’. Thus, the Āḻvār concludes his advice to his heart as, ‘Oh!, my [[heat|heart]]! Just like drinking the medicine, you have to enjoy the auspicious qualities of Lord, who bears the inseparable lotus dame Śrī Lakṣmī on His chest. So, you, even if I say to leave the Lord, at any level, you should not leave Him and be with Him always’.
+
+[^1_10_31]: In this context, the implied meaning of the decade TVM 1:5 shall be remembered.
+
+[^1_10_32]: The Commentator extemporally explained the context very well.
+
+[^1_10_33]: “akalakillēṉ iṟaiyum eṉṟu alarmēl maṅkai uṟai mārpā” - TVM 6.10:10.
+
+[^1_10_34]: See the reference number 75 of the ‘THE MAHĀPRAVEŚAM: The Tirumakaḷ Kēḷvaṉ - The First’.
+</details>
+</details>
+
+<details><summary>कुम्भकोणाण्डवऩ्</summary>
+
+४-नॆञ्जमे नल्लै नल्लै-मादा पिदाक्कळ् सॊऩ्ऩ कारियत्तै उडऩे सॆय्य सत्पुत्रर्गळै मडियिले वैत्तुक् कॊण्डु कॊण्डाडुमाप्पोले आऴ्वार् सॊऩ्ऩवुडऩे अव्वॆम्बॆरुमाऩ्मेल् विऴुन्द नॆञ्जै मार्बिले वैत्तु अणैत्तुक् कॊण्डाडुगिऱार्। नॆञ्जमे नल्लै नल्लै, नॆञ्जमे नी मिगवुम् नल्लै नल्लै मिगवुम् नल्लवऩ्। मुन्दुऱ्ऱ नॆञ्जागैयाले कॊण्डाडुगिऱार्। इवर् पॆरुमाळुक्कु नॆञ्जैत् तूदु विडुमाप् पोल् अवरिडम् पोयिरुन्द नॆञ्जुक्कु इवर् तूदुविडुम् पडियायिरुक्कुम्बडि इवरुक्कु मुऩ्ऩे सॆल्गिऱ नॆञ्जु, “तिरुविरुत्तम्'' ऎऩ् नॆञ्जिऩारैक् कण्डाल् ऎऩ्ऩैच् चॊल्लि अवरिडै नीर् इऩ्ऩम् सॆल्वीरो ऎऩ्ऩुम्बडि मुऱ्तुऱ्ऱ नॆञ्जु, उऩ्ऩैप् पॆऱ्ऱाल् ऎऩ्सॆय्योम्। ऎऩ्ऩोडु नी ऒत्तिरुक्किऱबोदु ऎऩक्कुच् चॆय्यमुडियाद तुण्डो? पलम् कॊडुप्पदऱ्कु ईच्वरऩुण्डु। नीऩैप्पदऱ्कु नी उण्डु। इऩि ऎदैत्ताऩ् सादिक्क मुडियादु? ऎऩ्ऩ इऩि कुऱैविऩम्--नमक्कु ऎऩ्ऩ कुऱै। आऩाल् इऩि सॆय्य वेण्डुवदु ऎऩ्ऩ वॆऩ्ऱाल् “मैन्दऩै" नित्तिय युवावावै मलराळ् मणवाळऩै, पुष्पत्तिल् अवदरित्त लष्मि तेवियै मणन्दवऩै “तुञ्जुम् पोदुम् विडादु तॊडर्'' नाऩ् अयोक्यऩ् ऎऩ्ऱु अगलुम् पोदुम् नी विडामल् तॊडर्-अनुसरिप्पाय्, इवरुक्कुप् पिरिवु ताऩ् विनासम् 'मुहुर्त्तम् जीवाव:'' ऎऩ्ऱाऩिऱे इळैयबॆरुमाळ्। आगैयाल् नाऩ् विट्टालुम् नी विडादे। अवऩ् विट्टालुम् नी विडादे कण्डाय् इदैक् कॆट्टियाय्प् पिडित्तुक् कॊळ् ऎऩ्गिऱार्।
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः</summary>
+
+इवर् सॊल्वदऱ्कु मुऩ्ऩमे नॆञ्जु अवऩिडम् पऱ्ऱु कॊण्डु इऴिन्दिरुन्ददु। मडनॆञ्जम् इवर् सॊऩ्ऩाल् सॆय्वदु, वेण्डा ऎऩ्ऱाल् निऱ्पदु ऎऩ्ऱवाऱिरुक्कुमागिल् ऒरुक्काल् विलगुम्बडियुमाम्। ताऩे मुयऩ्ऱदु। नल्लदायिऱ्ऱॆऩ मगिऴ्न्दु तगुन्दबडि मॊऴिन्दरुळुगिऱार् -  
+४ नॆञ्जमे नल्लै नल्लै उऩ्ऩैप् पॆऱ्ऱाल्  
+ऎऩ् सॆय्योम्, इऩि ऎऩ्ऩ कुऱैविऩम्?  
+मैन्दऩै मलराळ्मणवाळऩैत्  
+तुञ्जुम्बोदुम् विडादु तॊडर्गण्डाय्। (१०३)  
+नॆञ्जमे! - ऎऩदु नॆञ्जे!  
+नल्लै - (नाऩ् सॊल्वदऱ्कु मुऩ्बे इऴिन्ददाल्) नल्लदागिऱाय्।  
+नल्लै - (सॊऩ्ऩदै कौरविप्पदालुम्) नल्लदागिऱाय्,  
+उऩ्ऩै - अवऩुक्कुम् इष्टमाऩ उऩ्ऩै  
+पॆऱ्ऱाल् - नाम् पॆऱ्ऱिरुप्पदाल्  
+ऎऩ् सॆय्योम्? - ऎदै नाम् सॆय्यमाट्टिलोम्? (ऎल्लाम् सॆय्वोम्)।  
+इऩि ऎऩ्ऩ कुऱैविऩम? - (इदऱ्कुप् पिऱगु ऎऩ्ऩ कुऱैयुडैयोम्- ऒरु कुऱैयुमुडैयोमल्लोम्।  
+तुञ्जुम् पोदुम् - नाऩ् उऱङ्गुम् पोदुम् अल्लदु अऴियुम्बोदुम्  
+(अवऩैत्तॊऴ अत्यवसाय मिल्लामल् नाऩ् इरुन्दालुम्)  
+मैन्दऩै - युवावुम्,  
+मलराळ् मणाळऩै - अलर्मेल् मङ्गैयै मणन्दवऩुमाऩ पिराऩै  
+विडादु तॊडर्। - नी विट्टगलामल् पिऩ् तॊडर्न्दे (अऩुबवित्ते) इरु।  
+नॆञ्जे! उऩ्ऩै मडनॆञ्जे ऎऩ्ऱु मुऩ् विळित्तेऩ्, नी मडप्पमुळ्ळै यॆऩ्ऱुम्, अवऩैयऱियविल्लै, अऱिन्दालुम् तुणिविल्लै, नाऩ् सॊऩ्ऩ पिऱगु सॆय्वायॆऩ्ऱुम् निऩैत्तेऩ्। नऩ्गु पार्त्तबोदु नी ऎऩक्कु मुऩ्ऩमे तॊऴप् पुऱप्पट्टदु तॆरिय वरुगिऱदु। आगवे नी नल्लै। अप्पडियिरुन्दुम्, नाऩ् उऩ्ऩै मडनॆञ्जे ऎऩ्ऱु अऴैत्तु उबदेसित्तबोदु, ऎऩक्के ऎल्लाम् तॆरियुमॆऩ्ऱु कर्वम् कॊळ्ळादे ऎऩक्कु पव्यप्पट्टु उत्साहम् मिग, मगिऴ्च्चियुडऩ् इऴिगिऩ्ऱायागैयाल् उऩ्ऩै मीण्डुम् नल्लै यॆऩ्गिऱेऩ्। अदुवुमऩ्ऱि, ऎऩक्कुप्पोल् अवऩुक्कुम् नी मिग इष्टमायिरुप्पदाल् ऎऩ्ऩिडम् उऩ्ऩैये अवऩुम् तूदु विडुम्बडि इरुप्पदाल् नी नल्लैयॆऩ्बदु निच्चयम्। इप्पडिप् पट्ट नी करुवियाऩ पिऱगु ऒरु कुऱैयुमिल्लै। नॆञ्जु सरियऩ्ऱागिल् ऎन्दक् करुवियिरुन्दुम् पयऩिल्लै। अदु उण्डागिल् ऎदु इल्लैयाऩालुम् त्याऩत्तिऱ्कु अऴिविल्लै। ऒऩ्ऱु मट्टुम् सॊल्लुगिऱेऩ्। उऩक्कु मेलाऩ तॊऩ्ऱुण्डु। अदावदु अत्यवसायम्। आत्मा सॆय्युम् मुडिवु। मनसस्तु परा बुद्धिः 'मासस्तु परा पुत्ति:' ऎऩ्बर्गळे। अदु ऒरुक्काल् कुऱैन्दालुम्, अदऩाल्, 'बुद्धेरात्मा महान् परः' ऎऩ अदऱ्कु मेलाऩ आत्मावाऩ नाऩ् असत्कल्बऩाऩालुम्, 'महतः परम् अव्यक्तम्' ऎऩ्ऱबडि ऎऩक्कुम् मेलाऩ ऎऩदु उडल् अदऱ्कुत् तक्कबडि स्तुदिप्रणामङ्गळैच् चॆय्यप् पाङ्गाग इल्लैयागिलुम्, नी अवऩै विडादे। अव्यक्तात् पुरुषः परः ' अव्यक्तात् पुरुष: पर:' ऎऩ्ऱबडि ऎऩदु उडलुक्कुम् मेलाऩ अवऩ् ऎऩ्ऱुम् अऴियादवऩ्। अवऩुक्कु मूप्पुप् पिणि मुदलाऩवैयिल्लै; मैन्दऩ्; अवऩ् मऩमुम् नम्मिडम्-मैन्दु-मयक्कम्, इऩिमै ऎल्लामुळ्ळदाम्। अदऱ्कुक् कारणम् अवऩ् मलराऩ् मणवाळऩॆऩ्बदु। वॆगुनाट्पट्ट मऩैवियॆऩ्ऱु उबेक्षिप्पाऩ् ऎऩ्बदिल्लै। अवळोडु नित्य कल्याणम् सॆय्दुगॊण्डिरुप्पवऩ्। अवऩै नी विडामलिरुन्दाल् अवऩदु तऩ्मै निऩैवुऱ मीण्डुम् अत्यवसायम् पॆऱुवेऩ्। नीयुम् विडुवायागिल् नाऩ् असत्तावेऩ्। नी अवऩै विडायागिल्, नाऩ् अगऩ्ऱवुडऩे, 'न च सीता त्वया हीना न चाहमपि राघव । मुहूर्तमपि जीवावः जलात् मत्स्याविवोद्धृतौ ॥' ऎऩ्ऱ निलैयै उणर्न्दु मीण्डुम् सेर मुयल्वेऩ् ऎऩ्ऱबडि। (४)
+</details>
 </details>

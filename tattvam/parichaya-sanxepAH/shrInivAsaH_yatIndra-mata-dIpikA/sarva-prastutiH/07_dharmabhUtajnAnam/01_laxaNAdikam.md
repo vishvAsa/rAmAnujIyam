@@ -3,9 +3,13 @@ title = "०१ लक्षणादिकम्"
 
 +++
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वासुदेवः</summary>
 
 अथ सप्तमो ऽवतारः ।
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -16,6 +20,8 @@ title = "०१ लक्षणादिकम्"
 अर्थ-प्रकाशो बुद्धिर् इत्य्-आदि  
 तल्-लक्षणम् ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>अण्णङ्गराचार्यः</summary>
 
@@ -92,10 +98,19 @@ title = "०१ लक्षणादिकम्"
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+1. Now, in due sequence, *dharmabhūta-jñāna* is explained. Its definitions are: it is a self-luminous, non-conscious substance that has objects; while being all-pervasive, it is both substance and quality like radiance; and it is cognition (*buddhi*) that illuminates objects.
+</details>
 
 <details><summary>मूलम्</summary>
 
 १. अथ क्रमप्राप्तं धर्मभूतज्ञानं निरूप्यते । स्वयम्प्रकाशाचेतनद्रव्यत्वे सति विषयित्वं, विभुत्वे सति प्रभावद्द्रव्यगुणात्मकत्वम्, अर्थप्रकाशो बुद्धिरित्यादि तल्लक्षणम् ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+1. We now explain *dharmabhūta-jñāna*, which comes next in sequence. It is a self-luminous, non-conscious substance that makes objects known. Like radiance, it is both a substance and a quality, and it is all-pervasive. Another definition is that it is that which illuminates objects. These are its distinguishing characteristics.
 </details>
 
 <details><summary>वासुदेवः</summary>
@@ -110,6 +125,8 @@ title = "०१ लक्षणादिकम्"
 इति ।
 </details>
 
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 २. तद् धर्म-भूत-ज्ञानम् **ईश्वरस्य नित्यानां** च  
@@ -117,6 +134,8 @@ title = "०१ लक्षणादिकम्"
 **बद्धानां** तिरोहितम् एव,  
 **मुक्तानाम्** पूर्व-तिरोहितम् अनन्तरम् आविर्भूतम् ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>अण्णङ्गराचार्यः</summary>
 
@@ -142,9 +161,19 @@ title = "०१ लक्षणादिकम्"
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+2. The *dharmabhūta-jñāna* of Īśvara and of the eternally free beings is always eternal and all-pervasive. In bound selves it is concealed or contracted. In liberated selves it was formerly concealed and afterward becomes fully manifest.
+</details>
+
 <details><summary>मूलम्</summary>
 
 २. तद्धर्मभूतज्ञानम् ईश्वरस्य नित्यानां च सर्वदा नित्यमेव विभु च । बद्धानां तिरोहितमेव । मुक्तानाम् पूर्व तिरोहितम् अनन्तरमाविर्भूतम् ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+2. The *dharmabhūta-jñāna* of Īśvara and of the eternal associates is eternally all-pervasive. In bound souls it is concealed, that is, contracted. In liberated souls it was previously concealed but thereafter regains its natural manifestation.
 </details>
 
 <details><summary>वासुदेवः</summary>
@@ -161,6 +190,8 @@ title = "०१ लक्षणादिकम्"
 इति ।
 </details>
 
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > ३. ननु ज्ञानस्य नित्यत्वे  
@@ -173,6 +204,8 @@ title = "०१ लक्षणादिकम्"
 अर्थेन सन्निकृष्यते ।  
 अहि-कुण्डलवत्+++(=फणावत्)+++ सङ्कोच-विकासौ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>अण्णङ्गराचार्यः</summary>
 
@@ -261,15 +294,26 @@ title = "०१ लक्षणादिकम्"
 नित्य धर्म सिद्ध होता है ।
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+3. If knowledge is eternal, how can usages such as “knowledge arose” and “knowledge ceased” be meaningful? There is no difficulty. Such usage is possible with reference to states of contraction and expansion of knowledge. Just as water flows out from a leather vessel through an opening, knowledge issues through the sense-organs and comes into contact with objects. Its contraction and expansion are like a serpent when coiled and when extended.
+</details>
 
 <details><summary>मूलम्</summary>
 
 ३. ननु ज्ञानस्य नित्यत्वे “ज्ञानमुत्पन्नं, ज्ञानं नष्टम्” इति व्यवहारः कथम्? इति चेत्, न । ज्ञानस्य सङ्कोचविकासावस्थामादाय तत्सम्भवात् । दृतेः पादाद् यथा उदकं क्षरति तथा ज्ञानमपि इन्द्रियद्वारा निःसृत्य अर्थेन सन्निकृष्यते । अहि- कुण्डलवत् सङ्कोचविकासौ।
 </details>
 
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+3. If knowledge is eternal, an objection may be raised: how can expressions such as “knowledge arose” and “knowledge disappeared” be appropriate? There is no contradiction. The language of the “arising” and “destruction” of knowledge is explained with reference to its contracted and expanded conditions. Just as water flows out through a hole in a leather water-container, knowledge flows outward through the sense-organs and reaches its objects. Its contraction and expansion are comparable to a serpent being coiled and then extending itself.
+</details>
+
 <details><summary>वासुदेवः</summary>
 
 **इन्द्रिय-द्वारेति** । एतद्-अर्थम् एव हि ज्ञानस्येन्द्रियापेक्षा । एतेन ज्ञानस्य नित्यत्वेनोत्पत्त्य भावात् तस्येन्द्रियापेक्षत्वम् एव स्याद् इत्य् आस्तम् । **निःसृत्येति** । निःसरणं चैतत् - 'प्रज्ञा च तस्मात् प्रसृता पुराणी' (श्वे. ४।१८) इति श्रुति-स्वर-ससिद्धम् । नन्व् आकाशवद् अमूर्तत्वाद् गुणत्वाच् च ज्ञानस्य कथं क्रियावत्त्वम् इति चेत् । किम् इदम् अमूर्तत्वम् । क्रिया-रहितत्वम् इति चेद्, अन्योन्याश्रयः । स्पर्श-रहितत्वम् इति चेद् व्यभिचरितो हेतुः । स्पर्श-रहिते ऽपि शब्दे क्रिया-दर्शनात् । स खलु शङ्ख-मुखादेर् दवीयसो ऽपि देशान् नोदन-विशेषेण लोष्टादिरिव यावद्-वेगं प्रतिष्ठते । ज्ञानस्य गुणत्वे ऽपि द्रव्यत्वस्याग्रे वक्ष्यमाणत्वात् क्रियावत्त्वम् अविरुद्धम् । एतेना ऽत्मधर्म-भूतज्ञानस्य स्वाश्रयाद् अन्यत्र कथं गमनम् इति परास्तम् ।
+</details>
+
 </details>
 
 [[११७]]

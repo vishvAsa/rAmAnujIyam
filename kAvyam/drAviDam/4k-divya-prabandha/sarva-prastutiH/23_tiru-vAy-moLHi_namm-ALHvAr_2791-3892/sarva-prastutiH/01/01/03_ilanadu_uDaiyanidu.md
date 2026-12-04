@@ -63,4 +63,236 @@ I approached him and joined with him:
 
 आळ्वाररु हेळुत्तारॆ- मनस्से, इदु, अदु ऎन्नदन्तॆ ऎल्ल लोकगळ ऎल्ल चेतन अचेतन वस्तुगळल्लियू परमात्मनिद्दानॆ. अवनु सर्वव्यापि. इन्द्रियगळॊडनॆ विषयरूपदल्लि कूडिकॊण्डिद्दानॆ. अवुगळिन्द बेर्पट्टू विषयवल्लद्दागियू इद्दानॆ. अवनिगॆ नाशवॆम्बुदे इल्ल. अवनु नित्यनु. सकलकल्याणगुणगळन्नुळ्ळवनागि, साटियिल्लदवनागि इद्दानॆ. अन्थ परमात्मनन्नु नावे समीपिसोण. अवनन्नु आश्रयिसि उज्जीवनगॊळ्ळोण, ऎद्देळु.
 </details>
+
+<details><summary>आऱायिरप्पडि (तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ्)</summary>
+
+(इलऩदु) इप्पडि स्वेतरसमस्तवस्तुविलक्षणस्वरूपगुणविभूतिकऩाऩ वॆम्बॆरुमाऩुडैय जगदैश्वर्यञ् जॊल्लुगिऱदु।  
+पृथिव्यन्तरिक्षादिसकललोकवर्तियाऩ चेतनाचेतनात्मकसमस्तवस्तुक्कळुक्कुम् शेषियाय्, सर्वजगदात्मभूतऩाय्, तद्गतदोषैरसंस्पृष्टऩाय्, स्वशरीरभूतजगन्नियमनरूपैश्वर्यत्तै युडैयऩाय्, स्वेतरसमस्तविसजातीयऩुमायिरुन्द वॆम्बॆरुमाऩै नाम् पॆऱ्ऱोम्। अवऩ् तुयरऱु सुडरडियैत् तॊऴुदॆऴॆऩ् मऩऩे यॆऩ्गिऱार्। ३।
+</details>
+
+<details><summary>ऒम्बदिनायिरप्पडि (नञ्जीयर्)</summary>
+
+**मूऩ्ऱाम् पाट्टु**
+
+**इलऩदु उडैयऩिदु ऎऩनिऩैवरियवऩ्\*  
+निलऩिडै विसुम्बिडै उरुविऩऩ् अरुविऩऩ्\*  
+पुलऩॊडु पुलऩलऩ् ऒऴिविलऩ् परन्द\*अन्  
+नलऩुडै यॊरुवऩै नणुगिऩम् नामे।**
+
+**अव--** मूऩ्ऱाम् पाट्टिल्; मुदल् पाट्टिल् सॊऩ्ऩ नित्यविभूति युक्तऩाऩ ऎम्बॆरुमाऩुक्कु लीलार्थमाऩ जगद्विभूति योगत् -तैच् चॊल्लुक्किऱदु।
+
+**व्या--** (इलऩ्) ऎऩ्ऱुदॊडङ्गि। ऒऩ्ऱैच्चुट्टि अत्तैयुडैय -ऩल्लऩ् ऎऩ्ऩिल्, ऐश्वर्यत्तिल् सिऱिदु कुऱैन्दु तोऱ्ऱुम्; ऒऩ्ऱैच् चुट्टि इत्तैयुडैयऩ् ऎऩ्ऩिल्; इदॊऴिय अल्लाददु ऎल्लाम् इवऩदु अल्लामैयाले अत्यल्ब विभूतिकऩाम्; इव्विरण्डु पडियालुम् करुद मुडियादाऩ्। पिऩ्ऩै ऎङ्ङऩे सॊल्लुवदॆऩ्ऩिल्; कीऴिल् लोकङ्ग -ळिलुम् मेलिल् लोकङ्गळिलुम् उण्डाऩ सचेतनासचेतनङ्गळैयुमॆल् -लाम् उडैयाऩ्। “उरुविऩऩरुविऩऩ्” ऎऩ्ऱाल् – सचेतनासचेतनङ्गळै उडैयऩ् ऎऩ्ऩुम् पॊरुळुक्कु वाचकमामो? ऎऩ्ऩिल्; A “कारायिऩ काळनऩ् मेऩियिऩऩ्” ऎऩ्ऱाप्पोले इदुवुम् वाचकमाम्।
+
+(पुलऩॊडु) ऎऩ्ऱु तॊडङ्गि। प्रमाणखोचरमाऩ पदार्थङ्क ळोडे अन्तरात्मदया कलन्दु निऩ्ऱाऩेयागिलुम्, अवऱ्ऱिऩ् दोषङ्कळ् तऩ् पक्कल् तट्टादबडियाय्,
+इप्पडि ऎल्लाप् पदार्थङ् -कळिलुम् व्यापित्तिरुप्पदुम् सॆय्दु, इन्द लीलाविभूतियोटे – मुदल् पाट्टिल् सॊऩ्ऩ अत्यन्त विलक्षणदममाय्, अन्तरङ्गतममा यिरुन्दुळ्ळ नित्य विभूतियै उडैयऩाय्, अद्वितीयऩावऩै – अनादिकालम् संसारत्तिले मङ्गि भगवद्भक्ति गन्ध रहितराऩ नाम् परिपूर्णमाग अनुभविक्कप्पॆऱ्ऱोम् ऎऩ्ऱु तिरुवुळ्ळत्तोडे कूड १। “मन्यॆ प्राप्ताः स्म तं दॆशम्” (मन्ये प्राप्ताः स्म तम् देशम्) ऎऩ्ऱ भरताऴ्वाऩैप् पोले प्रीदराय् विस्मिदरागिऱार्।
+</details>
+
+<details><summary>पऩ्ऩीरायिरप्पडि (वादिकेसरि-जीयर्)</summary>
+
+** प** – अनन्तरम्, वस्तुबरिच्चेद राहित्यत्तुक्कुम् तेशबरिच्चेदराहित्यत्तुक्कुम् उबबादगमाऩ लीलाविबूदियोगत्तै अरुळिच्चॆय्गिऱार्।
+
+‘इलऩ् अदु – (विप्रकृष्टमागैयाले असन्निहितमाऩ वस्तुवै) उडैयऩल्लऩ्। उडैयऩ् इदु – (आसन्नदैयाले सन्निहितमाऩ) वस्तुवैयुडैयवऩ्,’ ऎऩ – ऎऩ्ऱु सिलवस्तुवाले परिच्चेदित्तु, निऩैवु  
+अरियवऩ् – निऩैक्कअरियवऩाय्, निलऩिडै – पूमियिलुम्, विसुम्बिडै – ऊर्त्व लोकत्तिलुम्, उरुविऩऩ् अरुविऩऩ् – रूपयोक्यमाऩ अचित्तैयुम् रूपरहितमाऩ चित्तैयुम् प्रकारमाग उडैयवऩाय्, पुलऩॊडु – (इप्पडि प्रमाण प्रसिद्धदया) पुलप्पडुम् पदार्त्तङ्गळोडे कलन्दु निऱ्कच्चॆय्दे, पुलऩ् अलऩ् –  
+अवऱ्ऱिऩ् स्वबावम् तऩक्कु उडैयवऩल्लऩाय्, ऒऴिविलऩ् परन्द – ऒऩ्ऱुम् ऒऴियामल् परन्दुव्यापित्तिरुक्कुमवऩाय्, अन्नलऩुडै – कीऴ्च्चॊऩ्ऩ ‘उयर्वऱवुयर्नलत्तै’युडैयऩाऩ, ऒरुवऩै – अत्विदीयऩै, नाम् नणुगिऩम् – नाम् किट्टप्पॆऱ्ऱोम्।
+
+इप्पाट्टिल् मुदऱ्कूऱ्ऱाल् वस्तुबरिच्चेदराहित्यत्तैच् चॊल्लि, मेल् व्याप्तियाले तेशबरिच्चेद राहित्यत्तैयुम् सॊल्लिऱ्ऱायिऱ्ऱु; आग, इप्पाट्टिल् लीलाविबूदियोगम् सॊल्लुगिऱदु।
+</details>
+
+<details><summary>ईडु (३६०००-पडि)</summary>
+
+<details><summary>ईडु (मणिप्रवाळम्)</summary>
+
+**ईडु** – मूऩ्ऱाम् पाट्टु। मुदऱ्पाट्टिले – प्रधान्येन कल्याणगुण योगत्तैयुम्, नित्यविभूति योगत्तैयुम्, विग्रह वैलक्षण्यत्तैयुम् अनुभवित्तु, अवऱ्ऱुक्कु आश्रयमाऩ दिव्यात्म स्वरूपम् चिदचिद्विलक्षणमुमाय्, उपमानरहितमुमाय् इरुक्कुमॆऩ्ऱु इरण्डाम् पाट्टाले अरुळिच्चॆय्दु निऩ्ऱार्; अवऱ्ऱोडे सेर ऒरुगोर्वैयाय्त् तोऱ्ऱुमिऱे तदीयत्वाकारत्ताले लीलाविभूतियुम् इवर्क्कु। “नोबजनम् स्मरन्निदम् शरीरम्” ऎऩ्ऩा निऱ्कच्चॆय्दे तदीयत्वाकारत्ताले लीलाविभूतियुम् उद्देश्यमाकानिऩ्ऱदिऱे मुक्तऩुक्कु; इवर्क्कुम्, कर्म निबन्धनमाऩ आगार•म् किडक्कच् चॆय्दे ‘मयर्वऱ मदिनलमरुळप्’पॆऱ्ऱवरागैयाले तदीयत्वाकारमुम् तोऱ्ऱि अनुभविक्किऱार्।
+
+राजाक्कळुक्कु नाडॆङ्गुञ् जॆल्लानिऱ्कच्चॆय्दे महिषिगळुम् ताङ्गळुमागच् चिल पून्दोट्टङ्गळैक् कुडनीर् वार्त्तु आक्कुवदऴिप्पदाय्, लीलारसम् अनुभविक्कुमापोले “तिरुविण्णगर् सेर्न्दबिराऩ् पॆय्द कावु कण्डीर् पॆरुन्देवुडै मूवुलगु” (६-³-५) ऎऩ्गिऱबडिये सर्वेश्वरऩुम् पॆरिय पिराट्टियारुमागक् कटाक्षित्तबोदु उण्डाय्, इल्लैयागिल् इल्लैयाय्, अवर्गळुक्कु लीलारस विषयमाय् इरुक्किऱ लीलाविभूतियै अनुभविक्किऱार्।
+
+(इलऩदु उडैयऩिदु ऎऩ निऩैवरियवऩ्) “अदु इलऩ्, इदु उडैयऩ्” ऎऩ निऩैवरियवऩ्।
+अनुभूतमायिरुप्पतॊऩ्ऱैच् सॊल्लि, अदु इलऩॆऩ्ऱवाऱे अदॊऴिन्दत्तै उडैयवऩॆऩ्ऱु तोऱ्ऱुम्; ऒऩ्ऱैक् काट्टि इत्तै उडैयवऩ् ऎऩ्ऱवाऱे इदॊऴिन्ददु इल्लैयाय्त् तोऱ्ऱुम्; ‘इलऩदु’ ऎऩ्ऱाल् परिच्छिन्न विभूतिकऩाम्।
+“उडैयऩिदु” ऎऩ्ऱाल् इदॊऴिन्ददिल्लामैयाले अल्पविभूतिकऩाम्; इरण्डु वऴियालुमाग ऐश्वर्यम् कुऱैन्दु तोऱ्ऱुम्। (ऎऩ) इप्पडि इरुक्कुमॆऩ।
+(निऩैवरियवऩ्) अनुपपन्नङ्गळैच् चेर्त्तु निऩैक्कलामिऱे; ओर् ऊसि निऱ्किऱदागवुम्, अदिऩ्मेले कलशमिरुक्किऱदागवुम्, अदिऩ्मेले सालिरुक्किऱदागवुम्, अदिऩ्मेले महामेरुविरुक्किऱदागवुम्, इप्पडि अनुपपन्नङ्गळैच् चेर्त्तु निऩैक्कलामिऱे। अप्पडियेदाऩ् मनोरथत्तुक्कु विषयमायिरुक्कुमो वॆऩ्ऩिल्, मनोरथसमयत्तिलुम् परिच्छेदिक्क अरियऩायिरुक्कुम्।
+
+आऩाल् इवऩैश्वर्यत्तैप् पेसुम्बडि ऎऩ्? ऎऩ्ऩिल् (निलऩिद्यादि) “पदिम् विश्वस्य” ऎऩ्ऩुमित्तऩै। “निलऩिडै” ऎऩ्गिऱ इदु पादाळत्तळवुम् निऩैक्किऱदु। “विसुम्बिडै” ऎऩ्गिऱ इदु – परमपदत्तुक्कु इव्वरुगुळ्ळत्तैयॆल्लाम् निऩैक्किऱदु। (उरुविऩऩ्) उरुक्कळै उडैयाऩ्।
+(अरुविऩऩ्) अरुक्कळै उडैयाऩ्। “इऩऩ्” ऎऩ्ऩ, उडैयवऩ् ऎऩ्ऱु काट्टुमो? ऎऩ्ऩिल्; “कारायिऩ काळनऩ्मेऩियिऩऩ्” (९-³-१) ऎऩ्ऱाल् – मेऩियै उडैयवऩ् ऎऩ्ऱु काट्टुमाबोले। आग, कीऴ् मेलुण्डाऩ सचेतनासचेतनङ्गळै उडैयाऩ् ऎऩ्ऱबडि। इत्ताल् प्रादेशिकमाऩ ऐश्वर्यम् उडैयवर्गळदऩ्ऱु लीलाविभूति; सर्वाधिकऩदु ऎऩ्गै।
+
+इप्पडि सर्वत्तैयुम् उडैयऩाय्, ताऩ् भोगत्तिले अन्यबरऩाय्क् कोयिऱ्सान्दु पूसि, नित्यविभूतियिले इरुक्कुमोवॆऩ्ऩिल्; (पुलऩॊडु) इवै पट्टत्तैत् ताऩुम् पट्टु उडऩ्गेडऩाय् निऩ्ऱु नोक्कुम् ऎऩ्गिऱदु। “पुलऩ्” ऎऩ्गिऱदु – पुलप्पडुम् पदार्थङ्कळै। “दृश्यते श्रूयदेपि वा” ऎऩ्गिऱबडिये प्रमाणगोचरङ्कळाऩ पदार्थङ्कळै। (ऒडु) “_(तत्सृष्ट्वा)” ऎऩ्गिऱबडिये इवऱ्ऱै उण्डाक्कि, जीवद्वारा अनुप्रवेशित्तु, पिऩ्ऩै इवऱ्ऱुक्कु वस्तुत्व नामभाक्त्वङ्कळुण्टाम्पटि पण्णि, “अन्दः प्रविष्टश् शास्ता जनानाम् सर्वात्मा” ऎऩ्गिऱबडिये सर्वान्दरात्मावाय् निऱ्कुम्बडियैच् चॊल्लुगिऱदु। आऩाल्, पिऩ्ऩै ताऩ् सर्वात्मावाय् निऩ्ऱाल् अचित्तिऩुडैय परिणामादिकळातल्, सचेतनरुडैय सुखित्व दुःक्खित्वङ्कळातल्, तऩक्कु स्पर्शिक्कुम्बडि इरुक्कुमो? ऎऩ्ऩिल् (पुलऩलऩ्) तद्धर्मावल्लऩ्। “द्वा सुबर्णा सयुजा सखाया समानम् वृक्षम् परिषस्वजादे । तयोरन्यः पिप्पलम् स्वाद्वत्त्यनश्नन्नन्यो अभिचाकशीति ॥” ऎऩ्ऱु ताऩ् ऒट्टऱ्ऱु निऩ्ऱु विळङ्गानिऱ्कुम्।
+
+(ऒऴिविलऩ् परन्द) ऒरु वस्तुक्कळ् ऒऴियामे इप्पडि व्यापित्तिरुक्कुम् ऎऩ्ऩवुमाम्। अऩ्ऱिये, कालबरमाक्कि, ऎक्कालत्तिलुम् ऎल्ला वस्तुक्कळिलुम् व्यापित्तिरुक्कुम् ऎऩ्ऩवुमाम्।
+
+(अन्नलऩुडैयॊरुवऩै) कीऴ् इरण्डु पाट्टालुम् सॊऩ्ऩ गुण विशिष्ट स्वरूपत्तै निऩैत्तु “अन्नलऩुडैयॊरुवऩै” ऎऩ्गिऱार्। (नणुगिऩम्) “मयर्वऱमदिनलमरुळिऩऩ्” ऎऩ्गिऱ ज्ञानमात्रम् अऩ्ऱिक्के किट्टप्पॆऱ्ऱोम्। (नामे) इदु पॊय्यो? “किन्नु स्याच्चित्तमोहोस्ःयम्” इदु एदेऩुम् भ्रमस्वप्नादिकळो? ऎऩ्ऱाप्पोले। इवर् “ईश्वरोहम्” ऎऩ्ऱाल् अवऩुक्कुम् कुडिवाङ्गवेण्डुम्बडियायिऱे इरुप्पदु। अहमॆऩ्ऱाल् अवऩळविले पर्यवसिक्कवेण्डुम्बडियायिरुक्क, देहत्तळविलेयाम्पटियाकविऱे मुऩ्बु पोन्ददु। “मन्ये प्राप्तास्स्म तम् देशम् भरद्वाजो यमब्रवीत्” कैकेयि “राजन्” ऎऩ्ऱु सम्बोधिक्कुम्पटि पिऱन्दु, श्रीभरद्वाज भगवाऩ् “अवळ् मगऩाय्क् कीऴ्वयिऱ्ऱुक्कऴलै अऱुक्क वरुगिऱाऩो” ऎऩ्ऱु “कच्चिन्न दुष्टो व्रजसि” ऎऩ्ऩुम्बडियाऩ नाऩ्, अवऩ् सॊऩ्ऩ आश्रमत्तिले पुगुन्देऩो? ऎऩ्ऱु शङ्गियानिऩ्ऱेऩ् ऎऩ्ऱाऩिऱे। “वानराणाम् नरणाञ्ज कथमासीत् समागमः”- “काट्टिले वर्त्तिक्कक्कडव कुरङ्गुगळुक्कुम्, नागरिकराऩ सक्रवर्त्ति पिळ्ळैगळुक्कुम्, ऒरु सेर्त्तियुण्डाऩबडि ऎङ्ङऩे?” ऎऩ्ऩ, “रामसुग्रीवयोरैक्यम् देव्येवम् समजायद” – पॆरुमाळुम् महाराजरुम् सेर्न्द सेर्त्ति, पिऩ्ऩे पिऱन्द इळैयबॆरुमाळ् निऱ्क, अडियेऩ् अन्दःपुरगार्यत्तुक्कु वरुम्बडियागविऱे; नाऩुम् इङ्ङऩे कूडिक्कॊण्डु निऱ्कक् कण्डेऩित्तऩै।
+
+(नामे) इव्वनुभवत्तुक्कुप् पुऱम्बाऩ नाम्ः भगवत्कथागन्धरहितराऩ नाम्। (नामे) इदु पॊय्यो?
+</details>
+
+<details><summary>ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+
+<details><summary>अवतारिका - ३</summary>
+
+प्रथम-गाथायां प्राधान्येण कल्याण-गुण-योगं नित्य-विभूति-योगं विग्रह-वैलक्षण्यं चानुभूय, तद्-आश्रय-दिव्यात्म-स्वरूपं चिद्-अचिद्-विलक्षणम् उपमान-रहितं चेति द्वितीयया [[P30]] गाथया ऽवोचत्। तैस् [गुण-विभूति-विग्रहैः] सहैक-राश्येन भासते तदीयत्वाकारेण लीला-विभूतिर् अस्य, "नोपजनं स्मरन्न् इदं शरीरम्" (छान्दोग्योपनिषत् ८.१२.३) इति प्रमाण-सत्त्वे ऽपि तदीयत्वाकारेण लीला-विभूतिर् उद्देश्या खलु मुक्तानाम्। अस्य कर्म-निबन्धनाकारवतो ऽपि अज्ञान-निवृत्ति-मत्य् आनन्द-प्राप्तेस् तदीयत्वाकारावभासनात् तथानुभवति। राज्ञां सर्वस्य देशस्य स्वायत्तत्वे ऽपि महिषीभिस् सह कानिचित् पुष्पोद्यानानि स्वयं सिञ्चन्ति घट-जलेन, वर्द्धयन्ति नाशयन्ति लीला-रसम् अनुभवन्ति; एवम्— "तिरुविण्णगरम् आश्रितेनोपकारकेण निर्मितम् आरामं पश्यन्तु महद्भिर् देवैर् युक्ता त्रिलोकी" (स॰ ६.३.५) इत्य् उक्त-प्रकारेण सर्वेश्वर-महालक्ष्मी-कटाक्षान्वय-व्यतिरेकानुविधाय्य् अन्वय-व्यतिरेकां तयोर् लीला-रसावहां लीला-विभूतिम् अनुभवति।
+
+</details>
+
+<details><summary>मूलम् - ३</summary>
+
+> रहितस् तेन युक्तो ऽनेनेति ज्ञातुम् अशक्यः, भूतल आकाशे रूपवत्त्वान् अरूपवान्।  
+> इन्द्रियैस् सहेन्द्रियाग्राह्यो ऽविच्छिन्न-ततः, तद्-आनन्दिनम् एकम् आश्रिता वयम् एव ॥३॥
+
+</details>
+
+<details><summary>टीका - ३</summary>
+
+रहितस् तेन युक्तो ऽनेनेति ज्ञातुम् अशक्यः — तद्-रहित एतद्-युक्त इति चिन्तयितुम् अशक्यः। अनुभूतं कञ्चित् परामर्शय तच्-छून्य इत्य् उक्तौ तद्-व्यतिरिक्तवान् इति भासेत; यं कञ्चित् परामृश्य एतद्-विशिष्ट इत्य् उक्तौ तद्-व्यतिरिक्त-शून्य इति भासेत; तद्-रहित इत्य् उक्तौ परिच्छिन्न-विभूतिकस् स्यात्; एतद्-विशिष्ट इत्य् उक्तौ तद्-व्यतिरिक्ताभावाद् अल्प-विभूतिकस् स्यात्; उभयथापि ऐश्वर्याल्पता ज्ञायेत इत्य् एवम्-प्रकारेण। ज्ञातुम् अशक्यः- अनुपपन्नान्य् एकी-कृत्य ज्ञातुं शक्यन्ते; एका सूची तिष्ठति, तद् उपरि करकस् तिष्ठति, तद् उपरि महान् घटस् तिष्ठति, तद् उपरि महा-मेरुस् तिष्ठतीति एवम् अनुपपन्नान्य् अपि वक्तुं चिन्तयितुं शक्यन्ते; तथा स्वयं मनोरथस्य विषयो भवतीति किम् इति चेत्? मनोरथ-समये ऽपि परिच्छेत्तुम् अयोग्यः। तर्हि केन [[P31]] प्रकारेण एतद् ऐश्वर्यं व्यवह्रीयत अतः आह — भूतलेत्यादि; "पतिं विश्वस्य" (ना॰ अनु॰ ११) इत्य् एतावद् उच्यते। भूतल इति पातालान्तानाम् उपलक्षणम्। आकाश इति परमपदाद् अधस् स्थितानां सर्वेषाम् उपलक्षणम्। रूपवत्त्वान् — रूपवद्-विशिष्टः। अरूपवान् — रूपशून्य-विशिष्टः। तथा चाधोलोकोर्ध्वलोक-वृत्ति-चेतनाचेतन-विशिष्ट इति यावत्। अनेन प्रादेशिकैश्वर्याणां न भवति लीला-विभूतिः; किन्तु सर्वाधिकस्येत्य् उक्तं भवति।
+
+एवं सर्व-विशिष्टस् स्वयं भोगे ऽन्य-परस् [^31_2] सन् दिव्य-चन्दन-चर्चितो नित्य-विभूतौ तिष्ठति किम् इत्य् आकाङ्क्षायाम् आह — इन्द्रियैस् सह इति; एतद्-आप्तं स्वयम् अप्य् अवाप्य सम-सुख-दुःखी रक्षतीत्य् अर्थः। इन्द्रिय-शब्देन इन्द्रिय-ग्राह्य-पदार्था उच्यन्ते। "दृश्यते श्रूयते ऽपि वा" (तै॰ ना॰ ११) इत्य् उक्त-प्रकारेण प्रमाण-गोचराः पदार्थाः। सहेति — "तत्सृष्ट्वा" (तै॰ आ॰ ६) इत्य् उक्त-प्रकारेणैतत् सृष्ट्वा जीव-द्वारा अनुप्रविश्य पश्चात् तस्य वस्तुत्व-नाम-भाक्त्वे आपाद्य "अन्तः प्रविष्टश् शास्ता जनानां सर्वात्मा" (यजु॰ आ॰ ३.११.२) इत्य् उक्त-प्रकारेण सर्वान्तरात्मतया ऽवस्थानम् अभिदधाति।
+
+एवं तर्हि सर्वान्तरात्मतया ऽवस्थितम् अचितः परिणामादयश् चेतनानां सुखित्व-दुःखित्वादयश् च स्वं स्पृशन्ति किम् इत्य् आकाङ्क्षायाम् आह — इन्द्रियाग्राह्य इति; तद्-धर्मा न भवतीत्य् अर्थः। "द्वा सुपर्णा सयुजा सखाया समानं वृक्षं परिषस्वजाते। तयोरन्यः पिप्पलं स्वादु अत्त्य् अनश्नन्न् अन्यो ऽभिचाकशीति" (मु॰ ३.१.१) इति स्वयं तद्-असंस्पृष्टः प्रकाशते।
+
+अविच्छिन्न-ततः — कुत्रापि वस्तुनि विच्छेदम् अन्तरा व्याप्त इत्य् अर्थः; यद्वा अविच्छिन्नः — काल-विच्छेद-रहितः, सर्व-कालेषु सर्व-वस्तुषु व्याप्त इत्य् अर्थः। तद्-आनन्दिनम् एकम् — पूर्व-गाथा-द्वयोक्त-गुण-विशिष्ट-स्वरूपम् अभिप्रेत्य तद्-आनन्दिनम् एकम् इत्य् आह। आश्रिताः — अज्ञान-निवृत्ति-मत्य् आनन्दं दत्तवान् इति ज्ञान-मात्रे पर्यवसानं विनाश्रयणम् अपि प्राप्ताः।
+
+वयम् एव — इदं[भगवत्-समाश्रयणम्] किं मिथ्या? "किन् नु स्याच् चित्त-मोहो ऽयम्" (रा॰ सु॰ ३४.२३) एतद्-भ्रम-स्वप्नादिष्व् एकं वेतिवत्। अयम् "ईश्वरो ऽहम्" इति स्थितश् चेत् तस्य गृह-त्याग उचितः खलु; अहम् इति तत्-पर्यन्त-पर्यवसान-योग्यो देहमात्रे पर्यवसितः प्राक्। "मन्ये प्राप्तास् स्म तं देशं भरद्वाजो यम् अब्रवीत्" (रा॰ अ॰ ६६६) — कैकेय्या "राजन्" (रा॰ ७२.२४) इति सम्बोधनार्हतयोत्पन्नः, श्री-भरद्वाजेन भगवता तस्याः पुत्रोदराद् अधो दुर्मांसं छेत्तुम् आगतः किम् इति "कश्चिन् न दुष्टो व्रजसि" (रा॰ अ॰ ८५) इति शङ्कितो ऽहं तद्-उक्ताश्रमे प्रविष्टः किम् इति शङ्का इत्य् अवोचत्। "वानराणां [[P32]] नराणां च कथम् आसीत् समागमः ?" (रा॰ सु॰ ३५.२) कानन-वर्तिनां वानराणां नागरिकस्य चक्रवर्ति-कुमारस्य च समागमः कथं जातः ? इति प्रश्ने "राम-सुग्रीवयोर् ऐक्यं देव्य् एवं समजायत" (रा॰ सु॰ ३५.५३) स्वामिनो महाराजस्य च समागम एवम् — बाल-स्वामिनि तिष्ठति दासो ऽन्तः-पुर-कार्ये प्रेषितः खलु; अहम् अप्य् एवं समागमम् अपश्यम्। वयम् एव — एतद्-अनुभव-बाह्या वयम्। भगवत्-कथा-गन्ध-रहिता वयम्। वयम् एव - इदं मिथ्या किम् ॥३॥
+
+[^31_2]: भोगे निमग्नः सन् लीला-विभूत्यपेक्षया परः।
+
+</details>
+
+<details><summary>हिन्दी - ३</summary>
+
+भावार्थ — आल्बार श्री-शठकोप-सूरि ने प्रथम-गाथा में प्रधान रूप से भगवान् में कल्याण-गुण और नित्य-विभूति का सम्बन्ध एवं उनके विग्रह की विलक्षणता का अनुभव कर, उन सबका आश्रय-भूत दिव्य-परमात्म-स्वरूप, चित् और अचित् से विलक्षण तथा उपमा-रहित है — यह द्वितीय-गाथा में वर्णन किया । सूरि के लिये गुण-विभूत्य्-आदि के समान लीला-विभूति भी भगवत्-सम्बन्धी रूप में भासित है । मुक्तात्मा और अज्ञान-निवृत्ति-पूर्वक भक्ति-रूपापन्न-ज्ञान प्राप्त दोनों को भगवत्-सम्बन्धी रूप से लीला-विभूति भी उद्देश्य है, अतएव सूरि उक्त प्रकार से अनुभव कर रहे हैं ।
+
++ उस पदार्थ से रहित और इससे युक्त हैं, इस रूप में जिन्हें नहीं जान सकते, जो नीचे और ऊपर के लोकों में विद्यमान समस्त चेतनाचेतन के शरीरी तथा इन्द्रिय-ग्राह्य पदार्थों के साथ रहते हुए भी उनके दोषों से रहित हैं, सर्व-काल सर्व-वस्तु में व्याप्त, ज्ञानानन्द-घन, उन भगवान् नारायण का हम आश्रय ले रहे हैं ॥ ३ ॥
+
+</details>
+</details>
+
+<details><summary>ईडु (Rangaswami en)</summary>
+
+**1.1:3. The Lord Śrīman Nārāyaṇa as the antarātma resides in the līlāvibhūti**
+
+**Transliteration**
+
+> “Ilaṉatu uṭaiyaṉitu eṉaniṉaivu ariyavaṉ  
+> nilaṉiṭai vicumpiṭai uruviṉaṉ aruviṉaṉ  
+> pulaṉoṭu pulaṉalaṉ oḻivilaṉ parantaan  
+> nalaṉuṭai oruvaṉai naṇukiṉam nāmē”.
+
+**Verbal Translation**
+
+Ilaṉatu: (He is) even beyond and difficult to think that, He owns nothing; uṭaiyaṉitu: also, even beyond and difficult to answer that, He owns this; eṉa: thus limiting by certain calculation; niṉaivu: to think; ariyavaṉ: He is beyond to think and judge and understood (about Him); nilaṉiṭai: within the earth even up to the lowest subterranean; vicumpiṭai: in the sky and the realms of celestial worlds except paramapada, the abode of the Lord; uruviṉaṉ: He is possessor of the śarīra as form; aruviṉaṉ: He is possessor no form and size; pulaṉoṭu: the things which could be seen and heard and they are well established and recognized through pramāṇas; pulaṉalaṉ (pulaṉ alaṉ): He is existing and shall be realizable, but, detached with all the things; oḻivilaṉ paranta: He is existing within all the objects and pervading everywhere; an: those; nalaṉuṭai: one, who is possessing good qualities; oruvaṉai: one, who is; naṇukiṉam: to become united with; nāmē: we blessed with.
+
+**Translation**
+
+> ‘He cannot be thinkable as, ‘this’ and ‘not that’.  
+> He is in the form of sentient and insentient of the perceived world and unperceived world of celestials.  
+> Though along with His senses, He is with them, He is away from their qualities and errors.  
+> We attained the unparalleled God, who is endless and everywhere’.
+
+**1.1:3.1. Introduction: The līlāvibhūti is property of the Lord Śrīman Nārāyaṇa**
+
+Nammāḻvār in the first verse[^1_1_78], enjoyed the supremely benign qualities of the Lord Śrīman Nārāyaṇa, His paramapada and His vigraha, ‘auspicious form consisting of the countless sanctified qualities’. In the [[P251]] second verse, he firmly asserted that, the Lord, the supporter of the worldly objects stands as superior and He is entirely different from the animate and inanimate objects of the universe. In this third verse, the Āḻvār enjoys the Lord along with His tadīyatvākāra[^1_1_79], i.e., the līlāvibhūti[^1_1_80]. As in the direction of this verse, when the Commentator deals with Āḻvār’s outlook towards the Lord along with the līlāvibhūti, he, by comparing the Lord with mukta, differentiated Him with the latter. As the Chāndogya Upaniṣad asseverates, ‘that is the highest person, there he moves about, laughing, playing and rejoicing, be it with women, or conveyances, or relatives and not minding the śarīra in which he was born’[^1_1_81] and ‘mukta perceives all the objects of the world’[^1_1_82], to the mukta, because of the tadīyatvākāra, the līlāvibhūti seems to be as the property of the Lord Śrīman Nārāyaṇa. Here the Commentator, by raising a question, ‘if mukta’s vision is as such, does Nammāḻvār be the mukta?’, asserts that, though due to law of karma, he acquired the śarīra, but, because of the vouchsafed divine wisdom and love, kind heartedly showered by the Lord, he is equated with mukta. So, Nammāḻvār also as that of mukta, perceives the līlāvibhūti as tadīyatvākāra and enjoys it along with the countless spiritual qualities of Him. In this context, the Commentator, for the question, ‘though the Āḻvār enjoys the līlāvibhūti along with the Lord, how do we know that, the world is the property of the Lord?’, with a proper anecdote explains the world as the Lord’s property. To the king, though his commands control his entire country, he, for the sake of playfulness with his consort, creates flower garden and destroys the same. Like that, as praised, ‘the Lord is in Tiruviṇṇagar, fortified by walls. See, He laid out this garden world and all the good in it’[^1_1_83], the worlds becomes playground for the Lord Śrīman Nārāyaṇa and His consort Śrī Lakṣmī’s pleasure. In this playful activities, when they blissfully look at the world, it exists and if not, the world will disappear. So, from this playful activity of the Lord and His consort, it is certainly comprehended that, the līlāvibhūti is property of them.
+
+[^1_1_78]: For the question, ‘though out of two verses, Nammāḻvār has praised the higher subject matters, but, why through this verse he discussed about the lowly standard of world?’, the Commentator starting from, ‘Nammāḻvār in the first verse’ generously answered.
+
+[^1_1_79]: ‘Tadīyatvākāra’ means the quality of an object, i.e., the līlāvibhūti, the divine property of the Lord Śrīman Nārāyaṇa.
+
+[^1_1_80]: The līlāvibhūti - the material worlds as exhibiting the divine sportiveness in their creation, preservation and destruction, the world for play. They are: 7 Vyarthis, i.e., seven upper worlds: Bhuḥ, Bhuvaḥ, Svar, Mahar, Janaḥ, Tapaḥ and Satya lokas. 7 Pātāla Lokas, i.e., seven lower worlds: Atala, Vitala, Sutala, Rasātala, Talātala, Mahātala, and [[Pātāta|Pātāla]] Lokas. Vide: Surendranath Dasgupta (1952), A History of Indian Philosophy, vol., I, Cambridge p. 76. Kambanāṭār also addressed about the līlāvibhūti as, ulakam yāvaiyun tāmuḷa ākkalum, nilaiperuttalum nīkkalum nīṅkalā, alakilā viḷaiyāṭṭuṭaiyāravar, talaiva reṉṉavarkkē caraṇāṅkaḷē ‘He alone is our head, [[out|our]] sole refuge who, by himself, creates preserves and puts an end, to all the worlds in ceaseless sports’ - Kamba Rāmāyaṇam, the verse in praise of the God (kaṭavul vāḻttu).
+
+[^1_1_81]: The Chāndogya Upaniṣad announces as, ‘that is the highest person, there he moves about’. It is the answer for the question, ‘does the līlāvibhūti also seems to be as object of consideration, just as that of the nityavibhūti?’ - Chāndogya Upaniṣad 8.12:13.
+
+[^1_1_82]: “Sa uttamaḥ puruṣaḥ sa tatra paryeti jakṣat krīḍan ramamāṇaḥ strībhirvā yānairvā jñātibhirvā nopajanamsmarannidam śarīram” - Chāndogya Upaniṣad 7:26.
+
+[^1_1_83]: “Tiruviṇṇakar cērnta pirāṉ peyta kāvu kaṇṭīr perum tēvu uṭai mūvulakē” - TVM 6.3:5.
+
+**1.1:3.2. Commentary**
+
+**1.1:3.2.1. The Lord Śrīman Nārāyaṇa is not thinkable through the mind**
+
+‘He cannot be thinkable as, ‘this’ and ‘not that’’. This part foretells the fact that, the Lord shall not be even thought of as, ‘He is not that’ and [[P252]] ‘He possesses this’. By pointing out a particular one within the perceivable objects and if stated, ‘he is not having that’, then, it refers to the fact that, except that one, he has all the other things. By pointing out some other thing and if argued, ‘he has this’, then, it indicates that, except this thing, he is not having any other thing. In other words, if specifies as, ‘he not possesses that aiśvarya ‘wealth’’, it means that, he has some amount of the aiśvarya. If expresses as, ‘he possesses this’, it means ‘he has the few aiśvarya’. If it is applied to measure the Lord Śrīman Nārāyaṇa, the both expressions are erroneous and not at all applicable. So, to give full fledged meaning, Nammāḻvār defines the Lord as, ‘He shall not be thinkable as, ‘this’ and ‘not that’’. Over here, at the first, the Commentator gives the possibilities of mental thinking as, ‘there is the possibilities of mixing the things, which are basically will not mix with the other’ and ‘there is erected needle, upon it, there is pot, upon the pot, there is large water pot and upon the water pot, there is Himalaya’ etc. Like that, there is the mental possibilities to think that, there is the union of objects, but, certainly they shall not unite with each other. Then, he raises a question, ‘does there the subject matter related with the Lord Śrīman Nārāyaṇa to think as above? If it is thinking as such about Him, the Āḻvār gives the proper definition for Him as, ‘since He is not measurable through mind, He shall not be thinkable’.
+
+**1.1:3.2.2. The Lord’s śarīra of the perceived as well as the unperceived worlds**
+
+If asserted as, ‘the Lord Śrīman Nārāyaṇa cannot be thinkable’, then ‘what is the means to define the nature of Him?’ For this question, Nammāḻvār answers, ‘He is in the form of sentient and insentient of this perceived world and unperceived world of celestials’, It connotes that, the Lord is chief of the world[^1_1_84]. The phrase, ‘perceived world’ means up to the inferior regions under earth. The phrase, ‘unperceived world of celestials’ refers to the entirety of sky and celestial worlds below the paramapada. The phrase ‘He is in the form of’ expresses the truth that, the Lord is with the śarīra. So, from this analysis, it is defined that, the Lord possesses the sentient and insentient objects of this perceived world and unperceived world of celestials. So, the Lord Śrīman Nārāyaṇa is chief of all and possessing the objects of perceived and unperceived worlds as His śarīra. [[P253]] As such, it is to be learned that, in one of the verses, the Āḻvār declares, ‘indeed, each name of the cloud-hued Lord of exquisite form’[^1_1_85]. In the verse, the Tamiḻ word, mēṉiyiṉaṉ ‘exquisite form’ means the ‘possessor of the śarīra’. As that of the expression, in this verse ‘uruviṉaṉ ‘possessor of the śarīra as form’ means possessing the entirety of the acit as His śarīra and aruviṉaṉ ‘possessor of no form’ indicates the specific fact of possessing the entirety of the ātmas, the cetanas and the acetanas as His śarīra. In other words, the God possesses His śarīra, which is made up of the cit ‘sentient objects’ and the acit ‘insentient objects’ of the perceived and unperceived worlds.
+
+[^1_1_84]: “Patim viśvasya ātmeśvaram śāśvatam” - Taitrīya Nārāyaṇānuvākam 6.1:11.
+
+[^1_1_85]: “Kār āyiṉa kāḷa nalmēṉiyiṉaṉ” - TVM 9.3:1.
+
+**1.1:3.2.3. The aspirants with the perfected knowledge has obtained the Lord**
+
+After describing the essential nature of the Lord, the Commentator raised the question, ‘the Lord Śrīman Nārāyaṇa, as such, by having all the things, by concentrating upon His pleasure, by standing incomparably, by [[swearing|smearing]] sandal paste, is He within His paramapada, which is indestructible and does He possesses endless joy and seated in his golden chair along with His consort Śrī Lakṣmī? The Commentator, by explaining upon the phrase, ‘along with His senses, He is with them’ theistically with proper treatment, accurately answers. In this context, Nammāḻvār beautifully explains that, the Lord as uṭan kētaṉ’[^1_1_86], participates along with all the kinds of sufferings of the ātma. Here, the Tamiḻ word of the verse, pulaṉōṭu ‘along with His senses’, as informed ‘things which are perceived by and as such, things, which are heard by’[^1_1_87] refers to the things, which are identifiable through the proper pramāṇas. In the above statement, the phrase, ōṭu ‘along with’ of ‘pulaṉōṭu’ is indicating the fact that, the Lord Śrīman Nārāyaṇa exists as antaryāmi within all the objects of the perceived and unperceived world. In this context, the Āḻvār beautifully conveys this truth as, ‘by entering into the consciousness of all the cetanas and by becoming as their ātmas, commanding them’[^1_1_88], i.e., the Lord, by creating the world and as the antaryāmi pervades within the ātmas all the immaterial objects, direct them to get their individual forms and names. In this circumstance, again there is a question, ‘If He is the antaryāmi for all the ātmas and all the objects, does it not the factors of growth and decreases [[P254]] of the śarīra and the pleasure and pain of the ātma affect the purity and superiority of the Lord?’, For it, the Āḻvār answers, pulaṉ alaṉ ‘he is away from their qualities and errors’[^1_1_89]. Also, as the pramāṇa avers, ‘the two named as the Paramātma and the jīvātma, by having the wings in the form of knowledge and by having relationship of, ‘possessor and object being possessing’ have been stationed upon the śarīra. Between them, the jīvātma enjoys law of karma of good as well as bad, whereas the Paramātma, the other one, stand ideal without indulging within the law of karma’[^1_1_90], the Lord Śrīman Nārāyaṇa is away from the nature of changeableness and pleasure and pain of the worldly things. ‘The God who is endless and everywhere’. The Lord, by expanding everywhere, exists within the animate and inanimate objects of the universe. By adding the time factor, His quality shall be asserted as, ‘the Lord eternally exists within all the subjects for always’. In this context, the Āḻvār, by sensibly remembering the grateful qualities of the Lord, who is gloriously venerated out of the two previous verses, reveals as, ‘we attained the unparalleled God, who is the Lord Śrīman Nārāyaṇa’. ‘Attained’. In this place, Nammāḻvār asserts his position with utmost humbleness that, we, the devotees are not only getting the pure knowledge which is granted by the Lord Śrīman Nārāyaṇa, but also attained the holy feet of Him to do the eternal kaiṅkarya.
+
+[^1_1_86]: Uṭan kētaṉ - the God, for the sake of the ātma suffers a lot.
+
+[^1_1_87]: “[[Druśyatē|Dṛśyate]] śruyatēapi vā” - Taitrīya. āṉa. 6. Refer to Bhagavadviṣayam, vol. 1A, (1999), op.cit., p. 274.
+
+[^1_1_88]: “Tatsṛṣṭvā tadevānuprāviśat, [[tadaṉupṛaviśya|tadanupraviśya]] sacca tyacca abhavat” - Taitrīyam. See the Bhagavadviṣayam, vol. 1A, (1999), op.cit., p. 274.
+
+[^1_1_89]: Kampanāṭār observes as, tōyntum poruḷ aṉaittun tōyātu niṉṟa cuṭarē ‘Oh! flame immanent and transcendent, kinsmen to those who [[P299]] have no kin’ – [[Kamparmāyaṇam|Kamparāmāyaṇam]]: Araṇya - Kāṇḍa: Carapaṅkaṉ pirappu nīkku paṭalam 27.
+
+[^1_1_90]: “Dvā suparṇā sayujā sakhāyā samānam vṛkṣam pariṣasvajāte/ tayoranyaḥ pippalam svādvattyanaśnannanyo abhicākaśīti//” - Ṛg Veda. Vide: Bhagavadviṣayam, vol. 1A, (1999), op.cit., p. 275.
+
+**1.1:3.2.4. The Lord grants the grace for the ātma’s pāratantryaśeṣatva**
+
+‘We’. In Tamiḻ, it is mentioned as, ‘nāmē’. For this word, with the background of union with the Lord, the Commentator, by putting a doubtful question, ‘does it be falsehood?’, with the anecdotes form the grateful epic, Śrī Rāmāyaṇa, elaborately comments and appropriately stresses the importance of spiritual union of the ātma with the Paramātma. As the drastic state of Sītāprāṭṭī’s mental flux ascertained as, ‘or is it mental derangement? or have I been possessed by a devil? or have I run mad? or is it the sultry vapour coating over sands and appearing at a distance like water’[^1_1_91], Nammāḻvār with much of doubt, mental derangement and the sense of dream, expresses the word along with the another word as, ‘we attained’. The Āḻvār, through these devotional feelings of doubt, but with positive attitude, mystically merged with the superior qualities of the Lord. In this context of union, the Commentator, by raising a question, ‘What is the [[P255]] reason for the Āḻvār to possess the doubtfulness within the unification of his ātmā with the Paramātma?’, elaborately elucidates the glorious status of the Āḻvār. In this place, the Commentator, by putting the word, ‘īśvaroham’[^1_1_92], explains the theo-philosophical importance of the spiritual union. If the ātmā with the svātantryābhimāna, ‘sense of self autonomy’ and the dehātmābhimāna ‘sense of thinking the śarīra as the ātma’ surrenders to the Lord, then, He with his own svātantrya, by not showering His grace to it, shall be left the place immediately. So, the Commentator, by putting the word, ‘īśvaroham’, asserts that, if the ātma surrenders to the Lord with the attitude of pāratantryaśeṣatva, He without reservation grants His grace to the ātma.
+
+[^1_1_91]: “Kinnu syāccittamohoayam bhavedvātagatistviyam unmādajo vikāro vā syādiyam mṛgatṛṣṇikā//” - Śrī Rāmāyaṇa Sundara-Kāṇḍa 34:23.
+
+[^1_1_92]: The meaning of the sentence with the word, ‘īśvaroham’ means the svātantryābhimāna ‘sense of self autonomy’ and dehātmābhimāna ‘sense of thinking the śarīra as the ātma’. ‘Īśvaroham’ means ‘I am becoming the God’. Aham - the sense of mine. The truth discussed over here is that, the ātma, without the sense of svātantryābhimāna and dehātmābhimāna, but, with the sense of pāratantryaśeṣatva has to surrender to the holy feet of the Lord Śrīman Nārāyaṇa.
+
+**1.1:3.2.5. The similar statuses of Bharata, Sītāprāṭṭī and Hanumān**
+
+**1.1:3.2.5.1. Nammāḻvār and Bharata**
+
+The Commentator, by analyzing the background of doubtfulness, but with much of astonishment upon Śrī Bharatāḻvāṉ, comments the phrase, ‘we’. Naturally, the ātma should reach over the holy feet of the Lord with sense of pāratantryaśeṣatva. Instead, it should not think it’s śarīra as its own ātma. By comparing this theme with the status of Śrī Bharatāḻvān, the Commentator evaluates the union of the ātma with the Paramātma. At the first, when her mother Kaikeyī called him as, ‘Oh King!’, as delivered, ‘but do you go after Rāma of energetic acts with some evil intention? This vast force of yours raise my apprehension’[^1_1_93], Śrī Bharatāḻvāṉ, sensed the pain caused by the hardened concretion in the lower part of inner stomach and stood with all the kinds sufferings. This painful condition of Bharata also made him to think his śarīra as the ātma. But as informed, ‘as he proceeded, the intelligent and mighty armed Bharata with a cheerful heart remarked to [[Śatruhna|Śatrughna]] and all the courtiers. I conceive, we have reached the tract that was mentioned by Bharadvāja. Hard by this spot, I fancy, is the river Mandākinī’[^1_1_94], at the first Śrī Bharata worried because of his mother’s word, ‘Oh King!’. Then, he doubted himself as, ‘am I reached over the āśrama as directed by the Saint Bharadvāja?’. Here, this incident of reaching over the āśrama made him to think that, he is in the right path towards Śrī Rāma to get his grace. From this incident of Śrī Bharata, it is delineated that, though he is rightfully reaching over the āśrama to see Śrī Rāma, but, [[P256]] because of his mother’s word, he unavoidably sensed the pain and doubt of his śarīra as his ātma. This situation of Śrī Bharata to reach over the āśrama is aptly resembled with Nammāḻvār’s background of doubtful union with the Lord. So, by a comprehensive analysis of Śrī Bharata and Nammāḻvār, the fact is realized that, though there is union with the Lord is certain, but, the impact of worldly sufferings make the status of union of the ātma with the Paramātma as doubtful.
+
+[^1_1_93]: “Kaccinna duṣto vrajasi rāmasya akliṣṭa karmanaḥ/ iyam te mahatī senā śaṅkām janatīva me//” - Śrī Rāmāyaṇa [[Ayodya-Kāṇḍa|Ayodhyā-Kāṇḍa]] 85:7.
+
+[^1_1_94]: “Śatrughnañ cābravīddhṛṣṭastānamātyāmśca sarvaśaḥ/ manye prāptās sma tam deśām bharadvājo yambravīt//” - Śrī Rāmāyaṇa Ayodhyā-Kāṇḍa 99:8-9.
+
+**1.1:3.2.5.2. Nammāḻvār and Sītāprāṭṭī**
+
+Nammāḻvār’s doubtful condition of union is compared with Sītāprāṭṭī’s status of astonishment. As reported, ‘where didst you meet Śrī Rāma, how didst you come to know Śrī Lakṣmaṇa? How did the monkeys and men meet on terms of brotherhood?’[^1_1_95], Sītāprāṭṭī with much of astonishment asked Hanumān, ‘how it is possible to become as brotherhood between the monkeys, who have lived in the forest and the sons of monarch?’. For this Hanumān answered, ‘destroying Vāli by his prowess in battle, Śrī Rāma made Sugrīva king over all monkeys and bears. In this way, O dame, the alliance between Śrī Rāma and Sugrīva was made. And know me as Hanumān, their messenger who has come to you’[^1_1_96]. Thus, the Commentator well compared the Sītāprāṭṭī’s sense of astonishment about the Monarch [[Śrī Rama’s|Śrī Rāma’s]] and Śrī Lakṣmaṇa’s union with monkeys as of brotherhood with above cited Nammāḻvār’s doubtful union with the Lord.
+
+[^1_1_95]: “Kva te rāmeṇa [[samsarkgaḥ|saṁsargaḥ]] katham jānāsi lakṣmaṇam/ vānarāṇām narāṇāñca kathamāsīt samāgamaḥ//” - Śrī Rāmāyaṇa Sundara-Kāṇḍa 35:2.
+
+[^1_1_96]: “Sarvarkṣa harisainyānām sugrīvamakarot patim/ rāmasugrīvayoraikyam [[devyevamsamajāyata|devyevam samajāyata]]//” - Śrī Rāmāyaṇa Sundara-Kāṇḍa 35:31.
+
+**1.1:3.2.5.3. Nammāḻvār and Hanumān**
+
+In the epic Śrī Rāmāyaṇa, an incident is theologically sanctified. Once Śrī Rāma and Śrī Lakṣmaṇa were together, Hanumān very personally did [[kiṅkarya|kaiṅkarya]] to them. At the time, Hanumān with much of surprise thought himself as, ‘how I am having the chance to stand along with them?’[^1_1_97]. So, realizing the Hanumān’s unbelievable order of mystical union with Śrī Rāma, the Commentator beautifully compared Hanumān’s status of astonishment with Nammāḻvār’s position of union. Moreover, the Commentator with this background of union with the Lord, for the word, ‘we’ wonderfully remarked as, ‘we are all away from the experience of the Lord’. At the same time, he, by scrutinizing and comparing the status of Bharata, Sītāprāṭṭī and Hanumān, more intelligibly and humorously with [[P257]] the thinking of himself, interpreted the word, ‘we’ as, ‘we don’t have even smell about the name of the Lord Śrī Rāma, the glorified avatāra of the Lord Śrīman Nārāyaṇa’.
+
+[^1_1_97]: In this context, ‘how I am having the chance to stand along with them?’ means that, Hanumān did not realize the reason of his union of him with Śrī Rāma.
+</details>
+</details>
+
+<details><summary>कुम्भकोणाण्डवऩ्</summary>
+
+३-इलऩदु उडैयऩ् ऎऩ निऩैवु अरियवऩ्-कीऴ्प्पाट्टिल् सॊऩ्ऩबडि तऩ्ऩैक्काट्टिलुम् वेऱु पदार्त् तङ्गळैक् काट्टिलुम् वेऱुबट्टवऩाऩ कुऱ्ऱमल्लादवऩुम् सगल कल्याण कुणङ्गळालुम् निऱैन्दवऩुमाऩ सर्वेच्वरऩुडैय ऐच् वर्यत्तैच् चॊल्लुगिऱार् मूऩ्ऱाम् पाट्टिल्। अन्द वस्तु अवऩुडैयदल्ल। इन्द वस्तु इवऩुडैयदु ऎऩ्ऱु निऩैक्क मुडियादवऩ्। ऎल्लाम् इवऩुडैय सॊत्तु ऎऩ्ऱबडि, इन्द पूमियिलुम्, अन्दरिक्षत् तिलुम् मऱ्ऱुम् मेलुळ्ळ लोगङ्गळिलिरुक्किऱ उरुवत्तै उडैय पॊरुळ्गळैयुम् (अऱिविल्लाद पॊरुळ्गळैयुम्) उरुवमिल्लाद पॊरुळ्गळैयुम् (जीवात्माक्कळैयुम्) उडैयवऩ्। ऎल्लावऱ्ऱिऱ्कुम् सेषी (स्वामि) ऎऩ्ऱबडि, ऎल्लाप्पॊरुळ्गळुक्कुम् आत्मावायिरुक्किऱ वऩ्, इप्पडि ऎल्लाप् पॊरुळ्गळिलुम् उळ्ळे आत्मावायिरुन्दालुम् अवैगळुक्कुळ्ळ तोषङ्गळ् इवऩ् मेल् ऒट्टादु। इप्पडिप्पट्टवऩ् ऎल्लाप् पॊरुळ्गळिलुम् नियमऩम् सॆय्दु कॊण्डु परवियिरुक्किऱाऩ्। इप्पडिप्पट्ट च्रिय:पदियाऩ नारायणऩै अऩादिगालम् संसारत् तिलिरुन्द नाम् किट्टिऩोम्। “मऩ्ये प्राप्तास् स्म तम् तेसम्” ऎऩ्ऱु परदाऴ्वाऩ् परत्वाजऩ् सॊऩ्ऩ सित्रगूड पर्वदत्तै अडैन्दो मॆऩ्ऱु सन्दोषप्पट्टाप्पोल् आऴ्वारुम् आऩन्दप्पडुगिऱार्।
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः</summary>
+
+मुदऱ्पासुरत्तिले उयर्वऱ उयर् नलमुडैयवऩ् ऎऩ्ऱदाले हेयङ्गळ् अवऩुक्कु इल्लैयॆऩ्ऱदु सित्तित्तदु। इन्द प्रबञ्जमो हेयमाऩदु। अयर्वऱुम् अमरर्गळदिबदियॆऩ्ऱदाले मऱ्ऱ अमरर्गळैप् पोऩ्ऱार्क्कु अवऩ् पदियल्लऩ् ऎऩ्ऱदुम् तोऱ्ऱिऱ्ऱु। इरण्डाम् पाट्टिल् पत्तसेदनासेदन वैलक्षण्यत्तैच् चॊऩ्ऩदाले तऩ्ऩुडैय वैलक्षण्यत्तिलुळ्ळ नोक्काले इवऱ्ऱोडु कलन्दिरुत्तल् तऩक्कु अवयत्मॆऩ वैत्तु इवऱ्ऱै यवऩ् आदरियाऩ् ऎऩ्ऱुम् निऩैक्कलायिऱ्ऱु। अदऩालेये आऴ्वारुम् इन्द प्रक्रुदियिल् वॆऱुप्पाले तॊऴुदॆऴु ऎऩ्ऱार् पोलुमॆऩवुम् ऊहिक्क नेर्न्ददु। इन्द मऩोबावङ्गळै माऱ्ऱुमाऱु ऎम्बॆरुमाऩुक्कुळ्ळ लीलाविबूदि योगत्तैयुम् पुगऴ्न्दु पेसुगिऱार् -  
+३ इलऩदु उडैयऩिदॆऩ निऩैवरियवऩ्  
+निलऩिडै विसुम्बिडै युरुविऩ ऩरुविऩऩ्  
+पुलऩॊडु पुलऩलऩॊऴिविलऩ् परन्द वन्  
+नलऩुडै यॊरुवऩै नणुगिऩम् नामे।  
+अदु इलऩ् - अन्द वस्तुवै सॊत्ताग उडैयऩागादवऩ्,  
+इदु उडैयऩ् - इन्द वस्तुवुक्के स्वामियाऩवऩ्  
+ऎऩ निऩैवु अऱियवऩ् - ऎऩ्ऱु निऩैक्कप्पड मुडियाद पडि सर्वस्वामियुम्,  
+निलऩिडै – पूमि मुदलाऩ कीऴुलगङ्गळिलुम्  
+विसुम्बु इडै – आगायम् मुदलिय मेलुलगङ्गळिलुमुळ्ळ  
+उरुविऩऩ् – मूर्त्तवस्तुक्कळैयु मुडैयवऩुम्,  
+अरुविऩऩ् - अमूर्त्तवस्तुक्कळैयुडैयऩुम्  
+पुलऩॊडु - इन्दिरियङ्गळुक्कु इलक्काऩवऱ्ऱोडु सेर्न्दिरुन्दे  
+पुलऩ् अलऩ् - इन्द्रियङ्गळुक्कु इलक्कागादवऩुम्  
+ऒऴिवु इलऩ् - विडुगै यिल्लादवऩाय्  
+परन्द अ(म्) नलऩ् उडै ऒरुवऩै - वियाबिक्कैयॆऩ्ऱ अन्द कल्याण कुणत्तैयुडैयऩुमाऩ अत्विदीय पुरुषऩै  
+नाम् - पाक्कियम् पॆऱ्ऱ नामुम्  
+नणुगिऩम्। - नॆरुङ्गियुळोम्।  
+मऱ्ऱवरैप् पोले ऎम्बॆरुमाऩैयुम्, ऒऩ्ऱु उडैयवऩ् ऒऩ्ऱिल्लादवऩॆऩ्ऩ वॊण्णादु। सिलवऱ्ऱै अवऩ् । उडैयऩल्लऩॆऩ्ऱु मऩत्तिऩाल् निऩैक्कक्कूडवागादु। अव्वाऱु निऩैत्तल्गूड पाबत्तै विळैक्कुम्। असुरप्रक्रुदिगळाऩ सिलर् अवऩदु ऐच्वर्यत्तैक् कुऱैवाग निऩैत्तालुम् कुऱैक्क निऩैत्तालुम् अदु निऩैत्तबडि आगादागैयालुम् अन्निऩैवरियवऩ् अवऩ्। अवऩ् ताऩुम् तऩ्ऩै यॊऩ्ऱुक्कु स्वामि अल्लेऩ् ऎऩ्ऱु निऩैक्कमुडियादु। आगवे - अवऩ् इन्दवुलगुक्कु स्वामियल्लऩ्, नित्य विबूदियैये उडैयवऩॆऩ्ऩलागादु। इप्पडि लीलाविबूदिक्कुम् स्वामियाऩबडियाले अदिलुळ्ळ ऎल्ला उलगङ्गळिलुमुळ्ळ असेदऩङ्गळुक्कुम् अव्वाऱे सेदऩङ्गळुक्कुम् अवऩे सेषियावाऩ्। अप्पडि सेर्न्दिरुन्दाल् अवऩदु वैलक्षण्यम् कुऩ्ऱादो, उलगिल् उप्पुक्कळत्तिलॆऱियप्पट्ट कट्टैयुम् उप्पाय्विडुगिऱदे, प्राक्रुद सरीरत्तिऱ्कु स्वामियाऩ सेदऩऩ् सुगदुक्कङ्गळुक्कु आळागिऱाऩे, अव्वाऱु इवऩ् स्वरूबविगारम् स्वबावविगारमॆल्लाम् पॆऱुम् पडियामे ऎऩ्ऩवेण्डा। अन्द सेदनासेदनङ्गळोडिरुन्दे अवै पोलागामैक्काऩ सक्ति विसेषमुमुळ्ळवऩ्। आगैयाल् तूरत्तिले निऩ्ऱु नियमिक्किऱदु मट्टुमॆऩ्ऩ वेण्डादबडि ऎङ्गुम् परन्दुमुळऩ्। अप्पडि परन्दिरुप्पदुम् अवऩुक्कॊरु सिऱन्द कुणमागिऱदु। इन्द कुणमुम् कीऴे उयर्नलमुडैयवऩ् ऎऩ्ऱ इडत्तिले सेर्क्कप्पट्टदेयाम्। परत्तलुम् नियमऩ सक्तियोडु सेर्न्ददाल् सिऱन्ददाम्। अन्द नलऩुडैयऩुम् अवऩेयाऩबडियाले इदऱ्कु स्वामियाग वेऱॊरुवऩैत् तेडवेण्डा। अवऩ् ऒरुवऩे स्वामि। ऒप्पऱ्ऱवऩ् आऩदाले मऱ्ऱ वस्तुक्कळिऱ्पोल् अवऩिडम् तोषङ्गळै निऩैक्कलागादु। नित्यविबूदियाऩदु अवऩुक्कु पोग रसत्तै विळैक्किऱदु। इन्द विबूदि अवऩुक्कु लीला रसत्तै विळैक्किऱदु। इप्पडि अवऩुक्कु ऒरुविद हेयमुम् वर प्रसक्तियिल्लै यागैयाले उयर्वऱ उयर् नल मुडैयवऩ् ऎऩ्ऱदाले हेयमिल्लै ऎऩ्ऱु तोऱ्ऱिऩदऱ्कु विरोदमिल्लै। अन्नलऩुडैयऩेयावाऩ्। अरसर्गळ् अऩैत्तुम् आण्डु वरुगिऩ्ऱाराऩालुम् तङ्गळ् तेविमार्गळोडु सेर्न्दु सिल पून्दोट्टङ्गळैक् कुडनीर् वार्त्तु आक्कुवदु अऴिप्पदाय् लीला रसम् अऩुबविक्कुमाबोले सर्वेच्वरऩ् पिराट्टिमार्गळोडु पल तिव्य तेसङ्गळिले पल मूर्त्तिगळागत् तोऩ्ऱि इन्द प्राक्रुद प्रबञ्जत्तिले विसेषाबिमाऩम् वैत्तिरुप्पदै नोक्कुङ्गाल् नित्यविबूदियैक् काट्टिलुम् इन्द विबूदिये अवऩुक्कु आदरिक्कत्तक्कदॆऩ्ऩलाम्। अवऩुडैय कुणङ्गळॆल्लाम् सिऱन्दु विळङ्गुवदु अङ्गे यऩ्ऱो? इप्पडि नामुम् नणुगुम्बडि अवऩुक्कुळ्ळ सौलप्यादिसयम् तोऱ्ऱ अवऩ् परमात्म स्वरूबत्ताले ऎङ्गुम् परन्दमै पोदादॆऩ्ऱु अवदार मूर्त्तिगळालुम् वियाबित्तरुळुगिऱाऩॆऩ्ऱबडि। इङ्गे सारसास्त्रत्तिले, “सर्वेच्वरऩुडैय परत्व मात्तिरत्तै अऱिन्दु अगलुगैयाले नरादमऩॆऩ्ऱु पेर् पॆऱ्ऱ पिऱन्दुगॆट्टाऩैक् काट्टिल् इडैच्चिगळैप् पोले विवेगमिल्लैये आगिलुम् सौलप्यत्तै अऱिन्दु अन् नलऩुडैयॊरुवऩै नणुगुमवऩे परमास्तिगऩ् ऎऩ्ऱु अप्पुळ्ळार् अरुळिच्चॆय्युम् पासुरम्” - ऎऩ्ऱु इप्पासुरच् चॊऱ्कळैक् कॊण्डरुळिऩदै अऩुसन्दित्ताल् नाम् ऎऩ्ऱदु अवऩदु सौलप्य अऩुसन्दाऩत्तैयुम् उट्कॊण्डदॆऩ विळङ्गुम्।  
+इलऩदु ऎऩ्बदे पोदुमायिरुक्क उडैयऩिदु ऎऩ्बदॆदऱ्कॆऩ्ऩिल्, ऒऩ्ऱिरुक्किऱदु ऒऩ्ऱिल्लै ऎऩ्बदिल्लैयॆऩ्ऱ उलगनडैयैप् पिऩ्बऱ्ऱिच् चॊऩ्ऩदॆऩ्ग। मेलुम्, कीऴे ऒऩ्ऱुमिल्लाद निर्विसेषप्रम्मम् निरसिक्कप्पट्टु सविसेषप्रम्मम् पोदिक्कप्पट्टदु। अदऱ्कु सिल विसेषङ्गळ् विषयत्तिले वन्द विमर्सम् इङ्गे विलक्कप्पडुगिऱदॆऩत् तॆरिविक्कवाम् इदु। कीऴ् अवदारिगैयिल् तॆरिवित्तबडि मुऩ् सॊऩ्ऩ कुणविक्रह विबूदिगळै इसैन्दु उडैयऩिदु ऎऩ्ऩालुम् प्राक्रुदप्रबञ्जादिगळै उडैयऩल्लऩ् ऎऩ्ऱुम् सप्तार्त्तमाम्। स्रुष्टि सम्हारादिगळिले ऒऩ्ऱु उडैयऩ्, ऒऩ्ऱिलऩ् ऎऩ्ऩलुमाम्, पिऱवुमाम्। मुदलडियिलेये सर्वसेषित्वम् सॊल्लप्पॆऱ्ऱ पिऱगु इरण्डाम् अडियिऱ् सॊल्वदॆऩ् ऎऩ्ऩिल् – मुदलडि अर्त्तत्तैक्कॊण्डु मेलर्त्तत्तै निष्कर्षिक्किऱदाम्; ऎल्लामुडैयवऩागैयाले कीऴ्मेलुलगमाम् व्यष्टि स्रुष्टियिल् उट्पट्टवऱ्ऱिऱ्कुम् अवऩ् स्वामि यॆऩ्ऱबडि। असेदऩङ्गळुक्कु मट्टुम् स्वामियॆऩ्ऱु निऩैक्कादबडि सेदनासेदनङ्गळै स्पष्टमाक्किच् चॊऩ्ऩदुमाम्। मुदलडियाल् सेषित्वमुम् इरण्डामडियाल् ईच्वरत्वादिगळुम् सॊऩ्ऩदुमाम्। उबनिषत्पाष्यगारर् उरैत्तदु वेऱु। मुदलडियाल् परमात्मा अवऩदु कल्याण कुणादिगळैप् पोल् मऱ्ऱ तर्मङ्गळैयुम् उडैयवऩॆऩ्ऱदायिऱ्ऱु। अदऩ् मेल् सेदना सेददङ्गळिऩ् तर्मङ्गळ् परमात्माविऩिडम् ऎङ्ङऩ् इरुक्कुम्? इरुक्कुमागिल् सेदनासेददविलक्षणऩॆऩ्ऱु कीऴ्च्चॊऩ्ऩदु विडप्पडुमे यॆऩ्ऩ, इरण्डाम् पादम्। इवऩ् सेदनासेदनङ्गळुक्कु आत्मावाऩदाल् अवऱ्ऱै नेराग उडैयवऩ्। अवऱ्ऱिऩ् तर्मङ्गळुक्कु अन्द त्रव्यङ्गळ् वायिलाग आदारमेयल्लदु नेरे आदारमल्लऩ्। नेरे आदारमल्लऩागैयाले सेदनासेदन विलक्षणऩॆऩ्ऩक् कुऱैयिल्लै ऎऩ्ऱदाम्। इप्पडि सेदना सेदन तर्मङ्गळुक्कु इवऩ् परम्बरैयाग आदारमायिरुक्किऱाऩॆऩ्ऱु ऎदऱ्कुच् चॊल्लवेण्डुमॆऩ्ऩिल्, मेऱ्पाट्टिलिरुन्दु समानादिगरण निर्देसम् सॆय्यप्पोगिऱार्। अदावदु उलगिलुळ्ळवऱ्ऱै ऎडुत्तु इवैयॆल्लाम् अवऩॆऩ्ऩप्पोगिऱार्। इव्वाऱु सॊल्वदु सेदनासेदन तर्मङ्गळैयिट्टुम् उण्डु; कीदैयिले 'नाऩे रसम्', 'नाऩे नऱुमणम्' ऎऩ्ऱॆल्लाम् सॊऩ्ऩदैक् काण्ग। अदु ऎदऩाल्? अवऩ् रसम् मणम् मुदलिय असेदङ्गळिऩ् कुणङ्गळुक्कुम् परम्बरैयाग आदारमाय् इरुप्पदालॆऩत् तॆळियवॆऩ्ऱु कॊळ्ग।  
+निलऩ् - निलम्। मगरऩगरप्पोलि। पूमियैच् चॊऩ्ऩदु कीऴुलगॆल्लावऱ्ऱैयुम् कॊळ्ळ। विसुम्बॆऩ्बदाल् मेलुलगै ऎल्लाम् कॊळ्वदाम्। आगिल् इत्तगैय उलगिऱ् सेराद उरुवुम्, अरुवुम् इवऩुक्कु अदीऩङ्गळल्लवो ऎऩ्ऩवेण्डा। अवैयुम् अदीऩङ्गळॆऩ्ऱु मुदऱ्पाट्टिलेये स्पष्टमायिऱ्ऱु। इवैगळ् अदीऩङ्गळल्ल वॆऩ्ऱ निऩैवे इप्पोदु नीक्कप्पडुगिऱदु। उरु - मूर्त्ति। अरु - अमूर्त्तम्। उरु - रूबि, अरु - अरूबि (रूबि अरूबि ऎऩ्ऱ सॊऱ्कळे सिदैन्दु इव्वाऱायिऩवाम्। तमिऴिल् रु ऎऩ्बदऩ् मुऩ् उ वरुमे।) ऎऩ्ऱविडत्तिलुम् रूबमॆऩ्बदऱ्कु नामरूबमॆऩ्ऱ इडत्तिले पोल् मूर्त्तियॆऩ्ऱदे पॊरुळ्। नील पीदादिरूबमल्ल। उरुविऩऩ् अरुविऩऩ् ऎऩ्ऱ सॊऱ्कळुक्कु उरुवैप् पोऩ्ऱवऩ् अरुवैप् पोऩ्ऱवऩ् ऎऩ्ऱ पॊरुळ् कॊण्डाल् सेदना सेदन विलक्षणऩॆऩ्ऱु मुऩ् सॊऩ्ऩदोडु मुरण्बडुम्। आगैयाल् 'काळनऩ् मेऩियिऩऩ्' ऎऩ्ऱविडत्तिलेबोल्, उरु अरु इऩऩ् = उरु अरु ऎऩ्ऱ इप्रगारङ्गळै उडैयवऩ् ऎऩ्ऱुरैत्तदु।  
+हेयङ्गळैयुडैयऩागिल् हेयङ्गळालाम् तोषङ्गळुम् इवऩुक्कु इसैय वेण्डियदामॆऩ्ऩ, इल्लैयॆऩ्गिऱदु मेले; पुलऩॊडु पुलऩलऩ्। पुलऩ् ऎऩ्ऱ सॊल् सप्त रूबादि विषयङ्गळैच् चॊल्वदु। आऩाल् सप्त रूबादिगळ् ऎऩ्ऱ पॊरुळिल्लै। पुलऩावदु इन्दिरियवुणर्च्चि। अव्वुणर्च्चिक्कु विषयमाऩदु ऎऩ्बदु पुलऩ् ऎऩ्ऱदिऩ् पॊरुळ्। सप्तरूबादिगळ् ऎऩ्ऱ पॊरुळाऩाल् पुलऩलऩ् = सप्तरूबादिगळागादवऩ् ऎऩ्ऱदाम्। अत्तऩ्मै ऎम्बॆरुमाऩुक्कुच् चॊल्लामले तॆरिन्ददाम्। आगैयाल् (इन्दिरियवुणर्च्चिक्कु कोसरङ्गळोडु इरुप्पिऩुम्,) ताऩ् इन्दिरियवुणर्च्चिक्कु कोसरमागादवऩ् ऎऩ्ऱदु पॊरुळ्। मऩवुणर्च्चियैयुम् कूडच् चेर्त्तुक् कॊळ्वदाल् अरु ऎऩ्ऩप्पट्ट सेदनऩैक्काट्टिलुम् वैलक्षण्यमुम् सॊऩ्ऩदाम्। असेदऩत्तिऱ्कुळ्ळ स्वरूबविगारमो, सेदऩत्तिऱ्कुळ्ळ सुगदुक्कादि स्वबाव विगारमो कूड इल्लादवऩ् ऎऩ्बदुम् इङ्गे करुत्तिलुळ्ळदाम्। अदऱ्काग पुलऩलऩ् सप्तादिगळागादवऩ् सप्तादिगळैप् पोऩ्ऱवऩागादवऩ् ऎऩवुम् उरैयाम्। पुलऩॊडु ऎऩ्ऱु कीऴ्च्चॊऩ्ऩदऱ्कु अऩुवादम्। अल्लदु मुदलडियाल् सेषित्वमुम्, इरण्डामडियाल् नियमिक्किऩ्ऱमैयुम्, पुलऩॊडु ऎऩ्ऱु आदारत्वमुम् सॊल्लप्पडुम्; आत्मत्वत्तिले इन्द मूऩ्ऱुम् सेर्न्दिरुप्पदाल्। इदऱ्कुक् कूड वेण्डिय व्याप्तियैच् चॊल्ल परन्द ऎऩ्बदु। सिलगालम् व्याबित्त मात्तिरत्ताले सरीरात्मबावम् सित्तिक्कादु। यावत्सत्तम् - उळ्ळ वरैयिल् ऎल्ला कालत्तिलुम् सम्बन्दम् वेण्डुमॆऩ्ऱु निष्कर्षिक्कप्पट्टुळ्ळदे। अदऩै विळक्क ऒऴिविलऩ् ऎऩ्ऱदु। अदऩालेये ऒऴिविलऩ् ऎऩ्बदै कीऴ्च्चॊऱ्कळैप् पोले तऩि अडैमॊऴियाक्कामल् परन्द ऎऩ्ऱ विडत्तिल् सेर्त्तु ऒऴिविलऩागि - ऎल्ला कालत्तिलुम् परन्द ऎऩ उरैत्तदॆऩ्ऱाराय्ग।  
+परन्दवन्नलऩुडै। परत्तलागिय अन्द कल्याणगुणत्तैयुडैय ऎऩ्ऱबडि। अगरच् चुट्टु इन्द कुणमुम् उयर्वऱ वुयर् नलमुडैयवऩ् ऎऩ्ऱविडत्तिले कॊळ्ळप् पट्टदे ऎऩ्बदैक् कुऱिक्कवाम्। इदु आगरत्तिऱ्किणङ्गियदु। ऒऴिविलऩ् ऎऩ्बदऱ्कु ऒऩ्ऱुम् विडामल् ऎऩ्ऱुम् परन्द ऎऩ्बदऱ्कु परन्दिरुक्कुमवऩाय् ऎऩ्ऱुम् मऱ्ऱवर् उरै सॆय्वर्। परन्दे ऒऴिविलऩ् ऎऩ्ऱु माऱ्ऱियुरैत्तार् पॆरियवाच्चाऩ्बिळ्ळै। अन्नलऩुडै ऎऩ्बदैत् तऩिये पिरित्तु नलऩ् ऎऩ्बदऱ्कु नित्यविबूदि यॆऩ्ऱ पॊरुळ् कॊण्डु मुदऱ् पाट्टिऱ्सॊऩ्ऩ नित्यविबूदियैयु मुडैयवऩॆऩ्ऱार् नञ्जीयर्। मुऩ् इरण्डु पाट्टिलुम् सॊऩ्ऩ नित्यविबूदि, तिव्यात्म स्वरूबमॆऩ्ऱ इरण्डैयुमुडैयवऩ् ऎऩ्ऱार् पॆरियवाच्चाऩ्बिळ्ळै। कुणविसिष्ट स्वरूबमॆऩ ईट्टिलुळ्ळदु। परन्द ऎऩ्बदै ऒरुवऩै ऎऩ्ऱदोडु सेर्क्कुम्बोदु अन्नलऩुडै ऎऩ्बदऱ्कु अम् - सिऱन्द, नलऩ् - कुणत्तै उडैय ऎऩवुम् पॊरुळाम्। इक्कुणमावदु सौलप्य सौसील्यादियाम्। इदऱ्कुच् चिऱप्पावदु इदऩालेये मऱ्ऱ कुणङ्गळुम् कुणङ्गळागिऱबडियाल्। कुणमॆऩ्ऱिदैये विसेषित्तुच् चॊल्वदै 'कुणवान्' इत्यादिगळिऱ् काण्ग। अगरच्चुट्टाग वैत्तु नलऩ् ऎऩ्ऱ इडत्तिलो, ऒरुवऩै ऎऩ्ऱविडत्तिलो सेर्प्पदैविड इप् पॊरुळ् इप्पोदु पॊरुन्दुम्। कीऴ् उदाहरित्त अप्पुळ्ळार् पासुरत्तिल् इक्करुत्तुम् किडैक्किऱदु।  
+नणुगिऩम्। ‘मन्ये प्राप्ताः स्म तं देशम्’ 'मन्ये प्राप्ता: स्म तम् तेसम्' ऎऩ्ऱु सित्रगूडत्तिल् एऱुम्बोदु परदाऴ्वाऩ् सॊऩ्ऩदै मुऩ्ऩोर् उदाहरित्तिरुप्पदै उणर्ग। नामे। नरऩाऩ रामऩोडु वानरर्गळ् सेर्न्ददु पोल् विसित्रमायिऱ्ऱु नामुम् नणुगिऩदु। अवऩाग रुच्यमूगम् वराविडिल् इच्चेर्त्तियुण्डो? अमरर्गळ् अदिबदियाऩवऩ् परन्दवन्नलऩुडैयवऩाऩदे इदऱ्कु कारणम्। इप्पोदुम् मुदलिल् सुक्रीवऩ् अञ्जिऩालुम् पिऱगु तॆळिन्ददु पोल् नामुम् अञ्जामे तॆळिन्दु नणुगिऩदु विसेषम्। अवऩरुळादबोदु सत्तैये इरामलिरुन्ददु। पिऱगु सत्तै पॆऱ्ऱदाल् ऎऩ् मऩऩे ऎऩ्ऱु सॊल्ललायिऱ्ऱु। इप्पोदु सौलप्यादिगळै अऱिन्दु नणुगिऩदाल् नाऩ् ऎऩ्ऱ ऒरुमैयै विट्टु नाम् ऎऩ्ऱु मदिक्क नेर्न्ददु। तम्मैच् चार्न्दारैयुम् सेर्त्तुम् नाम् ऎऩ्ऱदाम्। नणुगप् पडुबवऩ् ऒरुवऩ्, नणुगुमवर् पलर्। ‘एको बहूनां यो विदधाति कामान्’ 'एगो पहूनाम् यो विददादि कामान्' ऎऩ्ऱदे। (३)
+</details>
 </details>

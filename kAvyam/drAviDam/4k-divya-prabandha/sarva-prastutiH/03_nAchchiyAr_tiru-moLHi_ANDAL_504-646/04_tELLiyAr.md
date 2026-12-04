@@ -73,6 +73,48 @@ Kūḍiḍu kūḍale:
 
 “कूडल्”ऎम्बुदक्कॆ “नदीमुख”, नदिगळ सम्गम, मधुरापुरि एकान्तवाद लतागृह, विरहियादवळु तन्न पतिय बरविगागि मरळिन मेलॆ ऎळॆयुव वृत्तसुळिगळु” ऎन्दु अर्थ बरुत्तदॆ. आद्दरिन्द, “कूडल् दैव” ऎन्दु यारन्नु सम्बोधिसुत्ताळो काणॆ. सतिपतियरन्नु कूडिसुव कामदेवने हौदे?
 </details>
+
+<details><summary>शठकोपः-कल्याणी (En)</summary>
+
+[[P100]] teLLiyAr palar kai tozhum dEvanAr vaLLal mAlirum SOlai maNALanAr paLLi koLLum iDattu aDi kottiDak koLLumAgil nI kUDiDu kUDalE.
+
+तॆळ्ळि यार्पलर् कैतॊऴुम् तेवऩार्,  
+वळ्ळल् मालिरुञ् चोलै मणाळऩार्,  
+पळ्ळि कॊळ्ळु मिटत्तटि कॊट्टिट,  
+कॊळ्ळु माकिल्नी कूटिटु कूटले !  
+
+“kUDal-izhaittal”
+
+[[P101]] A. TRANSLATION FROM SRI SATHAKOPAN'S TAMIZH TREATISE:  
+
+kOdai does ma’ngaLASAsanam to tirumAl irum SOlai sundara rAjap perumAL thus: “Oh, kUDalE (the process of drawing small circles within a bigger circle and pairing them off to see if any small circle is left out without a pair or not) The Lord, who is worshiped by nitya sUri-s with pure minds is living in tirumAl irum SOlai. If I will be blessed with the bhAgyam of doing pAda sevA for my maNALan as He lays down for His divine sleep, please make sure all the circles are paired for me!
+
+B. ADDITIONAL THOUGHTS FROM SRI PVP:  
+
+teLLiyAr denotes those with extremely pure minds. They are the nitya sUri-s who serve Him in SrI vaikuNTham without having to be separated from Him and without having to do 'kUDal” like kOdai, because they are not suffering from separation from Him like her. vaLLal means donor; feeling sorry for the nitya-samsAri-s in the bhUlokam, He came to tirumAl irum SOlai and gave Himself fully to be enjoyed by bhaktas, in spite of having to give up being served through the nitya-kai’nkaryam by the nitya-suri-s in SrI vaikuNTham. Hence He is vaLLal.
+
+SrI PVP interprets kOdai's choice of the word “mANALan” thus: Don't think of me (periyAzhvAr's daughter) like the gopi-s you went after in yamunA tIram in the dark and during night times; You have to marry me in a regular fashion and become my husband (maNALan).
+
+kai tozhum: muktAnAm lakshaNam hyetat yac-chveta dvIpa vAsinAm nityA’njalipuTA hRshTA nama ityeva vAdina: (mahAbhA. SANti. 344.45) “Just like the residents of the Sveta dvIpam, the mukta-s will always be doing a’njali to emperumAn; they are always happy about that; they will always be saying ‘nama:’; they are used to doing worship all the time”.
+
+vaLLal mAlirum SOlai maNALanAr: Even though He is shining with effulgence in parama padam among countless nita sUris there in His nitya vibhUti, He did not think much of that anubhavam; feeling sad for the people who have lost that kai’nkaryam, He appears pale like One who is starving, and comes to tirumALirum SOlai to give that anubhavam to us. He is assuming the form of a bridegroom and waiting there for us cetana-s to go and embrace Him as His nAyaki-s. Why does He have to leave all His anubhavams in paramapadam and come here? A very wealthy person who has abundant riches may feel worried and sad even if he loses one rupee; just like that, emperumAn has countless cetanas whose company He is enjoying in paramapadam; but He feels sad about having lost the cetanas here, and comes in search of them. Mahopanishad says “sa ekAkI na rameta (that nArAyaNan, who was alone during praLaya kAlam, did not enjoy that state of being alone). [[P102]] kOdai is not asking for just the bhAgyam to do kai’nkaryam to Him along with other bhakta-s; she is asking for the bhAgyam to do ekAnta kai’nkaryam to Him in the privacy of His chambers; she wants to be His ultimate servant.
+
+paLLi koLLum iDattu: paLLi koLLum iDam here is tiruvara’ngam. piLLai azhagiya maNavALar araiyar has said that he has heard bhaTTar say: “paLLi koLLumiDam AgiRadu koil”.
+
+aDi koTTiDa: to do pAda sevA for Him. It is not enough if she does kai’nkaryam as His servant when He is awake; she wants to help Him sleep comfortably by massaging His feet. (tiruvAimzhi 9.2.10 “nilamagaL piDikkum mellaDi”).
+
+C. ADDITIONAL THOUGHTS FROM SRI UV:  
+
+teLLiyAr palar: teLLiyAr are those who are of clear knowledge, with no confusion of any kind in their realization of the truth. This includes the nitya-s, the mukta-s, the Rshi-s, the devoted deva-s, etc.
+
+kUDiDu kUDale -Doing kUDal kUDudal is not like the ana’nga devArcanai to pray for union with emperumAn. Thus, this is not the reason for her performing kUDal; this is an expression of her determination that she will unite with Him for sure and for her own happiness.
+
+aDi koTTiDa: To hold both feet with both hands and do pAda kai’nkaryam. This is not indicative of just dAsyam of a servant, but it is the result of the deep devotion and enjoyment of the greatness of Her Lord that ANDAL wants the bhAgyam for this kai’nkaryam. An alternate interpretation is, looking at it from emperumAn’s side, ANDAL’s wish is that He should touch her feet with folded hands, and take her as His bride. mAl irum SOlai maNALanAr, paLLi kOLLum iDattu: The first part refers to mAl irum SOlai perumAL, and the second part is taken as a reference to SrIra’ngam perumAL in His reclining posture on AdiSeshan - the pair as it were in kUDidu kUDal. In the next pASuram, we will see that ANDAL does ma’nagaLASAsanam to the pair - tiruve’nkaTam and tirukkaNNapuram.
+
+D. ADDITIONAL THOUGHTS FROM SRI PBA:  
+
+kOdai's use of words “kUDiDu kUDalE” implies that she should be blessed to do attANic cevakam (kai’nkaryam in perumAL’s maNDapam) in perumAL sannidhi.
+</details>
 </details>
 ## ०२ काट्टिल् वेङ्गडम्
 
@@ -144,6 +186,47 @@ Kūḍiḍu kūḍale:
 हिन्दिन पाशुरदल्लि गोदादेवि तिरुमालिरुञ्जोलै, श्रीरङ्ग-ऎम्ब ऎरडु “तिरुपति” गळन्नु स्मरिसिदळु. इदरल्लि तिरुवॆङ्कटगिरि, कण्णपुरिनगर ऎम्ब इन्नॆरडन्नु नॆनपिगॆ तरुत्ताळॆ. दक्षिण भारतदल्लि नूर ऎण्टु “तिरुपति”गळिवॆ ऎन्दु प्रसिद्धि. भगवन्तन सन्निध्यविरुव ऒन्दॊन्दु पवित्रस्थळवन्नू “तिरुपति” ऎन्नुत्तारॆ. ऒन्दॊन्दू तिरुमप्तियल्लू भगवन्तनु ऒन्दॊन्दु कीर्तियिन्द, हॆसरिनिन्द नित्यवास माडुत्ता, भक्तनिगॆ दर्शन कॊडुत्तानॆ ऎन्दू, आनन्दस्वरूपियाद भगवन्तनु सदा आनन्दवन्ने सूसि भक्तनन्नु आनन्ददल्लि ओलाडिसुत्तानॆ, ऎन्दू आद्दरिन्द, भक्तनु ऎल्ल तिरुपतिगळिगू यात्रॆ नडसि, भगवन्तन दिव्यरूपवन्नु सन्दर्शिसि कृतार्थनागबेकु ऎम्बुदू प्रसिद्धि.
 
 गोदादेविगॆ भगवन्तनल्लि अपारप्रेम. अवने तनगॆ पतियागबेकु ऎम्बुदु अवळ हम्बल. भगवन्तनु नूरॆण्टु तिरुपतिगळल्लि नॆलसिरुवुदु गोदादेवियन्नु परीक्षिसुवुदक्कॆन्दू, अवळल्लि भगवन्तन बगॆगॆ अचल प्रेमविदॆये ऎम्बुदन्नु कण्डुकॊळ्ळुवुदक्कॆन्दू अवळ नम्बिकॆ. अवळादरो स्वतन्त्रविल्लद हॆण्णु कन्यॆ. भगवन्तनु सर्वस्वतन्त्र. आद्दरिन्द, पवित्रनाद वामनवटुविनन्तॆ बन्दु बलिचक्रवर्तियन्नु जयिसिद हागॆये, एनू अरियद वामनरूपियागि बन्दु अवळ कैहिडिदु अवळन्नु तन्नॊडनॆ करॆदुकॊण्डु होगबेकॆन्दु अवळ हम्बल. अवळन्नु तन्दॆय पारतन्त्र्यदिन्द बिडिसि तन्नॊन्दिगॆ सेरिसिकॊळ्ळबेकॆम्बुदु अवळ कडुबयकॆ. अदक्कागि कूडलु देवनल्लि ई प्रार्थनॆ.
+</details>
+
+<details><summary>शठकोपः-कल्याणी (En)</summary>
+
+[[P102]] kATTil vE’nkaTam kaNNapura nagar vATTam inRi magizhndu uRai vAmanan oTTarA vandu en kai paRRit tannoDum kUTTumAgil nI kUDiDu kUDalE
+
+[[P103]] काट्टिल् वेङ्कटम् कण्ण पुरनकर्,  
+वाट्टमिऩ्ऱि मकिऴ्न्तुऱै वामऩऩ्,  
+ओट्ट रावन्तॆऩ् कैप्पऱ्ऱित्, तऩ्ऩॊटुम्  
+कूट्टु माकिल्नी कूटिटु कूटले !  
+A. TRANSLATION FROM SRI SATHAKOPAN'S TAMIZH TREATISE:  
+
+In the next pASuram, ANDAL prays to 1) vE’nkaTa nAthan of tiruvE’nkaTa giri (tirupati) which is praised as “tozhuvAr vinaic-cuDarai nanduvikkum vE’nkaTam” by poigai AzhvAr and 2) SrI SourirAjap perumAL, who is referred to as “kanni nan mAmadiL puDai SUzh kaNapurattu en karumaNiyE” by SrI kulaSekhara AzhvAr: Oh, kUDal! If it is true that my Lord, who came as vAmanan and is living without any blemishes in the forest area of tiruvE’nkatam and the civilized city area of kaNNapuram, will come running to me and hold my hand to marry me, please make sure that you give me a good omen.
+
+B. ADDITIONAL THOUGHTS FROM SRI PVP:  
+
+The reference to kADu and nagar in the same line suggests that bhagavAn adopts every possible means to be accessible to us - He is in the forests and He is in the cities. vATTam inRi magizhndu uRai vAmanan - bhagavAn took His arcA forms in divya kshetra-s such as tiruvE’nkaTam and tirukkaNNapuram without any hesitation and resides happily amongst us instead of enjoying His SrIvaikuNTha vAsam amongst nitya-sUri-s, just for our benefit.
+
+kATTil vE’nkatam: vE’nkaTam that is in a forest or kATTu il - home in a forest; His living in tiruve’nkaTam is likened to His being with Rshi-s in danDakAraNyam in rAmAvatAram, or in bRndAvanam in kRshNAvataram.
+
+kaNNapura nagar: SrI SourirAjan being in tirukkaNNapuram is likened to His being in ayOddhi in rAma incarnation, or in tiru AyppADi in kRshNa incarnation. “kAnamum vAnaramum vEDumuDai vE’nkaTam “ (nAnmugan tiruvantAdi 47) - emperumAn who is enjoyed by nitya sUri-s in parama padam, is standing in tirumalai so that all the lowly creatures of this world can enjoy His darSanam. And He does that “vATTaminRi” - without feeling the slightest remorse, and “magizhndu” - with happiness. And He is “uRai” - He is doing nityavAsam in tiruve’nkaTam, unlike in His vibhava incarnations, saying ‘ I will not leave till the bondage of samsAram is rooted out from the minds of My devotees’.
+
+vAmanan OTTarA vandu: In His vAmana incarnation, bhagavAn came to this world to beg for three feet of land (maN in tamizh), that belonged to Him to start with, any way. [[P104]] Should He not be coming running to get her, who is His property after all, if He could come running for collecting some maN earlier? (Earlier He came for maN; now she wants Him to come for peN). SrI PVP’s words are: “oraDi maNNukku padaRum avan ivaLaip peRumpOdaikku ARi irAnirE; Asurap prakRti Ana mahAbali munnE kazha’nju maNNukkup padaRi naDakkum avan, ivaL oru talaiyAnAl ARi irAniRE” (kazha’nju maN - a small amount of earth).
+
+en kai - “na pramANIkRta: pANi: bAlye bAlena pIDita: । (rAmA. yuddha. 119.16) - sItai  
+
+says ‘You are not thinking today about My hand that You grabbed tightly when I was of young age’. kOdai wants emperumAn to grab her hand also in the same way. “am kaNNan uNDa en AruyirkkOdidu” (tiruvAimozhi 9.6.6) - He should grab in such a way that no one else can come in between.
+
+en kaip paRRit tannoDum kUTTumAgil - He should grab me with such force that when I become weak and loosen out, He should embrace me with His body.
+
+C. ADDITIONAL THOUGHTS FROM SRI UV:  
+
+As cakravarti tirumagan, He was in daNDakAraNyam and ayoddhi; as kaNNan, He was in bRndAvanam and gOkulam. He does not like to be purely in nityavibhUti, nor purely in prakRti maNDalam. Now He does not want to be only in forest (ve’nkaTam), nor only in the city (tirukkaNNapuram); instead He happily resides in both places. After becoming happy that He got the earth that He begged for from mahAbali, should He not be standing in His rejoicing mode as trivikraman in tirupati? Instead, why is He standing as vAmanan in tirupati? ANDAL feels: “The reason is that He has not yet attained Me, bhU devi. He is sad that He has not gotten me yet. How can I go to the forests and big cities? He has to come to me and get me instead. Instead of walking slowly, step-by-step, as He did when He went to mahAbali, He has to come running to me. He should have the speed that He had when He ran to save gajEndran and rukmiNi; He has to come running and snatch my hand and embrace me with His tirumArbu”.
+
+uRai vAmanan oTTarA vandu -He went to request maN or land from mahAbali; it is said that when one goes to beg, the body becomes lighter than the blowing wind. Why can’t He come running to ask for bhUmip pirATTi – ANDAL, from periyAzhvAr, with the speed of the wind? When He went to mahAbali to ask for land earlier, there was some uncertainty about the outcome. In my case, there is not the slightest doubt about the outcome. He can come without any hesitation.
+
+It is godA’s desire that vAmanan must come and get her in His brahmacaryam itself.
+
+D. ADDITIONAL THOUGHTS FROM SRI PBA:  
+
+ANDAL feels that bhagavAn has come down seeking her, but is waiting in divya-kshetras like tiruppati and tirukkaNNapuram because He is not sure whether she will accept Him; [[P105]] so she is praying that He should understand her mind and come running to her as fast as He can and embrace her and be united with Her.
 </details>
 </details>
 ## ०३ पूमहन् पुहऴ्
@@ -219,6 +302,35 @@ Kūḍiḍu kūḍale:
 
 देवकिय कान्तिपूर्णवाद मुखदिन्दले अवळ जीवन ऎष्टु परिशुद्ध, ऎष्टु चॊक्क ऎम्बुदु गॊत्तागुत्तदॆ. वसुदेवनु सद्गुणगळिगॆ आकर. ई हिरिमॆय कारणदिन्दले भगवन्त अवर मगनागि अवतरिसिद्दु.
 </details>
+
+<details><summary>शठकोपः-कल्याणी (En)</summary>
+
+[[P105]] poo-magan pugazh vAnavar pORRudaRku Am magan aNi vAL nudal dEvaki mAmagan migu SIr vasudEvar tam kOmagan varil kUDiDu kUDalE
+
+पूम कऩ्पुकऴ् वाऩवर् पोऱ्ऱुतऱ्  
+काम कऩ्,अणि वाणुतल् तेवकि  
+माम कऩ्,मिकु चीर्वचु तेवर्तम्,  
+कोम कऩ्वरिऱ् कूटिटु कूटले !  
+A. TRANSLATION FROM SRI SATHAKOPAN'S TAMIZH TREATISE:  
+
+In pASurams 3 to 8, kOdai extols kaNNan's bAla krIDai-s and prays to kUDal to give her a good omen if kaNNan will come to take her.
+
+If kaNNapirAn, who is born to devaki with a bright and beautiful forehead, and to vasudevar who was an embodiment of all good virtues - if that kaNNa pirAn who is praised by brahmA and the nityasUri-s, is going to come and get me, show me a good omen, oh kUDal!
+
+B. ADDITIONAL THOUGHTS FROM SRI PVP:  
+
+poo magan, pugazh vAnavar pORRudaRku Am - poo magan is a reference to brahmA, and an indirect reference to the leelA vibhUti. pugazh vAnavar refers to the nitya sUri-s, a reference to the praiseworthy nitya-sUri-s, who themselves praise and worship Him as their Lord, and thus an indirect reference to His nitya vibhUti. Thus, He is One Who is worshipped by those in His leelA vibhUti as well as by those who are in His nitya vibhUti. This is comparable to a boatman rowing his boat in the middle of the river, and being called for help by the people on both banks of the river. BhagavAn is sought by those in both the vibhUti-s, as the taittirIya samhitA describes - “nAveva yAntamubhaye havante” (1.6.12.3). devaki mA-magan, vasudevar tam ko-magan: Because of the pride with which devaki has brought Him up, He looks more like her brother than like her son. When it comes to vasudeva, He is both a king of vasudeva and the son of vasudeva (kO = king, and magan = son). For instance, on the day He was born, He was giving instructions to vasudevar to take Him from the prison, deposit Him in nandagopa’s house, take the mAyA from that place and [[P106]] put her in His place inside the prison, etc. In this sense, He is unlike Lord rAma who was a very obedient son to His father.
+
+“varil” - refers to the majestic walk of kaNNan reflecting His lineage from devaki and vasudeva.
+
+C. ADDITIONAL THOUGHTS FROM SRI UV:  
+
+pugazh vAnavar pORRudaRku Am - The nitya-sUri-s who are themselves praiseworthy, are praising Him - He is the Supreme Deity above all deities. aNi vAL nudal devaki - devaki with the beautiful and lustrous countenance - all the devas came to offer their prayer when devaki was bearing kaNNan in her womb. When she knew that emperumAn was in her womb, her forehead and face became radiant.
+
+D. ADDITIONAL THOUGHTS FROM SRI PBA:  
+
+BhagavAn came down from SrI vaikuNTham where the nitya-sUri-s are doing eternal kai’nkaryam to Him, in response to the request of the deva-s for Him to take incarnations in this world to remove their sorrows. ANDAL is hoping that He will now come one step further, to where she is in order to remove her sorrow.
+</details>
 </details>
 ## ०४ आय् च्चि
 
@@ -291,6 +403,31 @@ Kūḍiḍu kūḍale:
 
 “अन्थ कलानिपुणनॊडनॆ धीर, शूर, साहसवन्तनॊडनॆ नन्नन्नु कूडिसु”ऎन्दु बेडुत्ताळॆ, गोदादेवि.
 </details>
+
+<details><summary>शठकोपः-कल्याणी (En)</summary>
+
+[[P106]] AyccimArgaLum Ayarum a’njiDap pUtta nIL kaDambu ERip pugap pAindu vAitta kALiyan mEl naDam ADiya kUttanAr varil kUDiDu kUDalE
+
+आय्च्चि मार्कळु मायरु मञ्चिट,  
+पूत्त नीळ्कटम् पेऱिप् पुकप्पाय्न्तु,  
+वाय्त्त काळियऩ् मेल्नट माटिय,  
+कूत्त ऩार्वरिऱ् कूटिटु कूटले !  
+A. TRANSLATION FROM SRI SATHAKOPAN'S TAMIZH TREATISE:  
+
+Next, kOdai remembers kaNNan's nartanam on the venomous hoods of the serpent kALIyan: Once upon a time, even though all the AyarpADi people were scared, kaNNan [[P107]] jumped onto to the hoods of kALiyan from the kaDamba tree branches and danced as if He was practicing His dance. If that kaNNan is going to bless me by uniting me with Him, show me a good omen!
+
+B. ADDITIONAL THOUGHTS FROM SRI PVP:  
+
+pUtta nIL kaDambu: The kaDamba tree had been charred by the venomous breath of kALiyan, but started flowering the moment kaNNan's feet touched it. Given that the touch of His feet could relieve ahalyA of her curse and convert her from her stone form to her real form, it is no surprise that the contact with His feet could restore the dead kaDamba tree. The veda declares: vishNoH pade parame madhva utsaH (Rg ashTaka 2.2.24) - Divine nectar (that rejuvenates everything and gives eternal life) flows profusely from the Feet of Lord vishNu. No wonder the dead kaDamba tree came back to life at the very touch of kaNNan’s Feet.
+
+vAitta kALiyan: kALiyan was blessed because he got the bhAgyam of having kaNNan's feet touch his head. godA wishes that she should also be blessed with His touch. kALiyan did not wish for kaNNan’s Feet to touch him, but he got it; ANDAL longs for His touch, and is unable to get it.
+
+kUttanAr varil: kOdai wishes that kaNNan should come to her straight after His dance on kAlIyan's hoods, with the associated exhaustion, and embrace her (so that she has a chance to comfort Him?)
+
+C. ADDITIONAL THOUGHTS FROM SRI UV:  
+
+pUtta: The dead kaDamba tree coming back to life and flowering instantly, is comparable to the incident in SrImad rAmAyaNam, described by vAlmIki: When rAma left ayodhyA, the trees and shrubs there became lifeless, whereas the trees and shrubs in the places to which He went, started becoming very much alive with lots of flowers and leaves etc. - api vRkshAH parimlAnAH; pushpitAgrANi madhyAni jagAma vadatAm varaH.
+</details>
 </details>
 
 ## ०५ मादमाळिहैशूऴ् मदुरैप्पतिनाडि
@@ -359,6 +496,31 @@ Kūḍiḍu kūḍale:
 धनुर्यादक्कॆ बरबेकॆम्ब कंसन आह्वानद मेलॆ श्रीकृष्णनू बलरामनू मधुरॆगॆ बरुत्तारॆ. दारियल्लि कंसनिन्द प्रेरित्अराद अडचणॆगळु हलवारु. यावुदादरॊन्दरिन्द कृष्णनन्नु कॊल्लिसबेकॆम्बुदे उद्देश. अन्थवुगळल्लि कुवलयापीडवॆम्ब मद्दानॆयॊन्दु. अदर हणॆगॆ चिन्नदपट्टिय बिरुदु बेरॆ. अदन्नु जयिसुवुदु असाध्यवाद मातु. कृष्णनु अदन्नु लीलाजालवागि सदॆबडिदनु.
 
 आ समयदल्लि गोदादेवि तानु मधुरानगरियल्ले वासवागिद्दन्तॆयू कृष्णनु अवन साहसगळन्नॆल्ला मुगिसिकॊण्डु मधुरानगरियल्लि तन्न अपारवाद प्रेमवन्नरितवनागि तन्नन्नु हुडुकुत्ता तानिरुव बीदियल्लि बरुत्तानॆन्दू भाविसिकॊळ्ळुत्ताळॆ.\(गोदादेवि इरुवुदु दक्षिनभारतद श्रीविल्लिपुत्तूरिनल्लि\) हागॆ कृष्णनु तानिरुव\(गोदादेवि इरुव\) बीदिगॆ बन्दाग, अवनन्नु तम्मॊडनॆ कलॆतुकॊळ्ळुवन्तॆ कूडिसॆन्दु कूडलु दैववन्नु गोदादेविगॆ बेडिकॊळ्ळुत्ताळॆ.
+</details>
+
+<details><summary>शठकोपः-कल्याणी (En)</summary>
+
+[[P107]] mADa mALigai Suzh mathuraip pati nADi nam teruvin naDuvE vandiTTu ODai mA mada yAnai udaittavan kUDumAgil nI kUDiDu kUDalE
+
+माट माळिकै चूऴ्मतु रैप्पति  
+नाटि, नन्तॆरु विऩ्नटु वेवन्तिट्टु,  
+[[P108]] ओटै मामत याऩै युतैत्तवऩ्,  
+कूटु माकिल्नी कूटिटु कूटले !  
+A. TRANSLATION FROM SRI SATHAKOPAN'S TAMIZH TREATISE:  
+
+In this pASuram, ANDAL recalls how her kaNNapirAn walked in the streets of vaDamathurA, kamsan's capital city, adorned with lofty palaces, and how He killed the mad elephant, kuvalayApIDam, by kicking him with His legs and plucking his tusks. She prays to kUDal to give a good omen if that kaNNan will come to her to take her.
+
+B. ADDITIONAL THOUGHTS FROM SRI PVP:  
+
+mADa mALIgai SUzh maduraip pati: kamsan has decorated the whole of mathurA with festive decorations with the intent of killing kaNNan. However, ANDAL, with her extreme love to kaNNan, imagines that all this decoration is for welcoming her kaNNan to mathurA. nADi: “seeking her or searching for her”. kaNNan is invited by kamsan to come to the vil vizhA (bow festival organized by kamsan), with the evil intent of killing kaNNan once He arrives. But kOdai imagines that her house is in vaDamathurA, and that kaNNan is coming just to see her. While it might have been enough to just say “mathuraip pati nam teruvin naDuvE vandiTTu”, she adds “nADi”. She fantasizes that kaNNan should not directly enter her house; He needs to ask everyone “Where is nAcciyAr's palace? Where is kOdai's house?” and then find her. She remembers kaNNan blessing the mAlAkArar by wearing the garland presented to Him. The mAlAkArar's house was not in a main street but on a small side lane, and He had to look for the mAlAkArar's house and find it. She herself is a mAlAkArar's daughter (referring to periyAzhvAr who did flower kai’nkaryam (“Senbagap pU cUTTa vArAi”, “malligaippU cUTTa vArAi”,” pAdirippU cUTTa vArAi” - pUccUTTal). By this reasoning, she wants Him to seek her house also and come to her.
+
+C. ADDITIONAL THOUGHTS FROM SRI UV:  
+
+mADa mAligai: mADam means tall building. mALigai essentially refers to the same structure - those of kings etc. Perhaps because this is kUDal tirumozhi, ANDAL is pairing everything.
+
+nam teruvil: the term ‘nam’ can be interpreted to give several meanings - 1. street in SrIvilliputtUr; kaNNan must come looking for her in SrIvilliputtUr; 2. street in vaDa mathurA. Just as she thought of tiruvAippADi as her village, she can think of vaDa mathurA as hers too.
+
+3. Being bhUmi pirATTi, she could think of satyabhAmA’s house as her own as well. 4. Because of the extreme love that trivakrai and mAlAkArar had for kaNNan, she can consider their streets as her street also.
 </details>
 </details>
 ## ०६ अऱ्ऱवन् मरुदमुऱियनडै
@@ -434,6 +596,45 @@ Kūḍiḍu kūḍale:
 
 मुरिदु हाकिद, कडॆगॆ मधुराधीशनॆनिसिकॊण्ड भगवन्तने तनगॆ अनुरूपनाद पतियॆन्दू अवनॊन्दिगॆ तन्नन्नु कूडिसॆन्दु कूडलु दैववन्नु बेडिकॊळ्ळुत्ताळॆ.
 </details>
+
+<details><summary>शठकोपः-कल्याणी (En)</summary>
+
+[[P109]] aRRavan marudam muRiya naDai kaRRavan ka’njanai va’njanaiyil ceRRavan tigazhum maduraippaTik koRRavan varil kUDiDu kUDalE
+
+अऱ्ऱ वऩ्मरु तम्मुऱि यनटै  
+कऱ्ऱ वऩ्,कञ् चऩैवञ् चऩैयिल्  
+चॆऱ्ऱ वऩ्, तिक ऴुम्मतु रैप्पति,  
+कॊऱ्ऱवऩ् वरिऱ् कूटिटु कूटले !  
+A. TRANSLATION FROM SRI SATHAKOPAN'S TAMIZH TREATISE:  
+
+In this pASuram, ANDAL recalls the leelA of kaNNan when He was a young baby (“taLLit taLar naDai iTTu iLam piLLaiyAi”) and pulled the mortar with Him and went through two maruDam trees and felled them. Later when He grew up to be a young boy, He killed kamsan - tarikkilAnAgit tAn tI’ngu ninainda, karuttaip pizhaippittu ka’njan vayiRRil neruppenna ninRa neDumAl, as kOdai refers to the incident (tiruppAvai). She prays to kUDal to give her a good omen if that kaNNan will come and get her.
+
+B. ADDITIONAL THOUGHTS FROM SRI PVP:  
+
+aRRavan: “One Who is unequivocally declared to be…”. ANDAL considers it unquestionable that He is for her and no one else – ERkkanavE enakku enRu aRRut tIrndavanAi - ERkkanavE “ANDALukkAnavan ivan” ennum paDi aRRut tIrndavan.. The support given is “paritrANAya sAdhUnAm” - He Who takes incarnations for the protection of the good - and since ANDAL is a ‘sAdhu’, He is born for her protection. marudam muRiya naDai kaRRavan: He Who learned to walk while felling the two rAksahsa-s in the form of the marudam trees - “yamaLArjunayor madhye jagAma kamalekshaNa: (vishNu purANam 5.6.16).
+
+ka’njanai va’njanaiyil SeRRavan - Unlike Lord rAma who resorted to dhArmic methods when killing His enemies, kaNNan resorted to deceitful methods to get rid of kamsan, as if He wanted to get rid of deceit itself with kamsan.
+
+tigazhum maduraip patik-koRRavan: He Who is the King of mathurA with the tall and beautiful structures. How come ANDAL declares kaNNan to be the King of mathurA, when kaNNan Himself did coronation to ugrasena as the King of mathurA after killing kamsan? There was a curse from yayAti that the yAdava-s will not rule the kingdom of mathurA. But since it was because of her kaNNan that ugrasenan came to be king, kOdai wants to think of kaNNan alone as the king of mathura.
+
+[[P110]] C. ADDITIONAL THOUGHTS FROM SRI UV:  
+
+aRRavan - One Who is unequivocally declared. He is declared (through “vinASAya ca dushkRtAm”) to be One Who is born for the destruction of the wicked and the evil. There was aSarIri vAkku - though less well known than the one for kamsan’s destruction, that predicted SiSupAlan’s death. dvArapAlaka-s came down as hiraNyAkshan-hiraNyakaSipu, rAvaNa-kumbhakarNan and again as SiSupAlan-dantavaktran. SiSupAlan was born with four hands and three eyes and AkASavANi said at the time of his birth that his extra hands and eye will disappear when the person who is destined to be his destroyer touches him. One time kaNNan touched baby SiSupAlan and the extra parts disappeared; so, He is aRRavan - aRRut tIrndavan - destined - for killing SiSupAlan.
+
+va’njanaiyil - through deceit. One can look at this word as va’njanai-il - The abode of deceit - va’njanai-il ka’njanaic ceRRavan - He Who destroyed kamsan who was the abode of deceit.
+
+D. ADDITIONAL THOUGHTS FROM SRI PBA:  
+
+Sri PBA gives a possible alternate reading of the pASuram. aRRa val marudam muRiya - (Instead of ‘aRRavan marudam muRiya…:) One who made sure that the maruda trees that had taken shape only for the purpose of killing Him were destroyed. However, he also indicates that he does not support this alternate interpretation, since pUrvAcArya-s' vyAkhyAnam never mentions this as a possible interpretation.
+
+E. ADDITIONAL THOUGHTS FROM SRI TSR:  
+
+aRRavan - bhagavAn who has unequivocally dedicated Himself for His devotees - “un aDiyArkku en Seyvan enRE irutti nI”.
+
+marudam muRiya naDai kaRRavan - tiruma’ngai AzhvAr also refers to this incident - “iNai marudiRRu vIzha naDai kaRRa teRRal”.
+
+maduraip-patik-koRRavan - ANDAL again refers to kaNNan as “maduraiyAr mannan” in vAranamAyiram.
+</details>
 </details>
 ## ०७ अन्ऱिन्नादन शॆय्
 
@@ -503,6 +704,35 @@ Kūḍiḍu kūḍale:
 <details><summary>गरणि-विस्तारः - DP_५४० - ०७</summary>
 
 रुक्मिणियन्नु शिशुपालनिगॆ कॊट्टु मदुवॆमाडबेकॆन्दु सिद्धतॆगळॆल्ल नडॆदिद्दाग,अवुगळ नडुवॆ रुक्मिणिय प्रार्थनॆयन्तॆ अवळन्नु तन्न शौर्यबलदिन्द करॆतन्दु कृष्णनु मदुवॆयादनु. कृष्णन मेलण शिशुपालन वैरवु चिक्कन्दिनिन्द बॆळॆदु बन्दद्दु रुक्मिणियन्नु अवनिन्द तप्पिसिद्दरिन्द अवनिगॆ विपरीतवायितु. कॆट्ट कॆलसगळन्नु माडुवुदरल्ले अवनु निपुणनॆनिसिद्दवनु अवनु. हागॆये बक,वृषभ, कंसरू. दुष्टनिग्रहवे भगवन्तन आद्य कर्तव्यवाद्दरिन्द अवरन्नॆल्ल कृष्णनु निर्मूलगॊळिसिदनु. आ समर्थ स्वामियु बरुवुदादरॆ, अवनॊन्दिगॆ नन्नन्नु कूडिसु ऎन्दु कूडलु दैववन्नु गोदादेवि बेडिकॊळ्ळुत्ताळॆ.
+</details>
+
+<details><summary>शठकोपः-कल्याणी (En)</summary>
+
+[[P110]] anRu innAdana sei SiSupAlanum ninRa nIL marudum erudum puLLum venRi vEl viRal ka’njanum vIzha mun konRavan varil kUDiDu kUDalE
+
+[[P111]] अऩ्ऱिऩ् ऩातऩ चॆय्चिचु पालऩुम्,  
+निऩ्ऱ नीळ्मरु तुम्ऎरु तुम्पुळ्ळुम्,  
+वॆऩ्ऱि वेल्विऱऱ् कञ्चऩुम् वीऴ, मुऩ्  
+कॊऩ्ऱ वऩ्वरिऱ् कूटिटु कूटले !  
+A. TRANSLATION FROM SRI SATHAKOPAN'S TAMIZH TREATISE:  
+
+In the seventh pASuram, kOdai continues to praise the valorous deeds of kaNNan: He destroyed SiSupAlan, who had committed untold atrocities in his life. He felled the twin marudam trees that were in His way. He conquered the seven bullocks that stood in the way of marrying nappinai, and also bakAsuran who came in the form of a crane to devour young kRshNa. He destroyed the all-powerful kamsan in front of everyone. kOdai appeals to kUDal to give a good omen if it be true that kaNNan will be united with her.
+
+B. ADDITIONAL THOUGHTS FROM SRI PVP:  
+
+anRu innAdana sei SiSUpAlanum: The reference here is that SiSupAlan did everything that was unpleasant to cause obstructions to rukmiNi’s svayamvaram. Just as bhagavAn removed all those obstructions, ANDAL is now praying that all obstructions to her kUDal omen should be removed, and she should get a good omen.
+
+ANDAL continues to describe the leelA-s of kRshNa in the next two pASurams. In the current pASuram she names some of the worst enemies whom He had overcome. In the next pASuram, she describes some of His qualities of dayA to His devotees.
+
+C. ADDITIONAL THOUGHTS FROM SRI UV:  
+
+ANDAL lists the destruction of kamsan and SiSupAlan in same breath as the destruction of the marudam trees, the destruction of bakAsura in the form of a crane, and that of the seven bulls by kaNNan. This is to show that killing SiSupAlan and kamsan were as easy for Him as getting rid of the trees, birds and animals.
+
+ninRa nIL marudu - The tall marudam trees that were standing at one place without the ability to move.
+
+D. ADDITIONAL THOUGHTS FROM SRI PBA:  
+
+anRu innAdana Sei SiSupAlan: SiSupAlan’s acts, words, and deeds were so distasteful that they have been described as “pala nAzham Sollip pazhitta SiSupAlan”, “kEtpAr Sevi SuDu kIzhmai vaSavugaLE vaiyum, SETpAl pazham pagaivan SiSupAlan”, etc.
 </details>
 </details>
 
@@ -574,6 +804,39 @@ Kūḍiḍu kūḍale:
 <details><summary>गरणि-विस्तारः - DP_५४१ - ०८</summary>
 
 भगवन्तन विषयदल्लि अमितासक्तियन्नु अपारवाद प्रेमवन्नू उळ्ळवरु दृढभक्तरु. अवर मनदल्लिये नॆलॆगॊण्डिरुववनु भगवन्त. गोदादेवि इदक्कॆ हॊरतल्ल. अवळ अन्तरङ्गदल्लि नॆलॆसिरुव आराध्यदैववे भगवन्त-अवळ पतियागबेकॆम्ब अवळ आशॆय मूर्ति. भक्तर अन्तरङ्गदल्ले इरुववनु भगवन्त. भगवन्तन इन्नॆरडु गुणगळन्नु इल्लि सूचिसलागिदॆ. यारु अवन रक्षणॆगॆ ऒळपडुत्तारो अवर ऎल्ल बगॆय हॊणॆयू अवनदे. द्वारकावतिये अवन रक्षणगॆ बन्तु. अदक्कॆ निजवागियू भगवन्त “कावलन्”आद. इदु भगवन्तन संरक्षकत्व. करुगळ नडुवॆ काडिनल्लि अवुगळन्नु मेयिसुव नॆपदिन्द अवनु तिरुगाडुत्तिद्दरू, करुगळिगू गोवळ बालकरिगू ऒदगुव आकस्मक कष्टगळन्नु निवारिसुत्ता, आटवाडुत्ता काल कळॆयुत्तिद्दवनु भगवन्त. इदु भगवन्तन सौलभ्य गुण.
+</details>
+
+<details><summary>शठकोपः-कल्याणी (En)</summary>
+
+[[P112]] Aaval anbu uDaiyAr tam manattu anRi mEvalan virai SUzh tuvarApatik kAvalan kanRu mEyttu viLaiyADum kOvalan varil kUDiDu kUDalE.
+
+आवलऩ्पुटै यार्तम् मऩत्तऩ्ऱि  
+मेव लऩ्, विरै चूऴ्तुव रापतिक्  
+काव लऩ्, कऩ्ऱु मेय्त्तु विळैयाटुम्,  
+कोव लऩ्वरिऱ् कूटिटु कूटले !  
+A. TRANSLATION FROM SRI SATHAKOPAN'S TAMIZH TREATISE:  
+
+In this pASuram, ANDAL recalls Lord kRshNa's love towards His devotees. kaNNan resides in the hearts of people who long to reach Him and who love Him intensely, and He does not belong anywhere else. He is the Lord of dvAraka, which is surrounded by fragrant gardens. He is the perumAn who appeared in Ayarkulam with great delight and played with the cows and calves. She prays to kUDal to give her a good omen if that kaNNan will come and get her.
+
+B. ADDITIONAL THOUGHTS FROM SRI PVP:  
+
+Aval : The intense desire to reach Him. These are the people who, like ANDAL, refuse to wait till He chooses to come and get them, but who, driven by their extreme impatience to wait (tvarai), still undertake activities such as doing nOnbu, worshiping kAman, drawing ciRRil, pani neerADal (taking bath in the running waters very early in the morning), doing kuDal etc.
+
+anbu: Intense affection towards Him, to the point of worrying about the Supreme paramAtman’s well being - such as periyAzhvAr singing “pallANDu”, and also praying to the pa’ncAyudha-s etc. not to lose their guard (even though they never sleep), and keep their eyes open to take care of bhagavAn (“uRagal, uRagal, uRagal” - periyAzhvAr tirumozhi 5-2-9). virai SUzh tuvarApati: kRshNa brought the exquisite, out-of-the-world, wonderfulsmelling pArijAtam from deva lokam for satyabhAmA, thereby enhancing the smell that dvArakA already had. “maTTERu kaRpakattai mAdarkkAi vaN tuvarai naTTAn” - periya tirumozhi (6-8-7).
+
+kanRu mEittu viLaiyADum kOvalan: balarAman and kaNNan, who are the Sustainers of the whole world, have become cowherds - because of their sauSIlyam “sarvasya jagata: pAlau vatsapAlo babhUvatu: “ (VishNu purANam 5.6.35). They enjoy protecting the cows that are [[P113]] incapable of protecting themselves, even more than protecting the human beings who can look after their own activities.
+
+kAvalan - kOvalan: Instead of being the King of mathurA, He decided to come to AyarpADi and be a cowherd, grazing the cows in the meadows.
+
+C. ADDITIONAL THOUGHTS FROM SRI UV:  
+
+tuvarApati - Just as kaNNan was fond of AyarpADi folks during his childhood years, He was fond of the folks of dvArakai during His years of youth. The reason was that the people of dvArakA were very attached to Him and were praying for His welfare. Aval: SrI PVP interpreted the term as the tvarai, or the extreme impatience to attain Him, leading to activities such as the anya devatA worship etc. In other words, it is the actions of those who are interested in some personal benefit to them. Sri UV explains the term as the extreme desire to do kai’nkaryam to Him, to attain Him, to be so concerned about His welfare as to sing pallANDu to Him, etc.
+
+anbu: SrI PVP interpreted this term as the extreme concern about His well-being, leading to actions such as singing pallANDu to Him. In other words, it leads to actions such as those of periyAzhvAr, who had no interest in anything except His welfare. SrI UV interprets the term as the deep and intense devotion and love to Him as a result of the Aval to do kai’nkaryam to Him.
+
+D.ADDITIONAL THOUGHTS FROM SRI PBA:  
+
+kAvalan - kOvalan: kAvalan refers to His parattvam and kOvalan refers to His soulabhyam.
 </details>
 </details>
 
@@ -649,6 +912,57 @@ Kūḍiḍu kūḍale:
 
 कन्यॆयादवळन्नु मदुवॆ माडिकॊळ्ळुवुदक्कॆ बरुववनु परिशुद्धवाद ब्रह्मचारि जीवनवन्नु नडसि, गुरुकुलवास माडि ज्ञान, गुणसम्पन्नन्नागि, गृहस्थाश्रमवन्नु स्वीकरिसबेडवे? भगवन्तनु सुन्दरनाद ऎळॆय वयस्सिन ब्रह्मचारियागि बन्दु तन्न कैहिडियबेकॆन्दु गोदादेविगॆ आशॆ. अदन्नु इल्लि व्यक्तपडिसिद्दारॆ.
 </details>
+
+<details><summary>शठकोपः-कल्याणी (En)</summary>
+
+[[P113]] koNDa kOlak kuRaL uruvAic cenRu paNDu mAvali tan peru vELviyil aNDamum nilanum aDi onRinAl koNDavan varil kUDiDu kUDalE
+
+कॊण्ट कोलक् कुऱळुरु वाय्च्चॆऩ्ऱु,  
+पण्टु मावलि तऩ्पॆरु वेळ्वियिऩाल्,  
+अण्ट मुम्निल ऩुमटियॊऩ्ऱिऩाल्,  
+कॊण्ट वऩ्वरिऱ् कूटिटु कूटले !  
+[[P114]] A. TRANSLATION FROM SRI SATHAKOPAN'S TAMIZH TREATISE:  
+
+In this pASuram, ANDAL recalls the vAmanAvatAra incident. BhagavAn came as vAmana in the form of a brahmacAri; He wore the sacred thread, deerskin, pavitram and taNDu (stick) when He came to the great yAga bhUmi of mahAbali. He got three feet of land “aDi onRinAl koNDavan”
+
+[[P115]] as a charity from mahAbali, and measured with His one foot the higher worlds and with another the lands below. ANDAL appeals to kUDal to give a good omen to her signifying that this trivikraman will be united with her.
+
+B. ADDITIONAL THOUGHTS FROM SRI PVP:  
+
+aDi onRinAl: “ovvOr aDiyAlE” - in other words, one foot for upper worlds and one for lower worlds.
+
+koNDa kOlak kuRaL uruvAi: With His short and brilliantly shining form, with the sacred thread bearing the deerskin, His kamaNDalam, etc., He looked more beautiful than in His form in SrI vaikuNTham, decorated with all His ornaments, weapons etc. In fact, this is how kOdai must have felt, and this is why she is singing about vAmana here. In vAmana incarnation bhagavAn asked for, and got three feet of land. This is referred to in “trINi padA vicakrame” - yajurveda 2-4-51 (He pervaded all the worlds with three measures of His feet) and periyAzhvAr's prabandham - “mUnRaDi nimirttu” (periyAzhvAr tirumozhi 4-7-10). However, ANDAL is referring to only two, not three measures - aNDamum nilanum. This raises the interesting question as to why ANDAL talks of only two dimensions.
+
+SrI PVP refers us to na’njIyar asking SrI BhaTTar this question. SrI BhaTTar quotes the yajurveda (2.8.16) in this context:
+
+“paro mAtrayA tanuvA vRdhAna ।  
+na te mahitvamanvaSnuvanti ।  
+ubhe te vidma rajasI pRthivyA: ।  
+vishNo deva tvam paramsya vitse ।”  
+
+(Oh great Vishnu! You took a big form; but nobody was able to understand your greatness. We all know the two feet with which you measured the upper worlds and the lower worlds including the earth. But You alone know what You measured as the third dimension”).
+
+This is explicitly declared in the Rg veda:
+
+dve idasya kramaNe svardRSo’bhikhyAya martyo bhuRaNyati ।  
+tRtIyamasya nakirA dadharshati vayaScana patayantaH patatriNaH ॥  
+
+(Rg ashTakam 2.2.24 - 154.11)
+
+“Men know well about the two feet of land that Lord vishNu measured, and they sing the Glory of the Lord based on that knowledge. No one is ever capable of understanding the third Foot of land that He measured. Neither the wind that blows everywhere, nor the birds that fly everywhere, will ever know that)”.
+
+So what could it be that He measured as the third Foot of land? One possible [[P116]] interpretation given is that out of His Great Mercy, He considered that His Foot on mahAbali’s head was the third Foot of land. Since this level of Mercy and kindness is unknown, unknowable, indescribable, etc., neither air nor bird will ever know this. The alternate interpretation is that bhagavAn just ended up measuring His nitya vibhUti as the third Foot, and this dimension is something that neither man, nor wind, nor birds, will ever comprehend. This is consistent with the Rg vedic declaration - tRtIyamasya nakirA dadharshati vayaScana patayantaH patatriNaH.
+
+So it looks like ANDAL stops with describing the two dimensions that we can all comprehend.
+
+peru-vELvi - The yAga that mahAbali performed could by itself deserve to be considered great, but what made it even greater was that bhagavAn blessed it by His personal appearance. This is what made it “peru” vELvi.
+
+koNDavan - We are all His belongings, and He was not going to let anyone own His belongings, and would get them back by hook or crook. In this case He came as a dwarf brAhmaNa and “got” it all back from bali.
+
+C. ADDITIONAL THOUGHTS FROM SRI UV:  
+
+ANDAL is describing just the greatness of His Feet here, leaving one to imagine His greatness with all His other divya avayam-s.
+</details>
 </details>
 ## १० पऴहुनान् मऱैयिन्
 
@@ -718,6 +1032,35 @@ Kūḍiḍu kūḍale:
 <details><summary>गरणि-विस्तारः - DP_५४३ - १०</summary>
 
 भगवन्तन इन्नू कॆलवु विशिष्टगुण गळन्नु ई पाशुर सूचिसुत्तदॆ. भगवन्तनु अनादि अवनिगॆ आदियॆम्बुदे इल्ल. नाल्कुवेदगळू विवरिसुव मूलवस्तुवे अवनु. अवनु शरणागतवत्सलनु. दिव्यसुन्दरनु. गोपियर चिन्तनॆय मूर्तिये अवनु. “अवनु नन्नन्नु कैहिडियलु बरुवुदादरॆ, नन्नन्नु अवनॊडनॆ कूडिसु”ऎन्दु गोदादेवि कूडलु दैववन्नु बेडिकॊळ्ळुत्ताळॆ.
+</details>
+
+<details><summary>शठकोपः-कल्याणी (En)</summary>
+
+[[P116]] pazhagu nAn maRayin poruLAi madam ozhugu vAraNam uyya aLitta em azhaganAr aNi Aicciyar SindaiyuL kuzhaganAr varil kUDiDu kUDalE
+
+पऴकु नाऩ्मऱै यिऩ्पॊरु ळाय्,मतम्  
+ऒऴुकु वारण मुय्य वळित्त,ऎम्  
+अऴक ऩारणि याय्च्चियर् चिन्तैयुळ्,  
+कुऴक ऩार्वरिऱ् कूटिटु कूटले !  
+A. TRANSLATION FROM SRI SATHAKOPAN'S TAMIZH TREATISE:  
+
+He is the inner meaning of all the four ancient vedA-s. With great compassion, He protected the great gajEndra AzhvAn when he was in deep trouble. He attracts everyone with His exquisite beauty, and always resides in the hearts of the beautiful gopi-s who are His [[P117]] great devotees. ANDAL prays to kUDal to make the circles pair up for her if it will become true that this kaNNapirAn will come to her.
+
+B. ADDITIONAL THOUGHTS FRM SRI PVP:  
+
+vAraNam uyya aLitta em azhaganAr - In the context of His protecting gajendra AzhvAn, His beauty was expressed by the haste because of which He could not decorate Himself property, caused by His overriding concern for the safety of His devotee. Thus, the beauty that ANDAL praises here is bhagavAn’s great concern for the devotee. aNi Aycciyar - The beautiful gopi-s. What is the beauty of the gopi-s, compared to His beauty that was described in the above paragraph? Their beauty is their intense devotion that makes them declare “ko’ngai mEl kunkumattin kuzhambazhiyap pugundu oru nAL ta’ngumEl en Avi ta’ngum” (nAcciyAr tirumozhi 8.7) - that they will not bear to live without being embraced by Him soon, that they will resort to kAmadeva worship, ciRRil, etc., to get to Him one way or the other, etc.
+
+aNi Aycciyar SindaiyuL kuzhaganAr: One Who makes the minds of the gopi-s melt away at the very sight of Him. The love the gopi-s have for kRshNa is so intense that when He does not come as soon as they think of Him, they feel very sad. They decide that when kaNNan ultimately comes to them one day, they will teach Him a lesson and refuse to even show their face to Him. But all this determination goes to the winds when kaNNan decides to ultimately reveal Himself to them. This is His attribute of “SindaiyuL kuzhaganAr”.
+
+C. ADDITIONAL THOUGHTS FRM SRI UV:  
+
+pazhagu nAn maRai - SrI PVP interprets the term “pazhagu” here as “pazhaiya - ancient” - the ancient veda-s. SrI UV prefers to interpret the term as “pazhagappaDum - in use” - the veda-s that are accepted and in vogue.
+
+pazhagu nAnmaRayin poruLAi - While SrI PVP interpreted the phrase as “pazhagu nAnmaRaiyin poruLAi - He Who is the Inner Meaning of the ancient veda-s”, Sri UV interprets the phrase as “pazhagu nAn-maRai, in poruLAi - “He Who is the sweet nectar that is the inner meaning of the veda-s that are in vogue”.
+
+em azhganAr - While SrI PVP interprets the term ‘azhaganAr’ to refer to bhagavAn’s beauty in a general sense, SrI UV takes the term to specifically refer to tirumAl irum SOlai azhaganAr - the emperumAn who resides in tirumAl irum SOlai. See the continuation of this interpretation in the next paragraph.
+
+vAraNam uyya - Since the first pASuram started with tirumAlirum SOlai emperumAn, ANDAL finishes the tirumozhi with tirumAl irum SOlai azhagar again. Since these hills abounded with elephants, she is reminded of gajendran, and thus praises the gajendra moksham incident here. Recall that periyAzhvAr also sings the praise of tirumAl irum SOlai [[P118]] malai by recalling the episodes involving bhagavAn and the elephants – oru vAraNam paNi koNDavan poigaiyil, ka’njan tan oru vAraNam uyir uNDavan SenRu uRaiym malai, karu vAraNam tan piDi tuRandODak kaDal vaNNan tiruvANai kURat tiriyum taN tirumAl irum SolaiyE (periyAzhvAr tirumozhi 4.2.5) (emperumAn, who protected the elephant tortured by a crocodile, also killed kamsan’s elephant. In tirumAlinruncOlai malai, the male elephant will swear on kaDal vaNNan and stop the female elephant that is running away because it is in an angry mood).
 </details>
 </details>
 ## ११ ऊडल् कूडल्
@@ -799,6 +1142,64 @@ She asks the cuckoo to call the god.
 <details><summary>गरणि-अडियनडे - DP_५४४ - ११</summary>
 
 तॆळ्ळि, काट्टिल्, पूमहन्, आय् च्चि, माडम्, अऱ्ऱवन्, अन्ऱु, आवल्, कॊण्ड, पऴहु, ऊडल् \(मन्नु\)
+</details>
+
+<details><summary>शठकोपः-कल्याणी (En)</summary>
+
+[[P118]] UDal kUDal uNardal puNardalai nIDu ninRu niRai pugazh Aycciyar kUDalaik kuzhaR-kODai mun kURiya pADal pattum vallArkku illai pAvamE
+
+ऊटल् कूट लुणर्तल् पुणर्तलै,  
+नीटु निऩ्ऱ निऱैपुक ऴाय्च्चियर्  
+कूट लैक्कुऴऱ् कोतैमुऩ् कूऱिय  
+पाटल् पत्तुम्वल् लार्क्किल्लै पावमे.  
+A. TRANSLATION FROM SRI SATHAKOPAN'S TAMIZH TREATISE:  
+
+The curly-haired kOdai (kuzhaR-kODai) completes her kUDal tirumozhi on the topic of the kUDal exercise played by her, with a phala Sruti. She declares that whoever sings these ten kUDal pASurams dealing with the gopis' acts of UDal-kUDal (being angry because they can't get Him right away when they want Him, and then uniting with Him), uNardalpuNardal (telling kaNNan that He has been unfair to them, and kaNNan telling them He is sorry and joining back with them), etc., will never be separated from Him.
+
+B. ADDITIONAL THOUGHTS FROM SRI PVP:  
+
+UDal-kUDal - Refers to the act of uniting with Him while still being angry as a result of the intense love for Him and the resultant inability to bear the separation from Him. uNardal-puNardal - uNardal stands for uNarttal - letting Him know that what He is doing to them is wrong - leaving them and going away while they are longing for union with Him. puNardal is the response from Him, asking for forgiveness for His leaving them, and [[P119]] saying that He did that only to increase the intensity of their relationship. niRai pugazh Aycciyar - The gopi-s who are full of glory. What is their glory? SrI PVP quotes SrI embAr: Their glory is that one gopi makes Him fast for four days for Him to be with her, and some other gopi makes Him fast for ten days for Him to be able to get to her. Such is the intensity of love that kaNNan had for them.
+
+kuzhal kOdai kURiya - Composed by kOdai with the beautiful locks of hair. The beauty of godA’s hair was such that it could make Him do kUDal izhaittal to get her. But these pASuram-s describe the kUDal izahittal that such a beautiful kOdai is doing for attaining Him.
+
+illai pAvamE - ANDAL gives the phala Sruti for those who chant these kUDal pASurams with devotion, namely, that there is no need for them to go through the agony of 'kUDal izahittal', as ANDAL is going through, in order to attain His Feet and to do eternal kai’nkaryam to Him.
+
+C. ADDITIONAL THOUGHTS FROM SRI UV:  
+
+UDal kUDal uNArdal puNardal – There are apparently four acts listed here – UDal, kUDal, uNardal, and puNardal. SrI UV analyzes this phrase in some detail. He points that in ancient tamizh literature, there are three actions that are described between lovers - UDal, uNardal or uNarttal, and puNardal.
+
+UDal – When the lovers are separated from each other for some time, then when the male counterpart returns, the female of the pair suspects him, and gets angry at him. uNardal – The male lover explains to the female that he did not indulge in any extraneous activity with any other woman, and the woman realizes this. puNardal – The two get together again, and enjoy themselves. In this scenario, all three acts are attributed to the female member – UDal (her getting angry), uNArdal (her realizing that her suspicions were unfounded), and puNardal (her getting back into the arms of her lover).
+
+The second act in the above has also been described as ‘uNarttal’ instead of ‘uNardal’; in this case, this second act is attributable to the male member (convincing the female of the pair that nothing untoward happened during their separation). In this case, one could say that the first act is attributable to the female, the second to the male, and the third to both. Having thus accounted for UDal, uNardal, and puNardal, SrI UV feels that the first line of the current pASuram really refers to only the three steps discussed above. So what is the significance and the meaning of the fourth item – kUDal, in the middle? SrI UV gives a few explanations: The three acts in the pASuram are “UDal kUDal”, “uNardal”, and “puNardal”; “UDal kUDal” here means “Living with UDal when the female of the pair suspects the male [[P120]] member. In other words, “UDal kUDal” really refers to “UDal” stage. This corresponds to SrI PVP’s interpretation - “UDal kUDal” – “Living together during a love-fight”. However, SrI PVP does not get into the three stages between lovers etc. The three acts in the first line are “UDal”, “kUDal uNardal” or “kUDal uNarttal”, and ‘puNardal”. The second step here can involve one of the following: 1. “kUDal uNardal” - The female does ‘kUDal izhaittal’ as described by ANDAL, and convinces to herself that she will be united with her lover. 2. “kUDal uNarttal” – The male member convinces his love that whatever he did during their separation was all with her in mind.
+
+Among the different interpretations, SrI UV prefers 2(b) above, since this blends nicely with the spirit of this tirumozhi, and fits well with the word ‘kUDal” that occurs in the third line of this pASuram.
+
+mun kURiya pADal pattum - Sri PVP combines the word ‘mun’ with the words ‘nIDu ninRa naRai pugazh Aycciyar kUDalai’, and gives the meaning ‘the kUDal izhaittal by the gopi-s who had a long history of being famous for the alternate kUDal and uDal with kaNNan”. SrI UV prefers to use the word in the phrase ‘kUDalai mun kURiya’ - godA first describes the kUDal izhaittal; in other words, the UDal stage will come only after one is married to her lover. Right now, first kOdai is describing the kUDal at this stage.
+
+D. ADDITIONAL THOUGHTS FROM SRI PBA:  
+
+SrI PBA comments that UDal and kUDal should not be viewed as two separate words, but should be considered as one phrase referring to “being associated with UDal” (same as SrI PVP). “pOdumaRittup puRamE vandu ninRIr, Edukkiduven iduven idu vennO?”, “ennukku avaLai viTTu i’ngu vandAi innam a’ngE naDa nambi! nIyE!” , “ennuDaiya pandum kazhalum tandu pOgu nambi”. UDal refers to the situation where He is told all the above words, and being told thus, emperumAn is not allowed to enter the house, and the door is closed on Him.
+
+[[P121]] SrI SrI ANDAL sameta SrI ra’ngamannAr tiruvaDigaLE SaraNam
+
+श्रीआण्टाळ् समेत श्रीरङ्कमऩ्ऩार् तिरुवटिकळे चरणम्  
+NACCIYAR TIRUMOZHI V- MANNU PERUM PUGAZH  
+नाच्चियार् तिरुमॊऴि 5. मऩ्ऩु पॆरुम् पुकऴ्  
+
+**INTRODUCTION**
+
+A. TRANSLATION FROM SRI SATHAKOPAN'S TAMIZH TREATISE:  
+
+ANDAL has done her best to plead to kUDal to unite her with her kaNNan; the ultimate desired result has not happened. At that time, a cuckoo bird warbles sweetly in the grove, looking for its mate. Thinking that the cuckoo will very well realize her plight in looking for kaNNan, kOdai starts pleading with the cuckoo to call out to kaNNan and get her Lord to come to her.
+
+B. ADDITIONAL THOUGHTS FROM SRI PVP:  
+
+kOdai remembers the cuckoo that was singing when she and kaNNan were once spending time together in the grove. Thinking that the cuckoo might remember that, she falls now at the feet of the cuckoo to see if it will help in uniting her kaNNan with her. sItAdevi even went to the extent of advising the wicked rAvaNan that it is best for him to make friends with rAma (which is equivalent to saying that he should return her back to rAma):
+
+“mitramaupayikam kartum rAma: sthAnam parIpsatA ।  
+vadham cA’nicchatA ghOram tvayA’sou purusharshabha: ॥”(rAmA, sundara 21-19)  
+
+When sItA could seek this help even from the enemy rAvaNa, ANDAL requesting the friendly cuckoo to unite her with Her lord is not surprising at all. In addition, while the inanimate kUDal could not respond to her words, the cuckoo who was responding (“prativacanam”) when it heard the words exchanged between kOdai and kaNNan in the grove when they were together once, would definitely respond now to her pleadings to unite her with her kaNNan. This is another reason for the lovelorn ANDAL to look to the cuckoo for its help.
 </details>
 </details>
 

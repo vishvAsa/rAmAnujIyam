@@ -53,4 +53,149 @@ that is the best service you can give him:
 
 ई पाशुरद रचनॆय विषयवॊन्दिदॆ. तिरुवाय् मॊऴियु दिव्यवाद ’अन्तादि’ रीतियल्लि रचितवागिदॆयष्टॆ. हिन्दिन पाशुरद कडॆय पदवे ई पाशुरद कडॆय पदवे ई पाशुरद प्रारम्भद पदवागबेकष्टॆ. ई कट्टु पाडु इल्लि भिन्नवादन्तॆ कण्डरू, अर्थवन्नु परिगणिसिदरॆ, ’अन्तादि’य रचनॆये इल्लियू इदॆ ऎन्नबहुदु.
 </details>
+
+<details><summary>आऱायिरप्पडि (तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ्)</summary>
+
+(मदुवार्) इप्पडि ऎम्बॆरुमाऩुक्कु अडिमै ऎळिदाऩालॆऩ्? निर्दोषमाऩ अशेषवेदप्रतिपाद्यऩुमाय्, निरवद्यमाऩ स्वरूपरूपगुणविभूतियैयुम् उडैयवऩाऩवऩुक्कु नाङ्गळ् अडिमै सॆय्गैक्कु अर्हरो? ऎऩ्ऩिल्, अडिमै सॆय्गैक्कु अर्हतैयावदु, तन्दामुडैय अनर्हतैयैप् पारादॊऴिगै। ऎत्ताले ? ऎऩ्ऩिल्; अडिमै सॆय्गैयिले अपेक्षैयुडैयारै जातिगुणवृत्तादिकळाल् तण्णियर् ऎऩ्ऱु पॊगडुम् स्वभावऩल्लामैयाले ऎऩ्गिऱार्। २।
+</details>
+
+<details><summary>ऒम्बदिनायिरप्पडि (नञ्जीयर्)</summary>
+
+**मदुवार् तण्णन् दुऴायाऩ्\*  
+मुदुवेद मुदल् वऩुक्कु\*  
+ऎदुवेदु ऎऩ्बणि ऎऩ्ऩादु\*  
+अदुवे आट्चॆय्यु मीडे**
+
+**अव--** इरण्डाम् पाट्टिल् – आश्रयणत्तुक्कु अधिकारिनियम मिल्लै ऎऩ्गिऱार्।
+
+**व्या--** (मदुवार् ऎऩ्ऱु तॊडङ्गि) ऐश्वर्य सूसगमाय्, तिरुक्कुऴलिऩ् स्पर्शत्ताले मधुस्यन्दियाऩ तिरुत्तुऴायै उडैय ऩाय्, अपौरुषेयमाऩ वेदप्रतिपाद्यऩाय् उळ्ळवऩुक्कु। (ऎदु वेदु ऎऩ्ऱु तॊडङ्गि) इप्पडि विलक्षणऩाऩ अवऩुक्कु नाऩ् अडिमै सॆय्गैक्कु अयोग्यऩ् ऎऩ्ऱु पारादे, अन्तरङ्गवृत्तियोटु बहिरङ्गवृत्तियोटु वासियिऩ्ऱिक्के ऎल्ला वृत्तियुम् सॆय्यक् कडवऩागै, आट्चॆय्गैक्कु अधिकारम्।
+</details>
+
+<details><summary>पऩ्ऩीरायिरप्पडि (वादिकेसरि-जीयर्)</summary>
+
+** प** – अनन्तरम्, अदिगारिसौकर्यत्तै अरुळिच्चॆय्गिऱार्।
+
+ अम् – (सर्वेश्वरत्वत्तुक्कु) सूसगमाय्, मदु वार् – मदुस्यन्दियाय्, तण् तुऴायाऩ् – कुळिर्न्द तिरुत्तुऴायैयुडैयऩाय्, मुदु वेदम् – पऴैयदाऩ वेदङ्गळुक्कु, मुदल्वऩुक्कु – प्रधानदया प्रदिबात्यऩाऩवऩुक्कु, ऎदु – (अनुरूपमागच् चॆय्युम्बडि) ऎदु?, ऎऩ्बणि एदु – नाऩ् सॆय्युम्बणि एदु? ऎऩ्ऩाददुवे – ऎऩ्ऩादे “अहम् सर्वम्गरिष्यामि” ऎऩ्ऱु सर्वत्तिलुम् आदरमुडैयऩामदुवे, आट्चॆय्युम् ईडु – अडिमैसॆय्गैक्कुत् तगुदि।
+“पुरिवदुवुम् पुगैबूवे” ऎऩ्गिऱ पाडत्तिल्, “वदुवार्” ऎऩ्ऱॆडुत्त अन्दादि – उडलॆऴुत्ताऩ अगरत्तै मुदलाग ऎडुत्तदॆऩ्ऱु कॊळ्वदु; “एबावम्” ऎऩ्गिऱ पाट्टिल्, उयिरॆऴुत्तु मुदलाऩवोबादि।
+</details>
+
+<details><summary>ईडु (३६०००-पडि)</summary>
+
+<details><summary>ईडु (मणिप्रवाळम्)</summary>
+
+**ईडु** – इरण्डाम् पाट्टु। आश्रयिक्कुमवऩुक्कु द्रव्यत्तिल् कुऱै पार्त्तु अगलवेण्डा ऎऩ्ऱार् मुदऱ्पाट्टिल्; “नाऩ् अधिकारि अल्लेऩ्” ऎऩ्ऱु अगलवेण्डा ऎऩ्गिऱार् इदिल्।
+
+ (मदुवार् तण्णन्दुऴायाऩ्) “पुरिवदुम् पुगै पूवे” ऎऩ्ऱदु कीऴ्; इदिल् “मदुवार् तण्णन्दुऴायाऩ्” ऎऩ्ऱु तॊडङ्गिऱ्ऱु; इदु सेरुम्बडि ऎऩ्ऩॆऩ्ऩ; “पूवागिल् मदुवोडे कूडियल्लदिरामैयाले सेरुम्” ऎऩ्ऱु सॊल्लुवर्गळ् तमिऴर्;
+“वदुवार् तण्णन्दुऴायाऩ्” ऎऩ्ऱु पाडमाऩबोतु पोरच्चेरुम्; वदुवैयॆऩ्ऱु – मणम्। आर्दल् – पूर्णम्। वदुवै “वदु” ऎऩ्ऱु – कडैक् कुऱैत्तलाय्, नऱुनाऱ्ऱत्तैयुडैय तुऴाय् ऎऩ्ऱुमाम्। इदु तमिऴर् पोरच्चेरुम् ऎऩ्बर्।
+
+ (मदुवार् इत्यादि) ऒरु वाडल् मालैयैक् कॊण्डुवन्दु तिरुक्कुऴलिले वळैयमाग वैत्ताल्, तिरुक्कुऴलोट्टै स्पर्शत्ताले सॆव्विबॆऱ्ऱु मधुनिरम्पि, सिऩैयाऱुबट्टु, वार्न्दु वॆळ्ळमिडानिऱ्कुम्। (मुदुवेद मुदल्वऩुक्कु) इव्वॊप्पऩै अऴगु पेसुम्बोदु, इऩ्ऩमुम् पासिबूत्त वेदमे पेसवेण्डावो? नित्यमाय् अपौरुषेयमाऩ वेदप्रतिपात्यऩायुळ्ळवऩुक्कु। वेदमुदल्वऩागैयावदु – “शास्त्र योनित्वात्” ऎऩ्गिऱबडिये वेदप्रतिपाद्यऩ् ऎऩ्गै। “मदुवार् तण्णन् दुऴायाऩ्” ऎऩ्गैयाले – सर्वाधिकऩ् ऎऩ्ऱदायिऱ्ऱु। “मुदुवेद मुदल्वऩ्” ऎऩ्गैयाले – परिपूर्णऩ् ऎऩ्ऱदायिऱ्ऱु; इरण्डुम् स्वाराधऩ् ऎऩ्गैक्कु उऱुब्भागिऱदु।
+
+ (ऎदुवेदु इत्यादि) मुदुवेद मुदल्वऩुक्कु ऎदु पणि? ऎऩ् पणि एदु? ऎऩ्ऩाददुवे, आट्चॆय्गैक्कु अधिकारमावतु; “नित्यसूरिगळऩ्ऱो अवऩुक्कु ईडाऩ अडिमै सॆय्यवल्लार्, नाऩ् सॆय्युमदु एदु?” ऎऩ्ऱु तऩ्ऩैक्कॊण्डु कैवाङ्गादॊऴियुमदुवे। अऩ्ऱिक्के, “मुदुवेद मुदल्वऩुक्कु ऎदु पणि? एदु ऎऩ् पणि?” ऎऩ्ऩाददुवे – “इदु अवऩुक्कु ईडऩ्ऱु” ऎऩ्ऱु सिलवऱ्ऱै विडादे, सकल कैङ्कर्यत्तिलुम् अन्वयिक्कुमदुवे आट्चॆय्गैक्कु अधिकारमावतु ऎऩ्ऩुदल्।
+</details>
+
+<details><summary>ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+
+<details><summary>अवतारिका - २</summary>
+
+आश्रयतां द्रव्यापूर्तिं दृष्ट्वा न दूरे भवितव्यम् इत्य् उक्तं प्रथम-गाथायाम्, नाहम् अधिकारीति न दूरे भवितव्यम् इत्य् आहात्र ।
+
+</details>
+
+<details><summary>मूलम् - २</summary>
+
+मधु-पूर्ण-शीतल-सुन्दर-तुलसीवतः, अनादि-वेद-कारणस्य । किं किं मम कैङ्कर्यम् इति, विचार्य कैङ्कर्य-करणम् एव महिमा ॥ २ ॥
+
+</details>
+
+<details><summary>टीका - २</summary>
+
+मधु-पूर्ण-शीतल-सुन्दर-तुलसीवतः — एका परिम्लान-माला श्रीकेशेषु योजिता चेच् छ्रीकेश-स्पर्शेन रुचिं प्राप्य मकरन्द-पूर्णाविच्छिन्न-गर्भ-जल-स्रोतसा मधुनः प्रवहेत् । अनादि-वेद-कारणस्य — एतद्-अलङ्कार-सौन्दर्याभिधानम् अपि प्राचीन-वेदेनैव कर्तव्यं नित्यापौरुषेय-वेद-प्रतिपाद्यस्य । वेद-कारणत्वं च "शास्त्र-योनित्वात्" (ब्र॰ सू॰ १.१.३) इत्य् उक्त-वेद-प्रतिपाद्यत्वम् एव । "शीतल-सुन्दर-तुलसीवतः" इत्य् अनेन सर्वाधिक इत्य् उक्तः । "अनादि-वेद-कारणस्य" इत्य् अनेन परिपूर्ण इत्य् उक्तः । द्वयं च स्वाराध इत्य् अत्र हेतुः । किं किम् इत्य् आदि — अनादि-वेद-कारणस्य किं कैङ्कर्यम् — मम कैङ्कर्यं किम् ? इत्य् विचार एव कैङ्कर्य-करणे ऽधिकारः । नित्य-सूरयः खलु तस्यानुरूपं कैङ्कर्यं कर्तुं समर्थाः मया कर्तव्यं तत् किम् इति स्वात्मनो अनाभिमुख्य-निवृत्तिरेव ।
+
+[[P145]]
+
+यद्वा, अनादि-वेद-कारणस्य किं कैङ्कर्यम्, किं मम कैङ्कर्यम् इति विचाराभाव एव इदम् अस्याननुरूपम् इति कानिचिद् अपरित्यज्य सकल-विध-कैङ्कर्ये ऽन्वय एव कैङ्कर्य-करणे ऽधिकारः ॥ 
+
+</details>
+
+<details><summary>हिन्दी - २</summary>
+
+भावार्थ — श्रीप्रभु की आराधना में स्वयं को अनधिकारी मानकर पीछे नहीं हटना चाहिए, विषय द्वितीय गाथा से प्रतिपादन किया जा रहा है ।
+
++ सुगन्धित, सुन्दर सुशीतल तुलसी की माला से अलंकृत, नित्य अपौरुषेय वेद से प्रतिपाद्य तथा उसके कारण भगवान् के अनुरूप सेवा को ढूँढ़ने का प्रयत्न छोड़कर, हर प्रकार से कैंकर्य करना ही उत्तम अधिकार है ॥ २ ॥
+
+</details>
+</details>
+
+<details><summary>ईडु (Rangaswami en)</summary>
+
+**1.6:2. The devotees need not think of his lowliness towards the Lord**
+
+**Transliteration**
+
+> “Matuvār taṇam tuḻāyāṉ mutuvēta mutalva ṉukku  
+> etuētu eṉpaṇi eṉṉā tatuvē āṭceyyum īṭē”.
+
+**Verbal Translation**
+
+Matuvār: shedding abundance honey; taṇ: cool; am: beautiful; tuḻāyāṉ: one who wears the tuḷacī garland; mutuvēta: the ancient Veda; mutalvaṉukku: to the primate, the colossal Lord; etuētu eṉpaṇi: what a great service is there and that too, for poor me, (appropriate to the primate); eṉṉātatuvē: [[P69]] if one does not think, ‘I am unqualified to serve the Lord’ and shrink; āṭceyyum: to serve Him in all the ways; īṭē: it is the qualification.
+
+**Translation**
+
+> ‘’What a great service is there and that too, for poor me, appropriate to the primate, the colossal Lord revealed by the ancient Veda. He wears the beautiful, the cool tuḷacī garland, shedding abundance of honey’. If one does not think, ‘I am unqualified to serve the Lord’ and shrink and by him is the qualification to serve Him in all the ways’.
+
+**1.6:2.1. Introduction: All the devotees are equal to the Lord Śrīman Nārāyaṇa**
+
+Nammāḻvār, in the first stanza of this decade asserts that, when the devotee approaching the Lord Śrīman Nārāyaṇa, while worshipping, it is not necessary for him to offer special things. He, in this stanza adds, ‘when the devotee approaching the Lord, there is no need of him to think as, ‘I am unqualified’ and leave Him’.
+
+**1.6:2.2. Commentary**
+
+**1.6:2.2.1. The Lord wears the cool tuḷacī garland, shedding abundance of honey**
+
+Nammāḻvār in the previous stanza declared, ‘seeking no personal good, burn incense before Him and flowers do offer’. He, in this stanza avers, ‘He (the Lord) wears the beautiful, cool tuḷacī garland, shedding abundance of honey’. Based on this Tamiḻ expression, ‘matuvār taṇam [[tulāyaṉ|tuḻāyāṉ]]’, there is a question, ‘how it is considered to grammatically applicable to the antāti rule?’. The Tamiḻ grammarians answered it, ‘since the flower is always with honey, it shall be reasonably acceptable’[^1_6_25]. In this background, the Tamiḻ phrase of the stanza, ‘matuvār taṇam tuḻāyāṉ’ changed into ‘vatuvār taṇam tuḻāyāṉ’, so that, the proper meaning shall be derived. Here, ‘vatuvai’ refers to the fragrance and ‘ār(tal)’ denotes the state of filled with. In this context, ‘vatuvai’ becomes, ‘vatu’. Now, ‘vatuvār taṇam tuḻāyāṉ’ means, ‘the Lord with beautiful, the cool and fragrant tuḷacī garland’. The Tamiḻ grammarians accept this explanation.
+
+[^1_6_25]: There is a note in grammatical observation upon the Tamiḻ expression of the line, ‘matuvār taṇam tuḻāyāṉ’, which is interpreted in the commentary part. The Commentator of Māṟaṉ Alaṅkāram says this as, ākupeyar Antātitoṭai. The Ākupeyar means a name or word, which by long usage is secondarily applied to denote something connected with the things originally denoted by it. The Antātitoṭai is the concatenation in which the foot, syllable or letter at the end of a line of verse begins the line. If the reader wants to have better knowledge about this concept, it is better to consult with the Tamil traditional grammarian.
+
+[[P70]]
+
+**1.6:2.2.2. The Lord is sarvādhikaṉ and paripūrṇaṉ, but, He is easily worshippable**
+
+‘He wears the beautiful, cool tuḷacī garland, shedding abundance of honey’. The Lord’s hair lock possesses the special potent. When a dry garland is placed on His hair, due to the holy touch of His hair with the garland, it becomes so fresh with honey, whereas the honey will start excessively overflowing[^1_6_26]. ’What a great service is there and that too, for poor me, appropriate to the primate, the colossal Lord revealed by the ancient Veda’. The traditional scholars of the Śrīvaiṣṇavism are of the opinion that, while adoring the beautiful form of the Lord, it shall be supported by the ancient Veda. It shall be commented that, the Lord is adored by the Veda, which is eternal and not written by any puruṣa. This shall be commented in another version. As stated, ‘the sentences of the Veda are sources to know the Lord’[^1_6_27], He is specified by the Veda. Since the Lord is adored as, ‘He wears the beautiful, cool tuḷacī garland, shedding abundance honey’, He is known as the sarvādhikaṉ ‘superior to all’. Since He is adored as, ‘primate, the colossal Lord revealed by the ancient Veda’, He is the paripūrṇaṉ ‘one who is complete in every aspect’. So, since the Lord is the sarvādhikaṉ as well as the paripūrṇaṉ, through the understanding of these concepts, He is easily worshippable. Moreover, from this much of commentation, the entire expression of the above statement of the Āḻvār shall be easily understood.
+
+[^1_6_26]: The Commentator, by using the proper word, ‘Ciṉaiyāṟupaṭutal’ very beautifully described the context. [[Iṉaiyāṟupaṭutal|Ciṉaiyāṟupaṭutal]] - though the water is not running in the riverbed, but, due to the ooze out or percolate, there will be water under the sand of the riverbed.
+
+[^1_6_27]: “Śāstrayonitvāt” - [[Uttira Mīmāmsai|Uttara Mīmāṁsā]] 1.1:3.
+
+**1.6:2.2.3. The performance of the kaiṅkarya is the qualification to serve the Lord**
+
+‘If one does not think, ‘I am unqualified to serve the Lord’ and shrink and by him is the qualification to serve Him in all the ways’. If a devotee thinks as, ‘how it is possible for me to serve the Lord who is the primate, the colossal Lord revealed by the ancient Veda?’ and ‘the nityasūris alone possess the authority to perform the kaiṅkarya to the Lord!’, then, this mode of selfless thinking alone is the basic qualification for the performance of the kaiṅkarya to the holy feet of the Lord. There is also another version of commentation. Instead of assuming as, ‘‘by engaging certain thing only’ is better to perform the kaiṅkarya’, but, ‘by covering and [[P71]] including all the possible ways and manners to perform the kaiṅkarya’ is the better qualification to serve the holy feet of the Lord in all the ways[^1_6_28].
+
+[^1_6_28]: In this context, two kinds of interpretations are given for the concept of performing the kaiṅkarya. The first one reveals the humbleness of devotee, who performs the kaiṅkarya to the Lord. The second elucidates the greatness of the kaiṅkarya. That is, the kaiṅkarya should be done without the variation of external as well as internal sense organs. For further clarification, the reader can approach the traditional Śrīvaiṣṇava scholar.
+</details>
+</details>
+
+<details><summary>कुम्भकोणाण्डवऩ्</summary>
+
+२-मदुवार् तण्णन्दुऴायाऩ्-इत्तिरवियम् ताऩ् वेण्डुम् ऎऩ्गिऱ तिरव्य नियदि इल्लामै मट्टुमल्ल। अदिगारि नियदियुमिल्लै यॆऩ्गिऱार्। इवऩ् ताऩ् ईच्वरऩ् ऎऩ्बदैत् तिरुत्तुऴाय् मालैये काट्टुम्। अवऩुडैय स्पर्सत्ताले तेऩ् पॆरुगुगिऱ तिरुत्तुऴायै उडैयवऩ्। इदु सर्वेच्वरत्व लक्षणम्। अऩादियाऩ वेदप्रदिबात्यऩ्। ''सास्त्र यो नित्वात्'' ऎऩ्ऱबडि वेदप्रदिबात्यऩ्, अवऩुक्कुप् पणि ऎदु? ऎऩ्बणि ऎदु ऎऩ्ऩाददुवे। नित्य सूरिगळऩ्ऱो अवऩुक्कु सत्रुसर्। नाम् सॆय्वदु ऎदु ऎऩ्ऱु कैवाङ्गामलिरुप्पदे आट्चॆय्युम् प्रगारम्। नित्यसूरिगळ् अवऩुक्कु अडिमै सॆय्य वेण्डियिरुक्क नाम् अर्हरो ऎऩ्ऩिल्, अडिमै सॆय्वदऱ्कु योक्यदैयावदु नम् अऩर्हदैयैप् पाराददुवेदाऩ्। अडिमै सॆय्गैयिल् जादि कुण व्रुत्तादिगळाले ताऴ्न् दवर् ऎऩ्ऱु पॊगडुम् स्वबावऩल्लऩ् ऎऩ्गैयाले ऎऩ्गिऱार्। कीऴ्प् पाट्टिल् “पूवे'' ऎऩ्ऱु मुडिन्ददु। इङ्गु मदुवार् ऎऩ्ऱु पाट्टिऩ् आरम्बम्, ऎप्पडि अन्दादियागुम् ऎऩ्ऱु केळ्वि। मुऩ् पाट्टिऩ् कडैसि ऎऴुत्तैयो पदत्तैयो अडुत्त पाट्टिऱ्कु आरम्बमाय् आक्क वेण्डावो ऎऩ्ऩिल् इङ्गु पूवाऩदु मदुवोडु कूडियल्लदु इरादु। आगैयाल् सेरुम् ऎऩ्बर् सिल तमिऴर्। मुऩ् पाट्टिऩ् मुडिविलुळ्ळ पदत्तिऩ् अर्त्तत्तै निऩैत्तु अदै अडुत्त पाट्टिऱ्कु आरम्बमाग वैप्पदु अल्लदु पुरिवदुवुम् ऎऩ्गिऱ विडत्तिलुळ्ळ मगारत्तै मुदलाग ऎडुत्तिरुप्पदु ऎऩ्ऱुम् सॊल्लाम्। “ए पावम् परमे', ऎऩ्गिऱ पाट्टिल् स्वरत्तै ऎडुत्तु मुदलाग वैत्ताप् पोले ऎऩ्बर् सिलर्। ‘पुरिवदुमामदु पूवे' पुरिवदुम् समर्प्पिप्पदुम्, आमदु पूवे अगप्पडुगिऱ पू, सम्बगादिगळाग वेणुम् ऎऩ्गिऱ निर्बन्दमिल्लै ऎऩ्ऱु पॊरुळ्। इप्पडिप् पाडमाऩाल् आट्चेबमे इल्लै। मदु ऎऩ्ऱे इऱुदि इरुप्पदाल् अन्दादि पॊरुन्दुम् ऎऩ्ऱबडि।
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः</summary>
+
+अप्राक्रुदमाऩवैये अऩ्ऱि प्राक्रुद वस्तुक्कळुम् अवऱ्ऱिल् मिक्क ईऩमाऩवैयुम् आरादऩैप् पॊरुळाम् ऎऩ्ऱदु कीऴ्। त्रव्य नियममिल्लै ऎऩ्बदु पोल् अदिगारि नियममुमिल्लै - ऎम्बॆरुमाऩै आरादिक्क ऎव्वळवु ईऩमाऩ सामक्रियुम् पोदुमॆऩ्बदु पोल् ऎव्वळवु ईऩमाऩवऩुम् अदिगारियागलाम्। नाऩ् अदिगारियल्लऩ् ऎऩ्ऱु ऎवऩुम् विलग वेण्डा ऎऩ्गिऱार् इङ्गु -  
+२। मदुवार् तण्णन्दुऴायाऩ् मुदुवेदमुदल्वऩुक्कु  
+ऎदुवेदु ऎऩ्बणियॆऩ्ऩाददुवे आट्चॆय्युमीडे। (५७)  
+मदु वार् - तेऩैप् पॆरुक्कुगिऩ्ऱ  
+तण् अम् - कुळिर्न्द अऴगिय  
+तुऴायाऩ् - तिरुत्तुऴायै ऎङ्गुमणिगिऩ्ऱवऩुम्  
+मुदु वेदम् - पऴैमैयाऩ वेदङ्गळुक्कु  
+मुदल्वऩुक्कु - विऴुप्पॊरुळुमाऩ पॆरुमाऩ् विषयत्तिले  
+ऎदु पणि? - ऎदु कैङ्गर्यमागुम्?  
+ऎऩ् पणि एदु? - नाऩ् सॆय्यक्कूडिय कैङ्गर्यमुमिल्लै  
+ऎऩ्ऩाददु ऎ - ऎऩ्ऱु निऩैक्कामविरुत्तले  
+आळ् सॆय्युम् - कैङ्गर्यम् सॆय्वदऱ्काऩ  
+ईडु - तगुदियागुम्।  
+अवऩो मऱ्ऱॊरुवरुक्कु एऱ्कादु उबयविबूदि नादऩऩ तऩक्केयाम् तिरुत्तुऴाय् मालैयैत् तिरुमुडियिऩिऩ्ऱु तिरुवडिवरैयिल् अणिन्दु कॊण्डु तऩदु उबय विबूदि नायगत्तै विळक्कुगिऩ्ऱवऩ्। इदऱ्कुम् मेलाग अबौरुषेयमाऩबडियाले तोषलवलेसमुमिल्लाद वेदङ्गळॆल्लाम् ऎप्पोदुम् तऩ्ऩैये प्रदरऩमाग ओदुम्बडि विळङ्गुगिऩ्ऱवऩ्। इप्पडि सर्वादिगऩाय् अवाप्त समस्तगामऩुमाऩवऩुक्कुक् कूड ऒरु कैङ्गर्यमुण्डो? उण्डॆऩ्ऱालुम् अदु नित्यसूरिगळैप् पोऩ्ऱार् सॆय्वदागुमल्लदु मिगवुम् नीसऩाऩ नाऩ् सॆय्वदॊऩ्ऱागुमो' ऎऩ्ऱवाऱॆल्लाम् कलक्कम् पॆऱामलिरुप्पदे पेरदिगारम्। आगैयाल् ऎवऩुम् तुणिन्दु पणियिलिऴियवेण्डुमॆऩ्ऱबडि। तीर्त्तम्, पुष्पम्, तीबम् इवऱ्ऱैक् कीऴेयरुऩिऩदाल् स्ऩाऩासऩमुम् अलङ्गाराळऩत्तिऱ् सिऱिदुम् सॊऩ्ऩदाम्। इङ्गे अलङ्गरित्तलुम् अर्च्चऩैयुम् करुदिऩदाम्। मुदलडियाल् सर्वादिगत्वमुम्, इरण्डाम् अडियाल् सर्वबूर्त्तियाम् अवाप्तसमस्तगामत्वमुम् किडैक्कुमॆऩ्बर्। ऎन्द वेदङ्गळिल् विदिक्कप्पड सॆयल्गळैच् चॆय्दु पिऱर् पूर्णराग वेण्डुमो, अन्द वेदङ्गळॆल्लाम् इवऩैये प्रदाऩमाग ओदुवदाल् तऩ् पूर्णदैक्कु इवऩ् वेदत्तै ऎदिर्बार्प्पदिल्लै आगैयाले इवऩ् परिबूर्णऩ्। । वेद मुदल्वऩ्' ऎऩ्बदऱ्कु ‘सास्त्रयोनित्वात्’ 'सास्त्रयोऩित्वात्' ऎऩ्ऱविडत्तिले पोल, प्रादाऩमाग ओदप् पडुगिऩ्ऱवऩॆऩ्ऱदु पॊरुळ्। ‘तस्य एतस्य महत भूतस्य निच्वसितम् यत् रुक् वेतो यजूर्वेतः’ 'तस्य एदस्य महदो पूदस्य निच्वसिदम् यत् रुक् वेदो यजुर्वेद:' इत्यादिप्पडि वेदङ्गळिऩ् आविर्प्पावत्तिऱ्कुक् कारणमाऩवऩ् ऎऩ्ऱालुम् परिबूर्णऩॆऩक् किडैप्पदाम्। अक्नि इन्द्रादि तेवदैगळैच् चॊल्वदाऩालुम् मुक्कियमाग इवऩैये सॊल्लुमॆऩ्ऱदाले, अवर्गळुक्कॆल्लाम् पूर्त्तिक्कुक् कारणमाऩ परिबूर्णऩॆऩ्ऩलुमाम्। वेदङ्गळाले मुदल्वऩागच् चॊल्लप्पट्टदाल् इवऩ् परिबूर्णऩॆऩ्बदुमुण्डु। इव्विरण्डु अडिगळुम्, 'ऎदुवेदॆऩ्बणि' ऎऩ्ऱु अगल्वदऱ्कुक् कारणत्तैक् कुऱिप्पिडुगिऱदाम्। 'ऎदुवेदॆऩ्बणि ऎऩ्ऩादु' ऎऩ्बदऱ्कु अन्दरङ्ग कैङ्गर्यमुम् नाऩ् सॆय्यक् कूडियदिल्लै, पगिरङ्ग कैङ्गर्यमुमिल्लै ऎऩ्ऱु निऩैक्कामल् ऎऩवुम् पॊरुळ् कॊळ्वर्।  
+'मुदल्वऩुक्कु' ऎऩ्ऱ वरैयिलुळ्ळदै आट्चॆय्युम्' ऎऩ्ऱदोडुम् सेर्प्पदाम्। अप्पोदु अगलामैक्कु वेण्डुमदैक् कुऱिप्पदु मुऩ्ऩडिगळ्। 'पत्रम् पुष्यम्’ उयर्न्द वस्तुक्कळै ऎदिर्बारामल् तुळसीदळङ्गळै समर्प्पित्तालुम् पॆरिदाग निऩैक्किऩ्ऱवऩुक्कु सामक्रि विषयत्तिल् एऱ्ऱत्ताऴ्विल्लै ऎऩ्बदुबोल् अदिगार विषयत्तिलुम् एऱ्ऱत्ताऴ्विल्लै ऎऩ्ऱबडि। नाम् एदेऩुम् वाडल् तुळसियैच् चेर्त्तालुम् अदु तऩ् तिरुमेऩियिऱ् पट्ट मट्टिले तऴैत्तु वळर्वदागवुम् अऴगियदुम् कुळिर्न्ददुमागि, मेले वॆळ्ळम् वरुवदऱ्कु मुऩ्ऩे आऱ्ऱु मणलॆल्लाम् ईरमागिच् चिऩैयाऱु पडुवदुबोल् तेऩ् निरम्बप्पॆऱ्ऱु मेले तेऩैयुम् पॆरुक्कुम्बडि, तऩ् तिरुमेऩियिऩ् सक्तियिऩालुम् नम्मिडमुळ्ळ परिविऩालुम् सॆय्दुगॊळ्ळुम् सुजनसार्वबौमऩै आरादिप्पदु वॆगु सुलबमऩ्ऱो? मेलुम् ऎप्पोदुम् सर्ववेदवेत्यऩागै ऎदऱ्काग? अक्नि-इन्द्रादिगळै आरादिप्पवरुम् तऩ्ऩैये आरादिप्पदागच् चॆय्दु कॊळ्ळुगिऱाऩागैयाल् तऩ्ऩै ऎल्लोरुम् आरादिक्क वेण्डुम्, अगलवेण्डा वॆऩ्ऱु अरुळुगिऱाऩ् पोलुम्। आग नमक्कु वेदत्तिऩ् पॊरुळ् सरियाग मऩत्तिऱ्पट्टिरुन्दाल् वैदिग क्रियैगळ् यावुम् अवऩदु पणियेयाम्। अदुवेयऩ्ऱि, ‘यत् करोशि यत् अच्नासि’ 'यत् करोषियत् अच्नासि' ऎऩ्ऱु कीदैयिलरुळिऩबडियैक् कण्डाल् लौगिग सॆयल्गळॆल्लाङ्गूड अवऩ् पणिये। इप्पडि सर्वज सर्वगर्म समारात्यऩ् अवऩॆऩ्ऱबडि।  
+मदुवार्। अन्दादियाऩ तिरुवाय्मॊऴियिल् इङ्गु मगरम् मुदलिवॆङ्ङऩम्? मुऩ् पाट्टिऩ् ईऱ्ऱॆऴुत्तो, असैयो, सीरो, अडियो मेऱ्पाट्टिऩ् मुदलाऩाल् अन्दादियाम्। इङ्गे 'पुरिवदुवुम् पुगैबूवे' ऎऩ्ऱे मुऩ्बाट्टिऩ् मुडिवॆऩ्ऩिल्- अन्दादियावदु पॊरुळिसैयन्दादि, इयलिसैयन्दादि ऎऩ इरुवगैप्पडुम् इङ्गे पॊरुळिसैयन्दादि यॆऩ्बर्। इदऩ् मेलुम् पू ऎऩ्बदऱ्कुम् मदु ऎऩ्बदऱ्कुम् पॊरुळॊऩ्ऱो ऎऩ्ऩिल्, पूवुम् मदुवुम् वेऱाऩालुम् पूविऱ्कुम् मदुवुक्कुम् सेर्त्ति इरुप्पदे पोदुमॆऩ्बर्। वदुवार् ऎऩ ओदि पोरच्चेरुमॆऩ्बदुमुण्डु। वदु ऎऩ्बदु वदुवै ऎऩ्बदऩ् कडैक्कुऱैत्तलाय् मणम् ऎऩ्ऱ पॊरुळदॆऩ्बर्। वदु ऎऩ्ऱ सॊल्लुक्कु मदु पॊरुळॆऩ्बारुमुळर्। इप्पोदु ‘पूवे' ऎऩ्ऱविडत्तिलुळ्ळ वगरम् तॊडङ्गप् पॆऱ्ऱदाम्। इन्द वगरम् पोले, 'पुरिवदुवुम् पुगै पूवे' ऎऩ्ऱविडत्तिलुळ्ळ मगरमे तॊडङ्गप्पॆऱ्ऱु मदुवारॆऩ्ऱे पाडमागलामेयॆऩ्बर् सिलर्। 'पुरिवदु मावदु पूवे ऎऩ्ऱ पाडत्तै मुऩ्बाट्टिऱ् कॊण्डु, अङ्गुळ्ळ मगरमो, वगरमो इङ्गु मुदलिलॆऩ्बर् मऱ्ऱोर्। पऩ्ऩीरायिरप्पडियिल् पुरिवदुमामदु ऎऩ्ऱदे पुरिवदुमावदु ऎऩप् पिऴैयागप् पडिक्कप्पडुगिऱ तॆऩ्ऩलाम्। 'कऱ्पऩै सॆय्बवर् पुगैमदुवे' ऎऩ्ऱु मुऩ् पाट्टिलुम् कऱ्पऩै सॆय्यलाम्। मदु ऎऩ्ऱालुम् पू ऎऩ्ऱालुम् मदुनिऱैन्ददुऴाय्प् पूवे पॊरुळ् ऎऩ्बदाम्। २।  
+==
+</details>
 </details>

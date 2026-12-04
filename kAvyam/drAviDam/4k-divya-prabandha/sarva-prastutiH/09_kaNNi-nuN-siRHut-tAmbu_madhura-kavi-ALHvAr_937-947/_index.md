@@ -3,6 +3,117 @@ title = "+०९ कण्णिणुट्च्चिऱुताम्बु
 
 +++
 
+<details><summary>शठकोपः (En) - अवतारिका</summary>
+
+[[P1]] ॥ श्रीः॥  
+taniyan  
+अविदितविषयान्तरश्शठारे रुपनिषदामुपगानमात्रभोगः।  
+अपि च गुणवशात्तदेकशेषी मधुरकविर्हृदये ममाविरस्तु॥  
+
+avidita vishayAntara: SaThAre:
+
+upanishadAm upagAna-mAtra-bhoga: ।  
+
+api ca guNavaSAt tadekaSeshI
+
+madhurakavi: hrdaye mamAvirastu ॥  
+Meaning:  
+
+May Madhura Kavi AzhvAr be forever resident in my heart! Madhura Kavi is that celebrated AzhvAr, who had no interest in aiSvaryam, kaivalyam or Bhagavat-anubhavam since his mind was totally occupied by the thoughts about his AcAryan, Swamy NammAzhvAr. His AcAryan's sambandham was the only one that mattered to him. His sole enjoyment was the singing of the four prabandhams of Swamy NammAzhvAr every where as the four Tamil Vedams instead of studying the Upanishads or the divya prabandhams of other AzhvArs. Madhura Kavi considered Swamy NammAzhvAr as his Lord (Seshi) and with that Seshatva j~nAnam, he was forever engaged in the dhyAnam of the [[P2]] kalyANa guNams of "his Lord". May that illustrious Madhura Kavi, who celebrated his AcAryarn's prabhAvam through his "KaNNinuN siRuttAmpu" prabandham be the revered occupant of my heart lotus!
+
+Tamil taniyan
+
+वेऱॊऩ्ऱुम् नाऩऱियेऩ् वेतम्तमिऴ्चॆय्त  
+माऱऩ् चटकोपऩ् वण्कुरुकूर् - एऱॆङ्कळ्  
+वाऴ्वामॆऩ्ऱॆत्तुम् मतुरकवियार् ऎम्मै  
+आळ्वारवरे यरण्.  
+
+vERu onRum nAnaRiyEn vEdam tamizh seyta mAran saDakopan vaN kurukUr - ERengaL vAzhvAm enRu Ettum madurakaviyAr emmai ALvAr avarE araN.
+
+Meaning:  
+
+Madhura Kavi AzhvAr is our Lord. He is our refuge. He is the one, who declared that his mind will not focus on any thing except Swamy NammAzhvAr. He is the one, who declared emphatically that Swamy NammAzhvAr, born at TirukkurukUr in the vamsam of MaaRan and who blessed us with the essence of Sanskrit Veda-VedAntams in Tamil language, is the sustenance for his kulam. That Madhura Kavi is our Swamy and the cause for our sustenance. Swamy Desikan’s prabandha sAram taniyan on Madhura Kavi
+
+तेऱिय माञाऩमुटऩ् तिरुक्कोळूरिल्  
+चित्तिरैयिल् चित्तिरैनाळ् वन्तु तोऩ्ऱि  
+आऱिय नल्लऩ्पुटऩे कुरुकूर्नम्पिक्कु  
+[[P3]] अऩवरतम् अन्तरङ्क अटिमै चॆय्तु  
+माऱऩैयल्लाल् ऎऩ्ऱुम् मऱन्तुम् तेवु  
+मऱ्ऱऱियॆऩुमतुरकविये, नी मुऩ्  
+कूऱिय कण्णिनुण् चिऱुत्ताम् पतऩिऱ् पाट्टुक्  
+कुलवु पतिऩॊऩ्ऱुमॆऩक्कु उतवु नीये.  
+
+SwAmi deSikan - tiruvendipuram (Thanks: SrI Srivallabhan Rajagopalan) tERiya mAj~nAnamuDan tirukkOLUril cittirayil cittirai nAL vantu tOnRi ARiya nalanpuDanE kurukUr nampikku anavaratam antaranga aDimai seytu [[P4]] mARanai allAl enRum maRantum tEvu maRRaRiyEn enum madura kaviyE, nI mun kURiya kaNNinuN siRuttAmpu ataniR pATTukkulavu patinonRum enakku utavu nIyE.
+
+Meaning:  
+
+Oh Madhura Kavi born in the month of Cittirai in Cittirai nakshatram at TirukkOLUr with clear j~nAnam and who performed antaranga kaimkaryam for Swamy NammAzhvAr with intense devotion and without let! You declared that you do not know of any gods other than Swamy NammAzhvAr. Please bless me now with the j~nAnam about the eleven pAsurams of Your aruLicceyal (blessed work) KaNNinuN siruttAmpu that you blessed the world earlier. Comments: Even when KrshNa ParamAthmA was living at DvArakA during his (Madhura kavi's) lifetime, he did not seek BhagavAn's feet for Prapatti based on his conviction that he has to approach the Lord through a sadAcAryan and hence he waited for Swamy NammAzhvAr's avatAram to perform Prapatti at His sacred feet. He considered thereafter that his AcAryan's sacred feet alone are his tAraka-poshaka bhAgyam and performed uninterrupted kaimkaryam to his AcAryan. Through this act, Madhura Kavi showed the world the ancient, auspicious and safe route (tol vazhi) of AcArya bhakti even over bhagavat bhakti. Madhura Kavi thus pointed out that even with the greatest bhakti to BhagavAn, those who do not approach Him through a sadAcAryan will not be redeemed. Madhura Kavi instructed us on this very important doctrine for the first time (nI mun kURiya) through his Prabandham.
+
+Introduction  
+चैत्रे चित्रा समुद्भूतं पाण्ड्य देशे गणांसकम्।  
+श्री पराङ्कुश सत्भक्तं मधुरं कविमाश्रये॥  
+
+[[P5]] caitre citrA samudbhUtam pANDya deSe gaNAmsakam
+
+SrI parAnkuSa satbhaktam madhuram kavimASraye ॥  
+
+Madhura Kavi AzhvAr is KumudAmsar and was born in dvApara Yugam, ISvara samvatsaram, Cittirai month, Sukla EkAdasi Friday, when the citrA nakshatram was in ascendance. He was born in the divya desam of TirukkoLUr to a pUrva SikhA Brahmin couple. Lord Krishna was still in DwArakA at that time. Madhura Kavi mastered his SAkai of sAma Vedam and went thereafter on a divya desa yAtrA to northern part of India. He was at AyodhyA during this trip and one night he saw a bright light in the southern sky. He traveled south by night to find out more about this extraordinary jyoti. Madhura Kavi traced this divine jyoti as arising from a sixteen year old NammAzhvAr lost in deep yogic trance inside the hollow of a tamarind tree inside the temple of TirukurukUr Adikesava PerumAL.
+
+Madhura Kavi was intrigued at the stillness of NammAzhvAr, who had no interaction whatsoever with the outside world. NammAzhvAr was taking neither food nor water. Madhura Kavi stood with folded hands before this still NammAzhvAr and asked him the question: "If the soul born of matter (settatin vayiRRil siRiyatu piRantAl), what will it eat and where will it rest (ettai tinRu engE kiDakkum?)?
+
+NammAzhvAr woke up from his trance on hearing this question and answered: "It eats That and there it rests (attai tinRu angE kiDakkum)". Madhura Kavi immediately realized that NammAzhvAr was "eating" - the Divine -spoken of by Upanishads as the food of mystics - (attai tinRu) and was living in that Divinity (angE kiDakkum) , even if he had taken birth in the mortal body (settatin vayiRRil) as "a siRiyatu" (jIvan).NammAzhvAr was describing that emancipated souls are rooted in God and that God is its food, water, breath, mind and bliss. This profound statement made Madhura Kavi realize the greatness of Swamy NammAzhvAr and begged Him for acceptance as a disciple. [[P6]] Madhurakavi AzhwAr and SwAmi nammAzhwAr Swamy NammAzhvAr initiated Madhura Kavi in Bhakti and Prapatti mArgams and taught Madhura Kavi all His divya sUkti-s. The elated and fulfilled Madhura Kavi took refuge at the sacred feet of Swamy NammAzhvAr alone and treated him as his sarvam (Father, Mother, Master and God). Madhura Kavi spent the rest of his life serving Swamy NammAzhvAr and singing his divya Prabandhams and spreading the message of Swamy NammAzhvAr to the world. Madhura Kavi has immortalized his AcArya bhakti in a prabandham known as “KaNNinuN siRuttAmpu", which is known for its celebration of AcArya Bhakti. There are only eleven pAsurams in this divya prabandham.
+
+Madhura Kavi AzhvAr's prabandham This AzhvAr sought no identity other than being the disciple of Swamy NammAzhvAr; he is revered hence by us as one of the 12 AzhvArs. The other eleven AzhvArs had mystic visions of the Lord and celebrated the ananta kalyANa guNams of the divya dampatis and performed their prapattis to them. Madhura Kavi on the other hand placed AcArya kaimkaryam/AcArya-abhimatam (devotion to and surrender at AcAryarn's feet) above every thing else including [[P7]] Bhagavat dhyAnam and kaimkaryam.
+
+In this context, it is appropriate to examine the importance of an AcAryA. SrI U.Ve. ChetlUr SrivatsAngAcchAr Swamy, a direct disciple of SrI U.Ve. UttamUr Swamy quotes a taittrIya AraNyaka mantram in the context of the ills that come the way of one, who abandons his/her AcAryarn:
+
+यस्तित्याज्य सखिविदं सखायम्। न तस्य वाच्यपि भोगो अस्ति।  
+यदीं श्रृणोत्यलकम् श्रृणोति। न हि प्रवेद सुकृतस्य पन्थामिति।  
+yastityAjya sakhividam sakhAyam । na tasya vAcyapi bhogo asti ।  
+yadIm SrNotyalakam SrNoti । na hi praveda sukrtasya panthAmiti ।  
+Meaning:  
+
+Those who abandon their AcAryA-s, who performed sadupadesam for them about Veda-VedAntam, will not be blessed with j~nAnam/scholarly skills in future births. Whatever he/she heard here will also become fruitless and incorrect.
+
+Importance of AcArya bhakti The Lord does not accept one without AcArya sambandham. This is one of the cardinal doctrines of our siddhAntam. The Upanishads through their upadesams (AcArya devo bhava - taittirIyam) emphasize the importance of an AcAryA. Great AcAryA-s of our tradition have practiced the greatness of AcArya kaimkaryam and have celebrated the extraordinary importance of AcArya kaimkaryam in their SrI sUktis: (1) devamiva AcAryarm upAsIta --- Apastampa Rshi (Worship the AcAryA as the Lord Himself)
+
+(2) AcAryardiha devatAm samAdhikam anyAm na manyAmahe -– Swamy Desikan (Here on this earth, we do not consider any Gods equal or superior [[P8]] to my AcAryan).
+
+(3) gurureva param brahma, gurureva parAgati: gurureva parA vidyA, gurureva parAyanam gurureva para: kAma:, gurureva param danam (One's AcAryan is verily God; He is the ultimate refuge. He is the supreme knowledge; He alone is to be extolled. He is the one to be coveted supremely; He is the supreme wealth).
+
+In view of the paramount importance of AcArya bhakti, many pUrvAcAryAs like Nanjeeyar, NampiLLai, Periya VaaccAn PiLLai, Azhagiya MaNavALa PerumAL NaayanAr, Swamy Desikan (now extinct Madhura Kavi hrdayam), TirukkuDantai Desikan and others have blessed us with superb vyAkyAnams for Madhura Kavi AzhvAr's divya prabandham.
+
+Swamy Desikan's moving tribute to Madhura Kavi There are 11 pAsurams in KaNNinuN siRuttAmpu prabandham of Madhura Kavi. The last pAsuram is a Phala sruti describing the fruits of reciting this prabandham. In the rest of the ten pAsurams, Madhura Kavi conceded that all the relationships that he should have with BhagavAn are instead with Swamy NammAzhvAr. Swamy Desikan captured this unique disposition of Madhura Kavi in one insightful pAsuram of his adhikAra sangraham:
+
+इऩ्पत्तिल् इऱैञ्चुतलिल् इचैयुम् पेऱ्ऱिल्  
+इकऴात पल्लुऱविल् इराकम् माऱ्ऱिल्  
+तऩ्पऱ्ऱिल् विऩैविलक्किल् तकवोक्कत्तिल्  
+तत्तुवत्तै युणर्त्तुतलिल् तऩ्मै याक्किल्  
+अऩ्पर्क्के अवतरिक्कुमायऩ् निऱ्क  
+अरुमऱैकळ् तमिऴ्चॆय्ताऩ् ताळे कॊण्टु  
+[[P9]] तुऩ्पऱ्ऱ मतुरकवि तोऩ्ऱक् काट्टुम्  
+तॊल्वऴिये नल्वऴिकळ् तुणिवार्कट्के.  
+
+inbattil iRaincutalil isaiyum pERRil ikhazhAta pal uRavil irAgam mARRil tan paRRil vinai vilakkil takavOkkattil tattuvattai uNarttutalil tanmai Akkil anbarkkE avatarikkum Ayan niRka arumaRaikaL tamizh seytAn tALE koNDu tunpaRRa madura Kavi tOnRak kATTum tol vazhiyE nal vazhikaL tuNivArkaTkkE.
+
+pada uRai (Word by word meanings)
+
+inbattil - in gaining (experiencing) bliss iRaincutalil - in performing SaraNAgati isaiyum pERRil - in granting desired purushArthams ikazhAta pal uRavil - in sustaining many types of durable relationships irAgam mARRil - in destroying attachment to other matters tan paRRil - in giving His hand (j~nAnak kai)
+
+vinai vilakkil - in banishing the pApa–puNyams takavavu Okkattil - in exhibiting deep compassion (dayA)
+
+tattuvattai uNarttutatil - in generating clear j~nAnam [[P10]] AzhwAr-s and AcAryA-s at tirukkacchi Thanks: SrI AMR Kannan tanmai Akkil - in blessing the jIvan with many qualities similar to His (above ten being the anugrahams of the Lord for the jIvan)
+
+anbarkkE - That Lord, who incarnates in this world avatarikkum - solely for those, who have bhakti for Him Ayan niRka - while that Sulabha-GopAlan is waiting to bless him (Madhura Kavi) with His anugraham, Madhura Kavi let go of Him aru maRaikaL tamizh SeythAn tALE koNDu - and took refuge instead at the sacred feet of Swamy NammAzhvAr - who transformed the Sanskrit VedAs into pure Tamil -- for gaining the above ten anugrahams granted normally by the Lord Himself tunpu aRRa madura kavi tOnRak-kATTum tol vazhiyE tuNivArkaTkku nal vazhikaL - That ancient path (AcArya abhimatam) traveled by Madhura Kavi and [[P11]] described in his prabandha pAsurams for the benefit of the people of this world is the noblest path to be traveled by those with unalloyed AcArya viSvAsam.
+
+Madhura Kavi was born before Swamy NammAzhvAr, when Lord had incarnated as KrshNa bhagavAn and He was ruling from DvArakA. This was at the end of dvApara Yugam. Swamy NammAzhvAr was born on the 43rd day of Kali Yugam that follows dvApara yugam. While the Lord was in this world, Madhura Kavi did not elect to seek Him out, but waited and sought refuge later at Swamy NammAzhvAr's TiruvaDi deliberately. He sought all the ten anugrahams normally granted by the Lord from his AcAryan, Swamy NammAzhvAr, since AcAryA was every thing for Madhura Kavi and he restricted all his sambandham to his AcAryan. The ASrayaNam of his AcAryan was the only thing that mattered to Madhura Kavi. He performed upadesam for us that without AcArya sambandham and ASrayaNam, bhakti and prapatti would not become fruitful. As a tattva j~nAni, Madhura Kavi practiced the truism, "AcAryarvattayA muktau" (because of having a sadAcArya sambandham alone, one gains moksha siddhi).
+
+Swamy Desikan thus summarized in his inimitable way the essence of Madhura Kavi's ten pAsurams and the noblest of paths advocated by him for our ujjIvanam.
+
+aDiyEn will now cover the meanings of the individual pAsurams of Madhura Kavi's prabandham of KaNNinuN siRuttAmpu without detailed commentaries. Srimad 45th paTTam Azhagiya Singar has blessed us with splendid kAlakshepam on “KaNNinuN siRuttAmpu” few years back and it has been released in the form of a set of nine MP3 CDs. Here, in His inimitable SailI, SrI nArAyaNa yatIndra MahA Desikan blesses us with an understanding of the deep meanings of the different words chosen by Madhura Kavi AzhvAr to celebrate his AcAryan in his Prabandham. You can acquire these MP3 recordings online from the Ahobila Mutt Portal under the menu Services/bookstore at: http://www.ahobilamutt.org [[P12]] SwAmi nammAzhwAr on vimAnam - tirukkovilur 12 [[P14]] Swami NammAzhwAr - Satyagalam
+
+[[P15]] ॥ श्रीः॥
+</details>
 
 ## ०१ कण्णिनुण् शिऱुत्ताम्बिनार्
 
@@ -89,6 +200,22 @@ and say his name, nectar will spring from my tongue:
 
 भगवन्तनन्ने नेरवागि आश्रयिसुवुदक्किन्तलू भगवन्तन भक्तरन्नु, पादसेवकरन्नु आश्रयिसि, अवर सेवॆ माडि, अवर मार्गवन्नु हिडियुवुदे लेसु ऎन्दु हेळिदन्तॆये\!
 </details>
+
+<details><summary>शठकोपः (En)</summary>
+
+कण्णिनुण्चिऱुत्ताम्पिऩाल् कट्टुण्णप्-  
+पण्णिय पॆरुमायऩ्, ऎऩ्ऩप्पऩिल्  
+नण्णित्तॆऩ्कुरुकूर् नम्पियॆऩ्ऱक्काल्  
+अण्णिक्कुम् अमुतूऱुम् ऎऩ् नावुक्के.  
+
+kaNNinuN siruttAmpinAl kaTTuNNappaNNiya perumAyan, ennapppanil naNNittenkurukUr nampi enRakkAl aNNikkum amudURum en nAvukkE.
+
+Setting aside the incomparably wonderful Lord Father, who permitted Himself to be tied down to the mortar by His mother (YaSodA) with a multi-knotted, small cord, aDiyEn has sought refuge at the sacred feet of the guNaparipUrnar (Nampi), the sage of TirukkurukUr. The very recital of his holy name activates the spring of nectar in my tongue, which until now has been engaged in the enjoyment of inferior anubhavams.
+
+siRuttAmpu is recognized by SrI K.C. VaradAchAri as devotion, which is of the form of a small cord capable of binding the world - enveloping Godhead VishNu, the wonder of wonders, mAyAvi.
+
+[[P16]] SwAmi nammAzhwAr - tirukkacchi Thanks: SrI Keshava Bhashyam
+</details>
 </details>
 
 ## ०२ नाविनाल् नविऱ्ऱि
@@ -166,6 +293,18 @@ I wander and sing sweet songs about him:
 
 गुरुवे शिऱुत्ताम्बु आगुवनु. भगवन्तनिगू शिष्यनिगू अगलदिरुव सम्बन्धवन्नु ऒदगिसुववनु गुरुवे.
 </details>
+
+<details><summary>शठकोपः (En)</summary>
+
+[[P17]] नाविऩाल्नविऱ्ऱि इऩ्पमॆय्तिऩेऩ्  
+मेविऩेऩ् अवऩ्पॊऩ्ऩटि मॆय्म्मैये  
+तेवुमऱ्ऱऱियेऩ् कुरुकूर्नम्पि  
+पाविऩिऩ्ऩिचै पाटित्तिरिवऩे.  
+
+nAvinAl naviRRi inpam eytinEn mEvniEn avan ponnaDi meymmaiyE tEvu maRRaRiyEn kurukUr nampi pAvin innicai pADittirivanE.
+
+Eulogizing him (Swamy NammAzhvAr) with my tongue, aDiyEn has gained all auspiciousness (viz.), the boon of reaching his golden feet. Indeed aDiyEn knows of no other deivam other than my Nampi (Swamy NammAzhvAr). aDiyEn will wander everywhere singing sweetly the holy pAsurams of my Nampi. SrI K.C. VaradAchAri comments that AcArya worship leads to God-realization. AcAryA is recognized by him as the small cord that binds us to the infinite Divine.
+</details>
 </details>
 
 ## ०३ तिरिदन्दाहिलुम् देवपिरानुडै
@@ -237,6 +376,18 @@ that will be the most wonderful thing I could ever have:
 गुरुसेवॆयिन्द, गुरुनिष्ठॆयिन्द साध्यवागद्दु उण्टे? दुर्लभवाद भगवन्तन दर्शनवे लभ्यवागुवुदु.
 
 गुरुवू सह नमगॆ लभ्यविरुवाग भगवन्तन दर्शन माडिसुववनादरू पूजारि, विद्यादात, गायित्रि उपदेशक्ज इवरिगिन्त हिरिय अदु अदन्नु कर्तव्यवॆन्दे बगॆदाग अवन निर्लिप्ततॆयिन्द गैय्युव भक्तिरिगोस्कर भरन्यास, शरणागति ऎम्बुदु अवनन्नु आचार्य मात्रवल्लदॆ परमात्मन समत्वदल्लि निवेदिसुव अधिकार रूढनागिरुत्तानॆ. अदरिम्दले गुरुब्रह्म-गुरुऎविष्णु-गुरुदेवो महेश्वरः-गुरु साक्षात् परब्रह्म ऎन्नुवुदु- इदे धर्मन्यायगळ सूक्ष्म- श्रीवैष्णवरिगॆ बहळ मुख्यवादुदु आचार्य उपासन-भक्ति.
+</details>
+
+<details><summary>शठकोपः (En)</summary>
+
+[[P18]] तिरितन्ताकिलुम् तेवपिराऩुटैक्  
+करियकोलत् तिरुवुरुक्काण्पऩ् नाऩ्  
+पॆरियवण्कुरुकूर् नकर् नम्पिक्का-  
+ळुरियऩाय्, अटियेऩ् पॆऱ्ऱ नऩ्मैये.  
+
+tiritantAkilum dEvapirAnuDaik kariyakOlat tiruvurukkANpan nAn periya vaN kurukUr nakar nampikku, AL uriyanAy, aDiyEn peRRa namimaiyE.
+
+Wandering thus singing my AcAryan's prabandhams, aDiyEn has gained the saubhAgyam of the vision of the neela-megha SyAmaLa PerumAL adorning SrI Devi on His chest. This is indeed the supreme corollary gain attained by aDiyEn through total devotion to my AcAryan, TirukkurukUr Nampi.
 </details>
 </details>
 
@@ -320,6 +471,20 @@ and he is my mother, my chief and my ruler:
 
 गुरुवन्ने नम्बि देवरन्नू सह आ मट्टदल्लि नम्बदॆ इद्दुदरिन्द अवर आचार्यभक्ति बहळ दॊड्डदु मत्तु गुरुं प्रकाशयेत् धीमान् अदरिन्द इवर पाशुरगळु प्रबन्धपारायण माडुववरिगॆ बहळ अमोघवादुदु.
 </details>
+
+<details><summary>शठकोपः (En)</summary>
+
+[[P19]] नऩ्मैयाल्मिक्क नाऩ्मऱैयाळर्कळ्  
+पुऩ्मैयाकक् करुतुवरातलिऩ्  
+अऩ्ऩैयायत्तऩाय् ऎऩ्ऩैयाण्टिटुम्  
+तऩ्मैयाऩ्, चटकोपऩॆऩ् नम्पिये.  
+
+nanmaiyAl mikka nAn maRaiyALarkaL punmaiyAkak karutuvar Atalin annaiyAy attanAy ennnai ANDiDum tanmaiyAn, saDakOpan en nampiyE.
+
+Those devout Scholars and paramikAntis well versed in the four VedAs ,who recognize the Lord as both prApakan and prApyam (means and goal) might think low of aDiyEn and will abandon me as one, who could not be saved. Knowing this fully well, my Swamy with the name of SaThakopa Nampi has rushed to save me and has become my Mother, Father and my ruling Lord and removed all my sorrows. He has become thus every thing to me.
+
+[[P20]] SwAmi nammAzhwAr (Thanks: www.ranganatha.org)
+</details>
 </details>
 
 ## ०५ नम्बिएन् पिऱर्
@@ -400,6 +565,18 @@ filled with pure golden palaces, and I dance there:
 
 मधुरकवि आऴ्वाररु हेळुत्तारॆ" शठगोपनु ननगॆ गुरुवागि लभिसुववरॆगॆ, नानु हलवारु सज्जनर शुश्रूषॆ माडिदॆ. अवर सद्गुणगळन्नू सुज्ञानवन्न्य् अनुकरणमाडि उज्जीवनगॊळ्ळलु यत्निसिदॆ. अवर स्त्रीयरन्नूआश्रयिसिदॆ. आदरॆ, अवुगळिन्द ननगॆ हॆच्च्य् प्रयोजन लभिसलिल्ल. तिरुकुरुहूरिन पवित्रात्मनाद शठगोपन दर्शनवाद बळिक, आतन विश्वासक्कॆ नानु पात्रनॆनिसिकॊण्ड बळिक, नानु आ महामहिमन पादसेवकनॆनिसिकॊळ्ळुव अपरूपवाद भाग्य दॊरॆयितु. अदॊन्दु अलभ्यलाभवे\! अदरिन्द, ननगॆ हिडिसलारदष्टु आनन्दवागिदॆ. नानु कुणिदाडुवन्तागिदॆ.
 </details>
+
+<details><summary>शठकोपः (En)</summary>
+
+[[P21]] नम्पिऩेऩ् पिऱर्नऩ्पॊरुळ् तऩ्ऩैयुम्  
+नम्पिऩेऩ् मटवारैयुमुऩ्ऩॆलाम्  
+चॆम्पॊऩ्माटत् तिरुकुर्कूर् नम्पिक्कु  
+अऩ्पऩाय्, अटियेऩ् चतिर्त्तेऩिऩ्ऱे.  
+
+nampinEn piRar nan poruL tannaiyum nampinEn maDavAraiyum munelAm sempon mADat tirukkUr nampikku anpanAy, aDiyEn satirttEn inRE.
+
+Until now, aDiyEn coveted other's wealth and went after it; aDiyEn desired women as my objects of bhogam. Today , after seeking refuge at the sacred feet of the AzhvAr of TirukkurukUr with its golden mansions, aDiyEn has become his servant and devotee and thus become a realized soul. Until now, aDiyEn was an ignoramus chasing unworthy things and after the prapatti at SaThkopan's holy feet, aDiyEn has abandoned the pursuit of artham as well as kAmam and has acquired svarUpa j~nAnam to seek moksha siddhi with his paramopakAram.
+</details>
 </details>
 
 ## ०६ इन्ऱु तॊट्टु
@@ -470,6 +647,18 @@ will not disgrace me:
 ९७
 
 मधुरकवि आऴ्वाररु हेळुत्तारॆ- वेदविद्यापरङ्गतरू सन्मार्गप्रवर्तकरू आद वैदिकरु नन्न विषयदल्लि माडिद्देनु? ऎल्ल दुर्गुणगळू रूपगॊण्डवनु नानॆन्दु, नानु बलुकॆट्टवनॆन्दु, नन्नन्नु निन्दिसिदरु. उपेक्षिसिदरु. ननगॆ मेलुकोरलिल्ल. नन्न कैबिट्टरु, तिरुकुरुहूरिन पवित्रात्मनु नन्न भाग्यवशात् नन्न स्वामियादनु. आतनु नन्नन्नु तन्न शिष्यनागि ऒप्पिदनु. ऎन्दिगू यावकारणक्कू नन्नन्नु निन्दिसदॆ, नन्न अभ्युदयवन्नु कोरिदनु. नानु ई नन्न गुरुविन कीर्तियन्नु हॊगळिहाडलु ननगॆ अनुमतिकॊट्टनु. कण्डिरा, ई नन्न स्वामिय हिरिमॆयेनॆन्दु?
+</details>
+
+<details><summary>शठकोपः (En)</summary>
+
+[[P22]] इऩ्ऱुतॊट्टुम् ऎऴुमैयुमॆम्पिराऩ्  
+निऩ्ऱुतऩ्पुकऴ् एत्तवरुळिऩाऩ्  
+कुऩ्ऱमाटत् तिरुक्कुरुकूर्नम्पि  
+ऎऩ्ऱुमॆऩ्ऩै इकऴ्विलऩ्काण्मिऩे.  
+
+inRu toTTum ezhumaiyum empirAn ninRu tanpukazh Etta aruLinAn kunRa mADat tirukkurukUr nampi enRum ennai ikazhvilan kANminE.
+
+From here on and for all times to come, aDiyEn has been blessed by my Swamy (SaThakopan) to have the auspicious j~nAnam to sing about his glories and his prabandhams in a spirit of svayam-prayojanam. My Swamy hailing from TirukkurukUr known for its mighty mansions will never abandon me and will shower his grace on me always (atra paratra cApi nityam yadIya caraNam madIyam). aDiyEn has gained vivekam through his abundant grace and therefore have attained the bhAgyam of svarUpa-AvirbhAvam.
 </details>
 </details>
 
@@ -549,6 +738,18 @@ from Sadagopan, the wonderful Tamil poet:
 
 सद्गुरुविन कटाक्ष शिष्यन मेलॆबिद्दरॆ, शिष्यनु परिशुद्धनागुवनु. जन्मजन्मान्तरगळिन्द कूडिबन्द अवन पापराशियॆल्ल सुट्टुभस्मवागुवुदु. इदॆन्थ महोपकार\! शिष्यनु ऎष्टु कृतज्ञनागिरबेको\! शठगोपरु मधुरकविगळन्नु तम्म शिष्यरन्नागि स्वीकरिसिदरु. गुरुगळिन्द तमगाद महोपकारक्कॆ गुरुगळु रचिसिद पाशुरगळन्नु हाडि प्रकटगॊळिसि, ज्ञानप्रसार माडि, अवरन्नु हॊगळिहाडि, तम्म कृतज्ञतॆयन्नु व्यक्तपडिसुत्तारॆ.
 </details>
+
+<details><summary>शठकोपः (En)</summary>
+
+[[P23]] कण्टुकॊण्टॆऩ्ऩैक् कारिमाऱप्पिराऩ्  
+पण्टैवल्विऩै पाऱ्ऱियरुळिऩाऩ्  
+ऎण्टिचैयुम् अऱियवियम्पुकेऩ्  
+ऒण्टमिऴ्च् चटकोपऩरुळैये.  
+
+kaNDu koNDu ennaik kAri mARappirAn paNDai valvinai pARRi aruLinAn eN dicaiyum aRiya iyampukEn oN tamizh saDakopan aruLaiyE.
+
+My Swamy SaThakopan, the suprajA of Kaari belonging to the MaaRa vamsam has opened his eyes and looked at me standing in front of him with folded palms (anjali mudrA). With his divya kaTAksham, he has chased away all my age-long sins (anAdi karma-s) and out of his incomparable krpA has accepted me as his dearest disciple. Wherefore, I proclaim aloud my love and gratitude for his mahopakAram of banishing all of my upAya virodhis through singing of his great prabandhams set in beautiful Tamil language in all eight directions of this earth for the redemption of one and all.
+</details>
 </details>
 
 ## ०८ अरुळ् कॊण्डाडु
@@ -625,6 +826,18 @@ His giving his blessing is the best thing in the world:
 नाल्कु शाखॆ मत्तु असङ्ख्यातवाद उपशाखॆगळिन्द कूडिद वेदवन्नु ओदि तिळिदु, पारङ्गतरागलु ऎल्लरिगू शक्यवू इल्ल, साध्यवू इल्ल. ऒन्दे शाखॆय अध्ययक्कादरू ऎण्टु वर्षगळु श्रमवहिसि श्रद्धाभक्तियिन्द गुरुविन अनुग्रहदिन्द आगुवदॆन्दु तिळिदवरु हेळुवरु-कवियादरू, वेदगळिन्द निन्न बाळॆम्बुदु नेति, नेति ऎन्दु हेळिबिट्टिरुवनु. अस्त्रीति ब्रह्मवेद चेत् ऎन्दरु वेदाध्ययन सम्पन्नरु. आदरॆ प्रबन्धवादरो अवुगळ सारवन्नु ऎल्लरिगू तिळिसिदॆ.
 
 आऴ्वाररु मधुरवाद तमिळुभाषॆयल्लि साविरक्कू हॆच्चिन पाशुरगळल्लि भगवन्तन स्वरूप, रूप,गुण,विभूतिगळन्नॆल्ला विवरिसि हाडिद्दारॆ. अदन्नॆल्ल ओदि,केळि,हाडि,आनन्दिसलु ऎल्लरिगू अनुकूलवागिदॆ. आऴ्वारर करुणॆयू अनुग्रहवू ई लोकदल्ले बहळ अतिशयवादद्दु.
+</details>
+
+<details><summary>शठकोपः (En)</summary>
+
+[[P24]] अरुळ्कॊण्टाटुम् अटियवरिऩ्पुऱ  
+अरुळिऩाऩ् अव्वरुमऱैयिऩ्पॊरुळ्  
+अरुळ्कॊण्टु आयिरमिऩ्तमिऴ्पाटिऩाऩ्  
+अरुळ्कण्टीर् इव्वुलकिऩिल्मिक्कते.  
+
+arul koNDADum aDiyavar inpuRa aruLinAn avvarumaRaiyin poruL aruL koNDu Ayiram in tamizh pADinAn aruL kaNDIr ivvulakinil mikkatE.
+
+HH prakrtam SrImad azhagiya singar with sishyAs under the tiruppuLiyAzhwAr tirukkurukUr [[P25]] My Swamy out of his matchless dayA for every one has blessed them with the esoteric meanings of Vedams through his Tamil divya prabandhams (drAviDa Vedam) in a language that they can understand. He included adhikAris (qualified ones) and anadhikAris for the recital of the Sanskrit Vedams to receive this anugraham of singing about the ananta kalyANa guNams of SrIman nArAyanan in Tamil. His compassion for the suffering people of this world, which led to the creation of his thousand beautiful pAsurams of TiruvAimozhi is matchless in all the worlds. He thus spread the teachings of the ancient VedAs and out of his love for the people sang them in their language (Tamil). HH prakrtam SrImad azhagiya singar offering prayers to TirukkurukUr SaThakopar.
 </details>
 </details>
 
@@ -709,6 +922,18 @@ is the greatest love I can receive: CHECK
 
 इल्लिन स्पर्धॆगॆ अवर त्यागवे मुख्यवादद्दु. हेगॆन्दरॆ वैराग्य हेगॆ सन्यासक्को हागॆ ऎन्दु काणुत्तॆ- भॊगेरोग भयं, कुले ख्याति भयं-आसरे वैराग्यदल्लि याव भयवू भोगगळं पडॆयदवरु योगगळं नटिपरु अल्ल. धीरत्वदिन्द कूडिद वैराग्य बेकादुदु. कारण सत्यपराक्रमि, सत्यसङ्कल्पनाद सीतारामने अल्लवे स्पर्धिनेत्र प्रसन्नं-
 </details>
+
+<details><summary>शठकोपः (En)</summary>
+
+[[P26]] मिक्कवेतियर् वेतत्तिऩुट्पॊरुळ्  
+निऱ्कप्पाटि ऎऩ्नॆञ्चुळ् निऱुत्तिऩाऩ्  
+तक्कचीर्च् चटकोपऩ्नम्पिक्कु, आट्-  
+पुक्ककातल् अटिमैप्पयऩऩ्ऱे  
+
+mikka vediyar vedattin uTporuL niRkap pADi en nencuL niRuttinAn takkacIr saDakOpan nampikku, Atpukkak kAdal aDimaip payananRE.
+
+My Swamy has fixed in my mind the inner meanings of the Vedams (bhAgavata Seshatvam and AcArya nishThai) in an unshakable manner. He has fixed in my mind the doctrine that AcArya and bhAgavta kaimkaryams are the parama purushArthams taught by the ancient VedAs as their inner meaning. Therefore, loving and dedicated kaimkaryam to my Swamy, SaThakopan, and him alone will be the adequate return for his immeasurable anugraham to aDiyEn.
+</details>
 </details>
 
 ## १० पयनन्ऱाहिलुम् पाङ्गलराहिलुम्
@@ -786,6 +1011,20 @@ worshipping his ankleted feet:
 
 मधुरकवि आऴ्वाररु हेळुत्तारॆ- ई शिष्यनिन्द निमगॆ याव विधवाद सेवॆय फलविल्लवादरू, नन्नन्नु निम्म शिष्यनन्नागि स्वीकरिसुवुदक्कॆ निमगॆ ऒप्पिगॆयिल्लदिद्दरू, नन्न मेल्मॆगागिये नानु निम्मल्लि सेवॆमाडबयसुत्तेनॆ. इदरिन्द नन्न अनुष्ठानगळु शुद्धिगॊळ्ळुवुवु. नन्न स्वार्थक्कागिये नानु निम्म श्रेष्ठ तिरुवडिगळ सेवॆयल्लि तॊडगुत्तेनॆ. नन्न ईप्रयत्नदिन्दलादरू निम्म दिव्यतिरुवडिगळल्लि ननगॆ भक्तिगौरवगळु हॆच्चलि\!
 </details>
+
+<details><summary>शठकोपः (En)</summary>
+
+[[P27]] पयऩऩ्ऱाकिलुम् पाङ्कलराकिलुम्  
+चॆयल्नऩ्ऱाकत् तिरुत्तिप् पणिकॊळ्वाऩ्  
+कुयिल्निऩ्ऱार्पॊऴिल्चूऴ् कुरुकूर्नम्पि!  
+मुयल्किऩ्ऱेऩ् उऩ्तऩ् मॊय्कऴऱ्कऩ्पैये.  
+
+payan anRAkilum pAnkalarAkilum ceyal nanRAkat tiruttip paNi koLvAn kuyil ninRAr pozil sUzh kurukUr nampi!
+
+muyalkinREn un tan moykazhaRkanpaiyE.
+
+swami nammAzhwAr at SrI varadar’s tiruvaDi after mokshAnugraham tirukkacchi [[P28]] Oh my Swamy from TirukkurukUr, known for its fertile groves, where the nitya sUris (forever liberated ones) take the form of nightingales and sing sweetly your divya-prabandha pAsurams! You are enjoying the bliss of paripUrNa brahmAnandam. Although, there is no gain for you from us, you out of your infinite dayA engage in AcArya krtyam and correct and train us through upadesam and anushThAnam, even if we are deficient in every way. aDiyEn seeks Your sacred feet out of deep affection and reverence for them. SwAmi nammAzhwAr - nanmangalam Thanks: neelavarnaperumal.blogspot.com
+</details>
 </details>
 
 ## ११ अन्बन्ऱन्नै यडैन्दवर्
@@ -860,5 +1099,17 @@ worshipping his ankleted feet:
 "आऴ्वार् तिरुवडिहळे शरणम्"
 
 आऴ्वारर तिरुवडिगळे शरणु".
+</details>
+
+<details><summary>शठकोपः (En)</summary>
+
+[[P29]] अऩ्पऩ्तऩ्ऩै अटैन्तवर्कट्कॆल्लाम्  
+अऩ्पऩ्, तॆऩ्कुरुकूर् नकर्नम्पिक्कु  
+अऩ्पऩाय् मतुरकविचॊऩ्ऩचॊल्  
+नम्पुवार्पति, वैकुन्तङ्काण्मिऩे.  
+
+apan tannai aDaivavarkaTku ellAm anpan, ten kurukUr nakar nampikku anapaNay madurakavi conna col nampuvArpati, vaikuntam kANminE.
+
+Oppiliappan Koil SrI V Sadagopan Swami (Foreground, left) reciting AzhwAr paasurams with divya prabhanda goshTi at SrIranganatha Temple Pomona, New York [[P30]] Oh my Swamy, the sakala guNa paripUrNar from TirukkurukUr! You have great prIti for all those ( bhaktars, prapannars, muktars and nityars), who have taken refuge at the sacred of Your Lord, who in turn has affection for every one. Oh Master of the beautiful TirukkurukUr! This prabandham has been created with viSesha bhakti by your devoted dAsan Madhura Kavi and placed at Your sacred feet. Those who recite this prabandham with mahA viSvAsam in the supremacy of AcArya bhakti over all else will surely find their abode in SrI VaikuNTham. AzhvAr tiruvaDigaLE SaraNam dAsan, Oppiliappan koil VaradAcAri SaThakopan
 </details>
 </details>

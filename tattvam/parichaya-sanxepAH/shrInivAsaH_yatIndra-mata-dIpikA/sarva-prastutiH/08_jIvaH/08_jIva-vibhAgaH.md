@@ -8,6 +8,8 @@ title = "०८ जीव-विभागः"
 १०. स **जीवस्** त्रि-विधः – बद्ध-मुक्त-नित्य-भेदात् ।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>शिवप्रसादः (हिं)</summary>
 
 अनुवाद — जीव तीन प्रकार के होते हैं— बद्ध, मुक्त एवं नित्य । 
@@ -20,10 +22,21 @@ title = "०८ जीव-विभागः"
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+10. Individual selves are threefold: bound, liberated, and eternal.
+</details>
 
 <details><summary>मूलम्</summary>
 
 १०. स जीवस्त्रिविधः – बद्धमुक्तनित्यभेदात् । 
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+10. Individual selves are of three kinds: bound, liberated, and eternally free.
+</details>
+
 </details>
 
 

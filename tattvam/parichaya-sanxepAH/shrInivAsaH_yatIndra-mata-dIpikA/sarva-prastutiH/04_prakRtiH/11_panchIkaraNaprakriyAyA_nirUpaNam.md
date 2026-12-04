@@ -11,6 +11,8 @@ title = "११ पञ्चीकरणप्रक्रियाया नि
 ४९. भूतेषु सर्वत्र पञ्चीकरण-प्रक्रियया शब्दादीनां गुणानाम् उपलम्भः ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>अण्णङ्गराचार्यः</summary>
 
 **भूतेष्वि**ति । एकः भूतगुणस्य ततोभिन्ने भूतान्तर उपलम्भः पञ्चीकरणात् । अत्र गुणपदं भूतान्तरांशानामप्युपलक्षणम् । आतपे जलांशप्रतीतेः । अग्निज्वालाया जलगतश्वेतरूपस्य पृथिवीगतकृष्णरूपस्याप्युपलब्धेश्च । आकाशे नीलोपलब्धिश्च तत एव । शब्दस्य सिद्धान्ते पञ्चभूतगुणत्वम् । आकाशस्यैव गुणः शब्द इति मतान्तरम् । तदनुसारेणात्र शब्दादीनामित्युक्तम् । एलादिसंस्कृते उष्णे च जले गन्धोष्णस्पर्शप्रतीतिस्तु द्रव्यान्तरसंसर्गप्रयुक्ता । अत्र न पञ्चीकरणस्योपयोगः । पञ्चीकरणेनाकाशस्य रूपिद्रव्यसहतत्वाच्चाक्षुषोपपत्तिः । पञ्चीकरणं नाम पञ्चभूतेषु एकैकस्यापि भूतस्य भूतान्तरांशैः सम्मिश्रीकरणम् । तत्र तत्र भूते स्वांशोऽर्धभागः । अन्यभूतचतुष्टयाष्टमांशचतुष्टयण् च सम्मिलितं सदपरमर्धं सम्पद्यते । विष्णुपुराणादौ पञ्चीकरणं वर्णितमस्ति । यथा -- 
@@ -28,10 +30,21 @@ title = "११ पञ्चीकरणप्रक्रियाया नि
 अनुवाद - पञ्चीकरण - प्रक्रिया के द्वारा सभी भूतों में शब्दादि सभी गुणों की उपलब्धि होती है । 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+49. Darkness (*tamas*) is included within earth, because it is a quality or a particular state of earth. Consequently, the positions that darkness is merely the absence of light or that it is an independent substance are rejected.
+</details>
 
 <details><summary>मूलम्</summary>
 
 ४९. भूतेषु सर्वत्र पञ्चीकरणप्रक्रियया शब्दादीनां गुणानामुपलम्भः ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+49. Since darkness is a quality of earth, or alternatively another state of earth, it is included under earth itself. Darkness is therefore included within earth. Hence both the view that darkness is nothing but the absence of light and the view that darkness is an independent substance are rejected.
+</details>
+
 </details>
 
 
@@ -49,6 +62,8 @@ title = "११ पञ्चीकरणप्रक्रियाया नि
 अर्द्धान्तरं चतुर्णाम् भूतानाम् भाग-समुच्चय इति भवति ।  
 तथा च स्वभागस्य भूयस्त्वात् परभागस्याल्पीयस् त्वाच्च पृथिव्यादि-व्यपदेशः ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
@@ -84,11 +99,20 @@ title = "११ पञ्चीकरणप्रक्रियाया नि
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+50. In all the gross elements, all the qualities beginning with sound are found through the process of *pañcīkaraṇa*.
+</details>
 
 <details><summary>मूलम्</summary>
 
 ५०. पञ्चीकरणप्रक्रिया तु – भगवान् भूतानि सृष्ट्वा एकैकमेव भूतं द्विधाकृत्य द्वयोर्भागयोः स्वभागमेकं निधाय भागान्तरं चतुर्द्धाकृत्य ताँश्चतुर्भागान् भूतान्तरेषु चतुर्षु योजयति । एवं सर्वेषु भूतेषु क्रियमाणेषु एकैकस्य भूतस्य अर्द्धं स्वभागः, अर्द्धान्तरं चतुर्णाम् भूतानाम् भागसमुच्चय इति भवति । तथा च स्वभागस्य भूयस्त्वात् परभागस्याल्पीयस्त्वाच्च पृथिव्यादिव्यपदेशः ।
 
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+50. In all five gross elements, beginning with earth, the five qualities beginning with sound are present because of the process of *pañcīkaraṇa*.
 </details>
 
 <details><summary>वासुदेवः</summary>
@@ -103,6 +127,8 @@ title = "११ पञ्चीकरणप्रक्रियाया नि
 एतेन पञ्चधा विभक्तानां भागानां पञ्चस्व् अर्धन्तरेषु योजनम् इत्य् अपास्तम् । वेदे । 'तासां त्रिवृतं त्रिवृतम् एकैकां करवाणि' (छा० ६।३।३) इत्य् आदौ । **चतुर्विंशति-संख्याकेषु** । प्रकृति-महद्-अहंकारैकादशेन्द्रिय-पञ्च-तन्मात्र-पञ्च-महाभूताख्येषु ।
 </details>
 
+</details>
+
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -110,6 +136,8 @@ title = "११ पञ्चीकरणप्रक्रियाया नि
 पञ्ची-करणस्याप्य् उपलक्षणम् ।  
 भूतैः साकम् महद्-अहङ्कारौ मिलित्वा सप्ती-करणम् इत्य् अप्य् आहुः ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
@@ -124,10 +152,21 @@ title = "११ पञ्चीकरणप्रक्रियाया नि
 उसको त्रिवृत् करने का सत्यसंकल्प किया- 'तासां त्रिवृतं त्रिवृतमेकैकां करवाणि ।' यह त्रिवृत्-करण का सत्यसंकल्प ही पञ्चीकरण का उपलक्षण है ।  
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+51. The process of *pañcīkaraṇa* is as follows. Having created the five elements, the Lord divides each individual element into two halves. He retains one of the two halves as the element's own portion, divides the other half into four equal parts, and combines those four parts with the other four elements. When this is done with all five elements, each gross element consists of one half of its own element and another half made up collectively of portions of the other four elements. Since its own portion is greater and the portions derived from the other elements are smaller, the names earth, water, fire, and so forth are assigned according to the predominant portion.
+</details>
 
 <details><summary>मूलम्</summary>
 
 ५१. वेदे त्रिवृत्करणोपदेशस्तु पञ्चीकरणस्याप्युपलक्षणम् । भूतैः साकम् महदहङ्कारौ मिलित्वा सप्तीकरणमित्यप्याहुः ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+51. The process of *pañcīkaraṇa* is now described. The Lord creates the five elements beginning with earth. He then divides each one of them into two equal portions - earth into two, water into two, *tejas* into two, air into two, and space into two. Of the two halves of each, He leaves one half as that element's own portion. He divides the remaining half of each element into four equal sub-parts. He then takes one sub-part from each of the other four elements and combines those four sub-parts with the retained half of a given element. This is done in the same way for every element. Thus each gross element consists of one half that is its own element and another half made up of one-eighth portions of each of the other four elements. For example, gross earth consists predominantly of earth together with smaller portions of water, *tejas*, air, and space. Since the element's own half is predominant while the portions of the other elements are comparatively small, each gross element receives the name of its predominant constituent.
+</details>
+
 </details>
 
 

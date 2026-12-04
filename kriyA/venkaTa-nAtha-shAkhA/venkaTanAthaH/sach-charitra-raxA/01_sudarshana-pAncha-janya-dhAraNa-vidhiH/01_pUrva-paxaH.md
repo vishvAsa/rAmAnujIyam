@@ -32,11 +32,21 @@ title = "०१ पूर्व-पक्षः"
 न ताद्रूप्येण धर्मता ॥  
 </details>
 
+<details><summary>सर्वा अवतारिकाः</summary>
+
 <details><summary>विषयः</summary>
 
 धर्मः
 </details>
 
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+because it sanctifies the body and the self; because it is especially dear to the Lord; because it is a cause; because it enables the good to be received; because it enables others to be avoided;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -45,7 +55,10 @@ title = "०१ पूर्व-पक्षः"
 तेषामैन्द्रियकत्वेऽपि  
 न ताद्रूप्येण धर्मता ॥
 </details>
+
+</details>
  
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 श्रेयस्-**साधनता** ह्य् एषां  
@@ -54,12 +67,21 @@ title = "०१ पूर्व-पक्षः"
 तस्मान् नेन्द्रिय-गोचरः +++(धर्मः)+++ ॥ 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+and because it frightens away Yama’s servants - therefore the mark of the discus and the rest should be borne. But this does not stand. First, it is said that the mark should be borne because it is the mark of one’s Lord.
+</details>
+
 <details><summary>मूलम्</summary>
 
 श्रेयस्-**साधनता** ह्य् एषां  
 नित्यं वेदात् **प्र[मी]तीयते** ।  
 ताद्रूयेण च धर्मत्वं,  
 तस्मान् नेन्द्रिय-गोचरः ॥ 
+</details>
+
 </details>
 
 
@@ -110,15 +132,28 @@ title = "०१ पूर्व-पक्षः"
 **धार्यं** चक्रादि-चिह्नं कृतिभिर्, +++(मोक्षादौ प्रयत्नाभावात्)+++ अ-कृतिभिश् श्रेयसे मुक्तये च ॥
 </details>
 
+<details><summary>सर्वा अवतारिकाः</summary>
+
 <details><summary>विषयः</summary>
 
 ताप-संस्कारः
+</details>
+
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The word bhartṛcan mean “husband,” “bearer,” “nourisher,” or “owner.” The first sense is not established here. The second and third senses prove too much and are inconclusive. The fourth, ownership, is also not established in the required way. In any relation of principal and subordinate, the subordinate exists for the sake of the principal. But there is no proof that the bearer of the mark is, in this specific sense, to bear this mark as the sign of such ownership. Nor is it established that every servant must carry the sign of his master. Therefore the argument from “the mark of the Lord” is unproved or inconclusive. Second, it is said that the mark burns up the knot of prakriti. But mere burning does not prove that; otherwise any act of burning would have the same result. If it is said that this is like a medical cautery, requiring a specific substance, a specific place, and a specific method, then that still requires shruti or smriti as proof. But no such proof has been established. Third, it is said to be a limb of the rites of those who have taken refuge.
 </details>
 
 <details><summary>मूलम्</summary>
 
 लक्ष्मत्वाद् आत्मभर्तुः प्रकृतिपरिणतिग्रन्थिदाहात्मकत्वात्कर्माङ्गत्वाद्धितत्वात्तनुतनुशयिनोस्संस्कृतित्वात्प्रियत्वात् ।  
 हेतुत्वात्सद्गृहीतेरितरपरिहृतेर्द्रावणात्किङ्करादेर्धार्यं चक्रादिचिह्नं कृतिभिरकृतिभिश्श्रेयसे मुक्तये च ॥
+</details>
+
 </details>
 
 इति;
@@ -179,6 +214,7 @@ title = "०१ पूर्व-पक्षः"
 प्रियत्वाद् इति हेतुः प्रायशो ऽसिद्धो ऽनैकान्तिकश् च ।  
 
 #### न प्रियत्वाद् धर्मः
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > श्रुतिः स्मृतिस् सदाचारस्  
@@ -187,11 +223,21 @@ title = "०१ पूर्व-पक्षः"
 धर्ममूलम् इदं स्मृतम् ॥  
 </details>
 
+<details><summary>सर्वा अवतारिकाः</summary>
+
 <details><summary>विषयः</summary>
 
 धर्मः, कामः
 </details>
 
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+This has already been answered: an act is not a ritual limb unless there is valid authority establishing it as such. Fourth, it is said to be beneficial.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -199,6 +245,8 @@ title = "०१ पूर्व-पक्षः"
 स्वस्य च प्रियम् आत्मनः ।  
 सम्यक् सङ्कल्प-जः कामो  
 धर्ममूलम् इदं स्मृतम् ॥  
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -209,14 +257,27 @@ title = "०१ पूर्व-पक्षः"
 > आत्मनस् **तुष्टिर्** एव च ॥  
 </details>
 
+<details><summary>सर्वा अवतारिकाः</summary>
+
 <details><summary>विषयः</summary>
 
 धर्मः
 </details>
 
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+But the visible result is only pain. The unseen benefit is not established, because there is no injunction establishing it. Fifth, it is said to sanctify the body or the self.
+</details>
+
 <details><summary>मूलम्</summary>
 
 वेदोऽखिलो धर्ममूलं स्मृतिशीले च तद्विदाम् । आचारश्चैव साधूनामात्मनस्तुष्टिरेव च ॥  
+</details>
+
 </details>
 
 

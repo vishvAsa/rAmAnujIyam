@@ -2,10 +2,13 @@
 title = "०७ प्रमाण-संख्या"
 
 +++
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ११. तानि **प्रमाणानि** प्रत्यक्षानुमान-शब्दाख्यानि त्रीणि ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
@@ -38,14 +41,24 @@ title = "०७ प्रमाण-संख्या"
 
 </details>
 
-
 <details><summary>आदिदेवानन्दः (En)</summary>
 
 11. These pramānas are three-- pratyaksa (per- ception), anumāna ( inference), and śabda (verbal testi- mony). 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+11. The three *pramāṇas* are perception (*pratyakṣa*), inference (*anumāna*), and verbal testimony (*śabda*) alone.
+</details>
 
 <details><summary>मूलम्</summary>
 
 ११. तानि प्रमाणानि प्रत्यक्षानुमानशब्दाख्यानि त्रीणि [[त्रीण्येव ।]] ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+11. As stated above, there are only three means of valid cognition: perception, inference, and verbal testimony.
+</details>
+
 </details>

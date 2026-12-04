@@ -83,6 +83,67 @@ and use it to fan me and make me cool:”
 
 विरहिगळु मानसिक रोगिगळु. हुच्चरन्तॆये अवर वर्तनॆ. भगवन्तनन्नु मितिमीरि पेमिसुव भक्तनिगॆ भगवन्तनिगॆ सम्बन्धिसिद याव वस्तुविनिन्दलादरू ऒन्दु बगॆय तणिवु, उपशान्ति. गोदादेवि तन्न विरह तापद शमनक्कॆ बेडुत्तिरुव मद्दु ऎन्थाद्दो गमनिसि.
 </details>
+
+<details><summary>शठकोपः-कल्याणी (En)</summary>
+
+[[P357]] kaNNan ennum karum deyvam kAtcip pazhagik kiDappEnaip puNNil puLi peydARpOlap puRa ninRu azhagu pESAdE peNNin varuttam aRiyAda perumAn araiyil pIdaka vaNNa ADai koNDu ennai vATTam taNiya vISIrE
+
+कण्ण ऩॆऩ्ऩुम् करुन्तॆय्वम्  
+काट्चि पऴकिक् किटप्पेऩै,  
+पुण्णिल् पुळिप्पॆय् ताऱ्पोलप्  
+पुऱनिऩ् ऱऴकु पेचाते,  
+[[P358]] पॆण्णिऩ् वरुत्त मऱियात  
+पॆरुमा ऩरैयिल् पीतक  
+वण्ण आटै कॊण्टु,ऎऩ्ऩै  
+वाट्टम् तणिय वीचीरे  
+A. FROM SRI SATHAKOPAN'S TAMIZH TREATISE  
+
+I am deeply involved with the dark-hued, divine kaNNapirAn, and am used to visualizing the scenes of my prior association with Him. When you keep advising me that my behavior is not right and that I should direct my mind towards things other than kaNNan, it is like pouring sour tamarind on a hurting wound. Even though kaNNan is very hard-hearted and does not know what a woman goes through in pining for Him, please do bring the beautiful pItAmbaram that He has worn on His sacred waist and use it to blow some air over me. Even the contact with the air that has association with His pitAmbaram will remove my viraha tApam or the torture of separation from Him.
+
+B. ADDITIONAL THOUGHTS FROM SRI PVP:  
+
+kaNNan ennum karum deyvam: Even though the name of “kaNNan” is accepted as synonymous with One Who becomes subservient to those who worship Him, He is turning out to be a karum deivam (cruel, heartless God) as far as I am concerned. The situation now is that, even though He appeared in a human form in order to be easily accessible to everyone, He has become an unapproachable para-deyvam. We were under the impression that “kaNNan” is one who loves His dEvimAr and one who worships them out of love; instead, He “makes” them all worship Him. We thought “kaNNan” would wait at the house entrance of His dEvimAr to get their glances; but He is now like the gods who are invisible but fill their stomachs. He is like indiran and other deva-s who do not land on their feet on this earth but come and get their havir-bhAgam and go away. Even though there is this socalled fame that “kaNNan” is One who belongs to those who love Him, the truth is that His parattvam is all that is making itself known.
+
+karum deyvam: His dark hue has always been torturing me; that has not changed. That kRshNan is “kariyavan” - dark hued - that name is holding true. But He is kariyavan inside just as He is kariyavan outside. (He is “puRam pOl uLLum kariyAn” - NT 14.7). The saying that He belongs to those who love Him dearly has become as false as the false belief of those who feel that there are ghosts in Ala maram (banyan tree). He has been acting all along very nicely and has been faking it as if it is His Nature that He belongs to those who love Him. kAtci pazhagik kiDappEnai: Thinking that I can survive by trying to remember the sweet memories of my past times with Him, I tried that. But that ended up in increasing my viraha tApam and now I am sick and in bed; so that path is useless now. [[P359]] kiDappEnai: ANDAL is so sick and weak because of her viraha tApam that she is not even able to turn in her bed from one side to another. SrI PVP quotes a person by name akaLa’nka nATTAzhvAn - “kiDanda kiDaiyilE pADODi (oru pakkamAgavE paDuttuk) kiDandALAgAdE”. Her sick condition has turned her priority from embracing emperumAn to being able to toss and turn to the left and right sides in bed. This is similar to the situation SrI rAmapirAn’s friends faced in ayodhyA when He was leaving for the forest.
+
+“ye tu rAmasya suhRdas sarve te mUDha cetasa: ।  
+Soka bhAreNa ca AkrAntA: Sayanam na jahus-tadA ॥ (rAmA. ayodhyA. 41.20)  
+
+(When rAmapirAn was about to leave for the forest, all His friends were so grief-stricken and lost their minds that they could not even get up from their beds). puNNil puLi peydARpOla: The preaching of morals to ANDAL by the elders, when she is already suffering intensely from her viraha tApam, is like applying tamarind at an open wound; such an act would only create an intensely irritating and burning sensation, instead of giving any relief.
+
+puRam ninRu azhagu pESAdE: ‘puRam’ normally means ‘outside’; here it does not mean “don’t stand outside my door and talk’. The terms “agam” and “puRam” in our context are: agam refers to words that will lead to the union of ANDAL and kaNNan, and puRam refers to words that try to separate them away from each other. ANDAL is pleading with these elders not to talk words of “puRam”, and instead she would like them to talk words that would unite her with her kaNNan. She does not want to hear words that would kill her love for Him and separate her from Him.
+
+azhagu pESAdE: The term “azhagu” normally refers to “soundaryam”. But these elders, who are trying to convince her to forget kaNNan, are not talking about kaNNan’s soundaryam. The term “azhagu” in the context here is “what the elders consider as good for ANDAL”. ANDAL is pleading with the elders to stop talking what they think is good for her, and not to talk words to try to separate her from Him. This is only like pouring tamarind extract on a ripe wound, as she mentioned in the earlier line. By “azhagu pESAdE”, kOdai says: “do not keep telling me of the ‘good’ that you think will come to me if I stop loving Him”.
+
+pESAdE: If you talk “azhagu” words to me, they will be words that fall in deaf ears, since I won’t even consider thinking about the intent of your words. In the second half of this pASuram, ANDAL tells them: “Instead of spending time in talking like this, spend the time usefully in doing parihAram for my sickness”. peNNin varuttam aRiyAda perumAn: ANDAL is intensely longing for His union, and He is delaying this union; she is unable to tolerate this delay, and so she is saying that “He is One who does not understand the sorrow and longing of a devotee”. [[P360]] Because of His delay in coming to her, kOdai brands Him “peNNin varuttam aRiyAda perumAn”.
+
+It should be noted that ANDAL uses the term “perumAn” even though she is very sad that He does not understand her sorrow. SrI PVP explains this with an analogy from SrImad rAmAyaNam.
+
+In rAmayaNam sundara kANDam 15.53, hanumAn refers to rAma by the term “prabhu”and links His prabhuttvam to His doing an extraordinary feat by being able to sustain His body and not destroy Himself in sorrow even though He is separated from pirATTi:
+
+“dushkaram kRtavAn rAmo hIno yadanayA prabhu: ।  
+dhArayatyAtmano deham na Soke nAvasIdati ॥  
+
+In the same way, ANDAL refers to kaNNan as “perumAn”, since He is able to keep Himself alive even though He is separated from her.
+
+perumAn araiyil pIdaka vaNNa Adai koNDu ennai vATTam taNiya vISIrE: Since He is “perumAn”, He can live forever even though He is separated from us. But, we cannot sustain ourselves without Him; in fact, our very existence depends on Him. In order for me to enjoy His personal experience, He is physically needed; but, just for my existence or survival, it is enough if you can get me something that has had association with Him and throw it over me. What is that thing that is related to Him? In AyyppADi, when kaNNan used to go to the forest to graze the cows, He used to remove His pitAmbaram (and in the process, torment the gopi girls by wearing the garments made of skin like a cowherd). (SrI PVP gives reference to tirvAimozhi 4-8-4, where nammAzhvAr describes kaNNan dressed in skin garments while going to the forest to graze the cows, and looking like a sanyAsi - “kaRaiyinAr tuvar uDukkai, kaDaiyAvin kazhi kORkkac caRaiyinAr”). ANDAL tells the elderly women around her to get kaNNan’s pitAmbaram and blow the wind that has come in contact with that pitAmbaram all over her, so that she can feel somewhat comforted by that wind, even though she cannot have contact with Him physically.
+
+araiyil pIdaka vaNNa ADai koNDu: ANDAL specifies that it is the pitAmbaram that He has worn around His waist (araiyil pIdaka ADai), and not just any pitAmbaram that He might have used as the upper garment etc. BhaTTar’s aruLicceyal is: “a loyal wife yearns for the smell of sweat from her husband’s body. Since kOdai is uttama nAyaki, she longs for the smell of kaNNan’s sweat (sveda gandha lubdhai - one who longs for the pleasure of the smell of her nAyakan’s sweat) and asks for the “araiyil sAttiya pItAmbaram”, because the svEda gandham may not be found in the upper garment”.
+
+ennai vATTam taNiya vISIrE: ANDAL tells the elderly ladies: “You are not able to help in materializing my union with kaNNan; but, at least you can try to reduce my suffering by creating an association of His pitAmbaram with me, and thus breathe some temporary life into me.
+
+[[P361]] C. ADDITIONAL THOUGHTS FROM SRI UV:  
+
+karum deyvam: karumai indicates black color or greatness. ANDAL says: “I thought kaNNan is One who would stand in front of His devotees happily. Only now I know that He is a “kiTTa oNNAda - inaccessible - deyvam”.
+
+kATci pazhagik kiDappEnai: “I have been longing for the time when I will get to see Him” or, “Having received His sight before, and suffering now for not getting to see Him”. puNNil puLi : “When you know that I am severely being tortured by not being with Him, you are aggravating my pain by keeping on arguing with me instead of relieving my sorrow”. puRam ninRu: “Instead of coming inside and sitting by my side (while I am lying down in agony) and thinking about how to help in solving my problem, you are talking casual talk to me just for the sake of enquiry, with the intent of leaving this place as fast as possible”. azhagu pESAdE: “Don’t talk as if you have the best interest of me, my health and my welfare”.
+
+aRiyAda: BhagvAn is sarvaj~nan, and still ANDAL refers to Him as “ariyAda perumAn”. How is this justified? ANDAL feels that even though He knows everything, His actions are inconsistent with His knowledge, and so it is as good as His being ignorant on this issue. Or, He is “peNNIn varuttam ariyAda perumAn”, because He has never been born a woman, and never has He been separated from a husband, and so He has no way of understanding what her suffering is, and so He is “ariyAda emperumAn”. “kaNNan yennum karum deyvam”
+
+[[P362]] D. ADDITIONAL THOUGHTS FROM SRI PBA:  
+
+“I am used to the constant thought of this Supreme Being, kRshNa; kAtshi pazhagik kiDappEnai). But you are all foreign to this (puRam ninRu), and instead of talking something that will comfort me (azhagu pESAdE), you are talking things that are equivalent to pouring the tamarind extract in a severe wound (puNNil puLi peidARp pOl). Instead, please go and get the pItAmbaram that He has worn on His waist (perumAn araiyil pIdaka ADai koNDu), and blow the wind with that on me, so that I will have some relief of my separation from Him (vATTam taNiya vISIrE)”.
+</details>
 </details>
 ## ०२ पालालिलैयिल् तुयिल्
 
@@ -164,6 +225,64 @@ to decorate my soft curly hair:”
 
 श्रीविल्लिपुत्तूरिनल्लि गोदादेवियू अवळ साकुतन्दॆयू सेवॆ सल्लिसुवुदु स्वामि “वटपत्रशायि”गॆ. ई पाशुरदल्लि अवळिगॆ आ स्वामिय नॆनपु बन्दीतो अथवा महाप्रळय नन्तर हाल्गडलल्लि आलदॆलॆय मेलॆ, पुट्ट शिशुविन रूपतळॆदु, निर्लिप्तनागि मलगि योगनिद्रॆयल्लि तॊडगिरुव आ वटपत्रशायिय नॆनपायितो, काणॆ. अवन रूपक्कू दिव्याद्भुत गुणगळिगू मारुहोदवळु गोदादेवि\! अवन दिव्यस्वरूपवन्नु ऎष्टु नोडिदरू कण्मनगळिन्द ऎष्टु आस्वादिसिदरू \(सविदरू\) तृप्तियागदु\! भगवन्तनिगॆ ’आऱावमुदन्’ –ऎन्दरॆ; तणियदन्थ अमृतस्वरूपनु” ऎन्दु हॆसरु. दक्षिण भारतद दिव्यक्षेत्रवाद कुम्भकोणदल्लि नॆलसिरुव भगवन्तनन्नु “आराव मुदन्”ऎन्नुत्तारॆ. गोदादेविगॆ कुम्भकोणद स्वामि नॆनपिगॆ बन्दद्दू ई कारणदिन्दले. अवळिगॆ भगवन्तनन्नु ऎडॆबिडदॆ नोडुत्ता आनन्दिसुत्ता-अदरल्लिये परवशवागिरबेकॆम्बुदे महदाशॆ.
 </details>
+
+<details><summary>शठकोपः-कल्याणी (En)</summary>
+
+[[P362]] pAl Alilaiyil tuyil koNDa paraman valaip paTTu irundEnai vElAl tunnam peydARpOl vENDiRRu ellAm pESAdE kOlAl nirai mEittu AyanAik kuDandaik kiDanda kuDam ADi nIlAr taNNam tuzhAi koNDu en neRi men-kuzhal mEl SUTTIrE
+
+पाला लिलैयिल् तुयिल्कॊण्ट  
+परमऩ् वलैप्पट् टिरुन्तेऩै,  
+वेलाल् तुऩ्ऩम् पॆय्ताऱ्पोल्  
+वेण्टिऱ् ऱॆल्लाम् पेचाते,  
+कोलाल् निरैमेय्त् तायऩाय्क्  
+कुटन्तैक् किटन्त कुटमाटि,  
+नीलार् तण्णन् तुऴाय्कॊण्टॆऩ्  
+नॆऱिमॆऩ् कुऴल्मेल् चूट्टीरे  
+A. FROM SRI SATHAKOPAN'S TAMIZH TREATISE  
+
+In the second pASuram, ANDAL does man’gaLASasanam to ArAvamudan, who is lying on AdiSeshan on the banks of hEma pushkariNi in tirukkuDandai. Once this emperumAn was lying on a tender banyan leaf, tasting His own toe and doing mAyA jAlam as if He is ignorant of everything else that is going on around Him. I am caught in the net of this paraman and there is no way for me to escape. Do not use words as you [[P363]] please that painfully pierce my body like spears. That kaNNapirAn who played the role of a cowherd boy and played the kuDak-kUttu when He was in AyarpADi, is reclining in tiruk kuDandai on the AdiSeshan. Go there and have the darSanam of ArAvamudan/hEmara’ngan and then tell Him this. “Oh kaNNA, who performed the kuDak-kUttu! We have come all the way from srIvilliputtUr in the interests of kOdai’s welfare; she has become unconscious because of unsurpassable love for You; she wants us to get from You the beautiful, green, cool, tulasi garland that You are wearing, and put it on her thick, soft hair. By this alone she can be saved.”
+
+B. ADDITIONAL THOUGHTS FROM SRI PVP:  
+
+pAl Alilaiyil tuyil kONDa: pAl ilai refers to the young tender sprouting leaf. tiruma’ngai AzhvAr also says in periya tirumozhi 2-10-1,. “Alin mElOr iLantaLiril kaN vaLarnda ISan”. This wonder is described in BhAratam AraNya kANDam 188-94:
+
+“katham nvayam SiSuh Sete loke nASam upAgate ।  
+SAkhAyAm vaTavRkshasya pallave tu sucismita: ॥  
+
+(Even after the whole world is destroyed, how is this baby with the sweet smile, lying down on the young leaf of the banyan tree?).
+
+tuyil koNDa: He is sleeping just as He was when yasOdA put Him to sleep in a safe crib. Anyone else would have been scared to lie on a young leaf thinking what is going to happen next; but, He is sleeping on this tender banyan leaf that has no support, without the slightest fear whatsoever.
+
+paraman: This vaTa patra SAyI is far above par when compared with the aghaTita ghaTanA sAmarthyam of yaSodA’s kaNNan. It is true that yaSodA’s kaNNan did a lot of unbelievable things such as killing pUtanA, SakaTAsura, bearing the gOvardhana, etc. But what are those things compared to this young child sleeping peacefully on a tender, unsupported banyan leaf, after swallowing all the seven worlds? poigai AzhvAr describes this wonder thus in mudal tiruvantAdi 69: “bAlan tanaduruvAi EzhulaguNDu Alilaiyin mElanRu nI vaLarnda mei enbar - AlanRu, vElai nIr uLLadO viNNadO maNNadO” - It is said that you were truly floating on the lonely tender banyan leaf, even though everything had been swallowed by You and nothing was left except this banyan leaf. We have to wonder whether this banyan leaf was supported by the waters, the earth, or the air.
+
+valaip paTTu irundEnai: She is the daughter of peiryAzhvAr, who sang “pallANDu” to perumAL when there was no reason for him to be worried about His safety and welfare. Befitting this connection to periyAzhvAr, kOdai is worried about the safety of this Alilaip perumAn - who is lying on an Alilai that has no stability, and there is no one to sing “pallANDu” to Him. Since her heart is with this perumAn, she is not able to take her thoughts anywhere else and is thus entrenched.
+
+[[P364]] vElAl tunnam peydARpOl : Making it painful, as if by making a hole (causing a wound) with the vEl (spear).
+
+Taking Al to mean “on top of” or “place”, it can mean “making a hole on the body of a sharp spear that has already penetrated the body, and that is lodged inside the body - thus causing even more intense pain. In the previous pASuram, kOdai talked about “hurting the wound more by placing tamarind on it”.
+
+In this pASuram, she is describing the pain as even more severe - the pain of piercing the wound with a spear instead of just pouring tamarind extract on it. Here she is, worrying sick about His floating listlessly with no one to care for Him, and all that the old women folk do is talk whatever comes to their mind, unconcerned about her state of mind. That is causing her even more intense pain and suffering.
+
+kOlAl nirai meyttu AyanAi: Instead of asking me to forget about Him, you should be comforting me, as I am concerned about His safety, by reminding me that He is His own Protector. After all, when He was protecting the cows in the forest, no one was protecting Him except Himself. He did not even have a bow and arrow like rAma when He was protecting the sages in the forest.
+
+kuDandaik kiDanda kuDam ADi: My kaNNan also performed kuDam ADu kUttu, and let everybody enjoy His beauty, and to rest after the playing, He went to tirukkuDandai (kumbakONam) and is resting there on AdiSeshan. His kuDam ADu kUttu is described in SiRiya tirumaDal: “sIrAr kuDam iranDu Endic cezhunteruvE ArAr enac colli ADum”. nIlAr taNNam tuzhAi koNDu en neRi men-kuzhal mEl SUTTIrE: Go and get the tirutttuzhAi from His tirumEni from tiruk kuDandai, and place this fresh, green tiruttuzhAi on my hair. The reference to “green” implies that those that seek no benefit from Him in return have offered the tiruttuzhAi to Him. SrI PVP distinguishes between three categories of toNDargaL - toNDar, SIrttoNDar, and mikka SIrttoNDar.
+
+1. toNDar - those who love emperumAn for some favor in return - “kUzhATpaTTu ninRIrgaL” (tiruppallANDu 3).
+
+2. SIrttoNDar - upasaka-s who practice bhakti in order to obtain moksham. 3. Mikka SIrttoNDar - those devotees like periyAzhvAr who do not even think about moksham and sing pallANDu to perumAL.
+
+SrI PVP’s anubhavam is that ANDAL is referring to the “nIlAr taNNan tuzhAi” that can be fresh and bluish tinged only when it is offered by the mikka SIrttoNDar, or the likes of periyAzhvAr. If it had been offered by someone less, such as the ones who make the offering with the attitude of “I will offer you this, and you give me that in return” - “dehi me dadAmi te” (yajur vEdam 5.3) (I will give you havis; give me the fruits of my labor), then the flaw associated with that kind of offering would have already tarnished the tiruttuzhAi, and it won’t be fresh anymore.
+
+[[P365]] neRi men-kuzhal: The term “men” can mean either soft (menmai), or lean (melliya) - 1. Dense, soft hair or 2. The hair that has become thin because she did not take care of it due to her neRi (kaRpu).
+
+C. ADDITIONAL THOUGHTS FROM SRI UV:  
+
+pAl Alilai: Even if the leaf was a thick, mature one, it would have been impossible for anyone to lie on it and make sure that it does not drown. This child is a Wonder that is lying on a very soft, young, tender leaf.
+
+paraman: He is paraman because He is the Only One who remains after everything else is destroyed, and He is paraman because He is the Only One who has periya pirATTiyAr as His Consort - One who is equal to Him in all respects.
+
+taN tuzhAi: Since the tuzhAi has the ability to remove her tApam, it is “cool”.
+</details>
 </details>
 ## ०३ कञ्जैक्काय्न्द करुविल्लि
 
@@ -229,6 +348,63 @@ to decorate my soft curly hair:”
 <details><summary>गरणि-विस्तारः - DP_६२९ - ०३</summary>
 
 गोदादेवि तन्न गॆळतियरु मत्तु बळगदवरल्लि तन्न मातन्नु मुन्दुवरिसुत्ताळॆ- बिल्लन्नु हॆदॆयेरिसुव नॆपदिन्द मधुरॆय धनुश्शालॆयल्लि पूजॆगॆन्दु इट्टिद्द धनुस्सन्नु कृष्णनु मुरिदु हाकिद. अल्लिन्दाचॆगॆ अवनन्नु कॊल्लुवुदक्कॆन्दु कंसनु तॊडगिसिद ऎल्ल शत्रुजालवन्नू निर्मूलगॊळिसि, कडॆगॆ कंसनन्ने नाशपडिसिद समर्थ आ भगवन्त. अवनु तन्न हुट्टिनिन्दले बिल्लुगार. अवन मनमोहकवाद कण्णु\(हुब्बु\) ऎम्ब बिल्लिन मूलक कुडिनोटवॆम्ब तीक्ष्णवाद बाणवन्नु नन्न मेलॆ प्रयोगिसिबिट्टनल्ला\! अदु नन्नदॆयल्लि नाटितु. अल्लि अदर नञ्जन्नु तुम्बितु. आ नञ्जिन बेगॆयन्नुण्डॆ. नन्न स्थिमितवन्ने कळॆदुकॊण्डॆ. बुद्धिगॆट्टवळादॆ. आ दिव्यसुन्दरनु अवन कुडिगण्णिनिन्द नन्नन्नु हीगॆ मुग्धगॊळिसिद. अवन प्रेमद सॆरॆयाळादॆ. अन्दिनिन्द अवन बगॆगॆ विरहवन्नु अनुभविसुत्तले इद्देनॆ. अवने ननगॆ ई बेगॆयन्नु हच्चिट्टु, कडु सङ्कटदिन्द बाधॆपडुत्तिरुवाग, “अञ्जबेड” ऎम्ब ऒन्दु समाधानद मातन्नाडिदने? ऎन्थ कठिणपुरुष अवनु\! आदरू चिन्तॆयिल्ल. अवन ऎदॆयन्नु अलङ्करिसिरुव वनमालॆयन्नु अवनु ननगॆ इदुवरॆगॆ माडिद हागॆ वञ्चनॆ माडदॆ, ननगॆ कॊडुवुदादरॆ अदन्नु तन्दु नन्न कॊरळल्लि हाकिरि. नन्नॆदॆय मेलॆ अदु हॊरळाडुवन्तॆ माडिरि.
+</details>
+
+<details><summary>शठकोपः-कल्याणी (En)</summary>
+
+[[P365]] ka’njaik kAinda karuvilli kaDaikaN ennum SiRaik kOlAl ne’nju Uduruva vEvuNDu nilaiyum taLarndu naivEnai a’njEl ennAn avan oruvan avan mArvu aNinda vanamAlai va’njiyAdE tarumAgil mArvil koNarndu puraTTIrE
+
+कञ्चैक् काय्न्त करुविल्लि  
+कटैक्क णॆऩ्ऩुम् चिऱैक्कोलाल्,  
+नॆञ्चु टुरुव वेवुण्टु  
+निलैयुम् तळर्न्तु नैवेऩै,  
+अञ्चे लॆऩ्ऩा ऩवऩॊरुवऩ्  
+अवऩ्मार् वणिन्त वऩमालै,  
+वञ्चि याते तरुमाकिल्  
+मार्विल् कॊणर्न्तु पुरट्टीरे  
+[[P366]] A. FROM SRI SATHAKOPAN'S TAMIZH TREATISE  
+
+One day, kaNNan looked at me with the corner of His eyes. His glances reached me like arrows, and pierced through my thoughts. The heat of passion from the thought of these arrows has been frying my thoughts ever since. My mind is totally devastated by not being able to reach Him, and this condition is further worsened since this destroyer of kamsan does not even care to talk to me and tell me not to grieve, and does not give any indication that He will be with me soon. That handsome emperumAn, who drowned me in the sea of sorrow, is now lying in vaThapatra SAyI temple, feeling ecstatic about having subjugated one more girl in His net. If you feel that tirukkuDanthai is too far for you, you do not have to go that far; you can go to the vaTha patra SAyI’s temple nearby, and request Him to please give His vanamAlai that He is wearing on His chest without cheating. Then please carry the mAlai on your head, bring it to me and roll it over my chest so that the wounds that have been caused by His sight at me will be healed. As soon as anything that has had contact with His tirumEni comes into contact with me, I will recover.
+
+B. ADDITIONAL THOUGHTS FROM SRI PVP:  
+
+ka’njaik kAinda: kamsan arranged a “vil vizhA” as a pretext to kill kaNNan. He arranged for the elephant kuvalayApIDam, fighters like cANUra and mushTika etc., to destroy kaNNan so that he could pretend to grieve over kaNNan’s “wrongful death”, typical of a dear uncle. Instead, kaNNan killed kamsan, and along with it He killed kamsan’s wicked dreams also.
+
+karuvilli: A man with a great bow. Since kaNNan came to the vil vizhA, kOdai is describing Him as one with a big bow. The term “karu villi” can also be a reference by ANDAL to His bow-like eyebrows whose main purpose seems to be to cause suffering to girls like kOdai.
+
+(The reference to bow is appropriate when taken with ka’njaik kAinda, and the reference to His eyebrows is appropriate when taken with kaDaik kaN ennum SiRai kOlAl). kaDaikaN ennum: Those in love will only cast stealthy side-glances at those who are the objects of their love; they will look straight at the face of only those with whom they are not in love. kaNNan used surreptitious side-glances when He looked at kOdai. SiRaik kOlAl: SiRai refers SiRagu or wings. kOl is a rod. SiRaik kOl here refers to the arrow with wings. When an arrow with spread-out wings is coming towards a target, it is not possible to see the arrow; one can only infer its existence after the target has been hit. Since it is not seen with the eye, it is not possible to stop it or avoid it. Similarly, since He is looking at her through the corner of His eyes, it is difficult for her to escape His glances; if He tried to look at Her straight, at least she can move away and thus escape His eyes. ne’nju UDuruva - The arrow of His side glances did not just stop at ANDAL’s skin level; it went right through her mind, and lodged inside.
+
+EvuNDu or vEvuNdu - Evu refers to an arrow; vEvu refers to being scorched by intense [[P367]] heat. Because of His side-glances, she is struck with an arrow that went deep into her mind (EvuNDu); Or, (vEvUNDu) - because of the arrow of His side glances, she is intensely tortured.
+
+nilaiyum taLarndu: When one is hit with an arrow, sometimes this person may be able to struggle and cover a few feet before collapsing. The power of His glances is such that she could not walk even four steps, and is faltering right where she was hit. Just as there are upAsaka-s known as sad-vidyA nishTha-s, dahara-vidyA nishTha-s, etc., it seems like kaNNan is a practitioner of nOkku-vidyA-nishThai (practitioner or expert at felling His victim through nOkku-vidyA).
+
+naivEnai: The word “nai” in tamizh means “to be crushed”. ANDAL describes her state as one who had been crushed and left with shattered bones as a result of the glances from Him.
+
+a’njEl ennAn avan oruvan: As soon as He knew that I have been badly hurt because of His glances, should He not have rushed to me and embraced me and consoled me and told me not to be afraid? No, He did not do that. Contrast this with that great Lord rAma, who rushed to vAli after shooting an arrow at him, because He could not bear to see vAli’s suffering.
+
+ityevamArtasya raghupravIrah
+
+SrutvA vaco vAl-yanujasya tasya ।  
+
+sa’njAta bAshpah para vIra hantA
+
+rAmo muhUrtam vimanA babhUva ॥ (rAmA. Kish. 24.24)  
+
+“On hearing the words of sorrow from vAli’s brother (sugrIva), rAma the conquerer of His bold enemies, had tears welling in His eyes, and for a moment felt extremely distressed”. Contrast that with this merciless kaNNan who does not even say a word of comfort after hurting me thus, and instead feels joy at His accomplishment. avan mArvu aNinda vanamAlai: It is not enough for her to get any mAlai; her desire is for the mAlai that He wore on His chest with great desire.
+
+[The bees think otherwise though - they enjoy hovering over the kOdai-cUDikkoDuttamAlai that has been first worn by kOdai, and then only reaches the tirumEni of emperumAn, reflective of His love for her: “tvatbhukta mAlya surabhI-kRta cAru mauLeh tava patyuh bhujAntara-gatAm vaijayantIm” (SrI dEsikar’s SrI godAstuti 14) - KK] va’njiyAdE tarumAgil: He cheated me with His sweet smile and kaN pArvai; He might try to trick you and make you forget your goal of getting His vanamAlai. So be single-minded in your objective, and don't get tricked by Him.
+
+mArvil koNarndu puraTTIrE: My heart has been severely wounded because of the arrows of His glances, and is scorched with pain (recall EvuNDu/vEvuNDu). Place His vanamAlai on my wounded heart and rub it back and forth like applying ointment to the [[P368]] wound.
+
+Sri PVP exclaims here: “tannuDanE parimARa ninaittu ASaippaTTadellAm mAlaiyil iTTuc connApaDi en tAn!” - “Look at the nayam of ANDAL in conveying her desire to be in His arms and rolling to her heart’s content, by ascribing all that desire to His vanamAlai, and have His vanamAlai be rolled on her chest”.
+
+C. ADDITIONAL THOUGHTS FROM SRI UV:  
+
+ka’njai: kOdai is referring to kamsan with contempt by using as little of his name as possible (note that ka’nju even sounds like a reference to something in neuter gender, instead of the word ka’njan, which refers to kamsan). Even as kaNNan slaughtered kamsan, kOdai is slaughtering kamsan’s name.
+
+SiRaikkolAl: The eyelashes are compared to feathers of the arrow, since the eyes are compared to the arrows. (Conventionally, the eyebrows are compared to a bow, and the eyes to arrows. Here is an extension to the wings of an arrow). a’njEl ennAn avan oruvan: You are all trying to comfort me saying “do not fear”; In reality, your kRpai has to come only through Him; He is the refuge for one and all. It is very sad that He doesn’t come and say: “Do not fear”.
+
+vana mAlai: The use of the term “vana mAlai” by ANDAL is significant. Just the tulasi mAai is too short for decorating her chest, and is good instead only for decorating her hair. The long and thick vana mAlai is what is needed for rolling on her chest. tarum Agil: He may be willing to part with a tulasi mAlai, but will He be willing to part with His vana mAlai? He seldom parts with His inseparable vana mAlai, but it is possible that He might be willing to give it out of love for me and out of respect for you. SrI UV weaves a beautiful anubhavam using the words “kAinda”, vEvuNdu”, and “puraTTIrE” in this pASuram. Even the ever-fresh vana mAlai may get dried (kAindu) when it comes into contact with my body that is severely tortured and scorched (vEvuNDu) because of separation from Him. Because the vana mAlai will thus become dry as soon as it touches my body, you have to roll it front and back (puraTTIrE), and turn it around inside out, in order to cool my body using the vana mAlai.
 </details>
 </details>
 ## ०४ आरेयुलहत्ताऱ्ऱुवार् आयर्
@@ -310,6 +486,52 @@ and my love sickness will go away:”
 
 नन्न विरहवेदनॆयन्नु निवारिसुव मद्दु ननगॆ बेकु. भगवन्तन अधरामृतवे आ मद्दु. ननगॆ नीवु कृपॆमाडि अदन्नु ऒदगिसिकॊडि. अदन्नु ऎष्टॆष्टु पान माडिदरू तृप्तियागुवुदिल्ल. आ मधुरवाद अमृतवन्नु नीवु कुडिदष्टु बेगनॆ ननगॆ तन्दुकॊट्टिरादरॆ, अदु नन्न ई दणिवन्नु नीगिसुवुदु. ननगॆ उपकार माडिदन्तागुवुदु.
 </details>
+
+<details><summary>शठकोपः-कल्याणी (En)</summary>
+
+[[P368]] ArE ulagattu ARRuvAr Ayar pADi kavarndu uNNum kAr Eru uzhakka uzhakkuNDu taLarndum muRIndum kiDappEnai ArA amudam anaiyAn tan [[P369]] amuda vAyil URiya nIr tAn koNarndu pularAmE parukki iLaippai nIkkIrE
+
+आरे युलकत् ताऱ्ऱुवार्  
+आयर् पाटि कवर्न्तुण्णुम्,  
+कारे ऱुऴक्क वुऴक्कुण्टु  
+तळर्न्तुम् मुऱिन्तुम् किटप्पेऩै,  
+आरा वमुत मऩैयाऩ्ऱऩ्  
+अमुत वायि लूऱिय,  
+नीर्ताऩ् कॊणर्न्तु पुलरामे  
+परुक्कि यि ळैप्पै नीक्कीरे  
+A. FROM SRI SATHAKOPAN'S TAMIZH TREATISE  
+
+This dark-hued kaNNan, who has the pastime of attracting the AyarpADi girls by His beauty, is torturing me more and more (by not coming to me), and I am very sick and weak as a result. There is no one in this world that can console me and make me feel better. This ArAvamudhan is sweet like nectar, and no amount of enjoyment of Him can satiate the thirst of those who enjoy Him. If you can bring the fresh nectarine juice from this aparyAptAmRta svAmi’s mouth and give it to me for me to drink, may be you can keep my body from being dehydrated, and I may feel a bit less exhausted as a result.
+
+B. ADDITIONAL THOUGHTS FROM SRI PVP:  
+
+ArE ulagattu ARRuvAr: There is no one in this world who can console me. Even sItA pirATTi cannot console me. She could hold on to Her life because She was very certain that rAma would come and vanquish la’nkA with His arrows and take Her with Him “tat tasya sadRSam bhavEt” (rAmA. sundara. 39-30). She was well aware of rAma’s and lakshmaNa’s determination and remained clear that they will save Her, just as ga’nges water remains clear even during rainy season, as declared by vAlmIki in the following Slokam:
+
+rAmasya vyavasAyaj~nA lakshmaNasya ca dhImataH ।  
+nAtyartham kshubhyate devI ga’ngeva jaladAgame ॥ (rAmA. sundara. 19.4)  
+
+She also knew His vratam to protect those who depended on Him (“Etat vratam mama” yuddha kANDam 18-33). rAma Himself had told sItA, “I will never betray any one who has even a little love for Me” and “if I happen to betray them, I shall not live any [[P370]] more” (“apyaham jIvitam jahyAm” - AraNya kANDam 10-19). But kaNNan is not like rAma, and as one who has borne the brunt of His mischief, I can’t trust what He will do, and so I have no hope.
+
+kAr Eru: He Who is like a charming black bull uzhakka - He tortures me with all this charm.
+
+uzhakkuNDu taLarndum muRindum kiDappEnai - I, who am thus tortured, broken down, and weak as He has stampeded on my mind and totally destroyed it. Even my bones are brittle now and I look like I cannot be put together in one piece. ANDAL is so attracted to kaNNan that its impact on her is as if He is directing all His love all at once towards her that He would otherwise direct towards the five lakhs of girls in AyarpADi. She is completely shredded to pieces, her mind is unable to bear His separation, and her body is falling apart.
+
+ArA amudam anaiyAn - He who is like the ArA amudam, the insatiable nectar amuda vAyil Uriya nIr: The nectar from His sacred mouth.
+
+In SrI rAmAyaNam, hanumAn brought the sa’njIvi malai which had two herbs, viSalyakaraNi and sandhAnakaraNi; viSalyakaraNi helped in removing the arrows that had pierced the bodies of the vAnara-s; sandhAnakaraNi healed the wounds caused by the piercing of the arrows. SrI PVP comments that ArAvamudan is like both the viSalyakaraNi and sandhAnakaraNi to ANDAL.
+
+tan amuda vAyil Uriya nIr tAn koNarndu: In the previous pASuram, she wanted the garland that had the touch of several parts of His body to be placed on her chest. That has not happened. Now she is saying - at least try to get me something from one part of His body - namely the sacred water from His mouth.
+
+pularAmE parukki: Before my body totally dehydrates and dries out, bring that water and sprinkle it on me and let me drink that. Just as umizh nIr (water spit from the mouth) becomes a medicine for snakebites, she wants her disease to be cured by water from kaNNan’s mouth.
+
+iLaippai nIkkIrE: Ideally, He needs to be brought here in order to cure my disease. Since you are not able to do that, get me His tiruvAi amuda nIr and try to at least temporarily remove my distress.
+
+C. ADDITIONAL THOUGHTS FROM SRI UV:  
+
+kAr Er uzhakka, uzhakkuNDu, talarndum muRindum kiDappEnai - The great majestic Bull is trampling on me, and so trampled, I am weak and broken to pieces. Ayar pADik kavarndu uNNum: This can be interpreted in two ways: He gave Himself easily to everyone in tiruvAippADi; why can’t He let Himself be enjoyed by me also? Or, He [[P371]] loved AyarpADi; He loves me as much as the whole AyarpADi loved Him; still He is making me suffer like this.
+
+kOdai’s desire is to drink His tiruppavaLa vAi amudam; but, thinking that there is no one who will be able to fetch it for her, she says “ArE ulagattAr”. When her folks say: “What do you need? We will try our best”, then she expresses her desire in the coming lines. It is really her secret desire that they should bring Him to her.
+</details>
 </details>
 ## ०५ अऴिलुम् तॊऴिलु
 
@@ -388,6 +610,71 @@ as he plays it walking behind his cows in the grove:”
 रन्ध्रगळल्लि उण्टाद नीरन्नु तन्दु नन्न मुखदल्लि तम्पागुवन्तॆ अदन्नु सवरि.\(तडविरि\).
 
 गोदादेवि तन्न गॆळतियरिगू बळगद तायन्दिरिगू हेळुत्ताळॆ- भगवन्तन कृपॆगागि नानु अत्तु अत्तु बेसत्तॆ. अवन कार्यगळल्लिये तॊडगिदॆ. मनसार दुडिदॆ. अत्तुदरिन्दलागलि, सेवॆ माडिद्दरिन्दलागलि फलविल्लवागिदॆ. भगवन्तनु तन्न निजस्वरूपवन्नु ननगॆ तोरलिल्ल. कण्णमुन्दॆ बन्दु काणिसिकॊळ्ळदिद्दरॆ होगलि, किविगॆ इम्पाद ऒन्दु समाधानद मातन्नादरू हेळुवनेनो ऎन्दु बगॆदॆ. “अञ्जदिरु-नानु निन्न कैबिडॆ” ऎन्दादरू हेळिदने? ऒन्दु मातन्नू आडदॆ इरुववनु अवनु. आदरॆ, अवन विचित्रवेनॆन्दु केळि. अवनु नन्न बळिये नन्न कण्णिगॆ बीळदन्तॆ इद्दानॆ. नन्न मैतडवुत्तानॆ. नन्नन्नु आलिङ्गिसिकॊळ्ळुत्तानॆ. नन्न अन्तरङ्गवन्नु प्रवेशिसिद्दानॆ. नन्नन्नु ऎडॆबिडदॆ, नन्न हिन्दॆ मुन्दॆ सुळिदाडुत्ता, नन्नॊडनॆये इद्दानॆ\! अय्यो\! ननगॆ अगोचरनागि हीगॆ इरुवुदर बदलागि नन्न कण्णमुन्दॆये तन्न निजस्वरूपदल्लिये सुळिदाडुत्तिरबारदे? हसुरॆलॆगळिन्द तुम्बिद लताकुञ्जगळल्लि, दनकरुगळ हिन्दॆ, अवनु कॊळलन्नूदुत्ता, जगत्तन्ने सम्मोहगॊळिसुवनल्ला\! आ कॊळलिन रन्ध्रगळल्लि उण्टाद अवन अधरामृतवन्नु तन्दु, विरहद बेगॆयिन्द बेयुत्तिरुव नन्न मुखक्कॆ तडवि, तापशमन माडि, ननगॆ उपकार माडि.
+</details>
+
+<details><summary>शठकोपः-कल्याणी (En)</summary>
+
+[[P371]] azhilum tozhilum uruk kATTAn a’njEl ennAn avan oruvan tazhuvi muzhuSip pugundu ennaic cuRRic cuzhanRu pOgAnAl tazhaiyin pozhilvAi niraip pinnE neDumAl Udi varuginRa kuzhalin tuLaivAi nIr koNDu kuLira mugattut taDavIrE
+
+अऴिलुम् तॊऴिलु मुरुक्काट्टाऩ्  
+अञ्चे लॆऩ्ऩा ऩवऩॊरुवऩ्,  
+तऴुवि मुऴुचिप् पुकुन्तॆऩ्ऩैच्  
+चुऱ्ऱिच् चुऴऩ्ऱु पोकाऩाल्,  
+तऴैयिऩ् पॊऴिल्वाय् निरैप्पिऩ्ऩे  
+नॆटुमा लूति वरुकिऩ्ऱ,  
+कुऴलिऩ् तॊळैवाय् नीर्कॊण्टु  
+कुळिर मुकत्तुत् तटवीरे  
+A. FROM SRI SATHAKOPAN'S TAMIZH TREATISE  
+
+This great emperumAn, kaNNan, does not reveal Himself to anyone just because they plead to Him with immense devotion, nor does He reveal Himself to those who pray fervently and surrender to Him, until He decides it is time to reveal Himself of His own will. He does not even console them by saying “do not despair”. All I can think of are scenes of His embracing me tightly and being all around me, and He does not leave my thoughts ever. If this kaNNan, who plays His flute and looks after the cows in AyarpADi, does not willingly [[P372]] give me anything that belongs to Him, at least get the droplets of water that accumulate in the holes of His flute, fall on the ground and go to waste, and apply it on my face so that I can be cooled down.
+
+B. ADDITIONAL THOUGHTS FROM SRI PVP:  
+
+azhilum tozhilum uruk kATTAn : SrI PVP gives the interpretation for this at two levels: the outward meanings of “azhudal” and tozhudal”, and also an interpretation based on the svApadESam - inner meanings of these terms.
+
+The normal meaning for “azhudal” is to cry, and for “tozhudal” is to pray. ANDAL says that kaNNan won’t budge and make Himself available to us no matter what we do - we can cry and make a scene, or we can plead with Him and pray to Him, but nothing will make a difference with Him.
+
+In the svApadESam interpretation, azhugai stands for bhakti, and tozhugai for prapatti. Of these, prapatti is like brahmAstra - guaranteed never to fail. ANDAL is saying that in the case of kaNNan, it does not matter whether we resort to bhakti yoga or prapatti mArga; He is not going to make Himself available to us unless He wants to. tozhilum uruk kATTAn: Our soul is considered the property of emperumAn. Anyone who considers this soul as his or hers, is considered to be the greatest of thieves, and nothing is more sinful than this act of AtmApahAram in our sampradAyam.
+
+yo’nyathA santam AtmAnam anyathA pratipadyate ।  
+kim tena na kRtam pApam coreNa AtmApahAriNA ॥ (mahA bhAra. udyoga. 42.35)  
+
+But look at what crime this kaNNan is committing. His tirumEni, and in fact everything that He possesses, including His precious SrI vaikuNTham, is all really for the benefit of His devotees, and thus they are all His devotees’ belongings. By refusing to share them with ANDAL, and by refusing to make Himself available to ANDAL no matter what she does, ANDAL charges that He is committing the worst of AtmApahAram, namely stealing His AtmA that legitimately belongs to her and to all the devotees.
+
+na te rUpam na cAkAro nAyudhAni na cAspadam ।  
+tathA’pi purushAkAro bhaktAnAm tvam prakASase ॥ (jitante 1.5)  
+
+Neither His Forms, nor His weapons, nor SrI vaikuNTham itself, are for His benefit; they are all for the benefit of the devotees. His tirumEni really belong to us, His devotees. But by refusing to make it available to us, this kaNNan is committing AtmApahAram. An alternate interpretation is: Even though bhakti and prapatti are considered two independent means for attaining Him in our sampradAyam, as far as the AzhvArs were concerned, all that mattered to them was the enjoyment of His tirumEni, the beauty of His divya ma’ngala vigraham. This was the be-all and end-all of their life. The differences between the approaches of bhakti and prapatti, etc., did not make a difference to them, because their bhakti was not directed towards attaining moksham. Their bhakti was a result [[P373]] of their dismay at not being able to be with Him and enjoy His divya mangala vigraham constantly. Even though the SAstra-s say that both His divya Atma svarUpam and His divya ma’ngala vigraham are objects to be meditated on, as far as the AzhvArs were concerned, His divya ma’ngala vigraham (the meditation on His tirumEni) was par excellence the object to be attained. This is reflected in their going to the extent of assuming the nAyikA bhAvam and enjoying His beauty in their outpourings.
+
+If this is the state of most of the AzhvAr-s who were males by birth, imagine the state of ANDAL who was born a woman, and had declared that she won’t bear to live if anyone even raises a word of her belonging to a “mere mortal” - “mAniDavarkkenRu pEccup paDil vAzhagillEn” (NT 1-5).
+
+Thus, through the phrase “azhilum tozhilum uruk kATTAn”, ANDAL is reflecting the sentiment of all the AzhvAr-s, namely, that for her, His tirumEni is the only object to be attained (uruk kATTAn), and for her, bhakti and prapatti are all the same as long as they lead to this end (this is why she has talked of azhal and tozhal in the same breath). She, who is “a’nju kuDikku oru santatiyAi, AzhvArgaL tam Seyalai vi’nji niRkkum tanmaiyaL”, is naturally reflecting the siddhAntam of her forefathers, the other AzhvArs. a’njEl ennAn avan oruvan: It is one thing that He does not understand the suffering that people who are separated from Him undergo. But it is pathetic that He does not even understand the nature of His own tirumEni. Should He not at least know that His tirumEni is such that those who meditate on it cannot live when separated from It, and therefore come and embrace me right away?
+
+avan oruvan: In the third pASuram, when godA used the same phrase - “a’njEl ennAn avan oruvan”, she compared rAman and kaNNan and extolled the kindness of the former and the heartlessness of the latter. Here she is comparing kaNNan’s behavior now with the kRshNa avatAram itself as we know it - the soulabhyam of moving with the gopis etc. His behavior with ANDAL shows that He does not even realize the greatness of the kRshNa incarnation. As we saw in pASuram 13.1, He is “kaNNan ennum karum daivam” - One Who only has the name “One with the beautiful eyes that charm everyone”, but in reality He only shows His Supremacy - karum daivam.
+
+tazhuvi : vishNupurANam 5-18-2 talks about how kaNNan embraced akrUrar “sugADham parishasvaje” - When kRshNa saw akrUra, He immediately drew akrUra close to Him and smothered him with His embrace such that akrUra could not even be seen. kOdai wants Him to come and embrace her like that.
+
+muzhuSi: After the embrace, kOdai wants Him to smell her head with His nose and get caught in the locks of her hair.
+
+pugundu ennaic cuRRic cuzhanRu: After that, He should not be able to indulge in anything else and should keep coming around and around and stand near her. pOgAnAl: I have all these desires and He is not fulfilling them. [[P374]] Or, He is inducing all these anubhavams in me, and causing more pain to me, and then He is not leaving my thoughts (pOgAnAl).
+
+tazhaiyin pozhilvAi: He who has decorated Himself with plenty of peacock feathers, and gives the appearance that He is walking under a garden of peacock feathers. “tazhaigaLum to’ngalum tadumbi” - so says periyAzhvAr in his tirumozhi 3-4-1. He is keeping not just one peacock feather, but several, like a feather garden, on His head. This is to provide Him some shade and give Him some relief after all the work He has done the whole day from the morning, grazing all the cows. The decoration with the peacock feathers is for the evening, when He comes to visit the AyarpADi girls.
+
+nirai pinnE: He is walking behind the flock of cows. He is not coming in front of the cows; He is showing that He is herding them and so comes at the end. neDumAl: His real interest is to watch the suffering of the girls who have been separated from Him throughout the day. But He wants to pretend that He is the One who is suffering from the separation. So He comes appearing like a greatly disturbed pool of water. His mouth will be uttering these words - “What can I do? I have responsibility to my mother and father, right? I went to graze the cows as per their command. I will not leave you anymore; if I leave you, I shall not live”.
+
+Udi varuginRa: He will be playing His flute pouring all His love and longing for them into His tune so that they will run to Him and embrace Him. kuzhalin tuLaivAi nIr kONDu: Water from His mouth will be falling down through the holes in the flute - kuzhal. Bring me this water.
+
+kuLira mugattut taDavIrE - apply that water on my face and remove my fatigue.
+
+C. ADDITIONAL THOUGHTS FROM SRI UV:  
+
+In the previous pASuram, godA asked the elders to bring His vAi amudam. “gOdE! His tirupavaLa amudam is only available for tirumagaL etc.; how can we get it for you” - so say her folks. She tells them an alternate way to get the same. pOgAn: If He was going to vanish, He could have at least done all I wanted and then disappeared and I could have had the memories.
+
+It could also mean this way: He used to keep coming around and around me and would not go anywhere (pOgAn); but not any more.
+
+D. ADDITIONAL THOUGHTS FROM SRI PBA:  
+
+avan oruvan: kOdai has so much hatred for Him, she does not even want to say His name; this is meant to reflect His merciless treatment of kOdai.
 </details>
 </details>
 ## ०६ नडैयॊन्ऱिल्लावुलहत्तु नन्दकोपालन्
@@ -468,6 +755,75 @@ smear it on me, and I will survive:"
 
 गोदादेवि तन्न गॆळतियरिगू बळगद तायन्दिरिगू हेळुत्ताळॆ- नडतॆयन्नु कळॆदुकॊण्ड ई लोकदल्लि नन्दगोपन मगनागि श्रीपतियु अवतरिसिद्दानॆ. अवन अवतार लोकद नडतॆयन्नु सरिपडिसुवुदक्कागिये. नन्दगोपन मगनागि हुट्टिद स्वामि तन्न नडतॆयन्नु आदर्शवन्नागि माडि तोरिसबेडवे? स्वार्थतॆ मत्तु काठिण्यगळे मूर्तिवॆत्त अवन पादतलदल्लि नानु सिक्किकॊण्डु सङ्कटपडुत्तिद्देनॆ. नन्न शक्तिगुन्दिदॆ. अत्तित्त मिसुकलू ननगॆ आगुत्तिल्ल. इन्तन् अशक्त देहदिन्द जीव बिट्टु होगदॆ बहळ बाधॆपडुत्तिदॆ. सहिसलारद ई नन्न बाधॆयन्नु शमनगॊळिसलु अवनु सुळिदाडिद स्थळगळिन्द धूळन्नु तन्दु नन्न मैगॆल्ला लेपिसिरि. अवन पादधूळिये इल्लिय सङ्कटगळिन्द पारागुवुदक्कॆ तक्क मद्दु\!
 </details>
+
+<details><summary>शठकोपः-कल्याणी (En)</summary>
+
+[[P375]] naDai onRu illA ulagattu nanda gOpan magan ennum koDiya kaDiya tirumAlAl kuLappuk kURu koLappaTTu puDaiyum peyaragillEn nAn pOTkan miditta aDippATTil poDittAn koNarndu pUSIrgaL pOgA uyir en uDambaiyE
+
+नटैयॊऩ् ऱिल्ला वुलकत्तु  
+नन्त कोपऩ् मकऩॆऩ्ऩुम्,  
+कॊटिय कटिय तिरुमालाल्  
+कुळप्पुक् कूऱु कॊळप्पट्टु,  
+पुटैयुम् पॆयर किल्लेऩ्नाऩ्  
+पोट्कऩ् मितित्त अटिप्पाट्टिल्  
+पॊटित्ताऩ् कॊणर्न्तु पूचीर्कळ्  
+पोका वुयिरॆऩ् ऩुटम्पैये  
+A. FROM SRI SATHAKOPAN'S TAMIZH TREATISE:  
+
+There is no one in this world that can tell this nandagOpan kumaran kaNNan to stop the mistreatment He is meting out to me. He is behaving selfishly, is merciless, and is hurting me like a bull that keeps stampeding on the same ground over and over again. I am powerless to even move from one side to the other, and He has the nature of taking hold of other girls’ minds after He is finished hurting me. All the same, please get at the least the dust from the place where His Holy feet have trodden, and apply it all over my body from which my life refuses to leave because He has control over it and I don’t.
+
+B. ADDITIONAL THOUGHTS FROM SRI PVP:  
+
+naDai onRu illA ulagattu: naDai is like a rule or ordinance; already, in this world, the accepted rules for “who can and cannot do certain things” have been severely undermined. The world has become unruly. After this kaNNan was born and because of the way He tortures girls like me, this world order has totally gone astray. The world has become several times more unruly. At least now, when I am lying immobile because of His torture, if He shows up in front of me, it will seem like some remedial measure for His unruly behavior. [[P376]] nanda gOpan magan ennum: How is it that such a cruel boy was born to a good person like nanda gOpan?
+
+kOdai has always thought of nanda gOpan as an instrument for getting to her kaNNan. She woke him up in tiruppAvai-17 with “emperumAn nandagOpAlA ezhundirAi” when she was not in praNaya kalaham, and called Him through His association with nandagOpan. Now, when she is in the UDal mood, she also recalls His association with nandagOpan - “This kind of a boy for that man?”, in an insulting tone pointing to kaNNan’s relation to him. Not long ago, she beseeched her folks to leave her in front of nandagOpAlan’s palace - “nandagOpAlan kaDait-talaikkE naLLiruT-kaN ennai uyttiDumin” (NT 12-3). This was because nandagOpan is “ambaramE taNNIrE SOrE aRam Seyyum emperumAn nandagOpAlan” (tiruppAvai-17) - one who was a great soul who was a parama-dhArmikan who supported everyone and made sure that their all kinds of needs were met properly. He was a great and noble person like SiriyAttAn, who would not bear even a small grass blade being stepped on.
+
+koDiya: Heartless, cruel. When she called “nandagOpan magan”, she meant to pay a compliment to nandagOpan. But, when she wants to imply that kaNNan has become a torturer, she uses the word “koDiya” and indirectly attacks nandagOpan also; she says kaNNan has surpassed nandagOpan in wickedness. The feeling of hatred about kaNNan is now spilling over towards His parents also.
+
+kaDiya: selfish. There are some selfish people who look after their own good but without harming others. This kaNNan is not like that. No matter how much the others are suffering, “nanda gOpan magan”
+
+[[P377]] He will proceed with doing whatever is of selfish interest to Him, without worrying about others’ suffering.
+
+tirumAlAl: As kOdai says: “an’ja urappAL aSOdai ANADa viTTiTTirukkum” (NT 3-9) and “peRRa tAi vEmbEyAga vaLarttALE” (NT 13-7), yaSOdai and nandagOpan have gotten a “koDiya kaDiya “magan. It is their fault that they brought Him up to be this kind of a child. Because ANDAL has been unsuccessful in attaining Him, she is assigning blame to everyone who has a role in attaining Him, including periya pirATTi, in her role of purushakArattvam. periya tirumozhi 8-10-1 talks about how periya pirATTi fed Him with her kamala nOkku “vaNDAr pUmAmalar ma’ngai maNanOkkam uNDAnE”. When kOdai uses the word ‘tirumAlAl’, she implies that periya pirATTi also has made Him grow with kaDumai and koDumai and so, there is no point in showing hatred towards kaNNan. Since kOdai is crying out loud because of the pangs of her separation from her lover, she is directing her hatred towards all those who can be “purushakAra-s” - instrumental in getting to Him.
+
+nammAzhvAr did the same thing in tiruvAimozhi 1-4-7 “en pizhaiyE ninaindaruLi aruLAda tirumAlArkku”; when referring to the lack of His blessings, AzhvAr refers to emperumAn through His association with tiru or periya pirATTi, whose role is one of purushakArattvam. So if He is not showering His blessings, the fault is with periya pirATTi. pUrvAcArya-s usually comment on this line thus: “when AzhvAr is saying tirumAl - he is talking about periya pirATTi’s purushakArattvam”. The interpretation is that nammAzhvAr is showing his displeasure at periya pirATTi’s role - or the absence of it, which has led to His not showering His blessings on AzhvAr.
+
+SrI na’njIyar asked SrI piLLAn, “It does not sound right to talk about purshakAram when He is not showering His blessings - aruLAmai; what is the idea behind this?” piLLAn said : “He learned to torture us like this by doing ‘gurukulavAsam’ with periya pirATTi and that is why nammAzhvAr is hating Her also”. When SrI na’njIyar conveyed this to SrI bhaTTar, the latter agreed with the interpretation saying “He (nammAzhvAr) is thinking of Her as the means of getting to Him; so he is hating Her for not being able to get Him, and is saying She is the reason for the same”.
+
+kuLappuk kURu koLappaTTu: In the fourth pASuram, she has already said that He is harming her like a “kArERuzhakka uzhakkuNDu” - like an uncontrollable bull that is stampeding on her. Here, she is saying she does not have anyone else to turn to except that kALai, and He does not seem to have anyone else to torture; so this bull keeps on stamping on her in the same place with its toe and tears her apart. puDaiyum peyaragillEn: Now, the top priority is not to see Him; instead, her pain is so severe that it is enough if she can at least turn from left to right when she is lying down. nAn: “rAma suffered immensely when sItA was separated from Him; just like Him, I am going through suffering for this kaNNan”. It sounds as if her pain will all go away if only [[P378]] someone tells her that kaNNan is also suffering equally immensely from separation from her! But, that kaNNan is not like rAman; He is One whose feelings are blunted. As if it is not enough that He has hurt us and inflicted pain on us, He will actively go and look for other people that He can hurt also.
+
+pOTkan miditta aDippATTil poDittAn koNarndu pUSIrgaL: When He is going thus to hurt others, all He needs is His mAya mandira mugam (“maiyal ERRi mayakka un mugam mAya mandiram tAn kolO” - NT 2-4) - all He needs for mesmerizing others is His sweet looks. All I need for sustaining my life is the dust under His feet for which He has no need or use. So, bring that dust under His feet to me.
+
+aDippATTil poDi: His way is to go looking for girls and harm them. Her way is to go and look for the dust under His Feet for sustaining her life. In one sense, she follows kaNNan’s way or path.
+
+pOgA uyir en uDambaiyE: Even if I want to, my life is refusing to leave my body. The great act of kindness that will be like nectar to me, is for someone to bring some weapon or poison and kill me. If you ask me why I cannot do it myself, the answer is this: this body belongs to Him; even if I want to, I do not have the independence to end it myself. I have to sustain this body for Him.
+
+sItA pirATTi said in rAmAyaNam sundara kANDam 28-16: “I will kill myself with some sharp instrument or poison; but, who is going to give me either one in this place?” - She was feeling sad that no one was there to give her some poison to end Her life. sA jIvitam kshipramaham tyajeyam
+
+visheNa SastreNa Sitena vApi ।  
+
+vishasya dAtA na hi me’sti kaScit
+
+Sastrasya vA veSmani rAkhsasasya ॥  
+
+But sItA pirATTi also tells hanumAn that She will sustain her life just until She comes to know that He is trying to recover Her from the rAkshasa (rAmA. sundara. 36-30). In other words, it is for Him that She sustained Her life.
+
+tAvat-tvaham dUta jijIvisheyam
+
+yAvat pravRttim SruNuyAm priyasya ॥ (rAmA. sundara. 36.30)  
+
+kOdai is reflecting the same feelings as sItai.
+
+C. ADDITIONAL THOUGHTS FROM SRI UV:  
+
+naDai onRu illA ulagattu: While SrI PVP gave the interpretation that the world was full of violations of code of conduct, SrI UV gives his primary interpretation using this as a qualifier for our kaNNan - kaNNan is One who does not have any respect for any code of conduct. Or, if this adjective is used to qualify the world, then SrI UV’s anubhavam is that this applies to the elders who do not accept the responsibility to point out to Him that what He is doing is [[P379]] unacceptable, and this is why the world is full of violation of code of conduct. tirumAlAl: His prabhAvam of vanquishing His enemies came from tiru (periya pirATTi) - aprameyam hi tat-tejah yasya sA janakAtmajA. But now He is misusing this prabhAvam against me, treating me as one of His enemies.
+
+pOgA uyir: This life of mine which has been mangled by Him as if it has been repeatedly stampeded under a mighty bull’s feet is not leaving me. Maybe this is because it has the bhAgyam of still having His “aDippoDi” - dust under His feet. pOTkan miditta – pOTkan = pOkkanAna avan – One Who roams around. poDit-tAn koNarndu pUSIrgAL: if you apply the dust under His feet on my body, I will feel better. Everyone will feel sorry to look at my dirty body. He will also feel that I am here waiting to only serve Him; that dust has the strength to unite me with my nAthan just as it united ahalyai with her nAthan gouthamar. It will have the power to make Him voluntarily come to me.
+
+D. ADDITIONAL THOUGHTS FROM SRI PBA:  
+
+SrI PBA nicely captures the sense of this pASuram: Already the world is full of unfairness and injustice. This great mahAnubhAvan - kaNNan has taken birth, as if things were not already bad enough. How could it happen that such a cruel son is born to such a noble nandagopan? I have been mangled by the repeated trampling of this cruel bull beyond recovery, and can’t even turn from side to side anymore. The only remedy to help my recovery now is to get the dust from His Feet; there is no other medicine for me. aDippATTil poDi: aDippADu denotes path or passage. SrI PBA’s anubhavam is that ANDAL is not even asking for something that belongs exclusively to Him only (sAkshAt sambandham); she will be happy with the dust that has been walked on by Him sometime back, even if others might have since walked on it (paramparA sambandham).
+</details>
 </details>
 ## ०७ वॆऱ्ऱिक्करुळक्कॊडियान् तन्
 
@@ -546,6 +902,67 @@ my faults will go away and I will be happy:”
 
 गोदादेवि हेळुत्ताळॆ- भगवन्तन आणतियिल्लदॆ अथवा अदक्कॆ विरुद्धवागि ई लोकदल्लि यावुदू नडॆयुवुदिल्ल. भगवन्तनिगॆ समनागिरुव तायिय मातन्नु मीरि मक्कळु नडॆयबहुदे? यशोदॆ तन्न मगनन्नु अङ्कॆयल्लिट्टु बॆळॆसलिल्ल. अवनन्नु तुण्टनागिये, कॆट्टवनागिये बॆळॆसिबिट्टळल्ला\! हागॆ अवनन्नु बॆळॆसिद्दु निष्प्रयोजनवायितल्ल. नानादरो शुद्धळागि बॆळॆदवळु. नन्न ई स्तनगळु पापवन्नु स्वल्पवू अरियवु. आदरॆ, अवु यशोदॆय मगन हस्तस्पर्शक्कागि कातरपडुत्तिवॆ. तायन्दिरे, ई नन्न शुद्धवाद स्तनगळन्नू नित्ययौवनदिन्द दिव्यसुन्दरनागि मॆरॆयुव भगवन्तन दीर्घवाद बाहुगळन्नू ऒट्टागि सेरिसि, अवु बिडिसिकॊळ्ळदन्तॆ, अवुगळन्नु कट्टिहाकि बिडि. इदरिन्द नन्न मेलण अपमानवू पापवू तीरलि.
 </details>
+
+<details><summary>शठकोपः-कल्याणी (En)</summary>
+
+[[P379]] veRRik karuLak koDiyAn tan mImIdu ADA ulagattu veRRa veRidE peRRa tAi vEmbE Aga vaLarttALE kuRRam aRRa mulai tannaik kumaran kOlap paNait tOLODu aRRa kuRRam avai tIra aNaiya amukkik kATTIrE
+
+[[P380]] वॆऱ्ऱिक् करुळक् कॊटियाऩ्ऱऩ्  
+मीमी ताटा वुलकत्तु,  
+वॆऱ्ऱ वॆऱिते पॆऱ्ऱताय्  
+वेम्पे याक वळर्त्ताळे,  
+कुऱ्ऱ मऱ्ऱ मुलैतऩ्ऩैक्  
+कुमरऩ् कोलप् पणैत्तोळोटु,  
+अऱ्ऱ कुऱ्ऱ मवैतीर  
+अणैय वमुक्किक् कट्टीरे  
+A. FROM SRI SATHAKOPAN'S TAMIZH TREATISE:  
+
+This kaNNan with garuDan on His victorious flag is declared by the veda-s as the One whose will cannot be violated by anything in this Universe. We were led to believe that yaSodA really gave birth to Him when we saw her feeding Him her milk, being harsh to Him when He stole butter, etc. But after all she was not His real mother, and she failed miserably in bringing Him up, with the net result that He is useless for anyone and causes only harm to everyone. Thus it is all her fault that He is like this. Unlike Him, I am blemishless, and have kept my body and my life only so that this youthful kaNNan with His broad and magnificent shoulders can embrace it. Even though He refuses to come and embrace me who belongs to Him, please take me and tightly bind me to Him so that He will be united with me.
+
+B. ADDITIONAL THOUGHTS FROM SRI PVP:  
+
+Even though He is not like rAman who declares “na jIveyam kshaNamapi “ (rAmA. sundara. 66-10), and so would not come and embrace me on His own, please take me and tie me up tightly with Him so that He is united with me.
+
+veRRik karuLak koDiyAn tan mImIdu ADA ulagattu: He has garuDak koDi (His flag which has gauDan in it) to announce to the world His victory and sovereignty over everything in it. He is doing things to just keep proving His svAtantRyam (independence) and my pAratantRyam (subservience to Him); He never does anything to show His ASrita pAratantRyam (His subservience to His bhaktas) or His praNayitvam (being controlled by sheer love from His devotees).
+
+But, since He is sarveSvaran, His rule governs me even though I am entitled to His love; just as parA’nkuSa nAyaki said in tiruviruttam 33: ………..agal viSumbum nilanum iRuLAr vinai keDa Sen’kOl naDAvudir; I’ngOr peNpAl poruLO enum igazhvO? ivaRRin puRattAL enReNNO?
+
+[[P381]] “O Great emperumAn! You protect the worlds of devas and this world from all darkness and evil deeds. Is it not a disgrace that you don't protect this parA'nkuSa nAyaki of yours? Or, do you think that she is outside your domain of control?” In fact, nothing can function out of His control anyway, including the wind, the Sun, etc. The taittirIya upanishad (Anandavalli 8-1) declares that the wind blows out of fear of Him, the Sun rises and sets on time out of fear of disobeying Him, and agni, indra and yama perform their assigned duties without flaw out of fear of Him.
+
+“bhIshAsmAt vAta: pavate bhIshodeti sUrya: ।  
+bhIshAsmAt agniScendraSca mRtyur dhAvati pa’ncama iti ॥”  
+
+The SAstra-s also proclaim that the appearance of clouds, rising and subsiding of the ocean waves, the display and disappearance of the lightning, the blowing of winds, the waxing and waning of the moon, the passage of the Sun etc. are all vishNu’s mAyai-s.
+
+“meghodayas-sAgara sannivRttir- vidyud-vibha’ngah sphuritAni vAyoh ।  
+indor-vibhAgo gatamushNa-raSmer- vishNor-vicitrAh prabhavanti mAyAh ॥”  
+
+mImIdu ADA ulagattu: The phrase ‘mImIdu’ should be read as mIdu mIdu; the first mIdu denotes greatness; the second mIdu denotes ‘on top of’. Thus, the phrase means that nothing can operate over garuDakkoDiyAn’s greatness.
+
+veRRa veRidE peRRa tAi : A mother getting a son for no benefit for anyone, but only to harm others.
+
+peRRa tAi : kOdai blamed His father (“nandagOpan magan”) in the previous pASuram; now, she is blaming His mother. On second thoughts, ANDAL feels that it may not be fair to blame nandagopan for the spoilt child, and the blame for the rotten behavior of this child rests squarely on yaSodA. After all, nandagOpan has the responsibility to look after a lot of cows, bulls, AyargaL etc. When He was with us, we could have set Him right, but we enjoyed ourselves in the anubhavam of His company, and so we failed to correct Him ourselves. Likewise, nandagOpan is also indulging in rakshaNa kAryam and could not correct kaNNan. But, such is not the case with yasOdA; she has no other work except to bring Him up as a nice boy. We all thought she was the birth mother when we saw her tie Him up, beat Him up, feed Him her breast milk etc. But from the way she has brought Him up, it is very clear that she is just a stepmother who adopted Him. So, “peRRa tAi” is used sarcastically here by the frustrated ANDAL.
+
+vEmbE Aga vaLarttALE: Instead of making Him a mixture of vEmbu (bitter) and karumbu (sweet), she brought Him up as vEmbE Aga (pure, unadulterated vEmbu - bitter entity only). So it is not His fault that He turned out to be so bad; it is all her fault. kOdai’s folks say: “Why are you insulting His mother who is in between? He is not [[P382]] coming because may be you have some faults”.
+
+kuRRam aRRa mulai : What fault do I have? Even though He is vEmbu, I am like the “vEmbin puzhu” - the worm of the vEmbu tree that won’t feed on anything but the vEmbu. “vEmbin puzhu vEmbanRi uNNAdu” (periya tirumozhi 11-8-7). My breasts know none but Him. “avaraip pirAyam toDa’ngi enRum Adarittu ezhunda en taDa mulaigaL tuvaraip pirAnukkE sa’nkalpittut tozhudu vaittEn” (NT 1-4). And they are for none but gOvindan (kongait talamivai nOkkik kANIr (NT 12-4).
+
+SrI PVP comments that her devotion to kaNNan has as its basis His natural role as our svAmi or Lord (svarUpa-kRta-bhakti), and not based on how He treats her or what His character has been (guNa-kRta-bhakti). Again he draws the analogy between sItA pirATTi and ANDAL in this aspect. He narrates the following incident, showing that sItA had the same view as the basis for her devotion to Lord rAma, even though in rAma’s case, there was no issue with His treatment of Her. atri maharishi’s wife anasUyai tells sItai, when she comes to the ASramam : “a woman’s para deyvam is her husband”. sItai responds: “Since My husband is a great guNaSAli, everyone thinks that I consider Him as my para deyvam for that reason. I have a natural love for Him because He is my Lord, which has nothing to do with His being a guNA-SAli. It is my loss that because He is of such exemplary character, people do not recognize my natural love to Him that is not a function of His character”. kuRRam aRRa mulai: mulai has kuRRam if it is waiting patiently for Him to come whenever He comes. Mine are not patient like that. They are suffering immensely. When her folks ask her “What should we do to ease your pain”, she continues further. kumaran: He is the ‘kumaran’ - kALai - the one with youthful age for these mulaigaL. kOlap paNait tOLODu: Shoulders that are beautiful, and that are like the branches of a kaRpaka vRksham. “Even though His mother brought Him up like vEmbu and His heart is full of lies, His shoulders did not lose their beauty. I cannot sustain my life if I do not embrace them”. kaNNan has brought her to this condition - even when she is angry with Him, she is still talking about His “beautiful shoulders like the branches of the kaRpaka vRksham”, because this is how He has handled her before, embraced her before, and mesmerized her.
+
+aRRa kuRRam avai tIra: Even though my mulaigaL are physically part of my body, they really belong to His shoulders. So they are His, and belong on His shoulders. This separation from Him is a blemish for them. You have to see to it that this blemish for them is removed. aNaiya amukkik kATTIrE: Even if He refuses, make my mulaigaL embrace His shoulders with force. Isn’t there someone to imprison my breasts with His shoulders together just as bANAsuran handcuffed and imprisoned his daughter ushai and kaNNan’s grandson aniruddhan together?
+
+Why would her folks, who were trying to separate her from kaNNan so far, tie her with kaNNan? Even though they are trying their best to separate them, now, she is in a position [[P383]] where she might not live anymore without Him; so, it will become their responsibility to make her live by tying her with Him.
+
+C. ADDITIONAL THOUGHTS FROM SRI UV:  
+
+SrI PVP’s anubhavam was that ANDAL felt that yaSodA failed in bringing Him up properly because after all she was not the natural mother. SrI UV gives the anubhavam that ANDAL feels that precisely because yaSodA thought that she was the natural mother, she ruined Him by giving Him freedom beyond limits, thinking that this was the way to bring up the child with affection. Also, because He revealed Himself to her as the Supreme Lord, she just was overwhelmed with the pride of having given birth to Him, and did not feel any responsibility to bring Him up properly, and ended up making a “vEmbu” out of Him. But in this pASuram, ANDAL gives the remedy for this problem. If the elders make sure that her flawless breasts are brought into contact with the shoulders of this “vEmbu”, the flaws of this vEmbu will all be removed. The flawless breasts of mine will transfer their flawlessness to Him, and the “vEmbU’ will turn into “karumbu”. kuRRamaRRa mulai: Flawless breasts; those that do not have any flaw right from the time of birth. The sthanam that conforms to all the lakshaNa-s (sAmudrikA lakshaNams), and also that which does not feel the slightest sense of excitement on the thought of anyone but Him kumaran: That One Who is of nitya yauvanam - Eternal youth, who does not age (a-jarah, a-marah, etc.).
+
+aRRa kuRRam avai tIra: The kuRRam referred to here is the torture because of the separation from Him. If someone has to continually undergo this kind of torture, it can have the effect of turning this person against Him also (prAtikUlya buddhi); but the very sight of the paramAnanda svarUpam of the Lord will remove all traces of the feelings of prAtikUlyam completely. It is considered that the very first sight of emperumAn in SrI vaikuNTham is when the mukta-s lose all thoughts of their past.
+
+D. ADDITIONAL THOUGHTS FROM SRI PBA:  
+
+veRRi veRidE, vEmbAgavE: “oruvarkkum payan inRiyE; payan illai enkira mAttiramEyO?, vEppam kAi pOl kaikkum paDiyAgavE”) - Not only has yaSodA brought Him up as “good for nothing, useless, waste”, but also “patently distasteful to everyone”. kumaran - “yauvanattODu tOL tINDiyAna ap-perumAn”) - He Who embraces His devotees with His rejuvenating, youthful form.
+</details>
 </details>
 ## ०८ उळ्ळेयुरुहिनैवेनै उळळोविलळोवॆन्नाद
 
@@ -623,6 +1040,62 @@ Perhaps that will make my fire-like anger cool:”
 <details><summary>गरणि-विस्तारः - DP_६३४ - ०८</summary>
 
 विरह वेदनॆयन्नु ऎष्टॆष्टु वर्णिसि हेळिकॊण्डरू, अदॆल्ल बरिय सूचनॆ मात्रवे. आ वेदनॆयन्नु पूर्तियागि विवरिसि हेळुवुदक्कॆ साध्यविल्ल. विरहिये अनुभविसि सङ्कटपडबेकादद्दु. मनस्सिनल्लि अदन्नु मुच्चिट्टुकॊण्डु कॊरगि कॊरगि नवॆयबेकु. अदरिन्द देहवू बडवागुत्तदॆ. मनस्सू बडवागुत्तदॆ. देहद अन्दवू कान्तियू मायवागुत्तदॆ. शक्तिगुन्दुत्तदॆ. मनस्सिन उत्साह अळियुत्तदॆ. स्त्रीय आकर्षणॆय अवयवगळल्लि ऒन्दाद स्तनगळु बाडिबत्ति कोलुबिद्दु कृशवादरॆ, बळसलु योग्यवल्लद अवुगळिन्द प्रयोजनवेनु? इद्दरू ऒन्दे, इल्लवादरू ऒन्दे. आडिन कुत्तिगॆयल्लि इळियबिद्दु जोलाडुव स्तनगळन्तॆ व्यर्थवॆ. आदरॆ, गोदादेविगॆ अवुगळिन्दलू ऒन्दु उपयोग कण्डुबरुत्तदॆ. अवुगळन्नु बुडसहित हिडिदु कित्तु तॆगॆदु, क्रूरियू कठिणनू आद तन्न स्वामिय ऎदॆयमेलक्कॆ अवन्नु ऎसॆदुबिडबेकॆन्नुत्ताळॆ. अवुगळ दुस्थितियन्नु नोडियादरू अवनिगॆ अवळ मेलॆ मरुकवुण्टागुवुदो ऎन्दो? कडॆय गळिगॆयल्लादरू अवळन्नु उद्धरिसुवनॆन्दो? अवुगळ मूलक अवळ सङ्कटवन्नु अरितुकॊळ्ळलि ऎन्दो? अवळ सर्वस्ववन्नू कॊळ्ळॆकॊण्डवनु ई कॆलसक्कॆ बारद स्तनगळन्नु मट्टिगॆ एकॆ बिट्टुहोगबेकु? अवू अवनिगॆ सेरिबिडलि ऎन्दो? ताने बन्दु अवुगळन्नु स्वीकरिसदिद्दरॆ, अवनिगे अर्पितवॆन्दु इल्लिन्दले अवुगळन्नु ऎसॆदुबिट्टरायितु ऎन्नुत्ताळॆ. गोदादेविय ई कार्यवन्नु एनॆन्नबेको-भक्तिय काणिकॆयॆन्दो? ईर्षॆय परिणामवॆन्दो, विरक्तिय फलवॆन्दी निराशॆय रूपवॆन्दो?
+</details>
+
+<details><summary>शठकोपः-कल्याणी (En)</summary>
+
+[[P384]] uLLE urugi naivEnai uLaLO ilaLO ennAda koLLai koLLik kuRumbanai gOvardhananaik kaNDakkAl koLLum payan onRillAda ko’ngai tannaik kizhangODum aLLip paRittiTTu avan mArvil eRindu en azhalait tIrvEnE
+
+उळ्ळे युरुकि नैवेऩै  
+उळळो इलळो वॆऩ्ऩात,  
+कॊळ्ळै कॊळ्ळिक् कुऱुम्पऩैक्  
+कोवर्त् तऩऩैक् कण्टक्काल्,  
+कॊळ्ळुम् पयऩॆऩ् ऱिल्लात  
+कॊङ्कै तऩ्ऩैक् किऴङ्कोटुम्  
+अळ्ळिप् पऱित्तिट् टवऩ्मार्विल्  
+ऎऱिन्तॆऩ् अऴलैत् तीर्वेऩे  
+A. FROM SRI SATHAKOPAN'S TAMIZH TREATISE:  
+
+kOdai is at her wit’s end; she is completely broken-hearted and declares with extreme passion and despair: “I am suffering deeply inside and am also blabbering sadly something with utmost pain. That evil kaNNan does not even ask if I am alive or dead. Everybody praises Him as gOvardhanan; His nature is to do special harm to girls; He has usurped all that belonged to me. If I ever see Him anywhere, I will get rid of all my bodily signs of femininity by even plucking my breasts that are of no use (like the breasts of the goats under their neck) and throw them at Him and thus get rid of my sorrow”.
+
+B. ADDITIONAL THOUGHTS FROM SRI PVP:  
+
+uLLE urugi naivEnai: I am deeply hurting internally, and my sorrow is spilling over. My sorrow is overflowing like the flooded rivers and rivulets, and can be seen in my uncoordinated actions and words. There are no words that can express my condition. It cannot even be said that He does not know that I am suffering immensely inside, because He [[P385]] is sarva antaryAmi who knows everything.
+
+(SrI puttUr kRshNasvAmi aiya’ngAr quotes tirumAlai 34, which declares: “uLLuvAr uLLiRRellAm uDan irundu aRidiyenRE”.)
+
+naivEnai: Is it possible to gauge how much I am suffering? When the rivers and lakes get filled with water, only the extra water overflows out of them Just like that, because of my suffering, the pain that my heart is undergoing is being able to be brought out a little by my words and actions. You can only get a glimpse of the pain that I undergo. There is no way to express all the pain I experience.
+
+uLaLO ilaLO ennAda: He does not even enquire “Is kOdai alive or not?” It is obvious that He has lost His love for me. Should He also lose the natural quality of basic kindness towards me as a woman?
+
+koLLai koLLi: The great robber. Not only does He not show even the basic kindness; but He has also usurped everything that belongs to me - sarvasva apahAram. Is this fair? kuRumbanai: The mischief-monger. nandagOpan has got himself a son to roam around in tiru AyppADi without control and commit all kinds of mischief and play pranks at His will! gO-vardhananai: He makes the cows (gO) grow (vardhana) a hundred-thousand fold, but He will make sure that the girls of AyarpADi suffer and perish without trace. kaNDakkAl: “By chance if and when I find Him somewhere”. He is always going after the cows everywhere; it is difficult to catch Him. If I happen to find Him with great effort, this is what I will do.
+
+koLLum payan onRillAda: Because of His ignoring me and going after the cows always, these mulaigaL which are really meant for Him have lost all their usefulness. ko’ngai tannaik kizhangODum: the terms “ko’ngaikku kizhangu” here refers to her own AtmA. In svApadEsam, ko’ngai refers to bhakti that is intensely pleasing to paramAtman; the residence for that bhakti is AtmA. Learned people say: “This body which has several parts has an AtmA; that is permanent and is imperishable”.
+
+Lord kRshNa says in the gItA:
+
+“acchedyo’yam adAhyo’yam aklEdyo’Soshya eva ca ।  
+nitysas sarva gata: sthANuracalo’yam sanAtana: ॥” (gItA 2.24)  
+
+(This AtmA) cannot be cleft; it cannot be burnt; it cannot be wetted and it cannot be dried. It is eternal, all-pervading, stable, immovable, and ancient. Since kOdai has reached the pinnacle of her suffering, she is now ready to pluck her soul that is intangible by itself, by plucking her breasts along with her AtmA and throw them at Him in despair.
+
+[[P386]] avan mArvil eRindu : She does not want throw them anywhere, but on His chest, just so He would also experience all the pain that she has experienced. The anubhavam here is that He will be endowed with the breasts of ANDAL on His chest, and He will experience their suffering.
+
+en azhalait tIrvEnE: I will get relief from my suffering. The happiness would have been great if He had come and embraced me. By throwing my breasts on His chest, it will only take care of the tApam or suffering that I undergo (I will not get the pErAnandam of His embrace).
+
+C. ADDITIONAL THOUGHTS FROM SRI UV:  
+
+gOvardhanan: it can on the one hand denote kaNNan who looked after the cows; it could also mean all the good acts He performed as the antaryAmi of the gOvardhana malai. Thinking that He would do a lot of good for me, I pined and pined for Him. If He doesn’t even care about me, what is the use of this body?
+
+kizha’ngODum - “with its roots”. If the roots are left behind by chance, they may grow again and torture her. If she plucks them out with their roots, there is no chance of their growing and torturing her again. Also, perchance if they are thrown with roots at Him, they may flourish with Him at least.
+
+avan mArvil eRindu :Because He is not having any love for me, He is not looking at my ko’ngaigaL; but these are refusing to be controlled by me and are trying to reach Him; just as He took away all my possessions, it would have been better if He had taken these also. Since He did not, I will pluck them with the roots and throw these that really belong to Him at His chest; He can do whatever He wants to do with them.
+
+These are not meant for ordinary mortals, and so I can’t afford to throw them anywhere where others may find them. They belong only to Him, and so I will throw them at Him.
+
+D. ADDITIONAL THOUGHTS FROM SRI PBA:  
+
+kuRumban: He is not a mischief-maker for everyone; it is the girls that His mischief is all directed at - peNgaL tiRattilE pollA’ngu Seyyumavan.
 </details>
 </details>
 ## ०९ कॊम्मै मुलैहळिडर्
@@ -708,6 +1181,56 @@ Isn’t it better if he tells me the truth?”
 गोदादेवि तन्न गॆळतियरिगू बळगद तायन्दिरिगू हेळुत्ताळॆ- ई जन्मदल्लि ननगॆ सुन्दरवाद देहसौष्ठवविदॆ. अदरल्लियू ई दुण्डाद सुन्दरवाद मॊलॆगळिवॆ. भगवन्तन सेवॆ नडसबेकॆन्दु अवक्कॆ बहळ आशॆयागिदॆ. नन्न ऒन्दु वस्तुवन्नादरू भगवन्तनिगॆ समर्पिसि कैङ्कर्य नडसबेकॆन्दु महदाशॆ ननगॆ उण्टागिदॆ. नन्न मॊलॆगळ तॊन्दरॆ नीगुववरॆगॆ, ऎन्दरॆ, नन्न ई देह बिद्दु होगुववरॆगॆ भगवन्तन कैङ्कर्यवन्नु नानु नडसबहुदु. इदक्कॆ भगवन्तनु नन्न कैहिडियबेकु. अवन पवित्रवाद दिव्यवाद ऎदॆयल्लि ननगॆ ऎडॆकॊडबेकु. इदरिन्द नन्न देहवू पवित्रवागुवुदु, नन्न आत्म भगवन्तनन्नु सेरुवुदु हागिल्लवॆन्दरॆ, नानु नन्न आशॆयल्लिये नरळुत्तिद्दरॆ, ऎन्दो ऒन्दु दिन भगवन्त नन्नल्लि कृपॆदोरि, नन्न कण्णमुन्दॆ बन्दु, नन्नल्लि अवनिगॆ मितिमीरिद आशॆयिल्लवॆम्ब सत्यवन्नु नुडिदु, नन्नन्नु ई जन्मदिन्द बिडूगडॆ माडुवनल्लदॆ, पुनर्जन्मद बाधॆयिम्दलू बिडुगडॆ माडि ननगॆ शाश्वतानन्दवन्नु दयॆ पालिसुवनु. भगवन्तनिगॆ यावुदु उचितवॆन्दु तोरिबरुवुदो हागॆ माडलि. अदरन्तॆ नडॆयलु नानु बद्धळु. अदे ननगॆ हितवादद्दु.
 
 ई नरदेह बन्दिरुवाग, अदन्नु भगवन्तन सेवॆयल्लि तॊडगिसलेबेकु. अदरिन्द भगवन्तन कृपॆगॆ पात्रनागबेकु. ई जन्मदल्लिये मुक्तियन्नु साधिसिकॊळ्ळुवुदक्कॆ भगवन्तन सेवॆये उत्तमवाद उपाय. भगवत्कैङ्कर्यदिन्द तृप्तिशान्तिगळु ई जन्मदल्लिये दॊरकुत्तवॆ. अनन्तर, अवनु शाश्वतवाद आनन्दवन्नु पडॆयुवन्तागुत्तदॆ.
+</details>
+
+<details><summary>शठकोपः-कल्याणी (En)</summary>
+
+[[P386]] kommai mulaigaL iDar tIra gOvindaRkOr kuRREval immaip piRavi SeyyAdE inip pOic ceyyum tavam tAn en?
+
+Semmai uDaiya tiru mArvil SErttAnElum oru nAnRu meimmai Solli mugam nOkki viDai tAn tarumEl miga nanRE
+
+[[P387]] कॊम्मै मुलैक ळिटर्तीरक्  
+कोविन् तऱ्कोर् कुऱ्ऱेवल्,  
+इम्मैप् पिऱवि चॆय्याते  
+इऩिप्पोय्च् चॆय्युम् तवन्ताऩॆऩ्,  
+चॆम्मै युटैय तिरुमार्विल्  
+चेर्त्ता ऩेलुम् ऒरुञाऩ्ऱु,  
+मॆय्म्मै चॊल्लि मुकम्नोक्कि  
+विटैताऩ् तरुमेल् मिकनऩ्ऱे  
+A. FROM SRI SATHAKOPAN'S TAMIZH TREATISE:  
+
+What is the greatness in performing kai’nkaryam in SrI vaikuNTham after reaching there through the arcirAdi mArgam, if I cannot do intimate kai’nkaryam to Him in this birth right now by embracing Him with all the desire that I have for Him? His sacred vaksha sthalam is meant only for being embraced by His close and intimate devotees. If He accepts me and takes me into His arms and embraces me, it will be well and good. Otherwise, if He looks at me straight at my face and speaks truthfully: “I don’t want to have anything to do with you”, that is fine with me as well. (All He has been doing is lying to me: He always said “I will not leave you, if I ever leave you, I shall die”; it will be good if He can at least speak the truth once).
+
+B. ADDITIONAL THOUGHTS FROM SRI PVP:  
+
+ANDAL’s folks ask her why she is resorting to serious thoughts like plucking her breasts and so on, instead of pursuing other spiritual observances to realize the Supreme Soul that is the antaryAmi of her soul that supports those breasts. To that kOdai responds that her sole desire is to serve Him here and now with the current physical body, and not wait to go to SrI vaikuNTham, take a different body (of Suddha sattva material) , and then do kai’nkaryam there.
+
+kommai mulaigaL iDar tIra: These breasts of mine, which are like fully grown kids who pester their mother saying “give me food, give me food”, keep pressing me and asking: “Show me gOvindan’s vaksha sthalam which is the only thing for which we exist”. Unless I show them His tirumArbu, the suffering they undergo will not subside. gOvindaRkOr: These are not for SrI vaikuNTha nAthan; they are for gOvindan, who roams after the cows.
+
+Or kuRREval: Intimate kai’nkaryam. Here it refers to the kai’nkaryam that men folks [[P388]] cannot do; only women folks can do this kai’nkaryam through the tight embrace that ANDAL wants to perform. How can one say embracing Him with this intimacy is a kai’nkaryam? kuRREval (literally menial service), is interpreted by SrI PVP as “antara’ngamAna kai’nkaryam” - intimate kai’nkaryam - kai’nkaryam that can be performed with whatever means one has at one’s disposal.
+
+immaip piRavi SeyyAdE inip pOic ceyyum tavam tAn en?: If I cannot get to embrace kaNNan in this birth with this body of mine now, and if instead I have to wait to go to paramapadam, get another body and then hope to embrace paramapada nAthan, it is like the effort of the Rshis that do tapas in the midst of pa’ncAgni (fire on all four sides and the scorching Sun overhead) to accomplish something. sItAdevi wanted to have the same kind of experience of embracing rAma with the current body that I wish to have:
+
+“yathA tam purushavyAghram gAtrai: SOkAbhikarSitai: ।  
+samspRSeyam sakAmA’ham tathA kuru dayAm mayi ॥” (rAmA. sundara. 40-3)  
+
+(“hanuman, help me in such a way that I can embrace with love that narasrEshThan rAmapirAn with all parts of my body that are suffering because of separation from Him”). Semmai uDaiya tiru mArvil: His vaksha sthalam that will not refuse anyone who wants to embrace Him.
+
+Semmai uDaiya tiru mArvil SErttAnElum (nanRu): “It would be nice if He will accept my embrace with His vaksha sthalam which is meant for accepting the loving embrace of those that are dear to Him. However “ - the word “Elum” denotes that she has some doubts that this will materialize.
+
+oru nAnRu meymmai Solli: “If only He utters truth at least once - one day”. He is “ElAppoigaL uraippAn” (NT 14-3). Even though He is used to telling lies all the time, He could say the truth at least one time, right? Let Him speak the truth at least one day. The usual lie that He says is: “I will not leave you; if I have to leave, I shall not live”. Unlike this lie, He can say the truth.
+
+oru nAnRu meimmai Solli, mugam nOkki, viDai tAn tarumEl, miga nanRE: If only He could look at me straight in my face once and say “I do not love you; I forsake you; leave me”, that will be even better.
+
+SErndAnEl nanRu, viDai tAn tarumEl miga nanRE: “If He embraces me with love, that will be good; instead, if He says, looking straight at my face, “I don’t love you; go away”, that is even better. How does this work? Even if He embraces me now as I desire, I will have to be separated from Him after that embrace, and my cycle of sorrow will continue. Instead, if He drives me away saying that He does not love me, I can leave this life and end my sorrow. This second situation is just like what sItApirATTi went through the second time of separation when rAma left His pregnant wife in the forest after listening to what the washerman said: sItA’s lament in uttara kANDam 48 and final departure in uttara kANDam 97 - “tathA me mAdhavI devi vivaram dAtumarhati” - 97.14-16 - “I do not know any one except rAma, so the [[P389]] earth-goddess may grant space to me”.)
+
+C. ADDITIONAL THOUGHTS FROM SRI UV:  
+
+kOdai’s folks tell her that everyone in the world should be trying to surrender his/her AtmA to Him and not consider the body as important; but, kOdai is trying to give importance to her body, and throw her body at Him and not worry about her soul. Instead, they are advising her to undertake austerities and penance, and attain Him over several births if that is what it takes. gItA says “bahUnAm janmanAmante j~nAnavAn mAm prapadyate” (gItai 7-19) - “At the end of many births, the man of knowledge directly reaches me, realizing “vAsudevA is all”. In response, kOdai reaffirms to them that her immediate desire is to perform immediate kai’nkaryam to Him in this birth with whatever means is available to her.
+
+The purpose of doing penance is to get some phalan or blessing either in this birth or in future births. But in the case of ANDAL, she is not looking for phalan such as svargam in the next birth. She is looking for kai’nkaryam to Him right now. Kai’nkaryam can be performed in this birth, in the next birth, in SrI vaikuNTham, or anywhere for that matter. Why should we leave the opportunity for kai’nkaryam that we have right here, and instead go after it in another place? “ErAr muyal viTTuk kAkkaip pin pOvadEn?” (SiRiya tirumaDal-4). “Because I have not married Him in front of everyone, there are those who talk ill of me and you. But He has already come and married me in my dream. I need to prove this to you. So, He needs to come here for sure at least once.”
+
+What is the penance that I have to do for this? At the end of taittriya upanishad, it is declared that prapatti or nyAsam is the best form of penance, and is much superior to all other forms of penance such as satyam, mAnasam or bhakti yogam, and is a deva rahasyam. Even in that prapatti, it says “siddhir-bhavati vA neti samSayo’cyuta sevinAm; na samSayo’tra tad-bhakta paricaryAratAtmanAm” - “it is better to surrender to emperumAn through elders rather than by oneself”. I wanted to get to Him only through my father - “viTTucittar ta’ngaL dEvarai valla pariSu varuvipparEl adu kANDumE” (NT 10.10). He is the most respected elderly person for me. There is no better prize than this that he can give me. So, there is no point in going after a penance in another world or birth. viDai tAn tarumEl miga nanRE: He married some girls in mathurA, and He has let them stay with Him. But, He left the AyarpADi girls, who were totally dependent on Him, in lurch, after being with them for a few days. Later, when they came to meet Him in kurukshetram, He told them that it is better that He is separated from them. In the same way, He can tell me the same thing too. By using the terms “miga nanRE”, kOdai is saying that she is not interested in ciRRinbam.
 </details>
 </details>
 ## १० अल्लल् विळैत्तपॆरुमानै
@@ -801,6 +1324,86 @@ Devotees seeing Kaṇṇan in Brindavan.
 <details><summary>गरणि-अडियनडे - DP_६३६ - १०</summary>
 
 कण्णन्, पाल्, कञ्जै, आरे, अऴिल्, नडै, वॆऱ्ऱि, उळ्ळे, कॊम्मै, अल्लल्, \(पट्टि\)
+</details>
+
+<details><summary>शठकोपः-कल्याणी (En)</summary>
+
+[[P389]] allal viLaitta perumAnai Ayar pADikku aNi viLakkai [[P390]] villi puduvai nagar nambi viTTu cittan viyan kOdai villait tolaitta puruvattAL vETkai uRRu miga virumbum Sollait tudikka vallArgaL tunbak kaDaluL tuvaLArE
+
+अल्लल् विळैत्त पॆरुमाऩै  
+आयर् पाटिक् कणिविळक्कै,  
+विल्लि पुतुवै नकर्नम्पि  
+विट्टु चित्तऩ् वियऩ्कोतै,  
+विल्लैत् तॊलैत्त पुरुवत्ताळ्  
+वेट्कै युऱ्ऱु मिकविरुम्पुम्,  
+चॊल्लैत् तुतिक्क वल्लार्कळ्  
+तुऩ्पक् कटलुळ् तुवळारे.  
+A. FROM SRI SATHAKOPAN'S TAMIZH TREATISE:  
+
+kOdai, of exceptional and flawless character, with beautiful eyebrows that defeat the appearance of a bow, and the daughter of periyAzhvAr who is the leader of SrIvilliputtUr, has sung this song with intense and unquenchable bhakti to embrace that emperumAn, who is famous for causing mischief and grief to everyone in AyarpADi but who is also the auspicious light for those in AyarpADi. Those who can chant this tirumozhi with devotion and sincerity will never have to suffer the misery of the ocean of samsAra ever again.
+
+B. ADDITIONAL THOUGHTS FROM SRI PVP:  
+
+allal viLaitta perumAnai: kaNNan became famous in tiruvAippADi by being known for His mischievous pranks. In contrast, in tiru ayoddhi, rAma was well known for His kalyANa guNam-s:
+
+“te tamUcur mahAtmAnam pourajAnapadais saha ।  
+bahavo nRpa! kalyANa guNA: putrasya santi te ॥” (rAmA.ayodhyA. 2.26)  
+
+The people of the villages and towns informed daSaratha that his son was endowed with lots of kalyANa guNa-s. The people of ayodhyA were immersed in nothing except the kalyANa guNa-s of rAma, and the people of AyarpADi were immersed in nothing but [[P391]] kaNNan’s mischief. rAma was well known as one with sweet character, and kaNNan was famous for His wandering nature, His stealing butter and girls - “veNNai, peNgaL kaLavu kaNDAn” “pAlum padin kuDam kaNDilEn” (periya tirumozhi 10-7-2). Ayar pADikku aNi viLakkai: Because of His mischief, He was shining like a ma’ngaLa dIpam for Ayar pADi; whenever He was not playing His pranks, the whole village was dark and dull!
+
+aNi viLakkai: Since His pranks were being enjoyed by the village folks like sugar cane, He became like a decoration for those folks. In comparison, rAma’s guNam-s sounded like vEmbu (sour) - nothing to be thrilled about, and kaNNan’s pranks shone like a lamp for the whole village.
+
+villi puduvai nagar nambi viTTu cittan viyan kOdai …. vETkai uRRu miga virumbum Sollai: kOdai’s determination to attain her desired goal resulted in this tirumozhi that is nearing completion; the reason for this great devotion of her to emperumAn is entirely because she is the daughter of periyAzhvAr.
+
+“allal viLaitta perumAn”
+
+[[P392]] villait tolaitta puruvattAL: The bow will fail in comparison to the shape of her eye brows. vETkai uRRu miga virumbum Sollai: kOdai’s love multiplied beyond limits and spontaneously overflowed in the form of this tirumozhi, since it could not be contained within her anymore - “bhagavad anubhavam vazhindu puRappaTTa Sol”. This is similar to bhUdattAzhvAr’s experience: “en tan aLavu anRAl yAnuDaiya anbu” (iranDAm tiruvantAdi - 100) - “The love that I have for you is something that cannot be contained in me”. Sollait tudikka vallArgaL: The jIva-s stuck in samsAra can never expect to attain her level of desire no matter how hard they try. But, for them to get the benefit of this experience, it is enough if they just chant her composition.
+
+tunbak kaDaluL tuvaLArE: People who are suffering in the sorrowful ocean of samsAram, will not suffer any more; they will not be tortured like a young shoot being scorched by fire. kOdai, who is our Mother, has suffered for our sake also; so, it is enough if we just chant her pASuram, and we will get the same bhagavad anubhavam that she so much desired to get herself.
+
+C. ADDITIONAL THOUGHTS FROM SRI UV:  
+
+The reason why “AyarpADikku aNi viLakku” gave me “allal” or sorrow is because He wanted me to get to this situation I am in. Even though I knew that He is enchanted with my eyebrows, I have realized that I need to depend on viTTu cittar for all my greatness. This tirumozhi that explains the means to reach the phalan - namely emperumAn - is the most special tirumozhi I like. People who understand this truth and become experts in chanting this tirumozhi will not be troubled by any sorrow.
+
+D. ADDITIONAL THOUGHTS FROM SRI PBA:  
+
+SrI PBA takes the word as “tulaitta” intead of `tolatta' in “villait tolaitta puruvattAL”. If the word “tulaitta” is taken as derived from the samskRt term `tulA' (balance, equal to), it would mean that she has eyebrows comparable to the bow. SrI PBA notes that SrI PVP did not accept this meaning. Instead, he chose to use the meaning “tiraskaritta - defeated, incomparable” for the word “tulaitta”, since ANDAL's avaya lakshaNa-s were such that there was nothing that could be compared to them. So the bow was only a poor comparison to the beauty of her eyebrows. “tolaitta” is just pATha bhedam - an alternate version. [[P393]] SrI: SrI ANDAL sameta SrI ra’ngamannAr tiruvaDigaLE SaraNam
+
+श्रीआण्टाळ् समेत श्रीरङ्कमऩ्ऩार् तिरुवटिकळे चरणम्  
+NACCIYAR TIRUMOZHI XIV - PATTI MEYDOR KARERU  
+नाच्चियार् तिरुमॊऴि 14 - पट्टि मेय्न्तु कारेऱु  
+
+**INTRODUCTION**
+
+A. FROM SRI SATHAKOPAN'S TAMIZH TREATISE:  
+
+So far kOdai has used the nAyaka-nAyaki bhAvam to show that the sole purpose in life is for the jIvAtmA to seek union with the paramAtmA and attain brahmAnandam only after reaching paramAtmA. She has outlined in detail the sorrow that the jIvAtmA goes through until this union happens. This is the only and the supreme goal. SrI SaThakopan quotes SrI Justice rAmAnujam: “All the wealth in nature are God’s blessings; these are meant to be used by people as fertilizers in growing the bhakti in the society” - (i.e., to be used in His service and nothing else). That is what ANDAL is pointing out through her aRuL mozhigaL. kOdai who showed us that the only goal of life is to be united with emperumAn, sang the praise of “O’ngi ulagaLanda uttaman” and got the greatness of being permanently united with Him. To show that reaching His kai’nkarya sAmrAjyam is a Herculean task, she sang the first one hundred and thirty three pASurams of nAcciyAr tirumozhi depicting the viraha bhakti (tApam), UDal (fight representing the temporary frustrations) etc. In the last 10 pASurams, she describes with great glee how her kaNNan, who was playing hide and seek with her, finally showed Himself up and gave her a sight where He revealed Himself to her and her friends in AyarpADi and removed all their despair. Thus ends the viSlesham (the separation and the longing associated with it), and we see the description of the samSlesham (the brahmaAnda anubhavam associated with realizing Him) that ANDAL attains..
+
+B. ADDITIONAL THOUGHTS FROM SRI PVP:  
+
+kOdai started with the realization and declaration: “nArAyaNanE namakkE paRai taruvAn” in the first pASuram of tiruppAvai. Here, nArAyaNanE refers to the upAyam or means, and “namakkE paRai taruvAn” refers to kai’nkaryam as the benefit to be attained. Since she had not succeeded in attaining this, she proceeded in nAcciyAr tirumozhi with 1. Falling at the feet of kAman.
+
+2. Performing ciRRil 3. Resorting to observances such as taking bath before dawn in the river 4. Playing kUDal game [[P394]] 5. Conversing with the cuckoo and desiring to see Him in person. 6. Since she did not succeed yet, she tried to live with just the dream of her marriage with kaNNan 7. Since the dream anubhavam was not enough, she asked pA’ncajanya AzhvAn for the means to attain Him 8. Then she was reminded of Him by the clouds because their color resembled His nIla mEni 9. She used the clouds as messengers just like sItA pirATTi who sent word through hanumAn to Lord rAma. Being reminded of His soundaryam because of the things she saw in the rainy season, she started losing herself 10. She starts the tenth tirumozhi with further expression of her intense pain of separation from Him, and in pASuram 10-4, she expresses her losing faith in His word “na tyajeyam” (I will not forsake My devotees). She then starts feeling that even her AcArya sambandham (association with periyAzhvAr who was very dear to Him) was not sufficient for her to reach Him. But by the end of the 10th tirumozhi (10.10), she reaffirms that even if His words (na tyajeyam) turn out to be false, her AcArya sambandham will definitely yield the result without fail.
+
+11. By the end of the 11th tirumozhi, ANDAL again declares that His words cannot after all be untrue, because periyAzhvAr trusts in His words. Even otherwise, if He decides not to keep His word, there is no one in this universe who can question Him any way. But neither her trust in her AcArya sambandham, nor her trust in His words, has yielded the result as yet.
+
+12. In the 12th decad, She is becoming weaker every second, and she decides to try to reach Him by her own efforts; and since she is too weak to undertake any effort by herself, she asks her elders to take her and leave her in any place which has His sambandham.
+
+13. In tirumozhi 13, she pleads with her elders that if they cannot do that, then they should at least bring any material that has had association with Him, and establish a connection of that object with her self, so that she can sustain her life. Thus, ANDAL’s life was one of being born in a prapanna kulam that had nArAyaNa as the means to attain Him, as well as the end to be attained. Even so, she could not just sit around for Him to unite her with Him, and she resorted to all means at her disposal to attain Him, and could barely sustain her life until she attained Him. While ANDAL was thus going through intense pain because of her separation from Him, emperumAn wished to transform her love for Him into parama bhakti - the stage where bhakti overflowed beyond limit and she could not see herself alive without Him even for a second any more, and then only He wanted to reveal Himself to her. The bliss of this union [[P395]] with Him is such that the person who is not prepared to receive it will not be able to enjoy that experience. Just as food given to persons suffering from indigestion might result in danger to their life, the great bliss of union with Him might not be digestible if a bhakta has not matured to the stage of parama bhakti. Now that ANDAL’s devotion to Him is at its ultimate limit, He decides to shower this great bliss of union with Him on her. Just as nammAzhvAr (tiruvAimozhi ) received a blessing “en avAvaRac cUzhndAi”, kOdai also is showered with His Grace. Finally, her “kuRai onRum illAda gOvindan” shows Himself to her.
+
+The parama bhakti that is needed for reaching Him, and the pErinbam that results from reaching Him are both limitless, and are beyond description by any one individual. ANDAL captures this anubhavam by presenting these two aspects through pASurams involving conversation between two sets of people in the current and last tirumozhi. It can also be said that it is difficult to find a cetanan who has both parama bhakti and also the pErinba experience at the same time in this world. For this reason also, one can say that the pASurams of this current tirumozhi (paTTi mEyndu) are presented in two parts - in the form of a conversation between two sets of people. The first part starts with the question from the seekers asking whether they have seen emperumAn - this represents the seekers' `parama bhakti'; the second part is the response of those who have had the pErAnandam of having attained Him - this represents the `pErinbam' of those that have attained Him after seeking Him with parama bhakti.
+
+C. ADDITIONAL THOUGHTS FROM SRI UV:  
+
+kOdai decides to forsake all her own efforts “ciru mAniDavar nAm Seyvaden” and leaves it all to her father “villipuduvai viTTucittar ta’ngaL dEvarai valla pariSu varuvipparEl adu kANDumE” (NT 10.10). When vishNu cittar understands through kOdai’s folks her pitiful plight of pining for her gOvindan, he decides to bring Him to her using his prabhAvam. To show that, kOdai uses the term “viTTu cittar viyan kOdai” (NT 13.10). In order to please periyAzhvAr, kaNNan shows Himself to her with His parivAram in bRndAvanam. Becoming ecstatic with the sight, kOdai shares her delight with all her friends and composes this last tirumozhi to describe that event.
+
+Three interpretations are offered for the way the pASurams are arranged with “kaNDIrE” in the first half and “kaNDOmE” in the second half.
+
+First interpretation: The tirumozhi is a dialog between two groups of gopi-s - one set representing the overflowing parama bhakti towards Him and the resulting search for Him, and the other set representing the resulting anubhavam on attaining Him. This is the way that SrI PVP has interpreted this tirumozhi.
+
+Second interpretation: In the first two lines of each pASuram, seeing kaNNan and being excited by His sight, kOdai asks the gopi-s around her whether they are seeing Him the way she is seeing Him, and then in the next two lines, she describes what she is seeing - her anubhavam.
+
+[[P396]] Third interpretation: ANDAL had pleaded with her elders to bring anything that belongs to Him and associate them with her so that her grief will be removed. Now she has found kaNNan, and she is showing Him to those surrounding her, and confirming that they see Him also, so that they will believe her at least now. In order to ensure that all those surrounding ANDAL trust her and heed her words in future, kaNNan reveals Himself to them also. She is repeating their responses in the affirmative - that they are also seeing kaNNan in bRndAvanam in their midst, in the last two lines of each pASuram. This is similar to kaNNan showing His viSva rUpam to the deva-s also, in addition to showing the viSva rUpam to arjuna, to ensure that the deva-s will treat arjuna with the proper respect. This third interpretation gains credibility because mostly in the first two lines of most pASurams, we find the words that refer to ANDAL (“ennai” etc.), whereas the last two lines invariably end with “virundAvanattE kaNDOmE”. The reference to bRndAvanam does not mean that the gopi-s are really in bRndAvanam, but it means that kaNNan is showing Himself to them along with bRndAvanam, with all the specialties of bRndAvanam. In pASuram 10.10 (‘nalla en tOzhi’), we see the reference to “kANDumE” - in plural. The intent is that because of the blessing of, and association with, periyAzhvAr, not only ANDAL, but all the other gopi-s are blessed with His appearance. What kOdai wants to stress here with the plural of “adu kANDumE” is - with just her way alone, even she cannot see Him; but, if the same is a present from vishNu cittar, everyone can see Him.
 </details>
 </details>
 

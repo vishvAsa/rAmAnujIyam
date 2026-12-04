@@ -64,4 +64,178 @@ Is there anything I could do more than worshiping him?
 
 अल्पमतियादरू, कडुपापियादरू, भगवन्तन तिरुवडिगळन्नु बिडदॆ आश्रयिसि, अवुगळन्नु पडॆदुकॊळ्ळबेकॆन्दु ऎडॆबिडदॆ हम्बलिसुत्तिद्दरॆ, भगवन्तनन्नु अवनु तप्पदॆ सेरुवनु ऎन्नुत्तारॆ आळ्वाररु.
 </details>
+
+<details><summary>आऱायिरप्पडि (तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ्)</summary>
+
+(अडियेऩ्) इप्पडि ऎम्बॆरुमाऩैये काणवेणुम् ऎऩ्ऱु अपेक्षिक्किऱ आऴ्वार्, पिऩ्ऩैयुम् अवऩुडैय उत्कर्षत्तैयुम् तम्मुडैय निकर्षत्तैयुम् अनुसन्दित्तु, कॆट्टेऩ्! अवऩै अगलादे नाऩ् काणवेणुम्' ऎऩ्ऱु अपेक्षिक्किऱदु ऎऩ्ऩ अज्ञानमो!' ऎऩ्ऱु तम्मै निन्दित्तु, 'इवऩैक् काणवेणुम् ऎऩ्ऱु आसैप्पडादे, इवऩ् पक्कलिले कैवल्यादिप्रयोजनङ्गळैक् कॊण्डु अगऩ्ऱु पोवार्गळ् ऎऩ्ऩ भाग्यम् पण्णिऩरो? नाऩुम् अङ्ङऩेयागप् पॆऱ्ऱिलेऩ्' ऎऩ्ऱु नोगिऱार्। ७।
+</details>
+
+<details><summary>ऒम्बदिनायिरप्पडि (नञ्जीयर्)</summary>
+
+**अडियेऩ् सिऱिय ञाऩत्तऩ् अऱिदल् आर्क्कुम् अरियाऩै\*  
+कडिसेर् तण्णन् दुऴाय्क्कण्णि पुऩैन्दाऩ् तऩ्ऩैक् कण्णऩै\*  
+सॆडिया राक्कै अडियारैच् चेर्दल् तीर्क्कुम् तिरुमालै\*  
+अडियेऩ् काण्बा ऩलऱ्ऱुवऩ् इदऩिल् मिक्को रयर्वुण्डे**
+
+**अव--** एऴाम् पाट्टिल् – इप्पडि “ऎम्बॆरुमाऩैक् काणवेणुम्” ऎऩ्ऱु अभिनिवेशित्त आऴ्वार्, अवऩ् संश्लेषोन्मुखऩाऩ वा ऱे, मीळवुम् अवऩ् वैलक्षणयत्तैयुम् तम्मुडैय निगर्षत्तै युम् अनुसन्धित्तु अगलुगिऱार्।
+
+**व्या--** (अडियेऩ्) अडिमै तविर्न्दिरुक्किऱवर् “अडियेऩ्” ऎऩ्बा ऩॆऩ्? ऎऩ्ऩिल्, पूर्व वासऩैयाले। (अऱिदल् ऎऩ्ऱु तॊडङ्गि) ऎत्तऩैयेऩुम् अळवुडैयार्क्कुम् अऱिय निलमऩ्ऱिक्के, ऐश्वर्यत् तुक्कु सूसगमाय्, निरदिशय भोग्यमाऩ तिरुत्तुऴाय् मालैयाले अलङ्ग्रुदऩाय्, मिगवुम् गुणवाऩाऩवऩै।
+(सॆडियाराक्कै ऎऩ्ऱु तॊडङ्गि) कर्मङ्गळाले निरन्तरमाऩ देह सम्बन्धदुरितम् आश्रिदर् पक्कल् सेरामे काक्कुम् श्रियःपदियै। कैवल्यार्थि कळै “अडियार्” ऎऩ्गिऱदु, तम्मैप्पोले अवऩोडे परिमाऱि अवऩुक्कु अवद्यत्तै विळैयादे प्रयोजनान्दरङ्गळैक् कॊण्डु अगलुगैयाल्।
+(अडियेऩ् ऎऩ्ऱु तॊडङ्गि) नाऩ् काण वेणुम् ऎऩ्ऱु अलऱ्ऱानिऩ्ऱेऩ्; इदुक्कु मेऱ्पड अऱिवुगेडुण्डो सिल?
+</details>
+
+<details><summary>पऩ्ऩीरायिरप्पडि (वादिकेसरि-जीयर्)</summary>
+
+** प –** अनन्तरम्, ‘अज्ञराऩ नाम्, अत्यन्तसुलबऩाय् पोक्यबूदऩाय् वैत्तु, अदिसयिदऩाऩ अवऩैक् काणवेणुमॆऩ्ऱु अलऱ्ऱुगैयावदु ऎऩ्? ऎऩ्ऩ अऱिवुगेडो?’ ऎऩ्ऱु पऴैय निगर्षानुसन्दानम् तलैयॆडुत्तु निराशराय् अगलत् तेडुगिऱार्।
+
+ सिऱियञाऩत्तऩ् – अल्बज्ञऩाऩ, अडियेऩ् – नाऩ्, आर्क्कुम् अऱिदल्  
+अरियाऩै – अदिशयिदज्ञानरालुम् अऱिय अरियऩाऩवऩाय्, कडि सेर् – परिमळञ् जॆऱिन्दु, तण् – कुळिर्न्द, अम् तुऴाय्क् कण्णि पुऩैन्दाऩ् तऩ्ऩै – तिरुत्तुऴाय्मालैयैप् पुऩैबवऩाऩ तऩ्मैयैयुडैयऩाय्, कण्णऩै – (तुरवबोदत्वबोक्यत्वोत्कर्षङ्गळ् प्रकाशिक्कुम्बडि) कृष्णऩाय्वन्दु अवतरित्तु, (अन्निलैयिले), सॆडि आर् – संसारगान्दारसंसृष्टमाऩ, आक्कै – शरीरसम्बन्दत्तै, अडियारै – तऩ्ऩोडे अव्यवहितसम्बन्दमुडैयार्, सेर्दल् तीर्क्कुम् – किट्टादबडि पण्णि रक्षिक्कुम्, तिरुमालै – श्रियःपदियाऩवऩै, अडियेऩ् – शेषबूदऩाय् वैत्तु, काण्बाऩ् – काणवेणुमॆऩ्ऱु, अलऱ्ऱुवऩ् – (अत्तलैक्कु अवत्यगरमाम्बडि नाऩ्) अलऱ्ऱानिऩ्ऱेऩ्; इदऩिल् – इदिल्, मिक्कु – विञ्जिऱ्ऱु, ओर् अयर्वु – ओर् अऱिवु केडु, उण्डे – उण्डो? अडियारावार् – अदिसयगररॆऩ्ऱु करुत्तु। मुदलडियिल् ‘अडियेऩ्’ ऎऩ्ऱदु – शेषत्वनिरूपिदमाऩ अहमर्त्तत्तैक् काट्टुगैयाले, नाऩ् ऎऩ्ऱबडि। ‘सॆडियाराक्कै ऎऩ्गिऱ विडम् – कैवल्यार्त्तिगळाऩ शेषबूदर्क्कु शरीरत्तैक् कऴित्तुक्कॊडुक्कैयैच् चॊल्लुगिऱदु’ ऎऩ्ऱुम् सॊल्लुवर्।
+</details>
+
+<details><summary>ईडु (३६०००-पडि)</summary>
+
+<details><summary>ईडु (मणिप्रवाळम्)</summary>
+
+**ईडु** – एऴाम् पाट्टु। “नैवऩ्” (१।५।६) ऎऩ्ऱार्; इवरै नैयक्कॊडुक्क माट्टामैयाले वन्दु मुगङ्गाट्टिऩाऩ्; अवऩैप्पार्त्तु, ‘नम्माल् वरुम् गुणाधिक्यमुम् इवऩुक्कु वेण्डा?’ ऎऩ्ऱु अगलुगिऱार्।
+
+ (अडियेऩ् सिऱिय ञाऩत्तऩ्) संसारिगळिल् अऱिवुगेडर् सर्वज्ञर् ऎऩ्ऩुम्बडिगिडीर्, ऎऩ् अऱिवुगेडु। “अल्लेऩ्” ऎऩ्ऱु अगलुगिऱ इवर् “अडियेऩ्” ऎऩ्गिऱदु वासऩैयाले। अऩ्ऱिक्के, “अडियेऩ्” ऎऩ्गिऱदु अडिमैक्कु  
+इसैन्दऩ्ऱु; ज्ञानानन्दङ्कळोपाति निरूपगमाग शेषत्वत्तै प्रतिपत्तिबण्णियिरुक्कैयाले, “अहम्” ऎऩ्ऱवोबादि “अडियेऩ्” ऎऩ्गिऱार्।
+(सिऱिय ञाऩत्तऩ्) अत्यल्बज्ञानत्तैयुडैयवऩ्। (अऱिदलार्क्कुम्अरियाऩै) ऎत्तऩैयेऩुम् अदिशयिदज्ञानरायिरुप्पार्क्कुम् अऱियप्पोगादवऩायिऱ्ऱु अवऩ्; स्वदस्सर्वज्ञऩाऩ तऩक्कुम् अऱियप्पोगादु; ‘तऩक्कुम् तऩ् तऩ्मै अऱिवरिया’(८-⁴-६)ऩिऱे। तमः प्रकाशङ्गळुक्कुळ्ळ सेर्त्तिबोरुङ्गिडीर् ऎऩक्कुम् अवऩुक्कुम्! (कडिसेर्) अऱिवरिय वस्तुवुक्कु अडैयाळम् तिरुत्तुऴाय्मालै; नाट्चॆल्ल नाट्चॆल्ल, परिमळमेऱिवारानिऩ्ऱुळ्ळ तिरुत्तुऴाय् मालैयैप् पुऩैन्दवऩै। (कण्णऩै) अऱिवरियऩायिरुन्दुवैत्तु, इडैयर्क्कुम् इडैच्चिगळुक्कुम् तऩ्ऩै ऎळियऩाक्किवैत्तवऩै।
+
+ (सॆडियार् इत्यादि) सॆडि – पाबम्। आर्दल् – मिगुदि; पाबम् मिक्किरुक्किऱ शरीरम्। ‘नोयॆलाम् पॆय्ददोराक्कै’(तिरुमॊऴि ९-७-७)यिऱे।
+“जरामरणमोक्षाय मामाश्रित्य यदन्दि ये” ऎऩ्ऱु, अवऩैये उपायमागप्पऱ्ऱि, तूऱुमण्डिऩ शरीरत्तै अऱुत्तुक्कॊळ्ळुम् अडियारुण्डु – केवलर्। अवर्गळुक्कु अत्तैत् तविर्त्तुक्कॊडुक्कुम् श्रीमाऩै। अवर्गळ् पिऩ्ऩै अडियारो? ऎऩ्ऩिल्; “अडियारावार् अवर्गळे” ऎऩ्ऱिरुक्किऱार्। ऎऩ्ऱिय? ऎऩ्ऩिल्, शेषिक्कु अदिशयत्तै विळैक्कुमवर्गळिऱे शेषभूतराकिऱार्; ऎऩ्ऩैप्पोले किट्टि अवऩुक्कु अवद्यत्तै विळैक्कप्पारादे, संसार सम्बन्धत्तै अऱुत्तुक्कॊण्डु कडक्क निऱ्किऱवर्गळिऱे।
+
+ उमक्कु इप्पोदु वन्ददॆऩ्? ऎऩ्ऩ (अडियेऩ् काण्बाऩलऱ्ऱुवऩ्) “अडियेऩ्” ऎऩ्बदु, “काणवेणुम्” ऎऩ्बदागानिऩ्ऱेऩ् नाऩ्। (इदऩिऩ् मिक्कोर् अयर्वुण्डे) संसारियाऩ नाळिल् अऱिवे नऩ्ऱायिरुन्ददिऱे। अदु नऩ्ऱाऩबडि ऎऩ्ऩॆऩ्ऩिल्; अप्पोदु कडक्कनिऩ्ऱु भगवत्तत्वत्तैक् कुऱियऴियामे वैत्तेऩ्; इप्पोदऩ्ऱो नाऩ्गिट्टि अऴिक्कप्पार्त्तदु; इदिऱ्काट्टिल् अऱिवुगेडु उण्डो?
+</details>
+
+<details><summary>ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+
+<details><summary>अवतारिका - ७</summary>
+
+भवामीत्य् उक्तवान्, इमं शिथिलं कर्तुम् असमर्थ आगत्य मुखं प्रादर्शयत् तम् अवलोक्यास्मद्-आधेयं गुणाधिक्यम् अस्य मा भूद् इति पश्चाद् गच्छति ।
+
+</details>
+
+<details><summary>मूलम् - ७</summary>
+
+दासो ऽल्पज्ञानवान् ज्ञातुं सर्वेषां दुश्शकम्, परिमलयुक्त-शीतल-सुन्दर-तुलसीमाला-धारिणं कृष्णम् । वनव्याप्त-शरीरस्य [^5_7_1_Star] सृष्ट्युन्मुखत्वम् ।
+दासजन-सम्बन्ध-विघटकं श्रियः पतिम् दासो दिदृक्षुर् आक्रोशााम्य् एतद्-अधिकम् एकम् अज्ञानम् अस्ति किम् ॥ ७ ॥
+
+</details>
+
+<details><summary>टीका - ७</summary>
+
+दासो ऽल्पज्ञानवान् — संसारिणो ऽज्ञाः, मदपेक्षया सर्वज्ञा इति वक्तुं योग्याः खलु । एवंभूतं ममाज्ञानं न भवामीति दूरीभवन्न् अयम् दास इति वदति वासनया । यद्वा "दासः" इति वदति कैङ्कर्यम् अनुमत्य न, किन्तु ज्ञानानन्दवच् छेषत्वं निरूपकत्वेन प्रतिपद्य अहमितिवद् दास इति वदति । अत्यल्पज्ञानवान् इत्य् अर्थः । ज्ञातुं सर्वेषां दुश्शकम् — सर्वथातिशयित-ज्ञानानाम् अपि दुर्विज्ञेयः । सः स्वतः सर्वज्ञः स्वयम् अपि न जानाति । "स्वस्वभावो ज्ञातुम् अशक्यः" (स॰ ८.४.६) खलु । तमः-प्रकाशयोः सम्बन्ध-सदृशः खलु मम तस्य च । परिमलयुक्त — दुर्विज्ञेय-वस्तुनश् चिह्नं तुलसीमाला । प्रति 
+
+[^5_7_1_Star]: वन-व्याप्त-शरीरस्य दासजननिष्ठो यः सम्बन्धस्तस्य निवर्तकम् ।
+
+[[P133]]
+
+दिनाभिवर्द्धमान-परिमलयुक्त-तुलसीमालां धृतवन्तम् । कृष्णम् — दुर्विज्ञेयम् अपि स्वात्मानं गोपानां गोपीनां च सुलभं कृतवन्तम् । वनव्याप्तेत्यादि — अत्र वन-शब्देन वनवन्-निविडानि पापान्य् उच्यन्ते; तैर्व्याप्तं यच्छरीरम् । "दुःखैः सर्वैरारब्धमेकं शरीरम्" (स॰ ९.६.७) "जरामरण-मोक्षाय मामाश्रित्य यतन्ति ये । ते ब्रह्म तद्विदुः कृत्स्नमध्यात्मं कर्म चाखिलम् (गी॰ ७.२९) ॥" इतिवत्, तम् एवोपायत्वेनाश्रित्य गुल्माक्रान्तं शरीरं निवर्तयन्तो दासाः केवलाः, तेषां तत् निवर्तयन्तं श्रियः पतिम् । ते किं दासाः ? दासभूता भवन्ति त एवेति जानाति । कुतः ? शेषिणो ऽतिशयाधायकाः खलु शेषभूताः । अहमिव संश्लिष्य तस्यावद्यम् आधातुं न विचारयन्ति । संसारसम्बन्धं छित्त्वा दूरे तिष्ठाम इति विचारयन्ति ते खलु । तवेदानीं किं जातम् ? दासो दिदृक्षुर् आक्रोशाामि — दास इति वदामि पश्येयम् इति वदामि किलाहम् । एतदधिकम् एकम् अज्ञानम् अस्ति किम् ? संसार्यवस्थाकाल एव ज्ञानं समीचीनम्, तत्कथं समीचीनम् ? तदा दूरे स्थित्वा भगवत्तत्त्वम् अव्याहतम् अवस्थापितवान्, इदानीं खलु संश्लिष्य व्याहन्तुं विचारयामि; अतः परमज्ञानम् अस्ति किम् ॥ ७ ॥
+
+</details>
+
+<details><summary>हिन्दी - ७</summary>
+
+भावार्थ — श्रीसूरि की शिथिलता का ख्यालकर भगवान् उनके सामने प्रगट हुए । तब वे अपने को संश्लेष के अयोग्य मानकर पीछे हटते हैं, यह प्रसङ्ग इस गाथा से प्रतिपादित हो रहा है ।
+
++ अति स्वल्प ज्ञानवाला यह दास, बड़े -२ ज्ञानियों के द्वारा भी जानने में अशक्य, सुगन्धित, सुशीतल और सुमनोहर तुलसीमाला से अलंकृत, श्रीकृष्ण नाम वाले, दुखाक्रान्त शरीर से छूटने की इच्छा वाले स्वभक्तों का संसार-सम्बन्ध छुड़ाने वाले लक्ष्मीपति भगवान् के दर्शन की इच्छा करता हुआ पुकार रहा है । इससे अधिक अज्ञान क्या हो सकता है ॥ ७ ॥
+
+</details>
+</details>
+
+<details><summary>ईडु (Rangaswami en)</summary>
+
+**1.5:7. To add glories to the Lord Śrīman Nārāyaṇa, Nammāḻvār leaves**
+
+**Transliteration**
+
+> “Aṭiyēṉ ciṟiya jñāṉattaṉ aṟital ārkkum ariyāṉaik  
+> kaṭicēr taṇṇam tuḻāykkaṇṇi puṉaintāṉ taṉṉaik kaṇṇaṉaic  
+> ceṭiyār ākkai aṭiyāraic cērtal tīrkkum tirumālai  
+> aṭiyēṉ [[kāṇpāṇ|kāṇpāṉ]] alaṟṟuvaṉ itaṉiṉ mikkōr ayarvuṇṭē?”.
+
+**Verbal Translation**
+
+Aṭiyēṉ: this humble servant; ciṟiya jñāṉattaṉ: the meager intellect; aṟital: the process of comprehension; ārkkum ariyāṉai: beyond the comprehension of even the wisest; kaṭicēr taṇṇam tuḻāykkaṇṇi: the tuḷacī garland, cool and lovely of fragrance sweet; puṉaintāṉ taṉṉai: He, who wears; kaṇṇaṉai: to the Lord Kaṇṇaṉ; ceṭiyār ākkai: the abundant sins of His devotees, with śarīras; aṭiyārai: the devotees; cērtal tīrkkum: removes the abundant sins; tirumālai: the Lord Tirumāl, the husband of Śrī Lakṣmī; aṭiyēṉ: this humble servant; kāṇpāṇ: the one see; alaṟṟuvaṉ: the yearns; itaṉiṉ mikkōr ayarvuṇṭē?: can there be a greater folly than this?
+
+**Translation**
+
+> ‘This humble servant of meager intellect yearns to see Kaṇṇaṉ, who wears the tuḷacī garland, cool and [[love|lovely]], of fragrance sweet. Tirumāl, the husband of Śrī Lakṣmī is beyond the comprehension of even the wisest who out of self effort to seek Him. He removes the abundant sins of His devotees with śarīras. Can there be a greater folly than this?’.
+
+[[P533]]
+
+**1.5:7.1. Introduction: Nammāḻvār leaves from the Lord’s side**
+
+Nammāḻvār, in the previous stanza observed, ‘I, the servant, become depleted (naivaṉ)’. Since the Lord does not want to make the Āḻvār to suffer, He appeared before him. By visualizing the Lord, the Āḻvār with the thinking, ‘it is not good to add more glories to Him’ leaves from His side[^1_5_64].
+
+[^1_5_64]: By considering the Āḻvār’s words, ‘can there be a greater folly than this?’, the Commentator properly gives the introductory remarks. Since the Āḻvār affirms as, ‘this humble servant of meager intellect’, the Lord showed His face to him. The utterance, ‘it is not good to add more glories to Him’ means that, because of the acceptance of the Āḻvār, who is the lowly personality, the Lord need not get the supreme quality of possessing all the authorities.
+
+**1.5:7.2. Commentary**
+
+**1.5:7.2.1. The servitude is the discriminative quality of the ātma**
+
+‘This humble servant of meager intellect’. Nammāḻvār thinks that, there are ignorants in the samsāris. He further feels that, he is so ignorant in comparison with them. At that time, he, by thinking, ‘they would be all knowing’ leaves the place of the Lord. In this context, the Commentator gives two kinds of commentary to the word, ‘servant (aṭiyēṉ)’. As the first, while the Āḻvār leaves the place with shy, he called himself as, ‘servant’. As the second, he gives explanation to the nature of the ātma. The Āḻvār disclosed as such not with the attitude of performing the kaiṅkarya, but, based on the inner nature of the ātma. That is, he, by realizing the fact that, to the ātma, like the jñāna and the ānanda, the quality of aṭimai ‘servitude’ is also the sheer discriminative quality of the ātma. Moreover, he, in this place says, ‘I’ as, ‘aṭiyēṉ’. ‘Meager intellect’. The Āḻvār with most humbleness states himself as, ‘this humble servant of meager intellect’.
+
+**1.5:7.2.2. The Lord Śrīman Nārāyaṇa is the approachable**
+
+‘Tirumāl, the husband of Śrī Lakṣmī is beyond the comprehension of even the wisest who out of self effort to seek Him’. Since the Lord is svatassarvajñāṉ ‘naturally possesses fulfilled knowledge’, the Āḻvār says as such. As affirmed, ‘He reclines in the deep ocean, not knowing his own nature’[^1_5_65], it should be noted that, though the Lord naturally possesses fulfilled knowledge, but, He by Himself shall not know His own supremacy. In this context, the Āḻvār, by humbly stating, ‘this humble servant of meager intellect’, points out his association with the Lord as light mingles with dark. So, the Āḻvār mentions his status as, ‘this humble servant of meager intellect’ and he also praises the Lord as, ‘Tirumāl, the husband of Śrī Lakṣmī is beyond the comprehension of even the wisest who out of self [[P534]] effort to seek Him’. ‘Yearns to see Kaṇṇaṉ, who wears the tuḷacī garland, cool and lovely of fragrance sweet’. It is to be known that, the glorified Lord is always associated with the tuḷacī garland. Though as such, over here, He is glorified that, He wears the tuḷacī garland, in it, the fragrance of the tuḷacī leaves shall be increased day by day. ‘Kaṇṇaṉ’. Nammāḻvār calls the Lord as, ‘Kaṇṇaṉ’ because, though He is beyond comprehension of even the wisest, he became Himself as the simple divine personality, who is approachable even by the men and women of cow-herd community.
+
+[^1_5_65]: “Taṉakkum taṉ taṉmai aṟivu aṟiyāṉait taṭam kaṭal paḷḷi ammāṉai” — TVM 8.4:6. [[P558]] Here, the following verse of *Kamba Rāmāyaṇam* shall be remembered.
+
+    > “Aṉṉainī yatta ṉīyē yallavai yellā nīyē  
+    > piṉunī muṉṉu nīyē peṟunī yikalvu nīyē  
+    > eṉṉainī ikaḻntatu eṉṟatu eṅṅaṉē! īca ṉāya  
+    > uṉṉainī uṇarāy; nāyēṉ eṅṅaṉam uṇarvēṉ uṉṉai?”
+
+    > ‘You are my mother, my father, all else,  
+    > Back and front, heaven and hell  
+    > How can you say that I despised you?  
+    > You Yourself, God, don’t know you.  
+    > How then can a cur like me comprehend?’ — *Kamba Ramayanam, YuddhaKandam, 6. Placating* 72.
+
+**1.5:7.2.3. Nammāḻvār moves towards the Lord to destroy His glories**
+
+‘He removes the abundant sins of His devotees with śarīras’. As preached, ‘those who take shelter in me, striving for liberation from oldage and death, come to know Brahman, the individual self and the entire field of karmic action’[^1_5_66], there are kevalas, who by following the Lord as upāya, cut asunder their sinful śarīras. To them also, Śrī Lakṣmī diverts their kevala state and graces them for the highest state to attain the holy feet of the Lord. ‘How the kevalas are considered to be the true devotees of the Lord?’. If the devotees as śeṣas bring glory to the Śeṣi, if they wouldn’t bring disrepute to Him and as such, if they cross over the ocean of the samsāra, then, they are called as, ‘true devotees’. ‘Sins of His devotees with śarīras’. As informed, ‘lead their lives considering this disease-ridden body’[^1_5_67], the śarīras are considered as the place of all kinds of sins. In this context, the Commentator asked the Āḻvār, ‘what happened to you?’. For it, he responds as, ‘I yearn to see Kaṇṇaṉ’ and ‘I, the humble servant’. ‘Can there be a greater folly than this?’. This question is commented through the words of the Āḻvār. He expresses, ‘when I was samsāri in the previous birth, I used to move with the worldly people, I thought of that ignorant life as the blissful’. For this explanation there is a question, ‘how it was good?’. The Āḻvār answers as, ‘at that birth, I was away from the Lord without disturbing the refutation of Him, but, now I am trying my level best to move towards the Lord and destroying the glory of Him’. So, the Āḻvār himself questions the act as, ‘is there anything more foolish than this act of approaching the Lord?’. Thus, Nammāḻvār concludes this stanza as, ‘can there be a greater folly than this?’. In short, Nammāḻvār felt that, if he moves towards the Lord, he shall destroy the glory of Him. So, he ultimately decided to move away from the side of the Lord.
+
+[^1_5_66]: See the reference number 40 of ‘The MAHĀPRAVEŚAM: The Tirumakaḷ Kēḷvaṉ - The First’.
+
+[^1_5_67]: “Nōy elām peytatu ōr ākkaiyai mey eṉak koṇṭu” - Periya Tirumoḻi 9.7:7.
+
+[[P535]]
+</details>
+</details>
+
+<details><summary>कुम्भकोणाण्डवऩ्</summary>
+
+७-अडियेऩ्सिऱियञाऩत्तऩ्-इवऩ् नैवऩ् ऎऩ्ऱु सॊऩ्ऩवुडऩे पॆरुमाळ् वन्दु मुगम् काट्टिऩाऩ्। इवर् पऴैय पडिये अवऩुडैय मेऩ्मैयै निऩैत्तु, तऩदु ताऴ्मैयैयुम् निऩैत्तु अगलुगिऱार्। ''अडियेऩ् सिऱिय ञाऩत्तऩ्' अडियेऩ्- नाऩ्, अल्ब ञाऩमुळ्ळवऩ्। अगलुगिऱ इवर् अडियेऩ् ऎऩ्बदु वासऩैयाले, अडिमैयै ऒप्पुक् कॊळ्ळविल्लै। ऎव्वळवु उयर्न्द ञाऩमुळ्ळवर्गळालुम् अऱियमुडियादवऩ्। अवऩ् सर्वक्ञऩाऩ तऩक्कुम् अऱिय मुडियादु। “तऩक्कुम् तऩ् अऱिवरियाऩिऱे”। मलैक्कुम् कडुगुक्कुम् इरुट्टुक्कुम् वॆळिच्चत्तुक्कुम् पोलवुम् अवऩुक्कुम् ऎऩक्कुम् सेर्त्ति, अवऩुक्कु अडैयाळम् तिरुत्तुऴाय्मालै। नाट् चॆल्लच्चॆल्ल परिमळम्मिक्कु वाडाद तिरुत्तुऴाय् मालै सूट्टिऩवऩ्। कण्णऩै-इडैच्चिगळुक्कुम् इडैयर्गळुक्कुम् ऎळियऩायिरुन्दवऩै॥ अडियारै केवलरै। सरीरत्तिल् पऱ्ऱुदलै विट्टु सुत्तमाऩ आत्मावै अऩुबविक्क वेण्डुमॆऩ्बार्। जरामरण मोक्षाय ऎऩ्गिऱबडिये तूऱु मण्डिऩ सरीरंवेण्डाम्। आत्माऩुबवमे पोदुमॆऩ्बार्गळ् महाऩ्गळ्। ऎऩ्ऩैप् पोल् अवऩुक्कु अवत्यत्तै उण्डाक्कादवर्गळ् अवर्गळुक्कुच् चरीरत्तैप् पोक्कि आत्माऩुबवत्तैप् पण्णि वैप्पवऩ्। नाऩो अवऩैक् काणवेणुम् ऎऩ्ऱु अलऱ्ऱुगिऱेऩ्। अडियेऩ् ऎऩ्ऱु पेरै वैत्तुक् कॊण्डु अवऩैयुम् कॆडुक्कप् पार्क्किऱेऩ्। इदैक् काट्टिल् वेऱु अऱिवु केडु उण्डो? इदैक् काट्टिलुम् संसारमे नऩ्ऱु। संसारत्तिल् नाम् अऴिन्दु पोवोम्। इदु अवऩैयुम् अऴिक्कुमिऱे ऎऩ्ऱु अगलप् पार्त्तार्।
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः</summary>
+
+ऎम्बॆरुमाऩै अणुगुदले तवऱु प्रम्मादिगळ् वणङ्गिऩालुम् अवऩ् पॆरुमैक्कु मासु ऎऩ्ऱु अगऩ्ऱार् कीऴ्। सर्व पुरुषार्त्तङ्गळैयुम् अळिक्कुम् ऎऩदु पॆरुमै उम् नोक्किऩाल् अऴिगिऩ्ऱदे ऎऩ्ऱु अवऩ् वरुन्दिऩाऩ्। अदऩ् मेल् अवऩदु सौसील्य मॆऩ्ऱ कुणम् कॊण्डाडप्पॆऱ्ऱदु। इप्पोदु अवऩ् इवरदु तऩ्मैयै नऩ्गु परीक्षिक्क मीण्डुम् सिऱिदु अगऩ्ऱिरुक्क इवर् मिगवुम् नैन्दवराय्, एऩिवऩ् मुगङ् गॊडामल् इरुक्किऱाऩॆऩ्ऱु आराय्गिऩ्ऱवराय् ऒरु मुडिवुक्कु वन्दार् - ' वाऩोर् पलरुम् मुऩि वरुम् ऎऩ्ऱवाऱु उम्माल् पुगऴप्पडुम् ऐच्वर्यार्त्तिगळुम् कैवल्यार्त्तिगळुम् - पॆऱ्ऱ अऱिवुक्कु मेम्बट्ट अऱिवु उमक्कु ऎऩ्ऩवुळदु? सर्ववेद मन्दिरङ्गळैयुम् कॊण्डु अवऱ्ऱिल् विदिक्कप्पट्ट यज्ञम् तवम् मुदलाऩवऱ्ऱैच् चॆय्युम् अवर्गळे, नित्यसूरि कऩळविल् ताङ्गळ् इल्लामैयाल् ऎऩ्ऩोडु सम्च्लेषम् पॆऱ आसैप्पडुदल् तगादॆऩ्ऱु विट्टु ऎऩ्ऩिडमिरुन्दु वेऱु पलऩैप् पॆऱ्ऱुप् पोगिऩ्ऱऩर्। अव्वाऱु नीरुम् पोगलाम्। उमक्कुप् पॊल्लावॊऴुक्कुम् अऴुक्कुडम्बुमाऩ ऐच्वर्य पन्दम् वेण्डावागिल् कैवल्यार्त्तिगळाऩ मुऩिवर्गळ् पोलवागै विरुम्बप्पडलामल्लदु कडिसेर् तण्णन्दुऴाय् कण्णि पुऩैन्द ऎऩ् करिय तिरुमेऩियैक् कण्डु कलन्दिरुत्तलिल् विरुप्पुत् तगाददाम्' ऎऩ्ऱु अवऩदु निऩैवुबोलुम्' ऎऩ्ऱवाऱु। अदऩ्मेल् 'विधिशिवसनकाद्यैः ध्यातुमत्यन्तदूरं तव परिजनभावं कामये कामवृत्तः' ऎऩ्ऱबडि तम्मै तगादवराग वैत्तुप् पेसुगिऱार् -  
+७। अडियेऩ् सिऱिय ञाऩत्तऩ् अऱिदलार्क्कु मरियाऩैक्  
+कडिसेर् तण्णन्दुऴाय्क् कण्णि पुऩैन्दाऩ् तऩ्ऩैक् कण्णऩै सॆडियाराक्कै यडियारैच् चेर्दल् तीर्क्कुम् तिरुमालै अडियेऩ्गाण्बाऩलऱ्ऱुवऩ् इदऩिऩ् मिक्कोर् अयर्वुण्डे। (५१)  
+आर्क्कुम् - प्रम्म रुत्र सनगादिगळुक्कुम्  
+अऱिदल् अरियाऩै - काणमुडियादवऩुम्  
+कडि सेर् - नऱुमणम् निऱैन्ददुम्  
+तण् अम् - कुळिर्न्ददुम् अऴगियदुमाऩ  
+तुऴाय् कण्णि - तिरुत्तुऴाय् मालैयै  
+पुऩैन्दाऩ् तऩ्ऩै - तरिक्किऩ्ऱवऩुम्,  
+सॆडि आर् - पाबङ्गळ् निऱैन्द  
+आक्कै - संसार सरीरङ्गळ्  
+अडियारै - तऩ्ऩै याच्रयित्तारिडम्  
+सेर्दल् तीर्क्कुम् - सेर्न्दिरुप्पदै यॊऴिक्किऩ्ऱ  
+तिरुमालै - पिराट्टियिऩिडम् वियामोह मुडैयऩुमाऩवऩै  
+काण्बाऩ् - काणवेण्डुमॆऩ्ऱु  
+अडियेऩ् - ऎल्लोरिऩुम् नीसऩाऩ नाऩ्  
+अलऱ्ऱुवऩ् - कदऱुगिऩ्ऱेऩ्;  
+इदऩिऩ् मिक्कु - इदऱ्कुम् मेऱ्पट्टदाऩ  
+ओर् अयर्वु - अज्ञाऩमॊऩ्ऱु  
+उण्डे - उलगिलिरुक्कुमो?  
+प्रम्म रुत्र सनगादिगळ्, अवऩुडैय त्याऩमे नऩ्गु सॆय्यप्पड माट्टामलिरुक्क अवऩैक् कण्डु कलन्दु कळिप्पदु कूडुमो ऎऩ्ऱु तॆळिन्दु, सर्वेच्वरऩाऩ अवऩै विट्टु वेऱॊरुवरै आच्रयिप्पदुम् तगादॆऩ्ऱुम् मुडिवुसॆय्दु, ऐच्वर्य कैवल्यङ्गळिल् वेण्डुमाऩदैक् केट्टुप् पॆऱ्ऱु विलगि निऱ्किऱार्गळ्। अप्राक्रुदमाऩ मणम् मिक्क तिरुत्तुऴाय् मालैगळैये अणिन्दु परमबदत्तिऱ्कुम् नादऩाऩ अवऩै - अङ्गुळ्ळवरे अणुगि निऱ्कत् तगुमॆऩ्ऱु अवर्गळ् अऱिन्दुळ्ळऩर्। इप्पडि 'कृषिर्भूवाचकः शब्दः णश्च निर्वृतिवाचकः' ऎऩ्ऱबडि ऐच्वर्य पलऩ्गळै ऎल्लाम् अळिक्किऩ्ऱवऩायुम्, इन्द ऐच्वर्य पलऩ्गळै अऩुबविक्कुम् पोदुम् पल पाबङ्गळैच् चॆय्य नेरिट्टु प्रजैगळ् पडुवार्गळे ऎऩ्ऱु वरुन्दुम् तिरुविऩ् तिरुवुळ्ळम् उवक्क, अत्तगैय सरीरमिऩ्ऱि आत्मस्वरूबाऩन्दमागिऱ कैवल्यत्तै अळिक्किऩ्ऱवऩायुम् उळ्ळ ऎम्बॆरुमाऩिडम् वेऱॊऩ्ऱैप् पॆऱुदले तगुम्। अप्पडियिरुक्क अवर्गळॆल्लोरैयुम् विड नीसऩाऩ नाऩ्, काणुमाऱु अरुळाय्, काणवाराय् ऎऩ्ऱॆल्लाम् अलऱ्ऱुवदु मिगत् तवऱु-इप्पडियुमोर् अञ्ञाऩमिरुन्दबडि अन्दो! ऎऩ्ऱवाऱु।  
+कण्णऩै इत्यादि। इदु नित्यसूरिगळ् नीङ्गलाग यारुम् अणुगलागादॆऩ्ऱु मुऩ् निऩैत्तिरुन्ददै विट्टु, 'सौलप्यादिगळ् अवऩुक्कु उण्डु। आयिऩुम् वेऱु पलऩिल् अवै पयऩ्बडवेण्डु’मॆऩ्ऱ मुडिवै अऱिविप्पदाम्। मेले कैवल्यम् सॊल्लप् पडुवदाल् इदु ऐच्वर्य सुगम् अळिप्पदैक् कुऱिक्कुम्। सॆडि। ऒव्वॊरु सॆडियुम् कप्पुम् किळैयुमागि वॆगु पलऩ्गळैक् कॊडुप्पदुबोल् ऒव्वॊरु विऩैयुम् वॆगुनाळ् तुक्काऩुबवम् तरुवदाल् सॆडियॆऩ्ऩप्पडुम्। अव्विऩैगळ् पलवऱ्ऱिऱ्कुम् आक्कै आदारम्। अडियारै। अडियारॆऩ्ऱाल् इप्पडि वेऱु पलऩ् पॆऱ्ऱऩ्ऱो अगल्वदु। ऎऩ्ऩैप् पोलुण्डो ऎऩ्ऱबडि। सरीरमिऩ्ऱि अऩुबविक्कुम् पलऩ् ऐच्वर्यमॆऩ्ऱ पलऩागादु। कैवल्याऩुबव कालत्तिलुम् सूक्ष्म सरीरमुण्डु। अदु आत्माऩुबवत्तिऱ्कु वेण्डुम् ज्ञाऩविगासत्तिऱ्कुक् कारणमेयऩ्ऱि वेऱु अऩुबवत्तिऱ्को, पुण्यबाबङ्गळुक्को अङ्गु इडमिल्लै। अदऱ्कागवे पॊदुवाग आक्कै सेर्त्तल् तीर्क्कुम् ऎऩ्ऩामे सॆडियार् ऎऩ्ऱ विसेषणम् सेर्त्तदु। मोक्षाय ऎऩ्ऩामल् 'जरामरणमोक्षाय' (कीदै) ऎऩ्ऱदुबोल् इङ्गुम् मुक्कियमाऩ मोक्षत्तैक् कॊळ्ळामैक्काग इव्वाऱु  
+कूऱिऩदाम्। तीर्क्कुम् ऎऩ्बदु तिरुवुक्कुम् विसेषणमाम्। आगवे मुऩ्बिऩ् पोल तीर्प्पाऩैयॆऩ्ऱु पिरित्तरुळविल्लै पोलुम्। अडियेऩ्। अगलुमिवर् अडियेऩॆऩ्ऩलामो ऎऩ्ऩिल्, पऴैय वासऩैयिऩ् पेरिल् पिऱन्द सॊल् इदु ऎऩ्ऱऩर् नञ्जीयर्। अडिमै सॆय्य इसैयाविट्टालुम् सेषत्वज्ञाऩम् इरुप्पदाले ऎऩ्ऱऩर् पिऱर्। वेऱु पलऩुक्काग अडियऩागै इष्टम्। ऎप्पोदुम् अडिमै सॆय्य अऩ्ऱॆऩवुम् करुत्ताम्। इदॆल्लाम् मुदलडियिल् अडियेऩ् ऎऩ्ऱ तऩ् पॊरुळागुग; मीण्डुम् ऎदऱ्कॆऩ्ऩिल्, 'तव परिजनभावं कामये कामवृत्तः' ऎऩ्ऱबडि नित्यदास्यम् सॆय्य अडियऩागैक्कु आसैप्पट्टु अदऱ्कागक् काण अलऱ्ऱुवऩ्; प्रम्मादिगळुक्कुम् कीऴ् निलैयिलिरुक्कुम् नाऩ् काणबाऩलऱ्ऱुवऩ् ऎऩ्ऱवाऱु पॊरुळ्बडवाम्। इप्पाट्टाल्, वेऱु पलऩैप् पॆऱुगिऩ्ऱवर्गळुक्कुळ्ळ अऱिवत्तऩै अऱिविल्लादार्क्कुम् अवऩैक् काण आसैप्पडुम्बडि अवऩदु निलैयिरुप्पदॆऩ्ऱदायिऱ्ऱु। (७)  
+==
+</details>
 </details>

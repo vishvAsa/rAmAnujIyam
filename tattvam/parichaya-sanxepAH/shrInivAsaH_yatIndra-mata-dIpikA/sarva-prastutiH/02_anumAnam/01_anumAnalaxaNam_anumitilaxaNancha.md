@@ -3,9 +3,13 @@ title = "०१ अनुमानलक्षणम् अनुमितिल
 
 +++
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वासुदेवः</summary>
 
 अथ द्वितीयो ऽवतारः । 
+</details>
+
 </details>
 
 
@@ -19,6 +23,8 @@ title = "०१ अनुमानलक्षणम् अनुमितिल
 व्यापक-विशेष-प्रमितिर् वह्नि-प्रमितिः ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>अण्णङ्गराचार्यः</summary>
 
 **'व्याप्यस्ये'**ति ।  
@@ -31,7 +37,6 @@ title = "०१ अनुमानलक्षणम् अनुमितिल
 लक्ष्ये सङ्गमयति **'व्याप्यस्ये'**ति । पर्वतो वह्निमान् धूमादित्यत्र ।
 </details>
 
-
 <details><summary>शिवप्रसादः (हिं)</summary>
 
 अनुवाद — प्रत्यक्ष के निरूपण के पश्चात् अनुमान का निरूपण किया जाता है । व्याप्य के व्याप्यत्वानुसंधान हेतु के द्वारा व्यापकविशेष की प्रमा को अनुमिति ( अनुमान ज्ञान ) कहते हैं । उस अनुमिति का साधकतम अनुमानप्रमाण है । जैसे- व्याप्य धूम की अग्नि के व्याप्यत्वानुसंधान के द्वारा व्यापकविशेष की प्रमिति ( प्रमा) रूप अग्निविशेष की प्रमिति को अनुमिति कहते हैं । 
@@ -43,8 +48,19 @@ title = "०१ अनुमानलक्षणम् अनुमितिल
 भा० प्र० - प्रमाणों में सर्वश्रेष्ठ प्रत्यक्षप्रमाण का निरूपण किया जा चुका है । इस द्वितीय अवतार में अनुमानप्रमाण का निरूपण किया जा रहा है । व्याप्य हेतु को कहते हैं । व्यापक साध्य को कहते हैं । हेतु में साध्यनिरूपित व्याप्यत्व रहता है । हेतु के इस साध्यनिरूपित व्याप्यत्व ज्ञान के द्वारा पक्ष में रहने वाले व्यापक- विशेष की जो प्रमिति ( प्रमा ज्ञान ) होती है, उसी प्रमिति को अनुमिति कहते हैं । उस अनुमिति के करण को अनुमानप्रमाण कहते हैं । जैसे - वह्नि के व्याप्यभूत धूम में व्याप्यत्व का अनुसंधान करके पर्वतादि पक्षों में अग्निविशेष रूपी व्यापकविशेष की प्रमिति ही अनुमिति है । 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+1. Inference is now explained. An inferential cognition (*anumiti*) is the valid cognition of a particular pervader (*vyāpaka*) arising from the recollection or ascertainment that the pervaded factor (*vyāpya*) is pervaded by it. The instrument of that inferential cognition is inference (*anumāna*). Thus, from the ascertainment that smoke, the pervaded factor, is pervaded by fire, there arises valid cognition of the particular pervader, fire.
+</details>
 
 <details><summary>मूलम्</summary>
 
 १. अथानुमानं निरूप्यते । व्याप्यस्य व्याप्यत्वानुसन्धानात् व्यापकविशेषप्रमितिरनुमितिः । तत्करणमनुमानम् । व्याप्यस्य धूमस्य अग्निव्याप्यत्वानुसन्धानात् व्यापकविशेषप्रमितिर्वह्निप्रमितिः ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+1. We now explain inference as a *pramāṇa*. When the pervasion of the *vyāpya* is recollected or ascertained, the resulting valid cognition of the particular *vyāpaka* is called *anumiti*. The means that produces this inferential cognition is *anumāna*. Smoke is the pervaded factor and is pervaded by fire; by recollecting this relation, true cognition of the pervading fire arises. That cognition is the inferential *pramiti* concerning fire.
+</details>
+
 </details>

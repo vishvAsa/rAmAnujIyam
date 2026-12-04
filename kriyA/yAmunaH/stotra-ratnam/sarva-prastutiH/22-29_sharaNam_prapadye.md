@@ -19,6 +19,26 @@ title = "२२-२९ शरणम् प्रपद्ये"
 त्वत्-पाद-मूलं **शरणं प्रपद्ये** ॥ २२ ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>शठकोपः (En)</summary>
+
+न धर्मनिष्ठोऽस्मि न चात्मवेदि  
+न भक्तिमान् त्वच्चरणारविन्दे।  
+अकिञ्चनोऽनन्यगतिः शरण्य !  
+त्वतपादमूलं शरणं प्रपद्ये॥२२॥  
+
+na dharma nishToasmi na ca atmavedi
+
+na bhaktimaan tvaccaraNaaravinde ।  
+
+akincan:oananya gati: saraNya!
+
+tvat paada mUlam saraNam prapadye ॥  
+
+Swamy Adidevananda’s Translation: Oh You worthy of being sought as refuge! I am not one established in Dharma, nor am I a knower of the self. I have no fervent devotion to Your Lotus-feet. Utterly destitute as I am, and having none else for resort, I take refuge under Your feet.
+</details>
+
 <details><summary>MS Rajajee (En)</summary>
 
 O Lord, You who are worthy of being sought as a refuge; I am not one who is established in Dharma. I have no knowledge of the Self. I do not have fervent devotion to your lotus feet. I am without any support. I am resorting to You, as You are the protector (of all persons).
@@ -32,6 +52,7 @@ There is an interpretation which holds that the Bhagavad Gita itself says at one
 Before leaving this verse of Yamuna, we may refer also to verse 22 of Kulasekhara Alvar's Mukunda Mala. Says Kulasekhara "O, mortals, please listen to me. I concisely declare unto you, what is supremely good. You are immersed in samsara, rife with severe afflictions and dangerous situations, like successive waves. Keeping aside varied and different kinds of knowledge, start repeating continously in your mind "Om Namo Narayana". Thereafter, prostrate to the Lord with love".
 
 It may be added that this sloka of Yamuna is recited, as a matter of convention, by the Sri Vaishnavaites, when they go to a temple for the worship of the Lord.
+</details>
 </details>
 
 
@@ -90,6 +111,26 @@ It may be added that this sloka of Yamuna is recited, as a matter of convention,
 **क्रन्दामि** सम्प्रत्य् अगतिस् तवाग्रे ॥ २३ ॥+++(5)+++
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>शठकोपः (En)</summary>
+
+[[P30]] न निन्दितं कर्म तदस्ति लोके  
+सहस्रशो यन्न मया व्यधायि।  
+सोऽहं विपाकावसरे मुकुन्द !  
+क्रन्दामि सम्प्रय्तगतिस्तवाग्रे॥ २३  
+
+na ninditam karma tad asti loke
+
+sahasraso yan na mayaa vyadhaayi ।  
+
+soaham vipaakaavasare mukunda!
+
+krandaami samprati agati: tava agre ॥  
+
+Swamy Adidevananda’s Translation: There is not a single despicable deed in the world that has not been committee by me thousand of times. Oh Mukunda! Now, when those deeds are fructifying, I, the very same person, am crying out helplessly before You.
+</details>
+
 <details><summary>MS Rajajee (En)</summary>
 
 Sri Yamunacharya's O Mukunda, all those sinful acts which have been denounced by the world have been committed by me thousands of times. When the time to suffer for those deeds has come, I cannot turn to any one and am helplessly crying before You.
@@ -101,6 +142,7 @@ The poet says contritely that he has committed sinful deeds thousands of times. 
 This concept of helplessly standing before the Lord as He is the only refuge is reflected in Mukunda Mala also. In verse 34, says Kulasekhara Alavar, "O Supreme Lord, Bhagavan, You are the most compassionate. So, please show me Your favour and bestow mercy upon this helpless soul. You alone can lift me from the ocean of samsara into which I am sinking. O Lord Hari, You are verily the Purushottama".
 
 We may refer in this connection to Sloka 29 in the Daya Satakam of Vedanta Desika. While Yamuna says that he has com41 mitted sinful deeds thousands of times and that there is no sinful deed that he has not committed, Desika says "O Daya, when the foremost among sinners is present here, how are You able to survive on the limited sins of others, which will not be sufficient to fill your stomach"? 
+</details>
 </details>
 
 
@@ -135,6 +177,26 @@ We may refer in this connection to Sloka 29 in the Daya Satakam of Vedanta Desik
 अनुत्तमं पात्रम् इदं दयायाः ॥ २४ ॥+++(5)+++
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>शठकोपः (En)</summary>
+
+निमज्जतोऽनन्त भवार्णवान्तः  
+चिराय मे कूलमिवासि लब्धः।  
+त्वयाऽपि लब्धं भगवन्निदानीम्  
+अनुत्तमं पात्रमिदं दयायाः॥२४॥  
+
+Nimajjat: ananta bhavaarNava anta:
+
+ciraaya me kUlam iva asi labdha: ।  
+
+tvayaa api labdham bhagavan idaanIm
+
+anuttamam paatram idam dayaayaa: ॥  
+
+Swamy Adidevananda’s Translation: Oh Ananta! I am getting drowned in the great ocean of transmigratory existence. At last in You I have found the shore of that endless ocean, and You Oh Lord, have obtained now this worthiest recipient for Your mercy.
+</details>
+
 <details><summary>MS Rajajee (En)</summary>
 
 O Ananta, I am getting drowned in the great ocean of transmigratory existence. At last, I have found the end (shores) of the ocean in You. And, You, O Lord, have found in me, a worthy recipient of Your mercy.
@@ -142,6 +204,7 @@ O Ananta, I am getting drowned in the great ocean of transmigratory existence. A
 In this sloka, Yamuna says that both the saviour and the saved stand benefited. The one to be saved had said in the previous sloka that he is standing before the Lord, crying helplessly. He is drowning in the samsaric ocean. He sees the Lord and finds a shore in the ocean, which is limitless. The Lord finds in the drowning person, one who is fit and eligible to receive His mercy. He has found the most appropriate person to justify his appellation as the Merciful Lord.
 
 Parts of sloka 12 and Sloka 13 of Mukunda Mala may be recalled in this connection. Says Kulasekhara Alwar in the second half of the Sloka 12 "...They struggle in the perilous water of sense indulgence. They have no raft to carry them to any shelter. Lord Vishnu is the only boat which can save them when they surrender to the Lord". And again in Sloka 13: "O mind! Do not be afraid (anxious) as to how you are to cross this ocean of material existence. Devotion to the lotus eyed Lord Krishna, will surely take you to the ocean's shore".
+</details>
 </details>
 
 
@@ -195,6 +258,26 @@ Parts of sloka 12 and Sloka 13 of Mukunda Mala may be recalled in this connectio
 पराभवो नाथ! न तेऽनुरूपः ॥ २५ ॥+++(5)+++
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>शठकोपः (En)</summary>
+
+[[P31]] अभूतपूर्वं मम भावि किं वा  
+सर्वं सहे मे सहजं हि दुःखम्।  
+किं तु त्वदग्रे शरणागतानां  
+पराभवो नाथ ! न तेऽनुरूपः॥२५॥  
+
+abhUta pUrvam mama bhaavi kim vaa
+
+sarvam sahe me sahajam hi duhkham ।  
+
+kim tu tvadagre saraNaagataanaam
+
+paraabhavo naaTa! na te anurUpa: ॥  
+
+Swamy Adidevananda’s Translation: What (misery) can possibly happen to me that has not already befallen? I have been bearing everything; for misery and I have been born together. But, Oh Master! It is not becoming of You that one who has taken shelter at your feet should get frustrated in his attempt to overcome the miseries of transmigratory existence.
+</details>
+
 <details><summary>MS Rajajee (En)</summary>
 
 O Lord, I have borne the earlier miseries and I am ready to bear all the miseries that may be visited on me, in future. But it is not becoming of You that those who sought Your refuge should feel frustrated.
@@ -204,6 +287,7 @@ Alavandar says in this sloka that he is ready to suffer the miseries, but it is 
 Alavandar says that he is accustomed to experiencing miseries, as miseries were born along with him. He is also mentally prepared to suffer miseries in the future, having lived amidst miseries. But, Alavandar bemoans that the Lord has a reputation to uphold - a reputation that He rushes to the rescue of those who have sought His protection - as evidenced by the incidents of Gajendra and Draupadi.
 
 Alavandar submits that if the Lord does not save him, he who has sought the Lord's protection after surrendering to him, it is the reputation of the Lord that will suffer. He says that he would not suffer because being made to experience some more miseries would be a normal experience for him! 
+</details>
 </details>
 
 
@@ -255,11 +339,26 @@ Alavandar submits that if the Lord does not save him, he who has sought the Lord
 **न** जातु मातुश् चरणौ **जिहासति** ॥ २६ ॥+++(4)+++
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>शठकोपः (En)</summary>
+
+निरासकस्यापि न तावदुत्सहे  
+महेश हातुं तव पादपङ्कजम्।  
+रुषा निरस्तोऽपि शिशुः स्तनन्धयो  
+न जातु मातुश्चरणौ जिहासति॥२६॥  
+
+niraasaka syaapi na taava dutsahe mahesha! haatuM tava paada pa~Nkajam.h.
+
+ruShaa nirasto.api shishuH stanandhayo na jaatu maatushcharaNau jihaasati Swamy Adidevananda’s Translation: Oh Supreme Being! Even if You drive me away, I cannot relinquish Your Lotus-feet; a suckling does not at all desire to leave its mother’s feet at any time, even if it has been set aside by her in anger.
+</details>
+
 <details><summary>MS Rajajee (En)</summary>
 
 1335 43 Just as a sucking baby does not give up clinging to the feet of its mother, even if in anger the mother pushes it away, O Lord, I will not be wanting to give up your lotus feet, even if I am pushed away.
 
 This sloka continues from the previous one. In sloka 25, Alavandar had said that if the Lord does not protect, it is the reputation of the Lord that would suffer. Alavandar now has a doubt. Since the Lord is secure about His reputation and since he (Alavandar) had made a confession of his sins, the Lord may refuse to accept him because of his transgressions. He may push him away. Alavandar brings in the simile of the baby clinging to the mother and says that he cannot be pushed away. Alavandar says that he would not give up clinging to the feet of the Lord, even if the Lord wishes to push him away.
+</details>
 </details>
 
 
@@ -297,6 +396,26 @@ This sloka continues from the previous one. In sloka 25, Alavandar had said that
 मधुव्रतो **नेक्षुरसं** हि **वीक्षते** ॥ २७ ॥+++(5)+++
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>शठकोपः (En)</summary>
+
+[[P32]] तवामृतस्यन्दिनि पादपङ्कजे  
+निवेशितात्मा कथमन्यदिच्छति।  
+स्थितेऽरविन्दे मकरन्दनिर्भरे  
+मधुव्रतो नेक्षुरकं हि वीक्षते॥२७॥  
+
+tava amrutasyandini paada pankaje
+
+nivesit aatmaa kaTam anyad icchati ।  
+
+sTite aravinde makaranda nirbhare
+
+madhuvrata: na Ikshurakam hi vIkshate ॥  
+
+Swamy Adidevananda’s Translation: How can my mind, which is firmly set upon Your Lotus-feet shedding nectar, ever be desirous of anything else? As is well known, when there exists a lotus laden with honey nearby, a bee does not even glance at the Ikshuraka flower (NeermuLLi - thorny flower without fragrance or honey).
+</details>
+
 <details><summary>MS Rajajee (En)</summary>
 
 My mind which is firmly set upon your nectar-yielding lotus feet, cannot desire any thing else. It is well known that when there is a honeyladen lotus flower nearby, a bee will not seek a thorny flower, which has no honey (Ikshuraka flower).
@@ -304,6 +423,7 @@ My mind which is firmly set upon your nectar-yielding lotus feet, cannot desire 
 In the previous sloka, Yamuna had said that even if the Lord were to push him away, he wold not give up clinging to the feet of the Lord. Yamuna now explains the reason. He says that he would cling only to the nectar yielding Lotus-feet of the Lord and not desire anything else. He brings in the simile of a bee seeking honey. Will a bee seeking honey, give up a honey laden lotus flower, for a thorny flower? "Amritasyandi padapankaja" means the nectar laden lotus feet. Really speaking, achieving this is not the object. Liberation or moksha is what is meant here. Liberation can be attained, only by clinging to the feet of the Lord. Hence, it is His feet which are sought as a refuge.
 
 It is the seeking of or clinging to the feet which is important. Kulasekhara Alwar puts this across, forcefully, in Sloka 25 of Mukunda Mala. "All glories to Lord Narayana!. Without remembrance of His lotus feet, recitation of the scriptures is a cry in wilderness, regular observance of the severe vows enjoined in the Vedas is only a way to lose weight, discharge of prescribed pious duties amounts to mere pouring of oblations onto the ashes and bathing at various sites is no better than an elephant's bath." 
+</details>
 </details>
 
 
@@ -340,6 +460,26 @@ It is the seeking of or clinging to the feet which is important. Kulasekhara Alw
 शुभानि **पुष्णाति**, **न** जातु **हीयते** ॥ २८ ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>शठकोपः (En)</summary>
+
+त्वदङिœघ्रमुद्दिश्य कदाऽपि केनचित्  
+यथा तथा वाऽपि सकृत् कृतोऽञ्जलिः।  
+तदैव मुष्णात्यशुभान्यशेषतः  
+शुभानि पुष्णाति न जातु हीयते॥२८॥  
+
+tvadanghrim uddisya kadaapi kenacit
+
+yathaa tathaa vaapi sakrut kutoanjali: ।  
+
+tadaiva mushNaati asubhaani aseshata:
+
+subhaani puhNaati na jaatu hiiyate ॥  
+
+Swamy Adidevananda’s Translation: Whosoever, in whatever manner, at whatever time, supplicates to You with palms joined even once, that act dispels at once all his miseries and contributes to his well-being. An act of supplication to You is never in vain.
+</details>
+
 <details><summary>MS Rajajee (En)</summary>
 
 Whosoever, in whatever manner, and at any time folds his palms and offers obeisance to your feet, even once, it rids him of all his impurities, and contributes to his well being at all times.
@@ -349,6 +489,7 @@ In the previous sloka, we found Alavandar submitting that he would not let go of
 The word "Anjali" can be interpreted as "am" and "jalayati", meaning what makes the Lord melt like water. In this sloka, the ease with which the "anjali" can be offered is mentioned in the first two lines, while its efficacy is mentioned in the next two lines.
 
 We may recall in this context, sloka 20 of Mukunda Mala. Says Kulasekhara Alwar, "O lotus-eyed Lord, may our lives be enriched constantly in this manner, palms of our hands reverently brought together in prayer for your Grace and protection. Our heads bowed down and our bodies thrilled by the fervour of devotion, indicated by the hair standing on end, our voice choked with feelings of deep devotion, our eyes swimming in tears of joy as a result of the delight of the nectar of meditation on your lotus feet". The Anjali tersely referred to by Yamuna is elaborated upon by Kulasekhara.
+</details>
 </details>
 
 
@@ -400,11 +541,32 @@ We may recall in this context, sloka 20 of Mukunda Mala. Says Kulasekhara Alwar,
 द्वयानुरागामृत-सिन्धु-शीकरः ॥ २९ ॥+++(5)+++
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>शठकोपः (En)</summary>
+
+[[P33]] उदीर्णसंसारदवाशुशुक्षणिम्  
+क्षणेन निर्वाप्य परां च निर्वृतिम्।  
+प्रयच्छति त्वच्चरणारुणाम्बुज-  
+द्वयानुरागामृतसिन्धुशीकरः॥२९॥  
+
+udIirNa samsaara dava aasusukshaNim
+
+kshaNena nirvaapya paraam ca nirvrutim ।  
+
+prayacchati tvat charaNa aruNa ambuja-
+
+tvaya anuraaga amruta sindhu sIkara: ॥  
+
+Swamy Adidevananda’s Translation: A drop from the nectar-ocean of love to Your lovely Lotus-feet extinguishes the blazing forestconflagration of transmigratory existence in an instant and bestows supreme bliss.
+</details>
+
 <details><summary>MS Rajajee (En)</summary>
 
 Just a drop from the nectar-ocean of love to Your feet immediately extinguishes the blazing conflagration called "samsara". Thereafter, it bestows supreme bliss. "Samsara" has been referred to as a burning conflagration or what is called "davagni" ("dava asu sukshanim"). Fire is put out by water. Hence, the love bestowed on the feet of the Lord is compared to an ocean and is referred to as "amritasindhu". As it is a nectar-ocean, an entire ocean is not required. Just a drop ("sikarah") will do. Just as quantities of water are not required to put out the fire, much time is also not required. The conflagration can be put down in an instant ("kshanena"). After the conflagration put out, there is supreme bliss.
 
 One may, with advantage, refer to Sloka 23 of Mukunda mala. Says Kulasekhara, "The holy formula of Sri Krishna is an unparalleled mantra to cut off everything hostile to one's good. It is the sum total of the mantras consisting of the sacred Upanishadic statements. It is the mantra which rescues one from "samsara". It is the mantra that expels the accumulated darkness. It is the only mantra for the attainment of complete Lordship (freedom and mastery). It is the mantra that completely delivers those who are bitten by the snake of addiction to passions. O my tongue, always chant this mantra so that you may attain the fruition of your life." 
+</details>
 </details>
 
 

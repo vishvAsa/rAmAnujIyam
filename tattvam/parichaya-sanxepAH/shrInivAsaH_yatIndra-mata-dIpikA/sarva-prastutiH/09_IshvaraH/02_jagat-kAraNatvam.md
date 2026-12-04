@@ -13,6 +13,8 @@ title = "०२ जगत्-कारणत्वम्"
 </details>
 
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>शिवप्रसादः (हिं)</summary>
 
 अनुवाद - यह ईश्वर सूक्ष्मचिदचिद्वस्तु विशिष्ट रूप से जगत् का उपादानकारण होता है । वह संकल्पविशिष्ट रूप से जगत् का निमित्तकारण होता है । ईश्वर काल आदि के अन्तर्यामी रूप से जगत् का सहकारीकारण होता है । 
@@ -31,10 +33,19 @@ title = "०२ जगत्-कारणत्वम्"
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+Qualified by His resolve, He is the efficient cause (*nimitta-kāraṇa*). As the indwelling ruler of time and the other auxiliary conditions, He is also the cooperative cause (*sahakāri-kāraṇa*).
+</details>
 
 <details><summary>मूलम्</summary>
 
 २ अयमीश्वरः सूक्ष्मचिदचिद्विशिष्टवेषेण जगदुपादानकारणम् भवति; सङ्कल्प-विशिष्टवेषेण निमित्तकारणम् भवति; कालाद्यन्तर्यामिवेषेण सहकारिकारणं च ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+becomes the material cause of the universe. Insofar as He is endowed with the resolve to create, He is the efficient cause. Since He also exists as the indwelling controller of time and the other subsidiary causes, He functions as the cooperative cause as well.
 </details>
 
 <details><summary>वासुदेवः</summary>
@@ -44,6 +55,8 @@ title = "०२ जगत्-कारणत्वम्"
 > सृष्टौ प्रसक्तायां चतुर्दश भुवन-स्रष्टुः समष्टि-पुरुषस्य ब्रह्मणः, तेन सृष्टानां नित्य-सृष्टि-कर्तॄणां चतुर्दश भुवन-स्रष्टुः दशानां प्रजापतीनां सृष्ट्य्-अपेक्षितस्य कालस्य परस्परम् उत्पादकानां सर्व-जन्तूनां च तत्तत्-प्रवृत्तयः सर्वाः स्वस्मिन् यथा पर्यवस्यन्ति तथा ऽन्तरात्मा सन् प्रवृत्ति-हेतु-रजो-गुण-विशिष्टः सन् सृजति ।  
 
 इति । 
+</details>
+
 </details>
 
 [[२१९]]
@@ -65,6 +78,8 @@ title = "०२ जगत्-कारणत्वम्"
 अस्मिन् पक्षे **सहकारि**-कारणस्य निमित्ते ऽन्तर्भावः ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>अण्णङ्गराचार्यः</summary>
 
 कार्यरूपेण परिणममानं कारणं वस्तूपादानमित्युक्तौ ब्रह्मणोऽपि जगदुपादानतयाऽभिमतस्य विकारित्वं प्रसज्येतेति अन्यथोपादानत्वं निर्वक्ति **'यद्वे'**ति । उत्तरावस्थावतस्तदव्यवहिततदनुगुणं पूर्वावस्थं तदेव द्रव्यमुपादानम् इत्यर्थः । अवस्थाविशिष्टावस्थावत्त्वमुपादानत्वम् ।
@@ -72,13 +87,11 @@ title = "०२ जगत्-कारणत्वम्"
 वैशिष्ट्यं च स्वाव्यवहितपूर्वत्वस्वसामानाधिकरण्यो भयसम्बन्धेन । आगन्तुकापृथक्सिद्धधर्मोऽवस्था । भगवतश्च स्थूलचिदचिन्नियन्तृत्वविशिष्टस्य कार्यावस्थावतः सूक्ष्मचिदचिन्नियन्तृत्वविशिष्टत्वरूपपूर्वावस्थायोगादुपादानत्वंं सम्भवत्येव स्वरूपपरिणामाभावेऽपीति भावः । कारणलक्षणलक्षितत्वात् — उपादानादिकारणलक्षणयुक्तत्वात् । जगत्कारणत्वं जगदेककारणत्वम् । नारायणस्यैवेत्येवकारेण तदन्यस्य निखिलजगत्कारणत्वं व्यवच्छिद्यते ब्रह्मरुद्रादेस्तत्सृज्य[[??]]कोटिघटितस्य । 'यतोवे'त्यादिवाक्योक्तेन जगत्कारणत्वेन लक्षणेन लक्षितं परब्रह्मत्वम् 'एकोह वै नारायण आसीन्नब्रह्मा नेशानः' (महो०) इति वाक्यप्रतिपन्नस्य नारायणस्यैवेति च विवक्षितमत्र । 
 </details>
 
-
 <details><summary>शिवप्रसादः (हिं)</summary>
 
 कार्य का उपादान- कारण वह वस्तु होती है, जिस वस्तु में कार्य रूप में परिणत होने की योग्यता होती है । जो उपादानकारण को कार्य रूप में परिणत करता है, वह कार्य का निमित्तकारण होता है । जो वस्तु कार्य की उत्पत्ति की सामग्री होती है, वह उस कार्य का सहकारी- कारण कहलाती है । अथवा उस द्रव्य को उपादानकारण कहते हैं, जो द्रव्य उत्तरोत्तर अवस्था विशिष्ट स्वरूप के लिए अपेक्षित उसके अनुकूल नियतपूर्वभावी अवस्था से विशिष्ट होता है । जैसे उत्तरभावी घटत्वावस्था विशिष्ट मृद्रव्य के लिए अपेक्षित उसके अनुकूल नियतपूर्वभावी अवस्था पिण्डत्वावस्था से विशिष्ट मृद्रव्य उपादान- कारण है । निमित्तकारण उसे कहते हैं, जो कारण परिणामोन्मुख्य से भिन्न आकार से अपेक्षित होता है । इस पक्ष में सहकारीकारण का निमित्तकारण में ही अन्तर्भाव हो जाता है । 
 
 </details>
-
 
 <details><summary>शिवप्रसादः (हिं) - टिप्पनी</summary>
 
@@ -95,11 +108,23 @@ title = "०२ जगत्-कारणत्वम्"
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+3. A substance capable of transformation into the form of an effect is the material cause. That which brings about the transformation into the effect is the efficient cause. A thing that serves as an instrument assisting the production of the effect is a cooperative cause. Alternatively: with reference to a later state, that same entity qualified by the immediately preceding state that necessarily precedes it is the material cause. Thus, with reference to clay qualified by the state of being a pot, that very clay qualified by its earlier state as a lump is the material cause. A cause required for producing the transformation, considered apart from the substance's own readiness to transform, is the efficient cause. On this latter classification the cooperative cause is included under the efficient cause.
+</details>
+
 <details><summary>मूलम्</summary>
 
 ३. कार्यरूपेण विकारयोग्यं वस्तु उपादानकारणम् । कार्यतया परिणामयितृ निमित्तकारणम् । कार्योत्पत्त्युपकरणं वस्तु सहकारि । यद्वा उत्तरोत्तरावस्था-विशिष्टस्वरूपापेक्षया तदनुगुणनियतपूर्वभाव्यवस्थाविशिष्टम् उपादानम् । यथा घटत्वावस्थाविशिष्टमृद्द्रव्यापेक्षया पिण्डत्वावस्थाविशिष्टं तदेव द्रव्यम् ।
 
 परिणामौन्मुख्यातिरिक्ताकारेणापेक्षितं कारणं निमित्तम् । अस्मिन् पक्षे सहकारिकारणस्य निमित्ते अन्तर्भावः ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+3. Whatever is capable of transforming into the effect itself is the material cause. That which produces the transformation into the effect is the efficient cause. Whatever serves as an auxiliary instrument in producing the effect is a cooperative cause. The matter can also be stated another way. Looking from a later state to its immediately preceding state, the entity qualified by that necessarily prior condition is the material cause. For example, with respect to clay in the state of a pot, that same clay in its preceding condition as a lump is the material cause. The cause required in addition to the transforming material itself is the efficient cause. According to this twofold classification, what was called the cooperative cause is included within the efficient cause.
+</details>
+
 </details>
 
 
@@ -112,6 +137,8 @@ title = "०२ जगत्-कारणत्वम्"
 भगवतो नारायणस्यैव सम्भवति ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>शिवप्रसादः (हिं)</summary>
 
 इस प्रकार तीन प्रकार के कारण मानने वालों के पक्ष में अथवा दो प्रकार के कारण मानने वालों के पक्ष में कारण के लक्षण से युक्त होने के कारण सम्पूर्ण जगत् के कारण नारायण ही सिद्ध होते हैं । 
@@ -123,10 +150,21 @@ title = "०२ जगत्-कारणत्वम्"
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+4. Whether causes are classified in three ways or in two, Bhagavān Nārāyaṇa alone satisfies the definitions of each and therefore alone possesses the status of cause of the entire universe.
+</details>
 
 <details><summary>मूलम्</summary>
 
 ४. एवं त्रिविधकारणपक्षे कारणद्वयपक्षे च कारणलक्षणलक्षितत्वादखिलजगत्कारणत्वं भगवतो नारायणस्यैव सम्भवति ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+4. Whether one adopts the threefold or the twofold division of causes, the characteristics belonging to all the relevant causal categories are found in Bhagavān Śrīman Nārāyaṇa alone. Hence He alone can be the cause of the entire universe.
+</details>
+
 </details>
 
 

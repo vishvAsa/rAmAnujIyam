@@ -56,4 +56,174 @@ how could I allow him to leave me?
 
 आळ्वाररु हेळुत्तारॆ- इन्द्रियगळ वशवागिरुव नन्न मनस्सिन अज्ञानवन्नु तॊलगिसुवुदक्कागिये भगवन्तनु नन्न अन्तरङ्गदल्लि नॆलसिद्दानॆ. ज्ञान भक्ति वैराग्यगळु नन्नल्लि हॆच्चुवन्तॆ माडुव अद्वितीयवाद तेजोराशियागिद्दानॆ. परमपदवासिगळाद नित्यसूरिगळिगू सह अवनु मूलकारणने. अवनन्नु सेरि, अवन नित्यकैङ्कर्यदल्लि तॊडगुवन्तॆ ननगॆ तक्कद्दाद ज्ञान, भक्ति, वैराग्यगळ सामर्थ्यवन्नु दॊरकिसिकॊट्टिद्दानॆ. महोपकारियाद आ भगवन्तन याव कॊरतॆयन्नु ऎत्ति हिडियुत्ता, नानु अवन चिन्तनॆयन्नु मरॆतुबिडलि.
 </details>
+
+<details><summary>आऱायिरप्पडि (तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ्)</summary>
+
+(मयर्वऱ) ऎम्बॆरुमाऩोडु वृत्तमाऩ संश्लेषत्तुक्कु ऒरुबडियालुम् मेल् ऒऴिविल्लै ऎऩ्गिऱार्। तऩ् तिऱत्तिल् ऎऩक्कुळ्ळ अज्ञानमॆल्लाम् पोम्बडि ऎऩ्ऩुळ्ळे पुगुन्दरुळि, तऩ्ऩुडैय कल्याणमाऩ गुणस्वरूपङ्गळै अत्यन्तविशदमाम्बडि ऎऩक्कुक् काट्टियरुळि, तऩक्कु सदृशराऩ अयर्वऱुम् अमरर्गळोडु संश्लेषिक्कुमाप् पोले ऎऩ्ऩोडु संश्लेषित्तरुळिऩवऩै ऎङ्ङऩे नाऩ् विडुम्बडि? ऎऩ्गिऱार्। ४।
+</details>
+
+<details><summary>ऒम्बदिनायिरप्पडि (नञ्जीयर्)</summary>
+
+**मयर्वऱ ऎऩ्मऩत्ते मऩ्ऩिऩाऩ् तऩ्ऩै\*  
+उयर्विऩै येदरुम् ऒण्सुडर्क् कऱ्ऱैयै\*  
+अयर्विल् अमरर्गळ् आदिक् कॊऴुन्दै\*ऎऩ्  
+इसैविऩै ऎऩ्सॊल्लि याऩ्विडु वेऩो?**
+
+**अव--** नालाम् पाट्टिल् – तऩ् पडियैक् काट्टि ऎऩ्ऩै इसैवित्तु ‘अयर्वऱुम् अमरर्गळोडु कलक्कुमाबोले ऎऩ्ऩोडु कलन्द महोबगारगऩै ऎऩक्कु विड उपायमुऩ्डो? ऎऩ्गिऱार्।
+
+**व्या--** (मयर्वऱ ऎऩ्ऱु तॊडङ्गि) अज्ञानमॆल्लाम् पोम्बडि ऒरु नाळुम् माऱादे ऎऩ् नॆञ्जिले इरुन्दु, ऎऩक्कु मेऩ्मेलॆऩ उच्छ्रायत्तैत्तन्तु, अदु तऩ् पेऱागक्कॊण्डु, अत्ताले विडविळ ङ्गानिऩ्ऱुळ्ळ अऴगैयुडैयवऩै।
+“ऒण्सुडर्क् कऱ्ऱै ऎऩ्ऱु – तम्मै वशीकरिक्कैक्कु अडियाऩ अऴगैच् चॊल्लुगिऱदु” ऎऩ्ऱुम् सॊल्लुवर्। (अयर्वु ऎऩ्ऱु तॊडङ्गि) भगवद् विषयत्तिल् विस्मरणम् इल्लाद अमरर्गळुडैय सत्तादिकळुक्कु हेतुवाय्, प्रधानमाय् वैत्तु, ऎऩक्कुत् तऩ्ऩै अनुभविप्पोम् ऎऩ्ऩुम् इसैवैप् पिऱप्पित्तवऩै।
+</details>
+
+<details><summary>पऩ्ऩीरायिरप्पडि (वादिकेसरि-जीयर्)</summary>
+
+** प** – अनन्तरम्, इप्पडि सरसऩाऩ इवऩै नाऩ् विडुगैक्कु विरगु उण्डो? ऎऩ्गिऱार्।
+
+ मयर्वु – अज्ञानम्, अऱ – अऱुम्बडि, ऎऩ्मऩत्ते – ऎऩ्नॆञ्जुक्कुळ्ळे, मऩ्ऩिऩाऩ्दऩ्ऩै – नित्यवासम्बण्णुमवऩाय्, (ऎऩक्कु), उयर्विऩैये – ज्ञानबक्त्यात्यबिवृत्तियै, तरुम् – तरुमवऩाय्, ऒण् सुडर्क्कऱ्ऱैयै – निरदिशयबोक्यमाम्बडि तेजोरासियाऩ वडिवैयुडैयऩाय्, अयर्वु इल् – मऱप्पु इल्लाद, अमरर्गळ् – नित्यसूरिगळुक्कु, आदिक्कॊऴुन्दै – सत्तादिहेतुबूदऩाऩ तलैवऩाय्, ऎऩ् इसैविऩै – (तऩ्ऩैक्किट्टुगैक्कु) ऎऩ् इसैवुम् ताऩिट्ट वऴक्काम्बडियाऩवऩै, ऎऩ्सॊल्लि – ऎत्तैच्चॊल्लि, याऩ् – (अवऩडियऱिन्द) नाऩ्, विडुवेऩ् – विडुवेऩ्? अज्ञानत्तैप्पोक्किऱ्ऱिल ऩॆऩ्ऱु विडवो? असन्निहितऩॆऩ्ऱु विडवो? उत्कर्षगरऩल्लऩॆऩ्ऱु विडवो? उज्ज्वलऩल्लऩॆऩ्ऱु विडवो? अविलक्षण पोक्यऩॆऩ्ऱु विडवो? अनुमति स्वादीनैयॆऩ्ऱु विडवो? ऎऩ्ऱु करुत्तु।
+</details>
+
+<details><summary>ईडु (३६०००-पडि)</summary>
+
+<details><summary>ईडु (मणिप्रवाळम्)</summary>
+
+**ईडु** – नालाम् पाट्टु। (“इन्निऩ्ऱ नीर्मै इऩि यामुऱामै” (तिरुविरुत्तम् – १) ऎऩ्ऱु – अडियिले नीर् अपेक्षित्तबडिये) उम्मुडैय अपेक्षिदम् तलैक्कट्टिऱ्ऱे! इऩि इव्विषयत्तै विट्टुप्पिडिक्कुमित्तऩैयऩ्ऱो? ऎऩ्ऩ; नाऩ् ऎऩ्ऩ हेतुवाले विडुवेऩ्? ऎऩ्गिऱार्।
+
+ (मयर्वऱ) अज्ञानमाऩदु वासऩैयोडे पोग। (ऎऩ् मऩत्ते मऩ्ऩिऩाऩ् तऩ्ऩै) “इऩ्ऩमुम् मयर्वु कुडिगॊळ्ळवॊण्णादु” ऎऩ्ऱु ऎऩ्ऩुडैय ह्रुदयत्तिले पुगुन्दु स्थावरप्रतिष्ठैयाक इरुन्दवऩै। सॆडिसीय्त्तुक् कुडियेऱ्ऱिऩ पडैवीडुगळै विडादेयिरुक्कुम् राजाक्कळैप् पोले। “पुऱम्बेयुम् ऒरु गन्तव्यभूमियुण्टु” ऎऩ्ऱु तोऱ्ऱ इरामै। इप्पडियिरुन्दु सॆय्गिऱदॆऩ्? ऎऩ्ऩिल्; (उयर्विऩैये तरुम्) ज्ञान विस्रम्भभक्तिकळैत् तारानिऩ्ऱाऩ् ऎऩ्ऩुदल्; यमादिकळ् तलैयिले अडियिडुम्बडियाऩ उत्कर्षत्तैत् तारानिऩ्ऱाऩ् ऎऩ्ऩुदल्। (तरुम्) तन्दु समैन्दाऩायिरुक्किऱिलऩ्; “कादल् कडल् पुरैय” (५-³–⁴) “कादल् कडलिऩ् मिगप् पॆरिदाल्” (७-³-६) “नीळ्विसुम्बुम् कऴियप्पॆरिदाल्” (७-³-८) “सूऴ्न्ददऩिऱ्पॆरिय” (१०-१०-१०)। (ऒण् सुडर्क् कऱ्ऱैयै) इत्ताल्, ऎऩक्कु उपकरित्ताऩायिरुक्कै यऩ्ऱिये, “ताऩ् उपकारम् कॊण्डाऩ्” ऎऩ्ऩुमिडम् वडिविल् पुगरिले तोऱ्ऱ इरानिऩ्ऱाऩ् ऎऩ्ऩुदल्; तम्मै वशीकरित्त अऴगैच् चॊल्लिऱ्ऱागवुमाम्; “तेजसाम् राशिमूर्जिदम्” ऎऩ्ऩुमाबोले। इप्पडि तऩ् पेऱाग उपकरित्तवऩ्, तऩ् उपकारम् कॊळ्वारिल्लादाऩॊरुवऩो? ऎऩ्ऩिल् – (अयर्विल् अमरर्गळ् आदिक्कॊऴुन्दै) ताऩ् उपकरियादवऩ्ऱु, तङ्गळ् सत्तै कॊण्डु आऱ्ऱमाट्टादारै ऒरु नाडाग उडैयवऩ्। भगवदनुभव विस्मृतिक्कु प्रागभावत्तैयुटैयराय्, अव्वनुभवत्तुक्कु विच्छेद शङ्गैयिऩ्ऱिक्के, ताङ्गळ् पलरायिरुक्किऱवर्गळुक्कु धारकादिकळॆल्लाम् ताऩेयायिरुक्किऱवऩै।
+
+ (ऎऩ्ऩिसैविऩै) नाऩ् “अल्लेऩ्” ऎऩ्ऱु अगलादबडि ऎऩ् इसैवु ताऩाय्प् पुगुन्दवऩै (ऎऩ्सॊल्लि याऩ् विडुवेऩो) “सिऱिदु मयर्वु किडन्ददु” ऎऩ्ऱु विडवो? “मयर्वैप्पोक्कि, ताऩ् कडक्कविरुन्दाऩ्” ऎऩ्ऱु विडवो? “ऎऩक्कु मेऩ्मेलॆऩ नऩ्मैगळैप् पण्णित्तन्दिलऩ्” ऎऩ्ऱु विडवो? “ताऩ् पण्णिऩ उपकारत्तुक्कु प्रत्युबगारम् कॊळ्ळविरुन्दाऩ्” ऎऩ्ऱु विडवो? वडिवऴगिल्लै ऎऩ्ऱु विडवो? “मेऩ्मै पोरादु” ऎऩ्ऱु विडवो? “इप्पेऱ्ऱुक्कु क्रुषिबण्णिऩेऩ् नाऩ्” ऎऩ्ऱु विडवो? ऎत्तैच् चॊल्लि नाऩ् विडुवदु? ऎऩ्गिऱार्।
+</details>
+
+<details><summary>ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+
+<details><summary>अवतारिका - ४</summary>
+
+'एतादृशम् अवद्यम् अथाहं प्राप्नुयाम्' इति प्रथमं त्वद्-अपेक्षा-प्रकारेण तवापेक्षितं निर्व्यूढम् । अथैष-विषयस् त्याज्य इत्य् उक्ते ऽहं केन हेतुना त्यक्ष्यामीत्य् आह ।
+
+</details>
+
+<details><summary>मूलम् - ४</summary>
+
+अज्ञान-निवृत्ति-मन्-मनसि प्रतिष्ठितम् उत्कृष्टम् एव ददतं विद्योतमान-तेजः-पुञ्जम् । विस्मरण-शून्यामरादि-पल्लवम्, मद्-अनुमतिं कम् उक्त्वाहं त्यक्ष्यामि ॥ ४ ॥
+
+</details>
+
+<details><summary>टीका - ४</summary>
+
+अज्ञान-निवृत्ति — अज्ञानस्य सवासनस्य निवृत्तये । मन्-मनसि प्रतिष्ठितम् — इतः परम् अप्य् अज्ञान-सम्बन्धो मा भूद् इति मम हृदये प्रविश्य, स्थावर-प्रतिष्ठया स्थितम्; वनम् उन्मूल्यारोपित-गेहं नगरं राजानो यथा न त्यजन्ति तथा 'अन्यापि गन्तव्य-भूमिर् अस्ती' इति यथा न ज्ञायते तथा स्थितम् । एवं स्थित्वा किं करोति ? इति चेत्, उत्कृष्टम् एव
+
+ददते — ज्ञान-विश्रम्भ-भक्तीर् ददतम् । पद-न्यास-प्रयोजकम् उत्कर्षम् एव ददद् इति वा । ददते — दत्त्वा सिद्धार्थो न जातः, 'अनुरागः समुद्र-तुल्यतया' (ति॰ वि॰ १) 'अनुरागः सागराद् अतिमहान्' (स॰ ५.३.४) 'महान्तम् आकाशं चातिक्रम्य महान् अभवत् (स॰ ७.३.८)' 'अभिव्याप्त-तद्-अधिकः (स॰ १०.१०.१०)' विद्योतमान-तेजः-पुञ्जम् — अनेन मम नोपकृतवान्, किन्तु स्वयम् उपकारं प्राप्तवान् इति यथा ज्ञायेत तथा विग्रह-प्रभाभिर् वर्धते इति सिद्धम् । यद्वा स्ववशीकरण-निदानं सौन्दर्यम् उच्यते । ( तं दृष्ट्वा ते तदा देवाः शङ्ख-चक्र-गदा-धरम् । अपूर्वरूपसंस्थानं ) 'तेजसां राशिम् ऊर्जितम् (वि॰ १.६.६७) ॥' एवं स्व-फलतयोपकारम् अकरोत् किं स्वोपकारस्य ग्राहकाभावात् ? अत आह —
+
+विस्मरण-शून्यामरादि-पल्लवम् — स्वयं नोपकरोति चेत्, येषाम् आत्म-धारणम् एव न सिद्धयेत् तादृशा एकस्मिन् देश-मात्रे तिष्ठन्तीति भावः । भगवद्-अनुभव-विस्मृतेः प्राग्-अभाववताम्, अशङ्कनीयानुभव-विच्छेदानां बहूनां स्वयम् एव धारकादि-भूतम् ।
+
+मद्-अनुमतिम् — यथा अहम् 'नाहं भवामीति नापगच्छेयं तथा अनुमति-रूपेण मयि प्रविष्टम् । कम् उक्त्वाहं त्यक्ष्यामि — कश्चिद् अज्ञानांशो वर्तत इति त्यक्ष्यामि ? अज्ञानं निवर्त्य स्वयं दूरे ऽतिष्ठद् इति त्यक्ष्यामि ? उपर्युपरि समीचीनानि न सम्पादयतीति त्यक्ष्यामि ? स्व-कृतोपकारस्य प्रत्य्-उपकारम् अपेक्षते इति त्यक्ष्यामि ? सौन्दर्यं नास्तीति त्यक्ष्यामि ? उत्कर्षो नालम् इति त्यक्ष्यामि ? फलस्याहं कृषिम् अकरवम् इति त्यक्ष्यामि ? अहं कम् उक्त्वा त्यक्ष्यामीत्य् आह ॥ ४ ॥
+
+[[P161]]
+
+</details>
+
+<details><summary>हिन्दी - ४</summary>
+
+भावार्थ — पूर्व में श्रीप्रभु की इच्छा का पालन किया, अब ऐसी स्थिति प्राप्त कर उन्हें कैसे छोड़ सकता हूं, यह, इस गाथा से वर्णन कर रहे हैं ।
+
++ अज्ञान को समूल नष्ट करने के लिये मेरे मन में विराजमान, ज्ञान, विश्वास और भक्ति को देने वाले, मनोहर तेजोमय, नित्यसूरियों के नायक, मेरी अनुमति से प्रवेश पाने वाले भगवान् को, मैं किस प्रकार छोड़ सकता हूं ॥ ४ ॥
+</details>
+</details>
+
+<details><summary>ईडु (Rangaswami en)</summary>
+
+**1.7:4. The Lord’s supremacy makes Nammāḻvār not to leave Him**
+
+**Transliteration**
+
+> “Mayarvuaṟa eṉmaṉattē maṉṉiṉāṉ taṉṉai  
+> uyarviṉai yētarum oṇcuṭark kaṟṟaiyai  
+> ayarvuil amararkaḷ ātik koḻuntai eṉ  
+> icaiviṉai eṉcolli yāṉviṭu vēṉō?”.
+
+**Verbal Translation**
+
+Mayarvu: the ignorance; aṟa: by [[droving|driving]] out; eṉ: my; maṉattē: in the heart/mind; maṉṉiṉāṉ taṉṉai: the one who entered fully; uyarviṉaiyē: the self light and glorious virtues; tarum: by giving; oṇcuṭark kaṟṟaiyai: His radiant; ayarvuil: does not have forgetfulness; amararkaḷ: the nityasūris; ātik koḻuntai: the chief of; eṉ icaiviṉai: my acceptance; eṉcolli: what reason can I say?; yāṉ: I; viṭuvēṉō?: can I give up?
+
+**Translation**
+
+> ‘Oh! What reason can I say to give up my adorable Lord now? He drove out ignorance and entered my heart fully. The chief of the nityasūris, who does not have forgetfulness, He gave me His radiant self light and glorious virtues’.
+
+[[P105]]
+
+**1.7:4.1. Introduction: Nammāḻvār stays calm and relax at the side of the Lord**
+
+Somebody asked Nammāḻvār, ‘in response of your request, in niṉṟa nīrmai iṉi yām uṟavāmai ‘grant that, we may never attain the lowly status’, the Lord has answered well. Then you yourself declared, māyap piṟavi mayarvuaṟut tēṉē ‘broken are cords of ignorance that bound me to rebirth’. ‘If so, why don’t you leave from the side of the Lord Śrīman Nārāyaṇa and stay calm and relax?’ To this, the Āḻvār replies, ‘for what reason have I to leave the Lord?’[^1_7_33].
+
+[^1_7_33]: The Commentator, by thinking of the Āḻvār’s words of this stanza, ‘Oh! What reason can I say to give up my adorable Lord now?’, beautifully gives his introduction of the commentary.
+
+**1.7:4.2. Commentary**
+
+**1.7:4.2.1. The Lord Śrīman Nārāyaṇa’s spiritual śarīra becomes radiant**
+
+‘He drove out ignorance’. The Lord eliminated the Āḻvār’s ignorance along with its vāsanā. ‘He drove out ignorance and entered my heart fully’. To eliminate the ignorance and to enter into the Āḻvār’s mind, the Lord occupied into his heart and stationed Himself over there as the immovable object like a tree. In other words, just like an emperor stationed in his kingdom and not leaving his country, the Lord, by thinking, ‘there is no other place to stay’ and stayed in the Āḻvār’s heart. ‘What the Lord is doing in the Āḻvār’s heart?’. To it, the Āḻvār congratulates as, ‘He gave me His radiant self light and glorious virtues’. The Lord bestows the jñāna, the visrambha (confidence), the bhakti etc[^1_7_34]. The statement shall be also commented in a different direction. The Lord gives the greatness even to walk upon the Yamadharmarāja[^1_7_35]. Here, it should be noted that, the Lord will not give once and kept quiet, but, he eternally gives the spiritual things to the Āḻvār and His devotees. ‘Does He provide bhakti etc., again and again?’. The Āḻvār answers, ‘yes’. To endorse this truth, the Āḻvār adds the following words. ‘Now my passion swells like the sea’[^1_7_36], ‘my love swells like the ocean!’[^1_7_37], ‘my Lord heaping blame over me, my love grows. If I to tell you how, it would exceed the earth and sky’[^1_7_38] and ‘expanding bigger than that, you have mingled into me!’[^1_7_39].
+
+[^1_7_34]: Based on the inner meaning of Tirumantram (aum namo nārāyaṇāya ‘aum Homage to Nārāyaṇa’), the jñāna means the śeṣatva jñāna. It is expressed in the praṇavam (aum). Visrambha refers to the [[upāyādhvasāyam|upāyādhyavasāyam]] ‘inclination’ or ‘tune of mind’ as explicated in the ‘namas’ (namo/namas). Bhakti implies [[prāpyatvarai|prāpyatvarā]] ‘the speedy attainment of [[prapya|prāpya]] as expressed in the nārāyaṇa [[sabda|śabda]]. This is the crux meaning [[P126]] given by the Etymologist of the Īṭu commentary of Tiruvāymoḻi. Aṭaiya [[Vaḷḷaintāṉ|Vaḷaintāṉ]] Arumpatavurai expands the meaning of the each words of Tirumantra as, “atāvatu – sakalaveda saṅgrahamāṉa tirumantrattil, [[praṇavasithdhamāṇa|praṇavasiddhamāṉa]] svarūpajñānamum, namassil siddhamāṉa upāyādhyavasāyamum, caturthyanta nārāyaṇa śabda siddhamāṉa prāpyatādhīnatvarāhetu bhaktyum”. (Bhagavadviṣayam, vol., IB, (1999), op.cit., p. 833. In the above part of this reference, the crux meaning of the statement of Īṭu maṇippravāla commentary [[isexpressed|is expressed]] as such.
+
+[^1_7_35]: The subject matter of the following line shall be remembered. Kāvaliṟ pulaṉai vaittu, kalitaṉṉaik kaṭakkap pāyntu, nāvaliṭṭu uḻitarukiṉṟōm namaṉtamar [[talaikaḻ|talaikaḷ]] mītē ‘by the impetus of learning your names, freed of the indriyas, overcoming the pall, we exult, stepping on the heads of Yama’s agent’ - Tirumālai 1.
+
+[^1_7_36]: “Kātal kaṭal puraiya” - TVM - 5.3:4.
+
+[^1_7_37]: “Kātal kaṭaliṉ mikap peritāl” - TVM - 7.3:6.
+
+[^1_7_38]: “Nīl vicumpum kaḻiyap peritāl” - TVM - 7.3:8.
+
+[^1_7_39]: “Cūḻntu ataṉil periya eṉ avā” - TVM 10.10:10.
+
+[[P106]]
+
+**1.7:4.2.2. The Lord gives the spiritual attributes again and again to Nammāḻvār**
+
+‘His radiant’. The Lord not only bestows the jñāna, etc., to the Āḻvār, but, He received the help also from him. In other words, by receiving the help from Nammāḻvār, His spiritual śarīra becomes radiant and stands glorified. It shall be commented in a different direction. The Āḻvār gloriously reveals the beauty of the Lord, which attracted Him like anything. Śrī Viṣṇu Purāṇa appropriately praises Him as, ‘the Lord shines just like the collection of radiant rays, which also possess the valour’[^1_7_40].
+
+[^1_7_40]:
+    > “Tam [[druṣṭvā|dṛṣṭvā]] te tadā devāś śaṅkhacakragadādharam/  
+    > apūrva rūpasamsthānam tejasām rāśimūrjitam//”  
+    > — *Śrī Viṣṇu Purāṇa* 1.9:68.
+
+**1.7:4.2.3. Nammāḻvār thinks all the ways about the glories of the Lord**
+
+‘The chief of the nityasūris, who does not have forgetfulness’. If asked Nammāḻvār, ‘the Lord helped the Āḻvār as His favour, does He not have anyone who shall enjoy Him?’ The Āḻvār answers as, ‘the Lord of the ever-wakeful celestials’ (TVM 1.1:1). the nityasūris are many in number and they enjoy the Lord without forgetfulness. Moreover, they enjoy Him for always and while enjoying Him, they do not have doubt for separation. They also cannot sustain themselves without the enjoyment of Him. In other words, the Lord is one, who sustains the nityasūris and they cannot forget Him even for a moment. All the more, if the Lord does not shower His grace, the nityasūris wouldn’t bear their ātmas, i.e., their ātmas wouldn’t have the existence without the grace of the Lord. ‘Oh! What reason can I ask to give up my adorable Lord now?’. It means that, the Lord Himself out of His saṅkalpa, entered into the heart of the Āḻvār and does not leave him from there[^1_7_41]. So, by thinking of the Lord’s gracious attitude, the Āḻvār astonishingly asseverates as such. In this context, the Āḻvār is not able to separate himself from the Lord and he thinks in all the ways about Him.
+
+[^1_7_41]: The explanation, ‘it means that, the Lord Himself out of His saṅkalpa, entered into the heart of the Āḻvār and does not leave him from there’ ascribes the fact that, the Lord stands as the antarātma to the Āḻvār and directs him. So, the Lord alone directs the Āḻvār for his every decision and action.
+
+**1.7:4.2.4. Nammāḻvār stationed himself by the side of Lord Śrīman Nārāyaṇa**
+
+Apart from the above stated thinking, the Āḻvār goes further and inquires by himself as follows: ‘since I have little [[pit|bit]] of ignorance, shall I leave the Lord?[^1_7_42]. Though the Lord eliminated my ignorance but, He stayed away from me for the reason shall I leave Him? Since the Lord is not continuously bestowing me, for the reason shall I leave Him? Since the [[P107]] Lord expects something from my side for His favour, for it, shall I leave Him? Since the Lord is possessing only the spiritual beauty, but, not the physical beauty, for it, shall I leave Him? Since the Lord’s supremacy is not what I expect, if so, is it true? certainly not. Then, for what reason, for it, shall I leave Him? Since out of my own effort only I attained Him, but it is not acceptable, then, for the reason, shall I leave Him?’. So, the Āḻvār, without having any other option, by all the ways thinking of the Lord Śrīman Nārāyaṇa’s glories, stationed himself by the side of Him.
+
+[^1_7_42]: According to the arrangement of the following phrases, ‘mayarvuaṟa’, ‘maṉṉiṉāṉ’ ‘uyarviṉaiyē tarum’, the Commentator, starting from, ‘since I have little [[pit|bit]] of ignorance, shall I leave the Lord?’ and up to, ‘since out of my own effort only I attained Him, but it is not acceptable, then, for the reason, shall I leave Him?’, expressed the Āḻvār’s mind. The phrase, ‘oṇcuṭark kaṟṟaiyai’ (see the translation of this verse (TVM 1.7:4)) refers to the following question, ‘since the Lord is having only spiritual beauty, but, not the physical beauty, for it, shall I leave Him?’.
+</details>
+</details>
+
+<details><summary>कुम्भकोणाण्डवऩ्</summary>
+
+४-मयर्वऱ ऎऩ् मऩत्ते मऩ्ऩिऩाऩ् तऩ्ऩै-नाऩ् मुऩ्बु ऎऩ् तोषत्तैप् पार्त्तु अवऩै विट्टेऩे। इऩि अवऩै ऒरुबडियालुम् विडमाट्टेऩ् ऎऩ् किऱार्। ''मयर्वऱ ऎऩ् मऩत्ते मऩ्ऩिऩाऩ् तऩ्ऩै'' अक्ञाऩमॆल्लाम् पोम्बडि ऎऩ् मऩत् तिले वन्दु पुगुन्दाऩ्। इऩि ऎऩक्कु अक्ञाऩम् पिऩ् नाडादबडि वन्दु पुगुन्दाऩ्। इऩि यॆङ्गुम् पोगादबडि स्तिर पिरदिष्टै याग विरुन्दाऩ्, उयर् विऩैये तरुम्'' ऎऩक्कु ञाऩ पक्तिगळैत् तरुम्, ''ऒण् सुडर्क् कऱ्ऱैयै" ऎऩ्ऩिडत्तिल् उबगारत्तै अडैन्दवऩ् पोल् तेजोरूबियाय् विळङ्गिऩाऩ्, तेजो रूबत्तैक् काट्टि। ऎऩ्ऩै वसीगरित्ताऩ्। 'अयर्विलमरर्गळ्'' पगवाऩै मऱक्कामल् ऎप् पोदुम् अऩुबवित्तुक् कॊण्डिरुक्किऱवर्गळ् ऒरु नाडागवुण्डु अवर्गळुडैय सत्तादिगळुक्कुक् कारणमाय् पिरदाऩऩायिरुप्पाऩ्। “ऎऩ् इसैविऩै” ऎऩ्ऩै अगल विडामल् इसैवुम् ताऩाय् वन्दाऩ्, ऎऩ् सॊल्लि विडुवेऩो? अवऩै ऎऩ्ऩ कारणत्तैच् चॊल्लि विडुवेऩ् अक्ञाऩम् पोगविल्लै ऎऩ्ऱु विडुवेऩो। तूरत्तिलिरुक् किऱाऩ् ऎऩ्ऱु विडुवेऩो? वेऱु ऒरुवरिडम् ईडुबट्टिरुक्किऱाऩ् ऎऩ्ऱु विडुवेऩो? ऎऩक्कु उबगरिक्कविल्लै ऎऩ्ऱु विडुवेऩो? मेऩ्मै पोरादु ऎऩ्ऱु विडुवेऩे? ऎऩ्ऩिडत्तिल् प्रत्युबगारत्तै ऎदिर् पार्क्किऱाऩ् ऎऩ्ऱु विडुवेऩो? ऎऩ्गिऱार्।
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः</summary>
+
+'परुगिप् परुगि' ऎऩ्ऱदु एदो सिल तरम् परुगुवदालॆऩ्ऱु निऩैक्कवेण्डा। इऩिप् परुगुदलै विडेऩ्। अवऩै अऩुबविक्क नाऩ् तगुदियऱ्ऱवऩॆऩ्ऱदुम् ऒरु मयर्वु। अदुवुम् पोयिऱ्ऱॆऩ्ऱु वळवेऴुलगिल् मूऩ्ऱाम् पाट्टिऩिऩ्ऱे तॆळियलायिऱ्ऱु। आगिलुम् अवऩ् विट्टॊऴिप्पदाले विडवो, अऩुबवित्ताय्विट्टदॆऩ्ऱु विडवो, आसै वेऱु विषयत्तिऱ् सॆऩ्ऱदाल् विडवो नेर्न्दाल् विडुवेऩॆऩ्ऱु निऩैक्क वेण्डा। ऒरुबडियुम् विडेऩ् ऎऩ्ऱु विरित्तुरैत्तरुळुगिऱार् -  
+४। मयर्वऱ ऎऩ्मऩत्ते मऩ्ऩिऩाऩ् तऩ्ऩै  
+उयर्विऩैये तरुम् ऒण्सुडर् कऱ्ऱैयै  
+अयर्विलमरर्गळा तिक्कॊऴुन्दै ऎऩ्  
+इसैविऩै ऎऩ् सॊल्लि याऩ् विडुवेऩो। (७०)  
+मयर्वु अऱ - ऎऩदु अज्ञाऩमॆल्लाम् पोम्बडि  
+ऎऩ् मऩत्तु ए - ऎऩ्ऩुडैय मऩदिलेये  
+मऩ्ऩिऩाऩ् तऩ्ऩै - निलैत्तिरुप्पवऩुम्,  
+उयर् विऩै ए - मेऩ्मेऱ् पदवियै  
+तरुम् ऒण् - अळिक्किऩ्ऱ अऴगिय  
+सुडर् कऱ्ऱैयै - तेजो रासियाऩवऩुम्,  
+अयर्वु इल् - मऱप्पऱ्ऱ  
+अमरागळ् - नित्य सूरिगळुक्कु  
+आदि कॊऴुन्दै - कारणमुम् मुक्कियमुम्  
+ऎऩ् इसै विऩै - ऎऩदु आसैयेया यिरुप्पवऩुमाऩ पिराऩै  
+ऎऩ् सॊल्लि - ऎन्द कुऱैयैक् कूऱि  
+याऩ् विडुवेऩो - नाऩ् विडुवदो; अह्दिल्लै।  
+परुगिप् परुगि मयर्वऱुत्तेऩॆऩ्ऱेऩ्। अदु ऎऩ् मुयऱ्सियालाऩदऩ्ऱु। अवऩ् अव्वाऱु ऎऩ् मऩत्तिल् मऩ्ऩिऩमैयाले। मऩत्तिल् मऩ्ऩादे अरुगिल् मऩ्ऩियिरुन्दाल् ऒरु समयम् अवऩै निऩैयादॊऴिय नेरुम्, अह्दिल्लै, मऩत्ते मऩ्ऩिऩाऩ्। अच्चम् मिगुम्बडि कंस मारीसादिगळुक्कुम्, त्वेषम् वळरुम्बडि सिसुबालादिगळुक्कुम् मऩत्तिले मऩ्ऩिऩ वण्णमिऩ्ऱि मयर्वऱ मऩ्ऩिऩाऩ्। इत्तगैय अदिगारिगळिलुम् सिलरुक्कु मुऩ् विऩैप्पयऩाग तुऩ्बम् विळैत्तु विलगुवदुण्डु। अदुवुमिऩ्ऱि उयर्विऩैबये तर सङ्गल्प्पम् मेऩ्मेल् सॆय्दुगॊण्डु अदै तऩक्कागवाक्कि अदऩाल् मिक्क पुगर्बॆऱ्ऱु अदऩैयुम् ऎऩदु अऩुबवत्तिऱ्कुक् कॊण्डु वरुगिऱाऩ्। (इप्पोदु सुडर् ऎऩ्ऱु तिरु मेऩिप् पुगरैयुम् कुणङ्गळैयुम् कूऱिऩदाम्।) इऩि नित्यसूगळिऩ् अऩुबवत्तिऱ्कुम् ऎऩदु अऩुबवत्तिऱ्कुम् वासियिल्लै यॆऩ्ऩुम्बडि सॆय्गिऩ्ऱवऩागिऱाऩ्। अवर्गळो अप्पोदैक्कप्पोदु आदिक्कॊऴुन्दाय् पुदिय वस्तुवागवे अऩुबविक्किऩ्ऱऩर्। इप्पडियिरुक्क अवऩ् नाऩ् विडुम्बडि सॆय्वदिल्लै। नाऩुम् वेऱॊऩ्ऱै विट्टु ऎऩ् मुऴुवासैयुम् अवऩे ऎऩ्ऩुम्बडि विरुम्बियुळ्ळेऩ्। आगैयाल् विडक् कारणमॊऩ्ऱुमिल्लै। वळवेऴुलगिल् मुऩ् सॊऩ्ऩवण्णम् सॊल्वदऱ्कु ऒऩ्ऱुमिल्लै आऩदाल् विडेऩॆऩ्ऱबडि।  
+उयर्विऩैये। उयर्वु-उच्च्रायम्; अदऩै। ‘एष एव साधु कर्म कारयति तं, यमेभ्यो लोकेभ्य उन्निनीषति' ऎऩ्ऱदे। इङ्गे 'कर्म' ऎऩ्ऱ सॊल्लुक्किणङ्ग उयर्विऩै = उयर्न्द विऩै, नल्विऩैयॆऩप् पॊरुळ् कॊण्डालुम् कॊळ्ग। तरुमवऩै ऎऩ्ऩामे तरुम् ऎऩ्ऱदाल् इदु सुडर् ऎऩ्ऱदोडु सेरुम्। सुडर् तेजस्सु, अदु 'मम तेजोऽंशसम्भवम्' ऎऩ्ऱ विडत्तिऱ्पोल् सङ्गऱ्पमाम्। इदऩाल्, 'ददामि बुद्धियोगं तम्', 'यमेवैष वृणुते' ऎऩ्ऩप्पट्ट पल सङ्गऱ्पङ्गळैच् चॊऩ्ऩबडि। इत्तदैय सङ्गल्प्प समुदायमुडैयवऩै यॆऩ्ऱदाम्। अऩ्ऱि, तेजस् ऎऩ्ऱु तिरुमेऩिप्पुगरैक् कॊण्डाल् उयर्वैत् तन्दु उगन्दु पॆऱ्ऱ मिक्क पुगरुडैयवऩॆऩ्ऱदाम्। आदिक्कॊऴुन्दै। आदियॆऩ्ऱदाले अवर्गळुडैय सत्तै इवऩुक्कु अदीऩमॆऩ्ऱदु कॊऴुन्दॆऩ्ऱु इवऩ् सत्तै अवर्गळुक्कु अदीऩ मॆऩ्गिऱदु। नवम् नवमाग अऩुबविक्कप् पडुगिऱाऩॆऩ्ऩलुमाम्। इसैविऩै। इच्चैयिल् वेऱॊऩ्ऱु विषयमिल्लै ऎऩ्बदऱ्काग इव्वाऱु कूऱिऩदु। 'ऎऩ् सॊल्लि याऩ् विडुवेऩ्' ऎऩ्ऱदे अमैयुम्। ओ ऎऩ्बदु तऩियागलाम्। अल्लदु विडुवेऩो ऎऩ्ऱु सेर्प्पदुमाम्, ऎऩ् ऎऩ्ऱ विऩाच्चॊल् उळ्ळ विडत्तिलुम् इत्तगैय प्रयोगम् इरुप्पदागक् कॊळ्ग। 'ऎदैच् चॊल्लिविडुवेऩो अदु इल्लै' ऎऩ्ऱु सॊऩ्ऩबडि। (सॊल्लु ऎऩप् पिरित्तु 'यव्वरिल् इय्याम्' ऎऩ्ऱ इलक्कणप्पडि 'सॊल्लियाऩ्' ऎऩवुळ तॆऩ्ऱाक्कि, ऎऩ् इसैविऩैयाऩ् विडुवेऩो? ऎऩ्ऩ सॊल्लु ऎऩ्ऱु ऎदिरिलुळ्ळवरुडऩ् पेसुवदुमाम्)। इसै ऎऩ्ऱ सगरमुम् यगरत्तिऱ्कु इणङ्गुमागैयाल् ऎदुगैयिऩ्बत्तिऱ्कुक् कुऱैयिल्लै। (४)
+</details>
 </details>

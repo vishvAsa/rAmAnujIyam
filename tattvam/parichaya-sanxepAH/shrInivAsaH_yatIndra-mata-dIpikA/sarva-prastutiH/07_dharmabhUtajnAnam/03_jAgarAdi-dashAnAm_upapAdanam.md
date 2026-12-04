@@ -15,6 +15,8 @@ title = "०३ जागरादि-दशानाम् उपपादन�
 पुंस्त्वादिवच् च - पुंस्त्वादिकम् बाल्ये तिरोहितं यौवने आविर्भवति ।+++(5)+++
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>अण्णङ्गराचार्यः</summary>
 
 **'ननु'** इति । 'जानात्येवायं पुरुषः' 'न हि विज्ञातुर्विज्ञातेर्विपरिलोपो विद्यते' 
@@ -24,7 +26,6 @@ title = "०३ जागरादि-दशानाम् उपपादन�
 इत्यादिशास्त्रवचनतो ज्ञानस्यात्मधर्मस्य नित्यत्वस्वीकारे स्वापादिव्यवस्था न स्यात् । ज्ञानाभावस्यैव स्वापत्वात्,ज्ञाननित्यत्वे स्वापस्यैवासिद्धिप्रसङ्गादिति शङ्कितुराशयः ।   
 प्रसक्तामाशङ्कां परिहरति **'ने'**ति । उद्बुद्धतमोगुणेन ज्ञानस्य तिरोहितत्वान्निरुद्धप्रसरणशक्तिकत्वादतिसङ्कुचितत्वेन स्वापे न विषयप्रकाशकत्वमस्ति । विषयज्ञानाभाव एव स्वापः । विषयप्रकाशनसमय एव धर्मभूतं ज्ञानमवभासते । नान्यथा । अतः स्वापोपत्तिः । तमोगुणप्रयुक्ताभिभवाभावे च प्रसरणशक्तेरनिरोधादिन्द्रियद्वारा प्रसृत्य विषयप्रकाशनज्ञानेन सम्भवति जागरादौ । अतः स्वापजागरव्यवस्थोपपद्यत इत्यर्थः । 'पुंस्त्वादिवत्त्वस्य सतोऽभिव्यक्तियोगात्' इति ब्रह्ममीमांसासूत्रेऽयमर्थ उक्तः । 
 </details>
-
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
@@ -58,15 +59,26 @@ title = "०३ जागरादि-दशानाम् उपपादन�
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+7. Objection: If, on the authority of scripture, knowledge is accepted as eternal, how can the distinctions between waking, deep sleep, and other states be established? Answer: There is no difficulty. Just as fire, though capable of burning, does not burn even when near a combustible object when a restraining gem or similar impediment is present, so the states beginning with dream are established through the presence or absence of a particular *tamas* that obscures cognition. The situation is comparable to masculinity and similar powers: masculinity remains concealed in childhood and becomes manifest in youth.
+</details>
 
 <details><summary>मूलम्</summary>
 
 ७. ननु आगमबलात् ज्ञानस्य नित्यत्वाङ्गीकारे कथं जागरसुषुप्त्यादिभेद-सिद्धिः? इति चेत्, न । यथा दाहकस्य वह्नेर्दाह्यसन्निधौ मण्यादिप्रतिबन्धका-द्दाहाभावः तद्वत् ज्ञानस्य तिरोधायकतमोविशेषसन्निधानासन्निधानाभ्यां स्वापादिसिद्धिः । पुंस्त्वादिवच्च । पुंस्त्वादिकम् बाल्येतिरोहितं यौवने आविर्भवति ।
 </details>
 
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+7. It may be objected that if knowledge is eternal on scriptural authority, distinctions such as waking and deep sleep could not occur. There is no such difficulty. Fire has the capacity to burn, but even when a combustible object is nearby, burning does not occur if a restraining gem or some comparable inhibitor is present. In the same way, the presence or absence of a particular form of *tamas* that obscures knowledge accounts for dream, deep sleep, and the other states. It is also like masculinity and similar capacities, which remain concealed in childhood and become manifest in youth.
+</details>
+
 <details><summary>वासुदेवः</summary>
 
 अन्ये तु धारावाहिक-विज्ञानं स्नेह-दशादि-समवाय-संतन्यमान-दीपवत् संतति-रूपम् इति आहुः । **स्वापादीति** । यत् तु षडर्थ-संक्षेपे श्रीराम-मिश्रैर् उक्तम् - स्वतः सिद्धिर् इयं संवित् सुषुप्ताव् अपि स्फुरत्य् एव । स्वाश्रयायैव हि सा भाति । अव्यवहार-नियमस् तु करणोपरति-नियमाद् इति । विवरणे ऽप्य् एवम् एवोक्तम् । तत् सर्वं प्रौढिवाद इति ज्ञेयम् । अन्यथा 'पुंस्त्वा-दिवत्त्वस्य सतो ऽभिव्यक्तियोगात्' (ब्र. सू. २।३।३१) इति सूत्रेण तद्भाष्येण च विरोधात् । तद्-ध्वनयन्न् आह - **पुंस्त्वादीति** । किंच यथा सर्व-विषय-प्रकाशन-शीलायाः संविदः समस्त-बाह्य-विषयवैमुख्यं, तथा ऽन्तर-विषयवैमुख्यम् अपि स्याद् एवेति बोध्यम् । 
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -77,11 +89,12 @@ title = "०३ जागरादि-दशानाम् उपपादन�
 इति लक्षण-लक्षितत्वात् ज्ञानं गुणः ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>अण्णङ्गराचार्यः</summary>
 
 यदाश्रितस्वभावः -- नियमेन पराधीनस्थितिकः **'विशेषणादिव'**दिति । यथा दण्डकुण्डलादिविशेषणं विशेष्यपुरुषादिकं प्रति गुण इत्युच्यते । यथा वा दध्यादिहोमं प्रति गुण उच्यते, तथेत्यर्थः ।  
 </details>
-
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
@@ -94,10 +107,21 @@ title = "०३ जागरादि-दशानाम् उपपादन�
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+8. Knowledge is a quality, because it satisfies the definition: “That which has the nature of depending upon another entity is its quality,” just as a distinguishing attribute and similar properties depend upon their substratum.
+</details>
 
 <details><summary>मूलम्</summary>
 
 ८. “यो यदाश्रितस्वभावः स तस्य गुणः, विशेषणादिवत्” इति लक्षणलक्षितत्वात् ज्ञानं गुणः ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+8. Whatever by its nature resides in another entity is a quality of that entity, as in the case of qualifying attributes. Since knowledge falls under this definition, knowledge is a quality.
+</details>
+
 </details>
 
 

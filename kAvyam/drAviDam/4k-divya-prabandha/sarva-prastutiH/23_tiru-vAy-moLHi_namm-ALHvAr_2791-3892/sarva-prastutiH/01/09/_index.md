@@ -2,3 +2,91 @@
 title = "+०९ इवैयु मवैयुमुवैयुम्"
 +++
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>द्रमिडोपनिषत्-सङ्गतिः (वादिकेसरिः)</summary>
+
+आत्मार्जवानुभव-कौतुकिनो ऽस्य शौरिर्  
+आत्मोपभोग-रुचिम् अभ्यधिकाम् **दधानः** ।  
+देव्य्-आदिवद् **रसयिता**, क्रमतो ऽखिलाङ्गान्य्  
+**आशिश्रयत्** तद् **अवदत्** नवमे शठारिः ॥ १–९ ॥
+</details>
+
+<details><summary>आऱायिरप्पडि - प्रवेशम्</summary>
+
+[आर्जवगुणानुसन्धानम् पण्णिऩ तम्मिडत्तिल् ईश्वरऩ् सात्मिक्क सात्मिक्क सर्वावयवसंश्लेषम् पण्णिऩ अनुभवरसत्तै अरुळिच्चॆय्गिऱार् १।]
+</details>
+
+<details><summary>पऩ्ऩीरायिरप्पडि - प्रवेशम्</summary>
+
+** प** – ऒऩ्बदान्दिरुवाय्मॊऴियिल्, इप्पडि आर्जवगुणत्तैयुडैय सर्वेश्वरऩ्, “पॊय्गलवादॆऩ्मॆय्गलन्दाऩ्” (१।८।५) ऎऩ्ऱुम्, “ऎऩ्ऩॆण्दाऩाऩाऩ्” (१।८।७) ऎऩ्ऱुम्, कीऴ् इवर् सॊऩ्ऩ क्रमत्तिले तऩ्ऩुडैय कुणविक्रहमहिषीबरिजनविबूदि सेष्टिदङ्गळोडे कूड इवरोडे परिपूर्णमाग संश्लेषित्तु अनुबविप्पिक्कप् पारित्तु, ‘इवर् वॆळ्ळक्केडाय् उडैगुलैयप्पडिऱ् सॆय्वदॆऩ्?’ ऎऩ्ऱु पार्त्तु, सात्मिक्क सात्मिक्क पुजिप्पिप्पाऩाग, इवर्बरिसरत्तिले वर्त्तिप्पदु, इवरुक्कु अन्दिगस्त्तऩावदु, कूड निऱ्पदु, इवर् शरीरत्तिल् ऒरु पक्कत्तिलेयावदु, ह्रुदयप्रदेशत्तिलेयावदु, तोळ्गळिले सेर्वदु, नाविले निऱ्पदु, कण्णुक्कुळ्ळेयावदु, नॆऱ्ऱियिलेयावदु, उच्चियिलेयावदागक् कॊण्डु, क्रमत्तिले पोगम् तलैमण्डैयिडुम्बडि सात्मिक्क सात्मिक्क संश्लेषित्तबडियै अरुळिच्चॆय्गिऱार्।
+</details>
+
+<details><summary>ईडु (३६०००-पडि) - प्रवेशम्</summary>
+
+<details><summary>ईडु (मणिप्रवाळम्) - प्रवेशम्</summary>
+
+**ईडु** – कीऴिल् तिरुवाय्मॊऴियिले अवऩुडैय आर्जवगुणानुसन्धानम् पण्णिऩार्; इप्पडि अनुसन्धित्तार् विषयत्तिल् सर्वेश्वरऩ् इरुक्कुम्बडियै अरुळिच्चॆय्गिऱार् इदिल्। सर्वे­श्वरऩाय्, श्रियःपदियाय्, परमरसिगऩायिरुक्किऱवऩ्, आऴ्वार्भक्तियिले तुवक्कुण्डु इवरोडे एकरसऩायिरुन्दाऩ्; आऴ्वारागिऱार् – कीऴिल् आर्जवगुणानुसन्धानत्ताले अवऩ्बक्कलिले पॆरियविडायैयुडैयराऩार्; “इदु नमक्कु नल्ल वाय्प्पा यिरुन्ददु” ऎऩ्ऱु पार्त्तु, अर्जुऩऩ् विभूतिश्रवणत्ताले “विभूतिमाऩाऩवऩैक् काणवेणुम्” ऎऩ्ऱु अपेक्षिक्क, अदुक्कु उऱुब्भाग “दिव्यम् ददामि ते सक्षुः” ऎऩ्गिऱबडिये दिव्यचक्षुस्सैक् कॊडुत्तु वैश्वरूप्यत्तैक् काट्टिऩाऱ्पोले, इवर्क्कुम् तऩ्ऩै अनुभविक्कैक्कीटाऩ विडायैप् पिऱप्पित्तुत् तऩ्ऩै अनुभविप्पिक्किऱाऩ्, नित्यविभूतियिलुळ्ळारोटु परिमाऱुमाबोले परिमाऱक् कोलि; अदावदु – पिराट्टिमारोडु परिमाऱुवदु महिषिगळाऩ मुऱैयाले; तिरुवडियोडु परिमाऱुवदु वाहनमाऩ मुऱैयाले; तिरुवनन्दाऴ्वाऩोडु परिमाऱुवदु पडुक्कैयाऩ मुऱैयाले; इप्पडि अवर्गळोडु ओरो मुऱैयाले परिमाऱुम् परिमाऱ्ऱमॆल्लाम् इवरॊरुवरोडु परिमाऱुगिऱाऩाय्, अदुदऩ्ऩै, कुळप्पडियिले कडलै मडुत्ताऱ्पोलेयऩ्ऱिक्के, पॊऱुक्कप् पॊऱुक्कप् परिमाऱ, इवरुम् अवऩै सर्वेन्द्रियत्तालुम् सर्वगात्रत्तालुम् यथामनोरथम् अनुभवित्तु, अव्वनुभवजनितप्रीतियाले अवऩैप् पेसि अनुभविक्किऱार्।
+</details>
+
+<details><summary>ईडु (संस्कृत-हिन्दी-अनुवादः) - प्रवेशम्</summary>
+
+<details><summary>दशकावतारिका - ९</summary>
+
+पूर्व-दशके तद्-आर्जव-गुणानुसन्धानम् अकरोत्; एवम् अनुसन्दधतां विषये सर्वेश्वरस्य स्वभावम् आहात्र । सर्वेश्वरः श्रियः पतिः, परम-रसिकः सूरि-भक्ति[^9_0_1] सम्बद्धो ऽनेनैकरसो ऽतिष्ठत्[^9_0_2] ; सूरिः पूर्वम् आर्जव-गुणानुसन्धानेन तद्-विषये महाभिनिवेशवान् अभूत्; "अयम् अस्माकम् उचितो लाभः" इति विचार्य यथा ऽर्जुने विभूति-श्रवणेन "विभूतिमन्तं त्वां दर्शय" इत्य् अपेक्षमाणे, तद्-अर्थम् (न तु मां शक्यसे द्रष्टुम् अनेनैव स्व-चक्षुषा) "दिव्यं ददामि ते चक्षुः" (पश्य मे योगम् ऐश्वरम् (गी॰ ११.८)) इत्य् उक्त-प्रकारेण दिव्यं चक्षुर् दत्त्वा विश्व-रूपं प्रादर्शयत्, तथा ऽस्यापि स्वानुभवार्थम् अभिनिवेशम् उत्पाद्य स्वम् अनुभावयति । नित्य-विभूति-स्थैः सह विनियोगवद् विनियोजयितुं विचार्य स च महिषीभिर् महिषी-स्वरूपानुरूपः, गरुत्मता वाहन-स्वरूपानुरूपः, अनन्तेन शयनीय-स्वरूपानुरूपः, एवं तैर् एकैक-रूपेण क्रियमाणान् विनियोगान् सर्वाननेनैकेन कुर्वाणः, तदापि गोष्पते समुद्र-पूरणमिवाकुर्वन् मन्दं मन्दं विनियोगमकरोत् । अयमपि तं सर्वैरिन्द्रियैः सर्व-गात्रैर् यथामनोरथमनुभूय तदनुभव-जनित-प्रीत्या तमभिलप्यानुभवति । 
+
+[^9_0_1]: भक्तौ सक्त: 
+[^9_0_2]: ऐकरस्यम् नाम सम-दुःख-भागित्वम् ।
+
+[[P182]]
+</details>
+
+<details><summary>दशकावतारिका हिन्दी - ९</summary>
+
+श्रीशठकोप सूरि ने पूर्व दशक में भगवान् के आर्जव गुण का अनुसन्धान किया । इस प्रकार अनुसन्धान करने वाले भक्तों के प्रति भगवान् का भाव, कैसा रहता है; यह इस दशक से वर्णन कर रहे हैं । जिस प्रकार अर्जुन द्वारा, भगवद् विभूति का श्रवण कर 'अब मैं विभूतिमान् आपका दर्शन करना चाहता हूँ' ऐसी प्रार्थना करने पर, भगवान् ने उन्हें दिव्य चक्षु प्रदान कर श्रीविश्वरूप का दर्शन कराया; उसी प्रकार वे श्रीसूरि के लिये भी प्रथम उत्कट अनुराग उत्पन्न कर, पश्चात् अपना अनुभव कराते हैं । शिशु को आहार देने की इच्छा वाली मां, जिस प्रकार आरम्भ में उसे थोड़ा-थोड़ा आहार देकर पाचन शक्ति के अनुसार क्रमशः बढ़ाते हुए अन्त में पूर्ण आहार देती हैं; उसी प्रकार भगवान् भी अनन्त गरुड़ादि नित्यमुक्तों को दिया जाने वाला अनुभव, श्रीसूरि के लिये एक साथ देने की इच्छा रखते हुए भी उनके पचाने की शक्ति को देखते हुए क्रमशः प्रदान करते हैं । श्रीप्रभु, सर्वप्रथम आल्वार के सामने प्रगट हुए, समीप आये, पास बैठ गये, गोद पर चढ़ गये, तथा ऊपर-२ चढ़ते हुए क्रमशः वक्ष, कन्धा, जिह्वा, नेत्र, ललाट को पार करते हुए अन्त में सिर पर विराजमान हो गये । श्रीसूरि भी समस्त इन्द्रिय तथा शरीर के प्रत्येक अवयवों से श्रीप्रभु का परिपूर्ण अनुभव कर, तज्जन्य प्रीति से उसका गान करते हैं ।
+</details>
+</details>
+
+<details><summary>ईडु (Rangaswami en) - प्रवेशम्</summary>
+
+[[P154]]
+
+**Śrī Lakṣmī, the Goddess of Fortune**  
+**Homage to Śrī Rāmānuja, who is endowed with the grace of the Goddess Śrī Lakṣmī**  
+**Long Live, the Flowery Feet of Māṟaṉ**
+
+**NINTH DECADE (1.9)**
+
+**INTRODUCTION**
+
+**The Lord Śrīman Nārāyaṇa fulfilled Nammāḻvār’s desires**
+
+Nammāḻvār, in the previous decade fully contemplated upon the Sarveśvara’s ārjavaguṇa. He, in this decade delineates the Lord’s sincere engagement with the devotees, who contemplate upon His auspicious qualities. The Sarveśvaraṉ, as the husband of Śrī Mahālakṣmī and as being spiritually tasteful to His devotees became fascinated towards Nammāḻvār’s absolute devotion and transformed Himself as an inseparable divine entity with the Āḻvār[^1_9_1]. As in response, the Āḻvār too, out of the Lord’s ārjavaguṇa, became very much attached towards Him. By gratefully sensing the Āḻvār’s in depth devotional attitude, the Lord Śrīman Nārāyaṇa too, by thinking, ‘it is a lovable opportunity’, graciously fulfilled Nammāḻvār’s ambition of getting unbreakable eternal union with Him.
+
+[^1_9_1]: The Commentator, by thinking of the first stanza of this decade comments about the Lord Śrīman Nārāyaṇa as, ‘Sarveśvaraṉ, as the husband of Śrī Mahālakṣmī and as [[bing|being]] tasteful to His [[devotes|devotees]]’. In this context, the following phrases shall be remembered. Taṉimutal emmāṉ ‘the Lord is first cause of all things’, eṉamutam cuvaiyaṉ ‘my ambrosia, the taste of sweetness’ and tiruviṉ maṇāḷaṉ ‘the Lord is the spouse of Śrī Lakṣmī’ (TVM 1.9:1).
+
+**The Lord Śrīman Nārāyaṇa shares His spiritual enjoyment with Nammāḻvār**
+
+This spiritual situation noted above shall be compared with Arjuna’s status as elucidated in the Bhagavad Gītā. Arjuna asked the Lord Kṛṣṇa to reveal His full glories[^1_9_2]. The Lord Kṛṣṇa also, as specified, ‘but, you cannot see my cosmic form with these physical eyes of yours. Therefore, I grant you divine vision. Behold my majestic opulence!’[^1_9_3], by granting the divine [[P155]] eye to him and blissfully revealed His viśvarūpa ‘universal form’ to Arjuna. As such to Arjuna, the Lord Śrīman Nārāyaṇa provides great desire[^1_9_4] to the Āḻvār to enjoy His spiritual qualities. Eventually, the Lord shares His sacred experiences with the Āḻvār, as such He shares the same with the nityasūris at the paramapada.
+
+[^1_9_2]: The Commentator, by using the apt word, ‘vibhūtiśravaṇam’ and ‘vibhūtimāṉ’ analyzed the context very well. The Vibhūtiśravaṇam requesting to show the nature of wealth of the world. Vibhūtimāṉ - the universal form of the God.
+
+[^1_9_3]:
+    > “Na tu mām śakṣyase draṣṭum anenaiva [[svacakṣuṣa|svacakṣuṣā]]/  
+    > divyam dadāmi te cakṣuḥ paśya me yogamaiśvaram//”  
+    > — *[[Bhagavd|Bhagavad]] Gītā* 11:8.
+
+[^1_9_4]: The Commentator, by using the proper Tamiḻ word, viṭāyaip piṟappittu ‘by creating the thirstiness’ explained the context very well. Viṭāyaip piṟappittu bhaktirūpapanna jñāna ‘divine knowledge in the form of devotion’.
+
+**Nammāḻvār chants the glories of the Lord Śrīman Nārāyaṇa**
+
+In the above said context, the Lord’s treatment with others shall be pointed out and thus the way His engagement with the Āḻvār shall be compared. He treats His consorts and engages with them as His wives, He treats Tiruvaṭi, i.e., Garuḍāḻvār as His vehicle and He treats Tiruvanantāḻvāṉ, i.e., Ādiśeṣaṉ as His bed. As such, the Lord gloriously engages with the Āḻvār as the totality of His engagements with the above cited divine personalities[^1_9_5]. That too, as holding the whole ocean into the hoof marks, the Lord instead of engaging with him at once, He used to do it again and again[^1_9_6]. As in response, the Āḻvār also wholeheartedly enjoyed the spiritual aspects of the Lord through his all the indriyas and parts of the śarīra in all the possible manners and through the divine experiences, he gets the full spiritual satisfaction[^1_9_7]. Apart from this, the Āḻvār, not only enjoys the aesthetic experiences, but, consequently joyfully sings the supreme glories of the Lord out of his sanctified wisdom.
+
+[^1_9_5]: In this context, the commentary part of the phrase, oru katiyiṉ cuvai tantiṭṭu ‘giving me one particular aspect of the bliss of union’ (TVM 1.9:3) shall be looked into it.
+
+[^1_9_6]: In this place, since the Āḻvār says as, ‘He has entered into my vicinity’(TVM 1.9:1), ‘He is nearly now before me’ (TVM 1.9:2), etc., the Commentator comments as, ‘the Lord instead of engaging with him at once, He used to do it again and again’.
+
+[^1_9_7]: The Commentator, by thinking of the Āḻvār’s words, eṉ neñciṉ [[ūḷāṉē|uḷḷāṉē]] ‘My Lord has now raised to my heart’ (TVM 1.9:5), eṉ kaṇṇiṉ uḷāṉē ‘the Lord is in my eyes’ (1.9:8), etc., commented as, ‘all the indriyas’. He, by minding eṉ okkalaiyāṉē ‘He has raised to my lap now’ (1.9:4), eṉ neṟṟiyuḷāṉē ‘He (the Lord) is in my forehead’ (TVM 1.9:9), etc., comments as, ‘all the indriyas and parts of the śarīra’.
+</details>
+</details>
+</details>

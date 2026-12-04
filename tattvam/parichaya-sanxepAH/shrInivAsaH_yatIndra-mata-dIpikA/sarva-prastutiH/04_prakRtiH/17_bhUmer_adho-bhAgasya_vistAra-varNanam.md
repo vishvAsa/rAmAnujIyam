@@ -17,6 +17,8 @@ title = "१७ भूमेर् अधो-भागस्य विस्त�
 अनन्तरम् अण्ड-कटाहः ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>अण्णङ्गराचार्यः</summary>
 
 **'अण्डकटाह'** इति । इदमेव पृथिव्यावरणम् । साण्डकटाह ब्रह्माण्डप्रमाणाद्दशगुणप्रमाणं जलावरणम्, ततो दशगुणं तेजः आवरणम् । एवं पूर्वावरणादुत्तरावरणस्य दशगुणत्वं बोध्यम् । पृथिवीजलतेजोवाय्वाकाशाहङ्कारमहदावरणानि सप्तावरणानि बोध्यानि । महदावरणं चानन्तप्रमाणेनाव्यक्तेनावृतम् । अव्यक्तेनावृतमिति वचनात् ।  
@@ -27,10 +29,21 @@ title = "१७ भूमेर् अधो-भागस्य विस्त�
 अनुवाद - उपर्युक्त प्रकार से वर्णित पृथिवी के नीचे सात लोक हैं - अतल, वितल, नितल, तलातल, महातल, सुतल एवं पाताल । उसके नीचे नरक लोक है । [[९८]] वहाँ पर पापी जीव अपने किये हुए पापों के फलस्वरूप से दुःखों का अनुभव करते हैं । उन नरकों का नाम रौरव आदि है । नरकों के मुख्य रूप से इक्कीस भेद हैं । उन नरकों के नीचे अन्धकार है, इसके बाद गर्तोदक है । इसके पश्चात् अण्डकटाह है । 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+69. Plakṣadvīpa and the succeeding islands each consist of seven regions. This whole area consisting of the seven islands is surrounded by a golden land twice its extent. That golden land is surrounded by the Lokāloka mountain; the mountain is surrounded by dense darkness; that darkness by the waters surrounding the cosmic egg; and those waters by the shell of the cosmic egg.
+</details>
 
 <details><summary>मूलम्</summary>
 
 ६९. एवम् भूमेरधः अतलवितलसुतलरसातलतलातलमहातलपातालभेदात् सप्तलोकाः । अधो नरकाः । ते च पापकर्मणाम् पापानुभवभूमयः । रौरवाद्या मुख्यतया एकविंश- तिप्रभेदाः । ततस्तमः । ततो गर्भोदकम् । अनन्तरमण्डकटाहः (ततोऽण्डकटाहः)।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+69. The islands beginning with Plakṣa each contain seven *varṣas*. This entire terrestrial arrangement consisting of the seven islands is surrounded by a golden land twice as extensive. The golden land is surrounded by Lokāloka; Lokāloka is surrounded by dense darkness; that darkness by the cosmic surrounding water; and the surrounding water by the shell of the cosmic egg.
+</details>
+
 </details>
 
 

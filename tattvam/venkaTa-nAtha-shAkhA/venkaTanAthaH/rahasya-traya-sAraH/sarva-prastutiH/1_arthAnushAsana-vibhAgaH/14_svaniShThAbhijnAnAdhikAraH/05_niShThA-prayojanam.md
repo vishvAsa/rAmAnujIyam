@@ -102,6 +102,7 @@ Como **se indica** en el Śloka
 
 <details><summary>भारद्वाज-श्रीनिवासः - सार-प्रकाशिका</summary>
 
+इप्पडि अव्वो...  
 (सा।प्र) अडैयाळङ्गळाले इत्यादिना ।
 </details>
 

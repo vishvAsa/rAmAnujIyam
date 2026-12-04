@@ -20,6 +20,8 @@ title = "०२ सम्पूर्णस्य वेदस्य प्र�
 न +अप्रामाण्य-शङ्कावकाशः ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>अण्णङ्गराचार्यः</summary>
 
 प्रभाकरैः कार्येऽर्थ एव वेदानां तात्पर्यात् तत्रैवाथ पदानां शक्तिग्रहाच्च सिद्धे ब्रह्मणि न प्रामाण्यमित्युच्यते । तन्मतमनुवदति **ननु** इति । व्युत्पत्त्यसम्भवात् - सिद्धेऽर्थे ब्रह्मणि पदशक्तिग्रहासम्भवात् । व्यवहाराद्धिपदानां शक्तिः (आनुभाविको शक्तिः) गृह्यते । स च शक्तिग्रहः कार्यान्वित एवार्थे । यथा गामानयेति उत्तमवृद्धोक्तं वचनं श्रुत्वा मध्यमवृद्धेन गौरानीयते । व्यवहारमेनं दृष्टवतो व्युत्पित्सोर्बालस्य कार्यान्विते गवि शक्तिग्रहो भवति । अतः कार्यानन्विते सिद्धे ब्रह्मणि न व्युत्पत्तिः, सम्भवति, इति भावः । सिद्धपरवाक्यानां प्रामाण्यं कथमित्यन्वयः । सिद्धपरत्वमत्र सिद्धार्थपरत्वेन पराभिमतत्वं बोध्यम् ।  
@@ -30,7 +32,6 @@ title = "०२ सम्पूर्णस्य वेदस्य प्र�
 **दर्शनादि**ति । सिद्धेऽप्यर्थे पदानां शक्तिग्रहः सम्भवत्येवेति शेषः ।  
 **वेदेऽपी**ति । वैदिकानां स्वर्गब्रह्मादिशब्दानामपि 'यन्न दुःखेन सम्भिन्नम्' 'ब्रह्म परिवृढं सर्वत' "बृहत्त्वाद्बृंहणत्वाच्च ब्रह्मेति परिपठ्यते' इत्याद्यर्थवादनिरुक्तिनिर्वचनादिभिस्तत्तदर्थे शक्तिग्रहः सम्भवत्येवेति वेदान्तानां ब्रह्मणि प्रामाण्यमनपायमिति भावः । 
 </details>
-
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
@@ -53,10 +54,19 @@ title = "०२ सम्पूर्णस्य वेदस्य प्र�
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+3. Objection: The Mīmāṃsakas accept the validity of Vedic sentences only insofar as they are oriented toward an action. Moreover, a sentence concerning Brahman, which is an already established entity, cannot itself bring Brahman into existence. How, then, can such a sentence be valid? Reply: this does not follow. Sentences concerning the already existent Brahman are accepted as connected with injunctions to meditation or worship. Even in ordinary life a sentence concerning an already existent thing, such as “your father is well,” is seen to inform. Likewise, children are taught in the world by their parents and others, who point with a finger to mother, father, maternal uncle, the moon, and so forth and repeatedly utter the corresponding words. In time the child acquires cognition of the objects denoted by those words. Therefore words can inform us about already established objects as well, and there is no room to suspect that such Vedic sentences lack validity.
+</details>
 
 <details><summary>मूलम्</summary>
 
 ३. ननु वेदवाक्यानाम् मीमांसकैः कार्यपरतयैव प्रामाण्यस्वीकारात् सिद्धब्रह्म-परवाक्यानां व्युत्पत्त्यसम्भवाच्च कथम् प्रमाण्यम्? इति चेत्, न। सिद्धब्रह्मपरवाक्या- नामपि उपासनान्वयस्वीकारात् । “पिता ते सुखमास्ते” इति लौकिकसिद्धपरवाक्य-स्यापि बोधकत्वदर्शनात् बालानां लोके मातापितृप्रभृतिभिःअम्बातातमातुलचन्द्रादीन् अङ्गुल्या निर्दिश्य तदभिधायकशब्दान् प्रयुञ्जानैः क्रमेण भूयः शिक्षितानां तत्तदर्थ-बुद्ध्युत्पत्तिदर्शनात् वेदेऽपि परिनिष्पन्नेऽप्यर्थे शब्दस्य बोधकत्वं सम्भवतीति न अप्रामाण्यशङ्कावकाशः ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+3. One may object that the Mīmāṃsakas recognize a Vedic statement as authoritative only when it directs an action, and that a sentence concerning Brahman, an already existent reality, cannot produce that Brahman. How then can statements concerning Brahman be authoritative? This objection does not stand. Statements revealing the already existent Brahman are connected with the injunction to meditate upon Him. Moreover, even in ordinary life sentences about already existent things communicate knowledge - for example, “your father is well.” Parents and elders teach children by pointing to their mother, father, uncle, the moon, and other things while uttering their names. Through repeated instruction the child comes to understand the objects intended by those words. In just the same way, words in the Veda have the power to reveal already existent realities. Hence there is no basis for suspecting that such statements are invalid.
 </details>
 
 <details><summary>वासुदेवः</summary>
@@ -73,6 +83,8 @@ title = "०२ सम्पूर्णस्य वेदस्य प्र�
 **उपासनान्वयेति** । यद्यपि ब्रह्म सिद्धरूपं तथा ऽप्य् उपासनायाः कार्यत्वेन तस्याश् चा ऽऽत्मा वा ऽर इत्यादि वेदान्त-वाक्येषु प्रतिपादितत्वेन तेषां प्रामाण्यम् अक्षतम् एवेति भावः । अधिकं समासोक्तौ प्रथम-सूत्र-शेषे ऽनुसंधेयम् । **पितेति** । केनचित् पुरुषेण हस्त-चेष्टादिना 'पिता ते सुखम् आस्ते' इति देवदत्ताय ज्ञापयति प्रेषितो यज्ञदत्तस् तज्-ज्ञापने प्रवृत्तः 'पिता ते सुखम् आस्ते' इति शब्दं प्रयुङ्क्ते । पार्श्वस्थो ऽन्यो व्युत्पित्सुर् मूकवच्-चेष्टा-विशेषज्ञस्-तज्-ज्ञापने प्रवृत्तं यज्ञदत्तम् अनुगतस् तज्-ज्ञापनाय प्रयुक्ताम् इमं शब्दं श्रुत्वा ऽयं शब्दस् तदर्थ-बुद्धि-हेतुर् इति निश्चिनोतीति कार्यार्थ एव शक्तिर् इत्याग्रहो निर्मूल इति बोध्यम् । इदं यादृच्छिक-व्युत्पत्तौ शब्दस्य सिद्ध-वस्तु-परत्वं दर्शितम् । अथ बुद्धि-पूर्वक-व्युत्पत्तौ तद् दर्शयति - बालानाम् इति । मात्रादिर् हि पुरोवर्तिनं पशुं निर्दिश्य 'अयं गौः ' इति वाक्यं प्रयुङ्क्ते । एव बहुशः शिक्षितो व्युत्पत्सुर् बालो यदा गो-शब्दं शृणोति तदा स गो-शब्द एव स्व-स्वरूपेण श्रोतुस् तस्य तादृश-पशु-बुद्धिम् उत्पादयति । ततो ऽस्य पशोर् गो-शब्दस्य च कश्चन संबन्धो ऽस्तीति सो ऽवधारयति । तत्र च जन्य-जनक-भावादीनाम् इतर-संबन्धानाम् असंभवात् स्वाभाविको बोध्य-बोधक-भाव एव संबन्ध इति शब्दार्थ-संबन्ध-ग्रहण-प्रकारो लोके प्रसिद्ध एव । 
 </details>
 
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > ४. तर्हि अभिचारादि-प्रतिपादक-वेदांशस्य कथम् प्रामाण्यम् 
@@ -82,12 +94,13 @@ title = "०२ सम्पूर्णस्य वेदस्य प्र�
 अ-दृष्ट-स्वर्गादि-फल-साधनादौ प्रवृत्ति-प्रयोजकत्वात् ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>अण्णङ्गराचार्यः</summary>
 
 **कथं प्रामाण्यमि**ति । यद्यपि श्येनेनाभिचरन् यजेतेति वाक्यस्य श्येनयागनिष्ठशत्रुवधजनकत्वबोधकस्य प्रमाजन्यत्वात्प्रामाण्यकथन्ताशङ्काया[[??]] अनवकाशः । अथापि शत्रुवधस्य श्येनफलस्य हिंसात्वेन पापसाधनत्वात् फलद्वारा बलवदनिष्टानुबन्धिश्येनवधे बलवदनिष्टाननुबन्धीष्टसाधनबोधकत्वरूपविधेरौत्सर्गिकं प्रामाण्यं कथमित्याशयः शङ्कितुः ।  
 शङ्कामेनां परिहरति **तस्ये**ति । शास्त्रविश्वासोत्पादनद्वारेति शेषः । श्येनादिविधेरपि वेदशास्त्रे नास्तिकानां नास्तिक्यबुद्धिमुत्पाद्य हिंसादितस्तान् विनिवर्त्य तेषां वैदिककर्मोन्मुख्यसम्पादन एव तात्पर्यम् । तत् तात्पर्यार्थे प्रामाण्यं सुस्थिरमिति भावः । भगवत्तद्भक्तबलवद्विद्रोहिजनपरिभवनार्थं क्वचिदनुमन्यते कर्माभिचारिकम् । न तु सर्वत्रेति चावधेयम् ।  
 </details>
-
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
@@ -102,15 +115,26 @@ title = "०२ सम्पूर्णस्य वेदस्य प्र�
 अतएव वेद के उन अंशों की प्रामाणिकता स्वीकार करने में कोई भी आपत्ति नहीं है । इस प्रकार स्पष्ट है कि सम्पूर्ण वेद प्रामाणिक अर्थों का प्रतिपादन करते हैं ।
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+4. Nor should one doubt the validity of Vedic passages that teach rites such as *abhicāra*. Since visible results are observed in connection with them, they can motivate activity toward unseen results such as heaven and other fruits not immediately perceived.
+</details>
 
 <details><summary>मूलम्</summary>
 
 ४. तर्हि अभिचारादिप्रतिपादकवेदांशस्य कथम् प्रामाण्यम् इति न शङ्कनीयम् । तस्य दृष्टफलदर्शनेन अदृष्टस्वर्गादिफलसाधनादौ प्रवृत्तिप्रयोजकत्वात् ।
 </details>
 
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+4. There is likewise no reason to doubt the validity of Vedic sections that teach rites such as *abhicāra*. By showing visible effects, such passages provide a basis for engaging in actions aimed at unseen results, such as heaven.
+</details>
+
 <details><summary>वासुदेवः</summary>
 
 **अभिचारादीति** । अभिचारो मारणम् । शत्रु-वध इत्य् अर्थः । तत्-प्रदिपादको वेदश् च 'श्येनेनाभिचरन् यजेत' इत्यादिः ।
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -119,6 +143,8 @@ title = "०२ सम्पूर्णस्य वेदस्य प्र�
 अतः कृत्स्नस्य वेदस्य प्रामाण्यम् ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>अण्णङ्गराचार्यः</summary>
 
 **यूपे**ति । आदित्यो यूप इत्यर्थवादवाक्ययूपाञ्जनविधिशेषतयाऽञ्जनसंस्कृतयूपप्रशस्तिपरम् ।  
@@ -126,15 +152,25 @@ title = "०२ सम्पूर्णस्य वेदस्य प्र�
 **अत** इति । कर्मब्रह्मभागद्वयात्मकस्य व्याख्येयस्य वेदस्यैकशास्त्रत्वात्तव्द्याख्यारूपयोः कर्म ब्रह्ममीमांसयोरकशास्त्र्यवृत्तिकारैर्भगवद्बोधायनमहर्षिभिः 'संहितमेतच्छारीरकं जैमिनीयेन षोडशलक्षणेनेति शास्त्रैक्यसिद्धि'रिति ।  
 </details>
 
-
 <details><summary>शिवप्रसादः (हिं)</summary>
 
 'आदित्यो यूपः' इत्यादि वाक्यों का तात्पर्य आदित्य के समान यूप प्रकाशित हो रहा है, इस अर्थ के प्रतिपादन में है । इस तरह सम्पूर्ण वेद की प्रामाणिकता सिद्ध होती है । 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+5. A statement such as “the sacrificial post is the sun” is intended to illuminate or praise the post by comparison with the sun. Therefore the Veda as a whole is authoritative.
+</details>
 
 <details><summary>मूलम्</summary>
 
 ५. यूपादित्य-वाक्यं तु +आदित्यवद् यूप-प्रकाशन-परम् ।  अतः कृत्स्नस्य वेदस्य प्रामाण्यम् ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+5. Statements like “the sacrificial post is the sun” are intended to glorify the sacrificial post by presenting it as radiant like the sun. Thus the Veda in its entirety is authoritative.
+</details>
+
 </details>
 

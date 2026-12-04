@@ -3,6 +3,139 @@ title = "०१ इरुळिरियच्चुडर् मणिहळि
 
 +++
 
+<details><summary>माधवक्कण्णन् (En) - अवतारिका</summary>
+
+[[P1]] श्री:  
+श्रीमते रामाऩुजाय नम:  
+कुलचेकर आऴ्वार् अरुळिय पॆरुमाळ् तिरुमॊऴि  
+KULASEKARA AZHWAR'S PERUMAL THIRUMOZHI  
+
+×
+
+**INTRODUCTION -KULASEKARA PERUMAN THIRUNAKSHATHRAM**
+
+KulasEkarAzhwar was born as a prince to ChEra king Dhidavrathan and nAdhanAyagi in the month of mAsi and the nakshatram of punarpoosam (same as that of Lord Rama). The child when born looked divine and made everyone happier and cheerful. The entire kingdom was in a jubilant mood. The child was named kulasEkaran and when he grew he was taught all sAstrAs, epics, arts, Tamil and Sanskrit and was also given training on fighting, Horse riding, Elephant riding, etc. In each endeavor, he excelled and came out with flying colors. When Dhidavrathan became old, kulasEkaram ascended the throne and then ruled like Lord Sri Rama and brought in RamaRajyam to his kingdom. People were very happy and here was rich harvest throughout the year; there were regular rains and there was only subheeksham everywhere in his kingdom. The citizens had great amount of love and respect for their king kulasEkarA. Once without knowing kulasEkarA's strengths, the neighboring kings (Chola and pAndyA) came to fight and during the battle kulasEkaran won with no difficulty. Impressed PandyA king gave his daughter to kulasEkarA in marriage. kulasEkarA was blessed with a son (whom he named dhidavradhan) and a daughter ILai from this marriage.
+
+One night, The Lord wished to divert kulasEkarA's attention to Him and he appeared as Lord Tirupati Venkatachalapathi in the king's dream and blessed him. The king was overwhelmed with the Lord's love and beauty; he became tranquil and was only thinking of the Lord at all times. He became totally like [[P2]] water on Lotus leaf (water never wets the Lotus leaf) and was ruling the kingdom without any attachment; He was spending his time more and more on ThiruvArAdhnam for the Lord and singing Bhajans as well as listening to stories of Rama and KrishNa. He even started disliking the battles since he did not like to see more loss of lives in the battle. He started singing in Tamil and Sanskrit (Mukunda Maala) with poems filled with love and Bhakti in praise of the Lord.
+
+thirupati perumal appeared in dream He spent most of the time only on religious activities and attending discourses. Once when the UpanyAsakar was narrating Rama RavaNa yuddham where the battle was going on for a long time and RavaNa was giving a tough fight, kulasEkara was so much attached to the story and stopped the discourse and ordered his generals to organize the army and send the soldiers, elephants and horses to assist his Lord engaged in the difficult battle; the king also readied [[P3]] himself to join the battle to give a helping hand to Sri Rama. The upanyAsakar and all others were totally dumb founded by the raction of their king and could not say anything. The upanyAsaker at last came to the king and said "O, mighty king, we need not go. The Lord Rama has already killed rAvaNa and is on his way back to AyOdhyA for his pattAbhishEkam". That made the king happy and he came to normalcy; Such was kulasEkarA's bhakti for Rama. It is told Lord Rama appeared in his dream that night and said "KulasEkarA, I am deeply moved by your readiness to offer me help in the battle. Since you are having blind affection and live for me, you did not realize my Strength and parAkramam. We can win asurAs with no effort; you are acting just like LakshmaNA, who is also attached to me deeply. From today you will be called kulasEkara perumAL like ILayaperumAL LakshmaNA". Even today he is revered as KulasEkara perumAL. The pAsurams he sang were compiled therefore under "perumAL thirumozhi". One can see his feeling of deep regret for not being born during RamA's time in his pAsurams.
+
+Rama-Ravana yudhdham As he was getting more and more involved in Bhagavadh Bhakti and Bhagavadha Bhakti and was spending all his time in such activities, the ministers were not clear as to how to bring the king back to administering his kingdom. The king had consecrated a Golden statute of Sri Rama in the palace where he was spending most of the time with other pundits and upanyAsakALs. Once during a Ramanavami day (the birthday of Sri Rama), the king was astonished to see a big nice Navaratna mAlai which had adorned Sri Rama missing. He was confused as to how someone can come inside the palace with so much security and so many people around. The ministers were asked about the [[P4]] disappearance of the Lord’s ornament.
+
+One of them hesitantly stammered to say "May be..O.king........one of upanyAsakALs, or these scholars...could..........have.....stolen..it." He did not even finish his statement. The king flew into a rage and was literally shocked to hear that statement as if he has stepped on a Red hot burnt iron; He could not believe his ears as to how these minister can even think of these GREAT BHAKTAAS as ones who could have engaged in such a heinous deed; "What are you saying? Are you talking about these adiyArs of Sriman NARAYANA? Are you not ashamed to say that? How dare you think them as thieves when their love is only for the Lord and they consider the Gold and dust the same; Those UTTHAMARGAL - Do you think they have stolen the MAALAI?". He did not stop with that. He called someone to bring a pot wherein he had arranged to place a poisonous snake; Bewildered ministers obeyed. He showed them the pot with the snake inside. He said and prayed to the Lord " If the mAlai has been taken by one of the BhaktALs, let the snake bite me; If not, my hand will come out unscathed." He put his hand inside the pot. The snake NEVER TOUCHED his hand. The minister came out openly saying "We are very sorry and we beg your pardon. We are the ones who removed the MALAI and put the blame on the BhaktAs so that you will start disliking them and will concentrate on administrative matters. Please forgive us for this irresponsible act." Such was his love and reverence on Bhagawathas. He has included special ten verses about Bhagawatha sEshathvam in His perumAl Thirumozhi. In one of his paasurams, he revealed to us that those, who wear the dust from the feet (Thondar adippodi) on their heads, do not need GangA snAnam to wash away their sins:
+
+आटिप्पाटि अरङ्कवो ऎऩ्ऱऴैक्कुम्*  
+तॊण्टर् अटिप्पॊटि आट नाम् पॆऱिल्*  
+कङ्कैनीर् कुटैन्ताटुम् वेट्कै * ऎऩ्ऩावते  
+
+2.2 [[P5]] aadippaadi arangavO yenrazhaikkum Thondar adippodi Ada naam peRil, Gangai neer kudainthAdum vEtkai yennAvathE 2.2 bhaktAngrirENu is better than river ganges (Thanks: SrI Diwakar)
+
+In another paasuram, Azhwar states that his hairs stand on end over the thought of those BhagavathAs, who enjoy Sri Ranganaathan as the SaarngaPaaNi and he gets goose pimples, when he thinks about these BhagavathAs:
+
+तिण्णमामतिळ् तॆऩ्ऩरङ्कऩाम्*  
+मॆय्चिलैक् करु मेकमॊऩ्ऱु* तम् नञॆ्चिल् निऩ्ऱु तिकऴप्पोय्*  
+मॆय्चिलिर्प्पवर् तम्मैये निऩैन्तु* ऎऩ्मऩम् मॆय् चिलिर्क्कुमे  
+
+2.5 ..tiNNa maamathiL thennaranganAm [[P6]] meysilaik karumEhamonRu tamm nenjil ninru thihazhappOy mey silirppavar tammayE ninainthu yenn manam mey silirkkumE 2.5 In another paasuram of PerumAL Thirumozhi, AzhwAr expressed his deep desire. He revealed that his prayer was to lose his mind in devotion to the BhagavathAs, who sing and dance with aanandha paravasam about the glories of the Lord of Sri Rangam whose beautiful eyes reminds one of the beauty of the soft, red lotus flower. He wanted to become one of those BhagavathAs to get closer to the Lord of Sri Rangam (Thondar vAzhvukku maalayuRRathen nenjamE).
+
+After KulasEkarA reflected on the nefarious deeds of his ministers, he recognized the underlining concern of his ministers for the kingdom. He immediately decided to bring his son into the picture and trained him for some time before he started on his Divya Desam pilgrimage throughout India singing Lord's Glories and GuNAs.
+
+RaghavanE thAlElo!
+
+[[P7]] He visited almost all the temples and he lost his heart for Sri Rama. He has sung lullabies for Sri Rama as "RaghavanE ThAlElO!". He has even sung pAsurams on Devaki's misfortune of not being able to enjoy kaNNan's leelA's and "thollai inbam" (naughty Kannan’s divya chEstithangaL) which yasOdhA was blessed to enjoy.
+
+One can greatly be moved by his pAsurams where in he longs for being born as a step in Tirupathi Lord's temple or a fish in the Holy pushkaraNi or a seNbhaga tree in Tirupathi (standing in front of the temple) or a Big stone which cannot be removed so easily; He even wished to be born as a servant holding the Golden Bowl in front of Sriman nArAyaNan to spit the water after gargling and cleaning His mouth in the morning. Such was his desire to serve the Lord ceaselessly and that too from a king!.
+
+He lived for 67 years and then reached His Lord’s abode and it is also told that his daughter ILai followed her father kulasEkara perumAn and was also blessed with the Lord's ThiruvaruL.
+
+As mentioned earlier, this AzhwAr had dreamt about pilgrimage to Srirangam every day from his kingdom. He gave up his kingdom finally and moved to Srirangam and reached the Lord's sacred feet there. He blessed us with 105 marvellous pAsurams in his PerumAL Thirumozhi known for their depth of Bhakthi. The first three of his ten decads are about Azhagiya MaNavALan, Sri RanganAthan.
+
+In the first decad, KulasEkarA longs for the day, when he would be able to stand in the courtyard of Sri RanganAthan hugging the two ThirumaNatthUNNkal (huge pillars in His sannidhi)- that one can see even today in Srirangam. These two pillars are known as the marriage pillars. They are recognized as a pair representing the fragrance of Sri RanganAthan. The BhakthAs overcome by the Lord's beauty hold on to them to maintain their balance, when the flood of the Lord's beauty hits them as they stand in the ThirumuRRam of the Lord:
+
+[[P8]] कटियरङ्कत्तु अरवणैयिल् पळ्ळि कॊळ्ळुम्*  
+मायोऩै मऩत्तूणे पऱ्ऱि निऩ्ऱु* ऎऩ्-  
+वायार ऎऩ्ऱुकॊलो वाऴ्त्तुम् नाळे?  
+
+1.2 Kadiarangatthu aravaNayil paLLI koLLUM MaayOnai, maNatthUNE paRRi ninru yenn vaayAra yenru kolO vAzhtthum nALE 1.2 aravaNaiyil paLLikoLLum mAyOn - Kaisika Ekadashi Morning (Thanks: Sri Murali Bhattar)
+
+Meaning:  
+
+When will that day arrive, when I can stand holding the two marriage pillars in [[P9]] the sannidhi of Sri RanganAthan and praise Him with all the power of my tongue.
+
+In the third decad, AzhwAr explains the transformation in him as his mind fell in love with the BhaagavathAs of Lord RanganAthan. He says that he developed VairAghyam [detachment] and lost interest in pomp and circumstance and discarded all perishable pleasures. He says that he avoided from then on all those who confuse their body with their AthmA and equate the perishable worldly pleasures with the divine Bliss of relating to the Lord. In the sixth paasuram of this decad, Azhwar states with conviction:
+
+ऎम्परत्तर्* अल्लारॊटुम् कूटलऩ्*  
+उम्पर् वाऴ्वै* ऒऩ्ऱाक करुतिलऩ्*  
+तम्पिराऩ् अमरर्क्कु* अरङ्क नकर्*  
+ऎम्पिराऩुक्कु *ऎऴुमैयुम् पित्तऩे  
+
+3.6 yemparatthar allArodum kUdalan umbar vAzhvai onRAha karuthilan ThampirAn amararkku, Aranga nahar EmpirAnukku yezhumaiyum pitthanE 3.6
+
+Meaning:  
+
+I will not associate with those, who have are not the servants of the Lord like me. I will always stay intoxicated with the love for my Lord of Nithya Sooris, who is at His Periya Koil at Srirangam.
+
+A sample pAsuram to taste the sweetness and longing desire of AzhwAr for ThiruvEnkatamudaiyaan and be there in Tirumala in any form whatsoever.
+
+आऩात चॆल्वत्तु* अरम्पैयर्कळ् तऱ्चूऴ*  
+वाऩाळुम् चॆल्वमुम्* मण्णरचुम् याऩ्वेण्टेऩ्*  
+[[P10]] तेऩार्पूञ् चोलैत्* तिरुवेङ्कटच् चुऩैयिल्*  
+मीऩाय्प् पिऱक्कुम्* वितियुटैयेऩ् आवेऩे  
+
+4.2 AanAtha selvatthu arambaiyargaL thaRsUzha/ vAnALum selvamum; maNNarasum yAn vENdEn/ thEnAr pUnchOlai thiruvEngadatthu chunaiyil/ meenAi piRakkum vidhiyudaiyEn AvEnE 4.2 Such a wonderful pAsuram. adiyEn requests all those who can read Tamil to read these 105 pAsurams of PerumAl Thirumozhi today and it takes only about 30 minutes at a maximum. May AzhwAr bless the likitha kaimkaryam and grant me strength to take up the enjoyment of KulasEkara PerumAL’s divine verses ! Reference: Sri Satakopan Swami write up and Sri SMS Chari's book on Alwars.
+
+KULASEKARA AZHWAR PERUMAL THIRUMOZHI- AVATHARIKAI  
+
+It is better to ask PerumAL himself to ask about PerumAL. I have realized. He is none other than Kulasekara PerumAL. What a great prabhandham he blessed us with ! Is there anything equal to his?
+
+वऩ्पॆरु वाऩकम् उय्य अमरर् उय्य-  
+मण्णुय्य* मण्णुलकिल् मऩिचर् उय्य*  
+तुऩ्पमिकु तुयर् अकल अयर्वु ऒऩ्ऱिल्लाच्-  
+चुकम्वळर* अकमकिऴुम् तॊण्टर् वऴा*  
+अऩ्पॊटु तॆऩ्तिचै नोक्किप् पळ्ळि कॊळ्ळुम्*  
+अणियरङ्कऩ् तिरुमुऱ्ऱत्तु अटियार् तङ्कळ्*  
+इऩ्पमिकु पॆरुङ्कुऴुवु कण्टु* याऩुम्-  
+इचैन्तुटऩे ऎऩ्ऱुकॊलो इरुक्कुम् नाळे (2)  
+
+1.10 [[P11]] vannperu vaanakam uyya, amarar uyya, maNNuyya, maNNulagil manisaruyya, thunbamigu thuyar agala, ayarvu onRillaa sukam vaLara, agamagizhum thoNdar vaazha anbodu thenthisai nOkki paLLikoLLum aNiyarangan thirumuRRatthu adiyAr thangaL inbamigu perunkuzhuvu kaNdu yaanum isaindhuDanE enRu kolO irukkum naaLE?
+
+1.10 In order to save the upper world (SrivaikuNtam), the celestial devas, the earth, the beings on the earth, and to alleviate the sufferings or sorrows of the world, to let the world’s great happiness grow further, the devotees (BhAgawathAs) who enjoy their Heart’s content residing in Srirangam, Lord Ranganathan is reclining on His serpent bed at Srirangam.
+
+कावेरी विरजासेयं वैकुण्ठम् रङ्गमन्दिरम् ।  
+स वासुदेवो रङ्गेशः प्रत्यक्षं परमं पदं ॥  
+
+kavEri virajAsEyam
+
+vaikuNtam rangamandiram ।  
+
+sa vaasudEvO rangESa:
+
+prathyaksham paramam padam ॥  
+
+Lord Ranganathan is the deity fit for ashtAnga yogis. PraNava describes Him and Him only. Swamy Desikan in his Bhagavad dhyAna sopAnam on the Lord of Srirangam emphasizes that Ranga vimAnam is indeed PraNava itself. Veda begins with praNavam. The essence of Vedas is praNavam. Yogis cherish and enjoy the utterance of PraNavam and Sri Rangantha in their hearts? All yogis, munis and AzhwArs have lost their hearts to Lord Ranganathan. They resort to [[P12]] Lord Ranganathan for the virtue of dhyAnam facility.
+
+DhrusyathE Ranga madhyE?
+
+One can physically see in the middle of Srirangam for everyone's sake- the same form that is in the heart of Yogis. The same ParanjyOthi that is in Srivaikuntam is now with such utmost, unimaginable sowlabhyam, sowseelyam at Srirangam for our sake. Kulasekara AzhwAr laments: Along with these bhAgwathas, when will I be blessed to join and live there enjoying Srirangam’s glories?
+
+jeer and adiyars infront of srirangam rajagopuram (Thanks: Sri Murali Bhattar)
+
+What a great line! Such a magnanimous AzhwAr! Obviously it is befitting to address him as PerumAL Himself. What else does he say actually? Let us enjoy further. Will we be blessed to get Bhagawath jnAnam, Bhakti at least after enjoying PerumAL’s Thirumozhi- i.e. Kulasekara PerumAL Thirumozhi. We would obviously gain such soubhAgyam. Let us begin...
+
+[[P14]] Kulasekhara Azhwar Thaniyans
+
+कुलचेकर आऴ्वार् तऩियऩ्कळ्  
+इऩ्ऩमुतम् ऊट्टुकेऩ् इङ्केवा पैङ्किळिये*  
+तॆऩ्ऩरङ्कम् पाटवल्ल चीर्प्पॆरुमाळ्*-पॊऩ्ऩञ्  
+चिलैचेर् नुतलियर्वेळ् चेरलर्कोऩ्* ऎङ्कळ्  
+कुलचेकरऩ् ऎऩ्ऱे कूऱु  
+आरम् कॆटप्पर् अऩ्पर् कॊळ्ळारॆऩ्ऱु* अवर्कळुक्के  
+वारङ् कॊटुकुटप् पाम्पिल् कैयिट्टवऩ्* माऱ्ऱलरै  
+वीरङ् कॆटुत्त चॆङ्कोल् कॊल्लि कावलऩ्*विल्लवर्कोऩ्  
+चेरऩ् कुलचेकरऩ् मुटिवेन्तर् चिकामणिये  
+कुलचेकरप्पॆरुमाळ् तिरुवटिकळे चरणम्  
+[[P15]] Ist Decad - मुतल् पत्तु
+</details>
 
 ## ०१ इरुळिरियच्चुडर् मणिहळिमैक्कूम्
 
@@ -86,6 +219,42 @@ When will my two eyes see him and feel happy?
 स्वामि रङ्गनाथनु पवडिसिरुव अनन्तनू सामान्यनल्ल. अवनिगॆ साविर हॆडॆगळु. ऒन्दॊन्दु हॆडॆयल्लू सॊबगिन चिह्नॆ. ऒन्दॊन्दु हॆडॆयल्लू दिव्यवाद माणिक्य. ऒन्दॊन्दु माणिक्यवू कत्तलन्नु चॆदरिसि ओडिसिबिडुवन्थ प्रकाशवुळ्ळद्दु. हीगिरुवल्लि अनन्तन साविरहॆडॆगळ ऎल्ल माणिक्यगळ ऒट्टुप्रकाश इन्नॆष्टु प्रखरवागिरबेकु\! अनन्तन देह परिशुद्धवागि बॆळ्ळगॆ हॊळॆहॊळॆयुत्तिरुवुदु. अदर मेलॆ पवडिसिरुववने अनर्घवाद दिव्यनीलमणिय देहकान्तिय स्वामि रङ्गनाथनु\!
 
 कुलशेखर आऴ्वाररु श्रीरङ्गनाथनिगागि हम्बलिसुत्तारॆ. “नन्न जोडि कण्णुगळु दिव्यसुन्दरनाद, विशिष्ट तेजोमयनाद श्रीरङ्गनाथनन्नु कण्डुकॊण्डु अवनन्नु नोडुत्तले कालकळॆयुव समय ऎन्दिगॆ बरुवुदो”ऎन्नुत्तारॆ.
+</details>
+
+<details><summary>माधवक्कण्णन् (En)</summary>
+
+[[P15]] When will my eyes be blessed to see and enjoy Periya PerumAL- Sri Ranganathan?
+
+Kulasekara AzhwAr has written only one Tamil composition called PerumAl Thirumozhi comprising 105 verses, roughly divided into ten decades. The other one is in Sanskrit Mukund mala.
+
+These tamil verses are divine and very sweet full of anubhavam and laden with bhakti.
+
+The first three decads are devoted more to the salutation to glory of archA moorthy of Srirangam. He specifically expresses his craving for the Lord’s divine darshan at Srirangam, the yearning to join and spend the time with the company of bhAgwathas at Srirangam. He declares his madness for Rangan. In the subsequent decads, he sings the glory of Thirumala Srinivasan, the archA moorthy at ThiruvEnkatam and Thillai chithra kootam and ThiruvitthuvakkOdu, a dhivya dEsam in Kerala.
+
+In the final decads, he expresses his mystic experience of God by enjoying the few episodes from Srimad Bhagawatha and Srimad Ramayanam. He has expressed very beautifully imagining himself in the role of Devaki missing the enjoyment the pranks of Kutti KaNNan, and weeps over her plight at being forced to forsake the joy of being with Kutti KaNNan. AzhwAr also poses himself as Kousalya and sings lullaby to Lord Rama pouring out motherly affection towards Rama as a baby. AzhwAr also pours out as King Dasaratha and laments over Rama’s forced exile in the forest.
+
+In these wonderfully divine verses, the doctrines of Bhagawath kainkaryam and BhAgawatha kainkaryam and Bhagawatha sEshathvam are spelt out [[P16]] explicitly and clearly.
+
+Swamy Desikan salutes this AzhwAr's prabhandham as “Nann PoruL sEr Thirumozhi” (the divine utterances that have deep and auspicious doctrines (meanings) embedded in them. These uniquely Sri VaishNavA doctrines are about the Lord's Parathvam, Prapatti at His sacred feet, Sesha-Seshi relationship, Bhaktha Paaratantryam (subservience to BhakthAs)
+
+and fearlesslness (nirbhayam) after SaraNAgathi.
+
+The first verse:
+
+इरुळिरियच् चुटर्मणिकळ् इमैक्कुम् नऱॆ्ऱि*  
+इऩत्तुत्ति अणिपणम् आयिरङ्कळार्न्त*  
+अरवरचप् पॆरुञ्चोति अऩन्तऩ् ऎऩ्ऩुम्*  
+अणिविळङ्कुम् उयर्वॆळ्ळै अणैयै मेवि*  
+तिरुवरङ्कप् पॆरुनकरुळ् तॆण्णीर्प् पॊऩ्ऩि*  
+तिरैक्कैयाल् अटिवरुटप् पळ्ळि कॊळ्ळुम्*  
+करुमणियैक् कोमळत्तैक् कण्टु कॊण्टु*ऎऩ्-  
+कण्णिणैकळ् ऎऩ्ऱुकॊलो कळिक्कुम् नाळे (2)  
+
+1.1 iruLiriyac chudarmaNigaL imaikkum neRRi inaththuththi aNipaNam aayirangaLaarntha aravarasap perunjOthi ananthan ennum aNiviLangum uyarveLLai aNaiyai mEvi thiruvarangap perunagaruL theNNeerp ponni thiraikkaiyaal adivarudap paLLi koLLum karumaNiyaik kOmaLaththaik kaNdu koNdu en kaNNiNaikaL enRukolO kaLikkum naaLE (2) 1.1 In the land of divya desam of Srirangam, the darkness is completely dispelled [[P17]] and shattered by the resplendent brightness that emanates from the radiance of the gem stones on the foreheads of the thousand headed AdhisEshan, the king of snakes, mahaa thEjasvI, ThiruvananthAzhwAn; on this most beautiful, white, cool body as the of AdhisEshan as His bed, reclines Periya PerumAL Azhagiya ManavaaLan, the most beautiful divine Lord Sri Ranganathan, the personification of Sowkumaaryam, Soundharyam and laavaNyam, at whose lotus feet gently touches the cool crystal clear waters of the river Cauveri as if it washes and worships the Lord’s Lotus Feet. When will my eyes be blessed to see and enjoy worshipping this Most Beautiful Periya PerumAL? theNNeer ponni aDivaruDum sriranganathan Swami Ramunja’s anubhavam echos that of KulasEkarar: Sri Ramanuja asserts in Gadyatrayam.. mamakula nAtham, mama kula daivatham..
+
+kadhaaham bhagavantam Narayanam mama kula natham mama kula daivatham...sakshaat karavaaNi chaksushaa?..
+
+Sri Ranganathan is Our Kula nAThan; Our Kula dhanam. Our Kula Deivam.
 </details>
 </details>
 ## ०२ वायोरीरैन्नूऱु तुदङ्गळार्न्द
@@ -180,6 +349,48 @@ When will I see him?
 “मणत्तूणे पऱ्ऱि”-ऎम्बुदन्नु बेरॆ बेरॆ रीतियल्लि अर्थमाडलागिदॆ. “श्रीरङ्गनाथन दृढवाद कालुगळे\(पादगळे\) आ कम्ब. अदन्नु पट्टागि हिडिदु “ऎम्बुदु ऒन्दर्थ. “देवालयद मुन्दॆ निल्लिसिरुव ध्वजस्तम्बवन्नु अवलम्बिसि”ऎम्बुदु ऒन्दर्थ. “गर्भगुडिय बागिल पक्कगळल्लि इरुव कम्बगळन्नु आश्रयिसि”ऎम्बुदु ऒन्दर्थ. अन्तु कुलशेखररिगॆ ऒन्दु अवलम्बनॆ बेकु. अदर सहायदिन्द अल्लि निन्तु भगवन्तनन्नु बायार स्तुतिसबेकु.
 
 कण्णु भगवन्तनन्नु नोडि नलियुवुदक्कादरॆ, बायि भगवन्तन गुणगान माडि नलियुवुदक्कॆ.
+</details>
+
+<details><summary>माधवक्कण्णन् (En)</summary>
+
+[[P18]] When am I going to offer mouthful of praises of the Lord at Srirangam?
+
+वायोर् ईरैञ्ञूऱु तुतङ्कळ् आर्न्त*  
+वळैयुटम्पिऩ् अऴलन्ाकम् उमि्ऴन्त चॆन्ती*  
+वीयात मलर्च्चॆऩ्ऩि विताऩमे पोल्*  
+मेऩ्मेलुम् मिकवॆङ्कुम् परन्त तऩ्कीऴ्*  
+कायाम्पू मलर्प्पिऱङ्कल् अऩ्ऩ मालैक्*  
+कटियरङ्कत्तु अरवणैयिल् पळ्ळि कॊळ्ळुम्*  
+मायोऩै मऩत्तूणे पऱ्ऱि निऩ्ऱु* ऎऩ्-  
+वायार ऎऩ्ऱुकॊलो वाऴ्त्तुम् नाळे?  
+
+1.2 vaayOr eerainyooRu thuthangaL aarntha vaLaiyudambin azhalnaagam umizhntha senthee veeyaatha malarssenni vidhaanamE pOl mEnmElum migavengum parantha than keezh kaayaampoo malarppiRangal anna maalaik kadiyarangaththu aravaNaiyil paLLi koLLum maayOnai maNaththooNE paRRi ninRu en vaayaara enRukolO vaazhththum naaLE 1.2 AdhisEshan,- who has thousand mouths (heads) which are always full of praises (sthothras) of Lord Sriman Narayana; he has a white divine body; exhales fire above the dhivya Thirumukha maNdalam of Lord Ranganathan so that no enemies can dare come near Lord Ranganathan. These flames of fire appear as if they are the ornament for the dhivya swaroopam of Lord Ranganathan who is like the blue hued, beautiful karu neydhal flower. Lord Ranganathan engages in His yoga nidhrA on this bed of AdhisEshan at the Srirangam Periya Koil, [[P19]] surrounded by tall ramparts. Standing in front of such most divinely beautiful Lord Ranganthan, holding the two huge pillars (maNathooNgaL), when will be the day when I can sing His praise to the fullest powers of my speech? Tradition avers that Azhagiya manaVaaLan's (Lord Ranganathan) divine fragrance from the ThirumEni (Dhivya mangaLa vigraham) have taken shape of the two huge pillars in His sanctum sanctorum.
+
+Azhagiya MaNavALan Another wonderful interpretation: Lord Ranganathan’s divine beauty is so captivating and arresting that it would keep one off balance when seeing and enjoying Him and hence one needs to hold onto the two pillars to maintain one’s balance. It is also believed that Sri Ranganayaki has to sit down in front of the Lord standing before Her on the Panguni Utthiram dhinam for the same reason; she has to sit down since She is overwhelmed by Her Lord’s captivating Beauty.
+
+He is Azhagan, the personification of Beauty. ThoNdaradippodi AzhwAr says for this reason:
+
+[[P20]] इच्चुवै तविर याऩ्पोय्* इन्तिर लोकम् आळुम्,*  
+अच्चुवै पॆऱिऩुम् वेण्टेऩ्* अरङ्कमा नकर् उळाऩे! (2)  
+- तिरुमालै-2  
+
+"icchuvai thavira yaan pOi indra lOkam ALum acchuvai peRinum vENdEn. Aranga maa nagaruLaanE!" --ThirumAlai 2 Oh Lord Ranganatha of Srirangam! Leaving this taste of enjoying Your ThirumEni, even if granted to rule the Paramapadham, I do not want that. (Because Enjoying Him at Paramapadham is like going from one air-conditioned hall to the other hall. While enjoying Him at Srirangam is like going underneath a Huge Banyan tree for a cool shadow after being in the scorching Heat of samsaaric afflictions. Which is more enjoyable and more relieving? (veyyilil iruppavanukkuthaan nizhal arumai theiryum).
+
+AzhwAr also tells:
+
+कुटतिचै मुटियै वैत्तुक्* कुणतिचै पातम् नीट्टि,*  
+वटतिचै पिऩ्पु काट्टित्* तॆऩ्तिचै इलङ्कै नोक्कि,*  
+कटलन्िऱक् कटवुळ् ऎन्तै* अरवणैत् तुयिलुमा कण्टु,*  
+उटलॆऩक्कु उरुकुमालो* ऎऩ्चॆय्केऩ् उलकत्तीरे! (2)  
+- तिरुमालै-19  
+
+kudathisai mudiyai vaitthu guNathisai paadham neetti vadathisai pinbu kaatti then thisai lankai nOkki kadal niRak kadavuL enthai arvaNait thuyilumaa kaNdu udal enakku urugumaalO? en seykEn ulagatthIrE? --ThirumAlai 19 What a sweet Pasuram! The Lord Ranganathan- who has His Thirumudi in the West; Thiruvadi towards East; back facing North and the Eyes looking to [[P21]] South (lankA), (as assured to Sri VisbhIshaNAzhwAn) is of Blue hued Ocean color, Divinely Beautiful Form. Oh! My body is melting.. what can I do, oh worldly people!
+
+AzhwAr says: Not just my heart melts looking at the Beautiful Divya mangaLa vigraham of Lord Rangan. Also my Body is melting. I am not able to stand. (That is why there are huge pillars at the sannidhi says- KulasekharAzhwAr). He addresses the world (us).. What can I do? tell me.
+
+Question: why does he address us (world)? why not Nithasooris, or the Lord Himself.. Perhaps, they can give solution to AzhwAr's problem. Not us. Then, why should he address us..
+
+Because: We simply go into the sannidhi, look at the Lord steeped in our own worries. when dIpa / camphor ArAdhanai is shown..) and come out completely unaffected by the Lord's Divine beauty (ThirumEni azhaghu).. AzhwAr is simply stunned at our lack of response. That is why he asks us: Tell me world! How are you able to maintain composure looking at Such a Beauty! Hats off to you all!
 </details>
 </details>
 ## ०३ ऎम्माण्बिनयन् नान्गु
@@ -288,6 +499,42 @@ When will I see him?
 
 आकारवन्नु तळॆदु बालकृष्णरूपियाद भगवन्तनन्नु नुङ्गिबिडलु बन्द केशियम्ब राक्षसन बायल्लि कैयिट्टु, बायन्ने सीळि अवनन्नु कॊन्द अद्भुतसाहसिअ भगवन्त. देवेन्द्रनु इडिय गोकुलवन्ने नाशमाडबेकॆम्ब कडुकोपदिन्द गोकुलद मेलॆ सततवागि एळु दिनगळ बिरुसु मळॆयन्नु सुरिसिदाग, बालकृष्णनु गोवर्धन पर्वतवन्ने ऎत्तिहिडिदु, अदर कॆळगडॆ दनकरुगळन्नू गोवळरन्नू कापाडिद विस्मयकारि भगवन्त. गोवळरिगॆ ऒडॆयनू अवने, स्वर्गादि लोकगळ अमरर ऒडॆयनू अवने. द्राविड भाषॆयागलि, संस्कृत भाषॆयागलि- भाषास्वरूपवे अवनु.कडलिनन्तॆ गम्भीरवाद स्वभाववन्नू हॊळॆहॊळॆयुव बण्णवन्नू उळ्ळवनु अवनु. भूलोकवासिगळ तनुमनगळन्नु आकर्षिसुव अवर “कण्णागि”बॆळॆदवनु अवनु. नम्बिद जनरन्नु संसारबन्धनदिन्द बिडुगडॆ माडुव दिव्यस्वभाव अवनदु. शरणागतवत्सलनाद भगवन्तनु सॊबगिन श्रीरङ्गदल्लि सर्पशयननागि पवडिसिद्दानॆ. अवनन्नु मनसार स्तुतिसुत्ता अवनिगॆ कैमुगियुत्त अवन सम्मुखदल्लि निल्लुव काल ऎन्दिगॆ बरुवुदो ऎन्दु कुलशेखररु हम्बलिसुत्तारॆ.
 </details>
+
+<details><summary>माधवक्कण्णन् (En)</summary>
+
+[[P21]] When will I be able to offer flowers at the lotus feet of Sriranganathan along with the group of His devotees?
+
+ऎम्माण्पिऩ् अयऩ् नाऩ्कु नाविऩालुम्-  
+ऎटुत्तेत्ति* ईरिरण्टु मुकमुम् कॊण्टु*  
+ऎम्माटुम् ऎऴिऱ्कण्कळ् ऎट्टिऩोटुम्*  
+तॊऴुतेत्ति इऩितिऱैञ्च निऩ्ऱ* चॆम्पॊऩ्-  
+अम्माऩ् तऩ् मलर्क्कमलक् कॊप्पूऴ् तोऩ्ऱ*  
+[[P22]] अणियरङ्कत् तरवणैयिल् पळ्ळि कॊळ्ळुम्*  
+अम्माऩ् तऩ् अटियिणैक्कीऴ् अलर्कळिट्टु*  
+अङ्कु अटियवरोटु ऎऩ्ऱुकॊलो अणुकुम् नाळे  
+
+1.3 emmaaNpin ayan naangu naavinaalum eduththEththi eeriraNdu mukamum koNdu emmaadum ezhiRkaNkaL ettinOdum thozhuthEththi yinithiRainja ninRa sempon ammaan than malarkkamalak koppoozh thOnRa aNiyarangath tharavaNaiyil paLLi koLLum ammaan than adiyiNaikkeezh alarkaLittu angu atiyavarOdu enRukolO aNugum naaLE 1.3 Chathurmukha BrahmA (the four faced Brahma), praises his Lord (His Father Sriman Narayanan- from whose lotus navel sprouts out the Lotus Flower in which BrahmA is seated and was born), with all his four tongues (meaning: reciting vedic hymns) and with divine sthotras praising Lord’s most auspicious and wonderful divine kalyANa guNAs; and making fullest utility of his eight eyes (from four faces) enjoying the dhivya soundhayram of the Lord in such a majestic form. Such most beautiful Lord with His most wonderful divine Navel shown visibly reclines on the AdhisEshan in the sannidhi of Srirangam.
+
+When will I be able to approach Him, offer praise to Him with the flowers at brahmA praises with his 4 tongues [[P23]] His Lotus Feet in Srirangam along with the glorious congregation of BhAgawathas?
+
+Alavandhaar expresses the same sentiment-
+
+यद्वा श्रमावधि यथामति वाऽप्यशक्तः  
+स्तौम्येवमेव खलु तेऽपि सदा स्तुवन्तः  
+वेदाश्चतुर्मुखमुखाश्च महार्णवान्तः  
+को मज्जतोरणुकुलाचलयोर्विशेषः  
+--स्तोत्ररत्नम् - ८  
+
+yadvaa shramaavadhi yathaamati vaapyashaktaH staumyevameva khalu tepi sadA stuvantaH vedAshcaturmukhamukhAshca mahaarNavaantaH ko majjatoraNukulaacalayorvisheShaH -- stotraratnam - 8 Even if powerless (to praise), I, until I get tired, or as far as I am able [with my level of intellect, jnAnam], praise. The Vedas which never ever stop praising Him; the chathumukha, Rudra and others [below those Vedas]; also praise only in similar fashion. Don’t they? [Based on what they understand upto the level of their intellect or until they get tired]. In this deep, vast ocean [of glories], how does it matter, if the objects immersed are the huge mountain or a small atom? Both are submerged.
+
+Until I get tired, let me praise. After two days, if he stops? the Lord may ask: You are not tired. And why did you stop?.. So Alavandhar says: until I get tired and /or to the best of my intellect, jnAnam, I will praise. If he knows, he may stop due to being tired; if he is still able, he may not have jnAnam to continue. Oh Alavandhar! You had mentioned that you are unashamed as you cannot utter the praise mentioning my glories fully and you would still continue. That itself [[P24]] is praise. That’s why Alavdnahr uses the word sthowmi.. (in present tense) and not sthOshyaami (future tense) as he has already started praising. Vedas always praise. Hence it may apply. But Brahma, Rudras do not do always. However as far as possible, they do. Here in this verse, Alavandhar touches upon only BrahmA, as he is the father of Rudra. And hence even if BrahmA cannot, it is obvious other will not be able to. Thus even if they utter praise, they do not reach the ultimate. Only if one thinks that he utter the praise fully, that is wrong; but NOT the very praise itself. Even if small and minutest praise, it still is great and is required. Thus, whether it is mountain size praise, or atomic size praise, all get immersed in the ocean of His glories and hence get submerged.
+
+If they are submerged, why should one praise at all?
+
+Alavandhar asks: why did BrahmA, Sivan praise?
+
+It is the duty of sEshan [servants] to praise the Master [SEshi] to seek His dayA, grace and blessings; to seek His pleasure; to praise Him with preethi [love], with devotion; to praise Him with manas, vaak and kaayam [word, thought and action]. Seshans [servants] are blessed to receive His [sEshi] grace by praising Him with such manO vaak kaayam obeisance and praise.
+</details>
 </details>
 ## ०४ माविऩै वाय् पिळन्दु उगन्द मालै वेलै
 
@@ -353,6 +600,28 @@ rests on a snake bed in Srirangam
 where sages without attachment  
 praise him with their tongues.  
 When will I see him?  
+</details>
+
+<details><summary>माधवक्कण्णन् (En)</summary>
+
+[[P24]] माविऩैवाय् पिळन्तुकन्त मालै* वेलै-  
+वण्णणै ऎऩ् कण्णणै वऩ्कुऩ्ऱमेन्ति*  
+आविऩै अऩ्ऱु उय्यक्कॊण्ट आयर् एऱ्ऱै*  
+अमरर्कळ् तम् तलैवऩै अन्तमऴिि इऩ्पप्-  
+पाविऩै* अव्वटमॊऴियैप् पऱ्ऱऱ्ऱार्कळ्*  
+पयिलरङ्कत् तरवणैयिल् पळ्ळि कॊळ्ळुम्*  
+[[P25]] कोविऩै नावुऱ वऴुत्ति ऎऩ्तऩ् कैकळ्*  
+कॊय्म् मलर्तूय् ऎऩ्ऱुकॊलो कूप्पुम् नाळे 1.4  
+
+maavinaivaay piLanthuhantha maalai vElai vaNNaNai en kaNNaNai van kunRam yEnthi aavinay anRu uyyakkoNda aaya yERRai amararkaL thamm thalaivanai anthamizhi inbap paavinai avvadamozhiyaip paRRaR RaarkaL payilarangath tharavaNaiyil paLLi koLLum kOvinai naavuRa vazhutthi enthan kaikaL koymmalarthooy enRukolO kooppum naaLE 1.4 kEsi vadham Thanks: www.glimpseofkrishn.com The horse faced Kesi asuran’s mouth was torn and killed by the Lord, enjoying that the enemy of His devotees is gone?; the Lord who is endearing to His bhakthAs and who is loving and caring towards His devotees; The One who is blue hued like the deep ocean; my sowlabhyan; sowseelyan, the Cowherd Boy KaNNan; The Chief of cowherd folks who protected them by lifting the [[P26]] Govardhana mountain effortlessly when Devendran sent torrential downpour to punish the cowherd group; The Master and Swami of Nithyasuris; The Lord of Srirangam where His darling devotees, the jnAna bhakti vairaagya anushtAthAs- reside permanently enjoying Him- when will I able to offer my praises to Him in the sweet chaste Tamil language and the most beautiful and majestic Sanskrit verses with my tongue seasoning due to my repeated utterances and offer flowers with my hands and my anjali to the One who reclines on ThiruvananthAzhwAn?
+
+Swami Parasara Bhattar refers to this anjali in his Gunarathna kosam:
+
+श्रियै समस्तचिदचिद्विधानव्यसनं हरेः  
+अङ्गीकारिभिरालोकैः सार्थयन्त्यै कृतोऽञ्जलिः  
+--- गुणरत्नकोसम् १  
+
+shriyai samastacidacidvidhAnavyasanaM hareH a~NgIkAribhiraalokaiH saarthayantyai kRRito~njaliH --guNaratnakosam 1 Meaning as per Dr.V.N.VedAntha Desikan Swami: "This anjali, the supplicant posture of the two palms (of the hands) is submitted to the great MahA LakshmI. It is Her majestic look of approval that adds a meaning and a sense of fruition to the task of governance of the Universe, creating it, protecting it, etc., that the Lord achieves, at some strain,(let us say so!), as if He does all this only to please Her! The great creator functions for the pleasure and approval of Sri RanganAyakI! To Her, my anjali !".
 </details>
 </details>
 ## ०५ इणैयिल्लाविन्निशैयाऴ् कॆऴुमि
@@ -441,6 +710,41 @@ When will I see him?
 
 श्रीरङ्गद देवालयदल्लि भगवन्तनु इन्द्रनीलमणिय बण्णदवनागि शोभिसुत्ता शेषशयनदल्लि पवडिसिद्दानॆ. अवन सम्मुखदल्लि तुम्बुरनू नारदरू साटियिल्लद तम्म वीणॆगळिन्द देवगानवन्नु नुडिसुत्ता आनन्दवन्नु तुम्बिसि, तम्म भक्तिगौरवदिन्द कूडिद सेवॆयन्नु सल्लिसुत्तारॆ. भगवन्तन नाभियिन्द हुट्टिद दिव्यकमलदल्लि हुट्टिद चतुर्मुख ब्रह्मनू सह अल्लिगॆ बरुत्तानॆ. अनादियाद वेदशास्त्रगळल्लि अडगिरुव अनर्घवाद स्तोत्रगळिन्द भगवन्तनन्नु हॊगळि तन्न कृतज्ञतॆयन्नु व्यक्तपडिसुत्तानॆ. श्रीरङ्गवॆम्बुदे ऒन्दु सुन्दरवाद नगर. अदु सप्तप्राकारगळिन्द कूडिद्दु. महडिमनॆगळिन्दलू माळिगॆ मनॆगळिन्दलू अदु शोभिसुत्तदॆ. अल्लि नित्यवास माडुव श्रीरङ्गनाथनन्नु कण्डुकॊण्डु परमानन्ददिन्द तुम्बि तूगाडुव नन्न तलॆयन्नु अवन पादगळल्लि ऎरगुवन्तॆ नानु माडुवुदु ऎन्दिगो ऎन्दु हम्बलिसुत्तारॆ कुलशेखररु.
 </details>
+
+<details><summary>माधवक्कण्णन् (En)</summary>
+
+[[P27]] When will I be able to bow my head at the lotus feet of the Lord of Srirangam?
+
+इणैयिल्ला इऩ्ऩिचै याऴ् कॆऴुमि* इऩ्पत्-  
+तुम्पुरुवुम् नारतऩुम् इऱैञ्चि एत्त*  
+तुणैयिल्लात् तॊऩ् मऱैनूल् तोत्तिरत्ताल्*  
+तॊऩ्मलर्क् कण् अयऩ् वणङ्कि ओवातेत्त*  
+मणिमाट माळिकैकळ् मल्कु चॆल्व*  
+मतिळरङ्कत् तरवणैयिल् पळ्ळि कॊळ्ळुम्*  
+मणिवण्णऩ् अम्माऩैक् कण्टु कॊण्टु* ऎऩ्-  
+मलर्चॆऩ्ऩि ऎऩ्ऱुकॊलो वणङ्कुम् नाळे 1.5  
+
+iNaiyillaa innisai yaazh kezhumi yinbath thumpuruvum naarathanum iRainji yEththa thuNiyillaath thon maRainool thOththiraththaal thonmalark kaNN ayan vaNangi OvaathEththa maNimaada maaLikaikaL malgu selva madhiLarangath tharavaNaiyil paLLi koLLum maNivaNNan ammaanaik kaNdu koNdu yen malarsenni yenRukolO vaNangum naaLE 1.5 Thumburu Maharishi with his divine veena instrument and Sage Narada with his unmatched divine voice and musical veena play them offering praises to the Lord, and perform saashtAnga praNamams at the lotus feet of the Lord; And with the unparalleled Veda saasthrAs Chathurmukha BrahmA seated on the lotus flower arising out of the lotus navel of the Lord Sriman Narayanan, praises Him uninterruptedly with sthothras (verses); The Lord Sriranganathan, [[P28]] like a blue hued Gem, reclines on the AdhisEshan in the divine place of Srirangam, which is the center of and is surrounded by seven corridors (praakaaram)- when will I be able to approach Him at Srirangam and prostrate at His Feet, placing my head therein. When! O! When am I going to bow my head before the sacred feet of the Lord?
+
+When will I prostrate before you - Srirangam Kulasekara Azwar Thanks: Sri Murali Bhattar Sri Parasara Bhattar praises Lord of Srirangam in his SrirangarAja sthavam.. referring to this saptha prakaara (seven corridors)
+
+सप्तप्राकारमध्ये सरसिज मुकुळोद्भासमाने विमाने  
+[[P29]] कावेरी मध्यदेशे मृदुतरफणिराड्भोगपर्यङ्कभागे।  
+निद्रामुद्राभिरामं कटिनिकटशिरः पार्श्वविन्यस्तहस्तं  
+पद्माधात्रीकराभ्यां परिचितचरणं रङ्गराजं भजेऽहम्॥ -- श्री रङ्गनाथ स्तोत्रम् १  
+
+saptaprAkAramadhye sarasija mukuLodbhAsamAne vimAne
+
+kaaverI madhyadeshe mRRidutaraphaNirADbhogaparya~NkabhAge ।  
+
+nidrAmudrAbhirAmaM kaTinikaTashiraH paarshvavinyastahastaM
+
+padmAdhAtrIkarAbhyAM paricitacaraNaM ra~NgarAjaM bhajeham ॥  
+
+(shrI ra~NganAtha stotram 1)
+
+In the middle of the island formed by the two CauvEri rivers (koLLidam and Cauveri), in the center of the seven ramparts (PrAkArams), inside the lotus bud-like vimAnam known as Sriranga VimAnam (PraNavAkruthi VimAnam), the beautiful Lord RanganAthA rests in YoganidhrA with His right hand near His crown and the left hand at the left side in kaDi bhantham. At His Paadha Kamalam is seen Sri RanganAyaki pressing the tender feet of Her dear consort. AdiyEn salutes this auspicious subhAsrayam of Sri RanganAthan at Srirangam. [Translation by Sri Satakopan Swami, USA]
+</details>
 </details>
 ## ०६ अळिमलर् मेलयनरनिन्दिरनोडु
 
@@ -528,6 +832,55 @@ When will I see him?
 “ई बगॆय दिव्यस्वरूपनाद भगवन्तनन्नु \(श्रीरङ्गनाथनन्नु\) नोडि, कण्डुकॊण्डु, अदरिन्द नन्न मनस्सु भक्तिय अतिशयदिन्दलू
 
 आदर मत्तु आनन्दगळ अतिरेकदिन्दलू करगिहोगुवुदु खण्डित अन्थ सुसमय ननगॆ ऎन्दिगॆ बरुवुदो?”-हीगिदॆ कुलशेखरर हम्बल.
+</details>
+
+<details><summary>माधवक्कण्णन् (En)</summary>
+
+[[P29]] When am I going to develop the intense bhakti which would melt my heart?
+
+अळिमलर् मेल् अयऩ् अरऩ् इन्तिरऩोटु* एऩै-  
+अमरर्कळ्तम् कुऴुवुम् अरम्पैयरुम् मऱ्ऱुम्*  
+तॆळिमतिचेर् मुऩिवर्कळ्तम् कुऴुवुम् उन्तित्*  
+तिचैतिचैयिल् मलर्तूविच् चॆऩ्ऱु चेरुम्*  
+कळिमलर्चेर् पॊऴिलरङ्कत्तु उरकमेऱि*  
+[[P30]] कण्वळरुम् कटल्वण्णर् कमलक् कण्णुम्*  
+ऒळिमतिचेर् तिरुमुकमुम् कण्टु कॊण्टु* ऎऩ्-  
+उळ्ळमिक ऎऩ्ऱुकॊलो उरुकुम् नाळे  
+
+1.6 aLimalarmEl ayan aran indhiranOdu yEnai amararkaLthamm kuzhuvum arambaiyarum maRRum theLimathisEr munivarkaLthamm kuzhuvum undhith thisaithisaiyil malarthoovich chenRu sErum kaLimalarsEr pozhilarangaththu uragamERi kaNNvaLarum kadalvaNNar kamalak kaNNum oLimathisEr thirumugamum kaNdu koNdu yen uLLamika enRukolO urugum naaLE 1.6 All devathas are worshipping You Chathurmukha BrahmA-is seated on the lotus flower hummed by bees; Sivan, devendran and all other devas flock together pushing each other; they keep offering flowers on the way praising the Lord of Srirangam who is reclining and having His Yoga nidrA on ThiruvananthAzhwAn in Srirangam which is full of charming gardens with beautiful flowers. When will adiyEn be able to go to Srirangam and enjoy this Lord at Srirangam, the most beautiful and most wonderful Lord Sriranganathan with the divinely beautiful red lotus eyes and [[P31]] the moon like Thirumukha maNdalam (face) with an intense bhakti towards Him with my heart melting with the devotion?
+
+The same sentiment is also found in Sri Venkatesa SuprabhAtham
+
+ब्रह्मादयस्सुरवरास्समहर्षयस्ते  
+सन्तस्सनन्दनमुखास्त्वथ योगिवर्याः।  
+धामान्तिके तव हि मङ्गळवस्तुहस्ताः  
+श्रीवेङ्कटाचलपते तव सुप्रभातं॥ --- श्रीवेङ्कटेशसुप्रभातं २७  
+
+brahmAdaya:suravarAssamaharShayaste
+
+santa: sanandanamukhAstvatha yogivaryAH ।  
+
+dhAmAntike tava hi ma~NgaLavastuhastAH
+
+shrIve~NkaTAcalapate tava suprabhAtaM ॥  
+
+(shrI ve~NkaTesha suprabhAtaM 27)
+
+Oh Lord of Thirumalai! The great Ones like BrahmA, Honored Maharishis and MahA Yogis like Sanandana are waiting at Your forecourt with auspicious items like Mirror et al in their hands for Your SuprabhAdha Kaimkaryam. Please awaken! May this dawn be an auspicious one for Thee!
+
+This slOkam is a direct echo of the passages from eigth paasuram of ThoNdaradippodi AzhwAr's ThiruppaLLiyezucchi
+
+वम्पविऴ् वाऩवर् वायुऱै ऴवङ्क*  
+मानिति कपिलैयॊण् कण्णाटि मुतला,*  
+ऎम्पॆरुमाऩ् पटिक्कमलम् काण्टऱ्कु*  
+एऱ्पऩ वायिऩ कॊण्नटुऩ् मुऩिवर्,*  
+तुम्पुरु नारतर् पुकुन्तऩर् इवरो?*  
+[[P32]] तोऩ्ऱिऩऩ् इरवियुम् तुलङ्कॊळि परप्पि,*  
+अम्परतलत्तिल् निऩ्ऱु अकल्किऩ्ऱतु इरुळ्पोय्*  
+अरङ्कत्तु अम्मा!पळ्ळि ऎऴुन्तु अरुळाये.  
+(तिरुप्पळ्ळियॆऴुच्चि-8)  
+
+( - - Maanidhi KapilaiyoNN KaNNADi mudalA, EmperumAn paDikkamalam KaaNDarkku YerpanavAyina koNDu nann munivar Thumburu Naaradhar puhanthanar ivarO - - ) --ThiruppaLLiyezhuchchi 8
 </details>
 </details>
 ## ०७ मऱन्दिहऴुम् मनमॊऴित्तु
@@ -619,6 +972,24 @@ When will I see him?
 
 “ऎरडु मूरु वेळॆगळु”- ऎम्बुदन्नु “ऎरडु वेळॆ मत्तु मूरु वेळॆ”ऎन्दु अर्थ माडुत्तारॆ. मूरु वेळॆ ऎम्बुदु मूरु सन्ध्यॆगळु- उदय सन्ध्यॆ\(सूर्योदय काल\), मध्यसन्ध्यॆ \(मध्याह्न\) अस्तसन्ध्यॆ अथवा सायं सन्ध्यॆ\(सूर्य मुळुगुव काल\) ई कालदल्लि सन्ध्यावन्दनादि आह्नीकगळन्नु जपतपादिगळन्नु नडसुवुदु. उळिद “ऎरडु वेळॆगळु”ऎन्दरॆ उदयक्कू मध्याह्नक्कू नडुवण कालवाद “पूर्वाह्न” मत्तु सायं सन्ध्यॆगळ नडुवण काल “अपराह्न”. ई ऎरडु वेळॆगळल्लि भगवदाराधन अथवा अभिगमनवन्नू वेदशास्त्रादिग्रन्थगळ अध्ययनवन्नू अध्यापनवन्नू नडसुवुदु. हीगॆ, इडिय दिनवॆल्ला भगवच्चिन्तनॆयल्लिये काल कळॆयुवुदु-कालवन्नु सद्विनियोग माडुवुदु.
 </details>
+
+<details><summary>माधवक्कण्णन् (En)</summary>
+
+[[P32]] Oh Lord! When my eyes are going to shed tears of joy on seeing the beautiful Form of yours?
+
+मऱम् तिकऴुम् मऩमॊऴित्तु वञ्च माऱ्ऱि*  
+ऐम्पुलऩ्कळ् अटक्कि इटर्प् पारत् तुऩ्पम्-  
+तुऱन्तु,* इरु मुप्पॊऴुतु एत्ति ऎल्लै यिल्लात्-  
+तॊऩ्ऩॆऱिक् कण्* निलै निऩ्ऱ तॊण्टराऩ*  
+अऱम्तिकऴुम् मऩत्तवर् तम् कतियैप् पॊऩ्ऩि*  
+अणियरङ्कत् तरवणैयिल् पळ्ळि कॊळ्ळुम्*  
+निऱम् तिकऴुम् मायोऩैक् कण्टु ऎऩ् कण्कळ्*  
+नीर्मल्क ऎऩ्ऱुकॊलो निऱ्कुम् नाळे  
+
+1.7 maRam thigazhum manamozhiththu vancha maaRRi aimpulangaL adakki yidarp paarath thunbam thuRanthu, iru muppozhuthu yEththi yellai yillaath thonneRik kaNN nilai ninRa thoNdaraana aRamthigazhum manaththavar thamm kathiyaip ponni aNiyarangath tharavaNaiyil paLLi koLLum [[P33]] niRam thigazhum maayOnaik kaNNdu en kaNNkaL neermalka enRukolO niRkum naaLE 1.7 Controlling the mind which is capable of committing murder, torture and get angered easily, avoiding thereby toxic thoughts and action, keeping the five senses under their control and thus the consequential karmic diseases, and getting rid of their karma vaasanas as well, the devotees of the Lord performs the fivefold daily rituals with devotion and without fail, in the very spirit of bhagavath kaimkaryam; the goal and the end of these kind hearted bhAgawathAs is the Lord of Srirangam; when will adiyEn be able to see this Lord, the most beautiful One reclining majestically on AdhisEshan in the divine land of Srirangam with my eyes moist and shedding tears of Anandham, and stand in front of the Lord with folded hands?
+
+Sri Hanuman also is said to be present with folded hands and tears of joy rolling down his cheeks on hearing Raama naama whenever and wherever RamayaNa discourse takes place: Yatra yatra Raghunaatha keerthanam tatra tatra kritam hastaka anjalim Baashpa vaari paripoorNa lOchanam maaruthim namata Raakshasa anthakam
+</details>
 </details>
 ## ०८ कोलार्न्द नॆडुञ्जार्ङ्गम्
 
@@ -708,6 +1079,32 @@ When will I see him?
 
 भगवन्तन परिवार- पञ्चायुधगळु;अनन्त, गरुड, आञ्जनेय, विष्वक्सेन; मत्तु लक्ष्मीदेवि. भगवन्तनिगॆ शार्ङ्गवॆन्नुवुदु धनुस्सु, पाञ्चजन्यवॆम्ब शङ्ख, सुदर्शनवॆम्ब चक्र, कौमोदकी ऎम्ब गदॆ, मत्तु नन्दक ऎम्ब खड्ग- इवु पञ्चायुधगळु. अनन्त हासुगॆ; गरुड आञ्जनेय, विष्वक्सेनरु सदा सिद्धरागिरुव सेवानिरतरु. लक्ष्मीदेवि भगवन्तन वक्षस्थलवासिनि. आकॆ दयास्वरूपळु. भक्तनन्नु भगवन्तन बळिगॆ सेरिसुवुदरल्लि निपुणॆ. आकॆय दयॆये अदक्कॆ कारण.
 </details>
+
+<details><summary>माधवक्कण्णन् (En)</summary>
+
+[[P33]] When am I, the worst sinner, going to redeem my life?
+
+कोलार्न्त नटॆुञ् चार्ङ्कम् कूऩऱ् चङ्कम्*  
+कॊलैयाऴि कॊटुन् तण्टु कॊऱ्ऱ ऒळ्वाळ्*  
+कालार्न्त कतिक् करुटऩॆऩ्ऩुम् * वॆऩ्ऱिक् -  
+[[P34]] कटुम्पऱवै इवैयऩैत्तुम् पुऱञ्चूऴ् काप्प*  
+चेलार्न्त नटॆुङ्ऴकऩि चोलै चूऴ्न्त*  
+तिरुवरङ्क तरवणैयिल् पळ्ळि कॊळ्ळुम्*  
+मालोऩैक् कण्टु इऩ्पक् कलवि ऎय्ति*  
+वल्विऩैयेऩ् ऎऩ्ऱुकॊलो वाऴुम् नाळे  
+
+1.8 kOlaarndha nedun chaarngam koonaR sangam kolaiyaazhi kodunthaNdu koRRa oLvaaL kaalaarntha kathik karudanennum venRik kadumpaRavai ivaiyanaiththum puRanchoozh kaappa sElaarntha nedungazhani sOlai soozhntha thiruvaranga tharavaNaiyil paLLi koLLum maalOnaik kaNdu inbak kalavi yeythi valvinaiyEn enRukolO vaazhum naaLE 1.8 sarvasakthan reclining on adhiseshan bed (AzhwAr details the five divine weapons of the Lord herein) The strong divine [[P35]] bow- Saarngam along with its fiery arrows; The white most beautiful conch shell (Shankham) that is slightly bent and curved as if it is brimming with pride due to the wonderful bhagavad anubhavam; The most strongest divine chakrAyudham, the resplendent SudharsanAzhwAn, who can destroy the enemies effortlessly; The KaumOdhakI (GadhA) that spreads shivers of fear through the opponents; the bright, shining sword that glitters victoriously at all times (Naandhakam); the victorious GarudAzhwAn, the divine bird who flies with unparalled speed.
+
+All of them surround and serve Him at all times in the divine land of Srirangam which is surrounded by fertile fields and cool gardens. In this Srirangam lies Sri Ranganthan, Sarvaadhikan; Sarvagnan, Sarva shakthan reclining on Thiruvarangatthu aravNai (the bed of AdhisEshan) when will this worst and lowliest sinner be able to prostrate at the lotus feet of this Lord, enjoy the unmatched and unparalleled Anandham (ecstasy) and live in Srirangam? AzhwAr addresses himself as the worst sinner.. As he is still not able to go and enjoy seeing the divine Lord of Srirangam. This naichyAnusanthAnam is followed even by Acharyas.
+
+AaLavandhAr's 11th verse in Sthothra Rathnam starting with, "Na Ninthitam karma tadhasthi lokE sahasrasO YannamayAvdhAyee" is a case in point. Here, the great AachAryA cries out to Lord MukhundA: " O Lord ! There is not a sin that I have not committed tens of thousands of times. I do not know of any sin that I have not committed. All of these sins have now ripened and are ready to yield their fruits. At this time of desperation and terror, I stand before you screaming as to who is going to protect me.
+
+Swami Desikan states elsewhere: jaanan anaadhi vihithaan aparAdha vargaan [[P36]] Swamin bhayaath KIMAPI vakthumaham na saktha:
+
+Meaning:  
+
+Oh SarvesvarA! I AS THE BEARER OF LIMITLESS LOAD OF ANCIENT SINS am standing before you with terror in my mind and am dumb to describe your glories. I stand muted before you weighted down by my papa Raasis. Swami Desikan also has described himself in yet another sthothram as "Adharma pravaNAnAm agra skandha pravruttham agatamaana vipratheesAram maam". Here he describes himself as the one standing in the front row of unrighteous and as one, who has no compassion for fellow jeeva Raasis.
+</details>
 </details>
 ## ०९ तूराद मनक्कादल्
 
@@ -794,6 +1191,32 @@ When will I see him?
 <details><summary>गरणि-विस्तारः - DP_६५५ - ०९</summary>
 
 कुलशेखररु हम्बलिसुत्तारॆ- भगवन्तनल्लि नानारीतियल्लि भक्तिमाडुववरु भक्तरु. अवरिगॆ भक्तिय कार्यगळल्लिरुव आशॆगॆ मितिये इल्ल. भगवन्तनन्नु हॊगळि हाडुवुदरल्लि अवरिगॆ तृप्तियिल्ल. अन्थ भक्तर कूटदल्लि तानू कूडिकॊण्डु मैमरॆतु आनन्ददिन्द हाडुत्तिरुवाग, इतर भक्तरिगॆ अनुभववागुवन्तॆ, तानू आनन्दबाष्पवन्नु सुरिसबेकु. अदु मळॆयन्तॆ धाराकारवागि हरिदुबरुत्तिरबेकु. अदरिन्द\(भावनॆय अतिरेकदिन्द\) तन्न मनस्सु करगिहोगबेकु. अन्थ परिस्थितियल्लि सॊबगिनिन्द कूडिद पवित्रवाद श्रीरङ्गद देवालयदल्लि शेषशयनदल्लि पवडिसिरुव, पञ्चायुधगळिन्द सज्जागिरुव, भगवन्तनन्नु दर्शन माडिद कूडले, तन्न मनवुब्बि भक्तिय पारवश्यदिन्द नॆलद मेलॆ बिद्दु हॊरळाडि आनन्दिसि भक्तिय अतिरेकवन्नु तोरिसुव काल ननगॆ ऎन्दिगॆ लभिसुवुदो?
+</details>
+
+<details><summary>माधवक्कण्णन् (En)</summary>
+
+[[P36]] When am I going to roll on the ground of Srirangam?
+
+तूरात मऩक्कातल् तॊण्टर् तङ्कळ्-  
+कुऴाम् कुऴुमित्* तिरुप्पुकऴ्कळ् पलवुम् पाटि*  
+आरात मऩक्कळिप्पोटु अऴुत कण्णीर् -  
+मऴैचोर * निऩैन्तुरुकि एत्ति* नाळुम्-  
+चीरार्न्त मुऴवोचै परवै काट्टुम्*  
+तिरुवरङ्क तरवणैयिल् पळ्ळि कॊळ्ळुम्*  
+पोराऴि अम्माऩैक् कण्टु तुळ्ळि* इप्  
+पूतलत्तिल् ऎऩ्ऱुकॊलो पुरळुम् नाळे  
+
+1.9 thooraatha manakkaathal thoNdar thangaL kuzhaam kuzhumith thiruppukazhgaL palavum paadi aaraatha manakkaLippOdu azhutha kaNNeer mazhaisOra ninainthuruki yEththi naaLum seeraarntha muzhuvOsai paravai kaattum thiruvaranga tharavaNaiyil paLLi koLLum [[P37]] pOraazhi ammaanaik kaNdu thuLLi ip poothalaththil enRukolO puraLum naaLE 1.9 pOrAzhi ammAn - bhadrachalam ramar Joining the glorious congregation of BhAgawathAs, who never ever get satisfied to their heart’s content and are filled with love and devotion for the Lord; singing in praise of the Lord with the divine names reflecting the anantha kalyANa guNAs of the EmperumAn Sriya: Pathi Sriman Narayanan; due to which the mind gets even further desire to enjoy Him and with tears of joy rolling down the cheeks, contemplating the Lord Ranganathan every day and every moment, with their hearts melting in such a state; with the divine reverberations of the percussion instruments rhythmic musical sound that is similar to the oceanic waves. In such a most beautiful place and the divine land of Ranganathan, who has the strongest chakrAyudham, whose main duty is fight against the enemies.- Oh most beautiful and divine Lord Ranganatha! when will I be able to approach and prostate at Your lotus feet and dance with joy, sing in praise of You, with the heel and head touching the ground, and roll down on the earth with bhagavad anubhavams.
+
+[[P38]] Nammaazhwaar expresses the same in Thiruvaymozhi
+
+किटन्तुम् इरुन्तुम् ऎऴुन्तुम्* कीतम् पलपल पाटि*  
+नटन्तुम् पऱन्तुम् कुऩित्तुम्* नाटकम् चॆय्किऩ्ऱऩवे*.  
+(तिरुवाय्मॊऴि  
+
+5.2.4)
+
+kidandhum irundhum ezhundhum geetham palapala paadi, nadandhum paRandhum kuniththum naadagam seyginRanavE. 5.2.4 They dance and sing over Emperumaan's glories and are going everywhere to spread SrIvaishNavam. When these BhAgawathAs go around singing His Glories, at some places they settle down; at some places, they just stop by; some places they just pass by; they bend themselves, jump and dance with joy.
 </details>
 </details>
 ## १० वन् पॆरुवानहमुय्यव
@@ -890,6 +1313,28 @@ When will I see him?
 
 कुलशेखररु हम्बलिसुत्तारॆ-”श्रीरङ्गद पवित्रदेवालयद अङ्गळदल्लिरुव भक्तिय हॆच्चळद आनन्ददिन्द नलिदाडुव बलुदॊड्ड भक्तकूटवन्नू, कृपापूर्णनाद भगवन्तन्नू कण्डु, ऒडनॆये नानू अवरॊडनॆ कलॆतु अवरन्तॆये भक्तिजीवनवन्नु नडसुव काल ननगॆ ऎन्दिगॆ लभिसुवुदो?”
 </details>
+
+<details><summary>माधवक्कण्णन् (En)</summary>
+
+[[P38]] When am I going to reach the proximity of and be with the great adiyaars of the Lord?
+
+वऩ्पॆरु वाऩकम् उय्य अमरर् उय्य-  
+मण्णुय्य* मण्णुलकिल् मऩिचर् उय्य*  
+तुऩ्पमिकु तुयर् अकल* अयर्वु ऒऩ्ऱिल्लाच्-  
+चुकम्वळर* अकमकिऴुम् तॊण्टर् वऴा*  
+अऩ्पॊटु तॆऩ्तिचै नोक्किप् पळ्ळि कॊळ्ळुम्*  
+अणियरङ्कऩ् तिरुमुऱ्ऱत्तु अटियार् तङ्कळ्*  
+इऩ्पमिकु पॆरुङ्कुऴुवु कण्टु* याऩुम्-  
+इचैन्तुटऩे ऎऩ्ऱुकॊलो इरुक्कुम् नाळे  
+
+1.10 [[P39]] vanperu vaanagam uyya amarar uyya maNNuyya maNNulakil manisar uyya thunpamiku thuyar akala ayarvu onRillaach chugamvaLara agamagizhum thoNdar vaazha anpodu thenthisai nOkkip paLLi koLLum aNiyarangan thirumuRRaththu adiyaar thangaL inpamigu perunguzhuvu kaNdu yaanum isainthudanE yenRukolO irukkum naaLE 1.10 Enormous love towards vibheeshana (Thanks: Sri Murali Bhattar)
+
+In order to save the Brahma’s sathya lokam, Deva lokams and also the residents therein namely, Chathurmukha BrahmA, Devendran, et al; in order to save the Bhoomi (The Earth), and also the human beings therein; in order to dispel and remove the burden of paapams and to let the sukham grow further and further for the humanity; to save the Srivaishnavas who always rejoice [[P40]] enjoying and serving the Lord at all times, at all places and under all circumstances; with enormous love for His bhakthan Sri vaishnavan Sri VibheesanaazhwAn, facing the southern direction towards Srilanka. The Lord Sriman Narayanan is having His yoga nidrA, as Lord Sri RanganAthan in this most wonderful Srirangam. When will adiyEn be able to see the glorious huge goshti of ever joyful Srivaishnavas enjoying the Lord here in the sannidhi of Srirangam and be one among them to perform my anjali and obeisance to the Lord? When am I going to reach the proximity of the great adiyaars of the Lord?
+
+Bhagavath sangam and BhAgwathan sangam are very essential to be on track. One should always pray to be associated with Bhaagawathas. Thondaradippodi AzhwAr prays after waking up the Lord for serving the bhagawathas (the ardent devotees of the Lord Sriman Narayanan; The Paramaikaanthins). These bhAgwathas even forget their own home and remember always their prANa nAthan Sriman Narayana.
+
+AndAL also mentions in Thiruppaavai (27th verse): Koodi irundhu kuLirndhElOr empaavaay: After our ArAdhanam to You and Nappinnai and offering Sakkarai pongal (milk rice- ksheerAnnam) full of ghee with the ghee (when eaten by You and later by us as Bhagavad prasdham) rolling down the wrist towards the elbows Having You and Nappinnai in the middle of us, we will all eat the ksheerAnnam sitting around you on all sides.. like Srivaikuntam. Let us all talk, tease each other, be united with all BhAgawathas and in the group of BhAgawathas at all times and enjoy your divya mangaLa vigraham and enjoy being under your cool, compassionate glances at all times. Please bless us for the same
+</details>
 </details>
 ## ११ तिडर् विळङ्गु
 
@@ -985,6 +1430,26 @@ Lord of Southern Thiruvarangam.
 <details><summary>गरणि-अडियनडे - DP_६५७ - ११</summary>
 
 इरुळ्, वायॆम्मान्, माविनै, इणै, अळि, मरन्, कोल्, तूरा, वन्, तिडर्, \(तेट्टरु\)
+</details>
+
+<details><summary>माधवक्कण्णन् (En)</summary>
+
+[[P40]] Those who recite these ten on Srirangam will be blessed to attain His Lotus Feet,for sure!
+
+[[P41]] तिटर् विळङ्कु करैप् पॊऩ्ऩि नटुवु पाट्टुत्*  
+तिरुवरङ्क तरवणैयिल् पळ्ळि कॊळ्ळुम्*  
+कटल्विळङ्कु करुमेऩि अम्माऩ् तऩ्ऩैक्*  
+कण्णारक् कण्टु उकक्कुम् कातल् तऩ्ऩाल्*  
+कुटैविळङ्कु विऱल्ताऩैक् कॊऱ्ऱ वॊळ्वाळ्*  
+कूटलर्कोऩ् कॊटैकुलचेकरऩ् चॊऱ्चॆय्त*  
+नटैविळङ्कु तमिऴ्मालै पत्तुम् वल्लार्*  
+नलन्तिकऴ् नारणऩ् अटिक्कीऴ् नण्णुवारे (2)  
+
+1.11 thidar viLangu karaip ponni naduvu paattuth thiruvaranga tharavaNaiyil paLLi koLLum kadalviLangu karumEni ammaan thannaik kaNNaarak kaNduhakkum kaathal thannaal kudaiviLangu viRalthaanaik koRRa voLvaaL koodalarkOn kodaikulasEkaraN choRseytha nadaiviLangu thamizhmaalai paththum vallaar nalanthigazh naaraNan adikkeezh naNNuvaarE 1.11 The small islets are found in between and the Cauveri river flows in crystal clear water stream; On the bank, in Srirangam, reclines on AdhisEshan, Lord Sri Ranganathan like the blue hued large ocean with dark dhivya mangaLa vigraham and is most devotedly and lovingly called Periya PerumAl. With an intense desire to see Him and enjoy His divine beauty in its entirety with the physical eyes, Kulasekara, the victorious king, the repository of audhAryam, has sung these verses in sweet Tamil. Those who are able to recite these verses will certainly be blessed to attain the lotus Feet of Sriman Narayanan. Swamy Desikan in the phala sruthi verse of Bhagavad dhyAna sOpAnam, says: [[P42]] "May these verses impart deep devotion to the reciter! That itself will be the significant fruit indeed That can elevate a person from the mundane life for sure".
+
+Lowly gifts and worldly pleasures are unfit to be sought from the Omnipotent and Omniscient Lord; None would go and ask the king for a kilo of vegetables. Alavandhaar, Ramanuja, Desikan and all AzhwArs and Acharyas have opted only for an intense devotion towards Him as the fruit and nothing else. Others are not to be sought, especially because He (the Omniscient) would Himself know what would benefit us (from His view point).
+
+[[P43]] 2nd Decad - इरण्टाम् पत्तु
 </details>
 </details>
 

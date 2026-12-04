@@ -2,6 +2,7 @@
 title = "०६ पर-मत-निरासः"
 
 +++
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 १२. एवम् ईश्वराङ्गीकारात्   
@@ -11,6 +12,8 @@ title = "०६ पर-मत-निरासः"
 योग-पाशुपत-नैयायिक-मत-निरासः -  
 तैः निमित्त-मात्रेश्वराङ्गीकारात् । 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
@@ -48,10 +51,21 @@ title = "०६ पर-मत-निरासः"
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+12. By accepting Īśvara in this manner, the views of the atheistic Sāṃkhyas, certain Mīmāṃsakas, and similar schools are rejected.
+</details>
 
 <details><summary>मूलम्</summary>
 
 १२. एवम् ईश्वराङ्गीकारात् निरीश्वरसाङ्ख्यमीमांसकादिमतनिरासः । तस्यैव उपादानत्वस्वीकरात् योगपाशुपतनैयायिकमतनिरासः - तैः निमित्त- मात्रेश्वराङ्गीकारात् ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+12. By admitting Īśvara in this manner, the views of non-theistic Sāṃkhya, certain Mīmāṃsā schools, and others are rejected. Since this doctrine also accepts Īśvara Himself as the material cause, it rejects the doctrines of Yoga, Pāśupata, Nyāya, and others who grant Him only efficient causality.
+</details>
+
 </details>
  
 
@@ -61,6 +75,8 @@ title = "०६ पर-मत-निरासः"
 कर्तृत्व-प्रेरकत्व-नियन्तृत्व-प्रकाशयितृत्व+अनुमन्तृत्व-सहकारित्वोदासीनत्वादिकम् अप्य्  
 उपपद्यते ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
@@ -73,9 +89,21 @@ title = "०६ पर-मत-निरासः"
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+By accepting Īśvara Himself also as the material cause, the views of Yoga, Pāśupata, Nyāya, and related systems are rejected, for those systems accept Īśvara only as an efficient cause. Just as Īśvara is both the material and efficient cause of the universe, so too He can appropriately be described, in relation to the effect, as agent, impeller, ruler, revealer, helper, and even as remaining detached.
+</details>
+
 <details><summary>मूलम्</summary>
 
 ईश्वरस्य कार्यम् प्रत्युपादानत्वनिमित्तत्ववत् कर्तृत्वप्रेरकत्वनियन्तृत्वप्रकाशयितृत्व(+अनुमन्तृत्व)सहकारित्वोदासीनत्वादिकम् अप्युपपद्यते ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+Because the Lord is both material and efficient cause, it is coherent to describe Him as agent, impeller, regulator, revealer, auxiliary, and, in another respect, as unaffected or detached from the defects of the produced world.
+</details>
+
 </details>
 
 
@@ -88,6 +116,8 @@ title = "०६ पर-मत-निरासः"
 न निर्विकार-श्रुति-विरोधः। 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>शिवप्रसादः (हिं)</summary>
 
 जिस प्रकार बालत्व, यौवनत्व आदि विकार शरीर में होते हैं, उसके अधिष्ठाता आत्मा में नहीं, उसी प्रकार चेतनाचेतनशरीरक परमात्मा [[२३९]] का भी उसके निर्विकारत्व प्रतिपादिका श्रुतियों से कोई विरोध नहीं होता है । 
@@ -98,11 +128,21 @@ title = "०६ पर-मत-निरासः"
 जिस प्रकार बालत्व, युवत्व आदि अवस्थाएँ शरीर में होती हैं, किन्तु शरीरी आत्मा निर्विकार बना रहता है, उसी प्रकार परमात्मा के शरीरभूत चेतनाचेतनों में जो दोष होते हैं, उन दोषों से उनके आत्माभूत परमात्मा से सम्पर्क नहीं होता है । अतएव चेतनाचेतनों में विकार होने पर भी उनके आत्मभूत परमात्मा में कोई भी विकार नहीं होता है । अतएव परमात्मा को निर्विकार बतलाने वाली श्रुतियों से चेतनाचेतनात्मा परमात्मा को मानने में कोई भी विरोध नहीं होता है । 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
 
+13. Just as defects belonging to childhood, youth, and other bodily states belong to the body and not to the embodied individual self, so the defects belonging to conscious and non-conscious entities that constitute the body of the Supreme Self do not belong to Him.
+</details>
 
 <details><summary>मूलम्</summary>
 
 १३. बाल्ययौवनावस्थादयो दोषा यथा शरीरगताः, न तु शरीरिणि जीवे; एवं चिदचिच्छरीरिणः परमात्मनोऽपीति न निर्विकारश्रुतिविरोधः। 
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+13. Defects connected with the states of childhood, youth, and so forth belong to the body and not to the embodied self. In the same way, the defects belonging to conscious and non-conscious entities, which constitute the body of the Supreme Self, do not attach to Him.
+</details>
+
 </details>
 
 
@@ -113,6 +153,8 @@ title = "०६ पर-मत-निरासः"
 जगच्-छरीर ईश्वरस्  
 तद्-गत-दोषैर् असंस्पृष्टश् च ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
@@ -140,10 +182,21 @@ title = "०६ पर-मत-निरासः"
 अतएव जगत् परमात्मा का शेष है ।
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+Hence there is no conflict with scriptural statements that Brahman is immutable. Since the defining characteristics of body - being invariably supported, controlled, and existing as *śeṣa* - are present in the universe, Īśvara is the One whose body is the universe, while remaining untouched by the defects present in that body.
+</details>
 
 <details><summary>मूलम्</summary>
 
 नियमेन तदाधेयत्वविधेयत्वशेषत्वादेः शरीरलक्षणस्य जगति विद्यमानत्वात् जगच्छरीरी/जगच्छरीर ईश्वरस् तद्गतदोषैरसंस्पृष्टश्च ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+The doctrine that the universe is His body therefore does not conflict with scriptural passages declaring Brahman to be changeless. Since the universe exhibits the defining characteristics of a body - being invariably supported by, controlled by, and existing for the sake of its indwelling self - Īśvara is the Self whose body is the universe, yet He remains completely untouched by the defects belonging to that body.
+</details>
+
 </details>
 
 

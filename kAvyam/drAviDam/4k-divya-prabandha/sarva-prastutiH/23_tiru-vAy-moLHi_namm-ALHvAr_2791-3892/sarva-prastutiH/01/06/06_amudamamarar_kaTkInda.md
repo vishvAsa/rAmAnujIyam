@@ -48,4 +48,148 @@ carrying a shining discus gave nectar to the gods:
 
 भगवन्तनु परम उदारि. परमोपकारि. परमसमर्थ सर्वेश्वर. अत्यन्त भोग्य. अवनन्नु आश्रयिसि उद्धारगॊळ्ळलेबेकु.
 </details>
+
+<details><summary>आऱायिरप्पडि (तिरुक्कुरुगैप्पिराऩ् पिळ्ळाऩ्)</summary>
+
+(अमुदम्) आश्रितवत्सलऩाय्, आश्रितर्क्कु आत्मदानम् पण्णुम् स्वभावऩाय्, निरवधिकतेजोविशिष्टऩै तिरुवाऴियै एन्दिऩ अऴगाले अम्रुदत्तिऱ् काट्टिलुम् परमभोग्यऩायिरुन्दवऩुडैय तिरुवाऴियुम् कैयुम् कण्डु वैत्तु, सिलर् अतिक्षुद्रमाऩ प्रयोजनान्तरङ्गळैक् कॊण्डु पोवदे! ऎऩ्ऩ भाग्यहीनरो!” ऎऩ्ऱु कॊण्डु, कीऴ्प्पाट्टिल् प्रस्तुतमाऩ प्रयोजनान्तरार्थिकळुडैय इऴवै अनुसन्धित्तु इऩ्ऩादागिऱार्। ६।
+</details>
+
+<details><summary>ऒम्बदिनायिरप्पडि (नञ्जीयर्)</summary>
+
+**अमुदम् अमरर्गट् कीन्द\*  
+निमिर्सुडर् आऴि नॆडुमाल्\*  
+अमुदिलुम् आऱ्ऱ इऩियऩ्\*  
+निमिर्दिरै नीळ्गड लाऩे**
+
+**अव--** आऱाम् पाट्टिल् – निरदिशय भोग्यऩाऩ ऎम्बॆरुमाऩै उपायमागप् पऱ्ऱि प्रयोजनान्दरङ्गळैक्कॊण्डु अगलुगिऱवर् कळै इगऴ्गिऱार्।
+
+**व्या--** (अमुदम् ऎऩ्ऱु तॊडङ्गि) “क्षुद्रपुरुषार्थत्तै अपेक्षिक्किऱार्” ऎऩ्ऱु इगऴादे, देवर्कळुक्कुक् कडलैक् कडैन्दु अम्रुदत्तैक् कॊडुप्पदुम् सॆय्दु, निरवधिक तेजस्कमाऩ तिरुवाऴि यैयुडैयवऩुमाय्, आश्रयित्त मात्रत्तिले अतिव्यामुग्धऩाऩ वऩ्, अवर्गळ् भोग्यमाकप् पऱ्ऱुगिऱ अम्रुदत्तिऱ्काट्टिलुम् निरवधिकभोग्यऩ्।
+(निमिर्दिरै नीळ् कडलाऩे) धूरस्थऩऩ्ऱिक्के, इवर्गळ् आसैप्पट्ट अम्रुदम् पिऱन्द कडलिले, आश्रयिप्पार्क्कु उऱुप्पाम्बडि कण्वळर्न्दरुळुगिऱवऩ्।
+</details>
+
+<details><summary>पऩ्ऩीरायिरप्पडि (वादिकेसरि-जीयर्)</summary>
+
+** प** – अनन्तरम्, प्रयोजनान्दरबरर्क्कु अपेक्षिदबलत्तैक् कॊडुत्तु, अनन्यर्क्कु अदिशयिदबोक्यम् ताऩेया मॆऩ्गिऱार्।
+
+ अमरर्गट्कु – (सावामैक्कु आसैप्पट्ट) तेवर्गळुक्कु, अमुदम् – (अदुक्कु मरुन्दाऩ) अम्रुदत्तै, ईन्द – कॊडुत्तवऩाय्, निमिर् सुडर् – वळरुगिऱ सुडरैयुडैय, आऴि – तिरुवाऴियैयुडैयऩाय्, नॆडुमाल् – निरवदिगमाहात्म्ययुक्तऩुमाय्क् कॊण्डु, निमिर् – (तऩ्ऩोट्टै स्पर्शत्ताले) वळर्न्दुवरुगिऱ, तिरै – तिरैगळैयुडैत्ताय्, नीळ् – (तऩ्ऩुडैय पॆरुमैक्कीडाऩ) परप्पैयुडैय, कडलाऩ् – तिरुप्पाऱ्कडलिले कण्वळर्न्दरुळुगिऱवऩ्, अमुदिलुम् – (अक्कडलिऱ्पट्ट) अम्रुदत्तिलुम्, आऱ्ऱ इऩियऩ् – मिगवुम् इऩियऩ्। कडलिले तोऱ्ऱियिरुक्कच् चॆय्दे, कडैन्द अम्रुदत्तुक्कुम् किडन्द अम्रुदत्तुक्कुम् वासि यिरुक्किऱबडि।
+</details>
+
+<details><summary>ईडु (३६०००-पडि)</summary>
+
+<details><summary>ईडु (मणिप्रवाळम्)</summary>
+
+**ईडु** – आऱाम् पाट्टु। “अवऩ्बडि इदुवायिरुक्क, अवऩै विट्टु प्रयोज नत्तैक् कॊण्डु अगलुवदे!” ऎऩ्ऱु प्रयोजनान्दरबरराऩ देवर्कळै निन्दिक्किऱार्।
+
+ (अमुदम् अमरर्गट्कु ईन्द) “ऎऩ्ऩ परमोदारऩो!” ऎऩ्गिऱार्। “नी वेण्डा, ऎङ्गळुक्कुच् चावामैक्कुप् परिहारम् पण्णित्तरवेणुम्” ऎऩ्ऱवर्गळुक्कु अवर्गळ् उगन्द पदार्त्तत्तैक् कॊडुत्तुविडुवदे!
+
+ अवर्गळ् प्रयोजनत्तै अरुवरुत्तु, ताम् उगन्द प्रयोजनत्तुक्कु उण्डाऩ व्यावृत्ति सॊल्लुगिऱार्, – (निमिर् सुडराऴि नॆडुमाल्) इवरुडैय अम्रुदमिरुक्किऱबडि। ‘नाल्दोळ् अमुदु’ (६-१०-९) इऱे इवर्क्कु अमुदु;
+“अमुदॆऩ्ऱुम् तेऩॆऩ्ऱुम् आऴियाऩॆऩ्ऱुम्” (इरण्डाम् तिरुवन्दादि – ८५) ऎऩ्ऱु कैयुम् तिरुवाऴियुमायिऱे इरुप्पदु इवरुडैय अम्रुदम्। इवर्गळ् प्रयोजनत्तैत् तलैक्कट्टिक्कॊडुक्कैयाले उण्डाऩ पुगर् तिरुवाऴियिले तोऱ्ऱुम्बडि इरुक्कै। (नॆडुमाल्) “नम्बक्कलिले कॊळ्ळप्पॆऱ्ऱोमे वेऱॊरु प्रयोजनमागिलुम्!” ऎऩ्ऱु पण्णिऩ व्यामोहादिशयम्।
+
+ (अमुदिलुम् आऱ्ऱविऩियऩ्) इवर्गळ् वासियऱिवर्गळागिल् इवऩैक् किडीर् पऱ्ऱ अडुप्पदु। नम्बि तिरुवऴुतिनाटुदासर्, “इद्देवजाति वॆऱुम् मरैयो? ‘उप्पुच्चाऱु किळऱुवदु ऎप्पोदो?’ ऎऩ्ऱु कविऴ्न्दु पार्त्तुक् किडप्पदे, इवऩ् अऴगैयुम् भोग्यतैयैयुम् विट्टु!” ऎऩ्बराम्। आऱ्ऱ इऩियऩ् – मिगवुम् इऩियऩ्। (निमिर्दिरै नीळ्गडलाऩे) “असन्निहितऩ्” ऎऩ्ऱुदाऩ् विडुगिऱार्गळो? अव्वम्रुदम् पडुगिऱ कडलिलेगिडीर् अवऩ् साय्न्दरुळिऱ्ऱु। तऩ् वासियऱियादिरुप्पार्क्कुम् ऎऴुप्पिक् कार्यङ् गॊळ्ळलाम्बडि कण्वळर्न्दरुळुगिऱवऩ्। “ताळुम् तोळुम् मुडिगळुम् समऩिलाद पलबरप्पि” (८-१०-८) ऎऩ्गिऱबडिये कण्वळर्न्दरुळुगैक्कु ईडाऩ परप्पैयुडैत्ताय्, स्वचन्निधानत्ताले तिरैक्किळप्पत्तैयुडैत्ताऩ कडलिलेयायिऱ्ऱु साय्न्दरुळिऱ्ऱु। “मालुम् करुङ्गडले! ऎऩ् नोऱ्ऱाय्” (मुदल् तिरु। १९) ऎऩ्ऩक्कडवदिऱे।
+</details>
+
+<details><summary>ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+
+<details><summary>अवतारिका - ६</summary>
+
+तस्य स्वभाव एवम्-भूतः,
+- तस्य स्वभाव एवम्-भूतः तं विहाय प्रयोजनम् आदाय गच्छन्ति
+हन्तेति प्रयोजनान्तर-परान् देवान् निन्दति ।
+
+</details>
+
+<details><summary>मूलम् - ६</summary>
+
+अमृतम् अमराणां दत्तवान्, विकसत्-तेजश्-चक्रो महा-व्यामोहः । अमृताद् अप्य् अतिभोग्यः, उत्तुङ्ग-तरङ्ग-महस्-समुद्रवान् ॥ ६ ॥
+
+</details>
+
+<details><summary>टीका - ६</summary>
+
+अमृतम् अमराणां दत्तवान् कीदृशः परमोदारो ऽयम् ? इत्य् आह । "भवान्न् अपेक्षितः अस्माकं मरण-परिहारं कृत्वा ददातु" इति वदतां तद्-अभीष्ट-पदार्थं दत्त्वा तान् अत्यजत् । तेषां प्रयोजनम् अशुद्धम् उक्त्वा ततः स्वाभिमत-प्रयोजनस्य व्यावृत्तिम् आह विकसत्-तेजश्-चक्रो महा-व्यामोहः - अस्येदम् अमृतम् "चतुर्भुजामृतं" (स॰ ६.१०.६) खलु अस्यामृतम् । "अमृतम् इति मध्व् इति चक्रीति" (द्वितीयतिरुअं॰ ८५) चक्र-पाणिः खल्व् अस्यामृतम् । एतत्-प्रयोजन-निर्वर्तन-जा रुचिः, श्री-सुदर्शने प्रकाशते । महा-व्यामोहः - अन्यद् अपि किंचित्-प्रयोजनम् एतैर् मत्तो ऽवाप्तम्, अहो-भाग्यम् इति कृतो व्यामोहातिशयः । अमृताद् अप्य् अतिभोग्यः - एतेषां वैलक्षण्य-ज्ञानम् अस्ति चेद् एतस्य खल्व् अवलम्बनम् उचितम् । नम्वि-तिरुवलुतिनाडु-दासः "इयं देव-जातिः केवल-गवयः किम् ? लवण-सारः कदोद्गच्छेद् इति अधो-मुखम् अवलोकयन्ती तिष्ठति, अस्य सौन्दर्यं भोग्यतां च विहाये" त्य् अवोचद् इति श्रुतम् । अतिभोग्यः - अत्यन्त-भोग्य-भूतः । उत्तुङ्ग-तरङ्ग-महा-समुद्रवान् - "असन्निहितः" इति किं त्यजन्ति ? तद्-अमृतोद्भव-स्थले समुद्रे खल्व् अयम् शेते । स्व-वैलक्षण्यम् अजानताम् अप्य् उद्बोध्य कार्यं कारयितुं योग्यतया निद्राति सः । "चरणौ भुजान् शिरांसि चासदृशानि बहूनि बहुधा प्रसार्य" (स॰ ८.१०.८) इत्य् उक्त-रीत्या असम्मर्द्दे शयनापेक्षित-वैशाल्यवति स्व-सन्निधानेन तरङ्गोद्गमन-वति समुद्रे खल्व् अयम् शेते । "व्यामुग्धश्यामसमुद्र किमनुष्ठितवान्" (प्रथम तिरुअं॰ १६) इत्य् उच्यते खलु ॥ ६ ॥
+
+[[P142]]
+
+</details>
+
+<details><summary>हिन्दी - ६</summary>
+
+भावार्थ — भगवान् का स्वभाव उपर्युक्त प्रकार से सुमधुर है, अहो ! उन्हें छोड़ तुच्छ फल प्राप्त कर लोग चले जाते हैं; यह कहते हुए स्वार्थी देवताओं की निन्दा करते हैं ।
+
++ समुद्र का मथन कर देवों को अमृत पिलाने वाले, जाज्वल्यमान चक्र को धारण करने वाले, असीमित वैभव वाले तरङ्गों से आवृत सागर पर शयन करने वाले भगवान् अमृत से भी अत्यन्त भोग्य हैं ॥ ६ ॥
+
+</details>
+</details>
+
+<details><summary>ईडु (Rangaswami en)</summary>
+
+**1.6:6. The Devas’ desire to enjoy the ulterior benefits only**
+
+**Transliteration**
+
+> “Amutam amararkaṭku īnta nimircuṭar āḻi neṭumāl  
+> amutilum āṟṟa iṉiyaṉ nimirtirai [[nīḷkaṭa lānē|nīḷkaṭa lāṉē]]”.
+
+**Verbal Translation**
+
+Amutam: the ambrosia; amararkaṭku: to the Devas; īnta: gave; nimircuṭar: the glowing radiant; āḻi: the discus; neṭumāl: Neṭumāl; amutilum āṟṟa iṉiyaṉ: the sweeter than ambrosia; nimirtirai: the deep ocean of broad and raising waves; [[nīḷkaṭalānē|nīḷkaṭalāṉē]]: He reclines in the deep ocean.
+
+**Translation**
+
+> ‘The Lord is sweeter than ambrosia. He, the Neṭumāl gave ambrosia to the Devas. He reclines in the deep ocean of broad and raising waves, with a glowing radiant discus in hand’.
+
+**1.6:6.1. Introduction: The Lord Śrīman Nārāyaṇa alone is the enjoyable**
+
+Since the Lord Śrīman Nārāyaṇa alone is most enjoyable, Nammāḻvār disregards the Devas, who, by leaving the enjoyment of auspicious qualities of the Lord, desires to enjoy the other benefits.
+
+**1.6:6.2. Commentary**
+
+**1.6:6.2.1. The Lord gives the ambrosia to the Devas for their immortality**
+
+‘He gave ambrosia to the Devas’. Through this utterance the Āḻvār praises the Lord as, ‘what a generous personality, the Lord is?’. When the Devas asked, ‘Oh, the Lord! We don’t need of you, but, give a thing, which helps us for immortality’, the Lord, by giving ambrosia fulfilled their wish. Though the Devas don’t have desire to enjoy the divine qualities of the Lord, but, He as generous personality and as the Lord of all, readily fulfilled their ambitions. ‘Neṭumāl with a glowing radiant discus in hand’. This spiritual conditions of the Lord is nectar to the Āḻvār. As stated, ‘my soul’s ambrosia’[^1_6_37], indeed He is ambrosia to the Āḻvār. More specifically, as expressed, ‘the ambrosial Lord, extolled as the sweet nectar, the [[discuswielder|discus-wielder]]’[^1_6_38], the Lord holds the holy discus in His hand. The glory of fulfilling the ambition of the Devas made the Lord’s discus to glow with radiance.
+
+[^1_6_37]: “Nāl tōḷ amutē! eṉatu uyirē!” - TVM 6.10:9.
+
+[^1_6_38]: “Amutu eṉṟum, tēṉ eṉṟum, [[āḻyāṉ|āḻiyāṉ]] eṉṟum” - Iraṉṭām Tiruvantāti 85.
+
+[[P77]]
+
+So, the Āḻvār praises the Lord, ‘glowing radiant discus’. ‘He, the Neṭumāl’. Instead the Devas went for others for their needs, they asked the ulterior benefit from the Lord and got ambrosia for their immortality. Since, the Lord mesmerized the Devas by giving ambrosia, the Āḻvār astonishingly praised Him as, ‘He, the Neṭumāl’.
+
+**1.6:6.2.2. The Lord reclines in the milky ocean, where the nectar found out**
+
+‘The Lord is sweeter than ambrosia’. If the Devas know the difference between the Lord and ambrosia, they would have catch hold of the Lord’s holy feet. In this context, the Lord’s devotee, named Nambi Tiruvaḻuti Dāsar[^1_6_39] sarcastically comments upon the Devas as, ‘are these Devas are like deers?[^1_6_40]. Instead of enjoying the sweetness and the beauty of the Lord, they focused their attention towards the salt water’[^1_6_41]. ‘He reclines in the deep ocean of broad and raising waves’. The Āḻvār through this statement conveys the message as, ‘are the devotees not thinking the Lord because of His lack of proximity?’. It is not so, because He reclines in the deep ocean of broad and raising waves only, where the nectar is found out. So, he praises the Lord as, ‘He, the ocean (Kaṭalāṉ)’. It explicates the fact that, though the devotees are not understanding His glories, He is readily available to them and He at anytime can woke up from the reclining posture and do the necessary things to fulfill their desired issues. Moreover, as the Āḻvār affirmed, ‘He made the ocean and spread His peerless form on it’[^1_6_42], the Lord has created the ocean, which is extended as such for the Lord to recline upon. In this place, since the Lord reclines upon the ocean, the Āḻvār comments it as, ‘the deep ocean of broad and raising waves’. Appropriately Poykaiyāḻvār also praises the reclining Lord upon the ocean as, ‘Oh! The dark ocean! What penance earned you this good fortune?’[^1_6_43].
+
+[^1_6_39]: Nambi Tiruvaḻutināṭu Dāsar - He is one of devotees of the Lord Śrīman Nārāyaṇa.
+
+[^1_6_40]: The Commentator, by using the Tamiḻ word, ‘marai’ mentioned the deer.
+
+[^1_6_41]: Salt water - the ambrosia.
+
+[^1_6_42]: “Tāḷum tōḷum, muṭikaḷum camaṉ ilāta palaparappi” - TVM 8.10:8.
+
+[^1_6_43]: “Mālum karuṅ kaṭalē! eṉ nōṟṟāy” - Mutal Tiruvantāti 19.
+</details>
+</details>
+
+<details><summary>कुम्भकोणाण्डवऩ्</summary>
+
+६-अमुदममरर्गट् कीन्द-परम पोक्कियऩाऩ विवऩैये आच्रयित्तुच् चिलर् पिरयोजऩान् दरङ्गळैक् कॊण्डुबोगिऱवर्गळै निन्दिक्किऱार्। ' ‘निमिर् तिरै नीळ् कड लाऩ्'' इवऩुडैय स्पर्सत्ताले मेऩ्मेलुम् किळरुगिऱ अलैगळै युडैय समुत्रत्तिले इरुक्कुमवऩ्, ''अमुदम् अमरर्गट्कीन्द' तऩ्ऩैक् केट्कामल् सावामैक्कु अम्रुदम् तरवेणुम् ऎऩ्ऱु केट्ट तेवर्गट्कुक् कडलैक् कडैन्दु अम्रुदत्तैक् कॊडुत्ताऩ्। ‘निमिर् सुडराऴि' अदऩाल् मिगुन्द तेजस्ससयुडैय सक्रायुदत्तैत् तरित्तवऩ् वेऱु पलत्तैक् केट्टालुम् नम्मिडम् केट्टुप् पॆऱ्ऱार्गळे ऎऩ्ऱु अवर्गळिडत्तिल् वियामो हमुळ्ळवऩ्: नॆडुमाल्, अवऩ् अव्वम्रुदत्तैक् काट्टिलुम् मिगवुम् पोक्यऩ्। इवरम्रुदम् नाऱ्ऱोळमुदु, अमुदॆऩ्ऱुम् तेऩॆऩ्ऱुम् आऴियाऩॆऩ्ऱुम् पेसप्पडुमवऩ्। तऩ् तारुम् मुडिगळुम् समरिलाद पल परप्पि अदे कडलिल् कण्वळर्न्दिरुक्किऱाऩ्, अवऩैप् पेणादे अम्रुदत्तै विरुम्बिऩार्गळे ऎऩ्ऱु निन्दिक्किऱार्।
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः</summary>
+
+अन्य पक्तरैयुम् विडुवदिल्लै, अनन्यबक्तरुक्कु ओरमुदु ताऩॆऩ्बदै विरित्तुरैक्किऱार् -  
+६। अमुदममरर्गट्कीन्द निमिर्सुडराऴि नॆडुमाल्  
+अमुदिलुमाऱ्ऱ इऩियऩ् निमिर्दिरै नीळ्गडलाऩे। (६१)  
+निमिर् तिरै नीळ् कडलाऩ् - किळर्न्द अलैगळैयुडैय नीण्ड कडलिऱ् पळ्ळि कॊण्डवऩ्  
+अमार्गट्कु - अमरर्गळाग वेण्डुमवर्क्कु  
+अमुदम् ईन्द - कडलमुदम् कॊडुत्तरुळिऩ  
+निमिर् सुडर् - मेलॆऴुम् ज्वालैगळैयुडैय  
+आऴि - तिरुवाऴियै युडैयऩुम्,  
+नॆडुमाल् - नीण्ड विया मोहमुडैयऩुमाय्  
+अमुदिल् उम् - कडलमुदत्तैक्काट्टिलुम्  
+आऱ्ऱ इऩियऩ् - मिक्क पोक्यमाऩवऩ्।  
+पक्तर्गळायिरुन्दुम् तेवदैगळ् अनन्यबक्तरागविल्लै। मिगवुम् नीण्डुम् अगऩ्ऱुम् इरुत्तलालुम् अवऩदु सेर्क्कैयालुम् मेऩ्मेल् अलैगळ् किळर्न्दोङ्गुम् तिरुप्पाऱ् कडलिल् ताळुम् तोळुम् मुडिगळुमाऩ समऩिलाद पल अवयवङ्गळाऩ तिरुमेऩियै नऩ्गु परप्पिप् पळ्ळिगॊण्डरुळुम् नॆडुमालै अवर्गळ् तिरुप्पळ्ळि यॆऴुप्पिऩार्गळ्। ऎऩ्ऩवॆऩ्ऱाऩ् ऎम्बॆरुमाऩ्। तङ्गळुक्कु अमुदम् वेण्डुमॆऩ्ऱऩर्। अदऱ्काग अक् कडलैक् कडैन्दरुळक् केट्टुक् कॊण्डऩर्। अवऩुम् अवर्गळिऩ् पक्तिक्कु वसप्पट्टुप् पल उरुवङ्गळ् कॊण्डु पडादऩ पट्टु अवर्गळ् कैगळिल् अमुदम् मुऴुवदुम् विऩियोगम् सॆय्दरुळिऩाऩ्। इडैयिऱ् पङ्गु कॊळ्ळ वन्द असुरऩैत् तुण्डिक्कत् तिरुवाऴियै एवि राहु केदुवागच् चॆय्दाऩ्। इन्द पक्तिक्के इव्वळवु नीण्ड वियामोहम् कॊण्डाऩे, अऩऩ्य पक्तरिडम् ऎप्पडि इरुक्कमाट्टाऩ्? अदै अवर्गळ् अऱियविल्लैये। पळ्ळिगॊण्डबडि अऩुबविप्पदु पो'क्यमायिरुक्क, कडैय ऎऴुप्पुदलामो। कडैन्ददै विडक् किडन्ददे पोक्यमामे। कडैन्दु पॆऱ्ऱ अमुदत्तिऩुम् किडन्दरुळुम् आरावमुदमेयऩ्ऱो मिगवुम् पोक्यमाऩदु। अदऩाल् पॆऱ्ऱ अमरत्वत्तै विड इदऩाल् पॆऱप्पडुम् अमरत्वमे यऩ्ऱो कुऱैयऱ्ऱदु। तिरुवाऴियै विरोदियै वदैक्क विट्टुप् पिरिक्क वेण्डादबडि तिरुवाऴियुम् तिरुक्कैयुमाऩ तिरु मेऩिमुऴुदुम् अऩुबविप्पदैये प्रदाऩमागक् कॊळ्गिऩ्ऱवरिडम् अवऩ् नॆडुमाल् ऎऩ्बदै अन्दो! तॆळियविल्लैये। इव्वळवु पाक्यहीऩरुक्कुम् अवऩ् सुगमाय् आरात्यऩाऩबोदु मऱ्ऱवर्क्कुक् केट्कवेण्डुमो ऎऩ्ऱबडि। इन्द तेव जादि मिगवुम् मूडमाऩ मिरुगमागुम्। इवऩऴगैयुम् पोक्यदैयैयुम् विट्टु उप्पुच्चाऱु किळरुवदु ऎप्पोदॆऩ्ऱऩ्ऱो कविऴ्न्दु कॊण्डिरुन्ददॆऩ्बराम् नम्बि तिरुवऴुदि नाडुदासर्। (६)
+</details>
 </details>

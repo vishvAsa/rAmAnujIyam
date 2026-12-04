@@ -16,6 +16,26 @@ title = "४६-६५ नमः"
 **प्रहर्षयिष्यामि** स-नाथ-जीवितः ॥ ४६ ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>शठकोपः (En)</summary>
+
+भवन्तमेवानुचरन् निरन्तरं  
+प्रशान्त निश्शेषमनोरथान्तरः।  
+कदाऽहमैकान्तिक नित्यकिङ्करः  
+प्रहर्षयिष्यामि सनाथ जीवितः॥४६॥  
+
+bhavantam evaanucharan nirantaram
+
+prasaanta nissesha manoraTaantara: ।  
+
+kadaa aham aikaantika nitya kinkara:
+
+praharshayishyaami sanaatha jIvita: ॥  
+
+Swamy Adidevananda’s translation: Constantly waiting on You alone, with all other desires absolutely quenched, when shall I, an eternal servant of You and You alone, delight You, having You as the Lord of my life.
+</details>
+
 <details><summary>MS Rajajee (En)</summary>
 
 Constantly waiting on you alone, having turned away from all other desires, not having any one other than you and serving you alone, having you alone as the Lord, when will I be blessed (when will I reach you?).
@@ -25,6 +45,7 @@ What is begun in Sloka 32 is concluded in Sloka 46 with the word "bhavantam" (Mo
 Yamuna uses also the word "sanathajivitah". He has become an orphan, essentially due to the lack of grace of the Lord. This orphanship can be cured only by the will of the Lord to shower His Grace on the hapless devotee.
 
 The concluding words "bhavantam praharshayishyami" needs a special comment. Translated literally this means, "when will I make you happy?" (and not when will you make me happy). Where is the question of the devotee making the Lord happy? Is it happiness for the beseecher or the One who blesses when the devotee attains the Lord? Sampradaya tells us that the reclamation of the jiva gives greater happiness to the Lord as it is a gain for the Svami. The pleasure or happiness which the Lord derives from such reclamation makes the jiva also happy, but the source of such happiness is the Lord.
+</details>
 </details>
 
 
@@ -59,6 +80,26 @@ The concluding words "bhavantam praharshayishyami" needs a special comment. Tran
 तव परिजन-भावं **कामये** काम-वृत्तः ॥ ४७॥+++(5)+++
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>शठकोपः (En)</summary>
+
+[[P42]] धिगशुचिमविनीतं निर्भयं (निर्दयं) मामलज्जं  
+परम पुरुष योऽहं योगिवर्याग्रगण्यैः।  
+विधिशिव सनकाद्यैर्ध्यातुमत्यन्त दूरं  
+तव परिजनभावं कामये कामवृत्तः॥४७॥  
+
+dhig asucim avinItam nirbhayam (dayam) maamalajjam
+
+parama purusha yoaham yogivarya agragaNyai: ।  
+
+vidhi siva sanakaadyai: dhyaatum atyanta dooram
+
+tava parijana bhaavam kaamaye kaamavrutta: ।  
+
+Swamy Adidevananda’s translation: Oh Supreme Purusha! Fie upon me who am impure, immodest, audacious, impudent and self willed and yet desirous of the rank of Your servant, which even those worthy of being counted foremost among the supreme yOgins, BrahmA, Siva and Sanaka cannot conceive in their minds.
+</details>
+
 <details><summary>MS Rajajee (En)</summary>
 
 O Supreme Lord, even the foremost among the Yogis like Brahma, Siva, Sanaka and others cannot, even in their thoughts, [[69]] attain You. I who am not holy, am sinful, merciless and shameless, am seeking to be Your immediate attendant (that is seek You) deserve to be condemned.
@@ -68,6 +109,7 @@ In the previous sloka, Alavandar has said "when will I be able to make you happy
 Alavandar says that he does not have the above feelings. Why should he have them in the first instance? He should have them because the Lord cannot have any desire or wish for service from such a person like him, when the nitya suris like Adisesha, Garuda and Vishvaksena are constantly attending on Him. Such a thought of an ineligible person wanting to serve the Lord will not cross the mind of people like Brahma, Siva, Sanaka and other sages. He says that for this reason, he needs to be condemned.
 
 The pitiable condition of the aspirant does not admit of delay. To express his overwhelming eagerness and anxiety to attain the Lord, the hymnologist is indulging in self-deprecation. Actually, Sri Yamuna equals the Nityasuris in his eligible qualities. This line is really intended for the vast number of persons who are ineligible and are seeking to attain the Lord. This is most relevant for all of them, of largely ineligible qualities, who are seeking the Lord, of exemplary qualities.
+</details>
 </details>
 
 
@@ -107,6 +149,26 @@ The pitiable condition of the aspirant does not admit of delay. To express his o
 कृपया केवलम् **आत्मसात् कुरु** ॥ ४८ ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>शठकोपः (En)</summary>
+
+अपराध सहस्रभाजनं  
+पतितं भीमभवार्णवोदरे।  
+अगतिं शरणागतं हरे !  
+कृपया केवलमात्मसात् कुरु॥४८॥  
+
+aparaadha sahasra bhaajanam
+
+patitam bheema bhavaarNava udare ।  
+
+agatim saraNaagatam Hare!
+
+krupayaa kevalam aatmasaat kuru ॥  
+
+Swamy Adidevananda’s translation: Oh Hari! Pray, make my own out of sheer grace - me who am fallen into the depths of the terrible ocean of wordly existence, and who, being resortless, have sought refuge at Your feet.
+</details>
+
 <details><summary>MS Rajajee (En)</summary>
 
 Sri Yamunacharya's Out of Your sheer grace, please make me Your own - me who am fallen into the depths of the terrible ocean of worldly existence and who being unable to resort to any one else, have sought refuge at your feet.
@@ -116,6 +178,7 @@ In a sense, this sloka continues from sloka 23 and 24. In sloka 23, it had been 
 He appeals to Hari. Please see the third line in the sloka. He confesses that he has committed hundreds of sins ("aparaadha sahasra bhajanam"). He has fallen into the middle of the fierce ocean called samsara ("bhima bhava arnava udare patitam). He does saranagati and seeks the grace of the Lord ("kevalam kripaya") to make him the Lord's man ("atmasat kuru"). It is part of Vaishnava sampradaya to recite this sloka, when one goes to a shrine to offer worship.
 
 71 One may refer here to sloka (9) of Mukunda Mala. Says Kulasekhara. "I plunge in the sacred lake called Hari....the depth of the lake is unknown; but the very touch of its waters is most refreshing. I plunge in this lake and drink of the divine light that is its water and leave aside the long drawn weariness of my wanderings in that vast mirage of a world".
+</details>
 </details>
 
 
@@ -144,6 +207,26 @@ He appeals to Hari. Please see the third line in the sloka. He confesses that he
 **स्खलितं** माम् **अवलोकयाच्युत** ॥ ४९ ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>शठकोपः (En)</summary>
+
+अविवेक घनान्धदिङœमुखे  
+बहुधा सन्ततदुःखवर्षिणि।  
+[[P43]] भगवन् भवदुर्दिन पथः  
+स्खलितं मामवलोकयाच्युत !॥४९॥  
+
+aviveka ghanaandha dingmukhe
+
+bahudhaa santata duhkha varshiNi ।  
+
+bhagavan bhava durdine patha:
+
+skhalitam maam avalokaya achyuta ! ॥  
+
+Swamy Adidevananda’s translation: Oh Bhagavan, Oh Achyuta, cast Your glance on me who have swerved from the path of spiritual life on this gloomy and rainy day of worldly existence, when the quarters of the sky are darkened with the cloud of non-descrimination, which continually rains sorrows on me in various ways.
+</details>
+
 <details><summary>MS Rajajee (En)</summary>
 
 I who have lost my sense of direction and moved away from the path of rectitude, bewildered by the cloudy day, called samsara, enveloped in dark dense clouds of ignorance and beaten continously by ever expanding miseries, O Achyuta, please look on me.
@@ -153,6 +236,7 @@ This sloka elaborates what was said in sloka 22. The Lord is both the 'upaya' an
 The day when the shining sun is not seen is a gloomy day. "Samsara" has been compared to a gloomy day ("bhava durdine"). Ignorance is like a cloud ("aviveka ghana"). This cloud of ignorance is covering the rays of the Sun, called knowledge. The rain which is coming down due to the cloud (ignorance) is the samsaric sorrow ('santata dukha varshini'). Because of all this, he has lost the way. Alavandar is praying to the Lord to show him the way, to him who has lost his way due to "samsara" (pathah skhalitam maam avalokaya").
 
 Alavandar is addressing the Lord - bhagavan. The Lord alone is capable of giving him liberation. He is further addressed as Achyuta - one who remains steadfast by His devotees. Alavandar wishes to reinforce his prayer by reminding Him that He is Achyuta and therefore does not address Him by the other names. He calls Samsara as a gloomy day (bhava durdine) to emphasise that it is what is opposed to the salvation of the individual. It is this same samsara which has made him to lose his way meaning that it is what made him to stray from the path of dharma. What does he seek from the Lord? He calls on the Lord to look ('avalokaya'), meaning to have mercy on him, to shower His grace on him so that he gives up his 'aviveka'.
+</details>
 </details>
 
 
@@ -185,6 +269,26 @@ Alavandar is addressing the Lord - bhagavan. The Lord alone is capable of giving
 दयनीयस् तव नाथ! दुर्लभः ॥ ५० ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>शठकोपः (En)</summary>
+
+नमृषा परमार्थमेव मे  
+श्रृणु विज्ञापनमेकमग्रतः।  
+यदि मे न दयिष्यसे ततो  
+दयनीयस्तव नाथ दुर्लभः॥ ५०  
+
+namrushaa paramaartham yeva me
+
+sruNu vijn~aapanamekam agrata: ।  
+
+yadi me na dayishyase tato
+
+dayanIyastava naaTha durlabha: ॥  
+
+Meaning according to Sri V. Madhavakkannan: Oh NathA! Master and Lord of NithyasUris! The sincere truthful (with no deceit or any other wrong intention) plea and prayer of mine- Please listen to that. That is: If You do not take pity on me and be merciful at me- then none would be there for You to be blessed by Your compassion at all. (There will be none)
+</details>
+
 <details><summary>MS Rajajee (En)</summary>
 
 O Lord, listen to my prayer that is genuine, and without a trace of falsehood. If You do not take pity on me, it will be difficult to find one more worthy of compassion.
@@ -200,6 +304,7 @@ This concept of the protectee submitting to the Lord that he is the most eligibl
 Again, says Desika in Saranagati Dipika, "O Master! Every moment I do things which are not to be done, as if they are to be done. I give up things which are to be actually performed by me, as if they are to be avoided. There is also a host of other violations (done by me). May Grace, the empress among your qualities, take the place of means (of saving) in my case: (Sloka 44) "O Lord, long ago you yourself had said that compassion to those who seek refuge is the highest virtue. Because you are the One who gives refuge, you are now being reminded by me. Indeed, these undertakings of yours are meant for people like me. Is it not?" (Sloka 45).
 
 "O Bhagavan, enough of Your going on thinking about me. I, the bold one, bear the name of a prapanna. Therefore, make me the object of Your grace, so as to avoid Your getting a bad name (Since You have already promised to protect a person who even entertains the idea of doing prapatti"). 
+</details>
 </details>
 
 
@@ -236,6 +341,26 @@ Again, says Desika in Saranagati Dipika, "O Master! Every moment I do things whi
 भगवन्! **पालय मा स्म जीहपः** ॥ ५१ ॥+++(4)+++
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>शठकोपः (En)</summary>
+
+तदहं त्वदृते न नाथवान्  
+मदृते त्वं दयनीयवान् न च।  
+विधिनिर्मितमेतमन्वयं  
+भगवन् पालय मा स्म जीहपः॥५१॥  
+
+[[P44]] Tad aham tvadrute na naaTavaan
+
+madrute tvam dayanIyavaan na ca ।  
+
+vidhi nirmitam etam anvayam
+
+bhagavan paalaya maa sma jIhapa: ॥  
+
+Swamy Adidevananda’s translation: Therefore, with out You I am lost for a Lord, and without me You are lost for a worthy recipient for Your compassion. Preserve, Oh Lord! this relation (of Your Lorship and my pitiableness), whch is ordained by fate, and spurn me not.
+</details>
+
 <details><summary>MS Rajajee (En)</summary>
 
 Sri Yamunacharya's Lord, without You, I am lost and without me, You lose a worthy recipient for your compassion. This relationship of Your Lordship and my (state of) pitiableness, needs to be preserved. This has been ordained by fate.
@@ -247,6 +372,7 @@ Alavandar goes on to say that this relationship of Protector - Protectee is fate
 75 In the previous sloka, we had quoted from Vedanta Desika to explain how he had also expatiated on the theme of the beseecher being the most sinful person. Since this sloka of Yamuna carried forward the same theme, we may once again, with advantage, quote from Desika. Says Desika in "Sri Devanayaka Panchasat": "O Vibudhanatha, having obtained me, who is an oçan of ignorance, leader of the wrong doers, breaker of commands and emperor among the destitute, why do You, the omniscient, think of any one else as the proper recipient of your compassion?" (Sloka 49).
 
 Says Desika in Nyasa Dasakam: "O Divine Lord, Remover of the distress of those who bow down! Forgive every thing - my doing forbidden things and not doing things that ought to be done". (Sloka 9).
+</details>
 </details>
 
 
@@ -297,6 +423,26 @@ Says Desika in Nyasa Dasakam: "O Divine Lord, Remover of the distress of those w
 +++(यतो वक्ष्यमाणरीत्या वस्तुतस् तवैवाहम्)+++ ॥ ५२ ॥+++(5)+++
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>शठकोपः (En)</summary>
+
+वपुरादिषु योऽपि कोऽपि वा  
+गुणतोऽसानि यथा तथाविधः।  
+तदयं तव पादपद्मयोः  
+अहमद्यैव मया समर्पितः॥५२॥  
+
+vapuraadishu yoapi koapi vaa
+
+guNata: asaani yaTaa taTaavidha: ।  
+
+tad ayam tava paada padmayo:
+
+aham adyaiva mayaa samarpita: ॥  
+
+Swamy Adidevananda’s translation: Whatever might be the nature of the body and the organs I am endowed with according to the GuNaas of Prakriti, I am offering them this very moment at Your Lotus-feet, as also what is denoted as “I” in me.
+</details>
+
 <details><summary>MS Rajajee (En)</summary>
 
 Whatever might be the nature of the body and my organs, with which I am endowed, according to the Gunas of Prakriti, I am offering them this very moment at Your lotus feet, as also what is denoted as I in me.
@@ -308,6 +454,7 @@ Sri Yamunacharya's question which Alavandar answers in this sloka. He says that 
 In the fourth line of the sloka the word "aham" is used. This is to be taken to mean "atma". The 'atma' has been said to be different things by different persons. Some say that the body is the atma; some say that the prana is the atma; some say that it is intelligence. Alavandar does not wish to enter into any such intellectual disputation. He says that in the opinion of the Lord whatever form 'atma' assumes, Alavandar is willing to submit at the lotus feet of the Lord that 'aham' ("Ayamham tava padapadmayoh adya eva maya samarpitah"). In effect, what Alavandar is saying is that what is important is servitude.
 
 Alavandar is submitting to the Lord that he is giving up his attachment to the organs, to the body and not being able to realise the self, he is solely depending on the feet of the Lord and that the Lord should save him (as He did save Gajendra and Draupadi).
+</details>
 </details>
 
 
@@ -469,6 +616,26 @@ Alavandar is submitting to the Lord that he is giving up his attachment to the o
 +++(अतो यत् प्रत्य्-अर्पितं, तत् तवैवेति प्रतिज्ञानमात्रम्। ततो ह्य् आत्मचौर्य-पाप-निवृत्तिः।)+++
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>शठकोपः (En)</summary>
+
+मम नाथ यदस्ति योऽस्म्यहं  
+सकलम् तद्धि तवैव माधव !।  
+नियतस्वमिति प्रबुद्धधीः  
+अथवा किं नु समर्पयामि ते॥५३॥  
+
+mama naaTa yad asti yoasmyaham
+
+sakalam tadhdi tavaiva Maadhava! ।  
+
+niyatasvam iti prabuddha dhee:
+
+aTavaa kim nu samarpayaami te ॥  
+
+[[P45]] Swamy Adidevananda’s translation: Oh Lord! Whatever I have, whatever I am, all these, verily, are Your own already. What then shall I offer You? Oh Madhavaa! Being thus awakened to the consciousness that all these are Your own inalienable property, there is nothing left for me to offer.
+</details>
+
 <details><summary>MS Rajajee (En)</summary>
 
 O Lord, whatever I have and whatever I am, all these are yours. What shall I then offer You? O Madhava, being awakened to the conciousness that all these are Your inalienable property, there is nothing else left for me to offer.
@@ -476,6 +643,7 @@ O Lord, whatever I have and whatever I am, all these are yours. What shall I the
 In the previous sloka, Alavandar had said that he is offering the body and the 'aham' at the feet of the Lord. But having realized that he is in servitude, Alavandar entertains a doubt. When 77 he is already in servitude, is it appropriate for him to offer the body and the organs, as if he is independent? He therefore, hurriedly, clarifies the position. He says that whatever he has and whatever he is, is already that of the Lord ("niyatasvam"). He has nothing else to offer.
 
 In this sloka, the Lord has been addressed as "Madhava" to signify his eternal Lordship. We are all dependent on the goddess Sri and She is dependent on the Lord.
+</details>
 </details>
 
 
@@ -589,6 +757,26 @@ In this sloka, the Lord has been addressed as "Madhava" to signify his eternal L
 भगवन्! भक्तिम् अपि **प्रयच्छ** मे ॥ ५४ ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>शठकोपः (En)</summary>
+
+अवबोधितवानिमां यथा  
+मयि नित्यां भवदीयतां स्वयम्।  
+कृपयैवमनन्यभोग्यतां  
+भगवन् ! भक्तिमपि प्रयच्छ मे॥५४॥  
+
+avabodhitavaan imaam yaTaa
+
+mayi nityaam bhavadeeyataam svayam ।  
+
+krupayaivam ananya bhogyataam
+
+bhagavan ! bhaktimapi prayaccha me ॥  
+
+Swamy Adidevananda’s translation: As You, Yourself have awakened in me this consciousness of being eternally Yours, so too, Oh Lord, grant me, out of compassion, that Bhakti which is of the nature of enjoying You and You alone.
+</details>
+
 <details><summary>MS Rajajee (En)</summary>
 
 Just as You have awakened in me the consciousness of being eternally Yours, O Lord, grant me, out of compassion, that devotion which consists of enjoying You alone.
@@ -600,6 +788,7 @@ He begins by stating that the Bhagavan has himself awakened in him ("avabodhitav
 Alavandar does not wish to have any other enjoyment and specifically so prays to the Lord. A question may be asked that a supplicant can seek liberation, but is it correct to make a specific plea to the Lord, more so for Alavandar? It has been laid down that devotees cannot seek food, water, wealth, clothes, a house and longevity from the Lord, even in times of acute distress. But it is permitted to seek liberation or to seek devotion to the feet of the Lord.
 
 In this connection, the episode of Kuchela may be recalled. Kuchela comes home and finds opulence every where. He prays to the Lord that though the Lord had given him, unasked, extreme wealth, he should never forget his devotion to the feet of the Lord. Seeking such devotion is in order. Kulasekhara Alwar says similarly in Mukunda Mala (sloka 15): "O let me not look at those hapless creatures who do not turn their thoughts to Your feet. I will not listen to stories other than those relating to Your pastimes, which stories are worth hearing. O Lord of the universe, let me pay no attention to those who avoid thinking of You. Let me be able to serve You, birth after birth". Thus, while Kulasekhara concludes by praying that he wishes to serve the Lord, birth after birth, Yamuna concludes that he wishes to have that devotion which consists of enjoying Him alone.
+</details>
 </details>
 
 
@@ -677,6 +866,26 @@ In this connection, the episode of Kuchela may be recalled. Kuchela comes home a
 +++(अग्रिमे वक्ष्यमाणेन प्रयोजनेन, तद्-व्यक्तेनेतर-तृणी-भावेन)+++
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>शठकोपः (En)</summary>
+
+तव दास्यसुखैकसङ्गिनां  
+भवनेष्वस्त्वपि कीटजन्म मे।  
+इतरावसथेषु मा स्म भूत्  
+अपि मे जन्म चतुर्मुुखात्मना॥५५॥  
+
+tava daasya sukhaika sanginaam
+
+bhavaneshu astu api keeTa janma me ।  
+
+itara aavasaTeshu maa sma bhUt
+
+api me janma caturmukhaatmanaa ॥  
+
+[[P46]] Swamy Adidevananda’s translation: May I be born even as a worm in the homes of those who are solely devoted to the joy of serving You; but let me not be born even as the four-faced BrahmA in the abodes of those who are otherwise disposed.
+</details>
+
 <details><summary>MS Rajajee (En)</summary>
 
 May I be born even as a worm in the houses of those who are solely devoted to the joy of serving You. But, let me not be born even as the four faced Brahma in the houses of those who are not Your devotees.
@@ -686,6 +895,7 @@ In the previous sloka, the prayer was only for the enjoyment of devotion to the 
 Those who render service to the Lord are "bhagavathas". To render service to those who are rendering service to the Lord is the first step in devotion (it would also be the ultimate step, because more than service to Him, the Lord prefers service to His devotees). To render service to the devotees, one has to be in that group or be born in the houses of those who are serving the Lord. How significant or insignificant such a birth is, is immaterial. That is why Alavandar says that he would prefer to be born even as a worm, an insect ('kita janma') in the houses of those who are solely devoted ('ekasanginam') to the joy of serving the Lord ('dasyasukha'). In this connection, apart from sloka (15) of Mukunda Mala to which we made a reference in the previous sloka, we would make reference also to sloka (27) in Mukunda Mala. Says Kulasekhara, "O slayer of Madhu and Kaitabha, O lord of the Universe, the fruition of my life and the most cherished mercy You could show me would be for You to consider me the servant of Your servant....." Kulasekhara prefers to be a servant, seven degrees removed. Yamuna prefers to be an insect in the house of the devotees.
 
 In sloka (2) of chapter (2) of the Srimad Bhagavatam, there is an excellent summarization of one who is not devoted to the Lord. Says Sage Saunaka: "A man has really lived, only during those moments of his life, that have been spent in the thought of the Lord. Vain are the lives of the rest, their lifespan being merely food for time to swallow through its jaws of sunrise and sunset. Do not trees live their lifespan? Do not bellows take in and set out air? Do not animals, wild and domestic, eat and mate? Alas, what is human life worth, if it fulfills only these very same functions? He who into whose ears, the Lord's name has not entered, he is a man in form, but only an animal - a dog, a pig, a camel, an ass or the like. That ear into which words dealing with the Lord's excellences have not entered is a mere cavity and nothing more... the eyes that are not 7 accustomed to see the images of the Lord and holy men, are as purposeless as the eyes in the centre of the feathers of a peacock....a man whose heart is unmoved, whose eyes shed not tears and hairs stand on end when the Lord's names are uttered - he verily is possessed of a heart of stone...." That is why Yamuna says that he does not wish to be born even as the four faced Brahma in the houses of ('avasatheshu') of persons who are not the devotees.
+</details>
 </details>
 
 
@@ -960,6 +1170,26 @@ In sloka (2) of chapter (2) of the Srimad Bhagavatam, there is an excellent summ
 +++(तवापि स्पृहणीया किं मम न स्युः?)+++॥ ५६ ॥+++(5)+++
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>शठकोपः (En)</summary>
+
+सकृत् त्वदाकारविलोकनाशया  
+तृणीकृतानुत्तमभुक्तिमुक्तिभिः।  
+महात्मभिर्मामवलोक्यतां नय  
+क्षणेऽपि ते यद्विरहोऽतिदुःसहः॥५६॥  
+
+sakrut tvadaakaara vilokana aasayaa
+
+truNeekrutaa anuttama bhukti muktibhi: ।  
+
+mahaatmabhi: maam avalokyataam naya
+
+kshNeapi te yad virah: atiduhsaha: ॥  
+
+Swamy Adidevananda’s translation: Make me an object worthy of the benign look of great souls, who with the hope of having even a single glance at Your form are ready to reject as worthless as a blade of grass, even the highest enjoyments and liberation, and whose separation even for a moment is very unendurable to You.
+</details>
+
 <details><summary>MS Rajajee (En)</summary>
 
 Make me an object worthy of the benign look of great souls, who with the object of having a single glance at You, have even given up the highest enjoyments and liberation. Separation from such great souls is unendurable to You.
@@ -971,6 +1201,7 @@ The prayer is that those great people from whom separation is unendurable for th
 Why should separation from such devotees be unendurable to the Lord (yad virahah te kshanepi ati dussahah")? It is for the simple reason that the Lord resides where the bhagavathas reside. Hence, He cannot bear separation from them.
 
 81 There is a difference between the previous sloka and this sloka. In the previous sloka, the prayer was that he should be born in the house of the devotees whereas in this sloka the hymnologist only seeks that such great souls should glance ('avalokyatam') at him.
+</details>
 </details>
 
 
@@ -1136,9 +1367,30 @@ Why should separation from such devotees be unendurable to the Lord (yad virahah
 विनाशं, तत् सत्यं मधु-मथन विज्ञापनम् इदम् ॥ ५७॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>शठकोपः (En)</summary>
+
+न देहं न प्राणान् न च सुखमशेषाभिलषितं  
+न चात्मानं नान्यत् किमपि तव शेषत्वविभवात्।  
+बहिर्भूतं नाथ क्षणमपि सहे यातु शतधा  
+विनाशं तत् सत्यं मधुमथन विज्ञापनमिदम्॥५७॥  
+
+na deham na praaNaan na ca sukham asesha abhilashitam
+
+na ca atmaanam na anyat kim api tava seshatva vibhavaat ।  
+
+bahirbhUtam naatha kshNamapi sahe yaatu satadhaa
+
+vinaasam tat satyam madhumathana vijn~aapanam idam ॥  
+
+[[P47]] Swamy Adidevananda’s translation: Oh Lord, neither the body, nor the praNaas, nor the happiness coveted by all, nor even the self, nor anything else that is outside the requirements for Your service, can I, even for a moment put up with? Let them perish in a hundred ways. This is in all truth in my entreaty to You, Oh slayer of Madhu!
+</details>
+
 <details><summary>विश्वास-टिप्पनी</summary>
 
 अयं तिरु-वाय्-मॊऴि 4-8 इति दशकस्यानुवादो ऽयम्। 
+</details>
 </details>
 
 
@@ -1188,6 +1440,28 @@ We had earlier quoted sloka (15) of Mukunda Mala. It has relevance here also. Sa
 +++(तथापि)+++ तव स्मारं **स्मारं** गुण-गणम्, +++(पुर्वोक्तश्लोकाः←)+++**इतीच्छामि** गत-भीः ॥ ५८ ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>शठकोपः (En)</summary>
+
+दुरन्तस्यानादेरपरिहरणीयस्य महतः  
+निहीनाचारोऽहं नृपशुरशुभस्यास्पदमपि।  
+दयासिन्धो ! बन्धो ! निरवधिक वात्सल्य जलधे !  
+तव स्मारं स्मारं गुणगणमितीच्छामि गतभीः॥५८॥  
+
+durantasya anaade: apariharaNeeyasya mahata:
+
+nihInaacAra: aham nrupasu: ashubhasya aaspadam api ।  
+
+dayaasindho! Bandho! niravadhika vaatsalya jaladhe!
+
+tava smaaram smaaram guNagaNam iti icchaami gatabhee: ॥  
+
+Swamy Adidevananda’s translation: Though I, a beast of a human (nrupasu) without any standard of conduct, being the seat of all vices and cruelty, am fated for an eternal and calamitous destiny, still I am free from all fear, remembering You again and again, You an ocean of Mercy (Dayaa sindho) and parental love, and innumerable virtues of a similar nature.
+
+Even though I am a base-behaved beastly man and the abode of great, inescapable, beginningless and ominous sins, Oh Ocean of Mercy, Oh Parent, Oh sea of boundless affection, freed from all fear by remembering Thy infinite attributes (kalayana guNam) again and again, I pray in the above manner.
+</details>
+
 <details><summary>MS Rajajee (En)</summary>
 
 I am a beast, without any standard of conduct. I have all the vices and am cruel. 1 am fated for an eternal and calamitous des¬ tiny. Yet, 1 am free from fear, as I am remembering You, again and again - You who are an ocean of mercy and parental love and innumerable virtues of a similar nature.
@@ -1195,6 +1469,7 @@ I am a beast, without any standard of conduct. I have all the vices and am cruel
 We may recall sloka 47. In that sloka it had been said that though he is not holy, though he is sinful, merciless and shameless, he is seeking to attain the Lord. Lest the Lord ask, as to how he, who was so ineligible was aspiring to attain him, the reply is given in this sloka. The hymn says that he is a vile beast ('nihinaachaarah nripashuh'), that he is of sinful conduct but yet he is not afraid, as he is remembering again and again ('smaram smaram') the endless ocean of auspicious traits ("niravadhika vaatsalya jaladhe").
 
 There are two adjectives used to address the Lord - "dayasindho" and "vatsalya jaladhe". They are to specially signify that the listed demerits would be drowned in the ocean that is the Lord. Kulasekhara, in one sloka, calls the Lord as83 "kripajalanidhe" (as compared to the word "dayasindho" used here).
+</details>
 </details>
 
 
@@ -1240,6 +1515,24 @@ There are two adjectives used to address the Lord - "dayasindho" and "vatsalya j
 त्वम् एवैवं-भूतं धरणि-धर! मे **शिक्षय** मनः ॥ ५९ ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>शठकोपः (En)</summary>
+
+अनिच्छन्नप्येवं यदि पुनरितीच्छन्निव रजस् -  
+तमश्छन्नस्छद्मस्तुतिवचन भङ्गीमरचयम्।  
+तथाऽपीत्थंरूपं वचनमवलम्ब्यापि कृपया  
+त्वमेवैवंभूतं धरणीधर मे शिक्षय मनः॥५९॥  
+
+anicchan apyevam yadi punaritIcchanniva rajas-
+
+tamaschannas chadmastutivachana bhangeemaracayam ।  
+[[P48]] taTaa apiittham roopam vacana valambyaapi kurpayaa ।  
+tvamevaivam bhUtam dharaNeedhara me sikshaya mana: ।  
+
+Meaning according to Sri V. Madhavakkannan: Engulfed by rajasa, thamO guNas and covered by the same; with no strong desire (perhaps) for the sEshavriithi- though spelt out in earlier verses; having desired thus now- with deceit in mind and outward asking and desiring for sEshavritthi; I am uttering this verse outwardly for the name sake. Be it so. Even then, please bless me even such a deceitful statement of mine itself as an excuse, and oh Lord! The One who mercifully and compassionately lifted the BhUmA dEvi of immense patience and helped us! With the same dayaa, compassion, and ocean of mercy, please correct and transform my mind.
+</details>
+
 <details><summary>MS Rajajee (En)</summary>
 
 I am enveloped in Rajas and Tamas. I am incapable, but I pretend to be capable and have composed this text of feigned praise. Atleast making this as the reason, please save me. O Dharanidhara (sustainer of the universe), make my mind to give up other thoughts and discipline it, so as to think of You alone.
@@ -1249,6 +1542,7 @@ Alavandar says that he is surrounded by passion and inertia. He is guilty of sin
 Two points are spelt out in this sloka. One is that if the Lord is worshipped by non-sattvic people, their sins also will be washed away by the grace of the Lord. The second point that is made is that if the name of the Lord is repeated, even casually or facetiously, the sins would get obliterated. The second of the above two points is clearly borne out by the story of Ajamila, given in the Srimad Bhagavatam. The Bhagavatam tells us that the efficacy of the Name, which a man obtains by abstract meditation in the Krita Age, by sacrifice in the Treta Age, by adoration in the Dvapara Age, he obtains in the Kali Age by reciting the names of Narayana. Slokas 23 and 24 of Mukunda Mala need to be recalled in this context. Says Kulasekhara: "The holy formula of Sri Krishna is an unparalleled mantra to cut off everything hostile to one's good. It is the sum total of the mantras consisting of the sacred Upanishadic statements. It is the mantra which rescues one from "samsara". It is the mantra that expels the mass of accumulated darkness. It is the only mantra for the attainment of complete Lordship. It is the mantra that completely delivers those who are bitten by the snake of addiction to passions. O my tongue, always chant this Mantra, so that you may attain the fruition of your life". (Sloka 23) "The medicine in the form of the divine name of Sri Krishna cures ignorance and discrimination. It inspires sages to engage their minds in meditation and it torments the demons. It is the medicine for restoring the three worlds to life and for bestowing unlimited blessings on the devotees of the Supreme Lord. Indeed, it is the only medicine that can destroy one's fear of material existence and lead one to the attainment of supreme good". (Sloka 24) Alavandar prays for the mind being penalized ("shikshaya") or disciplined. What is this disciplining which is spoken of here? Having said that the utterings have not come from the heart, the obvious prayer is that there should be no duplicity in the supplication. The related offshoot is that the mind should be disciplined so that the thoughts are centred only on the Lord.
 
 The Lord is addressed as "Dharanidhara". He is the Sustainer of the Earth. He absorbs all the sins and absolves the true seeker. One should recall the episode in the Srimad Bhagavatam. Mother Earth complains to the Lord that she is unable to bear the weight of the sinners, as they have increased greatly in numbers. The Lord assures her that He will manifest Himself to rid the earth of the sinners. The Lord bears all this weight. One should also recall the Varaha Avatara. The Lord playfully held up the earth, as if it was a ball to be played with by Him.
+</details>
 </details>
 
 
@@ -1280,6 +1574,26 @@ The Lord is addressed as "Dharanidhara". He is the Sustainer of the Earth. He ab
 **प्रपन्नश्**, चैवं **सत्य्** अहम् अपि **तवैवास्मि** हि भरः ॥ ६० ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>शठकोपः (En)</summary>
+
+पिता त्वं माता त्वं दयिततनयस्त्वं प्रियसुहृत्  
+त्वमेव त्वं मित्रं गुरुरसि गतिश्चासि जगताम्।  
+त्वदीयस्त्वदœभृत्यस्तव परिजनस्त्वदœगतिरहं  
+प्रपन्नश्चैवं सत्यहमपि तवैवास्मि हि भरः॥६०॥  
+
+pitaa tvam maataa tvam dayita tanayastvam priyasuhrut
+
+tvameva tvam mitram gururasi gatiscaasi jagataam ।  
+
+tvadeeya: tvad bhrutya: tava parijana: tvad gatiraham
+
+prapanna: ca yevam satyamhamapi tava yeva asmi hi bhara: ॥  
+
+Meaning according to Sri V. Madhavakkannan: For all the worlds, You are everything; You are alone are the Father; Mother; darling son; dearest friend; close relation; the Acharya who dispels the darkness of ignorance; - the end that we attain- everything is thus You and You alone. I am Your eternal servant. I need to be brought up by You (tvad brutya:); Your servant (tava parijana:); You are the end and goal for me (tvad gathi:). I am also the One who has performed Saranagathi at Your Lotus Feet (Prapanna ca). When such is the case, I am also the goal for You- Am I not?
+</details>
+
 <details><summary>MS Rajajee (En)</summary>
 
 For all the worlds, You alone are the father, mother, the beloved son, the dear friend, the confidant, the preceptor and the sole refuge. I am Yours, Your servant, Your attendant and Your protectee who has sought Your refuge. The responsibility for my welfare rests solely on You.
@@ -1287,6 +1601,7 @@ For all the worlds, You alone are the father, mother, the beloved son, the dear 
 In the previous sloka, Alavandar had said that he had composed the text which was "chadma stuti", that is, it had not come from the heart. That being the case, the Lord may well ask why he should take to heart the pleadings of Alavandar which had not come from his heart. Alavandar replies in this sloka that the relationship between the two of them cannot be pushed aside. The Lord is the father, the mother, the son, the friend, the confidant and the sole refuge. He (the hymnologist) is the servant, the attendant and the "prapanna" who has sought the Lord as the sole refuge. Hence the Lord has to save him ("bharah asmi hi".) In this connection, one may recall sloka (5). While paying obeisance to the effulgent feet of Nammalwar, Alavandar had said that the feet constitute to all Vaishnavites at all times "..the aggregate of all worldly relations, such as mother, father, wife, sons, daughters and wealth in general".
 
 In the sloka, two words are used which apparently look similar - "priya suhrut" and "mitram". We have translated them as confidant and a friend. There is a subtle difference between the two. A friend is one where the relationship is on a reciprocal basis while a confidant is one in whom we confide, a person who works for and helps one, without expecting any thing in return.
+</details>
 </details>
 
 
@@ -1327,6 +1642,26 @@ In the sloka, two words are used which apparently look similar - "priya suhrut" 
 अधोऽधः पापात्मा शरणद! **निमज्जामि** तमसि ॥ ६१ ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>शठकोपः (En)</summary>
+
+जनित्वाऽहं वंशे महति जगति ख्यातयशसां  
+शुचीनां युक्तानां गुणपुरुषतत्तवस्थिति विदाम्।  
+निसर्गादेव त्वच्चरणकमलैकान्तमनसाम्  
+अधोऽधः पापात्मा शरणद निमज्जामि तमसि॥६१॥  
+
+[[P49]] Janitvaa aham vamse mahati jagati khyaata yasasaam
+
+sucInaam yuktaanaam guNa purusha tatva sTiti vidaam ।  
+
+nisargaa deva tvat charaNa kamala yekaanta manasaam
+
+adhoadha: paapaatmaa saraNada nimajjaami tamasi ॥  
+
+Meaning according to Sri V. Madhavakkannan: I having been blessed to be born in the lineage of world’s most glorious anushtAthAs (one who performs karma anushtAnams in strict and full accordance with saathrAs and nothing else); who are parama vaideekaas; who have performed great yaagaas and yajn~As in their lives; who have performed (karma/jn~Ana, bhakti) yogas; who have fully comprehended the exact truths about sentient, non-sentient entities (Chith and achith tattva respectively), Supreme entity (Iswara tattva) in crystal clear manner; who have understood Purusha, Jeeva tattvam unambiguously and the eternal relation between them; who have since their births ? Been devoted to only Your red Lotus Feet alone; and had the mind contemplating always only on the Lotus Feet of Yours; - am the personification of all gravest sins; and drowning myself in the darkness of thamasic world (world of ignorance) and going deeper and deeper. Oh SaraNyaa! Please see me? (Bless me).
+</details>
+
 <details><summary>MS Rajajee (En)</summary>
 
 O refuge of all, though born in the exalted lineage of those of world renown, who are pure and ever abiding of You, who know the real nature of matter and spirit, who by their very nature have their minds solely devoted to Your lotus feet, I, being evil minded, am sinking deeper and deeper into the darkness of ignorance.
@@ -1336,6 +1671,7 @@ Thinking that the Lord may say that Alavandar is born in a good family, with a g
 Three descriptive phrases have been used to describe the worth of the lineage - those who are unable to bear separation from the Lord, those who know the difference between matter and spirit, and those who are devoted to the feet of the Lord. Alavandar thereby is referring to the Karma, Jnana and Bhakti Yoga knowledge of his ancestors.
 
 This prayer of Alavandar to save him from sinking into the abyss of ignorance (samsara) is similar to sloka (34) in Mukunda Mala. Says Kulasekhara: "O Supreme Lord, Bhagavan, You are the most compassionate. So, please show me Your favour and bestow Your mercy upon 87 this helpless soul. You alone can lift me from the ocean of samsara into which I am sinking. O Lord Hari, You are verily the Purushottama, the Supreme Person! (Sloka 34) 
+</details>
 </details>
 
 
@@ -1372,11 +1708,34 @@ This prayer of Alavandar to save him from sinking into the abyss of ignorance (s
 अपाराद् **उत्तीर्णस्** तव **परिचरेयं** चरणयोः ॥ ६२ ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>शठकोपः (En)</summary>
+
+अमर्यादः क्षुद्रः चलमतिः असूयाप्रसवभूः  
+कृतघ्नो दुर्मानि स्मरपरवशो वञ्चनपरः।  
+नृशंसः पापिष्ठः कथमहमितो दुःखजलधेः  
+अपारादुत्तीर्णस्तव परिचरेयं चरणयोः॥६२॥  
+
+amaryaada: kshudra: calamati: asUyaaprasavabhU:
+
+krutaghno durmAni smara paravasho vancanapara: ।  
+
+nrusamsa: paapishTa: katham ahamito dukkha jaladhe:
+
+apAraath utteerNa: tava parichareyam caraNayo: ॥  
+
+Meaning according to Sri V. Madhavakkannan: Sri Alavandhar says in this slOkam that everyone- be from higher caste or lower caste- they need to think of themselves of qualities housed in him (as listed below) - as there is none who is perfect? Except Sriya: Pathi Sriman Narayanan.
+
+I am the epitome of all bad qualities as enlisted here: One who has crossed the bounds of established rules, engaging in trivial /worldly /material/sensual pursuits, never steady / fickle mind (chanchalam), place where jealousy is born, ungrateful one, ill feelings towards fellow human beings, fallen into the gamut of desires and sensual impulses, skillfully deceiving others (at cheating others), engaging in violent acts and incorrigible sinner (MahA Paapi). With all my ten dhOshams (bad qualities) as enlisted above, how can I reach You? Only You being Saranaagatha vaathsalyan- need to save me. When will I even be saved and be able to perform kaimkaryam at Your Lotus feet? In spite of being born from great vamsam (lineage), I [[P50]] am falling down and down and immersed in Samsaaric Ocean. How? How will I be able to utter Your name even?
+</details>
+
 <details><summary>राजगोपालः - En</summary>
 
 "How can I ever cross the sea of Sorrow and render service at Thy feet -  
 I who have transgressed all the regulations of the śāstra s  
 who am mean, fickle-minded, cavious, ungrateful, arrogant, lustful, deceitful, wicked and sinful?"
+</details>
 </details>
 
 
@@ -1705,11 +2064,32 @@ Self-deprecation while worshipping the Lord is a common device used by the great
 **वद** किम् अ-पदम् आगस् तस्य तेऽस्ति क्षमायाः ॥ ६३ ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>शठकोपः (En)</summary>
+
+रघुवर यदभूस्त्वं तादृशो वायसस्य  
+प्रणत इति दयालुर्यच्च चैद्यस्य कृष्णः।  
+प्रतिभव मपराद्धुर्मुग्ध सायुज्यदोऽभूः  
+वद किमपदमागस्तस्य तेऽस्ति क्षमायाः॥६३॥  
+
+raghuvara yadabhUstvam taadruso vaayasasya
+
+praNata iti dayaalur yaccha caidyasya kRushNa: ।  
+
+pratibhavam aparaaddhurmugdha saayujyata: abhU:
+
+vada kim apadam aaga: tasya te asti kshamaaayaa: ॥  
+
+Meaning according to Sri V. Madhavakkannan: Oh the zenith of Raghu vamsa! The vamsa (lineage) that was known for the protection of those who have surrendered! When the kAkAsura fell on the ground, (even in other direction) You accepted the same as if it is Saranagathi at Your Feet and pardoned its aparAdham then and there. You appeared as if You do not even know or realise the apachAram committed by the asurA and most compassionately condoned the Kaakaasuran. What is the reason? You are the sweetest KaNNan; and on the incorrigible SisupAlan- who was bent upon committing only apachArams on You ceaselessly, what is that You granted mOksham to him? It is all due to Your vaathsalyam and greatest compassion. For such You, What is the apachAram which is not or which cannot be condoned and pardoned by Your patience and compassion? (None).
+</details>
+
 <details><summary>MS Rajajee (En)</summary>
 
 69 O Lord, as Raghuvara, you were compassionate to Kakasura, merely because he had sought You, though he had committed a transgression which could not be tolerated. As Sri Krishna, you had pardoned Sisupala, and granted him the Supreme bliss of attaining You, despite his having wronged You, birth after birth. So then, tell me, whether there is any crime, which is excluded from the scope of Your clemency? In the previous sloka Alavandar had said that he is the worst sinner. Lest the Lord ask him as to how he, a transgressor hopes to be redeemed, Alavandar reminds the Lord of the episode of Kakasura and of the episode of Sisupala, to remind the Lord that transgressors have all been redeemed by the Lord. He asks the Lord what transgression is there that the Lord will not forgive ("kshamayah apdam agah kim asti")? The story of Kakasura, the crow, is well known. It appears in the Sundara Kanda of the Ramayana. Hanuman has seen and conversed with Sita. He asks for a token so that he would be able to convince Rama that it was indeed Sita he had seen. Sita gives a jewel as a token of remembrance and additionally recounts the story relating to the pardon of Kakasura, which incident is known only to Rama and Sita. Sita was resting on the lap of Rama, when a crow made a bold attack on her. Rama woke up and angry as a five headed cobra saw the bloodstained talons of the crow. He released the Brahma astra against the crow. The crow circumambulated the world, but the arrow pursued it. None could save the crow. On the advice of Brahma, the crow sought the ref uge of Lord Ramachandra and sought forgiveness. The Lord, in His compassion granted life to the crow, but took away its eye, as the Brahmastra cannot be rendered ineffective. Hence, even the transgressor who had directly transgressed and committed an 'apachara' against the Lord, when he approaches Him and seeks His grace, the Lord will grant the grace.
 
 The episode of Sisupala is well known. It is chronicled in the Srimad Bhagavatham. Jaya and Vijaya, the attendants of the Lord, at Vaikuntha, had prevented the Kumaras from having an audience with Lord Vishnu. The sages cursed them that they should eternally be asuras, after being born in the world. On the intervention of the Lord, the curse was modified. They were to be born as asuras, but thrice and in all the births they were to meet their death at the hands of the Lord. Though they were in constant conflict with the Lord, in each birth, their thoughts were always centred on the Lord. In succession they were born as Hiranyakasipu and Hiranyaksha, Ravana and Kumbhakarna, Sisupala and Dantavaktra. In all the cases, they were killed by the Lord. The manner of death of Sisupala was as follows. In a Rajasuya Yaga conducted by Yudhishthira, all the kings including Krishna, from Dwaraka, had been invited. A question arose, as to whom 'agrapuja' was to be done. Sahadeva suggested that it should be done to Krishna, who had stood by the Pandavas and was a respected elder statesman. Sisupala opposed this and made contemptuous remarks against Krishna, both because of past enmity and because of jealousy. When, in addition to the abusive speech, Sisupala sought to attack Krishna, the Lord beheaded Sisupala with his disc. Says the Bhagavatham (Skanda X Chapter 74) "while all the world looked on, a centre of brilliance, coming out of the dead body of Sisupala, was found to reach Krishna and get absorbed in him, like a meteor falling on the earth. Continously communing in confrontation with the Lord as his enemy, during three births, he attained to his being. For, continuous contemplation turns one into the nature of one contemplated upon....." It is to these two episodes that Alavandar makes a reference and states that there is no transgression that the Lord will not forgive - one has to turn to Him with concentration. He then becomes the refuge.
+</details>
 </details>
 
 
@@ -1781,6 +2161,26 @@ The episode of Sisupala is well known. It is chronicled in the Srimad Bhagavatha
 मद्-एक-वर्जं किम् इदं व्रतं ते? ॥ ६४ ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>शठकोपः (En)</summary>
+
+ननु प्रपन्नः सकृदेव नाथ  
+तवाहमस्मीति च याचमानः।  
+तवानुकमप्यः स्मरतः प्रतिज्ञां  
+मदेकवर्जं किमिदं व्रतं ते॥६४॥  
+
+nanu prapanna: sakrut yeva naaTa
+
+tava aham asmi iti ca yaacamaana: ।  
+
+tava anukampya: smarata: pratijn~Am
+
+madekavarjam kim idam vratam te ॥  
+
+[[P51]] Meaning according to Sri V. Madhavakkannan: Raghu nAthA! My nAthA! One who has performed Saranagathi once with a desire to be Your servant; and pleads for the same- whoever it is; You had taken a vow, pledge (vratham) which You would never ever forget. Isn’t that Your limitless compassion? Such a sankalpam of Yours to protect all those Saranagthars whoever they are? Did You exclude me (when You made that sankalpam)?
+</details>
+
 <details><summary>MS Rajajee (En)</summary>
 
 91 16 I have sought Your refuge. You had promised that if one surrenders but once to You, You will protect that person. I have also done so. Does your promise exclude me? 
@@ -1790,6 +2190,7 @@ Since Alavandar had, in the previous sloka, made specific reference to the episo
 The hymnologist has this episode in mind and therefore says that if a person surrenders but once to the Lord, the Lord has extended His protection. The Lord may well say that this was individual-specific, that this was made applicable to Vibheeshana only and how does he expect it to be extended to him? Alavandar has in mind Lord Ramachandra's statement that even if Ravana were to seek his refuge, he would make it available. That is why Alavandar asks, am I alone excluded ("mat ekavarjam kim")? In this sloka, the words used are "...if one surrenders but once to you..." We do not wish to go into a religious discussion as to whether a 'prapanna' should do 'saranagati' only once or again and again. We will leave it to the Vaishnavite theologians to discuss this. We will, however, quote one sloka from 'Daya Satakam". Says Desika, "The Lord of Vrishachala does not abandon you even in anger, like the ocean which does not lose the quality of coolness, even after being heated. O Daya, You do not like Prapatti done a second time. Please touch me with the sporting lotuses, that is, the glances of the Lord". (Sloka 98).
 
 We have quoted several slokas of Desika on the subject of 'Prapatti', 'Saranagati', during the course of this work. We will quote two more slokas from Saranagati Dipika. Says Desika: "O Lord, long ago you yourself truly said that compassion to those who seek refuge is the highest virtue. Because You are the one who gives refuge, You are now being reminded by me. Indeed, these undertakings of Yours are meant for people like me, is it not? (Sloka 45) "O Lord, Your forgiveness which was established as true in the case of Kakasura, Siva and others and which always devours the sins of those who try to say 'protect me' should not exclude me among beings" (Sloka 46) 
+</details>
 </details>
 
 
@@ -1848,6 +2249,24 @@ We have quoted several slokas of Desika on the subject of 'Prapatti', 'Saranagat
 **प्रसीद** मद्-वृत्तम् **अचिन्तयित्वा** ॥ ६५ ॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>शठकोपः (En)</summary>
+
+अकृत्रिमत्वच्चरणारविन्द-  
+प्रेमप्रकर्षावधिमात्मवन्तम्।  
+पितामहं नाथमुनिं विलोक्य  
+प्रसीद मदœवृत्तमचिन्तयित्वा॥६५॥  
+
+akrutrima tvat caraNaara vindapremaprakarsha avadhim aatma vantam pitAaham naaTamunim vilokya
+
+praseeda math vruttam achintayitvaa ।  
+
+Meaning according to Sri V. Madhavakkannan: Sriman nAThamuni- my Grandfather, my Acharya’s Acharya- the one who has the AtmA, with the personification and ultimate of Unalloyed natural flawless devotion and without expecting any other fruits other than enjoyment of Your Lotus Feet; Such great yOga purushar; - thinking of any association with him (as his grandson as well as his sishya’s sishya), please do not look down upon me for my paapams and bless me with Your grace.
+
+adiyEn RanganAtha Daasan, Oppiliappan KOil VaradAchAri Sadagopan
+</details>
+
 <details><summary>MS Rajajee (En)</summary>
 
 Keeping in view the pure and guileless love of supreme devotion to your lotus feet by my grand father Nathamuni, the truly enlightened one, at least for his sake, please bless me, overlooking all my lapses and shortcomings.
@@ -1856,6 +2275,7 @@ In the first three slokas, obeisance had been offered to Nathamuni. In the last 
 
 This sloka underscores the fact that service to the feet of the Acharya is a sure pathway to liberation.
 
+</details>
 </details>
 
 

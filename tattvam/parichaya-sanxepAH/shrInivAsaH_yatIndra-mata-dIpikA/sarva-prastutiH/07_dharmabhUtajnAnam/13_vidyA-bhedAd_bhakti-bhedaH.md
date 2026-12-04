@@ -16,11 +16,12 @@ title = "१३ विद्या-भेदाद् भक्ति-भेद�
 इत्यादिकाः ब्रह्म-विद्याः ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>अण्णङ्गराचार्यः</summary>
  
 **'ताश्च विद्याः'** इति । वेदान्तविहिता उपासना इत्यर्थः । **'तत्रे'**ति । कर्माङ्गोद्गीथोपासनाद्याः कर्मसमृद्धिप्रभृत्यर्वाचीनफलसाधनीभूता काम्यविद्याः । सद्विद्यादयस्तु परब्रह्मोपासनारूपाः मोक्षफला परविद्याशब्दिताः । परविद्यास्वेव विद्याशब्दो मुख्यः । 'सा विद्या या विमुक्तये' इति स्मरणादिति बोध्यम् । पञ्चाग्निविद्या च प्रकृतिवियुक्तपरब्रह्मात्मकस्वात्मचिन्तनरूपा कैवल्यमोक्षसाधिका बोध्या । एतद्विद्यानिष्ठानां कञ्चित् कालं स्वात्मानुभवं कृत्वा तदनन्तरं परब्रह्मानुभवो भवितेति एकः पक्षः । प्रकृतिवियुक्तब्रह्मात्मकस्वात्मानुभव एवैतेषां मुख्योद्देश्य इति च परः पक्षः । गोप्तृत्वरणम् — उपायत्वप्रार्थनम् । आत्मनिक्षेपः - स्वरक्षाभरसमर्पणम् । यद्वा आत्मात्मीययोस्तच्छेषतया समर्पणम् । प्रपत्तिर्मोक्षोपायः इत्येकः पक्षः । प्रपत्तिः सिद्धोपायाधिकारिविशेषणम् । प्रपन्नानां कृते शरण्य एव मोक्षोपाय इति च परः पक्षः । साम्प्रदायिकार्थत्वान्नात्र प्रपञ्च्यते ।
 </details>
-
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
@@ -160,9 +161,20 @@ title = "१३ विद्या-भेदाद् भक्ति-भेद�
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+*Sauhārda* is devotion to protecting one's dependents without waiting for them to make a request. *Sāmya* is being equally accessible as a refuge to all without consideration of birth, knowledge, conduct, qualities, and the like. *Kāruṇya* is the desire to remove another's suffering without regard for one's own advantage, or inability to tolerate another's suffering. *Mādhurya* is natural sweetness without dependence upon external conditions, like the sweetness of milk. *Gāmbhīrya* is the unfathomability, from beginning to end, of such dispositions as bestowing grace upon devotees and granting their wishes.
+</details>
 
 <details><summary>मूलम्</summary>
 
 २७. ध्यानशब्दवाच्या भक्तिविद्याभेदात् बहुविधा । ताश्च विद्या द्विविधाः – ऐहिक-फलाः मुक्तिफलाश्चेति । तत्रैहिकफला उद्गीथविद्यादयः । मुक्तिफलास्तु अन्तरक्षि-विद्या, दहरविद्या, सद्विद्या, मधुविद्या, उपकोसलविद्या, शाण्डिल्यविद्या, पुरुषविद्या, वैश्वानरविद्या, पञ्चाग्निविद्या इत्यादिकाः ब्रह्मविद्याः ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+*Sauhārda* is eager concern for protecting one's dependents even without waiting for a request from them. *Sāmya* is being available as a refuge to everyone without considering birth, learning, conduct, personal qualities, and similar distinctions. *Kāruṇya* is the wish to remove others' suffering without any self-interest; alternatively, it is inability to bear another's suffering. *Mādhurya* is natural sweetness requiring no external condition, like milk. *Gāmbhīrya* is the depth of such qualities as granting grace to devotees and fulfilling their wishes, a depth that cannot be fathomed from beginning to end.
+</details>
+
 </details>
 

@@ -85,6 +85,22 @@ that will be the purpose of this birth:
 
 सॊबगिन श्रीरङ्गदल्लि दिव्यसुन्दरनागि पवडिसिरुव भक्तनिगॆ सुलभनू, आकर्षकनू, पराक्रमियू कीर्तिवन्तनू, तेजोमयनू, कारुण्यमूर्तियू आद श्रीरङ्गनाथन सम्मुखदल्लि अवन सकलकल्याणगुणगळन्नु हॊगळिहाडुत्ता, मोहपरवशरागि, भगवद्गुणानुभवदल्लिये कालकळॆयुववरु भक्तरु. अवरु भक्तिय आवेशक्कॆ आगाग्गॆ ऒळगगागुत्तारॆ. निन्तल्लिये मैमेलॆ निट्टिल्लदवरन्तॆ आगुत्तारॆ. भगवन्तन हॆसरुगळन्नु उच्चकण्ठदिन्द कूगुत्तारॆ. कुणिदाडुत्तारॆ. नॆलदल्लि हॊरळाडुत्तारॆ. हीगॆ ऎष्टु काल आवेशवन्नु अनुभविसुत्तारो\! अदर दैहिक परिणामक्कन्तु अवरु तुत्तागुवुदु खण्डित. निश्शक्तरागि प्रापञ्चिकवागि यावॊन्दु कॆलसक्कू बारदवरागि बिद्दिरुत्तारॆ. अवरे निजवाद भक्तरु\! आ भक्तकूटदल्लि सेरिकॊळ्ळुवुदक्कॆ, अवरन्तॆ वर्तिसुवुदक्कॆ, अवर भक्तिमार्गवन्नु अभ्यासमाडुवुदक्कॆ अवर अनुभवगळन्नु पडॆयुवुदक्कॆ कुलशेखररु हम्बलिसुत्तारॆ.
 </details>
+
+<details><summary>माधवक्कण्णन् (En)</summary>
+
+[[P43]] The fruit of having my eyes is to see the glorious congregation of BhAgawathas of Srirangam Kulasekara PerumAL sang such wonderful verses on Lord Sri Ranganathan in the last decad. His intense longing for seeing, and enjoying the Lord of Srirangam was explicit in the verses. He not only stops with anubahavam of BhagavAn but he also longs to associate himself with the Lord’s BhAgawathAs; and declares his explicit love and reverence for the bhAgawathas.
+
+तेट्टरुम्तिऱल् तेऩिऩैत्* तॆऩ्ऩरङ्कऩै* तिरुमातुवाऴ्-  
+वाट्टमिल् वऩमालै मार्वऩै वाऴ्त्ति* माल्कॊळ् चिन्तैयराय्*  
+आट्टमेवि यलन्तऴैत्तु* अयर्वॆय्तुम् मॆय्यटियार्कळ् तम्*  
+ईट्टम् कण्टिटक् कूटुमेल्* अतु काणुम्कण् पयऩावते (2)  
+
+2.1 thEttarumthiRal thEninaith thennaranganai thirumaadhuvaazh vaattamil vanamaalai maarvanai vaazhththi maalkoL sinthaiyaraai aattamEvi yalanthazhaiththu ayarveythummeyyadiyaarkaL thamm eettam kaNdidak koodumEl adhu kaaNumkaN payanaavathE 2.1 The sweetest and dearest Lord, who is to be attained only with the effort from chEthanan; The One who grants all that is good to His devotees who enjoy His dhivya mangaLa vigraham and His kalyANa guNams; who is Parama bhOgyam like the tasty honey; who always resides in Srirangam (having nithya vaasam); who has such a strong divine chest with the most beautiful Vanamaali and where His divine consort resides eternally.
+
+[[P44]] vATTamil vanamAlai mArbhan -yennappan (Thanks: SrI Shreyas) 44 [[P45]] Such most wonderful Lord Sri Ranganathan is sung and praised with all mangalaasaasanams by the ardent devotees of the Lord of Srirangam. These bhAgwathas love Him so deeply and dance singing His glories. They get exhausted and their mouths keep uttering His divine names continuously forgetting their own selves completely. Such truthful devotees, bhAgawathas if only I am blessed to see this glorious congregations of these bhAgawathas, then that is the fruit for having these eyes, I would say. The Lord declares that His devotees are the dearest to Him; they are His life breath; teshaam jnaani nitya-yukta eka-bhaktir visisyate priyo hi jnanino 'tyartham aham sa ca mama priyah [Bh. Gita 7.17]
+
+Of these, the one who is in full knowledge and who is always engaged in pure devotional service is the best. For I am very dear to him, and he is dear to Me. Nammaazhwaar, Thirumangai AzhwAr, ThoNdaradippodi AzhwAr and other AzhwArs / Acharyas have sung in praise of bhAgwathas and have categorically expressed and conveyed that serving bhAgwathas is more pleasing to the Lord than serving Him. In fact the kaashtai (ultimate) of the kainkaryam is BhAgawatha kaimkaryam. Since Acharya is the most dearest to Bhagawaan, serving one’s acharyan is also termed BhAgawatha kaimkaryam.
+</details>
 </details>
 ## ०२ तोडुलामलर् मङ्गैतोळिणै
 
@@ -165,6 +181,30 @@ why should I desire to bathe in the Ganges?
 <details><summary>गरणि-विस्तारः - DP_६५९ - ०२</summary>
 
 सामान्यवागि नदीस्नानवन्नु पापहरवॆन्दू पुण्यप्रदवॆन्दू परिगणिसलागिदॆ. अवुगळल्लि गङ्गानदिय स्नानक्कॆ बलुहॆच्चिन श्रॆष्ठतॆयन्नु नम्मवरु कॊट्टिद्दारॆ. अदु मोख्षदायकवे\! हीगिद्दरू सह, कुलशेखररु गङ्गास्नानवॊन्दु “विनोद”ऎन्नुत्तारॆ. अवर दॄष्टियल्लि अदक्किन्तलू पवित्रवाद पूज्यवाद उत्कृष्टवाद मत्तॊन्दु “स्नान”विदॆ. निजभक्तर पादधूळिनल्लि हॊरळडुवुदे अदु\! भगवन्तन लीलाविशेषगळन्नु अवन सकलकल्याणगुणगळन्नू, अद्भुत साहसगळन्नू, विस्मयकारक नडतॆगळन्नू मेलिन्द मेलॆ स्मरिसिकॊळ्ळुत्ता, हाडुत्ता, हॊगळुत्ता, भावोद्रेकगॊळ्ळुत्ता, नॆगॆयुत्ता, कुणियुत्ता, मैमरॆयुत्ता, भगवन्तन दिव्यनामगळन्नु उन्मत्तनन्तॆ घट्टियागि कूगुत्ता, कालकळॆयुववरु निजवाद भक्तरु. अवरु अडियिट्ट स्थळवॆल्लवू पवित्रवे. अवर भक्तिय अतिरेकद नडतॆयिन्दले अवर पादधूळिगू पवित्र्यतॆ अष्टु\!
+</details>
+
+<details><summary>माधवक्कण्णन् (En)</summary>
+
+[[P45]] Kulasekara AzhwAr longs to associate himself with the BhAgawathAs; and declares his explicit love and reverence for the bhAgawathas. Along with the Bhagavath kainkaryam (service for the Lord), Sri Vaishnavam has developed the concept of Bhaagawatha kainkaryam or service towards His devotees. In fact Bhaagwatha kainkarya is regarded even higher than Bhagavath kainkarya by our sampradayam. The basis for this belief is that the true devotees of VishNu are dearest to the Lord Sriman Narayanan and any [[P46]] service rendered to them is the most pleasing to the Lord. Padmotthara purANa says: of all the types of worship, the worship to VishNu is great; greater than that is the service to Bhaagawathas.
+
+ArAdhanAnAm sarvESAm vishnO: ArAdhanam param ।  
+thasmAth paratharam prOktham thadheeyaaraadhanam param ॥  
+
+It further adds that even by neglecting the worship of God if one offers worship to the bhAgawathas, the God becomes supremely pleased with him and showers His grace on him.
+
+swArAdhanam vihaayaani swabhakthAn archayanthi yE; ।  
+tEbhya: prasanna bhagawaan siddhim ishtam prayacchathi ॥  
+
+Now let us enjoy the verse:
+
+तोटुला मलर् मङ्कै तोळिणै तोय्न्ततुम्* चुटर् वाळियाल्*  
+नीटुमामरम् चॆऱ्ऱतुम्* निरैमेय्त्तुम् इवैये निऩैन्तु*  
+आटिप्पाटि अरङ्कवो ऎऩ्ऱऴैक्कुम्* तॊण्टर् अटिप्पॊटि आट नाम् पॆऱिल्*  
+कङ्कै नीर् कुटैन्ताटुम् * वेट्कै ऎऩ्ऩावते  
+
+2.2 thOdulaa malar mangai thOLiNai thOynthathum sudar vaaLiyaal needumaamaram seRRathum niraimEyththum ivaiyE ninainthu aadippaadi arangavO enRazhaikkum thoNdar adippodi aada naam peRil gangai neer kudainthaadum vEtkai ennaavathE 2.2 The Lord, who lovingly embraces the most beautiful and slender shoulders of His divine Consort Sri Mahalakshmi (who is seated on the lotus flower with dense red petals); who had sent the arrow through the seven crooked trees (in His Rama avathAram); who had reared the cows and cattle with such a sowseelyam; - Like that these bhAgawathas dance and jump with joy singing [[P47]] such marvelous deeds of the Lord and the anantha kalyANa guNas of His and address Him, Oh Arangaaaa! Ranganathaa!. If only we are blessed to be at the shadow of their feet and dance at the dust from the feet of these Parama Sri Vaishnava Sri bhAgawathas, then why should we have a desire to immerse ourselves in the Ganges? Only once this river Ganga had the blessing of being touched by the Lord (when He took trivikrama avatharam, one of His legs rose through Sathyalokam (Chathurmukha Brahma’s) and Brahma seeing His lotus feet’s thumb, washed the same with His kamaNdalu waters) and those waters from the thumb were taken by Rudran on his matted locks as he too grabbed the opportunity to cleanse himself;- from where Ganges came to our earth;). While these bhAgawathas have the association with the Lord’s Lotus feet eternally. Hence naturally they are grander than the river Ganges (Bhaageerathi).
+
+Sri RAma piercing 7 trees during vAli-vadam In MahA Bharatham, Lord KrishNA answers DuryodhanA's query on why He did not eat at his palace and instead ate at VidhurA's house. The Lord explained: sudhdam BhaagavathAsyaannam suddham Bhageerathi jalam I suddham VishNupadha dhyAnam suddham EKAADASI VRATHAM II The food partaken at a Bhagawatha's house is superior and pure. At he same level of holiness are the intake of GangA theertham, VishNu DhyAnam and the observance of EkAdasi vratham.
 </details>
 </details>
 ## ०३ एऱडर् त्तदु
@@ -269,6 +309,20 @@ that is beneath their divine feet:
 
 भक्तरु हरिसुव कण्णीरिगू, समर्थळाद चिन्नदन्थवळाद “पॊन्नि” ऎम्ब सार्थकवाद हॆसरिन कावेरिनदिगू इल्लि बलुसुन्दरवाद होलिकॆ बन्दिदॆ. चिन्नवन्नु ऎन्दरॆ बत्तवन्नु वॆळॆसलु अनुवागि, तानु हरियुव कडॆयल्लॆल्ला सुभिक्षवन्नू समृद्धियन्नू उण्टुमाडुवुदु कावेरि नदि. आ नदिय नीरु बत्तुवुदे इल्ल. कॆलवु कालगळल्लि उक्कि हरियुवुदु. आग अदर प्रवाहद रभसवन्नु तडॆयुवुदक्कॆ आगुवुदे इल्ल. आद्दरिन्दले अदु समर्थ नदि. हागॆये भक्तर कण्णीरु ऒन्दे समनागि, बत्तदन्तॆ हरियुत्तले इरुवुदु. कॆलवु सन्दर्भगळल्लि भरिसलारदष्टु वेगवगै हरिदुबरुवुदु.
 </details>
+
+<details><summary>माधवक्कण्णन् (En)</summary>
+
+[[P48]] Kulasekara AzhwAr longs to adorn his head with the dust lying underneath the feet of bhAgawathas.
+
+AzhwArs, Acharyas and the commentators of the Dhivya prabandhams extol the bhAgawatha kankarya as an essential requirement and the greatest virtue of a srivaishnava. The author of the eedu vyakhyanam, regards the kainkaryam to His devotees as central to the behaviour of Srivaishnavas. Now let us enjoy the verse:
+
+एऱटर्त्ततुम् एऩमाय् निलम् कीण्टतुम्* मुऩ् इरामऩाय्*  
+माऱटर्त्ततुम् मण्णळन्ततुम्* चॊल्लिप्पाटि* वण् पॊऩ्ऩिप्पे-  
+राऱु पोल् वरुम् कण्ण नीर्कॊण्टु* अरङ्कऩ्कोयिल् तिरुमुऱ्ऱम्*  
+चेऱुचॆय् तॊण्टर् चेवटिच्* चॆऴुञ् चेऱु ऎऩ् चॆऩ्ऩिक् कणिवऩे 2.3  
+
+ERadarththathum Enamaay nilam keendathum munn iraamanaay maaRadarththathum maNNaLanthathum sollippaadi vaNN ponnippE raaRu pOl varum kaNNa neerkoNdu arangankOyil thirumuRRam sERusey thoNdar sEvatich chezhun chERu en sennik kaNivanE 2.3 SrI Ranganatha incarnated as all these avatAraas The Lord had victoriously killed seven bulls for the hand of Nappinnai Piraatti; He had lifted the huge bhUmi on His horn during Sri Varaaha avathAram (Boar) for the sake of Bhoomi Piraatti to save her from deep troubled waters; Took birth as Rama, separated from Sita and killed the enemy Ravana, who had abducted the Jagan matha, Sita piraaTTi; grew so tall and huge as Trivikraman [[P49]] to measure the Universe and got back the worlds that were taken away by Mahaa Bhali for the sake of Devendran; Such wonderful and divine deeds of the Lord are reminisced, remembered and are sung joyously and devotedly by these bhAgawathas of Srirangam; the tears of love and joy, tears of emotions from the eyes of these bhAgawathas flow like the river Cauveri in the corridors of Srirangam, where Lord Sriranganathan is reclining and the praakaarams (corridors) are now filled with the sERu (dust from their feet + waters of tears from the eyes of bhAgawathas). I would like to adorn my head with this sERu (muddy water mixture) like ThirumaN?
+</details>
 </details>
 ## ०४ तोय् त्तण्
 
@@ -352,6 +406,28 @@ You stood there bravely and tapped your arms in front of her:”
 
 
 अवर पवित्रवाद जीवनवन्नु तानु कण्डु अदन्नु अनुकरिसुवन्तागलॆन्दू, अदन्नु तानु हॊगळि हाडुवन्तागलॆन्दू, अवरिगॆ मङ्गळवन्नु तानु हाडुवन्तागलॆन्दू, आ दिसॆयल्लिये तन्न मनस्सु ओडुवन्तागलॆन्दू कुलशेखरर हम्बल.
+</details>
+
+<details><summary>माधवक्कण्णन् (En)</summary>
+
+[[P49]] Kulasekara AzhwAr says his mind would praise the lotus feet of bhAgawathas only and sing pallaandu for them always.
+
+Who is a Bhaagawatha? And what is bhAgawatha kainkarya?
+
+The word Bhaagawatha is derived form the term Bhagawaan. The word Bhagawaan, which is very commonly used in the Paancharaathra Samhithas, means that the Supreme Being or God who is endowed with the six essential opulent qualities namely jnAnam, bhalam, aishwaryam, veeryam, shakthi, thEjas (as mentioned in VishNu purANam).
+
+In general sense, the worshippers of Bhagawaan are called BhAgawathas. In a traditional sense, (per Sampradayam), a BhAgawatha, as stated in Mahabharatha, is the one who has full knowledge of the nature of Bhagawaan and the doctrine of Para, Vyooha, vibhava, archA, and Haarda forms and the one who strictly adheres to the saasthras conducting the fivefold religious duty.
+
+In view of this, the religion propounded in the Paancharaathra system is named Bhaagawatha religion and the followers named and acknowledged as [[P50]] Bhaagawathas (says Sri SMS Chari in his book on Vaishnavism). They include all regardless whether they are Brahmins or not.
+
+Now let us enjoy the verse:
+
+तोय्त्त तण्तयिर् वॆण्णॆय् पालुटऩ् उण्टलुम्* उटऩ्ऱु आय्च्चिकण्टु*  
+आर्त्त तोळुटै ऎम्पिराऩ्* ऎऩ्ऩरङ्कऩुक्कु अटियार्कळाय्*  
+नात्तऴुम्ऴॆप नारणा ऎऩ्ऱऴैत्तु* मॆय् तऴुम्पत् तॊऴुतु-  
+एत्ति,* इऩ्पुऱुम् तॊण्टर्चेवटि* एत्ति वाऴ्त्तुम् ऎऩ् नञॆ्चमे  
+
+2.4 thOyththa thaNthayir veNNai paaludan uNdalum udanRu aaychchikaNdu aarththa thOLudai empiraan ennaranganukku adiyaarkaLaai naaththazhumpezha naaraNaa enRazhaitthu meythazhumbath thozhuthu yEththi,inbuRum thoNdarsEvadi yEththi vaazhththum en nenjamE 2.4 The cool, fresh, just fermented milk yoghurt, the butter that is just churned out from another yoghurt, the fresh milk (in another pot) were all consumed at a stretch and while doing so, was caught red handed (or white handed) by Yasodha PiraaTTi and was tied down tightly by her around His waist; Such Parama sowlabhyan, sowseelyan, Our Lord, Our Master, Lord Sri Ranganathan is worshipped by these devotees, Bhagawathas of Srirangam; they are enslaved by His majestic beauty and they call Him repeatedly seasoning their tongue with the constant rendering of His divine name Narayana, Narayana, Narayana, Narayana again and again without any interruption; they prostrate on the ground again and again contemplating at His Lotus Feet; (puna: puna: thayir venney uNDal [[P51]] praNamya); they sing and utter words of praise of His kalyANa guNas (with sthothras);my mind would sing in praise of these greatest bhAgawathas; sing maglasasanams for their lotus feet always.
 </details>
 </details>
 ## ०५ पॊय् शिलैक्कूरलेऱ्ऱॆरुत्त
@@ -438,6 +514,20 @@ surrounded by strong shining stone walls:
 कुलशेखररु हेळुत्तारॆ- भागवतरिगॆ हेगो हागॆ भगवन्तनु नन्न अन्तरङ्गवन्नु हॊक्कु ननगॆ तोरिकॊळ्ळदॆ इरबहुदेनो चिन्तनॆयिल्ल. भगवन्तनन्नु सत्यवागियू अनुभविसुत्तिरुव भागवतरे नन्न मनदल्लि निल्ललि. अवरे ननगॆ आ अरिवन्नु \(अवर अनुभवद अरिवन्नु\) कॊडलि. भगवन्तन सामीप्यदिन्द अवरु अवरु पडुव रोमाञ्चनवन्नु नानू आग तप्पदॆ, अवर नॆरविनिन्द, अनुभविसुत्तेनॆ. इष्टुमट्टिन अनुभव ननगायितॆन्दरॆ ननगॆष्टु आनन्दवागुवुदो\!
 
 भक्तनन्नु ऒलिसिकॊण्डु, अवन नॆरविनिन्द भक्तिय अनुभवगळन्नु पडॆदरॆ, भगवन्तनन्नु ऒलिसिकॊळ्ळुवुदु सुलभवागुवुदु-ऎम्ब तत्त्ववन्नु कुलशेखररु इल्लि हेळुत्तिद्दारॆ.
+</details>
+
+<details><summary>माधवक्कण्णन् (En)</summary>
+
+[[P51]] My heart melts thinking of these blessed bhAgawathAs of Srirangam! What is a kaimkaryam? Kainkarya is a general sense means a service (or seva) rendered to others. Hence kainkarya for Bhagawaan is Bhagavad kainkaryam. Servcie towards BhAgawathas is BhAgawatha kainkaryam. The Srivaishnava sampradaya and the acharyas do not make any specific mention of any specific type of kainkarya or types of kainkarya to be rendered to a bhAgawatha except that whatever is done should be in conformity with the dictates if the sacred texts (yathA saasthram). That is, the kainkaryam offered to a bhAgawatha should be within the ambit of the ethical and religious code laid down by the Saasthraas.
+
+Sri SMS Chari mentions: That is what would please the Lord. Even a respectful attitude towards a devotee of Vishnu is considered as a bhAgawatha kainkarya.
+
+पॊय्चिलैक् कुरल् एऱ्ऱु ऎरुत्तम् इऱुत्तु* पोरर वीर्त्तकोऩ्*  
+चॆय्चिलैच्चुटर् चूऴॊळित्* तिण्ण मामतिळ् तॆऩ्ऩरङ्कऩाम्*  
+मॆय्चिलैक् करुमेकम् ऒऩ्ऱु* तम् नञॆ्चिल् निऩ्ऱु तिकऴप्पोय्*  
+मॆय्चिलिर्प्पवर् तम्मैये निऩैन्तु* ऎऩ्मऩम् मॆय् चिलिर्क्कुमे  
+
+2.5 poysilaik kural yERRu yeruththam iRuththu pOrara veerththakOn seysilaichchudar soozhoLitthiNNa maamathiL thennaranganaam meysilaik karumEgam onRu thamm nenjil ninRu thigazhappOi meysilirppavar thammaiyE ninainthu yenmanam mey silirkkumE 2.5 The Lord who conquered and killed the seven strong angry bulls; who danced on [[P52]] the heads of Kaalingan snake and crushed them; who reclines in the dhivya desam of Srirangam, surrounded by tall shining and strong ramparts made of rock stones; whose dhivya mangaLa vigraham is like the divine bow and is like the dark, dense, rain-laden clouds, is contemplated by the ardently devoted bhAgawathas of Srirangam in their hearts permanently with hairs standing on its head (with bhagavad anubhavams). My heart thinks of these blessed bhAgwathas and melts at their devotion; with hairs on my body standing on their heads.
 </details>
 </details>
 ## ०६ आदियन्तमनन्तमऱ् पुतमान
@@ -538,6 +628,20 @@ the wonderful one, the dear god of the gods:
 
 कुलशेखररु हेळुत्तारॆ- ओ नन्न मनवे, नीनु अन्थ पापिगळल्लि ऒब्बनल्लवे? ऎल्लॆल्लियू सन्मार्गवन्नु बॆळगिसुत्ता सञ्चरिसुव भगवन्तन निजभक्तरल्लि निन्नप्रेमवन्निरिसु. नीनु याव जन्मवन्नु पडॆदरू चिन्तॆयिल्ल. भक्तरल्लि प्रेमवन्निट्टु अवरन्नु नीनु ऒलिसिकॊण्डॆयादरॆ भगवन्तनन्नु ऒलिसिकॊण्डन्तॆये.
 </details>
+
+<details><summary>माधवक्कण्णन् (En)</summary>
+
+[[P52]] My mind will ever be in love with these bhAgawathas of Srirangam! Kulasekara AzhwAr says that his mind will ever be blessed to have love and affection and have highest regards for the bhAgawathas of Srirangam. One should never ever commit any offence towards BhAgawatha. An unfriendly disposition or hatred towards devotee amounts of an offence to a bhAgawatha and is termed as BhAgawatha apachara. Thus, in a technical sense, kainkaryam refers to the assistance rendered with devotion to the bhAgawatha in the form of manual services, providing food, clothing, shelter, and helping him in other ways to carry on his religious activities / duties. A service rendered to one’s acharyan is the highest form of bhAgawatha kainkarya and in fact noblest.
+
+आति अन्तम् अऩन्तम् अऱ्पुतमाऩ* वाऩवर् तम्पिराऩ्*  
+पातमामलर् चूटुम् पत्तियिलात* पाविकळ् उय्न्तिट*  
+तीतिल् नऩ्ऩॆऱि काट्टि* ऎङ्कुम् तिरिन्तु अरङ्कऩ् ऎम्माऩुक्के*  
+कातल् चॆय्तॊण्टर्क्कु ऎप्पिऱप्पिलुम्* कातल्चॆय्युम् ऎऩ् नञॆ्चमे 2.6  
+
+aadhi andham anantham aRputhamaana vaanavar thampiraan paadhamaamalar soodum paththiyilaatha paavikaL uyndhida theethil nanneri kaatti yengum thirindhu arangan yemmaanukkE [[P53]] kaathal seythoNdarkku yeppiRappilum kaathalseyyum yen nenjamE 2.6 The Lord Sriman Narayanan is Jagath kaaraNa bhoothan; He is Jagath rakshakan; even during the Cosmic dissolution, He would protect us and stay as youthful as ever; Sarva vyApakan (manifests everywhere and in everything, (within and outside); The most wonderful one (ascharya bhoothan); the chief of Nithyasuris; He is the Lord Sri Ranganathan. He resides on this earth to save even those who are devoid of bhakthi towards Him and transforms them slowly and steadily to make them adorn their heads (ultimately) the lotus feet of Sriranganathan. The blemishless devotees of Lord Ranganathan shows the way and adheres to the anushtAnam, the faultless code of conduct in their lives and are the role models for the whole world (mElayaar seyvanagaL) and are deeply devotes to the Lord of Srirangam. My mind will always be thinking of these devotees (bhAgwathas) and will always be in love with and reverence towards them in all my future births..
+
+Chief of Nithyasooris
+</details>
 </details>
 ## ०७ कारिनम् पुरैमेनि
 
@@ -621,6 +725,36 @@ and a chest decorated with Thulasi garlands:
 इन्नॊन्दु दृष्टियिन्द गमनिसिदाग, भगवन्तनु \(श्रीरङ्गनाथनु\) अपरूपवाद मत्तु अष्टे विशिष्ट हिरिमॆयुळ्ळ् अज्योतिस्वरूपनु. आ ज्योतिगॆ सरिसाटि ऎम्बुदे इल्ल. अष्टु अद्वितीयवादद्दु अदु. आ ज्योतियन्नु सेरलेबेकॆन्दु मनस्सिनल्लि निर्धरिसि, अन्तॆये प्रयत्नगळन्नु नडसि, कडॆगॆ अवनन्नु \(आ ज्योतिस्वरूपनन्नु\)सेरिरुव भक्तर उद्वेगवन्नु ऎष्टॆन्दु वर्णिसलु साध्यविल्ल. भगवन्तन सान्निध्य दॊरॆयितल्ला ऎन्दु अवर कण्णुगळल्लि आनन्द बाष्पद हॊळॆ ऎडॆबिददॆ हरियुवुदु.
 
 कुलशेखररु हेळुत्तारॆ- भक्तरु भगवन्तनन्नु सेरिद्दरिन्द हिडिसलारदष्टु आनन्ददिन्द कण्णीरु हरिसुत्ता भगवन्तन मग्गुलल्लि निन्तिरुवाग, आ भक्तर ऎणॆयिल्लद पादगळन्नु, ऒप्पुवन्थ भक्तिय अनुवर्तियागि, हिडिदुकॊण्डिरलु कुलशेखररु तम्म मनस्सिगॆ करॆकॊडुत्तारॆ. हागॆ माडुवुदरिन्द आ निजभक्तर मूलक तावू भगवन्तनन्नु समीपिसि हर्षिसुवुदिल्लवे?
+</details>
+
+<details><summary>माधवक्कण्णन् (En)</summary>
+
+[[P54]] AzhwAr's love for bhAgawathAs whose eyes are always moist with tears with bhagavad anubhavam and prEmai Acharya kainkaryam is the highest of bhAgawatha kainkaryam. It is noblest. An acharya too is the greatest BhAgawatha; bhagavad- bhaktha. As He is most easily accessible, it is far more important to serve him that going in search of a bhAgawatha. The importance of a kainkarya to an acharya has been exemplified by Sri Madhurakavi AzhwAr in his wonderful divine verses of KaNNinunchiRutthambu.
+
+कारिऩम् पुरै मेऩि नल् कतिर्मुत्त* वॆण्णकैच् चॆय्यवाय्*  
+आरमार्वऩ् अरङ्कऩॆऩ्ऩुम्* अरुम् पॆरुञ्चुटर् ऒऩ्ऱिऩै*  
+चेरुम् नञॆ्चिऩराकिच् * चेर्न्तु कचिन्तऴििन्त कण्णीर्कळाल्*  
+वार निऱ्पवर् ताळिणैक्कु* ऒरु वारमाकुम् ऎऩ् नञॆ्चमे  
+
+2.7 kaarinam purai mEni nal kathirmuththa veNNagaich cheyyavaai aaramaarvan aranganennum arum perunchudar onRinai sErum nenjinaraakich chErnthu kasinthizhintha kaNNeerkaLaal vaara niRpavar thaaLiNaikku oru vaaramaakum yen nenjamE 2.7 He is of the colour of dark dense rain laden clouds; is resplendent and shining (ParanjyOthi; SuvarnajyOthi:) His red coral mouth with milk white shining teeth that are like white crystal pearls; His chest is beautifully adorned with pearl necklace- He is Lord Sri Ranganathan of Srirangam; He is the rarest of the rarest; He is the grandest of the grandest; He is the unparalleled and unmatched luster. Desirous of going near Him and enjoying Him, these devotees and bhAgawathas of Srirangam always think of the same in their minds with full of intense bhakti, with tears rolling down their cheeks continuously like a stream of waters. My mind is in complete love with the pair [[P55]] of lotus feet of these divinely blessed bhAgawathas.
+
+This verse reminds me of Nammazhwaar’s kangulum pagalum? (Thiruvaaymozhi 7.2.1)
+
+कङ्कुलुम् पकलुम् कण् तुयिलऱियाळ्* कण्णनीर् कैकळाल् इऱैक्कुम्,*  
+चङ्कु चक्करङ्कळॆऩ्ऱु कै कूप्पुम्* त̀ामरैक् कण्' ऎऩ्ऱे तळरुम्,*  
+'ऎङ्ङऩे तरिक्केऩ् उऩ्ऩैविट्टु' ऎऩ्ऩुम्* इरुनिलम् कै तुऴाविरुक्कुम्,*  
+चॆङ्कयल् पाय्नीर्त् तिरुवरङ्कत्ताय्!* इवळ्तिऱत्तु ऎऩ् चॆय्किऩ्ऱाये?' (2)  
+(तिरुवाय्मॊऴि  
+
+7.2.1)
+
+kangulum pagalum kaNN thuyilaRiyaaL* kaNNaneer kaikaLaal iRaikkum,*  
+changu chakkarangaLenRu kai kooppum*thaamaraik kaNN yenRE thaLarum,*  
+yenganE tharikkEn unnaivittu ennum* irunilam kai thuzhaavirukkum,*  
+
+chengayal paayneerth thiruvarangaththaai!* ivaLthiRaththu yen cheykinRaayE?
+
+-Thiruvaimozhi 7.2.1 PerumaanE ! ThiruvarangaperumaanE! My girl has been always thinking of You and has been crying ceaselessly with no sleep during the nights and the daytime as well. She is even splashing her tears (that flood the entire area in such quantum). She thinks of Your Most Beautiful fragrant ornaments and says: "sanghum Chakram" with folded hands (to pay obeisance to You and offer Shraddhaanjali). She wonders at the exquisite beauty of Your lovely, Lotus like Eyes and melts at that thinking alone. "How will I ever be able to survive without You"- She has been crying like that. She has been digging the Earth with both her hands (in search of You) and is remorse with tears in her eyes. Oh Periya PerumaaLE! (Big Lord!) The One who is lying down at Srirangam! What are You going to do with my darling Girl?
 </details>
 </details>
 ## ०८ मालैयुऱ्ऱकडल् किडन्दवन्
@@ -706,6 +840,22 @@ and wander, sing, dance and worship Rangan, our dear lord:
 
 कुलशेखररु हेळुत्तारॆ- “ओ नन्न मनवे, आ भगवद्भक्तर शुद्धवाद, सरळवाद दोषरहितवाद दैविकवाद बाळ्वॆगागि नीनू आशॆपडु. अदन्नु अनुकरिसि नडॆदुको”.
 </details>
+
+<details><summary>माधवक्कण्णन् (En)</summary>
+
+[[P56]] My mind would always be in love with the kainkaryasri of these bhAgawathas of Srirangam!
+
+bhAgawatha kainkarya is the utmost and ultimate in Srivaishnava life. Eedu vyaakhyanam also refers to the same. The association of a Srivaishnava with a bhAgawatha is itself considered an act of religious merit.
+
+मालैयुऱ्ऱ कटल् किटन्तवऩ्* वण्टु किण्टु नऱुन्तुऴाय्*  
+मालैयुऱ्ऱ वरैप् पॆरुन् तिरुमार्वऩै* मलर्क् कण्णऩै*  
+मालैयुऱ्ऱु ऎऴुन्ताटिप् पाटित्* तिरिन्तु अरङ्कऩ् ऎम्माऩुक्के*  
+मालैयुऱ्ऱिटुम् तॊण्टर् वाऴ्वुक्कु* मालैयुऱ्ऱतु ऎऩ् नञॆ्चमे  
+
+2.8 maalaiyuRRa kadal kidanthavan vaNdu kiNdu naRunthuzhaai maalaiyuRRa varaip perunthirumaarvanai malark kaNNanai maalaiyuRRu yezhundhadip paadith thirinthu arangan yemmaanukkE maalaiyuRRidum thoNdar vaazhvukku maalaiyuRRathu yen nenjamE 2.8 The waves of ThiruppaRkadal (milky ocean) get so excited as they touch the dhivya mangaLa roopam of the Lord Sriman NarayaNan (Ksheerabdhi sayanan); The Lord wears on His strong broad divine chest, the divine garland of thuLasi leaves where even the bees hum enter into the garland to drink the honey from these thuLasi leaves; the Lord who has well laid out large, well spread ruddy lined red lotus like most beautiful eyes- He is the Lord Sri Ranganatha of Srirangam. He is My swami.
+
+Thinking and contemplating, meditating only on my Swami Sri Ranganathan, these blessed bhakthas of Srirangam, with such a love and intense devotion to Lord Sriranganathan, sing in praise of Him, dance with joy and bhakti, like mad [[P57]] men (madly in love with Him, as if intoxicated with Him). My mind would always be in love with the kainkarya sri of these bhAgawathas of Srirangam.
+</details>
 </details>
 ## ०९ मॊय् त्तु
 
@@ -788,6 +938,36 @@ and praise him who are truly mad:
 भगवन्तनल्लि भक्तिमाडदवरु इन्नॊन्दु बगॆय जन. अवरिगॆ भगवन्तनू बेड, भगवद्विषयवू बेड. प्रापञ्चिक जीवनदल्लि इळियमुळुगि, अदन्ने सर्वश्रेष्ठवॆन्दु तिळिदु अदरल्लि ओलाडुववरु अवरु. भक्तरन्नु कण्डरॆ हुच्चरन्नु कण्डरॆ परिहास्य.
 
 कुलशेखरर ध्वनियल्लि- निजवाद हुच्चरु यारु?भक्तरो ?प्रापञ्चिकरो? यारु यावुदन्नु शाश्वतवॆन्दू सत्यवॆन्दू तिळियदॆ, क्षणिकवाद सुखभोगगळल्लि बिद्दु अवन्ने नम्बिकॊण्डिरुववरल्ला, अवरल्लवे हुच्चरु? आद्दरिन्द यारु यारन्नु हास्य माडबेकु?
+</details>
+
+<details><summary>माधवक्कण्णन् (En)</summary>
+
+[[P57]] These God- intoxicated BhAgawathas are not to be called as mad people; It is "others" who are to be called "mad"
+
+Kulasekara PerumAn declares that the bhAgwathas who cry with bhagavad anubhavam with ecstasy are not to be considered mad people; In fact Others (the worldly people the materialists) are the mad people..
+
+मॊय्त्तुक् कण्पऩि चोर मॆय्कळ् चिलिर्प्प* एङ्कि इळैत्तु निऩ्ऱु*  
+ऎय्त्तुक् कुम्पिटु नट्टमिट्टॆऴुन्तु* आटिप्पाटि इऱैञ्चि,* ऎऩ्-  
+अत्तऩ् अच्चऩ् अरङ्कऩुक्कु अटियार्कळाकि* अवऩुक्के-  
+पित्तरामवर् पित्तर् अल्लर्कळ्* मऱ्ऱैयार् मुऱ्ऱुम् पित्तरे  
+
+2.9 moyththuk kaNpani sOra meykaLsilirppa yEngi yiLaiththu ninRu yeyththuk kumbidu nattamittezhundhu aadippaadi iRainji, yen aththan achchan aranganukku adiyaarkaLaagi avanukkE pittharaamavar piththar allarkaL maRRaiyar muRRum piththarE 2.9 Constantly thinking of Bhagavaan Sriman Narayanan, with full of Bhagavad anubhavam; tears rolling down the cheeks contemplating His leelAs; cherishing His kalyANa guNAs; the hairs standing on its head (goose pimples all over the body); the body gets exterted in the process dancing and singing with joy in praise of the Lord Sriman Narayanan; prostaring at the Lotus feet of My Swami Sri Ranganathan of Srirangam- These devoted God intoxicated bhAgwathas are enslaved and enchanted by my Swami and are the servants of only Him; They are mad in love with Him and they are not to be addressed as [[P58]] mad; in fact it is the other people (those who run amuck after carnal desires and materialistic pleasures) are to be called mad- says Kulasekara AzhwAr. Joy of prostrating at His lotus feet One of the first Three AzhwArs (the 3rd AzhwAr- PeyAzhwAr) is Mahadhaahvayar (peyazhwAr)
+
+He was called pEy for his parama bhakti for the Lord and he was concentrating on Him so much (The intensity is described as pEy). The intensity of our pEyAzhwAr's love and bhakti was such that without this bhagavad anubhavam, he would die like a fish out of water. The stages of bhakti are described thus: Parabhakti, ParajnAna and Paramabhakti.
+
+Azhagiya Manavalaperumal nayanar brings out the 3 stages of bhakti in Nammalwar's Thiruvaimozhi. In fact the concluding part of Acharya Hrudhyam defines these three terms. [Smt Jayshee Saranathan wrote]
+
+According to AH 4th prakaran - (230-12 to 234-16)
+
+para bhakti is GYANA - AVASTHAI. (the knowledge)
+
+[[P59]] paragyanam is DHARSHANA-AVASTHAI. (seeing Him)
+
+parama bhakti is PRAAPTHI AVASTHAI. (Reaching Him -the accomplishment) Nammalwar can be extensively quoted for his parabhakti, paragyana, parama bhakti. Parabhakti is of course the cause of his renditions. Paramabhakthi can be enjoyed in the 'Evaiyum avayum' series (Thiruvaimozhi 1- 9) How the alwar extols the lord who has come to be in his tongue, eyes, brow, uchchi etc. - to top it all - suvaiyan thiruvin manalan ennudai choozhal ullane) AH describes the 'kanden' pasurams as containing para gyanam encompassing parabhakthi. Paramabhakti is revealed in the series ending with 'andamil'. Sri Ramanujacharya pleads for these three stages of bhakti while performing Saranagati at the lotus feet of Sri Ranganathan.
+
+Sri Ramanujacharya requests the Lord for Para Bhakti, Para JnAna and Parama Bhakti and glorifies the Dvaya Mantram as he formally surrenders to the Lord's Lotus feet. The Lord grants His Holiness thus: dvayamArthAnusandhanEna saha sadaivam vaktA yavatsharira pAthamAthraIva srirangE suKhamAsva"
+
+(Remain in Srirangam engaged in constant recitation of the Dvaya Mantram until thy body falls to the earth).
 </details>
 </details>
 ## १० अल्लि मामलर्
@@ -874,6 +1054,20 @@ they will become the devotees of his devotees:
 <details><summary>गरणि-अडियनडे - DP_६६७ - १०</summary>
 
 तोट्टु, तोडु, एऱु, तोय् त्त, पॊय्, आदि, कारिनम्, मालै, मॊय् त्तु \(मॆय्\)
+</details>
+
+<details><summary>माधवक्कण्णन् (En)</summary>
+
+[[P59]] Kulasekara PerumAn assures that those who read these ten sweet verses with rhyming sabdhams would be blessed to be servant of these servants of the Lord.
+
+अल्लिमामलर् मङ्कैनातऩ्* अरङ्कऩ्मॆय् अटियार्कळ्तम्*  
+ऎल्लैयिल् अटिमैत् तिऱत्तिऩिल्* ऎऩ्ऱुम् मेवु मऩत्तऩाम्*  
+कॊल्लिकावलऩ् कूटलन्ायकऩ्* कोऴिक्कोऩ् कुलचेकरऩ्*  
+[[P60]] चॊल्लिऩ् इऩ्तमिऴ् मालै वल्लवर्* तॊण्टर् तॊण्टर्कळ् आवरे (2) 2.10  
+
+allimaamalar mangai naathan aranganmey adiyaarkaL thamm yellaiyil adimaith thiRaththinil yenRum mEvu manaththanaam kollikaavalan koodalnaayakan kOzhikkOn kulasEkaran sollin inthamizh maalai vallavar thoNdar thoNdarkaL aavarE 2.10 Kulaseakara sings these verses on the truly and divinely blessed bhAgawathas, who have unalloyed devotion to Lord Sri RanganAthan - the master and chief of Sri Mahalakshmi seated on the red petalled lotus flower. Kulasekara has his mind always on these greatest bhAgawathas; he is the king of kolli nagaram; the nayaka of Madurai (koodal desam); the chief of URaiyoor. He has sung these verses in sweet and chaste tamil with poetic meters and those who are blessed to recite and read these ten verses will become the servants of these servants of the Lord.
+
+[[P61]] 3rd Decad - मुमूऩ्ऱाम् पत्तु
 </details>
 </details>
 
