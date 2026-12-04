@@ -72,7 +72,7 @@ ya que **no se pudo detener** cuando **desee**
 लीलाद्यूतमागिल् मध्यत्तिल् निऩैत्तबोदु विट्टुप् पोगलाम् बडिय् इरुक्कुम्।  
 </details>
 
-<details><summary>श्रीनिवासः - सार-दीपिका</summary>
+<details><summary>१७५५ श्रीनिवासः - सार-दीपिका</summary>
 
 अक्करैयिल् इत्यादि याल् अदावदु।  
 आऱ्ऱुक्कक् करैयिल् इष्ट माऩ
@@ -164,7 +164,7 @@ Mueven los peones (en el tablero) en **estricta** conformidad con las reglas del
 अप्पडिये ऎऩ्ऱु दृष्टान्तार्थम्।  
 </details>
 
-<details><summary>गोपाल-देशिकः - सारास्वादिनी</summary>
+<details><summary>१७५० गोपाल-देशिकः - सारास्वादिनी</summary>
 
 जन्मान्तरसाध्यसमापन मागिलुमिव् अधिकारि वेण्डिऩ मट्टिले तलैक्
 कट्टुक्कीडाऩ विहारद्यूतत्तिले इऴिन्दवऩ् पोलेयागैयाले विरोध मिल्लै
@@ -176,7 +176,7 @@ Mueven los peones (en el tablero) en **estricta** conformidad con las reglas del
 इतराधिकारि कळैक् काट्टिल् प्रपन्नाधिकारिक्कु धर्मानुष्ठानत्तिल् विशेष॥।
 </details>
 
-<details><summary>भारद्वाज-श्रीनिवासः - सार-प्रकाशिका</summary>
+<details><summary>१९०७ भारद्वाज-श्रीनिवासः - सार-प्रकाशिका</summary>
 
 (सा।प्र) वैक्कुमाप् पोले, शारनिधानवत् पॊरुन्दिऩ, अनुगुणैः ।
 </details>
@@ -234,7 +234,7 @@ de **acuerdo** con el tiempo y el lugar específicos en el que **están ordenado
 इदै विवरिक्किऱार् आज्ञानुज्ञैगळाले इति ।  
 </details>
 
-<details><summary>श्रीनिवासः - सार-दीपिका</summary>
+<details><summary>१७५५ श्रीनिवासः - सार-दीपिका</summary>
 
 (सा।दी) यडिये नडत्त वेणुम्।  
 गजत्तिऩडि सॆव्वैयाग नडत्त वेणुम्।  
@@ -244,7 +244,7 @@ de **acuerdo** con el tiempo y el lugar específicos en el que **están ordenado
 कालविशेष देशविशेषादि कळोडे कैङ्कर्यङ्गळै नडत्त वेणुम्।
 </details>
 
-<details><summary>गोपाल-देशिकः - सारास्वादिनी</summary>
+<details><summary>१७५० गोपाल-देशिकः - सारास्वादिनी</summary>
 
 (सा।स्वा ऎदु? ऎऩ्ऩवरुळिच् चॆय्गिऱार्। अक्करैयिल् इत्यादिना करुवि, चतुरङ्गलीलै
 यिल् रथ  
@@ -257,7 +257,7 @@ de **acuerdo** con el tiempo y el lugar específicos en el que **están ordenado
 सन्निहितमॆऩ्ऩिलन्द अर्चाविग्रहत्तुक्कु प्रमाणमुण्डो?
 </details>
 
-<details><summary>भारद्वाज-श्रीनिवासः - सार-प्रकाशिका</summary>
+<details><summary>१९०७ भारद्वाज-श्रीनिवासः - सार-प्रकाशिका</summary>
 
 कालविशेषादिति
 देशाधिकार्यादिरादिशब्दार्थ: उगन्दु पण्णवुम्, प्राप्तमित्यन्वयः ।  
@@ -356,7 +356,7 @@ y que **beben** leche con placer (no como una cura para la enfermedad).
 स्वयम्-प्रयोजनम् आगव् उगन्दु उत्तर-कृत्यत्तैप् पण्ण वेण्डुम् ऎऩ्ऩुम् अर्थम् सूचितमागिऱदु।  
 </details>
 
-<details><summary>श्रीनिवासः - सार-दीपिका</summary>
+<details><summary>१७५५ श्रीनिवासः - सार-दीपिका</summary>
 
 इऩि स्वयं प्रयोजन माग
 अनुष्ठिक्क वेणुमॆऩ्ऩुमत्तैक् काट्टुगिऱार्।  
@@ -369,7 +369,7 @@ y que **beben** leche con placer (no como una cura para la enfermedad).
 प्राप्त राऩवर् कळ् - इऩि इक् कैङ्कयं ङ्गळै
 </details>
 
-<details><summary>गोपाल-देशिकः - सारास्वादिनी</summary>
+<details><summary>१७५० गोपाल-देशिकः - सारास्वादिनी</summary>
 
 उण्डाऩालुम् षाड्गुण्यपूर्त्या॥।
 </details>

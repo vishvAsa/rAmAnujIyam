@@ -14,7 +14,7 @@ title = "०१ मालैनण्णि त्तॊळुदॆळुमि
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
 
 व्यामोहवन्तम् उपगम्याश्रित्योज्जीवत पाप-नाशाय दिवसे रात्रौ कमल-कुसुमं समर्प्य यूयम् ।
 सागर-हन्यमान-प्राकार-परिवृत-श्रीकृष्ण-पुरे, वटस्योपरि शयितस्य चरण-युगलम् ॥ १ ॥
@@ -58,9 +58,9 @@ where the ocean waves come and break.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
 
-<details><summary>अवतारिका - १</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १</summary>
 
 अस्मिन् दशके उच्यमानम् आश्रयणं[^10_1_2] संग्रहेण आह ।
 
@@ -68,7 +68,7 @@ where the ocean waves come and break.
 
 </details>
 
-<details><summary>टीका - १</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १</summary>
 
 [[P512]]
 
@@ -78,7 +78,7 @@ where the ocean waves come and break.
 
 </details>
 
-<details><summary>हिन्दी - १</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - १</summary>
 
 भावार्थ — इस दशक में बताये जा रहे भक्ति या प्रपत्ति रूप अनुष्ठान का संक्षेप में इस गाथा से उल्लेख किया जा रहा है ।
 

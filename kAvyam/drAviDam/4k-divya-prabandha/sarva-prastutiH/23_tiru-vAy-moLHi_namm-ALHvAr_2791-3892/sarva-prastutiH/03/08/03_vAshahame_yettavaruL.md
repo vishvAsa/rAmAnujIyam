@@ -85,7 +85,7 @@ the sweet child of a cowherd who stole butter from the huts of the cowherds:
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (मणिप्रवाळम्)</summary>
+<details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै-मूलम्</summary>
 
 **ईडुः** – मूऩ्ऱाम्बाट्टु। ‘कैगळाऩवै वाक्वृत्तियैयुम् तऩ् वृत्तियैयुम् आसैप्पडा निऩ्ऱऩ’ ऎऩ्गिऱार्।
 
