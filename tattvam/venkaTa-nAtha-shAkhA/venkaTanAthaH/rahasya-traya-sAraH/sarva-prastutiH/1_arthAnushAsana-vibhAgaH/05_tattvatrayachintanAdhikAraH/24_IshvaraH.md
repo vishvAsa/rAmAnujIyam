@@ -4528,6 +4528,11 @@ These activities of His are due to the overflow of His bliss or ānanda.
 सृष्टिस्थिति संहारादि सर्वावस्थासु लक्ष्मीवैशिष्ट्येनैब परमात्म स्वरूपमनु सन्धेयमित्याह।
 </details>
 
+<details><summary>परकाल-यतिः - सार-प्रकाशिका-सङ्ग्रहः</summary>
+
+इत्थमीश्वर तत्वस्य ईश्वरांशे ॥।
+</details>
+
 
 ## लक्ष्मीः
 

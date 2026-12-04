@@ -3169,7 +3169,7 @@ al **hacer** usted **presta** todas las formas de **servicio** en todos los luga
 
 <details><summary>भारद्वाज-श्रीनिवासः - सार-प्रकाशिका</summary>
 
-(सा।प्र) एकं, फलरूपम् उपायारूपञ्चेत्यर्थः ।
+(सा.प्रः) एकं, फलरूपम् उपायारूपञ्चेत्यर्थः ।
 </details>
 
 <details><summary>श्रीशैल-श्रीनिवासः - सार-विवरणी</summary>
