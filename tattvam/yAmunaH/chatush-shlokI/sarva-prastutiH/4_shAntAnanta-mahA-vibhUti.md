@@ -69,3 +69,188 @@ title = "४ शान्तानन्त-महा-विभूति"
 
 ॥ समाप्तः ॥
 </details>
+
+<details><summary>शठकोपः (En)</summary>
+
+[[P25]] शान्तानन्तमहाविभूति परमं यद्ब्रह्म रूपं हरेः  
+मूर्तं ब्रह्म ततोऽपि तत्प्रियतरं रूपं यदत्यद्भुतम्।  
+यान्यन्यानि यथासुखं विहरतो रूपाणि सर्वाणि तानि  
+आहुः स्वैरनुरूपुरूपविभवैर्गाढोपगूढानि ते॥  
+
+SaantAnanta mahAvibhUti paramam yat brahma rUpam harE:
+
+mUrtam brahma tatOapi tat priyataram rUpam yadatyadbhutam ।  
+
+yAnyanyAni yathAsukham viharatO rUpANi sarvANi tAni
+
+Ahu: svairanurUpa rUpa vibhavair-gADhOpagUDhAni tE ॥  
+ANVAYA KRAMAM:  
+
+Saanta Ananta mahA vibhUti paramam brahma harE: yat rUpam tatOapi tat priyataram mUrtam brahma atyadbhutam rUpam yat yathA-sukham viharata: anyAni rUpANi yAni tAni sarvANi tE svai: anurUpa rUpa vibhavai: gADhOpagUDhAni Ahu:
+
+SCOPE:  
+
+In the beautiful sounding fourth slokam starting with the majestic assembly of well-chosen words ripe with profound meanings-- "SaantAnanta mahA vibhuti paramam Yat brahma rUpam hare:..." and ending dramatically with the words "Ahu: svairanurUpa rUpa vibhavai: gADhopa gUDhAni tE" , Swamy ALavandhAr offers his profound salutations to JaganmAthA.
+
+[[P26]] 'They demonstrate Eka Seshitvam' SrI Selvapillai - Melkote [[P27]] YaamunA asserts here that Sri Devi's rUpams and GuNAs are tightly bonded together with that of Her Lord in an inseparable manner. Whenever He assumes Vyuha-Vibhava-hArta-arcA rUpams, She takes the appropriate rUpams befitting those avatArams and is tightly united with Him as anapAyini. Thus they demonstrate Eka Seshitvam and become upAyam and upeyam to us all. Ubhaya VibhUthi sEshithvam is also referred to here.
+
+**MEANING**
+
+That which is free from six vikArams/urmIs (Six UrmIs: hunger, thirst, mOham, old age, sorrow and death), that which is the embodiment of Bliss principle, that which has the matchless aisvaryam (mahA VibhUthi), that which has none equal or greater than it (Paramam), that which is known by the Brahma sabdham, that is the Svaroopam (intrinsic nature) of Hari. Even more lovable and dear to Hari is a marvelous roopam that can be experienced by the eye and is known by the Brahma sabdham as well (tatapi tat priyataram mUrtam brahma atyadbhutam rUpam). That roopam causing great delight to Hari is said to embrace closely whatever roopam Hari takes in His sportily activities of creation, protection and dissolution of the Universe and its beings and takes an appropriate and matching roopam (tE svai: anurUpa rUpa vibhavai: gADhOpagUDhAni Ahu:). Oh SrI Devi! The roopam matching that of Hari in His many avatArams with all the above attributes is indeed Your MangaLa roopam. [[P28]] 'Her roopam causes great delight to Hari!' SrI Yadugiri nAcchiyAr - Melkote [[P29]] Various Commentaries on CatusslOki This Sri Sookthi is central to Swami Desika darsanam, which itself is well grounded in the teachings of our PoorvAchAryAs, AzhwArs, Vedams and Upanishads. We will include in this section some excerpts from great VaishNavite scholars on SrI Tatthvam covering the role of MahA Lakshmi /SrI Devi. The excerpts are from the special issue of SrI HayagrIva priyA (Volume 2. No. 12 October 2001).
+
+One is astounded by the commentaries of the ThUppul VaLLal and the VyAkyAna Chakravarthy backed up by many pramANams to establish the unique status of SrI Devi as the Vibhu and SaakshAth Isvari. That She serves as upAyam and upEyam besides playing the role as a mediatrix (PurushakAra Kaaryam) is the axiom of Swamy Desika sampradhAyam.
+
+VaikuNTha Vaasi Sri U.Ve. MadhurAnthakam VidvAN VeerarAghavAcchAr Swamy has also blessed us with a SrI Sookthi named "sampradhAya SudhA" released by Sri VedAntha Desika SidhdAntha Abhivardhini SabhA of SrIrangam, which covers SwAmy Desikan's commentary on CatusslOki to establish beyond any doubt about the Vibhuthvam, Isvarathvam, Bhagavath SEshathvam, Sarva Seshithvam and Sarva SarIrakthvam of PirAtti at the same level just as Her Lord.
+
+In the October 2001 issue of SrI HayagrIva Priya, there are a lot o scholarly articles on the SrI Tatthvam as elaborated by Vedams and Upanishads, ithihAsa PurAnams, PaancharAthram, VaikhAnasam, Divya Prabandhams, Swamy ALavandhAr Sri Sookthis, Udayavar SrI Sookthis, KurEsar’s SrI Sookthis, ParAsara Bhattar’s SrI Sookthis, eedu, NadAthUr AmmAL SrI Sookthis and Swamy Desikan’s SrI Sookthis.
+
+We will highlight the points made in the articles of the scholars covering these aspects. Swamy Desikan’s BhAshyam on CatusslOki and that of PeriyavAcchAn PiLLai are two most powerful commentaries.
+
+[[P30]] It is no wonder that one of the 108 nAmams for Swamy Desikan is "(PraNavam) CatusslOkyartha Saaraj~nyAa nama:". Swamy Desikan's thirukkumArar, NayinArAchAryar paid tribute to the visEsha kaimkaryam performed by his revered father to establish the Vibhuthvam and Isvarathvam of SrI Devi through his commentary for Swamy ALavandhAr's CatusslOki.
+
+FIVE PAKSHAMS ON MAHA LAKSHMI’S SVARUPAM & SVABHAVAM  
+
+It is important to summarize the five Pakshams relating to the Svaroopam and svabhAvam of SrI Devi at the outset. The five pakshams (Points of views) are: 1. The Svaroopam of PirAtti is aNu; She is one of the Jeeva kOtis. 2. She has the Vibhu Svaroopam and yet She is one of the Jeeva Kotis 3. She is Vibhu but different from Chit, achit and Isvaran. 4. As Vibhu and belonging to Isvara KoTi, She is still not SaakshAth Isvari. 5. She is Vibhu and SaakshAth Isvari.
+
+There are thus four pakshams that accept Her as Vibhu and one which states that She is aNu. Others say that She acquires vibhuthvam through Her agaDitha-gaDanA Sakthi.
+
+Swamy Desika SampradhAyam accepts the fifth paksham that She is Vibhu and SaakshAth Isvari. This is based on the sound commentary of SrI NigamAntha MahA Desikan on Swamy ALavandhAr's SrI CatusslOki.
+
+EXCERPTS FROM SRI HAYAGRIVA PRIYA SPECIAL ISSUE  
+
+1. ThirumahaL (MahA Lakshmi) in Vedam and Upanishads: U.Ve. VidvAan NavalpAkkam ValayapEttai RaamAnuja TatAcchAr Swamy: PirAtti’s vaibhavam is saluted in Many Veda BhAgams and Upanishads. The attribute of SarvEswarathvam of the Lord serving as a Rakshakan, pOshakan and tArakan is under the adheenam of PirAtti. She never ever is separated [[P31]] from Her Lord. Her nithya sambhandham is the key lakshaNam of the Lord. The dhivya Mithunam (Piratti and PerumAL) is our refuge . Ajn~A VaishNava Yaaga Mantrams (PurOnuVakhya Mantram) with the key word sumajjAnayE refers to Her inseparability from Her Lord’s side and delighting Him as per Saayana.
+
+TaittirIya Samhithai (4th KaanDam: 5th PraSnam: 12th anuvAkam) has a revealing passage about PirAtti:
+
+ध्रुवा दिशां विष्णुपत्न्यघोरास्येशाना सहसो या मनोता।  
+बृहस्पतिर्मातरिश्रोत वायुः संधुवाना वाता अभिनो गृणन्तु।  
+विष्टम्भो दिवो धरुणः पृतिव्या अस्येशाना जगतो विष्णुपत्नी  
+विश्वव्यचा इषयन्ती सुभूतिः शिवानो अस्त्वदितिरूपस्थे॥  
+dhruvA diSAm VishNupatnyagOrA asyESAnA sahasO yaa manOtA ।  
+bruhaspatirmAtari SrOta: vAyu: sandhuvAnA vAtA abhinO gruNantu ।  
+vishTambhO divO dharuNa: prtivyA asyESAnA jagathO VishNupatnI ।  
+viSvavyacA ishayantI subhUti: SivAnO astvaditirUpasthE ॥  
+
+Here VishNu Pathni is recognized as “dhruvA”
+
+and saluted as “agora” (Saantha Svaroopi), viSvavyacA (one who pervades the universes), anna dhAthA, aiSvarya SAli, SarvalOka SwAmini, niyamini and SarvAdhAri. She has VishNu sEshathvam out of Her volition and yet is Sarva Seshi to all others along with Her Consort. Swamy Nanjeeyar explained in his bhAshyam on SrI Sooktham, the significance of SrI Devi’s role in ArAdhanam: “rutasya sukrutasya karmaNa: prathamajA samArAdhya tvEna nityam sannihitA”. She is the first among those to be worshipped (prathamajA) in subha kAryams [[P32]] (sukrutasya karmaNa:). ArAdhanam should be performed at the beginning of a subha kAryam. She is SarvalOka Iswari.
+
+In another ashTakm of Taittireeya BrAhmaNam (2.8.8), MahA Lakshmi is saluted as SraddhA and recognized as SarvAntaryAmi having the Universe as Her Sareeram (SraddhA visvamidham jagat) and as a grantor of all that is desired (SraddhAm kAmasya mAtaram).
+
+'grantor of all that is desired' SrI PadmAvathi ThAyAr
+
+[[P33]] The Upanishads address her as “medhA” (मेधा) as well as “aditi” (अदिति).  
+
+TaittirIya Upanishad offers its salutations (2nd PraSnam): “medhA dEvI jushamANA na aagAt - viSvAcI bhadrA sumanasyamAnA.......Saa nO jushasva draviNamEva mEdhE”. She is recognized here as sarva vyApi, MangaLa Moorthy and one with sobhana manas. The prayer to Her is for us to be empowered to join the vidhvat ghOshti with Her anugraham. That anugraham of being the object of Her karuNA kaTAksham makes us mantra dhrashTA and even reach a status of brahma sadrusam niranjana: “Paramam sAmyam upaiti”. That person attains the wonderful samruddha dhanam thru his SaraNAgathy to Her.
+
+Lakshmi is also referred to by the “aditi” sabdham. “adityai VishNu patnyai carum” is the Vedic injunction. aditi is VishNu Pathni, Lakshmi. Vaak Sooktam (2.8.8): “anantA mantAdadhi nirmatAm mahIm”. With the word “anantAm”, She is recognized as being beyond the measurements of time, place and material. “Vaacam dEvA:” in this Sooktham refers to Her being the sacred object of their worship (upajeevanam) of all dEvAs and other cEtanams.
+
+SrI Sooktham (Rg Veda Khila rk): Swamy Nanjeeyar, the sishyar Of Swamy ParAsara Bhattar has written a bhAshyam based on VisishtAdhvaithic doctrines.
+
+For example in the first mantram starting with “HiraNyavarNAm”, he comments on who is the JaatavEdan in the passage, “jAtavEdO ma Avaha”. He points out that the god referred to is not Agni dEvan but SrIman Narayanan: “jAtam svatasiddham vEda: --dhanam kaa jn~Anam vaa yaSO vaa yasya jaatavEda:”. The svatasiddha sarvajn~tvam, sarvaisvaryaadhikAram can only belong to SaakshAth LakshmI NarAyaNan. The second mantram starting with “tAm ma Avaha” refers to that Lakshmi, who blesses one with Jn~Anam, aiSvaryam and other sukhams. In the fourth mantram, the word “kaam” is described as the One saluted by Upanishads as “katamA kaayA saa satyaa”. The one who has a smile on Her [[P34]] face (SrI Devi) is being invited to be near the sAdhakan.
+
+The fifth rk is: “candrAm prabhAsAm yaSasA jvalantIm Sriyam lOkE devjushTAmudArAm, taam padmanEmim SaraNamaham prapdyE alakshmIrmE naSyatAm tvAm vrNE”. Here is the prayer is for the destruction of ajn~Anam, vishaya chApalyam and other anishTams (alakshmIs). She removes all these misfortunes with the lotus in Her hands. She makes one seek Her as a refuge. This is the KaraNa mantram for SrI Prapatthi.
+
+The next three mantrams starting with “gandhadvArAm”, She is recognized as SarvabhUtAnAm Iswari and AvAhanam of Lakshmi is done for ArAdhanam. In the SrI sooktha mantram, “AdityavarNE tapasOadhijAtO vanaspatistava vrkshOatha bilva:, tasya phalAni tapasA nudantu mayAntarAyaaSca bAhya, alakshmI:”. Oh LakshmI! Your luster is like that of (kOti) Sooryan. The Bilva Vruksham dear to You came into being because of the intense tapas of Sooryan. When the trunk from Bilva tree is used as Yoopa Sthambham in a Yajn~am, the YajamAnan acquires Brahmavarchas. That BilvA tree arising out of Your sankalpam is the king of all trees. The fruits of the BilvA tree used in SrI Sooktha Homam removes all obstacles to success in gaining what one wishes. This homam is done with both lotus flowers and BilvA fruits. More information about the Vaibhavam of SrI Devi is assembled in the following ebooks of Sundarasimham (http://www.sundarasimham.org) and Ahobilavalli (http://www.ahobilavalli.org). Sundara Simham: SrI Sthuthi (Book 1), Sri GuNa Ratna Kosam (Book 38) and SrI stavam (Book 53). Ahobilavalli series: SrI Suktam (Book 73); SrI Lakshmi Narayana hrudhayam (Book 44); MahA Lakshmi Kruthis (Book 49) and Lakshmi Tantram (Book 82). 2. Lakshmi Vaibhavam in IthihAsams and PurANams : Dr. V. VaasudEvAcchAr The whole RaamAyaNam is known as “SeethAyA: caritham mahat”. Srimad RaamAyaNam has been described as “upAya-upEya-Para- [[P35]] vaakyadhvayaroopamAna SaraNAgati”. PirAtti’s role in this SaraNAgathy Saastram is unique.
+
+MahA BhAratham: SrI Devi’s avathAra rahasyam is revealed here: sAham vai pankajE jAtA soorya-raSmi-prabhOdhitE bhUtyartham sarvabhUtAnAm padmA SrI: padmamAlinI Like BhagavAn, She incarnated for Asritha rakshaNam.
+
+VishNu purANam : Indhran’s stuti of SrI Devi is found here. He recovered his aiSvaryam that he had lost from the curse of Sage DhurvAsar. Her nithya yOgam (forever union) with her Lord is celebrated here: “nityaivEshA JaganmAtAhNO: SrI anapAyinI”. Her Vibhuthvam (overlordship), ubhaya lingam (hEyapratipaTatvam/opposite of all blemishes), KalyANa guNakaratvam (abode of all auspicious attributes), Her upAyathvam (Means for Moksham), KaaraNathvam (jagath kaaraNathvam) and many other unique features have been brought out in VishNu (sAtvika) PurAna Vachanams. Brahma PurANam has special salutations for SrI Devi: “SarvArTi samudra PariSOshiNi” (one who dries up all the ocean of dukkhams); ParanirVANa dhAyini (One who grants the highest of Mokshams: Saayujyam). “Atma vidhyA ca devi tvam vimukti phaladhAyini” (You grant the Athma vidhyai leading to Moksham).
+
+3. PaancharAthram and SrI Devi: Sri Sampath Bhattar, PerumAL Koil JayAkya Samhithai, one of the PaancharAthra Samhithais salute Her as “lakshmI Keerti JayA mAyA”. In all these four forms, She is united with Her Lord in an inseparable manner (devastasyASritA). Her union with Her Lord is like the Soorya raSmi (rays of the Sun) with the Sooryan. PaancharAthra Agamam is the one, where SrI is united with Sriya: Pathi for ArAdhanam.
+
+[[P36]] 'SrI Malayappa Swamy with Vakshasthala Lakshmi on His Chest and SrI and BhU Devi on His sides' 36 [[P37]] 4. VaikhAnasam and SrI Devi: Dr.S. Mutthu Battar, VivEkAnandhA college, Chennai. In VaishNava sampradhAyam, SrI Devi darsanam is done first before the darsanam of the Lord because of Her role as aiSvaryam of the Lord and additional role as SrI VishNu sankalpa SahakAriNee.
+
+VaikAnasam elaborates on the fine doctrines about Lakshmi: yOga, BhOga and Veera Lakshmis arising out of the SrI Vatsam on the chest of the Lord. yOga Lakshmi stays always on the chest of the Lord (Vakshasthala Lakshmi: SrI Devi); BhOga Lakshmi becomes SrI Devi and BhU devi and stays on the two sides of Her Lord. Veera Lakshmi has Her own temple as Svatantra Lakshmi: SrIvatsam yOgalakshmI-syAt bhOgalakshmeeScapArSvayO: Veera lakshmIr-viSeshENa pruthak bhavamam-ASritA The lakshaNams for Veera (Svatantra ) Lakshmi have been described in the 38th KaaNDam of SrI VaikhAnasa Kaasyapa Jn~Ana KaaNDam: "Sriyam, Padma PrabhAm, PadmAksheem, PadmamAlAdharam, PadmAsanAm, PadmahastAm, Sumukeem, SukESeem, SuklAmbharadharAm, SarvAbharaNa bhUshitAm, suvarNa kumbha staneem, susantOshteem, subrUlatam". When one does SrI Sooktha Homam on a Panguni Utthiram day with full lotus or Bilvam, all poverty will disappear and sarva kshEmam will result . 5. MahA Lakshmi/ThirumahaL in dhivya prabandhams: SrI T.E. RanganAthAcchAr Swamy, Chennai Her anapAyinee (inseperabilty from Her Lord) tattvam, Her golden hue, Her permanent presence on the Lord’s chest are saluted by various AzhwArs in their Prabandhams. Here are some examples: 1. “akalakillEn iRayumenRu alarmEl Mangai uRai MaarbhA” (ThiruvAimozhi: 6.10.10)
+
+2. “panthirukkum mel viralAL Paavai panimalarAL vanthu irukkum [[P38]] mArvan” (Thirumangai AzhvAr: Periya Thirumozhi 2.2.9).
+
+3. “thUmalarAL MaNavALA” (PeriyAzhwAr Thirumozhi: 2.7.9)
+
+4. “alli malar thirumangai kELvan” (PerumAL Thirumozhi: 6.10) 5. “alli nANN malar kizhatthi naatha” (Thirucchandaviruttham: 118) 6. “oNN thAmarayAL kELvan” (Poygai: 1st ThiruvandhAthi 67th paasuram) 7. “Poo Mangai kELvan” (pEy 3rd ThiruvandhAthi:56th Paasuram) 8. “ThirumAmakaL kELvA” (Swamy NammAzhwAr, ThrivAimozhi: 6.10.4) 6. SrI Devi in SrI RaamAnuja SrI Sookthis The PurushakAra Prapatthi to Her is celebrated in the first chUrNikai of SaraNAgathy Gadhyam: “bhagavannArAyaNa abhimata anurUpa savrUparUpa guNa ---bhagavatIm Sriyam devIm nitya anapAyinIm niravadyAm devadeva mahishIm akhila jaganmAtaram aSaraNyaSaraNyAm ananyaSaraNa: SaraNamaham prapadye”.
+
+Sudarsana Bhattar, Swamy Desikan and PeriyavAcchAn PiLLai have written glowing commentaries on this special chUrNikai celebating the Prapatthi to SrI Devi .
+
+7. KurEsar and SrI Tattvam: KurEsar’s SrI Stavam followed Swamy AlavantAr’s CatusslOki in extolling Her Vaibhavam. The 53rd ebook in the Sundarasimham series covers KurEsar’s SrI Stavam (http://www.sundarasimham.org).
+
+8.0 SwAmy ParAsara Bhattar and SrI Devi: His SrI Sookthi of SrI GuNa Ratna kosam is exclusively devoted to the eulogy of His Mother, SrI RanganAyaki, who raised him as an infant, the 38th e-book of Sundara Simham series elaborates on SrI GuNa Ratna Kosam of Swamy [[P39]] Parasara Battar and his tributes to SrI Devi at Srirangam. 9, eettil ThirumahaL: U.Ve. MannArgudi SrI RajagOpAlAcchAr Swamy Swamy NampiLLai, the disciple of Swamy Nanjeeyar is the author of eedu, the elaborate commentary of NampiLLai . There are seven categories under which eeDu celebrates SrI Devi Roopa Svaroopa Vaibhavams These seven categories are: The general MangaLams of PirAtti (Saundharyam, kalyANa guNams in common with Her Lord ).
+
+The elevation of the Lord due to His nithya samyOgam with PirAtti (Sriya: pathithvam).
+
+PirAtti becoming Iswari for the chEtanAchEtana roopa jagath. ThirumakaL’s upAyathvam or PrApakathvam ThirumakaL’s upEyathvam or PrApyathvam ThirumakaL’s intercession with her Lord (PurushakArathvam) ThirumaL and Her links to Jagath KaaraNathvam (Srushti).
+
+10. Swamy NadAthUr AmmAL and PirAtti: U.Ve. VillUr NadAthUr Srinidhi Swami Thiruvadi, KaruNAkarAcchAr Swamy AmmAl's celebrated slOkam on PirAtti’s Vaibhavam is:
+
+आकारत्रयसम्पन्नां अरविन्दनिवासिनीम्।  
+अशेषजगदीशित्रीं वन्दे वरदवल्लभाम्॥  
+AkAratrayasampannAm aravindanivAsineem ।  
+aSeshajagadeeSitreem vandE VaradavallabhAm ॥  
+
+It is usually recited with CatusslOki. This slOkam is from Prapanna [[P40]] PaarijAtam of AmmAL, the great VaradharAja Bhakthar.
+
+'vandE VaradavallabhAm' SrI Perundevi ThAyAr The other slOkams from Prapanna PArijAtham to bring out Her vaibhavam are:
+
+गुरूणां विश्रमस्थानां ईशानां जगतोऽस्य च।  
+महिषीं देवदेवस्य दिव्यां नित्यानपायिनीम्॥  
+[[P41]] gurUNAm viSramasthAnam eeSAnAm jagatOasya ca ।  
+mahisheem devadevasya divyAm nityAnapAyineem ॥  
+
+AmmAL uses five attributes here to salute MahA Lakshmi tatthvam: 1. GurUNAm ViSramasthAnam 2. Jagata: asya ca ISAnaa 3. devadEvasya mahishee 4. divyA and 5. nityAnapAyinee.
+
+She is next to PerumAL in AchArya sthAnam. Then comes all the AchAryAs like VishvaksEnar, Swamy NammAzhwAr et al. Hence, She is gurUNAm viSrama sthAnam. She is the Empress of the world, Consort of the Devadevan, Divine and never leaves His side.
+
+AmmAL concludes the SrI tatthva nirNayam with few more slOkams :
+
+अपराधैकसक्तानां अनर्हाणां चिरं नृणाम्।  
+भर्तुराश्रयणे पूर्वं स्वयं पुरुषकारताम्॥  
+aparAtaika-saktAnAm anarhANAm ciram nrNAm ।  
+bharturaaSrayaNE pUrvam svayam purushakAratAm ॥  
+वाल्लभ्येनानुतिष्ठन्तिं वात्सल्याद्युपबृहिंणीम्।  
+उपायसमये भर्तुः ज्ञानशक्त्यादिवर्धिनीम्॥  
+मुक्तानां भोगवृद्ध्यर्थं सौन्दर्यादिविवर्धिनीम्॥  
+[[P42]] vAllabhyEnAnutishThanteem vAtsalyAdyupabrmhimNeem ।  
+upAyasamayE bhartu: jn~Ana-SaktyAdi-vardhineem ।  
+muktAnAm bhOgavrddhyartham saundaryAdi-vivardhineem ॥  
+आकारत्रयसम्पन्नां अरविन्दनिवासिनीम्।  
+अशेषजगदीशित्रीं वन्दे वरदवल्लभाम्॥  
+AkAratrayasampannAm aravindanivAsineem ।  
+aSeshajagadeeSitreem vandE VaradavallabhAm ॥  
+
+**MEANING**
+
+SamsAris engage in many papa kAryams and disqualify themselves from approaching the Lord for refuge. They are deeply engaged in Vishaya SukhAnubhavam. SrI Devi uses Her special salukai (influence) with the Lord and intercedes for them with her Lord thru PurushakAram. In this upAya state, she kindles the Vaathsalyam of the Lord for these erring souls. When these samsAris perform SaraNAgati to the Lord next to Her in the upEya state, She increases the sankalpa Jn~Anam of Her Lord to offer protection for these SamsAris and increases His Jn~Ana sakthi for Him to come forward to accept their SaraNAgati. Together with Her Lord, She accepts the SaraNAgati of the Mumukshu. After that, She enhances the soundharyam of the Lord to increase the devotion of the Muktha Jeevans, while She stays in the upEya state (nilai). Thus She demonstrates Her functioning in three AkArams (states): PurushakAra AakAram UpAya AakAram and upEya AakAram and [[P43]] is celebrated as AkAra traya Sampannai. She stays on the Lotus flower (aravinda invasive) and She is the Empress of all the wealth of the world. She is the dear consort of Varam tharum Varadan (Varada VallabhA). In the AkAra traya SlOkam, it is opined that the words “AkAra-trayasampannAm” is considered as the PurushakAra AkAram during the upAyaupEya dasai and is linked to SrIranganAyaki. The Word aravindavAsineem is said to link to AlarmElmangai NaacchiyAr of ThirucchAnUr / Thirumalai. Varada VallabhA refers to PerumdEvi ThAyAr of Kaanchi. Thus the ArchA Moorthys of the three dhivya dEsams are referred to here in Her three AkArams.
+
+11. Swamy Desikan and SrI Devi: The entire SrI stuti is a celebration of the SrI tatthvam by this great AchAryan.
+
+12. Other SrI KoSams:celebrating Lakshmi Tatthvam are SrI LakshmI Tantram, a PaancharAthra Aagama Text (Ahobilavalli e-book# 82) and Lakshmi NaarAyaNa Hrudhayam (Ahobilavalli e-book# 44 ).
+
+Swamy AlavanthAr aka Periya Mudhali blessed us with the first stuti for SrI Devi (CatusslOki) and was followed by subsequent AchAryAs like KurEsar (SrI Stavam) and Parsara Bhattar (SrI GuNa Ratna KOsam), Swamy Desikan (SrI Stuti) and ArasANippAlai VenkatAdhvari (SrI Lakshmi Sahasram). May all these SrI Sookthis instructing us on the myriad and magnificent tatthvams of SrI Devi enlighten us about Her tattvams and bless us all ! Sreem Sriyai nama: dAsan, Oppiliappan Koil VaradAchAri Sadagopan [[P46]] Sundara simham - ahobila mutt 46
+
+[[P47]] श्रीः  
+SUNDARASIMHAM SERIES OF EBOOKS  
+
+(http://www.sundarasimham.org/e-books.htm)
+
+(The titles below are hyper-linked to individual eBooks. If the pointer is placed over the text and clicked, you can access the titles online)
+
+eBook # Title eBook # Title 1 SrI Stuti 17 Vegasethu stOtram 2 BhU Stuti 18 Panniru nAmam 3 Godha Stuti 19 RAmAnujar Chronology 4 HayagrIva Stotram 20 Charama Surukku 5 Raghuveera Gadyam 21 AahAra Niyamam 6 ParamArta Stuti 22 Gopala Vimsati 7 Sudarshana Ashtakam 23 Navamani MAlai 8 kAmAsikAshtakam 24 Thirumanthira Churukku 9 AshtabhujAshtakam 25 PAdukA Satakam 10 Garuda Dandakam 26 Amruta Ranjani 11 Thirucchinna mAlai 27 PradAna Satakam 12 Arutta Panchakam 28 DevarAjAshtakam 13 Dvaya Churukku 29 HayagrIva Panjaram 14 VairAgya Panchakam 30 GeetArtha Sangraham 15 DasAvatAra slOkam 31 Adaikala Patthu 16 DayA satakam 32 Azhagiyaingar Thaniyans 47 PadukA Sahasram [[P48]] eBook # Title eBook # Title 33 Paramatha Bhangam 54 NacchiyAr Thirumozhi 34 Prabhanda SAram 55 Pillayandhadhi 35 Nrusimha PanchAmrutham 56 Chitra DesikIyam 36 Vaishnava Dinasari 57 SaraNAgati Deepika 37 Mey Viratha Manmiyam 58 Paramapada Sopanam 38 Guna Ratna kOsam 59 Sri Bhashyam Vol1 39 Abheeti Stavam 60 Sri Bhashyam Vol2 40 Mummani KOvai 61 Vaikuntha Stavam 41 Sandhya Devathaas 62 Thiruppavai 42 Injimedu Azhagiya Singar 63 Tattva Padhavee 43 43rd Pattam Jeer 64 Agaramanimaala Stotram 44 44th Pattam Jeer 65 Mangalya Stavam 45 Prakrutam Azhagiya Singar 66 HayagrIva SahasranAmam 46 Rig UpAkarma 67 Narasimha AvatAram 47 Yajur UpAkarma 68 Rahasya Navaneetham 48 SAma UpAkarma 69 Rahasya Padavee 49 Stotra Ratnam 70 Thiruppalliyezhuchchi 50 Amruta svAdini 71 SaranAgathi (Tamil)
+
+51 AdhikAra Sangraham 72 Dehaleesa Stuti 52 Thirumanjana Kattiyam 73 Purusha SUktham 53 SrI Stavam 74 Desika Darsanam 48 [[P49]] eBook # Title eBook # Title 75 Bhagavad dyAna sopanam 95 Sri Venkatesha Ashtottaram (Brahmanda Puranam)
+
+76 SubhAshita Neevi 96 Sri Venkatesha Ashtottaram (Varaha Puranam)
+
+77 NaimisAranyam 97 Famous Five 78 AparyAptAmrutha sopanam 98 Arithmetic and Almighty 79 A Day in Sri Matam 99 Peerless Preceptor 80 ThiruppallANDu 100 SrI Lakshmi Sahasram 81 Thiruvellur 101 Sri Venkatesha Sahasram 82 Vedams ad upanishads 102 PadukA Sahasra Yantrams 83 Thiruviruththam 103 ThirunedunthanDakam 84 ThiruvAsiriyam 104 ThirukkurunthanDakam 85 Periya thiruvandhadhi 105 ThiruvezhukURRirukkai 86 Thiruvaimozhi 106 Manthra Pushpam 87 Desika Sahasranaamam 107 Virodha ParihAram 88 Satha DUshani 108 Oppiliappan vaibhavam 89 Tattva Muktha kalApam 90 Chillarai Rahasyam 91 Srimad RahasaTrayaSAram 92 Fabulous Four 93 Sudarashana Vaibhavam 94 Sri Venkatesha Sooktis 49 Vedams and upanishads [[P50]] ahObilavalli - Chenchulakshmi thAyAr - ahobilam 50
+
+[[P51]] श्रीः  
+AHOBILAVALLI SERIES OF EBOOKS  
+
+(http://www.ahobilavalli.org/ebooks.htm)
+
+(The titles below are hyper-linked to individual eBooks. If the pointer is placed over the text and clicked, you can access the titles online)
+
+eBook # Title eBook # Title 1 DanurmAsa ArAdanam 17 Thiruvellarai 2 SALagrama ArAdanam 18 Achyutha Satakam 3 Mukunda MAlA 19 Sundara kANDam 4 VAsantika parinayam 20 RanganAtha Mahimai Vol 1 5 SampradAya parisuddhi 21 RanganAtha Mahimai Vol 2 6 ThiruppAvai 22 RanganAtha Mahimai Vol 3 7 YatirAja Saptati 23 RanganAtha mahimai Vol 4 8 AthimAnusha Stavam 24 Thiru Vaikunta Vinnagaram 9 Anjali Vaibhavam 25 Thiru ThevanAr Thogai 10 ThiruvellakuLam 26 Thiru Semponsei Koil 11 DevanAyaka Pancasat 27 Thiru Arimeya Vinnagaram 12 NyAsa Dasakam 28 Ramanusar nURRandhAdhi 13 NyAsa Tilakam 29 VishnuSahasranAmam Vol1 14 NyAsa Vimsati 30 VishnuSahasranAmam Vol2 15 PeirazhwAr krishnAnubavam 31 VishnuSahasranAmam Vol3 16 AmalanAthipirAn 32 VishnuSahasranAmam Vol4 51 [[P52]] eBook # Title eBook # Title 33 VishnuSahasranAmam Vol5 54 Bhagavan nAma sahasram - 2 34 VaradarAja Pancasat 55 Bhagavan nAma sahasram - 3 35 Vishnu SUktham 56 Apamarjana Stotram 36 ThirutheRRiambalam 57 PerumAL Thirumozhi 37 Varaha Puranam 58 Jitante Stotram - Vol 1 38 Vasudeva PunyahavAcanam 59 Jitante Stotram - Vol 2 39 Samaveda PunyahavAcanam 60 Jitante Stotram - Vol 3 40 Brahmotsavam 61 Jitante Stotram - Vol 4 41 Homa Havis and Yajna 62 Sri Varadaraja stavam 42 Raghava YadavIyam 63 Acharya Panchasat 43 Yadavabhyudayam 64 Bhagavan Gunaratnasatakam 44 Lakshminarayana Hrdayam 65 Garuda Panchasat 45 RAmAshtaka Kritis 66 Rangaraja Stavam Vol 1 46 HanUmath vaibhavam 67 Rangaraja Stavam Vol 2 47 Manasa Aradanam slokam 68 Sundarabahu Stavam Vol1 48 Ekadashi & other vrtams 69 Abhaya Pradana Saaram 49 Mahalakshmi Kritis 70 Tattva Nirnayam Vol1 50 Ahobila Divya Desam 71 Tattva Nirnayam Vol 2 51 VaradarAja panchakam 72 Bhishma Stuti 52 SadAchAryAs 73 SrI SUktham 53 Bhagavan nAma sahasram - 1 74 Prapanna Paarijaatam 52 [[P53]] eBook # Title eBook # Title 75 Nikshepa Rakshai 95 Catussloki 76 Vedanta Desika Prapatti 96 Sri UpakAra Sangraham - Pt 2 77 Trayamidam Sarvam 97 Sri UpakAra Sangraham - Pt 3 78 Srinivasa Kalyanam(PPT)
+
+98 Roles of LakshmaNa - Vol 1 79 Sankalpa Sooryodayam 99 PurandaradAsa Kritis on SrinivAsar 80 Krishna karnamrutam 100 SrI Lakshmi Tantram - Vol 2 81 Desika Prarthanashtakam 101 ThirumAlai aRivom 82 SrI Lakshmi Tantram (Vol1)
+
+102 Sareeraika Suprabhatam 83 Sri Upakara Sangraham Pt.1 Vol-1 103 Ashtasloki 84 Sri Upakara Sangraham Pt.1 Vol-2 104 Tatparya Ratnavali 85 Thiruppullani mahimai 105 SrI Srinivasa Vaibhavam 86 Panchayudha Stotram 106 Swamy Desika Vigraha DhyAnam 87 Dvadasa naama Stotram 107 Swamy Desika MangaLam 88 Hamsa Sandesam 108 Pancha BrundAvanam of Poorva Azhagiya Singars 89 Dvadasa naama panjaram 90 Swami Desikan & Tiruvaimozhi 91 Srimad Rahasyatraya Saara Saaram - Vol 1 92 Srimad Rahasyatraya Saara Saaram - Vol 2 93 Srimad Rahasyatraya Saara Saaram - Vol 3 94 ThirukkAvaLampADi 53
+</details>

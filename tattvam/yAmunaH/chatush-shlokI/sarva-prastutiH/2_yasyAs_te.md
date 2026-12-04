@@ -107,3 +107,41 @@ title = "२ यस्यास् ते"
 'दान्ते दयां ते विदन्' - दासकुलपारम्पर्येण श्रीरङ्गनाथश्रीरङ्गनायकीभूतराजकुलदास्ये संवर्धितत्वात्, प्रत्यहं तद्वन्दितत्वेन तन्नन्तृत्वरूपशेषत्वस्याभ्यस्तत्वात्, 'दान्तो यं वृषभयुवाहलशकटादिवहनयोग्यः कृतः' इति, 'शान्तो दान्त' इति श्रुतौ दान्तशब्दस्यार्थवर्णकभामत्यनुसारेण नन्तृत्वरूपदान्तत्वं शेषत्वस्वरूपानुरूपस्तुतिकर्मप्रह्वत्वं कथञ्चिदस्ति । दान्ते मयि अदान्तत्वाभाववति ते सहजां दयां जानन् अहं निर्भयस्स्तोष्यामि । अदान्तत्वाभावः दान्तत्वरूपभावान्तरम् । अदान्तश्चेद्दयां नैवापेक्षेत । नापितां लभेत । नात्र दान्तिरूपभावगुणपौष्कल्यं विवक्षितम् । किन्तु 'भावान्तरमभावोऽन्यो नान्योतोऽस्त्यनिरूपणात्' इत्युक्तरीत्या अदान्तत्वाभावद्योतनेन यत्किञ्चिद्दान्तत्वरूपभावान्तरमात्रमत्राभिप्रेतमिव । दास्यं प्रपन्नत्वं चोभयमप्यस्मिन् स्तोतर्यस्ति । दासकुलजस्य स्तुतिरूपदासकर्मकरणे दान्तत्वमौत्सर्गिकमेव । 'शरणमित्यपि वाचमुदैरिरम्' इति, 'भव शरणम्' इति च वागुत्सृष्टा स्यादनेन । यद्यप्यहं त्वत्स्तुत्यपेक्षितज्ञानशक्त्यादिशून्यः, अहम् एतन्मात्रं जानामि, कथञ्चिद्दान्ते मयि त्वद्दया नियतेति । स्तोष्यामीत्यत्र द्वितीयश्लोकोत्तरार्द्धोक्त्या इतः परमेव मुख्यं स्तोत्रं प्रारप्स्यत इत्युच्यते ॥ २ ॥  
 </details>
 
+<details><summary>शठकोपः (En)</summary>
+
+[[P15]] यस्यास्ते महिमानमात्मन इव त्वद्वल्लभोऽपि प्रभुः  
+नालं मातुमियत्तया निरवधिं नित्यानुकूलंस्वतः।  
+तां त्वां दास इति प्रपन्न इति च स्तोष्याम्यहं निर्भयः  
+लोकैकेश्वरि लोकनाथदयिते दान्ते दयां ते विदन्॥  
+
+yasyAstE mahimAnam Atmana iva tvadvallabhOapi prabhu:
+
+nAlam mAtumiyattayA niravadhim nityAnukUlam svata: ।  
+
+tAm tvAm dAsa iti prapanna iti ca stOshyAmyaham nirbhaya:
+
+lOkaikeSvari lOkanAtha dayitE dAntE dayAm tE vidan ॥  
+ANVAYA KRAMAM (PROSE ORDER):  
+
+lOkaikeSvari!
+
+lOkanAtha dayitE!
+
+dAntE!
+
+yasyA tE niravadhim svata nityAnukUlam mahimAnam prabhu: tvad vallabha: api Atmana: iva nAlam mAtum; tAm tvAm dAsa iti prapanna iti ca tE dayAm vidan aham nirbhaya: stOshyAmi
+
+SCOPE:  
+
+In the second slOkam of Catussloki, YaamunA states that the Lord Himself is unable to describe completely His consort's KalyANa guNAs. Periya VaacchAn PiLLai and Swamy Desikan have commented with great insight on this and other slokAs of YaamunA 's Catussloki.
+
+**MEANING**
+
+Oh undisputed Empress of the Universe! Oh dearest consort of the Lord, who [[P16]] is the SarvEsvaran! Oh most merciful “KaruNA Kalpavalli”! Your Vaibhavam is limitless, natural/intrinsic and supportive in all matters relating to the activities of Your Lord. Even that Lord of Yours is unable to comprehend fully Your kalyANa guNams just as He Himself is deficient in gaining a measure of His own immeasurable auspicious attributes.
+
+'The Lord of Yours is unable to comprehend fully Your kalyANa guNams!' Thirupathi SrI Malayappa Swamy in Mohini alankAram [[P17]] adiyEn is emboldened to praise You of this infinite Vaibhavam because of my special/dual relationship with You as Your dAsan (servant) as well as one who has taken refuge at Your sacred feet through the upAyam of Prapatthi (as a Prapannan).
+
+'repository of infinite vaatsalyam and dayaa' SrI PadmAvathy ThAyAr tE dayAm vidan aham nirbhaya: stOshyAmi - Comforted by Your infinite Vaathsalyam and dayA, adiyEn eulogizes You without fear.
+
+[[P18]] 'aravindalOcani' SrI Perundevi ThAyAr - Thirukkacchi
+</details>

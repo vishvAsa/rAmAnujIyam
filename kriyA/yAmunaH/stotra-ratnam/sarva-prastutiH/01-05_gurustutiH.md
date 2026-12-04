@@ -1,6 +1,97 @@
 +++
 title = "०१-०५ गुरुस्तुतिः"
 +++
+
+<details><summary>शठकोपः (En) - अवतारिका</summary>
+
+[[P1]] ॥ श्रीः॥  
+श्रीमते रामानुजाय नमः  
+श्रीभगवद्यामुनमुनिभिः अनुगृहितम्  
+॥ श्रीस्तोत्ररत्नम्॥  
+SRI STHOTHRA RATHNAM  
+
+(The Gem of Hymns)
+
+Introduction:  
+THE GREATNESS OF ALAVANDHAR AND HIS WORKS:  
+
+ALavandhAr (916-1041 A.D) was the grandson of Nathamuni (C 824-924 A.D), who recovered for posterity the Naalaaiyra Dhivya Prabhandham as a result of NammaazhwArs anugraham. ALavandhAr is also known as Yaamunaa Muni or Yaamunaaccharya. YAmunA is the grand -preceptor (PrAchAryA) of RaamAnujA. YAmunA established the principles of VisishtAdhvaitam as an expansion of the doctrines housed in his grandfather's treatises: NyAya TattvA and Yoga RahasyA. He elaborated on those doctrines with authoritative scriptures such as Sruthis, Bhagavadh Gita, AzhwAr’s paasurams and selected SaatvikaPurAnAs.
+
+ALAVANDHAR’S PHILOSOPHICAL WORKS ARE:  
+
+Siddhitraya, Aagama PrAmANya, MahA purusha nirNya and Githaartha Sangraha are some of his PrakaraNa granthams. In November 1995, I had the good fortune of posting a few articles on YaamunA’s GithArtha Sangraha, which inspired both RamAnujA and Swami Desikan to base their commentaries along the lines of YaamunA. These have been expanded and integrated as an e-book in the Sundara-Simham series: http://www.sundarasimham.org/ebooks/ebook30.htm AalavandhAr is also the author of two lyrical master pieces (stotra GranthAs) revered as Chathussloki and Sthothra Ratnam. Latter is the forerunner of almost every stotram composed by Acharyas such as of RamaanujA, Kuresa, Parasara Bhattar, Swamy Desikan, MaNavALa Maamuni and others. Swami Desikan has written commentaries for both Chathussloki and Stotra Ratnam because of their importance to Sri VaishNava siddhAntham.
+
+CHATHUSSLOKI  
+
+In Chathussloki (poem of four verses), YaamunA focused on the theme of Purushakaara Prapatthi and Eka Seshithvam principles. He based this work of his on the doctrines outlined by Lakshmi Tantram. Eka Seshitvam refers to the practice of considering both Sri Devi and BhagavAn together as the means and the goal (UpAyam and Upeyam). In this context, they are inseparable and hence She is known as VishNu Patnee and He is known as Sriman NArAyaNan. [[P2]] Dr. S.M.S. Chari in his excellent book, “Vaishnavism” describes in detail the relationship between Sri Devi and her consort.
+
+AaLavandhAr based the four slOkaas of Chathussloki on the four chapters of Brahma Sutram. His purpose was to demonstrate that the attributes of BhagavAn saluted by the four chapters are shared equally by His consort, Sri Devi.
+
+The first chapter of Brahma Sutra establishes unequivocally that Lord is the seshi of the Universe and he is the creator of all.
+
+The second chapter dwells on His undiminishing glories and that those kalyANa guNAs cannot be negated or explained away as nonexistent.
+
+The third chapter states that he blesses us with all fruits of our endeavors. The final chapter dealing with mukthi states that he is our Praapyam or our ultimate goal. AaLavandhAr in the first verse of Chatussloki establishes the equal status of Sri Devi with Her consort. As Isvari of Sarva BhutAs, she enjoys an equal status and rules the physical and the transcendental universe. She possesses like Her Lord, Svarupam, Rupam, GuNam and Vibhavam.
+
+She shares in equal measure the six auspicious GuNAs of Her consort (BhagavAn): JnAnam, Bhalam, Sakthi, Iswaryam, Veeryam and Tejas. That is why she is known as Bhagavathi or ShAtgunya SampoorNai. She is inseparable from her Lord at all times and states (AnapAyini). This Nitya Sri surpasses in some regards Her Lord as a result of Her motherly qualities such as DayA, KshamA (forgivenness), Vaatsalya (tender, endearing affection) just as a mother has for her children. Through Her innate UdhAra SvabhAva (magnanimity), she showers us with her blessings (anugrahams) and grants us Aiswaryam, Kaivalyam and Moksham, when we use our Anjali mudra to seek these anugrahams. She has in addition a unique role through Her PurushakAratvam. She intercedes with Her Lord on behalf of us, the sinners and recommends that we be forgiven by Her Lord to become the object of His grace. In the second slOkam of Chathussloki, YaamunA states that the Lord Himself is unable to describe completely His consort’s KalyANa guNAs. Periya VaacchAn PiLLai has commented with great insight on this and other slOkaas of YaamunA’s Chathussloki. In the third slOkam, YaamunA dwells on Sri Devi’s power to bless one with the Purushaarthams of Aiswaryam, Kaivalyam and Moksham. The glories of Lakshmi Kataksham are saluted here. YamunA hints that the Lord has no existence outside her.
+
+In the majestic fourth slOkam starting with the grand assembly of well-chosen words ripe with profound meanings -“SaanthaanandaMahaa Vibhuthi Paramam Yadh Brahma roopam Hare: …” and ends dramatically with the words “Aahu: svairanuroopa roopa vibhavai: GaaDopa gudaanitE”.
+
+YaamunA asserts here that Sri Devis Roopams and GuNAs are tightly bonded together with that of Her Lord in an inseparable manner. Whenever He assumes Vyuha –Vibhava- Haartha-Archaa roopaas, She takes the appropriate rupams and is tightly united with Him as AnapAyini. Thus they demonstrate Eka Seshitvam and become UpAyam and Upeyam to us all.
+
+[[P3]] YAAMUNA’S STHOTHRA RATNAM  
+
+After completing the Chathussloki on the mahAthmyam of Sri Devi, AaLavandhAr proceeded to compose his tribute to Sriman NarayaNan. There are 65 slOkaas in this sthothram. The number 65 is the sum of the letters contained in the three rahasyams (AshtAkshari+Dwayam+Carama SlOkam) Therefore, Sthothra Ratnam is considered the essence of rahasya trayam or it is the rahasya traya saaram. It has been said that there is no Kavyam that moves one’s heart as Srimadh RaamayaNam; similarly, Sthothra Ratnam has been considered by PurvAchAryAs as the sthothram that is matchless in moving one’s heart. It has profound philosophical principles and yet it is a moving appeal to the Lord and cries out for His grace. This Sthothram is a great lesson in the stages that one has to go through to perform Saranagathi and to become free of fear about samsaara.
+
+The sthothram starts and ends in the traditional way of salutations to one’s AchArya. Swami Desikan states that this gem of a sthothram is placed in the beautiful box of Acharya sthuthi. YaamunA starts with the salutation to his Acharya and then moves on to praise BhagavAn. He becomes diffident about his qualifications for the task and yet wants to eulogize Him in the manner of VedAs and Upanishads. His resolution gets diluted and he laments over his lack of qualifications and inadequacies and performs akinchana SaraNAgathi at the lotus feet of the Lord. He then comforts himself by reflecting that even a small upAyam such as SaraNAgathi can yield major auspicious results and that his goal in performing SaraNAgathi is to do Nithya Kaimkaryam in Sri Vaikuntam. He recognizes that the great sins that he has accumulated obstruct progress in the attainment of his desired goal. He states that he is however not discouraged as a result of his awareness of the Lord’s DayA. He appeals movingly to the Lord to strengthen his SaraNAgathi efforts and to protect him from the obstacles that stand in his way towards the realization of his goal. He goes on to the next step of prayer, where he begs the Lord to grow his Bhakthi towards Him and to bless him to live with BhagavathAs and to live in a state of KaarpaNyam devoid of egotistic thoughts. He pleads with the Lord for Acharya Sambhandham to realize the fruits of the glorious Prapatthi and declares his MahA viswAsam in the Lord’s KshamA and anukampA to bless him with the fruits of Prapatthi. The meaning of Dhvayam is deftly interlaced in the body of this gem among sthothrams composed by AaLavandhAr. In the previous work, Chathussloki, our Acharya made Purushakaara Prapatthi to Sri Devi. Thereafter, as he starts to perform BharanyAsam at the holy feet of the Lord, he completes guru paramparAnusanthAnam as the first step as a prerequisite. He elaborates next on the meaning of NaarAyaNa sabdham and follows the arc of Dhvayam and completes the SaraNAgathi at the sacred feet of Sriman NaarAyaNA. The second paadham of Dhvaya manthram comes into focus now. Our Acharya now explains the meaning of “SrimathE nArAyaNAya” section by stating that this portion stands for the obtainment of the fruit of nitya Kaimkaryam to Sri VaikunTa naathan in Parama Padham. He adds next the slOkams that cover the “Nama:” section--the concluding word of Dhvayam - for seeking the Lord’s anugraham to eliminate any left over obstacles in his efforts to get the full benefits of SaraNAgathi (i.e.) Nitya Kaimkarya PurNAnubhavam. Thus, the slOkams of Sthothra Ratnam can be considered to cover the full meaning of the sacred Dhvaya Manthram. [[P4]] Sri ALavandhAr Thirunakshathra Taniyan: Suchou MaasyuttharAshADaa jaatham Yaamuna Desikam Sri RaamamiSra charaNa sarOjASritham AasrayE Sri ALavandhAr’s Vaazhi TirunAmam: MacchaNiyum MathiL Arangam vaazhvitthAn VaazhiyE MaRai naankum Oruruvil mahizhnthu kaRRAn vaazhiyE Pacchayitta Raamar Padham paharumavan VaazhiyE PaadiyatthOn yeeDErap-paarvai seythOn vaazhiyE Kacchi nagar Maayan iru kazhal paNinthOn VaazhiyE KaDaka UthtarADathukkAl uthutthitthAn vaazhiyE acchamaRa mana mahizcchi aNainthittAn vaazhiyE ALavandhAr thALiNaikaL anavaratham VaazhiyE [[P5]] The two invocatory verses (taniyans) for Sthothra Ratnam: Taniyan 1
+
+स्वादयन्निह सर्वेषां त्रय्यन्तार्थं सुदुर्ग्रहम्।  
+स्तोत्रयामास योगीन्द्रः तं वन्दे यामुनाह्वयम्॥  
+svAdayan iha sarveshAm tryyanthaarTam sudurgraham ।  
+sthothrayAmAsa yogeendra: tamm vandE YaamunAhvayam ॥  
+
+Anvaya Kramam (Prose Order): Ya: yOgeendra: sudurgraham trayyantha arTam iha sarvEshAm svAdayan sthOthrayAmAsa tamm Yaamuna Aahvayam vandE I salute Yaamuna Muni (Yamunai Thuraivar), the preeminent among the Yogis for blessing us with the gem among sthothrams. He gave us this eulogy so that we can all enjoy the delectable taste of the meaning of the VedanthA, which is very difficult to Realize on our own.
+
+Commentary:  
+
+Every slOkam of this sthOthram houses the deep meanings of VedAntham (Upanishads). It is very difficult to understand the meanings of Upanishads thru the Upanishad texts alone. This problem is overcome however by studying the SthOthra Rathnam slOkams and understanding their meanings. Swamy ALavandhAr has housed so elegantly the Upanishad meanings/doctrines (VedAntha Taathparyams) in this dhivya grantham. Swamy ALavandhAr’s approach is to delight the minds of PaNDithaas and Paamaraas (common folks). The composer of this Taniyan says: “adiyEn offers my salutations to Swamy ALavandhAr, who rendered such a great assistance (MahOpakAram). The key passages in this Taniyan are: “trayyanthArTam – sudurgraham” and “iha sarvEshAm svAdhayan strhOthrayAmAsa”. [[P6]] Taniyan 2
+
+नमो नमो यामुनाय यामुनाय नमो नमः।  
+नमो नमो यामुनाय यामुनाय नमो नमः॥  
+namo namo YaamunAya YaamunAya namo nama: ।  
+namo namo YaamunAya YaamunAya namo nama: ॥  
+
+There are many nama: sabdhaas in this taniyan. Each of the nama: sabdhaas have their own meanings. The five meanings of the nama: sabdham are: My Maanasa, Vaachika and Kaayika (mind, Speech and Body) namaskArams to Yaamuna Muni; In addition to these three Upaaya namaskArams, I salute Yaamuna Muni in Parama Padham for making it possible to reap the benefits of my Prapatthi. May the fruits of these namaskaarams not belong to me, but only to him as the Seshi.
+
+Swami Desikan’s analysis of the architectonics of this Sthothram: Before focusing on the individual slOkaas of this magnificent and pioneering sthothram by AaLavandhAr, it may be interesting to study Swami Desikan’s analysis of the architectonics of this sthothram. Swami starts off by stating that YaamunA Muni composed Sthothra Ratnam to house the rich meanings of Dhvaya manthram. His analysis of the different sections that forms natural grouping of thoughts is as follows: 1. YaamunA salutes the Acharyas, who opened his spiritual eye (slOkams 1-5) and particularly his grandfather, RanganaTha Muni.
+
+2. The sthothram proper begins in slOkam 6.
+
+3. The awesome Parathvam of the Lord is hinted and the insufficiency and diffidence of the poet to tackle that profound subject of the Parathvam is indicated (slOkam 7). 4. The sowlabhyam of the Lord is invoked to overcome the fear of tackling such a profound task (SlOkams 8-9).
+
+5. Elaboration of the NaarAyana Sabdhaartham (SlOkams 10-21). 6. The Observance of Prapatthi (slOkam 22).
+
+7. Declaration of his appropriateness (Svayogyaa Kathanam /adhikaaram) by YaamunA for the performance of his Prapatthi (slOkams 23-27).
+
+8. Statement of the fact that the simple-to-perform Prapatthi has disproportionately large dividends (slOkams 28-29).
+
+9. Revelation of the meaning of the uttara KanTam of Dhvayam as that which deals with the fruit of the Prapatthi (slOkams 30-46).
+
+10. Expression of his regret over hitherto wasted days due to his lack of intensity to pursue [[P7]] the fruits of Prapatthi thru the observance of the appropriate Upaayam (slOkam 47). Nirvedam over his missed opportunities.
+
+11. The importance of Mahaa Viswasam on the fruits to be gained by Prapatthi (slOkams 48- 51).
+
+12. Examination of the principles of Bara SamarpaNam (slOkams 52-53). 13. Prayer to give strength to observe strictly the conduct of post-prapanna life and sathsangam, while being on this earth (slOkams 54-57).
+
+14. Statement on the Lord’s kaaruNyam, sambhandham (Bhandhutvam) as the hope for in the context of his Prapatthi (slOkam 58-63).
+
+15. Reminding the Lord of his saraNAgatha RakshaNa vratham of the Lord and prayer to include him in that vratham (slOkam 64).
+
+16. Statement on the glories of the anugraham and sambhandham of the Acharya for successful Prapatthi and inclusion of his fearlessness (nirbhayam) as a result of performing Prapatthi, even if he does not have the qualifications of his own (naicchiyaanusandhaanam)--slOkam 65 (final slokam).
+
+[[P8]] SlOkams and Commentaries
+</details>
+
 ## नाथमुनिः
 
 <details><summary>वेङ्कतनाथार्यः - सङ्गतिः</summary>
@@ -108,6 +199,28 @@ title = "०१-०५ गुरुस्तुतिः"
 भगवद्-भक्ति-सिन्धवे ॥ १॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>शठकोपः (En)</summary>
+
+नमोऽचिन्त्यादœभुताक्लिष्ट ज्ञानवैराग्य राशये।  
+नाथाय मुनयेऽगाधभगवद œभक्तिसिन्धवे॥१॥  
+namoacintya adhbhuta aklishta jn~ana vairAgya raasayE ।  
+naaTaaya munayeagaadha bhagavad bhakti sindhave ॥  
+
+Anvaya Kramam: achinthya-adhbhutha-aklishta- jna~na vairAgya raasayE!
+
+agaadha bhakthi sindhavE! naaTaaya munayE nama: Swamy Adidevananda’s Translation: Obeisance to the contemplative saint NaTamuni, who is an unfathomable ocean of divine love and the embodiment of knowledge and renunciation – unthinkable, marvelous and spontaneous.
+
+Commentary:  
+
+Swamy NaaTa Muni is being saluted here by the poet-composer, ALavandhAr. NaaTa Muni’s auspicious attributes are being explained: He is the embodiment of Jn~Anam and dispassion (VairAgyam). He is the abode of deep bhakthi for Sriman NaarAyaNan. His Jn~Anam and Virakthi are of the caliber of “achinthyam, adhbutham and aklishtam”. “Achinthyam” refers to the inability to describe in words or contemplate by the mind. It is not comparable to other saadhakaas’ Jn~Anam or vairAgyam. It is beyond comprehension by our limited intellect and hence it is “adhbhutham”. Swamy NaaTa Muni’s Jn~Ana VairAgyam and Bhakthi was obtained by him effortlessly (without strain) because of the Lord’s nirhEthuka krupA. All these qualities of Jn~Anam and VairAgyam are assembled together (Jn~Ana VairAgya Raasi) in NaaTa Muni. How is it so? Jn~Anam is constituted by many vishayams like the Lord’s roopam, svaroopam, limitless guNams and VibhUthi (Iswaryam). The factors (vishayam) pertinent to Vairagyam again are a huge assembly such as Mother, Father, Children, land and innumerable earthly bhOgams. Therefore, it is appropriate to list these vishayams of Jn~Anam and VairAgyam as a raasi or a huge pile or samooham.
+
+Regarding Bhakthi rasam, NaaTa Muni is like a deep ocean, which has the quality of depth that makes it difficult to reach the floor. The deep ocean is also not perturbable and one cannot shake it through agitation (kadal kalakka mudiyAthathu). Swamy NaTa Muni had inside him the deep Bhagavath Bhakthi saagaram. His name of NaaTa Muni suggests that he was a srEshta Muni (one who engages in unceasing meditation of the Lord).
+
+Swamy NaaTa Muni’s Jn~Anam was Bhagavath prasAdha labdham (attained directly from Bhagavaan: MayaRvara mathi nalam aruLinAn). This vilakshaNa Jn~Anam yielded dispassion (VairAgyam) to distaste for material things and samsAric relationships. [[P9]] Bhakthi has been defined as “snEha-poorva-anudhyAnam” and “Swaamini dhaasasya snEhamayee sTithi:” It is a state of unalloyed love for the Lord as His bonded servant. That is deep (aghAtha Bhagavath bhakthi). It also arises from Jn~Ana visEsham. That bhakthi (Kaathal) has been described by Swamy NammAzhwAr as bigger (deeper) than the Ocean: “Kaathal kadalin mihap-perithu” (ThiruvAimozhi 7.3.6). Swamy NaaTa Muni was one of the rare “Bhagavath ParathvAnubhava janitha bhakthi paripoorNar” according to Swamy Desikan. In the next slOkam, ALavandhAr salutes many times his AchAryan’s Acharyan (NaaTa Muni) in the manner referred to in VishNu PurANam (Namastasmai namastasmai--VishNu purANam: 1.19.79) and Geethai: 11.39 (NamO namstE asthu sahasrakruthva:).
+</details>
+
 <details><summary>MS Rajajee (En)</summary>
 
 "Obeisance to Saint Nathamuni, whose devotion is like an ocean, whose depth cannot be measured (who is an unfathomable ocean of divine love) who is the embodiment of knowledge and renunciation, which are marvellous, and have been so easily acquired but are beyond our comprehension." 
@@ -117,6 +230,7 @@ Sri Yamunacharya is offering obeisance to his grandfather Sri Nathamuni. In the 
 Sri Nathamuni is like a deep ocean of divine love ("agadha bhagavad bhakti sindhave"). It is not possible to so easily assess the depth of the ocean. It is not possible to disturb or agitate the ocean. The devotion of Sri Nathamuni is of the same nature. It is possible to glean two meanings from this sloka. One may say that he was an ocean as far as devotion to the Lord is concerned or one can say that he had within him, the ocean called divine love. It 6 Sri Yamunacharya's may be mentioned that devotion (divine love) has been separately referred to, so as to emphasise that devotion is the product of jnana and vairagya.
 
 This is precisely what the Lord had said in the Srimad Bhagavad Gita (Chapter 12). The Lord had explained the path of knowledge and the path of devotion to the manifest and to the unmanifest. Arjuna has a doubt. He asks the Lord "Those devotees, whoever integrated, those who meditate on you and those again, who meditate on the Imperishable and Unmanifest - which of these have, greater knowledge of Yoga? The Lord replies "Those, who, ever integrated with Me and possessed of supreme faith, worship Me, focussing their minds on Me - these are considered by Me the highest among the Yogins".
+</details>
 </details>
 
 
@@ -150,6 +264,37 @@ This is precisely what the Lord had said in the Srimad Bhagavad Gita (Chapter 12
 नित्यं यदीय-चरणौ शरणं मदीयम् ॥ २॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>शठकोपः (En)</summary>
+
+[[P10]] तस्मै नमो मधुजिदङिœघ्रसरोजतत्त्व-  
+ज्ञानानुरागमहिमातिशयान्तसीम्ने।  
+नाथाय नाथमुनयेऽत्र परत्र चापि  
+नित्यं यदीयचरणौ शरणं मदीयम्॥२॥  
+
+tasmai namo madhujidanghrisaroja tattva-
+
+jn~aanaanu raaga mahimaatisayaanta seemne ।  
+
+naaTaaya naaTamunayeatra paratra chaapi
+
+nityam yadIya caraNau SaraNam madIyam ॥  
+
+Anvaya Kramam: Madhujidh angri sarOja tatthva Jn~Ana anurAga mahimAdhisaya antha
+
+seemnE NaaTAya tasmai NaaTa munayE nama: । athra parathra cha api  
+nithyam yadheeya charaNou madheeyam SaraNam ॥  
+
+Swamy Adidevananda’s translation: Obeisance to that master NaTamuni, whose feet are my eternal refuge in the world and in the next, and who represents the farthest landmark that surpassing greatness, which consists, in the true knowledge of the lotus feet of Madhujit (i.e. VishNu) and intense love for them.
+
+Commentary:  
+
+ALavandhAr offers his salutations to NaaTa Muni, the PraTamAcchAryan for our sampradhAyam after Swamy NammAzhwAr. He explains the reason as NaaTa Muni’s sacred feet being the object of refuge for him in this and the other world. ALavandhAr points out the uniqueness of NaaTa Muni as a ParipoorNar with the tatthva Jn~Anam about the lotus feet of Sriman NaarAyaNan. He is perfect (paripoorNar) also on the Jn~Anam about the avathAra rahasyam of the Lord and His auspicious guNams like Vaathsalyam to PrapannAs. ALvandhAr recognizes NaaTa Muni as the one, who has unsurpassed prEmai towards the Lord. All of this included in the choice words: “Madhujith angri SarOja tatthva Jn~Ana anuraaga mahimAdhisayam”. NaaTa Muni is saluted as the “antha seemnan” or the boundary (yellai nilam).
+
+NaaTa Muni’s sacred feet are recognized as the rakshaNam before Moksham and after Moksham (athra parathra cha api). One may ask: “ In Parama Padham, Lord is the Sarva Seshi and how can we relate to NaaTa Muni’s sacred feet being the object of rakshaNam there?” How can ALavandhAr say: “Yadheeya CharaNou madheeya SaraNam” in Srivaikuntam. It has been explained that the Lord gives prominence to His BhaagavathAs in Sri Vaikuntam (adiyAr kuzhAngaLai udan kooduvathu yenRu kolO --Thiruvaimozhi: 2.3.10). In our tradition, when one ascends to Parama Padham, we always say: “Achaaryan ThiruvadihaLai adainthAr”. Therefore, even in parama Padham, NaaTamuni's charaNams are SaraNam (UpAyam and UpEyam) for ALavandhAr.
+</details>
+
 <details><summary>MS Rajajee (En)</summary>
 
 Obeisance to that master, Nathamuni, whose feet are my eternal refuge in this and the next world and who represents the farthest landmark of that surpassing greatness which consists of the true knowledge of the lotus feet of the vanquisher of Madhu and intense love for them.
@@ -157,6 +302,7 @@ Obeisance to that master, Nathamuni, whose feet are my eternal refuge in this an
 In the previous sloka, Sri Alavandar had paid obeisance to Sri Nathamuni. Since in Vaishnava Sampradaya, the principal acharya after Nammalwar is Sri Nathamuni, Yamuna continues to offer salutations to him. The lotus feet of Nathamuni are the refuge in this world and the next world. Sri Nathamuni has a perfect spiritual knowledge about the Lord and hence is himself a "complete" person. He had personally experienced the love and 7 affection of the Lord. The Lord had come to reside in him. Hence, Sri Alavandar is paying obeisance, both before and after obtaining liberation.
 
 A doubt may arise as to the appropriateness of paying obeisance to the feet of the Acharya, both before and after obtaining liberation ("atra paratra chapi"). Should not the refuge, after obtaining the liberation, be with the Lord? The answer is two fold. Firstly, it is common to refer to those who have obtained liberation from this world as persons who have attained the feet of the Acharya. Secondly, the Bhagavathas are to be worshipped in preference to the Bhagavan.
+</details>
 </details>
 
 
@@ -186,6 +332,36 @@ A doubt may arise as to the appropriateness of paying obeisance to the feet of t
 योगाय **नाथ-मुनये** यमिनां वराय ॥ ३॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>शठकोपः (En)</summary>
+
+[[P11]] भूयो नमोऽपरिमिताच्युतभक्तितत्त्व-  
+ज्ञानामृताब्धिपरिवाहशुभैर्वचोभिः।  
+लोकेऽवतीर्णपरमार्थसमग्रभक्ति-  
+योगाय नाथमुनये यमिनां वराय॥३॥  
+
+bhUyo namoaparimitaachyuta bhakti tattva-
+
+jn~aanaamrutaabdhi parivaaha subhair vacobhi: ।  
+
+lokeavatIrNa paramaarTa samagra bhakti-
+
+yogaaya naaTamunaye yaminaam varaaya ॥  
+
+Anvaya Kramam: aparimitha achyutha bhakthi tatthva Jn~Ana amruthAbdhi subhai: vachObhi: lOkE avatheerNa ParamArTa samagra bhakthi yOgayA yaminAm varaaya NaaTa MunayE bhUya: nama: Swamy Adidevananda’s translation: Obeisance again to NaTamuni, the best among those who have subdued the senses, by whose holy percepts, which are the overflow of the boundless nectar-ocean of love and true knowledge of Achyuta, the true Bhakti Yoga in its entirety has descended on the earth.
+
+Commentary:  
+
+AlavanthAr’s state is like a thirsty person, whose desire to partake more water increases after drinking the first sip of water; similarly, AlavanthAr’s desire to prostrate before the sacred feet of NaaTa Muni increased and hence he bows before those feet again (YaminAm varaaya NaaTa MunayE bhUyO nama:). Salutations to that leader among Yogis, NaaTa Muni! What is his greatness? He is revered for releasing Bhakthi yOgam fully and in its most true form. The uniqueness of his Sri Sookthis are referred to by the slOkam passage: “aparimitha Achyutha Bhakthi tatthva Jn~Ana amruthaabhdhi Subhai:” (They are known for their limitless Bhagavath Bhakthi, tatthva Jn~Anam and are the overflow from the ocean of nectar). They are Parama bhOgyam to reveal the rahasyams about Bhakthi yOgam. The Bhakthi yOga rahasyams transferred by NaaTa Muni to his sishyar Kuruhai Kaavalappan are longer available to us. Alavanthar was chosen as a recipient by Kuruhai Kaavalappan. A date was set. AlavanthAr was away in Thiruvananthapuram and was lost in worship of Lord Anantha PadhmanAbhan and forgot about the day of initiation. Before AlavanthAr could return to the side of Kuruhai Kaavalappan, latter had ascended to Parama Padham and the upadEsa paramparai was cut short. The two words “ParamArTa and Samagra” are used as VisEshaNam for the Bhakthi Yogam of NaaTa Muni by AlavanthAr to indicate that NaaTa Muni's bhakthi is svayam PrayOjanam and the means for attaining the Lord.
+
+The Achyutha Sabdham used by AlavanthAr here is to show the Lord’s iron clad guarantee not to loose the Prapannan and to lift that Prapannan without fail from the mire of SamsAram. His [[P12]] grip is such that he will not let go or abandon the Prapannan. Swamy NammAzhwAr salutes this Achyuthan as “Aarntha Puhazh Achyuthan”
+
+(ThiruvAimozhi: 3.4.11)
+
+and “aman tamarkkarunanjinai Achyuthan Tannai” (ThiruvAimozhi: 3.6.8). Swamy Desikan was so moved by the Achyutha Tatthvam that he blessed us with a sathakam on Achyuthan (sTira JyOthi) of Thiruvaheendhrapuram. AlavanthAr concludes this slOkam with the salutation to his PrAchArya and grandfather as: “YaminAm varAya NaaTAya MunayE Nama:”
+</details>
+
 <details><summary>MS Rajajee (En)</summary>
 
 Obeisance again to Nathamuni, the best among those who know and who practise divine love, by whose holy precepts, which are the overflow of the boundless nectarine divine love, the world has benefited.
@@ -193,6 +369,7 @@ Obeisance again to Nathamuni, the best among those who know and who practise div
 Sri Alavandar is paying obeisance once again to the crown jewel among the sages ("yaminaam varaaya"). Why? Because, Sri Nathamuni, by his precepts ("Srisuktis) made Bhakti Yoga to shine in this world. These precepts are like the torrential flow of the ocean of divine love, a love which has no limits. A tank, which is full, has the sluice opened so that the bunds may not be breached by the rushing waters. This is called "parivaha". Thus, by calling the holy precepts as "bhakti parivaha", we are being reminded that if we do not imbibe this divine love and if we do not practise it, 2 8 Sri Yamunacharya's then this body which is compared to a tank will be breached (that is, destroyed).
 
 It is believed that the precepts of Nathamuni referred to here are (perhaps) what were recorded by Nathamuni in his great work "Nyaya Tattva" or the Yogarahasya which have become extinct today. (Please see the Introduction, wherein a reference has been made to the works of Sri Yamunacharya). In those days, the works must have been current and Yamuna has made a reference to them.
+</details>
 </details>
 
 
@@ -237,6 +414,30 @@ It is believed that the precepts of Nathamuni referred to here are (perhaps) wha
 तस्मै नमो मुनिवराय **पराशराय** ॥ ४॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>शठकोपः (En)</summary>
+
+[[P13]] तत्त्वेन यश्चिदचिदीश्वरतत्स्वभाव-  
+भोगापवर्गतदुपायगतीरुदारः।  
+संदर्शयन् निरमिमीत पुराणरत्नं  
+तस्मै नमो मुनिवराय पराशराय॥४॥  
+
+tattvena ya: cid achid Isvara tat svabhaava-
+
+bhogaapavarga tad upaaya gatIir udAra: ।  
+
+sandarsayan niramimIta puraaNa ratnam
+
+tasmai namo munivaraaya paraasaraaya ॥  
+
+Anvaya Kramam: udhAra: ya: chith-achith-Iswara tathsvabhAva bhOga: apavarga tadhupAya gathee: tathtvEna sandarsayan PurANa rathnam niramimeetha, Tasmai ParAsarAya nama: Swamy Adidevananda’s Translation: Obeisance to ParAsarA, chief among contemplative saints, who mercifully composed the gem of puraNaas in order to present correctly the sentient, the non-sentient and Iswara, together with their real nature, and also the jeeva’s worldly enjoyment, final beatitude, means of attaining the two, and the path taken by the jeevas.
+
+Commentary:  
+
+Through the three previous slOkams, ALavandhAr saluted NaaTa Muni. Now ALavandhAr offers his salutations to Sage ParAsarA, who used VishNu PurANam to instruct us on Tatthva Thraya Jn~Anam and other visEshArTams. ParAsarar picked the essential messages of Sri Sookthis by Sage VyAsar on Mahaa Bhaaratham and recast them through His VishNu PurANam hailed as PurANa Rathnam because of its Vishaya Gouravam - loftiness of the content). In this slOkam, ALavandhAr hints at the topics covered by Sage ParAsarA in his PurANa rathnam: chith-achit-Iswara Tath svabhAva bhOgApavarga tadhupAya gathee: (The Tatthva Thrayams, their svabhAvams, the bhOgams like VishayAnubhavam, SvargAnubhavam, the Moksha sukhams such as KaivalyAnubhavam and Parama PadhAnubhavam). This PurANam also includes vishaya bhOgams with blemishes (hEyams) impermanent Svarga bhOgam and insignificant Kaivalya bhOgam. One can ask as to why VishNu purANam covers these hEya and asaara vishayams. The answer is: To understand the loftiness of Tatthva Thrayam, arTa panchakam and Moksham that are most desirable, it is important to topics with blemishes, which act as Moksha VirOdhis.
+</details>
+
 <details><summary>MS Rajajee (En)</summary>
 
 Obeisance to Sri Parasara, who wrote the gem among the Puranas, the Vishnu Purana, and who in his large-heartedness explained chit, achit, Isvara (the tattva traya), the Jiva's worldly enjoyment, liberation, the method of achieving it and the path taken by the Jivas.
@@ -244,6 +445,7 @@ Obeisance to Sri Parasara, who wrote the gem among the Puranas, the Vishnu Puran
 In the earlier slokas, Alavandar had paid obeisance to Sri Nathamuni. Here he pays obeisance to Parasara who retold the Vishnu Purana. Among the 18 Maha puranas, it is a gem ("Purana Ratnam"). It states things with clarity and with lustre. The Tattvatraya-chit, achit and Isvara are explained in the Purana.
 
 Why does Sri Yamuna pay obeisance to Parasara? Parasara was the grandson of Vasishta. Due to the enmity between Vasishta and Vishvamitra, Vishvamitra arranged to see that all the one hundred sons of Vasishta were devoured by rakshasas. When Parasara came to know that his father had been killed by a rakshasa, he went about exterminating all the rakshasas. Vasishta interceded 9 and told his grandson that the rakshasas, in general, had not killed his father, that he was showing excessive wrath and that it was only the foolish who displayed their passions in this manner. He advised Parasara that anger eats into one's asceticism and that pious people should show asceticism. Parasara accepted the advice and Vasishta was gratified. At that time, Pulastya, father of the rakshasas arrived there and blessed Parasara that he would master all the branches of knowledge. Since Parasara had not killed all of his (Pulastya's) sons he conferred a boon. He said that he would be the author of the Purana and Samhitas. Thus, when Maitreya asked Parasara to tell him about the creation of the Universe, Parasara replied that he would completely retell the Purana, that the Universe had sprung from Vishnu, that the creation, maintenance, and destruction of the Universe is done by Vishnu, as Vishnu is the Universe. This is the reason why, Yamuna pays obeisance to Parasara.
+</details>
 </details>
 
 
@@ -297,6 +499,38 @@ Why does Sri Yamuna pay obeisance to Parasara? Parasara was the grandson of Vasi
 श्रीमत्-तद्-अङ्घ्रि-युगलं +++(शठकोपरूपं)+++ **प्रणमामि** मूर्ध्ना ॥ ५॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>शठकोपः (En)</summary>
+
+[[P14]] माता पिता युवतयस्तनया विभूतिः  
+सर्वं यदेव नियमेन मदन्वयानाम्।  
+आद्यस्य नः कुलपतेर्वकुळाभिरामं  
+श्रीमत् तदङिœघ्रयुगळं प्रणमामि मूर्ध्ना॥५॥  
+
+mAtA pitA yuvatayas tanayaa vibhUti:
+
+sarvam yadeva niyamena madanvayaAnAm ।  
+
+aadyasya na: kulapatervakuLlaabhiraamam
+
+srImath tadanghriyugaLam praNamAmi mUrdhnA ॥  
+
+Anvaya Kramam: madh-anvayAnAm niyamEna MaathAaa Pithaa Yuvathaya: tanayaa: vibhUthi: sarvam yadhEva na: aadhyasya KulapathE: VakuLa abhirAmam Sreemath tath angri yugaLam Moordhnaa praNamaami Swamy Adidevananda’s Translation: adiyEn reverently bow down my head to the blessed feet of the originator and the first Lord (Sri Nammazhwar) of our spiritual community, which are enchanting with the vakuLa flowers - makizhampoo (offered in worship) and which alone are eternally our all-in-all our mother, father, daughters, sons and wealth (and every thing) to every one of my community.
+
+Commentary:  
+
+Here, ALavandhAr offers His PraNAmams to Swamy NammAzhwAr, who blessed us with the Sri Sookthi of ThiruvAimozhi, which even loftier for our enjoyment (Parama bhOgyam), most effective redeemer form samsAram (Parama ujjeevanam) and most helpful (Parama upakAram) to cross the samsAric wasteland. Swamy NammAzhwAr and His central role after celestial AchAryAs (after VishvaksEnar), His role as Prapanna sanathAna Jana kootasthar, His upadEsam in Yoga dasai to NaaTa Muni are being celebrated here. His eminence as the leader of Prapanna Jana Kulam is saluted as: “na: Aadhyasya kula pathE: VakuLaabhirAmam Srimath Paraankusam (Bhagavath angri yugaLam) praNamAmi”. That Swamy NammAzhwAr is recognized as every thing (Sarvasvam) from one’s Mother, Father, Wife, children and Isvaryam (Mathaa, Pithaa, Yuvathaya: Tanayaa: VibhUthi: Sarvam) for all who went before him (ALavandhAr) and all VaishNava Paramparais going to arise after him (Madh-anvayAnam niyamEna sarvam). Here ALavandhAr chooses the word PraNamaami over Namaami and points out that he is placing his head at the sacred feet of AzhwAr (tadangri yugaLam moordhnaa praNamAmi).
+
+Sarvasvam: Maathaa (Mother) is the one, who prayed for a sathprajaa (virtuous child), carried it for ten months, went through the labor pains, disregarded the asuddhis, protected it during the infant days thru breast milk and worried about its welfare all the time. [[P15]] Pithaa: The Father who served as hitha paran and protector as a child and youth. Yuvathya: The Wife, who makes him forget both the parents through being an object of his delight as a young man.
+
+Tanayaa: The children, who is well meaning at youth, protector at a later age and as the one, who makes his parents cross the narakam known as Puth.
+
+VibhUthi: The lack of the Iswaryam (VibhUthi) will cause much worldly suffering. Therefore, ALavandhAr says that Swamy NammAzhwAr is His Sarvasvam.
+
+Through the first three slOkams, ALavandhAr saluted the Jn~Anam and Bhakthi of NaaTa Muni. In the fourth slokam, he saluted Sage ParAsarar as the Vaidhika SrEshtar (Thraividhya vrutthaanumathar). In this fifth slOkam, he salutes Swamy NammAzhwar as the source of his Jn~Anam.
+</details>
+
 <details><summary>MS Rajajee (En)</summary>
 
 I lay my head, in reverence, at the effulgent feet of Nammalvar, the pristine chief of the line of Prapannas, bedecked with the beautiful "vakula" flowers, whose feet are the all in all, the father, the mother, the wife, the son for all my community, those who came before me and for those who will come after me.
@@ -306,6 +540,7 @@ As great as the Vishnu Puranam is the Tiruvaymozhi of Nammalvar-the adherents of
 There is also an interpretation, whereunder, the words "adyasya nah kulapateh" are interpreted as referring to the Lord. Since, the feet of the Lord rest on the sathari (Sri Sathagopa), the concluding words "anghri yugalam" refer to Sri Nammalvar. This may also be correct, as there is a reference to "vakula" flowers. Nammalvar is also called as "vakulabharanar".
 
 Sri Yamuna shows his great humility. It is not just obeisance he is offering. He uses the words "moordhna pranamami".--I offer my salutations by bowing my head. Any one who surrenders, with all his limbs, will undoubtedly reach God earlier.
+</details>
 </details>
 
 

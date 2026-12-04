@@ -73,6 +73,41 @@ surrounded by a thousand elephants:
 
 एकॆ बरुत्तिद्दानॆ? मदुवॆगे इरबहुदे?
 </details>
+
+<details><summary>शठकोपः-कल्याणी (En)</summary>
+
+[[P154]] vAraNam Ayiram SUzha valam Seidu nAraNan nambi naDakkinRAn enRedir pUraNa poRkuDam vaittup puRam e’ngum tOraNam nATTak kanAk kaNDEN tOzhi Nan
+
+वारण मायिरम् चूऴ वलम्चॆय्तु,  
+नारण नम्पि नटक्किऩ्ऱा ऩॆऩ्ऱॆतिर्,  
+पूरण पॊऱ्कुटम् वैत्तुप् पुरमॆङ्कुम्,  
+तोरणम् नाट्टक् कऩाक्कण्टेऩ् तोऴीनाऩ्  
+[[P155]] A. TRANSLATION FROM SRI SATHAKOPAN'S TAMIZH TREATISE:  
+
+In the first pASuram of “vAraNam Ayiram”, kOdai starts describing beautifully to her friend, the divine dream that she just had of her marriage with kaNNan. “Oh my dear sakhi! I had this wonderful dream; I saw nAraNan (SrI ra’nganAthan), surrounded by thousands of elephants, going around SrI villiputtUr. My father, periyAzhvAr, and the citizens of the village are ready to extend a grand welcome to Him with pUrNa kumbhams placed on their heads. The whole village is decorated with tOraNams (streamers) to mark the festive occasion.”
+
+B. ADDITIONAL THOUGHTS FROM SRI PVP:  
+
+ANDAL is not just looking for the pleasure of His nearness after He comes to her; she wants to have the anubhavam of the scene of His coming to her, and so she sees in her dream all the preparations and decorations in the town to receive Him. vAraNam: tiru AyppADi has only cows and calves; where do the elephants come from? SrI PVP explains that vasudevar had these elephants as part of his army to defend against enemies - ANDAL herself says in tiuppAvai 18 “undu mada kaLiRRan”. Since nandagopan and vasudevan were close friends, they shared each other's wealth very freely. Their friendship was like that between rAma and sugrIva - “ekham duhkam sukham ca nau -you are my very close friend; we will share our pleasures and sorrows alike” rAmA. kishkindA. 5- 18). Also, kaNNan gets the wealth of both His natural father and His father who brought Him up.
+
+vAraNam Ayiram: Why a thousand elephants? As periyAzhvAr said in his tirumozhi 3-1-1, “tannErAyiram piLLaigaLODu taLar naDai iTTu varuvAn” - kaNNan has these thousand friends, and will not bear to see any of them in any way less comfortable than Him. So here are the thousand elephants, one for each so that they can also ride the elephant with Him. emperumAn’s soulabhyam is such that He will keep His devotees who reach Him in a position equal to His (periya tirumozhi 11-3-5 - “tammaiyE nALum vaNa’ngit tozhuvARkku tammaiyE okka Arul SeyvAr”).
+
+valam Seidu: kOdai is guessing that He is coming around the village, from the sound coming from the vAdya gOshTi (nAdasvaram, drums etc.) that is preceding Him. nambi nAraNan - nArAyaNa who is brimming with Supreme qualities. When kaNNan (the king of Mathura and tiru AyppADi) is walking, it is like nArAyaNan (ubhaya vibhUti nAthan) walking. His supreme qualities are expressly visible only in avatAra kAlams, when He has to mix with imperfect and deficient samsAri-s. His soulabhyam (the ease with which He can be approached), His SouSIlyam (the ease with which He mixes with others), and His Arjavam (open-heartedness) cannot be noticed in a setting like paramapadam where only the Realized great nitya mukta-s live. These great qualities of empirAn shine like the lamp in a dark room only when He gives Himself to the samsAri-s of the world. naDakkinRAn: Just as hanumAn's word that rAma was approaching ayodhyA was [[P156]] sufficient to keep bharata alive, ANDAL is able to keep herself alive even by the thought that kaNNan was in town and walking towards her with His vAraNam-s (from SrI TSR). Also, in the case of rAma, viSvAmitra had to bring Him to sItA; in ANDAL's case, kaNNan is coming by His own free will, and so this is special.
+
+tOraNam nATTa: When people from bhUlokam go to paramapadam, the residents of paramapadam welcome them with tOraNams (decorate with streamers) - “tOraNam niraittu en’gum tozhudanar”
+
+tiruvAimozhi 10-9-2).
+
+Similarly, when paramapada nAthan comes here, the people of this world are welcoming Him with tOraNams.
+
+kanAk kaNDEn: For sItA, trijaTA, in her dream, had to first see Lord rAma coming to sItA, and she had to then communicate that dream to sItA pirATTi. In ANDAL's case she did not have to depend on her tozhi or some other wellwisher to communicate their dream to her. She did not have to depend on her indriya-s to get this anubhavam, and it was all her experience through her own heart, to the extent that she could now communicate it to her tozhi.
+
+C. ADDITIONAL THOUGHTS FROM SRI UV:  
+
+vAraNam Ayiram: Even though periyAzhvAr doesn't have so much wealth as to provide a thousand elephants to receive kaNNan, it is a dream that is coming from kaNNan’s sa’nkalpam; so, He can arrange for it. And, they are all His elephants - all from His birth father (“mattak kaLiRRU vasudevar “- periyAzhvAr tirumozhi 1-3-6) and His foster father (“undu madakaLiRRan ... nandagOpAlan” - tiruppAvai 18), both of whom were wealthy enough to provide for the thousand elephants. In addition, after He killed kuvalayAPIDam and kamsan, He would have inherited several elephants. Even if He did not have elephants in His birth as kaNNan, He has had them in His previous incarnations. Having elephants is a sign of wealth; that is why kOdai is using the term here. We could include horses here too. Since kaNNan always comes with a thousand friends “tannEr Ayiram piLLaigaL” (periyAzhvAr 3-1-1), the thousand elephants are for carrying them. One can argue that during kOdai's time the thousand friends of kaNNan were not present. In that case, there is nothing wrong if we take this phrase to mean “thousand elephants came with Him”. SUzha valam vandu: The Urvalam (going around the village) is the function where the 'varan' (mAppiLLai) who is coming for the wedding is welcomed by the bride's family. naDakkinRAN: It could mean that He is riding the elephant that is walking, or that He is walking by foot out of kRpai so that every one else can walk along with Him close by. SrI UV comments further on this second meaning. Even people without wealth try to get some kind of vAhanam during marriage time. Even though He had thousands of elephants as “thOraNam nATTa kanA”
+
+[[P157]] well as other vAhanam-s, He chose to walk by foot out of His soulabhyam. SrIman nArAyaNan has all kinds of vAhanams; yet, in order to bless the people who belong to Him, He chooses to walk because He is “nambi” - the Best among purusha-s. (He showed His soulabhyam by His incarnation as kaNNan “nambi piRandinil” - periyAzhvAr tirumozhi). By walking instead of riding, He is giving one example of His sakala kalyANa guNa pUrNattvam.
+</details>
 </details>
 ## ०२ नाळै वदुवै
 
@@ -142,6 +177,39 @@ I saw him in my dream:
 कनसु मुन्दुवरियुत्तदॆ- भगवन्तनाद श्रीकृष्ननिगू गोदादेविगू नाळॆये मदुवॆ. हागॆन्दु शुभमुहूतवन्नु निर्णयिसलागिदॆ. अदक्कॆ तक्कन्तॆ मदुवॆय चप्पर सिद्धवागिदॆ. अदक्कॆ हॊम्बाळॆगळु जिगियुत्तिरुव अडकॆय मरगळन्नु नॆडलागिदॆ. नरसिंह,माधव,गोविन्द-मुन्ताद हॆसरिन श्रीकृष्णनु मदिसिद सलगदन्तॆ गम्भीरवागि मदुवॆय चप्परदॊळक्कॆ आगमिसुत्तिद्दानॆ. इदन्नॆल्ला कण्डॆ गॆळती- ऎन्नुत्ताळॆ, गोदादेवि.
 
 नाळॆ मदुवॆ. इन्दु अदक्कॆ मॊदल दिन. इन्दु नडसबेकाद कॆलवु शास्त्रगळन्नु नडसुवुदक्कागिये भगवन्तनाद श्रीकृष्ण अल्लि बन्दिरुवुदु-इदन्ने अल्लवे गोदादेविय कनसु सूचिसुवुदु?
+</details>
+
+<details><summary>शठकोपः-कल्याणी (En)</summary>
+
+[[P157]] nALai vaduvai maNam enRu nAL iTTu pALai kamugu pariSuDaip pandaR kIzh kOLari mAdhavan gOvindan enbAn Or kALai pugudak kanAk kaNDEn tOzhi nAn
+
+नाळै वतुवै मणमॆऩ्ऱु नाळिट्टु,  
+पाळै कमुकु परिचुटैप् पन्तऱ्कीऴ्,  
+कोळरि मातवऩ् कोविन्त ऩॆऩ्पाऩ्,ओर्  
+काळै पुकुतक् कऩाक्कण्टेऩ् तोऴीनाऩ्  
+A. TRANSLATION FROM SRI SATHAKOPAN'S TAMIZH TREATISE:  
+
+kOdai continues describing the next scene in her dream: “Tomorrow is the day that has been fixed for the wedding; I saw a handsome youth, who goes by the names narasimhan, mAdhavan and gOvindan, enter the wedding dais decorated with betel-nut trees, in order to participate in the niScitArtha (finalization of the wedding between bride and groom) ceremony.”
+
+B. ADDITIONAL THOUGHTS FROM SRI PVP:  
+
+nALai vaduvai maNam enRu nAL iTTu: What is the reason why the wedding is “kALai puguda kanA”
+
+[[P158]] tomorrow and not today or four days later? SrI PVP's aruLicceyal is that if it is today, kOdai will become too excited with happiness, and like a thirsty person who drinks water very fast and chokes and dies in the process, she cannot hold the excitement. If it is a few days later, it is too long a wait for her, and she cannot stand it either. Hence the day is fixed for tomorrow. Here SrI PVP reminds us of the conversation between hanumAn and sItA pirATTi after Lord rAma's victory over rAvaNa: “praharsheNAvaruddhA sA vyAjahAra na ki’ncana” – (rAmA. yuddha. 116-15,16). When hanumAn relays to pirATTi the news about rAma's great victory over rAvana, pirATTi is speechless and choking as a result of extreme happiness. In order to make her speak, hanumAn had to tactically try to lessen the extreme happiness in her and so asked her: “kim tvam cintayase devi” (What are you thinking? Is the news not to your liking? Please say something”. Immediately, sItA pirATTi's joy shrunk quite a bit, and she responded: “I started choking because of the happiness and could not talk”. But, kOdai, on the other hand, is not speechless; she shares her happiness with her sakhi. kOLari: “like the majestic lion”. His majestic gait displays His pride in being the pati of SrI. “aprameyam hi tatteja: yasya sA janakAtmajA”- (rAmA. AraNya. 37-18) (janaka's daughter belongs to Him Whose tejas is immeasurable) - these are mArIca's words in describing rAma to rAvaNa. Since ANDAL belongs to emperumAn, His pride of this fact shows in His walk like a kOLari when He is walking towards the wedding dais. mAdhavan: mAyAh dhavah mAdhavah - being periya pirATTi's nAthan, He is walking as if displaying His great taste.
+
+gOvindan: Having such extreme soulabhyam as to treat cattle and Ayars with great love at their level. SrI PVP remarks that it is as if He is subdued and is treating everyone with the utmost respect and equality here, in order to ward off any obstruction to the wedding from anyone. He is trying to be pleasant to all and moves with them without any reservation. kALai: Even in the absence of all the above greatness, the fact is that He is an extremely attractive young man with great soundaryam. kOdai's friends, relatives and parents cannot say “the bridegroom is not the right match for the bride”.
+
+C. ADDITIONAL THOUGHTS FROM SRI UV:  
+
+nALai vaduvai maNam enRu nAL iTTu: kOdai has no confusion in her mind as to whether He is coming just to bless everyone, or whether He is coming to negotiate about the marriage, or whether He is coming to marry her right then and there. She is very clear about the words she uses - He is coming for the actual marriage. The word “vaduvai” means “wedding” (kalyANam). Hence the word “maNam” that follows, is taken to mean “mahotsavam”; thus, “vaduvai maNam” means “vivAha mahotsavam”.
+
+kOL ari: kOL means either majesty or obstacle. ari means lion, or the act of removing. [[P159]] Thus, there are two possible interpretations given: kOL ari - the majestic lion that is mAdhavan; or kOL ari mAdhavan - mAdhavan who removes obstacles. The phrases kOL ari, mAdhavan, gOvindan enbAn Or kALai, etc., collectively denote His majesty, His act of removing obstacles of His devotees, His beauty that attracts AyarpADi girls, and with all that, His youthful age for getting married. gOvindan refers to His being bhUmidevi's nAthan, His taking the incarnation as gOvinda in this earth, His vanquishing indra and getting gOvinda paTTAbhishekam performed by the latter.
+
+mAdhavan gOvindan: mAdhavan refers to His being the Consort of lakshmi; gOvindan refers to His being the consort of bhUdevi. “mAdhavan gOvindan” thus suggests that just as He loves SrIdevi and bhU devi, He treats us all as dear to Him. (“namakkum pUvinmiSai na’ngaikkum inban”).
+
+D. ADDITIONAL THOUGHTS FROM SRI PBA:  
+
+The muhUrttam for the wedding has been fixed, and it has been decided that “tomorrow, kaNNapirAn and ANDAL will have the kalyANa mahotsavam”. This pASuram describes the SaDa’ngu-s that are done on the day before the wedding. kaNNapirAn makes His presence under the decorated pandal.
 </details>
 </details>
 ## ०३ इन्दिरनुळ्ळिट्त देवर्
@@ -217,6 +285,55 @@ and decorated me with fragrant garlands:
 
 श्रीकृष्णन मदुवॆयल्लि दुर्गादेवि मदुमगळिगॆ नादिनि. मदुवॆय कालदल्लि नादिनियागिरुव अवळिगॆ हॆच्चिन मर्यादॆ. अदक्कॆ तक्क कॆलसगळन्नु अवळु नडसुत्ताळॆ.
 </details>
+
+<details><summary>शठकोपः-कल्याणी (En)</summary>
+
+[[P159]] indiran uLLiTTa dEvar kuzhAm ellAm vandu irundu ennai magaL pESi mandirittu mandirak kODi uDutti maNa mAlai antari SUTTak kanAk kaNDEn tOzhi! nAn
+
+इन्तिर ऩुळ्ळिट्ट तेवर् कुऴामॆल्लाम्,  
+वन्तिरुन् तॆऩ्ऩै मकट्पेचि मन्तिरित्तु,  
+मन्तिरक् कोटि युटुत्ति मणमालै,  
+अन्तरि चूट्टक् कऩाक्कण्टेऩ् तोऴीनाऩ्  
+A. TRANSLATION FROM SRI SATHAKOPAN'S TAMIZH TREATISE:  
+
+ANDAL continues with the next part of her dream to her friend. “indra and the other devA-s gather together and make the proposal to offer me in marriage to Lord ra’nganAtha. Then the sambandhi-s converse with each other to agree on all arrangements Then durgA, kRshNa's sister, helps me wear the kURaip puDavai (the sari [[P160]] worn at wedding time) and I am also decorated with exquisitely smelling flower garland”.
+
+B. ADDITIONAL THOUGHTS FROM SRI PVP:  
+
+indiran uLLiTTa: SrI PVP comments that indra and all the other deva-s came to this earth to arrange ANDAL's marriage to kRshNa, because SrI kRshNAvatAra has aspects of both ISvaratvam and mAnushatvam. In fact, nammAzhvAr describes indra's appearance even at the time of kRshNa's birth - indiran tAnum ezhiluDaik kiNkiNi tanduvanAi ninRAn tAlElO (reference from SrI TSR). Unlike this, in rAmA incarnation, rAma had decided to present Himself as a “mere human”) - rAma tells the devA-s that He considers Himself a human and as daSaratha's son - “AtmAnam mAnusham manye” – rAmA. yuddha.120-11. So indra avoided appearing before SrI rAma in Sarabha’nga ASramam because it was not appropriate for him to present himself as a deva when bhagavAn is appearing in the form of a human being. BrahmA etc. came to the earth only after rAvaNa vadham to express their gratitude to Lord rAma.
+
+dEvar kuzhAm ellAm vandu irundu: In spite of their natural way of not touching the ground with their feet, they came and stood determined that they will not leave till the marriage is conducted.
+
+mandirittu: The reference here is to the secret discussions that go on behind the scenes in a marriage arrangement. Note that ANDAL's dream is very detailed in all finer aspects of a marriage.
+
+mandirak kODi uDutti: pArvati, nArAyaNa's sister, decorated ANDAL with the wedding sari right away because she wanted to ward off any delay as implied by the famous saying that good deeds are wrought with many obstacles - SreyAmsi bahu-vighnAni bhavanti - SrI kRshNasvAmi aiya’ngAr.
+
+mandirak-kODi refers to the wedding sari sanctified by the chanting of the vedic mantra-s. antari - The reference here is to durgA “who disappeared in the sky” - who became “antardhAna” in antara or antariksha - and declared to kamsa that he will be slain by devaki's eighth son. Because she was born to yasOdA, she is the sister of kRshNa and thus the sister-in-law (nAttanAr) for ANDAL.
+
+antari SUTTa: To godA, kRshNa's sister's sparSam (touch) itself is sweet, next to His own sparSam. She proudly declares to her tOzhi: “I got to wear the garland that His sister helped me wear by touching me.”
+
+In koushItakI 1-34, there is a description of how a mukta jIvan is decorated by five hundred beautiful damsels in preparation for this mukta jIva's journey to SrIvaikuNTham: tam pa’ncaSatAnyapsarasAm pratidhAvanti ... tam brahmAla’nkAreNa ala’nkurvanti - “when the mukta purushan goes to heaven, five hundred beautiful women rush to him; hundred of them take garlands in their hands, hundred of them carry decorative eye ointment with them; [[P161]] hundred of them carry good-smelling powder, hundred of them take clothes with them and dress the mukta jIvan with divine ala’nkAram.
+
+In the same way, durgai decorates ANDAL.
+
+C. ADDITIONAL THOUGHTS FROM SRI UV:  
+
+In the previous pASuram, kOdai said “He and His whole troupe (kuzhAm) came”. Who are all His bandhus? vasudevar, nandan etc were not present in kOdai's days. So it is not the people who are dead and gone that came in kOdai's dream. (indiran uL paTTa dEvar kuzhAm ellAm) - The whole gang of deva-s including indra (whose feet normally do not touch the ground) came for the niScitArtham, descending on this earth. In this whole tirumozhi, ANDAL very beautifully talks about the sequence of events that “andari sooTTa kanA”
+
+[[P162]] take place in a typical wedding.
+
+The dream that antari is helping kOdai wear the sari should not be taken as the event where the nAttanAr (bridegroom's sister) helps the bride wear the kUraippuDavai during the actual wedding itself. Here, it should be taken to mean that the bridegroom's sister is helping her wear the niScitArtta puDavai (sari). The nAttanAr would have come for the niScitArttam and would have decorated the bride with the sari. It used to be the habit of elders to ask the nAttanAr to go and help the “to-be-bride” to wear the sari in order to find out the bride's lakshaNams.
+
+mandirakkODi: As a token of the successful conclusion of mandiram or AlOcanai, the sari (kODi) is given. The priests chant the “uduttaramArohanti” mantram that blesses the “to-be-bride” to become a pleasing person so that all her in-laws are attracted to her and her “to-be-husband” will treat her with great affection.
+
+maNamAlai: mAlai with maNam or sugandham; it could also mean bhushaNams - other necklaces - because it is not uncommon to present the “bride-to-be” with jewelry during niScitArtham.
+
+Unlike rAma avatAram, in kRshNa avatAram, kRshNa always showed His divinity from the beginning; so the devas were openly behaving themselves as His bandhus. Why did she choose indiran as His bandhu when brahmA and rudran had higher posts of sRshTi – creation, and samhAram - destruction? It is because indiran is responsible for protecting the three worlds and he is the principal one among the dikpAlaka-s. Not only that, when bhagavAn incarnated as upendran (vAmanan born to aditi), indiran was His elder brother. ANDAL is a paramaikAntai; one can ask - how can she approve of indra, durgA and other anya-devatas? The answer is that she did not do upAsanam for these gods. They came by themselves and there is nothing wrong in welcoming them in a pleasant manner. It is the SAstram to pay respects to all the bandhus of the husband; otherwise it is like insulting the husband himself.
+
+D. ADDITIONAL THOUGHTS FROM SRI PBA:  
+
+magaL pESudal: “Please give this girl as a bride” (tArai vArttal). mandirutu: mantram is “AlOcanai” or thinking and deciding on something. Here, the AlOcanai is about bhUshaNams and pItAmbarams for the bride and bridegroom. uDutti: Some read this as “uDuttu” which does not give the right meaning (uDuttu means one wearing something). Here, uDuTTi makes more sense because it would mean “make someone else wear”.
+</details>
 </details>
 ## ०४ नाऱ्ऱिशैत्तीर् त्तङ्कॊणर्न्दु
 
@@ -287,6 +404,40 @@ on my hand and on the divine groom’s hand to protect us:
 
 कमलद हूविनन्तॆ सॊबगिन कण्णुगळुळ्ळ परमपवित्रनाद भगवन्तनॊडनॆ गोदादेवियन्नु जॊतॆगूडिसि विवाहक्कॆन्दु कङ्कणवन्नु कट्टुत्तारॆ.
 </details>
+
+<details><summary>शठकोपः-कल्याणी (En)</summary>
+
+[[P163]] nARRiSai tIrtham koNarndu nani nalgi pArppanac ciTTargaL pallAr eDuttEttip pUppunaik kaNNip punidanODu en tannaik kAppu nAN kaTTak kanAk kaNDEn tozhi! nAn
+
+नाल् तिचै तीर्त्तम् कॊणर्न्तु नऩिनल्किप्,  
+पार्प्पऩच् चिट्टर्कळ् पल्ला रॆटुत्तेत्तिप्,  
+पूप्पुऩै कण्णिप् पुऩितऩो टॆऩ्ऱऩ्ऩैक्,  
+काप्पुनाण् कट्टक् कऩाक्कण्टेऩ् तोऴीनाऩ्  
+A. TRANSLATION FROM SRI SATHAKOPAN'S TAMIZH TREATISE:  
+
+“Several brAhmaNa SreshTha-s bring holy waters from all the four directions; brahmA, periyAzhvAr and the sapta- Rshis and vedic scholars take the tIrtham that has been purified with udakaSAnti mantrams and sprinkle it on my head and chant ASIrvAdam for me. I see Lord Ra’nganAtha, who stands like a sarvA’nga sundaran, decorated with colorful garland. I saw in my dream, my hand and His hand being tied together with ka’nkaNam.”
+
+B. ADDITIONAL THOUGHTS FROM SRI PVP AND SRI  
+PBA:  
+
+nARRiSai tIrtham koNarndu: Just as the vAnara-s brought water from the four oceans for SrI rAmapirAn's paTTAbhishekam, ANDAL in her dream sees that the holy waters are being brought for her marriage from all four directions.
+
+nani nalgi: This refers to the holy waters being sprinkled well. SAstra-s say that if holy water is sprinkled well, it will bring long life; so, the elders do tIrtha prokshaNam on kOdai. pArppanac-ciTTargaL - The reference here is not just to brAhmins, but the best among them, who have learned the veda-s very well, and who are well respected by all. pUp-punai kaNNip-punidan:. Unlike kOdai who is all dressed up with ornaments, kaNNan is wearing a single garland after His bath, and is coming for the vedic ceremonies wearing a pavitram in His finger; He is walking very carefully, holding His dress to make sure it does not come in contact with anybody. [He is trying to be what we call “maDi”!]. “kAppunAN kaTTa kanA”
+
+[[P164]] He even declares to everyone around “Don't come near me and touch me”, and with great AcAram, comes to kOdai with extreme purity. Why does kaNNan observe this much AcAram? He thinks if AcAram is not observed, periyAzhvAr might not give his daughter in marriage to Him.
+
+ennaik kAppu nAN kaTTa - Even though ANDAL really wants to have the sparSam from kaNNan, and even though this has not materialized, she is happy that she had the touch of the purohita who had contact with kaNNan when he tied the ka’nkaNam for kaNNan.
+
+C. ADDITIONAL THOUGHTS FROM SRI UV:  
+
+kAppu nAN kaTTa - a reference to rakshA bandhanam kaNNan is yet to come to the maNa mEDai (next pASuram). But here we already see the description in pASuram 4, about rakshA bandhanam being described. SrI UV explains that even though the current practice is that rakshA bandhanam takes place only after the bridegroom arrives at the maNa mEDai, in the ancient times, it used to be performed separately for the bride and the bridegroom prior to the arrival of the bridegroom at the marriage pandal.
+
+nARRiSai tIrtham koNarndu: Even though pramANam is not found for bringing the sacred waters from the different holy rivers, still it is true that ma’ngaLa snAnam is performed for the bride and the bridegroom, and AvAhanam is performed through mantra-s, invoking the holy waters from ga’ngA and other holy rivers prior to ma’ngaLa snAnam; hence whenever it is possible, it is desirable to bring the puNya tIrtham from the holy rivers for ma’ngaLa snAnam.
+
+pArppanar: This word gets its root from the samskRt word “brAhmaNa”. Those who chant must have the veda vedAnta j~nAnam, the discipline and Sraddhai; they are considered the best choices for chanting because the full phalan (benefit) is obtained only when they chant with SraddhA, correctly with full knowledge, in the top of their voices. eDuttu: This can refer to “kural eDuttu”, or, alternately, to selecting the appropriate mantra-s such as the punyAha vAcanam, madantI-japa mantra, etc., appropriately as the occasion demands.
+
+pUppunaik kaNNi: kaNNi itself denotes mAlai; since the flowers have been arranged very close to each other beautifully to make the mAlai, it is pUppunaik kaNNi. punidan: He is a holy purushan by svarUpam. Now He is even more holy because He has had the snAnam from the puNya tIrtham-s, and additionally because the elders have blessed Him with the mantra-s to remove any obstacles to His greatness.
+</details>
 </details>
 ## ०५ कतिरॊळिदीफम् कलशमुडनेन्दि
 
@@ -353,6 +504,37 @@ as the earth shook:
 <details><summary>गरणि-विस्तारः - DP_५६० - ०५</summary>
 
 गोदादेविय कनसु मुन्दुवरियुत्तदॆ- सुन्दरियराद, ऎळॆय वयस्सिन हॆङ्गसरु तम्म कैगळल्लि सूर्यन प्रकाशक्कॆ समनाद मङ्गळदीपगळन्नू, कलशगळन्नू हिडिदुकॊण्डु वरनन्नु ऎदुरुगॊळ्ळुवरु हीगॆ स्वागतगॊण्डु, श्रीकृष्णनु कालिगॆ हावुगॆगळन्नु मॆट्टिकॊण्डु, भूमण्डलवे अदुरुवन्तॆ नडॆयुत्ता मदुवॆय मण्टपवन्नु प्रवेशिसुवनु.
+</details>
+
+<details><summary>शठकोपः-कल्याणी (En)</summary>
+
+[[P165]] kadiroLi dIpam kalaSam uDan Endi SaDiriLa ma’ngaiyar tAm vandu edir koLLa mathuraiyAr mannan aDi nilai toTTu e’ngum adirap pugudak kanAk kaNDEn tozhi! nAn
+
+कतिरॊळि तीपम् कलच मुटऩेन्तिच्,  
+चतिरिळ मङ्कैयर् ताम्वन् तॆतिर् कॊळ्ळ,  
+मतुरैयार् मऩ्ऩ ऩटिनिलै तॊट्टु,ऎङ्कुम्  
+अतिरप् पुकुतक् कऩाक्कण्टेऩ् तोऴीनाऩ्  
+A. TRANSLATION FROM SRI SATHAKOPAN'S TAMIZH TREATISE:  
+
+“In my dream I saw many beautiful young girls, carrying ma’ngaLa dIpam-s which shined like the bright Sun and golden kalaSams. They were welcoming mathurA mannan (kaNNan) who was walking with His sacred sandals (known for their majesty and firmness) that made the earth shake.
+
+B. ADDITIONAL THOUGHTS FROM SRI PVP AND SRI PBA:  
+
+kadiroLi dIpam kalaSam uDan Endi: The ma’ngala dIpa-s are compared to the Sun because the Sun never loses its brilliance, and so also the ma’ngala dIpam is such that it will not lose its brightness and thus in any way infer any inauspicious omen. So also the reference to golden kalaSams suggests that they will never tarnish. Sadir iLa ma’ngaiyar: ANDAL's reference to the beautiful young damsels welcoming kaNNan in this world is compared by SrI PVP to the way the beautiful young damsels welcome the mukta jIva-s to SrIvaikuNTham - “niRai kuDa viLakkamum madi muga maDandaiyar Endinar vandE” (tiruvAimozhi 10-9-10). Just like a muktAtmA is welcomed in paramapadam, emperumAn is given a grand welcome on earth.
+
+mathuraiyAr mannan: mathurA has a special significance in that He left paramapadam to come and take over kingship here. ANDAL herself likes to call Him “mannu vaDa mathurai maindan” (tiruppAvai - 5). Here, SrI PVP narrates a story: a SrI vaishNava installed a kRshNa vigraham and was wondering what should be the name of this perumAL. perumAL came to him in his dream and said: Don't call me “aduvE, iduvE” (this and that); call me mathurai mannan”.
+
+aDi nilai toTTu: SrI PVP explains that bhagavAn is coming with His sacred sandals as He walks to the wedding hall. An alternate interpretation is given by SrI TSR that kRshNa [[P166]] removes His sandals as He approaches the wedding hall, and walks majestically such that the earth vibrates.
+
+e’ngum adirap puguda: Why is He walking making a noise that shakes the bhUmi? SrI PVP refers to a conversation between SrI BhaTTar and SrI na’njIyar. na’njIyar asked BhaTTar why the earth shook when BhagavAn came to mahAbali during the vAmana incarnation (referring to a Slokam in vishNu dharmam). BhaTTar explained that BhagavAn was very perturbed when He came to receive something from bali, since His Nature was only to give and never to receive anything. SrI PVP's anubhavam is that if He was so perturbed just to ask for some land, it is no wonder that He is very perturbed and walks such that the whole earth is shaking when He comes to ask for ANDAL. SrI PBA gives yet another anubhavam for “adirap pugundu”. He points out that the earth was shaking because kRshNa was walking with great excitement and happiness to get ANDAL.
+
+C. ADDITIONAL THOUGHTS FROM SRI UV:  
+
+kadir oLi dIpam kalaSam uDan Endi - With the lighted lamps inside kalaSa-s or kuDam, Sadir iLa ma’ngaiyar tAm vandu edir koLLa - The young women with their delicate walk from the bride's party welcome the bridegroom. SrI UV compares the Sadir naDai of these women with the “adir naDai” of the bridegroom. In other words, the women walk their lovely walk with bent heads, carefully watching that the lamps remain lit, and also indicative of their modesty etc. The first two lines of this pASuram describe the acts undertaken as parihAram for any dRshTi dosham.
+
+aDi nilai toTTu - The bridegroom is wearing the sandals that are given by the bride's side as he walks over from his place to the bride's place. “maduraiyAr mannan athirappuga kanA”
+
+[[P167]] adira: When He went as vAmanan to beg from mAvali in his yAgam, He walked with such weakness thinking about the lowly situation of having to beg for three feet of land; even then the bhUmi - earth bent itself by the force of His walking (irunkaDal SUzhnda bhUmi aDa’ngalum aDi vaippil vaLaindu koDuttadu). What is the surprise if bhUmi is shaking when “mannan” is walking with great majesty to get married? Also, the earth will shake if one walks with hastiness. Here His hastiness in walking is to get married to kOdai very quickly, wasting no time.
 </details>
 </details>
 
@@ -426,6 +608,35 @@ with hanging strings of pearl garlands:
 गोदादेविय कनसु मुन्दुवरियुवुदु- मद्दळॆ मॊदलाद मङ्गळवाद्यगळु विशेषवागि बारिसुत्तिवॆ. शङ्खगळन्नु हिडिदु सालागि निन्तवरु अवुगळन्नु निलुगडॆयिल्लदॆ ऊदुत्तिद्दारॆ. मदुवॆय मण्टपवन्नु बलुसॊगसागि, आकर्षणीयवागि, अलङ्करिसिद्दारॆ. मुत्तुगळ सरगळु कुच्चुकुच्चागि मण्टपदल्लि तूगाडुत्तिवॆ. हीगॆ, अणिगॊण्ड दिव्यवाद मदुवॆय मण्टपदल्लि “अत्तॆय मग”नॆन्दु सलिगॆयिन्द करॆयिसिकॊळ्ळुव पवित्रनू, परिपूर्णनू, मधुसूदननू आद श्रीकृष्णनु नन्न कैहिडियुत्तानॆ. इदु पाणिग्रहण महोत्सव.
 
 “अत्तॆय मग”ऎन्नुवुदरल्लि सोदरिकॆय मदुवॆयन्नु सूचिसुवुदु. “मावन मगळु, अत्तॆय मग”- “मावन मग, अत्तॆय मगळु”-इवु सोदरिकॆ.
+</details>
+
+<details><summary>शठकोपः-कल्याणी (En)</summary>
+
+[[P167]] mattaLam koTTa variSa’ngam ninRUda muttuDait tAmam nirai tAzhnda pandal kIzh maittunan nambi madhusUdan vandu ennaik kaittalam paRRak kanAk kaNDEn tozhi! nAn.
+
+मत्तळम् कॊट्ट वरिचङ्कम् निऩ्ऱूत,  
+मुत्तुटैत् ताम निरैताऴ्न्त पन्तऱ्कीऴ्,  
+मैत्तुऩऩ् नम्पि मतुचूतऩ् वन्तु,ऎऩ्ऩैक्  
+कैत्तलम् पऱ्ऱक् कऩाक्कण्टेऩ् तोऴीनाऩ्  
+A. TRANSLATION FROM SRI SATHAKOPAN'S TAMIZH TREATISE:  
+
+“ma’ngaLa vAdyams were being played; conches were being blown; under the canopy that was decorated with low-lying pearl strands, madhusUdanan took my right hand into His and did pANigrahaNam; Oh dear sakhi! I saw this in my dream next.” SrI SaThakopan elaborately describes this pANIgrahaNam scene in his write-up of the Vedic wedding between ANDAL and SrI ra’nganAthar. For details, visit the following URL: http://www.ramanuja.org/sv/bhakti/archives/apr98/0063.html
+
+B. ADDITIONAL THOUGHTS FROM SRI PVP AND SRI PBA:  
+
+mattaLam koTTa variSa’ngam ninRu Uda: Sri PVP raises the rhetorical question: “Why didn't ANDAL say that He did pANigrahaNam to the accompaniment of Vedic chantings, and instead says that maTTaLam and conch are being played? This sounds like a wedding where there are no veda mantra-s”. SrI PVP's anubhavam is that may be kaNNan is marrying kOdai even before He learned vedam from sAndIpini mahA Rshi. KaNNan lived in tiruvAyppADi for a while before going to sAndIpini to do gurukula vAsam and learn veda-s. Thus it makes perfect sense that ANDAL, who imagines herself as an AyarpADi girl, sees kaNNan marrying her before He does gurukulam and learns veda etc. maittunan nambi: (aunt's son); just as nappinnai is related to kaNNan (nappinnai is said to be the daughter of yasodai's brother), ANDAL wishes to think of herself as an [[P168]] AyarpADi girl who is related to Him.
+
+madhuSudan: He destroyed the demon, madhu (with his associate kaitabha), who took something that belonged to Him (the vedas). SrI PVP's anubhavam is that ANDAL chooses this name here to suggest - just like that, if anyone else claims any relationship with kOdai or in any other way lays claim for her, He will destroy him.
+
+vandu ennaik kaittalam paRRa: She is the daughter of periyAzhvAr, whose thought is: “I am His property; so, it is only proper that He comes to get me”; so, she says: “He came and took my hand”.
+
+kaittalam paRRa: A reference similar to the above is found in SrImad rAmAyaNam - (yuddha kANDam 119-16). sitApirATTi tells hanuman: “na pramANIkRta: pANi: bAlye bAlena pIDita:” - Did He forget that He held my hand when He was only 12 years old?” pIDitah here means that He “took my hand and held it tightly”. SrI EmbAr was asked by some as to why the word “pIDita:” was used instead of an alternate word such as “pANigrahaNam”; He replied: “With the tight holding of the hand, He is showing her that she absolutely belongs only to Him. This is conveyed by nammAzhvAr – “a’nkaNNan uNDa en AruyirkkOdidu” (tiruvAimozhi 9-6-6) - When He owns something, He absolutely owns it, and nothing is left behind.”
+
+SrI PVP reminds us here of the very enjoyable Slokam from SrImad rAmAyaNam bAla kANDam 73-26: “iyam sItA mama sutA sahadharma carI tava, pratIcca cainAm badram te pANim gRhNIshva pANinA” - This sItA is my daughter; she will be Your sahadharmacAriNi; hold her hand with your hand”.
+
+C. ADDITIONAL THOUGHTS FROM SRI UV:  
+
+mattaLam koTTa vari Sangam ninRu Uda - The mattaLam etc. start when the bridegroom arrives, and continue until the pANi grahaNam is completed. The word ninRu signifies that the ma’ngaLa vAdyams continue without stopping. maittunan: aunt's son or uncle's son; how can kaNNan be ANDAL's maittunan? Just as He was nappinnai's maittunan, kOdai desires that same relationship with Him. It could also mean that kOdai is saying to her friend: “Once I am married to Him, He becomes my husband; and since oh, sakhi, you are like a sister to me, He becomes your maittunan”. nambi: An eminent person among men. ANDAL refers to Him as nambi, because He is willing to take ANDAL as His consort even though she is not related to Him like nappinnai. kait talam paRRa - This refers to pANi grahaNam. SrI UV comments that when the bride and bridegroom are shy, they might just hold only the fingers of each other, instead of holding the palm of each other. The hands should be held fully, with the palm of the bridegroom gripping the palm of the bride, signifying that from then on, whatever dharma they perform will be jointly performed, and the benefits jointly shared. The hand is the [[P169]] indriya that is used for action and for consumption. “pANi grahNAt tu sahattvam karmasu tathA puNya phaleshu”; “ saha dharma carI tava, pANim gRhNIshva”. SrI UV points out that while mA’ngala sUtram is just a sign that the girl is married, the true vedic rite of importance in marriage is the pANi grahaNam.
 </details>
 </details>
 ## ०७ वाय् नल्लार्
@@ -501,6 +712,39 @@ and he held my hand and we circled the fire:
 
 इदु अग्निसाक्षियाद मदुवॆयाद्दरिन्द, अदक्कॆ अग्निप्रतिष्ठॆयागुत्तदॆ. वेडिकॆय मेलॆ, मन्त्रपूवकवागि स्थळ शुद्धि माडि, अल्लि अक्कियहिट्टन्नु हरडि, सुमङ्गलियरिन्द अग्निप्रतिष्ठॆ माडिसि, अग्निकार्यक्कॆ बेकाद रीतियल्लि अग्निदेवनिगॆ दर्भॆयिन्दलू समित्तुगळिन्दलू परिधियन्नु कट्टि, अग्नियन्नु पूजिसि, चॆन्नागि ज्वलिसुवन्तॆ माडुत्तारॆ. अग्निपुरुषनन्नु वरनु वधुविन कैहिडिदु मूरुसल मम्त्रपूवकवागि प्रदक्षिणॆ माडुत्तानॆ. इल्लि सूचितवाद क्रम इदु.
 </details>
+
+<details><summary>शठकोपः-कल्याणी (En)</summary>
+
+[[P169]] vAi nallAr nalla maRai Odi mandirattAl pASilai nANal paDuttup paridi vaittu kAi Sina mA kaLiRu annAn en kai paRRi tIvalam Seyyak kanAk kaNDEn tOzhI! nAn
+
+वाय्नल्लार् नल्ल मऱैयोति मन्तिरत्ताल्,  
+पाचिलै नाणऱ् पटुत्तुप् परितिवैत्तुक्,  
+काय्चिऩ माकळि ऱऩ्ऩाऩॆऩ्कैप् पऱ्ऱित्,  
+तीवलम् चॆय्यक् कऩाक्कण्टेऩ् तोऴीनाऩ्  
+A. TRANSLATION FROM SRI SATHAKOPAN'S TAMIZH TREATISE:  
+
+“Chanting the good veda-s and reciting the appropriate mantra-s, the professional vaidikA-s spread the green grass surrounding the agni and placed the samit (wooden sticks) on them. Oh dear friend! I saw kaNNan, who came majestically like an angry elephant, hold my right hand and circumambulate the agni walking slowly.” The following is an extract from SrI SaThakopan's write-up on saptapati mantrams and their meanings (from the bhakti archives): With each of the seven steps, a particular mantram is recited. Let us examine these mantrams: First Step: “EkamishE vishNus tvANvEtu” - is the first mantram. This says: “O Dear girl! O ANDAL! You made the first step as my wife. May Lord Vishnu (Myself) follow your step to make sure that you have undiminishing food all your life (prayer for subhishTam, akshaya pAtram)”.
+
+Second Step: “dvE UrjE vishNus tvANvEtu” - Here the groom prays once again to Lord Vishnu; he says: “O Dear girl! You have now taken the second step with me as my wife. May Lord Vishnu (Myself) follow your step and bless you with pushTi (strength) in your body (a prayer for disease-free life)”.
+
+Third Step:”trINi vratAya vishNus tvANvEtu” - here again, the prayer is for Lord Vishnu [[P170]] to follow kOdai's third step and to grant the boon of vraTAnushTAnam (performance of yaj~nams assigned to gruhastAs as dharma patnI) to her during her married life. Fourth Step: “catvAri mAyO bhavAya vishNus tvANvEtu” - this prayer once again is to mahA Vishnu (Himself) to follow her during her fourth step and grant her the boon of conjugal happiness.
+
+Fifth Step:”panca pasUbhyO vishNus tvANvEtu” - the prayer is: “may Lord vishNu follow your fifth step with me and grow your wealth of cattle (cows, horses, elephants and aisvaryams related to the four-footed)”.
+
+Sixth Step: “shad rutobhyO vishNus tvANvEtu” - here mahA Vishnu is beseeched to follow her sixth step (be behind her and support her) for all auspicious rutus (six seasons) during her married life. SrI RanganAthar hints that He is going to be right next to her and make sure that vasantha rutu, ghrIshma rutu and all the other four are going to make her days with Him pleasant.
+
+Seventh Step: This is the last of the seven steps. The prayer is: “saptas saptabhyO hOtrAbhyO vishNus tvANvEtu” - the Lord said: “aNi putuvai paimkamalat taNteriyal bhattar pirAn gOdE! When you recited the seventh mantram and took the seventh step, I, MahA Vishnu, the former resident of Srirangam will follow you to help you perform oupAsanam, Agni hOtram and other gruhastha homams and yaj~nams without deficiencies. You are the nAacciyAr of my house now. SrI VilliputtUr is your mALikai (palace). This is your place of birth. Therefore, you have more power than me here. I will hence follow you and bless you to have all SoubhAgyams by moving over to your birth place and stay in my father-in-law's place, your house. We guess that periyAzhvAr was mighty pleased with the decision of his Son-in-law so that he could have the Anandam of seeing his daughter and the Lord, her husband right there in SrI villiputtUr next to him. Even today, we see ra’ngamannAr, ANDAL and periyAzhvAr (garuDan) on one peeTam at SrI villiputtUr. The saptapati mantrams end with “sakhA saptapadAbhava” (Be a friend with these seven steps) and “sakhAyou saptapadAbhabhUva” (We both are friends now after these seven steps).
+
+B. ADDITIONAL THOUGHTS FROM SRI PVP:  
+
+nalla maRai Odi: ANDAL is referring to “good” veda-s. Is there a difference in vedam called good vedam and bad vedam? SrI PVP explains this as follows: the first half of vedam describes the yAgams that are to be done to the Lord who is antaryAmi in the deva-s like indra. The second half, which has the mantrams like purusha sUktam, praise emperumAn's svarUpa guNams directly. kOdai points to this second half as “nalla maRai”. mandirattAl: When mantra-s like purusha sUkta praising bhagavAn's svarUpa guNa-s are being chanted, why is there a reference to additional mantra-s? Again, ANDAL's reference here is to the mantra-s associated with the kriya-s prescribed in gRhya sUtra-s, [[P171]] such as the paristaraNam around the fire, placement of samit, etc. kAi Sinam mA kaLiRu annAn - When He came, He walked with the majestic gait of a mad elephant (matta gajam). However, once He came and held my hand, He walked slowly like a normal elephant when we went round the agni together. kaip-paRRi - It is as if the mad male elephant came majestically and took the hand of the mad female elephant, which is now imprisoned (owned) by the male elephant. tI valam Seyya - The reference here is to the sapta-pati which is the part of the basic marriage ceremony. SrI PVP refers us to the veda mantram that is recited during saptapati: “ekamishe vishNu: ..... sakhA saptapadA bhava” (yajurvedam 3-3-89) Since He has held her hand with agni as the witness, He cannot leave her (hand) any more and she cannot leave Him (His hand) any more.
+
+C. ADDITIONAL THOUGHTS FROM SRI UV:  
+
+The agni pradakshiNam, involving taking seven steps around agni are described in this pASuram.
+
+vAi nallAr - refers to the chanting of veda mantra-s by those who chant correctly, and have the power in their word such that when they chant the mantra-s with a certain benefit in mind, it will certainly come to fruition right away without fail. nalla maRai Odi - Some interpreters interpret the term nalla here to means “excluding devatAntara mantra-s”. SrI UV observes that the mantra-s that are already prescribed for devatAntara-s in the respective sUtra-s should not be eliminated. This is as prescribed by svAmi deSikan in SrImad rahasya traya sAram. However, additional devatAntara mantra-s that are not prescribed in the sUtra-s should not be included. kAi Sinam: He came like a majestic angry elephant; This is a put-on by Him, since He probably thought that if He was easily approachable and appeared simple, He would become the scapegoat for naughty boys who play havoc during wedding times. tI valam Seyya - It is significant that the seven steps around the agni are taken, while the bride and bridegroom are united in pANigrahaNam together. This is an important rite in the marriage ceremony. With agni as the witness, this rite signifies that the relationship that is established through the pANigrahaNam is irrevocable for all future. The significance here is that the couple are together taking a vow with agni as the witness, that they will be united in all their dhArmic activities for all future births (Ezhu Ezh janma’ngaLilum) , in all future worlds ( Ezhu Ezh lOka’ngaLilum), always (eppOdum), everywhere (e’ngum). [ However, please refer to SrI UV’s commentary for “nammai uDaiyavan” in pASuram 6.8 below. ]
+</details>
 </details>
 ## ०८ इम्मैक्कूम् एऴेऴ्
 
@@ -570,6 +814,48 @@ and placed them on the grinding stone:
 <details><summary>गरणि-विस्तारः - DP_५६३ - ०८</summary>
 
 गोदादेविय कनसु मुन्दुवरियुवुदु- कनसिनल्लि विवाह कालदल्लि नडॆयुव इन्नॊन्दु मुख्यवाद कार्य नडॆयुत्तदॆ. सकल सद्गुण परिपूर्णनू, सकल कारणनू, सकलाधारनू,सकलवन्नू तन्नल्लि ऒळगॊण्डवनू आद भगवन्तनु तन्न कोमलवाद कैयिन्द नन्न कालन्नु हिडिदु अम्मिकल्लन्नु तुळिसुत्तानॆ ऎन्नुत्ताळॆ गोदादेवि. वधुवादवळु तन्न पातिव्रत्यवन्नु तन्न कडॆय घळिगॆय तनक कापाडिकॊण्डु बरुवुदु अवळ कर्तव्य ऎन्दु सूचिसुव कर्म इदु. इदन्नु “अश्मारोहणम्”ऎन्नुत्तारॆ.
+</details>
+
+<details><summary>शठकोपः-कल्याणी (En)</summary>
+
+[[P172]] immaikkum EzhEzh piRavikkum paRRAvAn nammai uDaiyavan nArAyaNan nambi Semmai uDaiya tirukkaiyAl tAL paRRi ammi midikka kanAk kaNDEn tozhI! nAn
+
+इम्मैक्कु मेऴेऴ् पिऱविक्कुम् पऱ्ऱावाऩ्,  
+नम्मै युटैयवऩ् नाराय णऩ्नम्पि,  
+चॆम्मै युटैय तिरुक्कैयाल् ताळ् पऱ्ऱि,  
+अम्मि मितिक्कक् कऩाक् कण्टेऩ् तोऴीनाऩ्  
+A. TRANSLATION FROM SRI SATHAKOPAN'S TAMIZH TREATISE:  
+
+kOdai describes the next part of her dream to her friend: “nArAyaNan, who is our Protector in this birth and all the forthcoming births, and who is filled with kalyANa guNa-s, held my right foot with His red-hued tiruk-kai and placed it on the ammi (stone).” ANDAL declared in tiruppAvai “eRRaikkum EzhEzh piRavikkum un tannODu uRROmE AvOm unakkE nAm At SeyvOm maRRai nam kAma’ngaL mARRElOr empAvAi”, thus describing the SaraNAgati tattvam. In this tirumozhi, she declares the same in a different form: “emperumAn is having a permanent, indestructible relation with us in this birth and the next and in all His avatArams”. In tiruppAvai, ANDAL declares - kuRai onRum illAda govindA! un tannODu uRavEl namakku i’ngu ozhikka ozhiyAdu”. Here she does ma’ngalASasanam to Him saying “immaikkum EzhEzh piRavikkum paRRAvAn, nammai uDaiyavan nArAyaNan nambi”.
+
+For the mantram recited during “ammi midittal”, please go to the following URL:
+
+HTTP://WWW.RAMANUJA.ORG/SV/BHAKTI/ARCHIVES/APR98/0083.HTML  
+B. ADDITIONAL THOUGHTS FROM SRI PVP AND SRI PBA:  
+
+immaikkum EzhEzh piRavikkum paRRAvAn: In the previous pASuram, kOdai had said that because of their holding hands in front of agni as the witness, they cannot part with each other. Here she says: “even if the witness agni tries to make us leave each other, He will not let go ever, in this birth and all future births”.
+
+EzhEzh piRavikkum: There is no void in our lives, no matter how many times we will be born, as long as we get to enjoy Him. When yAgams are done for the sake of making it rain etc, the benefit would be that it will give the right fruit only once. But this is not the case with Him. As seen from rAma carama Slokam (“sakRdeva prapannAya”), it is enough for us to hold on to Him once as upAyam; that anubhavam will stick to us for as long as time [[P173]] exists. nammAzhvAr shows us this sentiment in tiruvAimozhi 9-1-7 “kuRRamil SIr kaRRu vaigal vAzhdal kaNDIr guNamE”.
+
+nammai uDaiyavan: He is our sarva-svAmi; we belong to Him, not to our own selves. Here SrI PVP quotes “choreNa Atma apahAriNA” (mahAbhAratam udhyoga parva 42-35) - this AtmA belongs to bhagavAn; whoever thinks it belongs to himself, is really stealing the AtmA. There is no greater thievery and sin than this.
+
+nambi – “He who is full of unlimited kalyANa guNa-s”. [This is the equivalent of akhila heyapratyanIka, asa’nkhyeya kalyANa guNa gaNaugha mahArNavan.] Semmai uDaiya tirukkaiyAl tAL paRRi: Semmai here refers to two attributes of His tiruk-kai. One is the beautiful red color of His palms. The other is His ASrita pAratantRyam - His becoming subservient to those who seek refuge in Him - or His great desire to hold His bhaktas' feet, 'Semmai”.
+
+During weddings, normally, the bridegroom's relatives will say: “Don't touch the bride's foot”. The bride's relatives will say: “You will have to hold her foot”; when the two sides were arguing like this, He came on His own and held kOdai's foot with great desire. Even though He is our svAmi, normally we don't show any interest in resorting to His Feet; unlike us, He is very eager to hold the feet of those who resort to Him. This is what is conveyed by the word “Semmai”. Even though He tells us “mAm ekam SaraNam vraja”, which means we should hold His Feet and surrender to Him, in truth when we go and seek His Feet, it is He who holds our feet with great zeal.
+
+ammi midikka: This is the aSma ArohaNam ceremony - stepping over the stone - ammi midittal. The bridegroom says to the bride - “Be strong in your loyalty to me, like this stone” - “aSmeva tvam sthirA bhava”. SrI PVP's anubhavam is that as He is trying to place kOdai's foot on the stone, she is worried about His foot touching the stone by accident. Why? Because, that stone might turn into a woman like ahalyai!
+
+SrI PBA notes that there is a view that ammi midittal is done as a way of saying that the bride will not have infidelity like ahalyA, but will be a great pativratA instead. tozhI nAn - kOdai tells her sakhi: Previously I have heard about His ASrita pAratantRyam from you; now I have myself experienced it.
+
+C. ADDITIONAL THOUGHTS FROM SRI UV:  
+
+SrI UV points out that while the previous pASuram involved His holding her hand, this pASuram deals with His holding her leg, and placing it on the ammi (ammi midittal). SrI UV remarks that at this time, it is common that the bride's and the bridegroom's parties have a fun exchange on the “ethics” of the husband bending down and holding the foot of the bride.
+
+[[P174]] The mantra involved is “aSmeva tvam sthirA bhava” - May you live long like this stone - wishing the bridegroom a very long life.
+
+nammai uDaiyavan: In married life, the role of the husband as the support for the wife is only true for this birth. This relationship is based on the two bodies of husband and wife; AtmA is not involved here. But, in the case of emperumAn, this relationship continues in all births. He is the One who is the Owner of all of us (“nammai uDaiyavan”). He is our svAmi. We are Sesha-s for no one else but Him. If we understand this tattvam and surrender to Him, we will have His anubhavam in all our future births, no matter what the birth is. “eRRaikkum EzhEzh piRavikkum un tannODu uRROmE AvOm, unakkE nAm AT SeyvOm”.
+
+paRRu AvAn: While I am holding (paRRu) on to His feet as His belonging; now He is holding on to my feet instead! There are no words to praise this nambi's guNam. Semmai uDaiya tAL paRRi: Because of my searching for Him hither and thither, my feet have become hard and bony; when He touches my foot with His soft flower-like hands, His hands will become red; He does not mind that, and still holds my foot out of His love for me. tiruk kaiyAl tAL paRRi - There are some who argue that it is inappropriate for the bridegroom to hold the feet of the bride, and that all that the bridegroom should do is say to the bride: “Touch the ammi with your foot”. From ANDAL's SrI sUkti, it is clear that holding the foot of the bride is the traditional practice. ammi midikka: This involves touching the ammi with the tip of the toe.
 </details>
 </details>
 ## ०९ वरिशिलैवाण् मुकत्तु
@@ -646,6 +932,44 @@ and they poured popped rice on it:
 
 भगवन्तनन्नु “सिंहद मुखदवनु” “अच्युतनु” ऎन्दु वर्णिसलागिदॆ. हिरण्यकशिपुवन्नु वधिसि प्रह्लादनन्नु पालिसलु भगवन्तनु “नरहरि” रूपवन्नु ऎत्तिदनष्टॆ. अदर सूचनॆ “सिंहद मुखदवनु” ऎम्बुदरल्लिदॆ. नाशविल्लदवनु भगवन्त- आद्दरिन्द “अच्युत”
 </details>
+
+<details><summary>शठकोपः-कल्याणी (En)</summary>
+
+[[P174]] variSilai vAL mugattu en aimAr tAm vandiTTu erimugam pArittu ennai munnE niRutti ari mukhan accutan kai mEl en kai vaittu pori mugandaTTa kanAk kaNDEn tOzhI! nAn
+
+वरिचिलै वाळ्मुकत् तॆऩऩैमार् ताम्वन्तिट्टु,  
+ऎरिमुकम् पारित् तॆऩ् ऩैमुऩ्ऩे निऱुत्ति,  
+अरिमुक ऩच्चुतऩ् कैम्मेलॆऩ् कैवैत्तु,  
+पॊरिमुकन् तट्टक् कऩाक्कण्टेऩ् तोऴीनाऩ्  
+A. TRANSLATION FROM SRI SATHAKOPAN'S TAMIZH TREATISE:  
+
+“My brothers, who have attractive eye brows that look like bent bows, ignite the agni by [[P175]] adding samit-s and make me stand before the agni. They place my hands on top of the hands of kaNNan (who has a majestic face like the lion's) and put rice puffs (pori) in the agni and help me do the homam. I saw this poriyiDal vaibhavam in my dream, oh sakhi!” This ceremony is called lAja homam. The bride does the lAja homam praying that her husband should live forever with sarva ma’ngaLams. When the lAja homam is done, the wife keeps her two hands together; her brothers will place the rice puffs in her hands; the husband will place ghee on the rice puffs and saying the lAja homa mantram, pour the puffs into the fire, joining hands with the wife's hands. The husband tells agni: “my wife is doing this lAja homam, praying for a long life for me.”
+
+Please refer to the following URL for further details:
+
+HTTP://WWW.RAMANUJA.ORG/SV/BHAKTI/ARCHIVES/APR98/0083.HTML  
+B. ADDITIONAL THOUGHTS FROM SRI PVP:  
+
+variSilai vAL mugattu en aimAr: The expression on the face of kOdai's brothers is indicative of the pride that they are the only ones who have the right to place the pori on the couple's hands for the lAja homam; thus, they come with shining faces and brows that are raised like bows.
+
+ennai munnE nirutti: kOdai is so shy that she hesitates to come and stand in the front; her brothers have to persuade her to do so.
+
+ari mukhan: SrI PVP's anubhavam is that kaNNan is keeping a serious face just so His brothers-in-law will not start indulging in jokes about Him and make everyone laugh, but instead will keep away from Him.
+
+acyutan: na cyutah iti acyutah - One who will never forsake His devotees. SrI PVP's anubhavam is that even after the pori has been placed in the fire and the brothers have removed their hands, acyutan is not letting go of kOdai's hands. This indicates to kOdai that He will never let go of her.
+
+FROM SRI PUTTUR KRSHNASVAMI AIYA’NGAR:  
+
+kai mEl en kai: keeping kOdai's hand on top of His. This denotes that pirATTi has the upper hand in giving abhayam to the devotees.
+
+C. ADDITIONAL THOUGHTS FROM SRI UV:  
+
+The next event described by ANDAL is poRi iDal. The brother(s) of the bride have a “pori mugam thaTTa kanA”
+
+[[P176]] major role in this event. From SrI UV's commentary, the pori is offered three times as homam, and if there is more than one brother, the different brothers help in performing this (the use of the plural en aimAr - my brothers, suggests this). The function performed by the brothers involves kindling the fire, seating ANDAL in front of the fire to do the homam, placing the bride's hand over the bridegroom's hand, and making them offer the nel pori as the offering in the fire. vari silai vAL mugattu: kOdai's brothers were very happy when they came to help her do the poRi iDal. vari silai - with bow like eyebrows. As svAmi deSikan says in SrI godA stuti “godE guNairapanayan praNatAparAdhAn bhrUkshepa eva tava bhoga rasAnukUlah” - kOdai's bow-like eyebrows remove the obstacles of her bhaktas and create bhoga rasam for bhagavAn. kOdai's brothers also have beautiful bow-like eyebrows. She herself declares that she is “villait tolaitta puruvattAL” (NT 13-10). Onlookers could clearly identify kOdai's brothers by just looking at their eyebrows.
+
+vAn mukattu: (vAL mugattu) – with bright faces. Since kOdai succeeded in her efforts to marry emperumAn, her brother's faces are all bright and happy. niRutti: SrI UV comments that there must have been a practice to perform this homam while standing, instead of while being seated. Performing the homam while being seated is also common. The description is that the bride has the pori in both her hands, and then the bridegroom places both his hands on both sides of this a’njali by the bride, and then the bride and bridegroom make the offering.
+</details>
 </details>
 ## १० कुङ्गुममप्पिक्कुळिर् शान्दम्माट्टित्तु
 
@@ -713,6 +1037,29 @@ as people sprinkled turmeric water on us:
 <details><summary>गरणि-विस्तारः - DP_५६५ - १०</summary>
 
 कनसिनल्लि गोदादेवि मदुवॆय कडॆय मङ्गळकार्यद अनुभववन्नु पडॆयुत्ताळॆ. अग्निय मुन्दॆ अष्टुकाल कुळितु होमगळन्नु नडसिद्दर परिणामवागि दम्पतिगळिगॆ तॊन्दरॆयागिरबहुदो अग्निय तापदिन्द नॊन्दुरबहुदो ऎन्दु बगॆदु अवर मैगॆल्ला कलसिद कुङ्कुमवन्नू चन्दनवन्नू बळिदु तम्पुमाडुवुदु मॊदलनॆय कार्य. बळिक, मदुवॆय मण्टपद सुत्तमुत्तण अलङ्करिसिद बीदिगळल्लि गोदादेवियू अवळ पतियू आनॆयमेलॆ मॆरवणिगॆ होगि बरुत्तारॆ. हिन्तिरुगि बन्द बळिक, कडॆयदागि वसन्तमाधव पूजॆ. ऎन्दरॆ, ओकळियल्लि मङ्गळस्नान. इदरॊन्दिगॆ मदुवॆय समारम्भ मुगियुवुदु.
+</details>
+
+<details><summary>शठकोपः-कल्याणी (En)</summary>
+
+[[P176]] ku’nkumam appi kuLir Sandam maTTittu ma’ngala vIdi valam Seidu maNa nIr a’ngu avanODum uDan SenRu a’ngu Anai mEl ma’njanam ATTak kanAk kaNDEn tOzhi! nAn
+
+कुङ्कुम मप्पिक् कुळिर्चान्तम् मट्टित्तु,  
+मङ्कल वीति वलम्चॆय्तु मणनीर्,  
+अङ्कव ऩोटु मुटऩ्चॆऩ्ऱङ् काऩैमेल्,  
+मञ्चऩ माट्टक् कऩाक्कण्टेऩ् तोऴीनाऩ्  
+A. TRANSLATION FROM SRI SATHAKOPAN'S TAMIZH TREATISE:  
+
+“I dreamt that a lot of ku’nkumam and sandalwood were applied on our bodies, and kaNNan and I were placed on top of the majestic elephant and taken in procession along the [[P177]] streets which had been decorated in celebration of our wedding, and then were given the holy bath with the sacred waters, oh sakhi!”
+
+B. ADDITIONAL THOUGHTS FROM SRI PVP:  
+
+ku’nkumam appi kuLir Sandam maTTittu: Even though SrI PVP's interpretation in pASuram 4 was that kaNNan started off wearing a simple garland during rakshA bandhanam, this pASuram has been followed by subsequent pASurams that describe the marriage ceremony. Both kaNNan and ANDAL must have worn a lot of garlands and other decorations during the wedding; with all that heavy dressing, they were sitting in front of the agni and their soft tirumEni-s would have become very hot. So, in order to cool their tirumEni-s, decorations are removed and cool ku’nkumam and sandalwood paste are applied all over the tirumEni-s, and then the ma’ngala snAnam is given.
+
+Anai mEl: When He came to marry her, He came with a thousand friends on thousand elephants (“vAraNam Ayiram Suzha valam SeyDu”); now, after the marriage, kOdai gets to accompany Him on the elephant in a procession.
+
+C. ADDITIONAL THOUGHTS FROM SRI UV:  
+
+ku’nkumam appi kuLir Sandam maTTittu: Till the Sesha homam is done, the bride and bridegroom have to observe brahmacarya niyamams. Because of sleeping on the floor, going here and there for various functions, doing homam near the agni etc, the body would have become very heated. In order to quell that heat, the ma’ngaLa snAnam is done. a’ngu: in that place where in the beginning He came (without me) with thousands of elephants surrounding Him, now we are taken together in procession. avanODum uDan: SrI UV's anubhavam is very interesting here; He reads this as “ODUm avanuDan” - when a lot of people are sprinkling vasanta turmeric water on them, He is “running” (Odum!) so that it does not fall on Him!
 </details>
 </details>
 ## ११ आयनुक्काहत्तान् कण्डकनाविनै
@@ -790,6 +1137,80 @@ Praising the conch
 <details><summary>गरणि-अडियनडे - DP_५६६ - ११</summary>
 
 वारणम्, नाळै, इन्दिरन्, नाऱ्ऱिशै, कदिर्, मत्तळम्, वाय्,इम्मै, वरिशिलै, कुङ्गुमम्, आयन्,\(करुप्पूरम्\)
+</details>
+
+<details><summary>शठकोपः-कल्याणी (En)</summary>
+
+[[P177]] AyanukkAgat tAn kaNDa kanAvinai vEyar pugazh villiputtUr kOn kOdai Sol tUya tamizh mAlai Iraindum vallavar vAyu nan makkaLaip peRRu magizhvarE “AnaimEl manjanamATTa kanA”
+
+[[P178]] आयऩुक् काकत्ताऩ् कण्ट कऩाविऩै,  
+वेयर् पुकऴ्विल्लि पुत्तूर्कोऩ् कोतैचॊल्,  
+तूय तमिऴ्मालै ईरैन्तुम् वल्लवर्,  
+वायुनऩ् मक्कळैप् पॆऱ्ऱु मकिऴ्वरे.  
+A. TRANSLATION FROM SRI SATHAKOPAN'S TAMIZH TREATISE:  
+
+“kOdai, the tirumagaL of vEyar pugazh villiputtUr kOn periyAzhvAr, has sung this tirumozhi with ten pASurams in poetic tamizh, describing her divine dream about Ayar kulak kaNNan wedding her. Whosoever is able to learn and chant these pASurams, will be blessed with good progeny and prosperous lives with them.”
+
+B. ADDITIONAL THOUGHTS FROM SRI PVP:  
+
+AyanukkAga – “Only for kaNNan the Ayar kulattan, and for no one else”. In tiruppAvai, we have “unakkE nAm At-SeivOm - 29. It is for that paramAtmA who will not bear to be separated from His devotee even for a moment - na jIveyam kshaNamapi vinA tAm asitekshaNAm (rAmA. sundara. 66-10).
+
+vEyar pugazh - These pASuram-s are sung by none other than the daughter of the famed periyAzhvAr who is known to speak the truth and praised as such as by the vedic brAhamaNa-s of villiputtUr. (So the benefits accruing from chanting these pASuram-s as stated by ANDAL are guaranteed).
+
+tUya tamizh mAlai: This was not sung like poems that are created with great effort by “vEyarpugazh villiputhurkOn kOdahai”
+
+[[P179]] planning the construction of words, forming and joining words together for poetic effect, etc. This is the spontaneous outpouring of the result of the great, wonderful anubhavam that ANDAL had in her dream, an anubhavam that she enjoyed so much. vAyu nan makkaLaip peRRu magizhvarE: If girls in marriageable age chant this pASuram, they will be blessed with husbands who are handsome like kaNNan. If married women and men chant this pASuram, they will be blessed with children who are bhaktas like ANDAL. PeriyAzhvAr also offered a similar blessing in 1-7-11 periyAzhvAr tirumozhi - “mAyan maNi vaNNan tAL paNiyum makkaLaip peRuvargaLE”.
+
+Iraindum - (SrI TSR) The first five of the ten pASuram-s deal with the experiences before the pANigrahaNam, and the later five are experiences after the pANigrahaNam.
+
+C. ADDITIONAL THOUGHTS FROM SRI UV:  
+
+AyanukkAga: She belongs to vEyar kulam (a class of Brahmins); still, knowing the greatness of His incarnation, she married the Ayar kullattAn by going beyond caste and gOtram. So, Her tamizh mAlai - this tirumozhi - became holier; those who understand this holiness will beget holy children and live happily with them. ANDAL prayed to kAmadEvan and believed strongly that she will definitely marry kaNNan, and He came and married her in her dream. Our siddhAntam is that - just as what we see in the real world with our physical eyes is true, what we experience in our dreams is also true. The effects of puNyam and pApam come as experiences in the dream (as well as in the waking state) and thus they are related to the body. If one does any pApam during a dream, when one wakes up, prAyascittam is prescribed for that pApam. Thus, what happens in svapnam is valid. Since emperumAn has come and married her in her dream, and since He is aware of that, from now on, they can both think and behave as if they are husband and wife. During damayanti's betrothal ceremony, devas had come disguised as naLan; if she had garlanded any of them, she would have to be that person's wife, even after they resume their normal form, by rule.
+
+Iraindum: the first five pASurams and then the second five pASurams; those who master these two fives shall beget five boys and five girls. Sri UV again indulges in hAsyam - it is a great bhAgyam to get girls like ANDAL; not just one girl, even ten girls. There will be no expenditure, because bhagavAn Himself will come for girls like her with respect! kOdai's reason for singing 11 pASurams here is that with the ten children, the husband becomes the 11th child.
+
+D. CONCLUSION:  
+
+It is said : “vishNu Alaye gRhe vApi godA kalyANam uttamam yo sevante mahAtmana: SrImantAste sadA bhuvi”- Those great souls who perform the noble ANDAL kalyANam at the temple or at homes will always be blessed with all soubhAgyams on this earth. [[P180]] SrI SrI ANDAL sameta SrI ra’ngamannAr tiruvaDigaLE SaraNam
+
+श्री  
+श्री आण्टाळ् समेत श्री रङ्कमऩ्ऩार् तिरुवटिकळे चरणम्  
+NACCIYAR TIRUMOZHI VII - KARUPPURAM NARUMO  
+नाच्चियार् तिरुमॊऴि VII - करुप्पूरम् नाऱुमो  
+
+**INTRODUCTION**
+
+A. TRANSLATION FROM SRI SATHAKOPAN'S TAMIZH TREATISE  
+
+In the sixth tirumozhi, ANDAL described to her friend, her dream about marrying the “kUDArai vellum SIr gOvindan” and being happy with Him. The sleep is over and the dream is over too. When she wakes up from svapna anubhavam, she has a question now: who is the best authority on telling her about kaNNan's adharAmRtam ( the nectar of the taste of His lips) . She remembers:
+
+“vishNor mukhottAnila pUritasya yasya dhvanir-dAnava darpa hantA ।  
+tam pA’ncajanyam SaSikoTi Subhram Sa’nkham sadA'ham SaraNam prapadye ॥ “  
+
+(SrI pa’ncAyudha stotram). She gets an answer to her question: the big and famous Sa’nkham (conch - pA’ncajanyam), which is always decorating kaNNan's left hand, will know the taste and smell of His mouth. She then determines to ask this pA’ncajanyam, which is whiter than the whiteness of thousands of moons.
+
+B. ADDITIONAL THOUGHTS FROM SRI PVP:  
+
+SrI PVP compares kOdai's and sItA pirATTi's experience; sitA asked hanumAn, whom she had never seen or known before, “What does rAma look like? What is His build like? How are His hands? What does lakshmaNa look like?” (rAmA. sundara. 35-4). kOdai's bhAgyam is much better; In order to attain emperumAn, she gets to ask pA’ncajanyam, who is like a deSikar - showing the way to reach Him.
+
+In her dream about the wedding between kaNNan and herself, kOdai had His adharAmRtam only for a brief time. BhagavAn interrupted this experience in order to increase ANDAL's Arti or intense anguish because of not attaining Him. What she experienced in her dream is very small like a firefly flying; it will not be staying in her heart forever. But, at the same time, since the dream is a divine one involving emperumAn, it is not possible to forget Him also. Hence, she is asking SrI pA’ncajanya AzhvAn about the anubhavam that she is now missing, namely enjoying kaNNan's adharam.
+
+[[P181]] Why is kOdai choosing SrI pA’ncajanyam, when there are the other nitya sUris like garuDan, vishvaksenar etc? SrI PVP gives seven reasons for this: 1. When an emperor is alone with his nAyaki behind the curtain, certain people like aged hunchbacks, short ones etc, are allowed to be inside as intimate servants. Just like them, pA’ncajanyam is always in emperumAn's hand.
+
+2. Just like ANDAL, His nAyaki who enjoys His vAyamudam, pA’ncajanyam is enjoying the flavor of His mouth, by being very close to it.
+
+3. Unlike her, who can mingle with Him only once in a while, pA’ncajanyam always has His sambandham .
+
+4. Even though cakkarattAzhvAn is always seated on one of His hands, he leaves His hand if the need arises, and goes after the target - “karudum iDam porudu kai ninRa cakkarattan” (tiruvAimozhi 10-6-8). But, pA’ncajanyam will never leave His hand; instead, when occasion arises, he will start drinking His vAyamudam. 5. emperumAn likes to show Himself with Sa’nkhu and cakram to the girls who love Him. Sa’nkhu goes and sits on His tiruppavaLa vAi (mouth) and makes a huge noise, the loudness of which destroys all the enemies. The only time the Sa’nkhu disappears from emperumAn's hand is when He is requested to make His appearance without the four hands to hide His identity from the likes of kamsa by devaki.
+
+upasamhara sarvAtman! rUpam etat caturbhujam ।  
+jAnAtu mA'vatAram te kamso’yam diti janmaja: ॥ (vishNu purANam 5-3-13)  
+
+6. When everyone is enjoying empirAn's dark-hued tirumEni, pA’ncajanyam with his extremely white color adds beauty to His black charm; so, it is only proper that he is to be enjoyed along with emperumAn. pA’ncajanyam has Suddha svabhAvam along with his extreme whiteness. That is why kOdai is always thinking about pA’ncajanyam - “tAmugakkum tam kaiyil Sa’ngamE pOlAvO” (nAcciyAr tirumozhi 11-1), “veLLai viLi Sa’ngu iDa’nkaiyil koNDa vimalan” (nAcciyAr tirumozhi 5-2 kuyil pASuram), “pAlanna vaNNattu un pA’ncajanniyamE pOlvana Sa’nkangaL” (tiruppAvai 26). 7. The sound of pA’ncajanyam is very sweet ( PraNava nAdam) like emperumAn's words. Because of these seven reasons, ANDAL asks pA’ncajanyam instead of going to the other nitya sUris.
+
+C. ADDITIONAL THOUGHTS FROM SRI UV:  
+
+After her dream about her wedding with kaNNan, godA is expecting another dream the next day; since she is not getting that anubhavam, she becomes distressed and wants to at least talk to someone.
 </details>
 </details>
 
