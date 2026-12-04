@@ -76,6 +76,22 @@ O Raghava, thālelo: thālelo:
 
 कण्णपुरम्- तिरुक्कण्णपुरम् ऎम्बुदु दक्षिणभारतदल्लि हिन्दॆ चोळनाडु ऎन्दुप्रसिद्धिगॊण्डिद्द राज्यदल्लि पवित्रवाद यात्रास्थळगळल्लि ऒन्दु. ऐवरु आऴ्वाररु इल्लिगॆ यात्रार्थिगळागि बिजयमाडिसि, इल्लिय “शौरिराजस्वामि”यन्नु दर्शन माडि, सेवॆ माडि कृतार्थरादरु. आ ऐवरल्लि कुलशेखररू ऒब्बरु. आ सविनॆनपिन कुरुहु इदु. अल्लदॆ, कण्णपुरद शौरिराजस्वामिये कुलशेखररिगॆ श्रीरामनागि तोरिद्दु.
 </details>
+
+<details><summary>माधवक्कण्णन् (En)</summary>
+
+[[P163]] Lullaby to Lord Sri Rama... [Raaghavanae! thaalaelO!..]
+
+kosalya suprajArAma AzhwAr lamented in the role of Devaki and longed for witnessing the childhood pranks of Kutti KaNNan. His mind immediately begins to enjoy Kutti Rama [the child Rama]. AzhwAr’s ishta devatha is Lord Rama. AzhwAr sings lullaby to Lord Rama [as an infant Boy lying down in the cradle].
+
+We have Sri Kulasekharazhwar devoting ten paasurams in an attempt to get Him to sleep- "Mannu pugazh Kosalai than maNi vayiru AyttavanE..ennudaya innamudE RaghavanE tAlElO". These are in line with Periyazhwar’s maaNikkam katti vairam idai katti- where he makes Kutti KaNNan sleep. [[P164]] A brilliant ten again from AzhwAr. AzhwAr while singing these verses meditates on ThirukkaNNapuram Divya Desa PerumAL. [Best sung in the raag neelaambhari and enjoyed].
+
+मऩ्ऩुपुकऴ् कौचलैतऩ्* मणिवयिऱु वाय्त्तवऩे*  
+तॆऩ्ऩिलङ्कै कोऩ्मुटिकळ्* चिन्तुवित्ताय् चॆम्पॊऩ्चेर्*  
+कऩ्ऩि नऩ् मामतिळ् पुटै चूऴ्* कणपुरत्तॆऩ् करुमणिये*  
+ऎऩ्ऩुटैय इऩ्ऩमुते* इराकवऩे तालेलो (2) 8.1  
+
+mannupukazh kowsalaithan maNivayiRu vaaytthavanE thennilangai kOnmudikaL sinthuviththaai semponsEr kanni nan maamadhiL pudaisoozh kaNapuraththen karumaNiyE yennudaiya innamudhE iraaghavanE thaalElO 8.1 Oh Rama! The One who took birth as the darling son of eternally fortunate and famous Kowsalya! The one who shattered the heads of the strong king of lanka, in the south! The One who shows Himself so gracefully in the divya desam of ThirukkaNNapuram divya desam surrounded by tall, beautiful and strong ramparts studded with gold! The apple of my eye! My sweetest nectar like Lord! Sri Raamaa! Lullaby to You.
+</details>
 </details>
 ## ०२ पुण्डरीक मलरतन्
 
@@ -152,6 +168,16 @@ O Raghava, thālelo: thālelo:
 
 तिरुक्कण्णपुरदल्लि भगवन्तनु शौरिराजस्वामियागि नॆलॆगॊण्डु, ऎल्ला दिक्कुगळिन्दलू, अल्लिगॆ स्वामिय सेवॆगागि, बरुव भक्तर मनस्सन्नु आह्लादगॊळिसुत्तानॆ. अवने राघव राम. अवनन्नु मगुविनन्तॆ भाविसि आऴ्वाररु तूगुत्तारॆ.
 </details>
+
+<details><summary>माधवक्कण्णन् (En)</summary>
+
+[[P164]] पुण्टरिक मलरतऩ् मेल्* पुवऩियॆल्लाम् पटैत्तवऩे*  
+तिण् तिऱलाळ् ताटकैतऩ्* उरम् उरुवच् चिलैवळैत्ताय्*  
+कण्टवर् तम् मऩम्ऴवङ्कुम्* कणपुरत्तॆऩ् करुमणिये*  
+ऎण्तिचैयुम् आळुटैयाय्* इराकवऩे तालेलो 8.2  
+
+[[P165]] puNdarika malaradhan mEl buvaniyellaam padaiththavanE thiNtiRalaaL thaadakaithan uram uruva silaivaLaiththai kaNdavar tham manamvazhangum kaNapuraththen karumaNiyE yeNtisaiyum aaLudaiyaai iraaghavanE thaalElO 8.2 Oh Rama! The one who created the entire universe through chathur mukha brahma [created by You on Your navel in the red lotus flower]! The one who bent the chord to aim the sharp arrow through the strong chest of thaatakai raakshasi! The blue hued gem stone of ThirukkaNNapuram divya desam where people throng to worship You, losing their hearts on their own accord to Your beauty! The One who enslaves all those in eight directions! Sri Raamaa! Lullaby to You.
+</details>
 </details>
 ## ०३ कॊङ्गुमलि करुङ्गुऴलाळ्
 
@@ -223,6 +249,18 @@ O Raghava, thālelo, thālelo:
 
 “नम्म कुल” ऎम्ब हॆम्मॆय मातु कौसल्यादेविय कुलक्कू कुलशेखरर कुलक्कू ऒट्टिगॆ अन्वयिसुत्तदॆ. इब्बरदू क्षत्रियकुल. आद्दरिन्द श्रीरामनल्लि अष्टु अभिमान\!
 </details>
+
+<details><summary>माधवक्कण्णन् (En)</summary>
+
+[[P165]] कॊङ्कुमलि करुङ्कुऴलाळ्* कोचलैतऩ् कुलमतलाय्*  
+तङ्कु पॆरुम् पुकऴ्च् चऩकऩ्* तिरुमरुका ताचरती*  
+कङ्कैयिलुम् तीर्त्तमलि* कणपुरत्तॆऩ् करुमणिये*  
+ऎङ्कळ् कुलत्तु इऩ्ऩमुते* इराकवऩे तालेलो 8.3  
+
+kongumali karunguzhalaaL kOsalaithan kulamadhalaai thangu perum pugazh sanakan thirumarugaa dhaasarathee Gangaiyilum theertthamali kaNapuraththen karumaNiyE yengaL kulathu innamudhE iraaghavanE thaalElO 8.3 Rama! The saviour of the kulam of Kowsalya, the most fragrant and dark haired [[P166]] One! The darling son-in-law of most virtuous Janaka maha raajaa! The one who resides in the ThirukkaNNapuram Divya desam where most sacred waters [theerthams] like Ganges are there! My kaNNmaNiyE! [pupil of my eye!] the sweet nectar of our kulam! [may mean- king clan OR Srivaishnava kulam] Raaghavaa! Lullaby to You.
+
+Kannapuraththu karumaNi (Thanks: Sri Venkat of srivaishnavam.com)
+</details>
 </details>
 
 ## ०४ तामरैमेलयनवनैप्पडैत्तवने, तयरतन्
@@ -286,6 +324,16 @@ O Raghava, thālelo, thālelo:
 <details><summary>गरणि-गद्यानुवादः - DP_७२२ - ०४</summary>
 
 तावरॆय मेलॆ चतुर्मुख ब्रह्मनन्नु पडॆदवने, दशरथन महत्वद मगने. मैथिलिय वल्लभने, दुम्बिगळ गुम्पुगळु इम्पाद रागगळ हाडुगळन्नु हाडुव तिरुक्कणपुरद नन्न नीलमणिये, अम्बुगळिन्द कूडिरुव बिल्लन्नु हिडियबल्लवने राघवरामने, जोजो.\(४\)
+</details>
+
+<details><summary>माधवक्कण्णन् (En)</summary>
+
+[[P166]] तामरैमेल् अयऩ् अवऩैप् पटैत्तवऩे* तचरतऩ् तऩ्-  
+मामतलाय्* मैतिलितऩ् मणवाळा * वण्टिऩङ्कळ् -  
+[[P167]] कामरङ्कळ् इचैपाटुम्* कणपुरत्तॆऩ् करुमणिये*  
+एमरुवुम् चिलैवलवा* इराकवऩे तालेलो  
+
+8.4 thaamaraimEl ayan avanai padaiththavanE thasarathan thann maamadhalaai maithili thann maNavaaLaa vaNdinangaL kaamarangaL isaipaadum kaNapuraththen karumaNiyE yEmaruvum silaivalavaa iraaghavanE thaalElO 8.4 Raama! The one who created Chathur mukha brahma in the lotus like navel! The eldest son of King Dasaratha! The darling husband of Sita PiraaTTi! The Lord, who shows Himself in ThirukkaNNapuram Divya Desam where bees sing humming! My karumaNiyE ! Black pupil of my eye! [the apple of my eye!]. The One who has the strong divine bow in His Hand! Sri Raaghavaa! Lullaby to you.
 </details>
 </details>
 
@@ -353,6 +401,20 @@ You are the son of Dasharatha, thālelo:
 भूमियन्नाळतक्क विपुअलवाद सम्पत्तन्नु भरतनॆम्ब प्रसिद्धिपुरुषनिगे कृपॆमाडिकॊट्टु, सम्पूर्णवाद भक्तियन्नुळ्ळ तम्मनॊडनॆ अपरूपवाद काडन्नु सेरिदवने, लक्ष्मियु विहरिसुवन्थ हिरिय\(विशाल\)वक्षस्थलवुळ्ळवने, मालॆयन्नु मुडिद निडिदाद जटॆयन्नुळ्ळवने, नन्न दाशरथिये, जोजो.\(५\)
 
 दशरथ चक्रवर्तिय हिरियमगनागि, चक्राधिपत्यवन्नु अद्वितीयवागि आळुवन्थ समर्थनागिद्दरू, तन्न तन्दॆय मातन्नु पालिसुवुदक्कागि, तन्न तम्मनाद भरतनिगे भूमियन्नाळुव आ विपुलैश्वर्यवन्नु बिट्टुकॊट्टु, तन्नल्लि अपरिमितवाद भक्ति\(प्रीति\)यन्नुळ्ळ तन्न तम्मनाद लक्ष्मणनॊडनॆ भयङ्करवाद काडिगॆ होद त्यागमूर्ति श्रीराम\! वीरलक्ष्मिगॆ तन्न दृढवाद ऎदॆयल्लि अवकाशकॊट्टवनु अवनु. जटावल्कलधारियागि शान्तनागि, सन्तसचित्तनागि अरण्यदल्लि वासवागिद्दवनु अवनु. अवने तिरुक्कण्णपुरद ऒडॆयनादवनु.
+</details>
+
+<details><summary>माधवक्कण्णन् (En)</summary>
+
+[[P167]] पाराळुम् पटर् चॆल्वम्* परत नम्पिक्के अरुळि*  
+आरा अऩ्पु इळैयवऩोटु* अरुङ्काऩम् अटैन्तवऩे*  
+चीराळुम् वरै मार्पा* तिरुक्कण्णपुरत्तरचे*  
+ताराळुम् नीण्मुटि* ऎऩ् ताचरती तालेलो  
+
+8.5 paaraaLum padar selvam baratha nambikkE aruLi aaraa anbu iLaiyavanOdu arungaanam adainthavanE seeraaLum varai maarbaa thirukkaNNapuraththarasE thaaraaLum neeNmudi yen dhaasarathee thaalElO 8.5 Rama! The One who gave away rulership of the entire vast Raajya to the most virtuous One, Bharata and then proceeded to go to the unfathomable cruel [[P168]] forest with the younger brother, Lakshmanan! The One who has strongest divine chest that houses the Veera Lakshmi!
+
+The king of ThirukaaNNapuram Divya Desam! My Ramaa! The one who has shining crown adorned with garland! Lullaby to you.
+
+The King of AyodhyA!
 </details>
 </details>
 ## ०६ शुऱ्ऱमॆल्लाम् पिन्
@@ -425,6 +487,16 @@ O auspicious Rāma, thālelo, thālelo:
 नॆलसिदनु. अवन शान्तिगॆ भङ्ग तरुवन्तॆ भरतनु सकल राजमर्यादॆगळॊडनॆ यू बन्धुबळग परिवारजनरॊडनॆयू अल्लिगू बन्दु, श्रीरामनन्नु अयोध्यॆगॆ हिन्तिरुगबेकॆन्दू राज्यभारवन्नु अवने वहिसिकॊळ्ळबेकॆन्दु बेडिकॊण्डनु. श्रीरामनु अदक्कॆ ऒप्पदॆ, अवन बेडिकॆगॆ बदलागि अवनिगॆ तन्न पादुकॆगळन्नु दयॆनीडिदनु. हीगॆ भरतनन्नु समाधानपडिसि हिन्दक्कॆ कळुहिसिद बळिक तम्म जनर काटदिन्द तप्पिसिकॊळ्ळबेकॆन्दु बगॆदु, दट्टवाद गॊण्डारण्यवाद दण्डकारण्यक्कॆ तॆरळिदनु. इदु पाशुरद मॊदल सालिन विषय.
 
 गॆळॆयरागलि वैरिगळागलि- यारे आगलि “शरणु”ऎन्दु बन्दरॆ, अवर हिन्नॆलॆयेनॆन्दु लॆक्किसदॆ, अवरन्नु कैबिडदन्तॆ कापाडुवुदु श्रीरामन सङ्कल्प. शरणागतरन्नु संसारवॆम्ब रोगदिन्द बिडुगडॆ माडुवुदे श्रीरामन कार्य. आद्दरिन्दले शरणागतरिगॆ अवनु दिव्यौषधियन्तॆ.
+</details>
+
+<details><summary>माधवक्कण्णन् (En)</summary>
+
+[[P168]] चुऱ्ऱमॆल्लाम् पिऩ्तॊटरत्* तॊल्काऩम् अटैन्तवऩे*  
+अऱ्ऱवर्कट्कु अरुमरुन्ते* अयोत्ति नकर्क्कु अतिपतिये*  
+[[P169]] कऱ्ऱवर्कळ् ताम्वाऴुम्* कणपुरत्तॆऩ् करुमणिये*  
+चिऱ्ऱवैतऩ् चॊल्कॊण्ट* चीरामा तालेलो 8.6  
+
+suRRamellaam pinthodara tholkaanam adaindhavanE aRRavarkatku arumarundhE ayOththi nagarkku adhipathiyE kaRRavarkaL thaamvaazhum kaNapuraththen karumaNiyE siRRavaithan solkoNda seeraamaa thaalElO 8.6 Rama! With all the citizens of Ayodhya and the relations to follow You went to the forest! The One who is like the medicine to the ardent devotees of Yours! The king of Ayodhya! The blue hued gem stone of ThirukkaNNapuram Divya Desam where the learned scholars live in! Sri Raamapiraan, the one religiously followed the orders of the step mother Kaikeyi! Lullaby to You.
 </details>
 </details>
 ## ०७ आलिनिलैप्पालकनाय् अन्ऱुलह
@@ -505,6 +577,16 @@ You are the king of Ayodhya, thālelo:
 
 बॆट्टगळिन्द समुद्रक्कॆ सेतुवॆ कट्टि कोटॆगळिन्द भद्रवाद लङ्कॆयन्नु नाशपडिसिदवने, अलॆगळिन्द कूडिद कडलन्नु कडॆदु अमररिगॆ अमृतवन्नु कृपॆमाडिदवने, विद्याबलवुळ्ळवरु बाळुव तिरुक्कण्णपुरद नन्न दिव्यनीलमणिये, कोदण्डपण्डितने, महावीरने, श्रीरामने जोजो.\(८\)
 </details>
+
+<details><summary>माधवक्कण्णन् (En)</summary>
+
+[[P169]] आलिऩिलैप् पालकऩाय्* अऩ्ऱुलकम् उण्टवऩे*  
+वालियै कॊऩ्ऱु * अरचु इळैय वाऩरत्तुक्कु अळित्तवऩे*  
+कालिऩ् मणि करैयलैक्कुम्* कणपुरत्तॆऩ् करुमणिये*  
+आलनिकर्क्कु अतिपतिये* अयोत्तिमऩे तालेलो 8.7  
+
+aalinilai baalakanaai anRulakam uNdavanE vaaliyai konRu arasu iLaiya vaanaraththukku aLitthavanE kaalinmaNi karaiyalaikkum kaNapuraththen karumaNiyE aalinakarkku adhipadhiyE ayOththimanE thaalElO 8.7 Rama! The One who retained all worlds in the stomach and protected them all and reclined on a little Banyan tree leaf during the dissolution period! The One [[P170]] who gave the kingdom to Sugreevan after killing Vaali! My black pupil of my eye in KaNNapuram Divya Desam, where the wind brings the perals and previous stones from the ocean to the land! The lord of Thiruvaali Thirunagari! The king of Ayodhya! Lullaby to You.
+</details>
 </details>
 ## ०८ मलै अदऩाल् अणै कट्टि मदिळ् इलङ्गै अऴित्तवऩे
 
@@ -554,6 +636,16 @@ the servant of your devotees,
 are the dark jewel of Kaṇṇapuram  
 where the best poets and artists live.  
 O Srirāma, thālelo, thālelo.  
+</details>
+
+<details><summary>माधवक्कण्णन् (En)</summary>
+
+[[P170]] मलैयतऩाल् अणै कट्टि* मतिळिलङ्कै अऴित्तवऩे*  
+अलैकटलैक् कटैन्तु* अमरर्क्कु अमुतु अरुळिच् चॆय्तवऩे*  
+कलैवलवर् ताम्वाऴुम्* कणपुरत्तॆऩ् करुमणिये*  
+चिलैवलवा चेवकऩे* चीरामा तालेलो 8.8  
+
+malaiyadhanaal aNaikatti mathiLilangai azhiththavanE alaikadalai kadainthu amararkku amudhu aruLichcheydhavanE kalaivalavar thaamvaazhum kaNapuraththen karumaNiyE silaivalavaa sEvakanE seeraama thaalElO 8.8 You built the bridge [[P171]] Rama! The One who built the bridge using the mountainous rocks across the oceam and destroyed Lanka! The Lord who had churned the milky ocean and gave the sweetest nectar to Devas! My karumaNiyE! The one who is in ThirukkaNNapuram Divya Desam where well learned scholars reside in! The most valorous Lord! One who bent the divine strong bow! Sri Raamaa! Lullaby to You.
 </details>
 </details>
 ## ०९ तळैयविऴुम् नऱुङ्गुञ्जित्तयरतन्
@@ -626,6 +718,16 @@ to young ones, thālelo, thālelo:
 
 “तम्मन्दिरिगॆ कृपॆ तोरिद्दु”-ऎम्बुदन्नु ऎरडु रीतियल्लि विवरिसबहुदॆन्दु काणुत्तदॆ. तम्मनाद भरतनिगॆ श्रीरामनु तन्न पादुकॆगळन्नु कॊट्टुकृपॆ माडिद्दु; ,अत्तु तम्मनाद लक्ष्मणनन्नु तन्न ऎडॆबिडद बॆम्बलिगनागि, हदिनाल्कु वर्षगळ वनवासदल्लि तन्नॊडनॆ ऒरलि ऒप्पिद्दु. इदुऒन्दु रीति. इन्नॊन्दु रीतियल्लि देशभ्रष्ठनागि अलॆयुत्तिद्द सुग्रीवन सख्यवन्नु माडिकॊण्डु, अवनिगॆ वालियिन्द अवन राज्यवन्नु वापसुकॊडिसिद्दु. इदु तम्मनाद सुग्रीवनिगॆ तोरिसिद कृपॆ.
 </details>
+
+<details><summary>माधवक्कण्णन् (En)</summary>
+
+[[P171]] तळै अविऴुम् नऱुङ्कुञ्चित्* तयरतऩ्तऩ् कुलमतलाय्*  
+वळैय ऒरु चिलैयतऩाल्* मतिळिलङ्कै अऴित्तवऩे*  
+कळै कऴुनीर् मरुङ्कु अलरुम्* कणपुरत्तॆऩ् करुमणिये*  
+इळैयवर्कट्कु अरुळुटैयाय्* इराकवऩे तालेलो 8.9  
+
+thaLai avizhum naRungunji dhayarathan thann kulamathalaai vaLaiya oru silaiyadhanaal mathiLilangai azhiththavanE kaLai kazhuneer marungu alarum kaNapuraththen karumaNiyE iLaiyavarkatku aruLudaiyaai iraaghavanE thaalElO 8.9 The lovable darling child of Dasaratha Chakravarthi, one who is with long dark and fragrant hair! The Lord, who destroyed lanka with His divine Bow! My black emerald stone, who is there in ThirukkaNNapuram Divya Desam, where most beautiful flowers bloom all around! One who deeply loves the darling brothers! Sri Rama! Lullaby to You.
+</details>
 </details>
 
 ## १० देअरैयुमशुररैयुम् दिशैहळैयुम्
@@ -693,6 +795,19 @@ O Raghava, thālelo:
 <details><summary>गरणि-गद्यानुवादः - DP_७२८ - १०</summary>
 
 देवतॆगळन्नु असुररन्नू दिक्कुगळन्नू पडॆदवने, ऎल्ल चेतनरू बन्दु पादगळिगॆरगलु अनुकूलिसुवन्तॆ श्रीरङ्गनगरदल्लि पवडिसिरुववने, कावेरियॆम्ब ऒळ्ळॆय नदि हरियुव तिरुक्कण्णपुरद नन्न दिव्यनीलमणिये, बाणगळन्नु तॊडिसि सिद्धवागिरुव सुन्दरवाद बिल्लाळे, राघवरामने, जोजो.\(१०\)
+</details>
+
+<details><summary>माधवक्कण्णन् (En)</summary>
+
+[[P171]] तेवरैयुम् अचुररैयुम्* तिचैकळैयुम् पटैत्तवऩे*  
+यावरुम् वन्तु अटि वणङ्क* अरङ्नककर्त् तुयिऩ्ऱवऩे*  
+
+[[P172]] The creator Rama at kutanthai Sri ramar temple 172
+
+[[P173]] काविरनिल् नतिपायुम्* कणपुरत्तॆऩ् करुमणिये*  
+ए वरिवॆञ् चिलैवलवा* इराकवऩे तालेलो (2) 8.10  
+
+dhEvaraiyum asuraraiyum dhisaikaLaiyum padaiththavanE yaavarum vandhu adi vaNanga aranganagar thuyinRavanE kaavirinal nadhipaayum kaNapuraththen karumaNiyE Evarivenjilaivalavaa iraaghavanE thaalElO (2) 8.10 Sri Rama! The One who created all Devas, Asuraas, and all directions! The One who reclines showing himself so gracefully at Sri Rangam where everyone in the world can come and see, enjoy and prostrate He stoops down Himself so easily! The black gem stone of ThirukkaNNapuram Divya Desam, where the Cauveri river flows so gracefully! The most valorous one who has strong bow along with the sharp arrows that is cruel to enemies! Sri Raaghavaa! Lullaby to You.
 </details>
 </details>
 ## ११ कन्निनन् मामदिळ्
@@ -778,6 +893,20 @@ The story of Rāma—Dasharatha suffers when Rama goes to forest.
 <details><summary>गरणि-अडियनडे - DP_७२९ - ११</summary>
 
 मन्नु, पुण्डरिक, कॊङ्गु, तामरै, पार्, शुऱ्ऱम्, आलिन्, मलै, तळै, तेवर्, कन्नि, \(वन् दाळ्\)
+</details>
+
+<details><summary>माधवक्कण्णन् (En)</summary>
+
+[[P173]] कऩ्ऩि नऩ्मा मतिळ्पुटै चूऴ्* कणपुरत्तॆऩ् काकुत्तऩ्-  
+तऩ्ऩटिमेल्* तालेलो ऎऩ्ऱुरैत्त* तमिऴ्मालै*  
+कॊलन्विलुम् वेल् वलवऩ्* कुटैक् कुलचेकरऩ् चॊऩ्ऩ*  
+पऩ्ऩियनूल् पत्तुम्वल्लार्* पाङ्काय पत्तर्कळे (2) 8.11  
+
+kanni nanmaa mathiLpudai soozh kaNapuraththen kaakuththan thannadimEl thaalElO yenRuraiththa thamizhmaalai kolnavilum vEl valavan kudaikkulasEkaran sonna panniyanool patthumvallaar paangaaya pattharkaLE (2) 8.11 [[P174]] Kualsekaraazhwaar the one who ruled the kingdom under the Royal Umbrella, and the one who has sharp spear (to kill the enemies) sang these lullaby pasurams on His Lord Sri Ramachandra moorthi, the darling son of Dasaratha, in the divine land of ThirukkaNNapuram Divya Desam surrounded by immortal and eternal tall and strong ramparts. Those who recite these ten (or read the meanings herein of these) verses would be surely blessed to be the ardent devotees who will enjoy the Lord in His entirety.
+
+The darling son of dasaratha at mathurantakam Thanks: Sri VCGovindarajan)
+
+[[P175]] 9th Decad - ऒऩ्पताम् पत्तु
 </details>
 </details>
 

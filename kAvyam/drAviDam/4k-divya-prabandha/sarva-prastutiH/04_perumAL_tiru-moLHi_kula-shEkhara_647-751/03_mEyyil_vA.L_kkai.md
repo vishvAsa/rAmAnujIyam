@@ -72,6 +72,36 @@ and suffer falling in love with you, my Thirumāl:
 
 ई लोकद बाळ्वॆयल्लि ऎरडु बगॆ- इल्लि बाळुववर जॊतॆयल्लि अवरन्तॆ नडॆदुकॊण्डु, जीवन नडसुवुदु ऒन्दु बगॆय बाळ्वॆ. अदन्नु लौकिक जीवन अथवा प्रापञ्चिक जीवन ऎन्नुत्तारॆ. लौकिक जीवनदल्लि इन्द्रियगळ सुखभोगगळिगे स्थान. अदरल्लि मोहगॊण्डु अनित्यवाद ई जीवनवन्नु नित्यवॆन्दु भाविसुत्ता तम्मन्ने तावु हाळुमाडिकॊळ्ळुवुदु. इन्नॊन्दु बगॆय जीवनवॆन्नुवुदु भगवन्तनन्नु आश्रयिसि बाळुवुदु. लौकिकरिन्द दूरसरिद हॊरतु भगवन्तनल्लि ममतॆ हॆच्चुवुदिल्ल. भगवन्तनॊब्बने सत्यवू शाश्वतवू ऎन्दु दृढवागि नम्बि, अवनल्लि शरणागि, अवनन्नु पडॆयुवुदक्कॆ सतत प्रयत्न माडुत्ता बाळुवुदु.इदु पारमार्थिक जीवन. कुलशेखररु ई बाळ्वॆय श्रेष्ठतॆयन्नु सारि हेळुत्तिद्दारॆ.
 </details>
+
+<details><summary>माधवक्कण्णन् (En)</summary>
+
+[[P61]] I would always stay away from these worldly people!
+
+Kulasekara AzhwAr had declared his great love and reverence for the devoted and pure bhakthas of Srirangam, the ParamaikAnthi bhAgawathAs, said that his mind will ever be blessed to have love and affection and have highest regards for the bhAgawathas of Srirangam.
+
+Now he starts to look and notice the other people, the worldly ones, who run amuck after material pursuits and sensual and carnal desires. He feels bad and disgusted about them. He wants to dissociate himself from them completely in order not to get even an iota of their influence. They are under the misconception and illusion that this body is their soul itself; dhEhaAthma bhramam; and consider that the sensual pleasures are the ultimate in life and there is no other bliss in life except eating, sleeping and mating. AzhwAr feels that it is not right and appropriate for him to see them; talk to them or associate themselves with them.
+
+मॆय्यिल् वाऴ्क्कैयै* मॆय्यॆऩक् कॊळ्ळुम्*इव्-  
+वैयम् तऩ्ऩॊटुम्* कूटुवतु इल्लैयाऩ्*  
+ऐयऩे* अरङ्का ऎऩ्ऱु अऴैक्किऩ्ऱेऩ्*  
+मैयल् कॊण्टाऴिन्तेऩ्* ऎऩ्तऩ् मालुक्के (2)  
+
+3.1 meyyil vaazhkkaiyai meyyenak koLLum ivvaiyam thannodum kooduvathu illaiyaan aiyanE arangkaa yenRu azhaikkinREn maiyal koNdaazhinthEn yenthann maalukkE 3.1 [[P62]] The fleeting temporary lives are considered permanent by these worldly folks. I would never ever associate with them. Swami! I am calling You as Rangaaa! I am now blessed to be in love with the most loving Lord my Master, my PerumAL whose care and vaathsalyam is towards me.
+
+This feeling of bhayam [fear] about being associated with the worldly folks and a desire to stay from them is the quality every Prapannan must possess. Sri Ramanujacharya was about to attain Acharyan ThiruvaDi and he was completing his mission on the earth. He gave his last final words for his sishya kOti. He refers to this kind of people whom every prapannan should stay away from.
+
+anukoolar Let us hear from our Sri Sadagopan Iyengar’s wonderful narration. Having told the listeners about the different types of kainkarya that prapannas should perform, depending on their capability and aptitude, Sri Ramanuja went on to classify the three categories of people (anukoolar, pratikoolar and anubhayar) that a prapanna encounters in this world, and the standard of behaviour that he should adopt towards each of them. [[P63]] Elaborating, the master said that all Sri Vaishnavites came under the category of anukoolar. At the sight of such bhagavatas, a prapanna should rejoice as at the cooling touch of sandal paste, fragrant flowers, full moon and balmy breeze (anukoolarai kandAl chandana kusumAdigaL pOlavum nilavu tendral pOlavum abhimata vishayangaL pOlavum ugandu vartthippAn). Fortifying the Acharya’s words, Sri Desikan points out, quoting the Chandilya Smriti, that the Lord is not pleased with those who do not favour His bhaktas anarchita tadbhaktam Bhagawan nAbhinandati.
+
+Exactly the opposite type of behavior was recommended by the Yatiraja towards the second category of people- the Pratikoolar or enemies of the Lord and His devotees. These should be shunned as if they were venomous snakes or a raging fire. The Mahabharata emphasizes this thusyE dvishanti mahAtmAnam na smaranti cha Kesavam na tEshAm puNya teertthEshu gati: samsargiNAmapi Bathing in the holiest of rivers would not benefit those who have hate for the Lord in their minds. The same fate awaits people who are cohorts of such sinners. The company of such people destroys what little love we have for God. (pratikoola samsargam bhagavat preEmatthai azhikkum?).
+
+The third type of people, anubhayar, are those who have neither love nor hate for the Lord, and are just indifferent, engaged in their pursuit of mundane pleasures, with little time to spare for the Creator. A prapanna should treat such people as if they were worthless inanimate objects like pieces of wood or rubbish.
+
+(anubhayarai kaNdAl kAshta lOshtAdigaLai kandAl pole triNavatkarippAn). If they display a positive attitude, the prapanna should try to help them to acquire spiritual knowledge, and if they don’t, he should pity them for being beyond redemption.
+
+This is brought out by this beautiful sloka, quoted by Swami Desikan- [[P64]] adya prabhruti hE lOkA! Yooyum yooyum vayam vayam arttha kAma parA yooyum nArAyaNaparA vayam nAsti sangati:asmAkam yushmAkam cha parasparam vayam tu kinkarA VishnO:yooyum indriya kinkara: Oh residents of this material world! You hanker after material riches and other mundane pleasures, while we crave only for the Lord’s mercy. You are slaves of your indriyAs, while we are the Lord’s slaves. Hence there is absolutely no meeting point between us. (And never shall the twain meet, as Kipling said.).
+
+Having laid down the kainkaryas to be performed and the type of behavior to adopt towards various types of people, Sri Ramanuja also warned disciples of the impediments in the way of rightful conduct- indulgence in materialistic pleasures. If a prapanna were to disregard Sri Vaishnavas on materialistic grounds, he would surely incur the Lord’s displeasure, just as indifferent conduct towards the Crown Prince would anger the King. If one were to befriend the pratikoolars for ephemeral benefits, it would be akin to the Queen of a vast kingdom seeking alms like a common beggar, while her husband is the all-powerful King, with vast riches at his command. If, for material benefits, one were to cohort with anubhayar (who are indifferent to the Lord) the Lord would surely disregard such a prapanna, for he knows not how to discern a precious diamond from a worthless stone.
+</details>
 </details>
 ## ०२ नूलिनेरिडैयार् तिऱत्तेनिऱ्
 
@@ -144,6 +174,16 @@ and I suffer with love for you:”
 
 कुलशेखररु भगवन्तनल्लि मॊरॆयिडुत्तारॆ-स्वामी, प्रकृतिय सॆळॆतक्कॆ नानु ऒळगागुवुदिल्ल. जगत्तिन तोरिकॆय सुखसन्तोषगळिगॆ नानु कट्टुबीळुवुदिल्ल. ई जगत्तिन जनर सङ्गवागलि सहवासवागलि ननगॆ बेड. नानु एने केळलि, नन्न किविगॆ एने बीळलि अदु श्रीरङ्गनाथनाद निन्न विषयवे. नानु नुडियुवुदॆल्लवू निन्न विषयवे. नानु करॆदरागलि, कूगिदरागलि अदु “रङ्गनाथ”ऎम्ब निन्न हॆसरे. नन्न स्वामियाद निनगागिये नन्न जीववन्नु बिगिहिडिदिट्टुकॊण्डिद्देनॆ. ननगॆ बेडवाद ई जगत्तिनल्लि गत्यन्तरविल्लदॆ उळिदुकॊण्डिद्देनॆ. स्वामी, नीनु नन्नल्लि कृपॆतोरि, नन्नन्नु उद्धरिसु.
 </details>
+
+<details><summary>माधवक्कण्णन् (En)</summary>
+
+[[P64]] नूलिऩेरिटैयार्* तिऱत्ते निऱ्कुम्*  
+ञालम् तऩ्ऩॊटुम्* कूटुवतिल्लैयाऩ्*  
+आलिया अऴैया* अरङ्का! ऎऩ्ऱु*  
+मालॆऴुन्तु ऒऴिन्तेऩ्* ऎऩ्तऩ् मालुक्के  
+
+3.2 [[P65]] noolinEridaiyaar thiRaththE niRkum jnaalam thannodum kooduvathillaiyaan aaliyaa azhaiyaa arangaa yenRu maalezhundhu ozhindhEn yen thann maalukkE 3.2 I would never ever associate myself with this world people who are deeply immersed in carnal desires and are after the tender waisted women. With intense devotion and love for the Lord, I call Rangaa! I am most fortunate and blessed to be in love with my Lord EmperumAn who is so merciful and loving towards me.
+</details>
 </details>
 ## ०३ मारनार् वरिवॆञ्जिलैक्काट्टैय्युम्
 
@@ -213,6 +253,16 @@ I am crazy for him.
 कामद बदलागि मोक्षक्कागि दुडियबेकॆन्दरॆ, कामदेवनिगिन्त बलुसुन्दरनाद भगवन्तनन्नु आश्रयिसबेकु. भगवन्तनु अनन्तवाद स्वरूपस्वभावगळन्नुळ्ळवनु. सकलसद्गुणगळिगॆ आकरनाद श्रीमन्नारायणनु. नरकासुरनन्नु संहरिसि, चेतनरन्नॆल्ला नरकदिन्द पारुमाडतक्कवनु. अवने श्रीरङ्गनाथनू. अवनिन्दले मोक्ष दॊरॆयुवुदु. अवनिगे ऊळिग माडबेकु.
 
 कुलशेखररु देवरल्लि मॊरॆयिडुत्तारॆ-स्वामी, नानु आशॆगॆ अडियाळल्ल. प्रापञ्चिक सुख ननगॆ बेड. प्रापञ्चिकर हादियन्नु नानु तुळियुवुदिल्ल. सकलसद्गुणसम्पन्ननाद निन्नन्नु नम्बि, निनगॆ सेवॆ सल्लिसुत्तेनॆ. जनन मरणद सुळियिन्द नन्नन्नु उद्धरिसु.
+</details>
+
+<details><summary>माधवक्कण्णन् (En)</summary>
+
+[[P65]] मारऩार्* वरि वॆञ्चिलैक्कु आट्चॆय्युम्*  
+पारिऩारॊटुम्* कूटुवतिल्लैयाऩ्*  
+आर मार्वऩ्* अरङ्कऩ् अऩन्तऩ्न*ल्-  
+नारणऩ्* नरकान्तकऩ् पित्तऩे  
+
+3.3 maaranaar vari venjilaikku aatcheyyum paarinaarodum kooduvathillaiyaan aara maarvan arangan ananthan nal naaraNan narakaanthakan piththanE 3.3 I would not belong to this group of people of the world who enslave themselves to sensual pleasures and are caught in the trap of manmatha’s [Cupid’s] beautiful arrows. My Lord, My Master, who wears the most beautiful pearl necklace on His divine strong broad chest; who can not be comprehended at all; who is the Ultimate Destination for all Jeevathmaas [The Goal];who saves and protects His devotees from getting into the scorching Hell; He is the object of my contemplation; my love and my devotion. I am blessed. [[P66]] beautiful pearl necklace on His chest- therazhundhur emperuman (Thanks: SrI Shreyas) 66
 </details>
 </details>
 ## ०४ उण्डिये उडैये
@@ -285,6 +335,16 @@ and I am crazy for Rangan, the lord of the world:
 
 कुलशेखररु भगवन्तनल्लि मॊरॆयिडुत्तारॆ-स्वामी, उणिसु उडुगॆगळ चपलक्कॆ कट्टिबिद्दु अवक्कागि तॊळलुव प्रापञ्चिकर सहवासवन्नु नानॊल्लॆ. ब्रह्माण्डदल्लि ऎल्लॆल्लियू व्यापिसिरुव अद्भुतकारियाद, ऎल्लक्कू ऒडॆयनाद निन्नल्लिये ननगॆ ऎल्ल व्यामोहवू. आद्दरिन्द ननगॆ आश्रयकॊट्टु, नन्नन्नु कापाडु.
 </details>
+
+<details><summary>माधवक्कण्णन् (En)</summary>
+
+[[P67]] उण्टिये उटैये* उकन्तोटुम्,*इम्-  
+मण्टलत्तॊटुम्* कूटुवतु इल्लैयाऩ्*  
+अण्ट वाणऩ्* अरङ्कऩ् वऩ् पेय्मुलै*  
+उण्ट वायऩ् तऩ्* उऩ्मत्तऩ् काण्मिऩे  
+
+3.4 uNdiyE udaiE ugandhOdum,im maNdalaththodum kooduvathu illaiyaan aNda vaaNan arangan vann pEymulai uNda vaayan thann unmaththan kaaNminE 3.4 Food; clothing- this is what these worldly people are running amuck after; - I would never ever associate with them. The Chief of all devas in the world; The One who ate Poothana demon’s life- He is the Lord Ranganathan. I am crazily in love with my Lord.
+</details>
 </details>
 ## ०५ तीतिल् नन्नॆऱिनिऱ्
 
@@ -355,6 +415,16 @@ seated on a beautiful lotus:
 आदरॆ, ई लोकद जन प्रापञ्चिकरु. अवरिगॆ ई सन्मार्ग बेड. अदन्नु अवरु बदिगॊत्ति, अदक्कॆ विरुद्धवाद्दन्ने नीतियॆन्दु भाविसि, नम्बि हागॆये नडॆदुकॊळ्ळुत्तारॆ.
 
 कुलशेखररु भगवन्तनल्लि मॊरॆयिडुत्तारॆ;स्वामी, तप्पुहादि हिडिदिरुव लोकद जनद सहवास ननगॆ बेड. ऎल्लक्कू “आदि”ऎनिसिकॊण्ड, गॊल्लर कुलदल्लि\(श्रीकृष्णनागि\)हुट्टि ऎल्लरिगू सुलभसाध्यनॆनिसिकॊण्ड, सॊबगिन तावरॆयल्लि हुट्टिद श्रीदेविगॆ वल्लभनाद, ईग श्रीरङ्गदल्लि नॆलॆसिरुव श्रीरङ्गनाथनाद निन्नल्लिये ननगॆ ऎल्ल व्यामोहवू. स्वामी, नन्नन्नु उद्धरिसु.
+</details>
+
+<details><summary>माधवक्कण्णन् (En)</summary>
+
+[[P67]] तीतिल् नऩ्ऩॆऱि निऱ्क* अल्लातुचॆय्*  
+नीति यारॊटुम्* कूटुवतु इल्लैयाऩ्*  
+आति आयऩ्* अरङ्कऩ्, अन्तामरैप्*  
+पेतै मामणवाळऩ्* तऩ् पित्तऩे  
+
+3.5 theethil nanneRi niRka allaathusey needhi yaarodum kooduvathu illaiyaan aadhi aayan arangan,andhaamaraip pEthai maamaNavaaLan thann piththanE 3.5 [[P68]] When there is a blemishless, faultless path as laid out in saasthras, that is to be followed and adhered to by everyone of us, these worldly people without leading the lives along those tracks are chasing the cheap material / worldly benefits. I would never ever associate myself with those folks. Sarvagnan, Jagath kaaraNan; SarvalOka SaraNyan, the One who took avathAram as Sri Krishnan is making Himself easily accessible to one and all (Sowlabhyan); He is Lord Ranganathan, divine consort of Sri Mahalakshmi, seated on red lotus flower. I am in love with and mad after that Lord Ranganathan. Soulabhyan (Thanks SrI Chilkoor Govindarajan)
 </details>
 </details>
 
@@ -434,6 +504,16 @@ of my dear god of the gods of divine Srirangam:
 
 “ऎऴुमैयुम्”-ऎम्बुदक्कॆ “भूमिय मेलॆ कण्णुबिट्टदिनदिन्दलू\(हुट्टिदागिनिन्दलू\) “ऎन्दू, “निद्दॆयिन्द ऎच्चरगॊण्डागलॆल्ला”ऎन्दू “भगवत्सेवॆय हिरिमॆय ज्ञानोदयवादागिनिन्दलू”ऎन्दू अर्थमाडबहुदॆनिसुत्तदॆ. सामान्यवाद “ऎच्चरदल्लि”ऎम्ब मातिनिन्द अदन्नु इल्लि विवरिसलागिदॆ.
 </details>
+
+<details><summary>माधवक्कण्णन् (En)</summary>
+
+[[P69]] ऎम्परत्तर्* अल्लारॊटुम् कूटलऩ्*  
+उम्पर् वाऴ्वै* ऒऩ्ऱाक करुतिलऩ्*  
+तम्पिराऩ्* अमरर्क्कु, अरङ्क नकर्*  
+ऎम्पिराऩुक्कु *ऎऴुमैयुम् पित्तऩे  
+
+3.6 yembaraththar allaarodum koodalan umbar vaazhvai onRaaha karuthilan thampiraan amararkku, aranga nagar yempiraanukku yezhumaiyum piththanE 3.6 I would never ever be with those who do not think of themselves as servants of the Lord; on the vishayam of my Lord Sri Ranganathan, Periya PerumAL,the Lord of Nithyasuris, Lord of Srirangam temple, I will always be madly in love with Him forever under all circumstances.
+</details>
 </details>
 ## ०७ ऎत्तिऱत्तिलुम् यारॊडुम्
 
@@ -503,6 +583,16 @@ and I become crazy for you, my beloved: :
 
 रमणीयवाद प्रकृतिगिन्तलू सुन्दरवाद आकर्षकवाद कॆन्दावरॆय ऎसळिन हागॆ विशालवाद रमणीयवाद कण्णुगळन्नु स्वामी, नीनु नन्न कडॆगॆ हॊरळिसि, कृपादृष्टियन्नु बीरु. निन्नन्नु “सर्वेश्वरा, रङ्गनाथा”ऎन्दुकूगि मॊरॆयिडुत्तेनॆ. निन्न पूर्णकृपाकटाक्षक्कागि कादुकॊण्डिद्देनॆ. स्वामी, नन्नन्नु उद्धरिसु.
 </details>
+
+<details><summary>माधवक्कण्णन् (En)</summary>
+
+[[P69]] ऎत्तिऱत्तिलुम्* यारॊटुम् कूटुम्,*अच्-  
+चित्तन् तऩ्ऩैत्* तविर्त्तऩऩ् चॆङ्कण्माल्*  
+अत्तऩे* अरङ्का ऎऩ्ऱु अऴैक्किऩ्ऱेऩ्*  
+पित्तऩाय् ऒऴिन्तेऩ्* ऎम् पिराऩुक्के  
+
+3.7 yetthiRaththilum yaarodum koodum, achchitthan thannaith thavirththanan sengaNmaal aththanE aranaa yenRu azhaikkinREn piththanaay ozhindhEn empiraanukkE 3.7 The worldly folks go after any object of material pleasures of whatever nature [[P70]] and status I am fortunate to be blessed by the red lotus eyed Lord with the mind to stay away from these people and these worldly vishayams. Hence, I am calling Him lovingly, my SwamI! Sri Ranganathaa! Now I am (blessed to be) madly in love with You.
+</details>
 </details>
 ## ०८ पेयरे यॆनक्कियावरुम्,
 
@@ -569,6 +659,16 @@ and I become crazy for you, my dear lord:
 <details><summary>गरणि-विस्तारः - DP_६७५ - ०८</summary>
 
 कुलशेखररु भगवन्तनल्लि हेळिकॊळ्ळुत्तारॆ- जगत्तिनल्लिरुव जनरॆल्लरन्नू ऎरडुपङ्गडगळागि विङ्गडिसबहुदु- लौकिकरु, पारमार्थिकरु ऎन्दु. लौकिकरु प्रपञ्चद सुखसन्तोषगळन्नरसुत्ता होगुववरु. पारमार्थिकरु प्रपञ्चवन्नु अलक्षिसि भगवन्तने गति ऎन्दु नम्बिरुववरु. ऒन्दु गुम्पिन जनद जीवन इन्नॊन्दु गुम्पिनवरिगॆ हितवल्लद्दु. आद्दरिन्द, लौकिकरिगॆ पारमार्थिकरु हुच्चरिद्दन्तॆ. हागॆये पारमार्थिकरु लौकिकरिगॆ हुच्चरिद्दन्तॆ. ऒन्दु गुम्पिन जनद मातु, नडतॆ, कार्यगळु इन्नॊन्दु गुम्पिनवरिगॆ सरिबीळुवुदिल्ल. हीगॆन्दु हेळिकॊण्डद्दरिन्द फलवेनु? याव मार्ग विहितवादद्दॆन्दु, यावुदन्नु अनुसरिसिदरॆ तमगॆ उन्नतियॆन्दू जन तिळिदुकॊळ्ळुवुदिल्ल. अवरवर हुच्चे अवरवरिगॆ विहितवादद्दु. स्वामी, ननगॆ लोकद जनरॆल्लरू हुच्चरे. लोकद जनक्कॆ नानॊब्ब हुच्च. नन्न हुच्चॆल्ल नन्न स्वामियाद निनगागिये. गोवळनागि अवतरिसि, ऎल्लरिगू सुलभसाध्यनादवने, निन्नन्नु “श्रीरङ्गनाथा”ऎन्दु कूगि करॆयुत्तेनॆ. नन्नन्नु उद्धरिसु.
+</details>
+
+<details><summary>माधवक्कण्णन् (En)</summary>
+
+[[P70]] पेयरे* ऎऩक्कु यावरुम्* याऩुम्ओर्-  
+पेयऩे* ऎवर्क्कुम् इतु पेचियॆऩ्*  
+आयऩे!* अरङ्का ऎऩ्ऱु अऴैक्किऩ्ऱेऩ्*  
+पेयऩाय् ऒऴिन्तेऩ्* ऎम् पिराऩुक्के  
+
+3.8 pEyarE yenakku yaavarum yaanumOr pEyanE yevarkkum ithu pEsiyen aayanE arangaa enRu azhaikkinREn pEya naay ozhindhEn empiraanukkE 3.8 Everyone in this world is considered mad as far as I am concerned. And I am also termed crazy by them. What is the use of talking and explaining about this? I am just calling His divine names joyously, Sri Krishna! Ranganatha! and I relish doing it. I am indeed mad with Bhagavad anubhavam.
 </details>
 </details>
 
@@ -650,6 +750,20 @@ Lord of Thiruvenkaṭam hills
 <details><summary>गरणि-अडियनडे - DP_६७६ - ०९</summary>
 
 मॆय्, नूल्, मारन्, उण्डि, तीदिल्, ऎम् बरत्तर्, ऎत्तिऱम्, पेय्, अङ्गै, \(ऊन्\)
+</details>
+
+<details><summary>माधवक्कण्णन् (En)</summary>
+
+[[P70]] अङ्कै याऴि* अरङ्कऩ् अटियिणै*  
+तङ्कु चिन्तैत्* तऩिप्पॆरुम् पित्तऩाय्*  
+कॊङ्कर् कोऩ्* कुलचेकरऩ् चॊऩ्ऩचॊल्*  
+[[P71]] इङ्कु वल्लवर्क्कु* एतमॊऩ्ऱिल्लैये (2)  
+
+3.9 angai yaazhi arangan adiyiNai thangu sinthaith thanipperum piththanaai kongar kOn kulasEkaran sonnasol ingu vallavarkku yEthamonRillaiyE (2)
+
+3.9 King of Chera naadu- Kulasekara the one who is blessed with the mind on the lotus feet of the Lord to contemplate on and intense love with Lord Sri Ranganathan having the resplendent strong chakra in His most beautiful hand; he has sung these verses and those who learn them would have absolutely no hurdles to have Bhagavad anubhavam in this world itself.
+
+[[P72]] 4th Decad - नाऩ्काम् पत्तु
 </details>
 </details>
 

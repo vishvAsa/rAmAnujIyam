@@ -79,6 +79,30 @@ I want only to be his slave:
 
 “भगवन्तनिगॆ नेरवागि सेवॆ सल्लिसलु आगदिद्दरॆ चिन्तॆयिल्ल. अवन भक्तर सेवॆयन्नु माडूवुदु दॊरॆतरॆ साकु. परोक्षवागि अदु भगवन्तन सेवॆये आगुवुदु”-इदु कुलशेखरर भक्तितत्त्व. पारमार्थिक सेवॆ मुख्य. अदन्नु माडबेकु. हेगॆ? भगवन्तन भक्तन भक्तन भक्तनागियादरू\!
 </details>
+
+<details><summary>माधवक्कण्णन् (En)</summary>
+
+[[P72]] I would like to be born a Crane in the cool pond of Swami pushkariNee in Thirumala!
+
+Let us enjoy azhwAr’s verses in the fourth ten. A brilliant set of verses This fourth ten contains a brilliant eulogy to Lord Srinivasa [which is our subject in this series]
+
+It is surely impossible to do justice to the brilliance of Kulashekara Perumaal's anubhavams on the divine eleven verses on ThiruvEnkatam. Let us make an attempt to enjoy at least a drop of this ocean of beautiful verses.
+
+ऊऩेऱु चॆल्वत्तु* उटऱ्पिऱवि याऩ्वेण्टेऩ्*  
+आऩेऱेऴ् वॆऩ्ऱाऩ्* अटिमैत् तिऱमल्लाल्*  
+कूऩेऱु चङ्क मिटत्ताऩ् तऩ् * वेङ्कटत्तु*  
+कोऩेरि वाऴुम्* कुरुकाय्प् पिऱप्पेऩे (2)  
+
+4.1 oonERu selvaththu udaR piRavi yaanvENdEn aanEREzh venRaan adimaith thiRamallaal koonERu sanga midaththaan thann vEngadatthu kOnEri vaazhum kurukaayp piRappEnE 4.1 The bodily flesh strengthening its muscles- such a dhEham- I do not want such a birth [of being a king- flexing the biceps and firming up the shoulders]. I am not desirous of such a human birth to groom the body and enjoy the bodily comforts. Being an eternal servant performing kaimkaryam for KaNNan who [[P73]] had fought with seven oxen and conquered, killed them to unite Nappinnai PiraaTTi- to such greatest Lord is here at ThiruvEnkatam, I would like to be born as a bird [crane] in the pond of Swami Pushkarinee in ThiruvEnkatam. kOn Eri- Swami pushkarinee- may mean Swami’s pushkarinee- It is the holy pond of Swami’s. Or it is the Swami of all Pushkarinees.
+
+kOn Eri Sankham idatthaan- The One who has Conch Shell in His left Hand [AzhwAr enjoys His dhivya mangaLa vigraham holding Sankham]; Similar to His killing seven oxen, He should kill my enemies; hurdles of mine.
+
+The first Paasuram referring to the Krishnavathaaram indicates that just as Lord Krishna subdued the seven bulls to win the hand of Nappinai, one who seeks the Lord must subdue ones senses before beginning their quest. Since all material pleasures are transient in nature and only serve to increase one's desires for gratifying the senses, they are counterproductive to spiritual pursuits. Therefore, the Azhwar seeks to avoid them at the outset. The [[P74]] opening of the Paanchajanya conch refers to Shankha Naadham, which has several important meanings. First, the Pranava Aksharam emanating from the Panchajanya indicates the Supremacy (Parathvam) of Lord Narayana. This can be associated with the Narayana Upanishad salutation "OmithyekAksharam". Next, Pranavam destroys all inauspiciousness and removes all obstacles coming in one's quest of the Lord. A third interpretation is that the Shankha Naadham denoting the Pranava Aksharam indicates a tribute to Bhagavan Hayagriva, the presiding deity of Knowledge.
+
+The Sphatika body of Bhagavan Hayagriva is white in color, as is the Panchajanya conch. The stork is also white in color. These are indicative of the Shuddha Satva svaroopam of the Lord of Seven Hills. Thus the Shanka Naadham and tribute to Bhagavan Hayagriva taken in conjunction denote Anishta Nivrutti and Ishta PrApti.
+
+The choice of the stork is instructive for it indicates the Azhwar's thirst for Bhagavath Anubhavam just like a hungry stork waiting to grab fish from a lake. [Thanks to Sri Muralidhar Rangaswamy for his permission to make use of his writing.]
+</details>
 </details>
 ## ०२ आनाद शॆल्वत्तु
 
@@ -152,6 +176,26 @@ flourishing with flowers that drip honey:
 
 स्वर्गादि सुखभोगगळु ऎष्टे सुखकरवादरू, ऎष्टे सन्तोषवन्नु तन्दरू, अवु अशाश्वत. गळिसिद पुण्यरशि सवॆयुव तनक स्वर्गादि सुखगळु. अनन्तर अल्लिन्द भूमिगॆ उरुळलेबेकु. भूलोकद सुखसन्तोषगळु राजत्वदिन्द उण्टागुवुवे? राजनागि अनुभविसुव मानसिक दैहिक हिंसॆगळॆष्टॆन्नुवुदु\! तोरिकॆय सुखवन्नु सुखवॆन्दु तृप्तिपट्टुकॊळ्ळुव तनक अदु चॆन्नागिये काणुत्तदॆ. वास्तववाद अदर कष्टकोटलॆगळन्नु अनुभविसि अरितुकॊण्डागले राजत्व ऎन्दॆन्दिगू बेडवॆन्निसुवुदु. आद्दरिन्द निजवाद, शाश्वतवाद सुखभोगगळॆम्बुदु भगवन्तन सान्निध्यवे\! अदन्नु पडॆदुकॊळ्ळुवुदक्कागि ऎल्ल प्रयत्नगळन्नू नडसबेकु. अन्थ प्रयत्नगळल्लि भगवन्तनु भूलोकदल्लि नॆलसिरुव दिव्यक्षेत्रगळल्लि तानू ऒन्दु प्राणियागि बदुकिरुवुदु. आ मूलकवे भगवन्तन सेवॆ माडुवुदु. हीगॆ सेवॆ माडुत्ता माडुत्ता भगवन्तन कृपाकटाक्षक्कॆ पात्रनागि कडॆगॆ, भगवन्तनन्ने सेरुवुदु. पूर्णतृप्तियू परमानन्दवू ऒदगुवुदु आगले. ई तत्त्वदन्तॆ कुलशेखररु तिरुपतिय बॆट्टद सरोवरदल्लि ऒन्दु मीनागियादरू जीविसिरलु अपेक्षिसुवुदु.
 </details>
+
+<details><summary>माधवक्कण्णन् (En)</summary>
+
+[[P74]] Let me be a fish in the streams of Thirumalai Hills!
+
+आऩात चॆल्वत्तु* अरम्पैयर्कळ् तऱ्चूऴ*  
+वाऩाळुम् चॆल्वमुम्* मण्णरचुम् याऩ्वेण्टेऩ्*  
+तेऩार् पूञ् चोलैत्* तिरुवेङ्कटच् चुऩैयिल्*  
+मीऩाय्प् पिऱक्कुम्* वितियुटैयेऩ् आवेऩे  
+
+4.2 [[P75]] aanaatha selvaththu arambaiyarkaL thaRsUzha vaanaaLum selvamum maNNarasum yaanvENdEn thEnaar poon chOlaith thiruvEngadach chunaiyil meenaayp piRakkum vithiyudaiyEn aavEnE 4.2 KulasekarAzhwAr wonders: The kuruhu- stork- may grow and start to fly and may get tempted with the outside world away from Thirumala. That is not what we want. So, better to be a being- living in the pond forever and ever and die there itself. Which one- of course- a fish?
+
+So, I do not pray for dEvEndran’s pomp surrounded by immortal beauty of the apsaras and the heaven (Svargam), but shall seek to be a fish in the streams of Thirumalai hills. The Thirumala Hills where the honey dripping flowered gardens are there in abundance- meaning: His dayA is dripping and flowing in abundance in the whole area.
+
+Wealth is material wealth and even Devendra’s wealth is fleeting and not permanent. After the puNya is all over [for which he is meant to be enjoying heavenly pleasures] he still needs to be pushed down or back to other births. So AzhwAr hopes for kaimkarya ruchi of being immersed in the pond and cleaning the same by taking the form of fish. Even for such births in Thirumala, one needs to have accumulated lots of puNya and receive His Blessings and kataaksham. It is also told Nithyasuris take such births in Thirumala like ants, birds, animals, trees, fishes etc [From Sri Muralidhar Rangaswamy's article] Thus the second Pasuram again emphasizes the evanescent nature of worldly and material pleasures. The Azhwar shuns them and desires to be a fish in the hill streams of Venkatachalam. Several explanations can be offered for this desire of the Azhwar. In a moment of weakness, the stork may decide to fly away. In this case, the Azhwar would be deprived of Bhagavad Anubhavam. Therefore, [[P76]] wouldn't it be wonderful to be a fish in the hill stream of Venkatachalam and constantly be associated with the Lord? The reference to the fish can also be interpreted as a reference to the Matsya Avatram, which beautifully illustrates the Narayana Upanishad salutations "NarayanE PravartantE" and "NarayanE Praleeyante" These salutations refer to the fact that Lord Sriman Narayana is the one who sustains the universe as well as the one who causes Pralayam. Matsya Murthy brilliantly illustrates this Vedic declaration, by causing Pralaya and at the same time bestowing Satyavrata the power to overcome the waves of Pralaya. I am indebted to Sri Rangapriya Mahadesikan Swami for blessing me with the insight on the Matsya Murthy and the Narayana Upanishad salutation.
+
+Here one may wonder First AzhwAr says: I do not want births; and then ask for this birth and that birth. He implies that any other birth other than being in Tirumala is mere vegetation. Irutthal... While the birth in Tirumala is living [vaazhum kuruhu]
+
+This is similar to Vaiyatthu vaazhveergaaL of AndAL's Thiruppavai second verse. Those who desire for and are devoted to the Lord; those who contstantly aspire for performing kaimkaryam and have earnest bhaktha prEmai and love for Him like the Gopikas are the ones who live?
+</details>
 </details>
 ## ०३ पिन्निट्ट शडैयानुम्
 
@@ -224,6 +268,24 @@ that the king of Thiruvenkaṭam ate from:
 
 भगवन्तन अन्तरङ्ग भक्तनिगॆ देवादि देवतॆगळिगॆ, ब्रह्मरुद्रादिगळिगॆ, दॊरॆयदॆ इरुव अवकाशविदॆ. अदन्नु भक्तनादवनु पडॆदुकॊळ्ळलु प्रयत्निसबेकु. निस्स्वार्थकैङ्कर्यदिन्दले अदन्नुपडॆयलु साध्य.
 </details>
+
+<details><summary>माधवक्कण्णन् (En)</summary>
+
+[[P76]] Let me be the humble servant to hold the golden bowl for the Lord to spit after rinsing His jOthi vaay!
+
+पिऩ्ऩिट्ट चटैयाऩुम्* पिरमऩुम् इन्तिरऩुम्*  
+तुऩ्ऩिट्टु पुकलरिय* वैकुन्त नीळ्वाचल्*  
+[[P77]] मिऩ्वट्टच् चुटराऴि* वेङ्कटक्कोऩ् ताऩुमिऴुम्*  
+पॊऩ्वट्टिल् पिटित्तुटऩे* पुकप्पॆऱुवेऩ् आवेऩे  
+
+4.3 pinnitta sadaiyaanum piramanum indhiranum thunnittu puhalariya vaikuntha neeLvaasal minvattach chudaraazhi vEngatakkOn thaanumizhum ponvattil pidiththudanE pukappeRuvEn aavEnE 4.3 In the last verse 4.2, AzhwAr had pleaded to ThiruvEnkatamudaiyaan for being ordained to be born as a fish in the Swami Pushkarinee. Azhwar then reasons out that the stream could perhaps dry up and the fish may die, thus denying him further Anubhavam of Bhagavan.
+
+The thought of separation from Bhagavan is extremely painful to the Azhwar. This must be noted in the context of the Azhwar's desire for daily pilgrimage to Srirangam so that he could constantly be by the side of his Abhimana Dhaivam, Lord Rama and enjoy Bhagavath and Bhaagavata Kainkaryam. Therefore, he seeks a better way to remain by the side of the Lord. {which leads us to the next verse 4.3]
+
+The matted lock haired Rudra, the Chathurymukha Brahma, Devendra and all other devas rush to your gate in order to have darshana bhaagyam of yours at ThiruvEnkatam. To such Supreme Lord Sri Srinivaasan, may I blessed to be the kaimkarya parar [humble servant] to hold the golden bowl for Him to spit after rinsing His ThiruppavaLa chevvaay [red coral lipped mouth]. Thereby, adiyEn can enjoy his yoga nithrA; He gets up and looks at me first Hence adiyEn gets the bliss of having his divinely Beautiful ThirumEni as a feast for my eyes. And also adiyEn is at His beck and call to hold the golden bowl for Him to spit after rinsing His most beautiful mouth. He would also call me or address me perhaps? [What a great anubhavam by AzhwAr to aspire for this position! The King who had ruled chera, Chozha Paandya dEsam, has [[P78]] aspired for holding the golden bowl for the Lord to rinse His mouth and spit into the bowl] It is a message to us, to be a humble servant to Bhagawaan and Bhaagawathas and not to be proud, arrogant, and great that we are equipped with few cents in our bank or few huts in one corner of His Kingdom. That is also His Blessing and His property.
+
+Supreme Lord Srinivasan Sri Muralidhar Rangaswamy shares His anubhavam for this verse: In the third Pasuram, the Azhwar desires to hold the spit bowl of Lord Srinivasa. The message here is that when the Lord cleans his mouth with the water from the bowl while brushing his teeth, his benign glance will inevitably fall on the person who holds the bowl. This is a sure shot method to obtain the grace of the Lord. In the Daya Shatakam, Swami Desikan states that a mere benevolent glance of Lord Srinivasa is sufficient to absolve an individual of Deva Runa, Rishi Runa and Pitru Runa. The Azhwar points out an excellent method for [[P79]] obtaining this blessing. This Pasuram is also indicative of the fact that Bhaktas throng to the Temple of Srinivasa in large numbers and vie with one another to have a Darshanam of Lord Srinivasa just like Brahma, Indra and Rudra compete with one another to get a Darshanam of Lord Narayana at Thirumala. Hence, the entrance gate to the Temple of Lord Srinivasa is just as difficult to enter as the door to Sri vaikuntam. "Wouldn't it make my task easier if I wait for the Lord at the gate [Vaikunta Dwaram] holding his spit bowl, and be assured of his Darshanam?" This seems to be the thought of the Azhwar.
+</details>
 </details>
 ## ०४ ऒण् पवळवेलै
 
@@ -292,6 +354,43 @@ as he stays in the Thiruvenkaṭam hills:
 
 भगवन्तन सान्निध्यवन्नु पडॆयबेकु. अदक्कॆ याव रूपदल्लिद्दुकॊण्डु सेवॆ नडसुवन्तादरू सरियॆ. सेवॆ माडुव सुयोगवॊन्दु दॊरॆयबेकादद्दे मुख्यवाद गुरि. अदन्नु साधिसिकॊळ्ळलेबेकु. आगले जीवन सार्थक्य\!
 </details>
+
+<details><summary>माधवक्कण्णन् (En)</summary>
+
+[[P79]] I would rather become a Chamapaka tree at Thirumala hills.. To yield flowers for offering at the Lotus Feet of the Lord!
+
+ऒण्पवळ वेलै* उलवु तण् पाऱ्कटलुळ्*  
+कण्तुयिलुम् मायोऩ्* कऴलिणैकळ् काण्पतऱ्कु*  
+पण्पकरुम् वण्टिऩङ्कळ्* पण्पाटुम् वेङ्कटत्तु*  
+चॆण्पकमाय् निऱ्कुम्* तिरुवुटैयेऩ् आवेऩे  
+
+4.4 oNpavaLa vElai ulavu thaNN paaRkadaluL kaNthuyilum maayOn kazhaliNaikaL kaaNpathaRku paNpakarum vaNdinangaL paNpaadum vEngadatthu seNpagamaai niRkum thiruvudaiyEn aavEnE 4.4 The Azhwar then reasons: "Wouldn't it be better for me to be near the lotus feet of the Lord, since his gaze is bound to fall on me as soon as he awakes from his sleep? What can I do to serve the lotus feet of the Lord?" This thought is probably motivated by the Mahabharata incident where Arjuna and Duryodhana proceeded to Dwaraka to seek Lord Krishna's help in the war. Lord Krishna was resting at that time. Duryodhana stood at the head-rest of the Lord's bed, while Arjuna respectfully stood at the Lord's feet and was blessed by the Lord's grace as soon as he awoke. Accordingly, the Azhwar resolves [[P80]] that if he becomes a Champaka tree at Tirumala, which yields flower used for offering at the feet of the Lord, his objective would be realized. This is reflected in the fourth Pasuram.
+
+O Lord! The Most mysterious and wonderful One [maayOn] who has His Yoga nidhrA on the milky ocean where the waves push the corals to the shores! In order to see Your two most beautiful lotus feet, the singing bees hum musical tunes and surround You in the hill of ThiruvEnkatam [as their offering] and in that mountain, I would like to be blessed with the greatest wealth of being a tree of Champaka flowers.
+
+Longing to become trees at thirumala The Azhwar continues in similar vein and reasons:"Perhaps the flowers offered to the Lord's feet may be discarded after they lose their freshness. Then I shall be deprived of the Lord's Anubhavam again. How can I do better?" The Azhwar is also fearful of being distracted by material pursuits. Accordingly, he shuns all aspirations for monarchy, the marks of royalty and its associated pleasures. Instead, the Azhwar desires to be a tree at the hills of Tirumala and perform Kainkaryam for Lord Srinivasa. In taking the form of a tree at Tiruvenkatan, the Azhwar wishes to serve Bhagavatas, by providing them shade [[P81]] from the sun. In return, he would be overjoyed by their out pouring extolling the Lord and his limitless Kalyana Gunams.
+
+This verse referring to bees humming echoes similar one in Venkatesa sthothra.
+
+पद्मेशमित्रशतपत्रगतालिवर्गाः  
+हर्तुं श्रियं कुवलयस्य निजाङ्गलक्ष्म्याः।  
+भेरीनिनादमिव बिभ्रति तीव्रनादम्  
+शेषाद्रिशेखरविभो तव सुप्रभातम्॥ --- श्रीवेङ्कटेश सुप्रभतम् १२  
+
+padmeshamitrashatapatragatAlivargAH
+
+hartuM shriyaM kuvalayasya nijA~NgalakShmyAH ।  
+
+bherIninAdamiva bibhrati tiivranAdam
+
+sheShAdrishekharavibho tava suprabhAtam ॥  
+
+(shrI venkaTesha suprabhatam 12 )
+
+Oh Lord of SeshAdhri peak! Both the bees and the blue lotus share your divine blue hue. The swarms of bees are making a loud sound like the beating of drums to announce to the world that their bluish hue is far superior and beautiful compared to the hue of blue lotuses. This jealous reenkAram is filling the morning air. Won't you arise from your sleep to stop this feud between these two, who are your dear ones?
+
+Even the bees and flowers have accrued good karma in the past for being born or made to appear here in ThiruvEnkatam- this is what Kulasekara is longing for.
+</details>
 </details>
 ## ०५ कम् पमदयानैक्कऴुत्तहत्तिन्
 
@@ -358,6 +457,46 @@ of our beloved lord:
 कुलशेखररु हेळुत्तारॆ- ननगॆ कॊब्बिद आनॆय सवारि बेड. नानारीतिय सुखभोगगळन्नु कॊडुव सम्पत्तु बेड. राजत्ववू अदर दर्पवू बेड. ननगॆ नन्न स्वामियु नॆलसिरुव स्थळदल्लि ऒन्दु कम्बवागि निन्तिरुव भाग्यवुण्टे? अष्टु तपस्सु माडिद्देनॆये?
 
 राजत्व, सम्पत्तु, सुखभोग, आनॆ सवारि मुन्तादुवॆल्ल प्रापञ्चिक सुखगळु., अवुगळन्नु बेडुवुदॆन्दरॆ, अल्पकालद सौख्यक्कागि बायिबिट्टन्तॆये. कुलशेखररिगॆ बेकादद्दु भगवन्तन सान्निध्यद शाश्वतवाद सुख. अदन्नु पडॆयुवुदक्कॆ तक्क हागॆ तपस्सन्नु माडीरबेकल्लवे? भगवन्तन हत्तिरद सेवॆ सिक्कदिद्दरू, भगवन्तन नॆलसिरुव स्थळदल्लि अल्पसेवॆ सल्लिसुव अवकाश दॊरॆयदिद्दरू चिन्तॆयिल्ल. अल्लि ऒन्दु कम्बवागियादरू भगवन्तन मुन्दॆ निन्तिरुव भाग्य तमगॆ दॊरॆयुवुदे? अष्टु “तपस्सन्नु माडिद्देनॆये?” ऎन्दु हेळिकॊळ्ळुत्तारॆ, कुलशेखररु.
+</details>
+
+<details><summary>माधवक्कण्णन् (En)</summary>
+
+[[P82]] I would not like to seek to rule over the kingdom; I would love to be merely the thorn plant in the mountain of ThiruvEnkatam!
+
+कम्प मत याऩै* कऴुत्तकत्तिऩ् मेलिरुन्तु*  
+इऩ्पमरुम् चॆल्वमुम्* इव्वरचुम् याऩ्वेण्टेऩ्*  
+ऎम्पॆरुमाऩ् ईचऩ्* ऎऴिल् वेङ्कटमलै मेल्*  
+तम्पकमाय् निऱ्कुम्* तवमुटैयेऩ् आवेऩे  
+
+4.5 kamba matha yaanai kazhuththakaththin mElirundhu inbamarum selvamum ivvarasum yaanvENdEn emperumaan eesan yezhil vEngadamalai mEl thambagamaai niRkum thavamudaiyEn aavEnE 4.5 vEnkaTa malaimEl thambhakamAi [[P83]] Sitting on the neck of the royal elephant and rule the kingdom- I do not want that birth of being a king. I do not want that material wealth. Instead, I would like to be blessed being a thorn plant in the mountain of ThiruvEnkatam- the hill of my Lord [emperumAn]; SavEshwaran [eesan]. I do not seek to rule over the kingdom, the joys of riding elephants.
+
+The champaka tree may give flowers and provide [seNpagam] chmpaka flowers [for offering to the Lord] to devotees and also shadow to Bhagawaathas to take rest. But Bhaagawathas may take the flowers and place them on their heads and go down the hill. Hence AzhwAr does not want himself to be a waste. So, he wants in this verse for being born a tree of thorns so that none makes use of the same and he can just be in The Mountain and be blessed to reside in divya Desam For ever.
+
+AzhwAr thus moves from one object or being to another with the Bhagawath Bhakti and kaimkarya ruchi like the leaf that is moved by the wind. Here one should reflect on Emperumaan- My lord and Isan, SarvEshwaran, being used by AzhwAr in the verse. He is asmath swami; my swami; not just that akhila jagath swaamin. [As also uttered by Sri ramanuja in Saranagthi Gadya...] Sri Ranganaatha! Mama naathA! In Sriranga Gadya. Thirumangai AzhwAr says:Argali- ennALi?
+
+Is Sriman Narayana Isan? Yes? Sriman Narayana is the Supreme Lord. Undoubtedly and unambiguously. Any one who believes in Vedas would agree with this- says Alavandhar.
+
+Sri Muralidhar adds: In the commentary on the Brahma Soothraas Shankaracharya defines Ishwara as "Ishasya Shira: Narayana:" Significantly all Sanyasis sign off with Narayana Smruthi and all Veda Parayanam ends with the salutation "hari: Om", while AchamanIyam in Sandyavandanam is performed uttering the names of Lord Narayana. These facts are sufficient to establish that Lord Narayana is the Supreme Being-without an equal or a superior. [[P84]] We can also quote from the Mantrarajapada Stotram appearing in the Ahirbudhnya Samhita of the Pancharatra Agama attesting to the supremacy of Lord Narayana. Ahirbudhnya, an Amsham of Shiva was the greatest Bhakta of Lord JwAla Narasimha and performed SharaNagati (unconditional total surrender) to the Lotus feet of Bhagavan Narasimha through the salutation.
+
+नमस्कारात्मकं यस्मै विधायाऽऽत्मनिवेदनम्।  
+त्यक्तदुःखोकिलान् कामान् अîन्तं ते नमाम्यहम्॥ --- मन्त्रराजपद स्तोत्रम् १०  
+namaskArAtmaka.m yasmai vidhAyAtmanivedanam ।  
+tyaktaduHkhokilAn kAmAn ashnanta.m te namAmyaham ॥  
+
+(mantrarAjapadam stotram 10)
+
+Meaning:  
+
+Oh Bhagavan JwAla Narasimha, with folded hands I surrender my Atma to You. Relieved of all sorrows and desires, I salute you. In the next verse of the same Stothram, Ahirbudhnyan declares
+
+दासभूताः स्वतस्सर्वे ह्यात्मानः परमात्मनः।  
+अतोऽऽहमपि ते दासः इति मत्वा नमाम्यहम्॥ -- मंत्रराजपद स्तोत्रम् ११  
+dAsabhUtAH svatassarve hyAtmAnaH paramAtmanaH ।  
+atohamapi te dAsaH iti matvA namAmyaham ॥  
+
+(mantrarAjapada stotram 11)
+
+The every being in this Universe is your slave and you as the master, the Paramathmaa, reside in them as their inner-being. Recognizing that I too am your slave in this manner, I offer salutations to you.
 </details>
 </details>
 ## ०६ मिन्ननैयनुण्णिडैयार् उरुप्पशियुम्
@@ -429,6 +568,30 @@ where bees swarm and sing “tenna, tenna:”
 
 बळुकुव सण्णनडुवुळ्ळवळाद, मन्दगमनॆयाद हावभाव विलासगळिन्द कूडिदवळाद, सुरसुन्दरियन्थ हॆण्णिन आकर्षणॆगॆ गण्डु सामान्यवागि ऒळगागुवुदिल्लवे? आ गण्डु सम्पत्तन्नु हॊन्दिदवनागि, राजपदवियन्नु अनुभविसुववनागि, युवकनागि, इरुववनादरॆ प्रापञ्चिक सुखभोगगळल्लि अवन मनस्सु हॆच्चागि ओडलारदे? कुलशेखररिगॆ ऎल्ल सुखभोगगळन्नु अनुभविसुव उत्तम स्थितियल्लिद्दरू अवरिगॆ अवु यावुदर मेलॆयू आशॆयिल्ल. भगवन्तनु नॆलसिरुव पवित्रवाद स्थळदल्लि अवरिगॆ ऒन्दु रूपबेकु. ऒन्दु स्थळबेकु. अल्लिद्दुकॊण्डु भगवन्तन दर्शनलाभवन्नु पडॆयुवन्तागबेकु. अदक्कागि अवरु ऒन्दु गुड्डवागिद्दरूसरियॆ, ऒन्दु शिखरवागिद्दरू सरियॆ. भगवन्तन सामीप्य दॊरॆयबेकॆन्दरॆ अदक्कॆ तक्क सिद्धतॆगळु बेकु. तपस्सन्नाचरिसि परिशुद्धभावदिन्द भगवन्तनन्नु ऒलिसिकॊळ्ळुवष्टु सिद्धतॆ इरबेकु. कुलशेखररिगॆ इरुव हम्बल इदे.
 </details>
+
+<details><summary>माधवक्कण्णन् (En)</summary>
+
+[[P85]] May I be blessed to be the very peak of the mountain iteself to have His Darshan always... and also the devotees!
+
+मिऩ्ऩऩैय नुण्णिटैयार्* उरुप्पचियुम् मेऩकैयुम्*  
+अऩ्ऩवर्तम् पाटलॊटुम्* आटलवै आतरियेऩ्*  
+तॆऩ्ऩवॆऩ वण्टिऩङ्कळ्* पण्पाटुम् वेङ्कटत्तुळ्*  
+अऩ्ऩऩैय पॊऱ्कुवटाम्* अरुन्तवत्तऩ् आवेऩे  
+
+4.6 minnanaiya nuNNidaiyaar uruppasiyum mEnakaiyum annavarthamm paadalodum aadalavai aadhariyEn thennavena vaNdinangaL paNpaadum vEngadaththuL annanaiya poRkudavaam arunthavatthan aanavanE 4.6 Let me become the peak of this mountain AzhwAr says: The lightning like narrow waist celestial maids Oorvasi, Menaka of Indra lokam even if given a chance to listen to their songs and see their [[P86]] dances,I do not want or desire for the same. I do not crave to see the dance of Urvasi, Menakai and others and hear their music. Instead, I would like to hear the songs or humming of the honey bees of ThiruvEnkatam and enjoy the dance of peacocks of ThiruvEnkatam. In such a ThiruvEnkatam, may I be blessed to be the very peak of Mountain itself Thereby I always have the darsana bhaagyam of His divine effulgence and also the devotees who throng to see Him.
+
+Sri Muralidhar Rangaswamy shares his anubhavam: Last verse, AzhwAr had desired to be a tree of thorns so that none would take or long for the same. He can just be there in Divya Desam and enjoy Him. Azhwar is then concerned by the fact that someone can uproot the tree for fire during cold seasons. In that case, he would again be deprived of the Bhaagyam of performing Bhagavad and Bhaagavata Kainkaryam. Therefore he desires to be something that is harder to move from Tiruvenkatan. Possible distractions surface again. The connection between Indra Lokam and the tree is indicative of the Parijaata tree being uprooted from Indra's kingdom. Accordingly, Kulashekara Perumal argues: What if I am conferred with the pleasures of Indra Lokam? Would this not be simply like a parrot in a golden cage? Are not the pleasures of Indra Lokam just as fleeting? Therefore is it not better to be an inanimate hill peak at Venkatachalam, resonating with the humming music of the bees? This motivates the Azhwar to do penance to be a peak at Venkatachalam. Sri Satakoapn Swamin refers this Venkataachala in his article on Purandara dasa:
+
+वेङ्कटाचलनिलयं वैकुण्ठपुरवासं  
+पङ्कजनेत्रं परमपवित्रं  
+शङ्कचक्रधर चिन्मयरूपं  
+[[P87]] अंबुजोद्भव विनुतं अगणितगुण नामं  
+तुंबुरुनारद गान विलोलं  
+मकरकुण्डलधर मदनगोपालं  
+भक्तपोषक श्रीपुरंदरविटलम् (वेङ्कटाचल निलयम)  
+
+ve~NkaTAcalanilaya.m vaikuNThapuravAsa.m pa~Nkajanetra.m paramapavitra.m sha~Nkacakradhara cinmayarUpa.m a.mbujodbhava vinuta.m agaNitaguNa nAma.m tu.mburunArada gAna vilola.m makarakuNDaladhara madanagopAla.m bhaktapoShaka shrIpura.ndaraviTalam ( ve~NkaTAcala nilayam) Here, Purandara Dasa worships Srinivasa as Sri Vaikuntanatha with His base in Thirumalai. There he sees Him with His lotus eyes, sankha and chakra, chinmayaananda rupan enjoying the divine music of sage Narada and Thumbhuru and the eulogy of His lotus-born son, Brahmaa. His indescribable sacredness and unimaginable Nama Mahimaa are then referred to. Lord of Thirumalai must have given darsanam to him as the most enchanting Madana Gopala wearing MakaraKundalam. Dasar salutes this protector of devotees in the ragam of Sindhu Bhairavi
+</details>
 </details>
 ## ०७ वानाळुम् मामदिपोल्
 
@@ -496,6 +659,24 @@ blooming with flowers that drip honey:
 <details><summary>गरणि-विस्तारः - DP_६८३ - ०७</summary>
 
 मोडद चिह्नॆयू इल्लदन्तॆ शुद्धवागिरुव बानिनल्लि पूर्णचन्द्रनु बॆळगुत्ता इरुवुदन्नु नोडलु ऎष्टु हित\! ऎष्टु हर्ष\! हागॆये दुण्डनॆय श्वेतच्छत्रिय कॆळगॆ मिरुगुव सिंहासनदल्लि कुळितु, राजाधिराजनॆनिसि, सामन्तराजर नडुवॆ ऒड्डोलग नडसुवुदु ऎष्टु हित\! ऎन्थ हिरिमॆ\! कुलशेखररु राजनेनो दिट.अवरिगॆ राजर राजनागुव भाग्यविल्ल. अवरिगॆ आ पदवियू बेड. आ हिरिमॆय दर्पवू बेड. अदक्कॆ बदलागि, अवर हम्बलवॆल्ल भगवन्तन पादाश्रयवन्नु पडॆयबेकॆन्दु. अवरु हेळुवुदु वॆङ्कटाद्रिय मेलॆ भगवन्तनु नित्यवासियागिद्दानॆ. अदे बॆट्टद मेलॆ, भगवन्तन सन्निधियल्लि ऒन्दु सण्ण बॆट्टद नदियागि हरियुत्तिद्दरू अवरिगॆ हितवे\! आग अवर जन्म सार्थकवादद्दे\!
+</details>
+
+<details><summary>माधवक्कण्णन् (En)</summary>
+
+[[P87]] Let me be just the cool flowing stream of waters in the Thirumala Mountain!
+
+वाऩाळुम् मामतिपोल्* वॆण्कुटैक्कीऴ् * मऩ्ऩवर्तम् -  
+कोऩाकि वीऱ्ऱिरुन्तु* कॊण्टाटुम् चॆल्वऱियेऩ्*  
+[[P88]] तेऩार् पूञ्चोलैत्* तिरु वेङ्कटमलै मेल्*  
+काऩाऱाय्प् पायुम्* करुत्तुटैयेऩ् आवेऩे  
+
+4.7 vaanaaLum maamathipOl veNkudaikkeezh mannavarthamm kOnaagi veeRRirunthu koNdaadum selvaRiyEn thEnaar poonjOlaith thiruvenkadamalaimEl kaanaaRaayp paayum karuththudaiyEn aavEnE 4.7 Like the moon that engulfs the land with its shining lustre, the king rules his kingdom with his royal power [of umbrellaveNkoRRak kudai- in Tamil] I do not aspire for such a celebrity birth of being a king ruling the world, sitting in royal throne. All that I want is to be the swift flowing river in the mountain of ThiruvEnkatam wherein the fertile honey dripping gardens is found in abundance in the banks.
+
+AzhwAr in the last verse desired to be the mountain segment thereby he can enjoy divya darshan of the Lord as well as serve Bhaagawathaas. Suddenly he remembers that the devotees may pay their obeisance to the Lord from the ground (without actually climbing the mountain) and the darshan of the mountain itself is great. So, he would not have the Let me become the waterfalls at thirumala - AkAsagangA [[P89]] bhaagyam of having the devotee’s feet on the mountain segment. And hence AzhwAr now asks for the river or water falls that flow from the mountain top downwards. Thereby he is able to have the sparsam of the Bhaagawathas and wash their feet as well.
+
+This kaattaaRu reminds me of the vibhava avathArams of the Lord namely Rama Krishna avathArams which are also referred to as the turbulent flowing waters [kaattaaRu] from mountains or in the forests. These waters do not flow forever. They would dry up after sometime. Similarly these Vibhava avathArams were enjoyed by those who were contemporaries. Today, it is history and we can not enjoy Lord KrishNA as Gopis and AkrUrar did or Rama as Ayodhya did. Thus this rUpam is in the past like last year's river water, which is no longer available to quench our thirst (dried up river bed). Only archA roopams like Srirangan, Thirumalai Srinivasan are available to us forever and we see Rama Krishna avathArams in them and they are not different from Sreenivasan or Rangan.
+
+Sri Muralidhar Ranaswamy shares: In the seventh Pasuram, the Azhwar cries out "Of what use is it to be an emperor walking under a royal umbrella, living in a huge palace flaunting his wealth and hearing the praise of sycophants in the court? Are not all these marks of royalty useless tinsel if they cannot help in serving the Lord? Would it not be beautiful if I can become a hill stream at Venkatachalam which provides water used in performing Tirumanjanam for Lord Srinivasa?
 </details>
 </details>
 ## ०८ पिऱैयेऱुशडैयानुम् पिरमनुमिन्दिरनुम्
@@ -573,6 +754,40 @@ when they performed sacrifices:
 
 “दारियागि बिद्दिरुव मनःस्थितियुळ्ळवनु”- “चलिसदन्तॆ, ऒन्दु कडॆ बिद्दिरुवुदु “दारि”. ऒन्दु स्थळवन्नू मत्तॊन्दु स्थळवन्नू सेरिसुवुदु अदु. इतररॆल्ल ऒन्दॆडॆयिन्द मत्तॊन्दॆडॆगॆ होगलु अनुकूल कल्पिसुवुदु अदु. अवरु हागॆ नडॆदाडुवुदरिन्द, अदु सवॆयुवुदर हॊरतु अदक्कॆ बेरॆ याव प्रयोजवनू इल्ल. हीगॆ निस्स्वार्थवागि सेवॆ सल्लिसुवुदु दारि. हागॆये भगवन्तनिगॆ समीपवर्तिगळागि अवनिगॆ नेरवाद आन्तरङ्गिकवाद सेवॆ सल्लिसुववरु बहुमन्दि भक्तरु. अवरिगॆ अवर सेवॆगॆ याव रीतियल्लू अड्डिआतङ्कगळु बरबारदु. हागॆ अवर सेवॆ सुगमवागि नडयुवन्तॆ नोडिकॊळ्ळुवुदू सह भक्तनादवनु नडसबेकाद सत्कार्यवे. कुलशेखररिगॆ ई बगॆय सेवॆयल्लि बहळ इष्ट. भगवन्तन सेवॆ माडुव भागवतर सेवॆयन्नु माडलु अवकाश सिक्कुवुदू ऒन्दु भाग्यवे. निःस्वार्थवागि भागवतर सेवॆ सल्लिसुवन्थ मनःस्थिति तमगॆ बरबेकॆन्दु कुलशेखरर महदाशॆ.
 </details>
+
+<details><summary>माधवक्कण्णन् (En)</summary>
+
+[[P89]] AzhwAr wants himself to be the entire walk- stretch on the mountain!
+
+पिऱैयेऱु चटैयाऩुम्* पिरमऩुम् इन्तिरऩुम्*  
+मुऱैयाय पॆरुवेळ्विक्* कुऱैमुटिप्पाऩ् मऱैयाऩाऩ्*  
+[[P90]] वॆऱियार्तण् चोलैत्* तिरु वेङ्कटमलै मेल्*  
+नऱॆियाय्क् किटक्कुम्* निलैयुटैयेऩ् आवेऩे  
+
+4.8 piRaiyERu sadaiyaanum piramanum indhiranum muRaiyaaya peruvELvik kuRaimudippaan maRaiyaanaan veRiyaarthaN sOlaith thiruvEnkatamalai mEl neRiyaayk kitakkum nilaiyudaiyEn aavEnE 4.8 Let me become the path & steps AzhwAr in the earlier verse longed to be the river that flows from the mountain forests of ThiruvEnkatam. Then he is reminded of Bhaagawathaas who would just wash their feet, their hands, perform Achamanam and then proceed to leave for further duties. He is worried that he would be deprived of the continuity of their sparsam.. And hence shifts his plea to being the very road or path itself in this verse. He wants himself to be the entire stretch of the road on which these Bhaagawathas will walk their feet will touch the [[P91]] AzhwAr ThirumEni who will be the path Thus arises this wonderful verse from azhwAr.
+
+The crescent moon adorned Rudra, Chathurmukha Brahma, Devendra et al pray to Him the Lord of ThiruvEnkatam udaiyaan (muRaiyaaga- in accordance with the Vedanta saashthrAs- i.e. knowing the Supremacy of the Lord and their eternal servitude to Him- which is declared in Vedas and Upanishads). They perform their penance and get their wishes fulfilled by His grace. He Himself is the essence of Vedas [maRiyaanaan].
+
+Thus in this Diyya Desam of ThiruvEnkatam, [full of charming gardens- and where this Supreme Lord of ThiruvEnkatamudaiyaan stands so gracefully] I would like to be blessed to remain as the very road or path in This mountain. What a wonderful verse impregnated with great meanings: Our Venkatesa Suprabhatam echoes the above:
+
+सचतुर्मुखषण्मुखपञ्चमुखप्रमुखाखिलदैवतमौळिमणे।  
+शरणागतवत्सल सारनिधे परिपालय मां वृषशैलपते॥  
+(श्रीवेङ्कटेश स्तोत्रम् २)  
+sacaturmukhaShaNmukhapa~ncamukhapramukhAkhiladaivatamauLimaNe ।  
+sharaNAgatavatsala sAranidhe paripAlaya maa.m vRRiShashailapate ॥  
+
+(srI ve~NkaTesha stotram 2)
+
+[From Sri Satakopan Swami’s translation- Oh Lord of Vrusha sailam! Saranaagatha vathsalaa! Oh Crown Jewel of all DevAs and Gods like the fourfaced BrahmA, the five-faced Sivan and the six-faced Kumara (Subramanya)! Oh Lord who is immensely attached by the bonds of love to those, who seek your protection! Please protect me-the One who has surrendered to you! Oh Lord of VrushA hills! You overlook the deficiencies of those, who perform SaraNAgathi at Your holy feet and look upon that SaraNAgahti as a vyAjam [excuse] to come to their rescue and bless them fully. Just as poor people at [[P92]] times of grinding poverty access their savings, we come to you at times of great distress to save us. May You, known for such vaibhavam as Saara Nidhi (matchless treasure) and being a SaraNAgatha Vathsalan protect me! In GitA Krishna says: Vedaischa sarvam ahamEva Vedhya: [I am the Vedas]
+
+Maha Bharata states clearly "Na Vishnoh Paramo Deva:"
+
+The terms Isana and Siva have been reconciled under the Etymological meanings. Sage Vyasa says clearly elsewhere,-After a very careful examination of all the sacred texts (ALODYA SARVA SAASTRANI) AND AFTER REPEATED INVESTIGATION into their purport, we come to one obvious conclusion (Vichaarya cha puna: puna:), that the Lord to be mediated upon at all times is Narayana (DHEYEYO NARAYANA: SADHA).
+
+One can pile up more and more from Agamas, Puranas, Ithihasas, Samhitas and Upanishads about the supremacy of Sriman Narayana. After Vyasa Deva’s statement quoted above, there is no need for more proofs.
+
+Sri Muralidhar Rangaswami writes: Kulashekara Perumal then refers to the elevated status of Brahma, Indra and Rudra and points out that they have been granted their status as fruits of their Yagas and penance for Lord Srinivasa. However, even these are transient in nature. That which is permanent and lasting is service to the Lord and his Bhagavatas. Therefore, wouldn't it be marvelous to be a path or road traversed by Bhagavatas who come to have a Darshanam of Bhagavan. Thus yearns the Azhwar in this eighth Paasuram
+</details>
 </details>
 ## ०९ शॆडियायवल् विनैहळ्
 
@@ -649,6 +864,36 @@ and I will see your coral mouth:
 
 कुलशेखरर कोरिकॆयल्लि नम्रतॆय मितियॆष्टु ऎम्बुदु कण्डुबरुत्तदॆ. भगवन्तवन्नु ऒलिसिकॊळ्ळुवुदक्कॆ एनेनु माडबेकु ऎम्बुदन्नु अदु तिळिसुत्तदॆ.
 </details>
+
+<details><summary>माधवक्कण्णन् (En)</summary>
+
+[[P92]] Let me simply be the step in your sannidhi entrance... (so that I can enjoy your [[P93]] red coral mouth azhagu forever)
+
+This is a most wonderful verse.
+
+चॆटियाय वल्विऩैकळ्* तीर्क्कुम् तिरुमाले*  
+नटॆियाऩे वेङ्कटवा* निऩ्कोयिलिऩ् वाचल्*  
+अटियारुम् वाऩवरुम्* अरम्पैयरुम् किटन्तियङ्कुम्*  
+पटियाय् किटन्तु उऩ् पवळ वाय् काण्पेऩे! (2)  
+
+4.9 sediyaaya valvinaikaL theerkkum thirumaalE netiyaanE vEngatavaa ninkOyilin vaasal adiyaarum vaanavarum arambaiyarum kidanthiyangum padiyaayk kidanth un pavaLa vaay kaaNpEnE 4.9 The grave sins that have been committed over aeons (through many births), the paapams will all be crushed if one visits ThiruvEnkatam. vEm plus katamthat which burns sins.. Oh Lord of ThiruvEnkatam Sriya: Pathi Srinivasaa! The One who dissolves all sins! Oh the one who never ever forgets your assuaging assurance to Your Saranaagathars! [NediyaanE] Oh ThiruvEnkatavaa! At the entrance of your temple, let me lie down as the step at your entrance there for all your devotees to step their feet on me and enter into your sanctum sanctorum and let me enjoy Your bewitching smile from those most beautiful coral lips.
+
+A wonderful verse!
+
+AzhwAr asked for the path in the last verse. Now he desires to be the very entrance step itself so that everyone would certainly cross or step on him and thereby he gets Bhaagawatha sparsam. Also he does not wish to simply lie down as the non living thing.Instead, he wants to lie down as the step as well as enjoy His sweet smile from the red coral lips.Padiyaay kidanthu un pavaL vaay kaaNpEn..
+
+[[P94]] Adiyarum - The paramaikaanthins- who do not pray for anything else and to anyone else except Sriman Narayanan and seek and enjoy for His divine darshan.They do no ask for any materials or aishwaryam. Vaanavarum- Devaasthey go to Sriman Narayanan with a request for aishwaryam or position to be retained. Arambaiyarum- Rambha, Orrvasi, Thilotthamai- et al-dance and seek material benefits from DevEndran. Thus they pray to other jeevans also. All three categories of people come here at ThiruvEnkatam and enter into your temple. Thus AzhwAr seeks to be the step in the temple entrance. That’s the reason in all Srivaishnava temples; the entrance step is called Kulasekaran Padi?
+
+NediyaanE - Commentators enjoy this word as the One who never ever forgets little good that we do He always remembers. [Unlike us] If has taken a vow to protect, even thaayaar [she will not stop] complains about the prapannans (one who has surrendered) the Lord would say, my adiyaar would never ever do commit mistakes. Even if they do, that must be for some good intent. En adiyaar adhu seyyaar; seydhaalum nanRE seyvaar.
+
+It refers to Lord Ranganayaki telling Lord Rangan. You are protecting Vibhesshana from here looking towards south. It was he who never ever wanted me to stay in his country. He asked Ravana to throw me out. The first one to ask Lakshmi to get out Lord says: Devi! Why did he say that? Out of his devotion for us.. He wanted you to join me and that is the reason.Not that he does not want you to stay; but that he wants us to be united. PiraaTTi is now happy that the Lord has not forgotten His devotees. Sri Velukkudi krishnan swami says in his discourse, PiraaTTi is like the mason who comes after ten days of curing of cement and shakes the pillar if it is strong or still shaky or moves. PiraaTTi does that kind of testing.Hence the Lord is Nediyaan. The One who never ever forgets His assuaging assurance maa sucha: Do not lament. Sri Muralidhar Rangaswami shares his enjoyment: The ninth Pasuram brilliantly establishes the concept of Saranagathi to the lotus feet of Lord Srinivasa. [[P95]] The Azhwar concludes that the only thing of permanence is attainment of Lord Narayana's (Tiruvenkatan) lotus feet. This can be related to the Narayana Sooktam salutation: Patim VishvasyAtmeshvaragam Shashvatagam Shivamachyutam and the Sriranganatha Gadyam salutation "Sthairya" (meaning fixed or permanent one) the eternal bliss of attaining the feet of Lord Narayana is described in the Narayana Upanishad salutation "Narayana SayujyamavApnoti, Narayana SayujyamavApnoti", in the Taittriya Upanishad salutation "Sa YekO BrahmaNAnanda:" and in the Vishnu Sooktam salutation "TadvisNoh Paramam Padam Sadhaa Pashyanti Soorayaha"
+
+Since this is the "bull's eye" Kulashekara Azhwar shuns everything else that comes in the way of his goal (material wealth, royalty and its associated paraphernalia and pleasures, Indra Lokam, the status of Brahma, Indra, Rudra). The import of the message of the Ashtakshara Mantram is beautifully reflected in Pasurams 8-10.
+
+The ninth Pasuram refers to the benefit of performing SharaNagati to Lord Narayana and finally, Pasurams 8-10 reflect the Azhwar's enthusiasm to enjoy Bhagavad and Bhaagavata Kainkaryam. Thus, the Azhwar succinctly presents Tattva (Lord Narayana is the Supreme Being), Hita (Surrender to His Lotus feet) and Purushartha (Constantly be engaged in Bhagavad and Bhagavata Kainkaryam) for a Sri Vaishnava. One can associate the Narayana Upanishad salutations "Nama Iti DvaE AksharE" and "NarayaNAyeti PanchAksharaNi", with Pasurams 8-10. Another important feature of the ninth Pasuram is the description of Prapatti as Papa Nivrutti, i.e. the act of surrendering to Lord Narayana immediately rids one of their sins (Bharanyasam)
+
+[[P96]] sempavaLa vAyAn
+</details>
 </details>
 ## १० उम्बरुलहाण्डु ऒरुकुडैक्कीऴुरुप्पशितन्
 
@@ -724,6 +969,46 @@ of Thiruvenkaṭam of my lord: :
 कुलशेखररिगॆ अदु यावुदू बेड. अवरिगॆ बेकादद्दॆल्ल वॆङ्कटाचलपति नॆलॆगॊण्डिरुव चिन्नद बॆट्टद मेलॆ यावुदो ऒन्दु वस्तुवागि बिद्दिरुवुदु. अदक्किन्तलू उत्तमवाद भाग्य अवरिगॆ बेरॊन्दिल्ल.
 
 स्वर्गादिसुखगळॆल्लवू माडिद पुण्यविशेषदिन्द ऒदगि बरुत्तदॆ. आदरॆ, पुण्यवॆल्ल करगि होगुव तनकले अवुगळ लाभ. ऎन्दमेलॆ, भूलोकद सुखभोगक्किन्तलू स्वर्गसुख हॆच्चु ऎनिसिदरू, अदेनु शाश्वतवादद्दे? आद्दरिन्द कुलशेखररिगॆ इन्थ “क्षणिक” सुखगळु, बन्धनतरुव सौख्यगळु बेड. भगवन्तनु नॆलॆगॊण्डिरुव पवित्रवाद स्थळदल्लि यावुदो ऒन्दु वस्तुवादरू साकु. भगवन्तन सान्निध्यद सुख अदरिन्द दॊरॆयुवुदु. भक्तर पादधूळि लभिसुवुदु. अदु शाश्वतवाद जीवनवागुवुदु. जनन मरणदिन्द अवरन्नु दूरमाडुवुदु.
+</details>
+
+<details><summary>माधवक्कण्णन् (En)</summary>
+
+[[P97]] Let me become anything on the Golden hills of ThiruvEnkatam! (EmperumAn ponmalaimEl yEdhEnum aavEnE)
+
+उम्पर् उलकाण्टु* ऒरुकुटैक्कीऴ् उरुप्पचितऩ्*  
+अम्पॊऱ् कलैयल्कुल्* पॆऱ्ऱालुम् आतरियेऩ्*  
+चॆम्पवळ वायाऩ्* तिरुवेङ् कटमॆऩ्ऩुम्*  
+ऎम्पॆरुमाऩ् पॊऩ्मलैमेल्* एतेऩुम् आवेऩे  
+
+4.10 umbar ulakaaNDu orukudaikkeezh uruppasithan ampoR kalaiyalkul peRRaalum aadhariyEn sempavaLa vaayaan thiruvEnkatamennum emperumaan ponmalaimEl yEthEnum aavEnE 4.10 Even if given the company of the gold-bejeweled Urvasi, I shall not desire her. I shall seek instead to be simply ANYTHING on the sacred hills of ThiruvEnkatam (to be near my Lord always) where the most beautiful red coral mouthed [sem pavaLa vaayaan] Lord of ThiruvEnkatam resides. emperumaan ponmalaimEl EdhEnum aavEnE --May I be born as *anything* on the golden hill of my Lord of ThiruVenkatam! What a brilliant line! AzhwAr wishes to be just merely ANYTHING in the mountain of ThiruvEnkatam! AzhwAr had sought to be from Stork bird to fish, champaka flower tree, thorn, the river, the path the step in the temple.. etc.. in the mountain of ThiruvEnkatam.
+
+Now AzhwAr wonders as to why he has been troubling mind asking for various beings and non-beings. He wants the Lord to grant him anything that He wishes. Let me be born anything that you choose to let me be! yEdhEnum aavEnE?
+
+[[P98]] This was commented by Sri Paraasara Bhattar: Anything - yEdhEnum- means: Grant me ANYTHING that none should know as to what or who I will be. So that I can perform my kaimkaryam without any one’s notice [An indeed a wonderful verse] AzhwAr is an epitome of Bhagawath and Bhaagawatha sEshathvam! A personification of NammAzhwAr’s verse ozhivil kallamellaam udanaay manni (TVM 3.3) which we will enjoy later in this series.
+
+Let us reflect on this divine sthothra which kind of echoes AzhwAr’s sentiment:
+
+श्रीश श्रिया घटिकया त्वदुपायभावे  
+प्राप्ये त्वयि स्वयमुपेयतया स्फुरन्त्या।  
+नित्याश्रिताय निरवद्यगुणाय तुभ्यं  
+स्यां किङ्करो वृषगिरीश न जातु मह्यम्॥  
+(श्रीवेङ्कटेश प्रपत्ति १६)  
+
+shrIsha shriyA ghaTikayA tvadupAyabhAve
+
+prApye tvayi svayamupeyatayA sphurantyA ।  
+
+nityAshritAya niravadyaguNAya tubhya.m
+
+syA.m ki~Nkaro vRRiShagirIsha na jaatu mahyam ॥  
+
+(ShrI ve~NkaTesha prapatti 16 )
+
+Oh Lord of ThiruvEnkatam hills! Oh Consort of MahALakshmi! You are indeed the integrated essence of all auspicious qualities. Your consort makes us worthy of the object of your mercy. When we obtain Your blessings through Her intercession, She also presents Herself with You as the inseparable, divine couple; at that time, both of You become the object of our adorations. We will serve both of you with pure hearts. We shall never be detached from you even for a moment in thought or deed. We will never consider ourselves as svatantra [[P99]] purushAs. We are indeed blessed to receive the benefits of SaraNAgathi performed according to the way taught by our AchAryAs to secure Your blessings.
+
+MangalAsAsanam is a tradition by which a grateful devotee hails the Lord and wishes Him all MangaLams or auspiciousness. PeriyAzhwAr's ThiruppallaANDu (wishing long life to the Lord) belongs to this category.
+
+[[P100]] 5th Decad - ऐन्ताम् पत्तु
 </details>
 </details>
 ## ११ मन्निय तण्
