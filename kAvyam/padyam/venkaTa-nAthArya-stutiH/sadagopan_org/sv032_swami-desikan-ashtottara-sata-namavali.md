@@ -21,12 +21,12 @@ Thaniyan:
 
 srivAsaranga parakAla muni trayAptha lakshmAthma rakshana yatitva yugAgamAntham Acharya bhaktiparipUthamanarGhasheelam Gopaladesika munim gurumAshrayAma: (HH Picture Courtesy: Sri Muralidhar Rangaswamy)
 
-[[P6]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P6]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 1
 
-॥ौीः॥  
-ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामाविळः  
+॥श्रीः॥  
+श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामाविळः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH
 
@@ -53,7 +53,7 @@ For the one who has viSesha bhakti for his Acarayan just as he has for the Lord 
 
 AcAryaddhaiva vidyA vidhitA sAdhishTham prApat Only the vidyai received from a sadAcAryan will stay permanently.
 
-[[P7]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P7]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 2 4. taittirIya Upanishad (1.11):
 
@@ -79,7 +79,7 @@ nirmANams/construction (शरणागति-धर्म-ूवर्तक �
 
 SaraNagati-dharma-pravartaka AcAryANAm viSesheNa pUjyavAt, teshvapi prabandhamukhena upakartruNAm prAdhAnyam). SvAmi Desikan is that celebrated AcAryan, who has blessed us with many treatises expounding the doctrines of SaraNAgati for all adhikAris and made it possible for his successors to sustain and nourish the most powerful and easy-to-
 
-[[P8]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P8]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 3 practice SaraNAgati/Prapatti anushThAnam to the divya dampatis to gain cathurvida PurushArthams. Thus an ashTottara Sata nAmAvaLi for SvAmi Desikan is most appropriate to express our gratefulness as a first step.
 
@@ -102,7 +102,7 @@ Here, we start with our immediate AcAryan and then on to his AcAryan and finally
 
 In the avarohaNa kramam (descending order), we start from SrIman NaarAyaNan and follow the Guruparamparai through MahA LakshmI, Vishvaksenar, SvAmi NammAzhvAr (SaThAri sUri), the Lord's divine pAdukais and all the way down to our current AcAryan. Here, there is room for extending the Guru Paramparai beyond one's immediate AcAryan. The Slokam for avarohaNa kramam is:
 
-[[P9]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P9]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 4
 
@@ -126,7 +126,7 @@ entai tantai tantai tam mUttapan - Ezh paTikkAl toDanki vantu vazhi vazhi ATceyk
 लक्ष्मीनाथसमारम्भां नाथयामुनमध्यमाम्।  
 अस्मदाचार्यपर्यन्तां वन्दे गुरुपरंपराम्॥  
 lakshmI nAtha samArambhAm nAthayAmuna madhyamAm ।  
-[[P10]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P10]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 5
 
@@ -149,7 +149,7 @@ Meanwhile, the dear Sishyar of SvAmi NammAzhvAr declared in avarohaNa kramam tha
 
 tEvu maRRu aRiyEn kurukUr nambi pAvin innicai pADit tirivanE aDiyEn does not know of any deivam other than my AcAryan, SaThakopa sUri and aDiyEn will travel around singing his sweet songs. About Sesha-Seshitvam relationship to his AcAryan, Madhura Kavi
 
-[[P11]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P11]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 6 says:
 
@@ -181,7 +181,7 @@ dealing with his MangaLASAsanam visits to the divya desams
 3. मित्यत्वाऩुमान कण्टऩम् (mityatvAnumAna khanDanam)  
 4. प्रामाण्य वात कण्टऩम् (prAmANya vAda khaNDanam)  
 5. रकु नन्तऩ विलाचम् (raghunandana vilasam)  
-[[P12]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P12]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 7
 
@@ -219,7 +219,7 @@ Sri RanganAthAccAryar SvAmi has overseen the content in his role as the Parisoda
 
 My thanks are also due to SrImAn Srirangam Narayanan Srinivasan for an excellent editing and formatting kaimkaryam and Kumari Swetha
 
-[[P13]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P13]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 8 Sundaram for incorporating the images of the divya MangaLa Vigraham of SvAmi Desikan as a treat for our eyes.
 
@@ -229,11 +229,11 @@ May SvAmi Desikan's ParipUrNa anugraham be with all the readers of this uttama a
 
 SvAmi Desikan TiruvaDigaLE SaraNam dAsan, Oppiliappan Koil VaradAcAri SaThakopan
 
-[[P14]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P14]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 9
 
-॥ौीः॥
+॥श्रीः॥
 
 ## Introduction
 
@@ -249,7 +249,7 @@ This prAcIna ashTottara Sata nAmAvaLi has many unusual auspicious attributes : 1
 
 5) Again, as per the author svAmi, number of the nAmAs not only bring out the kalyANa guNams of svAmi DeSikan but also explain the DeSika darSana sampradAyic matters.
 
-[[P15]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P15]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 10 6) The phala Sruti Slokam points out that the reciter of these 108 nAmAs daily would be freed of their sins and will enjoy the pleasures in this and the other world. They will gain the anugraham of both EmperumAn (tirumAl) and His PirATTi (tirumakaL) because of the links of svAmi DeSikan to Them, the divya dampatis; svAmi was abundantly blessed with the grace of the divya dampatis. AcArya nAma sankIrtana mahimA is elaborated in the phala Sruti Slokams. The creator of this sacred nAmAvaLi states that the recital of even one of the 108 nAmAs through upadeSa mukham from his own AcAryan would grant all iha-para sukhams. He asks rhetorically, why then recite even 108 nAmAs?
 
@@ -271,7 +271,7 @@ We will now cover the meanings of the 108 nAmAvaLis and will cover with pramANam
 
 The 108 nAmAvaLis have been divided in to two parts: pUrva pancAsat (1-50) and uttara pancAsat (51-101).
 
-[[P16]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P16]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 11 The rest (102-108) celebrate the divya mangaLa vigraham of svAmi DeSikan and its mahimai. The author of this sacred ashTottara Sata nAmAvaLi has given the name of "AcAryaguNAdarSam" for his commentary in grantha lipi. SrI Kurucchi GopAla tatAcAryar svAmi translated the commentary in grantham (AcArya guNAdarSam) to Tamizh. aDiyEn will translate now the commentaries in to English so that many can access these sacred nAmAvaLis, receive them by the anugraham of their own AcAryAs and be redeemed.
 
@@ -293,18 +293,18 @@ Meaning:
 
 aDiyEn prostrates before the KumArar of tAta DeSikan, SrI VenkatAcAryar, who described the mahimai of the tirunAmams of SrI nigamAnta mahA DeSikan.
 
-[[P17]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P17]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 12 Guru vandana Slokams of SrI Kurucchi GopAla tAtAcAryar: The taniyan for the author of this 108 nAmAvaLis is in the form of an invocation to SrI KumAra tAtAcAryar, the father of the author; it goes up in the ascending order of AcArya paramparai.
 
 This Guru paramparA bhajanam section by SrI GopAlA tAtAcAryar, the Tamizh translator/commentator has two Slokams:
 
-ौीमुनिऽय-सिद्धान्त-स्थापनाचार्य-तल्लजम्।  
-ौीनिवासमुनीशानाम् अस्मत् देशिकमाौये॥  
+श्रीमुनिऽय-सिद्धान्त-स्थापनाचार्य-तल्लजम्।  
+श्रीनिवासमुनीशानाम् अस्मत् देशिकमाौये॥  
 SrI munitraya-siddhAnta-sthApanAcArya–tallajam ।  
 SrInivAsamunISAnAm asmat deSikam ASraye ॥ 1 ॥  
-दासोऽहं देशिकेन्द्रस्य ौीनिवास महामुनेः।  
-गोपालतातयायार्ख्य ौीकुरुच्यामहारिकः॥ २॥  
+दासोऽहं देशिकेन्द्रस्य श्रीनिवास महामुनेः।  
+गोपालतातयायार्ख्य श्रीकुरुच्यामहारिकः॥ २॥  
 dAso'ham deSikendrasya SrInivAsa-mahAmuneH ।  
 gopAlatAta2yArkhya SrIkurucyAgrahArikaH ॥ 2 ॥  
 Meaning:  
@@ -314,7 +314,7 @@ aDiyEn bows before the AcArya SreshThar who established the Munitraya sampradAya
 The GuruparamparA vandanam by SrI VenkatAcAryAr: Through four Slokams, the author offers his praNAmams to his AcAryan (father), svAmi DeSikan, Sri BhAshyakArar, Periya Nambi and upwards all the way to EmperumAn.
 
 सुदर्शन-कृपालब्ध-वेदतत्वार्थ-सागरम्।  
-[[P18]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P18]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 13
 
@@ -329,7 +329,7 @@ Meaning:
 
 aDiyEn prostrates before my Father cum AcAryan, who received the anugraham of sudarSanar through his upAsana and thereby gained insights in to the true meaning of the four vedams. He conducted one hundred yAgams and received the title of “Sata kratu” as a result of that magnificent performance.
 
-ौीमद्यतीश्वर-वचस्सुधास्वादन-तत्परम्।  
+श्रीमद्यतीश्वर-वचस्सुधास्वादन-तत्परम्।  
 स्वतन्त्रं सर्वतन्त्रेषु भौमं सुमनसं भजे॥  
 SrImadyatISvara-vacassudhAsvAdana-tatparam ।  
 svatantram-sarvatantreshu bhaumam sumanasam bhaje ॥ 2 ॥  
@@ -338,8 +338,8 @@ Meaning:
 aDiyEn falls at the sacred feet of svAmi DeSikan, who is a veritable bhUdevar, who delighted in the drinking of the nectar of SrI BhAshyam of AcArya RaamAnuja and was honored by SrI RanganAyaki as “sarvatantra svatantrar”.
 
 नाथ-यामुन-पूर्णार्य-दयापाऽं दयानिधिम्।  
-रामानुजमुनिं वन्दे ौीभाष्यमृत-वर्षिणम्॥  
-[[P19]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+रामानुजमुनिं वन्दे श्रीभाष्यमृत-वर्षिणम्॥  
+[[P19]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 14
 
@@ -365,7 +365,7 @@ Satakratu caturvedi venkTArya budhottamaH ।
 nigamAntagurornAma-mahima-pratipAdakam ॥  
 मन्थं विरच्य तस्यापि व्याख्यानमतनोत् स्वयम्।  
 तमाचार्यगुणादर्शं िाविड्या विोृणोमिऽहम्॥  
-[[P20]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P20]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 15
 
@@ -377,24 +377,24 @@ The great scholar, SrI VenkatAryar performed 100 yAgams and was a scholar in the
 
 SrI VenkatArya himself has indicated his great desire to create the ashTottara Satam for svAmi Desikan and write his own commentary for it elsewhere. He identifies the nAmAs for svAmi DeSikan and the mahimai of his KalyANa guNams as being beyond the ken of great scholars and the devAs.
 
-[[P21]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P21]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 16
 
-[[P22]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P22]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 17 ashTottara Sata nAmAvaLiH - Meanings and Comments
 
-[[P23]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P23]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 18 SvAmi DeSikan with svarNa daSAvatAra hAram – SrI TUppul
 
-[[P24]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P24]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 19
 
-॥ौीः॥  
-ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+॥श्रीः॥  
+श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH Please add PraNavam before each salutations.
 
@@ -402,7 +402,7 @@ SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH Please add PraNavam before ea
 
 ghaNTAvatArAya namaH Salutations to svAmi DeSikan, who is the avatAram of the sannidhi bell of the Lord of the Seven Hills, tiruvenkaTamuDaiyAn.
 
-[[P25]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P25]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 20 Comments: This is the first nAmA of the pUrva pancAsat. Lord SrinivAsan of tiruvenkaTam hills is the dIkshitar of the yaj~nam, which protects the entire Universe and its beings (nikhila–jagatrakshA dIkshitaH). His sannidhi bell (ghanTA) serves as the principal accessory for His ArAdhanam (pUjopakaraNa bhutai). With its dhvani, the Lord’s ghanTA chases away all inauspiciousness (sarvAnishTha nivartanaH). It confers all mangaLams (sakala kalyANa pradam). The ghanTA is of the form of all devatAs (sakala devatA svarUpam). The ghanTA also manifests as the tongue of the devi of speech (vAk-devatA sthAna bhUta jihvA kAyAH). The ghanTA is very dear to the Lord for the many kaimkaryams it does (bhagavat atyanta abhimatAyAH ghanTAyAH). svAmi DeSikan is the incarnation of that ghanTA of the Lord of Seven Hills.
 
@@ -414,7 +414,7 @@ Meaning:
 
 The ghanTA of the Lord creates fear among the assembly of the enemies of the celestials (devAs); it is used by Brahma devan during His Bhagavad ArAdhanam. That ghanTA has been linked to its avatAram on earth as Kavi tArkika simham, NigamAnta mahA DeSikan by the learned ones based on the enormous clues available to them.
 
-[[P26]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P26]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 21 DiNDima Kavi, a junior contemporary of svAmi DeSikan who lost his challenge to latter recorded the vaibhavam of svAmi DeSikan as the ghanTAvatAran this way: vede sanjAtakhede munijana vacane prAptanityAvamAne
 
@@ -433,15 +433,15 @@ These then are the commentaries for the first of the 108 nAmams of the pUrva pan
 
 anantArya–tanayAya namaH Salutations to the son of SrI AnantasUri.
 
-[[P27]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P27]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 22 Lord Srinivasa on Sesha Vahanam - Tirumala Comments: Literal meaning of this nAmA is that svAmi DeSikan is the son of SrI AnantasUri! 'anantArya' also means venerable Adi Seshan, who carries on his head Lord VenkateSa in the form of the sacred “giri” (tirumalai AzhvAr). Knowing that his Lord was going to incarnate as a descendant of one of the 74 simhAsanAdipatis (AcArya PurushAs appointed by SrI BhAshyakArar), the mountain of VenkaTam (anantan) took the rUpam of AnantasUri and got ready to receive his Lord, the embodiment of dayA at tUppul. Later, svAmi DeSikan will salute this Giri in the first Slokam of dayA Satakam:
 
-[[P28]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P28]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 23
 
-पद्ये तं गिरिं ूायः ौीनिवासानुकम्पया।  
+पद्ये तं गिरिं ूायः श्रीनिवासानुकम्पया।  
 इक्षुसारॐवन्त्येव यन्मूर्त्या शर्करायितम् ॥  
 prapadye tam girim prAyaH SrInivAsAnukampayA ।  
 ikshusArasravantyeva yanmUrtyA SarkarAyitam ॥  
@@ -459,7 +459,7 @@ tirumAlirumcOlaimalai enREn enna, tirumAl vantu en nencu niRaiyap pukuntAn svAmi
 
 One of the 74 AcArya PurushAs (74 simhAsanAdipatis) was SrI Ananta SomayAji. His son was SrI PuNDarIkAksha YajvA. The son of latter was SrI AnantasUri, the father of svAmi DeSikan. The Giri made up of seven hills (anantAcalam) rushed to tUppul in anticipation of the Lord’s avatAram as VenkaTanathan on a PuraTTAsi SravaNam day and incarnated as SrI AnantasUri linked to the illustrious AcArya vamSam ("bhagavatavatAram j~nAtvA, anantArya rUpeNa avatIrNaH iti hi prasiddhi").
 
-[[P29]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P29]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 24
 
@@ -475,7 +475,7 @@ them in to ash. That is the meaning behind the name “venkaTan” according to 
 
 Additional references to the Lord of TiruvenkaDam incarnating as tUppul Kula MaNi are from the PramANams: “venkaTeSAvatAro'yam" in the fourth Slokam of DeSika MangaLam and “SrImAn venkaTanAthaH asau sAkshAt vedAnta deSika"
 
-4. ौीमल्लक्ष्मण-योग्यंशाय नमः  
+4. श्रीमल्लक्ष्मण-योग्यंशाय नमः  
 
 SrimallakshmaNa-yogyAmSaya namaH Our PraNAmams to the amSa bhUtar (part of) of SrI BhAshyakArar (SrI LakshmaNa Yogi)!
 
@@ -485,7 +485,7 @@ The name “lakshmaNa” arises from the two words: “lakshma" and "anayati” 
 
 According to PaaNini sUtram (8.4.3), if the letter “ष sha” appears  
 before the alphabet “न na”, then the “na” should be transformed to “ण  
-[[P30]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P30]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 25 Na”. Such is the reason for the lakshmaNa Sabdam arising from the combination of the two words: "lakshma" and "anaya". "lakshma" means “cinnam” or mark. "anayati/prANAyati" refers to one having the existence (jIvanam). The cinnam of Sankhu and cakram is the “lakshma”. AcArya blesses the SishyAs with Sanku-cakra mudrA and protects them. cinnam also means j~nAna mudrai of AcArya RaamAnuja (SrI LakshmaNa Yogi). svAmi DeSikan connects to that j~nAna mudrai of AcArya RaamAnuja and thereby justifies SrI VedAnta DeSikan as AcArya RaamAnujA’s amSam. The 25th Slokam of SrI YatirAja saptati salutes that j~nAna mudrai of AcArya RaamAnuja that helps us of limited intellect to comprehend the esoteric and sArArthams of the Upanishads. The Slokam describes that the j~nAna mudrai fetches those deep meanings and brings them up for our benefit: Swami RamanujA and Swami Desikan
 
@@ -493,7 +493,7 @@ SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 25 Na”. Such is the reason 
 चित्ते निवेशयितुमल्पधियां स्वयं नः।  
 पँयेम लक्ष्मणमुनेः ूतिपन्नहस्तां  
 उन्निपिद्मसुभगामुपदेशमुिाम्॥  
-[[P31]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P31]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 26 udgrhNatImupanishatsu nigUDhamartham
 
@@ -512,7 +512,7 @@ yatIndrAmso'thavetyevam vitarkyAyAstu mangaLam ॥
 
 Swami Ramanujar - Sri Perumbhuthur
 
-[[P32]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P32]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 27
 
@@ -526,11 +526,11 @@ varadAcArya-vIkshitAya namaH PraNAmams to the One, who was seen and blessed by V
 
 Swami Nadadoor Ammal Blessing Child Desikan - Rajagopalaswamy Temple, Kumbakkonam
 
-[[P33]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P33]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 28 Comments: NaDAtUr AmmAL (Varada Guru/Vaatsya VaradAcAryar) is Periya ammAL. His tender kaimkaryams to Lord Varadarajan earned him a title from the Lord of Hastigiri as His caring Mother (ammAL) serving milk at the right temperature. He lived from 1165-1275 CE. He was a SrI BhAshya simhAsanAdipati and had a kAlakshepa ghoshThI of great SrI VaishNavAs. One of the SishyAs of AmmAL was svAmi AppuLLAr, the maternal uncle of svAmi DeSikan. The other Sishya of AmmAL was SrI sudarSanasUri, the author of Sruta PrakASikA, the recordings of the SrI BhAshya kAlakshepams of his AcAryan. The SrI BhAshyam kAlakshepams took place in the Kacchi vAyttAn MaNTapam not too far from the sannidhi of Lord VaradarAjan. svAmi AppuLLAr took the five year old nephew to the temple and when AmmAL saw the divya tejas of the child, he was amazed. He stopped the kAlakshepam and greeted the child. When the venerable AcAryan tried to restart his kAlakshepam from where he had left it, he could not remember where he stopped. The SishyAs were not too helpful either to recall. The five year old child SrI VenkateSan started quoting where the AcAryan had stopped. The AcAryan was overwhelmed with the mnemonic skills of the precocious child and showered on him his profuse benedictions and predicted that the child will become a great SrI VaishNava AcAryan (siddhAnta pravartakar) and commanded svAmi AppuLLAr to teach the child from then on. svAmi NaDAtUr AmmAL would have loved to be the child’s direct AcAryan except that he was 108 years old at that time. The karuNA kaTAksham of AmmAL along with his blessings (ayam darSana-pravartakassyAt) resulted in the child mastering all vidyAs by the age of twenty from his AcAryan, svAmi AppuLLAr and receiving the honor from Lord RanganAtha later as ubhaya VedAntAcAryar. svAmi DeSikan refers to the anugraham of NaDAtUr AmmAL in the second Slokam of his tattvamukta kalApam: yatAnIdvenkaTeSo varadaguru-krpAlambitoddhAma-bhUmA In a passage from an adhikaraNasArAvaLi grantham, one finds a fond referral by svAmi DeSikan about the karuNA kaTAksham of SrI Varada Guru that fell on Him at Hastigiri (SrImadbhyam .... varadAcAryarAmAnujAbhyAm samyak drshTena sarvam saha niSita dhiyA venkaTeSena kluptaH).
 
-[[P34]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P34]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 29
 
@@ -544,7 +544,7 @@ Comments: The power of those kaTAkshams made SrI VenkateSan become a leading sch
 
 Namperumal - Garuda Vahanam
 
-[[P35]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P35]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 30
 
@@ -567,7 +567,7 @@ Oh GaruDa BhagvAan! You have beautiful wings. trivrt sAmam forms your head; gAya
 
 tArkshya-datta-varAya namaH Salutations to the one, who received as a boon from SrI GaruDan, the sakala j~nAnaprada, SrI HayagrIva mantram as upadeSam!
 
-[[P36]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P36]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 31 Comments: GaruDan was very pleased with the multiple count japam of his own mantram and appeared before SrI Venkatesan to initiate him in to the sarva vidyA Adhara SrI HayagrIva mantram.
 
@@ -577,7 +577,7 @@ SuddhAya namaH He did not seek any boons or the fulfillment of any worldly desir
 
 Swami Desikan Seated Below Sacred Feet of Lord Lakshmi Hayagreevar - Sathyagalam
 
-[[P37]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P37]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 32 Salutations to the pariSuddhar (totally pure one) free from the blemish of worshipping any devAtAs other than SrIman NaarAyaNan or PraNAmams to the one, who has the sanctity to worship Lord HayagrIvan!
 
@@ -589,7 +589,7 @@ Lord Hayagreevar with Swami Desikan - Thiruvaheendrapuram Comments: svAmi DeSika
 bhakti j~nAnAdi vrddhim paricaraNaguNAn satsamrddhim ca yuktAm nityam yAcedananyastadapi bhagavatastasya
 
 yadvA Apta vargAt ॥  
-[[P38]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P38]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 33
 
@@ -615,7 +615,7 @@ world). After receiving the SrI HayagrIva mantropadeSam from GaruDan, svAmi DeSi
 
 अकम्पनीयान्यपनीतिभेदै: अलंकृषिरन् हृदयं मदीयम् ।  
 शङ्काकळङ्कापगमोज्ज्वलानि तत्त्वानि सम्यञ्चि तव ूसादात् ॥  
-[[P39]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P39]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 34 akampanIyAnyapanIti bhedaiH
 
@@ -644,7 +644,7 @@ Reciting Veda mantrams with the proper svarams and also knowing their meanings i
 
 One's own Saakhai (branch) of Vedam should be learnt. Vaidika karmAs are the domain of those who has done VedAdhyayanam even
 
-[[P40]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P40]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 35 to a minimum (panca sUktam for instance). All VedAs are to be learnt during KrshNa Paksham. adhyayanam should be done of the six angams (auxilaries): SikshA, VyAkaraNam, chandas, niruktam, jyotisham and kalpam, if one wishes to be known as a pUrNAdhikAri.
 
@@ -672,7 +672,7 @@ In His SrI sUkti of pAncarAtrarakshai, svAmi DeSikan stresses us to learn smrtis
 
 manu-vyAsa-daksha-SANDilya-SaunakAdi smrtiH pancarAtra avirodhena vetti
 
-[[P41]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P41]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 36 On this matter, svAmi DeSikan is an accomplished practitioner of the upadeSam of pUrvAcAryAs like svAmi ALavantAr, who blessed us with the SrI sUkti of Agama prAmANyam that establishes the validity of VaishNava Agamams with Vedic doctrines.
 
@@ -690,7 +690,7 @@ Thooppul utsavam - Swami Desikan as Lord Rama
 
 itihAsa-purANaj~nAya namaH
 
-[[P42]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P42]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 37 (He was fully conversant with the itihAsams like SrImad RaamAyaNam and the sAtvika PurANam of SrI VishNu PurANam)
 
@@ -716,13 +716,13 @@ sukavaye namaH Salutations to the lofty Kavi, svAmi DeSikan!
 
 Comments: svAmi DeSikan was not only knowledgeable about itihAsam and PurANams but he had extraordinary skills in creating auspicious poetry about divya deSa EmperumAns (dehaLISa stuti, dayA Satakam, VaradarAja pancAsat, Bhagavad dhyAna sopAanam etc.) and also about sampradAyic topics (SaraNAgati dIpikai, nyAsa trayI, yatirAja
 
-[[P43]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P43]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 38 saptati). He has created a sahasram on the vaibhavam of SrI RanganAtha pAdukais in two hours and sixteen minutes in one night; another is “hamsa sandeSam”, a sandeSa kAvyam dealing with the comforting message sent to SitA devi by her sorrow-stricken Lord through a rAja hamsam. His SrI sUktis of SrI GaruDa pancAsat, Various Tamizh Prabandhams show exceptional skills as a lofty and auspicious poet (sukavi). His acyuta Satakam is a master piece in PrAkrtam eulogizing Lord DevanAtha of Tiru ayindhai. He was like Madhura Kavi, who was another sukavi because of the auspicious subject he chose for his Prabandham with the theme: AcArya Bhakti is superior even over deiva bhakti.
 
 Swami Desikan On Koormasanam - Sathyagalam
 
-[[P44]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P44]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 39 svAmi DeSikan himself has defined the marks of great poetic works with the appropriate alankArams to last until the end of the kalpam (kAvyam kalpAntarastAyi jAyate sadalankrti).
 
@@ -736,7 +736,7 @@ tarka-tatvavide namaH PraNAmams to svAmi DeSikan, who understood the sophisticat
 
 Comments: Manu smrti (12.106) states that one who understands the meanings of smrtis without differing from tarkam is classifiable as one who knows what is dharmam; the other one is an ignorant one. One has to understand the true meanings of Veda Saastrams with good tarkam. One can win many things with tarka pANDityam (mastery). svAmi
 
-[[P45]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P45]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 40 DeSikan has been honored by the Lord with the title of “Kavi tArkika simham”.
 
@@ -756,7 +756,7 @@ tadviparyayaH (determination of what is achievable/sAdhyam Thoopul MangaLASAasan
 
 bhAshyakArAya namaH
 
-[[P46]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P46]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 41 Salutations to svAmi DeSikan, who wrote the bhAshyam named seSvara mImAmsA for the pUrva mImAmsA sUtrams of Sage Jaimini, the SishyA of Veda VyAsa!
 
@@ -770,7 +770,7 @@ This SrI sUkti chased away the worries of PaNDitAs that the meanings of Veda bhA
 
 Comments: Those who accept Vedams but not ISvaran are like the trunk without a head. They are known as nirISvara mImAmsakAs or kabandha mImAmsakAs. svAmi DeSikan made a grantham known as mImAmsa pAdukA and removed the fear of those, who were afraid to walk in the thorn-filled path carved by kabandha mImAmsA followers. svAmi removed their fears through the grantham of mImAmsa pAdukA and offered them protection (mImAmsA pAdukeyam mitipathagatikrnmrdratI kaNDkaugham).
 
-[[P47]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P47]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 42 Swami Desikan
 
@@ -780,7 +780,7 @@ sudhASine namaH PraNAmams to svAmi DeSikan, who drank the nectar of AcArya RaamA
 
 Comments: With utmost relish, svAmi DeSikan enjoyed the anubhavam of study and interpretation of SrI BhAshyam of AcArya RaamAnuja (atyanta bhogyatayA vigaLita vedyAntaram nirantatram anubhatIti sudhA aSI). In the 28th Slokam of abhIti stavam, svAmi DeSikan states aloud that his youth has gone by tasting the essence of SrI BhAshyam and
 
-[[P48]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P48]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 43 that his hair on the head has now become gray (yatipravara bhAratI rasabhareNa nItam vayaH, praphullapalitam SiraH). He prays to Lord RanganAtha that he be blessed to spend the rest of his days at Srirangam or other places, where every one wishes for the well being of the others (paraspara-hitashiNaH)
 
@@ -804,7 +804,7 @@ The cetanam (sentient)
 
 and acetanam (insentient) at all times and forms remain as the SarIram of the ISvaran. He in turn is the AtmA/indweller for them. ISvaran is their Master. ISvaran becomes the SarIri for the dravyams of the
 
-[[P49]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P49]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 44 sentient and the insentient. The essence of this pratitantram of SarIrAtma sambandham is threefold: (1)
 
@@ -823,7 +823,7 @@ it to the dawn chasing away the darkness of avidyA (यतिसार्वभ�
 
 svAmi DeSikan points out further that this pratitantram destroys quickly the noisy proclamations and shoutings of the Paramata vAdins,
 
-[[P50]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P50]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 45
 
@@ -846,7 +846,7 @@ uDambAy vilai inRi nAm aDiyOm - We identify ourselves (cetanam and acetanam) as 
 
 The essence of PradhAna pratitantram is:
 
-[[P51]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P51]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 46 The sentient and the insentient are the unconditional servants
 
@@ -862,7 +862,7 @@ sankalpa niyatam). ISvaran has the cetanam and the acetanam as His body (SarIram
 
 Swami Desikan with the divya dampatis This 21st deSika ashTottara sata nAmA salutes svAmi DeSikan as the knower of the PradhAna pratitantram doctrine, the central plank of our siddhAntam.
 
-[[P52]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P52]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 47
 
@@ -874,7 +874,7 @@ Comments: This nAmA has to be understood well by us. It is important to determin
 
 Swami Desikan with the divya dampatis
 
-[[P53]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P53]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 48 While SrIman NaarAyaNan is the Paradevatai, BrahmA, Sivan and all the other devatAs are His creation. They have finite life, even if that may be long by human standards. They are subject to karmAs (karma vasyars). They gained their exalted sthAnams (positions) by special penance. They are under the control of His mAyA and are enveloped by it (Prakrti). They are also controlled by the three guNams (sattvam, rajas and tamas and are not triguNAdItars). Their j~nAnam has both shrinkage (sankocam) and expansion (vikasitam) and is not fully blossomed. They serve their Lord, SrIman NaarAyaNan only after being blessed with j~nAnam by Him. By themselves, they are incapable of destroying our sins and grant moksham for us. As such, they are not to be worshipped by those, who desire moksham, which their Master alone can grant. Therefore, they are not fit for dhyAnam for gaining the supreme goal of life (parama purushArtham - moksham). They have taken refuge in the Lord. They are His body and are the Seshans of the sarva Seshi, the Lord SriyaHpati. They are ruled by Him, their indweller and empowerer. He is the means (upAyam) and gati for all. The desire for moksham will arise only after His glances fall on us.
 
@@ -892,7 +892,7 @@ NaarAyaNan without PirATTi is the Paradevatai.
 
 ParamaikAntis reject all the above views and believe without doubt that the divya dampatis (PerumAL and PirATTi together) are the only means and goal for us and therefore SrIman NaarAyaNan is the Paradevatai. The other devatais can not grant moksham; they can give only the j~nAnam leading to moksham. The other devatAs have limited freedom, whereas there is no limit to SrIman NaarAyaNan's svatantram/independence. He grants moksham directly. He can also grant all other phalans, if one wants them only. If there is uncertainty about the nature of the Paradevatai, it will lead to bhakti for other devatais. This will result in Bhagavad nigraham and consequent sins. Other devatAs will not save those people, who have become objects of
 
-[[P54]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P54]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 49 Bhagavad nigrahams as in the case of KaakAsuran or DurvAsar. One offended PirATTi and the other offended BhAgavatan dear to the Lord. One who seeks other deivams not knowing that SrIman NaarAyaNan is their antaryAmi would receive reduced phalans. The one who worships other devatais knowing that the Lord is their antaryAmi and seek alpa phalans, they will get these desired, perishable phalans. If one worships the Lord and seek phalans other than moksham such as wealth, health etc., they can surely gain those phalans. When one seeks refuge at the Lord's feet without asking for anything specific except continued bhakti to Him, all phalans will arrive at the door step of the SaraNAgatan on their own.
 
@@ -921,7 +921,7 @@ na param puNDarIkAkshAt drSyate purushasharbha)
 
 na vAsudevAt paramasti mangaLam, na vAsudevAt paramasti pAvanam na vAsudevAt paramasti daivatam, na vAsudevat praNipatya sIdati
 
-[[P55]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P55]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 50 4. In all the three worlds, there is no one equal to EmperumAn and
 
@@ -954,7 +954,7 @@ nam kaNNan kANNallatu illaiyOr kaNNE 9. Periya tirumozhi - 8.10.3: "Oh, Lord of 
 
 maRRum Or deivam uLatenRu iruppArODu uRRilEn, uRRatum unnaDiyArkkaDimai
 
-[[P56]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P56]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 51 Swami Desikan Nachiyar Kolam in front of Mirror
 
@@ -964,8 +964,8 @@ SrutavidyAya namaH Salutations to the precocious student, who absorbed sakala vi
 
 विंशत्यब्दे-विौुत-नानाविध-विद्या:  
 िऽंशत्वारं ौावित-शारीरक-भाष्य:  
-ौेय: ौीमान् नाथ: वेङ्कटनाथः ौुतिपथ्यं  
-[[P57]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+ौेय: श्रीमान् नाथ: वेङ्कटनाथः ौुतिपथ्यं  
+[[P57]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 52
 
@@ -983,7 +983,7 @@ Comments: He taught BhAshyAdi granthams to his SishyAs at Kaanci, Srirangam, Tir
 
 SrutapAlAya namaH Salutations to svAmi DeSikan, who hid the original manuscript of "Sruta prakASikA" of SrI sudarSana sUri during the dangerous times of the muslim invAsion of Srirangam.
 
-[[P58]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P58]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 53 Swami Desikan Comments: svAmi DeSikan hid Sruta prakASIkA as suggested in the sands of Cauvery and then transported it to the safe site of Satyagalam in KarnAtakA. svAmi KumAra VaradAcAryar referred to this in his stuti of SvAmi Desikan mangaLASAsanam:
 
@@ -995,7 +995,7 @@ SrutaprakASikA bhUmau yenAdau parirakshitA Through this act of hiding (gopanam),
 
 SrutapradAya namaH Salutations to svAmi DeSikan who taught Sruta prakASikA and SrutapradIpikA tirelessly to good SishyAs, who sought his anugraham to learn them.
 
-[[P59]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P59]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 54 Sw Swami Desikan's Thiruvadi - Sathyagalam
 
@@ -1011,7 +1011,7 @@ pANDitya-dAtre namaH PraNAmams to the one, who is celebrated for his extraordina
 
 Comments:
 
-[[P60]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P60]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 55 Genuine scholarship (pANDityam) is realized through the karuNA kaTAksham of AcAryAs and BhagavAn. It is a Parabrahma j~nAna viSesham. It is piccai (alms) from BhagavAn through the sadAcAryAs. It is not acquired easily. It is only through the grace of a sadAcAryan that such a pANDityam is acquired. As the most competent sadAcAryan, svAmi DeSikan blessed the chosen SishyAs with that rare distinction of becoming PaNDitAs in expounding Bhagavad RaamAnuja siddhAntam.
 
@@ -1030,7 +1030,7 @@ krtakrtyAya namaH Meaning and Comments: Salutations to svAmi DeSikan who came to
 
 krtine namaH Meanings and comments:
 
-[[P61]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P61]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 56 Salutations to the krtI, svAmi DeSikan, who had the natural disposition to bless ASritALs with VidyA dAnam!
 
@@ -1042,7 +1042,7 @@ Swami Desikan - Satygalam, Karnataka
 
 sudhiye namaH Salutations to the AcAryan, who had an auspicious intellect that had the command of all Saastrams and their sUkshmArthams (esoteric meanings)!
 
-[[P62]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P62]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 57 Comments: svAmi DeSikan could not be defeated even by the deva Guru, Brhaspati in vAdams. His viSesha buddhi defeated soundly the paramata vAdins on every occasion that they challenged him in debates.
 
@@ -1050,13 +1050,13 @@ Swami Desikan Thiruvaheendrapuram The ensuing 13 nAmAs (32 to 44) focus on svAmi
 
 svAmi DeSikan recorded the debates he had with the various paramata vAdis in front of Lord DevanAthan of TiruvahIndrapuram on the banks of the river PeNNai. This debate came out as a SrIkoSam with more than one thousand (1000) pages and it is a scholarly defense of Bhagavad RaamAnuja siddhantam to establish it as a flawless vaidika darSanam. sva-paksha sthApanam and paramata
 
-[[P63]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P63]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 58 niraSanam are duties of a sadAcAryan and they do not shy away from these responsibilities.
 
 Swami Desikan In his MaNipravALa SrI sUkti of paramata bhangam, svAmi DeSikan outlines the reasons for criticizing the deficiencies of paramatams and sums up their doshams. He summarizes the doctrines of 15 paramatams (cArvAkam, four kinds of Bauddha matam, advaitam, Jainam, BhAskara-Yaadava matam, VaiyAkaraNa matam, KANAda matam, Gauthama matam, mImAmsaka matam, sAnkya matam, Yoga matam, pASupatam and reveals the weakness of these Veda bAhya and/or KudrshTi matams. In this SrI sUkti, svAmi DeSikan defends the pAncarAtra Agmamam and glorifies SaraNAgati, its svarUpam,
 
-[[P64]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P64]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 59 vaibhavam and phalan. svAmi DeSikan concludes this SrI sUkti with the statement that the sampradAyam chosen by our pUrvAcAryAs is the most lofty one and is free of any blemishes.
 
@@ -1070,7 +1070,7 @@ Another source book for reference on paramata bhangam in English is the sahasra 
 
 nirasta-sAnkhyAya namaH Salutations to svAmi DeSikan, who rejected the sAnkhya matam, which is also known as Kapila matam!
 
-[[P65]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P65]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 60 Comments: This matam has two tattvams: Prakrti and Purushan.
 
@@ -1080,7 +1080,7 @@ It accepts the authority of the VedAs but denies the importance of ISvara, who i
 
 pratyukta-yogAya namaH PraNAmams to the AcAryan who identified the fallacies in YogAcara matam and rejected it!
 
-[[P66]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P66]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 61 Comments: This is one of the four varieties of Bauddha matam. It denies the reality of external objects. It is close to sAnkyA school except that it admits the third ontological entity, ISvara, where as sAnkyA admits only Prakrti and Purusha. Therefore, this matam is called SeSvara - sAnkya to contrast it with the niriSvara sAnkyA. HiraNyagarbha, the devatA entrusted with the creation is the author of this matam. He was brought in to existence by ISvaran and assigned the task of creation. He was taught the VedAs by ISvaran. In this matam, ISvaran is nimitta kAraNam (instrumental cause of the Universe) and Prakrti is upAdAna kAraNam (material cause of the Universe). VedAnta sUtrAs accept ISvaran, who is organically related to the cit (jIvans/sentient) and acit (cosmic matter/insentient) as the upAdAna kAraNam and differs from YogAcAra matam. There are considerable differences in the order of evolution from Prakrti between YogAcara matam and VedAntA. This conflict with VedAntA at many levels is the cause of rejection of YogAcAra matam. Sruti Virodham causes bhrAnti (confusion and conflicts).
 
@@ -1096,7 +1096,7 @@ Therefore this matam is soundly rejected.
 
 aciccaitanya-vAdaghnAya namaH
 
-[[P67]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P67]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 62 Salutations to the AcAryan, who defeated the argument that the union of the various insentient (acit/jaDam) would result in the creation of consciousness (caitanyam)!
 
@@ -1110,7 +1110,7 @@ madakaratvam (mada Sakti). From acit to the creation of cit with consciousness b
 
 kshaNikANu-matArdanAya namaH
 
-[[P68]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P68]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 63 Salutations to the AcAryan, who rejected the VaibhAshika-sauntrAntika matams, which hold the view that the world is created from atoms that unite and last for a second (kshaNam)!
 
@@ -1122,7 +1122,7 @@ Swami Desikan - Rathnangi Sevai
 
 sAkAradhI-nirAkartre namaH PraNAmams to the AcAryan, who rejected the YogAcAra matam that holds the view that the j~nAnam (intellect - dhI) takes on the form of the recognized objects!
 
-[[P69]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P69]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 64 Comments: When we say, I recognize this pot, 'I' is the kartA and the pot as well as the kartA is the vishayam. Direct recognition of one vastu by other vastu without the intervention of buddhi is absurd.
 
@@ -1138,7 +1138,7 @@ kudrshTyuraga-pakshISAya namaH Salutations to the AcAryan, who was like PakshirA
 
 Comments: ISvaran is saluted by the Upanishad as "satyasya satyam". jIvans are satyam and have no svarUpa vikAram. ISvaran has neither svarUpa or svabhAva vikAram. Hence, ISvaran is the truth inside the truth. Those who equate these eternally present, j~nAnamaya entities as satyam first and end up describing them as illusory are subscribing to falsehood. SatadUshaNI elaborately advances vAdams to defeat convincingly the advaitin's views on "brahma satyam, jagan mityA".
 
-[[P70]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P70]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 65 Swami Desikan
 
@@ -1152,7 +1152,7 @@ stating that the jIvan is monadic in size (अणु). More arguments
 
 advanced by svAmi DeSikan on Jainism and Bauddham can be found in
 
-[[P71]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P71]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 66 Dr. S.M.S. Chari's excellent book named "Indian Philosophical Systems".
 
@@ -1172,7 +1172,7 @@ It also advocates sanmAtra Brahman pervading as bhoktA (enjoyer), bhogyam (enjoy
 
 anISavAdi-dambhoLaye namaH PraNAmams to the AcAryan, who was like thunder to the Kabandha mImAmsakam, which advocates that there is no ISvaran!
 
-[[P72]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P72]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 67 Swami Desikan Comments: mImAmsam is an eka Saastram with two linked parts: (1)
 
@@ -1182,7 +1182,7 @@ uttara mImAmsA dealing with brahmopASana (j~nAna kANDam).
 
 The ones who accept brahma kANDam and reject karma kANDam are rAhu mImAmsakAs (head without the trunk). The ones who accept the karma kANDam and reject j~nAna kANDam are Kabandha mImAmsakAs (trunk without the head). Latter reject the ISvara doctrine and believe that the karmAs are the most important. This is in contradiction to all the teachings of the Srutis. svAmi DeSikan rejects this anISa vAdam in the nirISvara mImAmsaka nirAkaraNa adikAram of Paramata bhangam and in SatadUshaNI.
 
-[[P73]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P73]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 68
 
@@ -1200,7 +1200,7 @@ Comments: svAmi DeSikan protected the VaishNava Agamams of pAncarAtram and vaikh
 
 It is concluded that pAncarAtra system and the
 
-[[P74]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P74]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 69 ViSishTAdvaitA philosophy are one and the same thing in the sense that one is derived from the other and they both have the same philosophical underpinnings.
 
@@ -1212,7 +1212,7 @@ Sankha-cakra-dhAraNa–rakshitre namaH PraNAmams to svAmi DeSikan, who protected
 
 Samasrayanam Of AcArya Ramanuja From His AcArya Peria Nambi Comments: svAmi DeSikan protected the observance of Sankha-cakra dhAraNam by a VaishNavan. The opponents objected to creating a wound on one's shoulders with the symbols of VishNu using metal, heated in Agni. They argued against the rites of tapta mudrai. svAmi DeSikan cited many PramANams from atharvaNa mahopanishat (Brahma sUktam), sANDilya smrti, mahA bhAratam, VishNu PurAnam and Hari
 
-[[P75]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P75]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 70 VamSam to establish the appropriateness of having tapta mudrai; svAmi DeSikan invited the attention of the opponents to the instructions of the above extensive pramANams that it is a dosham not to have the tapta mudrai and a vaidikan has to have the Sankhacakrankanam for his anushThAnam.
 
@@ -1239,7 +1239,7 @@ free of desires (स एति नाकं दुरिता विधूय �
 durita vidhUya prayAnti yatyatayo vItarAgaH).
 
 (d) Yajur Vedam (कठक शाकै kaThaka SAkai)  
-[[P76]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P76]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 71 One who adorns Urdhva PuNDram and the marks of disc and conch of the Lord on his shoulders and meditates on the Supreme Lord in his heart with the PraNavam, he becomes the loftiest one (MahAtmA) and
 
@@ -1265,7 +1265,7 @@ For the one, who adorns the Bhagavad cihnam (Sankham and cakram) on his shoulder
 
 (g) Rg vedam, sAma vedam:
 
-[[P77]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P77]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 72
 
@@ -1280,7 +1280,7 @@ By adorning the mudrais of the cakram of the Lord, the special bird, the servant
 
 (h) Khila rk
 
-[[P78]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P78]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 73
 
@@ -1311,7 +1311,7 @@ Agni is described as sacred. Agni has one thousand spokes. The cakram is like th
 
 pavitram te vitatam brahmaNaspate prabhurgAtrANi paryeshi - viSvataH ataptanUrna tadAmoSnute SrutAsa idvahantastatsamAsate
 
-[[P79]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P79]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 74 Swami Desikan - Thhoppul
 
@@ -1326,7 +1326,7 @@ Oh Lord revealed by the VedAs! The radiance of Your disc as sudarSanar is spread
 
 caraNam pavitram vitatam purANam,
 
-[[P80]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P80]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 75 yena pUtastarati dushkrtAni, tena pavitreNa Suddhena pUtAH,
 
@@ -1350,7 +1350,7 @@ Meaning:
 
 Yaman's secret command to his dUtAs holding the noose on their hands to capture the sinning jeevans:
 
-[[P81]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P81]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 76 I am the Lord only for the simple folks/sAdAraNa janam-s. My Lordship does not extend to VishNu bhaktAs. Therefore, stay away from those, who has performed Prapatti!
 
@@ -1370,7 +1370,7 @@ UrdhvapuNDrAnkana trAtre namaH Salutation to the AcAryan, who established firmly
 
 Comments: When objections were raised about wearing sacred clay (tirumaN) as a SrI VaishNavan, svAmi DeSikan rejected it and pointed out that the objectors were referring to wearing ashes on the forehead and limbs (basmordhva puNDra dhAranam). svAmi DeSikan pointed out many pramANams from Srutis and other sources. He established that puNDrams should be created upwards (Urdhvam) and not across the forehead (tiryak). He pointed out further that the shape of the puNDram should be in the shape of the Lord's sacred feet (Hari pAdAkAram) and it should be placed with sufficient space to add haridrA cUrNam (yellow color) in between to invoke mahA LakshmI. UrdhvapuNDram material should be made up of only white clay. PramANams:
 
-[[P82]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P82]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 77 (1) NaaradIya samhitai:
 
@@ -1384,7 +1384,7 @@ Meaning:
 Just as the frogs are afraid of the snakes, similarly the Yama kinkarALs are frightened by the ones adorning UrdhvapuNDrams.
 
 (2) Satapatam शतपतम्  
-[[P83]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P83]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 78
 
@@ -1415,7 +1415,7 @@ In all the varNams, My bhaktAs should adorn UrdhvapuNDram. BrAhmins in particula
 
 brAhmaNasyordhvapuNDram syAt kshatriyasyardhacandrakam vaiSyasya vartulAkAram Sudrasyaiva tripuNDrakam
 
-[[P84]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P84]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 79 SvAmi DeSikan ratnAngi sevai - TiruvahIndrapuram
 
@@ -1433,7 +1433,7 @@ UrdhvapuNDram.
 
 (7) pAdmottaram:
 
-[[P85]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P85]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 80 The one who wears on his forehead the powder (cUrNam) with the sambandham to the Lord's sacred body will get rid of all his sins and would enjoy Anandam in svarga lokam with the devAs.
 
@@ -1443,7 +1443,7 @@ SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 80 The one who wears on his f
 
 Swami Desikan - Sathyagalam
 
-[[P86]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P86]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 81
 
@@ -1461,7 +1461,7 @@ PramANams: (1) JayAkhya samhitai/pAncarAtram text (paThalam 16): One should not 
 
 yatyAcAra-pratishThAtre namaH PraNAmams to svAmi DeSikan, who established the codes of conduct for a VaishNava sanyAsi in the chosen turIyASramam!
 
-[[P87]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P87]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 82 Comments: The yatis are of four kinds: KutISakar, bahUtakar, Hamsar, Paramahamsar.
 
@@ -1475,7 +1475,7 @@ This 50th nAmA below in this ashTottara Satam is the last of the pUrva pancAsat 
 
 sarvatantrasvatantradhiye namaH In the first 50 nAmAs, AcArya vandanam was performed to remind us about svAmi DeSikan’s extraordinary kaimkaryams in defense of ViSishTAdvaita darSanam and the rejection of the avaidika, kudrshTi matams. svAmi DeSikan brought out the correct and clear meanings of the three rahasyams derived from Upanishads and blessed us with many SrI sUktis including his magnum opus of SrImad rahasya traya sAram.
 
-[[P88]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P88]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 83 The author of the ashTOttara Sata nAmAvaLi sums up the thrust of the fifty salutations that have been organized as "pUrva pancAsat" this way: Swami Desikan - Melkote
 
@@ -1483,7 +1483,7 @@ SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 83 The author of the ashTOtta
 
 pUrva-prakaTa-pracchana bAhyavarga nirAkaraNagata nAmAni uktAni
 
-[[P89]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P89]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 84
 
@@ -1509,7 +1509,7 @@ through His AcAryan or directly. He had nirankuSa dhI (तटैपटात
 The vidyA gained from an AcAryan is uktam and the one acquired directly is anuktam. He acquired the j~nAnam on nyAya-vaiSeshikapUrvottara mImAmsA sAnkya-yoga-Saiva-vaishNava philosophies and had the svatantram to establish supportive meanings for his darSanam or to advance criticisms against the arguments of the para mata vAdins. SrI Appaiyya Deekshitar described svAmi DeSikan's svAtantryam this way:
 
 स्वेच्छया कञ्चितर्थं स्थापयितुं दूषयितुं वा शक्तः  
-[[P90]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P90]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 85 svecchayA kancitartham sthApayitum dUshayitum vA SaktaH SrI RanganAyaki was very pleased with the para-paksha nirAkaraNa-
 
@@ -1544,7 +1544,7 @@ PrativAdi Bhayankaram Annan svAmi refers to this birudu conferred by Periya PirA
 
 iha rangapati prasAda labdhobhaya
 
-[[P91]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P91]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 86
 
@@ -1562,13 +1562,13 @@ The titles of "ubhaya VedAntAcAr" and "sarvatantra savtantrar" were received thr
 
 The author of this 108 nAmAvaLi (SrI VenkatAcAryar) concludes the pUrva panchAsat section (the first fifty nAmAs) as a personal salutation to svAmi DeSikan and also refers to his own illustrious vamSam arising from Tirumalai Nambi (SrI Saila pUrNar), the uncle of AcArya RaamAnuja:
 
-[[P92]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P92]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 87
 
-इति ौीशैलपूर्णकुलतिलक चतुर्वेद-शतबतु ौीकुमारताताचार्य-नन्दनस्य  
-ौीभगविामानुज-सिद्धान्त-निर्द्धारण सर्वतन्त्रस्वतन्त्र-वेदान्ताचार्य  
-दासानुदासापरनामधेयस्य ौीवेङ्कटाचार्यस्य कृतिषु आचार्यगुणादर्शे पूर्वपञ्चाशत् संपूर्णम् ॥  
+इति श्रीशैलपूर्णकुलतिलक चतुर्वेद-शतबतु श्रीकुमारताताचार्य-नन्दनस्य  
+श्रीभगविामानुज-सिद्धान्त-निर्द्धारण सर्वतन्त्रस्वतन्त्र-वेदान्ताचार्य  
+दासानुदासापरनामधेयस्य श्रीवेङ्कटाचार्यस्य कृतिषु आचार्यगुणादर्शे पूर्वपञ्चाशत् संपूर्णम् ॥  
 
 iti SriSailapUrNa kulatilaka caturveda Satakratu SrIkumAratAtAryanandanasya SrI bhagavat rAmAnuja siddhAnta nirddhAraNa sarvatantra svatantra vedAntAcArya dAsAnudAsA paranAmadheyasya SrI venkaTacAryasya krtishu AcAryaguNAdarSe pUrvapancAsat
 
@@ -1590,7 +1590,7 @@ avatAra-rahasyaj~nAya namaH Salutations to svAmi DeSikan, who understood the rah
 
 Comments:
 
-[[P93]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P93]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 88 svAmi DeSikan clearly understood the secret meanings of the incarnation of EmperumAn as described in Bhagavad Gita are summed up in SrImad rahasya traya sAram:
 
@@ -1620,7 +1620,7 @@ Incarnation with the aim to protect sAdhu janams, (6)
 
 Incarnation out of His own volition/sankalpam and not because of any residual karmAs.
 
-[[P94]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P94]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 89
 
@@ -1629,8 +1629,8 @@ SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 89
 of one who understands the secrets of the avatAram of SrIman NaarAyaNan): Swami Desikan
 
 अखिलहेयूत्यनीक कल्याणैकतानस्य रहस्यऽय ूतिपाध्यस्य साधुजन-संरक्षण-  
-धीक्षतस्य भगवत: ौीमन्नारायणस्य अवतार रहस्यं जानातीति अवतार रहस्यज्ञ:  
-[[P95]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+धीक्षतस्य भगवत: श्रीमन्नारायणस्य अवतार रहस्यं जानातीति अवतार रहस्यज्ञ:  
+[[P95]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 90 akhilaheyapratyanIka kalyANaikatAnasya rahasyatraya pratipAdhyasya sAdhujana samrakshaNa dhIkshatasya bhagavataH SrIman nArAyaNayasya avatAra rahasyam jAnAtIti avatAra rahayayaj~naH One who knows that the Lord is totally free of any heya (inauspicious) guNams and the auspicious attributes echoed in the three rahasyams and who understands the Lord's avatArams as arising from His desire to protect His BhAgavatAs out of His own volition is an avatAra rahasyajn~an.
 
@@ -1640,7 +1640,7 @@ arcAsaundarya-saktadhiye namaH Salutations to svAmi DeSikan, whose mind was deep
 
 Comments: svAmi DeSikan was very attached to the beauty of the divya desa EmperumAns' vigrahams like SrI RanganAtha, SrI VaradarAjan, SrI DevanAthan of TiruvahIndrapuram etc. In the display of such an
 
-[[P96]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P96]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 91 intensity of the devotion, his intellect showed the full blossoming of the dharma bhUta j~nAnam (attributive consciousness).
 
@@ -1669,7 +1669,7 @@ In his sancAra paddhati Slokam (262) of SrI pAdukA sahasram, svAmi DeSikan addre
 SaradaH Satamamba pAduke
 
 syAm samayAhUta pitAmaha stutAni ।  
-[[P97]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P97]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 92 maNimaNTapikAsu rangabhartuH
 
@@ -1695,13 +1695,13 @@ kecittu nyAsanishNAtA bhagavat bhAva vedinaH sahante avasthiti loke vairAgyeshu 
 
 A few do SaraNAgati, then with great vairAagyam (determination) spend their life in this earth and bear the perils of samsAram. As long as they live in this bhulokam, they compose vedAnta granthams, teach them to others, worshipping the arcA mUrtis and spend their remaining time with parama Anandam.
 
-[[P98]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P98]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 93 Swami Desikan in rare anjali Mudra samhitA Slokam below points out the extraordinary power of arcA sevai even by accident. It says that the deluded humans destroy their nAstika bhAvam, ill disposition towards others, the residual impressions from pUrva karmAs, their distorted views and all inauspicious traits, when they are blessed with the sevai of the arcA mUrtis even by accident. This then are the fruits of arcAvatAra darSanam:
 
 सन्दर्शनादकस्माञ्च पुंसां संमूढ चेतसां।  
 कुवासना कुबुद्धिश्च कुतर्क निचयश्च यः॥  
-[[P99]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P99]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 94
 
@@ -1727,7 +1727,7 @@ the central phalan (fruit) of Bhagavat anubhavam through nitya kaimkaryam to the
 
 Let us summarize the five entities of the arthapancakam:
 
-[[P100]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P100]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 95 (1)
 
@@ -1767,7 +1767,7 @@ Prapatti yogam is the easier upAyam to perform compared to the rigorous Bhakti y
 
 Phalan: Bhakti or Prapatti yogam yields the matchless fruit of exiting through the Brahma nADi in a state of freedom from puNyam and pApam, guided by the arcirAdi devatais to reach
 
-[[P101]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P101]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 96 the banks of VirajA river, crossing it and then leaving the sUkshma (subtle) SarIram, getting decorated and arriving at the throne of Paramapada nAthan and being welcomed by Him and blessed by Him to serve Him eternally and enjoy ParipUrNa brahmAnandam.
 
@@ -1783,7 +1783,7 @@ PraNAmams are extended to svAmi DeSikan for possessing the clear knowledge of th
 
 Swami Desikan - Kollegal, Karnataka
 
-[[P102]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P102]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 97
 
@@ -1797,7 +1797,7 @@ The essence of the tattva trayam is that bhokta is jIva tattvam. This jivAtma is
 
 nityAs are the eternally liberated jIvans like Adi Seshan, GaruDan, Vishvaksenar et al.
 
-[[P103]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P103]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 98 bhogyam is the acit or insentient tattvam that is classified in to its categories: Prakrti, kAlam, Suddha sattva dravyam and dharma bhUta j~nAnam.
 
@@ -1813,7 +1813,7 @@ Bhakti yogam has the strict anushThAnam of ashTAnga yogam starting with yama-niy
 
 Bhakti yogam is arduous and demanding compared to the Prapatti yogam. The virodhis of Bhakti yogam refer to all these difficulties and argue that the difficult yogam is discussed to steer mumukshus (those who desire moksham) to choose Prapatti yogam as the better upAyam. The enemies of Bhakti yogam argue that this upAyam is svarUpa viruddham (against the jIvan's inherent nature) and causes Atma nASam. svAmi DeSikan pointed out the errors in the arguments of this type Bhakti yoga virodhis and established that Bhakti yogam is svarUpa anuguNam (not viruddham) and it does not destroy the soul (Atma nASam).
 
-[[P104]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P104]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 99 Swami Desikan worshipping the divya dampatis
 
@@ -1825,7 +1825,7 @@ Comments: Bhakti is of two kinds: (1) upAya bhakti and (2) sAdhya bhakti The upA
 
 अवबोधितवानिमां यथा  
 मयि नित्यां भवदीयतां स्वयम्।  
-[[P105]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P105]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 100
 
@@ -1855,7 +1855,7 @@ parabhakti paraj~nAna paramabhaktyeka svabhAvam mAm kurushva svAmi DeSikan revea
 bhakti j~nAnAdi vrddhim paricaraNa guNAN sat samrddhim ca yuktAm nityam yAcet anananyaH tadapi bhagavataH
 
 tasya yadvA Apta vargAt ॥  
-[[P106]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P106]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 101 Swami Desikan
 
@@ -1868,7 +1868,7 @@ Comments: BhagavAn's priyam for bhaktAs like svAmi DeSikan is revealed in GitA (
 तेषां ज्ञानी नित्ययुक्त: एकभक्तिर्विशिष्यते ।  
 िूयो हि ज्ञानिनोऽत्यर्थमहं स च मम िूय:॥  
 teshAm j~nAni nityayuktaH ekabhaktirviSishyate ।  
-[[P107]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P107]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 102
 
@@ -1891,7 +1891,7 @@ tasmAt madbhakta bhaktASca pUjanIyA viSeshataH ॥
 न्यस्तात्मनो भगवदश्चरणारविन्दे ।  
 तद्भुक्त भोगरसिकान् िऽदशेन्द्र वन्ध्यान्  
 पुंस: ूमाणशरणान् शिरसोद्वहाम: ॥  
-[[P108]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P108]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 103 cakrAdi lAnchanabhrtaH sudhrordhvapuNDrAn
 
@@ -1917,7 +1917,7 @@ He understood, practiced and instructed us on what is 'sAratamam' for a mumukshu
 
 dvaya vide namaH Salutations to svAmi DeSikan who understood the myriad mysteries of the sAratama rahasyam of dvayam!
 
-[[P109]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P109]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 104 Swami Desikan Comments: Since this rahasyam shines to reveal what is upAyam (means) and upeyam (the goal), it is called 'dvayam'. It is spoken about between mUla mantram and carama Slokam among the three rahasyams. It removes all inauspiciousness. It grants what one desires. For the observance of SaraNAgati, it is enough to recite it once. Afterwards, it can be enjoyed immensely by recitation at all times and places. This nAmAvaLi points out that svAmi DeSikan was an authority in comprehending the many meanings of the most sacred rahasyam linked to SaraNAgati.
 
@@ -1925,7 +1925,7 @@ SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 104 Swami Desikan Comments: S
 
 vibhaktAdhikrti-trayAya namaH
 
-[[P110]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P110]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 105 Salutations to svAmi DeSikan, who classified the codes of conduct of prapatti in to three categories: svanishThai, ukti nishThai and AcArya nishThai!
 
@@ -1953,7 +1953,7 @@ Oh Lord dIpaprakASa! samsAris pursue bhakti yogam or one of the three means of P
 
 svanishThai is the case, where those blessed with viSesha j~nAnam perform Prapatti to the Lord directly. ukti nishThai is the instance, when prapannan recites the Prapatti vAkyams after the AcAryan utters them. AcArya nishThai is to stay with in the prapatti performed by the AcAryan.
 
-[[P111]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P111]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 106 Swamy Desikan with the divya damapthis
 
@@ -1963,7 +1963,7 @@ catuSSlokyartha sAraj~nyAya namaH PraNAmams to svAmi DeSikan, who understood ver
 
 Comments: catuSSloki is a Sri sUkti of svAmi ALavantAr with four Slokams celebrating the vaibhavam of SrI Devi (Peria PirATTi). There are those, who consider that the Lord's consort is atomic in size like the jIvan; they think that She has no svatantram and is a paratantrai; they advocate Her powers are limited only to intercession with Her Lord (PurushakAram) on behalf of jIvans and She is not an upAyam (means) for moksham. They assert that She can grant all goals of Life (PurushArthams) except moksham. They further believe that she is just a rUpam like BhagavAn's Mohini rUpam taken at the time of churning the Milky Ocean for nectar and She is not different from Her Lord. In so many ways, this group diminishes the svarUpa (true nature) of Sri Devi, the Lord's revered Consort.
 
-[[P112]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P112]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 107 In his magnificent SrI sUkti of catuSSloki, svAmi ALavantAr has rejected the above views and has established that (1)
 
@@ -1982,12 +1982,12 @@ The first of the four Slokams of catuSSloki is:
 कान्तस्ते पुरुषोत्तम: फणिपतिः शय्याऽऽसनं वाहनं  
 वेदात्मा विहगेश्वरो यवनिका माया जगन्मोहिनी । ॄ  
 ह्मेशादिसुरोज: सदयितस्त्वद्दासदासीगणः  
-ौीरित्येव च नाम ते भगवति ! ॄूम: कथं त्वां वयम्॥  
+श्रीरित्येव च नाम ते भगवति ! ॄूम: कथं त्वां वयम्॥  
 
 kAntaste purushottamaH phaNipatiH SayyAsanam vAhanam
 
 vedAtmA vihageSvaro yavanikA mAyA jaganmohini ।  
-[[P113]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P113]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 108 brahmeSAdi suravrajaH sadayitaH tvaddAsadAsIgaNaH
 
@@ -2003,7 +2003,7 @@ svAmi DeSikan's commentary on the first Slokam is:
 
 भगवत: सर्वूकार-अभिमत-अनुरूप-सहधर्मचारिणी विशिष्टतयापि सर्वादिकत्वं  
 वक्तुं िौयो विभूतिद्वय - शेषित्वादिकम् आह "कान्तस्ते"  
-[[P114]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P114]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 109 bhagavataH sarvaprakAra-abhimata-anurUpa-sahadharmacAriNI viSishTatayApi sarvAdikatvam vaktum Sriyo vibhUtidvaya SeshitvAdikam Aha "kAntase"
 
@@ -2034,7 +2034,7 @@ In the second Slokam, the unlimited glories of Her dayA, saulabhyam (ease of acc
 
 यस्यास्ते महिमानमात्मन इव त्वद्वल्लभोऽपि ूभु:  
 नालं मातुमियत्तया निरवधिं नित्यानुकूलंस्वतः ।  
-[[P115]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P115]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 110
 
@@ -2063,7 +2063,7 @@ enthusing Her Lord further to bless the jIvans at the time of His anugraham to t
 
 asti karmArharha phalade patyau krtya-dvayam SriyaH nigrAhadvAraNam kAle sandhukshaNam anugrahe iti Third Slokam of catuSSloki
 
-[[P116]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P116]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 111
 
@@ -2095,7 +2095,7 @@ The pramANams for the references to the tattvams referred to in
 क्षिू-ूसादिनीं लक्ष्मीं शरण्याम् अनुचिन्त्येत् ॥  
 sarvakAmapradAm ramyAm samsArArNava tAriNIm ।  
 kshipra prasAdinIm lakshmIm SaraNyam anucintyet ॥  
-[[P117]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P117]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 112 Sri Ranganayaki Thayar - Srirangam
 
@@ -2109,7 +2109,7 @@ We should think of Lakshmi as the grantor of all of our wishes, as the most beau
 
 day of blossomed j~nAnam, when one attains moksham by cutting asunder future births in the sorrowful samsAram.
 
-[[P118]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P118]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 113
 
@@ -2148,7 +2148,7 @@ The fourth catuSSloki Slokam:
 
 शान्तानन्दमहाविभूति परमं यद्ब्रह्म रूपं हरे:  
 मूर्तं ॄह्म ततोऽपि तत्प्रियतरं रूपं यदत्यद्भुतम् ।  
-[[P119]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P119]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 114
 
@@ -2158,7 +2158,7 @@ SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 114
 Swami Desikan SAntAnanda mahAvibhUti paramam yadbrahma rUpam hareH
 
 mUrtam brahma tato’pi tat priyataram rUpam yadtyadbhutam ।  
-[[P120]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P120]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 115 yAnyanyAni yathA sukham viharato rUpANI sarvANi
 
@@ -2169,7 +2169,7 @@ VishNu svarUpam saluted as Brahmam is recognized as avikAram (without changes), 
 
 One of the PramANams in this context is VishNu PurANam: 1.8.17:
 
-नित्यैवेषा जगन्माता विष्णो: ौीरनपायिनी ।  
+नित्यैवेषा जगन्माता विष्णो: श्रीरनपायिनी ।  
 यथा सर्वगतो विष्णुस्तथैवेयं द्विजोत्तम॥  
 nityaiveshA jaganmAtA vishNoH SrIranapAyinI ।  
 yathA sarvagato vishNustathaiveyam dvijottamaH ॥  
@@ -2185,7 +2185,7 @@ Lakshmi is atomic in size (aNu); She belongs to the jIva koTis group. She has th
 
 because of Lord's volition
 
-[[P121]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P121]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 116 (sankalpam). One has to interpret Her Vibhutvam (being present everywhere) as being similar to muktAs (liberated jIvans) and nityAs (eternally liberated jIvans) through attributive consciousness (dharma bhUta j~nAnam).
 
@@ -2207,7 +2207,7 @@ Lakshmi belongs to ISvara koTi. She is all pervasive in svarUpam. With mutual co
 
 Therefore, all the auspicious guNams and glories that She possesses is due to both of Their sankalpams.
 
-[[P122]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P122]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 117 SvAmi DeSikan is in favor of the fifth paksham and elaborates on it in his BhAshyam on catuSSloki of svAmi ALavantAr. upAyatvam (means) for moksham, upeyatvam (ulimate goal, gati) for moksham and PurushakAratvam (intercession for jIvan with Her Lord) are uniquely united in Her. She is anugrahamayI.
 
@@ -2221,11 +2221,11 @@ samyak j~nAtAngapancakAya namaH Salutations to svAmi DeSikan, who was deeply kno
 
 Comments: These five angam are: 1. AnukUlya sankalpam 2. PrAtikUlya varjanam 3. kArpaNyam 4. mahA viSvAsam 5. goptrtva varaNam In the second Slokam of nyAsadaSakam, svAmi DeSikan sums up the five angams (ancillaries) and the Prapatti (angi) this way:
 
-[[P123]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P123]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 118
 
-न्यस्याम्यकिञ्चनः ौीमान् अनुकूलोऽन्यवर्जितः।  
+न्यस्याम्यकिञ्चनः श्रीमान् अनुकूलोऽन्यवर्जितः।  
 विश्वासूार्थनापूर्वम् आत्मरक्षाभरं त्वयि॥  
 nyasyAmyakincanaH SrImAn anukUlon'yavarjitaH ।  
 viSvAsaprArthanApUrvam Atma rakshAbharam tvayi ॥  
@@ -2250,7 +2250,7 @@ aDiyEn has chosen You as my protector and prays expressly to You to protect me. 
 Anukulyamiti proktam sarvabhutAnukUlatA ।  
 antaH sthitAham sarvesham bhAvanAmiti niScayAt ॥  
 --- LT 17.66  
-[[P124]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P124]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 119
 
@@ -2281,7 +2281,7 @@ the SaastrAs and sadAcAram (नऩ्ऩटत्तै). Humility results from
 such traits. On some occasions, inability to observe the means properly results from the weakness to activate the different angams properly.
 
 शक्ते: सूपसदत्वाच्च कृपायोगाच्च शाश्वतात्  
-[[P125]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P125]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 120
 
@@ -2299,7 +2299,7 @@ Meaning:
 
 Oh IndrA! the firm belief (mahA viSvAsam) that the Lord will protect us, the anukUlars, without fail destroys all of the sins. The prapannan believes that the Omnipotent Lord's sakti will easily reach him and that
 
-[[P126]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P126]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 121 his relationship with his Lord as his unquestioned Master (svAmi/Seshi) and him as His (Lord's) indisputable servant (Seshan) is ancient. These beliefs will assure the phalan for his upAya anushThAnam.
 
@@ -2324,7 +2324,7 @@ Meaning:
 
 Both AnukUlya sankalpam and prAtikUlya varjanam help not to trespass Bhagavat Saastrams. Through the angam of kArpaNyam,
 
-[[P127]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P127]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 122 determination/resolve not to seek other means is indicated. With the utter faith that the Lord will protect him, the phalan for the realization of the desired goal through the means of SaraNAgati is assured. Goptrtva varaNam is the clear expression of His choice (svAbhiprAya nivedanam) of the Lord and Lord alone as his protector. It is a prayerful request to the Lord.
 
@@ -2347,7 +2347,7 @@ LakshmI tantram (28.10 and 11) indicates the way to perform this SaraNAgati comb
 आचम्य ूयतो भूत्वा स्मृत्वास्त्रं ज्वलनाकृति  
 तत् ूविँय विनिष्क्रान्त: पूतो भूत्वास्त्रतेजसा ू  
 पत्तिं तां ूयुञ्जीत स्वाङ्गै: पञ्चभिरन्विताम्  
-[[P128]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P128]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 123 Acamya prayato bhUtva smrtvAstram jvalanAkrti tat praviSya vinishkrAntaH pUto bhUtvAstratejasA prapattim tAm prayunjIta svAngaiH pancabhiranvitAm
 
@@ -2367,7 +2367,7 @@ Comments: Here the svarUpams of the angams of prapatti are covered. shaDanga yog
 
 svAmi DeSikan removed the doubts of those who wondered about the self-standing nature of prapatti and its differences from bhakti yogam
 
-[[P129]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P129]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 124 as a means (upAyam) for moksham and placed prapatti yogam on a firm footing as a sAddhyopAyam without impact on the siddhopAyam. svAmi DeSikan has defeated the nine kinds of objections of pUrva pakshi on the validity of the prapatti yogam and as the siddhAnti provided the clear explanations to firmly establish prapatti yogam as one of the two valid yogams (bhakti and prapatti yogams) for gaining moksha sukham.
 
@@ -2376,7 +2376,7 @@ Swami Desikan The SrI sUkti of nikshepa rakshai houses svAmi DeSikan's upadeSams
 The nine objections of the pUrvapakshis about prapatti as a sound and equal alternative to bhakti yogam are summarized in the following nikshepa rakshai Slokam:
 
 स्वरूप लक्ष्मनुष्ठान विध्यदृष्टर्निषेधतः  
-[[P130]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P130]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 125
 
@@ -2410,7 +2410,7 @@ With many pramANams, svAmi Desikan as a siddhAnti has established in SrImad raha
 
 It is invokable by all at all times and by all adhikAris (सा हि सर्वऽ सर्वेषां  
 सर्वकाम-फलूदा sA hi sarvatra sarveshAm sarvakAma phapapradA).  
-[[P131]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P131]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 126
 
@@ -2438,7 +2438,7 @@ namo nArAyaNAyeti mantraikaSaraNA vayam)
 Sage Naaradar says elsewhere:
 
 किं तऽ बहुभिर्मन्त्रै: किं तऽ बहुर्भिोतै:।  
-[[P132]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P132]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 127
 
@@ -2452,7 +2452,7 @@ Meaning:
 
 For gaining what one desires, why practice so many vratams? Why recite so many mantrams? The japam of the sacred mantram of "namo nArAyaNAya" alone can yield all the desired phalans.
 
-[[P133]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P133]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 128
 
@@ -2474,7 +2474,7 @@ The ten interpretations (yojanais) based on using tirumantiram as one or two or 
 
 Some examples are: Sundarasimham e-book series #24 on tirumantira curukku, #27 on PradhAna Satakam, # 107 on virodha parihAram.
 
-[[P134]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P134]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 129 In Hayagrivan e-book series, the 40th and the 41st e-books (citra sAram), the elaborate commentaries on sAra sAram (e-books #84, 85 and 86) cover the ten yojanAs on tirumantiram.
 
@@ -2488,7 +2488,7 @@ This SrI sUktam of svAmi DeSikan is PradhAna Satakam with one hundred questions 
 
 Comments: PradhAna Satakam deals with one hundred essential items that one who desires moksham should know precisely. There are eight broad categories that are to be found in PradhAna Satakam:
 
-[[P135]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P135]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 130 (1)
 
@@ -2510,7 +2510,7 @@ Moksha Sukham For details, please refer to the 27th e-book on PradhAna Satakam i
 
 Swami Desikan on Yanai Vahanam
 
-[[P136]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P136]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 131
 
@@ -2538,13 +2538,13 @@ aneka-nAnAkoTij~nAna-nivartakAya namaH Salutations to svAmi DeSikan, who removed
 
 dharma-Sankave namaH
 
-[[P137]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P137]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 132 PraNAmams to svAmi DeSikan, who was like a peg (Sanku) firmly positioned in to the ground as a mark to convey his firm and clear positions (on Saastrams)!
 
 Swami Desikan Kuthirai Vahanam Comments: He helped the way to the continuation of benevolent karmAs in this world and for the other world. He protected dharma Saastrams. He established the limits to the Srutis and smrtis and removed the confusion of many on the codes of conduct. A case in point is the multiple views held by the transformation in the jAti of a prapannan after prapatti:
 
-[[P138]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P138]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 133 (1)
 
@@ -2572,7 +2572,7 @@ Comments: He is the generator of Anandam for the Lord through his kaimkaryam of 
 
 Another meaning for this nAmA is linked to his paternal grandfather of svAmi DeSikan, whose name was PadmAkshar (PuNDarIkAkshar). It is suggested that the grandfather was joyous over svAmi DeSikan's highly regarded status as a Parama VaishNavan and a great AcAryan. svAmi DeSikan thus generated Anandam to his grandfather through his noble kaimkaryams.
 
-[[P139]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P139]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 134 Swami Desikan on Yaali Vahanam
 
@@ -2586,7 +2586,7 @@ The next four nAmAs deal with carama Slokam and svAmi DeSikan's expertise over i
 
 tyAga-SabdArtha-vide namaH PraNamams to svAmi DeSikan, who had clear comprehension about the inner meanings of the carama Slokam relating to the word "tyAgam" (parityajya)!
 
-[[P140]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P140]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 135 Swami Desikan Nachiyar Kolam Comments: tyAga Sabdam is:
 
@@ -2598,7 +2598,7 @@ Its meaning is provided by svAmi DeSikan in the carama Sloka adhikAra Slokam of 
 अनङ्गभावो धर्माणाम् अशक्यारम्भ-वारणम्॥  
 तत्प्रत्याशा-ूशमनं ॄह्मास्त्र-न्याय-सूचनम्।  
 सर्वधर्म-परित्याग- शब्दार्था: साधुसंमता:॥  
-[[P141]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P141]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 136
 
@@ -2626,11 +2626,11 @@ He is the embodiment of dharmam and has the noble attributes (kalyANa guNams) ap
 
 vidhiviSesha-vide namaH PraNAmams to svAmi DeSikan, who understood the essential meaning of the word "vidhi" (the command to do)!
 
-[[P142]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P142]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 137 Swami Desikan - Devanayaka Perumal Alamkaram - Thiruvaheendrapuram Comments: BhagavAn commands Arjuna to perform SaraNAgati (SaraNam vraja). This is the prapatti vidhi. There are those that object to interpret "vraja" as a vidhi for prapatti. They use this argument to go further and say that prapatti need not be performed. They argue that our sambandham to the Lord is sufficient and we are His aiSvaryam. They conclude that knowledge of this relationship is sufficient and thereby destroy the svarUpam of prapatti. svAmi DeSikan has argued successfully in nIkshepa rakshai and other SrI sUktis that sambandha
 
-[[P143]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P143]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 138 j~nAnam alone is not sufficient for successful prapatti and has established the special features of prapatti over other upAyams.
 
@@ -2653,7 +2653,7 @@ sa sa tasyAhameveti caramaSloka sangrahaH ॥
 
 pancakAla parAyaNAya nama: PraNAmams to svAmi DeSikan, who observed the VaishNava dinasari of performing without fail the prescribed duties for the day defined by five time divisions elaborted in the pAncarAtra Agamam!
 
-[[P144]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P144]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 139 Comments: The mUlam and the meanings of the Desika Prabandham named archives, Sundarasimham hyperlink (e-book# 36). In the ten pAsurams of this Desika Prabandham, svAmi DeSikan gives crisp summaries of the five divisions of time for the five different anushThAnams (abhigamanam, upAdAnam, ijyA, svAdhyAyam and yogam) are covered here.
 
@@ -2667,11 +2667,11 @@ The siddhAnti points out that the ashTa kAla maryAdA of Sage VyAsa is not in con
 
 Details about panca kAla prakriyA (things to be done in the five divisions of the time in a day is elaborately covered in Ahnikam books. aDiyEn has translated the SrI sannidhi Ahnikam mUlam and commentary in English in 2013 following the niyamanam of HH the 45th PaTTam SrImad Villivalam Azhagiyasingar, the author of the TippaNi on the mUlam of HH, the 26th PaTTam SrImad Azhagiyasingar. You can acquire this two volume books at SrI Nruimha PriyaA Office at Sri Venkatesa agrahAram, Mylapore, Chennai - 600 004. Additional CD on the tiruvArAdhana kramam as practiced by AcArya RaamAnuja is also available at the same office. The title of that CD authored by
 
-[[P145]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P145]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 140 aDiyEn and SrImAn (Dr.) Alwar Swami of Sanskrit College, Mysore is "AcArya Ramanuja". In view of the availability these extensive source materials and the recent releases from Paundareekapuram SrImad ANDavan ASramam on Bhagavad ArAdhanam, aDiyEn will not elaborate further on the duties assigned for the five divisions of time. Swami Desikan The one who observes strictly the panca kAla anushThAnams does not experience any wasted time. All activities transform in to kaimkarya rUpam. Conductance of these activities without expecting any phalan will yield him the muktan's aiSvaryam right here on earth.
 
-[[P146]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P146]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 141
 
@@ -2704,7 +2704,7 @@ svAmi DeSikan is considered equal to the nitya sUris like Adi Seshan and GaruDan
 
 kavitArkika-pancAsyAya namaH Salutations to the Lion among poets and tarka Saastram experts!
 
-[[P147]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P147]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 142 Swami Desikan Vennai Thazhi Alamkaram Comments: svAmi DeSikan introduces himself in sankalpa sUryodayam as:
 
@@ -2719,11 +2719,11 @@ nigamAncala-deSikAya namaH Salutaions to svAmi DeSikan, who was honored with the
 
 In sankalpa sUryodayam, svAmi DeSikan is hence introduced as:
 
-[[P148]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P148]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 143
 
-"ौीरङ्गराज-दिव्याज्ञालब्द वेदान्ताचार्य पद: (SrIrangarAja divyAj~nAlabda  
+"श्रीरङ्गराज-दिव्याज्ञालब्द वेदान्ताचार्य पद: (SrIrangarAja divyAj~nAlabda  
 
 vedAntAcArya padaH)".
 
@@ -2759,7 +2759,7 @@ He would not take note of any doshams in the devotees (bhaktAs) of the Lord (2)
 
 He will be thrilled to experience the ArAdhanam done for Me (the Lord) by any one
 
-[[P149]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P149]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 144 (3)
 
@@ -2787,7 +2787,7 @@ The One who possesses such bhakti, be he a mileccan (मिलेच्चऩ्
 
 should be considered as a brAhmaNa SreshThan marked by j~nAnam and bhakti or as a sanyAsi or as a paNDitan. One can perform j~nAnopadeSam for him or receive j~nAnopadeSam from him. He
 
-[[P150]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P150]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 145 should be revered like Myself. These are BhagavAn's utterances in GaruDa PurANam.
 
@@ -2810,7 +2810,7 @@ Meaning:
 
 BhagavAn is an ocean of Mercy. He made public the many kinds of upakArams He is performing to the people scorched by the doshams of Kali yugam through aDiyEn. That is another great upakAram of the Lord.
 
-[[P151]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P151]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 146 Swami Desikan upakAra sangraham has three major chapters: (1)
 
@@ -2824,7 +2824,7 @@ sAdhanAhikAra-sangrahaH (17 upakArams)
 
 niryANAdhikAra-sangrahaH (10 upakArams)
 
-[[P152]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P152]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 147 SrImAn Anbil SrinivAsan has released four comprehensive e-books spanning 698 pages to cover the content of the above three chapters of "upakAra sangraham"
 
@@ -2852,7 +2852,7 @@ Meaning:
 
 The one who wishes to attain a superior status in mastering Brahma vidyA should wish to seek and attain an AcAryan, who looks out for the well being of himself and the others. That sadAcAryan should be:
 
-[[P153]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P153]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 148 Swami Desikan (1)
 
@@ -2874,7 +2874,7 @@ possess sadAcAram defined by dharma Saastrams (9)
 
 be free from vanity and jealousy
 
-[[P154]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P154]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 149 (10) have mastery over his indriyams (11) be born in a noble kulam (12) have extended relations by showing the dharmic path in this life and be helpful until attaining the state of liberation (13) be graceful and (14) be strict to correct the Sishyan, when latter goes astray by swerving from the path of pUrvAcAryas.
 
@@ -2898,7 +2898,7 @@ parivAha vAsitam)", the fragrant nectar originating from the sacred kitchen of A
 
 sthira-dhiye namaH PraNAmams to svAmi DeSikan displaying unswerving intellect, when it comes to tattva-purushArtha j~nAnam!
 
-[[P155]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P155]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 150 Swami Desikan Comments: His intellect is deeply rooted in the correct tattva j~nAnam (acAlyA tattva-hita-purushArtha buddhi) and is a firm one unaffected by the kutarka vAdams of ekadesi-s.
 
@@ -2906,7 +2906,7 @@ SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 150 Swami Desikan Comments: H
 
 anaghAya namaH Salutations to the blemishless AcAryan, who never went against the path laid by sadAcAryas or demeaned himself by praising the rich!
 
-[[P156]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P156]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 151 Comments: The blemishes for a sadAcAryan are: (1)
 
@@ -2918,7 +2918,7 @@ praising worthless ones propelled by the desire to gain wealth or recognition.
 
 Swami Desikan
 
-[[P157]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P157]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 152 Such an AcAryan with doshams is a lowly (aghan with the doshams) one even if he ascends to AcArya pITham. The three guNams of "Srotiyam, brahmanishTham, satvAstam" have been celebrated earlier in this ashTottara Sata nAmAvaLi as the 23rd (Srutavidya), 56th (bhaktimAn) and the 48th (SuddhasatvamayAkrti)) nAmAs.
 
@@ -2949,7 +2949,7 @@ jitAkshAya namaH PraNAmams to svAmi DeSikan, who had mastery over his indriyams 
 
 dIrga-bandhumate namaH
 
-[[P158]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P158]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 153 Salutations to svAmi DeSikan, who has a long line of relatives steeped in sadAcAram, AcArya bhakti ubhaya vedAnta SrI and bhagavad kaimkarya SrI!
 
@@ -2963,7 +2963,7 @@ dayALave namaH PraNAmams to the most compassionate AcAryan, svAmi DeSikan! Witho
 
 SAsitre namaH Salutations to svAmi DeSikan, who corrected SishyAs, who consciously swerved from the paths laid out by Saastrams!
 
-[[P159]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P159]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 154 He chided them or encouraged them to perform prAyaScittams (atonement rites) to get back to the path of sadAcAram.
 
@@ -2975,7 +2975,7 @@ SishyANAm buddhipurva-skhalitye sati, tarjana-prAyaScitta - pravartanAdibhiH SAs
 
 sarva-hitAcaraNa–tatparAya namaH
 
-[[P160]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P160]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 155 PraNAmams to svAmi DeSikan, who was intent on all who sought his rakshaNam to attain the same hitam of mukti (Moksham) that he became eligible for!
 
@@ -3002,13 +3002,13 @@ sarve bhadrAH guNAH syuH ।
 The saptati ratnamAlika refers to this mahA gurutvam of svAmi
 
 DeSikan with the padam: "आचर्यत्वोपयुक्ता: (AcAryatvopayuktAH)".  
-इति ौीशैलपूर्णकुलतिलक चतुर्वेद-शतबतु ौीकुमारताताचार्य-नन्दनस्य  
-ौीभगविामानुज-सिद्धान्त-निर्द्धारण -विजयद्वजस्य सर्वतन्त्रस्वतन्त्र-  
-[[P161]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+इति श्रीशैलपूर्णकुलतिलक चतुर्वेद-शतबतु श्रीकुमारताताचार्य-नन्दनस्य  
+श्रीभगविामानुज-सिद्धान्त-निर्द्धारण -विजयद्वजस्य सर्वतन्त्रस्वतन्त्र-  
+[[P161]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 156
 
-वेदान्तचार्य - दासानुदासापरनामधेयस्य ौीवेङ्कटाचार्यस्य कृतिषु  
+वेदान्तचार्य - दासानुदासापरनामधेयस्य श्रीवेङ्कटाचार्यस्य कृतिषु  
 आचार्यगुणादर्शे उत्तर पञ्चासत् समाप्तश्चायं मन्थ:  
 
 iti SriSailapUrNakulatilaka caturveda Satakratu SrIkumAratAcArya nandanasya SrI bhagavat rAmAnuja siddhAnta nirddhAraNa vijayadvajasya sarvatantra svatantra vedAntacArya dAsAnudAsAparanAmadheyasya SrI venkATAcAryasya krtishu AcAryaguNAdarSe uttara pancAsat samAtaScAyam grantha: Swami Desikan - Sriranga Pattinam, Karnataka
@@ -3017,7 +3017,7 @@ Meaning:
 
 Thus, the grantham commenting on the uttara pUrva pancASat on the divya nAmAs of svAmi DeSikan named AcArya guNAdarSam has been
 
-[[P162]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P162]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 157 completed by the dAsAnu dAsan of svAmi DeSikan bearing his name (SrI VenkaTAcAryan); aDiyEn is engaged in the establishment of the victory flag of SrI Bhagavat RaamAnuja siddhAntam in all directions and is the son of SrI Saila pUrNa-kula tilaka, caturvedi Satakratu SrI KumAra tAtaAcAryar.
 
@@ -3036,7 +3036,7 @@ gold! (उरुक्किवैत्त अपरञ्चि तङ्क�
 
 Swami Desikan
 
-[[P163]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P163]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 158
 
@@ -3056,7 +3056,7 @@ svarNa varNam, AjAnu bAhutvam and puNDarIka nayanam are the marks of a MahA Puru
 
 Swami Desikan
 
-[[P164]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P164]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 159
 
@@ -3070,7 +3070,7 @@ vyAkhyAmudrAnkita-karAmbujAya namaH PraNAmams to SvAmi Desikan's lotus-like righ
 
 Swami Desikan
 
-[[P165]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P165]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 160
 
@@ -3097,7 +3097,7 @@ sankIrtayedanudinam sarva-pApApanuttaye ॥
 
 Further, the author cites two more ishTa prApti phalans that are obtained by reciting svAmi DeSikan's ashTottara Sata nAmAvaLi
 
-[[P166]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P166]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 161 When one recites even one of the nAmAs one time after receiving it as
 
@@ -3111,7 +3111,7 @@ Swami Desikan
 सादात् देशिकेन्द्रस्य भुक्ति मुक्ति समश्नुते॥  
 paThannAmaSatam bhaktyA SrutvA gurumukhAmbujAt ।  
 prasAdAt deSikendrasya bhukti mukti samaSnute ॥  
-[[P167]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P167]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 162
 
@@ -3138,7 +3138,7 @@ Meaning:
 
 aDiyEn bows before the VedAnta Guru, who has protected ubhaya vedAntam from the Veda bAhya kudrshTis, driven away his opponents
 
-[[P168]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P168]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 163 from paramatams with his masterly attacks through his vAdams (SatadUshaNI, paramata bhangam, sarvArtha siddhi) and he has been honored by the great VedAntic scholars of his times like SrI sudarSana sUri, PiLLai LokAcAryar et al.
 
@@ -3166,7 +3166,7 @@ Meaning:
 
 aDiyEn is the son of tAtAcArya svAmi, who had performed 100 yaj~nams and was entitled to carry the title of "Sata kratu". aDiyEn has created this grantham about the kalyANa guNams of svAmi DeSikan, which reflects these guNams as a mirror. Oh dear VidvAns of
 
-[[P169]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P169]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 164 good will! May you all read and write about these guNams (lekhana paThanam) and protect this grantham always!
 
@@ -3180,7 +3180,7 @@ This grantham was created by VidvAn SrI VenkaTAryar during the PaurNami dinam of
 
 Swami Desikan in Kannadi Arai
 
-[[P170]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P170]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 165
 
@@ -3200,11 +3200,11 @@ Meaning:
 
 VedAnta VidvAn SrI VenkatAcAryar, the son of tAtAryar created this grantham to chase away the tApams of the human beings whirling about in the whirlpools of the fierce ocean of samsAram. He described the tranquil ocean of nectar, which is constituted by the sacred names of svAmi DeSikan.
 
-॥ौी निगमान्तदेशिक-नामाष्टोत्तरशत-नामावळिः सम्पूर्णम्॥  
+॥श्री निगमान्तदेशिक-नामाष्टोत्तरशत-नामावळिः सम्पूर्णम्॥  
 
 SrI nigamAntadeSika – nAmAshTottaraSata-nAmAvaLiH sampUrNam svAmi DeSikan tiruvaDigaLE SaraNam, dAsan, Oppiliappan Koil VaradAchAri Sadagopan
 
-[[P171]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P171]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 166
 
@@ -3286,7 +3286,7 @@ Ta Tha Da Dha Na
 
 ta tha da dha na
 
-[[P172]] ौी निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
+[[P172]] श्री निगमान्तदेशिक-नामाष्टोत्तरशत नामावळिः  
 
 SrI nigamAntadeSika nAma ashTottara Sata nAmAvaLiH 167
 
