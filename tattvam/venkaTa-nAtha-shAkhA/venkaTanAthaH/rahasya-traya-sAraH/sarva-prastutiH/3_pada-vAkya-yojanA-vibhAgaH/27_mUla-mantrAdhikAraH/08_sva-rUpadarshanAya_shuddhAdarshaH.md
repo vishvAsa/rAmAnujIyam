@@ -1217,11 +1217,6 @@ His **being** the śeṣī,
 सोपाधिकशेषित्वप्रदातृत्वमित्यर्थः
 </details>
 
-<details><summary>परकाल-यतिः - सार-प्रकाशिका-सङ्ग्रहः</summary>
-
--
-</details>
-
 <details><summary>विजय-राघवः (क)</summary>
 
 **मुन्दॆ ११ गुणगळु लुप्त-चतुर्थियिन्द सोरुवुवॆन्दु हेळल्पडुवुवु.** 
@@ -1270,6 +1265,11 @@ His **being** the Seshī under all conditions and at all times and to all,
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
 अदिऩुडैय निरुपाधिकत्वनित्यत्व सर्वविषयत्वङ्गळिति । उपाधियुम्, कालपरिच्छित्तियुम्, विषयपरिच्छित्तियुम् इल्लामैयाले ऎऩ्ऱु करुत्तु।
+</details>
+
+<details><summary>परकाल-यतिः - सार-प्रकाशिका-सङ्ग्रहः</summary>
+
+-
 </details>
 
 <details><summary>विजय-राघवः (क)</summary>
