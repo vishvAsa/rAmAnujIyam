@@ -81,7 +81,6 @@ El capítulo sobre la forma en que uno **debe conducirse** después de Prapatti.
 (सा।सं) इत्थं प्रासङ्गिकमधिकारं परिसमाप्य कृतकृत्याधिकारोपक्षिप्तमुत्तरकृत्यविशेषम्॥।
 </details>
 
-
 <details><summary>विजय-राघवः (क) - अवतारिका [यान्त्रिकम्]</summary>
 
 श्रीमते श्रीनिवासमहादेशिकाय नमः
@@ -110,7 +109,6 @@ El capítulo sobre la forma en que uno **debe conducirse** después de Prapatti.
 उत्तरकृत्यम्, सन्तोषः, प्रवचनम्, श्रवणम्, शिक्ष
 </details>
 
-
 <details><summary>English</summary>
 
 The prapanna, with his eyes fixed on the absence of his own responsibility (bhara)  
@@ -134,7 +132,6 @@ y en aras de deleite (en el disfrute de las cualidades auspiciosas de Bhagavān)
 frecuentemente estudia vedānta con buenos hombres,  
 Enseña las expresiones dulces y nobles (de tales como Alvars), siempre y también escucha a ellos.
 </details>
-
 
 <details><summary>मूलम् (सं॰प॰)</summary>
 
@@ -384,3 +381,8 @@ Enseña las expresiones dulces y nobles (de tales como Alvars), siempre y tambi�
 मुन्दॆ ई श्लोकवन्नु ऒन्दु महावाक्यद मूलक विस्तारवागि उपपादनॆ माडुत्तारॆ. इष्टु दॊड्ड वाक्यद अवगाहनॆयु स्वल्प कष्टतरवादुदरिन्द, ई वाक्यवन्नु विभजनॆ माडि ग्रहिसतक्कद्दागिरुत्तदॆ. मॊदलु वाक्यदल्लि हेळुव अंशगळिगॆ अनेक द्राविडप्रबन्धादि प्रमाणगळन्नुदाहरिसि कॊनॆगॆ “मुन्नडि पार्त्तु नडक्कवुम्” ऎम्बल्लिगॆ ऒन्दु अभिप्रायवु मुगियुवदरिन्द अल्लिगॆ ऒन्दु वाक्यवागि भाविसबहुदु. ई वाक्यदल्लि उत्तरकृत्यस्थितिप्रकारवु हेळल्पडुत्तदॆ.
 </details>
 
+<details><summary>श्रीधरः (त)</summary>
+
+**(प्रपत्तिक्कुप् पिऩ्ऩर् उळ्ळ कडमैगळैक् कूऱुम् अदिगारम्)**  
+प्रपत्तियैक् कैक्कॊण्ड ऒरुवऩ्, कण्णाल् काणक्कूडिय इन्द वाऴ्क्कै मऱ्ऱुम् काण इयलाद मोक्ष वाऴ्क्कै आगिय इरण्डैप् पॊऱुत्तवरैयिल्, तऩदु पॊऱुप्पु नीङ्गियदु ऎऩ्बदिल् माऱाद सिन्दऩै कॊण्डुळ्ळाऩ्। अवऩ् तऩदु उडल् विऴुंवरैयिल् सॆय्वदु ऎऩ्ऩवॆऩिल् – ऎन्दविदमाऩ दोषमुम् इऩ्ऱि इऩिमैयाग उळ्ळ तऩदु वाऴ्नाळै, तऩदु मऩमगिऴ्वुक्काग, साऩ्ऱोर्गळुडऩ् कूडि निऩ्ऱु, श्रीभाष्यत्तै ऎप्पोदुम् आराय्न्दबडि उळ्ळाऩ्। सॆविगळुक्कु इऩ्बम् अळिप्पदाऩ आऴ्वार्गळिऩ् पासुरङ्गळै ऎप्पोदुम् अऩुसन्दाऩम् सॆय्दबडि उळ्ळाऩ्। इवऱ्ऱै मऱ्ऱवर्गळुक्कुम् कूऱुगिऱाऩ्।
+</details>

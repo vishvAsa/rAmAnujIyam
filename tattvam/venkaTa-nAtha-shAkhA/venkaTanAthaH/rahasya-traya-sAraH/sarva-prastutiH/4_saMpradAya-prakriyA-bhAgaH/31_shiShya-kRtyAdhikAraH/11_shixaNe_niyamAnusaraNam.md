@@ -1,6 +1,7 @@
 +++
 title = "११ शिक्षणे नियमानुसरणम्"
 +++
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 केट्टुच् चॊल्लच्चॆय्दे 
@@ -84,7 +85,6 @@ y luego **aprender** la naturaleza esencial del yo".
 
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > ‘‘प्रणिपत्याभिवाद्य च’’(विष्णुपुराणम् १-१-१) 
@@ -130,7 +130,6 @@ y **le hizo saludos** (abhivadya).
 
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इत्य्-आदिगळिऱ् सॊल्लुगिऱ मुऱैय् ऒऴियक् केट्टुच् चॊल्लुम् आगिल्  
@@ -170,7 +169,6 @@ como alguien que **lleva** joyas hechas con el dinero **que se le da** junto con
 y **se lo da** a un pobre junto con el dinero.  
 **Recibir** tal regalo **se considera** como algo repugnante.)
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -215,8 +213,6 @@ y **se lo da** a un pobre junto con el dinero.
 
 </details>
 
-
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > १९‘‘यश् चाधर्मेण **विब्रूते**  
@@ -260,7 +256,6 @@ de estos dos, uno **morirá** o **llegará a odiar** al otro"
 
 como **se dice** aquí, incluso **puede tener** consecuencias malignas.
 </details>
-
 
 <details><summary>मूलम्</summary>
 

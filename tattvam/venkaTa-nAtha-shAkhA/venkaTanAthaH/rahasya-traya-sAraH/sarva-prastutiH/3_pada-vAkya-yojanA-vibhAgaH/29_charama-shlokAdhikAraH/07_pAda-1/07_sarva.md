@@ -1,6 +1,7 @@
 +++
 title = "०७ सर्व"
 +++
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सर्व-शब्दत्ताले स-परिकरम् आऩ निलैयै विवक्षिक्किऱदु। 
@@ -11,7 +12,6 @@ title = "०७ सर्व"
 सर्व-शब्देन स-परिकरता-रूप-स्थितिर् विवक्ष्यते ; 
 </details>
 
-
 <details><summary>English</summary>
 
 The word sarva (all) **suggests** that (these dharmas) **have** certain accessories or aṅgas. 
@@ -21,7 +21,6 @@ The word sarva (all) **suggests** that (these dharmas) **have** certain accessor
 
 La palabra sarva (todos) **sugiere** que (estos dharmas) **tienen** ciertos accesorios o aṅgas.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -120,7 +119,6 @@ La palabra sarva (todos) **sugiere** que (estos dharmas) **tienen** ciertos acce
 
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 धर्म-परिकरङ्गळैयुम् धर्मम् ऎऩ्ऱु सॊल्लक् कुऱैय् इल्लैय् इऱे।
@@ -132,7 +130,6 @@ La palabra sarva (todos) **sugiere** que (estos dharmas) **tienen** ciertos acce
 नास्ति हि क्षतिः । 
 </details>
 
-
 <details><summary>English</summary>
 
 There **is** certainly no impropriety in **calling** the accessories to dharma by the word dharma. 
@@ -142,7 +139,6 @@ There **is** certainly no impropriety in **calling** the accessories to dharma b
 
 Ciertamente **no hay** ninguna impropiedad en **llamar** a los accesorios del dharma con la palabra dharma.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -220,7 +216,6 @@ Ciertamente **no hay** ninguna impropiedad en **llamar** a los accesorios del dh
 अयम् अङ्गिनां नाना-धर्माणां कार्त्स्न्यं वक्ति । 
 </details>
 
-
 <details><summary>English</summary>
 
 If (on the other hand) **we interpret** the word "sarva" (all) as the opposite of 'one',  
@@ -232,7 +227,6 @@ it **would indicate** the manifoldness of the aṅgīs (the dharmas themselves).
 Si (por otro lado) **interpretamos** la palabra "sarva" (todos) como lo opuesto a "uno",  
 **indicaría** la diversidad de los aṅgīs (los dharmas mismos).
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -311,7 +305,6 @@ Si (por otro lado) **interpretamos** la palabra "sarva" (todos) como lo opuesto 
 मोक्षार्थतया शास्त्र-विहितानां सपरिकराणां नाना-प्रकाराणाम् उपासनानां सर्वेषां प्रतिपादने तात्पर्यम् । 
 </details>
 
-
 <details><summary>English</summary>
 
 Though the word dharma **is** used without any qualification or restriction,  
@@ -327,7 +320,6 @@ sin embargo, lo que **se pretende** (con la palabra) aquí **es** los diversos t
 **prescrito** para **el logro** de mokṣa en los śāstras con todos sus accesorios  
 (tipos de **meditación** como dahara vidyā, sadvidyā y Śāṇḍilyavidyā).
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -385,6 +377,17 @@ sin embargo, lo que **se pretende** (con la palabra) aquí **es** los diversos t
 
 </details>
 
+<details><summary>माडभूषणं कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+श्रीमद्रॆहस्यत्र्रयसारे
+
+“सर्वधर्म्मा” शब्दार्थ माह
+
+“धर'मावदु? शास्त्रमे कॊण्डरियनेण्षियिरुक्ळुम स्ररुषार्थसाधनम् “धर्मान्? अ. आ @ ऎन्लिर बहुनचनत्ताले अभिमतसाथनमाहॆ शास क्रै चोदितज्ञळान धर्मङ्गळुडैय बाहु ळृत्तॆ ज्हॊल्लुहिरदु. सर्वशब्दत्ताले सपरिकरमान सिलैय्यि विवक्षिक्किरदु. धर्मसरिकरज्ग ळैयुम् धर्ममॆन्रु शॊल्लक्कुरैयिल्लॆ 4यंरे. इस्पर्वशब्दत्तै निकशब्द प्रतिसम्बन्धियाह योजिक्कुम्पोदु इदु अजूहळान नानाधर्मज्गळिनुडैय कार्फ्स्मन्यत्तै च्लॊल्लुहिरदु. इप्पडि पॊदुविले शॊन्ना लुम्, इच्लुप्रुकरण वशत्ताले मोक्लार्थमाह शास्त्रनिहितज्ञ ळाय्, नानाप्रकारज्गळान “हासनज्ञ ळॆ.यॆल्लाम् शॊल्लुहैयिले तात्स्रर्यम्.
+
+इतराभिस्रायान् निराकरोति.
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पुरुषोत्तमत्व-ज्ञानम्  
@@ -395,7 +398,6 @@ sin embargo, lo que **se pretende** (con la palabra) aquí **es** los diversos t
 
 पुरुषोत्तमत्व-ज्ञानस्य सर्व-विद्योपकारक-तत्त्व-ज्ञान-मात्रतया 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -412,7 +414,6 @@ El **conocimiento** de Puruṣottama (que **es muy elogiado** en el Gitā Cap. X
 como **conduciendo** simplemente al **conocimiento** de la Verdad o Realidad  
 que **es** de ayuda para todos los vidyās o formas de **meditación**;
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -468,6 +469,29 @@ que **es** de ayuda para todos los vidyās o formas de **meditación**;
 
 </details>
 
+<details><summary>माडभूषणं कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+पुरुसोत्तमत्वज्ञ्ञानं सर्रविद्यहळुक्कुम् उपकारमान तत्वज्ञानमात्रमाहवुम् अवतार रहस्यचिन्हनम् अनुष्मिक्कर उपासनादिहळुडै य शीघ्र निष्पत्ति हेतुवाहवुवा् देशवासादिहळ् । पायवनिरोधि पापक्सय हेतुक्कळाय्क्कॊण्डु उपाय निष्टादकज ळाहवुम्, अ्रीगीताभाष्यादिहळिले समर्थिक्कॆ पयाले इवत्तॆ, ळि साक्टान्कोप्लोसपायज्ल
+
+वात अव्. डाल् ना
+
+चरमश्कोळकद पूर्वार्ध विवरणॆ.
+
+"सर्वधर्मान्' शब्दार्थ.
+
+(सर्वधर्मानित्यादि) धर्ममावदु - धर्मवॆन्दरॆ शास्त्रनेकॊण्डु इत्यादि - आलौ कक श्रेयस्साधनताकत्सम् धर्मम् - अलौकिक अन्दरॆ शास्ट्रेतर प्रत्यक्ष- अनुमानगळिगॆ गोचरवल्लदागि, शास्त्रदिन्दले तिळियतक्टदु ऎन्दर्थ. यॆज्ञयागादिगळू, अवुगळल्लि आ षयोगि सुव व्रीहि, पुकोडाशॆ, आज्यमॊदलादवु प्रत्यक्षगळागिद्दरू, आ यज्ञा नुष्मानदिन्द पडॆयल्ल डुव स्वर्गादिफलगळु' प्रत्यक्षवल्लदॆ शास्त्रदिन्दले तिळियल्पडुत्तवॆ. आद्दरिन्द धर्मवु शास्त्रदिं दले तिळियल्पडतक्क पुरुषार्थक्कॆ साधन, धर्मान् - धर्मगळु ऎम्ब बहुवचनवु अभिमत- इष्टार्थसाधनवागि शास्त्रचोदिकगळाद धर्मगळ बाहुळ्ळ्यवन्नुु तिळिसुत्तदॆ. सर्वशब्द तााले इत्यादि सर्वशब्ददिन्द आ धर्मगळ अङ्गगळु तिळिसल्पडुत्तवॆ. धर्म परिकरङ्गळ्ळॆयुवु* - इत्यादि धर्मगळ आङ्गगळन्नू धर्मवॆन्दु व्यपदेशिसुवुदक्कॆ बाधॆकविल्ल. इस्सर्वशब्द त्रै — इत्यादि ई सर्वशब्दवन्नु "मामेकं' ऎम्बल्लि हेळुव “एक”. शब्दक्कॆ प्रतिसम्बन्धियागि योजिसुवाग, इदु अङ्गिगळाद अनेक धर्मगळ इात्प ऎत्त समूहवन्नु तिळिसुत्तदॆ. इप्पडि पॊदुनिले शॊ न्हालुम् - हीगॆ सामान्यवागि हेळिदरू, इङ्गु प्रकरणनशात्ताले - इत्यादि इल्लि मोका र्थवाद प प्रकरणक्कॆ अनुगुणवागि, मोक्सार्थवागि : शास्त्रविहितगळागि अङ्गगळॊडनॆ कूडिद नाना प्रकारगळाद पासनगळन्नॆल्ला हेळुवुदरल्लि तात्पर्य. ।
+
+पुरुषोत्तमत्त ज्ञानम् - इत्यादि पुरुषोत्तमत्त्वज्ञानवु":सर्नविद्यगळिगू उपकार कवाद तत्वज्ञौनमात्रनागियू, अवतार रहॆस्कचिन्तनवु अनुष्ठिसुव उपासनादिगळु शीघ्रवागि
+
+चरमश्लोकाधिकारः . 1048
+
+ळाक्ळि ' आज बहुत्व निषयवतान बहुवचनत्ताले निवत्तिक्टिरदॆन्नॆ , उचितमन्रु “नाना 'शब्दादि भेदात्' “ऎन्नि रपडिये इनैयॊ- (ओयवुम्म् सद्रि द्या दहर विदा दि भेदत्त ले अङ्गि बहुत म् किडक्क याल् इब ) हुवचनं सार्थम्. अङ्गिबहुत्त तॆ शै युवक्परिकर ऒहु त्हतॆ युव् कूड नूतन निरोधनिल्लॆ.
+</details>
+
+<details><summary>श्रीधरः (त)</summary>
+
+पुरुषोत्तमऩैक् कुऱित्त ञाऩम् (पुरुषोत्तम विद्यै – कीदै अत्यायम् ११) ऎऩ्बदे अऩैत्तु विद्यैगळुक्कुम् उदवियाग उळ्ळ तत्वञाऩत्तै अळिक्कवल्लदु ऎऩ्ऱुम्, अवऩुडैय अवतारत्तैक् कुऱित्तु अऱिदल् ऎऩ्बदु उपासऩैगळुडैय पलऩाऩ अवऩै विरैवाग अळिप्पदऱ्कुक् कारणम् ऎऩ्ऱुम्, इत्तगैय उपासऩैगळुक्कुत् तडैयाग उळ्ळ पाबङ्गळै पोक्कवल्ल कारणङ्गळाग तिव्यदेशङ्गळिल् वचित्तल् मुदलाऩवै उळ्ळदाल् उपासऩैक्कु अवै एदुवाग उळ्ळऩ ऎऩ्ऱुम् कीदाभाष्यम् मुदलाऩवऱ्ऱिल् अरुळिच्चॆय्यप्पट्टदु। इवऱ्ऱै मोक्षत्तिऱ्काऩ नेरडियाऩ कारणङ्गळ् ऎऩ्ऱु कॊण्डु, इवऱ्ऱैयुम् धर्मङ्गळ् ऎऩ्ऱु पऩ्मैयिल् कूऱप्पट्ट धर्मङ्गळिल् अडङ्गुम् ऎऩ्ऱु उरैक्क इयलादु (कारणम् इवै उपासऩै पोऩ्ऱु मोक्षत्तिऱ्काऩ नेरडियाऩ उपायङ्गळ् अल्ल). ब्रह्मसूत्रम् (३-३-५६) - नाना सप्तादि पेदात् – पॆयर्गळ् वॆव्वेऱाग उळ्ळदाल् ब्रह्मविद्यैगळुम् वेऱुबट्टवै आगुम् – ऎऩ्बदऱ्कु एऱ्प, सत्विद्यै, तहरविद्यै ऎऩ्ऱु पलविदमाऩ विद्यैगळ् उळ्ळदाल्, “धर्मान्” ऎऩ्ऱु पऩ्मैयिल् कूऱप्पट्टदु ऎऩ्ऱु करुत्तु। आग अङ्गिगळुम् (उपासऩैगळ्), अदऩ् अङ्गङ्गळुम् पलवाग उळ्ळदाल्, “धर्मान्” ऎऩ्ऱु पऩ्मैयिल् कूऱप्पट्टदु ऎऩ उरैत्तालुम् तवऱिल्लै।
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -479,7 +503,6 @@ que **es** de ayuda para todos los vidyās o formas de **meditación**;
 
 अवतार-रहस्य-चिन्तनस्यानुष्ठीयमानोपासनादीनां शीघ्रनिष्पत्ति-हेतुतया, 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -493,12 +516,10 @@ el **conocimiento** de la verdad **concerniente** a los avatares (de Bhagavān) 
 como la causa de que los upāsanas **adoptados** **rindan** su fruto rápidamente,
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 अवताररहस्यचिन्तनम् अनुष्ठिक्किऱ उपासनादिगळुडैय शीघ्रनिष्पत्तिहेतुवागवुम्, 
 </details>
-
 
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
@@ -529,7 +550,6 @@ como la causa de que los upāsanas **adoptados** **rindan** su fruto rápidament
 देश-वासादीनाम् उपाय-विरोधि-पाप-- क्षय-हेतुत्व-मुखेनोपाय-निष्पादकतया च 
 </details>
 
-
 <details><summary>English</summary>
 
 **residence** in places where there **are** temples of Nārāyaṇa and the like  
@@ -545,7 +565,6 @@ también **se muestra** que **hacen** que las upāsanas sean efectivas
 por la **eliminación** o **extinción** de esos pecados  
 que **están** en el camino de los upāsanas **que dan** fruto.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -582,7 +601,6 @@ que **están** en el camino de los upāsanas **que dan** fruto.
 श्री-गीता-भाष्यादिषु समर्थितत्वाद् 
 </details>
 
-
 <details><summary>English</summary>
 
 (all this) **is** conclusively **shown** in (Śrī Rāmānuja's) Gitābhāṣya and elsewhere.  
@@ -596,7 +614,6 @@ Therefore ...
 
 Por lo tanto ...
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -620,7 +637,6 @@ Por lo tanto ...
 एतेषां साक्षान्-मोक्षोपायत्वापादन-पूर्वम् अङ्गि-बहुत्व-विषयकेण बहुवचनेना विवक्षा-वर्णनं नोचितम् । 
 </details>
 
-
 <details><summary>English</summary>
 
 it **is not** proper to **consider** them as direct and primary means of **attaining** mokṣa  
@@ -636,7 +652,6 @@ y **afirmar** que la forma plural de dharma, es decir, dharmān **se usa** para 
 (porque ellos **son** sólo causas mediatas de mokṣa  
 y no causas directas como las upāsanās).
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -750,7 +765,6 @@ y no causas directas como las upāsanās).
 इदं बहुवचनं सार्थम् । 
 </details>
 
-
 <details><summary>English</summary>
 
 This plural form dharmān **is** significant in as much as it refers to such different and many vidyās, as Śāṇḍilya vidyā and dahara vidyā  
@@ -770,12 +784,10 @@ porque **se ha dicho**
 > “Los vidyās **son** muchos, así como sus nombres y cosas similares **son** diferentes."
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 ‘‘नानाशब्दादि भेदात्’’(ब्रह्मसूत्रम् ३-३-५६) ऎऩ्गिऱबडिये इवैयॊऴियवुम् सद्विद्या - दहरविद्यादिभेदत्ताले अङ्गिबहुत्वङ्गिडैक्कैयाल् इब् बहुवचनम् सार्थम्।
 </details>
-
 
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
@@ -831,7 +843,6 @@ porque **se ha dicho**
 न विरोधः ॥  
 </details>
 
-
 <details><summary>English</summary>
 
 There **is no** impropriety  
@@ -845,7 +856,6 @@ and of the aṅgas or their accessories.
 incluso si **tomamos** el plural para **significar** la diversidad de los aṅgī (formas de meditación)  
 y de los aṅgas o sus accesorios.
 </details>
-
 
 <details><summary>मूलम्</summary>
 

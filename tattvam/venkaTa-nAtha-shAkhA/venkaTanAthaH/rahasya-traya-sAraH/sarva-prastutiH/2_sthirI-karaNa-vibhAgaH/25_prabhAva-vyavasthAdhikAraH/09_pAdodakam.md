@@ -2,6 +2,7 @@
 title = "०९ पादोदकम्"
 
 +++
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > ‘‘तत्-पादाम्ब्व् अतुलं तीर्थम्’’ 
@@ -16,7 +17,6 @@ title = "०९ पादोदकम्"
 इत्य्-एतद् अपि  
 प्राप्त-विषये गुणाधिक्यं प्रतिपादयति । 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -37,7 +37,6 @@ La **oración**
 
 Solo **asigna** un mérito superior cuando **se debe**.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -101,6 +100,11 @@ Solo **asigna** un mérito superior cuando **se debe**.
 
 </details>
 
+<details><summary>श्रीधरः (त)</summary>
+
+तत् पादाम्ब्वदुलम् तीर्त्तम् – अन्द अडियारिऩ् तिरुवडिगळुडऩ् तॊडर्बु कॊण्ड नीर् पुण्यदीर्त्तमागिऱदु – ऎऩ्ऱ वरियिऩ् मूलम्, सरियाऩ निलैयिल् मट्टुमे अत्तगैय पुण्णियत्तऩ्मै एऱ्पडुम् ऎऩ्ऱु अऱियवेण्डुम्। अदावदु ऒरुवऩ् नारायणऩ् विषत्तिल् मट्टुमे मिगुन्द निष्टैयुडऩ् कूडियवऩाग इरुन्दाल् मट्टुमे, अवऩदु पादङ्गळुडऩ् तॊडर्बु कॊण्ड नीराऩदु, पुण्णिय तीर्त्तङ्गळैक् काट्टिलुम् मेऩ्मैयाऩदाग आगिऱदु; अवऩुडैय पादङ्गळिल् तऱ्सॆयलाग वन्दु पट्ट नीराऩदु अव्विदम् आवदिल्लै ऎऩ्ऱु करुत्तु।
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 +++(आचार्यादिषु)+++ पादोदकं तीर्थम् आगच् चॊऩ्ऩ विषयत्तिल्  
@@ -114,7 +118,6 @@ Solo **asigna** un mérito superior cuando **se debe**.
 नारायणैक-निष्ठत्वे सति  
 तत्-सर्वाधिक-तीर्थम् इत्य् उक्तं भवति ; 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -169,7 +172,6 @@ Si **hay** una **devoción** exclusiva a Nārāyaṇa en la persona,
 
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अल्लदु भागवतऩ्-उडैय पादत्तिले  
@@ -183,7 +185,6 @@ Si **hay** una **devoción** exclusiva a Nārāyaṇa en la persona,
 अतुलं तीर्थम् इत्य् उक्तं भवेत् । 
 </details>
 
-
 <details><summary>English</summary>
 
 It does not refer to such things as impure water  
@@ -195,7 +196,6 @@ which may, by chance, come into contact with his feet.
 **No se refiere** a cosas como agua impura  
 lo que **puede**, por casualidad, **entrar en contacto** con sus pies.
 </details>
-
 
 <details><summary>मूलम्</summary>
 

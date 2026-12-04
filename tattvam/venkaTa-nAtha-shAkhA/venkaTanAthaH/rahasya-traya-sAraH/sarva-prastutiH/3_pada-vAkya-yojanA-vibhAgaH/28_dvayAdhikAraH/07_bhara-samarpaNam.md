@@ -1,6 +1,7 @@
 +++
 title = "०७ भर-समर्पणम्"
 +++
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इश् श्लोकम् स्व-रूप--समर्पण-परम् आऩालुम्  
@@ -13,7 +14,6 @@ title = "०७ भर-समर्पणम्"
 अत्रोच्यमानं भर-समर्पणं  
 तद्-अनुप्रविष्टम् । 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -34,7 +34,6 @@ the **surrender** of the **responsibility** or burden of **protection**
 which **is described** here  
 **is contained** within it. 
 </details>
-
 
 <details><summary>मूलम्</summary>
 

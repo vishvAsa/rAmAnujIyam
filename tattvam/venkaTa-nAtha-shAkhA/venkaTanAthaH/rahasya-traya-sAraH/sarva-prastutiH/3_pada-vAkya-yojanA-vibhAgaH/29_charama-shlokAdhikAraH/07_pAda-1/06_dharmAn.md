@@ -22,7 +22,6 @@ title = "०६ धर्मान्"
 धर्मो नाम - शास्त्रैक-समधिगम्यं पुरुषार्थ-साधनम् । 
 </details>
 
-
 <details><summary>English</summary>
 
 Dharma **is** a means of **attaining** an object  
@@ -34,7 +33,6 @@ which **can be understood** solely from the śāstra.
 Dharma **es** un medio para **alcanzar** un objeto  
 que **puede entenderse** únicamente desde el śāstra.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -100,6 +98,12 @@ que **puede entenderse** únicamente desde el śāstra.
 
 </details>
 
+<details><summary>श्रीधरः (त)</summary>
+
+**सरमच्लोकत्तिऩ् मुदल् भागत्तिऩ् विळक्कम् “सर्वधर्मान्” ऎऩ्बदऩ् विळक्कम्**  
+“धर्मम्” ऎऩ्ऩुम् सॊल्लाऩदु, शास्त्रङ्गळ् (वेदङ्गळ्) मूलमाग मट्टुमे अऱियप्पडक्कूडिय उयर्न्द पलऩैत् तरुगिऩ्ऱ उपायत्तैक् कुऱिक्कुम्। “धर्मान्” ऎऩ्ऱु पऩ्मैयिल् कूऱुवदऩ् मूलम्, विरुम्बुगिऩ्ऱ पलऩै अळिप्पदऱ्कु एऱ्ऱ उपायमागच् चास्त्रङ्गळिल् पल धर्मङ्गळ् विधिक्कप्पट्टुळ्ळऩ ऎऩ्बदु उणर्त्तप्पडुगिऱदु। “सर्व” ऎऩ्ऩुम् सॊल्लाऩदु, अन्द धर्मङ्गळ् अऩैत्तुम् अवऱ्ऱिऩ् अङ्गङ्गळुडऩ् कूडियुळ्ळदैक् कुऱिक्कुम्। धर्मङ्गळुक्कु अङ्गङ्गळाग उळ्ळवऱ्ऱैयुम् धर्मङ्गळ् ऎऩ्ऱु कूऱुवदिल् तवऱिल्लै अल्लवो? “माम् एक” ऎऩ्बदिल् उळ्ळ “एक = ऒऩ्ऱु” ऎऩ्ऩुम् सॊल्लुक्कु ऎदिर्मऱैयाग “सर्व” ऎऩ्बदै वैत्तु नोक्कुम्बोदु, इदु अङ्गिगळाग उळ्ळ पलविदमाऩ धर्मङ्गळुडैय मुऴुमैयैक् कुऱिक्कुम्। “धर्म” ऎऩ्ऩुम् सॊल् पॊदुवाऩ धर्मङ्गळैक् कूऱुवदु पोऩ्ऱु इरुन्दालुम्, इन्द इडत्तिल्, मोक्षत्तिऱ्काऩ उपायङ्गळाग शास्त्रङ्गळ् कूऱुवऩवऱ्ऱै वॆळिप्पडुत्तुवदागवे उळ्ळदु; अदावदु अदऱ्कु अङ्गङ्गळाग उळ्ळ पलविदमाऩ उपासऩैगळ् कूऱप्पडुगिऩ्ऱऩ।
+</details>
+
 ## बहुत्वम्
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -113,7 +117,6 @@ que **puede entenderse** únicamente desde el śāstra.
 "धर्मान्" इति बहुवचनेनाभिमत-साधनत्वेन शास्त्र-चोदितानां धर्माणां बाहुल्यम् उच्यते । 
 </details>
 
-
 <details><summary>English</summary>
 
 The use of the plural form, dharmān, **indicates** the manifold nature of the dharmas **enjoined** in the Śāstra  
@@ -125,7 +128,6 @@ as the means of **attaining** the **desired** objects or ends.
 El **uso** de la forma plural, dharmān, **indica** la naturaleza múltiple de los dharmas **impuestos** en el Śāstra.  
 como medio para **alcanzar** los objetos o fines **deseados**.
 </details>
-
 
 <details><summary>मूलम्</summary>
 

@@ -2,6 +2,7 @@
 title = "११ उपदेशः"
 
 +++
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > ‘‘तद्-उक्ति-मात्रं मन्त्राग्र्यं’’ 
@@ -26,7 +27,6 @@ title = "११ उपदेशः"
 इत्य्-एवम्-परम् ; 
 </details>
 
-
 <details><summary>English</summary>
 
 > " His very speech should be considered as a sacred mantra ". 
@@ -44,7 +44,6 @@ Esto significa que **incluso** las palabras en el idioma vernácula **empleadas*
 **según sea necesario** para la **elevación** espiritual  
 debe **apreciarse** como tirumantra y **reflejarse**.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -75,6 +74,12 @@ debe **apreciarse** como tirumantra y **reflejarse**.
 
 </details>
 
+<details><summary>श्रीधरः (त)</summary>
+
+तदुक्तिमात्रम् मन्त्राक्रयम् – अवऩ् कूऱुवदु मन्त्रम् पोऩ्ऱदे आगुम् – ऎऩ्बदऩ् पॊरुळ् ऎऩ्ऩवॆऩ्ऱाल्, अवऩ् साधारण वाक्यङ्गळै उच्चरित्ताल् कूड, अवऱ्ऱै तिरुमन्त्रम् पोऩ्ऱु ऎण्णिक् कॊण्डु पिऩ्बऱ्ऱवेण्डुम् ऎऩ्बदागुम्। अल्लदु, अवऩ् कूऱुवदै जपम् पोऩ्ऱु कॊळ्ळामल्, ञाऩसारत्तिल्
+
+(४०) - सॊल्लुम् अविडु करुदियाम् – अवऩ् कूऱुम् परिहास वार्त्तैगळुम् वेदम् पोऩ्ऱु आगुम् – ऎऩ्ऱुम् कॊळ्ळलाम्।
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -93,7 +98,6 @@ debe **apreciarse** como tirumantra y **reflejarse**.
 
 इत्य्-एवम्-परम् । 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -150,7 +154,6 @@ It does not mean that his talk on worldly affairs is fit to be uttered as japa.
 एवं हितार्थ-वाक्यम् एव विषयः ॥ 
 </details>
 
-
 <details><summary>English</summary>
 
 The saying : 
@@ -171,7 +174,6 @@ Como los textos en el Śrutis "
 
 también **debe interpretarse** en este sentido.
 </details>
-
 
 <details><summary>मूलम्</summary>
 

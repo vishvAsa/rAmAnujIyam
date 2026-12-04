@@ -1,6 +1,7 @@
 +++
 title = "०५ उपाय-विधानम्"
 +++
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इदिल् पूर्वार्धम् उपाय-विधायकम्; 
@@ -48,7 +49,6 @@ La primera mitad de este (śloka) **ordena** el upāya,
 
 उत्तरार्धं फल-निर्देश-मुखेन विधि-शेष-भूतम् । 
 </details>
-
 
 <details><summary>English</summary>
 

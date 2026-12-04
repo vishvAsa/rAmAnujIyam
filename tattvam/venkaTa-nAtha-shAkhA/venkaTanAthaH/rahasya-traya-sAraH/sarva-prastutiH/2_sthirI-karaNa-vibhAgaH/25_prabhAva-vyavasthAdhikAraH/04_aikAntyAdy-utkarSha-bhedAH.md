@@ -2,6 +2,7 @@
 title = "०४ ऐकान्त्याद्य्-उत्कर्ष-भेदाः"
 
 +++
+
 <details><summary>English</summary>
 
 EKĀNTINS AND PARAMAIKĀNTINS:
@@ -36,7 +37,6 @@ EKĀNTIN y Paramaikantin:
 इत्य्-उक्त-रीत्या 
 </details>
 
-
 <details><summary>English</summary>
 
 As stated in the śloka :-- 
@@ -54,7 +54,6 @@ Como **se indica** en el Śloka:-
 La **devoción** exclusiva **consiste en** indiferencia a todas las demás deidades  
 y **dependiendo** de él solo ".
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -74,6 +73,14 @@ y **dependiendo** de él solo ".
 
 </details>
 
+<details><summary>श्रीधरः (त)</summary>
+
+**शरीरम् मऱ्ऱुम् मऩम् कारणमाग एऱ्पडुम् जातिगळिऩ् पेदङ्गळ् मूऩ्ऱुवगैयाऩ भागवदर्गळ्**  
+भागवदर्गळिल् कीदार्त्त सङ्ग्रहम् (२८) - ऐगान्द्यम् भगवत्येषाम् समानमदिगारिणाम् – भगवाऩिडम् मट्टुमे पक्ति ऎऩ्बदु आर्त्तऩ् अल्लाद मऱ्ऱ मूऩ्ऱुवगैयिऩरुक्कुम् समम् – ऎऩ्बदऱ्कु एऱ्प, मऱ्ऱ तेवदैगळै आरादिक्कामल् इरुप्पवर्गळ् एकान्तिगळ् आवर्। इवर्गळिल्, कीदार्त्त सङ्ग्रहम् (२९) – ज्ञानी तु परमैगान्दी – इवर्गळिल् ञाऩियाग उळ्ळवऩ् परमैगान्दि आवाऩ् – ऎऩ्बदऱ्कु एऱ्प, भगवाऩिडम् ऎन्दविदमाऩ पयऩैयुम् ऎदिर्बारामल् उळ्ळवऩ् परमैगान्दि आवाऩ्। इवर्गळिल्, अऩैत्तु सक्तियुम् कॊण्डवऩुम् अऩैवरुक्कुम् ऎजमाऩऩाग उळ्ळवऩुम् आगिय सर्वेच्वरऩिऩ् तिरुवडिगळिल् परन्यासम् सॆय्दु, अदऩ् पिऩ्ऩर् ताऩ् सॆय्युम् कैङ्कर्यत्तुक्कु मोक्षम् ऎऩ्ऱ पलऩैयुम् ऎदिर्बार्क्कामल्, भगवाऩिडम् पलऩै ऎदिर्बार्प्पवर्गळ् वट्टिक्कु पणम् कॊडुप्पवर्गळ् पोऩ्ऱे आवर् ऎऩ्बदै श्रुतिगळ् कूऱुवदै उणर्न्दु, ताङ्गळ् सॆय्युम् कैङ्कर्यम् ऎऩ्बदे कैङ्कर्यत्तिऩ् पलऩ् ऎऩ्ऱु ऎण्णियबडि उळ्ळवर्गळ् पदिऩाऱु कट्टि वरागऩ्
+
+(तूय्मैयाऩ तङ्गम्) पोऩ्ऱवर्गळ् आवर्। इदऩै उणर्न्द महरिषिगळ् महाबारदम् पोऩ्ऱवऱ्ऱिल् इप्पडिप्पट्ट परमैगान्दिगळिऩ् माहात्म्यत्तै अरुळिच् चॆय्दऩर्।
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 देवतान्तर-स्पर्शम् अऱ्ऱ्-अवर्गळ् एकान्तिगळ्। 
@@ -83,7 +90,6 @@ y **dependiendo** de él solo ".
 
 (देवतान्तर-स्पर्श-शून्या एकान्तिनः।) 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -124,7 +130,6 @@ Aquellos que **no se inclinan** ante ninguna otra deidad **son** Ekāntins
 
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अवर्गळिल् वैत्तुक्कॊण्डु 
@@ -145,7 +150,6 @@ Aquellos que **no se inclinan** ante ninguna otra deidad **son** Ekāntins
 इत्य्-उक्त-रीत्या)
 </details>
 
-
 <details><summary>English</summary>
 
 Among them 
@@ -163,12 +167,10 @@ Entre ellos
 o hombre **con devoción** suprema y exclusiva a Bhagavān,
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 अवर्गळिल् वैत्तुक्कॊण्डु ‘‘ज्ञानी तु परमैकान्ती’’(गीतार्थ-सङ्ग्रहः ३२) ऎऩ्गिऱबडिये 
 </details>
-
 
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
@@ -191,7 +193,6 @@ o hombre **con devoción** suprema y exclusiva a Bhagavān,
 प्रयोजनान्तर-स्पर्श-शून्याः परमैकान्तिनः । 
 </details>
 
-
 <details><summary>English</summary>
 
 because he does not want anything else  
@@ -206,7 +207,6 @@ Porque no quiere nada más
 
 प्रयोजनान्तरस्पर्शमुमऱ्ऱवर्गळ् परमैकान्तिकळ्। 
 </details>
-
 
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
@@ -259,7 +259,6 @@ Porque no quiere nada más
 
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अवर्गळिल् वैत्तुक्कॊण्डु  
@@ -267,7 +266,6 @@ Porque no quiere nada más
 
 सर्व-शक्तिय् आऩ शेषि-पक्कलिले भर-न्यासम् पण्णिच्  
 </details>
-
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -287,7 +285,6 @@ y entre estos últimos,
 la **devoción** suprema y exclusiva de esos  
 quien, impaciente de demora, **ha realizado** bharanyāsa al todo-poderoso Śeṣī,
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -326,7 +323,6 @@ quien, impaciente de demora, **ha realizado** bharanyāsa al todo-poderoso Śe�
 इति श्रुत्य्-अर्थं ज्ञात्वा)
 </details>
 
-
 <details><summary>English</summary>
 
 and who, understanding the truth of the śruti that  
@@ -342,7 +338,6 @@ y quién, **entendiendo** la verdad del Śruti que
 > Aquellos que **piden** otras cosas  
 son como **poner** su dinero en intereses,
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -391,7 +386,6 @@ son como **poner** su dinero en intereses,
 अस्य कैङ्कर्यस्य मोक्षम् अपि प्रयोजनत्वेनानुद्दिश्य  
 </details>
 
-
 <details><summary>English</summary>
 
 do not ask even for mokṣa as a reward  
@@ -401,7 +395,6 @@ do not ask even for mokṣa as a reward
 
 **No pidas ni siquiera** a Mokṣa como recompensa
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -441,7 +434,6 @@ do not ask even for mokṣa as a reward
 
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कैङ्कर्यैक-प्रयोजनर् आय् इरुक्कुम् अवर्गळ् उडैय परमैकान्तित्वम्  
@@ -452,7 +444,6 @@ do not ask even for mokṣa as a reward
 
 कैङ्कर्यैक-प्रयोजनानां सतां परमैकान्तित्वं षोडश-वर्ण-स्वर्ण-तुल्यम् । 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -468,12 +459,10 @@ La **devoción** suprema y exclusiva de estos hombres **es** como el oro, que **
 (Esto **significa** un centavo por ciento de pureza)
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 कैङ्कर्यैकप्रयोजनरायिरुक्कुमवर्गळुडैय परमैकान्तित्वम् षोडशवर्णस्वर्णत्तोडॊक्कुम्।
 </details>
-
 
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
@@ -567,7 +556,6 @@ La **devoción** suprema y exclusiva de estos hombres **es** como el oro, que **
 एतेषां परमैकान्तिनां माहात्म्यं प्रपञ्चयामासुः ॥ 
 </details>
 
-
 <details><summary>English</summary>
 
 The great sages who can estimate this degree of purity  
@@ -581,7 +569,6 @@ Los grandes sabios que **pueden estimar** este grado de pureza
 **han descrito**, en una duración considerable, la grandeza de estos hombres con devoción suprema y exclusiva a Bhagavān,  
 En **tratados** como el Mahābhārata.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -635,7 +622,6 @@ En **tratados** como el Mahābhārata.
 </details>
 
 <details><summary>विजय-राघवः (क)</summary>
-
 
 **इन्तह सु-वर्ण--सदृश--भागवतोत्कर्षॆय विषयदल्लि अनेक-महर्षि--सूक्तिगळुण्टु.** 
 

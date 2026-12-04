@@ -22,7 +22,6 @@ title = "१३ शास्त्रीयोपदेशः"
 विप्रलम्भक इति प्राप्तनामा, 
 </details>
 
-
 <details><summary>English</summary>
 
 If, while **revealing** the greatness of his guru,  
@@ -36,7 +35,6 @@ Si, mientras **revela** la grandeza de su gurú,
 un hombre **debe contradecir** la **enseñanza que le imparte** el guru en los śāstras,  
 él **sería** llamado **engañador**
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -73,7 +71,6 @@ un hombre **debe contradecir** la **enseñanza que le imparte** el guru en los �
 
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > ‘‘ज्यौतिषं व्यवहारं च  
@@ -96,8 +93,6 @@ un hombre **debe contradecir** la **enseñanza que le imparte** el guru en los �
 इत्य्-उक्त-रीत्या पापिष्ठश्च स्यात् । 
 </details>
 
-
-
 <details><summary>English</summary>
 
 and, **become** also a **sinner**, for it **is said**: 
@@ -119,7 +114,6 @@ contra el espíritu de los respectivos śāstras
 o aquel que **ha cometido** el pecado de **matar** a un brahmán"
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 ‘‘ज्यौतिषं व्यवहारं च प्रायश्चित्तं चिकित्सकम् । विना शास्त्रेण यो ब्रूयात् तमाहुर्ब्रह्मघातकम्’’(शेष-धर्मः) ऎऩ्गिऱ पडिये पापिष्ठऩुमाम्।
@@ -133,7 +127,6 @@ o aquel que **ha cometido** el pecado de **matar** a un brahmán"
 <details><summary>विजय-राघवः (क) [यान्त्रिकम्]</summary>
 
 **ज्योतिष्यं** - ज्योतिश्-शास्त्रवन्नू, **व्यवहारं च** - धर्म-शास्त्रवन्नू, **प्रायश्चित्तं** - प्रायश्चित्त-विधिगळन्नू, **चिकित्सतम्** -  वैद्य-शास्त्रनन्नु, **विना शास्त्रेण** - शास्त्र-पङ्तिगळन्नु त्यजिसि **यो ब्रूयात्** यावनु हेळुवनो, **तं** - अवनन्नु, **ब्रह्म-घातकम्** -  ब्रह्म-हत्यॆ माडिदवनॆन्दु, **आहुः** - शास्त्रज्ञरु हेळुवरु” - (शेष-संहितॆ) **ऎऩ्गिऱपडिये** - ऎन्दु हेळिरुव हागॆ, **पापिष्ठनुम् आम्** - पाप माडिदवनू सह आगुवनु. ऒन्दुवेळॆ इवुगळु तनगॆ आचार्यरु उपदेशिसिद अमोघार्थगळॆन्दु हेळि अवर सूक्तिगळन्नु प्रकाश-पडिसदिद्दरू चिन्तॆयिल्लवु, आदरॆ शास्त्र-पङ्तिगळिगनुगुणवागि 
-
 
 [[P086]]
 

@@ -2,6 +2,7 @@
 title = "०६ स्वाभाविक-चेष्टा-समर्पणम्"
 
 +++
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ‘‘या या चेष्टा’’ ऎऩ्ऱु पाठम् आऩालुम्  
@@ -25,7 +26,6 @@ title = "०६ स्वाभाविक-चेष्टा-समर्प�
 "तद्-अर्चनम्" इति वक्तुं शक्यम् । 
 </details>
 
-
 <details><summary>English</summary>
 
 Even if the reading (in the śloka cited above) be cheshta ( movement) and not vritti (calling),  
@@ -37,7 +37,6 @@ the word cheshta (movements) would refer to such things as the closing and the o
 which are natural  
 and which are reckoned in the secret śāstra (i.e.) Bhagavat Śāstra  
 as among the offerings to the Lord. 
-
 
 (The śloka which says:  
 "Whatever I do by the nature of prakṛti  
@@ -57,7 +56,6 @@ Que **son** naturales
 y que **se calculan** en el secreto Śāstra (**es decir** Bhagavat-śāstra)  
 como entre las **ofrendas** al Señor.
 
-
 (El Śloka que dice:  
 
 > "Lo que **sea** que **haga** por la naturaleza de Prakṛti  
@@ -65,12 +63,10 @@ y con mi cuerpo, mi discurso, mis sentidos, mi inteligencia o mi alma,
 **Ofrezco** todo eso al Supremo Nārāyaṇa. ")
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 ‘‘या या चेष्टा’’ ऎऩ्ऱु पाठमाऩालुम् अर्थप्राप्तशास्त्रप्राप्तङ्गळ् पोले स्वभावप्राप्तङ्गळाऩ निमेषोन्मेषादिगळुम् समर्पणीयङ्गळाग रहस्यशास्त्रसिद्धमागैयाले तत् अर्चनमॆऩ्ऩलाम्।
 </details>
-
 
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
@@ -149,7 +145,6 @@ y con mi cuerpo, mi discurso, mis sentidos, mi inteligencia o mi alma,
 
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इदु निषिद्धत्तिल् प्रसङ्गियादु। 
@@ -159,7 +154,6 @@ y con mi cuerpo, mi discurso, mis sentidos, mi inteligencia o mi alma,
 
 इदं निषिद्धे न प्रसज्येत । 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -175,7 +169,6 @@ Esto **no se extenderá** a aquellos movimientos que **están prohibidos** (en l
 
 इदु निषिद्धत्तिल् प्रसङ्गियादु। 
 </details>
-
 
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
@@ -246,7 +239,6 @@ Esto **no se extenderá** a aquellos movimientos que **están prohibidos** (en l
 अ-प्रतिषिद्धानि स्वभावार्थ-शास्त्र-प्राप्तानि हि  
 समर्पणीयत्वेनाम्नातानि । 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -335,7 +327,6 @@ y que **son consistentes** con la naturaleza y la razón de uno y con Śāstra
 इति श्लोकस्यापीत्थं शास्त्राविरूद्ध-विषये तात्पर्यम् । 
 </details>
 
-
 <details><summary>English</summary>
 
 This applies also to the śloka in the Gita which elaborates this idea, namely, 
@@ -411,7 +402,6 @@ Como si **fuera** una **ofrenda** para colocar ante mí ".
 एषु शास्त्र-विरुद्धानाम् उपनिपाते  
 ऽधिकारानुरूपं नैमित्तिकं निग्रह-शमनं कैङ्कर्यम् ( कार्यम्) ।
 </details>
-
 
 <details><summary>English</summary>
 

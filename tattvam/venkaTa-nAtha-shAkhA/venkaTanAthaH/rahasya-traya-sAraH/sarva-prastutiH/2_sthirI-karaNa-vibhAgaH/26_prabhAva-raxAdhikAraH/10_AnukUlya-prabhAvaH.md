@@ -2,6 +2,7 @@
 title = "१० आनुकूल्य-प्रभावः"
 
 +++
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 भगवत्-प्रवणर्क्कु वृत्रऩ् क्षत्र-बन्धुव्-उळ्ळिट्टार्क्कुप् पोले  
@@ -17,7 +18,6 @@ title = "१० आनुकूल्य-प्रभावः"
 स्थितान्य् आनुकूल्यान्य् एव  
 सर्वान् दोषान् केनचिद् उपायेन विनिवर्त्योत्तारकाणि भवन्ति । 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -101,7 +101,6 @@ y **será** la causa de **su redención** por parte de algún vyāja o gesto.
 सर्वेश्वरः स्व-रूप-प्राप्त-मुक्तैश्वर्य-दानार्थं  
 </details>
 
-
 <details><summary>English</summary>
 
 Such being the case, Iśvara,  
@@ -116,7 +115,6 @@ que ya **ha decidido conceder**, a estos devotos (que **pueden tener** también 
 las bendiciones de la mukti  
 a las que **tienen** derecho por su naturaleza,
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -143,7 +141,6 @@ a las que **tienen** derecho por su naturaleza,
 
 संकल्पितेषु +अधिकारिषु विद्यमानानां दोषाणां निवृत्तिं कुर्यात् । 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -221,7 +218,6 @@ there is no second controller."
 **No hay** segundo **controlador** ".
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 ‘एकश्शास्ता न द्वितीयोऽस्ति शास्ता’’(भारतम् आश्वमेधिक-पर्व २७-१) ऎऩ्ऱुम्, 
@@ -255,7 +251,6 @@ there is no second controller."
 > इति
 </details>
 
-
 <details><summary>English</summary>
 
 > "Know that He is the controller over all"  
@@ -268,7 +263,6 @@ there is no second controller."
 > "Él **es** más sutil que el más sutil";
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 ‘‘प्रशासितारं सर्वेषां’’(मनुस्मृति १२-१२२) ऎऩ्ऱुम्, 
@@ -280,7 +274,6 @@ there is no second controller."
 आदरमधिकमॆऩ्ऩिलप्पोदु तऩक्कुम् अपराधप्रसक्तियिल् भागवतादरं सिद्धिक्कैयाले अपराधरुचि प्रसङ्गियादो?  
 ईश्वरऩ् शिक्षकऩागिल् तऩक्कुम् अपराधप्रसङ्गत्तिल् शिष्टै शङ्कितैयाय् इङ्गिरुन्दनाळ् भक्ति (हर्ष) हानियुम् प्रसङ्गियादो?
 </details>
-
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -308,7 +301,6 @@ there is no second controller."
 इति संप्रबुध्य, 
 </details>
 
-
 <details><summary>English</summary>
 
 and 
@@ -332,7 +324,6 @@ Por lo tanto, **debemos entender** claramente que
 Iśvara **es** el único **controlador** de quien **se dice** (lo anterior).
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 ‘‘शास्ता विष्णुरशेषस्य’’(विष्णुपुराणम् १-१७-२०) ऎऩ्ऱुञ्जॊल्लप्पडुगिऱ इवऩ् ताऩे यॆऩ्ऱु तॆळिन्दु
@@ -355,4 +346,3 @@ Iśvara **es** el único **controlador** de quien **se dice** (lo anterior).
 [[P2902]]
 
 </details>
-

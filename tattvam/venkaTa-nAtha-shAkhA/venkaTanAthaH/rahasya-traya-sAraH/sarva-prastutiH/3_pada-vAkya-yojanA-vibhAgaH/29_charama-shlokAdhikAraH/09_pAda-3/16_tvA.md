@@ -1,6 +1,7 @@
 +++
 title = "१६ त्वा"
 +++
+
 <details><summary>English</summary>
 
 THE MEANING OF THE WORD TVĀ (THEE) :  page588
@@ -10,7 +11,6 @@ THE MEANING OF THE WORD TVĀ (THEE) :  page588
 
 EL SIGNIFICADO DE LA PALABRA TVĀ (TI): página 588
 </details>
-
 
 ## तत्त्व-त्रय-विवेकः
 <details><summary>विजय-राघवः (क) - अवतारिका [यान्त्रिकम्]</summary>
@@ -36,11 +36,9 @@ EL SIGNIFICADO DE LA PALABRA TVĀ (TI): página 588
 चिद्-अचिद्-ईश्वर-तत्त्व-त्रय-विवेके जाते 
 </details>
 
-
 <details><summary>English</summary>
 
 The word tvā (Thee) means: 
-
 
 > Thou that **hast acquired** the power of **discrimination** (viveka)  
 **necessary** to **understand** the (nature of the) three tattvas (reals) viz., cit, acit and Iśvara,  
@@ -54,7 +52,6 @@ La palabra tvā (Tú) **significa**:
 > Tú que **has adquirido** el poder de **discriminación** (viveka)  
 **necesario** para **comprender** la (naturaleza de los) tres tattvas (reales), a saber, cit, acit e Iśvara,
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -120,6 +117,13 @@ La palabra tvā (Tú) **significa**:
 
 </details>
 
+<details><summary>श्रीधरः (त)</summary>
+
+**“त्वा” ऎऩ्बदऩ् विळक्कम्**  
+“त्वा – उऩ्ऩै” ऎऩ्बदऩ् करुत्तु ऎऩ्ऩ? कीदै (२-१२) - न त्वेवाहम् – सर्वेच्वरऩागिय नाऩ् – ऎऩ्बदु पोऩ्ऱ ऎऩदु उपदेशङ्गळ् मूलमाग “सित्, असित्
+
+मऱ्ऱुम् ईश्वरऩ्” आगिय मूऩ्ऱु तत्त्वङ्गळैक् कुऱित्त विवेकम् अडैन्दवऩागवुम्; ऐच्वर्यम् मुदलाऩ पलऩ्गळुडैय अऱ्पमाऩ तऩ्मै मऱ्ऱुम् निलैयऱ्ऱ तऩ्मै आगिय दोषङ्गळै अऱिन्दवऩागवुम्; भगवाऩागिय ऎऩ्ऩै अडैदल् ऎऩ्ऩुम् मिगवुम् उयर्न्द पलऩैप् पॆऱ विरुम्बियवऩागवुम्; अदऱ्काग विधिक्कप्पट्ट पलविदमाऩ उपायङ्गळ् अऩैत्तैयुम् विलक्कियवऩागवुम्; उऩ्ऩाल् अडैयत्तक्कवऩुम्, उऩदु विरोदिगळ् अऩैत्तैयुम् नीक्कवल्लवऩुम्, अऩैत्तैयुम् पॊऱुप्पवऩुम् आगिय ऎऩ्ऩिडम् उऩदु पारङ्गळ् अऩैत्तैयुम् ऒप्पडैत्तवऩागवुम्; इदऩ् मूलम् सॆय्यवेण्डिय अऩैत्तैयुम् सॆय्दु मुडित्तवऩागवुम्; इन्दप् पलऩुक्काग इऩि वेऱु ऎन्द उपायत्तैयुम् पऱ्ऱवेण्डादवऩागवुम् उळ्ळ उऩ्ऩै ऎऩ्ऱु करुत्तु।
+</details>
 
 ## पुरुषार्थ-विवेकः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -132,7 +136,6 @@ La palabra tvā (Tú) **significa**:
 ऐश्वर्यादि-पुरुषार्थानाम् अल्पत्वास्थिरत्वादि-दोषान् संप्रबुध्य  
 </details>
 
-
 <details><summary>English</summary>
 
 > and **hast realised** such defects or demerits as triviality and transience  
@@ -144,7 +147,6 @@ which **are inherent** in such ends of life as wealth and lordship,
 > y **te has dado cuenta** de defectos o deméritos como la trivialidad y la fugacidad  
 que **son inherentes** a fines de la vida como la riqueza y el señorío,  
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -168,7 +170,6 @@ que **son inherentes** a fines de la vida como la riqueza y el señorío,
 
 </details>
 
-
 ## मुमुक्षा
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -181,7 +182,6 @@ que **son inherentes** a fines de la vida como la riqueza y el señorío,
 [[P396]]  
 मत्-प्राप्ति-रूपः परम-पुरुषार्थः प्राप्तव्य इत्य् अभिनिविष्टम्, 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -217,7 +217,6 @@ que **consiste** en **alcanzarme**,
 
 </details>
 
-
 ## उपायान्तर-विरहः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -227,8 +226,6 @@ que **consiste** en **alcanzarme**,
 
 एतद्-अर्थम् उपदिष्टे दुष्करोपायान्तरे संबन्धं हित्वा 
 </details>
-
-
 
 <details><summary>English</summary>
 
@@ -247,7 +244,6 @@ que **han sido enseñados** para ese propósito,
 इदुक्कुपदिष्टमाऩ दुष्करोपायान्तरत्तिऱ्ऱुवक्कऱ्ऱु 
 </details>
 
-
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
 अदऱ्कु उपायमाऩ ‘‘मन्मना भव मद्भक्तः’’ ऎऩ्ऱु सॊऩ्ऩ भक्त्युपायत्तिलशक्तऩाय् 
@@ -264,7 +260,6 @@ que **han sido enseñados** para ese propósito,
 
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्राप्यऩ् आय् सर्व-विरोधि-निराकरण-क्षमऩ् आऩ  
@@ -277,7 +272,6 @@ que **han sido enseñados** para ese propósito,
 प्राप्यस्य सर्व-विरोधि-निराकरण-क्षमस्य मम सन्निधौ  
 भर-न्यासं कृत्वा कृत-कृत्यम्, 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -295,7 +289,6 @@ y quien **es capaz** de **eliminar** todos los **obstáculos**,
 Tú que **habiendo hecho** lo que **debe hacerse**,  
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 प्राप्यऩाय् सर्वविरोधिनिराकरणक्षमऩाऩ ऎऩ्बक्कलिले भरन्यासम्बण्णि कृतकृत्यऩाय् 
@@ -312,7 +305,6 @@ Tú que **habiendo hecho** lo que **debe hacerse**,
 
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कोलिऩ फल-लाभत्तैप् पऱ्ऱ  
@@ -328,7 +320,6 @@ Tú que **habiendo hecho** lo que **debe hacerse**,
 इति ॥
 </details>
 
-
 <details><summary>English</summary>
 
 > **hast nothing** else to **do**  
@@ -340,7 +331,6 @@ towards the **attainment** of the **desired** fruit
 > **no tengo** nada más que **hacer**  
 hacia la **logro** del fruto **deseado**
 </details>
-
 
 <details><summary>मूलम्</summary>
 

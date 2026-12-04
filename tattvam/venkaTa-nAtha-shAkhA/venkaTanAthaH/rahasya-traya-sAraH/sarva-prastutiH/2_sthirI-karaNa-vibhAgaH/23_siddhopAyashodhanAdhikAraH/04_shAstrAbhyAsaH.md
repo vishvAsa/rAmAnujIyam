@@ -2,6 +2,7 @@
 title = "०४ शास्त्राभ्यासः"
 
 +++
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 बहु-क्लेशम् आय्  
@@ -32,7 +33,6 @@ Pero que **no son competentes** para **entrar** en el difícil estudio de los Ś
 lo que **podría**, debido a su dificultad, **perjudicar** el mente,  
 Esta instrucción del Guru **es** solo importante.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -94,7 +94,6 @@ Esta instrucción del Guru **es** solo importante.
 
 </details>
 
-
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
 कॆलवरु तावागिये शास्त्राभ्यासवन्नु माडलु शक्तियिल्लदॆयो अथवा समयविल्लदॆयो कुशलतॆयिल्लदॆयो अनधिकारिगळागिरबहुदु. अन्तवरुगळिगॆ स्वतः शास्त्र-ज्ञानवु 
@@ -125,7 +124,6 @@ Esta instrucción del Guru **es** solo importante.
 समीचीन-युक्तिभिः सह +++(शास्त्र-)+++श्रवणं प्राप्तम् (समुचितम्) ।
 </details>
 
-
 <details><summary>English</summary>
 
 To others,  
@@ -141,7 +139,6 @@ El **estudio** de los Śāstras con el **ejercicio** adecuado de la razón
 **es** legítimo para su propia comprensión clara  
 y por **convencer** a los que están engañados por los argumentos engañosos (de los pensadores rivales).
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -185,12 +182,10 @@ y por **convencer** a los que están engañados por los argumentos engañosos (d
 
 </details>
 
-
 <details><summary>विजय-राघवः (क) - तात्पर्यम्</summary>
 
 तावे स्वतः शास्त्र-परिचय हॊन्दुव योग्यतॆयुळ्ळवरू कूड, एनु हेळिरुत्तारॆ ऎन्दु तावे ग्रहिसि, अदु सत्-तर्कगळिन्द युक्तवादुदागिद्द पक्षदल्लि शास्त्र-प्रमाणगळन्नुल्लङ्घिसिद बरी शुष्क-तर्कगळिन्द सरियादभिप्रायगळिल्लदवरन्नु तिद्दलु सहकारियागुवदरिन्द अवरू कूड ई स्थिरीकरण-भागवन्नु परिग्रहिसतक्कद्दागिरुत्तदॆ ऎन्दु हेळुत्तारॆ. इदरिन्द तावु मुन्दॆ हेळुव वादगळॆल्ला शास्त्र-प्रमाणगळिगॆ विरोधविल्लद तर्कगळादुदरिन्द सत्-तर्कगळॆनिसि उपादेयगळॆन्दू, अदक्कॆ विरुद्धवादुवु शास्त्र-प्रमाणगळिगॆ विरुद्धवादुदरिन्द कु-तर्कगळागि परिग्राह्यगळल्लवॆन्दू, हेळलु हॊरटु, अदक्कॆ मनु-स्मृतिय प्रमाणवन्नु तोरिसुत्तारॆ. 
 
 [[P1983]]
-
 
 </details>

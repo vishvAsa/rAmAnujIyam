@@ -1,6 +1,7 @@
 +++
 title = "०२ उक्त-सङ्ग्रहः"
 +++
+
 <details><summary>English</summary>
 
 TOPICS TREATED OF SO FAR page640
@@ -30,7 +31,6 @@ TEMAS **TRATADOS** HASTA AHORA pág.640
 (1) अस्य जीवात्मनो नित्य-सूरिनिर्विशेषं भगद्-अनुभव-रसास्वदन-- स्वरूप-योग्यस्यापि सतः 
 </details>
 
-
 <details><summary>English</summary>
 
 Here (in this treatise),  
@@ -45,12 +45,10 @@ Aquí (en este tratado),
 (1) Cómo el jīvatma cuya naturaleza esencial **es** tal que **es apto** para **disfrutar** la bienaventuranza de Bhagavan tal como los suris -  
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 इप्पडि इज्जीवात्मा सूरिकळोडॊक्क भगवदनुभवरसत्तुक्कु स्वरूपयोग्यऩाय् वैत्तु  
 </details>
-
 
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
@@ -94,6 +92,13 @@ Aquí (en este tratado),
 
 </details>
 
+<details><summary>श्रीधरः (त)</summary>
+
+**कडन्द अदिगारङ्गळुडैय तिरण्ड पॊरुळ्**  
+(१) इव्विदमाग इन्द जीवात्मा नित्यसूरिगळैप् पोऩ्ऱे भगवत् अनुभवत्तै ऎप्पोदुम् अनुभविक्कुम् तगुदि कॊण्डवऩाग उळ्ळबोदिलुम्, ऎल्लैयऱ्ऱ कालमाग अदऩै इऴन्दु निऱ्किऱाऩ्। पिऩ्ऩर् तऩदु निलैयै उणर्न्दवऩाग, ऒरु नल्ल आचार्यऩुडैय सम्बन्धत्तै अडैन्दु, उण्मै मऱ्ऱुम् नऩ्मै आगियवऱ्ऱै अऱिन्दु तॆळिगिऱाऩ्। (२) उण्मै मऱ्ऱुम् नऩ्मै आगियवऱ्ऱैक् कूऱवल्ल प्रमाणङ्गळिऩ् सारमाग मूऩ्ऱु रहस्यङ्गळे उळ्ळऩ। (३) इन्द मूऩ्ऱु रहस्यङ्गळ् मूलमाग अऱियप्पडुम् विषयङ्गळिल्, “आळ्बवऩ् – आळप्पडुम् वस्तु” ऎऩ्ऩुम् उऱवुमुऱैयै वॆळिप्पडुत्तुंविदमाग सचेतन असचेतनङ्गळ् मऱ्ऱुम् ईश्वरऩ् आगियोरुक्कु इडैये उळ्ळ “शरीरम् – आत्मा” ऎऩ्बदु
+
+मुख्यमाग अऱियप्पडवेण्डियदाग उळ्ळदु। (४) इत्तगैय सम्बन्धदुडऩ् सेर्त्तु, पूर्वाचार्यर्गळाल् कूऱप्पट्ट अर्थबञ्जगमुम् अवसियमाग अऱियप्पडवेण्डिय विषयमागिऱदु। (५) इत्तगैय अर्थबञ्जगत्तिल्, मूऩ्ऱु तत्वङ्गळैत् तऩियागप् पिरित्तु अदऩैक् कुऱित्तु आराय्न्दु अऱिदल्। (६) इन्द अर्थबञ्जगत्तिल्, सात्विग शास्त्रङ्गळाल् ईश्वरऩ् ऎऩ्ऱु कूऱप्पट्टवऩ्, “महालक्ष्मियिऩ् नादऩ्” ऎऩ्ऱु अऱिदल्। (७) इन्द मूऩ्ऱु तत्वङ्गळ् कुऱित्तु अऱिन्दवऩ्, मोक्षत्तै विरुप्पुबवऩाग, अदऱ्काऩ उपायत्तैक् कैक्कॊळ्ळ मुयलुदल्। (८) उपायत्तैक् कैक्कॊळ्ळुम् अदिगारिगळुडैय वगैगळ्। (९) अन्द अदिगारिगळुक्कु एऱ्ऱविदमाग उपायङ्गळिल् उळ्ळ पिरिवुगळ्। (१०) इन्द उपायङ्गळिल्, प्रपत्तियैक् कैक्कॊळ्ळुम् अदिगारिक्कु उळ्ळ सिऱप्पाऩ अदिगारङ्गळ्। (११) ऒरुमुऱै मट्टुमे इयऱ्ऱवेण्डिय इन्द प्रपत्ति उपायत्तिऱ्कु एऱ्ऱविदमाग विधिक्कप्पट्ट अङ्गङ्गळुडैय पिरिवुगळ्। (१२) मोक्षत्तै विरुम्बुम् अदिगारिक्कु एऱ्ऱदाऩ, अङ्गङ्गळुडऩ् कैक्कॊळ्ळ वेण्डिय परन्यास वडिविल् उळ्ळ अङ्गियिऩ् विळक्कम्। (१३) इव्विदम् अऩैत्तु अङ्गङ्गळुडऩुम् परन्यासम् सॆय्द ऒरुवऩ्, तऩ्ऩैक् काप्पाऱ्ऱुम् अऩैत्तु पॊऱुप्पुगळैयुम् सर्वेच्वरऩिडम् अळित्तदाल्, सॆय्यवेण्डियदैच् चॆय्दुविट्टाऩ् ऎऩ्ऩुम् कारणत्ताल्, मेऱ्कॊण्डु ऎदऩैयुम् सॆय्य वेण्डियदिल्लै ऎऩ्ऩुदल्। (१४) इत्तगैय निष्टै तऩक्कु उण्डाऩदु कुऱित्तु ताऩ् समादाऩत्तुडऩ् इरुत्तलुक्काऩ अडैयाळङ्गळ्। (१५) संसारत्तिल् उळ्ळ निलैयैप् पॊऱुक्क इयलामल् विरैन्दु इन्दच् चरीरम् विऴवेण्डुम् ऎऩ्ऩुम् प्रार्त्तऩैच् चॆय्यादवरै तॊडर्न्दबडि उळ्ळ शरीर कालम् मुडिय, तऩदु पयऩाग, तऩदु आत्मस्वरूपत्तै अडैयवैप्पदाग उळ्ळ कैङ्कर्यम्।
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -104,7 +109,6 @@ Aquí (en este tratado),
 
 अनादिकालात् तद्रहितस्य 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -146,7 +150,6 @@ cómo **ha perdido** esta aptitud desde el tiempo sin principio,
 
 कस्मिंश्चिद् अवसरे विचारपूर्वम् 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -191,7 +194,6 @@ cómo más tarde **adquiere** el espíritu de desapego (vairāgya) en alguna med
 
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सदाचार्य-सम्बन्धम् उण्डाय्
@@ -202,7 +204,6 @@ cómo más tarde **adquiere** el espíritu de desapego (vairāgya) en alguna med
 सद्-आचार्य-संबन्धे जाते 
 </details>
 
-
 <details><summary>English</summary>
 
 how he **comes** in **contact** with a worthy ācārya  
@@ -212,7 +213,6 @@ how he **comes** in **contact** with a worthy ācārya
 
 cómo **entra** en **contacto** con un ācārya digno
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -230,7 +230,6 @@ cómo **entra** en **contacto** con un ācārya digno
 
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तत्त्व-हितङ्गळैय् अऱियत् तुडङ्गिऩ बडियुम्
@@ -240,7 +239,6 @@ cómo **entra** en **contacto** con un ācārya digno
 
 तत्त्व-हित-ज्ञानाय प्रवृत्तिम् 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -295,7 +293,6 @@ y los medios para **alcanzar** los fines **deseados** por él;
 
 </details>
 
-
 ## रहस्य-त्रय-सारत्वम्
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -307,7 +304,6 @@ y los medios para **alcanzar** los fines **deseados** por él;
 (2) एतत्-प्रतिपादक-प्रमाणेषु  
 रहस्य-त्रयस्य सारतमत्वम्, 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -349,7 +345,6 @@ los tres secretos o misterios (mantras), **son** de suma importancia;
 
 </details>
 
-
 ## शरीरात्म-भावादि
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -366,7 +361,6 @@ los tres secretos o misterios (mantras), **son** de suma importancia;
 प्रधान-प्रतितन्त्ररूपेण ज्ञातव्यत्वम्, 
 </details>
 
-
 <details><summary>English</summary>
 
 (3) how, among the meanings **revealed** in these (mantras),  
@@ -382,7 +376,6 @@ Cosas como la relación entre el alma y el cuerpo.
 que **existe** entre el Gobernante Supremo y aquellos que **son gobernados** por Él  
 **son** las doctrinas centrales y más esenciales que **se deben aprender**
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -421,7 +414,6 @@ que **existe** entre el Gobernante Supremo y aquellos que **son gobernados** por
 
 </details>
 
-
 ## रहस्य-त्रये ऽर्थ-पञ्चकम्
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -435,7 +427,6 @@ que **existe** entre el Gobernante Supremo y aquellos que **son gobernados** por
 ज्ञातव्यत्वेन पूर्वाचार्य-संगृहीतस्यार्थपञ्चकस्य  
 रहस्यत्रये ऽन्तर्भावस्य प्रकारम्, 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -490,7 +481,6 @@ que **existe** entre el Gobernante Supremo y aquellos que **son gobernados** por
 
 </details>
 
-
 ## तत्त्व-त्रयम् अर्थ-पञ्चके
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -502,7 +492,6 @@ que **existe** entre el Gobernante Supremo y aquellos que **son gobernados** por
 (5) अस्मिन्न् अर्थ-पञ्चके  
 तत्त्व-त्रयादि-विभाग-चिन्तां कुर्वतां तात्पर्यम्, 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -551,7 +540,6 @@ que **existe** entre el Gobernante Supremo y aquellos que **son gobernados** por
 
 </details>
 
-
 ## ईश्वरः श्रियःपतिः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -566,7 +554,6 @@ que **existe** entre el Gobernante Supremo y aquellos que **son gobernados** por
 ईश्वरत्वेन सात्त्विक-शास्त्रेषूक्तः श्रियः-पतिर् इत्य् एतम् अर्थम्, 
 </details>
 
-
 <details><summary>English</summary>
 
 (6) how among these three Reals or tattvas, Iśvara, who **is described** in the sātvika śāstras **is** the Lord with His spouse Śrī (viz. Nārāyaṇa).
@@ -576,7 +563,6 @@ que **existe** entre el Gobernante Supremo y aquellos que **son gobernados** por
 
 (6) cómo entre estos tres Reales o tattvas, Iśvara, quien **es descrito** en los sātvika śāstras **es** el Señor con Su esposa Śrī (a saber, Nārāyaṇa).
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -613,8 +599,6 @@ que **existe** entre el Gobernante Supremo y aquellos que **son gobernados** por
 
 </details>
 
-
-
 ## मुमुक्षुता
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -627,7 +611,6 @@ que **existe** entre el Gobernante Supremo y aquellos que **son gobernados** por
 (7) इमान् अर्थान् प्रबुद्धवतो मुमुक्षु-भूतस्य  
 मोक्षोपायोन्मुखत्वम्, 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -671,7 +654,6 @@ y **busca** los upāyas para mukti
 
 </details>
 
-
 ## अधिकार्य्-उपाय-विभागौ
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -683,7 +665,6 @@ y **busca** los upāyas para mukti
 (8) अधिकारि-विभागम्, 
 </details>
 
-
 <details><summary>English</summary>
 
 (8) the classification of those who are **competent** to **adopt** the different upāyas, 
@@ -693,7 +674,6 @@ y **busca** los upāyas para mukti
 
 (8) la clasificación de aquellos que **son competentes** para **adoptar** los diferentes upāyas,
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -734,7 +714,6 @@ y **busca** los upāyas para mukti
 
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इव्व्-अधिकारिगळुक्कु अनुरूपम् आऩ उपाय-विभागमुम्, 
@@ -745,7 +724,6 @@ y **busca** los upāyas para mukti
 (9) एषाम् अधिकारिणाम् अनुरूपोपाय-विभागम् 
 </details>
 
-
 <details><summary>English</summary>
 
 (9) the **classification** of upāyas **suitable** for the **competency** of different individuals 
@@ -755,7 +733,6 @@ y **busca** los upāyas para mukti
 
 (9) la **clasificación** de upāyas **adecuados** para la **competencia** de diferentes individuos
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -792,7 +769,6 @@ y **busca** los upāyas para mukti
 
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इव्व् उपायङ्गळिल्  
@@ -805,7 +781,6 @@ y **busca** los upāyas para mukti
 स्वतन्त्र-प्रपत्ति-निष्ठस्य अधिकार-विशेष-व्यवस्थाम्, 
 </details>
 
-
 <details><summary>English</summary>
 
 (10) how, among the upāyas, the man who **wants** to **adopt** prapatti as a direct and independent upāya  
@@ -817,7 +792,6 @@ y **busca** los upāyas para mukti
 (10) cómo, entre los upāyas, el hombre que **quiere adoptar** prapatti como upāya directo e independiente  
 **debe tener** ciertas características o marcas de competencia
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -856,7 +830,6 @@ y **busca** los upāyas para mukti
 
 </details>
 
-
 ## प्रपत्ति-परिकर-विभागादि
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -868,7 +841,6 @@ y **busca** los upāyas para mukti
 (11) सकृत्-कर्तव्यस्यास्योपायस्य  
 अनुरूपतया विहितं परिकर-विभागम्, 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -911,7 +883,6 @@ y **busca** los upāyas para mukti
 
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 मुमुक्षुवुक्कु स-परिकरम् आऩ भर-न्यास-रूप- प्रधान-कर्तव्यत्तिऩ्-उडैय सन्निवेशम् इरुक्कुम् पडियुम्, 
@@ -922,7 +893,6 @@ y **busca** los upāyas para mukti
 (12) मुमुक्षोः स-परिकर-- भर-न्यास-रूप-- प्रधान-कर्तव्यस्य  
 सन्निवेश-प्रकारम् 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -937,7 +907,6 @@ to **be performed** by the man
 con sus accesorios,  
 para **ser realizado** por el hombre
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -980,7 +949,6 @@ para **ser realizado** por el hombre
 
 </details>
 
-
 ## कृत-कृत्यता
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -995,7 +963,6 @@ para **ser realizado** por el hombre
 सर्व-रक्षणाधिकृत-स्वामि-सन्निधौ न्यस्त-भरतया  
 कृत-कृत्यताम्, 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -1012,7 +979,6 @@ who **is** the Universal Saviour
 en la medida en que **ha rendido** la responsabilidad a uno  
 quien **es** el Salvador Universal
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -1054,7 +1020,6 @@ quien **es** el Salvador Universal
 
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इन् निष्ठै तऩक्कुप् पिऱन्दमै कण्डु  
@@ -1068,7 +1033,6 @@ quien **es** el Salvador Universal
 स्वयं समाश्वस्ततया ऽवस्थितेर् अभिज्ञानानि, 
 </details>
 
-
 <details><summary>English</summary>
 
 (14) the signs or marks by which a man **could realise** that  
@@ -1080,7 +1044,6 @@ this state **has been attained** by him
 (14) los signos o marcas por los cuales un hombre **podría darse cuenta** de que  
 este estado **ha sido alcanzado** por él
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -1108,7 +1071,6 @@ este estado **ha sido alcanzado** por él
 
 </details>
 
-
 ## उत्तर-कृत्यम्
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1125,7 +1087,6 @@ este estado **ha sido alcanzado** por él
 स्वयं-प्रयोजनस्य स्वरूप-प्राप्त-- शेष-वृत्ति-रूपस्य कैङ्कर्यस्य स्थिति-प्रकारम्, 
 </details>
 
-
 <details><summary>English</summary>
 
 (15) how, if he **is not** so impatient as to **pray** for inmediate **release** (by **death**), 
@@ -1139,7 +1100,6 @@ as **befitting** one whose essential nature (svarūpa) **is** that of a śeṣa
 él **debe**, por el resto de su vida, **prestar servicio** (a Bhagavān y Sus devotos)  
 como **propio** de alguien cuya naturaleza esencial (svarūpa) **es** la de un śeṣa
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -1170,7 +1130,6 @@ como **propio** de alguien cuya naturaleza esencial (svarūpa) **es** la de un �
 
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 भगवत्-कैङ्कर्यत्तुक्क् ऎल्लै निलम्  
@@ -1181,8 +1140,6 @@ como **propio** de alguien cuya naturaleza esencial (svarūpa) **es** la de un �
 
 (16) भागवत-कैङ्कर्यस्य भगवत्-कैङ्कर्य-काष्ठाभूतताम् 
 </details>
-
-
 
 <details><summary>English</summary>
 
@@ -1239,6 +1196,12 @@ como **propio** de alguien cuya naturaleza esencial (svarūpa) **es** la de un �
 
 </details>
 
+<details><summary>श्रीधरः (त)</summary>
+
+(१६) भगवत् कैङ्कर्यत्तिऩ् ऎल्लैयाग भागवद कैङ्कर्यम् उळ्ळदु। (१७) तऩ्ऩुडैय ऎजमाऩऩागिय भगवाऩुक्कु विरुप्पम् अऱ्ऱवै कैङ्कर्यमाग इरुक्कादु ऎऩ्बदाल्, शास्त्रङ्गळ् ऎव्विदम् कूऱुगिऩ्ऱऩवो अदऩ्बडिये कैङ्कर्यम् सॆय्यवेण्डुम्। (१८) शास्त्र मुऱैप्पडि कैङ्कर्यङ्गळैच् चॆय्युम् ऒरुवऩुक्कुत् दोषङ्गळ् उण्डागादु; अदऩैयुम् मीऱि उण्डाऩालुम् कूड, अवै नीङ्गक्कूडिय वऴिगळ्। (१९) ऎन्दविदमाऩ दोषङ्गळुम् इल्लाद कैङ्कर्यत्तिऱ्कु इडमागवुम्, आबत्तु इल्लादबोदु एऱ्ऱदुम्, भागवदर्गळ् वसिक्किऩ्ऱ भगवत् क्षेत्रमे आगुम्। (२०) इव्विदम् उळ्ळ इन्द अदिगारिक्कु भगवाऩुडैय सङ्कल्पत्तिऩ् सिऱप्पु कारणमाग इडम् मऱ्ऱुम् कालम् आगिय कट्टुप्पाडुगळ् इऩ्ऱि, शरीरत्तिलिरुन्दु उयिर् पिरिदल्। (२१) इव्विदम् पुऱप्पट्ट पिऩ्ऩर्, अरसऩ् ऒरुवऩाल् मुडिसूट्टिक् कॊळ्ळ अऴैप्पु विडुक्कप्पट्ट अरसगुमारऩ् पोऩ्ऱु, मिगुन्द मेऩ्मैयुण्ड अर्चिरादि मार्गमागप् परमबदम् सॆल्लुम् विदम्। (२२) इव्विदम् परमबदम् सॆऩ्ऱ पिऩ्ऩर्, परिपूर्णमाऩ भगवत् अनुभवत्तुडऩ् कूडिय कैङ्कर्यम् ऎऩ्बदाऩ मुक्ति ऐच्वर्यम्
+
+उळ्ळ निलै। (२३) इप्पडियाग अऱियवेण्डिय विषयङ्गळिल् मुदऩ्मैयाग उळ्ळ चित्तोबायमाऩ भगवाऩैक् कुऱित्त कलक्कङ्गळुम् अवऱ्ऱिऩ् नीक्कमुम्। (२४) सॆय्यवेण्डियवऱ्ऱिल् मुदऩ्मैयाग उळ्ळ साध्योपायमाऩ प्रपत्तियैक् कुऱित्त कलक्कङ्गळुम् अवऱ्ऱिऩ् नीक्कमुम्। (२५, २६) प्रपन्नऩुडैय मेऩ्मैयिल् शास्त्रङ्गळ् ऒप्पुक्कॊळ्ळाद एऱ्ऱम् कुऱित्त सन्देगङ्गळुम् विळक्कङ्गळुम्; मेले कूऱप्पट्ट चित्तोबायम्, साध्योपायम्, प्रपन्नऩुडैय प्रबावम् आगियवै कुऱित्तु तूय्मैयऱ्ऱ उणवु, तगादवर्गळुडैय उऱवु, वसिक्कुम् युगत्तिऩ् इयल्बु मुदलाऩवै कारणमाग एऱ्पडक्कूडिय सन्देगङ्गळ् मऱ्ऱुम् विळक्कङ्गळ्। (२७, २८, २९) इवै अऩैत्तैयुम् ऎप्पोदुम् ऎण्णियबडि इरुप्पदऱ्कु एऱ्ऱ वऴियाग, मूऩ्ऱु रहस्यङ्गळिऩ् पदङ्गळुम् अवऱ्ऱिऩ् पॊरुळ्गळुम् इरुत्तल्। (३०) इवै अऩैत्तैयुम् कुऱित्तु तगुन्द शास्त्रङ्गळिऩ् अडिप्पडैयिल् उपदेशम् सॆय्युम् आचार्यऩ्, अत्तगैय उपदेशङ्गळैच् चॆय्युम्बोदु सॆय्यवेण्डियवै मऱ्ऱुम् तविर्क्कवेण्डियवै ऎवै। (३१) इव्विदम् मिगप् पॆरिय उपकारम् सॆय्द आचार्यऩुक्कु एऱ्ऱ कैम्माऱु ऎदुवुम् शिष्यऩिडम् इरुक्कादु ऎऩ्बदाल्, ऎप्पोदुमे अवरुक्कुक् कडऩाळियागवे उळ्ळ शिष्यऩ् सॆय्यत् तगुन्दवै। (३२) इदु पोऩ्ऱ अऩैत्तैक् कुऱित्तु श्रुति, स्मृति, ब्रह्मसूत्रम्, सम्ब्रदायम् आगियवऱ्ऱैक् कॊण्डुम्, इवैगळुक्कु एऱ्ऱबडियाग उळ्ळ युक्ति न्यायङ्गळैक् कॊण्डुम्, “अऱियामै, सन्देगम्, तवऱाग अऱिदल्” आगिय दोषङ्गळ् विलगुम्बडियाग, मुऩ्ऩोर्गळिडमिरुन्दु केट्टदऩ् मूलमुम्, नमक्कुत् तॆऩ्बट्ट प्रमाणङ्गळ् मूलमुम् नाम् विरिवाग उरैत्तोम्।
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1251,7 +1214,6 @@ como **propio** de alguien cuya naturaleza esencial (svarūpa) **es** la de un �
 (17) शासितुः स्वामिनो ऽनभिमतस्य कैङ्कर्यत्वाभावात्  
 यथा-शास्त्रं कैङ्कर्यस्य अनुष्ठेयताम्, +++(5)+++
 </details>
-
 
 <details><summary>English</summary>
 
@@ -1266,7 +1228,6 @@ since what **is against** the liking of the Master, who is the Ruler,
 ya que lo que **va en contra** del agrado del Maestro, que es el Gobernante,  
 **no se puede llamar servicio** (en absoluto)
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -1303,7 +1264,6 @@ ya que lo que **va en contra** del agrado del Maestro, que es el Gobernante,
 
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इश् शास्त्रीय-कैङ्कर्य-प्रवृत्तऩुक्कु  
@@ -1316,7 +1276,6 @@ ya que lo que **va en contra** del agrado del Maestro, que es el Gobernante,
 (18) अस्मिन् शास्त्रीय-कैङ्कर्ये प्रवृत्तस्यापराधानुपपत्तेः,  
 उपपन्नानां निवृत्तेश् चोपायान्, 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -1333,7 +1292,6 @@ de **de acuerdo** con los śāstras
 **podría evitar** que **se cometan delitos** en el futuro  
 y **expiar** aquellos **comrometidos** en el pasado,
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -1366,8 +1324,6 @@ y **expiar** aquellos **comrometidos** en el pasado,
 
 </details>
 
-
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इन्-निरपराध कैङ्कर्यत्तुक्कु स्थानम् आग  
@@ -1382,7 +1338,6 @@ y **expiar** aquellos **comrometidos** en el pasado,
 इत्येतम् अर्थम्, +++(4)+++
 </details>
 
-
 <details><summary>English</summary>
 
 (19) how the fit place for the **residence** of the man who **is** to render faultless **service** in times free from danger or serious adversity  
@@ -1396,7 +1351,6 @@ and which **are** (therefore) **resorted** to by His devotees.
 **es** el lugar donde **hay** templos sagrados para el Señor  
 y a los cuales **son** (por lo tanto) **recurridos** Sus devotos.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -1441,8 +1395,6 @@ y a los cuales **son** (por lo tanto) **recurridos** Sus devotos.
 
 </details>
 
-
-
 ## निर्याणम्
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1458,7 +1410,6 @@ y a los cuales **son** (por lo tanto) **recurridos** Sus devotos.
 शरण्य-सङ्कल्प-विशेषेण प्रशस्त-देश-कालादि-नियति-नैरपेक्ष्येण  
 स्थूल-शरीरात् निर्याणस्य प्रकारम्, 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -1477,7 +1428,6 @@ por la peculiar voluntad del Salvador,
 en cualquier lugar y en cualquier momento  
 independientemente de que **sean** generalmente **considerados** dignos o indignos
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -1521,7 +1471,6 @@ independientemente de que **sean** generalmente **considerados** dignos o indign
 
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इप्-पडिप् पुऱप्-पट्टाल्  
@@ -1537,7 +1486,6 @@ independientemente de que **sean** generalmente **considerados** dignos o indign
 तथा महतोत्कर्षेण सह  
 परमपद-पर्यन्तम् अर्चिर्-आदि-मार्गेण गमनम्, 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -1591,7 +1539,6 @@ en toda su gloria para **viajar** a lo largo de la ruta arcirādi hacia Paramapa
 
 </details>
 
-
 ## परिपूर्ण-ब्रह्मानुभवः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1603,7 +1550,6 @@ en toda su gloria para **viajar** a lo largo de la ruta arcirādi hacia Paramapa
 (22) एवं गते सति  
 तत्र जायमानस्य स्वच्छन्द-कैङ्कर्य-पर्यन्त-- परिपूर्णानुभव-रूप-मुक्तैश्वर्यस्य प्रकारम्, 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -1620,7 +1566,6 @@ el yo **tendrá** el pleno y perfecto **disfrute** de Bhagavān
 que **incluirá** también **servicio** gratuito y voluntario o kaiṅkarya  
 y que **es** el estado supremo de Señorío **reservado** para el mukta
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -1659,7 +1604,6 @@ y que **es** el estado supremo de Señorío **reservado** para el mukta
 
 </details>
 
-
 ## सिद्ध-साध्योपायौ
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1670,7 +1614,6 @@ y que **es** el estado supremo de Señorío **reservado** para el mukta
 
 (23) एवम् उक्तेषु ज्ञातव्येषु प्रधान-भूत-सिद्धोपाय-विषयकस्य 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -1698,8 +1641,6 @@ y que **es** el estado supremo de Señorío **reservado** para el mukta
 
 </details>
 
-
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कर्तव्यङ्गळिल् प्रधानम् आऩ साध्योपायत्तैयुम्, 
@@ -1709,7 +1650,6 @@ y que **es** el estado supremo de Señorío **reservado** para el mukta
 
 (24) कर्तव्येषु प्रधान-भूत-साध्योपाय-विषयकस्य 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -1722,7 +1662,6 @@ that **are** to **be performed**
 (24) el sādhyopāya que **es** la más importante de esas cosas  
 que **son** para **realizarse**
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -1755,7 +1694,6 @@ que **son** para **realizarse**
 कर्तुम् अर्हान् परिहार-प्रकारान्, 
 </details>
 
-
 <details><summary>English</summary>
 
 (25) and (26) the ways in which misconceptions **arising** from impure food, from **association** (with undesirable persons),  
@@ -1774,7 +1712,6 @@ como también del carácter del yuga y similares
 **conceptos** erróneos que **describen** su potencia como superior o inferior a lo que **se afirma** en los śāstras
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 इव्वुपायनिष्ठऩुडैय प्रभावत्तिल् शास्त्रङ्गळिसैयाद एऱ्ऱच् चुरुक्कङ्गळैयुम्बऱ्ऱि आहारदोषहैतुकसंसर्गयुगस्वभावादिगळाले वरुङ्गलक्कङ्गळुक्कुप् पण्णुम् परिहारप्रकारङ्गळुम्, 
@@ -1792,7 +1729,6 @@ como también del carácter del yuga y similares
 
 </details>
 
-
 ## रहस्य-त्रय-पद-वाक्य-योजनाः
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1807,7 +1743,6 @@ como también del carácter del yuga y similares
 पद-वाक्य-योजनाः, 
 </details>
  
-
 
 <details><summary>English</summary>
 
@@ -1848,7 +1783,6 @@ que **permiten** al hombre **meditar** sobre todos estos puntos,
 
 </details>
 
-
 ## आचार्य-शिष्य-वृत्ती
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1863,8 +1797,6 @@ que **permiten** al hombre **meditar** sobre todos estos puntos,
 यथा-शास्त्रं सम्प्रदाय-प्रवर्तनं कुर्वत आचार्यस्य  
 उपदेशादि-प्रवृत्ति-निवृत्ति-विषय-व्यवस्थाम्, 
 </details>
-
-
 
 <details><summary>English</summary>
 
@@ -1883,7 +1815,6 @@ que **deben ser tenidos** en mente por el ācārya
 quien **tiene que propagar** un **conocimiento** de la tradición espiritual  
 **concerniente** a estas verdades **de acuerdo** con los śāstras
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -1924,7 +1855,6 @@ quien **tiene que propagar** un **conocimiento** de la tradición espiritual
 
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इप्-पडि परमोपकारकऩ् आग आचार्यऩ् +++(ति)+++ऱिऱत्तिल्+++(=विषये)+++  
@@ -1940,7 +1870,6 @@ quien **tiene que propagar** un **conocimiento** de la tradición espiritual
 तच् च, 
 </details>
 
-
 <details><summary>English</summary>
 
 and (31) the duties **expected** of the śiṣya who,  
@@ -1954,7 +1883,6 @@ y (31) los deberes **esperados** del śiṣya quien,
 debido a su incapacidad para **recompensar** a su āchārya adecuadamente  
 **tiene que permanecer** eternamente **en deuda** con él ---
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -1989,7 +1917,6 @@ debido a su incapacidad para **recompensar** a su āchārya adecuadamente
 
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ऎल्लाम् -  
@@ -2006,7 +1933,6 @@ debido a su incapacidad para **recompensar** a su āchārya adecuadamente
 अज्ञान-संशय-विपर्यया यथा निवर्तेरन् तथा —  
 यथा-श्रुतं यथा-हृदयं च उपापीपदाम ।
 </details>
-
 
 <details><summary>English</summary>
 
@@ -2029,7 +1955,6 @@ sin **dar** lugar a ningún **desconocimiento**, duda o idea errónea,
 los siguientes temas de **conocimiento** de acuerdo con lo **sancionado** por los śrutis, los smṛtis, los sūtras y la antigua tradición  
 y de acuerdo también con la recta razón.
 </details>
-
 
 <details><summary>मूलम्</summary>
 

@@ -1,6 +1,7 @@
 +++
 title = "०४ श्रीमन्नारायणचरणौ - विभागः"
 +++
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इव्व् इडत्तिल् “श्रीमन्-नारायण-चरणौ” ऎऩ्ऱु समस्तम् आगवुम् योजिप्पार्गळ्।
@@ -12,7 +13,6 @@ title = "०४ श्रीमन्नारायणचरणौ - विभ�
 समस्ततया ऽपि योजयन्ति । 
 </details>
 
-
 <details><summary>English</summary>
 
 There are some (ācāryas) who take Śrīman Nārāyaṇa caraṇau as a single compound word. 
@@ -23,12 +23,10 @@ There are some (ācāryas) who take Śrīman Nārāyaṇa caraṇau as a single 
 Hay algunos (ācāryas) que **toman** a Śrīman Nārāyaṇa caraṇau como una sola palabra compuesta.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 इव्विडत्तिल् “श्रीमन्नारायणचरणौ” ऎऩ्ऱु समस्तमागवुम् योजिप्पार्गळ्।
 </details>
-
 
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
@@ -95,6 +93,22 @@ Hay algunos (ācāryas) que **toman** a Śrīman Nārāyaṇa caraṇau como una
 
 </details>
 
+<details><summary>श्रीधरः (त)</summary>
+
+**त्वयत्तिऩ् इरण्डाम् वरियिल् उळ्ळ “नारायण” ऎऩ्ऩुम् पदम् मूलम् उणर्त्तप्पडुम् मुख्य कुणङ्गळ्**  
+इङ्गु “श्रीमन् नारायण सरणौ” ऎऩ्ऱु ऒरे तॊगुदियागक् कॊण्डु “श्रीमाऩागिय नारायणऩिऩ् तिरुवडिगळिल्” ऎऩ्ऱु पॊरुळ् वरुम्बडियागवुम् कॊळ्वर्। अल्लदु,
+
+• विष्णुबुराणम् (३-७-३३) - कमलनयन वासुदेव विष्णो तरणिदराच्युद सङ्गसक्रबाणे पव सरणमिदीरयन्दि ये वै त्यज पड तूरदरेण तानबाबान् – यमऩ् तऩदु किङ्गरऩिडम्, “तामरै पोऩ्ऱ कण्गळ् कॊण्डवऩे! वासुदेवा! विष्णुवे! अडियार्गळै नऴुवविडादवऩे! सङ्गु मऱ्ऱुम् सक्करङ्गळैत् तिरुक्करङ्गळिल् कॊण्डवऩे! नीये ऎऩक्कु अडैक्कलम् – इव्विदमागक् कूऱुबवर्गळ् ऎन्दविदमाऩ पावङ्गळुम् अऱ्ऱवर्गळ् आवर्। अवर्गळै नी अणुगामल्, अवर्गळै विट्टु विलगिच् चॆल्वायाग”, ऎऩ्ऱाऩ् – ऎऩ्बदिल् उळ्ळ “सरणम्” ऎऩ्ऩुम् सॊल्लिऩ् उपयोगम्
+
+• अहिर्बुत्न्य सम्हितै (३७-३) - त्वमेव उपाय पूदो मे पव – नीये ऎऩक्कु उपायमाग उळ्ळाय् – ऎऩ्ऩुम् वाक्यम्
+
+• तिरुवाय्मॊऴि (६-१०-१०) – अगलगिल्लेऩ् – ऎऩ्ऩुम् पासुरम्
+
+• स्तोत्ररत्ऩम् (२२) - अगिञ्जन: अनन्य गति: सरण्य – उऩ्ऩैत् तविर वेऱु उपायमुम् इलक्कुम् इल्लाद नाऩ् उऩ्ऩैये सरणम् अडैगिऱेऩ् – ऎऩ्ऩुम् च्लोकम्
+
+इदु पोऩ्ऱे उळ्ळ मऱ्ऱुम् पल मन्त्रङ्गळ्, त्वयत्तिऩै विवरिप्पदागवे उळ्ळ शरणागति कत्यम् आगिय पलवऱ्ऱैयुम् आराय्न्दु, “श्रीमन् नारायण सरणौ” ऎऩ्बदै “श्रीमन्” मऱ्ऱुम् “नारायण” ऎऩ्ऱुम् पिरित्तु, अवै इरण्डैयुम् अवऩै अऴैक्कुम् सॊऱ्कळाक्कि, अङ्गु “तव = उऩ्ऩुडैय” ऎऩ्ऩुम् ऒरु सॊल्लै उण्डाक्किक् कॊण्डु, “श्रीमन् नारायणा! उऩ्ऩुडैय तिरुवडिगळे सरणम्” ऎऩ्ऱु कॊळ्वर्। इप्पडियाग इङ्गु पिरिक्कप्पट्टालुम्, सेर्न्दु कॊळ्ळप्पट्टालुम्, “श्री” ऎऩ्ऩुम् अडैमॊऴि मऱ्ऱुम् अन्द अडैमॊऴियाल् उणर्त्तप्पडुम् “नारायण” ऎऩ्ऩुम् वस्तु आगिय इरण्डुक्कुम् इडैये उळ्ळ सम्बन्धत्तुक्कु ऎन्द वेऱुबाडुम् इल्लै। इन्द निलैयाऩदु, त्वयत्तिऩ् मुदल् वरि मऱ्ऱुम् इरण्डाम् वरि आगिय इरण्डिऱ्कुम् ऒरे पोऩ्ऱु पॊरुन्दुम्।
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > “कमलनयन वासुदेव भव शरणं”  
@@ -133,7 +147,6 @@ pasajes como
 “कमलनयन वासुदेव भव शरणं”( विष्णुपुराणम् ३-७-३३) ऎऩ्गिऱ प्रयोगत्तैयुम्, 
 </details>
 
-
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
 मुदलिल् समस्तपक्षत्तैक् काट्टि व्यस्तयोजऩैयिल् प्रमाणम् काट्टुगिऱार् कमलनयनवासु-देवेति । 
@@ -144,7 +157,6 @@ pasajes como
 **"कमल-नयन वासुदेव, भव शरणम्"** - ( वि. पु. ३-७-३३) **ऎङ्गिर प्रयोगत्तैयुम्** - ऎन्नुव प्रयोगवन्नू, इल्लि सम्बोधनॆयॊन्दिगॆ शरण्यनागु ऎम्ब प्रार्थनॆ इरुत्तदॆ. इतर उदाहरणॆगळल्लू हागॆये इरुत्तदॆ. 
 
 </details>
-
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -170,7 +182,6 @@ pasajes como
 > "¡Que Tú mismo **seas** mi upāya!"
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 “त्वमेवोपायभूतो मे भव” ऎऩ्गिऱ वाक्यत्तैयुम्, 
@@ -195,7 +206,6 @@ pasajes como
 "विश्लेष्टुं न शक्नोमि" इति गाथाम्, [[P333]]
 </details>
 
-
 <details><summary>English</summary>
 
 and the Tamil verse: 
@@ -215,7 +225,6 @@ quien **habita** en el loto
 'Oh Tú, mi Redentor, **busco** Tus pies como mi upāya  
 sin ningún otro upāya ni ningún otro objeto de **logro**",
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -244,7 +253,6 @@ sin ningún otro upāya ni ningún otro objeto de **logro**",
 इति स्तोत्र-वाक्यम्, 
 </details>
 
-
 <details><summary>English</summary>
 
 > 'O Thou, my Redeemer, **I seek** Thy feet as my upāya  
@@ -252,7 +260,6 @@ sin ningún otro upāya ni ningún otro objeto de **logro**",
 </details>
 
 <details><summary>Español</summary>
-
 
 > 'Oh Tú, mi Redentor, **busco** Tus pies como mi upāya  
 sin ningún otro upāya ni ningún otro objeto de **logro**",
@@ -283,7 +290,6 @@ sin ningún otro upāya ni ningún otro objeto de **logro**",
 
 इत्यादीनि मन्त्रान्तराणि, द्वय-विवरणं गद्यं च दृष्ट्वा 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -346,7 +352,6 @@ y la **oración** en el Gadya **buscando** Su **protección sigue**).
 तवेत्य् एकं पदम् अध्याहृत्य च योजयन्ति । 
 </details>
 
-
 <details><summary>English</summary>
 
 There **are** others  
@@ -379,12 +384,10 @@ Oh Narayana,
 (**entendiendo** la palabra Tu (tava)).
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 श्रीमन्! नारायण! ऎऩ्ऱिरण्डु सम्बुद्धिकळाक्कि, “तव” ऎऩ्ऱॊरु पदत्तै अध्याहरित्तुम् योजिप्पार्गळ्।
 </details>
-
 
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
@@ -422,14 +425,12 @@ Oh Narayana,
 
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इप् पडि व्यस्तम् आऩालुम्  
 समस्तम् आऩालुम्  
 विशेषण-विशेष्यङ्गळ् निऱ्कुम् निलैक्कु वैषम्यम् इल्लै।
 </details>
-
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -453,12 +454,10 @@ en la manera en que el atributo (adjetivo) Śrī y el sustantivo Nārāyaṇa **
 en relación el uno con el otro  
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 इप्पडि व्यस्तमाऩालुम् समस्तमाऩालुम् विशेषणविशेष्यङ्गळ् निऱ्कुम् निलैक्कु वैषम्यमिल्लै।
 </details>
-
 
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
@@ -526,7 +525,6 @@ en relación el uno con el otro
 
 इयं +++(व्यस्ता)+++ स्थितिः पूर्वोत्तर-खण्डयोः समाना ।
 </details>
-
 
 <details><summary>English</summary>
 

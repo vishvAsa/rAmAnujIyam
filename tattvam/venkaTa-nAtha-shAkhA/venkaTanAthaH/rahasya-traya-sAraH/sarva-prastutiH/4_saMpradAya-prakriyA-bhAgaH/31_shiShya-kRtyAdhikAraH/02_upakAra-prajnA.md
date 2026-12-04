@@ -1,6 +1,7 @@
 +++
 title = "०२ उपकार-प्रज्ञा"
 +++
+
 <details><summary>English</summary>
 
 THE SERVICE RENDERED BY THE ŚIṢYA TO THE GURU  
@@ -22,7 +23,6 @@ DE NINGUNA MANERA **ES** UNA **RECOMPENSA**:
 
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इव्व्-अर्थङ्गळैय् ऎल्लाम्  
@@ -38,8 +38,6 @@ DE NINGUNA MANERA **ES** UNA **RECOMPENSA**:
 परमोपकारक-भूतस्याचार्यस्य विषये  
 </details>
 
-
-
 <details><summary>English</summary>
 
 The śāstras **say** that since the ācārya **reveals** the meanings (and mysteries) of religion  
@@ -53,7 +51,6 @@ Los śāstras **dicen** que dado que el ācārya **revela** los significados (y 
 como quien **revela** a un pobre la **existencia** de un gran tesoro dentro de su casa,  
 al ācharya que **es** el gran benefactor,
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -122,7 +119,13 @@ al ācharya que **es** el gran benefactor,
 
 </details>
 
+<details><summary>श्रीधरः (त)</summary>
 
+**आचार्यऩुक्कुच् चॆय्यवेण्डिय कैम्माऱु एदुम् इल्लै**  
+इव्विदमाग उळ्ळ पल विषयङ्गळै, “सॆल्वम् एदुम् अऱ्ऱवऩाग उळ्ळ ऒरुवऩुक्कु, अवऩुडैय वीट्टिलेये उळ्ळ पुदैयलैक् काट्टिक् कॊडुत्तल्” ऎऩ्बदु पोऩ्ऱु, आचार्यऩ् मिगप् पॆरिय उपकारत्तैच् चॆय्गिऱार्। अवरुडैय विषयत्तिल् शिष्यऩ् ऎप्पडि इरुक्कवेण्डुम्:
+
+(१) सॆय्न्नऩ्ऱि अऱिन्दवऩाग इरुक्कवेण्डुम् ऎऩ्ऱुम्, अवरुक्कु ऒरुबोदुम् तुरोगम् सॆय्दल् कूडादु ऎऩ्ऱुम् शास्त्रङ्गळ् कूऱुगिऩ्ऱऩ। इव्विदम् कूऱप्पट्टदु एऩ्? नित्यविबूदि मऱ्ऱुम् लीलाविबूदियिल् उळ्ळवर्गळुम्, इन्द इरण्डु विबूदिगळुक्कुम् ऎजमाऩऩागिय सर्वेच्वरऩुम् इन्दच् चिष्यऩै वॆऱुत्तु तळ्ळक्कूडादु ऎऩ्बदऱ्कागवुम्; नऩ्मैगळै मट्टुमे ऎडुत्तुरैत्त प्रह्लादऩ् मऱ्ऱुम् विबीषणऩ् विषयत्तिल् हिरण्यऩ् मऱ्ऱुम् इरावणऩ् नडन्दु कॊण्डदु पोऩ्ऱु इवऩ् इरुत्तल् कूडादु ऎऩ्बदऱ्कागवुम्; वित्यासोरो कुरुत्रोही वेदेश्वर विदूषग: । त एदे पहुबाप्मान: सत्यो तण्डया इदि श्रुति: - आचार्यऩिऩ् अऩुमदि इल्लालम् अवरुडैय उपदेशङ्गळैक् केट्टु विद्यैयैत् तिरुडुदल्, अवरुक्कुत् तुरोगम् सॆय्बवऩ्, वेदम् मऱ्ऱुम् ईश्वरऩै तूषिप्पवऩ् आगियवर्गळ् मिगुन्द पाबप् सॆय्दवर्गळ् आवर्। इवर्गळै उडऩेये तण्डिक्कवेण्डुम् ऎऩ श्रुति कूऱुगिऱदु – ऎऩ्बदऱ्कु एऱ्प अन्दच् चिष्यऩ् तण्डऩै पॆऱुम् निलैयै अडैयक्कूडादु ऎऩ्बदऱ्कागवुमे आगुम्। माऱाग, “सॆय्न्नऩ्ऱि अऱिन्दवऩाग इरुक्कवेण्डुम्, अवरुक्कु ऒरुबोदुम् तुरोगम् सॆय्दल् कूडादु” ऎऩ्ऩुम् तऩ्मैगळाल् अवरुक्कु प्रदि उपकारम् सॆय्दले कूऱप्पट्टदु ऎऩ्ऱु करुत्तु अल्ल।
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -134,7 +137,6 @@ al ācharya que **es** el gran benefactor,
 
 शिष्येण कृतज्ञेन भाव्यम् इति, 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -167,7 +169,6 @@ el śiṣya **debería sentirse** agradecido,
 
 द्रोहम् अकुर्वता भाव्यम् इति च शास्त्रोक्तम् अपि, [[४२९]]  
 </details>
-
 
 <details><summary>English</summary>
 
@@ -205,7 +206,6 @@ Los śāstras **declaran** que el śiṣya **debe comportarse** de esta manera
 (~~मा भूद्~~) अयं छी छी इति वचनीयः (सन्), 
 </details>
 
-
 <details><summary>English</summary>
 
 — he **may be looked** upon with contempt by (those who are in) the two vibhūtis (i,e.) this world, the līlā vibhūti and the region of eternal glory (nitya vibhūti) and  
@@ -217,7 +217,6 @@ by the Lord who **has** these (two) vibhūtis.
 — **sea visto** con desprecio por (aquellos que **están** en) los dos vibhūtis (es decir,) este mundo, el līlā vibhūti y la región de gloria eterna (nitya vibhūti) y  
 por el Señor que **tiene** estos (dos) vibhūtis.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -257,7 +256,6 @@ por el Señor que **tiene** estos (dos) vibhūtis.
 
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 हितञ् जॊऩ्ऩ प्रह्लाद-विभीषणादिगळुक्कु प्रतिकूलर् आऩ हिरण्य-रावणादिगळोडु तुल्यऩुम् आय्, 
@@ -267,7 +265,6 @@ por el Señor que **tiene** estos (dos) vibhūtis.
 
 (~~मा च~~) हित-वादि-- प्रह्लाद-विभीषणादि-- प्रतिकूल-हिरण्य-रावणादि-तुल्यः (सन्), 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -360,7 +357,6 @@ por **dar** el saludable **consejo**.
 मा भूद् इत्य्-एतावत्-परम् एव ;
 </details>
 
-
 <details><summary>English</summary>
 
 It **has been stated**:- 
@@ -394,7 +390,6 @@ los śrutis **declaran**, **deben ser castigados** de inmediato".
 Entonces, cuando al śiṣya **se le pide que se comporte** apropiadamente con el guru,  
 (es decir que) él **entonces evitaría** las malas consecuencias para sí mismo (**mencionadas** anteriormente).
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -430,7 +425,6 @@ Entonces, cuando al śiṣya **se le pide que se comporte** apropiadamente con e
 
 </details>
 
-
 ## न प्रत्युपकाराय
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -442,7 +436,6 @@ Entonces, cuando al śiṣya **se le pide que se comporte** apropiadamente con e
 
 न तु प्रत्युपकार-प्रतिपादन-परम् । 
 </details>
-
 
 <details><summary>English</summary>
 

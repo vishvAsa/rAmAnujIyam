@@ -2,6 +2,7 @@
 title = "१५ क्षमा-याचनम्"
 
 +++
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > ’’नायिऩेऩ्+++(=श्वनिभः)+++ सॆय्द कुऱ्ऱम्+++(=दोषम्)+++,  
@@ -17,7 +18,6 @@ title = "१५ क्षमा-याचनम्"
 इत्य्-एतस्यापि तात्पर्य-पर्यालोचने
 </details>
 
-
 <details><summary>English</summary>
 
 If we consider the import of the verse  
@@ -31,7 +31,6 @@ Si **consideramos** la **importación** del verso
 
 > "¡Oh señor del mundo! **Considere** mis delitos como actos virtuosos",
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -113,7 +112,6 @@ Si **consideramos** la **importación** del verso
 "क्षन्तव्यम्" इत्य् अपेक्षितत्वम् एवेति 
 </details>
 
-
 <details><summary>English</summary>
 
 it also means the prayer that the offences should be pardoned. 
@@ -123,7 +121,6 @@ it also means the prayer that the offences should be pardoned.
 
 También **significa** la oración de que los delitos **se perdonen**.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -185,7 +182,6 @@ También **significa** la oración de que los delitos **se perdonen**.
 इत्य्-उक्त-रीत्या क्षमायाचनं युक्तम् । 
 </details>
 
-
 <details><summary>English</summary>
 
 Therefore if the prapanna happens to commit an offence,  
@@ -205,12 +201,10 @@ Está **obligado** a **obtener perdón** como **se declara** en el pasaje:-
 La única **expiación** que **se requiere es decir** **"Perdonarme"**.
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 प्रपन्नऩुक्कुमपराधम् पुगुन्दाल् ‘‘अज्ञानादथवा ज्ञानादपराधेषु सत्स्वपि । प्रायश्चित्तं क्षमस्वेति प्रार्थनैकैव केवलम्’’(वङ्गी-पुरत्तुनम्बि-कारिका) ऎऩ्गिऱबडिये क्षमै कॊळ्ळप् प्राप्तम्। 
 </details>
-
 
 <details><summary>४२तमाहोबिल-यतिः</summary>
 
@@ -285,7 +279,6 @@ without transgressing the rule of lokasaṅgraha".
 o quién **está** impaciente por el retraso **realiza** Prapatti, una vez más, para el Señor,  
 **sin transgredir** la regla de Lokasaṅgraha ".
 </details>
-
 
 <details><summary>मूलम् (सं॰प॰)</summary>
 

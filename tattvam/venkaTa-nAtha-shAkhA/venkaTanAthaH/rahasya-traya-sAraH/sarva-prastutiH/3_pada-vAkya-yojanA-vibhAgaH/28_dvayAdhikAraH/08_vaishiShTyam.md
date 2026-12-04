@@ -1,6 +1,7 @@
 +++
 title = "०८ वैशिष्ट्यम्"
 +++
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इस् समर्पणत्तुक्कु 
@@ -47,7 +48,6 @@ y **sin deseo alguno** de otros fines,
 **pronunciando** el mantra "Tad Vishnoh" -
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 इस् समर्पणत्तुक्कु “निवेदयीत स्वात्मानं विष्णावमलतेजसि । तदात्मा तन्मनाश्शान्तस्तद्विष्णोरिति मन्त्रतः”( व्यासस्मृति) ऎऩ्ऱु
@@ -71,7 +71,6 @@ y **sin deseo alguno** de otros fines,
 
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 व्यास-स्मृत्य्-आदिगळिलुम्  
@@ -83,7 +82,6 @@ y **sin deseo alguno** de otros fines,
 व्यास-स्मृत्य्-आदिषु, श्वेताश्वतरादिषु चोक्तानि मन्त्रान्तराणि  
 </details>
 
-
 <details><summary>English</summary>
 
 (These) Other mantras which **are mentioned** in such treatises as Vyāsasmṛti and in Svetaśvatara Upaniṣad like the above,  
@@ -93,7 +91,6 @@ y **sin deseo alguno** de otros fines,
 
 (Estos) Otros mantras que **se mencionan** en tratados como Vyāsasmṛti y en Svetaśvatara Upaniṣad como lo anterior,
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -158,7 +155,6 @@ y **sin deseo alguno** de otros fines,
 विशदं न प्रकाशयन्ति । 
 </details>
 
-
 <details><summary>English</summary>
 
 None of those other mantras **reveals** the Redeemer,  
@@ -202,7 +198,6 @@ y el fruto **que surge** de él tan claramente (como este Dvaya).
 इमानि त्रीणि संक्षिप्तानि । 
 </details>
 
-
 <details><summary>English</summary>
 
 Even in the Tirumantra these three **are stated** (only) with extreme conciseness. 
@@ -212,7 +207,6 @@ Even in the Tirumantra these three **are stated** (only) with extreme concisenes
 
 Incluso en el Tirumantra estos tres **se exponen** (sólo) con extrema concisión.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -272,7 +266,6 @@ Incluso en el Tirumantra estos tres **se exponen** (sólo) con extrema concisió
 
 </details>
 
-
 <details><summary>English</summary>
 
 Therefore this Dvaya which **reveals**, in full,  
@@ -290,7 +283,6 @@ y los medios para lograrlo
 **es** el más importante de todos los mantras  
 **tratando** con prapatti.
 </details>
-
 
 <details><summary>मूलम्</summary>
 

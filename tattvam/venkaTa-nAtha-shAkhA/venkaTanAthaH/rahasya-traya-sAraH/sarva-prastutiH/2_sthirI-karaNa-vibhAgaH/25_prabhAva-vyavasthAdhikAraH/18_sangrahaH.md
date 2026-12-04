@@ -31,7 +31,6 @@ title = "१८ सङ्ग्रहः"
 शक्त्या ऽनन्यप्रयोजनः ॥ 
 </details>
 
-
 <details><summary>English</summary>
 
 "The service to the Lord of Śrī (Lakṣmī) should be performed according to one's ability and for its own sake,  
@@ -53,7 +52,6 @@ el mantra tradicional que **se empleará** en el **desempeño** de los ritos
 y así también con respecto a la **adquisición** de riqueza  
 y con respecto a la casta respectiva y similar.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -120,7 +118,6 @@ y con respecto a la casta respectiva y similar.
 
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः (सं॰प॰)</summary>
 
 आचार-+आत्म-गुणोपाय-  
@@ -172,7 +169,6 @@ al hombre que simplemente **sigue** el código de conducta correcto;
 Superior **es** el hombre que **ha elegido** el upāya  adecuado (Bhakti o Prapatti) al que solo **tiene** las cualidades del Espíritu;  
 Superior **sigue siendo** el hombre que **ha elegido** el extremo correcto (a saber) Mokṣa al hombre que solo **ha elegido** el ruido upāya ".
 </details>
-
 
 <details><summary>मूलम् (सं॰प॰)</summary>
 
@@ -276,7 +272,6 @@ Superior **sigue siendo** el hombre que **ha elegido** el extremo correcto (a sa
 ऐश्वर्य-प्रशासितृत्वादि-गुणानुबन्धत्वेनानुसंधेयः ॥
 </details>
 
-
 <details><summary>English</summary>
 
 This determination of the potency (of prapatti) should be borne in mind  
@@ -353,4 +348,11 @@ como **estar conectado** con la calidad de Iśvara como el **controlador indicó
 
 [[P2774]]
 
+</details>
+
+<details><summary>श्रीधरः (त)</summary>
+
+इप्पडियाग उळ्ळ प्रपत्ति ऎऩ्बदऩ् प्रबावम्, रहस्यत्रयमाग उळ्ळ तिरुमन्त्रम्, त्वयमन्त्रम् मऱ्ऱुम् सरमच्लोकत्ताल् कूऱप्पडुम् सर्वेच्वऩुडैय तिरुक्कल्याणम् कुणङ्गळुडऩ् सम्बन्धम् उळ्ळवै ऎऩ्ऱु अऱिग।
+
+तगवाल् तरिक्किऩ्ऱ तऩ्ऩडियार्गळैत् तऩ् तिऱत्तिल् मिगवादाञ् जॆय्यु मॆय्यरुळ् वित्तगऩ् मॆय्युरैयिऩ् अगवा यऱिन्दव रारणनीदि नॆऱिगुलैदल् अगवारॆऩ् वॆङ्गळ् देशिक रुण्मै युरैत्तऩरे
 </details>

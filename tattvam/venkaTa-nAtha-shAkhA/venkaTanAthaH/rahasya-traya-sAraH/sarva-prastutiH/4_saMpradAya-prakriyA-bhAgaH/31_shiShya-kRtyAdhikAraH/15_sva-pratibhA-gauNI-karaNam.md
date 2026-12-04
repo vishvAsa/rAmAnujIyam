@@ -1,6 +1,7 @@
 +++
 title = "१५ स्व-प्रतिभा-गौणी-करणम्"
 +++
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सिल कारणङ्गळाले दिव्य-चक्षुश्-श्रोत्रङ्गळ् पॆऱ्ऱुत्  
@@ -12,7 +13,6 @@ title = "१५ स्व-प्रतिभा-गौणी-करणम्"
 तथा, कैश्चित् कारणैर् दिव्य-चक्षुः-श्रेत्रे लब्ध्वा  
 स्वेन ताभ्यां विदित्वा प्रोच्यमाना अर्था अपि  
 </details>
-
 
 <details><summary>English</summary>
 
@@ -27,7 +27,6 @@ Incluso cuando, debido a algunas circunstancias (favorables), **ha recibido** di
 y **aprendí** verdades con su ayuda,  
 él **debe expresar** la verdad -
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -53,7 +52,6 @@ y **aprendí** verdades con su ayuda,
 हेळुव अभिप्रायगळन्नू, इवु अन्तह अनुग्रहदिन्दुण्टाद अर्थगळादुदरिन्द, शास्त्रानुगुणवागियू स्वारस्यवागियू इरुव अर्थगळॆम्बुदु तोरिबरुत्तदॆ. 
 
 </details>
-
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -95,7 +93,6 @@ Como, por ejemplo, **se dice** (por Sañjaya):
 que Śrī Kṛṣṇa, que tiene sabiduría y otros atributos, **enseñó** en persona".
 </details>
 
-
 <details><summary>मूलम्</summary>
 
 ‘‘व्यासप्रसादात् श्रुतवानेतद्गुह्यमहं परम् । योगं योगेश्वरात्कृष्णात्साक्षात्कथयतः स्वयम् ॥“(गीता १८-७५) ऎऩ्गिऱबडिये 
@@ -123,7 +120,6 @@ que Śrī Kṛṣṇa, que tiene sabiduría y otros atributos, **enseñó** en p
 इतीदं तत्त्वं प्रकाश्य प्रतिपादने क्रियमाणे, 
 </details>
 
-
 <details><summary>English</summary>
 
 in the **following** words -  
@@ -143,7 +139,6 @@ en las **siguientes** palabras:
 
 Si él **debiera decir** eso,
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -177,7 +172,6 @@ Si él **debiera decir** eso,
 
 </details>
 
-
 ## फलम्
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -191,7 +185,6 @@ Si él **debiera decir** eso,
 सर्वेषाम् आदरणीयाः स्युः । 
 </details>
 
-
 <details><summary>English</summary>
 
 the truths that he **teaches would be held** in high esteem.  
@@ -201,7 +194,6 @@ the truths that he **teaches would be held** in high esteem.
 
 las verdades que él **enseña serían tenidas** en alta estima.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -220,8 +212,6 @@ las verdades que él **enseña serían tenidas** en alta estima.
 
 </details>
 
-
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > इवऩ् कृतज्ञऩ् आय् इरुन्दाऩ् 
@@ -235,7 +225,6 @@ las verdades que él **enseña serían tenidas** en alta estima.
 
 इति सात्त्विकैर् अनुगृह्यमाणः, 
 </details>
-
 
 <details><summary>English</summary>
 
@@ -271,7 +260,6 @@ He would (also) then **be esteemed** as a grateful śiṣya by sātvikas.
 
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > सत्य-वादिय् आय् इरुन्दाऩ् 
@@ -279,7 +267,6 @@ He would (also) then **be esteemed** as a grateful śiṣya by sātvikas.
 ऎऩ्ऱ् उपनिषत्तुक्कळुम्, औपनिषद-परम-पुरुषऩुम् तङ्गळोड् ऒक्क  
 इवऩै प्रमाण-भूतऩ् ऎऩ्ऱाद् अरिक्कुम् बडियुम् आम्। 
 </details>
-
 
 <details><summary>नीलमेघः (सं)</summary>
 
@@ -301,7 +288,6 @@ Como alguien **que dijo** la verdad,
 él **sería considerado** por los Upaniṣads y por la Persona **revelada** en los Upaniṣads  
 como autoridad **que tiene** la misma validez que ellos mismos **son**.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
@@ -388,7 +374,6 @@ como autoridad **que tiene** la misma validez que ellos mismos **son**.
 
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इप्-पडि कृतज्ञऩ् आय् अवहितऩ् आऩ शिष्यऩैप् पऱ्ऱ  
@@ -403,7 +388,6 @@ como autoridad **que tiene** la misma validez que ellos mismos **son**.
 आचार्योऽपि कृतार्थः स्यात् ॥ 
 </details>
 
-
 <details><summary>English</summary>
 
 His ācārya too, **would feel gratified** to **find** that, in this grateful and diligent śiṣya, his labours **have borne** fruit.
@@ -413,7 +397,6 @@ His ācārya too, **would feel gratified** to **find** that, in this grateful an
 
 Su ācārya también **se sentiría gratificado** de **descubrir** que, en este śiṣya agradecido y diligente, sus trabajos **han dado** frutos.
 </details>
-
 
 <details><summary>मूलम्</summary>
 
