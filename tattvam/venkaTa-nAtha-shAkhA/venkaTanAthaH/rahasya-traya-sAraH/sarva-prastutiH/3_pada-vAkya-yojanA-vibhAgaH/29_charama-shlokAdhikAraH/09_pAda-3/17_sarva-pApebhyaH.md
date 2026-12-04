@@ -1666,6 +1666,11 @@ y los (pecados) futuros **se refieren** a aquellos que **podrían cometerse** de
 इति ।
 </details>
 
+<details><summary>परकाल-यतिः - सार-प्रकाशिका-सङ्ग्रहः</summary>
+
+(सा।सं) तानि कानीत्याशङ्कय तानि दर्शयति इव्विडत्तिल् इत्यादिना
+</details>
+
 <details><summary>विजय-राघवः (क)</summary>
 
 [[P029]]
