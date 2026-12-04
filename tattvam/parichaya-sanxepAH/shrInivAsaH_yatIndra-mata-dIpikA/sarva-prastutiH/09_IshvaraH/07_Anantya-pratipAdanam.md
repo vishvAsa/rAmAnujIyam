@@ -15,6 +15,8 @@ title = "०७ आनन्त्य-प्रतिपादनम्"
 देशतः कालतो वस्तुतः ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>अण्णङ्गराचार्यः</summary>
 
 **'विग्रहत'** इति । विराड्रूपतः ।  
@@ -25,7 +27,6 @@ title = "०७ आनन्त्य-प्रतिपादनम्"
 
 अनुवाद - वह ईश्वर स्वरूपतः विभु है । विभु व्यापक को कहते हैं । वह ईश्वर जगत् में तीन प्रकार से व्यापक हैं - स्वरूप द्वारा, धर्मभूत ज्ञान के द्वारा तथा अपने विग्रह (शरीर ) के द्वारा । ईश्वर को अनन्त कहा जाता है । अनन्त उसे कहते हैं, जो तीन प्रकार के परिच्छेद ( सीमाओं ) से रहित हो । देशपरिच्छेद, कालपरिच्छेद और वस्तुपरिच्छेद ये तीन प्रकार के परिच्छेद हैं । 
 </details>
-
 
 <details><summary>शिवप्रसादः (हिं) - टिप्पनी</summary>
 
@@ -51,10 +52,21 @@ title = "०७ आनन्त्य-प्रतिपादनम्"
 [[२४४]]
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+14. Īśvara is all-pervasive. All-pervasiveness means universal extension or presence. His pervasiveness is threefold: by His essential nature, by His *dharmabhūta-jñāna*, and by His body. He is also called infinite. “Infinite” means free from the three kinds of limitation: limitation by place, by time, and by entity.
+</details>
 
 <details><summary>मूलम्</summary>
 
 १४. स च ईश्वरो विभुस्वरूपः । विभुत्वं नाम व्यापकत्वम् । तच्च त्रिधा -स्वरूपतो धर्मभूतज्ञानतो विग्रहतश्च । स चानन्त इत्युच्यते । अनन्तो नाम त्रिविधपरिच्छेदरहितः । त्रिविधः परिच्छेदस्तु देशतः कालतो वस्तुतः ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+14. Īśvara is all-pervasive. Pervasiveness means being present everywhere. His pervasiveness is understood in three ways: through His own essential nature, through His *dharmabhūta-jñāna*, and through His body. He is also said to be infinite because He is free from limitation by place, time, or entity.
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -67,6 +79,8 @@ title = "०७ आनन्त्य-प्रतिपादनम्"
 कारुण्यादयो **रक्षणोपयुक्त-धर्माः** ।  
 एतेषां स्व-रूपम् बुद्धि-परिच्छेदे निरूपितम् इति नेह प्रपञ्च्यते ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
@@ -84,10 +98,21 @@ title = "०७ आनन्त्य-प्रतिपादनम्"
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+15. Reality or truth (*satyatva*), consciousness (*jñānatva*), bliss (*ānandatva*), infinitude, and similar attributes reveal Īśvara's essential nature. Knowledge, power, and the other previously described qualities are attributes that further characterize that nature. Omniscience, omnipotence, and similar qualities are useful for creation and related cosmic functions. *Vātsalya*, *sauśīlya*, *saulabhya*, and similar qualities make Him approachable as a refuge. Compassion and related qualities are relevant to protection. Their individual natures have already been explained in the section on cognition and are therefore not repeated here.
+</details>
 
 <details><summary>मूलम्</summary>
 
 १५. सत्यत्वज्ञानत्वानन्दत्वामलत्वादय इश्वरस्य स्वरूपनिरूपकधर्माः । ज्ञान- शक्त्यादयो निरूपितस्वरूपधर्माः । सर्वज्ञत्वसर्वशक्तित्वादयः सृष्ट्युपयुक्ता धर्माः। वात्सल्यसौशील्यसौलभ्यादय आश्रयणोपयुक्ता धर्माः । कारुण्यादयो रक्षणोपयुक्त-धर्माः । एतेषां स्वरूपम् बुद्धिपरिच्छेदे निरूपितमिति नेह प्रपञ्च्यते ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+15. Truth, consciousness, bliss, infinitude, and similar characteristics are attributes that reveal Īśvara's essential nature. Knowledge, power, and similar qualities further describe that nature. Omniscience, omnipotence, and the like are useful in acts such as creation. *Vātsalya*, *sauśīlya*, *saulabhya*, and related qualities make Him accessible to those who seek refuge. Compassion and similar qualities function in protecting them. The meanings of these qualities were explained in the section on cognition and need not be repeated here.
+</details>
+
 </details>
 
 

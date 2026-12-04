@@ -20,11 +20,12 @@ title = "०६ अवस्थाविशेषाः"
 इति न विरोधः ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>अण्णङ्गराचार्यः</summary>
 
 श्रुतिरपि 'कामः सङ्कल्पः XXX मन एवेति इच्छादीनां मनोधर्मत्वमेवाहेति शङ्कायामाह **'ज्ञानस्य'** इति । मनः सहकारि यस्य, तत्त्वात् । नियमेन कामादिज्ञानवृत्तौ मनसः सहकारिकारणत्वात् कार्यकारणयोरभेदोपचारः श्रुतौ । यथा तत्रैव प्रकरणे सर्वेषां शब्दानां वागेवेति वागुच्चार्यत्वादभेदोपचारः कृतः, तद्वदित्यर्थः ।
 </details>
-
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
@@ -39,9 +40,21 @@ title = "०६ अवस्थाविशेषाः"
 भा० प्र०— ऊपर बतलाया जा चुका है कि इच्छा, द्वेष, संकल्प आदि ज्ञान के ही विभिन्न औपाधिक रूप हैं । इस पर प्रश्न उठता है कि बृहदारण्यकोपनिषद् की 'कामः सङ्कल्पो विचिकित्सा श्रद्धाऽश्रद्धा धृतिरधृति ह्रर्धीर्भीरित्येतत् सर्वं मन एव' (बृ० उ० ) इस श्रुति में कहा गया है कि काम, संकल्प, विचिकित्सा, श्रद्धा, अश्रद्धा, धृति, अधृति, लज्जा, उत्प्रेक्षा एवं भय आदि सभी मन के ही रूप हैं । कामादि को मन का रूप बतलाने वाली इस श्रुति से विशिष्टाद्वैतियों के मत का विरोध होता है । क्योंकि वे कामादि को ज्ञान का रूप मानते हैं ? इस शंका का समाधान करते हुए श्रीनिवासा- चार्य कहते हैं कि उक्त श्रुति से विशिष्टाद्वैत की मान्यता का कोई भी विरोध नहीं है । आत्मा में होने वाले सभी ज्ञानों का सहकारी कारण मन होता है, इस बात की चर्चा हम पीछे कर चुके हैं। श्रुतियों में कार्य का कारणात्मना औपचारिक प्रयोग देखा जाता है । बृहदारण्यकोपनिषद् के उसी प्रकरण में वाणी के द्वारा उच्चार्य होने के कारण सभी शब्दों को वाणी का रूप कहा गया है । इसी प्रकार यहां भी औपचारिक प्रयोग समझना चाहिए । 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+Objection: Scripture says, “Desire, resolve, doubt, faith, lack of faith, firmness, lack of firmness, modesty, intelligence, fear - all this is mind.” How, then, can these be forms of knowledge? Answer: There is no contradiction. Because the mind invariably cooperates with cognition in these states, scripture figuratively says that all of them are “mind.” 13.
+</details>
+
 <details><summary>मूलम्</summary>
 
 १२. ननु कामः सङ्कल्पो विचिकित्सा श्रद्धाश्रद्धा धृतिरधृतिर्ह्रीर्धीर्भीरित्येतत् सर्वम् मन एव” इत्युक्तानां ज्ञानरूपत्वं कथम्? इति चेत्, न । ज्ञानस्य मनस्सहकारित्वनियमात् मन एवेत्युपचारादुक्तमिति न विरोधः ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+12. It may be objected that desire, resolve, doubt, faith, lack of faith, firmness, lack of firmness, modesty, intelligence, fear, and all such states are declared by scripture to be the mind itself; how then can they be forms of cognition? There is no difficulty. Since the mind invariably cooperates with cognition in these states, scripture uses the expression “all this is mind” in a secondary or figurative sense.
+</details>
+
 </details>
 
 
@@ -64,6 +77,8 @@ title = "०६ अवस्थाविशेषाः"
 इत्य्-एवम्-आदयश् च जीवात्म-गुणा अनन्ता  
 धर्म-भूत-ज्ञानावस्था-विशेषा एव ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>अण्णङ्गराचार्यः</summary>
  
@@ -117,6 +132,10 @@ title = "०६ अवस्थाविशेषाः"
 इसी प्रकार जीवात्माओं के सुमति, दुर्मति, प्रीति, तुष्टि आदि जो गुण हैं, वे भी धर्मभूत ज्ञान के अवस्था - विशेष हैं । 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+Likewise, perception, inference, verbal testimony, memory, doubt, error, illusion, discrimination, determination, delusion, attachment, aversion, pride, jealousy, courage, fickleness, hypocrisy, greed, anger, arrogance, obstinacy, hostility, persistence, detachment, joy, good understanding, bad understanding, affection, satisfaction, elevation, peace, dispassion, delight, friendship, compassion, desire for liberation, shame, forbearance, reflection, desire for victory, gladness, forgiveness, desire to act, disgust, mental cultivation, deceit, envy, desire to injure, thirst, improper longing, latent tendency, discussion, faith, devotion, *prapatti*, and innumerable other attributes of the individual self are all particular states of *dharmabhūta-jñāna*. **[Editorial reconstruction: section 13 is misplaced under the commentary heading in the transcript; it is clearly continuous with the Sanskrit mūlam and has been restored here.]** 14.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -127,6 +146,11 @@ title = "०६ अवस्थाविशेषाः"
 जुगुप्सा भावना कुहनाऽसूया  
 जिघांसा तृष्णा दुराशा वासना दुर्वासना  
 चर्चा भक्तिः प्रपत्तिरित्येवमादयश्च जीवगुणा अनन्ता धर्मभूतज्ञानावस्थाविशेषा एव ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+13. In the same manner, perception, inference, scriptural cognition, memory, doubt, misconception, illusion, discrimination, determination, delusion, attachment, aversion, pride, jealousy, courage, fickleness, hypocrisy, greed, anger, arrogance, obstinacy, hostility, intense adherence, disillusionment, joy, good and bad understanding, affection, satisfaction, elevation, peace, dispassion, delight, friendship, compassion, desire for liberation, shame, patience, inquiry, desire for victory, gladness, forgiveness, intention to act, disgust, mental cultivation, deceit, envy, desire to harm, thirst, improper longing, latent tendency, discussion, faith, devotion, *prapatti*, and the innumerable other qualities of the individual self are particular states of *dharmabhūta-jñāna*.
 </details>
 
 <details><summary>वासुदेवः</summary>
@@ -141,6 +165,8 @@ title = "०६ अवस्थाविशेषाः"
 परपीडा-फलकश् चित्तविकारः क्रोधः । कृत्याकृत्या-विवेककरो विषयानुभव-निमित्तो हर्षो दर्पः । स्तम्भो ऽनारम्भ-शीलत्वम् । परेषु स्वच्छन्द-वृत्ति-निरोधो द्रोहः । अभिनिवेश आग्रहः । आक्रोशनावज्ञादिजनितो विषयद्वेषाख्यश् चित्तविकारो निर्वेदः । इष्टप्राप्त्यादिजन्मा सुखविशेष आनन्दः । सुमतिः समीचीना मतिः । तद्-विपरीता मतिर् दुर्मतिः । सुप्रीतिः प्रियत्वम् । सर्वेषु दृष्टेषु तोष-स्वभावत्वं तुष्टिः । पराक्रम-दानादि-स्मृति-जन्य उत्साह उन्नतिः । इन्द्रियाणां विषय-प्रावण्य-निरोध-संशीलनं शान्तिः । दोषदर्शनाद् विषय-त्यागेच्छा विरक्तिः । प्रेमाख्यश् चित्तविकारो रतिः । मैत्री मित्रत्वम् । भूतेषु सर्वेषु दुःखासहिष्णुत्वं दया । मुमुक्षा मोक्षेच्छा । अकार्यकरणादि-जन्यो ज्ञानविशेषो लज्जा । परपीडानुभवे ऽपि तत्-सहनेच्छा तितिक्षा । विचारणा सद्विचार-प्रवृत्तिः । जिगीषा जयेच्छा । भोग्य-वस्तु-दर्शनजश् चित्तविकारो मुदिता । परनिमित्त-पीडानुभवे ऽपि चित्तविकारराहित्यं क्षमा । चिकीर्षा क्रिया-विषयेच्छा । कदर्यवस्तु-विलोकनादि-जन्यश् चित्तविकार-विशेषो जुगुप्सा गोपनेच्छा वा । भावना संस्कार-विशेषः । कुहना विस्मापना वञ्चना वा । गुणेषु दोषाविष्करणम् असूया । जिघांसा हननेच्छा । तृष्णा ऽभिलाष-विशेषो धर्माविरोधेन परद्रव्येच्छा-रूपः । दुराशा दुरिच्छा । वासना संस्कार-विशेषः । चर्चा पूजा । श्रद्धा विश्वासः । भक्ति-प्रपत्योः स्वरूपम् अनुपदं वक्ष्यते । 
 </details>
 
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 १४. एवं ज्ञान-शक्ति-बलैश्वर्य-वीर्य-तेजः-  
@@ -148,6 +174,8 @@ title = "०६ अवस्थाविशेषाः"
 कारुण्य-माधुर्य-गाम्भीर्यौदार्य-चातुर्य-स्थैर्य-पराक्रमादयो  
 भगवतो ऽनन्त-कल्याण-गुणाः ज्ञान-शक्त्योर् +++(प्रत्येकम् एकतरस्यान्यतरस्य वा)+++ वितति-भूताः ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>अण्णङ्गराचार्यः</summary>
  
@@ -164,13 +192,24 @@ title = "०६ अवस्थाविशेषाः"
 श्रीभगवान् के जो ज्ञान, शक्ति, बल, ऐश्वर्य, वीर्य, तेज तथा सौशील्य आदि भी श्रीभगवान् के ज्ञान और शक्ति के विस्तार रूप हैं । श्रीभगवान् के इन कल्याण गुणों में कुछ गुण ज्ञान के विस्तारभूत हैं तथा कुछ शक्ति के । 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+Likewise, the Lord's infinite auspicious qualities - knowledge, power, strength, sovereignty, energy, splendor, gracious condescension (*sauśīlya*), parental tenderness (*vātsalya*), softness, rectitude, benevolence, impartial accessibility, compassion, sweetness, profundity, generosity, skillfulness, steadfastness, courage, heroism, prowess, and so forth - are expansions or particular manifestations of His knowledge and power.
+</details>
 
 <details><summary>मूलम्</summary>
 
 १४. एवं ज्ञानशक्तिबलैश्वर्यवीर्यतेजःसौशील्यवात्सल्यमार्दवार्जवसौहार्दसाम्य-कारुण्यमाधुर्यगाम्भीर्यौदार्यचातुर्यस्थैर्यपराक्रमादयो भगवतोऽनन्तकल्याणगुणाः ज्ञानशक्त्योर्विततिभूताः ।
 </details>
 
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+14. In the same manner, all the Lord's innumerable auspicious qualities - knowledge, power, strength, sovereignty, energy, splendor, *sauśīlya*, *vātsalya*, tenderness, rectitude, benevolence, equal accessibility, compassion, sweetness, profundity, generosity, skillfulness, firmness, courage, heroism, prowess, and so on - are expansive manifestations of His knowledge and power.
+</details>
+
 <details><summary>वासुदेवः</summary>
 
 **ज्ञानावस्थाविशेषा इति** । तेषु च ज्ञान-जन्यत्वादिना क्वचिद् भेदप्रतिभासे ऽपि ज्ञानातिरिक्ततदङ्गीकारे प्रमाणाभावाद् गौरवाच् चेत्य् आशयः । **पराक्रमादय** इति । आदिना क्षमादिसंग्रहः ।
+</details>
+
 </details>

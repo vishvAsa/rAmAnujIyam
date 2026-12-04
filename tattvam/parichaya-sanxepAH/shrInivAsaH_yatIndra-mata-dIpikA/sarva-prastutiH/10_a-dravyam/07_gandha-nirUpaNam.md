@@ -8,6 +8,8 @@ title = "०७ गन्ध-निरूपणम्"
 अस्मद्-आदि-घ्राण-ग्राह्य-विजातीयेतरो गन्धः । 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>शिवप्रसादः (हिं)</summary>
 
 अनुवाद - हम लोगों की घ्राणेन्द्रिय मात्र से जिनका ग्रहण होता है, उनसे जो विजातीय पदार्थ, उन विजातीय पदार्थों से भिन्न जो अद्रव्य होता है, वह गन्ध है ।  
@@ -22,10 +24,21 @@ title = "०७ गन्ध-निरूपणम्"
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+The tastes of dried ginger, pepper, mustard, and similar substances are varieties of the sharp or pungent taste.
+</details>
 
 <details><summary>मूलम्</summary>
 
 अस्मदादिघ्राणग्राह्यविजातीयेतरो गन्धः ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+Smell is a special non-substance apprehended only by our olfactory sense and distinct from other non-substances.
+</details>
+
 </details>
 
 
@@ -35,6 +48,8 @@ title = "०७ गन्ध-निरूपणम्"
 पाटीर+++(=चन्दन)+++--मृग-मद--घुसृण+++(=कुङ्कुम)+++-चम्पकादि-गन्धाः सुरभि-भेदाः ।  
 तद्-अन्येष्व् अ-सुरभि-गन्धाः ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
@@ -48,6 +63,10 @@ title = "०७ गन्ध-निरूपणम्"
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+This completes the exposition of taste. 12. Smell is a special non-substance apprehended by the olfactory sense of beings such as ourselves and distinct from other non-substances.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -56,10 +75,17 @@ title = "०७ गन्ध-निरूपणम्"
 तदन्येष्वसुरभिगन्धाः ।  
 </details>
 
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+It is of two kinds: fragrant and non-fragrant. Sandalwood, musk, saffron, campaka, and similar substances exhibit varieties of fragrance. Smell belongs primarily to earth alone and assumes many varieties because of transformations such as cooking.
+</details>
+
 <details><summary>वासुदेवः</summary>
 
 **सुरभि-भेदा इति** ।  
 एतद्-उत्तरं "पूति-विस्रादि-गन्धा असुरभि-भेदा" इति पाठः । 
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -68,6 +94,8 @@ title = "०७ गन्ध-निरूपणम्"
 पाक-भेदाद् भिन्नः पवन-सलिलादिषु गन्धोपलब्धिः -  
 पार्थिवसंसर्गाद् अयो दहतीतिवत् औपचारिकी ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
@@ -80,6 +108,10 @@ title = "०७ गन्ध-निरूपणम्"
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+It is twofold: fragrant and non-fragrant. The smells of sandalwood, musk, saffron, campaka, and similar substances are varieties of fragrance. Smell resides primarily in earth alone and differs according to transformations such as cooking.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -88,7 +120,14 @@ title = "०७ गन्ध-निरूपणम्"
 पार्थिवसंसर्गादयो दहतीतिवतौपचारिकी ।
 </details>
 
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+When smell is perceived in air, water, or other elements, it is because of contact with particles of earth. Their being called “fragrant” is therefore secondary, like saying “iron burns” when it is actually the associated fire that burns.
+</details>
+
 <details><summary>वासुदेवः</summary>
 
 **पीलु-पाकेति** । पीलवः परमाणवस् तेष्व् एव पाको न त्व् अवयविनीति वैशेषिकाः । अवयविन्य् अपि पाक इति पिठर-पाक-वादिनो नैयायिकाः । तद् उभयम् अपि नास्माकं संमतम् । परमाणूनां प्राग् एव निरस्तत्वाद् अवयवातिरिक्तावयविनो ऽसत्त्वाच् च । किन्तु विभक्तेष्व् एव अवयवेषु पाक उत संयुक्तेष्व् अपीत्य् एव चिन्ता । तत्र चास्माभिर् यथा-संभवम् उभयम् अपि स्वी-क्रियते इति बोध्यम् ।
+</details>
+
 </details>

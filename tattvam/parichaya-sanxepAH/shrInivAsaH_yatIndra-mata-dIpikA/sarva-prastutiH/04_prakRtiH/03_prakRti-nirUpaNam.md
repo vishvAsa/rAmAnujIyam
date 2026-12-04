@@ -22,6 +22,8 @@ title = "०३ प्रकृति-निरूपणम्"
 **एकादशेन्द्रियाणि** जायन्ते ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>अण्णङ्गराचार्यः</summary>
 
 **'सेति'** प्रकृतिः गुणत्रयसाम्यावस्थेत्युक्तावपि गुणत्रयस्य साम्यावस्था यत्रेति साम्यावस्थगुणत्रयवती सा बोध्या । प्रकृतेर्गुणत्रयवत्त्वं नित्यत्वं च 'त्रिगुणतज्जगद्योनिरनादिप्रभवाप्ययम्' 'नित्या सततविक्रिया' इत्यादिश्रुतिस्मृतिसिद्धम् । नित्यत्वमक्षरत्वम् । अध्यात्मज्ञानविरोधित्वादविद्यात्वम्, विचित्रार्थं सृष्टिकरत्वान्मायात्वं चास्यां शास्त्रेषु वर्णितमिति बोध्यम् ।  
@@ -53,12 +55,24 @@ title = "०३ प्रकृति-निरूपणम्"
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+7. *Prakṛti* is that substance which is the substratum of the three qualities *sattva*, *rajas*, and *tamas*. It is eternal and is denoted by such words as *akṣara*, *avidyā*, and *māyā*. When, through inequality among its qualities dependent upon Bhagavān's will, it becomes oriented toward producing effects, its state is called the unmanifest (*avyakta*). From it arises *mahat*. *Mahat* exists in three forms according to the predominance of *sattva*, *rajas*, and *tamas*. From *mahat* arises *ahaṃkāra*. It too is threefold: sāttvika, rājasa, and tāmasa *ahaṃkāra*. These three are also called respectively *vaikārika*, *taijasa*, and *bhūtādi*. From the sāttvika *ahaṃkāra*, known as *vaikārika*, aided by rājasa *ahaṃkāra*, arise the eleven senses.
+</details>
+
 <details><summary>मूलम्</summary>
 
 ७. तत्र सत्त्वरजस्तमोरूपगुणत्रयाश्रयरूपा प्रकृतिः । सा नित्या अक्षरा अविद्या मायेति शब्दवाच्या च । तस्या भगवत्सङ्कल्पाधीनगुणवैषम्यात् कार्योन्मुखावस्था अव्यक्तशब्देनोच्यते । तस्मान्महानुत्पद्यते । स महान् सात्त्विकराजसतामसभेदात् त्रिधावस्थितः । महतोऽहङ्कार उत्पद्यते । सोऽपि सात्त्विकाहङ्कारो राजसाहङ्कार- स्तामसाहङ्कारश्चेति त्रिविधो भवति । एतेषां त्रयाणां वैकारिकस्तैजसो भूतादिरिति नामान्तराण्यपि सम्भवन्ति । तेषु वैकारिक इति प्रसिद्धाद्राजसाहङ्कारसहकृतात् सात्त्विकाहङ्कारादेकादशेन्द्रियाणि जायन्ते ।
 </details>
 
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+7. Among these, *prakṛti* is the substance that supports the three qualities *sattva*, *rajas*, and *tamas*. It is eternal and is also called *akṣara*, *avidyā*, and *māyā*. When, in accordance with Bhagavān's will, imbalance arises among the three qualities and *prakṛti* becomes poised to produce effects, that condition is called *avyakta*. From the *avyakta* arises the *mahat-tattva*. *Mahat* is threefold because of sāttvika, rājasa, and tāmasa distinctions. From *mahat* arises *ahaṃkāra*, which likewise is sāttvika, rājasa, or tāmasa. These are also known respectively as *vaikārika*, *taijasa*, and *bhūtādi*. The sāttvika or *vaikārika ahaṃkāra*, assisted by rājasa *ahaṃkāra*, produces the eleven sense-organs.
+</details>
+
 <details><summary>वासुदेवः</summary>
 
 **जडाजडेति** । जडत्वं च परत एव भासमानत्वम् । **प्रकृतिर् इति** । बद्ध-चेतनानां ज्ञानानन्दयोस् तिरोधायकत्वं विपरीत-ज्ञान-जनकत्वं चास्या एव । इयम् एवेश्वरस्य क्रीडा-साधन-भूता देश-भेदेन काल-भेदेन च सदृशासदृश-विकारोत्पादिका च । तत्र सत्त्वं ज्ञानं सुखं तद्-उभय-सङ्गं जनयति । रजो राग-तृष्णा-सङ्गान् कर्म-सङ्गं च जनयति । तमो विपरीत-ज्ञानम् अनवधानम् आलस्यं निद्रां च जनयतीति तत्त्व-त्रय उक्तम् । **अक्षरेति** । नित्यत्वं ज्ञान-विरोधित्वं विचित्र-सृष्टि-करत्वं च यथा-क्रमम् अक्षरादि-शब्द-वाच्यत्वे हेतुः । **तस्मान् महान् इति** । अव्यक्तावस्था ऽव्यवहितोत्तरावस्था-विशिष्टम् अहंकारावस्था ऽव्यवहित-पूर्वावस्था-विशिष्टं द्रव्यं महान् । एवम् उत्तरत्रापि । **त्रिधेति** । गुण-त्रयाश्रयाद् अव्यक्तात् सत्त्वादि-गुणोन्मेष-भेदेन त्रिधा महान् उत्पद्यत इति भावः । **अहंकार इति** । अयम् एव देहात्माभिमानादि-जनकः । **राजसाहंकार-सहकृताद् इति** । अस्य सहकारित्वं नामेन्द्रिय-हेतोः सत्त्वांशस्य चलन-स्वभावेन रजसा प्रेरकेण प्रवर्तनम् ।
+</details>
+
 </details>

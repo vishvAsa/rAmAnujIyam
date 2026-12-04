@@ -8,6 +8,8 @@ title = "०७ द्राविड-गीति-श्रीभाष्य�
 ४०. बकुलाभरणादि-सूरि-सूक्तयः कार्त्स्न्येन **प्रमाणतराः** ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>शिवप्रसादः (हिं)</summary>
 
 अनुवाद - श्रीशठकोपसूरि आदि दिव्य सूरियों द्वारा ग्रथित श्रीसूक्तियाँ पूर्णरूप से प्रामाणिक हैं । 
@@ -25,10 +27,21 @@ title = "०७ द्राविड-गीति-श्रीभाष्य�
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+40. The sacred utterances of the Āḻvārs or divine sages, beginning with Vakulābharaṇa, are authoritative in their entirety.
+</details>
 
 <details><summary>मूलम्</summary>
 
 ४०. बकुलाभरणादिसूरिसूक्तयः कार्त्स्न्येन प्रमाणतराः ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+40. The sacred compositions of the divine sages, beginning with Vakulābharaṇa, are fully authoritative.
+</details>
+
 </details>
 
 
@@ -37,6 +50,8 @@ title = "०७ द्राविड-गीति-श्रीभाष्य�
 ४१. श्रीमद्रामानुजाचार्य-प्रभृतिभिः प्रणीताः  
 श्रीभाष्यादि-प्रबन्धाः **प्रमाणतमाः** ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
@@ -49,10 +64,21 @@ title = "०७ द्राविड-गीति-श्रीभाष्य�
 भगवद्रामानुजाचार्य आदि आचार्यों द्वारा प्रणीत श्रीभाष्य ग्रन्थों को सिद्धान्त में प्रामाणिकतम माना जाता है ।
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+**[Editorial reconstruction: “Vakulābharaṇa” is the traditional epithet of Nammāḻvār; the transcript has minor OCR damage.]** 41. Works such as the *Śrībhāṣya*, composed by Śrī Rāmānujācārya and other great teachers, are supremely authoritative.
+</details>
 
 <details><summary>मूलम्</summary>
 
 ४१. श्रीमद्रामानुजाचार्यप्रभृतिभिः प्रणीताः श्रीभाष्यादिप्रबन्धाः प्रमाणतमाः ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+41. The *Śrībhāṣya* and other works composed by Śrī Rāmānujācārya and the other ācāryas possess the highest authority.
+</details>
+
 </details>
 
 

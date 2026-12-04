@@ -17,6 +17,8 @@ title = "०९ कर्म-योग--स्व-रूप--निरूपण�
 **भक्त्य्-उत्पादको** भवति ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>अण्णङ्गराचार्यः</summary>
 
 **फलसङ्गरहिते**ति । कर्मफलस्वर्गादीच्छारहितं नित्यनैमित्तिकोपस्कृतदेवार्चनादिरूपम् इत्यर्थः । साक्षाद्वा इत्यस्यानन्तरमात्मसाक्षात्कारमुत्पाद्येति योज्यम् । भक्त्युत्पादकत्वम् -- परभक्त्युत्पादकत्वम् । 'मद्भक्तिं लभते पराम्' इति वचनात् । साधनान्तराणां - नामसङ्कीर्तनादीनाम् । एतेषां साक्षादपि मोक्षसाधनत्वं श्रूयते । एवं ज्ञानभक्त्यनुगृहीतकर्मणो, कर्मभक्तयन्वितज्ञानस्यापि पुराणादौ । यथाप्रमाणं मन्तव्यम् । कर्मयोगादीनां स्वरूपं गीतार्थसंग्रहे सङ्गृहीतं परमाचार्यैः 
@@ -25,8 +27,6 @@ title = "०९ कर्म-योग--स्व-रूप--निरूपण�
 भक्तियोगः परैकान्तप्रीत्या ध्यानादिषु स्थितिः ॥ 
 
 इति । 
-</details>
-
 </details>
 
 <details><summary>शिवप्रसादः (हिं)</summary>
@@ -100,8 +100,19 @@ title = "०९ कर्म-योग--स्व-रूप--निरूपण�
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+1. Now, in due sequence, *dharmabhūta-jñāna* is explained. Its definitions are: it is a self-luminous, non-conscious substance that has objects; while being all-pervasive, it is both substance and quality like radiance; and it is cognition (*buddhi*) that illuminates objects. 2. The *dharmabhūta-jñāna* of Īśvara and of the eternally free beings is always eternal and all-pervasive. In bound selves it is concealed or contracted. In liberated selves it was formerly concealed and afterward becomes fully manifest. 3. If knowledge is eternal, how can usages such as “knowledge arose” and “knowledge ceased” be meaningful? There is no difficulty. Such usage is possible with reference to states of contraction and expansion of knowledge. Just as water flows out from a leather vessel through an opening, knowledge issues through the sense-organs and comes into contact with objects. Its contraction and expansion are like a serpent when coiled and when extended. 4. Every cognition is intrinsically valid (*svataḥ-pramāṇa*) and self-luminous. This may be established inferentially: the cognition under dispute, with respect to the practical awareness concerning itself, functions without depending upon another cognition of its own kind, because it produces that practical awareness without requiring a relation to something homogeneous with itself - like an object, a sense-organ, or a lamp. Nor are the eye and light homogeneous, because the eye is produced from *ahaṃkāra* whereas light is of the nature of *tejas*. 5. By this are rejected the doctrines that cognition is momentary, that it lasts only three moments, that ordinary empirical cognition is false just as merely apparent cognition is false, that validity is extrinsic (*parataḥ-prāmāṇya*), that cognition itself is the self, and other such positions. 6. A continuous cognition such as “pillar, pillar...” is in fact one cognition. 7. Objection: If, on the authority of scripture, knowledge is accepted as eternal, how can the distinctions between waking, deep sleep, and other states be established? Answer: There is no difficulty.
+</details>
 
 <details><summary>मूलम्</summary>
 
 १८. कर्मयोगो नाम उपदेशात् जीवपरयाथात्म्यज्ञानवता शक्त्यनुसारेण फलसङ्ग- रहितानिषिद्धकाम्यनित्यनैमित्तिकरूपपरिगृहीतकर्मविशेषः । स तु देवार्चनातप-स्तीर्थयात्रा-दानयज्ञादिभेदभिन्नः। अयं तु जीवगत-कल्मषापनयनद्वारा ज्ञान- योगमुत्पाद्य तद्द्वारा  वा साक्षाद्वा भक्त्युत्पादको भवति ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+1. We now explain *dharmabhūta-jñāna*, which comes next in sequence. It is a self-luminous, non-conscious substance that makes objects known. Like radiance, it is both a substance and a quality, and it is all-pervasive. Another definition is that it is that which illuminates objects. These are its distinguishing characteristics. 2. The *dharmabhūta-jñāna* of Īśvara and of the eternal associates is eternally all-pervasive. In bound souls it is concealed, that is, contracted. In liberated souls it was previously concealed but thereafter regains its natural manifestation. 3. If knowledge is eternal, an objection may be raised: how can expressions such as “knowledge arose” and “knowledge disappeared” be appropriate? There is no contradiction.
+</details>
+
 </details>

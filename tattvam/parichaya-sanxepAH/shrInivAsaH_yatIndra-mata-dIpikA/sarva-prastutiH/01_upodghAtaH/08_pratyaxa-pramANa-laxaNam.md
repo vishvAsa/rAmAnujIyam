@@ -2,12 +2,15 @@
 title = "०८ प्रत्यक्ष-प्रमाण-लक्षणम्"
 
 +++
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 १२. अत्र साक्षात्-कार--प्रमा-करणम् **प्रत्यक्षम्** ।  
 अनुमानादि-व्यावृत्त्य्-अर्थम् “साक्षात्कार” इति ।  
 दुष्टेन्द्रिय-ज-व्यावृत्त्य्-अर्थम् “प्रमा” इति ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
@@ -24,17 +27,25 @@ title = "०८ प्रत्यक्ष-प्रमाण-लक्षण�
 
 </details>
 
-
 <details><summary>आदिदेवानन्दः (En)</summary>
 
 12. Of these, pratyaksa is that which is the instru- ment of valid perceptual knowledge. 'Perceptual' is used to differentiate it from inference. 'Valid know- ledge' is used to differentiate it from the (erroneous) knowledge arising from the defective sense organ.36 
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+12. Among these, perception is the instrument of a valid cognition in the form of immediate presentation (*sākṣātkāra*). The word “immediate presentation” excludes inference and the like; the word “valid cognition” excludes cognition produced by defective sense-organs.
+</details>
 
 <details><summary>मूलम्</summary>
 
 १२. अत्र (तत्र) साक्षात्कारप्रमाकरणम् (साक्षात्कारिप्रमाकरणम्) प्रत्यक्षम् । अनुमानादिव्यावृत्त्यर्थं “साक्षात्कारी” इति । दुष्टेन्द्रियजव्यावृत्त्यर्थम् “प्रमा” इति ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+12. Among these, perception gives rise to *pramā* through immediate presentation. The expression “immediate presentation” is used to distinguish perception from inference and the other means of knowledge. The expression “valid cognition” is used to exclude cognitions produced by defective sense-organs.
 </details>
 
 <details><summary>वासुदेवः</summary>
@@ -42,7 +53,10 @@ title = "०८ प्रत्यक्ष-प्रमाण-लक्षण�
 **साक्षात्कारि-प्रमेति** । साक्षात्कारिणी या प्रमेत्य् अर्थः । अत्र केचित् - इन्द्रिय-जन्या प्रमा साक्षात्कारिणीत्य् उच्यते । एतेन प्रत्यक्ष-ज्ञाने जाते साक्षात्त्व-ज्ञानं जाते च तस्मिन् प्रत्यक्ष-प्रमाण-ज्ञानम् इत्य् अन्योन्याश्रय इत्य् अपास्तम् । इन्द्रियत्वेन तज् जन्यत्वस्य विवक्षितत्वान् मनोजन्ये ऽनुमित्यादौ नातिव्याप्तिः शङ्कनीयेति वदन्ति । तच् चिन्त्यम् । मुक्त-नित्येश्वर-ज्ञाने ऽव्याप्तेः। तस्येन्द्रिय-निरपेक्षत्वात्। साक्षात्त्व-लक्षणं तु लैङ्गिकत्व-शाब्दत्व-स्मृतित्वरहितं ज्ञानत्वम् इति बोध्यम्। न च वैशद्य-मात्रं साक्षात्त्वम् इति वाच्यम्। सुषुप्त्यादाव् अविशदात्म-स्वरूपस्य मानात्। प्रकाशांश-वैशद्यस्य परोक्ष-ज्ञाने ऽपि सत्त्वाच्च। दुष्टेन्द्रियेति। दुष्टेन्द्रिय-जन्ये ऽन्यथा-ज्ञानादौ यथावस्थित-व्यवहारानुगुण-ज्ञानत्व-रूप-प्रमा-लक्षणस्याभावात् तेषां प्रमा-करणत्वाभावान् न प्रमाणत्वम् इति बोध्यम्।
 </details>
 
+</details>
+
 ## निर्विकल्पकं, सविकल्पकम्
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 १३. तच्च **प्रत्यक्षं** द्विविधम् – निर्विकल्पक--सविकल्पक-भेदात् ।  
@@ -52,6 +66,8 @@ title = "०८ प्रत्यक्ष-प्रमाण-लक्षण�
 उभय-विधम् अपि एतद् विशिष्ट-विषयम् एव । (उभयमप्येतद्विशिष्टविषयमेव ।)  
 अविशिष्ट-ग्राहिणो ज्ञानस्यानुपलम्भाद् अनुपपत्तेश् च ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
@@ -84,16 +100,24 @@ title = "०८ प्रत्यक्ष-प्रमाण-लक्षण�
 के ग्रहणकाल में अनुवृत्ति का ग्रहण न होने से फिर उसका ग्रहण द्वितीय आदि व्यक्तियों के ग्रहणकाल में नहीं हो सकता है । फलतः 'इयमपि गौः गोत्वावच्छिन्नत्वात् ।' यह प्रत्यवमर्श द्वितीयादि पिण्डग्रहण- काल में नहीं हो सकता है । अतः सिद्ध है कि निर्विकल्पकप्रत्यक्ष भी सविशेषवस्तु- विषयक ही होता है, निर्विशेषवस्तु विषयक नहीं । 
 </details>
 
-
 <details><summary>आदिदेवानन्दः (En)</summary>
 
 13. And this perception is twofold, because of the difference as nirvikalpaka (indeterminate) and savikalpaka (determinate). What is called nirvikalpaka is the cognition of the first individual qualified by its attributes, configuration, etc. The savikalpaka is the cognition of the second (third and so on) individual qualified by its attributes, configuration, etc. grasped with retrospection. 37 In both cases this (perception) has for its object only what is qualified (by attributes etc.). Since it is not possible to possess knowledge which apprehends unqualified (objects), (the perception of non-differenced objects) is inadmissible.
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+13. Perception is of two kinds: indeterminate (*nirvikalpaka*) and determinate (*savikalpaka*). Indeterminate perception is the apprehension of the first individual of a class as qualified by qualities, configuration, and so forth. Determinate perception is the cognition, accompanied by recognition or recollective reference, of a second and later individual of that class as qualified by qualities, configuration, and so forth. Both kinds have a qualified object as their content, because a cognition that apprehends something wholly devoid of qualifications is neither experienced nor logically tenable.
+</details>
 
 <details><summary>मूलम्</summary>
 
 १३. तच्च प्रत्यक्षं द्विविधम् – निर्विकल्पकसविकल्पकभेदात् । निर्विकल्पकं नाम गुणसंस्थानादिविशिष्टप्रथमपिण्डग्रहणम् । सविकल्पकं तु सप्रत्यवमर्शं गुण-संस्थानादिविशिष्टद्वितीयादिपिण्डग्रहणम् । उभयविधमपि एतद् विशिष्टविषयमेव । अविशिष्टग्राहिणो ज्ञानस्यानुपलम्भादनुपपत्तेश्च ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+13. Perception is of two kinds: *nirvikalpaka* and *savikalpaka*. The apprehension of the first individual of a particular class, itself qualified by qualities, form/configuration, and the like, is called indeterminate perception. The cognition of the second and subsequent individuals of that same class, now accompanied by the relevant recognition and as qualified by qualities and form, is determinate perception. In both types of perception the object is a qualified entity, characterized by qualities and other qualifiers. For a cognition of an utterly unqualified thing is neither actually encountered nor logically possible.
 </details>
 
 <details><summary>वासुदेवः</summary>
@@ -101,7 +125,10 @@ title = "०८ प्रत्यक्ष-प्रमाण-लक्षण�
 **निर्विकल्पकं नामेति**। केचित् तु जाति-गुण-द्रव्यादीनाम् अन्योन्य-संबन्धं विना पृथक्-पृथक्-उपसम्भो निर्विकल्पक-प्रत्यक्षम्। विशिष्ट-प्रत्यक्षे विशेषण-ज्ञानस्य कारणत्वात्। "दण्डी देवदत्तः" इतिवद् इत्याहुः। तन् न। दण्ड-देवदत्तयोः पृथग्-ग्रहणस्य विशेषण-विशेष्य-भाव-प्रयुक्तत्वाभावात्। दण्ड-देवदत्तयोः संबन्धात् पूर्वं यत् तयोः पृथग्-ग्रहणं तत् तयोः संबन्धाभावाद् एव। संबन्धोत्तरं तु पृथग्-ग्रहणम् एव नास्ति। तदानीं विशेषण-विशेष्य-भावेनैव तयोः प्रतीतत्वात्। जाति-व्यक्त्योस् तु नियमेन संबन्धात् एक-सामग्री-वेद्यत्वाच् च तयोः पृथग्-ग्रहणं नैव संभवति। तस्मान् निर्विकल्पके ऽपि ससंस्थानम् एव वस्त्वित्थम् इति प्रतीयते। द्वितीयादि-प्रत्ययेषु तस्यैव संस्थान-विशेषस्यानेक-वस्तु-निष्ठता-मात्रं प्रतीयते। संस्थान-रूप-प्रकाराख्यस्य पदार्थस्यानेक-वस्तु-निष्ठतया ऽनेक-वस्तु-विशेषणत्वं द्वितीयादि-प्रत्ययावगम्यम् इति द्वितीयादि-प्रत्ययाः सविकल्पकाः इत्य् उच्यन्ते। यद्यपि प्रथम-पिण्ड-ग्रहणे ऽनुवृत्तिर् न प्रतीयते तथा ऽपि जातिः प्रतीयत एव। न ह्य् अनुवृत्तिर् जातिर् अपि त्व् अनुवृत्तं संस्थानम् एवेति वेदार्थ-संग्रहे स्पष्टम्। ननु प्रथम-पिण्ड-ग्रहण-जन्य-संस्कार-नाशोत्तरं जायमानस्य द्वितीय-पिण्ड-ग्रहणस्य निर्विकल्पकत्वं स्यात्। तदानीम् अनुवृत्तेर् अग्रहणाद् इति चेद् इष्टम् एव। द्वितीयादित्वेन यत् द्वितीयादि-पिण्ड-ग्रहणं तद् एव सविकल्पकम् इत्य् अर्थस्य विवक्षितत्वात्। 
 </details>
 
+</details>
+
 ## वस्तूनां ग्रहणप्रकारः
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 १४. ग्रहण-प्रकारस्तु – आत्मा मानसा संयुज्यते, मन इन्द्रियेण, इन्द्रियम् अर्थेन । इन्द्रियाणाम् प्राप्य-प्रकाश-कारित्व-नियमात् (प्राप्यकारित्वनियमात् ।) ।  
@@ -112,12 +139,13 @@ title = "०८ प्रत्यक्ष-प्रमाण-लक्षण�
 
 
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>शिवप्रसादः (हिं)</summary>
 
 अनुवाद – वस्तुओं का ग्रहण इस प्रकार होता है। आत्मा मन से संयुक्त होता है। मन इन्द्रियों से संयुक्त होता है और इन्द्रिय विषयों से संयुक्त होता है । क्योंकि इन्द्रियों का स्वभाव है कि वे अपने विषय को प्राप्त कर उनका प्रकाश अपने आश्रय के प्रति कर देती हैं। घट आदि विषय तथा चक्षु आदि इन्द्रियों का सन्निकर्ष ( सम्बन्ध ) होने पर यह घट है, यह पट है, इत्यादि चाक्षुषज्ञान होता है । इसी तरह स्पार्शन प्रत्यक्ष आदि भी होते हैं । 
 
 </details>
-
 
 <details><summary>आदिदेवानन्दः (En)</summary>
 
@@ -125,10 +153,19 @@ title = "०८ प्रत्यक्ष-प्रमाण-लक्षण�
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+14. The process of apprehension is as follows: the self becomes connected with the mind; the mind... ...the mind with a sense-organ, and the sense-organ with the object. For the senses function as revealers only upon reaching or contacting their objects. Therefore, when a sense such as the eye comes into proximity with an object possessing form, such as a pot, visual cognition arises in the form “this is a pot.” The same applies to tactile perception and the other kinds.
+</details>
 
 <details><summary>मूलम्</summary>
 
 १४. ग्रहणप्रकारस्तु – आत्मा मानसा संयुज्यते, मन इन्द्रियेण, इन्द्रियमर्थेनेति (इन्द्रियमर्थेन) । इन्द्रियाणाम् प्राप्यप्रकाशकारित्वनियमात् । अतो घटादिरूपार्थस्य चक्षुरादिरूपेन्द्रियस्य (चक्षुरादीन्द्रियस्य) (चक्षूरूपेन्द्रियस्य) च सन्निकर्षे सति “अयं घटः” (अयं घट पट) इति चाक्षुषज्ञानं जायते । एवमेव स्पार्शनप्रत्यक्षादयोऽपि ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+14. Perception arises in the following manner: the self connects with the mind... ...The self becomes connected with the mind. The mind connects with a sense-organ. The sense-organ enters into relation with the object to be known. The sense-organs perform their revealing function by entering into relation with the objects that are to be known. Therefore, when an organ having form, such as the eye, comes into relation with an object such as a pot, visual cognition arises as “this is a pot.” The same principle applies to tactile perception and the other senses.
 </details>
 
 <details><summary>वासुदेवः</summary>
@@ -136,16 +173,21 @@ title = "०८ प्रत्यक्ष-प्रमाण-लक्षण�
 **इन्द्रियाणाम् इति।** तत्र त्वग्-इन्द्रियं रसनेन्द्रियं च स्व-संबद्ध-वस्तु-प्रकाशकम् इत्य् अनुभवाद् एव सिद्धम्। दूरस्थ-गन्धो ऽपि वायु-वशात् समीप-गत एव घ्राणेन्द्रियेण गृह्यत इति तद् अपि प्राप्य-प्रकाशकार्येव। चक्षुः-श्रोत्र-विषये त्व् अनुमानम् उच्यते। चक्षुर्-इन्द्रियं श्रोत्रेन्द्रियं च प्राप्य-प्रकाश-कारि, इन्द्रियत्वात् त्वग्-आदि-इन्द्रियवत्। दूरस्थ-घटादिभिश् चक्षुषः संबन्धस् तु वृत्ति-द्वारा बोध्यः। इन्द्रियाणां योग्य-देशे वृत्ति-प्रसरणात्। स्याद् एतत्। उन्मिषित-मात्रं चक्षुश् चन्द्रं बोधयति। न चैकस्मिन् क्षणे तावान् देशो वृत्त्या लङ्घयितुं क्षमः। क्रमे तु प्रति-परमाण्व्-अवच्छेदं विलम्ब्य गमनात् प्रतीतिर् अपि विलम्बेत। दूरासन्न-ग्रहण-काल-तारतम्यं च स्यात्। वृत्ति-प्रसरणाभावे तु प्राप्य-प्रकाश-कारित्वं न सिध्यति। मैवम्। सूर्योदये सफल-दिग्व्यापिन्याः प्रभाया इवेन्द्रिय-वृत्तेर् अपि तादृश-वेगातिशयाङ्गीकारेणादोषात्। तत्र सतो ऽपि क्रमस्य दुर्लक्ष्यतया पद्म-पत्र-शत-वेध-रीत्या यौगपद्याभिमानात्। तां च वृत्तिम् आलोकाद्य्-अनुप्रवेशानुगुण-संनिवेशवान् अम्बुकाचादिः स्वभावाद् एव न सर्वथा प्रतिबध्नातीति तद्-व्यवहितस्य यथायथम् अविशदं प्रत्यक्षं भवत्येव। वस्तु-स्वभाव-वैचित्र्यं चावश्यं त्वया ऽपिभ्युपेयम्। अन्यथा ह्य् अप्राप्य-ग्रहणे ऽपि कुड्यादि-व्यवहितं न ग्राह्यं काचादि-व्यवहितं तु ग्राह्यम् इत्यत्र नियामकाभावः। अञ्जनादि-संस्कृत-नयन-प्रभायाः पृथिव्यादाव् अनुप्रवेशात् तद्-अक्त-चक्षुषां निधि-प्रभृतेर् उपलम्भः। अथ श्रोत्रेन्द्रियस्य दूरस्थ-शब्देन कथं संबन्धः। सांख्यास् तु चक्षुरिन्द्रियस्येव श्रोत्रेन्द्रियस्यापि वृत्ति-द्वारैव संबन्धः। न तु वायु-वशात् उत्पन्नस्य शब्दस्येन्द्रिय-देश एव संबन्धः। अत एव "भेरी-शब्दो मया श्रुत" इति अभुक्-अदिशि शब्दो जात इति च धीः संगच्छत इत्याहुः। तन् न। तथा सति दूरस्थो भेरी-शब्दं विलम्बेन शृणोति वादकास् तदासन्नाश् चाविलम्बेनेति वैषम्यं निर्बीजं स्यात्। तस्माद् वायु-वशात् समीपम् आगच्छन् नेव शब्दो गृह्यत इत्य् अभ्युपेयम्। एवम् अपि "भेरी-शब्दो मया श्रुत" इति धीर् उपपद्यते। "अमुकादीशि शब्दो जात" इति त्व् अनुमानेनापि गम्यत इति बोध्यम्। 
 </details>
 
+</details>
+
 
 [[१०]] 
 
 ## सम्बन्धविचारः
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 १५. द्रव्य-ग्रहणे **संयोगः** सम्बन्धः ।  
 द्रव्य-गत-रूपादि-ग्रहणे समवायानङ्गीकारात्  
 संयुक्ताश्रयण-सम्बन्धः ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>वासुदेवः</summary>
 
@@ -180,24 +222,35 @@ title = "०८ प्रत्यक्ष-प्रमाण-लक्षण�
 
 </details>
 
-
 <details><summary>आदिदेवानन्दः (En)</summary>
 
 15. Conjunction ( samyoga) is the sense-relation when a substance is perceived. When the colour of a substance is perceived, the sense-relation is dependence in what is conjoined (with the sense organ ), 38 since we do not admit (the relation of ) 'inherence'. 39 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+15. In apprehending a substance, the relevant relation is conjunction (*saṃyoga*). In apprehending color and other qualities residing in a substance, since inherence (*samavāya*) is not admitted, the relation is that of being located in the connected substratum (*saṃyuktāśrayaṇa-sambandha*).
+</details>
 
 <details><summary>मूलम्</summary>
 
 १५. द्रव्यग्रहणे संयोगः सम्बन्धः । द्रव्यगतरूपादिग्रहणे समवायानङ्गीकारात् संयुक्ताश्रयणसम्बन्धः ।
 </details>
-  
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+15. When a substance is directly perceived, the sense-object relation is conjunction. When the color and other qualities of a substance are apprehended, the relation is that of “a property residing in the connected substratum” (*saṃyuktāśrayaṇa-sambandha*), because we do not accept the relation called *samavāya* or inherence.
+</details>
+
 <details><summary>वासुदेवः</summary>
 
 **द्रव्य-ग्रहणम् इति।** त्वक्-चक्षुर्-मनांसि द्रव्याद्रव्य-ग्राहकाणि। श्रोत्र-जिह्वा-घ्राणान्य् अद्रव्य-ग्राहकाणि।
 </details>
 
+</details>
+
 ## प्रत्यक्षस्यावान्तरभेदाः
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 १६. **निर्विकल्पक-सविकल्पक-भिन्नम् प्रत्यक्षं** द्विविधम् –  
@@ -213,6 +266,8 @@ title = "०८ प्रत्यक्ष-प्रमाण-लक्षण�
 एवं साक्षात्-कार-प्रमा-करणम् (साक्षात्कारिप्रमाकरणम्) प्रत्यक्षम् इति सिद्धम् ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>शिवप्रसादः (हिं)</summary>
 
 अनुवाद - प्रत्यक्ष के दो भेद बतलाए गये हैं - निर्विकल्पक एवं सविकल्पक । उन दोनों के भी दो-दो भेद होते हैं-अर्वाचीन और अनर्वाचीन । अर्वाचीन के भी दो भेद होते हैं - इन्द्रिय सापेक्ष एवं इन्द्रिय निरपेक्ष । इन्द्रियनिरपेक्षप्रत्यक्ष भी दो प्रकार के होते हैं - स्वयंसिद्ध एवं दिव्य । स्वयंसिद्ध योग से उत्पन्न होता है तथा दिव्य प्रत्यक्ष भगवान् की कृपा से होता है । अनर्वाचीन प्रत्यक्ष तो इन्द्रिय निरपेक्ष ही होता है। नित्य, मुक्त जीवों तथा ईश्वर का ज्ञान अनर्वाचीन प्रत्यक्ष है । प्रत्यक्ष का प्रकरण होने से यहाँ अनर्वाचीन प्रत्यक्ष की चर्चा कर दी गयी है । इस तरह सिद्ध हुआ कि साक्षात्कारी प्रमा के करण को प्रत्यक्ष कहते हैं । 
@@ -225,20 +280,25 @@ title = "०८ प्रत्यक्ष-प्रमाण-लक्षण�
 
 </details>
 
-
 <details><summary>आदिदेवानन्दः (En)</summary>
 
 16. Nirvikalpaka and savikalpaka perceptions are twofold, as the arvācīna (recent) and anarvācīna (the ancient ). The arvācīna is again twofold, as the dependent of sense and the independent cf sense. The independent of sense is twofold, as the self-accomplish- ed and the divine. The self-accomplished is the result of yoga. The divine (perception) is what is engendered by the grace of Bhagavan. The anarvācīna does not require the aid of the senses; it is the knowledge of the liberated (selfs), the eternals and Iśvara. The anar- vācīna has been referred to owing to the context. Thus it is established that pratyakşa is the instrument of valid perceptual knowledge.
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
 
+16. Perception, already divided into *nirvikalpaka* and *savikalpaka*, is also of two kinds: recent/ordinary (*arvācīna*) and non-recent/supramundane (*anarvācīna*). The former is again twofold: dependent upon the senses and independent of them. The sense-independent kind is of two kinds: self-accomplished... ...self-accomplished and divine. The self-accomplished kind is produced by yoga. Divine perception is produced by the grace of Bhagavān. *Anarvācīna* perception is independent of the senses and consists of the cognition belonging to the liberated, the eternally free, and Īśvara. The *anarvācīna* type has been mentioned only incidentally.
+</details>
 
 <details><summary>मूलम्</summary>
 
 १६. निर्विकल्पकसविकल्पकभिन्नम् प्रत्यक्षं द्विविधम् – अर्वाचीनम् अनर्वाचीनं चेति । अर्वाचीनम् पुनर्द्विविधम् – इन्द्रियसापेक्षं तदनपेक्षं चेति । तदनपेक्षं च द्विविधम् (तदनपेक्षं द्विविधम्) – स्वयंसिद्धं दिव्यं चेति । स्वयं सिद्धं योगजन्यम् । दिव्यम् भगवत्प्रसादजन्यम् । अनर्वाचीनं तु इन्द्रियानपेक्षम् मुक्तनित्येश्वरज्ञानम् । अनर्वाचीनम् तु (अनर्वाचीनं) प्रसङ्गादुक्तम् । एवं साक्षात्कारप्रमाकरणम् (साक्षात्कारिप्रमाकरणम्) प्रत्यक्षमिति सिद्धम् ।
 </details>
 
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
 
+16. Perception, which was divided into *nirvikalpaka* and *savikalpaka*, is also divided in another way into *arvācīna* and *anarvācīna*. *Arvācīna* perception is of two kinds: that which depends on the senses and that which does not depend on them. The sense-independent type is... ...of two kinds: self-accomplished and divine. Self-accomplished perception arises through yoga. Divine perception arises through the grace of Bhagavān. *Anarvācīna* perception has no dependence on the assistance of the senses. The perceptual cognition of the eternally free, the liberated, and Īśvara is *anarvācīna*. It has been mentioned here only incidentally. Thus it is established that perception is the means producing a valid cognition in the form of immediate presentation.
+</details>
 
 <details><summary>आदिदेवानन्दः (En)</summary>
 
@@ -249,8 +309,11 @@ Xi
 
 </details>
 
+</details>
+
 
 ## स्मृतेः प्रत्यक्षेऽन्तर्भावः
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 १७. 
@@ -267,6 +330,8 @@ Xi
 न पृथक् प्रमाणत्व-कल्पनम् ।  
 अतस् **त्रीण्य् एवेति** प्रमाणानि सम्भवन्ति ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
@@ -288,7 +353,6 @@ Xi
 
 </details>
 
-
 <details><summary>अण्णङ्गराचार्यः</summary>
 
 **'परिगणना'**दिति । 'स्मृतिः प्रत्यक्षमैतिह्यमनुमानं, चतुर्विधम् प्रमाण'मिति वचन इति शेषः । प्रमाणशब्दस्तन्त्रेण प्रमातत्करणोभयवाची भवति । प्रमाकरणस्य प्रमाणत्वे प्रमा तत्फलम् भवति । प्रमायास्तथात्वे चार्थपरिच्छित्तिर्हानोपादानादिर्वा फलं भवति । अर्थपरिच्छित्तिर्नाम हेयोपादेयादिविवेकः । 
@@ -296,10 +360,21 @@ Xi
 **'तस्या'** इति । स्मृतेः प्रत्यक्षमूलकत्वात् इत्यर्थः । प्रत्यक्षस्यैव संस्कारजनकत्वं, संस्कारद्वारा स्मृतिहेतुत्वं चेति केषाञ्चित्पक्षः स्यादित्यूह्यत एतत्सन्दर्भतः । यद्वा दृष्टघटादिस्मृतिमभिप्रेत्य तस्या मूलभूते प्रत्यक्षेऽन्तर्भावः कथितोऽत्र । प्रत्यक्ष-शब्दश्चायं पूर्वानुभवमात्रस्य स्मृतिहेतोरुपलक्षको बोध्यः । ऐदम्पर्येण श्रुतस्याप्यर्थस्य संस्कारात्स्मृतेर्दर्शनात् ।
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+Thus it is established that perception is the instrument of valid cognition in the form of immediate presentation. 17. Objection: It was said that *pramā* is cognition that accords with the object as it actually exists and with practical usage. Memory also has these characteristics and is therefore valid. If memory too must be counted as a *pramāṇa*, how can it be maintained that there are only three *pramāṇas*? Reply: although memory is accepted as valid... ...although its validity is admitted, because memory depends upon a *saṃskāra* and because perception is its original basis, it is included in that originating perception. Hence there is no need to posit it as a separate *pramāṇa*. Thus only three *pramāṇas* are possible.
+</details>
 
 <details><summary>मूलम्</summary>
 
 १७, ननु यथावस्थितव्यवहारानुगुणज्ञानम् प्रमेत्युक्तम् । एवञ्च स्मृतेरपि यथावस्थितव्यवहारानुगुणत्वेन प्रामाण्यात् स्मृतेरपि प्रमाणत्वेन परिगणनाच्च त्रीण्येव प्रमाणानीति कथम् प्रतिपाद्यते? इति चेत्, उच्यते, – स्मृतेः प्रामाण्याङ्गीकारेऽपि संस्कारसापेक्षत्वात् तस्याः प्रत्यक्षमूलत्वात् मूलभूतप्रत्यक्षेऽन्तर्भाव इति न पृथक् प्रमाणत्वकल्पनम् । अतस्त्रीण्येवेति प्रमाणानि (प्रमाणानि त्रीण्येवेति) सम्भवन्ति (सम्भवति) ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+17. When defining *pramā*, it was said to be cognition that is “as the object actually exists” and “consonant with practical usage.” But both of these characteristics also apply to memory. Since memory is valid in that sense, why is it not counted as a fourth *pramāṇa*, and how can one say that there are only three? The answer is this: although validity is admitted for memory, memory depends upon a latent impression (*saṃskāra*). Since perception is the original basis of that memory, memory is included in the perception that serves as its source. For that reason it is not counted as an independent *pramāṇa*... ...as a separate *pramāṇa*. Thus it is established that the number of *pramāṇas* is only three.
+</details>
+
 </details>
 
 ## स्मृतिनिरूपणम्
@@ -316,6 +391,8 @@ Xi
 क्वचिद् अदृष्टात्, क्वचिच् चिन्तया ।  
 आदि-शब्देन साहचर्यस्यापि ग्रहणात् तेनापि च भवति ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>अण्णङ्गराचार्यः</summary>
 
@@ -358,16 +435,25 @@ Xi
 'या स्मृति- र्येन ज्ञानेनोत्पद्यते तद्विषयमेव सा गृह्णातीति नियम: ।' इस हेतुहेतुमद्भाव नियम के ही कारण वह पूर्वानुभूत विषयमान को अपना विषय बनाती है, क्योंकि उस स्मृति का हेतु भी उस पूर्वानुभूत वस्तु का ज्ञान ही होता है । 
 </details>
 
-
 <details><summary>आदिदेवानन्दः (En)</summary>
 
 18. What is called recollection is the knowledge derived only from the reminiscent impressions caused by a prior experience. And what recalls the reminiscent impression is as follows: 'Those that rouse the seed of recollection are sadrśa (similarity), adrśta (unseen effect of previous karma), cinta (deep thinking), etc.' In accordance with what has been said (above), the ( recaller) is sometimes the similar-sight (of an object previously seen); sometimes an unseen effect (of one's actions); sometimes deep thinking. Since from the term ‘adi' (etcetera), 'association' (or concomitance) is to be understood, even that becomes (the cause of recollection).
     [[१२]]
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+18. Memory (*smṛti*) is cognition produced solely by a latent impression (*saṃskāra*) that arose from a previous experience. The awakening of the latent impression occurs, in accordance with the statement that “similarity, unseen merit or demerit, reflection, and so forth awaken the seed of memory,” sometimes through seeing something similar, sometimes through the unseen factor (*adṛṣṭa*), and sometimes through reflection. By the word “and so forth,” association (*sāhacarya*) and other such causes are also included.
+</details>
+
 <details><summary>मूलम्</summary>
 
 १८. स्मृतिर्नाम पूर्वानुभवजन्यसंस्कारमात्रजन्यं ज्ञानम् । (तत्र चोद्बुद्धसंस्कारो हेतुः ।) संस्कारोद्बोधश्च “सदृशादृष्टचिन्ताद्याः स्मृतिबीजस्य बोधकाः” इत्युक्तप्रकारेण क्वचित्सदृशदर्शनाद्भवति, क्वचिददृष्टात्, क्वचिच्चिन्तया । आदिशब्देन साहचर्यस्यापि ग्रहणात्तेनापि च (तेनापि) भवति ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+18. What is memory? Memory is cognition that arises solely from a *saṃskāra* produced by a previous experience. As stated, “the sight of something similar, the unseen factor, reflection, and the like awaken the seed of memory.” Accordingly, a latent impression is awakened in some cases by seeing a similar object, in some cases by *adṛṣṭa*, and in still other cases by reflection. The expression “and the like” also includes association; in some cases association likewise awakens the latent impression.
 </details>
 
 <details><summary>वासुदेवः</summary>
@@ -382,6 +468,8 @@ Xi
 > स्मृतिः प्रत्यक्षम् ऐतिह्यम् अनुमानं चतुष्टयम्।
 
 इत्यादौ।
+</details>
+
 </details>
 
 
@@ -399,6 +487,8 @@ Xi
 अन्यतर-दर्शनेन तद्-अन्यतर-स्मृतिः ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>शिवप्रसादः (हिं)</summary>
 
 जैसे— देवदत्त एवं यज्ञदत्त सदृश हैं, उनमें से देवदत्त 
@@ -412,16 +502,26 @@ Xi
 को देखकर उसके सदृश आकार वाले यज्ञदत्त की स्मृति हो जाती है। यह सादृश्य- जन्य स्मृति का उदाहरण है । दूसरे देश एवं दूसरे काल में अनुभव किये गये श्रीरङ्गम् आदि दिव्य देशों की अचानक स्मृति ( अदृष्ट ) वशात् द्वितीय प्रकार की स्मृति का उदाहरण है । चिन्तन करते-करते श्रीवेङ्कटेश भगवान् के मनोज्ञ दिव्य मङ्गलमय विग्रह की स्मृति का होना तीसरे प्रकार की स्मृति का उदाहरण है । एक साथ रहने वाले यज्ञदत्त एवं देवदत्त में से किसी एक को देखते ही दूसरे की स्मृति का हो जाना चौथे प्रकार की स्मृति का उदाहरण है । 
 </details>
 
-
-
 <details><summary>आदिदेवानन्दः (En)</summary>
 
 19. What is caused by similarity is thus : If Devadatta and Yajñadatta resemble each other, the sight of Devadatta kindles the recollection of Yajña- datta. The second: like the spontaneous remembrance of a prior experience, such as the sacred place of Sri- rangam etc.41 The third: like the recollection of the lovely, divine, and auspicious figure of Sri Venkatesa while (consciously) thinking. The fourth is thus: between Devadatta and Yajñadatta who are seen in association, the sight of one kindles the recollection of the other.
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+19. Memory produced by similarity is, for example, the recollection of Yajñadatta upon seeing Devadatta when Devadatta and Yajñadatta resemble one another. The second kind is, for example... ...the accidental recollection, after a long interval, of holy places such as Śrīraṅgam that were previously experienced is an example of the second kind. The third is, for example, the recollection of the beautiful, auspicious divine form of Śrī Veṅkaṭeśa while one is reflecting upon Him.
+</details>
+
 <details><summary>मूलम्</summary>
 
 १९. सादृश्यजा यथा – देवदत्तयज्ञदत्तयोः सदृशयोर्देवदत्तदर्शनेन यज्ञदत्तस्मृतिः । द्वितीया यथा – यादृच्छिकी (यादृच्छिक) कालान्तरानुभूतश्रीरङ्गादिदिव्यदेशस्मृतिः (कालान्तरदेशान्तरानुभूत..) । तृतीया यथा – चिन्त्य-माने सति श्रीवेङ्कटेशस्य कमनीयदिव्यमङ्गलविग्रहस्मृतिः । चतुर्थी तु, सहचरितयोर्देवदत्तयज्ञदत्तयोर्मध्ये अन्यतरदर्शनेन तदन्यतरस्मृतिः ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+19. If Devadatta and Yajñadatta resemble one another, seeing Devadatta and thereby remembering Yajñadatta is an example of memory produced by similarity... ...is an example of memory arising from similarity. The spontaneous recollection of sacred places such as Śrīraṅgam that were experienced at some earlier time is an example of memory arising through the unseen factor. An example of memory arising from reflection is this: while absorbed in meditation, the beautiful, enchanting, auspicious divine form of Śrī Veṅkaṭeśa is remembered. When Yajñadatta and Devadatta regularly move about together, seeing one and remembering the other is an illustration of the fourth cause, association.
+</details>
+
 </details>
 
 
@@ -433,22 +533,33 @@ Xi
 संस्कार-प्रमोषात् स्मृत्य्-अभावः ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>शिवप्रसादः (हिं)</summary>
 
 अच्छी तरह से अनुभव किये गये सभी विषयों का स्मरण होता है । कहीं-कहीं पर बहुत समय बीत जाने अथवा व्याधि आदि के कारण संस्कार का प्रमोष हो जाने से भी पूर्वानुभूत वस्तु का स्मरण नहीं होता है । 
 </details>
-
-
 
 <details><summary>आदिदेवानन्दः (En)</summary>
 
 20. The principle is that whatever is well experienced before, becomes the object of recollection. The absence of recollection is caused either by long duration of time (after experience) or by disease etc. which obscure the reminiscent impressions. 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+20. Everything that has previously been properly experienced is, as a rule, capable of becoming an object of memory. Sometimes, however, no memory arises because the latent impression has been effaced by a great lapse of time, disease, and similar causes.
+</details>
 
 <details><summary>मूलम्</summary>
 
 २०, संयक् पूर्वमनुभूतस्य (सम्यगनुभूतस्य) सर्वस्य स्मृतिविषयत्वनियमः । क्वचित्कालदैर्घ्यात् व्याध्यादिना वा संस्कारप्रमोषात् (संस्कारस्य प्रमोषात्) स्मृत्यभावः ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+20. As a rule, everything that has previously been clearly experienced can become the object of memory. Sometimes, however, memory does not arise because the latent impression is lost owing to a very long lapse of time, illness, or similar causes.
+</details>
+
 </details>
 
 
@@ -456,6 +567,7 @@ Xi
 
 
 ## प्रत्यभिज्ञादीनां प्रत्यक्षेऽन्तर्भावप्रकारः
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 २१. यथा स्मृतेः प्रत्यक्षे ऽन्तर्भावस्  
@@ -466,6 +578,8 @@ Xi
 घट-प्राग्-अभावो नाम मृद् एव ।+++(5)+++ 
 घट-ध्वंसश् च कपालम् एव ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>अण्णङ्गराचार्यः</summary>
 
@@ -490,21 +604,31 @@ Xi
 
 </details>
 
-
 <details><summary>आदिदेवानन्दः (En)</summary>
 
 21. Just as recollection is included in pratyaksa, recognition (pratyabhijñā) also in the form of 'this is that Devadatta' is included in perception. 42 In our system, since non-existence is nothing but another form of existence, 43 the knowledge of non-existence is also included in pratyakṣa. (For instance), on this floor, the absolute non-existence of the jar is the floor itself. The antecedent non-existence of the jar is clay itself. The destruction of the jar means potsherds. 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+21. Just as memory is included within perception, so recognition (*pratyabhijñā*), as in “this is that Devadatta,” is also included in perception. In our system, moreover... **[Source corrupt/uncertain: the sentence continues on the next page.]** ...because absence is of the nature of some other positive state, cognition of it also falls within perception. The absolute absence of a pot on the ground is nothing other than that ground itself; the prior absence of a pot is the clay itself; and the destruction or posterior absence of the pot is the potsherds themselves.
+</details>
 
 <details><summary>मूलम्</summary>
 
 २१. यथा स्मृतेः प्रत्यक्षेऽन्तर्भावस्तथा (अन्तर्भावः, एवं) “सोऽयं देवदत्त” इति प्रत्यभिज्ञायाम् [[प्रत्यभिज्ञाया??]] अपि प्रत्यक्षेऽन्तर्भावः । अस्मन्मते अभावस्य भावान्तररूपत्वात् तज्ज्ञानस्यापि प्रत्यक्षान्तर्भावः (प्रत्यक्षेऽन्तर्भावः) । भूतले घटात्यन्ताभावो भूतलमेव । घटप्रागभावो नाम मृदेव । घटध्वंसश्च कपालमेव ।
 </details>
 
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+21. Just as memory is included within perception, recognition such as “this is that Devadatta” is likewise included within perception. In our doctrine, absence (*abhāva*) itself is only another positive state or entity in a particular form; therefore cognition of absence too is included in perception... ...The absolute absence of a pot on the ground is the ground itself. The pot's prior absence is the clay itself, and the pot's destruction is the potsherds themselves.
+</details>
+
 <details><summary>वासुदेवः</summary>
 
 अथानुपलब्धि-प्रमाणस्य प्रत्यक्षे ऽन्तर्भावम् आह - "अस्मन्-मत" इति। **अन्तर्भाव इति**। तथा च प्रयोगः - "अभाव-ज्ञानम् इन्द्रिय-जन्यम् इन्द्रियान्वय-व्यतिरेकानुविधायित्वाद् घटादि-ज्ञानवद्" इति। ननु गजाभाववति क्वचित् प्रदेशे विद्यमानम् अपि गजाभावं कारणाभावाद् अननुभूयान्यत्र गतश् चैत्रो मैत्रेण 'तस्मिन् प्रदेशे गजो दृष्टः किम्' इति पृष्टः संस् तत्-प्रदेशे गजाभावं निश्चिनोतीति तद्-अर्थम् अनुपलब्धि-प्रमाणम् अङ्गिकार्यम् एव। न ह्य् अत्र प्रत्यक्षं क्रमते। तत्-प्रदेशस्य इदानीम् इन्द्रियासंनिकर्षाद् इति चेत् सत्यम्। तत्-प्रदेशे गजाभावः स्मर्तव्यस्य स्मरणाभावाद् अनुमीयते। तथा च प्रयोगः - "विप्रतिपन्नः प्रदेशो गजवतया मया ऽननुभूतः स्मर्तव्यत्वे सति तद्वत्तयेदानीम् अस्मर्यमाणत्वाद्" इति। तथा च स्मरणाभावाद् अनुभवाभावः। अनुभवाभावाच् च विषयाभाव इति तत्-सिद्ध्यर्थं न प्रमाणान्तरापेक्षेति भावः। **एतयोर् अपीति**। 
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -515,6 +639,8 @@ Xi
 पुण्य-पुरुष-निष्ठा प्रतिभा ऽपि प्रत्यक्षेऽन्तर्गता ।
 </details>
 
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>अण्णङ्गराचार्यः</summary>
 
@@ -528,12 +654,10 @@ Xi
 प्रायः इसे पुरुष होना चाहिए, इस प्रकार के ज्ञान को ऊह कहते हैं । इस सामने वाले वृक्ष का क्या नाम है ? इस प्रकार के अनिश्चयात्मक ज्ञान को संशय कहते हैं । इन दोनों का भी प्रत्यक्ष में अन्तर्भाव होता है । पुण्यवान् पुरुष में होने वाली प्रतिभा का भी प्रत्यक्ष में ही अन्तर्भाव होता है । 
 </details>
 
-
 <details><summary>शिवप्रसादः (हिं) - टिप्पनी</summary>
 
 संशय के अन्तर्गत इन्द्रियसन्निकृष्ट वस्तु के स्वरूप का निर्णय किसी कारणवश नहीं हो पाता । वह कारण अन्धकार, अथवा देश एवं काल की विप्रकृष्टता आदि कुछ भी हो सकता है । जैसे अन्धकारस्थ वस्तु को देखकर यह संशय होता है कि यह क्या कोई आदमी है या खम्भा है ? इत्यादि । इस संशय का भी प्रत्यक्ष में ही अन्तर्भाव होता है । प्रतिभा किसी पुण्यात्मा के भीतर पायी जाती है । यह बुद्धि की तीव्रता रूप होती है अथवा मानसप्रत्यक्ष रूप होती है । विचारकों ने नवनवोन्मेषशालिनी बुद्धि को प्रतिभा कहा है । यह चूंकि मानसप्रत्यक्षात्मिका होती है, अतएव उसका भी प्रत्यक्ष में अन्तर्भाव होता है । 
 </details>
-
 
 <details><summary>आदिदेवानन्दः (En)</summary>
 
@@ -541,9 +665,19 @@ Xi
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+22. The thought “this is probably a man” is conjecture (*ūha*). An undecided cognition such as “what sort of tree is this?” has been described as doubt. Both are included in perception. Intuitive insight (*pratibhā*) occurring in meritorious persons is also included in perception.
+</details>
+
 <details><summary>मूलम्</summary>
 
 २२. प्रायः पुरुषेण अनेन भवितव्यम् इत्येतदूहः । पुरः किं-सञ्ज्ञकोऽयं वृक्ष इति अनध्यवसायो ज्ञानं संशय उक्तः । एतयोरपि प्रत्यक्षेऽन्तर्भावः । पुण्यपुरुषनिष्ठा प्रतिभापि प्रत्यक्षेऽन्तर्गता ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+22. To reason, “probably this is a man,” is *ūha*, conjecture. The non-determinate cognition arising in the question “what kind of tree is this before me?” is called doubt. Both are included within perception. The special intuitive insight found in meritorious persons is likewise included within perception.
 </details>
 
 <details><summary>वासुदेवः</summary>
@@ -551,12 +685,19 @@ Xi
 ननु संशयस्यायथार्थ-ज्ञानत्वेन कणादेन प्रतिपादनात् कथं प्रामाण्यम् इति चेन् न। "स्थाणुर् वा पुरुषो वे"त्यत्र पुरोवर्ति-वस्तु-ज्ञानं स्थाणुत्व-पुरुषत्व-विषयकं ज्ञानं चैकम् एवेति वक्तुं न शक्यते। पुरोवर्ति-वस्तुनः स्थाणुत्व-विशिष्टतया भाने पुरुषत्व-विशिष्टतया भानासंभवात्। एवं पुरुषत्व-विशिष्टतया भाने स्थाणुत्वावशिष्टतया भानासंभवात्। तथा च तत्र ज्ञान-द्वयम् अवश्यं वाच्यम्। तत्र चोर्ध्व-द्रव्य-मानम् अनुभवः। स्थाणु-पुरुष-मानं तु स्मरणम्। तत्रापि पूर्वम् अनुभवः। तेन कोटि-द्वय-स्मृति-हेतु-संस्कारोद्बोधे पश्चात् कोटि-द्वय-स्मरणं जायते। यथार्थत्वं तु द्वयोर् अप्य् अनयोर् निर्विवादम् एव। ऊह-विषये ऽप्य् एवम् एव बोध्यम्। **प्रतिभा ऽपीति**। 
 </details>
 
+</details>
+
 ## यथार्थख्यातेः समर्थनम्
+
+<details><summary>सर्वा अवतारिकाः</summary>
+
 <details><summary>विश्वास-टिप्पनी</summary>
 
 यथार्थख्यातिर् इह वर्णिता  
 आधुनिकभूतशास्त्रज्ञैर् नाङ्गीकारार्हा - रूपान्तरेण त्व् अस्तु।  
 विस्तारो [ऽत्र](/rAmAnujIyam/tattvam/vishvAsaH/sat-khyAti-vAdaH/) । 
+</details>
+
 </details>
 
 
@@ -566,6 +707,8 @@ Xi
 वेदान्त-विदाम् मतम् इत्य् उक्तत्वात्,  
 भ्रमादि-प्रत्यक्ष-ज्ञानं यथार्थम् एव …
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>अण्णङ्गराचार्यः</summary>
 
@@ -577,21 +720,31 @@ Xi
 अनुवाद - वेदज्ञों का सिद्धान्त है कि सभी ज्ञान सत्य होते हैं । इस सूक्ति के अनुसार भ्रमादि का प्रत्यक्ष ज्ञान यथार्थ ही है ।
 </details>
 
-
 <details><summary>आदिदेवानन्दः (En)</summary>
 
 23. Since it has been said that according to the knowers of Vedanta all knowledge is of the real, the perceptual knowledge in the form of error etc. is of the real. 44 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+23. Since it has been said that the doctrine of those who know Vedānta is that all cognition is in some sense veridical, perceptual cognitions involving error and the like are also veridical in the manner explained.
+</details>
 
 <details><summary>मूलम्</summary>
 
 २३. सर्वं विज्ञानं यथार्थमिति वेदान्तविदाम् (यथार्थं सर्वविज्ञानमिति वेदविदां मतम्) मतमित्युक्तत्वात्, भ्रमादिप्रत्यक्ष-ज्ञानं यथार्थमेव ।
 </details>
 
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+23. Since the view of the knowers of Vedānta is that every cognition is related to something real, even perceptual cognitions classed as error and the like are, in the qualified sense explained here, grounded in reality.
+</details>
+
 <details><summary>वासुदेवः</summary>
 
 भूत-भावि-वस्तु-साक्षात्कार-रूपाया अप्य् अस्या यथार्थत्वम् एव। वस्तु-साक्षात्कारस्य वस्तु-सदृश-वस्तु-साक्षात्कार-रूपत्वात्। स्व-सदृशे वस्तुनि स्वस्यांशतो विद्यमानत्वात्। तद् आह - **"सर्वं विज्ञानम्" इति।**
+</details>
+
 </details>
 
 
@@ -601,6 +754,8 @@ Xi
 अन्यथा-ख्यात्य्--अ-सत्-ख्याति-वादिनो निरस्य  
 सत्-ख्याति-पक्ष-स्वीकारात् ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>अण्णङ्गराचार्यः</summary>
 
@@ -849,10 +1004,19 @@ Xi
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+24. This is because the doctrines of *akhyāti*, *ātma-khyāti*, *anirvacanīya-khyāti*, *anyathā-khyāti*, and *asat-khyāti* are rejected, and the position of *sat-khyāti* is accepted.
+</details>
 
 <details><summary>मूलम्</summary>
 
 २४. अख्यात्यात्मख्यात्यनिर्वचनीयताख्यात्यन्यथाख्यात्यसत्ख्यातिवादिनो निरस्य सत्ख्यातिपक्षस्वीकारात् ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+24. This is also why the theories called *akhyāti*, *ātma-khyāti*, *anirvacanīya-khyāti*, *anyathā-khyāti*, and *asat-khyāti* are rejected and the doctrine of *sat-khyāti* is accepted.
 </details>
 
 <details><summary>वासुदेवः</summary>
@@ -885,6 +1049,8 @@ Xi
 आविद्यैर् अविद्या-परिणाम-भूतैः रजतादिभिः । प्रपञ्चस्याप्य् अनाद्य-विद्या-परिणाम-भूतत्वाद-निर्वचनीयत्वमेवेति । तदपि चिन्त्यम् । अनिर्वचनीयत्वं वाच्यत्वराहित्यं चेत् सर्व-व्यवहार-विरोधः। ब्रह्मण्य् अपि त्वया वाच्यत्वराहित्याभ्युपगमेन तस्यापि प्रपञ्च-तुल्यत्वापत्तिश् च। सत्त्वासत्त्व-रहितत्वमिति चेच् छुक्ति-रजतादाव् अपि प्रातिमासिक-सत्त्वस्य त्वया ऽङ्गीकारेण तत्रानिर्वचनीयत्वानापत्तिः। न च सत्त्व-पदेन पारमार्थिकमेव सत्त्वं गृह्यत इति वाच्यम् । तथा ऽपि ब्रह्मण्यतिप्रसङ्गात् । न हि ब्रह्मण्यपि पारमार्थिकं सत्त्वं नाम कश्चिद् धर्मस्त्वयेष्यते। तस्य निर्धर्मकत्वेन त्वया ऽङ्गीकारात्। अथ सदसद्विलणत्वमेवानिर्वचनीयत्वम् इति चेन् न । तथाविधस्य वस्तुनः प्रमाण-शून्यत्वात्। सर्वं हि वस्तुजातं प्रतीति-व्यवस्थाप्यम् । प्रतीतिश् च काचित्सदाकारा घटादि-विषया। काचित्सदाकारा च शश-शृङ्गादि-विषया। न तत्र तृतीया विधा काचिदुपलभ्यते। प्रतीति-विरुद्धस्यापि प्रतीति-विषयत्वे ऽङ्गीक्रियमाणे सर्वं सर्वप्रतीतेर् विषयः स्यात् । सतो ऽपि घटादेर् असत् प्रतीति-विषयत्वं स्यात्। असतो ऽपि शश-शृङ्गादेः सत्प्रतीति-विषयत्वं स्यात्। किं च प्रपञ्चस्य प्रतीति-बाधाभ्यां सत्त्वासत्त्वयोः सिद्धौ तयोः समुच्चयो विकल्पो वा स्यान् न तद् विलक्षणत्त्वम् । किं चैतद् अनिर्वचनीयत्वं स्वयं सदसद् वा । सत्त्वे कथं तस्यासत्य-प्रपञ्च-वृत्तिता । असत्त्वे तु किं तेन कृतं स्यात् । किं चानिर्वचनीय-रजताद्युत्पत्तौ किं कारणम् । न तावत् प्रतीतिः । उत्पत्तेः प्राक्तस्या असंभवात् । नापीन्द्रियाणि । तेषां ज्ञान-कारणत्वात् । नापि तद् गतो दोषः । तस्य पुरुषाश्रयत्वेन शुक्तावनिर्वचनीय-रजतोत्पादकत्वायोगात्। नापि दुष्टानीन्द्रियाणि । तेषामपि स्वकार्य-भूते ज्ञान एव विशेषकरत्वात् । अथ विषय-गतो दोषः कारणमिति चेत् स किं विषय-मात्र-निष्ठो विषय-निष्ठ-दोषस्य । आद्ये पुरुषस्य सर्वथा निर्दोषत्त्वेन भ्रमासंभवः। अन्त्ये तूभय-निष्ठ-दोषस्य केवल-विषये कार्योत्पादकत्वासंभव इति बोध्यम्। 
 </details>
 
+</details>
+
 [[१४]] 
 
 
@@ -906,6 +1072,8 @@ Xi
 तज्+++(=रजतत्व)+++-ज्ञानम् भ्रमः (तद्बाधात्तज्ज्ञानं भ्रमः) ।  
 शुक्त्य्-अंश-भूयस्त्व-ज्ञानात् भ्रम-निवृत्तिः ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>अण्णङ्गराचार्यः</summary>
 
@@ -931,7 +1099,6 @@ Xi
 शुक्ति-रूप्य-बाध इत्यर्थः । 
 
 </details>
-
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
@@ -978,17 +1145,25 @@ Xi
 
 </details>
 
-
 <details><summary>आदिदेवानन्दः (En)</summary>
 
 25. What is called satkhyāti (the theory of reality- apprehension) is the reality of the object of conscicus- ness. If it be asked what then is (bhrama (error), (it is said in reply) that bhrama consists in invalidating the workability of an object. 46 We shall thus explain it; By the process of quintuplication, all the elements are present in all (the elements) like earth etc. Therefore owing to the presence of a small portion of silver in the nacre, the object of that consciousness (i.e., silver) is true. But there, as the portion of silver-content is infinitesimal, it cannot serve the purpose of practical life; hence that cognition is bhrama. 47 The bhrama disappears, because of the knowledge of the preponderance of the nacre-content (in the object).
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+25. *Sat-khyāti* means the reality of the object of cognition. Objection: then how is error possible? Reply: error consists in the obstruction of practical dealing with the object in the manner cognized. We explain this as follows. Through the process of *pañcīkaraṇa*, portions of all the elements are present everywhere in earth and the other gross elements. Therefore, because a minute portion of silver is present in mother-of-pearl and similar objects, the object corresponding to the cognition of silver is not absolutely unreal. Yet because the silver-component there is very small, ordinary practical dealing with it as silver is impossible; hence that cognition is called an error. When one comes to know the predominance of the mother-of-pearl component, the error ceases.
+</details>
 
 <details><summary>मूलम्</summary>
 
 २५. सत्ख्यातिर्नाम ज्ञानविषयस्य सत्यत्वम् । तर्हि भ्रमत्वं कथम्? इति चेत्, विषयव्यवहारबाधात् भ्रमत्वम् । तदुपपादयामः । पञ्चीकरणप्रक्रियया पृथिव्यादिषु सर्वत्र सर्वभूतानां विद्यमानत्वात् । अत एव शुक्तिकादौ (शुक्तिकायां) रजताशंस्य विद्यमानत्वाज्ज्ञानविषयस्य सत्यत्वम् । तत्र रजतांशस्य स्वल्पत्वात् तत्र (स्वल्पत्वात्तु) न व्यवहार इति तज्ज्ञानम् भ्रमः (तद्बाधात्तज्ज्ञानं भ्रमः) । शुक्त्यंशभूयस्त्वज्ञानात् भ्रमनिवृत्तिः ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+25. *Sat-khyāti* is the acceptance that the object concerning which cognition arises is real. If so, one may ask, how can error occur? We answer that error lies in the fact that the practical activity appropriate to the object as cognized is obstructed. This is explained through the process of *pañcīkaraṇa*. In earth and the other gross elements there are portions of all five elements. Therefore mother-of-pearl and similar things contain a minute silver-component, and so the object of the silver-cognition has a real basis. But because the silver-component there is extremely small and cannot support practical dealings as silver, the cognition “this is silver” in mother-of-pearl is called an error. When it is known that the mother-of-pearl component is predominant, that error disappears.
 </details>
 
 <details><summary>वासुदेवः</summary>
@@ -1005,6 +1180,8 @@ Xi
 **शुक्तिकादाविति** । रजतस्य तेजस्त्वेन तदंशानां पञ्चीकरण-प्रक्रियया शुक्तिकादि-पृथिव्यां विद्यमानत्वाद् इत्य् अर्थः । 
 </details>
 
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 २६. स्वप्नादि-ज्ञानं तु सत्यम् एव ।  
@@ -1012,6 +1189,8 @@ Xi
 तत्-तत्-कालावसानान् रथादीन्  
 परम-पूरुषः सृजतीति श्रुत्या ऽवगम्यते ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>अण्णङ्गराचार्यः</summary>
 
@@ -1023,13 +1202,11 @@ Xi
 तद्-अर्थस्य मिथ्यात्वं क्वचिद् उच्यते । 
 </details>
 
-
 <details><summary>आदिदेवानन्दः (En)</summary>
 
 26. The cognition of dream etc. is also real. From the śruti we understand that the Supreme Person creates chariots etc., 48 subsisting for a certain time only, 48 for the experience of the particular individual selfso (in accordance with its spiritual merit and demerit). 
 
 </details>
-
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
@@ -1094,10 +1271,19 @@ Xi
 तत् तत् जीवों द्वारा अनुभूयमान पदार्थ भी सत्य ही है ।
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+26. Cognitions occurring in dreams and the like are also real. Scripture teaches that the Supreme Person creates chariots and other objects, lasting for the particular period, so that they may be experienced by the particular person concerned.
+</details>
 
 <details><summary>मूलम्</summary>
 
 २६. स्वप्नादिज्ञानं तु सत्यमेव । तत्तत्पुरुषानुभाव्यतया तत्तत्कालावसानान् रथादीन् परमपूरुषः सृजतीति (हि) श्रुत्याऽवगम्यते ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+26. Cognition occurring in dreams is also real. Scripture teaches that, in accordance with the karmic circumstances of each person, the Supreme Person creates chariots and similar things existing only for that period so that the particular person may experience them.
 </details>
 
 <details><summary>वासुदेवः</summary>
@@ -1107,6 +1293,8 @@ Xi
 > न तत्र रथा न रथ-योगा न पन्थानो भवन्त्य् अथ रथान् रथ-योगान् पथः सृजते — स हि कर्त्ता ( बृ. ४।३।१० ) 
 
 इति । रथे युज्यन्त इति रथ-योगा अश्वाः । एते च पदार्थास् तत्-तत्-पुरुषानुभाव्या एवेत्य् अन्येषां न तद्-अनुपलब्धिः । तत्-तत्-कालावसाना एवेते तस्यैव स्वप्नद्रष्टुर् - जागृतौ न तद्-अनुपलक्षिः । एतादृश-विचित्र-पदार्थ-कर्तृत्वं सत्य-संकल्पस्या ऽश्चर्य-शक्तेर् ईश्वरस्य संभवत्य् एवेति न काचिद् अनुपपत्तिः ।
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1120,6 +1308,8 @@ Xi
 न तु +अन्यैः ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>अण्णङ्गराचार्यः</summary>
 
 **'पीत'** इति । **संभिन्नाः** संश्लिष्टाः ।  
@@ -1128,7 +1318,6 @@ Xi
 तयोर् असंसर्गाग्रहो दोषात् ।  
 तत एव "पीतः शङ्ख" इति बाधितो व्यवहार इति भावः । 
 </details>
-
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
@@ -1151,7 +1340,6 @@ Xi
 अतएव उसको पीले शंख की होने वाली प्रतीति भी सत्य ही है ।
 </details>
 
-
 <details><summary>आदिदेवानन्दः (En)</summary>
 
 27. In the case of (the cognition), the conch is yellow', (the explanation is as follows) : The visual rays of the eye which are in contact with the bile of the eyes enter into conjunction with the conch; then the whiteness belonging to the conch is overpowered by the yellowness of the bile, and hence not cognized. There- fore arises the cognition, 'the conch is yellow', like a gold-gilt conch. The yellowness issuing from his eye, owing to his extreme subtlety, is apprehended by him alone and not by others. 
@@ -1159,14 +1347,26 @@ Xi
 [[१६]]
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+27. In the cognition “the conch is yellow,” the visual rays connected with the bile-substance present in the eye come into conjunction with the conch and similar objects. There, the whiteness belonging to the conch is overpowered by the yellowness belonging to the bile and is therefore not apprehended. Hence the conch is cognized as yellow, as though it had been coated with gold. Because of its subtlety, the yellowness extending through the visual ray of that particular observer is apprehended by that observer alone and not by others. **[Editorial reconstruction: the OCR corrupts several words, but the doctrine and syntax are clear from the commentary.]** 28.
+</details>
+
 <details><summary>मूलम्</summary>
 
 २७. “पीतः शङ्ख” इत्यादौ नयनवर्तिपित्तद्रव्यसंयुक्ता (सम्भिन्नाः) नायनरश्मयः शङ्खादिभिः सह संयुज्यन्ते । तत्र पित्तगतपीतिमाभिभूतः शङ्खगतशुक्लिमा न गृह्यते। अतः सुवर्णानुलिप्तशङ्खवत् “पीतः शङ्ख” इति प्रतीयते । सूक्ष्मत्वात् पीतिमा स्वनयननिष्क्रान्ततया स्वेनैव गृह्यते, न तु अन्यैः ।
 </details>
 
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+27. The perception “the conch is yellow” is explained as follows. The rays of the eye, connected with the bile-substance present in the eye, come into conjunction with the conch and similar objects. At that time the whiteness of the conch is covered or overpowered by the yellowness associated with the bile, so the whiteness is not perceived. Consequently the cognition “the conch is yellow” arises, as if the conch had been coated with gold. Because the yellow color issuing through one's own visual system is extremely subtle, it is apprehended by that observer alone and is not perceived by others.
+</details>
+
 <details><summary>वासुदेवः</summary>
 
 **प्रतीयत इति** । ननु दूरस्थ-शङ्खस्य सामीप्याभावात् तत्रस्थपित्त-द्रव्यं पित्तोपहतेनापि पुरुषेण कथं गृह्यत इति चेन् न । पित्तोपहतेन पुरुषेण स्व-नयन-निष्कान्त-पित्त-द्रव्य-ज्ञान-जनित-संस्कार-सहायेन शङ्खस्थं पित्त-द्रव्यं दूरस्थम् अपि स्वचाक्षुष-रश्मिभिर् ज्ञायते । यथा ऽऽकाशे ऽतिदूरगतः पक्षी न द्रष्टुं शक्यते, परं तु स्व-समीपदेशोत्पतन-कालाद्-आरभ्य सततं दृश्यमानस्-तत्-संस्कार-सह कृतेन चक्षुषा दूरगतो ऽपि ज्ञायते तद्-वत् ।
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1176,6 +1376,8 @@ Xi
 तज्-ज्ञानम् सत्यम् एव ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>अण्णङ्गराचार्यः</summary>
 
 **'जपे'**ति ।  
@@ -1183,7 +1385,6 @@ Xi
 सतोर् एव स्फटिक-रक्तयोर् दोषाद् असंसर्ग+अग्रहः ।  
 अत एव "रक्तः स्फटिक" इति व्यवहारो बाधितो भवति । 
 </details>
-
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
@@ -1195,10 +1396,19 @@ Xi
 28.59(Like wise) the crystal which is placed near a China-rose is cognized as red. 52 The cognition of that also is real.
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+Likewise, a clear crystal situated near a red hibiscus flower is apprehended as “red.” That cognition too is veridical in the qualified sense described above.
+</details>
 
 <details><summary>मूलम्</summary>
 
 २८. जपाकुसुमसमीपवर्तिस्फटिकमणिरपि “रक्त” इति गृह्यते । तज्ज्ञानं सत्यमेव ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+28. In the same way, a clear crystal lying near a red hibiscus flower is perceived as red. That perceptual cognition too is grounded in a real relation and is therefore treated as veridical.
 </details>
 
 <details><summary>वासुदेवः</summary>
@@ -1206,11 +1416,15 @@ Xi
 **रक्त इतीति** । जपा-कुसुम-प्रभाभिभूतत्वात् । तत्र जपा-कुसुम-प्रभा वितता ऽपि स्फटिकादि-स्वच्छद्रव्य-संयुक्ता स्फुटतरम् उपलभ्यते । तत एव च तत्-समीपवर्तिनो ऽन्ये घटादयः पदार्था न रक्ता उपलभ्यन्ते । 
 </details>
 
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 २९. मरीचिकायां जलज्ञानमपि पञ्चीकरणप्रक्रियया पूर्वोक्तवद् उपपद्यते ।  
 पञ्ची-करणप्रक्रिया तु उत्तरत्र वक्ष्यते ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>अण्णङ्गराचार्यः</summary>
 
@@ -1220,7 +1434,6 @@ Xi
 अतो मरीचिका-जल-ज्ञानं भ्रम उच्यत  
 इति भावः । 
 </details>
-
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
@@ -1242,22 +1455,32 @@ Xi
 सूर्य की किरणों में भी जलांश विद्यमान रहता ही है ।
 </details>
 
-
 <details><summary>आदिदेवानन्दः (En)</summary>
 
 29. In the aforesaid manner the cognition of water in the mirage also is true owing to the quintupli cation of elements. The process of pañcīkarana will be described in the sequel. 
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+29. The cognition of water in a mirage is likewise accounted for by the process of *pañcīkaraṇa* already mentioned. The process of *pañcīkaraṇa* will be explained later.
+</details>
 
 <details><summary>मूलम्</summary>
 
 २९. मरीचिकायां जलज्ञानमपि पञ्चीकरणप्रक्रियया पूर्वोक्तवदुपपद्यते । पञ्चीकरणप्रक्रिया तु उत्तरत्र वक्ष्यते ।
 </details>
 
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+29. The cognition of water in a mirage is also made intelligible by the process of *pañcīkaraṇa* explained above. The process itself will be described later.
+</details>
+
 <details><summary>वासुदेवः</summary>
 
 **पञ्चीकरण- प्रक्रिययेति** । तथा च तेजः-पृथिव्योर्-अप्य्-अम्बुनो विद्यमानत्वात् तज्ज्ञानं सत्यम् एव । तेत्रेन्द्रिय-दोषेण तेजः-पृथिव्योर्-ग्रहणम् । अदृष्ट-वशाच्-चाम्बुन एन ग्रहणम् । अयथार्थज्ञान-वादिभिर् अपि क्वचिद् एव भ्रमस्य स्वीकृतत्वेन तन्-नियामकलत्वमदृष्टस्याङ्गीकर्तव्यम् एव । 
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1266,6 +1489,8 @@ Xi
 दिशि दिग्-अन्तरस्य विद्यमानत्वात्  
 अवच्छेदकम् अन्तरेण दिग् इति द्रव्यान्तरानङ्गीकाराच् च ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>अण्णङ्गराचार्यः</summary>
 
@@ -1281,12 +1506,10 @@ Xi
 एतद् विवरणम् आकाश-निरूपणे । 
 </details>
 
-
 <details><summary>शिवप्रसादः (हिं)</summary>
 
 दिग्भ्रम में भी होने वाला ज्ञान सत्य ही है; क्योंकि एक दिशा में दूसरी दिशा विद्यमान रहती है । किञ्च दिशा को द्रव्यान्तर न मानकर हम उसे अवच्छेदकमात्र मानते हैं। 
 </details>
-
 
 <details><summary>शिवप्रसादः (हिं) - टिप्पनी</summary>
 
@@ -1316,10 +1539,19 @@ Xi
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+30. Error concerning direction is to be explained in the same way, because another directional region is present within a given direction, and because, apart from the limiting conditions that delimit directions, we do not admit “direction” as a separate substance.
+</details>
 
 <details><summary>मूलम्</summary>
 
 ३०. दिग्भ्रमोऽपि तथैव । दिशि दिगन्तरस्य विद्यमानत्वात् अवच्छेदकमन्तरेण दिगिति द्रव्यान्तरानङ्गीकाराच्च ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+30. Mistaking one direction for another is likewise accounted for as a cognition with a real basis. One directional region is present within another, and we do not accept a distinct substance called “direction” apart from the limiting conditions that divide directional space.
 </details>
 
 <details><summary>वासुदेवः</summary>
@@ -1327,11 +1559,15 @@ Xi
 **विद्यमानत्वाद् इति** । तथा च पूर्व-दिशः पश्चिम-दिक्त्वेन ज्ञानं यथार्थम् एव । पूर्वस्यां दिशि पश्चिम-दिगंशस्य वस्तुतः सत्त्वात् । वस्तुतो दिश एकत्वात् । दिग्भेदस्यौपाधिकत्वात् । यो ग्रामस्-तत् पश्चिम-दिक्स्थैः पूर्व-दिक्स्थ इति व्यवह्रियते स एव तत्-पूर्व-दिक्स्थैः पश्चिम-दिक्स्थ इति व्यवह्रियते । **द्रव्यान्तरानङ्गीकाराद् इति** । एतच्-च चतुर्थे ऽवतार आकाश-निरूपणे वक्ष्यते । 
 </details>
 
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ३१. अलात-चक्रादौ तु शैघ्र्यात् (अतिशैघ्र्यात्) तद्-अन्तरालाग्रहणात् तत्-तद्-देश-संयुक्त--तत्-तद्-वस्तुन एव चक्राकारेण ग्रहणम् ।  
 तद् अपि सत्यमेव ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>अण्णङ्गराचार्यः</summary>
 
@@ -1341,12 +1577,10 @@ Xi
 तत्-सहितं तत्-तद्-देश-संयुक्तालात-ग्रहणम् अलात-चक्र-व्यवहार-हेतुर् इति भावः । 
 </details>
 
-
 <details><summary>शिवप्रसादः (हिं)</summary>
 
 आलात- चक्र आदि में तो अत्यन्त शीघ्रता के कारण उसके अन्तराल का ग्रहण न हो सकने के कारण तत् तत् देशों से संयुक्त विभिन्न वस्तुओं की ही चक्र रूप से प्रतीति होती है । अत एव वह ज्ञान भी सत्य ही है । 
 </details>
-
 
 <details><summary>शिवप्रसादः (हिं) - टिप्पनी</summary>
 
@@ -1372,15 +1606,27 @@ Xi
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+31. In the case of a circle formed by a rapidly revolving firebrand, because of the speed of motion and the non-apprehension of the intervening gaps, the particular object connected successively with the respective spatial points is apprehended in the form of a circle. That cognition too is real in the manner stated.
+</details>
+
 <details><summary>मूलम्</summary>
 
 ३१. अलातचक्रादौ तु शैघ्र्यात् (अतिशैघ्र्यात्) तदन्तरालाग्रहणात्तत्तद्देशसंयुक्ततत्तद्वस्तुन एव चक्राकारेण ग्रहणम् । तदपि सत्यमेव ।
 
 </details>
 
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+31. When a burning firebrand is rapidly whirled and a fiery circle is seen, the perception occurs in the form of a circle. Because of the speed of the motion and the failure to perceive the spatial gaps between successive positions, the object connected with each successive point is apprehended as circular. Hence this perception too has a real basis.
+</details>
+
 <details><summary>वासुदेवः</summary>
 
 **अलातेति** । अलातमुल्मुकम् तद्-यदा चक्रवद्-भ्राम्यते तदा वस्तुतस्-तत्-प्रतिक्षणमैकैकदिक्-संयुक्तम् अपि सर्वदिक्-संयुक्तम्-इव वर्तुलाकारं दृश्यते । तत्रान्तराला-ग्रहणाद्-वर्तुलाकार-प्रतीतिर् भवति । वास्तविक-चक्रे ऽपि वर्तुलाकार-प्रतीताव्-अन्तरालाग्रहणम् एव मूलम् । इयांस्तु विशेषः — वास्तविक-चक्रे ऽन्तरालाभावाद् एव तद्-ग्रहणम् । अत्र त्वन्तराल-सत्त्वे ऽपि शैघ्र्यात्-तद्-अग्रहणम् इति ।
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1391,6 +1637,8 @@ Xi
 तत्राप्य् अतिशैघ्र्याद् अन्तरालाग्रहणात्  
 तथा प्रतीतिः ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>अण्णङ्गराचार्यः</summary>
 
@@ -1405,12 +1653,10 @@ Xi
 दोष-स्वभाव-विशेषोऽयम् इति बोध्यम् ॥
 </details>
 
-
 <details><summary>शिवप्रसादः (हिं) - टिप्पनी</summary>
 
 दर्पण आदि में होने वाली अपने मुख आदि की प्रतीति भी यथार्थ ही है; क्योंकि नेत्र की रश्मियों की गति दर्पण आदि से अवरुद्ध हो जाती है । अतएव वह दर्पण के ग्रहण- पुरस्सर अपने मुख आदि का ग्रहण कर लेती हैं । वहाँ भी ज्योति की गति अतितीव्र होने के कारण अन्तराल का ग्रहण नहीं हो पाता है । अतएव दर्पण में मुखादि की प्रतीति होती है । 
 </details>
-
 
 <details><summary>शिवप्रसादः (हिं) - टिप्पनी</summary>
 
@@ -1435,15 +1681,26 @@ that the motion of the visual rays (issuing from the eye to- wards the mirror) i
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+32. The cognition of one's own face and the like in a mirror is also veridical. The visual rays, whose course is checked or reflected by the mirror, first apprehend the mirror and then one's own face... **[Sentence continues on the next page.]** ...is not apprehended. Therefore the cognition arises in that manner.
+</details>
 
 <details><summary>मूलम्</summary>
 
 ३२. दर्पणादिषु निजमुखादिप्रतीतिरपि यथार्था । दर्पणादिप्रतिहतगतयोः नायनरश्मयो दर्पणादिग्रहणपूर्वकं निजमुखादि गृह्णन्ति । तत्राप्यतिशैघ्र्यादन्तरालाग्रहणात् तथा प्रतीतिः ।
 </details>
 
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+32. The cognition of one's face and other objects in a mirror is likewise real. The rays issuing from the eye, their course being checked by the mirror, apprehend the mirror and one's own face. Here too the act of apprehension takes place with such speed that the interval between apprehending the mirror and apprehending the face... ...is not separately apprehended. For that reason the face appears as though it were located in the mirror.
+</details>
+
 <details><summary>वासुदेवः</summary>
 
 **गृह्णन्तीति** । ननु स्व-मुखस्यैव ग्रहणे स्व-मुखस्य स्वामि-मुखत्वाभावेन तस्य स्वाभिमुखत्वेन कथं प्रतीतिर् इत्य् अत आह — **तत्रापीति** । **अन्तराला-ग्रहणात्** । दर्पण-मुखयोर् अन्तरालं तद्-ग्रहणात् । 
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1454,6 +1711,8 @@ that the motion of the visual rays (issuing from the eye to- wards the mirror) i
 चन्द्र-द्वय-ग्रहणे (द्विचन्द्रग्रहणहेतुः) हेतुर् भवति ।  
 सामग्री-द्वयम् पारमार्थिकम्+++(=??)+++, तेन द्वि-चन्द्र-ज्ञानम् भवति ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>अण्णङ्गराचार्यः</summary>
 
@@ -1469,12 +1728,10 @@ that the motion of the visual rays (issuing from the eye to- wards the mirror) i
 एवं भ्रान्ति-स्थलेषु सत्ख्यातिर् भ्रन्तित्वं च समर्थितम् ।  
 </details>
 
-
 <details><summary>शिवप्रसादः (हिं)</summary>
 
 अङ्गुल्यवष्टम्भ अथवा तिमिर रोग के द्वारा नेत्र ज्योतियों के विभक्त हो जाने से चन्द्रमा आदि दो प्रतीत होते हैं । क्योंकि वहाँ दोनों की सामग्री भिन्न-भिन्न हो जाती है तथा परस्पर में निरपेक्ष रूप से वे दोनों सामग्रियों दो चन्द्रमा की प्रतीति का कारण बन जाती हैं। दोनों साम- ग्रियाँ सत्य हैं । इसीलिए दो चन्द्रमा का ज्ञान होता है। 
 </details>
-
 
 <details><summary>शिवप्रसादः (हिं) - टिप्पनी</summary>
 
@@ -1501,15 +1758,26 @@ that the motion of the visual rays (issuing from the eye to- wards the mirror) i
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+33. In double-moon cognition, pressure by a finger upon the eye, ocular disease such as *timira*, and similar conditions divide the course of the visual light and thereby produce two distinct sets of causal conditions. These two mutually independent causal complexes become the causes for apprehending two moons. Both causal complexes are real; therefore the cognition of two moons arises.
+</details>
 
 <details><summary>मूलम्</summary>
 
 ३३. द्विचन्द्रज्ञानादावपि अङ्गुल्यवष्टम्भतिमिरादिभिर्नायनतेजोगतिभेदेन सामग्रीभेदात् सामग्रीद्वयमन्योन्यनिरपेक्षं चन्द्रद्वयग्रहणे हेतुर्भवति (द्विचन्द्रग्रहणहेतुर्भवति) । सामग्रीद्वयम् पारमार्थिकम्, तेन द्विचन्द्रज्ञानम् भवति ।
 </details>
 
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+33. In the cognition of two moons, pressing the eye with a finger or a defect such as *timira* causes the visual rays issuing from the eye to follow two different courses, thereby producing two distinct causal complexes of seeing. These two complexes, independent of each other, are the causes of seeing two moons. The two causal complexes themselves are real, and therefore the double-moon cognition arises on that real causal basis.
+</details>
+
 <details><summary>वासुदेवः</summary>
 
 **अङ्गुल्यवष्टम्भः** । अङ्गुल्या नेत्र-निरोधः । **तिमिरः** । नेत्र-रोगः । **तेजो-गतीति** । तेजो-गतिर् एव चन्द्र-ग्रहण-सामग्री । सा च द्विधा । एका स्वाभाविकी ऋजुः । द्वितीया त्व् अङ्गुली-निरोधादि-मूलिका वक्र-भूता । तत्रैका सामग्री स्व-देशविशिष्टं चन्द्रं गृह्णाति । द्वितीया तु किञ्चिद्-वक्र-गतिश्-चन्द्र-समीप-देश-ग्रहण-पूर्वकं चन्द्रं स्व-देश-वियुक्तं गृह्णाति । न च चन्द्र-समीप-देशे चन्द्र-भावात् कथं तत्र चन्द्र-ग्रहणम् इति वाच्यम् । चन्द्राधिकरण-देश-तत् समीप-देशयोर्-अन्तरालाग्रहणेन द्वितीय-सामग्र्या चन्द्रस्य स्वाधिकरण-देशस्थत्त्वेनाग्रहणाच् च तथा प्रतीतेः । ततश् च ग्रहणभेदेन ग्राह्याकार-भेदादेकत्व-ग्रहणाभावच् च द्वौ चन्द्राव् इति भवति प्रतीतिर् इति बोध्यम् । 
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1519,12 +1787,13 @@ that the motion of the visual rays (issuing from the eye to- wards the mirror) i
 स-विशेष-विषयं च - निर्विशेष-वस्तुनो ऽग्रहणात् ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>अण्णङ्गराचार्यः</summary>
 
 अतः - सत्-ख्यातेः समर्थितत्वात् ।  
 सत्यं - स्व-रूपतो विषयतश् च सत्यम् ।
 </details>
-
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
@@ -1536,15 +1805,26 @@ that the motion of the visual rays (issuing from the eye to- wards the mirror) i
 34. Hence all apprehensions are likewise true, having for their contents objects affected with differ- ence, because a non-differenced object is never ap- prehended. 59 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+34. Thus every cognition has a real basis and has a qualified object as its content, because an utterly qualificationless object is never apprehended.
+</details>
 
 <details><summary>मूलम्</summary>
 
 ३४. अतः सर्वं ज्ञानम् (विज्ञानं) सत्यं सविशेषविषयं च । निर्विशेषवस्तुनोऽग्रहणात् ।
 </details>
 
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+34. Therefore every cognition is grounded in reality and has a qualified object as its content. An entirely qualificationless thing is never apprehended.
+</details>
+
 <details><summary>वासुदेवः</summary>
 
 **अग्रहणाद् इति** । विशेष-रहितस्य वस्तुनो रूपाद्यभावान् न तत्र प्रत्यक्षं क्रमते निर्विकल्पक-प्रत्यक्षम् अपि गुण-संस्थानादि-विशिष्ट-विषयकम् एवेति प्राग् उक्तम् एव । 
+</details>
+
 </details>
 
 ## भेदविशिष्टस्यैव वस्तुनो ग्रहणम्
@@ -1558,6 +1838,8 @@ that the motion of the visual rays (issuing from the eye to- wards the mirror) i
 उपर्य् उपर्य् अपेक्षा **ऽनवस्था** ।  
 परस्परापेक्षो **ऽन्योन्याश्रयः** ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>अण्णङ्गराचार्यः</summary>
 
@@ -1584,7 +1866,6 @@ that the motion of the visual rays (issuing from the eye to- wards the mirror) i
 इति नानवस्थादि-प्रसङ्ग इति बोध्यम् । 
 </details>
 
-
 <details><summary>शिवप्रसादः (हिं)</summary>
 
 अनुवाद - उपर्युक्त प्रकार का प्रत्यक्ष पहले प्रत्यक्ष में भी जाति आदि भेदों से विशिष्ट वस्तु का ही ग्रहण करता है । भेद के व्यवहार में प्रतियोगी की अपेक्षा होती है, स्वरूप में नहीं । इसलिए भेदविशिष्ट वस्तु के ग्रहण में न तो अनवस्था दोष है और न तो अन्योन्याश्रय । अनवस्था उत्तरोत्तर अनन्तापेक्षकत्व रूप होती है तथा अन्योन्याश्रय परस्परापेक्षा रूप । 
@@ -1608,7 +1889,6 @@ that the motion of the visual rays (issuing from the eye to- wards the mirror) i
 
 </details>
 
-
 <details><summary>आदिदेवानन्दः (En)</summary>
 
 35. Then, perception which is of the aforesaid nature at first apprehends difference alone.  
@@ -1619,14 +1899,26 @@ that the motion of the visual rays (issuing from the eye to- wards the mirror) i
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+35. Perception of this kind initially apprehends difference itself... ...It apprehends difference. The usage “difference” depends upon a counter-correlate (*pratiyogin*), but difference in its own nature does not. Hence there is neither an infinite regress nor the defect of mutual dependence. Dependence successively upon something further and further is infinite regress; reciprocal dependence of two things upon one another is mutual dependence.
+</details>
+
 <details><summary>मूलम्</summary>
 
 ३५. एवम्भूतम् प्रत्यक्षम् प्रथमतो (जात्यादिरूप) भेदमेव (भेदविशिष्टमेव) गृह्णाति । भेद इति व्यवहारे तु प्रतियोग्यपेक्षा न स्वरूपे (स्वरूपेण) । तेन अनवस्थान्योन्याश्रयदोषोऽपि नास्ति । उपर्युपर्यपेक्षाऽनवस्था । परस्परापेक्षोऽन्योन्याश्रयः ।
 </details>
 
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+35. Perception of this kind first apprehends difference itself. In the practical use of the word “difference,” there is dependence upon a counter-correlate... ...for the practical usage of “difference,” but difference does not depend upon a counter-correlate for its own essential existence. Therefore there is no room here for either infinite regress or mutual dependence. If one thing depends on another, that on another, and so on without end, that is infinite regress. When each of two things depends reciprocally upon the other, that is mutual dependence.
+</details>
+
 <details><summary>वासुदेवः</summary>
 
 **भेद-विशिष्टम् एवेति** । संस्थान-रूपजातेर् एव भेद-स्वरूपत्वेन तादृश-भेद-विशिष्टम् एव गृह्णातीत्य् अर्थः । यदि भेदो नाम जात्य्-अपेक्षया कश्चिद्-अन्यो ऽन्याभावरूपः स्यात् तर्हि तत् स्वरूपे प्रतियोग्यपेक्षा स्याद्-घटः पटाद्-भिन्न इति । तत्र च घट-निष्ठो भेदो घट-स्वरूप एव वा घटाद्-भिन्नो वा । आद्ये घट-स्वरूपे गृहीते स्वरूप-व्यवहारवत्-सर्वस्माद्-भेद-व्यवहार-प्रसक्तेः । स्वरूप- मात्र-भेद-वादिनो प्रतियोग्यपेक्षायाः कल्पयितुम् अशक्यत्वात् । हस्तः कर इतिवद् घटो भिन्न इति पर्यावत्वं च स्यात् । अन्ये घट-निष्ठे प्रथमे भेदे घट-प्रतियोगिको द्वितीयो भेदः कल्प्यः । तस्मिंश्-च द्वितीये भेदे प्रथम-भेद-प्रतियोगिकस्-तृतीयो भेदः कल्प्य इत्य् अनवस्था स्यात् । किं च जात्यादि-धर्म-विशिष्ट-वस्तु-ग्रहणे सति भेद-ग्रहणं भेद-ग्रहणे सति जात्यादि-धर्म-विशिष्ट-वस्तु-ग्रहणम् । अगृहीते हि घटस्य पटाद्-भेदे ऽयं घट-जातीय इति ज्ञातुम् अशक्यत्वाद्-इत्य्-अन्योन्य्-आश्रयः स्यात् । अतो जातिर् एव भेद इत्य् अङ्गीकार्यम् इति भेद-विशिष्टस्यैव प्रत्यक्षम् इति सिद्धम् । 
+</details>
+
 </details>
 
 ## दशमस्त्वमसीति वाक्यम्
@@ -1645,6 +1937,8 @@ that the motion of the visual rays (issuing from the eye to- wards the mirror) i
 अत एव ‘तत् त्वम् असि’ इति वाक्यस्य नापरोक्ष-ज्ञान-जनकत्वम् ।
 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>अण्णङ्गराचार्यः</summary>
 
@@ -1670,7 +1964,6 @@ that the motion of the visual rays (issuing from the eye to- wards the mirror) i
 इत्य् अन्यद् एतत् +++(→योगि-प्रत्यक्ष-रूपतः??)+++।
 </details>
 
-
 <details><summary>शिवप्रसादः (हिं)</summary>
 
 अनुवाद - यदि कहा जाय कि 'दसवां तू है' इस वाक्य से उत्पन्न ज्ञान को भी प्रत्यक्षान्तर्गत क्यों न माना जाय ? तो यह नहीं कहा जा सकता है; क्योंकि 'तू है' इसका प्रत्यक्ष होने पर भी 'तू दसवाँ है' यह ज्ञान वाक्यजन्य ही है यदि 'तू दसवाँ है' इसको प्रत्यक्ष का विषय माना जाय तो फिर तुम धर्मवान् हो ? इस वाक्यजन्य ज्ञान का भी प्रत्यक्षत्व स्वीकारना होगा ? और उसको स्वीकार करने में अतिप्रसंग होगा ? अतएव 'तत्त्वमसि' यह वाक्य भी अपरोक्ष ज्ञान का जनक नहीं है । 
@@ -1694,13 +1987,16 @@ that the motion of the visual rays (issuing from the eye to- wards the mirror) i
 
 </details>
 
-
 <details><summary>आदिदेवानन्दः (En)</summary>
 
 36. ‘Now, why should not the apprehension derived from "Thou art the tenth" be treated as per- ception ?' 2 If this be asked, the reply is no; for, though 'thou' is a perceptual cognition, 'the tenth I am' is sentence-generated cognition. If it be insisted that 'Thou art the tenth' must be treated as an object of perceptual cognition, then (by the same logic) "Thou art meritorious' also must come under perception.63 If that be admitted, then it will be an extra-ordinary stretch of a rule! Hence knowledge generated from such a sentence as 'Thou art That' is not immediate. 
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+36. Objection: Why should the statement “you are the tenth” not itself be perception? Reply: no. The referent of “you” is indeed perceptually known, but the cognition “I am the tenth” is generated by the sentence. If the cognition “I am the tenth” were itself an object of perception, then a statement such as “you are righteous” would likewise have to count as perception, which would lead to over-extension. Therefore the sentence “tat tvam asi” does not, merely by being a sentence, generate perceptual or immediate cognition. **[Editorial reconstruction: the damaged ending is read as denying *aparokṣa-jñāna-janakatva* to the sentence in this specific epistemic sense.]** 37.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1708,9 +2004,16 @@ that the motion of the visual rays (issuing from the eye to- wards the mirror) i
 
 </details>
 
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+36. One may ask: why should the cognition arising from “you are the tenth” not be perceptual? It is not. Although “you” refers to something perceived, the cognition “I am the tenth” arises from the sentence. If “I am the tenth” were itself regarded as perceptual, then a sentence such as “you are righteous” would also have to produce perception. Accepting that would create an unacceptable over-extension. Therefore a sentence such as “tat tvam asi” should not be said, merely on that account, to generate perceptual cognition.
+</details>
+
 <details><summary>वासुदेवः</summary>
 
 ननु यदि जातिर् एव भेदस्-तर्हि तस्य प्रतियोग्यपेक्षा न स्याद् इति चेद् इष्टम्-एवैतत् । कथं तर्हि सा लोके इत्यत आह — **भेद इति व्यवहार इति । धर्मवान् इति** । न च धर्मस्यातीन्द्रियत्वान् न प्रत्यक्षम् इति वाच्यम् । तथा ऽप्ययं पर्वतः परभागे वह्निमान् इत्य् उपदेश-जन्य-ज्ञानस्य वह्न्यंशे प्रत्यक्षत्वप्रसङ्गात्। न च वह्निमत्त्वेन पर्वतस्य प्रत्यक्ष-विषयत्वम् असिद्धम् इति वाच्यम्। अत्रापि दशमत्व-विशिष्टाकारेण प्रत्यक्ष-विषयत्वासिद्धेः। एतेन तत्त्वमसीति वाक्यं स्वार्थ-प्रत्यक्ष-ज्ञान-जनकं स्वतः प्रत्यक्षार्थ-विषयत्वाद् दशमस्त्वमसीत्य् आदिवाक्यवद् इत्य् अनुमानं निरस्तम्। तदेवा ऽह — **अत एवेति** ।
+</details>
+
 </details>
 
 ## अद्वैतिनां नैयायिकानाञ्च मतखण्डनम्
@@ -1735,6 +2038,8 @@ that the motion of the visual rays (issuing from the eye to- wards the mirror) i
 इत्य्-आदि-कु-दृष्टि-कल्पना निरस्ता  
 +++(मन एव संसृजति, नात्मेति)+++।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>अण्णङ्गराचार्यः</summary>
 
@@ -1772,7 +2077,6 @@ that the motion of the visual rays (issuing from the eye to- wards the mirror) i
 इति ज्ञेयम् ।
 </details>
 
-
 <details><summary>शिवप्रसादः (हिं)</summary>
 
 
@@ -1804,7 +2108,6 @@ that the motion of the visual rays (issuing from the eye to- wards the mirror) i
 उनकी इनमें से कोई भी मान्यता नहीं स्वीकारी जाती ।
 </details>
 
-
 <details><summary>आदिदेवानन्दः (En)</summary>
 
 37. By what has been said, the (following) dis- torted views are hereby refuted:64 
@@ -1813,15 +2116,26 @@ that the motion of the visual rays (issuing from the eye to- wards the mirror) i
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+An opposing account says: perception is the *pramāṇa* producing perceptual *pramā*, and that *pramā* is nothing but the consciousness of the self... **[Sentence continues on the next page.]** ...The consciousness is said to be threefold: consciousness delimited by the internal organ, consciousness delimited by a modification of the internal organ, and consciousness delimited by the object. When all three become one, immediate perception supposedly occurs. The further claim that this immediate cognition has an unqualified object and apprehends identity alone is a false construction and is rejected by the account already given.
+</details>
 
 <details><summary>मूलम्</summary>
 
 ३७. एतेन प्रत्यक्षप्रमाकरणम् प्रमाणम् (प्रत्यक्षप्रमाणम्) । प्रमा (चात्म) च (चात्र) आत्मचैतन्यमेव (चैतन्यमेव) । चैतन्यं च त्रिविधम् – अन्तःकरणावच्छिन्नचैतन्यम्, अन्तःकरणवृत्त्यवच्छिन्नचैतन्यम् (वृत्त्यवच्छिन्नचैतन्यं), विषयावच्छिन्नचैतन्यं चेति । यदा त्रयाणामैक्यं तदा साक्षात्कारः । सोऽपि निर्विशेष-विषय (तदपि निर्विशेषविषयम्) एव अभेदमेव गृह्णातीत्यादिकुदृष्टिकल्पना निरस्ता ।
 </details>
 
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+37. An opposing theory states that perception is the *pramāṇa* producing perceptual cognition and that the *pramā* in this process is consciousness alone... ...According to that theory, consciousness is of three kinds: consciousness delimited by the internal organ, consciousness delimited by the modification of the internal organ, and consciousness delimited by the object. When these three become unified, immediate perception is said to arise. The erroneous theory that such immediate cognition has an utterly unqualified object and apprehends identity alone has been rejected by the foregoing explanation.
+</details>
+
 <details><summary>वासुदेवः</summary>
 
 **प्रत्यक्षमिति** । मायावादिनां मतमेतत्। **आत्म-चैतन्यम् एवेति** । अत्र प्रमाणं ‘यत् साक्षाद् अपरोक्षाद् ब्रह्म’ (बृ० ३।४।१) इति श्रुतिः। अपरोक्षादित्यस्यापरोक्षम् - इत्य् अर्थः। ब्रह्मणः प्रमाण-व्यापार-द्वारकं प्रत्यक्षत्वं व्यावर्तयितुं श्रुतौ साक्षाद् इति विशेषणम्। **अन्तःकरणावच्छिन्नम् इति**। इदं प्रमातृ-चैतन्यम् इति व्यवह्रियते। **अन्तःकरण-वृत्त्यवच्छिन्नम् इति**। इदं विषय-चैतन्यम् इति व्यवह्रियते । विषयावच्छिन्नम् इति। इदं विषय-चैतन्यम् इति व्यवह्रियते। प्रयाणामैक्यमिति । यथा तडागोदकं छिद्रान्निर्गत्य कुल्यात्मना केदारान् प्रविश्य तद्वदेव चतुष्कोणाद्याकारं भवति तथा तैज-समन्तःकरणम् अपि चक्षुरादिद्वारा घटादि-विषय-देशं गत्वा घटादि-विषयाकाद्याकारेण परिणमते । स एव परिणामो वृत्तिर् इत्य् उच्यते । तत्र च घटादेस्तदाकारवृत्तेश् च बहिर् एकत्र देशे समवधानात्तदुभयावच्छिन्नं चैतन्यमेकम् एव । विभाजकयोर् अप्य् अन्तःकरण-वृत्ति-घट-विषययोर् एकदेशस्थत्वेन भेदाजनकत्वात्। अत एव मठान्तर्वर्ति-घटावच्छिन्नाकाशो न मठावच्छिन्नाकाशाद् भिद्यते । तथा चायं घट इत्य् आदि-प्रत्यक्ष-स्थले घटाकार-वृत्तेर् घट-संयोगितया घटावच्छिन्न-चैतन्याद् वृत्त्यवच्छिन्न-चैतन्यस्याभिन्नतया घटज्ञानस्य प्रत्यक्षत्वम् इति वेदान्त-परिभाषायामुक्तम्। **निर्विशेषा-विषय इति**। घटो ऽस्तीत्य् अत्रास्तित्वं तद् भेदश् च व्यवह्रियते। तत्र द्वयोरपि व्यवहारयोः प्रत्यक्ष-मूलत्वं न संभवति। अस्तित्व-व्यवहार-प्रयोजक-घट-स्वरूप-प्रत्यक्षानन्तरं घटेतरस्मृतौ सत्यां तादृशेतर-प्रतियोगिक-भेद-प्रत्यक्ष-संभवेन तयोर् भिन्न-कालज्ञान-फलत्वात्। प्रत्यक्ष-ज्ञानस्यैकक्षणवर्त्तित्वात्। तत्र प्रत्यक्षस्य प्राथमिकं स्वरूप-विषयकत्वम् अवश्याश्रयणीयम् इति न भेदः प्रत्यक्षेण गृह्यते। किं तु निर्विशेष-सन्मात्रम् एवेति तदाशयः। 
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1834,6 +2148,8 @@ that the motion of the visual rays (issuing from the eye to- wards the mirror) i
 इत्यादि-नैयायिक-मतम् अपि निरस्तम् । 
 +++("किञ्चिद् इदम्" इत्य् अपि नामादिविशेषानवगाहि वस्तुत्वादि-सामान्यावगाह्येवेति)+++।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>अण्णङ्गराचार्यः</summary>
 
@@ -1851,7 +2167,6 @@ that the motion of the visual rays (issuing from the eye to- wards the mirror) i
 सविकल्पक इव ध्यातृ-ध्यानयोः न स्फुट-विविक्तावभासो निर्विकल्पके ।  
 सविकल्पके पुनस् त्रिपुटी भासते इति विवेकः । 
 </details>
-
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
@@ -1886,6 +2201,10 @@ that the motion of the visual rays (issuing from the eye to- wards the mirror) i
 33. The Naiyayika viewes that the non-deter- minate cognition is the apprehension of the mere object divested of all (qualifications) such as genus etc. is also refuted. [[२०]]
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+38. The Nyāya view that *nirvikalpaka* perception is merely an apprehension such as “this is something,” grasping a bare object devoid of the connection of name, universal, and the like, is also rejected.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1893,12 +2212,20 @@ that the motion of the visual rays (issuing from the eye to- wards the mirror) i
 
 </details>
 
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+38. Consequently the Naiyāyika doctrine that *nirvikalpaka* cognition is simply the cognition “this is some thing,” taking as its object a bare entity devoid of the association of name, universal, and so forth, is also refuted.
+</details>
+
 <details><summary>वासुदेवः</summary>
 
 **निरस्तम् इति**। निर्विकल्पकम् अपि सविशेष-विषयम् एव। तस्य सविकल्पके स्वस्मिन्ननुभूत-पदार्थ-विशिष्ट-प्रतिसंधान-हेतुत्वात्। निर्विकल्पकं न सविशेष-रहितस्य ग्रहणम्। तथाभूतस्य कदाचिद् अपि ग्रहणायोगात्। अनुपपत्तेश् च। केनचिद् विशेषेणेदमित्थम् इति सर्वा प्रतीति-रूप-जायते । किंतु गुण-संस्थानादि विशिष्ट-प्रथम-पिण्ड-ग्रहणम् एव निर्विकल्पकम् । तथैव प्राग् उक्तम् । 
 </details>
 
+</details>
+
 ## नैयायिकानां बहिष्कारपक्षः
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > ३९. ननु “काणादम् पाणिनीयं च सर्वशास्त्रोपकारकम्” इत्य् उक्तत्वात्  
@@ -1910,6 +2237,8 @@ that the motion of the visual rays (issuing from the eye to- wards the mirror) i
 पर-कल्पित-तटाकोपजीवनवत् । 
 न खलु तटाकस्थः पङ्कोऽपि स्वीक्रियते ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>अण्णङ्गराचार्यः</summary>
 
@@ -1927,12 +2256,23 @@ that the motion of the visual rays (issuing from the eye to- wards the mirror) i
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+39. Objection: It is said, “The systems of Kaṇāda and Pāṇini are useful to all sciences.” How, then, can Gautama's doctrine be rejected? Reply: we do not reject everything in it... Whatever in that system is reasonable is accepted, just as one uses water from a pond constructed by another. Surely one does not on that account accept even the mud found in the pond.
+</details>
 
 <details><summary>मूलम्</summary>
 
 ३९. ननु “काणादम् पाणिनीयं च सर्वशास्त्रोपकारकम्”
 
 इत्युक्तत्वात् कथं गौतममतनिरासः? इति चेत्, उच्यते । नास्माभिः (न खलु) कार्त्स्न्येनास्य मतस्य निरासः क्रियते । यावदिह युक्तियुक्तं तावत्स्वीक्रियते । परकल्पिततटाकोपजीवनवत् न खलु तटाकस्थः पङ्कोऽपि स्वीक्रियते ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+39. It is objected: “The teachings of Kaṇāda and Pāṇini are said to be useful to all sciences. How, then, can the doctrine of Gautama be rejected?” We answer that we do not reject the Nyāya system in its entirety. Whatever is rational and appropriate in it is accepted by us, just as one may make use of water from a pond dug by someone else. But one does not therefore accept the mud in the pond as well.
+</details>
+
 </details>
 
 
@@ -1947,6 +2287,8 @@ that the motion of the visual rays (issuing from the eye to- wards the mirror) i
 नास्माभिः स्वीक्रियते  
 इति न विरोधः ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>अण्णङ्गराचार्यः</summary>
 
@@ -1970,10 +2312,19 @@ that the motion of the visual rays (issuing from the eye to- wards the mirror) i
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+40. Therefore we do not accept those procedures contrary to the Sūtrakāra and the other authoritative teachers, such as: that atoms are the material cause of the world; that the Veda is of human authorship; that Īśvara is established merely by inference; that the *jīva* is all-pervasive; that universal (*sāmānya*), inherence (*samavāya*), and particularity (*viśeṣa*) are separate categories; that comparison (*upamāna*) and the like are independent *pramāṇas*; that number, magnitude, separateness, priority, posteriority, heaviness, fluidity, and the like are separate qualities; and that direction is itself a substance. Hence there is no inconsistency in our accepting whatever else is useful in those systems.
+</details>
 
 <details><summary>मूलम्</summary>
 
 ४०. अतः परमाणुकारणत्ववेदपौरुषेयत्वेश्वरानुमानिकत्वजीवविभुत्वानि, सामान्यसम-वायविशेषाणाम् (सामान्यविशेषसमवायानां) पदार्थत्वेन स्वीकारः, उपमानादेः पृथक् प्रमाणत्वकल्पनम्, सङ्ख्या- परिमाणपृथक्त्वपरत्वापरत्वगुरुत्वद्रवत्वादीनाम् पृथक् गुणत्वकल्पनम्, दिशोऽपि द्रव्यत्वकल्पनमित्यादिसूत्रकारादिविरुद्धा प्रक्रिया (विरुद्धप्रक्रिया) नास्माभिः स्वीक्रियते इति न विरोधः ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+40. Hence we do not accept the following doctrines taught by those schools: that atoms are the ultimate cause of the world; that the Veda is humanly authored; that Īśvara is established only through inference; that the individual self is all-pervasive; that universal, particularity, and inherence are additional independent categories; that comparison and similar sources are separate *pramāṇas*; that number, magnitude, separateness, remoteness/priority, nearness/posteriority, heaviness, fluidity, and so forth are each independent qualities; and that direction is an independent substance. These and similar procedures conflict with the doctrine of the Sūtrakāra and the other authorities, and we therefore do not accept them.
 </details>
 
 <details><summary>वासुदेवः</summary>
@@ -1991,11 +2342,15 @@ that the motion of the visual rays (issuing from the eye to- wards the mirror) i
 इत्याप्तोक्ताव् अनुमान-पदं मनन-परम् इति बोध्यम्। **जीव-विभुत्वेति।** इदम् अग्रे जीव-निरूपणे वक्ष्यते। **सामान्येति।** इदम् अपि प्रमेय-निरूपणारम्भे वक्ष्यते। **उपमानादेर् इति**। इदम् अनुमान-निरूपणे वक्ष्यते। संख्येति। इदं गुण-निरूपणे वक्ष्यते। **दिशो ऽपीति।** इदम् आकाश-निरूपणे वक्ष्यते। 
 </details>
 
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इति श्रीवाधूलकुलतिलकश्रीमन्महाचार्यस्य प्रथमदासेन श्रीनिवासदासेन विरचितायां यतीन्द्रमतदीपिकायाम् प्रत्यक्षनिरूपणम् नाम प्रथमोऽवतारः ॥
 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
@@ -2009,13 +2364,25 @@ Here ends the first 'avatara' on pratyakṣa of Yatindramatadipika composed by S
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+Thus ends the First Avatāra, called “The Exposition of Perception,” in the *Yatīndramatadīpikā* composed by Śrīnivāsadāsa, the foremost servant of the illustrious Mahācārya and an ornament of the Vādhūla lineage. **[Editorial reconstruction: the colophon's lineage wording is normalized from corrupt OCR.]**
+</details>
+
 <details><summary>मूलम्</summary>
 
 इति श्रीवाधूलकुलतिलकश्रीमन्महाचार्यस्य प्रथमदासेन श्रीनिवासदासेन विरचितायां यतीन्द्रमतदीपिकायाम् प्रत्यक्षनिरूपणम् नाम प्रथमोऽवतारः ॥
 
 </details>
 
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+There is accordingly no contradiction in our selectively accepting what is reasonable in Nyāya. Thus, in the *Yatīndramatadīpikā* composed by Śrīnivāsadāsa, the foremost servant of the illustrious Mahācārya and an ornament of the Vādhūla lineage, ends the First Avatāra, entitled “The Exposition of Perception.”
+</details>
+
 <details><summary>वासुदेवः</summary>
 
 इति श्री यतीन्द्र-मत-दीपिका-प्रकाशे प्रथमो ऽवतारः॥ १॥
+</details>
+
 </details>

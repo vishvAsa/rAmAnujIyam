@@ -2,6 +2,7 @@
 title = "०३ उपाधिनिरूपणम्"
 
 +++
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ५. सेयम् उभय-विधा व्याप्तिर्  
@@ -12,6 +13,8 @@ title = "०३ उपाधिनिरूपणम्"
 आर्द्रेन्धन-सम्बन्ध (संयोग) **उपाधिः** ।  
 मैत्री-+++(सद्यो-जात-)+++तनयत्वेन श्यामत्वे साध्यमाने +++(प्राक्-कल्पनानुसारं)+++ शाक-पाक-जत्वम् उपाधिः ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>अण्णङ्गराचार्यः</summary>
 
@@ -36,7 +39,6 @@ title = "०३ उपाधिनिरूपणम्"
 सोपाधिकश् च हेतुर् आभासो भवति व्याप्यत्वासिद्धः । इति बोध्यम् । 
 </details>
 
-
 <details><summary>शिवप्रसादः (हिं)</summary>
 
 यह दोनों प्रकार की व्याप्ति उपाधि के रहने पर दूषित हो जाती है ।
@@ -52,10 +54,21 @@ title = "०३ उपाधिनिरूपणम्"
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+An *upādhi* is a factor that pervades the probandum but does not pervade the inferential reason. Thus, when smoke is inferred from fire, connection with wet fuel is an *upādhi*. When dark complexion is inferred from being Maitrī's son, the condition arising from the cooking or consumption of certain vegetables is an *upādhi*. **[Editorial reconstruction: the precise compound concerning vegetables is OCR-damaged; the standard example and the commentary secure the sense.]** 6.
+</details>
 
 <details><summary>मूलम्</summary>
 
 ५. सेयमुभयविधा व्याप्तिरुपाधिसम्भवे दुष्यति (दुष्टा) । साध्यव्यापकत्वे सति साधनाव्यापकत्वम् उपाधिः । यथा वह्निना धूमे साध्यमाने आर्द्रेन्धनसम्बन्ध (संयोगः) उपाधिः । मैत्रीतनयत्वेन श्यामत्वे साध्यमाने शाकपाकजत्वमुपाधिः ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+That which invariably pervades the probandum but does not pervade the reason is called an *upādhi*. When one infers smoke from fire, the relation to wet fuel is an *upādhi*. When one infers that Maitrī's son is dark merely because he is Maitrī's son, the special dietary or cooking condition responsible for the dark complexion is the *upādhi*.
+</details>
+
 </details>
 
 
@@ -83,6 +96,8 @@ title = "०३ उपाधिनिरूपणम्"
 अतो निरुपाधिक-सम्बन्धवत् व्याप्यम् इति सिद्धम् ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>शिवप्रसादः (हिं)</summary>
 
 वह उपाधि दो प्रकार की होती है - निश्चित एवं शंकित । निश्चित उपाधि का उदाहरण है— विवादास्पद सेवा दुःखद होती है, क्योंकि वह सेवा राजा की सेवा के समान है । यहाँ पर पापारब्धत्व उपाधि है । किन्तु दुःखप्रदत्व ईश्वर की सेवा में नहीं है, यह निश्चय हो जाने से निश्चितोपाधि है । शंकितोपाधि का उदाहरण है— विवादास्पद जीव इस शरीर की समाप्ति पर मुक्ति प्राप्त कर लेगा, क्योंकि उसकी समाधि शुक आदि के समान निष्पन्न हो गयी है । यहाँ पर कर्मों का अत्यन्त विनाश ही उपाधि है । वह कर्मों का आत्यन्तिक विनाश इस निष्पन्न समाधि वाले जीव का हो चुका है कि नहीं ? यह सन्दिग्ध है, अतएव यह शंकितोपाधि का उदाहरण है । अतएव सिद्ध हुआ कि उपाधिरहित सम्बन्ध वाला ही व्याप्य होता है । 
@@ -106,11 +121,21 @@ title = "०३ उपाधिनिरूपणम्"
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
 
+Such an *upādhi* is of two kinds: certain and suspected. A certain *upādhi* occurs, for example, in the inference: “The disputed service is a cause of suffering because it is service, like service to a king.” Here being undertaken as the fruition of sin is the *upādhi*. Since it is certain that this condition is absent in service to Īśvara, the *upādhi* is determinate. A suspected *upādhi* occurs in the inference: “The disputed *jīva* will be liberated at the end of this body because his *samādhi* has been perfected, like Śuka and others...” ...In that inference, the complete exhaustion of karma is the *upādhi*. Since it is doubtful whether such complete exhaustion of karma exists in the *jīva* whose *samādhi* is perfected, it is a suspected *upādhi*. Therefore it is established that the genuine *vyāpya* possesses a relation of pervasion free from *upādhi*.
+</details>
 
 <details><summary>मूलम्</summary>
 
 ६. स चोपाधिर्द्विविधः – निश्चितः शङ्कितश्चेति । निश्चितो यथा – “विप्रतिपन्ना सेवा दुःखहेतुः, सेवात्वात्, राजसेवावत्” इत्यत्र पापारब्धत्वमुपाधिः । अयन्तु (अथ च) ईश्वरसेवायां नास्तीति निश्चयादयं निश्चितोपाधिः । शङ्कितो यथा – “विप्रतिपन्नो जीव एतच्छरीरावसाने मुक्तिमान्, निष्पन्नसमाधित्वात्, शुकादिवत्” इत्यत्र कर्मात्यन्तपरिक्षय उपाधिः। स च निष्पन्नसमाधौ विप्रतिपन्ने जीवे, अस्ति नास्तीति सन्दिग्धत्वात् शङ्कितोपाधिः । अतो निरुपाधिकसम्बन्धवत् व्याप्यमिति सिद्धम् ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+6. An *upādhi* is either certain or suspected. In the inference, “The service under dispute causes suffering because it is service, just like royal service,” the condition of being compelled into service by the fruition of sinful karma is an *upādhi*. Since that condition is certainly absent in service to Īśvara, it is a certain *upādhi*. A suspected *upādhi* is illustrated as follows: “Because his *samādhi* is perfected, the *jīva* under consideration will, like Śuka and others, attain liberation at the end of this body.” Here the complete exhaustion of karma is the proposed *upādhi*... ...Since it is doubtful whether this particular *jīva*, despite perfected *samādhi*, has or does not have complete exhaustion of karma, the condition is a suspected *upādhi*. Hence genuine pervasion is established as a relation free from limiting conditions.
+</details>
+
 </details>
 
 

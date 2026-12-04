@@ -14,6 +14,8 @@ title = "०५ अनेकत्वम्"
 प्रमाण-विरोधात् ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>अण्णङ्गराचार्यः</summary>
 
 जीवात्मनामैक्यवादो 'देवतिर्यङ्मनुष्येषु पुमानेको व्यवस्थितः' इत्यादौ एकाकारवत्त्वनिबन्धन इत्याह **'एके'**ति । प्रमाणविरोधात् -  नित्यात्मबहुत्वप्रतिपादकश्रुत्यादिविरोधात् । उपाधिवशात् कर्मवशात् । प्रकृत्यपेक्षया - प्रकृतिपरिणामदेहाद्यपेक्षया ।
@@ -112,10 +114,19 @@ title = "०५ अनेकत्वम्"
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+6. The self is distinct in each body. When many golden vessels of equal dimensions are collectively spoken of as “one set of vessels,” or a heap of grains as “one mass of grain,” the unity is merely a conventional usage grounded in similarity of form or class. It does not imply numerical identity of their essential natures, which is contradicted by the means of knowledge.
+</details>
 
 <details><summary>मूलम्</summary>
 
 ६. स च प्रतिशरीरम् भिन्नः । एकपरिमाणेषु अनेकेषु सुवर्णघटेषु “एको घट” इति प्रतीतिवत्, व्रीहिराशौ “एको व्रीहिः” इतिवच्च ज्ञानैकाकारतया एकत्वव्यवहारः । न तु स्वरूपैक्यम्, प्रमाणविरोधात् ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+6. The self present in each body is numerically distinct. When many golden vessels of the same dimensions are spoken of collectively as “one,” or when a heap of rice is called “one mass,” the unity of expression arises from similarity. In the same manner, selves can be spoken of collectively because they share a common nature of consciousness. They are not, however, one and the same self in essence, for the means of knowledge contradict such an identity.
 </details>
 
 <details><summary>वासुदेवः</summary>
@@ -130,11 +141,15 @@ title = "०५ अनेकत्वम्"
 ( सां० कां १८ ) इति । तथा च जीव-भेद-निषेध-वचनानि प्रामाणिक-स्वरूप-भेद-व्यतिरिक्त-देहात्माभिमान-निबन्धन-देवत्वादि-भेद-निषेध-पराणीत्य् उक्तं न्याय-सिद्धाञ्जने । एवं जीवानां परस्परं भेदे सिद्धे जीव-ब्रह्म-भेदो ऽपि सिध्यति । 'नेह नाना (बृ० ४।४।१९) इत्यादि-श्रुतयस् तु सर्वस्य ब्रह्म-शरीरत्वेन ब्रह्म-शरीर-व्यतिरिक्त-वस्त्व्-अन्तर-निषेधार्थिकाः । एतद् एव हि ब्रह्माद्वैतम् । तस्य प्रकार्य-द्वैते तात्पर्यात् । ब्रह्म-शरीर-भूतानां प्रकाराणां जीवानाम् अनेकत्वे ऽपि तेषां सर्वेषाम् आत्म-भूतस्य प्रकारिणो ब्रह्मण ऐक्यात् । मुक्ताव् अपि न जीव-ब्रह्मणेर् ऐक्यम् । 'सदा पश्यन्ति सूरयः' (नृ० पू० ५।१० ) इत्य् उक्तेः । किं तु साम्यमात्रम् । 'मम साधर्म्यम् आगताः । (गी० १४।२) इति भगवतैवोक्तत्वात् । 
 </details>
 
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ७. स्वतःसुखी,  
 उपाधि-वशात् संसारः ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
@@ -148,10 +163,19 @@ title = "०५ अनेकत्वम्"
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+7. By its intrinsic nature the self is blissful; its condition of *saṃsāra* arises through limiting adjuncts.
+</details>
 
 <details><summary>मूलम्</summary>
 
 ७. स्वतःसुखी, उपाधिवशात् संसारः ।  
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+7. The self is intrinsically blissful. Its involvement in birth and death arises from limiting conditions.
 </details>
 
 <details><summary>वासुदेवः</summary>
@@ -165,11 +189,15 @@ title = "०५ अनेकत्वम्"
 **उपाधि-वशाद् इति** । अनादि-कर्म-रूपाविद्या कृताचित्-संसर्गाद् इत्य् अर्थः । उपाधिर् लिङ्ग-देहः प्रकृत्य्-आत्मको ऽनादिर् इति मान्याः । 
 </details>
 
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अयं च कर्ता, भोक्ता, शरीरी, शरीरं च भवति ।+++(4)+++  
 प्रकृत्य्-अपेक्षया शरीरी, ईश्वरापेक्षया शरीरम् ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
@@ -182,10 +210,19 @@ title = "०५ अनेकत्वम्"
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+It is an agent, an experiencer, a possessor of a body, and itself a body. Relative to *prakṛti* it is a possessor of body; relative to Īśvara it is itself a body.
+</details>
 
 <details><summary>मूलम्</summary>
 
 अयं च कर्ता भोक्ता शरीरी शरीरं च भवति । प्रकृत्यपेक्षया शरीरी, ईश्वरापेक्षया शरीरम् ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+It is the performer of action (*kartṛ*) and the experiencer of the fruits of action (*bhoktṛ*). It is both one who possesses a body and, in another relation, a body itself. With respect to *prakṛti* the individual self is embodied; with respect to Īśvara the individual self itself constitutes His body.
 </details>
 
 <details><summary>वासुदेवः</summary>
@@ -198,6 +235,8 @@ title = "०५ अनेकत्वम्"
 ( गी. ३।२७) इति गुणानाम् एव कर्तृत्वं स्मर्यत इति । तत् सांसारिक-प्रवृत्तिष्व् अस्य कर्तृता सत्त्व-रजस्-तमोगुण-संसर्ग-कृता न स्वरूप-प्रयुक्तेत्य् आशयेन । एवम् आत्मनः कर्तृत्वे सिद्धे तन्-मूलकं भोक्तृत्वम् अपि तस्यैवेत्य् आह - **भोक्तेति । प्रकृत्य्-अपेक्षयेति** । प्रकृति-विकार-भूत-पाञ्चभौतिक-शरीरापेक्षयेत्य् अर्थः । **ईश्वरेति** । 'यस्या ऽऽत्मा शरीरम्' (बृ. ३।७।३) इति श्रुतेः । 
 </details>
 
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अस्य प्रत्यक्ष-श्रुतिभ्यां स्वयम्-प्रकाशत्वं च सिद्धम् ।  
@@ -207,6 +246,8 @@ title = "०५ अनेकत्वम्"
 
 </details>
 
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>अण्णङ्गराचार्यः</summary>
  
@@ -228,10 +269,19 @@ title = "०५ अनेकत्वम्"
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+Its self-luminosity is established by perception and scripture. It may also be inferred: “The self is self-luminous because it is of the nature of consciousness, like *dharmabhūta-jñāna*.” Consciousness, atomicity, purity, and the like are attributes that reveal its essential nature.
+</details>
 
 <details><summary>मूलम्</summary>
 
 अस्य प्रत्यक्षश्रुतिभ्यां स्वयम्प्रकाशत्वं च सिद्धम् । प्रयोगश्च – ‘आत्मा स्वयम्प्रकाशः, ज्ञानत्वात्, धर्मभूतज्ञानवत्’ इति । ज्ञानत्वाणुत्वामलत्वादय एतस्य स्वरूपनिरूपकधर्माः।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+Its self-luminosity is established by direct experience and by scripture. It can also be established by inference: “Like *dharmabhūta-jñāna*, the self is self-luminous because it is of the nature of consciousness.” Consciousness, atomic dimension, purity, and similar properties are attributes that reveal the essential nature of the self.
 </details>
 
 <details><summary>वासुदेवः</summary>
@@ -243,4 +293,6 @@ title = "०५ अनेकत्वम्"
 इति । 
 
 'अत्रायं पुरुषः स्वयंज्योतिर् भवति' (बृ० ४।३।९) 'कतम आत्मा यो ऽयं विज्ञानमयः प्राणेषु हृद्य् अन्तर्-ज्योतिः पुरुष:' (बृ० ४।३।७) इत्य्-आदि-श्रुतिभिश्चा ऽऽत्मनः स्वयंप्रकाशत्वं सिध्यति । यद्यपि 'हृद्य् अन्तर्-ज्योतिः पुरुषः' इत्यत्र ज्योतिः-शब्दो भाक्तस् तथा ऽपि स्व-प्रकाश-प्रदीपादिवल्-लोक-दृष्टया ऽन्य-निरपेक्षत्वं स्वरसावगतं न बाध्यम् । स्वयं-प्रकाशत्वम् अन्याधीन-प्रकाशत्वम् । इदम् एवाजडत्वम् । 
+</details>
+
 </details>

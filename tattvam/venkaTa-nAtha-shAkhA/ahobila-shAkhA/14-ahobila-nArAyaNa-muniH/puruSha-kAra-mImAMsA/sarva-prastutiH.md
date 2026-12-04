@@ -13,6 +13,57 @@ NOTE ON THE TEXT OF PURUṢAKĀRA MĪMĀṀSĀ ALONG WITH THE COMMENTARY MAṆID
 In this Appendix the text of the **Puruṣakāra Mīmāṁsā**, along with the commentary **Maṇidīpikā** is given. This is based upon the palm-leaf manuscript deposited in the Government Oriental Manuscripts Library under Accession No R.3147. This is not intended to be a critical edition. The text is fairly correct excepting for a few scribal errors which have been corrected.
 </details>
 
+<details><summary>विस्तारः (द्रष्टुं नोद्यम्) - GPT 6 Sol.</summary>
+
+Puruṣakāra-mīmāṃsā of Śrīman Nārāyaṇa Muni With the Maṇidīpikā Commentary of Śrīśaileśa Revised source-collated English edition (3 December 2026) — full transmitted mūla through verse 183; expanded English Maṇidīpikā, with unresolved source lacunae marked
+
+Editorial method. The order and numbering below follow the verse numbers within the Sanskrit mūla, not the webpage's sequence number; the text has editorial variants. Nārāyaṇa Muni's mūla is given in Devanāgarī, followed immediately by its English translation. Śrīśaileśa's commentary is translated separately under each passage. The commentary's introductory verses are his own, not Nārāyaṇa Muni's. Scriptural and other quotations retain their Devanāgarī originals alongside translations. Bracketed editorial notes flag textual uncertainties and variant readings. Source footnote references are retained as supplied; they have not all been independently verified.
+
+Scope and textual integrity of this single-volume edition The root text is included from beginning to its final authorial colophon (manuscript verse 183), with Sanskrit mūla and English translations. The English Maṇidīpikā is a working, partially incomplete translation, since significant portions of the provided source are disrupted by transcription errors or manuscript gaps. Where a dependable sentence-level translation cannot be established, the document marks this limitation and preserves the original source in the final appendix. This PDF must not be mistaken for a certified unabridged commentary translation. The website root-text numbering differs toward the end; the manuscript's own printed numbers govern the present continuation.
+
+New source collation — PM Srisailesa.md (3 December 2026) The newly supplied file contains an annotated transcription of Nārāyaṇa Muni's Puruṣakāramīmāṃsā with Śrīśaileśa's Maṇidīpikā. Its introductory note associates the text with a palm-leaf manuscript at the Government Oriental Manuscripts Library, accession R.3147, explicitly stating that the presentation is not a critical edition. Its initial [[TODO: परिष्कार्यम्]] also indicates outstanding editorial work. This attribution is a statement in the uploaded edition, not an independently verified catalogue inspection. This source substantially overlaps with the earlier PM with Manidipika.md. Its chief added value is its diplomatic-editorial notation [[printed reading|proposed corrected reading]], explicit page anchors [[P1]]–[[P417]], and reference notes. We counted 304 marked correction pairs, spread over 35 numbered pages. All these annotated pairs lie in the first 117 pages. Among corrected strings of ten or more characters, 237 of 250 already appear in the earlier transcript. Thus this is a valuable comparison and citation aid, but not an independently readable replacement for the badly damaged later commentary. Decisions adopted here. (i) Continue to keep the mūla, its English rendering, and Śrīśaileśa's commentary separate. (ii) Use the new source to refine the discussion of verses 62–71 by restoring the reported objections, citations, and explicit alternatives. (iii) Keep the edition's marked readings in a full source-correction register, appended below, instead of silently altering every quotation. (iv) Maintain the explicit source limitations for the mixed Sanskrit–Tamil passages beyond the edited portion.
+
+Two manuscript issues checked again. The new file repeats verses 127–139 in a later passage (approximately printed pages 303–309) with duplicate or shifted numbers and deteriorated readings; that late repetition is not a second independently numbered mūla. The text still moves directly from numbered verse 176 to 178, and its verse 182 remains corrupt. Consequently the prior verse-182 emendation from a separate root-text transcription remains conjectural relative to this witness rather than a new reading supplied here.
+
+Source audit and correction record (revised edition) The primary witness used is the uploaded transcript, PM with Manidipika.md (2,920 source lines). The supplementary root-text comparator is the openly available Puruṣakāra Mīmāṃsā. The latter is used only to check the root verses, not to fill a lacuna in Śrīśaileśa's commentary. Its displayed sequential verse count differs from the numbering printed in the manuscript. The earlier working translation was compared against high-risk source passages and root-text readings. The current revision newly translates or substantially expands material associated with verses 27, 49, 52, 61, 71, and 88–92; in particular, the large discussion originally left out after verse 71 is now treated at length. These added paragraphs appear in their respective locations in the main body. The verse 182 mūla has been emended explicitly against the independent root edition, with the corrupt reading reported beneath it. Editorial claims that the damaged commentary has been translated in full have not been introduced.
+
+Reliability register Portion
+
+Textual status in this edition
+
+Introductory verses and mūla 1–70
+
+English translation retained; additional explanatory Sanskrit passages now translated after verses 27, 49, 52 and 61. Not certified as exhaustively line-checked.
+
+Large passage after verse 71
+
+Several thousand additional English words restored from the recoverable Sanskrit. Source repetitions and displaced passages remain and are identified rather than falsely assigned to individual verses.
+
+Verses 72–92
+
+Root verses translated; coherent source arguments newly expanded for verses 88–92. The mixed Sanskrit–Tamil transcript is damaged and not completely recoverable.
+
+Verses 93–100
+
+Root text covered; extended commentary is a substantial working translation, not a completely diplomatic, sentence-by-sentence rendering of every corrupt line.
+
+Verses 101–117
+
+Root text covered; severe Sanskrit–Tamil corruption and displacement still prevent a certified unabridged commentary translation.
+
+Verses 118–150
+
+Translated working text retained; some long arguments still require independent verification against the Sanskrit.
+
+Verses 151–183
+
+Translated working text and colophon retained; a missing manuscript number 177 is identified; the prayer of verse 182 is critically corrected as noted there.
+
+Methodological limitation: This is an expanded and corrected working translation, not a finished critical edition or a certified unabridged translation of the entire commentary. The original source contains repetitions, mixed Romanized Tamil and Sanskrit, transcription failures, and readings that cannot always be assigned to a single verse. Where the original is illegible or displaced, reconstruction without another manuscript would be conjectural. The documentary source excerpts already appended below are kept so that readers can test the unresolved passages. Sanskrit quotations are retained in Devanāgarī; prose translation and editorial notes appear in black text only.
+
+Further revision in this installment This revision returns to the annotated manuscript transcript and supplies expanded, close renderings of two previously compressed continuous discussions: (a) the extensive argument following verse 71, covering the distinctions among Īśvara, jīva, Śrī's sovereignty, the status of a viśeṣaṇa, and surrender through the mediatrix; and (b) the extended closing discussion of kaivalya after verses 178–181. The new renderings appear at their appropriate locations in the body, not as disconnected essays. Earlier explanatory paragraphs are retained where they describe additional surrounding arguments; when they overlap, the new more closely sequenced renderings take precedence. Why a fully unabridged translation cannot be certified from these supplied files: In both PM with Manidipika.md and PM Srisailesa.md, the root-verse numbering passes directly from 71 to 75; the mūla of verses 72–74 in this edition is taken from the independent root-text comparator. Their commentary cannot be securely reconstructed from the supplied witness, whose intermediate discussion is displaced. Other portions, notably mixed Sanskrit–Tamil transcripts and the late debate over kaivalya, contain broken or unreadable readings. Those gaps remain explicitly identified. The present file is a substantial expanded working edition, not a false claim to a word-for-word translation of missing source material.
+</details>
+
 [[P1]]
 
 श्रीमन्-नारायण-मुनि-विरचिता  
@@ -21,7 +72,7 @@ In this Appendix the text of the **Puruṣakāra Mīmāṁsā**, along with the 
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
-<details><summary>मणिदीपिका - भूमिका</summary>
+<details><summary>श्रीशैलेशः - भूमिका</summary>
 
 वन्दे [[कुरुङ्‌नाथस्य|कुरुङ्ग-नाथस्य]] पादाब्जं श्री-निषेवितम् ।  
 [[यन्मध्वोधः|यन्-मध्वौघः]] सुर-नदी-सहजः समपद्यत ॥  
@@ -50,9 +101,61 @@ In this Appendix the text of the **Puruṣakāra Mīmāṁsā**, along with the 
 निरूपितं येन रमा-स्वरूपं यथागमं न्याय-कलाप तश् च ॥
 </details>
 
-<details><summary>मणिदीपिका - अवतारिका</summary>
+<details><summary>श्रीशैलेशः - भूमिका (GPT 6 Sol.)</summary>
+
+Invocation 1 वन्दे कुरुङ्ग-नाथस्य पादाब्जं श्री-निषेवितम् । यन्-मध्वौघः सुर-नदी-सहजः समपद्यत ॥
+
+I bow to the lotus feet of the Lord of Kuruṅga, served by Śrī, the stream of whose honey became a companion of the celestial river.
+
+Invocation 2 कुरुङ्ग-भर्तुर् महिषीं भजे ऽहं पद्म-संज्ञिताम् ।
+
+I worship the queen of the Lord of Kuruṅga, known as Padmā, through whose assistance the Lord's resolve to protect is brought to fulfilment.
+
+Invocation 3 भजाम्यहं सैन्य-पतिं कुरुङ्ग-क्ष्माभृतो ऽन्वहम् ।
+
+Day after day I worship the commander of the forces of the Lord of Kuruṅga. A single nectar-drop of his glance carries suffering people across [their afflictions].
+
+Invocation 4 श्रीमच्छठारि-पादाब्जे भक्त्या मूर्ध्ना नतो ऽस्म्य् अहम् । यस्य चेतसि यन्-नित्यं स हृद्यः श्रीपतिस् सदा ॥
+
+With devotion, I bow my head at the lotus feet of glorious Śaṭhāri. He in whose heart [the Lord] always dwells is ever dear to Śrīpati. [Textual note: The second half is syntactically compressed; the referent of yat is supplied from context.]
+
+Invocation 5 यतीन्द्र-चरणौ स्यातां श्रेयसे मम सर्वदा ।
+
+May the feet of Yatīndra always bring me welfare, for through his exposition of reality the heart of the Vedas has become clear.
+
+Invocation 6 वन्दे वरद-विष्ण्वार्यं वत्स-वंश-विभूषणम् ।
+
+I salute Varada Viṣṇvārya, ornament of the Vatsa lineage, to whom Yatīndra gave his own throne of commentary.
+
+Invocation 7 त्रय्यन्त-देशिक-हस्ताङ्घ्रौ भक्तिरस्याद् सुदृढा मम । यत्-प्रसाद-धनाढ्यानां श्रीशो भवति किङ्करः ॥
+
+May my devotion to the hands and feet of the Vedānta teacher be exceedingly firm. For those enriched by his grace, even the Lord of Śrī becomes a servant.
+
+Invocation 8 येन त्रय्यन्त-युग्मं बहुधा सत्सु प्रवर्तितम् ।
+
+I take refuge in my father and preceptor, Śrī Vātsya Rājagopāla, by whom the two teachings of the end of the Vedas were widely propagated among the good.
+
+Invocation 9 यत्-सेवया मया लब्धं श्रीश-तत्त्वावबोधनम् ।
+
+Through serving him, I obtained understanding of the reality concerning the Lord of Śrī. I bow my head to the feet of my teacher Ammāl Ārya.
+
+Invocation 10 श्री-वीरराघव-मुनेः वरिवस्यैक-जीवनम् ।
+
+We seek refuge in the eminent sage Śrīman Nārāyaṇa, whose sole life is devoted service to the sage Śrī Vīrarāghava.
+
+Invocation 11 नारायणाख्यं मुनिमाश्रये ऽहं त्र्यन्त-विद्या-गुरु-सूक्ति-सारैः । निरूपितं येन रमा-स्वरूपं यथागमं न्याय-कलाप तश् च ॥
+
+I take refuge in the sage named Nārāyaṇa, who expounded the nature of Ramā on the basis of the essential sayings of the teachers of Vedāntic learning, in accordance with scripture and by a collection of arguments.
+</details>
+
+<details><summary>श्रीशैलेशः - अवतारिका</summary>
 
 इह खलु भगवान् सर्वतन्त्र-स्वतन्त्रोभय-वेदान्ताचार्य-परमहंस-परिव्राजकाचार्य-श्रीवण्शठकोप-श्रीवत्साङ्क-श्रीमन्-नारायण-मुनिः स्वचिकीर्षित-ग्रन्थस्याविघ्नपरिसमाप्ति-प्रचयगमनार्थं विशिष्ट-शिष्टाचारसिद्ध-स्वेदेवतानतिरूपं मङ्गलमाचरति स्वतन्त्र इति ।
+</details>
+
+<details><summary>श्रीशैलेशः - अवतारिका (GPT 6 Sol.)</summary>
+
+Here, indeed, the revered Śrīman Nārāyaṇa Muni—Śrīvaṇ Śaṭhakopa Śrīvatsāṅka, the preceptor of both Vedāntas, a paramahaṃsa and teacher of wandering renunciants, independent in all systems— performs an auspicious opening in the form of salutation to his own deity, as established by the practice of distinguished, learned persons, so that the work he wishes to compose may be completed without obstruction and may attain increasing success. This is introduced by the word “Independent.”
 </details>
 
 </details>
@@ -67,6 +170,11 @@ In this Appendix the text of the **Puruṣakāra Mīmāṁsā**, along with the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+I worship Her, the Mother of the world, in whose company the Lord, independent and acting according to His own will, plays in creation, preservation, destruction, and liberation. [Textual note: The transcript has यत्-सङ्गं (“in whose company”), while the commentator immediately glosses the expression as यत्-समक्षं (“in whose presence”); the online root-text edition also reads यत्-समक्षं . The translation retains the transcript's wording, and the commentary below reflects the gloss.]
+</details>
+
 <details><summary>मूलम्</summary>
 
 स्वतन्त्रः स्वेच्छया सृष्टि-  
@@ -75,7 +183,7 @@ In this Appendix the text of the **Puruṣakāra Mīmāṁsā**, along with the 
 तां भजे लोक-मातरम्॥१॥ +++(5)+++
 </details>
 
-<details><summary>मणिदीपिका</summary>
+<details><summary>श्रीशैलेशः</summary>
 
 स्वतन्त्रः अनन्याधीनः । "न तस्येशे कञ्चन"[^2_1] इति श्रुतेः । ईशः सर्व-नियन्ता । "तमीश्वराणाम् परमं महेश्वरम्"[^2_2] इत्यादि-श्रुतेः । स्वेच्छ्या स्व-सङ्कल्पेन । निग्रहानुग्रहोभयात्मकेषु निखिल-जगत्-सृष्टि-स्थिति-संहार-मोक्षणादिषु व्यापारेषु तस्यैवासङ्कोचेन साक्षादन्वयः सम्भवतीति भावः ।
 
@@ -118,11 +226,20 @@ In this Appendix the text of the **Puruṣakāra Mīmāṁsā**, along with the 
 एवं निखिल-जगत्-सृष्टि-स्थिति-संहार-व्यापाराः यत्-प्रीत्यै प्रवृत्ता भगवतः, ताम् अनुग्रहैक-स्वभावां मातरम् आश्रित्य, जगद्व्यापारमात्रे ईश्वरत्वेन च प्रमाण-सिद्धायाः श्रियस्-सामर्थ्यसम्भवे ऽपि अनुग्रहैक-स्वभावतया ऽपि, शास्त्र-प्रतिपन्नत्वेन दण्डधरत्वस्य भगवदसाधारणतया व्यवस्थितत्वेन च भगवतः विशेषणतया प्रमाण-प्रतिपन्नायाः श्रियः निग्रहात्मकेषु व्यापारेषु साक्षादन्वयासम्भवेन परम्परयान्वयो वक्तव्यः । अनुग्रहात्मकेषु व्यापारेषु साक्षादन्वयस्-सम्भविष्यत्य् एव, बाधकाभावात् । सर्वेषु च व्यापारेषु सामरस्येन श्रियः अन्वयः सम्भवति । तत्र सामरस्येन अन्वयः प्रथम-श्लोके ऽभिहितः।
 </details>
 
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+“Independent” means subject to no one else. This accords with the revealed statement न तस्येशे कञ्चन — “No one is his ruler” [Taittirīya Nārāyaṇa 1.1.2, reference as given]. “Lord” means ruler of all, as in तमीश्वराणाम् परमं महेश्वरम् — “That supreme great Lord of rulers” [Śvetāśvatara Upaniṣad 6.7], and similar scriptural passages. “According to his own will” means through his own resolve. The intention is that in all activities, such as the creation, maintenance, dissolution, and liberation of the entire universe, involving both chastisement and grace, it is he alone whose direct involvement is possible without restriction. “With [or, in the presence of] whom he plays” means that he plays before her, that he sports in her presence, through the activities of creation, maintenance, dissolution, and liberation of the entire universe. This is said in conformity with the tradition of such utterances as यस्या वीक्ष्य मुखम् — “Having looked upon her face” [Śrīstava, stanza 1]; अङ्गीकारिभिरालोकैः — “With glances that confer acceptance” [Śrīguṇaratnakośa, stanza 34]; सार्थयन्त्यै कृतो ऽञ्जलिः, क्रीडसि श्रीसमक्षम् — “An añjali is offered to her who makes [the action] fruitful; you sport in Śrī's presence” [Śrīraṅgarājastava 2.44; the phrase is transmitted in the source with a composite citation]; त्वत्संप्रीत्यै विहरति हरौ — “Hari sports for your pleasure” [Śrīstuti, stanza 9]; and श्रीरङ्गेश्वरि देवि ने विहृतये सङ्कल्पमानः प्रियः — “O goddess, Lady of Śrīraṅga, your beloved forms his resolve for sport” [Śrīguṇaratnakośa, stanza 19; reading partly uncertain]. Accordingly, the expression is “he plays in her presence.” The following expressions are also intended: अप्रमेयो ऽनियोज्यश् च यत्र कामगतो वशी। मोदते भगवान् भूतैः बालः क्रीडनकैरिव ॥ — “Immeasurable, not subject to direction, self-governed, and going wherever he wills, the Lord delights in beings as a child does in toys” [Mahābhārata, citation as supplied]; हरे वहर स क्रीडा-
+
+कन्दुकै रव जन्तु भः — “O Hari, you sport with living beings as though they were balls for play” [attributed in the transcript to Viṣṇucitta]; and लोकवत् तु लीला-कैवल्यम् — “But it is mere sport, as in the world” [Brahma-sūtra 2.1.33].
+
+By “I worship Her, the Mother of the world,” it is indicated that Lakṣmī's very nature consists solely in grace. Here are recalled such statements of revelation, traditional texts, and the lineage of teachers as श्रियं वासय मे कुले मातरं पद्‌मालिनीम् — “Cause Śrī, the Mother adorned with a garland of lotuses, to dwell in my family” [Śrīsūkta]; निन्च देवीं मातरं श्रियं वासय मे कुले — “Cause the goddess Śrī, the Mother, to dwell in my family” [Śrīsūkta; निन्च is uncertain in the transcript]; नमामि सर्वलोकानां जननीम् अब्ज-सम्भवाम् — “I bow to the lotus-born mother of all worlds” [Viṣṇu Purāṇa 1.9.117]; and अखिल-जगन्मातरम् — “Mother of the entire universe” [Śaraṇāgatigadya 1]. “I worship” means “I resort to her both as that which is to be attained and as that which enables attainment.” Thus one takes refuge in that Mother, whose nature is exclusively gracious and for whose pleasure the Lord engages in the activities of creation, maintenance, and dissolution of the entire universe. Although scripture establishes that Śrī possesses power, since she is also established as ruler with regard to the activities of the world, her nature is exclusively gracious. Further, although scripture establishes her as an attribute or inseparable qualifier of the Lord, the role of holding the rod of punishment has been established as belonging peculiarly to the Lord alone. Therefore, Śrī cannot be directly involved in activities of restraint or punishment; in these her participation must be spoken of as indirect. In activities characterized by grace, however, direct participation is certainly possible, since nothing prevents it. In all activities, too, participation on Śrī's part is possible through harmony [with the Lord]. Her participation through harmony was stated in the first verse. The author now sets forth her direct participation in gracious activities such as creation; following the manner graciously taught by the preceptor in “There is Raṅga” [citation in the transcript to the list of 108 holy places], he bows to the Divine Couple, beginning “In the self-manifested.”
+</details>
+
 </details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
-<details><summary>मणिदीपिका - अवतारिका</summary>
+<details><summary>श्रीशैलेशः - अवतारिका</summary>
 
 अनुग्रहात्मक-सृष्ट्यादि-व्यापारेषु साक्षाद् अन्वये प्रतिपादयन् "रङ्गो ऽस्ति"[^4_1] इत्याचार्यानुगृहीत-प्रकारेण दिव्य-दम्पती प्रणमति स्वयं व्यक्त इति -
 
@@ -139,13 +256,18 @@ In this Appendix the text of the **Puruṣakāra Mīmāṁsā**, along with the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+I bow to the primordial Couple, the parents of Brahmā, who dwell in the self-manifested abode of Raṅga upon the couch whose cotton is the wind.
+</details>
+
 <details><summary>मूलम्</summary>
 
 स्वयंव्यक्ते रङ्ग-धाम्नि तल्पे वातूल-तूलके ।  
 निवसन्तौ नमाम्य् आद्यौ दम्पती जनकौ विधेः ॥ २ ॥
 </details>
 
-<details><summary>मणिदीपिका</summary>
+<details><summary>श्रीशैलेशः</summary>
 
 स्वयंव्यक्ते "आद्यं स्वयं व्यक्तमिदं विमानं रङ्गसंज्ञितम्"[^4_2] इति स्वयंव्यक्ते। दिव्य-देशेभ्यः प्रथमतया निर्दिष्टे। रङ्ग-धाम्नि श्रीरङ्ग-तुङ्गायतने। वातूलः वात्या । स एव तूलं यस्य; तस्मिन् तल्पे फणि-पर्यङ्के इति यावत् । निवसन्तौ "श्रीमानशेषजनसङ्ग्रहणाय होते"[^4_3] इत्युक्त-रीत्या निखिल-जनोज्जीवनाय,
 
@@ -164,11 +286,16 @@ In this Appendix the text of the **Puruṣakāra Mīmāṁsā**, along with the 
 *
 </details>
 
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+“Self-manifested” is explained by आद्यं स्वयं व्यक्तमिदं विमानं रङ्गसंज्ञितम् — “This first shrine, called Raṅga, manifested of itself” [Śrīraṅgamāhātmya]. It is spoken of as the first among the divine places. “In the abode of Raṅga” means in the lofty sanctuary of Śrīraṅga. “Vātūla” means a gust of wind; it is this which serves as the cotton of that couch. Thus the expression refers to the couch of the serpent [Ādiśeṣa]. “They dwell” means that they are always present here for the restoration of all beings, in the manner expressed by श्रीमानशेषजनसङ्ग्रहणाय होते [the transcription of this citation is uncertain; cited from Rāmānuja's Gadya-traya]. The scriptural passage says: "वैकुण्ठे तु परे लोके श्रिया सार्धं जगत्पतिः । आस्ते विष्णुरचिन्त्यात्मा भक्तैर्भागवतैस्सह ॥" [Padma Purana] “In the supreme world of Vaikuṇṭha, the Lord of the universe, the inconceivable Viṣṇu, abides with Śrī, together with devotees and those devoted to the Lord” [Padma Purāṇa]. Although residence in Śrī Vaikuṇṭha, which authoritative texts establish as supremely delightful, is available to them, they continually reside here because, out of their appreciation, they find dwelling here especially pleasing. “Primordial” means that they are the causes. Precisely for that reason I bow to the Couple who are parents of Brahmā. The first half of the verse expounds their accessibility (saulabhya); the second half expounds their transcendence (paratva). “Self-manifested” points to the excellence of the place. Through “upon the couch whose cotton is the wind” are suggested the couch's excellent qualities, namely coolness, softness, and fragrance. In the first verse, following the manner of the Dvaya mantra, Śrī is placed first, followed by a settled intention to offer oneself to the Lord qualified by her.
+</details>
+
 </details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
-<details><summary>मणिदीपिका - अवतारिका</summary>
+<details><summary>श्रीशैलेशः - अवतारिका</summary>
 
 प्रतिपिपादयिषितं श्री-स्वरूपं निरूपयितुं "यथा सर्वगतो विष्णुः तथैवेयं द्विजोत्तम"[^5_1] इत्युपमानतया निर्दिष्टस्य भगवतः श्रुति-सूत्रादिषु प्रतिपन्नमर्थम् अनुवदति श्रीपतिरिति -
 
@@ -185,13 +312,18 @@ In this Appendix the text of the **Puruṣakāra Mīmāṁsā**, along with the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+The Lord of Śrī is the cause of the world, is to be approached in surrender by those who desire liberation, and directly grants liberation. This is established in the Vedas, the Sūtras, and the like.
+</details>
+
 <details><summary>मूलम्</summary>
 
 श्रीपतिः जगतो हेतुः प्रपत्तव्यो मुमुक्षुभिः ।  
 साक्षान्मोक्ष-प्रदश् चेति श्रुति-सूत्रादिषु स्थितम् ॥ ३ ॥
 </details>
 
-<details><summary>मणिदीपिका</summary>
+<details><summary>श्रीशैलेशः</summary>
 
 इति ।
 
@@ -208,11 +340,18 @@ In this Appendix the text of the **Puruṣakāra Mīmāṁsā**, along with the 
 ननु आचार्यैरेव तत्तत्प्रबन्धेषु श्री-स्वरूपस्य सप्रपञ्चं निरूपितत्वेन तत्र वक्तव्यांशाभावात् कथम् अत्रभवत्याः प्रवृत्तिरित्यतः सर्वेश्वरत्वादिवचनसाम्यात् आचार्यप्रबन्धेषु साम्यकण्ठोक्तेश् च निखिल-जगत्कारणत्व-प्रपत्तव्यत्व-मोक्षप्रदत्वादीनि भगवदीय-जगत्कारणत्वादिभिः अत्यन्ततुल्यानीति केचित् वदन्ति। केचित् तु सर्वेश्वरत्ववचनसाम्ये ऽपि पत्नीत्व-विशेषणत्व-मातृत्व-पुरुषकारत्व-प्रतिपादकागमानुसारेण देशिक-दिव्यसूक्तिभिश् च नात्यन्ततुल्यतया मन्यन्ते । किन्तु ईषत्सङ्कुचिततया, (इति) उभय-विध-विवादेन संशयो भवति ।
 </details>
 
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+The first quarter gathers the subject matter of the first two [chapters of the Brahma-sūtras]; the next two quarters gather the subject of the third chapter. By the word “and,” which includes what is not expressly mentioned, is also gathered the state of being the goal to be attained, which is the subject of the fourth chapter. The transcript then records a variant verse found in a manuscript of the Puruṣakāramīmāṃsā, marked as not commented upon by Śrīśaileśa: सङ्कल्पेनैव यो विश्वं सृजत्यवति हन्ति च । वेत्रस्पन्दादविघ्नं तं वन्दे सूत्रवतीपतिम् ॥
+
+Translation — Nārāyaṇa Muni, manuscript variant: I bow to that consort of Sūtravatī who, by mere resolve, creates, protects, and destroys the universe, unhindered by the movement of the staff. [Editorial note: The online mūla edition places a similar stanza before the “Lord of Śrī” verse, and reads सूत्रवतीसखम् (“companion of Sūtravatī”) in place of सूत्रवतीपतिम् (“husband of Sūtravatī”). The reading वेत्रस्पन्दादविघ्नं is difficult; the English rendering is provisional. No Maṇidīpikā commentary is present here for this stanza.] The commentator adds: “Directly” means “without dependence on another.” One may object: “The preceptors have already set forth the nature of Śrī in detail in their respective works. Since there remains nothing to be said, why does the present author undertake this work?” The answer is that a doubt has arisen because of two different positions. Some argue that the universe-wide causality of Śrī, her being one to whom surrender is offered, her granting liberation, and the like are completely equal to the Lord's corresponding causality and other attributes. They base this on the similarity of scriptural statements about universal lordship and on explicit statements of equality in the preceptors' compositions. Others, despite that similarity of language concerning lordship, do not consider the equality absolute. In accordance with the scriptures and the divine utterances of Deśika that teach Śrī's wifehood, her status as qualifier, motherhood, and puruṣakāra (intercession), they understand the equality as somewhat restricted. Because of this twofold dispute, uncertainty arises. The author now begins to remove that uncertainty and examine the nature of Śrī according to the settled doctrine of the glorious Vedāntic teaching: - पत्न्याः पतिवद् ईदृक्त्वम् अस्ति नेति निरूप्यते ॥
+</details>
+
 </details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
-<details><summary>मणिदीपिका - अवतारिका</summary>
+<details><summary>श्रीशैलेशः - अवतारिका</summary>
 
 तादृशसंशयविधूननपूर्वकं श्रीमत्-त्रय्यन्तार्थ-सिद्धान्त-रीत्या श्री-स्वरूपं शोधयितुम् उपक्रमते -
 </details>
@@ -226,21 +365,31 @@ In this Appendix the text of the **Puruṣakāra Mīmāṁsā**, along with the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+It will be examined whether the wife possesses these characteristics in the same way as her husband.
+</details>
+
 <details><summary>मूलम्</summary>
 
 पत्न्याः पतिवद् ईदृक्त्वम् अस्ति नेति निरूप्यते ॥
 </details>
 
-<details><summary>मणिदीपिका</summary>
+<details><summary>श्रीशैलेशः</summary>
 
 पतिवद् ईदृक्त्वं पत्युर्यादृशमसङ्कुचितं निरपेक्षञ्च जगज्जनकत्वं तथाविध-प्रपत्तव्यत्वमुपायत्वञ्चेत्यर्थः ।
+</details>
+
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+“These characteristics in the same way as her husband” means unrestricted and independent causation of the universe, like that of the husband, together with a correspondingly unrestricted status as the one to whom surrender is made and as the means [to liberation]. The author now presents the pūrvapakṣa, the opposing view.
 </details>
 
 </details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
-<details><summary>मणिदीपिका - अवतारिका</summary>
+<details><summary>श्रीशैलेशः - अवतारिका</summary>
 
 पूर्वपक्षम् अत्र उद्भावयति -
 </details>
@@ -256,6 +405,11 @@ In this Appendix the text of the **Puruṣakāra Mīmāṁsā**, along with the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+Lakṣmī is the cause of the universe, and is to be approached in surrender just like the Refuge. She also grants liberation directly. On the basis of scriptural statements and other evidence asserting her equality with her husband, some say that this is the doctrine of Vedānta Deśika.
+</details>
+
 <details><summary>मूलम्</summary>
 
 कारणं जगतो लक्ष्मीः प्रपत्तव्या शरण्यवत् ॥ ४ ॥  
@@ -263,7 +417,7 @@ In this Appendix the text of the **Puruṣakāra Mīmāṁsā**, along with the 
 त्रय्यन्त-देशिकस्यायं सिद्धान्त इति केचन ॥ ५ ॥
 </details>
 
-<details><summary>मणिदीपिका</summary>
+<details><summary>श्रीशैलेशः</summary>
 
 [[P7]]
 
@@ -273,11 +427,18 @@ In this Appendix the text of the **Puruṣakāra Mīmāṁsā**, along with the 
 ऊचुरित्यन्ये वदन्त्यन्ये ।
 </details>
 
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+Others, however, respond to this claim. The phrase “like the Refuge” is to be connected with everything asserted here. The proponents of the prior view intend the following: Lakṣmī is, without restriction, the cause of the birth and other processes of the entire universe. She is the one to whom the burden of protection is entrusted and accepted, a protection which, by first removing punishment, culminates in complete experience and uninterrupted service. Likewise she is the means, in that she grants liberation consisting of complete experience culminating in uninterrupted service, after removal of punishment. They infer this from the resemblance between the statements of her universal lordship and those about the Lord. The transcript records a manuscript variant for the connecting words: ऊचुरित्यन्ये वदन्त्यन्ये ।
+
+Translation of the variant: “Some said so; others speak otherwise.” The author next reveals his established conclusion.
+</details>
+
 </details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
-<details><summary>मणिदीपिका - अवतारिका</summary>
+<details><summary>श्रीशैलेशः - अवतारिका</summary>
 
 सिद्धान्तम् उद्घाटयति -
 </details>
@@ -293,6 +454,11 @@ In this Appendix the text of the **Puruṣakāra Mīmāṁsā**, along with the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+Others reply here, declaring the doctrine of the teacher of the summit of the three Vedas: It is the Lord of Śrī alone who is the cause of the universe and the one to whom surrender should be made for liberation. The wise say that he is the protector and, together with Śrī, the goal to be attained.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अत्र प्रतिवदन्त्य् अन्ये त्रयी-मौलि-गुरोर् मतम् ।  
@@ -300,7 +466,7 @@ In this Appendix the text of the **Puruṣakāra Mīmāṁsā**, along with the 
 रक्षकश् च श्रिया सार्धं प्राप्यश् चेति विपश्चितः ॥ ७ ॥
 </details>
 
-<details><summary>मणिदीपिका</summary>
+<details><summary>श्रीशैलेशः</summary>
 
 [[P8]]
 
@@ -347,11 +513,18 @@ In this Appendix the text of the **Puruṣakāra Mīmāṁsā**, along with the 
 [^8_1]: MS MT. bob reads after this, the following:
 </details>
 
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+In the words “the Lord of Śrī alone,” the restrictive particle “alone” excludes another being who possesses causality and the other attributes in a manner completely identical to his. By contrast, Śrī is established through authoritative evidence and tradition as eternally existing for the sake of her husband, as Mother, and as possessing a nature consisting solely of grace. Therefore she cannot, like her husband, be the cause of the birth and other processes of the entire universe; nor can she, just like him, be the one to whom surrender is made; nor can she be the means in precisely the same sense of directly conferring liberation. There is, however, no difficulty in her being the goal to be attained in the same sense as he, since no restricting consideration applies there. Although Śrī, as a qualifier of the Lord, participates in gracious actions such as the creation of the world, because she does not punish she cannot take part in such actions as the creation of hell and similar realms insofar as they are acts of punishment. Thus she cannot be the cause of the birth and other processes of the entire universe in an unrestricted sense. For the same reason—her absence of punitive activity—she may indeed be the one who receives the entrusting of responsibility with respect to benefits constituted solely by grace. She cannot, however, be its recipient with respect to benefits that include the removal of punishment. In the same way, she can be the means insofar as the means is understood as the conferring of benefits constituted by grace alone; she cannot be the means insofar as it consists of conferring benefits involving the removal of punishment. As for being the goal to be attained, which consists in being the object of service, she can certainly possess it equally with her husband, since no obstacle involving punishment arises. This is the intention of the advocates of the established conclusion. All the Lord's activities—creation, preservation, dissolution, and liberation of the whole universe— include the element of punishment; taken together and in their completeness, they constitute the distinguishing definition of Brahman. Hence these cannot belong to Śrī in the same way. This is the point. Thus end [the remarks on] verse 7.
+
+Continuation: verses 8–42 (manuscript numbering) The root readings and numbering below follow the uploaded Sanskrit transcript; the online root-text edition has some different verse divisions and readings. Sanskrit phrases have occasionally been rejoined where transcript line breaks split a compound. The English translation of Śrīśaileśa’s commentary is kept distinct from Nārāyaṇa Muni’s root verses.
+</details>
+
 </details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
-<details><summary>मणिदीपिका - अवतारिका</summary>
+<details><summary>श्रीशैलेशः - अवतारिका</summary>
 
 "तत् सर्वं श्रियो ऽपि साधारणतया विवक्षितमिति [[याबुन्नाङ्गी- क्रियते|यावन् नाङ्गीक्रियते]] तावद् उक्त-दोषो न निस्तीर्यते"[^11_3] इत्यन्तेन कृत्स्न-जगद्व्यापार-योग-कारणत्वादि-लक्षण-सर्व-नियन्तृत्वाभावम् एव सोपपत्तिकं श्रियः प्रतिपादयति -
 
@@ -368,13 +541,18 @@ In this Appendix the text of the **Puruṣakāra Mīmāṁsā**, along with the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+Only the embodied Ruler, having entered within all beings, can undertake creation and the other activities following the resolve, “May I become many.”
+</details>
+
 <details><summary>मूलम्</summary>
 
 अन्तः प्रविश्य सर्वेषां नियन्तुर्हि शरीरिणः ।  
 "[[बेह्स्यामिति|बहु स्याम् इति]]" सङ्कल्प-पूर्व-सृष्ट्यादि-सम्भवः ॥ ८ ॥
 </details>
 
-<details><summary>मणिदीपिका</summary>
+<details><summary>श्रीशैलेशः</summary>
 
 नामरूपविभागानर्ह-निखिल-चेतनाचेतनाधिष्ठातृतया अन्तः प्रविश्यावस्थितस्य परमपुरुषस्य शरीरिणः विविध-विचित्र-स्थिर-[[नसरूपेण|चर-रूपेण]] "[[बहुस्थांमिति|बहु स्याम् इति]]" सङ्कल्प-पूर्वक-[[मुरनर-|सुर-नर-]]नारकि-तिर्यक्-स्थावरादि-भेदभिन्न-सृष्ट्यादि-सम्भवः इत्य् अर्थः ।
 
@@ -389,11 +567,16 @@ In this Appendix the text of the **Puruṣakāra Mīmāṁsā**, along with the 
 [^11_1]: cf. Opening Verse "अखिल भुवनजन्म..." of Rāmānuja's Sribhāṣya.
 </details>
 
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+Preliminary discussion introducing verse 8. The text first cites two stanzas which will recur below in their proper place: श्रुतौ शारीरके सूत्रे श्रीभाष्ये गद्यसारयोः । स्तोत्रेषु तत्तद्-व्याख्यासु कारणत्वादि न श्रियः ॥ — “In revelation, the Śārīraka-sūtras, Śrī-bhāṣya, the Gadyas and the Sāra, hymns and their commentaries, causality and such [defining attributes] are not Śrī's”; and रहस्यत्रयसारादेर् व्याख्यानेषु निरूपकैः । अर्वाचीननिबन्धेषु सञ्चिन्त्यो ऽर्थः क्वचित् क्वचित् ॥ — “In explanations of the Rahasyatrayasāra and other recent works, interpreters must examine certain matters carefully.” Some have argued [in the Śrītattvasiddhāñjana] as follows: “The differences in His essential nature are expounded through truth, knowledge and the like, through the six attributes and innumerable auspicious qualities, and through His five forms beginning with the supreme and the vyūha. The differences in His functions are creation, preservation, destruction, and the granting of liberation to the whole world. Until all these are acknowledged as common to Śrī as well, the previously mentioned difficulty cannot be escaped.” Having earlier said that the objections “Since infinity, causation of the world, and the like are definitions of Brahman, how can they belong to Her?” would be answered later, that author answers: “The definition of the Lord here is merely the capacity for the production and so on of the entire universe. The definition of Brahman, however, is the complete performance of creation, preservation, destruction and the other operations, not the capacity alone.” In the section concerning the five meanings (arthapañcaka), the sūtras जन्माद्यस्य यतः — “From whom the origin and the rest of this [world proceed]” [Brahma-sūtra 1.1.2] and लोकवत् तु लीला-कैवल्यम् — “But it is mere sport, as in ordinary life” [2.1.33] are adduced; the world-operation described as divine sport is to be understood as the distinguishing mark. Thus the operation, not mere capacity, is called the mark of Brahman. Likewise जगद्व्यापारवर्जम् — “Except for the operation of the world” [4.4.17] denies to liberated beings the world's operation, which is characteristic of Brahman. The Śrī Gītā-bhāṣya also says that neither the liberated nor even the eternally free possess world-operation and the granting of liberation as defining Brahman. In the scriptural sentence यतो वा इमानि भूतानि — “From whom, indeed, these beings are born” [Taittirīya Upaniṣad 3.1], which is the subject of the origin-sūtra, the natural force of the words, without restriction, embraces the entire work. Thus the whole of it is Brahman's distinguishing characteristic. That completeness must be intended to avoid the definition applying over-broadly to the four-faced Brahmā and others; the commentaries also employ words such as “entire.” Even if creation, preservation and destruction are each separately proposed as definitions, each must be taken in its completeness to exclude those subordinate beings. Consequently, Lakṣmī may have the capacity for the origin and the other operations of the universe without that capacity constituting the distinguishing mark of Brahman. The entire work, including the dispensing of punishment, belongs to Brahman; it cannot belong to the Goddess, who has no punitive function. Hence the definition does not improperly extend to Her. Even when creation and other functions are taken separately, She does not perform the birth and maintenance of hell-dwellers or individual destruction, so no improper extension arises. Accordingly, the quoted writer's own discussion, beginning with the “separate functions” of creation, maintenance, destruction and liberation, establishes with reasons that Śrī lacks unrestricted all-governing activity involving the entirety of cosmic operations. The author now explains why. Gloss of verse 8. The Supreme Person has entered within and abides as the indwelling possessor of the entire realm of conscious and unconscious beings, before their names and forms have been differentiated. From His resolve बहु स्याम् — “May I become many,” proceed the manifold creations: divine, human, hellish, animal and stationary beings, moving and unmoving, in all their strange varieties. The particle hi affirms that this is well established. All the Vedānta statements teach it, as in सद् एव सोम्येदम् अग्रे आसीत् — “Dear one, Existence alone was this in the beginning” [Chāndogya Upaniṣad 6.2.1]; तद् ऐक्षत बहु स्यां प्रजायेय — “It considered: May I become many; may I be born” [6.2.3]; सो ऽकामयत बहु स्यां प्रजायेय — “He desired: May I become many; may I be born” [Taittirīya Upaniṣad, citation as supplied]; and एको देवो बहुधा निविष्टः — “The one God has entered in manifold ways” [Yajur Āraṇyaka 3.14.1]. Śrī, on the other hand, cannot perform the whole universe's creation in its mixture of chastisement and grace according to each being's karma: she cannot take part directly in creating hell and similar punitive conditions. Thus she cannot be the controller of the entire processes of creation, preservation, destruction and liberation in the same unrestricted sense. The objection arises: since Śrī is present in the causal passages under words such as śraddhā and svadhā, and since the revelation अस्येशाना — “She is ruler of this [world]” — and similar texts teach her rulership and having all things as her body, why may she not be the complete cause of the universe like her husband? The next verse answers.
+</details>
+
 </details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
-<details><summary>मणिदीपिका - अवतारिका</summary>
+<details><summary>श्रीशैलेशः - अवतारिका</summary>
 
 ननु कारणत्व-प्रकरणे श्रद्धा-स्वधा-शब्दाद्यभिहितायाः श्रियः सन्निधेः सद्भावात्, अस्येशानेत्यादि-श्रुतिप्रतिपन्नतया नियन्तृत्व-सर्वशरीरत्वादीनां सम्भवाच् च, श्रियः पतिवत् निखिल-जगत्कारणत्वादिकं कथं न स्यात् इत्य् अतः आह -
 </details>
@@ -408,13 +591,18 @@ In this Appendix the text of the **Puruṣakāra Mīmāṁsā**, along with the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+In the scriptural section on causality, Śrī is not present [in the same primary capacity as her Lord]; nor does scripture teach her embodiment of all things and governance of the world [in the identical sense].
+</details>
+
 <details><summary>मूलम्</summary>
 
 कारणत्व-प्रकरणे श्रियो नास्त्य् एव सन्निधिः ।  
 नापि सर्व-शरीरत्व-जगन्नियमने श्रुते ॥ ९ ॥
 </details>
 
-<details><summary>मणिदीपिका</summary>
+<details><summary>श्रीशैलेशः</summary>
 
 इति ।
 
@@ -470,11 +658,18 @@ In this Appendix the text of the **Puruṣakāra Mīmāṁsā**, along with the 
 [^12_1]: Chand. Up. VI.2.1.
 </details>
 
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+After “in the passages dealing with causality,” understand the unexpressed qualification “like her husband.” This is required by the announced subject, - पत्न्याः पतिवद् ईदृक्त्वम् अस्ति नेति निरूप्यते — “It is being examined whether the wife possesses these qualities in just the way the husband does.” Śrī is indeed present in those causal passages through words such as śraddhā and svadhā, but not as their primary subject. When commenting on श्रद्धया देवो देवत्वम् अश्नुते — “Through Śraddhā the God enjoys his divine condition” [Taittirīya Brāhmaṇa 2.8.9], the teachers explain: “For the supreme deity, play and the like are performed in company with his beloved. This interpretation is firmly grounded.” They add such expressions as यस्या वीक्ष्य मुखम् — “Looking upon her face”; अङ्गीकारिभिर् आलोकैः — “By glances conferring acceptance”; and क्रीडसि श्रीसमक्षम् — “You play in Śrī's presence.” Since the explanation concerns cooperation, Śrī is identified as a qualifier of the Lord, not as the principal referent. So too with the second half of the verse, “Nor does scripture teach her possession of all things as her body and government of the world”: the qualification “in the same way as her husband” continues to apply. Revelation certainly speaks of her universal governance and of all things as her body. But the Mother, being free from the punitive disposition, cannot govern the whole world by operations of both chastisement and grace exactly as her husband does. Therefore the possession of everything as her body, when defined in terms of unrestricted cosmic control, cannot be ascribed to her. Another account of this universal embodiment is indeed admissible: as the one to whom the entire universe belongs, she supports the things that have their existence in her; nothing contradicts this. The intention is this. The Supreme Person, described in the Antaryāmi-brāhmaṇa and elsewhere as the Self of all and the ruler of all, dwells within each knower and dispenses chastisement or grace in accordance with the good and evil actions of each. Śrī, who qualifies him, likewise dwells within each as indwelling self and provides benevolent regulation according to the beings' meritorious acts, but not punitive governance. She nevertheless has the power for the latter. As will be stated: शक्तिः श्रियो ऽस्ति नेच्छा — “Śrī has the power, not the will” [verse 41]. Her exclusively gracious nature, motherhood and mediating office (puruṣakāra) are established by scripture; the traditional statement concerning the distinction present from the beginning supports the same arrangement. One might suppose that the teachers, when discussing svadhā, denied Śrī any place in these passages because they did not explicitly give her causality. In the explanation of आनीदवातम् — “[That One] breathed without air,” they first entertain whether svadhā signifies Lakṣmī and implies that Brahman's life depends upon her. They first resolve the doubt by explaining the elements of the word as expressing existence dependent on none else. Then, accepting its reference to Lakṣmī in the sense of cooperation, they read its grammatical construction as expressing subjection to love, as in the Rāmāyaṇa's तेनेयं स च धर्मात्मा मुहूर्तम् अपि जीवति — “Through him this lady lives, and that righteous man lives through her, even for an instant” [Sundarakāṇḍa 15.25, reference as supplied]. Thus स्वधया आनीद् — “He breathed through svadhā” — does not attribute independent causality to Śrī. This is what our teacher means by the [later] lines - स्वधायाः श्रीत्वम् आश्रित्य तदधीना प्रभोः स्थितिः । निरस्ता, कारणत्वं तु श्रियो नोक्तं न शङ्कितम् ॥ —
+
+“When svadhā was taken to mean Śrī, the alleged dependence of the Lord's continued existence upon her was rejected; Śrī's causality was neither asserted nor even suggested.” Consequently there is no dispute that Śrī is present as a cooperating qualifier. Yet it is precisely the nature of that qualifying Śrī—dependent, exclusively gracious and so forth—that prevents her, despite this presence, from performing the whole of cosmic activity and being a cause in absolutely the same sense as her spouse. To make her qualifying status explicit, the next verse is given.
+</details>
+
 </details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
-<details><summary>मणिदीपिका - अवतारिका</summary>
+<details><summary>श्रीशैलेशः - अवतारिका</summary>
 
 तावतापि विशेषण-भूत-श्री-स्वरूप-परामर्शे पारतन्त्र्यानुग्रहैक-स्वभावत्वादिलाभेन [[निखिलजगन्धा- पाराद्ययोगेन|निखिल-जगद्व्यापाराद्ययोगेन]] पति-तुल्य-कारणत्वादिकं न सम्भवतीति भावः । अत एव विशेषणम् आह -
 </details>
@@ -489,13 +684,18 @@ In this Appendix the text of the **Puruṣakāra Mīmāṁsā**, along with the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+That embodied One, by whose resolve the creation of the world is taught, shines forth as the principal object of contemplation, marked by the feet of Śrī.
+</details>
+
 <details><summary>मूलम्</summary>
 
 यत्-सङ्कल्पाद् जगत्-सृष्टिर् श्रूयते यत्र देहिनि ।  
 समाधाव् एक-लक्ष्यं तत् भाति श्रीपद-लालितम् ॥ १० ॥
 </details>
 
-<details><summary>मणिदीपिका</summary>
+<details><summary>श्रीशैलेशः</summary>
 
 इति ।[^15_4]
 
@@ -628,11 +828,30 @@ In this Appendix the text of the **Puruṣakāra Mīmāṁsā**, along with the 
 [^15_1]: CSB, pp. 10-11.
 </details>
 
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+“In that embodied One” means in the Supreme Person who possesses as his body all conscious and unconscious things in the state in which their names and forms are not yet distinct, and who has a divine, auspicious body radiant with unsurpassed excellence. “By whose resolve” means by the resolve of that Supreme Person. “Creation” also indicates preservation and destruction; the moving and stationary worlds are created, sustained and dissolved by Him. “That” refers to His nature distinguished by the divine, auspicious form and its unsurpassed radiance, which is the cause of the whole universe's birth. Supply “of the yogins” after “in meditation.” “One object” means the principal object: although individual auspicious attributes specified for each vidyā, His pure nature, His divine form and particular locations such as the solar orb may be objects of contemplation, Brahman Himself is primary as the substantive that they qualify. “Marked by Śrī's feet” means bearing the red lac from the lotus of her foot.
+
+This establishes Śrī as a qualifier of the Lord in His states of cause, object of worship, means and goal. Her particular usefulness, according to the actual powers and nature of things, is her participation in gracious acts of creation and the like, her acceptance of the responsibility for bestowing the result of complete experience, and the bestowal of complete experience consisting exclusively of grace. If asked what establishes this restriction, the answer is simply the established distinction. Here the verse of the teacher beginning यत्सङ्कल्पाद् भवति कमले — “O Kamalā, by whose resolve it comes to be” [Śrīstuti 4] is contemplated. The locative “in that embodied One” points to the transition from the state in which the Supreme Person comprises undifferentiated conscious and unconscious realities to their differentiated names and forms, by the analogy of Vāmana becoming Trivikrama. Some modern writers object: “Passages with svadhā, and statements such as श्रद्धया देव — ‘The God [acts] through Faith,’ as explained in the Bhagavadguṇadarpaṇa and the Catuḥślokī-bhāṣya, establish her presence in causal passages. The Goddess accompanies her husband's creative sport. Scripture does not name her separately because she is included in her husband, just as radiance is included in the radiant one.” [The transcript contains a compressed, partly disordered quotation at this point.] They conclude that to deny her presence is objectionable. This is incorrect. Our teachers' phrase “Śrī is not present” has repeatedly been explained as denying her principal presence while admitting her subordinate presence as his qualifier. The present verse itself states her presence in precisely that capacity. The earlier teachers say तदन्तर्भावात् त्वां न पृथग् अभिधत्ते श्रुतिर् अपीति — “Because you are included in Him, even revelation does not mention you separately” [Śrīguṇaratnakośa 28]; that likewise means that she is not independently or principally named, not that she is altogether absent. Further, what does “participation” mean when earlier writings speak of Śrī's participation in the husband's sports of creation? Is it participation in every cosmic operation, or in some operations? The first cannot apply to a Mother free from punishment. The second is admitted by our teachers, who accept her participation in gracious cosmic operations. Mere power is not enough to establish jointly performing an act; power signifies capability, whereas the same performance cannot be attributed to two merely because both are capable. Opponents accept in her only the capability to give birth to the universe; their statements of her world-maternity must accordingly mean this capability, not every world-operation, for in the actions of the divine couple complete identity is unavailable. If both have a causal role in liberation, how is the giving of liberation a defining attribute of Brahman in the Tattvatīkā? Just as both may possess causality of the world while the complete operation of the universe remains Brahman's mark, so both may have a part in granting liberation while the complete action of granting it remains that mark. In explaining जन्माद्यस्य यतः — “From whom the world's origin and so forth proceed,” the teachers themselves clarified that the defining attribute is the actual operation. The sentence यतो वा इमानि — “From whom these [beings] ...” also extends to liberation. Since Śrī does not perform every stage of granting it, the definition is not improperly extended to her. This work has already explained the special role of Śrī as qualifier; her manner of participating in the entire operation will be treated later in the words वल्लभा प्रीतिम् उद्दिश्य तत्तल्लीला हरेर् अतः । तदन्वयोक्तिर् अप्य् अस्याः न विरुद्धेति देशिकाः — “Hari's acts are sport undertaken for the pleasure of His beloved; hence the teachers say that mention of her involvement in them is not inconsistent” [verses 26–27]. The line stating that the supreme God's sport takes place accompanied by His beloved and is consequently established is an account of this type of participation by a qualifier. The teachers support it by यस्या वीक्ष्य मुखम् — “Looking upon her face,” अङ्गीकारिभिर् आलोकैः — “By approving glances,” and क्रीडसि श्रीसमक्षम् — “You sport before Śrī.” Some argue that the words “and they say” (āhuś ca) before those citations introduce a different interpretation of the śraddhā revelation, not agreement with the preceding explanation, because the other interpretation is different and because “as they say” was not employed; the conjunction ca, they contend, is additive. This is unconvincing. If Śrī could be said to participate directly in every operation, one might say that another interpretation had to supply her role. But since her absence of punishment prevents such direct participation, a different account is needed—and that is exactly the earlier teachers' account. There is thus no demonstrated difference of meaning. “And they say” readily introduces corroboration of what was just stated. Nor is the formula “as they say” compulsory for corroborating quotations. Thus, in Āḷavandār's thirty-seventh Stotraratna stanza जगत्-समस्तं यदपाङ्ग-संश्रयम् — “The whole world rests upon whose sidelong glance,” in the Śrīvaikuṇṭha-gadya, in स्वस्ति
+
+श्रीर् दिशतात् — “May Śrī grant well-being” [Śrīstava 1], and in the citation शान्ताङ्गार इवादित्यम् — “Like a sun resembling cooled embers” [Ātmasiddhi, citation as supplied], other forms are used. Even in this Catuḥślokī discussion, the lines पितेव त्वत्प्रेयान् — “Your beloved is like a father” and माता तद् असि नः —
+
+“Therefore you are our mother” are cited as corroboration without the particle yathā. Since the two sets of words agree in meaning, the conjunction may also bear an emphatic sense; it does not prevent corroboration. Here “participation” should accordingly be understood as the Lord's entire work undertaken for the beloved's pleasure in the sense previously established. This explains why the author will next say that all activities of the world, taken together, are the marks of Brahman. He anticipates the verses on the Tattvatīkā [the transcript here quotes their text ु ु भर् उपास्यता । मोक्ष-प्रदत्वं त्रय्यन्त-प्रधान-प्रतिपाद्यता ॥ — before its numbered appearance]: समस्त-कायर्तु-हे तत्ु वं मुमक्ष
+
+“Being the cause of every effect, the object of worship of seekers for liberation, the giver of liberation and the chief referent of Vedānta”; श्रीपतित्वञ्चाद्य-पद्ये परमप्राप्यतेति च । ब्रह्मणो लक्षणानीति तत्त्वटीका-कृतो जगुः ॥ — “Being Śrī's husband and the supreme attainable end: the authors of the Tattvatīkā call these Brahman's marks”; कारणत्वादि-लक्ष्माणि ब्रह्मत्व-श्रीपतित्व-वत् । पति-मात्राश्रयाणीति लक्षणाभिज्ञ-निर्णयः ॥ — “The distinguishing characteristics beginning with causality belong to the husband alone, like Brahmanhood and being Śrī's husband”; and ब्रह्मत्व-श्रीपतित्वे हि वर्तेते पुरुषोत्तमे । वल्लभा प्रीतिम् उद्दिश्य तत्तल्लीला हरेर् अतः ॥ तदन्वयोक्तिर् अप्य् अस्याः न विरुद्धेति देशिकाः — “For Brahmanhood and being Śrī's husband are in the
+
+Supreme Person; His sports are for His beloved's delight, and therefore speech of her participation is not inconsistent.” [The preliminary quotation's numbers differ from the corresponding numbered verses 23–27 below.] Accordingly the claim is that Śrī does not possess causality, worship-worthiness or liberating agency in the sense of the defining characteristics of Brahman. It is not the claim that scripture and the Śārīrakasūtras never mention her as a qualifier when they present the Supreme Person as cause, worshipped object, means or goal. The present verse expressly affirms that qualifying relationship, established by evidence and tradition, in all states of the Lord. Some critics reply: “We ourselves deny to Śrī the defining mark consisting in the entire cosmic activity. Yet your statement ‘causality and the like do not belong to Śrī’ wrongly claims that scripture and the sūtras do not speak of her.” We ask which of several charges they intend. Do they say that we deny even her being a qualifier in these works? That is plainly false: the present verse explicitly names her as qualifier. Do they say that we deny her association with gracious cosmic acts? That too is false: निवसन्तौ नमाम्य् आद्यौ दम्पती जनकौ विधेः — “I bow to the primordial couple dwelling [there], parents of Brahmā” [verse 2] expressly recognizes her role in gracious creation. Do they say we deny even her power over all activities? That is refuted by the promised शक्तिः श्रियो ऽस्ति नेच्छा — “Śrī possesses the power, not the will” [verse 41]. If they mean only that we deny her the Brahman-defining activity in full, we accept this, for that is precisely what “causality and so forth are not Śrī's” means. The verse - अन्तः प्रविश्य सर्वेषां [verse 8] argues the same. The Nyāyasiddhāñjana expressly says that being a world-parent, a possessor, a refuge and an attainable goal is common to the couple. Yet its account of “causality” common to both can refer to the capacity for generation, not to identical participation in every operation, since the couple are not identical in that respect. The same text denies that other souls, whether bound or eternally liberated, have this creative power, thus identifying it as an exceptional attribute of the Lordly category. If the Tattvatīkā identifies granting liberation as Brahman's mark, the complete act of conferring liberation is intended there, just as complete world-operation is intended in cosmic causality. The arthapañcaka explanation of the origin-sūtra treats the entire activity as Brahman's mark, and the source sentence यतो वा इमानि includes liberation. Since Śrī does not conduct the entire act of removing obstacles through punishment and subsequently bestowing liberation, that mark is not extended to her. Our opponents' accusation, सिद्धाञ्जनादौ कण्ठोक्तं कारणत्वादिकं श्रियः । अकस्माद् अन्यथा चक्रुः कथं तन् नाति-साहसम् —
+
+“Causality and the like were plainly asserted of Śrī in the Siddhāñjana; how is it not exceedingly rash to alter them without cause?” — is itself rash, betraying failure to notice the distinctions and contradictions in their own assertions. The Nyāyasiddhāñjana predicates the creative capacity of Śrī; the Tattvatīkā predicates the complete work of Brahman. Our teacher has denied only the latter, explicitly preserving the former. Thus creation following बहु स्याम् — “May I become many,” is not denied of the Lord. The allegation reverses our teacher's position while confusing ability with performed activity. A reading of the Catuḥślokī-bhāṣya also does not give Śrī the unrestricted causality and liberation-giving which are Brahman's marks. Rather it states अत्र स्वामित्व-सौलभ्य-फलदत्व-फलत्वतः । आनुरूप्येण सम्बन्धः श्रीपतौ दर्शितः श्रियः — “Here Śrī's relationship to her Lord is shown, appropriately, in sovereignty, accessibility, bestowal of the fruit, and being the fruit” [Catuḥślokī-bhāṣya on verse 23]. The statement that divine sport is the Supreme Person's with His beloved also expressly accepts Śrī in her qualifying role. The other author's own words say that the entire activity of creation, preservation, destruction and the rest is the identifying mark of Brahman and that such activity is absent in the Goddess who does not execute punishment. Those words illustrate exactly our teacher's view and are manifestly inconsistent with the earlier allegation of unrestricted participation. It appears that the opponent first described complete operation without considering Śrī's motherhood and exclusively gracious nature, but later admitted that they prevent her from undertaking the complete operation. The present author will similarly say: - वृक्षादि-सृष्टि-संहार-शिक्षा-हेतुर् इयम् यदि । अस्याः पुरुषकारत्वं मातृत्वञ्च कथं तदा ॥ — “If she causes the creation and destruction of trees and the like, and punishment, how could she then be mediator and mother?” [verse 14].
+
+Textual note: The transcript reads श्रीपद-लालितम् , while the commentary glosses श्रीपद-लाञ्छितम् (marked by Śrī’s feet), which is also the online root-text reading. The translation follows the commentary’s sense.
+</details>
+
 </details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
-<details><summary>मणिदीपिका - अवतारिका</summary>
+<details><summary>श्रीशैलेशः - अवतारिका</summary>
 
 ननु श्रुति-सूत्र-भाष्य-गद्य-सार-स्तोत्र-तत्तद्-व्याख्यानेषु भगवन्तं प्रति विशेषण-भूतायाः [[श्रियौड पि|श्रियो ऽपि]] ब्रह्मवत् कारणत्वोपास्यत्वोपायत्व-प्रतिपत्तेः श्रियः पतिवत् कारणत्वादिकं न सम्भवतीति कथम् उच्यते इत्य् अतः आह -
 </details>
@@ -647,13 +866,18 @@ In this Appendix the text of the **Puruṣakāra Mīmāṁsā**, along with the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+In revelation, the Śārīraka-sūtras, the Śrī-bhāṣya, the Gadyas, the Sāra, the hymns, and their respective commentaries, causality and the other such [defining attributes] do not belong to Śrī [as they do to her Lord].
+</details>
+
 <details><summary>मूलम्</summary>
 
 श्रुतौ शारीरके सूत्रे श्रीभाष्ये गद्य-सारयोः ।  
 स्तोत्रेषु [[तत्तव्यारव्यासु|तत्तद्-व्याख्यासु]] कारणत्वादि न श्रियः ॥ ११ ॥
 </details>
 
-<details><summary>मणिदीपिका</summary>
+<details><summary>श्रीशैलेशः</summary>
 
 [[P24]]
 
@@ -662,11 +886,18 @@ In this Appendix the text of the **Puruṣakāra Mīmāṁsā**, along with the 
 कारणत्वोपास्यत्वोपायत्व-रूपम् अर्थ-तत्त्वं [[पतिवच्छ्रियः|पतिवच् छ्रियः]] [[श्रुतिसज्ञादिषु|श्रुति-सूत्रादिषु]] न [[प्रतियन्नमित्यर्थः ।|प्रतिपन्नम् इत्य् अर्थः ।]] निखिल-जगत्-सृष्टि-स्थिति-संहार-मोक्षण-नियमनात्मकं हि परमपुरुष-लक्षणत्वादिकं श्रुत्यादिषु सम्प्रतिपन्नम् । तत्र निग्रह-सङ्कल्प-रहितायाः मातुर् असङ्कोचेन न सम्भवतीति भावः । यद्यपि श्रुत्यादिषु क्वचित् क्वचित् श्रियः कारणत्वादि-प्रतिपत्तिर् अस्ति, तथापि अनुग्रहैक-स्वभावत्व-मातृत्वाद्य्-अर्थ-सामर्थ्यानुसारेण सङ्कोचेन नेतव्यम् ।
 </details>
 
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+Question. Since revelation, the sūtras, commentaries, Gadyas, the Sāra, hymns and their explanations also present Śrī, the Lord's qualifier, as a cause, object of worship and means, how can it be said that those roles are not hers as they are her husband's? Verse 11 responds.
+
+The intended meaning is that scripture and the sūtras do not establish her possession of causality, worship-worthiness and saving agency identically with the husband. What they certainly establish as the distinguishing work of the Supreme Person is governing the creation, preservation, dissolution and liberation of the entire universe. The Mother, who entertains no resolve to punish, cannot perform all those acts without restriction. Where causality and such terms are applied to Śrī in revelation and other authorities, they must be construed according to her exclusively gracious nature, motherhood and similar characteristics, with the appropriate restriction.
+</details>
+
 </details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
-<details><summary>मणिदीपिका - अवतारिका</summary>
+<details><summary>श्रीशैलेशः - अवतारिका</summary>
 
 ननु श्रीरहस्यत्रय-व्याख्यानेषु मोक्षप्रदत्व-जगत्-प्रतिष्ठात्व-[[तध्दारकत्व-|तद्धारकत्व-]]तदाधिपत्य-सर्व-नियन्तृत्व-सर्वेश्वरत्व-व्यापकत्वादीनां प्रमाणतः प्रतिपादनात् कथं श्रियः पतिवत् कारणत्वादिकं न सम्भवतीत्य् अतः आह -
 </details>
@@ -681,13 +912,18 @@ In this Appendix the text of the **Puruṣakāra Mīmāṁsā**, along with the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+In the explanations of the Rahasyatrayasāra and similar works, and in more recent treatises, certain meanings must be carefully considered by their expositors.
+</details>
+
 <details><summary>मूलम्</summary>
 
 रहस्यत्रयसारादेः व्याख्यानेषु निरूपकैः ।  
 अर्वाचीन-निबन्धेषु [[सञ्चिन्त्योर्थिः|सञ्चिन्त्यो ऽर्थः]] क्वचित् क्वचित् ॥ १२ ॥
 </details>
 
-<details><summary>मणिदीपिका</summary>
+<details><summary>श्रीशैलेशः</summary>
 
 इति ॥
 
@@ -726,6 +962,15 @@ In this Appendix the text of the **Puruṣakāra Mīmāṁsā**, along with the 
 [^24_1]: Quoted from Catuḥślokī Bhāṣya, p. 12.
 </details>
 
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+Question. The expositions of the three mysteries attribute to Śrī, on the authority of scriptural passages, the granting of liberation, the world's foundation and support, supremacy over it, government of all, sovereign lordship, omnipresence and the like. Why, then, deny that she possesses causality like her husband? This verse replies. Granted, such works teach her governance of all. But what precisely is meant by government? If it means controlling the being, continuance, action and distinctions of every conscious and unconscious thing, that unrestricted control cannot belong to the Mother who does not punish. It would require her to administer punishment also. Similarly the giving of liberation involves the removal of punishments already incurred, and so restriction is necessary in that component of its meaning. The components requiring discrimination elsewhere will be considered in due course. The words “some meanings require reflection here and there” signify that the later expositions sometimes set out such claims without the necessary examination. The stated objection is therefore resolved. It has already been explained how Śrī, as the Lord's qualifier, is involved in the whole of His worldwork through the sense of cooperative involvement derived from the Vedic statement about śraddhā. For in interpreting that statement's meaning, the earlier teachers cited with “and they say” utterances that agree with their explanation. Accordingly Śrī is not the bearer of the Brahman-defining causality and granting of liberation involving every part of cosmic activity. The Catuḥślokī-bhāṣya says: अत्यन्तं साम्यम् अप्य् अस्यां दृष्टान्त-स्वरसागतम् । स्थाप्यं , नियत-निर्बाध-पत्नीत्वाद्य्-अविरोधतः ॥ — “Even the utmost likeness suggested naturally by the example must be maintained without contradicting her assured and unobstructed wifehood and the rest” [page 12]. The Śrī Sāttvata states तस्य शक्तिद्वयं तादृग् अमिश्रं भिन्न-लक्षणम् — “His two powers are of that kind, unmixed and distinguished by different characteristics.” This difference likewise must be understood consistently with wifehood as established in the Veda, tradition and the sequence of the relevant passages. The commentator continues the citation: just as a liberated soul's utmost equality with the Lord, though taught by revelation, excludes the Lord's operation of the universe according to जगद्व्यापारवर्जम्
+
+— “Except for cosmic activity,” so also here the two have different distinguishing characteristics. The source itself says “different in characteristics,” and cites पितेव त्वत्प्रेयान् ... माता तद् असि नः — “Your beloved is like a father ... you, therefore, are our mother.” Without recognizing this, the frequently taught approach to God through her mediation would be difficult to explain.
+
+The statement यथा सर्वगतो विष्णुः तथैवेयम् द्विजोत्तम — “As Viṣṇu is all-pervading, so is she, best of twice-born men” [Viṣṇu Purāṇa 1.8.17] suggests an extensive resemblance. Does that resemblance cover every Brahman-defining attribute, including the unrestricted origin of the whole universe, or does it cover attributes other than those? The first would imply independence and a punitive disposition, and thereby undermine wifehood, subordination to the husband, motherhood, unconditional affection and advocacy. The second is therefore required. “Different in characteristics” distinguishes the Lord's fatherly power, awe and authority to punish from Śrī's motherly unbounded affection and advocacy. With no punitive responsibility she cannot be the unrestricted cause of all activities; no one disputes her power in relation to them or her participation in gracious activities. Even if a writer grants that the word “Brahman's marks” expressly excludes those marks from the Goddess, this does not harm our position, for we have never admitted that she bears the mark of every cosmic operation. Those who say “the Lord's characteristics are common to the couple” and criticize our teacher must themselves, when explaining the Catuḥślokī-bhāṣya on the utmost likeness of liberated souls, concede that the whole defining operation is not present in Śrī. Whether the intention to bestow complete enjoyment belongs to the Lord alone or the Lord with His wife should be decided according to the relevant authority. In any case there is no conflict with her beneficent role in the Vaiṣṇava path. Since she does not punish anywhere, her granting of liberation is the conferring of consummate experience ending in uninterrupted service, not the removing of all impediments—such as the punishment incurred by beginningless transgressions of command—followed by the granting of that experience. That complete removal belongs specifically to the Lord, as is stated in the Tattvatīkā and elsewhere. The language that she accompanies the Lord's essential form and embodiments and is herself principally attainable indicates that, like Him, she is a principal goal. Even when the meaning of the first verse is recalled, the expression चिदचिद्वस्तुशेषिणे — “To Him to whom conscious and unconscious things belong as dependents” [Vedārthasaṅgraha, introductory verse] shows that the unrestricted sovereignty of the first chapter of the Śārīraka is the Lord's. [The transcript's prose breaks across the following verse.]
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - १३ प्रपन्नपारिजाते</summary>
@@ -736,13 +981,18 @@ In this Appendix the text of the **Puruṣakāra Mīmāṁsā**, along with the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+Nor does the Prapannapārijāta assert [her] causality and the other [attributes]; it describes the work of her mediating advocacy (puruṣakāra) as connected with the act of entrusting oneself (nyāsa).
+</details>
+
 <details><summary>मूलम्</summary>
 
 प्रपन्न-पारिजाते च कारणत्वादि नेरितम् ।  
 उक्तं पुरुषकारस्य कार्यं न्यास-दशान्वयि ॥ १३ ॥
 </details>
 
-<details><summary>मणिदीपिका</summary>
+<details><summary>श्रीशैलेशः</summary>
 
 इति ॥
 
@@ -767,11 +1017,21 @@ In this Appendix the text of the **Puruṣakāra Mīmāṁsā**, along with the 
 [^27_1]: See PM, Kārikā No. 48.
 </details>
 
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+Though Śrī qualifies the Lord, the unrestricted causal characteristics do not apply to her; accordingly the great teacher Śrī Vātsya Varadācārya did not ascribe that Brahman-defining causality of the entire universe to her in the Prapannapārijāta, since doing so would conflict with the nature of the matter. He did expressly describe her office of puruṣakāra in the course of the act of surrender. Hence the words “the mediator's function connected with the performance of nyāsa.” The Prapannapārijāta says: अपराधै क-सक्तानाम् अनहार्तुणां चरं नृणाम् । भर्तुर् आश्रमणे पूर्वं स्वयं पुरुषकारताम् । वाल्लभ्येनानुतिष्ठन्तीं वात्सल्याद्य्-उपबृंहिणीम् । उपाय-समये भर्तुः ज्ञान-शक्त्यादि-वर्धिनीम् । भक्तानां भोग-सिद्ध्यर्थं सौन्दर्यादि-विवर्धिनीम् ।
+
+आकार-त्रय-सम्पन्नाम् अरविन्द-निवासिनीम् ।  
+अशेष-जगद्-ईशित्रीं वन्दे वरद-वल्लभाम् ॥
+
+“I bow to the beloved of Varada, dwelling upon the lotus and mistress of the whole universe, endowed with the three forms [of assistance]: for men long devoted solely to offences and unworthy of grace she herself, before they approach her husband, performs the office of mediator through her belovedness, augmenting their appeal with maternal affection and the like; when the means is undertaken, she enhances knowledge, power and the other qualities [manifested] in her husband; and in order that devotees may enjoy their goal she enhances His beauty and the rest.” [Prapannapārijāta 6.23–26, reference as supplied.] “Ruler of the whole universe” indeed speaks of governance and thereby might seem to imply unrestricted causality. But the Mother, who does not punish, cannot regulate both punishment and grace without restriction. We must restrict the punitive component here, and likewise the punitive component of any causality suggested by that word. Consequently the Prapannapārijāta does not assert, either in words or by implication, causality of the whole world containing punitive operations as well. To show why accepting Śrī's causality exactly like her husband's would contradict the meaning, the teacher now presents the creation of trees and other punitive operations as examples.
+</details>
+
 </details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
-<details><summary>मणिदीपिका - अवतारिका</summary>
+<details><summary>श्रीशैलेशः - अवतारिका</summary>
 
 अत एव अर्थ-विरोधं दर्शयति श्रियः पतिवन्-निखिल-जगत्कारणत्वाद्य्-अभ्युपगमे -
 </details>
@@ -786,13 +1046,18 @@ In this Appendix the text of the **Puruṣakāra Mīmāṁsā**, along with the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+If she were the cause of the creation and destruction of trees and the like, and of punishments, how then could she be a mediator and a mother?
+</details>
+
 <details><summary>मूलम्</summary>
 
 वृक्षादि-सृष्टि-संहार-शिक्षा-हेतुर् इयम् यदि ।  
 अस्याः पुरुषकारत्वं मातृत्वञ्च कथं तदा ॥ १४ ॥
 </details>
 
-<details><summary>मणिदीपिका</summary>
+<details><summary>श्रीशैलेशः</summary>
 
 इति ॥
 
@@ -825,11 +1090,16 @@ In this Appendix the text of the **Puruṣakāra Mīmāṁsā**, along with the 
 [^29_1]: PM, Kārikā 41a.
 </details>
 
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+“Trees and the like” includes bushes, creepers and similar stationary forms. “Destruction” here denotes the destruction of individual beings, not a collective dissolution. “Punishment” indicates, by the inexpressibly painful penalties experienced in hell, also the creation of the hellish state itself. If Śrī were, like her husband, the direct cause of the birth of trees, the destruction of individuals and the punishment following the creation of hells, how could she retain both motherhood and the office of puruṣakāra? Motherhood includes unconditioned maternal affection. Mediation denotes a conscious being who, herself free from punitive intention, averts the punishment toward which the Lord is inclined when faced with offenders and brings them into a favorable relationship with Him. These two things cannot be reconciled with directly causing such creation, destruction and chastisement, for the functions specified are widely acknowledged to arise from sin and to be punitive. The mention of trees and similar special cases shows that Śrī's agency in gracious works is admitted. It also seems that her agency in collective creation and dissolution is accepted, since these present no comparable occasion for punitive harm. As the teacher will say, शक्तिः श्रियो ऽस्तु नेच्छा नियन्त्रिका व्यवस्थितिः — “Śrī has the power, but not the will; that is the established rule in governance,” power to undertake even creation and destruction resulting in punishment is admitted. What is denied is that she, just like her husband, actually executes every operation of the universe's creation, preservation and dissolution. This accords unobstructedly with evidence, tradition and the nature of the things involved. Some modern writers object: “It is incorrect to say that the creation of unfavorable states would make her an agent of punishment. Not every creation is unfavorable. Creation is the production of birth; birth is union with a body and consequently an expansion of knowledge. Neither the union nor the expansion is an evil. Even if a body becomes an obstacle in states of intense desire for liberation, at the moment of its first formation it is not one; for a self previously existing almost like unconscious matter, the possession of such a body is a human good.” [Śrītattvasiddhāñjana, pages 20–21.] We reply. Is the claim that every bodily association leads to an expansion of knowledge, and hence is not unfavorable, or that only some bodily associations do? We accept the second: heavenly and human embodiments can expand knowledge. But the first is false. Hellish embodiment does not produce that favorable expansion, and embodiment as a tree or another stationary being brings an extreme contraction of knowledge. How could that not be unfavorable? The reference to intense longing for liberation is also misplaced: that longing belongs to human beings and others who can respond to scripture. Who calls those human embodiments intrinsically unfavorable? The teacher spoke specifically of birth as a tree and the like, not of the cases just defended. Direct production of the former would inevitably imply Śrī's punitive agency. Other writers say: “Even if embodied existence subsequently causes suffering, the Mother may intend it, since what is improper for her is directly intending suffering and its specific causes, not being its remote cause. Otherwise her permission and prompting in creation must also be excluded. The experience of a hell-body is unfavorable, so she does not intend that. If creation of unfavorable conditions is conditioned by karma, the fact that it is not a fault establishes her special excellence.” These remarks also fail to answer the objection. We never argued that her creating something would constitute punishment merely because suffering follows it indirectly. We said that making the birth of trees, individual destruction and the formation and punishments of hell directly belongs to punitive activity. The distinction between immediately intending pain and being a remote cause does not explain away that point. Nor does admitting her permission or prompting in a manner compatible with the Lord's twofold activity force us to admit her direct execution of punitive acts. The opponents themselves admit her permission in contexts where they deny her direct creation of hells; they thus have no basis for refusing our parallel distinction. If they say that scripture establishes both her absence of punishment and her permission and inspiration in creation, so that her direct punitive intention must be denied while remote participation can be admitted, the same solution is available to us. If they claim even her permission in punitive creation is impossible, we can distinguish types of permission just as the authorities distinguish types of involvement; but neither alternative establishes the direct punitive agency denied by the teacher. Appealing to the fact that the creation of adverse states is conditioned by the creatures' karma likewise does not supply a peculiar virtue to the Mother: the Lord too punishes in accordance with karma. Far from refuting our position, that move accepts it by refusing her unrestricted punitive activity. Some say instead: “Her agency is not appropriate in individual saṃsāric acts, but it is unobstructed in cosmic creation and dissolution, since individual souls then sleep, as it were, and no harm arises. Moreover, to deny her punitive agency does not remove universal causal capacity, for the power is still present.” This is not a refutation. Our teacher did not say that she cannot act in any worldly function, or that she cannot participate in aggregate creation and dissolution, or that she lacks the requisite power. He said that she cannot actually be the unrestricted cause of the creation and rest of the whole universe like her husband. His later admission of power even for punishment confirms the distinction. By admitting such power, critics have not established identical performance of the acts; indeed their own admission leaves our teacher's conclusion intact.
+</details>
+
 </details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
-<details><summary>मणिदीपिका - अवतारिका</summary>
+<details><summary>श्रीशैलेशः - अवतारिका</summary>
 
 'ननु' शास्त्रेषु 'सर्व-लोक-महेश्वरी नियन्त्री' इत्यादि-श्रवणात् नियन्तृत्वावश्यम्भावे श्रियः निखिल-जगत्कारणत्वं कुतो न स्याद् इत्य् अत्र आह -
 </details>
@@ -844,13 +1114,18 @@ In this Appendix the text of the **Puruṣakāra Mīmāṁsā**, along with the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+Such general words as “ruler,” and the like, have been interpreted with the intention of [her counsel], “Make a suitable friend,” and similar expressions.
+</details>
+
 <details><summary>मूलम्</summary>
 
 मित्रम् औपयिकं कर्तुम् एवम्-आदि-विवक्षया ।  
 नियन्त्र्य्-इत्यादि-सामान्य-शब्दानां दर्शिता गतिः ॥ १५ ॥
 </details>
 
-<details><summary>मणिदीपिका</summary>
+<details><summary>श्रीशैलेशः</summary>
 
 इति ।[^31_2]
 
@@ -879,11 +1154,16 @@ In this Appendix the text of the **Puruṣakāra Mīmāṁsā**, along with the 
 [^31_1]: Q. STS, p. 21.
 </details>
 
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+Question. Scripture calls Śrī सर्व-लोक-महेश्वरी — “Great Lady of every world” — and नियन्त्री — “ruler.” Since some government is indisputably hers, why cannot universal causality be hers as well? The teacher replies by explaining what those general terms signify. In the section on the Gadya, the teacher recalls Sītā's behavior even toward Rāvaṇa, who was a storehouse of offence and continually committed intolerable wrongs. Her love arose solely from her motherhood, as for a maddened son. She undertook to dispel his delusion by giving him instruction containing the mystery relevant to persons of every station: - मित्रम् औपयिकं कर्तुम् — “Make him a suitable friend” [Rāmāyaṇa, Sundarakāṇḍa 21.19]; अविदितः स हि धर्मज्ञः शरणागतवत्सलः प्रसाद‌यस्व त्वञ्चैनम् — “You do not know him: he knows dharma, loves those who seek refuge; win his favor” [citation as supplied]. That passage shows Śrī, although residing as the inner ruler of all things, governs through gracious guidance of this sort because of her extraordinary unconditioned affection, not through punitive command. Thus “ruler,” “great Lady” and similar general expressions are understood in terms of beneficial direction toward worldly and scriptural good. Since she does not govern every sort of action without restriction, she is not the cause of the whole universe in exactly the sense of her husband.
+</details>
+
 </details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
-<details><summary>मणिदीपिका - अवतारिका</summary>
+<details><summary>श्रीशैलेशः - अवतारिका</summary>
 
 तथैवास्याः अपि भवत्व् इत्य् अत्राह -
 </details>
@@ -898,13 +1178,18 @@ In this Appendix the text of the **Puruṣakāra Mīmāṁsā**, along with the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+If one ascribes the acts of punishment and the like to Lakṣmī, who has never known punishment, what distinctive excellence of hers has thereby been established?
+</details>
+
 <details><summary>मूलम्</summary>
 
 अज्ञात-निग्रहायाश् च निग्रहादिषु कर्तृताम् ।  
 वदता को गुणो लक्ष्म्याः अपूर्वः प्रतिपादितः ॥ १६ ॥
 </details>
 
-<details><summary>मणिदीपिका</summary>
+<details><summary>श्रीशैलेशः</summary>
 
 इति ।
 
@@ -917,11 +1202,18 @@ In this Appendix the text of the **Puruṣakāra Mīmāṁsā**, along with the 
 [^33_1]: Yatirājasaptati, Śl. 2.
 </details>
 
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+Objection. Since words such as “ruler” naturally suggest control of all, why not accept her unrestricted causal control? It cannot simply be said that she is intrinsically gracious, for the Supreme Person too is naturally pure, compassionate, inclined to grace and filled with unconditioned love, yet according to the differences among His objects He both punishes and favors. Why should the same not apply to her? The verse replies. The teachers have said अनुग्रहमयीं वन्दे नित्यम् अज्ञात-निग्रहाम् — “I worship her who consists of grace and has eternally known no punishment.” If one assigns to Śrī punitive deeds contrary to that description, what excellence not already possessed by the Lord is left to her? All her auspicious qualities such as compassion are comparable to His. The Lord, however, is known from scripture as creator and ruler of the world and as the father who bears the rod against offenders; this is His distinctive role, to be reconciled with His compassion, affection and universal benevolence. Śrī, Mother of the world, is known from scripture for unconditional beneficence and mediation; her puruṣakāra is her distinctive auspicious attribute.
+
+Thus the Sāttvata says तस्य शक्तिद्वयं तादृग् अमिश्रं भिन्न-लक्षणम् — “His two powers are of this character, unmixed and distinct in their marks” [13.49]. Their difference must be explained consistently with the Goddess's wifehood and other revealed features. The teachers likewise say that, just as the utmost likeness of a liberated soul to the Lord does not remove the distinction in cosmic activity, so a distinction is maintained here. The same context cites पितेव त्वत्प्रेयान् ... माता तद् असि नः — “Your beloved is like a father ... therefore you are our mother.” If Lakṣmī actually administered punitive justice like her husband, the distinction between them as fatherly punisher and motherly mediator would disappear. Thus she does not possess His unrestricted punitive government; but she does possess causality understood as participation in all the gracious operations of the cosmos. Nothing opposes that. The next verse confirms the absence of her punitive disposition by the sacred words of the teachers.
+</details>
+
 </details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
-<details><summary>मणिदीपिका - अवतारिका</summary>
+<details><summary>श्रीशैलेशः - अवतारिका</summary>
 
 आचार्यैश् च - "किञ्च यथा मुक्तस्य परमसाम्य-श्रुत्यादि-सिद्धे ऽपि इत्युत्क्रम्य,[^34_1] तथेहापि गतिः । भिन्न-लक्षणम् इति चात्रैवोक्तम्। आहुश् च - पितेव त्वत्-प्रेयान् इत्य् आरभ्य - माता तद् असि नः इत्य् अनुगृहीतम्।[^34_3] तथा च लक्ष्म्या अपि निग्रह-कर्तृत्वे सापराध-दण्डधरत्वाविशेषात् भगवद्-वैलक्षण्य-प्रतिपादनं सर्वम् उपरुध्येतेति हृदयम् । तथा चात्र निग्रहात्मक-नियमनासम्भवेन श्रियः पतिवन्-निखिल-जगत्कारणत्वादिकं न सम्भवति इत्युक्तं भवति । अनुग्रहात्मक-कृत्स्न-जगद्व्यापारान्वयित्वं लक्षणं कारणत्वादिकं तु सम्भवत्य् एव बाधकाभावाद इत्य् उक्तं भवति । पूर्वोक्तं श्रियो निग्रहासङ्गं देशिक-दिव्य-सूक्त्या द्रढयति -
 
@@ -940,13 +1232,18 @@ In this Appendix the text of the **Puruṣakāra Mīmāṁsā**, along with the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+Because the Goddess never has any inclination whatsoever toward punishment, the statement in the Gadya that Śrī is faultless is justified.
+</details>
+
 <details><summary>मूलम्</summary>
 
 यस्माद् देव्याः रुचिर् नास्ति कदाचिद् अपि निग्रहे ।  
 ततः श्रीः निरवद्येति गद्योक्तिः उपपादिता ॥ १७ ॥
 </details>
 
-<details><summary>मणिदीपिका</summary>
+<details><summary>श्रीशैलेशः</summary>
 
 इति ॥
 
@@ -972,11 +1269,16 @@ In this Appendix the text of the **Puruṣakāra Mīmāṁsā**, along with the 
 [^34_2]: Śrī Sāttvata Saṁhitā 13.49.
 </details>
 
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+The revered commentary on the Gadya says [translated here in its sequence]: “Even though phrases such as ‘the blessed Goddess’ establish her intrinsic faultlessness and her eternal bond with her husband, a doubt might arise that, by the general condition of being female, she sometimes turns away from service of her husband, forms an intention contrary to him, acts without consideration, becomes cruel or delights in punishment. Ordinary sayings speak of the fickleness of lightning and the volatility of women. If such faults were possible, how could she be the eternal refuge of those with no other refuge? The answer is the word ‘faultless’ (niravadyām). General assertions of women's faults concern other women and are usually conditioned by particular karmic limitations; they do not extend to her.” The same text adduces अनवद्यानवद्याङ्गी नित्यं तद्धर्म-धर्मिणीति — “Faultless and possessing faultless limbs, she always possesses His attributes”; and the Rāmāyaṇa's इयं तु भवतो भायार्तु दोषै रेतै वंव जंता — “But this wife of yours is free from such defects” [Araṇyakāṇḍa 13.7]. Moreover she reminds Rāma किञ्च - आनृशंस्यं परः धर्मस् त्वत्तः एव मया श्रुतः — “I learned from you yourself that freedom from cruelty is the highest dharma” [Sundarakāṇḍa 38.41]. Thus cruelty does not even arise in her case. Her own words show that even though capable, she has no desire to punish the gravest offenders: असन्देशात् तु रामस्य तपसश् चानुपालनात् । न त्वां करोमि दशग्रीव भस्म भस्माह-तेजसा ॥ “Because Rāma has not commanded it, and because I preserve my ascetic discipline, O ten-headed one, I do not reduce you, who deserve to be ashes, to ashes by my power.” [Rāmāyaṇa, Sundarakāṇḍa, reference as supplied.] The point in that discussion is that subordination to her husband, opposition to him, thoughtless action and the other faults sometimes attributed to women arise from particular karma and cannot apply to Lakṣmī. Even toward demons and Rākṣasas, whom her husband might chastise, she is neither cruel nor desirous of chastisement. She is powerful enough to do it, yet has no such inclination. In particular, the Gadya rejects cruelty and delight in punishment. Relying on that express distinction, the teacher says “Because the Goddess never desires punishment,” thereby justifying the description “faultless.” A possible objection to her having no punitive role is considered next.
+</details>
+
 </details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
-<details><summary>मणिदीपिका - अवतारिका</summary>
+<details><summary>श्रीशैलेशः - अवतारिका</summary>
 
 श्रियो निग्रहायोगे दोषम् आशङ्क्य परिहरति नास्तीति -
 </details>
@@ -991,13 +1293,18 @@ In this Appendix the text of the **Puruṣakāra Mīmāṁsā**, along with the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+But if punishment is never admitted of Lakṣmī anywhere, how can names of hers such as “crusher of the demons” be accounted for?
+</details>
+
 <details><summary>मूलम्</summary>
 
 ननु लक्ष्म्याः क्वचिद् अपि निग्रहो यदि नेष्यते ।  
 दैत्यादि-मर्दिनीत्य्-आदि-नामान्य् अस्याः कथं तदा ॥ १८ ॥
 </details>
 
-<details><summary>मणिदीपिका</summary>
+<details><summary>श्रीशैलेशः</summary>
 
 [^36_1]: Rāmāyaṇa, Araṇyakāṇḍa, 13.7.
 
@@ -1008,6 +1315,11 @@ In this Appendix the text of the **Puruṣakāra Mīmāṁsā**, along with the 
 [^36_4]: Kārikā 17a above.
 
 [[P37]]
+</details>
+
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+This is the objection as stated: if she does not bear the rod, how are names such as “crusher of demons and Dānavas” possible? The Catuḥślokī discussion answers that even where wrath resides in the husband, she can bring about the dispersal of demons through the greatness of her consent, as in सीतायास् तेजसा दग्धां राम-कोप-प्रपीडिताम् — “Burned by Sītā's splendor and tormented by Rāma's wrath” [Rāmāyaṇa, Sundarakāṇḍa 51.36]. Alternatively, such activities may be accounted for through the special manifestations that are her own dependent powers. Hence the Purāṇas speak of her as possessing both gentle and terrible world-forms, सौम्यासौम्यैर् जगद्-रूपैः [Viṣṇu Purāṇa 1.9.121]. The following two verses explain this reply.
 </details>
 
 </details>
@@ -1026,6 +1338,15 @@ In this Appendix the text of the **Puruṣakāra Mīmāṁsā**, along with the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+**(19)** Not so: such names are possible through the deeds of Durgā and others who belong to her. The wrath of Durgā and the rest arises from their own faults, not from a resolve of Śrī.
+
+**(20)** At times, the favor those deities show proceeds from Śrī’s resolve. If one says that punishment dependent on [the creatures’] actions is no defect in Lakṣmī, [then we reply as follows].
+
+**(21)** Then this would be equally true of Śrī and her Lord; what distinction would remain between them? The expression “the beloved’s favor” signifies the quality of compassion.
+</details>
+
 <details><summary>मूलम्</summary>
 
 मैवम् - स्वकीय-दुर्गादि-कर्मभिर् नाम-सम्भवात् ।  
@@ -1038,7 +1359,7 @@ In this Appendix the text of the **Puruṣakāra Mīmāṁsā**, along with the 
 कान्ता-प्रसाद-शब्देन लक्ष्यते करुणा-गुणः ॥ २१ ॥
 </details>
 
-<details><summary>मणिदीपिका</summary>
+<details><summary>श्रीशैलेशः</summary>
 
 इति ॥
 
@@ -1069,11 +1390,20 @@ In this Appendix the text of the **Puruṣakāra Mīmāṁsā**, along with the 
 [^37_1]: MS. MT. bob reads as: पूर्वकः.
 </details>
 
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+The Gadya-bhāṣya states: “Although among the deities who are her manifestations faults of this kind may occur through their own karma, they do not originate in her resolve” [page 133]. In light of this, the teacher says that the wrath of Durgā and other deities belonging to her is rooted in those deities' own conditions, not in a punitive intention of Śrī. Thus the names applied to Śrī may be justified through those manifestations without making her personally desire punishment.
+
+Yet the gracious favor which Kālī, Durgā and the other deities who are manifestations of Lakṣmī confer on their own worshippers can arise from the resolve of Śrī herself, who possesses those manifestations. No contradiction arises there. The distinction shows both Śrī's relation to all those forms and her agency in gracious effects, in keeping with अथार्वे वष्णुर् इयं वाणी — “Viṣṇu is the meaning, and she is speech” [Viṣṇu Purāṇa 1.8.18]. Objection. If Śrī punishes only according to each being's karma, no fault should arise. The next portion of the verse introduces this proposal. The answer is that the same qualification applies equally to Śrī and the Lord. Their distinction would be destroyed: the Lord would no longer uniquely bear the fatherly role of chastisement, nor Śrī the motherly role of mediation. This is developed in the next verse.
+
+If karmically conditioned punishment belongs to both, what distinguishes the fatherly Lord, who holds the rod, from Śrī, whose mother's love expresses itself in advocacy? “The beloved's favor” (kāntā-prasāda) is a reference to a particular kind of compassion. The Catuḥślokī commentary describes it as her favor in the form of an absence of punishment, precisely because she cannot exercise punishment anywhere [page 14]. This verse thus denies even the supposition that the Mother punishes. The argument so far rules out Śrī's possession of causality insofar as that denotes the whole cosmic operation, including punitive action. It does not deny a causality confined to gracious acts, against which there is no contradiction. The author next asks whether the equality of the divine couple taught in the Nyāyasiddhāñjana requires acknowledging unrestricted causal activity in her.
+</details>
+
 </details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
-<details><summary>मणिदीपिका - अवतारिका</summary>
+<details><summary>श्रीशैलेशः - अवतारिका</summary>
 
 ननु श्रीमद्-न्यायसिद्धाञ्जनादौ दिव्य-दम्पत्योः साम्य-प्रतिपादनात् निग्रह-गर्भ-कृत्स्न-जगद्व्यापारादि-कर्तृत्वरूपं कारणत्वादिकं श्रियः किम् स्याद् इत्य् अत्र आह -
 </details>
@@ -1102,6 +1432,21 @@ In this Appendix the text of the **Puruṣakāra Mīmāṁsā**, along with the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+**(22)** In the opening stanza which gathers together all the definitions contained in the second [Brahma-]sūtra, “Brahman” designates the thing to be defined; the remaining expressions collect its defining characteristics.
+
+**(23)** Being the cause of all effects, being worthy of worship by seekers of liberation, granting liberation, and being the foremost subject taught by Vedānta—
+
+**(24)** —being the husband of Śrī and the supreme object to be attained: the authors of the Tattvatīkā say that these are the defining marks of Brahman in that opening stanza.
+
+**(25)** Those who understand definitions conclude that marks such as causality, just like Brahmanhood and husbandhood of Śrī, reside in the husband alone.
+
+**(26)** For Brahmanhood and being the husband of Śrī belong to the Supreme Person. Hence Hari’s several sports are undertaken for the pleasure of his beloved;
+
+**(27)** therefore the teachers say that statements associating her with these acts are not contradictory.
+</details>
+
 <details><summary>मूलम्</summary>
 
 'द्वितीय-सूत्र-भावस्थ-कृत्स्न-लक्षण-सङ्ग्रहः ।  
@@ -1122,7 +1467,7 @@ In this Appendix the text of the **Puruṣakāra Mīmāṁsā**, along with the 
 तदन्वयोक्तिर् अप्य् अस्याः न विरुद्धेति देशिकाः ॥ २७ ॥
 </details>
 
-<details><summary>मणिदीपिका</summary>
+<details><summary>श्रीशैलेशः</summary>
 
 इति ॥
 
@@ -1166,11 +1511,36 @@ In this Appendix the text of the **Puruṣakāra Mīmāṁsā**, along with the 
 न्यायसिद्धाञ्जनादौ दिव्य-दम्पत्योस् साम्य-वर्णनानुसारेण ब्रह्म-लक्षण-भूत-कारणत्वादि-योगो ऽपि श्रियो ऽङ्गीकार्यः इत्य् अत्र किम् उक्तम् इति चेत्, ब्रह्म-लक्षण-भूत-धर्म-योगेन विना अन्यैः धर्मैः साम्य-परत्वं ग्राह्यं सिद्धाञ्जनादि-साम्य-वचसाम् इति तत्त्वटीका-ग्रन्थम् उदाहरति भावः ।
 </details>
 
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+The teacher introduces verses 22–27 to answer the suggestion that, because the Nyāyasiddhāñjana teaches likeness of the divine couple, Śrī too must be the direct agent of every cosmic operation— including punishment—and consequently possess the same Brahman-defining causality. The “opening stanza” is the initial verse of the Śrī-bhāṣya. It contains, in collected form, the defining marks associated with जन्माद्यस्य यतः — “From whom the origination and the rest [proceed],” the second Brahma-sūtra. In that stanza “Brahman” designates the object to be defined. The other words, from “the entire ...” (akhila) through the concluding “to the Supreme” (parasmai), set forth its definitions.
+
+Thus “cause of all effects” gives the sense of the first portion of the opening verse; “worshipped by seekers of liberation” and “granting liberation” gather the second portion's meaning. The following verses finish the collection.
+
+Here “being the cause of every effect” involves the entire cosmic action, not simply possession of the power to act. “Worshipped by seekers of liberation,” “giver of liberation,” and “primarily taught by Vedānta” are likewise the characteristics collected in the Tattvatīkā. An additional verse inserted in the commentary says अनुशासनभागात्तयेऽप्यधिकारे त्रयीगुरुः । छत्रचामरवत् ब्रह्मलक्ष्माण्या हैवमेव हि ॥ — “[In the discussion of] instruction also, the teacher of the Veda explains Brahman's marks in this manner, like the royal umbrella and fly-whisks.” [The transmitted reading is defective; the translation of its first half is uncertain.]
+
+Although revelation teaches Brahman as qualified by the eternal, inseparable Śrī, as in नित्या एव एषा जगन्माता विष्णोः श्रीः अनपायिनी — “This Śrī of Viṣṇu, Mother of the world, is eternal and never departs,” Brahman is the principal object indicated, so supreme attainability is assigned primarily to the Supreme Brahman. Śrī too is a principal attainable goal in that she is herself the intended recipient of service. There is no dispute where an attribute of hers is compatible with freedom from punishment. The issue is whether the defining attributes of Brahman belong to her in their entirety; the purpose of the work is to show that they do not. A further set of verses in the commentary lists the attributes the author accepts for Śrī: कृत्स्नानुग्रह-कार्येषु । तदर्थोपास्यता चापि प्रधान-प्राप्यतेति च ॥ — “Agency in all works of grace, being a source of joy, कतृत र्तु ा-आनन्द-हे तत being worshipped for that end, and being a principal goal”; विशेषणतया विष्णोर् निगमान्ते ऽधिगम्यता । जगच्छरीरता लक्ष्म्याः श्रुतेः शेषित्व-योगतः ॥ — “Being understood in Vedānta as a qualifier of Viṣṇu, and having the world as her body through the sovereignty established by scripture”; साधु-कर्म-नियन्तृत्वं सामर्थ्यं निग्रहादिषु ।
+
+पतिवत् व्यापनञ्चापि ऐश्वर्यं सर्व-गोचरम् ॥ — “Governing virtuous acts, possessing power even for chastisement, being pervasive like her husband, and possessing sovereignty extending over all”; गुणत्वम् उभयेच्छाधीनम्
+
+इत्येते ऽभिहिता गुणाः । अस्मिन् ग्रन्थे ऽस्मद्-आचार्यैः देशिकाभिमताः इति ॥ — “And having a subordinate role dependent upon the will of both: these are the qualities our teacher states in this work as accepted by Deśika.”
+
+Question. If she lacks the unrestricted causality which defines Brahman, how can she qualify Him? And how can scripture describe her as a cause? The following reasoning answers this. Because she cannot participate directly in every act involving punishment, her participation in those operations is mediate. Hari undertakes the divine sports with the intention of pleasing His beloved; therefore statements joining her to all His activities are not contradictory. That particular use of her as a qualifier makes her presence in causal discourse fully intelligible.
+
+Hari's purpose in undertaking these various sports is the pleasure of His beloved. Accordingly, the Lord's activities may be predicated of her in virtue of their relationship, without asserting that both perform each particular act—including punitive operations—in exactly the same way. This preserves both her qualifying status and her exclusively gracious nature.
+
+The teachers have thus said that mentioning Śrī's involvement in Hari's sport is not inconsistent. If one nevertheless claims that every definition of Brahman belongs to her on the mere basis of the likeness taught in the Nyāyasiddhāñjana, the teacher replies that the passages of likeness must be construed with respect to attributes other than those which uniquely define Brahman, as the Tattvatīkā shows. Otherwise, close examination of the definitions of self and Lord given in the Nyāyasiddhāñjana would present the opposite difficulty: Śrī would satisfy a definition of the individual self, rather than the particular definition of the Lord there. This is the point of the following verses.
+
+Further translation of the Maṇidīpikā on verse 27 (source transcript lines 326–349) The Śrī-bhāṣya's opening verse, in which the characteristics of Brahman are assembled, is to be understood in connection with the sūtra जन्माद्यस्य यतः, “That from which the origination and the rest [of the world proceed].” In that opening verse, ब्रह्मणः designates what is to be characterized, while the remainder, beginning with अ खल and extending to परस्मिन् , collects the defining features. To “collect” them here is to state them rightly and comprehensively. The expression “cause of every effect” summarizes the first part; “the one to be meditated upon by seekers of release” and “giver of liberation” summarize the subsequent part. The intention is to understand the marks given there as marks of the principal referent, Brahman, rather than indiscriminately treating every element qualifying that referent as possessing each defining activity in precisely the same mode. Even if the text proclaims Brahman as qualified by Lakṣmī, in accordance with such authoritative statements as नित्या एव एषा जगन्माता विष्णोः श्रीः अनपायिनी (“This Mother of the world, Śrī, is eternal and never separated from Viṣṇu”), Brahman remains the principal subject of the description. Thus the indication of being the supreme object attained refers to the principal Brahman. This does not exclude Śrī from being an object of attainment: she too is an immediate object of devoted service, kaiṅkarya, in her own right and as the inseparable consort. Where the attributes under discussion do not entail punishment and are compatible with her nature, the author admits them to her without dispute. The purpose of the present work is more exact: to explain why attributes that define Brahman through the entirety of his cosmic activity cannot simply be transferred to Śrī. The commentary records the following collected attributes of Lakṣmī as accepted by the author's teachers: ु ा। कृत्स्नानुग्रह-कायर्वे षु कतृत र्तु ा-आनन्द-हे तत तदथार्वे पास्यता चा प प्रधान-प्राप्यते त च ॥ विशेषणतया विष्णोर् निगमान्ते ऽधिगम्यता । जगच्छरीरता लक्ष्म्याः श्रुतेः शेषित्व-योगतः ॥ साधु-कर्म-नियन्तृत्वं सामर्थ्यं निग्रहादिषु । पतिवत् व्यापनञ्चापि ऐश्वर्यं सर्व-गोचरम् ॥ गुणत्वम् उभयेच्छाधीनम् इत्येते ऽभिहिता गुणाः । That is: “Agency in all operations of grace, being a cause of delight, being the object of meditation for that end, and being a principal object attained; being known in the Vedānta as a qualification of Viṣṇu; having the world as her body, by reason of scripture's teaching of her lordship; governance of meritorious action, capacity even with respect to chastisement, pervasion like that of her husband, sovereignty extending to all; and the condition of being his qualifier, which rests on the will of both— these are the attributes declared.” Textual note: the dense verse on jagaccharīratā is preserved without imposing a metaphysical elaboration beyond the commentator's own list. The source lists capacity concerning punishment, not her actual punitive intention. An objection now asks: if Śrī lacks the punitive aspect of causality that constitutes Brahman's distinctive characteristic, how could she truly qualify him? And how could scriptural statements that speak of the divine couple in creation be meaningful? The answer distinguishes direct and mediated connection. The Lord's activities of creation and the rest proceed for the delight of his beloved; hence she has a genuine relation to all the activities through the intention for which he engages in them, even when she does not personally perform the punitive parts. Because the Lord's activities take place with a view to her pleasure, the attribution of causal association to her does not conflict with the restriction already imposed. That definite kind of usefulness also makes her genuinely relevant as his qualifier.
+
+A further opposing view presses the language of equality in the Nyāyasiddhāñjana: surely, it argues, attributes that define Brahman must be admitted to Śrī if absolute equality of the couple is stated. The reply is that likeness must be interpreted in the respects compatible with the already established distinctions. If mere similarity of description were sufficient to transfer an entire technical definition, the different definitions of jīva and Īśvara in the same scholastic works would produce unacceptable cross-attributions. The commentary therefore calls for examination of those definitions instead of treating the word “similar” as abolishing every distinction.
+</details>
+
 </details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
-<details><summary>मणिदीपिका - अवतारिका</summary>
+<details><summary>श्रीशैलेशः - अवतारिका</summary>
 
 यदि सिद्धाञ्जनादौ साम्य-प्रतिपादन-मात्रेण ब्रह्म-लक्षण-भूत-कारणत्व-योगो ऽपि श्रियः स्यात्, तर्हि तद्-सिद्धाञ्जनोक्त-जीवेश-लक्षण-परामर्शानुसारेण जीव-लक्षण-योगो एव स्यात्, ईश्वर-लक्षण-योगो न स्याद् इति प्रतिबन्धाभिप्रायेण आह -
 </details>
@@ -1201,6 +1571,21 @@ In this Appendix the text of the **Puruṣakāra Mīmāṁsā**, along with the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+**(28)** On examining the definitions of the individual self and the Lord set forth in the Nyāyasiddhāñjana, the mark of the Lord does not [in that particular formulation] apply to Lakṣmī, while a mark of the self does apply.
+
+**(29)** Who could claim that she has as her body all entities other than herself and her cognition? Who could deny that Lakṣmī is a knower, while being subordinate [to the Lord]?
+
+**(30)** Look impartially, according to the method of reasoning, at the definitions of the self and Lord set forth by the Deśika also in the Paramatabhaṅga.
+
+**(31)** The self is defined in eight ways: as conscious, or as having “I”awareness, in conjunction with being supported, governed, subordinate, and atomic [together with the other specified qualifications].
+
+**(32)** The Lord, established in his own greatness and dependent on no other support, possesses such [marks] as being the object of worship for liberation-seekers, the giver of liberation, and the goal to be attained.
+
+**(33)** But Lakṣmī, who constitutes his body, is undoubtedly supported by him.
+</details>
+
 <details><summary>मूलम्</summary>
 
 सिद्धाञ्जनोक्त-जीवेश-लक्षणानां परीक्षणे ।  
@@ -1223,7 +1608,7 @@ In this Appendix the text of the **Puruṣakāra Mīmāṁsā**, along with the 
 तद्-देह-भूत-लक्ष्म्योस् तु [[साधारत्वमबाधितम् ॥33a,b॥|तदाधारत्वम् अबाधितम् ॥ ३३ ॥]]
 </details>
 
-<details><summary>मणिदीपिका</summary>
+<details><summary>श्रीशैलेशः</summary>
 
 [^42_1]: Ms. MT. bob reads: तस्याः.
 
@@ -1236,6 +1621,21 @@ In this Appendix the text of the **Puruṣakāra Mīmāṁsā**, along with the 
 कारणत्वं शरीरित्वमनन्याधारतादि च ॥
 
 [[P44]]
+</details>
+
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+The author here begins a conditional argument, not a denial of Śrī's actual sovereignty. The definition beginning “having as its body everything other than its own knowledge and itself,” when applied as a special characterization of the Lord, does not straightforwardly apply to the Goddess. By contrast, she is a conscious knower and related to the Lord as a dependent; these terms can enter an account of the self. If a mere likeness of properties established full identity of all Brahman-defining attributes, this comparison would bring unwelcome consequences to its proponent. The point is unfolded in the following lines.
+
+To establish the proposition up to “a mark of the self is present,” the verse asks: who can claim that Śrī has, as her body, all substances distinct from her own knowledge and from herself? No one can, since she does not have her husband, the Lord Himself, as her body. But who can deny that she is a knower while also dependent on the Lord? The text is contrasting the special expression of the Lord's sovereignty with a consciousness that is compatible with subordination; it does not thereby intend to place Śrī among ordinary bound selves.
+
+The appeal is to a careful, unbiased examination of Deśika's definitions in works such as the Paramatabhaṅga. The relevant characteristics must be taken in the precise sense in which their definitions were intended, instead of transferring every property mentioned in discussions of similarity to the Goddess without qualification.
+
+The eightfold account of the self given here combines such features as being a subject of knowledge, “I”-consciousness, dependence, being governed, subservience and atomicity. The question is whether “atomicity” is to be taken as literal smallness of essential extension or, in the relevant discussion, as limitedness of status. The commentator will return to this qualification after citing verses 32–35.
+
+The special descriptions of the Lord include being worthy of worship by those who wish to be freed, granting freedom, being their attainable goal and resting upon none other because He is established in His own greatness. The words “in his own greatness” contrast His nondependence with the Goddess's eternal supporting relationship to Him.
+
+The words “supported by Him” have “by the Lord” understood. This dependence is confirmed by authoritative evidence. The Goddess can indeed be described as the Lord's body, and because of this she has the Lord as her support. This does not deny her sovereignty over other dependent beings, but it distinguishes her status from His unqualified nondependence.
 </details>
 
 </details>
@@ -1251,6 +1651,13 @@ In this Appendix the text of the **Puruṣakāra Mīmāṁsā**, along with the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+**(34)** Śrīdhara is what the word “immortal” denotes, and she is said to be supported by him. Therefore, among Lakṣmī’s names she is called “She who is supported by the Immortal.”
+
+**(35)** The designation “without support” applied to her must somehow be interpreted, just like the designation “without resolve”: so speaks the incarnation of the Bell [Vedānta Deśika].
+</details>
+
 <details><summary>मूलम्</summary>
 
 श्रीधरो ऽमृत-शब्दार्थः तदाधारा च सा स्मृता ।  
@@ -1260,7 +1667,7 @@ In this Appendix the text of the **Puruṣakāra Mīmāṁsā**, along with the 
 यथा-कथञ्चिन् नेतव्यम् इति घण्टावतार-गीः ॥ ३५ ॥
 </details>
 
-<details><summary>मणिदीपिका</summary>
+<details><summary>श्रीशैलेशः</summary>
 
 विद्यते जीवलक्षणम् इत्य् अन्तम् प्रतिज्ञाम् उपपादयति - स्वज्ञान-स्वेतरेत्य् आदिना । स्वज्ञान-स्वेतर-द्रव्य-शरीरत्वं लक्ष्म्याम् अस्त्य् इति को वा प्रतिपादयेत् ? न को ऽप्य् इत्य् अर्थः । न हि स्वेतर-भगवच्छरीरत्वस्य लक्ष्म्यां सम्भवः ।
 
@@ -1287,6 +1694,13 @@ In this Appendix the text of the **Puruṣakāra Mīmāṁsā**, along with the 
 ग्रन्थांरभः । न तु लक्ष्म्याः अनीश्वरत्व-जीवकोटित्व-प्रतिपादनार्थः । कथम् इदम् अवगम्यत इति चेत् पूर्वोत्तर-ग्रन्थानुसारात् । पूर्व-ग्रन्थे तत्त्वटीकोदाहरणेन लक्ष्म्यां ब्रह्म-लक्षण-योगो नास्तीति प्रतिपादितम् । तत्-पूर्व-ग्रन्थेषु च श्रीमद्-आचार्य-दिव्य-प्रबन्धानुसारेण लक्ष्म्याः निग्रहाभाव-प्रतिपादनमुखेन ब्रह्म-लक्षण-योगाभावः एव प्रपञ्चितः ।
 </details>
 
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+“Śrīdhara,” “the bearer of Śrī,” is denoted by “the immortal” (amṛta); she is spoken of as one whose support is He. Therefore “supported by the Immortal” (amṛtādhārā) occurs among the thousand names of Lakṣmī [name 17, according to the transcript]. Because He is the immortal Supreme Self and she depends on Him, He is called both “dwelling with Śrī” (Śrīnivāsa) and “bearer of Śrī” (Śrīdhara). The Śrī Sāttvata says यतो ऽहम् आश्रयश् चास्य मूर्तिर् मम तदात्मिका — “I am her refuge, and her form is of my nature” [reading and source reference as transmitted]. This is the teaching of Deśika intended here.
+
+Deśika, the “incarnation of the Bell,” explains that the name “without dependence” (nirāśrayā) must be interpreted in a manner compatible with revelation and with such descriptions as her attaining the supreme abode, just as the epithet “without resolve” (niḥsaṅkalpā) must be suitably understood. The Catuḥślokī commentary similarly invokes the name अकलङ्कामृताधारेति — “Stainless, supported by the Immortal.” The proposition “a mark of the self is found in her” has been defended by the lines beginning स्वज्ञान-स्वेतर — “her own knowledge and everything other than herself.” One may object that Deśika's definition of the self in the Paramatabhaṅga includes atomicity, which is impossible for omnipresent Lakṣmī. A response is possible if “atom” in that definition refers to limitedness alone. In the words of the teacher, the expression may be understood as limitation of the quality of independence in her, who is subject to the Lord. With that understanding the definitions built around “atomicity” as limitedness are also applicable, and the argument goes through without obstruction. But another interpretation is necessary if one observes that the Nyāyasiddhāñjana itself establishes Śrī's sovereignty, rejects her categorization as an ordinary self, and cites revelations such as अस्ये शाना ू ानाम् — “Ruler of all beings,” and जगतो विष्णुपत्नी — “Viṣṇu's wife is the ruler of this world,” ईश्वरी सवर्तुभत ु ोपे ता नत्यं तद्धमर्तुध मंणी — “Endowed with every sovereign attribute, eternally sharing His सवर्यै श्वयर्तुगण attributes.” Why then conclude from the particular characterization of sovereignty in its opening pages that Śrī is not sovereign, or from the account of the self that she is an ordinary self? In light of Deśika's other writings, the formula “possessing as His body all substances other than His own knowledge and Himself” should be regarded as a special mark of the Lord as principal substantive, while general marks of lordship include omnipresent consciousness and possession of the two realms. Likewise a definition of the individual self requires dependence upon the divine couple, not mere consciousness or dependence without qualification. The predicates “supported,” “governed,” and the like must also be qualified by their relation to the divine couple. “Conscious yet limited in extension,” too, applies to the individual knowers because they are not omnipresent, whereas the divine couple are pervasive; that definition cannot apply to Śrī in this sense. The Tattvatīkā names the unrestricted cause of all effects, worship-worthiness and granting liberation as defining marks of Brahman. The Catuḥślokī commentary says that even when the liberated soul attains the highest similarity with God, it remains distinct in the marks constituting cosmic work, and says the same of Śrī. It also insists that every likeness ascribed to her be compatible with her constant wifehood. Thus any likeness in the Nyāyasiddhāñjana must concern attributes other than the unrestricted defining characteristics. This examination is not an argument that Lakṣmī is outside the category of sovereign beings or is an ordinary self. Its intention is recognizable from the preceding and succeeding passages: earlier, the lack of punitive disposition was used to deny only the uniquely Brahman-defining complete work, while later the author will explicitly affirm her full sovereignty in the proper sense. The next verse takes up whether the name “Brahman” itself can denote her.
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - ३६ सत्यज्ञानादिवाक्योक्तब्रह्मलक्षणयोगतः</summary>
@@ -1297,13 +1711,18 @@ In this Appendix the text of the **Puruṣakāra Mīmāṁsā**, along with the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+Some say that Śrī too is denoted by the word Brahman because she possesses the marks of Brahman taught by statements such as “Truth, Knowledge ...”; this is not sound.
+</details>
+
 <details><summary>मूलम्</summary>
 
 सत्यज्ञानादिवाक्योक्त-ब्रह्मलक्षणयोगतः ।  
 श्रीरपि ब्रह्मशब्दार्थ इति केचिन् न साधु तत् ॥ ३६ ॥
 </details>
 
-<details><summary>मणिदीपिका</summary>
+<details><summary>श्रीशैलेशः</summary>
 
 इति ।
 
@@ -1481,11 +1900,26 @@ The last line is quoted by Manidipikā, p. 93.
 [^49_1]: Brahma Sutra 4.4.17.
 </details>
 
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+The present verse rejects the position that Lakṣmī is literally denoted by the word Brahman because she possesses every element of its definition, including the defining characteristic which determines the range of that word. The argument agrees with the surrounding discussion. A manuscript cited in the transcript reads, after this point, several additional stanzas corresponding to subsequent verses: स्वरूपेणानवधिकातिशयं सत् गुणैरपि । तदनन्तं ब्रह्म वेद्यं तत्प्राप्यं चेति भाषणात् ॥ — “For it is said that Brahman, unsurpassed in its own nature and qualities, is the infinite reality to be known and attained”; followed by corrupt readings of the verses on Śrī's omnipresence, limitation, power and causality. It also supplies हेतुत्वादि-ब्रह्मलक्ष्म पतिमात्रस्य नोभयोः — “Causality and the other marks of Brahman belong to the husband alone, not both,” and साधारणानि दम्पत्योः यान्युक्तानीह देशिकैः । न तानि ब्रह्मलक्ष्माणीत्येष साधु विनिर्णयः —
+
+“What Deśika has taught as common to the couple are not thereby the defining marks of Brahman; this is the sound judgment.” The textual note is a variant witness, not the author introducing a second, independent sequence. This interpretation is supported by the later declaration श्रुति-सूत्रादि-संसिद्धैः विनैव ब्रह्मलक्षणैः । लक्ष्म्याः साम्यादि-निर्वाहो न्यायसिद्धाञ्जने कृतः — “The Nyāyasiddhāñjana explains Lakṣmī's equality and the like without attributing to her the defining marks of Brahman established by revelation and the sūtras.” The same author subsequently establishes her sovereignty and rules out an ordinary soul's status by saying सद्धं तदुभये च्छातः सवर्यै श्वयर्तु श्रुतेद्विर्तुयोः — “Her complete lordship is established by the will of both, since revelation speaks of both.” Accordingly, his intermediate statement that the special mark of the Lord is not found in Lakṣmī while a mark of the self is must be understood according to the qualified argument already explained. There is no contradiction. Some object: “How can this be? The teacher says that, although a liberated being is taught to have supreme equality with the Lord, differences in the defining marks are retained by the principle जगद्व्यापारवर्जम् — ‘Except for cosmic activity’; ‘the same is the case here.’ This is merely an extension of a method of reasoning: as the equality of a liberated soul is narrowed by the force of the subject matter, so a difference of some kind must be admitted despite the textual assertion of equality in the Goddess's case. It is not meant to deny to her the characteristics of the Lord or to give her those of the liberated soul. Otherwise the teacher need merely have said ‘so here also,’ rather than ‘the same procedure holds here’.”
+
+Our reply is as follows. The comparison explicitly refers to a difference in “the attributes constituting the definition,” specifically the activity of the whole universe. How, then, can one disregard that particular feature and make the statement mean nothing but a vague similarity of argumentative procedure? The natural sense is: just as complete equality with the Lord is taught of a liberated soul yet difference remains in the defining properties, so also in Śrī's case equality is taught but such a difference must remain. There is no authority for abandoning the specified defining properties. Had the teacher only said “apply the reasoning of the jagadvyāpāra-adhikaraṇa also here,” the proposed general analogy might be possible. But the specific details are actually named. If complete cosmic activity did belong to Lakṣmī, as the critic would require, the proposed generic construal might become plausible. But it cannot belong to one free from punishment, a fact the critics themselves have repeatedly conceded. Nor does the word gati (“course,” “interpretation,” “procedure”) compel that generic reading; if it did, the express mention of “attributes that constitute the definition” would become pointless. Merely saying that the exception for world-activity establishes a difference would already have conveyed the suggested method. The term gati can mean an understanding or the course of a statement. The Śrībhāṣya uses it when explaining how creation-passages such as निश्वसितम् एतद् यद् ऋग्वेदः — “What is the
+
+Ṛgveda is His breath” [Bṛhadāraṇyaka Upaniṣad 2.4.10] operate, not merely for a method of inference. Here also the passage concerns a real distinction. Reading an unnecessary, unsupported and unnatural general transfer of reasoning into it is wholly unsatisfactory. A different objection says: “The liberated soul, though equal in knowledge and bliss, is different by such qualities as dependence and subordination, and consequently lacks punitive power. Likewise the Goddess, though equal in world-parenthood, possession, refuge, attainability and omnipresent consciousness, is distinguished by being female, a wife and devoted to her husband, and accordingly does not punish. This is all the teacher meant; he did not intend to exclude her from the Lordly category.” The opponents point out that the following text quotes पितेव त्वत्प्रेयान् ... माता तद् असि नः — “Your beloved is like a father ... you are our mother” — and later asks how names such as “Crusher of demons” can apply if she is not punitive. They claim this shows that mere lack of the rod, not lack of a definition of Brahman, was intended. Different characteristics may arise from the special relations of man and woman without settling the question of divine lordship. But this misconstrues the jagadvyāpāra-adhikaraṇa. That section does not make the liberated soul's difference consist simply in its dependence, its service or its absence of a rod. It begins with Brahman as the referent and teaches the actual creation, preservation, dissolution and other operations as characteristic of Him; liberated souls are not involved in those complete operations. It is precisely despite that difference that equality is maintained. Likewise the teacher here intends Śrī's equality with her husband to stand despite difference in the marks that define Brahman. To replace the specified difference of cosmic operation with only the generic difference of a wife's and husband's duties violates the teacher's expressed analogy. The actual position is more precise. Śrī is not absent from the causal passages as liberated souls are absent: scripture everywhere teaches her as the Lord's inseparable and essential qualifier. But neither is she the principal referent exactly as Brahman is. She appears as a qualifier who helps determine His nature. Thus an earlier teacher sings: स्वरूपं स्वातन्त्र्यं भगवत इदं चन्द्र-वदने ।
+
+त्वद्-आश्लेषोत्कर्षात् भवति खलु निष्कर्ष-समये ॥ त्वम् आसीः मातः श्रीः कमितुर् इयम् इत्थं त्वविभवः । तदन्तर्भावात् त्वां न पृथग् अभिधन्ते श्रुतिर् अपि ॥ “O moon-faced one, the Lord's own essence and freedom stand forth at the conclusion because of the supreme excellence of His embrace of you. O Mother Śrī, you are the glory of your beloved; therefore, since you are included in Him, even revelation does not speak of you separately.” [Śrīguṇaratnakośa 28; the third quarter in the supplied transcript is uncertain.] The teachers repeatedly treat her as a characteristic that explains the very nature of Brahman, comparable in this respect to “truth,” “knowledge” and “infinity.” Although this might at first appear to bring participation in every operation, the force of her nature as exclusively gracious and the assignment of the punitive office to the Lord prevent her from managing the destruction of individuals, the creation of trees, the birth and maintenance of hell-dwellers and similar operations. Hence similarity must be described in the presence of difference in Brahman's defining characteristics. Some writers nevertheless say: “We do not recognize in the Goddess the complete activity that forms the mark of Brahman; hence if a denial of that mark is intended, we have no objection. There is thus no conflict when we say that the characteristics of Lordship are common to the couple.” But these writers cannot simultaneously claim to be preserving independent and complete Lordship for Śrī in precisely the same sense, while refusing the actual governance of all conscious and unconscious realities. Mere capacity for action is not identical to the actual exercise of all-sovereign power. If they accept our distinction, why accuse our teacher of error for making it? The opening, middle and closing portions of his argument repeatedly exclude from Śrī the whole punitive operation that constitutes Brahman's special mark, while acknowledging other similarities. What, exactly, does “the Lord's characteristics common to the couple” mean? Does it refer to a distinctive characteristic of the husband, a distinctive characteristic of the wife, or general properties such as omnipresent consciousness, unqualified sovereignty over the two realms, creative capacity, being chiefly attainable, being a refuge and being denoted by the title Īśvara? The first is untenable: the special characteristic स्वज्ञान-स्वेतर — “All entities other than His own knowledge and Himself [constitute His body]” — does not apply to both. The second is untenable because her exclusive motherhood of the world cannot be attributed to Him as the husband's distinguishing feature. The third simply admits our teacher's position, for he grants every one of the listed shared properties.
+
+The opponents rejoin: “But why would Deśika, beginning a description of the Lord in the Nyāyasiddhāñjana, give a definition applicable to the husband alone if the subject were general Lordship? That is inconsistent.” The reply is that they themselves confront an analogous situation when he gives “consciousness accompanied by omnipresence” as a definition of the Lord. They cannot reduce Lakṣmī to an atomic entity; they also accept Deśika's conclusion in favor of her allpervasiveness, seen in नित्या विभ्वी च — “She is eternal and omnipresent,” and in his approval of the fifth of the stated doctrinal alternatives. If it is permissible to quote another party's atomic view while keeping one's own belief in omnipresence, it is equally permissible, they say, for the text to state a definition associated with another opinion without intending the denial of Śrī's sovereignty. This criticism misunderstands the purpose of our teacher's conditional argument: “Who can say Śrī has all things other than herself and her knowledge as her body?” points to an unwanted consequence if all shared descriptions were treated as Brahman's special marks. It does not declare the expression wrongly used as a characteristic of the husband, nor does it reject her sovereignty. Another opponent defines a lakṣaṇa, a distinguishing characteristic, as “a property possessed by the thing described and absent from things other than it.” They claim the special definition is valid because it is possessed by the husband, who is sovereign, and not by Brahmā and others who are not. Conversely, they say, “omnipresent consciousness” cannot define the Lord if it belongs to a Goddess whom our teacher allegedly regards as not sovereign. They contend that on both sides one definition will be too broad and the other too narrow; they further propose that in the earlier portion the intended exclusion was of Brahmā and Rudra, not the determination of Śrī's status. Her sovereignty, they say, was reserved for the later verses on divine marriage. This chain of argument is defective. A defining property must belong to everything included in the intended category, not merely to one member of it. Otherwise “being a pot” would define “earth”: pots are earth and are not water, but such a definition would wrongly exclude all other earthen things. A definition follows the object to which the ordinary term is applied and must allow inference across that entire object; if it is true of only one portion, the logical reason is partly unestablished. The phrase “everything other than one's own knowledge and oneself as one's body” does not apply to Śrī. If she is included without restriction in the target category, calling that phrase the definition of the whole category creates precisely the failure of pervasion the opponents wish to avoid. Distinctiveness is thus best understood through coextensiveness with the intended object of definition, not simply through the proposed “property absent elsewhere but present somewhere here.” And the allegation that “omnipresent consciousness” is overbroad assumes that our teachers deny Śrī sovereignty, which they do not. The passage सद्धं तदुभये च्छातः सवर्यै श्वयर्तु श्रुतेद्विर्तुयोः — “Her complete sovereignty is established through the will of both, since revelation speaks of both” — expressly affirms the reverse. Even the critics acknowledge Deśika's approval of the fifth doctrinal alternative. There is therefore no occasion to accuse this general definition of extending beyond the class of sovereign beings merely because it includes Lakṣmī. On the other side, the special definition excluding her cannot serve as the general definition. The opponents' attempt to call one valid simply because it is peculiar to the husband, while treating the other as invalid because it includes the Goddess, rests upon the very disputed denial of her sovereignty. If the question is put in a friendly spirit—how can the apparent opposition of two definitions be resolved?—the answer is that descriptions of Lordship may be general or special, just as the objects of many sciences have common and particular characteristics. Consciousness qualified by omnipresence and related properties constitute general criteria; the description beginning “everything other than His own knowledge ...” singles out the special position of the husband. It is no defect if a particular category member lacks a characteristic that belongs only to another member. A valid inference, for instance, does not cease to be a means of knowledge merely because it lacks the instrumentality of the senses, which is a special mark of perception. Yet one cannot claim that, when establishing definitions, a teacher is unconcerned whether the intended object possesses them: the whole purpose of definition is to distinguish what falls within the term from what does not. It is therefore unsatisfactory to say that the opening account has no intention to establish anything about Lakṣmī and only the conclusion does. One cannot escape by granting that the Goddess is within the category but denying that the opening definition concerns her. If the beginning were indifferent to her status while the middle and end explicitly established it, the text would need a consistent distinction between general and special definitions from the outset. Nor does the statement that the conclusion later affirms Śrī's sovereignty entail that her case had no relevance earlier. A definition must both include its entire object and exclude what is outside; showing that Brahmā and Rudra are outside does not excuse excluding Lakṣmī if she is inside. The opponents' appeal to the later phrase श्रिया सह तु दाम्पत्यम् — “Marriage together with Śrī” — is thus misplaced. If a writer knows he will establish her sovereignty later, he must frame the initial general characteristic accordingly. Some interpret the word sva (“one's own”) in स्वज्ञान-स्वेतर as referring to whatever object is being defined, so that, in the Goddess's case, the expression could be applied from her own standpoint. Their very need for this reinterpretation shows the difficulty: scripture speaks of her as ruler in her own त्वामिहोपह्वये श्रियम् — “I invoke you here, Śrī, ruler of all beings” identity as Śrī, as in ईश्वरीं सवर्तुभत [Śrīsūkta, verse as supplied]. The expression as naturally understood of the husband's own knowledge does not directly fit her without altering its reference. The intended sense of our teacher's challenge was given above; it should not be read as denying her Lordship. Moreover, a denial of her sovereignty would conflict not only with the present verses but also with श्रिया सह तु दाम्पत्यम् and the later argument. The Catuḥślokī section's fifth doctrinal position grants Śrī all sovereign excellences, and our teacher expressly acknowledges her power even in the punitive part of governance. If he believed she were simply not sovereign, he could not discuss her lack of desire to punish as a distinctive virtue; an ordinary non-sovereign being would already lack such a function. Nor could he say that she is indwelling ruler of all, guiding through grace, or that names of demondestruction arise through her dependent powers, or that favorable activity of Kālī and Durgā springs from Śrī's resolve. All these discussions presuppose that she genuinely possesses sovereignty and power, while she does not will particular punitive acts. The objection drawn from the definitions of the self and the Lord was thus a reductio: simple verbal equality must not be made to imply every special mark of Brahman. Treating the argument as proof that the author excludes Śrī from sovereign status is an error arising from failure to read the passage in its larger context. The criticisms directed at it have already been answered at length. Having completed this challenge based on similarity, the teacher proceeds to the more fundamental question whether she possesses the essential definition expressed by “infinite,” and hence whether the word Brahman properly denotes her.
+</details>
+
 </details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
-<details><summary>मणिदीपिका - अवतारिका</summary>
+<details><summary>श्रीशैलेशः - अवतारिका</summary>
 
 एवं सिद्धान्तोक्त-दिव्यदम्पति-साम्य-मात्रेण ब्रह्मलक्षणाङ्गीकारे श्रियः, सिद्धाञ्जनोपक्रमस्थेश्वर-लक्षणाभाव-मात्रे, परमतभङ्गस्थ-जीवेश-लक्षण-सद्भावाभ्याञ्च ईश्वरता-प्रसङ्गो जीवता-प्रसङ्गश् चेति प्रणाडी-प्रतिबन्धाभिप्रायेण प्रवृत्त-ग्रन्थं परिसमाप्य तत्त्वटीका-ग्रन्थस्य विशिष्ट-लक्षणायोगेन स्वरूप-लक्षणायोगम् अपि प्रतिपादयति -
 </details>
@@ -1500,13 +1934,18 @@ The last line is quoted by Manidipikā, p. 93.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+Therefore, the exclusion [of Śrī] from the denotation of “infinite” within the definition of Brahman is explained by her limitation in qualities and activities.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अत एवानन्त-पद-व्यावृत्तिर् ब्रह्म-लक्षणे ।  
 गुण-व्यापारतो लक्ष्म्याः परिच्छेदेन वर्ण्यते ॥ ३७ ॥
 </details>
 
-<details><summary>मणिदीपिका</summary>
+<details><summary>श्रीशैलेशः</summary>
 
 [[P62]]
 
@@ -1536,11 +1975,16 @@ The last line is quoted by Manidipikā, p. 93.
 [^25_2]: Śrī Bhāṣya under I.1.2.
 </details>
 
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+This accords with the statement in the Catuḥślokī discussion [page 18] and with the explanation in the Śrī-bhāṣya on the origin-adhikaraṇa: “The word ananta (‘infinite’) indicates a nature unbounded by place, time or things. Because Brahman's essential nature is endowed with qualities, infinity belongs both to that nature and to its qualities. Thus it excludes both a naturally finite essence and the limited qualities of other eternal beings.” [The supplied transcript carries a manuscript footnote here.] That statement legitimately excludes other eternal entities whose natures and qualities are inferior. Śrī, though unsurpassed in her essential nature, has the quality of dependence and, in relation to her husband, a limit in certain qualities. She is therefore differentiated by the qualitative criterion. Likewise she does not possess the entire universe's operation in its punitive aspect and so is distinguished from Brahman in the causal definition by a limit in activity. One might object that the passage in the Catuḥślokī originated in discussion of a prior position in which she was understood as an all-pervading self. But her relation of dependence on the Lord is not disputed. It is not, however, the same dependence as that of an ordinary self: the latter derives from the Lord's will alone, whereas the fifth doctrinal position teaches that Śrī's eternal subordinate relation is established by the will of both herself and her husband. It does not constitute ordinary jīva-hood, nor destroy her sovereignty; rather it is consistent with and serves her sovereign office. There is likewise no dispute that, according to her wifehood, motherhood, mediating status and the teachers' explanations of her freedom from punishment, Śrī does not undertake punitive cosmic operations. Taking all this into account, the author says “limitation in qualities and activities.” “Therefore” refers back to the denial of the special marks such as being the cause of all effects. Although she is not spatially restricted in her essential nature, she does not possess unlimited independence, freedom from another's support and punitive activity; hence the word “infinite,” when it expresses freedom from every kind of limit in the characteristic definition of Brahman, excludes her. This also agrees with the direct evidence that she is supported by the Lord. The verse therefore rejects the claim सत्यज्ञानादिवाक्योक्त-ब्रह्मलक्षणयोगतः । श्रीरपि ब्रह्मशब्दार्थ — “Because she possesses the definition of Brahman stated in sentences such as ‘Truth, Knowledge ...,’ Śrī too is denoted by Brahman.” She does not have the full basis for applying that word, because the “unsurpassed greatness” signified by it includes every form of autonomy and function in which the Lord is uniquely complete.
+</details>
+
 </details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
-<details><summary>मणिदीपिका - अवतारिका</summary>
+<details><summary>श्रीशैलेशः - अवतारिका</summary>
 
 श्रियो ब्रह्मशब्दार्थत्व-कथनासाधुत्वे हेतुम् आह -
 </details>
@@ -1557,6 +2001,11 @@ The last line is quoted by Manidipikā, p. 93.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+For it is taught that Brahman, unsurpassed in its nature and in its auspicious qualities, is that infinite reality to be known and that [ultimate] object to be attained.
+</details>
+
 <details><summary>मूलम्</summary>
 
 स्वरूपेणानवधिका-  
@@ -1565,7 +2014,7 @@ The last line is quoted by Manidipikā, p. 93.
 तत् प्राप्यञ्चेति भाषणात् ॥ ३८ ॥
 </details>
 
-<details><summary>मणिदीपिका</summary>
+<details><summary>श्रीशैलेशः</summary>
 
 इति ॥
 
@@ -1883,11 +2332,36 @@ The last line is quoted by Manidipikā, p. 93.
 [^64_3]: Kārikā 36 above.
 </details>
 
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+This verse gives a further reason for the preceding judgment. After “to be known,” supply “as the principal substantive.” The expression “in essential nature” through “infinite Brahman” recalls the Śrī-bhāṣya's explanation of the word ananta in the section on the origin of the world. The expression ब्रह्मविदाप्नोति परम् — “The knower of Brahman attains the Supreme” [Taittirīya Upaniṣad 2.1] presents Brahman as the goal of the individual. In the Ānandamaya discussion, the words तदेषाभ्युक्ता — “With reference to this, the following verse has been uttered” — mean that the Vedic reciters take that Brahman as what is to be explained in the following verse. Thus “the goal to be attained” has been added. Such sentences as ब्रह्मविदाप्नोति परम् — “The knower of Brahman attains the Supreme” and ब्रह्म वेद ब्रह्मैव भवति — “One who knows Brahman becomes Brahman” [Muṇḍaka Upaniṣad 3.2.9] connect knowledge with liberation, which is why the verse also calls Brahman “what is to be known.” Another possible interpretation considers the description यतो वाचो निवर्तन्ते अप्राप्य मनसा सह — “From which speech, together with mind, returns without reaching it” [Taittirīya Upaniṣad 2.9.1]. Since Brahman's immeasurable attributes cannot be bounded by thought or speech in the formula “Brahman is just so much,” it is said that those who believe they can circumscribe Brahman do not truly know it. The commentary's statement “because Brahman is unbounded” [the Śrutaprakāśikā, volume 2, page 115, cited in the source] may thus be what is meant by the assertion that Brahman is not fully knowable. The Śrutaprakāśikā further explains that the term “infinite” first recalls सत्यं ज्ञानम् — “Truth, Knowledge”; “infinite” qualifies His essential nature, while “unbounded” refers also to the infinite excellence of the qualities. For this reason the mind and speech turn back. The present statement “Brahman, unsurpassed in nature and qualities, is that infinite reality to be known” follows that explanation. Since Śrī possesses eternal dependence and lacks the Lord's unbounded independence and the complete punitive activity, the excellence of her qualities has a determinate higher reference in her husband; therefore the full qualitative infinitude entering the definition of Brahman cannot be predicated of her in this sense. Some critics reply: “The charge against us over the word Brahman is groundless, since we have never said that the word denotes Śrī” [Śrītattvasiddhāñjana, page 22]. The commentator regards this as laughable. Our teacher did not write a refutation of a claim made specifically by those later critics, who did not live before or at the time of his work. The verse objects to a position, not to their personal authorship of it. Indeed those critics themselves set out that position elsewhere: the Vedārthasaṅgraha and other works of the Bhāṣyakāra repeatedly celebrate the Goddess's unsurpassed greatness in her essential nature and qualities, just as they celebrate the Lord's. They describe her as स्वानुरूप-स्वरूप-रूप-गुण-विभवैश्वर्य-शीलाद्यनवधिक-महिम-महिषी — “His queen, whose nature, form, qualities, wealth, sovereignty, disposition and other great excellences are appropriate to Him and without limit” [Vedārthasaṅgraha, page 158]; and अनुरूप-स्वरूप-रूप-गुण-विभवैश्वर्य-शीलाद्यनवधिकातिशयासङ्ख्येयकल्याणगुणगणाम् — “Possessing a fitting essential nature, form, attributes, glory, lordship, character and countless auspicious qualities surpassing all limits” [Śaraṇāgati-gadya, opening].
+
+The critics argue that the Bhāṣyakāra ascribes unsurpassed knowledge, action and dominion even to the eternally liberated. Deśika, in his Gadya-bhāṣya, restricts the apparent infinity of their action and sovereignty to the scope of service; but in the Goddess's case, by explaining that “without limit” means “without any higher boundary relative to herself,” he expressly establishes the unsurpassed greatness of her essential nature and qualities. They therefore reason: if limitless greatness is the reason for the application of Brahman, and that greatness is equally affirmed of her, how can the word be denied to her without contradicting the Bhāṣyakāra? To resolve this, they themselves argue as follows. Though the verbal root bṛh can express “greatness,” the word Brahman is not applied merely to everything that is great: pots, garments and many other things possess size and yet are not called Brahman. Thus the commentaries treat the word as conventionally fixed (rūḍhi) upon “unsurpassed greatness,” while its occasional use for other objects is figurative. Likewise, the critics say, since ordinary speech and scripture nowhere actually apply the word Brahman to the Goddess, one should not assume the Bhāṣyakāra intended it to denote her. Granted that he praised her unsurpassed greatness and that Deśika reinforced it, the “unsurpassed greatness” which establishes the conventional word Brahman must differ from that spoken of in the Gadya and elsewhere; otherwise those praises would conflict with the exclusive application of Brahman in the commentaries. They define the conventional basis of Brahman as “being the highest in all respects.” Śrī may be supreme in the scope of her essential nature, beauty, qualities and reach, yet she is subordinate to her husband and is therefore not supreme in this final respect. The Lord, on the other hand, possesses even one who equals Him in so many excellences as His dependent wife; this establishes a yet higher supremacy. The Gadya-bhāṣya states न चैतावता भगवतो निस्समाभ्यधिकत्व-विरोधः । प्रत्युत तत्प्रतिष्ठापनम् एव — “This does not contradict the Lord's having no equal or superior; indeed it establishes that very fact.” It cites ह्रीश् च ते लक्ष्मीश् च पत्न्याव् — “Hrī and Lakṣmī are your wives” [Taittirīya Āraṇyaka 3.13.2], confirmed by अप्रमेयं हि तत् तेजो यस्य सा जनकात्मजा — “Immeasurable indeed is the splendor of the one whose wife is
+
+Janaka's daughter” [Rāmāyaṇa, reference as supplied]. The Bhāṣyakāra likewise makes the relation explicit by choosing the term mahiṣī, “queen.” Likewise, they argue, the Lord is higher by being the ultimate support of the Goddess as well as her possessor. The Tattvatīkā states in effect: “She who is sought by everyone is herself dependent upon Him,” and this relationship is a reason why the term Brahman, like unrestricted causality, is established specifically in the Supreme. Here “causality” means performing all the cosmic operations, not merely having their power; otherwise the Siddhāñjana's attribution of creative power to both would not serve as an analogy for the exclusive Brahman designation. The Goddess's wifehood, dependence and subordinate role, these critics further say, are assumed by will. She may freely accept the position of being dependent, as well as relinquish certain aspects of the unlimited sovereignty and punitive authority, without thereby losing any natural excellence of her own nature and qualities. Deśika therefore teaches her freedom from limitation in respect of things as well, just as he teaches her freedom from spatial and temporal limitation. The Nyāyasiddhāñjana defines limitation by things as स्वरूपतो गुणतो विभूतितो वा केनचिदाकारेण कुतश्चिदपकर्षो वस्तु-परिच्छेदः — “Being inferior in some aspect of nature, qualities or manifestations is limitation by things” [page 324]. Since she is eternal and omnipresent, they say, she lacks temporal and spatial limits; and since her dependence is voluntary, she lacks any natural inferiority in these aspects. She therefore has the full threefold freedom from limitation, while the specific supremacy which conventionally denotes Brahman still belongs to the husband alone. In this way, they conclude, no contradiction remains. They reiterate their reasoning at greater length. They began by saying “some” had inferred that the Goddess too is called Brahman, because her limitless excellence in nature and qualities is repeatedly established in the Vedārthasaṅgraha and Gadya-bhāṣya. They answered with the example of pots and garments: mere greatness cannot establish use of the word. Since the word is not used of her in Vedic or ordinary language, the unique conventional qualification of Brahman must mean absolute supremacy in every respect, distinguished from the unsurpassed excellence claimed for her in the Gadya. They identified the Lord's higher condition in the fact that he supports and possesses her, even when she equals Him in many other respects. They then argued that dependence and wifehood arise by her own wish and are therefore not natural deficiencies; thus, according to them, she retains an unrestricted nature and properties even though the husband alone is conventionally “Brahman.” This is the position the present commentary now examines. Reply. To say that Śrī is “infinite,” though not “Brahman,” in exactly this unrestricted sense is internally contradictory. The very definition of limitation by things which the critics cite says that any inferiority in nature, qualities or manifestations constitutes such limitation. Eternity and omnipresence may exclude limits of time and place. But the Tattvatīkā and Catuḥślokī discussions establish that Śrī possesses dependence, subordination and supportedness and lacks the husband's unlimited independence, ultimate nondependence and unique sovereignty over all. The opponents themselves say that complete cosmic causality is peculiar to Him and that she does not perform the whole world-work. Consequently she is relatively limited in both qualities and operations. How can she then possess the absence of limitation by things needed for the word “infinite” in the unrestricted sense? If the answer is that her subordinate relations are voluntary, so that the natural excellence of her own nature is still unlimited, then the same argument would make her absolutely greatest in every respect and therefore, on the critics' own definition, would permit the word Brahman to denote her. But if the answer is that subordination is established by the eternal mutual will of the couple and lasts as long as her own nature, so that it is natural and prevents her from being highest in every respect, the identical reasoning also prevents the denial of limitation by things. One cannot use the same everlasting dependent relation to exclude Brahmanhood yet disregard it when seeking unrestricted infinity. The attempt to remove the contradiction by making the dependence merely adventitious is also irreconcilable with the teachers' explanation of the Lord's having no equal or superior. That explanation cites his wife's status as his wife, subordinate to Him and supported by Him, not a temporary subordination laid over an underlying natural independence which would make the couple equal in every relevant respect. If all her qualities of independence and universal ownership belonged to her intrinsically in exactly the same way, a merely optional condition could not maintain His superiority. The very next line of the Gadya-bhāṣya brings this out: यथा प्रभा-गुणोत्कर्षे भास्करो निस्समाधिकः । श्रीमान् अपि तथैव स्यात् पतिः पत्नी-गुणोन्नतौ ॥ “As the sun is without an equal or superior when its radiance possesses excellence, so the Lord of Śrī, the husband, remains without an equal or superior through the greatness of His wife's qualities” [Gadya-bhāṣya, page 131]. The radiance receives its being as dependent upon and supported by the sun. Its greatness does not diminish the sun; rather, it confirms that no other sun possesses such radiance. So too the excellence of a wife belonging to, and dependent on, the Lord makes His greatness all the more exceptional: no other possesses a wife of this kind. “Possessor of Śrī” (Śrīmān) indicates the relation of support and supported, in keeping with the radiance analogy, while “husband” identifies the spousal relation. The natural import of both requires her dependent and subordinate relation to be enduring. Yet she is an exalted, conscious and sovereign being: revelation teaches that her wifehood, supportedness and subordination proceed by her own will together with her husband's. The fact that a relation is voluntary does not make it non-natural when the will is eternal and the relation remains throughout the being's existence. There is no temporary external occasion here like the redness of a crystal caused by a nearby red object. Thus her voluntary subordination is also an enduring, natural condition. Were her inferior relation merely an artificial condition and her unrestricted independence natural, the argument by which the teachers uphold the husband's unequalled supremacy would fail. Since the arrangement is eternal, her subordinate relation is natural in the relevant sense. Therefore some limitation in qualities remains, and the unqualified designation ananta as a Brahman-defining term does not apply to her. Her husband, by contrast, has unrestricted independence, ultimate ownership of all, freedom from any support, establishment in His own greatness, punitive authority and the other qualities comprising supremacy in every respect. His status as “infinite” and as the referent of “Brahman” remains unobstructed. Moreover, what becomes of the verse which the teachers used when asked how statements of the couple's equality are to be reconciled with their differences? ज्ञान-भोग-समानत्वे नित्यमुक्तेश्वरेषु च । यथा वैषम्यनियतिस् तथैवात्रेति नाविलम् ॥ — “Just as a difference is definitely retained despite equality in knowledge and enjoyment between the eternal or liberated beings and the Lord, so too here; there is no confusion.” Revelation says निरञ्जनः परमं साम्यम् उपैति — “Purified, he attains the highest similarity” [Muṇḍaka Upaniṣad 3.1.3]; yet the eternal and liberated souls cannot govern the whole universe through creation, preservation and destruction. The Lord can, and thus the Brahmasūtra specifies भोग-मात्र-साम्य-लिङ्गाच् च — “And because the indication is only of equality in enjoyment”
+
+[4.4.21], along with जगद्व्यापारवर्जम् — “With the exception of world-activity” [4.4.17]. The teacher invokes that very restriction in “equal in knowledge and enjoyment.” In the same way, even though Lakṣmī and Nārāyaṇa differ through the relation of dependent and possessor, supported and supporter, independent and subordinate, and motherly grace and fatherly punitive authority, a meaningful equality remains through their glorious nature, form, qualities, manifestations, sovereignty, disposition and immeasurable auspicious excellences. Hence “so also here; there is no difficulty.” The teachers' account of “having no limit of excellence relative to herself” does not mean that no excellence surpasses hers in any conceivable respect. Rather, its introductory context distinguishes her from Brahmā and other beings of limited and enumerable qualities. The Gadya begins ब्रह्मे शा द-
+
+सुरव्रजः सद यतस् त्वद्दिासदासीगणः — “Brahmā, Īśa and the hosts of gods with their consorts form the company of your servants' servants.” To distinguish her from the measurable excellences of these beings, it then says अनवधिकातिशयासङ्ख्येयेति — “Beyond limitation in excellence and uncountable.” No one among Brahmā and the others possesses anything approaching her excellence. This is the proper contextual meaning of “unsurpassed relative to herself.” If the couple's differences were purely artificial because voluntarily chosen and not an enduring part of their nature, the teacher would not have appealed to fixed difference alongside similarity. One would instead say that there was no genuine restriction on equality. Our account preserves that fixed difference while admitting the Goddess's likeness in innumerable auspicious excellences. Her attributes belong to the husband as His dependent, while His own attributes include being the final possessor of hers as well. Thus her resemblance can be stated with the restriction “apart from the unique supreme ownership and other marks”; the Lord remains supreme in all respects. This is a coherent reconciliation of both the likeness and the inequality. Therefore the statement that, although she voluntarily accepts a lesser role in unlimited ownership and chastisement, her entire nature and qualities are naturally unsurpassed, so that she must be free from limitation by things, has been refuted. The Gadya-bhāṣya's language of voluntary dependence does not make the resulting state merely an accidental, non-natural deficiency. One and the same being cannot be both greater and lesser in every respect. Ordinary accidental conditions, like a clear crystal taking on an apparent red color because of its proximity to something red, have an external, temporary cause. Here there is no later-introduced condition: the mutual will of Śrī and Nārāyaṇa is eternal, and their relationship proceeds from it for as long as they exist. It is therefore a natural condition in the sense relevant to the teachers' argument. If the critics insist that her dependent state is only an accident while her contrary unlimited independence is natural, the same maneuver would undermine the Lord's excellence: by the symmetry of their reasoning, His unrestricted independence might also be called a voluntary condition, while its contrary were natural. There would no longer be a secure basis for ascribing unqualified infinitude even to Him. If they rightly say that His independence proceeds from eternal will and is therefore natural, the same must be allowed for her dependence produced by the eternal will of both. Her enduring dependent status thus prevents her possessing the contrary unqualified sovereignty and the absolute infinity founded upon it. Those who understand the teachers' purpose and honor their sacred statements cannot maintain that her dependence is non-natural while the husband's independence is natural in an opposed sense. The Stotraratna-bhāṣya expressly says तव श्रियेत्यनेन विष्णोः श्रीरनपायिनी ... नत्यव्यव स्थत-प तपारा यर्यं प्र तष्ठा पतम् —
+
+“By the words ‘your Śrī,’ the celebrated teaching that Viṣṇu's Śrī never departs establishes her eternally fixed devotion to the purpose of her husband.” “Eternally fixed” means the relation holds throughout her existence. A purely adventitious relation is not eternal. Compare thirst and hunger in an individual soul: those arise through the adventitious relationship to a body acquired through karma, while the absence of thirst and the destruction of sin taught by revelation are features of the self in its proper condition. Lakṣmī's dependence is otherwise: it results from eternal mutual will, and hence is an eternal, natural relationship rather than a temporary bodily condition.
+
+The Catuḥślokī-bhāṣya itself states the natural status of her dependence in the verse already quoted: अत्यन्तं साम्यम् अप्य् अस्यां दृष्टान्त-स्वरसागतम् । स्थाप्यं नियत-निर्बाध-पत्नीत्वाद्य्-अविरोधतः ॥ — “Even the utmost equality suggested naturally by the illustration must be retained without contradicting her determined and unobstructed wifehood and the rest.” Here niyata means fixed for as long as the person exists and thus natural; “wifehood and the rest” includes subordination, dependence, motherhood and mediation. If every relation established by a permanent volition were to be called accidental, then the Lord's eternal divine auspicious body, His eternal realm, time and other entities established through His will would also be non-natural in the same objectionable sense. But the teachers regularly affirm that Śrī's dependence is eternal. The Rahasyatrayasāra teaches such matters with lines including त्वयि स्त्रीत्वे कान्ता-मृदिम-पतिपारार्थ्य-करुणा- क्षमादीन् वा भोक्तुं भवति युवयोः आत्मनि भिदा — “The distinction in your two selves permits the enjoyment of your femininity, beloved softness, devotion to the husband's purpose, compassion, patience and the like” [reference as supplied], and phrases like नत्यं तद्धमर्तुध मंणी —
+
+“Eternally possessing His attributes,” नित्यपतिपारार्थ्यम् — “Eternal devotion to the husband's purpose,” सङ्कल्पानुविधायिनी — “Following His resolve,” and “scripture is principally about the husband.” At the time of transmitting the work, the teachers also describe her being named as a qualifier: it is expressed by the very word श्रीमति — “possessed of Śrī,” which naturally denotes the husband characterized by His inseparable wife. The Gadya-bhāṣya says that the compatibility of her other attributes—possessing all other things while being herself dependent on the husband—is likewise easily understood. In light of such authorities, her dependence must be treated as enduring; she therefore cannot be completely free of an inferior relation compared with His unlimited ownership and cannot be the referent of “infinite” in precisely the same unqualified sense. Certain writers nevertheless insist [Śrītattvasiddhāñjana, page 14]: “This is the genuine doctrine of Deśika and the Bhāṣyakāra. As the husband controls all conscious and unconscious realities, so does the Goddess; as His essential being, continuance and activity are dependent upon none else, so are hers. Their lordships are therefore entirely equal. Yet neither controls the other, because neither is included among the objects capable of being controlled by the other. Just as the husband's sovereignty is unsurpassed through the absence of any other controller, so too the Goddess's sovereignty is unsurpassed through the absence of another controller.” They add that equal evidential weight belongs to scriptural statements of both as rulers of all beings and to the utterances of earlier teachers. As these authorities are, in their view, balanced in strength and unable to contradict one another, they must be interpreted equally. This, they say, will become manifest in the Catuḥślokī-bhāṣya's mention of the equality of statements that each is sovereign. They maintain that all the earlier discussions of opposing and established views then acquire their natural sense, since an objection concerning violation of the Lord's exclusive supremacy really arises, yet is resolved in another fashion than by denying her full sovereignty. Although both have completely unrestricted freedom, they say, the relation of governor and governed, and of principal and subordinate, is assumed by their common eternal will purely for the special enjoyment of their mutual love. The Tattvacintā discussion, they claim, had already explained that relation, and the fifth position of the Catuḥślokī-bhāṣya will establish that their subordinate-principal arrangement is only a voluntary, eternal part of their sport. They promise to explain it fully there. The claim that Śrī, just like her husband, governs every conscious and unconscious being is unsound. He performs every mode of control, both chastisement and favor; she, being exclusively gracious, cannot undertake punitive government. She therefore does not control every operation in His unrestricted sense. Moreover this statement directly contradicts the critics' own assertion that Lakṣmī possesses only the power for every cosmic operation rather than the entire operation itself, a distinction they have explicitly employed in their interpretation of the Siddhāñjana. Thus their claim of absolutely identical governance conflicts not only with our doctrine but with theirs. Nor is the further proposition that her existence, continuance and action depend on none else acceptable. Śrī is supported in all three by the Lord. The Stotraratna-bhāṣya explains her name as one who is sought by all other beings for the maintenance of their existence and activity, yet is herself supported by Him. The Tattvatīkā likewise states, या सर्वैः आश्रीयते सा ऽपि तदाश्रया — “She who is resorted to by all is herself dependent on Him,” with the Lord's name Śrīnivāsa clarifying the relation. Even if this relation exists through the willing consent of both, its eternity makes it an enduring feature of Śrī and establishes Him as her permanent support. How, in the presence of this difference, can their sovereignty be entirely identical? What meaning of sovereignty is intended: unrestricted ability to govern according to one's own will, or inability to be governed by anyone else without one's own consent? On the first understanding, both may exercise their authority over the cosmos; but, in the relation between them, the Lord can govern Śrī, whereas she cannot exercise equivalent authority over Him. The difference remains. On the second understanding, the Goddess may be beyond the control of everyone other than the Lord, but she is subject to Him by their mutual will. This too prevents identical independence. The arrangement is what the Gadya-bhāṣya teaches when it says that the Lord's possession of a wife so exceptional confirms that He has no equal or superior. The declaration ह्रीश् च ते लक्ष्मीश् च पत्न्याव् — “Hrī and Lakṣmī are your wives” naturally establishes her subordination and her relationship as the one governed by Him. Were the wife independently supreme in precisely the same way as the husband, His unique supremacy could not be safeguarded. The critics' formula “entirely equal” conflicts also with Deśika's cautious words “even the utmost likeness” must be harmonized with her wifehood. The opponents' next passage, from “even though the Goddess controls everything” through the quotation of the scriptural proofs of the rulership of all beings, is no more satisfactory. On what ground do they decide that the Lord, because He is not among the things ruled by others, cannot be controlled by Śrī? Neither ordinary perception nor inference extends to this issue. They must appeal to a revelation such as न तस्येशे कञ्चन — “No one whatsoever rules Him” [Taittirīya Nārāyaṇa, reference as supplied]. But no equivalent text establishes that the Goddess is outside the entire class of things governed by the Lord. On the contrary, texts such as ह्रीश् च ते लक्ष्मीश् च पत्न्याव् — “Hrī and Lakṣmī are your wives” establish her subordinate and supported relation to Him. Therefore the assertion that He has no authority over Śrī is much too weak. This is not to say that she is governed in the manner of an ordinary individual soul. Her dependence is unlike theirs, for it arises through the will of both herself and her husband. But she is nevertheless dependent, and that establishes a distinction. Consequently the comparison “As the Lord has no higher ruler, His sovereignty is without any upper limit relative to Him; so also hers” fails. His sovereignty truly has no such limiting ruler, whereas she has the husband as the one on whom she depends. Her sovereignty therefore has a higher reference in Him. No contradiction with the Gadya-bhāṣya's statement “here ‘unlimited’ means lacking a superior boundary relative to herself” arises, for the preceding words compare her with Brahmā and the other gods with finite, countable qualities. In that context the statement means that no Brahmā or other subordinate deity has an excellence comparable to Śrī's. It does not mean that she lacks every relation of inferiority to her own husband. ू ानाम् — “Ruler of The opponents also appeal to the equality of the Vedic proofs. We grant that ईश्वरीं सवर्तुभत all beings” [Śrīsūkta], तमीश्वराणां परमं महेश्वरम् — “That supreme great Lord of rulers” [Śvetāśvatara Upaniṣad 6.7], ईशानो भूतभव्यस्य — “Lord of what has been and what will be” [Kaṭha Upaniṣad 4.12], and एष सर्वेश्वर एष भूताधिपतिः एष भूतपालः — “He is the Lord of all, the lord of beings, their guardian” [Bṛhadāraṇyaka Upaniṣad 4.4.22] are each authoritative. But two additional scriptural statements must be remembered: न तस्येशे — “No one governs Him” and न तत्समश् च — “There is none equal to Him” [Śvetāśvatara Upaniṣad 6.8, as cited]. Revelation also makes Śrī His wife. The unrestricted sense of “ruler of all” must therefore be understood consistently with that wifehood and subordination. Scripture's denial of a being equal or superior to the Lord excludes another fully independent Lord; it need not exclude a supreme yet dependent and consenting sovereign such as Śrī. That she willingly performs the subordinate role does not destroy her genuine sovereignty. The alternative reading, which makes her independently equal in all respects, would directly contradict the prohibition of an equal and the evidence for her wifehood. Moreover it would collide with the many teachings that maintain the Lord's unique superiority through her subordination—यथा प्रभा-गुणोत्कर्षे भास्करो निस्समाधिकः — “As the sun has no equal or superior through the excellence of its light”; ज्ञान-भोग-समानत्वे — “Despite equality in knowledge and enjoyment”; अत्यन्तं साम्यम् अप्य् अस्यां — “Even the utmost equality of hers”; and the statement that her remaining properties likewise include dependence upon the husband while making all other realities subordinate to her. It would contradict the Vedic description of her as wife as well. Their claim that both the opposing and established arguments would then run naturally is misplaced: it is our explanation that preserves the course of those arguments. Consider how the Gadya-bhāṣya actually proceeds. It first introduces the expression “unsurpassed and innumerable” to distinguish Śrī from the gods and their consorts belonging to the class of God's servants. Then the prior view asks: “Surely the Lord alone has unrivalled sovereignty, according to तमीश्वराणां परमं महेश्वरम् — ‘the supreme great Lord of rulers’; सर्वेश्वरः कृष्णः — ‘Kṛṣṇa is the Lord of all’; न तत्समानश् चाभ्यधिकश् च दृश्यते — ‘None equal or greater than Him is seen’; and न त्वत्समो ऽस्त्यभ्यधिकः कुतो ऽन्यः — ‘None equals you; how could anyone be greater?’ [Bhagavad-gītā 11.43]. The title पुंस्प्रधानेश्वरेश्वरी — ‘Mistress of those who are Lords over the chief male [principles]’ [Lakṣmīsahasranāma, reference as supplied] must be read differently because of the feminine ending and the contrary scriptural evidence. By the go-balīvarda convention, when general and special terms occur together the special subgroup is separated: God is ruler over Brahmā and similar sovereigns, and she is the wife of that ruler. The feminine ending arises according to the grammatical rule प्रयोगादाख्यायाम् [Aṣṭādhyāyī 4.1.14]. To say instead that she controls the male principles by her power and the Lord by her attractiveness is ू ानाम् — ‘ruler of all beings’ is explained accordingly.” strained and grotesque. The phrase ईश्वरीं सवर्तुभत [Gadya-bhāṣya, pages 130–131, as cited.] In the established conclusion, however, the same commentary answers: “Even if that interpretation ू ानाम् — ‘of all beings’ of a name is possible, it cannot be imposed upon the Vedic text. The genitive सवर्तुभत must have its full grammatical connection, and the feminine ending can be explained by usage. Another mantra actually says अस्येशाना जगतो विष्णुपत्नी — ‘The wife of Viṣṇu is ruler of this world’ [Taittirīya Saṃhitā 4.4.12].” [The source's transmitted sentence briefly discusses whether that text may specifically refer to the Earth, counted as her manifestation.] The Śrīvaikuṇṭha-gadya also speaks of Śrī commanding even the attendants Śeṣa, Śeṣāśana and the rest in whatever service of God is appropriate to their respective conditions: शेष-शेषाशनादि-सर्व-परिजनं भगवतस् तत्तदवस्थोचित-परिचर्यायाम् आज्ञापयन्तीम् — “She who directs all attendants, including Śeṣa and Śeṣāśana, to the service appropriate to each state.” The early teachers praise the same lofty position. Yāmunācārya says: यस्यास्ते महिमानम् आत्मन इव त्वद्-वल्लभो ऽपि प्रभुः । न अलं मातुम् इयत्तया निरवधिं नित्यानुकूलं स्वतः ॥
+
+“O Mother, even your beloved Lord cannot measure the extent of your greatness, which is limitless, naturally favorable and eternal, any more than His own” [Stotraratna 28, as quoted]. The Vedārthasaṅgraha calls her स्वाभिमत-स्वानुरूप-स्वरूप-रूप-गुण-विभवैश्वर्य-शीलाद्यनवधिक-महिम-महिषी — “His queen, whose boundless grandeur consists in a nature, form, qualities, manifestations, sovereignty and dispositions fitted to Him.” Kureśa says त्वन्-महिमावधिर् न हरिणा नापि त्वया ज्ञायते — “The limit of your glory is known neither by Hari nor by you” [Śrīstava 8]; and his son says तव भगवतश् चैते साधारणा गुण-राशयः — “These hosts of attributes belong in common to you and the Lord” [Śrīguṇaratnakośa 32].
+
+The conclusion then explains that this does not diminish the Lord's uniqueness; rather, having a wife of boundless excellence makes His supremacy still clearer. There is none other possessed of such a wife; revelation declares ह्रीश् च ते लक्ष्मीश् च पत्न्याव् — “Hrī and Lakṣmī are your wives,” supplemented by अप्रमेयं हि तत् तेजो यस्य सा जनकात्मजा — “Immeasurable is the might of him whose beloved is Janaka's daughter.” Accordingly there is no conflict in Śrī's endless virtues. The commentary confirms this in two verses: यथा प्रभा-गुणोत्कर्षे भास्करो निस्समाधिकः । श्रीमान् अपि तथैव स्यात् पतिः पत्नी-गुणोन्नतौ ॥ ज्ञान-भोग-समानत्वे नित्यमुक्तेश्वरेषु च । यथा वैषम्यनियतिस् तथैवात्रेत्यनाविलम् ॥ “As the sun remains without equal or superior through the excellence of its radiance, so the Lord of Śrī, the husband, remains without equal or superior through the exalted qualities of His wife. And just as differences persist between the eternal or liberated souls and the Lord despite equality in knowledge and enjoyment, so it is here also; there is no difficulty.” [Gadya-bhāṣya, pages 130–131.] This is the actual sequence of the prior and established views. In the prior view, the title “Mistress of the sovereigns” is restricted to mean the wife of the Lord who controls Brahmā and the other sovereigns; it even rejects the view that she governs the male principles independently by power. The phrase “ruler of all beings” is also understood there through her wifehood, rather than affirming independent governance. In that prior view she is not given universal control over Brahmā and all other beings. But the established conclusion insists that the Vedic genitive “of all beings” must be allowed its natural sense. It adds the mantra अस्येशाना जगतो विष्णुपत्नी, the Śrīvaikuṇṭha-gadya's statement that Śrī commands even Śeṣa and the Lord's retinue, and the testimony of Yāmuna and later teachers. Her sovereignty over all besides the Lord is thereby established. The possible objection that this makes her equal to the Lord in an unrestricted way is then answered precisely by her wifehood, His exclusive superiority, and the sun-radiance analogy. The subsequent verse reconciles likeness of knowledge and enjoyment with the abiding distinction of subordinate and possessor. Thus the established position does not admit the opponents' claim that Lakṣmī, like her husband, depends on no one for existence, continuance or operation, or that God has no ruling relation to her. Her willing subordination is part of the established position. The passage's meaning is entirely sound on our interpretation. By contrast, the suggestion that both are fully independent and ungoverned in exactly the same sense makes the rebuttal of the objection to the Lord's unequalled superiority incoherent. The critics say next: “Because the Goddess possesses true Lordship, the commentator could not dismiss the difficulty simply by denying it. The difficulty that the Lord might have an equal therefore arises genuinely; and the commentary rightly removes it by another device.” But on their understanding, if the two each actually govern everything without depending on the other and each possess unsurpassed sovereignty in exactly the same sense, the contradiction is not merely imagined. It is really present. A “possible objection” (prasaṅga) is a supposition raised for removal, just as one supposes a pot to be on the ground in order to deny that it is there; it is not an already established contradiction which can be removed merely by words. How could the proposed denial of an equal be effective when that equality has already been made real in every respect? What is the alleged “other device” of reconciliation? If it is her subordination and dependence, then even if a subordinate sovereign exists, the denial of another independent sovereign preserves the Lord's uniqueness. But admitting this means Śrī is governed by Him, and while she has sovereignty over everything other than the Lord, she lacks His unrestricted government over her. She can surpass Brahmā and the other gods immeasurably yet not lack an upper reference in Him; the proposed absolutely identical sovereignty is therefore not obtained. If the “other device” instead asserts that both are unrestrictedly independent while a principal-subordinate relationship is imposed by common will for love, it is still contradictory if that relationship is eternal. The same nature cannot at once be unrestrictedly independent and be enduringly dependent on another in the very same respect. Calling the relation voluntary does not remove the opposition, because an eternally willed relation persists for as long as its subjects exist. One might try to distribute the two states in time: before some division there was unrestricted independence, and afterward the principal-subordinate arrangement was adopted. There is no such previous and subsequent pair of states. If the relationship truly begins, its eternity established through eternal will would be lost. The division is beginningless, so no temporal contradiction need be introduced; similarly the husband-wife relationship and the possession of their eternal divine forms have always been established. There is no need to elaborate endlessly. Transition to verse 39. An objection remains: if Śrī is not “infinite” in the Brahman-defining sense, how can all things be referred to her by co-referential expressions (sāmānādhikaraṇya)? Scripture uses such expressions of the Infinite, as in विश्वम् एव इदं पुरुषः — “All this universe is indeed the Person,” and पुरुष एव इदं सर्वम् — “The Person alone is all this” [Taittirīya Nārāyaṇa 1.1.1, references as supplied]. The next verse distinguishes her pervasive support and possession of all things from the unqualified infinity peculiar to Brahman.
+
+Textual note: The source divides अनवधिकातिशयम् across a line as अनव धका- / तशयं ; these are one compound.
+</details>
+
 </details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
-<details><summary>मणिदीपिका - अवतारिका</summary>
+<details><summary>श्रीशैलेशः - अवतारिका</summary>
 
 अनन्तस्य हि सर्ववस्तु-सामानाधिकरण्यं दृष्टम् - "विश्वम् एव इदं पुरुषः", "पुरुष एव इदं सर्वम्"[^86_2] इत्यादिष्व् इत्यत आह -
 
@@ -1904,13 +2378,18 @@ The last line is quoted by Manidipikā, p. 93.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+Ramā may be described in co-referential expressions with everything because all things are subordinate to her. She is omnipresent and eternal; nevertheless, she has limitation in respect of things.
+</details>
+
 <details><summary>मूलम्</summary>
 
 सामानाधिकरण्यार्हा सर्वशेषितया रमा ।  
 विभ्वी नित्या च साथापि परिच्छिन्नैव वस्तुतः ॥ ३९ ॥
 </details>
 
-<details><summary>मणिदीपिका</summary>
+<details><summary>श्रीशैलेशः</summary>
 
 इति ।
 
@@ -1925,11 +2404,18 @@ The last line is quoted by Manidipikā, p. 93.
 [^86_1]: Tai. Samh. IV. 4.12.
 </details>
 
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+“Fit for co-referential predication” means that she can be spoken of in expressions which attribute all things to a single underlying reality, as in अथार्वे वष्णुर् इयं वाणी — “Viṣṇu is the meaning and she is speech” [Viṣṇu Purāṇa 1.8.18]. “Because all things are subordinate to her” also suggests her supporting all things. One might add “because she governs all things,” but that would incorrectly suggest the same unrestricted twofold government of favor and punishment which belongs to her husband; her government in its punitive aspect has already been denied repeatedly. Nevertheless, because all conscious and unconscious things other than the Lord are subordinate to her and supported by her, she can be described in a co-referential manner with all those things, as their owner and support. No obstacle prevents it.
+
+Question. If she is eternal, all-pervading, and supports all things, why is she not “infinite”? Eternity excludes limitation by time; omnipresence excludes limitation by space; and these seem to yield unsurpassed essential nature. Verse 39 admits her eternity and pervasion, yet says she remains “limited with respect to things.” For the Nyāyasiddhāñjana defines limitation by things as “being inferior in some respect, in nature, qualities or manifestations.” Even though no spatial or temporal limitation, or inferiority of essential nature, is found in Śrī, there is an inferiority in the qualities of unlimited independence and the like, and in the way she carries out the activities of the universe. Therefore she lacks freedom from every limitation, the meaning of the unqualified “infinite” which defines Brahman. The following verse explains this difference in qualities and functions.
+</details>
+
 </details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
-<details><summary>मणिदीपिका - अवतारिका</summary>
+<details><summary>श्रीशैलेशः - अवतारिका</summary>
 
 गुणतो व्यापारतश् च अपकर्षम् एवाह -
 </details>
@@ -1944,13 +2430,18 @@ The last line is quoted by Manidipikā, p. 93.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+For, compared with her husband, she is lesser in activity and qualities. Being a creator does not follow from omnipresence, nor does atomic size itself prevent it.
+</details>
+
 <details><summary>मूलम्</summary>
 
 व्यापारतश् च गुणतो न्यूनत्वात् पत्यपेक्षया ।  
 स्रष्टृत्वं न विभुत्वेन नाप्यणुत्वेन तत्क्षतिः ॥ ४० ॥
 </details>
 
-<details><summary>मणिदीपिका</summary>
+<details><summary>श्रीशैलेशः</summary>
 
 इति ।
 
@@ -1969,11 +2460,16 @@ The last line is quoted by Manidipikā, p. 93.
 [^87_1]: NS, p. 324.
 </details>
 
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+“Lesser in activities” means that, unlike her husband, she does not perform the punitive work of the entire universe. The Catuḥślokī commentary says: “In the definition of world-causality also she is distinguished, owing to inferiority with respect to activity.” “Lesser in qualities” refers to unbounded independence, being the ultimate possessor of all, unswerving majesty and the fatherly authority to chastise. Connect both expressions with the preceding “she is limited with respect to things.” Objection. Since Śrī is omnipresent and the omnipresent Supreme Self creates the whole universe, why should she not possess the capacity and performance of universal creation? The answer is that omnipresence by itself does not entail creativity: time and similar all-pervading realities are not thereby creators. To create is to perform a creative act, which involves a resolve corresponding to the creation; unconscious time cannot make such a resolve. Nor can one rescue the inference simply by adding consciousness to omnipresence. Consider what the proposed inference establishes: does omnipresent consciousness entail undertaking every act of creation, undertaking some creative acts, or merely possessing the power for every act? The first is false because the acts required to produce trees and hell-dwellers are punitive and cannot be attributed to Śrī. We accept the second, since creating gods and human beings and similar forms may be gracious; and there is no dispute about the third, her universal creative power. Thus the teacher's claim that she does not actually cause the whole universe like her husband remains intact. The verse mentions her inferiority in activity because punitive activity does not take place in her. “Nor does atomicity prevent it” serves as a parallel: atomic size is not an obstacle to creativity, as Brahmā and other limited beings can perform particular acts of creation. Just as atomicity does not itself prove inability to create, omnipresence does not itself prove ability to undertake every cosmic act. Her capacity even for the punitive side of government is considered next.
+</details>
+
 </details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
-<details><summary>मणिदीपिका - अवतारिका</summary>
+<details><summary>श्रीशैलेशः - अवतारिका</summary>
 
 निग्रहात्मक-नियमनांशे ऽपि श्रियः सामर्थ्यसम्भवेन तद् आदाय सर्व-नियन्तृतया जगत्प्रकारित्वसम्भवेन सर्वजगत्सामानाधिकरण्यम् अपि सम्भवतीत्यभिप्रेत्याह -
 </details>
@@ -1988,13 +2484,18 @@ The last line is quoted by Manidipikā, p. 93.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+Śrī possesses the power but not the will [to punish]: this is the established distinction in respect of governing. Scripture is the authority for it; this is the straightforward, great path.
+</details>
+
 <details><summary>मूलम्</summary>
 
 शक्तिः श्रियो ऽस्तु नेच्छा नियन्त्रिका व्यवस्थितिः ।  
 शास्त्रप्रमाणकं ह्य् एतद् अक्लिष्टो ऽयं महापथः ॥ ४१ ॥
 </details>
 
-<details><summary>मणिदीपिका</summary>
+<details><summary>श्रीशैलेशः</summary>
 
 इति ।[^88_1]
 
@@ -2015,11 +2516,16 @@ The last line is quoted by Manidipikā, p. 93.
 इति स्मारयन्त्या नृशंसत्व-प्रसङ्गः एव नास्ति।
 </details>
 
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+“Aspect of governance” means its punitive part, the dispensing of chastisement. The whole meaning of governance embraces both showing favor and imposing restraint, so chastisement is called one of its aspects. [The transcript's short gloss reads नियन्त्रंशे and supplies “after vyavasthitiḥ,” indicating a syntactic reconstruction.] Her power to punish exists, but the wish to punish does not: this established distinction rests on scripture. The scriptural evidence is Sītā's statement: असन्देशात् तु रामस्य तपसश् चानुपालनात् । न त्वां कुर्मि दशग्रीव भस्म भस्मार्ह तेजसा ॥ “Because Rāma has not given the command and I preserve my discipline, O ten-headed one, I do not turn you into ashes by my power, although you deserve to become ashes.” [The source attributes the verse to a Viśvaksena-saṃhitā at this point; earlier it attributes it to the Rāmāyaṇa.] The teachers explain this passage in connection with आनृशंस्यं परः धर्मः — “Freedom from cruelty is the highest duty.” Sītā, by recalling this, removes any possibility of cruelty in herself. Even against those who have gravely injured her, she, though capable, cannot desire punishment; her own words establish it. Accordingly Śrī possesses a gracious resolve and also the power to punish. By distinguishing actual grace from punitive capacity, one can sustain the scriptural expressions placing all things under her government without forced explanation. Hence “This is the unobstructed great path”—a path accepted by great teachers. Yet her government is not identical with that of her husband, because His has both punitive and gracious operations while she exercises only the gracious operation. There is nonetheless one shared foundation for speaking of both as Lords: possession of the two realms. This is supported by such traditional expressions as मकारस्तु तयोर्दस — “The letter ma [the self signified by it] is the servant of both,” and अस्या मम च शेषं हि विभूतिर् उभयात्मिका — “The twofold realm is dependent upon her and upon Me.” Verse 42 states the shared sovereignty and the husband's special marks separately.
+</details>
+
 </details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
-<details><summary>मणिदीपिका - अवतारिका</summary>
+<details><summary>श्रीशैलेशः - अवतारिका</summary>
 
 निग्रह-रुचिश् च समर्थाया एव अस्याः अत्यन्तापकारिष्व् अपि न सम्भवतीति स्व-वाक्य-सिद्धम्" इति। स्व-वाक्यञ्चोक्तम् एवा श्रियो ऽनुग्रह-सङ्कल्पो ऽस्ति। निग्रहसामर्थ्यम् अस्ति। उभयथा नियन्तृत्वम् आदाय सामानाधिकरण्यनिर्वाहो मुख्यः एव न तु क्लिष्टः इत्य् आह - "अक्लिष्टो ऽयं महापथः" इति। महतां पन्थाः इति महापथः, महाजनपरिगृहीतः इत्यर्थः । श्रियः उक्त-रीत्या नियन्तृत्वस्य उभयात्मकत्वेन भगवद्गतनियन्तृत्ववद् ऐक्यरूप्यं न सम्भवति । उभयाधिष्ठानञ्चैकं शेषित्वम्, "मकारस् तु तयोर्दासः"[^88_2] "अस्या मम च शेषं हि विभूतिर् उभयात्मिका"[^88_3], इत्यादि प्रमाण-सम्प्रदाय-प्रतिपन्न-विभूतिद्वयशेषितालक्षणेश्वरता तु भगवतः श्रियश् च समानतया आह -
 
@@ -2038,13 +2544,18 @@ The last line is quoted by Manidipikā, p. 93.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+Through sovereignty over the two realms alone, their Lordship is alike; but causality and the other defining marks of Brahman belong only to the husband, not to both.
+</details>
+
 <details><summary>मूलम्</summary>
 
 विभूतिद्वय-शेषित्व-मात्रेणेश्वरता समा ।  
 हेतुत्वादि ब्रह्मलक्ष्म पतिमात्रस्य, नोभयोः ॥ ४२ ॥
 </details>
 
-<details><summary>मणिदीपिका</summary>
+<details><summary>श्रीशैलेशः</summary>
 
 इति ।
 
@@ -2059,11 +2570,16 @@ The last line is quoted by Manidipikā, p. 93.
 विशिष्टब्रह्मानुभवार्थतया उपास्यत्वे ऽपि तद्गतनिग्रहनिवृत्त्यर्थतया उपास्यत्वासम्भवादद् इति भावः।
 </details>
 
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+The word “alone” (mātra) limits the resemblance: it excludes the idea that Śrī governs in precisely the same way as her husband, since their governance, as already shown, has two different forms. In हे तत्ु वा द — “causality and the rest” — the intended marks are those set out by the Tattvatīkā, such as ु ु भर् उपास्यता — “Being the cause of all effects and being the object of worship of समस्त-कायर्तु-हे तत्ु वं मुमक्ष seekers of liberation.” These belong to the husband alone, because He alone can perform all the relevant activities, including those which remove punishment. That is the sense of “not both.” Nor can Śrī be worshipped with precisely the same intention as Him, namely “Cease the punishment directed at me and grant me full experience.” She is worshipped for the complete experience of Brahman qualified by Śrī, but not as the one who must first put an end to her own punitive acts, since no punitive act originates from her. This is the intended distinction.
+</details>
+
 </details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
-<details><summary>मणिदीपिका - अवतारिका</summary>
+<details><summary>श्रीशैलेशः - अवतारिका</summary>
 
 ननु चेतनाचेतनव्यावर्तकतया ब्रह्म-लक्षणभूतानां विभुचेतनत्व-विभूतिद्वयशेषित्व-निरुपाधिकशेषित्व-शरण्यत्व-व्याप्यत्व-सिद्धाञ्जनोक्तजगज्जनकत्वात्महविरुद्देश्यत्वादीनां श्रियो विद्यमानत्वात् कथं हेत्वादि-ब्रह्मलक्षणयोगः इत्यत आह -
 </details>
@@ -2078,13 +2594,18 @@ The last line is quoted by Manidipikā, p. 93.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+“The properties which Deśika has said are common to the divine couple are not [for that reason] the defining characteristics of Brahman. This is the sound determination.” [The supplied transcript numbers this passage “42” again; another witness treats it as an additional stanza after 42.] It is not a denial that the properties belong to both. It denies the inference that what is common to both must be the special mark by which Brahman is defined in the second Brahma-sūtra and the Tattvatīkā. The subsequent text of the source begins with the discussion of आनीदवातम् and svadhā; that discussion lies beyond the present verse-42 stopping point.
+</details>
+
 <details><summary>मूलम्</summary>
 
 साधारणानि दम्पत्योः यान्युक्तानीह देशिकैः ।  
 न तानि ब्रह्मलक्ष्मणीत्येष साधु विनिर्णयः ॥ ४२ ॥
 </details>
 
-<details><summary>मणिदीपिका</summary>
+<details><summary>श्रीशैलेशः</summary>
 
 इति ।[^89_1]
 
@@ -2113,11 +2634,16 @@ The last line is quoted by Manidipikā, p. 93.
 [^89_3]: The MS of Manidipika does not have this verse, but it has been explained in detail as other Karikas. Hence its inclusion in the text.
 </details>
 
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+Question. Yet omnipresent consciousness, possession of both realms, unrestricted ownership of the beings subject to her, being a refuge, being all-pervading, the capacity to generate the world as taught in the Nyāyasiddhāñjana, being the object intended in the offering of the self, and similar qualities belong to Śrī. Since those properties distinguish the divine from conscious and unconscious nondivine entities, why should they not themselves be called the distinctive marks of Brahman? The concluding supplementary stanza answers: साधारणानि दम्पत्योः यान्युक्तानीह देशिकैः । न तानि ब्रह्मलक्ष्मणीत्येष साधु विनिर्णयः ॥
+</details>
+
 </details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
-<details><summary>मणिदीपिका - अवतारिका</summary>
+<details><summary>श्रीशैलेशः - अवतारिका</summary>
 
 चतुरुश्लोक्यधिकारपरामर्शे ऽपि न लक्ष्म्याः पतिवत् कारणत्वादिप्रतिपत्तिर् इत्याह -
 </details>
@@ -2141,6 +2667,17 @@ The last line is quoted by Manidipikā, p. 93.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+**(43)** This is the meaning of the Bhāṣya on “Śreṣṭhaś ca,” as examined in the section on the Catuḥślokī: in the expression “ānīd avātam,” the existence of the One alone is taught.
+
+**(44)** It is shown that svadhā means the power of maintaining oneself, not Śrī. The position that svadhā means Śrī, and that the Lord’s subsistence depends upon her—
+
+**(45)** —has been rejected. The causality of Śrī was neither asserted nor even proposed there. Since there is no cogent reason [for the opposite interpretation], let the discerning examine this distinction. [The reference edition reads अत्रेदं where the transcript has अभे दं.]
+
+**(46)** Even if a sentence teaches Lakṣmī’s existence before creation, her being the cause of the world must not be inferred from that alone, since it would lead to excessive consequences.
+</details>
+
 <details><summary>मूलम्</summary>
 
 श्रेष्ठश् चेत्येष भाष्यार्थः चतुरुश्लोक्यधिकारतः ।  
@@ -2156,7 +2693,7 @@ The last line is quoted by Manidipikā, p. 93.
 जगत्कारणता लक्ष्म्याः न कल्प्या अतिप्रसङ्गतः ॥ ४६ ॥
 </details>
 
-<details><summary>मणिदीपिका</summary>
+<details><summary>श्रीशैलेशः</summary>
 
 इति ।
 
@@ -2206,11 +2743,28 @@ The last line is quoted by Manidipikā, p. 93.
 [^91_2]: Sri Bhashya I.4.17.
 </details>
 
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+The meaning of the supplementary determination preceding this verse is that a defining characteristic must be found in something possessing the attribute that determines the object defined, and nowhere else. Thus, the characteristic of originating the world and the rest, when given as a mark of Brahman, must belong to what possesses Brahmanhood. The sovereignty over both realms and similar characteristics belong to Lakṣmī too, although she does not have Brahmanhood in that specifically defined sense, and therefore these cannot be defining marks of Brahman. This is what is meant by “the qualities common to the couple.” Their common ownership of the two realms instead distinguishes what the word Īśvara denotes; both members of the couple may be called Lords. In other words, the qualities that Deśika describes in the Nyāyasiddhāñjana as common to both are not the defining characteristics of Brahman, precisely because they also belong to Lakṣmī. The cause of the world's origination and the other such characteristics are the marks of Brahman; the others are not. This is the “sound determination.” The sense in which the Nyāyasiddhāñjana uses janakatva (being a progenitor) will be explained subsequently. The discussion of the “Śreṣṭhaś ca” passage. An objection is raised concerning the text: आनीदवातं स्वधया तदेकम् । “That One breathed, without air, by its own svadhā.” [The transcript identifies the passage with Taittirīya Brāhmaṇa 2.8.9; compare the Vedic wording and the commentarial discussion.] Because this speaks of breathing—the operation of the chief vital breath—during the great dissolution, one might suppose that the chief vital breath, although elsewhere declared to arise from Brahman in “From this the vital breath arises,” really has no origination, just as the origination of the individual self is not literal origination. But before the world is created scripture explicitly specifies the One alone; “from this the vital breath arises,” like the declarations that earth and the other elements originate, expressly states its production, and no text prohibits its production. Thus the principal vital breath truly originates. The initial disputant puts his reasoning into verse: श्रे ष्ठश् च सृष्टिेः प्राक्काले वतर्तुते कायर्तुदशर्तुनात् । तेनात्मवत् कार्यतास्येत्यवोचत् पूर्वपक्ष्यपि ॥ “The chief [breath], too, exists before creation, because its effect is observed; hence the objector said that it must be an effect like the self.” [The text's use of kāryatā here must be read with the ensuing discussion of the kind of origination meant.] The answer in the Bhāṣya is that the phrase “It breathed without air” is not referring to the chief breath. Rather, it asserts the existence of the Supreme Brahman alone, for the very same statement says “without air.” The objector maintains that the breath, which sustains the embodied organism and is therefore called foremost, exists even in the dissolved state because its activity of breathing is mentioned. His question is whether its being an effect resembles the case of the well-known eternal self or rather that of the produced elements, such as space. The commentary rejects the attempt to establish an independently existing chief breath at dissolution. The transcript additionally transmits these verses within the discussion: जगत्समस्तं नष्टं प्राक् जगन्मातरमित्यपि । श्रीप्रभावपरं सूचे कारणत्वं न भाष्यते ॥ आनीदवातं स्वधयातदेकमिति हि श्रुतौ । स्वधा श्रीः प्राक् स्थितत्वाच्च जगद्धेतुरिति भ्रमः ॥ “Before [creation] the whole world had been dissolved. Even ‘Mother of the World’ points to Śrī’s greatness; it does not assert her being its cause. When scripture says ‘That One breathed without air, by svadhā,’ it is mistaken to infer, ‘svadhā is Śrī; because she existed before creation, she is the cause of the world.’” [These verses appear as commentary or manuscript insertions, not as the numbered mūla.] The term “even” in the reference to the original opponent includes the settled reply. Neither side establishes Lakṣmī’s being the unrestricted cause of the entire world. The conclusion begins from the uniqueness of what exists prior to creation, maintains that the chief vital breath is produced, and says that “It breathed without air” declares only the existence of Supreme Brahman. This is why the Catuḥślokī discussion, upon consideration, does not teach a world-causality belonging to Lakṣmī exactly as it belongs to her husband.
+
+Śrīśaileśa now quotes the exposition in the Catuḥślokī-bhāṣya. It first considers the objection that the word svadhā denotes Lakṣmī: the Purāṇic utterance “You are svadhā, sanctifier of the world” and her words in the Mahābhārata, “I am both svāhā and svadhā,” permit this name to be applied to her. One might accordingly claim that Brahman's breathing depends upon Lakṣmī. This is impossible, because Brahman, on whom the existence of everything depends, cannot depend upon another for its own subsistence. A usage in some other context is insufficient to establish that svadhā must mean Lakṣmī here. By its components it can mean “that which is established in itself”; or it can mean Brahman's own sustaining of the universe. The Śrī-bhāṣya, in the Śreṣṭhaś ca discussion, specifically says that “It breathed without air” does not refer to the chief breath, but to the solitary existence of Supreme Brahman. Thus independent existence is the intended meaning. Even if svadhā means Lakṣmī, one should understand an association of the two rather than Brahman's dependence upon her. The Mahābhārata gives an example: कृत्वा मत्स्थानि भूतानि चराणि स्थावराणि च । एकाकी विद्यया सार्धं विचरिष्ये द्विजोत्तम ॥ “Having placed in myself all beings, moving and immovable, I shall move alone, together with knowledge, O foremost twice-born.” [Mahābhārata, Mokṣadharma, as cited in the transcript.] ततो भूयो जगत्सृष्टिं करिष्यामीह विद्यया । “Then, again, I shall create the world here with knowledge.” The word vidyā there may refer to primordial nature and the like. Even so, the example is apt for the mere association implied by a companion mentioned in the same expression. Alternatively, when scripture says “It breathed by svadhā,” it may convey a dependence born of love, as in: तेनेयं स च धर्मात्मा मुहूर्तम् अपि जीवति । “Through him she lives, and that righteous one also lives, even for a moment.” [Rāmāyaṇa, Sundarakāṇḍa; the transcript gives differing verse references.]
+
+This is not real dependence in existence, but an emotional expression. Consequently, “the explanation of the Bhāṣya in the Catuḥślokī section” refers to this very elucidation of the Śreṣṭhaś ca passage. “In ‘It breathed without air’ the existence of the One alone is stated” means that only Brahman, existing through itself, is asserted. The intended point is not the causality of Śrī.
+
+The objector appeals to the expression स्वधा त्वं लोकपावनी—“You are svadhā, sanctifier of the world”—and takes svadhā to mean Śrī. It would then seem that the Lord’s breathing depends upon her. The teachers instead accept the derivation “that which is placed in itself,” because this conveys selfdependent existence. Or svadhā is his own support of the universe. He whose existence is the independent foundation of all other existence cannot depend on another even for breathing. This derivation is more suitable to the present passage than the mere occurrence of the word as a name of Lakṣmī elsewhere. Thus the root verse says, “Svadhā is the capacity to maintain oneself, not Śrī.” The expression “his own sustaining of the world” is the second derivation and explains precisely what “capacity for sustaining himself” is intended to mean: the power proper to him for maintaining the universe.
+
+The phrase “assuming that svadhā means Śrī, the Lord's existence would depend on her” states the objection entertained in the exposition of “That One breathed without air, by svadhā.” “This is rejected” points to the impossibility of a reality upon which every existence depends being itself dependent upon another's breathing or support. Accordingly, examination of the Catuḥślokī commentary on the Śreṣṭhaś ca passage shows that Śrī's having world-causality exactly like her husband was not proposed, let alone established. What was considered was the suggestion that Brahman's vital activity depended upon Lakṣmī, and that suggestion was dismissed by establishing Brahman's independent existence. The verse asks discerning readers to examine the scriptural sentence with adequate reasoning: it is meant to establish Brahman's nondependence, not a separate assertion that Śrī causes the universe.
+
+Textual note: The supplied transcript has अभे दं, but the reference root-text edition has अत्रेदं. These give different senses; the latter is preferred for the concluding appeal to learned readers.
+
+Objection. If the Catuḥślokī commentator also admits the interpretation “Even if the word svadhā denotes Lakṣmī, association is what is meant here,” we learn that Brahman was in Lakṣmī's company during the cosmic dissolution. Why, then, should her presence before creation not establish her worldcausality like his? The reply distinguishes two possibilities. Is her causality inferred from the bare fact of her existence before creation, or from her status as the Lord's inseparable qualifier, as indicated by the expression of association? The second status is accepted: she qualifies him, as the earlier verse beginning “By whose resolve” states. But this does not give her the same unrestricted causality as her husband, for her exclusively gracious nature excludes her participation in punitive activities. There is an unrestricted cosmic causality, encompassing operations of both favor and punishment, that constitutes Brahman's special mark; and there are the beneficent acts in which Śrī can actively participate. This distinction must not be overlooked. Against the first possibility the verse says that existence at the earlier time does not prove causality. If everything present during dissolution were therefore the cause of the world, all eternal selves, which also continue to exist through dissolution, would equally become world-causes. This unacceptable extension is the “excessive consequence” cited. Further question. If Śrī's status as qualifier through association is accepted, how is the emphatic statement “her causality was neither asserted nor contemplated” justified? The teachers considered the interpretation that, since Purāṇic usage calls Lakṣmī svadhā, the phrase made Brahman's breathing dependent upon her. They answered first by analysing the components of svadhā, rejecting the identification with Lakṣmī and affirming Brahman's independent existence. They then allowed the reading of companionship, but specifically denied that such companionship makes his existence dependent on hers. Finally they considered the instrumental expression, like “Through him she lives, and he through her,” as dependence arising from love, not ontological dependence. In all these explanations the principal purpose of the text remains Brahman's self-dependent existence. It is not primarily teaching the causal role of Lakṣmī. The statement “neither asserted nor contemplated” must be read in that sense; it does not deny the contribution of a qualifier to beneficent operations. The next objection is that other authoritative expressions—“His two powers are of such a kind,” and assertions of similarity in the Nyāyasiddhāñjana—plainly establish similarity between the Lord and Śrī. Yet we have shown that they cannot be identical in unrestricted causality, extending to all favorable and punitive activities, although Śrī does participate in gracious cosmic acts. The following verses explain how such assertions of similarity are to be maintained without contradiction.
+</details>
+
 </details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
-<details><summary>मणिदीपिका - अवतारिका</summary>
+<details><summary>श्रीशैलेशः - अवतारिका</summary>
 
 अन्न प्रतिबन्धा समाधत्ते -
 </details>
@@ -2225,13 +2779,18 @@ The last line is quoted by Manidipikā, p. 93.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+If mere natural force of an assertion of similarity gave Śrī the defining characteristic of Brahman, why would that characteristic not belong to the liberated self, for whom scripture also proclaims supreme similarity?
+</details>
+
 <details><summary>मूलम्</summary>
 
 साम्यस्वारस्यमात्रेण श्रियश् चेद् ब्रह्मलक्षणम् ।  
 श्रुत्युक्तं परमं साम्यं यच् च, तस्य कथं न तत् ॥ ४७ ॥
 </details>
 
-<details><summary>मणिदीपिका</summary>
+<details><summary>श्रीशैलेशः</summary>
 
 इति ।
 
@@ -2240,11 +2799,16 @@ The last line is quoted by Manidipikā, p. 93.
 [^94_1]: Muṇḍaka Up. III. 1.3.
 </details>
 
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+If the mere apparent force of an expression of similarity established for Śrī the very marks that define Brahman, what would prevent their belonging also to a liberated soul? Scripture says: निरञ्जनः परमं साम्यम् उपैति । “Free of stain, he attains supreme similarity.” [Muṇḍaka Upaniṣad 3.1.3, as cited.] How then would the liberated individual not also possess world-causality and the other characteristics of Brahman? The wording itself expressly qualifies the similarity as “supreme.” One may answer that the Jagadvyāpāravarjam section of the sūtras—“Except the activity of governing the world” [Brahma-sūtra 4.4.17]—excludes from the liberated soul the special marks of Brahman, while retaining similarity in knowledge, bliss, and the like. If so, the same discriminating method must be applied in the present matter of Śrī. This is why the next verse turns to the Nyāyasiddhāñjana.
+</details>
+
 </details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
-<details><summary>मणिदीपिका - अवतारिका</summary>
+<details><summary>श्रीशैलेशः - अवतारिका</summary>
 
 यदि च "जगद्व्यापारवर्जम्"[^94_2] इत्यधिकरणे ब्रह्मलक्षणासम्भवान् मुक्तस्य तदितर-ज्ञानानन्दादिभिः साम्यम् इति वर्णितत्वात्, मुक्तस्य न तथाविध-लक्षणयोगः, तदा प्रकृते ऽपि दीयतां दृष्टिपातः इत्यभिप्रायेण आह -
 
@@ -2261,13 +2825,18 @@ The last line is quoted by Manidipikā, p. 93.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+The Nyāyasiddhāñjana explains the statements of Śrī’s likeness and the rest without attributing to her the defining marks of Brahman established by scripture, the sūtras, and related authorities.
+</details>
+
 <details><summary>मूलम्</summary>
 
 श्रुति-सूत्रादि-संसिद्धैः विनैव ब्रह्मलक्षणैः ।  
 श्रियः साम्यादि-निर्वाहः न्यायसिद्धाञ्जने कृतः ॥ ४८ ॥
 </details>
 
-<details><summary>मणिदीपिका</summary>
+<details><summary>श्रीशैलेशः</summary>
 
 [[P95]]
 
@@ -2276,11 +2845,16 @@ The last line is quoted by Manidipikā, p. 93.
 "यतो वा इमानि भूतानि जायन्ते"[^95_1] इत्यादि-श्रुतिषु "जन्माद्यस्य यतः"[^95_2] इत्यादि-मूले; 'आदि'-शब्देन श्रीभाष्यादिकम् उच्यते। तेषु संसिद्धैः निष्पन्नैः, ब्रह्मलक्षणैः ब्रह्मासाधारणभूतैः निग्रहानुग्रहात्मक-निखिल-जगद्व्यापाराश्रयत्व-स्वीकृतनिग्रहसङ्कल्पविमोचनपूर्वक-निरतिशयानन्दानुभवप्रदातृत्व-तदर्थोपास्यत्व-परमप्राप्यत्वरूपैः धर्मैः विना श्रियः "तस्य शक्तिद्वयं तादृग्" इति प्रतिपन्न-भगवत्साम्यादि-निर्वाहः न्यायसिद्धाञ्जने आचार्यैः कृतः। श्रियस् त्व् अनुग्रहात्मक-निखिल-जगद्व्यापाराश्रयत्वं, निरतिशयानन्दानुभव-प्रदातृत्वलक्षण-मोक्षप्रदत्वं, तदर्थोपास्यत्वं, स्वतः कैङ्कर्योद्देश्यत्वलक्षण-प्रधान-प्राप्यत्वं चास्त्य् एव। तत्रानुग्रहैकस्वभावत्वलक्षणार्थ-विरोधाभावादद् इति भावः। अत एव "विनैव ब्रह्मलक्षणैः" इत्युक्तम्।
 </details>
 
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+In “scripture” is included the statement यतो वा इमानि भूतानि जायन्ते —“From which indeed these beings are born” [Taittirīya Upaniṣad 3.1]. In “the sūtras” is included जन्माद्यस्य यतः—“That from which the origination and the rest [of the world proceed]” [Brahma-sūtra 1.1.2]. The word “and so forth” includes the Śrī-bhāṣya and related works. The defining characteristics established there are special to Brahman: being the substratum of all cosmic operations of favor and chastisement, bestowing unsurpassed experience of bliss after revoking a punitive determination once adopted, being the object of worship for that end, and being the supreme goal. The Nyāyasiddhāñjana explains statements such as “His two powers are of that nature,” which teach Śrī's similarity to the Lord, without assigning these exclusive marks to her. This does not deny that Śrī is directly involved in all operations that are gracious, that she may bestow liberation understood as unsurpassed experience of bliss, that she may be worshipped for this, or that she is a principal goal as the intrinsic recipient of service. All such roles accord with her essential nature as exclusively favorable. Thus the verse expressly says “without the defining characteristics of Brahman”; it does not say “without all the divine properties mentioned in connection with them.”
+</details>
+
 </details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
-<details><summary>मणिदीपिका - अवतारिका</summary>
+<details><summary>श्रीशैलेशः - अवतारिका</summary>
 
 मुक्तानाम् एतेषां ब्रह्मलक्षणत्वाभावात् कथम्भूतैः धर्मैः श्रियः साम्यादि-निर्वाहः इत्यत आह -
 </details>
@@ -2295,13 +2869,18 @@ The last line is quoted by Manidipikā, p. 93.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+In response to the doubt that Lakṣmī, as a body [of the Lord] owing to her dependence and other attributes, would be an effect, and thus incompatible with [statements of] equality, the concise resolution was given.
+</details>
+
 <details><summary>मूलम्</summary>
 
 आधेयत्वादिभिः लक्ष्म्याः शरीरत्वेन कार्यता ।  
 साम्याद्यैः नेति शङ्कायाम् उक्तो निर्वाहसङ्ग्रहः ॥ ४९ ॥
 </details>
 
-<details><summary>मणिदीपिका</summary>
+<details><summary>श्रीशैलेशः</summary>
 
 इति ।
 
@@ -2316,6 +2895,13 @@ The last line is quoted by Manidipikā, p. 93.
 [^95_1]: Taittiriya 3.1.
 </details>
 
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+Question. If these special Brahman-defining characteristics are not the basis of her similarity, what attributes provide a defensible understanding of it? The verse introduces the doubt and its resolution by citing the Nyāyasiddhāñjana: ततस् सिद्धं सूक्ष्म-चिदचिद्वस्तुशरीरकं जगदेककारणं ब्रह्मैव स्थूल-चिदचिद्वस्तुशरीरतया परिणते ग्राह्यम् । “Accordingly it is established that Brahman alone, whose body consists of subtle conscious and nonconscious realities and who is the single cause of the world, must be understood as assuming a state whose body consists of these realities in their gross condition.” [Nyāyasiddhāñjana, page 360, as cited in the source.] The following verse of the original gives the interpretive key. “Dependence and the rest” includes being governed by another and existing for another. These properties make Lakṣmī the body of the Lord and, in the relevant technical sense, something that stands as an effect. Being a body of the Lord entails effecthood in that sense. The Lord's eternal auspicious body is no counterexample: the Śrutaprakāśikā includes even eternal things such as eternally liberated beings and the eternal realm within this wider conception of effecthood, insofar as they are subordinate to another. A difficulty then arises. Such effecthood appears inconsistent with the likeness, unity, status as power, and like attributes of Lakṣmī and Bhagavān taught in the scriptures. If she is a dependent body, one might think these expressions cannot apply; if they must apply, one might deny her dependency. In response to this doubt the text says, “The compendium of the resolution was stated.” The technical nirvāha is the explanation by which statements apparently opposed are reconciled. The verse that follows sets out the explanation of the teachers, beginning with her eternal union in marriage.
+
+Further translation of the Maṇidīpikā on verse 49 and its connection to verses 50–51 (source transcript lines 766–790) In the quoted Nyāyasiddhāñjana the Lord who has subtle conscious and nonconscious realities for his body is described as the sole cause of the universe; he is to be understood as having those same realities in the gross condition as his body when the world evolves. Against this background - आधेयत्वादिभिः, “owing to being supported and the rest,” is explained. The “rest” includes being subject to another's control and being subordinate to another for whose sake one exists. These conditions establish the relation of body to the Lord. Thus the statement that Lakṣmī has kāryatā is not the ordinary assertion that she was once absent and later produced: it is a technical ascription made on account of her being the Lord's body, governed by him and existing for him. The Śrutaprakāśikā extends this understanding of what is “effect” or “dependent” to such eternally present realities as the liberated and the eternal domain; hence the Lord's eternal auspicious form is no counterinstance. An objection arises precisely because the scriptures also affirm the couple's similarity, oneness, mutual relationship as powers, and other shared attributes. If Lakṣmī possesses the technical condition of being dependent as the Lord's body, can she also have these features? If the attributes of similarity are accepted without qualification, would her dependent condition be lost? The root states that a summary resolution of this apparent contradiction has already been given. The teacher introduces that resolution with श्रिया सह तु दाम्पत्यं शाश्वतं तत एव तु , “But his marriage with Śrī is eternal.” The explicit mention of Śrī distinguishes her from the other subordinate beings, such as Bhūmi, in the respects relevant to this argument. The particle तु, “but,” signals the distinction between the dependent bodily relation, on one side, and the special relation of an eternal divine marriage, on the other. The fact of being a married couple is itself permanent. From this eternal marriage follows the appropriate understanding of statements concerning their similarity, unity, power, and the other shared characteristics. These descriptions belong within the actual relationship of husband and wife; they do not deny the different ontological roles established elsewhere. Attributes suited to their marriage—such as bliss, and their standing as parents, common refuge, and supreme objects of service—will be explained separately. Their common fatherhood or parenthood must not be turned by a verbal substitution into identical independent performance of all the activities of creating and governing the world. The following question is how the words implying similarity are to be justified. The cited explanations तस्य शक्तिद्वयं तादृग् , “his pair of powers is of such a kind,” and यस्यास्ते , together with other received statements, serve as the textual basis. The word तादृक् naturally conveys likeness. Expressions such as अस्येशाना जगतः (“she is ruler of this world”) and ईशानो भूतभव्यस्य (“he is ruler of past and future”) do affirm rulership of both; but the noun “ruler” is not, just by its own meaning, a lexical expression of their mutual likeness. Likewise, the terms “wife of Viṣṇu” and “husband of Śrī” designate a reciprocal relation, but their mere reciprocity does not prove the absence of a principal–qualifier distinction. The teacher therefore takes the unmistakable word for resemblance as the basis for the argument. The similarity is defended by an analogy with a liberated self. Scripture states निरञ्जनः परमं साम्यम् उपैति, “The unstained one attains supreme similarity.” Yet the liberated person is not identical in every role to Bhagavān; knowledge and bliss provide the appropriate basis of similarity, while the exclusive lordly activity remains different. So also the similarity of Śrī and Bhagavān can rest on their surpassing knowledge, bliss, and other divine characteristics without abolishing their relation of qualified and qualifier. In this way both her status as the Lord's body and the eternal excellence of the divine marriage remain true. Further similarity in such respects as parenthood and refuge is recognized as especially distinguishing her from ordinary liberated beings.
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - ५० श्रिया सह</summary>
@@ -2326,13 +2912,18 @@ The last line is quoted by Manidipikā, p. 93.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+Yet his marriage with Śrī is eternal; from that very fact the proper interpretations follow of expressions concerning their similarity, oneness, being powers, possessing such powers, and so on.
+</details>
+
 <details><summary>मूलम्</summary>
 
 श्रिया सह तु दाम्पत्यं शाश्वतं तत एव तु ।  
 तयोस् साम्यैक्यशक्तित्व-तद्वत्तादिगिरी गतिः ॥ ५० ॥
 </details>
 
-<details><summary>मणिदीपिका</summary>
+<details><summary>श्रीशैलेशः</summary>
 
 इति ।[^96_1]
 
@@ -2347,11 +2938,16 @@ The last line is quoted by Manidipikā, p. 93.
 प्राधान्यं सूच्यते। धार्यत्व-नियाम्यत्व-शेषत्व-निबन्धन-शरीरता-प्रयोज्यकार्यताकानीश्वरत्वापेक्षया, वैषम्य-द्योतनार्थः 'तु' शब्दः। वैषम्यं तु साम्य-घटकतया निरुच्यमान-पितृत्व-पर्याय-जगज्जनकत्वादि। प्रेयसा सह अवस्थितस्य भगवतो दाम्पत्यं 'दम्पती' व्यवहारान्तर्भूतत्वं; शाश्वतं नित्यम्। तत एव शाश्वत-दाम्पत्याद् एव तयोर् दम्पत्योस् साम्यैक्य-शक्तित्व-तद्वत्तादिगिरां गतिः।
 </details>
 
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+The word “with Śrī” deliberately distinguishes her from Bhū and other beings and brings out her special eminence. The particle tu (“but”) signals a difference between her inferiority as a dependent body, governed by another, and the special dignity expressed by the parental and other properties that establish her resemblance to the Lord. The Lord, accompanied by his beloved, stands eternally in the relation called “the divine couple”; dāmpatya here means precisely that the two are spoken of as husband and wife. It is permanent, without beginning or end. Accordingly the authoritative sayings concerning their likeness, unity, status as power, and similar matters receive their proper explanation from this eternal relation. To say that her status as the Lord's body entails subordination does not erase the properties of a spouse. The exact form of this reconciliation is clarified next, with reference first to knowledge and bliss, and then to parenthood, shared sovereignty, refuge, and the object of attainment.
+</details>
+
 </details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
-<details><summary>मणिदीपिका - अवतारिका</summary>
+<details><summary>श्रीशैलेशः - अवतारिका</summary>
 
 दाम्पत्यानुगुणधर्मविशेषाः वक्ष्यमाणैः आनन्दादिभिः पितृत्व-पर्यायजनकत्वैकशेषित्व-शरण्यत्वादिभिश्च, कथं तन्निर्वाह इत्यत्र आह -
 </details>
@@ -2366,13 +2962,18 @@ The last line is quoted by Manidipikā, p. 93.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+Expressions such as “His pair of powers is of such a kind” and “She whose …” convey likeness: as with the liberated self, supreme similarity concerns qualities such as knowledge and bliss.
+</details>
+
 <details><summary>मूलम्</summary>
 
 'तस्य शक्तिद्वयं तादृग्' 'यस्यास्ते' इति साम्यगीः ।  
 मुक्तवत् परमं साम्यं ज्ञानानन्दादिभिः गुणैः ॥ ५१ ॥
 </details>
 
-<details><summary>मणिदीपिका</summary>
+<details><summary>श्रीशैलेशः</summary>
 
 इति ।[^97_3]
 
@@ -2395,11 +2996,16 @@ The last line is quoted by Manidipikā, p. 93.
 "अस्येशाना जगतः" इत्याद्यैः साम्यगिर उदाहरगत्वे, एवंविध-साम्यनिर्वहणम् न सम्भवति। न हि उभयोः ज्ञानानन्दादि-गुणयोगम् आदाय उभयोर् ईशानत्व-प्रतिपादनरूप-साम्यवादस्य निर्वाहः सम्भवति इत्य् अपि हृदयम्। लक्ष्म्याः आधेयत्वादि-निबन्धन-शरीरता-प्रयोज्यकार्यतानुगुणं चेति भावः। आचार्यैः लक्ष्म्याः भगवच्छरीरता कण्ठरवेण प्रतिपादितेति अनन्तरम् एव उपपादयिष्यामः।
 </details>
 
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+तस्य शक्तिद्वयं तादृग् । “His two powers are of such a kind.” This is an example from the Āgama. The expression यस्यास्ते (“She whose ...”), drawn from the words of earlier teachers, is another such example. The term “expression of similarity” means a statement which actually says that two are alike. Some commentators have proposed as examples the scriptural statements अस्येशाना जगतः—“She is sovereign of this world” [Taittirīya Saṃhitā 4.4.12]—and ईशानो भूतभव्यस्य—“He is sovereign over past and future” [Kaṭha Upaniṣad 4.12], and also the reciprocal designations विष्णुपत्नी (“Viṣṇu's wife”) and श्रियः पतिः (“the husband of Śrī”). They conclude that since both are called sovereign, and each is connected to the other by a spousal expression, there is simply equality and no qualifier–principal relation. This is not an adequate explanation of words of similarity. Even though the shared mention of sovereignty may establish a resemblance in meaning, the word īśāna itself does not linguistically signify “similar.” By contrast, tādṛk—“such as that,” “of the same sort”—in “His two powers are of such a kind” expressly denotes similarity. That is why the author adduces this passage, and why he immediately says “like the liberated soul.” Just as the supreme similarity declared in निरञ्जनः परमं साम्यम् उपैति—“Free of stain, he attains supreme similarity”—is understood through knowledge, bliss, and other qualities, so the likeness of Lakṣmī and Bhagavān may be understood in respect of knowledge, bliss, and such qualities. This does not upset their eternal marriage or her status as his dependent body. Indeed, if the quoted statements about the two being sovereign were taken as the direct linguistic examples of “similarity,” such an interpretation through knowledge and bliss alone would be unable to explain the precise content of those statements. Nor would it explain Lakṣmī's technical dependence. The teachers explicitly establish that she is the Lord's body, as will be shown. However, likeness in knowledge and bliss also belongs to the eternal and liberated souls. The following verses therefore take up the additional resemblance in parenthood, ownership, being a refuge, and being attainable, which does distinguish the divine pair from liberated souls.
+</details>
+
 </details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
-<details><summary>मणिदीपिका - अवतारिका</summary>
+<details><summary>श्रीशैलेशः - अवतारिका</summary>
 
 एवं निरुक्तं भगवत्साम्यं श्रियः नित्यमुक्तसाधारणम् इत्यतः नित्यमुक्तव्यावृत्ताकारेण जगज्जनकत्व-शेषित्व-शरण्यत्व-प्राप्यत्वादिसाम्याच् च साम्यगिरां निर्वाहो व्यक्तः इत्याचार्यानुगृहीतेन प्रकारेण निर्वाहं दर्शयति -
 </details>
@@ -2417,6 +3023,13 @@ The last line is quoted by Manidipikā, p. 93.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+**(52)** A similarity in fatherhood and related characteristics, which excludes the liberated soul, has been stated. There the “begetting” of Śrī and her Lord means their being parents.
+
+**(53)** In that case the word “world” would signify conscious individual selves alone. Moreover, here the word “world” occurs before the dual compound, and therefore [must be interpreted accordingly].
+</details>
+
 <details><summary>मूलम्</summary>
 
 पितृत्वाद्यैः साम्यमात्रं मुक्त-व्यावृत्तम् ईरितम् ।  
@@ -2426,7 +3039,7 @@ The last line is quoted by Manidipikā, p. 93.
 अपि चात्र जगच्छब्दः द्वन्द्वात्पूर्वं श्रुतस् ततः ॥ ५३ ॥
 </details>
 
-<details><summary>मणिदीपिका</summary>
+<details><summary>श्रीशैलेशः</summary>
 
 [[P99]]
 
@@ -2446,11 +3059,26 @@ The last line is quoted by Manidipikā, p. 93.
 अपि चेति "जनकत्व-शेषित्व-शरण्यत्व-प्राप्यत्वादि-साम्याच्" इत्य् अत्र द्वन्द्वात् पूर्वं श्रुतः जगच्छब्दः । ततः द्वन्द्वात् पूर्वं श्रुतत्वाद् इत्य् अर्थः ।
 </details>
 
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+The “begetting of the world” mentioned in the explanations of the Nyāyasiddhāñjana is here construed as paternity and maternity, rather than as unrestricted performance of all world-producing activities. Accordingly the statement that they are both progenitors refers to the fact that they stand as father and mother to the conscious selves. The next verse raises the difficulty that the original expression seems actually to say “the world,” and not merely “the individual selves.” That restriction calls for an explanation.
+
+Further translation of the Maṇidīpikā on verse 52 (source transcript lines 793–807) The quoted expressions seem at first to affirm जगज्जनकत्वं, being the originator or parent of the entire universe. Some interpreters cite आनीदवातं स्वधया तदेकम् and take svadhā as Lakṣmī, comparing स्वधा त्वं लोकपावनी, “You are Svadhā, purifier of the world.” On their reading, the scripture's portrayal of the
+
+Lord existing with Lakṣmī before creation makes the divine couple equally originators of the world. How, then, can the author construe the common quality as merely पितृत्वं, fatherhood or parental relation, rather than the full world-causality that distinguishes Brahman? The commentary replies that the inference from prior existence has already been rejected in the verse प्राक्कालसत्तया वाक्यप्रतिपादितया ऽपि वा । जगत्कारणता लक्ष्म्याः न कल्प्या अतिप्रसङ्गतः ॥. Even if Lakṣmī is inseparable from Brahman while he possesses conscious and nonconscious realities in their subtle and undifferentiated state, this does not make her the independent bearer of every activity of creation and governance. Because she has no punitive function, her involvement cannot extend without restriction to all the functions that define Brahman. But the use of janaka in Sanskrit also admits a parental sense. That sense can be shared by the divine couple without turning both into two independent ultimate causes. A further difficulty remains: does the accompanying word जगत् , “world,” not demand all the conscious and nonconscious universe as its referent? The answer draws on the teacher's established interpretation of अखिल-जगन्मातरम् , “Mother of the entire world.” In that context the term jagat was already understood with regard to the conscious beings (cetana, kṣetrajña) to whom the relation of motherhood applies. Thus understanding it with that contextual restriction is not a new or unwarranted distortion. Parenthood is a relation to conscious children; kṣetrajñān eva bodhayet means “it should denote precisely the conscious selves.” Consequently the shared attribute of parenthood is acceptable. The root adds a grammatical justification. The word “world” stands before the coordinated compound in the quoted list of their common features: “world-parenthood, lordship, refugehood, attainability, and so forth.” Ordinarily, a modifier that precedes a coordinated list is connected with all its members. If jagat were there interpreted primarily as including the nonconscious, the expressions “refuge of the nonconscious” and “object of attainment by the nonconscious” would be unsuitable. The common modifier must therefore be understood in a sense compatible with all the coordinated terms. Conscious selves, who can seek a refuge and attain the divine couple, satisfy that requirement. This grammatical point corroborates the contextual reading of jagat and the explanation of janakatva as shared parenthood rather than absolute universe-production.
+
+Objection. Commentators have explained “world-progenitorship” through the statement आनीदवातं स्वधया तदेकम् , reasoning that the Supreme Self associated with Lakṣmī—svadhā, as attested by स्वधा त्वं लोकपावनी—existed before creation. Does that not make her, too, the cause of the world? And does the original not expressly use the word “world,” rather than only “conscious selves”? The author replies that “progenitorship” here means fatherhood and motherhood. The commentators' inference from pre-creation existence is unsound, as shown already by the verse beginning प्राक्कालसत्तया (46). If Lakṣmī is considered a qualifier of Brahman when it contains all conscious and unconscious beings in their subtle, undifferentiated condition, she may be associated with causality, but she cannot participate in all the operations of punishment. Her causal participation must therefore be understood with qualification. Since janaka is also ordinarily used as a synonym for “parent,” and the unrestricted causality defining Brahman is not common to the pair, it is the parental meaning that applies here. One should not object that this makes “world” figurative. The teachers themselves construed अ खल-
+
+जगन् -मातरम् —“Mother of the whole world”—as referring to conscious beings, and explicitly explained,
+
+“Here the word jagat refers to the conscious.” Following that principle, “world” in this case can likewise signify conscious selves. As fatherhood and motherhood stand in relation to persons, not to insentient things, that is a suitable interpretation. Fatherhood and motherhood in this sense can truly be predicated of both. Furthermore, the word “world” in the expression “similarity in world-progenitorship, ownership, being a refuge, being attainable, and the rest” stands before the entire compound. A modifier prefixed to a series normally qualifies the connected members. If one took “world” to include unconscious things without restriction, “being a refuge” and “being attainable” could not meaningfully be applied in relation to those insentient objects. Hence, for the whole compound to function coherently, “world” must mean the conscious subjects to whom refuge and attainment apply. The following verse supplies a comparison.
+</details>
+
 </details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
-<details><summary>मणिदीपिका - अवतारिका</summary>
+<details><summary>श्रीशैलेशः - अवतारिका</summary>
 
 'शरण्यत्वादि' इति द्वन्द्वात् पूर्वं श्रुत-विशेषणस्य समस्यमान-समस्त-पदार्थान्वयस्य औत्सर्गिकत्वेन अत्र जगच्छब्दस्य द्वन्द्वात् पूर्वं श्रुतत्वेन समस्यमानं शरण्यत्व-प्राप्यत्वाद्य्-अन्वयावश्यकत्वेन जगत्-पदार्थस्य मुख्यस्य ग्रहणे अचेतनापेक्षया शरण्यत्वाद्यसम्भवेन तद्-अन्वयार्ह-क्षेत्रज्ञ-परत्वम् अवश्यवक्तव्यम् इति भावः । तत्र दृष्टान्तम् आह -
 </details>
@@ -2465,13 +3093,18 @@ The last line is quoted by Manidipikā, p. 93.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+For when the word ayana denotes both means and end, the word nāra is taken to mean the collective body of individual selves.
+</details>
+
 <details><summary>मूलम्</summary>
 
 यथा ऽयन-शब्देनोपायोपेयत्व-बोधने ।  
 नार-शब्दस्य जीवानां समूहो ऽर्थ इतीष्यते ॥ ५४ ॥
 </details>
 
-<details><summary>मणिदीपिका</summary>
+<details><summary>श्रीशैलेशः</summary>
 
 [[P101]]
 
@@ -2486,11 +3119,18 @@ The last line is quoted by Manidipikā, p. 93.
 ननु जनकत्वस्य पितृत्व-रूपत्वे क्षेत्रज्ञ-मात्रापेक्षया जनकत्वं श्रियः उक्तं स्यात् । न तु कृत्स्न-जगद्व्यापारान्वयित्व-लक्षणं जनकत्वम् । भगवतस् तु तथात्वेन कथं कतिपय-जगद्व्यापार-योगेन श्रियस् तत्-साम्य-सम्भवः इत्यतः 'भर्तुर् लीलायाम् ऐकरस्यात् तदनुगुणत्वोपपत्तिः'[^101_3] इत्य् आचार्यानुगृहीत-रीत्या परम्परया कृत्स्न-जगद्व्यापारान्वयित्व-लक्षणं जनकत्वं श्रियः । भगवतस् तु साक्षात् कृत्स्न-जगद्व्यापाराश्रयत्व-लक्षणं जनकत्वम् । 'जगज्जनकत्व' इत्य् अत्र साक्षात्-परम्परा-साधारण्याद् जनकत्व-मात्रं विवक्षितम् ।
 </details>
 
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+The word nāra can signify those related to nara and also the collected multitude of persons, as in the traditional statement:
+
+नारस् तु सर्व-पुंसां समूहः परिकीर्तितः । “Nāra is declared to mean the aggregate of all persons.” When ayana is taken as both the means and the goal, the sense “aggregate of individual selves” is appropriate for nāra. When ayana denotes a resting-place or abode, the related meaning may be preferable. A critic may say that this illustration is defective, since nāra is naturally polysemous whereas interpreting jagat as conscious beings involves an extension or figurative use. Even if one concedes that nāra has several accepted meanings and requires no figurative extension, the example is still apt for the limited purpose intended: a word's meaning is selected so as to accord with another word's meaning in the same expression. An analogy does not require that all the characteristics of the example be reproduced in the object exemplified. Thus when the Brahma-sūtras discuss mentally constructed fires and the ritual arrangements described by analogy with brick-built fires, the analogy carries over the relevant result, not every concrete element of the brick-built rite. The source recalls the reasoning concerning मृत्युवन् न हि लोकापत्तिः (“There is no full extension, as in the case of death”) and the interpretation of mental fire-altars. The point is that the mention of another rite does not make an internal contemplation identical in every detail with a physical sacrifice. Likewise, the analogy here carries over only the selection of nāra in the sense of a group of selves in accordance with the intended sense of ayana, and the selection of jagat in the sense of conscious selves in accordance with refuge and attainability. It does not transfer questions of polysemy or figurative meaning from one word to the other.
+</details>
+
 </details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
-<details><summary>मणिदीपिका - अवतारिका</summary>
+<details><summary>श्रीशैलेशः - अवतारिका</summary>
 
 तद् उभय-साधारणम् इत्य् अभिप्रायेण आह -
 </details>
@@ -2505,13 +3145,18 @@ The last line is quoted by Manidipikā, p. 93.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+Alternatively, because she impels [the Lord] in concord with him, Lakṣmī is an associate in creation. Accordingly, their similarity is expressed in terms of parenthood.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अथवा सामरस्येन प्रेरणात् सहकारिणी ।  
 सृष्टौ लक्ष्मीरतस्साम्यं जनकत्वेन वर्णितम् ॥ ५५ ॥
 </details>
 
-<details><summary>मणिदीपिका</summary>
+<details><summary>श्रीशैलेशः</summary>
 
 [[P102]]
 
@@ -2524,11 +3169,16 @@ The last line is quoted by Manidipikā, p. 93.
 "यस्या वीक्ष्य मुखम् अङ्गीकारिभिः"[^103_1] इति पूर्वाचार्योक्त-रीत्या लक्ष्म्याः अभिप्रायं विदित्वा जगत्-सृष्ट्यादिकं सङ्कल्पयति भगवान् । जनकत्वेन साम्यम् आचार्याणां विवक्षितम् इति वर्णितम् । जनकत्वस्य प्रयोजक-साधारण्यात् । एवंविध-जनकत्वादिकं लक्ष्म्याः कार्यतानुगुणं च द्रष्टव्यम् । अत एवोक्तम् 'जगज्जनकत्व-शेषित्व-शरण्यत्व-प्राप्यत्वादि-साम्याच्'[^103_2] इति साम्य-मात्रम् उक्तम्। न तु ज्ञानानन्दाद्य्-अत्यन्त-साम्याद् इत्य् अत्रैव । अत्र 'अत्यन्त'-पदम इति भावः ।
 </details>
 
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+Another objection is raised. If progenitorship is restricted to being father and mother to conscious selves, Śrī would not have the same share as Bhagavān in the whole set of cosmic operations. How then can similarity in begetting the world be maintained when she performs only certain activities? The teachers give an alternative interpretation. According to the Nyāyasiddhāñjana, “In activities such as creation, another intended sense is her cooperating as the one who impels [the Lord], owing to their common delight in his play.” “Common delight” means sharing the relish of the divine sports. This is also why the commentary on the Gadya says भर्तुर् लीलायाम् ऐकरस्यात् —“because she shares one delight in the sports of her husband.” It cannot mean that she personally performs every punitive act in the universe, for the teachers have repeatedly stated that punishment is incompatible with Śrī's nature. “Cooperator” here means prayojikā, one who moves another to act. “In creation” is representative of creation, preservation, and dissolution generally. The immediate cause of creation is the Lord's own resolve; Śrī's resolve, taking the form of her own special gracious intention, is a cause that prompts him. Knowing her intention, the Lord resolves upon the creation and the other operations of the universe. The preceding teachers indicate this by expressions such as यस्या वीक्ष्य मुखम् —“having looked upon her face”—and अङ्गीकारिभिर् आलोकैः—“by accepting glances.” The word “progenitor” can include an impelling cause, not only an immediate producer, and so the teachers could speak of their similarity in parenthood. This mediated causal contribution also accords with Śrī's dependent relation to the Lord. The teachers therefore say that “similarity” exists in progenitorship, lordship, being a refuge, being attainable, and the rest. It is not the unqualified similarity of every aspect of divine action. The disagreement about the reciprocal terms “Viṣṇu's wife” and “Śrī's husband,” which some commentators take to prove wholly equal mutual ownership, is considered next.
+</details>
+
 </details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
-<details><summary>मणिदीपिका - अवतारिका</summary>
+<details><summary>श्रीशैलेशः - अवतारिका</summary>
 
 यथा 'विष्णुपत्नी', 'श्रियः पतिः' इति परस्पर-पतिपत्नी-शब्दोक्त-स्वामित्व-दर्शनात्, उभयोर् अपि साम्यम् एव, न गुणप्रधानभावः इति साम्यवादः इत्य् अर्थः इति व्याख्यात-वाक्यम् अभिप्रेत्य आह -
 </details>
@@ -2546,6 +3196,13 @@ The last line is quoted by Manidipikā, p. 93.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+**(56)** Some say there is another similarity: both are owners of the two realms, and each has ownership in relation to the other, as conveyed by the words “husband” and “wife.”
+
+**(57)** But if this twofold resemblance in ownership is to be defended here, perceptive thinkers must examine how exactly it can be established.
+</details>
+
 <details><summary>मूलम्</summary>
 
 द्वयोर् विभूति-शेषित्व-साम्यम् अन्यत् परस्परम् ।  
@@ -2555,7 +3212,7 @@ The last line is quoted by Manidipikā, p. 93.
 निर्वाहः केन वास्येति विचार्य सूक्ष्म-दर्शिभिः ॥ ५७ ॥
 </details>
 
-<details><summary>मणिदीपिका</summary>
+<details><summary>श्रीशैलेशः</summary>
 
 [[P104]]
 
@@ -2586,11 +3243,20 @@ The last line is quoted by Manidipikā, p. 93.
 [^105_4]: Rigveda 1.2.3.
 </details>
 
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+Some commentators say that there is another kind of equality between the divine couple: both possess the two vibhūtis as their dependents, and, furthermore, the expressions “Śrī’s husband” and “Viṣṇu’s wife” indicate reciprocal ownership. The scriptural utterances अस्येशाना जगतः (“she is the sovereign of this world”) and ईशानो भूतभव्यस्य (“the Lord of what has been and will be”) are invoked to show a sovereignty belonging to each. In the expression “another equality,” the conjunction adds what is supposedly indicated by the terms husband and wife to the equality already mentioned in relation to the two realms. Thus, on this view, there are two equalities arising from ownership.
+
+“Of the two kinds” means, first, both being possessors of the two vibhūtis, and second, each being the possessor of the other according to the words husband and wife. If it is maintained that both kinds of equality are supported by evidence, the discerning must ask what authority establishes the second. The first, ownership of the two vibhūtis, is accepted as scripturally established. But no evidence establishes reciprocal ownership merely from the words “Śrī’s husband” and “Viṣṇu’s wife.” It cannot be said that, since each is named through the other, neither can stand as qualifier in relation to the other. The fact that two things are described by reference to one another does not establish that each is master of the other. Light and its source, for example, are understood through one another, but this does not turn the light into master of its source. The relation between dependent and possessor must be ascertained from a valid means of knowledge. Scripture says: ह्रीश् च ते लक्ष्मीश् च पत्न्याव् ।
+
+“Hrī and Lakṣmī are your wives.” This establishes the Lord's status as master and Śrī's status as belonging to him. It may be objected that the words husband and wife are commonly used for persons who possess property, so there is no relation of principal and subsidiary between Śrī and her Lord. The reply is no. In the Pūrva-mīmāṃsā discussion beginning लिङ्ग-विशेष-निर्देशात् , an objection is raised that women are disqualified from sacrifice for want of independent possession of sacrificial property. It is answered that property acquired by the husband is shared by both; the wife must not transgress her husband in religious duty or property; from marriage onward the couple participate in rites, their fruits, and their possessions. The expression yajñapatnī and the formulas about uttering vaṣaṭ and anuvaṣaṭ also reveal a wife's ritual eligibility. Texts describing a wife and son as dependent are therefore read as denying their independence, not as denying every form of shared property. Thus the words husband and wife may designate both as possessors of property without making each the independent owner of the other's very person. This gives no warrant to abandon the principal–qualifier relation between Bhagavān and Śrī. The commentator now turns from explaining language about similarity to interpreting language about unity.
+</details>
+
 </details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
-<details><summary>मणिदीपिका - अवतारिका</summary>
+<details><summary>श्रीशैलेशः - अवतारिका</summary>
 
 ऐक्य-गिराम् आचार्योक्त-निर्वाह-प्रकारं दर्शयति -
 </details>
@@ -2610,6 +3276,15 @@ The last line is quoted by Manidipikā, p. 93.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+**(58)** Just as the oneness of the liberated self with Brahman is explained by identity of mode, so too here, it is decided; such oneness is explained in three ways.
+
+**(59)** Here oneness can mean identity of kind through the supreme similarity appropriate to a divine pair, or an identity of mode in their ownership of the two realms—
+
+**(60)** —or the two are alike as the deities intended by the offering of one’s own self.
+</details>
+
 <details><summary>मूलम्</summary>
 
 मुक्तस्य ब्रह्मणा चैक्यं प्रकारैक्याद् [[प्रकारैक्याद्यथोदिनम्|यथोदितम्]] ।  
@@ -2621,7 +3296,7 @@ The last line is quoted by Manidipikā, p. 93.
 उद्देश्यदेवतात्वैक्याद् द्वयोर् वा आत्महविः प्रति ॥ ६० ॥
 </details>
 
-<details><summary>मणिदीपिका</summary>
+<details><summary>श्रीशैलेशः</summary>
 
 [[P106]]
 
@@ -2642,6 +3317,15 @@ The last line is quoted by Manidipikā, p. 93.
 [[P107]]
 </details>
 
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+The Nyāyasiddhāñjana explains sayings about oneness in several ways. It speaks of a unity of mode through extreme similarity appropriate to the pair, of being associated as the single ownership of the whole world in the manner of deities jointly mentioned in a ritual, and of the couple as the deities intended in the offering of the self. Compare the scriptural statement ब्रह्म वेद ब्रह्मैव भवति—“One who knows Brahman becomes Brahman.” Its meaning is constrained by other declarations: नामरूपाद् विमुक्तः परात्परं पुरुषम् उपैति दिव्यम् —“Released from name and form, he reaches the divine Person beyond the beyond”; निरञ्जनः परमं साम्यम् उपैति—“Stainless, he attains supreme likeness”; and परं ज्योतिर् उपसम्पद्य स्वेन रूपेण अभिनिष्पद्यते —“Having attained the supreme light, he manifests in his own nature.” The liberated soul, having lost the material names and forms that distinguished its embodied condition, is spoken of as having the mode of Brahman through its manifestation as knowledge. Thus “unity” is not identity of numerical substance, but unity in the manner of being described. The Śrī-bhāṣya illustrates secondary use of identity-language by such an expression as “This is that cow.” It is this interpretation that the mūla evokes by saying, “as the unity of the liberated self and Brahman has been taught through unity of mode.”
+
+The three possibilities are introduced as explanations, not as proofs of numerical identity. The first is sameness of prakāra, or mode, arising from an extreme similarity appropriate to two who constitute a pair. The second is a common mode of relation to the two realms, insofar as both are described as their possessors. Even here the particular relationships belonging to the Lord and those belonging to Lakṣmī need not be numerically one. The third interpretation concerns the intention of the offerer who directs one offering to both. The proper distinction between similarity in a relation and sameness of individual selves must be maintained throughout.
+
+The last suggested interpretation is that the divine couple are alike as the deities envisaged in the selfoffering: “This offering of myself is to you two.” As in a sacrifice addressed to a pair of deities, the intention can encompass both together. But this mental designation is not proof of a single self. The devotee's presentation of the offering is a relation of each divine person to the act of surrender, not the assertion that the two persons have become one numerically.
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - ६१ प्रकारैक्य इति</summary>
@@ -2652,13 +3336,18 @@ The last line is quoted by Manidipikā, p. 93.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+To disregard the natural syntactical connection of “identity of mode” with the preceding words of the original, and join it exclusively to what follows, is improper.
+</details>
+
 <details><summary>मूलम्</summary>
 
 [[प्रकारक्यति|प्रकारैक्य इति]] मूलस्य पूर्व-ग्रन्थान्वयं [[स्वतं'|स्वतः]] ।  
 [[अनाहत्यो तरेणैक-|अनादृत्योत्तरेणैक-]][[वाक्य त्वोक्ति रसङ्ग‌ता|वाक्यत्वोक्तिर् असङ्गता]] ॥ ६१ ॥
 </details>
 
-<details><summary>मणिदीपिका</summary>
+<details><summary>श्रीशैलेशः</summary>
 
 इति ।
 
@@ -2679,11 +3368,20 @@ The last line is quoted by Manidipikā, p. 93.
 '[[मुलस्थ|'मूलस्थ-]]पूर्व-ग्रन्थान्वयं [[स्वतं'|स्वतः]]' इत्यादि । न केवलं [[प्रकाशक्यति|'प्रकारैक्य' इति]] मूलस्य उत्तर-ग्रन्थान्वयः, [[पूर्वग्रन्थेनाप्यन्नयः|पूर्व-ग्रन्थेनाप्य् अन्वयः]] सङ्गच्छते उक्तोपपत्तिभिर् इति भावः । उक्तैक्यवाद-गतिः [[प्रामाणि- कैक्यवादस्य|प्रामाणिकैक्यवादस्य]], [[त्वप्रा माणिकैक्यवादस्य ।|त्व् अप्रामाणिकैक्यवादस्य ।]] तथाविध-वादश् च [[तथाविधादश्च|तथाविध-वादश् च]] भूयान् दृश्यते । प्रामाणिकैक्यवादस् तु अल्पीयान् इति। तस्यैवेयं गतिः, न [[त्वप्रामाणिकवादस्य|त्व् अप्रामाणिक-वादस्य]] ।
 </details>
 
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+The phrase “through unity of mode” in Deśika's original exposition must also be connected to the preceding words, “by extreme similarity as a pair.” There is no obstruction to that natural grammatical connection. If one asks what unity of mode is intended, the immediately preceding similarity supplies an answer. It would be unwarranted to detach the phrase from this earlier expression and make it apply exclusively to a later statement concerning common sovereignty over the two realms or common participation in the offering of the self. An objection says that “extreme similarity” must be understood in the same way as likeness between a liberated soul and Brahman: through the qualities of knowledge, bliss, and the like. But, since knowledge and bliss as found in Lakṣmī and in Nārāyaṇa are numerically distinct, how can there be identity of these qualities? The reply is that a statement of substantial identity between Lakṣmī and Nārāyaṇa is untenable in every case, so a valid interpretation of “oneness” must be made through likeness of mode. Even when different instances of knowledge are admitted, their common nature as knowledge can be spoken of as an identical mode by reason of their similarity. Otherwise, the explanation of unity between the liberated self and Brahman through their manifestation as knowledge would itself fail.
+
+The same difficulty applies if one tries to ground strict identity in their possession of the two realms: the characteristic relationships to those realms as belonging to Śrī and to her husband are distinguishable. Nor does the fact that both are contemplated in “This self-offering is for you two” yield numerical unity, because the cognitive relations to the two intended recipients are distinct. If unity in a relevant relation is accepted, it can already be explained through common characteristics such as knowledge and bliss. Thus “unity of mode” must be allowed its connection with the preceding discussion as well as the later examples. This is why the mūla rejects an interpretation built by severing that connection.
+
+Further translation of the Maṇidīpikā on verse 61 (source transcript lines 847–862) The relevant passage of the Nyāyasiddhāñjana admits statements of “oneness” about the divine couple as a pair, through extraordinary similarity and through identity of mode or character, with other interpretations depending upon the context: their joint supremacy concerning the whole world or their being addressed as the divine recipients of the offering of oneself. The examples of Indra with Agni or Soma illustrate a ritual designation that includes two deities; it does not collapse them into numerically one person. The commentary takes this as the natural setting for the phrase प्रकारैक्य, “oneness of mode.” The resemblance of the two members of the pair is the topic immediately at hand. The teacher compares this with scriptural declarations about the liberated self: ब्रह्म वेद ब्रह्मैव भवति, “Whoever knows Brahman becomes Brahman”; नामरूपाद् विमुक्तः परात्परं पुरुषम् उपैति दिव्यम् , “Freed from name and form, he reaches the divine Supreme Person”; निरञ्जनः परमं साम्यम् उपैति, “The unblemished one reaches supreme likeness”; and परं ज्योतिर् उपसम्पद्य स्वेन रूपेण अभिनिष्पद्यते , “Having attained the supreme light, he manifests in his own nature.” Read together, these do not signify that the soul's distinct essence is destroyed. They express release from adventitious material name and form and the full manifestation of a nature consisting in consciousness. In this discussion terms of “oneness” have a non-primary sense grounded in sameness or similarity of mode; the Śrī-bhāṣya analogy सो ऽयं गौः, “this is that cow,” is cited to illustrate such usage. The objector argues that qualities such as knowledge and bliss are individually distinct in Śrī and in Nārāyaṇa. How can their different instances be said to be “one” mode? The reply is that a literal identity of the couple's individual essences is already excluded. A permitted interpretation of the language of oneness must therefore rest upon the resemblance of their essential modes. Different individuals' knowledge may be distinct instances, yet both are knowledge, with the same recognizable character. The “oneness” referred to is identity through the common kind or the extremely close likeness of character, not numerical identity of the individual bearers of the quality. Precisely this method is used in explaining expressions of oneness among liberated selves despite their distinctness. Nor does the alternative of making their common ownership of the two realms the exclusive basis of oneness remove the difficulty. The concrete relationships through which Śrī and Bhagavān possess the realms remain individually distinct as relationships. Similarly, the devotee's contemplation इदम् आत्महविः युवाभ्याम् , “This offering of myself is for you two,” contains two distinct divine recipients, even though a single offering is jointly directed to them. If one invokes a shared relational property to ground the language of oneness, it is already possible to ground it in their shared characteristics of knowledge and bliss. There is therefore no justification for suppressing the natural relationship of प्रकारैक्य with the preceding expression “extraordinarily alike as a pair,” and joining it solely to those later illustrations. The commentator notes that not every assertion of oneness can be reconciled in this way. The interpretive method applies to scripturally grounded expressions of oneness, not to every speculative thesis that happens to use that word. Scripturally supported claims of unity are relatively few and must be read in their own contexts; the text cites the Catuḥślokī exposition as authority for this restriction. What is improper is to tear a word away from an intelligible prior construction and then claim that a different, later construction is its only permissible sense.
+</details>
+
 </details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
-<details><summary>मणिदीपिका - अवतारिका</summary>
+<details><summary>श्रीशैलेशः - अवतारिका</summary>
 
 अस्मिन्न् अर्थे प्रमाणं [[चतुः इलोक्याद्य- पद्म भाष्यमित्याह|चतुःश्लोक्याद्य-पद्य-भाष्यम् इत्य् आह -]]
 </details>
@@ -2707,6 +3405,17 @@ The last line is quoted by Manidipikā, p. 93.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+**(62)** If a reliable passage anywhere speaks of the couple as one, it should be interpreted in this fashion. The commentary on the first Catuḥślokī verse is witness, as follows:
+
+**(63)** If simplicity alone made the two spouses one self, the same would follow for every self; those who refuse the distinctness of selves have been refuted in the Bhāṣya and related works.
+
+**(64)** As for those who maintain that all selves are both different and nondifferent, the wise must reject their assertion of Lakṣmī and Nārāyaṇa’s literal identity.
+
+**(65)** Wherever a trustworthy source speaks of nondifference, let it be understood here as in phrases such as “the oneness of Rāma and Sugrīva.”
+</details>
+
 <details><summary>मूलम्</summary>
 
 यदि [[द्वन्द्वैक्यगीराप्ता|द्वन्द्वैक्यगीर् आप्ता]] [[वचित्तस्था|क्वचित्, तस्या]] इयम् गतिः ।  
@@ -2722,7 +3431,7 @@ The last line is quoted by Manidipikā, p. 93.
 [[रामसुग्री वयोरैक्य-|राम-सुग्रीवयोर् ऐक्यम्]] [[मित्यादिवादिहास्तु|इत्य्-आदि-वद् इहास्तु]] सा ॥ ६५ ॥
 </details>
 
-<details><summary>मणिदीपिका</summary>
+<details><summary>श्रीशैलेशः</summary>
 
 [[P110]]
 
@@ -2756,6 +3465,23 @@ The last line is quoted by Manidipikā, p. 93.
 [[P112]]
 </details>
 
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+The earlier explanation is meant for authoritative statements of unity. It is not a device for making every assertion of identity authoritative. In the Catuḥślokī-bhāṣya, the discussion of the first verse explains the apparent unity of Lakṣmī and Nārāyaṇa through their harmonious relationship. That passage is now quoted as evidence. Its point also includes the three interpretive possibilities previously drawn from the Nyāyasiddhāñjana.
+
+One cannot accept an identity of the two spouses merely to simplify one's philosophical account: the same argument from economy would threaten to collapse all individual selves into one. The distinctness of selves has already been established against those who reject it in the Śrī-bhāṣya and other works. The commentary on the Catuḥślokī expressly teaches that the two members of the divine couple are distinct from each other, notwithstanding their intimate harmony.
+
+Textual note: The online text and manuscript differ in how verses 63–65 are presented. The manuscript embeds them as a quotation from the Catuḥślokī-bhāṣya; they are included in the numbered root sequence because that is how the reference mūla transmits them.
+
+Nor should statements of Lakṣmī's numerical identity with Nārāyaṇa be accepted on the authority of those who maintain that all selves are simultaneously different and nondifferent. Those interpretations have not established a true distinction between identity and difference. Thus the wise should disregard their assertion that Lakṣmī and Nārāyaṇa are numerically a single self. The earlier teachers' denial of such identity is implied in the quoted reply.
+
+When an authoritative passage does say that two persons are “one,” its meaning can be like the asserted unity of Rāma and Sugrīva, which signifies close friendship and agreement, not a single individual consciousness. Here also unity is understood through concord and similarity. This is the way to preserve the authoritative statement without negating what scripture establishes concerning the distinction of the divine spouses. Among the expressions sometimes cited are नर-नारी-मयो हरिः—“Hari has the form of man and woman”— and नारायणात्मिकां देवीं—“the Goddess whose self is Nārāyaṇa.” The Viṣṇuvaibhava is also cited: त्वं यादृशो ऽसि कमलामपि तादृशां ते दारान् वदन्ति युवयोर् न तु भेद-गन्धः । माया-विभक्त-युवती-तनुम् एकम् एव त्वां मातरं च पितरं च युवानम् आहुः ॥ “They say that your wife Kamalā is even as you are, and that there is not the slightest scent of difference between you. They describe you as one, with a woman's body distinguished by māyā, both youthful mother and father.” These verses are introduced because interpreters of the Nyāyasiddhāñjana have used them to propose various forms of identity: that Śrī is simply Bhagavān qualified by existence and other attributes; that she is the same Bhagavān furnished with another eternal female form; that he voluntarily assumes a temporary female body for enjoyment, like a role in a drama; or that she is a separated part of his own self eternally assuming an individual “I” for enjoyment. Those alternative accounts are the subject of the next reply.
+
+Verses 62–65: Why the language of unity does not cancel the distinction between the two divine persons (pages 110–111). The passage first states that, wherever a reliable text speaks of the divine couple as one, its meaning should be resolved according to the explanation already given. It then cites the opening Catuḥślokī-bhāṣya discussion: दम्पत्योर् लाघवाद् ऐक्ये स्यात् तत् सर्वात्मनाम् अपि । आत्म-भेदम् अनिच्छन्तो भाष्यादिषु निराकृताः ॥ ६३ ॥ “If the two spouses were held to be one merely on the ground of economy of explanation, the same would apply to all selves. Those who deny the distinctness of selves have been refuted in the Bhāṣya and other works.” The argument is not that harmonious divine activity is impossible; rather, a rule of interpretive parsimony cannot establish numerical identity of two persons. Were it valid here, it would threaten the established plurality of conscious selves generally. The commentary adds that the expression “The mutual distinctness of the divine couple has been established here” is implicitly carried into the next quotation, which says that sound interpreters set aside the proposition of literal identity offered by advocates of simultaneous difference and nondifference. The alternative is illustrated by expressions such as the “oneness of Rāma and Sugrīva”: those two are said to be one because their purposes and loyalties agree, without becoming one individual. The source then brings forward texts used by advocates of an ontological identity: नर-नारी-मयो हरिः (“Hari consists of male and female”); नारायणात्मिकां देवीं (“the Goddess whose nature is Nārāyaṇa”); and the following praise from the Viṣṇuvaibhava, as transmitted here: त्वं यादृशो ऽसि कमलामपि तादृशां ते दारान् वदन्ति युवयोर् न तु भेद-गन्धः । माया-विभक्त-युवती-तनुम् एकम् एव त्वां मातरं च पितरं च युवानम् आहुः ॥
+
+“They say that your consort Kamalā is such as you yourself are, and that there is not even a trace of difference between you two. They speak of you as one, appearing in a young woman’s body differentiated through māyā, and as both youthful mother and father.” The commentator reports these as passages cited in the identity argument, not as a conclusion that must be accepted without qualification. A commentator on the Nyāyasiddhāñjana is also quoted as enumerating several possible understandings of that identity claim: that Bhagavān, possessed of attributes such as existence, is himself called Śrī; that Śrī is distinguished by another eternal feminine body; that the Lord adopts an occasional consort-form for enjoyment, like an assumed dramatic role; or that the name Śrī refers to a permanently assumed feminine portion of the Lord’s own nature with a distinct sense of “I” for the purpose of enjoyment. Śrīśaileśa introduces this enumeration to identify the competing readings being considered. It must not be converted into his endorsement of all of them.
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - ६६ व्याख्यात्रूक्तेष्व्</summary>
@@ -2766,19 +3492,31 @@ The last line is quoted by Manidipikā, p. 93.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+Among the statements about unity cited by commentators, some require a different interpretive explanation, while some lack authority. [The first half of the second line is repeated/corrupt in the transcript.]
+</details>
+
 <details><summary>मूलम्</summary>
 
 [[व्याख्यात्रोक्तेष्वैक्यपर-|व्याख्यात्रूक्तेष्व् ऐक्य-पर-]]वचनेषु हि कानिचित् ।  
 [[निर्वाहकान्तरापेक्षा -|निर्वाहकान्तरापेक्षाणि]] [[ण्यप्रमाणानि|अपेक्षाण्य् अप्रमाणानि]] कानिचित् ॥ ६६ ॥
 </details>
 
-<details><summary>मणिदीपिका</summary>
+<details><summary>श्रीशैलेशः</summary>
 
 इति ॥
 
 ऐक्य-परतया उदाहृतेषु वचनेषु कानिचिद् वचनानि ब्राह्म-काश्यपीय-विष्णुवैभवस्थानि वचनानि निर्वाहकान्तर-सापेक्षाणि । [[प्रभाश्रयस्थ|प्रभाश्रयस्य]] [[प्रभामयत्वव्यपदेश व|प्रभामयत्व-व्यपदेशवद् इत्य्]] [[दिव्याचार्य|आचार्य-]][[दिव्यसुक्त्या,|दिव्य-सूक्त्या]], [[हरेनारी-|हरेर् नारी-]]मयत्व-व्यपदेशो लक्ष्म्याधारत्व-निबन्धन इत्य् अवगम्यते । [[नाश- यणात्मिकां|नारायणात्मिकाम्]] देवीं" इति, अत्र श्रियः पत्यात्मकत्व-व्यपदेशः पत्नीत्व-निबन्धन इत्य् आचार्य-[[दिव्यसुक्त्यैव|दिव्य-सूक्त्यैव]] सिध्यति। "त्वं यादृशो ऽसि" इत्य् आदि विष्णुवैभव-वचनम् अपि न स्वरूपैक्य-परम्; किन्तु इच्छा-सम्पादित-विग्रहैक्य-परम् इति देशिक-दिव्यसूक्त्यैव सिध्यतीत्य् अर्थः । यद्वा प्रमाण-[[भिन्नानि|बहिर्भूतानि]] प्रमाणतया [[परिग्रहीतुमनहणि,|परिग्रहीतुम् अनर्हाणि,]] [[अनाप्तोक्तत्वादिति|अनाप्तोक्तत्वाद् इति]] भावः ।
 
 [[P113]]
+</details>
+
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+Some cited statements of identity require a different explanatory principle; others are not accepted as valid evidence at all. The Brāhma and Kāśyapīya expressions, as well as the saying in the Viṣṇuvaibhava, are not to be taken as literal affirmations that the Lord and Lakṣmī are numerically the same self. Just as the possessor of light may be spoken of as “made of light,” calling Hari “made of woman” can refer to his being the support of Lakṣmī. Calling the Goddess “having Nārāyaṇa as her self” can be understood through her wifehood and dependence upon him. Likewise the Viṣṇuvaibhava describes a unity of embodied form produced by will, not an identity of essential selves. Alternatively, if some of the cited sayings have no credible source, they cannot be admitted as scriptural proof. These two possibilities are what the verse distinguishes.
+
+Verse 66: Which unity-statements require reinterpretation and which lack authority (page 112). Some sayings quoted from the Brāhma and Kāśyapīya works and the Viṣṇuvaibhava require an explanation other than strict identity. As a radiant object may be called “made of radiance” because it is the support of radiance, Hari’s being called “composed of woman” is understood through his being the support of Lakṣmī. Likewise the expression नारायणात्मिकां देवीं is explained through her relationship as his wife, rather than by the annihilation of her separate identity. The verse from the Viṣṇuvaibhava can be taken as speaking of unity of form achieved through will, not unity of essential self. Alternatively, if particular cited texts are not utterances of reliable authorities, they are not to be accepted as independent evidence. Textual warning: the source has निर्वाहकान्तरापेक्षाणि अपेक्षाण्य् अप्रमाणानि कानिचित्, with apparent repetition; the meaning of the contrast is intelligible from the ensuing prose, but the exact mūla pāda remains defective.
 </details>
 
 </details>
@@ -2791,13 +3529,18 @@ The last line is quoted by Manidipikā, p. 93.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+Calling Śrī the Lord’s “power” during creation and other acts expresses her cooperation; that consists in impelling the Lord, and that impelling is described as concord.
+</details>
+
 <details><summary>मूलम्</summary>
 
 [[श्री३शक्तिरिति|श्री-शक्तिर् इति]] सर्गादौ [[सहकारित्वमुच्यते|सहकारित्वम् उच्यते]] ।  
 [[तच्चेश प्रेरकतयाः|तच् चेश-प्रेरकतया]] सा [[चोक्ता|चोक्ता]] सामरस्यतः ॥ ६७ ॥
 </details>
 
-<details><summary>मणिदीपिका</summary>
+<details><summary>श्रीशैलेशः</summary>
 
 इति ॥
 
@@ -2810,6 +3553,13 @@ The last line is quoted by Manidipikā, p. 93.
 [[P114]]
 </details>
 
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+The Nyāyasiddhāñjana says: शक्तित्ववादस् तु पत्नीत्वादि-रूपेण विशेषणत्वाभिप्रायः । सृष्ट्यादि-व्यापारेषु समानलीलतया प्रेरकत्वेन सहकारित्वाभिप्रायो वा । “Statements that she is a power mean that she qualifies him as wife and in similar ways; alternatively they intend her cooperation in creation and the other activities, because she prompts him while sharing his divine sport.” In other male–female pairs also, the word śakti is used in particular respects. The mūla here selects the second explanation: Śrī assists in the cosmic operations—creation, preservation, and destruction—by moving the Lord to undertake them. This is a form of causal participation, but not the independent causality of the Lord, for she does not participate in the entire punitive side of cosmic governance. The special character of her cooperation is that it occurs through harmony (sāmarasya), as Deśika expressly teaches in the phrase “sharing the same divine sport.”
+
+Verse 67: The precise sense in which Śrī is called the Lord’s śakti (page 113). Śrīśaileśa quotes the Nyāyasiddhāñjana: शक्तित्ववादस् तु पत्नीत्वादि-रूपेण विशेषणत्वाभिप्रायः। सृष्ट्यादि-व्यापारेषु समानलीलतया प्रेरकत्वेन सहकारित्वाभिप्रायो वा; प्रयुज्यते च स्त्री-पुंसात्मकेषु द्वन्द्वान्तरेष्व् अपि तत्तदंशे शक्ति-शब्दः। “The assertion that she is a power is intended to convey her status as a qualifier, in the form of wifehood and the like; alternatively it conveys her co-operation, through impelling [the Lord] in the operations of creation and the rest, since she shares the same divine sport. Moreover, the word śakti is used, with reference to particular aspects, even in other male–female pairs.” The commentator explicitly selects the second alternative to explain “co-operation in creation and so on.” Here sahakāritva means participation as an assisting cause through impelling the Lord (īśaprerakatā). The particle ca is discussed as continuing that thought. Śrī’s causal relation must not be understood as precisely the husband’s own unqualified causality, because, on the author’s argument, her complete direct participation in all operations—including those involving punishment—is excluded. The preceptors therefore describe her connection to the activities harmoniously, not as the performance of every action in an identical manner.
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - ६८ नाज्ञया न</summary>
@@ -2819,14 +3569,24 @@ The last line is quoted by Manidipikā, p. 93.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+Her impelling does not occur through command, gift, or entreaty.
+</details>
+
 <details><summary>मूलम्</summary>
 
 [[नाझ्या|नाज्ञया]] न च [[दानन|दानेन]] प्रेरकत्वं न याच्ञया ॥ ६८ ॥
 </details>
 
-<details><summary>मणिदीपिका</summary>
+<details><summary>श्रीशैलेशः</summary>
 
 इति ॥
+</details>
+
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+Her prompting is not an order issued to her husband, nor a gift that induces him, nor a request made to a reluctant person. Those would be unsuitable descriptions of their relationship. Rather, sharing the same pleasure in his sports, she is the one whose wishes he knows and in accordance with whose happiness he voluntarily acts. The nature of this prompting is supplied by the expression “through concord” in the preceding verse.
 </details>
 
 </details>
@@ -2839,13 +3599,18 @@ The last line is quoted by Manidipikā, p. 93.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+Deśika has explained the term “power” in statements such as “His two powers are of such a kind, unmixed and distinct in nature.”
+</details>
+
 <details><summary>मूलम्</summary>
 
 [[तस्य शक्तिद्व‌यं तादृग- मिश्रं|'तस्य शक्ति-द्वयं तादृग्-अमिश्रं]] भिन्न-लक्षणम्' । [[इत्यादेशशक्ति|इत्यादेश् च शक्ति-]]शब्दस्य ।  
 निर्वाहो देशिकैः कृतः ॥ ६९ ॥
 </details>
 
-<details><summary>मणिदीपिका</summary>
+<details><summary>श्रीशैलेशः</summary>
 
 इति ॥
 
@@ -2855,11 +3620,18 @@ The last line is quoted by Manidipikā, p. 93.
 सैव नाम-सहस्रे तु लक्ष्मीः श्रीर् इति कीर्त्यते ॥"[^114_3]
 </details>
 
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+The statements about “two powers, unmixed and with distinct characteristics” are interpreted by Deśika according to the context of divine qualification and cooperation. “Power” in these expressions need not mean an independently productive or punitive agency equal to that of Nārāyaṇa. In particular, merely applying the word prakṛti to Lakṣmī cannot establish that she is numerically identical with the three-guṇa material substance. The term prakṛti is also employed of Vāsudeva as the supreme source; compare प्रकृतिश् च प्रतिज्ञा-दृष्टान्त-अनुपरोधात् , the Brahma-sūtra's discussion of primal causality. If the word alone were decisive, the same unwarranted equation would follow for Bhagavān himself.
+
+Verses 68–69: Not coercive prompting; the two powers are distinct (page 114). “Her prompting is neither by command, nor by a gift, nor by entreaty” is the formulation of verse 68. Accordingly, what is meant by her prompting must be fitted to the natural intimacy and shared pleasure of the divine couple, not assimilated to the means by which one independent agent coerces or bargains with another. The cited statement तस्य शक्तिद्वयं तादृग् अमिश्रं भिन्न-लक्षणम् says that his two powers are unmixed and possess different characteristics. The very term “power” therefore requires attention to the feature in question; it does not by itself obliterate the distinction between Lakṣmī and other entities sometimes termed śakti.
+</details>
+
 </details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
-<details><summary>मणिदीपिका - अवतारिका</summary>
+<details><summary>श्रीशैलेशः - अवतारिका</summary>
 
 "मूलप्रकृतिर् ईशानी",[^114_4] "प्रकृतेः पुरुषाच् चान्यः कस्यचिद् न विद्यते"[^114_5] इत्यादीनि ब्राह्म-वचनान्य् अपि [[लक्ष्मी नारायणोः|लक्ष्मीनारायणयोः]] [[प्रकृतिपुरुष- रूपविभक्त|प्रकृति-पुरुष-रूप-विभक्त-]][[विभूति विशेषाभिमानित्वाभिप्रायाणि|विविभि-विशेषाभिमानित्वाभिप्रायाणि]] इति श्रीमच्-चतुःश्लोकी-भाष्यस्य वाक्याभिप्रायेण आह -
 
@@ -2878,13 +3650,18 @@ The last line is quoted by Manidipikā, p. 93.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+Statements of the identity of Śrī and primordial matter must be explained otherwise: matter is part of Śrī’s domain, and in that sense identity is spoken of.
+</details>
+
 <details><summary>मूलम्</summary>
 
 श्री-प्रकृत्योर् ऐक्य-परम् [[इं|इदम्]] निर्वाह्यम् अन्यतः ।  
 प्रकृतेः श्री-विभूतित्वात् एवं तादात्म्यम् उच्यते ॥ ७० ॥
 </details>
 
-<details><summary>मणिदीपिका</summary>
+<details><summary>श्रीशैलेशः</summary>
 
 इति ॥
 
@@ -2897,6 +3674,15 @@ The last line is quoted by Manidipikā, p. 93.
 [[P115]]
 </details>
 
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+A verse cited from the Brahma-purāṇa says: जगदुत्पादिका शक्तिः तव प्रकृतिर् इष्यते । सैव नाम-सहस्रे तु लक्ष्मीः श्रीर् इति कीर्त्यते ॥ “Your prakṛti is regarded as the power producing the universe; in the thousand names that same one is called Lakṣmī and Śrī.” Other expressions include मूलप्रकृतिर् ईशानी—“the primordial prakṛti is the sovereign”—and sayings associating prakṛti and puruṣa. In accordance with the Catuḥślokī-bhāṣya, these are explained with reference to the divine couple's superintendence over the distinct principles signified by prakṛti and puruṣa. Material nature is part of Śrī's domain or possession; thus language of identity can be used through the dependent reality belonging to her. It need not identify Śrī herself with insentient, three-guṇa matter.
+
+Verse 70: Why calling Lakṣmī prakṛti does not make her identical with inert primordial matter (page 114). The source rejects the inference that because Śrī is designated by the term prakṛti, she must be identical with the substance constituted by the three guṇas. That inference proves too much: the Lord himself is also called prakṛti in the expression वासुदेवः परा प्रकृतिः (“Vāsudeva is the higher prakṛti”), and the Brahma-sūtra प्रकृतिश् च प्रतिज्ञा-दृष्टान्त-अनुपरोधात् is cited in this connection. It further quotes:
+
+जगदुत्पादिका शक्तिः तव प्रकृतिर् इष्यते । सैव नाम-सहस्रे तु लक्ष्मीः श्रीर् इति कीर्त्यते ॥ “The power which produces the world is regarded as your prakṛti; in the thousand names that same one is called Lakṣmī and Śrī.” Other designations, including मूलप्रकृतिर् ईशानी, are interpreted in accordance with the Catuḥślokī-bhāṣya: the references to prakṛti and puruṣa concern the divine pair’s association with particular forms or functions, not a literal reduction of the conscious Goddess to insentient primordial matter. Verse 70’s stated solution is that the material prakṛti belongs to Śrī’s domain (śrī-vibhūtitva); the language of identity arises on that basis.
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - ७१ सङ्कर्षणाद्य्अवस्था</summary>
@@ -2907,13 +3693,18 @@ The last line is quoted by Manidipikā, p. 93.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+Deśika says that descriptions making Śrī a state of Viṣṇu, such as Saṅkarṣaṇa, or identifying her as Sītā and others, can be satisfactorily explained through Śrī, who constitutes his body.
+</details>
+
 <details><summary>मूलम्</summary>
 
 [[सङ्कर्षणाद्यवस्था|सङ्कर्षणाद्य्-अवस्था]] च [[विष्णोस्सीतादि|विष्णोस् सीतादि-]]भाव-गीः ।  
 [[स्वदे हभूत|स्व-देह-भूत-]]श्री-द्वारा [[सुनिर्वाह्मेति|सुनिर्वाह्येति]] देशिकाः ॥ ७१ ॥
 </details>
 
-<details><summary>मणिदीपिका</summary>
+<details><summary>श्रीशैलेशः</summary>
 
 इति ॥
 
@@ -2921,1542 +3712,308 @@ The last line is quoted by Manidipikā, p. 93.
 
 'राघवत्वे ऽभवत् सीता [[रुक्मणी|रुक्मिणी]] कृष्ण-[[जन्मनीत्यादि|जन्मनीत्य् आदि-]]वाक्य-प्रतिपन्न-[[सीताधवतार|सीताद्यवतार-]]विषय इत्य् अर्थः । 'तस्ये'ति - लक्ष्म्यवतारस्य इत्य् अर्थः । '[[स्वेच्छ्यति|'स्वेच्छये'ति]]' - [[लक्ष्मीच्छ्येत्यर्थः।|लक्ष्मीच्छयेत्य् अर्थः ।]] '[[परेछ- येति|'परेच्छये'ति]]' - [[भगवदिच्वया|भगवदिच्छया]] इत्य् अर्थः । '[[भगवदवस्था भेदत्वादिति|भगवदवस्था-भेदत्वाद् इति]]' - लक्ष्म्या अपि भगवदात्मकतया तदवतारस्यापि [[भगवद‌अवस्थात्वादिति|भगवदवस्थात्वादद् इति]]
 
-[[P116]]
+तथा चायमर्थः - यथा वासुदेवस्य सङ्कर्षणत्व प्रद्युम्नत्वाद्यवस्था, तदवतारत्वात् तेषामेवं विष्णोः भगवच्छास्त्रेषु सीतात्वरुक्मिणीत्वाद्यवस्थायोगव्यपदेशः । इयान् परं विशेषः - तत्र अनिरुद्धादीनां स्वरूपतो भगवद‌वतारतमा अनिरुद्धत्वादियोगो भगवत: । लक्ष्म्यास्तु भगवद‌पेक्षया स्वरूपतो भेदेऽपि भगवतस्सर्वात्मकतया लक्ष्म्यात्मकत्व संभवेन तदवतार- भूत सीतादि निष्ठ सीतात्वाद्यवस्था योग: सट्टारकतया भगवति वर्तत इति। तदिद‌मुक्तं 'स्वदेह‌भूत श्रीद्वारेति । अनेन तद्वत्नेति पद्‌मपि व्याख्यातम् । तच्लब्द्स्य उपस्थित परामर्शितया प्रकरणाच्छ्रिय
 
-भावः इति । [[साधारत्वं|तदाधारत्वं]] [[भगवतेति|भगवता इति]] शेषः। अबाधितं [[प्रमाणप्रतिपन्नमित्यर्थः|प्रमाण-प्रतिपन्नम् इत्य् अर्थः]] । "तदाधारा च सा स्मृता, तस्माद् एषा ऽमृताधारा लक्ष्मी-नामसु पठ्यते" इति । अमृतः हि परमात्मा, तद्-आधारा चेयं, अत एव हि सो ऽपि श्रीनिवासः [[श्रीधरच|श्रीधरश् च]] समाख्यायते । उक्तञ्च [[श्रीसान्त्वते|श्री-सात्त्वते]] - "यतो ऽहम् आश्रयश् चास्य मूर्तिर् मम तदात्मिका" इत्य् एतद्-आचार्य-दिव्य-सूक्तिः अत्राभिप्रेता । [[निराश्रयैत्यारभ्य|निराश्रयेत्य् आरभ्य]] इति घण्टावतार-गीर् इति । [[निः सङ्कलपा|निस्सङ्कल्पा]] निराश्रयेति नाम तु श्रयते च परं पदम् इत्य् [[इत्याद्य विरोधेन|आद्याविरोधेन]] नेयम् ।
+> 1. Rangaramanuja
 
-'[[अकळङ्कामृता धारेति|अकलङ्कामृताधारेति]]' [[पूर्वोक्तानुसाराचैति|पूर्वोक्तानुसाराद् इति]] श्रीमच्-चतुःश्लोक्यधिकारे देशिक-दिव्य-सूक्तिः अत्राभिमता । परमतभङ्गे [[जीवल क्षणोपपादन|जीव-लक्षणोपपादन-]]स्थले 'आधेयत्व-विधेयत्व-शेषत्वाणुत्व-संयुतम्' इति अणुत्व-घटित-चेतनत्वस्य तद्-घटित-[[हैत्वस्य|अहन्त्वस्य]] च जीव-लक्षणत्वोक्तेः 'कथं लक्ष्म्याः तत्-सम्भवः ?' इति चेद् उच्यते - अथवा जीव-लक्षणे अणु-शब्दः परिच्छिन्नत्व-मात्र-परः सन्, अमुष्यां भगवत्पराधीनायां स्वातन्त्र्य-गुण-परिच्छेदेन वर्तताम् इति आचार्य-दिव्य-सूक्त्या अणु-शब्दस्य परिच्छिन्नत्व-परत्व-लाभाने, लक्ष्म्यां स्वातन्त्र्य-गुण-निबन्धन-परिच्छेद-गर्भाणुत्व-घटित-लक्षणद्वय-सम्भवः निष्प्रत्यूहः इति । यदि च '[[अस्येशाला|अस्येशाना]] जगतो विष्णुपत्नी', 'ईश्वरीं सर्वभूतानाम्', 'सर्वैश्वर्यगुणोपेता नित्यं तद्धर्मधर्मिणी' इत्यादि-श्रुति-स्मृत्युदाहरणेन न्यायसिद्धाञ्जनादिष्व् एव ईश्वरत्व-व्यवस्थापनात् लक्ष्म्यां जीवत्व-प्रतिक्षेपाच् च । सिद्धाञ्जनोपक्रमस्थेश्वर-लक्षण-योग-मात्रेण
+> 2. Ny, p. 363
 
-[[P117]]
+> on NS., p. 363
 
-तत्रत्य-[[जीवल क्षणायोगमात्रण|जीव-लक्षणायोग-मात्रेण]] ईश्वरता कथं न [[स्थात|स्यात्]], जीवता वा कथं स्यात् ? अतः आचार्य-दिव्य-प्रबन्धान्तर-वाक्यानुसारेण सिद्धाञ्जनेतर-ग्रन्थानुसारेण च "स्वज्ञान-स्वेतर-दिव्य-शरीरत्वम्" इति इदम् ईश्वर-लक्षणं विशेष्य-भूत-भगवन्मात्र-लक्षणम् । साधारणेश्वर-लक्षणं तु व्यापकत्वे सति चेतनत्वं, विभूतिद्वय-शेषित्वम् इत्यादिकं ग्राह्यम् । जीव-लक्षणम् अपि दिव्यदम्पति-निरूपित-शेषत्वे सति चेतनत्वम् ; एवम् आधेयत्वादौ अपि दिव्यदम्पति-निरूपितत्वं विशेषणं देयम् । एवं परिच्छिन्नत्वे सति चेतनत्वम् इति जीव-लक्षणे ऽपि दिव्यदम्पति-स्वरूपस्य व्यापकत्वात् स्वरूप-परिच्छेदवत्त्वस्य क्षेत्रज्ञेषु अवश्यम्भावेन लक्ष्म्याम् असम्भवेन तद्-घटित-चेतनत्वस्यैव जीव-लक्षणतया, लक्ष्म्यां न जीव-लक्षण-शङ्कावकाशः इति ।
+उपस्थितौ तद्‌वतारगत सीतात्वादेरप्युपस्थितनया तद्योगो भगवतोऽ पि व्यपदिष्ट इति सीतात्वादिमत्व गिरामपि उक्तरीत्या निर्वाहः कृत इति । तथा च 'तद्वत्वं नाम, सीतात्यादि मत्वमित्युक्तं' भवति । एवमिच्छा- संविद्हन्तादि व्यपदेशास्तु प्रणयानुविधायित्व-स्वयं प्रकाशत्व स्वरूप- निरूपकत्व विशेषपरा द्रष्टव्या' इत्यनेन वाक्येनाचार्यै: तद्वत्तादीत्यत्र 'आदि' शब्दार्थः सङ्गृ‌हीतः
+</details>
 
-तथा "समस्त-कार्य-हेतुत्वं मुमुक्षुभिर् उपास्यता" इत्यादि-धर्माणां ब्रह्म-लक्षणत्व-प्रतिपादक-तत्त्वटीका-ग्रन्थानुरोधेन च, किञ्च, "यथा मुक्तस्य भगवता परमसाम्ये" श्रुत्यादि-सिद्धे ऽपि "जगद्व्यापारवर्जम्" इति लक्षण-भूतैः आकारैः वैषम्यं स्थाप्यते, तथा अत्रापि गतिः, 'भिन्न-लक्षणम्' इति चात्रैवोक्तम्" इति लक्ष्म्यां ब्रह्म-लक्षणाभाव-प्रतिपादक-श्रीमच्-चतुःश्लोक्यधिकारे वाक्यानुसारेण च, "अत्यन्तं साम्यम् अप्य् अस्याः दृष्टान्त-स्वरसागतम् । स्थाप्यं नियत-निर्बाध-पत्नीत्वाद्य्-अविरोधतः" इति तद्-व्यवहित-पूर्व-ग्रन्धानुगुण्येन च, श्रीमद्-न्यायसिद्धाञ्जनोपक्रमस्थ-पतिमात्र-लक्षणैककण्ठ्याय च, सिद्धाञ्जनस्थ-साम्य-वर्णनस्य ब्रह्म-लक्षण-भिन्न-धर्म-परत्वम् अवश्यं ग्राह्यम् इति प्रकृतविधतापादः इत्य् एतद्-अभिप्रायको "सिद्धाञ्जनोक्त-जीवेश-लक्षणानां परीक्षणम्" इत्यादि-
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
 
-[[P118]]
+Commentators ask: If Lakṣmī is distinct from the Lord and her divine body is eternal, how can the Bhāgavata scriptures speak of her as a modification or state of Bhagavān? The explanation compares the matter to the Lord's manifestations (vyūha) and incarnations. Statements such as राघवत्वे ऽभवत् सीता रु क्मणी कृष्णजन्म न—“When he appeared as Rāghava, she became Sītā; when he was born as Kṛṣṇa, she became Rukmiṇī”—refer to the incarnations of Lakṣmī. Here “of her” concerns Lakṣmī's own descent; “by her own will” means Lakṣmī's will, while “by another's will” means Bhagavān's will. Since Lakṣmī has Bhagavān for her indwelling self, a manifestation of hers can be described, by dependent predication, as a state belonging to Bhagavān. That is not an assertion that she and he are the same self. The text returns to the explanation that she is supported by him. तदाधारा च सा स्मृता means that he, the Supreme Self, is her support; this does not contradict the names Śrīnivāsa and Śrīdhara, by which he is known as her abode and bearer. The Catuḥślokī tradition likewise explains her name “supported by the stainless Immortal.” A difficulty raised from the definition of a finite soul in the Paramatabhaṅga is that atomicity is included among its marks, whereas Lakṣmī is all-pervasive. One cannot infer merely from her not satisfying that specific definition that she must possess every distinguishing characteristic of the Supreme Lord. Other works distinguish what is peculiar to him from what is also shared by a divine sovereign who remains his dependent. Both the unrestricted cosmic activity that marks Brahman and the position of Śrī as his body must be preserved. Editorial caution: In the uploaded transcript, a very large intervening discussion following this point is displaced and contains quotations of later-numbered verses. It cannot safely be assigned wholesale to verse 71. The translation above covers the coherent opening of the passage; the displaced material is not represented here as a complete translation.
 
-ग्रन्थारम्भः । न तु लक्ष्म्याः अनीश्वरत्व-जीवकोटित्व-प्रतिपादनार्थः । कथम् इदम् अवगम्यत इति चेत् पूर्वोत्तर-ग्रन्थानुसारात् । पूर्व-ग्रन्थे तत्त्वटीकोदाहरणेन लक्ष्म्यां ब्रह्म-लक्षण-योगो नास्तीति प्रतिपादितम् । तत्-पूर्व-ग्रन्थेषु च श्रीमद्-आचार्य-दिव्य-प्रबन्धानुसारेण लक्ष्म्याः निग्रहाभाव-प्रतिपादनमुखेन ब्रह्म-लक्षण-योगाभावः एव प्रपञ्चितः ।
+Verse 71: Divine incarnations, Śrī’s status as a body of the Lord, and her dependence (pages 115– 116). The commentator reports the following objection: if Lakṣmī is distinct from the Lord and her divine body is eternal, how can the Bhagavacchāstra speak of her as one of the Lord’s transformations or states? The answer compares such descriptions to the Lord’s vyūha forms and incarnations and applies them to the appearances of Sītā and Rukmiṇī. In राघवत्वे ऽभवत् सीता रु क्मणी कृष्ण-जन्म न, the relation of the forms to the respective incarnations is the point. The cited explanation glosses स्वेच्छया as “by
 
-सत्यज्ञानादिवाक्योक्त-ब्रह्मलक्षणयोगतः ।
-श्रीरपि ब्रह्मशब्दार्थ इति केचिन् न साधु तत् ॥ ३६ ॥ इति ।
+Lakṣmī’s will,” परेच्छया as “by Bhagavān’s will,” and भगवदवस्था-भेदत्वाद् इति in the light of Lakṣmī’s being the Lord’s body: her manifestations may be predicated of him without making her a separate Lordindependent material transformation. The further phrase “she is supported by him” is explained by supplying Bhagavān as the grammatical support. She is described as having the immortal Lord for her support, while he is called Śrīnivāsa and Śrīdhara precisely because he is her abode and bearer. The Sāttvata passage यतो ऽहम् आश्रयश् चास्य मूर्तिर् मम तदात्मिका is adduced as part of that discussion. Apparently absolute descriptions of the Goddess as “without a support” are read in harmony with statements that she depends upon the Supreme. Finally Śrīśaileśa raises the problem of a description of the individual self as supported, controlled, subordinate, and aṇu (“minute”). If such a description were automatically extended to Śrī, would she not be reduced to an ordinary finite self? The quoted interpretive proposal instead construes aṇu here as limitation of a particular attribute—namely independent sovereignty—in her case, while keeping her pervasiveness and exalted nature distinct from the usual limitations of embodied selves. The ू ानाम् , and passage then invokes scriptural expressions such as अस्येशाना जगतो विष्णुपत्नी, ईश्वरीं सवर्तुभत ु ोपे ता नत्यं तद्धमर्तुध मंणी in discussing her lordship. It does not settle the issue merely by choosing सवर्यै श्वयर्तुगण one isolated epithet; it seeks a reading consistent with her acknowledged greatness, inseparability, and dependence on Bhagavān.
 
-लक्ष्म्याः ब्रह्मत्व-लक्षण-लक्ष्यतावच्छेदक-प्रतिपादनमुखेन ब्रह्म-लक्षण-योगो ऽपि घटत इति पक्ष-प्रतिक्षेप-परो ऽन्तर-ग्रन्थानुसारेण च,
+Limit of this expansion: the passage begins and ends across page boundaries; later paragraphs that return to the matter are treated in the existing continuous commentary following verse 71. This supplement restores the explicit arguments and quotations on these seven pages, but does not certify that every word of the 417-page source has been translated elsewhere in this volume.
+</details>
 
-हेतुत्वादि-ब्रह्मलक्ष्म पतिमात्रस्य नोभयोः ।
-साधारणानि दम्पत्योः यान्युक्तानीह देशिकैः ॥
-न तानि ब्रह्मलक्ष्माणीत्येष साधु विनिर्णयः ।
+</details>
 
-"श्रुति-सूत्रादि-संसिद्धैः विनैव ब्रह्मलक्षणैः ॥
-लक्ष्म्याः साम्यादि-निर्वाहो न्यायसिद्धाञ्जने कृतः । इति तद्-उत्तर-ग्रन्थानुसाराच् च महावाक्यस्य लक्ष्म्याः ब्रह्म-लक्षणाभाव-परत्वे ऽवगते, "सिद्धं तदुभयेच्छातः सर्वैश्वर्य श्रुतेर्द्वयोः" इति लक्ष्म्याः ईश्वरत्वस्य जीवत्व-प्रतिक्षेपपूर्वकं ग्रन्थकारैः वर्णितत्वेन च,
+<details><summary>सर्वा अवतारिकाः</summary>
 
-[[P119]]
+<details><summary>श्रीशैलेशः - अवतारिका</summary>
 
-मध्यस्थावान्तर-वाक्यस्य "लक्ष्म्यां नेश्वरलक्ष्मास्ति विद्यते जीव-लक्षणम्" इत्यादिः उक्त-रीत्यान्य-परत्वम् अवश्यं ग्राह्यम् इति नात्र काचिदनुपपत्तिः । अत्र कैश्चित् -
+इति तद्‌भिप्रायेणाह -
+</details>
 
-"नन्व् एतत् कथम् उपपद्यते । मुक्तस्य भगवता परमसाम्ये श्रुत्यादि-सिद्धे ऽपि जगद्व्यापारवर्जम् इति लक्षण-भूतैर् आकार-वैषम्यं स्थाप्यते तथा इहापि गतिर् इति मुक्तस्येव लक्ष्म्याः अपि ईश्वर-लक्षणाभावोक्तेर् इति चेन् न, मुक्तस्य परम-साम्ये शब्दतः प्रतिपन्ने ऽपि अर्थ-सामर्थ्यात् तत्-सङ्कोचेन वैषम्य-स्थापनवद् अस्याः अपि साम्ये शब्दतः प्रतीयमाने ऽपि तन्-न्यायात् यत् किञ्चिद् वैषम्यं सम्भवतीत्य् एवं न्यायातिदेश-मात्र-परत्वेन तस्य वाक्यस्य ईश्वर-लक्षणाभाव-प्रतिपादने वा मुक्त-तुल्य-लक्षण-प्रतिपादने वा तात्पर्याभावात् । अन्यथा 'तथेहापि' इत्येव वक्तव्यं स्यात् ननु 'तथेहापि गतिः' इति गति-पर्यन्त-धावन-वैयर्थ्यञ्च स्याद्" इत्यादि उक्तम् ; तत्र प्रतिब्रूमः ।
+</details>
 
-"जगद्व्यापारवर्जम्" इति लक्षण-भूतैर् आकारैः वैषम्यं स्थाप्यते तथेहापि गतिर् इति प्रवृत्तस्य वाक्यस्य अर्थ-सामर्थ्यात् तत्-सङ्कोचेन वैषम्य-स्थापनवद् अस्याः अपि साम्ये शब्दतः प्रतीयमाने ऽपि तन्-न्यायात् यत् किञ्चिद् वैषम्यं सम्भवतीत्य् एवं न्यायातिदेश-मात्र-परत्व-वर्णनम् कथं घटते ? एवं हि तथा-शब्दस्यार्थः - यथा परमसाम्ये श्रुत्यादिसिद्धे ऽपि लक्षण-भूतैर् आकारैः वैषम्यं स्थाप्यते, लक्ष्म्याः अपि साम्ये सिद्धे ऽपि लक्षण-भूतैर् आकारैः वैषम्यं स्थाप्यत इति । एवं स्वरसार्थम् उल्लङ्घ्य सामान्यतः न्यायातिदेश-मात्र-वर्णने प्रमाणाभावात्, अस्वारस्याच् च । यदि हि जगद्व्यापारवर्जम् इति अधिकरण-रीत्या अत्रापि वैषम्यं वर्णनीयम् इति वर्णितं स्यात्, तदा परं
+<details open><summary>विश्वास-प्रस्तुतिः - ७२ इच्छासंविदहन्तादि</summary>
 
-[[P120]]
+इच्छा-संविदहन्तादि विष्णोः श्रीर् इति वागपि ।  
+इच्छाधीनस्व-प्रकाश-निरूपकतया भवेत् ॥७२॥
+</details>
 
-भवदुक्त-रीत्या न्यायातिदेश-वर्णनम् स्यात् । प्रातिस्विक-वेषेण हि वाक्यम् अत्र प्रवृत्तम् । न चैतद् एवं नेतुं शक्यम् । ब्रह्म-लक्षण-भूत-कृत्स्न-जगद्व्यापारादि-योगो लक्ष्म्यां यदि घटते, यद्यभिमतं वा भवतां, तदा तु भवदुक्त-रीत्या न्यायातिदेश-परत्व-वर्णनम् सङ्गच्छेत । कृत्स्न-जगद्व्यापारस्य निग्रह-रहितायाः देव्याम् असम्भवात् । बहुधा तद् एव वर्जितत्वाच् च भवद्भिः ।
+<details><summary>सर्वाष् टीकाः</summary>
 
-न च गति-शब्द-स्वारस्यात् तथा-वर्णनम् इति, अन्यथा गति-शब्द-वैयर्थ्याद् इति । तदा लक्षण-भूतैर् आकारैर् इत्यस्य वैयर्थ्यम् एव स्यात् ।
+<details><summary>GPT 6 Sol.</summary>
 
-"जगद्व्यापारवर्जम्" इति वैषम्यं स्थाप्यत इत्येव ग्रहीतव्यम् स्यात्, तावता एव भवदुक्तार्थ-वर्णनोपपत्तेः । न च गति-शब्दो ऽन्यार्थकः, ज्ञानार्थत्वात् तस्य, प्रवृत्त्यर्थकतया अपि प्रयोग-दर्शनाच् च । "निश्वसितम् एतद् यद् ऋग्वेदः" [^120_1] इत्यादि-सृष्टि-वाक्यानां या गतिः प्रवृत्तिः तत्-सामान्यात् तत्-समानार्थकत्वाद् अस्येति श्रीभाष्ये, तथा इहापि गतिः । इहापि वैषम्यार्थकत्व-निश्चयः । तस्मान् निष्प्रयोजन-प्रमाणाननुगुणास्वारस्यातिदेशार्थकत्व-वर्णनम् अत्यन्तम् अयुक्तम् इति । यदपि एतद् उक्तं भवति। यथा मुक्तस्य ज्ञानानन्द-मात्र-परम-साम्ये ऽपि स्वतःपारतन्त्र्य-शेषत्वादिभिः ईश्वर-व्यावृत्त-साधारण-धर्मैः दण्डधरत्वाभावादि-रूपं वैषम्यं, तथा देव्याः अपि जगज्जनकत्व-शेषित्व-शरण्यत्व-प्राप्यत्व-विभु-चेतनत्वादि-साम्ये ऽपि स्त्रीत्व-पतिपारार्थ्यादिभिः पति-व्यावृत्त-धर्मैः दण्डधरत्वाभावादि-रूपं वैषम्यं युज्यत इत्य् अत्रैव तात्पर्यम् इति । अयम् अर्थः -
+Even a statement that Śrī is Viṣṇu’s will, consciousness, selfhood, and so forth may refer to her as the determinant of his freely willed self-manifestation.
+</details>
 
-[^120_1]: Br. Up. II.4.10.
+<details><summary>मूलम्</summary>
+
+इच्छा संविदहन्तादि  
+विष्णोः श्रीरिति वागपि ।  
+इच्छाधीन स्वप्रकाश-  
+निरूपकतया भवेत् ॥ 72 ॥
+</details>
+
+<details><summary>श्रीशैलेशः</summary>
+
+इति । 'प्रणयानुविधायित्वेत्यस्य प्रणयस्येच्छा विशेषत्वेन तदनु- विधायित्वोक्त्या इच्छाधीनत्वादिच्छात्वेन व्यपदेश इत्युक्तं भवतीति कृत्वाह- इच्छाधीनेंति । भगवदिच्छाधीनत्वात् श्रियः, इच्छात्वेन व्यवहार इति भावः । स्वयं प्रकाशत्वं निमित्तीकृत्य संवित्वेन व्यवहारः । विष्णोः संवित् श्रीरित्युक्ते विष्णु संविदभेदः श्रियः कथमिति विशये, स्वयंप्रकाशत्व साम्यात्तथा व्यपदेश इति भावः । श्रियो भगवदपेक्षया स्वरूपनिरूपकतया स्थित्यभिप्रायेणाहन्त्व- व्यपदेश उपपद्यत इत्यभिप्रायेणाह - निरूपकतयेति स्वरूप- निरूपकतयेत्यर्थः । अन्वयक्रमस्तु विष्णोः श्रीरिच्छा संविद‌हन्तेत्यादि वागपि । इच्च्वा धीन स्वप्रकाश स्वरूपनिरूपकतया भवेदिति । अत्र
+
+व्यूहबद‌वस्था भेदस्तु अवतारादि विषय इत्युपक्रम्य स्वरूप- निरूपकविशेषपरा द्रष्टव्या' इत्यन्तेनाचार्यैरेव तद्वत्तादिपद - व्याख्यानं कृतम् । कथं तद्त्तेति यथा सर्वगतो विष्णुस्त थे- वेयं द्विजोत्तम', 'आक्रम्य सर्वां तु यथा त्रिलोकीं तिष्ठत्यय ● देववशेऽ सिताक्षि, तथा स्थिता त्वं वरदे तथापि इत्यादि तद्‌द्‌भावन व्यपदेशः । एषाञ्च निर्वाहः शाश्वतदाम्पत्यपक्षे सुकरा इति भावः तद्वत्तादि इत्यादि शब्देन 'विष्णोः श्रीरनपायिनी', 'नानयोर्विद्यते परमित्यादि व्यतिरेक निर्देशा द्रष्टव्या' इति ।
+</details>
+
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+Editorial limitation — commentary passage not securely recoverable: Neither supplied witness prints a separately numbered root stanza for this verse; its mūla is supplied from the separate root edition. The uploaded transcript is disrupted at this point. It jumps from discussion of the preceding mūla into a long, partially corrupt insertion, and the commentary corresponding specifically to this numbered verse cannot be unambiguously separated from later material. The root verse above is preserved from the reference edition and translated; no complete translation of Śrīśaileśa's commentary is claimed here.
+
+[Sanskrit restoration note: the Sanskrit text and commentary for verse 72 above have been restored from raw.txt (pp. 120–121), which had been overwritten by a displaced copy-paste in the earlier transcript.]
+</details>
+
+</details>
+
+<details><summary>सर्वा अवतारिकाः</summary>
+
+<details><summary>श्रीशैलेशः - अवतारिका</summary>
+
+एतद‌भिप्रायेणाह -
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ७३ तद्वत्तादि–पदव्याख्यानिर्वाहावाकरे</summary>
+
+तद्वत्तादि–पद-व्याख्या-निर्वाहावाकरे स्थितौ ।  
+अदृष्ट्वान्ये ऽन्यथा वाक्य-निर्वाहं च हि चक्रिरे ॥७३॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Other interpreters, overlooking the established explanation of such expressions as “having that,” have explained those scriptural expressions differently.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तद्वत्तादि पदव्याख्या-  
+निर्वाहावाकरे स्थितौ ।  
+अहंष्ट्रान्येऽन्यथा वाक्य-  
+निर्वाहंच हि चक्रिरे ॥ 73 ॥
+</details>
+
+<details><summary>श्रीशैलेशः</summary>
+
+इति । "तद्वत्तेत्यस्याचार्योक्त रीत्या सीतात्य रुक्मणीत्वावस्थावन्ता भगवतः प्रतिपन्ना। भगवच्छ्वास्त्रादिषु तस्य निर्वाहोऽपि कृतः । आदिशब्दार्थश्च श्रियः इच्छात्व संवित्वाहंत्वादिभिः भगवत् - शास्त्रेषु श्रियो व्यपदेशोऽस्तीति, स एव आदि शब्दार्थ इति तस्य निर्वाहो ऽपि कृतः । व्याख्यातृभिस्तु तादृशोदाहरण निर्वाह चापर्यालोच्यान्यथोदाहरणमन्यथानिर्वाहश्च कृतः साम्यैक्य- शक्तित्वादि गिशमुदाहरण निर्वाहौ कृत्वा, तदन्तादिवर्णमात्रस्य उदाहरण निर्वाहौ किमिति न कुर्वत इत्येतदपि नामनन्ति
+
+> 1.G.NS., p363: "व्यूहवदवस्था भेदवादास्तु अवतारादि विषयाः । सर्वस्थ
+
+भगवदात्मकत्वेन तस्य स्नेच्छया परेच्छ्या का कार्यदेशापस्थापि भगवदवस्था भेदत्वात् । एवमिच्छा संविदहन्तादिव्यपदेशा अनि प्रणयानुविधेयत्व स्वयंप्रकाशत्व स्वरूपनिरूपकत्वविशेषस्यादि परा द्रष्टव्याः ।
+
+> 2. Rangarumānuja's C. on NS., pp. 360-61.
 
 [[P121]]
 
-२. "आहुश् च" इत्य् आरभ्य "माता तद् असि नः" इति दण्डधरत्व-रहितता एव अस्यां दशायाम् अवलम्बनम् आसीद् इत्यादिभिः दण्डधरत्वाभावे "दैत्य-दानव-मर्दिनी" इत्यादि-नामानि कथमित्याद्युपरितन-ग्रन्थ-सन्दर्भः स्पष्टतरम् अवगम्यते। "अत एव भिन्न-लक्षणम्" इति च तत्रैवोक्तिः। तत्र आचार्य-वाक्यस्यापि न देव्याम् ईश्वर-लक्षणाभावे तात्पर्यम् । यत् किञ्चिद् अपि वैषम्यं यदि नाम अत्र नेष्यते इत्युक्त-वैषम्य-स्थापन-मात्र-परत्वेनास्य
+व्याख्यातार इति हृदयम् ।
+</details>
 
-प्रकरणस्य ईश्वर-लक्षण-सदसद्भाव-निरूपण-परत्वाभावात्। वैषम्यस्य स्त्री-पुंसयोः अन्योन्य-प्रतिनियत-धर्म-भेद-मात्रेणाप्युपपत्तेर् इति चोक्तम् ।
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
 
-तदपि "जगद्व्यापारवर्जम्" इत्यधिकरणानभिज्ञता-विजृम्भितम्। न तस्मिन्न् अधिकरणे स्वतःपारतन्त्र्य-शेषत्वादिभिः ईश्वर-व्यावृत्त-धर्मैः दण्डधरत्वाभावादि-रूपं वैषम्यं मुक्तस्य स्थापितम् । येन देव्याम् अपि जगज्जनकत्व-शेषित्व-शरण्यत्वादिभिः साम्ये सत्यपि, स्त्रीत्व-पत्नीत्व-पतिपारार्थ्यादिभिः पति-व्यावृत्त-धर्मैः दण्डधरत्वाभावादि-रूपं वैषम्यं युज्यत इत्य् अत्रैव तात्पर्यम् इति आचार्य-दिव्यसूक्तेः वर्णनं सम्भवति ।
+Editorial limitation — commentary passage not securely recoverable: Neither supplied witness prints a separately numbered root stanza for this verse; its mūla is supplied from the separate root edition. The uploaded transcript is disrupted at this point. It jumps from discussion of the preceding mūla into a long, partially corrupt insertion, and the commentary corresponding specifically to this numbered verse cannot be unambiguously separated from later material. The root verse above is preserved from the reference edition and translated; no complete translation of Śrīśaileśa's commentary is claimed here.
 
-[[P122]]
+[Sanskrit restoration note: the Sanskrit text and commentary for verse 73 above have been restored from raw.txt (p. 121).]
+</details>
 
-किन्तु तद्-अधिकरणे एवं हि वर्णितम् - ब्रह्म प्रकृत्य सृष्ट्यादि-लक्षण-निखिल-जगद्व्यापारान्नानात्, तत्र मुक्तस्य असन्निहितत्वाच् च सृष्ट्यादि-निखिल-जगद्व्यापार-वैषम्ये सत्येव साम्यं वर्णितम् । तद् एव हि साम्यम् आचार्यैर् अनुगृहीतम् - "यथा मुक्तस्य" इत्यादिना लक्षण-भूतैः आकारैः वैषम्यं स्थाप्यते, तथा इहापि गतिर् इत्यन्तेन। तथा लक्ष्म्याम् अपि भगवता साम्यं ब्रह्म-लक्षण-भूतैः आकारैः वैषम्ये सत्येव स्थाप्यम् इत्य् एवमर्थकतया "तथेहापि गतिः" इति आचार्य-दिव्यसूक्तिम् उल्लङ्घ्य दण्डधरत्वाभाव-मात्र-रूप-वैषम्य-परत्व-वर्णनम् अतिसाहसिकम् ।
+</details>
 
-अत्रायम् अर्थः - श्रियः कारणत्व-प्रकरणे मुक्तवद् असन्निधानं नास्ति, ब्रह्मवत् प्राधान्येनापि सन्निधिर् नास्ति, किन्तु विशेषणतया सन्निधिर् अस्ति, स्वरूप-निरूपकतया श्रियः विशेषणत्वस्य शास्त्रेषु सर्वत्र श्रवणात्
+<details open><summary>विश्वास-प्रस्तुतिः - ७४ विष्णुर् नारीमय</summary>
 
-स्वरूपं स्वातन्त्र्यं भगवत इदं चन्द्र-वदने ।
-त्वद्-आश्लेषोत्कर्षात् भवति खलु निष्कर्ष-समये ॥
-त्वम् आसीः मातः श्रीः कमितुर् इयम् इत्थं त्वविभवः
-तदन्तर्भावात् त्वां न पृथग् अभिधन्ते श्रुतिर् अपि ॥ इति,[^122_1]
+विष्णुर् नारीमय इति लक्ष्म्याधारतयोच्यते ।  
+नारायणस्य पत्नीत्वात् देव्या नारायाणात्मता ॥७४॥
+</details>
 
-[^122_1]: SGRK, Śl. 28.
+<details><summary>सर्वाष् टीकाः</summary>
 
-स्वरूप-निरूपक-धर्मतया विशेषणत्व-प्रतिपादनाच् च । सत्यत्व-ज्ञानत्वानन्तत्वादिवत् स्वरूप-निरूपक-धर्मत्वस्य आचार्यैः बहुषु स्थलेषु वर्णितत्वाच् च । तथा च जगद्व्यापारादिषु विशेषण-भूतायाः श्रियः पतिवद् अविशेषेणान्वये प्राप्त, अनुग्रहैकस्वभावलक्षणार्थ-स्वाभाव्यात् दण्डधरत्वस्य भगवति व्यवस्थितत्वाच् च व्यष्टि-संहार-वृक्षादि-सृष्टि-नारकि-जन्म-स्थित्यादि-लक्षण-नियमनासम्भवेन निखिल-जगद्व्यापारादि-लक्षण-ब्रह्मलक्षणायोगात् लक्षण-भूताकारैः वैषम्ये सत्येव साम्यं वर्णनीयम् इति अनुगृहीतम् आचार्यैर् इति ।
+<details><summary>GPT 6 Sol.</summary>
 
-[[P123]]
+Viṣṇu is said to consist of woman because he supports Lakṣmī; the Goddess is called “having Nārāyaṇa for her self” because she is Nārāyaṇa’s wife.
+</details>
 
-अत्र केचित् - "देव्याः ब्रह्म-लक्षण-भावाभिप्रायेण ब्रह्म-लक्षण-रहितत्व-कल्पने ओं न नः क्षतिः । कृत्स्न-जगद्व्यापारादि-रूप-ब्रह्म-लक्षणस्य देव्याम् अस्माभिरनभ्युपगमात्। अतः 'ईश्वर-लक्षणानि दम्पति-साधारणानि' इत्यत्र न को ऽपि विरोधः इत्येतद् अपी न भव्यम् । 'अस्मन्-मते एव मुख्येश्वरत्व-निर्वाहः' इत्यभिमानिभिः एवं वर्णयितुम् अशक्यत्वात् । सृष्टि-स्थिति-संहारादिरूप-निखिल-चेतनाचेतन-नियमनस्य मुख्येश्वरता-घटकत्वात् । तत्-सामर्थ्यस्य मुख्येश्वरता-घटकत्वाभावात् । तस्य च अस्मद्-आचार्यैर् अङ्गीकाराद् अस्मत्-पक्ष-परिग्रहः एव स्यात् । किञ्च श्रियः कृत्स्न-जगद्व्यापारानभ्युपगमे भवताम् अस्मद्-आचार्य-ग्रन्थ-दूषणाभिधान-प्रवृत्त्यनुपपत्तिः।
+<details><summary>मूलम्</summary>
 
-अस्मद्-आचार्यैः ब्रह्म-लक्षण-भूत-धर्मेतर-धर्मैर् अपि साम्याभ्युपगमे ऽपि 'अत्यन्तं साम्यम् अप्य् अस्याः' इति आचार्य-दिव्यसूक्त्यनुसारेण जगद्व्यापार-योगस्य देव्याम् आदि-मध्यावसान-ग्रन्थेषु वर्जितत्वात् ।
+विष्णुर्नारीमय इति  
+लक्ष्म्याधारतयोच्यते ।  
+पत्नीत्वात् नारायणस्य  
+देव्या नारायणात्मता ॥ 74 ॥
+</details>
 
-"ईश्वर-लक्षणानि दम्पति-साधारणानि" इत्यत्र वक्तव्यम् - पति-लक्षणेश्वर-लक्ष्माणि दम्पति-साधारणानि इति वा ? उत पत्नी-लक्षणेश्वर-लक्षणानि दम्पति-साधारणानि इति वा ? व्यापकत्व-घटित-चेतनत्व-निरुपाधिक-शेषित्व-निखिल-जगज्-जनन-सामर्थ्य-प्रधान-प्राप्यत्व-शरण्यत्वेश्वरपदवाच्यत्वरूपाः धर्माः दम्पति-साधारणाः इति वा ?
+<details><summary>श्रीशैलेशः</summary>
 
-[[P124]]
+इति ब्राह्मकश्यपीय विष्णुवै भववचनानामाचार्योक्तनिर्वाहेन निर्वाहः कृतः । आचार्योक्त निर्वाह प्रकारस्तु प्रागेव प्रपञ्चित इति नात्र वक्तव्यमस्ति । यञ्च कैश्चिदुक्तं जनकत्वं हि पितृत्वमात्रम्, नच जगच्छब्दान्वय विरोध:, "अखिल जगन्मातरम्' इत्यादिष्विव तस्यात्र क्षेत्रज्ञमात्रपरत्वात् । द्वन्द्वात् पूर्वं श्रुतस्य शरण्यत्वा दिना अन्वयार्थ क्षेत्रापरत्वस्याव इयमङ्गीकार्यत्वाच्च । यद्वात्रु लक्ष्म्या जनकत्वं सृष्ट्यादौ पतिप्रेरकत्वेन सहकारित्वमात्रमिति तत्रोच्यते- अत्र पितृत्वशब्देन नोत्पादकत्वं विवक्षितम् । मातुः जगत्कारणत्वस्य तेषामनिष्टत्वात् । अत: पारिशेष्यादितमवर्तकत्वं विवक्षितं स्यात् । तदनुपपन्न; तथाहि – अत्रायं गौणार्थस्वीकारः किं मुख्यार्थस्य साधकप्रमाणाभावात्, उत बाधक सत्त्वात् ? नाद्यः । ईश्वरीं सर्व- भूतानाम्' इति श्रुते:, तन्मूल भाष्यकारादि संप्रदायानाञ्चात्र प्रमाणत्वेन प्रागेवास्माभि: प्रपञ्चितत्वात् । न्यायसिध्दाञ्जने च तस्थाः श्रुतेरुदाहृतत्वात् । न द्वितीयः, असिद्धेः । निग्रहकर्तृत्वादि- प्रसङ्ग‌स्य जगजनकत्वादेः ब्रह्मलक्षणत्वप्रयुक्तचोद्यानां च परि- हतत्वात । तद्विरोधमात्रेण शब्दस्वारस्यभङ्गायोगाच्च । अतोऽस्य
 
-नाद्यः पक्षः क्षोदक्षमः । "स्वज्ञान-स्वेतरेत्यादि" पतिमात्र-लक्षणानि दम्पति-साधारणत्वाभावात् । द्वितीय-पक्षो न रम्यः । पत्नीमात्रनिष्ठस्य जगन्मातृत्वादेः पतिनिष्ठत्वाभावेन दम्पति-साधारणत्वायोगात् । तृतीये तु अस्मद्-आचार्य-पक्ष-परिग्रह-प्रसङ्गात्। तैस् तत्रोक्तानां सर्वेषाम् अभ्युपगमात् ।
+> 2. Shsukta, xK १
 
-तथापि "न्यायसिद्धाञ्ने ईश्वर-निरूपणोपक्रमे ईश्वर-लक्षण-पर एव वाक्ये स्वज्ञान-स्वेतर-द्रव्य-शरीरत्वम्" इति पतिमात्रवृत्त्यर्हस्य ईश्वर-लक्षणस्योक्तिः विरुद्धैव" इति चेत्, व्यापकत्वे सति चेतनत्वम् इति पति-पत्न्युभयवृत्त्यर्हेश्वर-लक्षणस्य तत्रोक्तिः भवताम् अपि विरुद्धैव ; न च लक्ष्म्या अणुत्वं भवताम् इष्टम् ; "नित्या विभ्वी च", "प्रमाणवान् एक एव पक्षेषूक्तेषु पञ्चमः" इत्यादिभिः विभुत्व-पक्षस्यैवाचार्याङ्गीकृतत्वेन भवद्भिर् एवाङ्गीकृतत्वात् । विभुत्वस्य आचार्यपादानाम् अभिमतत्वे ऽपि अणुत्वादि-मतम् आश्रित्यैवम् ईश्वर-लक्षणत्वोक्तिर् इति न विरोधः इति चेत्
+> 1 S'Gj.,
 
-तर्हि ईश्वरत्वस्य आचार्यपादाभिमतत्वे ऽपि
+opening
 
-[[P125]]
+para
 
-अनीश्वरत्वादि-मतम् आश्रित्य स्वज्ञान-स्वेतरेत्यादि-लक्षणोक्तिर् नास्माकम् अपि न विरोधः" इत्येतद् अप्य् अस्मद्-आचार्य-ग्रन्थापर्यालोचना-निबन्धनम् । "स्वज्ञान-स्वेतर-द्रव्य-शरीरा सा इति को वदेत्" इत्यस्य, साम्य-प्रतिपादन-मात्रेण लक्ष्म्याः ब्रह्म-लक्षण-भूत-कारणत्वादि-योगो यदि स्यात्, तर्हि स्वज्ञान-स्वेतरेत्युक्तलक्षणाभावेन ईश्वरता न स्यात् इत्यापादनतात्पर्यकत्वस्य सप्रपञ्चं वर्णितत्वेन, "विभ्वी नित्या च प्रमाणवाद एक एव पक्षेषूक्तेषु पञ्चमः" इति पञ्चम-पक्ष-स्वीकारस्य भवद्भिर् अपि वर्णितत्वेन श्रियः ईश्वरत्वे विवादाभावेन, "स्वज्ञान-स्वेतर-समस्त-द्रव्य-शरीरत्वम्" इति पतिमात्रवृत्त्यर्हस्य ईश्वर-लक्षणस्योक्तिः विरुद्धेत्यस्मद्-आचार्यैर् अप्रतिपादनात् ।
+मुख्यत्वस्य दुर्निवारत्वेन, गौणत्वस्वानवकाशः । किञ्चात्रं जगज्जनकत्वशब्दस्य हितप्रवर्तकत्वपरता न वक्तुं शक्या । जगच्छब्दस्य प्रतिबन्धकत्वात् । न चात्र जगच्छब्द : क्षेत्रमामात्रपरः इति वाच्यम् । अन्योन्याश्रयणात् । निष्कारणमेकस्य गौणत्वस्वी. करणार्थ पदान्तरे उपि निर्निमित्तं लक्षणास्वीकरणस्यात्यन्तोप - हास्यत्वाच्च । न च जगच्छब्दस्य शरण्यत्वादिनान्वयार्थं क्षेत्रज्ञमात्र- परत्वावश्यं भावः । जनकत्वान्वयेनैव चरितार्थतया तस्य तदन्वयान- पेक्षत्वात्, शरण्यत्वादीनां प्रतिसंबन्धि सापेक्षाणामपि निरुप- पदत्वे ऽवच्छेदकाभावेन, योग्यस्य सर्वस्य प्रतिसंबन्धितया स्वत कारणत्वमबाध्यत्वमुपायत्वमुपेयता, स्वाम्युपाय उपेयश्चेत्यादिवत् अत्रापि शरण्यत्वादीनां निरुपपद- प्रयोग एवं शोभन: । एवं लाभात् । अतः जनकशब्दस्य तु निरुपपदत्वे 'तानस्तु जनक :
 
-व्यापकत्वे सति चेतनत्वम् इति ईश्वर-लक्षणस्य तत्रोक्तिः भवताम् अपि विरुद्धैव इत्यापादनावकाशेन, "न च लक्ष्म्या अणुत्वं भवताम् इष्टम्" इत्यादि-वाक्य-प्रवृत्त्यनर्हतया अणुत्वादि-मतम् आश्रित्यैवम् ईश्वर-लक्षणत्वोक्तिर् इति न विरोधः" इत्यादेश् च प्रवृत्त्यक्षमत्वेन, तर्हि ईश्वरत्वस्य आचार्यपादाभिमतत्वे ऽपि अनीश्वरत्वादि-मतम् आश्रित्य स्वज्ञान-स्वेतरेत्यादि-लक्षणोक्तिर् नास्माकम् अपि न विरोधः ।
+पितेत्यादि प्रसिद्ध पितृत्वपरताशङ्क्येतायीति तद्वारणार्थं जगच्छब्दरूपोपपादनं युक्तम् । अतो जगच्छब्दस्य न लाक्षणि कत्वं कल्प्यं, चरमश्रुतशरण्यत्वाद्यन्वयानुरोधेन लक्षणाकल्पनादपि प्रथम श्रुत जनकत्व शेषित्वाद्यन्वयानुगुण्येन स्वत: सिध्द मुख्यवृत्ति- परिपालनस्यैव न्याय्यत्वाच्च । न च जनकशब्दस्य द्वन्द्वात् पूर्व श्रुतत्वमात्रेण शरण्यत्वा दीनाम् अन्वयनिर्बन्धः । जगज्जन्म- स्थिति ध्वंस महानन्दैक हेतवे 'इत्यादिष्विव यथा योग्यमन्वये ऽपि दोषाभावात् । द्वन्द्वोत्पत्तेः पूर्वं जगच्छब्दान्वये हि स नियम : । जगच्छब्दान्वयात् परं इन्दोत्पत्तौ तु तद‌भावात् । न चात्र विनि- गमका भाव: । लक्षणादोष प्रसङ्गस्यैव विनिगमकत्वात् । अनोख
 
-"लक्षणं हि असाधारण-धर्मः। असाधारणत्वञ्च तदितर-वृत्तित्वे सति तद्वृत्तित्वम्; तच्छ "स्वज्ञान-स्वेतरादि" लक्षणे ऽप्यस्ति ईश्वरेतर-चतुर्मुखाद्यवृत्तित्वात् ईश्वरभूत-पतिवृत्तित्वाच् च। व्यापकत्वे सति चेतनत्वम् इत्यस्य तु लक्षणत्वोक्तिः भवता अत्यन्त-विरुद्धैव। तस्य अनीश्वरतया भवदभिमत-लक्ष्मी-
+> 1 Agama pramanugra,
 
-[[P126]]
+opening verse
 
-वक्तुम् अशक्यत्वात् । न च अनयोः लक्षणयोः एकस्यातिव्याप्तिर् अस्मिन्-मते; अन्यस्याव्याप्तिर् भवन्-मते" इति दोषस् समानः इति वाच्यम् । उक्त-रीत्या तस्याप्यसाधारण-धर्मत्व-मात्रेण लक्षणत्व-वाचोयुक्तिर् युज्यते । साधारण-धर्मस्य तु लक्षणत्वोक्तिर् न युज्यत एवेति दोष-साम्याभावात् । "तथापि लक्ष्म्याम् ईश्वरत्वानीश्वरत्व-रूप-विरुद्ध-धर्मापर्यवसानयोः लक्षण-वाक्ययोः विरोधः कथं परिहर्तव्यः ?" इति सौहार्देन प्रश्ने तु वदामः । अनत्य-लक्षण-ग्रन्थस्य सर्वस्य ईश्वरत्वेन शङ्कित-ब्रह्म-रुद्रादि-व्यावर्तन-मात्रे तात्पर्यात्। देव्याम् ईश्वरत्व-प्रतिपादने अनीश्वरत्व-प्रतिपादने वा न तात्पर्यम्। उत्तर-ग्रन्थे तेषाम् एव व्यावर्तनस्य कण्ठोक्तेः । देव्याम् ईश्वरत्व-विषये बहु वक्तव्य-सम्भवात् । उत्तरत्र "श्रिया सह तु दाम्पत्यम्" इत्यनेन तदीश्वरत्वस्य स्थापयिष्यमाणत्वाच् च नात्र तत्-प्रतिपादने तात्पर्यम्। अतो न विरोधः इति। किञ्चेत्य् आरभ्य "अतो न विरोधः" इत्येतदन्तं
+> *RTS. p.521.
 
-वाक्यजातम् अत्यन्तासमञ्जसम् ।
-
-तथाहि - "लक्षणं हि असाधारण-धर्मः" इति भवतु । असाधारणत्वञ्च तदितर-वृत्तित्वे सति तद्वृत्तित्वम् । तच् च "स्वज्ञान-स्वेतर" इति लक्षणे ऽप्यस्ति । ईश्वरेतर-चतुर्मुखाद्यवृत्तित्वात्
-
-[[P127]]
-
-ईश्वरभूत-पतिवृत्तित्वाच् च इत्येतन् न युज्यते । तद्वृत्तित्वं हि लक्ष्यतावच्छेदकावच्छिन्न-लक्ष्यवृत्तित्वम् इति वक्तव्यम् । अन्यथा घटत्वं पृथिव्याः लक्षणं स्यात् । पृथिवीतर-जलाद्यवृत्तित्वात् पृथिवीभूत-घटवृत्तित्वाच् च। न च इष्टापत्तिः । घटादिषु पृथिवी इति व्यवहाराभाव-प्रसङ्गात् । व्यवहारानुगुण्याच् च लक्षणकरणात्। इतर-भेदानुमाने च लक्ष्यैकदेश-वृत्ति-घटितत्वस्य भागासिद्धतया अनुमित्यनुत्पादकत्वाच् च।
-
-तथा च स्वज्ञान-स्वेतरेति लक्षणस्य लक्ष्म्याम् अभावेन लक्ष्यतावच्छेदकावच्छिन्न-लक्ष्यवृत्तित्वाभावात् कथं भवदुक्त-रीत्या त्वन्-मते स्वज्ञान-स्वेतरेत्यादेः लक्षणत्वोक्तिर् न विरुद्धा ?
-
-किञ्च, असाधारणत्वं न तदितर-वृत्तित्वस्य असम्भवेन, तद्-घटित-लक्षणायोगात् ।
-
-तथा च स्वज्ञान-स्वेतरेति लक्षणस्य लक्ष्म्याम् अभावेन लक्ष्यतावच्छेदकावच्छिन्न-लक्ष्यवृत्तित्वाभावात् कथं भवदुक्त-रीत्या त्वन्-मते स्वज्ञान-स्वेतरेत्यादेः लक्षणत्वोक्तिर् न विरुद्धा ?
-
-किञ्च, असाधारणत्वं न तदितर-वृत्तित्वस्य असम्भवेन, तद्-घटित-लक्षणायोगात् ।
-
-[[P128]]
-
-अतो ऽसाधारणत्वं लक्ष्यतावच्छेदक-समव्याप्यत्वम् इत्यवश्यं वाच्यम्। तथा च "स्वज्ञान-स्वेतर-द्रव्य-शरीरत्वम्" इत्यस्य लक्ष्यतावच्छेदकवल्लक्ष्म्याम् असम्भवेन कथं तल्लक्षणत्वोक्तिर् भवन्-मते न विरुद्धा ; व्यापकत्वे सति चेतनत्वम् इत्यस्य तु लक्षणत्वोक्तिः भवताम् अत्यन्त-विरुद्धैव अस्मद्-आचार्याणां लक्ष्म्याम् अतीव प्रपन्नत्वं मुमुक्षोः प्रतिपन्नम् इति ।
-
-"सिद्धं तदुभयेच्छातः सर्वैश्वर्य श्रुतेर्द्वयोः ॥" इति ॥ (Kārikā 147)
-
-लक्ष्म्याः सर्वैश्वर्यस्य तैः कण्ठरवेण प्रतिपादनात् । तद्-ग्रन्थ-दूषण-शतैः भवद्भिर् अपि तेषां पञ्चम-पक्षाङ्गीकारस्य वर्णितत्वाच् च ।
-
-व्यापकत्व-घटित-लक्षणस्य लक्ष्य-भूत-लक्ष्मी-वृत्तित्वेन अतिव्याप्त्यनवकाशात् "न च" इत्य् आरभ्य "तथापि" इत्येतदन्तं वाक्यजातम् अपि न भव्यम्; "न च अनयोः लक्षणयोः एकस्यातिव्याप्तिर् अस्मिन्-मते" इति वर्णनं हि भवति। अस्मद्-आचार्याणां पक्षे लक्ष्म्याः ईश्वरत्वस्य वर्णितत्वेन अतिव्याप्ति-प्रसक्तेर् एवाभावात् । "अन्यस्याव्याप्तिर् भवन्-मते" इति दोषो दुर्वारः
-
-[[P129]]
-
-एव, लक्ष्म्याम् ईश्वर-भूतायां स्वज्ञान-स्वेतरेत्याचार्या-
-
-गृहीत-लक्षणाभावः । भवदुक्त-रीत्या तस्याप्यसाधारण-धर्मत्व-मात्रेण लक्षणत्व-वाचोयुक्तिः युज्यत इत्येतद् अपि न मनोज्ञम्। भवदभिमतासाधारण-धर्मत्वस्य निरस्तत्वात्; अस्मद्-आचार्याभिमतासाधारण्यस्य देव्याः लक्षणाभावेन तत्र वक्तुम् अशक्यतया व्याप्त्यनुद्धारात्। साधारण-धर्मस्य तु लक्षणत्वोक्तिर् न युज्यत इत्यादिकम् अपि न सुष्ठु । साधारण्यं नाम लक्षणस्य अलक्ष्य-वृत्तित्वम्। तन् न सम्भवति । व्यापकत्व-घटित-लक्षणस्य लक्ष्य-भूत-लक्ष्म्याम् एव विद्यमानत्वात् । "तथापि" इत्य् आरभ्य "व्यावर्तन-कण्ठोक्तेः" इत्येतद् वाक्यजातम् अपि न साधु । "लक्ष्म्याम् ईश्वरत्वानीश्वरत्व-रूप-विरुद्ध-धर्मापर्यवसानयोः लक्षण-वाक्ययोः विरोधः कथं परिहर्तव्यः ?" इति सौहार्देन प्रश्ने तु वदामः । अनत्य-लक्षण-ग्रन्थस्य सर्वस्य ईश्वरत्वेन शङ्कित-ब्रह्म-रुद्रादि-व्यावर्तन-मात्रे तात्पर्यात्। देव्याम् ईश्वरत्व-प्रतिपादने अनीश्वरत्व-प्रतिपादने वा न तात्पर्यम्। उत्तर-ग्रन्थे तेषाम् एव व्यावर्तनस्य कण्ठोक्तेः । देव्याम् ईश्वरत्व-विषये बहु वक्तव्य-सम्भवात् । उत्तरत्र "श्रिया सह तु दाम्पत्यम्" इत्यनेन तदीश्वरत्वस्य स्थापयिष्यमाणत्वाच् च नात्र तत्-प्रतिपादने तात्पर्यम्। अतो न विरोधः इति। किञ्चेत्य् आरभ्य "अतो न विरोधः" इत्येतदन्तं
-
-वाक्यजातम् अत्यन्तासमञ्जसम् ।
-
-तथाहि - "लक्षणं हि असाधारण-धर्मः" इति भवतु । असाधारणत्वञ्च तदितर-वृत्तित्वे सति तद्वृत्तित्वम् । तच् च "स्वज्ञान-स्वेतर" इति लक्षणे ऽप्यस्ति । ईश्वरेतर-चतुर्मुखाद्यवृत्तित्वात्
-
-[[P130]]
-
-इश्वरभूत-पतिवृत्तित्वाच् च इत्येतन् न युज्यते । तद्वृत्तित्वं हि लक्ष्यतावच्छेदकावच्छिन्न-लक्ष्यवृत्तित्वम् इति वक्तव्यम् । अन्यथा घटत्वं पृथिव्याः लक्षणं स्यात् । पृथिवीतर-जलाद्यवृत्तित्वात् पृथिवीभूत-घटवृत्तित्वाच् च। न च इष्टापत्तिः । घटादिषु पृथिवी इति व्यवहाराभाव-प्रसङ्गात् । व्यवहारानुगुण्याच् च लक्षणकरणात्। इतर-भेदानुमाने च लक्ष्यैकदेश-वृत्ति-घटितत्वस्य भागासिद्धतया अनुमित्यनुत्पादकत्वाच् च।
-
-तथा च स्वज्ञान-स्वेतरेति लक्षणस्य लक्ष्म्याम् अभावेन लक्ष्यतावच्छेदकावच्छिन्न-लक्ष्यवृत्तित्वाभावात् कथं भवदुक्त-रीत्या त्वन्-मते स्वज्ञान-स्वेतरेत्यादेः लक्षणत्वोक्तिर् न विरुद्धा ?
-
-किञ्च, असाधारणत्वं न तदितर-वृत्तित्वस्य असम्भवेन, तद्-घटित-लक्षणायोगात् । अतो ऽसाधारणत्वं लक्ष्यतावच्छेदक-समव्याप्यत्वम् इत्यवश्यं वाच्यम्। तथा च "स्वज्ञान-स्वेतर-द्रव्य-शरीरत्वम्" इत्यस्य लक्ष्यतावच्छेदकवल्लक्ष्म्याम् असम्भवेन कथं तल्लक्षणत्वोक्तिर् भवन्-मते न विरुद्धा ; व्यापकत्वे सति चेतनत्वम् इत्यस्य तु लक्षणत्वोक्तिः भवताम् अत्यन्त-विरुद्धैव अस्मद्-आचार्याणां लक्ष्म्याम् अतीव प्रपन्नत्वं मुमुक्षोः प्रतिपन्नम् इति ।
-
-"सिद्धं तदुभयेच्छातः सर्वैश्वर्य श्रुतेर्द्वयोः ॥" इति ॥ (Kārikā 147)
-
-लक्ष्म्याः सर्वैश्वर्यस्य तैः कण्ठरवेण प्रतिपादनात् । तद्-ग्रन्थ-दूषण-शतैः भवद्भिर् अपि तेषां पञ्चम-पक्षाङ्गीकारस्य वर्णितत्वाच् च ।
-
-व्यापकत्व-घटित-लक्षणस्य लक्ष्य-भूत-लक्ष्मी-वृत्तित्वेन अतिव्याप्त्यनवकाशात् "न च" इत्य् आरभ्य "तथापि" इत्येतदन्तं वाक्यजातम् अपि न भव्यम्; "न च अनयोः लक्षणयोः एकस्यातिव्याप्तिर् अस्मिन्-मते" इति वर्णनं हि भवति। अस्मद्-आचार्याणां पक्षे लक्ष्म्याः ईश्वरत्वस्य वर्णितत्वेन अतिव्याप्ति-प्रसक्तेर् एवाभावात् । "अन्यस्याव्याप्तिर् भवन्-मते" इति दोषो दुर्वारः
+& Amarakosha ji. 28
 
 [[P131]]
 
-एव, लक्ष्म्याम् ईश्वर-भूतायां स्वज्ञान-स्वेतरेत्याचार्या-
+जगच्छब्दस्य लाक्षणिकत्व कल्पनं न युक्तिमत् । नारशब्दस्य
 
-गृहीत-लक्षणाभावः । भवदुक्त-रीत्या तस्याप्यसाधारण-धर्मत्व-मात्रेण लक्षणत्व-वाचोयुक्तिः युज्यत इत्येतद् अपि न मनोज्ञम्। भवदभिमतासाधारण-धर्मत्वस्य निरस्तत्वात्; अस्मद्-आचार्याभिमतासाधारण्यस्य देव्याः लक्षणाभावेन तत्र वक्तुम् अशक्यतया व्याप्त्यनुद्धारात्। साधारण-धर्मस्य तु लक्षणत्वोक्तिर् न युज्यत
+नरसंबन्धिनो नारा:, नारशब्देन जीवानां समूहः परिकीर्तितः ' इत्यादिभिः व्युत्पत्तिभेदेनानेकार्थत्वं, नारायणशब्द योजना भेद अर्थान्तर स्वीकारो लक्षणप्रसङ्ग‌राहित्याद्युज्यते । जगच्छब्दस्य तद्दत्र नानार्थ- कत्वाभावात् । अत्र वाक्ययोजना भेदाभावाच्च नारशब्द दृष्टान्तोक्ति रत्र न सङ्गच्छते। लक्ष्म्या जनकत्वं सृष्ट्यादौ पतिप्रेरकत्वेन सहकारित्व- मात्रमित्यपि न युक्तम् । तत्र किं प्रेरकत्वमेव सहकारित्वमिति बिन- क्षितम् ? आहोस्थित तद‌तिरिक्तम्? घटादौ दण्डचक्रादेखि सह - कारित्वं विवक्षितम् ? नाद्यः । प्रेरकत्वस्य उभयसाधारणत्वाभावेन दम्पत्योः साम्यनिर्वाहकत्वायोगात् । जनकत्वशब्दस्य गौणत्वा- पन्तेश्च । न द्वितीयः । युष्माभिरनभ्युपगमात् । अभ्युपगमे, चेतन- गतस्य तस्य कर्तृत्वपर्यवसानेनास्मन्मत प्रवेशायन्तेश्च । अतः श्रीमन्न्यायसिध्दाञ्जने जगत्कारणत्व- शेषित्व- शरण्यत्व-प्राप्यत्व- विभुत्वादिरूपमीश्वरलक्षणं दम्पति साधारणतयोक्तमिति सिद्धमिति कैश्चित 'यत्वित्यारभ्य, 'पतिप्रेरकत्वेन सह- कारित्वमात्रमित्यन्तेनास्मदाचार्योक्तरीतिरेवमित्यनूध, , "तंत्रोच्यते' इत्यारभ्य 'सिद्धमित्यन्तेन दूषणमभिहितं तत्राभि- धीयते । 'अत्र हि पितृत्वशब्देन नोत्पादकत्वं विवक्षितम् । मातुर्जगत्कारणत्वस्य तेषामनिष्टत्वादित्येव न साधीय: पितृत्व- शब्देन नोत्पाद‌कत्वं विवक्षितमिति के नावगतम् ? श्रियः उत्पादकत्वे
 
-इति।
+> 1.STS. p.34.
 
-यद् अपि च वर्णितम् - "अत एव विशेषणतया अप्राधान्येनोद्देश्यत्वं श्रियः गद्यारम्भ-चतुःश्लोकी-भाष्यस्थाचार्य-दिव्यसूक्त्या च द्रढयति। 'तां त्वाम् प्रपन्नः'[^131_1] इत्यत्र गद्यारम्भे च देशिकैः श्रीपत्येकप्रपन्नत्वं मुमुक्षोः प्रत्यपादि" च इति।[^131_2] अत्रेदं चतुःश्लोक्यधिकारे वाक्यम् आचार्यानुगृहीतं पृथगभिमुखवाग्भिः - "श्रीप्रपत्तिरियं सताम्। श्रीपतौ स्थितमैकान्त्यं न विहन्तीति साधितम्" इति।
-
-[^131_1]: Saranāgatigadya 1.
-
-[^131_2]: STS, p. 56.
-
-इदञ्च आचार्यानुगृहीत-गद्यारम्भ-भाष्यस्य वाक्यम्। "नन्विदम मुमुक्षोरेव भगवद्व्यवच्छेदेन तदन्य-प्रपदने ऐकान्त्यं विहन्यात् ? मैवम् । यथा कर्मयोगादिकम् अनन्योपासनतया उपादीयते, तथा अनन्यप्रपदनार्थतयोपादीयमानम् इदं तदैकान्त्यम् एव स्थापयति - यथा च स्वाधिकारोचित-परिवाराञ्चने अनन्यत्वाविरोधः, तथेहापि"
-
-"आप्तो विष्णोरनाप्तश् च द्विधा परिकरस् ततः ।
-नित्यो वन्द्यो न चानित्यः कर्मवश्यो मुमुक्षुभिः ॥" [^131_3]
-
-[^131_3]: Pauṣkara Saṁhitā.
-
-इति चोक्तम् । एवं घटकतया करणे ऽपि न विरोधः अन्यथा गुरुभजन-तत्पुरस्कारादिकम् अपि विरुध्येत। "तद्विज्ञानार्थं स गुरुमेवाभिगच्छेत्"[^131_4], "आचार्योपासनम्"[^131_5] इत्यादि-भिस् तादर्थ्यावगमतः विशेषात्।
-
-[^131_4]: Muṇḍaka Up. 1.2.12.
-
-[^131_5]: BG. 13.7.
-
-किञ्च श्रीप्रपत्तिः "चन्द्रां प्रभासाम्"[^131_6] इत्यलक्ष्मीनाशनार्थम् आमनन्ति । तथा
-
-[^131_6]: Sri Sukta, Rk. 5.
-
-"ऋचो यजूंषि सामानि, सा श्रीर् अमृता सताम्" [^131_7]
-
-[^131_7]: Taittiriya Brahmana 1.2.1.
-
-इति न्यायात् मुमुक्षूणां मोक्षहेतुर् विद्यैव लक्ष्मीः। तदभावः अलक्ष्मीः। "तन्नाशो न यान्ति यतः" इति। तदर्थ-शरण्यताभिप्राय-संवादिनी तन्-महिषी-प्रपत्तिः युक्तैव इति, सिद्धम् इति च अत्र अभिमतम् । "अनन्यप्रपदनार्थतया" इत्यस्य वाक्यस्य अयम् अर्थः पर्यवसन्नः इत्य् अभिप्रेत्योक्तम् - "श्रीपत्येकप्रपन्नत्वम्" इति, "श्रीपतौ स्थितमैकान्त्यम्" इत्य् अत्रापि श्रीपत्येकप्रपन्नत्वं फलितम् इति च अभिप्रायः। एवम् आचार्यानुगृहीतं "श्रीपत्येकप्रपन्नत्वं" श्रियः विशेषणतया
+> 2. Ibid. pp. 34-35
 
 [[P132]]
 
-हि तत्र गद्यारम्भ-भाष्यम्। नन्विदम मुमुक्षोः इत्य् आरभ्य "तथेहापि" इत्येतदन्तम् अनूध "इदञ्च भाष्यं, प्रपदन-सामान्य-विषयम् इति भवद्भिः न वक्तुं शक्यते। भगवद्व्यवच्छेदेन तदन्य-प्रपदनम् इति तत्रोक्तत्वेन मोक्षार्थव्यतिरिक्त-प्रपदनैक-विषयत्वस्य स्पष्टत्वात्। 'इदम' शब्देन तत्र प्रकृतस्य पुरुषकार-प्रपदनस्यैव परामर्शाच् च। तस्मान् मोक्षार्थ-प्रपत्तिर् न। अतः इदं भाष्यं पुरुषकार-प्रपदनविषयत्वम् एवेत्यवश्यं वक्तव्यम्" इत्युक्तम्।[^132_1] "इदञ्च भाष्यम्" इत्य् आरभ्य प्रवृत्तम् इदं वचनं नोपपत्तिमत्। न हि श्रियः पतिवद् विशेष्यतया प्रपत्तव्यत्वं नास्ति, किन्तु विशेषणतयैव प्रपत्तव्यत्वं श्रियः इति स्वोक्तार्थ-साक्षित्वेन "तथानन्यप्रपदनार्थतया" इत्य् आदिना लब्धं श्रीपत्येकप्रपन्नत्वं मुमुक्षोर् वदतां पक्षे, "नन्विदं मुमुक्षोः" इत्य् आरभ्य प्रवृत्तस्य गद्य-भाष्य-वाक्यजातस्य पुरुषकार-प्रपत्तिपरत्वं न सम्भवतीत्य् अभिमतम् इति कथम् अवगतं भवद्भिः ? तत्र ग्रन्थे घटकतया श्रीप्रपदने "श्रीपत्येकप्रपन्नत्वं विरुध्यते" इत्य् आरभ्य "अन्यथा गुरुभजन-तत्पुरस्कारादिकम् अपि विरुध्येत" इति कण्ठरवेण घटक-प्रपत्तेः प्रसाधितत्वेन तत्तात्पर्यकत्वं तादृश-प्रकरणस्य न सम्भवतीत्य् अस्मत्-स्वाम्यभिमतम् इति कथम् अवगन्तुं शक्यते ? इदं हि अस्मत्-स्वाम्यभिमतम् - घटक-प्रपत्तौ श्रीपत्येकप्रपन्नत्वं न सिध्यतीत्य् आशङ्क्य, तस्याः प्रमाणसिद्धतया भवदभिमतत्वेन च पत्येकप्रपन्नत्व-विरोधः इति आचार्यैः समाधानात्। श्रीपत्येकप्रपन्नत्वं आचार्याभिमतम् (त्वे) तद् उपरुध्यते -
+प्रमाणाभावान् वा ? अत्रोक्तं जनकत्वं हीति वक्तृणामनभिमतत्वावा ? उत तत्पूर्वोत्तरग्रन्थानुसारात् ? नाद्यः पक्षः । श्रियः 'नित्यैवेषा जगन्माता विष्णोः श्रीश्नपायिनी, 'विष्णोरेषानपायिनी', 3. श्रीमान् चक्रायुधो विभुः', 'एष नारायणः श्रीमान्' इत्यादि - प्रमाणगणेन, 5 तदन्तर्भावात् त्वां ' इत्यादि संप्रदाय वचनैश्च सर्वा- वस्थास्वपि भगवतो विशेषणतया श्रियः प्रतिपन्नत्वेन, "यो ब्रह्माणं विदधाति पूर्वम्' इत्यादिश्रुतिभिः भगवतो ब्रह्मादिजनकताप्रतिपत्तौ तद्विशेषणतया, श्रियो ऽपि ब्रह्मादिजनकत्वप्रतिपन्ते: अवर्जनीयत्वात् । न द्वितीयः । श्रियः उत्पादकत्वं नास्तीति तद्‌ ग्रन्थस्य निवेधोक्त्यावसीयते, उत तदीय पूर्वोत्तरग्रन्थ पर्यालोचनया निश्चीयते? नाद्यः । श्रियः उत्पादकत्वं नास्तीति निषेधाभावात् निच कारणत्वादीनि श्रियः' इति निषेधोक्तिरस्तीति वाच्यम् । तस्य पतितुल्य- कारणत्वनिषेधपरत्वेन कारणमात्र निषेध परत्वाभावात् 1 न द्वितीयः । नहि पूर्वोत्तरग्रन्थपर्यालोचनायां श्रियः उत्पादकता नास्तीत्यवगम्यत प्रत्युत ग्रन्थोपक्रमे 'दम्पती जनको विधेः' इति ब्रह्मादि क्षेत्रज्ञ- जनकत्वं कण्ठोक्तमिति उत्पादकविवक्षा पितृत्व पदस्य दुर्वारा। अत एव न तृतीयः । उत्पादकत्वं च श्रियो ब्रह्माद्यपेक्षयेति सुष्ठु । किञ्च मातुर्जगत्कारणत्वस्य तेषामनिष्टत्वादि हेतु रूपपन्नः, 'दम्पती जनको विधैरित्युपक्रमस्थवाक्येनैव मातुः जगत्कारणत्वस्य तेषामिष्टतम. मित्यवगमात् ।
 
-[^132_1]: STS, p. 56.
+> 1 VP. 1.8.17
+
+> 3. Ra. 6.120.13.
+
+> 2. Ibid., 1.4. 145
+
+> 4. Hariramisa, Vise parvan,
+
+> 5 SÍGRK, 27
+
+तंत्र
 
 [[P133]]
 
-"पति-तुल्यतया प्रपत्तव्यत्व-स्वीकारे श्रियः" इति। एवं वदतां पक्षे दोषोद्घाटन-प्रवृत्तिः केवल-मात्सर्यकारितेति स्फुरति। अनन्तरञ्च तत्र पुरुषकार-प्रपदने किं तदन्तर्यामिण एवोद्देश्यत्वाभिमानेन श्रियः उद्देश्यत्वम् एव नास्तीति अभिमतम् ? उत श्रीविशिष्टस्यैव तत्रोद्देश्यत्वाभिमानेन तस्याः प्राधान्येन उद्देश्यत्वं नास्तीति ? नाद्यः। तथा सति श्रियः पुरुषकारत्वाभाव-प्रसङ्गेन अपसिद्धान्तापातात्। "लक्ष्म्याः पुरुषकारत्व-नित्ययोगौ सतां समौ" [^133_1] इति स्ववचनविरोधाच् च। दण्डधरस्यैव पुरुषकारत्वम् आयातम् इत्यत्यन्तपरिहास्यत्वापातात्।
+न च तत्र ब्रह्मादि क्षेत्रज्ञ जनकत्वमुक्तं श्रियः । न तु कृत्स्न- जगत्कारणत्वमिति वाच्यम्। निग्रहासं भवेन श्रियो ब्रह्मादि क्षेत्रज्ञ- जनकत्वस्यैव वक्तव्यत्वात् । कृत्स्नजगद्व्यापारस्य निग्रहघटितस्य वक्तुमशक्यत्वात् । सामर्थ्य विवक्षायामपि तस्य कारण पदार्थत्वा- भावात् । किञ्च मातुः जगत्कारणत्वस्य तेषामनिष्टत्वादित्यनेन मातुर्निखिलजगत्कारणत्वं स्वस्येष्टमित्युक्तं भवति । श्रीमन्न्याय सिध्दाञ्जने sपि ईश्वरलक्षणभूत जगत्कारणत्व मोक्षप्रदत्वादिकं दम्पत्योस्सा धारणमिति कण्ठरवेण प्रतिपादितम् । तत्र हि जनकप शेषित्व शरण्यत्व प्राप्यत्वादिभिः साम्यमुक्तम् । तत्र जगजनन- सामर्थ्य मात्र जगळ्यापारस्य तु प्रागुक्तरीत्या दम्पत्योस्समत्वाभावेन साम्यपरे तस्मिन वाक्ये निवक्षितुमनर्हत्वादिति भवद्भिरेव न्याय - सिध्द्धाञ्जन पर्यालोचनावसरे मातुर्निखिल जगळ्यापाशन्वयलक्षण- कारणत्वं न संभवति, किन्तु सामर्थ्यमान्त्रमिति वर्णितत्वात् । अतो जगत्कारणत्वस्यानिष्टत्वेन दूषणापादनं स्वाभिमत विरुध्दम्।
 
-[^133_1]: PM, Kārikā 102cd.
-
-"तदुभय-साधारणम्"[^133_2] इति। "दण्डधरत्वं च पुरुषकारत्वादि च भगवत एव"[^133_3] इत्युक्तेः। अतः एव न द्वितीयः। पुरुषकार-प्रपत्तौ अप्राधान्येन श्रियः उद्देश्यत्वाङ्गीकारे मोक्षार्थ-भरन्यासे ऽपि तथैवोपपत्त्या तत्र भवदभिमतस्य श्रियः उद्देश्यत्वाभावस्यासिद्धिप्रसङ्गाच् च। अतो ऽस्य गद्य-भाष्यस्य पुरुषकार-प्रपत्तौ तदन्तर्यामिण उद्देश्यत्वे तद्विशिष्टस्योद्देश्यत्वे वा न तात्पर्यम्। तर्हि पुरुषकार-प्रपत्तौ भगवद्व्यवच्छेदेन श्रीमदुद्देश्यत्वस्य आचार्याभिमतत्वे तत्राशङ्कितस्य ऐकान्त्य-विरोधस्य "मैवम्" इत्यादिना गद्य-भाष्य-ग्रन्थेन कः परिहार उक्तो भवतीति चेद् इत्येवमन्तं वाक्यजातम् अत्यन्त-परिहास्यम् । पुरुषकार-प्रपत्तौ श्रीपत्येकप्रपन्नत्वोपरोधं मुमुक्षोर् आशङ्क्य, तस्याः प्रमाणसिद्धत्वेन, भवदभिमततया गुरुभजनादिवत् न प्रत्येकप्रपन्नत्वोपरोधिनी सती समाधान-पर्यालोचनया श्रीपत्येकप्रपन्नत्वम् आचार्याभिमतं तद् उपरुध्यते
-
-[^133_2]: CSB, p. 11.
-
-[^133_3]: SGB, p. 132.
+इयान् परं विशेषः - निखिल जगव्यापारान्वयः श्रियो भवत्पक्षे सामर्थ्यमात्रेण; अस्मदाचार्यपक्षे तु सामरस्येन पतिप्रेरक- तथानुग्रहात्मक जग व्यापारेषु साक्षादेव हेतुतेति । तत्र सामरस्येन कृत्स्नजगद्व्यापारान्नय आचार्यैः सिध्दाञ्जनादि दिव्यप्रबन्धेषु बहुधा कण्ठोक्तः । सामर्थ्येन तु न कुत्रापि इति आचार्य दिव्य- चरणारविन्द सेवारसैकतुष्टैः स एव पक्षः स्वीकृतः । यद्यपि जगळ्यापार फलोपधान लक्षणकारणत्वस्य निग्रहासंभवेन श्रियः साक्षादसंभवे सामर्थ्यन तदन्वयस्वीकारः किं न्याथ्योऽर्थः ।
 
 [[P134]]
 
-"पतिवद् विशेष्यतया प्रपत्तव्योपायत्वादिकं श्रियो न सम्भवति विशेषणत्वस्यैवाचार्यैर् उपपादनात्। अतः विशेषणत्वम् एव प्रतिपादितं श्रियो ग्रन्थे ऽस्मत्-स्वामिभिर् बहुधा प्रपत्तव्योद्देश्यतया श्रियः बहुषु स्थलेषु प्रतिपादितत्वे ऽप्य् अनुद्देश्यत्वाभिधानारोपः भवतां तदीय-पूर्वोत्तर-ग्रन्थानवमर्शकृत-निजाभिमानकृतः। अत्र गद्य-भाष्ये श्रियः पुरुषकारत्वेन प्रपत्तव्यत्वे श्रीपत्येकप्रपत्तव्यत्व-विरोधम् आशङ्क्य श्रीप्रपत्तेः भक्तौ कर्मयोगादिवत् प्रपत्त्युपायतया भगवद्वन्दने अनन्त-गरुडाद्याराधनस्य प्रमाणसिद्धतया भगवदभिमतत्वेन च विरोधो नास्तीति परिहृतम्। एतादृश-गद्य-भाष्य-पर्यालोचनया श्रीपत्येकप्रपन्नत्वं मुमुक्षोः प्रतिपन्नम् इत्युक्तम्।
-
-न हि पुरुषकारत्वं न सम्भवतीति वा पुरुषकार-प्रपत्ताव् अन्तर्यामितया भगवतः उद्देश्यत्वम् इति वा, पुरुषकार-प्रपत्तौ विशेष्यतया भगवतः उद्देश्यत्वं श्रियः विशेषणतया उद्देश्यत्वम् इति वा उक्तम्। इदं परम् उक्तम् - "श्रियः सम्प्राधान्येन भगवतः उद्देश्यत्वं न सम्भवति। किन्तु भगवत्-प्रपत्तौ विशेषणतयैव उद्देश्यत्वं श्रियः" इति। अतः भवताम् अस्मदाचार्य-ग्रन्थे उद्भावित-दोषजातम् "मैवम्" इत्यादिना गद्य-भाष्य-तात्पर्यवर्णनार्थं प्रवृत्तिश् च निष्फलैव स्यात्।
-
-प्रत्युतेदं गद्य-भाष्यं भवताम् एव विरुद्धं शङ्का-ग्रन्थे भगवद्व्यवच्छेदेन, तदन्यप्रपदनैकैकान्त्य-विरोधोद्घाटनेन नाचे भगवत्सहिततया श्रीप्रपदने विरोधो नास्तीत्य् आविष्करणात्। परिहार-ग्रन्थे च "नित्यो वन्द्यो न चानित्यः कर्मवश्यो मुमुक्षुभिः" [^134_1] इति वचनोपन्यासपूर्वकं नित्यपरिवार-न्यायेन श्रियः उद्देश्यत्व-समर्थनात्। विशेषणतया उद्देश्यत्व-समर्थन-मात्रे तद्-ग्रन्थ-तात्पर्य-कल्पने ऽपि मोक्षार्थ-भरन्यासे ऽपि तथैवोद्देश्यत्व-सम्भवेन भवदभिमतासिद्धिर् इति पूर्वम् एव दूषितत्वाच् च" इत्येतद् अपि नावकल्पते। भगवत्सहितस्य इत्यत्र सम्प्राधान्यं किं विवक्षितम् ? किं वा विशेषणत्वं विवक्षितं श्रियः ? नाद्यः कल्पः। सम्प्राधान्यस्य पक्षस्य बहुधा निराकृतत्वात्। न द्वितीयः। भवत्पक्षे अपसिद्धान्त-प्रसङ्गात्। सम्प्राधान्यस्यैव भवदभिमतत्वात्।
-
-[^134_1]: Pauṣkara Saṁhitā.
+उन पतिप्रेरक तथा सामरस्येनान्वयो व्याय्यइति निरूपणे सामर्थ्य तोड-वय. स्वीकारे फलोपधानकारणत्वस्य सर्वथा अप्राप्तेः पतिप्रेरकतया अन्वय स्वीकारे परम्परया फलोपधान लक्षणकारणत्व लाभेन, पारम्पर्येण निखिल जगद्व्यापार एवं कर्तुमुचित:, न तु सामर्थ्यमात्रेण । किञ्च विशेष्यत्वे ब्रह्मता लक्षण कारणत्वस्य विशेषणत्वेन श्रियो विशेष्य- भूत भगवत्कर्तृकजगद्यापारलक्षण क्रियायामन्वयस्यावश्यकत्वेन निग्रहरहितायास्तस्याः साक्षान्निग्रहघटित कृत्स्नजगद्यापाशन्य- थाला भे, पारम्पर्येण विशेष्यक्रियान्वयस्यैव युक्तत्वात् । सामर्थ्य- नान्वय स्वीकारे तु स्वरूपयोग्यतास्ति इत्यायास्यति । नहि तावन्मात्रेण विशेषणत्वमहिम लब्ध विशेष्यक्रियान्वयो लभ्यते। जगद्व्यापार फलोपहितस्य भगवतः स्वरूपयोग्यताप्यस्ति । श्रियोऽपि तद्वत्स्वरूप योग्यतास्ति इति लभ्यते। अतः सर्वथा जगद्धेतुत्वं श्रियः सामर्थ्यस्वीकारमात्रेण न सिध्यति । पतिप्रेरकतयान्वय स्वीकारे तु परम्परया फलोपहितत्व सामर्थ्ययोगेन स्वरूप सिध्यति इत्येत त्सर्वमस्मदाचार्यैः प्रागपि निरूपितम्। सिध्दाञ्जनार्थ निरूपणावसरे अनुग्रहात्मक जगत् सृष्ट्यादि व्यापारेषु श्रियस्साक्षादेवान्वयः संभवतीत्यभिप्रेत्य सिध्द्धाञ्जनस्थ जनकत्व शब्दस्य पितृत्वपश्तया योजना कृता । कृत्स्नजगद्व्यापारघटितजनकत्व विवक्षायां साम्यानुपपत्तिरि- त्यतः पारिशेष्यादित प्रवर्तकत्वं विवक्षितं स्यादित्येतदपि अत्यन्तानुपपन्नम् । उक्तरीत्या उत्पादकत्व विवक्षायाः
 
 [[P135]]
 
-विशेषणतया उद्देश्यत्वस्य च आचार्यैर् बहुधा वर्णितत्वेन अस्मद्-आचार्यैः विशेषणत्वस्यैव साधनाच् च नास्मत्-पक्षे दोषावकाशः। किञ्च गद्य-चतुःश्लोकी-श्रीरहस्यत्रयसाराद्याचार्य-ग्रन्थ-विरोधो भवत्पक्षे निष्प्रत्यूहः सर्वत्र देशिकैः श्रियः विशेषणत्वस्यैव स्थापनात् भवत्पक्षे तदनङ्गीकारात्, सम्प्राधान्यस्यैव स्वीकारात्। 'नित्यपरिवार-न्यायेन' इति भवदुक्तिः भवत्पक्ष-विरुद्धा च, सम्प्राधान्यस्यैव भवदुक्तत्वात्। न हि नित्यपरिवारस्य भगवता सम्प्राधान्येन उद्देश्यत्वं भवद्-दर्शने, येन तन्-न्यायो ऽत्र स्यात्। विशेषणतया उद्देश्यत्व-समर्थन-मात्रे इति ग्रन्थो ऽप्य् अत्यन्तासङ्गतः एव।
+कर्तुं शक्यत्वात् । अत एव तदनुपपन्नम् - " तथाहीँ त्युपक्रम्य "अत्रायं गौणार्थस्वीकार : किं मुख्यार्थस्य साधक प्रमाणाभावात् ? उन बाधक सर वात? इति विकल्पमुश्खेन प्रवृत्तदूषणस्याप्यनवकाशः ! मुख्यार्थपरत्वोपपत्तेः जनकत्वपदस्य वर्जितत्वात् । तिर्क विरोध- मात्रेण शब्दस्वारस्य भङ्गा योगाच्च । अत: मुख्यार्थस्य दुर्निवा - रत्वेने गौणार्थस्थानवकाशः" इत्येतदप्यतिमन्दम् । जनकत्व - शब्दस्य कृत्स्नजगद्व्यापारघटित हेतुत्व परत्वे मातुः निग्रह प्रस, नानुग्रहैकस्वभावत्वलक्षणार्थ विशेषः स्थान इति पर्यालोच्य पतिपत्नी साधारण जनकत्वं कृत्स्नजगद्यापा- रावयित्वरूपम्, अपितु पितृत्वस्वरूपं जनका वर्याचतथा पितृत्वशब्दस्य प्रयोगदर्शना चेति जनकत्व शब्दस्य स्वारस्य भङ्गो दृश्यते । तातस्तु जनका पिता" इति नैघण्ट‌काः । न हि तवे विरोध मात्रेणा यमर्थः स्वीकृत:। अपि तु श्रियः अनुग्रहेक स्वभावत्व निग्रहशांहत्यप्रति पादक प्रमाण गण संप्रदायानुशाशत् । प्रमा जानु गुला
 
-न हि पुरुषकार-प्रपत्तौ श्रियः विशेषणतया उद्देश्यत्व-वचनं विवेचकानां भवति। "प्रायश्चित्त-प्रसङ्गे तु" इत्यादि-प्रमाणगणैः श्रियः प्रातिस्विकतया पुरुषकार-प्रपत्त्युद्देश्यत्वस्य स्वरसतः प्रतीयमानत्वात्। तथात्वस्य सर्वसम्प्रतिपन्नत्वाच् च, भरन्यासे विशेषणतया उद्देश्यत्वस्य बहुधा वर्णितत्वेन अस्मत्-स्वामिभिः विशेषणतया उद्देश्यत्वं न वर्णितम्। "अनुद्देश्यत्वम् एव वर्णितम्" इति वचनं भवताम् मति-मात्सर्यकारितम् इति, पूर्वम् एवोक्तम् अस्मत्-स्वामिभिः इत्थम् अतिप्रसक्त-विवादेन। श्रियः उपायोपेय-दशा-प्रभृतिषु सर्वासु विशेषणत्वं शास्त्र-सिद्धम्। तच् च आचार्यैः सर्वेषु प्रबन्धेषु बहुधा प्रतिपादितम्।
+तर्कस्यावश्योपादेयत्वात् । प्रमाणविरुद्ध तर्कस्यैव त्याज्यत्व- कथनात
 
-तत्कार्यञ्च भगवता सह उपायोपेय-भावाण्वयित्वरूपं लक्षणम् इति प्रतिपादितम्। एवम् एवास्मद्-आचार्य-ग्रन्थे बहुषु स्थलेषु श्रियः विशेषणत्वं भगवतः सर्वास्व् अवस्थासु प्रतिपादितम्। तदुपयोग-प्रकारश् च विशदीकृतः। उपलक्षणत्वञ्च श्रियः आचार्याणाम् अनभिमतम् इति न स्वीकृतम्। पतिवद् विशेष्यत्वं लक्ष्म्याः विद्यासु न सम्भवति, प्रमाण-विरोधाद् इत्युपादितम्। विशेषणतया स्वरूप-फल-भरसमर्पण-प्रतिसम्बन्धित्वञ्चाचार्याभिमतम् इति स्फुटतरं प्रतिपादितम्। अतः भगवता सम्प्राधान्यं श्रियो न सम्भवति। किन्तु विशेषणतया प्राधान्यम् एवेति हृदीकृतम्।
+ཟ་
 
-[^134_2]: STS, p. 57.
+तर्काप्रतिष्ठानादपि " इत्यादिभिः । उक्तं च मलून आर्ष धर्मोपदेशं च वेदशास्त्राविरोधिना। यस्तर्केणानुसन्धन्ते स धर्म वेद नेतरः ॥ इति । पारिप्लवार्थाः इति चेन्न विशेषितत्वादित्यनिकरणे, 'आख्या नागि शंसन्ति " इति सामान्यतो विधानन स्वारस्येनाख्यान मात्र शंशनस्य प्रांतावपि "मनुः राजेत्यादिना विशेषितत्वेन मन्नाझ या विषयत्वं स्थापितमा "मा हिंस्यातः सर्वतानीति 'li.
 
-[^133_4]: STS, p. 56.
+> 1. Brahma Sutra 102 7. ॥.
 
-[^132_2]: Ibid.
-</details>
+Sri Bhasya 3.4.23. वैवस्वतं
 
-</details>
+> 2.Mame smyti.12.10b.
 
-<details><summary>सर्वा अवतारिकाः</summary>
-
-<details><summary>मणिदीपिका - अवतारिका</summary>
-
-इदानीं कैश्चिद् आचार्यैः अन्तर्याम्यधिकरणादिषु स्वव्यतिरिक्त-समस्त-वस्तु-शरीरतया सर्वात्मत्वस्य भगवतः प्रतिपन्नत्वेन, लक्ष्म्यात्मकत्वम् अपि भगवतः सिद्धम् इति, प्रतर्दनादि-विद्यासु आत्मतया परमात्मोपास्यत्ववद् आत्महविर्यज्ञादिष्व् अपि लक्ष्म्यात्मकतया परमात्मनो यष्टव्यत्वं, विशेषणत्वञ्च श्रियः जन्माद्यधिकरण-सिद्धम्, व्यावर्तकत्वे सति ज्ञाप्यान्तर्भावरूपम् इति स्वीकृत्य लक्ष्म्यात्मकतया भगवतः उद्देश्यत्व-प्रकारः सदृष्टान्तं वर्णितम् इत्याह -
-</details>
-
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः - ९३ बुधो ऽत्र</summary>
-
-बुधो ऽत्र वदन्त्य् अन्ये वेदान्त-नय-वेदिनः ।  
-आग्नावैष्णव-सम्बन्धो विष्णोर् अग्न्यात्मना सह ॥  
-
-एवम् आत्महविर्यज्ञे पत्युः पत्न्यात्मनश् च सः ॥ ९३ ॥
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-बुधो ऽत्र वदन्त्य् अन्ये वेदान्त-नय-वेदिनः ।  
-आग्नावैष्णव-सम्बन्धो विष्णोर् अग्न्यात्मना सह ॥  
-
-एवम् आत्महविर्यज्ञे पत्युः पत्न्यात्मनश् च सः ॥ ९३ ॥
-</details>
-
-<details><summary>मणिदीपिका</summary>
+* Amarahoch. II.287
 
 [[P136]]
 
-इति ॥
+निषेध वाक्यन सामान्यतः प्रवृत्तेन स्वरसतो हिंसामात्र प्रतिषेधे प्रतिपन्ने अपि 'अग्नीषोमीयं पशुमाल भेत' इति वाक्य विशेष-
 
-"आग्नावैष्णवम् एकादश-कपालं निर्वपेत्"[^136_1] इति श्रुति-विहिताग्नावैष्णवयागे सर्व-कर्म-समाराध्यस्य विष्णोः, सर्वात्मकतयावस्थितस्य साक्षाद् विष्णोः देवतातया सम्बन्धे प्रतीते ऽपि, अग्निशब्दस्य अग्निशरीरक-परमात्मपर्यन्तत्वस्य आवश्यकत्वेन, श्रीशरीरक-विष्णोर् एव देवतात्वं वक्तव्यम्।
+विरोध प्रसङ्ग लक्षण तर्कवहान शब्दस्वारस्य भङ्ग पूर्वकं विहित- व्यतिरिक्त हिंसानिषेध विषयत्वं स्थापितम् । एवं बहुषु स्थलेषु तर्कानुसारेण शब्दस्वारस्य भङ्गनाऽपि अर्थवर्णनस्य कृतत्वेन, तर्कानुसारेण शब्दस्वारस्य भङ्गो ऽनुचित' इति वचनं न्यायान- भिन्नता विजृम्भितम् । प्रमाणानुग्रहात्मक तर्कावश्यकता च भगवता भाष्यकृता च वर्णिता। तर्कों हि नाम अर्थस्वभाव विषयण वा सामग्रीविषयेण वा निरूपणेन अर्थविशेषे प्रमाण व्यवस्थाप- यत्तदिति कर्तव्यतारूपे उन्हापरपर्याय ज्ञानम्। तदपेक्षा च सर्वेषां प्रमाणानां समाना, शास्त्रस्य तु विशेषेण आकाङ्‌क्षा - सन्निधि योग्यता ब्बानाधीन प्रमाण भावस्य सर्वत्रैव तर्कानुग्रहापेक्षा । उक्तं च मनुना यस्तर्केणानुसन्धन्ते सधर्म वेद‌नेतरः' इति। तदेव हि तर्कानुगृहीत शास्त्रार्थ प्रतिष्ठापनात् इति। अत्र श्रुत‌प्रकाशिकाचार्य:- "तर्केण प्रमाणस्य किञ्चित्कार दर्शयति । तर्कों हि नामेति यन्नभसो नीरूपत्वाद‌चाक्षुषत्वं उच्यते, तदर्थस्वभावविषयनिरूपणेन, अर्थ विशेष प्रमाणव्यवस्थापनम् ॥ श्रुत्या 'मन्तव्य'' इत्युच्यत
 
-द्वन्द्वेनेतरेतरयोगश् च तच्छरीरत्व-निबन्धन-भेदम् उपजीव्य प्रवृत्तः इति अभिप्रेत्योक्तम् "आग्नावैष्णव-सम्बन्धो विष्णोर् अग्न्यात्मना सः" इति। "ये ऽप्यन्यदेवताः" [^136_2] इत्यादिकम् अत्र विवक्षितम्। उक्त-न्यायं भगवद्विशेषणतया प्रतिपन्नायां लक्ष्म्यां अपि अतिदिशति - "एवम् आत्महविर्यज्ञे" इति आत्मसमर्पणात्मकयागे विशिष्टस्य आत्महविर्-उद्देश्यत्वे विशेषण-भूतायाः श्रियो ऽप्य् आत्महविर्-उद्देश्यत्वं वक्तव्यम्। तच् च भगवदात्मकतया इत्यभिप्रेत्योक्तम् "पत्युः पत्न्यात्मनश् च सः" इति। देवतात्वेन सम्बन्धः इति भावः। उभयोर् अप्य् अविशेषेण उद्देश्यत्वे एकत्वश्रुति-विरोध-प्रसङ्गः इति तेषां हृदयम् । श्रुतिश् च -
+वैधहिंसायाः श्रेयस्करत्व प्रमिति जनकवाक्यनिरूपणेन 'न हिंस्यादिति वाक्यस्थ वैधहिंसा व्यतिरिक्त विषयत्वं यदुच्यते- तत् सामग्रीविशेषनिरूपणेन अर्थविशेषे प्रमाणस्य व्यवस्थापनम्
 
-"इष्टापूर्तं बहुधा"[^136_3], "ये मन्त्रेषु कर्माणि कवयो यान्यपश्यन् तानि त्रेतायां बहुधा सन्ततानि तान्य् आचरत नियतं सत्यकामाः" [^136_4] इति। सार्वज्ञ्य-सत्यसङ्कल्पत्वादिशब्दार्थः।
-</details>
+Manee.
 
-</details>
+$11.106
 
-<details><summary>सर्वा अवतारिकाः</summary>
-
-<details><summary>मणिदीपिका - अवतारिका</summary>
-
-ननु मौद्गचरौ श्रियः, श्रीत्वेनोद्देश्यत्ववद् आत्महविर्यज्ञे ऽपि श्रियः श्रीत्वेनैवोद्देश्यत्वम् अस्तु को दोषः ? इत्यत्र आह -
-</details>
-
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः - ९४ विष्ण्व्आत्मनैव</summary>
-
-विष्ण्व्-आत्मनैव ह्य् उद्देश्या श्रीश् च मौद्गचरौ मता ।  
-आदित्ये च चरौ विष्णुः देवतात इति रूपतः ॥ ९४ ॥
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-विष्ण्वात्मनैव ह्य् उद्देश्या श्रीश् च मौद्गचरौ मता ।  
-आदित्ये च चरौ विष्णुः देवतात इति रूपतः ॥ ९४ ॥
-</details>
-
-<details><summary>मणिदीपिका</summary>
-
-इति ।
-
-अग्नेर् अग्निरितिवत् श्रियः श्रीश् च भवेद् इत्याद्य्-अन्तर-श्रुत्यनुसारेण, सर्वात्मकत्व-श्रुत्यनुसारेण च तत्रापि श्रियो ऽप्य् आत्मतया भगवत एव उद्देश्यत्वम् इति तेषाम् अभिमतम् इत्यभिप्रायेणोक्तं "विष्ण्वात्मनैव हि" इति। दृष्टान्ताभिप्रायेणोक्तम् "आदित्ये च चरौ, चरौ च अदिति-दैवत्ये" इति। सर्वात्मतया सर्व-कर्म-समाराध्यत्वानुरोधेन, अदिति-भूम्योः "कल्याणगुणाकरम् अक्षरं पुरुषं स्वतः सत्यं कामयाना" इति हि, तत्र विशेषणत्वे ऽपि श्रियः प्राधान्यं नास्तीति वा तद्विरोधः इति भावः। भगवदात्मकत्वेन उद्देश्यत्वं सम्प्रतिपन्नम् इति भावः ।
-
-[^136_1]: Taittiriya Samhita.
-
-[^136_2]: BG. 9.23.
-
-[^136_3]: Taittiriya Aranyaka 10.1.1.
-
-[^136_4]: Mundaka Up. I-2-1.
-
-[^136_5]: Ramayana, Ayodhyakanda 44.15.
+shibha sya uncle I. 1. ।
 
 [[P137]]
 
-यदि लक्ष्म्यात्मकत्वं प्रामाणिकं भगवतः, आचार्यैः यत्र क्वापि प्रबन्धे तथा वक्तव्यम्। तथा नोच्यते।
-</details>
+प्रत्यक्षस्य ज्वालैक्य विषयत्वं विना ज्वालोत्पत्ति निरूपणेन तत् स्वरूपमात्र विषयत्व निर्णयश्चेत्याहुः । तथा श्रियो ऽनुग्रहैक- स्वभावत्व लक्षणार्थ सामर्थ्य पर्यालोचनया, श्रियो हेतुत्व प्रतिपाद कागमानां विशेषणताग्राहक प्रमाणस्य च निग्रहाघटित सृष्टिविशेष साक्षाद्धेतुत्वं निग्रहघटितकृत्स्न जगद्व्यापारेषु पतिप्रेरकतथा हेतुत्व च श्रियो वर्णयतां पक्षतर्कविरोधमात्रेण 'शब्दस्वारस्यभङ्गा- योगांच्चेत्येतन्न कथञ्चित् प्रभवति। किञ्च 'अत्रार्थ गौणार्थ स्वीकारः किं मुख्यार्थस्य साधक प्रमाणा भावात् ! उत बाधक प्रमाणसद्‌भावात् ? नाथ इति विकल्पमुखेन दूषणाभिधानस्याप्यनवकाशः। भवदुक्त रीत्या हित प्रवर्तकत्वन्न क्षणगौणार्थस्य सर्वथा स्वीकाराभावात् । भवदुक्त- सङ्कल्पमुखदूषणं भवत्य क्षे तु भवत्येव । भवदुक्तरीत्या जगजनकत्व शब्दस्य सिद्धाञ्चनस्वस्थ सामर्थ्यार्थकत्व वर्णनात भवदिभिः सामर्थ्यस्य मुख्यार्थत्वासंभवात् मुख्यार्थ साधकतथा 1"ईश्वरी सर्वभूतानामिति श्रुत्युदाहरणमपि भवदिभिः न कर्तुं शक ईश्वरत्वञ्च सर्वव्यापार सामर्थ्यमात्र, न तु फलोपधानं; तथा सत्यसंभवापत्तेः इति प्रागेव भवद्भिः वर्णितत्वेन सर्वव्यापार- सामर्थ्यार्थिकतया भवद‌भिमतत्वेन 'ईश्वरी सर्वभूतानाम्' इि श्रुतेः, निखिल जगजनकत्व शब्दस्य निखिल जग व्यापारघटित हेतुत्वे प्रमाणतमा वर्णयितुमशक्यत्वात् ।
 
-</details>
+न द्वितीयः, असिद्धेः । निग्रह कर्तृत्वादि प्रसङ्गन्य जगजनकत्वादेः ब्रह्मलक्षणत्व प्रयुक्त चोद्यानाञ्च परिहृतत्वादि तद‌पि न रमणीयम् । न हि मुख्यार्थाविरोधेन परिहारो भवदि
 
-<details><summary>सर्वा अवतारिकाः</summary>
-
-<details><summary>मणिदीपिका - अवतारिका</summary>
-
-अतो न प्रामाणिकं तद् इत्यत आचार्योक्तिं संवादयति -
-</details>
-
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः - ९५ लक्ष्मीयन्त्रे</summary>
-
-लक्ष्मीयन्त्रे च लक्ष्म्याश् च प्राधान्यं पत्य्-अपेक्षया ।  
-धत्ते लक्ष्मीं तनौ विष्णुः इत्य् आचार्याः प्रचक्षते ॥ ९५ ॥
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-लक्ष्मीयन्त्रे च लक्ष्म्याश् च प्राधान्यं पत्यपेक्षया ।  
-धत्ते लक्ष्मीं तनौ विष्णुः इत्याचार्याः प्रचक्षते ॥ ९५ ॥
-</details>
-
-<details><summary>मणिदीपिका</summary>
-
-इति ।
-</details>
-
-</details>
-
-<details><summary>सर्वा अवतारिकाः</summary>
-
-<details><summary>मणिदीपिका - अवतारिका</summary>
-
-तत्र दृष्टान्ताभिप्रायेण उक्तम् अर्थं दर्शयति -
-</details>
-
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः - ९६ यन्त्रे</summary>
-
-यन्त्रे सौदर्शने तस्य प्राधान्यं विष्ण्वपेक्षया ।  
-तदन्तर्-यामिण इति न्यायसिद्धाञ्जने स्थितम् ॥ ९६ ॥
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-यन्त्रे सौदर्शने तस्य प्राधान्यं विष्ण्वपेक्षया ।  
-तदन्तर्-यामिण इति न्यायसिद्धाञ्जने स्थितम् ॥ ९६ ॥
-</details>
-
-<details><summary>मणिदीपिका</summary>
-
-इति ॥
-
-अत्रेदमभिमतम् - "यस् तु यन्त्र-विशेषादिषु लक्ष्मी-सुदर्शनादीन् प्रति वासुदेवादेः अङ्गत्वं क्वचित् क्वचित् प्रतिपाद्यते, तन् न यथावस्थित-ब्रह्मात्मकत्वानुसन्धाने स्वात्मानम् एव प्रति स्वस्यैच्छम्"[^137_1] इति न कश्चित् विरोधः इति। अत्र अन्य" इत्यस्वरसोद्भावनम्। तद्-बीजन्तु "उभयाधिष्ठानञ्चैकं शेषित्वम् ।"
-
-"अस्या मम च शेषं हि विभूतिर् उभयात्मिका ।"
-
-"नानयोर् विद्यते परम्" -
-
-इत्यादि-प्रमाण-सम्प्रदायानुसारेण श्रियो विशेषणत्व-प्रतिपादक-श्रुति-स्मृति-सम्प्रदायानुसारेण च।
-
-न च श्रियः आत्महविर्-उद्देश्यत्वस्य साक्षात् सम्भवे किं भगवदात्मकतयोद्देश्यत्वं वर्णनीयम्, नियामकाभावात् । प्रत्युत तथा वर्णने उक्त-श्रुति-स्मृति-सम्प्रदाय-विरोधाच् च तथा वक्तुं न शक्यत इति। यद्यपि लक्ष्म्याः भगवदात्मकत्वम् उक्त-रीत्या प्रामाणिकं, तथापि "लक्ष्म्या सह हृषीकेशः"[^137_2] इत्यादि-प्रमाणगणानुसारेण स्वतः एव उद्देश्यत्वादि-सम्भवस्य प्रामाणिकत्वेन उद्देश्यतायां तदात्मकत्व-पर्यन्त-धावनम् अप्रामाणिकम् इति न तत्-पक्षः स्वीकार्यः इति अस्मत्-स्वामिनां श्रियः स्वरूपेणात्महविर्-उद्देश्यत्वादिकम् अभिमतम् इति प्राग् एव प्रतिपादितम् अस्माभिः।
-
-श्रियः पतिर् एव जगद्धेतुः प्रपत्तव्यश् च मुक्तये ।
-</details>
-
-</details>
-
-<details><summary>सर्वा अवतारिकाः</summary>
-
-<details><summary>मणिदीपिका - अवतारिका</summary>
-
-रक्षकश् च श्रिया सार्धं प्राप्यश् चेति विपश्चितः ॥ इति प्रतिज्ञातो ऽर्थः उपपादन-प्रकार-बाहुल्येन अतीव व्यवहितः इति मत्वा, निगमयति -
-</details>
-
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः - ९७ श्रीशस् तस्माद्</summary>
-
-श्रीशस् तस्माद् सर्व-हेतुः सेव्यस् सर्वमुमुक्षुभिः ।  
-रक्षकश् च श्रिया सार्धं प्राप्यश् चेति सतां मतम् ॥ ९७ ॥
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-श्रीशस् तस्माद् सर्वहेतुः सेव्यस् सर्वमुमुक्षुभिः ।  
-रक्षकश् च श्रिया सार्धं प्राप्यश् चेति सतां मतम् ॥ ९७ ॥
-</details>
-
-<details><summary>मणिदीपिका</summary>
-
-इति ।
+> 1. srisanta
 
 [[P138]]
 
-श्रीशस् तस्माद् इत्यत्र अवधारणम् अभिप्रेतम् । 'श्रीश एव' इत्युपक्रमाविरोधात्। अनेन भगवदत्यन्ततुल्य-वस्त्वन्तरं व्यवच्छिद्यते।
-
-यद्यपि श्रियः जगद्धेतुत्व-मुमुक्षूपास्यत्व-रक्षकत्वादिकं प्रमाण-सिद्धम् । तथापि भगवतो विशेषणतया प्रतिपन्नायाः श्रियः अनुग्रहैक-स्वभावतया निग्रहासम्भवेन पतिवत् कृत्स्न-जगत्कारणत्वादिकं न सम्भवतीति भावः । अत एवोक्तम् "श्रीशस् तस्मात् सर्वहेतुः" इति। सर्व-शब्देन नारक-वृक्षादि-सृष्टिर् अपि गृह्यते। न हीदं श्रियः सम्भवतीति भावः। "तस्मात्" - सर्वात्मतया सर्व-नियन्तृत्व-लक्षण-निरङ्कुश-स्वातन्त्र्य-तदभिव्याप्त-दण्डधरत्व-योगाद् इत्यर्थः । "सर्वमुमुक्षुभिर्" इति निग्रह-तत्कार्यभूताविद्या-कर्म-वासना-रुचि-प्रकृतिसम्बन्धादि-लक्षण-सर्वानिष्ट-निवृत्त्यर्थिभिः निरतिशयानन्दानुभव-कामैश् चेत्यर्थः । श्रियस् तु निरतिशयानन्दानुभव-मात्रार्थि-सेव्यत्वेन पतिवत् सर्व-सेव्यत्वं न सम्भवति इति भावः । अत्र "सेव्यत्वम्" इत्यनेन उपास्यत्वं, प्रपत्तव्यस्य गृह्यते। "रक्षकश् च" इत्यत्र सर्वानिष्ट-विमोचन-पूर्वकानिरतिशयानन्ददातृत्वं विवक्षितम् । इदम् अपि ब्रह्म-लक्षणं पतिमात्रगोचरम्। श्रियस् तु निरतिशयानन्ददातृत्व-लक्षणं रक्षकत्वम् अर्थ-स्वभावानुगुणम् अस्तीति भावः। "श्रिया सार्धं प्राप्यश् च" इत्यत्र स्वतः कैङ्कर्योद्देश्यत्व-लक्षणं प्राप्यत्वं, उभयनिष्ठं भवितुम् अर्हति, अर्थ-विरोध-लक्षण-बाधकाभावाद् इति भावः। अत्र प्रतिपन्नं सर्वहेतुत्वादीति धर्म-त्रयं ब्रह्म-लक्षणत्वे सिद्धं, श्रुत्यादि-सिद्धम् अत्र विवक्षितम्, निग्रह-घटित-जगद्धेतुत्वादीति धर्म-त्रयं श्रियो ऽप्यसम्भबम् इत्युपपादितम् अधस्तात्। उक्तञ्चाकरे -
-
-"श्रुति-सूत्रादि-संसिद्धैर् विनैव ब्रह्मलक्षणैः ।
-श्रियः साम्यादि-निर्वाहो न्यायसिद्धाञ्जने कृतः ॥"[^138_1]
-
-[^138_1]: PM, Kārikā 48.
-
-अस्मिन् ग्रन्थे -
-
-"यत्सङ्कल्पाद् जगत्सृष्टिः"[^138_2],
-"गुणविग्रहवल्लक्ष्मीः प्रपत्तव्यविशेषणम्"[^138_3],
-"वस्तुयोग्योपायो हि ज्ञेयः सहृदयैरिह"[^138_4],
-"एवं सर्वासु विद्यासु श्रीरुपास्यविशेषणम्"[^138_5],
-"गुणादेरिव वैशिष्ट्यमात्रं सर्वत्र साधितम्"[^138_6],
-"द्वयोरप्युपयगो ऽस्ति सामरस्यं श्रियो ऽधिकम्"[^138_7],
-"विशेषणतया न्यास-दशायाम् अपि तिष्ठति"[^138_8],
-"विशेषणेन सम्बन्धे चैतन्ये चास्य देशिकैः"[^138_9],
-"श्रीवैशिष्ट्ये महत्त्वाग्नि-वृत्रैर् उपमिते सति"[^138_10],
-"श्रीप्राधान्ये ऽग्नि-दृष्टान्त इति निश्चिनुयात् कथम्"[^138_11],
-"विशेषणं शरण्यस्य भरन्यासे तथापि सा"[^138_12]
-
-[^138_2]: Ibid., Kārikā 10.
-
-[^138_3]: Ibid., Kārikā 81.
-
-[^138_4]: Ibid., Kārikā 82.
-
-[^138_5]: Ibid., Kārikā 85.
-
-[^138_6]: Ibid., Kārikā 87.
-
-[^138_7]: Ibid., Kārikā 89.
-
-[^138_8]: Ibid., Kārikā 84.
-
-[^138_9]: Ibid., Kārikā 104.
-
-[^138_10]: Ibid., Kārikā 108.
-
-[^138_11]: Ibid., Kārikā 108.
-
-[^138_12]: Ibid., Kārikā 110.
-
-इत्यादिभिः श्रियो भगवतः सर्वास्व् अवस्थासु विशेषणत्वं ततश् च अप्राधान्येनोपायताद्यन्वयश् च बहुधा प्रतिपादितः । अनन्तरञ्च केषाञ्चिच् चेतनादिवद् विशेषणत्वम् अङ्गीकृत्य, श्रियः आत्महविरुद्देश्यत्वादिकं भगवदात्मकतया इति हेतोः सहस्रधा वर्णितं पक्षं प्रमाणविरुद्धता-ख्यापनाय प्रदर्श्य, स्वाभिमते श्रियो विशेषणतया, अप्राधान्येनोपायत्वाद् वा आचार्याणां श्रीसूक्तिजातं प्रमाणतयोदाहरति ।
+वर्णितः, येनैवमभिधानं स्यात् । किन्तु मुख्यार्थ परित्यागपूर्वकं गौणार्थस्वीकारेण परिहारो वर्णितः । कथमिति चेत्- श्रियः श्रुति- सूत्र प्रतिपन्ननिखिल जगद्व्यापारघटितं हेतुत्वं न संभवति । किन्तु निखिल जगद्व्यापारसामर्थ्यमात्रम् । तथा सति निग्रहप्रसङ्ग: लक्षणातिव्याप्तिश्च स्थादिति । अत: मुख्यार्थ परित्यागेन गौणार्थ- स्वीकाशे भवन्मत एव । अस्मदाचार्ययक्षेतु जनकत्वपदस्य पितृत्वार्थकस्य वर्णनेन मुख्यार्थी परित्यागेन गौणार्थ स्वीकार निबन्धन शङ्का नावकाश लभते। जनकत्व शब्दस्य पितृत्वार्थकत्व वर्णनेन हिन्प्रवर्त कत्वविवक्षाभावेन निष्कारणमेकस्य गौणार्थत्व स्वीकरणार्थं पदान्तरे ऽपि निर्णिमिन्त लक्षणा स्वीकरणस्यात्यन्तापहास्यतेत्येत दूषणमपि अत्यन्तापहासास्पदमेव भवेत् । न हि जनकत्व शब्दर लाक्षणिकार्थः स्वीकृतः । किन्तु उत्पादकत्वपर्याय पितृत्वार्थकत्वमिति न चात्रान्योन्याश्रयशङ्का । जनकत्व शब्दस्य कृत्स्न जगह- व्यापारान्वयित्वार्थकत्वे श्रियस्तेनाकारेण साम्यासंभवेन साम्य परे ऽस्मिन् वाक्ये पितृत्वार्थकत्वम् । एवं जनकत्व शब्दस्य वक्तव्यमिति निश्चिते सति, तदनुरोधेन जगच्छब्दस्य क्षेत्रज्ञ मात्रार्थकत्ववर्णने कृते ९ न्योन्याश्रयशङ्का । न च जगच्छब्दर राज्यवाद्यन्वयार्थ क्षेत्रज्ञमात्र परत्वावश्यं भावः । जनकत्वान येनैव चरितार्थतया तस्य तदन्वयानपेक्षणादित्येतदपि मन्दतरम द्वन्द्वात्पूर्वं श्रुतस्थ जगत्पदार्थस्य समस्यमान- सर्वपदार्थान्वयावश्यंभावात् । एक पदार्थमात्रान्वय स्वीकारे
 
 [[P139]]
 
-[^137_3]: MS. MT. bob reads: 'अत एव लक्ष्म्यात्मनो विष्णोः'.
+नियामका भावात् । पितृत्वपर्याय जनकत्वा न्वयानुरोधेन जगच्छन्दः क्षेत्रज्ञ परत्ववत्, शरज्यत्वान्वयानुरोधेनापि जगच्छब्दस्य क्षेत्रा- परत्ववत्, राज्यत्वान्वयानुरोधेनापि जगच्छब्दस्य क्षेत्रज्ञपरत्व- कल्पनावश्यकत्वाच्च । शरण्यत्वादीनां प्रतिसंबन्धिकथले यथा- कथञ्चित भावे ऽपि प्रयुक्तस्थले तदनुरोधेनार्थ वर्णनस्थावर्जनी- यत्वात् । प्रकृते तु इन्द्वात् पूर्वं श्रुतस्य जगत्पदस्य जनकत्व- शरण्यत्व प्राप्यत्व प्रतिसंबन्धि बोधकत्वमवर्जनीयमिति । क्षेत्रज्ञमात्रपरत्वमव्याकृतम् ।
 
-[^137_2]: Sri Sattvata Samhita.
+'कारणत्वमबाध्यत्वमुपायत्वमुपेयता, 'स्वाम्धु- पाथः उपयचेत्यादिवत् अत्रापि शरण्यत्वादीनां निरुपपद्‌ प्रयोग एवं शोभनः इत्येतदपि न भव्यम्। आचार्यै: निरुपपदतया प्रयोगो यदि कृतः स्यात्, तदा शोभन इति यद्यपि शक्यते वक्तु न हि तथा प्रयुक्त:, सोपपदतयैव प्रयोगात् न च जनकत्वपदं सोपपदतया प्रयुक्ते, न शरण्यत्वादि पद्‌मपीति वाच्यम्। इन्द्वात् पूर्वं श्रुतस्य जगत् पदार्थस्य जनकत्व शरण्यत्व प्राप्यत्वेषु अविशेषणान्वया- वश्‌यकत्वेन सर्वेषां जनकत्व राख्यत्वादिपदानां जगत्पदेन सोपपदत्वावश्यं भावात् । किञ्च कारणत्वमबाध्यत्वमित्यादि- वन्निरुपपद प्रयोग एव शरण्यत्वादीनां यदि शोभन:, यदि च योग्यतावशात् प्रयोग एवं न स्यात् ।
 
-[^137_1]: Nyayasiddhanjana p. 364.
-</details>
+न च वाच्यं
 
-</details>
+जनकत्व शब्दस्य निरुपपदतं तातस्तु जनक : पितैत्यादि प्रसिध्या पितृत्वपरता
 
-<details open><summary>विश्वास-प्रस्तुतिः - ११८-११९ आचार्याणाम्</summary>
+> 1. RTS. p. 521
 
-आचार्याणां सूक्त्यश् च विलिख्यन्ते यथा-मति ।  
-श्रीमान् स्वतन्त्रः स्वामी च सर्वत्रान्यानपेक्षया ॥ ११८ ॥  
-निरपेक्ष-स्वातन्त्र्यं स्वाम्यम् अन्यस्य न क्वचित् ॥ ११९ ॥
-</details>
+> 3. Amarakosa II.2877
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-आचार्याणां सूक्त्यश् च विलिख्यन्ते यथा-मति ।  
-श्रीमान् स्वतन्त्रः स्वामी च सर्वत्रान्यानपेक्षया ॥ ११८ ॥  
-निरपेक्ष-स्वातन्त्र्यं स्वाम्यम् अन्यस्य न क्वचित् ॥ ११९ ॥
-</details>
-
-<details><summary>मणिदीपिका</summary>
-
-इत्य्-आदि ।
-
-यद्यपि तत्र तत्र स्वोक्तार्थेषु आचार्य-श्रीसूक्तयः प्रत्यभिज्ञायन्ते। तथापि स्पष्टार्थक-स्वोक्तार्थ-समर्पकम् आचार्य-श्रीसूक्तिजातं विशेषतो ऽस्तीति दर्शितुम् एतद्-ग्रन्थ-प्रवृत्तिः। यद्यप्य् अस्मिन्न् उदाहृते ग्रन्थे चेतन-मात्रस्य निरपेक्ष-स्वातन्त्र्यं निरूपाधिक-स्वामित्वञ्च, अत्रापि नास्तीति प्रतीयते श्रियः अप्राधान्येनोपायत्वादिकं न प्रतीयते इति। तथापि "श्रीमान्" इत्यत्र श्रियः विशेषणत्व-लाभात्, स्वातन्त्र्यं स्वामित्वञ्च श्रियो ऽप्य् अस्तीति सिद्धम्। तत्र श्रियः विशेष्याधीनस्वभावतया स्वातन्त्र्यादिकं भगवदधीनम् इति, तन्-निबन्धनोपायत्वादिकम् अपि भगवदधीनम् इति अप्राधान्येनोपायत्वादि-कमित्यत्र सिध्यतीति भावः।
-
-स्वातन्त्र्यं नाम सर्वासु क्रियासु निरपेक्षकता। सा च चेतनानां तत्र कर्म-सहकृत-भगवत्सङ्कल्पापेक्षया । श्रियस् तु स्व-परेच्छायत्त-भगवच्छेषभावेन क्रियाकर्तृत्वं भगवत्सङ्कल्प-सापेक्षम् । ततश् च रक्षासङ्कल्पाश्रयत्वादि-लक्षणम् उपायत्वादिकम् अपि भगवदधीनतया, अप्रधानम् एव भवतीति बोध्यम्। स्वामित्वम् अपि विशेषण-भूतायाः श्रियः विशेष्य-भूत-भगवदधीनतया, तत्र भगवदधीनम् एवेति भाव्यम्।
-</details>
-
-</details>
-
-<details><summary>सर्वा अवतारिकाः</summary>
-
-<details><summary>मणिदीपिका - अवतारिका</summary>
-
-भगवतः एव प्रधानोपायत्व-कण्ठोक्तिमद् वचनं दर्शयति -
-</details>
-
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः - १२० त्राणे</summary>
-
-त्राणे स्वामित्वम् औचित्यं न्यासाद्याः सहकारिणः ।  
-प्रधान-हेतुः स्वातन्त्र्य-विशिष्टा करुणा विभोः ॥ १२० ॥
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-त्राणे स्वामित्वम् औचित्यं न्यासाद्याः सहकारिणः ।  
-प्रधान-हेतुः स्वातन्त्र्य-विशिष्टा करुणा विभोः ॥ १२० ॥
-</details>
-
-<details><summary>मणिदीपिका</summary>
-
-इति ।
-
-त्राणे कर्तव्ये स्वामित्वम् औचित्यं योग्यता, न्यासाद्याः सहकारिणः। अनादितः सन्तन्यमान-भगवन्निग्रहोपाधि-निवर्तकतया सहकारिण इत्यर्थः। विभोः स्वातन्त्र्य-विशिष्टा या करुणा सा प्रधान-हेतुः । स्वतन्त्रः परमकारुणिको भगवान् प्रधानोपाय इत्यर्थः । केवल-स्वातन्त्र्यं केवल-कारुणिकत्वञ्च न रक्षणक्रियायां युज्यते इति विशिष्टम् उपान्तम्। प्रधान-हेतुर् इत्यनेन विशेषण-भूतायाः श्रियो ऽप्राधान्यं व्यज्यते।
-</details>
-
-</details>
-
-<details><summary>सर्वा अवतारिकाः</summary>
-
-<details><summary>मणिदीपिका - अवतारिका</summary>
-
-नाना-वाक्य-पर्यालोचनापूर्वक-ब्रह्मप्रधानोपायत्व-कण्ठोक्तिमद् वाक्यं दर्शयति -
-</details>
-
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः - १२१ न्यासस्य</summary>
-
-न्यासस्य लक्षणाद् मन्त्राद् विधेः वाक्यान्तराद् अपि ।  
-भाष्यादेः सम्प्रदायाच् च उपायत्वं ब्रह्मणः स्थितम् ॥ १२१ ॥
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-न्यासस्य लक्षणाद् मन्त्राद् विधेः वाक्यान्तराद् अपि ।  
-भाष्यादेः सम्प्रदायाच् च उपायत्वं ब्रह्मणः स्थितम् ॥ १२१ ॥
-</details>
-
-<details><summary>मणिदीपिका</summary>
-
-इति ।
-
-अत्र "श्रीमती" इत्य् अभिमतम् । श्रीमतः पूर्वसिद्धत्वात्। "सिद्धोपायम् इमं विदुः"[^139_1] इति ग्रन्थानुमारात् । "उपायत्वम्" इत्यत्र प्रधानोपायत्वम् इत्यर्थः विशेषण-भूतायाः श्रियस् तु अप्राधान्येनोपायत्वम् इति सूच्यते।
-</details>
-
-</details>
-
-<details><summary>सर्वा अवतारिकाः</summary>
-
-<details><summary>मणिदीपिका - अवतारिका</summary>
-
-भगवतः प्राधान्येनोपायत्वं श्रियः अप्राधान्येनोपायत्वञ्च प्रतिपादयद् वाक्यं दर्शयति -
-</details>
-
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः - १२२ केचित् तु</summary>
-
-केचित् तु इह एक-शब्दार्थं राज्यैक्यं प्रचक्षते ।  
-विशिनष्टि तदापि श्रीः गुण-विग्रहवत् प्रभुम् ॥ १२२ ॥
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-केचित् तु इह एक-शब्दार्थं राज्यैक्यं प्रचक्षते ।  
-विशिनष्टि तदापि श्रीः गुण-विग्रहवत् प्रभुम् ॥ १२२ ॥
-</details>
-
-<details><summary>मणिदीपिका</summary>
-
-इति ।
-
-इह चरम-श्लोके 'मामेकम्' इत्यत्र एक-शब्देन राज्यैक्यं प्रतिपाद्यते 'एकः शरण्यः' इति केचित् प्रचक्षते। तदापि ऐक्यार्थकत्व-पक्षे ऽपि श्रीः गुण-विग्रहवत् प्रभुं "विशिनष्टि" विशेषयति, शरण्यैक-वादे ऽपि अत्यन्तोपयुक्ततया न गुण-विग्रहादीनां यथा व्यवच्छेदः, तथा प्रमाणसिद्धोपयोग-विशेषवत्याः श्रियो ऽपि न व्यवच्छेद इत्यर्थः । अत्र एक-शब्दस्य ऐक्यार्थत्वे ऽपि भगवतः प्राधान्यं श्रियः अप्राधान्यञ्च सिद्ध्यतीति भावः।
-
-'भरस्वीकरणाभावात्' 'न स्वीकारो न सङ्कल्पः' इति श्लोकद्वयेन स्वोक्तार्थप्रमाणतया आचार्य-श्रीसूक्तिद्वयं दर्शयति -
-
-[^139_1]: Mumuksuppadi.
-
-[^139_2]: MS. MT. bob reads after this the following:
-
-पराङ्कुशप्रबन्धाद्यैः प्रतिपादयतां सताम् ।
-दोषावह इति भावः ।
+> 2. Ibid. p. 581.1
 
 [[P140]]
-</details>
 
-</details>
+शङ्‌क्येतापि इति, तद्वारणार्थ जगच्छब्दरूपोपादानं युक्तमिति । जनकत्व शब्दस्य पितृत्वपरतायाँ का क्षतिः ? मुख्यार्थ हानि- ~:? रेबेति चेत- 'तातस्तु जनकः पितेति भवद्‌भिश्व मुख्यार्थत्वे नैघण्टुक प्रयोगोदाहरणात् । न हि जगत्पदश्रवणमात्रेण तथा - विद्यार्थस्वीकारानुपपत्तिः । जनकत्व पदानुसारेण जगत्पदस्यै क्षेत्रज्ञपरतथा विरोधगन्धाभावात् । "अखिलजगन्मातरमित्यः समनन्तर श्रुतमातृ‌त्वानुसारेण जगच्छब्दस्य क्षेत्र ज्ञपरत माचार्यै: वर्णितम् श्रीमद्‌गद्य भाष्ये । तद्वदिहापि भवतीति नान् पपत्तिः । 'कारणत्वमबाध्यत्वमित्यत्रापि न योग्यतामात्रेण प्रति- सम्बन्धिलाभः संभवति, अर्थाध्याहारानभ्युपगमात् किन्तु पदाध्याहारेणैवान्वय बोधो वक्तव्य: । अन्यथा द्वारमित्या - दिष्वपि 'विधेहि' इति पदानध्याहार प्रसङ्गः । सर्वत्र शेष- कल्पना च न घटते । तथा च कारणत्वमित्यत्रापि जंगदित्य क हार्थ्यम् । 'उपायत्वमुपेयत्वमित्यत्र 'मुमुक्षोरित्यध्याहार्यम् एवं तत्र तत्र यथायोग्यं तन्तत्पदाध्याहारेणैवान्वयबोधो वक्
 
-<details open><summary>विश्वास-प्रस्तुतिः - १२३-१२४ भरस्वीकाररहितम्</summary>
+तथा च दृष्टान्तेन शरण्यब्वादीनां निरुपपदमयोग एव शोभनः इत्युक्तिः न शोभना । जगत्पदेन सोपपदत्वञ्च वर्णित पुरस्तात् । यच जगच्छब्दस्य न लाक्षणिकत्वं कल चरमश्रुतशख्यत्वाद्यन्वयानुरोधेन लक्षणा कल्पनादपि प्रथम श्रुत जनकत्व शेषित्वान्वयानुगुण्येन स्वतः सिद्ध- मुख्यवृत्तिपरिपालनस्यैव न्याय्यत्वाच्चेत्येतदपि तनुतरम
 
-भर-स्वीकार-रहितं रक्षा-सङ्कल्प-वर्जितम् ।  
-गुणादिकम् इहेष्टं हि शरण्यस्य विशेषणम् ॥ १२३ ॥  
+> 1. S'G., opening para
 
-ऐकरस्य-जुषोः शेषि-दम्पत्योः सर्व-कर्मसु ।  
-विशेषण-विशेष्यत्वं श्रुतं कस्मान् न रोचते ॥ १२४ ॥
-</details>
+द्वन्द्वात्पूर्वं श्रुतस्य जगच्छब्दस्य समस्यमान सर्वपदार्थ- साधारण्येन प्रथमश्वरम श्रुतं इति वैषम्यस्याभावेन जनकत्व- शरण्यत्वादि शब्दानां जगत्पदार्थस्य समस्यमान सर्वपदार्थे अविशेषान्वयावश्यकत्वेन तत्र जनकत्व शब्दस्य पितृत्वपरत्वा वश्‌यकत्व परत्वस्य प्राग्वर्णितत्वेन, ब्रह्मादि क्षेत्रज्ञ प्रति- सम्बन्धिकत्वावश्यं भावेन शरण्यत्वादेरपि क्षेत्रज्ञप्रतिसम्बनि वावर्जनीयत्वेन तदनुरोधेन जगच्छब्दस्य क्षेत्रज्ञपरतायाः प्रमाणिकत्वेन, लक्षणाकल्पन निबन्धन गौरवादि शङ्का नाव काशम् अर्हतीति । अनन्तर श्रुत पदार्थानुगुण्येन प्रथम श्रुत पदलाक्षणिकत्वस्य सर्वत्र स्वीकारात्। यथा-'मञ्चाः
 
-<details><summary>सर्वाष् टीकाः</summary>
+क्रोशन्ति ; 'गङ्गायां घोषः इत्यादिषु । लक्षणा कल्पन निबन्ध गौरव भवत्पक्षे ऽपि तुल्यम् । श्रुत्यादिविवक्षित कारणत्वाभि घायिनों जनकत्व शब्दस्य सामर्थ्य मात्र परत्व स्वीकारात्
 
-<details><summary>मूलम्</summary>
+इयान् परं विशेषः - द्वन्द्वात् पूर्वं श्रुतस्य जगच्छब्दस्यानन्तर श्रुत समस्यमान पदार्थानुगुण्येन लक्ष कल्पने जगच्छब्दस्य प्रामाणिकम् । अस्मत्पक्षे जनक शब्दस्य पितृत्वार्थकत्वेन मुख्यत्व संभवे ऽपि लाक्षणिकत्व कल्पनमप्रामाणिक भवत्पक्ष इति । यच्च जंगच्छब्दस्य छन् पूर्वं श्रुतत्वमात्रेण शरण्यत्वादीनां नान्वय निर्बन्ध : जिंग: स्थितिध्वंस महानन्दैक हेतव ' इत्यादिषु यथायोग्यमन्वयेः दोषाभावादिति, तद्‌स्यतिमन्दम् ।
 
-भर-स्वीकार-रहितं रक्षा-सङ्कल्प-वर्जितम् ।  
-गुणादिकम् इहेष्टं हि शरण्यस्य विशेषणम् ॥ १२३ ॥  
+'येतो वा इमानीत्यादि श्रुति प्रतिपन्न ब्रह्मलक्षण
 
-ऐकरस्य-जुषोः शेषि-दम्पत्योः सर्व-कर्मसु ।  
-विशेषण-विशेष्यत्वं श्रुतं कस्मान् न रोचते ॥ १२४ ॥
-</details>
+> 1. Agama prāmanya.sl.1.
 
-<details><summary>मणिदीपिका</summary>
-
-इति ।
-
-अत्र भर-स्वीकार-रक्षासङ्कल्पयोर् वर्जने ऽपि वात्सल्यादि-गुणानां द्वयाधिकारोक्तार्थसामर्थ्यानुगुणोपयोगविशेषे, आनन्द-प्रदान-सङ्कल्परूपे उपयोगविशेषे जाग्रति, विशेषतः सृष्टि-स्थिति-संहार-मोक्षादिकम् ऐकरस्य-लक्षणे उपयोगविशेषे जाग्रति श्रियो विशेषणत्वं भगवतो विशेष्यत्वं द्वयाख्यमन्त्रे श्रुतं कस्मान् न रोचते ? न तावत् प्रमाणाभावात्; द्वयाख्यमन्त्र-प्रमुखस्य प्रमाणगणस्य जागरूकत्वात्। न तावद् उपयोगाभावाद् उभय-विधस्य उपयोगस्य विद्यमानत्वादद् इति भावः।
-</details>
-
-</details>
-
-<details><summary>सर्वा अवतारिकाः</summary>
-
-<details><summary>मणिदीपिका - अवतारिका</summary>
-
-श्रियः परमचेतनभूतायाः विशेषणत्वं कथम् उपपद्यते इत्यतः अचेतनभूतादित्यमण्डलादिवत् प्रतर्दनादि-विद्यासु, इन्द्रादेः विशेषणत्व-स्वीकारात्, श्रियो ऽपि विशेषणत्वं सम्भवतीति प्रतिपादकम् आचार्य-वाक्यं दर्शयति -
-</details>
-
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः - १२५-१२६ प्रतर्दनादिविद्यासु</summary>
-
-प्रतर्दनादि-विद्यासु वेद्ये ऽपि परमात्मनि ।  
-अचेतनवद् इच्छामः चेतनञ्च विशेषणम् ॥ १२५ ॥  
-
-इत्थं प्रपत्ति-विद्यायां तत्तन्मन्त्रानुसारतः ।  
-विभुः पत्न्या गुणाद्यैश् च विशिष्टो विषयो ऽत्र नः ॥ १२६ ॥ इत्य् एतद् वचनद्वयम् ।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-प्रतर्दनादि-विद्यासु वेद्ये ऽपि परमात्मनि ।  
-अचेतनवद् इच्छामः चेतनञ्च विशेषणम् ॥ १२५ ॥  
-
-इत्थं प्रपत्ति-विद्यायां तत्तन्मन्त्रानुसारतः ।  
-विभुः पत्न्या गुणाद्यैश् च विशिष्टो विषयो ऽत्र नः ॥ १२६ ॥ इत्य् एतद् वचनद्वयम् ।
-</details>
-
-<details><summary>मणिदीपिका</summary>
-
-लक्ष्म्या विद्या-विशेष्यत्वे कारणत्वं प्रसज्यते ।
-विशेषणत्वे वेद्यस्य नेन्द्रादेर् इव तद् भवेत् ॥ ८६ ॥
-
-उपलक्षणता-पक्षं लक्ष्म्या आक्षिप्य देशिकैः ।
-गुणादेर् इव वैशिष्ट्य-मात्रं सर्वत्र साधितम् ॥ ८७ ॥
-
-विशेषणं शरण्यस्य भरन्यासे तथापि सा ॥
-</details>
-
-</details>
-
-<details><summary>सर्वा अवतारिकाः</summary>
-
-<details><summary>मणिदीपिका - अवतारिका</summary>
-
-इति स्वोक्तार्थे प्रमाणतया निर्दिशति -
-</details>
-
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः - १२७ स्वाम्युपाय</summary>
-
-स्वाम्युपाय उपेयञ्च स्वरूपादि-समर्पणे ।  
-प्रथितः प्रतिसम्बन्धी श्रीमान् निगमचक्षुषाम् ॥ १२७ ॥
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-स्वाम्युपाय उपेयञ्च स्वरूपादि-समर्पणे ।  
-प्रथितः प्रतिसम्बन्धी श्रीमान् निगमचक्षुषाम् ॥ १२७ ॥
-</details>
-
-<details><summary>मणिदीपिका</summary>
-
-भरात्मन्यासयोर् भेदाद् अन्योन्यम् अतिचारतः।
-</details>
-
-</details>
-
-<details><summary>सर्वा अवतारिकाः</summary>
-
-<details><summary>मणिदीपिका - अवतारिका</summary>
-
-स्वोक्तार्थे मूलतया निर्दिशति -
-</details>
-
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः - १२८-१२९ मुमुक्षुमात्रसामान्यम्</summary>
-
-मुमुक्षुमात्र-सामान्यं स्वरूपादि-समर्पणम् ।  
-अकिञ्चने भरन्यासस् त्वधिको ऽङ्गितया स्थितः ॥ १२८ ॥  
-
-अत्र रक्षाभरन्यासः समस् सर्व-फलार्थिनाम् ।  
-स्वरूप-फल-निक्षेपस् त्वधिको मोक्षकाङ्क्षिणाम ॥ १२९ ॥
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-मुमुक्षुमात्र-सामान्यं स्वरूपादि-समर्पणम् ।  
-अकिञ्चने भरन्यासस् त्वधिको ऽङ्गितया स्थितः ॥ १२८ ॥  
-
-अत्र रक्षाभरन्यासः समस् सर्व-फलार्थिनाम् ।  
-स्वरूप-फल-निक्षेपस् त्वधिको मोक्षकाङ्क्षिणाम ॥ १२९ ॥
-</details>
-
-<details><summary>मणिदीपिका</summary>
-
-"पुरुषकारत्व-नित्ययोगौ सतां समौ" इति पूर्वोक्तार्थे आचार्यसूक्तिं संवादयति -
-
-"अत्यन्तं साम्यम् अप्य् अस्यां दृष्टान्त-स्वरसागतम् ।
-स्थाप्यं नियत-निर्बाध-पत्नीत्वाद्य्-अविरोधतः ॥" [^140_1] इति ॥
-
-[^140_1]: CSB, p. 12.
-</details>
-
-</details>
-
-<details><summary>सर्वा अवतारिकाः</summary>
-
-<details><summary>मणिदीपिका - अवतारिका</summary>
-
-अत्र श्रीनिष्ठवैभवस्य सर्वस्य उभयेच्छासिद्धत्वं वक्ष्यमाणसिद्धान्त इति द्योतयितुं चतुःश्लोक्यधिकारे पक्षचतुष्टयसिद्धम् इत्यर्थम् अनुवदति -
-</details>
-
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः - १३०-१३१ प्रागुक्तेन</summary>
-
-प्रागुक्तेन सहैतेषु पक्षेष्व् अत्र चतुर्ष्वपि ।  
-स्वतन्त्र-पति-नित्येच्छा-सिद्धं सर्वम् इदं श्रियः ॥ १३० ॥  
-
-अपि चैवं 'न तस्येशे कञ्चन'[^141_1] इति दर्शनात् ।  
-आर्यः चतुर्भिरप्येतैः पत्याव् ऐश्वर्य-विश्रमः ॥ १३१ ॥
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-प्रागुक्तेन सहैतेषु पक्षेष्व् अत्र चतुर्ष्वपि ।  
-स्वतन्त्र-पति-नित्येच्छा-सिद्धं सर्वम् इदं श्रियः ॥ १३० ॥  
-
-अपि चैवं 'न तस्येशे कञ्चन'[^141_1] इति दर्शनात् ।  
-आर्यः चतुर्भिरप्येतैः पत्याव् ऐश्वर्य-विश्रमः ॥ १३१ ॥
-</details>
-
-<details><summary>मणिदीपिका</summary>
-
-[[P141]]
-
-इति ।
-
-पूर्वं साम्यसङ्कोचमात्रे आचार्योक्तिर् दर्शिता।
-</details>
-
-</details>
-
-<details><summary>सर्वा अवतारिकाः</summary>
-
-<details><summary>मणिदीपिका - अवतारिका</summary>
-
-वैषम्ये आचार्योक्तिं दर्शयति -
-</details>
-
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः - १३२ ज्ञानभोगसमानत्वे</summary>
-
-ज्ञान-भोग-समानत्वे नित्यमुक्तेश्वरेषु च ।  
-यथा-वैषम्यनियतिस् तथैवात्रेति नाविलम् ॥ १३२ ॥
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-ज्ञान-भोग-समानत्वे नित्यमुक्तेश्वरेषु च ।  
-यथा-वैषम्यनियतिस् तथैवात्रेति नाविलम् ॥ १३२ ॥
-</details>
-
-<details><summary>मणिदीपिका</summary>
-
-इति ।[^141_2]
-
-उपायनिष्पादनम् अपि लक्ष्म्याः सम्भवतीत्युक्ते - "न्यासम् ईश-प्रसादञ्च" इत्यादिना।[^141_3]
-</details>
-
-</details>
-
-<details><summary>सर्वा अवतारिकाः</summary>
-
-<details><summary>मणिदीपिका - अवतारिका</summary>
-
-तच् च न्यासनिष्पादनं लक्ष्म्याः पतिसङ्कल्पनिबन्धनम् इत्य् अत्राचार्योक्तिं दर्शयति -
-</details>
-
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः - १३३ उपायदानम्</summary>
-
-उपायदानम् एतस्याः तद् इदं पति-सम्मतम् ।  
-यथा तस्याः प्रसीदन्त्या हारदाने हनूमते ॥ १३३ ॥
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-उपायदानम् एतस्याः तद् इदं पतिसम्मतम् ।  
-यथा तस्याः प्रसीदन्त्या हारदाने हनूमते ॥ १३३ ॥
-</details>
-
-<details><summary>मणिदीपिका</summary>
-
-इति ।[^141_4]
-
-"उपायदानम्" - पुरुषकारभावः। "पतिसम्मतम्" इत्यत्र पतिसम्मति-घटित-स्वसम्मति-कृतम् इत्यर्थः। पञ्चमपक्षानुरोधात् पुरुषकारभावे आचार्योक्तं प्रमाणं दर्शयति -
-
-"अर्थस्वभावानुष्ठानलोकदृष्टिगुरूक्तिभिः ।
-श्रुत्या स्मृत्या च संसिद्धं घटकार्थावलम्बनम् ॥"[^141_5]
-
-इति।
-</details>
-
-</details>
-
-<details><summary>सर्वा अवतारिकाः</summary>
-
-<details><summary>मणिदीपिका - अवतारिका</summary>
-
-पुरुषकारकृत्यभूताकारत्रययुक्ततया भगवद्-विशेषणत्वम् उपायत्वञ्च श्रियः प्रतिपादयद् वचनम् उदाहरति -
-</details>
-
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः - १३४ विशेषणविशेष्यत्वाकारत्रययोगतः</summary>
-
-विशेषण-विशेष्यत्वाकार-त्रय-योगतः ।  
-विशिष्टस्य परस्यैवोपायत्वेन परिग्रहः ॥ १३४ ॥
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-विशेषण-विशेष्यत्वाकार-त्रय-योगतः ।  
-विशिष्टस्य परस्यैवोपायत्वेन परिग्रहः ॥ १३४ ॥
-</details>
-
-<details><summary>मणिदीपिका</summary>
-
-इति ।
-
-[^141_1]: Taittiriya Narayana 1.1.2.
-
-[^141_2]: SGB, p. 131.
-
-[^141_3]: PM, Kārikā 85.
-
-[^141_4]: SGB, p. 141.
-
-[^141_5]: Niksepa Raksa, p. 63.
-</details>
-
-</details>
-
-<details><summary>सर्वा अवतारिकाः</summary>
-
-<details><summary>मणिदीपिका - अवतारिका</summary>
-
-ईश्वरत्व-पर्याय-निरुपाधिकशेषित्व-तत्समव्यापकीभूत-विभूतिद्वयशेषित्व-तन्नियन्तृत्वादिलक्षण-धर्मविशेषैः अजीवतत्त्वाभिन्नेश्वरतत्त्व-तद्दासभूत-त्रिविधात्माधिकत्व-प्रतिपादकं वचनं श्रियः ईश्वरतया स्वोक्तार्थे प्रमाणतया निर्दिशति -
-</details>
-
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः - १३५ निरुपाधिकशेषित्वतदभिव्याप्तभेदकैः</summary>
-
-निरुपाधिक-शेषित्व-तदभिव्याप्त-भेदकैः ।  
-आजीवतत्त्व-तद्दास-त्रिविधात्माधिकत्व-धीः ॥ १३५ ॥
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-निरुपाधिक-शेषित्व-तदभिव्याप्त-भेदकैः ।  
-आजीवतत्त्व-तद्दास-त्रिविधात्माधिकत्व-धीः ॥ १३५ ॥
-</details>
-
-<details><summary>मणिदीपिका</summary>
+> 2. Tai 2.1.
 
 [[P142]]
 
-इति ।
+विवक्षया प्रवृत्तवाक्यस्थ जगच्छब्दस्य द्वन्द्वात्पूर्वं श्रुतत्वेऽपि क्षेत्रज्ञमात्रपरत्वस्य वक्तुमशक्यत्वेन कृत्स्न जगत्परत्वे सत्ययि 'महानन्दैक हेतव' इत्यन्न योग्यतावशाच क्षेत्रज्ञपद प्रतिसन्धाने व वा अन्वयबोधावश्यकत्वे सत्यपि प्रकृते तथाविध विवक्षाभावेन दम्पत्योस्साम्यपरवाक्यस्थत्वेन कृत्स्न जगत्परत्वस्य वर्णयित् मशक्यत्वेन क्षेत्रज्ञमात्र परत्वावश्यं वर्णनीयत्वेन इन्वात्पूर्वं श्रुतस्थार्थस्य समस्यमान सर्व पदार्थान्वयित्व व्युत्पत्त्यनुरोधे बाधकाभावात् । शरण्यत्वादि समस्तपदार्थान्वयानुरोधित्वेन जगच्छब्दस्य क्षेत्र त मात्र परत्व कल्पनमुपपन्नतरम् । यदप्युक्त 'इन्ड्रोत्यन्तेः परं जगच्छब्दान्वये हि साध्यम जगत्-शब्दात पूर्वं इन्द्रोत्यन्तौ तु तदभावात् । न चात्र विनिगमका भावः । लक्षणा दोषस्यैव विनिगमकत्वात् । अत:, उक्त जगच्छब्दस्य लाक्षणिकत्वकल्पने न युक्तिमदिति; तदप्ययुक्तम् । इन्ड्रोत्पन पूर्वं जगच्छब्दस्य समस्यमान समस्त पदान्वय निर्बन्धो नास्ति परं श्रूयमाण जगच्छब्दस्य तु तथाविध निर्बन्धो नास्तीति कथं शक्यते वक्तुम? तथा विधस्थापि जगच्छन्दश शरण्यत्वादि पदान्वये लक्षणाया अवश्यंभावात् । उभयत्र लक्षण वश्यकत्वेन विनिगम‌का भावे सति, लक्षणादोष प्रसङ्गस्यैव विनिगमकत्वादित्यस्यापि दुर्वचत्वात् ।
 
-शासकतया निग्राहकतया च शास्य-निग्राह्य-जीव-विलक्षणता-धीर् भवति।
-</details>
-
-</details>
-
-<details><summary>सर्वा अवतारिकाः</summary>
-
-<details><summary>मणिदीपिका - अवतारिका</summary>
-
-तथा शासन-निग्रहो भगवत्कर्तृकौ यस्याः श्रियः प्रीत्यर्थतया प्रवृत्तौ, तस्याम् अपि तथात्व-धीर् भवतीति अर्थ-प्रतिपादक-वचनम् अपि ईश्वरतया स्वोक्तार्थे प्रमाणतया निर्दिशति -
-</details>
-
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः - १३६ यद्इच्छयैव</summary>
-
-यद्-इच्छयैव यत्-प्रीत्यै शासनं निग्रहादि च ।  
-तत्र निग्राह्य-जातीय-विसजातीयता-मतिः ॥ १३६ ॥
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-यद्-इच्छयैव यत्-प्रीत्यै शासनं निग्रहादि च ।  
-तत्र निग्राह्य-जातीय-विसजातीयता-मतिः ॥ १३६ ॥
-</details>
-
-<details><summary>मणिदीपिका</summary>
-
-इति ।
-</details>
-
-</details>
-
-<details><summary>सर्वा अवतारिकाः</summary>
-
-<details><summary>मणिदीपिका - अवतारिका</summary>
-
-एवं श्रियो ऽपीश्वरत्वे द्वैराज्यदोषशङ्काम् अपनुदद् वाक्यं दर्शयति -
-</details>
-
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः - १३७ एकतरसमस्तानाम्</summary>
-
-एकतर-समस्तानां स्वनिष्ठैकार्थता-स्थितेः ।  
-द्विष्ठे तदन्य-शेषित्वे द्वैराज्यादि-भयोज्झितिः ॥ १३७ ॥
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-एकतर-समस्तानां स्वनिष्ठैकार्थता-स्थितेः ।  
-द्विष्ठे तदन्य-शेषित्वे द्वैराज्यादि-भयोज्झितिः ॥ १३७ ॥
-</details>
-
-<details><summary>मणिदीपिका</summary>
-
-इति ।[^142_1]
-
-[^142_1]: CSB, p. 19.
+आचार्यैः स्तोत्र भाष्ये 'अचिन्त्यत्वादित्रिकञ्च द्वन्द्वात्पूर्वत्वात् प्रत्येकमन्वेतीति द्वन्द्वात्पूर्वं श्रुतपदार्थस्य समस्यमान सर्वपदार्थान्वयव्युत्पन्तेरनुगृहीतत्वेन पूर्वश्रुत - 1.SR.Com. p.24.
 
 [[P143]]
 
-एकेतरसमस्तानां भगवद्व्यतिरिक्तानां सर्वेषां श्रियश् च स्वनिष्ठैकार्थता-स्थितेः, एक-शब्दो ऽवधारणपरः। 'अर्थ' शब्दः प्रयोजनपरः। स्वमहिम्नि स्थित-भगवदेकशेषितयावस्थानाद् इत्यर्थः। एवं सर्वशेषितया सर्वाश्रयतया च वस्त्वन्तर-सद्भावे हि द्वैराज्य-दोष-प्रसक्तिः। नोवैविधं वस्त्वन्तरम् अस्ति। श्रियो ऽपि भगवच्छेषत्वात् तदाश्रयत्वात् विभूतिद्वय-शेषित्वान्न तथाविधदोषापादकम् इत्य् आह - "द्विष्ठे तदन्यशेषित्वे" इति। दोषः परिहृत इति दर्शयति - "द्वैराज्यादिभयोज्झितिः" इति।
-</details>
+परश्रुतयोः वैषम्य कल्पनमप्रामाणिकमिति, 'जगज्जनकत्वेत्यत्र नगच्छन्दला क्षणिकत्व कल्पन युक्ततममिति । यदप्युक्तं, 'नार- शब्दस्य नर सम्बन्धिनो नाश:' नारशब्देन जीवाना समूहः परिकीर्तित इत्यादिभिः व्युत्पत्तिभेदेनानेकार्थत्वम् नारायणशब्दयोजना भेदे ऽर्थान्तर स्वीकारे लक्षणाप्रसङ्ग- शहित्याद्युच्यते । जगच्छब्दस्य तद्न्नानार्थत्वाभावादनवाक्यं योजनाभेदाभावाच नारशब्द दृष्टान्तोक्तिरत्र न सङ्गच्छत इति अत्र यत्समाधान वक्तव्यं तत्सर्वं यथाह्ययन शब्देनैति ठूले व्याख्यानावसरे सुव्यक्तमस्माभिरभिहितम । यदुक्तं लक्ष्कर जनकत्वं सृष्ट्यादौ पतिप्रेरकत्वेन सहकारित्वमात्रमिति, इत्यपि न युक्तम् । तत्र किं प्रेरकत्वमेव सहकारित्वमिति विवक्षितम् ? आहोस्वित्तदतिरिक्तं घटादौ दण्डचक्रादेखि सहकारित्वं विवक्षितं ? इत्यादि विकल्पपूर्वक दम्पति साध रणतयोक्तमिति सिध्द्धमित्यन्तमुक्तम् । तदव्यकुशलम् । अथवा सामरस्येन प्रेरणात् सहकारिणीत्यत्र सहकारित्वमहेतु हेतुसाधारण हेतुत्वमात्रं विवक्षितम् । तदपि दिव्यदम्पति साधारणमा अनुग्रहात्मक जगद्व्यापारेषु पतिवत् साक्षात् हेतुतया निग्नघटित जगद्यापारमात्रे पतिप्रेरकतया परम्परया हेतुत्वेन च श्रियो हेतुत्वमस्त्येवोक्त रूपमिति प्रेरकत्वस्य दम्पति साधारण्या भाव निबन्धन दूषणापादने दूरतो निरस्तम्। यञ्च जनकत्व शब्दस्य गौणत्वापत्तेश्च दूषणम्, तत्परास्तम्। जनकत्वस्य उक्तरीत्या मुख्यत्व- स्वीकाशत दण्डचक्रादिखि सहकारित्वं विवक्षितमिति न शक्यते
 
-</details>
+> 2. padmottava, q ATS., P
 
-<details><summary>सर्वा अवतारिकाः</summary>
-
-<details><summary>मणिदीपिका - अवतारिका</summary>
-
-प्रभादित्य-न्यायेन विशेषणविशेष्यतापन्नयोः श्रीतदीशयोः परस्पर-कृतातिशयत्वे ऽपि न स्वतःसिद्धातिशयत्व-भङ्ग इति प्रतिपादयद् वचनं दर्शयति -
-</details>
-
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः - १३८ प्रभादित्यसमानत्वम्</summary>
-
-प्रभादित्य-समानत्वं निजोत्कर्ष-प्रदायिनोः ।  
-तदन्य-वस्त्व् असम्भाव्यं स्वतःसिद्धातिशय-धीः ॥ १३८ ॥
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-प्रभादित्य-समानत्वं निजोत्कर्ष-प्रदायिनोः ।  
-तदन्य-वस्त्व् असम्भाव्यं स्वतःसिद्धातिशय-धीः ॥ १३८ ॥
-</details>
-
-<details><summary>मणिदीपिका</summary>
-
-इति ।
-
-अन्यवस्त्वनुत्पाद्यातिशयवत्त्वलक्षणं स्वतःसिद्धातिशय-धीः। न हि प्रभायाः आदित्यरूपाश्रय-कृतातिशयस्य आदित्यस्य वा अन्यकृतत्व-शङ्का भवति। प्रभा-सन्तापादकेन आश्रयस्य तदन्तर्भावेन तदनन्यत्वसम्भवात्। प्रभायाः आश्रयापृथग्भावेन तदन्तर्भावाच् च इति भावः। अनेन वचनेन श्रियः पूर्वोक्त-विशेषणत्वम् एव दृढीकृतं भवति।
-</details>
-
-</details>
-
-<details><summary>सर्वा अवतारिकाः</summary>
-
-<details><summary>मणिदीपिका - अवतारिका</summary>
-
-पुरुषकारतया श्रीप्रपत्तावपि, भगवत्प्रपत्तौ प्रतिपादकवचनम् उदाहरति -
-</details>
-
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः - १३९ अनन्यदेवतानन्योपायतानन्यसाध्यता</summary>
-
-अनन्य-देवतानन्योपायतानन्यसाध्यता ।  
-शुद्ध-तत्-परिवारेषु सपर्या भर्तृ-भृत्य-वत् ॥ १३९ ॥
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-अनन्य-देवतानन्योपायतानन्यसाध्यता ।  
-शुद्ध-तत्-परिवारेषु सपर्या भर्तृ-भृत्य-वत् ॥ १३९ ॥
-</details>
-
-<details><summary>मणिदीपिका</summary>
-
-इति।
-
-अत्र मुमुक्षोर् इति शेषः। 'अनन्यदेवता' इत्यत्र अनन्यदेवताकत्वम् इत्यर्थः। अन्यथानन्वयात् 'अनन्योपायत्वादि' पदानुसाराच् च। पुरुषकारप्रपत्तेः प्रमाणसिद्धतया भगवदभिमतत्वेन न परमैकान्त्यभङ्ग इति गद्य-भाष्ये दर्शितम्। विशेषणत्वेन श्रीप्रपत्ताव् अपि भगवतः प्रधानतया प्रपत्तव्यत्वेन श्रीपत्येकप्रपन्नत्वाविरोध इत्यभिहितम्। अनन्त-गरुड-विष्वक्सेनाद्याराधने ऽपि न पारमैकान्त्य-विरोधः इत्य् आह - "शुद्ध-तत्-परिवारेषु सपर्या भर्तृ-भृत्य-वत्" इति।
-</details>
-
-</details>
-
-<details><summary>सर्वा अवतारिकाः</summary>
-
-<details><summary>मणिदीपिका - अवतारिका</summary>
-
-उदाहृतार्थसूक्तीनाम् आकारं दर्शयति -
-</details>
-
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः - १४० रहस्यत्रयसारश्</summary>
-
-रहस्यत्रयसारश् च चतुःश्लोक्यधिकारकः ।  
-श्रीमद्-गद्याधिकारश् च निक्षेपस्य च रक्षणम् ॥ १४० ॥
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-रहस्यत्रयसारश् च चतुःश्लोक्यधिकारकः ।  
-श्रीमद्-गद्याधिकारश् च निक्षेपस्य च रक्षणम् ॥ १४० ॥
-</details>
-
-<details><summary>मणिदीपिका</summary>
-
-तत्र श्रीस्तव-वाक्यं प्रमाणतया दर्शयति श्रीस्तवे (Śl. 1) -
+> 1. Ah. Samhita.52.500
 
 [[P144]]
 
-स्वस्ति श्रीर् दिशताद् अशेष-जगतां सर्गोपसर्ग-स्थितीः ।
-स्वर्गं दुर्गतिम् आपवर्गिकपदं सर्वञ्च कुर्वन् हरिः ।
-यस्या वीक्ष्य मुखं तद्-इङ्गित-पराधीनो विधत्ते ऽखिलं
-क्रीडेयं खलु नान्यथा ऽस्य रसदा स्याद् ऐकरस्यात् तया ॥[^144_1]
-
-"स्वतन्त्रः स्वेच्छया" इति प्रथमत उक्त एवार्थे श्रीरङ्गराज-स्तवं प्रमाणयते -
-
-प्रलय-समय-सुप्तं स्वं शरीरैकदेशं वरद
-चिदचिदाख्यं स्वेच्छया विस्तृणानः ।
-खचितम् इव कलापं चित्रम् आतत्य धुन्वन्
-अनुशिखिनि शिखीव क्रीडसि श्रीसमक्षम् ॥ (II.44)
-
-श्रीगुणरत्नकोशे च -
-
-श्रियै समस्त-चिदचिद्-विधान-व्यसनं हरेः ।
-अङ्गीकारिभिर् आलोकैः सार्थयन्त्यै कृतो ऽञ्जलिः ॥ (Śl. 34) इति ।
-
-चतुःश्लोक्यधिकारे (Śl. 1) -
-
-[^143_3]: Sriguṇaratnakośa 34.
-
-[^143_2]: Srirangarajastava II. 44.
-
-[^143_1]: Śrīstava, Śl. 1.
-</details>
-
-</details>
-
-<details><summary>सर्वा अवतारिकाः</summary>
-
-<details><summary>मणिदीपिका - अवतारिका</summary>
-
-पञ्चम-पक्ष-सिद्धान्त इति, तदनुसारेण श्री-स्वरूपनिर्णयः स्वग्रन्थे स्वेन कृत इति दर्शयितुं चतुःश्लोकी-भाष्यस्थाः पक्षाः सङ्ग्रहेण प्रकाश्यन्ते -
-</details>
-
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः - १४१-१५५ चतुःश्लोक्यधिकारान्ते</summary>
-
-चतुःश्लोक्यधिकारान्ते पञ्च पक्षाः प्रकीर्तिताः ।  
-तेषाम् अन्योन्य-संवाद-विवादांशौ च दर्शितौ ॥ १४१ ॥  
-
-श्री-जीवकोटिर् अण्वी च प्राणारर्थ-गद्यतः ।  
-अस्याः सर्वगतत्वोक्तिः नाना-विग्रह-योगतः ॥ १४२ ॥  
-
-यद्वा विभ्वी पारतन्त्र्य-जीवलक्षण-लक्षिता ।  
-अन्ये तु पति-पुत्रान्य-पत्नी-वद् विष्णुपत्न्यपि ॥ १४३ ॥  
-
-अचिद्-अन्या चेतनत्वात् जीवान्या च विभुत्वतः ।  
-पारार्थ्याद् ईश्वरान्या इति मध्य-कोटिम् इमां जगुः ॥ १४४ ॥  
-
-द्विधात्म-संविभागे तु त्रैविध्यञ्च विवक्षितम् ।  
-यद्वैयम् ईशपत्नीत्वाद् ईशाना-वचनाद् अपि ॥ १४५ ॥  
-
-विभूतिद्वय-शेषित्व-मात्रेणेश्वरकोटिता ।  
-गद्ये ऽस्याः नार-वर्गेषु पाठः पारार्थ्य-मात्रतः ॥ १४६ ॥  
-
-अस्याश् चेश्वरपारार्थ्यम् ईशेच्छामात्रतो ऽथवा ।  
-सिद्धं तदुभयेच्छातः सर्वैश्वर्य श्रुतेर्द्वयोः ॥ १४७ ॥  
-
-प्रमाणवान् एक एव पक्षेषूक्तेषु पञ्चमः ।  
-पूर्व-पूर्वोपमर्देन पक्षाणाम् उपवर्णनात् ॥ १४८ ॥  
-
-संशयोक्तिस् तु निश्चेतुम् अक्षमाणां न धीमताम् ।  
-यत्र पूर्वोपमर्देन नानापक्षाः प्रकीर्तिताः ॥ १४९ ॥  
-
-तत्र सर्वत्र चरमः सङ्ग्राह्य इति निर्णयः ।  
-वाक्यान्वयाधिकरण-पक्षेष्व् अप्य् अत एव हि ॥ १५० ॥  
-
-सिद्धान्तश् चरमः पक्ष इति भाष्यादि-वेदिनः ।  
-पतिर् एव जगद्धेतुः सर्व-पक्षेष्व् अथापि सः ॥ १५१ ॥  
-
-पत्न्याः प्रीत्यै करोतीति सापि कारणम् इष्यते ।  
-श्रीर् अण्वी प्रथम-पक्षे, विभ्वी च त्रिषु सम्मता ॥ १५२ ॥  
-
-द्वितीयादि-त्रिके ऽन्योन्यं जीवाद्याख्या-कृतेः यथा ।  
-गुणभावे पतीच्छावत् पत्नीच्छापि प्रयोजिका ॥ १५३ ॥  
-
-उत नेति विवादस् तु त्रिक-पञ्चमयोर् मिथः ।  
-इहैवं क्वचिद् अंशे तु संशये ऽपि विपश्चिताम् ॥ १५४ ॥  
-
-उपयुक्तांश-वैशद्याद् उपाय-फल-सम्भवः ।  
-चतुःश्लोक्यधिकारान्ते अपञ्च-पक्षोपन्यासात् ॥ १५५ ॥
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-चतुःश्लोक्यधिकारान्ते पञ्च पक्षाः प्रकीर्तिताः ।  
-तेषाम् अन्योन्य-संवाद-विवादांशौ च दर्शितौ ॥ १४१ ॥  
-
-श्री-जीवकोटिर् अण्वी च प्राणारर्थ-गद्यतः ।  
-अस्याः सर्वगतत्वोक्तिः नाना-विग्रह-योगतः ॥ १४२ ॥  
-
-यद्वा विभ्वी पारतन्त्र्य-जीवलक्षण-लक्षिता ।  
-अन्ये तु पति-पुत्रान्य-पत्नी-वद् विष्णुपत्न्यपि ॥ १४३ ॥  
-
-अचिद्-अन्या चेतनत्वात् जीवान्या च विभुत्वतः ।  
-पारार्थ्याद् ईश्वरान्या इति मध्य-कोटिम् इमां जगुः ॥ १४४ ॥  
-
-द्विधात्म-संविभागे तु त्रैविध्यञ्च विवक्षितम् ।  
-यद्वैयम् ईशपत्नीत्वाद् ईशाना-वचनाद् अपि ॥ १४५ ॥  
-
-विभूतिद्वय-शेषित्व-मात्रेणेश्वरकोटिता ।  
-गद्ये ऽस्याः नार-वर्गेषु पाठः पारार्थ्य-मात्रतः ॥ १४६ ॥  
-
-अस्याश् चेश्वरपारार्थ्यम् ईशेच्छामात्रतो ऽथवा ।  
-सिद्धं तदुभयेच्छातः सर्वैश्वर्य श्रुतेर्द्वयोः ॥ १४७ ॥  
-
-प्रमाणवान् एक एव पक्षेषूक्तेषु पञ्चमः ।  
-पूर्व-पूर्वोपमर्देन पक्षाणाम् उपवर्णनात् ॥ १४८ ॥  
-
-संशयोक्तिस् तु निश्चेतुम् अक्षमाणां न धीमताम् ।  
-यत्र पूर्वोपमर्देन नानापक्षाः प्रकीर्तिताः ॥ १४९ ॥  
-
-तत्र सर्वत्र चरमः सङ्ग्राह्य इति निर्णयः ।  
-वाक्यान्वयाधिकरण-पक्षेष्व् अप्य् अत एव हि ॥ १५० ॥  
-
-सिद्धान्तश् चरमः पक्ष इति भाष्यादि-वेदिनः ।  
-पतिर् एव जगद्धेतुः सर्व-पक्षेष्व् अथापि सः ॥ १५१ ॥  
-
-पत्न्याः प्रीत्यै करोतीति सापि कारणम् इष्यते ।  
-श्रीर् अण्वी प्रथम-पक्षे, विभ्वी च त्रिषु सम्मता ॥ १५२ ॥  
-
-द्वितीयादि-त्रिके ऽन्योन्यं जीवाद्याख्या-कृतेः यथा ।  
-गुणभावे पतीच्छावत् पत्नीच्छापि प्रयोजिका ॥ १५३ ॥  
-
-उत नेति विवादस् तु त्रिक-पञ्चमयोर् मिथः ।  
-इहैवं क्वचिद् अंशे तु संशये ऽपि विपश्चिताम् ॥ १५४ ॥  
-
-उपयुक्तांश-वैशद्याद् उपाय-फल-सम्भवः ।  
-चतुःश्लोक्यधिकारान्ते अपञ्च-पक्षोपन्यासात् ॥ १५५ ॥
-</details>
-
-<details><summary>मणिदीपिका</summary>
-
-इति ।
-
-[[P145]]
-
-पूर्वं "ननु का चान्या त्वामृते देवी" [^145_1] इत्यादि-न्यायेन भगवद्विग्रह-निवासित्वम्, अनन्त-गरुडादि-वन्-नित्य-भगवद्-इच्छानियाम्यत्वाधिकार-विशेष-सिद्धतया श्रियः स्तुतये भवतु। भगवत्स्वरूपे तु गाढ-सम्बन्ध उच्यमानः सर्वसाधारणत्वात्, नैतस्याः स्तुत्यै स्यात् । तत्र यद्य् अनुरूपत्वोक्त्या स्तुति-सिद्धिर् मेने तदा किं तद् अनुरूपत्वम् ? अणुत्वेन वैषम्ये ऽपि स्वतन्त्र-शेषिणौ प्रति परतन्त्र-शेषित्वादद् इति भूतित्वेनातिशयावहत्वम् इति चेत्, तद् अपि सर्वचिदचित्समानम् । न च अनादि-सर्वज्ञत्वादि-साम्यम् इह आनुरूप्यम् ; तस्यापि नित्यसूरि-साधारणतया तान् प्रति शेषित्वेनोक्तायाः तस्याः तेन स्तुत्यनुपपत्तेः । अन्यथा द्रव्यत्व-चेतनत्वादिभिर् अपि स्तोतव्यत्व-प्रसङ्गाद् इत्याशङ्क्य प्रथमम् अणुजीवत्व-पक्षः प्रवर्तितः । अर्थ - "त्वयैतद् विष्णुना चाम्ब जगद् व्याप्य व्यवस्थितम्" [^145_2] इत्यादि-वचन-स्वारस्यावगत-विभुत्वाद् अनुरूपत्वं विवक्ष्यते । तद् अप्य् अयुक्तं जीवेश्वरकोटिविकल्पानुपपत्तेः -
-
-[^145_1]: CSB, p. 11.
-
-[^145_2]: VP. I. 8.17.
-
-[^145_1]: Kārikā p. 312. K. 147
-
-[^145_2]: NS., p. 360
-
-[[P146]]
-
-जीवत्वं ह्य् अणुत्व-व्याप्तं, क्वचिद् जीवे तन्-निवृत्ताव् अतिप्रसङ्गः। यथा "सर्वगतो विष्णुः" [^146_1] इत्यादि-व्याप्ति-वचनं "सौम्यासौम्यैः जगद्रूपैस् त्वयैतद् देवि पूरितम्" [^146_2] इत्युक्त-सङ्ख्यात-विग्रह-सम्बन्धाभिप्रायं स्यात्। ईश्वरत्वे तु भगवतः अन्यतः तस्य समाधिक-दरिद्रत्व-श्रुति-विरोधः, तदन्यत्वे दम्पतित्वानुपपत्तिः, आनुरूप्य-वचनञ्चानर्थकं स्यात् । इमौ च अत्यन्त-साम्य-स्वरूपैक्य-पक्षौ पूर्वम् अपि निरस्तौ । अत्र भेदाभेद-काल्पनिक-पक्षौ च प्रामाणिकैः प्रतिक्षिप्तौ इति। एवंविधः प्रथमपक्ष-सङ्ग्रहः कृतः। तथा हि - "जीवकोटिर्" इत्य् आरभ्य "नाना-विग्रह-योगतः" इत्यन्तेन नारवर्ग-पाठस्य पारार्थ्य-मात्र-निबन्धनत्वोक्तेः परिहार-दर्शनाद् अणुजीवत्व-पक्षस्य नारार्थ-गद्य-पाठ-मात्र-निबन्धनत्वं प्रतीयते इति "अण्वी नारार्थ-गद्यतः" इत्युक्तम् ।
-
-[^146_1]: VP. I. 8.17.
-
-[^146_2]: Ibid., I. 9.121.
-
-[^146_1]: śrīsūkta, rk. 8.
-
-[^146_2]: NS., p. 360
-
-अत्रोच्यते - इतर-साधारणैर् आकारैः स्तुत्यनुपपत्तिर् इति तद् असत्, व्यावर्त्यान्तर-सत्त्वे प्रयोजन-विशेषे च सति, अनेक-साधारणैर् अपि कैश्चित् स्तुत्युपपत्तेः । स्मर्यते हि नित्य-मुक्त-साधारणैर् आकारैः सर्वज्ञत्वादिभिः । यत् तु विभुत्वे जीवेश्वरकोटिविकल्पानुपपत्तिर् इति तत्र केचिद् एवं परिहरन्ति - जीवत्वे ऽप्य् अस्याः विभुत्वं न विरुध्यते। जीव-विषयाणुत्व-श्रुतिर् हि न सर्वजीवव्यापिनी, तत्तत्-प्रकरण-सन्निहितेषु बद्धेष्व् एव तत्प्रवृत्तेः । "वालाग्र"[^146_3] इत्यादौ तु "स चानन्त्याय कल्पते" [^146_3] इति, मुक्त-विषयो वाक्यशेषः । आत्मनां निर्विकारत्व-स्थापनात् धर्मभूत-ज्ञान-द्वारा व्याप्तिम् अभिदधते। एवं "सर्वम् एवाविशन्ति" इत्यादि-वाक्यान्तराण्य् अपि। एतद् "प्रदीपवदावेशः"[^146_4] इत्यादि-सूत्र-प्रदर्शितम्। नित्येषु सम्प्रतिपन्न-जीव-साम्य-
-
-[^146_3]: Sve. Up. 5.9.
-
-[^146_4]: Br. Sū. IV. 4.15.
-
-[[P147]]
-
-गतस्य अणुत्वस्य बाधक-श्रुत्यभावात् साधक-सद्भावाच् च स्वीकारः। लक्ष्म्यां तु तथैव प्राप्तस्य अणुत्वस्य अनन्यथासिद्धं व्यापित्व-वचनं बाधकम्। न च "सर्वगतादि" शब्दानां सार्वत्रिकावतार-सर्वशेषित्वादि-प्रतिपादकत्वं कल्प्यम्। यथाश्रुत-स्वीकारे विरोधाभावात्। नापि मुक्तवद् धर्मभूतज्ञानद्वारा व्याप्तिकल्पनं युक्तम्। तद्वद् अबाधक-श्रुत्याद्यभावात्। विभुत्वासम्भव इह बाधक इति चेन् न, मुक्त-नित्येश्वराणां धर्मभूतज्ञाने च विभुत्व-स्वीकारात्।
-
-जीव-लक्षणम् अपि परतन्त्र-चेतनत्वादि-मात्रम्। अणुचेतनत्वं तु एतद्-व्यतिरिक्त-जीव-विषयम्। अथवा जीव-लक्षणे अणु-शब्दः परिच्छिन्न-मात्र-परः सन्न् अमुष्यां भगवत्पराधीनायां स्वातन्त्र्य-गुण-परिच्छेदेन वर्तताम्। एवञ्च जन्माद्यधिकरणे भाष्यम् - "अनन्तपदं देश-काल-वस्तु-परिच्छेद-रहित-स्वरूपम् आह । सगुणत्वात् स्वरूपस्य स्वरूपेण गुणैश् चानन्त्यम्; तेन पूर्वपदद्वय-व्यावृत्त-कोटिद्वय-विलक्षणाः सातिशय-स्वरूप-स्वगुणाः नित्या व्यावृत्ताः"[^147_1] इति। अत्र अन्येषाम् नित्यानां स्वरूपतो गुणतश् च सातिशयतया व्यावर्त्यत्वम्; लक्ष्म्यास् तु स्वरूपतो निरतिशयत्वे ऽपि पारतन्त्र्यादि-योगात् गुणतः सातिशयत्वात् व्यावर्त्यता युज्यते। तथा च जगत्कारणत्व-लक्षणे ऽपि व्यापारतः सातिशयत्वात् व्यावर्त्यत्वम्। अतो जीवत्वे ऽप्य् अस्याः स्वरूप-विभुत्वेन पतिस्वरूपानुरूप्यम् इति। एवं जीवत्व-पक्षस्य सङ्ग्रहः कृतः -
-
-[^147_1]: Śrī Bhāṣya under I.1.2.
-
-[^147_1]: See p. 99 of the PM text.
-
-"विभ्वी नित्या च"[^147_2] इति।
-
-[^147_2]: Kārikā 39 above.
-
-[^147_2]: STS., p. 37
-
-अपरे तु अस्याः चेतनत्वाद् अचिदन्यत्वं, विभुत्वाद् जीवान्यत्वं, पारतन्त्र्यात् ईश्वरान्यत्वञ्च; न हि सदसद्विलक्षणत्वादिवद् वा अत्र विरोधः। जीवेश्वररूपेण द्विधात्मविभागवचनेषु तु अस्याः अनुक्तिः अविवक्षा-मात्रात्। तत्र लक्ष्म्याः अपि सत्ता भगवदधीना। भगवतस् तु वैभवं रत्न-प्रभा-पुष्प-परिमल-न्यायेन लक्ष्म्यायतम्। अतो ऽत्रापि पतिस्वरूपानुरूप्यं पत्नीस्वरूपस्य सुगमम् इति। एवं मध्यमकोटि-पक्षं सङ्गृह्योपन्यस्यति -
-
-"अन्ये तु पति-पुत्रान्य-पत्नी-वद् विष्णुपत्नी"[^147_3] इति।
-
-[^147_3]: Catuḥślokī Bhāṣya, p. 18.
-
-अस्याः चेतनत्वाद् अचिदन्यत्वं, जीवान्या च विभुत्वतः। पारार्थ्याद् ईश्वरान्या इति मध्यमकोटिम् इमां जगुः, द्विधात्मसंविभागे तु त्रैविध्यञ्च विवक्षितम् इति।
-
-अन्ये तु स्वरूप-स्थितिर् एवमस्तु, तथापि सेयम् ईश्वरकोटिः। विभूतिद्वय-शेषित्व-मात्रेण तल्लक्षणसिद्धेः। तत्र सर्वशेषित्वादिकं भगवतः; अस्यास् तु तदितर-सर्वशेषित्वादिकम् इति विभागः। अनुरूपत्वं तु पूर्ववद् एव। जगत्कारणत्वादि-ब्रह्मलक्षणन्तु पतिमात्रगोचरम्। अत एव तस्य सर्वैश्वर्यं समाधिक-दरिद्रत्वञ्चेति। तद् इदं पक्षत्रयम् अन्योऽन्यम् अनतिविप्रकृष्टम्। जीवादि-समाख्या-निवेशे तु मिथो विवादः -
-
-"प्रागुक्तेन सहैतेषु पक्षेष्व् अत्र चतुर्ष्वपि।
-स्वतन्त्र-पति-नित्येच्छा-सिद्धं सर्वम् इदं श्रियः ॥
-अपि चैवं 'न तस्येशे कञ्चन' इति दर्शनात् ।
-आर्यः चतुर्भिरप्येतैः पत्याव् ऐश्वर्य-विश्रमः ॥" [^147_4]
-
-[^147_4]: Ibid., p. 19.
-
-अत एव "नरसम्बन्धिनो नाराः" इति नारशब्दार्थत्वे ऽप्य् अस्याः पतिवत् तदिच्छायत्तं प्रधानप्राप्यत्वादिकम् अविरुद्धम्। आकार-साम्ये ऽपि क्वचित् व्यापारो भिद्यते। सर्वकर्तुर् वल्लभा-प्रीत्युद्देशेन तत्तल्लीला-प्रवृत्तेः, तस्याः अपि तदन्वयोक्तिर् अविरुद्धा। सहारब्धे ऽपि हि कार्ये लौकिक-पत्नीपति-न्यायेन पतिप्राधान्यव्यपदेशः पतिकर्तृकत्व-मात्र-व्यपदेशश् च उपपन्नः। पत्युर् बुद्ध्यधीनस्यापि पत्न्याः गुणभावस्य उभयेच्छासिद्धत्वव्यपदेशः, तस्याः अपि तथैवेष्टत्वाविशेषाद् उपपद्यते इति गमनिका इति। एवंविध-चतुर्थ-पक्षं सङ्गृह्योपन्यस्यति -
-
-"यद्वैयम् ईशपत्नीत्वाद् ईशानावचनाद् अपि ।
-विभूतिद्वय-शेषित्व-मात्रेणेश्वरकोटिता ।
-गद्ये ऽस्याः नावर्गेषु पाठः पारार्थ्य-मात्रतः" [^147_5] इति ।
-
-[^147_5]: Ibid.
-
-अयम् अत्र चतुःश्लोकी-भाष्ये पञ्चमः पक्षः - सर्वेश्वरत्वादिवचनसाम्याद् अस्याः गुणभावम् उभयेच्छाप्रयुक्तं केचिद् आहुः।
-
-अत्र -
-
-"अन्योन्येच्छाविधातादि-निवृत्तौ तत्परत्वतः ।
-एककण्ठ्यम् अशेषाणाम् आगमानां भवत्वि"ति।[^147_6]
-
-[^147_6]: Ibid.
-
-पञ्चस्व् एतेषु पक्षेषु कश्चिद् एकः प्रमाणवान् ।
-सलक्ष्मीकस्य साम्राज्यं सर्वथा सुप्रतिष्ठितम् ॥
-
-इहैवं क्वचिद् अंशे तु संशये ऽपि विपश्चिताम् ।
-उपयुक्तांश-वैशद्याद् उपाय-फल-सम्भवः ॥
-
-"अत्र स्वामित्व-सौलभ्य-फलदत्व-फलत्वतः ।
-आनुरूप्येण सम्बन्धः श्रीपतौ दर्शितः श्रियः ॥" इति।[^147_7]
-
-[^147_7]: Ibid.
-
-तम् इमं पक्षं सङ्गृह्णाति -
-
-"अस्याश् चेश्वरपारार्थ्यम् ईशेच्छामात्रतो ऽथवा ।
-सिद्धं तदुभयेच्छातः सर्वैश्वर्य श्रुतेर्द्वयोः ॥
-
-प्रमाणवान् एक एव पक्षेष्वेतेषु पञ्चमः ।
-पूर्व-पूर्वोपमर्देन पक्षाणाम् उपवर्णनात् ॥
-
-संशयोक्तिस् तु निश्चेतुम् अक्षमाणां न धीमताम् ।
-यत्र पूर्वोपमर्देन नानापक्षाः प्रकीर्तिताः ॥
-
-तत्र सर्वत्र चरमः सङ्ग्राह्य इति निर्णयः ।
-वाक्यान्वयाधिकरण-पक्षेष्व् अप्य् अत एव हि ॥
-
-सिद्धान्तश् चरमः पक्षः इति भाष्यादि-वेदिनः ।
-पतिर् एव जगद्धेतुः सर्व-पक्षेष्व् अथापि सः ॥
-
-पत्न्याः प्रीत्यै करोतीति सापि कारणम् इष्यते ।
-श्रीर् अण्वी प्रथम-पक्षे, विभ्वी च त्रिषु सम्मता ॥
-
-द्वितीयादि-त्रिके ऽन्योन्यं जीवाद्याख्या-कृतेः यथा ।
-गुणभावे पतीच्छावत् पत्नीच्छापि प्रयोजिका ॥
-
-उत नेति विवादस् तु त्रिक-पञ्चमयोर् मिथः" [^147_8] इति ॥
-
-[^147_8]: PM, Kārikā 147ff.
-
-चतुर्थ-पक्षोक्त-जगत्कारणत्वादि-ब्रह्मलक्षणन्तु पतिमात्रगोचरम्। अतः एव तस्य सर्वैश्वर्यं समाधिक-दरिद्रत्वञ्चेति यत् तद् इदं पञ्चम-पक्षे ऽप्य् अभिमतम् । अस्याः गुणभावः उभयेच्छासिद्धो नेति विचारे प्राक्तनेषु पक्षेषु पतिमात्रेच्छासिद्धत्व-वर्णनेन तद्विलक्षणोभयेच्छासिद्धत्व-मात्र-वर्णनाद् अस्याः गुणभावम् उभयेच्छाप्रयुक्तं केचिद् आहुर् इति, तत्र ब्रह्म-लक्षणभूत-कारणत्वानुक्तेश् च विभूतिद्वयशेषित्व-प्रधानप्राप्यत्वादीनां धर्मयोगे समाने लक्षणभूत-जगद्व्यापार-योगः किम् इति न स्याद् इत्याशङ्क्याकार-साम्ये ऽपि क्वचित् व्यापारो भिद्यते इत्यनेन परिहृत्य शास्त्रेषु अस्याः निखिल-जगत्कारणत्वस्य अनभिमतत्वात्, तथात्वे, 'पतिमात्रगोचरम्' इत्यनेन विरोधप्रसङ्गात्। अनुग्रहभूत-जगद्व्यापारान्वयस् तु अभिमतः एव, तस्य लक्षणाननुप्रविष्टत्वात्। चतुर्थ-पक्षे ऽपि श्रियो गुणभावस्य उभयेच्छासिद्धत्वम् इष्टम् एव। पत्युर् बुद्ध्यधीनस्यापि पत्न्याः गुणभावस्य उभयेच्छासिद्धत्वव्यपदेशस् तस्याः अपि तथैवेष्टत्वाविशेषाद् उपपद्यते इति गमनिका इति, सहारब्धे ऽपीत्यनन्तर-वाक्यत्वेन चतुर्थनिगमन-स्थले लक्ष्म्याः गुणभावस्य पतीच्छामात्रसिद्धत्व-वर्णनात्, तदुपमर्देन हि पञ्चम-पक्षस्य प्रवृत्तिः। दृश्यते हि गुणभावम् उभयेच्छाप्रयुक्तम्। केचिद् आहुर् इति लक्ष्म्याः गुणभावस्य उभयेच्छाप्रयुक्तत्वे सर्वेश्वरत्वादिवचनसाम्यं हेतुतयोपन्यस्तम् ; सर्वेश्वरत्वादिवचनञ्च भगवतः -
-
-"तमीश्वराणां परमं महेश्वरम्"[^147_9],
-"एष सर्वेश्वर एष भूतपतिर् एष भूतपालः"[^147_10],
-"सर्वेश्वरेश्वरः कृष्णः"[^147_11]
-
-[^147_9]: Sve. Up. VI. 7.
-
-[^147_10]: Br. Up. 4.4.22.
-
-[^147_11]: Harivamsha.
-
-इति। श्रियो ऽपि -
-
-"सर्वैश्वर्यगुणोपेता नित्यं तद्धर्मधर्मिणी"[^147_12],
-"अस्येशाना जगतो विष्णुपत्नी"[^147_13],
-"ईश्वरीं सर्वभूतानाम्" [^147_14]
-
-[^147_12]: Brahma Purana (quoted in CSB p. 4).
-
-[^147_13]: Tai. Samh. IV. 4.12.
-
-[^147_14]: Sri Sukta, Rk. 9.
-
-इत्यादिकं दृश्यते । तच् च वचनजातं श्रीपतिमात्रेच्छाधीन-गुणभावत्वेन न स्वास्यम् अर्हति। गुणभावमात्रानङ्गीकारे "ह्रीश् च ते लक्ष्मीश् च पत्न्याव्" [^147_15], "अस्येशाना जगतो विष्णुपत्नी"[^147_13],
-
-[^147_15]: Tai. Aranyaka 3.13.2.
-
-[[P148]]
-
-"साहं सत्तास्मीत्य् अहन्तास्मि भोक्तृतास्मि"[^148_1], "विष्णोः श्रीर् अनपायिनी", "विष्णोरेषा अनपायिनी", "मानेको देवदेवस्य महिषी शरणं व्रजेत्", "शेषित्वे परमः पुमान् कान्तस् ते पुरुषोत्तमः"[^148_2] -
-
-[^148_1]: Paushkara Samhita.
-
-[^148_2]: Catus's'lokibhasya p. 6.
-
-[^148_1]: Ah. Saṃhitā. IV. 78a.
-
-[^148_2]: VP. I. 9. 126
-
-"इह प्रपत्तिं प्रति विशेषणतया निर्देशिकम्"[^148_3] इति "यथाप्रमाणं पतिपारार्थ्यं सूचितम् - श्रीमच्छब्द-मुखेन स्वारसिकविशेषणभावः, तन्-पत्नीसम्बन्ध-कमल-तुल्यम्" इत्यादि-विशेषणभावः पारार्थ्यरूपः। "स्वतः श्रीस्त्वं विष्णोः स्त्वमसि"[^148_4] इत्याद्य्-अपर-शेषत्व-नियम-सिद्धार्थ-वचनानि च इति,
-
-[^148_3]: RTS, p. 578.
-
-[^148_4]: Stotraratna, Śl. 28.
-
-[^148_3]: Ibid.
-
-इत्यादि-श्रुति-स्मृति-सम्प्रदाय-देशिक-दिव्यसूक्ति-विरोधः स्यात्।
-
-श्रियः भगवद्-गुणभावस्य स्वेच्छामात्रसिद्धत्वाङ्गीकारे भगवतो निस्समाभ्यधिकत्व-विरोधः; भगवतः स्वेच्छ्या भागवतशेषत्ववत् श्रियो ऽपि स्वेच्छ्या भगवच्छेषत्व-स्वीकारेण तदत्यन्तसाम्यापत्तेः, पत्नीत्वादि-विरोधश् च स्यात्। शास्त्रसिद्धोभयेच्छाप्रयुक्तत्व-स्वीकारे तु नोक्तविरोधप्रसङ्गः। "गुणभावे" पतीच्छायाः प्रयोजकत्वाङ्गीकारेण श्रियो नात्यन्तसाम्यापत्तिः, स्वेच्छाया अपि प्रयोजकत्व-स्वीकारेण सर्वैश्वर्यादि-वचनविरोधः। केवलपरेच्छाप्रयुक्तत्व-स्वीकारे हि सर्वैश्वर्यविरोधो भवति, नोभयेच्छाप्रयुक्तत्वेन ।
-
-न च एवम्सति स्वव्यतिरिक्तसर्वनियमनसम्भवेन पतिवत् कथं सर्वैश्वर्याद्युपपत्तिः, पतिं प्रति नियमनासम्भवादद् इति वाच्यम्। देशिकैर् उक्तम् -
-
-"अन्योन्येच्छाविधातादि-निवृत्तौ तत्परत्वतः ।
-एककण्ठ्यम् अशेषाणां आगमानां भवत्वि"ति।[^148_5]
-
-[^148_5]: CSB, p. 19.
-
-न हि स्वव्यतिरिक्त-सर्वनियमनात्मकम् ऐश्वर्यं श्रियो विवक्षितम्, तस्या असम्भवात्, भगवद्विषये नियमनायोगात्, किन्तु स्वेच्छाव्यतिरिक्तानिवार्येच्छ्यात्मकम् ऐश्वर्यम् ; इदञ्च श्रियो ऽव्याहत्म् । ईश्वरेच्छ्या अपि तदिच्छायाः अनिवारणात्, भगवदिच्छाविरुद्धेच्छानुदयाच् च, भगवतो ऽप्य् एवंविधम् ऐश्वर्यं निष्प्रत्यूहम्। लक्ष्मीच्छ्या तदिच्छा-निवारणायोगात् परस्परमनःकान्ततया सामरस्ययोगेन परस्परेच्छाविघातप्रवृत्तेः सिद्धेः। एवं सति श्रियः सर्वैश्वर्यादि-प्रतिपादकागमानाम् ऐककण्ठ्यं सिद्धम् इत्येतत् सर्वम् अभिप्रेत्योक्तम् "सर्वैश्वर्य श्रुतेर्द्वयोः" इति। एवंविधम् ऐश्वर्यं चतुर्थपक्षे नाभिमतम्। तत्र पतिमात्रेच्छासिद्ध-गुणभाव-स्वीकारेण श्रियः पतीच्छामात्रनियाम्यत्वयोगेन सर्वैश्वर्यासिद्धेः । पञ्चमपक्षे तु उभयेच्छासिद्ध-गुणभाव-स्वीकारेण परेच्छामात्रप्रयुक्त-पारार्थ्ययोग-लक्षणैश्वर्यस्य सिद्धा सर्वैश्वर्यसिद्धेः। इत्थं चतुर्थपक्षविरुद्ध-सर्वैश्वर्यं पञ्चमपक्षम् अभिमतम्। श्रीमद्-गद्यभाष्ये ऽप्य् एवम् एव प्रदर्शितं सर्वैश्वर्यं कुह -
-
-[[P149]]
-
-"सर्वैश्वर्यगुणोपेता नित्यं तद्धर्मधर्मिणी"[^149_1] इत्यादिभिर् एतद्-सिद्धिः। अत्र परस्परेच्छाविधाताभावाद् ऐश्वर्यम् अनुरूपं शीलञ्च गुहादिषु रामस्येव, त्रिजटादिषु तस्याः अपि प्रसिद्धम्। भगवदभिमतानुरूपत्वे हि तस्यास् तेनेच्छाविधाताभावात् तद्विरुद्धेच्छाविरहाच् च इत्य् अप्युक्तम्। जगद्व्यापारानुप्रविष्ट-निखिल-जगन्नियमनात्मकम् ऐश्वर्यं क्वापि नोक्तं भवति।
-
-[^149_1]: CSB, p. 4.
-
-[^149_1]: STS. p. 37
-
-कारिकार्थ उच्यते - युद्ध इति चतुर्थपक्षसङ्ग्रहं द्योतयति। युद्ध इति ईशपत्नीत्वाद् ईशानावचनाद् अपि -
-
-"ईश्वरीं सर्वभूतानां"[^149_2], "अस्येशाना जगतो विष्णुपत्नी" [^149_3]
-
-[^149_2]: Sri Sukta, Rk. 9.
-
-[^149_3]: Tai. Samh. IV. 4.12.
-
-इति श्रुतिस्थ-स्त्रीप्रत्ययानुसारात्
-पुं-योगाद् आख्यायाम् [^149_4] इति ह्य् अत्र स्त्रीप्रत्ययोत्पत्तिः।
-विष्णुपत्नी "ह्रीश् च ते लक्ष्मीश् च पत्न्याव्" [^149_5] इति श्रुतेश् चेति भावः। इदम् अप्य् अत्र अभिप्रेतम्। यद्यपि नाम्नि तथा निर्वाहः, तथापि श्रुतौ न तथा स्यात्। 'सर्वभूतानाम्' इति षष्ठ्यन्वय-वैघट्य-प्रसङ्गात्। स्त्रीप्रत्ययस् तु बाहुलकेन नेयः। 'अस्येशाना' इति वाक्यं भूमिविषयकमपि भूमेलोक-विभूतित्वात् लक्ष्मीविषयत्वम् आवर्जनीयम्। तद् उक्तम् आचार्यैः - तद् अपि हि तद्-विभूतिभूत-भूमिविषयत्वात् तत्-पर्यवसाय्य् एव विभूतिद्वय-शेषित्व-मात्रेण ईश्वरकोटिता इति। मात्र-शब्देन निखिल-जगद्व्यापारानुप्रविष्ट-निग्रहानुग्रहात्मक-नियमन-व्यावृत्तिः। अनुग्रहात्मक-जगन्नियमनशालित्व-विभुचेतनत्व-निरुपाधिक-शेषित्वादिकम् अप्य् अत्राभिमतं मूले 'अनादि'-शब्दोपादानात् । एवम् ईश्वरकोटित्वे अस्याः नारवर्गेषु कथं पुनः पाठोपपत्तिर् इत्यत आह - "गद्ये ऽस्याः नारवर्गेषु पाठः पारार्थ्यमात्रतः" इति। इदम् अत्र विवक्षितम् -
-
-[^149_4]: Astadhyayi 4.1.14.
-
-[^149_5]: Tai. Aranyaka 3.13.2.
-
-"श्रियः पतिम् इत्य् उक्ते ऽपि तस्याः नित्यपारार्थ्य-व्यपदेशेन कृत्य-महिमत्वं सूचितम् ।"[^149_6]
-
-[^149_6]: RTS, p. 496.
-
-अस्याश् चेश्वरपारार्थ्यम् इत्य् आदि व्याख्यातम्। "पञ्चस्वेतेषु पक्षेषु" इत्येतद् अभिप्रेत्य आह - प्रमाणवान् एक एवेत्यादि प्रमाणत्वे प्रमाणवत्त्वं दर्शयति - "पूर्वपूर्वोमर्देन पक्षाणाम् उपवर्णनात्" । एवं निर्णयसम्भवे चतुःश्लोक्यधिकारे "इहैवं क्वचिद् अंशे तु संशये ऽपि विपश्चिताम्" इति संशयोक्तिः कथं भवेद् इत्यत्र आह - "संशयोक्तिस् तु निश्चेतुम् अक्षमाणां न धीमताम्" इति। उक्तप्रकारेण निश्चेतुम् अक्षमाणां इत्यर्थः, न धीमताम् इत्युक्तप्रकारेण, निश्चेतुं क्षमाणां असंशयोदय इत्यर्थः। पूर्वपूर्वोपमर्देन पक्षवर्णनमात्रेण पञ्चमपक्षप्रामाण्यनिश्चयः कथं स्याद् इत्यत आह - यत्र पूर्वोपमर्देन नानापक्षाः प्रकीर्तिताः तत्र सर्वत्र चरमः सङ्ग्राह्य इति निर्णयः, प्रमाणतया सङ्ग्राह्य इत्यर्थः। कुतस्त्यो ऽयम् निश्चय इत्यत आह -
-
-"वाक्यान्वयाधिकरणे भाष्यादिष्व् अत एव हि"[^149_7] "सिद्धान्तश् चरमः पक्षः" इति "भाष्यादि-वेदिनः"[^149_8]
-
-[^149_7]: Sri Bhashya I.4.17.
-
-[^149_8]: Ibid.
-
-[[P150]]
-
-इति प्रतिज्ञासिद्धेर् लिङ्गम् आश्मरथ्यः,[^150_1] उत्क्रमिष्यत एवम्भावाद् इत्यौडुलोमिः,[^150_2] अवस्थितेर् इति काशकृत्स्नः [^150_3] इति त्र्याणां सूत्राणां वाक्यान्वयाधिकरणे पूर्वपूर्वोपमर्देन उत्तरोत्तरपक्षवर्णनं दृश्यते। तथा च भाष्यं, मतान्तरेणापि जीवशब्देन परमात्माभिधानोपपादनायाह - "प्रतिज्ञासिद्धेर् लिङ्गम् आश्मरथ्यः" इति।
-
-[^150_1]: Br. Sū. I. 4.19.
-
-[^150_2]: Ibid., I. 4.20.
-
-[^150_3]: Ibid., I. 4.21.
-
-एकविज्ञानेन सर्वविज्ञानप्रतिज्ञासिद्धेर् इदं लिङ्गं यज् जीवात्मशब्दैः परमात्मनो ऽभिधानम् इति आश्मरथ्य आचार्यो मन्यते स्म, इत्युत्क्रम्य, "जीवात्मनो ब्रह्मकार्यत्वेन ब्रह्मणैक्यं मन्यते स्म, अवगम्यते। अतो जीवशब्देन परमात्मनो ऽभिधानम्" इति प्रथमपक्षम् उपसंहृत्य, "उत्क्रमिष्यत एवम्भावाद् इत्यौडुलोमिः" [^150_4] यदुक्तं जीवस्य ब्रह्मकार्यतया ब्रह्मणैक्येन एकविज्ञानेन सर्वविज्ञानप्रतिज्ञोपपादनार्थं ब्रह्मणो जीवशब्देन प्रतिपादनम् इति तद् अयुक्तम् !
-
-[^150_4]: Sri Bhashya I. 4.20.
-
-"न जायते म्रियते वा विपश्चित्" [^150_5] इत्यादिना अजत्वश्रुतेः। जीवानां प्राचीनकर्मफलभोगाय जगत्सृष्ट्यभ्युपगमाच् च अन्यथा विषम-सृष्ट्य्-अनुपपत्तेश् च। ब्रह्मकार्यस्य जीवस्य ब्रह्मभावापत्तिलक्षणमोक्ष आकाशादिवद् अवर्जनीय इति तदुपायविधानानुष्ठानानानर्थक्यप्रसङ्गाच् च। घटादिवत् कारणप्राप्तौ विनाशरूपत्वेन मोक्षस्य अपुरुषार्थता च। जीवात्मनः उत्पत्तिप्रलयवादोपपत्तिर् उत्तरत्र प्रपञ्चयिष्यते ।
-
-[^150_5]: Kathopanisad 2.18.
-
-अत एव "एष सम्प्रसादो ऽस्माच् छरीरात् समुत्थाय परं ज्योतिर् उपसम्पद्य स्वेन रूपेण अभिनिष्पद्यते" [^150_6] "यथा नद्यः स्यन्दमानाः समुद्रे ऽस्तं गच्छन्ति नामरूपे विहाय, तथा विद्वान् नामरूपाद् विमुक्तः परात्परं पुरुषम् उपैति दिव्यम्" [^150_7] इति।
-
-[^150_6]: Chand. Up. 8.12.3.
-
-[^150_7]: Mundaka Up. 3.2.8.
-
-प्रथमपक्षम् उपसंहृत्य उत्क्रमिष्यतः परमात्मभावात् जीवशब्देन परमात्मनो ऽभिधानम् इत्यौडुलोमिराचार्यो अमन्यत इत्यनन्तरम् औडुलोमिपक्षम् उपकल्प्य "अवस्थितेर् इति काशकृत्स्नः । यदुक्तं उत्क्रमिष्यतो जीवस्य ब्रह्मभावात् ब्रह्मणस् तच्छब्देनाभिधानम् इति तद् अप्य् अयुक्तं, विकल्पासहत्वात्। अस्य जीवात्मन उत्क्रान्तः पूर्वम् अनवभावः किं स्वाभाविकः उत औपाधिकः, तत्रापि पारमार्थिको ऽपारमार्थिको वेति। स्वाभाविकत्वे ब्रह्मभावो नोपपद्यते। भेदस्य स्वरूपप्रयुक्तत्वेन स्वरूपे विद्यमाने तदनपायात्। अथ भेदेन सह स्वरूपम् अपि नश्यति, तथा सति विनष्टत्वाद् एव तस्य न ब्रह्मभावः। अपुरुषार्थत्वादिक्षतिप्रसङ्गाच् च" इत्यादिभिः औडुलोमिपक्षं निराकृत्य अनन्तरम् "अनेन जीवेनात्मनानुप्रविश्य"[^150_8] "य आत्मनि तिष्ठन्"[^150_9]
-
-[^150_8]: Chand. Up. 6.3.2.
-
-[^150_9]: Br. Up. 3.7.22.
-
-[[P151]]
-
-"यस्यात्मा शरीरं य आत्मानमन्तरो यमयति स त अन्तर्याम्यमृतः"[^151_1] "यो ऽक्षरमन्तरे सञ्चरन् यस्याक्षरं शरीरं यमक्षरं न वेद एष सर्वभूतान्तरात्मा अपहतपाप्मा दिव्यो देव एको नारायणः"[^151_2] "अन्तः प्रविष्टः शास्ता जनानां सर्वात्मा"[^151_3] इति स्वशरीरभूते जीवात्मनि आत्मतया अवस्थितः, जीवशब्देन ब्रह्मप्रतिपादनम् इति काशकृत्स्न आचार्यो मन्यते स्म इत्यादि प्रतिपाद्य काशकृत्स्नीयम् एव मतं सूत्रकारः स्वीकृतवान् इत्येतद् वाक्यान्वयाधिकरण इति श्लोके विवक्षितं, तत्र प्रमाणवत्तया चरमपक्षस्वीकारो दृश्यते, तन्-न्यायेनात्र पञ्चमपक्षस्वीकार इति भावः। जगत्कारणब्रह्मलक्षणन्तु पतिमात्रगोचरम् इत्यस्य पञ्चमपक्षे ऽप्य् स्वीकृतत्वाद् आह -
-
-[^151_1]: Br. Up. 3.7.22.
-
-[^151_2]: Subala Up. 7.
-
-[^151_3]: Taittiriya Aranyaka 3.11.1.
-
-पतिर् एव जगद्धेतुः सर्वपक्षेष्व् अथापि सः ।
-पत्न्याः प्रीत्यै करोतीति सापि कारणम् इष्यते ॥
-
-इति। ब्रह्म-लक्षण-भूत-जगत्कारणत्व-योगः श्रीमतो नारायणस्यैव । विशेषण-भूतायाः श्रियस् तु अनुग्रहैक-स्वभावतया निग्रहानुग्रहघटित-कृत्स्न-जगद्व्यापारात्मक-ब्रह्मलक्षण-योगो नास्ति इति भावः। अनुग्रहात्मक-जगद्व्यापारस् तु न विरुध्यते। निखिल-जगद्व्यापार-सामर्थ्यम् अपि तथा न विरुध्यते, "सर्वपक्षेष्व् अथापि" इति लक्षणभूत-जगत्कारणत्वं पञ्चस्वपि पक्षेषु पत्युरेवेत्यव्याहतम्। अथापि विशेषणतया स्वीकृतत्वेन श्रियः चतुर्थ-पञ्चम-पक्षयोः जगद्व्यापारान्वये वक्तव्ये वस्तुस्वभावपर्यालोचनया अनुग्रहात्मक-जगद्व्यापारयोगो ऽपि निग्रहात्मक-जगद्व्यापारयोगेन ब्रह्ममात्रपर्यवसायी। कृत्स्न-जगद्व्यापारयोग इति चतुर्थ-पञ्चम-पक्षयोर् निश्चयः। इतरेषु पक्षत्रयेषु श्रियः ईश्वरत्व-मात्राङ्गीकारेण विशेषणत्वानीकारेण च जगद्व्यापार-कथैव नास्तीति 'अथापि' इति शब्दप्रयुञ्जानस्य भावः। एवं सति कृत्स्न-जगद्व्यापार-कारणत्वेन शास्त्रेषु कथं व्यवहार इत्यत्र आह - "पत्न्याः प्रीत्यै करोतीति सापि कारणम् इष्यते" इति -
-
-"यस्या वीक्ष्य मुखम्"[^151_4]
-
-[^151_4]: Sri Stava, Sl. 1.
-
-"देवि ते विहृतये सङ्कल्पमानः प्रियः"[^151_5]
-
-[^151_5]: SGRK, Sl. 19.
-
-"श्रियः त्वत्संप्रीत्यै विहरति हरौ"[^151_6]
-
-[^151_6]: Sri Stuti, Sl. 9.
-
-इत्यादिकम् अत्र विवक्षितम् । श्रियः उभयेच्छासिद्ध-गुणभावः पञ्चमपक्षार्थतया अभिप्रेतम् इति उक्तम् अर्थं हृदीकुर्वन् प्राक्तनेषु चतुर्षु पक्षेषु अनुगतम् अननुगतञ्चार्थं दर्शयति -
-
-[[P152]]
-
-श्रीर् अण्वी प्रथम-पक्षे, विभ्वी च त्रिषु सम्मता ।
-द्वितीयादि-त्रिके ऽन्योन्यं जीवाद्याख्या-कृतेः यथा ॥ १५२ ॥
-
-गुणभावे पतीच्छावत् पत्नीच्छापि प्रयोजिका ।
-उत नेति विवादस् तु त्रिक-पञ्चमयोर् मिथः ॥ १५३ ॥ इति ।[^152_1]
-
-[^152_1]: PM, Kārikā 152-153.
-
-अणु-जीवत्वं श्रियः प्रथमपक्षम् अभिप्रेतम् इत्यर्थः। जीवत्वं ह्य् अणुत्व-व्याप्तं, क्वचिद् जीवे तन्-निवृत्ताव् अतिप्रसङ्गः "यथा सर्वगतो विष्णुः" [^152_2] इत्यादि-व्याप्ति-वचनं "सौम्यासौम्यैः जगद्रूपैस् त्वयैतद् देवि पूरितम्" [^152_3] इत्युक्त-सङ्ख्यात-विग्रह-सम्बन्धाभिप्रायं स्यात् इति प्रथमपक्ष-वर्णना।
-
-[^152_2]: VP. I. 8.17.
-
-[^152_3]: Ibid., I. 9.121.
-
-"विभ्वी च त्रिषु सम्मता" इति - द्वितीयपक्षे श्रियो विभुत्वम् अभिमतं जीवत्वे ऽप्य् अस्याः विभुत्वं न विरुध्यते जीव-विषयाणुत्व-श्रुतिर् हि न सर्वजीवव्यापिनी, तत्तत्-प्रकरण-सन्निहितेषु बद्धेष्व् एव तत्प्रवृत्तेर् इति हि द्वितीय-पक्ष-स्थितिः। तृतीय-पक्षे मध्यमकोटिता श्रियः। तत्रापि विभुत्वं - अस्याः चेतनत्वाद् अचिदन्यत्वं, विभुत्वाद् जीवान्यत्वं पारतन्त्र्याद् ईश्वरान्यत्वञ्च इति हि तत्पक्ष-प्रतिपादनं च। चतुर्थे पक्षे ईश्वरकोटित्वेन श्रियः विभुत्वम् अप्य् अभिमतम्। "स्वरूप-स्थितिर् एवमस्तु, तथापि सेयम् ईश्वरकोटिः"[^152_4] इति तत्पक्षोपपादनम्। स्वरूपस्थितिरेवमस्तीत्यनेन विभुत्वम् अप्युक्तं भवति। पूर्वस्मिन् पक्षे चेतनत्व-विभुत्व-पारतन्त्र्यैः किल अचित्-जीवेश्वरान्यत्वम् उक्तं लक्ष्म्याः, तथाविध-धर्म-योगो ऽपि "एवम्" शब्देन परामृश्यते। एवं त्रिष्वपि पक्षेषु लक्ष्म्यां विभुत्वम् अव्याहतम् इति भावः।
-
-[^152_4]: CSB, p. 18.
-
-"द्वितीयादि-त्रिके ऽन्योन्यं जीवाद्याख्या-कृतेः यथा" इति। द्वितीयपक्षे विभुत्वे ऽपि पूर्वोक्त-रीत्या जीव-पदवाच्यता नास्ति, किन्तु मध्यमपदवाच्यता पूर्वोक्तोपपत्तेर् इति द्वितीय-तृतीय-पक्षयोर् यथा विरोध इत्यर्थः। चतुर्थे ऽपि पक्षे विभुत्वेन सह लक्ष्म्याः ईश्वरपदवाच्यता प्रमाणानुसारात् न मध्यमपदवाच्यता। तथात्वे प्रमाणाभावात्। भगवत्पारतन्त्र्ये ऽपि जगच्छेषित्व-सम्भवात् लक्ष्म्या इति मध्यमेश्वर-समाख्ययोर् यथा विरोधः। एवम् अभिप्रेत्योक्तम् "द्वितीयादि-त्रिकेत्यादि"। अस्मिन् पक्षे सर्वशेषित्व-सर्वनियन्तृत्वादिकं भगवतः। श्रियस् तु तदितर-सर्वशेषित्व-सर्वनियन्तृत्वादिकम् इति विभागः। अत्र सर्व-नियमन-सामर्थ्यं श्रियः सम्भवति। सृष्ट्यादिरूप-निग्रहानुग्रहात्मक-कृत्स्न-नियमनायोगात् सामर्थ्यम् अभिप्रेत्य जगन्नियन्तृत्वादि-वादः; अनुग्रहात्मक-नियमनम् अभिप्रेत्य वा जगन्नियन्तृत्व-विवादः। तथैवोक्तम् अस्मत्-स्वामिभिः - "मित्रम् औपयिकं कर्तुम्" [^152_5] इत्यादिना सामर्थ्यरूपं नियन्तृत्वम् इत्य् अप्य् अनुश्रुतम्। "शक्तिः श्रियो ऽस्तु नेच्छा"[^152_6] इति। श्रीनिष्ठातिशयजातं सर्वं पतिमात्रेच्छासिद्ध-गुणभावतया, त्रिषु पक्षेषु स्वतन्त्र-पति-नित्येच्छ्या सिद्धम्। एवमुक्तेश् च चतुर्भिरपि पक्षैः सर्वैश्वर्यं भगवत्य् एवेति सिद्धम्। एवं चतुष्वपि पक्षेषु पूर्वपूर्वपक्षस्य उत्तरोत्तरपक्षेण विरोधो दृष्टः। विभुत्वाद्यनुगतार्थयोगो ऽपि। एवं पञ्चमपक्षेण साकं चतुर्थपक्षस्य कथं विरोध इति विमर्शे चतुर्थपक्षे पतिमात्रेच्छासिद्ध-गुणभाव-स्वीकारेण, न सर्वैश्वर्यश्रुति-स्वारस्यानुरोधः। पञ्चमपक्षे तु उभयेच्छासिद्ध-गुणभाव-स्वीकारेण सर्वैश्वर्यश्रुति-स्वारस्यानुरोधः। इत्थं चतुर्ष्वपि प्राक्तनेषु पक्षेषु श्रियः अणुजीवत्व-विभुत्व-मध्यमकोटि-स्वीकारेण श्रियः ऐश्वर्यस्य सर्वथानङ्गीकारेण सुतरां पतिमात्रविश्रान्ततया सर्वैश्वर्यस्य
-
-[^152_5]: Rāmāyaṇa, Sundarakāṇḍa, 21.19.
-
-[^152_6]: PM, Kārikā 41.
-
-[[P153]]
-
-पतिमात्रेच्छासिद्ध-गुणजीवभावत्वम् अव्याहतम्। श्रियः "अतः गुणभावः केवलं पतीच्छासिद्धः श्रियः, उत उभयेच्छासिद्धः" इति विवादः प्राक्तनपक्षैः समं, पञ्चमपक्षस्य विरोधः स्पष्ट एव "उत नेति विवादस् तु त्रिक-पञ्चमयोर् मिथः" इत्युक्तिः प्रथमपक्षस्य अणुजीववादस्यात्यन्ताप्रामाणिकतया पक्षकोटिनिवेश एव न सम्भवतीति धिया प्रवृत्ता। तथा च पञ्चमपक्षस्य बहुप्रमाणानुगुण्येन चतुर्थपक्षस्य तथाविधत्वाभावेन प्राक्तनपक्षत्रयस्य प्रमाणमात्रानुगुण्याभावेन उपपत्तिविरोधेन च पञ्चमपक्षार्थ एव स्वीकार्य इति आचार्याणां हृदयम् अभिप्रेत्योक्तं - "सिद्धं तदुभयेच्छातः सर्वैश्वर्य श्रुतेर्द्वयोः" इति।
+वक्तुम। युष्माभिरनभ्युपगमात् अभ्युपगमे चैत्यादिनोक्त दूषणमपि दृशेत्सारितम् । निग्रहघटित जगद्व्यापारेषु भगवत्कर्तृ‌क तथाविध सहकारित्वस्यार्थबाधेन वक्तुमशक्यत्वात् । निग्रह- रहितत्वाच्छ्रियः मुष्माभिरनभ्युपगमादित्येतद् अत्यन्तापहार तथाविध सहकारित्वाभ्युपगमे सति भवतां तथाभिधानम् । न हि युष्माभिः कृत्स्न जगद्व्यापारेषु भगवना क्रियमाणेषु श्रिय चक्रादिवत् सहकारित्वं स्वीकृतम् । तथाविध व्यापारेषु श्रियस्सामर्थ्यमात्र स्वीकाशत | अभ्युपगमे चेतनगतस्य तस्य कर्तृत्वपर्यवसानेन अस्मन्मत प्रवेशाप-तेरित्येतदप्य नुपपन्नतरम्। न हि निखिल जगद् व्यापाराश्रयत्व लक्षणं कर्तृत्वं नियो अस्तीति भवन्मतम्। किन्तु सामर्थ्यमात्रमा इति हि मनम्, येनास्मन्मत प्रवेशापत्तिरिति दूषणं स्यात् श्रियः :कृत्स्न जगद्व्यापारान्वयस्तु देशिकाभिमतो वर्णितः प्राक् बहुषु स्थलेषु अस्माभिः । अतः श्रीमन्न्यायसिध्दाञ्जने 'जगत्कारणत्व शेषित्वेत्यारभ्भ 'सिद्धमित्यन्तेन यदभिहितं, तत्र भवद्भिः जगत् कारणत्व श्रियोऽ स्तीति वर्णन न संभवति । भव‌द्भिः जगज्ज कत्व सामर्थ्य मात्र प्रतिपादनार्थं श्रियः : अस्मदाचार्यैस्तु तथा म पादने न सम्भवति । कुत: ? पितृत्व पर्यायतथा जनकत्व वर्णनात अतस्सिध्दाञ्जनस्थाचार्य दिव्य सूक्त्यर्थ निरूपणम् अस्मदाच कृतमेव सुशोभनम् नान्यदिति सिध्दम्।
 
 यद् अप्युक्तम् अन्यैः[^153_1] - "देण्याम् ईश्वरत्वम् अनिच्छतां तु" इत्यादि-वचनं नास्मद्-आचार्य-ग्रन्थे प्रभवति - "ईशानावचनादपि, सिद्धं तदुभयेच्छातस् सर्वैश्वर्यश्रुतेर् द्वयोः" इत्यादिभिः देव्याम् ईश्वरत्वस्य बहुषु स्थलेषु वर्णनात् तद्-ग्रन्थे। अतः "श्रिया सह तु दाम्पत्यम्" इति ग्रन्थविरोधलक्षण-दूषणकथने दूरतो निरस्तम्। "तत्र हि" इत्य् आरभ्य "धारकत्वादिभिः भगवत एव ईश्वरत्वम्, इतरस्य तु सर्वस्य धार्यत्व-नियाम्यत्वादिभिर् अनीश्वरत्वम्" इति निष्कर्ष-कथम् अपि न सम्भवति। एवं ह्य् आचार्य-श्रीसूक्तिः सिद्धाञ्जनस्था - "ततस् सिद्धं सूक्ष्म-चिदचिद्वस्तुशरीरकं जगदेककारणं ब्रह्मैव स्थूल-चिदचिद्वस्तुशरीरतया परिणमतीति वेदान्ताः प्रतिपादयन्ति। तेन च तद्व्यतिरिक्तस्य निखिलस्य आधाराधेयभावेश्वरेशितव्यत्व-
 
@@ -4464,29 +4021,15 @@ The last line is quoted by Manidipikā, p. 93.
 
 [^153_1]: NS., p. 364
 
-[[P154]]
+[[P146]]
 
 शेषशेषित्व-शरीरशरीरित्व-कार्यकारणभावादयो यथा-यथं ग्राह्याः"[^154_1] इति। अन्न सूक्ष्म-चिदचिद्विशिष्टस्य ब्रह्मणः कारणता, स्थूल-चिदचिद्विशिष्टस्य ब्रह्मणः कारणता, कार्यताञ्च प्रतिपाद्य "तेन चे"त्यादिना नित्यमुक्त-नित्यविभूतिसाधारण्येन कथं कार्यता ? यद्यपि भाष्यादिषु वियदादेः आत्मनाञ्च स्वरूपान्यथाभाव-स्वभावान्यथाभावाभ्यां कार्यताप्रकारो निरुक्तः, नित्यमुक्त-साधारण्येन कार्यताप्रकारो न स्पष्टतरम् उक्तः इति हृदि निधाय भाष्यादिभावस्थकार्यताप्रकारस् तेषां वर्ण्यते। तथा चाधाराधेयभावादि-निबन्धन-शरीरशरीरिभावप्रयोज्यकार्यकारणपरत्व-प्रतिपादनप्राधान्येन, तन्-निबन्धन-कार्यता नित्यमुक्तादिष्व् अपि भवतीति, कृत्स्नस्य ब्रह्मव्यतिरिक्तस्य कार्यता निरुक्ता भवतीति नास्य प्रकरणस्य ब्रह्मव्यतिरिक्तस्य अनीश्वरत्वप्रतिपादनपरत्वम्, किन्तु ब्रह्मव्यतिरिक्तस्य कृत्स्नस्य तच्छरीरतया तत्कार्यताप्रतिपादनपरत्वम् एव इति । तथा च श्रियः अनीश्वरत्वे "ईश्वरी सर्वभूतानाम्" इत्यादि-ग्रन्थप्रवृत्तिर् नोपपद्यते, येन भवदुक्त-रीत्या "श्रिया सह तु" इत्यादि-ग्रन्थप्रवृत्तिः स्यात्। तथा च सति कथं "श्रिया सह तु" इत्यादि-ग्रन्थप्रवृत्तिर् इति चेद् उच्यते - धार्यत्व-नियाम्यत्व-निबन्धन-शरीरता-प्रयोज्यकार्यतायाः श्रियो ऽपि भावात्, भगवतः श्रियस् साम्यैक्य-शक्तित्वादिकं कथं घटत इति शङ्कायाम् "श्रिया सह तु दाम्पत्यम्" इति ग्रन्थप्रवृत्तिः । अत्र 'तु' शब्दः वैषम्यद्योतकः। वैषम्यञ्च शरीरताप्रयोज्यकार्यताकानीश्वरव्यावृत्तजगज्जनकत्वाद्याकारेण वक्ष्यमाणेन प्राधान्यद्योतनार्थं विशेषतः उपादत्ते -
 
 [^154_1]: NS, p. 360.
 
-[[P155]]
-
-"श्रिया सह तु" इति । अयं चार्थः श्लोकव्याख्यानावसरे प्राग् अपि प्रपञ्चितो ऽस्माभिः। अनेन 'तु' वैषम्येण ईश्वरत्वं व्याख्यातं भवति। न च भगवदपेक्षया कार्यत्वे कथम् ईश्वरत्वम् इति वाच्यम्। भवतु जगदपेक्षया ईश्वरत्वं, भगवदपेक्षया कार्यता च, विरोधाभावात्, भगवच्छरीरत्व-निबन्धनत्वात् कार्यतायाः। भगवच्छरीरतायाश् च कण्ठरवेणास्मिन्न् एव न्यायसिद्धाञ्जने स्पष्टतया अभिधानात्। न च कार्यत्वेन अनीश्वरता लब्धव्या इति वाच्यम्। आगमविरोधेन अनुमानाप्रवृत्तेः। "ईश्वरीं सर्वभूतानाम्"[^155_1], "अस्येशाना जगतः"[^155_2] इत्येवंविधागमानां भक्त्या अन्यथा निश्चये द्रव्यत्व-सर्वगतत्वादिभिः आकाश-नित्यतानुमानप्रवृत्तिः स्यात्। तथा चास्मिन् श्लोके - दाम्पत्यानुगुणैः जगज्जनकत्वादि-धर्मैः साम्यैक्य
-
-## ??
-
-## ??
-
-जगज्जनकत्वादिनिः साम्येऽव्यादिनिर्वाहोऽप्युपपादानार्थं हि ‘श्रिया-सहत्वित्यादि ग्रन्थ प्रवृत्तेरिति। न च यत्रः, ‘देव्यामीश्वर मानिच्छतां तु’ इत्यादि वचनं नास्मदाचार्य ग्रन्थे प्रभवति। ‘ईशाना वचनदापि, सिद्धं तद्भवेच्चात् स्वामि वैष्णवंश्वरं’ श्रुते दुर्योः इत्यादिनिः देव्यामीश्वरत्वस्य बहुषु स्थलेषु वर्णितत्वान्न ग्रन्थे। अतः, ‘श्रिया सहत्विति’ ग्रन्थविरोध लक्षण दूषणं दुर्वा रमेवास्त्विति। ‘तत्र हि’ इत्यारभ्य धारकत्वादिभि भगवत् एवेश्वरेत्यन्तु सर्वेश्वरत्व नियाम्यत्वादिभिरनी-श्वरत्वमिति निष्कर्षार्थकमपि न संभवति। एवं स्वाचार्यश्रीसूक्तिः ‘सिद्धान्तस्था- ततस्सिद्धं भूमपि चिद्स्तु शारीकत्वं गदकारणाः ब्रह्मैव स्थूल चिदचिद्विशिष्ट शारीरतया परिणमतीति वेदार्थः प्रतिपाद्ययन्ति। तेन च तद्द्वयतिरिक्तस्य निखिलस्याधोयभावेरवरेशितव्यत्व
-
-[[P146]]
-
-शेषित्व-शारीरत्व-कार्यकारणाभावयो यथा प्रथमं ग्राह्य” इति। अत्र सूक्ष्म चिदचिद्विशिष्टस्य ब्रह्मणः → कार्यतास्तु प्रतिपाद्य् ‘तेन चे’त्यादिना नित्यमुक्तातिरिक्त निखिलं स्वाधारेत्वेन कथं कार्यता? यद्यपि भाष्यादिषु वियदादेरमन्य स्वरूपायथ्याभाव स्वभावान्यथा भावार्थ कार्यता प्रकारो न स्पृष्टतरमुक्त इति हि विधान्त भाष्यदि भावस्य कार्यता प्रकारस्तेषां वर्ण्यते। तथा चाधारे भावादि निबन्धन शारीरशरीरिभाव प्रयोज्यकार्य कारणपरत्व प्रतिपादन प्राधान्येन, तन्निबन्धन कार्यता नित्यमुक्तादिष्वपि भवतीति, कृत्स्नस्य ब्रह्मण्यतिरिक्तस्य कार्यता निरूक्ता भवति। नित्य प्रकरणस्य ब्रह्मव्यतिरिक्तस्यस्वतन्त्रस्य तत्कार्यत्व प्रतिपादनपरत्वमेवेति। तथा च श्रियोऽपि नश्वस्त्वे ‘ईश्वरी’ सर्वभूतानमित्यादि ग्रन्थप्रवृत्तिः स्यात्। तथा च सति कथं ‘श्रिया सहत्वित्यादि ग्रन्थ प्रवृत्तितिरोधेऽपि -धार्मविन्प्राय निबन्धनशारीता प्रयोऽन्य कार्यतायाः श्रियोऽपि भावत्, भ्रियम्साम्यैक्य इति स्फुटितं कथं घटत इति शङ्क्यम्। श्रि सहत्वित्यादि ग्रन्थ प्रवृत्तिः। अत्र तु’ शब्दो वैषम्यद्योतकः। वैषम्यं च शारीरता प्रयोऽन्य कार्यताका नीश्वरयाश्रुत जगत्प्रण कलायोक्तरेण वक्ष्यमाणेन तथा विशेषतः उपपा
-
 [[P147]]
 
-श्रिया सहत्विति। अर्थचर्चः कल्पेत्यारभ्यानवसरे प्रागपि प्रपञ्चितोऽस्माभिः। अनेन तु वैषम्येऽस्मिन् स्वस्वतिं विवृण्वतं भवति। न च भगव-दुपेक्षया कार्यत्वे कथं ईश्वरत्वमिति वाच्यम्, भवदुपेक्षया कार्यता-न्च; विरोधाभावात्, भगवत्प्रेरण निबन्धनत्वात् कार्यतायाः। भवानपीश्वरतायाञ्च कण्ठरवेणोन्मिश्रत्वेन न्यायसिद्धान्जने स्पष्टतरैश्वर्य्याधानात्। न च कार्यवेनानीश्वरता प्रिय उन्नीत इति वाच्यम्। आमगिरयोनानानुमुक्ते। ‘ईश्वरी’ सर्वभूतानाम्’, ‘अस्येशना जगतः’ इत्येवं विधानामानीश्वरं अन्यथा निरन्वय सर्वगतत्वादिभिरप्रकाशात्महूनि स्यात्। तथा चास्मिन्नुक्तार्थे ‘दाम्पत्यमुक्तेः जगत्प्रश्नकात्वादि धर्मः साम्येऽव्याप्तित्वादि गिरि निर्वाह उक्तो भवति। तदिदं सर्वमभिप्रेत्यास्मदाचार्यैरुक्तम् -
+"श्रिया सह तु" इति । अयं चार्थः श्लोकव्याख्यानावसरे प्राग् अपि प्रपञ्चितो ऽस्माभिः। अनेन 'तु' वैषम्येण ईश्वरत्वं व्याख्यातं भवति। न च भगवदपेक्षया कार्यत्वे कथम् ईश्वरत्वम् इति वाच्यम्। भवतु जगदपेक्षया ईश्वरत्वं, भगवदपेक्षया कार्यता च, विरोधाभावात्, भगवच्छरीरत्व-निबन्धनत्वात् कार्यतायाः। भगवच्छरीरतायाश् च कण्ठरवेणास्मिन्न् एव न्यायसिद्धाञ्जने स्पष्टतया अभिधानात्। न च कार्यत्वेन अनीश्वरता लब्धव्या इति वाच्यम्। आगमविरोधेन अनुमानाप्रवृत्तेः। "ईश्वरीं सर्वभूतानाम्"[^155_1], "अस्येशाना जगतः"[^155_2] इत्येवंविधागमानां भक्त्या अन्यथा निश्चये द्रव्यत्व-सर्वगतत्वादिभिः आकाश-नित्यतानुमानप्रवृत्तिः स्यात्। तथा चास्मिन् श्लोके - दाम्पत्यानुगुणैः जगज्जनकत्वादि-धर्मैः साम्यैक्य
 
 आधेयत्वादिभिर्लक्ष्याः शरीरत्वेन कार्यता। साम्याहो नेति शङ्क्यथा मुक्तो निर्वाइकऽग्रहः॥इति।
 
@@ -4540,24 +4083,37 @@ The last line is quoted by Manidipikā, p. 93.
 
 गाणोपन्यासः कृतः। तथा च – विष्णुचेतनत्व निरूप्याधिकशोभितत्व-लक्षण हीदिरूपत्वं विभूतिद्वय नियन्तृत्व लक्षणेश्वरत्वमाचार्ययोक्त-प्रकारेण अभ्युपगच्छन्तो वदतो भगवन्मात्रनिष्ठज्ञान स्वैकदेशभूत व्यावृत्तिमङ्गः कुर्वन्मतीयक व्यापकत्वमित्यभ्युपगच्छताचार्यैः कृते व्याख्यानुरोधेनापि सिद्धान्तं तात्पर्य वर्णनेनैव सुष्ठु। नान्यदिति सिद्धम्।
 
+[^149_1]: STS. p. 37
+
+[^148_3]: Ibid.
+
+[^148_2]: VP. I. 9. 126
+
+[^148_1]: Ah. Saṃhitā. IV. 78a.
+
+[^147_2]: STS., p. 37
+
+[^147_1]: See p. 99 of the PM text.
+
 [^154_2]: Ibid.
 
 [^153_3]: NS, p. 360.
 
 [^153_2]: PM, Kārikā 147.
+</details>
 
-[^144_3]: Sriguṇaratnakośa 34.
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
 
-[^144_2]: Srirangarajastava II. 44.
+Editorial limitation — commentary passage not securely recoverable: Neither supplied witness prints a separately numbered root stanza for this verse; its mūla is supplied from the separate root edition. The uploaded transcript is disrupted at this point. It jumps from discussion of the preceding mūla into a long, partially corrupt insertion, and the commentary corresponding specifically to this numbered verse cannot be unambiguously separated from later material. The root verse above is preserved from the reference edition and translated; no complete translation of Śrīśaileśa's commentary is claimed here.
 
-[^144_1]: Śrīstava, Śl. 1.
+[Sanskrit restoration note: the Sanskrit text and commentary for verse 74 above (pp. 121–155, including the proofread P145–147 transition) have been restored from raw.txt and the displaced proofread lines.]
 </details>
 
 </details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
-<details><summary>मणिदीपिका - अवतारिका</summary>
+<details><summary>श्रीशैलेशः - अवतारिका</summary>
 
 ननु – ‘त्वं यादृशोऽसि कमलामिति तादृशां ते’ इत्ति विष्णु वैभववचनेन दिव्यदम्पत्योः द्रष्टुमिष्टत्वात् स्वरूपैक्य प्रतिपत्तेः कथमुक्त प्रकारेण निर्वाहः स्यात् इत्याशङ्क्याह –
 </details>
@@ -4572,12 +4128,17 @@ The last line is quoted by Manidipikā, p. 93.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+As Deśika explains, the Viṣṇuvaibhava’s description of two halves and Śrī’s bodily form refers to a freely assumed blending of forms, not the identity of their selves.
+</details>
+
 <details><summary>मूलम्</summary>
 
 द्रयोरपी श्रीतनुत्वम् फ्रस्मितान्तनुभिश्श्रणात्। विष्णु वैभवकार्ये त्वेन्नात्मैक्यमिति देशिकाः॥७५॥
 </details>
 
-<details><summary>मणिदीपिका</summary>
+<details><summary>श्रीशैलेशः</summary>
 
 इति।
 
@@ -4586,11 +4147,18 @@ The last line is quoted by Manidipikā, p. 93.
 [[P156]]
 </details>
 
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+An objection is raised from the Viṣṇuvaibhava verse beginning त्वं यादृशो ऽसि कमलामपि तादृशां ते , which appears to make the two spouses one in their own nature. How can that text be explained without conceding the alleged identity? The reply draws on the treatment of the verse in the Catuḥślokībhāṣya: the statement refers to the Lord's and Śrī's bodies being displayed as one through their own will, as when a common or combined form is manifested. It does not teach identity of their essential selves. In other contexts also, scriptural descriptions of an assumed form can be true without making two distinct conscious persons numerically one. The expression is read in this manner because the same tradition establishes the eternal existence of Śrī's own divine body and her distinction from Bhagavān.
+
+The contrary interpretations are rejected: that Śrī is only Bhagavān as qualified by existence; that she is nothing but the Lord furnished with another permanent female body; or that he merely takes a temporary beloved's form for enjoyment. The teaching ह्रीश् च ते लक्ष्मीश् च पत्न्याव्—“Hrī and Lakṣmī are your wives”—itself conveys the distinction between husband and wife. The text's account of the spouses appearing in one body cannot cancel this distinction. [The first line of verse 75 is severely garbled in the manuscript; its restored reading is from the reference root edition.]
+</details>
+
 </details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
-<details><summary>मणिदीपिका - अवतारिका</summary>
+<details><summary>श्रीशैलेशः - अवतारिका</summary>
 
 निषिद्धः स प्रजेश्चर्यैर्वा, देव्यमोहन भक्त्या परिगृहेत्यादिषु स्वाधयेव भोगेषां परिगृहीतत्वेन कादचित्ककान्ता विग्रहः, श्रीरिति वा वदन्ति; तेऽपि तद्विग्रनिर्बाधमित्यभिन्नचेतनत्वव्यपदेश-कैस्तैरेव शास्त्रैर्विरुद्धाः,” “हीं श्र तं लक्ष्मीश्च पत्न्याविति श्रुतिश्च प्रत्युः पत्न्याः स्वरूपभेदं श्वसतो दर्शयति” इति -चतुःश्लोक्याधिकारेप्यचार्य्यस्तथाः हृदि निधायह –
 </details>
@@ -4604,21 +4172,31 @@ The last line is quoted by Manidipikā, p. 93.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+Thus the claim advanced by opponents that Viṣṇu himself is Śrī’s body is to be rejected.
+</details>
+
 <details><summary>मूलम्</summary>
 
 विष्णोरेव श्रीतनुत्वं परारूपं परजल्पितम्॥७६ a, b॥
 </details>
 
-<details><summary>मणिदीपिका</summary>
+<details><summary>श्रीशैलेशः</summary>
 
 इति। एवमुक्त प्रकारेण परकाशेऽपि निर्वाहेः सिद्ध्य् एवमुक्त प्रकारेण साम्यैक्य भ्रामिकत्वानुगुणनिर्वाहं गतिश्चात्र-चार्यः प्रदर्शता।
+</details>
+
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+Thus the notion that Viṣṇu himself becomes the bodily form of Śrī, in the sense of having the same essential self as her, is a doctrine put forward by opponents, not the settled meaning. That is the sense of “the others' assertion” (para-jalpita). A unity of manifested forms through will is intelligible; the absolute identity of the two conscious selves is contradicted by the scriptural distinction of husband and wife. Earlier discussions of similarity and unity are consequently to be understood as sharing of auspicious qualities, close concord, or a freely manifested compound form, according to the context. The point also prepares the distinction between the defining qualities of the Supreme and the qualities shared with Lakṣmī.
 </details>
 
 </details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
-<details><summary>मणिदीपिका - अवतारिका</summary>
+<details><summary>श्रीशैलेशः - अवतारिका</summary>
 
 स्वज्ञानस्वैकतर समस्त द्रव्यशरीरत्व लक्षणयोगेन भगवतः श्रियश्च तच्छरीरत्व प्रतिपादनेन च ‘न तत्समश्चाभ्यधिकश्च दृश्यत’ इति श्रुति सिद्ध्य् निस्समाभ्याधिकत्वे स्वेतरसमस्तवस्तु नियन्तृत्व ब्रह्मलक्षण-भूतममोक्षप्रदत्वं असाधारणत्वञ्चस्य भगवत एव धर्मः न तु श्रियः इत्याह –
 </details>
@@ -4633,13 +4211,18 @@ The last line is quoted by Manidipikā, p. 93.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+The mutually incompatible statuses of absolute equality or inferiority, of control over everything other than oneself, and of being a refuge for those without refuge do not apply to both in precisely the same fashion.
+</details>
+
 <details><summary>मूलम्</summary>
 
 समाधिक दरिद्रत्वं स्वान्याखिलनियन्तृता।  
 अशेष्यशेषत्वञ्च-योभयोः चोपपद्यते॥७७॥
 </details>
 
-<details><summary>मणिदीपिका</summary>
+<details><summary>श्रीशैलेशः</summary>
 
 इति।
 
@@ -4677,6 +4260,11 @@ The last line is quoted by Manidipikā, p. 93.
 [[P159]]
 </details>
 
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+By explaining that Lakṣmī has Bhagavān for her indwelling self and that she is his body, the teachers preserve his incomparable status as proclaimed by न तत्समश्चाभ्यधिकश्च दृश्यत —“None equal to him or greater than him is seen.” The Lord alone bears the defining characteristics of Brahman, such as unrestricted cosmic causation and governance of all beings other than himself, because his activities comprise the entire range of creation and protection, including the removal of punitive obstructions. These characteristics cannot be ascribed in exactly the same unrestricted sense to Śrī, whose nature excludes punishment. This does not deny the teaching that each member of the couple is a sovereign or that each is a refuge. The distinction concerns how these words apply. Bhagavān, as wielder of chastisement, is the refuge that removes the punishment incurred through beginningless transgression and grants the final experience of bliss. Śrī, in the interpretation of the Catuḥślokī, is a refuge as bestower of the full experience of bliss and as the mother who brings one to him. This second kind of refuge can be predicated of both. Likewise, Śrī can have the power of punitive governance without the will to exercise it. Consequently an identity of the entire range of divine action is not admitted. The text turns next to distinct senses of अशरण्य शरण्यत्वम् , being the refuge of one without refuge.
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - ७८ मोक्षार्थन्यासनिष्पत्तेः</summary>
@@ -4687,13 +4275,18 @@ The last line is quoted by Manidipikā, p. 93.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+Vedānta Deśika said that Lakṣmī is a refuge for those who seek refuge in order to accomplish the act of self-surrender for liberation.
+</details>
+
 <details><summary>मूलम्</summary>
 
 मोक्षार्थिन्यासनिष्पन्ने ये शरणार्थिनो नराः।  
 तेषां लक्ष्मीश्शरण्यात्वेन जगद्वेदान्तदेशिकाः॥७८॥
 </details>
 
-<details><summary>मणिदीपिका</summary>
+<details><summary>श्रीशैलेशः</summary>
 
 इति॥
 
@@ -4714,11 +4307,16 @@ The last line is quoted by Manidipikā, p. 93.
 [^159_1_See_SGB_pp_134-135]: See S’GB., pp. 134-135
 </details>
 
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+The Lord is the refuge of those afflicted by the threefold sufferings and seeking freedom from the bondage that arises from transgression. In his case, being a refuge for the helpless means his power to lift those punitive restraints and to grant final bliss. The commentary evokes the scriptural image of Viṣṇu as the sole boat for those sunk in the ocean of transmigration: संसारार्णवं मग्नानां विषयाक्रान्तचेतसाम् । विष्णुपोतं विना नान्यत् किञ्चिदस्ति परायणम् ॥—“For those sunk in the ocean of saṃsāra, their minds overpowered by sense objects, there is no final refuge other than the boat that is Viṣṇu.” Deśika also teaches a particular refugehood of Lakṣmī. Men who desire the completion of surrender for the purpose of liberation approach her, because her compassionate advocacy makes the Lord accessible to them. She does not thereby replace the Supreme Person as the independently chosen means of liberation; she brings the surrendering person to him. In this sense, too, she is a refuge for those who otherwise would not obtain their refuge. The commentator recalls the Rāmāyaṇa portrayal of Sītā's mercy to the Rākṣasī women after Rāvaṇa's defeat. When Hanumān contemplates punishment, she shows her readiness to forgive. In the Catuḥślokī and related Gadya explanations, this exemplifies the mother's position as refuge even for the unworthy; likewise, those too afraid to approach an angry Nṛsiṃha are said to approach him through Śrī. Her help is called puruṣakāra, mediation grounded in maternal compassion. [Several scriptural quotations in this stretch of the manuscript are severely corrupted; their exact original readings are not silently reconstructed.]
+</details>
+
 </details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
-<details><summary>मणिदीपिका - अवतारिका</summary>
+<details><summary>श्रीशैलेशः - अवतारिका</summary>
 
 अत्र वरदगुरुपदशानुशारिभिः व्याख्यातं श्रीसूक्तम्- “प्रता-पोऽभिकृत्वदुराषद् भगवद्दसमाश्रयण सिद्ध्यर्थं; पुरुष-कारानुप्रविष्ठवात्सल्य निर्झरलक्ष्मीसामश्रयणम्, श्रीमच्चन्द्र-विवरणमुखेनैवाभिधीयते” इति। एतदभिप्रेयाह –
 </details>
@@ -4733,24 +4331,34 @@ The last line is quoted by Manidipikā, p. 93.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+The teachers say that Śrī is a refuge for those without a refuge because she brings those who have not yet found their refuge to that refuge.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अलब्धेश्वरशरणो शरण्यप्रापणोचिद्वयः।  
 अशरण्य शरण्यत्वम् इत्युङ्क्तार्थदर्शिकाः॥७९॥
 </details>
 
-<details><summary>मणिदीपिका</summary>
+<details><summary>श्रीशैलेशः</summary>
 
 इति।
 
 अत्र श्रीमन्न्यायसिद्धाञ्जने जगज्जनकत्वशेषित्व-शरण्यत्व प्राप्यत्वादिभिः पतिपत्नी साम्यं दम्पत्योः साम्य-निर्वा हतया उक्तत्वेन लक्ष्म्यानभावत्। किन्तु उभय-साधारणं शरण्यत्वमन्यदेव वक्तव्यम्।
 </details>
 
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+The statement that she is the refuge of the refugeless is explained more precisely: those who have not obtained their proper refuge are brought by her into the presence of that refuge. The relevant achievement is not that Śrī becomes a separate supreme means, but that she performs the function of introducing, recommending, and reconciling the devotee to the Lord. The Nyāyasiddhāñjana calls both spouses parents, sovereigns, refuges, and attainable goals; however, their common refugehood must be interpreted consistently with the distinction of their functions. The common feature can be the bestowal of the experience of fullness, while Śrī has the further mediating role of bringing the helpless to the refuge. The different modes of their sharing in this quality will be developed in the verses that follow.
+</details>
+
 </details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
-<details><summary>मणिदीपिका - अवतारिका</summary>
+<details><summary>श्रीशैलेशः - अवतारिका</summary>
 
 किं तदन्यदित्य-पेक्षायां परिपूर्णानन्दानुभवप्राप्त्यनुरूपतया विविधं शरण्यत्वमुत्तरत्र वक्ष्यते – “साम्यप्रदानैत्यादिना। प्रकाशान्तरेणापि शरण्यत्वम् आचार्योक्ति न्यायसिद्धाञ्जनाद-कल्म लक्षणं, पुरुषकारत्वलक्षणशरण्य प्रापकत्वरूपञ्च श्रियोऽस्तीत्यमुक्तम्। इदानीं शरण्यता प्रतिपद्ये, श्रीविशिष्टः परमः पुमान् प्रपन्नत्वञ्चेत्थाह-
 </details>
@@ -4765,13 +4373,18 @@ The last line is quoted by Manidipikā, p. 93.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+The Supreme Person is the one to whom surrender is made: this follows from the definition of nyāsa, its mantra and injunction, other scriptural sentences, the Bhāṣya, and tradition.
+</details>
+
 <details><summary>मूलम्</summary>
 
 न्यायस्य लक्षणान्मन्त्रात् विधेः वाक्यन्तदाद्यपि।  
 भाष्यदः संप्रदायञ्च प्रपत्तव्यः परः पुमान्॥८०॥
 </details>
 
-<details><summary>मणिदीपिका</summary>
+<details><summary>श्रीशैलेशः</summary>
 
 इति।
 
@@ -4816,11 +4429,16 @@ The last line is quoted by Manidipikā, p. 93.
 [^160_1_SGBp_135_Vyasarya_is_said_to_have_commented_upon_the_Saranagatigadya_which_however_is_not_available]: SGBp. 135. Vyāsarya is said to have commented upon the Saraṇāgatigadya, which however, ‘is not available.
 </details>
 
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+Here the subject is the one to whom prapatti, or self-surrender, is directed. From its definition, its mantra, the injunction that establishes it, other scriptural utterances, the Śrī-bhāṣya, and the established tradition, the Supreme Person is known as the object of surrender. The root verse says paraḥ pumān, “the Supreme Person,” with the qualification “endowed with Śrī” understood. The one approached for the sake of liberation is consequently Śrīman Nārāyaṇa. The definition of prapatti brings with it the supplication that he should become one's protector and the explicit choice of the Lord as the means. Such an appeal, expressed in the intention “protect me,” is not an independent accomplishment performed by the individual; it is a placing of the burden upon the Lord. The injunction मामेकं शरणं व्रज—“Take refuge in me alone”—is decisive in specifying that object. Other passages command the renunciation of false reliance and the resort to the one who is the inner self of all beings. The cited ritual and scriptural formulas are considered to have the same object. The Śrī-bhāṣya, including the explanation associated with उपपत्तेश्च, is invoked for the relation of means to end: what is to be attained is the Supreme Person, and the means of attaining him ultimately rests with that same Person. The Upaniṣadic utterance is quoted: नाथमात्मनि प्रवचनेन लभ्यो न मेधया न बहुना श्रुतेन । यमेवैष वृणुते तेन लभ्यस्तस्यैष आत्मा विवृणुते तनुंस्वाम् ॥ “This Self is not gained by discourse, nor by intellect, nor by much learning. He is gained by the one whom this Self chooses; to that person this Self reveals its own nature.” Corresponding meanings are drawn from the Gītā-bhāṣya, the Gadyas, and works of the ācāryas. In the traditional expression अगल कल्लே ன் (agalakillēn, “I will never leave [him]”), Śrī's inseparability from Nārāyaṇa is affirmed. Thus saying that the Supreme Person is the one to be surrendered to does not mean an unqualified, Śrī-less Nārāyaṇa; it is the Lord ever qualified by Śrī. The next verse explains the nature of that qualification. [The middle of this source passage mixes corrupt Sanskrit with Tamil transliteration. The coherent doctrinal prose has been translated above, but no claim is made that every damaged word of the mixed-language passage has been recovered.]
+</details>
+
 </details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
-<details><summary>मणिदीपिका - अवतारिका</summary>
+<details><summary>श्रीशैलेशः - अवतारिका</summary>
 
 अत एव प्रियो विशेषणत्व प्रकारं प्रपञ्चयति-
 </details>
@@ -4838,6 +4456,13 @@ The last line is quoted by Manidipikā, p. 93.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+**(81)** Like the divine attributes and form, Lakṣmī qualifies the One to whom surrender is made. The wife and the officiants, in the form of his qualities, have roles in the sacrifice of protection.
+
+**(82)** Discerning people should recognize here the function appropriate to each reality. The teachers have explained the role of compassion and the other qualities, and of the divine body.
+</details>
+
 <details><summary>मूलम्</summary>
 
 *गुण विग्रहबल्ल्मीः प्रपत्तव्य विशेषणम्।  
@@ -4847,7 +4472,7 @@ The last line is quoted by Manidipikā, p. 93.
 वात्सल्यादेस्तनोश्चार्ये-रुपयोगो हि दर्शितः॥८२॥
 </details>
 
-<details><summary>मणिदीपिका</summary>
+<details><summary>श्रीशैलेशः</summary>
 
 इति।
 
@@ -4902,6 +4527,13 @@ The last line is quoted by Manidipikā, p. 93.
 [^163_2]: L.T. 28.14.
 </details>
 
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+The meaning is that Lakṣmī qualifies the Lord who is approached through surrender just as his auspicious qualities and divine form qualify him. Compassion (vātsalya), sovereignty (svāmitva), accessibility (sauśīlya), and other qualities are not incidental labels affixed from outside; they belong to him and make him apprehensible as a suitable refuge. His auspicious divine body also has its distinctive role as what the devotee apprehends. In the same way, Śrī's constant presence is an actual qualification of the Lord to whom surrender is made. The cited scriptural teaching says in substance that the Lord is protector together with Lakṣmī, who is his inseparable consort. The second line evokes an analogy to a sacrifice. The Lord is the primary agent of the act of protecting the surrendered soul; the wife participates in the undertaking just as a sacrificer's wife takes part in his rites. This does not entail that she performs every action identical with that of her husband. Different factors in a common undertaking have different functions. The divine attributes also function as qualifying factors in the act of protection without becoming independently acting guardians. The analogy is used to show her genuine participation without erasing the distinction of their roles.
+
+Here “the function appropriate to the thing” (vastu-yogya-upayoga) is central. Compassion, sovereignty, the divine body, and Śrī are not interchangeable, even though all qualify the Lord. Their efficacy must be understood according to their respective natures and the statements of scripture and tradition. The teachers have already explained how compassion overlooks the defects of those who seek shelter, how sovereign ownership establishes the relationship on which protection rests, and how the auspicious body makes the Lord approachable and enjoyable to behold. The Mīmāṃsā analogy is again discussed. In a sacrifice involving a householder, the wife participates because the property, obligation, and fruit are not in every respect exclusively the husband's. Yet her particular cooperation can take the form of consent, the absence of opposition, or action suitable to her assigned role. It is not necessary to ascribe to her independently the entirety of the sacrificer's activity. Correspondingly, the sacred undertaking of protection is that of Bhagavān; Śrī's function is cooperative participation consonant with her own nature. The commentator distinguishes such assent and the sharing of divine joy from actually wielding punishment. Where the action involves bestowing unbounded knowledge and bliss, she can be associated with the gracious bestowal. Where it involves removing punishment by the agent who imposed it, her relation is not that of a second punitive sovereign. This is how the distinct kinds of cooperation are understood under the phrase vastu-yogya-upayoga.
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - ८३-८५ मुमुक्षुत्वं च</summary>
@@ -4918,6 +4550,15 @@ The last line is quoted by Manidipikā, p. 93.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+**(83)** She engenders the desire for liberation and confidence leading to action; removing the Lord’s fearsome inaccessibility, she makes him approachable.
+
+**(84)** She remains his qualifier even at the moment of self-surrender, [aiding] the destruction of sin, desire for the attainable goal, and resolve regarding the means—
+
+**(85)** —and, producing surrender and the Lord’s favor, she helps us. Thus in every meditation or salvific discipline Śrī qualifies the One to be worshipped.
+</details>
+
 <details><summary>मूलम्</summary>
 
 *मुमुक्षुत्वं च विश्वास-प्रवृत्तिं चोयजन्य सा।  
@@ -4930,7 +4571,7 @@ The last line is quoted by Manidipikā, p. 93.
 एवं सर्वासु विद्यासु श्रीरूपस्य विशेषणम्॥८५॥
 </details>
 
-<details><summary>मणिदीपिका</summary>
+<details><summary>श्रीशैलेशः</summary>
 
 इति।
 
@@ -5011,11 +4652,20 @@ The last line is quoted by Manidipikā, p. 93.
 [^167_1]: NT, v. 4.
 </details>
 
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+Śrī contributes to the devotee's undertaking by awakening the wish for liberation (mumukṣutva) and confidence that surrender will be accepted. The Lord's majesty, though auspicious, can be experienced as formidable by one conscious of faults and helplessness. By her motherly compassion she removes this apprehension and makes approaching him possible. In the Catuḥślokī-bhāṣya, the name Śrī is interpreted through her destroying faults, adorning the universe with virtues, being resorted to by all, and resorting herself to the supreme abode: शृणाति निखिलान् दोषान् श्रीणाति च गुणैर्जगत् । श्रीयते चाखिलैर्नित्यं श्रयते च परं पदम् ॥ “She destroys all faults, and adorns the world with virtues. She is always resorted to by all, and she resorts to the supreme abode.” Her role is not merely to draw attention to the Lord from afar. The seeking person gains faith and becomes willing to approach because her presence reveals the Lord's compassionate accessibility. This is the meaning of saying that she dispels the fearsome aspect of his majesty and brings about approachability.
+
+Even during the actual act of nyāsa, placing the burden of protection upon the Lord, Śrī continues to be his inseparable qualification. Her relation is not merely preparatory, ceasing once the person turns toward Nārāyaṇa. She is connected with the removal of the person's obstacles, with the growth of desire for the supreme goal, and with the firm conviction that the Lord is the means. These effects follow from her compassionate function and from the Lord being approached together with her, not from a second and competing independent means.
+
+Through that continuing relationship she assists in the rise of nyāsa and in the obtainment of the Lord's favor. The commentator connects this with explanations of the title Śrī, with statements that her grace brings about the Lord's gracious disposition, and with the constant association implied by such scriptural and traditional titles as श्रीमन्नारायण, श्रीवत्सवक्षा, श्रीधरः, and श्रीनिवासः—Nārāyaṇa possessed of Śrī; he whose chest bears Śrīvatsa; bearer of Śrī; and abode of Śrī. The Vedic expression श्रद्धया देवो देवत्वम् अश्नुते is also recalled. The word vidyā here includes prescribed meditations and salvific contemplations, such as the daharavidyā. In all of them, Śrī qualifies the supreme object to be known, not as an incidental designation but as a real aspect of the Lord contemplated. The meaning of a meditation is not to be reinterpreted so that its supreme object becomes a different and independent deity. The next verse therefore considers why her qualification does not confer on her unrestricted causality.
+</details>
+
 </details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
-<details><summary>मणिदीपिका - अवतारिका</summary>
+<details><summary>श्रीशैलेशः - अवतारिका</summary>
 
 “सा नो लोकमृते ददातु”, “कामवत्सामृतं दुहाना” इत्यादिभिर्विशेषणत्वोपास्तत्व-प्रतिपादनात् इत्यत आह-
 </details>
@@ -5030,13 +4680,18 @@ The last line is quoted by Manidipikā, p. 93.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+If Lakṣmī were the primary object of these disciplines, causality would be ascribed to her; if she qualifies the One to be known, that does not follow, just as it does not for Indra and others.
+</details>
+
 <details><summary>मूलम्</summary>
 
 लक्ष्म्या विद्या विशेष्यत्वे कारणत्वं प्रसज्यते।  
 विशेषणत्वे वैषम्य नेन्द्रादिदेव तद् भवेत्॥८६॥
 </details>
 
-<details><summary>मणिदीपिका</summary>
+<details><summary>श्रीशैलेशः</summary>
 
 इति।
 
@@ -5051,11 +4706,16 @@ The last line is quoted by Manidipikā, p. 93.
 विशेषः। इन्द्रदेरकार्यकारणत्वा संभावात् न कारणत्वादिकम्। श्रियस्तु विशेष्यतुल्य क्रियान्वययोगात् विशेष्यतुल्यं कारणत्वादिकं न सिद्ध्यति। अनुग्रह घटित जगद्व्यापार-मोक्षणादिकं तु घटत एव, बाधकाभावात्। नैन्द्रादि-दृष्टान्तोदाहरणार्हता। विवक्षित कायीनन्वयित्वा भिप्रायाच्च दृष्टान्तो सामञ्जस्यात्। तथा विवक्षितधर्मयोगामादाय दृष्टान्तो-पादानं दृष्टम् ‘सिंहो माणवक’ इत्यादौ।
 </details>
 
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+An objector appeals to utterances that make the Goddess a giver of every desire and the fruit of liberation, calling her विमुक्तिफलदायिनी—“bestower of the fruit of liberation”—and commending resort to her for protection. Why should she not then be the primary object of the contemplative discipline, just as her husband is? The reply distinguishes viśeṣya, the principal subject qualified, from viśeṣaṇa, the qualifying attribute or being. In the Vedāntic disciplines, the primary object is Brahman, the unrestricted cause of all; if Lakṣmī were precisely that principal object in the same sense, the defining mark of Brahman would follow for her. But if Śrī is the real qualifier of the Lord known and worshipped, no such inference follows. There are contemplations where Indra or another named deity is mentioned as qualifying the ultimate object. Such mention does not establish the subordinate deity as possessing the unrestricted activity of the Supreme. In this respect, the analogy applies: the qualifying being is not thereby made the qualified Supreme. There is a dissimilarity, too. Śrī participates in the Lord's gracious action in a way that Indra and others do not, by virtue of her inseparable and unique relation. Therefore the analogy is limited to the absence of inference from qualification to unrestricted independent causality. Similar examples are commonly used by comparison with a boy called a “lion”: a specific relevant resemblance is intended, not every quality of the animal.
+</details>
+
 </details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
-<details><summary>मणिदीपिका - अवतारिका</summary>
+<details><summary>श्रीशैलेशः - अवतारिका</summary>
 
 यतो विद्या विशेष्यत्वं लक्ष्म्या सर्वथा न संभवति, अतः उपलक्षणत्वमित्याशङ्क्य गुणादि विशेषो-ऽणत्वमेव देशिकैः सर्वत्र समर्थितमित्याह –
 </details>
@@ -5070,13 +4730,18 @@ The last line is quoted by Manidipikā, p. 93.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+Deśika rejected the view that Lakṣmī is merely an incidental identifier, and established everywhere that she is a true qualification, like the Lord’s qualities.
+</details>
+
 <details><summary>मूलम्</summary>
 
 उपलक्षणता पक्षे लक्ष्म्या उपाश्रित्य देशिकैः।  
 गुणादिरेव वैशिष्ट्य-मात्रं सर्वत्र साधितम्॥८७॥
 </details>
 
-<details><summary>मणिदीपिका</summary>
+<details><summary>श्रीशैलेशः</summary>
 
 इति।
 
@@ -5091,11 +4756,16 @@ upāyatva virudd māna āyādriya prasangaṃ ivviḍattile vāyak māṅālove�
 [^171_1]: RTS, p. 357.
 </details>
 
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+Because Lakṣmī is not herself the principal object in the sense just rejected, it may be proposed that she is only an upalakṣaṇa: a sign that happens to identify the Lord while contributing nothing intrinsic to the object intended. Deśika rejects this. Like the Lord's auspicious qualities and his divine form, Śrī belongs to the actual qualified reality that scripture presents. The word viśeṣaṇa—a constitutive qualification—is thus appropriate, not merely upalakṣaṇa. The commentator objects to certain recent attempts to distinguish the description श्रीमति (“possessed of Śrī”) as an incidental indication in one passage and a genuine qualification in another, despite the same wording and the uninterrupted tradition of interpretation. If the only argument against qualification is that it would involve another independent means, a similar argument would threaten the Lord's auspicious qualities when contemplated as part of the goal. The proper course is to recognize the special way each qualifier functions: the qualities, the form, and Śrī qualify the Supreme, while none individually becomes the supreme independent means. The actual mode of Śrī's participation is to be determined from scripture and the ācāryas, not from a preconceived division of passages. The next objection concerns accepting the devotee's burden and forming the resolve to protect. [This part of the supplied commentary contains Tamil written in roman characters and corrupt Sanskrit. The presentation above is a partial rendering of its legible argument, not an exact recovery of every phrase.]
+</details>
+
 </details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
-<details><summary>मणिदीपिका - अवतारिका</summary>
+<details><summary>श्रीशैलेशः - अवतारिका</summary>
 
 जगत्-प्रियः अत्यन्तिकनिग्रहनिवृत्तिकुलादि लक्षणा निखिल-बन्ध विमोचन पूर्वक प्रदान रूपस्त्यार स्वीकरक्षणा-सङ्कल्पापयोग विशेषोवा संभवत् कथं विशेषणत्वं सङ्गच्छत इत्यादि वाच्यं समाधत्ते –
 </details>
@@ -5113,6 +4783,13 @@ upāyatva virudd māna āyādriya prasangaṃ ivviḍattile vāyak māṅālove�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+**(88)** To the objection that Śrī cannot qualify the Refuge because she does not receive the burden of protection or form the resolve to protect, the following reply is given.
+
+**(89)** Neither Śrī nor the Lord’s attributes themselves accept the burden or form the resolve. Yet both are effective; Śrī’s contribution of concord is greater.
+</details>
+
 <details><summary>मूलम्</summary>
 
 भरस्वीकरणभावात् रक्षा सङ्कल्प वर्णनात्।  
@@ -5124,7 +4801,7 @@ upāyatva virudd māna āyādriya prasangaṃ ivviḍattile vāyak māṅālove�
 सामरस्यं श्रियो ऽधिकम्॥८९॥
 </details>
 
-<details><summary>मणिदीपिका</summary>
+<details><summary>श्रीशैलेशः</summary>
 
 [[P173]]
 
@@ -5137,11 +4814,18 @@ upāyatva virudd māna āyādriya prasangaṃ ivviḍattile vāyak māṅālove�
 [^173_*]: MTbob reads after this the following which has not been commented in the commentary Maṇidīpikā स्वीकारस्सङ्कल्पयोश्च श्रुतं वोल्यं शरण्ययोः। कस्मान् रोचत इति कथं नास्त्यन्यथा युक्तः॥
 </details>
 
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+A difficulty remains. The Lord is the refuge to whom the devotee entrusts the entire burden of protection. But Śrī does not independently assume the burden in the same way and does not independently resolve to protect by removing punitive obstruction. How, then, can she qualify the very refuge who receives the act of surrender? The answer begins by distinguishing the essential role of a qualifier from the acts performed by the primary agent. To qualify a protecting Lord is not necessarily to perform, by an autonomous resolve, every act of his protection. The commentator brings forward the example of the Lord's auspicious qualities. Compassion and sovereignty, being qualities rather than independent conscious agents, do not themselves take on a burden or form a protecting intention, yet they undoubtedly belong to the refuge. If their qualification is genuine without such activities, it cannot be denied to Śrī solely because she is not the independent recipient of the devotee's burden or the independent author of the Lord's protecting resolve. Her participation is distinctive and active within the limits of her nature: she is dependent upon her husband, compassionate toward those who surrender, and in concord with his work of protection. [The manuscript's numbering and individual readings in this section are unstable; the argument has been translated from its recoverable Sanskrit.]
+
+The difference between Śrī and a quality such as vātsalya is important. Neither a quality nor Śrī undertakes the Lord's direct, independent removal of the punishment he has imposed. Both nevertheless have an appropriate and real function in the protecting act. Śrī, who is a conscious and eternally inseparable consort rather than an impersonal attribute, has the additional advantage of sāmarasya: she shares the Lord's delight and cooperates with his action by concord and gracious prompting. The denial in न स्वीकारो न सङ्कल्पः—“neither acceptance nor resolve”—must thus be read of independent acceptance of the burden in its whole punitive and gracious scope and of the independent resolve to protect by removing punitive restraints. It does not mean that Śrī can never graciously intend or help to grant final delight. Her will can be involved in the bestowal of unbounded knowledge and bliss, which is consonant with her character. It is in this respect that the commentary says “Śrī's concord is greater” than the role of the Lord's qualities. Distinguishing these senses prevents an alleged contradiction between her real assistance and the denial of unrestricted independent meanship.
+</details>
+
 </details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
-<details><summary>मणिदीपिका - अवतारिका</summary>
+<details><summary>श्रीशैलेशः - अवतारिका</summary>
 
 वक्ष्यति च – ‘रक्षा सङ्कल्प सैवाः प्रियः साम्यप्रदाने त्यादिना। अत्रेदभिमितम्-
 </details>
@@ -5159,6 +4843,13 @@ upāyatva virudd māna āyādriya prasangaṃ ivviḍattile vāyak māṅālove�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+**(90)** For the Lord’s attributes and the like are admitted here as qualifications of the Refuge, although they neither accept the burden nor resolve to protect.
+
+**(91)** Why, then, object to the qualifier–qualified relation of the sovereign couple, united in feeling, throughout their undertakings, when scripture itself teaches it?
+</details>
+
 <details><summary>मूलम्</summary>
 
 भरस्वीकाररहितं रक्षा सङ्कल्पवर्जितम्।  
@@ -5168,7 +4859,7 @@ upāyatva virudd māna āyādriya prasangaṃ ivviḍattile vāyak māṅālove�
 विशेषण विशेष्यत्वं श्रुतं कर्मान्न रोचते?॥९१॥
 </details>
 
-<details><summary>मणिदीपिका</summary>
+<details><summary>श्रीशैलेशः</summary>
 
 [[P174]]
 
@@ -5397,11 +5088,20 @@ upāyatva virudd māna āyādriya prasangaṃ ivviḍattile vāyak māṅālove�
 [^175_1]: c.f. STS., p. 43.
 </details>
 
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+Qualities such as compassion, sovereignty, and accessibility remain qualifications of the one who is the refuge, although they do not separately receive the entrusted burden or make a protective resolve. That is admitted by both sides. The point of the comparison is not to turn Śrī into an unconscious quality, but to remove the false inference that every genuine qualifier must perform the complete act belonging to its principal. Her role is to be ascribed to her in conformity with her conscious, maternal, and dependent nature. Thus the requirement that Śrī herself must be a second independent protector does not follow merely from the fact that the Lord is approached as qualified by her. In the subsequent dispute, some interpreters claim that the entire Siddhopāya passage was intended to establish Śrī as a means of liberation in precisely the same sense as Bhagavān, and that language about qualification would otherwise be pointless. The reply asks what “means” is actually intended: (1) bestowal of bliss after personally removing punitive obstructions; (2) ability to assist or remove them; or (3) bestowal of complete bliss according to her own gracious character. The first is not ascribed to Śrī, since punitive governance is absent from her. The second is not disputed as a question of her power. The third belongs to her own compassionate role and is not excluded by the verse's denial of independent acceptance and resolve. Without distinguishing these senses, the opponent's assertion of her meanship is equivocal.
+
+The objector also tries to argue that a sacrificer's wife must share every action of the sacrificer, and therefore Śrī must share every action of the cosmic protector. The reply returns to the Mīmāṃsā distinction between being a participant in a joint undertaking and personally performing each particular operation. The wife can take part through her prescribed cooperation and assent without doing everything her husband does. Similarly, Śrī's role in protection is real but is not punitive governance. Other commentarial discussions invoking her assistance in liberation must be read in that light. [The intervening polemic is extensive and partly garbled in the supplied text. The above does not constitute a complete word-for-word translation of every sentence of that polemic.]
+
+Here aikarasya, sharing one relish or delight, means sāmarasya, concord. It is not a single independent protecting resolve equally predicated of the two spouses in every cosmic operation. Śrī is free from punitive inclination, so a directly punitive resolve concerning all acts cannot be attributed to her. As the earlier teachers describe, Hari acts after looking on Śrī's face, and her accepting glances accompany the divine sports. The couple's shared relish is their harmonious satisfaction, not a fusion of their selves or a duplication of every punitive act. The expression सवर्तुकमर्तुस,ु “in all undertakings,” is reconciled with their distinct roles: in certain gracious activities she is directly involved, while in the other operations her connection is through the Lord and the harmony of his actions with her pleasure. The commentator points out that Deśika repeatedly establishes this relation between qualifying consort and qualified Lord. It is therefore unreasonable to deny it in the act of protection merely because the consort is not the primary author of the resolve to remove punitive obstructions. A dispute follows concerning whether Śrī's being a qualifier is only a continuation of her mediation or is meant to assert a separate autonomous meanship. The response insists that such a false choice neglects the many ways a real qualifier can contribute according to her own nature. To say that her activity is puruṣakāra does not make the association with the Lord's protection meaningless. But it does not follow that she must be a second, equally independent possessor of the entire protecting activity. The descriptions of the couple's reciprocal concord, her maternal advocacy, and the Lord's ultimate freedom must all be retained. The Sanskrit transcript contains lengthy objections against rival readings of the cited Gadya and Catuḥślokī passages. In particular, it disputes whether the claim that Śrī possesses the mere power to remove obstructions is sufficient to establish that she actually performs the removal of the Lord's punishment. It answers that capability is not the performance of the action; nor does the analogy of the sacrificer's wife require such performance. Assertions founded solely on power therefore do not overturn the author's distinction between her power, her gracious intention, and the independent resolve of Nārāyaṇa. [Not all of the mixed Tamil–Sanskrit objections in this part of the transcript are recoverable.]
+</details>
+
 </details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
-<details><summary>मणिदीपिका - अवतारिका</summary>
+<details><summary>श्रीशैलेशः - अवतारिका</summary>
 
 न हि प्रियः-
 </details>
@@ -5416,13 +5116,18 @@ upāyatva virudd māna āyādriya prasangaṃ ivviḍattile vāyak māṅālove�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+No dependent being forms the independent, direct resolve to grant liberation; that belongs to Nārāyaṇa alone, the independent Lord, husband of Ramā.
+</details>
+
 <details><summary>मूलम्</summary>
 
 न साक्षान्मोक्ष सङ्कल्पः परतन्त्रेषु कश्चित्।  
 स तु नारायणस्यैव स्वतन्त्रस्य रमापतेः॥९२॥
 </details>
 
-<details><summary>मणिदीपिका</summary>
+<details><summary>श्रीशैलेशः</summary>
 
 इति उक्तत्वात् कथं मोक्षप्रदत्वमभिमतं भवतीति वाच्यम्। निरपेक्ष मोक्षप्रदत्वं न संभवतीत्येव तात्पर्यात्। अत एव न साक्षादित्युक्तम्। परतन्त्र चेतनात्वं जीवानां प्रियश्चावि-शिष्टं; इयोस्तु विशेषः-श्रियः पारतन्त्र्यं उभयेच्छा सिद्धम् इति। तत्र जीवेषु बहुरूपत्वादिभिरे हेरम्भतो” इत्याद्युक्त प्रकारेण तत्त्वज्ञान हेतुतया मोक्षोपाय भावान्वयः आचार्याणामपि रहस्यत्रयसारवेदान्तमुखेन मोक्षोपायभूत-न्यासोपासनोपदेशतया उपायभावान्वयः। प्रियस्त्वनुग्रह पूर्वक-मोक्षप्रदाने सहकारितयान्वयेन मोक्षोपाय भावः। तत्र सह-कारिता च स्वतन्त्र परमपुरुषेच्छासिद्धेत्याह। तदुक्तमाचार्यैः- ‘उपायदानमेतस्याः तदिदं पतिसाम्मतम्’ इत्यादिभिः। अतः भगवत एव प्राधान्ये हेतुभूतोपासनोपदेशतया आचार्योक्तं ब्रह्मरुद्रादीनाञ्च हेतुतया मोक्षं प्रति निरपेक्ष हेतुता नास्ति। प्रियः सहकारित्वेऽपि भगवत्सङ्कल्पापेक्षतया निरपेक्ष-हेतुता नास्ति। एतत्सर्वमाधायैव ‘न साक्षान्मोक्ष सङ्कल्पः परतन्त्रेषु कस्यचित्’ इत्याद्युक्तम्। अतः परतन्त्रचेतनत्वादिभिः प्रियो मोक्षप्रदत्वं न संभवतीति अस्मदाचार्यक्तिरिति वचनं तद्ग्रन्थानवबोध विजृम्भितम्। न हि केवल-
 
@@ -5470,11 +5175,26 @@ upāyatva virudd māna āyādriya prasangaṃ ivviḍattile vāyak māṅālove�
 [^204_1]: STS p., 50
 </details>
 
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+Having distinguished Śrī's real assistance from an equal and independent assumption of every part of the Lord's cosmic activity, the author makes the final distinction here: the direct, unrestricted resolve to grant liberation belongs to the independent Nārāyaṇa alone. As the husband of Ramā, he is the one who receives the ultimate act of surrender and removes the punitive obstacles to its fruit. The phrase साक्षात् , “not directly,” is deliberate. It does not deny every means-like or salvific operation to Śrī. It denies the independent, immediate protecting resolve that would place her on exactly the same footing as her husband. Her status as a dependent conscious being does not turn her into an ordinary bound individual. The difference is that her dependent status is eternal and arises from the mutual divine concord, and she is inseparably associated with the Lord. Her compassionate nature and motherhood are established by scripture, and so statements calling her संसारार्णवतारिणी (“the one who carries [souls] across the ocean of saṃsāra”) or विमुक्तिफलदायिनी (“bestower of the fruit of liberation”) are not denied. They are interpreted in keeping with the type of gracious act that belongs to her, especially her assistance in bringing the person to the refuge and in the bestowal of unbounded bliss. They should not be made to contradict her freedom from punitive governance. A mere logical inference from her all-pervasiveness or possession of power cannot establish that she resolves to punish or to cancel punishment directly. The relevant interpretation must respect scriptural usage, earlier teachers' explanations, and her role as a real qualifier of the independent Lord. This is the response to the objection that the denial of independent resolve conflicts with references to Lakṣmī as liberator.
+
+Textual warning: The long commentary surrounding this verse in the uploaded source is interspersed with corrupted readings and later debate. This is a translation of its securely discernible conclusion and associated passages, not a complete translation of all intervening Sanskrit and Tamil material.
+
+Additional recoverable Maṇidīpikā commentary on verses 88–92 This translation supplements the older short accounts; it does not replace the separately marked corrupt mixed Sanskrit–Tamil passages. The relevant source readings occur principally around transcript lines 1665–1698 and 1790–1809. On verse 87 and the opening of verse 88. Having argued that Lakṣmī cannot be the independent principal object of a vidyā in precisely the manner of the Lord, an objection proposes that she is merely an upalakṣaṇa, an accompanying sign by means of which the Lord is identified. The author responds that the teachers have established not a merely incidental indication, but qualification (viśeṣaṇatva), in the same manner that qualities belong to their qualified subject. The difference matters: the qualifying element participates in determining which Lord is intended; it is not discarded once the object has been identified. An objection from the differing use of the word śrīmat in the earlier and later parts of the Dvaya is discussed in the intermixed Tamil. A purely verbal distinction, taken against the received explanation of तदन्तर्भावात् त्वां न पृथग् अभिधत्ते श्रुतिर् अपीति (“because you are included in Him, even scripture does not mention you separately”), would sever what tradition has regarded as inseparably joined. Some say that attributing the office of qualifier to Śrī in the portion concerned with the means could threaten the teaching of a single independent means. But if that consideration forced the Goddess out of the relation, the same argument would exclude her from the supreme goal, contrary to the teaching that she is an object of service together with the Lord. It is no answer to regard her as an incidental sign in both halves, because then the difference between a genuinely qualified Lord and a mere verbal designation would disappear. The commentators therefore insist on the real qualification of the Lord by Śrī, while determining the particular efficacy of each qualifier in accordance with its own nature. The root then raises the objection, भरस्वीकरणभावात् रक्षा सङ्कल्प वर्णनात् , “Because she does not receive the burden [independently], and because she lacks the resolve to protect [in that independent manner].” But this argument mistakes the conditions under which a real qualifier has an operative role. The Lord's qualities such as compassion and protective affection do not themselves separately accept the surrendered person's burden or formulate an independent protection-resolve. Nevertheless these qualities truly qualify the Lord to whom surrender is offered and have a definite efficacy in the relation. Why, then, should Śrī—who is conscious and stands in the relation of Wife, and whose concord with the Lord is expressly taught—not qualify the refuge while having her own appropriate function? In particular, the acceptance of the burden and resolve to protect that directly include the ending of punitive restraint belong to Bhagavān. Śrī does not independently initiate these punitive or antipunitive resolves. Yet because her intentions are in accord with His, she is associated with the process and with the fruits of protection; and where the fruit is the complete experience of Him in knowledge and bliss she has a genuine gracious role. Thus her efficacy as a qualifier is more than that of an unconscious quality, not less. The commentary explains the difference by the word सामरस्यं, harmony or concord: both can have an operative relation to the same protective action without becoming two independent holders of the rod of chastisement. Verse 89 accordingly states, न स्वीकारो न सङ्कल्पः श्रियो ब्रह्म-गुणस्य च । द्वयोरप्युपयोगोऽस्ति सामरस्यं श्रियोऽधिकम् ॥ “Neither acceptance [of the burden] nor an independent resolve belongs to Śrī or to a quality of Brahman; nevertheless both have their usefulness, and Śrī possesses the additional distinction of concord.” The comparison does not reduce her to an insentient quality. Rather, it establishes a shared negative condition—neither is a second independently self-sufficient protector—while preserving her own conscious and harmonious participation as a divine Person. Verse 90 restates the initial difficulty: qualities are admitted to qualify the refuge even though, taken separately, they do not accept the protective burden or formulate a resolve to protect. For the same reason it is incoherent to deny Śrī's qualifying status solely because she does not independently undertake those two acts. The original commentator distinguishes what serves as a qualification from what serves as the principal subject or means. A qualifier can be truly relevant without becoming a second principal to whom the whole saving activity is attributed. On verse 91. The divine couple, who have a single concordant purpose, are referred to by scripture in all the Lord's operations as qualifier and qualified. Here ऐकरस्यं does not mean that the Husband and Wife form a single, numerically identical act of resolve concerning every operation. The Goddess cannot have a direct punitive intention in respect of all operations, because punitive intention is excluded by her constant graciousness. Nor can it mean a merely verbal unity that obscures her actual participation. Rather, the natural force of the term is agreement in purpose and affection. This is illustrated by the familiar statement that Hari acts after looking at her face, and by the traditional picture of His activities being performed for her pleasure. The communion in pleasure and intention explains why she can accompany all His actions without personally resolving to perform each punitive action. The source explains this as the concord of their desires, not the obliteration of their distinct natures. A further objection cites statements that the Lord protects together with the Goddess, and maintains that these should be read as two equally primary subjects of the saving act. The response is that a text which expresses cooperation does not thereby settle the question whether the two have the same unrestricted relation to every aspect of the act. Nor does declaring her to be a qualifier imply that she lacks a specific gracious efficacy. Scripture and the earlier teachers must be taken together, especially passages concerning the Mother's freedom from chastisement, the Lord's unrestrained independence, and the twofold enjoyment of the divine couple. Neither a merely formal viśeṣaṇa nor unrestricted shared supremacy is supported by all those texts at once. On verse 92. The text न साक्षान्मोक्ष सङ्कल्पः परतन्त्रेषु कश्चित् । स तु नारायणस्यैव स्वतन्त्रस्य रमापतेः ॥ is not intended as a denial that Lakṣmī can bestow the good of liberation in any sense. The negation is deliberately qualified by साक्षात् , “directly,” and concerns the independent resolve which removes all divine restraint constituting the obstruction to liberation. That sovereign resolve belongs to Nārāyaṇa alone, who is described as स्वतन्त्रः, the independent one, and as रमापतेः, the Husband of Ramā. The phrase does not deny Śrī's auspicious role in obtaining the fruit, nor does it erase the marks of her power, pervasiveness and sovereignty established elsewhere. All dependent conscious beings lack the particular absolute independence here denied, but the kind of dependence differs radically. A bound soul is dependent through its condition as a subject of karma; Lakṣmī's relation to Bhagavān is eternal and established through the concord of their wills. The ु े द्विर्तुयोः, “it is difference has already been expounded under the statement सद्धं तदुभये च्छातः सवर्यै श्वयर्तुश्रत established through the will of both, since the scriptures speak of universal sovereignty for both.” The teacher does not infer from the common word paratantra that the Goddess is a bound soul. Nor does he infer from her divine stature that she possesses a separate punitive intention equal to that of the Lord. The commentary explicitly distinguishes ways of being an instrumental means. Ordinary devotees and teachers can assist another by instruction and right knowledge; Brahmā and other divine beings may be called beneficial through their subordinate service, but none independently cancels the Lord's punitive intention. A teacher may impart nyāsa or upāsanā; Śrī's assistance is different, consisting in gracious intercession and concord with the Lord in the giving of the desired divine experience. In her case संसारार्णवतारिणी (“she who carries one across the ocean of worldly existence”) and विमुक्तिफलदायिनी (“giver of the fruit of release”) retain their positive significance, provided their scope is read according to the difference between removal of the Lord's punitive obstruction and the conferral of the blissful fruit. The commentary objects to an argument that relies on mere reasoning to dismiss scriptural phrases calling her the giver of release. The character of Śrī established by scripture—Mother of the universe, exclusively gracious, eternally the Lord's Wife—must govern the interpretation. This is not a license to attribute to her a separate unlimited sovereign resolve. It is a refusal to reduce the words about her kindness and beneficence to empty compliments. Equally, one must not use the claim that scripture declares her sovereign as a reason to assign her the punitive administration that contradicts the same scriptures' insistence on her mercy.
+
+The resulting position is twofold. She is not merely a chance indicator (upalakṣaṇa), since her relation and service are essential to the Lord's manifestation as refuge; and she is not an independent second principal exercising all acts of universal punishment and the cancelling of that punishment. When she is called the giver of liberation, the declaration is retained in the gracious and mediated sense that belongs to her. When the fully independent cancelling of punitive bondage is intended, the author reserves that resolve to Śrīpati alone.
+
+Continuation: verses 93–100
+
+Textual status: A manuscript gap and damaged Tamil/Sanskrit passages prevent an entirely unabridged rendering. This section translates all recoverable coherent argumentation, retains the root verses completely, and marks lacunae. The earlier sections (especially 72–74 and 88–92) also remain incomplete.
+</details>
+
 </details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
-<details><summary>मणिदीपिका - अवतारिका</summary>
+<details><summary>श्रीशैलेशः - अवतारिका</summary>
 
 एवं पूर्वाचार्यवचन जातं कृत्स्नमपि अस्मदाचार्य पक्ष एव सुसङ्गतम् इति वक्तव्यमिति विरोधः सर्वोऽपि निरस्तः। अतः –
 </details>
@@ -5489,13 +5209,18 @@ upāyatva virudd māna āyādriya prasangaṃ ivviḍattile vāyak māṅālove�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+Is Śrī a genuine qualification of the One who is the refuge, or is she merely an incidental indication of him? If this is all that has been considered here, where is the discussion of her status as a means?
+</details>
+
 <details><summary>मूलम्</summary>
 
 विशेषणं शरण्यस्य श्रीः किं किं वोपलक्षणम्।  
 अत्रैतावच् चिन्तितं चेद् उपायत्वकथा कुतः॥९३॥
 </details>
 
-<details><summary>मणिदीपिका</summary>
+<details><summary>श्रीशैलेशः</summary>
 
 इत्यत्र यदुक्तव्यं तच्छ्रुवं प्राप्तावसरे वक्ष्यामः। एवं सिद्धोपायशोध्यनाधिकारवत् श्रीमुन्न्याय-सिद्धान्तन्यासातिलकादिषु प्रिय उपायत्वं दृढतरमुपपद्यते
 
@@ -5522,11 +5247,18 @@ upāyatva virudd māna āyādriya prasangaṃ ivviḍattile vāyak māṅālove�
 ननु ‘न स्वीकारो न सङ्कल्पः प्रियो ब्रह्म-गुणास्य च’ इति भरस्वीकृतत्वाभाव रक्षासङ्कल्पाभयभाव-वर्णनं कथमुपपद्यते? ‘भरस्वीकारक रक्षासङ्कल्पप्रसक्ते हि उपायत्वम्; तस्य प्रियः उपायत्वं, तर्हि ‘संसारार्णवतारिणी’, ‘विमुक्ति-फलदायिनी’, ‘धर्मकामार्थ मोक्षादा’; इत्यादि प्रमाणानिष्पन्नम्।
 </details>
 
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+What is to be said in response to this verse will be said when the appropriate occasion is reached. Just as in the section examining the already-established means (siddhopāya-śodhanādhikāra), so too, it may be argued, in the Mūlanyāya, Nyāsasiddhāñjana, Nyāsatilaka and similar works the status of Śrī as a means is established even more firmly. First, in the section of the Mūlanyāya, the text cites the example of the deities of the Agni–Soma offerings and the like. Its point is that Śrī and the Lord of Śrī may both be spoken of as the deity to whom the self is offered as the oblation (ātma-havis). The mixed Tamil–Sanskrit words preceding this explanation in the transcript are damaged; their readable point is that the example of paired deities is brought in to explain how the two can be spoken of together in a self-offering sacrifice. Again, in the venerable Nyāyasiddhāñjana, their connection is explained by more than one procedure. There is the construction in which Śrī is a qualifier and Brahman the qualified; there is also the way that terms for Mahendra, Agni, Soma, and similar deities are used in ritual application. Accordingly, one may describe the single deity intended by the whole offering of the self as Brahman distinguished by Śrī, or explain the application through the other procedure indicated there. These two methods have been cited as establishing the relation of the divine couple as the object of self-offering. In the Nyāsatilaka, too, the passage concerning Mahendra, Agni, and Viṣṇu speaks of the reality to which one surrenders as endowed with an articulated distinction (pariṇamita-vaiśiṣṭya-vibhava). On this basis the opposing interpreters maintain that what is to be approached is not merely one member considered in isolation. They press the point further: when the analogy of a dual designation of sacrificial deities is used, it must not be deprived of its force by limiting Śrī to a merely incidental role.
+
+Even where one accepts her status as qualifier, the reality qualified is the deity intended in the offering; the force of such a ritual designation must be explained. The opponents allege that refusing their conclusion would contradict the discussions of the established means and of the paired deities. [Transcription difficulty.] The argument in this portion abruptly repeats words about the unity of the deity intended by the ātma-havis, and about the two forms of subordination or sovereignty. The transmission does not support a reliable clause-by-clause rendering of this repeated wording. The commentator states that whatever additional distinction is required will be shown when the relevant interpretation is explained, and that further enlargement is unnecessary here. An objection is then raised: how can the earlier declaration, “neither acceptance nor resolve belongs to Śrī or to a quality of Brahman,” be maintained? Acceptance of the burden of protection and a resolve to protect seem to be precisely what constitutes the function of a means. If Śrī has such a function, there are scriptural expressions calling her the one who brings beings across the ocean of transmigration, the one who bestows the fruit of release, and the one who gives dharma, desire, prosperity, and liberation. If a protective resolve is denied to her, why is there no contradiction with these authorities? The Sanskrit epithets cited are: संसारार्णवतारिणी । विमुक्तिफलदायिनी । धर्मकामार्थ-मोक्षादा । “The one who carries beings over the ocean of saṃsāra”; “the giver of the fruit of liberation”; and “the giver of dharma, desire, prosperity and liberation.” This question introduces the next verse.
+</details>
+
 </details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
-<details><summary>मणिदीपिका - अवतारिका</summary>
+<details><summary>श्रीशैलेशः - अवतारिका</summary>
 
 अतः सङ्कल्पनिषेधे प्रमाणगण विरोधः कुतो न स्यात् इत्यत आह-
 </details>
@@ -5541,13 +5273,18 @@ upāyatva virudd māna āyādriya prasangaṃ ivviḍattile vāyak māṅālove�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+[Her meanship in that unrestricted sense] is not stated by scripture; the supposition is contradicted by the nature of the matter itself. It has been shown that release from sins entails the cessation of wrath.
+</details>
+
 <details><summary>मूलम्</summary>
 
 नोपायत्वं श्रुतं कृति-रर्थसामर्थ्य बाधिता।  
 पापेष्यो मोक्षणं कोप-निवृत्तिरिति दर्शितम्॥९४॥
 </details>
 
-<details><summary>मणिदीपिका</summary>
+<details><summary>श्रीशैलेशः</summary>
 
 इति।
 
@@ -5562,11 +5299,16 @@ upāyatva virudd māna āyādriya prasangaṃ ivviḍattile vāyak māṅālove�
 onrum vārādu। ippaḍi ‘sarvapāpeṣu mokṣayiṣyāmi’ enru kāryakaraṇa rūpa samasta pratibandha nivṛttiprabandha nivṛttiyai ccolla svataḥ prāp’māna paripūrṇabhagavadanubhava-nibandhāb collitṭrāyitru. एतत् वाक्यकथकमित्यादं वाक्यं।
 </details>
 
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+The meanship which constitutes a distinguishing mark of Brahman consists in the conferral of complete blissful experience together with the removal of all obstacles. In particular, there is the removal of the Lord's chastisement, which has continued in response to beginningless transgression. The Tamil insertion in the source describes the bondage brought about by that beginningless divine displeasure and the removal of the entire group of impediments; several words in the insertion are not recoverable. The words “is not stated” do not mean that no scriptural or traditional statement ever speaks of Śrī as granting a fruit. Rather, the kind of meanship involving the removal of punishment cannot be predicated of one who never punishes. The bestowal of the complete enjoyment of bliss by her, taken in itself, is entirely possible. The author will make this explicit in the verse beginning with the granting of likeness or equality. Thus scriptural declarations of her as saṃsārārṇava-tāriṇī (“the one who conveys beings across the ocean of saṃsāra”) and vimukti-phala-dāyinī (“giver of the fruit of liberation”) are intended to establish her giving of the experience of complete bliss. They do not compel one to ascribe to her the independent removal of punishment. Why, then, cannot a contrary statement about the means be accepted? The author says that liberation from sins has been explained by the teachers as the removal of wrath. The commentator recalls their distinction between two impediments: that which obstructs attainment, and that which obstructs the means. The former includes a free resolve by the Lord that a particular offender is not fit to approach him; the latter concerns the resolve connected with conferring the sought result in view of the person's conduct. When the divine restraints are removed, their effects—including association with insentient matter—are removed through the grace that terminates punishment. The mixed Tamil gloss explaining these two impediments is partly corrupt and cannot safely be expanded beyond these recoverable clauses. The assurance सर्वपापेभ्यो मोक्षयिष्यामि । “I shall release [you] from all sins,” is consequently construed as the removal of all impediments of the nature of cause and effect. The removal of what opposes attainment, and of what produces adverse experience, is included in “all sins.” With this removal there is the enjoyment of the Lord that is otherwise intrinsically to be attained. The teacher's explanation of the verse is recalled in support of this construction. Therefore the kind of unlimited independent resolve which removes the entire range of prohibitions and bestows bliss belongs to the Lord; the mother is not independently the bearer of his punitive office. The next verse states this explicitly.
+</details>
+
 </details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
-<details><summary>मणिदीपिका - अवतारिका</summary>
+<details><summary>श्रीशैलेशः - अवतारिका</summary>
 
 ‘सर्व-पापेभ्यः’ इत्यधिकारे yirudaiya ariye cceydāga prāptivirodhi gaḷaiyum pratikūlānubhava hetu kkaḷaiyum saṅgra hikkiṟadu’ इत्यस्यार्थे सर्वकर्महानिमन्त्रं ‘कोपशब्देन’ साधारणामतेषां स्वानुभो वा भट्टिकृत्येवञ्च-भवानन्तनिरपेक्षसङ्कल्पः पुण्यविधि विघ्ननिरसनानधिकाशयानन्दानुभवप्रदातृत्व लक्षण-मुपायत्वं भगवत एव उपपद्यते, न मातुरित्याह् –
 </details>
@@ -5581,13 +5323,18 @@ onrum vārādu। ippaḍi ‘sarvapāpeṣu mokṣayiṣyāmi’ enru kāryakar
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+And that [resolve] is fitting only for the wielder of punishment, not for the Mother. No dependent being possesses a direct, independent resolve to grant liberation [by removing all restraints].
+</details>
+
 <details><summary>मूलम्</summary>
 
 तञ्च दण्डधरस्यैव न मातुरूपपद्यते।  
 न साक्षान्मोक्षसङ्कल्पः परतन्त्रेषु कश्चित्॥९५॥
 </details>
 
-<details><summary>मणिदीपिका</summary>
+<details><summary>श्रीशैलेशः</summary>
 
 इति।
 
@@ -5646,11 +5393,18 @@ ivalai puruṣakāramāga Veṇḍugiratu. īśvaran daṇḍadharanāgaiyāle i
 [^212_1]: RRH. p. 108.
 </details>
 
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+She is sought as the puruṣakāra, the advocate who commends us to the Lord. The mixed Tamil expression explains that this is so precisely because the Lord is the wielder of punishment. This is what is meant by “only the wielder of punishment.” It is only the Lord, whose resolve is not contingent on an outside cause, who can be the means in the specific sense of granting the fruit through the removal of the restraint already imposed. A contrary account must not confuse the ability to chastise with actually assuming the office of chastisement. Nor can it be said that because Śrī has the capacity for chastisement, the same kind of meanship is fully possible for her. If one merely considers capacity, it might be ascribed to her too. But the statement “we seek her as the puruṣakāra because the Lord is the punisher” expressly places the act of punishing on the Lord's side. It is not absence of abstract capacity that is at issue: what is meant is the actual punitive determination. Therefore the meanship consisting in its cancellation is not attributed to Śrī. Hence the author says “not fitting for the Mother,” recalling the teaching:
+
+नित्येवैषा जगन्माता विष्णोः श्रीरनपायिनी । “Eternal indeed is this Mother of the world, Śrī, who is never separated from Viṣṇu.” The scriptural and traditional descriptions of her universal motherhood, of her beneficent character, and of the absence of an actual inclination to punish are intended. In such negative formulations the denial of a qualified activity is directed at the distinguishing feature of that activity, just as particular qualifications in ritual or linguistic usage may determine what is really being excluded. The supplied reading here gives corrupt analogies involving a red turban and a ritual oblation; their exact verbal forms cannot securely be restored. The removal of obstructions has primacy. The commentators on the Lord's assurance to release from all sins have explained that the intended object is the termination of all impediments of causal and consequent kinds, while the enjoyment of the Lord naturally follows upon that termination. Thus “no direct resolve to grant liberation” refers, as explained, to the resolve to remove the punitive restraint that opposes attainment. Such a resolve does not belong to dependent conscious beings independently of the Lord's own resolve. Terms such as “means” used of Brahmā and others, or of devotional and surrender practices, have their own subordinate or instrumental senses and do not make their bearers independently able to cancel the Lord's punishment. Śrī can indeed be a cause of liberation by a mediated route, in the sense expressed by the teacher's words that the Lord acts after looking upon her face. Her gracious involvement disposes him to favor the devotee. This is why a later verse will speak of the destruction of bondage through the Lord. Her dependence is grounded in the everlasting concord of the two, not in the karmic subjection that defines ordinary transmigrating persons. The commentator cites another statement, damaged in the transcript, to the effect that her being for the sake of the Lord is established through divine will and through scriptural declarations of the sovereignty of both. The import of the traditional saying that those bound by the Supreme Lord in the exercise of his play are to be freed by him alone, not independently by others, is that no dependent conscious being becomes an unrestricted refuge either for itself or for another. The word “dependent” does not strip Śrī of her invariable divine dignity; it distinguishes the direct independent author of the removal of punishment from a real, gracious, but dependent participant in the divine work. In speaking of Nārāyaṇa alone, the author indicates the Lord whose very name establishes his connection with all beings and who governs and orders everything other than himself. The expression “the independent husband of Ramā” states the same unrestrained sovereignty: in him is the freedom by which he rules and commands the whole. His relation to Śrī is also implicit in the designation Nārāyaṇa. The commentator invokes statements describing Viṣṇu as giver of liberation and as the cause of bondage and release. Consequently the liberation that removes the Lord's own restrictions on attainment is effected by the independent Lord, the wielder of punishment, not by the mother conceived as an equally independent actor. The cited Tamil explanatory sentence begins by saying that Śrīman Nārāyaṇa alone is the refuge of all souls. The corresponding Sanskrit invokes the Lord as the perpetual, magnanimous refuge of every world. Its further point is that the Lord endowed with his consort and auspicious qualities brings about both the removal of what is unwanted and the acquisition of what is desired, without need of an external helper. Some words of this Tamil citation are unintelligible in the transcript. The termination of the Lord's own punitive resolve, and of all the obstacles resulting from that resolve, lies with the independently sovereign Lord. The author therefore invites readers to examine the two cited lines from the explanation of the Rahasyaratnāvalī in the next verse.
+</details>
+
 </details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
-<details><summary>मणिदीपिका - अवतारिका</summary>
+<details><summary>श्रीशैलेशः - अवतारिका</summary>
 
 एवं निग्रहसङ्कल्प तत्कार्य-भूत समस्त प्रतिबन्धक वर्ग निरोध निवृत्तिः दण्डधरेण निरुङ्कुश स्वातन्त्रेण भगवतैव निरोध निरोपणे भवतीत्यर्थः उदाहृत रहस्यरत्नावलीवाक्यजातं बाधाकृतं इत्याह –
 </details>
@@ -5665,24 +5419,34 @@ ivalai puruṣakāramāga Veṇḍugiratu. īśvaran daṇḍadharanāgaiyāle i
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+They have explained the true purport of the stanzas of the Rahasyaratnāvalī and the like. Let discerning, virtuous people examine this carefully and make the matter known.
+</details>
+
 <details><summary>मूलम्</summary>
 
 रहस्यरत्नावल्यव्याख्यागार्धद्वयं जगुः।  
 विशोभेण विमुच्येतद् विद्वां कुर्वन्तु साधवः॥९६॥
 </details>
 
-<details><summary>मणिदीपिका</summary>
+<details><summary>श्रीशैलेशः</summary>
 
 इति।
 
 उदाहृत रहस्यरत्नावल्यव्याख्यागाधद्वय वाक्यजातं तत्र प्रदर्शिंत प्रमाणजातञ्च अस्मदुक्त विमर्शं उक्तमर्थं निष्ठन्वनु विपाश्चितः।
 </details>
 
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+The quoted two half-verses from the explanation of the Rahasyaratnāvalī, together with the array of proofs presented there, must be reconsidered in the light of the distinction just made. Let the discerning examine them particularly and ascertain the conclusion. On such examination it is found that the passages cannot be used to overthrow what has been established here. Previously the expression “resolve for liberation” was used for removal of the punishments and restraining determinations; no dependent being is the independent immediate agent of this removal. There is, however, another meaning: the resolve to bring the soul to its final end by bestowing the fullness of blissful experience of the Lord. In that sense a gracious resolve may belong to Śrī together with the Lord as well, since this accords with the scriptural evidence and implies none of the forbidden punitive action. With this distinction in mind, the author continues.
+</details>
+
 </details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
-<details><summary>मणिदीपिका - अवतारिका</summary>
+<details><summary>श्रीशैलेशः - अवतारिका</summary>
 
 एवं विमर्शने ‘अस्मदुद्घृत एवायं इति सुनिश्श्रयो विरुद्धां भवतीति भावः। पूर्वं निग्रह-सङ्कल्पादि निवर्तन लक्षण मोक्ष सङ्कल्पः। साक्षात्सङ्कल्पितत्व-भाव। इत्यर्थं परिपूर्ण भगवदनुभवानन्द प्रदानलक्षणशेष-प्रापण सङ्कल्पः श्रीश्रीशयोर्ुभयोरपि संभवति, प्रमाणानु-गुणत्वात् विरोधाभावात्चेत्यभिप्रयन्नाह –
 </details>
@@ -5702,6 +5466,15 @@ ivalai puruṣakāramāga Veṇḍugiratu. īśvaran daṇḍadharanāgaiyāle i
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+**(97)** But the resolve to bestow equality [with the Lord in enjoyment] belongs either to the Lord alone or to both [members of the divine couple]. This has been shown by Deśika in the section on the Catuḥślokī and elsewhere.
+
+**(98)** Lakṣmī bestows every fruit, either directly or through a mediating sequence, as declarations such as “the giver of every desired object” amplify the greatness of her generosity.
+
+**(99)** Thus let wise persons carefully consider what was said in the section on the Gadya.
+</details>
+
 <details><summary>मूलम्</summary>
 
 “सामञ्जस्येदं निस् सङ्कल्प-स्वीकारयैवार्थयोभयोः। चतुःश्लोक्याधिकारो दौ देशिकैरिति दर्शितम्॥९७॥  
@@ -5712,7 +5485,7 @@ ivalai puruṣakāramāga Veṇḍugiratu. īśvaran daṇḍadharanāgaiyāle i
 इति गाथा श्लोकेष्वि-विभ्रष्टान्न्तु विपश्चितः॥99a,b॥
 </details>
 
-<details><summary>मणिदीपिका</summary>
+<details><summary>श्रीशैलेशः</summary>
 
 इति
 
@@ -5747,11 +5520,22 @@ ivalai puruṣakāramāga Veṇḍugiratu. īśvaran daṇḍadharanāgaiyāle i
 [^217_1]: Brahmasūtra 4. 4. 21
 </details>
 
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+The equality here is that intended by the scriptural teaching that equality in enjoyment alone is established. What is meant is the resolve to grant the complete blissful experience that constitutes this equality. A statement in the Catuḥślokī-bhāṣya is cited to this effect: the resolve to grant the full experience may belong to the Lord alone, or to him together with his consort—let the authorities decide the matter; in any event, attributing the granting of the goal to Śrī in the manner established by the Vaiṣṇava path is not inconsistent. The alternatives “alone” and “together with his consort” must not be confused with a contention that both possess the punitive office in equal independence. References to the Lord with Lakṣmī, the divine source and cause, can support the second alternative: the joint divine benefaction. The commentator notes that the teaching concerning the status of a wife in relation to her husband's primacy also bears on the interpretation. The combined agency of the divine couple in the conferral of the gracious fruit is, in his view, compatible with the scriptural order. Even if the first alternative were adopted, Śrī's being the giver of that fruit would not be excluded in every sense, for her contribution through puruṣakāra remains possible. [Damaged reading.] The transmitted sentences comparing the two alternatives contain disordered words about precedence, scriptural congruity, and the separate and joint status of the spouses. No certainty about their precise syntax is possible from this transcript. The preceding translation retains the intelligible propositions, without pretending to render the destroyed constructions verbatim.
+
+A question might be raised: once the Lord's punitive resolve and all the impediments arising from it have ceased, how can the full blissful experience still require a further resolve? Why should such experience be counted as a goal to be asked for, if it arises of itself when the obstacles are gone? The commentators answer that the intended puruṣārtha is not exhausted by the bare absence of hindrance. The state of uninterrupted service accompanying the full enjoyment of the Lord remains an object to be desired. The sentence explaining that this service is to be prayed for and received is partly garbled in the transcript, but its reference to anavacchinna-kaiṅkarya, unbroken service, is clear. The argument also asks whether effort directed toward something already assured by the removal of obstacles would be purposeless, or even an interference with that which must follow from the Lord's decree. The response invokes the distinction between performing the surrender that the scriptures prescribe and attempting independently to manufacture its salvific fruit. One must still carry out what scripture enjoins, and the means which carries it to fruition is the appropriate object of reliance. The commentator adduces a traditional passage on the supreme Person who governs all, is subtler than the mind, and is to be known as the highest; the transmitted citation here is not intact. The author says “directly or through an intermediary” to show that the teachers also recognize the action of Lakṣmī in bringing about the supreme end. “Every fruit” is unlimited in the general expression, but the kind of immediacy that belongs to each fruit must be understood in accordance with the object. The source invokes descriptions of her as gracious, readily pleased, the refuge, and the giver of desired things. The point is her munificence, expressed also through references to her granting protection and benefit in the Lord's supreme abode. The commentary recalls the description of Sītā in the Rāmāyaṇa: प्रसन्ना ह मै ली जनकात्मजा । “For Maithilī, the daughter of Janaka, is gracious.”
+
+अलमेषा परित्रातुं राक्षस्यो महतो भयात् । “She is able to save these rākṣasī women from a great danger.” The preceding half of the cited verse in the transcript is damaged. The reference exemplifies the scope of the Mother's compassion and power to give protection. Other cited expressions include bodily health, prosperity, the destruction of hostile forces, happiness, and the gift of liberation: शारीरारोग्यमैश्वर्य्यम् अरिपक्षक्षयस्सुखम् । “Bodily health, prosperity, the defeat of the enemy's faction, and happiness.” विमुक्तिफलदायिनी । “The one who bestows the fruit of liberation.” The commentator likewise alludes to the Vedic request for Śrī, generous and beloved of the gods, and to her many names. Thus “giver of every fruit” encompasses a broad variety of gifts and supports the language of her gracious participation. Her particular beneficial function has already been described, so it cannot be dismissed as if she were an accidental sign rather than a real qualification of the saving Lord.
+
+This half-verse concludes the citation and the appeal to the teacher's explanation in the Gadya section. The immediate surrounding commentary does not supply a distinct explanatory passage solely for this half-verse; its discussion continues the account of Śrī's direct and mediated conferral of fruits and leads into the verse on her qualification of the means. A separate explanation has therefore not been invented.
+</details>
+
 </details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
-<details><summary>मणिदीपिका - अवतारिका</summary>
+<details><summary>श्रीशैलेशः - अवतारिका</summary>
 
 पूर्वमपि उपयोगविशषोक्तत्वात् उपयोग विशेषानुपलक्षणत्व वर्णनं निर्विबन्धनम् इत्याह –
 </details>
@@ -5768,6 +5552,15 @@ ivalai puruṣakāramāga Veṇḍugiratu. īśvaran daṇḍadharanāgaiyāle i
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+**(100)** In the removal of bondage she acts through the Lord, while she herself is the means for dharma and other ends. Is Śrī then a qualification of the saving Means, or could she possibly be merely an incidental indication of it?
+
+The source immediately continues with the first half of verse 101. Because the commentary expressly discusses this question together with verse 100, that half-verse is retained as a contextual quotation, not counted among the requested eight root verses: अत्रैतावत् चिन्तितं चेत् उपायत्वकथा कुतः ॥१०१a–b॥ “If only this much is considered here, whence would a discussion of her meanship arise?”
+
+**(101)** If this much alone is what has been examined here, whence comes the discussion of her being a means?
+</details>
+
 <details><summary>मूलम्</summary>
 
 ईदृश बन्धहानिः धर्मादिरसाधनं स्वयम्।  
@@ -5776,7 +5569,7 @@ ivalai puruṣakāramāga Veṇḍugiratu. īśvaran daṇḍadharanāgaiyāle i
 अत्रैतावच् चिन्तितं चेद् उपायत्वकथा कुतः॥101.a,b॥
 </details>
 
-<details><summary>मणिदीपिका</summary>
+<details><summary>श्रीशैलेशः</summary>
 
 इति॥
 
@@ -5982,11 +5775,28 @@ ivalai puruṣakāramāga Veṇḍugiratu. īśvaran daṇḍadharanāgaiyāle i
 [^220_1]: V. P. I. 9. 124.
 </details>
 
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+The first distinction: mediated removal of bondage and direct bestowal of other fruits. The expression “removal of bondage of this kind” must be construed in accordance with the nature of the thing concerned. When beginningless ignorance and the other restraints brought about by the Lord's punitive intention are removed, Śrī may be a cause in concert with the Lord. But she is not the immediate, independent author of the removal of his punishment. This is the intention of “through the Lord.” By contrast, “the means for dharma and so on, herself” is said on the authority of the scriptural and traditional evidence, and because there is no contradiction in such an attribution. We should consider the declarations “the giver of every desire is Ramā,” “the giver of dharma, desire, prosperity, and liberation,” and “the giver of the fruit of release,” along with the other cited proofs. By “dharma and so on” the author intends the several human ends; it is their attainment that is in view here. The construction is a compound embracing dharma and its fellow ends, and “herself” has the force of “directly.” Because Śrī can function in these appropriate ways, her being the qualification of the Supreme Person, who is the already-existent means, is established. He says “qualification of the means.” In the first half of the Dvaya mantra her relation to the Lord is an essential qualification. “Or is she an incidental indication?” is an emphatic question: the repeated interrogative serves to deny the alternative with particular force. No one can reasonably call her merely an extraneous sign, rather than the real qualification of the one who saves. The author then asks, in the half-verse that follows, whether Śrī's status as a means has actually been established here. The question sends us back to the section examining the established means. There the explanations of the Gadya and the Catuḥślokī determine, on the basis of what the subject permits, that meanship in the sense of granting the complete blissful experience can belong to Śrī, while meanship that includes the independent annulment of punishment belongs to the Supreme Person. If that is the settled interpretation, how can the meanship which is itself a defining attribute of Brahman be claimed for Śrī? It cannot be claimed in precisely that unrestricted form. The objection that the section on the established means establishes merely Śrī's status as a qualifier, never describing any particular efficacy of hers, misconstrues the phrase “qualification of the means.” Certain disputants label the commentator's reading of the whole section an extravagant interpretation. But this accusation overlooks the fact that the term “qualifier” is used together with her actual, fitting function. Let those who reverse its meaning and call this reading audacious examine the relevant words. [The line of verse-like Sanskrit in the supplied transcript is broken; the preceding rendering preserves the clear protest against the charge of rash interpretation.] Objection concerning her dependence and fitness to be a means. Some have argued as follows: because she is dependent, it cannot be appropriate to regard her as the giver of liberation. A dependent conscious being is supposedly liable to the condition of transmigration; therefore she is not even a fit and auspicious object of meditation. The opposing interpreters answer that this was already refuted by the teaching that Śrī's dependence is not like the condition of another soul under the Lord's sovereignty. Although her relation to him is a dependence sustained by his will, it is not the involuntary, karmic subjection which accounts for transmigration. Moreover, the teachers have praised the Goddess as one through whom even the Lord is approached and made gracious. How could anyone, they ask, imagine that such a Goddess is liable to the state of saṃsāra? To this the commentator replies: the criticism is exceedingly feeble. No one competent in this dispute has argued simply that, because Śrī is a dependent conscious being, she must be subject to saṃsāra and therefore cannot bestow liberation. The argument actually made was about the direct act of removing all the restraints imposed by the Lord. On the contrary, the author himself has said that Lakṣmī gives all fruits directly or mediately, and has thereby upheld her fitness for an auspicious salvific role. The supposed denial that she is a fit object of contemplation therefore has no foundation in his account. Nor can the opponents appeal to the words “there is no direct resolve for liberation among dependent beings” as if they stated a denial of every resolve or of every salvific role whatsoever. The adjective “direct” and the precise nature of the resolve are essential. The sense is that among dependent beings there is no independent resolve for liberation in the form of the removal of every obstacle. In the case of beings such as Brahmā, the obstacles are connected with transmigration and with the workings of divine māyā, so their dependence prevents them from being the independent cancellers of the Lord's restraint. Śrī, although dependent in a very different and divine way, likewise has no immediate punitive resolve; her intercession and her concord with the Lord are the appropriate route by which his grace cancels the obstacles. The text invokes a statement that her being for the sake of the Lord is established through the divine will and through the authorities which also declare the sovereignty of the two. Its exact wording is partly damaged. How could anyone assert that this text ascribes to Śrī the same saṃsāra-producing dependence as that of ordinary souls? The commentary invokes the teaching of Parāśara Bhaṭṭar and other earlier teachers concerning her greatness and her inseparability from the Lord. [Several Sanskrit words in this quotation are fused and illegible.] Their teaching of her being for his sake, or of her dependence established by the will of both, is not contradicted by such expressions as “eternal” and “natural.” Because the will in question is eternal, the relation arising from it lasts for as long as her very being; it is not an adventitious property like a karmically acquired limitation. Finally, scripture teaches her as a qualification of the Lord: being his qualification implies dependence on him as the qualified; there is no independent sovereignty comparable to his unrestricted freedom. Whether the meanship of Śrī is actually scripturally attested. A further attack cites the statement that unrestricted meanship is “not heard” of her and concludes that her meanship is merely a strained supposition contradicted by the sense of scripture. This too, says the commentary, has already been answered. The preceding argument did not rest on a crude denial of her meanship because of her consciousness or supposed eligibility for transmigration. It explicitly accepted the mode of her dependence taught by scripture and made a distinction of functions. Statements concerning her governing dignity and bestowal of fruits are not rejected. Nor is it correct to allege that scripture and sacred tradition do not teach her meanship. The sources invoked include expressions about the Lord accompanied by Lakṣmī, Śrī as the one who transports beings across the ocean of worldly existence, Śrī as the giver of the fruit of liberation, and the scriptural expression describing her as gracious and generous. Their bearing must be examined in the sense in which the teachers actually explain them. The commentary goes on to reject an interpretation based merely on the accidental meanings of individual words, rather than on her beneficent nature. Her universal motherhood, constant service of her husband, and gracious mediation accord with the scriptural statement that she is the eternal Mother of the universe and the inseparable Śrī of Viṣṇu. One cannot make these statements the basis for assigning her the entire punitive office. But neither may one use that denial to suppress the genuine significance of the descriptions of her mercy and beneficence. The cited tradition of her eternal wifehood and maternal nature is not contradicted by the proper distinction of the Lord's independent action and her mode of assistance.
+
+It must therefore be emphasized that the author did not say that there is no Vedic or other scriptural authority for Lakṣmī's meanship. He said that there is no valid proof for meanship in which she herself resolves to remove the punitive hindrance and thereby bestow the whole result in the manner of the independent Brahman. The meaning of the matter precludes that special attribution. The giving of bliss itself, by contrast, is entirely possible for her: no opposing fact prohibits it. Her meanship, as a real qualification of the established means, consists in her bestowing complete joyful experience; verse 98 expressly explained how the giving of the fruit can be direct or mediated. Statements that teach her capacity to bestow the supreme end are consequently explained according to this form of her efficacy, without depriving her of a real salvific role. Thus the criticism directed at the earlier section on the established means is misplaced. An opposing interpretation of “anger” and “release from sins.” An opponent now asks whether the term nigraha (restraint or punishment) is being used for wrath itself, or more generally for any obstruction to liberation. If wrath is meant, it is argued, liberation cannot simply consist in the cessation of wrath; the teachers have said that “liberation from all sins” is the disappearance of all inauspicious things, and that the word pāpa can include even meritorious deeds that bind a person to further consequences. Furthermore, the Lord may still have to resolve to grant another fruit after the cessation of anger. If any obstruction is meant, the opponent says, Śrī can intend the removal of impediments as well. Even the conferral of ordinary good results can sometimes become an obstacle to liberation; the Goddess certainly has power to bestow such results. How, then, is one to exclude her from the entire field of removing obstructions? The opponent develops the argument: one cannot infer from her power to bestow desired fruits that she has an intention to punish. Meritorious acts, when they carry the desire for fruit, can impede liberation; their fruit and the intention to grant it may be ceased. The mother might also make such a gracious resolve, especially for one who has begun to seek liberation. If the distinction is between the imposition of a punitive restraint and the cancellation of effects that have become undesirable, then one must show precisely which act is disallowed to Śrī. The opponent concludes that there is no inherent contradiction in speaking of her resolving to make liberation possible. The answer insists on the actual words of the author: “liberation from sins is the cessation of wrath.” He is referring to the Lord's punitive determination that constitutes an impediment to attaining him. The debate cannot be shifted to an undefined class of external obstructions without argument. In the teachers' explanation of “I shall release you from all sins,” the word “sins” includes impediments to attainment, impediments to the means, and causes of unfavorable experience. The Tamil gloss quoted here in the transcript distinguishes these three; the words designating their classes survive, although the surrounding quotation is broken. The decisive restraint is the Lord's will that an offender is not yet fit to approach him. It is this deliberate punitive determination whose termination is called the cessation of anger. Śrī, whose very nature is solely gracious, cannot independently be the subject of that punitive resolve and therefore is not independently the subject of its cancellation in the same way. There is a separate linguistic objection. The opponents debate the difference between kopa (anger) and nigraha (punitive restraint), asking why one may not reason from one word to the other. The commentator replies that a valid objection should take its starting point from the word actually used in the verse. The word here is kopa, not the broader nigraha. Only after determining the intended meaning of kopa may one argue about other kinds of restriction. By moving immediately to the general category of “obstacles,” the opponent has not met the distinction asserted in the root verse. [Explicit manuscript gap.] The supplied transcription stops this argument in mid-construction and then has the notation {{gap in the ms.}}. No English words have been supplied for missing Sanskrit. The next recoverable passage begins with a fresh objection.
+
+Objection based on the power to remove impediments. “Even so,” says another opponent, “one cannot establish that she is incapable of giving liberation. If the cessation of wrath is only one kind of removing an obstacle, she may possess the power to remove every impediment even though she does not perform punitive action. It has already been conceded that she has the power associated with the office of punishment, though she does not actually exercise it. In the same way that her possession of the capacity for all creation was taken to explain statements of her cosmic causal power although she does not personally perform punitive creation, her capacity to put an end to wrath may justify calling her the cause of liberation although she does not herself carry out that act.” This, the commentator replies, has not been correctly considered. The objection does not touch the point at issue. Śrī's resolve may properly concern certain hindrances, such as the ending of a fruit sought through merit which has become an impediment to the attainment of the Lord. But this does not make her the independent subject of a resolve to remove all obstacles, including those instituted by the punitive determination of Bhagavān. It is that all-inclusive removal which defines the particular meanship under discussion. Power or capacity is not identical with undertaking the whole activity. The deeds which cause the punitive determination that perpetuates worldly existence come under the designation of sin. Even acts of merit are included insofar as they entail the continuity of bondage or fall under the Lord's judgment. The entire collection of such actions is an obstacle through its connection with divine displeasure. Since Śrī does not herself exercise the resolve to cancel the Lord's punitive decision, the totality of the cosmic acts and the act of liberating by the removal of every impediment cannot be predicated of her in the sense which constitutes the defining characteristic of Brahman. But, says the commentator, if the opponents merely assert that she has the capacity for these things, what have they established against us? We have already accepted her capacity, as expressed by the earlier verse that she has the power but does not exercise the corresponding will. We do not accept, however, that the whole actual cosmic operation or the entire independent liberation-producing operation is hers. In claiming only capacity, the opponent has approached rather than overturned our position. The commentator recalls the previously discussed distinction: statements that causal activity and the granting of liberation belong to both do not mean that both exercise the entirety of the activities that define Brahman. The full exercise of cosmic action and the complete bestowal of liberation constitute that defining characteristic. One can recognize her power and her real conferral of bliss without attributing to her the entire activity specified by the Upaniṣadic declaration “from which these beings are born” and by the Brahma-sūtra beginning “from which the origin and the rest [of the universe proceed].” Those scriptural passages establish the unique unrestricted action of Brahman. The teachers' contention is not that Śrī lacks ability; it is that the activity, in its totality, is not directly hers. A new proposal: liberation means only the disappearance of ignorance. An opponent then proposes that the term mokṣa should be understood here simply as the removal of avidyā. To include the removal of every kind of obstacle in the definition of liberation would be unnecessarily elaborate. Indeed, the bhāṣya says that liberation is the disappearance of ignorance. In the account of the Tattvatīkā, ignorance is what obstructs the natural expansion of the soul's consciousness; the concealment brought about by the three-guṇa material nature is connected with a beginningless grave offense. The opponent contends that this power of concealment is also subject to the Goddess's will, since the Catuḥślokī-bhāṣya describes the activity of material nature as dependent upon her. Concealment is not by itself an experience of suffering and may be useful for the enjoyment of ordinary pleasures other than liberation. Therefore, the opponent says, it should be possible to grant that she intends such concealment, and also that she removes ignorance. Her meanship as a liberator could then be accepted without any difference in kind from the Lord's. The opponent cites a verse from the Śaraṇāgati-dīpikā, whose supplied transcription is damaged: दीपस्तमेव जगतां दग्धा रुचिते । दीघं तमः प्रतिनिवर्त्यमिदं ध्रुवाभ्याम् ॥
+
+Textual note. This is an uncertain transcription, not a secure restoration of the cited original. The recoverable image is that of a lamp or light and the long darkness to be turned away by the divine pair. The damaged words cannot responsibly be translated as a complete Sanskrit sentence. The opposing interpreters conclude that because Śrī is sovereign, and unlike an ordinary bound person has no involuntary natural dependence, she may possess a resolve to bring about liberation just as her husband does. They appeal also to the section on the Caramaśloka as teaching her sovereignty, union with the Lord, and capacity to grant the goal. Further appeal to the Caramaśloka and the divine couple. A longer string of cited Sanskrit verses describes the Goddess as the Lord's beloved, a companion in dharma, and a sovereign of beings. It argues by comparison with other contexts: a reality may be the one material cause of the universe yet be described together with qualifications; likewise, a single prescribed object of meditation or a single prescribed refuge may be approached as qualified by its auspicious attributes and by the divine wife. To insist on one object of surrender is no more to ban the inseparable wife than to ban the qualities of the Lord. The analogy of a luminous object and its radiance is invoked to explain how a distinct but inseparable qualification may be conveyed in an expression that primarily names one member. The verses also remember Śrī as one who ferries beings across saṃsāra, and as joined with the Lord in the matters of means and goal. The concluding verse in this string is particularly relevant: पत्नीविशिष्ट ... प्रपत्तव्य इहोदितः ॥ “The one [Lord], qualified by his wife, is stated here as the object of surrender.” The middle of the verse is corrupt in the supplied transcript; only its governing conclusion can be translated securely. Response: concealment of the Lord is a punitive act. The commentator now replies that the opponent's conception of the removal of ignorance is no better than the previous proposal. Śrī cannot be the independent subject of a resolve that removes all impediments to the Lord, since the original resolve establishing the obstruction is punitive. Nor is it permissible to assign to her the resolve for concealment by three-guṇa matter, as if it were a purely gracious action. What is concealment by the three-guṇa nature? It is the obstruction to the experience of the Lord's own nature. Its resolve may be paraphrased: “Let this material nature bring it about that beings who have offended me do not experience me.” That is a resolve against the soul's attainment of the Lord. It is punitive, and cannot be attributed to a mother whose nature is solely beneficent. It is true that the Catuḥślokī-bhāṣya says that the activities of matter are dependent upon her. This must be understood, however, of transformation and those other actions that do not include punitive concealment; otherwise her participation in punishment would follow. It is no answer to say that concealment does not produce pain in itself and may assist ordinary pleasures apart from liberation. The resolution that prevents the soul from experiencing the joy of liberation is exceedingly opposed to its good; for that reason it necessarily has the nature of punishment. Nor is the difficulty removed by the suggestion that concealment supports other ends. It can support the experience of hell just as it can support nonliberating enjoyments; the punitive aspect is not thereby eliminated. Accordingly, the meanship of removing ignorance, when ignorance is understood in this punitive and concealment-producing sense, is not hers in precisely the same way as it is her husband's. The alternative meanship approved by the author—granting complete blissful experience in a manner fitting the Mother's gracious nature—remains fully possible and has no such defect. Concerning the citation from the Śaraṇāgati-dīpikā, where the Lord and Goddess are spoken of in connection with light and the removal of the long darkness, the sense must be that the Lord is the lamp, and the Goddess shares in the removal of darkness by the consent and gracious cooperation described in the earlier teacher's statement about his looking upon her face. The darkness is the contraction of knowledge caused by the stream of karma. Without this consideration of the Mother's subordinate but real co-operation, the citation would falsely ascribe punitive governance to her. Response to the Caramaśloka argument. The opponent also maintained that Deśika himself taught a resolve to grant liberation as belonging to her in exactly the same way as to her husband. The cited words, properly examined, establish rather that Brahman qualified by his wife is the principal object, and that the resolve to give the unsurpassed bliss is appropriate to this qualified Lord. The examples of one material cause and of one prescribed meditation illustrate how an essential qualification may be retained when one primary object is designated. Statements that the Lord or Śrī is the object of approach must be considered according to the relevant syntactic and theological relation; they do not establish that the divine wife's resolve includes the punitive cancellation of beginningless obstruction. Nor is the reference to the Lord's assumption of a vow of protection (trāṇa-dīkṣā) pointless. It expresses the divine couple's joint gracious efficacy in bestowing delight, without requiring the wife herself to be the punisher. Nor does the “two means” objection become unintelligible on this interpretation. Since the wife is genuinely connected with the means, one may need to ask how the unity of the means is preserved. The answer is that her meanship is that of the qualification, not that of a second equally independent primary means. The opponent alleges that if she is merely a qualifier, no distinct meanship can remain and so the objection of two means could never arise. This is mistaken: a qualifier may have its own genuine and fitting operation. That is precisely why the question can be raised. But because her operation is subordinate to the principal and distinct from his independent cancellation of punishment, the plurality of functions does not make two independently supreme refuges. Thus the author's explanation both allows the question to arise and resolves it by distinguishing the primary and the qualifying functions. Some opponents allege that this interpretation has in effect conceded their own doctrine, since it admits that Śrī too has meanship. That charge, the commentary says, is without substance. Merely ascribing meanship to the qualification does not prove that she is a second principal object of reliance, or that her meanship includes all the acts belonging to the Lord. The author has consistently and explicitly defended the efficacy that suits her nature. His conclusion is not that she has no meanship, but that its range is determined by her position as the Lord's inseparable consort and qualification, and by the absence of punitive governance in her. In support of this, the commentary recalls numerous earlier verses and statements: the Lord's cosmic creation follows his resolve; Śrī is the qualification of what is to be surrendered to, as are the Lord's auspicious qualities and glorious body; she is a qualification of the reality taught in all the meditations; her being regarded as the principal object of a meditation would entail the same unrestricted causality as the Lord's, and so it is not established; her presence in the Lord's activities must be understood according to their harmony and to her proper contribution; she can grant every fruit directly or mediately; and in the cancellation of bondage the connection is through the Lord whereas other fruits may be bestowed immediately. These are not rival doctrines but parts of the same distinction. To allege that only her intercession was mentioned is therefore to overlook the actual discussions of her role in granting fruits and in the undertaking of surrender. The words “directly or through an intermediary” in particular affirm her status as a giver of fruits, not merely as an inert sign. Since she is not the wielder of punishment, her role in the cancellation of punitive bondage is to be stated as mediated through the Lord. The rival interpreters, by contrast, sometimes ascribe to her only an abstract capacity to remove bondage while denying any actual operation; such a description would be less, not more, than the role the author has consistently assigned her. The verse does not deny that she is a genuine participant in the act of surrender. Rather, it establishes that, as a qualification of the Lord, she belongs to the very object of the devotee's act of entrusting himself. The cited texts on the offering of the self, and her role in that offering, are consistent with this account. The etymology of the name Śrī. A final objection is introduced. If one derivation of the word Śrī means “she removes all faults” (śṛṇāti nikhilaṃ doṣam), does that not directly imply that she also makes the resolve to free the soul from the sins which produce punishment? Why, then, deny her meanship involving the removal of the Lord's punishment? The reply turns to Deśika's explanation in the Dvaya section: the senses of the word Śrī in the first half of the mantra are to be understood in relation to the Lord's being the means. They are not independent proof of her being an unrestricted means equal to her husband. The Tamil passage in the transcript explains that the senses attached to Śrī are suitable to her role in making the Lord accessible as refuge; the senses arising in the second half are appropriate to the goal. The commentator notes that the teachers give six traditional derivations of Śrī. The relevant group contains these Sanskrit expressions as transmitted: शृणोति, श्रावयति, श्रीयते , श्रयते , शृणाति निखिलं दोषमिति । “She hears”; “she causes [another] to hear”; “she is resorted to”; “she resorts to”; “she removes every fault.” In the explanation “she enriches the world through her qualities” (śrīṇāti ca guṇair jagat), her qualities such as compassion lead those who depend on the divine couple to the complete flowering of auspicious qualities, and this connects with her status as part of the goal. The Tamil gloss recalls the grace of the Lord and of the Lady of the lotus, and how their grace brings about this perfection. The other derivations, including “she removes every fault,” are pertinent to her connection with the Lord as the means and to her gracious recommendation of the devotee to him. The Tamil gloss to the last derivation refers to clearing away the deeds and other things that oppose those who are under her care. It does not follow that every meaning in these derivations makes her independently carry out every salvific act. Rather, the derivations illustrate functions that are parts of her contribution to the Lord's operation as the means, and especially to her intercession. The teacher's expression concerning “the meanship of her husband” (paty-upāyatva-yogena) makes precisely this point: the attributes of Śrī have their relevant place in the saving efficacy of the Supreme Person. They do not, merely by their etymological force, establish an independent meanship which itself comprises the annulment of all punitive restraints. This concludes the recoverable commentary immediately before the author introduces the next numbered root verse, 102.
+
+Textual status of verse 100's commentary This commentary contains an explicit gap in the manuscript and substantial corruption in the OCR/ transcription of both Sanskrit and Tamil. The complete surviving source sequence has not been discarded: it is retained verbatim in the accompanying appendix. The English above follows the surviving argument in its transmitted order and translates its legible clauses, but some mutilated or unintelligible phrases cannot be translated word-for-word. They must be checked against the manuscript or a more reliable edition before an entirely unabridged English edition can be claimed.
+
+Continuation: Verses 101–150
+
+This half-verse belongs with the immediately preceding verse, which distinguished the dissolution of bondage brought about through the Lord from the direct bestowal of other ends. The author asks whether all that has been established concerns only Lakṣmī's being a qualification of the alreadyestablished means, or perhaps merely an incidental indication of that means. If that is all, how did the question of her own meanship enter the discussion? The expression “the removal of such bondage” is to be understood according to the nature of the matter: the removal of ignorance, karma and similar obstacles which follow from the Lord's punitive resolve has the Lord as the principal agent. The expression “by herself” in speaking of Lakṣmī's conferring such fruits as dharma signifies immediately, not by an intermediary. Since her particular contribution is thus possible, she is truly a qualification of the Supreme Person, who is already established as the means, and not a superfluous description. That is the intention of the explanation of the word “qualification.” An opposing interpreter argues that Lakṣmī, being dependent, cannot herself grant liberation. Dependence of a conscious being, he says, characterizes the condition of bondage. The reply distinguishes the dependence of souls driven through saṃsāra by beginningless karma from Śrī's eternal relation to the Lord. Her dependence is not an accidental state brought about by karma. It is due to the eternal will belonging to her and her Husband, and the tradition teaches her exceptional nature and continuing fitness for the divine offices. The scriptural declaration that she is the cosmic Mother is not negated by her eternal devotion to the Lord's purpose. Her powers and her supreme graciousness must therefore not be confused with the limitations of bound individuals. The opponent further argues that if liberation consists in the cessation of the Lord's punitive wrath, the Mother, who never punishes, cannot be the one who directly brings that cessation about. The response accepts the precise distinction while rejecting the larger denial of her beneficent office. Since the Lord alone bears punitive agency, the reversal of the punitive resolve is attributed to him. But complete bliss, release's positive enjoyment, and the many other gracious benefits may be given by Śrī immediately or through his agency. Her power to confer these is taught in the texts that call her the giver of all desired fruits. Merely to say that she can produce the removal of every obstacle does not establish that she actually possesses the punitive resolve which is reversed; the issue is the actual nature of her salvific operation, not the absence of power. The source at this point explicitly marks a gap in the manuscript. Several Sanskrit and Tamil phrases on either side of it have also been seriously damaged in transcription. No English words have been invented for the gap. What follows is the recoverable argumentative sequence, not a certification that every original syllable survives. A further objection is raised from the etymologies of the name Śrī. One derivation says “she removes all faults” (śṛṇāti nikhilaṃ doṣam). Does that not give her the direct resolve to eradicate every sin? The reply invokes the six derivations explained by the teachers. Some belong to her role in relation to the Lord as means, others to her connection with the goal. In the former group her hearing the devotee, causing the Lord to hear, being resorted to, resorting to him, and removing faults are forms of her gracious recommendation and assistance in the Lord's saving operation. The meanings cannot be stretched beyond that context to make her independently undertake every punitive and salvific act. Thus the words of the name Śrī can establish a distinctive means-related contribution without establishing a status coequal to the Lord in the removal of punishment. [The extended Tamil explanation in the transcript is not consistently legible; the complete transmitted sequence is retained in the source appendix.]
+</details>
+
 </details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
-<details><summary>मणिदीपिका - अवतारिका</summary>
+<details><summary>श्रीशैलेशः - अवतारिका</summary>
 
 नन्वेवं प्रिय उपायभावानङ्गीकारे इतरशङ्क्या-द्याचार्याणां विशेषतः श्रीतत्वनिरूपणेऽमर्थं मुधा स्यात् लक्ष्म्याः पुरुषकारत्व निद्य्ययोगोः सर्वसंमतिपन्नत्वात् इत्यतः आचार्य दिव्य प्रवन्धजात वाक्यपर्यालोचनया लब्धं श्रिया विशेषं प्रतिपादयति-
 </details>
@@ -6003,6 +5813,13 @@ ivalai puruṣakāramāga Veṇḍugiratu. īśvaran daṇḍadharanāgaiyāle i
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+**(102)** Having thoroughly examined the statements of the teachers, the meaning that has been firmly established is now stated: according to the learned, Lakṣmī's intercessory office and her eternal association [with the Lord] stand together.
+
+**(103)** Moreover, in the act of surrender, she is included in its object in the capacity of a qualification [of the Lord].
+</details>
+
 <details><summary>मूलम्</summary>
 
 *आलोऽड्याचार्य वाक्यानि सुनिपुणार्थं उच्यते।  
@@ -6011,7 +5828,7 @@ ivalai puruṣakāramāga Veṇḍugiratu. īśvaran daṇḍadharanāgaiyāle i
 विशेषणतया न्यास-विद्ययत्वमिहकम॥१०३॥
 </details>
 
-<details><summary>मणिदीपिका</summary>
+<details><summary>श्रीशैलेशः</summary>
 
 इति
 
@@ -6026,11 +5843,16 @@ ivalai puruṣakāramāga Veṇḍugiratu. īśvaran daṇḍadharanāgaiyāle i
 ‘इत्थं प्रपत्तिविषयतत्त्व नामन्मत्रानुसारतः। विभुः पत्न्या गुणाद्यैश्च विशिष्टो विष्णुरस्त्रवानः॥’ ‘गुणविभागा cciṟapadiye puttva-prabhāvittuvādi-gaḷāle pratāpottarnāy dōṣadhūrnāy nirkkira īśvaraṇaip’parra īśvarārkku śrītvamātṛtvādi-gaḷāle vanda mādevatvamādi guṇātiśaya ttāle ival avanai pāṟra nāmakkoru puruṣakāra-māgaiyān īśvarasvātantryantān menru coḷlil ippadiye sahadharmacāriṇiyāna ivaḷāle viśiṣṭa-nāykkondu śaraṇya māga ippadiye īśvarasvātantryam niyat memru koṇḍāl oru pramāṇattukkum virodhamillai’ इत्यादि।
 </details>
 
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+An objection may now be stated. If meanship of Śrī is not accepted, all the discussions undertaken by the teachers and others in describing the nature of Śrī would be fruitless, since there is general agreement that she has the intercessory office and eternal association with the Lord. The author therefore announces the special feature belonging to Śrī that emerges on careful scrutiny of the divine compositions of the teachers. The words “as a qualification” establish the relevant kind of participation in meanship. Just as the Lord's qualities have a relevant contribution as his qualifications, so too Śrī has a contribution of this sort. But it does not follow that she has the status of principal means, which belongs to Bhagavān. The natural import of viśeṣaṇatva is precisely that she qualifies him. It has already been explained that the teachers deny the mere qualities a separate resolve to protect or accept the entrusted burden; this does not deprive those qualities of usefulness corresponding to their meaning. In the same way, the texts and the tradition describe for Śrī a particular beneficial contribution, appropriate to her very nature and connected with the acceptance of surrender. The meanship that arises from this definite contribution is acknowledged in the treatise of our teacher, but her being the principal means is not. Nor is there an independent meanship consisting in her annulment of the Lord's punitive act. Her positive means-related function consists in the granting of the experience of complete bliss and the benefits connected with it. This is the meaning of her being a qualification. The commentator invokes the previously discussed proposition that, in the knowledge of surrender, Viṣṇu qualified by his wife, qualities, and other inseparable features is the object. The Tamil extract in the source contrasts the Lord, made majestic by his glory and able to remove faults, with Śrī, who has the greatness of being Śrī and Mother and who serves as the intercessor for those who approach him. The intended conclusion is that the Lord's independence is not contradicted if the object of refuge is understood as he who is qualified by her, his consort; this is compatible with the whole range of cited authoritative texts.
+</details>
+
 </details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
-<details><summary>मणिदीपिका - अवतारिका</summary>
+<details><summary>श्रीशैलेशः - अवतारिका</summary>
 
 एवं विशेषणत्वमेव सहप्रान-माचार्यैस्स्थितत्वेन वर्णितमित्यभिप्रेयाह –
 </details>
@@ -6045,13 +5867,18 @@ ivalai puruṣakāramāga Veṇḍugiratu. īśvaran daṇḍadharanāgaiyāle i
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+The teachers have shown scriptural examples for this connection through a qualifying element, including where that element is conscious; the qualification is preserved by reference to the [principal] protector. [Reading of the final compound uncertain.]
+</details>
+
 <details><summary>मूलम्</summary>
 
 विशेषणेन सम्बन्धे चेतन्ये चास्य देशिकैः।  
 दर्शिता श्रौतदृष्टान्ता घटकापेक्षा रक्षिता॥१०४॥
 </details>
 
-<details><summary>मणिदीपिका</summary>
+<details><summary>श्रीशैलेशः</summary>
 
 इति।
 
@@ -6066,11 +5893,18 @@ ivalai puruṣakāramāga Veṇḍugiratu. īśvaran daṇḍadharanāgaiyāle i
 [[P244]]
 </details>
 
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+The verse is introduced to show that the teachers themselves taught this real relationship of qualification, supported by Vedic illustrations even where the qualifying term is conscious. The relevant passage is the verse beginning “In cases such as Mahendra, Agni and Viṣṇu.” The commentator explains that, when Śrī is again mentioned in the first half of the surrender-mantra as a qualification of the refuge, scriptural illustrations reinforce the fact that she really qualifies that refuge, and that her contribution is consequently meaningful. This is the sense of the teaching attributed to the earlier commentators. The phrase concerning the protector's need of a mediating element [the final compound is damaged in the transcript] recalls that Śrī's special contribution makes the Lord, otherwise seemingly difficult to approach in his greatness, accessible. The Lord accepted in surrender is therefore qualified by Śrī. The word vaiśiṣṭya, “being characterized by,” is understood here through the relation of qualified and qualifier, especially because the passage explains the term śrīmat.
+
+The commentator distinguishes the examples. The first illustrates the general relationship of qualification. The next examples concern the possibility of a conscious being standing in the place of a qualifier. A difficulty is raised: in the Agni–Viṣṇu rite the dual expression seems to indicate a conjunction of two conscious entities, not merely a relation in which one is the qualification of the other. How can Agni's consciousness be taken as an illustration of a conscious qualifier? The answer is that the cited teaching is concerned with the qualifying relation, and the relative principal status of Viṣṇu has been established independently. Thus, even though the words of the dual compound can convey a relationship between two conscious realities, in the context of the Lord as the qualified reality the fact that one is a qualifier is established from other valid evidence and from the intended sense. In the rite addressed to Indra with the vajra, Vṛtra is a conscious entity who can nevertheless be mentioned as qualifying Indra as the destroyer of Vṛtra. The difference in the mode of qualification does not make consciousness incompatible with that position. This is the sense of the teaching ascribed to Kumāravaradācārya.
+</details>
+
 </details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
-<details><summary>मणिदीपिका - अवतारिका</summary>
+<details><summary>श्रीशैलेशः - अवतारिका</summary>
 
 ‘वज्रेणेन्द्रदेवताक’ कर्मणि चेतनभूतस्य वृत्रस्य विशेषणत्वेऽपि चैतन्यमस्तीति ‘प्रकृति’ शब्देन तस्य ग्रहणं इत्येतत् सर्वम-भिप्रेत्य ‘चेतन्ये वाच्य देशिकैः प्रयुक्तम्’ इति श्लोक प्रति-पादितोऽर्थः कुमारवरदाचार्यैः प्रतिपादित इति इत्याह –
 </details>
@@ -6087,6 +5921,13 @@ ivalai puruṣakāramāga Veṇḍugiratu. īśvaran daṇḍadharanāgaiyāle i
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+**(105)** As greatness is a qualification of Indra and others, and as Agni is a qualification according to the intended sense; likewise [the relevant term qualifies] Viṣṇu, and Vṛtra [qualifies] Indra, the slayer of Vṛtra.
+
+**(106)** Thus taught the master Varada when explaining the Nyāsatilaka.
+</details>
+
 <details><summary>मूलम्</summary>
 
 यथामहत्वमिन्द्रादे-र्विशिष्टत्वार्थि विशेषणम्।  
@@ -6095,7 +5936,7 @@ ivalai puruṣakāramāga Veṇḍugiratu. īśvaran daṇḍadharanāgaiyāle i
 व्याख्या कुर्वन्न्यासतित्क-माहेवं वरदो गुरुः॥106a,b॥
 </details>
 
-<details><summary>मणिदीपिका</summary>
+<details><summary>श्रीशैलेशः</summary>
 
 इति।
 
@@ -6108,11 +5949,16 @@ ivalai puruṣakāramāga Veṇḍugiratu. īśvaran daṇḍadharanāgaiyāle i
 न चास्तित्वर्थविधिष्ठार्थानामित्ति न वक्ष्यचार्य-वाक्य प्रतिपन्नमिति वाच्यम्। “विष्णोरर्थप्राधान्ये सत्यप्येतन द्वन्द्वेन सह पठितस्याग्रे प्राधान्यस्याप्यत्त्वर्थतः सिद्गत्वात्। एतत्देवाभ्यामिन्नार्थ विशेषितत्वयुक्तम्। चेतनद्रव्यान्वय-मात्रपरमिति ‘मान’ शब्देन समप्राधान्यं न विवक्षणीयमिति गण्यते। अन्यथाप्राधान्ये सत्यपि द्वन्द्वेनेति हेतुपादान-विरोधः। महेन्द्राग्निनां महेन्द्राग्ना यागे अचेतन महत्तत्वचेत-नेन्द्रयोरधिष्ठोभ्य भावेनान्वयः। एवमाग्नावैष्णवे कर्मण्यजनाविष्णवोरविशेषेण प्रथमान्तोऽपि सम्बन्धेन स्वसमभिव्याहृत विष्णु पदार्थ सामर्थ्याद्देव्याः विशेषणत्व-लाभ आर्थं सत्यनयोर्विशेषण विशेष्यभावेनैव क्रियान्वयो विवक्षितः” इति वरदाचार्याणां हृदयमित्यभिप्रायेणाह। एवं वरदो गुरु रित्युक्तम्। एवमजनी सोमीयदृष्टान्तस्येऽपि चेतन द्रव्यमात्रान्वयपरत्वं द्वन्द्वेनोपजीव्यम्। न तु सम-प्राधान्यमिति हृदयम्।
 </details>
 
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+In explaining the Nyāsatilaka, Varada Guru uses examples intended to illustrate different aspects of the relation. Just as the greatness of Mahendra and related beings is a qualification and need not be worshipped separately, so in rites addressed through compounds such as Agni–Viṣṇu the relationship of the deity words must be understood by their intended force and not automatically as two entirely independent and equally principal recipients. Even when Viṣṇu is primary in meaning, the dual expression may join the terms in a way that accommodates the relation of qualifier and qualified. The Vṛtra example supplies a further illustration where a conscious entity may enter such a qualifying relation. The commentator rejects the assertion that Varada's words cannot carry this implication. The example concerns the relation of the two terms in the rite and the primary purport of the action. The expression mātra—“merely”—in an explanation of a conjunction of conscious entities cannot mean that the two are equally principal in every respect, for that would contradict the qualification already made concerning Viṣṇu's primacy notwithstanding the dual compound. In the Mahendra example the insentient property of greatness belongs to the conscious Indra; in the Agni–Viṣṇu rite, even though Agni and Viṣṇu are both denoted by grammatically coordinated words, the intention may be a relationship of qualification determined by the context. The same applies mutatis mutandis to the Agni–Soma example. The purpose is to show that a dual expression does not by itself establish equality of status between the two objects.
+</details>
+
 </details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
-<details><summary>मणिदीपिका - अवतारिका</summary>
+<details><summary>श्रीशैलेशः - अवतारिका</summary>
 
 विशेषण सम्बन्ध’ इति प्रति-पादितोऽर्थः ‘वृद्धिह्यासेति’ सूत्रोक्त न्याय्यनुगुणे इत्याह-
 </details>
@@ -6127,13 +5973,18 @@ ivalai puruṣakāramāga Veṇḍugiratu. īśvaran daṇḍadharanāgaiyāle i
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+By the method applicable to both examples furnished in the sūtra beginning “Increase and decrease,” the many illustrations employed here are indeed intelligible in just this way.
+</details>
+
 <details><summary>मूलम्</summary>
 
 वृद्धिह्रासेति सूत्रोक्त-दृष्टान्तोभयनीतितः।  
 अन्योक्तानेक दृष्टान्ता एवमेव हि संगताः॥१०७॥
 </details>
 
-<details><summary>मणिदीपिका</summary>
+<details><summary>श्रीशैलेशः</summary>
 
 इति।
 
@@ -6154,11 +6005,16 @@ ivalai puruṣakāramāga Veṇḍugiratu. īśvaran daṇḍadharanāgaiyāle i
 विशेषणत्वं उपजीव्योपमा क्रियते, महेन्द्राग्नाविष्णु प्रभृति-वदिति। तभापि दृष्टान्तद्वयापि चेतनचेतनत्वेनमय् न चाग्नेः प्राधान्यं किन्त्वार्थिकं विशेषणत्वमस्तीत्युक्तम्। तथा श्रीरपि चेतनत्वेन विशेषणभूतयति आत्म हरिस्स्वेच्छ्य-त्ववत्। इत्यन्त सर्वसाम्यतथा ‘एवमेवहि सङ्गता’ इत्युक्तम्।
 </details>
 
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+The author connects the use of these illustrations with the reasoning used in the sūtra beginning “Increase and decrease.” In that earlier argument, a difficulty is posed because the illustrations of reflected light in water and of space in containers do not correspond in every respect to the thing illustrated. The Supreme Self is described as present within earth and other entities, whereas the sun's appearance in water may be seen as a reflection rather than a literal confinement. In the case of space, space is truly within a pot, but the corresponding relationship does not mean that the Supreme Person is confined in the way a pot seems to confine space. The sūtra's exposition isolates the relevant aspect of the examples, including the appearance of increase and decrease, and does not make the incidental limitations of the examples attributes of Brahman. Similarly, the diversity of conditions in which the Lord abides in conscious and insentient things does not subject him to their faults. The two analogies are reconciled with the intended doctrine by using only the pertinent similarity. The same method applies to the analogies invoked here. One might object that greatness is insentient whereas Śrī is conscious; or that Agni and Viṣṇu seem jointly primary in the dual compound whereas Śrī is a qualification; or that Vṛtra is an enemy of Indra, and therefore cannot be like Śrī. The reply is that the particular point of comparison is being a qualifier, not identity of every property of the things compared. The examples are admitted so far as they illustrate that relevant feature. Since Agni is also interpreted as a qualification in the required sense, the example does not establish his independent primacy. Śrī too, though conscious, can be a qualification of the Lord. That is the force of “the examples are fitting in precisely this fashion.”
+</details>
+
 </details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
-<details><summary>मणिदीपिका - अवतारिका</summary>
+<details><summary>श्रीशैलेशः - अवतारिका</summary>
 
 एवं विशेषणत्वमेव श्रीवैशिष्ट्ये उपमिते सति श्रीप्राधान्येऽपि निदृष्टान्त इति निश्चयः इत्यादिश्चाह-
 </details>
@@ -6173,13 +6029,18 @@ ivalai puruṣakāramāga Veṇḍugiratu. īśvaran daṇḍadharanāgaiyāle i
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+When Śrī's status as a qualification has been compared to greatness, Agni, and Vṛtra, how could one conclude that the example of Agni establishes her primary status?
+</details>
+
 <details><summary>मूलम्</summary>
 
 श्रीवैशिष्ट्ये महत्वानि-वृत्ररूपमिते सति।  
 श्रीप्राधान्येऽपिनिदृष्टान्त कथम्॥१०८॥
 </details>
 
-<details><summary>मणिदीपिका</summary>
+<details><summary>श्रीशैलेशः</summary>
 
 इति।
 
@@ -6274,11 +6135,16 @@ ivalai puruṣakāramāga Veṇḍugiratu. īśvaran daṇḍadharanāgaiyāle i
 [[P256]]
 </details>
 
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+When the illustrations of greatness, Agni and Vṛtra are employed to establish Śrī's relation of qualification, how could one conclude that the Agni example proves her primacy? Here the commentator confronts an opposing explanation according to which passages in the Nyāsatilaka and other texts teach the meanship of the couple, and, by the examples of divine pairs in sacrificial language, establish their being equally and principally objects of self-offering. The opposing explanation allows either the qualifier-qualified relation or a wholly co-principal arrangement of the pair. The commentator rejects the proposed alternative: the authorities actually establish Śrī's character as a qualifier, and one cannot deduce an equal and independent primacy merely from a dual expression used as an analogy. In surrender, the Lord bearing Śrī and all his auspicious qualities is the object. The fact that Śrī belongs to that object does not deny her real participation; but it also does not establish an independent refuge alongside her Husband. The received ritual manner of surrender is toward the Lord qualified by Śrī. The prior teachers speak of the Lord's feet as furnished with the greatness expressed by śrīmat. They do not direct the practitioner to construct two independent principals who receive the surrendered self equally. The same principle is operative in discussions of the root mantra and the mantras of surrender: Śrī is presented as an inseparable qualifier of the Lord in his roles as protector, master and goal. The quotation “she is existence; she is the I-consciousness,” in its context, is interpreted in relation to her defining presence in the Lord and not as abolishing the qualifierqualified relation. Some object that examples employing two deity names must express the joint deity-status of two entities. The reply is that they establish a conjunction relevant to the ritual use, but that fact by itself leaves the kind of relation to be determined by other sources. Scriptural practice can employ a compound while the thing chiefly intended remains one principal object qualified by another. The analogy with the Lord and his consort must be drawn according to the point actually at issue. What has been proved is not that Śrī is not an object at all—such a denial would contradict the author—but that her objecthood is through her real qualifying relation, and that her meanship is not independent of the Husband's. The repeated allegation that the author's position leaves her no ritual or devotional relevance is therefore rejected. The source goes on to dispute several philological alternatives offered by an opponent: whether vaiśiṣṭya has the lexical meaning of any relation whatsoever, whether it refers specifically to qualification, whether the importance of Agni in a coordinated phrase is literal or is supplied by the intended sense, and whether one can treat the same example as proving both wholly equal primacy and nonprincipal qualification. The commentator argues that the context, especially the mention of mahattva (“greatness”), identifies the relation of qualification. A statement that the Supreme Person has vaiśiṣṭya through Śrī does not license making Śrī an independent co-principal in exactly the same way. If it did, the clear comparison to a quality such as greatness would cease to serve its purpose. The reference to the phrase from the chapter on the Catuḥślokī concerning the Lord's two feet further supports this reading: the concern there is the possible appearance of two distinct objects at the beginning of the revealed wording, and its resolution through the relation of qualification. The expression yathā-viniyogam, “according to the particular ritual application,” likewise permits the appropriate distinction between principal and qualifying object. Nor do expressions that attribute devotion or attention to both members of the divine couple settle the distinct question of their being equally principal. These examples all require the interpreter to attend to the purpose of the rite and to the independent proofs that disclose the nature of Śrī's relation to Viṣṇu. [The transcript of this protracted rebuttal is exceptionally corrupt, with misread Devanāgarī, intrusions of unnormalized Tamil romanization and passages whose syntax cannot be reliably recovered. The English paragraphs above give the argument of the readable sentences; they do not claim to supply a word-for-word translation of the damaged clauses. The complete source passage is preserved in the appendix.]
+</details>
+
 </details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
-<details><summary>मणिदीपिका - अवतारिका</summary>
+<details><summary>श्रीशैलेशः - अवतारिका</summary>
 
 “मकास्स्तु तथोर्दस” इति कठश्रुतयुक्त रीत्या उभयोरपि दिव्यदम्पत्योर्शक्तिभिसन्धीत्वं व्यासक्तमिति युक्तमिति , यथायोगमनुसारेण विशेषणविशेष्यभावेन प्रधान्याप्राधान्यभूत यो व्यक्तिस्सरिद-रुद्रशब्देन देवतात्वं अस्ति इति प्रतिपादितुं ‘यथाविनि-योगमित्यस्यवाक्यत्वात् दम्पत्योः महेन्द्रावतारः। तत्र विशेषणत्वस्य स्फुटं प्रतिपत्तेः। ततश्च विशेषणभावाविरो-धेनैव, श्रियो विशेषणत्वात्कत्वं देशिकैरुद्देश्यतामस्तीति सिद्धम्। तातत् सर्वमभिसन्धायह-
 </details>
@@ -6293,13 +6159,18 @@ ivalai puruṣakāramāga Veṇḍugiratu. īśvaran daṇḍadharanāgaiyāle i
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+The Lord's being qualified by Lakṣmī is stated plainly in the section on the Lord in the Nyāyasiddhāñjana, with comparisons such as Mahendra, Agni, and Soma.
+</details>
+
 <details><summary>मूलम्</summary>
 
 महेन्द्राग्नीसोमादि वत् लक्ष्मी वैशिष्ट्यमीशितुः।  
 न्यायसिद्धान्जने चोश-परिच्छेदे स्फुटोदितम्॥१०९॥
 </details>
 
-<details><summary>मणिदीपिका</summary>
+<details><summary>श्रीशैलेशः</summary>
 
 इति।
 
@@ -6356,11 +6227,16 @@ ivalai puruṣakāramāga Veṇḍugiratu. īśvaran daṇḍadharanāgaiyāle i
 [^257_1]: Br. Su. III. 2. 20
 </details>
 
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+The author quotes the Nyāyasiddhāñjana, in the section on the Lord, to confirm that Viṣṇu is characterized by Śrī in the manner of the scriptural and ritual examples involving Mahendra, Agni, Soma, and other entities. The declaration that the relation is “plainly stated” shows that the intended sense is not the equal primacy of Śrī and her Husband. Were equal primacy intended, the passage would have said something like “according to the prescribed rite, Śrī and the Lord qualified by her are mutually related,” rather than presenting the Lord as distinguished by Śrī. Thus the use of vaiśiṣṭya follows the context and supports the already established relation of qualifier and qualified. The opponent claims that Śrī may be primary in one application and subordinate in another, and that the examples admit both alternatives. The commentator answers that if her status genuinely varied between primacy and subordination, ritual practice would have to distinguish the alternative applications. But the texts instead repeatedly compare her to inseparable radiance: “As brilliance is with the sun,” “Sītā is not separated from me,” “the two powers are of this kind,” “like moonlight to the cool-rayed moon,” and passages describing the Lord's independence. They portray a stable relation of qualification. Even where a Vedic expression appears to accord importance to both, the statement that Hrī and Lakṣmī are the Lord's consorts and the texts that establish their relation must govern the contextual meaning of that importance. Consequently Śrī is to be contemplated as a qualification in the dedication of the self and the other forms of surrender. In this way the argument is settled.
+</details>
+
 </details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
-<details><summary>मणिदीपिका - अवतारिका</summary>
+<details><summary>श्रीशैलेशः - अवतारिका</summary>
 
 किन्तु तथा विशेषणत्वेनैवोक्ता भरन्यासे प्रयोजकापास्यत्वस्य च प्रियः पति-विशेषणत्वेनैव लाभादित्यभिप्रेयाह –
 </details>
@@ -6377,6 +6253,13 @@ ivalai puruṣakāramāga Veṇḍugiratu. īśvaran daṇḍadharanāgaiyāle i
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+**(110)** Even if both are primary in the sacrifice in which the self is the oblation, nevertheless, in the entrustment of the burden [of protection], she is a qualification of the One who affords refuge.
+
+**(111)** For the entrustment of one's burden and the offering of oneself are distinct; one should not indiscriminately carry the rule for one across to the other. [The transmitted half-verse is syntactically elliptical.]
+</details>
+
 <details><summary>मूलम्</summary>
 
 यथप्यात्महविर्भक्षे प्राधान्ये उभयोरपि।  
@@ -6385,7 +6268,7 @@ ivalai puruṣakāramāga Veṇḍugiratu. īśvaran daṇḍadharanāgaiyāle i
 भरत्वमन्यासयोर्भेदा-दन्योन्यमविचारतः। १११a,b॥इति-
 </details>
 
-<details><summary>मणिदीपिका</summary>
+<details><summary>श्रीशैलेशः</summary>
 
 “अपीत्यन्न्तरं शङ्काम् ईहितमिति शेषः। वास्तवं किं न स्यादिति चेन्न। भगवतः सर्वाविश्वास्वपि श्रियो विशेष्यत्वैक स्वभावस्थ – “अनन्या राघवेणाहं भास्करेण प्रभा यथा”। “अनन्या हि मया सीता ज्योतिस्नेव क्रिम-
 
@@ -6404,6 +6287,11 @@ ivalai puruṣakāramāga Veṇḍugiratu. īśvaran daṇḍadharanāgaiyāle i
 इति दम्पत्योर्मध्ये पतिप्राधान्यस्यैवानुसन्धेयताया अभिहितत्वात् पूर्वोक्तरीत्या प्रियो विशेषणत्वेनैवानुन्धानं कर्तव्य-मिति अस्मदाचार्याणां हृदयम्। न तु विकल्पेनानुष्ठानमिति। इष्टमैपौपाधिकं स्थाने विशेषोदातुमुचितम्।
 </details>
 
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+Although both may in some sense be primary in the ātma-havir-yajña, the sacrifice whose oblation is the self, Śrī is nevertheless a qualification of the refuge in the entrustment of the burden of protection. A distinction must be drawn between the dedication of the self and the entrusting of the burden: a teaching concerning one should not be extended thoughtlessly to the other. Even if equal status were granted in the first act for the sake of the objection, the real nature of Śrī in her relation to the Lord is always that of his qualification. The commentator recalls texts comparing her to light inseparable from the sun, expressions stating that Sītā is inseparable from Rāma, the paired divine powers, the references to Śrīpati, and the recurring scriptural expression śrīmān. It is a fixed feature of the authoritative presentation that the Supreme Person is accompanied and qualified by her. Therefore, even if she is addressed as a recipient of the self-offering, in the act of entrusting protection she is to be contemplated as the qualification of the Lord who bears its burden. The text then differentiates two practical aspects of surrender. In ātma-nikṣepa—the offering or entrustment of oneself—both members of the divine couple may be spoken of as objects of the dedication. This need not make the Lady independently principal when the offering concerns protection. In bhara-nyāsa, the load of securing the intended result is laid on the one whose independent sovereign resolve brings it about. The earlier teachers distinguish these aspects by saying that surrender of one's essential nature and results is common to seekers of release, whereas entrustment of the burden has its own specially operative part. The proper intention of the rite is to hold the Husband as principal and Śrī as his inseparable qualifier, not to provide two rival alternative versions of the rite. The extensive discussion of whether the expressions “both principal” and “qualifier and qualified” can coexist in different contexts turns upon this difference of subject matter. The commentator allows a certain account of two recipients of self-offering but refuses to let it override the testimony that the final protector is the independent Lord. Other interpretations are examined and rejected when they infer from shared ritual mention that there must be completely equal independent meanship in granting liberation. The fact that Śrī can be addressed in connection with surrender is affirmed; her coequal status as a second independent bearer of punitive and liberating acts is denied.
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - ११२ स्थाने विशेषाद्</summary>
@@ -6414,23 +6302,24 @@ ivalai puruṣakāramāga Veṇḍugiratu. īśvaran daṇḍadharanāgaiyāle i
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+Just as the sūtra explains how a difference of location permits a determination of the all-pervasive [reality], with light and space as examples, so too is the intention here. [Several words in the transcript are uncertain; this reading follows the root-text parallel.]
+</details>
+
 <details><summary>मूलम्</summary>
 
 प्रकाशनिकाशत्वं विशेषोः यद्भद्ररूपिणि श्रुते।  
 तद्दृष्ट्वेति च्यशयायः॥११२॥
 </details>
 
-<details><summary>मणिदीपिका</summary>
+<details><summary>श्रीशैलेशः</summary>
 
 इति।
 
 ममर्थणीयात्महविर्देवतात्वमित्येतं श्रुत्रोक्तश्लोकान्तरो ‘आग्नाविष्णविति’ ग्रहणस्य प्राधान्यमुक्तत्वात् त्वमुपेयभूताया श्रियोऽपि श्लोक द्विविधेबन्धने हविरुद्देश्यवति-कुल्यमिति। तत्र दृष्टान्तान्वाद्यादि। इद्धाने यागादि-विशेष्यत्वात् - सम्बन्धत्। स्थानकृत सम्बन्ध इत्यर्थः। प्रतिपन्न भागादिक्रयोपाधिभेदादिभिप्रायात्। स्वसम्बन्धत्वादिस्थलेष्वोः वासिभेदित्त्यार्थः। अनापि तथैवार्थ पर्यवसानम्। तत्तत्-समवहितस्य उद्दिश्यमानत्वानुसंधानं संभवतीति भाष्यमभिप्रेत्याहोन्दामिति। तन्न साम्यार्थ सिद्धान्तिकानेषु श्रियानाद्यविशेष्यायान्वे-परिच्छेद्यानुसन्धानसंभव इत्यर्थः इति भाष्यमभिप्रेत्याह-
 
 ‘प्रकाशककाशवदिति। विशेषः परमपुरुषस्य, श्रुते “स्थान-विशेषेत्वात्-प्रकाशादिवदिति श्रुते (II-2-33)। यद्भक्तिरूप-मुक्तरीत्या तद्वत्। तथा श्रुतयां लक्ष्म्यामपि एक-शोभित्वाश्रयत्वोपपादिके हविरुद्देश्यता प्राधान्यमिति चाशयः।
-
-[^265_1]: Br. Su. III. 2. 20
-
-[^265_2]: Br. Su. III. 2. 33
 
 [[P266]]
 
@@ -6440,15 +6329,9 @@ ivalai puruṣakāramāga Veṇḍugiratu. īśvaran daṇḍadharanāgaiyāle i
 
 ‘मुमुक्षुमात्र सामान्यं स्वरूपदि समर्पणम्। अकिञ्चने भरन्यासस्त्त्वधिकोऽङ्गित्वया स्थितः॥ अत्र रक्षाभरन्यासः समः सर्वफलार्थिनाम्। स्वरूपफल निक्षेपो त्वधिको मोक्षकाङ्क्षिणाम्॥’ अत्र केचित् आधुनिकाः ‘स्वरूपसमर्पणमर्पणे तु न द्वयोरुद्देश्यत्वेन प्राधान्यम्। भरसमर्पणे तु न तथा, तद्युक्तमपीत्याहुः तदेतद् ग्रन्थानवबोध विजृम्भितम्।
 
-[^266_1]: RTS., p. 190
-
 [[P267]]
 
 एतद् ग्रन्थ पूर्वोत्तरग्रन्थानुगुण्येने विवक्षितार्थ गतेः। यथा वर्णितत्वेन तत्र सर्वथा श्रियोविशेषणत्वानुसन्धान-प्रयात्मक भरसमर्पणे फलितमिति भवद्भिमित दोषाद्या-टनस्याप्रसङ्गात्। भरतमन्त्र्यासयोः भेदः इत्येतस्य मूलत्वेनोदाहृत श्लोकद्वयोदाह-रणात् प्राप्तं ‘स्वाम्युपाय उपेयचेति श्लोकस्योदाह-तत्त्वेन तस्य ‘विशेषणं शरण्यस्य भरन्यासे चेतनमुख्यत्व-वशेषणत्वेनैवानुसन्धानम्। यद्यपीत्यादि ग्रन्थ कर्तृण-मभिमतमिति भवदापादनं दोष गत्यानवकाशं। ‘सेतुः संप्रति शेषि दम्पति भरन्यासमनु च शिष्यत्’ इत्याचार्य-पादकोक्ति विशेषित भरसमर्पणे द्वयोरुद्देश्यत्वेन समप्राधान्यं हि तत्राभियिते’ इति विरोधापादनवचनं न साधुभावं भजते। विशिष्टोद्देश्यत्वे सिद्धे प्रमाणतः विशिष्टस्यान्तर्गतविशेषणस्यापि विशेष्यो-प्रेक्षया च ‘संतुः संप्रति’त्यायुक्तमिति न सङ्गच्छति। अन्यथा ‘श्रीमान्निगमचूडायाम्,’ विशेषो विष्णु-नृणाम्, ‘श्रीमान् स्वतन्त्रः स्वामी चेति विशेषणत्वे-नैव न्यासमुद्देश्यत्व प्रतिपादन विरोधो दुर्वारः स्यात्। एवं लक्ष्मी कल्याण विशेषणविशेष्य विशेषोऽपि परिहृतः कलिताधि-
-
-[^267_1]: RTS, Asṭapañcāśadadhikāra, p. 69.
-
-[^267_2]: See STS, p. 54
 
 [[P268]]
 
@@ -6460,17 +6343,11 @@ ivalai puruṣakāramāga Veṇḍugiratu. īśvaran daṇḍadharanāgaiyāle i
 
 उपायादित्व प्रसङ्ग दोष परिहाराचार्य दिव्यसूक्ति विशेषः स्यादेव। न हीदं साधु सङ्गुक्तं भवेत्। यदुभयोस्तिरेतर सहित-योरेव प्रतिपादितं प्राप्यत्वं पूर्वखण्ड प्रतिपाद्यं प्रापकत्वं हि भगवतः प्रियं प्रति विशेषणवत् शास्त्र-गम्यम्। प्रियस्तु भगवन्तं प्रति विशेषणत्वं; तथा च सति यत्सङ्किततया यत्स्वापत्यादि वक्तव्यमिति विमर्शं, विशेषण-तया, प्रतिपन्न श्रीसहितस्यैव भगवतस्तादृशत्वं वर्णनीयम्। तथा च कस्य प्राधान्यं कस्याप्राधान्यं इत्यपेक्षायां साहित्यनुयोगिनो भगवतः प्राधान्यं, प्रतियोगिनः श्रीस्वरूपस्योप्राधान्यमिति हि भवदभिलषित संप्रदाया शङ्का कण्डूः दिव्यसूक्ति निष्कर्षकमाचार्य दिव्यसूक्ति-पद्वयं न अभिशतेति, दिव्यसूक्ति प्रकारे श्रयैवं ‘प्रतिबुद्ध-rāṇa nāmakkupperia pirāṭṭiyāruḍane iṟundu enruṃ okkappaṟimārūgira evaṉaiyaiyāḻa prāpyāntar mum kāraṇāntara mumillai idampā-ṭigale prāpya ruvin śaraṇ rum enru nigamikkappa-ṭṭadu” इति विशेषणत्वेन प्रिय प्रतिपाद्यानान्तरं तत्फलतया प्रतिपन्नार्थ प्रतिसन्धानं अङ्गीक्रियते। इदम्पतिगaḷe prāpya rum śaraṇ rumenru nigami kkappaṭṭadu इति
 
-[^269_1]: RTS. p., 126.
-
 [[P270]]
 
 अतो भवत्कल्पित समप्राधान्यस्य शङ्कापि नोदयमर्हति। द्वयो रितरेतरसहितयोरेवेति हि दम्पती शब्देन प्रतिपाद्यते” इति वचनं देशिकसम्प्रदायानाभिज्ञता विलासत्मकं न हि दम्पती” शब्दप्रयोगेन समप्राधान्य प्रतिपत्तिः संभवति। एवं ह्युक्तं वरदाचार्यैः तिलकव्याख्याकृद्भिः दम्पती जगतां पती”। अस्मदपेक्षया श्रीश्रीनिवासयोर्नित्यसिद्धं शेषित्वं साधारणत्वेन सर्वस्वामित्वान्नैव प्रियश्च श्रियो एकोनशेषित्वमिति विवेकः” इति। अत्र भगवदपेक्षया प्रियो विशेषणभूतस्यम्। इति विशेषणत्वोक्तम्। तथा च दम्पती शब्द प्रयोगस्थले सर्वत्र प्रियः प्राधान्यं न समप्राधान्यमिति भवदुक्त सम-प्राधान्यं सर्वथा न सिद्ध्यति।
 
 “रहस्यत्रयसारोऽर्थे वेङ्कटेश विवक्षित। शरण्यदम्पति-विद्वा सम्मतः समुद्गुष्ट॥” इति प्रबन्धोपसंहार वाक्येन च न विरोधः। प्रबन्धा-प्राधान्येऽपि सम्मतं निगमं रूपे तस्मिनवाक्ये शरण्य-दम्पतिशब्देन प्रपत्तव्यं दम्पतिमपि निगम्पते। शरण्य शब्दो व्युत्पत्त्या, “शरण्यो शरणमिति तङ्गत्।” इत्यादि प्रयोगेन च शरणं भवितुमर्हत्वमेव हि शरण्यत्वं
-
-[^270_1]: NTC., p. 2
-
-[^270_2]: RTS., p. 774
 
 [[P271]]
 
@@ -6478,15 +6355,9 @@ ivalai puruṣakāramāga Veṇḍugiratu. īśvaran daṇḍadharanāgaiyāle i
 
 “दम्पति शब्दस्य अप्रधानभूतजाया’ प्रधानभूत पत्यर्थकत्वस्य वा वरदाचार्य श्रीसूक्ति-मुखेनोपपादितत्वादिति न भवदाशङ्कित ग्रन्थविशेष प्रसङ्ङ्गः। प्रत्युत भवदुद्गृहीत ग्रन्थविरोधो भवत्पक्षस्य एव भवति। दिव्यदम्पत्योर्भयोरपि-प्राधान्यं हि भवदभिमतम्। तथैवस्तु उक्तवत्वात्। तद्यु भवदुद्गृहीताचायोक्ति विरुद्धचेते। तत्र सर्वत्र दम्पतिशब्द-प्रयोगेन श्रियः अप्राधान्यस्यैव स्वरसतः प्रतिपन्नत्वात् पतिप्राधान्यस्यैव कण्ठरवेण प्रतिपादितत्वात्। पति-प्राधान्यतः अन्वयात् ‘न सप्रजिन् सपत्नीके’ इत्यादिना ग्रन्थोपकमे प्रियः पति yana sarveśvar nāy kōstubh-sthāni yānāy इति “पतिं पतिः’ इत्युक्त्या। अप्रधान्यं प्रियः प्राधान्यं भगवतः प्रतिपादितम्। “वैकुण्ठे तुवरे-
 
-[^271_1]: RTS. p. 20.
-
 [[P272]]
 
 लोके” इत्यारभ्य, pena pirāṭṭiyāruḍane kūḍatteli viśumbile इत्यनेन विशेषणत्वं प्रतिपन्नम्। श्रिया सार्धं जगत्पतिरिति उपक्रम्य, सर्वप्रकार ccalurin sarū-vasthē gaḷilum sahadharmacāriṇi yāna periapirāṭṭi yārodu pirivillāda muzu nalamāmā इत्यनेन अर्थपरशुकाधिकारोऽपि विशेषणत्वमेव निर्षातम्। iṟuvis-varan नित्चेवैद्या जगन्माता विष्णोः श्रीरनपायिनी” इत्यादि galippadiye सर्वान्व्ये yālum सपत्नीक-naikkonde yirukkum” इति तत्त्वत्रयाधिकरणेऽपि विशेषणत्वमेव प्रतिपन्नम्। “tan prakāraṅgaḷ elloṭṭodum kūḍi śrīmāna nārāyaṇan prāpya-nenrumidāṃ tirumantirattilum caturthyanta-padattile अभिप्रेतमिति परिपूर्णब्रह्मानुभवैकरेऽपि निरुक्त ngala gaiyāle avai vis’esaṅgaḷ ennil iduvum pūrva-ntarrauṇḍ-rigaḷil पत्नीसम्बन्ध ttilum tulyam”, ‘विशेषण-विशेष्यत्वं कस्मन्न रोचते’ इत्यनेन सिद्धोपाय-शोधनेऽपि तदेव विशेषणत्वं हढीकृतम्। ippadiye yen nā māvāha svādatmamāna ‘हविश्च श्रीमा-nāna nārāyaṇan poruṭṭeyenru aṟigāne oru बुद्धि विशेषम् इति विशेषतः भगवद्भरन्यासे
-
-[^272_1]: RTS. p. 35
-
-[^272_2]: Ibid. p. 530
 
 [[P273]]
 
@@ -6496,17 +6367,11 @@ ivalai puruṣakāramāga Veṇḍugiratu. īśvaran daṇḍadharanāgaiyāle i
 
 यत्रु महेन्द्राग्ना विष्ण् इत्यादि न्यासतिल-कोक्तिश्च भवतां विरुध्येते। तत्र भरन्यासापरर्याय-प्रपच्छुद्देष्यभूतं तत्वम्। यथा विनियोगं महेन्द्रविशेषित्यामक मगनाविष्णुवत् समप्रधान द्वन्द्वत्मकञ्चेति उपायतेति विरोधिप्रवृत्तः वचः; तदपि पूर्वमेव दूरेतो निरस्तम्। न ह्याग्नावैष्णुवत् समप्राधान्यं, महेन्द्रवद् विशेषणविशेष्यभावत्मकत्वञ्चेति विरूपता दम्पत्योः संभवति।
 
-[^273_1]: HV. 2. 55. 59.
-
-[^273_2]: RTS. p. 436
-
 [[P274]]
 
 न च वस्तुतः द्विरूपत्वाभावेऽपि द्वयेनानुष्ठानके विशेषण विशेष्यं-कल्पेनानुष्ठानम्। प्रणवेनानुष्ठानस्यार्थं, विनियोगबलादित्येक्तमिति वाच्यम्। वस्तुतः समप्राधान्यस्य प्रमाणभावेन युक्तः निरस्तत्वेति, तथानुसन्धानं हि विहितं सिद्ध्य् चानुष्ठाने भवतीति। न होवमपकर्षापन्नानुष्ठाने भवितुमर्हति। तत्त्वानामकौपायसाम्यत्त्वाच्च। “यथा विनियोगमित्यस्य तु उभयोर्विशेषण विशेष्यावेऽपि देवतात्वं व्यासक्तं भवतीत्येतत्-परत्वं प्रागेव वर्णितम्। अन्यथा “प्रपत्तव्ये तत्वे परिणमित-वैशिष्ट्य विभवदि”त्युपमेय तथा ह्युत श्रौतवैशिष्ट्य-दृष्टान्तोपादानेन तदेव शरण्य विशेषणत्वं हढीकृत्य, विशेष्यो-पादान प्रयोजनञ्च कथंयतीति। यदि च भवदुक्तरीत्या विनियोग-विशिष्टत्वेन समप्राधान्यं हढीकृत्येतदा विशेषणत्व प्राधान्य-हढीकरणे स्यात्। अतस्तद्भूयो दुर्वार एव।
 
 “स्वाम्युपाय उपेयश्च स्वरूपदि समर्पणे। द्वयाधिकारोक्तिश्च भवतां विरुद्ध्यते। तत्रादि शब्देन भरफल हि विवक्षितः स्वामित्वादि विशेषणप्रथस्य यथा सङ्गृहीतत्वेन-पादिक त्रिक समर्पण प्रतिसम्बन्धित्वोपायोनार्थ अत्रोपादानम् अन्यथा स्वामित्वदिविशेषणप्रयोज्यमात्रस्य अत्र विशिष्टयोक्तेः
-
-[^274_1]: STS. p. 55
 
 [[P275]]
 
@@ -6519,8 +6384,6 @@ ivalai puruṣakāramāga Veṇḍugiratu. īśvaran daṇḍadharanāgaiyāle i
 कामार्थमोक्षदामित्यादिषु स्वस्वस्तो न शक्तत्वमप्राधान्यं विहाय, प्रतीयते। तथापि “साहं सन्तास्मि”, “अनन्या राघवेणाहम्”, “भास्करेण प्रभा यथा” इत्यादि प्रमाण-गणेन भगवद्धीनतया शक्तत्वं श्रियो इत्यप्राधान्य-सिद्धिः। प्राप्यत्वं हि “ब्रह्मविदाप्नोति परम्” इत्या-दिना भगवतः प्रतीयते – तत्रापि विशेषणतया श्रियः प्राप्यत्व सिद्ध्यतिरिक्ततया। “वैकुण्ठे तु परे लोके श्रिया सार्धं जगत्पतिरित्यादिष्वपि विशेषणत्वेनैव प्राप्यतायाः कण्ठरवेण प्रतिपादनात् अप्राधान्यसिद्धेः। अतः द्वितीयपक्षो न शोभनः। नाद्यः शङ्कापत्तेः। विशेष-णतया उद्देश्यत्वादेशाचार्यानुगृहीतत्वेनात्मदाचार्याणाम्-भिमतत्वात्। तथैव बहुषु स्थलेषु तैः प्रतिपादनात् भवद्भि-तथाभ्युपगन्तुं न शक्यते। अपि सिद्दान्तप्रसङ्गात्।
 
 यत्तु किञ्चिदुक्तम्। किञ्चात्रैकपदे उपान्ते स्व-रूपादि त्रिकसमर्पणे, स्वरूपसमर्पणार्थं प्रतिफलसमर्पणं प्रति च श्रियः प्रतिसम्बन्धित्वं भवद्भिरपि स्वीकृतम्। यद्याप्यात्महविर्देवता प्राधान्यमुभयो रपीत्यदिना श्रियोऽप्यात्म-हविस्सुद्दे श्यैक देवतात्वस्य पतिवत् उपेयत्वस्य चाङ्गीकृतत्वात् तद्रूपदोपात्त्रभरसमर्पणे प्रति तु प्रियः पति सम्बन्धि त्वं नास्तीत्येतत् ग्रन्थयोः अत्यन्त परिहास्यम्। न चास्मिन्
-
-[^277_1]: STS., p. 42..
 
 [[P278]]
 
@@ -6540,10 +6403,6 @@ ivalai puruṣakāramāga Veṇḍugiratu. īśvaran daṇḍadharanāgaiyāle i
 
 किञ्च सिद्धोपायशोधनाधिकारदिकम् अजना-विष्णुप्रभृति gaḷ pole yā महाविस्समर्पणे प्रतिसम्बन्धि gaḷ इत्यादि निर्देशेष्षु आत्महविससमर्पणनिरपेक्षणादि शब्दस्य स्वरूप समर्पणमात्रपरत्वं; किं तदन्यत्र भरसमर्पणेदो प्रयोगदर्शनादुच्यते, किं वा तदन्यत्र प्रयोग दर्शनेऽपि श्री-सम्बन्ध प्रतिपादन स्थाने तथा विज्ञापितमित्याद्यः।
 
-[^281_1]: STS. p., 55.
-
-[^281_2]: Ibid.
-
 [[P282]]
 
 क्षणकृत्यमानात्मसमर्पणयाग ttukku भगवत्सङ्कल्प-साध्य māma देहावसानभूत मैत्यादिकं स्वरूपफलभर-समर्पणान्त प्रपत्तौ प्रयोग दर्शनात्। व्यक्तिवैयक्त्यादे करणा-गति प्रपदनगत्यात्म निक्षेपण न्यासाद्येषु तत्रैव निक्षेपे पर्याधिगतश्च इत्यन्तमन्वार्ययोः पर्यालोचिते निविशेषण शब्दस्य प्रपत्ति पर्यायत्व कण्ठोक्तेश्च। साधुः प्रपदनादिकारे “आत्मानीय भरन्यासो ह्यात्मनिषेध उच्यते”।
@@ -6552,321 +6411,488 @@ ivalai puruṣakāramāga Veṇḍugiratu. īśvaran daṇḍadharanāgaiyāle i
 
 प्रमाणोपन्यासात्मक भरफल समर्पणयोरपि आत्मनिक्षेप शब्दवाच्यत्व प्रतिपादनात्। न द्वितीयः। प्रति-मात्रे प्रयोग प्रासिद्धे मति ऋष्य श्रीमत्सम्बन्धप्रतिपादनस्थले स्वरूप समर्पणमात्र परत्वं विवक्षितमिति कल्पना नियामका-भावात्। प्रत्युत प्रपत्तिपरत्वं विवक्षितमित्येव द्वयार्थपर्यवसिते सिद्ध्योपायशोधनेऽपि प्रवृत्तप्रकरणस्यानन्याथा सिद्ध्य् भावाच्च। तन्मान्नोक्तिश्रवणाच्च प्रपत्तौ स्वरूपसमर्पणया इव, भरसमर्पणयोऽपि पतिवत् पत्न्या अपि उद्देश्यत्वं सिद्धमिति तत्रोच्यते। न हि सिद्धोपायशोधनादिकम् आत्महविः समर्पणात्मनिक्षेपणादि शब्दानां स्वरूपसमर्पणमात्र परत्वं स्वी-कृत्य तथाविध स्वरूपसमर्पणं प्रतिसम्बन्धित्वं दिव्य-दम्पत्योरुभयोरपीत्यभिप्रेत्य “यद्यप्यात्महविर्देवत्यादि”
 
-[^282_1]: Rahasyaratnāvalī p. 78 27th sentence.
-
-[^282_2]: LT, 17-79.
-
-[^282_3]: LT. 17. 73.
-
 [[P283]]
 
 ग्रन्थ प्रवृत्तिः। किन्तु अंशत्रयात्मक भरसमर्पणैकदेश भूत स्वरूप समर्पणे प्राधान्यं उभयोरपीति शङ्कितुं शक्यं शोभित्वयोगात्, शोभित्वं वा, तदस्तीत्यभिप्रेत्य यद्यपीत्यादि ग्रन्थ प्रवृत्तिः। परिहारग्रन्थस्तु विशेषणत्वैक-स्व भाव्याचियः दम्पत्योरैक्ये पति प्राधान्यानुसन्धानस्य लौकिक वैदिक मर्यादागुण्यमस्तीति आचार्य कण्ठोक्ते श्रि अंशत्रयात्मक भरन्यासे विशेषणत्वेनैवा श्रियोऽनुसन्धानं कर्तव्यम्। न प्राधान्येनान्येत्याभिप्रायेतया प्रवृत्तः।
 
 तथा च विकल्पमुखेन भवदाशरोपित दूषण – ग्रन्थानवकाशः। त्वदभिहितं पतिवत् पत्न्याप्यदेरयत्वं सिद्धमिति वचः सर्वथाचार्य सिद्धान्त पदवी जानुसारति विशेषणत्वेन भरसमर्पणादिषु प्रियः अन्वयस्य वहुधा देशिकैः प्रतिपादनात्। अतः सिद्धं विशेषणत्वेनैव भर-समर्पण उद्देशयत्वं प्रियः गद्यारभ्य चतुः श्लोकीभाष्यत्वाच्च दिव्य सूक्त्या च प्रदर्शिता। तद्वत् प्रपन्न’ इत्यत्र गद्यारभ्यं देशिकैः श्रीपत्येकप्रपन्नतत्वं मुमुक्षोः प्रत्यपादि चेति।’ अत्रेदं चतुःश्लोक्याधिकारस्थ वाक्यमान्चार्यानुगृहीत पृथगयमुपदेश विहन्तीति साधितम्” इति। श्रीपतो स्स्थितमैकान्त्येऽपि
 
-[^283_1]: STS. p. 56
-
-[^283_2]: STS. p. 56
-
 [[P284]]
 
-इदञ्च आचार्यानुगृहीत गद्यारम्भ भाष्यस्थ-वक्ष्यं नैनिदिद मनुशोधेन तदन्य-प्रपदन शोकान्त्यं विहत्यत्। मैवम्। यथाकर्मयोगादिकम्-मानोन्मानतया उपादीयते तथान्य प्रपदनाथत्वोपादीभ-मानमिदम् तद्देशकालमेव स्थापयति – यथा च स्वाधिकारो-चित परिज्ञानेन तदेहापि।
+यद् अपि च वर्णितम् - "अत एव विशेषणतया अप्राधान्येनोद्देश्यत्वं श्रियः गद्यारम्भ-चतुःश्लोकी-भाष्यस्थाचार्य-दिव्यसूक्त्या च द्रढयति। 'तां त्वाम् प्रपन्नः'[^131_1] इत्यत्र गद्यारम्भे च देशिकैः श्रीपत्येकप्रपन्नत्वं मुमुक्षोः प्रत्यपादि" च इति।[^131_2] अत्रेदं चतुःश्लोक्यधिकारे वाक्यम् आचार्यानुगृहीतं पृथगभिमुखवाग्भिः - "श्रीप्रपत्तिरियं सताम्। श्रीपतौ स्थितमैकान्त्यं न विहन्तीति साधितम्" इति।
 
-“आमो विष्णोरनाध्र्ष्या द्विधारे परिरक्षतः। नित्यं वन्धो न चानित्यः कर्मवश्यो मुमुक्षुभिः॥
+[^131_1]: Saranāgatigadya 1.
 
-इति चोक्तम्। एवं घटकतया वरणाऽपि न विरोधः। अन्यथा गुरुभजन तत्पुरस्कारादिकमपि विरुद्धयेत्। अथ तद्विज्ञानार्थं स गुरुमेवाभिगच्छेत्”। “आचार्यवान्नामित्यादि-भिस्साक्षाद्विभागम्। * * * दम्पति पूर्वोक्तिः तथैव विशेषत्।
+[^131_2]: STS, p. 56.
 
-किञ्च श्रीप्रपत्तिः “चन्द्रं प्रभामिवैलक्ष्मी-नाशनां मामनानिता। नृचो यजूंषि सामानि, सा श्रीश्नुता सतामिति न्याय्यात् मुमुक्षूणां मोक्षहेतुविद्यैव लक्ष्मीः। तदभावोऽस्तब्रह्मा वो धानिन्न” इति। तदर्थं शरण्यभिप्रेयं संवादिनी तन्नाम्नाहि प्रपत्ति युक्तैवेति सिद्धमिति चात्रामिमितम्। अनन्य प्रपदनार्थतयेत्यस्य वाक्यस्या यमर्थः पर्ववत्सल इत्यभिप्रेत्योक्तम्। “श्रीप्रत्येकप्रपन्नत्वमिति”; श्रीपतो स्स्थितमैकान्त्य मित्यापि श्रीप्रत्येक प्रपन्नतवं फलिमिति चाभिप्रेय। एवं-माचार्यानुगृहीत “श्रीप्रत्येक मपन्नतत्वं” श्रियोविविशेषणतया
+इदञ्च आचार्यानुगृहीत-गद्यारम्भ-भाष्यस्य वाक्यम्। "नन्विदम मुमुक्षोरेव भगवद्व्यवच्छेदेन तदन्य-प्रपदने ऐकान्त्यं विहन्यात् ? मैवम् । यथा कर्मयोगादिकम् अनन्योपासनतया उपादीयते, तथा अनन्यप्रपदनार्थतयोपादीयमानम् इदं तदैकान्त्यम् एव स्थापयति - यथा च स्वाधिकारोचित-परिवाराञ्चने अनन्यत्वाविरोधः, तथेहापि"
 
-[^284_1]: STS. p. 56.
+"आप्तो विष्णोरनाप्तश् च द्विधा परिकरस् ततः ।
+नित्यो वन्द्यो न चानित्यः कर्मवश्यो मुमुक्षुभिः ॥" [^131_3]
 
-[^284_2]: Pauṣkara Saṃhitā, q. in RTS., p. 2. 45
+[^131_3]: Pauṣkara Saṁhitā.
 
-[^284_3]: śrīsūkta, rk. 5.
+इति चोक्तम् । एवं घटकतया करणे ऽपि न विरोधः अन्यथा गुरुभजन-तत्पुरस्कारादिकम् अपि विरुध्येत। "तद्विज्ञानार्थं स गुरुमेवाभिगच्छेत्"[^131_4], "आचार्योपासनम्"[^131_5] इत्यादि-भिस् तादर्थ्यावगमतः विशेषात्।
 
-[^284_4]: * * * gap in the ms.
+[^131_4]: Muṇḍaka Up. 1.2.12.
+
+[^131_5]: BG. 13.7.
+
+किञ्च श्रीप्रपत्तिः "चन्द्रां प्रभासाम्"[^131_6] इत्यलक्ष्मीनाशनार्थम् आमनन्ति । तथा
+
+[^131_6]: Sri Sukta, Rk. 5.
+
+"ऋचो यजूंषि सामानि, सा श्रीर् अमृता सताम्" [^131_7]
+
+[^131_7]: Taittiriya Brahmana 1.2.1.
+
+इति न्यायात् मुमुक्षूणां मोक्षहेतुर् विद्यैव लक्ष्मीः। तदभावः अलक्ष्मीः। "तन्नाशो न यान्ति यतः" इति। तदर्थ-शरण्यताभिप्राय-संवादिनी तन्-महिषी-प्रपत्तिः युक्तैव इति, सिद्धम् इति च अत्र अभिमतम् । "अनन्यप्रपदनार्थतया" इत्यस्य वाक्यस्य अयम् अर्थः पर्यवसन्नः इत्य् अभिप्रेत्योक्तम् - "श्रीपत्येकप्रपन्नत्वम्" इति, "श्रीपतौ स्थितमैकान्त्यम्" इत्य् अत्रापि श्रीपत्येकप्रपन्नत्वं फलितम् इति च अभिप्रायः। एवम् आचार्यानुगृहीतं "श्रीपत्येकप्रपन्नत्वं" श्रियः विशेषणतया
 
 [[P285]]
 
-[[P286]]
+हि तत्र गद्यारम्भ-भाष्यम्। नन्विदम मुमुक्षोः इत्य् आरभ्य "तथेहापि" इत्येतदन्तम् अनूध "इदञ्च भाष्यं, प्रपदन-सामान्य-विषयम् इति भवद्भिः न वक्तुं शक्यते। भगवद्व्यवच्छेदेन तदन्य-प्रपदनम् इति तत्रोक्तत्वेन मोक्षार्थव्यतिरिक्त-प्रपदनैक-विषयत्वस्य स्पष्टत्वात्। 'इदम' शब्देन तत्र प्रकृतस्य पुरुषकार-प्रपदनस्यैव परामर्शाच् च। तस्मान् मोक्षार्थ-प्रपत्तिर् न। अतः इदं भाष्यं पुरुषकार-प्रपदनविषयत्वम् एवेत्यवश्यं वक्तव्यम्" इत्युक्तम्।[^132_1] "इदञ्च भाष्यम्" इत्य् आरभ्य प्रवृत्तम् इदं वचनं नोपपत्तिमत्। न हि श्रियः पतिवद् विशेष्यतया प्रपत्तव्यत्वं नास्ति, किन्तु विशेषणतयैव प्रपत्तव्यत्वं श्रियः इति स्वोक्तार्थ-साक्षित्वेन "तथानन्यप्रपदनार्थतया" इत्य् आदिना लब्धं श्रीपत्येकप्रपन्नत्वं मुमुक्षोर् वदतां पक्षे, "नन्विदं मुमुक्षोः" इत्य् आरभ्य प्रवृत्तस्य गद्य-भाष्य-वाक्यजातस्य पुरुषकार-प्रपत्तिपरत्वं न सम्भवतीत्य् अभिमतम् इति कथम् अवगतं भवद्भिः ? तत्र ग्रन्थे घटकतया श्रीप्रपदने "श्रीपत्येकप्रपन्नत्वं विरुध्यते" इत्य् आरभ्य "अन्यथा गुरुभजन-तत्पुरस्कारादिकम् अपि विरुध्येत" इति कण्ठरवेण घटक-प्रपत्तेः प्रसाधितत्वेन तत्तात्पर्यकत्वं तादृश-प्रकरणस्य न सम्भवतीत्य् अस्मत्-स्वाम्यभिमतम् इति कथम् अवगन्तुं शक्यते ? इदं हि अस्मत्-स्वाम्यभिमतम् - घटक-प्रपत्तौ श्रीपत्येकप्रपन्नत्वं न सिध्यतीत्य् आशङ्क्य, तस्याः प्रमाणसिद्धतया भवदभिमतत्वेन च पत्येकप्रपन्नत्व-विरोधः इति आचार्यैः समाधानात्। श्रीपत्येकप्रपन्नत्वं आचार्याभिमतम् (त्वे) तद् उपरुध्यते -
 
-हि तत्र गद्यारम्भ भाष्यम्। निन्विदं भगवदव्यत्त्वेने त्यारभ्य तथैवापि’ इत्येतदन्तम् अनुक्त्य ‘इदञ्च भाष्यं, प्रपदन सामान्य-विषयमिति भवद्भिः न वक्तुं शक्यते। भगवद्व्यवच्छेदेन तदन्य-प्रपदनमिति तत्रोक्तत्वेन मोक्षार्थं व्यतिरिक्त प्रपदनैक-विद्ययत्वस्य स्पष्टत्वात्। इदं शब्देन तत्र प्रकृतस्य पुरुषकार-प्रपदनस्यैव परमार्शात्। तस्मान्मोक्षार्थ प्रपत्तिर्नास्ति। अतः इदं भाष्यं पुरुषकार प्रपदन विषयत्वमेवेत्यवश्यं वक्तव्य-मुक्तम्। “इदञ्च भाष्यमित्यारभ्य प्रवृत्तमिदं वचनं नोप-पन्नित्मत। नहि प्रियः पतिवद्विशेषणतया प्रपत्तव्यत्वं नास्ति, किन्तु विशेषणतयैव प्रपत्तव्यत्वं प्रियः इति स्वोक्तार्थ साक्षितयेन तथान्यप्रपदनाद्येतस्यादिना लब्धं श्रीप्रत्येक-प्रपन्नत्वं मुमुक्षोर्वदतो पक्षे, ‘नन्विदं मुमुक्षोरित्यारभ्य प्रवृत्तस्य गद्यभाष्यवाक्यजातस्य पुरुषकार प्रपत्तिपरत्वं न संभवतीत्यभि-मतमिति कथं अवगतं भवद्भिः। तत्र ग्रन्थे “घटकतया श्रीप्रपदने श्रीप्रत्येक प्रपन्नतत्वं विरुद्ध्यते। इत्याह श्रुत्याञ्च गुरुभजने तत् पुरुषकाशादिकमापे विरुध्यत इति कण्ठरवेण घटक प्रपत्तेः प्रशा-सितत्वेन तत्तार्यकत्वं तादृश प्रकरणस्य न संभवतीत्यस्मत्-स्वाम्यमिमितमिति कथमवगन्तुं शक्यते। इदं हि अस्मात्-स्वाम्यमभिमतम्-घटकप्रपत्तौ श्रीप्रत्येकप्रपन्नत्वं न सिद्ध्यतीत्य शङ्क्य, तस्य प्रमाणसिद्गया च वदभिम तत्वेन च प्रत्येक-प्रपन्नत्व विशेषः इत्याचार्यैः समाधाानात्। श्रीप्रत्येक प्रपन्नत्वं आचार्याभिमितं चेत्) तदुपरुध्यते।
+[^132_1]: STS, p. 56.
 
 [[P287]]
 
-“पति तुल्यतया प्रपत्तव्यत्व स्वीकारे प्रिय” इति। एवं वदतां पक्षे दोषोद्घाटनं केवलमात्सर्यकारितमिति स्फुरति। अनन्तरञ्च” तत्र पुरुषकारप्रपदने कि तदन्याभिप्राया-भावेद्व्यत्वाभिमतेन प्रिय उद्देश्यत्वमेव नास्तीति अभिमतम्? उत श्रीविशिष्टेश्वरत्वेन तथैव दश्याः प्रधानतया उद्देश्यत्वं नास्तीति? नाद्यः। तथा सति प्रियः पुरुषकारस्वभाव-प्रसङ्गे, नापि स्याज्ञान्न्तः। लक्ष्म्याः पुरुषकारत्व नित्ययोगो सतां समाहिते त्ववरोधेत्। दण्डधरस्यैव पुरुष-कारत्वमायात मित्यत्यन्त विरुद्ध स्यातत्वात्।
+"पति-तुल्यतया प्रपत्तव्यत्व-स्वीकारे श्रियः" इति। एवं वदतां पक्षे दोषोद्घाटन-प्रवृत्तिः केवल-मात्सर्यकारितेति स्फुरति। अनन्तरञ्च तत्र पुरुषकार-प्रपदने किं तदन्तर्यामिण एवोद्देश्यत्वाभिमानेन श्रियः उद्देश्यत्वम् एव नास्तीति अभिमतम् ? उत श्रीविशिष्टस्यैव तत्रोद्देश्यत्वाभिमानेन तस्याः प्राधान्येन उद्देश्यत्वं नास्तीति ? नाद्यः। तथा सति श्रियः पुरुषकारत्वाभाव-प्रसङ्गेन अपसिद्धान्तापातात्। "लक्ष्म्याः पुरुषकारत्व-नित्ययोगौ सतां समौ" [^133_1] इति स्ववचनविरोधाच् च। दण्डधरस्यैव पुरुषकारत्वम् आयातम् इत्यत्यन्तपरिहास्यत्वापातात्।
 
-‘अपेक्षितं talaikaṭṭikkodukkavalla cetanan abhiggamya māgaikku upāya mahā Varikkappaṭṭa-cetanāntar ttai puruṣakār menru vyavaharip’pargaḷ” इति द्वयाधिकारि विशेषणात्। दण्डधरत्व mun पुरुषकारादि-galum embarumāṇukkum piṟaṭṭikkum kūraga vibhāgam। 13 अत एवमुत्तरम्। द्वितीयः। पुरुषकार प्रपत्तावुप्रधानाया प्रिय उद्देश्यत्वार्जनैकारे मोक्षार्थ भरन्यासेऽपि तथैवोपपत्तया तत्त्र भवदभिमतस्य प्रिय उद्देश्यत्वाभावसिद्धि प्रसङ्गाच्च। अतोऽस्य गद्यभाष्यस्य पुरुषकार प्रपत्तौ तदन्तभूम उद्देश्यत्वं तद्विवच्छयोद्देश्यत्व वा न तात्पर्यम्। तर्हि पुरुषकार प्रपत्तौ भगवच्छब्देन श्रीमान्द्रेश्यत्वस्याचार्याभिमतत्वे तत्राङ्गत्वैकान्त्य-
+[^133_1]: PM, Kārikā 102cd.
 
-[^287_1]: STS. p. 56
+"तदुभय-साधारणम्"[^133_2] इति। "दण्डधरत्वं च पुरुषकारत्वादि च भगवत एव"[^133_3] इत्युक्तेः। अतः एव न द्वितीयः। पुरुषकार-प्रपत्तौ अप्राधान्येन श्रियः उद्देश्यत्वाङ्गीकारे मोक्षार्थ-भरन्यासे ऽपि तथैवोपपत्त्या तत्र भवदभिमतस्य श्रियः उद्देश्यत्वाभावस्यासिद्धिप्रसङ्गाच् च। अतो ऽस्य गद्य-भाष्यस्य पुरुषकार-प्रपत्तौ तदन्तर्यामिण उद्देश्यत्वे तद्विशिष्टस्योद्देश्यत्वे वा न तात्पर्यम्। तर्हि पुरुषकार-प्रपत्तौ भगवद्व्यवच्छेदेन श्रीमदुद्देश्यत्वस्य आचार्याभिमतत्वे तत्राशङ्कितस्य ऐकान्त्य-विरोधस्य "मैवम्" इत्यादिना गद्य-भाष्य-ग्रन्थेन कः परिहार उक्तो भवतीति चेद् इत्येवमन्तं वाक्यजातम् अत्यन्त-परिहास्यम् । पुरुषकार-प्रपत्तौ श्रीपत्येकप्रपन्नत्वोपरोधं मुमुक्षोर् आशङ्क्य, तस्याः प्रमाणसिद्धत्वेन, भवदभिमततया गुरुभजनादिवत् न प्रत्येकप्रपन्नत्वोपरोधिनी सती समाधान-पर्यालोचनया श्रीपत्येकप्रपन्नत्वम् आचार्याभिमतं तद् उपरुध्यते
 
-[^287_2]: RTS. p. 575.
+[^133_2]: CSB, p. 11.
 
-[^287_3]: Ibid. p. 57
+[^133_3]: SGB, p. 132.
 
 [[P288]]
 
-विशेषस्य मेवमित्यादिना गद्यभाष्य ग्रन्थस्यैव कः परिहार अन्तो भवनीति चोद्येभवतां वाक्यजातमत्यन्त परिहास्यम्। पुरुष-कारप्रपत्तौ श्रीप्रत्येक प्रपन्नत्वोपरोधं मुमुक्षोराशङ्क्य तस्य प्रमाणसिद्धत्वेन, भवदभिमततया गुरुभजनादिवत् न प्रत्येक-प्रपन्नत्वविरोधिनी सती समाधानात्पर्यालोचनया श्रीप्रत्येक-प्रपन्नेवाचार्याभिमितं तदुपरुध्यते। पतिवद्विशेषणतया प्रपत्तव्यत्वे प्रिय” इति वदतां पक्षे पुरुषकारप्रपत्तौ किं अन्तरमभिन्न-प्रवोत्तोपदेश्योवाभिमितमिति विकल्पस्य तत्क्कृतदोषाभिधानस्य च कथं प्रवृत्तिः?
+"पतिवद् विशेष्यतया प्रपत्तव्योपायत्वादिकं श्रियो न सम्भवति विशेषणत्वस्यैवाचार्यैर् उपपादनात्। अतः विशेषणत्वम् एव प्रतिपादितं श्रियो ग्रन्थे ऽस्मत्-स्वामिभिर् बहुधा प्रपत्तव्योद्देश्यतया श्रियः बहुषु स्थलेषु प्रतिपादितत्वे ऽप्य् अनुद्देश्यत्वाभिधानारोपः भवतां तदीय-पूर्वोत्तर-ग्रन्थानवमर्शकृत-निजाभिमानकृतः। अत्र गद्य-भाष्ये श्रियः पुरुषकारत्वेन प्रपत्तव्यत्वे श्रीपत्येकप्रपत्तव्यत्व-विरोधम् आशङ्क्य श्रीप्रपत्तेः भक्तौ कर्मयोगादिवत् प्रपत्त्युपायतया भगवद्वन्दने अनन्त-गरुडाद्याराधनस्य प्रमाणसिद्धतया भगवदभिमतत्वेन च विरोधो नास्तीति परिहृतम्। एतादृश-गद्य-भाष्य-पर्यालोचनया श्रीपत्येकप्रपन्नत्वं मुमुक्षोः प्रतिपन्नम् इत्युक्तम्।
 
-न ह्यस्मत् स्वामिभिः पुरुषकारत्वं नाहियुक्तम्। प्रत्युत लक्ष्म्याः पुरुषकारत्व “नित्ययोगे सतां’ समाधित्वेन स्वामिनिरुक्तमिति भवद्बिरुक्तत्वाभावात्। इदं परमभिमतमस्मत् स्वामिनाम्। पतिवद्विशेषणतया प्रपत्तव्यो पायत्वादिके श्रियो न संभवति विशेषणत्वरूपायोत्नात्। अतो विशेष-प्रपत्तव्ये श्रीप्रत्येक प्रपन्नत्वयोन्येवा श्रियो विशेषणवत् साधकत्वं वक्तव्यं श्रीप्रत्येक प्रपन्नत्वयोऽपि नित्य योगे श्रुत्यादि सिद्धे श्रुति विरोधाच्च विशेषणेनैव श्रियोऽपि प्रपत्तव्यत्वाद्यभ्युपगमे न कश्चिद् विरोधो नास्तीति परिहृतम्। तातका गद्य भाष्य पर्यालो-चनया श्रीप्रत्येक प्रपन्नत्वं मुमुक्षोः प्रतिपन्नमित्युक्तम्।
+न हि पुरुषकारत्वं न सम्भवतीति वा पुरुषकार-प्रपत्ताव् अन्तर्यामितया भगवतः उद्देश्यत्वम् इति वा, पुरुषकार-प्रपत्तौ विशेष्यतया भगवतः उद्देश्यत्वं श्रियः विशेषणतया उद्देश्यत्वम् इति वा उक्तम्। इदं परम् उक्तम् - "श्रियः सम्प्राधान्येन भगवतः उद्देश्यत्वं न सम्भवति। किन्तु भगवत्-प्रपत्तौ विशेषणतयैव उद्देश्यत्वं श्रियः" इति। अतः भवताम् अस्मदाचार्य-ग्रन्थे उद्भावित-दोषजातम् "मैवम्" इत्यादिना गद्य-भाष्य-तात्पर्यवर्णनार्थं प्रवृत्तिश् च निष्फलैव स्यात्।
 
-[[P289]]
+प्रत्युतेदं गद्य-भाष्यं भवताम् एव विरुद्धं शङ्का-ग्रन्थे भगवद्व्यवच्छेदेन, तदन्यप्रपदनैकैकान्त्य-विरोधोद्घाटनेन नाचे भगवत्सहिततया श्रीप्रपदने विरोधो नास्तीत्य् आविष्करणात्। परिहार-ग्रन्थे च "नित्यो वन्द्यो न चानित्यः कर्मवश्यो मुमुक्षुभिः" [^134_1] इति वचनोपन्यासपूर्वकं नित्यपरिवार-न्यायेन श्रियः उद्देश्यत्व-समर्थनात्। विशेषणतया उद्देश्यत्व-समर्थन-मात्रे तद्-ग्रन्थ-तात्पर्य-कल्पने ऽपि मोक्षार्थ-भरन्यासे ऽपि तथैवोद्देश्यत्व-सम्भवेन भवदभिमतासिद्धिर् इति पूर्वम् एव दूषितत्वाच् च" इत्येतद् अपि नावकल्पते। भगवत्सहितस्य इत्यत्र सम्प्राधान्यं किं विवक्षितम् ? किं वा विशेषणत्वं विवक्षितं श्रियः ? नाद्यः कल्पः। सम्प्राधान्यस्य पक्षस्य बहुधा निराकृतत्वात्। न द्वितीयः। भवत्पक्षे अपसिद्धान्त-प्रसङ्गात्। सम्प्राधान्यस्यैव भवदभिमतत्वात्।
 
-न हि पुरुषकारत्वं न संभवतीति वा पुरुषकार-प्रपत्तौ विशेषणतया भगवत् उद्देश्यत्वमिति वा, पुरुषकार-प्रयोऽदेश्यत्वमिति वा उक्तम्। इदं परमुक्तम्। प्रियः सम-प्राधान्येन भगवतः उद्देश्यत्वं न संभवति। किन्तु भगवत्-प्रपत्तौ विशेषणतयैव उद्देश्यत्वं प्रिय” इति। अतः भवतां गद्यभाष्यं ग्रन्थेऽनुक्ताभिधानदोष जातम्। मैव मित्यादिना गद्य भाष्य तात्पर्थ वर्णार्थ प्रवृत्निञ्च निष्फलैव स्यात्।
-
-प्रत्युतगं गद्यभाष्ये भवतामेव विरुद्धं शङ्का-ग्रन्थे भगवद्व्यवच्छेदेन, तदन्य प्रपदन भाव प्रकाशस्य-विरोधोद्घाटनञ्च तेन नाथे भगवत्सहिततया श्रीप्रपदने विरोधो नास्तीत्यादिकरणात्। परिहार ग्रन्थें-च “नित्यो वन्धो न चानित्यकर्मवश्यो मुमुक्षभिरीति वचनोपन्यासपूर्वकं नित्य परिस्वार्य्येन श्रीप्रपदनस्य समर्थनं भगवत् सङ्कल्पिततया श्रीप्रपदनस्यैव माहात्म्यं सिद्ध्यतीति पूर्वमेव दूषितत्वाच्च इत्येतदपि नावकल्पते। भगवत्सहितत्वस्यैव समप्राधान्यं किं विवक्षितम्? किंवा विशेषणत्वं विवक्षितम् प्रियः? नाद्यः कल्पः। समप्राधान्यस्य पक्षस्य बहुधा निरश-कृतत्वात्। न द्वितीयः। भवत्पक्षेऽपि प्रसिद्धान्त प्रसङ्गात्।
-
-[^289_1]: STS. p. 57.
-
-[^289_2]: Ibid.
+[^134_1]: Pauṣkara Saṁhitā.
 
 [[P290]]
 
-विशेषणत्वयोद्देश्यत्वस्य चाचार्यैर्बहुधा वर्णितत्वेन अस्मदाचार्य ग्रन्थे विशेषणत्वस्यैव साधनान्ननास्मत् पक्षे दोषानकाशः। किञ्च यत्नुःश्लोकी श्रीरहस्यत्रय-न्यायसिद्धान्जने कण्ठोक्त विशेषणत्वे स्थानात्वं भवत्येवो तद्-नङ्गीकारात्, समप्राधान्यस्यैव स्वीकारात्। नित्यपरिहार-न्यायेन इति भवदुक्तिः भवत्पक्ष विरुद्धया च। शम-प्राधान्यस्यैव भवदुक्तत्वात्। नहि नित्यपरिहारस्य भवतां समप्राधान्येन उद्देश्यत्वं भवदर्शनं, येन तन्न्यायोऽत्र स्यात्। “विशेषणत्वयोद्देश्यत्वसमर्थनमात्र” इति ग्रन्थोऽपि अत्यन्तसङ्कुत एव।
+विशेषणतया उद्देश्यत्वस्य च आचार्यैर् बहुधा वर्णितत्वेन अस्मद्-आचार्यैः विशेषणत्वस्यैव साधनाच् च नास्मत्-पक्षे दोषावकाशः। किञ्च गद्य-चतुःश्लोकी-श्रीरहस्यत्रयसाराद्याचार्य-ग्रन्थ-विरोधो भवत्पक्षे निष्प्रत्यूहः सर्वत्र देशिकैः श्रियः विशेषणत्वस्यैव स्थापनात् भवत्पक्षे तदनङ्गीकारात्, सम्प्राधान्यस्यैव स्वीकारात्। 'नित्यपरिवार-न्यायेन' इति भवदुक्तिः भवत्पक्ष-विरुद्धा च, सम्प्राधान्यस्यैव भवदुक्तत्वात्। न हि नित्यपरिवारस्य भगवता सम्प्राधान्येन उद्देश्यत्वं भवद्-दर्शने, येन तन्-न्यायो ऽत्र स्यात्। विशेषणतया उद्देश्यत्व-समर्थन-मात्रे इति ग्रन्थो ऽप्य् अत्यन्तासङ्गतः एव।
 
-न हि पुरुषकार प्रपत्तौ प्रियो विशेषण-तयोद्देश्यत्वं वचनं विवेचकानो भवति। ‘प्रार्थ्यत्वेना प्रायश्चित्त्वेन पुरुषकारत्वस्यैव स्वरसतः प्रतीयमानत्वात्। तथात्वस्य सर्वसम्मतित्वाच्च। भरन्यासे विशेषणत्वयोद्देश्यत्वं बहुधा वर्णितत्वेनास्माभिः विशेषणत्वयोद्देश्यत्वं न वर्णितम्। “अनुद्देश्यत्वमेव वर्णितमिति वचनं भवतां मतिमात्सर्यकल्पितमिति पूर्वमेवोक्तमस्मत्-स्वामिभिः” इत्यतिप्रसक्तमिति विहाय। प्रिय उपायो-पेयद्वयप्रभृतिषु सर्वासु विशेषणत्वं शास्त्रसिद्धम्। तत्र चाचार्यैः सर्वेषु प्रबन्धेषु बहुधा प्रतिपादितम्।
+न हि पुरुषकार-प्रपत्तौ श्रियः विशेषणतया उद्देश्यत्व-वचनं विवेचकानां भवति। "प्रायश्चित्त-प्रसङ्गे तु" इत्यादि-प्रमाणगणैः श्रियः प्रातिस्विकतया पुरुषकार-प्रपत्त्युद्देश्यत्वस्य स्वरसतः प्रतीयमानत्वात्। तथात्वस्य सर्वसम्प्रतिपन्नत्वाच् च, भरन्यासे विशेषणतया उद्देश्यत्वस्य बहुधा वर्णितत्वेन अस्मत्-स्वामिभिः विशेषणतया उद्देश्यत्वं न वर्णितम्। "अनुद्देश्यत्वम् एव वर्णितम्" इति वचनं भवताम् मति-मात्सर्यकारितम् इति, पूर्वम् एवोक्तम् अस्मत्-स्वामिभिः इत्थम् अतिप्रसक्त-विवादेन। श्रियः उपायोपेय-दशा-प्रभृतिषु सर्वासु विशेषणत्वं शास्त्र-सिद्धम्। तच् च आचार्यैः सर्वेषु प्रबन्धेषु बहुधा प्रतिपादितम्।
 
-[[P291]]
+तत्कार्यञ्च भगवता सह उपायोपेय-भावाण्वयित्वरूपं लक्षणम् इति प्रतिपादितम्। एवम् एवास्मद्-आचार्य-ग्रन्थे बहुषु स्थलेषु श्रियः विशेषणत्वं भगवतः सर्वास्व् अवस्थासु प्रतिपादितम्। तदुपयोग-प्रकारश् च विशदीकृतः। उपलक्षणत्वञ्च श्रियः आचार्याणाम् अनभिमतम् इति न स्वीकृतम्। पतिवद् विशेष्यत्वं लक्ष्म्याः विद्यासु न सम्भवति, प्रमाण-विरोधाद् इत्युपादितम्। विशेषणतया स्वरूप-फल-भरसमर्पण-प्रतिसम्बन्धित्वञ्चाचार्याभिमतम् इति स्फुटतरं प्रतिपादितम्। अतः भगवता सम्प्राधान्यं श्रियो न सम्भवति। किन्तु विशेषणतया प्राधान्यम् एवेति हृदीकृतम्।
 
-तत्कृत्स्य भगवता सह उपायोपेय भावान्वयित्वरूपं लक्षणमिति प्रतिपादितम्। एवमेवास्मदाचार्य ग्रन्थे बहुषु स्थलेषु विशेषणत्वं भगवतः सर्वाविश्वास्तु प्रति-पादिकम्। तदनुयोग प्रकारेण विवक्षादीकृतम्। उपलक्षणत्वं प्रियः आचार्याणामभिमतं न स्वीकृतम्। पतिवद्विशेष-णत्वं लक्ष्याः विद्मासु न संभवति, प्रमाणविरोधादियुक्त-पादितम्। विशेषणतया स्वरूपफल भरसमर्पण प्रति-सम्बन्धित्वञ्चाचार्याभिमतमिति स्फुटतरं प्रतिपादितम्। अतो भगवता समप्राधान्यं प्रियो न संभवति। किन्तु विशेषणतया प्राधान्यमेवेति हढीकृतम्।
+[^134_2]: STS, p. 57.
+
+[^133_4]: STS, p. 56.
+
+[^132_2]: Ibid.
+
+[^283_2]: STS. p. 56
+
+[^283_1]: STS. p. 56
+
+[^282_3]: LT. 17. 73.
+
+[^282_2]: LT, 17-79.
+
+[^282_1]: Rahasyaratnāvalī p. 78 27th sentence.
+
+[^281_2]: Ibid.
+
+[^281_1]: STS. p., 55.
+
+[^277_1]: STS., p. 42..
+
+[^274_1]: STS. p. 55
+
+[^273_2]: RTS. p. 436
+
+[^273_1]: HV. 2. 55. 59.
+
+[^272_2]: Ibid. p. 530
+
+[^272_1]: RTS. p. 35
+
+[^271_1]: RTS. p. 20.
+
+[^270_2]: RTS., p. 774
+
+[^270_1]: NTC., p. 2
+
+[^269_1]: RTS. p., 126.
+
+[^267_2]: See STS, p. 54
+
+[^267_1]: RTS, Asṭapañcāśadadhikāra, p. 69.
+
+[^266_1]: RTS., p. 190
+
+[^265_2]: Br. Su. III. 2. 33
+
+[^265_1]: Br. Su. III. 2. 20
+</details>
+
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+The transmitted verse and its commentary are textually damaged. Its reference to light and space, to differences in location, and to a sūtra appears to invoke the principle that a pervading entity can be discussed in relation to distinct places without becoming limited by those places. The source cites a sūtra about distinction of place and light. The author's application is that the relation of divine presence to a particular object of worship can be understood without abandoning the real difference between the Lord as principal and Śrī as qualifying him. An alternative interpretation is also introduced. Even if, as an established doctrine, both members of the divine couple can be assigned importance in the offering of the self that forms part of surrender, when the specifically protective burden is entrusted the analysis of principal and qualification still applies. The commentary recalls the statements: मुमुक्षुमात्रसामान्यं स्वरूपादिसमर्पणम् । अकिञ्चने भरन्यासस् त्वधिको ऽङ्गितया स्थितः ॥ “The dedication of the self and the rest is common to all seekers of liberation, while in one who has no other resource the entrustment of the burden has a further principal position.” अत्र रक्षाभरन्यासः समः सर्वफलार्थिनाम् । स्वरूपफलनिक्षेपस्त्वधिको मोक्षकाङ्क्षिणाम् ॥ “The entrustment of the burden of protection is common to the seekers of every result, while the offering of one's self and its fruit has a further place for those who desire liberation.” It is the entire purport of the preceding and following passages, not an isolated ritual analogy, that determines the commentator's explanation of these verses. The source further debates whether the mention of both parties in the Dvaya and in descriptions of the surrendered devotee's relationship to the couple entails identical independent status; the answer is that their unity of purpose does not erase the distinction in function. [The final portion of this commentary is partly overwritten or displaced by the extended polemic connected with verses 110–111, and the source readings cannot presently be restored with certainty.]
+
+The commentary on the beginning of the Gadya says: “But would not this recourse by a seeker of liberation to someone other than Bhagavān, in distinction from Bhagavān, violate single-mindedness? Not so. Just as disciplines such as karma-yoga are undertaken as subserving contemplation of none but the Lord, so this [recourse to Śrī], undertaken for the sake of surrendering to none but him, establishes that very exclusiveness. Just as honouring the members of the divine retinue in a manner appropriate to one's position does not contradict exclusive devotion, so here also.” The commentary quotes: आप्तो विष्णोरनाप्तश् च द्विधा परिकरस् ततः । नित्यो वन्द्यो न चानित्यः कर्मवश्यो मुमुक्षुभिः ॥ “Viṣṇu's attendants are therefore twofold: those close [to him] and those not [so close]. Those who are eternal are to be revered by seekers of liberation, but not the impermanent ones subject to karma.” Thus there is no contradiction when recourse to Śrī is undertaken in her capacity as a person who brings the seeker to Bhagavān. Otherwise devotion to one's preceptor, and the practice of approaching Bhagavān through the preceptor, would also become objectionable. But scripture expressly requires तद्विज्ञानार्थं स गुरुमेवाभिगच्छेत् , “For the knowledge of that, one must approach the teacher alone,” and includes आचायार्वे पासनम् , “attendance upon the teacher,” among spiritual disciplines. Their purpose and relation to the final object explain why they do not infringe exclusiveness. Moreover the Śrī-sūkta petitions Śrī in connection with the removal of misfortune, beginning with the words चन्द्रां प्रभासाम् , “radiant as the moon.” And the saying ऋचो यजूंषि सामानि, सा श्रीर् अमृता सताम् identifies her with imperishable sacred knowledge. In the case of seekers of liberation, the saving knowledge is an instrument of liberation; its absence is alakṣmī. Taking refuge in the Lord's consort in order to remove that absence and secure that knowledge is therefore proper. This is the meaning of “for the sake of approaching the one refuge.” It also explains why expressions about exclusive surrender to Śrīpati follow from those discussions. The exclusiveness belongs to the final reliance on Śrīpati; the recourse to Śrī is directed toward that end. Some nevertheless quote the Gadya commentary from “Would this not [violate] the seeker of liberation's exclusiveness?” through “so here also,” and argue: “You cannot say that this commentary deals with every kind of surrender. It explicitly describes taking refuge in someone other than Bhagavān, and that is exactly the recourse to the mediatrix which it has just introduced. The word ‘this’ necessarily refers to that specific recourse; it cannot describe the offering of the burden for liberation to the Lord qualified by Śrī. Therefore it is necessarily a statement about approaching her as puruṣakāra and not about surrender whose immediate goal is release.” This objection does not bear upon the position it attacks. How did you discover that the adherents of our account considered the Gadya words about exclusive surrender to Śrīpati incompatible with the commentary's immediate subject, namely approaching Śrī as mediatrix? That is the very issue already answered. The Gadya expressly establishes that approaching Śrī in her mediating capacity does not conflict with the seeker’s exclusive refuge in Śrīpati. It says so by comparing her approach to venerating the divine retinue and to approaching one's teacher. Our account acknowledges the independent reference to Śrī in that particular approach; we deny only the inference that therefore she must be the equally principal saving means in the self-offering for liberation. By treating these as identical matters, the opponents construct a defect that does not occur in our argument. One must ask what, precisely, their account makes the object of the puruṣakāra-approach. Does it maintain that only the indwelling Lord of Lakṣmī is intended, so that Śrī is in no way addressed at all?
+
+That is impossible, since it abolishes her role as mediatrix and contradicts the statement of our own teacher: लक्ष्म्याः पुरुषकारत्व-नित्ययोगौ सतां समौ । “For the good, Lakṣmī's office as mediatrix and her eternal association [with the Lord] are equally established.”
+
+If one says that her recourse is actually directed to the Lord within her and not to her, then even the punitive Lord would effectively be the mediatrix. That would be ridiculous, especially when the same opponent has elsewhere treated punishment and mediation as the Lord's functions by using expressions about powers common to both. Alternatively, does the critic mean that the Lord qualified by Lakṣmī is the intended object, with her merely subordinate as qualifier? If that reading is used for the recourse to her as mediatrix, then a corresponding qualifying role for her in the self-offering for liberation is equally intelligible. It would not establish the absence of Śrī from that act. Therefore the supposed alternative does not support the claim it was designed to prove. An objector presses the point once more: “If the beginning of the Gadya really concerns addressing Śrī separately from Bhagavān in the capacity of mediatrix, how do the words ‘Not so’ remove the alleged violation of exclusiveness?” The answer is already in the reply itself. The passage first introduces the worry that recourse to the mediatrix is not exclusive surrender to the Lord. It then removes the worry by showing that the recourse is scripturally established, undertaken for the sake of reaching the Lord, and comparable to the lawful reverence paid to the teacher and to the Lord's eternal attendants. It does not say that the Goddess is a second self-sufficient chief refuge, nor does it cancel her being genuinely approached for intercession. To set up these false alternatives and then criticise the teachers is to overlook what the text itself says. The opponent claims that the teachers never meant to give Śrī a real place as the object of attention. But our teachers have expressly described her as a qualification in many passages, including those concerning what is to be sought, contemplated and attained. To impute to them the claim that she is not an object at all, merely because they deny her being the separate principal object in the same manner as her Husband, shows failure to compare their preceding and subsequent statements. The point made in our commentary is rather that she cannot be approached as the primary saving means, on the same footing as Bhagavān; she is approached in the appropriate capacity, and in the act of surrender she is included as his real, inseparable qualifier. In the passage explaining the beginning of the Gadya, the scripturally sanctioned veneration of the eternal attendant, like the contribution of karma-yoga toward devotion, removes the apparent violation of exclusiveness. This is the intended application. No assertion is made that Lakṣmī's mediating office is impossible. Nor is it asserted that when approaching her for mediation the Lord alone is addressed by virtue of his being her indwelling self, or that he is always the principal object of that separate mediating request. What is said is that in surrender to Bhagavān for liberation, Śrī's relation to the object is that of a real qualifier; one must not infer from the legitimate puruṣakāra-request that she is co-principal with the Lord in the specific office of removing punitive bondage. The critics then suggest that the Gadya commentary actually contradicts our position, because it explicitly begins by raising a difficulty about approaching someone other than the Lord and answers by defending the veneration of his eternal attendants. But what is the relationship they mean by “together with Bhagavān”? If the two are equally principal, that position has already been disproved. If they mean that she is a qualifier of Bhagavān, they are adopting precisely the relation that they elsewhere reject in favour of co-principality. Their appeal to the analogy of eternal attendants also undermines their argument: no one claims that all the attendants of the Lord are equally principal alongside him simply because their veneration is permitted. Nor does the analogy imply that Śrī can have no distinctive function as mediator. The proper analogy preserves subordination and its purpose. The words “mere establishment of being an object as qualifier” also miss the issue. In the approach made to the mediatrix in that capacity, her being individually addressed is supported by scriptural statements, including passages on the occasions for expiation. That circumstance is admitted by all parties. But in the self-offering that seeks release, the teachers speak of her as the indispensable qualifier of the Lord who is the object of surrender. To say that our teachers therefore denied her any status as an object is the product of polemical bias. The two settings are distinct, and each must be described on its own terms. The general conclusion follows: in every state, including the states of the divine means and the divine goal, Śrī is taught by scripture as a qualifier of Bhagavān. The preceptors have set out this relation repeatedly in all their compositions. Her contribution is her genuine participation with Bhagavān in the roles of means and end, each in keeping with the nature of the matter. They have not admitted that she is merely an accidental indicator (upalakṣaṇa) of him, because such a treatment would destroy her inseparable status; nor have they attributed to her, separately and without qualification, the position of principal subject in each meditative discipline. They explicitly teach that, as qualifier, she belongs to the object to which the surrendered self and its desired fruit are entrusted. She is thus genuinely involved, but the chief meanship is her Husband's. Transition to a further interpretation. Other teachers argue by appealing to the doctrine of the inner ruler: since the Supreme Person has as his body everything apart from himself and is the Self of all, he is also the indwelling Self of Lakṣmī. In meditations such as those involving Pratardana, the Supreme may be the real object although referred to through a conscious being whose inner Self he is. Likewise, in the sacrifice of one's self (ātma-havir-yajña), one might say that even when the divine couple is addressed, Bhagavān is the ultimate recipient as the indwelling Self of his consort. They attempt to justify the relation of Śrī as qualifier by the reasoning of the inquiry beginning with जन्माद्यस्य यतः. The author introduces this as a distinct proposed account rather than presenting it at once as the final conclusion. It leads into the verses beginning बुधो ऽत्र वदन्त्य् अन्ये . A further proposal: the Lord is the recipient of self-offering as the inner Self of Śrī. The author next says that other knowledgeable interpreters of Vedānta offer a comparison from the rite involving Agni and Viṣṇu. In the offering prescribed by आग्नावैष्णवम् एकादश-कपालं निर्वपेत्—“One should prepare an eleven-cake offering for Agni and Viṣṇu”—Viṣṇu is the recipient of every act of worship, since he is the Self of all. Although Agni and Viṣṇu appear together in a dual compound, the term Agni can reach the Supreme Person who has Agni as his body. The grammatical duality rests upon the distinction obtained through the body–soul relation, and it need not make Agni a second supreme recipient. So, the interpreters say, the Supreme should be regarded as the recipient of the offering of the individual self, with the added specification that he is the Self of his consort. The expression concerning worshippers of other gods—ये ऽप्यन्यदेवताः—is pertinent here.
 </details>
 
 </details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
-<details><summary>मणिदीपिका - अवतारिका</summary>
+<details><summary>श्रीशैलेशः - अवतारिका</summary>
 
-इदानीं कैश्चिदाचाय्यैस्तदन्तर्याम्यधिकरणो-दिषु स्वव्यतिरिक्त समस्तवस्तु शरीरतया सर्वान्तवस्य भगवतः प्रतिपन्नत्वेन, लक्ष्यामस्त्वमपि भवत्सिनमिति, प्रवृत्तेर्नादि विद्यासु आत्मतया परमात्मोपास्यत्ववदात्म-हविर्विशिष्ट लक्ष्म्यामत्या परमात्मनो यष्टव्यत्वं, विशेषणत्वाच्च प्रियः जन्येमाद्याधिकरण ‘सिद्ध्यम्, व्यावर्त-कत्वे सति ज्ञाप्यानन्तर्विश्वरूपमिति स्वीकृत्य लक्ष्याम-तया भगवतः उद्देश्यत्व प्रकारे साक्षात् वर्णितमित्याह-
+इदानीं कैश्चिद् आचार्यैः अन्तर्याम्यधिकरणादिषु स्वव्यतिरिक्त-समस्त-वस्तु-शरीरतया सर्वात्मत्वस्य भगवतः प्रतिपन्नत्वेन, लक्ष्म्यात्मकत्वम् अपि भगवतः सिद्धम् इति, प्रतर्दनादि-विद्यासु आत्मतया परमात्मोपास्यत्ववद् आत्महविर्यज्ञादिष्व् अपि लक्ष्म्यात्मकतया परमात्मनो यष्टव्यत्वं, विशेषणत्वञ्च श्रियः जन्माद्यधिकरण-सिद्धम्, व्यावर्तकत्वे सति ज्ञाप्यान्तर्भावरूपम् इति स्वीकृत्य लक्ष्म्यात्मकतया भगवतः उद्देश्यत्व-प्रकारः सदृष्टान्तं वर्णितम् इत्याह -
 </details>
 
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - ११३ एवमात्महविर्यज्ञे</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ११३ बुधो ऽत्र</summary>
 
-एवमात्महविर्यज्ञे पत्युः पत्न्य्-आत्मनश् च सः ॥११३॥
+बुधो ऽत्र वदन्त्य् अन्ये वेदान्त-नय-वेदिनः ।  
+आग्नावैष्णव-सम्बन्धो विष्णोर् अग्न्यात्मना सह ॥  
+
+एवम् आत्महविर्यज्ञे पत्युः पत्न्यात्मनश् च सः ॥ ११३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>GPT 6 Sol.</summary>
 
-गुरवोऽत्र वदन्यन्ये वेदान्तनयवेदिनः।  
-आज्ञावैष्णव सम्बन्धो विष्णोरप्यात्मना सह॥  
-
-एवमात्महविर्यज्ञे पत्त्युः पत्न्यात्मनश्च सः॥११३॥
+Other teachers skilled in Vedāntic reasoning speak here as follows: the connection of Viṣṇu with Agni in the Agni–Viṣṇu rite is through Viṣṇu as the inner Self of Agni. Similarly, in the sacrifice whose oblation is oneself, [the sacrificial relationship] belongs to the Husband [Viṣṇu], who is the Self of his wife.
 </details>
 
-<details><summary>मणिदीपिका</summary>
+<details><summary>मूलम्</summary>
+
+बुधो ऽत्र वदन्त्य् अन्ये वेदान्त-नय-वेदिनः ।  
+आग्नावैष्णव-सम्बन्धो विष्णोर् अग्न्यात्मना सह ॥  
+
+एवम् आत्महविर्यज्ञे पत्युः पत्न्यात्मनश् च सः ॥ ९३ ॥
+</details>
+
+<details><summary>श्रीशैलेशः</summary>
 
 [[P292]]
 
-इति।
+इति ॥
 
-“आग्नावैष्णवमेकादशकपालं निर्वपेदिति श्रुति-विहिताज्ञावैष्णवयागे सर्वकर्म साधारस्य विष्णोः सर्वदिम् कतयावस्थितस्य भाषादिगुणैर्देवतात्वेनैवारेपेतं तत्र देवतात्वेन सम्बन्धे प्रतीतेऽपि, अग्निशब्दश्यानिशरीर-परमात्म पर्यन्तवस्यार्थकत्वेन, श्रीशारीरक विष्णोरेव देवतात्वं वक्तव्यम्।
+"आग्नावैष्णवम् एकादश-कपालं निर्वपेत्"[^136_1] इति श्रुति-विहिताग्नावैष्णवयागे सर्व-कर्म-समाराध्यस्य विष्णोः, सर्वात्मकतयावस्थितस्य साक्षाद् विष्णोः देवतातया सम्बन्धे प्रतीते ऽपि, अग्निशब्दस्य अग्निशरीरक-परमात्मपर्यन्तत्वस्य आवश्यकत्वेन, श्रीशरीरक-विष्णोर् एव देवतात्वं वक्तव्यम्।
 
-द्वन्द्वे नेतरतरयोगश्च तच्छरीरत्व निबन्धन भेद्ध्यम्, जीव प्रयुक्त देव्यात्मनश्च “आज्ञावैष्णव सम्बन्धे विष्णोरप्यन्त्मना सः” इति। चेऽप्युभयदेवता” इत्यादिक-मन्त्र विवक्षितम्। उक्तन्यायै भगवद्विशेषणतया प्रतिपन्नायां लक्ष्म्यां अपि एतन्यायेन ‘एवमात्म समपर्ण-णात्मक यागे विशिष्टस्यात्महविर्यज्ञ इत्येव वक्तव्यम्। तत्र भगवदात्मकतया इत्यमिप्रेत्योक्तम् – “पत्त्युः पत्न्यात्मनश्च स” इति। देवतात्वेन सम्बन्ध इति भावः। उभयोरवि विशेष्योद्देश्यत्वे
+द्वन्द्वेनेतरेतरयोगश् च तच्छरीरत्व-निबन्धन-भेदम् उपजीव्य प्रवृत्तः इति अभिप्रेत्योक्तम् "आग्नावैष्णव-सम्बन्धो विष्णोर् अग्न्यात्मना सः" इति। "ये ऽप्यन्यदेवताः" [^136_2] इत्यादिकम् अत्र विवक्षितम्। उक्त-न्यायं भगवद्विशेषणतया प्रतिपन्नायां लक्ष्म्यां अपि अतिदिशति - "एवम् आत्महविर्यज्ञे" इति आत्मसमर्पणात्मकयागे विशिष्टस्य आत्महविर्-उद्देश्यत्वे विशेषण-भूतायाः श्रियो ऽप्य् आत्महविर्-उद्देश्यत्वं वक्तव्यम्। तच् च भगवदात्मकतया इत्यभिप्रेत्योक्तम् "पत्युः पत्न्यात्मनश् च सः" इति। देवतात्वेन सम्बन्धः इति भावः। उभयोर् अप्य् अविशेषेण उद्देश्यत्वे एकत्वश्रुति-विरोध-प्रसङ्गः इति तेषां हृदयम् । श्रुतिश् च -
 
-[[P2S93]]
+"इष्टापूर्तं बहुधा"[^136_3], "ये मन्त्रेषु कर्माणि कवयो यान्यपश्यन् तानि त्रेतायां बहुधा सन्ततानि तान्य् आचरत नियतं सत्यकामाः" [^136_4] इति। सार्वज्ञ्य-सत्यसङ्कल्पत्वादिशब्दार्थः।
+</details>
 
-एकत्कृति विशेष प्रसङ्गः इति तेषां हृदयम्।
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+There are now cited other teachers, acquainted with Vedāntic reasoning, who reason as follows. In the sacrifice prescribed by the Veda in the words: आग्नावैष्णवम् एकादश-कपालं निर्वपेत् । “One should offer an eleven-potshard oblation belonging to Agni and Viṣṇu” (Taittirīya Saṃhitā, as cited), Viṣṇu is the One to whom all rites are ultimately dedicated. Although Viṣṇu in his own nature as the Self of all is evidently related to the sacrifice as deity, the word Agni must be taken ultimately to mean the Supreme Self whose body is Agni. Consequently, the deity of the rite must be understood as Viṣṇu whose body is Agni, not as an independent Agni standing alongside him. The combination of the two words in a dual compound relies on the apparent distinction arising from the relationship of body and embodied Self. To express this the verse says that Viṣṇu has the Agni–Viṣṇu relationship through being the Self of Agni. The words of the Bhagavadgītā beginning “Even those who [worship] other deities …” (9.23) are intended here. These teachers extend the same reasoning to Lakṣmī, who is the qualification of the Lord. Thus “in the sacrifice whose oblation is the self” means the sacrificial act consisting in the offering of oneself. If the object of that offering is the qualified Whole, one must also allow that Śrī, who is its qualification, is an object of the offering; but they say she is so because the Lord is her inner Self. That is what is intended by “the Husband, who is the Self of the wife”: the relationship is a relationship as deity. They fear that if both the Husband and wife were addressed without distinction as equally primary, the scriptural teaching of the single supreme object would be contradicted. Among the passages they invoke are: इष्टापूर्तं बहुधा । “Sacrificial and charitable works are manifold.” (Taittirīya Āraṇyaka, as cited.) ये मन्त्रेषु कर्माणि कवयो यान्यपश्यन् तानि त्रेतायां बहुधा सन्ततानि तान्य् आचरत नियतं सत्यकामाः । “Those works which the seers discerned in the mantras are manifoldly spread through the three fires; perform them regularly, you whose desires are directed toward truth.” (Muṇḍaka Upaniṣad 1.2.1, as cited.) The discourse also alludes to the meanings of such expressions as omniscience and true resolve. The next objection is this: in the maudga caru Lakṣmī can be taken as the deity in her own right. Why, then, should she not likewise be the deity in the sacrifice whose oblation is the self? What is wrong with treating her as its object under the name Śrī herself? The next verse is introduced as the response given by these teachers.
 </details>
 
 </details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
-<details><summary>मणिदीपिका - अवतारिका</summary>
+<details><summary>श्रीशैलेशः - अवतारिका</summary>
 
-श्रुतिक्लिष्ठेहापति बहुधा,” “मनश्च कर्मणि कथयो भाष्यपश्यन् तानि त्रेतायां बहुधा सन्तानि तान्याचरन्त नियतं सत्यकामा इति। आर्थस्य मत सङ्कल्पित्वादि शब्दाद्भुवः। ननु मौदुचरो प्रियः, श्रीत्वेनोद्देश्यत्ववदात्म हविर्यज्ञेऽपि प्रियः श्रीत्वेनोद्देश्यत्वमस्तु को दोषः इत्यत्र आह –
+ननु मौद्गचरौ श्रियः, श्रीत्वेनोद्देश्यत्ववद् आत्महविर्यज्ञे ऽपि श्रियः श्रीत्वेनैवोद्देश्यत्वम् अस्तु को दोषः ? इत्यत्र आह -
 </details>
 
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - ११४ विष्ण्व्आत्मनैव</summary>
 
-विष्ण्व्-आत्मनैव ह्युद्देश्या श्रीश् च मौद्गचरौ मता ।  
-आदित्ये च चरौ विष्णुः देवतादितिरूपतः ॥११४॥
+विष्ण्व्-आत्मनैव ह्य् उद्देश्या श्रीश् च मौद्गचरौ मता ।  
+आदित्ये च चरौ विष्णुः देवतात इति रूपतः ॥ ११४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>GPT 6 Sol.</summary>
 
-विष्णुवात्मनैव ह्यदेद्या श्रीर्मौद्गा चरौ मता।  
-आदित्ये च चरौ विष्णुः देवतादिति रूपतः॥११४॥
+Śrī too is considered to be addressed through Viṣṇu as her inner Self in the [rite of] the maudga caru; and in the caru for Aditi, Viṣṇu is the deity through his presence in Aditi's form.
 </details>
 
-<details><summary>मणिदीपिका</summary>
+<details><summary>मूलम्</summary>
 
-इति।
+विष्ण्वात्मनैव ह्य् उद्देश्या श्रीश् च मौद्गचरौ मता ।  
+आदित्ये च चरौ विष्णुः देवतात इति रूपतः ॥ ९४ ॥
+</details>
 
-‘अग्नेरनिरितिवत् ‘श्रियश्चश्रीश्च भवद्विच्छ्याय-नुसारेण, भर्वीत्त्मकत्व श्रुत्यनुसारेण च तत्रापि श्रियोऽप्युक्तमतया भगवत् एवोद्देश्यत्वमिति तेषामभिमतमित्या-प्रायेणोक्तं ‘विष्णुवात्मनैवेति। दृष्टान्तभिप्रेयेणोक्तम्- “आदित्ये च चरौ, चरौ च भूमि दैवत्ये” इति। सर्वमिदं सर्वकर्म-समाश्रवत्व-नुरोधेन, अदितिश्रम्यो-यज्ञकर्म-गुणकर्मक्षद्र्धं पुरुषं स्वतः सत्त्वं कामयान” इति, तत्र विशेषणत्वेऽपि प्रियः प्राधान्यं नास्तीति वा तद्विशेष इति भावः। भगवदात्मकत्वेन उद्देश्यत्वं समप्रतिपन्नमिति
+<details><summary>श्रीशैलेशः</summary>
 
-[^293_1]: K. śl, p. 150
+इति ।
 
-[^293_2]: Muṇḍaka. up. II-2-1
+अग्नेर् अग्निरितिवत् श्रियः श्रीश् च भवेद् इत्याद्य्-अन्तर-श्रुत्यनुसारेण, सर्वात्मकत्व-श्रुत्यनुसारेण च तत्रापि श्रियो ऽप्य् आत्मतया भगवत एव उद्देश्यत्वम् इति तेषाम् अभिमतम् इत्यभिप्रायेणोक्तं "विष्ण्वात्मनैव हि" इति। दृष्टान्ताभिप्रायेणोक्तम् "आदित्ये च चरौ, चरौ च अदिति-दैवत्ये" इति। सर्वात्मतया सर्व-कर्म-समाराध्यत्वानुरोधेन, अदिति-भूम्योः "कल्याणगुणाकरम् अक्षरं पुरुषं स्वतः सत्यं कामयाना" इति हि, तत्र विशेषणत्वे ऽपि श्रियः प्राधान्यं नास्तीति वा तद्विरोधः इति भावः। भगवदात्मकत्वेन उद्देश्यत्वं सम्प्रतिपन्नम् इति भावः ।
 
-[^293_3]: Ra. Āy. 4. 4. 15
+[^136_1]: Taittiriya Samhita.
+
+[^136_2]: BG. 9.23.
+
+[^136_3]: Taittiriya Aranyaka 10.1.1.
+
+[^136_4]: Mundaka Up. I-2-1.
+
+[^136_5]: Ramayana, Ayodhyakanda 44.15.
 
 [[P294]]
 
-यदि लक्ष्म्यात्मकत्वं प्रामाणिकं भगवतः आचार्यैः यत्र क्वाऽपि प्रबन्धे तथा वक्तव्यम्। तथानोक्ते।
+यदि लक्ष्म्यात्मकत्वं प्रामाणिकं भगवतः, आचार्यैः यत्र क्वापि प्रबन्धे तथा वक्तव्यम्। तथा नोच्यते।
+</details>
+
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+Their claim is that, just as the inner scriptural statements and the universal-self passages require a reference to the inner Lord in the case of Agni, so too in these rites Bhagavān, being the Self of Śrī, is ultimately the intended object. That is why the expression “through Viṣṇu as her Self” is used. The author also mentions the caru offered to the sun, and one directed toward Aditi, as illustrations: on account of the fact that the One who is the Self of all is worshipped through every act, Viṣṇu is to be understood as the deity under the form of Aditi. The commentary has an uncertain, somewhat corrupted quotation about Aditi and Bhūmi desiring the imperishable Supreme Person, the abode of auspicious qualities. [Its exact wording cannot be confidently restored.] The point attributed to these interpreters is that even when Śrī is a qualification, she is not the principal object: in their account, her being an object of address is established only because the Lord is her Self. If Viṣṇu's being the Self of Lakṣmī is established by an authoritative source, ought it not to have been stated somewhere in the teachers' treatises? An objection is raised that it is not so stated, and hence their account lacks authority. To meet that objection the author introduces a relevant pronouncement of the teachers.
 </details>
 
 </details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
-<details><summary>मणिदीपिका - अवतारिका</summary>
+<details><summary>श्रीशैलेशः - अवतारिका</summary>
 
-अतो न प्रमाणिकं तद्वित्तम् आचार्यारिति संवाद्यति।
+अतो न प्रामाणिकं तद् इत्यत आचार्योक्तिं संवादयति -
 </details>
 
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - ११५ लक्ष्मीयन्त्रे</summary>
 
-लक्ष्मीयन्त्रे च लक्ष्म्याश् च प्राधान्यं पत्यपेक्षया ।  
-धत्ते लक्ष्मीं तनौ विष्णुः इत्य् आचार्याः प्रचक्षते ॥११५॥
+लक्ष्मीयन्त्रे च लक्ष्म्याश् च प्राधान्यं पत्य्-अपेक्षया ।  
+धत्ते लक्ष्मीं तनौ विष्णुः इत्य् आचार्याः प्रचक्षते ॥ ११५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>GPT 6 Sol.</summary>
 
-लक्ष्मीयन्त्रे च लक्ष्म्याश्च प्राधान्यं पत्यपेक्षया।  
-घटते लक्ष्मीं तनो विष्णुः इत्याचार्याः प्रचक्षते॥११५॥
+The teachers say that even when Lakṣmī is primary in a Lakṣmī-yantra, this primacy is relative to her Husband: Viṣṇu holds Lakṣmī within his own body.
 </details>
 
-<details><summary>मणिदीपिका</summary>
+<details><summary>मूलम्</summary>
 
-इति।
+लक्ष्मीयन्त्रे च लक्ष्म्याश् च प्राधान्यं पत्यपेक्षया ।  
+धत्ते लक्ष्मीं तनौ विष्णुः इत्याचार्याः प्रचक्षते ॥ ९५ ॥
+</details>
+
+<details><summary>श्रीशैलेशः</summary>
+
+इति ।
+
+[^294_*]: MTbob reeds - यन्त्रन्तल्लक्ष्म्यात्मनो विष्णोः
+</details>
+
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+The statement is that in the Lakṣmī-yantra, even if worship is centered on Lakṣmī in some relative sense, its relation to the Husband must be taken into account. Viṣṇu encompasses her as dwelling in his body. The author then gives another example to elucidate the proposition.
 </details>
 
 </details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
-<details><summary>मणिदीपिका - अवतारिका</summary>
+<details><summary>श्रीशैलेशः - अवतारिका</summary>
 
-तत्र दृष्टान्तभिप्रेयेण उत्तमार्थं दर्शयति।
+तत्र दृष्टान्ताभिप्रायेण उक्तम् अर्थं दर्शयति -
 </details>
 
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - ११६ यन्त्रे</summary>
 
-यन्त्रे सौदर्शने तस्य प्राधान्यं विष्ण्व्-अपेक्षया ।  
-तद् अन्तर्यामिण इति न्याय-सिद्धाञ्जने स्थितम् ॥११६॥
+यन्त्रे सौदर्शने तस्य प्राधान्यं विष्ण्वपेक्षया ।  
+तदन्तर्-यामिण इति न्यायसिद्धाञ्जने स्थितम् ॥ ११६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>GPT 6 Sol.</summary>
 
-यन्त्रे सौदर्शने तस्य प्राधान्यं विष्ण्वपेक्षया।  
-तदन्यधर्मिण इति याथसिद्धाञ्जने स्थितम्॥११६॥
+Similarly, in a Sudarśana-yantra, the prominence of Sudarśana is only relative to Viṣṇu, who is its inner ruler; this is established in the Nyāyasiddhāñjana.
 </details>
 
-<details><summary>मणिदीपिका</summary>
+<details><summary>मूलम्</summary>
 
-इति।
+यन्त्रे सौदर्शने तस्य प्राधान्यं विष्ण्वपेक्षया ।  
+तदन्तर्-यामिण इति न्यायसिद्धाञ्जने स्थितम् ॥ ९६ ॥
+</details>
 
-अत्रेदभिमितम् – यन्तु विशेषवादिषु लक्ष्मी-सुदर्शनादीन् प्रति वासुदेवादेः अङ्गित्वं क्वचित् क्वचित् प्रतिपाद्यते तत्र यथावस्थित ब्रह्मात्मकत्वानुसन्धाने स्वात्मानं प्रत्येव स्वस्यैच्छ्यम् ज्ञातम्’ इति न क्वचित् विरोधः इति। अत्र ‘अन्य’ इत्यस्वरसोद्भावनम्। तदनु बीजनन्तु “उभयाधिष्ठा-नञ्चैके हीति।
+<details><summary>श्रीशैलेशः</summary>
 
-‘अस्या मन्त्रच शेषां हि विभूतिरुभयात्मिका। नानयोरिद्यते परम्’;”
+इति ॥
 
-[^294_*]: MTbob reeds - यन्त्रन्तल्लक्ष्म्यात्मनो विष्णोः
+अत्रेदमभिमतम् - "यस् तु यन्त्र-विशेषादिषु लक्ष्मी-सुदर्शनादीन् प्रति वासुदेवादेः अङ्गत्वं क्वचित् क्वचित् प्रतिपाद्यते, तन् न यथावस्थित-ब्रह्मात्मकत्वानुसन्धाने स्वात्मानम् एव प्रति स्वस्यैच्छम्"[^137_1] इति न कश्चित् विरोधः इति। अत्र अन्य" इत्यस्वरसोद्भावनम्। तद्-बीजन्तु "उभयाधिष्ठानञ्चैकं शेषित्वम् ।"
 
-[[P295]]
+"अस्या मम च शेषं हि विभूतिर् उभयात्मिका ।"
 
-इत्यादि प्रमाणसंप्रदायानुसारेण प्रियो विशेषणत्वप्रतिपादक-श्रुतिस्मृतिसंप्रदायानुशोधने। न च भिन्न आगमातिरिक्तदृश्यतरस्य शास्त्रे संभवं किं भगवदात्मकत्वयोद्देश्यं वर्णीयम्, नियामक-भावात्। प्रत्युत तथा वर्णने उक्त श्रुति स्मृतिसंप्रदाय विरोधात् तथा वक्तुं न शक्यत इति। यद्यपि लक्ष्म्या सह भगवदात्मकत्व-मुक्तरीद्या प्रामाणिकं, तथापि “लक्ष्म्या सह ह्यपीकेशां” इत्यादि प्रमाणगणानुसारेण स्वंतस्स्वतन्त्र्यादि शब्दैर्ह्यत्त्वादि संभवेऽपि अप्रमाणिकमिति न तत्पक्षः स्वीकर्यः इति अस्मत्स्वामिनां प्रियः स्वरूपेणान्यहविर्वाद्यदिकम्-इमितमिति प्रागेव प्रतिपादितमस्माभिः।
+"नानयोर् विद्यते परम्" -
 
-> “श्रीश एव जगद्धेतुः प्रपत्तव्यश्च मुक्तये।
-> रक्षकश्च श्रिया सार्धं प्राप्यश्चेति विपश्चितः॥
+इत्यादि-प्रमाण-सम्प्रदायानुसारेण श्रियो विशेषणत्व-प्रतिपादक-श्रुति-स्मृति-सम्प्रदायानुसारेण च।
+
+न च श्रियः आत्महविर्-उद्देश्यत्वस्य साक्षात् सम्भवे किं भगवदात्मकतयोद्देश्यत्वं वर्णनीयम्, नियामकाभावात् । प्रत्युत तथा वर्णने उक्त-श्रुति-स्मृति-सम्प्रदाय-विरोधाच् च तथा वक्तुं न शक्यत इति। यद्यपि लक्ष्म्याः भगवदात्मकत्वम् उक्त-रीत्या प्रामाणिकं, तथापि "लक्ष्म्या सह हृषीकेशः"[^137_2] इत्यादि-प्रमाणगणानुसारेण स्वतः एव उद्देश्यत्वादि-सम्भवस्य प्रामाणिकत्वेन उद्देश्यतायां तदात्मकत्व-पर्यन्त-धावनम् अप्रामाणिकम् इति न तत्-पक्षः स्वीकार्यः इति अस्मत्-स्वामिनां श्रियः स्वरूपेणात्महविर्-उद्देश्यत्वादिकम् अभिमतम् इति प्राग् एव प्रतिपादितम् अस्माभिः।
+
+श्रियः पतिर् एव जगद्धेतुः प्रपत्तव्यश् च मुक्तये ।
+</details>
+
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+The next example is the prominence of Sudarśana in a Sudarśana-yantra. That prominence is relative to Viṣṇu, the inner ruler. This is the meaning attributed to the Nyāyasiddhāñjana, which says in a passage concerning forms of yantra worship, approximately: यस् तु यन्त्र-विशेषादिषु लक्ष्मी-सुदर्शनादीन् प्रति वासुदेवादेः अङ्गत्वं क्वचित् क्वचित् प्रतिपाद्यते … “Where in particular yantras and the like Vāsudeva and the others are described as subsidiary to Lakṣmī, Sudarśana, and others …” The continuation explains that such a description does not contradict a proper contemplation of Brahman's being the Self of these divine beings. The quotation in the transcript is compressed or truncated, and is not here silently restored beyond its secure wording. The commentator observes that there is a lack of satisfaction with one feature of this interpretation and indicates its reason through statements that the twofold manifestation belongs to both of them and that there is no higher reality than the pair, together with the scriptural and traditional teaching of Śrī's being a qualification of the Lord. If Śrī can directly be the object of dedication in the sacrifice of the self, why should it be necessary to describe her as such merely because the Lord is her inner Self? There is no governing proof requiring that restrictive interpretation. Indeed, the author argues that it conflicts with the scriptural and traditional statements just cited. Although Viṣṇu's being the Self of Lakṣmī is authoritative in the sense already established, other authoritative passages such as: लक्ष्म्या सह हृषीकेशः । “Hṛṣīkeśa is together with Lakṣmī” (Sāttvata Saṃhitā, as cited), show that she can be the object in her own right. It is therefore unwarranted to insist that her being the object must always be reduced to the Lord's being her Self. This position is accordingly rejected. Our teachers, the commentator says, intend Śrī to be an object of the self-offering in her own nature, as was already explained above.
 </details>
 
 </details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
-<details><summary>मणिदीपिका - अवतारिका</summary>
+<details><summary>श्रीशैलेशः - अवतारिका</summary>
 
-इति प्रतिज्ञातोऽर्थं उपपादन प्रकारबाहुल्येनातिव व्यवहितः इति मत्वा, निगमायति –
+रक्षकश् च श्रिया सार्धं प्राप्यश् चेति विपश्चितः ॥ इति प्रतिज्ञातो ऽर्थः उपपादन-प्रकार-बाहुल्येन अतीव व्यवहितः इति मत्वा, निगमयति -
 </details>
 
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - ११७ श्रीशस् तस्मात्</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ११७ श्रीशस् तस्माद्</summary>
 
-श्रीशस् तस्मात् सर्व-हेतुः सेव्यस् सर्वमुमुक्षुभिः ।  
-रक्षकश् च श्रिया सार्धं प्राप्यश् चेति सतां मतम् ॥११७॥
+श्रीशस् तस्माद् सर्व-हेतुः सेव्यस् सर्वमुमुक्षुभिः ।  
+रक्षकश् च श्रिया सार्धं प्राप्यश् चेति सतां मतम् ॥ ११७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>GPT 6 Sol.</summary>
 
-श्रीशस्तस्मात् सर्वहेतुः सेव्यस्सर्व मुमुक्षुभिः।  
-रक्षकश्च श्रियासार्धं प्राप्यश्चेति सतां मतम्॥१४७॥
+Therefore the Lord of Śrī is the cause of all things, the One to be worshipped and sought by every seeker of release, the protector, and—together with Śrī—the goal to be attained: such is the judgment of the learned.
 </details>
 
-<details><summary>मणिदीपिका</summary>
+<details><summary>मूलम्</summary>
 
-इति।
+श्रीशस् तस्माद् सर्वहेतुः सेव्यस् सर्वमुमुक्षुभिः ।  
+रक्षकश् च श्रिया सार्धं प्राप्यश् चेति सतां मतम् ॥ ९७ ॥
+</details>
+
+<details><summary>श्रीशैलेशः</summary>
+
+इति ।
 
 [[P296]]
 
-श्रीशस्तस्मादिव्याधारेणभिप्रेतम्। श्रीश एवेत्युपक्रमा-विरोधात्। अनेन भगवदन्यस्यत्वं न व्यावर्त्यते। यद्यपि प्रियः जगदेतुत्वं मुमुक्षूपास्यत्व-शक्तत्वादि कं प्रमाणसिद्धम्। तथाऽपि भगवतो विशेषणतया प्रतिपन्नायाः प्रियः अनुग्रहेक स्वभावत्वेन पतिवत् कृत्स्न-जगत्कारणत्वादिकं न संभवतीति भावः। अत एवोक्तं “श्रीशस्तस्मात् सर्वहेतु’ रिति। सर्वशब्देन नारक्यादि-सृष्टिरपि गृह्यते। न हीदं प्रियः संभवतीति भावः। “तस्मात्” सर्वमित्यतया सर्वनियन्तृत्वलक्षण निरुद्धशस्वातन्त्र्य तदभिन्नस्य दण्डधरत्वयोगादित्यर्थः। “सर्व मुमुक्षभिरिति निग्रहात्मककार्यभूत मोक्षवाशना रुचि प्रवृत्तिसंभवादि-लक्षण सर्वानर्थ निवृत्ति निश्सिहाय निष्यन्दानुभवप्रार्थनत्वेन पतिवत् सर्व-सेव्यत्वं न संभवति इति भावः। अत्र “सेव्यत्वमित्यनेन उपास्यत्वं, प्रपत्तव्यत्वञ्च गृह्यते।” उदकप्रयेत्यार्थ सर्वविशेषण-पूर्वक निरतिशयानन्दानुभवं विवक्षितम्। इदमपि ब्रह्मलक्षण पतिमात्रगोचरम्। प्रियस्तु निरतिशयानन्दानुभव लक्षणं रक्षकतधर्मस्यवानुगुणाप्रयोजकत्वं श्रियासार्धं प्राप्यश्चेत्यत्र स्वतः कैङ्कर्याद्ये शलक्षणं प्राप्यत्वं, उभयनिष्ठं भवितुमर्हति, अर्थ विरोधाशङ्कायाभावाच् च इति भावः। अत्र प्रतिपन्ने सर्वहेतुत्वादित धर्मत्रयं ब्रह्मलक्षणत्वं श्रुत्यादि-
+श्रीशस् तस्माद् इत्यत्र अवधारणम् अभिप्रेतम् । 'श्रीश एव' इत्युपक्रमाविरोधात्। अनेन भगवदत्यन्ततुल्य-वस्त्वन्तरं व्यवच्छिद्यते।
 
-[[P297]]
+यद्यपि श्रियः जगद्धेतुत्व-मुमुक्षूपास्यत्व-रक्षकत्वादिकं प्रमाण-सिद्धम् । तथापि भगवतो विशेषणतया प्रतिपन्नायाः श्रियः अनुग्रहैक-स्वभावतया निग्रहासम्भवेन पतिवत् कृत्स्न-जगत्कारणत्वादिकं न सम्भवतीति भावः । अत एवोक्तम् "श्रीशस् तस्मात् सर्वहेतुः" इति। सर्व-शब्देन नारक-वृक्षादि-सृष्टिर् अपि गृह्यते। न हीदं श्रियः सम्भवतीति भावः। "तस्मात्" - सर्वात्मतया सर्व-नियन्तृत्व-लक्षण-निरङ्कुश-स्वातन्त्र्य-तदभिव्याप्त-दण्डधरत्व-योगाद् इत्यर्थः । "सर्वमुमुक्षुभिर्" इति निग्रह-तत्कार्यभूताविद्या-कर्म-वासना-रुचि-प्रकृतिसम्बन्धादि-लक्षण-सर्वानिष्ट-निवृत्त्यर्थिभिः निरतिशयानन्दानुभव-कामैश् चेत्यर्थः । श्रियस् तु निरतिशयानन्दानुभव-मात्रार्थि-सेव्यत्वेन पतिवत् सर्व-सेव्यत्वं न सम्भवति इति भावः । अत्र "सेव्यत्वम्" इत्यनेन उपास्यत्वं, प्रपत्तव्यस्य गृह्यते। "रक्षकश् च" इत्यत्र सर्वानिष्ट-विमोचन-पूर्वकानिरतिशयानन्ददातृत्वं विवक्षितम् । इदम् अपि ब्रह्म-लक्षणं पतिमात्रगोचरम्। श्रियस् तु निरतिशयानन्ददातृत्व-लक्षणं रक्षकत्वम् अर्थ-स्वभावानुगुणम् अस्तीति भावः। "श्रिया सार्धं प्राप्यश् च" इत्यत्र स्वतः कैङ्कर्योद्देश्यत्व-लक्षणं प्राप्यत्वं, उभयनिष्ठं भवितुम् अर्हति, अर्थ-विरोध-लक्षण-बाधकाभावाद् इति भावः। अत्र प्रतिपन्नं सर्वहेतुत्वादीति धर्म-त्रयं ब्रह्म-लक्षणत्वे सिद्धं, श्रुत्यादि-सिद्धम् अत्र विवक्षितम्, निग्रह-घटित-जगद्धेतुत्वादीति धर्म-त्रयं श्रियो ऽप्यसम्भबम् इत्युपपादितम् अधस्तात्। उक्तञ्चाकरे -
 
-सिद्धमेव विवक्षितं, निगृहीत जगद्यद्यर्थमात्रं श्रियोऽपि ध्यानंभविष्यत्युपपादितम् एतत्। उक्तप्रकारे –
+"श्रुति-सूत्रादि-संसिद्धैर् विनैव ब्रह्मलक्षणैः ।
+श्रियः साम्यादि-निर्वाहो न्यायसिद्धाञ्जने कृतः ॥"[^138_1]
 
-‘श्रुति सूत्रादि संसिद्धे विनैव ब्रह्मलक्षणे। प्रियः साम्यादि निर्वाहः न्यायसिद्धाञ्जने कृतः॥’[^297_1] अस्मिन् ग्रन्थे – “यत्सङ्कल्पात् जगत्सृष्टिः”,[^297_2] ‘गुणविग्रहवल्लक्ष्मीः प्रपत्तव्य विशेषणम्। वस्तुयोग्योपयोगो हि श्रेयः सहदयैरिह॥’ एवं सर्वासु विद्यासु श्रीरूपस्य विशेषणम्। ‘गुणादिरेव वैशिष्ट्यमात्रं सर्वत्र साधितम्॥’[^297_5] ‘द्वयोरप्युपयोगोऽस्ति सामरस्यं श्रियोऽधिकम्। विशेषणेन संबन्धे चेतन्ये चास्य देशिकैः। श्रीवैशिष्ट्ये महत्वानिवृत्रूपमिते सति। श्रीप्राधान्येऽपि निदृष्टान्त कथम्।’ ‘विशेषणं शरण्यस्य भरन्यासे तथा सा॥’ इत्यादिभिः प्रियो विशेषणत्वं भगवतः सर्वविश्वास्तु विशेषणत्वं ततश्चा श्रियोऽपि विशेषणं श्रीवैशिष्ट्यं वक्तुमित्युक्तार्थ एव। प्रपत्तिविद्यायां श्रीविशिष्टस्यैव वेद्यत्वं, तत्र च विशेषणभूतया श्रिया प्राधान्याप्राधान्य विचारस्यैव प्रस्तावो, नापहत पाप्मत्वाद्यष्टगुणेभ्योऽपि श्रीविशिष्टस्यैवाधिक्यात्।
+[^138_1]: PM, Kārikā 48.
+
+अस्मिन् ग्रन्थे -
+
+"यत्सङ्कल्पाद् जगत्सृष्टिः"[^138_2],
+"गुणविग्रहवल्लक्ष्मीः प्रपत्तव्यविशेषणम्"[^138_3],
+"वस्तुयोग्योपायो हि ज्ञेयः सहृदयैरिह"[^138_4],
+"एवं सर्वासु विद्यासु श्रीरुपास्यविशेषणम्"[^138_5],
+"गुणादेरिव वैशिष्ट्यमात्रं सर्वत्र साधितम्"[^138_6],
+"द्वयोरप्युपयगो ऽस्ति सामरस्यं श्रियो ऽधिकम्"[^138_7],
+"विशेषणतया न्यास-दशायाम् अपि तिष्ठति"[^138_8],
+"विशेषणेन सम्बन्धे चैतन्ये चास्य देशिकैः"[^138_9],
+"श्रीवैशिष्ट्ये महत्त्वाग्नि-वृत्रैर् उपमिते सति"[^138_10],
+"श्रीप्राधान्ये ऽग्नि-दृष्टान्त इति निश्चिनुयात् कथम्"[^138_11],
+"विशेषणं शरण्यस्य भरन्यासे तथापि सा"[^138_12]
+
+[^138_2]: Ibid., Kārikā 10.
+
+[^138_3]: Ibid., Kārikā 81.
+
+[^138_4]: Ibid., Kārikā 82.
+
+[^138_5]: Ibid., Kārikā 85.
+
+[^138_6]: Ibid., Kārikā 87.
+
+[^138_7]: Ibid., Kārikā 89.
+
+[^138_8]: Ibid., Kārikā 84.
+
+[^138_9]: Ibid., Kārikā 104.
+
+[^138_10]: Ibid., Kārikā 108.
+
+[^138_11]: Ibid., Kārikā 108.
+
+[^138_12]: Ibid., Kārikā 110.
+
+इत्यादिभिः श्रियो भगवतः सर्वास्व् अवस्थासु विशेषणत्वं ततश् च अप्राधान्येनोपायताद्यन्वयश् च बहुधा प्रतिपादितः । अनन्तरञ्च केषाञ्चिच् चेतनादिवद् विशेषणत्वम् अङ्गीकृत्य, श्रियः आत्महविरुद्देश्यत्वादिकं भगवदात्मकतया इति हेतोः सहस्रधा वर्णितं पक्षं प्रमाणविरुद्धता-ख्यापनाय प्रदर्श्य, स्वाभिमते श्रियो विशेषणतया, अप्राधान्येनोपायत्वाद् वा आचार्याणां श्रीसूक्तिजातं प्रमाणतयोदाहरति ।
 
 [[P298]]
+
+[^137_3]: MS. MT. bob reads: 'अत एव लक्ष्म्यात्मनो विष्णोः'.
+
+[^137_2]: Sri Sattvata Samhita.
+
+[^137_1]: Nyayasiddhanjana p. 364.
+</details>
+
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+The commentator recalls the proposition originally stated in the words: श्रियः पतिर् एव जगद्धेतुः प्रपत्तव्यश् च मुक्तये । रक्षकश् च श्रिया सार्धं प्राप्यश् चेति विपश्चितः ॥ “The Husband of Śrī alone is the cause of the world, the one to whom surrender is made for liberation and the protector; together with Śrī he is also the goal to be reached, according to the wise.” Because this proposition has become separated from the present passage by the multiplicity of arguments needed to establish it, the author now concludes the exposition with the root verse. In “Therefore, the Lord of Śrī …,” an exclusive force is intended: it accords with the opening expression “Śrī's Lord alone.” Any other reality wholly equal to the Lord in the relevant respect is thereby excluded. Although it is established by scripture and tradition that Śrī is a cause of the world, an object of resort by those who seek release, and a protectress, she is the qualification of the Lord and possesses the nature of unmingled grace. She therefore cannot be responsible, in exactly the same way as the Lord, for the entire collection of world-producing activities which include punishment. This is why the author says that the Lord of Śrī is the cause “of all.” The word “all” includes the birth of hell-beings and the creation of trees and other forms: those cannot be attributed to Śrī in the same way. “Therefore” means because he possesses the unlimited independence of being the inner Self and governor of all and bears the punitive function that accompanies such sovereignty. “By every seeker of liberation” includes those who seek the removal of every evil: the punitive act itself and its effects, such as ignorance, karma, latent impressions, tendencies, and contact with material nature, as well as those who desire the experience of unsurpassed bliss. Śrī is sought by those who desire the unsurpassed experience of bliss, but she is not the object of every seeker's resort in precisely the same sense as the Husband. Here “to be served” includes both being an object of meditation and being the one to whom surrender is made. “The protector” indicates one who bestows unsurpassed joy after freeing the soul from all undesirable circumstances. This too is a defining characteristic of Brahman applying to the Husband in its unrestricted form. Śrī possesses a kind of protecting agency consisting in bestowing unsurpassed bliss in accordance with her nature. “To be attained together with Śrī” refers to the condition of being, independently and directly, the object of eternal service. This attainment can belong to both, for there is no logical obstacle to that attribution. The three features here—being the cause of all, being the refuge of every seeker of release, and being the unrestricted protector—are stated in the sense in which they define Brahman in the Veda and related authorities. It has already been established that the forms of these attributes which include punitive acts cannot apply to Śrī. The author quotes his earlier verse: श्रुति-सूत्रादि-संसिद्धैर् विनैव ब्रह्मलक्षणैः । श्रियः साम्यादि-निर्वाहो न्यायसिद्धाञ्जने कृतः ॥ “In the Nyāyasiddhāñjana, Śrī's equality and the other descriptions are reconciled without attributing to her the defining properties of Brahman established by the Veda and the sūtras.”
+
+He then enumerates relevant statements already made in this work: “By whose resolve the world is created,” “Lakṣmī, like the qualities and divine form, is a qualification of the refuge,” “The actual usefulness appropriate to a reality must be understood by the discriminating,” “In every meditation Śrī qualifies the object of worship,” “Only the status of qualification, like that of the qualities, has everywhere been established,” “Both have usefulness, but Śrī has a greater harmony of purpose,” “She remains a qualification even during surrender,” “The teachers have supplied examples where a conscious entity is a qualification,” “When Śrī is compared to greatness, Agni and Vṛtra as qualifying elements,” “How could Agni's example be read as proving that Śrī is principal?” and “In the entrustment of the burden she nonetheless qualifies the refuge.” These sayings have repeatedly established that Śrī qualifies the Lord at every stage of his relation to the world and to the devotee, and that her connection with meanship and similar functions is a nonprincipal one. The author next presents, in order to expose the incompatibility with the proofs, another position maintained by some: they admit that a conscious being may qualify another, yet argue repeatedly that Śrī is an object of the self-oblation only because the Lord is her inner Self. Having presented that position, he quotes the revered teachers' statements as evidence for his own doctrine of Śrī's real qualifying relation and subordinate participation in meanship. This introduces the group of verses beginning with 118.
 </details>
 
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - ११८-११९अ आचार्याणाम्</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ११८-११९ आचार्याणाम्</summary>
 
-आचार्याणां सूक्तयश् च विलिख्यन्ते यथामति ।  
-श्रीमान् स्वतन्त्रः स्वामी च सर्वत्रान्यानपेक्षया ॥११८॥  
-
-निरपेक्षस्वतन्त्रत्व-स्वाम्यम् अन्यस्य न क्वचित् ॥११९॥
+आचार्याणां सूक्त्यश् च विलिख्यन्ते यथा-मति ।  
+श्रीमान् स्वतन्त्रः स्वामी च सर्वत्रान्यानपेक्षया ॥ ११८ ॥  
+निरपेक्ष-स्वातन्त्र्यं स्वाम्यम् अन्यस्य न क्वचित् ॥ ११९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>GPT 6 Sol.</summary>
 
-आचार्याणां श्रुतस्यश्च विनिरच्यन्ते यथा मति।  
-श्रीमान् स्वतन्त्रः स्वामी च सर्वत्रान्यानपेक्षया॥११८॥  
+**(118)** The utterances of the teachers will now be set down according to our understanding: the Lord possessed of Śrī is independent, the Master, and is everywhere without dependence on any other.
 
-निरपेक्ष स्वतन्त्रत्व-स्वाम्यमन्यस्य न क्वचित्। 119a,b॥इत्यादि।
+**(119)** Unconditioned independence and mastery never belong to anyone else.
 </details>
 
-<details><summary>मणिदीपिका</summary>
+<details><summary>मूलम्</summary>
 
-यद्यपि तत्र तत्र स्वतन्त्र शब्द आचार्यैरुक्तस्तथ प्रत्यभिज्ञास्यते। तथापि स्वार्थं स्वतन्त्र शब्द सम्यक् आचार्य श्रीसूक्तिजातं विशेषतोऽस्तीति दर्शयितुमेतद्-प्रवृत्तिः। यद्यप्यस्मिन् कण्ठोक्ते ग्रन्थे चेतनमात्रस्य निरपेक्ष-स्वातन्त्र्यं निरूपाधिक स्वामित्त्वञ्च, अत्रापि नास्तीति प्रतीयते। तथापि प्रियः विशेषणत्व लाभात्, स्वातन्त्र्यं श्रियोऽप्युक्तं भवति। स्वतन्त्र्यादिकं भगवद्धीनमिति, तन्निबन्धो-पायत्वादिकमपि भगवदधीमिति अप्राधान्येनोपायत्वादि-समर्थनेऽपि यद्वाधीनममिति भावः।
+आचार्याणां सूक्त्यश् च विलिख्यन्ते यथा-मति ।  
+श्रीमान् स्वतन्त्रः स्वामी च सर्वत्रान्यानपेक्षया ॥ ११८ ॥  
+निरपेक्ष-स्वातन्त्र्यं स्वाम्यम् अन्यस्य न क्वचित् ॥ ११९ ॥
+</details>
 
-स्वातन्त्र्यं नाम सर्वासु क्रियासु निरपेक्षकता। प्रियस्तु घेतनानां तत्र कर्म सहकृत भगवत् सङ्कल्पमपेक्ष्य स्वापरेच्छ्याया भगवच्चोदप्र भावना क्रिया कर्तृत्वं
+<details><summary>श्रीशैलेशः</summary>
 
-[[P299]]
+इत्य्-आदि ।
 
-भगवत्सङ्कल्प सापेक्षाम्। ततश्च रक्षासङ्कल्पात्वादिक-लक्षणमुपायत्वादिकमपि भगवदधीनतया, अप्रधानमेव भवतीति बोध्यम्। स्वामित्त्वमपि विशेषणभूतयायाः प्रियो विशेष्यभूत भगवदधीनतयैव।
+यद्यपि तत्र तत्र स्वोक्तार्थेषु आचार्य-श्रीसूक्तयः प्रत्यभिज्ञायन्ते। तथापि स्पष्टार्थक-स्वोक्तार्थ-समर्पकम् आचार्य-श्रीसूक्तिजातं विशेषतो ऽस्तीति दर्शितुम् एतद्-ग्रन्थ-प्रवृत्तिः। यद्यप्य् अस्मिन्न् उदाहृते ग्रन्थे चेतन-मात्रस्य निरपेक्ष-स्वातन्त्र्यं निरूपाधिक-स्वामित्वञ्च, अत्रापि नास्तीति प्रतीयते श्रियः अप्राधान्येनोपायत्वादिकं न प्रतीयते इति। तथापि "श्रीमान्" इत्यत्र श्रियः विशेषणत्व-लाभात्, स्वातन्त्र्यं स्वामित्वञ्च श्रियो ऽप्य् अस्तीति सिद्धम्। तत्र श्रियः विशेष्याधीनस्वभावतया स्वातन्त्र्यादिकं भगवदधीनम् इति, तन्-निबन्धनोपायत्वादिकम् अपि भगवदधीनम् इति अप्राधान्येनोपायत्वादि-कमित्यत्र सिध्यतीति भावः।
+
+स्वातन्त्र्यं नाम सर्वासु क्रियासु निरपेक्षकता। सा च चेतनानां तत्र कर्म-सहकृत-भगवत्सङ्कल्पापेक्षया । श्रियस् तु स्व-परेच्छायत्त-भगवच्छेषभावेन क्रियाकर्तृत्वं भगवत्सङ्कल्प-सापेक्षम् । ततश् च रक्षासङ्कल्पाश्रयत्वादि-लक्षणम् उपायत्वादिकम् अपि भगवदधीनतया, अप्रधानम् एव भवतीति बोध्यम्। स्वामित्वम् अपि विशेषण-भूतायाः श्रियः विशेष्य-भूत-भगवदधीनतया, तत्र भगवदधीनम् एवेति भाव्यम्।
+</details>
+
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+Although the revered utterances of the teachers can be recognized at each of the points for which arguments have already been given, this portion of the work is undertaken in order to show that there are, in particular, statements of the teachers which clearly convey the very meanings that have been stated here. In the passage now cited, it would seem that unconditional independence and lordship, free from all limiting conditions, do not belong to any mere conscious being. It might also seem that the passage does not establish Śrī's being a means in a subordinate sense. Nevertheless, because the term “possessed of Śrī” (śrīmān) places Śrī in the position of a qualification, it is established that independence and lordship belong to Śrī also. In her case, however, because her nature is dependent upon the Lord who is qualified by her, her independence and the like are dependent on the Lord. Consequently, her status as means, which is founded upon these properties, is likewise dependent upon the Lord; and thus the subordinate character of that meanship is established. This is the intention. Independence (svātantrya) means lack of dependence upon something else in every activity. In the case of conscious beings, their engagement in action depends on the Lord's resolve, with karma acting as a cooperating condition. In the case of Śrī, because she is the Lord's dependent and subordinate, and the activity is subject to the wishes of herself and another, her agency depends on the Lord's resolve. Accordingly, even her being a means in the sense of bearing a resolve to protect and the like depends on the Lord and is therefore not the principal meanship. It should similarly be understood that the lordship of Śrī, who is the qualifying term, is dependent upon the Lord, the qualified subject. The author next cites a statement expressly declaring that the Lord alone is the principal means.
 </details>
 
 </details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
-<details><summary>मणिदीपिका - अवतारिका</summary>
+<details><summary>श्रीशैलेशः - अवतारिका</summary>
 
-न हि चेतनद्रव्यं भगवत् एव प्रधानोपादानत्वञ्च कण्ठोक्तिमप्यत्र च दर्शयति –
+भगवतः एव प्रधानोपायत्व-कण्ठोक्तिमद् वचनं दर्शयति -
 </details>
 
 </details>
@@ -6874,718 +6900,1222 @@ ivalai puruṣakāramāga Veṇḍugiratu. īśvaran daṇḍadharanāgaiyāle i
 <details open><summary>विश्वास-प्रस्तुतिः - १२० त्राणे</summary>
 
 त्राणे स्वामित्वम् औचित्यं न्यासाद्याः सहकारिणः ।  
-प्रधान-हेतुः स्वातन्त्र्य-विशिष्टा करुणा विभोः ॥१२०॥
+प्रधान-हेतुः स्वातन्त्र्य-विशिष्टा करुणा विभोः ॥ १२० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>GPT 6 Sol.</summary>
 
-प्राणे स्वामित्वमौचित्यं न्यासायाः सहकारिणः।  
-प्रधानहेतुः स्वातन्त्र्य-विशिष्टा करुणा विभोः॥१२०॥
+For protection, the Lord's mastery and fitness, together with surrender and the like, are contributing factors; the principal cause is the sovereign Lord's compassion endowed with independence.
 </details>
-
-<details><summary>मणिदीपिका</summary>
-
-इति।
-
-प्राणे कर्तव्ये स्वामित्वमौचित्यं योग्यता न्यासायाः सहकारिणेः अनादितः सन्ततम्मन भगवान्निग्रहादि-निवर्तकत्ना सहकारिण इत्यर्थः। विभोः स्वातन्त्र्य विशिष्टा या करुणा सा प्रधानहेतुः। स्वतन्त्रः परमकारुणिको भगवान् प्रधानोपाय इत्यर्थः। केवलं स्वातन्त्र्यं केवलं कारुणिकत्वञ्च न शङ्कक्रियायां मुख्यत इति विशिष्टमुपात्तम्। प्रधान-हेतुरित्यनेन विशेषणभूताया श्रियोऽप्राधान्यं व्यज्यते। नाना-वस्त्वपर्यालोचनपूर्वक ब्रह्म प्रधानोपायत्व कण्ठोक्तिमप्यत्र दर्शयति।
-
-“प्रपत्तेर्लक्षणे मन्त्रे विष्णो वाक्यान्तरादिषु। भाष्यादौ संप्रदाये चोपायत्वं ब्रह्मणः श्रितम्॥” इति अत्र श्रीमच्चतुश्श्लोक्याधिकार
-
-[[P300]]
-
-‘सिद्धोपायमिमं विदु’ रिति ग्रन्थानुसारतः। उपायत्वनिधेश्च प्रधानोपायत्वनित्यार्थः विशेषणभूतयाः प्रियस्तु अप्रधान्येन उपायत्वमिति सुच्यते। भगवतः प्राधान्येनोपायत्वं प्रियः अप्रधान्येनोपायत्वञ्च प्रतिपाद्य द्वयक्ते।
-</details>
-
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः - १२१ केचित्त्विहैकशब्दार्थम्</summary>
-
-केचित्त्विहैकशब्दार्थं शरण्यैक्यं प्रचक्षते ।  
-विशिनष्टि तद् आपि श्रीः गुण-विग्रहवत् प्रभुम्  ॥१२१॥
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-केचित्त्विहैक शब्दार्थं शरण्येक्वं प्रचक्षते।  
-विशिष्टे तदपि श्रीः गुणविग्रहवत् प्रभुम्॥१२१॥
+त्राणे स्वामित्वम् औचित्यं न्यासाद्याः सहकारिणः ।  
+प्रधान-हेतुः स्वातन्त्र्य-विशिष्टा करुणा विभोः ॥ १२० ॥
 </details>
 
-<details><summary>मणिदीपिका</summary>
+<details><summary>श्रीशैलेशः</summary>
 
-इति।
+इति ।
 
-इह चरमश्लोके मामेकम् इत्यत्रैकशब्देन शरण्यैवं प्रतिपाद्यते एकशरण इति केचित् प्रचक्षते। तद्युक्कैयार्थ-कत्वपक्षेऽपि श्रीर्गुणाविग्रहवत् प्रभुं “विशिष्टे” विशेष-शरण्यैवं वाऽपि अत्यन्तयुक्ततया न गुणविग्रहादीनां यथा व्यावच्छेद्यः, तथा प्रमाणसिद्धोपयोग विशेषवत्याः श्रियोऽपि न व्यावच्छेद इत्यर्थः। अत्र श्लोकेऽस्य प्रेमस्थायं किं श्रियोऽपि भगवतः प्राधान्यं प्रियः, अप्राधान्यञ्च सिद्ध्यतीति भावः।
+त्राणे कर्तव्ये स्वामित्वम् औचित्यं योग्यता, न्यासाद्याः सहकारिणः। अनादितः सन्तन्यमान-भगवन्निग्रहोपाधि-निवर्तकतया सहकारिण इत्यर्थः। विभोः स्वातन्त्र्य-विशिष्टा या करुणा सा प्रधान-हेतुः । स्वतन्त्रः परमकारुणिको भगवान् प्रधानोपाय इत्यर्थः । केवल-स्वातन्त्र्यं केवल-कारुणिकत्वञ्च न रक्षणक्रियायां युज्यते इति विशिष्टम् उपान्तम्। प्रधान-हेतुर् इत्यनेन विशेषण-भूतायाः श्रियो ऽप्राधान्यं व्यज्यते।
+</details>
+
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+When protection is to be performed, lordship and fitness—aucitya meaning suitability—are cooperating factors, as are surrender and similar acts. They are said to cooperate because they bring to an end those conditions which have sustained the Lord's punitive action from beginningless time. The compassion of the all-pervading Lord, when accompanied by independence, is the principal cause. That is to say, the Lord, who is both independent and supremely compassionate, is the principal means. The expression “qualified by independence” is introduced because independence alone, or compassion alone, is not adequate to account for the activity of protection. The words “principal cause” also indicate that Śrī, who qualifies him, does not occupy the principal position. The author adduces another statement directly asserting Brahman's primacy as the means upon consideration of various passages.
 </details>
 
 </details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
-<details><summary>मणिदीपिका - अवतारिका</summary>
+<details><summary>श्रीशैलेशः - अवतारिका</summary>
 
-‘भरस्वीकरणाभावात्,” ‘न स्वीकारो न सङ्कल्प’ इति श्लोकद्वयेन स्वीक्तार्थप्रमाणतया आचार्य श्रीसूक्ति-द्वयं दर्शयति-
+नाना-वाक्य-पर्यालोचनापूर्वक-ब्रह्मप्रधानोपायत्व-कण्ठोक्तिमद् वाक्यं दर्शयति -
 </details>
 
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - १२२-१२३ भरस्वीकाररहितम्</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १२१ न्यासस्य</summary>
 
-भर-स्वीकार-रहितं रक्षा-सङ्कल्प-वर्जितम् ।  
-गुण-दिकम् इहेष्टं हि शरण्यस्य विशेषणम् ॥१२२॥  
-
-ऐकरस्यजुषो शेषिदम्-पत्योः सर्वकर्मसु ।  
-विशेषण-विशेष्यत्वं श्रुतं कस्मान्न रोचते ॥१२३॥
+न्यासस्य लक्षणाद् मन्त्राद् विधेः वाक्यान्तराद् अपि ।  
+भाष्यादेः सम्प्रदायाच् च उपायत्वं ब्रह्मणः स्थितम् ॥ १२१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>GPT 6 Sol.</summary>
 
-भरस्वीकाररहितं  
-रक्षासङ्कल्प-वर्जितम्।  
-गुणादिकम् इहेष्टं हि  
-शरण्यस्य विशेषणम्॥१२२॥  
-
-ऐकरस्य जुषोः शेषि-  
-दम्पत्योः सर्वकर्मसु।  
-विशेषण-विशेष्यत्वं  
-श्रुतं कस्मान् न रोचते॥”१२३॥
+That Brahman is the means is established by the definition of surrender, its mantra, its injunction, other scriptural statements, the commentaries and the received tradition.
 </details>
 
-<details><summary>मणिदीपिका</summary>
+<details><summary>मूलम्</summary>
+
+न्यासस्य लक्षणाद् मन्त्राद् विधेः वाक्यान्तराद् अपि ।  
+भाष्यादेः सम्प्रदायाच् च उपायत्वं ब्रह्मणः स्थितम् ॥ १२१ ॥
+</details>
+
+<details><summary>श्रीशैलेशः</summary>
+
+इति ।
+
+अत्र "श्रीमती" इत्य् अभिमतम् । श्रीमतः पूर्वसिद्धत्वात्। "सिद्धोपायम् इमं विदुः"[^139_1] इति ग्रन्थानुमारात् । "उपायत्वम्" इत्यत्र प्रधानोपायत्वम् इत्यर्थः विशेषण-भूतायाः श्रियस् तु अप्राधान्येनोपायत्वम् इति सूच्यते।
+</details>
+
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+Here the expression “possessed of Śrī” is understood, because the Lord's being possessed of Śrī has already been established. There is also the passage, “They know this one to be the already-established means,” in the Mumukṣuppaṭi. In the words “the meanship of Brahman,” “meanship” signifies principal meanship; the indication is that Śrī, who is a qualification, has meanship in a nonprincipal manner. The author accordingly cites a passage which sets forth the primacy of the Lord as means and Śrī's nonprimacy in that respect.
+</details>
+
+</details>
+
+<details><summary>सर्वा अवतारिकाः</summary>
+
+<details><summary>श्रीशैलेशः - अवतारिका</summary>
+
+भगवतः प्राधान्येनोपायत्वं श्रियः अप्राधान्येनोपायत्वञ्च प्रतिपादयद् वाक्यं दर्शयति -
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - १२२ केचित् तु</summary>
+
+केचित् तु इह एक-शब्दार्थं राज्यैक्यं प्रचक्षते ।  
+विशिनष्टि तदापि श्रीः गुण-विग्रहवत् प्रभुम् ॥ १२२ ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Some, however, say that the word “alone” here signifies unity of sovereign rule. Even so, Śrī qualifies the Lord, just as his auspicious qualities and divine form do.
+</details>
+
+<details><summary>मूलम्</summary>
+
+केचित् तु इह एक-शब्दार्थं राज्यैक्यं प्रचक्षते ।  
+विशिनष्टि तदापि श्रीः गुण-विग्रहवत् प्रभुम् ॥ १२२ ॥
+</details>
+
+<details><summary>श्रीशैलेशः</summary>
+
+इति ।
+
+इह चरम-श्लोके 'मामेकम्' इत्यत्र एक-शब्देन राज्यैक्यं प्रतिपाद्यते 'एकः शरण्यः' इति केचित् प्रचक्षते। तदापि ऐक्यार्थकत्व-पक्षे ऽपि श्रीः गुण-विग्रहवत् प्रभुं "विशिनष्टि" विशेषयति, शरण्यैक-वादे ऽपि अत्यन्तोपयुक्ततया न गुण-विग्रहादीनां यथा व्यवच्छेदः, तथा प्रमाणसिद्धोपयोग-विशेषवत्याः श्रियो ऽपि न व्यवच्छेद इत्यर्थः । अत्र एक-शब्दस्य ऐक्यार्थत्वे ऽपि भगवतः प्राधान्यं श्रियः अप्राधान्यञ्च सिद्ध्यतीति भावः।
+
+'भरस्वीकरणाभावात्' 'न स्वीकारो न सङ्कल्पः' इति श्लोकद्वयेन स्वोक्तार्थप्रमाणतया आचार्य-श्रीसूक्तिद्वयं दर्शयति -
+
+[^139_1]: Mumuksuppadi.
+
+[^139_2]: MS. MT. bob reads after this the following:
+
+पराङ्कुशप्रबन्धाद्यैः प्रतिपादयतां सताम् ।
+दोषावह इति भावः ।
 
 [[P301]]
+</details>
 
-[[P302]]
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
 
-अत्र भरस्वीकार रक्षा सङ्कल्पवर्जनेऽपि वानन्द्यादि गुणानां द्वयाधिकारोक्तार्थसामर्थ्यानुगुण्योपयोगविशेष आनन्द-प्रदान सङ्कल्परूपे उपयोग विशेषे जाग्रति, विशेषतः सृष्टि-स्थिति संहार मोक्षादिषु ऐकरस्य लक्षणे उपयोग विशेषे जाग्रति दम्पत्योर्विशेषणत्वं द्वयाख्योभयन्त्र श्रुतं ‘कस्मान्न रोचते? न तावत्प्रमाणाभावात्; ‘कृयाख्योमन्त्र-प्रभृस्य प्रमाणजागरूकत्वात्। नतावद्योगाभावात् उभयविषयस्य उपयोगस्य निसमानत्वात् इति भावः। प्रियः परस्पर-चेतन-भूतादितत्यमण्डलादिवत् प्रतर्द्नादि विद्यासु, वेद्येऽपि
-
-[^302_1]: Kārikā 100
-
-[[P303]]
-
-> भरतमन्न्यासयोर्भेदादन्योन्यमविचारतः।
-> स्वोक्तार्थं मूलतया निर्देशयति-
->
+Some say that, in the Caramaśloka, in the statement “Take refuge in me alone” (mām ekam), the word eka asserts a unity of sovereignty: “There is but one refuge.” Even if that interpretation of eka as indicating unity is adopted, Śrī still “qualifies” the Lord, in the same manner as his auspicious qualities and divine body do. When the one refuge is taught, those qualities and the body are not excluded, because they are of the greatest relevance. In the same fashion Śrī, whose distinctive usefulness is established by the authoritative sources, is not excluded. Thus, even on the reading of eka as unity, the Lord's principal status and Śrī's subordinate status are established. Introducing two verses of the teachers as evidence for what has been stated in the verses beginning “Because [she] does not accept the burden” and “Neither acceptance nor resolve,” the commentator also transmits a defective intervening fragment, apparently referring to the treatises of Parāṅkuśa and to a possible objection. The fragment as given does not preserve a continuous sentence; the two cited verses follow.
 </details>
 
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - १२७-१२८ मुमुक्षुमात्रसामान्यम्</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १२३-१२४ भरस्वीकाररहितम्</summary>
 
-मुमुक्षु-मात्र-सामान्यं स्व-रूपादि-समर्पणम् ।  
-अकिञ्चने भर-न्यासस्त्वधिको ऽङ्गितया स्थितः ॥१२७॥  
+भर-स्वीकार-रहितं रक्षा-सङ्कल्प-वर्जितम् ।  
+गुणादिकम् इहेष्टं हि शरण्यस्य विशेषणम् ॥ १२३ ॥  
 
-अत्र रक्षाभर-न्यासः समः सर्व-फलार्थिनाम् ।  
-स्व-रूप–फल-निक्षेपस्त्व् अधिको मोक्ष-काङ्क्षिणाम् ॥१२८॥
+ऐकरस्य-जुषोः शेषि-दम्पत्योः सर्व-कर्मसु ।  
+विशेषण-विशेष्यत्वं श्रुतं कस्मान् न रोचते ॥ १२४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>GPT 6 Sol.</summary>
 
-मुमुक्षुमात्र सामान्यं स्वरूपदि समर्पणम्।  
-अकिञ्चने भरन्यास-स्त्त्वधिकोऽङ्गित्वया स्थितः॥१२७॥  
+**(123)** For qualities and the like, though they do not themselves accept the entrusted burden or form a resolve to protect, are nevertheless acknowledged here as qualifications of the Refuge.
 
-अत्र रक्षाभरन्यासः समः सर्वफलार्थिनाम्।  
-स्वरूपफल निक्षेपो त्वधिको मोक्षकाङ्क्षिणाम्॥१२८॥
+**(124)** Why should one reject the scripturally attested relation of qualifier and qualified in all the activities of the divine couple, who are both sovereign and possess a single harmonious purpose?
 </details>
 
-<details><summary>मणिदीपिका</summary>
+<details><summary>मूलम्</summary>
 
-“पुरुषकारत्वनित्यो योगे सतां समविति पूर्वाक्तार्थं आचार्यारुक्तं सवाद्यति।
+भर-स्वीकार-रहितं रक्षा-सङ्कल्प-वर्जितम् ।  
+गुणादिकम् इहेष्टं हि शरण्यस्य विशेषणम् ॥ १२३ ॥  
+
+ऐकरस्य-जुषोः शेषि-दम्पत्योः सर्व-कर्मसु ।  
+विशेषण-विशेष्यत्वं श्रुतं कस्मान् न रोचते ॥ १२४ ॥
+</details>
+
+<details><summary>श्रीशैलेशः</summary>
+
+इति ।
+
+अत्र भर-स्वीकार-रक्षासङ्कल्पयोर् वर्जने ऽपि वात्सल्यादि-गुणानां द्वयाधिकारोक्तार्थसामर्थ्यानुगुणोपयोगविशेषे, आनन्द-प्रदान-सङ्कल्परूपे उपयोगविशेषे जाग्रति, विशेषतः सृष्टि-स्थिति-संहार-मोक्षादिकम् ऐकरस्य-लक्षणे उपयोगविशेषे जाग्रति श्रियो विशेषणत्वं भगवतो विशेष्यत्वं द्वयाख्यमन्त्रे श्रुतं कस्मान् न रोचते ? न तावत् प्रमाणाभावात्; द्वयाख्यमन्त्र-प्रमुखस्य प्रमाणगणस्य जागरूकत्वात्। न तावद् उपयोगाभावाद् उभय-विधस्य उपयोगस्य विद्यमानत्वादद् इति भावः।
+</details>
+
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+Even though acceptance of the burden and the resolve to protect are absent from such qualities as tender affection, there is nevertheless a definite usefulness belonging to those qualities, corresponding to the force of the meaning explained in the section on the Dvaya: a special contribution consisting in the resolve to bestow bliss. Śrī likewise has a distinctive contribution characterized by harmony of purpose in creation, maintenance, dissolution, liberation, and the other operations. Since this is so, why does one object to Śrī's being the qualifier and the Lord's being the qualified, a relation taught in the mantra called the Dvaya? It cannot be for want of authoritative proof, since there stands the array of proofs headed by the Dvaya mantra itself. Nor can it be because there is no useful contribution; for both kinds of contribution are present. This is the intention. An objection might be made: how can Śrī, who is herself a supreme conscious being, function as a qualification? To answer it the author quotes another saying of the teachers. In meditations beginning with the Pratardana-vidyā, Indra and other conscious beings are accepted as qualifying the Supreme Self, just as the insentient orb of the sun and similar entities do. So there can be no difficulty in accepting Śrī as a qualification either.
 </details>
 
 </details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
-<details><summary>मणिदीपिका - अवतारिका</summary>
+<details><summary>श्रीशैलेशः - अवतारिका</summary>
 
-“अत्यन्तसाम्यमप्यास्या दृष्टान्त स्त्वक्षरसाम्यताम्। स्वाध्यं नियतनिवाधि पत्नीत्वाद्यविशेषतः॥ इति। अत्र श्रीनिष्ठवैभवस्य सर्वस्य उभयेच्छासिद्धत्वं वक्ष्यमाण सिद्धान्त इति द्योतयितुं चतुःश्लोक्याधिकारं पञ्च चतुर्थ्यसिद्धम् इत्यर्थमनुवदति –
+श्रियः परमचेतनभूतायाः विशेषणत्वं कथम् उपपद्यते इत्यतः अचेतनभूतादित्यमण्डलादिवत् प्रतर्दनादि-विद्यासु, इन्द्रादेः विशेषणत्व-स्वीकारात्, श्रियो ऽपि विशेषणत्वं सम्भवतीति प्रतिपादकम् आचार्य-वाक्यं दर्शयति -
 </details>
 
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - १२९-१३० प्रागुक्तेन</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १२५-१२६ प्रतर्दनादिविद्यासु</summary>
 
-प्रागुक्तेन सहैतेषु पक्षेष्व् अत्र चतुर्ष्वपि ।  
-स्व-तन्त्र-पति-नित्येच्छा-सिद्धं सर्वम् इदं श्रियः ॥१२९॥  
+प्रतर्दनादि-विद्यासु वेद्ये ऽपि परमात्मनि ।  
+अचेतनवद् इच्छामः चेतनञ्च विशेषणम् ॥ १२५ ॥  
 
-अपि चैवं न तस्येशे कश्चनेत्यादि-दर्शनात् ।  
-आर्थश् चतुर्भिरप्येतैः पत्यावैश्वर्य-विश्रमः ॥१३०॥
+इत्थं प्रपत्ति-विद्यायां तत्तन्मन्त्रानुसारतः ।  
+विभुः पत्न्या गुणाद्यैश् च विशिष्टो विषयो ऽत्र नः ॥ १२६ ॥ इत्य् एतद् वचनद्वयम् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>GPT 6 Sol.</summary>
 
-प्रागुक्तेन सहैतेषु पञ्चष्वत्र चतुर्ष्वपि।  
-स्वतन्त्रा पतिनित्येच्छा-सिद्धं सर्वमिदं प्रियः॥१२९॥  
+**(125)** In the meditations beginning with the Pratardana-vidyā, even a conscious being can, like an insentient thing, be understood as qualifying the Supreme Self who is to be known.
 
-अपि चैवं न तस्यैको कथनेत्यादि दर्शनात्।  
-आर्थश्चातुर्धरैराचेतैः पत्त्यावैश्वर्य विश्रमः॥१३०॥
+**(126)** Thus, in the knowledge or practice of surrender, in accordance with the particular mantras, the Lord —qualified by his wife, his attributes, and the rest—is our object.
 </details>
 
-<details><summary>मणिदीपिका</summary>
+<details><summary>मूलम्</summary>
+
+प्रतर्दनादि-विद्यासु वेद्ये ऽपि परमात्मनि ।  
+अचेतनवद् इच्छामः चेतनञ्च विशेषणम् ॥ १२५ ॥  
+
+इत्थं प्रपत्ति-विद्यायां तत्तन्मन्त्रानुसारतः ।  
+विभुः पत्न्या गुणाद्यैश् च विशिष्टो विषयो ऽत्र नः ॥ १२६ ॥ इत्य् एतद् वचनद्वयम् ।
+</details>
+
+<details><summary>श्रीशैलेशः</summary>
+
+लक्ष्म्या विद्या-विशेष्यत्वे कारणत्वं प्रसज्यते ।
+विशेषणत्वे वेद्यस्य नेन्द्रादेर् इव तद् भवेत् ॥ ८६ ॥
+
+उपलक्षणता-पक्षं लक्ष्म्या आक्षिप्य देशिकैः ।
+गुणादेर् इव वैशिष्ट्य-मात्रं सर्वत्र साधितम् ॥ ८७ ॥
+
+विशेषणं शरण्यस्य भरन्यासे तथापि सा ॥
+</details>
+
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+The author presents the two statements of the teachers just referred to. By these he confirms that consciousness in the qualifying item does not negate the relation of qualifier to qualified, and that in the prapatti-vidyā the object of resort is the Lord together with his wife and other inseparable qualifications as taught by its mantras. The following prior verses are also expressly recalled as supporting what the author has said: लक्ष्म्या विद्या-विशेष्यत्वे कारणत्वं प्रसज्यते । विशेषणत्वे वेद्यस्य नेन्द्रादेर् इव तद् भवेत् ॥ ८६ ॥ “If Lakṣmī were the principal subject of a meditation, causality would follow for her; but when she qualifies that which is to be known, this does not follow, just as it does not follow in the case of Indra and others.” उपलक्षणता-पक्षं लक्ष्म्या आक्षिप्य देशिकैः । गुणादेर् इव वैशिष्ट्य-मात्रं सर्वत्र साधितम् ॥ ८७ ॥ “The teachers have rejected the view that Lakṣmī is merely an incidental indication and have established everywhere her real character as a qualification, like an auspicious attribute.” He also recalls the statement “Even so, in the placing of the burden, she is a qualification of the refuge.” The purpose of these citations is to provide the textual support for his interpretation.
+</details>
+
+</details>
+
+<details><summary>सर्वा अवतारिकाः</summary>
+
+<details><summary>श्रीशैलेशः - अवतारिका</summary>
+
+इति स्वोक्तार्थे प्रमाणतया निर्दिशति -
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - १२७ स्वाम्युपाय</summary>
+
+स्वाम्युपाय उपेयञ्च स्वरूपादि-समर्पणे ।  
+प्रथितः प्रतिसम्बन्धी श्रीमान् निगमचक्षुषाम् ॥ १२७ ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+To those whose sight is the Veda, the Lord possessed of Śrī is well known as the corresponding recipient in the dedication of one's essential nature and all else—as Master, means, and goal.
+</details>
+
+<details><summary>मूलम्</summary>
+
+स्वाम्युपाय उपेयञ्च स्वरूपादि-समर्पणे ।  
+प्रथितः प्रतिसम्बन्धी श्रीमान् निगमचक्षुषाम् ॥ १२७ ॥
+</details>
+
+<details><summary>श्रीशैलेशः</summary>
+
+भरात्मन्यासयोर् भेदाद् अन्योन्यम् अतिचारतः।
+</details>
+
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+The passage is cited as evidence of the stated proposition: for a person who entrusts his essential nature and the rest, Śrī's Husband is the Master, the means, and the end. He is the corresponding recipient of this act in its entirety, and his being inseparably possessed of Śrī does not erase his primacy. The earlier expression concerning the distinction between the offering of oneself and the placing of one's burden is expressly recalled. The author now introduces the next two statements as the principal basis of the distinction he has drawn.
+</details>
+
+</details>
+
+<details><summary>सर्वा अवतारिकाः</summary>
+
+<details><summary>श्रीशैलेशः - अवतारिका</summary>
+
+स्वोक्तार्थे मूलतया निर्दिशति -
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - १२८-१२९ मुमुक्षुमात्रसामान्यम्</summary>
+
+मुमुक्षुमात्र-सामान्यं स्वरूपादि-समर्पणम् ।  
+अकिञ्चने भरन्यासस् त्वधिको ऽङ्गितया स्थितः ॥ १२८ ॥  
+
+अत्र रक्षाभरन्यासः समस् सर्व-फलार्थिनाम् ।  
+स्वरूप-फल-निक्षेपस् त्वधिको मोक्षकाङ्क्षिणाम ॥ १२९ ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+**(128)** The offering of one's self-nature and the rest is common to all seekers of liberation; in one who has no other resource, the entrustment of the burden of protection holds a further, principal place.
+
+**(129)** Here the placing of the burden of protection is common to all who desire a result; the dedication of one's self-nature and its fruit is a further element particularly for those who seek liberation.
+</details>
+
+<details><summary>मूलम्</summary>
+
+मुमुक्षुमात्र-सामान्यं स्वरूपादि-समर्पणम् ।  
+अकिञ्चने भरन्यासस् त्वधिको ऽङ्गितया स्थितः ॥ १२८ ॥  
+
+अत्र रक्षाभरन्यासः समस् सर्व-फलार्थिनाम् ।  
+स्वरूप-फल-निक्षेपस् त्वधिको मोक्षकाङ्क्षिणाम ॥ १२९ ॥
+</details>
+
+<details><summary>श्रीशैलेशः</summary>
+
+"पुरुषकारत्व-नित्ययोगौ सतां समौ" इति पूर्वोक्तार्थे आचार्यसूक्तिं संवादयति -
+
+"अत्यन्तं साम्यम् अप्य् अस्यां दृष्टान्त-स्वरसागतम् ।
+स्थाप्यं नियत-निर्बाध-पत्नीत्वाद्य्-अविरोधतः ॥" [^140_1] इति ॥
+
+[^140_1]: CSB, p. 12.
+</details>
+
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+The first cited statement distinguishes the entrustment of one's burden from the dedication of one's nature and other things: the latter is common to seekers of liberation as such, while the placing of the burden in a state of having no other resource is assigned an especially principal function. The second statement adds that entrusting protection is common to those who seek all sorts of fruits, whereas the dedication of oneself and of one's fruits has a particular further place for those who seek liberation. These statements are adduced as the root authority for the distinction between bhara-nyāsa and ātmanyāsa, and for the differing implications of Śrī's participation in the corresponding acts. In confirmation of the earlier assertion that “intercession and eternal association stand together,” the commentator quotes a saying of the teachers: अत्यन्तं साम्यम् अप्य् अस्यां दृष्टान्त-स्वरसागतम् । स्थाप्यं नियत-निर्बाध-पत्नीत्वाद्य्-अविरोधतः ॥ “Even the very great equality suggested for her by the natural force of the comparison must be established without contradicting her fixed and unobstructed status as wife and the other characteristics belonging to her.”
+</details>
+
+</details>
+
+<details><summary>सर्वा अवतारिकाः</summary>
+
+<details><summary>श्रीशैलेशः - अवतारिका</summary>
+
+अत्र श्रीनिष्ठवैभवस्य सर्वस्य उभयेच्छासिद्धत्वं वक्ष्यमाणसिद्धान्त इति द्योतयितुं चतुःश्लोक्यधिकारे पक्षचतुष्टयसिद्धम् इत्यर्थम् अनुवदति -
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - १३०-१३१ प्रागुक्तेन</summary>
+
+प्रागुक्तेन सहैतेषु पक्षेष्व् अत्र चतुर्ष्वपि ।  
+स्वतन्त्र-पति-नित्येच्छा-सिद्धं सर्वम् इदं श्रियः ॥ १३० ॥  
+
+अपि चैवं 'न तस्येशे कञ्चन'[^141_1] इति दर्शनात् ।  
+आर्यः चतुर्भिरप्येतैः पत्याव् ऐश्वर्य-विश्रमः ॥ १३१ ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+**(130)** In all four of these positions, together with the one stated earlier, every such status of Śrī is established through the eternal will of her independent Husband. The commentary on this verse is included in the connected discussion adjoining it.
+
+**(131)** Furthermore, in light of the revelation “No one rules over him,” the revered teachers, by all these four approaches, rest ultimate sovereignty in the Husband.
+</details>
+
+<details><summary>मूलम्</summary>
+
+प्रागुक्तेन सहैतेषु पक्षेष्व् अत्र चतुर्ष्वपि ।  
+स्वतन्त्र-पति-नित्येच्छा-सिद्धं सर्वम् इदं श्रियः ॥ १३० ॥  
+
+अपि चैवं 'न तस्येशे कञ्चन'[^141_1] इति दर्शनात् ।  
+आर्यः चतुर्भिरप्येतैः पत्याव् ऐश्वर्य-विश्रमः ॥ १३१ ॥
+</details>
+
+<details><summary>श्रीशैलेशः</summary>
 
 [[P304]]
 
+इति ।
+
+पूर्वं साम्यसङ्कोचमात्रे आचार्योक्तिर् दर्शिता।
+</details>
+
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+The author restates, in connection with the four views expounded in the Catuḥślokī chapter, that every one of Śrī's glorious properties comes to be through the willing of the independent Husband; this indicates beforehand the conclusion that will be explained below, namely that the entire greatness belonging to Śrī is established through the will of both. And, because scripture declares “No one rules over him,” the revered teachers, in all the four modes of explanation, ultimately repose supreme sovereignty in the Husband. The statement is intended to preserve the Lord's unconditioned independence without denying the attributes proved to belong to Śrī.
+</details>
+
+</details>
+
+<details><summary>सर्वा अवतारिकाः</summary>
+
+<details><summary>श्रीशैलेशः - अवतारिका</summary>
+
+वैषम्ये आचार्योक्तिं दर्शयति -
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - १३२ ज्ञानभोगसमानत्वे</summary>
+
+ज्ञान-भोग-समानत्वे नित्यमुक्तेश्वरेषु च ।  
+यथा-वैषम्यनियतिस् तथैवात्रेति नाविलम् ॥ १३२ ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Just as distinctions are established even where the eternally free and liberated share in knowledge and enjoyment with the Lord, so too is the principle here; it presents no confusion.
+</details>
+
+<details><summary>मूलम्</summary>
+
+ज्ञान-भोग-समानत्वे नित्यमुक्तेश्वरेषु च ।  
+यथा-वैषम्यनियतिस् तथैवात्रेति नाविलम् ॥ १३२ ॥
+</details>
+
+<details><summary>श्रीशैलेशः</summary>
+
+इति ।[^141_2]
+
+उपायनिष्पादनम् अपि लक्ष्म्याः सम्भवतीत्युक्ते - "न्यासम् ईश-प्रसादञ्च" इत्यादिना।[^141_3]
+</details>
+
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+Earlier a saying of the teacher had been cited as evidence for restricting the scope of their equality. A further saying is now cited as evidence for the distinction between them. Although the eternal ones, the liberated, and the Lord can be described as alike in knowledge and enjoyment, their differences remain determined. The same reasoning applies in the present subject. The commentary attributes the saying to the Śrīgītābhāṣya (source pagination retained in the transcript).
+</details>
+
+</details>
+
+<details><summary>सर्वा अवतारिकाः</summary>
+
+<details><summary>श्रीशैलेशः - अवतारिका</summary>
+
+तच् च न्यासनिष्पादनं लक्ष्म्याः पतिसङ्कल्पनिबन्धनम् इत्य् अत्राचार्योक्तिं दर्शयति -
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - १३३ उपायदानम्</summary>
+
+उपायदानम् एतस्याः तद् इदं पति-सम्मतम् ।  
+यथा तस्याः प्रसीदन्त्या हारदाने हनूमते ॥ १३३ ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Her conferring [a benefit connected with] the means has her Husband's approval, just as when she, being pleased, presented a necklace to Hanumān.
+</details>
+
+<details><summary>मूलम्</summary>
+
+उपायदानम् एतस्याः तद् इदं पतिसम्मतम् ।  
+यथा तस्याः प्रसीदन्त्या हारदाने हनूमते ॥ १३३ ॥
+</details>
+
+<details><summary>श्रीशैलेशः</summary>
+
+इति ।[^141_4]
+
+"उपायदानम्" - पुरुषकारभावः। "पतिसम्मतम्" इत्यत्र पतिसम्मति-घटित-स्वसम्मति-कृतम् इत्यर्थः। पञ्चमपक्षानुरोधात् पुरुषकारभावे आचार्योक्तं प्रमाणं दर्शयति -
+
+"अर्थस्वभावानुष्ठानलोकदृष्टिगुरूक्तिभिः ।
+श्रुत्या स्मृत्या च संसिद्धं घटकार्थावलम्बनम् ॥"[^141_5]
+
 इति।
+</details>
 
-पूर्वं साम्यसङ्कोचमात्रे आचार्य्योक्ति दर्शित।
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+Previously it was said, in the verse beginning “She produces surrender and the Lord's gracious disposition,” that Lakṣmī can also bring about the means. Here a statement of the teacher is quoted to establish that this bringing about of surrender by Lakṣmī rests on the will of her Husband. “Bestowal of the means” signifies the office of puruṣakāra. The words “approved by her Husband” mean that the action is performed with her own consent, which itself includes the Husband's consent. This corresponds to the fifth of the views to be discussed below. As an authority for intercession in that form, the commentator cites: अर्थस्वभावानुष्ठानलोकदृष्टिगुरूक्तिभिः । श्रुत्या स्मृत्या च संसिद्धं घटकार्थावलम्बनम् ॥ “Recourse to a mediating agent is established through the nature of the matter, practice, common experience, the pronouncements of teachers, Śruti and Smṛti.” (Nikṣeparakṣā, as cited in the transcript.)
 </details>
 
 </details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
-<details><summary>मणिदीपिका - अवतारिका</summary>
+<details><summary>श्रीशैलेशः - अवतारिका</summary>
 
-वैषम्ये आचार्योक्तिं दर्शयति-
+पुरुषकारकृत्यभूताकारत्रययुक्ततया भगवद्-विशेषणत्वम् उपायत्वञ्च श्रियः प्रतिपादयद् वचनम् उदाहरति -
 </details>
 
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - १३१ ज्ञानभोगसमानत्वे</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १३४ विशेषणविशेष्यत्वाकारत्रययोगतः</summary>
 
-ज्ञान-भोग-समानत्वे नित्य-मुक्तेश्वरेषु च ।  
-यथा वैषम्य-नियतिः तथैवात्रेति नाविलम् ॥१३१॥
+विशेषण-विशेष्यत्वाकार-त्रय-योगतः ।  
+विशिष्टस्य परस्यैवोपायत्वेन परिग्रहः ॥ १३४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>GPT 6 Sol.</summary>
 
-ज्ञानभोगसमानत्वे नित्यमुक्तेश्वरेषु च।  
-यथायैश्वर्य नियतिः तथैवात्रापिनाविलम्॥१३१॥
+On account of the relation between qualifier and qualified, and the threefold modes, it is only the Supreme Person so qualified who is accepted as the means.
 </details>
 
-<details><summary>मणिदीपिका</summary>
+<details><summary>मूलम्</summary>
 
-इति।
+विशेषण-विशेष्यत्वाकार-त्रय-योगतः ।  
+विशिष्टस्य परस्यैवोपायत्वेन परिग्रहः ॥ १३४ ॥
+</details>
 
-उपायनिबन्धनमपि लक्ष्म्याः संभवतीत्युक्तं-न्यासमीशप्रसाद्श्चेत्यादिना।
+<details><summary>श्रीशैलेशः</summary>
+
+इति ।
+
+[^141_1]: Taittiriya Narayana 1.1.2.
+
+[^141_2]: SGB, p. 131.
+
+[^141_3]: PM, Kārikā 85.
+
+[^141_4]: SGB, p. 141.
+
+[^141_5]: Niksepa Raksa, p. 63.
+</details>
+
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+The next cited passage teaches that Śrī, endowed with the three characteristics which constitute the work of intercession, is a qualification of the Lord, and shares in his meanship. It is precisely the qualified Supreme Person, and not an independently conceived qualifying attribute, who is adopted as the means. The three forms are understood in the setting of the relation between the qualifier and the qualified.
 </details>
 
 </details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
-<details><summary>मणिदीपिका - अवतारिका</summary>
+<details><summary>श्रीशैलेशः - अवतारिका</summary>
 
-तत्रु न्यास निष्पादनं लक्ष्म्याः पतिसाङ्कल्प निबन्धनमित्यत्रचार्योक्तिं दर्शयति।
+ईश्वरत्व-पर्याय-निरुपाधिकशेषित्व-तत्समव्यापकीभूत-विभूतिद्वयशेषित्व-तन्नियन्तृत्वादिलक्षण-धर्मविशेषैः अजीवतत्त्वाभिन्नेश्वरतत्त्व-तद्दासभूत-त्रिविधात्माधिकत्व-प्रतिपादकं वचनं श्रियः ईश्वरतया स्वोक्तार्थे प्रमाणतया निर्दिशति -
 </details>
 
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - १३२ उपायदानमेतस्याः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १३५ निरुपाधिकशेषित्वतदभिव्याप्तभेदकैः</summary>
 
-उपायदानमेतस्याः तद् इदं पतिसम्मतम् ।  
-यथा तस्याः प्रसीदन्त्या हारदानं हनूमते ॥१३२॥
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-उपायदानमेतस्याः तदिकं पतिसाम्मतम्।  
-यथा तस्याः प्रसीदन्त्या हारदानं हनुमते॥१३२॥
-</details>
-
-<details><summary>मणिदीपिका</summary>
-
-[[P305]]
-
-इति।
-
-उपायदानं पुरुषकारभावः। “पतिसम्मतिमित्यत्र पतिसम्मतिघटितं स्वसम्मति कृतमित्यर्थः। यद्यमुष्यान्तुशोधत पुरुषकारभावे आचार्य्यैरुक्तं प्रमाणं दर्शयति-
-</details>
-
-</details>
-
-<details><summary>सर्वा अवतारिकाः</summary>
-
-<details><summary>मणिदीपिका - अवतारिका</summary>
-
-“अर्थस्वभावानुष्ठानलोकदृष्टिविगुक्तितः। श्रुत्यास्मृत्या च शास्त्रेयं द्वारकाभवनम्बनम्॥इति श्रीरघुयादित्यत्रैव तस्योत्कर्षे भक्त आकारत्रयसंयुक्तया भगवद्विशेष-णत्वमुपायत्वञ्च प्रियः प्रतिपादयन्चनमुदाहरति –
-</details>
-
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः - १३३ विशेषणविशेषेणा</summary>
-
-विशेषण-विशेषेणा ..कार-त्रय-शा (लिनः?) ।  
-विशिष्टस्य परस्यैवोपायत्वेन परिग्रहः ॥१३३॥
+निरुपाधिक-शेषित्व-तदभिव्याप्त-भेदकैः ।  
+आजीवतत्त्व-तद्दास-त्रिविधात्माधिकत्व-धीः ॥ १३५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>GPT 6 Sol.</summary>
 
-विशेषण विशेष्या-कारत्रयशान्ति। विशिष्टस्य परस्यैवोपायत्वेन परिग्रहः॥१३३॥
+There is an understanding of the Lord's supremacy in his threefold relationship to the self, its essential reality, and his servitors, through his unconditional lordship and the distinctions pervaded by it. [The compound ājīvatattva-taddāsa- is difficult and the present rendering remains provisional.]
 </details>
-
-<details><summary>मणिदीपिका</summary>
-
-इति
-
-[^305_1]: Sa.B p. 141.
-
-[^305_2]: Nikṣepa Rakṣā, p. 63
-</details>
-
-</details>
-
-<details><summary>सर्वा अवतारिकाः</summary>
-
-<details><summary>मणिदीपिका - अवतारिका</summary>
-
-ईश्वरत्वपर्य्यन्त निरुपाधिक शेषित्वं तन्मध्यापकी-भूत विभूतिद्वयेशितत्वं, तन्नियन्तृत्वञ्च त्रिविधात्मिकं अनन्तत्वादिभिः श्रीमच्चतुश्श्लोकी-विवृतं ईश्वरत्वं स्वोक्तार्थ प्रमाणतया दर्शयति-
-</details>
-
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः - १३४ निरुपाधिकशेषित्वतद्अभिव्याप्तभेदकैः</summary>
-
-निरुपाधिकशेषित्वतद्-अभिव्याप्त-भेदकैः ।  
-अजीव-तत्त्व तद् दास–त्रि-विधात्माधिकत्वधीः ॥१३४॥
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-निरुपाधिक शेषित्व-तदभिन्न्यास भेदकैः।  
-अजीवत्त्वन्ततद्भासं त्रिविधात्मिकत्वद्य्॥१३४॥
+निरुपाधिक-शेषित्व-तदभिव्याप्त-भेदकैः ।  
+आजीवतत्त्व-तद्दास-त्रिविधात्माधिकत्व-धीः ॥ १३५ ॥
 </details>
 
-<details><summary>मणिदीपिका</summary>
+<details><summary>श्रीशैलेशः</summary>
 
 [[P306]]
 
-इति।
+इति ।
 
-शासकतया निग्राहकतया च शास्त्र निग्राह्यजीव-विलक्षणताऽर्थं वाते।
+शासकतया निग्राहकतया च शास्य-निग्राह्य-जीव-विलक्षणता-धीर् भवति।
+</details>
+
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+The passage is cited as evidence that Śrī belongs to the category of the Lord. It expresses the understanding of a supreme reality other than the class of individual selves, of his servants, and of a threefold superiority, through distinctive attributes such as unconditional overlordship—which is synonymous with being Lord—together with overlordship of both realms of manifestation and their governance, qualities coextensive with that unconditional overlordship. The compressed compound in the verse is uncertain, but the explanation in the commentary makes clear the intended contrast between the Lord and the categories of selves subordinate to him.
 </details>
 
 </details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
-<details><summary>मणिदीपिका - अवतारिका</summary>
+<details><summary>श्रीशैलेशः - अवतारिका</summary>
 
-तथा शासन निग्रयोर्भगवत्कर्तृ-योर्यस्या प्रवृत्त्यर्थतया प्रवृत्तिस्तस्यामपि तथात्व-धीर्वतीति अर्थं प्रतिपाद्यञ्चवचनमपि ईश्वरता स्वोक्तार्थ प्रमाणतया निर्दिशति –
+तथा शासन-निग्रहो भगवत्कर्तृकौ यस्याः श्रियः प्रीत्यर्थतया प्रवृत्तौ, तस्याम् अपि तथात्व-धीर् भवतीति अर्थ-प्रतिपादक-वचनम् अपि ईश्वरतया स्वोक्तार्थे प्रमाणतया निर्दिशति -
 </details>
 
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - १३५ यदिच्छयैव यत्</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १३६ यद्इच्छयैव</summary>
 
-यदिच्छयैव यत् प्रीत्यै शासनं निग्रहादि च ।  
-तत्र निग्राह्य-जातीय-विसजातीयतामतिः ॥१३५॥
+यद्-इच्छयैव यत्-प्रीत्यै शासनं निग्रहादि च ।  
+तत्र निग्राह्य-जातीय-विसजातीयता-मतिः ॥ १३६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>GPT 6 Sol.</summary>
 
-यदिच्छयैव यत्प्रीत्य्यै शासनं निग्रहादि च।  
-तत्र निग्रहसुजातीय-विसजातीयतामिति॥१३५॥
+Where administration, punishment and the rest occur solely through his will and for his pleasure, one understands the difference between the One who punishes and those who are liable to punishment.
 </details>
 
-<details><summary>मणिदीपिका</summary>
+<details><summary>मूलम्</summary>
 
-इति।
+यद्-इच्छयैव यत्-प्रीत्यै शासनं निग्रहादि च ।  
+तत्र निग्राह्य-जातीय-विसजातीयता-मतिः ॥ १३६ ॥
+</details>
+
+<details><summary>श्रीशैलेशः</summary>
+
+इति ।
+</details>
+
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+There follows the understanding that one who governs and punishes is different from individual selves who are governed and punished. And where governance and punishment, though effected by the Lord, take place for the delight of Śrī, she too is apprehended as different from the class of beings who are liable to punishment. The author adduces a saying of the teachers which conveys this meaning as additional evidence for the manner of her sovereignty.
 </details>
 
 </details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
-<details><summary>मणिदीपिका - अवतारिका</summary>
+<details><summary>श्रीशैलेशः - अवतारिका</summary>
 
-एवं श्रियोऽपीश्वरत्वे द्वैराज्यदोष शङ्कां अपनदन्नायं दर्शयति –
+एवं श्रियो ऽपीश्वरत्वे द्वैराज्यदोषशङ्काम् अपनुदद् वाक्यं दर्शयति -
 </details>
 
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - १३६ एकेतरसमस्तानाम्</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १३७ एकतरसमस्तानाम्</summary>
 
-एकेतर-समस्तानां स्व-निष्ठैकार्थता-स्थितेः ।  
-द्विष्ठे तद् अन्यशेषित्वे द्वैराज्यादिभयोज्झितिः ॥१३६॥
+एकतर-समस्तानां स्वनिष्ठैकार्थता-स्थितेः ।  
+द्विष्ठे तदन्य-शेषित्वे द्वैराज्यादि-भयोज्झितिः ॥ १३७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>GPT 6 Sol.</summary>
 
-एकेतर समस्तानां स्वनिष्टैकार्थ स्थितेः।  
-द्वित्वे तदन्य शोभित्वे, द्वैराज्यादिभयोऽजिति॥१३६॥
+Because all beings other than the One are directed toward a single end centered in him, the twofold attribution of lordship over what belongs to another must be understood without the fear of rival sovereignty.
 </details>
 
-<details><summary>मणिदीपिका</summary>
+<details><summary>मूलम्</summary>
+
+एकतर-समस्तानां स्वनिष्ठैकार्थता-स्थितेः ।  
+द्विष्ठे तदन्य-शेषित्वे द्वैराज्यादि-भयोज्झितिः ॥ १३७ ॥
+</details>
+
+<details><summary>श्रीशैलेशः</summary>
+
+इति ।[^142_1]
+
+[^142_1]: CSB, p. 19.
 
 [[P307]]
 
-एकेतर समस्तानां भगवद्यतिरिक्तानां सर्वेषां श्रियश्च स्वनिष्टैकार्थ स्थितेः, एकशब्दोऽवधारणे। “अर्थ शब्दः प्रयोजनपरः। स्वमहिमस्थित भगवदेकशेषि-तयावस्थानादित्यर्थः। एवं सर्वशेषितया सर्वान्तयामि-च वस्त्वन्तर सद्भावे हि द्वैराज्य दोष प्रसक्तिः। न ह्येवं विधं वस्त्वन्तरमस्ति। श्रियाऽपि भगवच्छेषत्वान्ता-श्रयत्वात् विभूतिद्वय शोभित्वेन तथाविधदोषापादक-मित्याह – “द्वित्वे तदन्य शोभित्व” इति। दोषः परिहृत इति दर्शयति, द्वैराज्याद्यभयो स्थिति रिति।
+एकेतरसमस्तानां भगवद्व्यतिरिक्तानां सर्वेषां श्रियश् च स्वनिष्ठैकार्थता-स्थितेः, एक-शब्दो ऽवधारणपरः। 'अर्थ' शब्दः प्रयोजनपरः। स्वमहिम्नि स्थित-भगवदेकशेषितयावस्थानाद् इत्यर्थः। एवं सर्वशेषितया सर्वाश्रयतया च वस्त्वन्तर-सद्भावे हि द्वैराज्य-दोष-प्रसक्तिः। नोवैविधं वस्त्वन्तरम् अस्ति। श्रियो ऽपि भगवच्छेषत्वात् तदाश्रयत्वात् विभूतिद्वय-शेषित्वान्न तथाविधदोषापादकम् इत्य् आह - "द्विष्ठे तदन्यशेषित्वे" इति। दोषः परिहृत इति दर्शयति - "द्वैराज्यादिभयोज्झितिः" इति।
+</details>
+
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+The next text removes the possible objection of a dual sovereignty (dvairājya-doṣa) if Śrī is also said to be the Lord. “All other than the One” refers to all things apart from the Lord, Śrī included. The word “one” is exclusive; “end” means a purpose. Everything therefore exists as subordinate to the Lord alone, who is established in his own glory. Only if there existed some other entity possessing complete independent overlordship and independence as a support of all things could the fault of rival sovereignty arise. No such other entity exists. Since even Śrī is subordinate to the Lord and has him as her support, her overlordship of the two realms does not produce that fault. This is what is meant by the statement about the twofold lordship over what is other, and the concluding words “freedom from the fear of dual sovereignty” indicate the removal of the objection.
 </details>
 
 </details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
-<details><summary>मणिदीपिका - अवतारिका</summary>
+<details><summary>श्रीशैलेशः - अवतारिका</summary>
 
-प्रमादित्या-न्यायेन द्वितीयशयोः शृतावतिशयत्वेऽपि न स्वतः सिद्ध्यतिशयत्व मङ्ग, इति प्रतिपाद्यश्च वचनं दर्शयति –
+प्रभादित्य-न्यायेन विशेषणविशेष्यतापन्नयोः श्रीतदीशयोः परस्पर-कृतातिशयत्वे ऽपि न स्वतःसिद्धातिशयत्व-भङ्ग इति प्रतिपादयद् वचनं दर्शयति -
 </details>
 
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - १३७ प्रभादित्यप्रकारेण</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १३८ प्रभादित्यसमानत्वम्</summary>
 
-प्रभादित्य-प्रकारेण मिथो ऽतिशय-दायिनोः ।  
-तद् अन्यवस्त्व-संभाव्यं स्वतो ऽतिशय-दर्शनम् ॥१३७॥
+प्रभादित्य-समानत्वं निजोत्कर्ष-प्रदायिनोः ।  
+तदन्य-वस्त्व् असम्भाव्यं स्वतःसिद्धातिशय-धीः ॥ १३८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>GPT 6 Sol.</summary>
 
-प्रमादित्य प्रकारेण निशेऽतिशयदायिनोः॥  
-तदन्यवस्त्वसंभाव्यं स्वतोऽतिशय दर्शनम्॥१३७॥
+The relation of radiance to the sun illustrates how the two mutually manifest excellence; one apprehends an extraordinary, intrinsic eminence not to be found in another thing. [The precise reading of the first compound varies in the transcript.]
 </details>
 
-<details><summary>मणिदीपिका</summary>
+<details><summary>मूलम्</summary>
+
+प्रभादित्य-समानत्वं निजोत्कर्ष-प्रदायिनोः ।  
+तदन्य-वस्त्व् असम्भाव्यं स्वतःसिद्धातिशय-धीः ॥ १३८ ॥
+</details>
+
+<details><summary>श्रीशैलेशः</summary>
+
+इति ।
+
+अन्यवस्त्वनुत्पाद्यातिशयवत्त्वलक्षणं स्वतःसिद्धातिशय-धीः। न हि प्रभायाः आदित्यरूपाश्रय-कृतातिशयस्य आदित्यस्य वा अन्यकृतत्व-शङ्का भवति। प्रभा-सन्तापादकेन आश्रयस्य तदन्तर्भावेन तदनन्यत्वसम्भवात्। प्रभायाः आश्रयापृथग्भावेन तदन्तर्भावाच् च इति भावः। अनेन वचनेन श्रियः पूर्वोक्त-विशेषणत्वम् एव दृढीकृतं भवति।
+</details>
+
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+Another saying of the teacher is cited to explain that Śrī and her Husband stand in the relation of qualifier and qualified, as sunlight and the sun do. Though they manifest and enhance each other's greatness, this does not destroy the intrinsic excellence that each possesses. “The apprehension of intrinsic excellence” is the recognition of an eminence that is not manufactured by some external thing. No one suspects that the sun's greatness through its radiance, or radiance's greatness through its substratum, is a greatness produced by something alien. Radiance belongs within the substratum and cannot be separated from it; it is thus not other than it in the intended sense. Being inseparable from its substratum, it is included in that substratum. This is the implication. The saying therefore reinforces the subordinate qualifying status of Śrī explained before.
+</details>
+
+</details>
+
+<details><summary>सर्वा अवतारिकाः</summary>
+
+<details><summary>श्रीशैलेशः - अवतारिका</summary>
+
+पुरुषकारतया श्रीप्रपत्तावपि, भगवत्प्रपत्तौ प्रतिपादकवचनम् उदाहरति -
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - १३९ अनन्यदेवतानन्योपायतानन्यसाध्यता</summary>
+
+अनन्य-देवतानन्योपायतानन्यसाध्यता ।  
+शुद्ध-तत्-परिवारेषु सपर्या भर्तृ-भृत्य-वत् ॥ १३९ ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Exclusive devotion to one deity, reliance on no other means, and pursuit of no other goal are compatible with service to the pure attendants of that Lord, as to servants belonging to their Master.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अनन्य-देवतानन्योपायतानन्यसाध्यता ।  
+शुद्ध-तत्-परिवारेषु सपर्या भर्तृ-भृत्य-वत् ॥ १३९ ॥
+</details>
+
+<details><summary>श्रीशैलेशः</summary>
 
 इति।
 
-अन्यवस्त्वनत्याधायाशयवत्वलक्षणं स्वतोऽतिशय दर्शनं न विहन्यते। न हि प्रभाया आदित्य रूपान्तर-कृतातिशयवत्वेऽपि वाच्यकुतत्त्व शब्दः का भवति। प्रभा सन्तापादेकेन आश्रयस्य तदन्तर्भावेन तदन्वत्यत्व-संभवात्। प्रमात्रा आश्रयापृथक् भावेन तदन्तर्भावेन तदन्तर्भिलाषिते
+अत्र मुमुक्षोर् इति शेषः। 'अनन्यदेवता' इत्यत्र अनन्यदेवताकत्वम् इत्यर्थः। अन्यथानन्वयात् 'अनन्योपायत्वादि' पदानुसाराच् च। पुरुषकारप्रपत्तेः प्रमाणसिद्धतया भगवदभिमतत्वेन न परमैकान्त्यभङ्ग इति गद्य-भाष्ये दर्शितम्। विशेषणत्वेन श्रीप्रपत्ताव् अपि भगवतः प्रधानतया प्रपत्तव्यत्वेन श्रीपत्येकप्रपन्नत्वाविरोध इत्यभिहितम्। अनन्त-गरुड-विष्वक्सेनाद्याराधने ऽपि न पारमैकान्त्य-विरोधः इत्य् आह - "शुद्ध-तत्-परिवारेषु सपर्या भर्तृ-भृत्य-वत्" इति।
+</details>
 
-[[P308]]
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
 
-भावः। अनेन वचनेन प्रियः पूर्वोक्त विशेषणत्वमेव हढीकृतं भवति।
+The author cites a saying establishing that surrender to Śrī in her role as puruṣakāra and recourse to the Lord do not contradict single-minded devotion. The word “seeker of liberation” is to be understood. “No other deity” means exclusive devotion to a single deity, as the parallel expressions “no other means” and “no other goal” show; otherwise the syntax would not cohere. The Gadyabhāṣya explains that surrender to Śrī for intercession is authorized by proof and approved by the Lord, and therefore does not break complete exclusiveness (paramaikāntya). Even when one resorts to Śrī as a qualification, the Lord is the principal object of surrender, so exclusive recourse to Śrīpati is not violated. Nor does reverence toward Ananta, Garuḍa, Viṣvaksena and the like violate complete singlemindedness. This is the sense of “service to the pure attendants belonging to him, as to the servants of a Master.”
 </details>
 
 </details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
-<details><summary>मणिदीपिका - अवतारिका</summary>
+<details><summary>श्रीशैलेशः - अवतारिका</summary>
 
-पुरुषकारतया श्रीप्रपत्तावपि, भगवत्प्रपत्तौ प्रति-पादकं वचनमुदाहरति –
+उदाहृतार्थसूक्तीनाम् आकारं दर्शयति -
 </details>
 
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - १३८ अनन्यदेवतानन्योपायतानन्यसाध्यता</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १४० रहस्यत्रयसारश्</summary>
 
-अनन्य-देवतानन्योपायतानन्य-साध्यता ।  
-शुद्ध तत्-परिवारेषु सपर्या भर्तृ-भृत्य्-अवत् ॥१३८॥
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-अनन्यदेवतानान्यो-पायानान्यसाध्यता।  
-मुहृद्भाव परिवारेषु सयर्था भर्तृवत्त्वतः॥१३८॥
-</details>
-
-<details><summary>मणिदीपिका</summary>
-
-इति।
-
-अत्र मुमुक्षोरिति शेषः। अनन्यदेवतेत्यत्र अनन्य देवताकत्वमित्यर्थः। अनन्यथानन्वयात् अनन्योपायत्वादि पदानुशारात्। पुरुषकार प्रपत्त्याः प्रमाण सिद्गया भगवद्भिमतत्वेन च परमैकान्त्य भङ्गः इति गद्यभाष्ये दर्शितम्। विशेषणत्वेन श्रीप्रपत्तावपि भगवतः प्रधानतया प्रपत्तव्यत्वेन श्रीप्रत्येक प्रपन्नत्वविरोध इत्यभिहितम्।
-</details>
-
-</details>
-
-<details><summary>सर्वा अवतारिकाः</summary>
-
-<details><summary>मणिदीपिका - अवतारिका</summary>
-
-अनन्तगरुड विष्वक्सेनायाधनेऽपि न पारमैकान्त्य विरोधः इत्याह – “मुहृद्भावपरिवारेषु सपर्या भर्तृवत्त्वतः इति। उदाहारार्थस्तुतीनाम्नाकारं दर्शयति —
-</details>
-
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः - १३९ रहस्यत्रयसारश्</summary>
-
-रहस्य-त्रय-सारश् च चतुः-श्लोक्य-धिकारकः ।  
-श्रीमद्-गद्याधिकारश् च निक्षेपस्य च रक्षणम् ॥१३९॥
+रहस्यत्रयसारश् च चतुःश्लोक्यधिकारकः ।  
+श्रीमद्-गद्याधिकारश् च निक्षेपस्य च रक्षणम् ॥ १४० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>GPT 6 Sol.</summary>
 
-रहस्यसारश्र्चतुःश्लोक्याधिकारकः।  
-श्रीमद्गद्याधिकारश्च रक्षण्याम्॥१३९॥
+[This teaching is supported by] the Rahasyatrayasāra, its chapter on the Catuḥślokī, the chapter on the revered Gadya, and the Nikṣeparakṣā.
 </details>
 
-<details><summary>मणिदीपिका</summary>
+<details><summary>मूलम्</summary>
 
-[[P309]]
+रहस्यत्रयसारश् च चतुःश्लोक्यधिकारकः ।  
+श्रीमद्-गद्याधिकारश् च निक्षेपस्य च रक्षणम् ॥ १४० ॥
+</details>
+
+<details><summary>श्रीशैलेशः</summary>
+
+तत्र श्रीस्तव-वाक्यं प्रमाणतया दर्शयति श्रीस्तवे (Śl. 1) -
 
 [[P310]]
 
-तत्र श्रीस्तव वाक्यं प्रमाणतया दर्शयति-
+स्वस्ति श्रीर् दिशताद् अशेष-जगतां सर्गोपसर्ग-स्थितीः ।
+स्वर्गं दुर्गतिम् आपवर्गिकपदं सर्वञ्च कुर्वन् हरिः ।
+यस्या वीक्ष्य मुखं तद्-इङ्गित-पराधीनो विधत्ते ऽखिलं
+क्रीडेयं खलु नान्यथा ऽस्य रसदा स्याद् ऐकरस्यात् तया ॥[^144_1]
 
-श्रीस्तवे (śl. 1)
+"स्वतन्त्रः स्वेच्छया" इति प्रथमत उक्त एवार्थे श्रीरङ्गराज-स्तवं प्रमाणयते -
 
-‘स्वस्ति श्रीर्दिशताद्देवजगतां सर्गस्थित्यन्तहेः। स्वर्गे दुर्गातिमापवर्गेपदे सर्वञ्च कुर्वन् हरिः। यस्या वीक्ष्यमुखं तदितराधीनो विहरतेऽखिवत् कीडेयं खलु नान्यथाऽस्य रसदाम् स्वादेकरस्यात्तया॥’ इति। “स्वतन्त्र स्वेच्छयोक्ते प्रथमत उक्त एवायं श्रीरघुराज-स्त्वं प्रमाणायते।
+प्रलय-समय-सुप्तं स्वं शरीरैकदेशं वरद
+चिदचिदाख्यं स्वेच्छया विस्तृणानः ।
+खचितम् इव कलापं चित्रम् आतत्य धुन्वन्
+अनुशिखिनि शिखीव क्रीडसि श्रीसमक्षम् ॥ (II.44)
 
-“प्रलयसमयसुप्तं स्वं शरीरैकदेशं वरद, निददिदारयि स्वेच्छया विस्तृतवानः। क्वचितमिहकलार्थं चित्रमातस्य धून्वन् अनुशिष्टखिनि शिरसीव क्रीडसि श्रीममद्राम्॥(II. 44) श्रीगुणरत्नकोशे च –
+श्रीगुणरत्नकोशे च -
 
-श्रियै समस्तवृद्धि विद्धान् व्यसनं हरेः। अङ्गीकारिशिरालोकेः सार्थयन्त्वै कृतोऽञ्जलिः॥इति। (ś.l. 1) चतुःश्लोक्यादिकारे “पञ्चमपद्म सिद्धान्त’ इति, तदनुसारेण श्रीस्वरूपनिर्णीयः स्वग्रन्थे स्वेन कृत इति प्रदर्शितुं चतुःश्लोकी-भाष्यस्थः पक्षः सङ्ग्रहेण प्रकार्यन्ते।
+श्रियै समस्त-चिदचिद्-विधान-व्यसनं हरेः ।
+अङ्गीकारिभिर् आलोकैः सार्थयन्त्यै कृतो ऽञ्जलिः ॥ (Śl. 34) इति ।
+
+चतुःश्लोक्यधिकारे (Śl. 1) -
+
+[^143_3]: Sriguṇaratnakośa 34.
+
+[^143_2]: Srirangarajastava II. 44.
+
+[^143_1]: Śrīstava, Śl. 1.
+</details>
+
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+Here the author indicates the forms of the teachers' statements that have been cited: the Rahasyatrayasāra, its discussion of the Catuḥślokī, the discussion of the Gadya, and the Nikṣeparakṣā. To give the relevant authorities in detail he quotes the first verse of the Śrīstava: स्वस्ति श्रीर् दिशताद् अशेष-जगतां सर्गोपसर्ग-स्थितीः । स्वगर्यं दुगर्तु तम् आपव गंकपदं सवर्तुञ्च कु वर्तुन् ह रः । यस्या वीक्ष्य मुखं तद्-इङ्गित-पराधीनो विधत्ते ऽखिलं । क्रीडेयं खलु नान्यथा ऽस्य रसदा स्याद् ऐकरस्यात् तया ॥ “May Śrī bestow auspiciousness! Hari produces for all the worlds creation, destructive affliction and continuance, heaven, bad destinies, the abode of release—everything. Looking upon her face, he does all this according to the indication she gives; otherwise this play would not be delightful to him, since his pleasure is harmonized with hers.” As evidence for the meaning explained at the beginning in the verse “Independent, by his own will,” the author adduces the Śrīraṅgarājastava: - प्रलय-समय-सुप्तं स्वं शरीरैकदेशं वरद । चिदचिदाख्यं स्वेच्छया विस्तृणानः ।
+
+खचितम् इव कलापं चित्रम् आतत्य धुन्वन् । अनुशिखिनि शिखीव क्रीडसि श्रीसमक्षम् ॥ “O Bestower of boons, by your own will you unfold that portion of your body called the conscious and the insentient, which lies dormant at the time of dissolution; spreading and shaking it out, like a peacock spreading its colorful train before its mate, you play in the presence of Śrī.” He also quotes the Śrīguṇaratnakośa: - श्रियै समस्त-चिदचिद्-विधान-व्यसनं हरेः । अङ्गीकारिभिर् आलोकैः सार्थयन्त्यै कृतो ऽञ्जलिः ॥ “An añjali is offered to Śrī, who, through her approving glances, makes fruitful Hari's delight in arranging the entire world of conscious and unconscious realities.” The commentator then turns to the Catuḥślokī chapter and its first verse, announcing the treatment of the five views in the following verses.
 </details>
 
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - १४१-१५५ चतुःश्लोक्यधिकारान्</summary>
+<details><summary>सर्वा अवतारिकाः</summary>
 
-चतुः-श्लोक्यधिकारान् ते पञ्च पक्षाः प्रकीर्तिताः ।  
-तेषामन्योन्य-संवादविवादांशौ च दर्शितौ ॥१४१॥  
+<details><summary>श्रीशैलेशः - अवतारिका</summary>
 
-श्रीर् जीव-कोटिरण्वी च (प्राहु)र्नारार्थ-गद्यतः ।  
-अस्याः सर्व-गतत्वोक्तिः नाना-विग्रह-योगतः ॥१४२॥  
+पञ्चम-पक्ष-सिद्धान्त इति, तदनुसारेण श्री-स्वरूपनिर्णयः स्वग्रन्थे स्वेन कृत इति दर्शयितुं चतुःश्लोकी-भाष्यस्थाः पक्षाः सङ्ग्रहेण प्रकाश्यन्ते -
+</details>
 
-यद् वा विभवी पार-तन्त्य् अजीव-लक्षण-लक्षिता ।  
-अन्ये तु पति-पुत्रान्य-पत्नीवद् विष्णु-पत्न्य् अपि ॥१४३॥  
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - १४१-१५५ चतुःश्लोक्यधिकारान्ते</summary>
+
+चतुःश्लोक्यधिकारान्ते पञ्च पक्षाः प्रकीर्तिताः ।  
+तेषाम् अन्योन्य-संवाद-विवादांशौ च दर्शितौ ॥ १४१ ॥  
+
+श्री-जीवकोटिर् अण्वी च प्राणारर्थ-गद्यतः ।  
+अस्याः सर्वगतत्वोक्तिः नाना-विग्रह-योगतः ॥ १४२ ॥  
+
+यद्वा विभ्वी पारतन्त्र्य-जीवलक्षण-लक्षिता ।  
+अन्ये तु पति-पुत्रान्य-पत्नी-वद् विष्णुपत्न्यपि ॥ १४३ ॥  
 
 अचिद्-अन्या चेतनत्वात् जीवान्या च विभुत्वतः ।  
-पारार्थ्याद् ईश्वरान्येति मध्य-कोटिमिमां जगुः ॥१४४॥  
+पारार्थ्याद् ईश्वरान्या इति मध्य-कोटिम् इमां जगुः ॥ १४४ ॥  
 
-द्विधात्म-संविभागे तु त्रैविध्यं च विवक्षितम् ।  
-यद्वेयमीश-पत्नीत्वादीशानावचनाद् अपि ॥१४५॥  
+द्विधात्म-संविभागे तु त्रैविध्यञ्च विवक्षितम् ।  
+यद्वैयम् ईशपत्नीत्वाद् ईशाना-वचनाद् अपि ॥ १४५ ॥  
 
-विभूति-द्वयशेषित्वमात्रेणेश्वर-कोटिता ।  
-गद्ये ऽस्याः नार-वर्गेषु पाठः पारार्थ्य-मात्रतः ॥१४६॥  
+विभूतिद्वय-शेषित्व-मात्रेणेश्वरकोटिता ।  
+गद्ये ऽस्याः नार-वर्गेषु पाठः पारार्थ्य-मात्रतः ॥ १४६ ॥  
 
-अस्याश् चेश्वर-पारार्थ्यमीशेच्छा-मात्रतो ऽथवा ।  
-सिद्धं तद् उभयेच्छातः सर्वैश्वर्य-श्रुतेर् द्वयोः ॥१४७॥  
+अस्याश् चेश्वरपारार्थ्यम् ईशेच्छामात्रतो ऽथवा ।  
+सिद्धं तदुभयेच्छातः सर्वैश्वर्य श्रुतेर्द्वयोः ॥ १४७ ॥  
 
 प्रमाणवान् एक एव पक्षेषूक्तेषु पञ्चमः ।  
-पूर्व-पूर्वोपमर्देन पक्षाणाम् उपवर्णनात् ॥१४८॥  
+पूर्व-पूर्वोपमर्देन पक्षाणाम् उपवर्णनात् ॥ १४८ ॥  
 
-संशयोक्तिस्तु निश्चेतुम् अक्षमाणाम् अधीमताम् ।  
-यत्र पूर्वोपमर्देन नानापक्षाः प्रकीर्तिताः ॥१४९॥  
+संशयोक्तिस् तु निश्चेतुम् अक्षमाणां न धीमताम् ।  
+यत्र पूर्वोपमर्देन नानापक्षाः प्रकीर्तिताः ॥ १४९ ॥  
 
 तत्र सर्वत्र चरमः सङ्ग्राह्य इति निर्णयः ।  
-वाक्यान्वयाधिकरण-पक्षेष्व् अप्य् अत एव हि ॥१५०॥  
+वाक्यान्वयाधिकरण-पक्षेष्व् अप्य् अत एव हि ॥ १५० ॥  
 
-सिद्धान्तश्-चरमः पक्ष इति भाष्यादि-वेदिनः ।  
-पतिर् एव जगद्-धेतुः सर्व-पक्षेष्व् अथापि सः ॥१५१॥  
+सिद्धान्तश् चरमः पक्ष इति भाष्यादि-वेदिनः ।  
+पतिर् एव जगद्धेतुः सर्व-पक्षेष्व् अथापि सः ॥ १५१ ॥  
 
 पत्न्याः प्रीत्यै करोतीति सापि कारणम् इष्यते ।  
-श्रीरण्वी प्रथमे पक्षे विभ्वी च त्रिषु सम्मता ॥१५२॥  
+श्रीर् अण्वी प्रथम-पक्षे, विभ्वी च त्रिषु सम्मता ॥ १५२ ॥  
 
-द्वितीयादित्रिके ऽन्योन्य-जीवाद्याख्याकृते यथा ।  
-गुण-भावे पतीच्छावत् पत्नीच्छापि प्रयोजिका ॥१५३॥  
+द्वितीयादि-त्रिके ऽन्योन्यं जीवाद्याख्या-कृतेः यथा ।  
+गुणभावे पतीच्छावत् पत्नीच्छापि प्रयोजिका ॥ १५३ ॥  
 
 उत नेति विवादस् तु त्रिक-पञ्चमयोर् मिथः ।  
-इहैवं क्वचिद् अंशे तु संशये ऽपि विपश्चिताम् ॥१५४॥  
+इहैवं क्वचिद् अंशे तु संशये ऽपि विपश्चिताम् ॥ १५४ ॥  
 
-उपयुक्तांश-वैशद्याद् उपाय-फल-संभवः ।  
-चतुः श्लोक्यधिकारान् ते (?) पञ्च-पक्षोपन्यासात् ॥१५५॥
+उपयुक्तांश-वैशद्याद् उपाय-फल-सम्भवः ।  
+चतुःश्लोक्यधिकारान्ते अपञ्च-पक्षोपन्यासात् ॥ १५५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>GPT 6 Sol.</summary>
 
-चतुःश्लोक्यादिकारान्त्ये पञ्चपद्मः प्रकीर्तिताः। तेषामन्योन्य संवाद-विवादांशो च दर्शितौ॥१४१॥  
+**(141)** At the end of the chapter on the Catuḥślokī, five positions are presented; their points of agreement and disagreement with one another are also shown. See the continuous Maṇidīpikā exposition following verse 150.
 
-श्रीजीवकोटिरिभ्यो च (प्राहु)र्निरितिशयितः।  
-अस्यायाः सर्वगत्वोक्तिः नानाविग्रहयोगतः॥१४२॥  
+**(142)** [According to one position] Śrī belongs to the category of finite selves and is atomic, as inferred from the Nārārtha-gadya; statements of her all-pervasiveness are understood through her association with many forms. See the continuous Maṇidīpikā exposition following verse 150.
 
-यदा विश्वि पारतन्त्र्य-जीवलक्षणलक्षिता।  
-अन्ये तु पति पुत्रान्य-पत्नीवद्विष्णुपत्यपि॥१४३॥  
+**(143)** Or else she is all-pervasive yet marked by the defining property of a dependent self. Others, however, [hold that] Viṣṇu's wife, like a husband's son or another wife, is [different in category] … [The sentence is completed in verse 144.] See the continuous Maṇidīpikā exposition following verse 150.
 
-आपेदन्याच्चेतनत्वात् जीवा न्या च विभुत्वतः।  
-पारार्थ्यादि स्वशब्देन्यो ति मध्यं कोटिमिमां जगुः॥१४४॥  
+**(144)** They say that she is other than non-sentient matter because she is conscious, other than individual selves because she is pervasive, and other than the Lord because she exists for another's sake. Thus they posit this intermediate category. See the continuous Maṇidīpikā exposition following verse 150.
 
-द्विधात्म संविभागे तु त्रैविध्ये च विवक्षितम्।  
-यद्वयमीशपत्नीत्वा-दीशानान्यचनादपि॥१४५॥  
+**(145)** But even when selves are divided into two classes, a threefold distinction may be intended; or perhaps she [belongs to the Lord's category], since she is the wife of the Lord and is expressly called “the Ruler.” See the continuous Maṇidīpikā exposition following verse 150.
 
-विभूतिद्वयशोभित्व-मात्रेणेश्वरकोटिता।  
-गद्येऽस्याः नारयर्गार्ग्यु पाठः पारार्थ्यमात्राः॥१४६॥  
+**(146)** She is assigned to the category of the Lord insofar as she possesses lordship over both realms of manifestation; her inclusion among the nāras in the Gadya is only on account of her existing for another's sake. See the continuous Maṇidīpikā exposition following verse 150.
 
-अस्याश्चेश्वरपारार्थ्ये-मीशोच्छामात्रतोऽथवा।  
-सिद्धं तदभयेच्छात् सर्वैश्वर्यश्रुतेर्द्वयोः॥१४७॥  
+**(147)** Her existing for the Lord's sake is either due solely to his will or is established by the will of both; scripture teaches full sovereignty for both members of the divine couple. See the continuous Maṇidīpikā exposition following verse 150.
 
-प्रमाणाननेक एव पक्षोक्तेषु पञ्चमः।  
-पूर्वपूर्वापमर्देन पक्षाणामुपवर्णनात्॥१४८॥  
+**(148)** Of the positions set forth, the fifth alone is supported by proof, because each successive position is presented by setting aside the preceding one. See the continuous Maṇidīpikā exposition following verse 150.
 
-संशयोक्तिरस्तु निश्रेतु मक्षमाणेन धीमताम्।  
-यत्र पूर्वापमर्दने नानापद्माः प्रकीर्तिताः॥१४९॥  
+**(149)** Where diverse positions are declared with each preceding one set aside, any assertion that the result remains uncertain belongs to people unable to determine the truth, not to discerning thinkers. See the continuous Maṇidīpikā exposition following verse 150.
 
-तत्र सर्वत्र चरमः सङ्ग्राहाय इति निर्णयः।  
-वाक्यान्वयाधिकरण-पक्षोब्ध्यवत एव हि॥१५०॥  
+**(150)** The settled rule is that in every such series the final position is to be accepted; so too, for this very reason, in the positions stated in the Vākyānvaya adhikaraṇa.
 
-सिद्धान्तश्चरमः पक्ष इति भाष्यादि वेदिनः।  
-पतिरेव जगद्धेतुः सर्वपक्षेष्वापि सः॥१५१॥  
+**(151)** Those versed in the Bhāṣya and related works hold that the last position is the established conclusion. Yet in every position the Husband alone is the cause of the universe.
 
-पत्न्याः प्रीत्यैकरोतीति सापि कारणमिष्यते।  
-श्रीरपि प्रथमे पक्षे विश्वि च त्रिषु सम्मता॥१५२॥  
+**(152)** Since He acts for His Wife’s pleasure, She too is acknowledged as a cause [in that qualified sense]. In the first position Śrī is atomic; in the next three She is accepted as allpervading.
 
-द्वितीयादि त्रिकेऽन्योन्यं जीवाधारण्या कृते यथा।  
-गुणाभावे पतिच्छ्यावत् पत्नीच्छापि प्रयोजिका॥१५३॥  
+**(153)** Among the three positions beginning with the second, disagreements concern calling Her a jīva and the other designations. In Her status as a subordinate qualifier, the Wife’s will, like the Husband’s will, is also operative.
 
-उत नेति विवादस्तु त्रिकपक्षयोर्निधः।  
-इहैवं क्वचिदेशे तु संशयेऽपि विवक्षिताम्॥१५४॥  
+**(154)** Whether this is so or not is the subject of disagreement between those positions and the fifth. Thus, even if discerning scholars have doubt about some particular point here —
 
-उपयुक्ततराश्चैवोपायफलसंभवः।  
-चतुःश्लोक्याधिकारान्ते [sc. 5] पञ्च पक्षोपन्यासात्॥१५५॥
+**(155)** —the means and its fruit are possible through clarity concerning the part that matters. [This question arises] from the exposition of five positions at the conclusion of the section on the Catuḥślokī.
 </details>
 
-<details><summary>मणिदीपिका</summary>
+<details><summary>मूलम्</summary>
 
-इति
+चतुःश्लोक्यधिकारान्ते पञ्च पक्षाः प्रकीर्तिताः ।  
+तेषाम् अन्योन्य-संवाद-विवादांशौ च दर्शितौ ॥ १४१ ॥  
+
+श्री-जीवकोटिर् अण्वी च प्राणारर्थ-गद्यतः ।  
+अस्याः सर्वगतत्वोक्तिः नाना-विग्रह-योगतः ॥ १४२ ॥  
+
+यद्वा विभ्वी पारतन्त्र्य-जीवलक्षण-लक्षिता ।  
+अन्ये तु पति-पुत्रान्य-पत्नी-वद् विष्णुपत्न्यपि ॥ १४३ ॥  
+
+अचिद्-अन्या चेतनत्वात् जीवान्या च विभुत्वतः ।  
+पारार्थ्याद् ईश्वरान्या इति मध्य-कोटिम् इमां जगुः ॥ १४४ ॥  
+
+द्विधात्म-संविभागे तु त्रैविध्यञ्च विवक्षितम् ।  
+यद्वैयम् ईशपत्नीत्वाद् ईशाना-वचनाद् अपि ॥ १४५ ॥  
+
+विभूतिद्वय-शेषित्व-मात्रेणेश्वरकोटिता ।  
+गद्ये ऽस्याः नार-वर्गेषु पाठः पारार्थ्य-मात्रतः ॥ १४६ ॥  
+
+अस्याश् चेश्वरपारार्थ्यम् ईशेच्छामात्रतो ऽथवा ।  
+सिद्धं तदुभयेच्छातः सर्वैश्वर्य श्रुतेर्द्वयोः ॥ १४७ ॥  
+
+प्रमाणवान् एक एव पक्षेषूक्तेषु पञ्चमः ।  
+पूर्व-पूर्वोपमर्देन पक्षाणाम् उपवर्णनात् ॥ १४८ ॥  
+
+संशयोक्तिस् तु निश्चेतुम् अक्षमाणां न धीमताम् ।  
+यत्र पूर्वोपमर्देन नानापक्षाः प्रकीर्तिताः ॥ १४९ ॥  
+
+तत्र सर्वत्र चरमः सङ्ग्राह्य इति निर्णयः ।  
+वाक्यान्वयाधिकरण-पक्षेष्व् अप्य् अत एव हि ॥ १५० ॥  
+
+सिद्धान्तश् चरमः पक्ष इति भाष्यादि-वेदिनः ।  
+पतिर् एव जगद्धेतुः सर्व-पक्षेष्व् अथापि सः ॥ १५१ ॥  
+
+पत्न्याः प्रीत्यै करोतीति सापि कारणम् इष्यते ।  
+श्रीर् अण्वी प्रथम-पक्षे, विभ्वी च त्रिषु सम्मता ॥ १५२ ॥  
+
+द्वितीयादि-त्रिके ऽन्योन्यं जीवाद्याख्या-कृतेः यथा ।  
+गुणभावे पतीच्छावत् पत्नीच्छापि प्रयोजिका ॥ १५३ ॥  
+
+उत नेति विवादस् तु त्रिक-पञ्चमयोर् मिथः ।  
+इहैवं क्वचिद् अंशे तु संशये ऽपि विपश्चिताम् ॥ १५४ ॥  
+
+उपयुक्तांश-वैशद्याद् उपाय-फल-सम्भवः ।  
+चतुःश्लोक्यधिकारान्ते अपञ्च-पक्षोपन्यासात् ॥ १५५ ॥
+</details>
+
+<details><summary>श्रीशैलेशः</summary>
+
+इति ।
 
 [[P311]]
 
-[[P312]]
+पूर्वं "ननु का चान्या त्वामृते देवी" [^145_1] इत्यादि-न्यायेन भगवद्विग्रह-निवासित्वम्, अनन्त-गरुडादि-वन्-नित्य-भगवद्-इच्छानियाम्यत्वाधिकार-विशेष-सिद्धतया श्रियः स्तुतये भवतु। भगवत्स्वरूपे तु गाढ-सम्बन्ध उच्यमानः सर्वसाधारणत्वात्, नैतस्याः स्तुत्यै स्यात् । तत्र यद्य् अनुरूपत्वोक्त्या स्तुति-सिद्धिर् मेने तदा किं तद् अनुरूपत्वम् ? अणुत्वेन वैषम्ये ऽपि स्वतन्त्र-शेषिणौ प्रति परतन्त्र-शेषित्वादद् इति भूतित्वेनातिशयावहत्वम् इति चेत्, तद् अपि सर्वचिदचित्समानम् । न च अनादि-सर्वज्ञत्वादि-साम्यम् इह आनुरूप्यम् ; तस्यापि नित्यसूरि-साधारणतया तान् प्रति शेषित्वेनोक्तायाः तस्याः तेन स्तुत्यनुपपत्तेः । अन्यथा द्रव्यत्व-चेतनत्वादिभिर् अपि स्तोतव्यत्व-प्रसङ्गाद् इत्याशङ्क्य प्रथमम् अणुजीवत्व-पक्षः प्रवर्तितः । अर्थ - "त्वयैतद् विष्णुना चाम्ब जगद् व्याप्य व्यवस्थितम्" [^145_2] इत्यादि-वचन-स्वारस्यावगत-विभुत्वाद् अनुरूपत्वं विवक्ष्यते । तद् अप्य् अयुक्तं जीवेश्वरकोटिविकल्पानुपपत्तेः -
 
-[[P313]]
+[^145_1]: CSB, p. 11.
 
-[[P314]]
-
-पूर्वं ननु ‘का चान्या त्वामृते देवी’त्यादि न्यायेन भगवद्विग्रह निवासत्वम्, अनन्तगरुडादिवन्निित्यसंभव-द्विच्छेदानियामितार्थविशेष सिद्धतया प्रियः स्वत्त्वे भगवत्स्वरूपे तु गाढसम्बन्ध उच्यमानः सर्वसाधारणत्वात् नैरश्राः स्तुत्ये स्यात्। तत्र यथुनरूपत्वोक्त्या स्तुति-सिद्धेरंशमे प्रता तदा किं तदनुरूपत्वम्? अनुक्तत्वेन तेषामपि स्वन्त्रत्वेऽखिलं प्रति परतन्त्रत्वे विवक्षितत्वेनासिद्धा-हृतमिति चेत्तदपि सर्वचिदचिद् समानम्। न च अनादि-सर्वदेवादि सामर्थ्ये इह आनुकरूप्यम्; तथापि नित्यसूरि-सर्वथात्वादे साम्यं इह आनुकरूप्यम्; तथापि नित्यसूरि-सर्वथात्वादे साधारण्यात् तानः प्रति शेषित्त्वेनोक्तायाः तस्याः तेन स्तुत्यनुपपत्तेः। अन्यथा द्रव्यत्व चेतनत्वादिभिरपि स्तोतव्यत्वप्रसङ्गात्।[^314_2] दिव्यजीवा प्रपञ्च-प्रवर्तितः। अथ त्वैतद्विष्णुजा च जगद्वापी
-
-[^314_2]: Ibid.
+[^145_2]: VP. I. 8.17.
 
 [[P315]]
 
-‘पराच्चरम्’ इत्यादि वचन स्वारस्यावगत विभुत्वानुरूपत्वं विवक्ष्यते। तदायुक्तं जीवकोटि विलक्षणमुपपत्तेः – “जीवत्वं द्वाणुमन्यस्यां क्वचिजीवे तन्निवृत्ताविति प्रसङ्गाः। यथा सर्वगतो विष्णु” रित्यादि चिन्त्यानि। सौम्या सौम्ये जगाद्रूपे स्वरूपत्वादेवं स्थिति मिल्त्युक्ता। सङ्ग्ररूपात्विक-सम्बन्धभिप्रेयं स्यात्। ईश्वरस्तु भगवतः अनन्यतः तस्य समाधिक दरिद्र श्रुतिविरोधात्, तदनन्ये दम्पत्योर्वाप्यनुपपत्तेः, आनुक्तस्य वचनस्यानर्थक्यं स्यात्। इमो चान्यतम साम्य-स्वरूपैक्य पक्षौ परमपि निरस्तौ। अत्र भेदाभेदकत्वात् पक्षे च प्रामाणिकेः प्रतिज्ञाभाविति। पूर्वं विधः प्रथमपक्ष-सङ्ग्रहः कृतः। तथाहि – “जीवकोटिस्तिर्यग्गर्भं नाला-विग्रह योगत्” इत्यन्तेन गद्ये नारवर्गे वालस्य पारार्थ्य-मात्र निबन्धनत्वोक्तेः परिहार दर्शनात् जीवत्वपक्षस्य नाशार्थं पाठ मात्र निबन्धनत्वं प्रतीयत इति “अण्वी
-नाशार्थं गच्छत्” इत्युक्तम्।
+जीवत्वं ह्य् अणुत्व-व्याप्तं, क्वचिद् जीवे तन्-निवृत्ताव् अतिप्रसङ्गः। यथा "सर्वगतो विष्णुः" [^146_1] इत्यादि-व्याप्ति-वचनं "सौम्यासौम्यैः जगद्रूपैस् त्वयैतद् देवि पूरितम्" [^146_2] इत्युक्त-सङ्ख्यात-विग्रह-सम्बन्धाभिप्रायं स्यात्। ईश्वरत्वे तु भगवतः अन्यतः तस्य समाधिक-दरिद्रत्व-श्रुति-विरोधः, तदन्यत्वे दम्पतित्वानुपपत्तिः, आनुरूप्य-वचनञ्चानर्थकं स्यात् । इमौ च अत्यन्त-साम्य-स्वरूपैक्य-पक्षौ पूर्वम् अपि निरस्तौ । अत्र भेदाभेद-काल्पनिक-पक्षौ च प्रामाणिकैः प्रतिक्षिप्तौ इति। एवंविधः प्रथमपक्ष-सङ्ग्रहः कृतः। तथा हि - "जीवकोटिर्" इत्य् आरभ्य "नाना-विग्रह-योगतः" इत्यन्तेन नारवर्ग-पाठस्य पारार्थ्य-मात्र-निबन्धनत्वोक्तेः परिहार-दर्शनाद् अणुजीवत्व-पक्षस्य नारार्थ-गद्य-पाठ-मात्र-निबन्धनत्वं प्रतीयते इति "अण्वी नारार्थ-गद्यतः" इत्युक्तम् ।
 
-अत्रोच्यते – इतरसाधारण्याशङ्काकारेः सत्त्वगुण-पति स्थिति तत्त्वम्। व्याख्यातसारायोक्ते प्रयोजन विशिष्टे च सति, अनेकसाधारणैरपि कैश्चित् स्तुत्युपपत्तेः। समर्थे हि नित्यमुक्तसौकारेः सर्वज्ञत्वादिभिः यत्-विद्युक्ते जीवेश्वरकोटि विलक्षणपपत्तिरिति तत्र कोचेदेवं
+[^146_1]: VP. I. 8.17.
+
+[^146_2]: Ibid., I. 9.121.
+
+अत्रोच्यते - इतर-साधारणैर् आकारैः स्तुत्यनुपपत्तिर् इति तद् असत्, व्यावर्त्यान्तर-सत्त्वे प्रयोजन-विशेषे च सति, अनेक-साधारणैर् अपि कैश्चित् स्तुत्युपपत्तेः । स्मर्यते हि नित्य-मुक्त-साधारणैर् आकारैः सर्वज्ञत्वादिभिः । यत् तु विभुत्वे जीवेश्वरकोटिविकल्पानुपपत्तिर् इति तत्र केचिद् एवं परिहरन्ति - जीवत्वे ऽप्य् अस्याः विभुत्वं न विरुध्यते। जीव-विषयाणुत्व-श्रुतिर् हि न सर्वजीवव्यापिनी, तत्तत्-प्रकरण-सन्निहितेषु बद्धेष्व् एव तत्प्रवृत्तेः । "वालाग्र"[^146_3] इत्यादौ तु "स चानन्त्याय कल्पते" [^146_3] इति, मुक्त-विषयो वाक्यशेषः । आत्मनां निर्विकारत्व-स्थापनात् धर्मभूत-ज्ञान-द्वारा व्याप्तिम् अभिदधते। एवं "सर्वम् एवाविशन्ति" इत्यादि-वाक्यान्तराण्य् अपि। एतद् "प्रदीपवदावेशः"[^146_4] इत्यादि-सूत्र-प्रदर्शितम्। नित्येषु सम्प्रतिपन्न-जीव-साम्य-
+
+[^146_3]: Sve. Up. 5.9.
+
+[^146_4]: Br. Sū. IV. 4.15.
 
 [[P316]]
 
-परिहरन्ति – जीवत्वेऽप्यस्या विभुत्वं च विरुध्यते। जीववि-यागुण श्रुतिनं सर्व जीव व्यापिनी तन्त्र प्रकरण सन्निहितषु बद्ध्येष्वेव तत्प्रवृत्तेः। ‘वालाग्रेत्यादौ तु “स चानन्त्याय कल्पत” इति मुक्तविषयो वाक्यशेषः। आत्मनो निर्विकारत्व-स्थापनाय धर्मज्ञानद्वाराव्याप्तिमभिमत्यते। पूर्वं “सर्वमेवा-विधानि” इत्यादि वाक्यन्तराण्यपि। एतत्तु पद्य पद्धतिवेष्ट्वा इत्यादि सूत्रे प्रदर्शिताम्। नित्येषु संप्रतिपन्नेषुजीवसाम्य-गतस्याणुत्वस्य बाधकं श्रुत्याभावत् साधकसद्भावाच्च लक्ष्मीवत्सर्वगतोऽपि नित्यत्वं प्राक्स्थाणत्वस्य अनन्त्यासिद्ध-व्यापित्ववचनं बाधकम्। न च “सर्वगतादि शब्दादीनां सार्वत्रिकत्वात् सर्वशेषित्वादि प्रतिपादकत्वं कल्प्यम्। यथा श्रुतस्वीकारे विशेषभावात्। नापि मुक्तवत् धर्म-भूत ज्ञान द्वारा व्याप्ति कल्पना युक्तम्। तदुद्बाधक श्रुत्याद्य-भावात्। विभुद्यासंभव इह्य् इति चेन्न – कालतत्त्व-मुक्त नित्येतत्सर्वमेव ज्ञानत्वे च विभुद्यास्वीकारेण जीवत्त्वलक्षणमपि परतन्त्र चेतनत्वादिमात्रम्। अणत्वचेतनत्वे तु प्राग्द्यतिरिक्त जीव विषयम्। अथवा जीव लक्षणमणे-शब्दः परिच्छिन्नमात्रपरः सन्मु
+गतस्य अणुत्वस्य बाधक-श्रुत्यभावात् साधक-सद्भावाच् च स्वीकारः। लक्ष्म्यां तु तथैव प्राप्तस्य अणुत्वस्य अनन्यथासिद्धं व्यापित्व-वचनं बाधकम्। न च "सर्वगतादि" शब्दानां सार्वत्रिकावतार-सर्वशेषित्वादि-प्रतिपादकत्वं कल्प्यम्। यथाश्रुत-स्वीकारे विरोधाभावात्। नापि मुक्तवद् धर्मभूतज्ञानद्वारा व्याप्तिकल्पनं युक्तम्। तद्वद् अबाधक-श्रुत्याद्यभावात्। विभुत्वासम्भव इह बाधक इति चेन् न, मुक्त-नित्येश्वराणां धर्मभूतज्ञाने च विभुत्व-स्वीकारात्।
 
-भगवत्पराधीनायां
+जीव-लक्षणम् अपि परतन्त्र-चेतनत्वादि-मात्रम्। अणुचेतनत्वं तु एतद्-व्यतिरिक्त-जीव-विषयम्। अथवा जीव-लक्षणे अणु-शब्दः परिच्छिन्न-मात्र-परः सन्न् अमुष्यां भगवत्पराधीनायां स्वातन्त्र्य-गुण-परिच्छेदेन वर्तताम्। एवञ्च जन्माद्यधिकरणे भाष्यम् - "अनन्तपदं देश-काल-वस्तु-परिच्छेद-रहित-स्वरूपम् आह । सगुणत्वात् स्वरूपस्य स्वरूपेण गुणैश् चानन्त्यम्; तेन पूर्वपदद्वय-व्यावृत्त-कोटिद्वय-विलक्षणाः सातिशय-स्वरूप-स्वगुणाः नित्या व्यावृत्ताः"[^147_1] इति। अत्र अन्येषाम् नित्यानां स्वरूपतो गुणतश् च सातिशयतया व्यावर्त्यत्वम्; लक्ष्म्यास् तु स्वरूपतो निरतिशयत्वे ऽपि पारतन्त्र्यादि-योगात् गुणतः सातिशयत्वात् व्यावर्त्यता युज्यते। तथा च जगत्कारणत्व-लक्षणे ऽपि व्यापारतः सातिशयत्वात् व्यावर्त्यत्वम्। अतो जीवत्वे ऽप्य् अस्याः स्वरूप-विभुत्वेन पतिस्वरूपानुरूप्यम् इति। एवं जीवत्व-पक्षस्य सङ्ग्रहः कृतः -
 
-[[P317]]
+[^147_1]: Śrī Bhāṣya under I.1.2.
 
-स्वातन्त्र्य गुणपरिच्छेदेन वर्तामाम्। एवं जन्माद्यधिकरणे भाष्यम् – अनन्तपदे देशकालपरिच्छेद रहित स्वरूपमाह। सद्गुणात्वात् स्वरूपस्य स्वरूपेण गुणैश्चानन्त्यं; तेन पूर्वपद्-द्वयव्यावृत्तकोटिद्वयं विलक्षणाः सातिशय स्वरूपगुणा नित्या व्यावृत्ता” इति। अत्र ह्यनयोर्नित्यानां स्वरूपतो गुणतश्च सातिशयत्वं व्यावर्तत्वम्; लक्ष्म्यास्तु स्वरूपतो निश्श्रेष्ठा-यत्वेऽपि पारतन्त्र्यादि योगात् गुणातः सातिशयत्वात्-व्यावृत्ततया युज्यते। जगत्कारणत्वलक्षणेऽपिते व्यापारात् पतिवत् स्वंरूपं व्यापकतयैव। अतो जीवनस्यास्या स्वरूपविभुत्वेन पतिस्वरूपानुगुणामिति। एतेनं विभु-जीवत्व पक्षस्य सङ्ग्रहः कृतः- “सदा वेश्श्वी पारतन्त्र्य जीवलक्षण लक्षिते।[^317_1] अपरे त्वस्या श्चेतनत्वादि चिदन्यत्वं, विभुत्वात् जीवत्वान्यत्वं पारतन्त्र्यात् ईश्वरत्वान्यत्वं; नहि सदसद्विलक्षणत्वादि व-वत्र विरोधः। जीवनश्वररूपेण द्विधाविभक्तात चेनेषु तु अस्या अनुक्तिरविक्रमात्रात्। तत्र लक्ष्म्या अपि सन्ता भगवदीना वस्तु वैभवे श्वेत्प्रेम्ना युज्यपरिम्-न्यायेन लक्ष्याम्यात्म वस्तु। अतोऽत्रापि पतिस्वरूपानुगुण्यं पत्नीस्वरूपस्य सुगममिति। एवं मध्यमकोटि पक्षे
+"विभ्वी नित्या च"[^147_2] इति।
 
-[^317_1]: Śrībhāṣya under I. 1. 1, p. 243 (uttemourise
+[^147_2]: Kārikā 39 above.
 
-सङ्गृहेपून्यस्यते- ‘अन्योऽनं, पति पुत्रान्य पत्नी वद्विष्णुपत्यपि। आपेदन्याच्चेतनत्वात् जीवा न्या च विभुत्वतः॥”
+अपरे तु अस्याः चेतनत्वाद् अचिदन्यत्वं, विभुत्वाद् जीवान्यत्वं, पारतन्त्र्यात् ईश्वरान्यत्वञ्च; न हि सदसद्विलक्षणत्वादिवद् वा अत्र विरोधः। जीवेश्वररूपेण द्विधात्मविभागवचनेषु तु अस्याः अनुक्तिः अविवक्षा-मात्रात्। तत्र लक्ष्म्याः अपि सत्ता भगवदधीना। भगवतस् तु वैभवं रत्न-प्रभा-पुष्प-परिमल-न्यायेन लक्ष्म्यायतम्। अतो ऽत्रापि पतिस्वरूपानुरूप्यं पत्नीस्वरूपस्य सुगमम् इति। एवं मध्यमकोटि-पक्षं सङ्गृह्योपन्यस्यति -
 
-[[P318]]
+"अन्ये तु पति-पुत्रान्य-पत्नी-वद् विष्णुपत्नी"[^147_3] इति।
 
-पारार्थ्यादिस्वशब्देनो ति मध्यंकोटिमिमां जगुः। द्विधात्मसंविभागे तु त्रैविध्ये च विवक्षितमिते॥
+[^147_3]: Catuḥślokī Bhāṣya, p. 18.
 
-अन्ये तु स्वरूपस्थितिरेवमस्तु, तथापि सेयं ईश्वरकोटिः विभूतिद्वय शोभितत्व मात्रेण तत् लक्षणसिद्ध्येः। तत्र सर्वशोभित्वादिकं भगवतः अस्यास्तु तदितर सर्वशोभित्वादिकमिति विभागः अनुरूपत्वं तु पूर्ववदेव जगत्कारणत्वादि ब्रह्मलक्षणान्तु पतिमात्रगोचरम्। अत एव तस्य सर्वैश्वर्यं समाधिक दरिद्रत्वमिति चोद्यमनतिविप्रकृष्टम्। जीवादि समारव्या निवेशस्तु मिथो विलादः।
+अस्याः चेतनत्वाद् अचिदन्यत्वं, जीवान्या च विभुत्वतः। पारार्थ्याद् ईश्वरान्या इति मध्यमकोटिम् इमां जगुः, द्विधात्मसंविभागे तु त्रैविध्यञ्च विवक्षितम् इति।
 
-“प्रागुक्तेन सहैतेषु पञ्चष्वत्र चतुर्ष्वपि। स्वतन्त्रा पति नित्येच्छा सिद्धं सर्वमिदं प्रियः॥ अपि चैवं न तस्यैको कथनेत्यादि दर्शनात्। आर्थः चतुर्भिरप्येतैः पत्त्यावैश्वर्य विश्रमः॥”
+अन्ये तु स्वरूप-स्थितिर् एवमस्तु, तथापि सेयम् ईश्वरकोटिः। विभूतिद्वय-शेषित्व-मात्रेण तल्लक्षणसिद्धेः। तत्र सर्वशेषित्वादिकं भगवतः; अस्यास् तु तदितर-सर्वशेषित्वादिकम् इति विभागः। अनुरूपत्वं तु पूर्ववद् एव। जगत्कारणत्वादि-ब्रह्मलक्षणन्तु पतिमात्रगोचरम्। अत एव तस्य सर्वैश्वर्यं समाधिक-दरिद्रत्वञ्चेति। तद् इदं पक्षत्रयम् अन्योऽन्यम् अनतिविप्रकृष्टम्। जीवादि-समाख्या-निवेशे तु मिथो विवादः -
 
-अत एव ‘नर सम्बन्धिनो नाश” इति नारशब्दार्थत्वेऽपि-पत्युरूपत्वात् प्रतिवद्विच्येव प्राधान्याप्रत्वादि कव्यतिरक्तेरपि प्रतिवदनायानुपदेशः स्वाधिक्ये तदन्वयार्थस्यैव प्रवृत्तेरपि-पत्युरनुसन्धानस्य पति पत्न्याः गुणाभावस्य उभयोरेव सिद्दत्वादुभयोरपि तथैवेत्वाविशेषात्
+"प्रागुक्तेन सहैतेषु पक्षेष्व् अत्र चतुर्ष्वपि।
+स्वतन्त्र-पति-नित्येच्छा-सिद्धं सर्वम् इदं श्रियः ॥
+अपि चैवं 'न तस्येशे कञ्चन' इति दर्शनात् ।
+आर्यः चतुर्भिरप्येतैः पत्याव् ऐश्वर्य-विश्रमः ॥" [^147_4]
 
-[[P319]]
+[^147_4]: Ibid., p. 19.
 
-उपपद्यत इति गामिकेति। एवंविध-चतुर्ष्वपि संगृहाति-
+अत एव "नरसम्बन्धिनो नाराः" इति नारशब्दार्थत्वे ऽप्य् अस्याः पतिवत् तदिच्छायत्तं प्रधानप्राप्यत्वादिकम् अविरुद्धम्। आकार-साम्ये ऽपि क्वचित् व्यापारो भिद्यते। सर्वकर्तुर् वल्लभा-प्रीत्युद्देशेन तत्तल्लीला-प्रवृत्तेः, तस्याः अपि तदन्वयोक्तिर् अविरुद्धा। सहारब्धे ऽपि हि कार्ये लौकिक-पत्नीपति-न्यायेन पतिप्राधान्यव्यपदेशः पतिकर्तृकत्व-मात्र-व्यपदेशश् च उपपन्नः। पत्युर् बुद्ध्यधीनस्यापि पत्न्याः गुणभावस्य उभयेच्छासिद्धत्वव्यपदेशः, तस्याः अपि तथैवेष्टत्वाविशेषाद् उपपद्यते इति गमनिका इति। एवंविध-चतुर्थ-पक्षं सङ्गृह्योपन्यस्यति -
 
-‘यद्वयमीशपत्नीत्वादि शाभावचनादपि। विभूति द्वयशोभित्वमात्रेणेश्वरकोटिता॥ गद्येऽस्या नारवगैरर्ग्य पाठः पारार्थ्यमात्रात्” इति।[^319_1] अयमत्र चतुःश्लोकी भाष्ये पञ्चमः पक्षः – अत्र सर्वेश्वरत्वादिवचनसाम्यादस्या गुणभावमुभयेच्छा प्रयुक्तं केचिदाहुः।
+"यद्वैयम् ईशपत्नीत्वाद् ईशानावचनाद् अपि ।
+विभूतिद्वय-शेषित्व-मात्रेणेश्वरकोटिता ।
+गद्ये ऽस्याः नावर्गेषु पाठः पारार्थ्य-मात्रतः" [^147_5] इति ।
 
-[^319_1]: PM., K. 145 ff.
+[^147_5]: Ibid.
 
-“अन्थोत्वेष्यानिवाद्यादि निवृत्तौ तत्परत्वतः। लोकदृष्ट्यम शेषान्त भागमानी भवत्त्विति॥ यद्यस्वे तेषु पक्षेषु कश्चिदेकः प्रमाणवान्। यलक्ष्मीरूप्य पक्षस्य सर्वशास्त्र सुप्रसिद्धम्॥ इहैवं क्वचिदेशे तु संशयेऽपि विवक्षिताम्। उपपन्नवतोश्चैतादृशायुपायफलसंभवः॥
+अयम् अत्र चतुःश्लोकी-भाष्ये पञ्चमः पक्षः - सर्वेश्वरत्वादिवचनसाम्याद् अस्याः गुणभावम् उभयेच्छाप्रयुक्तं केचिद् आहुः।
 
-अत्र स्वामित्त्व सौलभ्य फलदत्व फलवत्वात्। अनुस्वत्वेन सम्बन्धञ्च श्रीपतो दर्शितः श्रिय” इति। तस्मिन् पक्षे संगृह्णाति –
+अत्र -
 
-‘अस्याश्चेश्वरपारार्थ्येऽशोच्छामात्रतोऽथवा। सिद्धं तदभयेच्छात् सर्वैश्वर्य श्रुतेर्द्वयोः॥ प्रमाणाननेक एव पक्षोक्तेषु पञ्चमः। पूर्वपूर्वापमर्देन पक्षाणामुपवर्णनात्॥”
+"अन्योन्येच्छाविधातादि-निवृत्तौ तत्परत्वतः ।
+एककण्ठ्यम् अशेषाणाम् आगमानां भवत्वि"ति।[^147_6]
 
-[[P320]]
+[^147_6]: Ibid.
 
-संशयोक्तिस्तु निश्रेतु मक्षमाणेन धीमताम्। यत्र पूर्वापमर्दनेन नाना पक्षः प्रकीर्तिताः॥
+पञ्चस्व् एतेषु पक्षेषु कश्चिद् एकः प्रमाणवान् ।
+सलक्ष्मीकस्य साम्राज्यं सर्वथा सुप्रतिष्ठितम् ॥
 
-तत्र सर्वत्र चरमः सङ्ग्राहाय इति निर्णयः। वाक्यान्वयाधिकरणे पक्षोब्ध्यवत एव हि॥ सिद्धान्तश्चरमः पक्ष इति भाष्यादि वेदिनः। पतिरेव जगद्धेतुः सर्वपक्षेष्वापि सः। पत्न्या प्रीत्यैकरोतीति सापि कारणमिष्यते। श्रीरपि प्रथमे पक्षे विश्वि च त्रिषु सम्मता। द्वितीयादि त्रिकेऽन्योन्यं जीवाधारण्यातो यथा। गुणात् पतिच्छ्यावत् पत्नीच्छापि प्रयोजिका। उत नेति विवादस्तु त्रिकपक्षयोर्निधः” इति। चतुर्ध पक्षोक्त जगत्कारणवादिब्रह्म लक्षणन्तु पतिमात्र गोचरम्। अत एव तस्य सर्वैश्वर्यं समाधिकदरिद्रत्वञ्चेति यत् तद्विवं पक्षमुपजीव्यमभिमतम्। अस्याः गुणभावोभयेच्छाधीनो नतेति चिन्तायां तत् पक्षे पक्षं पति-मात्रेच्छा हेतु त्वं वर्णेनेन तल्लक्षणाभयेच्छा सिद्गत्व मात्र-वर्णनादस्यानुभावमुखेणैक्या प्रयुक्तं केचिदाहुस्ते सर्वेश्वरत्वादिवचन साम्यं हेतुत्वेनोपन्यस्तं; सर्वेश्वरत्वादिवचनन्तु भगवतः ‘सर्वं धर्मेश्वरः कृष्णः’ ‘तमीश्वराणां परमं महेश्वरम्” “एष सर्वेश्वर एष भूतपाल” इति प्रियोपि – सर्वैश्वर्य गुणोपेता नित्यं तद्धर्म धर्मिणी” ‘अस्येशाना जगतो विष्णुपत्नी” “ईश्वरी सर्वभूतानाम्” इत्यादिकं दृश्यते। तस्य वचनजातं श्रीपतिमात्रेच्छ्याधीनगुणभावत्वेन स्वास्थमर्हति। गुणभावमात्रानङ्गीकारे “हींश्र तं लक्ष्मीश्च पत्न्यो” “अस्येशाना जगतो विष्णुपत्नी”
+इहैवं क्वचिद् अंशे तु संशये ऽपि विपश्चिताम् ।
+उपयुक्तांश-वैशद्याद् उपाय-फल-सम्भवः ॥
 
-[[P321]]
+"अत्र स्वामित्व-सौलभ्य-फलदत्व-फलत्वतः ।
+आनुरूप्येण सम्बन्धः श्रीपतौ दर्शितः श्रियः ॥" इति।[^147_7]
 
-[[P322]]
+[^147_7]: Ibid.
 
-एवं सहान्वयेऽपीति वाक्यभयोजनाया वक्तव्यत्वेन, तत्र निखिल-जगत्कारणत्वस्यानभिमितत्वात् तथात्व, पतिमात्रगोचर-मित्यनेन विरोधप्रसङ्गात्। अनुग्रहभूतजगद्यापारान्वयस्त्वभिमित एव। तस्य लक्षणाननुप्रविष्ठत्वात्, चतुर्धपक्षेऽपि श्रियो गुणभावस्य उभयेच्छा सिद्धत्वन्नोक्तमेव। पति मुखद्वयी-नस्यापि पत्न्या गुणभावस्योभयेच्छा सिद्गत्वेनोपपद्येरस्या अपि तथैवेत्वाविरोधमुपपद्यत इति गामिकेति, सङ्गाख्येZपत्यन्त न्तर वाक्यत्वेन चतुर्धनिगमनस्थाने लक्ष्म्या गुणभावस्य पतिेच्छामात्र सिद्गत्ववर्णनात्, तदुभयत्वेन हि पत्त्रमुपक्षस्य प्रवृत्तिः। इष्यते हि गुणभावमुभयेच्छा-प्रयुक्तम्। केचिदाहुरीते लक्ष्म्या गुणभावस्य उभयेच्छा प्रयुक्तत्वे सर्वेश्वरत्वादि वचन साम्यं हेतुत्वेनोपन्यस्तं; सर्वेश्वरत्वादिवचनन्तु भगवतः ‘सर्वं धर्मेश्वरः कृष्णः’ ‘तमीश्वराणां परमं महेश्वरम्” “एष सर्वेश्वर एष भूतपाल” इति प्रियोपि – सर्वैश्वर्य गुणोपेता नित्यं तद्धर्म धर्मिणी” ‘अस्येशाना जगतो विष्णुपत्नी” “ईश्वरी सर्वभूतानाम्” इत्यादि कं दृश्यते। तस्य वचनजातं श्रीपतिमात्रेच्छ्याधीनगुणभावत्वेन स्वास्यमर्हति। गुणभावमात्रानङ्गीकारे “हींश्र तं लक्ष्मीश्च पत्न्यो” “अस्येशाना जगतो विष्णुपत्नी”
+तम् इमं पक्षं सङ्गृह्णाति -
+
+"अस्याश् चेश्वरपारार्थ्यम् ईशेच्छामात्रतो ऽथवा ।
+सिद्धं तदुभयेच्छातः सर्वैश्वर्य श्रुतेर्द्वयोः ॥
+
+प्रमाणवान् एक एव पक्षेष्वेतेषु पञ्चमः ।
+पूर्व-पूर्वोपमर्देन पक्षाणाम् उपवर्णनात् ॥
+
+संशयोक्तिस् तु निश्चेतुम् अक्षमाणां न धीमताम् ।
+यत्र पूर्वोपमर्देन नानापक्षाः प्रकीर्तिताः ॥
+
+तत्र सर्वत्र चरमः सङ्ग्राह्य इति निर्णयः ।
+वाक्यान्वयाधिकरण-पक्षेष्व् अप्य् अत एव हि ॥
+
+सिद्धान्तश् चरमः पक्षः इति भाष्यादि-वेदिनः ।
+पतिर् एव जगद्धेतुः सर्व-पक्षेष्व् अथापि सः ॥
+
+पत्न्याः प्रीत्यै करोतीति सापि कारणम् इष्यते ।
+श्रीर् अण्वी प्रथम-पक्षे, विभ्वी च त्रिषु सम्मता ॥
+
+द्वितीयादि-त्रिके ऽन्योन्यं जीवाद्याख्या-कृतेः यथा ।
+गुणभावे पतीच्छावत् पत्नीच्छापि प्रयोजिका ॥
+
+उत नेति विवादस् तु त्रिक-पञ्चमयोर् मिथः" [^147_8] इति ॥
+
+[^147_8]: PM, Kārikā 147ff.
+
+चतुर्थ-पक्षोक्त-जगत्कारणत्वादि-ब्रह्मलक्षणन्तु पतिमात्रगोचरम्। अतः एव तस्य सर्वैश्वर्यं समाधिक-दरिद्रत्वञ्चेति यत् तद् इदं पञ्चम-पक्षे ऽप्य् अभिमतम् । अस्याः गुणभावः उभयेच्छासिद्धो नेति विचारे प्राक्तनेषु पक्षेषु पतिमात्रेच्छासिद्धत्व-वर्णनेन तद्विलक्षणोभयेच्छासिद्धत्व-मात्र-वर्णनाद् अस्याः गुणभावम् उभयेच्छाप्रयुक्तं केचिद् आहुर् इति, तत्र ब्रह्म-लक्षणभूत-कारणत्वानुक्तेश् च विभूतिद्वयशेषित्व-प्रधानप्राप्यत्वादीनां धर्मयोगे समाने लक्षणभूत-जगद्व्यापार-योगः किम् इति न स्याद् इत्याशङ्क्याकार-साम्ये ऽपि क्वचित् व्यापारो भिद्यते इत्यनेन परिहृत्य शास्त्रेषु अस्याः निखिल-जगत्कारणत्वस्य अनभिमतत्वात्, तथात्वे, 'पतिमात्रगोचरम्' इत्यनेन विरोधप्रसङ्गात्। अनुग्रहभूत-जगद्व्यापारान्वयस् तु अभिमतः एव, तस्य लक्षणाननुप्रविष्टत्वात्। चतुर्थ-पक्षे ऽपि श्रियो गुणभावस्य उभयेच्छासिद्धत्वम् इष्टम् एव। पत्युर् बुद्ध्यधीनस्यापि पत्न्याः गुणभावस्य उभयेच्छासिद्धत्वव्यपदेशस् तस्याः अपि तथैवेष्टत्वाविशेषाद् उपपद्यते इति गमनिका इति, सहारब्धे ऽपीत्यनन्तर-वाक्यत्वेन चतुर्थनिगमन-स्थले लक्ष्म्याः गुणभावस्य पतीच्छामात्रसिद्धत्व-वर्णनात्, तदुपमर्देन हि पञ्चम-पक्षस्य प्रवृत्तिः। दृश्यते हि गुणभावम् उभयेच्छाप्रयुक्तम्। केचिद् आहुर् इति लक्ष्म्याः गुणभावस्य उभयेच्छाप्रयुक्तत्वे सर्वेश्वरत्वादिवचनसाम्यं हेतुतयोपन्यस्तम् ; सर्वेश्वरत्वादिवचनञ्च भगवतः -
+
+"तमीश्वराणां परमं महेश्वरम्"[^147_9],
+"एष सर्वेश्वर एष भूतपतिर् एष भूतपालः"[^147_10],
+"सर्वेश्वरेश्वरः कृष्णः"[^147_11]
+
+[^147_9]: Sve. Up. VI. 7.
+
+[^147_10]: Br. Up. 4.4.22.
+
+[^147_11]: Harivamsha.
+
+इति। श्रियो ऽपि -
+
+"सर्वैश्वर्यगुणोपेता नित्यं तद्धर्मधर्मिणी"[^147_12],
+"अस्येशाना जगतो विष्णुपत्नी"[^147_13],
+"ईश्वरीं सर्वभूतानाम्" [^147_14]
+
+[^147_12]: Brahma Purana (quoted in CSB p. 4).
+
+[^147_13]: Tai. Samh. IV. 4.12.
+
+[^147_14]: Sri Sukta, Rk. 9.
+
+इत्यादिकं दृश्यते । तच् च वचनजातं श्रीपतिमात्रेच्छाधीन-गुणभावत्वेन न स्वास्यम् अर्हति। गुणभावमात्रानङ्गीकारे "ह्रीश् च ते लक्ष्मीश् च पत्न्याव्" [^147_15], "अस्येशाना जगतो विष्णुपत्नी"[^147_13],
+
+[^147_15]: Tai. Aranyaka 3.13.2.
 
 [[P323]]
 
-“साहं सन्तामस्मि भोक्तृतास्मि”; ‘विष्णोः श्रीरनपायिनी’, “विष्णोरेषानपायिनी”, “मामेकं देवदत्तस्य महिषी शरणं व्रजेत”, “कालस्ये कुरुवोत्तमः” ‘शेषित्वे परमः पुमान्”
+"साहं सत्तास्मीत्य् अहन्तास्मि भोक्तृतास्मि"[^148_1], "विष्णोः श्रीर् अनपायिनी", "विष्णोरेषा अनपायिनी", "मानेको देवदेवस्य महिषी शरणं व्रजेत्", "शेषित्वे परमः पुमान् कान्तस् ते पुरुषोत्तमः"[^148_2] -
+
+[^148_1]: Paushkara Samhita.
+
+[^148_2]: Catus's'lokibhasya p. 6.
+
+"इह प्रपत्तिं प्रति विशेषणतया निर्देशिकम्"[^148_3] इति "यथाप्रमाणं पतिपारार्थ्यं सूचितम् - श्रीमच्छब्द-मुखेन स्वारसिकविशेषणभावः, तन्-पत्नीसम्बन्ध-कमल-तुल्यम्" इत्यादि-विशेषणभावः पारार्थ्यरूपः। "स्वतः श्रीस्त्वं विष्णोः स्त्वमसि"[^148_4] इत्याद्य्-अपर-शेषत्व-नियम-सिद्धार्थ-वचनानि च इति,
+
+[^148_3]: RTS, p. 578.
+
+[^148_4]: Stotraratna, Śl. 28.
 
 iṅgu pirāṭṭiyai viśeṣavittu eḍukku-gaiyāle नारशब्दार्थ māna vaṉ-Vāntraṅgalāgiyil vātsalya guṇam, viśeṣaṇa māga nirddiś kkaiyāle यथा प्रमाणं पतिपारार्थ्यं सुनिश्चितम्। “स्वतः श्रीस्त्वं विष्णोः स्वमसि vānukku sēṣamāna niḷai collirrām” इत्यादि श्रुति स्मृति संप्रदाय दिव्य सूक्ति विरोधः स्यात्।
 
-प्रियः भगवद्गुणभावस्य स्वेच्छामात्र-सिद्धत्वानीकारे भगवतो निस्समाभ्यधिकत्व विशेषः भगवन्तः श्वेतस्या भगवत्तत्वं प्रियोऽपि स्वेच्छया भगवच्चेषत्व स्वीकारेण तदत्यन्त साम्यापत्तेः, पत्नीत्वादि विशेष स्यात्। शास्त्रसिद्धोभयेच्छा प्रयुक्तत्वस्वीकारे तुनोक्त विशेषप्रसङ्गः। ‘गुणभावे’ पत्नीेच्छायाः प्रयोजकत्वाङ्गीकारेण प्रियो नात्यन्त साम्यापत्तिः, स्वेच्छया अपि प्रयोजकत्व स्वीकारेण सर्वैश्वर्यादि-वचनविरोधः। केवलं परेच्छया प्रभुक्तत्व स्वीकारे हि सर्वैश्वर्य विशेषो भवति। नोभयेच्छा प्रयुक्तत्वेन।
+इत्यादि-श्रुति-स्मृति-सम्प्रदाय-देशिक-दिव्यसूक्ति-विरोधः स्यात्।
 
-[[P324]]
+श्रियः भगवद्-गुणभावस्य स्वेच्छामात्रसिद्धत्वाङ्गीकारे भगवतो निस्समाभ्यधिकत्व-विरोधः; भगवतः स्वेच्छ्या भागवतशेषत्ववत् श्रियो ऽपि स्वेच्छ्या भगवच्छेषत्व-स्वीकारेण तदत्यन्तसाम्यापत्तेः, पत्नीत्वादि-विरोधश् च स्यात्। शास्त्रसिद्धोभयेच्छाप्रयुक्तत्व-स्वीकारे तु नोक्तविरोधप्रसङ्गः। "गुणभावे" पतीच्छायाः प्रयोजकत्वाङ्गीकारेण श्रियो नात्यन्तसाम्यापत्तिः, स्वेच्छाया अपि प्रयोजकत्व-स्वीकारेण सर्वैश्वर्यादि-वचनविरोधः। केवलपरेच्छाप्रयुक्तत्व-स्वीकारे हि सर्वैश्वर्यविरोधो भवति, नोभयेच्छाप्रयुक्तत्वेन ।
 
-न चैवं सति स्वव्यतिरिक्त सर्व नियमन संभवेन पतिवत् कथं सर्वैश्वर्यमुपपत्तिः; पति प्रति नियमनासंभवादिति शङ्कायां देशिकैः उक्तम् —
+न च एवम्सति स्वव्यतिरिक्तसर्वनियमनसम्भवेन पतिवत् कथं सर्वैश्वर्याद्युपपत्तिः, पतिं प्रति नियमनासम्भवादद् इति वाच्यम्। देशिकैर् उक्तम् -
 
-‘अन्योऽन्येच्छ्याविघातादि निवृत्तौ तत्परत्वतः। एक कण्ठ्यमयोषाणामागमानी भवन्तीति॥’
+"अन्योन्येच्छाविधातादि-निवृत्तौ तत्परत्वतः ।
+एककण्ठ्यम् अशेषाणां आगमानां भवत्वि"ति।[^148_5]
 
-श्रोत्र स्वव्यतिरिक्त सर्व नियमनात्मक मैश्वर्यं श्रियो विवक्षितम्। तस्या असंभावात् प्रियः नियन्तृत्व-योगात्, किन्तु स्वेच्छाव्यतिरिक्त सर्व नियमनासंभवेच्चत्वलक्षण-मैश्वर्यम इदमत्र श्रियोऽव्याहृतम्। ईश्वरच्छायाऽपि तदीच्छाया अनिवारणात् भगवदिच्छा विरुद्धेच्छा चान्यत्र, यस्य भगवतोऽप्येवं विधमैश्वर्यं निश्प्रत्यूहम्। लक्ष्मीच्चा तदिच्छा निवारणायोगात् परस्परमनः कान्ततया सामरस्ययोगेन परस्परेच्छाविधात् प्रवृत्तस्य सिद्धेः। एवं सर्वैश्वर्यागमानामेक्यकण्ठ्यं सिद्दमित्येतत् सर्वमभिप्रेत्योक्तं सर्वैश्वर्यश्रुतेरिति। एवं विधेमैश्वर्यं चतुर्ध पक्षे वाभिमतम्। तत्र पतिमात्रेच्छ्या-सिद्ध गुणभाव स्वीकृत्यापि पारार्थ्य योगलक्षणैश्वर्य-मिष्ठा सर्वैश्वर्य श्रुत्यनुसन्धानं श्रीमुद्गद्यभाष्येप्यमेव-
+[^148_5]: CSB, p. 19.
+
+न हि स्वव्यतिरिक्त-सर्वनियमनात्मकम् ऐश्वर्यं श्रियो विवक्षितम्, तस्या असम्भवात्, भगवद्विषये नियमनायोगात्, किन्तु स्वेच्छाव्यतिरिक्तानिवार्येच्छ्यात्मकम् ऐश्वर्यम् ; इदञ्च श्रियो ऽव्याहत्म् । ईश्वरेच्छ्या अपि तदिच्छायाः अनिवारणात्, भगवदिच्छाविरुद्धेच्छानुदयाच् च, भगवतो ऽप्य् एवंविधम् ऐश्वर्यं निष्प्रत्यूहम्। लक्ष्मीच्छ्या तदिच्छा-निवारणायोगात् परस्परमनःकान्ततया सामरस्ययोगेन परस्परेच्छाविघातप्रवृत्तेः सिद्धेः। एवं सति श्रियः सर्वैश्वर्यादि-प्रतिपादकागमानाम् ऐककण्ठ्यं सिद्धम् इत्येतत् सर्वम् अभिप्रेत्योक्तम् "सर्वैश्वर्य श्रुतेर्द्वयोः" इति। एवंविधम् ऐश्वर्यं चतुर्थपक्षे नाभिमतम्। तत्र पतिमात्रेच्छासिद्ध-गुणभाव-स्वीकारेण श्रियः पतीच्छामात्रनियाम्यत्वयोगेन सर्वैश्वर्यासिद्धेः । पञ्चमपक्षे तु उभयेच्छासिद्ध-गुणभाव-स्वीकारेण परेच्छामात्रप्रयुक्त-पारार्थ्ययोग-लक्षणैश्वर्यस्य सिद्धा सर्वैश्वर्यसिद्धेः। इत्थं चतुर्थपक्षविरुद्ध-सर्वैश्वर्यं पञ्चमपक्षम् अभिमतम्। श्रीमद्-गद्यभाष्ये ऽप्य् एवम् एव प्रदर्शितं सर्वैश्वर्यं कुह -
 
 [[P325]]
 
-प्रदर्शितं सर्वैश्वर्यं “सर्वैश्वर्यगुणोपेता नित्यं तद्धर्मिणी” इत्यादिभिरतिसिद्धिरपि। अत्र परस्परेच्छ्या विघाताभावादेतत्-मनुरुध्य श्रीमद्रुह्यादिषु शमस्येव, त्रिजटादिषु तस्याः अपि प्रसिद्ध्यम्। भगवदभिमतानुवर्त्तामपि स्वाधीनतयादिषुक्तानुष्ठितानां पतिभ्रुवो वेश्या इत्युक्तम्। जज्ञासा-पारानुप्रविश्य निखिल जगन्नियमनात्मक मैश्वर्यं कृति नोक्तं भवति।
+"सर्वैश्वर्यगुणोपेता नित्यं तद्धर्मधर्मिणी"[^149_1] इत्यादिभिर् एतद्-सिद्धिः। अत्र परस्परेच्छाविधाताभावाद् ऐश्वर्यम् अनुरूपं शीलञ्च गुहादिषु रामस्येव, त्रिजटादिषु तस्याः अपि प्रसिद्धम्। भगवदभिमतानुरूपत्वे हि तस्यास् तेनेच्छाविधाताभावात् तद्विरुद्धेच्छाविरहाच् च इत्य् अप्युक्तम्। जगद्व्यापारानुप्रविष्ट-निखिल-जगन्नियमनात्मकम् ऐश्वर्यं क्वापि नोक्तं भवति।
 
-कारिकार्थ उच्यते – “यदेति चतुर्धपक्ष सङ्ग्रहे द्योतयाति। युद्धेति ईष्टपत्नीत्वाद्याशयाना; “ईश्वरी सर्व-भूतानमिति श्रुतिश्च स्त्री प्रत्ययानुसारातृ, ‘पुर्योगादरुण्या’ भ्यामिति च सूत्रस्य पूर्वपक्षवद्योतिता। “अस्येशाना जगतो विष्णुपत्नी” “हींश्च ते लक्ष्मीश्च पत्न्यो’विति श्रुतेश्रुतिः भावः। इदमप्यत्राभिमतम्। यद्यपि नाम्नि तथा निर्वाहः तथाऽपि श्रुतौ न तथास्यात्। ‘सर्वभूतानामि’ति षष्ठ्यन्वय वैयर्थ्य प्रसङ्गात्। स्त्रीप्रत्ययस्तु बाहुलकेन नेय इति।
+[^149_1]: CSB, p. 4.
 
-“अस्येशानेति वाच्यं धर्मविशेषणमपि धर्मत्वस्यं-विभूतिमूतभूमि विषयत्वन्तत्पर्यवसान्यम्। तदुक्तमाचार्यैः तद्विभूतिमूतभूमि विषयत्वान्तत्पर्यवसान्यैवेति “विभूतिद्वय शोभित्व मात्रेणैकरिष्यते। मात्र शब्देन निग्रहात्मक निखिल जगन्नियमनशालित्व विभूतिचेतनत्व-व्यावृत्तिः। अनुग्रहात्मक जगन्नियमनशालित्व विभूचेतनत्व-
+कारिकार्थ उच्यते - युद्ध इति चतुर्थपक्षसङ्ग्रहं द्योतयति। युद्ध इति ईशपत्नीत्वाद् ईशानावचनाद् अपि -
 
-[[P326]]
+"ईश्वरीं सर्वभूतानां"[^149_2], "अस्येशाना जगतो विष्णुपत्नी" [^149_3]
 
-निरूपाधिक शेषित्वादिकञ्चाभिमितम्, मूले। चतुःश्लोक्यादिक शब्देष्योपादानात्। एवमपीश्वर कोटित्वे अस्याः नार-वर्गेषु कथं पुनः पाठोऽप्यतिरिक्त इत्यत आह – “गद्ये अस्याः नारवर्गेषु पाठः पारार्थ्यमात्रात्” इति। इदमत्र विवक्षितम् “murpadi piṟaṭṭiyai colla ceyde puruṣakārattv-nirvāhārthaṃ āha। vibhūtimayattil nīḷai toṟṟucitku-muṉḍu. Nārāyaṇanāmayā nattilum aṇalic-ceyda ṭiyadi – asyāśśreśvar pārārthya mīśoccāmātrādiyai vyākhyāyate। इत्येवंविध पक्षेषु इत्येतदभिप्रेत्याह – प्रमाणाननेक एवत्यादि प्रमाणत्वे प्रमाणवत्त्वं दर्शयति। “पूर्वपूर्वाप-मर्देन पक्षाणामुपवर्णनात्। एवं निर्वाहं संभव सङ्केZदिकारे “इहैवं क्वचिदेशे तु संशयेऽपि विवक्षिताम्। संशयोक्तिस्तु निश्रेतु मक्षमाणेन धीमतामिति” उक्त प्रकारेण निश्रेतुं अशक्या-मित्यर्थः, न धीमतामिति उक्त प्रकारेण निश्रेतुं अशक्या-मित्यर्थः। पूर्वपूर्वापमर्देन पक्षावर्णनमात्रेण पत्रमुपपत्र प्रामाण्य निश्चयः कथं स्यादित्यत्राह – यत्र पूर्वाप-मर्देन नानापद्मः प्रकीर्तिताः तत्र सर्वत्र चरमः सङ्ग्राहाय् इति निश्चयः, प्रमाणतया सङ्ग्राहाय इत्यर्थः। कृत्स्च्योऽयं निश्चय इत्यत्राह “वाक्यान्वयाधिकरणे भाष्यदिवत्
+[^149_2]: Sri Sukta, Rk. 9.
+
+[^149_3]: Tai. Samh. IV. 4.12.
+
+इति श्रुतिस्थ-स्त्रीप्रत्ययानुसारात्
+पुं-योगाद् आख्यायाम् [^149_4] इति ह्य् अत्र स्त्रीप्रत्ययोत्पत्तिः।
+विष्णुपत्नी "ह्रीश् च ते लक्ष्मीश् च पत्न्याव्" [^149_5] इति श्रुतेश् चेति भावः। इदम् अप्य् अत्र अभिप्रेतम्। यद्यपि नाम्नि तथा निर्वाहः, तथापि श्रुतौ न तथा स्यात्। 'सर्वभूतानाम्' इति षष्ठ्यन्वय-वैघट्य-प्रसङ्गात्। स्त्रीप्रत्ययस् तु बाहुलकेन नेयः। 'अस्येशाना' इति वाक्यं भूमिविषयकमपि भूमेलोक-विभूतित्वात् लक्ष्मीविषयत्वम् आवर्जनीयम्। तद् उक्तम् आचार्यैः - तद् अपि हि तद्-विभूतिभूत-भूमिविषयत्वात् तत्-पर्यवसाय्य् एव विभूतिद्वय-शेषित्व-मात्रेण ईश्वरकोटिता इति। मात्र-शब्देन निखिल-जगद्व्यापारानुप्रविष्ट-निग्रहानुग्रहात्मक-नियमन-व्यावृत्तिः। अनुग्रहात्मक-जगन्नियमनशालित्व-विभुचेतनत्व-निरुपाधिक-शेषित्वादिकम् अप्य् अत्राभिमतं मूले 'अनादि'-शब्दोपादानात् । एवम् ईश्वरकोटित्वे अस्याः नारवर्गेषु कथं पुनः पाठोपपत्तिर् इत्यत आह - "गद्ये ऽस्याः नारवर्गेषु पाठः पारार्थ्यमात्रतः" इति। इदम् अत्र विवक्षितम् -
+
+[^149_4]: Astadhyayi 4.1.14.
+
+[^149_5]: Tai. Aranyaka 3.13.2.
+
+"श्रियः पतिम् इत्य् उक्ते ऽपि तस्याः नित्यपारार्थ्य-व्यपदेशेन कृत्य-महिमत्वं सूचितम् ।"[^149_6]
+
+[^149_6]: RTS, p. 496.
+
+अस्याश् चेश्वरपारार्थ्यम् इत्य् आदि व्याख्यातम्। "पञ्चस्वेतेषु पक्षेषु" इत्येतद् अभिप्रेत्य आह - प्रमाणवान् एक एवेत्यादि प्रमाणत्वे प्रमाणवत्त्वं दर्शयति - "पूर्वपूर्वोमर्देन पक्षाणाम् उपवर्णनात्" । एवं निर्णयसम्भवे चतुःश्लोक्यधिकारे "इहैवं क्वचिद् अंशे तु संशये ऽपि विपश्चिताम्" इति संशयोक्तिः कथं भवेद् इत्यत्र आह - "संशयोक्तिस् तु निश्चेतुम् अक्षमाणां न धीमताम्" इति। उक्तप्रकारेण निश्चेतुम् अक्षमाणां इत्यर्थः, न धीमताम् इत्युक्तप्रकारेण, निश्चेतुं क्षमाणां असंशयोदय इत्यर्थः। पूर्वपूर्वोपमर्देन पक्षवर्णनमात्रेण पञ्चमपक्षप्रामाण्यनिश्चयः कथं स्याद् इत्यत आह - यत्र पूर्वोपमर्देन नानापक्षाः प्रकीर्तिताः तत्र सर्वत्र चरमः सङ्ग्राह्य इति निर्णयः, प्रमाणतया सङ्ग्राह्य इत्यर्थः। कुतस्त्यो ऽयम् निश्चय इत्यत आह -
+
+"वाक्यान्वयाधिकरणे भाष्यादिष्व् अत एव हि"[^149_7] "सिद्धान्तश् चरमः पक्षः" इति "भाष्यादि-वेदिनः"[^149_8]
+
+[^149_7]: Sri Bhashya I.4.17.
+
+[^149_8]: Ibid.
 
 [[P327]]
 
-एव हि। सिद्धान्तश्चरमः पक्ष इति” भाष्यदि वेदिनः” इति। “विभिन्नशास्त्रसिद्धेर्लिङ्गाद्यस्यैवम्”; “उत्क्रमिष्यत एवं भावादित्यौडुलोमिः”; “अवस्थिते काष्ठकृत्स्न” इति त्राणां सूत्राणां वाक्यान्वयाधिकरणे पूर्वं पूर्वापमर्दनेनोत्तर शोत्तर पक्ष वर्णने दृश्यते। तथा च भाष्ये, मतान्तरणाय जीवशब्देन परमात्मानीनोपादानाद्याह-प्रतिज्ञा सिद्धेर्लिङ्गाद्यस्यैवम्”।
+इति प्रतिज्ञासिद्धेर् लिङ्गम् आश्मरथ्यः,[^150_1] उत्क्रमिष्यत एवम्भावाद् इत्यौडुलोमिः,[^150_2] अवस्थितेर् इति काशकृत्स्नः [^150_3] इति त्र्याणां सूत्राणां वाक्यान्वयाधिकरणे पूर्वपूर्वोपमर्देन उत्तरोत्तरपक्षवर्णनं दृश्यते। तथा च भाष्यं, मतान्तरेणापि जीवशब्देन परमात्माभिधानोपपादनायाह - "प्रतिज्ञासिद्धेर् लिङ्गम् आश्मरथ्यः" इति।
 
-एक विज्ञानेन सर्वविज्ञानप्रतिज्ञा सिद्धेर्विदुगा यज्ञावाक्य शब्दं जगत्कारणे ब्रह्मणि वेद्येश्वरस्य आचार्य्य-मन्यत्वम्, इत्युपक्रम्य, “जीवानां ब्रह्मकार्य्यत्वेन ब्रह्मणैकं विज्ञानप्रतिज्ञाशोभपादानाद्याह- ब्रह्मणो जीवशब्दवादेन प्रतिपादनेन मिते तद्युक्तम्।
+[^150_1]: Br. Sū. I. 4.19.
 
-“न जायते म्रियते वा विपश्चिदित्यादिनाजन्त्व श्रुतेः। जीवानां प्राचीनकर्मफलभोगाय जगत्सृष्ट्युपगमान्य् ब्रह्मस्योपयत्वेऽपि मोक्षणेऽप्याकारविकलत्ववर्णनीं इति तदुपाय-विधानानुष्ठानार्थञ्च प्रवृत्तिसिद्धिरित्यादिना। उपायत्व-प्राप्तेर्विनाशः रूपत्वेन मोक्षदशायां च जीवमन
+[^150_2]: Ibid., I. 4.20.
 
-[[P328]]
+[^150_3]: Ibid., I. 4.21.
 
-उत्पत्ति प्रलयवादोपपत्तिरुक्तन्तश्च प्रपञ्चेय्यते।
+एकविज्ञानेन सर्वविज्ञानप्रतिज्ञासिद्धेर् इदं लिङ्गं यज् जीवात्मशब्दैः परमात्मनो ऽभिधानम् इति आश्मरथ्य आचार्यो मन्यते स्म, इत्युत्क्रम्य, "जीवात्मनो ब्रह्मकार्यत्वेन ब्रह्मणैक्यं मन्यते स्म, अवगम्यते। अतो जीवशब्देन परमात्मनो ऽभिधानम्" इति प्रथमपक्षम् उपसंहृत्य, "उत्क्रमिष्यत एवम्भावाद् इत्यौडुलोमिः" [^150_4] यदुक्तं जीवस्य ब्रह्मकार्यतया ब्रह्मणैक्येन एकविज्ञानेन सर्वविज्ञानप्रतिज्ञोपपादनार्थं ब्रह्मणो जीवशब्देन प्रतिपादनम् इति तद् अयुक्तम् !
 
-“अत एष संप्रसादोऽस्माच्छरीरात् समुत्थाय परञ्ज्योतिरूपसंपद्य स्वेन रूपेणाभिनिष्पद्यते। यथानद्यः स्यन्दमानाः समुद्रेऽस्तं गच्छन्ति नामरूपे विहाय, तथा-विद्वन्नामरूपात् विमुक्तः परात्परं पुरुषमुपैति दिव्यमिति। प्रथम पक्षमुपसंहृत्य मुख्यत इति द्वितीयपक्षमुपक्रम्य परमात्मवात् जीवशब्देन परमात्मनोऽभिधानमित्याचार्य्याणां मिराचार्य्या अस्मन्मन्यन्त इत्यन्तैरसौ डुलोमिपक्षस्य “अवस्थितेरिति काशकृत्स्नः। यदुक्तं उत्क्रमिष्यतो जीवस्य ब्रह्मणवात् विकल्पा-भावात्, अस्य जीवमान उत्पन्न क्रान्तेः पूर्वमेवभवः स्वाभाविकः उत औपादिकः, तत्रापि पारमार्थिकोऽपि पारमार्थिको वेति। स्वाभाविकत्वे ब्रह्मभावो नोपपद्यते। भेदस्त्य स्वरूपधर्मेरुभे विद्यमाने तत्प्रपञ्चाय अथ भदेन सह स्वरूपयगपत् तथा सति विनष्टत्वादिव न ब्रह्मभावः। अपूर्वावाप्ति दोषप्रसङ्गाश्च इत्याद्यभिः औडुलोमिपक्षं निराकृत्य अनन्तरमेवं जीवेन आत्मनानु प्रविश्य” “य आत्मनि तिष्ठन्” “नात्मानमन्तरो यमयति न वेद यस्यात्मा शरीरं य
+[^150_4]: Sri Bhashya I. 4.20.
+
+"न जायते म्रियते वा विपश्चित्" [^150_5] इत्यादिना अजत्वश्रुतेः। जीवानां प्राचीनकर्मफलभोगाय जगत्सृष्ट्यभ्युपगमाच् च अन्यथा विषम-सृष्ट्य्-अनुपपत्तेश् च। ब्रह्मकार्यस्य जीवस्य ब्रह्मभावापत्तिलक्षणमोक्ष आकाशादिवद् अवर्जनीय इति तदुपायविधानानुष्ठानानानर्थक्यप्रसङ्गाच् च। घटादिवत् कारणप्राप्तौ विनाशरूपत्वेन मोक्षस्य अपुरुषार्थता च। जीवात्मनः उत्पत्तिप्रलयवादोपपत्तिर् उत्तरत्र प्रपञ्चयिष्यते ।
+
+[^150_5]: Kathopanisad 2.18.
+
+अत एव "एष सम्प्रसादो ऽस्माच् छरीरात् समुत्थाय परं ज्योतिर् उपसम्पद्य स्वेन रूपेण अभिनिष्पद्यते" [^150_6] "यथा नद्यः स्यन्दमानाः समुद्रे ऽस्तं गच्छन्ति नामरूपे विहाय, तथा विद्वान् नामरूपाद् विमुक्तः परात्परं पुरुषम् उपैति दिव्यम्" [^150_7] इति।
+
+[^150_6]: Chand. Up. 8.12.3.
+
+[^150_7]: Mundaka Up. 3.2.8.
+
+प्रथमपक्षम् उपसंहृत्य उत्क्रमिष्यतः परमात्मभावात् जीवशब्देन परमात्मनो ऽभिधानम् इत्यौडुलोमिराचार्यो अमन्यत इत्यनन्तरम् औडुलोमिपक्षम् उपकल्प्य "अवस्थितेर् इति काशकृत्स्नः । यदुक्तं उत्क्रमिष्यतो जीवस्य ब्रह्मभावात् ब्रह्मणस् तच्छब्देनाभिधानम् इति तद् अप्य् अयुक्तं, विकल्पासहत्वात्। अस्य जीवात्मन उत्क्रान्तः पूर्वम् अनवभावः किं स्वाभाविकः उत औपाधिकः, तत्रापि पारमार्थिको ऽपारमार्थिको वेति। स्वाभाविकत्वे ब्रह्मभावो नोपपद्यते। भेदस्य स्वरूपप्रयुक्तत्वेन स्वरूपे विद्यमाने तदनपायात्। अथ भेदेन सह स्वरूपम् अपि नश्यति, तथा सति विनष्टत्वाद् एव तस्य न ब्रह्मभावः। अपुरुषार्थत्वादिक्षतिप्रसङ्गाच् च" इत्यादिभिः औडुलोमिपक्षं निराकृत्य अनन्तरम् "अनेन जीवेनात्मनानुप्रविश्य"[^150_8] "य आत्मनि तिष्ठन्"[^150_9]
+
+[^150_8]: Chand. Up. 6.3.2.
+
+[^150_9]: Br. Up. 3.7.22.
 
 [[P329]]
 
-योऽक्षरमन्तरे सञ्चरन्नस्याक्षरं शरीरं यमक्षरं न वेद एष सर्वभूतान्तरात्मापहत पाप्मा, दिव्यो देव एको नारायणः”।[^329_2] अन्तः प्रविष्टश्शास्ता जनानां सर्वात्मेति स्वशरीरभूते जीवत्मन्यवस्थिते, जीवशब्देन ब्रह्मप्रतिपादनमिति काशकृत्स्न आचार्यो मन्यन्ते इमेत्या-दिनं, प्रतिपाद्य काशकृत्स्नीयमेव मतम् सूत्रकारः स्वीकृत-वानीत्येतच्लोकेन विवक्षितं, तद्ग्रन्थान्वयेनात्र पञ्चम-पक्षस्वीकार इति भावः। जगत्कारणं ब्रह्मलक्षणन्तु पतिमात्र-गोचरमित्यस्य पञ्चमपक्षेऽपि न विस्मर्तव्यम्।
+"यस्यात्मा शरीरं य आत्मानमन्तरो यमयति स त अन्तर्याम्यमृतः"[^151_1] "यो ऽक्षरमन्तरे सञ्चरन् यस्याक्षरं शरीरं यमक्षरं न वेद एष सर्वभूतान्तरात्मा अपहतपाप्मा दिव्यो देव एको नारायणः"[^151_2] "अन्तः प्रविष्टः शास्ता जनानां सर्वात्मा"[^151_3] इति स्वशरीरभूते जीवात्मनि आत्मतया अवस्थितः, जीवशब्देन ब्रह्मप्रतिपादनम् इति काशकृत्स्न आचार्यो मन्यते स्म इत्यादि प्रतिपाद्य काशकृत्स्नीयम् एव मतं सूत्रकारः स्वीकृतवान् इत्येतद् वाक्यान्वयाधिकरण इति श्लोके विवक्षितं, तत्र प्रमाणवत्तया चरमपक्षस्वीकारो दृश्यते, तन्-न्यायेनात्र पञ्चमपक्षस्वीकार इति भावः। जगत्कारणब्रह्मलक्षणन्तु पतिमात्रगोचरम् इत्यस्य पञ्चमपक्षे ऽप्य् स्वीकृतत्वाद् आह -
 
-[^329_2]: Taittirīya Āraṇ, q. SR. B., p. 48
+[^151_1]: Br. Up. 3.7.22.
 
-“पतिरेव जगद्धेतुः सर्वपक्षेष्वापि सः। पत्न्याः प्रीत्यैकरोतीति सापि कारणमिष्यते॥ इति ब्रह्मलक्षणभूत जगत्कारणत्वयोगः श्रीमतो नाश-णस्यैव। अनुग्रहक स्वभावतया निगृहानुग्रहित कृत्स्नजगद्व्यापारात्मक ब्रह्मलक्षण-योगो नास्ति इति भावः। अनुग्रहत्मक जगद्यापारस्तु न निषिद्ध्यते। निखिलजगद्यापार सामर्थ्यमपि तथा न विरुद्ध्यते। सर्वपक्षेष्वपि लक्षणभूत जगत्कारणत्वं यद्यपि पशवोपेत्येत्वयातम्। अथापि विशेषणतया स्वी-कृतत्वं श्रुत्यनुगुणं भवति। पतिवन्न्यत्वे वक्तव्ये
+[^151_2]: Subala Up. 7.
+
+[^151_3]: Taittiriya Aranyaka 3.11.1.
+
+पतिर् एव जगद्धेतुः सर्वपक्षेष्व् अथापि सः ।
+पत्न्याः प्रीत्यै करोतीति सापि कारणम् इष्यते ॥
+
+इति। ब्रह्म-लक्षण-भूत-जगत्कारणत्व-योगः श्रीमतो नारायणस्यैव । विशेषण-भूतायाः श्रियस् तु अनुग्रहैक-स्वभावतया निग्रहानुग्रहघटित-कृत्स्न-जगद्व्यापारात्मक-ब्रह्मलक्षण-योगो नास्ति इति भावः। अनुग्रहात्मक-जगद्व्यापारस् तु न विरुध्यते। निखिल-जगद्व्यापार-सामर्थ्यम् अपि तथा न विरुध्यते, "सर्वपक्षेष्व् अथापि" इति लक्षणभूत-जगत्कारणत्वं पञ्चस्वपि पक्षेषु पत्युरेवेत्यव्याहतम्। अथापि विशेषणतया स्वीकृतत्वेन श्रियः चतुर्थ-पञ्चम-पक्षयोः जगद्व्यापारान्वये वक्तव्ये वस्तुस्वभावपर्यालोचनया अनुग्रहात्मक-जगद्व्यापारयोगो ऽपि निग्रहात्मक-जगद्व्यापारयोगेन ब्रह्ममात्रपर्यवसायी। कृत्स्न-जगद्व्यापारयोग इति चतुर्थ-पञ्चम-पक्षयोर् निश्चयः। इतरेषु पक्षत्रयेषु श्रियः ईश्वरत्व-मात्राङ्गीकारेण विशेषणत्वानीकारेण च जगद्व्यापार-कथैव नास्तीति 'अथापि' इति शब्दप्रयुञ्जानस्य भावः। एवं सति कृत्स्न-जगद्व्यापार-कारणत्वेन शास्त्रेषु कथं व्यवहार इत्यत्र आह - "पत्न्याः प्रीत्यै करोतीति सापि कारणम् इष्यते" इति -
+
+"यस्या वीक्ष्य मुखम्"[^151_4]
+
+[^151_4]: Sri Stava, Sl. 1.
+
+"देवि ते विहृतये सङ्कल्पमानः प्रियः"[^151_5]
+
+[^151_5]: SGRK, Sl. 19.
+
+"श्रियः त्वत्संप्रीत्यै विहरति हरौ"[^151_6]
+
+[^151_6]: Sri Stuti, Sl. 9.
+
+इत्यादिकम् अत्र विवक्षितम् । श्रियः उभयेच्छासिद्ध-गुणभावः पञ्चमपक्षार्थतया अभिप्रेतम् इति उक्तम् अर्थं हृदीकुर्वन् प्राक्तनेषु चतुर्षु पक्षेषु अनुगतम् अननुगतञ्चार्थं दर्शयति -
 
 [[P330]]
 
-वस्तुस्वभावपर्यालोचनया अनुग्रहत्मक जगद्व्यापारयोगोऽपि निग्रहात्मक जगद्व्यापारयोगेन ब्रह्ममात्र पर्यवसायी। कृत्स्न जगद्व्यापारयोग इति चतुर्धपञ्चमपक्षयोरनि प्रियः इतरेषु पक्षत्रयेषु प्रिय ईश्वरत्व मात्राङ्गीकारेण विशेषणत्वोक्ति-कारेण च जगद्व्यापारकयैव नास्तीति, यद्यापिते शब्दं प्रयुक्तं निरर्थ भावः। एवं सति कृत्स्नजगद्व्यापार कारणत्वं शास्त्रेषु कथं व्यवहार इत्यत्राह – ‘पत्न्याः प्रीत्यैकरोतीति सापि कारणमिष्यत’ इति। “यस्या वीक्ष्य मुखं” “देवि ते विहृतये हरौः” “सङ्कल्पमानः प्रियः” प्रियः त्वत्प्रीत्यै बिहरति हरौ” इत्यदिकमत्र विवक्षितम्। प्रिय उभयेच्छा-सिद्ध गुणभावः पञ्चमपक्षार्थत्वाभिमतमिति उक्तमर्थं हदी-कुर्वन् प्राक्तनेषु चतुर्षु पक्षेषु अनुगतमननुगत्यर्थं दर्शयति।
+श्रीर् अण्वी प्रथम-पक्षे, विभ्वी च त्रिषु सम्मता ।
+द्वितीयादि-त्रिके ऽन्योन्यं जीवाद्याख्या-कृतेः यथा ॥ १५२ ॥
 
-“श्रीरपि प्रथमे पक्षे, विश्वि च त्रिषु सम्मता। द्वितीयादि त्रिकेऽन्योन्यं जीवाधारण्याकृतो यह गुणाभावे पतिच्छ्यावत् पत्नीच्छापि प्रयोजिका। उत नेति विवादस्तु त्रिकपक्षयोर्निधः॥ इति। अत्रु जीवत्वे प्रियः पञ्चमपक्षभिमेत्विरोधः। जीवत्वं धृण्वत्वं न्यासः क्वचित् जीवं तन्निवृत्तावति प्रसङ्गाः, “यथा सर्वगतो विष्ण्’रित्यादि व्यभिग्वचने” “सौम्यासौम्येः
+गुणभावे पतीच्छावत् पत्नीच्छापि प्रयोजिका ।
+उत नेति विवादस् तु त्रिक-पञ्चमयोर् मिथः ॥ १५३ ॥ इति ।[^152_1]
 
-[[P331]]
+[^152_1]: PM, Kārikā 152-153.
 
-जगद्रूपैस्तयैतद् देवि। पूजितम्” इत्युक्त संसारख्यानविग्रह-सम्बन्धाभिप्रेयं स्यादिति प्रथमपक्ष वर्णना।
+अणु-जीवत्वं श्रियः प्रथमपक्षम् अभिप्रेतम् इत्यर्थः। जीवत्वं ह्य् अणुत्व-व्याप्तं, क्वचिद् जीवे तन्-निवृत्ताव् अतिप्रसङ्गः "यथा सर्वगतो विष्णुः" [^152_2] इत्यादि-व्याप्ति-वचनं "सौम्यासौम्यैः जगद्रूपैस् त्वयैतद् देवि पूरितम्" [^152_3] इत्युक्त-सङ्ख्यात-विग्रह-सम्बन्धाभिप्रायं स्यात् इति प्रथमपक्ष-वर्णना।
 
-“विश्वि च त्रिषु सम्मतेति। द्वितीयपक्षे प्रियो विभुत्वमभिमितं जीवत्वं भुव त्वं श्रुतिर्हि न सर्वजीवव्यापिनी, तत्प्रकरजसन्नि-हितेषु, बद्धेष्वेव तद्रूपत्वेन तैरिति द्वितीयपक्षि स्थितिः। तृतीय-पक्षे मध्यमकोटिते श्रियः। तत्रापि विभुत्वं असंख्या चेतनत्वाद-निदन्यत्वं, विभुत्वात् जीवत्वान्यवं पारतन्त्र्यादि ईश्वरत्वं-येति हि तत्पक्ष प्रतिपादनं च। चतुर्थ पक्षे ईश्वरकोटित्वेन तथा विधधर्मं ईश्वरकोटि” इति तत्त्वोपपादानम्। स्वरूपस्थितिरेव-मचेतनविभुत्वं परम्परात्वं भवति। पूर्वस्मिन् पक्षे चेतनत्वविभुत्व परतन्त्रत्वं; किम् अचित् जीवश्वराशन्यत्वं मुक्तं लक्ष्म्याः विभुत्वं पतिवत्। एवं ‘शब्द’नैक्येन विभुत्वपक्षेषु लक्ष्म्यां विभुत्वानुसन्धान-मिति भावः। “द्वितीयादि त्रिकेऽन्योन्यं जीवाधारण्याकृतो यथा पतिवद्विभक्तेषु विभुत्वेऽपि पूर्वोक्तरीत्या जीव-वाच्यता नास्ति; किन्तु मध्यमपदे वाच्यता पूर्वोक्तोपपत्ति-द्वितीय तृतीय पक्षयोरथाविरोध इत्यर्थः। चतुर्थेऽपि पक्षे विभुत्वेन सह लक्ष्म्यां ईश्वरपदवाच्यता प्रमाणानुसारात्
+[^152_2]: VP. I. 8.17.
+
+[^152_3]: Ibid., I. 9.121.
+
+"विभ्वी च त्रिषु सम्मता" इति - द्वितीयपक्षे श्रियो विभुत्वम् अभिमतं जीवत्वे ऽप्य् अस्याः विभुत्वं न विरुध्यते जीव-विषयाणुत्व-श्रुतिर् हि न सर्वजीवव्यापिनी, तत्तत्-प्रकरण-सन्निहितेषु बद्धेष्व् एव तत्प्रवृत्तेर् इति हि द्वितीय-पक्ष-स्थितिः। तृतीय-पक्षे मध्यमकोटिता श्रियः। तत्रापि विभुत्वं - अस्याः चेतनत्वाद् अचिदन्यत्वं, विभुत्वाद् जीवान्यत्वं पारतन्त्र्याद् ईश्वरान्यत्वञ्च इति हि तत्पक्ष-प्रतिपादनं च। चतुर्थे पक्षे ईश्वरकोटित्वेन श्रियः विभुत्वम् अप्य् अभिमतम्। "स्वरूप-स्थितिर् एवमस्तु, तथापि सेयम् ईश्वरकोटिः"[^152_4] इति तत्पक्षोपपादनम्। स्वरूपस्थितिरेवमस्तीत्यनेन विभुत्वम् अप्युक्तं भवति। पूर्वस्मिन् पक्षे चेतनत्व-विभुत्व-पारतन्त्र्यैः किल अचित्-जीवेश्वरान्यत्वम् उक्तं लक्ष्म्याः, तथाविध-धर्म-योगो ऽपि "एवम्" शब्देन परामृश्यते। एवं त्रिष्वपि पक्षेषु लक्ष्म्यां विभुत्वम् अव्याहतम् इति भावः।
+
+[^152_4]: CSB, p. 18.
+
+"द्वितीयादि-त्रिके ऽन्योन्यं जीवाद्याख्या-कृतेः यथा" इति। द्वितीयपक्षे विभुत्वे ऽपि पूर्वोक्त-रीत्या जीव-पदवाच्यता नास्ति, किन्तु मध्यमपदवाच्यता पूर्वोक्तोपपत्तेर् इति द्वितीय-तृतीय-पक्षयोर् यथा विरोध इत्यर्थः। चतुर्थे ऽपि पक्षे विभुत्वेन सह लक्ष्म्याः ईश्वरपदवाच्यता प्रमाणानुसारात् न मध्यमपदवाच्यता। तथात्वे प्रमाणाभावात्। भगवत्पारतन्त्र्ये ऽपि जगच्छेषित्व-सम्भवात् लक्ष्म्या इति मध्यमेश्वर-समाख्ययोर् यथा विरोधः। एवम् अभिप्रेत्योक्तम् "द्वितीयादि-त्रिकेत्यादि"। अस्मिन् पक्षे सर्वशेषित्व-सर्वनियन्तृत्वादिकं भगवतः। श्रियस् तु तदितर-सर्वशेषित्व-सर्वनियन्तृत्वादिकम् इति विभागः। अत्र सर्व-नियमन-सामर्थ्यं श्रियः सम्भवति। सृष्ट्यादिरूप-निग्रहानुग्रहात्मक-कृत्स्न-नियमनायोगात् सामर्थ्यम् अभिप्रेत्य जगन्नियन्तृत्वादि-वादः; अनुग्रहात्मक-नियमनम् अभिप्रेत्य वा जगन्नियन्तृत्व-विवादः। तथैवोक्तम् अस्मत्-स्वामिभिः - "मित्रम् औपयिकं कर्तुम्" [^152_5] इत्यादिना सामर्थ्यरूपं नियन्तृत्वम् इत्य् अप्य् अनुश्रुतम्। "शक्तिः श्रियो ऽस्तु नेच्छा"[^152_6] इति। श्रीनिष्ठातिशयजातं सर्वं पतिमात्रेच्छासिद्ध-गुणभावतया, त्रिषु पक्षेषु स्वतन्त्र-पति-नित्येच्छ्या सिद्धम्। एवमुक्तेश् च चतुर्भिरपि पक्षैः सर्वैश्वर्यं भगवत्य् एवेति सिद्धम्। एवं चतुष्वपि पक्षेषु पूर्वपूर्वपक्षस्य उत्तरोत्तरपक्षेण विरोधो दृष्टः। विभुत्वाद्यनुगतार्थयोगो ऽपि। एवं पञ्चमपक्षेण साकं चतुर्थपक्षस्य कथं विरोध इति विमर्शे चतुर्थपक्षे पतिमात्रेच्छासिद्ध-गुणभाव-स्वीकारेण, न सर्वैश्वर्यश्रुति-स्वारस्यानुरोधः। पञ्चमपक्षे तु उभयेच्छासिद्ध-गुणभाव-स्वीकारेण सर्वैश्वर्यश्रुति-स्वारस्यानुरोधः। इत्थं चतुर्ष्वपि प्राक्तनेषु पक्षेषु श्रियः अणुजीवत्व-विभुत्व-मध्यमकोटि-स्वीकारेण श्रियः ऐश्वर्यस्य सर्वथानङ्गीकारेण सुतरां पतिमात्रविश्रान्ततया सर्वैश्वर्यस्य
+
+[^152_5]: Rāmāyaṇa, Sundarakāṇḍa, 21.19.
+
+[^152_6]: PM, Kārikā 41.
 
 [[P332]]
 
-न मध्यमपदवाच्यता। तथात्वे प्रमाणाभावात्। भगवत्पारतन्त्र्येऽपि जगच्छितृत्वं भवात् लक्ष्या इति मध्यमेश्वर भाभावयोर्विशेष विरोधाः। एवमश्रित्यत्योक्तं ‘द्वितीयादि त्रिके’त्यादि। अस्मिन् पक्षे सर्वशेषित्व सर्व नियन्तृत्वादिवादिकमिति विभागः। अत्र सर्व नियमन सामर्थ्यं प्रियः संभवति। स्यद्वादिरूप-निग्रहानुग्रहत्मक कृत्स्न नियमनयोगात् सामर्थ्यमाश्रित्य जगान्नियन्तृत्ववादिवादः। तथैवोक्तमस्मत् स्वामिभिः “मित्र-मौपयिकं कर्तु” इत्यादिना सामर्थ्यरूपं, नियन्तृत्वमित्युक्तम्। ‘शान्तिः श्रियोऽस्तु नेच्छेति, श्रीनिवासैक्यत्वात् सर्व’ पतिमात्रेच्छा सिद्गुणभावतया, विभुेषु स्वतन्त्र-पतिनित्येच्छा सिद्धम्। एवमुक्तेश्च चतुर्मेपि पक्षेः सर्वैश्वर्यं भगवतैवेति सिद्धम्। एवं चतुर्ष्वपि पक्षेषु पूर्वपूर्वपक्षस्य उत्तरोत्तर पक्षेण विवादो दृष्टः। विभुत्वाद्य-नुगतार्थ योगोऽपि। एवं पञ्चमपक्षे सार्क चतुर्षपक्षस्य कथं विरोध इति विमर्शं चतुर्ध पक्षे पतिमात्रेच्छसिद्ध-गुणभावस्वीकारेण, न सर्वैश्वर्यं श्रुति स्वारस्यानुरोधात्। पञ्चमपक्षे उभयेच्छासिद्गुणभावस्वीकारेण सर्वैश्वर्यश्रुति-स्वारस्यानुरोधः। एवं विध प्राक्तनेन पक्षे प्रियः अपण्ड-जीवत्व विभुत्व मध्यमकोटित्वानीकारेण प्रियः नन्वेवं सर्वस्य सर्वथानाङ्गीकारेण कुतरां पतिमात्रेच्छ्याधीनत्वं
-
-[[P333]]
-
-पतिमात्रेच्छा सिद्धगुणजीव भावत्वमव्याहृतम्। प्रियः अतः गुणभावः केवलं पत्नीवेच्छ्यासिद्धः प्रियः उत उभयेच्छ्यासिद्ध” इति विवादः प्राक्तनपक्षेः समं, पञ्चमपक्षस्य विशेषः शमधैवमत्त्यन्तत्वेन विवदस्तु त्रिकपक्षयोर्निध” इत्युक्तमितिः प्रथमपक्षस्य अनुज्जीवत्वादि स्वायत्ततयाप्रामाणिकतया पक्षकोटि-निविष्टा एव न भवतीति श्रिया प्रवृत्ता। तथा च पञ्चमपक्षस्य बहुप्रमाणानुगुण्येन् चतुर्षपक्षस्य तथाविधत्वाभावेन प्राक्तन पक्ष त्रयस्य प्रमाणजानाभावाद्गुणभावेन उपपत्ति विरोधेच्चेत् पञ्चमपक्षार्थ एव स्वीकार्य इति आचार्याणां हृदयमभिप्रेत्योक्तं – “सिद्धं तदभयेच्चातः सर्वैश्वर्यश्रुतेर्द्वयोर्हीति यच्चोक्तं अन्यैः-
+पतिमात्रेच्छासिद्ध-गुणजीवभावत्वम् अव्याहतम्। श्रियः "अतः गुणभावः केवलं पतीच्छासिद्धः श्रियः, उत उभयेच्छासिद्धः" इति विवादः प्राक्तनपक्षैः समं, पञ्चमपक्षस्य विरोधः स्पष्ट एव "उत नेति विवादस् तु त्रिक-पञ्चमयोर् मिथः" इत्युक्तिः प्रथमपक्षस्य अणुजीववादस्यात्यन्ताप्रामाणिकतया पक्षकोटिनिवेश एव न सम्भवतीति धिया प्रवृत्ता। तथा च पञ्चमपक्षस्य बहुप्रमाणानुगुण्येन चतुर्थपक्षस्य तथाविधत्वाभावेन प्राक्तनपक्षत्रयस्य प्रमाणमात्रानुगुण्याभावेन उपपत्तिविरोधेन च पञ्चमपक्षार्थ एव स्वीकार्य इति आचार्याणां हृदयम् अभिप्रेत्योक्तं - "सिद्धं तदुभयेच्छातः सर्वैश्वर्य श्रुतेर्द्वयोः" इति।
 
 “प्राप्तेन गुरवोऽत्र वदन्यन्ये वेदान्त नयवेदिनः। आज्ञावैष्णव सम्बन्धो विष्णोरप्यात्मना सः॥ एवमात्महविर्यज्ञो पत्त्युः पत्न्यात्मनश्च सः”
 
@@ -7806,60 +8336,63 @@ ivva ṟigaḷil īśvar nudaiyā upāyabhāv ttukku upaukta ṅgaḷāṉavai p
 
 [^334_1]: PM., Kārikā 60 p.
 
-[^330_1]: PM., Karikas. 153-154
-
-[^329_1]: Suhalopaniṣad-7.
-
-[^328_4]: Ibid. p. 250 chānd. up. VI. 3. 2.
-
-[^328_3]: Śrī Bha ṣya. p. 244
-
-[^328_2]: Muṇḍaka. up. III. .2. 8.
-
-[^328_1]: chānd. up. VIII. 3. 4
-
-[^327_3]: Śrībhāṣya I. 48 (utt edn)
-
-[^327_2]: Ibid. I. 4. 21
-
-[^327_1]: Śrī Bhāṣya I. 4. 21.
-
-[^326_1]: RTS. p. 496.
-
-[^325_2]: Aṣṭādhyāyī IX 1.48
-
-[^325_1]: S’gB. p. 130.
-
-[^324_1]: CS’B. p. 19
-
-[^323_1]: RTS. p. 578
-
-[^322_1]: STS. p. 27.
-
-[^320_1]: STS. p. 27.
-
-[^319_3]: Text pp. 312, 313
-
-[^319_2]: CSB., p. 19
-
-[^318_1]: CS’B. p. 19
-
-[^317_2]: Kārikās 143b-145a.
-
-[^316_2]: Br. sū. IV. 4. 15
-
-[^316_1]: Sve. Up. 5. 9.
-
-[^314_1]: CS’B, p. 17
-
 [^13_1]: MT bob reads as निश्चयः
+
+[^144_3]: Sriguṇaratnakośa 34.
+
+[^144_2]: Srirangarajastava II. 44.
+
+[^144_1]: Śrīstava, Śl. 1.
+</details>
+
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+In order to show that the fifth position is the established conclusion and that the determination of Śrī's nature in this work has been made in accordance with it, the author sets forth in brief the positions found in the Catuḥślokī-bhāṣya. The commentary following these verses is a connected examination of the series as a whole; its exposition is therefore presented here continuously, without artificially attributing each sentence to an isolated verse.
+
+The first position: Śrī as an atomic individual self (verses 141–142) First there arises the objection that the mere description of Śrī as dwelling in the Lord's divine form and being permanently subject to his will, by virtue of a special office like that of Ananta or Garuḍa, may be praise of her, according to the reasoning beginning, “Indeed, O Goddess, what other than you …?” But her close association with the essential nature of the Lord cannot by itself be praise, since it is common to all. If, on the other hand, the excellence intended by the praise is thought to consist in suitability (anurūpatva), what sort of suitability is it? If it is said that, notwithstanding the difference arising from her atomic nature, she possesses excellence in being subordinate to the independent Lord and existing for his sake, this too is common to all conscious and insentient beings. Nor can suitability here be equality in beginningless omniscience and the like, for those properties are also common to the eternal attendants. Since she has been described as their superior, a eulogy grounded only in what she shares with them is not appropriate. Otherwise, properties such as being a substance and being conscious would equally become material for such praise. Taking up this objection, the first position describes her as an atomic individual self. Alternatively, the suitability might be intended to arise from her all-pervasiveness, as suggested by the natural meaning of the verse: त्वयैतद् विष्णुना चाम्ब जगद् व्याप्य व्यवस्थितम् । “O Mother, this world is pervaded and occupied by you together with Viṣṇu.” (Viṣṇupurāṇa 1.8.17, as cited.) That too is said to be untenable, because it is impossible to decide whether she belongs to the category of jīva or of Īśvara. Being an individual self is pervaded by being atomic; if atomicity were absent in even one jīva, unwarranted consequences would follow. Thus a declaration of pervasion such as “Just as Viṣṇu is all-pervasive …” might have to be understood with reference to her connection with numerous bodies, in accordance with: सौम्यासौम्यैः जगद्रूपैस् त्वयैतद् देवि पूरितम् । “Goddess, you have filled this world through its favorable and unfavorable forms.” (Viṣṇupurāṇa 1.9.121, as cited.) If she were assigned to the category of the Lord, one would contradict the scriptural declaration that he has no equal or superior. If she were altogether different from him, their relation as a divine couple would become unintelligible, and the assertion of suitability would lose its purpose. The positions positing absolute equality and identity of nature had already been rejected; the hypothetical doctrines of difference-cum-nondifference are also rejected by authorities. Thus the first view is summarized. More precisely, the verse beginning “She belongs to the category of the individual self” and ending “through her connection with diverse bodies” exhibits a reply to the argument from her inclusion among the nāras, that inclusion being explained by her existing for the sake of another. Consequently the supposition that she is an atomic jīva appears to rest upon her inclusion in the Nārārtha-gadya. That is why the verse says “atomic, from the Nārārtha-gadya.”
+
+A reply to this reasoning is now supplied. The assertion that praise is impossible when grounded upon characteristics common to others is false. Where there is some other class to exclude and a distinctive purpose to serve, praise can properly be based on characteristics shared by several beings. Thus omniscience and similar characteristics, although common to the eternal and the liberated, can appropriately be invoked in praise.
+
+The second position: a pervasive self nevertheless belonging to the class of jīvas (verses 142–143) As to the alleged impossibility of reconciling pervasiveness with the distinction between jīva and Īśvara, some reply as follows. Even on the supposition that she is a jīva, all-pervasiveness is not inconsistent with her nature. The Vedic statements declaring the atomicity of individual selves do not necessarily cover every jīva, because they apply to bound selves present in the particular contexts of those teachings. In passages such as the one concerning “the tip of a hair” (Śvetāśvatara Upaniṣad 5.9), the subsequent statement “and it is capable of infinity” concerns liberated beings. Because the selves are established as unchanging, such passages explain pervasion through attributive consciousness (dharmabhūtajñāna). Other passages, such as “They enter all things,” may be read similarly. This is also shown by the sūtra beginning “Entry as in the case of a lamp” (Brahmasūtra 4.4.15). Among the eternally free beings, atomicity is admitted because the Vedic evidence for it is present and no contradictory scriptural statement prevents the admission of that characteristic. For Lakṣmī, however, the declaration of her pervasiveness, which has no adequate alternative explanation, prevents the same attribution of atomicity. Nor should words like “all-pervasive” be reduced to a claim about her countless descents or her lordship over everything; their direct meaning can be accepted without contradiction. Nor is it right to imagine a pervasion only through attributive consciousness, as in the case of a liberated self: there is no corresponding compelling scripture that would require such an interpretation in her case. If one says that this is necessary because pervasion would otherwise be impossible, that is denied, for pervasiveness is accepted in the attributive knowledge of the liberated, the eternal, and the Lord. The defining feature of an individual self may also be understood simply as dependence together with consciousness; atomic consciousness then defines other individual selves, not necessarily this one. Alternatively, the word “atomic” in a definition of jīva may signify limitation in general; in her case, whose existence is subordinate to the Lord, it can apply by reason of limitation of the attribute of independence. In the Janmādyadhikaraṇa the Śrībhāṣya explains: अनन्तपदं देश-काल-वस्तु-परिच्छेद-रहित-स्वरूपम् आह । “The word ‘infinite’ indicates a nature free from limitation by place, time and thing.” Since that nature is possessed of qualities, it is infinite through its own nature and through its attributes. By this it is distinguished from the classes excluded by the preceding two expressions, and from the eternals whose own nature and attributes admit of degrees of excellence. Other eternals are excluded here because they admit of degrees, both in their nature and qualities; Lakṣmī, although unlimited in her nature, can be distinguished by the limitation belonging to her qualities through dependence and the like. Similarly, even in respect of the definition of world-causality she is distinguished by the extent of her actual operation. It is therefore argued that, even if classified as a jīva, her intrinsic pervasion can provide a suitability to the nature of her Husband. This is the account of the view that classifies her as a pervasive jīva, and it is summarized with the statement: विभ्वी नित्या च । “Pervasive and eternal.” [The source points to the earlier kārikā 39.]
+
+The third position: an intermediate category (verses 143–145) Others hold that she differs from unconscious matter because she is conscious; from individual selves because she is all-pervasive; and from the Lord because she exists for another's sake. There is no contradiction in such a category, they argue, any more than in some other classification involving a reality distinct from the categories conventionally opposed to one another. Where scriptural texts divide selves into only two groups, jīva and Īśvara, the failure to mention her may be due merely to not intending to include her in that classification. Lakṣmī's existence is indeed dependent on the Lord; but the glorious excellences of the Lord are themselves connected with Lakṣmī in the manner of a jewel and its radiance or a flower and its fragrance. Thus the suitability of the wife's essential nature to that of her Husband is easily understood. This is the middle-category view, summarized by the words: अन्ये तु पति-पुत्रान्य-पत्नी-वद् विष्णुपत्नी । “But others [speak] of Viṣṇu's wife, just as of a husband's son or another wife.” [The transmitted comparison is compressed and its intended force is uncertain.] The resulting position is the one expressed in the root verse: she differs from the insentient through consciousness, from the finite soul through pervasiveness, and from the Lord through existing for another's sake. Even when the distinction of selves is stated as twofold, a threefold classification can be intended.
+
+The fourth position: Śrī belongs to the category of Īśvara (verses 145–147) Still others say: let her intrinsic status be as described, but she must nonetheless be in the category of Īśvara. For being Lord is adequately defined, in this account, by lordship over the two realms of manifestation. The distinction is that the Lord possesses overlordship of absolutely everything, while she possesses lordship over everything other than himself. The appropriateness of her nature is as understood before. But the marks of Brahman consisting in world-causality and related activities belong to the Husband alone. Therefore he possesses complete sovereignty and has no equal or superior. These three views—the pervasive jīva, the middle class and the class of Īśvara—are thus not altogether remote from one another; they dispute the denomination jīva, an intermediate reality, or Īśvara. The commentator quotes the relevant formulation: प्रागुक्तेन सहैतेषु पक्षेष्व् अत्र चतुर्ष्वपि । स्वतन्त्र-पति-नित्येच्छा-सिद्धं सर्वम् इदं श्रियः ॥ “In all four views, including that stated earlier, all this belonging to Śrī is established through the eternal will of her independent Husband.” अपि चैवं ‘न तस्येशे कञ्चन’ इ त दशर्तुनात् । आयर्यै श् चतु भंर् अप्य् एतै ः पत्याव् ऐश्वयर्तु- वश्रमः ॥ “And as the text says, ‘No one rules over him,’ the teachers in all four views repose sovereignty in the Husband.” Thus her inclusion among the nāras, beings connected with Nara, need not contradict her status as the principal goal in a manner dependent upon the Lord's will. Even when beings resemble one another in properties, their operations sometimes differ. Because all the activity of the Lord is undertaken with the pleasure of his beloved in view, there is no contradiction in saying that she too participates in those activities. When husband and wife undertake an act together in ordinary experience, it remains intelligible to ascribe primacy to the husband and even to describe the act simply as performed by him. Though the wife's subordinate status is dependent upon the understanding or will of the husband, it is appropriate to call that status established through the will of both, for it is equally desired by her. This is the line of reasoning by which the fourth position is concluded. The following further quotation summarizes it: यद्वैयम् ईशपत्नीत्वाद् ईशाना-वचनाद् अपि । विभूतिद्वय-शेषित्व-मात्रेणेश्वरकोटिता । गद्ये ऽस्याः नार-वर्गेषु पाठः पारार्थ्य-मात्रतः ॥ “Or, since she is the Lord's wife and since scripture calls her the ruling Lady, she belongs to the category of Īśvara through her lordship over the two realms alone; her inclusion among the nāras in the Gadya is solely through her existing for another's sake.”
+
+The fifth position: her subordinate status rests on the will of both (verses 147–150) This is the fifth position in the Catuḥślokī-bhāṣya. Because the two members of the divine couple are described in similar terms as possessing universal lordship, some maintain that her qualifying and subordinate status is brought about by the will of both, rather than solely by her Husband's will. A verse of the same chapter states: अन्योन्येच्छाविधातादि-निवृत्तौ तत्परत्वतः । एककण्ठ्यम् अशेषाणाम् आगमानां भवत्वि ॥ “When their wills never frustrate one another and they are devoted to each other, let the scriptural statements in their entirety speak with a single voice.” Further statements are cited: पञ्चस्व् एतेषु पक्षेषु कश्चिद् एकः प्रमाणवान् । सलक्ष्मीकस्य साम्राज्यं सर्वथा सुप्रतिष्ठितम् ॥ “Among these five positions one is supported by valid proof; the sovereign majesty of the Lord together with Lakṣmī is fully established in every case.” इहैवं क्वचिद् अंशे तु संशये ऽपि विपश्चिताम् । उपयुक्तांश-वैशद्याद् उपाय-फल-सम्भवः ॥ “Even if discerning people entertain a doubt concerning some detail here, the means and the result are possible because the elements relevant to them are clearly established.” अत्र स्वामित्व-सौलभ्य-फलदत्व-फलत्वतः । आनुरूप्येण सम्बन्धः श्रीपतौ दर्शितः श्रियः ॥ “Here the connection of Śrī with her Husband is shown according to their suitability, with regard to lordship, accessibility, being the giver of the fruit, and being the fruit.” The author sums up precisely this position in the verses beginning “Her existing for the Lord's sake …” and running through the comparison with the Vākyānvaya adhikaraṇa. The source also quotes subsequent root verses, beyond the present installment, to clarify the contrast: सिद्धान्तश् चरमः पक्ष इति भाष्यादि-वेदिनः । पतिर् एव जगद्धेतुः सर्व-पक्षेष्व् अथापि सः ॥ “Those acquainted with the commentaries and other authorities hold that the final position is the established conclusion. Yet in all the positions the Husband alone is the cause of the world.”
+
+पत्न्याः प्रीत्यै करोतीति सापि कारणम् इष्यते । श्रीर् अण्वी प्रथम-पक्षे , विभ्वी च त्रिषु सम्मता ॥ “Since he acts for his wife's pleasure, she too is acknowledged as a cause. In the first position Śrī is atomic, whereas in three positions she is accepted as pervasive.” द्वितीयादि-त्रिके ऽन्योन्यं जीवाद्याख्या-कृतेः यथा । गुणभावे पतीच्छावत् पत्नीच्छापि प्रयोजिका ॥ “In the three positions beginning with the second they differ in applying such names as jīva. In the question of her subordinate status, the wife's desire, like the Husband's, also operates as a cause.” उत नेति विवादस् तु त्रिक-पञ्चमयोर् मिथः ॥ “The dispute between the [earlier] three and the fifth is whether this is so or not.” The definition of Brahman as the entire cause of the world, which is restricted to the Husband in the fourth position, is also accepted in the fifth. Hence the words there that he possesses all sovereign power and has no equal or superior. The fourth position had explained her dependent position as established solely by the Husband's will, whereas the fifth introduces the distinctive assertion that it is established by the will of both. In the first four positions, explanations of her status as subordinate to the Lord are given; the fifth is introduced by rejecting the previous restriction to the Husband's will alone. Yet even in the fourth position it had been acknowledged that she too desired that arrangement: the line of exposition says that even when the wife's subordinate status depends on the Husband's intention, it can appropriately be described as established by both wills because it is equally desired by her. In the fourth view, however, the concluding statement still spoke of it as founded on the Husband's will alone. It is precisely that limitation which is displaced by the fifth view. The resemblance in the scriptural use of words such as “the Lord of all” is advanced as the reason for this fifth interpretation. Of the Supreme Lord we read: तमीश्वराणां परमं महेश्वरम् । “Him, the supreme great Lord of lords.” (Śvetāśvatara Upaniṣad 6.7.) एष सर्वेश्वर एष भूतपतिर् एष भूतपालः । “He is the Lord of all, the master of beings, the protector of beings.” (Bṛhadāraṇyaka Upaniṣad 4.4.22.) सर्वेश्वरेश्वरः कृष्णः । “Kṛṣṇa is the Lord of the lords of all.” (Harivaṃśa, as cited.) Of Śrī, too, statements are found: ु ोपे ता नत्यं तद्धमर्तुध मंणी । सवर्यै श्वयर्तुगण “She is endowed with every attribute of sovereignty and is eternally the possessor of the same attributes.” (Brahmapurāṇa, as cited.) अस्येशाना जगतो विष्णुपत्नी । “The wife of Viṣṇu is ruler of this world.” (Taittirīya Saṃhitā, as cited.) ू ानाम् । ईश्वरीं सवर्तुभत “The sovereign Lady of all beings.” (Śrīsūkta, as cited in the source.)
+
+The entire collection of statements cannot naturally be explained if her subordinate status is made dependent on the desire of Śrīpati alone. On the other hand, if one rejects her being a qualification or subordinate altogether, one contradicts statements such as: ह्रीश् च ते लक्ष्मीश् च पत्न्याव् । “Hrī and Lakṣmī are your consorts.” (Taittirīya Āraṇyaka 3.13.2, as cited.) And the passages “The wife of Viṣṇu is the ruler of this world,” “I am existence; I am the sense of I; I am enjoyment” (Pauṣkara Saṃhitā, as cited), “Śrī is inseparable from Viṣṇu,” “She is inseparable from Viṣṇu,” “Let one take refuge in me, the sole queen of the God of gods,” “In lordship, the Supreme Person, your beloved, is foremost,” and passages from the Rahasyatrayasāra concerning the designation of Śrī as a qualification in surrender. Other authorities explain that the śrīmat expression displays her natural status as an inseparable qualifier, and that the relation of wife to Husband implies her existing for him. The expression in the Stotraratna affirming that she belongs exclusively to Viṣṇu is also invoked. To deny this qualifying relationship is therefore to contradict the Vedas, Smṛtis, received tradition and the inspired sayings of the teachers. If one holds instead that Śrī's subordinate status is produced solely by her own will, the Lord's character as without an equal or superior would be contradicted. For on that hypothesis, just as the Lord could elect voluntarily to be subordinate to a devotee, Śrī could independently elect to become subordinate to him, and they would become absolutely alike. Her status as his wife and the other characteristics would be contradicted. But if, as established by scripture, her relation is produced by the will of both, neither problem arises. The Husband's will is accepted as an operative cause, so she does not become absolutely identical with him in rank. Her own willing also counts as an operative cause, so the declarations that she possesses all sovereignty are not contradicted. It is only if the relation were produced by another's will alone that these declarations of sovereignty would be contradicted—not if it is produced by the will of both. It should not be objected that, because she cannot govern her Husband, she lacks the complete sovereignty which must consist in governing everything other than oneself. The teacher's statement about the absence of mutual frustration of their intentions already answers that objection. The sovereignty intended for Śrī is not the ability to control every thing other than herself, since she cannot direct the Lord. It is the sovereignty consisting in the inability of an external will to frustrate her own will. Such sovereignty belongs without obstruction to Śrī: the Lord's will does not suppress hers, and she does not entertain a desire contrary to his will. The Lord likewise possesses sovereignty in this sense; Lakṣmī's will does not overcome his, and because their hearts are dear to each other and are in harmony, neither acts to defeat the other's will. Accordingly, the scriptural declarations of the universal sovereignty of Śrī are harmonious with one another. All of this is intended by the phrase “for scripture teaches full sovereignty for both.” This understanding of sovereignty was not adopted in the fourth position, which makes her subordinate status depend on the Lord's intention alone and thereby makes her will governable by his alone. The fifth position accepts the joint willing of the two and thereby establishes her sovereignty in the sense of not being governed by the will of another alone. The Gadyabhāṣya also describes such sovereignty, quoting “endowed with all the attributes of sovereignty.” Harmony of intention is shown in conduct: Rāma's behavior toward Guha and others, and Śrī's toward Trijaṭā and others, is a fitting example of gracious disposition. Since her intentions conform to what the Lord wishes, he does not oppose her will; nor does she wish what he opposes. None of this establishes an independence of the kind that would involve exercising every punitive and gracious act of government throughout the entire cosmos. Such a power of total cosmic administration is not being ascribed to her in these passages.
+
+Explanation of the root verses and their scriptural language (verses 145–147) The word indicating an alternative position in verse 145 announces the fourth view. She is the consort of the Lord, and scripture calls her īśānā. For instance, “the sovereign Lady of all beings” and “the wife of Viṣṇu is ruler of this world.” The feminine form can be explained grammatically, in names, as arising from the relation to a male, according to the grammatical rule concerning feminine names based on connection with a man. But that cannot suffice in the case of the Vedic statement itself, since the genitive “of all beings” would then have no proper syntactic connection. The feminine affix should there be interpreted according to the permitted range of grammatical usage. Even if the expression “the ruler of this world” is understood in one context as concerning Bhūmi, because Bhūmi herself is a manifestation belonging to Śrī, the statement must finally be understood in relation to her also. The teachers have expressed this point: since even Bhūmi is her manifestation, the statement terminates in Śrī. The words “through lordship over both realms alone she belongs to the category of the Lord” use “alone” to exclude the governing of the entire world through both punitive and gracious operations, as involved in every act of cosmic creation, maintenance and dissolution. This does not exclude her gracious governance of the world, her pervasiveness and consciousness, or her unconditional overlordship in the relevant sense. These are intended also, as shown by the mention of “beginningless” in the fundamental discussion. If this is so, how can she be counted among the nāras in the Gadya? The answer is that her inclusion there is solely because she exists for the sake of another. The explanation is supported by the teacher's statement that, even when the Lord is named “the Husband of Śrī,” the reference to her eternal devotion to his purpose reveals the glory belonging to her function. The words concerning her existing for the Lord's sake have been explained already; the argument now turns to the preference among the five views.
+
+Why the last of the five positions is adopted (verses 148–150) The statement that one position alone among the five has authority is intended to show that it is supported by proof. The evidence offered is that the positions are described in such a way that each prior position is displaced by the next. If that determines the matter, why does the Catuḥślokī chapter say that even discerning people may have doubts about some portions? The answer given is that the declaration of doubt concerns those unable to determine the matter, not discerning thinkers who can arrive at the determination. The latter, being able to decide it in the way stated, do not have such doubt. If it is asked how the fifth position can be known as authoritative merely because each former position is successively rejected, the reply is the general principle that where several positions are listed in this order, the final one must be accepted as authoritative. The next question is what establishes that principle. As proof the author cites the interpretative practice of the Vākyānvaya adhikaraṇa and its commentary. Three sūtras are introduced: प्रतिज्ञासिद्धेर् लिङ्गम् आश्मरथ्यः । “Āśmarathya says that the [indication] is because the initial proposition is established.” (Brahmasūtra 1.4.19.) उत्क्रमिष्यत एवम्भावाद् इत्यौडुलोमिः । “Auḍulomi says that it is because of the state which the [individual self] will attain after departure.” (Brahmasūtra 1.4.20.)
+
+अवस्थितेर् इति काशकृत्स्नः । “Kāśakṛtsna says that it is because of [the Lord's] abiding [within].” (Brahmasūtra 1.4.21.) In the Vākyānvaya adhikaraṇa, the three sūtras are found to set out opinions in which each succeeding position displaces the previous one. The commentary introduces the first of these in order to show how words referring to the jīva may nevertheless designate the Supreme Self. Āśmarathya thinks that the expression referring to the individual self designates Brahman as an indication of the truth of the proposition that by knowing one thing everything becomes known. The first view is then given as treating the individual self as an effect of Brahman and therefore as in some sense one with Brahman. That is supposed to account for the use of an individual-self word for the Supreme. Next comes Auḍulomi's explanation: the claim that the use of a word for the individual soul signifies Brahman because the soul is an effect of Brahman, and thereby sustains the proposition that knowing one brings knowledge of all, is not acceptable. The scripture says: न जायते म्रियते वा विपश्चित् । “The knowing self is neither born nor does it die.” (Kaṭhopaniṣad 2.18, as cited.) This establishes that the soul is unborn. The world is created so that souls may experience the results of their earlier deeds; otherwise the inequality of creation could not be explained. Furthermore, if the soul were an effect of Brahman, liberation would necessarily be a dissolution into the cause, like that of space and other effects, making injunctions to undertake means to liberation useless. If its return to the cause were like the destruction of a pot, liberation would also fail to be a desirable human end. The text says that the discussion of how the statements about origination and dissolution of the individual self may properly be understood will follow later. Scripture also says: एष सम्प्रसादो ऽस्माच् छरीरात् समुत्थाय परं ज्योतिर् उपसम्पद्य स्वेन रूपेण अभिनिष्पद्यते । “This serene self, rising out of this body, attains the supreme light and manifests in its own nature.” (Chāndogya Upaniṣad 8.12.3.) यथा नद्यः स्यन्दमानाः समुद्रे ऽस्तं गच्छन्ति नामरूपे विहाय, तथा विद्वान् नामरूपाद् विमुक्तः परात्परं पुरुषम् उपैति दिव्यम् । “As flowing rivers reach the ocean, leaving name and form behind, so the knower, freed from name and form, reaches the divine Person beyond the beyond.” (Muṇḍaka Upaniṣad 3.2.8.) Thus Auḍulomi is said to hold that the Supreme Self is designated by a term for the individual self on account of the individual self's future attainment of Brahman upon departure. But that view is then examined by Kāśakṛtsna and also rejected. The suggestion that the individual self's attaining the nature of Brahman after departure justifies the use of the jīva-word for Brahman cannot bear analysis. Is the individual self's prior difference from Brahman natural or imposed? If imposed, is it real or unreal? If it is natural, the becoming-Brahman cannot occur, because a distinction belonging to the essential nature cannot cease while that nature remains. If the essential nature itself ceases along with the difference, then, having ceased to exist, the individual self cannot become Brahman. The result would also be undesirable as liberation. This and other arguments refute Auḍulomi's position. Kāśakṛtsna's explanation is then established through the scriptural teaching that the Lord abides within every individual self as its inner ruler. The text cites: अनेन जीवेनात्मनानुप्रविश्य । “Having entered through this individual self as its Self.” (Chāndogya Upaniṣad 6.3.2.)
+
+य आत्मनि तिष्ठन् । “He who dwells within the self.” (Bṛhadāraṇyaka Upaniṣad 3.7, as cited.) यस्यात्मा शरीरं य आत्मानमन्तरो यमयति स त अन्तर्याम्यमृतः । “He whose body is the self and who inwardly governs the self—he is the immortal inner ruler.” ू ान्तरात्मा अपहतपाप्मा दव्यो दे व एको नारायणः । योऽक्षरमन्तरे सञ्चरन् यस्याक्षरं शरीरं यमक्षरं न वे द एष सवर्तुभत “He who moves within the imperishable, whose body is the imperishable, and whom the imperishable does not know—he is the inner Self of all beings, free of evil, the divine and only God, Nārāyaṇa.” (Subālopaniṣad 7, as cited.) अन्तः प्रविष्टः शास्ता जनानां सर्वात्मा । “Having entered within, he is the ruler of beings, the Self of all.” (Taittirīya Āraṇyaka 3.11.1.) Accordingly, Kāśakṛtsna teaches that the Supreme Self is denoted by terms for the jīva because the Lord resides as the Self within the individual self, which is his body. The author of the sūtras adopts Kāśakṛtsna's position. The verse's reference to the Vākyānvaya adhikaraṇa means precisely this: the final position is accepted there as proved, and by the same reasoning the fifth position is to be accepted in the present series. The commentator immediately adds, by way of clarification, that the fifth position continues to accept the earlier restriction of the defining character of Brahman as entire world-cause to the Husband alone. That point is then explained through the next root verse (151), which lies beyond the requested range: पतिर् एव जगद्धेतुः सर्व-पक्षेष्व् अथापि सः । पत्न्याः प्रीत्यै करोतीति सापि कारणम् इष्यते ॥ “In every position the Husband alone is the cause of the world; but since he acts for his wife's pleasure, she too is accepted as a cause.” The defining character of the Lord as agent of every cosmic operation, including punishment and mercy, belongs to Nārāyaṇa. Because Śrī is by nature solely gracious, she does not carry out punitive operations and cannot possess the complete collection of operations in exactly the same way. Her connection with gracious cosmic acts, and her capacity with respect to the works as a whole, are not contradicted by this statement. In the fourth and fifth positions, her qualifying relation enables one to speak of her participation, while the distinctive nature of the acts still requires their complete agency to be attributed to Brahman. The commentator then recalls scriptural and traditional statements about the Lord acting for her delight, including “looking upon her face,” “beloved, making the resolve for your play,” and “Hari acts for your pleasure.” The comparison of the fourth and fifth positions continues in the commentary beyond verse 150; the further root verses themselves belong to the next installment.
+
+Editorial note on the passage The clean recension of the manuscript begins the explanation of the five positions and continues into the discussion of verses 151–155 without a new textual break. The present installment translates the continuous exposition relevant to verses 141–150, including its anticipation of the next root verse, but the additional extended debate after the cited verses 151–155 is outside the numbered range requested. A source appendix accompanies the installment so that boundaries, variant readings and uncertain portions can be audited.
+
+Closing editorial status The new mūla verses 101–150 are all present with Devanāgarī and English translations. The commentary translation renders recoverable material in the supplied source and includes original Devanāgarī for identifiable citations. It is not yet unabridged in the portions where the Sanskrit– Tamil transcript is corrupt (particularly the long polemical passages around 101–112); there are also textual uncertainties in some root compounds. The audit appendix provides the source passage for comparison with a sound manuscript. The following continuation begins at manuscript verse 151.
+
+Continuation: Root verses 151–183 and Śrīśaileśa’s commentary This section concludes the supplied Puruṣakāra-mīmāṃsā. Numbering follows the manuscript transcript, not the online page’s sequence. No separately numbered verse 177 appears in the source; the online version shifts the last group by one. The translations are made from the transcript, checked against the root-verse reference where appropriate. Method: In each item the root text of Nārāyaṇa Muni appears in Devanāgarī, then its English translation. Śrīśaileśa’s Maṇidīpikā follows separately in connected groups where its exposition runs over multiple verses. A damaged reading is expressly marked and has not been invented.
+
+On the conclusion that the fifth position is authoritative. The preceding formulation declares: “There are five positions; one among them is supported by evidence. The sovereign dominion of the Lord together with Lakṣmī is firmly established in every respect.” It then says that, even if subtle doubt arises among learned persons about a particular aspect, knowledge of the essential matter suffices for attaining the means and its fruit. The author now recapitulates this discussion. In the Catuḥślokī-bhāṣya the first position regards Śrī as an atomic individual self; the next position, while retaining the term jīva, acknowledges Her pervasiveness; the middle view makes Her a distinct category from the insentient, the individual self and the independent Lord; and the fourth places Her in the category of sovereignty because of Her lordship over the two manifestations of divine possession. The fifth insists that the relationship of qualifier to principal, or the Wife’s status in relation to the Husband, is grounded in the wills of both, not exclusively in His will. The fifth is the one accepted here. It might be asked whether there is any legitimate reason to prefer one position when the earlier passage explicitly permits uncertainty. The answer is that the admission of uncertainty concerns those who cannot reach a definite conclusion; it does not mean that those able to ascertain the matter must remain uncertain. When several alternatives are stated in a sequence that successively overturns earlier positions, the last is to be received as the established conclusion. This is not an arbitrary method invented for the present subject. The commentators on the Brahma-sūtras employ it in the Vākyānvayādhikaraṇa. The three statements of Āśmarathya, Auḍulomi and Kāśakṛtsna are successively examined, and the last explanation is accepted. Therefore the same principle is applied to the five positions concerning Śrī. On the distinction between the fourth and fifth positions. The fourth position grants that Brahman’s defining characteristic of causality—the entire activity of creating, maintaining and withdrawing the universe—is found in the Husband alone. This assertion remains acceptable in the fifth position. The actual point of difference is not that Lakṣmī acquires an equal share of the activity of punishment or creation of hell. It is whether Her subordinate relation is established only by the Husband’s desire, or by the desire of both Husband and Wife. In the former formulation her subordination is explained from His will alone. In the latter it is accepted that She Herself wills the relation, while His will also remains determinative. The two wills are not opposed. Nor does the fifth position make it necessary to say that Lakṣmī performs all the cosmic operations that define Brahman. Even when two subjects possess qualities described in similar terms, their modes of action may differ. The scriptures do not teach that She undertakes the complete cosmic operation of combined grace and punishment. Her participation in operations of grace is acknowledged, but the comprehensive cosmic operation, taken as Brahman’s characteristic, belongs to the Lord. The fourth view also accepted the Wife’s concurrence; nevertheless it explained the relation primarily through His will. The fifth is advanced specifically to give its proper force to the testimonies concerning Her universal sovereignty. The scriptures describe the Lord as follows: तमीश्वराणां परमं महेश्वरम् । “Him, the supreme great Lord of rulers.” (Śvetāśvatara Upaniṣad 6.7.) एष सर्वेश्वर एष भूतपतिर् एष भूतपालः। “He is the Lord of all, the lord of beings, the guardian of beings.” (Bṛhadāraṇyaka Upaniṣad 4.4.22.) They also speak of Śrī: ु ोपे ता नत्यं तद्धमर्तुध मंणी। सवर्यै श्वयर्तुगण “Endowed with all the qualities of sovereignty, eternally possessing the attributes proper to Him.” [Quotation as transmitted and cited from the Brahma-purāṇa.] अस्येशाना जगतो विष्णुपत्नी। “The Wife of Viṣṇu, the ruler of this universe.” [Vedic quotation as transmitted.] ू ानाम् । ईश्वरीं सवर्तुभत “The sovereign of all beings.” [Quoted from the Śrī tradition.] This body of testimony cannot naturally be understood if Śrī’s status is reduced to a subordinate relation determined only by the Husband’s will. Conversely, to refuse altogether to accept a subordinate or qualifying relation would conflict with the statements describing Her as Viṣṇu’s Wife, including ह्रीश् च ते लक्ष्मीश् च पत्न्याव् (“Hrī and Lakṣmī are Your two wives”), with the descriptions of Her inseparability from Viṣṇu, and with the teachings concerning Her exclusive devotion and service to the Lord. The preceptors frequently explain that the term śrīmat, “possessed of Śrī,” expresses Her intimate relation as His inseparable qualifier. Both sets of testimony must be retained. If one accepted Her relation of subordination as arising from Her own will alone, another difficulty would result: one would imply a complete equality with the Lord that contradicts His unrivalled excellence and the established distinction between Husband and Wife. It would be like treating the Lord’s freely assumed service to His devotees and Her own voluntary service as rendering them identical in all respects. If, however, one accepts both wills as operative, the difficulties are avoided. The presence of the Husband’s will guards against unwarranted absolute equality; the presence of the Wife’s will safeguards the testimony to Her sovereignty. It is exclusive dependence upon another’s will, rather than a relation mutually willed, which would offend those sovereignty-statements. One may object: how can Śrī be said to possess comprehensive sovereignty when She cannot direct the Lord Himself? The teachers reply by speaking of the absence of mutual frustration of wishes. Sovereignty here does not mean that She has the power to impose a command upon the Husband contrary to His will. Rather, Her intention is unobstructed, including by Him, because no wish opposed to His arises in Her. So also His will is unobstructed by Her. Each is entirely pleasing to the other, and a harmony of wishes is maintained. Their freedom from conflicting intentions explains the authoritative statements about sovereignty without requiring that either exercise punitive control ु े द्विर्तुयोः—“because the statements concerning allover the other. The text therefore says: सवर्यै श्वयर्तुश्रत sovereignty concern both.” The Catuḥślokī-bhāṣya also employs the comparison with Rāma’s gracious intimacy with Guha and the Lady’s gracious intimacy with Trijaṭā. Such sāmya or correspondence is not identity in the Lord’s unique work of directing every part of the cosmos. The fourth view, treating the subordinate relation as wholly dependent on the Husband’s will, does not account adequately for the complete scriptural language about Her sovereign intent; the fifth does. The fifth does not ascribe to Her the Lord’s total government of the worlds through both punishment and grace. ू ानाम्
+
+On “the Wife of Viṣṇu” and “the sovereign of all beings.” In the expression ईश्वरीं सवर्तुभत (“sovereign of all beings”) and अस्येशाना जगतो विष्णुपत्नी (“the Wife of Viṣṇu, ruler of the world”), the feminine form is relevant. Grammatically one may explain certain feminine titles by their association with a male partner, but such a derivation does not itself exhaust the meaning of a Vedic declaration of sovereignty. The genitive expression “of all beings” must also be accounted for. Although one text may be read as speaking of Bhūmi, that would not sever its relation to Lakṣmī, since Bhūmi belongs to Her divine manifestation. The fourth position consequently describes Śrī’s placement within the category of īśvara by virtue of sovereignty over the two vibhūtis, not by ascribing to Her the entire punitive and gracious management of the world. The limiting word “only” is significant. Her supremacy over the worlds, omnipresence, consciousness, intrinsic lordship and activities of grace are accepted; the divine Husband’s complete cosmic action is not transferred to Her. Why, then, is Śrī included among the nāras in certain expositions of the Gadya? The answer given is pārārthya, existing for the sake of another. Her inclusion in that class indicates Her eternal orientation toward the Lord, not that She is of the same lowly standing as a bound individual self. “The Husband of Śrī” names the one to whom that permanent orientation belongs. Thus the fifth position retains divine sovereignty, inseparability and Her eternally accepted relationship of service together. On the pattern of progressive answers in the Brahma-sūtras. How do we know that the last of several positions is to be accepted? In the Vākyānvayādhikaraṇa one reads the three sūtras: प्रतिज्ञासिद्धेर् लिङ्गम् आश्मरथ्यः। “Āśmarathya holds that there is an indication serving to establish the initial proposition.” (Brahmasūtra 1.4.19.) उत्क्रमिष्यत एवम्भावाद् इत्यौडुलोमिः। “Auḍulomi [holds that it is] due to the future attainment of such a state.” (1.4.20.) अवस्थितेर् इति काशकृत्स्नः। “Kāśakṛtsna [holds that it is] because of indwelling.” (1.4.21.) Āśmarathya’s proposal explains the use of words denoting the individual self for Brahman on the ground that the individual is an effect of Brahman. The commentator points out the difficulty: the self is declared unborn and undying (न जायते म्रियते वा विपश्चित् ), and the creation of differentiated beings follows past karma. If the individual were produced as a pot is produced, liberation would become the destruction of a produced effect; if it inevitably merged back into its material cause, prescribed means to liberation would be pointless. An account of the self’s origin and dissolution would also need to explain the numerous texts concerning the self’s persistence. Auḍulomi instead takes the designation to refer to the self’s future acquisition of Brahman’s state. But a question arises: is the self’s difference from Brahman intrinsic or adventitious? If intrinsic, the difference cannot cease while the self continues to exist. If the very self is destroyed together with that difference, there is no surviving self to attain Brahman, and liberation would be no desirable human end. The alternative still demands explanation.
+
+Kāśakṛtsna explains the expressions by the presence of Brahman as the inner self of the individual self, which is His body. This fits declarations such as: अनेन जीवेनात्मनानुप्रविश्य। “Entering [these] through this living self.” (Chāndogya Upaniṣad 6.3.2.) यस्यात्मा शरीरं य आत्मानमन्तरो यमयति। “Whose body is the individual self, and who governs the self from within.” [From the Antaryāminbrāhmaṇa.] The source also adduces the Subāla Upaniṣad and the Vedic expression अन्तः प्रविष्टः शास्ता जनानां सर्वात्मा (“having entered within, the ruler of people, the Self of all”). Therefore the root teacher adopts the position of Kāśakṛtsna as the adequate conclusion. In exactly this sense, the final alternative in the present dispute over Śrī is to be taken as authoritative. On verse 151: “the Husband alone is the cause.” Śrīman Nārāyaṇa alone possesses as a distinctive characteristic of Brahman the comprehensive causality of the world. The Wife, who is His qualifier and whose nature is wholly gracious, does not undertake the whole cosmic operation embracing both punishment and beneficence. Yet Her participation in the gracious part of creation is not thereby denied; neither is Her capacity for such action. In all five positions the defining universal causality rests with the Husband. In the fourth and fifth, because She is acknowledged as His qualifier, it is appropriate to speak about Her association with cosmic activity, understood in accordance with Her actual nature. In the positions that do not acknowledge Her as such a qualifier, that particular explanation is not attempted. The phrase “since He acts for the Wife’s pleasure, She too is a cause” explains a different sense of calling Śrī a cause. The Lord undertakes His divine play in Her presence and for Her delight. The traditional quotations include: यस्या वीक्ष्य मुखम् । “Having looked upon Her face …” [Śrīstava, opening verse.] देवि ते विहृतये सङ्कल्पमानः प्रियः। “O Goddess, Your Beloved resolves to act for Your enjoyment.” Thus the action belongs to Him, yet Her delight is one reason for it. Causality of this kind is not the same as being the autonomous performer of the entire cosmic operation. On verses 152–154: the differing classifications. In the first position Śrī is classified as an atomic individual self. The argument appeals to the ordinary scriptural connection between individuality and atomic size; testimony to Her all-pervasiveness is treated as indicating Her presence through numerous forms. In the second position the word jīva is retained, but it is argued that declarations of atomicity do not necessarily cover every possible self. Such statements may refer specifically to bound selves, while the full extent of a released self’s knowledge can account for descriptions of pervasiveness. The argument then distinguishes an all-pervading Śrī from the ordinary selves without abandoning the designation jīva. The third position refuses to classify Her either as insentient matter, the ordinary individual soul or the independent Lord: consciousness excludes the first, all-pervasiveness excludes the second, and dependence upon the Lord excludes the third. It therefore posits a middle category. The fourth position accepts Her pervasiveness but places Her in the īśvara-category, particularly in view of Her sovereignty over the universe, while preserving the Lord’s comprehensive sovereignty and the fact that Her power is derivative. The classifications differ although some of the properties admitted by the rival views overlap. Concerning the fourth position, Śrī’s power of controlling all things may refer to capacity, as opposed to exercise of all acts of government, or to Her actual gracious control. The teacher’s earlier statement शक्तिः श्रियो ऽस्तु नेच्छा (“Let there be capacity in Śrī, but not the will [to punish]”) is germane. The distinguishing quality of this position is explained as dependent on the independent Husband’s eternal will. The fifth position, by contrast, maintains the combined relevance of both wills. The fourth and fifth therefore differ over the interpretation of guṇabhāva rather than over whether the Husband’s unique total operation remains His. The source remarks that the first position’s claim about Śrī’s atomicity has especially poor evidential standing. The second, third and fourth differ in their use of the designations jīva, “middle category,” and īśvara. The fifth is preferred both because it better accommodates the full range of cited statements and because it preserves the distinct roles of the divine couple without contradiction. The conclusion is that the Wife’s association with the Husband as His qualifier is both a relation of service and a relationship upheld by both their wishes. Response to a later objection concerning the Nyāyasiddhāñjana. Some maintain that the teacher’s words “with Śrī there is eternal marriage” do not really establish the character attributed to Her here. The commentary replies that the cited text must be read carefully. When the Nyāyasiddhāñjana says that Brahman alone, whose body consists of subtle conscious and unconscious entities, becomes qualified by their gross condition, it is explaining the relation of cause and effect and the body–soul relationship. The derivative or effect-condition ascribed to everything apart from Brahman applies in distinct ways; in no case is this by itself a declaration that Lakṣmī lacks the sovereignty proclaimed by the scriptures. Just as the bound and liberated differ while being dependent on the Lord, Her status as His body is consistent with Her lordship in relation to the world. The particle तु (“but”) in “with Śrī, however, [there is] marriage” underscores a distinction. Although the Lord is the soul and She is His body, Her standing cannot simply be assimilated to all other dependent things. Her qualities of spousal correspondence, grace and the sovereignty established by revelation are to be understood together. Being an effect in the sense of dependent bodily existence in relation to the Lord does not preclude lordship in relation to the world. If the cited passages declaring Her the ruler of beings were overridden merely by an inference from dependence, the inference would improperly prevail against the scriptural testimony. The passage is instead concerned with how the relationship is to be reconciled, not with cancelling either side of it.
+
+Editorial limitation for this commentary group: The prose above translates the connected, substantially legible exposition in the original transcript around the closing five-position discussion. Some recurring quotations from earlier commentators and duplicated objections have been consolidated where they repeat the same Sanskrit content. This is not a certified word-for-word rendering of every sentence in the long source block; the complete original transcript is preserved in the appended textual record.
 </details>
 
 </details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
-<details><summary>मणिदीपिका - अवतारिका</summary>
+<details><summary>श्रीशैलेशः - अवतारिका</summary>
 
 इत्यतः अत्यन्त निकृष्टैश्वर्य्य-मात्रप्रदत्वमिति निराकरणवत् सर्वप्रकार साम्योचितिरपि आचार्यैरेव समीचीनयोक्तिविभक्तिभिः निशकृतेत्याह –
 </details>
@@ -7875,6 +8408,11 @@ ivva ṟigaḷil īśvar nudaiyā upāyabhāv ttukku upaukta ṅgaḷāṉavai p
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+With arrows of reasoning he subdued the disputants’ outcry, their extravagant assertion of equality in every respect, their reliance on such expressions as “giver of wealth,” and their penchant for inventing interpretations of names. [The transcript is corrupt in the first two lines.]
+</details>
+
 <details><summary>मूलम्</summary>
 
 व्याक्रोशनिकोर्विमितं सर्वं साम्य विकल्पकम्।  
@@ -7882,7 +8420,7 @@ ivva ṟigaḷil īśvar nudaiyā upāyabhāv ttukku upaukta ṅgaḷāṉavai p
 शमयामास विमत-कथकानां न येबुधः॥१५६॥
 </details>
 
-<details><summary>मणिदीपिका</summary>
+<details><summary>श्रीशैलेशः</summary>
 
 इति
 
@@ -7925,11 +8463,16 @@ ivva ṟigaḷil īśvar nudaiyā upāyabhāv ttukku upaukta ṅgaḷāṉavai p
 ब्रह्महो च पुराणे “तन्नामान्येवं पठ्यन्ते – “सकृद्विभ्रता सर्वां स्तिमुमुक्षभिरधि श्रिणी” “भवभङ्गपहारिणी” “वरनिर्वाणदायिनी” “ज्योतिमय-मृतावाप्ता” इत्यादिना शेषेश्वर्यमात्रप्रदत्व निराससिद्देः इति।
 </details>
 
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+Verse 156. The conclusion already reached puts an end to several opposed manners of speaking about the Goddess. There is, first, the disparaging assertion that, since words for radiance, tranquility, devotion and the like are sometimes applied to Her, She must be an unconscious quality or property. This is the “denigration” criticised in the verse. There is, second, the boast of an equality in every single respect. That excess suppresses the restrictions imposed by the scriptural texts on the correspondence between the Lord and His Wife. Third, there is the habit of making up explanations of names such as “giver of wealth,” interpreting them as though She could bestow nothing beyond ordinary prosperity. Such interpretations do not adequately honour the declarations of Her gracious activity. The arrows by which the teacher ends these disputes are reasoned explanations compatible with scriptural usage. The expressions addressing Her as a conscious Person and the texts which make Her the Lord’s inseparable qualifier are contrary to the claim that She is insentient. The words तस्य शक्तिद्वयं तादृग् (“His two powers are of that kind”) are among the passages requiring interpretation. The correspondence asserted through them is to be explained consistently with the known distinction between divine Husband and Wife, rather than understood as cancelling that distinction. The traditional maxim reads: अत्यन्तं साम्यम् अप्य् अस्यां दृष्टान्त-स्वरसागतम् । स्थाप्यं नियत-निर्बाध-पत्नीत्वाद्य्-अविरोधतः ॥ “Even the very close similarity suggested by the natural sense of the comparison must be established without contradicting the fixed and unobstructed status of Wife and related attributes.” [Quotation as recoverable from the earlier discussion.] For otherwise nothing would remain of the difference between their respective positions. The argument does not deny the Goddess’s ability to bestow liberation: it denies that Her mode of granting it can be assimilated in every respect to the Lord’s unique autonomous activity. A citation associated with the Sātvata tradition speaks of crossing the ocean constituted by the three guṇas through meditation upon Viṣṇu, and the Svāyambhuva text calls Lakṣmī giver of all desires, a deliverer from the ocean of saṃsāra, and quick to be pleased. Such expressions are taken as testimony to the real efficacy of Her grace, not merely to a capacity to give money. The transmitted wording of the Sātvata quotation is badly disturbed; the complete transcript is retained in the textual record.
+</details>
+
 </details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
-<details><summary>मणिदीपिका - अवतारिका</summary>
+<details><summary>श्रीशैलेशः - अवतारिका</summary>
 
 अत्र सर्वसाम्यमाचार्याणामप्रनिराचिकनिर्निमित्तत्वत्र चापकान्तरम्यस्तीरमाह –
 </details>
@@ -7946,6 +8489,13 @@ ivva ṟigaḷil īśvar nudaiyā upāyabhāv ttukku upaukta ṅgaḷāṉavai p
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+**(157)** Let the learned behold here the single essential teaching of the Catuḥślokī: therein the fitting correspondence of the divine Couple has been explained.
+
+**(158)** If an inquiry is undertaken into the view of the noble teachers of Vedānta, beginning with the introductory benediction—[the verse is transmitted as a half-verse].
+</details>
+
 <details><summary>मूलम्</summary>
 
 चतुःश्लोकी सारमेकं पञ्चतत्त्वत्र विभितः।  
@@ -7954,7 +8504,7 @@ ivva ṟigaḷil īśvar nudaiyā upāyabhāv ttukku upaukta ṅgaḷāṉavai p
 नान्दीमारभ्य जिज्ञासा त्रय्यन्तार्थं मते यदि॥158a,b॥
 </details>
 
-<details><summary>मणिदीपिका</summary>
+<details><summary>श्रीशैलेशः</summary>
 
 इति
 
@@ -7967,11 +8517,20 @@ ivva ṟigaḷil īśvar nudaiyā upāyabhāv ttukku upaukta ṅgaḷāṉavai p
 चतुःश्लोकी सारे – चतुःश्लोकी तात्पर्ये निर्णीथकवाक्ये-द्वयोयोः दम्पत्योरानुरूप्येण निरूपितम्। निर्णीयक वाक्यानु- ‘अत्र स्वामित्त्व सौलभ्य फलदत्व फलवत्वात्। आनुरूप्येण सम्बन्धञ्च श्रीपतो दर्शितः श्रिय” इति। अत्र श्लोके – आनुरूप्य प्रकारः। प्रागेव प्रदर्शितो-ऽस्माभिः। श्रीचीमित्यनेन एवमानुरूप्यवर्णनं सर्व-साम्यपक्षे न घटते। तदाहि निखिलजगत्कारणत्वोपायत्व-मोक्षप्रदत्वादिभिरहिं आनुरूप्यं वक्तव्यम्। तथाऽप्राप्तिवाद्-नात्। उक्तरीत्यैव प्रतिपादनात्। सर्वप्रकार साम्याचार्या-णामनभिमतमिति निश्रीयत इति भावः।
 </details>
 
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+Verses 157–158. If one wishes to investigate the true position of the Vedāntic teachers, the inquiry should begin from the benediction and follow the principal discussion to the summary of the Catuḥślokī. Its decisive expression reads: अत्र स्वामित्व-सौलभ्य-फलदत्व-फलत्वतः ।
+
+आनुरूप्येण सम्बन्धः श्रीपतौ दर्शितः श्रियः ॥ “Here the relationship of Śrī to the Lord of Śrī is shown in fitting correspondence, with reference to sovereignty, accessibility, bestowal of the fruit and being the fruit.”
+
+The author has already explained the several ways in which that correspondence operates. The word ānurūpya does not mean identity in the Lord’s complete creation, independently undertaken meanship, punitive government and the whole operation of bestowing liberation. It signifies fitness of relation in accordance with their distinct natures and offices. To make it stand for absolute equality would contradict the very interpretation which the authorities give. This summary answers the question whether total identity of status is intended.
+</details>
+
 </details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
-<details><summary>मणिदीपिका - अवतारिका</summary>
+<details><summary>श्रीशैलेशः - अवतारिका</summary>
 
 ननु पूर्वाचार्यैः जगत्कारणत्वादैक कण्ठ्य-वर्णनादाचार्य्योक्तरीत्या प्रियः साम्यकथनं निरासः कथं भवेदित्यत आह-
 </details>
@@ -7986,16 +8545,26 @@ ivva ṟigaḷil īśvar nudaiyā upāyabhāv ttukku upaukta ṅgaḷāṉavai p
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+We bow to the radiant Couple who depend on none for their auspiciousness, who are the cause of auspiciousness for others, who are the source of the universe, and who, although a pair, have no rival.
+</details>
+
 <details><summary>मूलम्</summary>
 
 “अनन्याधीन कल्याण-मन्यं सङ्कोकारणाम्। जगन्निनिदानमद्वन्द्वं द्वन्द्वं वन्दामहे महः॥१५९॥
 </details>
 
-<details><summary>मणिदीपिका</summary>
+<details><summary>श्रीशैलेशः</summary>
 
 निदामिति नास्त्यासतोऽपारितम्।
 
 [[P367]]
+</details>
+
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+Verses 159–160. Someone may object that earlier masters have praised the divine Couple together as the source of the world. Indeed, a traditional benediction describes the glorious Pair as the cause of auspiciousness and the origin of the worlds, while another authoritative expression speaks of the world’s one source. Neither testimony is to be discarded. The first can be explained through Lakṣmī’s participation in the Lord’s gracious action and His acting in harmony with Her, and, more indirectly, through Her prompting or being the occasion for His activities. The second, which speaks of the one source, refers to the Lord as possessor of Brahman’s defining complete causality. The two are reconciled by the principles already developed, without attributing to the Mother the punitive portion of cosmic rule.
 </details>
 
 </details>
@@ -8008,12 +8577,17 @@ ivva ṟigaḷil īśvar nudaiyā upāyabhāv ttukku upaukta ṅgaḷāṉavai p
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+Yet an authoritative statement says that there is one sole origin of the worlds. The reconciliation of this and the other expression is plain from the reasoning already given.
+</details>
+
 <details><summary>मूलम्</summary>
 
 तस्य चान्यस्य निर्वाहो व्यक्तं पूर्वोक्तनीतिभिः॥१६०॥
 </details>
 
-<details><summary>मणिदीपिका</summary>
+<details><summary>श्रीशैलेशः</summary>
 
 इति।
 
@@ -8022,11 +8596,16 @@ ivva ṟigaḷil īśvar nudaiyā upāyabhāv ttukku upaukta ṅgaḷāṉavai p
 इयता प्रबन्धेन पत्न्याः पतिवद्देहिकत्वमस्ति नेति निष्कृष्ट्य प्रतिज्ञातं श्रीतत्त्वनिरूपणामाचार्य-हृदयनुसारेण सम्यक् कृतम्। इदानीमेवं विध श्रीतत्त्व-निरूपणस्याचार्यसिद्धान्तानुशोधनो, लोकाचार्य-प्रबन्धेषु दर्शनात्।
 </details>
 
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+Verses 159–160. Someone may object that earlier masters have praised the divine Couple together as the source of the world. Indeed, a traditional benediction describes the glorious Pair as the cause of auspiciousness and the origin of the worlds, while another authoritative expression speaks of the world’s one source. Neither testimony is to be discarded. The first can be explained through Lakṣmī’s participation in the Lord’s gracious action and His acting in harmony with Her, and, more indirectly, through Her prompting or being the occasion for His activities. The second, which speaks of the one source, refers to the Lord as possessor of Brahman’s defining complete causality. The two are reconciled by the principles already developed, without attributing to the Mother the punitive portion of cosmic rule.
+</details>
+
 </details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
-<details><summary>मणिदीपिका - अवतारिका</summary>
+<details><summary>श्रीशैलेशः - अवतारिका</summary>
 
 प्रकाशनन्तरेण दर्शनास्य विशेषरूप-रूपत्वतया, दर्शनभेदः स्यादित्यतः प्रायेण लोककण्ठ्य-संभवेन मोक्षनाथ इत्यत आह-
 </details>
@@ -8041,6 +8620,11 @@ ivva ṟigaḷil īśvar nudaiyā upāyabhāv ttukku upaukta ṅgaḷāṉavai p
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+Learned persons should generally recognise harmony between the composition of Lokācārya and the Vedāntic Essence, as accepted by those who know the works.
+</details>
+
 <details><summary>मूलम्</summary>
 
 लोकाचार्य-प्रबन्धस्य  
@@ -8049,7 +8633,7 @@ ivva ṟigaḷil īśvar nudaiyā upāyabhāv ttukku upaukta ṅgaḷāṉavai p
 ग्राह्यं ग्रन्थस्य सम्मतम्॥१६१॥
 </details>
 
-<details><summary>मणिदीपिका</summary>
+<details><summary>श्रीशैलेशः</summary>
 
 इति।
 
@@ -8116,11 +8700,18 @@ maḷiruppadu. अत्र व्याख्यानां श्रीसू
 aparādh ttāle nigrah ttai uṇḍakki vilakkināṅgil avan paṇṇugira prapattiprasād me yāgaveṇum.” इत्यत्र तेषां तात्पर्यमिति देशिकानां हृदयम्। तत्र दोषा-नुद्भावनात् एवमशङ्कापि – सिद्धोपाय प्रपत्तिमात्रं सम्बन्धज्ञानमात्रं चित्त समाधानमित्यादिषु यथाश्रुते दोषप्राप्त्यक्तं कर्तव्य प्रदान लक्षणोपायपरत्वर्णनाच्च एककण्ठ्यासिद्धि रित्यापि द्रष्टव्यम्।
 </details>
 
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+Verse 161. This completes the proposed examination of the Goddess’s nature, undertaken in order to decide whether She possesses precisely the same standing as Her Husband. It has been explained according to the teacher’s intention. But a further question arises: the works of Lokācārya are sometimes worded differently from those which present the essence of Vedānta. Does that imply a genuine difference of doctrine? The verse says that the learned should ordinarily recognise agreement in their intended conclusions, as is fitting for works received from reliable masters. “Ordinarily” does not license forcing every sentence to mean precisely the same thing in every context; it calls for attention to their aims and the relevant circumstances.
+
+Verse 162: abandoning dharmas. The command to abandon other dharmas could be misunderstood as an injunction to abandon righteousness and perform unrighteousness. Such an interpretation is impossible: the imperative is not a command to commit sins. The discussion mentions the several sorts of abandonment—abandonment of reliance on other means, abandonment of the conceit of independent agency, and abandonment of rites considered as autonomous means to the fruit. A saying ascribed to a teacher of the Vaṅgi lineage supplies an anuvāda interpretation: the text may restate what follows from accepting the accomplished means, rather than institute a new action of wrongdoing. A Tamil teaching cited here asks why the Veda previously enjoins difficult means if those are now to be relinquished. The explanation is compared to tying a piece of wood to a wandering animal so that it cannot continue roaming unchecked. For a person wandering in the pride of “I” and “mine,” arduous disciplines may weaken those defects and occasion true recognition of dependence upon Bhagavān. Once that knowledge has arisen, the disciplines need not continue to be treated as selfsufficient means to liberation. The commentary distinguishes entering religious acts as kainkarya from treating them as independent saving causes. Knowledge reveals the soul’s proper nature, devotion is accompanied by loving attachment, and surrender follows the comprehension of its own true meaning. The same passage discusses an act of acceptance by mind, speech and bodily deed. Although the three instruments may all serve as means of expressing acceptance, the determination of the mind is central in a teaching about the self whose nature is consciousness and bliss. The author compares a mental acceptance accompanying surrender with verbal and physical expressions which need not be equally essential in every relevant passage. The original Tamil transcription at this point is discontinuous and has repeated fragments, so individual clauses cannot be assigned securely to one quoted teacher. On non-obstruction and the accomplished means. Another quoted passage appears to make the soul’s sole contribution simply “not obstructing” the Lord’s protective activity. The commentary warns against taking this at face value as if the dependent soul could positively prevent the independent Lord from saving. If the soul obstructed the Lord through offences deserving punishment, then the removal of those obstructions would itself require His gracious dispensation; if it obstructed by its own attempt at self-protection, the statement would have to explain why saving action does not occur even where such self-protective activity is absent. A passage from the teachers is cited in mixed Tamil and Sanskrit to this effect. Thus “not obstructing” is to be explained in the context of accepting the accomplished means, not imagined as a superior power of resistance vested in the dependent soul. This makes it possible to reconcile the different teachers without surrendering the sovereign saving role of Bhagavān.
+</details>
+
 </details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
-<details><summary>मणिदीपिका - अवतारिका</summary>
+<details><summary>श्रीशैलेशः - अवतारिका</summary>
 
 एवं देशिकाचार्य-प्रबन्धयोरविरुद्ध तात्पर्य वर्णन प्रयासेनापि किमर्थमैक-कण्ठ्यं ग्राह्यं, इत्यत आह –
 </details>
@@ -8135,6 +8726,11 @@ aparādh ttāle nigrah ttai uṇḍakki vilakkināṅgil avan paṇṇugira prap
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+This is fitting, because the intention of authoritative treatises may be expounded as harmonious. One need not give a mutually consistent interpretation of statements made by unreliable persons.
+</details>
+
 <details><summary>मूलम्</summary>
 
 युक्तम् आप्तप्रबन्धानाम्  
@@ -8142,7 +8738,7 @@ aparādh ttāle nigrah ttai uṇḍakki vilakkināṅgil avan paṇṇugira prap
 न कार्यानाप्त-वाक्याना-भविस्द्र्धार्थ वर्णना॥१६३॥
 </details>
 
-<details><summary>मणिदीपिका</summary>
+<details><summary>श्रीशैलेशः</summary>
 
 ओम्प्रणीत प्रबन्धनां परस्परविरोधे प्रतीयमाने ऽविरुद्धार्थ वर्णनादेकार्थ पर्यवसान लक्षणमैक्यं गृहीतुं युक्तम्। अनाप्त प्रणीत प्रबन्धानां तु विरोधो प्रतीयमाने अविरुद्धार्थ वर्णनया एकार्थ पर्यवसान लक्षणमैक्यं न ग्राह्यम्। किन्तु प्रामाण्यात् बात्क्यवत्वमेव तेषाभिति आचार्याचार्य लोकाचार्य प्रबन्धयो रविरोधेऽपि स्वभावप्राबन्-
 
@@ -8159,11 +8755,16 @@ aparādh ttāle nigrah ttai uṇḍakki vilakkināṅgil avan paṇṇugira prap
 [[P376]]
 </details>
 
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+Verses 163–164: interpreting authoritative statements. When two treatises written by reliable persons seem to disagree, one may explain their intended meanings in a manner that makes them consistent. Such reconciliation is legitimate because both are accepted as sound testimony, and apparent conflict may result from differences of perspective, context or purpose. This rule does not require that statements by untrustworthy authors be rescued by inventing unlikely meanings. If one statement is uncertain and another is definite, the definite statement should have priority. In examining the present teaching, therefore, the commentator seeks the meaning intended by the masters instead of insisting on a crude and contradictory reading of isolated expressions.
+</details>
+
 </details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
-<details><summary>मणिदीपिका - अवतारिका</summary>
+<details><summary>श्रीशैलेशः - अवतारिका</summary>
 
 वाक्ये विरोधो सति, अविरुद्गत्यात्पर्य वर्णनेन श्लोक समर्थनात् लोकाचार्याणामभिमतं मुखरूढम् “इति तद्यबन्ध्याचार्य-प्रबन्धयो रैककण्ठ्यमेव वक्तव्यमित्यस्मत् स्वामिभिर्भावः अत्रेदभिमितम्-
 </details>
@@ -8178,22 +8779,34 @@ aparādh ttāle nigrah ttai uṇḍakki vilakkināṅgil avan paṇṇugira prap
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+When statements of reliable authorities appear to conflict, their difference in standpoint provides the resolution; where an uncertain statement conflicts with a definite one, the uncertain statement is set aside.
+</details>
+
 <details><summary>मूलम्</summary>
 
 आत्मवाचो विशेषे स्यात् दृष्टभेदार्थ वाग्गिनां।  
 अनिश्चिताद् वाक्येनं निश्चिते श्च्यादनादरः॥१६४॥
 </details>
 
-<details><summary>मणिदीपिका</summary>
+<details><summary>श्रीशैलेशः</summary>
 
 इति।
+</details>
+
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+The commentary refers again to the Carama-śloka and the distinction between surrender as applicable to various ends and surrender as directed specifically to liberation. A passage quoted from the Rahasyatrayasāra refers to the inability to perform extremely difficult means and to Bhagavān’s being Himself the saving means for the distressed. This does not force every instance of surrender to be an adjunct of bhakti-yoga: a general act of surrender can be illustrated with reference to the special case of liberation, and the difference between the object of desire and the spiritual stage of the practitioner must be preserved. The passage closes by calling for reconciliation according to intended meaning rather than superficial wording.
+
+Textual notice: The cited Tamil speech has been transliterated inconsistently in the upload, with conflated words and repeated clauses. Where an individual utterance cannot be segmented confidently, it has not been represented as a literal quotation in English. The original source is reproduced in the closing textual record.
 </details>
 
 </details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
-<details><summary>मणिदीपिका - अवतारिका</summary>
+<details><summary>श्रीशैलेशः - अवतारिका</summary>
 
 प्रकृते तथत्यमितेषु गद्यगीतातन्त्रभाष्ययोः प्रपत्ति स्वातन्त्र्यादित्व प्रतिपादकयोः परस्पर विरुद्धतया प्रतीयमानयोः समानकण्ठकयोराचार्योक्तमैककण्ठ्यनिर्वाहे दर्शयितुं प्रकारान्तरेणान्यैरूक्तं निर्वाहं दर्शयति।
 </details>
@@ -8210,7 +8823,7 @@ aparādh ttāle nigrah ttai uṇḍakki vilakkināṅgil avan paṇṇugira prap
 +++(साधनान्तराभाववद्-)+++ आर्तोपच्छन्दनं गद्यं  
 केचिद् आहुर् विपश्चितः ।  
 गीतान्त-भाष्यम् अन्ये तु  
-*वदन्ति** +++(भक्ति-समर्थ→)+++ पर-रञ्जनम् ॥१६६॥+++(5)+++  
+**वदन्ति** +++(भक्ति-समर्थ→)+++ पर-रञ्जनम् ॥१६६॥+++(5)+++  
 
 तात्पर्यार्थाविरोधेन  
 नात्रैकेनान्य-बाधनम् ।  
@@ -8229,6 +8842,19 @@ aparādh ttāle nigrah ttai uṇḍakki vilakkināṅgil avan paṇṇugira prap
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+**(165)** Since the Gadya and the commentary at the end of the Gītā appear to teach respectively principal status and subsidiary status, one of the two would have to be rejected—so the objection runs—for the apparent conflict is clear.
+
+**(166)** Some scholars say that the Gadya is the entreaty of one distressed; others say that the commentary at the end of the Gītā was written to please others.
+
+**(167)** Since their intended meanings do not conflict, neither here cancels the other. The soundness of the evidence permits this synthesis of the Gadya and the commentary.
+
+**(168)** Those whose understanding is disturbed may call the Gadya a distressed supplication and the commentary an effort to please another; let them instead become satisfied through the evidence. [The second half is poorly transmitted.]
+
+**(169)** The import of the final verse is that for whatever desired end a person grieves over the great difficulty [of other means], “I Myself am that [means] for him in each case.” [Reading uncertain.]
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -8258,7 +8884,7 @@ aparādh ttāle nigrah ttai uṇḍakki vilakkināṅgil avan paṇṇugira prap
 चरमश्लोक-संग्रहः” ॥१६९॥
 </details>
 
-<details><summary>मणिदीपिका</summary>
+<details><summary>श्रीशैलेशः</summary>
 
 इति।
 
@@ -8285,11 +8911,18 @@ aparādh ttāle nigrah ttai uṇḍakki vilakkināṅgil avan paṇṇugira prap
 निर्बाणार्थतया गीतातन्त्रभाष्ये उदाहृतिः। गद्ये तु प्रातिविशेषे समस्त प्रतिबन्धक निर्बाणार्थतायोगादितिरेके नोभयोरन्यथोः परस्परविरोध इति सिद्धम्।
 </details>
 
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+The apparent conflict between the Gadya and the Gītā commentary (verses 165–169). Another interpreter proposes a way of reconciling two authoritative statements about surrender which, taken superficially, may seem incompatible. The Gadya appears to grant surrender the character of an independent or principal means. The exposition of the concluding verse of the Gītā, on one reading, seems to speak of it as a subsidiary element within another spiritual discipline. If these interpretations were genuinely contradictory, an opponent argues, one would have to reject one of the texts. The verse states the objection before giving the answer. Some scholars try to escape by saying that the Gadya is nothing more than an appeal made by someone in distress and is therefore not authoritative evidence for surrender’s independent meanship. Others take the opposite course: they treat the Gītā commentary as language intended merely to conciliate those attached to the discipline of devotion, rather than as doctrinal evidence for surrender’s subordinate character. But this procedure is unsatisfactory. Both works are accepted as authoritative; a perceived conflict does not justify dismissing either one as a plea made under the pressure of emotion or as flattery of another party. The correct course is to establish the meanings actually intended by their author, according to context and the force of other scriptural evidence. The point is expressed by तात्पर्यार्थाविरोधेन नात्रैकेनान्य-बाधनम् : “Because there is no contradiction in their intended meanings, one is not annulled by the other.” It is the strength of the independent testimony that makes such reconciliation obligatory. The commentary’s transmitted wording of the verse about the “distressed appeal” is itself damaged, especially in a parenthetical reference to a desire to please proponents of bhakti; the distinction between the two attempted dismissals remains intelligible. The Gītā includes several kinds of approach by those who worship the Lord. Surrender can be considered both with reference to a general spiritual turning toward the Lord and with reference to the particular object here under discussion. A means mentioned in a discussion of one fruit does not thereby lose its general applicability. Likewise, the Gadya describes the removal of obstacles to attaining the Lord. Where the specific aspect under discussion is distinguished, one need not force the two descriptions into contradictory accounts of the means itself. A verse cited as a résumé of the Carama-śloka reads in the present tradition, though the transcription is uncertain: ु ा। सुदुष्करे ण शोचे द् यो ये न ये नेष्टिहे तन स स तस्याहमे वे त चरमश्लोकसं ग्रहः ॥ “For the one distressed by the great difficulty of whichever means is sought for a desired end, the Lord Himself becomes the corresponding means—such is the summary of the final verse.”
+
+This is applied to the impossibility or great difficulty of other disciplines for the qualified seeker, not to the claim that the Lord’s promise is merely a rhetorical indulgence. The commentary maintains that a legitimate interpretation should preserve the force of both the Gadya and the Gītā commentary, rather than giving one passage a meaning that makes the other false.
+</details>
+
 </details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
-<details><summary>मणिदीपिका - अवतारिका</summary>
+<details><summary>श्रीशैलेशः - अवतारिका</summary>
 
 उत्तमर्थं प्रकृते ऽपिदिशति –
 </details>
@@ -8306,6 +8939,11 @@ aparādh ttāle nigrah ttai uṇḍakki vilakkināṅgil avan paṇṇugira prap
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+Just as an apparent contradiction between two works of the same reliable teacher is resolved by determining their intention, so too may two works by different authors be reconciled.
+</details>
+
 <details><summary>मूलम्</summary>
 
 आप्तस्य +++(रामानुजस्य)+++ ग्रन्थयोर् एवं  
@@ -8314,11 +8952,16 @@ aparādh ttāle nigrah ttai uṇḍakki vilakkināṅgil avan paṇṇugira prap
 भिन्न-कर्तृकयोस् तथा ॥१७०॥
 </details>
 
-<details><summary>मणिदीपिका</summary>
+<details><summary>श्रीशैलेशः</summary>
 
 इति॥
 
 आपतमस्य भगवतो ग्रन्थयोरर्थयोरपि गीतातन्त्र-भाष्ययोः प्रपत्ति स्वातन्त्र्याङ्गत्व प्रतिपादकयोः परस्पर-विरोधरूपणे, यथा तात्पर्ये कृपया निर्वाहो देशिकैः-ग्रन्थयोर्वाक्यैः कर्तृत्वेन विवक्षितः। परस्परं तत्पूर्वं तत्परं श्लोकः कथमित्याशङ्क्य-विरोधः स्फुरति; परतत्र तत्परं श्लोकः इति भावः समानकर्तृक ग्रन्थ विरोध स्थले, उक्तरीत्या निर्वाहं हि कर्तव्यः। तथा च दृढ इत्यादिः।
+</details>
+
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+Verse 170: books of the same and of different authors. If two works of a trusted person appear to disagree, their apparent opposition can be removed by attending to the author’s intended meaning. A similar procedure is appropriate when apparently different statements come from distinct authoritative teachers. One must not assume that difference of authorship automatically implies contradictory doctrine, any more than one should assume that all their wording is interchangeable. Their intention is to be derived from sound testimony and context.
 </details>
 
 </details>
@@ -8331,6 +8974,11 @@ aparādh ttāle nigrah ttai uṇḍakki vilakkināṅgil avan paṇṇugira prap
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+And as the Dharma-mīmāṃsā and Brahma-mīmāṃsā have been shown to constitute one science because their intended meanings do not conflict—
+</details>
+
 <details><summary>मूलम्</summary>
 
 यथा च धर्ममीमांसा-  
@@ -8339,7 +8987,7 @@ aparādh ttāle nigrah ttai uṇḍakki vilakkināṅgil avan paṇṇugira prap
 एकीकृत्य समर्थितम्॥१७१॥
 </details>
 
-<details><summary>मणिदीपिका</summary>
+<details><summary>श्रीशैलेशः</summary>
 
 इति।
 
@@ -8364,11 +9012,18 @@ aparādh ttāle nigrah ttai uṇḍakki vilakkināṅgil avan paṇṇugira prap
 ननु गम्भीरतया जेमिनिसूत्राणां तात्पर्य्यवर्णनेन ब्रह्मसूत्रैककण्ठ्यं ग्राह्यम्।
 </details>
 
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+Verse 171: Dharma-mīmāṃsā and Brahma-mīmāṃsā. The commentator adduces the familiar thesis that the investigation of Vedic duties and the investigation of Brahman are portions of an integrated inquiry into the Veda. A long quotation from a Prameyamālā associated with Varadācārya argues that the unity of a scriptural science may persist although its divisions consider different portions, topics, methods and subsidiary results. It discusses the enquiry into ritual action and the enquiry into Brahman, the order of their treatment, and the interpretive authority of Bādarāyaṇa, Jaimini and earlier Vedic teachers. In the transmitted form this quotation is extensively corrupted; nevertheless its purpose is clear. Difference of subject within a larger coherent science does not establish the destruction of that science’s unity. The analogy is applied to the compositions of Deśika and Lokācārya: their connection to the same doctrinal truths and to the meaning of the Rahasyatraya warrants an inquiry into their coherent intention. The source goes on to distinguish difference of author from difference of object or asserted meaning. Difference of author alone is not sufficient to forbid a unified treatment; difference of meaning needs to be assessed by examination of each passage. When expressions are given their intended force rather than merely their first appearance, the alleged inconsistency is removed. This is the sense in which unity of the two compositions is being established.
+
+Source limitation: The several lines of the extended Prameyamālā citation are not recoverable as a reliable continuous Sanskrit text in the uploaded transcript. A complete English translation of that citation would require a collated edition; its received words remain in the textual record rather than being supplied from conjecture.
+</details>
+
 </details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
-<details><summary>मणिदीपिका - अवतारिका</summary>
+<details><summary>श्रीशैलेशः - अवतारिका</summary>
 
 लोकाचार्य कृत प्रबन्धेषु नहि गम्भीरार्थमस्ति कथं तात्पर्य्यवर्णनेनैककण्ठ्यमाचार्य दिव्य सूक्तिभिः इत्यादित्यता आह-
 </details>
@@ -8387,6 +9042,13 @@ aparādh ttāle nigrah ttai uṇḍakki vilakkināṅgil avan paṇṇugira prap
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+**(172)** —so also the revered Vacanabhūṣaṇa, whose context is exceedingly profound, and the other esoteric treatises of that kind [require such reconciliation].
+
+**(173)** Their intended sense was explained in the Rahasyatrayasāra and other writings; a meaning grasped on first appearance is rejected when untenable. Kumāra Varadācārya also raised this objection in the Culuka. [The root verse is irregularly long in this recension.]
+</details>
+
 <details><summary>मूलम्</summary>
 
 अतिगम्भीर सन्दर्भं  
@@ -8402,7 +9064,7 @@ aparādh ttāle nigrah ttai uṇḍakki vilakkināṅgil avan paṇṇugira prap
 चुलुके चोद्यम् ईरितम्॥१७३॥
 </details>
 
-<details><summary>मणिदीपिका</summary>
+<details><summary>श्रीशैलेशः</summary>
 
 इति।
 
@@ -8463,6 +9125,13 @@ ippaḍi सिद्धोपाय ttai patṟa sādhopāya-mum ajñānamāy i
 [[P389]]
 </details>
 
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+Verses 172–173: the depth of the Vacanabhūṣaṇa and related works. One may object that a careful reconciliation of the two Mīmāṃsās is natural because both are profound scriptural sciences, but the short compositions of Lokācārya might not possess a similar depth. The commentator rejects that assumption. The title Śrīvacanabhūṣaṇa, “Ornament of Holy Sayings,” is appropriate precisely because the work draws together the utterances of preceding teachers, and these utterances must be studied with their purpose and context. A quoted Tamil explanation likens it to receiving a revered name through association with words of the earlier masters. The text’s auspicious qualification, śrīmat, is not a superficial decoration; its treasured content is spiritually auspicious and worthy of attention. The difficulty of the work is illustrated with its discussion of puruṣakāra. A cited saying requires three elements in the one who mediates: compassion, dependence upon the Lord, and exclusive belonging to Him. Kṛpā is described as inability to bear the suffering of others; pāratantrya as being dependent upon another; ananyārhatva as being fit for no master apart from Him. Compassion accounts for the Mediatrix’s desire to bring miserable souls into the Lord’s presence. Dependence ensures that the mediation is performed in a way consonant with the will of the independent Lord, not by competition with Him. Exclusive belonging ensures that She acts wholly on His behalf, for no alien interest. All three are requisite to the role of puruṣakāra. Some readers have nevertheless isolated expressions such as “mere knowledge of the relation,” “mere recognition of the accomplished means,” or “simple absence of effort,” and treated them as final definitions of the spiritual act. The commentator says that such expressions cannot be accepted without qualification. If nothing beyond an already possessed recognition were implied, the scriptural imperative to take refuge would lose its force. The directive शरणं व्रज (“seek refuge”) must be understood in a way that gives meaningful content to the practitioner’s acceptance. Mere knowledge of a fact, considered without the required determination and recourse, is not automatically identical with the distinctive practice described by the injunction. In explaining the teaching of the accomplished means, the Rahasyatrayasāra refers to an act of acceptance or surrender, involving determined reliance and prayer, not the production of an autonomous saving power in the soul. The quotation of the teachers concerning non-obstruction is revisited. If the soul could restrain the Lord in advance and without regard to the Lord’s own freedom, His absolute lordship would be compromised. If the soul could prevent rescue merely through punishable acts, then divine grace and the removal of punishment would be required for such obstruction to cease. It is also impossible to argue that the bare absence of self-protective action would necessarily compel the Lord to save, since that absence may occur in circumstances where the issue of salvation is not even being pursued. Hence “non-obstruction,” the acceptance of the accomplished means, and the surrender enjoined in the texts must be interpreted in the relevant doctrinal context. One cannot make the soul’s negation of activity into an independent cause standing above the Lord.
+
+The root text therefore says that the apparent literal meaning can be rejected where it produces contradictions, and a deeper intended meaning is to be sought. The reference to Kumāra Varadācārya’s Culuka is to a discussion raising a difficulty of this type. The source of the quotation has broken words, and its exact citation is not recoverable from the supplied text.
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - १७४ रहस्यत्रयसारार्थविशदीकरणादिकम्</summary>
@@ -8473,13 +9142,18 @@ ippaḍi सिद्धोपाय ttai patṟa sādhopāya-mum ajñānamāy i
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+Clarifications of the meaning of the Rahasyatrayasāra and similar matters are found for the most part in the excellent sayings of Sundaravara Muni.
+</details>
+
 <details><summary>मूलम्</summary>
 
 रहस्यत्रयसारार्थ-विशदीकरणादिकम्।  
 प्रायेण सुन्दरश्वर-मुनेः सूक्तिषु दृश्यते॥१७४॥
 </details>
 
-<details><summary>मणिदीपिका</summary>
+<details><summary>श्रीशैलेशः</summary>
 
 इति।
 
@@ -8498,11 +9172,16 @@ ippaḍi सिद्धोपाय ttai patṟa sādhopāya-mum ajñānamāy i
 [^390_2]: Prakayaprakaraṇam. p. 44
 </details>
 
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+Verse 174: later teachers and the Rahasyatrayasāra. The commentary observes that discussions associated with Sundaravara Muni frequently clarify statements and notions expounded in the Rahasyatrayasāra. Its point is not to denigrate those discourses but to show that they may be understood as elucidating the truths already taught by the earlier preceptors. Several mixed-language examples are supplied. The word प्रपद्ये , “I take refuge,” comes from a root denoting going or approaching; the work discusses acceptance or approach performed by mind, speech, or body. Spoken prayer, bodily reverence or the joining of hands can express devotion and obtain grace, but the distinctive inner determination must not be confused with the accidental outer form. One quoted explanation calls it a special resolve of knowledge. Such knowledge is oriented to Bhagavān, free from reliance upon competing means and not made dependent on a final act of recollection at death. The numerous qualifications in the transmitted Tamil passage cannot all be assigned a secure grammatical relation, but they emphasise the inward nature of the act.
+</details>
+
 </details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
-<details><summary>मणिदीपिका - अवतारिका</summary>
+<details><summary>श्रीशैलेशः - अवतारिका</summary>
 
 एवमाचार्यैः श्रीवचन भूषणादि रहस्यस्थ वाक्यनां विरोधप्रतिपत्तिरस्थले प्रतिपन्नार्थ निरसन पूर्वकं तात्पर्यार्थ स्वीकारात तैवामभिमतार्थनिध्यानकथने कथमपि विश्वसेत कर्तुं न क्षमत इत्याह-
 </details>
@@ -8517,6 +9196,11 @@ ippaḍi सिद्धोपाय ttai patṟa sādhopāya-mum ajñānamāy i
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+Even the Lord of Speech could not legitimately alter the fundamental doctrines established by the author of the Bhāṣya in order to obtain a preferred meaning.
+</details>
+
 <details><summary>मूलम्</summary>
 
 प्रधानप्रतितन्त्रार्थान्  
@@ -8525,7 +9209,7 @@ ippaḍi सिद्धोपाय ttai patṟa sādhopāya-mum ajñānamāy i
 वाग्धीशोऽपि न क्षमः॥१७५॥
 </details>
 
-<details><summary>मणिदीपिका</summary>
+<details><summary>श्रीशैलेशः</summary>
 
 [[P391]]
 
@@ -8534,11 +9218,16 @@ ippaḍi सिद्धोपाय ttai patṟa sādhopāya-mum ajñānamāy i
 प्रधान प्रतिसन्त्राार्थान् तत्त्वहितपुरुर्षार्थरूपान् भाष्यकारो-पपादितान् श्रीमद्वरकीश्वर भाष्यसिद्दान्त यशः प्रभृति-प्रबन्धमुखरूपाद्यारतों रहस्य विवक्षया प्रतिपाद्यमानां सतां लोकाचार्य प्रभृतीनामिमार्थ विवक्षितार्थमन्यथा कर्तुं वाग्धीशोऽपि न क्षमः – न समर्थ इति।
 </details>
 
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+Verse 175: no freedom to alter established doctrine. The roots of the doctrine are the principal tenets concerning reality, means and ultimate human end explained by the author of the Śrī-bhāṣya. Works which purport to unfold this same teaching cannot legitimately be made to say the contrary merely to suit an interpreter’s wishes. Even the “Lord of Speech” would be unable to do so. The emphatic wording is intended to rule out interpretive caprice; it is not a prohibition on discussing genuinely difficult passages. The coherent intention of the authoritative tradition remains the criterion.
+</details>
+
 </details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
-<details><summary>मणिदीपिका - अवतारिका</summary>
+<details><summary>श्रीशैलेशः - अवतारिका</summary>
 
 ननु केवलमनिरूपिते तात्पयविशेषाव-स्फुरणेः कथं तदभिमितार्थव्याकरण सिद्धिरिति। इत्यत्राह-
 </details>
@@ -8553,13 +9242,18 @@ ippaḍi सिद्धोपाय ttai patṟa sādhopāya-mum ajñānamāy i
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+Because the essential relevant point is clear, the means and its result are possible; there is no damage even if there is disagreement about a point entirely irrelevant to that end.
+</details>
+
 <details><summary>मूलम्</summary>
 
 उपयुक्तंशावैशिष्ट्या-दुपायाफलसंभवः।  
 अत्थान्तानुपयुक्तार्थ-विवादेऽपि हि न क्षतिः॥१७६॥
 </details>
 
-<details><summary>मणिदीपिका</summary>
+<details><summary>श्रीशैलेशः</summary>
 
 इति।
 
@@ -8572,11 +9266,18 @@ ippaḍi सिद्धोपाय ttai patṟa sādhopāya-mum ajñānamāy i
 दोषावह इति भावः।
 </details>
 
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+Verse 176: disagreement over what is incidental. A final objection asks whether it is always possible to establish precise agreement in every detail of works whose intended sense is not fully known. The answer distinguishes what matters for the spiritual end from what does not. In the essential truths of tattva, hita and puruṣārtha—reality, the saving means and the supreme end—the qualified seeker must not be left without decisive knowledge. On the other hand, uncertainty concerning an incidental question that does not determine the practitioner’s relation to the saving means need not undermine the attainment of the fruit. This is what “the means and its fruit remain possible” conveys. The commentary immediately gives the long-standing dispute concerning the permanence of kaivalya as an example of an issue that need not block the properly instructed seeker.
+
+Verse 177: numbering lacuna The supplied manuscript transcript proceeds directly from the verse numbered 176 to one numbered 178. No root verse marked 177 is present. The online root-text edition places the ensuing discussion of kaivalya under verse 177, so this appears to be a difference of enumeration rather than proof of an independently omitted doctrinal verse. Its absence from the supplied transcript is explicitly recorded rather than filled by an invented text.
+</details>
+
 </details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
-<details><summary>मणिदीपिका - अवतारिका</summary>
+<details><summary>श्रीशैलेशः - अवतारिका</summary>
 
 केवलस्य नित्यत्वा – नास्तित्वा गोचर-विवादो न हीदानिमक्तनः। किन्तु पुरातन इत्याह –
 </details>
@@ -8600,6 +9301,17 @@ ippaḍi सिद्धोपाय ttai patṟa sādhopāya-mum ajñānamāy i
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+**(178)** Even among learned persons directly following the author of the Bhāṣya, some say that kaivalya is eternal, while others say that it is not eternal.
+
+**(179)** In the Siddhāñjana, the Kuliśa and the Candrikā, the teacher presented both opinions, with the more natural reading tending toward the latter position. [Title and numbering vary in the transcript.]
+
+**(180)** Others remain indifferent to the kaivalya discussed in an apparently mixed way in the Gītā-bhāṣya, since in its proper assessment kaivalya is to be abandoned by those who have awakened to the truth.
+
+**(181)** Whether it is eternal or impermanent, what follows from either? Such a doubt may be settled once [the relevant truth] is examined. [The last phrase is textually insecure.]
+</details>
+
 <details><summary>मूलम्</summary>
 
 भाष्यकाराव्यवहित शिष्यकेवलेभ्यो केचन।  
@@ -8615,7 +9327,7 @@ ippaḍi सिद्धोपाय ttai patṟa sādhopāya-mum ajñānamāy i
 ईदृक्संशय विच्छेदः तस्मिन् दृष्टे भवन्विति॥१८१॥
 </details>
 
-<details><summary>मणिदीपिका</summary>
+<details><summary>श्रीशैलेशः</summary>
 
 [^392_1]: MTbob reads शिष्यकेष्वेव
 
@@ -8793,11 +9505,24 @@ ippaḍi सिद्धोपाय ttai patṟa sādhopāya-mum ajñānamāy i
 : 31, n 5
 </details>
 
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+Verses 178–179: whether kaivalya is permanent. The commentary explains that the discussion concerning the permanence or impermanence of kaivalya is not a newly created disagreement. An objection asks how one can know that such a difference of opinion existed even among disciples close to the author of the Bhāṣya. The answer cites the Nyāyasiddhāñjana, which reports that “some say it is impermanent,” and refers to the earlier discussions attributed to Varada Viṣṇumiśra, Parāśara Bhaṭṭa, Viṣṇucitta and their respective interpretive traditions. Both propositions therefore have a pedigree and cannot simply be treated as inventions of recent writers. The root verse alludes to the treatment of this dispute in the Nyāyasiddhāñjana, the Kuliśa and the Tātparyacandrikā, adding that the more natural tendency lies with the latter of the two opinions. The excerpt then quotes and discusses a difficult passage of the Nyāyasiddhāñjana. The question is whether kaivalya, understood as the enjoyment of one’s own self without the direct experience of the Supreme Person, is properly called a kind of liberation. The treatment must distinguish the intrinsic nature of the soul, the destruction of bondage, the attainment of a destination, and the experience of Bhagavān. Some passages can seem to place the one absorbed in self-realisation alongside a person devoted to the Supreme. Other passages clearly distinguish the ends sought by the two. An uncritical selection of one sentence would obscure the whole question. The argument draws attention to the famous passage beginning with the fourth chapter of the Bhagavad-gītā about different classes of seekers and also to the explanation of the seeker who desires knowledge of the self freed from material nature. The aim is to ascertain what “knower of the self in its true nature” denotes. Does it mean one exclusively seeking the self’s own experience, or can it mean one contemplating the self as the body of the Supreme Person and thus remaining principally directed toward Bhagavān? The answer affects the reading of passages which speak of a permanent result and non-return. The route of light and the claim of non-return. One argument for permanence appeals to the scriptural treatment of the arcirādi-mārga, the path commencing with light. The Chāndogya Upaniṣad refers to those who know the teaching of the five fires and those dwelling in the forest who meditate with faith and austerity. It describes passage by light, day and subsequent stations, and includes a statement of not returning to human existence. The source compares this account with the language of attaining Brahman. If the same path and the same absence of return could be attributed to the seeker of self-experience, an argument might be made for treating that state as permanent. A difficulty is then raised. The fact that a passage names both categories does not necessarily prove that they attain different sorts of ultimate liberation through one and the same route. The route may concern seekers whose meditations, even when involving knowledge of the self, are finally directed toward the Supreme. Moreover, the statements about Brahman-attainment must be considered along with those which concern the precise object of meditation. If the soul is contemplated as belonging to Brahman and as having Brahman for its inner self, the mention of the soul does not establish a separate, God-excluding end. The quoted prose is damaged, but this contrast between self considered independently and self considered as dependent on the Supreme recurs in several successive objections. The problem of the bodiless state. An objector asks how a person without a material body could nevertheless continue under a limitation of experience, not enjoying Bhagavān. If that state were wholly free from all obstructions and all limitation, why should realisation of the Lord not necessarily follow? A response distinguishes removal of certain material impediments from the positive divine act which brings about the specific higher attainment. The analogy of a dreamer, whose true nature does not cease to exist although it is not manifestly understood during sleep, is used to clarify the difference between a thing’s true nature and its present experience. The transcript also cites the Vedārthasaṅgraha concerning the manifestation of the soul’s nature upon the removal of karma. The passage warns that one cannot infer the experience of the Lord solely from the absence of a gross body. The forms of consciousness or fruition sought by different aspirants may differ, and their accomplishment is related to the Lord’s determination. Yet if kaivalya is construed as permanent selfexperience alone, one must also account for the many texts which describe final freedom in terms of Bhagavān’s presence and service. The commentator treats this as a genuine interpretive difficulty rather than as a merely verbal puzzle. On the choice of means and the end that is desired. The discussion asks how one undertaking Vedic disciplines could reach an end not fully intended at the beginning. A comparison is drawn with sacrifices performed for worldly fruits and with varied ways in which an act can be performed or understood. In the present case the principal factor is the aspirant’s determination: one person is drawn to the self’s own bliss, another toward Brahman as the supreme object. Expressions which mention knowledge of the soul may thus need to be explained by the broader context of the object actually sought. The cited work associated with Viṣṇucitta is adduced as part of the case that kaivalya, when understood merely as enjoyment of one’s own self, is not identical with the final God-centred liberation. Can the one who enjoys only the self traverse the arcirādi path? The passage explicitly asks: by what route would such a seeker go, and in what place would he abide? One proposed answer uses the same route of light described in the Upaniṣads. The reply says that this would require the route’s scriptural statements to be interpreted beyond their stated function. The text speaks of being conducted to Brahman; in a strict reading, reaching Brahman cannot be silently exchanged for attaining an isolated enjoyment of the individual self. If the object is really separate, a separate scriptural ground is needed to assert that the luminous route is employed for that attainment. Merely repeating the words about the path does not establish it. The discussion of the Pañcāgni-vidyā is closely related. The text तद्य इत्थं विदु (“Those who know thus”) and the following description of the travellers by light are brought into the debate. A reading which includes the knowledge of the self as Brahman’s body can accommodate the path and Brahmanattainment without supposing that the same passage teaches a God-excluding end. The commentary also appeals to the distinct descriptions of smṛti or return, and to interpretive discussions of other Upaniṣadic vidyās. The distinction is between the one who finally apprehends the supreme Brahman and the person whose aspiration is confined to enjoying the self. One cited argument invokes the Brahma-sūtra वशे षं च दशर्तुय त, together with the issue of a particular result attached to a particular meditation. It is not enough that a word such as “immortality” occurs: the nature of the subject and of the attainment must be determined. The author reports the view that passage through the route of light, precisely as set forth for Brahman-attainment, cannot simply be assigned to kaivalya as an independent final goal. If one insists that it can, one must face the repeated expressions about the travellers being led to Brahman. On the Gītā commentary and the Śrī-bhāṣya. Some cite the Gītā-bhāṣya as though it decisively approved a form of kaivalya that is permanent and wholly outside divine enjoyment. The discussion answers that a single expression needs to be interpreted together with the Śrī-bhāṣya and the broader corpus of authoritative teaching. A “knower of the self’s true nature” who remains oriented to the Supreme is different from an aspirant seeking only personal self-enjoyment. The Gītā may employ terminology that accommodates both cases while the decisive doctrinal treatment lies in how their goals are specified. The commentary draws particular attention to the distinction between principal and subsidiary contemplation: knowing the self as belonging to Brahman is not the same as erecting self-experience into a separate highest end. From this standpoint it is argued that the self’s experience without direct awareness of Bhagavān is still excluded from the complete liberation which culminates in His enjoyment. The commentary then reports a counter-position: some thinkers explain that even one who first obtains self-experience might later attain a divine condition; some attempt to read expressions about Brahmaloka as applying to the aspirant of kaivalya, while other expressions concern a higher kind of freedom. Arguments about the timing of manifestation of the soul’s full nature, the crossing of Virajā and the attainment of the supreme Light are brought to bear on this question. The counter-position itself is questioned. A text that states that travellers are conducted to Brahman should not be weakened to mean only “they enter a region called Brahmaloka” without compelling evidence. If the object of meditation is a different thing, why would the destination and the governing scriptural statement have exactly the same force? The passage also refers to traditional statements contrasting the place of ascetics content with their own self and the place of the single-minded worshippers who contemplate Brahman. These quotations are much damaged in the supplied transcription. They are discussed to determine whether such a difference of abode can coexist with a claim of complete liberation.
+
+Verse 180: why the learned may remain indifferent. Having displayed the opposing arguments, the commentator explains why an enlightened aspirant can refrain from resolving every detail. What is at issue is a form of self-experience which, on one account, lacks direct experience of the Supreme Lord. If it is eternal, it remains below the desired enjoyment of Bhagavān; if impermanent, it is still not the permanent spiritual end being sought. The seeker whose aim is the Lord and service to Him need not adopt either account as a goal. This is what the verse means by saying that kaivalya is to be abandoned by the awakened.
+
+Verse 181: “If permanent, what of it?” The final verse on the subject does not declare all doctrinal enquiry useless. It makes a narrower point about the relevance of this particular dispute to surrender and its intended result. If kaivalya is eternal, what follows for a person seeking the Supreme? If it is impermanent, what follows for that person? In either case, its attractiveness as the goal of the seeker remains excluded. Thus differences about its detailed condition need not obstruct the attainment of the appropriate saving means and fruit. The source adds that an interpretation of this kind is found in the Tātparyacandrikā and the explanations of the preceptors. Critical status of verses 178–181: The source text includes extended, quoted arguments from several works, many of which are substantially garbled and sometimes duplicative. The connected English paragraphs here render their recoverable argumentative content; they are not a complete literal translation of all transmitted words. A full diplomatic record of the available source is incorporated below. There is also a significant difference of numbering between this manuscript and the online mūla beginning at the kaivalya section. **#### Fuller translation of the discussion on kaivalya after verses 178–181 Reading note. In the closing pages of the supplied witness, especially in the lengthy quotations attributed to the Nyāyasiddhāñjana and its interpreters, the transcription repeatedly joins unrelated words and breaks sentences. The passages below follow recoverable statements and the sequence of objections as closely as the available witness permits. A bracketed uncertainty is not a quotation of missing Sanskrit. This fuller rendering supersedes the shorter analytical treatment above wherever the two overlap. The disagreement is inherited, not newly invented. The author first explains that the contention over whether kaivalya is permanent or impermanent does not originate among contemporary disputants. Its history extends back to disciples close to the author of the Bhāṣya. A question is raised: “How is it known that disciples immediately following the Bhāṣyakāra disagreed regarding the permanence or impermanence of kaivalya?” The answer is found in the Nyāyasiddhāñjana, which explicitly says, in substance, “some hold that it is impermanent.” This can be understood in conjunction with the works of Śrī Varada Viṣṇumiśra, Śrī Parāśara Bhaṭṭa, Śrī Viṣṇucitta and the traditions of exposition associated with them. The stanza says that the teachers have described both doctrines, but that the latter account carries greater natural force. This is the reason for naming the Siddhāñjana and the Tātparyacandrikā in the verse. The text now takes up a passage of the Nyāyasiddhāñjana. An objector asks how the enjoyment of nothing other than one's own self, the state designated kaivalya, is to be understood. The source cites several expressions attributed to the earlier teachers. In particular, the Gītā-bhāṣya, when discussing चतुर्विधा भजन्ते माम् —“Four kinds of people worship me”—explains a jijñāsu as one who desires to apprehend the soul's true nature apart from material nature. Other statements concerning the state of one freed from material nature speak of the soul, of non-return, and of the highest goal. The objector thinks these expressions favour the traditional recognition of kaivalya as a kind of liberation that does not terminate. The same line of reasoning refers to the explanation of the Gītā passage concerning meditation on the syllable Oṃ, where the attainment of a supreme destination is mentioned. In one interpretation the words indicate attainment of the self's nature when disentangled from prakṛti and free from return. A further statement concerning the attainments of different seekers also seems to speak of those who seek only their own self and of those directed toward the Supreme Person. If the former do not return, why should their attainment be called impermanent? The opponent therefore asks that these readings be reconciled instead of arbitrarily denying one of them. The Upaniṣadic path beginning with light. A central argument concerns the arcirādi route. Scripture says that those who possess the knowledge of the five fires and those who dwell in the forest practising faith and austerity ascend by the path beginning with light. The cited passage is: तद्य इत्थं विदु । ये चिे मेऽरण्ये श्रिद्धा तप इत्युपासते ते ऽ चिर्थिषम् अ भसम्भव न्त । अ चिर्थिषोऽहः ... “Those who know this, and those who in the forest practise faith and austerity, proceed to the light; from the light, to the day ...”
+
+The testimony also speaks of the soul being conducted to Brahman and not returning to the human cycle. If the one devoted to self-knowledge and the one devoted to the Supreme both traverse this route, says the opponent, permanence seems to be established for both. The source appeals in this connection to the description of the waters becoming a person at the fifth oblation in the Pañcāgnividyā. It would apparently make the separate mention of the five-fire knowledge pointless to assign the passage only to a quite different sort of contemplation. Thus the question arises whether the knower of the self's true nature is also the knower who attains Brahman, or whether there are two differing ends. But the wording of the Upaniṣad must be interpreted carefully. The statement “they are conducted to Brahman” cannot simply be ignored, and it must be determined what the Pañcāgni-vidyā teaches as its object. Some expositors understand the self contemplated there not as a self isolated from the Supreme but as the self freed from matter in its condition of being the body of Brahman. On that interpretation the knowledge of the self and the worship of the Supreme are not in contradiction: the self, as the body and dependent mode of the Supreme Person, can be contemplated while the Supreme remains the final object and destination. The path of light and the declaration of non-return then have their straightforward connection with Brahman-attainment. The proponent of the competing view insists that the Gītā-bhāṣya appears to speak otherwise. In assessing this claim, however, one must distinguish between an expression that is compatible with a particular conclusion and an expression that actually establishes it. If the language in one commentary seems to favour pure self-experience as a permanent result, while many detailed discussions in the Śrī-bhāṣya and related works teach the relation of the self to Brahman as the object of meditation, the less explicit expression must be read in harmony with the more fully argued texts. The possibility that both kinds of seeker contemplate a self free of matter does not show that they have the same final intention or enjoy the same final fruit. An objection concerning the bodiless state. Someone asks: “How can there still be an obstruction for a person who has become bodiless?” If all contacts with material conditions have ceased, what could prevent that person from experiencing Bhagavān? The reply considers whether the cessation of the material body alone proves the removal of every possible restriction upon experience. Even one who sleeps has a true nature, but does not apprehend that nature as it is while sleep persists. The absence of conscious recognition in the state of sleep does not prove the non-existence of that nature; a particular causal condition can conceal it. The text invokes the teaching that once the soul is freed from all karma its own nature manifests, and sets beside that the different question of Bhagavān's positive self-revelation. Thus the extinction of gross bodily association must not be taken, without additional proof, as the final act that produces the direct experience of the Supreme. A seeker may seek the self's own manifestation, and the Lord's willing of that result may be distinguished from the Lord's willingness to give the much greater fruit of his own experience. An attempted solution says that even the soul in kaivalya remains in some specially limited condition, without the kind of divine revelation enjoyed by the liberated devotee. Yet this immediately raises the question of whether such a condition can be counted among complete releases from bondage. If it is called permanent liberation, it is necessary to explain what distinguishes it from the fullness of liberation taught in the texts on divine attainment. Can someone seeking only the self arrive at Brahman without willing that goal? Another question asks how an undertaking intended for one result might incidentally produce another. The comparison is made with sacrificial acts undertaken for heaven or for particular worldly ends: ritual details, intentions and the fruit assigned to the performance cannot be interchanged without argument. If a person enters a discipline desiring only the self's bliss, it cannot simply be assumed that the person thereby obtains the same experience as the worshipper of the Supreme Person. Conversely, where scripture distinctly prescribes meditation on the self as the Lord's body, the final fruit should not be reduced to isolated self-enjoyment merely because the self is named in the instruction. The intended object of the vidyā must determine the meaning of its fruit. One exponent adduces the words of Viṣṇucitta to show that pure kaivalya involves the predominance of delight in one's own self. A further question immediately follows: “By what route would one who attains such kaivalya travel, and where would that person abide?” If one answers, “by the path beginning with light,” one must account for the fact that this route is described in contexts of meditation on the Supreme. If one replies that the person reaches a special place without seeing the Supreme, that destination requires its own warrant. It is not enough to extract from a scriptural discourse one part about the path and disregard another part about the person being conducted to Brahman. Some interpret “they go by the path of light” as applying indiscriminately to the contemplator of the material-free self and the contemplator of Brahman. The rebuttal distinguishes two kinds of selfknowledge: (1) the contemplation of a material-free soul understood as the body of the Supreme Person, in which the meditation ultimately concerns Brahman; and (2) the pursuit of the individual soul merely as one's own enjoyer, without a corresponding intention toward Brahman. Only the former falls directly under the scriptural declaration of Brahman-attainment. There is no independent Vedic instruction stated there that a seeker whose goal excludes the Supreme reaches a second, selfcontained liberation by precisely the same route.
+
+For the same reason, the Pañcāgni-vidyā must not be made to bear a doctrine contrary to its place in the Upaniṣadic exposition. Some explanations of the five fires deal with the soul's embodiment and progress through worlds; the liberating contemplation is interpreted in connection with Brahman's indwelling reality. A passage concerning those who know the fires cannot be used as a shortcut to prove that an exclusively self-directed contemplator reaches the supreme destination. The words स खान् ब्रह्म गमयति—“He conducts them to Brahman”—remain decisive for determining the terminus of the route in the context where they occur. The discussion invokes the Brahma-sūtra passage वशे षं च दशर्तुय त, “And [scripture] shows a distinction.” It asks whether a special outcome belongs to the kind of meditation whose intended object is Brahman, and whether a mere reference to non-return suffices to establish a different, God-excluding outcome. If the seeker is already held to have all bondage destroyed and to have reached Brahman, the description of his attainment as only the experience of his separate self is difficult to justify. If one makes the object merely the individual self and yet supplies Brahman's path and destination, one must demonstrate the scriptural bridge instead of assuming it. How are the commentaries to be reconciled? At this point a commentator protests that the natural sense of a statement in the Gītā-bhāṣya is being overridden. The answer is that the natural senses of the many authoritative discussions must be coordinated. One does not disregard the Gītā-bhāṣya, but places its shorter expression beside the Śrī-bhāṣya and the entire inherited explanation. The phrase “one who knows the self's true nature” can, in its setting, denote one who knows the self as the body of the Supreme Person. That knower remains devoted to the Supreme even though knowledge of the self figures in the discipline. It is a mistake to identify every such use of “knowledge of the self” with an exclusively self-directed aspiration. In some settings the object of meditation is chiefly the self as the Lord's body; in others the object is chiefly the Supreme whose body the self is. The difference of emphasis need not introduce a second kind of supreme liberation. On this reading kaivalya, in the strict sense of enjoyment of the self without the experience of Bhagavān, is outside the completed liberation taught as Brahman-attainment. One may accordingly describe it as a distinct condition and debate its duration. A number of interpreters hold that it is not everlasting, while others try to make it everlasting by reference to passages of non-return. The commentator reports both as inherited positions rather than disguising the disagreement. The name kaivalya itself is not enough to settle whether a result should be classed as the highest liberation. A renewed argument for permanence. One proposal says: “Suppose that the kaivalya-seeker travels by the path beginning with light to Bhagavān's world, but there enjoys the true form of the self only. Since scripture speaks of non-return, what prevents us from saying that the result is eternal?” The reply asks whether it is permissible to take स खान् ब्रह्म गमयति to mean merely that one reaches a region in which a self-directed experience occurs. A passage stating that a person is led to Brahman cannot, without further evidence, be reduced to the statement that he reaches a place called Brahmaloka. The consideration of the objects of distinct meditations is essential. If attainment of Brahman is possible only through Brahman-directed contemplation, the invocation of that route for the entirely selfdirected contemplator remains to be proved. Nor is it sufficient to say that both the pure self-enjoyer and the devotee attain the full cessation of karma, and that the former happens not to experience the Lord. Even when the complete destruction of ordinary karma is granted for the sake of argument, the positive manifestation of the Lord as the object of experience remains dependent on his particular favourable determination. The teaching परं ज्योतिर् उपसम्पद्य स्वेन रूपेण अभिनिष्पद्यते , “Having attained the supreme light, he manifests in his own form,” has its own sequence. The manifestation of the self cannot simply be transplanted, without qualification, to an earlier point in a proposed journey before the attainment of that supreme light. Otherwise the discussion about when the soul manifests its true nature would lose its purpose. One opponent appeals to verses distinguishing several kinds of good persons who worship the Lord, and to descriptions contrasting those who are content with their own selves and the single-minded persons who contemplate Brahman. The source's transmitted wording of these quotations is seriously disrupted. Its apparent intention is that if the self-contented and the Brahman-contemplating are spoken of as inhabiting distinct states, their destinations may differ without either being subject to immediate return. The counter-argument replies that the difference in place or form of enjoyment cannot, by itself, prove permanence; nor can one ignore passages that expressly locate the vision of the Supreme in the highest heaven. The interpreter must establish which statements govern the desired result rather than treating all allusions to “immortal place” as equally determinative. A related explanation tries to distinguish the “place of the yogins content in their selves” from the place of those who behold the Lord. Another reading treats the references to these two places as descriptions of conditions within a single transcendental domain. The precise transmitted citation is not secure enough to decide the matter from this witness alone. What matters for the present argument is that even if a theory could establish the eternity of a condition consisting solely of selfenjoyment, it would not establish that such a condition is the liberation sought by the devotee whose goal is the Supreme Person. The comment on the Nyāyasiddhāñjana therefore says that some interpreters attempt “in one way or another” to maintain permanence for kaivalya. Others regard its impermanence as the more natural reading of the authoritative texts. The commentator's assertion of the greater naturalness of the latter view is not a licence to erase the former view from the record. Both must be reported. He then returns to the question whether scripture prescribes the path beginning with light for someone who seeks self-enjoyment alone, and repeats that a passage about travellers being led to Brahman cannot be made merely a passage about arrival in a place called Brahmaloka. The Pañcāgni-vidyā again supplies the illustration. One cannot find there an explicit division between five-fire knowers who are wholly excluded from Brahman-attainment and other knowers who alone attain Brahman, while simultaneously assigning both the same journey from the same words. The passage teaches a route in the context of a specific meditation. The existence of a different result of self-enjoyment may be established elsewhere if authoritative testimony warrants it; it is not established merely by giving a new name to the destination of this route. The relation between Brahman's auspicious qualities as the object of the higher vidyās and the knowledge of the soul freed from matter must consequently be examined in each case. An objection is made from the statement that the soul, after the complete disappearance of obstructions, should experience no impediment to beholding Bhagavān. A respondent attempts to distinguish the manifestation of the self from the manifestation of Brahman as object, so that selfexperience could continue without divine enjoyment. The rejoinder is that this proposed restriction must be demonstrated, not merely asserted; the scriptural description of attainment of the supreme light and manifestation in the true form requires particular attention. It is one thing to say that persons of different aims receive different fruits, another to establish that an eternally bodiless soul can remain without the experience of its own indwelling Lord in the very domain of supreme attainment. The discussion also treats statements about the perishability of conditions short of complete divine experience, sometimes described by the words “all are subject to falling away.” Some read those words as referring to the limitation of self-delight when compared with the unsurpassed enjoyment of Bhagavān, rather than to a literal return to embodied existence. Other interpreters take the difference as more substantial. The witness does not preserve every cited verse adequately. In any case, the claim that kaivalya is everlasting remains contested; no simple inference from a description of bliss settles the question independently of the relevant scriptural context. Why the Lord-directed seeker may put the dispute aside. Having reported the rival treatments, the commentator returns to the author's practical conclusion. One might ask: “If even the Gītā-bhāṣya is brought into the debate, how can a well-informed seeker simply disregard the question?” The answer lies in the end sought. On the hypothesis that kaivalya is permanent, it is still a condition whose defining feature is the absence of direct enjoyment of the Supreme Person. On the hypothesis that it is impermanent, it is evidently not the final spiritual end. Either way it is not the fruit desired by the person whose exclusive aspiration is to experience Bhagavān and render service to him. The intellectual dispute may be pursued by those investigating those alternatives; but the proper aspirant does not have to choose kaivalya as a goal in order to secure liberation through the prescribed means. This is the force of the root verse asking, य द नत्यं ततः कं स्यात् ... य द अ नत्यं ततोऽ प कम् —“If it is eternal, what follows? If impermanent, what follows even then?” The words do not mean that scriptural interpretation is pointless. They mean that neither outcome would alter the aspirant's rejection of selfenjoyment alone as an ultimate end. The doubts are resolved in the context of contemplating the true spiritual goal, and this standpoint is also represented in the later discussions of the Tātparyacandrikā. The commentator therefore closes the extensive dispute without pretending that the diverse readings transmitted in the earlier schools never existed. [Unresolved source conditions. This supplied witness has transcriptional gaps and non-Sanskrit intrusions in the middle of the citations from the Nyāyasiddhāñjana, Gītā-bhāṣya, Śrī-bhāṣya and related works. The connected rendering above is a much fuller translation of the recoverable discourse, but some corrupt individual clauses cannot be rendered unabridged without an independently legible source. The supplied Devanāgarī is retained in the source appendix.]
+</details>
+
 </details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
-<details><summary>मणिदीपिका - अवतारिका</summary>
+<details><summary>श्रीशैलेशः - अवतारिका</summary>
 
 ग्रन्थं पत्न्याः पतिवद्श्रीशत्वमित्यारभ्य केवल्यनिरूपण-पर्यन्तेन ग्रन्थेन श्रीमद्वेदान्तदेशिक निरूपितत्वेनार्थस्यैवोपसंहावाये ‘प्रसीदन्तु नः पान्तस्सरसवागां देसिक प्रसूताचार्य विलप्य च तामां प्रर्थर्यते --
 </details>
@@ -8812,19 +9537,31 @@ ippaḍi सिद्धोपाय ttai patṟa sādhopāya-mum ajñānamāy i
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+Textual correction: The transcript at source lines 2886–2887 has the damaged reading यदि रहस्यं विवृत्तं यच्च न्यूनं वचोऽधिकम् and a visibly corrupt second half. The independent root-text transcription reads यदिह रहस्यं विवृतं यच्च न्यूनं वचोऽधिकम् यद्वा, restoring yad iha (“whatever here”) and yad vā (“or whatever”). This reading is adopted here as an emendation, not silently presented as what the uploaded witness literally prints.
+
+Whatever secret teaching has been set out here, and whatever in my words may be deficient or excessive—may the Lord, the Goddess, and the venerable teachers mercifully forgive it. [The supplied transcript numbers the prayer 182; its opening has been emended from the independent root-text reading.]
+</details>
+
 <details><summary>मूलम्</summary>
 
 यदि रहस्यं विवृत्तं यच्च न्यूनं वचोऽधिकम्।  
 कृपया तत्दिकं क्षमतां देवो देव्यौ च देशिकारसतः॥१८२॥
 </details>
 
-<details><summary>मणिदीपिका</summary>
+<details><summary>श्रीशैलेशः</summary>
 
 [[P415]]
 
 इति।
 
 भक्त्यापराधमा प्रधनान्ये सत्यपि ‘वन्दे वङ्गविगिरीशस्य कृपायास्तदुपेक्षणं सङ्कव्यादिनाम्।’ इति। रङ्ग्यनाथेन मौहत्वेन श्रीवत्सवंशप्रभवत्वेन चाहार्यादुत्पत्ति विवचन निर्देशः। “रहामुत्र च नत्वादौ देशिका दृढारेण विभुः” इत्युक्त रीत्या आचार्य्या-णामपि भगवत्त्वेन तत्वावथ प्रतिपादने न्यूनातिरेका-णावे तेषां अपि प्रसादनीयतत्वेन तद्विषय क्षमाप्रार्थन-प्रयुतम् इति प्रवन्धेन प्रतिपादितार्थस्य निष्प्रत्यूहत्वं वेदान्त लक्ष्मी नाथं गुरुभ्योनामः सिद्धा प्रकरणं निगमितम्।
+</details>
+
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+Verse 182: the prayer for pardon.** Having brought the argument from the question of the Goddess’s status to the discussion of kaivalya, the author begs pardon of the Lord, the Goddess and the preceptors for anything expressed inadequately or excessively while disclosing the secret meaning. The commentator says that the prayer is appropriate even when the work is undertaken in devotion: because the teachers are revered and because the doctrine concerns matters of the highest importance, the author seeks their indulgence for possible faults in exposition. The closing prayer places the result of the whole inquiry under the grace of the divine Couple and the succession of spiritual teachers.
 </details>
 
 </details>
@@ -8837,6 +9574,11 @@ ippaḍi सिद्धोपाय ttai patṟa sādhopāya-mum ajñānamāy i
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+Thus this inquiry into puruṣakāra has been composed by the wise sage Nārāyaṇa, bearing the Śrīvatsāṅka appellation. [The supplied transcript numbers this verse 183.]
+</details>
+
 <details><summary>मूलम्</summary>
 
 ।। नारायण मुनिना श्रीवत्साङ्क विपश्चिता।  
@@ -8844,7 +9586,7 @@ ippaḍi सिद्धोपाय ttai patṟa sādhopāya-mum ajñānamāy i
 मीमांसा निर्मिता मता॥१८३॥
 </details>
 
-<details><summary>मणिदीपिका</summary>
+<details><summary>श्रीशैलेशः</summary>
 
 इति
 
@@ -8875,6 +9617,19 @@ Patinoṉru cillarai Rahasyaṅgaḷ p. 306
 ॥ अस्मद् गुरुभ्यो नमः॥
 
 [^417_1]: RTS. p. 575
+</details>
+
+<details><summary>श्रीशैलेशः (GPT 6 Sol.)</summary>
+
+Verse 183: the author’s colophon. “By the sage Nārāyaṇa, the discerning Śrīvatsāṅka, this Mīmāṃsā of Puruṣakāra was composed.” The commentary explains the designation Śrīvatsāṅka as evoking the author’s association with a distinguished spiritual lineage and its revered teachers. Nārāyaṇa Muni is not merely an incidental name: muni suggests one whose life is characterised by meditation on Bhagavān. The name of the work identifies its central subject, puruṣakāra, the mediating office through which one approaches the Lord. The commentary cites discussions by Kumāra Varadācārya on the use of the word puruṣakāra. As the word “royal family” can be used in relation to kingship although it does not denote the king alone, so the term puruṣakāra is conventionally used of the assisting or mediating person. A related Tamil definition speaks of another conscious person, accepted as the means for approaching a person whose favour is sought. The analysis concerns especially Lakṣmī as the renowned Mediatrix and considers the question whether the characteristics of Brahman’s comprehensive causality as established in the Śārīraka apply to Her in precisely the same form. This is the subject of the inquiry the author has brought to its close.
+
+The final benedictions of Śrīśaileśa श्रीवत्सवंशतिलक-श्रीशैलेशाद्युधिष्ठितः । जातः पुरुषकारस्य मीमांसामणिदीपिका ॥ “Thus arose the Maṇidīpikā, a jewel-lamp illuminating the inquiry into puruṣakāra, composed by
+
+Śrīśaileśa, ornament of the Śrīvatsa lineage.” [The first half-line is damaged; the translator has supplied the minimally necessary syntax.] श्रीवीरराघवार्यमुनिरिवस्यैक जीवनम् । समाश्रयामहे श्रीमन्-नारायण-मुनीश्वरम् ॥ “We seek refuge in the venerable sage Nārāyaṇa, whose one life is devoted service to the revered sage Vīrarāghava.” [Corrected from a damaged repetition of the opening benediction.] श्रीवात्सर्शतगोपालान्वयं तत्पदाश्रयम् । अम्माळ्-आर्य-कृपापात्रं श्रीनिवासगुरुं भजे ॥ “I honour the teacher Śrīnivāsa, belonging to the lineage of Śrī Vātsya Rājagopāla, sheltered at his feet, and recipient of Ammāl Ārya’s grace.” [Names and compounds supplied with caution; the source reading is damaged.] श्रीनिवासमहादेशिकाय नमः । “Homage to the great teacher Śrīnivāsa.” अस्मद् गुरुभ्यो नमः । “Homage to our teachers.” The colophon also contains हरिः ओम् , “Hari, Om.”
+
+Editorial status at the end of the work All the transmitted root verses through manuscript number 183 have been set out with Devanāgarī and English translation. Verse number 177 is absent from this manuscript numbering, though the following verse appears at that position in the online root-text sequence. The English rendering of Śrīśaileśa's commentary is a working edition, not a fully unabridged critical translation. It presents extended recoverable arguments but some Sanskrit–Tamil text is damaged or incompletely translated. Similar shortcomings remain in earlier sections of the cumulative edition, notably commentary associated with verses 72–74, 88–92 and 101–112. The translator has not silently fabricated missing material. Original source readings for this final portion follow below, within the same file, rather than being distributed as an additional attachment. The manuscript's closing colophon is the end of the text.
+
+Comparison appendix: all marked readings in the supplied annotated edition Editorial register, not a second independent manuscript. This table records the 304 [[printed| corrected]] pairs exactly as they occur in PM Srisailesa.md and the source page anchors. A proposed correction is not automatically a verified manuscript reading. Changes of spacing, punctuation, and sandhi appear alongside substantive lexical repairs. The table is included to make the comparison reproducible and to avoid suppressing the uncorrected witness.
 </details>
 
 </details>

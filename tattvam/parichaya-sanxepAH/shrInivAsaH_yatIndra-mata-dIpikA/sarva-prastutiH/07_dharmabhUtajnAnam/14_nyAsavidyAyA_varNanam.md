@@ -24,6 +24,8 @@ title = "१४ न्यासविद्याया वर्णनम्"
 </details>
 
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>शिवप्रसादः (हिं)</summary>
 
 अनुवाद - प्रपत्ति को ही न्यासविद्या कहते हैं । प्रपत्ति का स्वरूप निरूपित करते हुए कहा गया है कि प्रपत्ति-व्यतिरिक्त किसी दूसरे साधन से नहीं प्रसन्न होने वाले, अपने अभीष्ट श्रीभगवान् के विषय में महाविश्वासपूर्वक श्रीभगवान् की ही एकमात्र प्राप्ति का साधन मानना तथा उसकी प्राप्ति के लिए श्रीभगवान् से प्रार्थना [[१५५]] करना ही प्रपत्ति कहलाती है, उसे ही शरणागति कहते हैं । शरणागति के पाँच अङ्ग हैं - ( १ ) भगवान् के अनुकूल बने रहने का संकल्प करना । ( २ ) कभी भी भगवान् के प्रतिकूल न होने का निश्चय करना । ( ३ ) श्रीभगवान् अवश्य रक्षा करेंगे, इस प्रकार का विश्वास करना । ( ४ ) श्रीभगवान् ही एकमात्र हमारे रक्षक हैं, इस प्रकार का दृढ़ विश्वास करना तथा ( ५ ) श्रीभगवान् की शरण में अपने को समर्पित कर अपनी दीनता का प्रदर्शन करना । इन पाँच अङ्गों वाली शरणागति इस शरीर - पात के समय में मोक्ष रूपी फल को प्रदान करती है । यह शरणागति ज्ञान - विशेष रूप है । इसे न्यास अथवा शरणागति इत्यादि शब्दों से अभिहित किया जाता है । शरणा- गति जीवन में केवल एक बार की जाती है । शरणागति मोक्ष प्रदान करने में अन्तिम प्रत्यय की अपेक्षा नहीं रखती है । इस शरणागति को रहस्यादि शास्त्रों में गुरुमुख से सुनना चाहिए, अतएव बालकों के बोधार्थ प्रणीत किये जाने वाले इस ग्रन्थ में उसका प्रकाशन नहीं किया जा रहा है । 
@@ -132,6 +134,10 @@ title = "१४ न्यासविद्याया वर्णनम्"
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+*Audārya* is remaining unsatisfied even after giving without limit. *Cāturya* is skill in concealing the faults of those who have sought refuge. *Sthairya* is immovability. *Dhairya* is never allowing one's promise to be broken. *Śaurya* is the capacity to enter into the enemy's forces. *Parākrama* is the power to destroy them. The other qualities are to be understood similarly. 16. Something will now be said about the nature of devotion (*bhakti*) and surrender (*prapatti*), which are special forms of cognition. Īśvara, pleased by *bhakti* and *prapatti*, alone grants liberation. Therefore these two alone have the status of direct means to liberation. 17. Karma-yoga, jñāna-yoga, and the other disciplines that are sometimes described as means to liberation serve as means only through their relation to *bhakti*. 18. Karma-yoga is a special mode of action performed, following an Ācārya's instruction and with true knowledge of the individual self and the Supreme Self, according to one's ability, without attachment to fruit. It comprises prescribed daily and occasional acts and such permitted desire-motivated acts as are not prohibited. It is variously expressed as worship of the deity, austerity, pilgrimage, charity, sacrifice, and so forth. By removing the impurities present in the individual self, karma-yoga produces jñāna-yoga and thereby, or in some cases directly, becomes a cause of devotion to the Lord. 19. Jñāna-yoga is a special contemplation, undertaken by one whose internal organ has been purified by karma-yoga, upon the self as distinct from *prakṛti* and as existing solely as *śeṣa* of Īśvara.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -142,6 +148,11 @@ title = "१४ न्यासविद्याया वर्णनम्"
 आत्मनिक्षेपकार्पण्यम्” 
 
 इत्यङ्गपञ्चकयुक्ता । एतद्देहावसाने मोक्षप्रदा अन्तिमप्रत्ययनिरपेक्षा सकृत्क-र्तव्या न्यासः शरणागतिरित्यादिशब्दवेद्या ज्ञानविशेषरूपा । एषा प्रपत्तिर्गुरुमुखा-द्रहस्यशास्त्रेषु सम्प्रदायतया वेदितव्येति इह बालबोधनार्थं प्रवृत्ते ग्रन्थे न प्रकाश्येति विरम्यते ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+*Audārya* is the disposition of remaining unsatisfied even after giving without measure. *Cāturya* is skillfully covering the faults of those who have taken refuge. *Sthairya* is unshakable firmness. *Dhairya* is never allowing one's pledged word to fail. *Śaurya* is the ability to enter the forces of the enemy. *Parākrama* is the capacity to destroy those forces. The remaining qualities are to be understood in the same manner. 16. We now briefly describe the nature of *bhakti* and *prapatti*, which are special forms of cognition. Īśvara, becoming gracious through *bhakti* and *prapatti*, is Himself the one who grants liberation. Hence only these two possess the status of a direct means to *mokṣa*. 17. Karma-yoga, jñāna-yoga, and other disciplines that are spoken of as means to liberation are means only inasmuch as they lead to *bhakti*. 18. Karma-yoga is a particular discipline of action undertaken by a practitioner who, through the instruction of an Ācārya, has obtained correct knowledge of the individual self and the Supreme Self. According to one's ability, one performs these acts without attachment to their fruits. It includes daily and occasional duties as well as permitted desire-motivated acts that are not prohibited. It takes such forms as worship of deities, austerity, pilgrimage, charity, sacrifice, and others. Karma-yoga removes impurities adhering to the individual self, generates jñāna-yoga, and through that - or sometimes directly - produces devotion to the Lord. 19. Jñāna-yoga is the special contemplation, by one whose mind has been purified through karma-yoga, that one's self is distinct from *prakṛti* and exists solely as a subordinate of Īśvara.
 </details>
 
 <details><summary>वासुदेवः</summary>
@@ -158,4 +169,6 @@ title = "१४ न्यासविद्याया वर्णनम्"
 इति।
 
 यद्यप्येवं प्रपत्तिः प्रारब्धम् अपि निःशेषं विनाशयितुं शक्ता तथा ऽपि निःशेष-वैराग्याभावे राग-विषयम् अंशं तद्-अनुबन्धि दुःखं च स्थापयति। निःशेष-वैराग्ये तु निःशेषं निवर्तयति। अयम् एव परमैकान्तिनोर् दृप्तार्तयोर् भेद इत्य् आहुः।
+</details>
+
 </details>

@@ -12,6 +12,8 @@ title = "०६ अन्येषां प्रामाण्य-व्य�
 पाशुपताद्य्-आगमा अपि तथैव ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>अण्णङ्गराचार्यः</summary>
 
 **सर्गादी**ति ।
@@ -77,9 +79,19 @@ title = "०६ अन्येषां प्रामाण्य-व्य�
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+31. The Purāṇas, which teach the five topics beginning with creation - creation, re-creation, genealogies, Manvantaras, and dynastic histories - are classified as sāttvika, rājasa, and tāmasa. Since there is no contradiction in their true doctrinal portions, only passages contrary to the established truth are rejected as non-authoritative; all the rest are authoritative. The same principle applies to the Pāśupata and other Āgamas.
+</details>
+
 <details><summary>मूलम्</summary>
 
 ३१. सर्गादिपञ्चकप्रतिपादकपुराणेष्वपि सात्त्विकराजसतामसभेदभिन्नेषु तत्त्वांशे विरोधाभावात् विरुद्धांशोऽप्रमाणम् (विरुद्धांशो न प्रमाणम्), अन्यत् सर्वम् प्रमाणम् । पाशुपताद्यागमा अपि तथैव ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+31. Purāṇas teach five principal topics: creation, secondary creation, genealogies, Manvantaras, and dynastic histories. Although Purāṇas are classed as sāttvika, rājasa, and tāmasa, there is no conflict with the truth in their genuinely doctrinal teaching. Therefore only passages that oppose established truth are to be rejected as non-authoritative; everything else is authoritative. The same method applies to Pāśupata and other Āgamas.
 </details>
 
 <details><summary>वासुदेवः</summary>
@@ -123,6 +135,8 @@ title = "०६ अन्येषां प्रामाण्य-व्य�
 आदिना कापिल-संग्रहः । यद्यपि सांख्यस्य 'सांख्यं योगः पाञ्चरात्रम् ' इति वेदैः सह कथनं तथा ऽपि श्रुति-विरोधे तस्य बाध्यत्वम् एव । न हि साधर्म्य-मात्रेण वैधर्म्यं निवार्यते । अपाम् अग्निना सह द्रव्यत्व-साधर्म्येण स्पर्श-कृत-वैधर्म्याभाव-प्रसङ्गात् । 
 </details>
 
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ३२. +++(चतुर्मूर्तिप्रधान-)+++आगम+++(-सिद्धान्त)+++--+++(एक-मूर्ति-प्रधान-)+++दिव्य+++(=मन्त्र-सिद्धान्त)+++-  
@@ -131,6 +145,8 @@ title = "०६ अन्येषां प्रामाण्य-व्य�
 कार्त्स्न्येन प्रामाण्यम् ।  
 एवं **वैखानसागमस्यापि** ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
@@ -173,9 +189,19 @@ title = "०६ अन्येषां प्रामाण्य-व्य�
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+32. The Śrī Pāñcarātra Āgama, divided into the doctrinal forms called Āgama, Divya, Tantra, and Tantrāntara, is entirely authoritative because no part of it conflicts with the Veda. The same holds for the Vaikhānasa Āgama.
+</details>
+
 <details><summary>मूलम्</summary>
 
 ३२. आगमदिव्यतन्त्रतन्त्रान्तरसिद्धान्तभेदभिन्नस्य श्रीपाञ्चरात्रागमस्य क्वचिदपि वेदविरोधाभावात् कार्त्स्न्येन प्रामाण्यम् । एवं वैखानसागमस्यापि ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+32. The Pāñcarātra Āgama, with its divisions called Āgama, Divya, Tantra, and Tantrāntara, is wholly authoritative, because not even a small portion of it contradicts the Veda. The Vaikhānasa Āgama is likewise authoritative.
 </details>
 
 <details><summary>वासुदेवः</summary>
@@ -203,11 +229,15 @@ title = "०६ अन्येषां प्रामाण्य-व्य�
 इत्यादौ क्षिपाम्य् अजस्रम् अशुभान् इत्यादौ चेति चेन् न । द्विधा खलु भगवतः प्रवृत्तिः - असुर-मोहनार्थम् आश्रित-संरक्षणार्थं च । पञ्चरात्रे सत्त्वोत्तर-जन-संरक्षणार्थम् एव प्रवृत्तिः । अत एव सत्त्वोत्तराः शाण्डिल्यादय एव तच्-छास्त्र-प्रवक्तारः । अतो नैतच्-छास्त्रं विप्रलिप्सा-मूलकम् । न च साङ्गेषु वेदेषु निष्ठाम् अलभमानः शाण्डिल्यः पञ्चरात्र-तन्त्रम् अधीतवान् इति वेदाच्-छ्रैष्ठ्य-वचनं पञ्चरात्रस्य वेद-विरोध-ख्यापकम् इति वाच्यम् । शाण्डिल्यस्य पञ्चरात्र-शास्त्राभ्यास-पर्यन्तं वेद-वाक्याद् अर्थ-प्रतिपत्तिर् विशदा नाभूद् इति तद्-तात्पर्यात् । यथा भूम-विद्योपक्रमे तद्-विद्या-प्रशंसार्थम् ऋग्-वेदं भगवो ऽध्येमीत्यादिना कृत्स्नस्यापि वेदस्यानादरेण ज्ञान-हेतुत्वाभावम् उक्त्वा भूम-विद्याया एव ज्ञान-हेतुत्वं स्वीक्रियते । नैतावता भूम-व्यतिरिक्त-विद्या-निन्दा । अपि तु भूम-विद्या-प्रशंसैव । तद्-वद् अत्रापीति बोध्यम् । न च 'वासुदेवात् सङ्कर्षणो नाम जीवो जायते' इति पञ्चरात्रोक्ता जीवोत्पत्तिर् वेद-विरुद्धेति वाच्यम् । शरीराद्य्-अभिप्रायेण तथोक्तेः । 'यतो वा इमानि भूतानि जायन्ते' ( तै. उ. ३।१।१ ) इतिवत् । **एवम् इति** । वैखानसागमस्यापि साक्षाद् भगवद्-उक्तत्वात् कार्त्स्न्येन प्रामाण्यम् इति भावः ।
 </details>
 
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ३३. **धर्म-शास्त्राणाम्** अपि तथैव ।  
 शाण्डिल्य-पराशर-भारद्वाज-वसिष्ठ-हारीतादयो धर्मशास्त्र-प्रणेतारः ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
@@ -219,9 +249,21 @@ title = "०६ अन्येषां प्रामाण्य-व्य�
 इस प्रकार धर्मशास्त्रों का भी वही प्रामाण्य नहीं स्वीकारा जाता, जहाँ उनका वेदों से तत्त्व के विषय में विरोध है । धर्मशास्त्रों के प्रणेताओं में प्रख्यात कुछ निम्न महर्षि हैं - शाण्डिल्य, पराशर, भरद्वाज, वसिष्ठ तथा हारीत आदि ।  
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+33. The Dharmaśāstras are likewise authoritative. Śāṇḍilya, Parāśara, Bhāradvāja, Vasiṣṭha, Hārīta, and others are authors of Dharmaśāstras.
+</details>
+
 <details><summary>मूलम्</summary>
 
 ३३. धर्मशास्त्राणामपि तथैव । शाण्डिल्यपराशरभा(भ) रद्वाजवसिष्ठहारीतादयो धर्मशास्त्र-प्रणेतारः ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+33. Dharmaśāstras too are valid sources. Śāṇḍilya, Parāśara, Bhāradvāja, Vasiṣṭha, Hārīta, and others are Dharmaśāstra teachers.
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -229,9 +271,16 @@ title = "०६ अन्येषां प्रामाण्य-व्य�
 ३५. **शिल्पो** नाम कर्षणादि-गोपुर-प्राकार-निर्माणादि-प्रतिपादकः (प्राकारादिनिर्माणप्रतिपादकः) ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>शिवप्रसादः (हिं)</summary>
 
 शिल्पशास्त्र, आयुर्वेदशास्त्र, गान्धर्वशास्त्र, नाट्यशास्त्र आदि का भी उपर्युक्त अंश में ही प्रामाण्य स्वीकार किया जाता है । कर्षण आदि तथा गोपुर एवं प्राकार आदि के निर्माण की प्रतिपादिका शिल्पविद्या है । 
+</details>
+
+<details><summary>GPT 5.6 Sol.</summary>
+
+34. The useful portions of Śilpaśāstra, Āyurveda, Gāndharva, Bharata's Nāṭyaśāstra, and similar disciplines are likewise authoritative.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -239,19 +288,40 @@ title = "०६ अन्येषां प्रामाण्य-व्य�
 ३५. शिल्पो नाम कर्षणादिगोपुरप्राकारनिर्माणादिप्रतिपादकः (प्राकारादिनिर्माणप्रतिपादकः) ।
 </details>
 
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+34. Useful teachings found in Śilpaśāstra, Āyurveda, Gāndharva, Bharata's Nāṭyaśāstra, and similar works are also valid. 35. *Śilpa* is the science that explains matters such as cultivation and the construction of *gopuras*, enclosure walls, and other structures.
+</details>
+
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ३६. आयुर्वेदो वैद्यकम् ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
 वैद्यक को आयुर्वेद कहते हैं । 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+35. *Śilpa* teaches such matters as cultivation and the construction of temple towers, enclosure walls, and related structures. **[Editorial reconstruction: the first example is OCR-damaged; the commentary reads it as cultivation/ploughing.]** 36. Āyurveda is the science of medicine.
+</details>
+
 <details><summary>मूलम्</summary>
 
 ३६. आयुर्वेदो वैद्यकम् ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+36. Āyurveda is medical science.
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -259,9 +329,16 @@ title = "०६ अन्येषां प्रामाण्य-व्य�
 ३७. गान्धर्वो नाम गानादि-निरूपकः (गान्धर्वो गानादिनिरूपकः) ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>शिवप्रसादः (हिं)</summary>
 
 गान इत्यादि का निरूपण करने वाली गान्धर्वविद्या है । 
+</details>
+
+<details><summary>GPT 5.6 Sol.</summary>
+
+37. Gāndharva is the discipline that explains singing, music, and related arts.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -269,14 +346,28 @@ title = "०६ अन्येषां प्रामाण्य-व्य�
 ३७. गान्धर्वो नाम गानादिनिरूपकः (गान्धर्वो गानादिनिरूपकः) ।
 </details>
 
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+37. The science that treats music and singing is Gāndharva.
+</details>
+
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ३८. भरतागमो नृत्यादि-निरूपकः (विधायकः) ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>शिवप्रसादः (हिं)</summary>
 
 भरतागम ( नाट्य- शास्त्र ) नृत्त आदि का विधान करता है। 
+</details>
+
+<details><summary>GPT 5.6 Sol.</summary>
+
+38. Bharata's śāstra explains dance and related dramatic arts.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -284,11 +375,20 @@ title = "०६ अन्येषां प्रामाण्य-व्य�
 ३८. भरतागमो नृत्यादिनिरूपकः (विधायकः) ।
 </details>
 
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+38. Bharata's Nāṭyaśāstra explains dance and related arts.
+</details>
+
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ३९. पुनश् चतुः-षष्टि-कला-रूपेषु शास्त्रेषु  
 तत्त्वोपाय-पुरुषार्थोपयुक्तानि प्रमाणानि ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
@@ -300,12 +400,24 @@ title = "०६ अन्येषां प्रामाण्य-व्य�
 इसी तरह शिल्प, आयुर्वेद, गान्धर्ववेद तथा चौसठ कलाओं का भी उपर्युक्त अंश में हम प्रामाण्य स्वीकार करते हैं ।
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+39. Likewise, among the sciences comprising the sixty-four arts, those portions useful for understanding reality, the means, and the human goals are authoritative.
+</details>
+
 <details><summary>मूलम्</summary>
 
 ३९. पुनश्चतुःषष्टिकलारूपेषु शास्त्रेषु तत्त्वोपायपुरुषार्थोपयुक्तानि प्रमाणानि ।
 </details>
 
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+39. Of the many sciences included among the sixty-four arts, whatever is useful with respect to truth, the human goals, and the means to them is authoritative.
+</details>
+
 <details><summary>वासुदेवः</summary>
 
 **चतुःषष्टि-कलेति** । चतुःषष्टि-कलाश् च शैव-तन्त्रोक्ताः श्रीमद्-भागवत-टीकायां ( द. पू. अ. ४५ श्लो. ३६ ) श्रीधर-स्वामिभिर् निर्दिष्टाः । तथा हि - गीतम् १ वाद्यम् २ नृत्यम् ३ नाट्यम् ४ आलेख्यम् ५ विशेषकच्छेद्यम् ६ तण्डुल-कुसुम-बलि-प्रकाराः ७ पुष्पास्तरणम् ८ दशन-वसनाङ्ग-रागाः ९ मणि-भूमिका-कर्म १० शयन-रचनम् ११ उदक-वाद्यम् १२ उदक-घातः १३ चित्र-योगाः १४ माल्य-ग्रथन-विकल्पाः १५ शेखरापीड-योजनम् १६ नेपथ्य-योगाः १७ कर्ण-पत्रमङ्गाः १८ सुगन्ध-युक्तिः १९ भूषण-योजनम् २० ऐन्द्र-जालम् २१ कौतुमार-योगाः २२ हस्त-लाघवम् २३ चित्र-शाकापूप-भक्ष-विकार-क्रिया २४ पानक-रस-रागासव-योजनम् २५ सूची-कर्म २६ सूत्र-क्रीडा २७ प्रहेलिका २८ प्रतिमाला २९ दुर्वचक-योगाः ३० पुस्तक-वाचनम् ३१ नाटकाख्यायिका-दर्शनम् ३२ काव्य-समस्या-पूरणम् ३३ पट्टिका-वेत्र-बाण-विकल्पाः ३४ तर्क-कर्माणि ३५ तक्षणम् ३६ वास्तु-विद्या ३७ रूप्य-रत्न-परीक्षा ३८ धातुवादः ३९ मणि-राग-ज्ञानम् ४० आकर-ज्ञानम् ४१ वृक्षायुर्वेद-योगाः ४२ मेष-कुक्कुट-लावक-युद्ध-विधिः ४३ शुक-सारिका-प्रलापनम् ४४ उत्सादनम् ४५ केश-मार्जन-कौशलम् ४६ अक्षर-मुष्टिका-कथनम् ४७ म्लेच्छित-कुतर्क-विकल्पाः ४८ देश-भाषा-ज्ञानम् ४९ पुष्प-शकटिका-निमित्त-ज्ञानम् ५० यन्त्र-मातृका-धारण-मातृका ५१ संवाच्यम् ५२ मानसी काव्य-क्रिया ५३ अभिधान-कोशः ५४ छन्दो-ज्ञानम् ५५ क्रिया-विकल्पाः ५६ छलितक-योगाः ५७ वस्त्र-गोपनानि ५८ द्यूत-विशेषः ५९ आकर्षक-क्रीडा ६० बाल-क्रीडनकानि ६१ वैनायिकानाम् ६२ वैजयिकानाम् ६३ वैतालिकानां च विद्यानां ज्ञानम् ६४ इति । 
+</details>
+
 </details>

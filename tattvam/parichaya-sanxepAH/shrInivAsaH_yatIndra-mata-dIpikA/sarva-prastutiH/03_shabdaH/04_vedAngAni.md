@@ -10,6 +10,8 @@ title = "०४ वेदाङ्गानि"
 इत्य् एतान्य् **अङ्गानि** ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>अण्णङ्गराचार्यः</summary>
 
 **मनोमये**ति । 'स क्रतुः कुर्वीत, मनोमयः प्राणशरीर' (छा०) इति मनोमयत्वादिगुणविशिष्टब्रह्मोपासनविधिर्विशिष्टविधिः । विशेष्यविशेषणयोर्द्वयोरप्राप्तौ विशिष्टविधिरूरीकृतः । एवं सोमेन यजेतेति सोमविशिष्टयागविधिर्बोध्यः ।  
@@ -21,9 +23,21 @@ title = "०४ वेदाङ्गानि"
 अनुवाद - इस तरह विधि, अर्थवाद एवं मन्त्र स्वरूप वेद के छः अङ्ग हैं- छन्द, शिक्षा, कल्प, निरुक्त, ज्योतिष एवं व्याकरण । 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+19. The Veda, consisting of injunctions, *arthavādas*, and mantras, has six auxiliaries: meter (*chandas*), ritual procedure (*kalpa*), phonetics (*śikṣā*), etymology (*nirukta*), astronomy/astrology (*jyotiṣa*), and grammar (*vyākaraṇa*).
+</details>
+
 <details><summary>मूलम्</summary>
 
 १९. एवं विध्यर्थवादमन्त्रात्मकस्य वेदस्य छन्दः, कल्पः, शिक्षा, निरुक्तं, ज्योतिषं (ज्यौतिषं), व्याकरणम् इत्येतान्यङ्गानि ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+19. The Veda, made up of injunction, *arthavāda*, and mantra, has six limbs: *chandas*, *kalpa*, *śikṣā*, *nirukta*, *jyotiṣa*, and *vyākaraṇa*.
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -31,9 +45,16 @@ title = "०४ वेदाङ्गानि"
 २०. **छन्दो** ऽनुष्टुप्-त्रिष्टुब्-आदि-प्रतिपादन-रूपः (रूपम्) ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>शिवप्रसादः (हिं)</summary>
 
 अनुष्टुप् त्रिष्टुप् आदि छन्दों के स्वरूप का निरूपण करने वाला शास्त्र छन्दः शास्त्र कहलाता है । 
+</details>
+
+<details><summary>GPT 5.6 Sol.</summary>
+
+20. *Chandas* teaches meters such as Anuṣṭubh and Triṣṭubh.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -41,14 +62,28 @@ title = "०४ वेदाङ्गानि"
 २०. छन्दो ऽनुष्टुप्त्रिष्टुबादिप्रतिपादनरूपः (रूपम्) ।
 </details>
 
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+20. The science that explains meters such as Anuṣṭubh and Triṣṭubh is *chandas*.
+</details>
+
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 २१. श्रौत-स्मार्त-प्रयोग-प्रतिपादन-परः **कल्पः** ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>शिवप्रसादः (हिं)</summary>
 
 श्रौत एवं स्मार्त यागों के स्वरूप आदि का निरूपण करने वाला शास्त्र कल्प कहलाता है । 
+</details>
+
+<details><summary>GPT 5.6 Sol.</summary>
+
+21. *Kalpa* teaches the performance of Śrauta and Smārta rites.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -56,19 +91,40 @@ title = "०४ वेदाङ्गानि"
 २१. श्रौतस्मार्तप्रयोगप्रतिपादनपरः कल्पः ।
 </details>
 
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+21. The section of śāstra that teaches Śrauta and Smārta ritual procedures is *kalpa*.
+</details>
+
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 २२. शिक्षा वर्ण-निर्णयात्मिका ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
 वर्णों के स्वरूप, संख्या, उच्चारणस्थान, स्वर, मात्रा आदि का निरूपण करने वाला वेदाङ्ग शिक्षा शब्द से अभिहित किया जाता है । 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+22. *Śikṣā* determines the proper nature and pronunciation of phonemes.
+</details>
+
 <details><summary>मूलम्</summary>
 
 २२. शिक्षा वर्ण-निर्णयात्मिका ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+22. The science that determines the form and correct articulation - including accent - of phonemes such as *a* and the other sounds is *śikṣā*.
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -76,14 +132,28 @@ title = "०४ वेदाङ्गानि"
 २३. निरुक्तम् (खा) अपूर्वार्थ-प्रतिपादकम् ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>शिवप्रसादः (हिं)</summary>
 
 निरुक्त तथा निर्वचन के द्वारा वैदिक पदों के अलौकिक तथा अपूर्व अर्थ का प्रतिपादन करने वाला शास्त्र निरुक्त कहलाता है 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+23. *Nirukta* explains uncommon or otherwise obscure meanings of words.
+</details>
+
 <details><summary>मूलम्</summary>
 
 २३. निरुक्तम् (खा) अपूर्वार्थ-प्रतिपादकम् ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+23. *Nirukta* explains unusual and difficult meanings of words.
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -91,9 +161,16 @@ title = "०४ वेदाङ्गानि"
 २४. ज्योतिषम् (ज्यौतिषम्) अध्ययन--तद्-अर्थानुष्ठान-काल-निर्णयात्मकम् ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>शिवप्रसादः (हिं)</summary>
 
 अध्ययन तथा अधीत अर्थों के अनुष्ठान आदि के लिए उचित काल का निर्णय करने वाला शास्त्र ज्योतिष कहलाता है । 
+</details>
+
+<details><summary>GPT 5.6 Sol.</summary>
+
+24. *Jyotiṣa* determines the proper times for Vedic study and for the performance of rites taught in the Veda.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -101,10 +178,19 @@ title = "०४ वेदाङ्गानि"
 २४. ज्योतिषम् (ज्यौतिषम्) अध्ययनतदर्थानुष्ठानकालनिर्णयात्मकम् ।
 </details>
 
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+24. *Jyotiṣa* determines the times at which Vedic study and the ritual acts prescribed by the Veda should be undertaken.
+</details>
+
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 २५. व्याकरणं तु सु-शब्द-स्वरादि-समर्थन-परम् ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>अण्णङ्गराचार्यः</summary>
 
@@ -117,11 +203,16 @@ title = "०४ वेदाङ्गानि"
 > शिक्षाया वर्णशिक्षा पदसमधिगमो व्याक्रियानिर्वचोभ्यां छन्दः छन्दश्चितौ स्याद् गमयति समयं ज्यात्थ रहना[[??]] । कल्पेऽनुष्ठानमुक्तं ह्यु[[?]]तगमितयोर्न्यायमीमांसयोः स्यादर्थव्यक्ति[[??]]पुराणस्मृतिषु तदनुगास्त्वां विचिन्वन्ति वेदाः ॥ (श्रीरङ्ग-स्तव) 
 
 इति श्लोकोऽत्रानुसन्धेयः ।
-</details> 
+</details>
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
 व्याकरणशास्त्र में तो साधु पदों के अर्थ, उनकी व्युत्पत्ति तथा साधुत्वान्वाख्यान एवं उनके स्वर इत्यादि का समर्थन किया जाता है।
+</details>
+
+<details><summary>GPT 5.6 Sol.</summary>
+
+25. *Vyākaraṇa* establishes correct words, accents, and related matters. **[Editorial reconstruction: the OCR reads a phrase that is evidently about correct linguistic form and accent.]** 26.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -129,19 +220,40 @@ title = "०४ वेदाङ्गानि"
 २५. व्याकरणं तु सुशब्दस्वरादिसमर्थनपरम् ।
 </details>
 
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+25. *Vyākaraṇa* determines the use of correct words, accent, and related linguistic matters.
+</details>
+
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 २६. एवं साङ्गस्य वेदस्य प्रामाण्यं सिद्धम् ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
 इस तरह साङ्ग वेद की प्रामाणिकता सिद्ध होती है । 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+Thus the authority of the Veda together with its six limbs is established.
+</details>
+
 <details><summary>मूलम्</summary>
 
 २६. एवं साङ्गस्य वेदस्य प्रामाण्यं सिद्धम् ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+26. In this way the validity of the Veda together with its six auxiliaries is established.
+</details>
+
 </details>
 
 

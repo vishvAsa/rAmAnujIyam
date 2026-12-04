@@ -10,6 +10,8 @@ title = "०५ अनुमानस्य भेदद्वयम्"
 द्विधा विभज्य केचिदाहुः ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>शिवप्रसादः (हिं)</summary>
 
 अनुवाद – इस अनुमान को स्वार्थ एवं परार्थ दो भागों में विभक्त करके कुछ लोगों ने उसके दो भेद किए – स्वार्थानुमान तथा परार्थानुमान । 
@@ -21,9 +23,21 @@ title = "०५ अनुमानस्य भेदद्वयम्"
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+**[Editorial reconstruction: the phrase is technically compressed; it denies inference where the required concomitance can never be grounded.]** 19. Some divide inference into inference for oneself (*svārthānumāna*) and inference for another (*parārthānumāna*).
+</details>
+
 <details><summary>मूलम्</summary>
 
 १९. तदेतदनुमानं स्वार्थं परार्थं चेति द्विधा विभज्य केचिदाहुः ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+19. Some thinkers divide inference into *svārthānumāna*, inference for oneself, and *parārthānumāna*, inference stated for another.
+</details>
+
 </details>
 
 
@@ -34,6 +48,8 @@ title = "०५ अनुमानस्य भेदद्वयम्"
 स्व-व्यवहार-मात्र-हेतुत्वम्  
 इति स्वार्थानुमानम् एव इत्य् अपरे ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
@@ -51,6 +67,10 @@ title = "०५ अनुमानस्य भेदद्वयम्"
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+20. Others say that, because every inference operates through one's own recollection and ascertainment and directly serves one's own cognitive activity, all inference is fundamentally *svārthānumāna*.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -58,6 +78,13 @@ title = "०५ अनुमानस्य भेदद्वयम्"
 स्व-प्रतिसन्धानादि-बलेन प्रवृत्ततया  
 स्व-व्यवहार-मात्र-हेतुत्वम्  
 इति स्वार्थानुमानम् एव इत्य् अपरे ।
+
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+20. Other thinkers hold that all inferences are fundamentally for oneself because they proceed through each person's own recollection and cognitive connection and thereby serve that person's own practical cognition.
+</details>
 
 </details>
 

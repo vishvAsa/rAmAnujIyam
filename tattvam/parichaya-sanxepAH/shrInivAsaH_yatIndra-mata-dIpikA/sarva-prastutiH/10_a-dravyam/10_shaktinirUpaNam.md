@@ -11,6 +11,8 @@ title = "१० शक्तिनिरूपणम्"
 तर्कागमाभ्यां तत्-सिद्धिः ।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>अण्णङ्गराचार्यः</summary>
   
 **'अथ शक्ति'**रिति । अग्नौ दाहकशक्तिः, जलेक्लेदनशक्तिरित्यादि ।  
@@ -44,12 +46,21 @@ XXX पावकस्य यथोष्णता (वि० पु०)
 और शक्ति उसके कारणत्व का निर्वाह करती है । 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+16. Now power (*śakti*) is explained. Power is a particular non-substance that enables all causes to exercise their causal capacity. Its existence is established by reasoning and scripture.
+</details>
 
 <details><summary>मूलम्</summary>
 
 अथ शक्तिः ।  
 सर्वकारणानां कारणत्वनिर्वाहकः कश्चिदद्रव्यविशेषः शक्तिः ।  
 तर्कागमाभ्यां तत्सिद्धिः ।  
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+16. We now explain power. *Śakti* is a special non-substance through which every cause is able to perform its causal function. Its existence is established both by inference and by scripture.
 </details>
 
 <details><summary>वासुदेवः</summary>
@@ -61,6 +72,8 @@ XXX पावकस्य यथोष्णता (वि० पु०)
 (अहि. सं.) इत्यादिर् द्रष्टव्यः । 
 </details>
 
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 +++(तर्कतः सिद्धिर् यथा -)+++  
@@ -70,6 +83,8 @@ XXX पावकस्य यथोष्णता (वि० पु०)
 सा ह्य् अतीन्द्रिया शक्तिः ।  
 अयस्-कान्तादिषु तत्-प्रसिद्धिः ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>अण्णङ्गराचार्यः</summary>
 
@@ -139,6 +154,10 @@ XXX पावकस्य यथोष्णता (वि० पु०)
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+When an obstructing gem, mantra, or similar factor is present, fire may fail to burn even though there is no defect either in the fire's own nature or in its ordinary auxiliaries. The supersensuous factor whose obstruction accounts for this is *śakti*. Such power is established also in magnets and similar things. *Śakti* occurs in the six substances.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -149,9 +168,16 @@ XXX पावकस्य यथोष्णता (वि० पु०)
 
 </details>
 
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+When an obstructing gem, mantra, or similar factor is present, fire may fail to burn even though neither its own nature nor its ordinary auxiliary causes are defective. The supersensuous factor whose suppression explains the absence of burning is called power.
+</details>
+
 <details><summary>वासुदेवः</summary>
 
 **अयस्कान्तादिष्व् इति** । आदिना दुंदुभिस्वनादयः । ननु शक्तिः शक्तिविशिष्टा न वा । ना ऽऽद्यः । तस्या अपि शक्तेः शक्तिविशिष्टत्वेनानवस्थापातात् । नान्त्यः । तथा सति तस्याः कारणत्वं न स्यात् । अशक्तत्वात् । अन्यथा सिकताभ्यो ऽपि तैलमुत्पद्येतेति चेन् मैवम् । शक्त्यन्तराभावे ऽपि कारणानां कार्यानुगुण्यरूपतया तस्याः सिद्धत्वात् । अन्यथोष्णत्वम् उष्णं न वा । आद्ये ऽनवस्था । अन्त्ये कार्यं न जनयेच्-छीतवद्-इत्यादिप्रसङ्गात् । 
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -162,6 +188,8 @@ XXX पावकस्य यथोष्णता (वि० पु०)
 </details>
 
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>शिवप्रसादः (हिं)</summary>
 
 वह शक्ति छह द्रव्य में रहती है ।  
@@ -169,18 +197,26 @@ XXX पावकस्य यथोष्णता (वि० पु०)
 इस प्रकार सर्वत्र शक्ति नामक धर्म की सिद्धि होती है ।
 </details>
 
-
 <details><summary>शिवप्रसादः (हिं)</summary>
 
 शक्ति छहों द्रव्यों में रहती है । ऐसा कोई भी द्रव्य नहीं है, जिसमें शक्ति न हो । विष्णुपुराण के 'शक्तयः सर्व- भावानाम्' इत्यादि वाक्य के द्वारा बतलाया गया है कि श्रीभगवान् में जगत् की सृष्टि आदि करने की शक्ति विद्यमान है तथा वह प्रमाणसिद्ध है । 'पराऽस्य शक्ति- विविधैव श्रूयते श्रुति कहती है कि श्रीभगवान् में अनेक प्रकार की पराशक्तियाँ सुनी जाती हैं । यह श्रुति भी परमात्मा की शक्ति का वर्णन करती है । इस प्रकार स्पष्ट है कि सभी वस्तुओं में शक्ति नामक धर्म रहता है । 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+Its presence in Bhagavān is well known from the *Viṣṇu Purāṇa* and similar authorities. Thus it is established that the special property called *śakti* is present wherever causal efficacy requires it.
+</details>
 
 <details><summary>मूलम्</summary>
 
 सा शक्तिः षड्द्रव्यवर्तिनी ।  
 भगवन्निष्ठत्वं पुराणरत्नादिषु प्रसिद्धम् ।  
 एवं सर्वत्रापि शक्तिनामकधर्मविशेषसिद्धिः । 
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+A comparable power is observed in magnets and other objects. *Śakti* exists in the six relevant substances, and its existence in Bhagavān is well known from the *Viṣṇu Purāṇa*. Thus this special property called *śakti* is established generally.
 </details>
 
 <details><summary>वासुदेवः</summary>
@@ -192,6 +228,8 @@ XXX पावकस्य यथोष्णता (वि० पु०)
 > भवन्ति तपतां श्रेष्ठ पावकस्य यथोष्णता ।। 
 
 इति ।
+</details>
+
 </details>
 
 

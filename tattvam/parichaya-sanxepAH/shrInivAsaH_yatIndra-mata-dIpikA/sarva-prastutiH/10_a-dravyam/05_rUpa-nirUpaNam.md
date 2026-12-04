@@ -8,6 +8,8 @@ title = "०५ रूप-निरूपणम्"
 अस्मद्-आदि-चक्षुर्-इन्द्रियैक-ग्राह्य--विजातीय-व्यावृत्तम् अद्रव्यं रूपम् । 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>शिवप्रसादः (हिं)</summary>
 
 अनुवाद - हम लोगों की केवल चक्षुरिन्द्रिय से गृहीत होने वाले पदार्थों से भिन्न जितने पदार्थ हैं, उनसे भिन्न बना हुआ जो अद्रव्य है, वही रूप है । 
@@ -22,15 +24,26 @@ title = "०५ रूप-निरूपणम्"
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+Form/color is a non-substance apprehended specifically by the visual organ of beings such as ourselves and distinguished from other non-substances.
+</details>
 
 <details><summary>मूलम्</summary>
 
 अस्मदादिचक्षुरिन्द्रियैकप्राह्यविजातीयव्यावृत्तमद्रव्यं रूपम् । 
 </details>
 
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+Form or color is a non-substance perceived only by the visual sense and distinct from other non-substances. It is fourfold: white, red, yellow, and dark.
+</details>
+
 <details><summary>वासुदेवः</summary>
 
 **चक्षुर्-इन्द्रियैक-ग्राह्येति** । चक्षुर्-इन्द्रिय-मात्र-ग्राह्यम् इत्य् अर्थः । 
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -44,11 +57,12 @@ title = "०५ रूप-निरूपणम्"
 पीतम् अपि रक्तावान्तर-भेदं केचिद् इच्छन्ति, श्रुत्य्-अनुसारात् ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>अण्णङ्गराचार्यः</summary>
 
 **'श्रुत्यनुसारा'**दिति । 'यदग्ने रोहितं रूपं तेजसस्तद्रूपं, यच्छुक्लं तदपां, यत् कृष्णं तदन्नस्य' (छान्दो०) इति श्रुतौ रूपत्रयस्यैव कीर्तनादित्यर्थः ।   
 </details>
-
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
@@ -61,11 +75,20 @@ title = "०५ रूप-निरूपणम्"
 रूपों के भेद - रूप चार प्रकार के होते हैं - श्वेत, रक्त, कृष्ण और पीत । इन चारों, रूपों के भी कई-कई अवान्तर भेद होते हैं । निदर्शनार्थं यतीन्द्रमतदीपिकाकार ने इन चारों रूपों के कुछ अवान्तर भेदों का निर्देश किया है । कुछ लोग कहते हैं कि रूप तीन ही होते हैं— श्वेत, रक्त और कृष्ण । पीत भी रक्त का ही अवान्तर भेद है। श्रुतियाँ इन तीन रूपों का ही वर्णन करती हैं। छान्दोग्यश्रुति पृथिवी, जल एवं तेज, इन तीन भूतों का तीन ही रूप बतलाती हैं। किन्तु यतीन्द्रमतदीपिकाकार उपर्युक्त चार रूपों को ही मानते हैं । 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+It is fourfold: white, red, yellow, and dark/black. The forms of water, crystal, conch, shell, moon, and the like are varieties of white. The forms of fire, hibiscus, pomegranate, bandhujīva flower, coral, ruby, and the like are varieties of red. Gold, orpiment, turmeric, and similar substances are varieties of yellow. Emerald, bee, rain-cloud, darkness, tamāla, dūrvā grass, and the like are varieties of dark color. Some, following scriptural usage, regard yellow as a subordinate variety of red.
+</details>
 
 <details><summary>मूलम्</summary>
 
 तच्चतुर्धा – श्वेतरक्तपीतकृष्णभेदात् । तत्र सलिलकलधौतशङ्खशुक्तिशशाङ्कादीनां रूप-विशेषाः श्वेतभेदाः । हुतवहजपादाडिमबन्धुजीवविद्रुमपद्मरागादीनां तु रूपविशेषाः रक्तभेदाः । काञ्चनहरितालहरिद्रादीनां रूपविशेषाः पीतभेदाः । मरकतमधुकर-जलधरतिमिरतमालदूर्वादीनां रूपविशेषाः कृष्णभेदाः । पीतमपि रक्तावान्तर-भेदं केचिदिच्छन्ति, श्रुत्यनुसारात् ।  
 
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+Water, crystal, conch, shell, moon, and similar things exemplify varieties of white. Fire, hibiscus, pomegranate, bandhujīva flower, coral, ruby, and the like exemplify red. Gold, yellow mineral pigment, turmeric, and the like exemplify yellow. Emerald, bee, rain-cloud, night, tamāla, dūrvā grass, and similar objects exemplify dark color. Some, relying on scriptural usage, treat yellow as a subordinate variation of red.
 </details>
 
 <details><summary>वासुदेवः</summary>
@@ -75,6 +98,8 @@ title = "०५ रूप-निरूपणम्"
 > यद् अग्ने रोहितं रूपं तेजसस् तद् रूपं यच् छुल्कं तद् अपां यत् कृष्णं तद् अन्नस्य ' (छा० ६।४।१)
 
 इति श्रुतौ त्रयाणाम् एव रूपाणां प्रतिपादनाद् इति भावः । 
+</details>
+
 </details>
 
 [[२६९]]
@@ -89,6 +114,8 @@ title = "०५ रूप-निरूपणम्"
 </details>
 
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>शिवप्रसादः (हिं)</summary>
 
 दूसरे प्रकार से रूप के दो भेद किये जाते हैं— भास्वर तथा अभास्वर । तेज में रहने वाला रूप भास्वर होता है । पृथिवी तथा जल में अभास्वर रूप रहता है। 
@@ -100,15 +127,26 @@ title = "०५ रूप-निरूपणम्"
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+In another classification, form is twofold: luminous (*bhāsvara*) and non-luminous (*abhāsvara*). Form belonging to *tejas* is luminous; that belonging to earth and water is non-luminous. Thus there are only four fundamental colors.
+</details>
 
 <details><summary>मूलम्</summary>
 
 प्रकारान्तरेण रूपं द्विविधम् – भास्वराभास्वरभेदात् । तेजोगतम् भास्वरम् । क्षितिसलिलगतम् अभास्वरम् ।
 </details>
 
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+By another division, form is luminous or non-luminous. Form in *tejas* is luminous, whereas form in earth and water is non-luminous. In any case, only four fundamental colors are admitted.
+</details>
+
 <details><summary>वासुदेवः</summary>
 
 **तेजोगतम् इति** । तेजसि रूपं रक्त-भास्वरम् । सलिले तु शुक्ल-भास्वरम् । पृथिव्यां बहु-विधम् अभास्वरम् । यद्यपि मन्त्र-शास्त्रे पीता भूमिः श्वेतम् अम्भो वह्नि-पवनौ रक्त-धूम्रौ द्यौर् नीलेति पञ्चानाम् अपि भूतानां रूपवत्त्वं दृश्यते तथा ऽपि तत् केवलं ध्यानार्थम् एव । यथा तत्र मन्त्र-वर्णानाम् अपि रूपं ध्यानार्थं वर्णितं तद्वत् । अन्यथा ' यद् अग्ने ' इत्य् उक्त-श्रुति-विरोधः । अनुभव-विरोधश् च । चतुर्-विधस्यापि रूपस्य पृथिव्याम् उपलम्भात् । श्रुतौ पृथिव्याः कृष्ण-रूपोक्तिस् तु न रूपान्तर-विरह-परा । कलुष-जलादौ वर्ण-भेदस् तु पृथिवी-संसर्ग-विशेषाद् एव । 
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -118,6 +156,8 @@ title = "०५ रूप-निरूपणम्"
 अत एव चित्र-गन्ध-स्पर्श-रसानाम् अपि निरासः ।  
 इति रूपम् ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
@@ -136,13 +176,24 @@ title = "०५ रूप-निरूपणम्"
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+The doctrine of a fifth color called “variegated” (*citra*) is thereby rejected. For the same reason, separate categories called variegated smell, variegated touch, and variegated taste are rejected. This completes the exposition of form. 11.
+</details>
 
 <details><summary>मूलम्</summary>
 
 एवं चत्वार्येव रूपाणि । तेन चित्रं नाम पञ्चमं रूपमिति मतनिरासः । अत एव चित्रगन्धस्पर्शरसानामपि निरासः । इति रूपम् ।
 </details>
 
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+This refutes the theory of a fifth fundamental color called “variegated color.” The same reasoning rejects separate entities called variegated smell, variegated touch, and variegated taste. This completes the explanation of form.
+</details>
+
 <details><summary>वासुदेवः</summary>
 
 **चित्रम् इति** । यत् तु नैयायिकाश् चित्रम् इति किमपि रूपान्तरम् अस्ति । अन्यथा श्वेत-पीताद्यनेक-तन्त्व्-आरब्ध-पटस्य नीरूपत्वेनाप्रत्यक्ष-प्रसङ्गाद् इत्य् आहुः । तन् न । अवयवातिरिक्तस्यावयविनो ऽभावात् । अवयवेषु च श्वेतादेर् एकैकस्यैवोपलम्भात् ।
+</details>
+
 </details>

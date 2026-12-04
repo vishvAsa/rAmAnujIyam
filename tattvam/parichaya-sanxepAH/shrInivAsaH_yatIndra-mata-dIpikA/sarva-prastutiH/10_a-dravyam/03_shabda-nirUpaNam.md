@@ -15,13 +15,13 @@ title = "०३ शब्द-निरूपणम्"
 श्रोत्रेन्द्रिय-गमनाद् वा व्यञ्जक-वाय्व्-आगमनात् वा शब्द-ग्रहः ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>अण्णङ्गराचार्यः</summary>
 
 **'पञ्चाशदक्षरात्मक'** इति । अका ह्रस्वदीर्घभेदेन दशविधत्वम् । दीर्घलृकारोऽपिवर्णमातृकाया पठितः । एचश्वत्वारः । अनुस्वारो विसर्गश्चेत्याहत्याचः षोडश । स्पर्शा पञ्चविंशतिः । यणश्वत्वारः । ऊष्माणश्चत्वारः । क्ष इत्येकम् । इत्यक्षरमातृका पञ्चाशदक्षरात्मिका कथिता ।  
 **'व्यञ्जके'**ति । शब्दाश्रयावयवसहितवाय्वभिघाततः श्रोत्रेण शब्दोपलब्धिरित्यर्थः ।  
 </details>
-
-
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
@@ -65,10 +65,19 @@ title = "०३ शब्द-निरूपणम्"
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+7. Sound is that which, residing in the five gross elements, is apprehended by the auditory sense of beings such as ourselves. It is twofold: articulate (*varṇātmaka*) and non-articulate (*avarṇātmaka*). Articulate sound consists of the fifty letters beginning with *a*, *ka*, *ca*, *ṭa*, *ta*, *pa*, and so forth. In gods, humans, and others it is manifested by the palate and the other organs of articulation. Non-articulate sound is produced by drums and similar sources. Sound of both kinds is apprehended by the auditory organ. Its apprehension may be explained either through the extension of the auditory sense toward the sound or through the movement toward the ear of air that manifests the sound.
+</details>
 
 <details><summary>मूलम्</summary>
 
 ७. अस्मदादिश्रोत्रग्राह्यः पञ्चभूतवर्ती शब्दः । स च द्विविधः – वर्णात्मकः अवर्णात्मकश्चेति । अकचटतपयादिपञ्चाशदक्षरात्मको वर्णात्मकः । स देवमनुष्यादीनां ताल्वादिव्यङ्ग्यः। भेर्यादिजन्योऽवर्णात्मकः । एवम्भूतः शब्दः श्रोत्रेन्द्रियेण गृह्यते । श्रोत्रेन्द्रियगमनाद्वा व्यञ्जकवाय्वागमनात्वा शब्दग्रहः ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+7. Sound is apprehended by our auditory organ and exists in the five gross elements. It is of two types, articulate and non-articulate. Articulate sound consists of the fifty letters beginning with *a*, *ka*, *ca*, *ṭa*, *ta*, *pa*, and the other alphabetic classes. Gods, humans, and other speaking beings manifest such sounds through the palate and the remaining vocal organs. Sound produced by drums and similar objects is non-articulate. Sound of either kind is apprehended by the auditory sense. This may occur because the auditory organ extends toward the sound, or because air that manifests the sound travels into the auditory organ.
 </details>
 
 <details><summary>वासुदेवः</summary>
@@ -94,6 +103,8 @@ title = "०३ शब्द-निरूपणम्"
 **व्यञ्जकेति** । शब्दाधार-भेर्याद्यवयवागमेन शब्दाधार-वाय्वागमनेन वा दूरस्थ-शब्द-ग्रह इत्य् अपि केचित् । 
 </details>
 
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > ८. ननु श्रुत्या +++(ॐ-)+++शब्दस्य द्रव्यत्वम् प्रतीयते ।  
@@ -106,11 +117,12 @@ title = "०३ शब्द-निरूपणम्"
 इति शब्दः ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>अण्णङ्गराचार्यः</summary>
 
 अकारस्य 'तस्य प्रकृतिलीनस्य' (तै० उ० ना०) इति प्रणवोपादानत्वश्रवणात् 'यस्य वेदाः शरीर'मिति शरीरत्वश्रवणाच्च वेदानां, द्रव्यस्यैव शरीरत्वोपादानत्वयोः सम्भवात् शब्दस्य द्रव्यत्वं स्यादित्याशङ्कां परिहरति **'अकारादेरि'**ति । अकारस्य प्रणवकारणत्वं सहकारिहेतुत्वमेव । उपादानं त्वकारवाच्यो नारायण एव । परमात्मशरीरत्ववचनं तु वेदानां वेदाभिमानिदिव्यपुरुषविषयम् । शरीरवद्वेदानां नित्येश्वरच्छन्दानुवर्तित्वनिबन्धनं वेति बोध्यम् । 
 </details>
-
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
@@ -143,9 +155,19 @@ title = "०३ शब्द-निरूपणम्"
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+8. Objection: Scripture appears to teach that sound is a substance. How, then, can it be classified as a non-substance? Answer: There is no contradiction. Statements that letters such as *a* “produce” the praṇava can be explained through the meaning expressed by them rather than through substantial transformation. Thus sound can properly be maintained to be a non-substance.
+</details>
+
 <details><summary>मूलम्</summary>
 
 ८. ननु श्रुत्या शब्दस्य द्रव्यत्वम् प्रतीयते । अद्रव्यत्वं कथम् ? इति चेत्, न। अकारादेः प्रणवोत्पादकत्वं वाच्यद्वारा सम्भवतीति परिहारात् अद्रव्यत्वमुप-पद्यते। इति शब्दः ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+8. An objection may be raised that scripture seems to speak of sound as a substance. How then can sound be placed among non-substances? The answer is that statements in which sounds such as *a* are said to produce the praṇava can be understood through what those sounds signify rather than as a literal material production. Therefore the classification of sound as a non-substance is coherent.
 </details>
 
 <details><summary>वासुदेवः</summary>
@@ -158,5 +180,7 @@ title = "०३ शब्द-निरूपणम्"
 इति ।
 
 अत्राकारादि-वर्णानां प्रणवोपादान-कारणत्व-प्रतिपादनेन द्रव्यत्वम् अन्तरेणोपादान-कारणत्वासंभवेन द्रव्यत्वं सिध्यति । यस्य वेदाः शरीरम् इति श्रुतौ च शब्दात्मक-वेदस्य शरीरत्व-प्रतिपादनेन शरीरत्वस्य च द्रव्यत्व-व्याप्यत्वेन शब्दस्य द्रव्यत्वं सिध्यतीत्याशयः । प्रयोगश् च – शब्दो द्रव्यम्, साक्षाद् इन्द्रिय-संबन्धेन गृह्यमाणत्वाद् घटवद् इति । **वाच्य-द्वारेति** । तथा च वाच्यस्योपादान-कारणत्वेन द्रव्यत्वे ऽपि वाचकस्य शब्दस्य द्रव्यत्वे मानाभावः । 'यस्य वेदाः शरीरम्' (बृ० ३।७।३) इति तु देवता-विशेष-विषयत्वेनोपपद्यते । साक्षाद् इन्द्रिय-संबन्धेन गृह्यमाणत्वम् इति हेतुस् तु स्वरूपासिद्धः शब्दस्या ऽऽश्रय-द्वारैवेन्द्रिय-संनिकर्षात् । न च श्रोत्रेन्द्रियस्या ऽऽकाश-स्वरूपत्वात् तेन साक्षाद् एव शब्दस्य संनिकर्ष इति वाच्यम् । श्रोत्रेन्द्रियस्या ऽऽकाशत्वायोगात् ।
+</details>
+
 </details>
 

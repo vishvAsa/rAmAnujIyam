@@ -13,6 +13,8 @@ title = "०९ संयोग-निरूपणम्"
 अंश-भेद-प्रयुक्ततया न विरोधावहम् ।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>अण्णङ्गराचार्यः</summary>
  
 **'स चे'**ति । संयोगशक्तिश्च सामान्यगुणौ । यावद्द्रव्यवृत्तिगुणत्वं सामान्यगुणत्वम् । द्रव्यत्वव्यापकतावच्छेदकाद्रव्यविभाजकोपाधिमत्त्वमिति यावत् । संयोगत्वं शक्तित्वं च तादृशोपाधिः । अंशभेदान् -- मूलशाखादिरूपावच्छेदकभेदात् । अग्रे वृक्षः कपिसंयोगी न मले इति हि प्रतीतिः । उभयप्रेरणात् - उभयनिष्ठक्रियातः ।  
@@ -62,15 +64,26 @@ title = "०९ संयोग-निरूपणम्"
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+14. Conjunction (*saṃyoga*) is that which occasions the cognition that two things are joined. It is a general quality occurring in six substances. The presence and absence of conjunction can be found with respect to different parts of what appears to be one substratum, and hence there is no contradiction.
+</details>
 
 <details><summary>मूलम्</summary>
 
 १४. संयुक्तप्रत्ययनिमित्तं संयोगः । स च सामान्यगुणः षड्द्रव्यवृत्तिः अस्य च स्वाभावसादेश्यम् उपलभ्यमानम् अंशभेदप्रयुक्ततया न विरोधावहम् ।  
 </details>
 
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+14. Conjunction is what gives rise to the cognition that two substances are together. It is a general quality and occurs in six substances. The fact that conjunction can be present with respect to one part of a thing and absent with respect to another part does not create contradiction, because these relations concern different parts.
+</details>
+
 <details><summary>वासुदेवः</summary>
 
 **संयुक्तेति** । यत् तु द्रव्य-स्वरूपम् एव संयोगो न पदार्थान्तरम् इत्य् आहुः । तन् न । तथा सति वियुक्तयोर् अपि स्वरूपानपायात् संयुक्त-प्रत्ययः स्यात् । बौद्धाश् च नैरन्तर्य-मात्रम् एव संयोग इत्य् आहुः । तत्र नैरन्तर्यं नामान्तरालाभावः । स चा ऽऽसन्न-देश-संयोग एव । अभावस्य भावान्तर-रूपत्वात् । तथा च संयोगो ऽवश्यं स्वीकार्य एव । किञ्च संयोगस्य सार्वत्रिकोपजीवनेन सर्वैर् अनपवाद्यत्वम् एव । यतः प्रकृति-पुरुष-संयोगाद् विश्व-सृष्टिः । तादृशैर् एव संयोग-विशेषैर् ब्रह्मादि-स्तम्ब-पर्यन्तं जगद्-वैषम्यम् । इन्द्रियार्थ-संयोगाद् विविधा मतिः । जलादि-संयोगाद् बीजे ऽङ्कुरोत्पत्तिः । पवित्र-वस्तु-संयोगात् सुखम् । अपवित्र-वस्तु-संयोगाद् दुःखम् इति संयोग-कार्याणि सर्वत्रानुभूयन्ते । **स्वाभावेति** । स्वस्य संयोगस्य यो ऽभावस् तेन सह संयोगस्य सादेश्यम् । समानो देशो यस्य स सदेशस् तस्य भावः सादेश्यम् । सामानाधिकरण्यम् इति यावत् । यस्मिन् वृक्षे कपि-संयोगस् तस्मिन्न् एव वृक्षे तद्-अभावो यद्यप्य् उपलभ्यते तथा ऽपि न विरोधः । संयोगस्याग्रावच्छेदेन तद्-अभावस्य च मूलावच्छेदेन सत्त्वात् । एक-देशावच्छेदेन द्वयोर् युगपत्-प्रतीतौ हि विरोधः । नात्र तथेति भावः । 
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -79,6 +92,8 @@ title = "०९ संयोग-निरूपणम्"
 पूर्वः परिमितानाम् उभय-प्रेरणात् - यथा मेषयोर् मल्लयोर् वा ।  
 क्वचिद् +++(स एव)+++ अन्यतर-प्रेरणात् - यथा स्थाणु-श्येनयोः संयोगः ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>अण्णङ्गराचार्यः</summary>
    
@@ -102,6 +117,10 @@ title = "०९ संयोग-निरूपणम्"
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+Conjunction is twofold: produced and unproduced. Produced conjunction occurs among finite substances. It may arise from the movement of both things, as when two rams or two wrestlers come together, or in some cases from the movement of only one, as in the conjunction of a bird with a stationary post. Some also posit a conjunction produced by another conjunction, as when from the conjunction of a hand and a book they infer conjunction between the body and the book...
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -110,9 +129,16 @@ title = "०९ संयोग-निरूपणम्"
 क्वचित् अन्यतरप्रेरणात् - यथा स्थाणुश्येनयोः संयोगः ।  
 </details>
 
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+Conjunction is of two kinds: produced and unproduced. Produced conjunction occurs among finite substances. It can arise from movement on both sides, as when two rams or two wrestlers meet, or from movement on one side only, as when a bird comes into contact with a stationary post.
+</details>
+
 <details><summary>वासुदेवः</summary>
 
 **कार्याकार्येति** । कार्यो ऽनित्यः । अकार्यो नित्यः । 
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -125,11 +151,12 @@ title = "०९ संयोग-निरूपणम्"
 </details>
 
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>अण्णङ्गराचार्यः</summary>
  
 **'एतेन'** इति । नानावर्णतन्तुभिराब्धे पटे चित्रं नाम अतिरिक्तं रूपमुपगतम् तार्किकैः । सिद्धान्ते त्वतिरिक्तावयव्यनङ्गीकारात् ओतप्रोतभावेन संयुतानां तन्तूनामेव नाना वर्णाचित्रपटे भासन्ते इति नातिरिक्तचित्ररूपकल्पनावसर इति भावः ।  
 </details>
-
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
@@ -137,6 +164,10 @@ title = "०९ संयोग-निरूपणम्"
 अतएव विभागजन्य विभाग की भी उपपत्ति नहीं हो सकती है । 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+The supposed conjunction between body and book need not be produced by the conjunction of hand and book, because conjunction of the body with the book is already accounted for through the hand's conjunction as a bodily part. In the same manner, “disjunction produced by disjunction” is rejected.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -146,9 +177,16 @@ title = "०९ संयोग-निरूपणम्"
 एतेन विभागज-विभागो निराकृतः ।  
 </details>
 
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+Some philosophers also posit “conjunction produced by conjunction,” for example saying that conjunction between hand and book produces a further conjunction between body and book. This is not accepted here. The alleged conjunction of body and book does not require a separate conjunction generated from the conjunction between hand and book, because the body's relation with the book is already mediated through the hand. The parallel doctrine that one disjunction produces another disjunction is also rejected.
+</details>
+
 <details><summary>वासुदेवः</summary>
 
 **हस्त-संयोगादेवेति** । हस्त-संयोग एव काय-संयोगः । हस्तादि-व्यतिरिक्तस्यावयविनो ऽभावात् । किञ्च व्यतिरिक्तावयवि-स्वीकारे ऽपि हस्त-संयोगाद् भिन्नः काय-संयोगो न सिध्यति । येन हेतुना यदैवावयवः संयुज्यते तेनैव हेतुना तदैवावयव्य् अपि संयुज्यताम् । न हि हस्त-पुस्तक-संयोगानन्तर्यं देवदत्त-पुस्तक-संयोगस्योपलभ्यते ।
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -156,20 +194,33 @@ title = "०९ संयोग-निरूपणम्"
 विभागोऽपि संयोगाभाव एव, न पृथग्गुणः ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>शिवप्रसादः (हिं)</summary>
 
 विभाग भी संयोग का अभावरूप होने के कारण अतिरिक्त गुण नहीं हो सकता है। 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+Disjunction (*vibhāga*) is simply the absence of conjunction and is not a separate quality.
+</details>
 
 <details><summary>मूलम्</summary>
 
 विभागोऽपि संयोगाभाव एव, न पृथग्गुणः ।
 </details>
 
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+Disjunction is nothing more than the absence of conjunction; it is not an additional independent quality.
+</details>
+
 <details><summary>वासुदेवः</summary>
 
 **विभागो ऽपीति** । परस्पर-संयुक्ते द्रव्यद्वये विद्यमाने सति समुपनतो यः संयोगनाशः स एव विभाग-व्यवहार-विषयः । न तु नैयायिकाभ्युपगतो विभागो नाम कर्श्विद्गुणो ऽस्ति । न च संयोगविनाशकत्वेन विभागः स्वीकार्य इति वाच्यम् । विभागकारणत्वेन कल्पितात् कर्मण एव संयोगनाशोपपत्तेः । न च संयोगनाशे जातस्य संयोगनाशस्याविनाशित्वेन पुनः संयोगे ऽपि विभक्तप्रत्ययः स्याद् इति वाच्यम् । त्वन्मते विभागाभावेन विभक्तप्रत्ययाभावे ऽपि संयोगनाशस्य सत्त्वेनासंयुक्त-प्रत्ययप्रसङ्गात् । अथ पुनर्जातः संयोगो ऽसंयुक्त-प्रत्यय-प्रतिबन्धक इति चेत् स एव विभक्तप्रत्ययस्यापि प्रतिबन्धको ऽस्तु । न च संयोगजनकस्य कर्मणः संयोगनाशजनकत्वमनुपपन्नम् इति वाच्यम् । रूपादिजनकतया ऽभ्युपगतस्याग्नि-संयोगस्य रूपादिनाशकत्वाभ्युपगमात् । ननु सिद्धान्ते ऽभावस्य भावान्तररूपत्वेन संयोगनाशः किं स्वरूप इति चेद् उच्यते — उत्तरदेश-संयोग एव पूर्वदेश-संयोगनाशः । उत्तरदेश-संयोगस्य पूर्वदेश-संयोगेन सह विरोधाद् उत्तरदेश-संयोग एव पूर्वदेश-संयोगविरुद्धत्वेना ऽऽलोचितः पूर्वदेश-संयोगनाश इति परिस्फुरति । न चोत्तरदेश-संयोगस्य भावरूपेण प्रतीतिः कथम् इति वाच्यम् । द्विविधा ह्युत्तरदेश-संयोगप्रतीतिः । ज्ञातपूर्वदेश-संयोगस्य तद्-विरुद्धत्वेनैका । स्वरूपेण चापरा । तत्र ये स्वरूपेण प्रतिपद्यन्ते ते भावरूपेणाभिमन्वते । ये पुनः पूर्वदेश-संयोगविरुद्धत्वेन प्रतिपद्यन्ते ते त्वभावरूपेण इति बोध्यम् ।
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -183,6 +234,8 @@ title = "०९ संयोग-निरूपणम्"
 “ईश्वर, कालादि-संयुक्तः, द्रव्यत्वात्, घटवत्”  
 इत्यादिभिर् विभु-संयोग-सिद्धिः ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>अण्णङ्गराचार्यः</summary>
   
@@ -203,6 +256,11 @@ title = "०९ संयोग-निरूपणम्"
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+15. Unproduced conjunction occurs between all-pervasive substances. Conjunction among eternal substances is accepted on scriptural authority and can also be established by inference. For example: “An all-pervasive substance is conjoined with another all-pervasive substance because it is a substance, like a pot”; “An all-pervasive substance is conjoined with Īśvara because it is a substance, like a pot”; and “Īśvara is conjoined with time and other such substances because He is a substance, like a pot.” Through such inferences, conjunction involving all-pervasive substances is established.
+</details>
+
 <details><summary>मूलम्</summary>
 
 १५. अकार्यसंयोगस्तु विभुद्रव्ययोः ।  
@@ -213,6 +271,11 @@ title = "०९ संयोग-निरूपणम्"
 “ईश्वर, कालादिसंयुक्तः, द्रव्यत्वात्, घटवत्”  
 इत्यादिभिः विभुसंयोगसिद्धिः ।
 
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+15. Conjunction between two all-pervasive substances is not a produced conjunction. Scripture accepts conjunction among eternal, unproduced substances, and inference may also be used to establish it. For example: (1) an all-pervasive substance is conjoined with another all-pervasive substance because it is a substance, as a pot is; (2) an all-pervasive substance is conjoined with Īśvara because it is a substance, as a pot is; (3) Īśvara is conjoined with time and other all-pervasive substances because He too is a substance. Such inferential formulations are used to establish conjunction among all-pervasive substances.
 </details>
 
 <details><summary>वासुदेवः</summary>
@@ -226,4 +289,6 @@ title = "०९ संयोग-निरूपणम्"
 इति ।
 
 किंच यथा मूर्तगत-विकार-विशेष-सिद्धयर्थं विभु-संयोग उक्तस् तथैव कालादिगत-विकार-सिद्धयर्थमपीश्वर-संयोगो ऽवश्याभ्युपेयः । अन्यथेश्वर-शरीरत्वमपि कालादेर् न स्यात् ।
+</details>
+
 </details>

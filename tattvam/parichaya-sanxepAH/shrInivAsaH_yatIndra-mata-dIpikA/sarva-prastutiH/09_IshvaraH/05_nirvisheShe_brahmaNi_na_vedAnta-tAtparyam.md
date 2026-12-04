@@ -32,6 +32,8 @@ title = "०५ निर्विशेषे ब्रह्मणि न व�
 सविशेषमेव ब्रह्म ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>अण्णङ्गराचार्यः</summary>
 
 अद्वैतमतप्रक्रियां शङ्कते **'ननु'** इति ।  
@@ -41,8 +43,6 @@ title = "०५ निर्विशेषे ब्रह्मणि न व�
 **'संसारे'** इति । ब्रह्मण इत्यादिः ।  
 **'तन्निवर्तके'**ति । ब्रह्मस्वरूपाच्छादिकायाम् अविद्यायाम् अतिबलीयस्त्वाद्दुर्निवारत्वमेव स्यात् । अविद्याकार्यवाक्यजन्यं ज्ञानमेवाविद्यानिर्तकं भविष्यतीति च मतमाशामोदकायितमिति भावः । व्यापकत्वम् - सर्वद्रव्यसंयोगित्वम् । 
 </details>
-
-
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
@@ -135,15 +135,26 @@ title = "०५ निर्विशेषे ब्रह्मणि न व�
 **अतो नारायणस्यैव० इत्यादि** - अत एव सिद्ध होता है कि नारायण ही जगत् के कारण तथा मोक्ष प्रदान करने वाले हैं । वे ही ब्रह्म हैं । ब्रह्म सविशेष ही होता है, निर्विशेष नहीं । सूक्ष्म चेतनाचेतनविशिष्ट ब्रह्म का कारण है तथा स्थूल चेतनाचेतनविशिष्ट ब्रह्म का कार्य है । इस प्रकार विशिष्टाद्वैतियों को अभिमत कारण से कार्य की अनन्यता सिद्ध होती है । यही विशिष्टाद्वैती वेदान्तियों का सम्प्रदाय है ।
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+10. Objection from another system: The nondualistic texts teach that Brahman alone is real and without qualities. Knower, known, and everything else distinct from Brahman are merely imagined within it and are false. Brahman itself undergoes *saṃsāra* through ignorance, and the cognition of non-difference expressed by “That thou art” removes that ignorance. Therefore the Vedānta texts culminate in Brahman as undifferentiated consciousness alone. If this is so, how can their purport be said to terminate in Nārāyaṇa, and how can He be described as an abode of all auspicious qualities? Answer: The texts that teach causality establish Nārāyaṇa as the cause. The apparent conflict between texts teaching difference and those teaching non-difference is resolved by mediating texts because their subject matters are distinct. Statements that Brahman is “without qualities” deny undesirable qualities, not auspicious qualities. The ignorance supposedly projecting knower, known, and the rest has no valid means of proof. The effects produced from Brahman are real. Moreover, if Brahman itself entered *saṃsāra* through ignorance, the defects experienced by the individual self would also attach to Brahman, and no independent principle capable of removing them could be stated. Therefore the Advaita doctrine is impossible, and an absolutely undifferentiated Brahman consisting of consciousness alone cannot be established. Consequently, because attributes such as being the cause of the universe and the giver of liberation belong to Nārāyaṇa alone, Brahman is necessarily qualified and determinate (*saviśeṣa*).
+</details>
 
 <details><summary>मूलम्</summary>
 
 १०. ननु अद्वैतश्रुत्या ब्रह्मैकमेव सत्यं निर्गुणं च । तदन्यत् ज्ञातृज्ञेया- दिकं तस्मिन्नेव परिकल्पितं सर्वम् मिथ्या । ब्रहौव अविद्यया संसरति । तत्त्वम-सीत्यभेदज्ञानं तन्निवर्तकम् । तस्मान्निर्विशेषचिन्मात्रे ब्रह्माणि वेदान्तानां तात्पर्यमिति मतान्तरस्थैः प्रतिपादनात्, कथं नारायणे तात्पर्यं तस्य समस्त- कल्याणगुणाकरत्वादिकथनं च? इति चेत्, उच्यते । कारणत्वप्रतिपादकश्रुतिभि-र्नारायणस्य कारणत्वे सिद्धे, भेदाभेदश्रुत्योर्घटकश्रुत्या विषयभेदेन विरोधे परिहृते, निर्गुणप्रतिपादकश्रुतीनां हेयगुणनिषेध-कत्वात्, ज्ञातृज्ञेयादिकल्पकाविद्याया एवाप्रामाणिकत्वाद् ब्रह्मकार्यस्य सत्यत्वात्, अविद्यया संसारे जीवगतदोषाणाम् ब्रह्म-ण्यपि सम्भवात्, तन्निवर्तकान्तरस्य वक्तुमशक्यत्वात् । अतोऽद्वैतवादस्या-सम्भवात् न निर्विशेषचिन्मात्रब्रह्मसिद्धिः । अतो नारायणस्यैव जगत्कारणत्व-मोक्षप्रदत्वादिगुणयोगः सम्भबतीति सम्भवतीति ब्रह्म।
 </details>
 
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+10. An Advaita objection is then stated. According to statements of non-duality, Brahman alone is real and is without qualities. Knower, known, and all plurality are imagined in Brahman and are false. Brahman itself appears to undergo *saṃsāra* because of ignorance. Knowledge of non-difference, such as “You are That,” removes this ignorance. Hence, says the opponent, all Vedānta passages ultimately teach Brahman as pure, undifferentiated consciousness. How then can their purport be assigned to Nārāyaṇa, and how can He be said to possess all auspicious qualities? The answer is as follows. Scriptural passages concerning the cause establish Śrīman Nārāyaṇa as that cause. Passages asserting difference and passages asserting non-difference do not contradict one another because their intended objects are different, and mediating passages explain their reconciliation. Statements that Brahman is “without qualities” negate objectionable or defective qualities; they do not deny auspicious attributes. There is no valid authority for an ignorance that supposedly fabricates knower, known, and the rest. The created universe that proceeds from Brahman is real. Further, if Brahman itself were made a *saṃsārin* by ignorance, all the defects that belong to the individual self in *saṃsāra* would also adhere to Brahman, and no separate principle capable of removing those defects could be supplied. The Advaita account is therefore untenable, and Brahman as pure consciousness utterly devoid of distinctions is not established. Since qualities such as universal causality and the granting of liberation belong to Śrīman Nārāyaṇa alone, Brahman must be understood as qualified by real attributes.
+</details>
+
 <details><summary>वासुदेवः</summary>
 
 **नन्व् अद्वैत-श्रुत्येति** । मायावादिनां मतम् एतत् । 
+</details>
+
 </details>
 
 
@@ -155,14 +166,27 @@ title = "०५ निर्विशेषे ब्रह्मणि न व�
 इति विशिष्टाद्वैत-वेदान्तिनां सम्प्रदायः ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>शिवप्रसादः (हिं)</summary>
 
 सूक्ष्म चेतनाचेतन विशिष्ट ब्रह्म कारण हैं तथा स्थूल चेतनाचेतनविशिष्ट ब्रह्म कार्य हैं, इस प्रकार कारण से कार्य के अभेद की सिद्धि होती है, यह विशिष्टाद्वैतियों का सम्प्रदाय है । 
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+11. The tradition of the Viśiṣṭādvaita Vedāntins is this: Brahman qualified by conscious and non-conscious entities in their subtle state is the cause; Brahman qualified by conscious and non-conscious entities in their gross state is the effect. Therefore the effect is not other than the cause.
+</details>
 
 <details><summary>मूलम्</summary>
 
 ११. सूक्ष्मचिदचिद्विशिष्टम् ब्रह्म कारणम्, स्थूलचिदचिद्विशिष्टम् ब्रह्म कार्यमिति कारणादनन्यत् कार्यमिति विशिष्टाद्वैतवेदान्तिनां सम्प्रदायः ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+11. According to the Viśiṣṭādvaita Vedānta tradition, Brahman qualified by conscious and non-conscious entities in the subtle state is the causal condition, while Brahman qualified by the same conscious and non-conscious entities in their gross state is the effect. Hence the effect is not a completely different entity from the cause.
+</details>
+
 </details>

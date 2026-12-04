@@ -17,6 +17,8 @@ title = "०६ मतान्तरनिरासः"
 विभुत्व-वाद-पक्षोऽपि ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>शिवप्रसादः (हिं)</summary>
 
 [[१८०]]
@@ -375,9 +377,19 @@ title = "०६ मतान्तरनिरासः"
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+8. By this are rejected the Buddhist position that, because cognition is momentary, the self is merely a succession of momentary cognitions; the Cārvāka position that, because the body consists of four elements, the self lasts only as long as the body; the Jaina position that the self has the same dimensions as the body - elephant-sized in an elephant and ant-sized in an ant... It also rejects the Sāṃkhya position that agency, experience, and related properties belong only to *prakṛti* and not to the *puruṣa*; the Yādava position that the individual self is a part of Brahman; the Bhāskara position that the self is a portion of Brahman delimited by an adjunct; the theory of a single individual self fabricated by ignorance; the theory of many selves consisting of consciousness delimited by different internal organs; and other contradictory positions. The view that the individual self is all-pervasive is likewise rejected.
+</details>
+
 <details><summary>मूलम्</summary>
 
 ८. एतेन ज्ञानस्य क्षणिकत्वात् क्षणिकसन्तानरूप आत्मेति बौद्धपक्षः, भूतचतुष्टयात्मकत्वात् देहस्य देहावधिक आत्मेति चार्वाकपक्षः, गजदेहे गजपरिमाणः पिपीलिकादेहे तत्परिमाणः अतो देहपरिमाण आत्मेति जैनपक्षः, कर्तृत्वभोक्तृत्वादिकम् प्रकृतेरेव न तु पुरुषस्येति साङ्ख्यपक्षः, ब्रह्मांशो जीव इति यादव-पक्षः, सोपाधिब्रह्मखण्डो जीव इति भास्करपक्षः, अविद्याकल्पितैकजीववादपक्षः, अन्तःकरणावच्छिन्नानेकजीववादपक्ष इत्येवमादयो विरुद्धपक्षा निरस्ताः । विभुत्ववादपक्षोऽपि ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+8. The preceding account rejects the Buddhist doctrine that the self is nothing but a stream of momentary cognitions; the Cārvāka doctrine that because the body consists of four elements the self survives only as long as the body; and the Jaina doctrine that the self assumes the dimensions of whatever body it inhabits - elephant-sized in an elephant's body and ant-sized in an ant's body. The account also rejects the Sāṃkhya position that agency and enjoyership belong only to *prakṛti* and not to the *puruṣa*; the Yādava Prakāśa doctrine that the self is a portion of Brahman; the Bhāskara doctrine that the self is a part of Brahman conditioned by an adjunct; the doctrine that a single self is projected by ignorance; and the doctrine that many individual selves are simply consciousness delimited by different internal organs. The theory that the self itself is all-pervasive has likewise been rejected.
 </details>
 
 <details><summary>वासुदेवः</summary>
@@ -395,4 +407,6 @@ title = "०६ मतान्तरनिरासः"
 > जीवो नामान्तःकरणावच्छिन्नं चैतन्यम् इति।
 
 तस्य नानात्वम् अपि तत्रैव स्पष्टम्। अयम् अपि पक्षो न रमणीयः। कल्पान्तरे ऽनुभूतस्य कल्पान्तरे ऽनुसन्धानानापत्तेः। अन्तःकरणावच्छिन्न-चैतन्यस्य जीवत्वे जीवत्वस्यान्तःकरण-चैतन्य - एतद्-उभय-समुदाय-वृत्तित्वेनान्तःकरण-भेदे जीव-भेदस्य दुर्वारत्वात्। अस्ति हि कल्प-भेदे चेतो-भेदः। सन्ति च कल्पादौ जाति-स्मराः स्वयम्-आगत-विज्ञाना इति बोध्यम्। 
+</details>
+
 </details>

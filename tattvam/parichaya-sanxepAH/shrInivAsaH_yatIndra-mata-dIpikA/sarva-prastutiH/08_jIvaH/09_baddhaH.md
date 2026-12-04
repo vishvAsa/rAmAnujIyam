@@ -11,6 +11,8 @@ title = "०९ बद्धः"
 
 
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>शिवप्रसादः (हिं)</summary>
 
 अनुवाद – बद्धजीव वे चेतन- विशेष हैं, जिनका संसार अनुवर्तित होता रहता है ।
@@ -30,10 +32,21 @@ title = "०९ बद्धः"
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+Bound selves are those whose *saṃsāra* has not ceased. They are the conscious beings, from Brahmā down to the smallest insect, who dwell within the cosmic egg consisting of the fourteen worlds.
+</details>
 
 <details><summary>मूलम्</summary>
 
 तत्र बद्धा नाम अनिवृत्तसंसाराः । ते चतुर्दशभुवनात्मकाण्डकटाहवर्तिनो ब्रह्मादिकीटपर्यन्ताश्चेतनविशेषाः ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+Those whose *saṃsāra* has not yet ceased are bound. Within the cosmic egg consisting of the fourteen worlds, this category includes conscious beings from Brahmā down to the smallest insect.
+</details>
+
 </details>
 
 
@@ -53,6 +66,8 @@ title = "०९ बद्धः"
 एवं **देव-योनयो** बहुविधाः ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>अण्णङ्गराचार्यः</summary>
 
 **'ब्रह्मणो रुद्र'** इति । 'ब्रह्मणः पुत्राय ज्येष्ठाय' इत्यादिश्रुतेः, 
@@ -67,7 +82,6 @@ title = "०९ बद्धः"
 
 इति । अत्र प्रकरणे वर्णितः ब्रह्मविदुषः शरीरादुत्क्रमणादिप्रकार अर्चिरादिमार्गेण गमनप्रकारश्च, ब्रह्ममीमांसायाश्चतुर्थाध्यायद्वितीयतृतीयपादयोर्विचार्य निर्णीतोऽस्ति । कौषीतक्यादौ समासतः श्रुतो मुक्तभोगप्रकारः प्रमेयशेखरार्चिरादिरहस्यत्रयसारादिरहस्यगन्थेषु विस्तरशोऽवगन्तव्यः ।
 </details>
-
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
@@ -113,10 +127,21 @@ title = "०९ बद्धः"
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+11. Brahmā was born from the lotus arising from Śrīman Nārāyaṇa's navel. Rudra arose from Brahmā. From Brahmā also arose the yogins beginning with Sanaka, divine sages beginning with Nārada, Brahmarṣis beginning with Vasiṣṭha and Bhṛgu, and the nine Prajāpatis beginning with Pulastya, Marīci, Dakṣa, and Kaśyapa. From them arose the gods and guardians of the directions... There are also Dānavas, Yakṣas, Rākṣasas, Piśācas, Guhyakas, and others. Such are the classes of divine and superhuman beings.
+</details>
 
 <details><summary>मूलम्</summary>
 
 ११. श्रीमन्नारायणनाभिकमलात् उत्पन्नो ब्रह्मा। ब्रह्मणो रुद्रः। पुनर्ब्रह्मणः सनकादि- योगिनो नारदादिदेवऋषयो वसिष्ठभृग्वादिब्रह्मऋषयः पुलस्त्यमरीचिदक्षकश्यपादि- नवप्रजापतयो बभूवुः। तेभ्यो देवा दिक्पालाश्चतुर्दशेन्द्राश्चतुर्दशमनवः असुराः पितरः सिद्धगन्धर्वकिन्नरकिम्पुरुषविद्याधरादयो वसवो रुद्रा आदित्या अश्विनौ च दानव-यक्षराक्षसपिशाचगुह्यकादयः एवं देवयोनयश् च । एवं देवयोनयो बहुविधाः ।
+
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+11. Brahmā arose from the lotus springing from the navel of Śrīman Nārāyaṇa. Rudra arose from Brahmā. From Brahmā also came yogins such as Sanaka, divine sages such as Nārada, Brahmarṣis such as Vasiṣṭha and Bhṛgu, and the nine Prajāpatis including Pulastya, Marīci, Dakṣa, and Kaśyapa. From them arose gods, guardians of the directions, fourteen Indras, fourteen Manus, Asuras, Pitṛs, Siddhas, Gandharvas, Kinnaras, Kimpuruṣas, Vidyādharas, Vasus, Rudras, Ādityas, the Aśvins, and others. There also arose Dānavas, Yakṣas, Rākṣasas, Piśācas, Guhyakas, and other classes. Thus are the various divine species.
+</details>
 
 </details>
  
@@ -131,6 +156,8 @@ title = "०९ बद्धः"
 अतो देव-मनुष्य-तिर्यक्-स्थावर-भेद-भिन्ना बद्धाः ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>शिवप्रसादः (हिं)</summary>
 
 मनुष्य भी ब्राह्मण, क्षत्रिय, वैश्य एवं शूद्र आदि जाति के भेद से अनेक प्रकार के होते हैं । तिर्यक्योनि के जीव भी पशु, मृग, पक्षि, सरीसृप ( सरक कर चलने वाले जीव सर्प इत्यादि ), पतङ्ग ( उड़ने वाले कीड़े ), कीट आदि के भेद से अनेक प्रकार के होते हैं । स्थावर जीव भी वृक्ष, गुल्म, लता, वीरुध तथा तृण आदि के भेद से अनेक प्रकार के होते हैं । वृक्ष आदि में भी जल सोखने आदि के अनुकूल कुछ ज्ञान का सम्बन्ध है ही; क्योंकि कहा गया है कि प्राणरहित जीव में अत्यन्त अल्पज्ञान रहता है । इस प्रकार बद्धजीवों के चार भेद हैं- देव, मनुष्य, तिर्यक् एवं स्थावर । 
@@ -144,9 +171,21 @@ title = "०९ बद्धः"
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+12. Humans too are of many kinds according to distinctions of social class such as Brāhmaṇa, Kṣatriya, Vaiśya, Śūdra, and others. Animals are manifold, including cattle, wild beasts, birds, reptiles, winged creatures, insects, and so forth. Stationary beings too are manifold, including trees, shrubs, creepers, plants, grasses, and so forth. Trees and similar beings possess a small measure of cognition sufficient for functions such as drawing up water; scripture says, “In non-moving beings it is very slight.” Thus the bound selves are divided as divine beings, humans, animals, and stationary beings.
+</details>
+
 <details><summary>मूलम्</summary>
 
 १२. मनुष्या अपि ब्राह्मणक्षत्रियवैश्यशूद्रादिजातिभेदात् बहुविधाः । तिर्यञ्चोऽपि पशुमृगपक्षिसरीसृपपतङ्गकीटादिभेदात् बहुविधाः । स्थावरा अपि वृक्षगुल्मलता-वीरुधतृणादिभेदात् बहुविधाः । वृक्षादीनां जलाहरणोपयुक्तकिञ्चिज्ज्ञान-सम्बन्धोऽस्त्येव । “अप्राणवत्सु स्वल्पा से”त्युक्तत्वात् । अतो देवमनुष्य-तिर्यक्स्थावरभेदभिन्ना बद्धाः ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+12. Humans are again diverse, being classified as Brāhmaṇas, Kṣatriyas, Vaiśyas, Śūdras, and other groups. Animals too are of many kinds: cattle, wild animals, birds, serpents and other reptiles, flying creatures, insects, and so forth. Stationary living beings are likewise of many kinds - trees, shrubs, creepers, small plants, grasses, and the like. Trees and related beings possess a very small degree of cognition sufficient, for example, for drawing water from the ground. The statement that “knowledge is extremely slight among non-moving beings” is cited as evidence. Thus bound selves are broadly fourfold: divine, human, animal, and stationary.
+</details>
+
 </details>
 
 
@@ -165,6 +204,8 @@ title = "०९ बद्धः"
 अण्ड-जाः **स्वेद-जाश्** च भवन्ति ।  
 स्थावरादय **उद्भिज्-जाः**।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
@@ -185,10 +226,21 @@ title = "०९ बद्धः"
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+13. They are further classified as womb-born (*jarāyuja*), egg-born (*aṇḍaja*), sprouting (*udbhijja*), and moisture-born (*svedaja*). Gods and humans are generally womb-born. Among them, however, Brahmā, Rudra, Sanaka and others... Brahmā, Rudra, Sanaka and others, Draupadī, Dhṛṣṭadyumna and others, and beings such as spirits and Vetālas are *ayoni-ja*, not born through an ordinary womb. Animals and similar creatures may be womb-born, egg-born, or moisture-born. Stationary beings are sprouting (*udbhijja*).
+</details>
 
 <details><summary>मूलम्</summary>
 
 १३. एते पुनः जरायुजाण्डजोद्भिज्जस्वेदजाश्च भवन्ति । देवमनुष्या जरायुजाः । तेषु ब्रह्मरुद्रादयः सनकादयश्च सीताद्रौपदीधृष्टद्युम्नप्रभृतयोः भूतवेतालादयश्च अयोनिजाः । तिर्यगादयश्च जरायुजा अण्डजाः स्वेदजाश्च भवन्ति । स्थावरादय उद्भिज्जाः।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+13. They may again be divided according to their modes of birth as *jarāyuja*, *aṇḍaja*, *udbhijja*, and *svedaja*. Gods and humans are generally womb-born... Among divine and human beings, Brahmā, Rudra, Sanaka and others, Draupadī, Dhṛṣṭadyumna and others, as well as spirits, Vetālas, and similar beings, are *ayoni-ja*, not produced from an ordinary womb. Animals may be womb-born, egg-born, or moisture-born. Trees and other stationary beings are *udbhijja*, sprouting from seeds and the earth.
+</details>
+
 </details>
 
 
@@ -204,6 +256,8 @@ title = "०९ बद्धः"
 अनाद्य्-अनन्त-प्रकारातिदुःसह-तापत्रयाभितप्ताः  
 स्वतः प्राप्त-भगवद्-अनुभव-विच्छेदवन्तश् च।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
@@ -226,10 +280,21 @@ title = "०९ बद्धः"
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+14. Bound selves of this kind revolve like a wheel because of beginningless ignorance, karma, latent impressions, inclinations, and connection with *prakṛti*. According to the seed-and-sprout analogy, the stream has no first beginning. They undergo the endlessly flowing succession of objects and the diverse and astonishing states of gestation, birth, childhood, youth, waking, dream, deep sleep, fainting, old age, death, ascent to heaven, descent to hell, and so forth. Afflicted by the threefold sufferings, which are beginningless, innumerably varied, and extremely difficult to bear, they are separated from the experience of the Lord that by nature belongs to them.
+</details>
 
 <details><summary>मूलम्</summary>
 
 १४. एवम्भूता बद्धा बीजाङ्कुरन्यायेन विषमप्रवाहतया अनादिकालप्रवृत्ताविद्या- कर्मवासनारुचिप्रकृतिसम्बन्धैः चक्रवत्परिवर्तमानैः गर्भजन्मबाल्ययौवनजागर- स्वप्नसुषुप्तिमूर्छाजरामरणस्वर्गनरकगमनादिविविधविचिन्नावस्थावन्तः अनाद्यनन्तप्रकारातिदुःसहतापत्रयाभितप्ताः स्वतः प्राप्तभगवदनुभवविच्छेदवन्तश्च।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+14. Bound selves revolve like a wheel because of beginningless ignorance, karma, latent impressions, tastes and inclinations, and connection with *prakṛti*. Their succession is without a first beginning, like the mutual sequence of seed and sprout. Swept along in this difficult current of objects, they pass through innumerable and varied conditions - gestation, birth, childhood, youth, waking, dream, deep sleep, fainting, old age, death, heaven, hell, and so forth. They are tormented by the three kinds of suffering, beginningless, endlessly varied, and exceedingly hard to endure, and have become separated from the experience of the Lord that is naturally their due.
+</details>
+
 </details>
 
 
@@ -247,6 +312,8 @@ title = "०९ बद्धः"
 तिर्यक्-स्थावरादीनां तन् नास्ति। 
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>शिवप्रसादः (हिं)</summary>
 
 अनुवाद – बद्धजीवों के दो भेद होते हैं— शास्त्रपरतन्त्र तथा शास्त्र - अपरतन्त्र । जिन जीवों को इन्द्रियों के अधीन ज्ञान होते हैं, वे जीव शास्त्रवश्य कहलाते हैं । तिर्यक् एवं स्थावर जीवों को इन्द्रियाधीन ज्ञान नहीं होते हैं, अतएव वे शास्त्रवश्य नहीं है । 
@@ -258,9 +325,21 @@ title = "०९ बद्धः"
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+15. Bound selves are twofold: those subject to scripture and those not subject to it. Among them, bound beings whose cognition operates through appropriate cognitive instruments can be governed by scripture; animals and stationary beings do not possess that eligibility.
+</details>
+
 <details><summary>मूलम्</summary>
 
 १५. ते द्विविधाः – शास्त्रवश्याः, तद्-अ-वश्याश्चेति । तयोर्मध्ये कारणायत्तज्ञानानाम् बद्धानां शास्त्रवश्यतास्ति । तिर्यक्स्थावरादीनां तन्नास्ति। 
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+15. Bound beings are of two classes: those capable of being governed by scripture and those who are not. Those whose cognition can function through the required human instruments are capable of responding to scriptural injunctions; animals and stationary beings are not.
+</details>
+
 </details>
 
 
@@ -275,6 +354,8 @@ title = "०९ बद्धः"
 इति लक्षण-लक्षित-यज्ञ-दान-तपस्-तीर्थ-यात्रादि-निष्ठाः ।  
 ते च देहातिरिक्तात्मनः पर-लोको ऽस्तीति ज्ञानवन्तः। 
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
@@ -297,11 +378,22 @@ title = "०९ बद्धः"
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+Those subject to scripture are again twofold: those desiring worldly enjoyment (*bubhukṣu*) and those desiring liberation (*mumukṣu*). The *bubhukṣus* are persons devoted to the three human goals of *dharma*, *artha*, and *kāma*. They are twofold: those chiefly devoted to wealth and pleasure, and those devoted to *dharma*. Those devoted merely to *artha* and *kāma* identify the self with the body. Those devoted to *dharma* are committed to sacrifice, charity, austerity, pilgrimage, and similar acts defined as *dharma*, “the means to a supersensuous good,” or “the purpose characterized by Vedic injunction.” They understand that a self distinct from the body and a world beyond this one exist.
+</details>
 
 <details><summary>मूलम्</summary>
 
 शास्त्रवश्या द्विविधाः – बुभुक्षवो मुमुक्षवश्चेति । 
 तत्र बुभुक्षवस्त्रैवर्गिकपुरुषार्थनिष्ठाः पुरुषाः । ते द्विविधाः – अर्थकामपरा धर्मपराश्चेति । केवलार्थकामपरा देहात्माभिमानवन्तः । धर्मपराश्च – “अलौकिकश्रेयःसाधनं धर्मः, चोदनालक्षणोऽर्थो धर्म” इति लक्षणलक्षितयज्ञ-दानतदस्तीर्थयात्रादिनिष्ठाः । ते च देहातिरिक्तात्मनः परलोकोऽस्तीति ज्ञानवन्तः। 
+
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+Scripturally eligible persons are again of two kinds: those who seek enjoyment and those who seek liberation. Seekers of enjoyment are attached to the three goals of *dharma*, *artha*, and *kāma*. They are either chiefly devoted to wealth and pleasure, or chiefly devoted to *dharma*. Those concerned only with *artha* and *kāma* generally identify the self with the body. Those devoted to *dharma* engage in sacrifice, charity, austerity, pilgrimage, and other practices, understanding *dharma* as the means to a supersensuous good and as that which is known from Vedic injunction. They accept a self distinct from the body and a world beyond this one.
+</details>
 
 </details>
 
@@ -314,6 +406,8 @@ title = "०९ बद्धः"
 **भगवत्-पराश्** च – “आर्तो जिज्ञासुर् अर्थार्थी" इत्य्-उक्ताधिकारिणः ।  
 **आर्तो** भ्रष्टैश्वर्य-कामः, अर्थार्थी तु अ-पूर्वैश्वर्य-कामः ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
@@ -332,10 +426,21 @@ title = "०९ बद्धः"
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+Those devoted to *dharma* are again twofold: those devoted to other deities and those devoted to Bhagavān. Those devoted to other deities worship Brahmā, Rudra, Indra, Agni, and so forth... Those devoted to Bhagavān are the qualified persons spoken of as “the distressed, the seeker of knowledge, and the seeker of wealth.” The distressed person (*ārta*) desires the recovery of prosperity that has been lost; the seeker of wealth (*arthārthin*) desires prosperity not previously possessed.
+</details>
 
 <details><summary>मूलम्</summary>
 
 धर्मपरा द्विविधाः – देवतान्तरपरा भगवत्पराश्चेति । देवतान्तरपरा ब्रह्मरुद्रेन्द्राग्न्याद्याराधनपराः । भगवत्पराश्च – “आर्तो जिज्ञासुरर्थार्थी" इत्युक्ताधिकारिणः । आर्तो भ्रष्टैश्वर्यकामः अर्थार्थी तु अपूर्वैश्वर्यकामः ।
+
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+Those devoted to *dharma* are again divided into worshippers of other deities and worshippers of Bhagavān. The former worship Brahmā, Rudra, Indra, Agni, and others. Worshippers of Bhagavān include the qualified persons described as the distressed, the seeker of knowledge, and the seeker of wealth. The *ārta* seeks restoration of prosperity that has been lost; the *arthārthin* seeks prosperity not previously enjoyed.
+</details>
 
 </details>
 
@@ -357,6 +462,8 @@ title = "०९ बद्धः"
 पुनर् आवृत्त्य्-अ-श्रवणात्  
 प्रकृति-मण्डल एव क्वचिद् देशे स्वात्मानुभव इत्य्-अप्य् आहुः ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
@@ -414,10 +521,21 @@ title = "०९ बद्धः"
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+16. Seekers of liberation are twofold: those who seek *kaivalya* and those who seek *mokṣa*. *Kaivalya* is the experience of one's own self, separated from *prakṛti*, attained through jñāna-yoga. Some say that this experience belongs to one who has traveled by the path beginning with light (*arcirādi-mārga*) and reached the supreme realm, but who, like a wife abandoned by her husband, remains in some corner experiencing the self without experiencing Bhagavān. Others say that, since scripture denies return for one who has gone by the *arcirādi* path, such self-experience occurs somewhere within the material sphere itself. **[Editorial note: the work reports these interpretations without resolving the textual difficulty here.]** 17.
+</details>
 
 <details><summary>मूलम्</summary>
 
 १६. मुमुक्षवो द्विविधाः – कैवल्यपरा मोक्षपराश्चेति । कैवल्यं नाम ज्ञानयोगात् प्रकृतिवियुक्तस्वात्मानुभवरूपम् । सोऽनुभवः अर्चिरादिमार्गेण परमम् पदं गत-वत एव क्वचित् कोणे पतित्यक्त(वियुक्त)पत्नीन्यायेन भगवदनुभवव्यतिरिक्तस्वात्मानुभव इत्याहुः। केचित् अर्चिरादिमार्गेण गतस्य पुनरावृत्त्यश्रवणात् प्रकृतिमण्डल एव क्वचिद्देशे स्वात्मानुभव इत्यप्याहुः ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+16. Those who desire liberation are of two kinds: those aiming at *kaivalya* and those aiming at *mokṣa*. *Kaivalya* is the experience of one's own self, freed from *prakṛti*, and is obtained by jñāna-yoga. Some say that one who travels by the path beginning with light and reaches the supreme abode may, like a wife abandoned by her husband, remain in a corner there with self-experience but without enjoyment of Bhagavān. Others, noting that scripture denies return to one who has traveled that path, say that this isolated self-experience must occur somewhere within the material sphere.
+</details>
+
 </details>
 
 
@@ -436,6 +554,8 @@ title = "०९ बद्धः"
 तया मोक्षम् प्राप्तुकामाः ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>शिवप्रसादः (हिं)</summary>
 
 अनुवाद - मोक्ष-परायण जीव दो प्रकार के होते हैं-भक्तं एवं प्रपन्न । साङ्ग एवं सशिरस्क वेदों का अध्ययन करके पूर्वमीमांसा एवं उत्तरमीमांसा का ज्ञान प्राप्त कर लेने के कारण जिनको यह निश्चय हो गया है कि श्रीभगवान् त्रिविध चेतनों तथा त्रिविध अचेतनों से विलक्षण स्वभाव वाले हैं । वे समस्त त्याज्य दोषों के विरोधी हैं तथा सभी कल्याणकारी गुणों से युक्त हैं। उन श्रीभगवान् की प्राप्ति के साधन रूप भक्ति को अपनाकर वे मोक्ष प्राप्त करना चाहते हैं । 
@@ -447,10 +567,21 @@ title = "०९ बद्धः"
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+Those who seek *mokṣa* are of two kinds: practitioners of *bhakti* and those who have performed *prapatti*. Those called practitioners of *bhakti* have studied the Veda together with its auxiliary disciplines and have become acquainted with the earlier and later Mīmāṃsās. Having ascertained Brahman to be distinct from conscious and non-conscious entities, of the nature of unsurpassed and limitless bliss, opposed to every defect, and constituted by all auspicious qualities, they adopt *bhakti* together with all its limbs as the means of attaining that Brahman and desire to obtain liberation through it.
+</details>
 
 <details><summary>मूलम्</summary>
 
 १७. मोक्षपराश्च द्विविधाः – भक्ता प्रपन्नाश्चेति । भक्ताः पुनरधीतसाङ्गसशिरस्क-वेदाः पूर्वोत्तरमीमांसापरिचयात् चिदचिद्विलक्षणम् अनवधिकातिशयानन्दस्वरूपं निखिलहेयप्रत्यनीकं समस्तकल्याणगुणात्मकम् ब्रह्म अवधार्य तत्प्रारप्त्युपायभूतां साङ्गभक्ति स्वीकृत्य तया मोक्षम् प्राप्तुकामाः ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+17. Those who desire *mokṣa* are divided into those following *bhakti* and those who have surrendered through *prapatti*. A practitioner of *bhakti* has studied the Veda with its limbs and the Upaniṣadic teaching, has acquired familiarity with Pūrva- and Uttara-Mīmāṃsā, and has determined that Brahman is distinct from conscious and non-conscious entities, is of the nature of unlimited and unsurpassed bliss, is opposed to every kind of defect, and possesses all auspicious qualities. Such a person accepts bhakti-yoga with all its auxiliaries as the means to attain Brahman and seeks liberation through it.
+</details>
+
 </details>
 
 
@@ -460,6 +591,8 @@ title = "०९ बद्धः"
 देवादीनाम् अप्य् अस्ति -  
 अर्थित्व-सामर्थ्ययोः सम्भवात् ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
@@ -487,10 +620,21 @@ title = "०९ बद्धः"
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+18. Eligibility for bhakti-yoga belongs only to members of the three upper *varṇas*. It also belongs to gods and similar beings because both the desire for the result and the capacity to perform the discipline can occur in them.
+</details>
 
 <details><summary>मूलम्</summary>
 
 १८. भक्तावधिकारस्त्रैवर्णिकानामेव । देवादीनामप्यस्ति । अर्थित्वसामर्थ्ययोः सम्भवात् ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+18. According to this exposition, eligibility for bhakti-yoga belongs only to the first three *varṇas*. Divine beings too may possess such eligibility, since the required desire for liberation and capacity for the discipline can occur in them.
+</details>
+
 </details>
 
 
@@ -499,15 +643,28 @@ title = "०९ बद्धः"
 १९. न शूद्राधिकारः - अपशूद्राधिकरण-विरोधात् ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>शिवप्रसादः (हिं)</summary>
 
 भक्तियोग में शूद्रों का अधिकार इसलिए नहीं है कि उनका अधिकार मानने पर अपशूद्राधिकरण से विरोध होगा । 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+19. A Śūdra does not possess eligibility for this bhakti-yoga, because such eligibility would conflict with the teaching of the *Apaśūdrādhikaraṇa*.
+</details>
 
 <details><summary>मूलम्</summary>
 
 १९. न शूद्राधिकारः । अपशूद्राधिकरणविरोधात् ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+19. Śūdras are said not to possess eligibility for this particular bhakti-yoga, because otherwise there would be conflict with the teaching of the *Apaśūdrādhikaraṇa*.
+</details>
+
 </details>
 
 
@@ -519,6 +676,8 @@ title = "०९ बद्धः"
 श्रीपराङ्कुशादयः **साध्य-भक्ति-निष्ठाः** ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>शिवप्रसादः (हिं)</summary>
 
 भक्ति के स्वरूप का निरूपण धर्मभूत ज्ञान के परिच्छेद में किया जा चुका है। भक्त जीव दो प्रकार के होते हैं- १. साधनभक्ति में निष्ठा रखने वाले तथा २. साध्यभक्ति में निष्ठा रखने वाले । व्यास आदि साधनभक्तिनिष्ठ हैं । नाथमुनि आदि साध्यभक्तिनिष्ठ हैं ।
@@ -529,10 +688,21 @@ title = "०९ बद्धः"
 साध्यभक्ति तथा साधनभक्ति की चर्चा धर्मभूतज्ञान - प्रकरण में की गयी है । 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+20. The nature of *bhakti* was explained in the section on cognition. Practitioners of *bhakti* are of two kinds... Practitioners of *bhakti* are twofold: those established in *sādhana-bhakti* and those established in *sādhya-bhakti*. Vyāsa and others belong to the former class; Śrī Parāṅkuśa and others belong to the latter.
+</details>
 
 <details><summary>मूलम्</summary>
 
 २०. भक्तिस्वरूपं तु बुद्धिपरिच्छेदे प्रतिपादितम् । भक्ता द्विविधाः – साधनभक्ति- निष्ठाः साध्यभक्तिनिष्ठाश्च । व्यासादयः साधनभक्तिनिष्ठाः । श्रीपराङ्कुशादयः /नाथादयः साध्यभक्तिनिष्ठाः ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+20. The nature of bhakti was already explained in the section on cognition. Practitioners of bhakti are of two kinds: those established in bhakti as a discipline and those established in bhakti as an accomplished fruit. Vyāsa and similar sages are established in *sādhana-bhakti*. Śrī Parāṅkuśa and others exemplify *sādhya-bhakti*.
+</details>
+
 </details>
 
 
@@ -562,6 +732,8 @@ title = "०९ बद्धः"
 श्रीमन्-नारायण-चरणाव् एव उपायत्वेन यः **स्वीकरोति** स **प्रपन्नः** ।  
 प्रपत्तिः सर्वाधिकारा।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
@@ -697,15 +869,26 @@ title = "०९ बद्धः"
 सकते हैं । प्रपत्ति की सुगमता का वर्णन करते हुए लोकाचार्य कहते हैं - 'प्रपत्तेर्देश- नियमः कालनियमोऽधिकारिनियमः फलनियमश्च नास्ति' ( श्री० व० भू० २७ ) । अर्थात् प्रपत्ति में देश, काल, अधिकारी तथा फल का नियम नहीं है । प्रपत्ति में एकमात्र विषय का नियम है । 'विषय नियम एवास्ति' ( श्री व० भू० २८ ) । 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+21. A *prapanna* is one who, characterized by utter lack of independent means (*akiñcanyatva*) and absence of any other refuge (*ananyagatikatva*), has sought Bhagavān. The *prapanna* is again twofold: one seeking the three worldly goals and one seeking liberation. The former seeks *dharma*, *artha*, and *kāma* from Bhagavān alone. The latter, through association with the good, gains discrimination between the eternal and non-eternal; from disenchantment with *saṃsāra* arises dispassion, and then a desire for liberation. In order to attain it, such a person approaches a guru possessing the characteristics of an Ācārya, as taught in statements such as “the Ācārya is endowed with the Veda.” Through that teacher the aspirant approaches Śrī, who functions as *puruṣakāra* or mediatrix. Being incapable of other means such as *bhakti*, and therefore possessing nothing else and having no other refuge, one accepts the feet of Śrīman Nārāyaṇa alone as the means. Such a person is a *prapanna*. *Prapatti* is open to all qualified persons without restriction of the sort applying to bhakti-yoga.
+</details>
 
 <details><summary>मूलम्</summary>
 
 २१. आकिञ्चन्यानन्यगतिकत्वधर्मविशिष्टो भगवन्तमाश्रितः प्रपन्नः । सोऽपि द्विविधः – त्रैवर्गिकपरो मोक्षपरश्चेति । त्रैवर्गिकपरो नाम भगवत एव धर्मार्थकामाभिलाषी। मोक्षपरस्तु सत्सङ्गान्नित्यानित्यविवेके सति संसारे निर्वेदात् वैराग्ये उत्पन्ने मोक्षेच्छायां जातायां तत्सिद्ध्यर्थम् “आचार्यो वेद- सम्पन्न” इत्याद्याचार्यलक्षणलक्षितं गुरुं संश्रित्य तद्द्वारा पुरुषकारभूतां श्रियम् प्रतिपद्य भक्त्याद्युपायान्तरे अशक्तः, अत एवाकिञ्चनानन्यगतिः, श्रीमन्ना- रायणचरणावेव उपायत्वेन यः स्वीकरोति स प्रपन्नः । प्रपत्तिः सर्वाधिकारा।
 </details>
 
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+21. One who takes refuge in Bhagavān while characterized by helplessness and absence of any other resort is a *prapanna*, one who has performed *śaraṇāgati*. Prapannas are of two kinds: those who seek the three goals *dharma*, *artha*, and *kāma*, and those who seek liberation. The first seek these goals from Bhagavān alone. The liberation-seeker, through association with the good, gains discernment between what is eternal and non-eternal; disenchantment with *saṃsāra* gives rise to dispassion, and a desire for liberation then arises. To attain liberation, this person seeks a guru who possesses the scripturally taught characteristics of an Ācārya. Through that Ācārya the aspirant approaches Śrī Devī, who serves as *puruṣakāra*. Being unable to perform other means such as bhakti-yoga, and therefore possessing no independent resource and no other refuge, the aspirant accepts the feet of Śrīman Nārāyaṇa alone as the means. This is the *prapanna*. Eligibility for *prapatti* is universal.
+</details>
+
 <details><summary>वासुदेवः</summary>
 
 **सर्वाधिकारेति**। अत्र शूद्रादीनाम् अप्य् अधिकारः।
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -725,6 +908,8 @@ title = "०९ बद्धः"
 जाज्वल्यमानाग्नि-मध्य-स्थितेर् इव संसारावस्थितेर्  
 अतिदुःसहत्वात् प्रपत्त्य्-उत्तर-क्षण-मोक्ष-काम **आर्तः** ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
@@ -747,10 +932,21 @@ title = "०९ बद्धः"
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+22. The *prapanna* is again of two kinds: *ekāntin* and *paramaikāntin*. One who desires from Bhagavān alone, together with liberation, other fruits as well is an *ekāntin*; that is, such a person is free from recourse to other deities. One who does not desire from Bhagavān even any fruit other than devotion and knowledge is a *paramaikāntin*. The *paramaikāntin* is twofold: *dṛpta* and *ārta*. A *dṛpta* experiences the already-begun karma (*prārabdha*), understanding that it must necessarily be exhausted by experience, and waits for liberation at the end of the present body. An *ārta*, finding the condition of *saṃsāra* intolerable like standing in the midst of a blazing fire, desires liberation immediately after *prapatti*.
+</details>
 
 <details><summary>मूलम्</summary>
 
 २२. स च प्रपन्नो द्विविधः – एकान्ती परमैकान्ती चेति । यो मोक्षफलेन साकम् फलान्तराण्यपि भगवत एवेच्छति स एकान्ती । देवतान्तरशून्य इत्यर्थः । भक्ति-ज्ञानाभ्यामन्यत्फलम् भगवतोऽपि यो नेच्छति स परमैकान्ती । स द्विविधः – दृप्त आर्तश्चेति भेदात् । अवश्यमनुभोक्तव्यमिति प्रारब्धकर्म अनुभवन् एतद्देहावसान-समये मोक्षमपेक्षमाणो दृप्तः । जाज्वल्यमानाग्निमध्यस्थितेरिव संसारावस्थिते- रतिदुःसहत्वात् प्रपत्त्युत्तरक्षणमोक्षकाम आर्तः ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+22. A *prapanna* is of two kinds, *ekāntin* and *paramaikāntin*. One who desires liberation and also other fruits, but desires all of them from Bhagavān alone, is an *ekāntin*. This means that the person does not worship other deities. One who does not seek from Bhagavān any goal other than devotion and knowledge is a *paramaikāntin*. The *paramaikāntin* is again of two kinds: *dṛpta* and *ārta*. The *dṛpta* continues to experience *prārabdha-karma* on the understanding that it must necessarily be exhausted, calmly awaiting liberation at the end of the present body. The *ārta* experiences continued existence in *saṃsāra* as intolerable as standing in a blazing fire and therefore longs for liberation immediately after surrender.
+</details>
+
 </details>
 
 

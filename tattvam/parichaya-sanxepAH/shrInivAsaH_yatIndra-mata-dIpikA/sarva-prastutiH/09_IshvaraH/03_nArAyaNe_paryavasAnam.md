@@ -24,12 +24,13 @@ title = "०३ नारायणे पर्यवसानम्"
 **विशेषे ब्रह्मणि पर्यवसानं** वक्तव्यम् ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>अण्णङ्गराचार्यः</summary>
 
 एवं पर्यवस्यति - नारायण एव जगत्कारणमिति पर्यवस्यति । **'न्यायसहकृते'**ति । सर्वशाखाप्रत्ययसामान्यविशेषन्यायसहकृतेन वेदान्तवाक्यपरामर्शेन ब्रह्ममीमांसात्मकेनेत्यर्थः ।  
 **'सर्वशाखे'**ति । सर्वशाखागतकारणवाक्यानामेकार्थविषयकत्वं सर्वशाखाप्रत्ययन्यायेन लभ्यते । सामान्यविशेषन्यायेन च सदादिशब्दानां ब्रह्मणि, ब्रह्मशब्दस्य चात्मनि चेतने, आत्मशब्दस्य च शिवे, शिवशब्दस्य च सामान्यशब्दत्वाद्धिरण्यगर्भे पर्यवसानं भवति । हिरण्यगर्भशब्दस्य च नानार्थस्य महोपनिषदादिप्रतिपाद्ये नारायण एव पर्यवसानं फलति । इति पिण्डितार्थः । 
 </details>
-
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
@@ -63,6 +64,10 @@ title = "०३ नारायणे पर्यवसानम्"
 इस सामान्यविशेष न्याय रूप छागपशुन्याय के द्वारा सत्, आकाश, प्राण इत्यादि सामान्यवाचक शब्दों का विशेष शब्द ब्रह्म में पर्यवसान होता है । अर्थात् सत् आदि शब्दों से ब्रह्म का ही अभिधान होता है ।
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+5. Objection: How does the status of universal cause ultimately rest in Nārāyaṇa? Answer: A careful investigation of the Vedānta statements together with reasoning terminates in precisely this conclusion. First, *prakṛti* cannot itself be the cause of the universe because it lacks such properties as conscious intention or desire to create. In the *Chāndogya*, the cause of the world appears to be denoted by such terms as *sat*, *ākāśa*, and *prāṇa*. In the Vājasaneyaka texts the cause is denoted by the word *Brahman*. By the principle that teachings found in all Vedic branches concern a single object, statements concerning the cause must be shown to have one common referent. And, according to the “goat-animal” principle, general words such as *sat* must culminate in the more specific referent, Brahman.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -70,10 +75,16 @@ title = "०३ नारायणे पर्यवसानम्"
 
 </details>
 
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+5. It may be asked how the conclusion that Śrīman Nārāyaṇa alone is the cause of the entire universe is established. The answer is that, when the Vedānta statements are examined according to proper reasoning, this is the conclusion reached. First of all, *prakṛti* cannot be the cause of the universe by itself, because it lacks intention and the other capacities required for creation. In the *Chāndogya Upaniṣad*, the cause is referred to through expressions such as *sat*, *ākāśa*, and *prāṇa*. In the Vājasaneyaka teaching it is referred to by the word *Brahman*. By the principle that the teachings of the different Vedic branches concern one and the same reality, all these causal statements must have one object. And according to the *chāga-paśu-nyāya*, general designations such as *sat* are to be understood as terminating in the specific referent Brahman.
+</details>
 
 <details><summary>वासुदेवः</summary>
 
 **सर्व-शाखेति** । सर्व-शाखासु प्रत्ययो ज्ञानम् एक-रूपम् इति न्याय-शरीरम् । 
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -97,6 +108,8 @@ title = "०३ नारायणे पर्यवसानम्"
 **नैते जगत्-कारण-भूताः**।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>शिवप्रसादः (हिं)</summary>
 
 छागपशुन्याय से ही ब्रह्म शब्द का तैत्तिरीयोपनिषद् में उक्त आत्मा शब्द के वाच्य अर्थ में पर्यवसान होता है । अब प्रश्न उठता है कि आत्मा शब्द से श्रुतियों में प्रसिद्ध इन्द्र को कहा गया है ? या अग्नि को कहा गया है ? या उपास्य रूप से प्रसिद्ध सूर्य को कहा गया है ? या कारण रूप से कहे गये सोम को कहा गया है। अथवा अभीष्ट अर्थ के प्रदाता कुबेर को कहा गया है ? - या यम को कहा गया गया है ? या वरुण को कहा गया है ? इस प्रकार की शङ्का होने पर निश्चय होता है कि ये सभी जगत् के कारण नहीं हो सकते हैं, क्योंकि ये कर्मों के परतन्त्र, सीमित ऐश्वर्य - वाले तथा संहार्य हैं, यह श्रुतियाँ बतलाती हैं । 
@@ -115,10 +128,21 @@ title = "०३ नारायणे पर्यवसानम्"
 १. ये सभी कर्मपरतन्त्र हैं, २. इन सबों का ऐश्वर्य सीमित हैं और ३. इन सबों का प्रलय-काल [[२२७]] में संहार होता है, यह श्रुतियाँ बतलाती हैं । इन तीन दोषों से सबों के ग्रस्त होने के कारण उपर्युक्तों में से कोई भी जगत् का कारण नहीं हो सकता है । उपर्युक्त तीनों दोष ऐसे हैं, जो उन्हें जीव सामान्य की कोटि में लाकर बैठा देते हैं । सभी संसारी जीव कर्मपरतन्त्र, सीमित ऐश्वर्य वाले तथा प्रलयकाल में संहार्य हैं । उन्हीं जीवों के समान ये भी जीव हैं । गीता में भगवान् ने इसीलिए कहा है - ' आब्रह्मभुव- नाल्लोकाः पुनरावर्तिनोऽर्जुन !' अर्थात हे अर्जुन ! ब्रह्मा से लेकर उनके नीचे के सभी कीट-पतंग तक इस संसार में आवर्तित होते रहते हैं और इन सभी देवताओं के संसा- रान्तर्गत होने के कारण ये कार्य-कोटि में आते है, ये कारण- कैसे हो सकते हैं ? किञ्च जीवों के जगद्व्यापारयुक्तत्व का निषेध महर्षि बादरायण ने 'जगद्व्यापारवजं प्रकरणादसन्निहितत्वाच्च ।' ( शा० मी सू० ४।४।१७ ) सूत्र में किया है । किञ्च जगत् के कारण तत्त्व को श्रुति 'अपहतपाप्मा' शब्द से कर्मपारतन्त्र्य रहित, 'अनन्तम्' शब्द से त्रिविध परिच्छेद रहित तथा नित्य बतलाती है । 'न तत् समश्चाभ्यधिकश्च दृश्यते' श्रुति उसके अपरिच्छिन्न ऐश्वर्य को बतलाती है । अतएव इन्द्रादि देवता जगत्-कारणत्व से अभिमत 'आत्म' शब्दवाच्य नहीं है ।
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+6. By the same reasoning, that which is denoted by the word *Brahman* terminates in the referent of the word *ātman* taught in the *Taittirīya*. When the question arises, “Who is the one denoted by *ātman*?”, possible candidates might be Indra, who is famous in the Śruti; Agni, likewise well known; Sūrya, famous as an object of worship; Soma, described in connection with causality; Kubera, spoken of as a bestower of desired results; Yama; or Varuṇa. But these cannot be the cause of the universe because they are dependent upon karma, possess limited sovereignty, and are heard to be subject to destruction. Yet in the *Śvetāśvatara* it may appear that Śiva is presented as the cause; likewise, in a branch of the Atharva Veda, the entity denoted by *Śambhu* appears to be taught as both the object of meditation and the cause...
+</details>
 
 <details><summary>मूलम्</summary>
 
 ६. एवम् उक्तन्यायेन ब्रह्मशब्दवाच्यस्य तैत्तिरीयोक्तात्मशब्दवाच्ये पर्यवसानम्। आत्मशब्दवाच्यः क इत्याङ्काक्षायां श्रुतिप्रसिद्ध इन्द्रो वा, तथा प्रसिद्धोऽग्निर्वा, उपास्यत्वेन प्रसिद्धः सूर्यो वा, कारणत्वेन उक्तः सोमो वा, अभीष्टफलप्रदत्वेन उक्तः कुबेरो वा, यमो वा, वरुणो वेति विषये, एतेषां कर्मवश्यत्वपरिच्छिन्नैश्वर्यवत्त्वसंहार्यत्वश्रवणात् नैते जगत्कारणभूताः।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+6. Following the same interpretive principle, the referent of the word *Brahman* is connected with the referent of the word *ātman* in the *Taittirīya*. One may then ask who exactly is denoted by *ātman*. Is it Indra, well known from the Veda? Agni? Sūrya, who is famous as an object of meditation? Soma, mentioned in causal contexts? Kubera, giver of desired wealth? Yama or Varuṇa? None of these can be the cause of the entire universe because all are dependent upon karma, possess only limited lordship, and are subject to destruction. It may still appear that the *Śvetāśvatara* gives causality to Śiva, that an Atharvan passage gives both causal status and meditability to one called Śambhu, that the *Atharvaśiras* describes Rudra as all, and that the *Taittirīya* speaks of Hiraṇyagarbha as cause.
+</details>
+
 </details>
 
 
@@ -142,6 +166,8 @@ title = "०३ नारायणे पर्यवसानम्"
 अवयव-शक्त्या **चतुर्-मुखे पर्यवस्यन्ति** ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>शिवप्रसादः (हिं)</summary>
 
 किञ्च श्वेताश्वतरोपनिषद् में शिव को जगत् का कारण बतलाया गया है । इसी प्रकार अथर्वशिखोपनिषत् में शम्भु शब्द के वाच्य ं का ध्येयत्व तथा कारणत्व प्रतीत होता है । इसी प्रकार अथर्वशिरः रुद्रशब्द के वाच्य को सर्वात्मा बतलाया गया है । तैत्तिरीयोपनिषद् में हिरण्यगर्भ की जगत् की कारणता प्रतीत होती है । यहाँ भी सामान्यविशेषन्याय से शिव, शम्भु [[२२४]] एवं रुद्र शब्द के वाच्यों का हिरण्यगर्भ के वाच्यभूत विशेष अर्थ में पर्यवसान उचित सिद्ध होता है। क्योंकि – 'शिवमस्तु सर्वजगताम् ' सभी प्राणियों का मङ्गल हो, 'शिवं कर्मास्तु' कर्म मङ्गलकारी हो, 'शिवास्ते सन्तु पन्थानः ' तुम्हारे मार्ग मङ्गलमय हो, इत्यादि वाक्यों के देखने से शिव शब्द मङ्गल का वाचक तथा रुद्र शब्द अग्नि का वाचक सिद्ध होता है । इसी प्रकार महेश्वर तथा शम्भु आदि शब्द का उसकी अवयव- शक्ति से चतुर्मुख में पर्यवसान होता है । 
@@ -155,10 +181,21 @@ title = "०३ नारायणे पर्यवसानम्"
 शिव शब्द भी सामान्यार्थक है । शिव शब्द मङ्गल का वाचक है । 'शिवं कर्मास्तु' 'शिवास्ते सन्तु पन्थानः' इत्यादि वाक्यों में शिव शब्द मङ्गल के अर्थ में आया है । इस प्रकार रुद्र शब्द भयंकर तथा अग्नि का भी वाचक है । इसी प्रकार शम्भु शब्द भी 'शं भवत्यस्मात् अथवा शं भावयति' अर्थात् जिससे कल्याण हो अथवा जो कल्याण करे, [[२२८]] उसे शम्भु कहते हैं।' इस व्युत्पत्ति के अनुसार शम्भु शब्द कल्याणप्रदाता को कहते हैं । हिरण्यगर्भ शब्द का भी अर्थ है कि 'हिरण्यस्य — हिरण्यमयस्य, परमव्योम्नो गर्भ- भूतः तत्र स्थितः ।' अर्थात् जो स्वर्ण के समान चमकने वाले परमपद में विद्यमान रहते हैं, उन्हें हिरण्यगर्भ कहते हैं । इस प्रकार महेश्वर, शिव, रुद्र, हिरण्यगर्भ आदि सामान्य शब्दों का अवयव-शक्ति के द्वारा सभी जीवों के कल्याणकारी चतुर्मुख ब्रह्मा में पर्यवसान होता है । ब्रह्मा ही शिवादि की सृष्टि करके उनको नामादि प्रदान करते हैं; यह पुराणादि में स्पष्ट है ।
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+The *Atharvaśiras* speaks of the one denoted by the word Rudra as having an all-inclusive character, and the *Taittirīya* appears to teach Hiraṇyagarbha as the cause of the world. Here too, by the principle of general and specific designation, the general words Śiva, Śambhu, Rudra, and the like may appropriately terminate in the particular entity denoted by the word Hiraṇyagarbha. The word *śiva* can mean “auspicious,” as in usages such as “may there be auspiciousness for all the worlds,” “may the action be auspicious,” and “may your paths be auspicious.” The word *Rudra* can also denote Agni. In the same way, general words such as Maheśvara and Śambhu can, through their etymological force, terminate in the four-faced Brahmā.
+</details>
 
 <details><summary>मूलम्</summary>
 
 किन्तु श्वेताश्वतरे शिवस्य कारणत्वम् भासत इति भाति । एवमथर्वणशाखायां शम्भुशब्दवाच्यस्य ध्येयत्वं कारणत्वम् भासते । तथैव अथर्वशिरसि रुद्रशब्दवाच्यस्य सर्वात्मकतोच्यते । तैत्तिरीये हिरण्यगर्भस्य जगत्कारणत्वम् प्रतीयते । अत्रापि सामान्यविशेषन्यायात् शिवशम्भुरुद्रादिशब्दानां हिरण्यगर्भशब्दवाच्यविशेषे पर्यवसानं युज्यते । शिव-शब्दस्य “शिवमस्तु सर्वजगताम्”, “शिवं कर्मास्तु”, “पन्थानः सन्तु ते शिवाः” इत्यादिभिर्मङ्गलवाचकत्वम् । रुद्रशब्दस्य अग्निवाचकत्वम् । एवम् महेश्वर-शम्भ्वादिसामान्यशब्दा अपि अवयवशक्त्या चतुर्मुखे पर्यवस्यन्ति ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+These statements require further interpretation. The *Atharvaśiras* attributes an all-inclusive character to the entity called Rudra, while the *Taittirīya* seems to attribute world-causality to Hiraṇyagarbha. Here too the relation of general to particular expression must be used. Words such as Śiva, Śambhu, and Rudra are general terms and may culminate in the more specific designation Hiraṇyagarbha. The term *śiva* itself means “auspicious,” as in expressions such as “may all the worlds be auspicious,” “may the act be auspicious,” and “may your journeys be auspicious.” The word *Rudra* also has a Vedic use referring to Agni. Similarly, general terms such as Maheśvara and Śambhu may, by their derivative meanings, apply to the four-faced Brahmā.
+</details>
+
 </details>
 
 
@@ -175,6 +212,8 @@ title = "०३ नारायणे पर्यवसानम्"
 शिवादि-शब्दाः पर्यवस्यन्ति ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>शिवप्रसादः (हिं)</summary>
 
 यहाँ पर यह शङ्का नहीं की जा सकती है कि कारणवाची शिव आदि शब्दों का उनकी मुख्यावृत्ति से रुद्र आदि में पर्यवसान क्यों नहीं होता है ? क्योंकि रुद्र की चतुर्मुख से उत्पत्ति सुनी जाती है तथा रुद्र का कर्म - परतन्त्र सुना जाता है, अतएव रुद्र जगत् के कारण नहीं हो सकते हैं । अतएव हिरण्यगर्भ, प्रजापति तथा स्वयम्भू आदि के वाच्यभूत चतुर्मुख ( ब्रह्मा ) में शिव आदि शब्दों का पर्यवसान होता है । 
@@ -189,10 +228,21 @@ title = "०३ नारायणे पर्यवसानम्"
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+7. One should not object that causal words such as Śiva should primarily denote Rudra himself. Scripture teaches that Rudra was born from the four-faced Brahmā and also that he is not free from limiting bonds. Therefore universal causality cannot belong to Rudra. Thus words such as Śiva ultimately refer, in these causal contexts, to the four-faced one denoted by terms such as Hiraṇyagarbha, Prajāpati, and Svayambhū...
+</details>
 
 <details><summary>मूलम्</summary>
 
 ७. कारणवाचिशिवादिशब्दानाम् मुख्यवृत्त्या रुद्रपरत्वं किन्न स्यात् इति न शङ्कनीयम्। रुद्रस्य चतुर्मुखादुत्पत्तिश्रवणात् अनपहतपाप्मत्वश्रवणाच्च न रुद्रस्य कारणत्वम् । अतो हिरण्यगर्भप्रजापतिस्वयम्भ्वादिशब्दवाच्य चतुर्मुखे शिवादिशब्दाः पर्यवस्यन्ति । 
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+7. It should not therefore be assumed that, merely because words such as Śiva occur in causal passages, Rudra is the primary universal cause. Scripture states that Rudra arises from the four-faced Brahmā and that he is not absolutely free from bondage. Universal causality therefore cannot belong to him. In the relevant contexts the terms Śiva and similar names terminate in the four-faced Brahmā, who is denoted specifically by Hiraṇyagarbha, Prajāpati, Svayambhū, and related names.
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -203,6 +253,8 @@ title = "०३ नारायणे पर्यवसानम्"
 स्वयम्-भू--हिरण्य-गर्भ-प्रजापति-शब्दानां **नारायणे पर्यवसानं युक्तम्**,  
 इति नारायण एवाखिल-जगत्-कारणं सर्व-विद्या-वेद्यश् च ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
@@ -215,8 +267,19 @@ title = "०३ नारायणे पर्यवसानम्"
 किञ्च महोपनिषत्, नारायणोपनिषत्, सुबालोपनिषत्, मैत्रायणीयोपनिषत्, पुरुषसूक्त, नारायणानुवाक् तथा अन्तर्यामिब्राह्मण आदि में भगवान् नारायण को ही परमकारण बतलाया गया है । उन्हें ही सर्वशब्दवाच्य बतलाया गया है । श्रीभगवान् सभी जीवों को मोक्ष प्रदान करते हैं तथा सम्पूर्ण जगत् उनका शरीर है । इस प्रकार स्वयम्भु, हिरण्यगर्भ तथा प्रजापति शब्द का नारायण में ही पर्यवसान मानना उचित है । 'स्वयं स्वेच्छया लोककल्याणकामनया भवति रामकृष्णादिरूपेणावतरति ।' इस विग्रह के अनुसार संसारी जीवों का कल्याण करने के लिए श्रीभगवान् वैकुण्ठलोक को त्याग कर श्रीराम कृष्णादि के रूप में इस भूलोक में अवतीर्ण हो जाते हैं, अतएव वे स्वयम्भु कहे जाते हैं । 'प्रजाः पाति' इस व्युत्पत्ति के अनुसार संसार की सारी प्रजाओं का साक्षात् अथवा सद्वारक पालन करने के कारण श्रीभगवान् प्रजापति कहे जाते हैं, अतः 'स्वयम्भु, शभुः, हिरण्यगर्भः, प्रजापतिः' इत्यादि नामों से पुरोवादिनी ( कारण तत्त्व का प्रतिपादन करनेवाली) श्रुतियाँ श्रीभगवान् का ही अभिधान करती हैं । अत एव भगवान् नारायण ही सम्पूर्ण जगत् के कारण तथा सर्वविद्यावेद्य हैं । अर्थात् औप- निषद् सभी ब्रह्मविद्याएँ भगवान् नारायण का ही प्रतिपादन करती हैं ।
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+But the *Mahopaniṣad*, *Nārāyaṇopaniṣad*, *Subālopaniṣad*, *Maitrāyaṇīya*, *Puruṣasūkta*, *Nārāyaṇānuvāka*, *Antaryāmi-brāhmaṇa*, and other texts teach Nārāyaṇa Himself as the supreme cause, as the referent of all words, as the giver of liberation, and as the One whose body is the universe. Therefore words such as Svayambhū, Hiraṇyagarbha, and Prajāpati appropriately culminate in Nārāyaṇa. Thus Nārāyaṇa alone is the cause of the entire universe and the object to be known through all the *vidyās*.
+</details>
 
 <details><summary>मूलम्</summary>
 
 एवमपि महोपनिषन्नारायणोपनिषत्सुबालोपनिषन्मैत्रायणीयपुरुष-सूक्तनारायणानुवाकान्तर्यामिब्राह्मणादिषु नारायणस्यैव परमकारणत्वसर्वशब्द-वाच्यत्वमोक्षप्रदत्वजगच्छरीरित्वादेः, प्रतिपादनात् स्वयम्भूहिरण्यगर्भप्रजापति-शब्दानां नारायणे पर्यवसानं युक्तम्, इति नारायण एवाखिलजगत्कारणं सर्वविद्यावेद्यश्च ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+Texts such as the *Mahopaniṣad*, *Nārāyaṇopaniṣad*, *Subālopaniṣad*, *Maitrāyaṇīya*, the *Puruṣasūkta*, the *Nārāyaṇānuvāka*, and the *Antaryāmi-brāhmaṇa* explicitly teach Śrīman Nārāyaṇa as the supreme cause, the referent of all words, the giver of liberation, and the One who has the universe as His body. It is therefore appropriate that terms such as Hiraṇyagarbha, Svayambhū, and Prajāpati ultimately terminate in Śrīman Nārāyaṇa. Hence Śrīman Nārāyaṇa alone is the cause of the entire universe and the One to be known through all Brahma-vidyās.
+</details>
+
 </details>

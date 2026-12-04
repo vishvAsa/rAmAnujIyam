@@ -9,6 +9,8 @@ title = "०८ वाक्यादि-विचारः"
 एतेन काव्य-नाटकालङ्कारादीनाम् अपि लक्षणम् उक्तं स्यात् ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>शिवप्रसादः (हिं)</summary>
 
 अनुवाद - ग्रन्थकार अपनी इच्छा से जिस ग्रन्थ का प्रणयन करता है, उसे पौरुषेय कहते हैं । इस तरह काव्य, नाटक एवं अलङ्कार ग्रन्थ भी पौरुषेय ग्रन्थ के अन्तर्गत आते हैं। 
@@ -22,10 +24,21 @@ title = "०८ वाक्यादि-विचारः"
 ग्रन्थकार अपनी इच्छा के अनुसार जिस ग्रन्थ की रचना करता है, वह पौरुषेय ग्रन्थ है । इतिहास, पुराण, वेदाङ्ग आदि पौरुषेय हैं, क्योंकि इन ग्रन्थों के प्रणेता तत्- तत् महर्षि आदि हैं । काव्य, नाटक आदि भी पौरुषेय ग्रन्थ की ही कोटि में आते हैं ।
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+42. A work whose particular composition depends upon the free agency of a human author is called *pauruṣeya*. This also supplies the definition for poetry, drama, works on figures of speech, and the like.
+</details>
 
 <details><summary>मूलम्</summary>
 
 ४२. पुरुषस्वातन्त्र्याधीनरचनाविशेषविशिष्टम् पौरुषेयम् । एतेन काव्यनाटकालङ्कारादीनामपि लक्षणमुक्तं स्यात् ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+42. A composition whose particular form depends on the independent creative activity of a human being is *pauruṣeya*. This definition includes poetry, drama, treatises on poetics and ornamentation, and similar works.
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -33,6 +46,8 @@ title = "०८ वाक्यादि-विचारः"
 ४३. एवम् आकाङ्क्षा-योग्यता-सन्निधिमल्-लौकिक-वाक्यान्य् अपि प्रमाणानि ।  
 यथा-“नद्यास् तीरे पञ्च फलानि सन्ति” इत्य्-आदीनि ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
@@ -56,15 +71,26 @@ title = "०८ वाक्यादि-विचारः"
 यदि कालकृत व्यवधान के होने पर भी पदसमूहों में वाक्यत्व हो तो आज के उच्च- रित 'रामः' पद का दूसरे दिन के उच्चरित - 'गच्छति' पद से संबन्ध होने लगेगा । यदि देशकृत व्यवधान के रहने पर भी पदसमुदाय को वाक्य माना जाय तो प्रथम पृष्ठ पर लिखे गये 'देवदत्तः' पद का तृतीय पृष्ठ पर लिखे गये 'याति' पद से संबन्ध होकर वाक्य होने लगेगा। अतएव आकांक्षा, योग्यता तथा आसत्ति युक्त पदसमुदाय को वाक्य कहते हैं । 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+43. Ordinary worldly sentences possessing expectancy (*ākāṅkṣā*), semantic compatibility (*yogyatā*), proximity (*sannidhi*), and the other required conditions are also valid verbal means of knowledge, for example, “there are five fruits on the bank of the river.” 44.
+</details>
 
 <details><summary>मूलम्</summary>
 
 ४३. एवम् आकाङ्क्षायोग्यतासन्निधिमल्लौकिकवाक्यान्यपि प्रमाणानि । यथा-“नद्यास्तीरे पञ्चफलानि सन्ति” इत्यादीनि ।
 </details>
 
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+43. Ordinary sentences that possess syntactic expectancy, semantic fitness, proximity of their words, and related conditions are also authoritative. “There are five fruits on the riverbank” is an example.
+</details>
+
 <details><summary>वासुदेवः</summary>
 
 **एवम् आकाङ्क्षेति** । आकाङ्क्षा चैक-पदार्थ-ज्ञाने तद्-अर्थान्वय-योग्यार्थस्य यज् ज्ञानं तद्-विषयेच्छा । सा च पुरुष-निष्ठा ऽपि विषय-भूते ऽर्थ आरोप्यते । तादृशाकाङ्क्षा-रहितार्थ-बोधकं वाक्यम् अप्रमाणम् । यथा गौर् अश्वः पुरुषो हस्तीत्यादि । योग्यता च परस्परान्वय-प्रयोजक-धर्म-वत्त्वम् । तेनाग्निना सिञ्चतीति वाक्यम् अप्रमाणम् । अग्नौ सेकान्वय-प्रयोजक-द्रव-द्रव्यत्व-योग्यताया अभावात् । प्रकृतान्वय-बोधानुकूल-पदाव्यवधानं संनिधिः । तेन गिरिर् भुक्तम् अग्निमान् देवदत्तेनेति वाक्यम् अप्रमाणम् । तथैव प्रहरे प्रहरे ऽसहोच्चारितानि गाम् आनयेत्यादि-पदानि न प्रमाणानीति बोध्यम् ।
+</details>
+
 </details>
 
 [[६५]]
@@ -76,21 +102,33 @@ title = "०८ वाक्यादि-विचारः"
 मुख्य-वृत्ति--गौण-वृत्ति-भेदात् ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>शिवप्रसादः (हिं)</summary>
 
 इस तरह वैदिक एवं लौकिक दोनों तरह के वाक्य दो-दो तरह के होते हैं - मुख्या- वृत्ति वाले तथा गौणीवृत्ति वाले । 
 </details>
-
 
 <details><summary>शिवप्रसादः (हिं) - टिप्पनी</summary>
 
 वृत्तिभेद के कारण वाक्यभेद — यतीन्द्रमतदीपिकाकार वृत्तियों के भेद के कारण भी वाक्य के भेद का प्रतिपादन करते हुए उसका वे दो भेद मानते हैं- मुख्यावृत्ति वाला वाक्य तथा गौणीवृत्ति वाला वाक्य । शब्द में होने वाले व्यापार को वृत्ति कहते हैं । शब्द की वृत्ति दो प्रकार की होती है— मुख्यावृत्ति एवं गौणीवृत्ति । मुख्यावृत्ति को ही अभिधावृत्ति कहते हैं ।
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+Thus sentences, whether Vedic or ordinary, are of two kinds according to their mode of signification: primary usage and secondary usage.
+</details>
 
 <details><summary>मूलम्</summary>
 
 ४४. एवं वैदिकलौकिकसाधारणं वाक्यं द्विविधम् -मुख्यवृत्तिगौणवृत्तिभेदात् ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+44. Sentences common to Vedic and ordinary language are of two kinds: those functioning through primary meaning and those functioning secondarily.
+</details>
+
 </details>
 
 
@@ -99,6 +137,8 @@ title = "०८ वाक्यादि-विचारः"
 ४५. मुख्य-वृत्तिर् **अभिधा-वृत्तिः** ।  
 यथा – सिंह-शब्दस्य मृगेन्द्रे ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
@@ -110,16 +150,29 @@ title = "०८ वाक्यादि-विचारः"
 अभिधावृत्ति को ही शक्ति भी कहते हैं । शब्द के इस व्यापार के द्वारा संकेतितार्थ का ज्ञान होता है । 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+45. Primary usage is the direct denotative function (*abhidhā-vṛtti*), as when the word “lion” denotes the king of beasts.
+</details>
 
 <details><summary>मूलम्</summary>
 
 ४५. मुख्यवृत्तिरभिधावृत्तिः । यथा – सिंहशब्दस्य मृगेन्द्रे ।
 </details>
 
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+45. Primary usage is *abhidhā*, direct denotation. The word “lion” directly denotes the king of beasts.
+</details>
+
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ४६. सा **अभिधा-वृत्तिः** योग-रूढ्यादिभेदेन बहु-विधा।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
@@ -131,15 +184,26 @@ title = "०८ वाक्यादि-विचारः"
 अभिधावृत्ति वाले वाक्य के ही यौगिक एवं रूढ आदि कई भेद होते हैं ।
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+46. This direct denotative function is itself manifold through distinctions such as derivational usage (*yoga*), conventional usage (*rūḍhi*), and related modes.
+</details>
 
 <details><summary>मूलम्</summary>
 
 ४६. सा अभिधावृत्तिः योगरूढ्यादिभेदेन बहुविधा।
 </details>
 
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+46. Direct denotation itself has several modes, including derivational and conventional usage.
+</details>
+
 <details><summary>वासुदेवः</summary>
 
 **योग-रूढयादीति** । आदिना योगरूढि-संग्रहः । तत्र शास्त्र-कल्पितावयवार्थ-निरूपिता शक्तिर् योगः । यथा - पाचकादौ । शास्त्र-कल्पिता ऽवयवार्थ-मानाभावे समुदायार्थ-निरूपित शक्ती रूढिः । यथा - मणिनूपुरादौ । शास्त्र-कल्पितावयवार्थान्वित-विशेष्य-भूतार्थ-निरूपिता शक्तिर्योगरूढिः । यथा पङ्कजादौ । यौगिक-रूढिर् अपि चतुर्थी वृत्तिर् अस्तीत्य् एके । महा-योगाख्या ऽपि काचिद् वृत्तिर् अस्तीत्य् अन्ये ।
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -153,6 +217,8 @@ title = "०८ वाक्यादि-विचारः"
 द्वितीया यथा – “सिंहो देवदत्त” इत्य्-अत्र  
 देवदत्ते शौर्यादि-**गुण-योगः** ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
@@ -173,16 +239,29 @@ title = "०८ वाक्यादि-विचारः"
 दो प्रकार की औपचारिको वृत्ति - शब्द की यह औपचारिकी वृत्ति दो प्रकार की होती है-लक्षणा और गौणी । 'गङ्गायां घोषः' लक्षणा का उदाहरण है । मुख्यार्थ का बाध होने पर गौणीवृत्ति गुण को लेकर प्रवृत्त होती है । जैसे- 'सिंहो देवदत्तः' देवदत्त सिंह है । किन्तु सिंह एक चतुष्पाद जानवर का नाम है । अतएवं देवदत्त एवं सिंह में अभेद असंभव है । किन्तु जिस तरह का शौर्य, क्रौर्य, वीर्यं एवं पराक्रम सिंह [[६८]] में पाया जाता है, उसी तरह के शौर्यादि से युक्त देवदत्त है । इस गुण के साम्य के कारण 'सिंहो देवदत्तः' यह वाक्य कहा जाता है । कठोपनिषद् में यमराज से नचिकेता नामक अतिथि के विषय में उनके अमात्यों ने कहा था- 'वैश्वानर अतिथिः ।' यह वैदिक वाक्य भी गौणी प्रयोग का उदाहरण है ।
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+47. When the primary meaning is blocked, a function directed toward a closely related meaning is secondary or figurative usage. It is of two kinds: indication (*lakṣaṇā*) and qualitative or metaphorical usage (*gauṇī*). An example of the first is “a village on the Gaṅgā”: since a village cannot literally be located in the flowing river, the riverbank is indicated. An example of the second is “Devadatta is a lion,” where lion-like qualities such as courage are predicated of Devadatta.
+</details>
 
 <details><summary>मूलम्</summary>
 
 ४७. मुख्यार्थबाधे सति तदासन्नेऽर्थे वृत्तिरौपचारिकी । सा द्विविधा – लक्षणा- गौणीभेदात् । प्रथमा यथा – “गङ्गायां घोष” इत्यत्र घोषाधिकरणस्य बाधात् तीरे लक्षणा । द्वितीया यथा – “सिंहो देवदत्त” इत्यत्र देवदत्ते शौर्यादिगुणयोगः ।
 </details>
 
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+47. When the primary meaning cannot apply, the word operates with respect to a related meaning; this is figurative usage. It is either *lakṣaṇā* or *gauṇī*. In “a village on the Gaṅgā,” literal location in the river is impossible, so the bank of the Gaṅgā is indicated through *lakṣaṇā*. In “Devadatta is a lion,” the lion's courage and similar qualities are attributed to Devadatta; this is *gauṇī* usage.
+</details>
+
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ४८. एवं वैदिक-लौकिक-रूपं सर्वं वाक्य-जातं स-विशेष-विषयकम् भेद-विषयकं च।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
@@ -200,14 +279,26 @@ title = "०८ वाक्यादि-विचारः"
 अतः सभी वाक्य सविशेष अर्थ का ही प्रतिपादन करते हैं; यह सिद्ध होता है ।
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+48. In this way all Vedic and ordinary sentences have qualified entities as their objects and concern realities involving distinction.
+</details>
+
 <details><summary>मूलम्</summary>
 
 ४८. एवं वैदिकलौकिकरूपं सर्वं वाक्यजातं सविशेषविषयकम् भेदविषयकं च।
 </details>
 
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+48. Thus every sentence, Vedic or ordinary, has as its object something qualified by attributes and relations. Sentences therefore also concern distinction.
+</details>
+
 <details><summary>वासुदेवः</summary>
 
 **स-विशेषेति** । शब्दस्य हि द्विधा प्रवृत्तिः । पद-रूपेण वाक्य-रूपेण च । तत्र प्रकृति-प्रत्यय-योगेन पदत्वम् । यथा पाचक इति । अत्र 'पच्' इति प्रकृतेः पचनम् अर्थः । ण्वुल्-प्रत्ययस्य च कर्तृ-रूपो ऽर्थः । तयोः संबन्धेन पाचक-शब्दात् पचन-कर्तृत्वं यद् बुध्यते स एव विशेष इति प्रथमतः पदम् एव तावत् स-विशेष-वस्तु-प्रतिपादकं भवतीति तत्-समुदाय-रूपस्य तत्तत्-पदार्थ-संसर्ग-रूप-वाक्यार्थ-प्रतिपादकस्य वाक्यस्य स-विशेष-वस्तु-प्रतिपादकत्वम् अवर्जनीयम् एव । अत एव च वाक्यस्य भेद-विषयकत्वम् अपि सिद्धं भवति । सर्वत्र विशेष-तद्-युक्त-वस्तुनोर् धर्म-धर्मिणोर् भेदेनैव प्रतीयमानत्वात् । एतेन 'तत्त्वम् असि' ( छा० ६ । ८ । ७ ) इत्यादि-वाक्यानि निर्विशेषाद्वितीय-ब्रह्म-रूप-वस्तु-प्रतिपादकानीति मायावाद्य्-उक्तम् अपास्तम् । नन्व् एवं तत्त्वम् असीत्य् अत्र तत्-त्वं-पदार्थयोः सामानाधिकरण्यं कथम् उपपद्यते । 
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -217,6 +308,8 @@ title = "०८ वाक्यादि-विचारः"
 तथा तच्-छरीर-भूत-प्रकृति-कालाकाश-प्राणाद्य्-अचिद्-वाचक-शब्दानां च  
 शरीरिणि परमात्मनि नारायणे पर्यवसानम् उपपादयन्त्य् आचार्यः ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
@@ -234,16 +327,24 @@ title = "०८ वाक्यादि-विचारः"
 उसका नियमन करने वाले परमात्मा पर्यन्त का अभिधान करते हैं ।
 </details>
 
-
 <details><summary>शिवप्रसादः (हिं)</summary>
 
 जैसे - तत् तत् शरीरों के वाचक शब्दों का पर्यवसान शरीरी में होता है, उसी तरह श्रीभगवान् के शरीरभूत ब्रह्मा, रुद्र, अग्नि, इन्द्र आदि चेतनों [[६६]] के वाचक तथा प्रकृति, काल, आकाश तथा प्राण आदि अचेतनों के वाचक शब्दों का पर्यवसान उनके आत्माभूत परमात्मा श्रीमन्नारायण में ही होता है, इस अर्थ का प्रतिपादन आचार्यगण करते हैं । 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+49. Just as words denoting a body can ultimately refer to the embodied self, so the ācāryas teach that words denoting sentient beings such as Brahmā, Rudra, Agni, and Indra - all of whom form the body of Bhagavān - and words denoting insentient entities such as *prakṛti*, time, space, and vital breath - likewise His body - can ultimately terminate in the indwelling Supreme Self, Śrī Nārāyaṇa.
+</details>
 
 <details><summary>मूलम्</summary>
 
 ४९. शरीरवाचकशब्दानां यथा शरीरिणि पर्यवसानम्, एवम् भगवच्छरीरभूत-ब्रह्मरुद्राग्नीन्द्रादिचिद्वाचकशब्दानां तथा तच्छरीरभूतप्रकृतिकालाकाशप्राणाद्यचिद्वाचकशब्दानां च शरीरिणि परमात्मनि नारायणे पर्यवसानमुपपादयन्त्याचार्यः ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+49. Words that denote a body may, through the body-self relation, culminate in reference to the self who possesses that body. In just the same way, the ācāryas teach that words denoting sentient beings such as Brahmā, Rudra, Agni, and Indra, who are bodies of Bhagavān, as well as words denoting insentient things such as *prakṛti*, time, space, and vital breath, which are likewise His body, ultimately culminate in Śrīmannārāyaṇa, the Supreme Self who indwells them all.
 </details>
 
 <details><summary>वासुदेवः</summary>
@@ -251,10 +352,14 @@ title = "०८ वाक्यादि-विचारः"
 तथा 'इदं सर्वं यद् अयम् आत्मा ' ( बृ. २ । ४ । १ ) इत्य् अत्रापीति चेत् तत्रा ऽऽह - **शरीर-वाचकेति** । अयं देवो ऽयं मनुष्य इत्यादौ देवादि-शब्दा न केवल-जीववाचकाः । किंतु शरीर-वाचकाः । शरीर-रहितानां जीवानां साम्येन तेषु देवत्वादि-प्रयोजक-भेदक-धर्माभावत् । तत्रापि न केवल-शरीर-वाचकाः । किंतु तेषां शरीरिणि पर्यवसानम् । अन्यथा देवो मनुष्यः सुखी दुःखीत्यादि-प्रयोगासंगतेः । शरीरस्य सुखादि-वैशिष्ट्याभावात् । सर्वत्र शब्दार्थ-निर्णये प्रयोग एव शरणम् । वेदे ऽपि 'पञ्चदश-रात्रा देवत्वं गच्छन्ति' इत्यादि-प्रयोगा दृश्यन्ते । न हि यज्ञ-कर्तॄणां शरीरत्व-प्राप्तिः । तद् उक्तं सर्वार्थ-सिद्वौ - अपृथक्-सिद्ध-विशेषणत्वम् एव व्यवहार-नियमे तन्त्रम् । अस्ति चापृथक्-सिद्धत्वं शरीरिणा शरीरस्येति । एवम् इति । तथा च जीव-वाचकानां जड-वाचकानां च शब्दानां तत्तद्-विशेषण-विशिष्ट-परमात्म-पर्यन्तार्थ-प्रतिपादकत्वेन नोक्त-श्रुत्य्-उक्त-सामानाधिकरण्यानुपपत्तिर् इति बोध्यम् ।
 </details>
 
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ५०. वेदान्त-ज्ञानाद् व्युत्पत्तिः पूर्यत इत्युक्तम् ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
@@ -271,10 +376,21 @@ title = "०८ वाक्यादि-विचारः"
 अतएव जीवनोन्नयन हेतु वेदान्त का श्रवण अनिवार्य है ।
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+50. It has therefore been said that the full understanding of word-meaning is completed through knowledge of Vedānta.
+</details>
 
 <details><summary>मूलम्</summary>
 
 ५०. वेदान्तज्ञानाद् व्युत्पत्तिः पूर्यत इत्युक्तम् ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+50. This is why it has been said that complete understanding of the meanings of words is attained through knowledge of Vedānta.
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -283,15 +399,28 @@ title = "०८ वाक्यादि-विचारः"
 +उपरि ईश्वर-निरूपणे प्रतिपादयिष्यामः ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>शिवप्रसादः (हिं)</summary>
 
 हम आगे ईश्वर - परिच्छेदों में इस अर्थ का प्रतिपादन करेंगे कि भगवान् नारायण ही सभी शब्दों के वाच्य तथा सम्पूर्ण जगत् की आत्मा हैं ।
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+51. Nārāyaṇa's being denoted by all words, His having all things as His body, and related doctrines will be established later in the section on Īśvara. 52.
+</details>
 
 <details><summary>मूलम्</summary>
 
 ५१. नारायणस्य सर्वशब्दवाच्यत्वं सर्वशरीरकत्वमित्यादिकं तु उपरि ईश्वर- निरूपणे प्रतिपादयिष्यामः ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+51. The teachings that Nārāyaṇa is denoted by all words and that He has all things as His body... ...will be established in the section dealing with Īśvara. 52.
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -299,15 +428,29 @@ title = "०८ वाक्यादि-विचारः"
 इति शब्दो निरूपितः
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>शिवप्रसादः (हिं)</summary>
 
 इस तरह शब्दप्रमाण का निरूपण किया गया ।
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+Thus verbal testimony has been explained.
+</details>
+
 <details><summary>मूलम्</summary>
 
 इति शब्दो निरूपितः
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+This completes the exposition of *śabda-pramāṇa*.
+</details>
+
 </details>
  
 
@@ -320,6 +463,8 @@ title = "०८ वाक्यादि-विचारः"
 **नाम तृतीयोऽवतारः ॥**
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>शिवप्रसादः (हिं)</summary>
 
 इस तरह श्रीवाधूलकुलतिलक श्रीमन्महाचार्य के प्रधान शिष्य श्रीनिवासाचार्य  
@@ -328,6 +473,10 @@ title = "०८ वाक्यादि-विचारः"
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+Thus ends the Third Avatāra, called “The Exposition of Verbal Testimony,” in the *Yatīndramatadīpikā* composed by Śrīnivāsadāsa, the foremost servant of the illustrious Mahācārya and an ornament of the Vādhūla lineage.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -339,9 +488,16 @@ title = "०८ वाक्यादि-विचारः"
 
 </details>
 
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+Thus, in the *Yatīndramatadīpikā* composed by Śrīnivāsadāsa, the foremost servant of the illustrious Mahācārya and an ornament of the Vādhūla lineage, ends the Third Avatāra, the exposition of verbal testimony. **[Editorial reconstruction: the transcript's Kannada colophon mistakenly reads “the exposition of inference”;
+</details>
+
 <details><summary>वासुदेवः</summary>
 
 इति श्री-यतीन्द्र-मत-दीपिका-प्रकाशे तृतीयो ऽवतारः ॥
+</details>
+
 </details>
 
 

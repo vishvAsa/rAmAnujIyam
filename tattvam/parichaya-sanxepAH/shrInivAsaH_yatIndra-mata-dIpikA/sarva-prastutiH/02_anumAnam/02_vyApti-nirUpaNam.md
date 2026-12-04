@@ -11,12 +11,12 @@ title = "०२ व्याप्ति-निरूपणम्"
 तद् इदम् अविनाभूतम् **व्याप्यम्**; तत्-प्रतिसम्बन्धि **व्यापकम्** इति ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>अण्णङ्गराचार्यः</summary>
 
 **'अनधिके'**ति अधिकः - साध्यानधिकरणीभूतः देशः कालश्च । तत्रावृत्तिस्सद्धेतुरित्यर्थः । साध्यसामानाधिकरण्ये सति साध्याभाववदवृत्तित्वं व्याप्तिरित्येकः पक्षः । **'अन्यूने'**ति । हेतुमति सर्वत्र वर्तमानं साध्यं व्यापकमित्यर्थः । तत्प्रतिसम्बन्धि हेतुनिष्ठाविनाभावनिरूपकम् । 
 </details>
-
-
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
@@ -31,10 +31,21 @@ title = "०२ व्याप्ति-निरूपणम्"
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+2. The *vyāpya* is that which is invariably restricted to no greater range of place and time than the *vyāpaka*. The *vyāpaka* is that which occurs in a range of place and time no less extensive than that of the *vyāpya*. The former is inseparably connected with the latter, while the latter is the corresponding pervader of the former.
+</details>
 
 <details><summary>मूलम्</summary>
 
 २. अनधिकदेशकालनियतम् (नियमं) व्याप्यम् । अन्यूनदेशकालवृत्ति व्यापकम् । तदिदमविनाभूतं व्याप्यम्; तत्प्रतिसम्बन्धि व्यापकमिति ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+2. With respect to place and time, the *vyāpya* is that which is invariably not more extensive than the *vyāpaka*. With respect to place and time, the *vyāpaka* is that which is not less extensive than the *vyāpya*. Their relation is one of necessary togetherness or inseparability. The *vyāpaka* stands as the corresponding pervasive factor in relation to the *vyāpya*.
+</details>
+
 </details>
 
 
@@ -45,12 +56,13 @@ title = "०२ व्याप्ति-निरूपणम्"
 इति व्याप्तिर् भूयो-दर्शनात् (भूयोदर्शनेन) गृह्यते ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>अण्णङ्गराचार्यः</summary>
 
 **'नियते'**ति । अव्यभिचरितसामानाधिकरण्यम् इत्यर्थः । हेतुमन्निष्ठाभावप्रतियोगितानवच्छेदकसाध्यतावच्छेदकावच्छिन्नं साध्यसामानाधिकरण्यं हेतोस् साध्यनिरूपिता व्याप्तिरित्यर्थः । इयमन्वयव्याप्तिः । नियतत्वोपपादकं निरुपाधिकत्वम् । उपाधिरहितत्वे सति साध्यवद्वृत्तित्वं हेतोर्व्याप्तिरिति पक्षान्तरम् ।  
 **भूयोदर्शनेन** भूयस्साध्यहेत्वोरेकस्मिन्नधिकरणे सहवृत्तित्वदर्शनेन । 
 </details>
-
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
@@ -75,9 +87,21 @@ title = "०२ व्याप्ति-निरूपणम्"
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+**[Editorial reconstruction: the last clause is damaged in the transcript but is recoverable from the technical context and commentary.]** 3. Therefore the invariant relation between the pervaded and the pervader, when free from a limiting condition (*upādhi*), is called pervasion (*vyāpti*). It is expressed as, “wherever there is smoke, there is fire.” *Vyāpti* is apprehended through repeated observation.
+</details>
+
 <details><summary>मूलम्</summary>
 
 ३. तेन निरुपाधिकतया नियतसम्बन्धो व्याप्तिरित्युच्यते  (व्याप्तिरित्युक्तं भवति) । सेयं “यत्र धूमस्तत्र वह्निः” इति व्याप्तिर्भूयोदर्शनात् (भूयोदर्शनेन) गृह्यते ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+3. The invariant relation between *vyāpya* and *vyāpaka* that is not conditioned by any *upādhi* is called *vyāpti*. It is expressed by the proposition “where there is smoke, there is fire.” Such pervasion is grasped through repeatedly observing the unfailing concomitance of the pervaded and the pervader.
+</details>
+
 </details>
 
 
@@ -96,6 +120,8 @@ title = "०२ व्याप्ति-निरूपणम्"
 साध्य-निषेधे साधन-निषेध-रूपेण प्रवृत्ता व्याप्तिर् व्यतिरेक-व्याप्तिः ।  
 यथा – “योऽनग्निः स निर्धूम” इति ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>अण्णङ्गराचार्यः</summary>
 
@@ -121,9 +147,19 @@ title = "०२ व्याप्ति-निरूपणम्"
 व्यतिरेकव्याप्ति - 'व्यतिरेकं प्रकृत्य प्रवृत्ता व्याप्तिः' यह व्यतिरेकव्याप्ति की व्युत्पत्ति है । अर्थात् व्यतिरेक को आधार बनाकर होने वाली व्याप्ति व्यतिरेकव्याप्ति है । 'तद्भावे तदभावो व्यभिचारः । साध्याभावे साधनाभावो व्यभिचारः ।' अर्थात् जिस व्याप्ति में साध्य का अभाव बतलाकर साधन का अभाव बतलाया जाय, वह व्यतिरेक- व्याप्ति है । जैसे – अग्नि के अभाव को बतलाकर घूम का अभाव प्रतिपादित करना व्यतिरेकव्याप्ति है । जैसे- 'योऽग्निः सो निर्धूमः' । जो अग्नि से रहित होता है, वह धूमरहित होता है, यह व्यतिरेकव्याप्ति का उदाहरण है । 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+4. *Vyāpti* is of two kinds: positive concomitance (*anvaya-vyāpti*) and negative concomitance (*vyatireka-vyāpti*). The pervasion that proceeds by affirming the probandum where the reason is present is positive concomitance, as in “whatever possesses smoke possesses fire.” The pervasion that proceeds by denying the reason where the probandum is denied is negative concomitance, as in “whatever lacks fire lacks smoke.” 5. Both forms of pervasion become defective when an *upādhi* is present.
+</details>
+
 <details><summary>मूलम्</summary>
 
 ४. व्याप्तिर्द्विविधा (द्विधा) – अन्वयव्यतिरेकभेदात् । साधनविधौ साध्यविधिरूपेण प्रवृत्ता व्याप्तिरन्वयव्याप्तिः । यथा – “यो यो धूमवान् स सोऽग्निमान्” इति । साध्यनिषेधे साधननिषेधरूपेण प्रवृत्ता व्याप्तिर्व्यतिरेकव्याप्तिः । यथा – “योऽनग्निः स निर्धूम” इति ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+4. Pervasion is of two kinds: *anvaya-vyāpti* and *vyatireka-vyāpti*. In positive pervasion, through establishing the reason - smoke - one establishes the probandum - fire: “whatever has smoke has fire.” In negative pervasion one denies the reason, smoke, by denying the probandum, fire: “whatever does not have fire does not have smoke.” 5. Both types of pervasion are defective if there is an *upādhi*.
 </details>
 
 <details><summary>वासुदेवः</summary>
@@ -136,4 +172,6 @@ title = "०२ व्याप्ति-निरूपणम्"
 इत्य् उक्तेः । 
 
 **यथा वह्निनेति** । यत्र यत्र धूमस् तत्र तत्रार्द्रेन्धन-संयोगो वर्तत इति तस्य साध्य-व्यापकत्वम् । यत्र यत्र वह्निस् तत्र तत्रार्द्रेन्धन-संयोगो नास्ति, अयोगोलके व्यभिचाराद् इति तस्य साधना-व्यापकत्वम् । एवम् अग्रे ऽपि । स्व-व्यापकत्वेनाभिनाभिमतस्य यो व्यापकः स यदि स्व-व्यापको न भवति तर्हि स्व-व्यापकत्वेनाभिमते स्व-व्यापकत्वं नास्त्येव । पर्वतो धूमवानित्यनुमाने वह्नि-व्यापकत्वेनाभिमतस्य धूनस्य व्यापको य आर्द्रेन्धन-संयोगः स वह्नि-व्यापको न भवतीत्य् उपाधि-लक्षणाद् अवगते वह्नि-व्यापकत्वं धूमस्य नास्तीति निश्वयो भवति । एतद् एवोपाधेर् दूषकता-बीजम् । तद् उक्तम् - निरुपाधिक-सम्बन्धस्य व्याप्ति-स्वरूपत्वात् तद्-अभावेन व्याप्तिम् अवसादयन्न् उपाधिर् दूषणम् इति । उपाधि-व्यभिचारेण हेतौ साध्य-व्यभिचारानुमानम् अपि भवति । यथा वह्निर्धूम-व्यभिचारी, धूम-व्यापकार्द्रेन्धन-संयोग-व्यभिचारित्वात् । व्यापक-व्यभिचारिणो व्याप्य-व्यभिचारावश्यकत्वाद् इति । 
+</details>
+
 </details>

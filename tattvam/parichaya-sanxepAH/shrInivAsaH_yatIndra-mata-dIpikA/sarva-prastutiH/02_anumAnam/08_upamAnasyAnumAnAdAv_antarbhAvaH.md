@@ -22,6 +22,8 @@ title = "०८ उपमानस्यानुमानादाव् अन
 वाक्यजन्यत्वात् **शब्दे** वा अन्तर्भाव ऊह्यः ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>शिवप्रसादः (हिं)</summary>
 
 अनुवाद -- इस प्रकार अनुमान का निरूपण कर लेने पर उपमान आदि का अनुमान आदि में अन्तर्भाव निरूपित किया जा रहा है । जैसे—अतिदेशवाक्य के अर्थ के स्मरण की सहायता से सादृश्यविशिष्ट पिण्ड का ज्ञान उपमान कहलाता है । गवय को नहीं जानने वाला भी व्यक्ति – जैसी गो होती है वैसा ही गवय होता है, इस तरह की कहीं से वनवासी की बात सुनकर, वन में जाकर अतिदेशवाक्य के अर्थ का स्मरण करते हुए जब गौ के सादृश्यविशिष्ट पिण्ड को देखता है तो उस वाक्य के अर्थ के स्मरण की सहायता से उसे गोसादृश्यविशिष्टपिण्ड का ज्ञान होता है । उसी को उप- मान कहते हैं । उस ज्ञान के स्मरण-स्वरूप होने के कारण उसका प्रत्यक्ष में अन्तर्भाव होता है । उसका व्याप्तिग्रह सापेक्ष होने से अनुमान में अन्तर्भाव होता है । किञ्च वह ज्ञान वाक्यजन्य होता है, अतएव उसका शब्दप्रमाण में अन्तर्भाव होता है । 
@@ -48,6 +50,10 @@ title = "०८ उपमानस्यानुमानादाव् अन
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+41. Having thus explained inference, comparison (*upamāna*) and similar alleged independent *pramāṇas* are included within the already accepted means of knowledge. *Upamāna*, for example, is cognition of an individual qualified by similarity to a cow, aided by recollection of the meaning of a previously heard sentence. A person who does not know a *gavaya* hears from a forest-dweller the sentence, “A *gavaya* is like a cow.” Later, upon entering the forest, he remembers the meaning of that sentence and sees an individual similar to a cow. The cognition of the similar individual aided by recollection of that sentence is called *upamāna*. Insofar as it involves memory it is included in perception; insofar as it depends upon a grasp of a relation comparable to pervasion it can be included in inference; insofar as it originates from the sentence, it may also be understood as included in verbal testimony.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -55,7 +61,14 @@ title = "०८ उपमानस्यानुमानादाव् अन
 
 </details>
 
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+41. With inference explained in this way, *upamāna* and the other alleged additional means of knowledge are absorbed into the accepted *pramāṇas*. *Upamāna* is the cognition of an individual as similar to a cow, assisted by the recollection of the meaning of a sentence previously heard. A person ignorant of what a *gavaya* is hears from a forest-dweller, “A *gavaya* is like a cow,” then goes into the forest. When he sees an animal resembling a cow and remembers the forest-dweller's statement, cognition of that cow-like individual arises together with recollection of the sentence. This is called *upamāna*. Since memory is involved, it can be included in perception; because the recognition of a general relation is involved, it can be included in inference; because the cognition ultimately depends on the earlier statement, it can also be regarded as included in *śabda*.
+</details>
+
 <details><summary>वासुदेवः</summary>
 
 **अतिदेश-वाक्येति**। अतिदेश-वाक्यं च त्रि-प्रकारम्। तत्र प्रथमं "गो-सदृशो गवय" इति साधर्म्योपमाने। तत्-स्मरण-सहकृतं यद् गो-सादृश्य-विशिष्ट-पिण्ड-ज्ञानं तद् एवोपामिति-करणम्। द्वितीयं च "गवादि-वद् द्विशफो न भवत्य् अश्वः" इति वैधर्म्योपमाने। तत्र च गो-विसदृश-पिण्ड-ज्ञानम् उपमिति-करणम्। तृतीयं च "दीर्घ-ग्रीवः प्रलम्बोष्ठः कठोर-कण्ठ-काशी पशुः क्रमेलकः" इत्य् असाधारण-धर्मोपादाने। तत्र च तादृशासाधारण-धर्म-विशिष्ट-पिण्ड-ज्ञानम् उपमिति-करणम्। **शब्दे चान्तर्भाव इति।** यथा ऽयं गौर् इति व्यक्ति-विशेषे गो-शब्द-व्युत्पादने ऽपि वक्त्रभिप्रायम् आलोच्य न्यायानुसारेण सार्वत्रिकीं गो-शब्द-व्युत्पत्तिं प्रतिपद्यन्ते बालाः। न हि बुद्धिमन्तो यावदुक्तम् एव गृह्णन्ति। तथा ऽतिदेश-वाक्ये ऽपि बुद्धि-मन्तः श्रोतारो न्यायानुसारेण गोसादृश्यादि-चिह्नोन्नीते गवयत्वादौ व्युत्पद्यन्ते। नन्वतिदेश-वाक्य-श्रवण-काले गवयत्वादेर् अप्रत्यक्षत्वात् कथं शाब्द-ज्ञानम् इति चेन् न। अर्थ-प्रत्यक्षस्य शाब्द-ज्ञाने ऽतन्त्रत्वात् । अन्यथा तैस् तैर् लक्षणैर् इन्द्रोपेन्द्रादि-शब्दानां व्युत्पत्तिर् न स्यात्। तदभावे वैदिक-वाक्यार्थाप्रतिपत्ताव् अनुष्ठानं न स्याद् इति बहु-व्याकुली स्यात्। मायावादिनस् तु नगरेषु दृष्ट-गो-पिण्डस्य पुरुषस्य गवयेन्द्रिय-संनिकर्षे सति भवति प्रतीतिर् अयं पिण्डो गो-सदृश इति। तदनन्तरं च भवत्यनेन सदृशी मदीया गौर् इति निश्चयः। इयम् एवोपमितिर् इत्याहुः। तन् न। अनुमाने ऽन्तर्भावात्। तथा च प्रयोगः - गौर् गवय-सदृशो गवयस्थ सादृश्य-प्रतियोगित्वात्। यो यद्-गत-सादृश्य-प्रतियोगी स तत्-सदृशः। यथा वाम-हस्तो दक्षिण-हस्तेनेति।
+</details>
+
 </details>

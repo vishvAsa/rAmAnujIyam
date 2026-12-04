@@ -2,6 +2,7 @@
 title = "०२ तत्त्वैक्यस्य प्रतिज्ञा"
 
 +++
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 १. श्रीमन्नारायण एव चिद्-अचिद्-विशिष्टाद्वैत-तत्त्वम्,  
@@ -16,6 +17,8 @@ title = "०२ तत्त्वैक्यस्य प्रतिज्ञ
 महाचार्य-कृपावलम्बिना मया  
 यथामति सङ्ग्रहेण प्रकाश्यते ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>अण्णङ्गराचार्यः</summary>
 
@@ -81,7 +84,6 @@ title = "०२ तत्त्वैक्यस्य प्रतिज्ञ
 यतीन्द्रमत-दीपिका का दूसरा नाम ग्रन्थकार ने शारीरक- परिभाषा बतलाया है । चेतनाचेतनात्मक जगत् परमब्रह्म का शरीर है, अतएव 'जगत् शरीरमस्ति अस्य' इस अर्थ में 'शारीरः ' पद बनता है । शारीर का अर्थ है परमात्मा । उस जगत् रूप शरीर वाले ब्रह्म का वर्णन करने के कारण 'शरीरं कायति = गायति = वर्णयति' इस अर्थ में शारीरक पद से वेदान्तशास्त्र का अभिधान होता है । इस तरह इस ग्रन्थ का दूसरा नाम वेदान्त- परिभाषा भी है । 
 </details>
 
-
 <details><summary>आदिदेवानन्दः (En)</summary>
 
 1. Sriman Narayana alone having cit (the senti- ent) and acit (the non-sentient) for His qualifications is the sole Reality, one without a second. He alone, propitiated by devotion and self-surrender, is the means (to salvation) and He alone qualified by the non-material realm10 is the goal to be attained. Śrī Vyāsa, Bodhāyana, " Guhadeva, Bhāruci, Brahma- nandin, 13 Dramidācārya, 14 Śrī Parānkuśa, 15 Nātha, 16 Yamunamuni,17 Yatīśvara18 and others establish this by means of the Vedanta texts. Following their school I, by the grace of Mahācārya,19 proceed to expound to the best of my ability and in a summary fashion (the work) Sārīrakaparibhāsā, called Yatindramatadipikar based on the Vedanta for the instruction of beginners. 
@@ -92,7 +94,19 @@ title = "०२ तत्त्वैक्यस्य प्रतिज्ञ
 The BLESSED LORD (Śriman-Nārāyaṇa) " alone is the Truth (tattva), adjectivated by soul and non-soul, and secondless. By Love (Bhakti) and Resignation (Prapatti,) propitiated, He alone is the Means; and He alone is the Goal, adjectivated by the Spiritual Universe. Thus, by means of the texts (or passages) of the Vedanta, do they establish-viz., Vyasa, Bodhāyana, Guhadeva, Bhāruci, Brahmanandi, Dramiḍācārya, Śrī Parānkuśa, Natha,' Yamu- namuni, Yatiśvara' and others. According to their School, I proclaim, by the grace of Mahā- cārya (my Guru or Spiritual Preceptor), the Śariraka-Paribhasha," named Yatindra-mata- Dipika (or the Light of Ramanuja's School),- which follows the Vedanta-for the instruction of students.
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+1. Śrīmannārāyaṇa alone, qualified by the sentient (*cit*) and insentient (*acit*), is the non-dual Reality; pleased by *bhakti* and *prapatti*, He alone is the means (*upāya*)... **[Source corrupt/uncertain: the remainder of the sentence is damaged here and continues on the next page.]** ...the means, and He alone, distinguished by the transcendent, non-material realm, is the goal to be attained. Following the doctrine of Vyāsa, Bodhāyana, Guhadeva, Bhāruci, Brahmanandin, Dramiḍācārya, Śrī Parāṅkuśa, Nāthamuni, Yāmunamuni, Yatīśvara, and others who establish this through statements of the Vedānta, I - relying on the grace of the great ācārya - shall, according to my ability, present in concise form this exposition of the Śārīraka doctrine called the *Yatīndramatadīpikā*, which accords with the Vedānta and is intended for the understanding of beginners. **[Editorial reconstruction: “Yāmunamuni” and a few names are restored from the commentary where the mūlam OCR is damaged.]** 2.
+</details>
+
 <details><summary>मूलम्</summary>
 
 १. श्रीमन्नारायण एव चिदचिद्विशिष्टाद्वैततत्त्वं (चिदचिद्विशिष्टोऽद्वैतं तत्त्वम्), भक्तिप्रपत्तिभ्यां प्रसन्नः स एवोपायः, अप्राकृतदेशविशिष्टः स एव प्राप्यः इति वेदान्तवावाक्यैः प्रतिपादयताम् श्रीव्यासबोधायन-गुहदेवभारुचिब्रह्मनन्दिद्रमिडाचार्य-श्रीपराङ्कुशनाथयामुनमुनियतीश्वरप्रभृतीनां मतानुसारेण बालबोधनार्थं वेदान्तानुसारिणी यतीन्द्रमतदीपिकाख्या शारीरकपरिभाषा महाचार्यकृपावलम्बिना मया यथामति सङ्ग्रहेण प्रकाश्यते ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+1. Śrīmannārāyaṇa alone, together with the sentient and insentient realities, is the one Reality. Pleased by *bhakti* and *prapatti*, He alone is... ...the means to liberation; and He who abides in the non-material realm is Himself the goal to be attained. Following the accepted doctrine of Vyāsa, Bodhāyana, Guhadeva, Bhāruci, Brahmanandin, Dramiḍācārya, Śrī Parāṅkuśa, Nāthamuni, Yāmunamuni, Rāmānuja, and others, who establish this by the authority of Vedānta statements, I - depending wholly on the grace of the great ācārya - am setting forth, according to my ability and in concise form, this exposition of the Śārīraka doctrine called the *Yatīndramatadīpikā*.
+</details>
+
 </details>

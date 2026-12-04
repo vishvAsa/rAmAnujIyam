@@ -13,6 +13,8 @@ title = "०४ स्पर्श-निरूपणम्"
 क्षिति-पवनयोर् अनुष्णाशीत-स्पर्शः ।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>अण्णङ्गराचार्यः</summary>
 
 स्पर्शलक्षणमाह **'अस्मदादिस्पर्शने'**ति । घटादावतिव्याप्तिवारणाय विशेष्यदलम् । अनुद्भूतस्पर्शादावव्याप्तिवारणाय विजातीयव्यावृत्तत्वपर्यन्तानुधावनम् । संयोगेऽतिव्याप्तिवारणाय स्पर्शनैकेन्द्रियग्राह्येति वक्तव्यम् ।
@@ -22,7 +24,6 @@ title = "०४ स्पर्श-निरूपणम्"
 
 अनुवाद - हम लोगों के स्पर्शनेन्द्रिय से ग्राह्य जितने पदार्थ है, उन सबों से विस- जातीय जितने पदार्थ हैं, उन सबों से भिन्न जो अद्रव्य है, वह स्पर्श तीन प्रकार का होता है - शीतस्पर्श, उष्णस्पर्श, समशीतोष्णस्पर्श । जलों में शीतस्पर्श होता है । तेज में उष्णस्पर्श होता है । पृथिवी तथा वायु में समशीतोष्णस्पर्श होता है । 
 </details>
-
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
@@ -42,10 +43,19 @@ title = "०४ स्पर्श-निरूपणम्"
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+This completes the exposition of sound. 9. Touch is a non-substance apprehended by the tactile sense of beings such as ourselves and distinguished from other non-substances of a different class. It is threefold: cold, hot, and neither hot nor cold. Water possesses cold touch; *tejas* possesses hot touch; earth and air possess touch that is neither hot nor cold...
+</details>
 
 <details><summary>मूलम्</summary>
 
 अस्मदादिस्पर्शनेन्द्रियग्राह्यविजातीयव्यावृत्तोऽद्रव्यं स्पर्शः । स च त्रिविधः- शीतोष्णानुभयात्मकभेदात् । अप्सु शीतस्पर्शः । तेजस्युष्णस्पर्शः । क्षितिपवनयोरनुष्णाशीतस्पर्शः ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+This completes the treatment of sound. 9. Touch is a non-substance perceived by our tactile sense and distinct from non-substances of other kinds. It is of three kinds: cold, hot, and neither hot nor cold. Cold touch occurs in water, hot touch in fire, and touch that is neither hot nor cold in earth and air. Touch is further classified as *pākaja*, produced by transformation such as heating, and *apākaja*, not produced by such transformation.
 </details>
 
 <details><summary>वासुदेवः</summary>
@@ -58,6 +68,8 @@ title = "०४ स्पर्श-निरूपणम्"
 इत्य् अस्य त्व् अयम् आशयः - हुताशनस्य न शीतलत्वं जायते । अपि तु पतिव्रता-संकल्प-विशेषेण तस्य दाहकत्वम् एवोपरुध्यत इति । **अनुष्णाशीत इति** । अनुष्णाशीतो ऽपि स्पर्श एव । न तु शीतोष्ण-विरह-मात्रम् । आकाशादाव् अपि तथोपलम्भ-प्रसङ्गात् । वायु-पृथिव्योः स्पर्शवत्त्वस्य श्रुत्यादि-सिद्धत्वाच् च । न च स्पर्श-सामान्यं तद् इति वाच्यम् । निर्विशेषं न सामान्यम् इति न्यायात् । 
 </details>
 
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पुनर् द्वि-विधः -  
@@ -68,6 +80,8 @@ title = "०४ स्पर्श-निरूपणम्"
 तत्रामृत-गरल--तूलोपल--गो-ब्राह्मण-चण्डालादि--स्पर्श-विशेषाः पाकज-भेदाः ।  
 इति स्पर्शः ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
@@ -93,6 +107,10 @@ title = "०४ स्पर्श-निरूपणम्"
 ७. कपिकच्छु का स्पर्श, जिससे शरीर में खुजली पैदा हो जाती है । 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+Touch is again twofold: produced by cooking or transformation (*pākaja*) and not produced by such transformation (*apākaja*). The former is found in earth, the latter in the other three elements that possess touch. Particular touches such as those of nectar, poison, cotton, stone, cow, Brāhmaṇa, Caṇḍāla, and so forth are varieties of *pākaja* touch. This completes the exposition of touch. 10.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -101,7 +119,14 @@ title = "०४ स्पर्श-निरूपणम्"
 इति स्पर्शः ।
 </details>
 
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+*Pākaja* touch belongs to earth; the touches of water, fire, and air are *apākaja*. The distinctive touches of nectar, poison, cotton, stone, cow, Brāhmaṇa, Caṇḍāla, and so forth are varieties of *pākaja* touch. This completes the exposition of touch. 10.
+</details>
+
 <details><summary>वासुदेवः</summary>
 
 **चाण्डालादीति** । आदिना कपि-कच्छू-संग्रहः । गो-ब्राह्मण-चाण्डालादिषु स्पर्श-भेदस् तु तत्-तत्-स्पर्शाधीन-शुद्ध्यशुद्धि-भेदेन बोध्यः । मृदुत्व-कठिनत्वादयो ऽपि स्पर्श-विशेषा एव । स्पर्शनेनैव तद्-उपलब्धेः । चक्षुषा तु न तद्-उपलब्धिः । किन्तु तत्र मृदुत्वादि-व्याप्तरूप-विशेष-ग्रहणेन तद्-अनुमानम् एव । केचित् तु मृदुत्वादयः संयोग-विशेषा एवेत्य् आहुः ।
+</details>
+
 </details>

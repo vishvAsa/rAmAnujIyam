@@ -17,11 +17,12 @@ title = "०२ सत्त्व-रजस्-तमांसि"
 इति ज्ञेयम् ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>अण्णङ्गराचार्यः</summary>
 
 सत्त्वगुणस्य लक्षणमाह **'तत्र प्रकाशे'**ति । दशाद्रव्यघटकसत्वं प्रकाशादिहेतुभूतं शक्त्यादिभिन्नमतीन्द्रियं कार्यानुमेयमद्रव्यमित्यर्थः । 'सत्त्वं लघु प्रकाशकम्' (सा-का) 'तत्र सत्त्वं निर्मलत्वात् प्रकाशकमनामयम्' (गीता) इत्यादिसत्त्वस्य प्रकाशादिहेतुत्वे मानम् । कार्यसामान्यहेतुकारणगतशक्त्यदृष्टयो रतिव्याप्तिवारणाय शक्त्याद्यतिरिक्तमित्युक्तम् । कालेऽतिव्याप्तिर्नैव, अद्रव्यमित्युक्तत्वात् । अतीन्द्रियमिति तु गुणानां स्वरूपकथनं न तु लक्षणे प्रविष्टम् । एते च गुणा उद्भूताः शरीरे कार्यैरनुमेयाः । यथोक्तं गीतायां 'सर्वद्वारेषु कौन्तेय' इत्यादि (अ० १४) श्लोकत्रयेण । नित्यसन्तानानि - प्रवाहतो नित्यानि । विषमाणि - उद्भवाभिभवाभ्याम् । सृष्ट्युपयुक्तं रजः, रक्षणोपयुक्तं सत्त्वम्, सहारोपयुक्तं तम इति च विवेकः । ईश्वरसङ्कल्पादीत्यत्रादिपदेन तत्तत्कालो गृह्यते ।  
 </details>
-
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
@@ -52,15 +53,26 @@ title = "०२ सत्त्व-रजस्-तमांसि"
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+2. *Sattva* is a non-substance distinct from *śakti* and the other categories, imperceptible to the senses, and productive of illumination, happiness, lightness, and similar effects. It is twofold: pure *sattva* and mixed *sattva*. *Sattva* existing in a substance without *rajas* and *tamas* is pure *sattva*. It exists in the eternal realm... ...and, by a secondary usage, in Īśvara who governs that realm. *Sattva* that coexists with *rajas* and *tamas* is mixed *sattva*. It should be understood to be present in the three-guṇa material order and, secondarily, in the individual self connected with that order.
+</details>
 
 <details><summary>मूलम्</summary>
 
 २. तत्र प्रकाशसुखलाघवादिनिदानमतीन्द्रियं शक्त्याद्यतिरिक्तम् अद्रव्यं सत्त्वम्। तत् द्विविधम् – शुद्धसत्त्वम् मिश्रसत्त्वं चेति । रजस्तमशून्यद्रव्यवर्ति सत्त्वं शुद्धसत्त्वम् । तन्नित्यविभूतौ उपचारात् तत्प्रवर्तकेश्वरे च । रजस्तमः- सहवर्ति सत्त्वम् मिश्रसत्त्वम् । तत् त्रिगुणे तत्सम्बन्धिनि जीवे च उपचारात् इति ज्ञेयम् ।
 </details>
 
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+2. *Sattva* is a non-substance that causes illumination, happiness, lightness, and similar states; it is supersensuous and distinct from power and the other non-substances. It is of two kinds: pure *sattva* and mixed *sattva*. *Sattva* existing in a substance free from *rajas* and *tamas* is pure *sattva*. It exists in *nitya-vibhūti*. When language attributes it to Īśvara, who governs that realm, the attribution is secondary or relational. Pure *sattva* is spoken of secondarily in relation to Īśvara because He governs *nitya-vibhūti*. *Sattva* existing together with *rajas* and *tamas* is mixed *sattva*. It is present in the material complex of the three *guṇas* and may also be attributed in a secondary sense to the individual self connected with that complex.
+</details>
+
 <details><summary>वासुदेवः</summary>
 
 **प्रकाश-सुखेति** । अनेन रजस्-तमसोर् व्यावृत्तिः । अतीन्द्रियम् इत्य् अनेन शब्दादीनां व्यावृत्तिः । शक्त्याद्यतिरिक्तम् इत्य् अनेन शक्त्यादि-व्यावृत्तिः । प्रकाशश् च वस्तु-याथात्म्यावबोधः । आदि-पदेन ज्ञान-सुख-सङ्ग-संग्रहः । तद् उक्तं गीता-भाष्ये- (१४।६) ज्ञान-सुख-जननं सत्त्वं पुनरपि तयोः सङ्ग-जननं चेति । **मिश्र-सत्त्वम् इति** । इदम् एवाशुद्ध-सत्त्वम् इति व्यवह्रियते ।
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -69,6 +81,8 @@ title = "०२ सत्त्व-रजस्-तमांसि"
 +++(शब्दादेर् व्यावृत्तम् इति)+++ अतीन्द्रियं  
 शक्त्य्-आद्य्-अतिरिक्तम् अ-द्रव्यं **रजः** ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
@@ -81,15 +95,26 @@ title = "०२ सत्त्व-रजस्-तमांसि"
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+3. *Rajas* is a supersensuous non-substance, distinct from *śakti* and the other categories, that causes greed, activity, and similar states.
+</details>
 
 <details><summary>मूलम्</summary>
 
 ३. रागतृष्णालोभप्रवृत्त्यादिनिदानमतीन्द्रियं शक्त्याद्यतिरिक्तम् अद्रव्यं रजः ।
 </details>
 
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+3. *Rajas* is the non-substance that causes greed, outward activity, and related conditions. It is supersensuous and distinct from *śakti* and the other non-substances.
+</details>
+
 <details><summary>वासुदेवः</summary>
 
 **लोभ-प्रवृत्त्यादीति** । लोभः स्वकीय-द्रव्यस्यात्याग-शीलता । प्रवृत्तिस् तु प्रयोजनम् अनुद्दिश्यापि चल-स्वभावता । आदि-पदेन ऽऽरम्भाशम-स्पृहा संग्रहः । आरम्भश् च फल-साधन-भूत-कर्मारम्भः । इन्द्रियानुपरतिर् अशमः । विषयेच्छा स्पृहा ।
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -98,6 +123,8 @@ title = "०२ सत्त्व-रजस्-तमांसि"
 +++(शब्दादेर् व्यावृत्तम् इति)+++ अतीन्द्रियं  
 शक्त्य्-आद्य्-अतिरिक्तम् अ-द्रव्यं **तमः** ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
@@ -110,15 +137,26 @@ title = "०२ सत्त्व-रजस्-तमांसि"
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+4. *Tamas* is a supersensuous non-substance, distinct from *śakti* and the other categories, that causes negligence, delusion, and similar states.
+</details>
 
 <details><summary>मूलम्</summary>
 
 ४. प्रमादमोहादिनिमित्तमतीन्द्रियं शक्त्याद्यतिरिक्तम् अद्रव्यं तमः ।
 </details>
 
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+4. *Tamas* is the non-substance that causes negligence, delusion, and similar states. It too is supersensuous and distinct from *śakti* and the other non-substances.
+</details>
+
 <details><summary>वासुदेवः</summary>
 
 **प्रमाद-मोहादीति** । अकार्य-प्रवृत्ति-फलम् अनवधानं प्रमादः । विपरीत-ज्ञानं मोहः । आदि-पदेनाप्रकाशाप्रवृत्ति संग्रहः । ज्ञानानुदयो ऽप्रकाशः । अप्रवृत्तिश् च स्तब्धता ।
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -131,6 +169,8 @@ title = "०२ सत्त्व-रजस्-तमांसि"
 ईश्वर-सङ्कल्पादि-सहकारि-भेदात्  
 परस्पराभिभवोद्भव-कराणि इत्य् एतानि साधारणानि ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
@@ -158,10 +198,21 @@ title = "०२ सत्त्व-रजस्-तमांसि"
 किसी में किसी गुण का आविर्भाव तथा साम्यावस्था में अवस्था नहीं दिखती है ।
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+5. These three pervade *prakṛti*. When connected with a person subject to *prakṛti*, their manifestations are non-eternal though the succession itself is beginningless and continuous. During dissolution they are in equilibrium; at the beginning of creation they become unequal. They are useful for creation, maintenance, and dissolution. According to differences in assisting factors such as the Lord's resolve, the three *guṇas* alternately overpower and emerge over one another. These are their common features.
+</details>
 
 <details><summary>मूलम्</summary>
 
 ५. त्रीण्यपि एतानि यावत्प्रकृतिव्याप्तानि, प्रकृतिवश्यपुरुषसम्बद्धानि, अनित्यानि, नित्यसन्तानानि, प्रलयदशायां समानि, सृष्ट्यादौ विषमाणि, सृष्टिस्थितिसंहारोप-युक्तानि, ईश्वरसङ्कल्पादिसहकारिभेदात् परस्पराभिभवोद्भवकराणि इत्येतानि साधारणानि ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+5. These three *guṇas* pervade *prakṛti*. Through relation with the individual self under the control of *prakṛti*, their particular states are non-eternal, though their succession continues without interruption. At dissolution they remain in equilibrium; at the commencement of creation they become unequal. They serve the processes of creation, maintenance, and dissolution. According to differences in auxiliary causes such as the Lord's resolve, one may overpower and become prominent over the others.
+</details>
+
 </details>
 
 
@@ -176,12 +227,13 @@ title = "०२ सत्त्व-रजस्-तमांसि"
 अतः सत्त्वादयो गुणा न द्रव्य-रूपाः ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>अण्णङ्गराचार्यः</summary>
 
 **'सम्यग् ज्ञाने'**ति । 'सत्त्वं यद्ब्रह्मदर्शनम्' इत्यादिवचनात् ।  
 **'न द्रव्यरूपा'** इति । कापिलास्तु साम्यावस्थ[[स्था??]] गुणत्रयमेव प्रकृतिरिति वदन्ति । तन्न युक्तम् । 'त्रिगुणं तज्जगद्योनिः' 'प्रकृतेः क्रियमाणानि गुणैः' इत्यादिश्रुतिस्मृतिवचनतस्तस्य प्रकृतिगुणत्वस्य सिद्धत्वादिति भावः । सत्त्वादीनां गुणत्वं रज्जुवत् बन्धकत्वं निबन्धनम् । तदभावादेव भगवतो निर्गुणत्वं व्यपदेशः । अध्यात्मशास्त्रे गुणा इति सत्त्वादीनां प्राकृतानां प्रसिद्धिः । नित्यमुक्तेश्वराणां सर्वेणापीन्द्रियेण सर्वार्थग्रहणात् तच्छ्रोत्रग्राह्यत्वं स्पर्शादेरप्यस्तीति अतिव्याप्तिरिति अस्मदादीति श्रोत्रविशेषणं कृतम् । अस्मदादि श्रोत्रग्राह्यत्वस्य नित्यविभूतिस्थशब्देऽभावादव्याप्तिः स्यादिति तद्वारणाय अस्मदादि श्रोत्रग्राह्यविजातीयव्यावृत्तत्वपर्यन्तानुधावनं कृतम् । अस्मदादि श्रोत्रग्राह्यविजातीयस्पर्शादि, तद्व्यावृत्तत्वं नित्यविभूतिस्थे शब्देऽप्यस्तीति बोध्यम् । एवं स्पर्शादिलक्षणेष्वपि ज्ञेयम् । 
 </details>
-
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
@@ -309,8 +361,19 @@ title = "०२ सत्त्व-रजस्-तमांसि"
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+6. The *sattva-guṇa* is the cause of correct cognition, happiness, and similar states and leads toward liberation. The *rajo-guṇa* is characterized by attachment and causes bondage to action, sorrow, and similar states, producing otherworldly results such as heaven. The *tamo-guṇa* is of the nature of ignorance, causes laziness and related states, and leads toward hell. Therefore *sattva* and the other *guṇas* are not substances in their own right.
+</details>
 
 <details><summary>मूलम्</summary>
 
 ६. सत्त्वगुणस्तु सम्यज्ज्ञानरूपसुखादिहेतु-मोक्षप्रदश्च । रजोगुणस्तु रागाद्यात्मकः कर्मसङ्गदुःखादिहेतुः स्वर्गाद्यामुष्मिकप्रदः । तमोगुणस्तु अज्ञानरूप आलस्यादि-हेतुर्नरकप्रदश्च । अतः सत्त्वादयो गुणा न द्रव्यरूपाः ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+6. *Sattva* causes true knowledge, happiness, and related states and is conducive to liberation. *Rajas* is of the nature of attachment; it causes attachment to action and suffering and yields otherworldly fruits such as heaven. *Tamas* is of the nature of ignorance, causes laziness and similar states, and leads to hell. Therefore *sattva*, *rajas*, and *tamas* are qualities rather than independent substances.
+</details>
+
 </details>

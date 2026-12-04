@@ -2,11 +2,14 @@
 title = "०२ कालभेदः"
 
 +++
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ७. अ-खण्ड-कालो नित्यः ।  
 खण्ड-कालाः पुनर् अ-नित्यः ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
@@ -21,9 +24,21 @@ title = "०२ कालभेदः"
 काल का दो विभाग किया गया है - अखण्डकाल तथा सखण्डकाल । अखण्डकाल नित्य है । सखण्डकाल अनित्य है । वह उत्पन्न और विनष्ट होता है । कला- निमेष से के लेकर ब्रह्मा की आयु पर्यन्त सभी जितने भी विभाग किये गये हैं, वे सब सखण्डकाल अन्तर्गत आते हैं । अखण्डकाल का एक विभाग है सखण्डकाल । वह अखण्डकाल का कार्य है । क्षण, निमेष इत्यादि जितने भी काल के कार्य हैं, उन सबों का उपादान- कारण काल ही है ।
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+7. Undivided time is eternal; time considered in its produced divisions is non-eternal.
+</details>
+
 <details><summary>मूलम्</summary>
 
 ७. अखण्डकालो नित्यः । खण्डकालाः पुनरनित्यः ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+7. Time in its undivided form is eternal. Its produced or divided forms are non-eternal.
+</details>
+
 </details>
 
 
@@ -33,6 +48,8 @@ title = "०२ कालभेदः"
 लीला-विभूतौ ईश्वरः कालाधीन एव कार्यं करोति +++(स्वावतारेष्व् अपि)+++ ,+++(5)+++  
 नित्य-विभूतौ तु कालस्य विद्यमानत्वेऽपि स्वातन्त्र्येण  ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>शिवप्रसादः (हिं)</summary>
 
@@ -49,9 +66,19 @@ title = "०२ कालभेदः"
 काल लीलाविभूति में स्वतन्त्र रहता है, किन्तु नित्यविभूति में वह श्रीभगवान् की इच्छा के परतन्त्र रहता है ।
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+8. Time of this nature is an accessory of the Lord's play. In the realm of sport (*līlā-vibhūti*), Īśvara carries out activity in accordance with time and the other conditions. In the eternal realm (*nitya-vibhūti*), although time exists, it possesses no independent governing power.
+</details>
+
 <details><summary>मूलम्</summary>
 
 ८. एवम्भूतः काल ईश्वरस्य क्रीडापरिकरो भवति । लीलाविभूतौ ईश्वरः कालाधीन एव कार्यं करोति । नित्यविभूतौ तु कालस्य विद्यमानत्वेऽपि स्वातन्त्र्येण ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+8. Time so understood is an instrument of the Lord's divine play. In *līlā-vibhūti*, the Lord performs activities in relation to time. In *nitya-vibhūti*, although time is present, it has no independent dominion.
 </details>
 
 <details><summary>वासुदेवः</summary>
@@ -70,4 +97,6 @@ title = "०२ कालभेदः"
 इति । 
 
 **विभुरिति** । सर्वत्र काल-विशेषणतया प्रतीतेर् इति भावः । **निमेषेति** । निमेषः  प्रसिद्धः । पञ्चदश निमेषाः काष्ठा । त्रिंशत् काष्ठाः कला । त्रिंशत् कला मुहूर्तम् । मुहूर्तानि त्रिंशद् दिवसः । त्रिंशद् दिवसाः पक्ष-द्वय-रूपो मासः । द्वौ मासाव् ऋतुः । ऋतवस् त्रयो ऽयनम् । अयने द्वे संवत्सरः । **एतेषां संविर् इति** । कृत-युगस्य पूर्व-संधिश् चत्वारि शतानि वर्षाणि । अपर-संधिर् अपि तथैव । त्रेता-युगस्य पूर्व-संधिस् त्रीणि शतानि । अपर-संधिर् अपि तथैव । द्वापरस्य पूर्व-संधिर् द्वे शते । अपर-संधिर् अपि तथैव । कलि-युगस्य पूर्व-संधिः शतम् । अपर-संधिर् अपि तथैवेति संकलनतया द्वि-सहस्र-संख्या संपद्यते । 
+</details>
+
 </details>

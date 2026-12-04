@@ -12,6 +12,8 @@ title = "१० श्री-विशिष्टता"
 एवम् ईश्वरो निरूपितः ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>अण्णङ्गराचार्यः</summary>
 
 **'श्रीविशिष्ट एवे'**ति । 'अस्येशानां जगतो विष्णुपत्नी' (तैत्ति) 'श्रीवत्सवक्षा नित्यश्री' (रामा० युद्ध) 
@@ -36,10 +38,19 @@ title = "१० श्री-विशिष्टता"
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+29. In all the five modes just described, Bhagavān exists only as qualified by Śrī. This is established by Śruti and other valid authorities. Thereby the doctrine attributed to the Ekāyanas that admits a Nārāyaṇa devoid of Śrī is rejected. Thus Īśvara has been explained.
+</details>
 
 <details><summary>मूलम्</summary>
 
 २९. एवम् उक्तासु पञ्चावस्थास्वपि श्रीविशिष्ट एव भगवान् वर्तत इति श्रुत्यादि-प्रमाणसिद्धोऽर्थः । एतेनैकायनोक्तनिःश्रीकवादो निरस्तः । एवम् ईश्वरो निरूपितः ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+29. In each of the five divine modes described above, Bhagavān is always united with and qualified by Śrī Devī. This is established by Śruti and the other means of knowledge. The position that admits a Nārāyaṇa without Śrī is thereby rejected. This completes the exposition of Īśvara.
 </details>
 
 <details><summary>वासुदेवः</summary>
@@ -80,6 +91,8 @@ title = "१० श्री-विशिष्टता"
 इति च । 
 </details>
 
+</details>
+
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -90,11 +103,17 @@ title = "१० श्री-विशिष्टता"
 **नाम नवमोऽवतारः ॥**
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>शिवप्रसादः (हिं) - टिप्पनी</summary>
 
 इस प्रकार श्रीवाधूलकुलतिलक श्रीमन् महाचार्य के प्रधान शिष्य श्रीनिवासाचार्य द्वारा प्रणीत यतीन्द्रमतदीपिका नामक शारीरक - परिभाषा का ईश्वर-निरूपण नामक नवाँ अवतार पूर्ण हुआ । 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+Thus ends the Ninth Avatāra, called “The Exposition of Īśvara,” in the *Yatīndramatadīpikā* composed by Śrīnivāsadāsa, the first servant of the revered Mahācārya, ornament of the Vādhūla lineage.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -106,7 +125,14 @@ title = "१० श्री-विशिष्टता"
 
 </details>
 
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+Thus ends the Ninth Avatāra, called “The Exposition of Īśvara,” in the *Yatīndramatadīpikā* composed by Śrīnivāsadāsa, the first servant of the Mahācārya and ornament of the Vādhūla lineage.
+</details>
+
 <details><summary>वासुदेवः</summary>
 
 इति श्री यतीन्द्र-मत-दीपिका-प्रकाशे नवमो ऽवतारः ॥ ९ ॥ 
+</details>
+
 </details>

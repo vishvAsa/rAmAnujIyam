@@ -19,11 +19,21 @@ title = "०९ उपपुराणप्रदर्शनम्"
 सा चक्राद्य्-अङ्क-**भूषणा**॥+++(5)+++
 </details>
 
+<details><summary>सर्वा अवतारिकाः</summary>
+
 <details><summary>विषयः</summary>
 
 विद्या, ताप-संस्कारः, भक्तिः,आचारः
 </details>
 
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+If it is said, “Some avoid them,” then these people too avoid some others. The differ- ence is that, according to the pramanas, the disregard shown by the others rests on obstinacy.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -31,6 +41,8 @@ title = "०९ उपपुराणप्रदर्शनम्"
 तस्या वृत्तं **विभूषणम्** ।  
 विष्णु-भक्तिर् **विभूषा** ऽस्य  
 सा चक्राद्य्-अङ्क-**भूषणा**॥+++(5)+++
+</details>
+
 </details>
 
 

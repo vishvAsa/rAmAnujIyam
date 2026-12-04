@@ -15,6 +15,8 @@ title = "०२ देहेन्द्रियादिभ्यो भिन
 “जानामि अहम्” इति ज्ञानाच् च **मनः-प्राण-ज्ञानेभ्यो व्यावृत्तः** ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>शिवप्रसादः (हिं)</summary>
 
 अनुवाद- 
@@ -944,10 +946,19 @@ title = "०२ देहेन्द्रियादिभ्यो भिन
 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+3. The self is distinct from the body, senses, mind, *prāṇa*, and the like. It is distinguished from the body by the cognition “my body.” It is distinguished from the external senses by cognitions such as “I see with the eye,” “I hear with the ear,” and “I speak with speech.” Since the mind is experienced as an instrument of cognition in the judgment “I know with the mind,” since one says “my *prāṇas*” and thereby distinguishes oneself from them, and since one has the cognition “I know,” the self is distinct from the mind, *prāṇa*, and cognition itself.
+</details>
 
 <details><summary>मूलम्</summary>
 
 ३. स च देहेन्द्रियमनःप्राणादिभ्यो विलक्षणः । यथा “मम शरीरम्” इति प्रतीत्या देहात् व्यावृत्तः । “चक्षुषा पश्यामि”, ”श्रोत्रेण शृणोमि”, “वाचा वदामि” इत्यादि-प्रत्यायत् बाह्येन्द्रियेभ्यो व्यावृत्तः । “मनसा जानामि” इति मनसो ज्ञानकरणत्व-प्रतीतेः, “मम प्राणा” इति व्यतिरेकोक्तेः, “जानामि अहम्” इति ज्ञानाच्च मनःप्राण- ज्ञानेभ्यो व्यावृत्तः ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+3. The self is different in nature from the body, senses, mind, *prāṇa*, and other such things. The experience “my body” distinguishes the possessor from the body possessed. Experiences such as “I see through the eye,” “I hear through the ear,” and “I speak through speech” distinguish the self from the external sense-organs. The statement “I know through the mind” shows that the mind is an instrument that assists cognition. The expression “my *prāṇas*” distinguishes the self from the vital airs, and the awareness “I know” distinguishes the knower from the cognition that belongs to it. Thus the self differs from mind, *prāṇa*, and knowledge.
 </details>
 
 <details><summary>वासुदेवः</summary>
@@ -969,4 +980,6 @@ title = "०२ देहेन्द्रियादिभ्यो भिन
 > सुखादि-संवेदनानि करणवन्ति क्रियात्वात्, रूपादि-ज्ञानवत् ।
 
 इत्य् अनुमानम् अप्य् अत्र प्रमाणम् । तद् एवम् ज्ञान-करणतया ऽवगतस्य मनसः कथम् इव ज्ञाने कर्तृत्वम् । कर्तृत्वं हि स्वातन्त्र्यनियतम् । स्वातन्त्र्यं च स्वच्छन्दानुरोधेन साध्य-सिद्ध्यनुगुणोपकरण-संपादन-सामर्थ्यम् । करणत्वं तु पारतन्त्र्यनियतम् । पारतन्त्र्यं च पराधिष्ठानाधीन-व्यापारत्वम् । ननु प्राण एवा ऽऽत्मा । प्राणान्वयिनि शरीरे सात्मकत्व-प्रतीतेस् तद् अनन्वयिनि निरात्मकत्व-प्रतीतेश् चेत्यत माह - **मम प्राणा इति** । किं च प्राणो ना ऽत्मा वायुत्वाद् बाह्यवायुवत् । देह-धारण-योग्यता-रूप-विशेषम् आपन्नो वायुर् एव प्राणः । 'आपोमयः प्राणः' ( छा० ६।५।४) इति श्रुतिस् त्व् आप्यायनपरा । तेजोमयी वाग् इतिवत् । सुषुप्तौ वृत्तिहीने ऽप्य् आत्मनि प्राणस्य वृत्तिमत्त्वदर्शनाच् च न तस्या ऽत्मत्वम् । प्राणवृत्त्यैव ह्य् अशित-पीत-द्रव्यस्य सुषुप्तावपि सप्त-धातु-भावेन परिणामः श्वास-प्रश्वासौ च भवतः । ननु संविद् एवा ऽत्मा, अजडत्वाद् अत आह - **जानामीति** । अजडत्वहेतुस् तु ना ऽत्मत्वसाधक इत्य् अग्रे बौद्धमत-खण्डने स्फुटी भविष्यति ।
+</details>
+
 </details>

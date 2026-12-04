@@ -12,6 +12,8 @@ title = "१५ जम्बू-द्वीप-वर्णनम्"
 **भोग-स्थानानि** चतुर्दश-भुवन-सहितान्य् अण्ड-जातानि ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>अण्णङ्गराचार्यः</summary>
   
 **'प्रकृत्यादय'** इति । ईश्वरस्य विभवादिष्विति बोध्यम् । चशब्देन लीलोपकरणानि चेति सिध्यति । तेनेश्वरस्य लीलोपकरणानि जीवानां भोग्यादिरूपाणि च भवन्ति इत्यर्थो बोध्यः ।  
@@ -36,11 +38,21 @@ title = "१५ जम्बू-द्वीप-वर्णनम्"
 भा० प्र० - प्रकृति आदि जीवों के भोग्य, भोगोपकरण तथा भोग के स्थान हैं तथा ईश्वर के लीलोपकरण हैं, इस बात को 'प्रकृत्यादयः' इस वाक्य के 'च' पद से सूचित है । किञ्च ईश्वर के भी विभवादि रूप ग्रहण करने पर प्रकृति आदि उसके भोग्य आदि रूप से बनते हैं । 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
 
+64. By this, outsiders such as the Pāśupatas who maintain a smaller or larger number of principles are rejected. Those who maintain atoms as the ultimate material cause are likewise rejected.
+</details>
 
 <details><summary>मूलम्</summary>
 
 ६४. प्रकृत्यादय ईश्वरस्य जीवस्य च भोग्यभोगोपकरणभोगस्थानानि च भवन्ति । भोग्यं विषयाः भोगोपकरणं चक्षुरादिककरणानि । भोगस्थानानि चतुर्दशभुवनसहितान्यण्डजातानि ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+64. This account refutes outsiders such as the Pāśupatas who accept either fewer or more than these principles. It also rejects the Vaiśeṣika doctrine that atoms are the ultimate material cause.
+</details>
+
 </details>
 
 
@@ -49,14 +61,28 @@ title = "१५ जम्बू-द्वीप-वर्णनम्"
 ६५. **अण्डं** नाम कपित्थ-फलाकारम् पञ्ची-कृत-पञ्च-भूतारब्धम् प्राकृत-द्रव्यम् ।
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>शिवप्रसादः (हिं)</summary>
 
 पञ्चीकृत भूतों से बना हुआ तथा कपित्थ ( कैंथ ) के फल के सदृश आकार वाला प्राकृत द्रव्य ही ब्रह्माण्ड कहलाता है । 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+65. *Prakṛti* and the subsequent principles become, for both Īśvara and the individual self, objects of enjoyment (*bhogya*), instruments of experience (*bhogopakaraṇa*), and places of experience (*bhogasthāna*). Objects of sense are the things enjoyed. The instruments of experience are the organs such as the eye. The places of experience are the innumerable cosmic eggs containing the fourteen worlds.
+</details>
+
 <details><summary>मूलम्</summary>
 
 ६५. अण्डं नाम कपित्थफलाकारम् पञ्चीकृतपञ्चभूतारब्धम् प्राकृतद्रव्यम् ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+65. *Prakṛti* and the principles arising from it function, for Īśvara as well as for the individual self, as objects to be experienced, instruments by which experience occurs, and places in which experience occurs. Sense-objects are the things enjoyed. The objects of sense are the things enjoyed. The eyes and the other senses are the instruments of experience. The innumerable cosmic eggs containing the fourteen worlds are the places in which experience occurs.
+</details>
+
 </details>
 
 
@@ -69,6 +95,8 @@ title = "१५ जम्बू-द्वीप-वर्णनम्"
 पुरतो भद्राश्व-वर्षम्, पश्चात् केतु-मालाख्यं वर्षम् ।  
 मध्यं तु इलाऽऽवृतम् ।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>अण्णङ्गराचार्यः</summary>
  
@@ -109,10 +137,19 @@ title = "१५ जम्बू-द्वीप-वर्णनम्"
 इस पृथिवी पर सुमेरु पर्वत के चारो तरफ नव वर्ष हैं। जैसे – सुमेरु पर्वत के दाहिनी ओर तीन वर्ष हैं - भारत, किम्पुरुषवर्ष एवं हरिवर्ष । उत्तर की ओर तीन [[९७]] वर्ष हैं- रम्यक वर्ष, हिरण्यक वर्ष और कुरु वर्ष । उसके पूर्व में भद्राश्व वर्ष है । पश्चिम में केतुमाल वर्ष है तथा बीच में इलावृत्त वर्ष है । 
 </details>
 
+<details><summary>GPT 5.6 Sol.</summary>
+
+66. The cosmic egg (*aṇḍa*) is a material substance belonging to *prakṛti*, shaped like a kapittha fruit and produced from the five elements after *pañcīkaraṇa*.
+</details>
 
 <details><summary>मूलम्</summary>
 
 ६६. तद्यथा – पद्माकारा भूः । कर्णिकाकारो मेरुः । मेरोर्दक्षिणतो भारतकिम्पुरुष- हरिवर्षाणि त्रीणि । उत्तरतस्तु रम्यकहिरण्यककुरुवर्षाणि त्रीणि । पुरतो भद्राश्ववर्षम्, पश्चात् केतुमालाख्यं वर्षम् । मध्यं तु इलावृतम् ।
+</details>
+
+<details><summary>कन्नड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+66. The cosmic egg is a substance that is a transformation of *prakṛti*. It is produced from the five gross elements after *pañcīkaraṇa* and has a shape compared to the kapittha fruit.
 </details>
 
 <details><summary>वासुदेवः</summary>
@@ -135,6 +172,8 @@ title = "१५ जम्बू-द्वीप-वर्णनम्"
 > मैत्रेय वलयाकारं स्थितः क्षारोदधिर् बहिः (२।३।२७-२८) ।
 
 इत्य् आदि-विष्णु-पुराणे द्वितीयां ऽशे स्पष्टम् इति तत एवावधार्यताम् ।
+</details>
+
 </details>
 
 
